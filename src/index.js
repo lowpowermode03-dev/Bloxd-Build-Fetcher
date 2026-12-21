@@ -169,11 +169,22 @@ async function scan(env, trigger = "scheduled") {
 }
 
 function characterDelta(before, after) {
-  let prefix = 0;
-  while (prefix < before.length && prefix < after.length && before[prefix] === after[prefix]) prefix++;
-  let suffix = 0;
-  while (suffix < before.length - prefix && suffix < after.length - prefix && before[before.length - 1 - suffix] === after[after.length - 1 - suffix]) suffix++;
-  return { removed: before.length - prefix - suffix, added: after.length - prefix - suffix };
+  const n = before.length, m = after.length;
+  if (n * m > 250000) {
+    let prefix = 0;
+    while (prefix < n && prefix < m && before[prefix] === after[prefix]) prefix++;
+    let suffix = 0;
+    while (suffix < n - prefix && suffix < m - prefix && before[n - 1 - suffix] === after[m - 1 - suffix]) suffix++;
+    return { removed: n - prefix - suffix, added: m - prefix - suffix };
+  }
+  let previous = new Uint32Array(m + 1);
+  for (let i = 1; i <= n; i++) {
+    const current = new Uint32Array(m + 1);
+    for (let j = 1; j <= m; j++) current[j] = before[i - 1] === after[j - 1] ? previous[j - 1] + 1 : Math.max(previous[j], current[j - 1]);
+    previous = current;
+  }
+  const common = previous[m];
+  return { removed: n - common, added: m - common };
 }
 function buildLineDiff(beforeText, afterText) {
   const a = beforeText.split("\n"), b = afterText.split("\n");
