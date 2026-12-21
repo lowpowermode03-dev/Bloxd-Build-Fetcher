@@ -1,0 +1,718 @@
+.CustomGamePlaceContainer {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  padding-bottom: 1rem;
+  width: 100%;
+  z-index: 1
+}
+
+.CustomGamePlaceContainer .BackgroundImage {
+  -ms-interpolation-mode: nearest-neighbor;
+  background-position: 50%;
+  background-repeat: repeat;
+  background-size: 128rem;
+  filter: brightness(.32);
+  image-rendering: optimizeSpeed;
+  image-rendering: -o-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: optimize-contrast;
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: -1
+}
+
+.CustomGamePlaceContainer.HolidayPlace .BackgroundImage {
+  filter: brightness(.75)
+}
+
+.CustomGamePlaceContainer.HolidayPlace .CustomGamePlaceMosaic {
+  --custom-game-place-inner-gap: 1rem
+}
+
+.CustomGamePlaceContainer.HolidayPlace .CustomGamePlaceMosaic .CustomGamePlacePanelGames .GameCardContainer .AvailableGame:after {
+  top: 0
+}
+
+.CustomGamePlaceContainer .CustomGamePlaceHeaderContainer {
+  align-items: center;
+  display: flex;
+  padding: .6rem .75rem
+}
+
+.CustomGamePlaceContainer .CustomGamePlaceHeaderContainer .BackButton {
+  font-size: 1.5rem;
+  padding-left: .3rem;
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .CustomGamePlaceContainer .CustomGamePlaceHeaderContainer .BackButton:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.CustomGamePlaceContainer .CustomGamePlaceMosaic {
+  --custom-game-place-inner-gap: 0.5rem;
+  --custom-game-place-panel-gap: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--custom-game-place-panel-gap);
+  margin-inline: auto;
+  width: 100%
+}
+
+.CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel {
+  align-self: start;
+  background-color: color-mix(in srgb, var(--custom-game-place-tint) 52%, #1d2540);
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  min-width: 0;
+  outline: 1px solid color-mix(in srgb, var(--custom-game-place-tint) 85%, transparent);
+  padding: .5rem
+}
+
+.CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelHeading {
+  font-size: inherit;
+  margin: 0
+}
+
+.CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelTitle {
+  cursor: pointer;
+  gap: .25rem;
+  transition: gap .2s
+}
+
+.CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelTitle .svg-inline--fa {
+  color: #ffb914;
+  flex-shrink: 0;
+  transform: rotate(90deg)
+}
+
+@media(hover:hover) {
+  .CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelTitle:hover {
+    gap: .5rem
+  }
+}
+
+.CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelTitle.pad-focused {
+  gap: .5rem
+}
+
+@media(hover:none) {
+  .CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelTitle:active {
+    gap: .5rem
+  }
+}
+
+.CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelTitle {
+  align-items: center;
+  display: flex;
+  font-size: 1.1rem;
+  justify-content: center;
+  line-height: 1.2;
+  min-height: 2rem;
+  text-align: center
+}
+
+.CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelGames {
+  grid-gap: var(--custom-game-place-inner-gap);
+  align-content: start;
+  display: grid;
+  gap: var(--custom-game-place-inner-gap)
+}
+
+.CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelGames .GameCardContainer,
+.CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelGames .GameThumbnailPlaceholderContainer {
+  padding: 0
+}
+
+@supports not (aspect-ratio:1/1) {
+  .CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelGames .GameCardContainer {
+    display: flex
+  }
+
+  .CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelGames .GameCardContainer:before {
+    content: "";
+    flex: 0 0;
+    padding-top: calc(100%*var(--card-height-per-width, 1))
+  }
+
+  .CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelGames .GameCardContainer>.AvailableGame {
+    flex: 1 1 auto;
+    height: auto;
+    min-width: 0
+  }
+
+  .CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelGames .GameThumbnailPlaceholderContainer {
+    display: flex
+  }
+
+  .CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelGames .GameThumbnailPlaceholderContainer:before {
+    content: "";
+    flex: 0 0;
+    padding-top: calc(100%*var(--card-height-per-width, 1))
+  }
+
+  .CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelGames .GameThumbnailPlaceholderContainer>.GameThumbnailPlaceholderInner {
+    flex: 1 1 auto;
+    height: auto;
+    min-width: 0
+  }
+}
+
+.CustomGamePlaceContainer .CustomGamePlaceMosaic.CustomGamePlaceMosaicLandscape {
+  container-type: inline-size;
+  --custom-game-place-tile-width: calc(100cqw/7 - 1rem);
+  width: min(100%, (100dvh - 24.25rem)*2.1 + 7rem)
+}
+
+.CustomGamePlaceContainer .CustomGamePlaceMosaic.CustomGamePlaceMosaicLandscape .CustomGamePlaceRow,
+.CustomGamePlaceContainer .CustomGamePlaceMosaic.CustomGamePlaceMosaicLandscape .CustomGamePlaceUpper {
+  align-items: flex-start;
+  display: flex;
+  gap: var(--custom-game-place-panel-gap)
+}
+
+.CustomGamePlaceContainer .CustomGamePlaceMosaic.CustomGamePlaceMosaicLandscape .CustomGamePlaceMain {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: var(--custom-game-place-panel-gap)
+}
+
+.CustomGamePlaceContainer .CustomGamePlaceMosaic.CustomGamePlaceMosaicLandscape .CustomGamePlacePanel {
+  flex-shrink: 0
+}
+
+.CustomGamePlaceContainer .CustomGamePlaceMosaic.CustomGamePlaceMosaicLandscape .CustomGamePlacePanel .CustomGamePlacePanelTitle {
+  height: 2rem;
+  max-width: 100%;
+  overflow: hidden;
+  width: 100%
+}
+
+.CustomGamePlaceContainer .CustomGamePlaceMosaic.CustomGamePlaceMosaicLandscape.HolidayPlaceMosaic {
+  --custom-game-place-tile-width: calc(100cqw/7 - 1.14286rem);
+  width: min(100%, (100dvh - 19.5rem)*2.625 + 8rem)
+}
+
+.CustomGamePlaceContainer .CustomGamePlaceMosaic.CustomGamePlaceMosaicPortrait .CustomGamePlacePanel {
+  align-self: stretch
+}
+
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.GameEventPanel {
+  align-self: stretch;
+  flex: 0 1 24rem;
+  margin: 1rem 1rem 3rem 0;
+  min-width: 15rem;
+  position: relative;
+  z-index: 3
+}
+
+@media(orientation:portrait) {
+  .GameEventPanel {
+    flex-basis: 100%;
+    margin: 0 0 1rem
+  }
+}
+
+.GameEventPanel .GameEventPanelCard {
+  --boxArt: linear-gradient(160deg, #2a1b3f, #22283b);
+  --boxArtOrigin: padding-box;
+  --boxArtPosition: 0 0;
+  --boxArtSize: auto;
+  --boxArtRepeat: repeat;
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  left: 0;
+  padding: 1rem 1.25rem;
+  position: absolute;
+  right: 0;
+  text-align: left;
+  top: 0
+}
+
+.GameEventPanel .GameEventPanelCard:after {
+  content: "";
+  height: calc(var(--home-page-ad-clearance, 0px) + 3rem);
+  left: 0;
+  pointer-events: none;
+  position: absolute;
+  top: 100%;
+  width: 1px
+}
+
+@media(orientation:portrait) {
+  .GameEventPanel .GameEventPanelCard {
+    position: relative
+  }
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo {
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  min-width: 0
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelStatus {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: .9rem;
+  font-weight: 800;
+  gap: .75rem
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelStatus .GameEventPanelLive {
+  align-items: center;
+  background: linear-gradient(125deg, #cc7522, #ff922b);
+  display: flex;
+  gap: .4rem;
+  padding: .2rem .6rem;
+  text-transform: uppercase
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelStatus .GameEventPanelLive .GameEventPanelLiveDot {
+  animation: GameBadgeLivePulse 1.6s ease-in-out infinite;
+  background-color: #fff;
+  height: .45rem;
+  width: .45rem
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelStatus .GameEventPanelEndsIn {
+  align-items: center;
+  color: #d2d2d2;
+  display: flex;
+  gap: .5rem
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelTitle {
+  font-size: 1.4rem;
+  line-height: 1.1em;
+  margin: 0
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelDescription {
+  color: #d2d2d2;
+  font-size: .9rem;
+  line-height: 1.3em;
+  margin: 0
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize {
+  background-color: rgba(0, 0, 0, .25);
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  padding: .6rem
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary {
+  align-items: center;
+  display: flex;
+  gap: .75rem
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary .GameEventPanelPrizePreview {
+  flex-shrink: 0;
+  height: 3.25rem;
+  overflow: hidden;
+  position: relative;
+  width: 5.5rem
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary .GameEventPanelPrizePreview .PackBackground {
+  inset: 0;
+  position: absolute
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary .GameEventPanelPrizePreview .GameEventPanelPrizeImage {
+  height: 100%;
+  object-fit: contain;
+  width: 100%
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary .GameEventPanelPrizeText {
+  display: flex;
+  flex-direction: column;
+  gap: .15rem;
+  min-width: 0
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary .GameEventPanelPrizeText .GameEventPanelPrizeLabel {
+  color: #ff922b;
+  font-size: .75rem;
+  font-weight: 800;
+  text-transform: uppercase
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary .GameEventPanelPrizeText .GameEventPanelPrizeName {
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.2em
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals {
+  border-top: 1px solid hsla(0, 0%, 100%, .1);
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  padding-top: .5rem
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalsHeading {
+  font-size: .85rem;
+  font-weight: 800;
+  margin-bottom: .35rem
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow {
+  align-items: center;
+  display: flex;
+  gap: .6rem
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow .GameEventPanelGoalsOr {
+  color: #d2d2d2;
+  flex-shrink: 0;
+  font-size: .7rem;
+  font-weight: 800;
+  text-transform: uppercase
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow .GameEventPanelGoal {
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  font-size: .8rem;
+  gap: .25rem;
+  min-width: 0
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow .GameEventPanelGoal .GameEventPanelGoalLabel {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow .GameEventPanelGoal .GameEventPanelGoalBar {
+  background-color: hsla(0, 0%, 100%, .12);
+  height: 1.1rem;
+  overflow: hidden;
+  position: relative
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow .GameEventPanelGoal .GameEventPanelGoalBar .GameEventPanelGoalBarFill {
+  background: linear-gradient(90deg, #cc7522, #ff922b);
+  height: 100%;
+  transition: width .6s ease-out
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow .GameEventPanelGoal .GameEventPanelGoalBar .GameEventPanelGoalCount {
+  font-feature-settings: "tnum";
+  align-items: center;
+  display: flex;
+  font-size: .7rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  inset: 0;
+  justify-content: center;
+  line-height: 1;
+  position: absolute
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  min-width: 0
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelLeaderboardHeader {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  justify-content: space-between;
+  margin-bottom: .25rem
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelLeaderboardHeader .GameEventPanelLeaderboardTitle {
+  font-size: 1.1rem;
+  margin: 0
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelLeaderboardHeader .SegmentedToggle {
+  font-size: .8rem
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelLeaderboardHeader .SegmentedToggle .SegmentedToggleOption {
+  min-width: 0;
+  padding: .3em .7em
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelLeaderboardLoader {
+  display: flex;
+  font-size: 2rem;
+  justify-content: center;
+  padding: 1.5rem 0
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelLeaderboardMessage {
+  color: #d2d2d2;
+  font-size: .95rem;
+  min-height: 3rem
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRows {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  list-style: none;
+  margin: 0;
+  padding: 0
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow {
+  align-items: center;
+  background-color: hsla(0, 0%, 100%, .06);
+  display: flex;
+  gap: .6rem;
+  min-height: 2.6rem;
+  padding: .2rem .6rem;
+  position: relative
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow.GameEventPanelRowTop .GameEventPanelRank {
+  color: #ffb914
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow.GameEventPanelRowOwn {
+  background-color: rgba(255, 146, 43, .2);
+  box-shadow: inset 0 0 0 1px #ff922b
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow .GameEventPanelRank {
+  color: #d2d2d2;
+  flex-shrink: 0;
+  font-weight: 800;
+  width: 3.4rem
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow .GameEventPanelPlayer {
+  flex: 1 1;
+  font-weight: 800;
+  min-width: 0
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow .GameEventPanelGain {
+  animation: GameEventPanelGainFade 2.5s ease-out forwards;
+  color: #1dd06d;
+  font-size: .85rem;
+  font-weight: 800
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow .GameEventPanelScore {
+  color: #ffb347;
+  flex-shrink: 0;
+  font-weight: 800
+}
+
+.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelOwnRow {
+  margin-top: .3rem
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo {
+    display: contents
+  }
+
+  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo .GameEventPanelStatus,
+  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo .GameEventPanelTitle {
+    order: -2
+  }
+
+  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo .GameEventPanelTitle {
+    margin-top: -.4rem
+  }
+
+  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelLeaderboard {
+    order: -1
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo {
+    display: contents
+  }
+
+  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo .GameEventPanelStatus,
+  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo .GameEventPanelTitle {
+    order: -2
+  }
+
+  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo .GameEventPanelTitle {
+    margin-top: -.4rem
+  }
+
+  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelLeaderboard {
+    order: -1
+  }
+}
+
+@keyframes GameEventPanelGainFade {
+  0% {
+    opacity: 0;
+    transform: translateY(.4rem)
+  }
+
+  15% {
+    opacity: 1;
+    transform: translateY(0)
+  }
+
+  75% {
+    opacity: 1
+  }
+
+  to {
+    opacity: 0
+  }
+}
+
+.GameEventPanel.GameEventPanelInPlace {
+  box-sizing: border-box;
+  flex: none;
+  margin: 0 auto;
+  min-width: 0;
+  padding-inline: .5rem;
+  width: min(100%, 76rem)
+}
+
+.GameEventPanel.GameEventPanelInPlace .GameEventPanelCard {
+  grid-gap: 1rem 1.5rem;
+  align-items: start;
+  display: grid;
+  gap: 1rem 1.5rem;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  position: relative
+}
+
+.GameEventPanel.GameEventPanelInPlace .GameEventPanelCard:after {
+  display: none
+}
+
+@media(max-width:700px), (orientation:portrait) {
+  .GameEventPanel.GameEventPanelInPlace .GameEventPanelCard {
+    grid-template-columns: minmax(0, 1fr)
+  }
+}

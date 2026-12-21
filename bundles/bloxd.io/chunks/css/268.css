@@ -1,0 +1,168 @@
+.DevPhoneTestOverlay {
+  align-items: center;
+  background-color: #1d2540;
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  inset: 0;
+  justify-content: center;
+  overflow-y: auto;
+  padding: 2rem;
+  pointer-events: all;
+  position: fixed;
+  text-align: center;
+  z-index: 25
+}
+
+.DevPhoneTestOverlay .DevPhoneTestTitle {
+  font-size: 3rem;
+  margin: 0;
+  -webkit-user-select: none;
+  user-select: none
+}
+
+.DevPhoneTestOverlay .DevPhoneTestBody {
+  color: #f6f6f6;
+  font-size: 1.5rem;
+  margin: 0;
+  max-width: 40rem
+}
+
+.DevPhoneTestOverlay .DevPhoneTestQr {
+  height: min(20rem, 40vh);
+  width: min(20rem, 40vh)
+}
+
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.CopyTextRow {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  max-width: 100%
+}
+
+.CopyTextRow .CopyTextRowText {
+  background-color: #394980;
+  border-color: #1a2139 #6578ba #6578ba #1a2139;
+  border-style: solid;
+  border-width: .2rem;
+  font-size: 1rem;
+  margin-right: 1.5rem;
+  overflow-x: auto;
+  padding: .5rem;
+  -webkit-user-select: all;
+  user-select: all;
+  white-space: nowrap
+}
+
+.CopyTextRow .CopyTextRowButton {
+  flex-shrink: 0
+}
+
+@media(pointer:coarse) {
+  .CopyTextRow .CopyTextRowButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}

@@ -1,0 +1,1222 @@
+.InGameUi[data-replay-ui-active] .DamageFeedback,
+body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .DirectionalDamage,
+body.DamageFeedbackLowShown .InGameUi:not([data-replay-ui-active]) .LowHealthOutline {
+  display: none
+}
+
+.DamageFeedback {
+  display: contents;
+  pointer-events: none
+}
+
+.DamageFeedback .DamageFeedbackFlash,
+.DamageFeedback .DamageFeedbackLow {
+  inset: 0;
+  position: fixed
+}
+
+.DamageFeedback .DamageFeedbackShade {
+  inset: 0;
+  position: absolute
+}
+
+.DamageFeedback .DamageFeedbackLow {
+  opacity: 0;
+  transition: opacity .7s ease-out
+}
+
+.DamageFeedback .DamageFeedbackLow.Active .DamageFeedbackShade {
+  animation: DamageFeedbackHeartbeat 1.3s ease-out infinite
+}
+
+.DamageFeedback .DamageFeedbackLow.Critical .DamageFeedbackShade {
+  animation-duration: .85s
+}
+
+.DamageFeedback .DamageFeedbackShade {
+  background: radial-gradient(ellipse at 50% 50%, rgba(208, 44, 44, 0) 34%, rgba(208, 44, 44, .16) 46%, rgba(208, 44, 44, .34) 56%, rgba(116, 25, 25, .56) 72%, rgba(116, 25, 25, .76) 86%, rgba(46, 10, 10, .88) 100%)
+}
+
+.DamageFeedback .DamageFeedbackFlash {
+  opacity: 0
+}
+
+.DamageFeedback .DamageFeedbackFlash .DamageFeedbackFlashGlow {
+  background: radial-gradient(ellipse var(--glowRx) var(--glowRy) at var(--glowX) var(--glowY), rgba(208, 44, 44, .9) 0, rgba(208, 44, 44, .62) 18%, rgba(208, 44, 44, .3) 42%, rgba(208, 44, 44, .1) 70%, rgba(208, 44, 44, 0) 100%);
+  inset: 0;
+  position: absolute
+}
+
+.DamageFeedback .DamageFeedbackFlash .DamageFeedbackFlashGlow.Everywhere {
+  background: radial-gradient(ellipse at 50% 50%, rgba(208, 44, 44, 0) 55%, rgba(208, 44, 44, .3) 75%, rgba(208, 44, 44, .62) 90%, rgba(208, 44, 44, .9) 100%)
+}
+
+.DamageFeedback .DamageFeedbackArcs {
+  left: 50%;
+  position: fixed;
+  top: 50%
+}
+
+.DamageFeedback .DamageFeedbackArc {
+  height: 46vmin;
+  opacity: 0;
+  position: absolute;
+  translate: -50% -50%;
+  width: 46vmin
+}
+
+.DamageFeedback .DamageFeedbackArc .DamageFeedbackArcBand {
+  background: conic-gradient(from -34deg, rgba(231, 49, 49, 0) 0deg, rgba(231, 49, 49, .016) 2.8333333333deg, rgba(231, 49, 49, .064) 5.6666666667deg, rgba(231, 49, 49, .139) 8.5deg, rgba(231, 49, 49, .238) 11.3333333333deg, rgba(231, 49, 49, .352) 14.1666666667deg, rgba(231, 49, 49, .475) 17deg, rgba(231, 49, 49, .598) 19.8333333333deg, rgba(231, 49, 49, .713) 22.6666666667deg, rgba(231, 49, 49, .811) 25.5deg, rgba(231, 49, 49, .886) 28.3333333333deg, rgba(231, 49, 49, .934) 31.1666666667deg, rgba(231, 49, 49, .95) 34deg, rgba(231, 49, 49, .934) 36.8333333333deg, rgba(231, 49, 49, .886) 39.6666666667deg, rgba(231, 49, 49, .811) 42.5deg, rgba(231, 49, 49, .713) 45.3333333333deg, rgba(231, 49, 49, .598) 48.1666666667deg, rgba(231, 49, 49, .475) 51deg, rgba(231, 49, 49, .352) 53.8333333333deg, rgba(231, 49, 49, .238) 56.6666666667deg, rgba(231, 49, 49, .139) 59.5deg, rgba(231, 49, 49, .064) 62.3333333333deg, rgba(231, 49, 49, .016) 65.1666666667deg, rgba(231, 49, 49, 0) 68deg, transparent 0deg);
+  inset: 0;
+  -webkit-mask: radial-gradient(closest-side, transparent 92.8%, #000 94.2%, #000 98.6%, transparent 99.6%), url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2 1' preserveAspectRatio='none'%3E%3Cpath d='M0 0h2L1 1Z'/%3E%3C/svg%3E") 50% .92vmin/2.40064vmin 1.936vmin no-repeat;
+  mask: radial-gradient(closest-side, transparent 92.8%, #000 94.2%, #000 98.6%, transparent 99.6%), url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2 1' preserveAspectRatio='none'%3E%3Cpath d='M0 0h2L1 1Z'/%3E%3C/svg%3E") 50% .92vmin/2.40064vmin 1.936vmin no-repeat;
+  position: absolute
+}
+
+@keyframes DamageFeedbackHeartbeat {
+  0% {
+    opacity: .66
+  }
+
+  10% {
+    opacity: 1
+  }
+
+  20% {
+    opacity: .76
+  }
+
+  30% {
+    opacity: .94
+  }
+
+  55%,
+  to {
+    opacity: .66
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .DamageFeedback .DamageFeedbackLow.Active .DamageFeedbackShade {
+    animation: none
+  }
+}
+
+.MatchBoardOverlay .MatchBoard.ShootingBoardFfa {
+  width: min(34rem, 100%)
+}
+
+.MatchBoardOverlay .MatchBoard.ShootingBoardFfa .ShootingBoardPlace {
+  color: #adadad;
+  flex: none;
+  text-align: center;
+  width: 1.4em
+}
+
+.MatchBoardOverlay .MatchBoard.ShootingBoardFfa .ShootingBoardPlace.Place1 {
+  color: #ffb914
+}
+
+.MatchBoardOverlay .MatchBoard.ShootingBoardFfa .ShootingBoardPlace.Place2 {
+  color: #d2d2d2
+}
+
+.MatchBoardOverlay .MatchBoard.ShootingBoardFfa .ShootingBoardPlace.Place3 {
+  color: #ff922b
+}
+
+.MatchBoardOverlay .MatchBoard.ShootingBoardFfa tbody tr:not(.Mine) {
+  box-shadow: inset .3rem 0 0 var(--team)
+}
+
+.CubeWarfareScoreBarContainer {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+  left: 50%;
+  pointer-events: none;
+  position: absolute;
+  top: .5rem;
+  transform: translateX(-50%);
+  z-index: 6
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareScoreBar {
+  align-items: stretch;
+  display: flex
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareScoreBar>.Box {
+  --boxStripColour: #0b0f1a
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide {
+  --team: #a4a4a4;
+  align-items: center;
+  color: #fff;
+  display: flex;
+  gap: .6rem;
+  min-width: 8.5rem;
+  padding: calc(.1rem + .5px) .9rem calc(.4rem + .5px);
+  position: relative
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide.Left {
+  border-right-width: 0;
+  justify-content: flex-end
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide.Right {
+  border-left-width: 0
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide.Ffa.Mine,
+.CubeWarfareScoreBarContainer .CubeWarfareSide.Team-Blue,
+.CubeWarfareScoreBarContainer .CubeWarfareSide.Team-Red {
+  --boxBackground: color-mix(in srgb, var(--team) 70%, #171d33)
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareYouTag {
+  background-color: #fff;
+  color: #171d33;
+  font-size: max(.6rem, 8px);
+  font-weight: 900;
+  letter-spacing: .1em;
+  padding: 0 calc(.25rem - .1em) 0 .25rem;
+  position: absolute;
+  text-transform: uppercase;
+  top: 0;
+  transform: translateY(-50%)
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide.Left .CubeWarfareYouTag {
+  left: .4rem
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide.Right .CubeWarfareYouTag {
+  right: .4rem
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareHeads {
+  grid-gap: .15rem;
+  display: grid;
+  font-size: .7rem;
+  gap: .15rem;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(2, 1.05rem)
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareHeads .CubeWarfareHead {
+  display: block
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareHeads .CubeWarfareHead.Dead .ProfilePicture {
+  filter: grayscale(1) brightness(.6);
+  opacity: .7
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideText {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  min-width: 0
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideName {
+  display: flex;
+  font-size: max(.8rem, 9px);
+  font-weight: 800;
+  gap: .3rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  white-space: nowrap
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideName .CubeWarfareSideLabel {
+  margin-right: -.08em
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideName .CubeWarfareSideWho {
+  letter-spacing: 0;
+  max-width: 6rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-transform: none
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideScore {
+  font-feature-settings: "tnum";
+  font-size: 2.1rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 900;
+  line-height: 1
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareStrip {
+  background-color: var(--team);
+  bottom: 0;
+  height: .3rem;
+  left: 0;
+  position: absolute;
+  right: 0
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareStrip.Progress {
+  background-color: rgba(23, 29, 51, .6)
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareStrip i {
+  background-color: #fff;
+  inset: 0;
+  position: absolute;
+  transition: transform .3s ease-out
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide.Left .CubeWarfareStrip i {
+  transform-origin: right
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareSide.Right .CubeWarfareStrip i {
+  transform-origin: left
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareClock {
+  --boxBackground: #1d2540;
+  align-items: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 6.2rem;
+  padding: calc(.125rem + .5px) .9rem
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareClock .CubeWarfareClockTime {
+  font-feature-settings: "tnum";
+  font-size: 1.7rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 900;
+  line-height: 1
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareClock .CubeWarfareClockTime.Urgent {
+  color: #ffd572
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareClock .CubeWarfareClockLabel {
+  color: #d2d2d2;
+  font-size: max(.65rem, 8px);
+  font-weight: 800;
+  letter-spacing: .1em;
+  margin-right: -.1em;
+  margin-top: .15rem;
+  text-transform: uppercase;
+  white-space: nowrap
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareScoreLine {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  font-size: .9rem;
+  gap: .35rem;
+  padding: .15rem .55rem;
+  white-space: nowrap
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareScoreLine .CubeWarfareScoreLineItem {
+  height: 1.4rem;
+  width: 1.4rem
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareScoreLine .CubeWarfareScoreLineItem:first-child {
+  margin-left: -.35rem
+}
+
+.CubeWarfareScoreBarContainer .CubeWarfareScoreLine .CubeWarfareScoreLineItem:last-child {
+  margin-right: -.1rem
+}
+
+@supports(text-box:trim-both cap alphabetic) {
+  .CubeWarfareScoreBarContainer .CubeWarfareSide {
+    padding-bottom: calc(.75rem + .5px);
+    padding-top: calc(.45rem + .5px)
+  }
+
+  .CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareYouTag {
+    padding-bottom: .2rem;
+    padding-top: .2rem
+  }
+
+  .CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideText {
+    gap: .45rem
+  }
+
+  .CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideName .CubeWarfareSideWho {
+    margin: -.3em 0;
+    padding: .3em 0
+  }
+
+  .CubeWarfareScoreBarContainer .CubeWarfareClock .CubeWarfareClockLabel {
+    margin-top: .5rem
+  }
+
+  .CubeWarfareScoreBarContainer .CubeWarfareScoreLine {
+    min-height: 1.2rem
+  }
+
+  .CubeWarfareScoreBarContainer .CubeWarfareClockLabel,
+  .CubeWarfareScoreBarContainer .CubeWarfareClockTime,
+  .CubeWarfareScoreBarContainer .CubeWarfareScoreLine>:not(.CubeWarfareScoreLineItem),
+  .CubeWarfareScoreBarContainer .CubeWarfareSideLabel,
+  .CubeWarfareScoreBarContainer .CubeWarfareSideScore,
+  .CubeWarfareScoreBarContainer .CubeWarfareSideWho,
+  .CubeWarfareScoreBarContainer .CubeWarfareYouTag {
+    text-box: trim-both cap alphabetic
+  }
+}
+
+.CubeWarfarePerkColumn {
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+  margin-bottom: .75rem;
+  pointer-events: none
+}
+
+.CubeWarfarePerkColumn .CubeWarfarePerkPoints {
+  font-feature-settings: "tnum";
+  align-items: center;
+  display: flex;
+  font-size: 1.05rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 900;
+  gap: .3rem
+}
+
+.CubeWarfarePerkColumn .CubeWarfarePerk {
+  align-items: center;
+  display: flex;
+  gap: .45rem
+}
+
+.CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkTile {
+  color: #adadad;
+  display: grid;
+  flex: none;
+  font-size: 1.25rem;
+  height: 2.6rem;
+  overflow: hidden;
+  place-items: center;
+  position: relative;
+  width: 2.6rem
+}
+
+.CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkTile .CubeWarfarePerkFill {
+  background-color: rgba(63, 210, 242, .45);
+  inset: 0;
+  position: absolute;
+  transform-origin: bottom;
+  transition: transform .3s ease-out
+}
+
+.CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkTile svg {
+  position: relative
+}
+
+.CubeWarfarePerkColumn .CubeWarfarePerk.Next .CubeWarfarePerkTile {
+  color: #fff
+}
+
+.CubeWarfarePerkColumn .CubeWarfarePerk.Reached .CubeWarfarePerkTile {
+  --boxEdgeColour: #fff;
+  --boxBackground: #ffb914;
+  color: #171d33
+}
+
+.CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkText {
+  display: flex;
+  flex-direction: column;
+  font-size: .85rem;
+  line-height: 1.15;
+  white-space: nowrap
+}
+
+.CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkText small {
+  color: #d2d2d2;
+  font-size: max(.75rem, 9px)
+}
+
+.CubeWarfarePerkColumnTouch {
+  bottom: calc(var(--hud-inset-bottom) + 40px);
+  left: calc(var(--hud-inset-left) + .5rem);
+  pointer-events: none;
+  position: fixed;
+  z-index: 2
+}
+
+.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn {
+  gap: .2rem;
+  margin: 0
+}
+
+.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn .CubeWarfarePerkPoints {
+  font-size: max(.9rem, 10px)
+}
+
+.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn .CubeWarfarePerk {
+  align-items: flex-start;
+  flex-direction: column;
+  gap: .1rem
+}
+
+.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkTile {
+  font-size: 1.05rem;
+  height: 2.2rem;
+  width: 2.2rem
+}
+
+.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkText {
+  display: none
+}
+
+.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn .CubeWarfarePerk.Next .CubeWarfarePerkText {
+  display: flex
+}
+
+.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn .CubeWarfarePerk.Next .CubeWarfarePerkText .CubeWarfarePerkName {
+  display: none
+}
+
+.CubeWarfareKillPop {
+  align-items: center;
+  animation: CubeWarfarePop .35s cubic-bezier(.2, .8, .2, 1.2) both;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: .2rem
+}
+
+.CubeWarfareKillPop .CubeWarfareMultiKill {
+  color: #ffd572;
+  font-size: 1rem;
+  font-weight: 900;
+  letter-spacing: .06em;
+  text-transform: uppercase
+}
+
+.CubeWarfareKillPop .CubeWarfareKillLine {
+  align-items: center;
+  display: flex;
+  font-size: 1.35rem;
+  font-weight: 900;
+  gap: .5rem;
+  padding: .25rem .9rem;
+  white-space: nowrap
+}
+
+.CubeWarfareKillPop .CubeWarfareKillLine .CubeWarfareKillTag {
+  color: #f39898;
+  font-size: max(.8rem, 9px);
+  letter-spacing: .1em;
+  text-transform: uppercase
+}
+
+.CubeWarfareKillPop .CubeWarfareKillLine .CubeWarfareKillName {
+  max-width: 18rem;
+  overflow: hidden;
+  text-overflow: ellipsis
+}
+
+.CubeWarfareKillPop .CubeWarfareKillRewards {
+  display: flex;
+  gap: .4rem
+}
+
+.CubeWarfareKillPop .CubeWarfareKillRewards .CubeWarfareReward {
+  align-items: center;
+  display: flex;
+  font-size: 1rem;
+  font-weight: 900;
+  gap: .3rem;
+  padding: .1rem .5rem
+}
+
+.CubeWarfareKillPop .CubeWarfareKillRewards .CubeWarfareReward.Gold {
+  color: #ffd572
+}
+
+.CubeWarfareKillPop .CubeWarfareKillRewards .CubeWarfareReward.Headshot {
+  color: #3fd2f2
+}
+
+.CubeWarfareTierBanner {
+  --boxEdgeColour: #ffb914;
+  align-items: center;
+  animation: CubeWarfarePop .4s cubic-bezier(.2, .8, .2, 1.2) both;
+  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour);
+  color: #fff;
+  display: flex;
+  gap: .7rem;
+  padding: .45rem 1rem .45rem .5rem;
+  white-space: nowrap
+}
+
+.CubeWarfareTierBanner .CubeWarfareTierIcon {
+  --boxBackground: #ffb914;
+  color: #171d33;
+  display: grid;
+  font-size: 1.4rem;
+  height: 2.6rem;
+  place-items: center;
+  width: 2.6rem
+}
+
+.CubeWarfareTierBanner .CubeWarfareTierTitle {
+  color: #ffd572;
+  font-size: max(.75rem, 9px);
+  font-weight: 900;
+  letter-spacing: .1em;
+  text-transform: uppercase
+}
+
+.CubeWarfareTierBanner .CubeWarfareTierPerk {
+  font-size: 1.2rem;
+  font-weight: 900
+}
+
+@keyframes CubeWarfarePop {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  60% {
+    opacity: 1;
+    transform: scale(1.08)
+  }
+
+  to {
+    transform: scale(1)
+  }
+}
+
+.CubeWarfareWallet {
+  font-feature-settings: "tnum";
+  align-items: center;
+  color: #fff;
+  display: flex;
+  font-size: 1.2rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 900;
+  gap: .35rem;
+  height: 2.5rem;
+  padding: 0 .6rem;
+  pointer-events: none
+}
+
+.CubeWarfareWallet.Bump {
+  animation: CubeWarfareBump .5s ease-out
+}
+
+@keyframes CubeWarfareBump {
+  30% {
+    color: #ffd572;
+    transform: scale(1.15)
+  }
+}
+
+.CubeWarfareProtection {
+  --boxEdgeColour: #3fd2f2;
+  align-items: center;
+  color: #fff;
+  display: flex;
+  gap: .8rem;
+  overflow: hidden;
+  padding: .6rem 1.2rem .8rem .9rem;
+  pointer-events: none;
+  position: relative;
+  white-space: nowrap
+}
+
+.CubeWarfareProtection .CubeWarfareProtectionIcon {
+  color: #3fd2f2;
+  font-size: 2.2rem
+}
+
+.CubeWarfareProtection .CubeWarfareProtectionText {
+  display: flex;
+  flex-direction: column;
+  font-size: 1.5rem;
+  font-weight: 900;
+  line-height: 1.15
+}
+
+.CubeWarfareProtection .CubeWarfareProtectionText small {
+  color: #d2d2d2;
+  font-size: max(.9rem, 9px);
+  font-weight: 700
+}
+
+.CubeWarfareProtection .CubeWarfareProtectionDrain {
+  animation: CubeWarfareDrain var(--cubeWarfareDrainMs) linear both;
+  background-color: #3fd2f2;
+  bottom: 0;
+  height: .3rem;
+  left: 0;
+  position: absolute;
+  right: 0;
+  transform-origin: left
+}
+
+.CubeWarfareProtectionEdge {
+  animation: CubeWarfareEdgePulse 1.2s ease-in-out infinite;
+  box-shadow: inset 0 0 0 .3rem rgba(63, 210, 242, .7), inset 0 0 3rem rgba(63, 210, 242, .35);
+  inset: 0;
+  pointer-events: none;
+  position: fixed;
+  z-index: -1
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .CubeWarfareProtectionEdge {
+    animation: none
+  }
+}
+
+@keyframes CubeWarfareDrain {
+  0% {
+    transform: scaleX(1)
+  }
+
+  to {
+    transform: scaleX(0)
+  }
+}
+
+@keyframes CubeWarfareEdgePulse {
+  50% {
+    opacity: .55
+  }
+}
+
+.CubeWarfareAmmo {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  gap: .6rem;
+  height: 2.5rem;
+  margin-left: var(--hotbar-keys-reach, 0);
+  margin-right: auto;
+  order: -1;
+  padding: 0 .7rem;
+  pointer-events: none
+}
+
+.CubeWarfareAmmo .CubeWarfareAmmoMag {
+  font-feature-settings: "tnum";
+  font-size: 1.7rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 900;
+  line-height: 1
+}
+
+.CubeWarfareAmmo .CubeWarfareAmmoClip {
+  color: #d2d2d2;
+  font-size: 1rem
+}
+
+.CubeWarfareAmmo.Low .CubeWarfareAmmoMag {
+  color: #f39898
+}
+
+.CubeWarfareAmmo .CubeWarfareAmmoReloading {
+  display: flex;
+  flex-direction: column;
+  font-size: 1rem;
+  gap: .2rem;
+  position: relative;
+  white-space: nowrap
+}
+
+.CubeWarfareAmmo .CubeWarfareAmmoReloading .CubeWarfareAmmoReloadBar {
+  animation: CubeWarfareReload var(--cubeWarfareReloadMs) linear both;
+  background-color: #fff;
+  display: block;
+  height: .3rem;
+  transform-origin: left
+}
+
+.CubeWarfareAmmo .CubeWarfareAmmoGun {
+  height: 1.8rem;
+  width: 3.4rem
+}
+
+html.TouchHotbar .CubeWarfareAmmo .CubeWarfareAmmoGun {
+  display: none
+}
+
+.CubeWarfareAmmo .CubeWarfareAmmoKey {
+  font-size: .8rem
+}
+
+@keyframes CubeWarfareReload {
+  0% {
+    transform: scaleX(0)
+  }
+
+  to {
+    transform: scaleX(1)
+  }
+}
+
+.CubeWarfareCoin {
+  color: #ffb914
+}
+
+body.CubeWarfareUi .DamageFeedback .DamageFeedbackArcs {
+  z-index: 7
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed {
+  align-items: flex-end;
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  margin-top: var(--clientGameKillfeedOffset, .3rem)
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper {
+  --boxBackground: rgba(40, 51, 90, .85);
+  --boxArt: none;
+  font-weight: 800;
+  gap: .45rem;
+  margin: 0;
+  padding: .25rem .55rem;
+  white-space: nowrap
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper.Local {
+  --boxEdgeColour: #ffb914;
+  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour)
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName,
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName {
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName {
+  color: color-mix(in srgb, var(--killfeedKillerColour, #fff) 65%, #fff)
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName {
+  color: color-mix(in srgb, var(--killfeedDeadColour, #fff) 65%, #fff)
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillstreak {
+  background-color: #ffb914;
+  color: #171d33;
+  font-size: .7em;
+  font-weight: 900;
+  padding: 0 .25rem;
+  text-shadow: none
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedItem {
+  margin: 0
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper {
+  font-size: 1rem
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName,
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName {
+  max-width: 8rem
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedItem {
+  height: 1.5rem;
+  width: 1.5rem
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedItem.Gun {
+  width: 3.2rem
+}
+
+body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedHeadshotIcon {
+  color: #ffd572;
+  font-size: .95rem
+}
+
+body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName,
+body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName {
+  color: #fff
+}
+
+body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName:before,
+body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName:before {
+  border: 1px solid #101010;
+  content: "";
+  display: inline-block;
+  height: .7em;
+  margin-right: .35rem;
+  width: .7em
+}
+
+body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName:before {
+  background-color: var(--killfeedKillerColour)
+}
+
+body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName:before {
+  background-color: var(--killfeedDeadColour)
+}
+
+.ShootingDeathCard .MatchDeathDetail .ShootingDeathGun {
+  display: grid;
+  height: 1.6rem;
+  place-items: center;
+  width: 1.6rem
+}
+
+.ShootingDeathCard .MatchDeathDetail .ShootingDeathGun .ItemTwoDRepresentation {
+  height: 100%;
+  width: 100%
+}
+
+.ShootingDeathCard .MatchDeathDetail .ShootingDeathHeadshot {
+  color: #ffd572
+}
+
+.ShootingDeathCard .ShootingDeathLife {
+  display: flex;
+  gap: .4rem
+}
+
+.ShootingDeathCard .ShootingDeathLife .MatchStat {
+  flex: 1 1
+}
+
+.ShootingDeathCard .ShootingDeathLife .MatchStat b {
+  font-size: 1.3rem
+}
+
+.ShootingDeathCard .ShootingDeathActions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem .8rem
+}
+
+.ShootingDeathCard .ShootingDeathActions .ShootingDeathLoadout {
+  flex: none;
+  font-size: 1.15rem;
+  min-height: 44px
+}
+
+.ShootingDeathCard .ShootingDeathActions .ShootingDeathLoadout .ShootingDeathLoadoutText {
+  align-items: center;
+  display: flex;
+  gap: .5em
+}
+
+.ShootingDeathCard .ShootingDeathActions .ShootingDeathStatus {
+  flex: 1 1 10rem;
+  font-size: 1.4rem;
+  text-align: center
+}
+
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.ShootingResults {
+  --result: #ffb914;
+  align-items: center;
+  animation: fadeIn .25s ease-out both;
+  background: rgba(23, 29, 51, .85);
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  inset: 0;
+  justify-content: center;
+  padding: max(var(--notchTop), 1rem) 1rem max(var(--notchBottom), 1rem);
+  pointer-events: none;
+  position: fixed;
+  z-index: 7
+}
+
+.ShootingResults.Lost {
+  --result: #ee6f6f
+}
+
+.ShootingResults .ShootingResultsScore {
+  align-items: center;
+  display: flex;
+  font-size: 1.3rem;
+  gap: .8rem
+}
+
+.ShootingResults .ShootingResultsScore b {
+  color: var(--team);
+  font-size: 2.2rem
+}
+
+.ShootingResults .ShootingResultsScore .ShootingResultsDash,
+.ShootingResults .ShootingResultsScore .ShootingResultsTeam {
+  color: #d2d2d2
+}
+
+.ShootingResults .ShootingResultsWhy {
+  color: #d2d2d2;
+  font-size: .95rem;
+  margin-top: -.6rem
+}
+
+.ShootingResults .ShootingResultsPodium {
+  align-items: flex-end;
+  display: flex;
+  gap: .7rem;
+  margin-top: 1rem
+}
+
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard {
+  --place: #d2d2d2;
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  padding: .7rem .6rem .6rem;
+  position: relative;
+  width: min(11rem, 28vw)
+}
+
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Place1 {
+  --place: #ffb914;
+  padding-top: 1.2rem
+}
+
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Place3 {
+  --place: #ff922b
+}
+
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Mine {
+  --boxBackground: #2e3a66;
+  outline: 2px solid #ffb914;
+  outline-offset: -2px
+}
+
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumCrown {
+  color: #ffb914;
+  filter: drop-shadow(0 0 .08rem rgba(0, 0, 0, .7));
+  font-size: 1.8rem;
+  position: absolute;
+  top: -1.4rem
+}
+
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumHead {
+  font-size: 2.4rem;
+  isolation: isolate;
+  margin-bottom: .3em
+}
+
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Place1 .ShootingPodiumHead {
+  font-size: 3rem
+}
+
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumPlace {
+  color: var(--place);
+  font-size: .8rem;
+  letter-spacing: .1em;
+  position: relative;
+  text-transform: uppercase
+}
+
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumName {
+  font-size: 1.05rem;
+  max-width: 100%;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Team .ShootingPodiumName {
+  color: var(--team)
+}
+
+.ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumStats {
+  color: #d2d2d2;
+  font-size: .85rem
+}
+
+.ShootingResults .ShootingResultsYou {
+  display: flex;
+  gap: .4rem
+}
+
+.ShootingResults .ShootingResultsYou .MatchStat {
+  min-width: 6.5rem;
+  padding: .4rem .6rem
+}
+
+.ShootingResults .ShootingResultsYou .MatchStat b {
+  font-size: 1.4rem
+}
+
+.ShootingResults .ShootingResultsNext {
+  align-items: center;
+  color: #d2d2d2;
+  display: flex;
+  font-size: 1rem;
+  gap: .6rem
+}
+
+.ShootingResults .ShootingResultsNext .ShootingResultsBar {
+  background: #171d33;
+  height: .4rem;
+  position: relative;
+  width: 10rem
+}
+
+.ShootingResults .ShootingResultsNext .ShootingResultsBar i {
+  animation: ShootingResultsDrain var(--lobbyMs) linear calc(var(--lobbyElapsedMs)*-1) both;
+  background: #f6f6f6;
+  inset: 0;
+  position: absolute;
+  transform-origin: left
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .ShootingResults {
+    gap: .6rem
+  }
+
+  .ShootingResults .ShootingResultsPodium {
+    margin-top: .6rem
+  }
+
+  .ShootingResults .ShootingResultsPodium .ShootingPodiumCard {
+    padding: .5rem .4rem .4rem
+  }
+
+  .ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumHead {
+    font-size: 1.8rem
+  }
+
+  .ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Place1 .ShootingPodiumHead {
+    font-size: 2.2rem
+  }
+}
+
+@keyframes ShootingResultsDrain {
+  0% {
+    transform: scaleX(1)
+  }
+
+  to {
+    transform: scaleX(0)
+  }
+}

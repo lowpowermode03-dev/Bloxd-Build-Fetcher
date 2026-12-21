@@ -1,0 +1,521 @@
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.MetaInventoryItemArt {
+  align-items: center;
+  background-color: #2e3a66;
+  display: flex;
+  flex-shrink: 0;
+  font-size: 2.6rem;
+  height: 4.5rem;
+  justify-content: center;
+  position: relative;
+  width: 4.5rem
+}
+
+.MetaInventoryItemArt .MetaInventoryItemArtPicture {
+  height: 85%;
+  object-fit: contain;
+  width: 85%
+}
+
+.MetaInventoryItemArt .SeasonPassRewardIcon {
+  align-items: center;
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  width: 100%
+}
+
+.MetaInventoryItemArt .MetaInventoryItemCount {
+  background-color: #2e3a66;
+  border: 1px solid #101010;
+  bottom: -.4rem;
+  font-size: .95rem;
+  line-height: 1.4;
+  padding: 0 .3rem;
+  position: absolute;
+  right: -.4rem
+}
+
+.MetaInventoryPage {
+  animation-duration: .3s;
+  animation-duration: .2s;
+  animation-fill-mode: backwards;
+  animation-iteration-count: 1;
+  animation-name: fadeIn;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  isolation: isolate;
+  min-height: 100%
+}
+
+.MetaInventoryPage .MetaInventoryPageBackground {
+  background-color: #1d2540;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  position: absolute;
+  z-index: -1
+}
+
+.MetaInventoryPage .MetaInventoryPageBackground .MetaInventoryPageBackgroundTexture {
+  -ms-interpolation-mode: nearest-neighbor;
+  background-position: 50%;
+  background-size: 8rem;
+  filter: brightness(.6);
+  image-rendering: optimizeSpeed;
+  image-rendering: -o-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: optimize-contrast;
+  inset: 0;
+  position: absolute
+}
+
+.MetaInventoryPage .MetaInventoryPageHeader {
+  align-items: center;
+  display: flex;
+  padding: .6rem .75rem
+}
+
+.MetaInventoryPage .MetaInventoryPageHeader .BackButton {
+  font-size: 1.5rem;
+  padding-left: .3rem;
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .MetaInventoryPage .MetaInventoryPageHeader .BackButton:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.MetaInventoryPage .MetaInventoryPageBody {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 0 1.5rem 2rem;
+  width: 100%
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .MetaInventoryPage .MetaInventoryPageBody {
+    padding: 0 .75rem 1.5rem
+  }
+}
+
+.MetaInventoryPage .MetaInventoryPageBody .MetaInventoryPageTitle {
+  align-items: center;
+  display: flex;
+  font-size: 2rem;
+  font-weight: inherit;
+  gap: .6rem;
+  margin: 0
+}
+
+.MetaInventoryPage .MetaInventoryPageMessage {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 2rem;
+  gap: .75rem;
+  justify-content: center;
+  min-height: 50vh;
+  text-align: center
+}
+
+.MetaInventoryPage .MetaInventoryPageMessage .svg-inline--fa {
+  color: #ffb914;
+  font-size: 3rem
+}
+
+.MetaInventoryPage .MetaInventoryPageMessage .MetaInventoryPageEmptyIcon {
+  height: 6rem;
+  width: 6rem
+}
+
+.MetaInventoryPage .MetaInventoryPageMessage .MetaInventoryPageMessageText {
+  font-size: 1.25rem
+}
+
+.MetaInventoryPage .MetaInventoryPageMessage .MetaInventoryPageMessageNote {
+  color: #d2d2d2;
+  font-size: 1.1rem;
+  max-width: 30rem
+}
+
+.MetaInventoryPage .MetaInventorySections {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem
+}
+
+.MetaInventoryPage .MetaInventorySection {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem
+}
+
+.MetaInventoryPage .MetaInventorySection .MetaInventorySectionTitle {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 1.25rem;
+  gap: .25rem 1rem;
+  margin: 0
+}
+
+.MetaInventoryPage .MetaInventorySection .MetaInventorySectionTitle .MetaInventorySectionNote {
+  color: #1dd06d;
+  font-size: 1rem
+}
+
+.MetaInventoryPage .MetaInventorySection .MetaInventoryGrid {
+  grid-gap: 1rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr))
+}
+
+.MetaInventoryItem {
+  align-items: center;
+  background-color: #394980;
+  border: 2px solid #101010;
+  display: flex;
+  gap: 1.2rem;
+  padding: 1rem
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .MetaInventoryItem {
+    flex-wrap: wrap
+  }
+}
+
+.MetaInventoryItem {
+  cursor: pointer;
+  position: relative
+}
+
+.MetaInventoryItem .MetaInventoryItemNew {
+  background: linear-gradient(125deg, #14924c, #1dd06d);
+  font-size: .95rem;
+  font-weight: 700;
+  left: -.6rem;
+  padding: .05rem .5rem;
+  position: absolute;
+  top: -.6rem;
+  white-space: nowrap;
+  z-index: 1
+}
+
+.MetaInventoryItem .MetaInventoryItemText {
+  display: flex;
+  flex: 1 1 8rem;
+  flex-direction: column;
+  gap: .2rem;
+  min-width: 0;
+  overflow-wrap: anywhere
+}
+
+.MetaInventoryItem .MetaInventoryItemText .MetaInventoryItemTitle {
+  font-size: 1.4rem
+}
+
+.MetaInventoryItem .MetaInventoryItemActionSlot {
+  display: flex;
+  flex-shrink: 0
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .MetaInventoryItem .MetaInventoryItemActionSlot {
+    margin-left: auto
+  }
+}
+
+.MetaInventoryItem .MetaInventoryItemAction {
+  font-size: 1.2rem
+}
+
+.MetaInventoryItemDetail {
+  color: #d2d2d2;
+  font-size: 1.1rem
+}
+
+.MetaInventoryProfileRow {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  max-width: 50rem
+}
+
+.MetaInventoryProfileRow .MetaInventoryProfileRowTitle {
+  align-items: center;
+  display: flex;
+  font-size: 1.25rem;
+  gap: .5rem;
+  margin: 0
+}
+
+.MetaInventoryProfileRow .MetaInventoryProfileRowLink {
+  --boxEdgeWidth: 1px;
+  --boxRimWidth: 0.15rem;
+  --boxStripDepth: calc(0.25rem - 1px);
+  --boxLift: 0.15rem;
+  --boxSink: min(0.15rem, var(--boxStripDepth));
+  --boxEdgeColour: #101010;
+  --boxRimColour: hsla(0, 0%, 96%, .12);
+  --boxStripColour: #1d2540;
+  --boxOffset: 0px;
+  --boxStripOffset: initial;
+  --boxArt: none;
+  --boxArtOrigin: padding-box;
+  --boxArtPosition: 0 0;
+  --boxArtSize: auto;
+  --boxArtRepeat: repeat;
+  align-items: center;
+  background-color: rgba(23, 29, 51, .92);
+  background-image: linear-gradient(var(--boxStripColour), var(--boxStripColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), var(--boxArt);
+  background-origin: padding-box, padding-box, padding-box, padding-box, padding-box, var(--boxArtOrigin);
+  background-position: left 0 bottom calc(var(--boxStripOffset, var(--boxOffset)) - var(--boxStripDepth)), left calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), left calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), right calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), left calc(var(--boxEdgeWidth)*-1) bottom calc((var(--boxStripDepth) + var(--boxEdgeWidth))*-1), var(--boxArtPosition);
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, var(--boxArtRepeat);
+  background-size: 100% calc(var(--boxStripDepth) - var(--boxStripOffset, var(--boxOffset))), calc(100% + var(--boxEdgeWidth)*2) var(--boxEdgeWidth), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), calc(100% + var(--boxEdgeWidth)*2) calc(var(--boxStripDepth) + var(--boxEdgeWidth)), var(--boxArtSize);
+  border: var(--boxEdgeWidth) solid transparent;
+  border-bottom-width: calc(var(--boxStripDepth) + var(--boxEdgeWidth));
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour);
+  color: #fff;
+  display: flex;
+  gap: 1rem;
+  padding: .6rem 1rem .6rem .6rem;
+  text-decoration: none;
+  transition: transform .1s
+}
+
+@media(hover:hover) {
+  .MetaInventoryProfileRow .MetaInventoryProfileRowLink:hover {
+    transform: scale(1.02)
+  }
+}
+
+.MetaInventoryProfileRow .MetaInventoryProfileRowLink.pad-focused {
+  transform: scale(1.02)
+}
+
+@media(hover:none) {
+  .MetaInventoryProfileRow .MetaInventoryProfileRowLink:active {
+    transform: scale(1.02)
+  }
+}
+
+.MetaInventoryProfileRow .MetaInventoryProfileRowLink[data-pressing] {
+  transform: scale(.98);
+  transition: none
+}
+
+.MetaInventoryProfileRow .MetaInventoryProfileRowLink .MetaInventoryProfileRowItems {
+  box-sizing: content-box;
+  display: flex;
+  flex: 1 1;
+  flex-wrap: wrap;
+  gap: .75rem;
+  height: 3.5rem;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0 .4rem .4rem 0
+}
+
+.MetaInventoryProfileRow .MetaInventoryProfileRowLink .MetaInventoryProfileRowItems .MetaInventoryItemArt {
+  font-size: 2rem;
+  height: 3.5rem;
+  width: 3.5rem
+}
+
+.MetaInventoryProfileRow .MetaInventoryProfileRowLink .MetaInventoryProfileRowMore {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  font-size: 1.1rem;
+  gap: .5rem
+}
+
+.MetaInventoryProfileRow .MetaInventoryProfileRowLink .MetaInventoryProfileRowMore .MetaInventoryProfileRowNew {
+  background: linear-gradient(125deg, #14924c, #1dd06d);
+  font-size: .95rem;
+  font-weight: 700;
+  padding: .05rem .5rem;
+  white-space: nowrap
+}
+
+.MetaInventoryGiftPopup {
+  display: flex;
+  flex-direction: column;
+  font-size: 1.25rem;
+  gap: .75rem;
+  min-width: min(80vw, 26rem);
+  white-space: normal
+}
+
+.MetaInventoryGiftPopup .MetaInventoryGiftPopupHead {
+  align-items: center;
+  display: flex;
+  gap: 1rem;
+  padding-right: 3rem
+}
+
+.MetaInventoryGiftPopup .MetaInventoryGiftPopupHead .PromptGenericPopupTitle {
+  font-size: 1.5rem;
+  padding-bottom: .2rem
+}
+
+.MetaInventoryGiftPopup .MetaInventoryGiftPopupName {
+  align-items: center;
+  display: flex;
+  gap: .5rem
+}
+
+.MetaInventoryGiftPopup .MetaInventoryGiftPopupName .MetaInventoryGiftPopupInput {
+  flex: 1 1;
+  min-width: 0
+}
+
+.MetaInventoryGiftPopup .MetaInventoryGiftPopupError {
+  color: #f39898;
+  font-size: 1.1rem
+}
+
+.MetaInventoryOwnedTag {
+  align-items: center;
+  background: #2e80ee;
+  color: #fff;
+  display: inline-flex;
+  font-size: .75rem;
+  gap: .25rem;
+  padding: .05rem .35rem;
+  white-space: nowrap
+}
+
+.MetaInventoryAddedLine,
+.MetaInventoryOwnedLine {
+  align-items: center;
+  color: #82b3f5;
+  display: flex;
+  font-size: .9rem;
+  gap: .4rem
+}
+
+.MetaInventoryTutorialText {
+  align-items: flex-start;
+  display: flex;
+  gap: .5rem
+}
+
+.MetaInventoryTutorialText .ItemsIcon {
+  height: 1.5rem;
+  width: 1.5rem
+}
+
+.MetaInventoryTutorialIcon {
+  height: 4rem;
+  margin: 0 auto;
+  width: 4rem
+}
