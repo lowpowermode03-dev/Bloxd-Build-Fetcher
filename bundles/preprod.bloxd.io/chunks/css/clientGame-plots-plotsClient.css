@@ -1,0 +1,1351 @@
+.PlotsJournalButtonContainer {
+  align-items: center;
+  display: flex;
+  flex-grow: 1;
+  justify-content: flex-end;
+  min-height: 0;
+  pointer-events: none
+}
+
+.PlotsJournalButton {
+  align-items: center;
+  background: none;
+  background: rgba(40, 51, 90, .85);
+  border: 1px solid #101010;
+  border-left: .35rem solid #ffb914;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: content-box;
+  box-sizing: border-box;
+  color: inherit;
+  color: #ffce5b;
+  cursor: pointer;
+  display: flex;
+  font: inherit;
+  font-size: max(1.3rem, 12px);
+  gap: .5rem;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0 .5rem 0 0;
+  min-height: 44px;
+  padding: .3rem .8rem .3rem .5rem;
+  pointer-events: auto;
+  position: relative;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(hover:hover) {
+  .PlotsJournalButton:hover {
+    background: #394980
+  }
+}
+
+.PlotsJournalButton.pad-focused {
+  background: #394980
+}
+
+@media(hover:none) {
+  .PlotsJournalButton:active {
+    background: #394980
+  }
+}
+
+.PlotsJournalButton .PlotsJournalButtonIcon {
+  height: max(2.6rem, 24px);
+  position: relative;
+  width: max(2.6rem, 24px)
+}
+
+.PlotsJournalButton .PlotsJournalButtonKey {
+  display: inline-flex;
+  font-size: .8em
+}
+
+.PlotsJournalButton .PlotsJournalButtonHand {
+  font-size: 24px
+}
+
+.PlotsJournalButton.Touch {
+  flex-direction: column;
+  gap: .3rem;
+  justify-content: center;
+  min-height: 88px;
+  min-width: max(7rem, 64px);
+  padding: .6rem .8rem
+}
+
+.PlotsJournalButton.Touch .PlotsJournalButtonIcon {
+  height: max(3.6rem, 32px);
+  width: max(3.6rem, 32px)
+}
+
+.tooltip-container.TutorialStep {
+  display: flex;
+  flex-direction: column;
+  font-size: 1rem;
+  gap: .6rem;
+  max-width: 18rem;
+  padding: .6rem .75rem
+}
+
+.tooltip-container.TutorialStep .TutorialStepText {
+  text-align: center
+}
+
+.tooltip-container.TutorialStep .TutorialStepText .TutorialStepList {
+  margin: .4rem 0;
+  padding-left: 1.4rem;
+  text-align: left
+}
+
+.tooltip-container.TutorialStep .TutorialStepText p {
+  margin: 0 0 .4rem
+}
+
+.tooltip-container.TutorialStep .TutorialStepText p:last-child {
+  margin-bottom: 0
+}
+
+.tooltip-container.TutorialStep .TutorialStepButtons {
+  display: flex;
+  gap: .5rem;
+  justify-content: center
+}
+
+.tooltip-container.TutorialStep .TutorialStepButtons .TutorialStepButton {
+  font-size: .9rem
+}
+
+.tooltip-container.TutorialStep .TutorialStepButtons .TutorialStepButton .ButtonBody {
+  padding: .35rem .8rem
+}
+
+.TutorialCentreBackdrop,
+.TutorialSpotlightBackdrop {
+  background-color: rgba(23, 29, 51, .6);
+  position: fixed;
+  z-index: 3999
+}
+
+.TutorialCentreBackdrop {
+  align-items: center;
+  display: flex;
+  inset: 0;
+  justify-content: center
+}
+
+.TutorialCentreBackdrop .tooltip-container.TutorialStep.TutorialCentreStep {
+  box-sizing: border-box;
+  font-size: 1.3rem;
+  gap: 1rem;
+  max-height: 90vh;
+  max-width: none;
+  overflow-y: auto;
+  padding: 1.25rem 1.5rem;
+  width: min(32rem, 90vw)
+}
+
+.TutorialCentreBackdrop .tooltip-container.TutorialStep.TutorialCentreStep .TutorialStepButtons .TutorialStepButton {
+  font-size: 1.1rem
+}
+
+.TutorialCentreBackdrop .tooltip-container.TutorialStep.TutorialCentreStep .TutorialStepButtons .TutorialStepButton .ButtonBody {
+  padding: .5rem 1.2rem
+}
+
+.PlotsGuideSkipButton {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(pointer:coarse) {
+  .PlotsGuideSkipButton:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.PlotsGuideSkipButton {
+  color: #d2d2d2;
+  cursor: pointer;
+  font-size: max(1.1rem, 12px);
+  font-weight: 700;
+  text-decoration: underline
+}
+
+@media(hover:hover) {
+  .PlotsGuideSkipButton:hover {
+    color: #fff
+  }
+}
+
+.PlotsGuideSkipButton.pad-focused {
+  color: #fff
+}
+
+@media(hover:none) {
+  .PlotsGuideSkipButton:active {
+    color: #fff
+  }
+}
+
+.WholeAppWrapper .WholeAppWrapperInner .tooltip-container.PlotsGuideBubble {
+  animation: PlotsGuideBubbleIn .18s ease-out;
+  font-size: max(1.4rem, 14px);
+  font-weight: 800;
+  gap: 0;
+  line-height: 1.3;
+  max-width: min(20em, 100vw - 2rem);
+  padding: 0;
+  white-space: normal
+}
+
+.WholeAppWrapper .WholeAppWrapperInner .tooltip-container.PlotsGuideBubble .PlotsGuideBubbleHeader {
+  align-items: center;
+  display: flex;
+  gap: .5em;
+  padding: .45em .45em 0 .6em
+}
+
+.WholeAppWrapper .WholeAppWrapperInner .tooltip-container.PlotsGuideBubble .PlotsGuideBubbleHeader .PlotsGuideBubblePortrait {
+  -ms-interpolation-mode: nearest-neighbor;
+  flex-shrink: 0;
+  height: 1.8em;
+  image-rendering: optimizeSpeed;
+  image-rendering: -o-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: optimize-contrast;
+  width: 1.8em
+}
+
+.WholeAppWrapper .WholeAppWrapperInner .tooltip-container.PlotsGuideBubble .PlotsGuideBubbleHeader .PlotsGuideBubbleSpeaker {
+  color: #ffce5b;
+  flex: 1 1;
+  font-size: .8em;
+  font-weight: 900
+}
+
+.WholeAppWrapper .WholeAppWrapperInner .tooltip-container.PlotsGuideBubble .PlotsGuideBubbleText {
+  margin: 0;
+  padding: .35em .9em .65em .6em
+}
+
+.WholeAppWrapper .WholeAppWrapperInner .tooltip-container.PlotsGuideBubble.Passive {
+  pointer-events: none
+}
+
+@keyframes PlotsGuideBubbleIn {
+  0% {
+    opacity: 0;
+    scale: .94
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .WholeAppWrapper .WholeAppWrapperInner .tooltip-container.PlotsGuideBubble {
+    animation: none
+  }
+}
+
+.PlotsCard {
+  --plots-card-accent: #ffb914;
+  align-items: center;
+  animation: PlotsCardIn .18s ease-out;
+  background: rgba(40, 51, 90, .85);
+  border: 1px solid #101010;
+  border-left: .35rem solid var(--plots-card-accent);
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  gap: .9rem;
+  padding: .6rem 1rem;
+  pointer-events: none;
+  text-align: left;
+  width: var(--hotbar-slots-width, 42rem)
+}
+
+.PlotsCard .PlotsCardIcon {
+  color: var(--plots-card-accent);
+  flex-shrink: 0;
+  font-size: 2.2rem
+}
+
+.PlotsCard .PlotsCardBody {
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  gap: .3rem;
+  min-width: 0
+}
+
+.PlotsCard .PlotsCardBody .PlotsCardTitle {
+  color: #ffce5b;
+  font-size: 1.4rem
+}
+
+.PlotsCard .PlotsCardBody .PlotsCardHint {
+  font-size: 1.15rem
+}
+
+.PlotsCard.Celebrate {
+  --plots-card-accent: #1dd06d;
+  animation: PlotsCardCelebrate .52s cubic-bezier(.3, 1.5, .5, 1)
+}
+
+.PlotsCard.Celebrate .PlotsCardBody .PlotsCardTitle {
+  color: #1dd06d;
+  font-size: 1.6rem
+}
+
+@keyframes PlotsCardIn {
+  0% {
+    opacity: 0;
+    transform: translateY(.4rem)
+  }
+}
+
+@keyframes PlotsCardCelebrate {
+  0% {
+    opacity: 0;
+    transform: scale(.85)
+  }
+
+  60% {
+    opacity: 1;
+    transform: scale(1.06)
+  }
+
+  to {
+    transform: scale(1)
+  }
+}
+
+@media(max-height:420px), (max-width:650px) {
+  .PlotsCard {
+    gap: 6px;
+    padding: 4px 8px
+  }
+
+  .PlotsCard .PlotsCardIcon {
+    font-size: max(2.2rem, 16px)
+  }
+
+  .PlotsCard .PlotsCardBody {
+    gap: 2px
+  }
+
+  .PlotsCard .PlotsCardBody .PlotsCardTitle {
+    font-size: max(1.4rem, 12px)
+  }
+
+  .PlotsCard .PlotsCardBody .PlotsCardHint {
+    font-size: max(1.15rem, 11px)
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  .PlotsCard,
+  .PlotsCard.Celebrate {
+    animation: none
+  }
+}
+
+.PlotsProgress {
+  align-items: center;
+  display: flex;
+  gap: .6rem
+}
+
+.PlotsProgress .PlotsProgressBar {
+  background: rgba(57, 73, 128, .4);
+  flex: 1 1;
+  height: .6rem;
+  min-width: 4rem;
+  overflow: hidden
+}
+
+.PlotsProgress .PlotsProgressBar .PlotsProgressBarFill {
+  background: #1dd06d;
+  height: 100%;
+  transform-origin: left;
+  transition: transform .25s ease-out
+}
+
+.PlotsProgress .PlotsProgressCount {
+  flex-shrink: 0;
+  font-size: 1.1rem;
+  font-weight: 700
+}
+
+@media(max-height:420px), (max-width:650px) {
+  .PlotsProgress {
+    gap: 4px
+  }
+
+  .PlotsProgress .PlotsProgressBar {
+    height: max(.6rem, 5px)
+  }
+
+  .PlotsProgress .PlotsProgressCount {
+    font-size: max(1.1rem, 10px)
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .PlotsProgress .PlotsProgressBar .PlotsProgressBarFill {
+    transition: none
+  }
+}
+
+.PlotsGuideHandLayer {
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  position: fixed;
+  z-index: 1
+}
+
+.PlotsGuideHandLayer .PlotsGuideHand {
+  animation: PlotsGuideHandIn .18s ease-out;
+  left: 0;
+  position: absolute;
+  top: 0;
+  translate: -100vw -100vh;
+  will-change: translate
+}
+
+.PlotsGuideHandLayer .PlotsGuideHand .TouchTutorialIcon {
+  animation: PlotsGuideHandPoint .8s ease-in-out infinite alternate both;
+  bottom: 0;
+  font-size: max(3rem, 28px);
+  left: 0
+}
+
+@keyframes PlotsGuideHandIn {
+  0% {
+    opacity: 0
+  }
+}
+
+@keyframes PlotsGuideHandPoint {
+  0% {
+    transform: translate(-50%, -35%) rotate(-90deg)
+  }
+
+  to {
+    transform: translate(-50%) rotate(-90deg)
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .PlotsGuideHandLayer .PlotsGuideHand {
+    animation: none
+  }
+
+  .PlotsGuideHandLayer .PlotsGuideHand .TouchTutorialIcon {
+    animation: none;
+    transform: translate(-50%) rotate(-90deg)
+  }
+}
+
+.PlotsGuideDragHand {
+  left: 50%;
+  pointer-events: none;
+  position: fixed;
+  top: 50%;
+  z-index: 1
+}
+
+.PlotsGuideDragHand .TouchTutorialIcon {
+  animation: PlotsGuideDragHandSlide 1.6s ease-in-out infinite;
+  font-size: max(3.5rem, 32px);
+  left: 0;
+  top: 0
+}
+
+@keyframes PlotsGuideDragHandSlide {
+  0% {
+    opacity: 0;
+    transform: translate(-150%) scale(1.1)
+  }
+
+  15% {
+    opacity: 1;
+    transform: translate(-150%) scale(1)
+  }
+
+  70% {
+    opacity: 1;
+    transform: translate(50%) scale(1)
+  }
+
+  to {
+    opacity: 0;
+    transform: translate(50%) scale(1.1)
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .PlotsGuideDragHand .TouchTutorialIcon {
+    animation: none;
+    transform: translate(-50%)
+  }
+}
+
+.PlotsPlacementLayer {
+  cursor: crosshair;
+  inset: 0;
+  pointer-events: auto;
+  position: fixed;
+  touch-action: none;
+  z-index: 2
+}
+
+.PlotsJournal .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser {
+  align-items: center;
+  animation: PlotsGuideChooserIn .18s ease-out;
+  background: #f2e7d0;
+  box-sizing: border-box;
+  color: #3e2e24;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  height: 100%;
+  isolation: isolate;
+  padding: 1rem 1.2rem 1.4rem;
+  position: relative;
+  text-align: center
+}
+
+.PlotsJournal .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserTitle {
+  font-size: max(2.2rem, 16px);
+  font-weight: 900;
+  margin: 0
+}
+
+.PlotsJournal .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserNote {
+  align-items: center;
+  color: #6d2895;
+  display: flex;
+  font-size: max(1.4rem, 12px);
+  font-style: italic;
+  font-weight: 700;
+  gap: .5em;
+  margin: 0
+}
+
+.PlotsJournal .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserNote img {
+  -ms-interpolation-mode: nearest-neighbor;
+  height: 1.8em;
+  image-rendering: optimizeSpeed;
+  image-rendering: -o-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: optimize-contrast;
+  width: 1.8em
+}
+
+.PlotsJournal .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserStarters {
+  grid-gap: 1.5rem;
+  align-self: stretch;
+  display: grid;
+  flex: 1 1;
+  gap: 1.5rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: .4rem;
+  min-height: 0
+}
+
+.PlotsJournal .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserStarters .PlotsGuideStarter {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  min-height: 0
+}
+
+.PlotsJournal .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserStarters .PlotsGuideStarter .PlotsGuideStarterSketch {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  cursor: pointer;
+  flex: 1 1;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  min-height: 0;
+  padding: 0;
+  position: relative;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit;
+  width: 100%
+}
+
+.PlotsJournal .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserStarters .PlotsGuideStarter .PlotsGuideStarterSketch img {
+  height: 100%;
+  inset: 0;
+  object-fit: contain;
+  position: absolute;
+  -webkit-user-select: none;
+  user-select: none;
+  width: 100%
+}
+
+.PlotsJournal .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserStarters .PlotsGuideStarter .PlotsGuideStarterInfo {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .6rem
+}
+
+.PlotsJournal .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserStarters .PlotsGuideStarter .PlotsGuideStarterInfo .PlotsGuideStarterText {
+  column-gap: .6rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center
+}
+
+.PlotsJournal .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserStarters .PlotsGuideStarter .PlotsGuideStarterInfo .PlotsGuideStarterText .PlotsGuideStarterName {
+  flex-basis: 100%;
+  font-size: max(1.7rem, 14px);
+  font-weight: 900
+}
+
+.PlotsJournal .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserStarters .PlotsGuideStarter .PlotsGuideStarterInfo .PlotsGuideStarterText .PlotsGuideStarterEffort {
+  color: #6d2895;
+  font-size: max(1.2rem, 11px);
+  font-weight: 900
+}
+
+.PlotsJournal .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserStarters .PlotsGuideStarter .PlotsGuideStarterInfo .PlotsGuideStarterText .PlotsGuideStarterBlocks {
+  color: #85634d;
+  font-size: max(1.2rem, 11px);
+  font-weight: 700
+}
+
+.PlotsJournal .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserStarters .PlotsGuideStarter .PlotsGuideStarterInfo>.NewButton {
+  color: #fff;
+  font-size: max(1.4rem, 13px);
+  min-width: 8em;
+  position: relative;
+  z-index: 2
+}
+
+.PlotsJournal.Spread .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser:after {
+  background: linear-gradient(90deg, transparent, rgba(62, 46, 36, .18), transparent);
+  bottom: 0;
+  content: "";
+  left: 46%;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  width: 8%;
+  z-index: 1
+}
+
+.PlotsJournal:not(.Spread) .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserStarters {
+  gap: .6rem;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: repeat(3, minmax(0, 1fr))
+}
+
+.PlotsJournal:not(.Spread) .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserStarters .PlotsGuideStarter {
+  flex-direction: row;
+  gap: .8rem
+}
+
+.PlotsJournal:not(.Spread) .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserStarters .PlotsGuideStarter .PlotsGuideStarterSketch {
+  flex: 0 0 45%;
+  height: 100%
+}
+
+.PlotsJournal:not(.Spread) .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserStarters .PlotsGuideStarter .PlotsGuideStarterInfo {
+  align-items: flex-start;
+  flex: 1 1
+}
+
+.PlotsJournal:not(.Spread) .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserStarters .PlotsGuideStarter .PlotsGuideStarterInfo .PlotsGuideStarterText {
+  justify-content: flex-start;
+  text-align: left
+}
+
+@keyframes PlotsGuideChooserIn {
+  0% {
+    opacity: 0
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .PlotsJournal .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser {
+    animation: none
+  }
+}
+
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.GameBackgroundScreen.PlotsJournalOverlay {
+  background: rgba(23, 29, 51, .6);
+  box-sizing: border-box;
+  padding: max(env(safe-area-inset-top), env(safe-area-inset-bottom)) env(safe-area-inset-right) max(env(safe-area-inset-top), env(safe-area-inset-bottom)) env(safe-area-inset-left);
+  z-index: 15
+}
+
+.PlotsJournal {
+  grid-gap: .6rem;
+  box-sizing: border-box;
+  display: grid;
+  gap: .6rem;
+  grid-template-areas: ". close" "pages pages" "back forward";
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  height: min(94%, 820px);
+  width: min(94vw, 520px)
+}
+
+.PlotsJournal.Spread {
+  grid-template-areas: "back pages forward";
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-rows: minmax(0, 1fr);
+  height: min(96%, 860px);
+  width: min(96vw, 165dvh, 1800px)
+}
+
+.PlotsJournal.Spread .PlotsJournalArrow {
+  align-self: center
+}
+
+.PlotsJournal.Spread .ExitButton.PlotsJournalClose {
+  align-self: start;
+  grid-area: forward;
+  justify-self: center
+}
+
+.PlotsJournal.Spread .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalLeaf {
+  left: 50%
+}
+
+.PlotsJournal.Spread .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalLeaf.Back {
+  transform: rotateY(-180deg)
+}
+
+.PlotsJournal.Spread .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide.Left {
+  right: 50%
+}
+
+.PlotsJournal.Spread .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide.Right {
+  left: 50%
+}
+
+.PlotsJournal.Spread .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide:after {
+  bottom: 0;
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  width: 8%
+}
+
+.PlotsJournal.Spread .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide.Left:after,
+.PlotsJournal.Spread .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide.Verso:after {
+  background: linear-gradient(270deg, rgba(62, 46, 36, .18), transparent);
+  right: 0
+}
+
+.PlotsJournal.Spread .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide.Recto:after,
+.PlotsJournal.Spread .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide.Right:after {
+  background: linear-gradient(90deg, rgba(62, 46, 36, .18), transparent);
+  left: 0
+}
+
+.PlotsJournal:not(.Spread) .PlotsJournalLeaf.Back:not(.Turning) {
+  pointer-events: none
+}
+
+.PlotsJournal .PlotsJournalGuideSkip {
+  align-self: start;
+  color: #85634d;
+  grid-area: pages;
+  justify-self: end;
+  margin: .9rem 1.1rem 0 0;
+  z-index: 2
+}
+
+@media(hover:hover) {
+  .PlotsJournal .PlotsJournalGuideSkip:hover {
+    color: #3e2e24
+  }
+}
+
+.PlotsJournal .PlotsJournalGuideSkip.pad-focused {
+  color: #3e2e24
+}
+
+@media(hover:none) {
+  .PlotsJournal .PlotsJournalGuideSkip:active {
+    color: #3e2e24
+  }
+}
+
+.PlotsJournal .ExitButton.PlotsJournalClose {
+  font-size: max(2rem, 20px);
+  grid-area: close;
+  justify-self: end
+}
+
+.PlotsJournal .PlotsJournalBookPages {
+  background: #6b4a2e;
+  border: 1px solid #101010;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: border-box;
+  grid-area: pages;
+  min-height: 0;
+  padding: .6rem;
+  touch-action: none
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet {
+  height: 100%;
+  perspective: 2400px;
+  position: relative
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalLeaf {
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+  transform-origin: left center;
+  transform-style: preserve-3d;
+  will-change: transform
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalLeaf.Back {
+  transform: rotateY(-90deg)
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalLeaf.Turning {
+  z-index: 1
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalLeaf>.PlotsJournalSide {
+  backface-visibility: hidden
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalLeaf>.PlotsJournalSide.Recto {
+  transform: translateZ(1px)
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalLeaf>.PlotsJournalSide.Verso {
+  transform: rotateY(180deg) translateZ(1px)
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide {
+  bottom: 0;
+  display: flex;
+  isolation: isolate;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 0
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage {
+  align-items: center;
+  background: #f2e7d0;
+  box-sizing: border-box;
+  color: #3e2e24;
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  gap: .3rem;
+  min-width: 0;
+  padding: 1rem 1.2rem;
+  position: relative;
+  text-align: center
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage .PlotsJournalPageName {
+  font-size: max(2.2rem, 16px);
+  font-weight: 900;
+  margin: 0
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage .PlotsJournalPageMeta {
+  color: #85634d;
+  font-size: max(1.2rem, 11px);
+  font-weight: 700
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage>* {
+  flex-shrink: 0
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage .PlotsJournalSketch {
+  align-items: center;
+  display: flex;
+  flex: 1 1;
+  justify-content: center;
+  min-height: 0;
+  position: relative;
+  width: 100%
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage .PlotsJournalSketch img {
+  height: 100%;
+  object-fit: contain;
+  position: absolute;
+  -webkit-user-select: none;
+  user-select: none;
+  visibility: hidden;
+  width: 100%
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage .PlotsJournalSketch img.Shown {
+  visibility: visible
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage .PlotsJournalSketch .PlotsJournalStamp {
+  border: .3rem solid #d02c2c;
+  color: #d02c2c;
+  font-size: max(1.8rem, 14px);
+  font-weight: 900;
+  padding: .2rem .8rem;
+  position: absolute;
+  right: 6%;
+  text-transform: uppercase;
+  top: 10%;
+  transform: rotate(-12deg)
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage .PlotsJournalSketch .PlotsJournalLock {
+  color: #85634d;
+  font-size: max(3.5rem, 26px);
+  position: absolute
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage.Locked .PlotsJournalSketch img {
+  opacity: .35
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage .PlotsJournalNote {
+  color: #6d2895;
+  font-size: max(1.2rem, 11px);
+  font-style: italic;
+  font-weight: 700;
+  margin: 0;
+  transform: rotate(-1.5deg)
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage .PlotsJournalPageAction {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .8rem;
+  justify-content: center;
+  min-height: 44px
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage .PlotsJournalPageAction>.NewButton {
+  color: #fff;
+  font-size: max(1.4rem, 13px);
+  min-width: 8em
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage .PlotsJournalPageAction .PlotsJournalHint {
+  font-size: max(1.3rem, 12px);
+  font-weight: 700;
+  margin: 0
+}
+
+.PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage .PlotsJournalPageAction .PlotsJournalHint.Building {
+  color: #14924c
+}
+
+.PlotsJournal .PlotsJournalArrow {
+  font-size: max(3rem, 24px)
+}
+
+.PlotsJournal .PlotsJournalArrow .NewButton {
+  min-height: 44px;
+  min-width: 70.4px
+}
+
+.PlotsJournal .PlotsJournalArrow.Back {
+  grid-area: back
+}
+
+.PlotsJournal .PlotsJournalArrow.Back svg {
+  transform: rotate(-90deg)
+}
+
+.PlotsJournal .PlotsJournalArrow.Forward {
+  grid-area: forward
+}
+
+.PlotsJournal .PlotsJournalArrow.Forward svg {
+  transform: rotate(90deg)
+}
+
+.PlotsPlacementCard {
+  background: rgba(40, 51, 90, .85);
+  border: 1px solid #101010;
+  border-left: .35rem solid #ffb914;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  padding: .7rem 1rem;
+  pointer-events: auto;
+  text-align: left;
+  width: min(36rem, 70vw)
+}
+
+.PlotsPlacementCard .PlotsPlacementCardTitle {
+  color: #ffce5b;
+  font-size: 1.4rem
+}
+
+.PlotsPlacementCard .PlotsPlacementCardHint {
+  font-size: 1.15rem
+}
+
+.PlotsPlacementCard .PlotsPlacementCardHint.Nudge {
+  animation: PlotsPlacementCardNudge .4s ease-out
+}
+
+.PlotsPlacementCard .PlotsPlacementCardButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem
+}
+
+.PlotsPlacementCard .PlotsPlacementCardButtons>* {
+  flex: 1 0 auto;
+  font-size: 1.2rem
+}
+
+.PlotsPlacementCard .PlotsPlacementCardButtons .PlotsPlacementKey {
+  display: inline-flex;
+  font-size: .8em;
+  margin: 0 .4em 0 0
+}
+
+.PlotsPlacementCard .PlotsPlacementCardButtons .PlotsPlacementBuild {
+  display: flex
+}
+
+.PlotsPlacementCard .PlotsPlacementCardButtons .PlotsPlacementBuild>.NewButton {
+  flex: 1 0 auto
+}
+
+.PlotsPlacementCard .PlotsPlacementCardButtons .PlotsPlacementBuild.Pulse {
+  animation: PlotsPlacementBuildPulse 1s ease-in-out infinite alternate
+}
+
+@keyframes PlotsPlacementBuildPulse {
+  to {
+    transform: scale(1.08)
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .PlotsPlacementCard .PlotsPlacementCardButtons .PlotsPlacementBuild.Pulse {
+    animation: none
+  }
+}
+
+@keyframes PlotsPlacementCardNudge {
+
+  20%,
+  60% {
+    transform: translateX(-.4rem)
+  }
+
+  40%,
+  80% {
+    transform: translateX(.4rem)
+  }
+}
+
+@media(max-height:420px), (max-width:650px) {
+  .PlotsPlacementCard {
+    gap: 4px;
+    padding: 4px 8px;
+    width: min(36rem, 80vw)
+  }
+
+  .PlotsPlacementCard .PlotsPlacementCardTitle {
+    font-size: max(1.4rem, 12px)
+  }
+
+  .PlotsPlacementCard .PlotsPlacementCardHint {
+    font-size: max(1.15rem, 11px)
+  }
+
+  .PlotsPlacementCard .PlotsPlacementCardButtons {
+    gap: 4px
+  }
+
+  .PlotsPlacementCard .PlotsPlacementCardButtons>* {
+    font-size: max(1.2rem, 12px)
+  }
+}
+
+.PlotsPlotBannerContainer {
+  display: flex;
+  justify-content: center;
+  left: 0;
+  pointer-events: none;
+  position: absolute;
+  right: 0;
+  top: .6rem;
+  z-index: 14
+}
+
+.PlotsPlotBannerContainer.Below {
+  top: calc(var(--InGameHeaderRowsHeight, 2.5rem) + .25rem)
+}
+
+.PlotsPlotBannerContainer .PlotsPlotBanner {
+  --plots-plot-accent: #5899f1;
+  --plots-plot-title-size: 1.6rem;
+  --plots-plot-coords-size: 1.1rem;
+  --plots-plot-seal-size: calc(var(--plots-plot-title-size)*1.2 + 0.15rem + var(--plots-plot-coords-size)*1.2);
+  align-items: center;
+  animation: PlotsPlotBannerIn .42s cubic-bezier(.3, 1.4, .5, 1);
+  background: rgba(40, 51, 90, .85);
+  border: 1px solid #101010;
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  gap: 1rem;
+  max-width: min(40rem, 46vw);
+  padding: .4rem 1.6rem .4rem .4rem
+}
+
+.PlotsPlotBannerContainer .PlotsPlotBanner .PlotsPlotBannerSeal {
+  align-items: center;
+  animation: PlotsPlotBannerSeal .52s cubic-bezier(.3, 1.6, .5, 1) .12s both;
+  background: #394980;
+  border: .2rem solid var(--plots-plot-accent);
+  box-sizing: border-box;
+  color: var(--plots-plot-accent);
+  display: flex;
+  flex-shrink: 0;
+  font-size: 1.3rem;
+  height: var(--plots-plot-seal-size);
+  justify-content: center;
+  width: var(--plots-plot-seal-size)
+}
+
+.PlotsPlotBannerContainer .PlotsPlotBanner .PlotsPlotBannerSeal.Face {
+  overflow: hidden
+}
+
+.PlotsPlotBannerContainer .PlotsPlotBanner .PlotsPlotBannerSeal.Face .ProfilePicture {
+  font-size: calc((var(--plots-plot-seal-size) - .4rem)*.5);
+  transform: translateY(-.4em)
+}
+
+.PlotsPlotBannerContainer .PlotsPlotBanner .PlotsPlotBannerText {
+  display: flex;
+  flex-direction: column;
+  gap: .15rem;
+  min-width: 0
+}
+
+.PlotsPlotBannerContainer .PlotsPlotBanner .PlotsPlotBannerText .PlotsPlotBannerTitle {
+  font-size: var(--plots-plot-title-size);
+  line-height: 1.2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.PlotsPlotBannerContainer .PlotsPlotBanner .PlotsPlotBannerText .PlotsPlotBannerCoords {
+  align-items: center;
+  color: #d2d2d2;
+  display: flex;
+  font-size: var(--plots-plot-coords-size);
+  gap: .6rem;
+  line-height: 1.2
+}
+
+.PlotsPlotBannerContainer .PlotsPlotBanner .PlotsPlotBannerText .PlotsPlotBannerCoords .PlotsPlotBannerBadge {
+  color: var(--plots-plot-accent)
+}
+
+.PlotsPlotBannerContainer .PlotsPlotBanner.Own {
+  --plots-plot-accent: #ffb914
+}
+
+.PlotsPlotBannerContainer .PlotsPlotBanner.Own .PlotsPlotBannerText .PlotsPlotBannerTitle {
+  color: #ffce5b
+}
+
+.PlotsPlotBannerContainer .PlotsPlotBanner.Shared {
+  --plots-plot-accent: #1dd06d
+}
+
+@media(max-height:420px), (max-width:650px) {
+  .PlotsPlotBannerContainer .PlotsPlotBanner {
+    --plots-plot-title-size: max(1.6rem, 13px);
+    --plots-plot-coords-size: max(1.1rem, 9px);
+    gap: 8px;
+    padding: 3px 12px 3px 3px
+  }
+
+  .PlotsPlotBannerContainer .PlotsPlotBanner .PlotsPlotBannerSeal {
+    font-size: max(1.3rem, 11px)
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  .PlotsPlotBannerContainer .PlotsPlotBanner,
+  .PlotsPlotBannerContainer .PlotsPlotBanner .PlotsPlotBannerSeal {
+    animation: none
+  }
+}
+
+@keyframes PlotsPlotBannerIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-1.5rem)
+  }
+
+  60% {
+    opacity: 1
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes PlotsPlotBannerSeal {
+  0% {
+    transform: scale(0) rotate(-90deg)
+  }
+
+  to {
+    transform: none
+  }
+}

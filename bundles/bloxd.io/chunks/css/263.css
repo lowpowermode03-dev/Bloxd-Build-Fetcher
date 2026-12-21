@@ -1,0 +1,623 @@
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.GameBackgroundScreen.GemsBoughtScreen {
+  z-index: 22
+}
+
+.GemsBought {
+  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-100 -100 200 200%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%270.15%27 stop-color=%27rgb%28147,141,233%29%27 stop-opacity=%270.5%27/><stop offset=%271%27 stop-color=%27rgb%28147,141,233%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -100.31L15.69 -99.07Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
+  --pileGlow: rgba(243, 138, 182, .18);
+  --ring: #6b62e1;
+  color: #fff;
+  inset: 0;
+  overflow: hidden;
+  position: fixed;
+  text-align: center;
+  -webkit-user-select: none;
+  user-select: none
+}
+
+.GemsBought.GemsBought_tier2,
+.GemsBought.GemsBought_tier3 {
+  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-100 -100 200 200%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%270.15%27 stop-color=%27rgb%28164,158,236%29%27 stop-opacity=%270.55%27/><stop offset=%271%27 stop-color=%27rgb%28164,158,236%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -100.31L15.69 -99.07Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
+  --pileGlow: rgba(243, 138, 182, .28)
+}
+
+.GemsBought.GemsBought_tier4,
+.GemsBought.GemsBought_tier5 {
+  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-100 -100 200 200%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%270.15%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270.45%27/><stop offset=%271%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -100.31L15.69 -99.07Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
+  --pileGlow: rgba(243, 138, 182, .4);
+  --ring: #ffce5b
+}
+
+.GemsBought .GemsBoughtBackdrop {
+  animation: gemsBoughtFade .25s ease-out both;
+  background: radial-gradient(circle at 50% 42%, #1c4d8f 0, transparent 60%), #171d33;
+  inset: 0;
+  position: absolute
+}
+
+.GemsBought .GemsBoughtStage {
+  contain: layout;
+  height: min(46vmin, 17rem);
+  left: 50%;
+  pointer-events: none;
+  position: absolute;
+  top: 40%;
+  translate: -50% -50%;
+  width: min(46vmin, 17rem)
+}
+
+.GemsBought .GemsBoughtRays {
+  background: var(--rays) center/100% 100%;
+  height: 260%;
+  left: 50%;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  translate: -50% -50%;
+  width: 260%
+}
+
+.GemsBought .GemsBoughtGlow {
+  background: radial-gradient(closest-side, var(--pileGlow), transparent);
+  inset: -15%;
+  position: absolute
+}
+
+.GemsBought .GemsBoughtRing {
+  background: radial-gradient(closest-side, transparent 62%, var(--ring) 72%, #fff 76%, transparent 86%);
+  inset: 0;
+  opacity: 0;
+  position: absolute
+}
+
+.GemsBought .GemsBoughtShards {
+  left: 50%;
+  position: absolute;
+  top: 50%
+}
+
+.GemsBought .GemsBoughtShard {
+  height: 1.6rem;
+  left: 0;
+  margin: -.8rem 0 0 -.8rem;
+  position: absolute;
+  rotate: var(--angle);
+  top: 0;
+  width: 1.6rem
+}
+
+.GemsBought .GemsBoughtShard .PremiumCurrencyIcon {
+  display: block;
+  height: 100%;
+  opacity: 0;
+  rotate: calc(var(--angle)*-1);
+  width: 100%
+}
+
+.GemsBought .GemsBoughtPileDrop {
+  bottom: 0;
+  left: 50%;
+  opacity: 0;
+  position: absolute;
+  transform-origin: 50% 100%;
+  translate: -50% 0
+}
+
+.GemsBought .GemsBoughtPile {
+  display: block;
+  filter: drop-shadow(0 .6rem 1.2rem rgba(23, 29, 51, .6));
+  height: min(34vmin, 12rem);
+  max-width: calc(min(46vmin, 17rem)*1.6);
+  width: auto
+}
+
+.GemsBought .GemsBoughtText {
+  left: 50%;
+  pointer-events: none;
+  position: absolute;
+  top: calc(40% + min(46vmin, 17rem)*.5 + .6rem);
+  translate: -50% 0;
+  width: min(90vw, 26rem)
+}
+
+.GemsBought .GemsBoughtTitle {
+  font-size: 1.4rem;
+  opacity: 0
+}
+
+.GemsBought .GemsBoughtAmount {
+  font-feature-settings: "tnum";
+  align-items: center;
+  color: #ffce5b;
+  display: inline-flex;
+  font-size: 3.6rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 900;
+  gap: .6rem;
+  isolation: isolate;
+  line-height: 1;
+  margin-top: .2rem;
+  position: relative;
+  text-shadow: -2px -2px 0 #b3820e, -2px -1px 0 #b3820e, -2px 0 0 #b3820e, -2px 1px 0 #b3820e, -2px 2px 0 #b3820e, -1px -2px 0 #b3820e, -1px -1px 0 #b3820e, -1px 0 0 #b3820e, -1px 1px 0 #b3820e, -1px 2px 0 #b3820e, 0 -2px 0 #b3820e, 0 -1px 0 #b3820e, 0 0 0 #b3820e, 0 1px 0 #b3820e, 0 2px 0 #b3820e, 1px -2px 0 #b3820e, 1px -1px 0 #b3820e, 1px 0 0 #b3820e, 1px 1px 0 #b3820e, 1px 2px 0 #b3820e, 2px -2px 0 #b3820e, 2px -1px 0 #b3820e, 2px 0 0 #b3820e, 2px 1px 0 #b3820e, 2px 2px 0 #b3820e
+}
+
+.GemsBought .GemsBoughtAmount .svg-inline--fa,
+.GemsBought .GemsBoughtAmount.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.GemsBought .GemsBoughtAmount .svg-inline--fa path:only-of-type,
+.GemsBought .GemsBoughtAmount.svg-inline--fa path:only-of-type {
+  stroke: #b3820e;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 4px;
+  stroke-linejoin: round
+}
+
+.GemsBought .GemsBoughtAmount {
+  opacity: 0
+}
+
+.GemsBought .GemsBoughtAmount .PremiumCurrencyIcon {
+  height: 3rem;
+  width: 3rem
+}
+
+.GemsBought .GemsBoughtAmountFlash {
+  background: radial-gradient(closest-side, var(--pileGlow), transparent);
+  inset: -40% -15%;
+  opacity: 0;
+  position: absolute;
+  z-index: -1
+}
+
+.GemsBought.GemsBoughtBig .GemsBoughtAmountFlash {
+  background: radial-gradient(closest-side, rgba(255, 206, 91, .55), transparent)
+}
+
+.GemsBought .GemsBoughtName {
+  font-size: 1.3rem;
+  margin-top: .35rem;
+  opacity: 0
+}
+
+.GemsBought .GemsBoughtBonus {
+  font-size: 1rem;
+  margin: .8rem auto 0;
+  opacity: 0;
+  width: -moz-fit-content;
+  width: fit-content
+}
+
+.GemsBought .GemsBoughtFlyingGem {
+  height: 2rem;
+  left: 0;
+  margin: -1rem 0 0 -1rem;
+  opacity: .01;
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  width: 2rem;
+  will-change: transform, opacity
+}
+
+.GemsBought .GemsBoughtFlyingGem .PremiumCurrencyIcon {
+  display: block;
+  height: 100%;
+  width: 100%
+}
+
+.GemsBought .GemsBoughtWallet {
+  background: rgba(23, 29, 51, .92);
+  border: 2px solid #6b62e1;
+  opacity: .01;
+  padding: .35rem .8rem;
+  pointer-events: none;
+  position: fixed;
+  right: max(.8rem, env(safe-area-inset-right));
+  top: max(.8rem, env(safe-area-inset-top));
+  will-change: opacity
+}
+
+.GemsBought .GemsBoughtWallet .PremiumCurrencyAmountBalance {
+  font-size: 1.6rem
+}
+
+.GemsBought.GemsBoughtOwnWallet.GemsBought_exit .GemsBoughtWallet,
+.GemsBought.GemsBoughtOwnWallet.GemsBought_fly .GemsBoughtWallet {
+  opacity: 1;
+  transition: opacity .15s ease-out
+}
+
+.GemsBought .GemsBoughtTap {
+  background: none;
+  border: none;
+  cursor: pointer;
+  inset: 0;
+  position: absolute
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtRays,
+.GemsBought.GemsBought_fly .GemsBoughtRays,
+.GemsBought.GemsBought_load .GemsBoughtRays,
+.GemsBought.GemsBought_show .GemsBoughtRays {
+  animation: gemsBoughtRaysTurn 2.4s cubic-bezier(.2, .9, .3, 1) both;
+  opacity: 1
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtRing,
+.GemsBought.GemsBought_fly .GemsBoughtRing,
+.GemsBought.GemsBought_load .GemsBoughtRing,
+.GemsBought.GemsBought_show .GemsBoughtRing {
+  animation: gemsBoughtRing .6s ease-out .24s both
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtRingSecond,
+.GemsBought.GemsBought_fly .GemsBoughtRingSecond,
+.GemsBought.GemsBought_load .GemsBoughtRingSecond,
+.GemsBought.GemsBought_show .GemsBoughtRingSecond {
+  animation-delay: .36s
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtShard .PremiumCurrencyIcon,
+.GemsBought.GemsBought_fly .GemsBoughtShard .PremiumCurrencyIcon,
+.GemsBought.GemsBought_load .GemsBoughtShard .PremiumCurrencyIcon,
+.GemsBought.GemsBought_show .GemsBoughtShard .PremiumCurrencyIcon {
+  animation: gemsBoughtShard .9s cubic-bezier(.2, .9, .3, 1) calc(.24s + var(--delay)) both
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtPileDrop,
+.GemsBought.GemsBought_fly .GemsBoughtPileDrop,
+.GemsBought.GemsBought_load .GemsBoughtPileDrop,
+.GemsBought.GemsBought_show .GemsBoughtPileDrop {
+  animation: gemsBoughtDrop .34s both;
+  opacity: 1
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtTitle,
+.GemsBought.GemsBought_fly .GemsBoughtTitle,
+.GemsBought.GemsBought_load .GemsBoughtTitle,
+.GemsBought.GemsBought_show .GemsBoughtTitle {
+  animation: gemsBoughtRise .35s cubic-bezier(.2, .9, .3, 1) .2s both;
+  opacity: 1
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtAmount,
+.GemsBought.GemsBought_fly .GemsBoughtAmount,
+.GemsBought.GemsBought_load .GemsBoughtAmount,
+.GemsBought.GemsBought_show .GemsBoughtAmount {
+  animation: gemsBoughtStamp .4s cubic-bezier(.2, .9, .3, 1) .34s both;
+  opacity: 1
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtAmountFlash,
+.GemsBought.GemsBought_fly .GemsBoughtAmountFlash,
+.GemsBought.GemsBought_load .GemsBoughtAmountFlash,
+.GemsBought.GemsBought_show .GemsBoughtAmountFlash {
+  animation: gemsBoughtFlash .32s ease-out .54s both
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtName,
+.GemsBought.GemsBought_fly .GemsBoughtName,
+.GemsBought.GemsBought_load .GemsBoughtName,
+.GemsBought.GemsBought_show .GemsBoughtName {
+  animation: gemsBoughtRise .35s cubic-bezier(.2, .9, .3, 1) .6s both;
+  opacity: 1
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtBonus,
+.GemsBought.GemsBought_fly .GemsBoughtBonus,
+.GemsBought.GemsBought_load .GemsBoughtBonus,
+.GemsBought.GemsBought_show .GemsBoughtBonus {
+  animation: gemsBoughtStamp .34s cubic-bezier(.2, .9, .3, 1) .72s both;
+  opacity: 1
+}
+
+.GemsBought .GemsBoughtAmount,
+.GemsBought .GemsBoughtAmountFlash,
+.GemsBought .GemsBoughtBackdrop,
+.GemsBought .GemsBoughtBonus,
+.GemsBought .GemsBoughtName,
+.GemsBought .GemsBoughtPileDrop,
+.GemsBought .GemsBoughtRays,
+.GemsBought .GemsBoughtRing,
+.GemsBought .GemsBoughtShard .PremiumCurrencyIcon,
+.GemsBought .GemsBoughtStage,
+.GemsBought .GemsBoughtText,
+.GemsBought .GemsBoughtTitle {
+  will-change: transform, opacity
+}
+
+.GemsBought.GemsBought_load :not(.GemsBoughtBackdrop) {
+  animation-play-state: paused !important
+}
+
+.GemsBought.GemsBought_load .GemsBoughtRing {
+  animation-fill-mode: forwards
+}
+
+.GemsBought.GemsBoughtBig.GemsBought_show .GemsBoughtStage,
+.GemsBought.GemsBoughtBig.GemsBought_show .GemsBoughtText {
+  animation: gemsBoughtKick .12s ease-out .56s
+}
+
+.GemsBought.GemsBought_fly .GemsBoughtStage,
+.GemsBought.GemsBought_fly .GemsBoughtText {
+  opacity: 0;
+  transform: translateY(-1.5rem) scale(.92);
+  transition: opacity .14s ease-in, transform .26s ease-in
+}
+
+.GemsBought.GemsBought_fly .GemsBoughtBackdrop {
+  opacity: 0;
+  transition: opacity .3s ease-in .12s
+}
+
+.GemsBought.GemsBought_exit {
+  opacity: 0;
+  transition: opacity .26s ease-in
+}
+
+.GemsBought.GemsBought_exit .GemsBoughtStage,
+.GemsBought.GemsBought_exit .GemsBoughtText {
+  transform: translateY(-1.5rem) scale(.92);
+  transition: transform .26s ease-in
+}
+
+.GemsBought.GemsBoughtOwnWallet.GemsBought_exit .GemsBoughtBackdrop,
+.GemsBought.GemsBoughtOwnWallet.GemsBought_exit .GemsBoughtStage,
+.GemsBought.GemsBoughtOwnWallet.GemsBought_exit .GemsBoughtText {
+  opacity: 0;
+  transition: none
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  .GemsBought.GemsBought_exit *,
+  .GemsBought.GemsBought_exit .GemsBoughtBackdrop,
+  .GemsBought.GemsBought_show *,
+  .GemsBought.GemsBought_show .GemsBoughtBackdrop {
+    animation: none !important;
+    transition: none !important
+  }
+
+  .GemsBought.GemsBought_exit .GemsBoughtRing,
+  .GemsBought.GemsBought_exit .GemsBoughtShards,
+  .GemsBought.GemsBought_show .GemsBoughtRing,
+  .GemsBought.GemsBought_show .GemsBoughtShards {
+    opacity: 0
+  }
+}
+
+@keyframes gemsBoughtFade {
+  0% {
+    opacity: 0
+  }
+}
+
+@keyframes gemsBoughtRaysTurn {
+  0% {
+    opacity: 0;
+    rotate: -50deg;
+    scale: .6
+  }
+
+  20% {
+    opacity: 1
+  }
+}
+
+@keyframes gemsBoughtRing {
+  0% {
+    opacity: 1;
+    scale: .3
+  }
+
+  to {
+    opacity: 0;
+    scale: 1.8
+  }
+}
+
+@keyframes gemsBoughtShard {
+  0% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
+
+  15% {
+    opacity: 1;
+    scale: 1
+  }
+
+  70% {
+    opacity: 1
+  }
+
+  to {
+    opacity: 0;
+    scale: .5;
+    translate: calc(min(38vmin, 15rem)*var(--reach)*var(--reachScale)) 0
+  }
+}
+
+@keyframes gemsBoughtDrop {
+  0% {
+    animation-timing-function: cubic-bezier(.55, 0, 1, .45);
+    opacity: .01;
+    scale: .9;
+    translate: -50% -16vmin
+  }
+
+  70% {
+    animation-timing-function: ease-out;
+    opacity: 1;
+    scale: 1.12 .86;
+    translate: -50% 0
+  }
+
+  85% {
+    animation-timing-function: ease-out;
+    scale: .96 1.05
+  }
+
+  to {
+    scale: 1;
+    translate: -50% 0
+  }
+}
+
+@keyframes gemsBoughtRise {
+  0% {
+    opacity: 0;
+    translate: 0 .8rem
+  }
+}
+
+@keyframes gemsBoughtStamp {
+  0% {
+    opacity: 0;
+    scale: var(--stampFrom)
+  }
+
+  60% {
+    opacity: 1;
+    scale: .92
+  }
+
+  to {
+    scale: 1
+  }
+}
+
+@keyframes gemsBoughtFlash {
+  0% {
+    opacity: 0;
+    scale: .6
+  }
+
+  25% {
+    opacity: 1
+  }
+
+  to {
+    opacity: 0;
+    scale: 1.35
+  }
+}
+
+@keyframes gemsBoughtKick {
+  50% {
+    transform: translateY(3px)
+  }
+}
+
+@media(max-height:500px) {
+  .GemsBought .GemsBoughtStage {
+    top: 33%
+  }
+
+  .GemsBought .GemsBoughtText {
+    top: calc(33% + min(46vmin, 17rem)*.5 + .4rem)
+  }
+}

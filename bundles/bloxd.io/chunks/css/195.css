@@ -1,0 +1,626 @@
+.PlayerProfileAchievements {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  max-width: 32rem
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsTitle {
+  font-size: 1.25rem;
+  margin: 0
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsLoading {
+  background-color: rgba(57, 73, 128, .4);
+  height: 2.6rem
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsNote {
+  color: #d2d2d2
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .AchievementLevelChip {
+  align-self: flex-start
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsClaim {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsClaim .PlayerProfileAchievementsClaimButton {
+  font-size: .9rem
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsClaim .PlayerProfileAchievementsClaimButton .ButtonBody {
+  white-space: normal
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsClaim .PlayerProfileAchievementsNote {
+  font-size: .9rem
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsPennant {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsPennant .PlayerProfileAchievementsNote {
+  flex: 1 1 8rem;
+  font-size: .9rem
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsSets {
+  grid-gap: .4rem 1.25rem;
+  display: grid;
+  gap: .4rem 1.25rem;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr))
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsSets .PlayerProfileAchievementsSet {
+  display: flex;
+  flex-direction: column;
+  gap: .15rem;
+  min-width: 0
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsSets .PlayerProfileAchievementsSet .PlayerProfileAchievementsSetName {
+  font-size: .9rem;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsSets .PlayerProfileAchievementsSet .AchievementProgressLabel {
+  min-width: 5ch;
+  text-align: right
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsMore,
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsSeeAll {
+  align-self: flex-start;
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  color: #d2d2d2;
+  cursor: pointer;
+  font: inherit;
+  font-size: .9rem;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: -.35rem 0 0;
+  padding: 0;
+  position: relative;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(hover:hover) {
+
+  .PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsMore:hover,
+  .PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsSeeAll:hover {
+    color: #fff;
+    text-decoration: underline
+  }
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsMore.pad-focused,
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsSeeAll.pad-focused {
+  color: #fff;
+  text-decoration: underline
+}
+
+@media(hover:none) {
+
+  .PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsMore:active,
+  .PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsSeeAll:active {
+    color: #fff;
+    text-decoration: underline
+  }
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsMore:focus-visible,
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsSeeAll:focus-visible {
+  color: #fff;
+  text-decoration: underline
+}
+
+@media(pointer:coarse) {
+  .PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsMore {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsSeeAll {
+  color: #82b3f5;
+  margin-top: 0
+}
+
+@media(pointer:coarse) {
+  .PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsSeeAll {
+    box-sizing: border-box;
+    line-height: 1.25;
+    margin-top: -.75rem;
+    min-height: 44px;
+    min-width: 44px;
+    padding-bottom: max(0px, 44px - .75rem - 1.25em);
+    padding-top: .75rem
+  }
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsRecent {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: .7rem;
+  gap: .3rem
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsRecent .PlayerProfileAchievementsRecentLabel {
+  color: #d2d2d2;
+  font-size: .85rem;
+  margin-right: .3rem
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsRecent .RecentAchievementButton {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(hover:hover) {
+  .PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsRecent .RecentAchievementButton:hover {
+    filter: brightness(1.15)
+  }
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsRecent .RecentAchievementButton.pad-focused {
+  filter: brightness(1.15)
+}
+
+@media(hover:none) {
+  .PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsRecent .RecentAchievementButton:active {
+    filter: brightness(1.15)
+  }
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsRecent .RecentAchievementButton:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px
+}
+
+.PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsRecent .RecentAchievementButton {
+  align-items: center;
+  display: inline-flex;
+  justify-content: center
+}
+
+@media(pointer:coarse) {
+  .PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsRecent .RecentAchievementButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@media(pointer:coarse)and (orientation:landscape)and (max-height:500px) {
+  .PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsRecent .RecentAchievementButton {
+    font-size: 12.8px
+  }
+}
+
+@media(pointer:coarse)and (orientation:portrait)and (max-width:600px) {
+  .PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsRecent .RecentAchievementButton {
+    font-size: 12.8px
+  }
+
+  .PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsRecent .RecentAchievementButton:nth-of-type(n+7) {
+    display: none
+  }
+}
+
+@media(pointer:coarse) {
+  .PlayerProfileAchievements .PlayerProfileAchievementsBody .PlayerProfileAchievementsRecent {
+    gap: 0
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.PlayerAchievementsCabinetPopup {
+  box-sizing: border-box;
+  height: min(42rem, 90vh);
+  height: min(42rem, 90dvh);
+  max-width: none;
+  text-align: left;
+  width: min(60rem, 94vw)
+}
+
+.PlayerAchievementsCabinet {
+  --notchBottom: 0px;
+  color: #fff;
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  font-size: 1rem;
+  gap: .8rem;
+  min-height: 0;
+  white-space: normal
+}
+
+.PlayerAchievementsCabinet .PlayerAchievementsCabinetLevel {
+  display: flex;
+  justify-content: center
+}
+
+.PlayerAchievementsCabinet .PlayerAchievementsCabinetLoading {
+  background-color: rgba(57, 73, 128, .4);
+  flex: 1 1
+}
+
+.PlayerAchievementsCabinet .PlayerAchievementsCabinetNote {
+  color: #d2d2d2
+}
+
+.MenuBarTabs {
+  display: flex;
+  font-size: 1.2rem;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  position: relative;
+  scrollbar-width: none
+}
+
+.MenuBarTabs::-webkit-scrollbar {
+  display: none
+}
+
+.MenuBarTabs .SegmentedToggle {
+  background: none;
+  border: none;
+  box-shadow: none;
+  gap: .4rem;
+  margin: 0 auto
+}
+
+.MenuBarTabs .SegmentedToggle .SegmentedToggleOption {
+  align-items: center;
+  box-shadow: inset 0 -.2rem 0 #d2d2d2;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  font-weight: 800;
+  justify-content: center;
+  min-width: 4em;
+  padding: 0 1.2em;
+  transition: background-color .12s, color .12s, box-shadow .12s
+}
+
+@media(hover:hover) {
+  .MenuBarTabs .SegmentedToggle .SegmentedToggleOption:hover {
+    background-color: #394980;
+    box-shadow: inset 0 -.2rem 0 #b3820e;
+    color: #fff
+  }
+}
+
+.MenuBarTabs .SegmentedToggle .SegmentedToggleOption.pad-focused {
+  background-color: #394980;
+  box-shadow: inset 0 -.2rem 0 #b3820e;
+  color: #fff
+}
+
+@media(hover:none) {
+  .MenuBarTabs .SegmentedToggle .SegmentedToggleOption:active {
+    background-color: #394980;
+    box-shadow: inset 0 -.2rem 0 #b3820e;
+    color: #fff
+  }
+}
+
+.MenuBarTabs .SegmentedToggle .SegmentedToggleOption.SegmentedToggleOptionSelected {
+  background-color: #3c4b68;
+  box-shadow: inset 0 -.3rem 0 #ffb914;
+  color: #ffb914;
+  cursor: default
+}
+
+.MenuBarTabs .SegmentedToggle .SegmentedToggleOption:active,
+.MenuBarTabs .SegmentedToggle .SegmentedToggleOption[data-pressing] {
+  background-color: #2d384e;
+  box-shadow: inset 0 -.3rem 0 #ffb914;
+  color: #ffb914;
+  transition: none
+}
+
+.MenuBarTabs .SegmentedToggle .SegmentedToggleOption:not(:first-child) {
+  border-left: none
+}
+
+@media(max-width:600px) {
+  .MenuBarTabs .SegmentedToggle .SegmentedToggleOption {
+    padding: 0 1em
+  }
+
+  .MenuBarTabs .SegmentedToggle .SegmentedToggleOption:not(.SegmentedToggleOptionSelected) .MenuBarTabLabel {
+    display: none
+  }
+}
+
+.MenuBarTabsDropdown {
+  align-self: flex-start;
+  font-size: 1.2rem;
+  min-width: 0
+}
+
+.MenuBarTabsDropdown .Dropdown-root {
+  min-width: 0
+}
+
+.MenuBarTabsDropdown .BloxdDropdownControl {
+  align-items: center;
+  box-sizing: border-box;
+  color: #ffb914;
+  display: flex;
+  font-weight: 800;
+  height: max(4rem, 48px);
+  padding: 0 2.6em 0 1em
+}
+
+.MenuBarTabsDropdown .BloxdDropdownControl,
+.MenuBarTabsDropdown .BloxdDropdownControl:hover {
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), inset 0 -.3rem 0 #ffb914
+}
+
+.MenuBarTabsDropdown .BloxdDropdownControl .Dropdown-placeholder {
+  min-width: 0;
+  width: auto
+}
+
+.MenuBarTabsDropdown .MenuBarTabsDropdownMenu {
+  min-width: 100%;
+  width: max-content
+}
+
+.MenuBarTabs .MenuBarTab,
+.MenuBarTabsDropdown .MenuBarTab {
+  align-items: center;
+  display: flex;
+  gap: .5em;
+  min-width: 0;
+  white-space: nowrap
+}
+
+.MenuBarTabs .MenuBarTab .MenuBarTabLabel,
+.MenuBarTabsDropdown .MenuBarTab .MenuBarTabLabel {
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.MenuBarTabIcon {
+  display: contents
+}
+
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.UnlockedAchievementIcon {
+  display: inline-flex
+}
+
+.AchievementShowcaseBanner {
+  background: linear-gradient(#463bd9, #6d2895);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - .9rem), 0 100%);
+  display: flex;
+  gap: .5rem;
+  justify-content: space-around;
+  padding: .8rem .8rem 1.6rem
+}
+
+.AchievementShowcaseBanner .AchievementShowcaseSlot {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.4rem;
+  gap: .35rem;
+  min-width: 0;
+  width: 6.5rem
+}
+
+.AchievementShowcaseBanner .AchievementShowcaseSlot .AchievementShowcaseSlotTitle {
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  display: -webkit-box;
+  font-size: .8rem;
+  font-weight: 800;
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  white-space: normal
+}
+
+.AchievementShowcaseBanner .AchievementShowcaseSlot.Pickable {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(hover:hover) {
+  .AchievementShowcaseBanner .AchievementShowcaseSlot.Pickable:hover {
+    filter: brightness(1.15)
+  }
+}
+
+.AchievementShowcaseBanner .AchievementShowcaseSlot.Pickable.pad-focused {
+  filter: brightness(1.15)
+}
+
+@media(hover:none) {
+  .AchievementShowcaseBanner .AchievementShowcaseSlot.Pickable:active {
+    filter: brightness(1.15)
+  }
+}
+
+.AchievementShowcaseBanner .AchievementShowcaseSlot.Pickable:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px
+}
+
+.AchievementShowcaseBanner .AchievementShowcaseSlot.Pickable {
+  font-size: 1.4rem
+}
+
+.AchievementShowcaseBanner .AchievementShowcaseSlot.Empty:before {
+  border: 2px dashed #949494;
+  box-sizing: border-box;
+  content: "";
+  height: 2.5em;
+  width: 2.5em
+}
+
+.AchievementShowcaseBanner.Compact {
+  background: none;
+  clip-path: none;
+  gap: .25rem;
+  padding: 0
+}
+
+.AchievementShowcaseBanner.Compact .AchievementShowcaseSlot {
+  font-size: .7rem;
+  width: auto
+}
