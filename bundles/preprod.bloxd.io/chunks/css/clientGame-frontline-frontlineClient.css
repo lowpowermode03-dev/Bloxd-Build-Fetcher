@@ -1,0 +1,1256 @@
+.InGameUi[data-replay-ui-active] .DamageFeedback,
+body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .DirectionalDamage,
+body.DamageFeedbackLowShown .InGameUi:not([data-replay-ui-active]) .LowHealthOutline {
+  display: none
+}
+
+.DamageFeedback {
+  display: contents;
+  pointer-events: none
+}
+
+.DamageFeedback .DamageFeedbackFlash,
+.DamageFeedback .DamageFeedbackLow {
+  inset: 0;
+  position: fixed
+}
+
+.DamageFeedback .DamageFeedbackShade {
+  inset: 0;
+  position: absolute
+}
+
+.DamageFeedback .DamageFeedbackLow {
+  opacity: 0;
+  transition: opacity .7s ease-out
+}
+
+.DamageFeedback .DamageFeedbackLow.Active .DamageFeedbackShade {
+  animation: DamageFeedbackHeartbeat 1.3s ease-out infinite
+}
+
+.DamageFeedback .DamageFeedbackLow.Critical .DamageFeedbackShade {
+  animation-duration: .85s
+}
+
+.DamageFeedback .DamageFeedbackShade {
+  background: radial-gradient(ellipse at 50% 50%, rgba(208, 44, 44, 0) 34%, rgba(208, 44, 44, .16) 46%, rgba(208, 44, 44, .34) 56%, rgba(116, 25, 25, .56) 72%, rgba(116, 25, 25, .76) 86%, rgba(46, 10, 10, .88) 100%)
+}
+
+.DamageFeedback .DamageFeedbackFlash {
+  opacity: 0
+}
+
+.DamageFeedback .DamageFeedbackFlash .DamageFeedbackFlashGlow {
+  background: radial-gradient(ellipse var(--glowRx) var(--glowRy) at var(--glowX) var(--glowY), rgba(208, 44, 44, .9) 0, rgba(208, 44, 44, .62) 18%, rgba(208, 44, 44, .3) 42%, rgba(208, 44, 44, .1) 70%, rgba(208, 44, 44, 0) 100%);
+  inset: 0;
+  position: absolute
+}
+
+.DamageFeedback .DamageFeedbackFlash .DamageFeedbackFlashGlow.Everywhere {
+  background: radial-gradient(ellipse at 50% 50%, rgba(208, 44, 44, 0) 55%, rgba(208, 44, 44, .3) 75%, rgba(208, 44, 44, .62) 90%, rgba(208, 44, 44, .9) 100%)
+}
+
+.DamageFeedback .DamageFeedbackArcs {
+  left: 50%;
+  position: fixed;
+  top: 50%
+}
+
+.DamageFeedback .DamageFeedbackArc {
+  height: 46vmin;
+  opacity: 0;
+  position: absolute;
+  translate: -50% -50%;
+  width: 46vmin
+}
+
+.DamageFeedback .DamageFeedbackArc .DamageFeedbackArcBand {
+  background: conic-gradient(from -34deg, rgba(231, 49, 49, 0) 0deg, rgba(231, 49, 49, .016) 2.8333333333deg, rgba(231, 49, 49, .064) 5.6666666667deg, rgba(231, 49, 49, .139) 8.5deg, rgba(231, 49, 49, .238) 11.3333333333deg, rgba(231, 49, 49, .352) 14.1666666667deg, rgba(231, 49, 49, .475) 17deg, rgba(231, 49, 49, .598) 19.8333333333deg, rgba(231, 49, 49, .713) 22.6666666667deg, rgba(231, 49, 49, .811) 25.5deg, rgba(231, 49, 49, .886) 28.3333333333deg, rgba(231, 49, 49, .934) 31.1666666667deg, rgba(231, 49, 49, .95) 34deg, rgba(231, 49, 49, .934) 36.8333333333deg, rgba(231, 49, 49, .886) 39.6666666667deg, rgba(231, 49, 49, .811) 42.5deg, rgba(231, 49, 49, .713) 45.3333333333deg, rgba(231, 49, 49, .598) 48.1666666667deg, rgba(231, 49, 49, .475) 51deg, rgba(231, 49, 49, .352) 53.8333333333deg, rgba(231, 49, 49, .238) 56.6666666667deg, rgba(231, 49, 49, .139) 59.5deg, rgba(231, 49, 49, .064) 62.3333333333deg, rgba(231, 49, 49, .016) 65.1666666667deg, rgba(231, 49, 49, 0) 68deg, transparent 0deg);
+  inset: 0;
+  -webkit-mask: radial-gradient(closest-side, transparent 92.8%, #000 94.2%, #000 98.6%, transparent 99.6%), url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2 1' preserveAspectRatio='none'%3E%3Cpath d='M0 0h2L1 1Z'/%3E%3C/svg%3E") 50% .92vmin/2.40064vmin 1.936vmin no-repeat;
+  mask: radial-gradient(closest-side, transparent 92.8%, #000 94.2%, #000 98.6%, transparent 99.6%), url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2 1' preserveAspectRatio='none'%3E%3Cpath d='M0 0h2L1 1Z'/%3E%3C/svg%3E") 50% .92vmin/2.40064vmin 1.936vmin no-repeat;
+  position: absolute
+}
+
+@keyframes DamageFeedbackHeartbeat {
+  0% {
+    opacity: .66
+  }
+
+  10% {
+    opacity: 1
+  }
+
+  20% {
+    opacity: .76
+  }
+
+  30% {
+    opacity: .94
+  }
+
+  55%,
+  to {
+    opacity: .66
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .DamageFeedback .DamageFeedbackLow.Active .DamageFeedbackShade {
+    animation: none
+  }
+}
+
+.FrontlinePointMarkers {
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  position: fixed;
+  z-index: 1
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker {
+  left: 0;
+  position: absolute;
+  top: 0;
+  transform: translate(-50%, -50%);
+  translate: -100vw -100vh;
+  will-change: translate
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile {
+  --ownerColour: #838383;
+  background: color-mix(in srgb, var(--ownerColour) 18%, hsla(0, 0%, 6%, .6));
+  border: 2px solid var(--ownerColour);
+  display: grid;
+  place-items: center;
+  position: relative
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile.Owner-Red {
+  --ownerColour: #ee6f6f
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile.Owner-Blue {
+  --ownerColour: #5899f1
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile.Leader-Red .FrontlinePointFill {
+  background: #ee6f6f
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile.Leader-Blue .FrontlinePointFill {
+  background: #5899f1
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile.Contested:after {
+  animation: FrontlinePointContested .8s steps(2, jump-none) infinite;
+  border: 2px solid #ffd572;
+  content: "";
+  inset: -2px;
+  position: absolute
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile .FrontlinePointLetter {
+  color: var(--ownerColour);
+  font: 800 1.25rem Jetbrains Mono, monospace;
+  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile .FrontlinePointLetter .svg-inline--fa,
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile .FrontlinePointLetter.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile .FrontlinePointLetter .svg-inline--fa path:only-of-type,
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile .FrontlinePointLetter.svg-inline--fa path:only-of-type {
+  stroke: #101010;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile .FrontlinePointFill {
+  background: #d2d2d2;
+  bottom: 0;
+  height: .25rem;
+  left: 0;
+  position: absolute
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile.Owner-None .FrontlinePointLetter {
+  color: #fff
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile {
+  height: 2.5rem;
+  width: 2.5rem
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile .FrontlinePointLetter {
+  font-size: 1.5rem
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerLabels {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .125rem;
+  left: 50%;
+  position: absolute;
+  top: calc(100% + .125rem);
+  transform: translateX(-50%)
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerDistance,
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerHomeTurf {
+  background: hsla(0, 0%, 6%, .6);
+  font: 800 .6875rem Jetbrains Mono, monospace;
+  letter-spacing: .25em;
+  padding: 0 .3rem;
+  text-transform: uppercase;
+  white-space: nowrap
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerHomeTurf.Team-Red {
+  color: #ee6f6f
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerHomeTurf.Team-Blue {
+  color: #5899f1
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerDistance {
+  color: #fff;
+  letter-spacing: .1em;
+  text-transform: none
+}
+
+.FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerDistance:empty,
+.InGameUi[data-replay-ui-active] .FrontlinePlate,
+.InGameUi[data-replay-ui-active] .FrontlinePointMarkers,
+.InGameUi[data-replay-ui-active] .FrontlineScoreboardContainer,
+body.FrontlineCustomCrosshair .Crosshair:not(.CrosshairInEditor),
+body.FrontlineCustomCrosshair .CrosshairShapes:not(.CrosshairInEditor),
+body.FrontlineCustomCrosshair .GunCrosshairWrapper {
+  display: none
+}
+
+.InGameUi[data-replay-ui-active][data-replay-hide-crosshair] .FrontlineReticle {
+  visibility: hidden
+}
+
+.FrontlineReticle {
+  display: none;
+  height: 4rem;
+  left: 50%;
+  pointer-events: none;
+  position: fixed;
+  top: 50%;
+  transition: transform .1s ease-out;
+  translate: -50% -50%;
+  width: 4rem;
+  z-index: 1
+}
+
+.FrontlineReticle.Pressed {
+  transform: scale(1.4)
+}
+
+.FrontlineReticle svg {
+  fill: none;
+  display: block;
+  height: 100%;
+  overflow: visible;
+  width: 100%
+}
+
+.FrontlineReticle svg circle:not(.Fill),
+.FrontlineReticle svg line,
+.FrontlineReticle svg path {
+  stroke: #fff;
+  stroke-linecap: square;
+  filter: drop-shadow(0 0 1px #101010) drop-shadow(0 0 1px #101010)
+}
+
+.FrontlineReticle svg circle.Ring {
+  filter: none
+}
+
+.FrontlineReticle svg circle.Ring.Outline {
+  stroke: #101010
+}
+
+.FrontlineReticle svg .Fill {
+  fill: #fff;
+  stroke: none;
+  filter: drop-shadow(0 0 1px #101010)
+}
+
+.FrontlineReticle svg .Label {
+  font: 800 4px Jetbrains Mono, monospace
+}
+
+.FrontlinePlate {
+  --toneColour: #fff;
+  --leaderColour: #d2d2d2;
+  background: linear-gradient(180deg, hsla(0, 0%, 6%, .8), hsla(0, 0%, 6%, .6));
+  box-sizing: border-box;
+  clip-path: polygon(.875rem 0, 100% 0, 100% calc(100% - .875rem), calc(100% - .875rem) 100%, 0 100%, 0 .875rem);
+  color: #fff;
+  pointer-events: none;
+  position: relative
+}
+
+.FrontlinePlate .FrontlineBracket {
+  border: 2px solid var(--toneColour);
+  height: .75rem;
+  position: absolute;
+  width: .75rem
+}
+
+.FrontlinePlate .FrontlineBracket.TopRight {
+  border-bottom: 0;
+  border-left: 0;
+  right: .25rem;
+  top: .25rem
+}
+
+.FrontlinePlate .FrontlineBracket.BottomLeft {
+  border-right: 0;
+  border-top: 0;
+  bottom: .25rem;
+  left: .25rem
+}
+
+.FrontlinePlate .FrontlinePlateMeta {
+  color: color-mix(in srgb, var(--toneColour) 70%, #fff);
+  font: 800 .6875rem Jetbrains Mono, monospace;
+  letter-spacing: .25em;
+  text-transform: uppercase
+}
+
+.FrontlinePlate .FrontlineBar {
+  display: flex;
+  gap: .1875rem;
+  margin-top: .5rem
+}
+
+.FrontlinePlate .FrontlineBar i {
+  background: hsla(0, 0%, 96%, .1);
+  flex: 1 1;
+  height: .4375rem;
+  transform: skewX(-25deg)
+}
+
+.FrontlinePlate .FrontlineBar i.Lit {
+  background: var(--leaderColour);
+  box-shadow: 0 0 .375rem var(--leaderColour)
+}
+
+.FrontlinePlate {
+  margin-bottom: 1rem;
+  max-width: min(36rem, 90vw);
+  min-width: min(26rem, 90vw);
+  padding: .625rem 1.125rem .75rem
+}
+
+.FrontlinePlate.Status-capturing {
+  --toneColour: #4ad98a
+}
+
+.FrontlinePlate.Status-contesting {
+  --toneColour: #ffd572
+}
+
+.FrontlinePlate.Status-defending {
+  --toneColour: #ff922b
+}
+
+.FrontlinePlate.Leader-Red {
+  --leaderColour: #ee6f6f
+}
+
+.FrontlinePlate.Leader-Blue {
+  --leaderColour: #5899f1
+}
+
+.FrontlinePlate .FrontlinePlateRow {
+  align-items: center;
+  display: flex;
+  gap: .875rem
+}
+
+.FrontlinePlate .FrontlinePlateRow .FrontlineObjective {
+  background: color-mix(in srgb, var(--leaderColour) 18%, transparent);
+  border: 2px solid var(--leaderColour);
+  color: var(--leaderColour);
+  display: grid;
+  font: 800 2.125rem Jetbrains Mono, monospace;
+  height: 2.875rem;
+  place-items: center;
+  width: 2.875rem
+}
+
+.FrontlinePlate .FrontlinePlateRow .FrontlinePlateMiddle {
+  flex: 1 1
+}
+
+.FrontlinePlate .FrontlinePlateRow .FrontlinePercent {
+  font: 800 1.875rem Jetbrains Mono, monospace
+}
+
+.FrontlinePlate .FrontlinePlateRow .FrontlinePercent small {
+  color: #adadad;
+  font-size: .875rem
+}
+
+.FrontlinePlate .FrontlinePlateStatus {
+  color: var(--toneColour);
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  line-height: 1.05;
+  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010;
+  text-transform: uppercase
+}
+
+.FrontlinePlate .FrontlinePlateStatus .svg-inline--fa,
+.FrontlinePlate .FrontlinePlateStatus.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.FrontlinePlate .FrontlinePlateStatus .svg-inline--fa path:only-of-type,
+.FrontlinePlate .FrontlinePlateStatus.svg-inline--fa path:only-of-type {
+  stroke: #101010;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.FrontlinePlate.FrontlineAlert {
+  border-top: 2px solid var(--toneColour);
+  min-width: min(28.75rem, 90vw);
+  padding: .75rem 2.125rem .875rem;
+  text-align: center
+}
+
+.FrontlinePlate.FrontlineAlert .FrontlinePlateStatus {
+  font-size: 1.375rem;
+  letter-spacing: .08em;
+  line-height: 1.2
+}
+
+.FrontlinePlate.FrontlineAlert.Tone-good {
+  --toneColour: #4ad98a
+}
+
+.FrontlinePlate.FrontlineAlert.Tone-bad {
+  --toneColour: #ee6f6f
+}
+
+.FrontlinePlate.FrontlineAlert.Tone-neutral {
+  --toneColour: #ffd572
+}
+
+.FrontlineScoreboardContainer {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  left: 0;
+  pointer-events: none;
+  position: absolute;
+  right: 0;
+  top: .5rem;
+  z-index: 14
+}
+
+.FrontlineScoreboardContainer.Below {
+  top: calc(var(--InGameHeaderRowsHeight, 2.5rem) + .25rem)
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard {
+  --toneColour: #fff;
+  --leaderColour: #d2d2d2;
+  background: linear-gradient(180deg, hsla(0, 0%, 6%, .8), hsla(0, 0%, 6%, .6));
+  box-sizing: border-box;
+  clip-path: polygon(.875rem 0, 100% 0, 100% calc(100% - .875rem), calc(100% - .875rem) 100%, 0 100%, 0 .875rem);
+  color: #fff;
+  pointer-events: none;
+  position: relative
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineBracket {
+  border: 2px solid var(--toneColour);
+  height: .75rem;
+  position: absolute;
+  width: .75rem
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineBracket.TopRight {
+  border-bottom: 0;
+  border-left: 0;
+  right: .25rem;
+  top: .25rem
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineBracket.BottomLeft {
+  border-right: 0;
+  border-top: 0;
+  bottom: .25rem;
+  left: .25rem
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePlateMeta {
+  color: color-mix(in srgb, var(--toneColour) 70%, #fff);
+  font: 800 .6875rem Jetbrains Mono, monospace;
+  letter-spacing: .25em;
+  text-transform: uppercase
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineBar {
+  display: flex;
+  gap: .1875rem;
+  margin-top: .5rem
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineBar i {
+  background: hsla(0, 0%, 96%, .1);
+  flex: 1 1;
+  height: .4375rem;
+  transform: skewX(-25deg)
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineBar i.Lit {
+  background: var(--leaderColour);
+  box-shadow: 0 0 .375rem var(--leaderColour)
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard {
+  align-items: center;
+  display: flex;
+  gap: 1.75rem;
+  padding: .5rem 1.5rem
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore {
+  align-items: center;
+  display: flex;
+  gap: .875rem
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore.Team-Red {
+  --leaderColour: #ee6f6f
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore.Team-Blue {
+  --leaderColour: #5899f1
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore.Enemy {
+  flex-direction: row-reverse
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore.Enemy .FrontlineTeamTrack {
+  text-align: right
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore.Enemy .FrontlineTeamTrack .FrontlineBar {
+  flex-direction: row-reverse
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore .FrontlineTickets {
+  color: var(--leaderColour);
+  font: 800 2.25rem Jetbrains Mono, monospace;
+  line-height: 1;
+  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore .FrontlineTickets .svg-inline--fa,
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore .FrontlineTickets.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore .FrontlineTickets .svg-inline--fa path:only-of-type,
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore .FrontlineTickets.svg-inline--fa path:only-of-type {
+  stroke: #101010;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore .FrontlineTickets .Lead {
+  color: #adadad
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore .FrontlineTeamTrack {
+  width: var(--frontlineTrackWidth, 14rem)
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore .FrontlineTeamTrack .FrontlinePlateMeta {
+  color: var(--leaderColour)
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore .FrontlineTeamTrack .FrontlineBar {
+  gap: .125rem;
+  margin-top: .3125rem
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore .FrontlineTeamTrack .FrontlineBar i {
+  height: .375rem
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoints {
+  display: flex;
+  gap: .5rem
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint {
+  --ownerColour: #838383;
+  background: color-mix(in srgb, var(--ownerColour) 18%, transparent);
+  border: 2px solid var(--ownerColour);
+  display: grid;
+  place-items: center;
+  position: relative
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint.Owner-Red {
+  --ownerColour: #ee6f6f
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint.Owner-Blue {
+  --ownerColour: #5899f1
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint.Leader-Red .FrontlinePointFill {
+  background: #ee6f6f
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint.Leader-Blue .FrontlinePointFill {
+  background: #5899f1
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint.Contested:after {
+  animation: FrontlinePointContested .8s steps(2, jump-none) infinite;
+  border: 2px solid #ffd572;
+  content: "";
+  inset: -2px;
+  position: absolute
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint .FrontlinePointLetter {
+  color: var(--ownerColour);
+  font: 800 1.25rem Jetbrains Mono, monospace;
+  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint .FrontlinePointLetter .svg-inline--fa,
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint .FrontlinePointLetter.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint .FrontlinePointLetter .svg-inline--fa path:only-of-type,
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint .FrontlinePointLetter.svg-inline--fa path:only-of-type {
+  stroke: #101010;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint .FrontlinePointFill {
+  background: #d2d2d2;
+  bottom: 0;
+  height: .25rem;
+  left: 0;
+  position: absolute
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint.Owner-None .FrontlinePointLetter {
+  color: #fff
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint {
+  height: 2.25rem;
+  width: 2.25rem
+}
+
+.FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint.Here {
+  outline: 2px solid #fff;
+  outline-offset: 2px
+}
+
+.FrontlineScoreboardContainer .FrontlineClockTab {
+  align-items: baseline;
+  background: hsla(0, 0%, 6%, .6);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - .5rem), calc(100% - .5rem) 100%, .5rem 100%, 0 calc(100% - .5rem));
+  color: #fff;
+  display: flex;
+  gap: .75rem;
+  padding: .25rem 1.25rem .375rem
+}
+
+.FrontlineScoreboardContainer .FrontlineClockTab .FrontlineClock {
+  font: 800 1.5rem Jetbrains Mono, monospace;
+  line-height: 1;
+  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
+}
+
+.FrontlineScoreboardContainer .FrontlineClockTab .FrontlineClock .svg-inline--fa,
+.FrontlineScoreboardContainer .FrontlineClockTab .FrontlineClock.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.FrontlineScoreboardContainer .FrontlineClockTab .FrontlineClock .svg-inline--fa path:only-of-type,
+.FrontlineScoreboardContainer .FrontlineClockTab .FrontlineClock.svg-inline--fa path:only-of-type {
+  stroke: #101010;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.FrontlineScoreboardContainer .FrontlineClockTab .FrontlineClock.Urgent {
+  color: #ffd572
+}
+
+.FrontlineScoreboardContainer .FrontlineClockTab .FrontlinePlateMeta {
+  color: #adadad;
+  font: 800 .6875rem Jetbrains Mono, monospace;
+  letter-spacing: .25em;
+  text-transform: uppercase
+}
+
+@keyframes FrontlinePointContested {
+  0% {
+    opacity: 1
+  }
+
+  to {
+    opacity: 0
+  }
+}
+
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.FrontlineRoundEnd {
+  --resultColour: #ffd572;
+  --resultGlow: rgba(255, 185, 20, .6);
+  color: #fff;
+  font-family: Jetbrains Mono, monospace;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  position: fixed;
+  z-index: 15
+}
+
+.FrontlineRoundEnd.Result-defeat {
+  --resultColour: #ee6f6f;
+  --resultGlow: hsla(0, 79%, 68%, .55)
+}
+
+.FrontlineRoundEnd.Result-draw {
+  --resultColour: #d2d2d2;
+  --resultGlow: hsla(0, 0%, 82%, .4)
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndVeil {
+  animation: FrontlineRoundEndFadeIn .25s ease-out both;
+  background: repeating-linear-gradient(180deg, hsla(0, 0%, 96%, .1) 0 1px, transparent 1px 4px), radial-gradient(ellipse at center, hsla(0, 0%, 6%, .92), hsla(0, 0%, 6%, .99));
+  inset: 0;
+  position: absolute
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndVeil:after {
+  animation: FrontlineRoundEndScan .9s cubic-bezier(.4, 0, .6, 1) .1s;
+  background: var(--resultColour);
+  box-shadow: 0 0 1.5rem .25rem var(--resultGlow);
+  content: "";
+  height: .2rem;
+  left: 0;
+  opacity: 0;
+  position: absolute;
+  right: 0;
+  top: 0
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndTitle {
+  align-items: center;
+  animation: FrontlineRoundEndRise .7s cubic-bezier(.7, 0, .2, 1) var(--titleRiseMs) forwards;
+  display: flex;
+  flex-direction: column;
+  font-size: min(8rem, 14vw);
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  translate: -50% -50%
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndTitle:before {
+  animation: FrontlineRoundEndSweep .6s cubic-bezier(.2, .8, .2, 1) .5s forwards;
+  background: linear-gradient(90deg, transparent, var(--resultColour) 20%, var(--resultColour) 80%, transparent);
+  content: "";
+  height: .2rem;
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: scaleX(0);
+  translate: -50% .47em;
+  width: 140%
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndResult {
+  color: var(--resultColour);
+  display: flex;
+  filter: drop-shadow(0 0 1.5rem var(--resultGlow));
+  font-weight: 800;
+  letter-spacing: .08em;
+  line-height: 1;
+  padding: .5rem 2rem;
+  position: relative;
+  text-shadow: -2px -2px 0 #101010, -2px -1px 0 #101010, -2px 0 0 #101010, -2px 1px 0 #101010, -2px 2px 0 #101010, -1px -2px 0 #101010, -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, -1px 2px 0 #101010, 0 -2px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 0 2px 0 #101010, 1px -2px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010, 1px 2px 0 #101010, 2px -2px 0 #101010, 2px -1px 0 #101010, 2px 0 0 #101010, 2px 1px 0 #101010, 2px 2px 0 #101010;
+  text-transform: uppercase
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndResult .svg-inline--fa,
+.FrontlineRoundEnd .FrontlineRoundEndResult.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndResult .svg-inline--fa path:only-of-type,
+.FrontlineRoundEnd .FrontlineRoundEndResult.svg-inline--fa path:only-of-type {
+  stroke: #101010;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 4px;
+  stroke-linejoin: round
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndResult .FrontlineBracket {
+  animation: FrontlineRoundEndLockOn .5s cubic-bezier(.2, .8, .2, 1) .2s both;
+  border: .3rem solid var(--resultColour);
+  height: 1.75rem;
+  position: absolute;
+  width: 1.75rem
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndResult .FrontlineBracket.TopLeft {
+  --out: -1;
+  border-bottom: 0;
+  border-right: 0;
+  left: 0;
+  top: 0
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndResult .FrontlineBracket.BottomRight {
+  --out: 1;
+  border-left: 0;
+  border-top: 0;
+  bottom: 0;
+  right: 0
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndResult span {
+  animation: FrontlineRoundEndLetterIn .65s linear calc(var(--letter)*55ms) forwards;
+  display: inline-block;
+  opacity: 0;
+  white-space: pre
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndScore {
+  align-items: center;
+  animation: FrontlineRoundEndFadeUp .4s ease-out .9s forwards;
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  opacity: 0
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndScore .FrontlineRoundEndComeback {
+  background: var(--resultColour);
+  color: #101010;
+  font: 800 .6875rem Jetbrains Mono, monospace;
+  letter-spacing: .25em;
+  padding: .25rem .6rem;
+  text-transform: uppercase
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndScore .FrontlineRoundEndTickets {
+  font-size: 1.75rem;
+  font-weight: 800;
+  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndScore .FrontlineRoundEndTickets .svg-inline--fa,
+.FrontlineRoundEnd .FrontlineRoundEndScore .FrontlineRoundEndTickets.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndScore .FrontlineRoundEndTickets .svg-inline--fa path:only-of-type,
+.FrontlineRoundEnd .FrontlineRoundEndScore .FrontlineRoundEndTickets.svg-inline--fa path:only-of-type {
+  stroke: #101010;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndScore .FrontlineRoundEndTickets .Friendly {
+  color: var(--resultColour)
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndScore .FrontlineRoundEndTickets .Enemy {
+  color: #d2d2d2
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndMvps {
+  grid-column-gap: 1rem;
+  column-gap: 1rem;
+  display: grid;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  left: 50%;
+  position: absolute;
+  top: 20vh;
+  translate: -50% 0;
+  width: min(90vw, var(--columns)*32vh)
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineRoundEndLineup {
+  grid-column: 1/-1;
+  height: 46vh
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard {
+  --placeColour: #ffd572;
+  --teamColour: #ee6f6f;
+  --toneColour: var(--placeColour);
+  align-self: start;
+  animation: FrontlineMvpCardIn .45s cubic-bezier(.2, .8, .2, 1) var(--revealMs) both;
+  background: linear-gradient(180deg, hsla(0, 0%, 6%, .8), hsla(0, 0%, 6%, .6));
+  border-top: .2rem solid var(--placeColour);
+  box-sizing: border-box;
+  clip-path: polygon(.875rem 0, 100% 0, 100% calc(100% - .875rem), calc(100% - .875rem) 100%, 0 100%, 0 .875rem);
+  color: #fff;
+  justify-self: center;
+  padding: .5rem .75rem .6rem;
+  pointer-events: none;
+  position: relative;
+  text-align: center;
+  width: min(100%, 12rem)
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard .FrontlineBracket {
+  border: 2px solid var(--toneColour);
+  height: .75rem;
+  position: absolute;
+  width: .75rem
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard .FrontlineBracket.TopRight {
+  border-bottom: 0;
+  border-left: 0;
+  right: .25rem;
+  top: .25rem
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard .FrontlineBracket.BottomLeft {
+  border-right: 0;
+  border-top: 0;
+  bottom: .25rem;
+  left: .25rem
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard.Place-1 {
+  box-shadow: inset 0 0 2rem rgba(255, 185, 20, .3);
+  padding: .75rem 1rem .875rem;
+  width: min(100%, 16rem)
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard.Place-1 .FrontlineMvpPlace {
+  font-size: 2rem;
+  letter-spacing: .3em
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard.Place-1 .FrontlineMvpLine {
+  font-size: 1.0625rem
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard.Place-2 {
+  --placeColour: #d2d2d2
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard.Place-3 {
+  --placeColour: #ff922b
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard.Team-Blue {
+  --teamColour: #5899f1
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard .FrontlineMvpPlace {
+  color: var(--placeColour);
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: .2em;
+  text-transform: uppercase
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard .FrontlineMvpLine {
+  font-size: .875rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: .3rem;
+  overflow-wrap: break-word
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard .FrontlineMvpLine .FrontlineMvpName {
+  color: var(--teamColour)
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard .FrontlineMvpKit {
+  color: #d2d2d2;
+  font: 800 .6875rem Jetbrains Mono, monospace;
+  letter-spacing: .25em;
+  margin-top: .4rem;
+  text-transform: uppercase
+}
+
+.FrontlineRoundEnd .FrontlineRoundEndNext {
+  animation: FrontlineRoundEndFadeIn .6s ease-out 6s forwards;
+  bottom: 6%;
+  font: 800 .6875rem Jetbrains Mono, monospace;
+  font-size: .875rem;
+  left: 50%;
+  letter-spacing: .25em;
+  opacity: 0;
+  position: absolute;
+  text-transform: uppercase;
+  translate: -50% 0;
+  white-space: nowrap
+}
+
+.InGameUi[data-replay-ui-active] .FrontlineRoundEnd {
+  display: none
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  .FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard,
+  .FrontlineRoundEnd .FrontlineRoundEndResult .FrontlineBracket,
+  .FrontlineRoundEnd .FrontlineRoundEndResult span {
+    animation-name: FrontlineRoundEndFadeIn
+  }
+
+  .FrontlineRoundEnd .FrontlineRoundEndVeil:after {
+    animation: none
+  }
+}
+
+@keyframes FrontlineRoundEndFadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes FrontlineRoundEndFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(.75rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: none
+  }
+}
+
+@keyframes FrontlineRoundEndScan {
+  0% {
+    opacity: 1;
+    transform: none
+  }
+
+  to {
+    opacity: .4;
+    transform: translateY(100vh)
+  }
+}
+
+@keyframes FrontlineRoundEndRise {
+  to {
+    transform: translateY(-34vh) scale(.55)
+  }
+}
+
+@keyframes FrontlineRoundEndSweep {
+  to {
+    transform: scaleX(1)
+  }
+}
+
+@keyframes FrontlineRoundEndLockOn {
+  0% {
+    opacity: 0;
+    transform: translate(calc(var(--out)*2.5rem), calc(var(--out)*2.5rem))
+  }
+
+  40% {
+    opacity: 1
+  }
+
+  55% {
+    opacity: .2
+  }
+
+  70% {
+    opacity: 1
+  }
+
+  to {
+    opacity: 1;
+    transform: none
+  }
+}
+
+@keyframes FrontlineRoundEndLetterIn {
+  0% {
+    color: #fff;
+    opacity: 0;
+    transform: translateX(-.25em)
+  }
+
+  15% {
+    opacity: 1
+  }
+
+  25% {
+    opacity: 0
+  }
+
+  40% {
+    opacity: 1;
+    transform: translateX(.05em)
+  }
+
+  55% {
+    opacity: .4
+  }
+
+  70% {
+    color: #fff;
+    opacity: 1;
+    transform: none
+  }
+
+  to {
+    color: var(--resultColour);
+    opacity: 1;
+    transform: none
+  }
+}
+
+@keyframes FrontlineMvpCardIn {
+  0% {
+    clip-path: polygon(0 0, 0 0, 0 calc(100% - .875rem), 0 100%, 0 100%, 0 .875rem);
+    filter: brightness(2.5)
+  }
+}

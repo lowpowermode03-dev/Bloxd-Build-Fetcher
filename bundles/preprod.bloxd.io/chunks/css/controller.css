@@ -1,0 +1,1355 @@
+html.PadHidesCursor,
+html.PadHidesCursor :not([data-pad-cursor-probe], [data-pad-cursor-probe] *) {
+  cursor: none !important
+}
+
+html.PadLargePointer {
+  --pad-reticle-arm: 1.6rem;
+  --pad-reticle-thickness: 0.5rem
+}
+
+.PadReticle {
+  --pad-reticle-gap: 0.2rem;
+  background: linear-gradient(#f5c542, #f5c542) 0 0/min(var(--pad-reticle-arm, 1rem), 40%) var(--pad-reticle-thickness, .25rem) no-repeat, linear-gradient(#f5c542, #f5c542) 0 0/var(--pad-reticle-thickness, .25rem) min(var(--pad-reticle-arm, 1rem), 40%) no-repeat, linear-gradient(#f5c542, #f5c542) 100% 0/min(var(--pad-reticle-arm, 1rem), 40%) var(--pad-reticle-thickness, .25rem) no-repeat, linear-gradient(#f5c542, #f5c542) 100% 0/var(--pad-reticle-thickness, .25rem) min(var(--pad-reticle-arm, 1rem), 40%) no-repeat, linear-gradient(#f5c542, #f5c542) 0 100%/min(var(--pad-reticle-arm, 1rem), 40%) var(--pad-reticle-thickness, .25rem) no-repeat, linear-gradient(#f5c542, #f5c542) 0 100%/var(--pad-reticle-thickness, .25rem) min(var(--pad-reticle-arm, 1rem), 40%) no-repeat, linear-gradient(#f5c542, #f5c542) 100% 100%/min(var(--pad-reticle-arm, 1rem), 40%) var(--pad-reticle-thickness, .25rem) no-repeat, linear-gradient(#f5c542, #f5c542) 100% 100%/var(--pad-reticle-thickness, .25rem) min(var(--pad-reticle-arm, 1rem), 40%) no-repeat;
+  box-sizing: content-box;
+  left: 0;
+  margin: calc(var(--pad-reticle-gap)*-1);
+  opacity: 0;
+  padding: var(--pad-reticle-gap);
+  position: fixed;
+  top: 0
+}
+
+@media(forced-colors:active) {
+  .PadReticle {
+    background: linear-gradient(Highlight, Highlight) 0 0/min(var(--pad-reticle-arm, 1rem), 40%) var(--pad-reticle-thickness, .25rem) no-repeat, linear-gradient(Highlight, Highlight) 0 0/var(--pad-reticle-thickness, .25rem) min(var(--pad-reticle-arm, 1rem), 40%) no-repeat, linear-gradient(Highlight, Highlight) 100% 0/min(var(--pad-reticle-arm, 1rem), 40%) var(--pad-reticle-thickness, .25rem) no-repeat, linear-gradient(Highlight, Highlight) 100% 0/var(--pad-reticle-thickness, .25rem) min(var(--pad-reticle-arm, 1rem), 40%) no-repeat, linear-gradient(Highlight, Highlight) 0 100%/min(var(--pad-reticle-arm, 1rem), 40%) var(--pad-reticle-thickness, .25rem) no-repeat, linear-gradient(Highlight, Highlight) 0 100%/var(--pad-reticle-thickness, .25rem) min(var(--pad-reticle-arm, 1rem), 40%) no-repeat, linear-gradient(Highlight, Highlight) 100% 100%/min(var(--pad-reticle-arm, 1rem), 40%) var(--pad-reticle-thickness, .25rem) no-repeat, linear-gradient(Highlight, Highlight) 100% 100%/var(--pad-reticle-thickness, .25rem) min(var(--pad-reticle-arm, 1rem), 40%) no-repeat;
+    color: CanvasText;
+    forced-color-adjust: none
+  }
+
+  .PadReticle>* {
+    forced-color-adjust: auto
+  }
+}
+
+.PadReticle {
+  filter: drop-shadow(0 0 .08rem rgba(0, 0, 0, .7));
+  pointer-events: none;
+  transition: transform 80ms ease-out, width 80ms ease-out, height 80ms ease-out, opacity .12s
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .PadReticle {
+    transition: none
+  }
+}
+
+.PadReticle.Visible {
+  opacity: 1
+}
+
+.PadReticle.Snap {
+  transition: opacity .12s
+}
+
+.ControllerGlyph {
+  --pad-glyph-height: min(var(--pad-glyph-size, 1.5em), calc(var(--pad-glyph-max-width, 1000em)/var(--pad-glyph-aspect, 1)));
+  display: inline-block;
+  flex-shrink: 0;
+  height: var(--pad-glyph-height);
+  position: relative;
+  vertical-align: middle;
+  width: calc(var(--pad-glyph-height)*var(--pad-glyph-aspect, 1))
+}
+
+.ControllerGlyph:before {
+  background-color: currentColor;
+  content: "";
+  inset: 0;
+  mask-image: var(--pad-glyph-mask);
+  -webkit-mask-image: var(--pad-glyph-mask);
+  mask-position: center;
+  -webkit-mask-position: center;
+  mask-repeat: no-repeat;
+  -webkit-mask-repeat: no-repeat;
+  mask-size: contain;
+  -webkit-mask-size: contain;
+  position: absolute
+}
+
+@media(forced-colors:active) {
+  .ControllerGlyph:before {
+    background-color: CanvasText;
+    forced-color-adjust: none
+  }
+}
+
+.SmallTextBold .ControllerGlyph,
+.SmallTextLight .ControllerGlyph {
+  filter: drop-shadow(0 0 1px #2e3a66)
+}
+
+@keyframes dropStackFillGrow {
+  0% {
+    transform: scaleX(0)
+  }
+
+  to {
+    transform: scaleX(1)
+  }
+}
+
+.DropStackFillTrack {
+  background: rgba(23, 29, 51, .6);
+  border: 1px solid #2e3a66;
+  height: .4rem;
+  overflow: hidden;
+  width: 7rem
+}
+
+.DropStackFillTrack .DropStackFillBar {
+  animation: dropStackFillGrow var(--pad-drop-stack-hold) linear both;
+  background: #ffb914;
+  height: 100%;
+  transform-origin: left
+}
+
+@media(forced-colors:active) {
+  .DropStackFillTrack .DropStackFillBar {
+    background: Highlight;
+    forced-color-adjust: none
+  }
+}
+
+.PadActionHint,
+.PadAttackLatchedHint {
+  align-items: center;
+  display: flex;
+  font-size: 1.2rem;
+  gap: .4em;
+  left: 50%;
+  opacity: .9;
+  pointer-events: none;
+  position: fixed;
+  top: calc(50% + 2.2rem);
+  transform: translateX(-50%);
+  white-space: nowrap;
+  z-index: 1
+}
+
+html.PadLargePointer .PadActionHint,
+html.PadLargePointer .PadAttackLatchedHint {
+  font-size: 1.8rem
+}
+
+.PadActionHint {
+  gap: 1.2em
+}
+
+@media(forced-colors:active) {
+  .PadActionHint {
+    background: Canvas;
+    padding: .15em .4em
+  }
+}
+
+.PadActionHintEntry {
+  align-items: center;
+  display: flex;
+  gap: .4em
+}
+
+.PadAttackLatchedHint {
+  background: rgba(29, 37, 64, .85);
+  border-radius: 0;
+  color: #fff;
+  opacity: 1;
+  padding: .25em .75em;
+  top: calc(50% + 6.6rem)
+}
+
+html.PadLargePointer .PadAttackLatchedHint {
+  top: calc(50% + 9.6rem)
+}
+
+@keyframes padDropStackFillAppear {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: .9
+  }
+}
+
+.PadDropStackFill {
+  align-items: center;
+  animation: padDropStackFillAppear .1s .2s both;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.1rem;
+  gap: .25rem;
+  left: 50%;
+  pointer-events: none;
+  position: fixed;
+  top: calc(50% + 4.2rem);
+  transform: translateX(-50%);
+  white-space: nowrap;
+  z-index: 1
+}
+
+html.PadLargePointer .PadDropStackFill {
+  font-size: 1.65rem;
+  top: calc(50% + 5.4rem)
+}
+
+.PadActionHintMore {
+  opacity: .75
+}
+
+.PadReticle.InventorySlotCursorRing {
+  --pad-reticle-gap: 0;
+  z-index: 16
+}
+
+.InventorySlotCursorHints {
+  align-items: flex-end;
+  bottom: 1rem;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  font-size: max(10px, 1rem + clamp(0px, min(100vh, 56.25vw) - 720px, 720px)*.016);
+  gap: .3em;
+  pointer-events: none;
+  position: fixed;
+  right: 1rem;
+  z-index: 16
+}
+
+html.PadLargePointer .InventorySlotCursorHints {
+  font-size: calc(1.5*max(10px, 1rem + clamp(0px, min(100vh, 56.25vw) - 720px, 720px) * .016))
+}
+
+.InventorySlotCursorHints .InventorySlotCursorHint {
+  align-items: center;
+  background-color: rgba(23, 29, 51, .6);
+  display: flex;
+  gap: .3em;
+  padding: .15em .5em .15em .3em;
+  position: relative
+}
+
+.InventorySlotCursorHints .InventorySlotCursorHint .DropStackFillTrack {
+  animation: inventoryDropStackFillAppear .1s .2s both;
+  border: none;
+  bottom: .1em;
+  height: .2em;
+  left: .4em;
+  position: absolute;
+  right: .4em;
+  width: auto
+}
+
+@keyframes inventoryDropStackFillAppear {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes padKeyboardCaretBlink {
+
+  0%,
+  55% {
+    opacity: 1
+  }
+
+  56%,
+  to {
+    opacity: 0
+  }
+}
+
+.PadKeyboard {
+  --pad-keyboard-chrome: 4.6rem;
+  --pad-keyboard-min-key: 26px;
+  --boxBackground: rgba(29, 37, 64, .94);
+  box-sizing: border-box;
+  color: #f6f6f6;
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  left: 50%;
+  padding: .4rem;
+  position: fixed;
+  touch-action: manipulation;
+  transform: translateX(-50%);
+  -webkit-user-select: none;
+  user-select: none;
+  width: min(56rem, 100vw - 2rem);
+  z-index: 24
+}
+
+.PadKeyboard.PadKeyboardBottom {
+  bottom: .5rem
+}
+
+.PadKeyboard.PadKeyboardTop {
+  flex-direction: column-reverse;
+  top: .5rem
+}
+
+.PadKeyboard.PadKeyboardMultiline {
+  --pad-keyboard-chrome: 6.4rem
+}
+
+.PadKeyboard .PadKeyboardPreview {
+  --boxBackground: #222c4d;
+  align-items: center;
+  display: flex;
+  gap: .6rem;
+  padding: .3rem .6rem
+}
+
+.PadKeyboard .PadKeyboardPreview .PadKeyboardPreviewLabel {
+  color: #ffce5b;
+  flex-shrink: 0;
+  font-size: 1.1rem;
+  max-width: 25%;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.PadKeyboard .PadKeyboardPreview .PadKeyboardPreviewText {
+  flex: 1 1;
+  font-size: 1.4rem;
+  height: 1.8rem;
+  line-height: 1.8rem;
+  min-width: 0;
+  overflow: hidden;
+  position: relative;
+  white-space: pre
+}
+
+.PadKeyboard .PadKeyboardPreview .PadKeyboardPreviewText.PadKeyboardPreviewMultiline {
+  height: auto;
+  max-height: 3.6rem;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap
+}
+
+.PadKeyboard .PadKeyboardPreview .PadKeyboardCaret {
+  animation: padKeyboardCaretBlink 1s infinite;
+  background: #ffb914;
+  display: inline-block;
+  height: 1.5rem;
+  margin: 0 -.075rem;
+  vertical-align: middle;
+  width: .15rem
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .PadKeyboard .PadKeyboardPreview .PadKeyboardCaret {
+    animation: none
+  }
+}
+
+@media(forced-colors:active) {
+  .PadKeyboard .PadKeyboardPreview .PadKeyboardCaret {
+    background: CanvasText;
+    forced-color-adjust: none
+  }
+}
+
+.PadKeyboard .PadKeyboardPreview .PadKeyboardPreviewSelection {
+  background: rgba(46, 128, 238, .6)
+}
+
+@media(forced-colors:active) {
+  .PadKeyboard .PadKeyboardPreview .PadKeyboardPreviewSelection {
+    background: Highlight;
+    color: HighlightText;
+    forced-color-adjust: none
+  }
+}
+
+.PadKeyboard .PadKeyboardPreview .PadKeyboardPreviewPlaceholder {
+  color: #adadad
+}
+
+.PadKeyboard .PadKeyboardRows {
+  display: flex;
+  flex-direction: column
+}
+
+.PadKeyboard .PadKeyboardRow {
+  display: flex;
+  justify-content: center
+}
+
+.PadKeyboard .PadKeyboardRow.PadKeyboardPhraseRow {
+  margin-bottom: .2rem
+}
+
+.PadKeyboard .PadKeyboardKeySlot {
+  box-sizing: border-box;
+  height: max(var(--pad-keyboard-min-key), min(3.2rem, (var(--pad-keyboard-height) - var(--pad-keyboard-chrome))/var(--pad-keyboard-rows)));
+  padding: .12rem
+}
+
+.PadKeyboard .PadKeyboardKey {
+  --boxBackground: #394980;
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  font-size: 1.4rem;
+  font-weight: 700;
+  gap: .3rem;
+  height: 100%;
+  justify-content: center;
+  overflow: hidden;
+  position: relative
+}
+
+@media(hover:hover) {
+  .PadKeyboard .PadKeyboardKey:hover {
+    --boxBackground: #495da3
+  }
+}
+
+.PadKeyboard .PadKeyboardKey.pad-focused {
+  --boxBackground: #495da3
+}
+
+@media(hover:none) {
+  .PadKeyboard .PadKeyboardKey:active {
+    --boxBackground: #495da3
+  }
+}
+
+.PadKeyboard .PadKeyboardKey.PadKeyboardKeyCommand {
+  --boxBackground: #2e3a66;
+  font-size: 1.2rem
+}
+
+.PadKeyboard .PadKeyboardKey.PadKeyboardKeyPhrase {
+  --boxBackground: #394980;
+  font-size: 1.1rem
+}
+
+.PadKeyboard .PadKeyboardKey.PadKeyboardKeyPhrase .PadKeyboardKeyLabel {
+  min-width: 0;
+  overflow: hidden;
+  padding: 0 .3rem;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.PadKeyboard .PadKeyboardKey.PadKeyboardKeyActive {
+  color: #ffb914
+}
+
+@media(forced-colors:active) {
+  .PadKeyboard .PadKeyboardKey.PadKeyboardKeyActive {
+    text-decoration: underline
+  }
+}
+
+.PadKeyboard .PadKeyboardKey.PadKeyboardKeySubmit {
+  --boxBackground: #14924c
+}
+
+.PadKeyboard .PadKeyboardKey.PadKeyboardKeyFocused {
+  --boxBackground: #ffb914;
+  color: #1d2540
+}
+
+@media(forced-colors:active) {
+  .PadKeyboard .PadKeyboardKey.PadKeyboardKeyFocused {
+    outline: .25rem solid Highlight;
+    outline-offset: -.25rem
+  }
+}
+
+.PadKeyboard .PadKeyboardKey .PadKeyboardKeyLabel {
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.PadKeyboard .PadKeyboardKey .PadKeyboardKeyGlyph {
+  opacity: .85
+}
+
+.PadButtonHintBar {
+  background: rgba(29, 37, 64, .85);
+  border-radius: 0;
+  bottom: max(.5rem, env(safe-area-inset-bottom));
+  color: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: max(10px, 1rem + clamp(0px, min(100vh, 56.25vw) - 720px, 720px)*.016);
+  gap: .3em 1.25em;
+  justify-content: center;
+  left: 50%;
+  max-width: calc(100vw - 2rem);
+  padding: .35em 1em;
+  pointer-events: none;
+  position: fixed;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  width: max-content;
+  z-index: 3990
+}
+
+html.PadOverThirdParty .PadButtonHintBar {
+  z-index: 2147483647
+}
+
+html.PadLargePointer .PadButtonHintBar {
+  font-size: calc(1.5*max(10px, 1rem + clamp(0px, min(100vh, 56.25vw) - 720px, 720px) * .016))
+}
+
+@media(forced-colors:active) {
+  .PadButtonHintBar {
+    outline: 1px solid CanvasText
+  }
+}
+
+.PadButtonHintBar .PadButtonHint {
+  align-items: center;
+  display: flex;
+  gap: .3em
+}
+
+.PadFocusRing {
+  z-index: 3999
+}
+
+html.PadOverThirdParty .PadFocusRing {
+  z-index: 2147483647
+}
+
+html.PadOverThirdParty .fc-consent-root {
+  z-index: 2147483646 !important
+}
+
+.pad-focused {
+  scroll-margin: 1.5rem;
+  scroll-margin-bottom: calc(1.5rem + var(--pad-hint-bar-clearance, 0px))
+}
+
+.PadCursorView {
+  height: 0;
+  left: 0;
+  opacity: 0;
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  width: 0;
+  z-index: 4000
+}
+
+.PadCursorView.Visible {
+  opacity: 1
+}
+
+.PadCursorView .PadCursorGlyph {
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 900;
+  line-height: 1;
+  margin-top: -2px;
+  text-shadow: -1.2px 0 #000, 0 1.2px #000, 1.2px 0 #000, 0 -1.2px #000;
+  transition: transform .08s ease-out;
+  translate: -50% -50%;
+  width: max-content
+}
+
+html.PadOverThirdParty .PadCursorView {
+  z-index: 2147483647
+}
+
+html.PadLargePointer .PadCursorView .PadCursorGlyph {
+  font-size: 2.6rem;
+  text-shadow: -2px 0 #000, 0 2px #000, 2px 0 #000, 0 -2px #000
+}
+
+.PadCursorView.Pressed .PadCursorGlyph {
+  transform: scale(1.4)
+}
+
+@media(forced-colors:active) {
+  .PadCursorView {
+    forced-color-adjust: none
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .PadCursorView .PadCursorGlyph {
+    transition: none
+  }
+}
+
+.EmoteWheelOverlay {
+  inset: 0;
+  position: fixed;
+  z-index: 5
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayPad {
+  z-index: 9
+}
+
+.EmoteWheelOverlay {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  padding-bottom: var(--pad-hint-bar-clearance, 0);
+  pointer-events: auto
+}
+
+.EmoteWheelOverlay .EmoteWheel {
+  position: relative
+}
+
+.EmoteWheelOverlay .EmoteWheelSvg {
+  height: 100%;
+  inset: 0;
+  position: absolute;
+  width: 100%
+}
+
+.EmoteWheelOverlay .EmoteWheelWedge {
+  fill: rgba(46, 58, 102, .9);
+  stroke: #b3820e;
+  stroke-width: .6;
+  cursor: pointer;
+  transition: fill .1s ease
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .EmoteWheelOverlay .EmoteWheelWedge {
+    transition: none
+  }
+}
+
+@media(hover:hover) {
+  .EmoteWheelOverlay .EmoteWheelWedge:hover {
+    fill: rgba(60, 75, 104, .95)
+  }
+}
+
+.EmoteWheelOverlay .EmoteWheelWedge.pad-focused {
+  fill: rgba(60, 75, 104, .95)
+}
+
+@media(hover:none) {
+  .EmoteWheelOverlay .EmoteWheelWedge:active {
+    fill: rgba(60, 75, 104, .95)
+  }
+}
+
+.EmoteWheelOverlay .EmoteWheelWedge.EmoteWheelWedgeHighlighted {
+  fill: rgba(60, 75, 104, .9);
+  stroke: #ffb914;
+  stroke-width: 1
+}
+
+.EmoteWheelOverlay .EmoteWheelWedge.EmoteWheelWedgeDisabled {
+  fill: rgba(29, 37, 64, .9);
+  cursor: not-allowed
+}
+
+@media(hover:hover) {
+  .EmoteWheelOverlay .EmoteWheelWedge.EmoteWheelWedgeDisabled:hover {
+    fill: rgba(29, 37, 64, .9)
+  }
+}
+
+.EmoteWheelOverlay .EmoteWheelWedge.EmoteWheelWedgeDisabled.pad-focused {
+  fill: rgba(29, 37, 64, .9)
+}
+
+@media(hover:none) {
+  .EmoteWheelOverlay .EmoteWheelWedge.EmoteWheelWedgeDisabled:active {
+    fill: rgba(29, 37, 64, .9)
+  }
+}
+
+.EmoteWheelOverlay .EmoteWheelWedgeOutline {
+  fill: none;
+  stroke: #ffb914;
+  stroke-width: 4;
+  stroke-linejoin: round;
+  pointer-events: none
+}
+
+@media(forced-colors:active) {
+  .EmoteWheelOverlay .EmoteWheelWedgeOutline {
+    stroke: Highlight
+  }
+}
+
+.EmoteWheelOverlay .EmoteWheelOuterRing {
+  fill: none;
+  stroke: #ffb914;
+  stroke-width: 2;
+  pointer-events: none
+}
+
+.EmoteWheelOverlay .EmoteWheelInnerRing {
+  fill: rgba(29, 37, 64, .95);
+  stroke: #ffb914;
+  stroke-width: 1.5;
+  pointer-events: none
+}
+
+.EmoteWheelOverlay .EmoteWheelSlotIcon {
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 6.5rem;
+  pointer-events: none;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  transition: filter .1s ease, transform .1s ease, opacity .1s ease;
+  width: 6.5rem
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .EmoteWheelOverlay .EmoteWheelSlotIcon {
+    transition: none
+  }
+}
+
+.EmoteWheelOverlay .EmoteWheelSlotIcon.EmoteWheelSlotIconHighlighted {
+  filter: drop-shadow(0 0 .5rem #ffb914);
+  transform: translate(-50%, -50%) scale(1.15)
+}
+
+.EmoteWheelOverlay .EmoteWheelSlotIcon.EmoteWheelSlotIconDisabled {
+  opacity: .5
+}
+
+.EmoteWheelOverlay .EmoteWheelHint {
+  color: #ffce5b;
+  font-size: 1.6rem;
+  left: 50%;
+  max-width: 5rem;
+  pointer-events: none;
+  position: absolute;
+  text-align: center;
+  top: 50%;
+  transform: translate(-50%, -50%)
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayInPlace .EmoteWheel {
+  will-change: opacity
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayClosed {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  clip-path: none !important;
+  filter: none !important;
+  -webkit-mask: none !important;
+  mask: none !important;
+  opacity: 1 !important;
+  outline: none !important;
+  overflow: visible !important;
+  pointer-events: none !important;
+  position: fixed !important;
+  transform: none !important
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayClosed * {
+  pointer-events: none !important
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayClosed .EmoteWheel {
+  display: block !important;
+  opacity: 0 !important
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayClosed,
+.EmoteWheelOverlay.EmoteWheelOverlayClosed .EmoteWheel {
+  transition: none !important
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayClosed.EmoteWheelOverlayClosedDrawing .EmoteWheel {
+  opacity: .004 !important
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayClosed:not(.EmoteWheelOverlayClosedHighlight) * {
+  transition: none
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayJoinWait {
+  z-index: 19 !important
+}
+
+.EmoteWheelOverlay.PadRadialWheel {
+  pointer-events: none;
+  z-index: 9
+}
+
+.EmoteWheelOverlay.PadRadialWheel .PadRadialWheelSlot {
+  color: #ffce5b;
+  font-size: 1.5rem;
+  pointer-events: none;
+  position: absolute;
+  text-align: center;
+  transform: translate(-50%, -50%);
+  transition: transform .1s ease, color .1s ease;
+  white-space: nowrap
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .EmoteWheelOverlay.PadRadialWheel .PadRadialWheelSlot {
+    transition: none
+  }
+}
+
+.EmoteWheelOverlay.PadRadialWheel .PadRadialWheelSlot.PadRadialWheelSlotPicked {
+  color: #ffb914;
+  transform: translate(-50%, -50%) scale(1.15)
+}
+
+.EmoteWheelOverlay.PadRadialWheel.QuickChatWheel .PadRadialWheelSlot {
+  max-width: 7rem;
+  overflow: hidden;
+  text-overflow: ellipsis
+}
+
+.EmoteWheelOverlay.PadRadialWheel.QuickChatWheel .EmoteWheelHint {
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  display: -webkit-box;
+  max-width: 9rem;
+  overflow: hidden;
+  overflow-wrap: anywhere
+}
+
+.PadSneakChip {
+  align-items: center;
+  background: rgba(29, 37, 64, .85);
+  border-radius: 0;
+  color: #fff;
+  display: flex;
+  font-size: calc(max(10px, 1rem + clamp(0px, min(100vh, 56.25vw) - 720px, 720px) * .016)*1.2);
+  gap: .4em;
+  left: 100%;
+  margin-left: .75rem;
+  padding: .25em .75em;
+  pointer-events: none;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  white-space: nowrap
+}
+
+.PadLobbyShortcuts {
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 1.25rem;
+  gap: 1rem;
+  justify-content: center;
+  padding-bottom: 1.5rem;
+  width: 100%
+}
+
+.PadLobbyShortcuts .PadLobbyShortcut .PadLobbyShortcutInner {
+  align-items: center;
+  display: flex;
+  gap: .6rem;
+  padding: .2rem .6rem
+}
+
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.ControllerCategory .ControllerSettingsHeading {
+  color: #ffce5b;
+  font-size: 1.2rem;
+  margin-top: 1.5rem;
+  padding: 0 .2rem
+}
+
+.ControllerCategory .ControllerSettingsHeading:first-child {
+  margin-top: 0
+}
+
+.ControllerCategory .ControllerSettingsHeading+* .pad-focused,
+.ControllerCategory .ControllerSettingsHeading+.pad-focused {
+  scroll-margin-top: 4rem
+}
+
+.ControllerCategory .ControllerSettingsHeading+.ControllerSettingsHint+* .pad-focused,
+.ControllerCategory .ControllerSettingsHeading+.ControllerSettingsHint+.pad-focused {
+  scroll-margin-top: 6rem
+}
+
+.ControllerCategory .PadLayoutRefusedNotice {
+  background-color: #ffb914;
+  border-radius: 0;
+  color: #000;
+  font-size: 1rem;
+  padding: .4rem .5rem
+}
+
+.ControllerCategory .ControllerSettingsHint {
+  color: #d2d2d2;
+  font-size: .9rem;
+  padding: 0 .2rem
+}
+
+.ControllerCategory .ControllerChoiceSetting {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem
+}
+
+.ControllerCategory .ControllerChoiceSetting .ControllerChoiceRow {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  justify-content: space-between
+}
+
+.ControllerCategory .ControllerChoiceSetting .ControllerChoiceRow>.ControllerSettingsHint {
+  flex: 1 1;
+  min-width: 8rem
+}
+
+.ControllerCategory .ControllerChoiceSetting .ControllerChoiceRow .ControllerChoiceText {
+  display: flex;
+  flex: 1 1 14rem;
+  flex-direction: column;
+  gap: .25rem
+}
+
+.ControllerCategory .ControllerChoiceSetting .ControllerChoiceRow .Dropdown-root {
+  flex: 1 1 14rem;
+  max-width: 28rem;
+  min-width: 12rem
+}
+
+.ControllerCategory .ControllerChoiceSetting .ControllerChoiceRow .Dropdown-root .BloxdDropdownControl {
+  padding-right: 2.4rem
+}
+
+.ControllerCategory .ControllerChoiceSetting .ControllerChoiceRow .Dropdown-root .Dropdown-placeholder {
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  width: auto
+}
+
+.ControllerCategory .ControllerChoiceSetting .ControllerChoiceRow .Dropdown-root .Dropdown-menu {
+  left: auto;
+  max-width: min(32rem, 90vw);
+  min-width: 100%;
+  right: 0;
+  width: max-content
+}
+
+.ControllerCategory .ControllerChoiceSetting .ControllerSettingsHint {
+  padding: 0
+}
+
+.ControllerCategory .PadControlsContainer {
+  margin-bottom: 0;
+  margin-top: 1.5rem
+}
+
+.ControllerCategory .PadControlsContainer .ResetBindingsButton.PadResetAllButton {
+  margin: .5rem 0
+}
+
+.ControllerCategory .PadControlsContainer .ControlRow.PadControlRow {
+  position: relative
+}
+
+.ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .ControlBinding.PadBinding,
+.ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .ControlBinding.PadBindingReset {
+  cursor: pointer;
+  min-height: 1.8rem;
+  min-width: 2.2rem;
+  pointer-events: auto
+}
+
+@media(hover:hover) {
+
+  .ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .ControlBinding.PadBinding:hover,
+  .ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .ControlBinding.PadBindingReset:hover {
+    border: 1px solid #5899f1
+  }
+}
+
+.ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .ControlBinding.PadBinding.pad-focused,
+.ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .ControlBinding.PadBindingReset.pad-focused {
+  border: 1px solid #5899f1
+}
+
+@media(hover:none) {
+
+  .ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .ControlBinding.PadBinding:active,
+  .ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .ControlBinding.PadBindingReset:active {
+    border: 1px solid #5899f1
+  }
+}
+
+.ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .ControlBinding.PadBindingReset {
+  color: #ffce5b;
+  min-width: 1.8rem
+}
+
+.ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .PadCaptureBox {
+  align-items: center;
+  background-color: #1d2540;
+  border: 1px solid #2973d6;
+  border-radius: 0;
+  box-sizing: border-box;
+  color: #f6f6f6;
+  display: flex;
+  height: 1.8rem;
+  overflow: hidden;
+  padding: 0 .8rem;
+  position: relative
+}
+
+.ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .PadCaptureBox>:not(.PadCaptureHoldFill) {
+  position: relative;
+  z-index: 1
+}
+
+.ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .PadCaptureHoldFill {
+  background-color: rgba(88, 153, 241, .45);
+  bottom: 0;
+  height: 100%;
+  left: 0;
+  pointer-events: none;
+  position: absolute;
+  width: 0
+}
+
+.ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .PadSwapNotice .ControllerGlyph {
+  margin: 0 .2em
+}
+
+.ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .PadCaptureHint {
+  color: #f6f6f6;
+  font-size: .95rem
+}
+
+.ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .PadCaptureHint .ControllerGlyph {
+  margin: 0 .2em
+}
+
+.ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .PadCaptureTimer {
+  animation-fill-mode: forwards;
+  animation-name: PadCaptureTimer;
+  animation-timing-function: linear;
+  background-color: #5899f1;
+  bottom: 0;
+  height: 5px;
+  left: 0;
+  position: absolute;
+  width: 100%
+}
+
+.ControllerCategory .PadControlsContainer .ControlRow.PadControlRow.Capturing {
+  border: 1px solid #2973d6
+}
+
+.ControllerCategory .PadControlsContainer .ControlRow.PadControlRow.PadControlRowFixed .ControlBinding.PadBinding {
+  color: #adadad;
+  cursor: default;
+  pointer-events: none
+}
+
+.ControllerCategory .ControllerTester {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem
+}
+
+.ControllerCategory .ControllerTester.Testing {
+  outline: 2px solid #5899f1;
+  outline-offset: -2px
+}
+
+.ControllerCategory .ControllerTester .ControllerTesterHeader {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  justify-content: space-between
+}
+
+.ControllerCategory .ControllerTester .ControllerTesterHeader .ControllerTesterInfo {
+  display: flex;
+  flex-direction: column;
+  gap: .2rem;
+  min-width: 0
+}
+
+.ControllerCategory .ControllerTester .ControllerTesterHeader .ControllerTesterInfo .ControllerTesterPadId {
+  color: #adadad;
+  font-size: .8rem;
+  word-break: break-all
+}
+
+.ControllerCategory .ControllerTester .ControllerSettingsHint {
+  padding: 0
+}
+
+.ControllerCategory .ControllerTester .ControllerTesterBanner {
+  background-color: #1d2540;
+  border-radius: 0;
+  overflow: hidden;
+  padding: .5rem .8rem;
+  position: relative
+}
+
+.ControllerCategory .ControllerTester .ControllerTesterBanner .ControllerGlyph {
+  margin: 0 .2em
+}
+
+.ControllerCategory .ControllerTester .ControllerTesterBanner .ControllerTesterExitFill {
+  background-color: #5899f1;
+  bottom: 0;
+  height: 3px;
+  left: 0;
+  position: absolute;
+  width: 0
+}
+
+.ControllerCategory .ControllerTester .ControllerTesterBody {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center
+}
+
+.ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterStick {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem
+}
+
+.ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterStick .ControllerTesterStickCircle {
+  background-color: #1d2540;
+  border: 2px solid #3c4b68;
+  border-radius: 50%;
+  height: 6rem;
+  position: relative;
+  transition: border-color .1s;
+  width: 6rem
+}
+
+.ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterStick .ControllerTesterStickCircle.Active {
+  border-color: #5899f1
+}
+
+.ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterStick .ControllerTesterStickCircle .ControllerTesterDeadzone {
+  border: 1px dashed #ffce5b;
+  border-radius: 50%;
+  box-sizing: border-box;
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%)
+}
+
+.ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterStick .ControllerTesterStickCircle .ControllerTesterDot {
+  background-color: #5899f1;
+  border-radius: 50%;
+  height: .9rem;
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: .9rem
+}
+
+.ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterStick .ControllerTesterStickLabel {
+  color: #f6f6f6;
+  font-size: .9rem
+}
+
+.ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterButtons {
+  grid-gap: .4rem;
+  display: grid;
+  gap: .4rem;
+  grid-template-columns: repeat(6, 2.6rem)
+}
+
+.ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterButtons .ControllerTesterButton {
+  --trigger-fill: 0%;
+  --boxBackground: #1d2540;
+  align-items: center;
+  color: #adadad;
+  display: flex;
+  height: 2.6rem;
+  justify-content: center;
+  overflow: hidden;
+  position: relative
+}
+
+.ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterButtons .ControllerTesterButton .ControllerGlyph {
+  position: relative;
+  z-index: 1
+}
+
+.ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterButtons .ControllerTesterButton.ControllerTesterTrigger:before {
+  background-color: #2973d6;
+  bottom: 0;
+  content: "";
+  height: var(--trigger-fill);
+  left: 0;
+  position: absolute;
+  width: 100%
+}
+
+.ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterButtons .ControllerTesterButton.Pressed {
+  --boxBackground: #2973d6;
+  --boxEdgeColour: #5899f1;
+  color: #fff
+}
+
+@keyframes PadCaptureTimer {
+  0% {
+    width: 100%
+  }
+
+  to {
+    width: 0
+  }
+}
+
+@media(forced-colors:active) {
+
+  .ControllerCategory .ControllerTesterDot,
+  .ControllerCategory .ControllerTesterExitFill,
+  .ControllerCategory .ControllerTesterTrigger:before,
+  .ControllerCategory .PadCaptureHoldFill,
+  .ControllerCategory .PadCaptureTimer {
+    background-color: Highlight;
+    forced-color-adjust: none
+  }
+
+  .ControllerCategory .ControllerTesterButton.Pressed {
+    outline: .2rem solid Highlight;
+    outline-offset: -.2rem
+  }
+}

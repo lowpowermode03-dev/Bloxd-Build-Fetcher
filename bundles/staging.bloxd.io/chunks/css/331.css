@@ -1,0 +1,1029 @@
+.StudioMonetise .StudioMonetiseSectionTitle {
+  align-items: center;
+  display: flex;
+  font-size: max(1.5rem, 16px);
+  gap: .5em;
+  margin: 0
+}
+
+.StudioMonetise .StudioMonetiseSectionTitle .svg-inline--fa {
+  color: #ffb914
+}
+
+.StudioMonetise .StudioMonetiseSection {
+  display: flex;
+  flex-direction: column;
+  gap: .8rem;
+  padding: 1.4rem
+}
+
+.StudioMonetise .StudioMonetiseSection .StudioMonetiseSectionIntro,
+.StudioMonetise .StudioMonetiseSection .StudioMonetiseSectionNone {
+  color: #d2d2d2;
+  font-size: max(1.05rem, 12px)
+}
+
+.StudioMonetise .StudioMonetiseSection .StudioMonetiseSectionIntro {
+  margin: 0
+}
+
+.StudioMonetise .StudioMonetiseDevNote {
+  color: #adadad
+}
+
+.StudioMonetise .StudioMonetiseNotice {
+  align-items: center;
+  color: #ffd572;
+  display: flex;
+  font-size: max(1.05rem, 12px);
+  gap: .6rem
+}
+
+.StudioMonetise .StudioMonetiseNotice.StudioMonetiseNoticeSuccess {
+  color: #1dd06d
+}
+
+.StudioMonetiseLink {
+  color: #82b3f5;
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .StudioMonetiseLink:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.StudioMonetiseLink.StudioMonetiseArrowLink {
+  align-items: center;
+  align-self: flex-start;
+  display: inline-flex;
+  font-size: max(1.05rem, 12px);
+  gap: .4rem
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductListHead {
+  align-items: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .8rem 1rem;
+  justify-content: space-between
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductListHead .StudioMonetiseSectionIntro {
+  margin-top: .35rem
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductListHead .CreatorProductListAdd {
+  font-size: max(1.1rem, 13px)
+}
+
+@media(pointer:coarse) {
+  .StudioMonetise .StudioMonetiseSection .CreatorProductListHead .CreatorProductListAdd {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductEmpty {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  justify-content: space-between;
+  padding: 1.2rem 1.4rem
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductEmpty .CreatorProductEmptySteps {
+  display: flex;
+  flex-direction: column;
+  font-size: max(1.1rem, 13px);
+  gap: .6rem;
+  list-style: none;
+  margin: 0;
+  padding: 0
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductEmpty .CreatorProductEmptySteps li {
+  align-items: center;
+  display: flex;
+  gap: .7rem
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductEmpty .CreatorProductEmptySteps .CreatorProductEmptyStepNumber {
+  align-items: center;
+  background-color: #4c3706;
+  color: #ffb914;
+  display: flex;
+  flex-shrink: 0;
+  font-weight: 800;
+  height: max(2rem, 22px);
+  justify-content: center;
+  width: max(2rem, 22px)
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductEmpty .CreatorProductEmptyAdd {
+  font-size: max(1.2rem, 14px)
+}
+
+@media(pointer:coarse) {
+  .StudioMonetise .StudioMonetiseSection .CreatorProductEmpty .CreatorProductEmptyAdd {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .StudioMonetise .StudioMonetiseSection .CreatorProductEmpty {
+    padding: 1rem .8rem
+  }
+
+  .StudioMonetise .StudioMonetiseSection .CreatorProductEmpty .CreatorProductEmptyAdd {
+    flex-grow: 1
+  }
+}
+
+.PromptGenericPopup.CreatorProductEditor {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 5rem);
+  max-height: calc(100dvh - 5rem);
+  max-width: 100%;
+  text-align: left;
+  width: 38rem
+}
+
+.PromptGenericPopup.CreatorProductEditor>* {
+  flex-shrink: 0
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductBadges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: .35rem
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductBadges .CreatorProductBadge {
+  background-color: #394980;
+  color: #d2d2d2;
+  font-size: max(.95rem, 11px);
+  font-weight: 800;
+  padding: .15rem .6rem;
+  white-space: nowrap
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_editPending,
+.PromptGenericPopup.CreatorProductEditor .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_pendingReview {
+  background-color: #4c3706;
+  color: #ffd572
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_disabledByDeveloper,
+.PromptGenericPopup.CreatorProductEditor .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_rejected {
+  background-color: #5c1414;
+  color: #f39898
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorForm {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 1;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  min-height: 0;
+  overflow-y: auto;
+  padding: .2rem .2rem .4rem
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductStatusLine {
+  align-items: center;
+  background-color: #3c4b68;
+  color: #d2d2d2;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: max(1.05rem, 12px);
+  gap: .4rem .7rem;
+  padding: .7rem .9rem
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductStatusLine .CreatorProductStatusLineLive {
+  align-items: center;
+  color: #f6f6f6;
+  display: inline-flex;
+  flex-basis: 100%;
+  gap: .5rem
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductStatusLine .CreatorProductStatusLineLive .CreatorProductPrice {
+  align-items: center;
+  display: inline-flex;
+  font-weight: 800;
+  gap: .35rem;
+  white-space: nowrap
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductStatusLine .CreatorProductRejection {
+  color: #f39898;
+  flex-basis: 100%
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorTop {
+  align-items: flex-start;
+  display: flex;
+  gap: 1rem
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorTop .ManageStackedField {
+  flex: 1 1 auto;
+  min-width: 0
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorIcon {
+  flex-shrink: 0;
+  height: max(5.6rem, 56px);
+  padding: .5rem;
+  position: relative;
+  width: max(5.6rem, 56px)
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorIcon .CreatorProductIcon {
+  align-items: center;
+  background-color: #171d33;
+  display: flex;
+  flex-shrink: 0;
+  height: 100%;
+  image-rendering: pixelated;
+  justify-content: center;
+  width: 100%
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorIcon .CreatorProductIcon>.TintedImage,
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorIcon .CreatorProductIcon>img {
+  height: 80%;
+  width: 80%
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorIcon .CreatorProductIcon>img {
+  object-fit: contain
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorIcon .CreatorProductIcon>.TintedImage {
+  transform: translateZ(0)
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorIcon .CreatorProductIcon>.svg-inline--fa {
+  color: #f6f6f6;
+  height: 55%;
+  width: 55%
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorIcon .CreatorProductIcon {
+  background-color: transparent
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorIcon .CreatorProductEditorIconLabel {
+  bottom: .2rem;
+  color: #d2d2d2;
+  font-size: max(.95rem, 11px);
+  position: absolute;
+  right: .2rem
+}
+
+.PromptGenericPopup.CreatorProductEditor .ManageStackedField .ManageStackedFieldCaption,
+.PromptGenericPopup.CreatorProductEditor .ManageStackedField .ManageStackedFieldLabel {
+  font-size: max(.95rem, 11px)
+}
+
+.PromptGenericPopup.CreatorProductEditor .ManageStackedField .ManageStackedFieldProblem {
+  font-size: max(1rem, 12px)
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorInput {
+  box-shadow: none;
+  box-sizing: border-box;
+  font-size: max(1.3rem, 15px);
+  padding: .4rem .75rem;
+  text-align: start;
+  width: 100%
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorInput.CreatorProductEditorDescription {
+  font-size: max(1.15rem, 14px);
+  height: 5rem;
+  min-height: 5rem;
+  resize: vertical
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorInput.CreatorProductEditorSku {
+  font-family: monospace
+}
+
+@media(pointer:coarse) {
+  .PromptGenericPopup.CreatorProductEditor .CreatorProductEditorInput {
+    min-height: 44px
+  }
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorSkuText {
+  font-family: monospace;
+  font-size: max(1.2rem, 14px)
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorPrice {
+  align-items: center;
+  display: flex;
+  font-size: max(1.3rem, 15px);
+  gap: .6rem;
+  max-width: 14rem
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorPrice .CreatorProductEditorPriceLocked {
+  font-weight: 800
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 1;
+  gap: 1rem;
+  height: 34rem;
+  margin-bottom: 1rem;
+  min-height: 0;
+  overflow-y: auto;
+  padding: .2rem .2rem .4rem
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker>* {
+  flex-shrink: 0
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconKind {
+  align-self: flex-start
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconSearch {
+  box-sizing: border-box;
+  font-size: max(1.2rem, 14px);
+  padding: .4rem .75rem;
+  text-align: start;
+  width: 100%
+}
+
+@media(pointer:coarse) {
+  .PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconSearch {
+    min-height: 44px
+  }
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid {
+  grid-gap: max(.6rem, 8px);
+  align-content: flex-start;
+  display: grid;
+  flex: 1 1;
+  gap: max(.6rem, 8px);
+  grid-template-columns: repeat(auto-fill, minmax(max(4.4rem, 44px), 1fr));
+  min-height: max(10rem, 120px);
+  overflow-y: auto;
+  padding: 2px
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile .CreatorProductIcon {
+  align-items: center;
+  background-color: #171d33;
+  display: flex;
+  flex-shrink: 0;
+  height: 100%;
+  image-rendering: pixelated;
+  justify-content: center;
+  width: 100%
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile .CreatorProductIcon>.TintedImage,
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile .CreatorProductIcon>img {
+  height: 80%;
+  width: 80%
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile .CreatorProductIcon>img {
+  object-fit: contain
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile .CreatorProductIcon>.TintedImage {
+  transform: translateZ(0)
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile .CreatorProductIcon>.svg-inline--fa {
+  color: #f6f6f6;
+  height: 55%;
+  width: 55%
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile {
+  aspect-ratio: 1;
+  cursor: pointer;
+  outline: 2px solid transparent
+}
+
+@media(hover:hover) {
+  .PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile:hover .CreatorProductIcon {
+    background-color: #394980
+  }
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile.pad-focused .CreatorProductIcon {
+  background-color: #394980
+}
+
+@media(hover:none) {
+  .PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile:active .CreatorProductIcon {
+    background-color: #394980
+  }
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile.CreatorProductIconTilePicked {
+  outline-color: #ffb914
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconNote {
+  color: #adadad;
+  font-size: max(1rem, 11px)
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductSaleActions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem .8rem;
+  justify-content: center
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductSaleActions .NewButton,
+.PromptGenericPopup.CreatorProductEditor .CreatorProductSaleActions .SecondaryButton {
+  font-size: max(1.05rem, 12px)
+}
+
+@media(pointer:coarse) {
+
+  .PromptGenericPopup.CreatorProductEditor .CreatorProductSaleActions .NewButton,
+  .PromptGenericPopup.CreatorProductEditor .CreatorProductSaleActions .SecondaryButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductSaleActions {
+  margin-top: max(.75rem, 10px)
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorAnswer,
+.PromptGenericPopup.CreatorProductEditorStop .CreatorProductEditorAnswer {
+  color: #f39898;
+  margin-top: .75rem
+}
+
+.CodeSnippet {
+  background-color: #171d33;
+  position: relative
+}
+
+.CodeSnippet .CodeSnippetText {
+  color: #f6f6f6;
+  cursor: text;
+  font-family: monospace;
+  font-size: max(1rem, 11px);
+  line-height: 1.4;
+  margin: 0;
+  overflow-wrap: anywhere;
+  padding: .6rem .8rem;
+  tab-size: 2;
+  user-select: text;
+  -webkit-user-select: text;
+  white-space: pre-wrap
+}
+
+.CodeSnippet .CodeSnippetText:before {
+  content: "";
+  float: right;
+  height: 2.2rem;
+  width: 2.6rem
+}
+
+.CodeSnippet .CodeSnippetCopy {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(pointer:coarse) {
+  .CodeSnippet .CodeSnippetCopy {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.CodeSnippet .CodeSnippetCopy {
+  align-items: center;
+  color: #d2d2d2;
+  cursor: pointer;
+  display: flex;
+  font-size: max(1.3rem, 14px);
+  height: 2.8rem;
+  justify-content: center;
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 2.8rem
+}
+
+@media(hover:hover) {
+  .CodeSnippet .CodeSnippetCopy:hover {
+    color: #fff
+  }
+}
+
+.CodeSnippet .CodeSnippetCopy.pad-focused {
+  color: #fff
+}
+
+@media(hover:none) {
+  .CodeSnippet .CodeSnippetCopy:active {
+    color: #fff
+  }
+}
+
+.CodeSnippet .CodeSnippetCopy.CodeSnippetCopied {
+  color: #1dd06d
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRows {
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  list-style: none;
+  margin: 0;
+  padding: 0
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  padding: .8rem 1rem
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: .35rem
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge {
+  background-color: #394980;
+  color: #d2d2d2;
+  font-size: max(.95rem, 11px);
+  font-weight: 800;
+  padding: .15rem .6rem;
+  white-space: nowrap
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_editPending,
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_pendingReview {
+  background-color: #4c3706;
+  color: #ffd572
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_disabledByDeveloper,
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_rejected {
+  background-color: #5c1414;
+  color: #f39898
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon {
+  align-items: center;
+  background-color: #171d33;
+  display: flex;
+  flex-shrink: 0;
+  height: max(3.6rem, 40px);
+  image-rendering: pixelated;
+  justify-content: center;
+  width: max(3.6rem, 40px)
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>.TintedImage,
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>img {
+  height: 80%;
+  width: 80%
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>img {
+  object-fit: contain
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>.TintedImage {
+  transform: translateZ(0)
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>.svg-inline--fa {
+  color: #f6f6f6;
+  height: 55%;
+  width: 55%
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem 1rem
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText {
+  flex: 1 1 14rem;
+  min-width: 0
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText .CreatorProductRowName {
+  font-size: max(1.25rem, 14px);
+  font-weight: 800;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText .CreatorProductRowDescription {
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  color: #d2d2d2;
+  display: -webkit-box;
+  font-size: max(1.05rem, 12px);
+  margin-top: .2rem;
+  overflow-wrap: anywhere;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  white-space: normal
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText .CreatorProductRowSku {
+  color: #adadad;
+  font-family: monospace;
+  font-size: max(1rem, 11px);
+  margin-top: .2rem;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow.CreatorProductRowReviewing .CreatorProductRowText .CreatorProductRowName {
+  overflow-wrap: anywhere;
+  white-space: normal
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow.CreatorProductRowReviewing .CreatorProductRowText .CreatorProductRowDescription {
+  -webkit-line-clamp: unset
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowSide {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem .8rem;
+  justify-content: flex-end;
+  margin-left: auto
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowEdit {
+  font-size: max(1.05rem, 12px)
+}
+
+@media(pointer:coarse) {
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowEdit {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@container (max-width: 480px) or (max-width: 46rem) {
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain {
+    display: grid;
+    grid-template: "icon text text" auto "side side edit" auto/auto minmax(0, 1fr) auto
+  }
+
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain>.CreatorProductIcon {
+    grid-area: icon
+  }
+
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain .CreatorProductRowText {
+    grid-area: text
+  }
+
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain .CreatorProductRowEdit {
+    align-self: center;
+    grid-area: edit
+  }
+
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain .CreatorProductRowSide {
+    grid-area: side;
+    justify-content: flex-start;
+    margin-left: 0
+  }
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductPrice {
+  align-items: center;
+  display: inline-flex;
+  font-size: max(1.2rem, 13px);
+  font-weight: 800;
+  gap: .35rem;
+  white-space: nowrap
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRejection {
+  color: #f39898;
+  font-size: max(1.05rem, 12px)
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev {
+  border-top: 1px solid hsla(0, 0%, 96%, .1);
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  padding-top: .6rem
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem .8rem
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon {
+  align-items: center;
+  background-color: #171d33;
+  display: flex;
+  flex-shrink: 0;
+  height: max(2.8rem, 32px);
+  image-rendering: pixelated;
+  justify-content: center;
+  width: max(2.8rem, 32px)
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>.TintedImage,
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>img {
+  height: 80%;
+  width: 80%
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>img {
+  object-fit: contain
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>.TintedImage {
+  transform: translateZ(0)
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>.svg-inline--fa {
+  color: #f6f6f6;
+  height: 55%;
+  width: 55%
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductDevChangeLabel {
+  color: #ffd572;
+  font-size: max(1rem, 11px);
+  font-weight: 800;
+  text-transform: uppercase
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevButtons {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: max(1.05rem, 12px);
+  gap: .6rem .8rem
+}
+
+@media(pointer:coarse) {
+
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevButtons>.GoldButton,
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevButtons>.RedButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductSaleActions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem .8rem;
+  justify-content: center
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductSaleActions .NewButton,
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductSaleActions .SecondaryButton {
+  font-size: max(1.05rem, 12px)
+}
+
+@media(pointer:coarse) {
+
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductSaleActions .NewButton,
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductSaleActions .SecondaryButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductSaleActions {
+  justify-content: flex-start
+}
+
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats {
+  grid-gap: .6rem;
+  display: grid;
+  gap: .6rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(12rem, 150px)), 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats {
+    grid-template-columns: 1fr 1fr
+  }
+
+  .StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats .StudioMonetiseSalesStat.StudioMonetiseSalesStatLead {
+    grid-column: span 2
+  }
+}
+
+.StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats .StudioMonetiseSalesStat {
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+  padding: .7rem .9rem
+}
+
+.StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats .StudioMonetiseSalesStat .StudioMonetiseSalesStatLabel {
+  align-items: center;
+  color: #d2d2d2;
+  display: flex;
+  font-size: max(1rem, 11px);
+  gap: .45rem
+}
+
+.StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats .StudioMonetiseSalesStat .StudioMonetiseSalesStatLabel .svg-inline--fa {
+  color: #ffb914
+}
+
+.StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats .StudioMonetiseSalesStat .StudioMonetiseSalesStatValue {
+  color: #fff;
+  font-size: max(1.3rem, 14px);
+  font-weight: 800
+}
+
+.StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats .StudioMonetiseSalesStat .StudioMonetiseSalesStatMore {
+  color: #adadad;
+  font-size: max(1rem, 11px)
+}
+
+.StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesNote {
+  color: #adadad;
+  font-size: max(1rem, 11px);
+  margin: 0
+}
