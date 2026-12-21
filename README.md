@@ -1,6 +1,6 @@
 # Bloxd Build Fetcher
 
-A Cloudflare Worker that checks Bloxd environments, discovers referenced frontend assets, fingerprints them with SHA-256, archives new/changed bytes to R2, and sends Discord notifications.
+A Cloudflare Worker that checks Bloxd environments, discovers referenced frontend assets, fingerprints them with SHA-256, archives new/changed bytes in the existing KV namespace, and sends Discord notifications.
 
 ## Monitored environments
 
@@ -9,17 +9,16 @@ Default targets:
 - https://preprod.bloxd.io
 - https://staging.bloxd.io
 
-The Worker checks each homepage every two minutes. It discovers script, stylesheet, image, font, JSON, WASM, and other statically referenced resources. JavaScript and CSS are scanned recursively for additional asset references. A bounded queue processes assets across scheduled runs to avoid trying to download an entire build in one invocation.
+The Worker checks each homepage every 15 minutes to keep routine KV usage lower on the free tier. It discovers script, stylesheet, image, font, JSON, WASM, and other statically referenced resources. JavaScript and CSS are scanned recursively for additional asset references. A bounded queue processes assets across scheduled runs to avoid trying to download an entire build in one invocation.
 
 ## Cloudflare setup
 
-1. Create a Workers KV namespace for this project and an R2 bucket named `bloxd-build-archive`.
-2. Replace `REPLACE_WITH_KV_NAMESPACE_ID` in `wrangler.toml` with the KV namespace ID.
-3. Install Wrangler and authenticate: `npm install`, then `npx wrangler login`.
-4. Add production secrets:
+1. The Worker is configured to use the existing KV namespace `bloxd-fetcher-state`; no R2 bucket is required.
+2. Install Wrangler and authenticate: `npm install`, then `npx wrangler login`.
+3. Add production secrets:
    - `npx wrangler secret put DISCORD_BUNDLE_WEBHOOK`
    - `npx wrangler secret put ADMIN_TOKEN`
-5. Deploy: `npm run deploy`.
+4. Deploy: `npm run deploy`.
 
 ### Using var.txt locally
 
@@ -40,8 +39,8 @@ Then run `npm run secrets:local`. This creates the gitignored `.dev.vars` file t
 
 ## Storage
 
-- KV binding `STATE`: scan state, asset fingerprints, bounded discovery queue, and recent event history.
-- R2 binding `ARCHIVE`: immutable copies of new/changed assets, keyed by host and content hash.
+- KV binding `STATE`: scan state, asset fingerprints, bounded discovery queue, recent event history, and base64-encoded copies of new/changed assets.
+- Asset copies are stored under `archive:` keys in the same namespace. Each fetched asset is capped at 12 MiB so its base64 representation remains below KV's per-value limit.
 
 ## Limits and honest scope
 
