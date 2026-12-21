@@ -1848,11 +1848,11 @@ async function runChecks(env, buildCycle = false) {
 
   }
 
-  if (buildCycle) {
-  await runTask("Build Monitor bundle and Preprod monitor", async () => {
-    await checkWorkflowFailures(env, ENTRIES_REPO, KV.entriesWorkflowRuns, env.GITHUB_TOKEN);
-    await checkWorkflowFailures(env, MONITOR_REPO, KV.buildWorkflowRuns, env.GITHUB_TOKEN);
-  });
+  if (buildCycle && env.GITHUB_TOKEN) {
+    await runTask("GitHub Actions failure monitor", async () => {
+      await checkWorkflowFailures(env, ENTRIES_REPO, KV.entriesWorkflowRuns, env.GITHUB_TOKEN);
+      await checkWorkflowFailures(env, MONITOR_REPO, KV.buildWorkflowRuns, env.GITHUB_TOKEN);
+    });
   }
 
   if (buildCycle) {
