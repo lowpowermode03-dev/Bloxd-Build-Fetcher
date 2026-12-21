@@ -7,7 +7,8 @@
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
     "tail": "wrangler tail",
-    "test": "node --test"
+    "test": "node --test",
+    "secrets:local": "node scripts/import-var.mjs"
   },
   "devDependencies": {
     "wrangler": "^4.0.0"

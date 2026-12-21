@@ -13,16 +13,22 @@ The Worker checks each homepage every two minutes. It discovers script, styleshe
 
 ## Cloudflare setup
 
-1. Create a Workers KV namespace named for this project.
-2. Create an R2 bucket named `bloxd-build-archive`.
-3. Replace `REPLACE_WITH_KV_NAMESPACE_ID` in `wrangler.toml` with the KV namespace ID.
-4. Install Wrangler and authenticate: `npm install`, then `npx wrangler login`.
-5. Set secrets:
+1. Create a Workers KV namespace for this project and an R2 bucket named `bloxd-build-archive`.
+2. Replace `REPLACE_WITH_KV_NAMESPACE_ID` in `wrangler.toml` with the KV namespace ID.
+3. Install Wrangler and authenticate: `npm install`, then `npx wrangler login`.
+4. Add production secrets:
    - `npx wrangler secret put DISCORD_BUNDLE_WEBHOOK`
    - `npx wrangler secret put ADMIN_TOKEN`
-6. Deploy: `npm run deploy`.
+5. Deploy: `npm run deploy`.
 
-For local development, copy `.dev.vars.example` to `.dev.vars` and fill in values. A local `var.txt` is intentionally gitignored; Cloudflare production does not read files from your phone or repository, so production secrets must be added with Wrangler.
+### Using var.txt locally
+
+Put either a raw Discord webhook URL on one line, or use:
+```ini
+DISCORD_BUNDLE_WEBHOOK=https://discord.com/api/webhooks/...
+ADMIN_TOKEN=your-long-random-secret
+```
+Then run `npm run secrets:local`. This creates the gitignored `.dev.vars` file that Wrangler reads locally. Never commit or share `var.txt` or `.dev.vars`. Cloudflare production does not read local files, so use Wrangler secrets for production.
 
 ## Dashboard and API
 
