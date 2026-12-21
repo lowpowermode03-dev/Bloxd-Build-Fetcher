@@ -1,6 +1,6 @@
 # WASM module: `bloxd_wasm_replay_bg`
 
-> environment **bloxd.io** · build `6mv4m.1f885a5a` · analyzed 2026-12-22T06:34:13+09:00
+> environment **bloxd.io** · build `6mv4m.1f885a5a` · analyzed 2026-12-22T06:32:48+09:00
 > source: https://bloxd.io/static/media/bloxd_wasm_replay_bg.d03115834f7c315b6e41.wasm
 > 361,834 bytes (353.4 KB) · sha256 `a4b908ffd7f1b175…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 

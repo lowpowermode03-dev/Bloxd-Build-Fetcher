@@ -1,6 +1,6 @@
 # WASM module: `bloxd_wasm_shader_pack_bg`
 
-> environment **preprod.bloxd.io** · build `6mv4m.1f885a5a` · analyzed 2026-12-22T06:34:19+09:00
+> environment **preprod.bloxd.io** · build `6mv4m.1f885a5a` · analyzed 2026-12-22T06:32:52+09:00
 > source: https://preprod.bloxd.io/static/media/bloxd_wasm_shader_pack_bg.a55c90baf4ee547ae254.wasm
 > 354,964 bytes (346.6 KB) · sha256 `1747e0f7ea151075…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 

@@ -1,6 +1,6 @@
 # WASM module: `bloxd_wasm_webgl_bg`
 
-> environment **preprod.bloxd.io** · build `6mv4m.1f885a5a` · analyzed 2026-12-22T06:34:19+09:00
+> environment **preprod.bloxd.io** · build `6mv4m.1f885a5a` · analyzed 2026-12-22T06:32:52+09:00
 > source: https://preprod.bloxd.io/static/media/bloxd_wasm_webgl_bg.50ebbaa590975d79f2a9.wasm
 > 6,735,644 bytes (6.4 MB) · sha256 `8c7563d3717fa670…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 

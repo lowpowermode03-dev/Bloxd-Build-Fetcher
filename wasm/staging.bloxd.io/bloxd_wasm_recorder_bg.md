@@ -1,6 +1,6 @@
 # WASM module: `bloxd_wasm_recorder_bg`
 
-> environment **staging.bloxd.io** · build `6mv4m.1f885a5a` · analyzed 2026-12-22T06:34:24+09:00
+> environment **staging.bloxd.io** · build `6mv4m.1f885a5a` · analyzed 2026-12-22T06:32:55+09:00
 > source: https://staging.bloxd.io/static/media/bloxd_wasm_recorder_bg.752a908ea44dbceced90.wasm
 > 193,457 bytes (188.9 KB) · sha256 `ef589f967cfe224f…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 

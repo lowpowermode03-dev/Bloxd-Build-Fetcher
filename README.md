@@ -17,9 +17,9 @@ Each report is updated in place on every build and links directly to immutable G
 
 | Environment | Checked at (JST) | Build | Main bundle |
 |---|---|---|---|
-| bloxd.io | 2026-12-22T06:33:22+09:00 | 6mv4m.1f885a5a | `bundles/bloxd.io/main.js` · 4.23 MB · `d593594ed4c4…` |
-| preprod.bloxd.io | 2026-12-22T06:34:11+09:00 | 6mv4m.1f885a5a | `bundles/preprod.bloxd.io/main.js` · 4.23 MB · `d593594ed4c4…` |
-| staging.bloxd.io | 2026-12-22T06:34:13+09:00 | 6mv4m.1f885a5a | `bundles/staging.bloxd.io/main.js` · 4.23 MB · `d593594ed4c4…` |
+| bloxd.io | 2026-12-22T06:32:08+09:00 | 6mv4m.1f885a5a | `bundles/bloxd.io/main.js` · 4.23 MB · `d593594ed4c4…` |
+| preprod.bloxd.io | 2026-12-22T06:32:47+09:00 | 6mv4m.1f885a5a | `bundles/preprod.bloxd.io/main.js` · 4.23 MB · `d593594ed4c4…` |
+| staging.bloxd.io | 2026-12-22T06:32:48+09:00 | 6mv4m.1f885a5a | `bundles/staging.bloxd.io/main.js` · 4.23 MB · `d593594ed4c4…` |
 
 ## Main bundle details
 

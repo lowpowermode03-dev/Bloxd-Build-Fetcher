@@ -294,15 +294,16 @@ async function handle(request, env) {
     try {
       const commit = await githubJson(env, "/repos/lowpowermode03-dev/Bloxd-Build-Fetcher/commits/" + sha);
       const file = (commit.files || []).find(x => x.filename === path);
-      if (!file) return json({ error: "This commit did not change the selected file" }, 404);
       const parent = commit.parents?.[0]?.sha;
       const [beforeResponse, afterResponse] = await Promise.all([
-        parent && file.status !== "added" ? rawArchiveFile(path, parent).catch(() => null) : Promise.resolve(null),
-        file.status !== "removed" ? rawArchiveFile(path, sha).catch(() => null) : Promise.resolve(null)
+        parent && file?.status !== "added" ? rawArchiveFile(path, parent).catch(() => null) : Promise.resolve(null),
+        file?.status !== "removed" ? rawArchiveFile(path, sha).catch(() => null) : Promise.resolve(null)
       ]);
       const before = beforeResponse ? await beforeResponse.text() : "";
       const after = afterResponse ? await afterResponse.text() : "";
-      return json({ sha, parent, path, status: file.status, additions: file.additions, deletions: file.deletions, lines: buildLineDiff(before, after) });
+      if (!file && before === after) return json({ error: "This commit did not change the selected file" }, 404);
+      const status = file?.status || (!before ? "added" : !after ? "removed" : "modified");
+      return json({ sha, parent, path, status, additions: file?.additions, deletions: file?.deletions, lines: buildLineDiff(before, after) });
     } catch (e) { return json({ error: String(e.message || e) }, 502); }
   }
   if (url.pathname === "/api/advanced-stats") {

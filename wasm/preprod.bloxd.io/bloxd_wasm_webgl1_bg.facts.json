@@ -5,7 +5,7 @@
   "build": "6mv4m.1f885a5a",
   "url": "https://preprod.bloxd.io/static/media/bloxd_wasm_webgl1_bg.747a43cb062f2f85c0ba.wasm",
   "sha256": "fdac81676394e1b2fbda5194c6ad97794481ea284e9aff2b7b923ca2e0376109",
-  "analyzed_at": "2026-12-22T06:34:19+09:00",
+  "analyzed_at": "2026-12-22T06:32:52+09:00",
   "referenced_by": "bloxd-wasm-webgl1.js"
  },
  "facts": {
@@ -4570,7 +4570,7 @@
  "history": [
   {
    "build": "6mv4m.1f885a5a",
-   "at": "2026-12-22T06:34:19+09:00",
+   "at": "2026-12-22T06:32:52+09:00",
    "size": 5406131,
    "sha256": "fdac81676394e1b2",
    "functions": 3178,

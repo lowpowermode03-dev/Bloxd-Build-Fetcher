@@ -1,6 +1,6 @@
 # WASM module: `bloxd_wasm_anim_bg`
 
-> environment **bloxd.io** · build `6mv4m.1f885a5a` · analyzed 2026-12-22T06:34:13+09:00
+> environment **bloxd.io** · build `6mv4m.1f885a5a` · analyzed 2026-12-22T06:32:48+09:00
 > source: https://bloxd.io/static/media/bloxd_wasm_anim_bg.a51e6708d0d04e38229c.wasm
 > 429,190 bytes (419.1 KB) · sha256 `eff941fa1e173d50…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 

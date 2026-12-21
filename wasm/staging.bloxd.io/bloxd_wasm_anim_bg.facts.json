@@ -5,7 +5,7 @@
   "build": "6mv4m.1f885a5a",
   "url": "https://staging.bloxd.io/static/media/bloxd_wasm_anim_bg.a51e6708d0d04e38229c.wasm",
   "sha256": "eff941fa1e173d5055e6175b186cbac286759246731d719628e38f7503a2439e",
-  "analyzed_at": "2026-12-22T06:34:24+09:00",
+  "analyzed_at": "2026-12-22T06:32:55+09:00",
   "referenced_by": "bloxd-wasm-anim.js"
  },
  "facts": {
@@ -1474,7 +1474,7 @@
  "history": [
   {
    "build": "6mv4m.1f885a5a",
-   "at": "2026-12-22T06:34:24+09:00",
+   "at": "2026-12-22T06:32:55+09:00",
    "size": 429190,
    "sha256": "eff941fa1e173d50",
    "functions": 258,

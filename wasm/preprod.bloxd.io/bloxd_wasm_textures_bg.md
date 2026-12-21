@@ -1,6 +1,6 @@
 # WASM module: `bloxd_wasm_textures_bg`
 
-> environment **preprod.bloxd.io** · build `6mv4m.1f885a5a` · analyzed 2026-12-22T06:34:19+09:00
+> environment **preprod.bloxd.io** · build `6mv4m.1f885a5a` · analyzed 2026-12-22T06:32:52+09:00
 > source: https://preprod.bloxd.io/static/media/bloxd_wasm_textures_bg.9d5e36dcc84435173f70.wasm
 > 227,990 bytes (222.6 KB) · sha256 `220e7859d45dad1e…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 

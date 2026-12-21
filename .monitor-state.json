@@ -4,7 +4,7 @@
     "build_name": "6mv4m",
     "asset_hash": "1f885a5a",
     "build_url": "https://bloxd.io/static/js/6mv4m.main.1f885a5a.js",
-    "checked_at": "2026-12-22T06:33:22+09:00",
+    "checked_at": "2026-12-22T06:32:08+09:00",
     "storage_version": 2,
     "bundle_path": "bundles/bloxd.io/main.js",
     "bundle_sha256": "d593594ed4c41401dd7b32f4d9a328f9358ede0353f68807eb1cfddac886c198",
@@ -7072,7 +7072,7 @@
     ],
     "beautified": true,
     "wasm": {
-      "checked_at": "2026-12-22T06:34:13+09:00",
+      "checked_at": "2026-12-22T06:32:48+09:00",
       "modules": {
         "bloxd_wasm_anim_bg": {
           "url": "https://bloxd.io/static/media/bloxd_wasm_anim_bg.a51e6708d0d04e38229c.wasm",
@@ -7092,7 +7092,7 @@
             "module_id": "5fc2f12c49c427ea.821"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:13+09:00",
+          "last_changed_at": "2026-12-22T06:32:48+09:00",
           "error": null
         },
         "bloxd_wasm_models_bg": {
@@ -7113,7 +7113,7 @@
             "module_id": "5be59a521e9cd5d1.893"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:13+09:00",
+          "last_changed_at": "2026-12-22T06:32:48+09:00",
           "error": null
         },
         "bloxd_wasm_recorder_bg": {
@@ -7134,7 +7134,7 @@
             "module_id": "da7e2cda2f3ed7f3.1078"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:13+09:00",
+          "last_changed_at": "2026-12-22T06:32:48+09:00",
           "error": null
         },
         "bloxd_wasm_replay_bg": {
@@ -7155,7 +7155,7 @@
             "module_id": "601db9484080a12c.1145"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:13+09:00",
+          "last_changed_at": "2026-12-22T06:32:48+09:00",
           "error": null
         },
         "bloxd_wasm_shader_pack_bg": {
@@ -7176,7 +7176,7 @@
             "module_id": "eb43cbd44ba44920.1237"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:13+09:00",
+          "last_changed_at": "2026-12-22T06:32:48+09:00",
           "error": null
         },
         "bloxd_wasm_textures_bg": {
@@ -7197,7 +7197,7 @@
             "module_id": "7bc1fd029f9dbef7.1152"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:13+09:00",
+          "last_changed_at": "2026-12-22T06:32:48+09:00",
           "error": null
         },
         "bloxd_wasm_webgl1_bg": {
@@ -7218,7 +7218,7 @@
             "module_id": "d8a71da0597cf271.11440"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:13+09:00",
+          "last_changed_at": "2026-12-22T06:32:48+09:00",
           "error": null
         },
         "bloxd_wasm_webgl_bg": {
@@ -7239,7 +7239,7 @@
             "module_id": "d06d5731d6ee5661.12015"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:13+09:00",
+          "last_changed_at": "2026-12-22T06:32:48+09:00",
           "error": null
         },
         "bloxd_wasm_webgpu_bg": {
@@ -7260,7 +7260,7 @@
             "module_id": "b89fc02aca9185e5.13269"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:13+09:00",
+          "last_changed_at": "2026-12-22T06:32:48+09:00",
           "error": null
         },
         "bloxd_wasm_workers_bg": {
@@ -7281,7 +7281,7 @@
             "module_id": "55a23dbde447b769.1310"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:13+09:00",
+          "last_changed_at": "2026-12-22T06:32:48+09:00",
           "error": null
         }
       },
@@ -7306,7 +7306,7 @@
     "build_name": "6mv4m",
     "asset_hash": "1f885a5a",
     "build_url": "https://preprod.bloxd.io/static/js/6mv4m.main.1f885a5a.js",
-    "checked_at": "2026-12-22T06:34:11+09:00",
+    "checked_at": "2026-12-22T06:32:47+09:00",
     "storage_version": 2,
     "bundle_path": "bundles/preprod.bloxd.io/main.js",
     "bundle_sha256": "d593594ed4c41401dd7b32f4d9a328f9358ede0353f68807eb1cfddac886c198",
@@ -14374,7 +14374,7 @@
     ],
     "beautified": true,
     "wasm": {
-      "checked_at": "2026-12-22T06:34:19+09:00",
+      "checked_at": "2026-12-22T06:32:52+09:00",
       "modules": {
         "bloxd_wasm_anim_bg": {
           "url": "https://preprod.bloxd.io/static/media/bloxd_wasm_anim_bg.a51e6708d0d04e38229c.wasm",
@@ -14394,7 +14394,7 @@
             "module_id": "5fc2f12c49c427ea.821"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:19+09:00",
+          "last_changed_at": "2026-12-22T06:32:52+09:00",
           "error": null
         },
         "bloxd_wasm_models_bg": {
@@ -14415,7 +14415,7 @@
             "module_id": "5be59a521e9cd5d1.893"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:19+09:00",
+          "last_changed_at": "2026-12-22T06:32:52+09:00",
           "error": null
         },
         "bloxd_wasm_recorder_bg": {
@@ -14436,7 +14436,7 @@
             "module_id": "da7e2cda2f3ed7f3.1078"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:19+09:00",
+          "last_changed_at": "2026-12-22T06:32:52+09:00",
           "error": null
         },
         "bloxd_wasm_replay_bg": {
@@ -14457,7 +14457,7 @@
             "module_id": "601db9484080a12c.1145"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:19+09:00",
+          "last_changed_at": "2026-12-22T06:32:52+09:00",
           "error": null
         },
         "bloxd_wasm_shader_pack_bg": {
@@ -14478,7 +14478,7 @@
             "module_id": "eb43cbd44ba44920.1237"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:19+09:00",
+          "last_changed_at": "2026-12-22T06:32:52+09:00",
           "error": null
         },
         "bloxd_wasm_textures_bg": {
@@ -14499,7 +14499,7 @@
             "module_id": "7bc1fd029f9dbef7.1152"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:19+09:00",
+          "last_changed_at": "2026-12-22T06:32:52+09:00",
           "error": null
         },
         "bloxd_wasm_webgl1_bg": {
@@ -14520,7 +14520,7 @@
             "module_id": "d8a71da0597cf271.11440"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:19+09:00",
+          "last_changed_at": "2026-12-22T06:32:52+09:00",
           "error": null
         },
         "bloxd_wasm_webgl_bg": {
@@ -14541,7 +14541,7 @@
             "module_id": "d06d5731d6ee5661.12015"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:19+09:00",
+          "last_changed_at": "2026-12-22T06:32:52+09:00",
           "error": null
         },
         "bloxd_wasm_webgpu_bg": {
@@ -14562,7 +14562,7 @@
             "module_id": "b89fc02aca9185e5.13269"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:19+09:00",
+          "last_changed_at": "2026-12-22T06:32:52+09:00",
           "error": null
         },
         "bloxd_wasm_workers_bg": {
@@ -14583,7 +14583,7 @@
             "module_id": "55a23dbde447b769.1310"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:19+09:00",
+          "last_changed_at": "2026-12-22T06:32:52+09:00",
           "error": null
         }
       },
@@ -14608,7 +14608,7 @@
     "build_name": "6mv4m",
     "asset_hash": "1f885a5a",
     "build_url": "https://staging.bloxd.io/static/js/6mv4m.main.1f885a5a.js",
-    "checked_at": "2026-12-22T06:34:13+09:00",
+    "checked_at": "2026-12-22T06:32:48+09:00",
     "storage_version": 2,
     "bundle_path": "bundles/staging.bloxd.io/main.js",
     "bundle_sha256": "d593594ed4c41401dd7b32f4d9a328f9358ede0353f68807eb1cfddac886c198",
@@ -21676,7 +21676,7 @@
     ],
     "beautified": true,
     "wasm": {
-      "checked_at": "2026-12-22T06:34:24+09:00",
+      "checked_at": "2026-12-22T06:32:55+09:00",
       "modules": {
         "bloxd_wasm_anim_bg": {
           "url": "https://staging.bloxd.io/static/media/bloxd_wasm_anim_bg.a51e6708d0d04e38229c.wasm",
@@ -21696,7 +21696,7 @@
             "module_id": "5fc2f12c49c427ea.821"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:24+09:00",
+          "last_changed_at": "2026-12-22T06:32:55+09:00",
           "error": null
         },
         "bloxd_wasm_models_bg": {
@@ -21717,7 +21717,7 @@
             "module_id": "5be59a521e9cd5d1.893"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:24+09:00",
+          "last_changed_at": "2026-12-22T06:32:55+09:00",
           "error": null
         },
         "bloxd_wasm_recorder_bg": {
@@ -21738,7 +21738,7 @@
             "module_id": "da7e2cda2f3ed7f3.1078"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:24+09:00",
+          "last_changed_at": "2026-12-22T06:32:55+09:00",
           "error": null
         },
         "bloxd_wasm_replay_bg": {
@@ -21759,7 +21759,7 @@
             "module_id": "601db9484080a12c.1145"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:24+09:00",
+          "last_changed_at": "2026-12-22T06:32:55+09:00",
           "error": null
         },
         "bloxd_wasm_shader_pack_bg": {
@@ -21780,7 +21780,7 @@
             "module_id": "eb43cbd44ba44920.1237"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:24+09:00",
+          "last_changed_at": "2026-12-22T06:32:55+09:00",
           "error": null
         },
         "bloxd_wasm_textures_bg": {
@@ -21801,7 +21801,7 @@
             "module_id": "7bc1fd029f9dbef7.1152"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:24+09:00",
+          "last_changed_at": "2026-12-22T06:32:55+09:00",
           "error": null
         },
         "bloxd_wasm_webgl1_bg": {
@@ -21822,7 +21822,7 @@
             "module_id": "d8a71da0597cf271.11440"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:24+09:00",
+          "last_changed_at": "2026-12-22T06:32:55+09:00",
           "error": null
         },
         "bloxd_wasm_webgl_bg": {
@@ -21843,7 +21843,7 @@
             "module_id": "d06d5731d6ee5661.12015"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:24+09:00",
+          "last_changed_at": "2026-12-22T06:32:55+09:00",
           "error": null
         },
         "bloxd_wasm_webgpu_bg": {
@@ -21864,7 +21864,7 @@
             "module_id": "b89fc02aca9185e5.13269"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:24+09:00",
+          "last_changed_at": "2026-12-22T06:32:55+09:00",
           "error": null
         },
         "bloxd_wasm_workers_bg": {
@@ -21885,7 +21885,7 @@
             "module_id": "55a23dbde447b769.1310"
           },
           "last_changed_build": "6mv4m.1f885a5a",
-          "last_changed_at": "2026-12-22T06:34:24+09:00",
+          "last_changed_at": "2026-12-22T06:32:55+09:00",
           "error": null
         }
       },
