@@ -31,11 +31,12 @@ Then run `npm run secrets:local`. This creates the gitignored `.dev.vars` file t
 
 ## Dashboard and API
 
-- `/` — dashboard
+- `/` — HTTP 404 (the Worker is API-only; use the separate Vercel site)
 - `/health` — health check
 - `/api/status` — latest environment and aggregate status
 - `/api/events` — recent asset changes
-- `POST /api/scan` — manually trigger a scan; requires `Authorization: Bearer <ADMIN_TOKEN>`
+- `/api/archive/tree`, `/api/archive/file`, `/api/archive/commits`, `/api/archive/diff` — GitHub-backed source browsing and commit diffs
+- `/api/advanced-stats` — Update Log, social shard and incident telemetry
 
 ## Storage
 
@@ -63,9 +64,9 @@ The repository now includes the upstream monitor's build-analysis pipeline, adap
 
 ### Cloudflare Worker secret
 
-Add a GitHub fine-grained personal access token as a Worker secret named `GITHUB_TOKEN`. Scope it to **this repository only** with **Contents: Read and write**. The Worker uses it only to send the `bloxd-build-changed` repository dispatch when a scan detects changed assets. The token is not stored in the repository or KV.
+Add a GitHub fine-grained personal access token as a Worker secret named `GITHUB_TOKEN`. Scope it to **this repository only** with **Contents: Read and write** and **Actions: Read-only**. The Worker uses it to dispatch build changes to this repository and inspect this repository’s workflow runs. The Entries update-state monitor reads the public `imu31465/Bloxd-Data` raw file; it does not dispatch to or write to that repository. The token is not stored in the repository or KV.
 
-In Cloudflare Dashboard: Workers & Pages → `bloxd-build-fetcher` → Settings → Variables and Secrets → Add → Secret. Name: `GITHUB_TOKEN`. Paste the token as the secret value and save.
+In Cloudflare Dashboard: Workers & Pages → `bloxd-build-fetcher` → Settings → Variables and Secrets → Add → Secret. Name: `GITHUB_TOKEN`. Paste the token as the secret value and save. If the token is not configured, public Bloxd availability and Update Log checks can still run, but GitHub dispatch and workflow-failure monitoring are limited.
 
 GitHub Actions uses its built-in `GITHUB_TOKEN` with repository Contents write permission; no second GitHub secret is needed there.
 
@@ -84,4 +85,9 @@ The Worker root path deliberately returns HTTP 404. Its data endpoints remain av
 
 The Vercel site provides environment status, asset search, archived source viewing, and a change history. For changes detected after this update, the Worker stores the previous archive key alongside the new archive key. The diff endpoint aligns source lines and reports added/removed character counts for paired replacement lines. Older events created before previous archive keys were recorded cannot be reconstructed by this new diff endpoint.
 
-The Worker Cron Trigger is configured as `0 */5 * * *` (UTC). GitHub Actions has the same five-hour fallback schedule and also starts immediately when the Worker dispatches a detected change. GitHub Actions schedule times are approximate because GitHub may delay scheduled jobs.
+The Worker has two Cron Triggers: a one-minute cadence for availability/social monitoring, and `0 */5 * * *` (UTC) for build/archive updates. GitHub Actions has the same five-hour fallback schedule and also starts immediately when the Worker dispatches a detected change. GitHub Actions schedule times are approximate because GitHub may delay scheduled jobs.
+
+
+## Advanced monitoring parity
+
+The Worker also runs the upstream monitor's Update Log parser, production scheduled-release reminders, preprod Update Log checks, 29 social-shard probes, frontend availability checks, incident/recovery notifications, notification deduplication, retry handling, and GitHub Actions failure monitoring for this repository. Fast availability checks run on the minute trigger; build/archive checks run on the five-hour trigger. The advanced telemetry is exposed at `/api/advanced-stats`.
