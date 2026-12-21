@@ -311,7 +311,7 @@ def main() -> int:
     index = [
         "# Complete historical build diff — 2026-11-18 15:07 JST",
         "",
-        f"Comparison: [{base_ref}](https://github.com/imu31465/Bloxd-Build-Monitor/commit/{base_ref}) → [{head_ref}](https://github.com/imu31465/Bloxd-Build-Monitor/commit/{head_ref})",
+        f"Comparison: [{base_ref}](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/commit/{base_ref}) → [{head_ref}](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/commit/{head_ref})",
         "",
         "Every changed file from the historical build is represented below. Files are grouped into smaller pages so the diff remains navigable. Each file has its own collapsible box, and every independent hunk has a nested collapsible box.",
         "",
