@@ -1817,7 +1817,7 @@ async function runChecks(env, buildCycle = false) {
     }
   };
 
-  if (buildCycle && env.GITHUB_TOKEN) {
+  if (buildCycle) {
   let entriesState;
   let entriesStateLoaded = false;
   await runTask("Entries state fetch", async () => {
@@ -1832,15 +1832,6 @@ async function runChecks(env, buildCycle = false) {
   // Both Entries monitors consume the same immutable snapshot. A Raw/API
   // failure is reported once, and the state file is fetched only once per run.
   if (entriesStateLoaded) {
-    await runTask("Entries bundle monitor", async () => {
-      await checkEntriesBundle(
-        env,
-        entriesState,
-        homes["bloxd.io"],
-        env.GITHUB_TOKEN,
-      );
-    });
-
     await runTask("Entries data diff monitor", async () => {
       await checkEntriesDataChanges(env, entriesState);
     });
@@ -1850,7 +1841,6 @@ async function runChecks(env, buildCycle = false) {
 
   if (buildCycle && env.GITHUB_TOKEN) {
     await runTask("GitHub Actions failure monitor", async () => {
-      await checkWorkflowFailures(env, ENTRIES_REPO, KV.entriesWorkflowRuns, env.GITHUB_TOKEN);
       await checkWorkflowFailures(env, MONITOR_REPO, KV.buildWorkflowRuns, env.GITHUB_TOKEN);
     });
   }
