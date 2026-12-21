@@ -2,6 +2,8 @@ import { runAdvancedChecks, getAdvancedStats } from "./advanced-monitor.js";
 const DEFAULT_TARGETS = ["https://bloxd.io", "https://preprod.bloxd.io", "https://staging.bloxd.io"];
 const STATE_KEY = "fetcher:v1:state";
 const QUEUE_KEY = "fetcher:v1:queue";
+const BUILD_CYCLE_KEY = "fetcher:v1:last-build-cycle";
+const BUILD_LOCK_KEY = "fetcher:v1:build-cycle-lock";
 const UA = "Bloxd-Build-Fetcher/1.0 (+Cloudflare Worker)";
 
 const json = (data, status = 200) => new Response(JSON.stringify(data, null, 2), {
@@ -237,6 +239,17 @@ async function rawArchiveFile(path, ref = "main") {
   if (!response.ok) throw new Error("Archived file HTTP " + response.status);
   return response;
 }
+async function claimBuildCycle(env) {
+  if (await env.STATE.get(BUILD_LOCK_KEY)) return false;
+  const last = Number(await env.STATE.get(BUILD_CYCLE_KEY) || 0);
+  if (last && Date.now() - last < 5 * 60 * 60 * 1000) return false;
+  await env.STATE.put(BUILD_LOCK_KEY, String(Date.now()), { expirationTtl: 1800 });
+  return true;
+}
+async function releaseBuildCycle(env, success) {
+  if (success) await env.STATE.put(BUILD_CYCLE_KEY, String(Date.now()));
+  await env.STATE.delete(BUILD_LOCK_KEY);
+}
 async function handle(request, env) {
   const url = new URL(request.url);
   if (url.pathname === "/health") return json({ ok: true, service: "Bloxd Build Fetcher", time: now() });
@@ -355,11 +368,17 @@ async function handle(request, env) {
 export default {
   async fetch(request, env) { try { return await handle(request, env); } catch (e) { return json({ error: String(e.message || e) }, 500); } },
   async scheduled(controller, env, ctx) {
-    const buildCycle = controller.cron === "0 */5 * * *";
     ctx.waitUntil((async () => {
+      const buildCycle = await claimBuildCycle(env);
       const monitorEnv = { ...env, NOTIFICATION_STATE: env.STATE };
-      await runAdvancedChecks(monitorEnv, buildCycle);
-      if (buildCycle) await scan(env, "scheduled");
+      try {
+        await runAdvancedChecks(monitorEnv, buildCycle);
+        if (buildCycle) await scan(env, "scheduled");
+        if (buildCycle) await releaseBuildCycle(env, true);
+      } catch (error) {
+        if (buildCycle) await releaseBuildCycle(env, false);
+        throw error;
+      }
     })().catch(async error => {
       console.error("Scheduled monitor failed:", String(error?.message || error));
       try { await discord(env, "Bloxd monitor error", [String(error?.message || error).slice(0, 1000)], 15158332); } catch {}
