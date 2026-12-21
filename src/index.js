@@ -1,3 +1,4 @@
+import { runAdvancedChecks, getAdvancedStats } from "./advanced-monitor.js";
 const DEFAULT_TARGETS = ["https://bloxd.io", "https://preprod.bloxd.io", "https://staging.bloxd.io"];
 const STATE_KEY = "fetcher:v1:state";
 const QUEUE_KEY = "fetcher:v1:queue";
@@ -158,8 +159,7 @@ async function scan(env, trigger = "scheduled") {
   state.events = state.events.slice(0, 250);
   await env.STATE.put(STATE_KEY, JSON.stringify(state));
   await env.STATE.put(QUEUE_KEY, JSON.stringify(q));
-  try { state.githubArchive = await dispatchArchive(env, changed); }
-  catch (e) { state.githubArchive = { dispatched: false, error: String(e.message || e).slice(0, 240) }; }
+  state.githubArchive = { dispatched: false, reason: "Advanced monitor handles build dispatches; GitHub Actions also runs on its five-hour fallback schedule." };
   await env.STATE.put(STATE_KEY, JSON.stringify(state));
   const sample = changed.slice(0, 10).map(x => (x.kind === "new" ? "NEW " : "CHANGED ") + x.host + " — " + x.url + "\\nSHA-256: " + x.hash.slice(0, 24) + "…");
   const scanLines = ["Trigger: " + trigger, "Environments: " + results.filter(x => x.ok).length + "/" + results.length, "Assets processed: " + batch.length, "New/changed: " + changed.length, "Queue remaining: " + q.length, "Tracked assets: " + Object.keys(state.assets).length, ...sample];
@@ -215,6 +215,10 @@ async function handle(request, env) {
   if (url.pathname === "/api/status") {
     const state = await read(env.STATE, STATE_KEY, { environments: {}, assets: {}, events: [], totals: {} });
     return json({ service: "Bloxd Build Fetcher", ...state, assets: undefined });
+  }
+  if (url.pathname === "/api/advanced-stats") {
+    try { return json(await getAdvancedStats({ ...env, NOTIFICATION_STATE: env.STATE })); }
+    catch (e) { return json({ error: String(e.message || e) }, 500); }
   }
   if (url.pathname === "/api/events") {
     const state = await read(env.STATE, STATE_KEY, { events: [] });
@@ -274,6 +278,16 @@ async function handle(request, env) {
 
 export default {
   async fetch(request, env) { try { return await handle(request, env); } catch (e) { return json({ error: String(e.message || e) }, 500); } },
-  async scheduled(controller, env, ctx) { ctx.waitUntil(scan(env, "scheduled")); }
+  async scheduled(controller, env, ctx) {
+    const buildCycle = controller.cron === "0 */5 * * *";
+    ctx.waitUntil((async () => {
+      const monitorEnv = { ...env, NOTIFICATION_STATE: env.STATE };
+      await runAdvancedChecks(monitorEnv, buildCycle);
+      if (buildCycle) await scan(env, "scheduled");
+    })().catch(async error => {
+      console.error("Scheduled monitor failed:", String(error?.message || error));
+      try { await discord(env, "Bloxd monitor error", [String(error?.message || error).slice(0, 1000)], 15158332); } catch {}
+    }));
+  }
 };
 
