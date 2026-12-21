@@ -47,3 +47,28 @@ Then run `npm run secrets:local`. This creates the gitignored `.dev.vars` file t
 This is a source-driven asset fetcher, not a browser network recorder. It can discover resources referenced in fetched HTML, JS, and CSS, but cannot guarantee discovery of every runtime-generated URL, authenticated resource, WebSocket message, or asset selected only after a user interaction. The per-run asset limit and maximum file size are configurable in `wrangler.toml`. Failed assets are retried up to three times.
 
 No GitHub token is needed for runtime monitoring. No Discord webhook or admin token belongs in source control.
+
+
+## Full build archive and analysis engine
+
+The repository now includes the upstream monitor's build-analysis pipeline, adapted to this repository:
+
+- Production, preprod and staging bundle discovery.
+- Webpack lazy JS/CSS chunk enumeration and stable logical file paths.
+- Beautified source snapshots with SHA-256 metadata.
+- Permanent Git history for each detected build.
+- Added, removed and changed-file reports, plus paginated fine-grained diffs.
+- WebAssembly discovery and per-module section/import/export/function analysis.
+- Automated GitHub Actions runs on Worker dispatch, manual dispatch and a six-hour fallback schedule.
+
+### Cloudflare Worker secret
+
+Add a GitHub fine-grained personal access token as a Worker secret named `GITHUB_TOKEN`. Scope it to **this repository only** with **Contents: Read and write**. The Worker uses it only to send the `bloxd-build-changed` repository dispatch when a scan detects changed assets. The token is not stored in the repository or KV.
+
+In Cloudflare Dashboard: Workers & Pages → `bloxd-build-fetcher` → Settings → Variables and Secrets → Add → Secret. Name: `GITHUB_TOKEN`. Paste the token as the secret value and save.
+
+GitHub Actions uses its built-in `GITHUB_TOKEN` with repository Contents write permission; no second GitHub secret is needed there.
+
+### Storage note
+
+The Worker KV archive remains a bounded operational cache. GitHub commits are the durable source archive. Each snapshot can be large, and the GitHub repository will grow as builds change; this is not an unlimited-storage service.
