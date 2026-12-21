@@ -134,7 +134,7 @@ async function scan(env, trigger = "scheduled") {
         const key = "assets/" + item.host + "/" + hash.slice(0, 16) + "/" + encodeURIComponent(new URL(item.url).pathname.split("/").pop() || "asset");
         archiveKey = "archive:" + key;
         await env.STATE.put(archiveKey, toBase64(asset.bytes));
-        const event = { at: now(), host: item.host, url: item.url, hash, previousHash: previous?.hash || null, bytes: asset.bytes.byteLength, archiveKey, kind: previous ? "changed" : "new" };
+        const event = { at: now(), host: item.host, url: item.url, hash, previousHash: previous?.hash || null, previousArchiveKey: previous?.archiveKey || null, bytes: asset.bytes.byteLength, archiveKey, kind: previous ? "changed" : "new" };
         state.events.unshift(event); changed.push(event);
         if (previous) state.totals.changed++; else state.totals.fetched++;
       }
@@ -168,6 +168,47 @@ async function scan(env, trigger = "scheduled") {
   return { checked: results, processed: batch.length, changes: changed.length, queueDepth: q.length, state };
 }
 
+function characterDelta(before, after) {
+  let prefix = 0;
+  while (prefix < before.length && prefix < after.length && before[prefix] === after[prefix]) prefix++;
+  let suffix = 0;
+  while (suffix < before.length - prefix && suffix < after.length - prefix && before[before.length - 1 - suffix] === after[after.length - 1 - suffix]) suffix++;
+  return { removed: before.length - prefix - suffix, added: after.length - prefix - suffix };
+}
+function buildLineDiff(beforeText, afterText) {
+  const a = beforeText.split("\n"), b = afterText.split("\n");
+  const n = a.length, m = b.length, out = [];
+  if (n * m > 1800000) {
+    let p = 0;
+    while (p < n && p < m && a[p] === b[p]) { out.push({ type: "context", oldLine: p + 1, newLine: p + 1, text: a[p] }); p++; }
+    let s = 0;
+    while (s < n - p && s < m - p && a[n - 1 - s] === b[m - 1 - s]) s++;
+    for (let i = p; i < n - s; i++) out.push({ type: "remove", oldLine: i + 1, text: a[i] });
+    for (let j = p; j < m - s; j++) out.push({ type: "add", newLine: j + 1, text: b[j] });
+    for (let k = s; k > 0; k--) out.push({ type: "context", oldLine: n - k + 1, newLine: m - k + 1, text: a[n - k] });
+  } else {
+    const dp = Array.from({ length: n + 1 }, () => new Uint32Array(m + 1));
+    for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) dp[i][j] = a[i] === b[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+    let i = 0, j = 0;
+    while (i < n || j < m) {
+      if (i < n && j < m && a[i] === b[j]) { out.push({ type: "context", oldLine: i + 1, newLine: j + 1, text: a[i] }); i++; j++; }
+      else if (j < m && (i === n || dp[i][j + 1] > dp[i + 1][j])) { out.push({ type: "add", newLine: j + 1, text: b[j] }); j++; }
+      else { out.push({ type: "remove", oldLine: i + 1, text: a[i] }); i++; }
+    }
+  }
+  const paired = [];
+  for (let i = 0; i < out.length;) {
+    if (out[i].type === "remove") {
+      const removed = []; while (i < out.length && out[i].type === "remove") removed.push(out[i++]);
+      const added = []; while (i < out.length && out[i].type === "add") added.push(out[i++]);
+      const count = Math.min(removed.length, added.length);
+      for (let k = 0; k < count; k++) { const d = characterDelta(removed[k].text, added[k].text); paired.push({ type: "change", oldLine: removed[k].oldLine, newLine: added[k].newLine, before: removed[k].text, after: added[k].text, removedChars: d.removed, addedChars: d.added }); }
+      for (let k = count; k < removed.length; k++) paired.push(removed[k]);
+      for (let k = count; k < added.length; k++) paired.push(added[k]);
+    } else paired.push(out[i++]);
+  }
+  return paired;
+}
 async function handle(request, env) {
   const url = new URL(request.url);
   if (url.pathname === "/health") return json({ ok: true, service: "Bloxd Build Fetcher", time: now() });
@@ -189,6 +230,19 @@ async function handle(request, env) {
     })).filter(x => (!q || x.url.toLowerCase().includes(q)) && (!host || new URL(x.url).hostname === host))
       .sort((a, b) => String(b.checkedAt).localeCompare(String(a.checkedAt)));
     return json({ total: assets.length, assets });
+  }
+  if (url.pathname === "/api/diff") {
+    const assetUrl = url.searchParams.get("url");
+    const eventAt = url.searchParams.get("eventAt");
+    if (!assetUrl || !eventAt) return json({ error: "url and eventAt are required" }, 400);
+    const state = await read(env.STATE, STATE_KEY, { assets: {}, events: [] });
+    const event = (state.events || []).find(x => x.url === assetUrl && x.at === eventAt);
+    if (!event || !event.previousArchiveKey || !event.archiveKey) return json({ error: "This event does not have both archived versions. New events will include full diffs." }, 404);
+    const [before64, after64] = await Promise.all([env.STATE.get(event.previousArchiveKey), env.STATE.get(event.archiveKey)]);
+    if (!before64 || !after64) return json({ error: "One of the archived versions is unavailable." }, 404);
+    const before = new TextDecoder().decode(Uint8Array.from(atob(before64), c => c.charCodeAt(0)));
+    const after = new TextDecoder().decode(Uint8Array.from(atob(after64), c => c.charCodeAt(0)));
+    return json({ url: assetUrl, event, beforeBytes: before.length, afterBytes: after.length, lines: buildLineDiff(before, after) });
   }
   if (url.pathname === "/api/asset") {
     const assetUrl = url.searchParams.get("url");
@@ -214,16 +268,7 @@ async function handle(request, env) {
     "access-control-allow-headers": "content-type",
     "access-control-max-age": "86400"
   }});
-  if (url.pathname === "/api/scan" && request.method === "POST") {
-    const key = "fetcher:v1:manual-scan";
-    const last = Number(await env.STATE.get(key) || 0);
-    const remaining = 300000 - (Date.now() - last);
-    if (remaining > 0) return json({ error: "Please wait before starting another manual scan.", retryAfterSeconds: Math.ceil(remaining / 1000) }, 429);
-    await env.STATE.put(key, String(Date.now()), { expirationTtl: 600 });
-    try { return json(await scan(env, "manual")); }
-    catch (e) { await env.STATE.delete(key); throw e; }
-  }
-  if (url.pathname === "/" || url.pathname === "/dashboard") return new Response(DASHBOARD, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } });
+
   return json({ error: "Not found" }, 404);
 }
 
@@ -232,4 +277,3 @@ export default {
   async scheduled(controller, env, ctx) { ctx.waitUntil(scan(env, "scheduled")); }
 };
 
-const DASHBOARD = "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"theme-color\" content=\"#101820\"><title>Bloxd Observatory</title><style>\n:root{color-scheme:dark;font:15px system-ui;background:#0d141b;color:#e8eef3;--panel:#17222c;--line:#2a3946;--muted:#9aabb8;--accent:#b9d8f0;--green:#8ed6aa}*{box-sizing:border-box}body{margin:0}button,input{font:inherit;color:inherit;border:1px solid var(--line);background:#1b2935;border-radius:10px;padding:11px 14px}button{cursor:pointer}button:disabled{opacity:.55;cursor:wait}.wrap{max-width:920px;margin:auto;padding:0 15px}.top{height:64px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:750;font-size:16px}.sub{font-size:11px;color:var(--muted);font-weight:400}.status{font-size:12px;color:var(--green)}main{padding:20px 0 40px}.hero{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.hero h1{font-size:23px;margin:0 0 4px}.muted{color:var(--muted);font-size:13px}.scan{background:#d7e9f7;color:#13202a;border:0;font-weight:750;min-width:112px}.scan.busy{opacity:.65}.scan-note{font-size:12px;color:var(--muted);margin:10px 0 16px;min-height:17px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:14px}.label{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.07em}.value{font-size:25px;font-weight:750;margin-top:5px}.tabs{display:flex;gap:7px;overflow:auto;padding:16px 0 12px;position:sticky;top:0;background:#0d141b;z-index:2}.tab{white-space:nowrap;padding:9px 13px;font-size:13px}.tab.active{background:#d7e9f7;color:#13202a;border-color:#d7e9f7}.section{margin-top:14px}.section h2{font-size:15px;margin:0 0 10px}.envs,.events{display:grid;gap:9px}.env{display:flex;justify-content:space-between;align-items:center;gap:12px}.env b{font-size:14px}.pill{font-size:11px;padding:4px 9px;border-radius:30px;border:1px solid var(--line);color:var(--green)}.pill.bad{color:#f0a5a5}.event{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:12px;overflow-wrap:anywhere}.event b{font-size:11px}.event .url{font:11px ui-monospace,monospace;margin-top:5px}.event small{display:block;color:var(--muted);margin-top:6px}.search{width:100%;margin:10px 0}.asset{padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.asset:last-child{border:0}.asset b{font:12px ui-monospace,monospace}.asset small{display:block;color:var(--muted);margin-top:5px}.empty{padding:18px;text-align:center;color:var(--muted)}.hidden{display:none!important}.foot{font-size:11px;color:var(--muted);margin-top:24px;line-height:1.5}@media(min-width:650px){.cards{grid-template-columns:repeat(4,1fr)}.envs{grid-template-columns:repeat(3,1fr)}.env{display:block}.env .pill{display:inline-block;margin-top:8px}}\n:root{font:15px system-ui,sans-serif;background:#080d13;color:#edf3f8;--panel:#101a24;--line:#243442;--muted:#8fa2b2;--accent:#c7e4fa;--green:#8de0b0}body{background:radial-gradient(ellipse at 50% -180px,#1d3547 0,transparent 62%),#080d13;min-height:100vh}.wrap{max-width:1120px;padding:0 18px}.top{height:72px;border-color:#263744}.status{background:#10271e;border:1px solid #24533b;border-radius:30px;padding:7px 11px}.hero{align-items:center;padding:22px 0 18px}.hero h1{font-size:clamp(26px,5vw,36px);letter-spacing:-1px}.card,.panel{background:linear-gradient(145deg,#14212c,#0e1720);border-color:#253744;border-radius:15px;padding:17px}.value{font-size:29px}.tabs{gap:8px}.tab{border-radius:9px;background:#101a24}.tab.active{background:#c7e4fa;color:#0a1720;font-weight:700}.event{background:#101a24;border-color:#253744;border-radius:13px;padding:15px}.search{background:#0e1821;border-radius:12px;padding:14px;border-color:#2a3e4e}@media(max-width:520px){.hero{align-items:flex-start;flex-direction:column}.scan{width:100%}.cards{gap:8px}.card{padding:13px}.tabs{margin:0 -13px;padding-left:13px;padding-right:13px}}</style></head><body><div class=\"wrap\"><header class=\"top\"><div class=\"brand\">◈ Bloxd Observatory<div class=\"sub\">BUILD INTELLIGENCE · ARCHIVE</div></div><div class=\"status\" id=\"conn\">● Connecting</div></header><main><div class=\"hero\"><div><h1>Overview</h1><div class=\"muted\">Monitor Bloxd builds and captured files.</div></div><button class=\"scan\" id=\"scan\">Scan now</button></div><div class=\"scan-note\" id=\"note\">Every scan is reported to Discord. Manual scans: 5-minute cooldown.</div><div class=\"cards\"><div class=\"card\"><div class=\"label\">Tracked assets</div><div class=\"value\" id=\"assets\">—</div></div><div class=\"card\"><div class=\"label\">New files</div><div class=\"value\" id=\"fresh\">—</div></div><div class=\"card\"><div class=\"label\">Changed files</div><div class=\"value\" id=\"changed\">—</div></div><div class=\"card\"><div class=\"label\">Queue</div><div class=\"value\" id=\"queue\">—</div></div></div><nav class=\"tabs\"><button class=\"tab active\" data-tab=\"overview\">Overview</button><button class=\"tab\" data-tab=\"assets\">Assets</button><button class=\"tab\" data-tab=\"events\">History</button><button class=\"tab\" data-tab=\"system\">System</button></nav><section id=\"overview\"><div class=\"section\"><h2>Environments</h2><div class=\"envs\" id=\"envs\"><div class=\"panel empty\">Loading…</div></div></div><div class=\"section\"><h2>Latest changes</h2><div class=\"events\" id=\"recent\"></div></div></section><section id=\"assets\" class=\"hidden\"><h2>Archived assets</h2><input class=\"search\" id=\"q\" placeholder=\"Filter by filename or URL\"><div id=\"assetlist\"></div></section><section id=\"events\" class=\"hidden\"><h2>Change history</h2><input class=\"search\" id=\"eq\" placeholder=\"Filter changes\"><div class=\"events\" id=\"all\"></div></section><section id=\"system\" class=\"hidden\"><div class=\"panel\"><h2>Worker status</h2><p id=\"health\" class=\"muted\">Checking…</p><p class=\"muted\">Automatic schedule: every 15 minutes.</p><p class=\"muted\">Manual scan: one request every 5 minutes. The scanner only checks the configured Bloxd environments.</p><p class=\"muted\">API: /health · /api/status · /api/assets · /api/events</p></div></section><div class=\"foot\">Only discovered and successfully archived assets appear here. Runtime-only or authenticated resources may not be captured.</div></main></div><script>\nconst $=s=>document.querySelector(s),esc=s=>String(s??\"\").replace(/[&<>\"']/g,c=>({\"&\":\"&amp;\",\"<\":\"&lt;\",\">\":\"&gt;\",'\"':\"&quot;\",\"'\":\"&#39;\"}[c])),fmt=n=>{n=+n||0;return n<1024?n+\" B\":n<1048576?(n/1024).toFixed(1)+\" KB\":(n/1048576).toFixed(2)+\" MB\"},dt=x=>x?new Date(x).toLocaleString():\"—\";let assets=[],events=[];\ndocument.querySelectorAll(\"[data-tab]\").forEach(b=>b.onclick=()=>{document.querySelectorAll(\"[data-tab]\").forEach(x=>x.classList.toggle(\"active\",x===b));[\"overview\",\"assets\",\"events\",\"system\"].forEach(v=>$(\"#\"+v).classList.toggle(\"hidden\",v!==b.dataset.tab))});\nasync function api(p,o){let r=await fetch(p,{cache:\"no-store\",...o});let d=await r.json();if(!r.ok)throw Object.assign(Error(d.error||\"HTTP \"+r.status),{data:d});return d}\nfunction eventCard(x){return '<article class=\"event\"><b class=\"'+(x.kind===\"changed\"?\"\":\"status\")+'\">'+esc((x.kind||\"event\").toUpperCase())+'</b> · '+esc(x.host)+'<div class=\"url\">'+esc(x.url)+'</div><small>'+esc(dt(x.at))+' · '+fmt(x.bytes)+'</small></article>'}\nasync function load(){try{let [s,e,h,a]=await Promise.all([api(\"/api/status\"),api(\"/api/events\"),api(\"/health\"),api(\"/api/assets\")]);$(\"#conn\").textContent=\"● Worker online\";$(\"#health\").textContent=h.ok?\"Healthy · \"+dt(h.time):\"Health check failed\";$(\"#assets\").textContent=s.assetCount??a.total??0;$(\"#fresh\").textContent=s.totals?.fetched??0;$(\"#changed\").textContent=s.totals?.changed??0;$(\"#queue\").textContent=s.queueDepth??0;$(\"#envs\").innerHTML=Object.entries(s.environments||{}).map(([host,v])=>'<div class=\"panel env\"><b>'+esc(host)+'</b><span class=\"pill '+(v.status===\"ok\"?\"\":\"bad\")+'\">'+esc(v.status||\"unknown\")+'</span><div class=\"sub\">Build: '+esc(v.build||\"Not detected\")+' · '+esc(dt(v.checkedAt))+'</div></div>').join(\"\")||'<div class=\"panel empty\">Waiting for first scan.</div>';events=e.events||[];assets=a.assets||[];$(\"#recent\").innerHTML=events.slice(0,4).map(eventCard).join(\"\")||'<div class=\"panel empty\">No changes recorded yet.</div>';renderAssets();renderEvents()}catch(err){$(\"#conn\").textContent=\"● API error\";$(\"#note\").textContent=\"Could not load data: \"+err.message}}\nfunction renderAssets(){let q=($(\"#q\").value||\"\").toLowerCase(),list=assets.filter(x=>x.url.toLowerCase().includes(q));$(\"#assetlist\").innerHTML=list.slice(0,100).map(x=>'<div class=\"asset\"><b>'+esc(x.url.split(\"/\").pop()||x.url)+'</b><small>'+esc(new URL(x.url).hostname)+' · '+fmt(x.bytes)+' · '+(x.archived?\"Archived\":\"Not archived\")+'</small><small>'+esc(x.hash.slice(0,24))+'…</small><a href=\"/api/asset?url='+encodeURIComponent(x.url)+'\" download style=\"color:#b9d8f0;font-size:12px\">Download</a></div>').join(\"\")||'<div class=\"empty\">No matching assets.</div>'}\nfunction renderEvents(){let q=($(\"#eq\").value||\"\").toLowerCase();$(\"#all\").innerHTML=events.filter(x=>(x.url+\" \"+x.host+\" \"+x.kind).toLowerCase().includes(q)).map(eventCard).join(\"\")||'<div class=\"empty\">No matching events.</div>'}\n$(\"#q\").oninput=renderAssets;$(\"#eq\").oninput=renderEvents;\n$(\"#scan\").onclick=async()=>{let b=$(\"#scan\");b.disabled=true;b.classList.add(\"busy\");b.textContent=\"Scanning…\";$(\"#note\").textContent=\"Checking the configured Bloxd environments and processing the asset queue…\";try{let r=await api(\"/api/scan\",{method:\"POST\"});$(\"#note\").textContent=\"Scan complete · \"+r.processed+\" assets processed · \"+r.changes+\" changes · \"+r.queueDepth+\" queued.\";await load()}catch(e){$(\"#note\").textContent=e.data?.retryAfterSeconds?\"Try again in \"+e.data.retryAfterSeconds+\" seconds.\":e.message}finally{b.disabled=false;b.classList.remove(\"busy\");b.textContent=\"Scan now\"}};\nload();setInterval(load,60000);\n</script></body></html>";
