@@ -4,7 +4,7 @@ const QUEUE_KEY = "fetcher:v1:queue";
 const UA = "Bloxd-Build-Fetcher/1.0 (+Cloudflare Worker)";
 
 const json = (data, status = 200) => new Response(JSON.stringify(data, null, 2), {
-  status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" }
+  status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", "access-control-allow-origin": "*" }
 });
 const now = () => new Date().toISOString();
 const sha256 = async bytes => {
@@ -107,14 +107,16 @@ async function scan(env) {
       const asset = await fetchText(item.url, maxBytes);
       const hash = await sha256(asset.bytes);
       const previous = state.assets[item.url];
+      let archiveKey = previous?.archiveKey || null;
       if (!previous || previous.hash !== hash) {
         const key = "assets/" + item.host + "/" + hash.slice(0, 16) + "/" + encodeURIComponent(new URL(item.url).pathname.split("/").pop() || "asset");
-        await env.STATE.put("archive:" + key, toBase64(asset.bytes));
-        const event = { at: now(), host: item.host, url: item.url, hash, previousHash: previous?.hash || null, bytes: asset.bytes.byteLength, archiveKey: "archive:" + key, kind: previous ? "changed" : "new" };
+        archiveKey = "archive:" + key;
+        await env.STATE.put(archiveKey, toBase64(asset.bytes));
+        const event = { at: now(), host: item.host, url: item.url, hash, previousHash: previous?.hash || null, bytes: asset.bytes.byteLength, archiveKey, kind: previous ? "changed" : "new" };
         state.events.unshift(event); changed.push(event);
         if (previous) state.totals.changed++; else state.totals.fetched++;
       }
-      state.assets[item.url] = { hash, bytes: asset.bytes.byteLength, type: asset.type, checkedAt: now(), finalUrl: asset.finalUrl };
+      state.assets[item.url] = { hash, bytes: asset.bytes.byteLength, type: asset.type, checkedAt: now(), finalUrl: asset.finalUrl, archiveKey };
       const contentType = asset.type.toLowerCase();
       if (contentType.includes("javascript") || contentType.includes("css") || /\.(?:js|css)(?:\?|$)/i.test(item.url)) {
         const discovered = discover(new TextDecoder().decode(asset.bytes), asset.finalUrl);
@@ -153,6 +155,41 @@ async function handle(request, env) {
     const state = await read(env.STATE, STATE_KEY, { events: [] });
     return json({ events: state.events || [] });
   }
+  if (url.pathname === "/api/assets") {
+    const state = await read(env.STATE, STATE_KEY, { assets: {} });
+    const q = (url.searchParams.get("q") || "").toLowerCase();
+    const host = url.searchParams.get("host") || "";
+    const assets = Object.entries(state.assets || {}).map(([assetUrl, meta]) => ({
+      url: assetUrl, hash: meta.hash, bytes: meta.bytes, type: meta.type,
+      checkedAt: meta.checkedAt, finalUrl: meta.finalUrl, archived: Boolean(meta.archiveKey)
+    })).filter(x => (!q || x.url.toLowerCase().includes(q)) && (!host || new URL(x.url).hostname === host))
+      .sort((a, b) => String(b.checkedAt).localeCompare(String(a.checkedAt)));
+    return json({ total: assets.length, assets });
+  }
+  if (url.pathname === "/api/asset") {
+    const assetUrl = url.searchParams.get("url");
+    if (!assetUrl) return json({ error: "Missing url query parameter" }, 400);
+    const state = await read(env.STATE, STATE_KEY, { assets: {} });
+    const meta = state.assets?.[assetUrl];
+    if (!meta?.archiveKey) return json({ error: "Archived asset not found" }, 404);
+    const encoded = await env.STATE.get(meta.archiveKey);
+    if (!encoded) return json({ error: "Archived bytes are missing from KV" }, 404);
+    const binary = atob(encoded);
+    const bytes = Uint8Array.from(binary, c => c.charCodeAt(0));
+    return new Response(bytes, { headers: {
+      "content-type": meta.type || "application/octet-stream",
+      "content-length": String(bytes.byteLength),
+      "cache-control": "public, max-age=60",
+      "access-control-allow-origin": "*",
+      "x-content-sha256": meta.hash || ""
+    }});
+  }
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: {
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET, OPTIONS",
+    "access-control-allow-headers": "content-type",
+    "access-control-max-age": "86400"
+  }});
   if (url.pathname === "/api/scan" && request.method === "POST") {
     if (!env.ADMIN_TOKEN || request.headers.get("authorization") !== "Bearer " + env.ADMIN_TOKEN) return json({ error: "Unauthorized" }, 401);
     return json(await scan(env));
