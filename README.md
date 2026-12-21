@@ -85,7 +85,7 @@ The Worker root path deliberately returns HTTP 404. Its data endpoints remain av
 
 The Vercel site provides environment status, asset search, archived source viewing, and a change history. For changes detected after this update, the Worker stores the previous archive key alongside the new archive key. The diff endpoint aligns source lines and reports added/removed character counts for paired replacement lines. Older events created before previous archive keys were recorded cannot be reconstructed by this new diff endpoint.
 
-The Worker has two Cron Triggers: a one-minute cadence for availability/social monitoring, and `0 */5 * * *` (UTC) for build/archive updates. GitHub Actions has the same five-hour fallback schedule and also starts immediately when the Worker dispatches a detected change. GitHub Actions schedule times are approximate because GitHub may delay scheduled jobs.
+The Worker has one one-minute Cron Trigger. Availability and social-shard monitoring run on their own short cadence; a KV-backed gate starts the build/archive scan every five elapsed hours (within one minute of the target). GitHub Actions also has a five-hour fallback schedule and starts immediately when the Worker dispatches a detected change. GitHub schedule times are approximate because GitHub may delay scheduled jobs.
 
 
 ## Advanced monitoring parity
