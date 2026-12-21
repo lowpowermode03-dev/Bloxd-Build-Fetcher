@@ -34,8 +34,12 @@ jobs:
           python-version: "3.12"
       - name: Install analysis dependencies
         run: python -m pip install -r requirements.txt
-      - name: Validate Worker JavaScript
-        run: node --check src/index.js && node --check src/advanced-monitor.js
+      - name: Validate Worker and dashboard JavaScript
+        run: |
+          node --check src/index.js
+          node --check src/advanced-monitor.js
+          python -c "from pathlib import Path; import re; s=re.search(r\x27<script>([\\s\\S]*?)</script>\x27, Path(\x27site/index.html\x27).read_text()).group(1); Path(\x27/tmp/bloxd-site.js\x27).write_text(s)"
+          node --check /tmp/bloxd-site.js
       - name: Run monitor tests
         run: python -m unittest discover -s tests -v
       - name: Fetch, compare and archive current builds
