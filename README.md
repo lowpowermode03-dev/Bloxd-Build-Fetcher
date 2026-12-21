@@ -9,7 +9,7 @@ Default targets:
 - https://preprod.bloxd.io
 - https://staging.bloxd.io
 
-The Worker checks each homepage every 15 minutes to keep routine KV usage lower on the free tier. It discovers script, stylesheet, image, font, JSON, WASM, and other statically referenced resources. JavaScript and CSS are scanned recursively for additional asset references. A bounded queue processes assets across scheduled runs to avoid trying to download an entire build in one invocation.
+The Worker checks each homepage every five hours to keep routine KV usage lower on the free tier. It discovers script, stylesheet, image, font, JSON, WASM, and other statically referenced resources. JavaScript and CSS are scanned recursively for additional asset references. A bounded queue processes assets across scheduled runs to avoid trying to download an entire build in one invocation.
 
 ## Cloudflare setup
 
@@ -59,7 +59,7 @@ The repository now includes the upstream monitor's build-analysis pipeline, adap
 - Permanent Git history for each detected build.
 - Added, removed and changed-file reports, plus paginated fine-grained diffs.
 - WebAssembly discovery and per-module section/import/export/function analysis.
-- Automated GitHub Actions runs on Worker dispatch, manual dispatch and a six-hour fallback schedule.
+- Automated GitHub Actions runs on Worker dispatch, manual dispatch and a five-hour fallback schedule.
 
 ### Cloudflare Worker secret
 
@@ -72,3 +72,16 @@ GitHub Actions uses its built-in `GITHUB_TOKEN` with repository Contents write p
 ### Storage note
 
 The Worker KV archive remains a bounded operational cache. GitHub commits are the durable source archive. Each snapshot can be large, and the GitHub repository will grow as builds change; this is not an unlimited-storage service.
+
+
+## Separate website
+
+The static dashboard lives in `site/` and is intended to be deployed as a separate Vercel project. In Vercel, import this repository and set **Root Directory** to `site`. No build command is required; it is a static HTML app. The dashboard calls the Worker API at `https://bloxd-build-fetcher.bloxd-io.workers.dev`.
+
+The Worker root path deliberately returns HTTP 404. Its data endpoints remain available to the separate dashboard: `/health`, `/api/status`, `/api/events`, `/api/assets`, `/api/asset?url=...`, and `/api/diff?url=...&eventAt=...`. The manual scan endpoint and dashboard route have been removed.
+
+## Code explorer and diffs
+
+The Vercel site provides environment status, asset search, archived source viewing, and a change history. For changes detected after this update, the Worker stores the previous archive key alongside the new archive key. The diff endpoint aligns source lines and reports added/removed character counts for paired replacement lines. Older events created before previous archive keys were recorded cannot be reconstructed by this new diff endpoint.
+
+The Worker Cron Trigger is configured as `0 */5 * * *` (UTC). GitHub Actions has the same five-hour fallback schedule and also starts immediately when the Worker dispatches a detected change. GitHub Actions schedule times are approximate because GitHub may delay scheduled jobs.
