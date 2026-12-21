@@ -231,7 +231,7 @@ async function githubJson(env, path) {
 }
 function validArchivePath(path) {
   return typeof path === "string" && path.length > 0 && !path.startsWith("/") && !path.split("/").includes("..") &&
-    (path.startsWith("bundles/") || path.startsWith("wasm/") || path.startsWith("changes/") || ["CHANGES.md", "HISTORY.md", "README.md"].includes(path));
+    (path.startsWith("bundles/") || path.startsWith("wasm/") || path.startsWith("changes/") || path.startsWith("diffs/") || ["CHANGES.md", "HISTORY.md", "README.md"].includes(path));
 }
 async function rawArchiveFile(path, ref = "main") {
   const encoded = path.split("/").map(encodeURIComponent).join("/");
