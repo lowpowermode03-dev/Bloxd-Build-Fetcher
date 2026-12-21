@@ -42,7 +42,7 @@ jobs:
           from pathlib import Path
           import re
           source = Path("site/index.html").read_text(encoding="utf-8")
-          script = re.search(r"<script>([\\s\\S]*?)</script>", source).group(1)
+          script = re.search(r"<script>([\s\S]*?)</script>", source).group(1)
           Path("/tmp/bloxd-site.js").write_text(script, encoding="utf-8")
           PY
           node --check /tmp/bloxd-site.js
