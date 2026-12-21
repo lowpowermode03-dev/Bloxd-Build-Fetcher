@@ -322,7 +322,7 @@ function parseRepoJson(text, url) {
 }
 
 export async function readRepoJson(repo, path, token) {
-  const rawUrl = RAW + "/" + OWNER + "/" + repo + "/main/" +
+  const rawUrl = RAW + "/" + ownerForRepo(repo) + "/" + repo + "/main/" +
     path.split("/").map(encodeURIComponent).join("/");
   try {
     return parseRepoJson(await getText(rawUrl), rawUrl);
@@ -332,7 +332,7 @@ export async function readRepoJson(repo, path, token) {
     // Only use the authenticated API after Raw has exhausted its transient retries.
     // The raw media type avoids base64 expansion for the ~1 MB Build Monitor state file.
     const encodedPath = path.split("/").map(encodeURIComponent).join("/");
-    const apiUrl = API + "/repos/" + OWNER + "/" + repo +
+    const apiUrl = API + "/repos/" + ownerForRepo(repo) + "/" + repo +
       "/contents/" + encodedPath + "?ref=main";
     try {
       const apiText = await getText(apiUrl, {
@@ -1848,12 +1848,14 @@ async function runChecks(env, buildCycle = false) {
 
   }
 
-  if (buildCycle && env.GITHUB_TOKEN) {
-  await runTask("GitHub Actions failure monitor", async () => {
+  if (buildCycle) {
+  await runTask("Build Monitor bundle and Preprod monitor", async () => {
     await checkWorkflowFailures(env, ENTRIES_REPO, KV.entriesWorkflowRuns, env.GITHUB_TOKEN);
     await checkWorkflowFailures(env, MONITOR_REPO, KV.buildWorkflowRuns, env.GITHUB_TOKEN);
   });
+  }
 
+  if (buildCycle) {
   await runTask("Build Monitor bundle and Preprod monitor", async () => {
     const monitorState = await readRepoJson(
       MONITOR_REPO,
