@@ -373,8 +373,9 @@ export default {
       const monitorEnv = { ...env, NOTIFICATION_STATE: env.STATE };
       try {
         await runAdvancedChecks(monitorEnv, buildCycle);
-        if (buildCycle) await scan(env, "scheduled");
-        if (buildCycle) await releaseBuildCycle(env, true);
+        let scanResult = null;
+        if (buildCycle) scanResult = await scan(env, "scheduled");
+        if (buildCycle) await releaseBuildCycle(env, Boolean(scanResult?.checked?.some(x => x.ok)));
       } catch (error) {
         if (buildCycle) await releaseBuildCycle(env, false);
         throw error;
