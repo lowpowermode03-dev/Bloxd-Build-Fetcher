@@ -38,7 +38,13 @@ jobs:
         run: |
           node --check src/index.js
           node --check src/advanced-monitor.js
-          python -c "from pathlib import Path; import re; s=re.search(r\x27<script>([\\s\\S]*?)</script>\x27, Path(\x27site/index.html\x27).read_text()).group(1); Path(\x27/tmp/bloxd-site.js\x27).write_text(s)"
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          source = Path("site/index.html").read_text(encoding="utf-8")
+          script = re.search(r"<script>([\\s\\S]*?)</script>", source).group(1)
+          Path("/tmp/bloxd-site.js").write_text(script, encoding="utf-8")
+          PY
           node --check /tmp/bloxd-site.js
       - name: Run monitor tests
         run: python -m unittest discover -s tests -v
