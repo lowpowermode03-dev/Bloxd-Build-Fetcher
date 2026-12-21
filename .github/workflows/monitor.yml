@@ -49,7 +49,7 @@ jobs:
             title="$(head -n 1 CHANGES.md 2>/dev/null || true)"
             [ -n "$title" ] || title="Archive Bloxd build snapshot"
             git commit -m "$title"
-            git push origin HEAD:main
+            git push origin main
           else
             echo "No build changes detected."
           fi
