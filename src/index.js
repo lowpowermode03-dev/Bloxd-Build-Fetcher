@@ -11,6 +11,12 @@ const sha256 = async bytes => {
   const digest = await crypto.subtle.digest("SHA-256", bytes);
   return [...new Uint8Array(digest)].map(x => x.toString(16).padStart(2, "0")).join("");
 };
+const toBase64 = bytes => {
+  const view = new Uint8Array(bytes);
+  let binary = "";
+  for (let i = 0; i < view.length; i += 0x8000) binary += String.fromCharCode(...view.subarray(i, i + 0x8000));
+  return btoa(binary);
+};
 const read = async (kv, key, fallback) => {
   try { return JSON.parse(await kv.get(key)) ?? fallback; } catch { return fallback; }
 };
@@ -103,8 +109,8 @@ async function scan(env) {
       const previous = state.assets[item.url];
       if (!previous || previous.hash !== hash) {
         const key = "assets/" + item.host + "/" + hash.slice(0, 16) + "/" + encodeURIComponent(new URL(item.url).pathname.split("/").pop() || "asset");
-        if (env.ARCHIVE) await env.ARCHIVE.put(key, asset.bytes, { httpMetadata: { contentType: asset.type }, customMetadata: { sourceUrl: item.url, sha256: hash } });
-        const event = { at: now(), host: item.host, url: item.url, hash, previousHash: previous?.hash || null, bytes: asset.bytes.byteLength, archiveKey: env.ARCHIVE ? key : null, kind: previous ? "changed" : "new" };
+        await env.STATE.put("archive:" + key, toBase64(asset.bytes));
+        const event = { at: now(), host: item.host, url: item.url, hash, previousHash: previous?.hash || null, bytes: asset.bytes.byteLength, archiveKey: "archive:" + key, kind: previous ? "changed" : "new" };
         state.events.unshift(event); changed.push(event);
         if (previous) state.totals.changed++; else state.totals.fetched++;
       }

@@ -10,9 +10,6 @@ crons = ["*/2 * * * *"]
 binding = "STATE"
 id = "8db52be37f5a4bf9aad2c8da46d6a908"
 
-[[r2_buckets]]
-binding = "ARCHIVE"
-bucket_name = "bloxd-build-archive"
 
 [vars]
 TARGETS = "https://bloxd.io,https://preprod.bloxd.io,https://staging.bloxd.io"
