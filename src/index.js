@@ -209,12 +209,77 @@ function buildLineDiff(beforeText, afterText) {
   }
   return paired;
 }
+async function githubJson(env, path) {
+  const headers = { "accept": "application/vnd.github+json", "user-agent": "Bloxd-Build-Fetcher/1.0" };
+  if (env.GITHUB_TOKEN) headers.authorization = "Bearer " + env.GITHUB_TOKEN;
+  const response = await fetch("https://api.github.com" + path, { headers, signal: AbortSignal.timeout(15000) });
+  if (!response.ok) throw new Error("GitHub API HTTP " + response.status);
+  return response.json();
+}
+function validArchivePath(path) {
+  return typeof path === "string" && path.length > 0 && !path.startsWith("/") && !path.split("/").includes("..") &&
+    (path.startsWith("bundles/") || path.startsWith("wasm/") || path.startsWith("changes/") || ["CHANGES.md", "HISTORY.md", "README.md"].includes(path));
+}
+async function rawArchiveFile(path, ref = "main") {
+  const encoded = path.split("/").map(encodeURIComponent).join("/");
+  const response = await fetch("https://raw.githubusercontent.com/lowpowermode03-dev/Bloxd-Build-Fetcher/" + encodeURIComponent(ref) + "/" + encoded, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(20000) });
+  if (!response.ok) throw new Error("Archived file HTTP " + response.status);
+  return response;
+}
 async function handle(request, env) {
   const url = new URL(request.url);
   if (url.pathname === "/health") return json({ ok: true, service: "Bloxd Build Fetcher", time: now() });
   if (url.pathname === "/api/status") {
     const state = await read(env.STATE, STATE_KEY, { environments: {}, assets: {}, events: [], totals: {} });
     return json({ service: "Bloxd Build Fetcher", ...state, assets: undefined });
+  }
+  if (url.pathname === "/api/archive/tree") {
+    try {
+      const cached = await env.STATE.get("fetcher:v1:archive-tree");
+      if (cached) return json(JSON.parse(cached));
+      const tree = await githubJson(env, "/repos/lowpowermode03-dev/Bloxd-Build-Fetcher/git/trees/main?recursive=1");
+      const files = (tree.tree || []).filter(x => x.type === "blob" && validArchivePath(x.path)).map(x => ({ path: x.path, sha: x.sha, size: x.size || 0 }));
+      const data = { truncated: Boolean(tree.truncated), total: files.length, files };
+      await env.STATE.put("fetcher:v1:archive-tree", JSON.stringify(data), { expirationTtl: 300 });
+      return json(data);
+    } catch (e) { return json({ error: String(e.message || e) }, 502); }
+  }
+  if (url.pathname === "/api/archive/file") {
+    const path = url.searchParams.get("path") || "";
+    if (!validArchivePath(path)) return json({ error: "Invalid archive path" }, 400);
+    try { const response = await rawArchiveFile(path); return new Response(response.body, { headers: { "content-type": response.headers.get("content-type") || "text/plain; charset=utf-8", "cache-control": "public, max-age=60", "access-control-allow-origin": "*" } }); }
+    catch (e) { return json({ error: String(e.message || e) }, 404); }
+  }
+  if (url.pathname === "/api/archive/commits") {
+    const path = url.searchParams.get("path") || "";
+    if (path && !validArchivePath(path)) return json({ error: "Invalid archive path" }, 400);
+    try {
+      const cacheKey = "fetcher:v1:commits:" + path;
+      const cached = await env.STATE.get(cacheKey);
+      if (cached) return json(JSON.parse(cached));
+      const query = "/repos/lowpowermode03-dev/Bloxd-Build-Fetcher/commits?per_page=30" + (path ? "&path=" + encodeURIComponent(path) : "");
+      const commits = await githubJson(env, query);
+      const data = { commits: (Array.isArray(commits) ? commits : []).map(x => ({ sha: x.sha, message: x.commit?.message || "", date: x.commit?.author?.date || x.commit?.committer?.date || null, author: x.commit?.author?.name || x.author?.login || "unknown", url: x.html_url })) };
+      await env.STATE.put(cacheKey, JSON.stringify(data), { expirationTtl: 300 });
+      return json(data);
+    } catch (e) { return json({ error: String(e.message || e) }, 502); }
+  }
+  if (url.pathname === "/api/archive/diff") {
+    const sha = url.searchParams.get("sha") || "", path = url.searchParams.get("path") || "";
+    if (!/^[a-f0-9]{7,40}$/i.test(sha) || !validArchivePath(path)) return json({ error: "A valid commit sha and archive path are required" }, 400);
+    try {
+      const commit = await githubJson(env, "/repos/lowpowermode03-dev/Bloxd-Build-Fetcher/commits/" + sha);
+      const file = (commit.files || []).find(x => x.filename === path);
+      if (!file) return json({ error: "This commit did not change the selected file" }, 404);
+      const parent = commit.parents?.[0]?.sha;
+      const [beforeResponse, afterResponse] = await Promise.all([
+        parent && file.status !== "added" ? rawArchiveFile(path, parent).catch(() => null) : Promise.resolve(null),
+        file.status !== "removed" ? rawArchiveFile(path, sha).catch(() => null) : Promise.resolve(null)
+      ]);
+      const before = beforeResponse ? await beforeResponse.text() : "";
+      const after = afterResponse ? await afterResponse.text() : "";
+      return json({ sha, parent, path, status: file.status, additions: file.additions, deletions: file.deletions, lines: buildLineDiff(before, after) });
+    } catch (e) { return json({ error: String(e.message || e) }, 502); }
   }
   if (url.pathname === "/api/advanced-stats") {
     try { return json(await getAdvancedStats({ ...env, NOTIFICATION_STATE: env.STATE })); }
