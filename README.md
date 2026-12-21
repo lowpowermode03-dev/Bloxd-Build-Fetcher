@@ -77,7 +77,7 @@ The Worker KV archive remains a bounded operational cache. GitHub commits are th
 
 ## Separate website
 
-The static dashboard lives in `site/` and is intended to be deployed as a separate Vercel project. In Vercel, import this repository and set **Root Directory** to `site`. No build command is required; it is a static HTML app. The dashboard calls the Worker API at `https://bloxd-build-fetcher.bloxd-io.workers.dev`.
+The static dashboard is deployed separately on Cloudflare Pages at `https://bloxd-build-observatory.pages.dev`. The static app in `site/index.html` calls the Worker API at `https://bloxd-build-fetcher.bloxd-io.workers.dev`.
 
 The Worker root path deliberately returns HTTP 404. Its data endpoints remain available to the separate dashboard: `/health`, `/api/status`, `/api/events`, `/api/assets`, `/api/asset?url=...`, and `/api/diff?url=...&eventAt=...`. The manual scan endpoint and dashboard route have been removed.
 
