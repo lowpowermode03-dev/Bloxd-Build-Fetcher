@@ -85,6 +85,28 @@ async function enqueueTarget(env, target, state) {
   return { host, count: unique.length, added: added.length, build: state.environments[host].build };
 }
 
+async function dispatchArchive(env, changed) {
+  if (!changed.length) return { dispatched: false, reason: "no changes" };
+  if (!env.GITHUB_TOKEN) return { dispatched: false, reason: "GITHUB_TOKEN secret is not configured" };
+  const response = await fetch("https://api.github.com/repos/lowpowermode03-dev/Bloxd-Build-Fetcher/dispatches", {
+    method: "POST",
+    headers: {
+      "authorization": "Bearer " + env.GITHUB_TOKEN,
+      "accept": "application/vnd.github+json",
+      "content-type": "application/json",
+      "x-github-api-version": "2022-11-28",
+      "user-agent": "Bloxd-Build-Fetcher"
+    },
+    body: JSON.stringify({
+      event_type: "bloxd-build-changed",
+      client_payload: { changed_assets: changed.length, detected_at: now() }
+    }),
+    signal: AbortSignal.timeout(10000)
+  });
+  if (response.status !== 204) throw new Error("GitHub dispatch returned HTTP " + response.status);
+  return { dispatched: true };
+}
+
 async function scan(env, trigger = "scheduled") {
   const state = await read(env.STATE, STATE_KEY, { startedAt: now(), environments: {}, assets: {}, totals: { fetched: 0, changed: 0, failed: 0 }, events: [] });
   const targets = (env.TARGETS || DEFAULT_TARGETS.join(",")).split(",").map(x => x.trim()).filter(Boolean);
@@ -136,6 +158,9 @@ async function scan(env, trigger = "scheduled") {
   state.events = state.events.slice(0, 250);
   await env.STATE.put(STATE_KEY, JSON.stringify(state));
   await env.STATE.put(QUEUE_KEY, JSON.stringify(q));
+  try { state.githubArchive = await dispatchArchive(env, changed); }
+  catch (e) { state.githubArchive = { dispatched: false, error: String(e.message || e).slice(0, 240) }; }
+  await env.STATE.put(STATE_KEY, JSON.stringify(state));
   const sample = changed.slice(0, 10).map(x => (x.kind === "new" ? "NEW " : "CHANGED ") + x.host + " — " + x.url + "\\nSHA-256: " + x.hash.slice(0, 24) + "…");
   const scanLines = ["Trigger: " + trigger, "Environments: " + results.filter(x => x.ok).length + "/" + results.length, "Assets processed: " + batch.length, "New/changed: " + changed.length, "Queue remaining: " + q.length, "Tracked assets: " + Object.keys(state.assets).length, ...sample];
   try { await discord(env, trigger === "manual" ? "Bloxd scan completed" : "Scheduled Bloxd scan completed", scanLines, changed.length ? 5763719 : 3447003); }
