@@ -59,7 +59,7 @@ WASM_DIR = ROOT / "wasm"
 WASM_CACHE_DIR = ROOT / "wasm-cache"
 # static/media/<module>.<contenthash>.wasm references embedded in webpack chunks
 WASM_ASSET_RE = re.compile(rb"static/media/([\w\-]+)\.([0-9a-fA-F]{8,64})\.wasm")
-REPO_URL = "https://github.com/imu31465/Bloxd-Build-Monitor"
+REPO_URL = "https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher"
 STORAGE_VERSION = 2
 SITES = {
     "bloxd.io": "https://bloxd.io/",
@@ -70,7 +70,7 @@ WORKERS = 4  # Limit concurrent CDN requests to reduce 429 responses.
 BEAUTIFY = True
 UA = (
     "Mozilla/5.0 (compatible; bloxd-build-monitor/2.2; "
-    "+https://github.com/imu31465/Bloxd-Build-Monitor)"
+    "+https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher)"
 )
 BUNDLE_RE = re.compile(
     r"(?P<url>https://(?P<host>bloxd\.io|preprod\.bloxd\.io|staging\.bloxd\.io)"
