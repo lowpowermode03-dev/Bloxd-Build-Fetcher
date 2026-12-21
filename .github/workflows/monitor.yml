@@ -12,6 +12,7 @@ on:
       - tests/**
       - requirements.txt
       - .github/workflows/monitor.yml
+      - src/**
 
 permissions:
   contents: write
