@@ -1839,7 +1839,7 @@ async function runChecks(env, buildCycle = false) {
 
   }
 
-  if (buildCycle && env.GITHUB_TOKEN) {
+  if (env.GITHUB_TOKEN) {
     await runTask("GitHub Actions failure monitor", async () => {
       await checkWorkflowFailures(env, MONITOR_REPO, KV.buildWorkflowRuns, env.GITHUB_TOKEN);
     });
@@ -1867,12 +1867,9 @@ async function runChecks(env, buildCycle = false) {
 
   }
 
-  if (buildCycle) {
   await runTask("Production Update Log monitor", async () => {
     await checkProductionUpdates(env, homes["bloxd.io"]);
   });
-
-  }
 
   await runTask("Bloxd frontend availability monitor", async () => {
     await checkHomeAvailability(env, homes["bloxd.io"], ops);
