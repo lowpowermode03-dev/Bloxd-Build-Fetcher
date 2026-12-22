@@ -1,285 +1,777 @@
 export const id = 208;
-export const ids = [208];
+export const ids = [208, 293];
 export const modules = {
-  11954: (EE, mE) => {
-    var XE = "youtube",
-      uE = [61802],
-      OE = "f167",
-      pE = "M549.7 124.1C543.5 100.4 524.9 81.8 501.4 75.5 458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5C51.2 81.8 32.7 100.4 26.4 124.1 15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8 42.6 11.5 213.4 11.5 213.4 11.5s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6l0-162.4 142.7 81.2-142.7 81.2z";
-    mE.c = {
-      prefix: "fab",
-      iconName: XE,
-      icon: [576, 512, uE, OE, pE]
-    }, mE.d = mE.c
-  },
-  41179: (EE, mE) => {
-    var XE = "anchor",
-      uE = [9875],
-      OE = "f13d",
-      pE = "M288 64a32 32 0 1 0 0 64 32 32 0 1 0 0-64zM192 96c0-53 43-96 96-96s96 43 96 96c0 41.8-26.7 77.4-64 90.5l0 257.9c62.9-14.3 110.2-69.7 111.9-136.5l-16.1 14.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3L496 307.9C493.9 421 401.6 512 288 512S82.1 421 80 307.9L63.8 322.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3l-16.1-14.1c1.8 66.8 49.1 122.2 111.9 136.5l0-257.9c-37.3-13.2-64-48.7-64-90.5z";
-    mE.b = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [576, 512, uE, OE, pE]
-    }, mE.f = mE.b
-  },
-  10471: (EE, mE) => {
-    Object.defineProperty(mE, "__esModule", {
-      value: !0
+  41903: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => Uk,
+      d: () => nk,
+      f: () => Xk
     });
-    var XE = "bolt",
-      uE = [9889, "zap"],
-      OE = "f0e7",
-      pE = "M338.8-9.9c11.9 8.6 16.3 24.2 10.9 37.8L271.3 224 416 224c13.5 0 25.5 8.4 30.1 21.1s.7 26.9-9.6 35.5l-288 240c-11.3 9.4-27.4 9.9-39.3 1.3s-16.3-24.2-10.9-37.8L176.7 288 32 288c-13.5 0-25.5-8.4-30.1-21.1s-.7-26.9 9.6-35.5l288-240c11.3-9.4 27.4-9.9 39.3-1.3z";
-    mE.definition = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [448, 512, uE, OE, pE]
-    }, mE.faBolt = mE.definition, mE.prefix = "fas", mE.iconName = XE, mE.width = 448, mE.height = 512, mE.ligatures = uE, mE.unicode = OE, mE.svgPathData = pE, mE.aliases = uE
+    var Qk = Gk(1291),
+      hk = Gk.n(Qk),
+      ck = Gk(4454),
+      xk = Gk(41925),
+      Hk = Gk(41946),
+      Jk = Gk(1424),
+      dk = Gk(41908),
+      Zk = Gk(41939),
+      jk = Gk(1322);
+
+    function Mk(kk) {
+      let {
+        achievementKey: mk,
+        unlockedAt: Gk
+      } = kk;
+      const {
+        t: Qk,
+        selectedLanguage: hk
+      } = (0, Jk.F)(), Hk = (0, ck.j)(mk), Mk = xk.d.getDefinition(mk);
+      if (!Hk || !Mk) return null;
+      const nk = null === Gk ? Mk.title : `${Mk.title}\n${Qk("achievements:unlockedOn",{date:(0,Zk.e)(hk.code,Gk)})}`;
+      return (0, jk.jsx)("span", {
+        className: "UnlockedAchievementIcon",
+        title: nk,
+        children: (0, jk.jsx)(dk.e, {
+          scope: Hk.scope,
+          id: Hk.name,
+          locked: !1
+        })
+      })
+    }
+
+    function nk(kk) {
+      var mk;
+      let {
+        unlock: Gk,
+        onPick: Qk
+      } = kk;
+      const {
+        t: hk
+      } = (0, Jk.F)(), ck = null === Gk.achKey ? null : xk.d.getDefinition(Gk.achKey);
+      if (null !== Gk.achKey && !ck) return null;
+      const Hk = null !== Gk.achKey ? (0, jk.jsx)(Mk, {
+        achievementKey: Gk.achKey,
+        unlockedAt: Gk.achUnlockedAt
+      }) : (0, jk.jsx)("span", {
+        className: "UnlockedAchievementIcon",
+        title: hk("achievements:secretTitle"),
+        children: (0, jk.jsx)(ek, {
+          scope: Gk.achScope
+        })
+      });
+      return Qk ? (0, jk.jsx)("button", {
+        type: "button",
+        className: "RecentAchievementButton",
+        "aria-label": null !== (mk = null === ck || void 0 === ck ? void 0 : ck.title) && void 0 !== mk ? mk : hk("achievements:secretTitle"),
+        onClick: Qk,
+        children: Hk
+      }) : Hk
+    }
+
+    function ek(kk) {
+      let {
+        scope: mk
+      } = kk;
+      return (0, jk.jsx)(dk.e, {
+        scope: mk,
+        id: "",
+        locked: !1,
+        hidden: !0
+      })
+    }
+
+    function Xk(kk) {
+      return xk.d.getKnownKeys(kk)
+    }
+
+    function Uk(kk) {
+      let {
+        showcase: mk,
+        compact: Gk = !1,
+        showsEmptySlots: Qk = !1,
+        onPick: ck
+      } = kk;
+      const Jk = Xk(mk);
+      return (0, jk.jsx)("div", {
+        className: hk()("AchievementShowcaseBanner", {
+          Compact: Gk
+        }),
+        children: Array.from({
+          length: Qk ? Hk.h : Jk.length
+        }, ((kk, mk) => {
+          const Qk = mk < Jk.length ? Jk[mk] : null,
+            Hk = null === Qk ? null : xk.d.getDefinition(Qk),
+            dk = (0, jk.jsxs)(jk.Fragment, {
+              children: [null !== Qk && (0, jk.jsx)(Mk, {
+                achievementKey: Qk,
+                unlockedAt: null
+              }), !Gk && Hk && (0, jk.jsx)("span", {
+                className: "AchievementShowcaseSlotTitle",
+                children: Hk.title
+              })]
+            });
+          return ck && null !== Qk && Hk ? (0, jk.jsx)("button", {
+            type: "button",
+            className: "AchievementShowcaseSlot Pickable",
+            "aria-label": Hk.title,
+            onClick: () => {
+              ck(Qk)
+            },
+            children: dk
+          }, Qk) : (0, jk.jsx)("div", {
+            className: hk()("AchievementShowcaseSlot", {
+              Empty: null === Hk
+            }),
+            children: dk
+          }, null !== Qk && void 0 !== Qk ? Qk : `empty${mk}`)
+        }))
+      })
+    }
   },
-  10548: (EE, mE) => {
-    var XE = "circle",
-      uE = [128308, 128309, 128992, 128993, 128994, 128995, 128996, 9679, 9898, 9899, 11044, 61708, 61915],
-      OE = "f111",
-      pE = "M0 256a256 256 0 1 1 512 0 256 256 0 1 1 -512 0z";
-    mE.c = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [512, 512, uE, OE, pE]
-    }, mE.d = mE.c
-  },
-  41181: (EE, mE) => {
-    var XE = "cloud",
-      uE = [9729],
-      OE = "f0c2",
-      pE = "M0 336c0 79.5 64.5 144 144 144l304 0c70.7 0 128-57.3 128-128 0-51.6-30.5-96.1-74.5-116.3 6.7-13.1 10.5-28 10.5-43.7 0-53-43-96-96-96-17.7 0-34.2 4.8-48.4 13.1-24.1-45.8-72.2-77.1-127.6-77.1-79.5 0-144 64.5-144 144 0 8 .7 15.9 1.9 23.5-56.9 19.2-97.9 73.1-97.9 136.5z";
-    mE.d = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [576, 512, uE, OE, pE]
-    }, mE.e = mE.d
-  },
-  41183: (EE, mE) => {
-    var XE = "club",
-      uE = [9827],
-      OE = "f327",
-      pE = "M380 160.1c2.6-10.2 4-21 4-32.1 0-70.7-57.3-128-128-128S128 57.3 128 128c0 11.1 1.4 21.8 4 32.1-1.3 0-2.7-.1-4-.1-70.7 0-128 57.3-128 128S57.3 416 128 416c38.2 0 72.5-16.8 96-43.3l0 75.3-32 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l128 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-32 0 0-75.3c23.5 26.6 57.8 43.3 96 43.3 70.7 0 128-57.3 128-128S454.7 160 384 160c-1.4 0-2.7 0-4 .1z";
-    mE.c = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [512, 512, uE, OE, pE]
-    }, mE.f = mE.c
-  },
-  41190: (EE, mE) => {
-    var XE = "diamond",
-      uE = [9830],
-      OE = "f219",
-      pE = "M17 215L215 17C225.9 6.1 240.6 0 256 0s30.1 6.1 41 17L495 215c10.9 10.9 17 25.6 17 41s-6.1 30.1-17 41L297 495c-10.9 10.9-25.6 17-41 17s-30.1-6.1-41-17L17 297C6.1 286.1 0 271.4 0 256s6.1-30.1 17-41z";
-    mE.e = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [512, 512, uE, OE, pE]
-    }, mE.g = mE.e
-  },
-  10872: (EE, mE) => {
-    var XE = "flag",
-      uE = [127988, 61725],
-      OE = "f024",
-      pE = "M64 32C64 14.3 49.7 0 32 0S0 14.3 0 32L0 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-121.6 62.7-18.8c41.9-12.6 87.1-8.7 126.2 10.9 42.7 21.4 92.5 24 137.2 7.2l37.1-13.9c12.5-4.7 20.8-16.6 20.8-30l0-247.7c0-23-24.2-38-44.8-27.7l-11.8 5.9c-44.9 22.5-97.8 22.5-142.8 0-36.4-18.2-78.3-21.8-117.2-10.1L64 54.4 64 32z";
-    mE.e = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [448, 512, uE, OE, pE]
-    }, mE.h = mE.e
-  },
-  11013: (EE, mE) => {
-    var XE = "heart",
-      uE = [128153, 128154, 128155, 128156, 128420, 129293, 129294, 129505, 9829, 10084, 61578],
-      OE = "f004",
-      pE = "M241 87.1l15 20.7 15-20.7C296 52.5 336.2 32 378.9 32 452.4 32 512 91.6 512 165.1l0 2.6c0 112.2-139.9 242.5-212.9 298.2-12.4 9.4-27.6 14.1-43.1 14.1s-30.8-4.6-43.1-14.1C139.9 410.2 0 279.9 0 167.7l0-2.6C0 91.6 59.6 32 133.1 32 175.8 32 216 52.5 241 87.1z";
-    mE.d = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [512, 512, uE, OE, pE]
-    }, mE.h = mE.d
-  },
-  41198: (EE, mE) => {
-    var XE = "hexagon",
-      uE = [11043],
-      OE = "f312",
-      pE = "M33.5 220.3c-12.7 22.2-12.7 49.4 0 71.5l96.2 168.1c12.8 22.4 36.7 36.2 62.5 36.2l191.6 0c25.8 0 49.7-13.8 62.5-36.2l96.2-168.1c12.7-22.2 12.7-49.4 0-71.5L446.3 52.2C433.5 29.8 409.6 16 383.8 16L192.2 16c-25.8 0-49.7 13.8-62.5 36.2L33.5 220.3z";
-    mE.c = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [576, 512, uE, OE, pE]
-    }, mE.f = mE.c
-  },
-  11243: (EE, mE) => {
-    var XE = "moon",
-      uE = [127769, 9214],
-      OE = "f186",
-      pE = "M256 0C114.6 0 0 114.6 0 256S114.6 512 256 512c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9 .4-9.8 .6-14.8 .6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4S322.6 8.5 312.7 6.3C294.4 2.2 275.4 0 256 0z";
-    mE.e = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [512, 512, uE, OE, pE]
-    }, mE.i = mE.e
-  },
-  11345: (EE, mE) => {
-    var XE = "person-military-pointing",
-      uE = [],
-      OE = "e54a",
-      pE = "M214.9 14.1C202 15.2 192 26 192 39 192 52.8 203.2 64 217 64l151 0c8.8 0 16-7.2 16-16l0-30.6C384 8 376 .7 366.7 1.4L214.9 14.1zM208 112c0 44.2 35.8 80 80 80s80-35.8 80-80c0-5.5-.6-10.8-1.6-16L209.6 96c-1 5.2-1.6 10.5-1.6 16zM40 224c-22.1 0-40 17.9-40 40s17.9 40 40 40l152 0 0 89.4 162.8-162.8c-13.3-4.3-27.3-6.5-41.6-6.5L40 224zm345.7 20.9l-171.1 171.1 169.4 0 0-46.3 53.6 90.6c11.2 19 35.8 25.3 54.8 14.1s25.3-35.8 14.1-54.8L430.3 290.8c-11.2-19-26.6-34.5-44.6-45.9zM192 448l0 32c0 17.7 14.3 32 32 32l128 0c17.7 0 32-14.3 32-32l0-32-192 0z";
-    mE.c = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [512, 512, uE, OE, pE]
-    }, mE.g = mE.c
-  },
-  10325: (EE, mE) => {
-    Object.defineProperty(mE, "__esModule", {
-      value: !0
+  44479: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      PlayerProfileAchievements: () => Ik,
+      default: () => ik
     });
-    var XE = "plus",
-      uE = [10133, 61543, "add"],
-      OE = "M256 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 160-160 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l160 0 0 160c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160 160 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-160 0 0-160z";
-    mE.definition = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [448, 512, uE, "2b", OE]
-    }, mE.faPlus = mE.definition, mE.prefix = "fas", mE.iconName = XE, mE.width = 448, mE.height = 512, mE.ligatures = uE, mE.unicode = "2b", mE.svgPathData = OE, mE.aliases = uE
+    Gk(41897);
+    var Qk = Gk(68),
+      hk = Gk(41512),
+      ck = Gk(1424),
+      xk = Gk(44487),
+      Hk = Gk(44489),
+      Jk = Gk(44497),
+      dk = Gk(1757),
+      Zk = Gk(44413),
+      jk = Gk(44511),
+      Mk = Gk(1533),
+      nk = Gk(41951),
+      ek = Gk(1322);
+
+    function Xk(kk) {
+      let {
+        player: mk,
+        own: Gk,
+        openOnKey: Qk
+      } = kk;
+      const hk = (0, nk.usePlayerAchievements)({
+        ...(0, nk.getPlayerAchievementsRequest)(mk),
+        achAll: !0
+      });
+      return (0, ek.jsx)(Uk, {
+        name: mk.name,
+        state: hk,
+        own: Gk,
+        openOnKey: Qk
+      })
+    }
+
+    function Uk(kk) {
+      let {
+        name: mk,
+        state: Gk,
+        own: Qk = null,
+        openOnKey: hk = null
+      } = kk;
+      const {
+        t: Hk
+      } = (0, ck.F)(), dk = (0, Zk.c)(), nk = "loaded" === Gk.status ? Gk.response : null, Xk = (0, Jk.j)(nk, Qk), {
+        snapshot: Uk
+      } = Xk, gk = {
+        claims: Xk.claims,
+        saveShowcase: Xk.saveShowcase,
+        rarities: dk,
+        friends: null
+      };
+      return (0, ek.jsxs)("div", {
+        className: "PlayerAchievementsCabinet",
+        children: [(0, ek.jsx)(Mk.d, {
+          children: Hk("achievements:playerAchievements", {
+            name: mk
+          })
+        }), Uk && (0, ek.jsx)("div", {
+          className: "PlayerAchievementsCabinetLevel",
+          children: (0, ek.jsx)(xk.d, {
+            level: Uk.level
+          })
+        }), "loading" === Gk.status && (0, ek.jsx)("div", {
+          className: "PlayerAchievementsCabinetLoading"
+        }), ("failed" === Gk.status || nk && !Uk) && (0, ek.jsx)("div", {
+          className: "PlayerAchievementsCabinetNote",
+          children: Hk("achievements:loadFailed")
+        }), Uk && (0, ek.jsx)(jk.e, {
+          snapshot: Uk,
+          context: gk,
+          openOnKey: hk,
+          tabsInMenuBar: !1
+        })]
+      })
+    }
+    var gk = Gk(44436),
+      lk = Gk(41903),
+      pk = Gk(41939),
+      qk = Gk(44504),
+      Ck = Gk(41958),
+      Rk = Gk(1913),
+      Pk = Gk(44527);
+
+    function Lk(kk) {
+      let {
+        claim: mk,
+        onClaim: Gk
+      } = kk;
+      const {
+        t: Qk,
+        selectedLanguage: hk
+      } = (0, ck.F)(), xk = hk.code, Hk = (0, Pk.f)(mk.keys.join()), Jk = mk.keys.length, dk = Jk > 0, Zk = (0, pk.J)(Qk, xk, mk.xp);
+      let jk = null;
+      if (mk.inGames > 0) {
+        const kk = {
+          count: mk.inGames.toLocaleString(xk)
+        };
+        jk = null === mk.inGameScope ? Qk(dk ? "achievements:profileClaimMoreInGames" : "achievements:profileClaimInGames", kk) : Qk(dk ? "achievements:profileClaimMoreInGame" : "achievements:profileClaimInGame", {
+          ...kk,
+          game: (0, pk.s)(Qk, mk.inGameScope)
+        })
+      }
+      return (0, ek.jsxs)("div", {
+        className: "PlayerProfileAchievementsClaim",
+        children: [Jk > 0 && (0, ek.jsx)(Rk.k, {
+          className: "PlayerProfileAchievementsClaimButton",
+          disabled: Hk.claiming,
+          onClick: () => {
+            Hk.send((() => Gk(mk.keys)))
+          },
+          children: [1 === Jk ? Qk("achievements:profileClaimOne") : Qk("achievements:profileClaimMany", {
+            count: Jk.toLocaleString(xk)
+          }), ...null === Zk ? [] : [Zk]].join(" \xb7 ")
+        }), Hk.failed && (0, ek.jsx)("span", {
+          className: "PlayerProfileAchievementsNote",
+          children: Qk("achievements:claimFailed")
+        }), null !== jk && (0, ek.jsx)("span", {
+          className: "PlayerProfileAchievementsNote",
+          children: jk
+        })]
+      })
+    }
+
+    function ik(kk) {
+      let {
+        player: mk,
+        isOwnProfile: Gk
+      } = kk;
+      const Qk = (0, nk.usePlayerAchievements)((0, nk.getPlayerAchievementsRequest)(mk));
+      return (0, ek.jsx)(Ik, {
+        state: Qk,
+        isOwnProfile: Gk,
+        onClaim: Hk.b,
+        onSeeAll: kk => {
+          ! function(kk, mk) {
+            let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+            dk.NotificationProvider.showCustomPopup({
+              body: (0, ek.jsx)(Xk, {
+                player: kk,
+                own: mk,
+                openOnKey: Gk
+              }),
+              middleScreenPopupClassName: "PlayerAchievementsCabinetPopup"
+            })
+          }(mk, Gk ? Jk.d : null, kk)
+        }
+      })
+    }
+
+    function Ik(kk) {
+      var mk;
+      let {
+        state: Gk,
+        isOwnProfile: Qk,
+        onClaim: hk,
+        onSeeAll: xk
+      } = kk;
+      const {
+        t: Hk
+      } = (0, ck.F)(), Jk = (0, qk.c)(), dk = "loaded" === Gk.status ? Gk.response.achView : void 0;
+      if (null === dk || dk && !(0, Ck.n)(dk, Qk)) return null;
+      const Zk = "loaded" === Gk.status && Qk ? Gk.response.achOwnClaimable : null;
+      return (0, ek.jsxs)("section", {
+        className: "PlayerProfileAchievements",
+        children: [(0, ek.jsx)("h2", {
+          className: "PlayerProfileAchievementsTitle SmallTextBold",
+          children: Hk("achievements:tab")
+        }), "loading" === Gk.status && (0, ek.jsx)("div", {
+          className: "PlayerProfileAchievementsLoading"
+        }), "failed" === Gk.status && (0, ek.jsx)("div", {
+          className: "PlayerProfileAchievementsNote",
+          children: Hk("achievements:loadFailed")
+        }), dk && ((null !== (mk = dk.achXp) && void 0 !== mk ? mk : 0) > 0 || (0, Ck.k)(dk) ? (0, ek.jsx)(Tk, {
+          view: dk,
+          isOwnProfile: Qk,
+          claim: Zk && (0, Ck.e)(Zk, Jk),
+          onClaim: hk,
+          onSeeAll: xk
+        }) : (0, ek.jsx)("div", {
+          className: "PlayerProfileAchievementsNote",
+          children: Hk("achievements:noRecordYet")
+        }))]
+      })
+    }
+
+    function Tk(kk) {
+      var mk;
+      let {
+        view: Gk,
+        isOwnProfile: Hk,
+        claim: Jk,
+        onClaim: dk,
+        onSeeAll: Zk
+      } = kk;
+      const {
+        t: jk,
+        selectedLanguage: Mk
+      } = (0, ck.F)(), [nk, Xk] = (0, Qk.useState)(!1), Uk = (0, lk.f)(Gk.achShowcase), qk = (0, Ck.i)(Gk), Rk = (0, Ck.f)(qk.length), Pk = (0, Ck.d)(Gk);
+      return (0, ek.jsxs)("div", {
+        className: "PlayerProfileAchievementsBody",
+        children: [hk.c && (0, ek.jsx)(xk.d, {
+          level: (0, hk.g)(null !== (mk = Gk.achXp) && void 0 !== mk ? mk : 0),
+          totalXp: Hk ? Gk.achXp : void 0
+        }), Jk && (0, ek.jsx)(Lk, {
+          claim: Jk,
+          onClaim: dk
+        }), (Uk.length > 0 || Hk) && (0, ek.jsxs)("div", {
+          className: "PlayerProfileAchievementsPennant",
+          children: [(0, ek.jsx)(lk.b, {
+            showcase: Uk,
+            showsEmptySlots: Hk,
+            onPick: Zk
+          }), Hk && 0 === Uk.length && (0, ek.jsx)("div", {
+            className: "PlayerProfileAchievementsNote",
+            children: jk("achievements:showcaseHint")
+          })]
+        }), qk.length > 0 && (0, ek.jsx)("div", {
+          className: "PlayerProfileAchievementsSets",
+          children: (nk ? qk : qk.slice(0, Rk)).map((kk => (0, ek.jsxs)("div", {
+            className: "PlayerProfileAchievementsSet",
+            children: [(0, ek.jsx)("span", {
+              className: "PlayerProfileAchievementsSetName",
+              children: (0, pk.s)(jk, kk.achScope)
+            }), (0, ek.jsx)(gk.d, {
+              value: kk.achUnlocked,
+              target: kk.achTotal,
+              compact: !0
+            })]
+          }, kk.achScope)))
+        }), Rk < qk.length && (0, ek.jsx)("button", {
+          type: "button",
+          className: "PlayerProfileAchievementsMore",
+          "aria-expanded": nk,
+          onClick: () => {
+            Xk(!nk)
+          },
+          children: nk ? jk("achievements:showLess") : jk("achievements:moreGames", {
+            count: (qk.length - Rk).toLocaleString(Mk.code)
+          })
+        }), Pk.length > 0 && (0, ek.jsxs)("div", {
+          className: "PlayerProfileAchievementsRecent",
+          children: [(0, ek.jsx)("span", {
+            className: "PlayerProfileAchievementsRecentLabel SmallTextLight",
+            children: jk("achievements:latest")
+          }), Pk.map(((kk, mk) => {
+            var Gk;
+            return (0, ek.jsx)(lk.d, {
+              unlock: kk,
+              onPick: () => {
+                Zk(kk.achKey)
+              }
+            }, null !== (Gk = kk.achKey) && void 0 !== Gk ? Gk : `secret${mk}`)
+          }))]
+        }), (0, ek.jsx)("button", {
+          type: "button",
+          className: "PlayerProfileAchievementsSeeAll",
+          onClick: () => {
+            Zk(null)
+          },
+          children: jk("achievements:seeAll")
+        })]
+      })
+    }
   },
-  11528: (EE, mE) => {
-    var XE = "snowflake",
-      uE = [10052, 10054],
-      OE = "f2dc",
-      pE = "M288.2 0c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 62.1-15-15c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l49 49 0 70.6-61.2-35.3-17.9-66.9c-3.4-12.8-16.6-20.4-29.4-17S95.3 98 98.7 110.8l5.5 20.5-53.7-31C35.2 91.5 15.6 96.7 6.8 112s-3.6 34.9 11.7 43.7l53.7 31-20.5 5.5c-12.8 3.4-20.4 16.6-17 29.4s16.6 20.4 29.4 17l66.9-17.9 61.2 35.3-61.2 35.3-66.9-17.9c-12.8-3.4-26 4.2-29.4 17s4.2 26 17 29.4l20.5 5.5-53.7 31C3.2 365.1-2 384.7 6.8 400s28.4 20.6 43.7 11.7l53.7-31-5.5 20.5c-3.4 12.8 4.2 26 17 29.4s26-4.2 29.4-17l17.9-66.9 61.2-35.3 0 70.6-49 49c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0l15-15 0 62.1c0 17.7 14.3 32 32 32s32-14.3 32-32l0-62.1 15 15c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-49-49 0-70.6 61.2 35.3 17.9 66.9c3.4 12.8 16.6 20.4 29.4 17s20.4-16.6 17-29.4l-5.5-20.5 53.7 31c15.3 8.8 34.9 3.6 43.7-11.7s3.6-34.9-11.7-43.7l-53.7-31 20.5-5.5c12.8-3.4 20.4-16.6 17-29.4s-16.6-20.4-29.4-17l-66.9 17.9-61.2-35.3 61.2-35.3 66.9 17.9c12.8 3.4 26-4.2 29.4-17s-4.2-26-17-29.4l-20.5-5.5 53.7-31c15.3-8.8 20.6-28.4 11.7-43.7s-28.4-20.5-43.7-11.7l-53.7 31 5.5-20.5c3.4-12.8-4.2-26-17-29.4s-26 4.2-29.4 17l-17.9 66.9-61.2 35.3 0-70.6 49-49c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-15 15 0-62.1z";
-    mE.c = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [512, 512, uE, OE, pE]
-    }, mE.d = mE.c
-  },
-  41200: (EE, mE) => {
-    var XE = "spade",
-      uE = [9824],
-      OE = "f2f4",
-      pE = "M220.6 14.9C230.1 5.3 243 0 256.5 0s26.4 5.3 35.9 14.9L475 197.5c50 50 50 131 0 181s-131 50-181 0l-5.5-5.5 0 75 32 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-128 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l32 0 0-75-5.5 5.5c-50 50-131 50-181 0s-50-131 0-181L220.6 14.9z";
-    mE.b = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [512, 512, uE, OE, pE]
-    }, mE.c = mE.b
-  },
-  11534: (EE, mE) => {
-    var XE = "sparkle",
-      uE = [],
-      OE = "e5d6",
-      pE = "M278.5 15.6C275 6.2 266 0 256 0s-19 6.2-22.5 15.6L174.2 174.2 15.6 233.5C6.2 237 0 246 0 256s6.2 19 15.6 22.5l158.6 59.4 59.4 158.6C237 505.8 246 512 256 512s19-6.2 22.5-15.6l59.4-158.6 158.6-59.4C505.8 275 512 266 512 256s-6.2-19-15.6-22.5L337.8 174.2 278.5 15.6z";
-    mE.b = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [512, 512, uE, OE, pE]
-    }, mE.c = mE.b
-  },
-  41208: (EE, mE) => {
-    var XE = "square",
-      uE = [9632, 9723, 9724, 61590],
-      OE = "f0c8",
-      pE = "M64 32l320 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32z";
-    mE.b = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [448, 512, uE, OE, pE]
-    }, mE.e = mE.b
-  },
-  11557: (EE, mE) => {
-    var XE = "star",
-      uE = [11088, 61446],
-      OE = "f005",
-      pE = "M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z";
-    mE.c = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [576, 512, uE, OE, pE]
-    }, mE.d = mE.c
-  },
-  41210: (EE, mE) => {
-    var XE = [9728],
-      uE = "f185",
-      OE = "M288-32c8.4 0 16.3 4.4 20.6 11.7L364.1 72.3 468.9 46c8.2-2 16.9 .4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6L471.7 332.1 498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7L211.9 439.7 107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6L104.3 179.9 78 75.1c-2-8.2 .3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288zm0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192z";
-    mE.b = {
-      prefix: "fas",
-      iconName: "sun",
-      icon: [576, 512, XE, uE, OE]
-    }, mE.e = mE.b
-  },
-  41214: (EE, mE) => {
-    var XE = "triangle",
-      uE = [9650],
-      OE = "f2ec",
-      pE = "M291.2 21C284.2 8.1 270.7 0 256 0s-28.2 8.1-35.2 21L4.8 421c-6.7 12.4-6.4 27.4 .8 39.5S25.9 480 40 480l432 0c14.1 0 27.1-7.4 34.4-19.5s7.5-27.1 .8-39.5L291.2 21z";
-    mE.d = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [512, 512, uE, OE, pE]
-    }, mE.h = mE.d
-  },
-  11636: (EE, mE) => {
-    var XE = "trophy",
-      uE = [127942],
-      OE = "f091",
-      pE = "M144.3 0l224 0c26.5 0 48.1 21.8 47.1 48.2-.2 5.3-.4 10.6-.7 15.8l49.6 0c26.1 0 49.1 21.6 47.1 49.8-7.5 103.7-60.5 160.7-118 190.5-15.8 8.2-31.9 14.3-47.2 18.8-20.2 28.6-41.2 43.7-57.9 51.8l0 73.1 64 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-192 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l64 0 0-73.1c-16-7.7-35.9-22-55.3-48.3-18.4-4.8-38.4-12.1-57.9-23.1-54.1-30.3-102.9-87.4-109.9-189.9-1.9-28.1 21-49.7 47.1-49.7l49.6 0c-.3-5.2-.5-10.4-.7-15.8-1-26.5 20.6-48.2 47.1-48.2zM101.5 112l-52.4 0c6.2 84.7 45.1 127.1 85.2 149.6-14.4-37.3-26.3-86-32.8-149.6zM380 256.8c40.5-23.8 77.1-66.1 83.3-144.8L411 112c-6.2 60.9-17.4 108.2-31 144.8z";
-    mE.d = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [512, 512, uE, OE, pE]
-    }, mE.f = mE.d
-  },
-  11667: (EE, mE) => {
-    var XE = "user",
-      uE = [128100, 62144, 62470, "user-alt", "user-large"],
-      OE = "f007",
-      pE = "M224 248a120 120 0 1 0 0-240 120 120 0 1 0 0 240zm-29.7 56C95.8 304 16 383.8 16 482.3 16 498.7 29.3 512 45.7 512l356.6 0c16.4 0 29.7-13.3 29.7-29.7 0-98.5-79.8-178.3-178.3-178.3l-59.4 0z";
-    mE.b = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [448, 512, uE, OE, pE]
-    }, mE.d = mE.b
-  },
-  11787: (EE, mE) => {
-    Object.defineProperty(mE, "__esModule", {
-      value: !0
+  41958: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => Mk,
+      e: () => Jk,
+      f: () => jk,
+      i: () => dk,
+      k: () => xk,
+      n: () => Hk
     });
-    var XE = "wifi",
-      uE = ["wifi-3", "wifi-strong"],
-      OE = "f1eb",
-      pE = "M288 96c-90.9 0-173.2 36-233.7 94.6-12.7 12.3-33 12-45.2-.7s-12-33 .7-45.2C81.7 74.9 179.9 32 288 32S494.3 74.9 566.3 144.7c12.7 12.3 13 32.6 .7 45.2s-32.6 13-45.2 .7C461.2 132 378.9 96 288 96zM240 432a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zM168 326.2c-11.7 13.3-31.9 14.5-45.2 2.8s-14.5-31.9-2.8-45.2C161 237.4 221.1 208 288 208s127 29.4 168 75.8c11.7 13.3 10.4 33.5-2.8 45.2s-33.5 10.4-45.2-2.8C378.6 292.9 335.8 272 288 272s-90.6 20.9-120 54.2z";
-    mE.definition = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [576, 512, uE, OE, pE]
-    }, mE.faWifi = mE.definition, mE.prefix = "fas", mE.iconName = XE, mE.width = 576, mE.height = 512, mE.ligatures = uE, mE.unicode = OE, mE.svgPathData = pE, mE.aliases = uE
+    var Qk = Gk(41925),
+      hk = Gk(4458),
+      ck = Gk(4454);
+
+    function xk(kk) {
+      return kk.achRecent.length > 0 || kk.achSets.some((kk => kk.achUnlocked > 0))
+    }
+
+    function Hk(kk, mk) {
+      var Gk;
+      return mk || (null !== (Gk = kk.achXp) && void 0 !== Gk ? Gk : 0) > 0 || xk(kk)
+    }
+
+    function Jk(kk, mk) {
+      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Qk.d;
+      const xk = [],
+        Hk = [];
+      let Jk = 0;
+      for (const Qk of kk) {
+        const kk = Gk.getDefinition(Qk);
+        kk && Gk.givesClaimAt(Qk, mk) && (Gk.isClaimableIn(Qk, []) ? (xk.push(Qk), Jk += (0, hk.Y)(kk)) : Hk.push((0, ck.j)(Qk).scope))
+      }
+      if (0 === xk.length && 0 === Hk.length) return null;
+      const dk = new Set(Hk);
+      return {
+        keys: xk,
+        xp: Jk,
+        inGames: Hk.length,
+        inGameScope: 1 === dk.size ? [...dk][0] : null
+      }
+    }
+
+    function dk(kk) {
+      return kk.achSets.filter((kk => kk.achScope !== hk.cb && kk.achUnlocked > 0)).sort(((kk, mk) => mk.achUnlocked - kk.achUnlocked || mk.achUnlocked / mk.achTotal - kk.achUnlocked / kk.achTotal))
+    }
+    const Zk = 4;
+
+    function jk(kk) {
+      return kk > Zk + 1 ? Zk : kk
+    }
+
+    function Mk(kk) {
+      return kk.achRecent.filter((mk => null === mk.achKey || !kk.achShowcase.includes(mk.achKey)))
+    }
   },
-  11805: (EE, mE) => {
-    var XE = "wrench",
-      uE = [128295],
-      OE = "f0ad",
-      pE = "M509.4 98.6c7.6-7.6 20.3-5.7 24.1 4.3 6.8 17.7 10.5 37 10.5 57.1 0 88.4-71.6 160-160 160-17.5 0-34.4-2.8-50.2-8L146.9 498.9c-28.1 28.1-73.7 28.1-101.8 0s-28.1-73.7 0-101.8L232 210.2c-5.2-15.8-8-32.6-8-50.2 0-88.4 71.6-160 160-160 20.1 0 39.4 3.7 57.1 10.5 10 3.8 11.8 16.5 4.3 24.1l-88.7 88.7c-3 3-4.7 7.1-4.7 11.3l0 41.4c0 8.8 7.2 16 16 16l41.4 0c4.2 0 8.3-1.7 11.3-4.7l88.7-88.7z";
-    mE.e = {
-      prefix: "fas",
-      iconName: XE,
-      icon: [576, 512, uE, OE, pE]
-    }, mE.f = mE.e
+  38949: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => gk
+    });
+    var Qk = Gk(1291),
+      hk = Gk.n(Qk),
+      ck = Gk(68),
+      xk = Gk(87),
+      Hk = Gk(38952),
+      Jk = Gk(38935),
+      dk = Gk(10438),
+      Zk = Gk(5296),
+      jk = Gk(5066),
+      Mk = Gk(1347),
+      nk = Gk(38955),
+      ek = Gk(1111),
+      Xk = Gk(5306),
+      Uk = Gk(1322);
+
+    function gk(kk) {
+      let {
+        tabs: mk,
+        value: Gk,
+        onChange: Qk,
+        ariaLabel: gk,
+        reselectable: lk,
+        rowRef: pk,
+        swipeable: qk = !1,
+        dropdown: Ck = !1
+      } = kk;
+      const Rk = (0, ck.useRef)(null),
+        Pk = null !== pk && void 0 !== pk ? pk : Rk,
+        {
+          tabs: Lk,
+          body: ik,
+          pageTabs: Ik
+        } = (0, ck.useContext)(Jk.h);
+      (0, dk.d)(ik, qk && null !== Lk, (kk => {
+        const hk = mk.findIndex((kk => kk.value === Gk)),
+          ck = mk[hk + kk];
+        void 0 !== ck && Qk(ck.value)
+      }));
+      const Tk = (0, ek.i)(Mk.s),
+        vk = mk.length > 1 && (Tk || Ck || Ik),
+        Sk = Ik && mk.length < 2;
+      if ((0, nk.d)(Pk, {
+          attached: null !== Lk && !Sk
+        }), (0, ck.useLayoutEffect)((() => {
+          const kk = Pk.current,
+            mk = null === kk || void 0 === kk ? void 0 : kk.querySelector(".SegmentedToggleOptionSelected");
+          kk && mk && (0, Xk.c)(kk, mk, "x")
+        }), [Gk, Lk, Pk, vk]), null === Lk || Sk) return null;
+      const uk = mk.map((kk => ({
+        value: kk.value,
+        label: (0, Uk.jsxs)("span", {
+          className: "MenuBarTab",
+          "data-menu-tab": kk.value,
+          children: [(0, Uk.jsx)("span", {
+            className: "MenuBarTabIcon",
+            children: (0, Uk.jsx)(Hk.d, {
+              icon: kk.icon
+            })
+          }), (0, Uk.jsx)("span", {
+            className: "MenuBarTabLabel",
+            children: kk.label
+          })]
+        }),
+        ariaLabel: kk.label
+      })));
+      return (0, xk.createPortal)((0, Uk.jsxs)("div", {
+        ref: Pk,
+        className: hk()({
+          MenuBarTabsDropdown: vk,
+          MenuBarTabs: !vk
+        }),
+        children: [vk && (0, Uk.jsx)(Zk.b, {
+          options: uk,
+          value: Gk,
+          menuClassName: "MenuBarTabsDropdownMenu",
+          keyboard: !0,
+          onChange: kk => {
+            Qk(kk.value)
+          }
+        }), !vk && (0, Uk.jsx)(jk.d, {
+          options: uk,
+          value: Gk,
+          padTabs: "2",
+          ariaLabel: gk,
+          reselectable: lk,
+          onChange: Qk
+        })]
+      }), Lk)
+    }
   },
-  11820: (EE, mE, XE) => {
-    var uE = XE(10471);
-    mE.b = {
-      prefix: uE.prefix,
-      iconName: uE.iconName,
-      icon: [uE.width, uE.height, uE.aliases, uE.unicode, uE.svgPathData]
-    }, mE.d = mE.b, uE.prefix, uE.iconName, uE.width, uE.height, uE.aliases, uE.unicode, uE.svgPathData, uE.aliases
+  38955: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => hk
+    });
+    var Qk = Gk(68);
+
+    function hk(kk) {
+      let {
+        attached: mk = !0,
+        onWheel: Gk
+      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const hk = (0, Qk.useRef)(Gk);
+      hk.current = Gk, (0, Qk.useEffect)((() => {
+        if (!mk) return;
+        const Gk = kk.current;
+
+        function Qk(kk) {
+          var mk;
+          null === (mk = hk.current) || void 0 === mk || mk.call(hk), Math.abs(kk.deltaY) <= Math.abs(kk.deltaX) || Gk.scrollWidth <= Gk.clientWidth || (kk.preventDefault(), Gk.scrollLeft += kk.deltaY)
+        }
+        return Gk.addEventListener("wheel", Qk, {
+          passive: !1
+        }), () => {
+          Gk.removeEventListener("wheel", Qk)
+        }
+      }), [kk, mk])
+    }
+  },
+  38935: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => xk,
+      g: () => Hk,
+      h: () => ck,
+      l: () => Jk
+    });
+    var Qk = Gk(68),
+      hk = Gk(87);
+    const ck = (0, Qk.createContext)({
+        page: null,
+        tabs: null,
+        body: {
+          current: null
+        },
+        pageTabs: !1
+      }),
+      xk = (0, Qk.createContext)((() => {
+        console.warn("useMenuBarHidden outside EverythingMenu")
+      }));
+
+    function Hk(kk) {
+      let {
+        children: mk
+      } = kk;
+      const Gk = (0, Qk.useContext)(ck).page;
+      return null === Gk ? null : (0, hk.createPortal)(mk, Gk)
+    }
+
+    function Jk(kk) {
+      const mk = (0, Qk.useContext)(xk);
+      (0, Qk.useLayoutEffect)((() => {
+        if (kk) return mk((kk => kk + 1)), () => {
+          mk((kk => kk - 1))
+        }
+      }), [kk, mk])
+    }
+  },
+  38952: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => ck
+    });
+    var Qk = Gk(1807),
+      hk = Gk(1322);
+
+    function ck(kk) {
+      let {
+        icon: mk
+      } = kk;
+      return "string" === typeof mk ? (0, hk.jsx)(Qk.c, {
+        name: mk
+      }) : (0, hk.jsx)(mk, {})
+    }
+  },
+  10438: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => ck,
+      d: () => jk
+    });
+    var Qk = Gk(68);
+    const hk = "data-tab-swipe-ignore",
+      ck = {
+        [hk]: ""
+      },
+      xk = 60,
+      Hk = 2.5,
+      Jk = 700,
+      dk = 24,
+      Zk = `input, textarea, select, [contenteditable], [${hk}]`;
+
+    function jk(kk, mk, Gk) {
+      const hk = (0, Qk.useRef)(Gk);
+      hk.current = Gk, (0, Qk.useEffect)((() => {
+        const Gk = kk.current;
+        if (!mk || null === Gk) return;
+        let Qk = null;
+        const ck = kk => {
+            Qk = null;
+            const mk = kk.touches[0];
+            1 !== kk.touches.length || !(kk.target instanceof Element) || mk.clientX < dk || mk.clientX > window.innerWidth - dk || null !== kk.target.closest(Zk) || (Qk = {
+              x: mk.clientX,
+              y: mk.clientY,
+              time: kk.timeStamp,
+              target: kk.target
+            })
+          },
+          jk = kk => {
+            const mk = Qk;
+            if (Qk = null, null === mk || kk.touches.length > 0 || kk.timeStamp - mk.time > Jk) return;
+            const ck = kk.changedTouches[0],
+              dk = ck.clientX - mk.x,
+              Zk = ck.clientY - mk.y;
+            Math.abs(dk) >= xk && Math.abs(dk) >= Hk * Math.abs(Zk) && ! function(kk, mk) {
+              for (let Gk = kk; null !== Gk && Gk !== mk; Gk = Gk.parentElement)
+                if (Gk.scrollWidth > Gk.clientWidth + 1) {
+                  const kk = getComputedStyle(Gk).overflowX;
+                  if ("auto" === kk || "scroll" === kk) return !0
+                } return !1
+            }(mk.target, Gk) && hk.current(dk < 0 ? 1 : -1)
+          },
+          Mk = () => {
+            Qk = null
+          };
+        return Gk.addEventListener("touchstart", ck, {
+          passive: !0
+        }), Gk.addEventListener("touchend", jk, {
+          passive: !0
+        }), Gk.addEventListener("touchcancel", Mk, {
+          passive: !0
+        }), () => {
+          Gk.removeEventListener("touchstart", ck), Gk.removeEventListener("touchend", jk), Gk.removeEventListener("touchcancel", Mk)
+        }
+      }), [kk, mk])
+    }
+  },
+  12999: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => Hk,
+      d: () => Jk
+    });
+    var Qk = Gk(19),
+      hk = Gk(1724),
+      ck = Gk(110);
+    const xk = {
+      blockMined: {
+        pattern: [18],
+        priority: 1,
+        minGapMs: 120
+      },
+      hitLanded: {
+        pattern: [20],
+        priority: 2,
+        minGapMs: 80
+      },
+      damageTaken: {
+        pattern: [45],
+        priority: 3,
+        minGapMs: 250
+      },
+      fishBite: {
+        pattern: null,
+        priority: 3,
+        minGapMs: 0
+      },
+      death: {
+        pattern: [60, 70, 120],
+        priority: 4,
+        minGapMs: 0
+      },
+      lockReady: {
+        pattern: [8],
+        priority: 2,
+        minGapMs: 0
+      },
+      lockLocked: {
+        pattern: [15, 50, 15],
+        priority: 2,
+        minGapMs: 0
+      },
+      autorunLedgeStop: {
+        pattern: [40],
+        priority: 3,
+        minGapMs: 0
+      },
+      badgePickedUp: {
+        pattern: [10],
+        priority: 1,
+        minGapMs: 0
+      }
+    };
+
+    function Hk() {
+      return (0, ck.isMobile)() && "function" === typeof navigator.vibrate
+    }
+    const Jk = new class {
+      constructor(kk) {
+        this.deps = kk, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+      }
+      play(kk, mk) {
+        var Gk;
+        if (!this.deps.enabled()) return;
+        const Qk = xk[kk],
+          hk = null !== mk && void 0 !== mk ? mk : Qk.pattern;
+        if (null === hk) return void console.warn("No vibration pattern for", kk);
+        const ck = this.deps.now();
+        ck - this.lastAnyAt < 40 && Qk.priority < this.playingPriority || ck - (null !== (Gk = this.lastAt.get(kk)) && void 0 !== Gk ? Gk : -1 / 0) < Qk.minGapMs || ck < this.playingUntil && Qk.priority < this.playingPriority || (this.lastAt.set(kk, ck), this.lastAnyAt = ck, this.playingUntil = ck + hk.reduce(((kk, mk) => kk + mk), 0), this.playingPriority = Qk.priority, this.deps.vibrate(hk))
+      }
+    }({
+      vibrate: kk => {
+        navigator.vibrate([...kk])
+      },
+      now: () => performance.now(),
+      enabled: () => Hk() && Qk.b.get("isTouchScreen") && Qk.b.get("clientEscMenuOptions").vibration && !(0, hk.g)()
+    })
+  },
+  39283: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => Qk
+    });
+    const Qk = 10
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

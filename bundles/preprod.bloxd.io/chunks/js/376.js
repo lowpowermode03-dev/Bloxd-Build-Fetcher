@@ -1,77 +1,176 @@
 export const id = 376;
 export const ids = [376];
 export const modules = {
-  54601: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => lE
+  55034: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      _TGATextureLoader: () => Hk
     });
-    var uE = XE(42905);
-    const OE = "clipPlaneFragment",
-      pE = "#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6)\nif (false) {}\n#endif\n#ifdef CLIPPLANE\nelse if (fClipDistance>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE2\nelse if (fClipDistance2>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE3\nelse if (fClipDistance3>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE4\nelse if (fClipDistance4>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE5\nelse if (fClipDistance5>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE6\nelse if (fClipDistance6>0.0)\n{discard;}\n#endif\n";
-    uE.d.IncludesShadersStore[OE] || (uE.d.IncludesShadersStore[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+    var Qk = Gk(43376);
+
+    function hk(kk) {
+      let mk = 0;
+      return {
+        id_length: kk[mk++],
+        colormap_type: kk[mk++],
+        image_type: kk[mk++],
+        colormap_index: kk[mk++] | kk[mk++] << 8,
+        colormap_length: kk[mk++] | kk[mk++] << 8,
+        colormap_size: kk[mk++],
+        origin: [kk[mk++] | kk[mk++] << 8, kk[mk++] | kk[mk++] << 8],
+        width: kk[mk++] | kk[mk++] << 8,
+        height: kk[mk++] | kk[mk++] << 8,
+        pixel_size: kk[mk++],
+        flags: kk[17]
+      }
     }
-  },
-  54588: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => lE
-    });
-    var uE = XE(42905);
-    const OE = "clipPlaneFragmentDeclaration",
-      pE = "#ifdef CLIPPLANE\nvarying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nvarying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nvarying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nvarying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nvarying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nvarying float fClipDistance6;\n#endif\n";
-    uE.d.IncludesShadersStore[OE] || (uE.d.IncludesShadersStore[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+
+    function ck(kk, mk) {
+      if (mk.length < 19) return void Qk.c.Error("Unable to load TGA file - Not enough data to contain header");
+      let Gk = 18;
+      const ck = hk(mk);
+      if (ck.id_length + Gk > mk.length) return void Qk.c.Error("Unable to load TGA file - Not enough data");
+      Gk += ck.id_length;
+      let Hk, Jk = !1,
+        dk = !1,
+        Zk = !1;
+      switch (ck.image_type) {
+        case 9:
+          Jk = !0;
+        case 1:
+          dk = !0;
+          break;
+        case 10:
+          Jk = !0;
+        case 2:
+          break;
+        case 11:
+          Jk = !0;
+        case 3:
+          Zk = !0
+      }
+      const jk = ck.pixel_size >> 3,
+        Mk = ck.width * ck.height * jk;
+      let nk, ek, Xk, Uk, gk, lk, pk;
+      if (dk && (nk = mk.subarray(Gk, Gk += ck.colormap_length * (ck.colormap_size >> 3))), Jk) {
+        let kk, Qk, hk;
+        Hk = new Uint8Array(Mk);
+        let ck = 0;
+        const xk = new Uint8Array(jk);
+        for (; Gk < Mk && ck < Mk;)
+          if (kk = mk[Gk++], Qk = 1 + (127 & kk), 128 & kk) {
+            for (hk = 0; hk < jk; ++hk) xk[hk] = mk[Gk++];
+            for (hk = 0; hk < Qk; ++hk) Hk.set(xk, ck + hk * jk);
+            ck += jk * Qk
+          } else {
+            for (Qk *= jk, hk = 0; hk < Qk; ++hk) Hk[ck + hk] = mk[Gk++];
+            ck += Qk
+          }
+      } else Hk = mk.subarray(Gk, Gk + (dk ? ck.width * ck.height : Mk));
+      switch ((48 & ck.flags) >> 4) {
+        default:
+        case 2:
+          ek = 0, Uk = 1, pk = ck.width, Xk = 0, gk = 1, lk = ck.height;
+          break;
+        case 0:
+          ek = 0, Uk = 1, pk = ck.width, Xk = ck.height - 1, gk = -1, lk = -1;
+          break;
+        case 3:
+          ek = ck.width - 1, Uk = -1, pk = -1, Xk = 0, gk = 1, lk = ck.height;
+          break;
+        case 1:
+          ek = ck.width - 1, Uk = -1, pk = -1, Xk = ck.height - 1, gk = -1, lk = -1
+      }
+      const qk = "_getImageData" + (Zk ? "Grey" : "") + ck.pixel_size + "bits",
+        Ck = xk[qk](ck, nk, Hk, Xk, gk, lk, ek, Uk, pk);
+      kk.rU()._uploadDataToTextureDirectly(kk, Ck)
     }
-  },
-  54605: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => lE
-    });
-    var uE = XE(42905);
-    const OE = "fogFragment",
-      pE = "#ifdef FOG\nfloat fog=CalcFogFactor();\n#ifdef PBR\nfog=toLinearSpace(fog);\n#endif\ncolor.rgb=mix(vFogColor,color.rgb,fog);\n#endif\n";
-    uE.d.IncludesShadersStore[OE] || (uE.d.IncludesShadersStore[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
-    }
-  },
-  54592: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => lE
-    });
-    var uE = XE(42905);
-    const OE = "fogFragmentDeclaration",
-      pE = "#ifdef FOG\n#define FOGMODE_NONE 0.\n#define FOGMODE_EXP 1.\n#define FOGMODE_EXP2 2.\n#define FOGMODE_LINEAR 3.\n#define E 2.71828\nuniform vec4 vFogInfos;uniform vec3 vFogColor;varying vec3 vFogDistance;float CalcFogFactor()\n{float fogCoeff=1.0;float fogStart=vFogInfos.y;float fogEnd=vFogInfos.z;float fogDensity=vFogInfos.w;float fogDistance=length(vFogDistance);if (FOGMODE_LINEAR==vFogInfos.x)\n{fogCoeff=(fogEnd-fogDistance)/(fogEnd-fogStart);}\nelse if (FOGMODE_EXP==vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDensity);}\nelse if (FOGMODE_EXP2==vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDistance*fogDensity*fogDensity);}\nreturn clamp(fogCoeff,0.0,1.0);}\n#endif\n";
-    uE.d.IncludesShadersStore[OE] || (uE.d.IncludesShadersStore[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
-    }
-  },
-  54754: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      colorPixelShader: () => IE
-    });
-    var uE = XE(42905),
-      OE = XE(54588),
-      pE = XE(54592),
-      lE = XE(54601),
-      UE = XE(54605);
-    const DE = "colorPixelShader",
-      qE = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\n#define VERTEXCOLOR\nvarying vec4 vColor;\n#else\nuniform vec4 color;\n#endif\n#include<clipPlaneFragmentDeclaration>\n#include<fogFragmentDeclaration>\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_FRAGMENT_MAIN_BEGIN\n#include<clipPlaneFragment>\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\ngl_FragColor=vColor;\n#else\ngl_FragColor=color;\n#endif\n#include<fogFragment>(color,gl_FragColor)\n#define CUSTOM_FRAGMENT_MAIN_END\n}";
-    uE.d.ShadersStore[DE] || (uE.d.ShadersStore[DE] = qE);
-    const CE = [OE.e, pE.c, lE.d, UE.d];
-    for (const cE of CE) uE.d.IncludesShadersStore[cE.name] || (uE.d.IncludesShadersStore[cE.name] = cE.shader);
-    const IE = {
-      name: DE,
-      shader: qE
+    const xk = {
+      GetTGAHeader: hk,
+      UploadContent: ck,
+      _getImageData8bits: function(kk, mk, Gk, Qk, hk, ck, xk, Hk, Jk) {
+        const dk = Gk,
+          Zk = mk,
+          jk = kk.width,
+          Mk = kk.height;
+        let nk, ek, Xk, Uk = 0;
+        const gk = new Uint8Array(jk * Mk * 4);
+        for (Xk = Qk; Xk !== ck; Xk += hk)
+          for (ek = xk; ek !== Jk; ek += Hk, Uk++) nk = dk[Uk], gk[4 * (ek + jk * Xk) + 3] = 255, gk[4 * (ek + jk * Xk) + 2] = Zk[3 * nk + 0], gk[4 * (ek + jk * Xk) + 1] = Zk[3 * nk + 1], gk[4 * (ek + jk * Xk) + 0] = Zk[3 * nk + 2];
+        return gk
+      },
+      _getImageData16bits: function(kk, mk, Gk, Qk, hk, ck, xk, Hk, Jk) {
+        const dk = Gk,
+          Zk = kk.width,
+          jk = kk.height;
+        let Mk, nk, ek, Xk = 0;
+        const Uk = new Uint8Array(Zk * jk * 4);
+        for (ek = Qk; ek !== ck; ek += hk)
+          for (nk = xk; nk !== Jk; nk += Hk, Xk += 2) {
+            Mk = dk[Xk + 0] + (dk[Xk + 1] << 8);
+            const kk = 255 * ((31744 & Mk) >> 10) / 31 | 0,
+              mk = 255 * ((992 & Mk) >> 5) / 31 | 0,
+              Gk = 255 * (31 & Mk) / 31 | 0;
+            Uk[4 * (nk + Zk * ek) + 0] = kk, Uk[4 * (nk + Zk * ek) + 1] = mk, Uk[4 * (nk + Zk * ek) + 2] = Gk, Uk[4 * (nk + Zk * ek) + 3] = 32768 & Mk ? 0 : 255
+          }
+        return Uk
+      },
+      _getImageData24bits: function(kk, mk, Gk, Qk, hk, ck, xk, Hk, Jk) {
+        const dk = Gk,
+          Zk = kk.width,
+          jk = kk.height;
+        let Mk, nk, ek = 0;
+        const Xk = new Uint8Array(Zk * jk * 4);
+        for (nk = Qk; nk !== ck; nk += hk)
+          for (Mk = xk; Mk !== Jk; Mk += Hk, ek += 3) Xk[4 * (Mk + Zk * nk) + 3] = 255, Xk[4 * (Mk + Zk * nk) + 2] = dk[ek + 0], Xk[4 * (Mk + Zk * nk) + 1] = dk[ek + 1], Xk[4 * (Mk + Zk * nk) + 0] = dk[ek + 2];
+        return Xk
+      },
+      _getImageData32bits: function(kk, mk, Gk, Qk, hk, ck, xk, Hk, Jk) {
+        const dk = Gk,
+          Zk = kk.width,
+          jk = kk.height;
+        let Mk, nk, ek = 0;
+        const Xk = new Uint8Array(Zk * jk * 4);
+        for (nk = Qk; nk !== ck; nk += hk)
+          for (Mk = xk; Mk !== Jk; Mk += Hk, ek += 4) Xk[4 * (Mk + Zk * nk) + 2] = dk[ek + 0], Xk[4 * (Mk + Zk * nk) + 1] = dk[ek + 1], Xk[4 * (Mk + Zk * nk) + 0] = dk[ek + 2], Xk[4 * (Mk + Zk * nk) + 3] = dk[ek + 3];
+        return Xk
+      },
+      _getImageDataGrey8bits: function(kk, mk, Gk, Qk, hk, ck, xk, Hk, Jk) {
+        const dk = Gk,
+          Zk = kk.width,
+          jk = kk.height;
+        let Mk, nk, ek, Xk = 0;
+        const Uk = new Uint8Array(Zk * jk * 4);
+        for (ek = Qk; ek !== ck; ek += hk)
+          for (nk = xk; nk !== Jk; nk += Hk, Xk++) Mk = dk[Xk], Uk[4 * (nk + Zk * ek) + 0] = Mk, Uk[4 * (nk + Zk * ek) + 1] = Mk, Uk[4 * (nk + Zk * ek) + 2] = Mk, Uk[4 * (nk + Zk * ek) + 3] = 255;
+        return Uk
+      },
+      _getImageDataGrey16bits: function(kk, mk, Gk, Qk, hk, ck, xk, Hk, Jk) {
+        const dk = Gk,
+          Zk = kk.width,
+          jk = kk.height;
+        let Mk, nk, ek = 0;
+        const Xk = new Uint8Array(Zk * jk * 4);
+        for (nk = Qk; nk !== ck; nk += hk)
+          for (Mk = xk; Mk !== Jk; Mk += Hk, ek += 2) Xk[4 * (Mk + Zk * nk) + 0] = dk[ek + 0], Xk[4 * (Mk + Zk * nk) + 1] = dk[ek + 0], Xk[4 * (Mk + Zk * nk) + 2] = dk[ek + 0], Xk[4 * (Mk + Zk * nk) + 3] = dk[ek + 1];
+        return Xk
+      }
+    };
+    class Hk {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData() {
+        throw ".env not supported in Cube."
+      }
+      loadData(kk, mk, Gk) {
+        const Qk = new Uint8Array(kk.buffer, kk.byteOffset, kk.byteLength),
+          xk = hk(Qk);
+        Gk(xk.width, xk.height, mk.generateMipMaps, !1, (() => {
+          ck(mk, Qk)
+        }))
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

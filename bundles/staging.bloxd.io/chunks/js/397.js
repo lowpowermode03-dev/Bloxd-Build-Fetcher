@@ -1,19 +1,19 @@
 export const id = 397;
 export const ids = [397];
 export const modules = {
-  65442: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      passCubePixelShader: () => lE
+  66310: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      lodPixelShader: () => xk
     });
-    var uE = XE(42905);
-    const OE = "passCubePixelShader",
-      pE = "varying vec2 vUV;uniform samplerCube textureSampler;\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) \n{vec2 uv=vUV*2.0-1.0;\n#ifdef POSITIVEX\ngl_FragColor=textureCube(textureSampler,vec3(1.001,uv.y,uv.x));\n#endif\n#ifdef NEGATIVEX\ngl_FragColor=textureCube(textureSampler,vec3(-1.001,uv.y,uv.x));\n#endif\n#ifdef POSITIVEY\ngl_FragColor=textureCube(textureSampler,vec3(uv.y,1.001,uv.x));\n#endif\n#ifdef NEGATIVEY\ngl_FragColor=textureCube(textureSampler,vec3(uv.y,-1.001,uv.x));\n#endif\n#ifdef POSITIVEZ\ngl_FragColor=textureCube(textureSampler,vec3(uv,1.001));\n#endif\n#ifdef NEGATIVEZ\ngl_FragColor=textureCube(textureSampler,vec3(uv,-1.001));\n#endif\n}";
-    uE.d.ShadersStore[OE] || (uE.d.ShadersStore[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+    var Qk = Gk(43380);
+    const hk = "lodPixelShader",
+      ck = "precision highp float;const float GammaEncodePowerApprox=1.0/2.2;varying vec2 vUV;uniform sampler2D textureSampler;uniform float lod;uniform vec2 texSize;uniform int gamma;void main(void)\n{ivec2 textureDimensions=textureSize(textureSampler,0);gl_FragColor=texelFetch(textureSampler,ivec2(vUV*vec2(textureDimensions)),int(lod));if (gamma==0) {gl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(GammaEncodePowerApprox));}}\n";
+    Qk.e.ShadersStore[hk] || (Qk.e.ShadersStore[hk] = ck);
+    const xk = {
+      name: hk,
+      shader: ck
     }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

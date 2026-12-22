@@ -1,1146 +1,611 @@
 export const id = 142;
 export const ids = [142];
 export const modules = {
-  8052: (EE, mE, XE) => {
-    var uE = XE(8061);
-
-    function OE() {}
-
-    function pE() {}
-    pE.resetWarningCache = OE, EE.exports = function() {
-      function EE(EE, mE, XE, OE, pE, lE) {
-        if (lE !== uE) {
-          var UE = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw UE.name = "Invariant Violation", UE
-        }
-      }
-
-      function mE() {
-        return EE
-      }
-      EE.isRequired = EE;
-      var XE = {
-        array: EE,
-        bigint: EE,
-        bool: EE,
-        func: EE,
-        number: EE,
-        object: EE,
-        string: EE,
-        symbol: EE,
-        any: EE,
-        arrayOf: mE,
-        element: EE,
-        elementType: EE,
-        instanceOf: mE,
-        node: EE,
-        objectOf: mE,
-        oneOf: mE,
-        oneOfType: mE,
-        shape: mE,
-        exact: mE,
-        checkPropTypes: pE,
-        resetWarningCache: OE
-      };
-      return XE.PropTypes = XE, XE
-    }
-  },
-  8044: (EE, mE, XE) => {
-    EE.exports = XE(8052)()
-  },
-  8061: EE => {
-    EE.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
-  },
-  38306: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => cE,
-      d: () => ME
+  7909: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => Mk
     });
-    var uE = XE(86),
-      OE = XE(1850),
-      pE = XE(1530),
-      lE = XE(2001),
-      UE = XE(6525),
-      DE = XE(7992),
-      qE = XE(1607),
-      CE = XE(1640),
-      IE = XE(1412);
+    var Qk = Gk(1291),
+      hk = Gk.n(Qk),
+      ck = Gk(1807),
+      xk = Gk(1922),
+      Hk = Gk(5240),
+      Jk = Gk(822),
+      dk = Gk(5189),
+      Zk = Gk(6507),
+      jk = Gk(1322);
 
-    function cE(EE) {
+    function Mk(kk) {
       let {
-        loading: mE,
-        schematics: XE,
-        onSchematicPicked: uE,
-        selectedSchematicIdList: OE = [],
-        disableAutoExport: DE
-      } = EE;
-      const {
-        t: qE
-      } = (0, pE.F)();
-      return (0, IE.jsxs)("div", {
-        className: "SchematicList",
-        children: [mE && (0, IE.jsx)(lE.b, {}), !mE && 0 === XE.length && (0, IE.jsx)("div", {
-          className: "NoSchematicsText",
-          children: qE("worldBuilder:noSavedSchematic")
-        }), !mE && XE.map((EE => (0, IE.jsx)(UE.f, {
-          source: {
-            type: "schematic",
-            schematic: EE
-          },
-          gameWidth: "25%",
-          useLongRatio: !0,
-          onClick: () => {
-            uE(EE)
-          },
-          isSelected: OE.includes(EE.schematicId),
-          hideCcu: !0,
-          hideFavourites: !0,
-          showPublishedChip: !0,
-          hideUnpublishedChip: !0,
-          disabled: EE.isAutoExported && DE,
-          disabledReason: "worldBuilder:autoExportDisabled"
-        }, EE.schematicId)))]
-      })
-    }
-
-    function LE(EE) {
-      let {
-        ownedSchematics: mE,
-        currentWorldSchematicId: XE,
-        onClose: OE
-      } = EE;
-      const {
-        t: lE
-      } = (0, pE.F)(), [UE, LE] = (0, uE.useState)(null);
-      return (0, IE.jsxs)("div", {
-        className: "SchematicListWindow",
-        children: [null === UE && (0, IE.jsxs)(IE.Fragment, {
-          children: [(0, IE.jsx)(CE.b, {
-            role: "heading",
-            "aria-level": 1,
-            children: lE("worldBuilder:schematicList")
-          }), (0, IE.jsxs)("div", {
-            className: "SchematicPopupBody",
-            children: [(0, IE.jsx)("h2", {
-              className: "SchematicPopupSubtitle",
-              children: lE("worldBuilder:clickSchematicForOptions")
-            }), (0, IE.jsx)(qE.e, {
-              level: 2,
-              className: "SchematicPopupSchematicListContainer",
-              children: (0, IE.jsx)(cE, {
-                loading: !1,
-                schematics: mE,
-                onSchematicPicked: EE => {
-                  LE(EE)
-                },
-                disableAutoExport: !1
-              })
-            })]
-          })]
-        }), null !== UE && (0, IE.jsx)(DE.g, {
-          schematic: UE,
-          inSourceWorld: UE.schematicId === XE,
-          onSchematicUpdate: EE => {
-            LE(EE)
-          },
-          onClose: () => {
-            LE(null), OE()
-          }
-        })]
-      })
-    }
-
-    function ME(EE) {
-      let {
-        ownedSchematics: mE,
-        currentWorldSchematicId: XE,
-        onClose: uE
-      } = EE;
-      OE.NotificationProvider.showCustomPopup({
-        body: EE => (0, IE.jsx)(LE, {
-          ownedSchematics: mE,
-          currentWorldSchematicId: XE,
-          onClose: EE
-        }),
-        middleScreenPopupClassName: "SchematicPopup",
-        onClose: uE,
-        unlockPointerKey: "schematicListPopup"
-      })
-    }
-  },
-  7961: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => cE
-    });
-    var uE = XE(1392),
-      OE = XE.n(uE),
-      pE = XE(1897),
-      lE = XE(2001),
-      UE = XE(5207),
-      DE = XE(848),
-      qE = XE(5154),
-      CE = XE(6553),
-      IE = XE(1412);
-
-    function cE(EE) {
-      let {
-        game: mE
-      } = EE;
-      const XE = (0, DE.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        uE = (0, qE.e)(mE, XE),
-        cE = (0, UE.g)(uE),
-        LE = void 0 !== cE.blurhash;
-      return (0, IE.jsxs)("div", {
+        game: mk
+      } = kk;
+      const Gk = (0, Jk.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Qk = (0, dk.c)(mk, Gk),
+        Mk = (0, Hk.e)(Qk),
+        nk = void 0 !== Mk.blurhash;
+      return (0, jk.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [cE.isLoading && !LE && (0, IE.jsx)(lE.b, {
+        children: [Mk.isLoading && !nk && (0, jk.jsx)(xk.b, {
           loaderType: "Secondary"
-        }), !cE.failed && (null !== cE.src || LE) && (0, IE.jsx)("div", {
-          className: OE()("SchematicImage", CE.k, {
-            SchematicImageFadeIn: cE.fadeIn && !LE
+        }), !Mk.failed && (null !== Mk.src || nk) && (0, jk.jsx)("div", {
+          className: hk()("SchematicImage", Zk.f, {
+            SchematicImageFadeIn: Mk.fadeIn && !nk
           }),
-          style: (0, CE.g)(cE),
-          children: (0, IE.jsx)(CE.d, {
-            image: cE
+          style: (0, Zk.d)(Mk),
+          children: (0, jk.jsx)(Zk.b, {
+            image: Mk
           })
-        }), cE.failed && (0, IE.jsx)("div", {
+        }), Mk.failed && (0, jk.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, IE.jsx)(pE.d, {
+          children: (0, jk.jsx)(ck.c, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  8082: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => AE
+  9668: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      default: () => tk
     });
-    var uE = XE(86),
-      OE = XE(1392),
-      pE = XE.n(OE),
-      lE = XE(8038),
-      UE = XE(2001),
-      DE = XE(1530),
-      qE = XE(6188),
-      CE = XE(6346),
-      IE = XE(1897),
-      cE = XE(6197),
-      LE = XE(8089),
-      ME = XE(8091),
-      eE = XE(1412);
+    Gk(7901);
+    var Qk = Gk(68),
+      hk = Gk(1291),
+      ck = Gk.n(hk),
+      xk = Gk(439),
+      Hk = Gk(9661),
+      Jk = Gk(1266),
+      dk = Gk(434),
+      Zk = Gk(1263),
+      jk = Gk(1424),
+      Mk = Gk(1958),
+      nk = Gk(6523),
+      ek = Gk(1355),
+      Xk = Gk(7909),
+      Uk = Gk(4925),
+      gk = Gk(4931),
+      lk = Gk(1913),
+      pk = Gk(6999),
+      qk = Gk(7918),
+      Ck = Gk(1922),
+      Rk = Gk(1976),
+      Pk = Gk(6992),
+      Lk = Gk(4475),
+      ik = Gk(9672),
+      Ik = Gk(7921),
+      Tk = Gk(9485),
+      vk = Gk(2005),
+      Sk = Gk(1322);
+    const uk = [{
+        scope: "customGames",
+        title: "studio:leaderboardCustomGames"
+      }, {
+        scope: "allGames",
+        title: "studio:leaderboardAllGames"
+      }, {
+        scope: "dormantGames",
+        title: "studio:leaderboardDormantGames"
+      }],
+      Dk = 25,
+      ak = "scope",
+      wk = "category",
+      Ek = "customGames";
+    const Yk = {
+      playsPerDay: null,
+      avgPlaytimeMinutes: null,
+      retention: null
+    };
 
-    function AE(EE) {
+    function Ok(kk) {
       let {
-        folderName: mE,
-        onTexturePackUpdated: OE,
-        disabled: AE = !1,
-        maxFileSizeMb: PE,
-        packOwner: oE
-      } = EE;
-      const {
-        t: JE
-      } = (0, DE.F)(), [TE, yE] = (0, uE.useState)(!1), [bE, HE] = (0, uE.useState)(null), [hE, jE] = (0, uE.useState)(null), zE = (0, uE.useRef)(null);
-      async function QE(EE) {
-        yE(!0);
-        try {
-          const mE = await (0, qE.m)(EE);
-          if ("customGame" === oE && (0, CE.i)(mE)) return void HE(JE(CE.b));
-          if (void 0 !== PE) {
-            const EE = JSON.stringify(mE).length / 1048576;
-            if (EE > PE) return void HE(JE("customTexturePack:packTooBig", {
-              size: EE.toFixed(1),
-              max: PE
-            }))
-          }
-          HE(null), jE(null), OE(mE), zE.current = mE,
-            function(EE, mE) {
-              const uE = EE.modelOverrides;
-              uE && XE.e(292).then((() => XE(39104))).then((XE => {
-                let {
-                  packDisplayName: OE,
-                  refusedPackModels: pE,
-                  packModelSummary: lE
-                } = XE;
-                const UE = OE(EE.metaData);
-                mE(lE(UE, pE(UE, uE, !1)))
-              })).catch((EE => {
-                console.error("Checking the texture pack's models failed:", EE)
-              }))
-            }(mE, (EE => {
-              zE.current === mE && jE(EE)
-            }))
-        } catch (mE) {
-          if (mE instanceof cE.e) {
-            const EE = "customTexturePack:invalidPack" !== mE.translationKey || (0, ME.h)() ? mE.translationKey : "customTexturePack:invalidPackZip";
-            HE((0, LE.h)(JE, EE, mE.params))
-          } else console.error("Couldn't read the texture pack", mE), HE(JE("customTexturePack:errorTitle"))
-        } finally {
-          yE(!1)
-        }
-      }
-      const {
-        getRootProps: SE,
-        getInputProps: iE,
-        isDragActive: sE,
-        open: RE
-      } = (0, lE.d)({
-        onDrop: QE,
-        noClick: !0,
-        noKeyboard: !0,
-        useFsAccessApi: !1,
-        disabled: AE
-      });
-      return (0, eE.jsxs)("div", {
-        className: "CustomTexturePackContainer",
-        children: [(0, eE.jsxs)("div", {
-          className: "CustomTextureWarning",
-          children: [JE("settingsMenu:customTextureWarning"), ".", (0, eE.jsx)("br", {}), JE("settingsMenu:viewDocumentation"), ":", " ", (0, eE.jsx)("a", {
-            href: "https://github.com/Bloxdy/texturePacks",
-            target: "_blank",
-            rel: "noreferrer",
-            children: "github.com/Bloxdy/texturePacks"
-          })]
-        }), bE && (0, eE.jsxs)("div", {
-          className: "CustomTextureError",
-          children: [JE("general:error"), ": ", bE]
-        }), hE && (0, eE.jsx)("div", {
-          className: "CustomTextureError",
-          children: hE
-        }), (0, eE.jsxs)("div", {
-          ...SE({
-            className: pE()("CustomTextureFolderUpload", {
-              ActiveDrag: sE,
-              Disabled: AE
-            })
-          }),
-          children: [(0, eE.jsx)("input", {
-            ...iE({
-              webkitdirectory: "true"
-            })
-          }), TE && (0, eE.jsx)("div", {
-            className: "CustomTextureFolderUploadLoading",
-            children: (0, eE.jsx)(UE.b, {})
-          }), !TE && !sE && mE && (0, eE.jsxs)(eE.Fragment, {
-            children: [(0, eE.jsx)("div", {
-              className: "CustomTextureFolderUploadIcon Active",
-              children: (0, eE.jsx)(IE.d, {
-                name: "folder-image"
-              })
-            }), (0, eE.jsx)("div", {
-              className: "CustomTextureFolderUploadInstructions Active",
-              children: mE
-            })]
-          }), !TE && (sE || !mE) && (0, eE.jsxs)(eE.Fragment, {
-            children: [(0, eE.jsx)("div", {
-              className: "CustomTextureFolderUploadIcon",
-              children: (0, eE.jsx)(IE.d, {
-                name: "up-from-bracket"
-              })
-            }), (0, eE.jsx)("div", {
-              className: "CustomTextureFolderUploadInstructions",
-              children: JE((0, ME.h)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
-            })]
-          }), !TE && (0, eE.jsx)(ME.d, {
-            disabled: AE,
-            openFolderPicker: RE,
-            onFiles: EE => {
-              QE(EE)
-            }
-          })]
-        })]
-      })
-    }
-  },
-  8091: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => CE,
-      h: () => qE
-    });
-    var uE = XE(86),
-      OE = XE(1991),
-      pE = XE(1530),
-      lE = XE(129),
-      UE = XE(6125),
-      DE = XE(1412);
-
-    function qE() {
-      return !(0, lE.isMobile)()
-    }
-
-    function CE(EE) {
-      let {
-        disabled: mE,
-        openFolderPicker: XE,
-        onFiles: lE
-      } = EE;
-      const {
-        t: CE
-      } = (0, pE.F)(), IE = (0, uE.useRef)(null);
-      return (0, DE.jsxs)("div", {
-        className: "PackPickButtons",
-        "data-pad-mouse-only": !0,
-        children: [(0, DE.jsx)("input", {
-          ref: IE,
-          type: "file",
-          accept: ".zip,application/zip",
-          hidden: !0,
-          onChange: function(EE) {
-            const mE = Array.from(EE.target.files);
-            EE.target.value = "", lE(mE)
-          }
-        }), qE() && (0, DE.jsx)(OE.f, {
-          disabled: mE,
-          onClick: XE,
-          children: CE("general:chooseFolder")
-        }), (0, DE.jsx)(OE.f, {
-          disabled: mE,
-          onClick: () => {
-            (0, UE.h)(IE.current)
-          },
-          children: CE("general:chooseZip")
-        })]
-      })
-    }
-  },
-  8077: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => eE,
-      f: () => AE
-    });
-    var uE = XE(6188),
-      OE = XE(3007),
-      pE = XE(86),
-      lE = XE(1392),
-      UE = XE.n(lE),
-      DE = XE(1607),
-      qE = XE(2001),
-      CE = XE(6181),
-      IE = XE(1850),
-      cE = XE(8082),
-      LE = XE(8100),
-      ME = XE(1412);
-
-    function eE() {
-      var EE;
-      const [, mE] = (0, pE.useReducer)((EE => EE + 1), 0);
-
-      function XE(EE) {
-        CE.c.setFromJson(EE, "player");
-        const XE = CE.c.saveTexturePack(),
-          uE = CE.c.toJson();
-        XE.then((EE => {
-          EE && (0, LE.e)(uE)
-        })), mE()
-      }
-      async function lE(EE) {
-        if (CE.c.getId() !== EE.metaData.id) {
-          if (CE.c.getId() === OE.q.CUSTOM && CE.c.getFromFolderName()) {
-            const EE = IE.NotificationProvider.showPromptPopup({
-              title: "settingsMenu:loseChangesTitle",
-              subtitle: "settingsMenu:loseChangesSubtitle",
-              confirmText: "general:continue",
-              tone: "destructive",
-              confirmTooltip: "",
-              cancelText: "general:cancel",
-              cancelTooltip: ""
-            });
-            if (!0 !== await EE.getResult()) return
-          }
-          XE(EE)
-        }
-      }
-      const UE = uE.d,
-        DE = [UE, ...Object.values(OE.q).filter((EE => EE !== UE))];
-      return (0, ME.jsx)(ME.Fragment, {
-        children: (0, ME.jsxs)("div", {
-          className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, ME.jsx)("div", {
-            className: "TexturePackList",
-            children: DE.map((EE => (0, ME.jsx)(AE, {
-              id: EE,
-              isSelected: EE === CE.c.getId(),
-              setSelected: lE
-            }, EE)))
-          }), CE.c.getId() === OE.q.CUSTOM && (0, ME.jsx)(cE.e, {
-            folderName: null !== (EE = CE.c.getFromFolderName()) && void 0 !== EE ? EE : null,
-            onTexturePackUpdated: function(EE) {
-              XE(EE)
-            },
-            packOwner: "player"
-          })]
-        })
-      })
-    }
-
-    function AE(EE) {
-      let {
-        id: mE,
-        isSelected: XE,
-        setSelected: lE,
-        disabled: CE = !1
-      } = EE;
-      const [IE, cE] = (0, pE.useState)(!0), [LE, eE] = (0, pE.useState)(""), [AE, PE] = (0, pE.useState)(""), [oE, JE] = (0, pE.useState)(""), TE = (0, pE.useRef)({});
-      return (0, pE.useEffect)((() => {
-        (0, uE.k)(mE).then((EE => {
-          var mE;
-          EE && (TE.current = EE, cE(!1), eE(TE.current.metaData.name), PE(TE.current.metaData.author), JE(null !== (mE = TE.current.metaData.previewImage) && void 0 !== mE ? mE : ""))
-        })).catch((EE => {
-          console.warn(`Failed to fetch texture pack ${mE}`, EE)
-        }))
-      }), [mE]), (0, ME.jsxs)(DE.e, {
-        level: 3,
-        "data-pad-focusable": !0,
-        "aria-disabled": CE || void 0,
-        className: UE()("TexturePack", {
-          Selected: XE,
-          Custom: mE === OE.q.CUSTOM,
-          Disabled: CE
+        position: mk
+      } = kk;
+      const Gk = Tk.d[mk];
+      return (0, Sk.jsxs)("td", {
+        className: ck()("StudioLeaderboardPosition", {
+          StudioLeaderboardTopPosition: void 0 !== Gk,
+          [`StudioLeaderboardTopPosition${mk}`]: void 0 !== Gk
         }),
-        onClick: () => {
-          IE || CE || lE(TE.current)
-        },
-        children: [(0, ME.jsx)("div", {
-          className: "TexturePackBg",
-          style: {
-            backgroundImage: oE ? `url(${oE})` : void 0
-          }
-        }), IE && (0, ME.jsx)("div", {
-          className: "TexturePackName",
-          children: (0, ME.jsx)(qE.b, {})
-        }), !IE && LE && (0, ME.jsx)("div", {
-          className: "TexturePackName",
-          children: LE
-        }), !IE && AE && (0, ME.jsx)("div", {
-          className: "TexturePackAuthor",
-          children: AE
-        })]
+        children: [void 0 !== Gk && (0, Sk.jsx)("img", {
+          className: "StudioLeaderboardPositionItem",
+          src: Gk,
+          alt: ""
+        }), mk]
       })
     }
-  },
-  8089: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => UE,
-      f: () => lE,
-      h: () => pE
-    });
-    var uE = XE(5766);
-    const OE = [EE => EE.strict ? "strict" : "nonStrict", EE => EE.program];
 
-    function pE(EE, mE) {
-      let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const uE = {};
-      for (const OE in XE) uE[OE] = `\0${OE}\0`;
-      return EE(mE, uE).replace(/\0(\w+)\0/g, ((EE, mE) => XE[mE]))
-    }
-
-    function lE(EE) {
-      return null === EE.file ? null : EE.line > 0 ? `${EE.file}:${EE.line}` : EE.file
-    }
-
-    function UE(EE) {
-      const mE = new Map(EE.map((EE => [DE(EE).join("."), EE])));
-      if (0 === mE.size) return [];
-      const XE = CE([...mE.values()]);
-      return 0 === XE[0].length ? [] : XE
-    }
-
-    function DE(EE) {
-      return OE.map((mE => mE(EE)))
-    }
-    const qE = OE.map((EE => new Set(uE.e.map(EE)).size));
-
-    function CE(EE) {
-      const mE = OE.map((mE => new Set(EE.map(mE)))),
-        XE = mE.reduce(((EE, mE) => EE * mE.size), 1),
-        uE = mE.every(((EE, mE) => 1 === EE.size || EE.size === qE[mE]));
-      if (XE === EE.length && uE) return [OE.filter(((EE, XE) => 1 === mE[XE].size)).map((mE => mE(EE[0])))];
-      let pE = null;
-      for (let lE = 0; lE < OE.length; lE++) {
-        if (1 === mE[lE].size) continue;
-        const XE = IE(EE, OE[lE]).flatMap(CE);
-        (null === pE || XE.length < pE.length) && (pE = XE)
-      }
-      return pE
-    }
-
-    function IE(EE, mE) {
-      const XE = new Map;
-      for (const OE of EE) {
-        var uE;
-        const EE = mE(OE);
-        XE.set(EE, [...null !== (uE = XE.get(EE)) && void 0 !== uE ? uE : [], OE])
-      }
-      return [...XE.values()]
-    }
-  },
-  54379: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      runClientGameMessage: () => NE
-    });
-    var uE = XE(3414),
-      OE = XE(769),
-      pE = XE(3448),
-      lE = XE(1817),
-      UE = XE(38306),
-      DE = XE(8038),
-      qE = XE(1392),
-      CE = XE.n(qE),
-      IE = XE(86),
-      cE = XE(1850),
-      LE = XE(1991),
-      ME = XE(460),
-      eE = XE(1530),
-      AE = XE(1897),
-      PE = XE(1607),
-      oE = XE(1640),
-      JE = XE(1412);
-
-    function TE(EE) {
+    function Kk(kk) {
       let {
-        onFilePicked: mE
-      } = EE;
+        discoverability: mk
+      } = kk;
       const {
-        t: XE
-      } = (0, eE.F)(), [uE, OE] = (0, IE.useState)(null), {
-        getRootProps: pE,
-        getInputProps: lE,
-        isDragActive: UE
-      } = (0, DE.d)({
-        onDrop: EE => {
-          EE.length > 0 && OE(EE[0])
-        },
-        useFsAccessApi: !1
-      }), qE = uE && uE.size > 1024 * ME.Hc;
-      return (0, JE.jsxs)("div", {
-        className: "SchematicUploadContainer",
-        children: [(0, JE.jsxs)("div", {
-          ...pE({
-            className: CE()("SchematicUpload", {
-              ActiveDrag: UE
-            })
-          }),
-          children: [(0, JE.jsx)("input", {
-            ...lE({
-              accept: ".bloxdschem"
-            })
-          }), !UE && uE ? (0, JE.jsxs)(JE.Fragment, {
-            children: [(0, JE.jsx)("div", {
-              className: CE()("SchematicUploadIcon", "Active", {
-                TooBig: qE
-              }),
-              children: (0, JE.jsx)(AE.d, {
-                name: "file-lines"
-              })
-            }), (0, JE.jsx)("div", {
-              className: "SchematicUploadInstructions Active",
-              children: uE.name
-            })]
-          }) : (0, JE.jsxs)(JE.Fragment, {
-            children: [(0, JE.jsx)("div", {
-              className: "SchematicUploadIcon",
-              children: (0, JE.jsx)(AE.d, {
-                name: "up-from-bracket"
-              })
-            }), (0, JE.jsx)("div", {
-              className: "SchematicUploadInstructions",
-              children: XE("worldBuilder:dragAFileHere")
-            })]
-          })]
-        }), (0, JE.jsx)(LE.o, {
-          disabled: qE || !uE,
-          className: "SchematicUploadButton",
-          onClick: () => {
-            !qE && uE && mE(uE)
-          },
-          children: qE ? XE("worldBuilder:fileTooBig", {
-            maxSizeKb: ME.Hc
-          }) : XE("worldBuilder:upload")
+        playsPerDay: Gk,
+        avgPlaytimeMinutes: hk,
+        retention: ck
+      } = null === mk ? Yk : (0, nk.m)(mk);
+      return (0, Sk.jsxs)(Qk.Fragment, {
+        children: [(0, Sk.jsx)("td", {
+          children: null !== Gk ? (0, nk.e)(Gk) : "-"
+        }), (0, Sk.jsx)("td", {
+          children: null !== hk ? (0, nk.i)(hk) : "-"
+        }), (0, Sk.jsx)("td", {
+          children: null !== ck ? (0, nk.k)(ck) : "-"
         })]
       })
     }
 
-    function yE(EE) {
+    function bk(kk) {
       let {
-        ownedSchematics: mE,
-        onClose: XE,
-        onChosenPreset: uE,
-        onChosenFile: OE
-      } = EE;
+        discoverability: mk
+      } = kk;
+      return (0, Sk.jsx)("td", {
+        className: "StudioLeaderboardEngagementScore",
+        children: void 0 !== (null === mk || void 0 === mk ? void 0 : mk.engagementScore) ? (0, dk.x)(Math.round(mk.engagementScore)) : "-"
+      })
+    }
+
+    function tk() {
+      var kk, mk;
       const {
-        t: pE
-      } = (0, eE.F)();
-      return (0, JE.jsxs)(JE.Fragment, {
-        children: [(0, JE.jsx)(oE.b, {
-          role: "heading",
-          "aria-level": 1,
-          children: pE("worldBuilder:loadSchematic")
-        }), (0, JE.jsxs)("div", {
-          className: "SchematicPopupBody",
-          children: [(0, JE.jsx)("h2", {
-            className: "SchematicPopupSubtitle",
-            children: pE("worldBuilder:chooseOneOfYourSchematics")
-          }), (0, JE.jsx)(PE.e, {
-            level: 2,
-            className: "SchematicPopupSchematicListContainer",
-            children: (0, JE.jsx)(UE.b, {
-              schematics: mE,
-              onSchematicPicked: EE => {
-                uE(EE.schematicId), XE()
-              },
-              loading: !1,
-              disableAutoExport: !0
-            })
-          }), (0, JE.jsx)("h2", {
-            className: "SchematicPopupSubtitle",
-            children: pE("worldBuilder:uploadNewSchematic")
-          }), (0, JE.jsx)(TE, {
-            onFilePicked: async EE => {
-              try {
-                await OE(EE)
-              } catch (mE) {
-                console.warn("Schematic upload failed", mE)
-              } finally {
-                XE()
+        t: Gk
+      } = (0, jk.F)(), hk = (0, Rk.useNavigatePreserveSearch)(), {
+        userContext: ck,
+        isUserContextUpdating: Tk
+      } = (0, ek.b)(), Yk = (0, Lk.q)(), [tk, Bk] = (0, Pk.m)(), Nk = (Wk = tk.get(ak), uk.some((kk => kk.scope === Wk)) ? Wk : Ek);
+      var Wk;
+      const Vk = function(kk) {
+          return xk.fb.includes(kk) ? kk : null
+        }(tk.get(wk)),
+        zk = (0, Pk.c)(tk.get(Pk.b)),
+        [Ak, yk] = (0, Qk.useState)(null),
+        [Fk, fk] = (0, Qk.useState)(!1);
+
+      function rk(kk) {
+        Bk((mk => {
+          (0, Pk.f)(mk, ak, kk.scope === Ek ? null : kk.scope), (0, Pk.f)(mk, wk, kk.category), (0, Pk.j)(mk, kk.page)
+        }))
+      }
+      const sk = !Tk && ck.playerHasRank("developer"),
+        km = sk && "allGames" === Nk,
+        mm = sk && "dormantGames" === Nk;
+      (0, Qk.useEffect)((() => {
+        if (Tk) return;
+        let kk = !1;
+        return yk(null), fk(!1), Mk.b.getPublishedGamePreviews(ck, {
+          searchQuery: null,
+          pageNumber: zk,
+          pageSize: Dk,
+          onlyFavouriteGames: !1,
+          onlyOwnedGames: !1,
+          onlyApprovedGames: !1,
+          schematicIdsToExclude: [],
+          gameCategories: null !== Vk ? [Vk] : [],
+          upAndComing: !1,
+          dormantGames: mm,
+          sortByEngagementScore: !0,
+          firstPartyGameNames: km ? Zk.d : void 0,
+          includeOwners: !0
+        }).then((mk => {
+          kk || yk(mk)
+        })).catch((mk => {
+          console.error("Failed to load the studio leaderboard", mk), kk || fk(!0)
+        })), () => {
+          kk = !0
+        }
+      }), [Tk, km, mm, Vk, zk, ck]);
+      const Gm = null !== (kk = null === Ak || void 0 === Ak ? void 0 : Ak.results) && void 0 !== kk ? kk : null,
+        Qm = function(kk, mk, Gk) {
+          const [hk, ck] = (0, Qk.useState)({}), xk = Gk ? (null !== kk && void 0 !== kk ? kk : []).flatMap((kk => "firstPartyGame" === kk.type ? [(0, Jk.f)(kk.gameNameWithVariation, !0)] : [])).join(",") : "", Hk = (0, Qk.useMemo)((() => "" === xk ? [] : xk.split(",")), [xk]);
+          return (0, Qk.useEffect)((() => {
+            if (0 === Hk.length) return void ck({});
+            let kk = !1;
+            return Mk.b.getGamesByAnalyticsIds(mk, Hk).then((mk => {
+              kk || ck(mk)
+            })).catch((kk => {
+              console.error("Failed to load first party discoverability for the studio leaderboard", kk)
+            })), () => {
+              kk = !0
+            }
+          }), [Hk, mk]), hk
+        }(Gm, ck, sk),
+        hm = null !== Gm ? function(kk, mk, Gk, Qk, hk) {
+          return kk.map(((kk, ck) => {
+            var xk;
+            const dk = Qk + ck + 1;
+            if ("customGame" === kk.type) {
+              const mk = kk.preview,
+                Gk = (0, nk.q)(mk) ? mk : null;
+              return {
+                key: mk.schematicId,
+                position: dk,
+                thumbnail: (0, Sk.jsx)(Xk.d, {
+                  game: mk
+                }),
+                name: mk.name,
+                owner: kk.owner,
+                category: mk.gameCategory,
+                ccu: mk.ccu,
+                favourites: mk.favourites,
+                discoverability: Gk,
+                earnings: null !== Gk ? (0, Hk.d)(Gk) : null,
+                url: (0, vk.p)((0, Jk.e)(mk.schematicId))
               }
             }
-          })]
-        })]
-      })
-    }
-    var bE = XE(7992),
-      HE = XE(2306),
-      hE = XE(6828),
-      jE = XE(441);
-
-    function zE(EE) {
-      var mE;
-      let {
-        ownedSchematics: XE,
-        onClose: uE,
-        onChosenEdit: OE,
-        onChosenNew: pE,
-        onChosenDownload: lE
-      } = EE;
-      const {
-        t: DE
-      } = (0, eE.F)(), [qE, CE] = (0, IE.useState)("choose"), [cE, ME] = (0, IE.useState)(null), [AE, TE] = (0, IE.useState)(null);
-      return (0, JE.jsxs)(JE.Fragment, {
-        children: [(0, JE.jsx)(oE.b, {
-          role: "heading",
-          "aria-level": 1,
-          children: DE("worldBuilder:saveSchematic")
-        }), (0, JE.jsxs)("div", {
-          className: "SchematicPopupBody",
-          children: ["choose" === qE && (0, JE.jsxs)(JE.Fragment, {
-            children: [(0, JE.jsx)("h2", {
-              className: "SchematicPopupSubtitle",
-              children: DE("worldBuilder:overwriteOneOfYourSchematics")
-            }), (0, JE.jsx)(PE.e, {
-              level: 2,
-              className: "SchematicPopupSchematicListContainer",
-              children: (0, JE.jsx)(UE.b, {
-                schematics: XE,
-                onSchematicPicked: EE => {
-                  ME(EE.schematicId), TE("existing"), CE("save")
-                },
-                loading: !1,
-                disableAutoExport: !1
-              })
-            }), (0, JE.jsx)("h2", {
-              className: "SchematicPopupSubtitle",
-              children: DE("general:otherOptions")
-            }), (0, JE.jsxs)("div", {
-              className: "OtherOptions",
-              children: [(0, JE.jsx)(LE.o, {
-                className: "ChooseUploadSchematicButton",
-                onClick: () => {
-                  TE("new"), CE("save")
-                },
-                children: DE("worldBuilder:saveAsNewSchematic")
-              }), (0, JE.jsx)(LE.f, {
-                className: "ChooseUploadSchematicButton",
-                onClick: () => {
-                  TE("file"), CE("save")
-                },
-                children: DE("worldBuilder:downloadSchematic")
-              })]
-            })]
-          }), "choose" !== qE && (0, JE.jsx)(QE, {
-            type: AE,
-            ownedSchematics: XE,
-            onSubmit: (EE, mE, XE) => {
-              "file" === AE ? lE(mE, EE) : "new" === AE ? pE(mE, XE, EE) : OE(cE, mE, XE, EE), uE()
-            },
-            onBack: () => {
-              CE("choose")
-            },
-            prepopName: "existing" === AE ? null === (mE = XE.find((EE => EE.schematicId === cE))) || void 0 === mE ? void 0 : mE.name : null
-          })]
-        })]
-      })
-    }
-
-    function QE(EE) {
-      let {
-        type: mE,
-        prepopName: XE,
-        ownedSchematics: uE,
-        onSubmit: OE,
-        onBack: pE
-      } = EE;
-      const {
-        t: lE
-      } = (0, eE.F)(), [UE, DE] = (0, IE.useState)(""), [qE, cE] = (0, IE.useState)(""), [ME, AE] = (0, IE.useState)(null), [PE, oE] = (0, IE.useState)(!0), TE = EE => {
-        var OE;
-        EE = null !== (OE = EE) && void 0 !== OE ? OE : UE;
-        const pE = (0, jE.gb)(EE, "new" === mE || "existing" === mE && EE !== XE);
-        return pE ? (AE(lE(pE.translationKey, pE.params)), !1) : "new" === mE && uE.find((mE => mE.name === EE)) ? (AE(lE("worldBuilder:schematicAlreadyExists")), !1) : (AE(null), !0)
-      };
-      return (0, JE.jsxs)("div", {
-        className: "SaveSchematicWindow",
-        children: [(0, JE.jsx)("h2", {
-          className: "SchematicPopupSubtitle",
-          children: lE("general:name")
-        }), (0, JE.jsx)(HE.e, {
-          className: CE()("SaveSchematicName", {
-            Error: ME
-          }),
-          forcedText: XE,
-          onValueChange: EE => {
-            DE(EE), TE(EE)
-          },
-          placeholderText: lE("worldBuilder:schematicNamePlaceholder"),
-          maxLength: jE._
-        }), (0, JE.jsx)("h2", {
-          className: CE()("SaveSchematicError", {
-            Hidden: !ME
-          }),
-          children: ME
-        }), (0, JE.jsx)("h2", {
-          className: CE()("SchematicPopupSubtitle", {
-            Hidden: "file" === mE
-          }),
-          children: lE("general:description")
-        }), (0, JE.jsx)(HE.e, {
-          className: CE()("SaveSchematicDescription", {
-            Hidden: "file" === mE
-          }),
-          onValueChange: cE,
-          placeholderText: lE("worldBuilder:schematicDescriptionPlaceholder"),
-          maxLength: jE.Y,
-          useTextarea: !0
-        }), (0, JE.jsxs)("div", {
-          className: CE()("SaveSchematicCheckboxContainer", {
-            WarningBorder: "existing" === mE
-          }),
-          children: [(0, JE.jsx)(hE.c, {
-            checked: PE,
-            onChange: EE => {
-              oE(EE.target.checked)
-            },
-            disabled: !1,
-            className: "SaveSchematicCheckbox"
-          }), (0, JE.jsx)("h1", {
-            className: "SchematicPopupSubtitle",
-            children: lE("existing" === mE ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
-          })]
-        }), "existing" === mE && (0, JE.jsx)("div", {
-          className: "SaveSchematicLobbyCodeWarning",
-          children: lE("worldBuilder:lobbyCodeWarning")
-        }), (0, JE.jsxs)("div", {
-          className: "SaveSchematicButtons",
-          children: [(0, JE.jsx)(LE.o, {
-            className: "SaveSchematicButton",
-            onClick: () => {
-              TE() && OE(PE, UE, qE)
-            },
-            children: lE("file" === mE ? "general:download" : "general:save")
-          }), (0, JE.jsx)(LE.P, {
-            className: "SaveSchematicButton",
-            onClick: pE,
-            children: lE("general:cancel")
-          })]
-        })]
-      })
-    }
-    var SE = XE(2032),
-      iE = XE(1580),
-      sE = XE(1448);
-    async function RE(EE) {
-      var mE;
-      let XE;
-      try {
-        const mE = await sE.userContextManager.getCurrentUserContext();
-        XE = await SE.b.makeSocialApiRequest("/social/get-custom-game-live-counts", mE, {
-          schematicId: EE
-        })
-      } catch (pE) {
-        return console.warn("Couldn't count a custom game's players before saving over it", pE), !0
-      }
-      if (!((null === (mE = XE) || void 0 === mE ? void 0 : mE.players) >= 1)) return !0;
-      const uE = function(EE) {
-          let {
-            lobbies: mE,
-            players: XE
-          } = EE;
-          return mE > 1 ? "worldBuilder:gameUpdateRestartsLobbies" : XE > 1 ? "worldBuilder:gameUpdateRestartsOneLobby" : "worldBuilder:gameUpdateRestartsOneLobbyOnePlayer"
-        }(XE),
-        OE = (0, eE.q)(iE.c.get().getCurrentLanguageCode(), uE);
-      return !0 === await cE.NotificationProvider.showPromptPopup({
-        icon: "rocket-launch",
-        title: uE,
-        textOpts: {
-          title: {
-            lobbies: XE.lobbies.toLocaleString(OE),
-            players: XE.players.toLocaleString(OE)
-          }
-        },
-        confirmText: "general:save",
-        cancelText: "general:cancel",
-        tone: "destructive",
-        unlockPointerKey: "gameUpdatePrompt",
-        middleScreenPopupContainerClassName: "GameUpdatePrompt"
-      }).getResult()
-    }
-    var BE = XE(2630),
-      fE = XE(1547),
-      KE = XE(2391),
-      gE = XE(42084);
-    let WE = null;
-
-    function xE(EE) {
-      BE.gameBridge.send("sendChatMessage", {
-        iD: `//export ${EE}`,
-        channelName: null
-      })
-    }
-
-    function NE(EE, mE) {
-      if ("devDownloadJson" !== EE) ! function(EE, mE) {
-        const XE = fE.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, lE.d)().websocketUrl);
-        let DE = !1;
-        const qE = async (EE, mE) => {
-          if (DE) return;
-          DE = !0;
-          const {
-            gameNameWithVariation: uE,
-            lobbyName: OE
-          } = (0, lE.d)(), UE = {
-            gameNameWithVariation: uE,
-            lobbyName: OE
-          };
-          return await (0, sE.postJsonWithMetricsCookiesAndJsonResponse)(`${XE}/schematic/${EE}`, pE.p[EE].toBuffer({
-            ...UE,
-            ...mE
-          }), {
-            retries: 1
-          })
-        };
-        if ("Plugin|WorldBuilder|SaveSchematic" === EE) {
-          let EE = !1;
-          ! function(EE) {
-            let {
-              ownedSchematics: mE,
-              onChosenDownload: XE,
-              onChosenEdit: uE,
-              onChosenNew: OE,
-              onClose: pE
-            } = EE;
-            cE.NotificationProvider.showCustomPopup({
-              body: EE => (0, JE.jsx)(zE, {
-                ownedSchematics: mE,
-                onChosenDownload: XE,
-                onChosenEdit: uE,
-                onChosenNew: OE,
-                onClose: EE
+            const Zk = kk.gameNameWithVariation,
+              jk = (0, Jk.f)(Zk, !0);
+            return {
+              key: Zk,
+              position: dk,
+              thumbnail: (0, Sk.jsx)(Ik.b, {
+                game: Zk
               }),
-              middleScreenPopupClassName: "SchematicPopup",
-              onClose: pE,
-              unlockPointerKey: "schematicSaverPopup"
-            })
-          }({
-            ownedSchematics: mE,
-            onChosenDownload: (EE, mE) => {
-              qE("download-schematic", {
-                name: EE,
-                includeLobbyCode: mE
-              }).then((mE => {
-                let {
-                  buffer: {
-                    data: XE
-                  }
-                } = mE;
-                const OE = uE.qI.from(XE);
-                (0, KE.downloadBlob)(new Blob([OE], {
-                  type: "application/octet-stream"
-                }), `${EE}.bloxdschem`)
-              }))
-            },
-            onClose: () => {
-              if (EE) return;
-              qE("cancel", {})
-            },
-            onChosenEdit: (mE, XE, uE, OE) => {
-              const pE = {
-                schematicId: mE,
-                name: XE,
-                description: uE,
-                includeLobbyCode: OE
-              };
-              EE = !0, RE(mE).then((EE => {
-                if (EE) qE("save-to-profile", pE);
-                else {
-                  qE("cancel", {})
-                }
-              }))
-            },
-            onChosenNew: (EE, mE, XE) => {
-              qE("save-to-profile", {
-                schematicId: null,
-                name: EE,
-                description: mE,
-                includeLobbyCode: XE
-              })
+              name: (0, vk.n)(Zk, hk),
+              owner: null,
+              category: (0, vk.g)(Zk),
+              ccu: (0, Lk.c)(Zk, mk),
+              favourites: null,
+              discoverability: null !== (xk = Gk[jk]) && void 0 !== xk ? xk : null,
+              earnings: null,
+              url: (0, vk.p)(jk)
             }
-          })
-        } else if ("Plugin|WorldBuilder|LoadSchematic" === EE) ! function(EE) {
-          let {
-            ownedSchematics: mE,
-            onChosenFile: XE,
-            onChosenPreset: uE,
-            onClose: OE
-          } = EE;
-          cE.NotificationProvider.showCustomPopup({
-            body: EE => (0, JE.jsx)(yE, {
-              ownedSchematics: mE,
-              onChosenFile: XE,
-              onChosenPreset: uE,
-              onClose: EE
-            }),
-            middleScreenPopupClassName: "SchematicPopup",
-            onClose: OE,
-            unlockPointerKey: "schematicLoaderPopup"
-          })
-        }({
-          ownedSchematics: mE,
-          onChosenFile: async EE => {
-            const mE = uE.qI.from(await EE.arrayBuffer()),
-              {
-                gameNameWithVariation: OE,
-                lobbyName: UE
-              } = (0, lE.d)();
-            await (0, sE.postBinaryWithMetricsCookiesAndCustomResponse)(`${XE}/schematic/upload-schematic`, pE.p["upload-schematic"].toBuffer({
-              gameNameWithVariation: OE,
-              lobbyName: UE,
-              schematic: mE
-            }), {
-              retries: 1
-            }, sE.HttpPayloadType.json)
-          },
-          onChosenPreset: EE => {
-            qE("load-from-profile", {
-              schematicId: EE
-            })
-          },
-          onClose: () => {
-            qE("cancel", {})
-          }
-        });
-        else if ("Plugin|WorldBuilder|ListSchematics" === EE)(0, UE.d)({
-          ownedSchematics: Array.isArray(mE) ? mE : mE.schematics,
-          currentWorldSchematicId: Array.isArray(mE) ? null : mE.currentWorldSchematicId,
-          onClose: () => {
-            qE("cancel", {})
-          }
-        });
-        else if ("Plugin|WorldBuilder|ExportWorld" === EE) {
-          var CE;
-          const EE = null !== (CE = mE.schematic) && void 0 !== CE ? CE : mE;
-          (0, bE.j)({
-            schematic: EE,
-            inSourceWorld: EE.schematicId === mE.currentWorldSchematicId,
-            presetGameCategory: (0, gE.n)(),
-            onClose: () => {
-              qE("cancel", {})
-            }
-          })
-        } else if ("Plugin|WorldBuilder|ConfirmGameUpdate" === EE) {
-          var IE;
-          if (!Array.isArray(mE) || "string" !== typeof mE[0] || "string" !== typeof mE[1]) return;
-          const [EE, XE] = mE;
-          if ((null === (IE = WE) || void 0 === IE ? void 0 : IE.token) === XE) return void(null !== WE.answer && xE(WE.answer));
-          const uE = {
-            token: XE,
-            answer: null
-          };
-          WE = uE, RE(EE).then((EE => {
-            uE.answer = `${EE?OE.r:OE.n}${XE}`, xE(uE.answer)
           }))
-        } else console.error(`Unknown plugin message type ${EE}`)
-      }(EE, mE);
-      else {
-        const EE = JSON.stringify(mE.data, null, 2);
-        (0, KE.downloadBlob)(new Blob([EE], {
-          type: "application/json"
-        }), mE.filename)
-      }
+        }(Gm, Yk, Qm, (zk - 1) * Dk, Gk) : [],
+        cm = !Fk && null === Ak,
+        xm = !cm && !Fk && 0 === hm.length,
+        Hm = null !== (mk = null === Ak || void 0 === Ak ? void 0 : Ak.totalPages) && void 0 !== mk ? mk : 1;
+      return (0, Sk.jsxs)("div", {
+        className: "StudioPage StudioLeaderboard",
+        children: [(0, Sk.jsx)("div", {
+          className: "StudioPageHeader",
+          children: (0, Sk.jsx)("h1", {
+            className: "StudioPageTitle",
+            children: Gk("studio:leaderboard")
+          })
+        }), (0, Sk.jsxs)("div", {
+          className: "StudioLeaderboardBanner",
+          children: [!mm && (0, Sk.jsx)("div", {
+            children: Gk("studio:leaderboardBanner")
+          }), mm && (0, Sk.jsx)("div", {
+            children: Gk("studio:leaderboardDormantBanner")
+          }), (0, Sk.jsx)("div", {
+            children: Gk("studio:leaderboardMetricsBanner", {
+              days: xk.nb
+            })
+          })]
+        }), sk && (0, Sk.jsx)("div", {
+          className: "StudioLeaderboardScopes",
+          children: uk.map((kk => (0, Sk.jsx)(lk.ab, {
+            active: Nk === kk.scope,
+            onClick: () => {
+              rk({
+                scope: kk.scope,
+                category: Vk,
+                page: 1
+              })
+            },
+            children: Gk(kk.title)
+          }, kk.scope)))
+        }), (0, Sk.jsxs)("div", {
+          className: "StudioLeaderboardCategories",
+          children: [(0, Sk.jsx)(lk.ab, {
+            active: null === Vk,
+            onClick: () => {
+              rk({
+                scope: Nk,
+                category: null,
+                page: 1
+              })
+            },
+            children: Gk("studio:leaderboardAllCategories")
+          }), xk.fb.map((kk => (0, Sk.jsx)(lk.ab, {
+            active: Vk === kk,
+            onClick: () => {
+              rk({
+                scope: Nk,
+                category: kk,
+                page: 1
+              })
+            },
+            children: (0, xk.xb)(kk)
+          }, kk)))]
+        }), cm && (0, Sk.jsx)("div", {
+          className: "StudioPageLoader AnimFadeIn",
+          children: (0, Sk.jsx)(Ck.b, {})
+        }), Fk && (0, Sk.jsx)("div", {
+          className: "StudioPageMessage AnimFadeIn",
+          children: Gk("studio:failedToLoadLeaderboard")
+        }), xm && (0, Sk.jsx)("div", {
+          className: "StudioPageMessage AnimFadeIn",
+          children: Gk("studio:leaderboardEmpty")
+        }), !cm && !Fk && !xm && (0, Sk.jsx)("div", {
+          className: "StudioLeaderboardTableScroll AnimFadeIn",
+          children: (0, Sk.jsx)(qk.c, {
+            className: "StudioTable",
+            columns: [{
+              key: "position",
+              header: "#"
+            }, {
+              key: "game",
+              header: Gk("general:game")
+            }, {
+              key: "owner",
+              header: Gk("general:owner")
+            }, ...null === Vk ? [{
+              key: "category",
+              header: Gk("general:category")
+            }] : [], ...sk ? [{
+              key: "engagementScore",
+              header: "engagementScore"
+            }] : [], {
+              key: "playsPerDay",
+              header: Gk("studio:leaderboardPlaysPerDay")
+            }, {
+              key: "sessionLength",
+              header: Gk("studio:leaderboardSessionLength")
+            }, {
+              key: "retention",
+              header: Gk("studio:leaderboardSessionsPerPlayer")
+            }, {
+              key: "earnings",
+              header: Gk("creatorMonetise:earningsPerPlayer_total")
+            }, {
+              key: "favourites",
+              header: Gk("general:favourites")
+            }],
+            rows: hm,
+            getRowKey: kk => kk.key,
+            renderRow: kk => (0, Sk.jsxs)("tr", {
+              onClick: mk => {
+                null === mk.target.closest(`[${gk.d}]`) && hk(kk.url)
+              },
+              children: [(0, Sk.jsx)(Ok, {
+                position: kk.position
+              }), (0, Sk.jsx)("td", {
+                children: (0, Sk.jsx)(Ik.e, {
+                  thumbnail: kk.thumbnail,
+                  name: kk.name,
+                  ccu: mm ? null : kk.ccu
+                })
+              }), (0, Sk.jsxs)("td", {
+                className: "StudioLeaderboardOwner",
+                children: [null === kk.owner && "-", null !== kk.owner && (0, Sk.jsx)(Uk.f, {
+                  playerSocialPreview: kk.owner,
+                  showLocation: !1
+                })]
+              }), null === Vk && (0, Sk.jsx)("td", {
+                children: (0, xk.xb)(kk.category)
+              }), sk && (0, Sk.jsx)(bk, {
+                discoverability: kk.discoverability
+              }), (0, Sk.jsx)(Kk, {
+                discoverability: kk.discoverability
+              }), (0, Sk.jsx)(ik.d, {
+                earnings: kk.earnings
+              }), (0, Sk.jsx)("td", {
+                children: null !== kk.favourites ? (0, dk.x)(kk.favourites) : "-"
+              })]
+            })
+          })
+        }), !Fk && (0, Sk.jsx)(pk.e, {
+          className: "AnimFadeIn",
+          page: zk,
+          totalPages: Hm,
+          onSetPage: kk => {
+            rk({
+              scope: Nk,
+              category: Vk,
+              page: kk
+            })
+          }
+        })]
+      })
     }
   },
-  8105: (EE, mE, XE) => {
-    function uE(EE, mE) {
-      return lE(EE, mE)
+  7921: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => Zk,
+      e: () => dk
+    });
+    var Qk = Gk(434),
+      hk = Gk(1424),
+      ck = Gk(1770),
+      xk = Gk(2005),
+      Hk = Gk(1322);
+
+    function Jk(kk) {
+      let {
+        ccu: mk
+      } = kk;
+      const {
+        t: Gk
+      } = (0, hk.F)(), xk = Gk("studio:liveCcu", {
+        players: (0, Qk.x)(mk)
+      });
+      return (0, Hk.jsx)(ck.h, {
+        tooltipInner: xk,
+        hoverOnly: !0,
+        children: (0, Hk.jsx)("span", {
+          className: "StudioTableThumbnailCcu SmallTextBold",
+          role: "img",
+          "aria-label": xk,
+          children: (0, Qk.x)(mk)
+        })
+      })
     }
 
-    function OE(EE, mE) {
-      return lE(pE(EE), pE(mE))
+    function dk(kk) {
+      let {
+        thumbnail: mk,
+        name: Gk,
+        ccu: Qk = null
+      } = kk;
+      return (0, Hk.jsxs)("div", {
+        className: "StudioTableGameCell",
+        children: [(0, Hk.jsxs)("div", {
+          className: "StudioTableThumbnail",
+          children: [mk, null !== Qk && (0, Hk.jsx)(Jk, {
+            ccu: Qk
+          })]
+        }), (0, Hk.jsx)("span", {
+          className: "StudioTableGameName",
+          children: Gk
+        })]
+      })
     }
 
-    function pE(EE) {
-      var mE, XE, uE, OE, pE;
-      return {
-        textureOverrides: null !== (mE = EE.textureOverrides) && void 0 !== mE ? mE : {},
-        modelOverrides: null !== (XE = EE.modelOverrides) && void 0 !== XE ? XE : {},
-        skyBoxes: null !== (uE = EE.skyBoxes) && void 0 !== uE ? uE : {},
-        customCss: null !== (OE = EE.customCss) && void 0 !== OE ? OE : {
-          fontFaces: [],
-          classStyles: {}
-        },
-        animations: null !== (pE = EE.animations) && void 0 !== pE ? pE : {}
+    function Zk(kk) {
+      let {
+        game: mk
+      } = kk;
+      return (0, Hk.jsx)("img", {
+        className: "StudioTableThumbnailImage",
+        src: (0, xk.k)(mk),
+        alt: ""
+      })
+    }
+  },
+  9672: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => jk,
+      f: () => Zk,
+      g: () => dk
+    });
+    var Qk = Gk(9661),
+      hk = Gk(434),
+      ck = Gk(1424),
+      xk = Gk(4204),
+      Hk = Gk(1770),
+      Jk = Gk(1322);
+
+    function dk(kk) {
+      const mk = (0, Qk.b)(kk);
+      return 0 === mk ? (0, hk.x)(Math.round(kk)) : kk.toLocaleString(void 0, {
+        minimumFractionDigits: mk,
+        maximumFractionDigits: mk
+      })
+    }
+    const Zk = [{
+      id: "superGems",
+      icon: (0, Jk.jsx)(xk.g, {})
+    }, {
+      id: "memberCores",
+      icon: (0, Jk.jsx)(xk.e, {})
+    }];
+
+    function jk(kk) {
+      let {
+        earnings: mk
+      } = kk;
+      const {
+        t: Gk
+      } = (0, ck.F)();
+      return null === mk ? (0, Jk.jsx)("td", {
+        children: "-"
+      }) : (0, Jk.jsxs)("td", {
+        className: "StudioLeaderboardEarnings",
+        children: [(0, Jk.jsx)("div", {
+          className: "StudioLeaderboardEarningsTotal",
+          children: dk(mk.total)
+        }), (0, Jk.jsx)("div", {
+          className: "StudioLeaderboardEarningsParts",
+          children: Zk.map((kk => {
+            let {
+              id: Qk,
+              icon: hk
+            } = kk;
+            const ck = Gk(`creatorMonetise:earningsPerPlayer_${Qk}`),
+              xk = dk(mk[Qk]);
+            return (0, Jk.jsx)(Hk.h, {
+              tooltipInner: ck,
+              hoverOnly: !0,
+              children: (0, Jk.jsxs)("span", {
+                className: "StudioLeaderboardEarningsPart",
+                role: "img",
+                "aria-label": `${ck}: ${xk}`,
+                children: [hk, xk]
+              })
+            }, Qk)
+          }))
+        })]
+      })
+    }
+  },
+  9485: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => Qk
+    });
+    const Qk = {
+      1: Gk(9488),
+      2: Gk(9490),
+      3: Gk(9499)
+    }
+  },
+  7918: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => Hk
+    });
+    var Qk = Gk(68),
+      hk = Gk(1291),
+      ck = Gk.n(hk),
+      xk = Gk(1322);
+
+    function Hk(kk) {
+      let {
+        columns: mk,
+        rows: Gk,
+        getRowKey: hk,
+        renderRow: Hk,
+        className: Jk,
+        style: dk
+      } = kk;
+      return (0, xk.jsxs)("table", {
+        className: ck()("Table", Jk),
+        style: dk,
+        children: [(0, xk.jsx)("thead", {
+          children: (0, xk.jsx)("tr", {
+            children: mk.map((kk => (0, xk.jsx)("th", {
+              children: kk.header
+            }, kk.key)))
+          })
+        }), (0, xk.jsx)("tbody", {
+          children: Gk.map(((kk, mk) => (0, xk.jsx)(Qk.Fragment, {
+            children: Hk(kk, mk)
+          }, hk(kk))))
+        })]
+      })
+    }
+  },
+  9661: (kk, mk, Gk) => {
+    function Qk(kk) {
+      return Math.round(10 * kk) >= 1e3 ? 0 : Math.round(100 * kk) < 100 ? 2 : 1
+    }
+
+    function hk(kk) {
+      const {
+        earningsPerPlayer_total: mk,
+        earningsPerPlayer_superGems: Gk,
+        earningsPerPlayer_memberCores: Qk
+      } = kk;
+      return void 0 === mk || void 0 === Gk || void 0 === Qk ? null : {
+        total: mk,
+        superGems: Gk,
+        memberCores: Qk
       }
     }
-
-    function lE(EE, mE) {
-      if (EE === mE) return !0;
-      if ("object" !== typeof EE || "object" !== typeof mE || null === EE || null === mE || Array.isArray(EE) !== Array.isArray(mE)) return !1;
-      const XE = EE,
-        uE = mE,
-        OE = Object.keys(XE);
-      return OE.length === Object.keys(uE).length && OE.every((EE => Object.prototype.hasOwnProperty.call(uE, EE) && lE(XE[EE], uE[EE])))
-    }
-    XE.d(mE, {
-      c: () => OE,
-      g: () => uE
+    Gk.d(mk, {
+      b: () => Qk,
+      d: () => hk
     })
   },
-  8100: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => lE,
-      h: () => UE
-    });
-    var uE = XE(3007),
-      OE = XE(8105);
-    let pE = null;
-
-    function lE(EE) {
-      pE = {
-        pack: EE.metaData.id === uE.e ? null : EE
-      }
-    }
-
-    function UE(EE) {
-      return !(null === pE || !(0, OE.g)(pE.pack, EE)) && (pE = null, !0)
-    }
+  7901: () => {},
+  9488: kk => {
+    kk.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
+  },
+  9490: kk => {
+    kk.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
+  },
+  9499: kk => {
+    kk.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

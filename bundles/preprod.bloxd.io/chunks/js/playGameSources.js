@@ -1,237 +1,237 @@
 export const id = 63;
 export const ids = [63];
 export const modules = {
-  43917: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => DE,
-      f: () => pE,
-      g: () => OE
+  44364: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => Jk,
+      d: () => ck,
+      f: () => hk
     });
-    const uE = 6e3;
+    const Qk = 6e3;
 
-    function OE(EE, mE) {
-      return [Math.floor(EE[0] / mE) * mE, Math.floor(EE[1] / mE) * mE, Math.floor(EE[2] / mE) * mE]
+    function hk(kk, mk) {
+      return [Math.floor(kk[0] / mk) * mk, Math.floor(kk[1] / mk) * mk, Math.floor(kk[2] / mk) * mk]
     }
 
-    function pE(EE) {
-      const mE = (null !== EE && void 0 !== EE ? EE : "").match(/-?\d+(?:\.\d+)?/g);
-      return mE && mE.length >= 3 ? [Number(mE[0]), Number(mE[1]), Number(mE[2])] : null
+    function ck(kk) {
+      const mk = (null !== kk && void 0 !== kk ? kk : "").match(/-?\d+(?:\.\d+)?/g);
+      return mk && mk.length >= 3 ? [Number(mk[0]), Number(mk[1]), Number(mk[2])] : null
     }
 
-    function lE(EE, mE) {
-      return EE === mE ? String(EE) : `${EE}-${mE}`
+    function xk(kk, mk) {
+      return kk === mk ? String(kk) : `${kk}-${mk}`
     }
 
-    function UE(EE, mE, XE, uE) {
-      const OE = [];
-      let pE = new Map;
-      for (let lE = EE[2]; lE < EE[2] + mE; lE++) {
-        const UE = new Map;
-        let DE = EE[0];
-        for (; DE < EE[0] + mE;) {
-          const OE = uE(DE, XE, lE);
-          let qE = DE;
-          for (; qE + 1 < EE[0] + mE && uE(qE + 1, XE, lE) === OE;) qE++;
-          if (null !== OE) {
-            const EE = `${DE} ${qE} ${OE}`,
-              mE = pE.get(EE);
-            mE ? (mE.z1 = lE, pE.delete(EE), UE.set(EE, mE)) : UE.set(EE, {
-              x0: DE,
-              x1: qE,
-              z0: lE,
-              z1: lE,
-              name: OE
+    function Hk(kk, mk, Gk, Qk) {
+      const hk = [];
+      let ck = new Map;
+      for (let xk = kk[2]; xk < kk[2] + mk; xk++) {
+        const Hk = new Map;
+        let Jk = kk[0];
+        for (; Jk < kk[0] + mk;) {
+          const hk = Qk(Jk, Gk, xk);
+          let dk = Jk;
+          for (; dk + 1 < kk[0] + mk && Qk(dk + 1, Gk, xk) === hk;) dk++;
+          if (null !== hk) {
+            const kk = `${Jk} ${dk} ${hk}`,
+              mk = ck.get(kk);
+            mk ? (mk.z1 = xk, ck.delete(kk), Hk.set(kk, mk)) : Hk.set(kk, {
+              x0: Jk,
+              x1: dk,
+              z0: xk,
+              z1: xk,
+              name: hk
             })
           }
-          DE = qE + 1
+          Jk = dk + 1
         }
-        OE.push(...pE.values()), pE = UE
+        hk.push(...ck.values()), ck = Hk
       }
-      return OE.push(...pE.values()), OE.sort(((EE, mE) => EE.z0 - mE.z0 || EE.x0 - mE.x0)).map((EE => `x${lE(EE.x0,EE.x1)} z${lE(EE.z0,EE.z1)} ${EE.name}`))
+      return hk.push(...ck.values()), hk.sort(((kk, mk) => kk.z0 - mk.z0 || kk.x0 - mk.x0)).map((kk => `x${xk(kk.x0,kk.x1)} z${xk(kk.z0,kk.z1)} ${kk.name}`))
     }
 
-    function DE(EE, mE, XE, OE) {
-      let pE = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : uE;
-      const DE = [EE[0] + mE - 1, EE[1] + mE - 1, EE[2] + mE - 1],
-        qE = null !== OE && OE.every(((mE, XE) => Math.floor(mE) >= EE[XE] && Math.floor(mE) <= DE[XE])),
-        CE = [`The chunk from ${EE.join(" ")} to ${DE.join(" ")}. Each line is one layer (y), with boxes of one block: x from-to, z from-to, then the block. Air is left out.`];
-      null !== OE && CE.push(`The player's feet are at ${OE.map(Math.floor).join(" ")}, ${qE?"in this chunk":"outside this chunk"}.`);
-      const IE = [];
-      for (let uE = EE[1]; uE <= DE[1]; uE++) {
-        const OE = UE(EE, mE, uE, XE).join("; "),
-          pE = IE[IE.length - 1];
-        (null === pE || void 0 === pE ? void 0 : pE.boxes) === OE ? pE.to = uE : IE.push({
-          from: uE,
-          to: uE,
-          boxes: OE
+    function Jk(kk, mk, Gk, hk) {
+      let ck = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Qk;
+      const Jk = [kk[0] + mk - 1, kk[1] + mk - 1, kk[2] + mk - 1],
+        dk = null !== hk && hk.every(((mk, Gk) => Math.floor(mk) >= kk[Gk] && Math.floor(mk) <= Jk[Gk])),
+        Zk = [`The chunk from ${kk.join(" ")} to ${Jk.join(" ")}. Each line is one layer (y), with boxes of one block: x from-to, z from-to, then the block. Air is left out.`];
+      null !== hk && Zk.push(`The player's feet are at ${hk.map(Math.floor).join(" ")}, ${dk?"in this chunk":"outside this chunk"}.`);
+      const jk = [];
+      for (let Qk = kk[1]; Qk <= Jk[1]; Qk++) {
+        const hk = Hk(kk, mk, Qk, Gk).join("; "),
+          ck = jk[jk.length - 1];
+        (null === ck || void 0 === ck ? void 0 : ck.boxes) === hk ? ck.to = Qk : jk.push({
+          from: Qk,
+          to: Qk,
+          boxes: hk
         })
       }
-      const cE = IE.filter((EE => "" !== EE.boxes));
-      0 === cE.length && CE.push("It is all air.");
-      let LE = CE.join("\n").length;
-      for (const uE of cE) {
-        const EE = `y${lE(uE.from,uE.to)}: ${uE.boxes}`;
-        if (LE += EE.length + 1, LE > pE) {
-          CE.push(`Cut short: the layers from y${uE.from} up aren't shown, as there are too many blocks.`);
+      const Mk = jk.filter((kk => "" !== kk.boxes));
+      0 === Mk.length && Zk.push("It is all air.");
+      let nk = Zk.join("\n").length;
+      for (const Qk of Mk) {
+        const kk = `y${xk(Qk.from,Qk.to)}: ${Qk.boxes}`;
+        if (nk += kk.length + 1, nk > ck) {
+          Zk.push(`Cut short: the layers from y${Qk.from} up aren't shown, as there are too many blocks.`);
           break
         }
-        CE.push(EE)
+        Zk.push(kk)
       }
-      return CE.join("\n")
+      return Zk.join("\n")
     }
   },
-  12650: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => OE
+  12876: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => hk
     });
-    var uE = XE(25);
+    var Qk = Gk(19);
 
-    function OE() {
-      return !uE.e.get("isTouchScreen") && null !== document.pointerLockElement
+    function hk() {
+      return !Qk.b.get("isTouchScreen") && null !== document.pointerLockElement
     }
   },
-  42264: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => lE,
-      h: () => pE,
-      i: () => OE
+  42677: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => xk,
+      e: () => ck,
+      i: () => hk
     });
-    const uE = [.25, .5, 1, 2, 4, 8, 16];
+    const Qk = [.25, .5, 1, 2, 4, 8, 16];
 
-    function OE(EE, mE) {
-      const XE = uE;
-      let OE = XE.indexOf(EE);
-      return -1 === OE && (OE = XE.findIndex((mE => mE >= EE)), -1 === OE && (OE = XE.length - 1)), "up" === mE ? XE[Math.min(OE + 1, XE.length - 1)] : XE[Math.max(OE - 1, 0)]
+    function hk(kk, mk) {
+      const Gk = Qk;
+      let hk = Gk.indexOf(kk);
+      return -1 === hk && (hk = Gk.findIndex((mk => mk >= kk)), -1 === hk && (hk = Gk.length - 1)), "up" === mk ? Gk[Math.min(hk + 1, Gk.length - 1)] : Gk[Math.max(hk - 1, 0)]
     }
 
-    function pE(EE) {
-      return EE <= uE[0]
+    function ck(kk) {
+      return kk <= Qk[0]
     }
 
-    function lE(EE) {
-      return EE >= uE[uE.length - 1]
+    function xk(kk) {
+      return kk >= Qk[Qk.length - 1]
     }
   },
-  12553: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => UE,
-      d: () => pE,
-      f: () => lE,
-      i: () => DE
+  12781: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => Hk,
+      g: () => ck,
+      i: () => xk,
+      m: () => Jk
     });
-    var uE = XE(2656);
+    var Qk = Gk(2600);
 
-    function OE() {
-      var EE, mE;
-      return null !== (EE = null === (mE = uE.d.get("_spectatorHud")) || void 0 === mE ? void 0 : mE.watchingId) && void 0 !== EE ? EE : null
+    function hk() {
+      var kk, mk;
+      return null !== (kk = null === (mk = Qk.c.get("_spectatorHud")) || void 0 === mk ? void 0 : mk.watchingId) && void 0 !== kk ? kk : null
     }
 
-    function pE() {
-      return null !== OE()
+    function ck() {
+      return null !== hk()
     }
 
-    function lE(EE) {
+    function xk(kk) {
       return function() {
-        pE() || EE(...arguments)
+        ck() || kk(...arguments)
       }
     }
 
-    function UE(EE, mE) {
-      if (null === EE || void 0 === EE) return !1;
-      const XE = OE();
-      return null === XE ? mE(EE) : `${EE}` === `${XE}`
+    function Hk(kk, mk) {
+      if (null === kk || void 0 === kk) return !1;
+      const Gk = hk();
+      return null === Gk ? mk(kk) : `${kk}` === `${Gk}`
     }
 
-    function DE(EE) {
-      let mE = OE();
-      return uE.d.subscribe("_spectatorHud", (() => {
-        const XE = OE();
-        XE !== mE && (mE = XE, EE(XE))
+    function Jk(kk) {
+      let mk = hk();
+      return Qk.c.subscribe("_spectatorHud", (() => {
+        const Gk = hk();
+        Gk !== mk && (mk = Gk, kk(Gk))
       }))
     }
   },
-  41255: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => UE,
-      f: () => lE
+  41619: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => Hk,
+      e: () => xk
     });
-    var uE = XE(6343);
-    let OE = null,
-      pE = null;
+    var Qk = Gk(6294);
+    let hk = null,
+      ck = null;
 
-    function lE() {
-      return pE ??= XE.e(297).then((() => XE(41107))).then((EE => {
+    function xk() {
+      return ck ??= Gk.e(304).then((() => Gk(41435))).then((kk => {
         let {
-          ITEM_SPRITES: mE,
-          ITEM_SPRITES_WITHOUT_FILE: XE,
-          ITEM_FILES_WITHOUT_SPRITE: pE
-        } = EE;
-        OE = function(EE, mE, XE) {
-          const OE = new Set,
-            pE = (0, uE.p)(mE);
-          let lE = 0;
-          for (const [uE, UE] of EE.entries()) uE === pE[lE] ? lE++ : OE.add(UE);
-          if ("" !== XE)
-            for (const UE of XE.split(uE.m)) OE.add(UE);
-          return OE
-        }(mE.split(uE.m), XE, pE)
-      }), (EE => {
-        throw pE = null, EE
-      })), pE
+          ITEM_SPRITES: mk,
+          ITEM_SPRITES_WITHOUT_FILE: Gk,
+          ITEM_FILES_WITHOUT_SPRITE: ck
+        } = kk;
+        hk = function(kk, mk, Gk) {
+          const hk = new Set,
+            ck = (0, Qk.A)(mk);
+          let xk = 0;
+          for (const [Qk, Hk] of kk.entries()) Qk === ck[xk] ? xk++ : hk.add(Hk);
+          if ("" !== Gk)
+            for (const Hk of Gk.split(Qk.u)) hk.add(Hk);
+          return hk
+        }(mk.split(Qk.u), Gk, ck)
+      }), (kk => {
+        throw ck = null, kk
+      })), ck
     }
 
-    function UE(EE) {
-      var mE, XE;
-      return null !== (mE = null === (XE = OE) || void 0 === XE ? void 0 : XE.has(EE)) && void 0 !== mE && mE
+    function Hk(kk) {
+      var mk, Gk;
+      return null !== (mk = null === (Gk = hk) || void 0 === Gk ? void 0 : Gk.has(kk)) && void 0 !== mk && mk
     }
   },
-  7828: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => TE,
-      f: () => PE
+  7768: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => qk,
+      e: () => gk
     });
-    var uE = XE(1801),
-      OE = XE(33);
-    var pE = XE(460);
-    var lE = XE(756);
-    var UE = XE(4218),
-      DE = XE(7832),
-      qE = XE(7858),
-      CE = XE(7710);
-    class IE {
-      constructor(EE, mE, XE, uE, OE, pE) {
-        this.id = EE, this.type = mE, this.parameters = XE, this.tearDownNotification = uE, this.onDonePromise = OE, this.resolveRequest = pE
+    var Qk = Gk(1689),
+      hk = Gk(27);
+    var ck = Gk(450);
+    var xk = Gk(745);
+    var Hk = Gk(4210),
+      Jk = Gk(7773),
+      dk = Gk(7799),
+      Zk = Gk(7637);
+    class jk {
+      constructor(kk, mk, Gk, Qk, hk, ck) {
+        this.id = kk, this.type = mk, this.parameters = Gk, this.tearDownNotification = Qk, this.onDonePromise = hk, this.resolveRequest = ck
       }
     }
-    const cE = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
-    class LE {
-      constructor(EE, mE, XE, uE, OE, pE) {
-        this.id = EE, this.type = mE, this.parameters = XE, this.resolveRequest = uE, this.onDonePromise = OE, this.tearDownNotification = pE, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
-        const lE = PE[mE];
-        if (!lE) throw console.error(`No QTE implementation registered for type: ${mE}`), new Error(`No QTE implementation registered for type: ${mE}`);
-        this.implementation = new lE(XE, (EE => {
-          this.isCompleted = !0, this.resolveRequest(EE)
+    const Mk = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
+    class nk {
+      constructor(kk, mk, Gk, Qk, hk, ck) {
+        this.id = kk, this.type = mk, this.parameters = Gk, this.resolveRequest = Qk, this.onDonePromise = hk, this.tearDownNotification = ck, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
+        const xk = gk[mk];
+        if (!xk) throw console.error(`No QTE implementation registered for type: ${mk}`), new Error(`No QTE implementation registered for type: ${mk}`);
+        this.implementation = new xk(Gk, (kk => {
+          this.isCompleted = !0, this.resolveRequest(kk)
         }), this.tearDownNotification), this.setupInputHandlers()
       }
       setupInputHandlers() {
-        this.mouseSub = OE.n.subscribe("QTEMouseState", (EE => {
+        this.mouseSub = hk.l.subscribe("QTEMouseState", (kk => {
           let {
-            isDown: mE
-          } = EE;
-          this.isCompleted || this.implementation.handleMouseInput(mE)
-        })), this.stopInputActions = (0, qE.i)((EE => {
-          this.isCompleted || !cE.has(EE.action) && !(0, qE.f)(EE) || this.implementation.handleMouseInput(EE.down)
-        })), this.tickSub = OE.n.subscribe("noaTick", (EE => {
+            isDown: mk
+          } = kk;
+          this.isCompleted || this.implementation.handleMouseInput(mk)
+        })), this.stopInputActions = (0, dk.h)((kk => {
+          this.isCompleted || !Mk.has(kk.action) && !(0, dk.e)(kk) || this.implementation.handleMouseInput(kk.down)
+        })), this.tickSub = hk.l.subscribe("noaTick", (kk => {
           if (this.isCompleted) return;
-          const mE = EE / 1e3;
-          this.implementation.handleTick(mE)
-        })), this.stopShellTicks = (0, DE.x)((() => {
-          this.isCompleted || this.implementation.handleTick(UE.u / 1e3)
+          const mk = kk / 1e3;
+          this.implementation.handleTick(mk)
+        })), this.stopShellTicks = (0, Jk.x)((() => {
+          this.isCompleted || this.implementation.handleTick(Hk.v / 1e3)
         }))
       }
       cleanup() {
-        var EE, mE;
-        this.mouseSub && (OE.n.unsubscribe(this.mouseSub), this.mouseSub = null), null === (EE = this.stopInputActions) || void 0 === EE || EE.call(this), this.stopInputActions = null, null === (mE = this.stopShellTicks) || void 0 === mE || mE.call(this), this.stopShellTicks = null, this.tickSub && (OE.n.unsubscribe(this.tickSub), this.tickSub = null)
+        var kk, mk;
+        this.mouseSub && (hk.l.unsubscribe(this.mouseSub), this.mouseSub = null), null === (kk = this.stopInputActions) || void 0 === kk || kk.call(this), this.stopInputActions = null, null === (mk = this.stopShellTicks) || void 0 === mk || mk.call(this), this.stopShellTicks = null, this.tickSub && (hk.l.unsubscribe(this.tickSub), this.tickSub = null)
       }
       async waitUntilDone() {
         await this.onDonePromise
@@ -243,28 +243,28 @@ export const modules = {
         this.isCompleted = !0, this.cleanup(), this.implementation.tearDown()
       }
     }
-    const ME = new uE.c,
-      eE = new Map;
-    let AE = null;
-    const PE = {
+    const ek = new Qk.c,
+      Xk = new Map;
+    let Uk = null;
+    const gk = {
       progressBar: class {
-        constructor(EE, mE, XE) {
-          var uE, OE, pE, lE;
-          this.resolveRequest = mE, this.tearDownNotification = XE, this.progress = 0, this.nu = void 0, this.Vu = void 0, this.Yu = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
-          const UE = EE;
-          this.nu = null !== (uE = UE.nu) && void 0 !== uE ? uE : .075, this.Vu = null !== (OE = UE.Vu) && void 0 !== OE ? OE : 1, this.progress = null !== (pE = UE.vu) && void 0 !== pE ? pE : 30, this.Yu = null !== (lE = UE.Yu) && void 0 !== lE && lE, this.parameters = UE
+        constructor(kk, mk, Gk) {
+          var Qk, hk, ck, xk;
+          this.resolveRequest = mk, this.tearDownNotification = Gk, this.progress = 0, this.Wh = void 0, this.Vh = void 0, this.zh = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
+          const Hk = kk;
+          this.Wh = null !== (Qk = Hk.Wh) && void 0 !== Qk ? Qk : .075, this.Vh = null !== (hk = Hk.Vh) && void 0 !== hk ? hk : 1, this.progress = null !== (ck = Hk.Nh) && void 0 !== ck ? ck : 30, this.zh = null !== (xk = Hk.zh) && void 0 !== xk && xk, this.parameters = Hk
         }
-        handleMouseInput(EE) {
-          EE && !this.isCompleted && (this.clickCount++, this.progress += this.Vu, this.progress >= 100 && this.complete(!0))
+        handleMouseInput(kk) {
+          kk && !this.isCompleted && (this.clickCount++, this.progress += this.Vh, this.progress >= 100 && this.complete(!0))
         }
         handleTick() {
           if (!this.isCompleted)
-            if (this.progress -= this.nu, this.Yu && this.progress <= 0) this.complete(!1);
+            if (this.progress -= this.Wh, this.zh && this.progress <= 0) this.complete(!1);
             else if (this.progress <= 0) this.progress = 0;
           else if (this.progress >= 100) return void this.complete(!0)
         }
-        complete(EE) {
-          this.isCompleted = !0, this.resolveRequest(EE)
+        complete(kk) {
+          this.isCompleted = !0, this.resolveRequest(kk)
         }
         getState() {
           return {
@@ -282,30 +282,30 @@ export const modules = {
         }
       },
       timedClick: class {
-        constructor(EE, mE, XE) {
-          var uE;
-          this.resolveRequest = mE, this.tearDownNotification = XE, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = EE, this.timeWindowMs = null !== (uE = this.parameters.Zu) && void 0 !== uE ? uE : 3e3, this.startTime = Date.now()
+        constructor(kk, mk, Gk) {
+          var Qk;
+          this.resolveRequest = mk, this.tearDownNotification = Gk, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = kk, this.timeWindowMs = null !== (Qk = this.parameters.Fh) && void 0 !== Qk ? Qk : 3e3, this.startTime = Date.now()
         }
-        handleMouseInput(EE) {
-          if (!EE || this.isCompleted) return;
+        handleMouseInput(kk) {
+          if (!kk || this.isCompleted) return;
           Date.now() - this.startTime <= this.timeWindowMs && this.complete(!0)
         }
         handleTick() {
           if (this.isCompleted) return;
           Date.now() - this.startTime > this.timeWindowMs && this.complete(!1)
         }
-        complete(EE) {
-          this.isCompleted = !0, this.resolveRequest(EE)
+        complete(kk) {
+          this.isCompleted = !0, this.resolveRequest(kk)
         }
         getState() {
-          const EE = Date.now() - this.startTime,
-            mE = Math.max(0, this.timeWindowMs - EE);
+          const kk = Date.now() - this.startTime,
+            mk = Math.max(0, this.timeWindowMs - kk);
           return {
             type: this.type,
             parameters: this.parameters,
             state: {
-              timeRemaining: mE,
-              Zu: this.timeWindowMs
+              timeRemaining: mk,
+              Fh: this.timeWindowMs
             },
             isActive: !0
           }
@@ -315,49 +315,49 @@ export const modules = {
         }
       },
       gravityBar: class {
-        constructor(EE, mE, XE) {
-          var uE;
-          this.resolveRequest = mE, this.tearDownNotification = XE, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
-          const OE = EE;
+        constructor(kk, mk, Gk) {
+          var Qk;
+          this.resolveRequest = mk, this.tearDownNotification = Gk, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
+          const hk = kk;
           this.parameters = {
-            ...OE,
-            EO: pE.c.clamp(OE.EO, .05, 1)
-          }, this.progress = null !== (uE = OE.vu) && void 0 !== uE ? uE : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+            ...hk,
+            kc: ck.d.clamp(hk.kc, .05, 1)
+          }, this.progress = null !== (Qk = hk.Nh) && void 0 !== Qk ? Qk : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
-        handleMouseInput(EE) {
-          this.isMouseDown = EE
+        handleMouseInput(kk) {
+          this.isMouseDown = kk
         }
-        handleTick(EE) {
-          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(EE))
+        handleTick(kk) {
+          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(kk))
         }
         updateMover() {
           this.ticksUntilDirectionChange--, (this.ticksUntilDirectionChange <= 0 || Math.abs(this.moverPosition - this.moverTarget) < .02) && this.pickNewMoverTarget();
-          const EE = Math.sign(this.moverTarget - this.moverPosition);
-          this.moverPosition += EE * this.parameters.mO * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
+          const kk = Math.sign(this.moverTarget - this.moverPosition);
+          this.moverPosition += kk * this.parameters.mc * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
         }
         pickNewMoverTarget() {
           this.moverTarget = Math.random(), this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
         randomNumTicksUntilDirectionChange() {
-          const EE = pE.c.clamp(1 - .7 * this.parameters.XO, 0, 1.4);
-          return Math.floor(60 * EE + 40 * Math.random())
+          const kk = ck.d.clamp(1 - .7 * this.parameters.Gc, 0, 1.4);
+          return Math.floor(60 * kk + 40 * Math.random())
         }
         updateCatchZone() {
-          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.uO : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = pE.c.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
-          const EE = this.parameters.EO / 2,
-            mE = EE,
-            XE = 1 - EE;
-          this.catchZonePosition <= mE ? (this.catchZonePosition = mE, this.catchZoneVelocity = 0) : this.catchZonePosition >= XE && (this.catchZonePosition = XE, this.catchZoneVelocity = 0)
+          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.Qc : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = ck.d.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
+          const kk = this.parameters.kc / 2,
+            mk = kk,
+            Gk = 1 - kk;
+          this.catchZonePosition <= mk ? (this.catchZonePosition = mk, this.catchZoneVelocity = 0) : this.catchZonePosition >= Gk && (this.catchZonePosition = Gk, this.catchZoneVelocity = 0)
         }
         isMoverInCatchZone() {
-          const EE = this.parameters.EO / 2;
-          return this.moverPosition >= this.catchZonePosition - EE && this.moverPosition <= this.catchZonePosition + EE
+          const kk = this.parameters.kc / 2;
+          return this.moverPosition >= this.catchZonePosition - kk && this.moverPosition <= this.catchZonePosition + kk
         }
-        updateProgress(EE) {
-          this.isMoverInCatchZone() ? this.progress += this.parameters.OO * EE : this.progress -= this.parameters.pO * EE, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.Yu && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
+        updateProgress(kk) {
+          this.isMoverInCatchZone() ? this.progress += this.parameters.hc * kk : this.progress -= this.parameters.xc * kk, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.zh && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
         }
-        complete(EE) {
-          this.isCompleted = !0, this.resolveRequest(EE)
+        complete(kk) {
+          this.isCompleted = !0, this.resolveRequest(kk)
         }
         getState() {
           return {
@@ -365,7 +365,7 @@ export const modules = {
             parameters: this.parameters,
             state: {
               catchZonePosition: this.catchZonePosition,
-              EO: this.parameters.EO,
+              kc: this.parameters.kc,
               moverPosition: this.moverPosition,
               progress: this.progress,
               isCatching: this.isMoverInCatchZone()
@@ -378,38 +378,38 @@ export const modules = {
         }
       },
       precisionBar: class {
-        constructor(EE, mE, XE) {
-          var uE, OE, lE, UE, DE;
-          this.resolveRequest = mE, this.tearDownNotification = XE, this.startTime = void 0, this.speed = void 0, this.UO = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
-          const qE = EE;
+        constructor(kk, mk, Gk) {
+          var Qk, hk, xk, Hk, Jk;
+          this.resolveRequest = mk, this.tearDownNotification = Gk, this.startTime = void 0, this.speed = void 0, this.Jc = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
+          const dk = kk;
           this.parameters = {
-            ...qE,
-            speed: null !== (uE = qE.speed) && void 0 !== uE ? uE : .5,
-            UO: pE.c.clamp(qE.UO, .05, 1),
-            label: null !== (OE = qE.label) && void 0 !== OE ? OE : [{
+            ...dk,
+            speed: null !== (Qk = dk.speed) && void 0 !== Qk ? Qk : .5,
+            Jc: ck.d.clamp(dk.Jc, .05, 1),
+            label: null !== (hk = dk.label) && void 0 !== hk ? hk : [{
               str: "Click when the marker is within the green zone."
             }],
-            icon: null !== (lE = qE.icon) && void 0 !== lE ? lE : null,
-            scale: null !== (UE = qE.scale) && void 0 !== UE ? UE : 1,
-            rotation: null !== (DE = qE.rotation) && void 0 !== DE ? DE : 0
-          }, this.speed = this.parameters.speed, this.UO = this.parameters.UO, this.startTime = Date.now()
+            icon: null !== (xk = dk.icon) && void 0 !== xk ? xk : null,
+            scale: null !== (Hk = dk.scale) && void 0 !== Hk ? Hk : 1,
+            rotation: null !== (Jk = dk.rotation) && void 0 !== Jk ? Jk : 0
+          }, this.speed = this.parameters.speed, this.Jc = this.parameters.Jc, this.startTime = Date.now()
         }
-        handleMouseInput(EE) {
-          if (EE) {
+        handleMouseInput(kk) {
+          if (kk) {
             this.updateMarkerPosition();
-            const EE = Math.abs(this.markerPosition - .5) <= this.UO / 2;
-            this.complete(EE)
+            const kk = Math.abs(this.markerPosition - .5) <= this.Jc / 2;
+            this.complete(kk)
           }
         }
         handleTick() {
           this.isCompleted || this.updateMarkerPosition()
         }
         updateMarkerPosition() {
-          const EE = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
-          this.markerPosition = EE <= .5 ? 2 * EE : 2 - 2 * EE
+          const kk = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
+          this.markerPosition = kk <= .5 ? 2 * kk : 2 - 2 * kk
         }
-        complete(EE) {
-          this.isCompleted = !0, this.resolveRequest(EE)
+        complete(kk) {
+          this.isCompleted = !0, this.resolveRequest(kk)
         }
         getState() {
           return this.updateMarkerPosition(), {
@@ -426,29 +426,29 @@ export const modules = {
         }
       },
       rhythmClick: class {
-        constructor(EE, mE, XE) {
-          this.resolveRequest = mE, this.tearDownNotification = XE, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = EE, this.shrinkStartTime = Date.now()
+        constructor(kk, mk, Gk) {
+          this.resolveRequest = mk, this.tearDownNotification = Gk, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = kk, this.shrinkStartTime = Date.now()
         }
-        handleMouseInput(EE) {
-          if (!EE || this.isCompleted) return;
-          const mE = this.getOuterCircleProgress();
-          if (mE <= this.parameters.IO && mE >= -this.parameters.IO) {
-            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.qO) return void this.complete(!0)
+        handleMouseInput(kk) {
+          if (!kk || this.isCompleted) return;
+          const mk = this.getOuterCircleProgress();
+          if (mk <= this.parameters.Mc && mk >= -this.parameters.Mc) {
+            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.Zc) return void this.complete(!0)
           } else this.handleMiss();
           this.shrinkStartTime = Date.now()
         }
         handleMiss() {
-          this.misses++, this.lastClickResult = !1, !(0, lE.H)(this.parameters.cO) && this.misses > this.parameters.cO ? this.complete(!1) : this.shrinkStartTime = Date.now()
+          this.misses++, this.lastClickResult = !1, !(0, xk.F)(this.parameters.nc) && this.misses > this.parameters.nc ? this.complete(!1) : this.shrinkStartTime = Date.now()
         }
         handleTick() {
           if (this.isCompleted) return;
-          this.getOuterCircleProgress() < -this.parameters.IO && this.handleMiss()
+          this.getOuterCircleProgress() < -this.parameters.Mc && this.handleMiss()
         }
         getOuterCircleProgress() {
-          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.CO
+          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.jc
         }
-        complete(EE) {
-          this.isCompleted = !0, this.resolveRequest(EE)
+        complete(kk) {
+          this.isCompleted = !0, this.resolveRequest(kk)
         }
         getState() {
           return {
@@ -457,7 +457,7 @@ export const modules = {
             state: {
               outerCircleProgress: this.getOuterCircleProgress(),
               successes: this.successes,
-              qO: this.parameters.qO,
+              Zc: this.parameters.Zc,
               misses: this.misses,
               lastClickResult: this.lastClickResult
             },
@@ -470,61 +470,61 @@ export const modules = {
       }
     };
 
-    function oE() {
-      (0, CE.j)(UE.A.Qte, AE ? UE.A.Qte : 0), AE ? OE.n.DI("qteStateUpdated", AE.getState()) : OE.n.DI("qteStateUpdated", {
+    function lk() {
+      (0, Zk.j)(Hk.z.Qte, Uk ? Hk.z.Qte : 0), Uk ? hk.l.Ij("qteStateUpdated", Uk.getState()) : hk.l.Ij("qteStateUpdated", {
         type: null,
         typeSpecificParameters: null,
         isActive: !1
       })
     }
-    class JE {
-      constructor(EE, mE) {
-        this.resultPromise = EE, this.tearDownQTE = mE
+    class pk {
+      constructor(kk, mk) {
+        this.resultPromise = kk, this.tearDownQTE = mk
       }
-      static create(EE, mE, XE) {
-        const uE = Promise.race([EE, mE]);
-        return new JE(uE, XE)
+      static create(kk, mk, Gk) {
+        const Qk = Promise.race([kk, mk]);
+        return new pk(Qk, Gk)
       }
       async getResult() {
         return await this.resultPromise
       }
     }
-    class TE {
-      static queueQTE(EE, mE, XE) {
-        let uE, OE;
-        const pE = new Promise((EE => {
-            uE = EE
+    class qk {
+      static queueQTE(kk, mk, Gk) {
+        let Qk, hk;
+        const ck = new Promise((kk => {
+            Qk = kk
           })),
-          lE = new Promise((EE => {
-            OE = () => {
-              EE("qteTornDown")
+          xk = new Promise((kk => {
+            hk = () => {
+              kk("qteTornDown")
             }
           })),
-          UE = Promise.race([pE, lE]).then((() => {})),
-          DE = new IE(EE, mE, XE, OE, UE, uE);
-        return eE.set(EE, DE), ME.enqueue(DE), AE || this.processNextQTE(), JE.create(pE, lE, OE)
+          Hk = Promise.race([ck, xk]).then((() => {})),
+          Jk = new jk(kk, mk, Gk, hk, Hk, Qk);
+        return Xk.set(kk, Jk), ek.enqueue(Jk), Uk || this.processNextQTE(), pk.create(ck, xk, hk)
       }
       static async processNextQTE() {
-        if (AE || ME.isEmpty()) return void(ME.isEmpty() && AE && (AE = null, oE()));
-        const EE = await ME.dequeue();
-        if (!eE.has(EE.id)) return void await this.processNextQTE();
-        eE.delete(EE.id);
-        const mE = new LE(EE.id, EE.type, EE.parameters, EE.resolveRequest, EE.onDonePromise, EE.tearDownNotification);
-        AE = mE, oE();
+        if (Uk || ek.isEmpty()) return void(ek.isEmpty() && Uk && (Uk = null, lk()));
+        const kk = await ek.dequeue();
+        if (!Xk.has(kk.id)) return void await this.processNextQTE();
+        Xk.delete(kk.id);
+        const mk = new nk(kk.id, kk.type, kk.parameters, kk.resolveRequest, kk.onDonePromise, kk.tearDownNotification);
+        Uk = mk, lk();
         try {
-          await mE.waitUntilDone()
-        } catch (XE) {
-          console.error("Error while waiting for QTE to resolve:", XE.stack)
+          await mk.waitUntilDone()
+        } catch (Gk) {
+          console.error("Error while waiting for QTE to resolve:", Gk.stack)
         }
-        AE === mE && (AE.cleanup(), AE = null, oE()), await this.processNextQTE()
+        Uk === mk && (Uk.cleanup(), Uk = null, lk()), await this.processNextQTE()
       }
-      static cancelQTE(EE) {
-        if (AE && AE.id === EE) return AE.tearDown(), AE = null, oE(), void this.processNextQTE();
-        const mE = eE.get(EE);
-        mE && (eE.delete(EE), mE.tearDownNotification())
+      static cancelQTE(kk) {
+        if (Uk && Uk.id === kk) return Uk.tearDown(), Uk = null, lk(), void this.processNextQTE();
+        const mk = Xk.get(kk);
+        mk && (Xk.delete(kk), mk.tearDownNotification())
       }
       static getCurrentState() {
-        return AE ? AE.getState() : {
+        return Uk ? Uk.getState() : {
           type: null,
           parameters: null,
           state: null,
@@ -532,25 +532,25 @@ export const modules = {
         }
       }
       static reset() {
-        AE && (AE.tearDown(), AE = null), eE.forEach(((EE, mE) => {
-          this.cancelQTE(mE)
-        })), ME.emptyQueue(), eE.clear(), oE()
+        Uk && (Uk.tearDown(), Uk = null), Xk.forEach(((kk, mk) => {
+          this.cancelQTE(mk)
+        })), ek.emptyQueue(), Xk.clear(), lk()
       }
     }
   },
-  38544: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => ME,
-      f: () => LE,
-      g: () => CE,
-      j: () => IE,
-      m: () => DE,
-      q: () => qE,
-      s: () => UE
+  44350: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => ek,
+      e: () => nk,
+      f: () => Zk,
+      i: () => jk,
+      m: () => Jk,
+      p: () => dk,
+      s: () => Hk
     });
-    var uE = XE(1726),
-      OE = XE(33);
-    const pE = {
+    var Qk = Gk(1612),
+      hk = Gk(27);
+    const ck = {
       pageDraws: 0,
       modelPageDraws: 0,
       textureMs: 0,
@@ -563,280 +563,280 @@ export const modules = {
       workerStartedMs: -1
     };
 
-    function lE() {
-      return (0, uE.k)("frame")
+    function xk() {
+      return (0, Qk.u)("frame")
     }
 
-    function UE(EE, mE) {
-      if (!lE()) return mE();
-      const XE = performance.now();
+    function Hk(kk, mk) {
+      if (!xk()) return mk();
+      const Gk = performance.now();
       try {
-        return mE()
+        return mk()
       } finally {
-        const mE = performance.now() - XE;
-        pE[EE] += mE, pE.maxMs = Math.max(pE.maxMs, mE)
+        const mk = performance.now() - Gk;
+        ck[kk] += mk, ck.maxMs = Math.max(ck.maxMs, mk)
       }
     }
 
-    function DE(EE) {
-      lE() && (EE ? pE.modelPageDraws++ : pE.pageDraws++)
+    function Jk(kk) {
+      xk() && (kk ? ck.modelPageDraws++ : ck.pageDraws++)
     }
 
-    function qE() {
-      lE() && pE.workerDraws++
+    function dk() {
+      xk() && ck.workerDraws++
     }
 
-    function CE() {
-      lE() && pE.workerAskedMs < 0 && (pE.workerAskedMs = performance.now())
+    function Zk() {
+      xk() && ck.workerAskedMs < 0 && (ck.workerAskedMs = performance.now())
     }
 
-    function IE() {
-      lE() && pE.workerStartedMs < 0 && (pE.workerStartedMs = performance.now())
+    function jk() {
+      xk() && ck.workerStartedMs < 0 && (ck.workerStartedMs = performance.now())
     }
-    let cE = null;
+    let Mk = null;
 
-    function LE() {
-      return cE
+    function nk() {
+      return Mk
     }
 
-    function ME() {
+    function ek() {
       return {
-        ...pE
+        ...ck
       }
     }
-    OE.n.subscribe("gameJoined", (() => {
-      lE() && (pE.maxMs = 0, cE = {
-        atJoin: ME(),
+    hk.l.subscribe("gameJoined", (() => {
+      xk() && (ck.maxMs = 0, Mk = {
+        atJoin: ek(),
         joinedMs: performance.now()
       })
     }))
   },
-  43900: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => SE,
-      e: () => iE,
-      g: () => bE,
-      j: () => TE,
-      n: () => HE
+  44348: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => vk,
+      g: () => Sk,
+      h: () => Rk,
+      i: () => qk,
+      k: () => Pk
     });
-    var uE = XE(831),
-      OE = XE(129);
-    const pE = new(XE(41141).c)(new URL(XE.p + XE.u(2), XE.b), {
+    var Qk = Gk(808),
+      hk = Gk(110);
+    const ck = new(Gk(41477).b)(new URL(Gk.p + Gk.u(2), Gk.b), {
       name: "blockIconWorker",
       type: "module"
     });
-    var lE = XE(1168),
-      UE = XE(2998),
-      DE = XE(38544);
-    const qE = 1e4,
-      CE = 3e4;
-    let IE = null,
-      cE = null,
-      LE = null,
-      ME = !1,
-      eE = 0;
-    const AE = new Map;
-    let PE = null;
-    const oE = new Map,
-      JE = new Map;
+    var xk = Gk(1104),
+      Hk = Gk(3006),
+      Jk = Gk(44350);
+    const dk = 1e4,
+      Zk = 3e4;
+    let jk = null,
+      Mk = null,
+      nk = null,
+      ek = !1,
+      Xk = 0;
+    const Uk = new Map;
+    let gk = null;
+    const lk = new Map,
+      pk = new Map;
 
-    function TE(EE) {
-      const mE = new Promise(((mE, XE) => {
-        const uE = new Image;
-        uE.crossOrigin = "anonymous", uE.fetchPriority = "high", uE.onload = () => {
-          mE(uE)
-        }, uE.onerror = () => {
-          XE(new Error(`A block icon's texture did not load: ${EE.slice(0,100)}`))
-        }, uE.src = EE
+    function qk(kk) {
+      const mk = new Promise(((mk, Gk) => {
+        const Qk = new Image;
+        Qk.crossOrigin = "anonymous", Qk.fetchPriority = "high", Qk.onload = () => {
+          mk(Qk)
+        }, Qk.onerror = () => {
+          Gk(new Error(`A block icon's texture did not load: ${kk.slice(0,100)}`))
+        }, Qk.src = kk
       }));
-      return (0, UE.f)(mE)
+      return (0, Hk.e)(mk)
     }
 
-    function yE(EE) {
-      var mE, XE;
-      ME || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${EE}`), ME = !0, null === (mE = IE) || void 0 === mE || mE.terminate(), IE = null, cE = null, oE.clear(), JE.clear();
-      for (const uE of AE.values()) uE(null);
-      AE.clear(), null === (XE = PE) || void 0 === XE || XE()
+    function Ck(kk) {
+      var mk, Gk;
+      ek || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${kk}`), ek = !0, null === (mk = jk) || void 0 === mk || mk.terminate(), jk = null, Mk = null, lk.clear(), pk.clear();
+      for (const Qk of Uk.values()) Qk(null);
+      Uk.clear(), null === (Gk = gk) || void 0 === Gk || Gk()
     }
 
-    function bE() {
-      return null !== cE
+    function Rk() {
+      return null !== Mk
     }
 
-    function HE() {
-      return (0, DE.g)(), LE ??= async function() {
+    function Pk() {
+      return (0, Jk.f)(), nk ??= async function() {
         if ("undefined" === typeof Worker || "undefined" === typeof OffscreenCanvas || "undefined" === typeof createImageBitmap) return;
-        if ("page" === uE.b.ios_icon_worker_v1 && (0, OE.isWebKit)()) return;
+        if ("page" === Qk.d.ios_icon_worker_v1 && (0, hk.isWebKit)()) return;
         try {
-          IE = await async function() {
-            return await pE.ready(), pE.start()
+          jk = await async function() {
+            return await ck.ready(), ck.start()
           }()
-        } catch (UE) {
-          return void yE(`did not start (${String(UE)})`)
+        } catch (Hk) {
+          return void Ck(`did not start (${String(Hk)})`)
         }
-        let EE = () => {};
-        const mE = new Promise((mE => {
-          EE = mE
+        let kk = () => {};
+        const mk = new Promise((mk => {
+          kk = mk
         }));
-        IE.onmessage = mE => {
+        jk.onmessage = mk => {
           let {
-            data: XE
-          } = mE;
-          if ("started" === XE.type) cE = IE, (0, DE.j)(), EE();
-          else if ("failed" === XE.type) yE(`failed a draw (${XE.message})`);
+            data: Gk
+          } = mk;
+          if ("started" === Gk.type) Mk = jk, (0, Jk.i)(), kk();
+          else if ("failed" === Gk.type) Ck(`failed a draw (${Gk.message})`);
           else {
-            var uE;
-            const EE = AE.get(XE.id);
-            EE && ((0, DE.q)(), EE(XE.url), AE.delete(XE.id)), null === (uE = PE) || void 0 === uE || uE()
+            var Qk;
+            const kk = Uk.get(Gk.id);
+            kk && ((0, Jk.p)(), kk(Gk.url), Uk.delete(Gk.id)), null === (Qk = gk) || void 0 === Qk || Qk()
           }
-        }, IE.onerror = mE => {
-          mE.preventDefault(), yE(`stopped (${mE.message||"its script did not load or run"})`), EE()
+        }, jk.onerror = mk => {
+          mk.preventDefault(), Ck(`stopped (${mk.message||"its script did not load or run"})`), kk()
         };
-        const XE = `did not start in ${CE/1e3} s`;
-        await (0, lE.j)(mE, CE, XE).catch((() => {
-          yE(XE)
+        const Gk = `did not start in ${Zk/1e3} s`;
+        await (0, xk.o)(mk, Zk, Gk).catch((() => {
+          Ck(Gk)
         }))
-      }(), LE
+      }(), nk
     }
 
-    function hE() {
-      if (null !== PE || 0 === AE.size) return;
-      const EE = new Promise((EE => {
-          PE = EE
+    function Lk() {
+      if (null !== gk || 0 === Uk.size) return;
+      const kk = new Promise((kk => {
+          gk = kk
         })),
-        mE = `did not answer in ${qE/1e3} s`;
-      (0, lE.j)(EE, qE, mE).then((() => {
-        PE = null, hE()
+        mk = `did not answer in ${dk/1e3} s`;
+      (0, xk.o)(kk, dk, mk).then((() => {
+        gk = null, Lk()
       }), (() => {
-        PE = null, yE(mE)
+        gk = null, Ck(mk)
       }))
     }
 
-    function jE(EE, mE) {
-      let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      EE.postMessage(mE, XE)
+    function ik(kk, mk) {
+      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      kk.postMessage(mk, Gk)
     }
 
-    function zE(EE, mE, XE, uE) {
-      let OE = mE.get(XE);
-      return void 0 === OE && (OE = uE().then((async mE => {
+    function Ik(kk, mk, Gk, Qk) {
+      let hk = mk.get(Gk);
+      return void 0 === hk && (hk = Qk().then((async mk => {
         let {
-          image: XE,
-          request: uE
-        } = mE;
+          image: Gk,
+          request: Qk
+        } = mk;
         try {
-          const mE = await createImageBitmap(XE);
-          jE(EE, uE(mE), [mE])
-        } catch (OE) {
-          yE(`could not take an image (${String(OE)})`)
+          const mk = await createImageBitmap(Gk);
+          ik(kk, Qk(mk), [mk])
+        } catch (hk) {
+          Ck(`could not take an image (${String(hk)})`)
         }
-      })), OE.catch((() => {
-        mE.get(XE) === OE && mE.delete(XE)
-      })), mE.set(XE, OE)), OE
+      })), hk.catch((() => {
+        mk.get(Gk) === hk && mk.delete(Gk)
+      })), mk.set(Gk, hk)), hk
     }
-    async function QE(EE, mE) {
-      HE();
-      const XE = cE;
-      if (null === XE) return null;
-      if (await EE(XE), cE !== XE) return null;
-      const uE = ++eE;
-      return new Promise((EE => {
-        AE.set(uE, EE), jE(XE, mE(uE)), hE()
+    async function Tk(kk, mk) {
+      Pk();
+      const Gk = Mk;
+      if (null === Gk) return null;
+      if (await kk(Gk), Mk !== Gk) return null;
+      const Qk = ++Xk;
+      return new Promise((kk => {
+        Uk.set(Qk, kk), ik(Gk, mk(Qk)), Lk()
       }))
     }
 
-    function SE(EE, mE, XE) {
-      return QE((mE => Promise.all([EE.top, EE.left, EE.right].map((EE => function(EE, mE) {
-        return zE(EE, oE, mE, (async () => ({
-          image: await TE(mE),
-          request: EE => ({
+    function vk(kk, mk, Gk) {
+      return Tk((mk => Promise.all([kk.top, kk.left, kk.right].map((kk => function(kk, mk) {
+        return Ik(kk, lk, mk, (async () => ({
+          image: await qk(mk),
+          request: kk => ({
             type: "texture",
-            url: mE,
-            bitmap: EE
+            url: mk,
+            bitmap: kk
           })
         })))
-      }(mE, EE))))), (uE => ({
+      }(mk, kk))))), (Qk => ({
         type: "draw",
-        id: uE,
-        ...EE,
-        size: mE,
-        outlineWidth: XE
+        id: Qk,
+        ...kk,
+        size: mk,
+        outlineWidth: Gk
       })))
     }
 
-    function iE(EE, mE, XE, uE) {
-      return QE((XE => function(EE, mE, XE) {
-        return zE(EE, JE, mE, (async () => {
+    function Sk(kk, mk, Gk, Qk) {
+      return Tk((Gk => function(kk, mk, Gk) {
+        return Ik(kk, pk, mk, (async () => {
           const {
-            texture: EE,
-            ...uE
-          } = await XE();
+            texture: kk,
+            ...Qk
+          } = await Gk();
           return {
-            image: await TE(EE),
-            request: EE => ({
+            image: await qk(kk),
+            request: kk => ({
               type: "model",
-              name: mE,
-              bitmap: EE,
-              geometry: uE
+              name: mk,
+              bitmap: kk,
+              geometry: Qk
             })
           }
         }))
-      }(XE, EE, mE)), (mE => ({
+      }(Gk, kk, mk)), (mk => ({
         type: "drawModel",
-        id: mE,
-        name: EE,
-        size: XE,
-        outlineWidth: uE
+        id: mk,
+        name: kk,
+        size: Gk,
+        outlineWidth: Qk
       })))
     }
   },
-  12535: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => OE
+  12772: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => hk
     });
-    var uE = XE(1588);
+    var Qk = Gk(1484);
 
-    function OE(EE, mE) {
-      var XE, OE;
+    function hk(kk, mk) {
+      var Gk, hk;
       try {
-        const XE = (0, uE.d)();
-        if ("function" === typeof XE) {
-          const uE = new XE(EE, mE);
-          if (uE.type === EE) return uE
+        const Gk = (0, Qk.e)();
+        if ("function" === typeof Gk) {
+          const Qk = new Gk(kk, mk);
+          if (Qk.type === kk) return Qk
         }
       } catch {}
-      const pE = document.createEvent("Event");
-      return pE.initEvent(EE, null !== (XE = null === mE || void 0 === mE ? void 0 : mE.bubbles) && void 0 !== XE && XE, null !== (OE = null === mE || void 0 === mE ? void 0 : mE.cancelable) && void 0 !== OE && OE), pE
+      const ck = document.createEvent("Event");
+      return ck.initEvent(kk, null !== (Gk = null === mk || void 0 === mk ? void 0 : mk.bubbles) && void 0 !== Gk && Gk, null !== (hk = null === mk || void 0 === mk ? void 0 : mk.cancelable) && void 0 !== hk && hk), ck
     }
   },
-  43872: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      attachPlayGameSources: () => zO,
-      playGameSources: () => jO
+  44313: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      attachPlayGameSources: () => Ih,
+      playGameSources: () => ih
     });
-    var uE = XE(2630),
-      OE = XE(42423),
-      pE = XE(7832),
-      lE = XE(41428),
-      UE = XE(43856),
-      DE = XE(4260),
-      qE = XE(2656);
+    var Qk = Gk(2579),
+      hk = Gk(42860),
+      ck = Gk(7773),
+      xk = Gk(41787),
+      Hk = Gk(44289),
+      Jk = Gk(4260),
+      dk = Gk(2600);
 
-    function CE(EE) {
-      return (0, DE.e)(qE.d.get("_spectatorHud"), EE, qE.d.get(EE))
+    function Zk(kk) {
+      return (0, Jk.d)(dk.c.get("_spectatorHud"), kk, dk.c.get(kk))
     }
-    var IE = XE(33),
-      cE = XE(2669);
-    const LE = (0, cE.i)((function() {
-        var EE, mE, XE, uE;
+    var jk = Gk(27),
+      Mk = Gk(2612);
+    const nk = (0, Mk.l)((function() {
+        var kk, mk, Gk, Qk;
         return {
-          health: null !== (EE = CE("_health")) && void 0 !== EE ? EE : null,
-          maxHealth: null !== (mE = CE("_totalMaxHealth")) && void 0 !== mE ? mE : null,
-          shield: null !== (XE = CE("_shield")) && void 0 !== XE ? XE : null,
-          maxShield: null !== (uE = CE("maxShield")) && void 0 !== uE ? uE : null
+          health: null !== (kk = Zk("_health")) && void 0 !== kk ? kk : null,
+          maxHealth: null !== (mk = Zk("_totalMaxHealth")) && void 0 !== mk ? mk : null,
+          shield: null !== (Gk = Zk("_shield")) && void 0 !== Gk ? Gk : null,
+          maxShield: null !== (Qk = Zk("maxShield")) && void 0 !== Qk ? Qk : null
         }
-      }), [], (0, cE.f)("_health", "_totalMaxHealth", "_shield", "maxShield", "_spectatorHud")),
-      ME = [{
+      }), [], (0, Mk.k)("_health", "_totalMaxHealth", "_shield", "maxShield", "_spectatorHud")),
+      ek = [{
         canFly: !1,
         flying: !1
       }, {
@@ -850,291 +850,291 @@ export const modules = {
         flying: !0
       }];
 
-    function eE(EE, mE) {
-      return ME[(EE ? 2 : 0) + (mE ? 1 : 0)]
+    function Xk(kk, mk) {
+      return ek[(kk ? 2 : 0) + (mk ? 1 : 0)]
     }
-    const AE = (0, cE.i)((function() {
-      var EE;
-      return null !== (EE = CE("_aura")) && void 0 !== EE ? EE : null
-    }), [], (0, cE.f)("_aura", "_spectatorHud"));
-    const PE = (0, cE.c)("chatRemoved");
-    class oE {
+    const Uk = (0, Mk.l)((function() {
+      var kk;
+      return null !== (kk = Zk("_aura")) && void 0 !== kk ? kk : null
+    }), [], (0, Mk.k)("_aura", "_spectatorHud"));
+    const gk = (0, Mk.d)("chatRemoved");
+    class lk {
       constructor() {
         this.shown = null, this.needed = null, this.neededSince = 0
       }
-      update(EE) {
-        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const XE = this.shown;
-        return EE !== this.needed && (this.needed = EE, this.neededSince = mE, null === EE && (this.shown = null)), this.shown !== this.needed && mE - this.neededSince > 200 && (this.shown = this.needed), this.shown !== XE
+      update(kk) {
+        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const Gk = this.shown;
+        return kk !== this.needed && (this.needed = kk, this.neededSince = mk, null === kk && (this.shown = null)), this.shown !== this.needed && mk - this.neededSince > 200 && (this.shown = this.needed), this.shown !== Gk
       }
     }
 
-    function JE(EE) {
+    function pk(kk) {
       return [{
-        translationKey: `touchKeys:${EE}`
+        translationKey: `touchKeys:${kk}`
       }]
     }
-    const TE = {
-      open: JE("open"),
-      close: JE("close"),
-      milk: JE("milk"),
-      shear: JE("shear"),
-      tame: JE("tame"),
-      feed: JE("feed"),
-      ride: JE("ride")
+    const qk = {
+      open: pk("open"),
+      close: pk("close"),
+      milk: pk("milk"),
+      shear: pk("shear"),
+      tame: pk("tame"),
+      feed: pk("feed"),
+      ride: pk("ride")
     };
-    var yE = XE(7849),
-      bE = XE(7843),
-      HE = XE(43559),
-      hE = XE(43584),
-      jE = XE(43876),
-      zE = XE(43571);
-    (0, zE.o)(yE.Fc.Chat, (EE => {
-      if (EE.payloadKind !== bE.xc.Msgpack) return;
-      const mE = function(EE) {
-        if (null === EE || "object" !== typeof EE || !("content" in EE)) return null;
+    var Ck = Gk(7791),
+      Rk = Gk(7786),
+      Pk = Gk(44004),
+      Lk = Gk(44026),
+      ik = Gk(44317),
+      Ik = Gk(44010);
+    (0, Ik.p)(Ck.rc.Chat, (kk => {
+      if (kk.payloadKind !== Rk.Dc.Msgpack) return;
+      const mk = function(kk) {
+        if (null === kk || "object" !== typeof kk || !("content" in kk)) return null;
         const {
-          chatMsgId: mE,
-          worldCodeLineId: XE,
-          content: uE,
-          chatterEId: OE,
-          chatterObjectsToReplay: pE,
-          worldCodeOutput: lE
-        } = EE;
+          chatMsgId: mk,
+          worldCodeLineId: Gk,
+          content: Qk,
+          chatterEId: hk,
+          chatterObjectsToReplay: ck,
+          worldCodeOutput: xk
+        } = kk;
         return {
-          serverChatMsgId: null !== mE && void 0 !== mE ? mE : void 0,
-          worldCodeLineId: null !== XE && void 0 !== XE ? XE : void 0,
-          content: uE,
-          chatterEId: void 0 === OE || null === OE ? void 0 : String(OE),
-          chatterObjectsToReplay: pE,
-          worldCodeOutput: null !== lE && void 0 !== lE ? lE : void 0
+          serverChatMsgId: null !== mk && void 0 !== mk ? mk : void 0,
+          worldCodeLineId: null !== Gk && void 0 !== Gk ? Gk : void 0,
+          content: Qk,
+          chatterEId: void 0 === hk || null === hk ? void 0 : String(hk),
+          chatterObjectsToReplay: ck,
+          worldCodeOutput: null !== xk && void 0 !== xk ? xk : void 0
         }
-      }((0, HE.e)(EE.payload));
-      null !== mE && IE.n.DI("chat", mE, !0)
-    })), (0, zE.o)(yE.Fc.ChatRemoved, (EE => {
-      if (EE.payloadKind === bE.xc.Msgpack) {
+      }((0, Pk.e)(kk.payload));
+      null !== mk && jk.l.Ij("chat", mk, !0)
+    })), (0, Ik.p)(Ck.rc.ChatRemoved, (kk => {
+      if (kk.payloadKind === Rk.Dc.Msgpack) {
         const {
-          chatMsgId: mE
-        } = (0, HE.e)(EE.payload);
-        IE.n.DI("chatRemoved", mE, !0)
+          chatMsgId: mk
+        } = (0, Pk.e)(kk.payload);
+        jk.l.Ij("chatRemoved", mk, !0)
       }
     }));
-    const QE = {
-      chatReceived: (SE = function(EE) {
-        var mE, XE, uE;
+    const Tk = {
+      chatReceived: (vk = function(kk) {
+        var mk, Gk, Qk;
         return {
-          id: EE,
-          name: null !== (mE = jE.h.getName(EE)) && void 0 !== mE ? mE : null,
-          local: (0, hE.d)() === EE,
-          profileEffect: null !== (XE = null === (uE = (0, jE.l)(EE)) || void 0 === uE ? void 0 : uE.profileEffect) && void 0 !== XE ? XE : null
+          id: kk,
+          name: null !== (mk = ik.h.getName(kk)) && void 0 !== mk ? mk : null,
+          local: (0, Lk.e)() === kk,
+          profileEffect: null !== (Gk = null === (Qk = (0, ik.i)(kk)) || void 0 === Qk ? void 0 : Qk.profileEffect) && void 0 !== Gk ? Gk : null
         }
       }, {
-        watch: EE => (0, IE.q)("chat", (mE => {
+        watch: kk => (0, jk.n)("chat", (mk => {
           let {
-            serverChatMsgId: XE,
-            worldCodeLineId: uE,
-            content: OE,
-            chatterEId: pE,
-            chatterObjectsToReplay: lE,
-            worldCodeOutput: UE
-          } = mE;
-          null !== UE && void 0 !== UE && UE.consoleOnly || EE({
-            serverChatMsgId: null !== XE && void 0 !== XE ? XE : null,
-            worldCodeLineId: null !== uE && void 0 !== uE ? uE : null,
-            content: OE,
-            author: pE ? SE(pE) : null,
-            hiddenFromReplay: !0 === lE
+            serverChatMsgId: Gk,
+            worldCodeLineId: Qk,
+            content: hk,
+            chatterEId: ck,
+            chatterObjectsToReplay: xk,
+            worldCodeOutput: Hk
+          } = mk;
+          null !== Hk && void 0 !== Hk && Hk.consoleOnly || kk({
+            serverChatMsgId: null !== Gk && void 0 !== Gk ? Gk : null,
+            worldCodeLineId: null !== Qk && void 0 !== Qk ? Qk : null,
+            content: hk,
+            author: ck ? vk(ck) : null,
+            hiddenFromReplay: !0 === xk
           })
         }))
       }),
-      chatRemoved: PE
+      chatRemoved: gk
     };
-    var SE;
-    const iE = {
-      sendChatMessage(EE) {
-        var mE, XE;
+    var vk;
+    const Sk = {
+      sendChatMessage(kk) {
+        var mk, Gk;
         let {
-          iD: uE,
-          channelName: OE
-        } = EE;
-        return null !== (mE = null === (XE = (0, lE.f)()) || void 0 === XE ? void 0 : XE.clientApi.sendChat(uE, OE)) && void 0 !== mE && mE
+          ej: Qk,
+          channelName: hk
+        } = kk;
+        return null !== (mk = null === (Gk = (0, xk.i)()) || void 0 === Gk ? void 0 : Gk.clientApi.sendChat(Qk, hk)) && void 0 !== mk && mk
       }
     };
-    var sE = XE(939),
-      RE = XE(43524),
-      BE = XE(2595);
-    const fE = [0, 0, 0],
-      KE = {
-        codeBlockClickable(EE) {
-          var mE;
-          const XE = (0, lE.f)();
-          if (null === XE || void 0 === XE || !XE.isSessionLive) return !1;
-          const uE = XE.api;
-          if (0 !== (RE.s.playerFlags(uE.apiView, 0) & RE.Qd.Crouching)) return !1;
-          const OE = uE.queries.directorEntity(uE.localId) >= RE.pb.BYTES ? uE.memoryData(uE.scratch(), RE.pb.BYTES, 8, "the local player's DirectorEntity") : null;
-          if (null === OE) return !1;
-          for (let pE = 0; pE < 3; pE++) fE[pE] = RE.pb.feet(OE, 0, pE);
-          return fE[1] += RE.pb.eyeHeight(OE, 0),
-            function(EE, mE, XE) {
-              return (0, BE.m)(EE, mE) < XE
-            }(fE, EE, null !== (mE = qE.d.get("blockReach")) && void 0 !== mE ? mE : sE.f.sL)
+    var uk = Gk(906),
+      Dk = Gk(43969),
+      ak = Gk(2542);
+    const wk = [0, 0, 0],
+      Ek = {
+        codeBlockClickable(kk) {
+          var mk;
+          const Gk = (0, xk.i)();
+          if (null === Gk || void 0 === Gk || !Gk.isSessionLive) return !1;
+          const Qk = Gk.api;
+          if (0 !== (Dk.r.playerFlags(Qk.apiView, 0) & Dk.Dd.Crouching)) return !1;
+          const hk = Qk.queries.directorEntity(Qk.localId) >= Dk.vb.BYTES ? Qk.memoryData(Qk.scratch(), Dk.vb.BYTES, 8, "the local player's DirectorEntity") : null;
+          if (null === hk) return !1;
+          for (let ck = 0; ck < 3; ck++) wk[ck] = Dk.vb.feet(hk, 0, ck);
+          return wk[1] += Dk.vb.eyeHeight(hk, 0),
+            function(kk, mk, Gk) {
+              return (0, ak.k)(kk, mk) < Gk
+            }(wk, kk, null !== (mk = dk.c.get("blockReach")) && void 0 !== mk ? mk : uk.f.Me)
         }
       },
-      gE = {
-        clickCodeBlock(EE) {
-          var mE;
-          null === (mE = (0, lE.f)()) || void 0 === mE || mE.clickCodeBlock(EE)
+      Yk = {
+        clickCodeBlock(kk) {
+          var mk;
+          null === (mk = (0, xk.i)()) || void 0 === mk || mk.clickCodeBlock(kk)
         }
       };
-    var WE = XE(43540),
-      xE = XE(43883),
-      NE = XE(769);
-    const FE = ["description", "label"];
-    var wE = XE(7828),
-      GE = XE(43546),
-      vE = XE(43536),
-      nE = XE(43553);
+    var Ok = Gk(43981),
+      Kk = Gk(44323),
+      bk = Gk(757);
+    const tk = ["description", "label"];
+    var Bk = Gk(7768),
+      Nk = Gk(43995),
+      Wk = Gk(43975),
+      Vk = Gk(44002);
 
-    function VE(EE) {
-      if (null === EE) return null;
-      const mE = [];
-      for (const XE of EE) {
-        const EE = Object.keys(XE)[0];
-        if ("xE" === EE) {
+    function zk(kk) {
+      if (null === kk) return null;
+      const mk = [];
+      for (const Gk of kk) {
+        const kk = Object.keys(Gk)[0];
+        if ("CQ" === kk) {
           const {
-            str: EE,
-            style: uE,
-            clickableUrl: OE
-          } = XE.xE, pE = Object.keys(EE)[0], lE = EE[pE];
-          "string" !== pE && "styledEntityName" !== pE && "styledTranslatedText" !== pE || mE.push({
-            str: lE,
-            style: uE,
-            clickableUrl: OE
+            str: kk,
+            style: Qk,
+            clickableUrl: hk
+          } = Gk.CQ, ck = Object.keys(kk)[0], xk = kk[ck];
+          "string" !== ck && "styledEntityName" !== ck && "styledTranslatedText" !== ck || mk.push({
+            str: xk,
+            style: Qk,
+            clickableUrl: hk
           })
-        } else mE.push(XE[EE])
+        } else mk.push(Gk[kk])
       }
-      return mE
+      return mk
     }
-    const YE = {
-      screenPos(EE) {
-        var mE, XE;
-        return null !== (mE = null === (XE = (0, lE.f)()) || void 0 === XE ? void 0 : XE.renderFrame.projectWorldPosToScreenPos(EE)) && void 0 !== mE ? mE : {
+    const Ak = {
+      screenPos(kk) {
+        var mk, Gk;
+        return null !== (mk = null === (Gk = (0, xk.i)()) || void 0 === Gk ? void 0 : Gk.renderFrame.projectWorldPosToScreenPos(kk)) && void 0 !== mk ? mk : {
           x: 0,
           y: 0
         }
       }
     };
-    let kE = !1;
+    let yk = !1;
 
-    function rE() {
-      kE || (kE = !0, (0, zE.o)(yE.Fc.ProgressBarUpdate, (EE => {
-        const mE = (0, nE.g)(EE);
-        (0, nE.b)(mE) && IE.n.DI("progressBarUpdate", mE, !0)
-      })), (0, zE.o)(GE.y, (EE => {
-        const mE = (0, nE.f)(GE.y, EE);
-        mE && IE.n.DI("middleScreenBarInitiate", {
-          duration: mE.dE,
-          aE: mE.aE,
-          horizBarRemOffset: mE.tE
+    function Fk() {
+      yk || (yk = !0, (0, Ik.p)(Ck.rc.ProgressBarUpdate, (kk => {
+        const mk = (0, Vk.h)(kk);
+        (0, Vk.b)(mk) && jk.l.Ij("progressBarUpdate", mk, !0)
+      })), (0, Ik.p)(Nk.v, (kk => {
+        const mk = (0, Vk.d)(Nk.v, kk);
+        mk && jk.l.Ij("middleScreenBarInitiate", {
+          duration: mk.iQ,
+          IQ: mk.IQ,
+          horizBarRemOffset: mk.TQ
         }, !0)
-      })), (0, zE.o)(yE.Fc.RemoveMiddleScreenBar, (() => {
-        IE.n.DI("middleScreenBarRemove")
-      })), (0, zE.o)(GE.gb, (EE => {
-        const mE = (0, nE.f)(GE.gb, EE);
-        if (mE) {
-          var XE;
-          const EE = mE.Mp ? null === (XE = (0, lE.f)()) || void 0 === XE ? void 0 : XE.renderFrame.projectDirectionToScreenPos(mE.Mp) : void 0;
-          IE.n.DI("sendHitmarker", {
-            Lp: mE.Lp,
-            screenPos: EE
+      })), (0, Ik.p)(Ck.rc.RemoveMiddleScreenBar, (() => {
+        jk.l.Ij("middleScreenBarRemove")
+      })), (0, Ik.p)(Nk.Y, (kk => {
+        const mk = (0, Vk.d)(Nk.Y, kk);
+        if (mk) {
+          var Gk;
+          const kk = mk.Tm ? null === (Gk = (0, xk.i)()) || void 0 === Gk ? void 0 : Gk.renderFrame.projectDirectionToScreenPos(mk.Tm) : void 0;
+          jk.l.Ij("sendHitmarker", {
+            Im: mk.Im,
+            screenPos: kk
           }, !0)
         }
-      })), (0, zE.o)(GE.lb, (EE => {
-        const mE = (0, nE.f)(GE.lb, EE);
-        if (mE) {
+      })), (0, Ik.p)(Nk.ab, (kk => {
+        const mk = (0, Vk.d)(Nk.ab, kk);
+        if (mk) {
           const {
-            id: EE,
-            position: XE,
-            style: uE,
-            np: OE,
-            Yp: pE
-          } = mE;
-          IE.n.DI("setDirectionArrow", {
-            id: EE,
-            position: XE,
-            style: uE,
-            text: VE(OE),
-            Yp: pE
+            id: kk,
+            position: Gk,
+            style: Qk,
+            qQ: hk,
+            LQ: ck
+          } = mk;
+          jk.l.Ij("setDirectionArrow", {
+            id: kk,
+            position: Gk,
+            style: Qk,
+            text: zk(hk),
+            LQ: ck
           }, !0)
         }
-      })), (0, zE.o)(GE.e, (EE => {
-        const mE = (0, nE.f)(GE.e, EE);
-        mE && IE.n.DI("clearDirectionArrow", {
-          id: mE.id
+      })), (0, Ik.p)(Nk.g, (kk => {
+        const mk = (0, Vk.d)(Nk.g, kk);
+        mk && jk.l.Ij("clearDirectionArrow", {
+          id: mk.id
         }, !0)
-      })), (0, zE.o)(GE.q, (EE => {
-        const mE = (0, nE.f)(GE.q, EE);
-        mE && IE.n.DI("flyingMiddleMessage", {
-          content: VE(mE.WE),
-          FE: mE.FE,
-          wE: mE.wE
+      })), (0, Ik.p)(Nk.n, (kk => {
+        const mk = (0, Vk.d)(Nk.n, kk);
+        mk && jk.l.Ij("flyingMiddleMessage", {
+          content: zk(mk.Cc),
+          oc: mk.oc,
+          Rc: mk.Rc
         }, !0)
-      })), (0, zE.o)(yE.Fc.WorldVariation, (EE => {
-        const mE = (0, nE.g)(EE);
-        if ("string" === typeof mE) {
-          const EE = mE === NE.e ? null : {
-            message: `Currently loaded as variation: ${mE}`,
+      })), (0, Ik.p)(Ck.rc.WorldVariation, (kk => {
+        const mk = (0, Vk.h)(kk);
+        if ("string" === typeof mk) {
+          const kk = mk === bk.g ? null : {
+            message: `Currently loaded as variation: ${mk}`,
             type: "Warning"
           };
-          IE.n.DI("showPermanentBottomMessage", EE, !0)
+          jk.l.Ij("showPermanentBottomMessage", kk, !0)
         }
-      })), (0, zE.o)(GE.K, (EE => {
-        const mE = (0, nE.f)(GE.K, EE);
-        mE && function(EE, mE) {
+      })), (0, Ik.p)(Nk.H, (kk => {
+        const mk = (0, Vk.d)(Nk.H, kk);
+        mk && function(kk, mk) {
           const {
-            type: XE,
-            params: uE
-          } = function(EE) {
-            const mE = EE.type;
+            type: Gk,
+            params: Qk
+          } = function(kk) {
+            const mk = kk.type;
             return {
-              type: mE,
-              params: EE[mE]
+              type: mk,
+              params: kk[mk]
             }
-          }(mE), OE = {
-            ...uE
+          }(mk), hk = {
+            ...Qk
           };
-          for (const pE of FE) OE[pE] && (OE[pE] = VE(OE[pE]));
-          wE.b.queueQTE(EE, XE, OE).getResult().then((mE => {
-            var XE;
-            "boolean" === typeof mE && (null === (XE = (0, lE.f)()) || void 0 === XE || XE.send(vE.d.QteResponse, {
-              qteId: EE,
-              qteResponse: mE
+          for (const ck of tk) hk[ck] && (hk[ck] = zk(hk[ck]));
+          Bk.c.queueQTE(kk, Gk, hk).getResult().then((mk => {
+            var Gk;
+            "boolean" === typeof mk && (null === (Gk = (0, xk.i)()) || void 0 === Gk || Gk.send(Wk.b.QteResponse, {
+              qteId: kk,
+              qteResponse: mk
             }))
           }))
-        }(mE.id, mE.xu)
-      })), (0, zE.o)(GE.Z, (EE => {
-        const mE = (0, nE.f)(GE.Z, EE);
-        "number" === typeof mE && wE.b.cancelQTE(mE)
-      })), (0, zE.g)((() => {
-        wE.b.reset()
-      })), (0, zE.k)((() => {
-        wE.b.reset()
-      })), (0, zE.o)(yE.Fc.EditItemCraftingRecipes, (EE => {
-        const mE = (0, nE.g)(EE);
-        (0, nE.b)(mE) && IE.n.DI("craftingRecipesEdited", {
-          itemName: mE.craftingRecipeItemName,
-          recipesForItem: mE.recipesForItem
+        }(mk.id, mk.Oh)
+      })), (0, Ik.p)(Nk.Q, (kk => {
+        const mk = (0, Vk.d)(Nk.Q, kk);
+        "number" === typeof mk && Bk.c.cancelQTE(mk)
+      })), (0, Ik.h)((() => {
+        Bk.c.reset()
+      })), (0, Ik.l)((() => {
+        Bk.c.reset()
+      })), (0, Ik.p)(Ck.rc.EditItemCraftingRecipes, (kk => {
+        const mk = (0, Vk.h)(kk);
+        (0, Vk.b)(mk) && jk.l.Ij("craftingRecipesEdited", {
+          itemName: mk.craftingRecipeItemName,
+          recipesForItem: mk.recipesForItem
         })
-      })), (0, zE.o)(GE.W, (EE => {
-        const mE = (0, nE.f)(GE.W, EE);
-        mE && IE.n.DI("craftingRecipesEdited", {
-          itemName: mE.fO,
+      })), (0, Ik.p)(Nk.P, (kk => {
+        const mk = (0, Vk.d)(Nk.P, kk);
+        mk && jk.l.Ij("craftingRecipesEdited", {
+          itemName: mk.kk,
           recipesForItem: []
         })
       })))
     }
-    var ZE = XE(25);
-    const dE = [{
+    var fk = Gk(19);
+    const rk = [{
       allowed: !1,
       movesFly: !1
     }, {
@@ -1148,1877 +1148,1889 @@ export const modules = {
       movesFly: !0
     }];
 
-    function aE(EE) {
-      return RE.s.playerFlags(EE.api.apiView, 0)
+    function sk(kk) {
+      return Dk.r.playerFlags(kk.api.apiView, 0)
     }
-    const tE = {
-        freeCamera: (0, hE.b)((EE => () => {
-          const mE = EE.isSessionLive && 0 !== (aE(EE) & RE.Qd.FreeCamMoves),
-            XE = EE.freeCameraAllowed() && null === ZE.e.get("scriptedCameraFacing");
-          return dE[(XE ? 2 : 0) + (mE ? 1 : 0)]
-        }), dE[0], (EE => (0, pE.v)(EE)))
-      },
-      Em = {
-        setFreeCameraMovesFly: EE => {
-          var mE;
-          null === (mE = (0, lE.f)()) || void 0 === mE || mE.setFreeCameraMovesFly(EE)
-        }
+    const km = {
+        freeCamera: (0, Lk.b)((kk => () => {
+          const mk = kk.isSessionLive && 0 !== (sk(kk) & Dk.Dd.FreeCamMoves),
+            Gk = kk.freeCameraAllowed() && null === fk.b.get("scriptedCameraFacing");
+          return rk[(Gk ? 2 : 0) + (mk ? 1 : 0)]
+        }), rk[0], (kk => (0, ck.u)(kk)))
       },
       mm = {
+        setFreeCameraMovesFly: kk => {
+          var mk;
+          null === (mk = (0, xk.i)()) || void 0 === mk || mk.setFreeCameraMovesFly(kk)
+        }
+      },
+      Gm = {
         freeCameraPos: () => {
-          const EE = (0, lE.f)();
-          return null !== EE && void 0 !== EE && EE.isSessionLive && EE.renderFrame.hasView && 0 !== (aE(EE) & RE.Qd.FreeCam) ? EE.renderFrame.cameraPosition : null
+          const kk = (0, xk.i)();
+          return null !== kk && void 0 !== kk && kk.isSessionLive && kk.renderFrame.hasView && 0 !== (sk(kk) & Dk.Dd.FreeCam) ? kk.renderFrame.cameraPosition : null
         }
       };
-    var Xm = XE(2605);
-    let um = !1,
-      Om = !1;
+    var Qm = Gk(2560);
+    let hm = !1,
+      cm = !1;
 
-    function pm() {
-      const EE = (0, lE.f)();
-      if (null === EE || void 0 === EE || !EE.isSessionLive) return void(um = !1);
-      const mE = 0 !== (RE.s.playerFlags(EE.api.apiView, 0) & RE.Qd.FreeCam);
-      mE !== um && (um = mE, function(EE) {
-        var mE, XE;
-        const uE = (0, Xm.l)(null !== (mE = null === (XE = Xm.v.toggleFreeCam) || void 0 === XE ? void 0 : XE[0]) && void 0 !== mE ? mE : null);
-        IE.n.DI("showBottomMessage", {
-          message: `Free Camera ${EE?"Enabled":"Disabled"}${uE?` - Press ${uE} to toggle`:""}`,
+    function xm() {
+      const kk = (0, xk.i)();
+      if (null === kk || void 0 === kk || !kk.isSessionLive) return void(hm = !1);
+      const mk = 0 !== (Dk.r.playerFlags(kk.api.apiView, 0) & Dk.Dd.FreeCam);
+      mk !== hm && (hm = mk, function(kk) {
+        var mk, Gk;
+        const Qk = (0, Qm.o)(null !== (mk = null === (Gk = Qm.A.toggleFreeCam) || void 0 === Gk ? void 0 : Gk[0]) && void 0 !== mk ? mk : null);
+        jk.l.Ij("showBottomMessage", {
+          message: `Free Camera ${kk?"Enabled":"Disabled"}${Qk?` - Press ${Qk} to toggle`:""}`,
           timeoutLength: 2e3,
           type: "Warning"
         })
-      }(mE))
+      }(mk))
     }
-    var lm = XE(460),
-      Um = XE(9701);
-    var Dm = XE(43887),
-      qm = XE(43580);
-    const Cm = {
+    var Hm = Gk(450),
+      Jm = Gk(9752);
+    var dm = Gk(44330),
+      Zm = Gk(44019);
+    const jm = {
       interactPrompt: null,
       blockText: null,
       neededTool: null
     };
-    let Im = "off";
+    let Mm = "off";
 
-    function cm(EE) {
-      var mE;
-      return null === EE ? null : {
-        label: null !== (mE = (0, Dm.c)(EE, "interactionPrompt")) && void 0 !== mE ? mE : null
+    function nm(kk) {
+      var mk;
+      return null === kk ? null : {
+        label: null !== (mk = (0, dm.e)(kk, "interactionPrompt")) && void 0 !== mk ? mk : null
       }
     }
-    const Lm = new Map([
-      [RE.yc.Open, {
-        label: TE.open
+    const em = new Map([
+      [Dk.yc.Open, {
+        label: qk.open
       }],
-      [RE.yc.Close, {
-        label: TE.close
+      [Dk.yc.Close, {
+        label: qk.close
       }],
-      [RE.yc.Milk, {
-        label: TE.milk
+      [Dk.yc.Milk, {
+        label: qk.milk
       }],
-      [RE.yc.Shear, {
-        label: TE.shear
+      [Dk.yc.Shear, {
+        label: qk.shear
       }],
-      [RE.yc.Tame, {
-        label: TE.tame
+      [Dk.yc.Tame, {
+        label: qk.tame
       }],
-      [RE.yc.Feed, {
-        label: TE.feed
+      [Dk.yc.Feed, {
+        label: qk.feed
       }],
-      [RE.yc.Ride, {
-        label: TE.ride
+      [Dk.yc.Ride, {
+        label: qk.ride
       }]
     ]);
-    class Mm {
+    class Xm {
       constructor() {
-        this.target = Cm, this.TD = RE.jd, this.optionName = null, this.pickaxe = new oE
+        this.target = jm, this.vH = Dk.bd, this.optionName = null, this.pickaxe = new lk
       }
-      read(EE) {
-        var mE;
-        const XE = RE.s.targetBlockId(EE.api.apiView, 0);
-        XE !== this.TD && (this.TD = XE, this.optionName = XE === RE.jd ? null : `${EE.tables.getMetaInfo(XE).rootName}CrosshairText`);
-        const uE = null === this.optionName ? null : null !== (mE = EE.tables.getClientOption(this.optionName)) && void 0 !== mE ? mE : null;
-        this.pickaxe.update(function(EE, mE) {
-          var XE, uE, OE;
-          if (0 === (RE.s.playerFlags(EE.api.apiView, 0) & RE.Qd.Breaking) || mE === RE.jd || 0 === mE) return null;
+      read(kk) {
+        var mk;
+        const Gk = Dk.r.targetBlockId(kk.api.apiView, 0);
+        Gk !== this.vH && (this.vH = Gk, this.optionName = Gk === Dk.bd ? null : `${kk.tables.getMetaInfo(Gk).rootName}CrosshairText`);
+        const Qk = null === this.optionName ? null : null !== (mk = kk.tables.getClientOption(this.optionName)) && void 0 !== mk ? mk : null;
+        this.pickaxe.update(function(kk, mk) {
+          var Gk, Qk, hk;
+          if (0 === (Dk.r.playerFlags(kk.api.apiView, 0) & Dk.Dd.Breaking) || mk === Dk.bd || 0 === mk) return null;
           const {
-            tables: pE
-          } = EE;
-          if (!0 === pE.getClientOption("creative")) return null;
-          const lE = pE.nameOfId(mE),
-            UE = null === (XE = EE.items.held()) || void 0 === XE ? void 0 : XE.name,
-            DE = null !== (uE = pE.getItemStat(lE, "harvestLevel")) && void 0 !== uE ? uE : 0;
-          return (0, lm.ic)({
-            blockHarvestType: pE.getDefaultItemStat(lE, "harvestType"),
-            blockHarvestLevel: pE.getDefaultItemStat(lE, "harvestLevel"),
-            harvestLevel: DE,
-            heldToolType: void 0 === UE ? void 0 : pE.getDefaultItemStat(UE, "harvests"),
-            heldToolLevel: void 0 === UE ? void 0 : pE.getDefaultItemStat(UE, "level")
-          }) && null !== (OE = Um.g[DE]) && void 0 !== OE ? OE : null
-        }(EE, XE)), EE.watchPromptPick(Im);
-        const OE = "touch" === Im ? function(EE) {
-          var mE;
-          const XE = EE.interactLabel;
-          return XE === RE.yc.Entity ? cm(EE.promptEntity) : XE === RE.yc.TameWith ? {
-            label: (uE = EE.tables.nameOfId(EE.interactIcon), [{
+            tables: ck
+          } = kk;
+          if (!0 === ck.getClientOption("creative")) return null;
+          const xk = ck.nameOfId(mk),
+            Hk = null === (Gk = kk.items.held()) || void 0 === Gk ? void 0 : Gk.name,
+            Jk = null !== (Qk = ck.getItemStat(xk, "harvestLevel")) && void 0 !== Qk ? Qk : 0;
+          return (0, Hm.oc)({
+            blockHarvestType: ck.getDefaultItemStat(xk, "harvestType"),
+            blockHarvestLevel: ck.getDefaultItemStat(xk, "harvestLevel"),
+            harvestLevel: Jk,
+            heldToolType: void 0 === Hk ? void 0 : ck.getDefaultItemStat(Hk, "harvests"),
+            heldToolLevel: void 0 === Hk ? void 0 : ck.getDefaultItemStat(Hk, "level")
+          }) && null !== (hk = Jm.g[Jk]) && void 0 !== hk ? hk : null
+        }(kk, Gk)), kk.watchPromptPick(Mm);
+        const hk = "touch" === Mm ? function(kk) {
+          var mk;
+          const Gk = kk.interactLabel;
+          return Gk === Dk.yc.Entity ? nm(kk.promptEntity) : Gk === Dk.yc.TameWith ? {
+            label: (Qk = kk.tables.nameOfId(kk.interactIcon), [{
               translationKey: "touchKeys:tameWith"
             }, " ", {
-              icon: uE
+              icon: Qk
             }])
-          } : null !== (mE = Lm.get(XE)) && void 0 !== mE ? mE : null;
-          var uE
-        }(EE) : cm(EE.promptEntity);
-        return this.target = (0, cE.k)(this.target, {
-          interactPrompt: OE,
-          blockText: uE,
+          } : null !== (mk = em.get(Gk)) && void 0 !== mk ? mk : null;
+          var Qk
+        }(kk) : nm(kk.promptEntity);
+        return this.target = (0, Mk.p)(this.target, {
+          interactPrompt: hk,
+          blockText: Qk,
           neededTool: this.pickaxe.shown
         }), this.target
       }
     }
-    let em = null;
-    const Am = {
+    let Um = null;
+    const gm = {
         current: () => {
-          var EE, mE;
-          return null !== (EE = null === (mE = em) || void 0 === mE ? void 0 : mE.target) && void 0 !== EE ? EE : Cm
+          var kk, mk;
+          return null !== (kk = null === (mk = Um) || void 0 === mk ? void 0 : mk.target) && void 0 !== kk ? kk : jm
         },
-        watch: EE => {
-          let mE = null;
-          const XE = (0, hE.e)((XE => {
-            const uE = new Mm;
-            mE = uE, em = uE;
-            let OE = uE.read(XE);
-            EE(OE);
-            const lE = (0, pE.x)((() => {
-              const mE = uE.read(XE);
-              mE !== OE && (OE = mE, EE(mE))
+        watch: kk => {
+          let mk = null;
+          const Gk = (0, Lk.h)((Gk => {
+            const Qk = new Xm;
+            mk = Qk, Um = Qk;
+            let hk = Qk.read(Gk);
+            kk(hk);
+            const xk = (0, ck.x)((() => {
+              const mk = Qk.read(Gk);
+              mk !== hk && (hk = mk, kk(mk))
             }));
             return () => {
-              lE(), XE.watchPromptPick("off")
+              xk(), Gk.watchPromptPick("off")
             }
           }));
           return () => {
-            XE(), em === mE && (em = null)
+            Gk(), Um === mk && (Um = null)
           }
         }
       },
-      Pm = new class {
+      lm = new class {
         constructor() {
-          let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-          this.shown = 0, this.lastReadAt = 0, this.breakingSince = 0, this.lastBreakingAt = Number.NEGATIVE_INFINITY, this.settleMs = void 0, this.settleMs = EE
+          let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+          this.shown = 0, this.lastReadAt = 0, this.breakingSince = 0, this.lastBreakingAt = Number.NEGATIVE_INFINITY, this.settleMs = void 0, this.settleMs = kk
         }
-        read(EE, mE, XE) {
-          const uE = Math.max(this.lastReadAt, this.lastBreakingAt + 200),
-            OE = Math.max(0, this.shown - Math.max(0, EE - uE) / 1500);
-          if (mE) {
-            EE - this.lastBreakingAt > 200 && (this.breakingSince = EE), this.lastBreakingAt = EE;
-            const mE = Math.min(1, Math.max(0, XE));
-            this.shown = EE - this.breakingSince < this.settleMs ? Math.min(OE, mE) : mE
-          } else this.shown = OE;
-          return this.lastReadAt = EE, this.shown
+        read(kk, mk, Gk) {
+          const Qk = Math.max(this.lastReadAt, this.lastBreakingAt + 200),
+            hk = Math.max(0, this.shown - Math.max(0, kk - Qk) / 1500);
+          if (mk) {
+            kk - this.lastBreakingAt > 200 && (this.breakingSince = kk), this.lastBreakingAt = kk;
+            const mk = Math.min(1, Math.max(0, Gk));
+            this.shown = kk - this.breakingSince < this.settleMs ? Math.min(hk, mk) : mk
+          } else this.shown = hk;
+          return this.lastReadAt = kk, this.shown
         }
         reset() {
           this.shown = 0, this.lastBreakingAt = Number.NEGATIVE_INFINITY
         }
       }(100);
-    const om = {
-        health: LE,
-        aura: AE,
-        hotbar: qm.b.states.hotbar,
-        heldItemAim: qm.b.states.heldItemAim,
-        crouching: (0, hE.b)((EE => function(EE) {
-          const mE = () => 0 !== (RE.s.playerFlags(EE.apiView, 0) & RE.Qd.Crouching);
+    const pm = {
+        health: nk,
+        aura: Uk,
+        hotbar: Zm.b.states.hotbar,
+        heldItemAim: Zm.b.states.heldItemAim,
+        crouching: (0, Lk.b)((kk => function(kk) {
+          const mk = () => 0 !== (Dk.r.playerFlags(kk.apiView, 0) & Dk.Dd.Crouching);
           return {
-            current: mE,
-            watch(EE) {
-              let XE = mE();
-              return (0, pE.v)((() => {
-                const uE = mE();
-                uE !== XE && (XE = uE, EE(uE))
+            current: mk,
+            watch(kk) {
+              let Gk = mk();
+              return (0, ck.u)((() => {
+                const Qk = mk();
+                Qk !== Gk && (Gk = Qk, kk(Qk))
               }))
             }
           }
-        }(EE.api).current), !1, (EE => (0, pE.v)(EE))),
-        flight: (0, hE.b)((EE => () => function(EE) {
-          const mE = RE.s.playerFlags(EE.apiView, 0);
-          return eE(0 !== (mE & RE.Qd.CanFly), 0 !== (mE & RE.Qd.Flying))
-        }(EE.api)), eE(!1, !1), (EE => (0, pE.v)(EE))),
-        gliderBoostFuel: (0, hE.b)((EE => () => RE.s.gliderBoostFuel(EE.api.apiView, 0)), 0, (EE => (0, pE.v)(EE))),
-        crosshairTarget: Am
+        }(kk.api).current), !1, (kk => (0, ck.u)(kk))),
+        flight: (0, Lk.b)((kk => () => function(kk) {
+          const mk = Dk.r.playerFlags(kk.apiView, 0);
+          return Xk(0 !== (mk & Dk.Dd.CanFly), 0 !== (mk & Dk.Dd.Flying))
+        }(kk.api)), Xk(!1, !1), (kk => (0, ck.u)(kk))),
+        gliderBoostFuel: (0, Lk.b)((kk => () => Dk.r.gliderBoostFuel(kk.api.apiView, 0)), 0, (kk => (0, ck.u)(kk))),
+        crosshairTarget: gm
       },
-      Jm = {
-        hotbarSlotRequested: qm.b.events.hotbarSlotRequested,
-        hotbarScrolled: qm.b.events.hotbarScrolled,
-        numberKeyPressed: qm.b.events.numberKeyPressed,
-        shotDamageToShow: (Tm = EE => !0 === (0, Dm.c)(EE, "showDamageAmounts"), {
-          watch: EE => (0, IE.q)("shotPlayer", (mE => {
+      qm = {
+        hotbarSlotRequested: Zm.b.events.hotbarSlotRequested,
+        hotbarScrolled: Zm.b.events.hotbarScrolled,
+        numberKeyPressed: Zm.b.events.numberKeyPressed,
+        shotDamageToShow: (Cm = kk => !0 === (0, dm.e)(kk, "showDamageAmounts"), {
+          watch: kk => (0, jk.n)("shotPlayer", (mk => {
             let {
-              playerId: XE,
-              damage: uE,
-              wasCrit: OE,
-              distance: pE
-            } = mE;
-            Tm(XE) && EE({
-              damage: uE,
-              wasCrit: OE,
-              distance: pE
+              playerId: Gk,
+              damage: Qk,
+              wasCrit: hk,
+              distance: ck
+            } = mk;
+            Cm(Gk) && kk({
+              damage: Qk,
+              wasCrit: hk,
+              distance: ck
             })
           }))
         })
       };
-    var Tm;
-    const ym = {
-        selectHotbarSlot: qm.b.commands.selectHotbarSlot,
-        setCrosshairInteractPrompt: EE => {
-          Im = EE
+    var Cm;
+    const om = {
+        selectHotbarSlot: Zm.b.commands.selectHotbarSlot,
+        setCrosshairInteractPrompt: kk => {
+          Mm = kk
         }
       },
-      bm = {
+      Rm = {
         momentumFrac: function() {
-          var EE, mE, XE;
-          const uE = (0, lE.f)(),
-            OE = null === uE || void 0 === uE || null === (EE = uE.items.held()) || void 0 === EE || null === (mE = EE.attributes) || void 0 === mE || null === (XE = mE.customAttributes) || void 0 === XE ? void 0 : XE.enchantments;
-          if (null === uE || null === OE || void 0 === OE || !OE.Momentum) return Pm.reset(), 0;
-          const pE = uE.api.apiView,
-            UE = 0 !== (RE.s.playerFlags(pE, 0) & RE.Qd.Breaking);
-          return Pm.read(performance.now(), UE, RE.s.momentumFrac(pE, 0))
+          var kk, mk, Gk;
+          const Qk = (0, xk.i)(),
+            hk = null === Qk || void 0 === Qk || null === (kk = Qk.items.held()) || void 0 === kk || null === (mk = kk.attributes) || void 0 === mk || null === (Gk = mk.customAttributes) || void 0 === Gk ? void 0 : Gk.enchantments;
+          if (null === Qk || null === hk || void 0 === hk || !hk.Momentum) return lm.reset(), 0;
+          const ck = Qk.api.apiView,
+            Hk = 0 !== (Dk.r.playerFlags(ck, 0) & Dk.Dd.Breaking);
+          return lm.read(performance.now(), Hk, Dk.r.momentumFrac(ck, 0))
         }
       };
-    var Hm = XE(43531);
-    const hm = {
-      lobbyManage(EE) {
-        var mE;
-        null === (mE = (0, lE.f)()) || void 0 === mE || mE.send(vE.d.LobbyManage, EE)
+    var Pm = Gk(43971);
+    const Lm = {
+      lobbyManage(kk) {
+        var mk;
+        null === (mk = (0, xk.i)()) || void 0 === mk || mk.send(Wk.b.LobbyManage, kk)
       }
     };
-    var jm = XE(787),
-      zm = XE(41715),
-      Qm = XE(12650),
-      Sm = XE(2200),
-      im = XE(4218),
-      sm = XE(7858);
-    let Rm = !1;
+    var im = Gk(767),
+      Im = Gk(42099),
+      Tm = Gk(12876),
+      Sm = Gk(2113),
+      um = Gk(4210),
+      Dm = Gk(7799);
+    let am = !1;
 
-    function Bm(EE) {
-      Rm = EE
+    function wm(kk) {
+      am = kk
     }
 
-    function fm() {
-      "inGame" !== ZE.e.get("gameState") || (0, Sm.v)() || IE.n.DI("ctrlCrouchWithoutFullscreen")
+    function Em() {
+      "inGame" !== fk.b.get("gameState") || (0, Sm.p)() || jk.l.Ij("ctrlCrouchWithoutFullscreen")
     }
-    let Km = !1;
-    const gm = {
+    let Ym = !1;
+    const Om = {
         OpenEmoteWheel: () => {
-          Bm(!0), Km = !0, queueMicrotask((() => {
-            Km && (Km = !1, IE.n.DI("requestEmoteWheelHoldOpen"))
+          wm(!0), Ym = !0, queueMicrotask((() => {
+            Ym && (Ym = !1, jk.l.Ij("requestEmoteWheelHoldOpen"))
           }))
         },
         ToggleFullCoordinateOverlay: () => {
-          IE.n.DI("toggleFullCoordinateOverlay")
+          jk.l.Ij("toggleFullCoordinateOverlay")
         },
         KeyYPressed: () => {
-          (0, zm.e)() || IE.n.DI("YKeyPressed")
+          (0, Im.d)() || jk.l.Ij("YKeyPressed")
         },
         KeyXPressed: () => {
-          (0, zm.e)() || IE.n.DI("XKeyPressed")
+          (0, Im.d)() || jk.l.Ij("XKeyPressed")
         },
-        CtrlCrouch: fm,
+        CtrlCrouch: Em,
         "primary-fire": () => {
-          IE.n.DI("mouseState", {
-            aq: jm.e.DownFirePrimary,
+          jk.l.Ij("mouseState", {
+            yH: im.d.DownFirePrimary,
             isDown: !0
           })
         },
         "alt-fire": () => {
-          IE.n.DI("mouseState", {
-            aq: jm.e.DownFireSecondary,
+          jk.l.Ij("mouseState", {
+            yH: im.d.DownFireSecondary,
             isDown: !0
           })
         },
         TouchHold: () => {
-          IE.n.DI("mouseState", {
-            aq: jm.e.TouchDownLong,
+          jk.l.Ij("mouseState", {
+            yH: im.d.TouchDownLong,
             isDown: !0
           })
         }
       },
-      Wm = {
+      Km = {
         OpenEmoteWheel: () => {
-          Bm(!1), Km ? (Km = !1, (0, Qm.c)() || IE.n.DI("requestEmoteWheelHoldOpen")) : IE.n.DI("requestEmoteWheelHoldRelease")
+          wm(!1), Ym ? (Ym = !1, (0, Tm.d)() || jk.l.Ij("requestEmoteWheelHoldOpen")) : jk.l.Ij("requestEmoteWheelHoldRelease")
         },
-        CtrlCrouch: fm,
+        CtrlCrouch: Em,
         "primary-fire": () => {
-          IE.n.DI("mouseState", {
-            aq: jm.e.UpFirePrimary,
+          jk.l.Ij("mouseState", {
+            yH: im.d.UpFirePrimary,
             isDown: !1
           })
         },
         "alt-fire": () => {
-          IE.n.DI("mouseState", {
-            aq: jm.e.UpFireSecondary,
+          jk.l.Ij("mouseState", {
+            yH: im.d.UpFireSecondary,
             isDown: !1
           })
         },
         TouchDig: () => {
-          IE.n.DI("mouseState", {
-            aq: jm.e.UpFirePrimary,
+          jk.l.Ij("mouseState", {
+            yH: im.d.UpFirePrimary,
             isDown: !1
           })
         }
       };
-    let xm = !1;
+    let bm = !1;
 
-    function Nm() {
-      xm || (xm = !0, (0, sm.i)((EE => {
-        if ((0, OE.b)()) return;
-        const mE = (0, sm.f)(EE) ? "primary-fire" : EE.action;
-        var XE;
-        if (EE.down) {
-          if (0 === (EE.flags & im.e.Synthetic)) {
-            var uE;
-            null === (uE = gm[mE]) || void 0 === uE || uE.call(gm)
+    function tm() {
+      bm || (bm = !0, (0, Dm.h)((kk => {
+        if ((0, hk.b)()) return;
+        const mk = (0, Dm.e)(kk) ? "primary-fire" : kk.action;
+        var Gk;
+        if (kk.down) {
+          if (0 === (kk.flags & um.d.Synthetic)) {
+            var Qk;
+            null === (Qk = Om[mk]) || void 0 === Qk || Qk.call(Om)
           }
-        } else null === (XE = Wm[mE]) || void 0 === XE || XE.call(Wm)
+        } else null === (Gk = Km[mk]) || void 0 === Gk || Gk.call(Km)
       })))
     }
-    var Fm = XE(452),
-      wm = XE(1394),
-      Gm = XE(129),
-      nm = XE(4282),
-      Vm = XE(51),
-      Ym = XE(43704),
-      km = XE(43889),
-      rm = XE(1817),
-      Zm = XE(4241);
-    let dm = !1;
-    const am = {
-      sendCodeCollab(EE) {
-        var mE;
-        null === (mE = (0, lE.f)()) || void 0 === mE || mE.send(vE.d.CodeCollab, (0, vE.p)(EE), (0, Zm.i)(EE))
+    var Bm = Gk(439),
+      Nm = Gk(1298),
+      Wm = Gk(110),
+      Vm = Gk(4299),
+      zm = Gk(39),
+      Am = Gk(44150),
+      ym = Gk(44338),
+      Fm = Gk(1724),
+      fm = Gk(4236);
+    let rm = !1;
+    const sm = {
+      sendCodeCollab(kk) {
+        var mk;
+        null === (mk = (0, xk.i)()) || void 0 === mk || mk.send(Wk.b.CodeCollab, (0, Wk.k)(kk), (0, fm.e)(kk))
       }
     };
-    var tm = XE(4300),
-      EX = XE(12535);
-    let mX = null,
-      XX = !1,
-      uX = null;
+    var kG = Gk(4316),
+      mG = Gk(12772);
+    let GG = null,
+      QG = !1,
+      hG = null;
 
-    function OX() {
-      return "inGame" === ZE.e.get("gameState") && !(0, zm.e)()
+    function cG() {
+      return "inGame" === fk.b.get("gameState") && !(0, Im.d)()
     }
-    const pX = {
-        OpenInventory: EE => {
-          (0, Sm.O)(EE, "inventory", (0, Hm.l)())
+    const xG = {
+        OpenInventory: kk => {
+          (0, Sm.J)(kk, "inventory", (0, Pm.f)())
         },
-        OpenShop: EE => {
-          mX && OX() && (0, Sm.T)(EE, Fm.o.SHOP, !mX.shopIsEmpty(qE.d.get("shopInfo")))
+        OpenShop: kk => {
+          GG && cG() && (0, Sm.M)(kk, Bm.p.SHOP, !GG.shopIsEmpty(dk.c.get("shopInfo")))
         },
-        OpenLobbyLeaderboard: EE => {
-          var mE, XE;
-          OX() && (0, Sm.W)(EE, (0, tm.c)({
-            lobbyLeaderboardInfo: qE.d.get("lobbyLeaderboardInfo"),
-            lobbyManage: qE.d.get("lobbyManage")
-          }), null !== (mE = null === (XE = mX) || void 0 === XE ? void 0 : XE.getClientGameLeaderboardKey()) && void 0 !== mE ? mE : null)
+        OpenLobbyLeaderboard: kk => {
+          var mk, Gk;
+          cG() && (0, Sm.P)(kk, (0, kG.c)({
+            lobbyLeaderboardInfo: dk.c.get("lobbyLeaderboardInfo"),
+            lobbyManage: dk.c.get("lobbyManage")
+          }), null !== (mk = null === (Gk = GG) || void 0 === Gk ? void 0 : Gk.getClientGameLeaderboardKey()) && void 0 !== mk ? mk : null)
         },
-        OpenTasksAndLeaderboard: EE => {
-          var mE;
-          const XE = null === (mE = mX) || void 0 === mE ? void 0 : mE.getClientGameMapKey();
-          XE ? (0, Sm.Z)(EE, !0, XE) : (0, Sm.O)(EE, "retentionFeatures", !(!qE.d.get("_tasks") && !qE.d.get("_availableLeaderboards")))
+        OpenTasksAndLeaderboard: kk => {
+          var mk;
+          const Gk = null === (mk = GG) || void 0 === mk ? void 0 : mk.getClientGameMapKey();
+          Gk ? (0, Sm.T)(kk, !0, Gk) : (0, Sm.J)(kk, "retentionFeatures", !(!dk.c.get("_tasks") && !dk.c.get("_availableLeaderboards")))
         },
-        OpenInviteLink: nm.f,
-        OpenCodeEditor: EE => {
-          OX() && function(EE) {
-            const mE = (0, lE.f)(),
-              XE = null !== mE && void 0 !== mE && mE.isSessionLive ? mE.api : null,
-              uE = XE ? XE.Fy(XE.localId) : null;
-            (0, Sm.bb)(EE, null !== uE && (0, Zm.g)((0, rm.d)()), (() => {
-              (0, Zm.l)(uE, "key")
+        OpenInviteLink: Vm.g,
+        OpenCodeEditor: kk => {
+          cG() && function(kk) {
+            const mk = (0, xk.i)(),
+              Gk = null !== mk && void 0 !== mk && mk.isSessionLive ? mk.api : null,
+              Qk = Gk ? Gk.zC(Gk.localId) : null;
+            (0, Sm.W)(kk, null !== Qk && (0, fm.c)((0, Fm.c)()), (() => {
+              (0, fm.h)(Qk, "key")
             }))
-          }(EE)
+          }(kk)
         },
         HideUi: () => {
-          IE.n.DI("showUi", !1)
+          jk.l.Ij("showUi", !1)
         }
       },
-      lX = {
+      HG = {
         HideUi: () => {
-          IE.n.DI("showUi", !0)
+          jk.l.Ij("showUi", !0)
         }
       };
 
-    function UX() {
-      XX || (XX = !0, XE.e(214).then((() => XE(64337))).then((EE => {
-        mX = EE
-      }), (EE => {
-        console.error("[bloxd-wasm-client] the menu keys' checks did not load", EE)
-      })), (0, Ym.z)((EE => {
-        EE || !(0, Ym.k)() || (0, Gm.isMobile)() || !Vm.f.getItem("disableFullscreen") || (0, Sm.v)() || (wm.f.openEscMenu(), (0, km.j)())
-      })), (0, sm.i)((EE => {
+    function JG() {
+      QG || (QG = !0, Gk.e(226).then((() => Gk(65253))).then((kk => {
+        GG = kk
+      }), (kk => {
+        console.error("[bloxd-wasm-client] the menu keys' checks did not load", kk)
+      })), (0, Am.y)((kk => {
+        kk || !(0, Am.h)() || (0, Wm.isMobile)() || !zm.j.getItem("disableFullscreen") || (0, Sm.p)() || (Nm.f.openEscMenu(), (0, ym.l)())
+      })), (0, Dm.h)((kk => {
         let {
-          action: mE,
-          down: XE,
-          press: uE
-        } = EE;
-        var pE, lE;
-        (0, OE.b)() || (XE ? null === (pE = pX[mE]) || void 0 === pE || pE.call(pX, function(EE) {
-          var mE;
-          if (0 === EE || (null === (mE = uX) || void 0 === mE ? void 0 : mE.press) !== EE) {
-            const mE = {
-              press: EE,
-              event: (0, EX.c)("inputAction")
+          action: mk,
+          down: Gk,
+          press: Qk
+        } = kk;
+        var ck, xk;
+        (0, hk.b)() || (Gk ? null === (ck = xG[mk]) || void 0 === ck || ck.call(xG, function(kk) {
+          var mk;
+          if (0 === kk || (null === (mk = hG) || void 0 === mk ? void 0 : mk.press) !== kk) {
+            const mk = {
+              press: kk,
+              event: (0, mG.d)("inputAction")
             };
-            uX = mE, queueMicrotask((() => {
-              uX === mE && (uX = null)
+            hG = mk, queueMicrotask((() => {
+              hG === mk && (hG = null)
             }))
           }
-          return uX.event
-        }(uE)) : null === (lE = lX[mE]) || void 0 === lE || lE.call(lX))
+          return hG.event
+        }(Qk)) : null === (xk = HG[mk]) || void 0 === xk || xk.call(HG))
       })))
     }
 
-    function DX(EE) {
+    function dG(kk) {
       let {
-        taskId: mE,
-        progress: XE
-      } = EE;
-      const uE = qE.d.get("_tasks");
-      null !== uE && void 0 !== uE && uE[mE] && qE.d.apply({
+        taskId: mk,
+        progress: Gk
+      } = kk;
+      const Qk = dk.c.get("_tasks");
+      null !== Qk && void 0 !== Qk && Qk[mk] && dk.c.apply({
         _tasks: {
-          ...uE,
-          [mE]: {
-            ...uE[mE],
-            progress: XE
+          ...Qk,
+          [mk]: {
+            ...Qk[mk],
+            progress: Gk
           }
         }
       })
     }
-    IE.n.subscribe("clientTaskProgress", (EE => {
-      DX(EE)
+    jk.l.subscribe("clientTaskProgress", (kk => {
+      dG(kk)
     }));
-    var qX = XE(441),
-      CX = XE(146),
-      IX = XE(1806),
-      cX = XE(2050),
-      LX = XE(41697);
-    var MX = XE(1850),
-      eX = XE(1593);
-    const AX = new Map;
+    var ZG = Gk(434),
+      jG = Gk(128),
+      MG = Gk(1707),
+      nG = Gk(1976),
+      eG = Gk(42077);
+    var XG = Gk(1757),
+      UG = Gk(1486);
+    const gG = new Map;
 
-    function PX() {
-      IE.n.DI("clearUiRequests");
-      for (const EE of AX.values()) EE.tearDownNotification();
-      AX.clear()
+    function lG() {
+      jk.l.Ij("clearUiRequests");
+      for (const kk of gG.values()) kk.tearDownNotification();
+      gG.clear()
     }
-    const oX = {
-      completeTask(EE) {
-        var mE;
-        null === (mE = (0, lE.f)()) || void 0 === mE || mE.send(vE.d.CompleteTask, (0, vE.t)(EE))
+    const pG = {
+      completeTask(kk) {
+        var mk;
+        null === (mk = (0, xk.i)()) || void 0 === mk || mk.send(Wk.b.CompleteTask, (0, Wk.o)(kk))
       },
-      setServerCookie(EE) {
-        var mE;
+      setServerCookie(kk) {
+        var mk;
         let {
-          key: XE,
-          value: uE
-        } = EE;
-        null === (mE = (0, lE.f)()) || void 0 === mE || mE.send(vE.d.GeneralCookieSet, (0, vE.E)({
-          Cl: XE,
-          Il: uE
+          key: Gk,
+          value: Qk
+        } = kk;
+        null === (mk = (0, xk.i)()) || void 0 === mk || mk.send(Wk.b.GeneralCookieSet, (0, Wk.v)({
+          ZH: Gk,
+          jH: Qk
         }))
       },
-      achievementRequest(EE) {
-        var mE;
-        null === (mE = (0, lE.f)()) || void 0 === mE || mE.send(vE.d.AchievementRequest, (0, vE.g)(JSON.stringify(EE)))
+      achievementRequest(kk) {
+        var mk;
+        null === (mk = (0, xk.i)()) || void 0 === mk || mk.send(Wk.b.AchievementRequest, (0, Wk.d)(JSON.stringify(kk)))
       },
-      answerUiRequest(EE) {
-        var mE;
+      answerUiRequest(kk) {
+        var mk;
         let {
-          id: XE,
-          accepted: uE
-        } = EE;
-        null === (mE = (0, lE.f)()) || void 0 === mE || mE.send(vE.d.UiRequestResp, (0, vE.hb)({
-          fC: XE,
-          KC: uE,
-          gC: 5
+          id: Gk,
+          accepted: Qk
+        } = kk;
+        null === (mk = (0, xk.i)()) || void 0 === mk || mk.send(Wk.b.UiRequestResp, (0, Wk.R)({
+          RH: Gk,
+          PH: Qk,
+          iH: 5
         }))
       },
-      chooseRewardedAd(EE) {
-        var mE;
+      chooseRewardedAd(kk) {
+        var mk;
         let {
-          id: XE,
-          accepted: uE
-        } = EE;
-        null === (mE = (0, lE.f)()) || void 0 === mE || mE.send(vE.d.UiRequestResponded, (0, vE.db)({
-          id: XE,
-          accepted: uE
+          id: Gk,
+          accepted: Qk
+        } = kk;
+        null === (mk = (0, xk.i)()) || void 0 === mk || mk.send(Wk.b.UiRequestResponded, (0, Wk.P)({
+          id: Gk,
+          accepted: Qk
         }))
       },
-      answerCreatorPurchase(EE) {
-        var mE;
-        null === (mE = (0, lE.f)()) || void 0 === mE || mE.send(vE.d.CreatorPurchaseAnswer, (0, vE.w)(EE))
+      answerCreatorPurchase(kk) {
+        var mk;
+        null === (mk = (0, xk.i)()) || void 0 === mk || mk.send(Wk.b.CreatorPurchaseAnswer, (0, Wk.q)(kk))
       },
-      requestLeaderboard(EE) {
-        var mE;
+      requestLeaderboard(kk) {
+        var mk;
         let {
-          category: XE,
-          timeframe: uE,
-          seeTop: OE
-        } = EE;
-        null === (mE = (0, lE.f)()) || void 0 === mE || mE.send(vE.d.LeaderboardRequest, {
-          category: XE,
-          timeframe: uE,
-          seeTop: OE
+          category: Gk,
+          timeframe: Qk,
+          seeTop: hk
+        } = kk;
+        null === (mk = (0, xk.i)()) || void 0 === mk || mk.send(Wk.b.LeaderboardRequest, {
+          category: Gk,
+          timeframe: Qk,
+          seeTop: hk
         })
       }
     };
-    let JX = !1;
+    let qG = !1;
 
-    function TX() {
-      JX || (JX = !0, (0, zE.o)(GE.l, (EE => {
-        const mE = (0, nE.f)(GE.l, EE);
-        "string" === typeof mE && Promise.resolve().then((() => XE(5328))).then((EE => {
+    function CG() {
+      qG || (qG = !0, (0, Ik.p)(Nk.j, (kk => {
+        const mk = (0, Vk.d)(Nk.j, kk);
+        "string" === typeof mk && Promise.resolve().then((() => Gk(5379))).then((kk => {
           let {
-            onCosmeticPackGranted: XE
-          } = EE;
-          XE(mE)
+            onCosmeticPackGranted: Gk
+          } = kk;
+          Gk(mk)
         }))
-      })), (0, zE.o)(GE.jb, (EE => {
-        const mE = (0, nE.f)(GE.jb, EE);
-        "number" === typeof mE && IE.n.DI("serverUpdating", Date.now() + mE, !0)
-      })), (0, zE.o)(GE.I, (EE => {
-        const mE = (0, nE.f)(GE.I, EE);
-        if ((0, nE.b)(mE)) {
+      })), (0, Ik.p)(Nk.$, (kk => {
+        const mk = (0, Vk.d)(Nk.$, kk);
+        "number" === typeof mk && jk.l.Ij("serverUpdating", Date.now() + mk, !0)
+      })), (0, Ik.p)(Nk.F, (kk => {
+        const mk = (0, Vk.d)(Nk.F, kk);
+        if ((0, Vk.b)(mk)) {
           const {
-            rE: EE,
-            ZE: XE
-          } = mE;
-          ! function(EE) {
+            Pc: kk,
+            Lc: Gk
+          } = mk;
+          ! function(kk) {
             let {
-              rE: mE,
-              ZE: XE
-            } = EE;
-            const uE = null !== mE && void 0 !== mE ? mE : (0, rm.d)().gameNameWithVariation;
-            (0, qX.v)(uE) && ((0, LX.n)(), (0, IX.jb)((() => {
-              console.log("Received matchmaking order from game server to game", mE), (0, ZE.l)("inGameReplay"), (0, cX.navigatePreserveSearch)((0, CX.c)(uE, null !== XE && void 0 !== XE ? XE : void 0))
+              Pc: mk,
+              Lc: Gk
+            } = kk;
+            const Qk = null !== mk && void 0 !== mk ? mk : (0, Fm.c)().gameNameWithVariation;
+            (0, ZG.s)(Qk) && ((0, eG.n)(), (0, MG.vb)((() => {
+              console.log("Received matchmaking order from game server to game", mk), (0, fk.l)("inGameReplay"), (0, nG.navigatePreserveSearch)((0, jG.b)(Qk, null !== Gk && void 0 !== Gk ? Gk : void 0))
             }), "video_start"))
           }({
-            rE: "string" === typeof EE ? EE : null,
-            ZE: "string" === typeof XE ? XE : null
+            Pc: "string" === typeof kk ? kk : null,
+            Lc: "string" === typeof Gk ? Gk : null
           })
         }
-      })), (0, zE.o)(yE.Fc.NewUiRequest, (EE => {
-        const mE = (0, nE.g)(EE);
-        (0, nE.b)(mE) && "number" === typeof mE.id && (0, nE.b)(mE.clientParameters) && function(EE, mE) {
-          IE.n.DI("newUiRequest", {
-            id: EE,
-            clientParameters: mE
+      })), (0, Ik.p)(Ck.rc.NewUiRequest, (kk => {
+        const mk = (0, Vk.h)(kk);
+        (0, Vk.b)(mk) && "number" === typeof mk.id && (0, Vk.b)(mk.clientParameters) && function(kk, mk) {
+          jk.l.Ij("newUiRequest", {
+            id: kk,
+            clientParameters: mk
           }, !0)
-        }(mE.id, mE.clientParameters)
-      })), (0, zE.o)(GE.bb, (EE => {
-        const mE = (0, nE.f)(GE.bb, EE);
-        "number" === typeof mE && function(EE) {
-          IE.n.DI("removeUiRequest", EE, !0);
-          const mE = AX.get(EE);
-          mE && (mE.tearDownNotification(), AX.delete(EE))
-        }(mE)
-      })), (0, zE.k)(PX), (0, zE.o)(yE.Fc.UiRequestPopup, (EE => {
-        const mE = (0, nE.g)(EE);
-        if ((0, nE.b)(mE) && "number" === typeof mE.id && ("string" === typeof mE.text || (0, nE.b)(mE.text) && "string" === typeof mE.text.translationKey)) {
-          const EE = mE.id;
-          ! function(EE, mE, XE, OE) {
-            const pE = "string" === typeof mE ? {
-                translationKey: mE
-              } : mE,
-              lE = MX.NotificationProvider.showPromptPopup({
-                title: pE.translationKey,
+        }(mk.id, mk.clientParameters)
+      })), (0, Ik.p)(Nk.T, (kk => {
+        const mk = (0, Vk.d)(Nk.T, kk);
+        "number" === typeof mk && function(kk) {
+          jk.l.Ij("removeUiRequest", kk, !0);
+          const mk = gG.get(kk);
+          mk && (mk.tearDownNotification(), gG.delete(kk))
+        }(mk)
+      })), (0, Ik.l)(lG), (0, Ik.p)(Ck.rc.UiRequestPopup, (kk => {
+        const mk = (0, Vk.h)(kk);
+        if ((0, Vk.b)(mk) && "number" === typeof mk.id && ("string" === typeof mk.text || (0, Vk.b)(mk.text) && "string" === typeof mk.text.translationKey)) {
+          const kk = mk.id;
+          ! function(kk, mk, Gk, hk) {
+            const ck = "string" === typeof mk ? {
+                translationKey: mk
+              } : mk,
+              xk = XG.NotificationProvider.showPromptPopup({
+                title: ck.translationKey,
                 textOpts: {
-                  title: (0, eX.h)(pE.params, uE.gameBridge.latest("hiddenPlayerNames"))
+                  title: (0, UG.g)(ck.params, Qk.gameBridge.latest("hiddenPlayerNames"))
                 },
                 confirmText: "general:yes",
                 cancelText: "general:no",
-                tone: XE ? "destructive" : "default",
+                tone: Gk ? "destructive" : "default",
                 unlockPointerKey: "uiRequestPopup"
               });
-            AX.set(EE, lE), lE.getResult().then((mE => {
-              AX.delete(EE), "notificationTornDown" !== mE && OE(mE)
+            gG.set(kk, xk), xk.getResult().then((mk => {
+              gG.delete(kk), "notificationTornDown" !== mk && hk(mk)
             }))
-          }(EE, mE.text, !0 === mE.destructive, (mE => {
-            oX.answerUiRequest({
-              id: EE,
-              accepted: mE
+          }(kk, mk.text, !0 === mk.destructive, (mk => {
+            pG.answerUiRequest({
+              id: kk,
+              accepted: mk
             })
           }))
         }
-      })), (0, zE.o)(yE.Fc.TopRightHelper, (EE => {
-        const mE = (0, nE.g)(EE);
-        void 0 !== mE && IE.n.DI("TopRightHelper", mE, !0)
-      })), (0, zE.o)(yE.Fc.TaskProgress, (EE => {
-        const mE = (0, nE.g)(EE);
-        (0, nE.b)(mE) && "string" === typeof mE.taskId && "number" === typeof mE.progress && DX({
-          taskId: mE.taskId,
-          progress: mE.progress
+      })), (0, Ik.p)(Ck.rc.TopRightHelper, (kk => {
+        const mk = (0, Vk.h)(kk);
+        void 0 !== mk && jk.l.Ij("TopRightHelper", mk, !0)
+      })), (0, Ik.p)(Ck.rc.TaskProgress, (kk => {
+        const mk = (0, Vk.h)(kk);
+        (0, Vk.b)(mk) && "string" === typeof mk.taskId && "number" === typeof mk.progress && dG({
+          taskId: mk.taskId,
+          progress: mk.progress
         })
       })))
     }
-    const yX = sE.f.zL / 2,
-      bX = [yX, -yX, -yX, -yX, yX, yX, -yX, yX],
-      HX = [0, 0, 0];
+    const oG = uk.f.de / 2,
+      RG = [oG, -oG, -oG, -oG, oG, oG, -oG, oG],
+      PG = [0, 0, 0];
 
-    function hX(EE, mE, XE) {
-      for (let uE = 0; uE < EE.length; uE += 2)
-        if (EE[uE] === mE && EE[uE + 1] === XE) return !0;
+    function LG(kk, mk, Gk) {
+      for (let Qk = 0; Qk < kk.length; Qk += 2)
+        if (kk[Qk] === mk && kk[Qk + 1] === Gk) return !0;
       return !1
     }
-    const jX = {
+    const iG = {
       blocksStandingOn: function() {
-        const EE = (0, lE.f)();
-        if (null === EE) return [];
+        const kk = (0, xk.i)();
+        if (null === kk) return [];
         const {
-          api: mE,
-          chunks: XE,
-          tables: uE
-        } = EE;
-        if (!mE.readPosition(mE.localId, HX)) return [];
-        const [OE, pE, UE] = HX, DE = Math.ceil(pE) - 1, qE = [], CE = [];
-        for (let lE = 0; lE < bX.length; lE += 2) {
-          const EE = OE + bX[lE],
-            mE = UE + bX[lE + 1];
-          if (Number.isInteger(EE) || Number.isInteger(mE)) continue;
-          const pE = Math.floor(EE),
-            IE = Math.floor(mE);
-          if (hX(CE, pE, IE)) continue;
-          const cE = XE.TD(pE, DE, IE);
-          uE.isSolidBlockId(cE) && (CE.push(pE, IE), qE.push(uE.nameOfId(cE)))
+          api: mk,
+          chunks: Gk,
+          tables: Qk
+        } = kk;
+        if (!mk.readPosition(mk.localId, PG)) return [];
+        const [hk, ck, Hk] = PG, Jk = Math.ceil(ck) - 1, dk = [], Zk = [];
+        for (let xk = 0; xk < RG.length; xk += 2) {
+          const kk = hk + RG[xk],
+            mk = Hk + RG[xk + 1];
+          if (Number.isInteger(kk) || Number.isInteger(mk)) continue;
+          const ck = Math.floor(kk),
+            jk = Math.floor(mk);
+          if (LG(Zk, ck, jk)) continue;
+          const Mk = Gk.vH(ck, Jk, jk);
+          Qk.isSolidBlockId(Mk) && (Zk.push(ck, jk), dk.push(Qk.nameOfId(Mk)))
         }
-        return qE
+        return dk
       },
       dropAhead: function() {
-        const EE = (0, lE.f)();
-        return null !== EE && 0 !== (RE.s.playerFlags(EE.api.apiView, 0) & RE.Qd.DropAhead)
+        const kk = (0, xk.i)();
+        return null !== kk && 0 !== (Dk.r.playerFlags(kk.api.apiView, 0) & Dk.Dd.DropAhead)
       }
     };
-    var zX = XE(42264),
-      QX = XE(43682),
-      SX = XE(39070),
-      iX = XE(43589);
-    const sX = new Set(["replayLoad", "replaySave", "replaySaveAs", "replayTimelineZoomIn", "replayTimelineZoomOut"]),
-      RX = new Set(["replaySkipBack", "replaySkipForward", "replaySpeedUp", "replaySpeedDown", "replayRecordKeyframe"]);
+    var IG = Gk(42677),
+      TG = Gk(44107),
+      vG = Gk(10204),
+      SG = Gk(44031);
+    const uG = new Set(["replayLoad", "replaySave", "replaySaveAs", "replayTimelineZoomIn", "replayTimelineZoomOut"]),
+      DG = new Set(["replaySkipBack", "replaySkipForward", "replaySpeedUp", "replaySpeedDown", "replayRecordKeyframe"]);
 
-    function BX() {
-      const EE = new Set;
+    function aG() {
+      const kk = new Set;
       return {
-        add: mE => (EE.add(mE), () => {
-          EE.delete(mE)
+        add: mk => (kk.add(mk), () => {
+          kk.delete(mk)
         }),
         fire() {
-          for (const mE of EE) mE()
+          for (const mk of kk) mk()
         }
       }
     }
-    const fX = Object.freeze([]);
+    const wG = Object.freeze([]);
 
-    function KX(EE, mE) {
-      let XE, {
-        rereads: uE,
-        followLocalId: OE
-      } = mE;
-      const lE = () => (XE = (0, cE.k)(XE, EE()), XE);
+    function EG(kk, mk) {
+      let Gk, {
+        rereads: Qk,
+        followLocalId: hk
+      } = mk;
+      const xk = () => (Gk = (0, Mk.p)(Gk, kk()), Gk);
       return {
-        current: lE,
-        watch(EE) {
-          const mE = (0, jE.e)((mE => {
-            uE(mE) && EE(lE())
+        current: xk,
+        watch(kk) {
+          const mk = (0, ik.d)((mk => {
+            Qk(mk) && kk(xk())
           }));
-          if (!OE) return mE;
-          let XE = (0, hE.d)();
-          const UE = (0, pE.x)((() => {
-            const mE = (0, hE.d)();
-            mE !== XE && (XE = mE, EE(lE()))
+          if (!hk) return mk;
+          let Gk = (0, Lk.e)();
+          const Hk = (0, ck.x)((() => {
+            const mk = (0, Lk.e)();
+            mk !== Gk && (Gk = mk, kk(xk()))
           }));
           return () => {
-            mE(), UE()
+            mk(), Hk()
           }
         }
       }
     }
-    const gX = {
-        players: KX((function() {
-          const EE = jE.h.ids(),
-            mE = {};
-          for (const pE of EE) {
-            var XE, uE, OE;
-            mE[pE] = {
-              name: null !== (XE = jE.h.getName(pE)) && void 0 !== XE ? XE : null,
-              ranks: null !== (uE = jE.h.getSetting(pE, "ranks")) && void 0 !== uE ? uE : fX,
-              cosmetics: null !== (OE = (0, jE.l)(pE)) && void 0 !== OE ? OE : null
+    const YG = {
+        players: EG((function() {
+          const kk = ik.h.ids(),
+            mk = {};
+          for (const ck of kk) {
+            var Gk, Qk, hk;
+            mk[ck] = {
+              name: null !== (Gk = ik.h.getName(ck)) && void 0 !== Gk ? Gk : null,
+              ranks: null !== (Qk = ik.h.getSetting(ck, "ranks")) && void 0 !== Qk ? Qk : wG,
+              cosmetics: null !== (hk = (0, ik.i)(ck)) && void 0 !== hk ? hk : null
             }
           }
           return {
-            ids: EE,
-            byId: mE,
-            localId: (0, hE.d)()
+            ids: kk,
+            byId: mk,
+            localId: (0, Lk.e)()
           }
         }), {
-          rereads: EE => "roster" !== EE.kind || EE.members || EE.settings.has("ranks"),
+          rereads: kk => "roster" !== kk.kind || kk.members || kk.settings.has("ranks"),
           followLocalId: !0
         }),
-        lobbyLeaderboardRows: KX((function() {
-          const EE = {};
-          for (const OE of jE.h.ids()) {
-            var mE, XE, uE;
-            EE[OE] = {
-              colour: null !== (mE = jE.h.getSetting(OE, "colorInLobbyLeaderboard")) && void 0 !== mE ? mE : null,
-              values: null !== (XE = jE.h.getSetting(OE, "lobbyLeaderboardValues")) && void 0 !== XE ? XE : null,
-              tags: null !== (uE = jE.h.getSetting(OE, "lobbyLeaderboardTags")) && void 0 !== uE ? uE : null
+        lobbyLeaderboardRows: EG((function() {
+          const kk = {};
+          for (const hk of ik.h.ids()) {
+            var mk, Gk, Qk;
+            kk[hk] = {
+              colour: null !== (mk = ik.h.getSetting(hk, "colorInLobbyLeaderboard")) && void 0 !== mk ? mk : null,
+              values: null !== (Gk = ik.h.getSetting(hk, "lobbyLeaderboardValues")) && void 0 !== Gk ? Gk : null,
+              tags: null !== (Qk = ik.h.getSetting(hk, "lobbyLeaderboardTags")) && void 0 !== Qk ? Qk : null
             }
           }
-          return EE
+          return kk
         }), {
-          rereads: function(EE) {
-            if ("roster" !== EE.kind) return "reset" === EE.kind;
+          rereads: function(kk) {
+            if ("roster" !== kk.kind) return "reset" === kk.kind;
             const {
-              members: mE,
-              settings: XE
-            } = EE;
-            return mE || XE.has("colorInLobbyLeaderboard") || XE.has("lobbyLeaderboardValues") || XE.has("lobbyLeaderboardTags")
+              members: mk,
+              settings: Gk
+            } = kk;
+            return mk || Gk.has("colorInLobbyLeaderboard") || Gk.has("lobbyLeaderboardValues") || Gk.has("lobbyLeaderboardTags")
           },
           followLocalId: !1
         })
       },
-      WX = {
+      OG = {
         cosmeticsUpdated: {
-          watch: EE => (0, jE.e)((mE => {
-            if ("cosmetics" !== mE.kind) return;
-            const XE = (0, hE.d)();
-            EE(mE.updates.map((EE => {
+          watch: kk => (0, ik.d)((mk => {
+            if ("cosmetics" !== mk.kind) return;
+            const Gk = (0, Lk.e)();
+            kk(mk.updates.map((kk => {
               let {
-                nm: mE,
-                Vm: uE,
-                Ym: OE
-              } = EE;
+                Wk: mk,
+                Vk: Qk,
+                zk: hk
+              } = kk;
               return {
-                local: mE === XE,
-                Vm: uE,
-                Ym: OE
+                local: mk === Gk,
+                Vk: Qk,
+                zk: hk
               }
             })))
           }))
         }
       };
-    var xX = XE(5875),
-      NX = XE(2391),
-      FX = XE(1246),
-      wX = XE(43767);
-    let GX = !1,
-      vX = null;
-    var nX = XE(38853),
-      VX = XE(42093);
-    const YX = {
-      setShopOpen(EE) {
-        var mE;
-        null === (mE = (0, lE.f)()) || void 0 === mE || mE.send(vE.d.ShopMenuChanged, (0, vE._)(EE))
+    var KG = Gk(5800),
+      bG = Gk(2300),
+      tG = Gk(1164),
+      BG = Gk(44207);
+    let NG = !1,
+      WG = null;
+    var VG = Gk(39155),
+      zG = Gk(42502);
+    const AG = {
+      setShopOpen(kk) {
+        var mk;
+        null === (mk = (0, xk.i)()) || void 0 === mk || mk.send(Wk.b.ShopMenuChanged, (0, Wk.L)(kk))
       },
-      buyShopItem(EE) {
-        var mE;
+      buyShopItem(kk) {
+        var mk;
         let {
-          categoryKey: XE,
-          itemKey: uE,
-          userInput: OE
-        } = EE;
-        null === (mE = (0, lE.f)()) || void 0 === mE || mE.send(vE.d.ItemBought, {
-          categoryKey: XE,
-          itemKey: uE,
-          shopVersion: qE.d.get("_shopVersion"),
-          userInput: OE
+          categoryKey: Gk,
+          itemKey: Qk,
+          userInput: hk
+        } = kk;
+        null === (mk = (0, xk.i)()) || void 0 === mk || mk.send(Wk.b.ItemBought, {
+          categoryKey: Gk,
+          itemKey: Qk,
+          shopVersion: dk.c.get("_shopVersion"),
+          userInput: hk
         })
       },
-      saveBedwarsQuickBuy(EE) {
-        var mE;
+      saveBedwarsQuickBuy(kk) {
+        var mk;
         let {
-          pins: XE
-        } = EE;
-        null === (mE = (0, lE.f)()) || void 0 === mE || mE.clientApi.sendMessageToServer(nX.d, {
-          bedwarsQuickBuyPins: XE
+          pins: Gk
+        } = kk;
+        null === (mk = (0, xk.i)()) || void 0 === mk || mk.clientApi.sendMessageToServer(VG.d, {
+          bedwarsQuickBuyPins: Gk
         })
       },
-      setLobbyPromoShown(EE) {
-        var mE;
-        null === (mE = (0, lE.f)()) || void 0 === mE || mE.clientApi.sendMessageToServer(VX.g, {
-          shown: EE
+      setLobbyPromoShown(kk) {
+        var mk;
+        null === (mk = (0, xk.i)()) || void 0 === mk || mk.clientApi.sendMessageToServer(zG.k, {
+          shown: kk
         })
       }
     };
-    let kX = !1;
-    var rX = XE(7710);
-    const ZX = im.A.LookFrozen | im.A.ClicksSuppressed;
+    let yG = !1;
+    var FG = Gk(7637);
+    const fG = um.z.LookFrozen | um.z.ClicksSuppressed;
 
-    function dX(EE, mE) {
-      var XE;
-      null !== (XE = (0, lE.f)()) && void 0 !== XE && XE.send(EE, mE) || console.warn(`[bloxd-wasm-client] message ${EE} not sent: no live game or the core's command ring is full`)
-    }(0, zE.o)(GE.ob, (EE => {
-      const mE = (0, nE.f)(GE.ob, EE);
-      void 0 !== mE && IE.n.DI("setDiscordReportKey", mE)
+    function rG(kk, mk) {
+      var Gk;
+      null !== (Gk = (0, xk.i)()) && void 0 !== Gk && Gk.send(kk, mk) || console.warn(`[bloxd-wasm-client] message ${kk} not sent: no live game or the core's command ring is full`)
+    }(0, Ik.p)(Nk.cb, (kk => {
+      const mk = (0, Vk.d)(Nk.cb, kk);
+      void 0 !== mk && jk.l.Ij("setDiscordReportKey", mk)
     }));
-    const aX = {
-      ignorePlayer(EE) {
-        dX(vE.d.IgnoreUser, (0, vE.I)({
-          bC: EE
+    const sG = {
+      ignorePlayer(kk) {
+        rG(Wk.b.IgnoreUser, (0, Wk.x)({
+          Yx: kk
         }))
       },
-      reportPlayer(EE) {
+      reportPlayer(kk) {
         let {
-          playerId: mE,
-          chatMsgId: XE,
-          contextChatMsgIds: uE,
-          policy: OE,
-          details: pE
-        } = EE;
-        dX(vE.d.UserReport, (0, vE.tb)({
-          rD: mE,
-          ZD: XE,
-          policy: OE,
-          dD: pE,
-          aD: uE
+          playerId: mk,
+          chatMsgId: Gk,
+          contextChatMsgIds: Qk,
+          policy: hk,
+          details: ck
+        } = kk;
+        rG(Wk.b.UserReport, (0, Wk.db)({
+          rH: mk,
+          sH: Gk,
+          policy: hk,
+          fH: ck,
+          kJ: Qk
         }))
       },
-      reportWorldCodeChat(EE) {
+      reportWorldCodeChat(kk) {
         let {
-          chatMsgId: mE,
-          policy: XE,
-          details: uE
-        } = EE;
-        dX(vE.d.UserReport, (0, vE.tb)({
-          rD: "",
-          ZD: mE,
-          policy: XE,
-          dD: uE,
-          aD: []
+          chatMsgId: mk,
+          policy: Gk,
+          details: Qk
+        } = kk;
+        rG(Wk.b.UserReport, (0, Wk.db)({
+          rH: "",
+          sH: mk,
+          policy: Gk,
+          fH: Qk,
+          kJ: []
         }))
       },
-      requestDiscordReportKey(EE) {
-        dX(vE.d.ReqDiscordReportKey, (0, vE.U)(EE))
+      requestDiscordReportKey(kk) {
+        rG(Wk.b.ReqDiscordReportKey, (0, Wk.F)(kk))
       },
-      reportLobbyOrGame(EE) {
+      reportLobbyOrGame(kk) {
         let {
-          target: mE,
-          policy: XE,
-          details: uE
-        } = EE;
-        "customGame" === mE ? dX(vE.d.CustomGameReport, (0, vE.x)({
-          policy: XE,
-          dD: uE
-        })) : dX(vE.d.LobbyReport, (0, vE.M)({
-          policy: XE,
-          dD: uE
+          target: mk,
+          policy: Gk,
+          details: Qk
+        } = kk;
+        "customGame" === mk ? rG(Wk.b.CustomGameReport, (0, Wk.r)({
+          policy: Gk,
+          fH: Qk
+        })) : rG(Wk.b.LobbyReport, (0, Wk.z)({
+          policy: Gk,
+          fH: Qk
         }))
       },
-      updateMyCosmetic(EE) {
-        dX(vE.d.UpdateMyCosmetic, (0, vE.rb)(EE))
+      updateMyCosmetic(kk) {
+        rG(Wk.b.UpdateMyCosmetic, (0, Wk.bb)(kk))
       },
-      holdEmoteWheel(EE) {
-        !EE || Rm ? (0, rX.j)(ZX, EE ? ZX : 0) : IE.n.DI("requestEmoteWheelHoldRelease")
+      holdEmoteWheel(kk) {
+        !kk || am ? (0, FG.j)(fG, kk ? fG : 0) : jk.l.Ij("requestEmoteWheelHoldRelease")
       }
     };
-    var tX = XE(43894),
-      Eu = XE(9704);
-    const mu = [0, 0, 0],
-      Xu = [0, 0, 0],
-      uu = [0, 0, 0],
-      Ou = {
-        blockAtViewPoint(EE) {
+    var kQ = Gk(44346),
+      mQ = Gk(9761);
+    const GQ = [0, 0, 0],
+      QQ = [0, 0, 0],
+      hQ = [0, 0, 0],
+      cQ = {
+        blockAtViewPoint(kk) {
           let {
-            x: mE,
-            y: XE
-          } = EE;
-          const uE = (0, lE.f)();
-          if (null === uE || void 0 === uE || !uE.renderFrame.hasView) return null;
+            x: mk,
+            y: Gk
+          } = kk;
+          const Qk = (0, xk.i)();
+          if (null === Qk || void 0 === Qk || !Qk.renderFrame.hasView) return null;
           const {
-            renderFrame: OE,
-            clientApi: pE,
-            api: UE
-          } = uE;
-          let DE = 0;
-          return function(EE, mE, XE, uE, OE, pE) {
-            const lE = [Math.floor(mE[0]), Math.floor(mE[1]), Math.floor(mE[2])],
-              UE = [0, 0, 0],
-              DE = [1 / 0, 1 / 0, 1 / 0],
-              qE = [1 / 0, 1 / 0, 1 / 0];
-            for (let cE = 0; cE < 3; cE++) UE[cE] = Math.sign(XE[cE]), 0 !== UE[cE] && (qE[cE] = Math.abs(1 / XE[cE]), DE[cE] = (lE[cE] + (UE[cE] > 0 ? 1 : 0) - mE[cE]) / XE[cE]);
-            let CE = 0,
-              IE = Math.abs(XE[0]) > Math.abs(XE[1]) ? 0 : 1;
-            for (Math.abs(XE[2]) > Math.abs(XE[IE]) && (IE = 2); CE <= uE;) {
-              if (EE(lE[0], lE[1], lE[2])) return OE[0] = lE[0], OE[1] = lE[1], OE[2] = lE[2], pE[0] = 0, pE[1] = 0, pE[2] = 0, pE[IE] = -UE[IE], !0;
-              IE = DE[0] < DE[1] ? 0 : 1, DE[2] < DE[IE] && (IE = 2), CE = DE[IE], lE[IE] += UE[IE], DE[IE] += qE[IE]
+            renderFrame: hk,
+            clientApi: ck,
+            api: Hk
+          } = Qk;
+          let Jk = 0;
+          return function(kk, mk, Gk, Qk, hk, ck) {
+            const xk = [Math.floor(mk[0]), Math.floor(mk[1]), Math.floor(mk[2])],
+              Hk = [0, 0, 0],
+              Jk = [1 / 0, 1 / 0, 1 / 0],
+              dk = [1 / 0, 1 / 0, 1 / 0];
+            for (let Mk = 0; Mk < 3; Mk++) Hk[Mk] = Math.sign(Gk[Mk]), 0 !== Hk[Mk] && (dk[Mk] = Math.abs(1 / Gk[Mk]), Jk[Mk] = (xk[Mk] + (Hk[Mk] > 0 ? 1 : 0) - mk[Mk]) / Gk[Mk]);
+            let Zk = 0,
+              jk = Math.abs(Gk[0]) > Math.abs(Gk[1]) ? 0 : 1;
+            for (Math.abs(Gk[2]) > Math.abs(Gk[jk]) && (jk = 2); Zk <= Qk;) {
+              if (kk(xk[0], xk[1], xk[2])) return hk[0] = xk[0], hk[1] = xk[1], hk[2] = xk[2], ck[0] = 0, ck[1] = 0, ck[2] = 0, ck[jk] = -Hk[jk], !0;
+              jk = Jk[0] < Jk[1] ? 0 : 1, Jk[2] < Jk[jk] && (jk = 2), Zk = Jk[jk], xk[jk] += Hk[jk], Jk[jk] += dk[jk]
             }
             return !1
-          }(((EE, mE, XE) => (DE = pE.getBlockId(EE, mE, XE), 0 !== DE)), OE.cameraPosition, function(EE, mE, XE, uE) {
-            const OE = 2 * mE - 1,
-              pE = 1 - 2 * XE,
-              lE = EE(0) - OE * EE(3),
-              UE = EE(4) - OE * EE(7),
-              DE = EE(8) - OE * EE(11),
-              qE = EE(1) - pE * EE(3),
-              CE = EE(5) - pE * EE(7),
-              IE = EE(9) - pE * EE(11);
-            uE[0] = UE * IE - DE * CE, uE[1] = DE * qE - lE * IE, uE[2] = lE * CE - UE * qE;
-            const cE = uE[0] * EE(3) + uE[1] * EE(7) + uE[2] * EE(11) < 0 ? -1 : 1,
-              LE = Math.hypot(uE[0], uE[1], uE[2]) * cE;
-            return uE[0] /= LE, uE[1] /= LE, uE[2] /= LE, uE
-          }((EE => RE.s.viewProj(UE.apiView, 0, EE)), mE, XE, mu), 128, Xu, uu) ? {
-            pos: [Xu[0], Xu[1], Xu[2]],
-            normal: [uu[0], uu[1], uu[2]],
-            name: (0, Eu.d)(DE)
+          }(((kk, mk, Gk) => (Jk = ck.getBlockId(kk, mk, Gk), 0 !== Jk)), hk.cameraPosition, function(kk, mk, Gk, Qk) {
+            const hk = 2 * mk - 1,
+              ck = 1 - 2 * Gk,
+              xk = kk(0) - hk * kk(3),
+              Hk = kk(4) - hk * kk(7),
+              Jk = kk(8) - hk * kk(11),
+              dk = kk(1) - ck * kk(3),
+              Zk = kk(5) - ck * kk(7),
+              jk = kk(9) - ck * kk(11);
+            Qk[0] = Hk * jk - Jk * Zk, Qk[1] = Jk * dk - xk * jk, Qk[2] = xk * Zk - Hk * dk;
+            const Mk = Qk[0] * kk(3) + Qk[1] * kk(7) + Qk[2] * kk(11) < 0 ? -1 : 1,
+              nk = Math.hypot(Qk[0], Qk[1], Qk[2]) * Mk;
+            return Qk[0] /= nk, Qk[1] /= nk, Qk[2] /= nk, Qk
+          }((kk => Dk.r.viewProj(Hk.apiView, 0, kk)), mk, Gk, GQ), 128, QQ, hQ) ? {
+            pos: [QQ[0], QQ[1], QQ[2]],
+            normal: [hQ[0], hQ[1], hQ[2]],
+            name: (0, mQ.f)(Jk)
           } : null
         }
       },
-      pu = {
-        setBlockHighlight(EE) {
-          var mE;
-          null === (mE = (0, lE.f)()) || void 0 === mE || mE.setBlockHighlight(EE)
+      xQ = {
+        setBlockHighlight(kk) {
+          var mk;
+          null === (mk = (0, xk.i)()) || void 0 === mk || mk.setBlockHighlight(kk)
         }
       };
-    var lu = XE(2642),
-      Uu = XE(43900),
-      Du = XE(43741),
-      qu = XE(43906),
-      Cu = XE(2788),
-      Iu = XE(962);
-    const cu = {
+    var HQ = Gk(2586),
+      JQ = Gk(44348),
+      dQ = Gk(44183),
+      ZQ = Gk(44352),
+      jQ = Gk(2761),
+      MQ = Gk(932);
+    const nQ = {
         icon: ".EntireInventoryWrapper .InvenBodyRight .InvenItem .DrawnBlockIcon",
         fallbackRem: 4,
         asked: new Set
       },
-      Lu = {
+      eQ = {
         icon: ".EntireInventoryWrapper .LazyLoadedItemWrapper .InvenItem .DrawnBlockIcon",
-        fallbackRem: .9 * cu.fallbackRem,
+        fallbackRem: .9 * nQ.fallbackRem,
         asked: new Set
       },
-      Mu = 2e3,
-      eu = 4;
-    let Au = [],
-      Pu = !1,
-      ou = !1,
-      Ju = !1;
-    const Tu = new Set,
-      yu = [];
-    let bu = 0,
-      Hu = null;
+      XQ = 2e3,
+      UQ = 4;
+    let gQ = [],
+      lQ = !1,
+      pQ = !1,
+      qQ = !1;
+    const CQ = new Set,
+      oQ = [];
+    let RQ = 0,
+      PQ = null;
 
-    function hu() {
-      return Pu && (0, Uu.g)()
+    function LQ() {
+      return lQ && (0, JQ.h)()
     }
 
-    function ju() {
-      let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uE.gameBridge.latest("inventory");
-      if (Ju && !ou) {
-        for (const XE of EE.player) {
-          var mE;
-          if (null !== XE) zu(null !== (mE = XE.icon) && void 0 !== mE ? mE : XE.name, cu)
+    function iQ() {
+      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Qk.gameBridge.latest("inventory");
+      if (qQ && !pQ) {
+        for (const Gk of kk.player) {
+          var mk;
+          if (null !== Gk) IQ(null !== (mk = Gk.icon) && void 0 !== mk ? mk : Gk.name, nQ)
         }
-        for (const EE of [...RE.J, ...Au]) zu(EE, Lu);
-        Su()
+        for (const kk of [...Dk.J, ...gQ]) IQ(kk, eQ);
+        vQ()
       }
     }
 
-    function zu(EE, mE) {
-      mE.asked.has(EE) || Tu.has(EE) || ("model" === uE.gameBridge.lookup("itemIcon", EE).kind ? (mE.asked.add(EE), yu.push({
-        name: EE,
-        slot: mE
-      })) : Tu.add(EE))
+    function IQ(kk, mk) {
+      mk.asked.has(kk) || CQ.has(kk) || ("model" === Qk.gameBridge.lookup("itemIcon", kk).kind ? (mk.asked.add(kk), oQ.push({
+        name: kk,
+        slot: mk
+      })) : CQ.add(kk))
     }
 
-    function Qu(EE) {
-      Au = EE, ju()
+    function TQ(kk) {
+      gQ = kk, iQ()
     }
 
-    function Su() {
-      !Ju || ou || null !== Hu || 0 === yu.length || bu >= eu || (Hu = (0, Iu.g)((() => {
-        Hu = null;
-        const EE = yu.shift();
-        void 0 !== EE && Ju && (bu++, async function(EE, mE) {
-          var XE, OE;
-          if (await (0, Uu.n)(), !Ju) return void mE.asked.delete(EE);
-          if (!(0, Uu.g)()) return void(ou = !0);
-          const pE = window.devicePixelRatio,
-            lE = null !== (XE = null === (OE = document.querySelector(mE.icon)) || void 0 === OE ? void 0 : OE.getBoundingClientRect().width) && void 0 !== XE ? XE : 0,
-            UE = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
-            DE = Math.round((lE > 0 ? lE : mE.fallbackRem * UE) * pE);
+    function vQ() {
+      !qQ || pQ || null !== PQ || 0 === oQ.length || RQ >= UQ || (PQ = (0, MQ.h)((() => {
+        PQ = null;
+        const kk = oQ.shift();
+        void 0 !== kk && qQ && (RQ++, async function(kk, mk) {
+          var Gk, hk;
+          if (await (0, JQ.k)(), !qQ) return void mk.asked.delete(kk);
+          if (!(0, JQ.h)()) return void(pQ = !0);
+          const ck = window.devicePixelRatio,
+            xk = null !== (Gk = null === (hk = document.querySelector(mk.icon)) || void 0 === hk ? void 0 : hk.getBoundingClientRect().width) && void 0 !== Gk ? Gk : 0,
+            Hk = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
+            Jk = Math.round((xk > 0 ? xk : mk.fallbackRem * Hk) * ck);
           try {
-            await uE.gameBridge.query("blockIcon", {
-              name: EE,
-              size: DE,
-              lineWidth: (0, Cu.b)(pE)
-            }) || mE.asked.delete(EE)
+            await Qk.gameBridge.query("blockIcon", {
+              name: kk,
+              size: Jk,
+              lineWidth: (0, jQ.c)(ck)
+            }) || mk.asked.delete(kk)
           } catch {
-            mE.asked.delete(EE)
+            mk.asked.delete(kk)
           }
-        }(EE.name, EE.slot).finally((() => {
-          bu--, Su()
-        })), Su())
+        }(kk.name, kk.slot).finally((() => {
+          RQ--, vQ()
+        })), vQ())
       }), {
-        timeoutMs: Mu
+        timeoutMs: XQ
       }))
     }
-    var iu = XE(9696),
-      su = XE(7889);
-    const Ru = "particle-",
-      Bu = new Set(su.e);
+    var SQ = Gk(9745),
+      uQ = Gk(7827);
+    const DQ = "particle-",
+      aQ = new Set(uQ.d);
 
-    function fu(EE) {
-      return Bu.has(EE)
+    function wQ(kk) {
+      return aQ.has(kk)
     }
-    var Ku = XE(43914),
-      gu = XE(6334),
-      Wu = XE(6343);
-    let xu = null,
-      Nu = null;
+    var EQ = Gk(44355),
+      YQ = Gk(6291),
+      OQ = Gk(6294);
+    let KQ = null,
+      bQ = null;
 
-    function Fu(EE) {
-      const mE = EE.startsWith(Wu.g),
-        [XE, uE = XE, OE = XE] = (mE ? EE.slice(Wu.g.length) : EE).split(Wu.d);
+    function tQ(kk) {
+      const mk = kk.startsWith(OQ.l),
+        Gk = kk.startsWith(OQ.o),
+        [Qk, hk = Qk, ck = Qk] = (mk ? kk.slice(OQ.l.length) : Gk ? kk.slice(OQ.o.length) : kk).split(OQ.i);
       return {
-        top: XE,
-        left: uE,
-        right: OE,
-        half: mE
+        top: Qk,
+        left: hk,
+        right: ck,
+        half: mk,
+        pane: Gk
       }
     }
 
-    function wu(EE) {
-      const mE = null === xu ? void 0 : (0, gu.c)(EE),
-        XE = void 0 === mE ? 0 : xu.codes[mE];
-      return 0 === XE ? void 0 : xu.pool[XE - 1]
+    function BQ(kk) {
+      const mk = null === KQ ? void 0 : (0, YQ.e)(kk),
+        Gk = void 0 === mk ? 0 : KQ.codes[mk];
+      return 0 === Gk ? void 0 : KQ.pool[Gk - 1]
     }
-    var Gu = XE(6328);
-    let vu = null,
-      nu = null;
-    let Vu = null,
-      Yu = null;
+    var NQ = Gk(6284);
+    let WQ = null,
+      VQ = null;
+    let zQ = null,
+      AQ = null;
 
-    function ku(EE) {
-      var mE, XE;
-      return null !== (mE = null === (XE = Yu) || void 0 === XE ? void 0 : XE.drawnBlockModelIconUrl(EE)) && void 0 !== mE ? mE : null
+    function yQ(kk) {
+      var mk, Gk;
+      return null !== (mk = null === (Gk = AQ) || void 0 === Gk ? void 0 : Gk.drawnBlockModelIconUrl(kk)) && void 0 !== mk ? mk : null
     }
-    var ru = XE(41223),
-      Zu = XE(41249);
-    const du = "item:";
-    let au = null,
-      tu = null,
-      EO = null,
-      mO = null,
-      XO = !1,
-      uO = !1;
+    var FQ = Gk(41587),
+      fQ = Gk(41616);
+    const rQ = "item:";
+    let sQ = null,
+      kh = null,
+      mh = null,
+      Gh = null,
+      Qh = !1,
+      hh = !1;
 
-    function OO() {
-      return uO || (uO = !0, (Vu ??= XE.e(3).then((() => XE(64370))).then((EE => (Yu = EE, !0)), (EE => (console.warn("Block model icons failed to load, so model blocks show their flat sprite", EE), !1))), Vu).then((EE => {
-        EE && (0, lu.d)()
-      }))), EO ??= Promise.all([(0, Gu.d)(), (Nu ??= XE.e(0).then((() => XE(64356))).then((EE => {
+    function ch() {
+      return hh || (hh = !0, (zQ ??= Gk.e(3).then((() => Gk(65274))).then((kk => (AQ = kk, !0)), (kk => (console.warn("Block model icons failed to load, so model blocks show their flat sprite", kk), !1))), zQ).then((kk => {
+        kk && (0, HQ.b)()
+      }))), mh ??= Promise.all([(0, NQ.h)(), (bQ ??= Gk.e(0).then((() => Gk(65266))).then((kk => {
         let {
-          BLOCK_FACE_RUNS: mE,
-          BLOCK_FACES: XE,
-          MAX_FACE_ITEM_ID: uE
-        } = EE;
-        xu = {
-          codes: (0, Wu.r)(mE, uE + 1),
-          pool: XE.split(Wu.m).map(Fu)
+          BLOCK_FACE_RUNS: mk,
+          BLOCK_FACES: Gk,
+          MAX_FACE_ITEM_ID: Qk
+        } = kk;
+        KQ = {
+          codes: (0, OQ.E)(mk, Qk + 1),
+          pool: Gk.split(OQ.u).map(tQ)
         }
-      }), (EE => {
-        throw Nu = null, EE
-      })), Nu), (0, Zu.g)(), XE.e(281).then((() => XE(38848)))]).then((EE => {
-        let [, , mE, XE] = EE;
-        mE.followBundledTextures(), au = mE, tu = XE, (0, lu.d)()
-      }), (EE => {
-        EO = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", EE)
-      })), EO
+      }), (kk => {
+        throw bQ = null, kk
+      })), bQ), (0, fQ.g)(), Gk.e(288).then((() => Gk(39146)))]).then((kk => {
+        let [, , mk, Gk] = kk;
+        mk.followBundledTextures(), sQ = mk, kh = Gk, (0, HQ.b)()
+      }), (kk => {
+        mh = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", kk)
+      })), mh
     }
 
-    function pO(EE) {
-      var mE, XE;
-      return null !== (mE = null === (XE = (0, ru.h)()) || void 0 === XE ? void 0 : XE.textureUrl(EE)) && void 0 !== mE ? mE : au.itemSpriteUrl(EE)
+    function xh(kk) {
+      var mk, Gk;
+      return null !== (mk = null === (Gk = (0, FQ.i)()) || void 0 === Gk ? void 0 : Gk.textureUrl(kk)) && void 0 !== mk ? mk : sQ.itemSpriteUrl(kk)
     }
 
-    function lO(EE) {
-      var mE, XE;
-      return null !== (mE = null === (XE = (0, ru.h)()) || void 0 === XE ? void 0 : XE.textureUrl(EE)) && void 0 !== mE ? mE : au.blockTextureUrl(EE)
+    function Hh(kk) {
+      var mk, Gk;
+      return null !== (mk = null === (Gk = (0, FQ.i)()) || void 0 === Gk ? void 0 : Gk.textureUrl(kk)) && void 0 !== mk ? mk : sQ.blockTextureUrl(kk)
     }
 
-    function UO(EE) {
-      var mE;
-      return null !== (mE = (0, Gu.c)(EE)) && void 0 !== mE ? mE : EE
+    function Jh(kk) {
+      var mk;
+      return null !== (mk = (0, NQ.e)(kk)) && void 0 !== mk ? mk : kk
     }
 
-    function DO(EE) {
-      const mE = (0, ru.h)();
-      return null !== mE && (null !== mE.textureUrl(UO(EE)) || function(EE) {
-        var mE, XE;
-        return null !== (mE = null === (XE = Yu) || void 0 === XE ? void 0 : XE.blockModelIconModels(EE)) && void 0 !== mE ? mE : [EE]
-      }(EE).some((EE => null !== mE.modelUrl(EE))))
+    function dh(kk) {
+      const mk = (0, FQ.i)();
+      return null !== mk && (null !== mk.textureUrl(Jh(kk)) || function(kk) {
+        var mk, Gk;
+        return null !== (mk = null === (Gk = AQ) || void 0 === Gk ? void 0 : Gk.blockModelIconModels(kk)) && void 0 !== mk ? mk : [kk]
+      }(kk).some((kk => null !== mk.modelUrl(kk))))
     }
 
-    function qO(EE, mE) {
-      var XE, uE, OE;
-      return null !== (XE = null !== (uE = null !== (OE = lO(EE)) && void 0 !== OE ? OE : null === mE || void 0 === mE ? void 0 : mE.rotated[EE]) && void 0 !== uE ? uE : null === mE || void 0 === mE ? void 0 : mE.animated[EE]) && void 0 !== XE ? XE : au.notFoundUrl()
+    function Zh(kk, mk) {
+      var Gk, Qk, hk;
+      return null !== (Gk = null !== (Qk = null !== (hk = Hh(kk)) && void 0 !== hk ? hk : null === mk || void 0 === mk ? void 0 : mk.rotated[kk]) && void 0 !== Qk ? Qk : null === mk || void 0 === mk ? void 0 : mk.animated[kk]) && void 0 !== Gk ? Gk : sQ.notFoundUrl()
     }
 
-    function CO(EE) {
-      return void 0 !== (0, gu.c)(EE) ? EE : /^[1-9][0-9]*$/.test(EE) ? (0, gu.d)(Number(EE)) : void 0
+    function jh(kk) {
+      return void 0 !== (0, YQ.e)(kk) ? kk : /^[1-9][0-9]*$/.test(kk) ? (0, YQ.f)(Number(kk)) : void 0
     }
 
-    function IO(EE) {
-      var mE;
-      if (EE.startsWith(du)) {
-        var XE;
-        const mE = (0, Gu.c)(EE.slice(5));
-        return null !== (XE = void 0 === mE ? null : pO(mE)) && void 0 !== XE ? XE : au.notFoundUrl()
+    function Mh(kk) {
+      var mk;
+      if (kk.startsWith(rQ)) {
+        var Gk;
+        const mk = (0, NQ.e)(kk.slice(5));
+        return null !== (Gk = void 0 === mk ? null : xh(mk)) && void 0 !== Gk ? Gk : sQ.notFoundUrl()
       }
-      return null !== (mE = au.particleUrl(EE)) && void 0 !== mE ? mE : au.notFoundUrl()
+      return null !== (mk = sQ.particleUrl(kk)) && void 0 !== mk ? mk : sQ.notFoundUrl()
     }
 
-    function cO(EE, mE) {
-      return "StairsBlock" === EE ? EE : mE ? "SlabBlock" : "CubeBlock"
+    function nh(kk, mk) {
+      let {
+        half: Gk,
+        pane: Qk
+      } = mk;
+      return Qk ? "PaneBlock" : "StairsBlock" === kk ? kk : Gk ? "SlabBlock" : "CubeBlock"
     }
-    const LO = {
-        async blockIcon(EE) {
-          var mE;
+    const eh = {
+        async blockIcon(kk) {
+          var mk;
           let {
-            name: uE,
-            size: OE,
-            lineWidth: pE
-          } = EE;
-          await OO();
-          const lE = null !== (mE = CO(uE)) && void 0 !== mE ? mE : uE,
-            UE = function(EE, mE, XE) {
-              return null !== Yu && Yu.hasBlockModelIcon(EE) ? Yu.getBlockModelIconUrl(EE, mE, XE) : null
-            }(lE, OE, pE);
-          if (null !== UE) return UE;
-          const DE = wu(lE),
-            qE = (0, gu.c)(lE),
-            CE = void 0 === qE || null === tu ? void 0 : tu.itemTypeNameOf(qE);
-          if (null === au || void 0 === DE) return "";
-          const IE = [DE.top, DE.left, DE.right].some((EE => null === lO(EE))),
-            cE = IE ? await (mO ??= XE.e(9).then((() => XE(39106))).then((EE => (XO && (XO = !1, (0, lu.d)()), {
-              rotated: EE.rotatedBlockTextures,
-              animated: EE.animatedBlockTextures
-            })), (EE => (mO = null, XO = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so some block icons stay blank", EE), null))), mO) : null;
-          if (IE && null === cE) return "";
-          const LE = {
-              top: qO(DE.top, cE),
-              left: qO(DE.left, cE),
-              right: qO(DE.right, cE),
-              itemType: cO(CE, DE.half)
+            name: Qk,
+            size: hk,
+            lineWidth: ck
+          } = kk;
+          await ch();
+          const xk = null !== (mk = jh(Qk)) && void 0 !== mk ? mk : Qk,
+            Hk = function(kk, mk, Gk) {
+              return null !== AQ && AQ.hasBlockModelIcon(kk) ? AQ.getBlockModelIconUrl(kk, mk, Gk) : null
+            }(xk, hk, ck);
+          if (null !== Hk) return Hk;
+          const Jk = BQ(xk),
+            dk = (0, YQ.e)(xk),
+            Zk = void 0 === dk || null === kh ? void 0 : kh.itemTypeNameOf(dk);
+          if (null === sQ || void 0 === Jk) return "";
+          const jk = [Jk.top, Jk.left, Jk.right].some((kk => null === Hh(kk))),
+            Mk = jk ? await (Gh ??= Gk.e(9).then((() => Gk(39389))).then((kk => (Qh && (Qh = !1, (0, HQ.b)()), {
+              rotated: kk.rotatedBlockTextures,
+              animated: kk.animatedBlockTextures
+            })), (kk => (Gh = null, Qh = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so some block icons stay blank", kk), null))), Gh) : null;
+          if (jk && null === Mk) return "";
+          const nk = {
+              top: Zh(Jk.top, Mk),
+              left: Zh(Jk.left, Mk),
+              right: Zh(Jk.right, Mk),
+              itemType: nh(Zk, Jk)
             },
-            ME = (0, ru.g)(),
-            eE = 0 === ME ? lE : `${lE}#${ME}`;
-          return (await (vu ??= XE.e(1).then((() => XE(64362))).then((EE => (nu = EE, EE)), (EE => {
-            throw vu = null, EE
-          })), vu)).drawBlockIconUrl(eE, OE, pE, (() => LE))
+            ek = (0, FQ.e)(),
+            Xk = 0 === ek ? xk : `${xk}#${ek}`;
+          return (await (WQ ??= Gk.e(1).then((() => Gk(65269))).then((kk => (VQ = kk, kk)), (kk => {
+            throw WQ = null, kk
+          })), WQ)).drawBlockIconUrl(Xk, hk, ck, (() => nk))
         }
       },
-      MO = {
-        itemIcon: function(EE) {
-          var mE, XE, OE, pE;
-          if (null === au) return OO(), uE.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(EE);
-          if (fu(EE)) return {
+      Xh = {
+        itemIcon: function(kk) {
+          var mk, Gk, hk, ck;
+          if (null === sQ) return ch(), Qk.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(kk);
+          if (wQ(kk)) return {
             kind: "icon",
-            url: null !== (XE = null !== (OE = null === (pE = (0, ru.h)()) || void 0 === pE ? void 0 : pE.textureUrl(EE)) && void 0 !== OE ? OE : au.ingameIconUrl(EE)) && void 0 !== XE ? XE : au.notFoundUrl()
+            url: null !== (Gk = null !== (hk = null === (ck = (0, FQ.i)()) || void 0 === ck ? void 0 : ck.textureUrl(kk)) && void 0 !== hk ? hk : sQ.ingameIconUrl(kk)) && void 0 !== Gk ? Gk : sQ.notFoundUrl()
           };
-          if (EE.startsWith(Ru)) return {
+          if (kk.startsWith(DQ)) return {
             kind: "icon",
-            url: IO(EE.slice(9))
+            url: Mh(kk.slice(9))
           };
-          if (0 === (0, gu.g)()) return (0, Ku.c)(), uE.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(EE);
-          const lE = null !== (mE = CO(EE)) && void 0 !== mE ? mE : EE,
-            UE = (0, gu.c)(lE),
-            DE = void 0 === UE ? void 0 : tu.itemTypeNameOf(UE);
-          if (void 0 !== wu(lE)) return {
+          if (0 === (0, YQ.j)()) return (0, EQ.e)(), Qk.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(kk);
+          const xk = null !== (mk = jh(kk)) && void 0 !== mk ? mk : kk,
+            Hk = (0, YQ.e)(xk),
+            Jk = void 0 === Hk ? void 0 : kh.itemTypeNameOf(Hk);
+          if (void 0 !== BQ(xk)) return {
             kind: "drawnBlock"
           };
-          const qE = function(EE) {
-            var mE;
-            return null !== (mE = pO(UO(EE))) && void 0 !== mE ? mE : au.notFoundUrl()
-          }(lE);
-          if (function(EE) {
-              return null !== Yu && Yu.hasBlockModelIcon(EE)
-            }(lE) && !DO(lE)) return {
+          const dk = function(kk) {
+            var mk;
+            return null !== (mk = xh(Jh(kk))) && void 0 !== mk ? mk : sQ.notFoundUrl()
+          }(xk);
+          if (function(kk) {
+              return null !== AQ && AQ.hasBlockModelIcon(kk)
+            }(xk) && !dh(xk)) return {
             kind: "model",
-            url: qE,
-            drawn: ku(lE)
+            url: dk,
+            drawn: yQ(xk)
           };
-          if ("Gun" === DE) return {
+          if ("Gun" === Jk) return {
             kind: "gun",
-            url: qE
+            url: dk
           };
-          if (void 0 !== UE && "GrayscaleArmour" === tu.itemTypeOf(UE) || Object.hasOwn(iu.d, lE)) {
-            var CE;
-            const mE = null !== (CE = (0, iu.f)(EE)) && void 0 !== CE ? CE : (0, iu.f)(lE);
-            if (mE) return {
+          if (void 0 !== Hk && "GrayscaleArmour" === kh.itemTypeOf(Hk) || Object.hasOwn(SQ.b, xk)) {
+            var Zk;
+            const mk = null !== (Zk = (0, SQ.f)(kk)) && void 0 !== Zk ? Zk : (0, SQ.f)(xk);
+            if (mk) return {
               kind: "item",
-              url: qE,
-              tint: mE
+              url: dk,
+              tint: mk
             }
           }
           return {
             kind: "item",
-            url: qE
+            url: dk
           }
         },
-        hasIcon: function(EE) {
-          return void 0 !== CO(EE) || fu(EE) || EE.startsWith(Ru)
+        hasIcon: function(kk) {
+          return void 0 !== jh(kk) || wQ(kk) || kk.startsWith(DQ)
         },
-        isItemName: function(EE) {
-          return void 0 !== CO(EE)
+        isItemName: function(kk) {
+          return void 0 !== jh(kk)
         }
       };
 
-    function eO() {
-      (0, uE.installPageSources)({
+    function Uh() {
+      (0, Qk.installPageSources)({
         commands: {
-          ...uE.DEFAULT_CLIENT_PAGE_SOURCES.commands,
-          setChunkAddDistance: Du.l,
-          prewarmCreativeIcons: Qu
+          ...Qk.DEFAULT_CLIENT_PAGE_SOURCES.commands,
+          setChunkAddDistance: dQ.o,
+          prewarmCreativeIcons: TQ
         },
-        queries: LO,
+        queries: eh,
         lookups: {
-          ...uE.DEFAULT_CLIENT_PAGE_SOURCES.lookups,
-          ...MO,
-          DH: Du.e,
-          drawCallStats: qu.k,
-          iconsDrawAhead: hu
+          ...Qk.DEFAULT_CLIENT_PAGE_SOURCES.lookups,
+          ...Xh,
+          pR: dQ.f,
+          drawCallStats: ZQ.g,
+          iconsDrawAhead: LQ
         }
-      }), (0, lu.d)(), OO(), (0, Gm.isWebKit)() || (0, Uu.n)(), Pu || (Pu = !0, IE.n.subscribe("gameJoined", (() => {
-        var EE;
-        Ju = !1, null === (EE = Hu) || void 0 === EE || EE(), Hu = null;
+      }), (0, HQ.b)(), ch(), (0, Wm.isWebKit)() || (0, JQ.k)(), lQ || (lQ = !0, jk.l.subscribe("gameJoined", (() => {
+        var kk;
+        qQ = !1, null === (kk = PQ) || void 0 === kk || kk(), PQ = null;
         for (const {
-            name: mE,
-            slot: XE
+            name: mk,
+            slot: Gk
           }
-          of yu.splice(0)) XE.asked.delete(mE)
-      })), IE.n.subscribe("gamePlayable", (() => {
-        Ju = !0, ju()
-      })), uE.gameBridge.subscribe("inventory", ju), uE.gameBridge.subscribe("itemIconsVersion", (() => {
-        Tu.clear(), ju()
+          of oQ.splice(0)) Gk.asked.delete(mk)
+      })), jk.l.subscribe("gamePlayable", (() => {
+        qQ = !0, iQ()
+      })), Qk.gameBridge.subscribe("inventory", iQ), Qk.gameBridge.subscribe("itemIconsVersion", (() => {
+        CQ.clear(), iQ()
       })))
     }
-    var AO = XE(743),
-      PO = XE(43917);
+    var gh = Gk(732),
+      lh = Gk(44364);
 
-    function oO(EE) {
-      return EE.map(Math.floor).join(" ")
+    function ph(kk) {
+      return kk.map(Math.floor).join(" ")
     }
 
-    function JO(EE) {
-      return null === EE.amount || 1 === EE.amount ? EE.name : `${EE.amount} ${EE.name}`
+    function qh(kk) {
+      return null === kk.amount || 1 === kk.amount ? kk.name : `${kk.amount} ${kk.name}`
     }
-    var TO = XE(43592);
+    var Ch = Gk(44035);
 
-    function yO(EE) {
-      var mE, XE, uE;
-      if (!EE) return TO.g;
-      const OE = EE.playerFeet();
-      if (!OE) return "The player isn't in the world yet, so nothing in it can be seen.";
+    function oh(kk) {
+      var mk, Gk, Qk;
+      if (!kk) return Ch.c;
+      const hk = kk.playerFeet();
+      if (!hk) return "The player isn't in the world yet, so nothing in it can be seen.";
       const {
-        slots: pE,
-        heldSlot: lE
-      } = EE.inventory();
-      return function(EE) {
-        const mE = [];
-        null !== EE.game && mE.push(`Game: ${EE.game}.`);
-        const XE = null === EE.health ? "" : `, health ${Math.round(EE.health)}${null===EE.maxHealth?"":` of ${Math.round(EE.maxHealth)}`}`;
-        mE.push(`The player (the creator) stands at ${oO(EE.position)}${XE}, ${EE.creative?"in":"not in"} creative mode.`);
-        const uE = EE.slots[EE.heldSlot];
-        mE.push(uE ? `Holding (slot ${EE.heldSlot}): ${JO(uE)}.` : `Holding nothing (slot ${EE.heldSlot} is empty).`);
-        const OE = EE.slots.flatMap(((EE, mE) => EE ? [`slot ${mE}: ${JO(EE)}`] : []));
-        mE.push(OE.length > 0 ? `Inventory: ${OE.join(", ")}.` : "Inventory: empty.");
-        const pE = mE => Math.hypot(mE.position[0] - EE.position[0], mE.position[1] - EE.position[1], mE.position[2] - EE.position[2]),
-          lE = [...EE.nearby].sort(((EE, mE) => pE(EE) - pE(mE)));
-        if (0 === lE.length) mE.push("No other players or mobs are near enough to see.");
+        slots: ck,
+        heldSlot: xk
+      } = kk.inventory();
+      return function(kk) {
+        const mk = [];
+        null !== kk.game && mk.push(`Game: ${kk.game}.`);
+        const Gk = null === kk.health ? "" : `, health ${Math.round(kk.health)}${null===kk.maxHealth?"":` of ${Math.round(kk.maxHealth)}`}`;
+        mk.push(`The player (the creator) stands at ${ph(kk.position)}${Gk}, ${kk.creative?"in":"not in"} creative mode.`);
+        const Qk = kk.slots[kk.heldSlot];
+        mk.push(Qk ? `Holding (slot ${kk.heldSlot}): ${qh(Qk)}.` : `Holding nothing (slot ${kk.heldSlot} is empty).`);
+        const hk = kk.slots.flatMap(((kk, mk) => kk ? [`slot ${mk}: ${qh(kk)}`] : []));
+        mk.push(hk.length > 0 ? `Inventory: ${hk.join(", ")}.` : "Inventory: empty.");
+        const ck = mk => Math.hypot(mk.position[0] - kk.position[0], mk.position[1] - kk.position[1], mk.position[2] - kk.position[2]),
+          xk = [...kk.nearby].sort(((kk, mk) => ck(kk) - ck(mk)));
+        if (0 === xk.length) mk.push("No other players or mobs are near enough to see.");
         else {
-          mE.push("Near them, nearest first:");
-          for (const EE of lE.slice(0, 20)) {
-            const XE = "player" === EE.kind ? `player "${EE.name||"?"}"` : EE.name && EE.name !== EE.kind ? `${EE.kind} "${EE.name}"` : EE.kind,
-              uE = Math.round(pE(EE));
-            mE.push(`- ${XE} at ${oO(EE.position)}, ${uE} block${1===uE?"":"s"} away`)
+          mk.push("Near them, nearest first:");
+          for (const kk of xk.slice(0, 20)) {
+            const Gk = "player" === kk.kind ? `player "${kk.name||"?"}"` : kk.name && kk.name !== kk.kind ? `${kk.kind} "${kk.name}"` : kk.kind,
+              Qk = Math.round(ck(kk));
+            mk.push(`- ${Gk} at ${ph(kk.position)}, ${Qk} block${1===Qk?"":"s"} away`)
           }
-          lE.length > 20 && mE.push(`- and ${lE.length-20} more further away`)
+          xk.length > 20 && mk.push(`- and ${xk.length-20} more further away`)
         }
-        return EE.droppedItems > 0 && mE.push(`${EE.droppedItems} dropped item${1===EE.droppedItems?" is":"s are"} on the ground nearby.`), mE.join("\n")
+        return kk.droppedItems > 0 && mk.push(`${kk.droppedItems} dropped item${1===kk.droppedItems?" is":"s are"} on the ground nearby.`), mk.join("\n")
       }({
-        game: null !== (mE = (0, rm.d)().gameNameWithVariation) && void 0 !== mE ? mE : null,
-        position: OE,
-        health: null !== (XE = qE.d.get("_health")) && void 0 !== XE ? XE : null,
-        maxHealth: null !== (uE = qE.d.get("_totalMaxHealth")) && void 0 !== uE ? uE : null,
-        creative: !0 === qE.d.get("creative"),
-        heldSlot: lE,
-        slots: pE,
-        nearby: EE.nearby(),
-        droppedItems: EE.droppedItems()
+        game: null !== (mk = (0, Fm.c)().gameNameWithVariation) && void 0 !== mk ? mk : null,
+        position: hk,
+        health: null !== (Gk = dk.c.get("_health")) && void 0 !== Gk ? Gk : null,
+        maxHealth: null !== (Qk = dk.c.get("_totalMaxHealth")) && void 0 !== Qk ? Qk : null,
+        creative: !0 === dk.c.get("creative"),
+        heldSlot: xk,
+        slots: ck,
+        nearby: kk.nearby(),
+        droppedItems: kk.droppedItems()
       })
     }
 
-    function bO(EE) {
-      if (null === EE || void 0 === EE || !EE.isCoreRunning) return null;
+    function Rh(kk) {
+      if (null === kk || void 0 === kk || !kk.isCoreRunning) return null;
       const {
-        api: mE,
-        chunks: XE,
-        items: uE,
-        tables: OE
-      } = EE;
+        api: mk,
+        chunks: Gk,
+        items: Qk,
+        tables: hk
+      } = kk;
       return {
         playerFeet() {
-          const EE = mE.Fy(mE.localId);
-          return null !== EE && void 0 !== EE && EE.every(Number.isFinite) ? EE : null
+          const kk = mk.zC(mk.localId);
+          return null !== kk && void 0 !== kk && kk.every(Number.isFinite) ? kk : null
         },
-        chunkBlocks: EE => XE.isLoaded(EE[0], EE[1], EE[2]) ? (EE, mE, uE) => XE.TD(EE, mE, uE) : null,
-        blockName: EE => OE.nameOfId(EE),
+        chunkBlocks: kk => Gk.isLoaded(kk[0], kk[1], kk[2]) ? (kk, mk, Qk) => Gk.vH(kk, mk, Qk) : null,
+        blockName: kk => hk.nameOfId(kk),
         inventory: () => ({
-          slots: uE.playerItems().map((EE => EE ? {
-            name: EE.name,
-            amount: EE.amount
+          slots: Qk.playerItems().map((kk => kk ? {
+            name: kk.name,
+            amount: kk.amount
           } : null)),
-          heldSlot: uE.selectedSlot
+          heldSlot: Qk.selectedSlot
         }),
         nearby() {
-          const XE = [];
-          for (let OE = 0; OE < mE.idStr.length; OE++) {
-            var uE;
-            const pE = mE.idStr[OE],
-              lE = mE.serverIds[OE],
-              UE = mE.kinds[OE];
-            if (null === pE || mE.isLocal(lE) || UE >>> RE.d !== RE.o.Lifeform) continue;
-            const DE = mE.Fy(lE),
-              qE = AO.g[UE & RE.e];
-            DE && void 0 !== qE && XE.push({
-              kind: "Player" === qE ? "player" : qE,
-              name: null !== (uE = EE.clientApi.getEntityName(pE)) && void 0 !== uE ? uE : null,
-              position: DE
+          const Gk = [];
+          for (let hk = 0; hk < mk.idStr.length; hk++) {
+            var Qk;
+            const ck = mk.idStr[hk],
+              xk = mk.serverIds[hk],
+              Hk = mk.kinds[hk];
+            if (null === ck || mk.isLocal(xk) || Hk >>> Dk.d !== Dk.p.Lifeform) continue;
+            const Jk = mk.zC(xk),
+              dk = gh.g[Hk & Dk.e];
+            Jk && void 0 !== dk && Gk.push({
+              kind: "Player" === dk ? "player" : dk,
+              name: null !== (Qk = kk.clientApi.getEntityName(ck)) && void 0 !== Qk ? Qk : null,
+              position: Jk
             })
           }
-          return XE
+          return Gk
         },
         droppedItems() {
-          let EE = 0;
-          for (let XE = 0; XE < mE.idStr.length; XE++) null !== mE.idStr[XE] && mE.kinds[XE] >>> RE.d === RE.o.Item && EE++;
-          return EE
+          let kk = 0;
+          for (let Gk = 0; Gk < mk.idStr.length; Gk++) null !== mk.idStr[Gk] && mk.kinds[Gk] >>> Dk.d === Dk.p.Item && kk++;
+          return kk
         }
       }
     }
-    const HO = {
-        worldCodeAiChunk: EE => Promise.resolve(function(EE, mE) {
-          if (!EE) return TO.c;
-          const XE = EE.playerFeet();
-          if (!XE) return "The player isn't in the world yet, so no blocks can be seen.";
-          const uE = sE.f.hI,
-            OE = (0, PO.g)(null !== mE && void 0 !== mE ? mE : XE, uE),
-            pE = EE.chunkBlocks(OE);
-          return pE ? (0, PO.e)(OE, uE, ((mE, XE, uE) => {
-            const OE = pE(mE, XE, uE);
-            return 0 === OE ? null : EE.blockName(OE).split("|")[0]
-          }), XE) : `The chunk from ${OE.join(" ")} isn't loaded: only chunks near the player are. The player's feet are at ${XE.map(Math.floor).join(" ")}.`
-        }(bO((0, lE.f)()), EE)),
-        worldCodeAiGameState: () => Promise.resolve(yO(bO((0, lE.f)())))
+    const Ph = {
+        worldCodeAiChunk: kk => Promise.resolve(function(kk, mk) {
+          if (!kk) return Ch.b;
+          const Gk = kk.playerFeet();
+          if (!Gk) return "The player isn't in the world yet, so no blocks can be seen.";
+          const Qk = uk.f.Nj,
+            hk = (0, lh.f)(null !== mk && void 0 !== mk ? mk : Gk, Qk),
+            ck = kk.chunkBlocks(hk);
+          return ck ? (0, lh.b)(hk, Qk, ((mk, Gk, Qk) => {
+            const hk = ck(mk, Gk, Qk);
+            return 0 === hk ? null : kk.blockName(hk).split("|")[0]
+          }), Gk) : `The chunk from ${hk.join(" ")} isn't loaded: only chunks near the player are. The player's feet are at ${Gk.map(Math.floor).join(" ")}.`
+        }(Rh((0, xk.i)()), kk)),
+        worldCodeAiGameState: () => Promise.resolve(oh(Rh((0, xk.i)())))
       },
-      hO = function(EE) {
-        const mE = BX(),
-          uE = BX(),
-          OE = new Set,
-          pE = new Set,
-          lE = () => {
-            var mE, XE;
-            return null !== (mE = null === (XE = EE.runtime()) || void 0 === XE ? void 0 : XE.currentViewer) && void 0 !== mE ? mE : null
+      Lh = function(kk) {
+        const mk = aG(),
+          Qk = aG(),
+          hk = new Set,
+          ck = new Set,
+          xk = () => {
+            var mk, Gk;
+            return null !== (mk = null === (Gk = kk.runtime()) || void 0 === Gk ? void 0 : Gk.currentViewer) && void 0 !== mk ? mk : null
           };
-        let UE = null,
-          DE = null;
-        const qE = (EE, mE) => ({
-            current: EE,
-            watch(XE) {
-              let uE = EE();
-              return mE.add((() => {
-                const mE = EE();
-                mE !== uE && (uE = mE, XE(mE))
+        let Hk = null,
+          Jk = null;
+        const dk = (kk, mk) => ({
+            current: kk,
+            watch(Gk) {
+              let Qk = kk();
+              return mk.add((() => {
+                const mk = kk();
+                mk !== Qk && (Qk = mk, Gk(mk))
               }))
             }
           }),
-          CE = EE => ({
-            watch: mE => (EE.add(mE), () => {
-              EE.delete(mE)
+          Zk = kk => ({
+            watch: mk => (kk.add(mk), () => {
+              kk.delete(mk)
             })
           }),
-          LE = EE => {
-            const mE = lE(),
-              XE = null === mE || void 0 === mE ? void 0 : mE.view;
-            mE && XE && mE.seek(Math.max(0, Math.min(XE.totalTicks - 1, XE.KI + EE * bE.Nd)))
+          nk = kk => {
+            const mk = xk(),
+              Gk = null === mk || void 0 === mk ? void 0 : mk.view;
+            mk && Gk && mk.seek(Math.max(0, Math.min(Gk.totalTicks - 1, Gk.kM + kk * Rk.Sd)))
           },
-          ME = {
-            replay: qE((() => {
-              var EE;
-              const mE = lE(),
-                XE = null !== (EE = null === mE || void 0 === mE ? void 0 : mE.view) && void 0 !== EE ? EE : null;
-              return null === mE || null === XE || XE.state === bE.Ad.None ? (UE = null, null) : (UE = (0, cE.k)(UE, {
-                id: mE.id,
-                KI: XE.KI,
-                totalTicks: XE.totalTicks,
-                Lc: bE.Nd,
-                playing: XE.state === bE.Ad.Playing,
-                speed: XE.speed,
-                cameraMode: XE.cameraMode,
-                freecam: "freecam" === XE.cameraMode
-              }), UE)
-            }), mE),
-            replayEdits: qE((() => {
-              var EE;
-              const mE = lE(),
-                XE = null !== (EE = null === mE || void 0 === mE ? void 0 : mE.view) && void 0 !== EE ? EE : null;
-              return null === mE || null === XE || XE.state === bE.Ad.None ? (DE = null, null) : (DE = (0, cE.k)(DE, {
-                cameraKeyframes: [...mE.keyframes],
-                playbackMark: XE.mark,
-                fileName: mE.fileName,
-                unsavedChanges: mE.unsavedChanges,
-                suggestSaveAs: mE.suggestSaveAs
-              }), DE)
-            }), mE),
-            replayRecorder: qE((() => {
-              var mE, XE;
-              return null !== (mE = null === (XE = EE.runtime()) || void 0 === XE ? void 0 : XE.recorder.current) && void 0 !== mE ? mE : iX.e.states.replayRecorder.current()
-            }), uE),
+          ek = {
+            replay: dk((() => {
+              var kk;
+              const mk = xk(),
+                Gk = null !== (kk = null === mk || void 0 === mk ? void 0 : mk.view) && void 0 !== kk ? kk : null;
+              return null === mk || null === Gk || Gk.state === Rk.Gd.None ? (Hk = null, null) : (Hk = (0, Mk.p)(Hk, {
+                id: mk.id,
+                kM: Gk.kM,
+                totalTicks: Gk.totalTicks,
+                TM: Rk.Sd,
+                playing: Gk.state === Rk.Gd.Playing,
+                speed: Gk.speed,
+                cameraMode: Gk.cameraMode,
+                freecam: "freecam" === Gk.cameraMode
+              }), Hk)
+            }), mk),
+            replayEdits: dk((() => {
+              var kk;
+              const mk = xk(),
+                Gk = null !== (kk = null === mk || void 0 === mk ? void 0 : mk.view) && void 0 !== kk ? kk : null;
+              return null === mk || null === Gk || Gk.state === Rk.Gd.None ? (Jk = null, null) : (Jk = (0, Mk.p)(Jk, {
+                cameraKeyframes: [...mk.keyframes],
+                playbackMark: Gk.mark,
+                fileName: mk.fileName,
+                unsavedChanges: mk.unsavedChanges,
+                suggestSaveAs: mk.suggestSaveAs
+              }), Jk)
+            }), mk),
+            replayRecorder: dk((() => {
+              var mk, Gk;
+              return null !== (mk = null === (Gk = kk.runtime()) || void 0 === Gk ? void 0 : Gk.recorder.current) && void 0 !== mk ? mk : SG.b.states.replayRecorder.current()
+            }), Qk),
             replayVideoExporting: {
-              current: QX.b,
-              watch: EE => (0, IE.q)("replayViewer|videoExportChanged", (() => {
-                EE((0, QX.b)())
+              current: TG.b,
+              watch: kk => (0, jk.n)("replayViewer|videoExportChanged", (() => {
+                kk((0, TG.b)())
               }))
             }
           },
-          eE = {
-            replayUiActionRequested: CE(pE),
-            replayViewerRequested: CE(OE)
+          Xk = {
+            replayUiActionRequested: Zk(ck),
+            replayViewerRequested: Zk(hk)
           },
-          AE = EE => {
-            for (const mE of OE) mE(EE)
+          Uk = kk => {
+            for (const mk of hk) mk(kk)
           },
-          PE = () => {
-            var uE;
-            !0 === (null === (uE = lE()) || void 0 === uE ? void 0 : uE.isOpen) && Promise.all([XE.e(131), XE.e(92)]).then((() => XE(64346))).then((XE => {
+          gk = () => {
+            var Qk;
+            !0 === (null === (Qk = xk()) || void 0 === Qk ? void 0 : Qk.isOpen) && Promise.all([Gk.e(133), Gk.e(92)]).then((() => Gk(65258))).then((Gk => {
               let {
-                startWasmReplayVideoExport: uE
-              } = XE;
-              return uE({
-                viewer: lE,
+                startWasmReplayVideoExport: Qk
+              } = Gk;
+              return Qk({
+                viewer: xk,
                 canvas: () => {
-                  var mE, XE;
-                  return null !== (mE = null === (XE = EE.canvas) || void 0 === XE ? void 0 : XE.call(EE)) && void 0 !== mE ? mE : null
+                  var mk, Gk;
+                  return null !== (mk = null === (Gk = kk.canvas) || void 0 === Gk ? void 0 : Gk.call(kk)) && void 0 !== mk ? mk : null
                 },
-                watchViewer: mE.add,
-                requestViewer: AE
+                watchViewer: mk.add,
+                requestViewer: Uk
               })
-            }), (EE => {
-              console.error("Couldn't load the video export", EE), MX.NotificationProvider.showAlertPopup({
+            }), (kk => {
+              console.error("Couldn't load the video export", kk), XG.NotificationProvider.showAlertPopup({
                 title: "Video export failed",
                 subtitle: "Check your connection, then try again."
               })
-            })).catch((EE => {
-              console.error("The video export failed", EE)
+            })).catch((kk => {
+              console.error("The video export failed", kk)
             }))
           },
-          oE = {
-            replayAction(EE) {
-              if ((0, QX.b)()) return;
-              const mE = lE();
-              switch (EE) {
+          lk = {
+            replayAction(kk) {
+              if ((0, TG.b)()) return;
+              const mk = xk();
+              switch (kk) {
                 case "replaySkipBack":
-                  LE(-1);
+                  nk(-1);
                   break;
                 case "replaySkipForward":
-                  LE(1);
+                  nk(1);
                   break;
                 case "replaySpeedUp":
                 case "replaySpeedDown":
-                  null !== mE && void 0 !== mE && mE.view && mE.setSpeed((0, zX.i)(mE.view.speed, "replaySpeedUp" === EE ? "up" : "down"));
+                  null !== mk && void 0 !== mk && mk.view && mk.setSpeed((0, IG.i)(mk.view.speed, "replaySpeedUp" === kk ? "up" : "down"));
                   break;
                 case "replayRecordKeyframe":
-                  null === mE || void 0 === mE || mE.addKeyframe()
+                  null === mk || void 0 === mk || mk.addKeyframe()
               }
             },
-            setReplayPlaying(EE) {
-              var mE, XE;
-              (0, QX.b)() || (EE ? null === (mE = lE()) || void 0 === mE || mE.play() : null === (XE = lE()) || void 0 === XE || XE.pause())
+            setReplayPlaying(kk) {
+              var mk, Gk;
+              (0, TG.b)() || (kk ? null === (mk = xk()) || void 0 === mk || mk.play() : null === (Gk = xk()) || void 0 === Gk || Gk.pause())
             },
-            seekReplay(EE) {
-              var mE;
+            seekReplay(kk) {
+              var mk;
               let {
-                KI: XE,
-                ignorePlaybackMark: uE
-              } = EE;
-              null === (mE = lE()) || void 0 === mE || mE.seek(XE, null !== uE && void 0 !== uE && uE)
+                kM: Gk,
+                ignorePlaybackMark: Qk
+              } = kk;
+              null === (mk = xk()) || void 0 === mk || mk.seek(Gk, null !== Qk && void 0 !== Qk && Qk)
             },
-            setReplayCameraMode(EE) {
-              var mE;
-              null === (mE = lE()) || void 0 === mE || mE.setCameraMode(EE)
+            setReplayCameraMode(kk) {
+              var mk;
+              null === (mk = xk()) || void 0 === mk || mk.setCameraMode(kk)
             },
             syncReplayCameraMode() {},
-            setReplayCameraKeyframe(EE) {
-              var mE;
-              null === (mE = lE()) || void 0 === mE || mE.setKeyframe(EE)
+            setReplayCameraKeyframe(kk) {
+              var mk;
+              null === (mk = xk()) || void 0 === mk || mk.setKeyframe(kk)
             },
-            moveReplayCameraKeyframe(EE) {
-              var mE;
+            moveReplayCameraKeyframe(kk) {
+              var mk;
               let {
-                from: XE,
-                to: uE
-              } = EE;
-              null === (mE = lE()) || void 0 === mE || mE.moveKeyframe(XE, uE)
+                from: Gk,
+                to: Qk
+              } = kk;
+              null === (mk = xk()) || void 0 === mk || mk.moveKeyframe(Gk, Qk)
             },
-            deleteReplayCameraKeyframes(EE) {
-              var mE;
+            deleteReplayCameraKeyframes(kk) {
+              var mk;
               let {
-                start: XE,
-                end: uE
-              } = EE;
-              null === (mE = lE()) || void 0 === mE || mE.deleteKeyframes(XE, uE)
+                start: Gk,
+                end: Qk
+              } = kk;
+              null === (mk = xk()) || void 0 === mk || mk.deleteKeyframes(Gk, Qk)
             },
-            setReplayPlaybackMark(EE) {
-              var mE;
-              null === (mE = lE()) || void 0 === mE || mE.setMark(EE)
+            setReplayPlaybackMark(kk) {
+              var mk;
+              null === (mk = xk()) || void 0 === mk || mk.setMark(kk)
             },
-            cropReplay(EE) {
-              var mE, XE;
+            playReplayFromStart() {
+              var kk, mk;
+              null === (kk = xk()) || void 0 === kk || kk.setMark(null, {
+                edit: !1
+              }), null === (mk = xk()) || void 0 === mk || mk.seek(0, !0)
+            },
+            cropReplay(kk) {
+              var mk, Gk;
               let {
-                start: uE,
-                end: OE
-              } = EE;
-              return !(0, QX.b)() && (null !== (mE = null === (XE = lE()) || void 0 === XE ? void 0 : XE.crop(uE, OE)) && void 0 !== mE && mE)
+                start: Qk,
+                end: hk
+              } = kk;
+              return !(0, TG.b)() && (null !== (mk = null === (Gk = xk()) || void 0 === Gk ? void 0 : Gk.crop(Qk, hk)) && void 0 !== mk && mk)
             },
-            holdReplayForShaderPackFailure(EE) {
-              const mE = lE();
-              mE && (mE.holdForShaderPackFailure(), function(EE) {
-                Promise.resolve().then((() => XE(5726))).then((mE => {
+            holdReplayForShaderPackFailure(kk) {
+              const mk = xk();
+              mk && (mk.holdForShaderPackFailure(), function(kk) {
+                Gk.e(162).then((() => Gk(42072))).then((mk => {
                   let {
-                    shaderPackPage: XE
-                  } = mE;
-                  XE.block(EE)
-                })).catch((EE => {
-                  console.warn("[bloxd-wasm-client] the shader pack could not be blocked", EE)
+                    shaderPackPage: Gk
+                  } = mk;
+                  Gk.block(kk)
+                })).catch((kk => {
+                  console.warn("[bloxd-wasm-client] the shader pack could not be blocked", kk)
                 }))
-              }(EE))
+              }(kk))
             },
             exportReplayVideo() {
-              PE()
+              gk()
             },
             toggleRecording() {
-              var mE;
-              null === (mE = EE.runtime()) || void 0 === mE || mE.recorder.toggleRecording()
+              var mk;
+              null === (mk = kk.runtime()) || void 0 === mk || mk.recorder.toggleRecording()
             },
             saveClip() {
-              var mE;
-              null === (mE = EE.runtime()) || void 0 === mE || mE.recorder.saveClip()
+              var mk;
+              null === (mk = kk.runtime()) || void 0 === mk || mk.recorder.saveClip()
             },
-            setRecorderPrefs(mE) {
-              var XE;
+            setRecorderPrefs(mk) {
+              var Gk;
               let {
-                clipping: uE,
-                clipSeconds: OE
-              } = mE;
-              null === (XE = EE.runtime()) || void 0 === XE || XE.recorder.setPrefs(uE, OE)
+                clipping: Qk,
+                clipSeconds: hk
+              } = mk;
+              null === (Gk = kk.runtime()) || void 0 === Gk || Gk.recorder.setPrefs(Qk, hk)
             },
-            setReplayViewerOpen(mE) {
-              var XE;
-              (0, zm.f)(mE) && (null === (XE = EE.runtime()) || void 0 === XE || XE.recorder.viewerShown(mE))
+            setReplayViewerOpen(mk) {
+              var Gk;
+              (0, Im.g)(mk) && (null === (Gk = kk.runtime()) || void 0 === Gk || Gk.recorder.viewerShown(mk))
             },
-            recordFlyingMiddleText(mE) {
-              var XE;
+            recordFlyingMiddleText(mk) {
+              var Gk;
               let {
-                content: uE,
-                FE: OE,
-                angle: pE,
-                wE: lE
-              } = mE;
-              null === (XE = EE.runtime()) || void 0 === XE || XE.recorder.recordFlyingText(JSON.stringify(uE), OE, pE, lE)
+                content: Qk,
+                oc: hk,
+                angle: ck,
+                Rc: xk
+              } = mk;
+              null === (Gk = kk.runtime()) || void 0 === Gk || Gk.recorder.recordFlyingText(JSON.stringify(Qk), hk, ck, xk)
             },
-            dragReplayCamera(mE) {
-              var XE;
+            dragReplayCamera(mk) {
+              var Gk;
               let {
-                dx: uE,
-                dy: OE
-              } = mE;
-              null === (XE = EE.freecam()) || void 0 === XE || XE.drag(uE, OE)
+                dx: Qk,
+                dy: hk
+              } = mk;
+              null === (Gk = kk.freecam()) || void 0 === Gk || Gk.drag(Qk, hk)
             },
-            moveReplayFreecam(mE) {
-              var XE;
-              null === (XE = EE.freecam()) || void 0 === XE || XE.move(mE)
+            moveReplayFreecam(mk) {
+              var Gk;
+              null === (Gk = kk.freecam()) || void 0 === Gk || Gk.move(mk)
             },
-            holdReplayFreecamVertical(mE) {
-              var XE;
+            holdReplayFreecamVertical(mk) {
+              var Gk;
               let {
-                action: uE,
-                held: OE
-              } = mE;
-              null === (XE = EE.freecam()) || void 0 === XE || XE.holdVertical(uE, OE)
+                action: Qk,
+                held: hk
+              } = mk;
+              null === (Gk = kk.freecam()) || void 0 === Gk || Gk.holdVertical(Qk, hk)
             }
           },
-          JE = EE => {
-            var mE;
-            const XE = lE(),
-              uE = null !== (mE = null === XE || void 0 === XE ? void 0 : XE.view) && void 0 !== mE ? mE : null;
-            sX.has(EE) ? (EE => {
-              for (const mE of pE) mE(EE)
-            })(EE) : RX.has(EE) ? oE.replayAction(EE) : "replayPlayPause" === EE ? XE && uE && uE.state !== bE.Ad.None && oE.setReplayPlaying(uE.state !== bE.Ad.Playing) : "replayChangeCameraMode" === EE ? null === XE || void 0 === XE || XE.cycleCameraMode() : "replayExit" === EE ? !0 === (null === XE || void 0 === XE ? void 0 : XE.inPlayback) && (0, rm.m)((0, SX.g)()) : "replayExportVideo" === EE && PE()
+          pk = kk => {
+            var mk;
+            const Gk = xk(),
+              Qk = null !== (mk = null === Gk || void 0 === Gk ? void 0 : Gk.view) && void 0 !== mk ? mk : null;
+            uG.has(kk) ? (kk => {
+              for (const mk of ck) mk(kk)
+            })(kk) : DG.has(kk) ? lk.replayAction(kk) : "replayPlayPause" === kk ? Gk && Qk && Qk.state !== Rk.Gd.None && lk.setReplayPlaying(Qk.state !== Rk.Gd.Playing) : "replayChangeCameraMode" === kk ? null === Gk || void 0 === Gk || Gk.cycleCameraMode() : "replayExit" === kk ? !0 === (null === Gk || void 0 === Gk ? void 0 : Gk.inPlayback) && (0, Fm.m)((0, vG.e)()) : "replayExportVideo" === kk && gk()
           };
-        let TE = !1;
+        let qk = !1;
         return {
-          states: ME,
-          events: eE,
-          commands: oE,
+          states: ek,
+          events: Xk,
+          commands: lk,
           lookups: {
             replayCamera() {
-              var mE, XE, uE;
-              return !0 !== (null === (mE = lE()) || void 0 === mE ? void 0 : mE.isOpen) ? null : null !== (XE = null === (uE = EE.cameraView) || void 0 === uE ? void 0 : uE.call(EE)) && void 0 !== XE ? XE : null
+              var mk, Gk, Qk;
+              return !0 !== (null === (mk = xk()) || void 0 === mk ? void 0 : mk.isOpen) ? null : null !== (Gk = null === (Qk = kk.cameraView) || void 0 === Qk ? void 0 : Qk.call(kk)) && void 0 !== Gk ? Gk : null
             },
             leaveGameReloadsPage() {
-              var EE;
-              return !0 === (null === (EE = lE()) || void 0 === EE ? void 0 : EE.inPlayback)
+              var kk;
+              return !0 === (null === (kk = xk()) || void 0 === kk ? void 0 : kk.inPlayback)
             }
           },
           feed: {
             viewerChanged: () => {
-              var EE;
-              const XE = !0 === (null === (EE = lE()) || void 0 === EE ? void 0 : EE.inPlayback);
-              XE !== TE && (TE = XE, IE.n.DI("connectedGameChanged")), mE.fire()
+              var kk;
+              const Gk = !0 === (null === (kk = xk()) || void 0 === kk ? void 0 : kk.inPlayback);
+              Gk !== qk && (qk = Gk, jk.l.Ij("connectedGameChanged")), mk.fire()
             },
-            recorderChanged: uE.fire,
-            keyDown: EE => {
-              var mE;
-              switch (EE) {
+            recorderChanged: Qk.fire,
+            keyDown: kk => {
+              var mk;
+              switch (kk) {
                 case "recordGame":
-                  return void oE.toggleRecording();
+                  return void lk.toggleRecording();
                 case "recordClip":
-                  return void((0, zm.e)() || oE.saveClip())
-              }(0, QX.b)() || ("replayViewerOpen" !== EE ? EE.startsWith("replay") && ((0, zm.e)() || !0 === (null === (mE = lE()) || void 0 === mE ? void 0 : mE.inPlayback)) && JE(EE) : AE("toggle"))
+                  return void((0, Im.d)() || lk.saveClip())
+              }(0, TG.b)() || ("replayViewerOpen" !== kk ? kk.startsWith("replay") && ((0, Im.d)() || !0 === (null === (mk = xk()) || void 0 === mk ? void 0 : mk.inPlayback)) && pk(kk) : Uk("toggle"))
             }
           }
         }
       }({
-        runtime: OE.m,
+        runtime: hk.k,
         cameraView: () => {
-          var EE;
-          const mE = null === (EE = (0, lE.f)()) || void 0 === EE ? void 0 : EE.renderFrame;
-          if (!mE) return null;
-          const [XE, uE, OE] = mE.cameraPosition, [pE, UE, DE] = mE.cameraDirection;
+          var kk;
+          const mk = null === (kk = (0, xk.i)()) || void 0 === kk ? void 0 : kk.renderFrame;
+          if (!mk) return null;
+          const [Gk, Qk, hk] = mk.cameraPosition, [ck, Hk, Jk] = mk.cameraDirection;
           return {
-            position: [XE, uE, OE],
-            direction: [pE, UE, DE]
+            position: [Gk, Qk, hk],
+            direction: [ck, Hk, Jk]
           }
         },
         canvas: () => {
-          var EE, mE, XE;
-          return null !== (EE = null === (mE = (XE = (0, pE.H)()).canvas) || void 0 === mE ? void 0 : mE.call(XE)) && void 0 !== EE ? EE : null
+          var kk, mk, Gk;
+          return null !== (kk = null === (mk = (Gk = (0, ck.O)()).canvas) || void 0 === mk ? void 0 : mk.call(Gk)) && void 0 !== kk ? kk : null
         },
-        freecam: OE.i
+        freecam: hk.h
       }),
-      jO = {
+      ih = {
         states: {
-          ...om,
-          ...Hm.j,
-          ...hO.states,
-          ...gX,
-          ...tE
+          ...pm,
+          ...Pm.e,
+          ...Lh.states,
+          ...YG,
+          ...km
         },
         events: {
-          ...Jm,
-          ...QE,
-          ...Hm.c,
-          ...xE.c,
-          ...tX.k,
-          ...hO.events,
-          ...WX,
-          ...WE.g
+          ...qm,
+          ...Tk,
+          ...Pm.c,
+          ...Kk.d,
+          ...kQ.g,
+          ...Lh.events,
+          ...OG,
+          ...Ok.i
         },
         commands: {
-          ...gE,
-          ...ym,
-          ...iE,
-          ...Hm.b,
-          ...oX,
-          ...aX,
-          ...WE.d,
-          ...am,
-          ...hO.commands,
-          ...YX,
-          ...Em,
-          ...pu,
-          ...hm
+          ...Yk,
+          ...om,
+          ...Sk,
+          ...Pm.b,
+          ...pG,
+          ...sG,
+          ...Ok.h,
+          ...sm,
+          ...Lh.commands,
+          ...AG,
+          ...mm,
+          ...xQ,
+          ...Lm
         },
         queries: {
-          ...Hm.f,
-          ...HO
+          ...Pm.d,
+          ...Ph
         },
         lookups: {
-          ...bm,
-          ...YE,
-          ...tX.m,
-          ...hO.lookups,
-          ...KE,
-          ...jX,
-          ...Ou,
-          ...mm
+          ...Rm,
+          ...Ak,
+          ...kQ.h,
+          ...Lh.lookups,
+          ...Ek,
+          ...iG,
+          ...cQ,
+          ...Gm
         }
       };
 
-    function zO() {
-      (0, UE.e)(zE.q), (0, OE.n)(hO.feed), (0, xE.e)(), TX(), kX || (kX = !0, (0, zE.o)(GE.t, (EE => {
-        const mE = (0, nE.f)(GE.t, EE);
-        (0, nE.b)(mE) && IE.n.DI("showShopFromServer", {
-          toggle: mE.kp,
-          rp: mE.rp
+    function Ih() {
+      (0, Hk.f)(Ik.t), (0, hk.m)(Lh.feed), (0, Kk.h)(), CG(), yG || (yG = !0, (0, Ik.p)(Nk.o, (kk => {
+        const mk = (0, Vk.d)(Nk.o, kk);
+        (0, Vk.b)(mk) && jk.l.Ij("showShopFromServer", {
+          toggle: mk.Fk,
+          fk: mk.fk
         }, !0)
-      })), (0, zE.o)(yE.Fc.OverShopInfo, (EE => {
-        const mE = (0, nE.g)(EE);
-        (0, nE.b)(mE) && IE.n.DI("overShopInfo", mE.info, !0)
-      })), (0, zE.o)(yE.Fc.ShowShopTutorial, (() => {
-        IE.n.DI("showShopTutorial", null, !0)
-      }))), GX || (GX = !0, (0, zE.g)((() => {
-        var EE;
-        (0, xX.resetLeaveEvents)(), null === (EE = vX) || void 0 === EE || EE(), vX = (0, zE.d)() ? (0, FX.onVisitSessionGameServerConnected)(zE.d) : null, (0, zE.d)() || IE.n.RP()
-      })), (0, zE.o)(yE.Fc.SetCookie, (EE => {
-        const mE = (0, nE.g)(EE),
-          XE = (0, rm.d)().gameNameWithVariation;
-        (0, nE.b)(mE) && "string" === typeof mE.key && null !== XE && (0, NX.setCookie)(XE, mE.key, mE.value)
-      })), (0, zE.o)(yE.Fc.LeaveValues, (EE => {
-        const mE = (0, nE.g)(EE);
-        if ((0, nE.b)(mE) && "string" === typeof mE.leaveEventType) {
+      })), (0, Ik.p)(Ck.rc.OverShopInfo, (kk => {
+        const mk = (0, Vk.h)(kk);
+        (0, Vk.b)(mk) && jk.l.Ij("overShopInfo", mk.info, !0)
+      })), (0, Ik.p)(Ck.rc.ShowShopTutorial, (() => {
+        jk.l.Ij("showShopTutorial", null, !0)
+      }))), NG || (NG = !0, (0, Ik.h)((() => {
+        var kk;
+        (0, KG.resetLeaveEvents)(), null === (kk = WG) || void 0 === kk || kk(), WG = (0, Ik.e)() ? (0, tG.onVisitSessionGameServerConnected)(Ik.e) : null, (0, Ik.e)() || jk.l.aU()
+      })), (0, Ik.p)(Ck.rc.SetCookie, (kk => {
+        const mk = (0, Vk.h)(kk),
+          Gk = (0, Fm.c)().gameNameWithVariation;
+        (0, Vk.b)(mk) && "string" === typeof mk.key && null !== Gk && (0, bG.setCookie)(Gk, mk.key, mk.value)
+      })), (0, Ik.p)(Ck.rc.LeaveValues, (kk => {
+        const mk = (0, Vk.h)(kk);
+        if ((0, Vk.b)(mk) && "string" === typeof mk.leaveEventType) {
           const {
-            leaveEventType: EE,
-            category: XE,
-            subCategory: uE,
-            value: OE
-          } = mE;
-          (0, xX.updateLeaveValue)({
-            leaveEventType: EE,
-            category: XE,
-            subCategory: uE,
-            value: OE
+            leaveEventType: kk,
+            category: Gk,
+            subCategory: Qk,
+            value: hk
+          } = mk;
+          (0, KG.updateLeaveValue)({
+            leaveEventType: kk,
+            category: Gk,
+            subCategory: Qk,
+            value: hk
           })
         }
-      })), (0, zE.o)(yE.Fc.CustomAnalyticsEvent, (EE => {
-        const mE = (0, nE.g)(EE);
-        if ((0, nE.b)(mE) && "string" === typeof mE.cat1) {
+      })), (0, Ik.p)(Ck.rc.CustomAnalyticsEvent, (kk => {
+        const mk = (0, Vk.h)(kk);
+        if ((0, Vk.b)(mk) && "string" === typeof mk.cat1) {
           const {
-            cat1: EE,
-            cat2: XE,
-            cat3: uE,
-            value: OE
-          } = mE;
-          (0, xX.logCustomAnalyticsEvent)({
-            cat1: EE,
-            cat2: XE,
-            cat3: uE,
-            value: OE
+            cat1: kk,
+            cat2: Gk,
+            cat3: Qk,
+            value: hk
+          } = mk;
+          (0, KG.logCustomAnalyticsEvent)({
+            cat1: kk,
+            cat2: Gk,
+            cat3: Qk,
+            value: hk
           })
         }
-      })), (0, zE.o)(yE.Fc.ProgressionEvent, (EE => {
-        const mE = (0, nE.g)(EE);
-        if ((0, nE.b)(mE)) {
+      })), (0, Ik.p)(Ck.rc.ProgressionEvent, (kk => {
+        const mk = (0, Vk.h)(kk);
+        if ((0, Vk.b)(mk)) {
           const {
-            type: EE,
-            location1: XE,
-            location2: uE,
-            location3: OE,
-            score: pE
-          } = mE;
-          (0, xX.logProgressionEvent)({
-            type: EE,
-            location1: XE,
-            location2: uE,
-            location3: OE,
-            score: pE
+            type: kk,
+            location1: Gk,
+            location2: Qk,
+            location3: hk,
+            score: ck
+          } = mk;
+          (0, KG.logProgressionEvent)({
+            type: kk,
+            location1: Gk,
+            location2: Qk,
+            location3: hk,
+            score: ck
           })
         }
-      })), (0, zE.o)(yE.Fc.ResourceEvent, (EE => {
-        const mE = (0, nE.g)(EE);
-        if ((0, nE.b)(mE)) {
+      })), (0, Ik.p)(Ck.rc.ResourceEvent, (kk => {
+        const mk = (0, Vk.h)(kk);
+        if ((0, Vk.b)(mk)) {
           const {
-            type: EE,
-            resourceType: XE,
-            amount: uE,
-            category: OE,
-            itemName: pE
-          } = mE;
-          (0, xX.logResourceEvent)({
-            type: EE,
-            resourceType: XE,
-            amount: uE,
-            category: OE,
-            itemName: pE
+            type: kk,
+            resourceType: Gk,
+            amount: Qk,
+            category: hk,
+            itemName: ck
+          } = mk;
+          (0, KG.logResourceEvent)({
+            type: kk,
+            resourceType: Gk,
+            amount: Qk,
+            category: hk,
+            itemName: ck
           })
         }
-      })), (0, zE.o)(yE.Fc.LeaderboardResponse, (EE => {
-        const mE = (0, nE.g)(EE);
-        if ((0, nE.b)(mE)) {
+      })), (0, Ik.p)(Ck.rc.LeaderboardResponse, (kk => {
+        const mk = (0, Vk.h)(kk);
+        if ((0, Vk.b)(mk)) {
           const {
-            category: EE,
-            timeframe: XE,
-            seeTop: uE,
-            data: OE
-          } = mE;
-          IE.n.DI("leaderboardResponse", {
-            category: EE,
-            timeframe: XE,
-            seeTop: uE,
-            data: OE
+            category: kk,
+            timeframe: Gk,
+            seeTop: Qk,
+            data: hk
+          } = mk;
+          jk.l.Ij("leaderboardResponse", {
+            category: kk,
+            timeframe: Gk,
+            seeTop: Qk,
+            data: hk
           })
         }
-      })), (0, zE.o)(GE.z, (EE => {
-        const mE = (0, nE.f)(GE.z, EE);
-        "string" === typeof mE && (0, wX.b)(EE.conn, mE)
-      })), (0, zE.o)(GE.D, (EE => {
-        const mE = (0, nE.f)(GE.D, EE);
-        "string" === typeof mE && console.error(`[logErrorToConsole]: ${mE}`)
-      }))), rE(), (0, tX.d)(), dm || (dm = !0, (0, zE.o)(GE.h, (EE => {
-        const mE = (0, nE.f)(GE.h, EE);
-        void 0 !== mE && (0, Zm.n)(mE)
-      }))), UX(), Nm(), Om || (Om = !0, (0, pE.v)(pm)), uE.gameBridge.attach(jO), eO()
+      })), (0, Ik.p)(Nk.y, (kk => {
+        const mk = (0, Vk.d)(Nk.y, kk);
+        "string" === typeof mk && (0, BG.d)(kk.conn, mk)
+      })), (0, Ik.p)(Nk.C, (kk => {
+        const mk = (0, Vk.d)(Nk.C, kk);
+        "string" === typeof mk && console.error(`[logErrorToConsole]: ${mk}`)
+      }))), Fk(), (0, kQ.d)(), rm || (rm = !0, (0, Ik.p)(Nk.i, (kk => {
+        const mk = (0, Vk.d)(Nk.i, kk);
+        void 0 !== mk && (0, fm.k)(mk)
+      }))), JG(), tm(), cm || (cm = !0, (0, ck.u)(xm)), Qk.gameBridge.attach(ih), Uh()
     }
   },
-  41249: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => lE,
-      g: () => UE
+  41616: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => xk,
+      g: () => Hk
     });
-    var uE = XE(41255);
-    let OE = null,
-      pE = null;
+    var Qk = Gk(41619);
+    let hk = null,
+      ck = null;
 
-    function lE() {
-      return OE ??= XE.e(85).then((() => XE(44127))).catch((EE => {
-        throw OE = null, EE
-      })), OE
+    function xk() {
+      return hk ??= Gk.e(85).then((() => Gk(44575))).catch((kk => {
+        throw hk = null, kk
+      })), hk
     }
 
-    function UE() {
-      return pE ??= Promise.all([lE(), (0, uE.f)()]).then((EE => {
-        let [mE] = EE;
-        return mE
-      }), (EE => {
-        throw pE = null, EE
-      })), pE
+    function Hk() {
+      return ck ??= Promise.all([xk(), (0, Qk.e)()]).then((kk => {
+        let [mk] = kk;
+        return mk
+      }), (kk => {
+        throw ck = null, kk
+      })), ck
     }
   },
-  41141: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => OE
+  41477: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => hk
     });
-    const uE = {
-      wait: function(EE) {
-        return new Promise((mE => {
-          setTimeout(mE, EE)
+    const Qk = {
+      wait: function(kk) {
+        return new Promise((mk => {
+          setTimeout(mk, kk)
         }))
       },
       stallMs: 2e4
     };
-    class OE {
-      constructor(EE) {
-        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : uE;
-        this.url = EE, this.options = mE, this.timing = XE, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = EE
+    class hk {
+      constructor(kk) {
+        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Qk;
+        this.url = kk, this.options = mk, this.timing = Gk, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = kk
       }
       ready() {
         if (null === this.fetched) {
-          const EE = new AbortController;
-          this.fetchAbort = EE, this.fetched = this.fetchWithRetries(EE.signal).then((mE => (this.fetchAbort === EE && (this.fetchAbort = null), mE)))
+          const kk = new AbortController;
+          this.fetchAbort = kk, this.fetched = this.fetchWithRetries(kk.signal).then((mk => (this.fetchAbort === kk && (this.fetchAbort = null), mk)))
         }
         return this.fetched
       }
@@ -3034,67 +3046,67 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(EE) {
-        for (let mE = 0;; mE++) {
-          const XE = new URL(this.url);
-          if (mE > 0 && XE.searchParams.set("cache-bust", `${Date.now()}-${mE}`), await this.fetchWhole(XE, EE)) return this.scriptUrl = XE, !0;
-          if (mE >= 3 || EE.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** mE), EE.aborted) return !1
+      async fetchWithRetries(kk) {
+        for (let mk = 0;; mk++) {
+          const Gk = new URL(this.url);
+          if (mk > 0 && Gk.searchParams.set("cache-bust", `${Date.now()}-${mk}`), await this.fetchWhole(Gk, kk)) return this.scriptUrl = Gk, !0;
+          if (mk >= 3 || kk.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** mk), kk.aborted) return !1
         }
       }
-      async fetchWhole(EE, mE) {
-        const XE = new AbortController;
-        let uE;
-        const OE = () => {
-            clearTimeout(uE), uE = setTimeout((() => {
-              XE.abort()
+      async fetchWhole(kk, mk) {
+        const Gk = new AbortController;
+        let Qk;
+        const hk = () => {
+            clearTimeout(Qk), Qk = setTimeout((() => {
+              Gk.abort()
             }), this.timing.stallMs)
           },
-          pE = () => {
-            XE.abort()
+          ck = () => {
+            Gk.abort()
           };
-        mE.addEventListener("abort", pE, {
+        mk.addEventListener("abort", ck, {
           once: !0
-        }), OE();
+        }), hk();
         try {
-          var lE;
-          const mE = await fetch(EE, {
-            signal: XE.signal
+          var xk;
+          const mk = await fetch(kk, {
+            signal: Gk.signal
           });
-          if (!mE.ok) return !1;
-          const uE = null === (lE = mE.body) || void 0 === lE ? void 0 : lE.getReader();
-          if (!uE) return !1;
+          if (!mk.ok) return !1;
+          const Qk = null === (xk = mk.body) || void 0 === xk ? void 0 : xk.getReader();
+          if (!Qk) return !1;
           for (;;) {
             const {
-              done: EE
-            } = await uE.read();
-            if (EE) return !0;
-            OE()
+              done: kk
+            } = await Qk.read();
+            if (kk) return !0;
+            hk()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(uE), mE.removeEventListener("abort", pE)
+          clearTimeout(Qk), mk.removeEventListener("abort", ck)
         }
       }
     }
   },
-  9696: (EE, mE, XE) => {
-    function uE(EE) {
-      let mE = pE[EE];
-      const XE = EE.split(" ");
-      if (XE.splice(XE.length - 2, 2), XE.length > 0) {
-        const EE = XE.join(" "),
-          uE = OE[EE];
-        uE && (mE = uE)
+  9745: (kk, mk, Gk) => {
+    function Qk(kk) {
+      let mk = ck[kk];
+      const Gk = kk.split(" ");
+      if (Gk.splice(Gk.length - 2, 2), Gk.length > 0) {
+        const kk = Gk.join(" "),
+          Qk = hk[kk];
+        Qk && (mk = Qk)
       }
-      return mE
+      return mk
     }
-    XE.d(mE, {
-      d: () => pE,
-      f: () => uE
+    Gk.d(mk, {
+      b: () => ck,
+      f: () => Qk
     });
-    const OE = {
+    const hk = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -3112,7 +3124,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      pE = {
+      ck = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -3120,33 +3132,33 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  42093: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => lE,
-      c: () => OE,
-      f: () => pE,
-      g: () => UE,
-      k: () => DE
+  42502: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => xk,
+      e: () => hk,
+      i: () => ck,
+      k: () => Hk,
+      l: () => Jk
     });
-    var uE = XE(787);
-    const OE = "Plugin|LobbyPromo|Offer",
-      pE = "Plugin|LobbyPromo|Open",
-      lE = "Plugin|LobbyPromo|Close",
-      UE = "lobbyPromoShown";
+    var Qk = Gk(767);
+    const hk = "Plugin|LobbyPromo|Offer",
+      ck = "Plugin|LobbyPromo|Open",
+      xk = "Plugin|LobbyPromo|Close",
+      Hk = "lobbyPromoShown";
 
-    function DE(EE) {
-      if (null === EE || "object" !== typeof EE) return null;
-      const mE = EE.pack;
-      return (0, uE.H)(mE) ? {
-        pack: mE
+    function Jk(kk) {
+      if (null === kk || "object" !== typeof kk) return null;
+      const mk = kk.pack;
+      return (0, Qk.G)(mk) ? {
+        pack: mk
       } : null
     }
   },
-  9835: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => uE
+  9903: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => Qk
     });
-    const uE = {
+    const Qk = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -3306,20 +3318,20 @@ export const modules = {
       }
     }
   },
-  38853: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => uE,
-      g: () => OE
+  39155: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => Qk,
+      g: () => hk
     });
-    const uE = "bedwarsQuickBuy",
-      OE = ["damage", "protection", "generator"]
+    const Qk = "bedwarsQuickBuy",
+      hk = ["damage", "protection", "generator"]
   },
-  7889: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => uE
+  7827: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => Qk
     });
-    const uE = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+    const Qk = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

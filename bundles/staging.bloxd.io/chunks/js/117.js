@@ -1,11 +1,11 @@
 export const id = 117;
 export const ids = [117];
 export const modules = {
-  7807: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      default: () => uE
+  7756: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      default: () => Qk
     });
-    const uE = String.raw`export interface GameApi {
+    const Qk = String.raw`export interface GameApi {
 		/** The ID of the player running the code.
 		 *
 		 * Lobby code usually has nobody running it, so this is null.
@@ -2191,7 +2191,7 @@ getVariation(): string
  */
 isUsingCustomGameTexturePack(playerId: PlayerId): boolean
 /**
- * Ask a player to buy one of your game's products for SuperGems. Bloxd shows them a purchase popup with the product's name, icon and price; nothing is charged unless they press Buy. Give them the product in onPlayerProductPurchased. onPurchasePromptClosed tells you how every prompt ended. In the world you export your game from, purchases by players who can edit its code are tests: nothing is charged.
+ * Ask a player to buy one of your game's products for SuperGems. Bloxd shows them a purchase popup with the product's name, icon and price; nothing is charged unless they press Buy. Give them the product in onPlayerProductPurchased. onPurchasePromptClosed tells you how every prompt ended. In the world you export your game from, purchases by players who can edit its code are tests: nothing is charged. Throws "This is not available" until you can sell: see Monetise your game in the docs.
  *
  * \`\`\`js
  * onPlayerProductPurchased = (playerId, productId, promptId, isTest) => {
@@ -2204,12 +2204,12 @@ isUsingCustomGameTexturePack(playerId: PlayerId): boolean
  * \`\`\`
  *
  * @param playerId
- * @param productId The product's ID for World Code, from your game's Monetise tab in Studio
- * @returns The prompt's id, or null if it couldn't open: the player already has a prompt open or was prompted 10 times in the last minute, the product isn't on sale (you can still buy it as a test in the world you export your game from), you haven't defined onPlayerProductPurchased, or it's a world that isn't exported yet or the player can't edit its code. Your Code Editor console says why, unless another prompt was open
+ * @param productId The product's ID for World Code, from your game's Monetise tab in Studio: 1-32 of a-z, 0-9 and _, or it throws
+ * @returns The prompt's id, or null if it couldn't open: there's no product with that ID here (see api.getProductInfo), the player already has a prompt open or was prompted 10 times in the last minute, the product isn't on sale (you can still buy it as a test in the world you export your game from), you haven't defined onPlayerProductPurchased or prompted from your code's top level, or it's a world that isn't exported yet or the player can't edit its code. Your Code Editor console says why, unless another prompt was open; in your published game it tells only you, while you're in it
  */
 promptProductPurchase(playerId: PlayerId, productId: string): string | null
 /**
- * Ask a player to join one of your game's memberships with their MemberCores. Bloxd shows them a popup with the membership's name, icon and price in MemberCores; nothing changes unless they press Join. Give members their perks in onPlayerMembershipChanged, which also fires for each membership a player already has when they join, and when one ends while they are in your game. onPurchasePromptClosed tells you how every prompt ended. In the world you export your game from, joining is a test for players who can edit its code: it uses no MemberCores and ends the second time they leave, so they can check its perks come back when they rejoin.
+ * Ask a player to join one of your game's memberships with their MemberCores. Bloxd shows them a popup with the membership's name, icon and price in MemberCores; nothing changes unless they press Join. Give members their perks in onPlayerMembershipChanged, which also fires for each membership a player already has when they join, and when one ends while they are in your game. onPurchasePromptClosed tells you how every prompt ended. In the world you export your game from, joining is a test for players who can edit its code: it uses no MemberCores and ends the second time they leave, so they can check its perks come back when they rejoin. Throws "This is not available" until you can sell: see Monetise your game in the docs.
  *
  * \`\`\`js
  * onPlayerMembershipChanged = (playerId, membershipId, isActive, isTest) => {
@@ -2222,12 +2222,12 @@ promptProductPurchase(playerId: PlayerId, productId: string): string | null
  * \`\`\`
  *
  * @param playerId
- * @param membershipId The membership's ID for World Code, from your game's Monetise tab in Studio
- * @returns The prompt's id, or null if it couldn't open: the player already has a prompt open, was prompted 10 times in the last minute or is a member already, the membership isn't on sale (you can still join it as a test in the world you export your game from), you haven't defined onPlayerMembershipChanged, or it's a world that isn't exported yet or the player can't edit its code. Your Code Editor console says why, unless another prompt was open
+ * @param membershipId The membership's ID for World Code, from your game's Monetise tab in Studio: 1-32 of a-z, 0-9 and _, or it throws
+ * @returns The prompt's id, or null if it couldn't open: there's no membership with that ID here (see api.getMembershipInfo), the player already has a prompt open, was prompted 10 times in the last minute or is a member already, the membership isn't on sale (you can still join it as a test in the world you export your game from), you haven't defined onPlayerMembershipChanged or prompted from your code's top level, or it's a world that isn't exported yet or the player can't edit its code. Your Code Editor console says why, unless another prompt was open; in your published game it tells only you, while you're in it
  */
 promptMembershipPurchase(playerId: PlayerId, membershipId: string): string | null
 /**
- * Get the memberships of your game a player has.
+ * Get the memberships of your game a player has. Throws "This is not available" until you can sell: see Monetise your game in the docs.
  *
  * \`\`\`js
  * if (api.getPlayerMemberships(playerId).includes("vip")) {
@@ -2240,7 +2240,7 @@ promptMembershipPurchase(playerId: PlayerId, membershipId: string): string | nul
  */
 getPlayerMemberships(playerId: PlayerId): string[]
 /**
- * Get one of your game's products by its ID, e.g. to show its price before prompting.
+ * Get one of your game's products by its ID, e.g. to show its price before prompting. Throws "This is not available" until you can sell: see Monetise your game in the docs.
  *
  * \`\`\`js
  * const info = api.getProductInfo("diamonds_10")
@@ -2249,12 +2249,12 @@ getPlayerMemberships(playerId: PlayerId): string[]
  * }
  * \`\`\`
  *
- * @param productId The product's ID for World Code, from your game's Monetise tab in Studio
+ * @param productId The product's ID for World Code, from your game's Monetise tab in Studio: 1-32 of a-z, 0-9 and _, or it throws
  * @returns Its \`name\`, \`description\`, \`icon\` (an item or block name, or a Font Awesome icon name such as "star"), \`priceSuperGems\` and \`isOnSale\`: false while players can't buy it in your published game, which is what it says in the world you export it from too (you can still buy it there as a test). null if there's no product with that ID to sell here: a membership's ID (use api.getMembershipInfo), in a world that isn't exported yet, not added yet (a new one takes a minute or two to arrive), rejected before approval, or stopped
  */
 getProductInfo(productId: string): CreatorProductInfo | null
 /**
- * Get one of your game's memberships by its ID, e.g. to show its price before prompting.
+ * Get one of your game's memberships by its ID, e.g. to show its price before prompting. Throws "This is not available" until you can sell: see Monetise your game in the docs.
  *
  * \`\`\`js
  * const info = api.getMembershipInfo("vip")
@@ -2263,7 +2263,7 @@ getProductInfo(productId: string): CreatorProductInfo | null
  * }
  * \`\`\`
  *
- * @param membershipId The membership's ID for World Code, from your game's Monetise tab in Studio
+ * @param membershipId The membership's ID for World Code, from your game's Monetise tab in Studio: 1-32 of a-z, 0-9 and _, or it throws
  * @returns Its \`name\`, \`description\`, \`icon\` (an item or block name, or a Font Awesome icon name such as "star"), \`priceMemberCores\` and \`isOnSale\`: false while players can't join it in your published game, which is what it says in the world you export it from too (you can still join it there as a test). null if there's no membership with that ID to sell here: a product's ID (use api.getProductInfo), in a world that isn't exported yet, not added yet (a new one takes a minute or two to arrive), rejected before approval, or stopped
  */
 getMembershipInfo(membershipId: string): CreatorMembershipInfo | null
@@ -4681,4 +4681,4 @@ export type OtherEntitySettings = {
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

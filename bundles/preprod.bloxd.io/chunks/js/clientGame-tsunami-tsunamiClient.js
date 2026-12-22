@@ -1,116 +1,116 @@
 export const id = 35;
 export const ids = [35];
 export const modules = {
-  65181: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      default: () => UE
+  66076: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      default: () => Hk
     });
-    var uE = XE(38871);
-    const OE = 1e3 / 3;
+    var Qk = Gk(9928);
+    const hk = 1e3 / 3;
 
-    function pE(EE, mE, XE) {
-      if ("parenthetical-seconds" === mE) return ` (${EE}s)`;
-      const uE = `${Math.floor(EE/60)}:${(EE%60).toString().padStart(2,"0")}`;
-      return XE ? `${XE}${uE}` : uE
+    function ck(kk, mk, Gk) {
+      if ("parenthetical-seconds" === mk) return ` (${kk}s)`;
+      const Qk = `${Math.floor(kk/60)}:${(kk%60).toString().padStart(2,"0")}`;
+      return Gk ? `${Gk}${Qk}` : Qk
     }
 
-    function lE(EE, mE, XE, OE, pE) {
-      var lE;
-      const UE = {
-        ...OE.baseNametag
+    function xk(kk, mk, Gk, hk, ck) {
+      var xk;
+      const Hk = {
+        ...hk.baseNametag
       };
-      UE.content = [...null !== (lE = OE.baseNametag.content) && void 0 !== lE ? lE : [], {
+      Hk.content = [...null !== (xk = hk.baseNametag.content) && void 0 !== xk ? xk : [], {
         str: " "
       }, {
         icon: "Gold Coin"
       }, {
-        str: `: ${(0,uE.b)(pE)}`
-      }], EE.setOtherEntitySetting(mE, XE, "nameTagInfo", UE)
+        str: `: ${(0,Qk.d)(ck)}`
+      }], kk.setOtherEntitySetting(mk, Gk, "nameTagInfo", Hk)
     }
-    const UE = function(EE, mE, XE, uE) {
-      let UE, {
-        localPlayerId: DE
-      } = uE;
-      const qE = new Map,
-        CE = new Map;
-      let IE = 0,
-        cE = 0;
+    const Hk = function(kk, mk, Gk, Qk) {
+      let Hk, {
+        localPlayerId: Jk
+      } = Qk;
+      const dk = new Map,
+        Zk = new Map;
+      let jk = 0,
+        Mk = 0;
       return {
-        onCreate: EE => {
-          UE = EE
+        onCreate: kk => {
+          Hk = kk
         },
-        KI: EE => {
-          const mE = Date.now();
-          for (const [uE, OE] of qE) {
-            const EE = Math.floor((mE - OE.startTime) / 1e3),
-              lE = Math.max(0, OE.remainingSeconds - EE);
-            if (lE === OE.lastRenderedSecond) continue;
-            OE.lastRenderedSecond = lE;
-            const CE = {
-                str: pE(lE, OE.format, OE.prefix),
-                style: OE.style
+        kM: kk => {
+          const mk = Date.now();
+          for (const [Qk, hk] of dk) {
+            const kk = Math.floor((mk - hk.startTime) / 1e3),
+              xk = Math.max(0, hk.remainingSeconds - kk);
+            if (xk === hk.lastRenderedSecond) continue;
+            hk.lastRenderedSecond = xk;
+            const Zk = {
+                str: ck(xk, hk.format, hk.prefix),
+                style: hk.style
               },
-              IE = {
-                ...OE.baseNametag
+              jk = {
+                ...hk.baseNametag
               };
-            var XE;
-            if ("content" === OE.location) IE.content = [...null !== (XE = OE.baseNametag.content) && void 0 !== XE ? XE : [], CE];
-            else IE.subtitle = [CE];
-            UE.setOtherEntitySetting(DE, uE, "nameTagInfo", IE), lE <= 0 && qE.delete(uE)
+            var Gk;
+            if ("content" === hk.location) jk.content = [...null !== (Gk = hk.baseNametag.content) && void 0 !== Gk ? Gk : [], Zk];
+            else jk.subtitle = [Zk];
+            Hk.setOtherEntitySetting(Jk, Qk, "nameTagInfo", jk), xk <= 0 && dk.delete(Qk)
           }
-          if (CE.size > 0 && mE - IE >= OE) {
-            IE = mE, cE = (cE + 1) % 3;
-            let EE = 0;
-            for (const [XE, uE] of CE) {
-              if (EE++ % 3 !== cE) continue;
-              const OE = Math.floor((mE - uE.startTime) / 1e3);
-              if (OE === uE.lastRenderedSecond) continue;
-              uE.lastRenderedSecond = OE;
-              const pE = uE.accumulatedIncome + uE.incomePerSecond * BigInt(OE);
-              lE(UE, DE, XE, uE, pE)
+          if (Zk.size > 0 && mk - jk >= hk) {
+            jk = mk, Mk = (Mk + 1) % 3;
+            let kk = 0;
+            for (const [Gk, Qk] of Zk) {
+              if (kk++ % 3 !== Mk) continue;
+              const hk = Math.floor((mk - Qk.startTime) / 1e3);
+              if (hk === Qk.lastRenderedSecond) continue;
+              Qk.lastRenderedSecond = hk;
+              const ck = Qk.accumulatedIncome + Qk.incomePerSecond * BigInt(hk);
+              xk(Hk, Jk, Gk, Qk, ck)
             }
           }
         },
-        onReceivedMessageFromServer: (EE, mE) => {
-          if ("startCountdown" === EE) qE.set(mE.eId, {
-            baseNametag: mE.baseNametag,
-            remainingSeconds: mE.remainingSeconds,
+        onReceivedMessageFromServer: (kk, mk) => {
+          if ("startCountdown" === kk) dk.set(mk.eId, {
+            baseNametag: mk.baseNametag,
+            remainingSeconds: mk.remainingSeconds,
             startTime: Date.now(),
-            format: mE.format,
-            location: mE.location,
-            prefix: mE.prefix,
-            style: mE.style,
+            format: mk.format,
+            location: mk.location,
+            prefix: mk.prefix,
+            style: mk.style,
             lastRenderedSecond: -1
           });
-          else if ("stopCountdown" === EE) qE.delete(mE.eId);
-          else if ("startIncomeTicking" === EE) {
-            const EE = {
-              baseNametag: mE.baseNametag,
-              accumulatedIncome: BigInt(mE.accumulatedIncome),
-              incomePerSecond: BigInt(mE.incomePerSecond),
+          else if ("stopCountdown" === kk) dk.delete(mk.eId);
+          else if ("startIncomeTicking" === kk) {
+            const kk = {
+              baseNametag: mk.baseNametag,
+              accumulatedIncome: BigInt(mk.accumulatedIncome),
+              incomePerSecond: BigInt(mk.incomePerSecond),
               startTime: Date.now(),
               lastRenderedSecond: -1
             };
-            CE.set(mE.eId, EE), lE(UE, DE, mE.eId, EE, EE.accumulatedIncome)
-          } else "stopIncomeTicking" === EE && CE.delete(mE.eId) && UE.setOtherEntitySetting(DE, mE.eId, "nameTagInfo", {
+            Zk.set(mk.eId, kk), xk(Hk, Jk, mk.eId, kk, kk.accumulatedIncome)
+          } else "stopIncomeTicking" === kk && Zk.delete(mk.eId) && Hk.setOtherEntitySetting(Jk, mk.eId, "nameTagInfo", {
             content: []
           })
         },
-        onPlayerAltAction: (EE, mE, XE, uE, OE, pE) => {
-          if (pE && "Mesh" === UE.getEntityType(pE)) {
-            const mE = UE.getEntityName(pE);
-            "Upgrades" === mE ? UE.openShop(EE, !1, "Upgrades") : "Items" === mE ? UE.openShop(EE, !1, "Items") : "Prestige" === mE ? UE.openShop(EE, !1, "Prestige") : "Collections" === mE ? UE.openShop(EE, !1, "Collections") : "Base Skins" === mE ? UE.openShop(EE, !1, "Base Skins") : "Gauntlet" === mE ? UE.openShop(EE, !1, "Gauntlet") : "Diamond Shop" === mE && UE.openShop(EE, !1, "Diamond Shop")
+        onPlayerAltAction: (kk, mk, Gk, Qk, hk, ck) => {
+          if (ck && "Mesh" === Hk.getEntityType(ck)) {
+            const mk = Hk.getEntityName(ck);
+            "Upgrades" === mk ? Hk.openShop(kk, !1, "Upgrades") : "Items" === mk ? Hk.openShop(kk, !1, "Items") : "Prestige" === mk ? Hk.openShop(kk, !1, "Prestige") : "Collections" === mk ? Hk.openShop(kk, !1, "Collections") : "Base Skins" === mk ? Hk.openShop(kk, !1, "Base Skins") : "Gauntlet" === mk ? Hk.openShop(kk, !1, "Gauntlet") : "Diamond Shop" === mk && Hk.openShop(kk, !1, "Diamond Shop")
           }
         }
       }
     }
   },
-  38871: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => OE,
-      e: () => lE
+  9928: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => hk,
+      f: () => xk
     });
-    const uE = [{
+    const Qk = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -292,67 +292,67 @@ export const modules = {
       suffix: "K"
     }];
 
-    function OE(EE) {
-      let mE, XE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof EE) {
-        if (!Number.isFinite(EE)) return "0";
-        if (Math.abs(EE) < 100) {
-          const mE = EE < 0 ? "-" : "",
-            XE = Math.abs(EE);
-          return XE >= 10 ? `${mE}${XE.toFixed(1).replace(/\.0$/,"")}` : `${mE}${XE.toFixed(2).replace(/\.?0+$/,"")}`
+    function hk(kk) {
+      let mk, Gk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof kk) {
+        if (!Number.isFinite(kk)) return "0";
+        if (Math.abs(kk) < 100) {
+          const mk = kk < 0 ? "-" : "",
+            Gk = Math.abs(kk);
+          return Gk >= 10 ? `${mk}${Gk.toFixed(1).replace(/\.0$/,"")}` : `${mk}${Gk.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        mE = BigInt(Math.floor(EE))
-      } else mE = EE;
-      const OE = mE < 0n ? -mE : mE,
-        pE = mE < 0n ? "-" : "",
-        lE = OE.toString();
-      if (lE.length <= XE) return `${pE}${lE}`;
-      const UE = 3 * Math.floor((lE.length - 1) / 3);
-      if (UE < 3) return `${pE}${lE}`;
-      if (UE > 3 * uE.length) {
-        const EE = lE[0],
-          mE = lE.slice(1, 3).replace(/0+$/, "");
-        return `${pE}${mE?`${EE}.${mE}`:EE}e${lE.length-1}`
+        mk = BigInt(Math.floor(kk))
+      } else mk = kk;
+      const hk = mk < 0n ? -mk : mk,
+        ck = mk < 0n ? "-" : "",
+        xk = hk.toString();
+      if (xk.length <= Gk) return `${ck}${xk}`;
+      const Hk = 3 * Math.floor((xk.length - 1) / 3);
+      if (Hk < 3) return `${ck}${xk}`;
+      if (Hk > 3 * Qk.length) {
+        const kk = xk[0],
+          mk = xk.slice(1, 3).replace(/0+$/, "");
+        return `${ck}${mk?`${kk}.${mk}`:kk}e${xk.length-1}`
       }
       const {
-        threshold: DE,
-        suffix: qE
-      } = uE[uE.length - UE / 3], CE = OE / DE, IE = Number(1000n * (OE % DE) / DE), cE = Number(CE) + IE / 1e3;
-      let LE;
-      return LE = cE >= 100 ? Math.floor(cE).toString() : cE >= 10 ? cE.toFixed(1).replace(/\.0$/, "") : cE.toFixed(2).replace(/\.?0+$/, ""), `${pE}${LE}${qE}`
+        threshold: Jk,
+        suffix: dk
+      } = Qk[Qk.length - Hk / 3], Zk = hk / Jk, jk = Number(1000n * (hk % Jk) / Jk), Mk = Number(Zk) + jk / 1e3;
+      let nk;
+      return nk = Mk >= 100 ? Math.floor(Mk).toString() : Mk >= 10 ? Mk.toFixed(1).replace(/\.0$/, "") : Mk.toFixed(2).replace(/\.?0+$/, ""), `${ck}${nk}${dk}`
     }
-    const pE = uE.map((EE => {
+    const ck = Qk.map((kk => {
       let {
-        threshold: mE,
-        suffix: XE
-      } = EE;
+        threshold: mk,
+        suffix: Gk
+      } = kk;
       return {
-        threshold: Number(mE),
-        suffix: XE
+        threshold: Number(mk),
+        suffix: Gk
       }
-    })).filter((EE => {
+    })).filter((kk => {
       let {
-        threshold: mE
-      } = EE;
-      return Number.isFinite(mE)
+        threshold: mk
+      } = kk;
+      return Number.isFinite(mk)
     }));
 
-    function lE(EE) {
-      const mE = Math.abs(EE),
-        XE = EE < 0 ? "-" : "";
+    function xk(kk) {
+      const mk = Math.abs(kk),
+        Gk = kk < 0 ? "-" : "";
       for (const {
-          threshold: uE,
-          suffix: OE
+          threshold: Qk,
+          suffix: hk
         }
-        of pE)
-        if (mE >= uE) {
-          const EE = mE / uE;
-          if (EE >= 1e3) return `${XE}${mE.toExponential(2).replace("e+","e")}`;
-          let pE;
-          return pE = EE >= 100 ? Math.floor(EE).toString() : EE >= 10 ? EE.toFixed(1).replace(/\.0$/, "") : EE.toFixed(2).replace(/\.?0+$/, ""), `${XE}${pE}${OE}`
-        } return `${XE}${mE}`
+        of ck)
+        if (mk >= Qk) {
+          const kk = mk / Qk;
+          if (kk >= 1e3) return `${Gk}${mk.toExponential(2).replace("e+","e")}`;
+          let ck;
+          return ck = kk >= 100 ? Math.floor(kk).toString() : kk >= 10 ? kk.toFixed(1).replace(/\.0$/, "") : kk.toFixed(2).replace(/\.?0+$/, ""), `${Gk}${ck}${hk}`
+        } return `${Gk}${mk}`
     }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

@@ -1,927 +1,583 @@
 export const id = 188;
 export const ids = [188];
 export const modules = {
-  43639: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => UE,
-      g: () => DE
+  10190: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => hk
     });
-    var uE = XE(41100),
-      OE = XE(43647),
-      pE = XE(5969),
-      lE = XE(3109);
+    var Qk = Gk(10197);
 
-    function UE() {
-      (0, lE.g)() && (0, uE.l)()
-    }
-
-    function DE() {
-      (0, pE.g)() && (0, OE.l)()
+    function hk() {
+      return (0, Qk.f)("Leave current game and play recording?")
     }
   },
-  43664: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => qE,
-      f: () => CE
+  10179: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => Mk,
+      e: () => ek,
+      f: () => nk,
+      i: () => Xk
     });
-    var uE = XE(43671),
-      OE = XE(43613),
-      pE = XE(6887),
-      lE = XE(1040),
-      UE = XE(41325),
-      DE = XE(43639);
-    async function qE(EE, mE) {
-      return await Promise.all([(0, pE.i)(void 0, !0), (0, lE.j)()]), (0, DE.c)(), (0, DE.g)(), (0, uE.o)(EE, OE.h, {
-        ...mE,
-        memoryMaximumBytes: (0, UE.o)()
-      })
-    }
-    async function CE() {
-      return await (0, pE.i)(void 0, !0), (0, uE.q)((0, UE.o)())
-    }
-  },
-  43630: (EE, mE, XE) => {
-    EE.exports = XE.p + "static/media/bloxd_wasm_models_bg.bdbe2a1b2a3d04c4895c.wasm"
-  },
-  43621: (EE, mE, XE) => {
-    EE.exports = XE.p + "static/media/bloxd_wasm_workers_bg.e2917e5b857dd4aa91ea.wasm"
-  },
-  43671: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => PE,
-      e: () => yE,
-      g: () => jE,
-      h: () => eE,
-      k: () => HE,
-      o: () => AE,
-      p: () => oE,
-      q: () => TE
-    });
-    var uE = XE(3369),
-      OE = XE(3387),
-      pE = XE(41100),
-      lE = XE(10102),
-      UE = XE(7630),
-      DE = XE(43647);
-    let qE = null,
-      CE = !1;
-    const IE = new Map,
-      cE = new Map;
-    let LE = null;
-
-    function ME(EE) {
-      const mE = mE => EE.filter((EE => IE.get(EE)?.state === mE)).length,
-        XE = mE("compiled");
-      return XE > 0 && XE === EE.length ? "compiled" : XE + mE("compiling") > 0 ? "compiling" : "none"
-    }
-
-    function eE() {
-      return LE ?? ME([...IE.keys()])
-    }
-
-    function AE(EE, mE, XE) {
-      if (null === qE) qE = bE(EE, mE, XE?.memoryMaximumBytes);
-      else if (function(EE, mE, XE) {
-          mE !== EE.build ? console.warn(`Bloxd wasm: ${mE.name} was asked for after ${EE.build.name} started loading, which this thread keeps`) : XE.name !== EE.workers.name && console.warn(`Bloxd wasm: ${XE.name} was asked for workers after ${EE.workers.name}, which this thread keeps`)
-        }(qE, EE, mE), qE.recycled && null !== qE.II.compiled) return qE = JE(qE.build, qE.workers, qE.II.compiled, XE?.memoryMaximumBytes ?? qE.memoryMaximumBytes), qE.loaded;
-      return XE?.reloadFailedDownload && !CE && (0, uE.W)() && (CE = !0, qE = bE(qE.build, qE.workers, qE.memoryMaximumBytes)), qE.loaded
-    }
-
-    function PE() {
-      return null !== qE && !qE.recycled && null !== qE.II.compiled && "ready" === (0, uE.y)() && (0, uE.j)() === qE.build && "function" === typeof qE.build.bindings.Zc
-    }
-
-    function oE() {
-      return !(null === qE || !PE()) && (qE.build.bindings.Zc(), (0, uE.Y)(), cE.clear(), qE = {
-        ...qE,
-        loaded: (0, OE.i)((EE => {
-          EE(!1)
-        })),
-        recycled: !0
-      }, !0)
-    }
-
-    function JE(EE, mE, XE, OE) {
-      const pE = (0, uE.F)((() => ((0, UE.q)(), cE.clear(), cE.set(EE.name, {
-        path: "II",
-        ms: 0
-      }), cE.set(mE.name, {
-        path: "II",
-        ms: 0
-      }), Promise.resolve(XE))), EE, OE);
-      return {
-        build: EE,
-        workers: mE,
-        memoryMaximumBytes: OE,
-        loaded: pE,
-        II: {
-          compiled: XE
-        },
-        recycled: !1
+    var Qk = Gk(68),
+      hk = Gk(2579),
+      ck = Gk(10185),
+      xk = Gk(450);
+    const Hk = "Someone";
+    class Jk {
+      constructor(kk, mk) {
+        this.found = kk, this.scope = mk, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = kk.me, this.myTeam = null === kk.me ? void 0 : kk.teams.get(kk.me), this.subject = kk.ownRecording || "me" === mk ? kk.me : null
       }
-    }
-
-    function TE(EE) {
-      if (null === qE) return (0, OE.i)((EE => {
-        EE(!1)
-      }));
-      if (!qE.recycled && (0, uE.U)()) {
+      shows(kk) {
         const {
-          build: mE,
-          workers: XE,
-          II: uE
-        } = qE, OE = EE ?? qE.memoryMaximumBytes;
-        qE = null === uE.compiled ? bE(mE, XE, OE) : JE(mE, XE, uE.compiled, OE)
-      }
-      return qE.loaded
-    }
-
-    function yE(EE, mE, XE) {
-      if (null !== qE) return (0, OE.f)([]);
-      const uE = EE.filter((EE => !IE.has(EE.name))).map((EE => {
-        const uE = new AbortController,
-          UE = () => {
-            CE.downloaded = !1, null !== qE && uE.abort()
-          },
-          CE = {
-            compiled: (0, pE.e)((() => (0, DE.e)(EE, (0, lE.d)(EE.name, "ahead"), {
-              priority: mE,
-              zu: uE.signal,
-              onProgress: XE,
-              onDownloaded: () => {
-                CE.downloaded = !0
-              },
-              onRefetch: UE,
-              retries: {
-                onRetry: UE
-              }
-            }))),
-            cancel: uE,
-            downloaded: !1,
-            state: "compiling"
-          };
-        return IE.set(EE.name, CE), (0, OE.i)((mE => {
-          (0, OE.p)(CE.compiled, (() => {
-            CE.downloaded = !0, CE.state = "compiled", mE()
-          }), (XE => {
-            CE.state = "failed", uE.signal.aborted || console.warn(`Bloxd wasm: ${EE.name}'s compile ahead of the load failed: the load compiles it afresh`, XE), mE()
-          }))
-        }))
-      }));
-      return (0, OE.f)(uE)
-    }
-
-    function bE(EE, mE, XE) {
-      LE ??= ME(mE.name === EE.name ? [EE.name] : [EE.name, mE.name]);
-      const pE = {
-          compiled: null
-        },
-        lE = (0, uE.F)((async () => {
-          (0, UE.q)(), cE.clear();
-          const XE = hE(EE),
-            uE = mE.name === EE.name ? XE : hE(mE);
-          for (const {
-              cancel: EE
-            }
-            of IE.values()) EE.abort();
-          IE.clear(), await (0, OE.f)([XE, uE]);
-          const lE = await XE,
-            DE = await uE;
-          return (0, UE.q)(), pE.compiled = {
-            module: lE,
-            workerModule: DE
-          }, pE.compiled
-        }), EE, XE);
-      return {
-        build: EE,
-        workers: mE,
-        memoryMaximumBytes: XE,
-        loaded: lE,
-        II: pE,
-        recycled: !1
-      }
-    }
-
-    function HE(EE) {
-      return cE.get(EE)
-    }
-
-    function hE(EE) {
-      let mE = performance.now();
-      const XE = IE.get(EE.name);
-      IE.delete(EE.name);
-      const uE = !0 === XE?.downloaded ? XE : void 0;
-      return void 0 !== XE && void 0 === uE && XE.cancel.abort(), (0, OE.i)(((XE, lE) => {
-        const UE = (uE, OE) => {
-            cE.set(EE.name, {
-              path: OE,
-              ms: performance.now() - mE
-            }), XE(uE)
-          },
-          DE = () => {
-            (0, OE.p)(zE(EE, "load", {}, (() => {
-              (0, pE.j)() && (mE = performance.now())
-            })), (EE => {
-              let {
-                module: mE,
-                path: XE
-              } = EE;
-              UE(mE, XE)
-            }), lE)
-          };
-        void 0 === uE ? DE() : (0, OE.p)(uE.compiled, (EE => {
-          UE(EE, "ahead")
-        }), DE)
-      }))
-    }
-    async function jE(EE, mE) {
-      const {
-        module: XE
-      } = await zE(EE, "optional", {
-        retries: mE
-      });
-      return XE
-    }
-    async function zE(EE, mE) {
-      let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        uE = arguments.length > 3 ? arguments[3] : void 0;
-      const OE = () => (uE?.(), (0, DE.g)(EE, (0, lE.d)(EE.name, mE), XE));
-      return await ("optional" === mE ? (0, pE.g)(OE) : (0, pE.e)(OE))
-    }
-  },
-  43613: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => OE,
-      h: () => uE
-    });
-    const uE = {
-      name: "bloxd_wasm_workers",
-      url: function() {
-        return new XE.U(XE(43621))
-      }
-    };
-    const OE = {
-      name: "bloxd_wasm_models",
-      url: function() {
-        return new XE.U(XE(43630))
-      }
-    }
-  },
-  41100: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => DE,
-      g: () => qE,
-      j: () => CE,
-      l: () => pE
-    });
-    var uE = XE(3387);
-    let OE = null;
-
-    function pE() {
-      if (null === OE) {
-        const EE = (0, uE.i)((EE => {
-          EE()
-        }));
-        OE = {
-          core: EE,
-          optional: EE
+          me: mk,
+          myTeam: Gk
+        } = this, Qk = "me" === this.scope;
+        switch (kk.kind) {
+          case "kill":
+            return !Qk || kk.killer === mk || kk.victim === mk;
+          case "death":
+            return !Qk || kk.victim === mk;
+          case "bed":
+            return !Qk || kk.breaker === mk || kk.team === Gk;
+          case "feed":
+            return !Qk || kk.actor === mk || kk.targetId === mk;
+          case "armour":
+            return !Qk && !this.found.ownRecording || kk.player === mk;
+          case "upgrade":
+            return !Qk && !this.found.ownRecording || kk.team === Gk
         }
       }
-    }
-
-    function lE(EE) {
-      return (0, uE.i)((mE => {
-        const XE = () => {
-          mE()
-        };
-        (0, uE.p)(EE, XE, XE)
-      }))
-    }
-
-    function UE(EE, mE) {
-      return (0, uE.i)(((XE, OE) => {
-        const pE = () => {
-          let EE;
-          try {
-            EE = mE()
-          } catch (pE) {
-            return void OE(pE)
-          }(0, uE.p)(EE, XE, OE)
-        };
-        (0, uE.p)(EE, pE, pE)
-      }))
-    }
-
-    function DE(EE) {
-      if (null === OE) return EE();
-      const mE = UE(OE.core, EE);
-      return OE.core = lE(mE), mE
-    }
-
-    function qE(EE) {
-      if (null === OE) return EE();
-      const mE = OE.optional,
-        XE = UE((0, uE.i)((EE => {
-          const XE = () => {
-              EE()
-            },
-            pE = () => {
-              (0, uE.p)((0, uE.i)((EE => {
-                const mE = () => {
-                  const XE = OE?.core;
-                  if (void 0 === XE) return void EE();
-                  const pE = () => {
-                    OE?.core === XE ? EE() : mE()
-                  };
-                  (0, uE.p)(XE, pE, pE)
-                };
-                mE()
-              })), XE, XE)
+      marker(kk) {
+        const {
+          subject: mk
+        } = this, Gk = null === mk ? void 0 : this.myTeam;
+        switch (kk.kind) {
+          case "kill": {
+            const Gk = kk.streak > 0 ? ` \xb7 ${kk.streak} kill streak` : "",
+              Qk = `${kk.finalKill?"Final kill: ":""}${this.name(kk.killer)} eliminated ${this.name(kk.victim,"you")}${Gk}`;
+            if (kk.victim === mk) return {
+              kM: kk.kM,
+              icon: "skull",
+              tone: "bad",
+              label: Qk
             };
-          (0, uE.p)(mE, pE, pE)
-        })), EE);
-      return OE.optional = lE(XE), XE
-    }
-
-    function CE() {
-      return null !== OE
-    }
-  },
-  10102: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => lE
-    });
-    var uE = XE(3375);
-    const OE = {
-      bloxd_wasm: () => "8ab64c79998e3c98525adb952881b85b2701bfc7f5c347deadb1582a50be12e6",
-      bloxd_wasm_client: () => "d0e1a3f2deeb3e3a92ac65d732d60a44357b361b54f97432c34aebbb13d1e54d",
-      bloxd_wasm_workers: () => "ceb9bf04698174a2db7197ca1e70e01cc1a68e9102e02c9f0cb4182520883e5d",
-      bloxd_wasm_models: () => "aa8ab38b7c41ed6278286976c851973bc1dad638d226ce0974319dc3c300b7a8",
-      bloxd_wasm_webgpu: () => "c401bbddc6d462cc7836c0b54266651d5459a8040bfe3b375302019fd3e05464",
-      bloxd_wasm_webgl: () => "8c7563d3717fa670490405d516eb56be4598f88dfdbb5010e2e76fd7d64148c7",
-      bloxd_wasm_webgl1: () => "fdac81676394e1b2fbda5194c6ad97794481ea284e9aff2b7b923ca2e0376109",
-      bloxd_wasm_replay: () => "a4b908ffd7f1b175046743967b33057d83fc068f2c4a7ad69349ddb7ef11e98f",
-      bloxd_wasm_recorder: () => "ef589f967cfe224f0543b8baf22105b794c9e0c9010606369dc45268639e75bb",
-      bloxd_wasm_anim: () => "eff941fa1e173d5055e6175b186cbac286759246731d719628e38f7503a2439e",
-      bloxd_wasm_textures: () => "220e7859d45dad1ee377644a1525b9aad22de7d4e670d08194b2a9943ddefdfb",
-      bloxd_wasm_shader_pack: () => "1747e0f7ea1510751652815afa1f59d663b9db6d7fa521d1b0e14c9097b8dfee"
-    };
-    var pE = XE(7630);
-
-    function lE(EE, mE) {
-      const XE = Object.prototype.hasOwnProperty.call(OE, EE) ? OE[EE]() : void 0;
-      if (void 0 !== XE) return {
-        sha256: XE,
-        onMismatch: () => {
-          (0, pE.m)(EE, mE)
-        },
-        onReloaded: () => {
-          (0, pE.m)(EE, "reload")
-        }
-      };
-      throw new uE.i(`${EE} has no release digest, so this build refuses it`)
-    }
-  },
-  43652: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => CE,
-      f: () => IE,
-      g: () => qE,
-      k: () => DE
-    });
-    var uE = XE(3381),
-      OE = XE(3375),
-      pE = XE(43655);
-    const lE = new Map;
-    let UE = null;
-
-    function DE(EE) {
-      const mE = EE.url();
-      lE.set(mE.href, {
-        url: mE,
-        replace: !0 === lE.get(mE.href)?.replace
-      })
-    }
-
-    function qE(EE) {
-      const mE = EE.url();
-      (0, pE.f)(mE), lE.set(mE.href, {
-        url: mE,
-        replace: !0
-      })
-    }
-
-    function CE() {
-      let EE = 0;
-      for (const {
-          url: mE,
-          replace: XE
-        }
-        of lE.values())(0, pE.e)(mE, XE) && EE++;
-      return {
-        due: lE.size - EE,
-        filledBefore: EE
-      }
-    }
-
-    function IE() {
-      return UE ??= async function() {
-        const EE = {
-          downloaded: 0,
-          failed: 0
-        };
-        for (const [XE, {
-            url: UE,
-            replace: DE
-          }] of [...lE])
-          if ((0, pE.e)(UE, DE)) lE.delete(XE);
-          else {
-            try {
-              await (0, OE.F)(UE, {
-                priority: "low",
-                cache: DE ? "reload" : "default",
-                keep: !1
-              })
-            } catch (mE) {
-              console.warn(`Bloxd wasm: ${XE} didn't download for the HTTP cache: its next load takes its copy again: ${(0,uE.f)(mE)}`), EE.failed++;
-              continue
-            }
-            lE.delete(XE), (0, pE.j)(UE, DE), EE.downloaded++
-          } return EE
-      }().finally((() => {
-        UE = null
-      })), UE
-    }
-  },
-  43655: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => IE,
-      e: () => eE,
-      f: () => LE,
-      g: () => cE,
-      j: () => AE
-    });
-    const uE = "bloxd-wasmDownloaded",
-      OE = "bloxd-wasmFilled",
-      pE = 12;
-
-    function lE(EE) {
-      return EE.pathname.slice(EE.pathname.lastIndexOf("/") + 1)
-    }
-
-    function UE(EE) {
-      try {
-        if ("undefined" === typeof localStorage) return null;
-        const mE = JSON.parse(localStorage.getItem(EE) ?? "[]");
-        return Array.isArray(mE) ? mE.filter((EE => "string" === typeof EE)) : []
-      } catch (mE) {
-        return console.warn(`Bloxd wasm: the record ${EE} could not be read: taking it as empty`, mE), null
-      }
-    }
-
-    function DE(EE, mE, XE) {
-      try {
-        localStorage.setItem(EE, JSON.stringify(mE.slice(-pE)))
-      } catch (uE) {
-        console.warn(`Bloxd wasm: ${XE}`, uE)
-      }
-    }
-
-    function qE(EE, mE) {
-      return EE.filter((EE => EE !== mE))
-    }
-
-    function CE(EE, mE, XE) {
-      const uE = UE(EE);
-      null !== uE && DE(EE, [...qE(uE, mE), mE], XE)
-    }
-
-    function IE(EE) {
-      return function(EE, mE) {
-        return UE(EE)?.includes(lE(mE)) ?? !1
-      }(uE, EE)
-    }
-
-    function cE(EE) {
-      CE(uE, lE(EE), `${lE(EE)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
-    }
-
-    function LE(EE) {
-      const mE = UE(uE),
-        XE = lE(EE);
-      !0 === mE?.includes(XE) && DE(uE, qE(mE, XE), `${XE} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
-    }
-
-    function ME(EE, mE) {
-      return mE ? `${lE(EE)}#replace` : lE(EE)
-    }
-
-    function eE(EE, mE) {
-      return UE(OE)?.includes(ME(EE, mE)) ?? !1
-    }
-
-    function AE(EE, mE) {
-      CE(OE, ME(EE, mE), `${lE(EE)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), cE(EE)
-    }
-  },
-  43647: (EE, mE, XE) => {
-    XE.d(mE, {
-      g: () => WE,
-      e: () => wE,
-      j: () => xE,
-      l: () => fE
-    });
-    var uE = XE(3381),
-      OE = XE(3375),
-      pE = XE(3387),
-      lE = XE(43652),
-      UE = XE(43655),
-      DE = XE(7630);
-    const qE = Reflect.apply,
-      CE = "undefined" === typeof Worker ? void 0 : Worker,
-      IE = CE?.prototype.postMessage,
-      cE = CE?.prototype.terminate,
-      LE = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
-      ME = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
-      eE = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
-      AE = function() {
-        try {
-          return (0, DE.d)(CE, "Worker", !0) && (0, DE.d)(IE, "postMessage") && (0, DE.d)(cE, "terminate") && (0, DE.d)(eE, "buffer") && void 0 !== LE && void 0 !== ME
-        } catch {
-          return !1
-        }
-      }();
-    let PE = !1;
-
-    function oE() {
-      return AE && !PE
-    }
-    class JE {
-      worker = null;
-      failed = !1;
-      constructor() {
-        if (oE()) try {
-          this.worker = yE(), qE(LE, this.worker, ["error", () => {
-            this.failed = !0
-          }])
-        } catch {
-          this.stop()
-        }
-      }
-      take() {
-        const EE = this.worker;
-        if (this.worker = null, null !== EE && this.failed) throw qE(cE, EE, []), new Error("it did not run");
-        return EE
-      }
-      stop() {
-        const EE = this.worker;
-        this.worker = null, null !== EE && qE(cE, EE, [])
-      }
-    }
-    class TE {
-      decoded;
-      worker;
-      reject;
-      constructor(EE, mE, XE, lE, UE) {
-        try {
-          this.worker = UE?.take() ?? yE()
-        } catch (CE) {
-          throw PE = !0, new Error(`The zstd decoder's worker did not start: ${(0,uE.f)(CE)}`)
-        }
-        const DE = this.worker;
-        this.decoded = (0, pE.i)(((mE, pE) => {
-          this.reject = pE;
-          const UE = (EE, mE) => {
-            qE(LE, DE, [EE, mE])
-          };
-          UE("message", (EE => {
-            lE();
-            try {
-              const pE = qE(ME, EE, []);
-              if (!0 === pE) mE();
-              else {
-                if ("string" === typeof pE) throw pE.startsWith(uE.e) && (PE = !0), new Error(pE);
-                XE(pE, qE(OE.t, pE, []))
-              }
-            } catch (CE) {
-              pE(CE)
-            }
-          })), UE("error", (() => {
-            PE = !0, pE(new Error("The zstd decoder's worker did not run"))
-          })), UE("messageerror", (() => {
-            pE(new Error(`${EE}'s decoder sent a piece that could not be read`))
-          }))
-        })), (0, OE.S)(this.decoded), qE(IE, DE, [
-          [EE, mE]
-        ])
-      }
-      push(EE) {
-        qE(IE, this.worker, [EE, [qE(eE, EE, [])]])
-      }
-      end() {
-        qE(IE, this.worker, [null])
-      }
-      markWorkerFailed() {
-        PE = !0
-      }
-      fail(EE) {
-        this.reject(EE), this.terminate()
-      }
-      terminate() {
-        qE(cE, this.worker, [])
-      }
-    }
-
-    function yE() {
-      if (globalThis.Worker !== CE) throw new Error("Worker is not the one the page loaded with");
-      return new Worker(new URL(XE.p + XE.u(93), XE.b), {
-        name: "wasmZstdDecoder",
-        type: "module"
-      })
-    }
-    const bE = Reflect.apply,
-      HE = ArrayBuffer,
-      hE = "undefined" === typeof Response ? void 0 : Response,
-      jE = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
-      zE = function() {
-        let EE;
-        void 0 !== jE && new jE({
-          __proto__: null,
-          start(mE) {
-            const {
-              enqueue: XE,
-              close: uE,
-              error: OE
-            } = Object.getPrototypeOf(mE);
-            EE = {
-              enqueue: XE,
-              close: uE,
-              error: OE
-            }
-          }
-        }, {
-          __proto__: null
-        });
-        return EE
-      }(),
-      QE = function() {
-        try {
-          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== zE && (0, DE.d)(hE, "Response", !0) && (0, DE.d)(jE, "ReadableStream", !0) && (0, DE.d)(zE.enqueue, "enqueue") && (0, DE.d)(zE.close, "close") && (0, DE.d)(zE.error, "error") && (0, DE.d)(OE.V, "body") && (0, DE.d)(OE.N, "getReader") && (0, DE.d)(OE.T, "read")
-        } catch {
-          return !1
-        }
-      }();
-    async function SE(EE, mE, XE, lE, UE, DE, qE) {
-      const CE = new HE(mE),
-        {
-          controller: IE,
-          compiled: cE
-        } = function(EE) {
-          try {
-            let EE;
-            const mE = new jE({
-                __proto__: null,
-                start(mE) {
-                  EE = mE
-                }
-              }, {
-                __proto__: null
-              }),
-              XE = new hE(mE, {
-                __proto__: null,
-                headers: {
-                  __proto__: null,
-                  "Content-Type": "application/wasm"
-                }
-              });
+            const hk = kk.finalKill ? "star" : kk.streak > 0 ? "fire" : "swords";
             return {
-              controller: EE,
-              compiled: (0, OE.S)((0, OE.x)((0, OE.cb)(XE)))
+              kM: kk.kM,
+              icon: hk,
+              tone: kk.killer === mk ? "good" : "neutral",
+              label: Qk
             }
-          } catch (mE) {
-            throw new Error(`${EE} could not be streamed into a compile: ${(0,uE.f)(mE)}`)
           }
-        }(EE),
-        {
-          enqueue: LE,
-          close: ME,
-          error: eE
-        } = zE,
-        AE = EE => {
-          try {
-            bE(eE, IE, [EE])
-          } catch {}
-        };
-      let PE = 0;
-      const oE = (XE, uE) => {
-        if (PE + uE > mE) throw new Error(`${EE} decoded past its module's ${mE} bytes`);
-        bE(OE.Y, new OE.m(CE), [new OE.m(XE), PE]);
-        try {
-          bE(LE, IE, [new OE.m(CE, PE, uE)])
-        } catch {}
-        PE += uE
-      };
-      let JE, yE;
-      try {
-        JE = new TE(EE, mE, oE, lE, qE)
-      } catch (RE) {
-        throw AE(RE), RE
-      }
-      const QE = EE => {
-        JE.fail(EE), void 0 !== yE && iE(yE)
-      };
-      let SE = !1;
-      XE.addEventListener("abort", (() => {
-        SE && JE.markWorkerFailed(), QE(new Error(`${EE} stalled`))
-      }), {
-        once: !0
-      }), (0, pE.p)(cE, (() => {}), QE);
-      try {
-        let DE;
-        try {
-          DE = await fetch(EE, {
-            signal: XE
-          })
-        } catch (RE) {
-          throw new Error(`Fetching ${EE} failed: ${(0,uE.f)(RE)}`)
+          case "death":
+            return {
+              kM: kk.kM, icon: "skull", tone: kk.victim === mk ? "bad" : "neutral", label: `${this.name(kk.victim)} died`
+            };
+          case "bed": {
+            var Qk;
+            const hk = null === kk.breaker ? null !== (Qk = kk.breakerName) && void 0 !== Qk ? Qk : "Something" : this.name(kk.breaker),
+              ck = kk.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,xk.z)(kk.team)} bed`,
+              Hk = kk.team === Gk ? "bad" : kk.breaker === mk && null !== mk ? "good" : "neutral";
+            return {
+              kM: kk.kM,
+              icon: "hammer",
+              tone: Hk,
+              label: `${hk} broke ${ck}`
+            }
+          }
+          case "feed": {
+            const mk = null === kk.targetId ? kk.targetName : this.name(kk.targetId, "you"),
+              Gk = null === mk ? "" : ` \u2192 ${mk}`,
+              Qk = "" === kk.withItem ? "" : ` (${kk.withItem})`;
+            return {
+              kM: kk.kM,
+              icon: "flag",
+              tone: "neutral",
+              label: `${this.name(kk.actor)}${Gk}${Qk}`
+            }
+          }
+          case "armour":
+            return {
+              kM: kk.kM, icon: "shield", tone: kk.player === mk ? "good" : "neutral", label: `${this.name(kk.player)} got ${kk.material} armour`
+            };
+          case "upgrade": {
+            const mk = kk.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,xk.z)(kk.team)} team`;
+            return {
+              kM: kk.kM,
+              icon: "angles-up",
+              tone: kk.team === Gk ? "good" : "neutral",
+              label: `${mk} upgraded armour to ${kk.tier}`
+            }
+          }
         }
+      }
+      name(kk) {
+        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
+        return kk === this.me && this.found.ownRecording ? mk : this.found.names.get(kk) || Hk
+      }
+    }
+    var dk = Gk(1544);
+    const Zk = new class {
+      constructor(kk, mk, Gk) {
+        this.scan = kk, this.replayId = mk, this.playbackMark = Gk, this.listeners = new dk.e, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+      }
+      async open(kk, mk) {
+        var Gk, Qk;
+        const hk = ++this.opens;
+        this.opening.add(hk), this.crop = null;
+        const ck = this.startScan(kk, hk);
+        try {
+          await mk()
+        } catch (dk) {
+          var xk;
+          throw this.opening.delete(hk), null === (xk = this.scanning.get(hk)) || void 0 === xk || xk.abort(), this.showSettled(), dk
+        }
+        this.opening.delete(hk);
+        const Hk = this.replayId(),
+          Jk = this.playbackMark();
+        null !== Hk && hk > (null !== (Gk = null === (Qk = this.settled) || void 0 === Qk ? void 0 : Qk.open) && void 0 !== Gk ? Gk : this.shownOpen) && (this.settled = {
+          open: hk,
+          replayId: Hk,
+          scan: ck,
+          openedMark: Jk
+        }), this.showSettled()
+      }
+      noteCrop(kk, mk, Gk) {
+        var Qk;
+        const hk = (null === (Qk = this.shown) || void 0 === Qk ? void 0 : Qk.replayId) === kk ? this.shown : null;
+        this.crop = hk && {
+          fromId: kk,
+          scan: hk.scan,
+          crops: [...hk.crops, {
+            start: mk,
+            end: Gk
+          }]
+        }, this.noteReplayId(this.replayId())
+      }
+      noteReplayId(kk) {
         const {
-          ok: qE,
-          status: CE,
-          body: IE
-        } = function(EE, mE) {
-          try {
-            const {
-              ok: EE,
-              status: XE
-            } = mE;
-            return {
-              ok: EE,
-              status: XE,
-              body: bE(OE.V, mE, [])
-            }
-          } catch {
-            throw new Error(`${EE} came in a response a page script made`)
-          }
-        }(EE, DE);
-        if (!qE) throw new Error(`Fetching ${EE} failed: HTTP ${CE}`);
-        lE();
-        const cE = bE(OE.N, IE, []);
-        yE = cE;
-        const LE = () => {
-          iE(cE)
-        };
-        for ((0, pE.p)(JE.decoded, LE, LE);;) {
-          let mE;
-          try {
-            mE = await bE(OE.T, cE, [])
-          } catch (RE) {
-            throw new Error(`Downloading ${EE} failed: ${(0,uE.f)(RE)}`)
-          }
-          if (mE.done) break;
-          lE(), JE.push(mE.value)
-        }
-        if (SE = !0, JE.end(), await JE.decoded, UE(), PE !== mE) throw new Error(`${EE} ended before its module did`)
-      } catch (RE) {
-        throw AE(RE), QE(RE), RE
+          crop: mk
+        } = this;
+        null !== mk && null !== kk && kk !== mk.fromId && (this.crop = null, this.show(kk, mk.scan, mk.crops, null))
       }
-      JE.terminate();
-      try {
-        bE(ME, IE, [])
-      } catch {}
-      const sE = await cE;
-      return void 0 !== DE && await (0, OE.w)(EE, new OE.m(CE), {
-        sha256: DE.sha256,
-        onMismatch: () => {}
-      }), sE
-    }
-
-    function iE(EE) {
-      try {
-        (0, OE.S)(EE.cancel())
-      } catch {}
-    }
-    const sE = ".zst.bin",
-      RE = 1e3;
-    let BE = !1;
-
-    function fE() {
-      BE = !0
-    }
-    let KE = null;
-
-    function gE(EE) {
-      return KE ??= function() {
-        const EE = new Map,
-          mE = "bloxd_wasm_webgpu:6212793,bloxd_wasm_webgl:6735644,bloxd_wasm_webgl1:5406131,bloxd_wasm_workers:346014,bloxd_wasm_models:479536,bloxd_wasm_client:3938001";
-        for (const XE of mE?.split(",") ?? []) {
-          const [mE = "", uE] = XE.split(":"), OE = Number(uE);
-          Number.isInteger(OE) && OE > 0 && EE.set(mE, OE)
+      momentsFor(kk) {
+        return null !== this.shown && this.shown.replayId === kk ? this.shown.moments : null
+      }
+      scopeFor(kk) {
+        return null !== this.shown && this.shown.replayId === kk ? this.shown.scan.scope : null
+      }
+      openedMarkFor(kk) {
+        return null !== this.shown && this.shown.replayId === kk ? this.shown.openedMark : null
+      }
+      chooseScope(kk, mk) {
+        var Gk;
+        (null === (Gk = this.shown) || void 0 === Gk ? void 0 : Gk.replayId) === kk && (this.shown.scan.scope = mk, this.changed())
+      }
+      subscribe(kk) {
+        return this.listeners.add(kk)
+      }
+      startScan(kk, mk) {
+        const Gk = {
+            found: null,
+            scope: null
+          },
+          Qk = new AbortController;
+        return this.scanning.set(mk, Qk), this.scan(kk, Qk.signal).then((kk => {
+          var mk;
+          Gk.found = kk, (null === (mk = this.shown) || void 0 === mk ? void 0 : mk.scan) === Gk && this.show(this.shown.replayId, Gk, this.shown.crops, this.shown.openedMark)
+        }), (kk => {
+          console.error(kk)
+        })).finally((() => {
+          this.scanning.delete(mk)
+        })), Gk
+      }
+      showSettled() {
+        const {
+          settled: kk
+        } = this;
+        if (null !== kk && ![...this.opening].some((mk => mk > kk.open)) && (this.settled = null, this.replayId() === kk.replayId)) {
+          for (const [mk, Gk] of this.scanning) mk < kk.open && Gk.abort();
+          this.shownOpen = kk.open, this.show(kk.replayId, kk.scan, [], kk.openedMark)
         }
-        return EE
-      }(), KE.get(EE)
+      }
+      show(kk, mk, Gk, Qk) {
+        const hk = mk.found && Gk.reduce(((kk, mk) => function(kk, mk, Gk) {
+          const Qk = kk.moments.filter((kk => kk.kM >= mk && kk.kM <= Gk)).map((kk => ({
+            ...kk,
+            kM: kk.kM - mk
+          })));
+          return {
+            ...kk,
+            moments: Qk
+          }
+        }(kk, mk.start, mk.end)), mk.found);
+        this.shown = {
+          replayId: kk,
+          scan: mk,
+          crops: Gk,
+          moments: hk,
+          openedMark: Qk
+        }, this.changed()
+      }
+      changed() {
+        this.listeners.forEach((kk => {
+          kk()
+        }))
+      }
+    }((async function(kk, mk) {
+      var Qk;
+      if (kk.byteLength > (null !== (Qk = (0, ck.e)().maxBytes) && void 0 !== Qk ? Qk : 1 / 0)) return null;
+      const hk = kk.slice(),
+        xk = await Gk.e(300).then((() => Gk(43902)));
+      if (mk.aborted) return null;
+      const Hk = new xk.default;
+      return new Promise(((kk, Gk) => {
+        mk.addEventListener("abort", (() => {
+          Hk.terminate(), kk(null)
+        })), Hk.onmessage = mk => {
+          Hk.terminate(), kk(mk.data)
+        }, Hk.onerror = kk => {
+          Hk.terminate(), Gk(new Error(`Reading the replay's moments failed: ${kk.message}`))
+        }, Hk.postMessage(hk, [hk.buffer])
+      }))
+    }), (() => {
+      var kk, mk;
+      return null !== (kk = null === (mk = hk.gameBridge.latest("replay")) || void 0 === mk ? void 0 : mk.id) && void 0 !== kk ? kk : null
+    }), (() => {
+      var kk, mk;
+      return null !== (kk = null === (mk = hk.gameBridge.latest("replayEdits")) || void 0 === mk ? void 0 : mk.playbackMark) && void 0 !== kk ? kk : null
+    }));
+    let jk = !1;
+
+    function Mk() {
+      return jk
     }
-    async function WE(EE, mE) {
-      let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const DE = gE(EE.name);
-      if (void 0 === DE) return FE(await wE(EE, mE, XE), "cold-wasm");
-      const qE = QE && !BE ? new JE : null;
-      let CE;
+    async function nk(kk, mk) {
+      const Gk = jk;
+      jk = void 0 !== mk.matchKey;
       try {
-        if ((0, UE.b)(EE.url()) && await async function(EE) {
-            const mE = new AbortController;
-            let XE;
-            const uE = (0, pE.i)((EE => {
-              XE = setTimeout((() => {
-                mE.abort(), EE(null)
-              }), RE)
+        await Zk.open(kk, (() => (0, ck.e)().open(kk, mk)))
+      } catch (Qk) {
+        throw jk = Gk, Qk
+      }
+    }
+
+    function ek(kk, mk, Gk) {
+      Zk.noteCrop(kk, mk, Gk)
+    }
+
+    function Xk(kk) {
+      const [, mk] = (0, Qk.useReducer)((kk => kk + 1), 0);
+      (0, Qk.useEffect)((() => (mk(), Zk.subscribe(mk))), []), (0, Qk.useEffect)((() => {
+        Zk.noteReplayId(kk)
+      }), [kk]);
+      const Gk = Zk.momentsFor(kk),
+        hk = Zk.openedMarkFor(kk),
+        ck = Zk.scopeFor(kk),
+        xk = null === Gk || null === Gk.me ? "all" : null !== ck && void 0 !== ck ? ck : Gk.ownRecording ? "me" : "all",
+        dk = (0, Qk.useMemo)((() => null === Gk ? [] : function(kk, mk) {
+          const Gk = new Jk(kk, null === kk.me ? "all" : mk);
+          return kk.moments.filter((kk => Gk.shows(kk))).map((kk => Gk.marker(kk)))
+        }(Gk, xk)), [Gk, xk]),
+        jk = (0, Qk.useCallback)((mk => {
+          null !== kk && Zk.chooseScope(kk, mk)
+        }), [kk]);
+      return (0, Qk.useMemo)((() => {
+        if (null === Gk || 0 === Gk.moments.length) return null;
+        const kk = null === Gk.me ? null : Gk.ownRecording ? "Me" : Gk.names.get(Gk.me) || Hk,
+          mk = Gk.ownRecording ? null : hk;
+        return {
+          markers: dk,
+          followed: kk,
+          scope: xk,
+          onScopeChange: jk,
+          gameMark: mk
+        }
+      }), [Gk, dk, jk, hk, xk])
+    }
+  },
+  10161: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => qk,
+      i: () => ek,
+      m: () => Xk,
+      n: () => Uk
+    });
+    var Qk = Gk(2579),
+      hk = Gk(2600),
+      ck = Gk(10163),
+      xk = Gk(10170),
+      Hk = Gk(6585),
+      Jk = Gk(10179),
+      dk = Gk(10190),
+      Zk = Gk(10204),
+      jk = Gk(2113);
+    let Mk = !1;
+    const nk = new Set;
+
+    function ek(kk) {
+      return nk.has(kk)
+    }
+    async function Xk(kk, mk) {
+      const Gk = await (0, ck.b)(kk).catch((mk => {
+        throw mk instanceof Error && mk.message === xk.c.matchNotKept.text && nk.add(kk), mk
+      }));
+      if ("start" === mk.from) return void await pk(Gk, {
+        fromStart: !0
+      });
+      const Qk = mk.followEntityId;
+      await pk(null === Qk ? Gk : {
+        bytes: Gk.bytes,
+        source: {
+          ...Gk.source,
+          followEntityId: Qk
+        }
+      }, {
+        fromStart: !1
+      })
+    }
+    async function Uk(kk, mk) {
+      if (!Mk && gk(kk)) {
+        Mk = !0;
+        try {
+          if (!await (0, dk.b)() || !gk(kk)) return;
+          const Qk = await (0, ck.b)(kk).catch((mk => {
+            var Gk;
+            mk instanceof Error && mk.message === xk.c.matchNotKept.text && (nk.add(kk), (null === (Gk = hk.c.values.matchReplay) || void 0 === Gk ? void 0 : Gk.key) === kk && hk.c.apply({
+              matchReplay: null
             }));
-            try {
-              const XE = fetch(EE.href, {
-                  cache: "only-if-cached",
-                  mode: "same-origin",
-                  signal: mE.signal
-                }),
-                lE = await (0, pE.o)([XE, uE]);
-              return !!lE?.ok && ((0, OE.S)(lE.body.cancel()), !0)
-            } catch {
-              return !1
-            } finally {
-              clearTimeout(XE)
-            }
-          }(EE.url())) return qE?.stop(), await async function(EE, mE, XE, OE) {
-          let pE = !1;
-          const UE = XE && {
-            sha256: XE.sha256,
-            onMismatch: () => {
-              pE = !0
-            }
-          };
+            throw mk
+          }));
+          if (!gk(kk)) return;
+          (0, jk.h)();
+          const {
+            pathname: Hk,
+            search: Jk
+          } = window.location;
+          Hk.startsWith("/play/") && (0, Zk.g)(Hk + Jk);
           try {
-            return FE(await wE(EE, UE, {
-              ...OE,
-              reloadOnMismatch: !1
-            }), "warm")
-          } catch (DE) {
-            const UE = await GE(EE, mE, XE, null);
-            if (null === UE) {
-              if (!pE) throw DE;
-              console.warn(`${(0,uE.f)(DE)}: downloading it again past the HTTP cache`);
-              const mE = await wE(EE, XE, {
-                ...OE,
-                reload: !0
-              });
-              return XE?.onReloaded?.(), FE(mE, "warm-reloaded")
-            }
-            return console.warn(`${EE.url().href} from the HTTP cache failed: ${(0,uE.f)(DE)}: loaded its copy instead`), (0, lE.g)(EE), FE(UE, pE ? "warm-refused" : "warm-broken")
+            await pk({
+              bytes: Qk.bytes,
+              source: {
+                ...Qk.source,
+                followEntityId: mk
+              }
+            }, {
+              fromStart: !1
+            })
+          } catch (Gk) {
+            throw lk() && (0, Zk.g)("/"), Gk
           }
-        }(EE, DE, mE, XE);
-        CE = await GE(EE, DE, mE, qE)
-      } finally {
-        qE?.stop()
-      }
-      return null !== CE ? ((0, lE.k)(EE), FE(CE, "cold-worker")) : FE(await wE(EE, mE, XE), "cold-wasm")
-    }
-    async function xE(EE) {
-      const mE = EE.url(),
-        XE = void 0 !== gE(EE.name);
-      XE && (0, UE.b)(mE) || await (0, OE.F)((XE ? NE(EE) : null) ?? mE, {
-        priority: "low",
-        keep: !1
-      })
-    }
-
-    function NE(EE) {
-      return !BE && QE && oE() ? `${EE.url().href}${sE}` : null
-    }
-
-    function FE(EE, mE) {
-      return {
-        __proto__: null,
-        module: EE,
-        path: mE
-      }
-    }
-
-    function wE(EE, mE, XE) {
-      return void 0 === gE(EE.name) ? (0, OE.B)(EE.url(), mE, XE) : (0, OE.B)(EE.url(), mE, {
-        ...XE,
-        hideThen: !0,
-        onDownloaded: () => {
-          (0, UE.g)(EE.url()), XE.onDownloaded?.()
+        } finally {
+          Mk = !1
         }
-      })
-    }
-    async function GE(EE, mE, XE, pE) {
-      const lE = NE(EE);
-      if (null === lE) return null;
-      try {
-        return await (0, OE.ab)(lE, ((EE, uE, OE) => SE(lE, mE, EE, uE, OE, XE, pE)))
-      } catch (UE) {
-        return console.warn(`${(0,uE.f)(UE)}: loading ${EE.url().href} instead`), null
       }
+    }
+
+    function gk(kk) {
+      var mk;
+      return (null === (mk = hk.c.values.matchReplay) || void 0 === mk ? void 0 : mk.key) === kk && lk() && !(0, Hk.d)()
+    }
+
+    function lk() {
+      const {
+        websocketUrl: kk,
+        replay: mk
+      } = Qk.gameBridge.latest("connectedGame");
+      return null !== kk && !mk
+    }
+    async function pk(kk, mk) {
+      let {
+        fromStart: Gk
+      } = mk;
+      await Ck({
+        bytes: kk.bytes,
+        source: Gk ? {
+          ...kk.source,
+          fromStart: Gk
+        } : kk.source
+      }), Qk.gameBridge.send("setReplayPlaying", !0)
+    }
+    async function qk(kk) {
+      await Ck(kk);
+      const {
+        fromStart: mk,
+        followEntityId: Gk,
+        matchKey: hk
+      } = kk.source;
+      !0 !== mk && null === (null !== Gk && void 0 !== Gk ? Gk : null) && void 0 === hk || Qk.gameBridge.send("setReplayPlaying", !0)
+    }
+    async function Ck(kk) {
+      let {
+        bytes: mk,
+        source: Gk
+      } = kk;
+      (0, Hk.g)(!0), await (0, Jk.f)(mk, Gk), !0 === Gk.fromStart && Qk.gameBridge.send("playReplayFromStart", null)
+    }
+  },
+  10163: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => ek,
+      e: () => nk,
+      i: () => Mk,
+      m: () => Zk,
+      n: () => jk
+    });
+    var Qk = Gk(10177),
+      hk = Gk(730),
+      ck = Gk(1958),
+      xk = Gk(119),
+      Hk = Gk(1362),
+      Jk = Gk(10170);
+    const dk = "~potg";
+
+    function Zk(kk, mk) {
+      return "start" === mk.from ? kk : null !== mk.followEntityId && Qk.b.test(mk.followEntityId) ? `${kk}${dk}~${mk.followEntityId}` : `${kk}${dk}`
+    }
+
+    function jk() {
+      const kk = xk.currentUrl.getSearchParam(xk.MATCH_REPLAY_PARAM);
+      return null === kk ? null : (xk.currentUrl.removeSearchParam(xk.MATCH_REPLAY_PARAM), function(kk) {
+        const mk = kk.indexOf(dk),
+          Gk = mk < 0 ? kk : kk.slice(0, mk);
+        if (!(0, Qk.k)(Gk)) return null;
+        if (mk < 0) return {
+          key: Gk,
+          start: {
+            from: "start"
+          }
+        };
+        const hk = kk.slice(mk + dk.length);
+        return "" === hk || hk.startsWith("~") ? {
+          key: Gk,
+          start: {
+            from: "playOfTheGame",
+            followEntityId: Qk.b.test(hk.slice(1)) ? hk.slice(1) : null
+          }
+        } : null
+      }(kk))
+    }
+
+    function Mk() {
+      return xk.currentUrl.getSearchParam(xk.MATCH_REPLAY_PARAM)
+    }
+
+    function nk(kk) {
+      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Mk();
+      if (null === mk) return kk;
+      const Gk = new URL(kk, window.location.origin);
+      return Gk.searchParams.set(xk.MATCH_REPLAY_PARAM, mk), Gk.pathname + Gk.search + Gk.hash
+    }
+    async function ek(kk) {
+      (0, Jk.k)(Jk.c.matchDownloading);
+      try {
+        return {
+          bytes: await ck.b.getMatchReplay(await Hk.userContextManager.getCurrentUserContext(), kk),
+          source: {
+            fileName: kk.slice(kk.lastIndexOf("/") + 1),
+            matchKey: kk
+          }
+        }
+      } catch (mk) {
+        const kk = mk instanceof hk.b && 435 === mk.httpCode && (0, Qk.i)(mk.responseBody) ? Jk.c.matchNotKept : Jk.c.matchDownloadFailed;
+        throw new Error(kk.text, {
+          cause: mk
+        })
+      } finally {
+        (0, Jk.g)(Jk.c.matchDownloading)
+      }
+    }
+  },
+  10204: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => Hk,
+      e: () => ck,
+      g: () => hk
+    });
+    let Qk = "/";
+
+    function hk(kk) {
+      Qk = kk
+    }
+
+    function ck() {
+      return Qk
+    }
+    let xk = !1;
+    async function Hk(kk, mk) {
+      if (!xk) {
+        xk = !0;
+        try {
+          const [{
+            reloadBloxd: Qk
+          }, {
+            NotificationProvider: hk
+          }] = await Promise.all([Promise.resolve().then((() => Gk(2300))), Promise.resolve().then((() => Gk(1757)))]);
+          if (!kk || !0 === await hk.showPromptPopup({
+              title: "Unsaved changes",
+              subtitle: "Exit and lose your unsaved changes?",
+              confirmText: "Exit",
+              tone: "destructive",
+              cancelText: "Cancel",
+              unlockPointerKey: "replayExitUnsavedChanges"
+            }).getResult()) return void Qk(mk)
+        } catch (Qk) {
+          console.error("Leaving the replay failed", Qk)
+        }
+        xk = !1
+      }
+    }
+  },
+  10197: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => ck,
+      f: () => xk
+    });
+    var Qk = Gk(2579),
+      hk = Gk(1757);
+    async function ck(kk) {
+      return !0 === await hk.NotificationProvider.showPromptPopup({
+        title: kk,
+        confirmText: "general:yes",
+        cancelText: "general:no"
+      }).getResult()
+    }
+    async function xk(kk) {
+      return null === Qk.gameBridge.latest("connectedGame").websocketUrl || ck(kk)
+    }
+  },
+  10177: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => Zk,
+      f: () => xk,
+      i: () => hk,
+      k: () => Mk
+    });
+    const Qk = {
+      reason: "matchNotKept"
+    };
+
+    function hk(kk) {
+      return "object" === typeof kk && null !== kk && kk.reason === Qk.reason
+    }
+    const ck = "replays/m/",
+      xk = 7776e6,
+      Hk = "A-Za-z0-9_",
+      Jk = new RegExp(`^${ck.replace(/\//g,"\\/")}\\d{8}\\/[${Hk}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+
+    function dk(kk) {
+      return "string" === typeof kk && Jk.test(kk)
+    }
+    const Zk = /^[0-9A-Za-z_-]{1,24}$/;
+    const jk = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
+    new RegExp(`(${Jk.source})|(${jk.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+
+    function Mk(kk) {
+      return dk(kk) || function(kk) {
+        return "string" === typeof kk && jk.test(kk)
+      }(kk)
     }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

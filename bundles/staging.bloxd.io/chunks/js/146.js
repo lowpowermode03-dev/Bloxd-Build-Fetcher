@@ -1,1169 +1,1049 @@
 export const id = 146;
 export const ids = [146];
 export const modules = {
-  38840: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => cE
+  10049: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => gk
     });
-    var uE = XE(1607),
-      OE = XE(1392),
-      pE = XE.n(OE),
-      lE = XE(2018),
-      UE = XE(2015),
-      DE = XE(2804),
-      qE = XE(2599),
-      CE = XE(1412);
-
-    function IE(EE) {
-      return Array.isArray(EE) ? EE.map((EE => "object" === typeof EE && "style" in EE && EE.style ? {
-        ...EE,
-        style: {
-          ...EE.style,
-          colour: void 0,
-          color: void 0
-        }
-      } : EE)) : EE
-    }
-
-    function cE(EE) {
-      var mE, XE;
+    var Qk = Gk(1291),
+      hk = Gk.n(Qk),
+      ck = Gk(68),
+      xk = Gk(2711),
+      Hk = Gk(757),
+      Jk = Gk(2010),
+      dk = Gk(10009),
+      Zk = Gk(1424),
+      jk = Gk(1757),
+      Mk = Gk(1976),
+      nk = Gk(7909),
+      ek = Gk(1913),
+      Xk = Gk(10051),
+      Uk = Gk(1322);
+    const gk = (0, ck.memo)((function(kk) {
+      var mk;
       let {
-        title: OE,
-        buttonText: cE,
-        onClick: LE,
-        analyticsClick: ME,
-        touchPressOn: eE,
-        compact: AE = !1
-      } = EE;
-      return (0, CE.jsxs)(uE.e, {
-        level: 2,
-        className: pE()("ShopHyperOffer", {
-          Compact: AE
-        }),
-        "data-pad-focusable": !0,
-        ...(0, lE.getAnalyticsClickAttributes)(ME),
-        ...eE ? (0, UE.c)(LE, eE) : {
-          onClick: LE
-        },
-        children: [(0, CE.jsx)(DE.e, {
-          className: "ShopHyperOfferLogo"
-        }), (0, CE.jsx)("div", {
-          className: "ShopHyperOfferTitle",
-          children: (0, CE.jsx)(qE.c, {
-            text: null !== (mE = IE(OE)) && void 0 !== mE ? mE : ""
-          })
-        }), !AE && void 0 !== cE && (0, CE.jsx)("div", {
-          className: "ShopHyperOfferButton",
-          children: (0, CE.jsx)(qE.c, {
-            text: null !== (XE = IE(cE)) && void 0 !== XE ? XE : ""
-          })
-        })]
-      })
-    }
-  },
-  7970: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => UE
-    });
-    var uE = XE(86),
-      OE = XE(1392),
-      pE = XE.n(OE),
-      lE = XE(1412);
-
-    function UE(EE) {
-      let {
-        columns: mE,
-        rows: XE,
-        getRowKey: OE,
-        renderRow: UE,
-        className: DE
-      } = EE;
-      return (0, lE.jsxs)("table", {
-        className: pE()("Table", DE),
-        children: [(0, lE.jsx)("thead", {
-          children: (0, lE.jsx)("tr", {
-            children: mE.map((EE => (0, lE.jsx)("th", {
-              children: EE.header
-            }, EE.key)))
-          })
-        }), (0, lE.jsx)("tbody", {
-          children: XE.map(((EE, mE) => (0, lE.jsx)(uE.Fragment, {
-            children: UE(EE, mE)
-          }, OE(EE))))
-        })]
-      })
-    }
-  },
-  41747: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => CE,
-      d: () => pE,
-      h: () => cE,
-      l: () => UE,
-      n: () => DE,
-      r: () => LE,
-      v: () => qE
-    });
-    var uE = XE(33),
-      OE = XE(1817);
-    const pE = "clientGameKillfeedChanged";
-    let lE = null;
-
-    function UE() {
-      return (0, OE.e)() ? null : lE
-    }
-
-    function DE() {
-      uE.n.DI(pE)
-    }
-
-    function qE(EE) {
-      return lE = EE, DE(), () => {
-        lE === EE && (lE = null, DE())
-      }
-    }
-    const CE = "clientGameHeldItemLabelChanged";
-    let IE = null;
-
-    function cE() {
-      return (0, OE.e)() ? null : IE
-    }
-
-    function LE(EE) {
-      return IE = EE, uE.n.DI(CE), () => {
-        IE === EE && (IE = null, uE.n.DI(CE))
-      }
-    }
-  },
-  64497: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => pE,
-      f: () => lE
-    });
-    var uE = XE(33),
-      OE = XE(1914);
-    class pE {
-      constructor(EE, mE) {
-        this.sliceEvent = EE, this.slices = mE, this.seq = 0
-      }
-      get(EE) {
-        return this.slices[EE]
-      }
-      set(EE, mE) {
-        this.slices[EE] = mE, uE.n.DI(this.sliceEvent(EE), mE, !0)
-      }
-      entry(EE) {
-        return {
-          seq: ++this.seq,
-          at: performance.now(),
-          wire: EE
-        }
-      }
-    }
-
-    function lE(EE, mE) {
-      return (0, OE.b)(EE.sliceEvent(mE), (() => EE.get(mE)))
-    }
-  },
-  64539: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => UE
-    });
-    var uE = XE(1392),
-      OE = XE.n(uE),
-      pE = XE(41932),
-      lE = XE(1412);
-
-    function UE(EE) {
-      let {
-        place: mE,
-        hidden: XE = !1,
-        children: uE
-      } = EE;
-      return "OverHotbar" !== mE ? (0, lE.jsx)("div", {
-        className: OE()("ClientGameCentreSlot", mE, {
-          Hidden: XE
-        }),
-        children: uE
-      }) : (0, lE.jsx)(pE.g, {
-        children: (0, lE.jsx)("div", {
-          className: "ClientGameOverHotbar",
-          children: (0, lE.jsx)("div", {
-            className: "ClientGameCentreSlot OverHotbar",
-            children: uE
-          })
-        })
-      })
-    }
-  },
-  64473: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => lE,
-      f: () => DE
-    });
-    var uE = XE(64475),
-      OE = XE(44831),
-      pE = XE(33);
-    const lE = "clientGame:mapVote";
-    class UE {
-      constructor(EE, mE) {
-        this.DI = EE, this.api = mE, this.view = {
-          hidden: !1,
-          pending: null
-        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = EE => {
-          this.unsent = !0, this.set({
-            hidden: !0,
-            pending: EE
-          }), this.flush()
-        }, this.addMap = (EE, mE) => {
-          this.api.sendMessageToServer(uE.f, {
-            lobbyMapKey: EE,
-            shownPrice: mE
-          })
-        }, this.showAddMap = EE => {
-          this.api.sendMessageToServer(uE.j, {
-            shown: EE
-          })
-        }, this.setHidden = EE => {
-          this.set({
-            ...this.view,
-            hidden: EE
-          })
-        }
-      }
-      getView() {
-        return this.view
-      }
-      onCards(EE) {
-        const mE = EE.map((EE => EE[0])).join("\n");
-        if (mE !== this.cardsKey) return this.cardsKey = mE, this.unsent = !1, void this.set({
-          hidden: !1,
-          pending: null
-        });
-        const XE = this.view.pending;
-        if (null === XE) return;
-        const uE = EE.find((EE => EE[0] === XE));
-        (!uE || uE[6] && !this.unsent) && (this.unsent = !1, this.set({
-          ...this.view,
-          pending: null
-        }))
-      }
-      dispose() {
-        this.clearPendingTimer(), null !== this.spacingTimer && (clearTimeout(this.spacingTimer), this.spacingTimer = null)
-      }
-      flush() {
-        const EE = this.view.pending;
-        this.unsent && null !== EE && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(uE.n, {
-          lobbyMapKey: EE
-        }), this.spacingTimer = setTimeout((() => {
-          this.spacingTimer = null, this.flush()
-        }), 1e3), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
-          this.pendingTimer = null, this.unsent || this.view.pending !== EE || this.set({
-            ...this.view,
-            pending: null
-          })
-        }), OE.d))
-      }
-      clearPendingTimer() {
-        null !== this.pendingTimer && (clearTimeout(this.pendingTimer), this.pendingTimer = null)
-      }
-      set(EE) {
-        this.view = EE, this.DI(EE)
-      }
-    }
-
-    function DE(EE) {
-      return new UE((EE => {
-        pE.n.DI(lE, EE, !0)
-      }), EE)
-    }
-  },
-  64527: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => um
-    });
-    var uE = XE(86),
-      OE = XE(1392),
-      pE = XE.n(OE),
-      lE = XE(64475),
-      UE = XE(41932),
-      DE = XE(1897),
-      qE = XE(38840),
-      CE = XE(2709),
-      IE = XE(2694),
-      cE = XE(7961),
-      LE = XE(1607),
-      ME = XE(4206),
-      eE = XE(2603),
-      AE = XE(7001),
-      PE = XE(5356),
-      oE = XE(1979),
-      JE = XE(1649),
-      TE = XE(1661),
-      yE = XE(25),
-      bE = XE(1394),
-      HE = XE(2682),
-      hE = XE(1530),
-      jE = XE(2015),
-      zE = XE(64473),
-      QE = XE(1021),
-      SE = XE(170);
-    const iE = {
-      [lE.b]: {
-        price: 150,
-        games: ["bedwars", "shooting"],
-        liveFlag: QE.A
-      }
-    };
-    new RegExp("^[A-Za-z0-9_-]{1,64}$");
-
-    function sE(EE) {
-      var mE;
-      let XE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : iE;
-      return null !== (mE = (0, SE.e)(XE, EE)) && void 0 !== mE ? mE : null
-    }
-    var RE = XE(44831),
-      BE = XE(2280),
-      fE = XE(4714);
-    var KE = XE(4216),
-      gE = XE(2630),
-      WE = XE(1778),
-      xE = XE(1593),
-      NE = XE(4636),
-      FE = XE(1412);
-    const wE = 1e4,
-      GE = 6e4;
-    let vE = null;
-
-    function nE() {
-      var EE, mE;
-      return null !== (EE = null === (mE = sE(lE.b)) || void 0 === mE ? void 0 : mE.price) && void 0 !== EE ? EE : null
-    }
-
-    function VE(EE, mE, XE, OE) {
+        delegation: Gk,
+        endsAt: Qk,
+        compact: gk = !1
+      } = kk;
       const {
-        t: pE
-      } = (0, hE.F)(), [UE, DE] = (0, uE.useState)(!1), [qE, CE] = (0, uE.useState)(!1), IE = OE && "open" === (null === EE || void 0 === EE ? void 0 : EE[0]) ? EE[1] : null, cE = OE && "pending" === (null === EE || void 0 === EE ? void 0 : EE[0]);
-      (0, uE.useEffect)((() => {
-        if (!OE) return;
-        mE.showAddMap(!0);
-        const EE = setInterval((() => {
-          mE.showAddMap(!0)
-        }), wE);
-        return () => {
-          clearInterval(EE), mE.showAddMap(!1)
-        }
-      }), [OE, mE]), (0, uE.useEffect)((() => {
-        if (!qE) return;
-        const EE = setTimeout((() => {
-          CE(!1)
-        }), RE.d);
-        return () => {
-          clearTimeout(EE)
-        }
-      }), [qE, EE]);
-      const LE = cE || void 0 !== EE && null !== EE && "open" !== EE[0];
-      (0, uE.useEffect)((() => {
-        LE && qE && CE(!1)
-      }), [LE, qE]), (0, uE.useEffect)((() => {
-        null === IE && DE(!1)
-      }), [IE]);
-      return {
-        maps: IE,
-        adding: cE || qE,
-        pickerOpen: UE && null !== IE,
-        pressAdd: () => {
-          (0, BE.g)({
-            id: "map_vote.add_map"
-          }), DE(!0)
-        },
-        pressBack: () => {
-          (0, BE.g)({
-            id: "map_vote.add_map_back"
-          }), DE(!1)
-        },
-        buy: EE => {
-          const [uE, OE, UE] = EE;
-          (0, BE.g)({
-            id: "map_vote.add_map_pick",
-            value: uE
-          });
-          const qE = function() {
-            var EE, mE;
-            const XE = null !== (EE = null === (mE = NE.premiumCurrencyWalletStore.getState().data) || void 0 === mE ? void 0 : mE.balance) && void 0 !== EE ? EE : null,
-              uE = nE();
-            if (null === XE || null === uE) return null;
-            return XE < uE ? "short" : "decline"
-          }();
-          (async function(EE, mE, XE) {
-            const uE = sE(EE);
-            return null === uE ? null : await (0, fE.k)(mE, XE, uE.price, `inGameItem:${EE}`) ? uE.price : null
-          })(lE.b, pE("mapPick:confirmTitle", {
-            map: OE
-          }), (0, FE.jsx)(YE, {
-            name: OE,
-            src: `/textures/games/${XE}/${UE}`
-          })).then((EE => {
-            (0, BE.g)({
-              id: "map_vote.add_map_confirm",
-              value: null !== EE ? "buy" : null !== qE && void 0 !== qE ? qE : "unknown"
-            }), null !== EE && (DE(!1), CE(!0), mE.addMap(uE, EE))
-          }))
-        }
-      }
-    }
-
-    function YE(EE) {
-      let {
-        name: mE,
-        src: XE
-      } = EE;
-      const {
-        t: uE
-      } = (0, hE.F)();
-      return (0, FE.jsxs)("div", {
-        className: "MapAddConfirmCard",
-        children: [(0, FE.jsx)("img", {
-          alt: "",
-          src: XE
-        }), (0, FE.jsx)("div", {
-          className: "MapAddConfirmName",
-          children: mE
-        }), (0, FE.jsx)("div", {
-          className: "MapAddConfirmText",
-          children: uE("mapPick:confirmText")
-        })]
-      })
-    }
-
-    function kE(EE) {
-      let {
-        price: mE
-      } = EE;
-      return (0, FE.jsxs)("span", {
-        className: "MapAddPrice",
-        children: [(0, FE.jsx)(KE.g, {}), mE]
-      })
-    }
-
-    function rE(EE) {
-      let {
-        adding: mE,
-        price: XE,
-        onOpen: uE
-      } = EE;
-      const {
-        t: OE
-      } = (0, hE.F)();
-      return (0, FE.jsxs)("button", {
-        type: "button",
-        className: "MapAddHeaderButton",
-        disabled: mE,
-        ...(0, jE.c)(uE, "pointerup"),
-        children: [(0, FE.jsx)(DE.d, {
-          name: "plus"
-        }), OE(mE ? "mapPick:adding" : "mapPick:addMapShort"), !mE && (0, FE.jsx)(kE, {
-          price: XE
-        })]
-      })
-    }
-
-    function ZE(EE) {
-      let {
-        maps: mE,
-        imageDir: XE,
-        onPick: uE,
-        onBack: OE
-      } = EE;
-      const {
-        t: pE
-      } = (0, hE.F)();
-      return (0, FE.jsxs)("div", {
-        className: "MapAddPicker",
-        children: [(0, FE.jsxs)("div", {
-          className: "MapVoteHeader MapAddPickerHeader",
-          children: [(0, FE.jsx)("span", {
-            className: "MapVoteTitle",
-            children: pE("mapPick:pickTitle")
-          }), (0, FE.jsxs)("button", {
-            type: "button",
-            className: "MapVoteHide",
-            ...(0, jE.c)(OE, "pointerup"),
-            children: [(0, FE.jsx)(DE.d, {
-              name: "arrow-left"
-            }), pE("mapPick:back")]
-          })]
-        }), (0, FE.jsx)("div", {
-          className: "MapAddPickerMaps",
-          children: mE.map((EE => {
-            const [mE, OE, pE] = EE;
-            return (0, FE.jsx)(dE, {
-              name: OE,
-              src: `/textures/games/${XE}/${pE}`,
-              onPick: () => {
-                uE(EE)
-              }
-            }, mE)
-          }))
-        })]
-      })
-    }
-
-    function dE(EE) {
-      let {
-        name: mE,
-        src: XE,
-        onPick: OE
-      } = EE;
-      const [pE, lE] = (0, uE.useState)(!1);
-      return (0, FE.jsxs)(LE.e, {
-        as: "button",
-        level: 2,
-        surface: "tint",
-        type: "button",
-        className: "MapAddPickerMap",
-        ...(0, jE.c)(OE, "pointerup"),
-        children: [(0, FE.jsx)("span", {
-          className: "MapAddPickerMapImage",
-          children: !pE && (0, FE.jsx)("img", {
-            alt: "",
-            src: XE,
-            onError: () => {
-              lE(!0)
-            }
-          })
-        }), (0, FE.jsx)("span", {
-          className: "MapAddPickerMapName",
-          children: mE
-        })]
-      })
-    }
-
-    function aE(EE) {
-      var mE;
-      let {
-        addedBy: XE
-      } = EE;
-      const {
-        t: uE
-      } = (0, hE.F)(), OE = null === (mE = (0, HE.k)("players").byId[XE]) || void 0 === mE ? void 0 : mE.name, pE = OE ? uE("mapPick:addedBy", {
-        player: (0, xE.f)(OE, gE.gameBridge.latest("hiddenPlayerNames"))
-      }) : uE("mapPick:addedTag");
-      return (0, FE.jsxs)("span", {
-        className: "MapVoteCardAdded",
-        children: [(0, FE.jsx)(DE.d, {
-          name: "plus"
-        }), (0, FE.jsx)("span", {
-          className: "MapVoteCardAddedText",
-          children: pE
-        })]
-      })
-    }
-    var tE = XE(64522);
-    const Em = "mapVoteStrip",
-      mm = 8;
-
-    function Xm() {
-      const EE = (0, JE.o)();
-      return 1 === EE.length && EE[0] === Em && ((0, JE.p)(Em), !0)
-    }
-
-    function um(EE) {
-      var mE, XE, OE, cE, ME;
-      let {
-        maps: JE,
-        myVoteWeight: HE,
-        votes: SE,
-        imageDir: iE,
-        mutationLabel: sE,
-        className: RE,
-        mapAdd: fE
-      } = EE;
-      const {
-        t: KE
-      } = (0, hE.F)(), gE = HE > 1, xE = (0, CE.i)(), NE = !gE && xE, [wE, YE] = (0, uE.useState)(null), kE = (0, oE.f)(zE.c, SE.getView()), {
-        isTouchScreen: dE,
-        loadingOverlayVisible: aE
-      } = (0, yE.m)(["isTouchScreen", "loadingOverlayVisible"]), mm = (0, bE.j)().length > 0, um = (0, tE.f)(wE, dE), pm = function() {
-        const EE = !1,
-          [mE, XE] = (0, uE.useState)(!0 === vE);
-        return (0, uE.useEffect)((() => {
-          let EE = !0;
-          return (0, WE.m)(QE.A, {
-            maxAgeMs: GE
-          }).catch((() => null)).then((mE => {
-            vE = null !== mE && void 0 !== mE ? mE : vE, EE && XE(!0 === vE)
-          })), () => {
-            EE = !1
-          }
-        }), [EE]), mE
-      }(), lm = VE(fE, SE, iE, pm), Um = nE(), Dm = pm && null !== Um && (null !== lm.maps || lm.adding);
-      ! function(EE) {
-        const mE = (0, uE.useRef)(!1);
-        (0, uE.useEffect)((() => {
-          EE && !mE.current && (mE.current = !0, (0, BE.g)({
-            id: "map_vote.add_map_shown"
-          }))
-        }), [EE])
-      }(Dm && !lm.adding && !kE.hidden && !aE && !mm);
-      const qm = (0, PE.c)(),
-        Cm = !dE && !kE.hidden && !mm && !qm;
-      (0, AE.c)(!0, Cm, Em, !0);
-      const Im = Cm && !aE;
-      (0, uE.useEffect)((() => {
-        if (!Im) return;
-        const EE = EE => {
-          var mE;
-          EE.isTrusted && "mouse" === EE.pointerType && EE.target === (null === (mE = (0, TE.fb)().gameRender()) || void 0 === mE ? void 0 : mE.canvas) && Xm() && SE.setHidden(!0)
-        };
-        return window.addEventListener("pointerdown", EE, {
-          capture: !0
-        }), () => {
-          window.removeEventListener("pointerdown", EE, {
-            capture: !0
-          })
-        }
-      }), [Im, SE]);
-      const cm = NE && !aE;
-      (0, uE.useEffect)((() => {
-        cm && (0, IE.g)()
-      }), [cm]);
-      const Lm = null !== (mE = null !== (XE = kE.pending) && void 0 !== XE ? XE : null === (OE = JE.find((EE => EE[6]))) || void 0 === OE ? void 0 : OE[0]) && void 0 !== mE ? mE : null,
-        Mm = null !== (cE = null === (ME = JE.find((EE => EE[0] === Lm))) || void 0 === ME ? void 0 : ME[1]) && void 0 !== cE ? cE : null;
-      return aE ? null : kE.hidden ? (0, FE.jsx)(UE.g, {
-        children: (0, FE.jsxs)(LE.e, {
-          as: "button",
-          level: 3,
-          surface: "hud",
-          type: "button",
-          className: "MapVoteChip",
-          "data-over-keys": "",
-          ...(0, jE.c)((() => {
-            SE.setHidden(!1)
-          }), "pointerup"),
-          children: [(0, FE.jsx)("span", {
-            className: "MapVoteChipLabel",
-            children: KE("clientGameLobby:mapVote")
-          }), (0, FE.jsx)("span", {
-            className: "MapVoteChipVote",
-            children: null !== Mm && void 0 !== Mm ? Mm : KE("clientGameLobby:notVoted")
-          }), !dE && (0, FE.jsxs)("span", {
-            className: "MapVoteChipShop",
-            children: [KE("clientGameLobby:voteInShop"), (0, FE.jsx)(eE.c, {
-              noaAction: "OpenShop",
-              padHidesKey: !0
-            })]
-          }), (0, FE.jsx)(DE.d, {
-            name: "angle-up"
-          })]
-        })
-      }) : (0, FE.jsx)("div", {
-        className: pE()("MapVoteOverlay", {
-          Touch: dE
-        }),
-        style: null === um ? void 0 : {
-          top: um.top,
-          height: um.bottom - um.top
-        },
-        children: (0, FE.jsxs)(LE.e, {
-          level: 3,
-          surface: "hud",
-          ref: YE,
-          className: pE()("MapVoteStrip", RE, {
-            Touch: dE
-          }),
-          children: [(0, FE.jsxs)("div", {
-            className: "MapVoteHeader",
-            children: [(0, FE.jsx)("span", {
-              className: "MapVoteTitle",
-              children: KE("clientGameLobby:voteTitle")
-            }), (0, FE.jsx)("span", {
-              className: "MapVoteHint",
-              children: KE("clientGameLobby:voteHint")
-            }), NE && (0, FE.jsx)(qE.e, {
-              title: KE("hyperMapVote:popupTitle"),
-              compact: !0,
-              analyticsClick: {
-                id: "map_vote.get_hyper",
-                value: "strip"
-              },
-              touchPressOn: "pointerup",
-              onClick: () => {
-                (0, IE.d)("voteStrip")
-              }
-            }), Dm && (0, FE.jsx)(rE, {
-              adding: lm.adding,
-              price: Um,
-              onOpen: () => {
-                lm.adding || lm.pressAdd()
-              }
-            }), (0, FE.jsxs)("button", {
-              type: "button",
-              className: "MapVoteHide",
-              ...(0, jE.c)((() => {
-                SE.setHidden(!0)
-              }), "pointerup"),
-              children: [KE("clientGameLobby:hide"), (0, FE.jsx)(DE.d, {
-                name: "angle-down"
-              })]
-            })]
-          }), gE && (0, FE.jsx)("div", {
-            className: "MapVoteHyperLine",
-            children: KE("hyperMapVote:yourVoteCounts")
-          }), lm.pickerOpen && null !== lm.maps && (0, FE.jsx)(ZE, {
-            maps: lm.maps,
-            imageDir: iE,
-            onPick: lm.buy,
-            onBack: lm.pressBack
-          }), (0, FE.jsx)("div", {
-            className: "MapVoteCards",
-            hidden: lm.pickerOpen,
-            style: {
-              "--map-cards": JE.length
-            },
-            children: JE.map(((EE, mE) => (0, FE.jsx)(Om, {
-              map: EE,
-              chance: (0, lE.o)(JE, mE),
-              mine: Lm === EE[0],
-              onVote: EE => {
-                SE.vote(EE), Xm()
-              },
-              showHeads: !dE,
-              imageDir: iE,
-              mutationLabel: sE(EE[3]),
-              addShown: pm
-            }, EE[0])))
-          })]
-        })
-      })
-    }
-
-    function Om(EE) {
-      let {
-        map: mE,
-        chance: XE,
-        mine: OE,
-        onVote: lE,
-        showHeads: UE,
-        imageDir: qE,
-        mutationLabel: CE,
-        addShown: IE
-      } = EE;
-      const {
-        t: ME
-      } = (0, hE.F)(), [eE, AE, PE, , oE, , , JE, TE, yE] = mE, [bE, HE] = (0, uE.useState)(!1);
-      return (0, FE.jsxs)(LE.e, {
-        as: "button",
-        level: 2,
-        surface: "tint",
-        type: "button",
-        className: pE()("MapVoteCard", {
-          Mine: OE
-        }),
-        "aria-pressed": OE,
-        ...(0, jE.c)((() => {
-          OE || lE(eE)
-        }), "pointerup"),
-        children: [(0, FE.jsxs)("div", {
-          className: "MapVoteCardImage",
-          children: [null !== TE && (0, FE.jsx)(cE.c, {
-            game: {
-              schematicId: TE
-            }
-          }), null === TE && !bE && (0, FE.jsx)("img", {
-            alt: "",
-            src: `/textures/games/${qE}/${PE}`,
-            onError: () => {
-              HE(!0)
-            }
-          }), oE && (0, FE.jsx)("span", {
-            className: "MapVoteCardNew",
-            children: ME("clientGameLobby:new")
-          }), yE && IE && (0, FE.jsx)(aE, {
-            addedBy: yE
-          }), null !== CE && (0, FE.jsx)("span", {
-            className: "MapVoteCardMutation",
-            children: CE
-          }), !OE && (0, FE.jsx)("span", {
-            className: "MapVoteCardVoteLabel",
-            children: ME("clientGameLobby:vote")
-          }), OE && (0, FE.jsx)("span", {
-            className: "MapVoteCardCheck",
-            children: (0, FE.jsx)(DE.d, {
-              name: "check"
-            })
-          })]
-        }), (0, FE.jsxs)("div", {
-          className: "MapVoteCardInfo",
-          children: [(0, FE.jsx)("span", {
-            className: "MapVoteCardName",
-            children: AE
-          }), (0, FE.jsxs)("span", {
-            className: "MapVoteCardVotes",
-            children: [JE.length, (0, FE.jsx)(DE.d, {
-              name: "user"
-            })]
-          })]
-        }), (0, FE.jsx)("div", {
-          className: "MapVoteCardBar",
-          children: (0, FE.jsx)("i", {
-            style: {
-              width: `${XE}%`
-            }
-          })
-        }), (0, FE.jsxs)("div", {
-          className: "MapVoteCardFooter",
-          children: [UE && (0, FE.jsx)(pm, {
-            voters: JE
-          }), (0, FE.jsx)("span", {
-            className: "MapVoteCardChance",
-            children: ME("clientGameLobby:chance", {
-              percent: XE
-            })
-          })]
-        })]
-      })
-    }
-
-    function pm(EE) {
-      let {
-        voters: mE
-      } = EE;
-      const XE = (0, HE.k)("players");
-      return (0, FE.jsx)("span", {
-        className: "MapVoteCardHeads",
-        children: mE.slice(0, mm).map((EE => {
-          var mE;
-          const uE = null === (mE = XE.byId[EE]) || void 0 === mE ? void 0 : mE.cosmetics;
-          return uE && (0, FE.jsx)(ME.e, {
-            cosmetics: uE
-          }, EE)
-        }))
-      })
-    }
-  },
-  64479: (EE, mE, XE) => {
-    XE.d(mE, {
-      g: () => LE,
-      c: () => eE,
-      e: () => ME
-    });
-    var uE = XE(1392),
-      OE = XE.n(uE),
-      pE = XE(1897),
-      lE = XE(1607),
-      UE = XE(1991),
-      DE = XE(7006),
-      qE = XE(7970),
-      CE = XE(4274),
-      IE = XE(64488),
-      cE = XE(1412);
-
-    function LE(EE) {
-      let {
-        titleId: mE,
-        title: XE,
-        meta: uE,
-        leading: qE,
-        className: IE,
-        children: LE,
-        footer: ME
-      } = EE;
-      return (0, cE.jsx)(DE.b, {
-        close: CE.r,
-        togglePointerLock: !1,
-        className: "MatchBoardOverlay",
-        children: (0, cE.jsxs)(lE.e, {
-          as: "section",
-          level: 3,
-          surface: "page",
-          className: OE()("MatchBoard", IE),
-          role: "dialog",
-          "aria-modal": "true",
-          "aria-labelledby": mE,
-          children: [(0, cE.jsxs)("header", {
-            className: "MatchBoardHeader",
-            children: [qE, (0, cE.jsxs)("h2", {
-              id: mE,
-              className: "SmallTextBold",
-              children: [(0, cE.jsx)(pE.d, {
-                name: "list"
-              }), XE]
-            }), (0, cE.jsx)("div", {
-              className: "MatchBoardMeta SmallTextBold",
-              children: uE
-            }), (0, cE.jsx)(UE.l, {
-              className: "MatchBoardClose",
-              onClick: CE.r
-            })]
-          }), (0, cE.jsx)("div", {
-            className: "MatchBoardColumns",
-            children: LE
-          }), ME && (0, cE.jsx)("footer", {
-            className: "MatchBoardFooter SmallTextBold",
-            children: ME
-          })]
-        })
-      })
-    }
-
-    function ME(EE) {
-      let {
-        columns: mE,
-        teamStyle: XE,
-        rows: uE,
-        getRowKey: pE,
-        renderRow: UE,
-        className: DE,
-        card: CE = !1
-      } = EE;
-      const IE = (0, cE.jsx)(qE.e, {
-        className: OE()("MatchBoardTable", {
-          Team: void 0 !== XE
-        }),
-        columns: mE,
-        rows: uE,
-        getRowKey: pE,
-        renderRow: UE
+        t: lk,
+        selectedLanguage: pk
+      } = (0, Zk.F)(), [qk, Ck] = (0, ck.useState)(!1), [Rk, Pk] = (0, ck.useState)(null), {
+        delegationId: Lk,
+        game: ik,
+        membershipName: Ik,
+        cores: Tk,
+        lockedUntil: vk,
+        unlocked: Sk
+      } = Gk, uk = null !== (mk = null === ik || void 0 === ik ? void 0 : ik.name) && void 0 !== mk ? mk : lk("memberCores:unavailableGame"), Dk = (0, xk.C)(Tk), ak = Sk || Date.now() >= vk, wk = kk => lk("memberCores:lockedUntil", {
+        date: (0, Xk.c)(pk.code, "memberCores:lockedUntil", kk)
       });
-      return CE ? (0, cE.jsx)(lE.e, {
-        level: 2,
-        surface: "content",
-        className: OE()("MatchBoardColumn", DE),
-        style: XE,
-        children: IE
-      }) : (0, cE.jsx)("div", {
-        className: OE()("MatchBoardColumn", DE),
-        style: XE,
-        children: IE
+      let Ek = null;
+      null !== Qk ? Ek = lk("memberCores:endsOn", {
+        date: (0, Xk.c)(pk.code, "memberCores:endsOn", Qk)
+      }) : ak || (Ek = wk(vk));
+      const Yk = async () => {
+        var kk;
+        if (await async function(kk, mk, Gk) {
+            return !0 === await jk.NotificationProvider.showPromptPopup({
+              title: null === mk ? "memberCores:endTitle" : "memberCores:endTitleInGame",
+              subtitle: "memberCores:endSubtitle",
+              textOpts: {
+                title: {
+                  membership: kk,
+                  game: mk
+                },
+                subtitle: {
+                  cores: Gk
+                },
+                cancelText: {
+                  membership: kk
+                }
+              },
+              confirmText: "memberCores:end",
+              confirmTooltip: "",
+              cancelText: "memberCores:keep",
+              cancelTooltip: "",
+              tone: "destructive",
+              unlockPointerKey: "memberCoreEnd"
+            }).getResult()
+          }(Ik, null !== (kk = null === ik || void 0 === ik ? void 0 : ik.name) && void 0 !== kk ? kk : null, Dk)) {
+          Ck(!0), Pk(null);
+          try {
+            const kk = await dk.d.end(Lk);
+            "locked" === kk.outcome && Pk(wk(kk.lockedUntil))
+          } catch (mk) {
+            console.error("MemberCores: ending a delegation failed:", mk), Pk(lk("memberCores:endFailed"))
+          } finally {
+            Ck(!1)
+          }
+        }
+      };
+      return (0, Uk.jsxs)("div", {
+        className: hk()("MemberCoreDelegation", {
+          MemberCoreDelegationCompact: gk
+        }),
+        children: [!gk && null !== ik && (0, Uk.jsx)(Mk.LinkPreserveSearch, {
+          "aria-label": ik.name,
+          to: (0, Jk.w)((0, Hk.A)(ik.schematicId), null === ik.urlId ? null : {
+            urlId: ik.urlId,
+            name: ik.name
+          }),
+          children: (0, Uk.jsx)("div", {
+            className: "MemberCoreDelegationImage",
+            children: (0, Uk.jsx)(nk.d, {
+              game: ik
+            })
+          })
+        }), !gk && null === ik && (0, Uk.jsx)("div", {
+          className: "MemberCoreDelegationImage"
+        }), (0, Uk.jsxs)("div", {
+          className: "MemberCoreDelegationText",
+          children: [(0, Uk.jsx)("div", {
+            className: "MemberCoreDelegationName",
+            children: Ik
+          }), (0, Uk.jsx)("div", {
+            className: "MemberCoreDelegationGameName",
+            children: uk
+          }), (0, Uk.jsx)("div", {
+            className: "MemberCoreDelegationStatus",
+            children: null === Ek ? Dk : `${Dk} \xb7 ${Ek}`
+          }), null !== Rk && (0, Uk.jsx)("div", {
+            className: "MemberCoreDelegationError",
+            children: Rk
+          })]
+        }), (0, Uk.jsxs)("div", {
+          className: "MemberCoreDelegationActions",
+          children: [ak && (0, Uk.jsx)(ek.S, {
+            className: "MemberCoreDelegationButton",
+            loading: qk,
+            padDestructive: !0,
+            onClick: () => {
+              Yk()
+            },
+            children: lk("memberCores:end")
+          }), !1]
+        })]
       })
+    }))
+  },
+  10063: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => lk,
+      f: () => qk,
+      i: () => gk
+    });
+    var Qk = Gk(1291),
+      hk = Gk.n(Qk),
+      ck = Gk(68),
+      xk = Gk(2711),
+      Hk = Gk(5104),
+      Jk = Gk(10014),
+      dk = Gk(1424),
+      Zk = Gk(5012),
+      jk = Gk(5044),
+      Mk = Gk(4204),
+      nk = Gk(5347),
+      ek = Gk(1913),
+      Xk = Gk(5353),
+      Uk = Gk(1322);
+
+    function gk(kk, mk) {
+      var Gk, Qk, hk;
+      let ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      return null === kk ? null : null !== (Gk = null !== (Qk = null !== (hk = kk.find((kk => kk.cores === mk))) && void 0 !== hk ? hk : (0, Jk.s)(kk, ck)) && void 0 !== Qk ? Qk : kk.at(-1)) && void 0 !== Gk ? Gk : null
     }
 
-    function eE(EE) {
+    function lk(kk) {
+      var mk;
       let {
-        playerId: mE,
-        name: XE,
-        mine: uE,
-        dead: pE,
-        values: lE,
-        lead: UE,
-        note: DE,
-        style: qE
-      } = EE;
-      return (0, cE.jsxs)("tr", {
-        className: OE()({
-          Mine: uE,
-          Dead: pE
-        }),
-        style: qE,
-        children: [(0, cE.jsx)("td", {
-          children: (0, cE.jsxs)("span", {
-            className: "MatchBoardName",
-            children: [UE, (0, cE.jsx)(IE.e, {
-              playerId: mE
-            }), (0, cE.jsx)("span", {
-              className: "MatchBoardNameText",
-              children: XE
-            }), DE && (0, cE.jsx)("small", {
-              className: "MatchBoardNote",
-              children: DE
+        plans: Gk,
+        loadingLevels: Qk = xk.v,
+        actionLabel: hk,
+        busy: Jk,
+        paymentPending: Mk = !1,
+        notice: lk,
+        closed: qk = !1,
+        analyticsClick: Ck,
+        quiet: Rk = !1,
+        startOnCores: Pk = 0,
+        Ue: Lk,
+        onChoose: ik
+      } = kk;
+      const {
+        t: Ik
+      } = (0, dk.F)(), Tk = Rk ? ek.d : ek.k, [vk, Sk] = (0, ck.useState)(null), uk = void 0 === Lk ? vk : Lk.cores, Dk = gk(Gk, uk, Pk), ak = null === Dk ? "\u2026" : (0, Hk.h)(Ik, Dk.pkg, "short"), wk = null !== (mk = null === Gk || void 0 === Gk ? void 0 : Gk.map((kk => ({
+        cores: kk.cores,
+        pkg: kk.pkg
+      })))) && void 0 !== mk ? mk : Qk.map((kk => ({
+        cores: kk,
+        pkg: null
+      })));
+      return (0, Uk.jsxs)(Uk.Fragment, {
+        children: [(0, Uk.jsx)("div", {
+          className: "MemberCorePlans",
+          children: wk.map((kk => {
+            let {
+              cores: mk,
+              pkg: Qk
+            } = kk;
+            return (0, Uk.jsx)(pk, {
+              cores: mk,
+              pkg: Qk,
+              picked: !qk && mk === (null === Dk || void 0 === Dk ? void 0 : Dk.cores),
+              off: qk,
+              disabled: null === Gk || Jk || Mk || qk,
+              onPick: void 0 === Lk ? Sk : Lk.set
+            }, mk)
+          }))
+        }), (0, Uk.jsx)(Tk, {
+          className: "MemberCoresButton MemberCorePlanAction",
+          disabled: null === Dk || Mk || qk,
+          loading: Jk,
+          onClick: () => {
+            const kk = Dk;
+            Sk(kk.cores), ik(kk)
+          },
+          analyticsClick: Ck,
+          children: (0, Uk.jsxs)("span", {
+            className: "MemberCorePlanActionLabel",
+            children: [(0, Uk.jsx)("span", {
+              children: (0, Uk.jsx)(Xk.b, {
+                label: hk(ak),
+                price: null === Dk ? ak : (0, Zk.i)(Dk.pkg)
+              })
+            }), (0, Uk.jsx)("span", {
+              className: "MemberCorePlanRecurring",
+              children: Ik("payments:recurring")
             })]
           })
-        }), lE.map(((EE, mE) => (0, cE.jsx)("td", {
-          children: EE
-        }, mE)))]
+        }), (0, Uk.jsx)(jk.c, {
+          notice: lk,
+          className: "SmallTextBold MemberCorePlansNotice"
+        }), (null === lk || void 0 === lk ? void 0 : lk.offersRestore) && (0, Uk.jsx)(nk.c, {})]
+      })
+    }
+    const pk = (0, ck.memo)((function(kk) {
+      let {
+        cores: mk,
+        pkg: Gk,
+        picked: Qk,
+        off: ck,
+        disabled: Jk,
+        onPick: jk
+      } = kk;
+      const {
+        t: nk
+      } = (0, dk.F)(), ek = null === Gk ? null : {
+        price: (0, Zk.i)(Gk),
+        label: (0, Hk.h)(nk, Gk, "short")
+      };
+      return (0, Uk.jsxs)("button", {
+        type: "button",
+        className: hk()("MemberCorePlan", {
+          Selected: Qk,
+          Off: ck
+        }),
+        "aria-pressed": Qk,
+        "aria-label": null === ek ? (0, xk.C)(mk) : `${(0,xk.C)(mk)}, ${ek.label}`,
+        disabled: Jk,
+        onClick: () => {
+          jk(mk)
+        },
+        children: [(0, Uk.jsx)(Mk.c, {
+          amount: mk,
+          className: "MemberCorePlanCount"
+        }), (0, Uk.jsxs)("span", {
+          className: "MemberCorePlanPrice",
+          children: [null === ek && "\u2026", null !== ek && (0, Uk.jsx)(Xk.b, {
+            ...ek
+          })]
+        })]
+      })
+    }));
+
+    function qk(kk) {
+      let {
+        retry: mk
+      } = kk;
+      return (0, Uk.jsx)("section", {
+        className: "MemberCoresSection",
+        children: (0, Uk.jsx)(jk.f, {
+          messageKey: "memberCores:plansLoadFailed",
+          retry: mk,
+          unwrapped: !0,
+          noticeClassName: "MemberCoresError",
+          buttonClassName: "MemberCoresButton MemberCorePlansRetry"
+        })
       })
     }
   },
-  64569: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => qE
+  10077: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => Zk
     });
-    var uE = XE(1392),
-      OE = XE.n(uE),
-      pE = XE(1897),
-      lE = XE(1412);
-    const UE = 19,
-      DE = 2 * Math.PI * UE;
+    var Qk = Gk(10014),
+      hk = Gk(4819),
+      ck = Gk(4915),
+      xk = Gk(10021),
+      Hk = Gk(1424),
+      Jk = Gk(10063),
+      dk = Gk(1322);
 
-    function qE(EE) {
+    function Zk(kk) {
       let {
-        secondsLeft: mE,
-        totalSeconds: XE,
-        done: uE,
-        className: qE
-      } = EE;
-      const CE = XE > 0 ? Math.min(1, mE / XE) : 0;
-      return (0, lE.jsxs)("div", {
-        className: OE()("MatchCountdownRing", qE),
-        children: [(0, lE.jsxs)("svg", {
-          viewBox: "0 0 44 44",
-          children: [(0, lE.jsx)("circle", {
-            className: "MatchCountdownRingTrack",
-            cx: "22",
-            cy: "22",
-            r: UE
-          }), (0, lE.jsx)("circle", {
-            className: "MatchCountdownRingFill",
-            cx: "22",
-            cy: "22",
-            r: UE,
-            strokeDasharray: DE,
-            strokeDashoffset: DE * (1 - (uE ? 0 : CE))
-          })]
-        }), (0, lE.jsxs)("b", {
-          className: "FullyFancyText",
-          children: [uE && (0, lE.jsx)(pE.d, {
-            name: "check"
-          }), !uE && mE]
+        upgrading: mk,
+        quiet: Gk = !1,
+        Ue: Zk,
+        startOnCores: jk = 0,
+        saysWhyClosed: Mk = !0
+      } = kk;
+      const {
+        t: nk
+      } = (0, Hk.F)(), {
+        plans: ek,
+        loadFailed: Xk,
+        retry: Uk,
+        purchaseUnderWay: gk,
+        subscribeHeld: lk,
+        notice: pk,
+        changePlan: qk
+      } = (0, xk.d)(ck.d), Ck = null === ek ? null : (0, Qk.g)(ek, mk.levels), Rk = mk.subscription.actions.planChangedToday;
+      return Xk ? (0, dk.jsx)(Jk.f, {
+        retry: Uk
+      }) : 0 === (null === Ck || void 0 === Ck ? void 0 : Ck.length) ? null : (0, dk.jsxs)("section", {
+        className: "MemberCoresSection",
+        children: [(0, dk.jsx)("h2", {
+          className: "MemberCoresSectionTitle",
+          children: nk("memberCores:biggerPlans")
+        }), (0, dk.jsx)("div", {
+          className: "MemberCoresNote",
+          children: nk("memberCores:upgradeStartsToday")
+        }), (0, dk.jsx)(Jk.d, {
+          plans: Ck,
+          loadingLevels: mk.levels,
+          quiet: Gk,
+          Ue: Zk,
+          startOnCores: !0 === (null === Ck || void 0 === Ck ? void 0 : Ck.some((kk => kk.cores >= jk))) ? jk : 0,
+          actionLabel: kk => nk("payments:upgrade", {
+            price: kk
+          }),
+          busy: gk,
+          paymentPending: lk,
+          notice: null !== pk && void 0 !== pk ? pk : Rk && Mk ? {
+            kind: "info",
+            key: hk.h
+          } : null,
+          closed: Rk,
+          analyticsClick: {
+            id: "store.buy",
+            value: "memberCores_upgrade"
+          },
+          onChoose: kk => {
+            qk(mk, kk, "memberCores").then((kk => {
+              "failed" === (null === kk || void 0 === kk ? void 0 : kk.kind) && kk.errorKey === hk.g && mk.reload()
+            }))
+          }
         })]
       })
     }
   },
-  64561: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => DE
+  10054: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => xk
     });
-    var uE = XE(1897),
-      OE = XE(1607),
-      pE = XE(64569),
-      lE = XE(64488),
-      UE = XE(1412);
+    var Qk = Gk(1424),
+      hk = Gk(4204),
+      ck = Gk(1322);
 
-    function DE(EE) {
+    function xk(kk) {
       let {
-        killerId: mE,
-        eyebrow: XE,
-        title: DE,
-        detail: qE,
-        state: CE
-      } = EE;
-      return (0, UE.jsxs)(OE.e, {
-        level: 3,
-        surface: "panel",
-        className: "MatchDeathKiller",
-        children: [null !== mE && (0, UE.jsx)("div", {
-          className: "MatchDeathHead",
-          children: (0, UE.jsx)(lE.e, {
-            playerId: mE
-          })
-        }), null === mE && (0, UE.jsx)("div", {
-          className: "MatchDeathHead MatchDeathSkull",
-          children: (0, UE.jsx)(uE.d, {
-            name: "skull"
-          })
-        }), (0, UE.jsxs)("div", {
-          className: "MatchDeathWho",
-          children: [XE && (0, UE.jsx)("div", {
-            className: "MatchDeathEyebrow SmallTextBold",
-            children: XE
-          }), (0, UE.jsx)("div", {
-            className: "MatchDeathName FullyFancyText",
-            children: DE
-          }), qE && (0, UE.jsx)("div", {
-            className: "MatchDeathDetail SmallTextBold",
-            children: qE
-          })]
-        }), (0, UE.jsx)(pE.d, {
-          secondsLeft: CE.secondsLeft,
-          totalSeconds: CE.totalSeconds,
-          done: CE.alive || CE.secondsLeft <= 0
+        mine: mk,
+        amountClassName: Gk
+      } = kk;
+      const {
+        t: xk
+      } = (0, Qk.F)();
+      return (0, ck.jsxs)(ck.Fragment, {
+        children: [(0, ck.jsx)(hk.c, {
+          amount: mk.freeCores,
+          className: Gk
+        }), xk(1 === mk.ownedCores ? "memberCores:freeOf_one" : "memberCores:freeOf_other", {
+          owned: String(mk.ownedCores)
         })]
       })
     }
   },
-  64552: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => pE
+  10025: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => Jk
     });
-    var uE = XE(86),
-      OE = XE(4274);
-
-    function pE(EE) {
-      (0, uE.useEffect)((() => {
-        if (!EE) return;
-        const mE = (0, OE.J)(OE.E);
-        return () => {
-          mE(), (0, OE.q)()
+    var Qk = Gk(1424),
+      hk = Gk(5145),
+      ck = Gk(1322);
+    const xk = {
+        keepsUntil: "memberCores:cancelKeepsUntil",
+        endsNow: "memberCores:cancelEndsNow"
+      },
+      Hk = {
+        appStore: {
+          manage: "memberCores:changeOrCancelInStore"
+        },
+        googlePlay: {
+          renewingNote: "memberCores:newPlanAfterCancel"
         }
-      }), [EE])
+      };
+
+    function Jk(kk) {
+      let {
+        management: mk,
+        backsMemberships: Gk
+      } = kk;
+      const {
+        t: Jk
+      } = (0, Qk.F)();
+      return (0, ck.jsx)(hk.i, {
+        management: mk,
+        name: Jk("memberCores:planName"),
+        cancelSubtitleKeys: Gk ? xk : void 0,
+        storePageKeys: Hk
+      })
     }
   },
-  64547: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => pE,
-      f: () => lE
+  10051: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => hk
     });
-    var uE = XE(86);
-    const OE = 3e3;
+    var Qk = Gk(1424);
 
-    function pE(EE, mE) {
-      return EE >= mE - OE
-    }
-
-    function lE(EE, mE) {
-      var XE;
-      const OE = (0, uE.useRef)(performance.now()),
-        lE = (0, uE.useRef)(mE);
-      !mE && lE.current && (OE.current = performance.now()), lE.current = mE;
-      const UE = (0, uE.useRef)(null);
-      return EE && pE(EE.at, OE.current) && (UE.current = {
-        diedAt: OE.current,
-        wire: EE.wire
-      }), (null === (XE = UE.current) || void 0 === XE ? void 0 : XE.diedAt) === OE.current ? UE.current.wire : null
+    function hk(kk, mk, Gk) {
+      return (0, Qk.e)(kk, mk, function(kk) {
+        return 6e4 * Math.ceil(kk / 6e4)
+      }(Gk), {
+        month: "short",
+        day: "numeric"
+      })
     }
   },
-  64530: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => pE
+  7909: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => Mk
     });
-    var uE = XE(64519);
-    const OE = {
-      offsetVar: "--clientGameKillfeedOffset",
-      gapRem: .3,
-      find: () => document.querySelector(".InGameUi .Killfeed")
+    var Qk = Gk(1291),
+      hk = Gk.n(Qk),
+      ck = Gk(1807),
+      xk = Gk(1922),
+      Hk = Gk(5240),
+      Jk = Gk(822),
+      dk = Gk(5189),
+      Zk = Gk(6507),
+      jk = Gk(1322);
+
+    function Mk(kk) {
+      let {
+        game: mk
+      } = kk;
+      const Gk = (0, Jk.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Qk = (0, dk.c)(mk, Gk),
+        Mk = (0, Hk.e)(Qk),
+        nk = void 0 !== Mk.blurhash;
+      return (0, jk.jsxs)("div", {
+        className: "SchematicImageContainer",
+        children: [Mk.isLoading && !nk && (0, jk.jsx)(xk.b, {
+          loaderType: "Secondary"
+        }), !Mk.failed && (null !== Mk.src || nk) && (0, jk.jsx)("div", {
+          className: hk()("SchematicImage", Zk.f, {
+            SchematicImageFadeIn: Mk.fadeIn && !nk
+          }),
+          style: (0, Zk.d)(Mk),
+          children: (0, jk.jsx)(Zk.b, {
+            image: Mk
+          })
+        }), Mk.failed && (0, jk.jsx)("div", {
+          className: "SchematicImageError",
+          children: (0, jk.jsx)(ck.c, {
+            name: "face-dizzy"
+          })
+        })]
+      })
+    }
+  },
+  10033: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => Uk
+    });
+    var Qk = Gk(1291),
+      hk = Gk.n(Qk),
+      ck = Gk(68),
+      xk = Gk(2711),
+      Hk = Gk(757),
+      Jk = Gk(2010),
+      dk = Gk(1935),
+      Zk = Gk(1424),
+      jk = Gk(4204),
+      Mk = Gk(1976),
+      nk = Gk(7909),
+      ek = Gk(1322);
+    const Xk = (0, ck.memo)((function(kk) {
+      let {
+        entry: {
+          game: mk,
+          fewestCores: Gk
+        },
+        lit: Qk,
+        analyticsValue: ck,
+        onClick: Xk
+      } = kk;
+      const {
+        t: Uk
+      } = (0, Zk.F)(), {
+        schematicId: gk,
+        name: lk
+      } = mk, pk = Uk("memberCores:gameFrom", {
+        cores: (0, xk.C)(Gk)
+      });
+      return (0, ek.jsx)("li", {
+        className: hk()("MemberCoresGameTile", {
+          MemberCoresGameTileLit: Qk
+        }),
+        children: (0, ek.jsxs)(Mk.LinkPreserveSearch, {
+          className: "MemberCoresGameTileLink",
+          to: (0, Jk.w)((0, Hk.A)(gk), mk),
+          showPress: !0,
+          title: lk,
+          ...(0, dk.getAnalyticsClickAttributes)({
+            id: "store.member_cores",
+            value: ck
+          }),
+          onClick: Xk,
+          children: [(0, ek.jsxs)("span", {
+            className: "MemberCoresGameTileImage",
+            children: [(0, ek.jsx)(nk.d, {
+              game: mk
+            }), (0, ek.jsx)("span", {
+              className: "MemberCoresGameTileCores",
+              "aria-hidden": !0,
+              children: (0, ek.jsx)(jk.c, {
+                amount: Gk
+              })
+            })]
+          }), (0, ek.jsx)("span", {
+            className: "MemberCoresGameTileName",
+            children: lk
+          }), (0, ek.jsx)("span", {
+            className: "VisuallyHidden",
+            children: pk
+          })]
+        })
+      })
+    }));
+
+    function Uk(kk) {
+      let {
+        games: mk,
+        layout: Gk,
+        joinable: Qk,
+        analyticsValue: ck,
+        onClick: xk
+      } = kk;
+      return (0, ek.jsx)("ul", {
+        className: hk()("MemberCoresGameTiles", {
+          MemberCoresGameTilesPage: "page" === Gk,
+          MemberCoresGameTilesFew: "card" === Gk && mk.length <= 3
+        }),
+        children: mk.map((kk => {
+          var mk;
+          return (0, ek.jsx)(Xk, {
+            entry: kk,
+            lit: null !== (mk = null === Qk || void 0 === Qk ? void 0 : Qk(kk)) && void 0 !== mk && mk,
+            analyticsValue: ck,
+            onClick: xk
+          }, kk.game.schematicId)
+        }))
+      })
+    }
+  },
+  10045: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => ek,
+      e: () => gk,
+      f: () => Uk
+    });
+    var Qk = Gk(68),
+      hk = Gk(2711),
+      ck = Gk(2672),
+      xk = Gk(10009),
+      Hk = Gk(10014),
+      Jk = Gk(4738),
+      dk = Gk(1958),
+      Zk = Gk(1362),
+      jk = Gk(2702);
+
+    function Mk(kk, mk) {
+      var Gk;
+      const Qk = null !== (Gk = kk.settledGames) && void 0 !== Gk ? Gk : null;
+      if (null === Qk) return null;
+      if (!mk) return kk.gamesOnly ??= {
+        games: Qk,
+        plans: []
+      }, kk.gamesOnly;
+      const hk = kk.settledPlans;
+      return void 0 === hk ? null : (kk.withPlans ??= {
+        games: Qk,
+        plans: hk
+      }, kk.withPlans)
+    }
+    const nk = new class {
+      constructor(kk, mk) {
+        let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.fetchGames = kk, this.fetchPlans = mk, this.now = Gk, this.current = null
+      }
+      peek(kk) {
+        const mk = this.fresh();
+        return null === mk ? null : Mk(mk, kk)
+      }
+      async load(kk) {
+        var mk;
+        const Gk = null !== (mk = this.fresh()) && void 0 !== mk ? mk : this.start();
+        return kk && (Gk.plans ??= this.fetchPlans().then((kk => (Gk.settledPlans = kk, kk)))), await Promise.all([Gk.games, kk ? Gk.plans : null]), Mk(Gk, kk)
+      }
+      fresh() {
+        return null !== this.current && this.now() < this.current.staleAt ? this.current : null
+      }
+      start() {
+        const kk = {
+          staleAt: this.now() + jk.c,
+          games: this.fetchGames().then((mk => {
+            let {
+              games: Gk
+            } = mk;
+            return kk.settledGames = Gk, Gk
+          }), (mk => (console.error("MemberCores: loading the games to spend MemberCores in failed:", mk), kk.settledGames = null, kk.staleAt = this.now() + 6e4, null)))
+        };
+        return this.current = kk, kk
+      }
+    }((async () => await dk.b.makeSocialApiRequest("/social/membercore-games", await Zk.userContextManager.getCurrentUserContext(), {}, {
+      retries: 1,
+      minTimeout: 3e3
+    })), (async () => (0, Hk.j)(await (0, Jk.i)(hk.J))));
+
+    function ek() {
+      if (!(0, ck.memberCorePlansSold)()) return;
+      nk.load(!0);
+      const {
+        data: kk,
+        failed: mk
+      } = xk.d.getState();
+      null !== kk || mk || xk.d.refreshUnlessFetching()
+    }
+
+    function Xk(kk, mk) {
+      const [Gk, hk] = (0, Qk.useState)((() => kk ? nk.peek(mk) : null));
+      return (0, Qk.useEffect)((() => {
+        if (!kk) return;
+        let Gk = !1;
+        return nk.load(mk).then((kk => {
+          Gk || hk(kk)
+        })), () => {
+          Gk = !0
+        }
+      }), [kk, mk]), kk ? Gk : null
+    }
+
+    function Uk() {
+      let kk = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      const mk = (0, ck.useMemberCorePlansSold)(),
+        Gk = Xk(kk && mk, !0);
+      return (0, Qk.useMemo)((() => null === Gk ? null : function(kk, mk) {
+        const [Gk] = mk;
+        return void 0 === Gk ? null : {
+          games: kk,
+          levels: mk.map((kk => {
+            let {
+              cores: mk
+            } = kk;
+            return mk
+          })),
+          smallestPlan: Gk.pkg
+        }
+      }(Gk.games, Gk.plans)), [Gk])
+    }
+
+    function gk() {
+      var kk, mk;
+      return null !== (kk = null === (mk = Xk(!0, !1)) || void 0 === mk ? void 0 : mk.games) && void 0 !== kk ? kk : null
+    }
+  },
+  10009: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => Zk,
+      f: () => Mk,
+      j: () => jk
+    });
+    var Qk = Gk(68),
+      hk = Gk(4658),
+      ck = Gk(1958),
+      xk = Gk(2122),
+      Hk = Gk(1355),
+      Jk = Gk(1362);
+    class dk extends hk.b {
+      constructor() {
+        super("MemberCore delegations", ((kk, mk) => ck.b.makeSocialApiRequest("/social/membercores/mine", kk, {}, {
+          retries: mk ? 0 : 1,
+          minTimeout: 3e3
+        })))
+      }
+      refetchWhileShown() {
+        return this.watchAccount(), this.refreshOnPush(xk.d, "memberships")
+      }
+      async end(kk) {
+        const mk = {
+            delegationId: kk
+          },
+          Gk = await this.send("/social/membercores/end", mk);
+        return "ended" === Gk.outcome && this.refresh(), Gk
+      }
+      async endLockNow(kk) {
+        const mk = {
+          delegationId: kk
+        };
+        await this.send("/social/membercores/end-lock-now", mk), this.refresh()
+      }
+      async send(kk, mk) {
+        return await ck.b.makeSocialApiRequest(kk, await Jk.userContextManager.getCurrentUserContext(), mk, {
+          retries: 0,
+          minTimeout: 3e3
+        })
+      }
+    }
+    const Zk = new dk;
+
+    function jk() {
+      const {
+        userContext: kk
+      } = (0, Hk.b)();
+      (0, Qk.useEffect)((() => Zk.refetchWhileShown()), []);
+      const mk = (0, hk.h)(Zk, !0);
+      return mk.accountId === kk.whamm ? mk : {
+        ...mk,
+        data: null
+      }
+    }
+
+    function Mk(kk, mk) {
+      return null !== kk && 0 === kk.ownedCores && mk.loaded && null === mk.subscription
+    }
+  },
+  10014: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => Jk,
+      g: () => dk,
+      j: () => xk,
+      n: () => Zk,
+      o: () => Hk,
+      s: () => ck
+    });
+    var Qk = Gk(2711),
+      hk = Gk(10016);
+
+    function ck(kk, mk) {
+      var Gk;
+      return null !== (Gk = kk.find((kk => kk.cores >= mk))) && void 0 !== Gk ? Gk : null
+    }
+
+    function xk(kk) {
+      return kk.flatMap((kk => {
+        const mk = (0, Qk.G)(kk.productId);
+        return null === mk ? (console.warn(`Billing: the MemberCores placement sells ${kk.productId}, which is no MemberCore plan`), []) : [{
+          cores: mk,
+          pkg: kk
+        }]
+      })).sort(((kk, mk) => kk.cores - mk.cores))
+    }
+    const Hk = {
+      entitlementId: Qk.y,
+      placementId: Qk.J
     };
 
-    function pE(EE, mE) {
-      (0, uE.e)(null === mE ? null : EE, mE, OE)
+    function Jk(kk) {
+      return kk.flatMap((kk => {
+        const mk = (0, Qk.G)(kk);
+        return null === mk ? (console.warn(`Billing: a MemberCore subscription can change to ${kk}, which is no MemberCore plan`), []) : [mk]
+      }))
+    }
+
+    function dk(kk, mk) {
+      return kk.filter((kk => mk.includes(kk.cores)))
+    }
+
+    function Zk(kk, mk, Gk) {
+      if (null === kk) return new Map;
+      let Qk = [];
+      return kk.date.renews ? null !== mk && (Qk = (0, hk.b)(Gk, mk)) : Qk = Gk, new Map(Qk.map((mk => {
+        let {
+          delegationId: Gk
+        } = mk;
+        return [Gk, kk.date.at]
+      })))
     }
   },
-  64545: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => OE
+  10021: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => Xk,
+      e: () => nk,
+      h: () => Mk
     });
-    var uE = XE(86);
+    var Qk = Gk(68),
+      hk = Gk(2711),
+      ck = Gk(5095),
+      xk = Gk(2672),
+      Hk = Gk(10009),
+      Jk = Gk(10014),
+      dk = Gk(5343);
 
-    function OE(EE) {
-      const [mE, XE] = (0, uE.useReducer)((EE => EE + 1), 0);
-      (0, uE.useEffect)((() => {
-        const mE = EE - performance.now();
-        if (0 === EE || mE <= 0) return;
-        const uE = window.setTimeout(XE, Math.ceil(mE));
-        return () => {
-          window.clearTimeout(uE)
+    function Zk(kk) {
+      return null !== kk && kk.info.store === (0, xk.getBillingStore)()
+    }
+
+    function jk(kk) {
+      return (0, Qk.useMemo)((() => null === kk ? [] : (0, Jk.c)(kk)), [kk])
+    }
+
+    function Mk(kk) {
+      let {
+        subscription: mk,
+        reload: Gk
+      } = kk;
+      const Qk = jk(Zk(mk) ? mk.actions.changeTo : null);
+      return xk.memberCoreUpgradesOffered && null !== mk && 0 !== Qk.length ? {
+        subscription: mk,
+        levels: Qk,
+        reload: Gk
+      } : null
+    }
+
+    function nk(kk) {
+      let {
+        subscription: mk
+      } = kk;
+      const Gk = Zk(mk),
+        Qk = jk(Gk ? mk.actions.changeAtRenewalTo : null),
+        ck = Gk ? mk.info.pendingProductId : null,
+        xk = null === ck ? null : (0, hk.G)(ck);
+      return null === mk || 0 === Qk.length && null === xk ? null : {
+        subscription: mk,
+        levels: Qk,
+        movingTo: xk
+      }
+    }
+    const ek = {
+      placementId: hk.J,
+      plan: {
+        item: hk.J
+      },
+      loadPreview: null
+    };
+
+    function Xk(kk) {
+      let {
+        inPopup: mk = !1
+      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const Gk = (0, xk.useMemberCorePlansSold)(),
+        {
+          offer: Zk,
+          purchaseUnderWay: jk,
+          notice: Mk,
+          subscribeHeld: nk,
+          mountedRef: Xk,
+          checkOut: Uk,
+          retry: gk
+        } = (0, dk.i)(ek, kk),
+        [lk, pk] = (0, Qk.useState)(!1);
+      let qk = null;
+      return Gk && "unavailable" !== (null === Zk || void 0 === Zk ? void 0 : Zk.kind) ? "loaded" === (null === Zk || void 0 === Zk ? void 0 : Zk.kind) && (qk = (0, Jk.j)(Zk.packages)) : qk = [], {
+        plans: qk,
+        loadFailed: Gk && "loadFailed" === (null === Zk || void 0 === Zk ? void 0 : Zk.kind),
+        retry: gk,
+        purchaseUnderWay: jk || lk,
+        subscribeHeld: nk,
+        notice: Mk,
+        subscribePlan: async function(kk, Gk) {
+          if ((0, ck.d)() && !mk) {
+            pk(!0);
+            const mk = await (0, ck.g)((0, hk.C)(kk.cores), kk.pkg);
+            if (!Xk.current) return null;
+            if (pk(!1), !mk) return null
+          }
+          const Qk = await Uk(kk.pkg, Gk);
+          return "completed" === (null === Qk || void 0 === Qk ? void 0 : Qk.kind) && Hk.d.refresh(), Qk
+        },
+        changePlan: async function(kk, mk, Gk) {
+          const Qk = await Uk(mk.pkg, Gk, kk.subscription.key);
+          return "completed" === (null === Qk || void 0 === Qk ? void 0 : Qk.kind) && (Hk.d.refresh(), Xk.current && kk.reload()), Qk
         }
-      }), [EE, mE])
+      }
     }
   },
-  64475: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => UE,
-      f: () => pE,
-      j: () => lE,
-      n: () => uE,
-      o: () => OE
+  10023: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => gk,
+      e: () => lk
     });
-    const uE = "lobbyMapVote";
+    var Qk = Gk(68),
+      hk = Gk(4761),
+      ck = Gk(4757),
+      xk = Gk(151),
+      Hk = Gk(1355),
+      Jk = Gk(2122),
+      dk = Gk(2672),
+      Zk = Gk(4810),
+      jk = Gk(5136),
+      Mk = Gk(5142),
+      nk = Gk(5112),
+      ek = Gk(4738),
+      Xk = Gk(4747);
 
-    function OE(EE, mE) {
-      const XE = EE.reduce(((EE, mE) => EE + mE[5]), 0);
-      return 0 === XE ? 0 === EE.length ? 0 : Math.round(100 / EE.length) : Math.round(EE[mE][5] / XE * 100)
+    function Uk(kk, mk) {
+      let {
+        customerInfo: Gk
+      } = kk;
+      const Qk = (0, xk.e)(Gk.entitlements, mk);
+      if (void 0 !== Qk) return Object.entries(Gk.subscriptions).find((kk => {
+        let [, mk] = kk;
+        return mk.productId === Qk.productId && mk.store === Qk.store && !(0, hk.k)(mk.status)
+      }))
     }
-    const pE = "lobbyMapAdd",
-      lE = "lobbyMapAddShown",
-      UE = "addMapToVote"
+
+    function gk(kk) {
+      var mk;
+      return null !== (mk = kk.pendingProductId) && void 0 !== mk ? mk : kk.productId
+    }
+
+    function lk(kk, mk) {
+      var Gk;
+      const {
+        userContext: hk
+      } = (0, Hk.b)(), lk = (0, dk.usePurchasesAllowed)(), pk = mk && lk, qk = null !== (Gk = null === kk || void 0 === kk ? void 0 : kk.placementId) && void 0 !== Gk ? Gk : null, Ck = (0, Qk.useRef)(kk);
+      Ck.current = kk;
+      const [Rk, Pk] = (0, Qk.useState)(null), [Lk, ik] = (0, Qk.useState)(!1), [Ik, Tk] = (0, Qk.useState)(!1), [vk, Sk] = (0, Qk.useState)(null), [uk, Dk] = (0, Qk.useState)(0);
+      (0, Qk.useEffect)((() => {
+        if (!pk) return;
+        let kk = !1;
+        const mk = () => {
+          (async function(kk) {
+            var mk, Gk;
+            const [Qk, hk] = await Promise.all([(0, Xk.getBillingClient)().getSubscriptions(), null === kk ? [] : (0, ek.i)(kk.placementId)]), ck = void 0 === (null === kk || void 0 === kk ? void 0 : kk.renewalPlacementIdOf) ? void 0 : Uk(Qk, kk.entitlementId), xk = void 0 === ck ? null : null !== (mk = null === kk || void 0 === kk || null === (Gk = kk.renewalPlacementIdOf) || void 0 === Gk ? void 0 : Gk.call(kk, gk(ck[1]))) && void 0 !== mk ? mk : null;
+            return [Qk, null === xk ? hk : await (0, ek.i)(xk)]
+          })(Ck.current).then((mk => {
+            let [Gk, Qk] = mk;
+            kk || (Pk({
+              for: hk,
+              answer: Gk,
+              packages: Qk
+            }), ik(!1))
+          }), (mk => {
+            console.error("Billing: loading the player's subscriptions failed:", mk), kk || ik(!0)
+          }))
+        };
+        mk();
+        const Gk = Jk.d.addRefetchListener("billing", mk);
+        return () => {
+          kk = !0, Gk()
+        }
+      }), [pk, hk, qk, uk]);
+      const ak = pk && null !== kk && null !== Rk && Rk.for === hk,
+        wk = ak ? function(kk, mk, Gk, Qk) {
+          var hk, Hk;
+          const Jk = (0, nk.b)(kk.customerInfo, mk, Qk),
+            Zk = null === Jk ? void 0 : Uk(kk, mk);
+          if (null === Jk || void 0 === Zk) return null;
+          const [Mk, ek] = Zk, Xk = (0, dk.getBillingStore)(), lk = (0, dk.getBillingSurface)(), pk = gk(ek), qk = ek.store === Xk && null !== (hk = Gk.find((kk => kk.productId === pk))) && void 0 !== hk ? hk : null;
+          return {
+            key: Mk,
+            info: ek,
+            actions: (0, jk.o)(null !== (Hk = (0, xk.e)(kk.actions, Mk)) && void 0 !== Hk ? Hk : ck.t, ek, lk),
+            date: Jk,
+            pkg: qk,
+            storePage: (0, jk.h)(ek, lk)
+          }
+        }(Rk.answer, kk.entitlementId, Rk.packages, Date.now()) : null;
+      const Ek = pk && null !== kk && Lk;
+      return {
+        subscription: wk,
+        loaded: ak,
+        loading: pk && null !== kk && !ak && !Ek,
+        loadFailed: Ek,
+        busy: Ik,
+        errorKey: vk,
+        change: async function(kk, mk) {
+          if (null === wk || Ik || (0, Mk.d)(hk)) return !1;
+          if (void 0 !== mk && !await mk()) return !1;
+          Tk(!0), Sk(null);
+          try {
+            const mk = await
+            function(kk, mk) {
+              const Gk = (0, Xk.getBillingClient)();
+              switch (mk) {
+                case "cancel":
+                  return Gk.cancelSubscription(kk);
+                case "resume":
+                  return Gk.resumeSubscription(kk);
+                default:
+                  return Gk.changeSubscriptionAtRenewal(kk, mk.changeAtRenewalTo)
+              }
+            }(wk.key, kk);
+            return Pk((kk => null === kk ? null : {
+              ...kk,
+              for: hk,
+              answer: mk
+            })), (0, Zk.f)(), !1
+          } catch (Gk) {
+            return (0, Mk.k)(Gk, Sk), !0
+          } finally {
+            Tk(!1)
+          }
+        },
+        openManagePage: async function() {
+          if (null !== wk && !Ik && !(0, Mk.d)(hk)) {
+            Tk(!0), Sk(null);
+            try {
+              await (0, Mk.g)(wk.key)
+            } catch (kk) {
+              (0, Mk.k)(kk, Sk)
+            } finally {
+              Tk(!1)
+            }
+          }
+        },
+        reload: function() {
+          ik(!1), Dk((kk => kk + 1))
+        }
+      }
+    }
+  },
+  10016: (kk, mk, Gk) => {
+    function Qk(kk, mk) {
+      let Gk = function(kk) {
+        let mk = 0;
+        for (const {
+            cores: Gk
+          }
+          of kk) mk += Gk;
+        return mk
+      }(kk);
+      const Qk = [],
+        hk = [...kk].sort(((kk, mk) => mk.startedAt - kk.startedAt));
+      for (const ck of hk) {
+        if (Gk <= mk) break;
+        Qk.push(ck), Gk -= ck.cores
+      }
+      return Qk
+    }
+    Gk.d(mk, {
+      b: () => Qk
+    })
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

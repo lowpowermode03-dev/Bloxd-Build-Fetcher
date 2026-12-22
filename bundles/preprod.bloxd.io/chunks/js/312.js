@@ -1,265 +1,349 @@
 export const id = 312;
 export const ids = [312];
 export const modules = {
-  41639: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      PartyStripFigures: () => TE
+  41908: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => Xk
     });
-    var uE = XE(86),
-      OE = XE(7212),
-      pE = XE(38912),
-      lE = XE(41642),
-      UE = XE(41655),
-      DE = XE(7205),
-      qE = XE(41116),
-      CE = XE(41125),
-      IE = XE(7210);
+    var Qk = Gk(68),
+      hk = Gk(1291),
+      ck = Gk.n(hk),
+      xk = Gk(41925),
+      Hk = Gk(4454),
+      Jk = Gk(41917),
+      dk = Gk(1807),
+      Zk = Gk(1322);
+    const jk = new Map;
+    const Mk = 128;
+    let nk = 0;
 
-    function cE(EE) {
-      return (0, qE.b)(EE)
-    }
-    class LE {
-      constructor(EE, mE, XE) {
-        this.container = EE, this.onDone = XE, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.KI = () => {
-          this.frame++;
-          let EE = !1,
-            mE = 0;
-          if (this.keys.forEach(((XE, uE) => {
-              var OE;
-              if (void 0 !== IE.e.current().still(XE)) return;
-              mE++;
-              const pE = function(EE, mE, XE) {
-                const uE = EE.getBoundingClientRect(),
-                  OE = uE.left + mE * uE.width / XE,
-                  pE = uE.left + (mE + 1) * uE.width / XE,
-                  lE = (OE + pE) / 2;
-                let UE = null;
-                for (const eE of EE.querySelectorAll("canvas")) {
-                  const EE = eE.getBoundingClientRect();
-                  "hidden" === eE.style.visibility || 0 === EE.width || lE < EE.left || lE >= EE.right || (null === UE || Math.abs(EE.left + EE.width / 2 - lE) < Math.abs(UE.rect.left + UE.rect.width / 2 - lE)) && (UE = {
-                    canvas: eE,
-                    rect: EE
-                  })
-                }
-                if (null === UE) return null;
-                const {
-                  canvas: DE,
-                  rect: qE
-                } = UE, CE = DE.width / qE.width, IE = Math.max(qE.top, uE.top), cE = Math.min(qE.bottom, uE.bottom), LE = Math.round((Math.max(qE.left, OE) - qE.left) * CE), ME = Math.round((IE - qE.top) * CE);
-                return {
-                  canvas: DE,
-                  x: LE,
-                  y: ME,
-                  width: Math.round((Math.min(qE.right, pE) - qE.left) * CE) - LE,
-                  height: Math.round((cE - qE.top) * CE) - ME
-                }
-              }(this.container, uE, this.keys.length);
-              if (null === pE) return void this.shownSince.delete(uE);
-              const lE = null !== (OE = this.shownSince.get(uE)) && void 0 !== OE ? OE : this.frame;
-              if (this.shownSince.set(uE, lE), EE || this.frame - lE < 20) return;
-              EE = !0;
-              const UE = (0, CE.i)(pE);
-              null !== UE ? (IE.e.keep(XE, UE), mE--) : this.shownSince.set(uE, this.frame)
-            })), 0 === mE) return this.stop(), void this.onDone();
-          this.cancelFrame = cE(this.KI)
-        }, this.keys = (0, IE.d)(mE), this.endAfter(6e4), this.cancelFrame = cE(this.KI)
-      }
-      drawn() {
-        this.drawnSeen || this.stopped || (this.drawnSeen = !0, this.endAfter(1e4))
-      }
-      stop() {
-        this.stopped = !0, this.timeoutIds.forEach(clearTimeout), this.cancelFrame()
-      }
-      endAfter(EE) {
-        this.timeoutIds.push(setTimeout((() => {
-          this.stop(), this.onDone()
-        }), EE))
-      }
-    }
-    var ME = XE(4586),
-      eE = XE(3291),
-      AE = XE(460),
-      PE = XE(4955);
-
-    function oE(EE, mE) {
-      const [XE, OE] = (0, uE.useState)(new Map), pE = (0, uE.useRef)(EE);
-      pE.current = EE;
-      const lE = JSON.stringify(EE.map((EE => EE.name)));
-      return (0, uE.useEffect)((() => {
-        const EE = pE.current.map((EE => EE.name)).filter((EE => "" !== EE));
-        if (!mE || 0 === EE.length) return;
-        const XE = new Set,
-          uE = (EE, mE) => {
-            const uE = setTimeout((() => {
-              XE.delete(uE), mE()
-            }), EE);
-            XE.add(uE)
-          },
-          lE = EE => {
-            uE(2e4 + 2e4 * Math.random(), (() => {
-              const mE = pE.current.find((mE => mE.name === EE));
-              if (void 0 === mE) return;
-              if (document.hidden) return void lE(EE);
-              const XE = (0, AE.Lb)(function(EE) {
-                const mE = (0, ME.j)(EE.cosmetics.emote);
-                return mE.length > 0 ? mE : eE.h
-              }(mE));
-              OE((mE => new Map(mE).set(EE, XE))), uE((0, PE.e)(XE) + 250, (() => {
-                OE((mE => {
-                  const XE = new Map(mE);
-                  return XE.delete(EE), XE
-                })), lE(EE)
-              }))
-            }))
-          };
-        for (const mE of EE) lE(mE);
-        return () => {
-          for (const EE of XE) clearTimeout(EE);
-          OE(new Map)
-        }
-      }), [mE, lE]), (0, uE.useMemo)((() => {
-        if (0 !== XE.size) return EE.map((EE => {
-          var mE;
-          return null !== (mE = XE.get(EE.name)) && void 0 !== mE ? mE : null
-        }))
-      }), [EE, XE])
-    }
-    var JE = XE(1412);
-    const TE = (0, uE.memo)((function(EE) {
+    function ek(kk) {
       let {
-        people: mE,
-        onShown: XE,
-        onStills: qE
-      } = EE;
-      const CE = (0, uE.useRef)(null),
-        IE = (0, uE.useRef)(XE);
-      IE.current = XE;
-      const cE = (0, uE.useRef)(!1),
-        ME = (0, uE.useRef)(null),
-        eE = mE.map((EE => Object.entries((0, OE.k)(EE.cosmetics)))),
-        AE = JSON.stringify(eE),
-        PE = (0, uE.useMemo)((() => {
-          const EE = eE.map(((EE, mE) => ({
-            cosmetics: EE,
-            size: 0 === mE ? DE.d : DE.g,
-            bK: null,
-            animation: lE.i,
-            lift: DE.b
-          })));
-          return {
-            figures: EE,
-            shown: EE.map((() => !0)),
-            onDrawn: () => {
-              var EE, mE;
-              cE.current = !0, null === (EE = ME.current) || void 0 === EE || EE.drawn(), null === (mE = IE.current) || void 0 === mE || mE.call(IE, !0)
-            }
+        src: mk,
+        silhouette: Gk
+      } = kk;
+      const [hk] = (0, Qk.useState)((() => nk++)), [ck, xk] = (0, Qk.useState)(!1);
+      if (ck) return null;
+      const Hk = `AchievementArtOutline${hk}${Gk?"Silhouette":""}`;
+      return (0, Zk.jsxs)("svg", {
+        className: "AchievementIconArt",
+        viewBox: "-8 -8 144 144",
+        children: [(0, Zk.jsxs)("filter", {
+          id: Hk,
+          colorInterpolationFilters: "sRGB",
+          children: [(0, Zk.jsx)("feComponentTransfer", {
+            in: Gk ? "SourceAlpha" : "SourceGraphic",
+            result: "art",
+            children: (0, Zk.jsx)("feFuncA", {
+              type: "table",
+              tableValues: "0 1 1 1"
+            })
+          }), (0, Zk.jsx)("feMorphology", {
+            in: "SourceAlpha",
+            operator: "dilate",
+            radius: 8,
+            result: "outline"
+          }), Gk ? (0, Zk.jsxs)(Zk.Fragment, {
+            children: [(0, Zk.jsx)("feComposite", {
+              in: "outline",
+              in2: "art",
+              operator: "out",
+              result: "ring"
+            }), (0, Zk.jsx)("feComponentTransfer", {
+              in: "art",
+              children: (0, Zk.jsx)("feFuncA", {
+                type: "linear",
+                slope: .55
+              })
+            }), (0, Zk.jsx)("feComposite", {
+              in2: "ring",
+              operator: "over"
+            })]
+          }) : (0, Zk.jsx)("feComposite", {
+            in: "art",
+            in2: "outline",
+            operator: "over"
+          })]
+        }, Hk), (0, Zk.jsx)("image", {
+          href: mk,
+          width: Mk,
+          height: Mk,
+          filter: `url(#${Hk})`,
+          onError: () => {
+            xk(!0)
           }
-        }), [AE]),
-        TE = void 0 !== qE,
-        yE = oE(mE, !TE),
-        bE = (0, uE.useMemo)((() => void 0 === yE ? PE : {
-          ...PE,
-          emotes: yE
-        }), [PE, yE]);
-      return (0, UE.c)(CE, pE.g, bE), (0, uE.useEffect)((() => {
-        var EE;
-        cE.current = !1, null === (EE = IE.current) || void 0 === EE || EE.call(IE, !1)
-      }), [PE]), (0, uE.useEffect)((() => {
-        if (!TE) return;
-        const EE = new LE(CE.current, mE, qE);
-        return cE.current && EE.drawn(), ME.current = EE, () => {
-          EE.stop(), ME.current = null
-        }
-      }), [TE, AE]), (0, JE.jsx)("div", {
-        className: "PartyStripFigures",
-        ref: CE
+        })]
+      })
+    }
+    const Xk = (0, Qk.memo)((function(kk) {
+      let {
+        scope: mk,
+        id: Gk,
+        locked: hk,
+        hidden: Mk = !1,
+        lockBadge: nk = !0,
+        className: Xk
+      } = kk;
+      const Uk = function(kk) {
+          var mk;
+          const [Gk, hk] = (0, Qk.useState)(null);
+          return (0, Qk.useEffect)((() => {
+            if (null === kk || jk.has(kk) || !(0, Jk.b)(kk)) return;
+            let mk = !0;
+            return (0, Jk.c)(kk).then((Gk => {
+              null !== Gk && (jk.set(kk, Gk), mk && hk({
+                scope: kk,
+                art: Gk
+              }))
+            })), () => {
+              mk = !1
+            }
+          }), [kk]), null === kk ? null : (null === Gk || void 0 === Gk ? void 0 : Gk.scope) === kk ? Gk.art : null !== (mk = jk.get(kk)) && void 0 !== mk ? mk : null
+        }(Mk ? null : mk),
+        gk = Uk && Object.hasOwn(Uk, Gk) ? Uk[Gk] : null,
+        lk = Mk ? null : function(kk, mk) {
+          var Gk, Qk;
+          return null !== (Gk = null === (Qk = xk.d.getDefinition((0, Hk.g)(kk, mk))) || void 0 === Qk ? void 0 : Qk.category) && void 0 !== Gk ? Gk : null
+        }(mk, Gk);
+      return (0, Zk.jsxs)("span", {
+        className: ck()("AchievementIcon", lk && `AchievementTile-${lk}`, Xk, {
+          AchievementIconLocked: hk
+        }),
+        "aria-hidden": "true",
+        children: [(0, Zk.jsxs)("span", {
+          className: "AchievementIconFace",
+          children: [Mk && (0, Zk.jsx)("span", {
+            className: "AchievementIconSecretMark",
+            children: "?"
+          }), null !== gk && (0, Zk.jsx)(ek, {
+            src: gk,
+            silhouette: hk
+          }, gk)]
+        }), hk && nk && (0, Zk.jsx)("span", {
+          className: "AchievementIconLockBadge",
+          children: (0, Zk.jsx)(dk.c, {
+            name: "lock"
+          })
+        })]
       })
     }))
   },
-  41655: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => pE
+  41917: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => ck,
+      c: () => xk
     });
-    var uE = XE(86),
-      OE = XE(5680);
+    var Qk = Gk(4458);
+    const hk = new Map([
+      [Qk.cb, () => Gk.e(354).then((() => Gk(54243))).then((kk => kk.default))]
+    ]);
 
-    function pE(EE, mE, XE) {
-      const pE = (0, uE.useRef)(null),
-        {
-          width: lE,
-          height: UE
-        } = (0, OE.d)(EE);
-      (0, uE.useEffect)((() => {
-        const XE = mE(EE.current);
-        return pE.current = XE, () => {
-          XE.close(), pE.current = null
-        }
-      }), [EE, mE]), (0, uE.useEffect)((() => {
-        lE <= 0 || UE <= 0 || pE.current.resize(lE, UE)
-      }), [lE, UE]), (0, uE.useEffect)((() => {
-        pE.current.show(XE)
-      }), [XE])
+    function ck(kk) {
+      return hk.has(kk)
+    }
+    async function xk(kk) {
+      const mk = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : hk).get(kk);
+      return mk ? mk().catch((mk => (console.error(`Failed to load achievement art for ${kk}`, mk), null))) : null
     }
   },
-  41642: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => cE,
-      e: () => IE,
-      i: () => DE
+  41939: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      A: () => Zk,
+      C: () => Uk,
+      F: () => lk,
+      J: () => nk,
+      M: () => gk,
+      Q: () => Sk,
+      R: () => Mk,
+      e: () => ik,
+      f: () => Ik,
+      g: () => dk,
+      k: () => Rk,
+      m: () => pk,
+      o: () => vk,
+      p: () => Pk,
+      q: () => Lk,
+      s: () => Hk,
+      u: () => Ck,
+      y: () => Tk,
+      z: () => qk
     });
-    var uE = XE(41651),
-      OE = XE(41649);
+    var Qk = Gk(4458),
+      hk = Gk(4454),
+      ck = Gk(41936),
+      xk = Gk(5201);
 
-    function pE(EE, mE) {
-      let [XE, uE, OE] = EE;
-      return [0, .5, 1].map((EE => ({
-        timeFraction: EE,
-        rotation: {
-          Ep: "catmull-rom-spline",
-          point: [XE, uE, OE + (.5 === EE ? mE : 0)]
-        }
-      })))
+    function Hk(kk, mk) {
+      return kk(`achievements:set_${mk}`)
+    }
+    const Jk = {
+      anyLobby: "achievements:countsInAnyLobby",
+      publicLobbies: "achievements:countsInPublicLobbies",
+      publicGames: "achievements:countsInPublicGames",
+      publicNonCreativeGames: "achievements:countsInPublicNonCreativeGames",
+      publicGameVisits: "achievements:countsInPublicGameVisits",
+      publicGamesPlayed: "achievements:countsInPublicGamesPlayed",
+      everywhere: "achievements:countsEverywhere"
+    };
+
+    function dk(kk, mk, Gk) {
+      let hk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      const ck = kk(Jk[mk], {
+        game: Hk(kk, Gk),
+        minutes: Qk.i
+      });
+      return null === hk ? ck : kk("achievements:countsInWithMaxPerMinute", {
+        where: ck,
+        max: hk
+      })
     }
 
-    function lE(EE, mE, XE) {
-      return {
-        rO: 3200,
-        loop: !0,
-        dO: {
-          Root: {
-            timeline: [0, .5, 1].map((EE => ({
-              timeFraction: EE,
-              position: {
-                Ep: "catmull-rom-spline",
-                point: [0, .5 === EE ? .18 : 0, 0]
-              }
-            })))
-          },
-          HeadMesh: {
-            timeline: [0, .25, .75, 1].map((EE => ({
-              timeFraction: EE,
-              rotation: {
-                Ep: "catmull-rom-spline",
-                point: [0, .25 === EE ? .12 : .75 === EE ? -.12 : 0, 0]
-              }
-            })))
-          },
-          ArmLeftMesh: {
-            timeline: pE(EE, XE)
-          },
-          ArmRightMesh: {
-            timeline: pE(mE, -XE)
-          }
-        }
-      }
+    function Zk(kk, mk, Gk, ck) {
+      const xk = ck.filter((kk => {
+        var mk;
+        return (null === (mk = (0, hk.j)(kk)) || void 0 === mk ? void 0 : mk.scope) === Gk
+      })).length;
+      if (Gk === Qk.cb) return 1 === xk ? kk("achievements:toastBackfillAccountOne") : kk("achievements:toastBackfillAccountMany", {
+        count: xk.toLocaleString(mk)
+      });
+      const Jk = Hk(kk, Gk);
+      return 1 === xk ? kk("achievements:toastBackfillOne", {
+        game: Jk
+      }) : kk("achievements:toastBackfillMany", {
+        count: xk.toLocaleString(mk),
+        game: Jk
+      })
     }
-    const UE = lE([0, 0, 0], [0, 0, 0], .07),
-      DE = (0, OE.d)((0, uE.b)(UE), "mobIdle"),
-      qE = lE([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      CE = lE([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      IE = (0, OE.d)((0, uE.b)(qE), "gunReady"),
-      cE = (0, OE.d)((0, uE.b)(CE), "gunAimed")
+
+    function jk(kk, mk, Gk) {
+      const Qk = Gk.amount.toLocaleString(mk);
+      return 1 === Gk.amount ? kk(`achievements:reward_${Gk.currency}_one`, {
+        count: Qk
+      }) : kk(`achievements:reward_${Gk.currency}_many`, {
+        count: Qk
+      })
+    }
+
+    function Mk() {
+      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now();
+      return (0, ck.k)((0, xk.z)(kk))
+    }
+
+    function nk(kk, mk, Gk) {
+      return Mk(arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Date.now()) ? ek(kk, mk, Gk) : null
+    }
+
+    function ek(kk, mk, Gk) {
+      return Gk > 0 ? kk("achievements:seasonPassXp", {
+        xp: Gk.toLocaleString(mk)
+      }) : null
+    }
+
+    function Xk(kk, mk, Gk, Qk) {
+      const hk = null === Gk ? [] : [Gk];
+      for (const ck of Qk) hk.push(jk(kk, mk, ck));
+      return hk
+    }
+
+    function Uk(kk, mk, Gk, Qk) {
+      return Xk(kk, mk, nk(kk, mk, Gk), Qk)
+    }
+
+    function gk(kk, mk, Gk, Qk) {
+      return Xk(kk, mk, ek(kk, mk, Gk), Qk)
+    }
+
+    function lk(kk, mk, Gk, Qk, hk) {
+      const ck = Uk(kk, mk, Gk, Qk);
+      if (0 === ck.length) return null;
+      const xk = 1 === ck.length ? ck[0] : kk("achievements:claimAnd", {
+        first: ck.slice(0, -1).join(", "),
+        last: ck.at(-1)
+      });
+      return null === hk ? xk : kk("achievements:toastClaimIn", {
+        what: xk,
+        game: Hk(kk, hk)
+      })
+    }
+
+    function pk(kk, mk) {
+      return kk(`achievements:difficulty_${mk}`)
+    }
+
+    function qk(kk, mk) {
+      return mk.hidden ? kk("achievements:secretTitle") : mk.definition.title
+    }
+
+    function Ck(kk, mk) {
+      return kk("achievements:tier", {
+        tier: `${mk.index}/${mk.count}`
+      })
+    }
+
+    function Rk(kk, mk) {
+      return mk.hidden ? mk.definition.hint ? kk("achievements:secretHint", {
+        hint: mk.definition.hint
+      }) : "" : mk.definition.description
+    }
+
+    function Pk(kk, mk) {
+      return null !== mk.unlockedAt || mk.hidden || null === mk.progressLimit ? null : kk(`achievements:progressLimit_${mk.progressLimit}`)
+    }
+
+    function Lk(kk, mk, Gk) {
+      const Qk = kk(`achievements:rarity_${Gk.tier}`);
+      if (Gk.percent > 0 && Gk.percent < .1) return kk("achievements:rarityUnderTenth", {
+        tier: Qk
+      });
+      const hk = Gk.percent < 1 ? 1 : 0;
+      return kk("achievements:rarityLine", {
+        tier: Qk,
+        percent: (Math.floor(Gk.percent * 10 ** hk) / 10 ** hk).toLocaleString(mk, {
+          maximumFractionDigits: hk
+        })
+      })
+    }
+
+    function ik(kk, mk) {
+      return new Date(1e3 * mk).toLocaleDateString(kk, {
+        day: "numeric",
+        month: "short",
+        year: "numeric"
+      })
+    }
+
+    function Ik(kk, mk) {
+      return new Date(mk).toLocaleDateString(kk, {
+        month: "short",
+        year: "numeric",
+        timeZone: "UTC"
+      })
+    }
+
+    function Tk(kk, mk, Gk) {
+      return kk(`achievements:timeLeft_${Gk.unit}`, {
+        count: Gk.count.toLocaleString(mk)
+      })
+    }
+
+    function vk(kk, mk, Gk) {
+      return kk("achievements:endsIn", {
+        time: Tk(kk, mk, Gk)
+      })
+    }
+
+    function Sk(kk, mk, Gk) {
+      return kk("achievements:levelProgress", {
+        value: Gk.xpIntoLevel.toLocaleString(mk),
+        target: Gk.xpForNextLevel.toLocaleString(mk),
+        next: (Gk.level + 1).toLocaleString(mk)
+      })
+    }
+  },
+  41897: (kk, mk, Gk) => {
+    const Qk = JSON.parse('{"achievements":{"tab":"Achievements","tabShort":"Awards","accountLevel":"Account Level {{level}}","levelProgress":"{{value}}/{{target}} XP to Account Level {{next}}","xp":"{{xp}} XP","seasonPassXp":"+{{xp}} Block Pass XP","reward_coins_one":"{{count}} coin","reward_coins_many":"{{count}} coins","reward_diamonds_one":"{{count}} diamond","reward_diamonds_many":"{{count}} diamonds","claim":"Claim","claimIn":"Claim in {{game}}","claimAll":"Claim all ({{count}})","claimAnd":"{{first}} and {{last}}","claimFailed":"Couldn\'t claim. Try again.","toClaim":"{{count}} to claim","toClaimTag":"To claim","profileClaimOne":"Claim 1 achievement","profileClaimMany":"Claim {{count}} achievements","profileClaimInGame":"Claim {{count}} in {{game}}.","profileClaimMoreInGame":"Claim {{count}} more in {{game}}.","profileClaimInGames":"Claim {{count}} in their games.","profileClaimMoreInGames":"Claim {{count}} more in their games.","progress":"{{value}}/{{target}}","unlockedCount":"{{unlocked}}/{{total}}","difficulty_easy":"Easy","difficulty_medium":"Medium","difficulty_hard":"Hard","tier":"Tier {{tier}}","rarity_common":"Common","rarity_uncommon":"Uncommon","rarity_rare":"Rare","rarity_epic":"Epic","rarity_legendary":"Legendary","rarityLine":"{{tier}}: {{percent}}% of players","rarityUnderTenth":"{{tier}}: under 0.1% of players","secretTitle":"Secret achievement","secretCountOne":"1 secret achievement","secretCountMany":"{{count}} secret achievements","secretHint":"Hint: {{hint}}","secretHintShared":"Hint: {{hint}} (\xd7{{count}})","secretProgress":"Progress: ???","progressLimit_publicGames":"Public lobbies only","progressLimit_publicGamesNotCreative":"Public lobbies only, not creative","progressLimitDetail":"Counts in public lobbies of Bloxd\'s own games, not in private lobbies, your own worlds or custom games","countsInAnyLobby":"Any {{game}} lobby","countsInPublicLobbies":"Public {{game}} lobbies only","countsInPublicGames":"Public lobbies only, no custom games","countsInPublicNonCreativeGames":"Public lobbies only, no Creative, Plots, Doodle or custom games","countsInPublicGameVisits":"Public lobbies only, no custom games. A game counts after a match or {{minutes}} active minutes","countsInPublicGamesPlayed":"Public lobbies only, no custom games. Each match, or {{minutes}} active minutes in games without matches","countsEverywhere":"Everywhere","countsInWithMaxPerMinute":"{{where}}, up to {{max}} a minute over time","unlockedOn":"Unlocked {{date}}","showcaseLabel":"Your profile showcase","showcaseAdd":"Show on profile","showcaseRemove":"Remove from profile","showcaseFull":"Remove one from your profile to show this","showcaseFailed":"Couldn\'t save your profile. Try again.","readOnly":"Join a game to claim achievements.","noRecordYet":"Play a game to start earning achievements.","showcaseHint":"Pick badges to show here from See all achievements.","loadFailed":"Couldn\'t load achievements.","latest":"Latest","moreGames":"+{{count}} more","gameToEarn":"{{count}} to earn","showAll":"Show all {{count}}","showLess":"Show less","toastUnlocked":"Achievement unlocked","toastUnlockedWith":"Achievement unlocked with {{name}}","toastMoreUnlocked":"{{count}} more achievements unlocked","toastCreator":"Creator achievement","toastBackfillOne":"You already earned 1 achievement in {{game}}","toastBackfillMany":"You already earned {{count}} achievements in {{game}}","toastBackfillAccountOne":"You already earned 1 account achievement","toastBackfillAccountMany":"You already earned {{count}} account achievements","toastClaimIn":"Claim {{what}} in {{game}}","toastToClaim":"{{what}} to claim","toastShow":"Show","toastClaimedOne":"Achievement claimed","toastClaimedMany":"{{count}} achievements claimed","earnedWith":"with {{name}}","earned":"Earned","secretsEarnedOne":"+1 secret earned","secretsEarnedMany":"+{{count}} secrets earned","endsIn":"Ends in {{time}}","timeLeft_days":"{{count}}d","timeLeft_hours":"{{count}}h","timeLeft_minutes":"{{count}}m","limitedTime":"Limited time","limitedTimeOn":"Limited time, {{date}}","friendsHaveOne":"1 friend has this","friendsHaveMany":"{{count}} friends have this","otherFriendsHaveOne":"1 other friend has this","otherFriendsHaveMany":"{{count}} other friends have this","friendsMore":"+{{count}} more","friendsMoreFailed":"Couldn\'t load the rest of your friends. Try again in a moment.","seeAll":"See all achievements","playerAchievements":"{{name}}\'s achievements","creatorGames":"Creator games","setsBack":"Earlier games","setsMore":"More games","creatorGamesNotice":"Made by each game\'s creator. They aren\'t reviewed yet and give no XP.","creatorGamesNoticeNoXp":"Made by each game\'s creator. They aren\'t reviewed yet.","creatorGamesEmpty":"Play custom games to earn achievements their creators made.","creatorUnlockedCount":"{{count}} unlocked","unverified":"Unverified","unverifiedHint":"Made by the game\'s creator and not reviewed yet","set_account":"Account"}}');
+    (0, Gk(1424).c)(Qk)
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

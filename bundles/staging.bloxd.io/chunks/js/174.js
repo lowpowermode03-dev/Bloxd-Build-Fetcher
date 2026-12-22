@@ -1,578 +1,382 @@
 export const id = 174;
 export const ids = [174];
 export const modules = {
-  9977: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => PE
+  43293: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      emptyColumnHeight: () => pk,
+      loadHeatmapSchematic: () => qk,
+      readSchematicBlocks: () => Ck
     });
-    var uE = XE(1392),
-      OE = XE.n(uE),
-      pE = XE(86),
-      lE = XE(2742),
-      UE = XE(769),
-      DE = XE(2078),
-      qE = XE(9945),
-      CE = XE(1530),
-      IE = XE(1850),
-      cE = XE(2050),
-      LE = XE(7961),
-      ME = XE(1991),
-      eE = XE(9980),
-      AE = XE(1412);
-    const PE = (0, pE.memo)((function(EE) {
-      var mE;
-      let {
-        delegation: XE,
-        compact: uE = !1
-      } = EE;
-      const {
-        t: PE,
-        selectedLanguage: oE
-      } = (0, CE.F)(), [JE, TE] = (0, pE.useState)(!1), [yE, bE] = (0, pE.useState)(null), {
-        delegationId: HE,
-        game: hE,
-        membershipName: jE,
-        cores: zE,
-        lockedUntil: QE,
-        unlocked: SE
-      } = XE, iE = null !== (mE = null === hE || void 0 === hE ? void 0 : hE.name) && void 0 !== mE ? mE : PE("memberCores:unavailableGame"), sE = (0, lE.I)(zE), RE = SE || Date.now() >= QE, BE = EE => PE("memberCores:lockedUntil", {
-        date: (0, eE.d)(oE.code, "memberCores:lockedUntil", EE)
-      }), fE = async () => {
-        var EE;
-        if (await async function(EE, mE, XE) {
-            return !0 === await IE.NotificationProvider.showPromptPopup({
-              title: null === mE ? "memberCores:endTitle" : "memberCores:endTitleInGame",
-              subtitle: "memberCores:endSubtitle",
-              textOpts: {
-                title: {
-                  membership: EE,
-                  game: mE
-                },
-                subtitle: {
-                  cores: XE
-                },
-                cancelText: {
-                  membership: EE
-                }
-              },
-              confirmText: "memberCores:end",
-              confirmTooltip: "",
-              cancelText: "memberCores:keep",
-              cancelTooltip: "",
-              tone: "destructive",
-              unlockPointerKey: "memberCoreEnd"
-            }).getResult()
-          }(jE, null !== (EE = null === hE || void 0 === hE ? void 0 : hE.name) && void 0 !== EE ? EE : null, sE)) {
-          TE(!0), bE(null);
-          try {
-            const EE = await qE.e.end(HE);
-            "locked" === EE.outcome && bE(BE(EE.lockedUntil))
-          } catch (mE) {
-            console.error("MemberCores: ending a delegation failed:", mE), bE(PE("memberCores:endFailed"))
-          } finally {
-            TE(!1)
+    var Qk = Gk(3436),
+      hk = Gk.n(Qk),
+      ck = Gk(3398),
+      xk = Gk(43300),
+      Hk = Gk(906),
+      Jk = Gk(9761),
+      dk = Gk(43317);
+    const Zk = [{
+        name: "x",
+        type: "int"
+      }, {
+        name: "y",
+        type: "int"
+      }, {
+        name: "z",
+        type: "int"
+      }],
+      jk = [{
+        name: "name",
+        type: "string"
+      }, {
+        name: "startOffset",
+        type: {
+          type: "record",
+          fields: Zk
+        }
+      }, {
+        name: "dimensions",
+        type: {
+          type: "record",
+          fields: Zk
+        }
+      }, {
+        name: "chunkData",
+        type: {
+          type: "array",
+          items: {
+            type: "record",
+            fields: [...Zk, {
+              name: "rle",
+              type: "bytes"
+            }]
           }
         }
-      };
-      return (0, AE.jsxs)("div", {
-        className: OE()("MemberCoreDelegation", {
-          MemberCoreDelegationCompact: uE
-        }),
-        children: [!uE && null !== hE && (0, AE.jsx)(cE.LinkPreserveSearch, {
-          "aria-label": hE.name,
-          to: (0, DE.A)((0, UE.z)(hE.schematicId), null === hE.urlId ? null : {
-            urlId: hE.urlId,
-            name: hE.name
-          }),
-          children: (0, AE.jsx)("div", {
-            className: "MemberCoreDelegationImage",
-            children: (0, AE.jsx)(LE.c, {
-              game: hE
-            })
-          })
-        }), !uE && null === hE && (0, AE.jsx)("div", {
-          className: "MemberCoreDelegationImage"
-        }), (0, AE.jsxs)("div", {
-          className: "MemberCoreDelegationText",
-          children: [(0, AE.jsx)("div", {
-            className: "MemberCoreDelegationName",
-            children: jE
-          }), (0, AE.jsx)("div", {
-            className: "MemberCoreDelegationGameName",
-            children: iE
-          }), (0, AE.jsx)("div", {
-            className: "MemberCoreDelegationStatus",
-            children: RE ? sE : `${sE} \xb7 ${BE(QE)}`
-          }), null !== yE && (0, AE.jsx)("div", {
-            className: "MemberCoreDelegationError",
-            children: yE
-          })]
-        }), (0, AE.jsxs)("div", {
-          className: "MemberCoreDelegationActions",
-          children: [RE && (0, AE.jsx)(ME.P, {
-            className: "MemberCoreDelegationButton",
-            loading: JE,
-            padDestructive: !0,
-            onClick: () => {
-              fE()
-            },
-            children: PE("memberCores:end")
-          }), !1]
-        })]
-      })
-    }))
-  },
-  9963: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => UE
-    });
-    var uE = XE(1530),
-      OE = XE(5105),
-      pE = XE(1412);
-    const lE = {
-      keepsUntil: "memberCores:cancelKeepsUntil",
-      endsNow: "memberCores:cancelEndsNow"
-    };
-
-    function UE(EE) {
-      let {
-        management: mE,
-        backsMemberships: XE
-      } = EE;
-      const {
-        t: UE
-      } = (0, uE.F)();
-      return (0, pE.jsx)(OE.e, {
-        management: mE,
-        name: UE("memberCores:planName"),
-        cancelSubtitleKeys: XE ? lE : void 0
-      })
-    }
-  },
-  9980: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => OE
-    });
-    var uE = XE(1530);
-
-    function OE(EE, mE, XE) {
-      return (0, uE.e)(EE, mE, function(EE) {
-        return 6e4 * Math.ceil(EE / 6e4)
-      }(XE), {
-        month: "short",
-        day: "numeric"
-      })
-    }
-  },
-  9966: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => LE
-    });
-    var uE = XE(1392),
-      OE = XE.n(uE),
-      pE = XE(86),
-      lE = XE(769),
-      UE = XE(2078),
-      DE = XE(2018),
-      qE = XE(2050),
-      CE = XE(7961),
-      IE = XE(1412);
-    const cE = (0, pE.memo)((function(EE) {
-      let {
-        game: mE,
-        analyticsValue: XE,
-        onClick: uE
-      } = EE;
-      const {
-        schematicId: OE,
-        name: pE
-      } = mE;
-      return (0, IE.jsx)("li", {
-        className: "MemberCoresGameTile",
-        children: (0, IE.jsxs)(qE.LinkPreserveSearch, {
-          className: "MemberCoresGameTileLink",
-          to: (0, UE.A)((0, lE.z)(OE), mE),
-          showPress: !0,
-          title: pE,
-          ...(0, DE.getAnalyticsClickAttributes)({
-            id: "store.member_cores",
-            value: XE
-          }),
-          onClick: uE,
-          children: [(0, IE.jsx)("span", {
-            className: "MemberCoresGameTileImage",
-            children: (0, IE.jsx)(CE.c, {
-              game: mE
-            })
-          }), (0, IE.jsx)("span", {
-            className: "MemberCoresGameTileName",
-            children: pE
-          })]
-        })
-      })
-    }));
-
-    function LE(EE) {
-      let {
-        games: mE,
-        layout: XE,
-        analyticsValue: uE,
-        onClick: pE
-      } = EE;
-      return (0, IE.jsx)("ul", {
-        className: OE()("MemberCoresGameTiles", {
-          MemberCoresGameTilesPage: "page" === XE
-        }),
-        children: mE.map((EE => (0, IE.jsx)(cE, {
-          game: EE,
-          analyticsValue: uE,
-          onClick: pE
-        }, EE.schematicId)))
-      })
-    }
-  },
-  9968: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => ME,
-      f: () => PE,
-      h: () => AE
-    });
-    var uE = XE(86),
-      OE = XE(2742),
-      pE = XE(2714),
-      lE = XE(9945),
-      UE = XE(9950),
-      DE = XE(4731),
-      qE = XE(2032),
-      CE = XE(1448),
-      IE = XE(2739);
-
-    function cE(EE, mE) {
-      var XE;
-      const uE = null !== (XE = EE.settledGames) && void 0 !== XE ? XE : null;
-      if (null === uE) return null;
-      if (!mE) return EE.gamesOnly ??= {
-        games: uE,
-        plans: []
-      }, EE.gamesOnly;
-      const OE = EE.settledPlans;
-      return void 0 === OE ? null : (EE.withPlans ??= {
-        games: uE,
-        plans: OE
-      }, EE.withPlans)
-    }
-    const LE = new class {
-      constructor(EE, mE) {
-        let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.fetchGames = EE, this.fetchPlans = mE, this.now = XE, this.current = null
-      }
-      peek(EE) {
-        const mE = this.fresh();
-        return null === mE ? null : cE(mE, EE)
-      }
-      async load(EE) {
-        var mE;
-        const XE = null !== (mE = this.fresh()) && void 0 !== mE ? mE : this.start();
-        return EE && (XE.plans ??= this.fetchPlans().then((EE => (XE.settledPlans = EE, EE)))), await Promise.all([XE.games, EE ? XE.plans : null]), cE(XE, EE)
-      }
-      fresh() {
-        return null !== this.current && this.now() < this.current.staleAt ? this.current : null
-      }
-      start() {
-        const EE = {
-          staleAt: this.now() + IE.b,
-          games: this.fetchGames().then((mE => {
-            let {
-              games: XE
-            } = mE;
-            return EE.settledGames = XE, XE
-          }), (mE => (console.error("MemberCores: loading the games to spend MemberCores in failed:", mE), EE.settledGames = null, EE.staleAt = this.now() + 6e4, null)))
-        };
-        return this.current = EE, EE
-      }
-    }((async () => await qE.b.makeSocialApiRequest("/social/membercore-games", await CE.userContextManager.getCurrentUserContext(), {}, {
-      retries: 1,
-      minTimeout: 3e3
-    })), (async () => (0, UE.j)(await (0, DE.h)(OE.N))));
-
-    function ME() {
-      if (!(0, pE.memberCorePlansSold)()) return;
-      LE.load(!0);
-      const {
-        data: EE,
-        failed: mE
-      } = lE.e.getState();
-      null !== EE || mE || lE.e.refreshUnlessFetching()
-    }
-
-    function eE(EE, mE) {
-      const [XE, OE] = (0, uE.useState)((() => EE ? LE.peek(mE) : null));
-      return (0, uE.useEffect)((() => {
-        if (!EE) return;
-        let XE = !1;
-        return LE.load(mE).then((EE => {
-          XE || OE(EE)
-        })), () => {
-          XE = !0
-        }
-      }), [EE, mE]), EE ? XE : null
-    }
-
-    function AE() {
-      let EE = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      const mE = (0, pE.useMemberCorePlansSold)(),
-        XE = eE(EE && mE, !0);
-      return (0, uE.useMemo)((() => null === XE ? null : function(EE, mE) {
-        const [XE] = mE;
-        return 0 === EE.length || void 0 === XE ? null : {
-          games: EE,
-          smallestPlan: XE.pkg
-        }
-      }(XE.games, XE.plans)), [XE])
-    }
-
-    function PE() {
-      var EE, mE;
-      return null !== (EE = null === (mE = eE(!0, !1)) || void 0 === mE ? void 0 : mE.games) && void 0 !== EE ? EE : null
-    }
-  },
-  9945: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => CE,
-      i: () => cE,
-      j: () => IE
-    });
-    var uE = XE(86),
-      OE = XE(4642),
-      pE = XE(2032),
-      lE = XE(2210),
-      UE = XE(1441),
-      DE = XE(1448);
-    class qE extends OE.e {
-      constructor() {
-        super("MemberCore delegations", ((EE, mE) => pE.b.makeSocialApiRequest("/social/membercores/mine", EE, {}, {
-          retries: mE ? 0 : 1,
-          minTimeout: 3e3
-        })))
-      }
-      refetchWhileShown() {
-        return this.watchAccount(), this.refreshOnPush(lE.e, "memberships")
-      }
-      async end(EE) {
-        const mE = {
-            delegationId: EE
-          },
-          XE = await this.send("/social/membercores/end", mE);
-        return "ended" === XE.outcome && this.refresh(), XE
-      }
-      async endLockNow(EE) {
-        const mE = {
-          delegationId: EE
-        };
-        await this.send("/social/membercores/end-lock-now", mE), this.refresh()
-      }
-      async send(EE, mE) {
-        return await pE.b.makeSocialApiRequest(EE, await DE.userContextManager.getCurrentUserContext(), mE, {
-          retries: 0,
-          minTimeout: 3e3
-        })
-      }
-    }
-    const CE = new qE;
-
-    function IE() {
-      const {
-        userContext: EE
-      } = (0, UE.d)();
-      (0, uE.useEffect)((() => CE.refetchWhileShown()), []);
-      const mE = (0, OE.h)(CE, !0);
-      return mE.accountId === EE.whamm ? mE : {
-        ...mE,
-        data: null
-      }
-    }
-
-    function cE(EE, mE) {
-      return null !== EE && 0 === EE.ownedCores && mE.loaded && null === mE.subscription
-    }
-  },
-  9950: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => UE,
-      h: () => DE,
-      j: () => pE,
-      m: () => lE,
-      p: () => OE
-    });
-    var uE = XE(2742);
-
-    function OE(EE, mE) {
-      var XE;
-      return null !== (XE = EE.find((EE => EE.cores >= mE))) && void 0 !== XE ? XE : null
-    }
-
-    function pE(EE) {
-      return EE.flatMap((EE => {
-        const mE = (0, uE.K)(EE.productId);
-        return null === mE ? (console.warn(`Billing: the MemberCores placement sells ${EE.productId}, which is no MemberCore plan`), []) : [{
-          cores: mE,
-          pkg: EE
-        }]
-      })).sort(((EE, mE) => EE.cores - mE.cores))
-    }
-    const lE = {
-      entitlementId: uE.F,
-      placementId: uE.N
-    };
-
-    function UE(EE) {
-      return EE.flatMap((EE => {
-        const mE = (0, uE.K)(EE);
-        return null === mE ? (console.warn(`Billing: a MemberCore subscription can change to ${EE}, which is no MemberCore plan`), []) : [mE]
-      }))
-    }
-
-    function DE(EE, mE) {
-      return EE.filter((EE => mE.includes(EE.cores)))
-    }
-  },
-  9958: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => PE,
-      f: () => oE
-    });
-    var uE = XE(86),
-      OE = XE(4753),
-      pE = XE(4745),
-      lE = XE(170),
-      UE = XE(1441),
-      DE = XE(2210),
-      qE = XE(2714),
-      CE = XE(4803),
-      IE = XE(5088),
-      cE = XE(5096),
-      LE = XE(5080),
-      ME = XE(4731),
-      eE = XE(4735);
-
-    function AE(EE, mE) {
-      let {
-        customerInfo: XE
-      } = EE;
-      const uE = (0, lE.e)(XE.entitlements, mE);
-      if (void 0 !== uE) return Object.entries(XE.subscriptions).find((EE => {
-        let [, mE] = EE;
-        return mE.productId === uE.productId && mE.store === uE.store && !(0, OE.p)(mE.status)
-      }))
-    }
-
-    function PE(EE) {
-      var mE;
-      return null !== (mE = EE.pendingProductId) && void 0 !== mE ? mE : EE.productId
-    }
-
-    function oE(EE, mE) {
-      var XE;
-      const {
-        userContext: OE
-      } = (0, UE.d)(), oE = (0, qE.usePurchasesAllowed)(), JE = mE && oE, TE = null !== (XE = null === EE || void 0 === EE ? void 0 : EE.placementId) && void 0 !== XE ? XE : null, yE = (0, uE.useRef)(EE);
-      yE.current = EE;
-      const [bE, HE] = (0, uE.useState)(null), [hE, jE] = (0, uE.useState)(!1), [zE, QE] = (0, uE.useState)(!1), [SE, iE] = (0, uE.useState)(null), [sE, RE] = (0, uE.useState)(0);
-      (0, uE.useEffect)((() => {
-        if (!JE) return;
-        let EE = !1;
-        const mE = () => {
-          (async function(EE) {
-            var mE, XE;
-            const [uE, OE] = await Promise.all([(0, eE.getBillingClient)().getSubscriptions(), null === EE ? [] : (0, ME.h)(EE.placementId)]), pE = void 0 === (null === EE || void 0 === EE ? void 0 : EE.renewalPlacementIdOf) ? void 0 : AE(uE, EE.entitlementId), lE = void 0 === pE ? null : null !== (mE = null === EE || void 0 === EE || null === (XE = EE.renewalPlacementIdOf) || void 0 === XE ? void 0 : XE.call(EE, PE(pE[1]))) && void 0 !== mE ? mE : null;
-            return [uE, null === lE ? OE : await (0, ME.h)(lE)]
-          })(yE.current).then((mE => {
-            let [XE, uE] = mE;
-            EE || (HE({
-              for: OE,
-              answer: XE,
-              packages: uE
-            }), jE(!1))
-          }), (mE => {
-            console.error("Billing: loading the player's subscriptions failed:", mE), EE || jE(!0)
-          }))
-        };
-        mE();
-        const XE = DE.e.addRefetchListener("billing", mE);
-        return () => {
-          EE = !0, XE()
-        }
-      }), [JE, OE, TE, sE]);
-      const BE = JE && null !== EE && null !== bE && bE.for === OE,
-        fE = BE ? function(EE, mE, XE, uE) {
-          var OE, UE;
-          const DE = (0, LE.e)(EE.customerInfo, mE, uE),
-            CE = null === DE ? void 0 : AE(EE, mE);
-          if (null === DE || void 0 === CE) return null;
-          const [cE, ME] = CE, eE = (0, qE.getBillingStore)(), oE = PE(ME), JE = ME.store === eE && null !== (OE = XE.find((EE => EE.productId === oE))) && void 0 !== OE ? OE : null;
-          return {
-            key: cE,
-            info: ME,
-            actions: null !== (UE = (0, lE.e)(EE.actions, cE)) && void 0 !== UE ? UE : pE.q,
-            date: DE,
-            pkg: JE,
-            storePage: (0, IE.d)(ME, eE)
-          }
-        }(bE.answer, EE.entitlementId, bE.packages, Date.now()) : null;
-      const KE = JE && null !== EE && hE;
-      return {
-        subscription: fE,
-        loaded: BE,
-        loading: JE && null !== EE && !BE && !KE,
-        loadFailed: KE,
-        busy: zE,
-        errorKey: SE,
-        change: async function(EE, mE) {
-          if (null === fE || zE || (0, cE.e)(OE)) return !1;
-          if (void 0 !== mE && !await mE()) return !1;
-          QE(!0), iE(null);
-          try {
-            const mE = await
-            function(EE, mE) {
-              const XE = (0, eE.getBillingClient)();
-              switch (mE) {
-                case "cancel":
-                  return XE.cancelSubscription(EE);
-                case "resume":
-                  return XE.resumeSubscription(EE);
-                default:
-                  return XE.changeSubscriptionAtRenewal(EE, mE.changeAtRenewalTo)
-              }
-            }(fE.key, EE);
-            return HE((EE => null === EE ? null : {
-              ...EE,
-              for: OE,
-              answer: mE
-            })), (0, CE.h)(), !1
-          } catch (XE) {
-            return (0, cE.j)(XE, iE), !0
-          } finally {
-            QE(!1)
-          }
-        },
-        openManagePage: async function() {
-          if (null !== fE && !zE && !(0, cE.e)(OE)) {
-            QE(!0), iE(null);
-            try {
-              await (0, cE.i)(fE.key)
-            } catch (EE) {
-              (0, cE.j)(EE, iE)
-            } finally {
-              QE(!1)
+      }],
+      Mk = hk().Type.forSchema({
+        type: "record",
+        fields: jk
+      }),
+      nk = hk().Type.forSchema({
+        type: "record",
+        fields: [...jk, {
+          name: "blockData",
+          type: {
+            type: "array",
+            items: {
+              type: "record",
+              fields: [...Zk, {
+                name: "data",
+                type: "bytes"
+              }]
             }
           }
-        },
-        reload: function() {
-          jE(!1), RE((EE => EE + 1))
-        }
+        }, {
+          name: "pasteOffset",
+          type: {
+            type: "record",
+            fields: Zk
+          }
+        }]
+      }),
+      ek = 2,
+      Xk = 6,
+      Uk = 16,
+      gk = 4096,
+      lk = Hk.f.Nj,
+      pk = -2147483648;
+    async function qk(kk) {
+      const mk = await (0, dk.b)(),
+        Gk = await Ck(new Uint8Array(await kk.arrayBuffer()), (kk => mk.get(kk)));
+      return {
+        surface: Gk.surface,
+        topDown: Pk(Gk.columnTops)
       }
+    }
+    async function Ck(kk, mk) {
+      var Gk;
+      if (kk.byteLength < 4) throw new Error("The file is too short to be a schematic.");
+      const Qk = new DataView(kk.buffer, kk.byteOffset, kk.byteLength).getUint32(0, !0);
+      if (Qk > Xk) throw new Error("The file isn't a schematic this version of Bloxd can read.");
+      const hk = (Qk >= ek ? nk : Mk).decode(ck.Tj.from(kk.subarray(4)), 0).value;
+      if (!hk) throw new Error("The file isn't a schematic.");
+      if (0 === hk.chunkData.length) throw new Error("The schematic has no blocks in it.");
+      const Hk = null !== (Gk = hk.pasteOffset) && void 0 !== Gk ? Gk : {
+          x: 0,
+          y: 0,
+          z: 0
+        },
+        Jk = [Hk.x, Hk.y, Hk.z].map((kk => Math.floor(kk / lk))),
+        dk = hk.chunkData.map((kk => ({
+          x: kk.x + Jk[0],
+          y: kk.y + Jk[1],
+          z: kk.z + Jk[2],
+          rle: kk.rle
+        }))),
+        Zk = new Map;
+      for (const [ck, Mk] of dk.entries()) {
+        const kk = new Uint16Array(lk ** 3);
+        xk.decode(Mk.rle, kk), Zk.set(`${Mk.x},${Mk.y},${Mk.z}`, kk), ck % Uk === Uk - 1 && await Lk()
+      }
+      const jk = (kk, mk, Gk) => kk * lk * lk + mk * lk + Gk,
+        gk = (kk, mk, Gk) => {
+          var Qk, hk;
+          const ck = Math.floor(kk / lk),
+            xk = Math.floor(mk / lk),
+            Hk = Math.floor(Gk / lk);
+          return null !== (Qk = null === (hk = Zk.get(`${ck},${xk},${Hk}`)) || void 0 === hk ? void 0 : hk[jk(kk - ck * lk, mk - xk * lk, Gk - Hk * lk)]) && void 0 !== Qk ? Qk : 0
+        },
+        qk = new Map,
+        Ck = [],
+        Pk = [];
+      for (const [ck, xk] of dk.entries()) {
+        const kk = Zk.get(`${xk.x},${xk.y},${xk.z}`),
+          Gk = [xk.x * lk, xk.y * lk, xk.z * lk],
+          Qk = (mk, Qk, hk) => mk < 0 || Qk < 0 || hk < 0 || mk >= lk || Qk >= lk || hk >= lk ? gk(Gk[0] + mk, Gk[1] + Qk, Gk[2] + hk) : kk[jk(mk, Qk, hk)],
+          hk = `${xk.x},${xk.z}`;
+        let Hk = qk.get(hk);
+        void 0 === Hk && (Hk = {
+          chunkX: xk.x,
+          chunkZ: xk.z,
+          heights: new Int32Array(lk * lk).fill(pk),
+          colours: new Uint8Array(lk * lk * 3)
+        }, qk.set(hk, Hk));
+        for (let ck = 0; ck < lk; ck++)
+          for (let hk = 0; hk < lk; hk++)
+            for (let xk = 0; xk < lk; xk++) {
+              const Jk = kk[jk(ck, hk, xk)];
+              if (0 === Jk) continue;
+              const dk = Gk[0] + ck,
+                Zk = Gk[1] + hk,
+                Mk = Gk[2] + xk,
+                nk = mk(Jk);
+              if (null === nk) continue;
+              const ek = xk * lk + ck;
+              Zk > Hk.heights[ek] && (Hk.heights[ek] = Zk, Hk.colours.set(nk, 3 * ek));
+              !Rk(Jk) && (Rk(Qk(ck + 1, hk, xk)) || Rk(Qk(ck - 1, hk, xk)) || Rk(Qk(ck, hk + 1, xk)) || Rk(Qk(ck, hk - 1, xk)) || Rk(Qk(ck, hk, xk + 1)) || Rk(Qk(ck, hk, xk - 1))) && (Ck.push(dk, Zk, Mk), Pk.push(nk[0], nk[1], nk[2]))
+            }
+        ck % Uk === Uk - 1 && await Lk()
+      }
+      if (0 === Ck.length) throw new Error("The schematic has no blocks in it.");
+      return {
+        name: hk.name,
+        surface: {
+          positions: Int32Array.from(Ck),
+          colours: Uint8Array.from(Pk),
+          count: Ck.length / 3
+        },
+        columnTops: [...qk.values()]
+      }
+    }
+
+    function Rk(kk) {
+      if (0 === kk) return !0;
+      const mk = Jk.g[kk];
+      return void 0 === mk || mk.CM || mk.transTex || !1 === mk.solid
+    }
+
+    function Pk(kk) {
+      let mk = 1 / 0,
+        Gk = -1 / 0,
+        Qk = 1 / 0,
+        hk = -1 / 0;
+      for (const {
+          chunkX: ek,
+          chunkZ: Xk,
+          heights: Uk
+        }
+        of kk) Uk.forEach(((kk, ck) => {
+        if (kk === pk) return;
+        const xk = ek * lk + ck % lk,
+          Hk = Xk * lk + Math.floor(ck / lk);
+        mk = Math.min(mk, xk), Gk = Math.max(Gk, xk), Qk = Math.min(Qk, Hk), hk = Math.max(hk, Hk)
+      }));
+      const ck = Gk - mk + 1,
+        xk = hk - Qk + 1,
+        Hk = Math.max(1, Math.ceil(ck / gk), Math.ceil(xk / gk)),
+        Jk = Math.ceil(ck / Hk),
+        dk = Math.ceil(xk / Hk),
+        Zk = document.createElement("canvas");
+      Zk.width = Jk, Zk.height = dk;
+      const jk = Zk.getContext("2d");
+      if (!jk) throw new Error("Couldn't draw the schematic from above.");
+      const Mk = jk.createImageData(Jk, dk),
+        nk = new Int32Array(Jk * dk).fill(pk);
+      for (const {
+          chunkX: ek,
+          chunkZ: Xk,
+          heights: Uk,
+          colours: gk
+        }
+        of kk) Uk.forEach(((kk, mk) => {
+        const hk = ek * lk + mk % lk,
+          ck = Xk * lk + Math.floor(mk / lk),
+          xk = Math.floor((ck - Qk) / Hk) * Jk + Math.floor((Gk - hk) / Hk);
+        kk === pk || kk <= nk[xk] || (nk[xk] = kk, Mk.data.set(gk.subarray(3 * mk, 3 * mk + 3), 4 * xk), Mk.data[4 * xk + 3] = 255)
+      }));
+      return jk.putImageData(Mk, 0, 0), {
+        maxX: Gk,
+        minZ: Qk,
+        width: Jk * Hk,
+        depth: dk * Hk,
+        canvas: Zk
+      }
+    }
+
+    function Lk() {
+      return new Promise((kk => {
+        setTimeout(kk, 0)
+      }))
+    }
+  },
+  43317: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => hk
+    });
+    var Qk = Gk(43323);
+    async function hk() {
+      const {
+        averageColors: kk
+      } = await Gk.e(9).then((() => Gk(39389)));
+      return new Qk.c(kk)
+    }
+  },
+  43323: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => Hk,
+      f: () => xk
+    });
+    var Qk = Gk(9761);
+    const hk = {
+        Water: [63, 118, 228],
+        Lava: [232, 110, 30]
+      },
+      ck = [150, 150, 150],
+      xk = -2147483648;
+    class Hk {
+      constructor(kk) {
+        this.averages = kk, this.byId = new Map
+      }
+      get(kk) {
+        var mk, Gk, xk, Hk, Jk;
+        const dk = this.byId.get(kk);
+        if (void 0 !== dk) return dk;
+        const Zk = null !== (mk = null === (Gk = Qk.g[kk]) || void 0 === Gk ? void 0 : Gk.name) && void 0 !== mk ? mk : "",
+          jk = Zk.split("|")[0],
+          Mk = null !== (xk = this.averages[Zk]) && void 0 !== xk ? xk : this.averages[jk],
+          nk = null !== (Hk = null !== (Jk = null === Mk || void 0 === Mk ? void 0 : Mk[0]) && void 0 !== Jk ? Jk : hk[jk]) && void 0 !== Hk ? Hk : 0 === (null === Mk || void 0 === Mk ? void 0 : Mk.length) ? null : ck;
+        return this.byId.set(kk, nk), nk
+      }
+      getDrawnIds() {
+        const kk = new Uint8Array(65536);
+        for (let mk = 1; mk < 65536; mk++) void 0 !== Qk.g[mk] && null !== this.get(mk) && (kk[mk] = 1);
+        return kk
+      }
+      drawPixel(kk, mk, Gk, Qk, hk, ck) {
+        const Hk = function(kk, mk, Gk) {
+            const Qk = kk - mk + (kk - Gk);
+            return Math.max(.65, Math.min(1.2, .97 + .055 * Qk))
+          }(Qk, hk === xk ? Qk : hk, ck === xk ? Qk : ck),
+          Jk = this.get(Gk);
+        kk[mk] = Jk[0] * Hk, kk[mk + 1] = Jk[1] * Hk, kk[mk + 2] = Jk[2] * Hk, kk[mk + 3] = 255
+      }
+    }
+  },
+  9886: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => hk,
+      d: () => ck
+    });
+    var Qk = Gk(9799);
+    const hk = "Air",
+      ck = Object.freeze(new Qk.d(hk, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+  },
+  43300: (kk, mk, Gk) => {
+    var Qk = Gk(43308);
+
+    function hk(kk) {
+      for (var mk, Gk, hk = 0, ck = kk.length, xk = 0; xk < kk.length;) {
+        for (mk = kk[xk], Gk = 0; xk < ck && kk[xk] === mk;) ++xk, ++Gk;
+        hk += Qk.log2(Gk) / 7 | 0, hk += Qk.log2(mk >>> 0) / 7 | 0, hk += 2
+      }
+      return hk
+    }
+    mk.size = hk, mk.encode = function(kk, mk) {
+      mk || (mk = new Uint8Array(hk(kk)));
+      for (var Gk, Qk, ck = 0, xk = mk.length, Hk = 0; Hk < kk.length;) {
+        for (Gk = kk[Hk], Qk = 0; Hk < kk.length && kk[Hk] === Gk;) ++Hk, ++Qk;
+        for (; ck < xk && Qk >= 128;) mk[ck++] = 128 + (127 & Qk), Qk >>>= 7;
+        if (ck >= xk) throw new Error("RLE buffer overflow");
+        for (mk[ck++] = Qk, Gk >>>= 0; ck < xk && Gk >= 128;) mk[ck++] = 128 + (127 & Gk), Gk >>>= 7;
+        if (ck >= xk) throw new Error("RLE buffer overflow");
+        mk[ck++] = Gk
+      }
+      return mk
+    }, mk.decode = function(kk, mk) {
+      for (var Gk, Qk, hk, ck, xk = mk.length, Hk = kk.length, Jk = 0, dk = 0; dk < Hk;) {
+        for (Gk = 0, Qk = 0; dk < Hk && kk[dk] >= 128;) Gk += (127 & kk[dk++]) << Qk, Qk += 7;
+        if (Gk += kk[dk++] << Qk, dk >= Hk) throw new Error("RLE buffer underrun");
+        if (Jk + Gk > xk) throw new Error("Chunk buffer overflow");
+        for (hk = 0, Qk = 0; dk < Hk && kk[dk] >= 128;) hk += (127 & kk[dk++]) << Qk, Qk += 7;
+        if (dk >= Hk) throw new Error("RLE buffer underrun");
+        for (hk += kk[dk++] << Qk, ck = 0; ck < Gk; ++ck) mk[Jk++] = hk
+      }
+      return mk
+    }
+  },
+  43308: (kk, mk) => {
+    function Gk(kk) {
+      var mk = 32;
+      return (kk &= -kk) && mk--, 65535 & kk && (mk -= 16), 16711935 & kk && (mk -= 8), 252645135 & kk && (mk -= 4), 858993459 & kk && (mk -= 2), 1431655765 & kk && (mk -= 1), mk
+    }
+    mk.INT_BITS = 32, mk.INT_MAX = 2147483647, mk.INT_MIN = -1 << 31, mk.sign = function(kk) {
+      return (kk > 0) - (kk < 0)
+    }, mk.abs = function(kk) {
+      var mk = kk >> 31;
+      return (kk ^ mk) - mk
+    }, mk.min = function(kk, mk) {
+      return mk ^ (kk ^ mk) & -(kk < mk)
+    }, mk.max = function(kk, mk) {
+      return kk ^ (kk ^ mk) & -(kk < mk)
+    }, mk.isPow2 = function(kk) {
+      return !(kk & kk - 1) && !!kk
+    }, mk.log2 = function(kk) {
+      var mk, Gk;
+      return mk = (kk > 65535) << 4, mk |= Gk = ((kk >>>= mk) > 255) << 3, mk |= Gk = ((kk >>>= Gk) > 15) << 2, (mk |= Gk = ((kk >>>= Gk) > 3) << 1) | (kk >>>= Gk) >> 1
+    }, mk.log10 = function(kk) {
+      return kk >= 1e9 ? 9 : kk >= 1e8 ? 8 : kk >= 1e7 ? 7 : kk >= 1e6 ? 6 : kk >= 1e5 ? 5 : kk >= 1e4 ? 4 : kk >= 1e3 ? 3 : kk >= 100 ? 2 : kk >= 10 ? 1 : 0
+    }, mk.popCount = function(kk) {
+      return 16843009 * ((kk = (858993459 & (kk -= kk >>> 1 & 1431655765)) + (kk >>> 2 & 858993459)) + (kk >>> 4) & 252645135) >>> 24
+    }, mk.countTrailingZeros = Gk, mk.nextPow2 = function(kk) {
+      return kk += 0 === kk, --kk, kk |= kk >>> 1, kk |= kk >>> 2, kk |= kk >>> 4, kk |= kk >>> 8, (kk |= kk >>> 16) + 1
+    }, mk.prevPow2 = function(kk) {
+      return kk |= kk >>> 1, kk |= kk >>> 2, kk |= kk >>> 4, kk |= kk >>> 8, (kk |= kk >>> 16) - (kk >>> 1)
+    }, mk.parity = function(kk) {
+      return kk ^= kk >>> 16, kk ^= kk >>> 8, kk ^= kk >>> 4, 27030 >>> (kk &= 15) & 1
+    };
+    var Qk = new Array(256);
+    ! function(kk) {
+      for (var mk = 0; mk < 256; ++mk) {
+        var Gk = mk,
+          Qk = mk,
+          hk = 7;
+        for (Gk >>>= 1; Gk; Gk >>>= 1) Qk <<= 1, Qk |= 1 & Gk, --hk;
+        kk[mk] = Qk << hk & 255
+      }
+    }(Qk), mk.reverse = function(kk) {
+      return Qk[255 & kk] << 24 | Qk[kk >>> 8 & 255] << 16 | Qk[kk >>> 16 & 255] << 8 | Qk[kk >>> 24 & 255]
+    }, mk.interleave2 = function(kk, mk) {
+      return (kk = 1431655765 & ((kk = 858993459 & ((kk = 252645135 & ((kk = 16711935 & ((kk &= 65535) | kk << 8)) | kk << 4)) | kk << 2)) | kk << 1)) | (mk = 1431655765 & ((mk = 858993459 & ((mk = 252645135 & ((mk = 16711935 & ((mk &= 65535) | mk << 8)) | mk << 4)) | mk << 2)) | mk << 1)) << 1
+    }, mk.deinterleave2 = function(kk, mk) {
+      return (kk = 65535 & ((kk = 16711935 & ((kk = 252645135 & ((kk = 858993459 & ((kk = kk >>> mk & 1431655765) | kk >>> 1)) | kk >>> 2)) | kk >>> 4)) | kk >>> 16)) << 16 >> 16
+    }, mk.interleave3 = function(kk, mk, Gk) {
+      return kk = 1227133513 & ((kk = 3272356035 & ((kk = 251719695 & ((kk = 4278190335 & ((kk &= 1023) | kk << 16)) | kk << 8)) | kk << 4)) | kk << 2), (kk |= (mk = 1227133513 & ((mk = 3272356035 & ((mk = 251719695 & ((mk = 4278190335 & ((mk &= 1023) | mk << 16)) | mk << 8)) | mk << 4)) | mk << 2)) << 1) | (Gk = 1227133513 & ((Gk = 3272356035 & ((Gk = 251719695 & ((Gk = 4278190335 & ((Gk &= 1023) | Gk << 16)) | Gk << 8)) | Gk << 4)) | Gk << 2)) << 2
+    }, mk.deinterleave3 = function(kk, mk) {
+      return (kk = 1023 & ((kk = 4278190335 & ((kk = 251719695 & ((kk = 3272356035 & ((kk = kk >>> mk & 1227133513) | kk >>> 2)) | kk >>> 4)) | kk >>> 8)) | kk >>> 16)) << 22 >> 22
+    }, mk.nextCombination = function(kk) {
+      var mk = kk | kk - 1;
+      return mk + 1 | (~mk & -~mk) - 1 >>> Gk(kk) + 1
     }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

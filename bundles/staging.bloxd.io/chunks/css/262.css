@@ -1,528 +1,3 @@
-.SeasonPassRewardPreviewCharacter {
-  height: 100%;
-  width: 100%
-}
-
-.SeasonPassRewardPreviewCharacter .CharCustomisationPreview {
-  height: 100%;
-  outline: none;
-  width: 100%
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview {
-  --previewStageWidth: min(80vw, 22rem);
-  --previewStageHeight: min(50vh, 24rem);
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  gap: .75rem;
-  max-width: min(90vw, 36rem)
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewHeader {
-  align-items: stretch;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .5rem;
-  justify-content: center
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewHeader>span {
-  align-items: center;
-  border: 1px solid #101010;
-  display: flex;
-  font-size: .9rem;
-  gap: .4rem;
-  padding: .3rem .7rem
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewHeader .SeasonPassRewardPreviewTier {
-  background-color: #ffb914;
-  box-shadow: inset 0 -.2rem 0 #b3820e;
-  color: #171d33;
-  color: #fff;
-  font-weight: 900
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewHeader .SeasonPassRewardPreviewTrack {
-  background-color: #3c4b68
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewHeader .SeasonPassRewardPreviewTrack .HyperRankLogo {
-  height: 1.1rem
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewHeader .SeasonPassRewardPreviewFinalTag {
-  background-color: #3c4b68;
-  border-color: #ffb914;
-  color: #ffce5b;
-  letter-spacing: .06em;
-  text-transform: uppercase
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .PopupHeader {
-  margin-bottom: 0
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewStage {
-  align-items: center;
-  background: radial-gradient(circle closest-side, #394980, #222c4d);
-  border: 1px solid #101010;
-  box-shadow: inset 0 .3rem 0 hsla(0, 0%, 96%, .1), inset 0 -.35rem 0 rgba(23, 29, 51, .6), .2rem .25rem 0 rgba(0, 0, 0, .32);
-  box-sizing: border-box;
-  display: flex;
-  height: var(--previewStageHeight);
-  isolation: isolate;
-  justify-content: center;
-  overflow: hidden;
-  position: relative;
-  width: var(--previewStageWidth)
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewStage:before {
-  aspect-ratio: 1;
-  background: repeating-conic-gradient(rgba(255, 206, 91, .18) 0 9deg, transparent 9deg 22deg);
-  content: "";
-  left: 50%;
-  -webkit-mask: radial-gradient(circle closest-side, #000 20%, transparent);
-  mask: radial-gradient(circle closest-side, #000 20%, transparent);
-  pointer-events: none;
-  position: absolute;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  width: 150%;
-  z-index: -1
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview.SeasonPassRewardPreview-hyper .SeasonPassRewardPreviewStage {
-  background: linear-gradient(165deg, #6b62e1, #312998 55%, #171d33);
-  border: 2px solid #b3820e
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview.SeasonPassRewardPreviewFinal .SeasonPassRewardPreviewStage {
-  border: 2px solid #ffce5b;
-  box-shadow: 0 0 0 3px #ffb914, 0 0 0 5px #101010, inset 0 .3rem 0 hsla(0, 0%, 96%, .1), .2rem .25rem 0 rgba(0, 0, 0, .32)
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview.SeasonPassRewardPreviewFinal .SeasonPassRewardPreviewStage:before {
-  background: repeating-conic-gradient(rgba(255, 206, 91, .3) 0 9deg, transparent 9deg 22deg)
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewStage.SeasonPassRewardPreviewStageGameArt {
-  background: linear-gradient(rgba(23, 29, 51, .6), rgba(23, 29, 51, .6)), var(--previewGameArt) center/cover
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewIcon {
-  align-items: center;
-  display: flex;
-  height: 60%;
-  justify-content: center;
-  width: 60%
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewIcon .SeasonPassRewardIcon {
-  align-items: center;
-  display: flex;
-  font-size: 7rem;
-  height: 100%;
-  justify-content: center;
-  width: 100%
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewIcon .SeasonPassRewardIcon .SeasonPassRewardIconPreview {
-  height: 100%;
-  object-fit: contain;
-  width: 100%
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewProfileEffect {
-  height: 8rem;
-  width: 100%
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewProfileEffect .CharCustomPart {
-  height: 100%;
-  width: 100%
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewProfileEffect .ProfilePreview {
-  align-items: center;
-  font-size: 1.6rem
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewProfileEffect .ProfilePreview .ProfilePreviewLeft {
-  transform: none
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewDescription {
-  color: #d2d2d2;
-  font-size: .95rem;
-  line-height: 1.4;
-  margin: 0;
-  max-width: var(--previewStageWidth);
-  text-align: center
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonGiftingPrizeTopPlaces {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  gap: .35rem
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewState {
-  align-items: center;
-  color: #d2d2d2;
-  display: flex;
-  font-size: 1rem;
-  gap: .5rem;
-  text-align: center
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewState.SeasonPassRewardPreviewState-claimed {
-  color: #1dd06d
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewState.SeasonPassRewardPreviewState-claimable,
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewState.SeasonPassRewardPreviewState-held {
-  color: #ffce5b
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewState.SeasonPassRewardPreviewState-needsHyper {
-  color: #ffd572
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewActions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .75rem;
-  justify-content: center
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewActions:empty {
-  display: none
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewActions .SeasonPassRewardPreviewSkipLabel {
-  align-items: center;
-  display: flex;
-  gap: .4rem
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewSaveForLater {
-  align-items: center;
-  display: inline-flex;
-  gap: .4rem
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewSaveForLater .ItemsIcon {
-  height: 1.3em;
-  width: 1.3em
-}
-
-.PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewError {
-  align-items: center;
-  color: #f39898;
-  display: flex;
-  gap: .4rem
-}
-
-@media(max-height:500px) {
-  .PromptGenericPopup.SeasonPassRewardPreview {
-    --previewStageHeight: 45vh;
-    gap: .4rem
-  }
-
-  .PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewIcon .SeasonPassRewardIcon {
-    font-size: 4rem
-  }
-}
-
-.SeasonGifting {
-  grid-gap: 1.25rem;
-  box-sizing: border-box;
-  display: grid;
-  gap: 1.25rem;
-  grid-template-columns: 21.25rem minmax(0, 1fr);
-  padding: 1rem 1.5rem 1.25rem;
-  width: 100%
-}
-
-.SeasonGifting .SeasonGiftingMain {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  min-width: 0
-}
-
-.SeasonGifting .SeasonGiftingStatus {
-  align-items: center;
-  display: flex;
-  flex-grow: 1;
-  justify-content: center;
-  min-height: 12rem
-}
-
-.SeasonGifting .SeasonGiftingCard {
-  display: flex;
-  flex-direction: column;
-  gap: .6rem;
-  padding: .9rem 1rem
-}
-
-.SeasonGifting .SeasonGiftingCard .SeasonGiftingCardTitle {
-  font-size: 1.05rem;
-  font-weight: 900;
-  margin: 0;
-  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
-}
-
-.SeasonGifting .SeasonGiftingCard .SeasonGiftingCardTitle .svg-inline--fa,
-.SeasonGifting .SeasonGiftingCard .SeasonGiftingCardTitle.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.SeasonGifting .SeasonGiftingCard .SeasonGiftingCardTitle .svg-inline--fa path:only-of-type,
-.SeasonGifting .SeasonGiftingCard .SeasonGiftingCardTitle.svg-inline--fa path:only-of-type {
-  stroke: #101010;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.SeasonGifting .SeasonGiftingRoad {
-  --prize-card-height: 5rem
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadHeader {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .4rem .9rem
-}
-
-@media(hover:hover) {
-  .SeasonGifting .SeasonGiftingRoad:hover .SeasonGiftingRoadSegment .SeasonGiftingRoadTotal {
-    visibility: visible
-  }
-}
-
-.SeasonGifting .SeasonGiftingRoad.pad-focused .SeasonGiftingRoadSegment .SeasonGiftingRoadTotal {
-  visibility: visible
-}
-
-@media(hover:none) {
-  .SeasonGifting .SeasonGiftingRoad:active .SeasonGiftingRoadSegment .SeasonGiftingRoadTotal {
-    visibility: visible
-  }
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadStatus {
-  color: #ffce5b;
-  font-size: .9rem;
-  font-weight: 800
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadStops {
-  align-items: flex-start;
-  display: flex;
-  isolation: isolate;
-  padding-top: 1.6rem
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadSegment {
-  background-color: #171d33;
-  border: 1px solid #101010;
-  flex: 1 1;
-  height: .9rem;
-  margin-top: calc((var(--prize-card-height) - .9rem)/2);
-  min-width: 2rem;
-  position: relative
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadSegment .SeasonGiftingRoadFill {
-  background-color: #ffb914;
-  box-shadow: inset 0 .2rem 0 #ffce5b;
-  height: 100%
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadSegment .SeasonGiftingRoadTotal {
-  font-size: .95rem;
-  left: calc(var(--gifting-fill)*100%);
-  padding: .25rem .55rem;
-  position: absolute;
-  top: calc(100% + .45rem + 2px);
-  transform: translateX(calc(var(--gifting-fill)*-100%));
-  visibility: hidden;
-  z-index: 1
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadSegment .SeasonGiftingRoadTotal:after,
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadSegment .SeasonGiftingRoadTotal:before {
-  border-color: transparent;
-  border-style: solid;
-  content: "";
-  left: clamp(.75rem, var(--gifting-fill)*100%, 100% - .75rem);
-  position: absolute
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadSegment .SeasonGiftingRoadTotal:before {
-  border-bottom-color: #101010;
-  border-width: 0 calc(.45rem + 1px) calc(.45rem + 1px);
-  bottom: 100%;
-  margin-left: calc(-.45rem + -1px)
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadSegment .SeasonGiftingRoadTotal:after {
-  border-bottom-color: #394980;
-  border-width: 0 .45rem .45rem;
-  bottom: calc(100% - 1px);
-  margin-left: -.45rem
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadPrize {
-  align-items: center;
-  background: none;
-  border: none;
-  box-sizing: content-box;
-  color: inherit;
-  cursor: pointer;
-  display: flex;
-  flex-direction: column;
-  flex-shrink: 0;
-  font: inherit;
-  gap: .15rem;
-  letter-spacing: inherit;
-  line-height: inherit;
-  margin: 0;
-  padding: 0;
-  text-align: inherit;
-  text-shadow: inherit;
-  text-transform: inherit;
-  width: 8.5rem
-}
-
-@media(hover:hover) {
-  .SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadPrize:hover .SeasonGiftingRoadCard {
-    background-color: #394980
-  }
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadPrize.pad-focused .SeasonGiftingRoadCard {
-  background-color: #394980
-}
-
-@media(hover:none) {
-  .SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadPrize:active .SeasonGiftingRoadCard {
-    background-color: #394980
-  }
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadPrize .SeasonGiftingRoadCard {
-  align-items: flex-end;
-  background-color: #3c4b68;
-  border: 2px solid #101010;
-  box-sizing: border-box;
-  display: flex;
-  height: var(--prize-card-height);
-  justify-content: center;
-  margin-bottom: .15rem;
-  position: relative;
-  width: 5.5rem
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadPrize .SeasonGiftingRoadCard img {
-  height: 100%;
-  image-rendering: pixelated;
-  object-fit: contain;
-  object-position: bottom;
-  width: 100%
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadPrize .SeasonGiftingRoadCard .SeasonGiftingRoadTier {
-  bottom: calc(100% + .25rem);
-  font-size: .8rem;
-  left: 50%;
-  position: absolute;
-  transform: translateX(-50%);
-  white-space: nowrap
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadPrize .SeasonGiftingRoadCard .SeasonGiftingRoadCheck {
-  align-items: center;
-  background-color: #ffb914;
-  border: 1px solid #101010;
-  box-shadow: inset 0 -.2rem 0 #b3820e;
-  color: #171d33;
-  display: flex;
-  font-size: .8rem;
-  height: 1.5rem;
-  justify-content: center;
-  position: absolute;
-  right: -.6rem;
-  top: -.6rem;
-  width: 1.5rem
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadPrize .SeasonGiftingRoadName {
-  font-size: .85rem;
-  line-height: 1.15;
-  max-width: 100%;
-  text-align: center
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadPrize .SeasonGiftingRoadAmount {
-  color: #d2d2d2;
-  font-size: .8rem;
-  font-weight: 800
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadPrize.SeasonGiftingRoadPrizeUnlocked .SeasonGiftingRoadCard {
-  border-color: #ffb914
-}
-
-.SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadPrize.SeasonGiftingRoadPrizeUnlocked .SeasonGiftingRoadAmount {
-  color: #ffce5b
-}
-
-.SeasonGifting>.SeasonGiftingExplainer {
-  order: -1
-}
-
-@media(max-width:900px) {
-  .SeasonGifting {
-    grid-template-columns: minmax(0, 1fr)
-  }
-}
-
-@media(max-width:700px) {
-
-  .SeasonGifting,
-  .SeasonGifting .SeasonGiftingCard {
-    padding: .75rem
-  }
-
-  .SeasonGifting .SeasonGiftingRoad {
-    --prize-card-height: 3.75rem
-  }
-
-  .SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadSegment {
-    min-width: 1rem
-  }
-
-  .SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadPrize {
-    width: 5.25rem
-  }
-
-  .SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadPrize .SeasonGiftingRoadCard {
-    width: 4rem
-  }
-
-  .SeasonGifting .SeasonGiftingRoad .SeasonGiftingRoadPrize .SeasonGiftingRoadName {
-    font-size: .75rem
-  }
-}
-
 @keyframes rainbowShimmer {
   0% {
     transform: translateX(0)
@@ -622,267 +97,289 @@
   }
 }
 
-.SeasonPassHyperUpsell {
-  align-items: center;
-  display: flex;
-  gap: .75rem;
-  min-width: 0
-}
-
-.SeasonPassHyperUpsell .SeasonPassHyperUpsellText {
-  color: #ffd572;
-  font-size: .85rem;
-  font-weight: 800;
-  max-width: 12rem;
-  text-align: right
-}
-
-.SeasonPassHyperUpsell .SeasonPassHyperUpsellButtonWrapper {
-  flex-shrink: 0;
-  position: relative
-}
-
-.SeasonPassHyperUpsell .SeasonPassHyperUpsellButton {
-  font-size: 1rem
-}
-
-.SeasonPassHyperUpsell .SeasonPassHyperUpsellButtonTierGift,
-.SeasonPassHyperUpsell .SeasonPassHyperUpsellGift,
-.SeasonPassHyperUpsell .SeasonPassHyperUpsellTierGift {
-  align-items: center;
-  align-self: center;
-  display: flex;
-  flex-shrink: 0;
-  font-size: max(.85rem, 11px);
-  justify-content: center;
-  padding: .2em .6em;
-  position: relative;
-  white-space: nowrap
-}
-
-@media(pointer:coarse) {
-
-  .SeasonPassHyperUpsell .SeasonPassHyperUpsellButtonTierGift:before,
-  .SeasonPassHyperUpsell .SeasonPassHyperUpsellGift:before,
-  .SeasonPassHyperUpsell .SeasonPassHyperUpsellTierGift:before {
-    content: "";
-    inset: min(0px, (100% - 44px)/2) max(12px/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
-    position: absolute
-  }
-}
-
-.SeasonPassHyperUpsell .SeasonPassHyperUpsellButtonTierGift,
-.SeasonPassHyperUpsell .SeasonPassHyperUpsellTierGift {
-  font-size: max(.75rem, 10px)
-}
-
-.SeasonPassHyperUpsell .SeasonPassHyperUpsellGiftTextShort {
-  display: none
-}
-
-.SeasonPassHyperUpsell .SeasonPassHyperUpsellGifts {
-  align-items: center;
-  display: flex;
-  flex-shrink: 0;
-  gap: .6rem
-}
-
-@media(pointer:coarse) {
-  .SeasonPassHyperUpsell .SeasonPassHyperUpsellGifts {
-    gap: 12px
-  }
-}
-
-.SeasonPassHyperUpsell .SeasonPassHyperUpsellCount {
-  align-items: center;
-  background-color: #e94646;
-  border: 2px solid #101010;
+.MiddleScreenPopupBackground .MiddleScreenPopup.LobbyPromoPanel {
+  animation: lobbyPromoIn .28s cubic-bezier(.2, 1.4, .4, 1) both;
+  background: #171d33;
+  border: .3rem solid var(--lobbyPromoTier, #f38ab6);
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   box-sizing: border-box;
-  color: #fff;
-  display: flex;
-  font-size: .8rem;
-  font-weight: 900;
-  height: 1.5rem;
-  justify-content: center;
-  min-width: 1.5rem;
-  padding: 0 .25rem;
-  pointer-events: none;
-  position: absolute;
-  right: -.6rem;
-  top: -.6rem;
-  z-index: 3
-}
-
-.SeasonGifting .SeasonGiftingLeaderboard {
-  flex-grow: 1
-}
-
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingLeaderboardEmpty {
-  color: #d2d2d2;
-  font-weight: 800;
-  margin: auto 0;
-  padding: 1rem 0;
-  text-align: center
-}
-
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRows {
-  grid-gap: .25rem 1rem;
-  display: grid;
-  gap: .25rem 1rem;
-  grid-auto-flow: column;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-template-rows: repeat(5, auto);
-  list-style: none;
-  margin: 0;
-  padding: .75rem 0 0
-}
-
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow {
-  align-items: center;
-  border: 2px solid transparent;
-  box-sizing: border-box;
-  display: flex;
-  gap: .6rem;
-  min-height: 2.4rem;
-  min-width: 0;
-  padding: .1rem .5rem
-}
-
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow.SeasonGiftingRowTop {
-  background-color: #394980
-}
-
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow.SeasonGiftingRowTop .SeasonGiftingRank {
-  color: #ffce5b
-}
-
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow.SeasonGiftingRowOwn {
-  background-color: rgba(255, 185, 20, .15);
-  border-color: #ffb914
-}
-
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow.SeasonGiftingRowOwn .SeasonGiftingRank {
-  color: #ffce5b
-}
-
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow .SeasonGiftingRank {
-  color: #d2d2d2;
-  flex-shrink: 0;
-  font-weight: 900;
-  min-width: 1.6rem
-}
-
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow .SeasonGiftingPlayer {
-  flex: 1 1;
-  font-weight: 800;
-  min-width: 0
-}
-
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow .SeasonGiftingPlayer .ProfilePreview {
-  font-size: .8rem
-}
-
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow .SeasonGiftingPlayer .ProfilePreview .ProfilePreviewLeft {
-  transform: none
-}
-
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow .SeasonGiftingRowCrown {
-  color: #ffb914;
-  flex-shrink: 0;
-  font-size: 1.1rem
-}
-
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow .SeasonGiftingRowPrize {
-  align-items: center;
-  background: none;
-  border: none;
-  border-radius: 0;
-  color: #fff;
-  cursor: pointer;
-  display: inline-flex;
-  flex-shrink: 0;
-  font-size: 1rem;
-  justify-content: center;
-  margin: 0;
-  min-height: 1.6rem;
-  min-width: 1.6rem;
+  max-height: calc(100dvh - 2rem);
+  overflow-x: hidden;
+  overflow-y: auto;
   padding: 0
 }
 
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow .SeasonGiftingRowPrize.SeasonGiftingRowCrown {
-  color: #ffb914;
-  font-size: 1.1rem
+@media(orientation:portrait)and (max-width:600px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.LobbyPromoPanel {
+    box-sizing: border-box;
+    max-width: none;
+    width: calc(100vw - 2rem)
+  }
 }
 
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow .SeasonGiftingRowPrize:focus-visible,
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow .SeasonGiftingRowPrize:hover {
-  background-color: hsla(0, 0%, 100%, .12)
+@keyframes lobbyPromoIn {
+  0% {
+    opacity: 0;
+    transform: scale(.85)
+  }
 }
 
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow .SeasonGiftingRowCape {
-  flex-shrink: 0;
-  height: 1.25rem;
-  image-rendering: pixelated;
+@keyframes lobbyPromoFloat {
+  50% {
+    translate: 0 -.6rem
+  }
+}
+
+@keyframes lobbyPromoGlint {
+
+  0%,
+  55% {
+    translate: -120% 0
+  }
+
+  to {
+    translate: 220% 0
+  }
+}
+
+.LobbyPromo {
+  --spinningRays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-100 -100 200 200%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%270.15%27 stop-color=%27rgb%28255,146,43%29%27 stop-opacity=%270.35%27/><stop offset=%271%27 stop-color=%27rgb%28255,146,43%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -100.31L15.69 -99.07Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
+  align-items: stretch;
+  display: flex;
+  position: relative;
+  text-align: left;
+  width: min(90vw, 52rem)
+}
+
+.LobbyPromo.LobbyPromo-uncommon {
+  --lobbyPromoTier: #4ad98a
+}
+
+.LobbyPromo.LobbyPromo-rare {
+  --lobbyPromoTier: #82b3f5
+}
+
+.LobbyPromo.LobbyPromo-epic {
+  --lobbyPromoTier: #cd9cea
+}
+
+.LobbyPromo.LobbyPromo-legendary {
+  --lobbyPromoTier: #ffce5b
+}
+
+.LobbyPromo.LobbyPromo-mythic {
+  --lobbyPromoTier: #f38ab6
+}
+
+.LobbyPromo.LobbyPromo-ultra {
+  --lobbyPromoTier: #f18383
+}
+
+.LobbyPromo .LobbyPromoExit {
+  position: absolute;
+  right: .5rem;
+  top: .5rem;
+  z-index: 2
+}
+
+.LobbyPromo .LobbyPromoArt {
+  align-items: flex-end;
+  background: radial-gradient(ellipse 70% 55% at 50% 100%, rgba(255, 146, 43, .75) 0, rgba(231, 49, 49, .45) 45%, transparent 75%), radial-gradient(circle at 50% 40%, #450f0f 0, #111626 75%);
+  contain: layout paint;
+  display: flex;
+  flex: 0 0 45%;
+  justify-content: center;
+  min-height: 22rem;
+  overflow: hidden;
+  position: relative
+}
+
+@keyframes spinningRays {
+  to {
+    rotate: 1turn
+  }
+}
+
+.LobbyPromo .LobbyPromoGlow {
+  aspect-ratio: 1;
+  background: var(--spinningRays) center/100% 100%;
+  left: 50%;
+  position: absolute;
+  top: 45%;
+  translate: -50% -50%;
+  width: 150%
+}
+
+@media(prefers-reduced-motion:no-preference)and (pointer:fine) {
+  .LobbyPromo .LobbyPromoGlow {
+    animation-duration: 40s;
+    animation-iteration-count: infinite;
+    animation-name: spinningRays;
+    animation-timing-function: linear
+  }
+}
+
+.LobbyPromo .LobbyPromoFigure {
+  filter: drop-shadow(0 0 .8rem rgba(255, 146, 43, .7));
+  height: 19rem;
+  margin-bottom: 1.25rem;
+  max-width: 90%;
   object-fit: contain;
-  width: 1.25rem
+  pointer-events: none;
+  position: relative;
+  -webkit-user-select: none;
+  user-select: none
 }
 
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingOwnRow {
-  margin-top: auto;
-  min-height: 2.5rem
+@media(prefers-reduced-motion:no-preference) {
+  .LobbyPromo .LobbyPromoFigure {
+    animation: lobbyPromoFloat 3s ease-in-out infinite
+  }
 }
 
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingOwnRow.SeasonGiftingOwnRowPinned {
-  background-color: #2e3a66;
-  background-image: linear-gradient(rgba(255, 185, 20, .15), rgba(255, 185, 20, .15));
-  bottom: 0;
-  position: sticky;
-  z-index: 2
+.LobbyPromo .LobbyPromoInfo {
+  align-items: flex-start;
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  gap: .75rem;
+  justify-content: center;
+  padding: 2rem 2rem 2rem 1.75rem
 }
 
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingAround,
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingAroundRows {
-  display: contents
+.LobbyPromo .LobbyPromoTier {
+  font-size: 1.4rem
 }
 
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingAroundGap {
-  align-self: center;
-  color: #d2d2d2;
-  font-size: .85rem;
+.LobbyPromo .LobbyPromoName {
+  color: #fff;
+  font-size: 4rem;
   line-height: 1;
-  margin-top: auto
+  margin: 0;
+  text-shadow: -2px -2px 0 #171d33, -2px -1px 0 #171d33, -2px 0 0 #171d33, -2px 1px 0 #171d33, -2px 2px 0 #171d33, -1px -2px 0 #171d33, -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, -1px 2px 0 #171d33, 0 -2px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 0 2px 0 #171d33, 1px -2px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33, 1px 2px 0 #171d33, 2px -2px 0 #171d33, 2px -1px 0 #171d33, 2px 0 0 #171d33, 2px 1px 0 #171d33, 2px 2px 0 #171d33
 }
 
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingAroundRows>.SeasonGiftingRow+.SeasonGiftingRow {
-  margin-top: -.35rem
+.LobbyPromo .LobbyPromoName .svg-inline--fa,
+.LobbyPromo .LobbyPromoName.svg-inline--fa {
+  paint-order: stroke fill
 }
 
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingAroundRows.SeasonGiftingAroundRowsFirst>.SeasonGiftingRow:first-child {
-  margin-top: auto
+.LobbyPromo .LobbyPromoName .svg-inline--fa path:only-of-type,
+.LobbyPromo .LobbyPromoName.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 4px;
+  stroke-linejoin: round
 }
 
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingAroundPinned .SeasonGiftingRowOwn {
-  background-color: #2e3a66;
-  background-image: linear-gradient(rgba(255, 185, 20, .15), rgba(255, 185, 20, .15));
-  bottom: 0;
-  position: sticky;
-  z-index: 2
+.LobbyPromo .LobbyPromoPerks {
+  justify-content: flex-start
 }
 
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRowGems {
-  flex-shrink: 0;
-  font-size: .85rem
+.LobbyPromo .LobbyPromoBuy {
+  align-self: stretch;
+  margin-top: .5rem
 }
 
-.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRowGemsHidden {
-  color: #d2d2d2;
-  flex-shrink: 0
+.LobbyPromo .LobbyPromoBuy .GoldButton {
+  font-size: max(1.9rem, 18px);
+  min-height: max(3.75rem, 52px)
 }
 
-@media(max-width:700px)and (orientation:portrait) {
-  .SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRows {
-    grid-auto-flow: row;
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: none
+.LobbyPromo .LobbyPromoBuy .GoldButton .ButtonClip {
+  overflow: hidden;
+  position: relative
+}
+
+@media(prefers-reduced-motion:no-preference) {
+  .LobbyPromo .LobbyPromoBuy .GoldButton .ButtonClip:after {
+    animation: lobbyPromoGlint 3s ease-in-out infinite;
+    background: linear-gradient(100deg, transparent, rgba(255, 248, 232, .6) 50%, transparent);
+    content: "";
+    inset: 0;
+    pointer-events: none;
+    position: absolute;
+    width: 40%
+  }
+}
+
+.LobbyPromo .LobbyPromoBuy .ButtonBody {
+  align-items: center;
+  display: flex;
+  gap: .75rem;
+  justify-content: center;
+  white-space: nowrap
+}
+
+.LobbyPromo .LobbyPromoOwned {
+  align-items: center;
+  color: #4ad98a;
+  display: inline-flex;
+  font-size: 1.6rem;
+  font-weight: 800;
+  gap: .5rem;
+  margin-top: .5rem
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .LobbyPromo {
+    flex-direction: column;
+    text-align: center;
+    width: 100%
+  }
+
+  .LobbyPromo .LobbyPromoArt {
+    flex-basis: auto;
+    height: min(38vh, 20rem);
+    min-height: 0
+  }
+
+  .LobbyPromo .LobbyPromoFigure {
+    height: 85%;
+    margin-bottom: .75rem
+  }
+
+  .LobbyPromo .LobbyPromoInfo {
+    align-items: center;
+    gap: .6rem;
+    padding: 1.25rem 1.25rem 1.5rem
+  }
+
+  .LobbyPromo .LobbyPromoName {
+    font-size: 3.2rem
+  }
+
+  .LobbyPromo .LobbyPromoPerks {
+    justify-content: center
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .LobbyPromo {
+    width: min(92vw, 52rem)
+  }
+
+  .LobbyPromo .LobbyPromoArt {
+    height: calc(100dvh - 3rem);
+    max-height: 22rem;
+    min-height: 0
+  }
+
+  .LobbyPromo .LobbyPromoFigure {
+    height: 82%;
+    margin-bottom: .75rem
+  }
+
+  .LobbyPromo .LobbyPromoInfo {
+    gap: .45rem;
+    padding: 1rem 1.25rem
+  }
+
+  .LobbyPromo .LobbyPromoName {
+    font-size: 3rem
+  }
+
+  .LobbyPromo .LobbyPromoBuy {
+    margin-top: .25rem
   }
 }

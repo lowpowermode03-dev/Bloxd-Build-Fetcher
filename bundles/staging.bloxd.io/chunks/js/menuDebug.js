@@ -1,155 +1,155 @@
 export const id = 56;
 export const ids = [56];
 export const modules = {
-  7689: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      startMenuDebug: () => CE
+  7619: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      startMenuDebug: () => Zk
     });
-    var uE = XE(33),
-      OE = XE(2630),
-      pE = XE(1726),
-      lE = XE(1401),
-      UE = XE(1394),
-      DE = XE(7693);
+    var Qk = Gk(27),
+      hk = Gk(2579),
+      ck = Gk(1612),
+      xk = Gk(1307),
+      Hk = Gk(1298),
+      Jk = Gk(7625);
 
-    function qE(EE, mE) {
+    function dk(kk, mk) {
       try {
-        return EE()
+        return kk()
       } catch {
-        return mE
+        return mk
       }
     }
 
-    function CE() {
-      let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
-      const mE = EE.document,
-        XE = (0, DE.c)({
-          log: EE => {
-            (0, pE.f)("menu", EE)
+    function Zk() {
+      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
+      const mk = kk.document,
+        Gk = (0, Jk.b)({
+          log: kk => {
+            (0, ck.m)("menu", kk)
           },
-          now: () => EE.performance.now(),
+          now: () => kk.performance.now(),
           page: () => ({
-            locked: null !== mE.pointerLockElement,
-            hidden: "hidden" === mE.visibilityState,
-            focused: mE.hasFocus()
+            locked: null !== mk.pointerLockElement,
+            hidden: "hidden" === mk.visibilityState,
+            focused: mk.hasFocus()
           }),
-          chestOpen: () => qE((() => null !== OE.gameBridge.latest("inventory").chest), !1),
-          alive: () => qE((() => OE.gameBridge.latest("localPlayerAlive")), !0),
-          everythingMenu: () => (0, DE.g)(UE.f.stack()),
-          inGameMenu: () => (0, lE.u)(UE.f.stack()),
-          defer: EE => {
-            queueMicrotask(EE)
+          chestOpen: () => dk((() => null !== hk.gameBridge.latest("inventory").chest), !1),
+          alive: () => dk((() => hk.gameBridge.latest("localPlayerAlive")), !0),
+          everythingMenu: () => (0, Jk.c)(Hk.f.stack()),
+          inGameMenu: () => (0, xk.p)(Hk.f.stack()),
+          defer: kk => {
+            queueMicrotask(kk)
           }
         });
-      return EE.addEventListener("keydown", (EE => {
-        const mE = EE.repeat ? null : (0, DE.j)(EE);
-        null !== mE && XE.signal(mE)
+      return kk.addEventListener("keydown", (kk => {
+        const mk = kk.repeat ? null : (0, Jk.d)(kk);
+        null !== mk && Gk.signal(mk)
       }), {
         capture: !0,
         passive: !0
-      }), EE.addEventListener("pointerdown", (() => {
-        XE.signal(null === mE.pointerLockElement ? "click" : "playClick")
+      }), kk.addEventListener("pointerdown", (() => {
+        Gk.signal(null === mk.pointerLockElement ? "click" : "playClick")
       }), {
         capture: !0,
         passive: !0
-      }), EE.addEventListener("blur", (() => {
-        XE.signal("blur")
-      })), mE.addEventListener("pointerlockchange", (() => {
-        null === mE.pointerLockElement && XE.signal("lockLost")
-      })), mE.addEventListener("fullscreenchange", (() => {
-        null === mE.fullscreenElement && XE.signal("fullscreenExit")
-      })), mE.addEventListener("visibilitychange", (() => {
-        "hidden" === mE.visibilityState && XE.signal("hidden")
-      })), uE.n.subscribe("appManagerUpdated|menuStack", (EE => {
-        XE.everythingMenuChanged((0, DE.g)(EE)), XE.inGameMenuChanged((0, lE.u)(EE))
-      })), OE.gameBridge.subscribe("chestToggled", (EE => {
-        XE.chestToggled(EE)
-      })), OE.gameBridge.subscribe("localPlayerAliveSet", (EE => {
-        EE || XE.signal("death")
-      })), XE
+      }), kk.addEventListener("blur", (() => {
+        Gk.signal("blur")
+      })), mk.addEventListener("pointerlockchange", (() => {
+        null === mk.pointerLockElement && Gk.signal("lockLost")
+      })), mk.addEventListener("fullscreenchange", (() => {
+        null === mk.fullscreenElement && Gk.signal("fullscreenExit")
+      })), mk.addEventListener("visibilitychange", (() => {
+        "hidden" === mk.visibilityState && Gk.signal("hidden")
+      })), Qk.l.subscribe("appManagerUpdated|menuStack", (kk => {
+        Gk.everythingMenuChanged((0, Jk.c)(kk)), Gk.inGameMenuChanged((0, xk.p)(kk))
+      })), hk.gameBridge.subscribe("chestToggled", (kk => {
+        Gk.chestToggled(kk)
+      })), hk.gameBridge.subscribe("localPlayerAliveSet", (kk => {
+        kk || Gk.signal("death")
+      })), Gk
     }
   },
-  7693: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => cE,
-      g: () => qE,
-      j: () => LE
+  7625: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => Mk,
+      c: () => dk,
+      d: () => nk
     });
-    var uE = XE(2394),
-      OE = XE(1401);
-    const pE = 300,
-      lE = 2e3,
-      UE = 500,
-      DE = 40;
+    var Qk = Gk(2308),
+      hk = Gk(1307);
+    const ck = 300,
+      xk = 2e3,
+      Hk = 500,
+      Jk = 40;
 
-    function qE(EE) {
-      const mE = EE.findLast((EE => "dialog" !== EE.kind));
-      return void 0 === mE ? null : (0, OE.t)(mE)
+    function dk(kk) {
+      const mk = kk.findLast((kk => "dialog" !== kk.kind));
+      return void 0 === mk ? null : (0, hk.o)(mk)
     }
 
-    function CE(EE) {
-      const mE = (null !== EE && void 0 !== EE ? EE : "").trim().replace(/[\s=,:]+/g, ".").slice(0, DE);
-      return "" === mE ? "-" : mE
+    function Zk(kk) {
+      const mk = (null !== kk && void 0 !== kk ? kk : "").trim().replace(/[\s=,:]+/g, ".").slice(0, Jk);
+      return "" === mk ? "-" : mk
     }
 
-    function IE(EE) {
-      return EE ? "1" : "0"
+    function jk(kk) {
+      return kk ? "1" : "0"
     }
 
-    function cE(EE) {
-      const mE = new Map;
-      let XE = 0,
-        uE = EE.everythingMenu(),
-        OE = EE.inGameMenu(),
-        DE = "inventory" === OE && EE.chestOpen(),
-        qE = null,
-        cE = !1;
-      const LE = uE => {
-        EE.defer((() => {
-          (mE => {
-            if (!cE) {
-              if (XE === pE) return cE = !0, void EE.log(`menu line cap reached: ${pE} lines logged this page load`);
-              XE++, EE.log(mE)
+    function Mk(kk) {
+      const mk = new Map;
+      let Gk = 0,
+        Qk = kk.everythingMenu(),
+        hk = kk.inGameMenu(),
+        Jk = "inventory" === hk && kk.chestOpen(),
+        dk = null,
+        Mk = !1;
+      const nk = Qk => {
+        kk.defer((() => {
+          (mk => {
+            if (!Mk) {
+              if (Gk === ck) return Mk = !0, void kk.log(`menu line cap reached: ${ck} lines logged this page load`);
+              Gk++, kk.log(mk)
             }
-          })(`${uE} ${function(EE,mE){const XE=[...EE].filter((EE=>{let[,XE]=EE;return mE-XE<=lE})).sort(((EE,mE)=>mE[1]-EE[1])).map((EE=>{let[XE,uE]=EE;return`
+          })(`${Qk} ${function(kk,mk){const Gk=[...kk].filter((kk=>{let[,Gk]=kk;return mk-Gk<=xk})).sort(((kk,mk)=>mk[1]-kk[1])).map((kk=>{let[Gk,Qk]=kk;return`
             $ {
-              XE
+              Gk
             }: $ {
-              Math.max(0, Math.round(mE - uE))
+              Math.max(0, Math.round(mk - Qk))
             }
-            `}));return XE.length>0?`
+            `}));return Gk.length>0?`
             recent = $ {
-              XE.join(",")
+              Gk.join(",")
             }
-            `:"via=programmatic"}(mE,EE.now())} ${(()=>{const mE=EE.page();return`locked=${IE(mE.locked)} hidden=${IE(mE.hidden)} focus=${IE(mE.focused)}`})()}`)
+            `:"via=programmatic"}(mk,kk.now())} ${(()=>{const mk=kk.page();return`locked=${jk(mk.locked)} hidden=${jk(mk.hidden)} focus=${jk(mk.focused)}`})()}`)
         }))
       };
       return {
-        signal: XE => {
-          mE.set(XE, EE.now())
+        signal: Gk => {
+          mk.set(Gk, kk.now())
         },
-        everythingMenuChanged: EE => {
-          const mE = uE;
-          uE = EE, null === mE && null !== EE ? LE(`menu open name=${CE(EE)}`) : null !== mE && null === EE && LE(`menu close name=${CE(mE)}`)
+        everythingMenuChanged: kk => {
+          const mk = Qk;
+          Qk = kk, null === mk && null !== kk ? nk(`menu open name=${Zk(kk)}`) : null !== mk && null === kk && nk(`menu close name=${Zk(mk)}`)
         },
-        inGameMenuChanged: mE => {
-          const XE = OE;
-          if (OE = mE, "inventory" === mE) return void(DE = EE.chestOpen() || null !== qE && EE.now() - qE <= UE);
-          const uE = "inventory" === XE && (DE || EE.chestOpen());
-          DE = !1, uE && LE(`chest close to=${CE(mE)} menu=${CE(EE.everythingMenu())} alive=${IE(EE.alive())}`)
+        inGameMenuChanged: mk => {
+          const Gk = hk;
+          if (hk = mk, "inventory" === mk) return void(Jk = kk.chestOpen() || null !== dk && kk.now() - dk <= Hk);
+          const Qk = "inventory" === Gk && (Jk || kk.chestOpen());
+          Jk = !1, Qk && nk(`chest close to=${Zk(mk)} menu=${Zk(kk.everythingMenu())} alive=${jk(kk.alive())}`)
         },
-        chestToggled: XE => {
-          if (!XE) return void mE.set("serverClose", EE.now());
-          qE = EE.now();
-          LE(`chest open again=${IE("inventory"===OE)}`)
+        chestToggled: Gk => {
+          if (!Gk) return void mk.set("serverClose", kk.now());
+          dk = kk.now();
+          nk(`chest open again=${jk("inventory"===hk)}`)
         }
       }
     }
 
-    function LE(EE) {
-      return "Escape" === EE.key ? "escape" : (0, uE.f)(EE.target) ? null : "Tab" === EE.key ? "tab" : "key"
+    function nk(kk) {
+      return "Escape" === kk.key ? "escape" : (0, Qk.f)(kk.target) ? null : "Tab" === kk.key ? "tab" : "key"
     }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

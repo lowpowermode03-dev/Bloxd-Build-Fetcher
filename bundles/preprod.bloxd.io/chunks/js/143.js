@@ -1,672 +1,469 @@
 export const id = 143;
 export const ids = [143];
 export const modules = {
-  9938: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      default: () => GE
+  42350: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => Uk,
+      g: () => lk,
+      i: () => nk,
+      j: () => qk,
+      l: () => Mk,
+      o: () => pk,
+      q: () => gk
     });
-    var uE = XE(86),
-      OE = XE(2714),
-      pE = XE(9945),
-      lE = XE(9950),
-      UE = XE(9956),
-      DE = XE(9958),
-      qE = XE(7593),
-      CE = XE(1530),
-      IE = XE(1897),
-      cE = XE(2001),
-      LE = XE(9963),
-      ME = XE(1991),
-      eE = XE(9908),
-      AE = XE(1441),
-      PE = XE(9966),
-      oE = XE(4216),
-      JE = XE(9968),
-      TE = XE(9977),
-      yE = XE(4904),
-      bE = XE(1392),
-      HE = XE.n(bE),
-      hE = XE(2742),
-      jE = XE(4998),
-      zE = XE(5026),
-      QE = XE(5295),
-      SE = XE(1412);
+    var Qk = Gk(39111),
+      hk = Gk(4287),
+      ck = Gk(4290),
+      xk = Gk(12767),
+      Hk = Gk(1905),
+      Jk = Gk(6615),
+      dk = Gk(68),
+      Zk = Gk(87),
+      jk = Gk(1322);
 
-    function iE(EE) {
-      var mE, XE, OE;
-      let {
-        plans: pE,
-        loadingLevels: lE = hE.C,
-        actionLabel: UE,
-        busy: DE,
-        notice: qE,
-        analyticsClick: CE,
-        quiet: IE = !1,
-        startOnLargest: cE = !1,
-        onChoose: LE
-      } = EE;
-      const eE = IE ? ME.f : ME.o,
-        [AE, PE] = (0, uE.useState)(null),
-        oE = null !== (mE = null !== (XE = null === pE || void 0 === pE ? void 0 : pE.find((EE => EE.cores === AE))) && void 0 !== XE ? XE : cE ? null === pE || void 0 === pE ? void 0 : pE.at(-1) : null === pE || void 0 === pE ? void 0 : pE[0]) && void 0 !== mE ? mE : null,
-        JE = null === oE ? "\u2026" : (0, jE.g)(oE.pkg),
-        TE = null !== (OE = null === pE || void 0 === pE ? void 0 : pE.map((EE => ({
-          cores: EE.cores,
-          price: (0, jE.g)(EE.pkg)
-        })))) && void 0 !== OE ? OE : lE.map((EE => ({
-          cores: EE,
-          price: null
-        })));
-      return (0, SE.jsxs)(SE.Fragment, {
-        children: [(0, SE.jsx)("div", {
-          className: "MemberCorePlans",
-          children: TE.map((EE => {
-            let {
-              cores: mE,
-              price: XE
-            } = EE;
-            return (0, SE.jsx)(sE, {
-              cores: mE,
-              price: XE,
-              picked: mE === (null === oE || void 0 === oE ? void 0 : oE.cores),
-              disabled: null === pE || DE,
-              onPick: PE
-            }, mE)
-          }))
-        }), (0, SE.jsx)(eE, {
-          className: "MemberCoresButton MemberCorePlanAction",
-          disabled: null === oE,
-          loading: DE,
-          onClick: () => {
-            LE(oE)
-          },
-          analyticsClick: CE,
-          children: (0, SE.jsx)(QE.b, {
-            label: UE(JE),
-            price: JE
-          })
-        }), (0, SE.jsx)(zE.e, {
-          notice: qE,
-          className: "SmallTextBold MemberCorePlansNotice"
-        })]
+    function Mk() {
+      var kk;
+      return (0, Hk.k)(hk.f, (0, hk.D)()), (0, jk.jsx)(jk.Fragment, {
+        children: null === (kk = (0, hk.D)()) || void 0 === kk ? void 0 : kk.content
       })
     }
-    const sE = (0, uE.memo)((function(EE) {
+
+    function nk(kk) {
+      var mk;
       let {
-        cores: mE,
-        price: XE,
-        picked: uE,
-        disabled: OE,
-        onPick: pE
-      } = EE;
-      const {
-        t: lE
-      } = (0, CE.F)(), UE = null === XE ? null : {
-        price: XE,
-        label: lE("store:pricePerMonth", {
-          price: XE
-        })
-      };
-      return (0, SE.jsxs)("button", {
-        type: "button",
-        className: HE()("MemberCorePlan", {
-          Selected: uE
-        }),
-        "aria-pressed": uE,
-        "aria-label": null === UE ? (0, hE.I)(mE) : `${(0,hE.I)(mE)}, ${UE.label}`,
-        disabled: OE,
-        onClick: () => {
-          pE(mE)
+        show: Gk
+      } = kk;
+      (0, Hk.k)(hk.f, (0, hk.D)());
+      const Jk = null === (mk = (0, hk.D)()) || void 0 === mk ? void 0 : mk.menu;
+      return (0, dk.useEffect)((() => {
+        var kk;
+        Gk || (null === Jk || void 0 === Jk || null === (kk = Jk.onClose) || void 0 === kk || kk.call(Jk), (0, ck.p)())
+      }), [Gk, Jk]), (0, dk.useEffect)((() => Gk ? (0, xk.g)(ck.y, ck.e) : void 0), [Gk]), (0, jk.jsx)(Qk.d, {
+        showing: Gk,
+        globallyUniqueKey: "clientGameMenu",
+        children: null === Jk || void 0 === Jk ? void 0 : Jk.content
+      })
+    }
+    const ek = new Map;
+
+    function Xk(kk) {
+      let mk = ek.get(kk);
+      return mk || (mk = new Jk.e, ek.set(kk, mk)), mk
+    }
+
+    function Uk(kk) {
+      let {
+        placement: mk = "bottom"
+      } = kk;
+      const Gk = (0, dk.useRef)(null);
+      return (0, dk.useLayoutEffect)((() => Xk(mk).claim(Gk.current)), [mk]), (0, jk.jsx)("div", {
+        ref: Gk,
+        id: `clientGameHud-${mk}`,
+        style: {
+          display: "contents"
+        }
+      })
+    }
+
+    function gk(kk) {
+      return (0, Jk.i)(Xk(kk))
+    }
+
+    function lk(kk) {
+      let {
+        children: mk,
+        placement: Gk = "bottom"
+      } = kk;
+      const Qk = gk(Gk);
+      return Qk ? (0, Zk.createPortal)(mk, Qk) : null
+    }
+    const pk = new Jk.e;
+
+    function qk() {
+      const kk = (0, Jk.i)(pk);
+      return (0, jk.jsx)("div", {
+        className: "ClientGameTopCentre",
+        style: null === kk ? void 0 : {
+          "--top-hud-floor": `${kk}px`
         },
-        children: [(0, SE.jsx)(oE.b, {
-          amount: mE,
-          className: "MemberCorePlanCount"
-        }), (0, SE.jsxs)("span", {
-          className: "MemberCorePlanPrice",
-          children: [null === UE && "\u2026", null !== UE && (0, SE.jsx)(QE.b, {
-            ...UE
-          })]
-        })]
-      })
-    }));
-
-    function RE(EE) {
-      let {
-        retry: mE
-      } = EE;
-      return (0, SE.jsx)("section", {
-        className: "MemberCoresSection",
-        children: (0, SE.jsx)(zE.i, {
-          messageKey: "memberCores:plansLoadFailed",
-          retry: mE,
-          unwrapped: !0,
-          noticeClassName: "MemberCoresError",
-          buttonClassName: "MemberCoresButton MemberCorePlansRetry"
+        children: (0, jk.jsx)(Uk, {
+          placement: "topCentre"
         })
-      })
-    }
-
-    function BE(EE) {
-      let {
-        noneSold: mE
-      } = EE;
-      const {
-        t: XE
-      } = (0, CE.F)(), {
-        plans: uE,
-        loadFailed: OE,
-        retry: pE,
-        purchaseUnderWay: lE,
-        notice: DE,
-        subscribePlan: qE
-      } = (0, UE.e)(yE.b);
-      return OE ? (0, SE.jsx)(RE, {
-        retry: pE
-      }) : 0 === (null === uE || void 0 === uE ? void 0 : uE.length) ? mE : (0, SE.jsxs)("section", {
-        className: "MemberCoresSection",
-        children: [(0, SE.jsx)("div", {
-          className: "MemberCoresNote",
-          children: XE("memberCores:getNote")
-        }), (0, SE.jsx)(iE, {
-          plans: uE,
-          actionLabel: EE => XE("payments:subscribe", {
-            price: EE
-          }),
-          busy: lE,
-          notice: DE,
-          analyticsClick: {
-            id: "store.buy",
-            value: "memberCores"
-          },
-          onChoose: EE => {
-            qE(EE, "memberCores")
-          }
-        })]
-      })
-    }
-    var fE = XE(1850),
-      KE = XE(2936);
-    const gE = {
-      year: "numeric",
-      month: "short",
-      day: "numeric"
-    };
-
-    function WE(EE) {
-      let {
-        management: mE,
-        renewalMoves: XE,
-        ownedCores: OE,
-        delegatedCores: pE
-      } = EE;
-      const {
-        t: DE,
-        selectedLanguage: qE
-      } = (0, CE.F)(), [IE, cE] = (0, uE.useState)(!1), {
-        plans: LE,
-        loadFailed: ME,
-        retry: eE
-      } = (0, UE.e)(yE.b), {
-        subscription: AE,
-        levels: PE,
-        movingTo: oE
-      } = XE, {
-        busy: JE,
-        change: TE
-      } = mE, bE = (0, CE.e)(qE.code, "memberCores:movingTo", AE.info.currentPeriodEnd, gE), HE = null === LE ? null : (0, lE.h)(LE, PE), zE = PE.every((EE => EE < OE));
-      return (0, SE.jsxs)("section", {
-        className: "MemberCoresSection",
-        children: [null !== oE && (0, SE.jsxs)("div", {
-          className: "MemberCoresNote",
-          children: [DE("memberCores:movingTo", {
-            cores: (0, hE.I)(oE),
-            date: bE
-          }), AE.actions.cancelChangeAtRenewal && (0, SE.jsxs)(SE.Fragment, {
-            children: [" ", (0, SE.jsx)(KE.e, {
-              disabled: JE,
-              analyticsClick: {
-                id: "store.member_cores_renewal",
-                value: "keep"
-              },
-              onClick: () => {
-                TE({
-                  changeAtRenewalTo: null
-                })
-              },
-              children: DE("memberCores:keepPlan", {
-                cores: (0, hE.I)(OE)
-              })
-            })]
-          })]
-        }), !IE && PE.length > 0 && 0 !== (null === HE || void 0 === HE ? void 0 : HE.length) && (0, SE.jsx)(KE.e, {
-          className: "MemberCoresRenewalLink",
-          disabled: JE,
-          onClick: () => {
-            cE(!0)
-          },
-          children: zE ? DE("memberCores:moveDown") : DE("memberCores:changeAtRenewal", {
-            date: bE
-          })
-        }), IE && ME && (0, SE.jsx)(RE, {
-          retry: eE
-        }), IE && !ME && (0, SE.jsx)(iE, {
-          plans: HE,
-          loadingLevels: PE,
-          actionLabel: () => DE("memberCores:moveOn", {
-            date: bE
-          }),
-          busy: JE,
-          notice: null,
-          analyticsClick: {
-            id: "store.member_cores_renewal",
-            value: "move"
-          },
-          quiet: !0,
-          startOnLargest: !0,
-          onChoose: EE => {
-            TE({
-              changeAtRenewalTo: EE.pkg.productId
-            }, (() => async function(EE, mE, XE, uE) {
-              const OE = (0, hE.I)(EE.cores),
-                pE = (0, hE.I)(mE),
-                lE = XE > EE.cores;
-              return !0 === await fE.NotificationProvider.showPromptPopup({
-                title: "memberCores:moveTitle",
-                subtitle: lE ? "memberCores:moveEnds" : "memberCores:moveKeeps",
-                textOpts: {
-                  title: {
-                    cores: OE,
-                    date: uE
-                  },
-                  subtitle: {
-                    owned: pE,
-                    cores: OE,
-                    price: (0, jE.g)(EE.pkg)
-                  },
-                  confirmText: {
-                    cores: OE
-                  },
-                  cancelText: {
-                    cores: pE
-                  }
-                },
-                confirmText: "memberCores:moveConfirm",
-                confirmTooltip: "",
-                cancelText: "memberCores:keepPlan",
-                cancelTooltip: "",
-                tone: lE ? "destructive" : "neutral",
-                unlockPointerKey: "memberCoresRenewalMove"
-              }).getResult()
-            }(EE, OE, pE, bE))).then((EE => {
-              cE(EE)
-            }))
-          }
-        })]
-      })
-    }
-    var xE = XE(4792);
-
-    function NE(EE) {
-      let {
-        upgrading: mE
-      } = EE;
-      const {
-        t: XE
-      } = (0, CE.F)(), {
-        plans: uE,
-        loadFailed: OE,
-        retry: pE,
-        purchaseUnderWay: DE,
-        notice: qE,
-        changePlan: IE
-      } = (0, UE.e)(yE.b), cE = null === uE ? null : (0, lE.h)(uE, mE.levels);
-      return OE ? (0, SE.jsx)(RE, {
-        retry: pE
-      }) : 0 === (null === cE || void 0 === cE ? void 0 : cE.length) ? null : (0, SE.jsx)("section", {
-        className: "MemberCoresSection",
-        children: (0, SE.jsx)(iE, {
-          plans: cE,
-          loadingLevels: mE.levels,
-          actionLabel: EE => XE("payments:upgrade", {
-            price: EE
-          }),
-          busy: DE,
-          notice: qE,
-          analyticsClick: {
-            id: "store.buy",
-            value: "memberCores_upgrade"
-          },
-          onChoose: EE => {
-            IE(mE, EE, "memberCores").then((EE => {
-              "failed" === (null === EE || void 0 === EE ? void 0 : EE.kind) && EE.errorKey === xE.p && mE.reload()
-            }))
-          }
-        })
-      })
-    }
-    var FE = XE(5605);
-
-    function wE(EE) {
-      var mE;
-      let {
-        whereToLook: XE
-      } = EE;
-      const {
-        t: uE
-      } = (0, CE.F)(), OE = null !== (mE = (0, JE.f)()) && void 0 !== mE ? mE : [];
-      return 0 !== OE.length || XE ? (0, SE.jsxs)("section", {
-        className: "MemberCoresSection",
-        children: [0 === OE.length && (0, SE.jsx)("div", {
-          className: "MemberCoresNote",
-          children: uE("memberCores:emptyNote")
-        }), OE.length > 0 && (0, SE.jsxs)(SE.Fragment, {
-          children: [(0, SE.jsx)("h2", {
-            className: "MemberCoresSectionTitle",
-            children: uE("memberCores:storePitch")
-          }), (0, SE.jsx)(PE.b, {
-            games: OE,
-            layout: "page",
-            analyticsValue: "page_game"
-          })]
-        })]
-      }) : null
-    }
-
-    function GE() {
-      var EE, mE;
-      const {
-        t: XE
-      } = (0, CE.F)(), {
-        isUserContextUpdating: PE
-      } = (0, AE.d)(), {
-        data: JE,
-        failed: yE
-      } = (0, pE.j)(), bE = (0, DE.f)(lE.m, !0), HE = (0, UE.m)(bE), hE = (0, UE.i)(bE), jE = (0, FE.e)(), zE = (0, eE.b)(null !== (EE = null === jE || void 0 === jE ? void 0 : jE.gamePath) && void 0 !== EE ? EE : null), [QE, iE] = (0, uE.useState)(!1), sE = null !== (mE = null === JE || void 0 === JE ? void 0 : JE.active) && void 0 !== mE ? mE : [], RE = bE.loaded && null === bE.subscription, fE = (0, OE.useMemberCorePlansSold)(), KE = (0, pE.i)(JE, bE), gE = null === JE && (!yE || PE), xE = null !== JE && 0 === JE.ownedCores && 0 === sE.length, GE = null !== jE && null !== JE && JE.freeCores >= jE.cores, vE = (0, SE.jsx)("div", {
-        className: "MemberCoresPageMessage",
-        children: (0, SE.jsx)("div", {
-          className: "MemberCoresPageMessageText",
-          children: XE("memberCores:noCores")
-        })
-      });
-      return (0, SE.jsxs)("div", {
-        className: "MemberCoresPage",
-        children: [(0, SE.jsx)("div", {
-          className: "MemberCoresPageBackground",
-          children: (0, SE.jsx)("div", {
-            className: "MemberCoresPageBackgroundTexture",
-            style: {
-              backgroundImage: `url(${qE})`
-            }
-          })
-        }), (0, SE.jsx)("div", {
-          className: "MemberCoresPageHeader",
-          children: (0, SE.jsx)(ME.d, {
-            onClick: zE,
-            children: null === jE ? XE("general:back") : XE("memberCores:backToGame", {
-              game: jE.gameName
-            })
-          })
-        }), (0, SE.jsxs)("div", {
-          className: "MemberCoresPageBody",
-          children: [(0, SE.jsx)("h1", {
-            className: "MemberCoresPageTitle FullyFancyText",
-            children: XE("memberCores:title")
-          }), gE && (0, SE.jsx)("div", {
-            className: "MemberCoresPageMessage",
-            children: (0, SE.jsx)(cE.b, {})
-          }), null === JE && !gE && (0, SE.jsxs)("div", {
-            className: "MemberCoresPageMessage",
-            children: [(0, SE.jsx)(IE.d, {
-              name: "face-dizzy"
-            }), (0, SE.jsx)("div", {
-              className: "MemberCoresPageMessageText",
-              children: XE("memberCores:loadFailed")
-            }), (0, SE.jsx)(ME.f, {
-              className: "MemberCoresButton",
-              loading: QE,
-              onClick: () => {
-                iE(!0), pE.e.refresh().finally((() => {
-                  iE(!1)
-                }))
-              },
-              children: XE("general:tryAgain")
-            })]
-          }), null !== JE && (0, SE.jsxs)(SE.Fragment, {
-            children: [(JE.ownedCores > 0 || null !== bE.subscription || bE.loadFailed) && (0, SE.jsxs)("section", {
-              className: "MemberCoresSummary",
-              children: [JE.ownedCores > 0 && (0, SE.jsxs)("div", {
-                className: "MemberCoresCount",
-                children: [(0, SE.jsx)(oE.b, {
-                  amount: JE.freeCores,
-                  className: "MemberCoresCountFree"
-                }), XE(1 === JE.ownedCores ? "memberCores:freeOf_one" : "memberCores:freeOf_other", {
-                  owned: String(JE.ownedCores)
-                })]
-              }), (0, SE.jsx)(LE.e, {
-                management: bE,
-                backsMemberships: sE.length > 0
-              })]
-            }), GE && (0, SE.jsxs)("div", {
-              className: "MemberCoresReturn",
-              children: [(0, SE.jsx)(ME.o, {
-                className: "MemberCoresButton MemberCoresReturnToJoin",
-                analyticsClick: {
-                  id: "creator_purchase.back_to_join",
-                  value: jE.sku
-                },
-                onClick: zE,
-                children: XE("memberCores:backToGame", {
-                  game: jE.gameName
-                })
-              }), (0, SE.jsx)("div", {
-                className: "MemberCoresNote",
-                children: XE("memberCores:joinOnReturn", {
-                  membership: jE.membership
-                })
-              })]
-            }), null !== HE && (0, SE.jsx)(NE, {
-              upgrading: HE
-            }), null !== hE && (0, SE.jsx)(WE, {
-              management: bE,
-              renewalMoves: hE,
-              ownedCores: JE.ownedCores,
-              delegatedCores: JE.ownedCores - JE.freeCores
-            }), RE && (0, SE.jsx)(BE, {
-              noneSold: xE ? vE : null
-            }), xE && !RE && vE, sE.length > 0 && (0, SE.jsxs)("section", {
-              className: "MemberCoresSection",
-              children: [(0, SE.jsx)("h2", {
-                className: "MemberCoresSectionTitle",
-                children: XE("memberCores:memberships")
-              }), KE && (0, SE.jsx)("div", {
-                className: "MemberCoresNote",
-                children: XE("memberCores:coresEnded")
-              }), (0, SE.jsx)("div", {
-                className: "MemberCoresList",
-                children: sE.map((EE => (0, SE.jsx)(TE.c, {
-                  delegation: EE
-                }, EE.delegationId)))
-              })]
-            }), (RE && fE || JE.freeCores > 0) && !GE && (0, SE.jsx)(wE, {
-              whereToLook: JE.freeCores > 0
-            })]
-          })]
-        })]
       })
     }
   },
-  7961: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => cE
+  7909: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => Mk
     });
-    var uE = XE(1392),
-      OE = XE.n(uE),
-      pE = XE(1897),
-      lE = XE(2001),
-      UE = XE(5207),
-      DE = XE(848),
-      qE = XE(5154),
-      CE = XE(6553),
-      IE = XE(1412);
+    var Qk = Gk(1291),
+      hk = Gk.n(Qk),
+      ck = Gk(1807),
+      xk = Gk(1922),
+      Hk = Gk(5240),
+      Jk = Gk(822),
+      dk = Gk(5189),
+      Zk = Gk(6507),
+      jk = Gk(1322);
 
-    function cE(EE) {
+    function Mk(kk) {
       let {
-        game: mE
-      } = EE;
-      const XE = (0, DE.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        uE = (0, qE.e)(mE, XE),
-        cE = (0, UE.g)(uE),
-        LE = void 0 !== cE.blurhash;
-      return (0, IE.jsxs)("div", {
+        game: mk
+      } = kk;
+      const Gk = (0, Jk.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Qk = (0, dk.c)(mk, Gk),
+        Mk = (0, Hk.e)(Qk),
+        nk = void 0 !== Mk.blurhash;
+      return (0, jk.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [cE.isLoading && !LE && (0, IE.jsx)(lE.b, {
+        children: [Mk.isLoading && !nk && (0, jk.jsx)(xk.b, {
           loaderType: "Secondary"
-        }), !cE.failed && (null !== cE.src || LE) && (0, IE.jsx)("div", {
-          className: OE()("SchematicImage", CE.k, {
-            SchematicImageFadeIn: cE.fadeIn && !LE
+        }), !Mk.failed && (null !== Mk.src || nk) && (0, jk.jsx)("div", {
+          className: hk()("SchematicImage", Zk.f, {
+            SchematicImageFadeIn: Mk.fadeIn && !nk
           }),
-          style: (0, CE.g)(cE),
-          children: (0, IE.jsx)(CE.d, {
-            image: cE
+          style: (0, Zk.d)(Mk),
+          children: (0, jk.jsx)(Zk.b, {
+            image: Mk
           })
-        }), cE.failed && (0, IE.jsx)("div", {
+        }), Mk.failed && (0, jk.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, IE.jsx)(pE.d, {
+          children: (0, jk.jsx)(ck.c, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  9916: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => UE
+  39111: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => ck
     });
-    var uE = XE(86),
-      OE = XE(2059),
-      pE = XE(2630),
-      lE = XE(1394);
+    var Qk = Gk(6957),
+      hk = Gk(6946);
 
-    function UE() {
-      const EE = (0, OE.w)();
-      (0, uE.useEffect)((() => {
-        pE.gameBridge.send("leaveGame", {
-          reloadPath: null
-        }), lE.f.close({
-          gameState: "landingPage"
-        })
-      }), [EE.key])
+    function ck(kk) {
+      let {
+        children: mk,
+        showing: Gk,
+        globallyUniqueKey: ck,
+        alwaysMountChildren: xk = !1,
+        doGameplayStartStopOnShow: Hk = !0,
+        keepsMovement: Jk = !1
+      } = kk;
+      return (0, hk.e)(!0, Gk, ck, Jk), (0, Qk.b)(Hk, Gk), Gk || xk ? mk : null
     }
   },
-  9908: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => DE
+  7918: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => Hk
     });
-    var uE = XE(780),
-      OE = XE(2050),
-      pE = XE(7050),
-      lE = XE(9916),
-      UE = XE(1441);
+    var Qk = Gk(68),
+      hk = Gk(1291),
+      ck = Gk.n(hk),
+      xk = Gk(1322);
 
-    function DE() {
-      let EE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-      const mE = (0, OE.useNavigatePreserveSearch)(),
-        {
-          userContext: XE
-        } = (0, UE.d)();
-      (0, lE.d)();
-      const DE = () => {
-        const pE = (0, OE.getPreviousLocation)();
-        null !== EE ? mE(pE === EE ? -1 : EE) : null === pE || pE.startsWith("/play") ? mE((0, uE.i)({
-          name: XE.getPlayerName()
-        })) : mE(-1)
-      };
-      return (0, pE.d)(DE), DE
+    function Hk(kk) {
+      let {
+        columns: mk,
+        rows: Gk,
+        getRowKey: hk,
+        renderRow: Hk,
+        className: Jk,
+        style: dk
+      } = kk;
+      return (0, xk.jsxs)("table", {
+        className: ck()("Table", Jk),
+        style: dk,
+        children: [(0, xk.jsx)("thead", {
+          children: (0, xk.jsx)("tr", {
+            children: mk.map((kk => (0, xk.jsx)("th", {
+              children: kk.header
+            }, kk.key)))
+          })
+        }), (0, xk.jsx)("tbody", {
+          children: Gk.map(((kk, mk) => (0, xk.jsx)(Qk.Fragment, {
+            children: Hk(kk, mk)
+          }, hk(kk))))
+        })]
+      })
     }
   },
-  9956: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => LE,
-      i: () => IE,
-      m: () => CE
+  13034: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      A: () => Mk,
+      C: () => Xk,
+      E: () => Pk,
+      I: () => Lk,
+      K: () => ik,
+      N: () => Uk,
+      O: () => Sk,
+      S: () => ek,
+      e: () => Rk,
+      f: () => Ck,
+      j: () => nk,
+      l: () => pk,
+      o: () => qk,
+      s: () => Zk,
+      t: () => Jk,
+      v: () => dk,
+      y: () => jk
     });
-    var uE = XE(86),
-      OE = XE(2742),
-      pE = XE(2714),
-      lE = XE(9950),
-      UE = XE(5285);
+    var Qk = Gk(68),
+      hk = Gk(5009),
+      ck = Gk(4408),
+      xk = Gk(27),
+      Hk = Gk(6603);
+    const Jk = 8,
+      dk = "InGameHeaderContainer",
+      Zk = "TopLeftStack",
+      jk = `.${dk}, .${Zk}`,
+      Mk = "TopRightElements",
+      nk = "--InGameHeaderRowsHeight";
 
-    function DE(EE) {
-      return null !== EE && EE.info.store === (0, pE.getBillingStore)()
-    }
-
-    function qE(EE) {
-      return (0, uE.useMemo)((() => null === EE ? [] : (0, lE.d)(EE)), [EE])
-    }
-
-    function CE(EE) {
-      let {
-        subscription: mE,
-        reload: XE
-      } = EE;
-      const uE = qE(DE(mE) ? mE.actions.changeTo : null);
-      return null === mE || 0 === uE.length ? null : {
-        subscription: mE,
-        levels: uE,
-        reload: XE
+    function ek(kk, mk, Gk) {
+      const Qk = new ResizeObserver((() => {
+        const Qk = `${kk.offsetHeight}px`;
+        mk.style.getPropertyValue(Gk) !== Qk && mk.style.setProperty(Gk, Qk)
+      }));
+      return Qk.observe(kk), () => {
+        Qk.disconnect(), mk.style.removeProperty(Gk)
       }
     }
+    const Xk = "TopRightAlerts";
 
-    function IE(EE) {
-      var mE;
-      let {
-        subscription: XE
-      } = EE;
-      const uE = DE(XE),
-        pE = qE(uE ? XE.actions.changeAtRenewalTo : null),
-        lE = uE ? XE.info.pendingProductId : null,
-        UE = null === lE ? null : null !== (mE = (0, OE.K)(lE)) && void 0 !== mE ? mE : null;
-      return null === XE || 0 === pE.length && null === UE ? null : {
-        subscription: XE,
-        levels: pE,
-        movingTo: UE
-      }
+    function Uk(kk) {
+      const [mk] = (0, hk.d)(), [Gk, ck] = (0, Qk.useState)(!1);
+      return (0, Qk.useLayoutEffect)((() => {
+        if (!kk) return;
+        const mk = document.querySelector(jk),
+          Gk = document.querySelector(`.${Mk}`),
+          Qk = () => {
+            const Qk = kk.getBoundingClientRect(),
+              hk = mk ? mk.getBoundingClientRect().right : 0,
+              xk = Gk ? Gk.getBoundingClientRect().left : window.innerWidth,
+              Hk = Qk.left < hk + Jk,
+              dk = Qk.right > xk - Jk;
+            ck(Hk || dk)
+          };
+        Qk();
+        const hk = new ResizeObserver(Qk);
+        return hk.observe(kk), mk && hk.observe(mk), Gk && hk.observe(Gk), () => {
+          hk.disconnect()
+        }
+      }), [kk, mk]), Gk
     }
-    const cE = {
-      placementId: OE.N,
-      plan: {
-        item: OE.N
-      },
-      loadPreview: null
+    const gk = `.InGameUi .${dk}, .InGameUi .${Zk}`,
+      lk = [gk, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      pk = `.InGameUi .${Mk}`,
+      qk = `${pk} .${Hk.b}`,
+      Ck = "cornerPushed",
+      Rk = 1e3;
+
+    function Pk(kk, mk, Gk) {
+      for (const Qk of Gk) mk.includes(Qk) || kk.observe(Qk);
+      for (const Qk of mk) Gk.includes(Qk) || kk.unobserve(Qk);
+      return Gk
+    }
+
+    function Lk(kk, mk) {
+      return Ik(kk).some((kk => Tk(kk, mk)))
+    }
+
+    function ik(kk, mk) {
+      return Ik(kk).some((kk => {
+        var Gk;
+        return kk.getBoundingClientRect().bottom > mk.top && 0 !== (null === (Gk = kk.closest(`.${Hk.i}-exit`)) || void 0 === Gk ? void 0 : Gk.getBoundingClientRect().height) && Tk(kk, mk)
+      }))
+    }
+
+    function Ik(kk) {
+      return Array.from(kk.querySelectorAll(`:scope > .${Hk.i} .NotificationToast`))
+    }
+
+    function Tk(kk, mk) {
+      const Gk = kk.getBoundingClientRect(),
+        Qk = new DOMMatrixReadOnly(getComputedStyle(kk).transform).m41;
+      return Gk.width > 0 && mk.left < Gk.right - Qk + Jk && mk.right > Gk.left - Qk - Jk
+    }
+    const vk = {
+      top: null,
+      bottom: null,
+      belowToasts: null
     };
 
-    function LE(EE) {
-      const mE = (0, pE.useMemberCorePlansSold)(),
-        {
-          offer: XE,
-          purchaseUnderWay: uE,
-          notice: OE,
-          subscribeHeld: DE,
-          mountedRef: qE,
-          checkOut: CE,
-          retry: IE
-        } = (0, UE.h)(cE, EE);
-      let LE = null;
-      return mE && "unavailable" !== (null === XE || void 0 === XE ? void 0 : XE.kind) ? "loaded" === (null === XE || void 0 === XE ? void 0 : XE.kind) && (LE = (0, lE.j)(XE.packages)) : LE = [], {
-        plans: LE,
-        loadFailed: mE && "loadFailed" === (null === XE || void 0 === XE ? void 0 : XE.kind),
-        retry: IE,
-        purchaseUnderWay: uE || DE,
-        notice: OE,
-        subscribePlan: function(EE, mE) {
-          return CE(EE.pkg, mE)
-        },
-        changePlan: async function(EE, mE, XE) {
-          const uE = await CE(mE.pkg, XE, EE.subscription.key);
-          return qE.current && "completed" === (null === uE || void 0 === uE ? void 0 : uE.kind) && EE.reload(), uE
+    function Sk(kk) {
+      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kk,
+        Gk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        hk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [Hk, dk] = (0, Qk.useState)(vk), Zk = (0, Qk.useRef)(null);
+      return (0, Qk.useLayoutEffect)((() => {
+        if (!kk) return;
+        const Qk = new ResizeObserver((() => {
+          ek()
+        }));
+        Qk.observe(kk), mk && mk !== kk && Qk.observe(mk);
+        let Hk = [],
+          jk = null;
+
+        function Mk(kk, mk, Gk) {
+          dk((Qk => Qk.top === kk && Qk.bottom === mk && Qk.belowToasts === Gk ? Qk : {
+            top: kk,
+            bottom: mk,
+            belowToasts: Gk
+          }))
         }
+
+        function nk(kk) {
+          var Gk, Qk;
+          const hk = null !== (Gk = null === mk || void 0 === mk || null === (Qk = mk.offsetParent) || void 0 === Qk ? void 0 : Qk.getBoundingClientRect().top) && void 0 !== Gk ? Gk : 0;
+          return Math.ceil(kk + Jk / 2) - Math.round(hk)
+        }
+
+        function ek() {
+          var mk;
+          const ck = kk.getBoundingClientRect(),
+            xk = Math.ceil(ck.bottom),
+            dk = function() {
+              var kk, mk;
+              const Gk = lk.map((kk => document.querySelector(kk))).filter((kk => null !== kk));
+              jk = hk ? document.querySelector(qk) : null;
+              const ck = null === (kk = jk) || void 0 === kk ? void 0 : kk.closest(pk),
+                xk = null === (mk = jk) || void 0 === mk ? void 0 : mk.closest(`.${Xk}`);
+              return Hk = Pk(Qk, Hk, jk && ck && xk ? [...Gk, jk, ck, xk] : Gk), Gk
+            }(),
+            Zk = function(kk) {
+              if (!jk) return null;
+              const mk = jk.getBoundingClientRect();
+              return mk.height <= 0 ? null : Lk(jk, kk) ? nk(mk.bottom) : null
+            }(ck),
+            ek = dk.filter((kk => {
+              const mk = kk.getBoundingClientRect();
+              return mk.width > 0 && mk.height > 0 && ck.left < mk.right + Jk && ck.right > mk.left - Jk
+            }));
+          if (0 === ek.length && !Gk) return void Mk(null, xk, Zk);
+          const Uk = dk.find((kk => kk.matches(gk)));
+          Mk(nk(Math.max(null !== (mk = null === Uk || void 0 === Uk ? void 0 : Uk.getBoundingClientRect().bottom) && void 0 !== mk ? mk : 0, ...ek.map((kk => kk.getBoundingClientRect().bottom)))), xk, Zk)
+        }
+        Zk.current = ek;
+        const Uk = setInterval(ek, Rk);
+        ek(), window.addEventListener("resize", ek);
+        const Ck = (0, xk.n)(ck.d, ek);
+        return () => {
+          Zk.current = null, Qk.disconnect(), clearInterval(Uk), window.removeEventListener("resize", ek), Ck()
+        }
+      }), [kk, mk, Gk, hk]), (0, Qk.useLayoutEffect)((() => {
+        var kk;
+        null === (kk = Zk.current) || void 0 === kk || kk.call(Zk)
+      }), [Hk.top, Hk.belowToasts]), Hk
+    }
+  },
+  42359: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => xk,
+      d: () => hk,
+      g: () => ck
+    });
+    var Qk = Gk(68);
+
+    function hk(kk) {
+      return Hk(kk, Jk)
+    }
+
+    function ck(kk) {
+      return Hk(kk, dk)
+    }
+
+    function xk(kk) {
+      return `${Math.floor(kk/60)}:${String(kk%60).padStart(2,"0")}`
+    }
+
+    function Hk(kk, mk) {
+      const [, Gk] = (0, Qk.useState)(null);
+      return (0, Qk.useEffect)((() => {
+        if (0 === kk) return;
+        const Qk = window.setInterval((() => {
+          const Qk = mk(kk);
+          Gk((mk => (null === mk || void 0 === mk ? void 0 : mk.endsAt) === kk && mk.value === Qk ? mk : {
+            endsAt: kk,
+            value: Qk
+          }))
+        }), 250);
+        return () => {
+          window.clearInterval(Qk)
+        }
+      }), [kk, mk]), mk(kk)
+    }
+
+    function Jk(kk) {
+      return (kk - performance.now()) / 1e3
+    }
+
+    function dk(kk) {
+      return Math.max(0, Math.ceil(Jk(kk)))
+    }
+  },
+  12767: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => ck,
+      g: () => hk
+    });
+    let Qk = null;
+    const hk = function(kk) {
+        const mk = {
+          cycle: kk,
+          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
+        };
+        return Qk = mk, () => {
+          Qk === mk && (Qk = null)
+        }
+      },
+      ck = () => {
+        var kk;
+        return null !== (kk = Qk) && void 0 !== kk && kk.canCycle() ? Qk.cycle : null
+      }
+  },
+  42141: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => Zk,
+      f: () => ck,
+      i: () => Mk,
+      j: () => Hk,
+      k: () => Jk,
+      n: () => nk,
+      r: () => dk
+    });
+    var Qk = Gk(27),
+      hk = Gk(1724);
+    const ck = "clientGameKillfeedChanged";
+    let xk = null;
+
+    function Hk() {
+      return (0, hk.g)() ? null : xk
+    }
+
+    function Jk() {
+      Qk.l.Ij(ck)
+    }
+
+    function dk(kk) {
+      return xk = kk, Jk(), () => {
+        xk === kk && (xk = null, Jk())
+      }
+    }
+    const Zk = "clientGameHeldItemLabelChanged";
+    let jk = null;
+
+    function Mk() {
+      return (0, hk.g)() ? null : jk
+    }
+
+    function nk(kk) {
+      return jk = kk, Qk.l.Ij(Zk), () => {
+        jk === kk && (jk = null, Qk.l.Ij(Zk))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

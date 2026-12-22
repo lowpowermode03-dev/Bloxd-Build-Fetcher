@@ -3193,6 +3193,25 @@ button.StudioAiStatChip:hover {
   width: 100%
 }
 
+.StudioTable .StudioTableGameCell .StudioTableThumbnail .StudioTableThumbnailCcu {
+  align-items: center;
+  background-color: rgba(29, 37, 64, .4);
+  color: #d2d2d2;
+  display: flex;
+  font-size: 1rem;
+  font-size: max(.7rem, 9px);
+  gap: .3rem;
+  height: 1.7rem;
+  height: auto;
+  justify-content: center;
+  min-width: 2rem;
+  min-width: 0;
+  padding: .05rem .25rem;
+  position: absolute;
+  right: 0;
+  top: 0
+}
+
 .StudioTable .StudioTableGameCell .StudioTableGameName {
   font-weight: 800
 }
@@ -3546,7 +3565,7 @@ button.StudioAiStatChip:hover {
 .StudioMonetise.StudioGameMonetise {
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  gap: 2.5rem;
   padding: 2rem
 }
 

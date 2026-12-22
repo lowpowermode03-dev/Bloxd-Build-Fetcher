@@ -1,413 +1,413 @@
 export const id = 90;
 export const ids = [90];
 export const modules = {
-  64438: (EE, mE, XE) => {
-    EE.exports = XE.p + "static/media/bloxd_wasm_recorder_bg.752a908ea44dbceced90.wasm"
+  65330: (kk, mk, Gk) => {
+    kk.exports = Gk.p + "static/media/bloxd_wasm_recorder_bg.f71c9e67df650ede896b.wasm"
   },
-  64431: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      BloxdRecorderWasmError: () => WE,
-      RECORDER_MODULE_ID: () => gE,
-      loadRecorderModule: () => FE,
-      markRecorderTrapped: () => GE,
-      prefetchRecorderModule: () => wE,
-      recorderMemoryBytes: () => nE,
-      unloadRecorderModule: () => vE
+  65327: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      BloxdRecorderWasmError: () => Ok,
+      RECORDER_MODULE_ID: () => Yk,
+      loadRecorderModule: () => tk,
+      markRecorderTrapped: () => Nk,
+      prefetchRecorderModule: () => Bk,
+      recorderMemoryBytes: () => Vk,
+      unloadRecorderModule: () => Wk
     });
-    var uE = {};
-    XE.r(uE), XE.d(uE, {
-      dmE: () => OE,
-      Zc: () => BE,
-      BE: () => pE,
-      default: () => RE,
-      initSync: () => sE,
-      Nu: () => lE,
-      HEE: () => UE,
-      rmE: () => DE
+    var Qk = {};
+    Gk.r(Qk), Gk.d(Qk, {
+      Pmk: () => hk,
+      Dn: () => ak,
+      BG: () => ck,
+      default: () => Dk,
+      initSync: () => uk,
+      HQ: () => xk,
+      A_: () => Hk,
+      omk: () => Jk
     });
-    class OE {
+    class hk {
       __destroy_into_raw() {
-        this.__wbg_generation !== CE && cE("dmE");
-        const EE = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, LE.unregister(this), EE
+        this.__wbg_generation !== Zk && Mk("Pmk");
+        const kk = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, nk.unregister(this), kk
       }
       free() {
-        if (this.__wbg_generation !== CE) return void(this.__wbg_ptr = 0);
-        const EE = this.__destroy_into_raw();
-        QE.hVmK(EE, 0)
+        if (this.__wbg_generation !== Zk) return void(this.__wbg_ptr = 0);
+        const kk = this.__destroy_into_raw();
+        Tk.Hacw(kk, 0)
       }
       busy() {
-        this.__wbg_generation !== CE && cE("dmE");
-        return 0 !== QE.iZ7e(this.__wbg_ptr)
+        this.__wbg_generation !== Zk && Mk("Pmk");
+        return 0 !== Tk.udTG(this.__wbg_ptr)
       }
-      command(EE, mE) {
-        this.__wbg_generation !== CE && cE("dmE");
-        return 0 !== QE.Ig0t(this.__wbg_ptr, EE, mE)
+      command(kk, mk) {
+        this.__wbg_generation !== Zk && Mk("Pmk");
+        return 0 !== Tk.gTcY(this.__wbg_ptr, kk, mk)
       }
-      ZmE(EE) {
-        this.__wbg_generation !== CE && cE("dmE");
-        return QE.jMTk(this.__wbg_ptr, EE) >>> 0
+      Rmk(kk) {
+        this.__wbg_generation !== Zk && Mk("Pmk");
+        return Tk.zx2P(this.__wbg_ptr, kk) >>> 0
       }
-      kmE() {
-        this.__wbg_generation !== CE && cE("dmE"), QE.vhvu(this.__wbg_ptr)
+      Cmk() {
+        this.__wbg_generation !== Zk && Mk("Pmk"), Tk.NaGJ(this.__wbg_ptr)
       }
-      YmE() {
-        this.__wbg_generation !== CE && cE("dmE");
-        return QE.igxn(this.__wbg_ptr) >>> 0
+      qmk() {
+        this.__wbg_generation !== Zk && Mk("Pmk");
+        return Tk.Vddi(this.__wbg_ptr) >>> 0
       }
-      VmE() {
-        this.__wbg_generation !== CE && cE("dmE");
-        return QE.SREO(this.__wbg_ptr)
+      pmk() {
+        this.__wbg_generation !== Zk && Mk("Pmk");
+        return Tk.zdlr(this.__wbg_ptr)
       }
-      tmE() {
-        this.__wbg_generation !== CE && cE("dmE");
-        return QE.QGPm(this.__wbg_ptr) >>> 0
+      imk() {
+        this.__wbg_generation !== Zk && Mk("Pmk");
+        return Tk.Xg1b(this.__wbg_ptr) >>> 0
       }
-      EXE() {
-        this.__wbg_generation !== CE && cE("dmE");
-        return QE.FhrS(this.__wbg_ptr) >>> 0
+      Imk() {
+        this.__wbg_generation !== Zk && Mk("Pmk");
+        return Tk.qPiy(this.__wbg_ptr) >>> 0
       }
-      feed(EE) {
-        this.__wbg_generation !== CE && cE("dmE");
-        return QE.JGbk(this.__wbg_ptr, EE) >>> 0
+      feed(kk) {
+        this.__wbg_generation !== Zk && Mk("Pmk");
+        return Tk.YmKr(this.__wbg_ptr, kk) >>> 0
       }
       constructor() {
-        const EE = QE.ttZi();
-        return this.__wbg_ptr = EE, this.__wbg_generation = CE, LE.register(this, this.__wbg_ptr, this), this
+        const kk = Tk.EZ2X();
+        return this.__wbg_ptr = kk, this.__wbg_generation = Zk, nk.register(this, this.__wbg_ptr, this), this
       }
-      amE() {
-        this.__wbg_generation !== CE && cE("dmE");
-        return QE.fWDU(this.__wbg_ptr) >>> 0
+      Lmk() {
+        this.__wbg_generation !== Zk && Mk("Pmk");
+        return Tk.KLV2(this.__wbg_ptr) >>> 0
       }
-      WXE() {
-        this.__wbg_generation !== CE && cE("dmE");
-        return QE.FHJY(this.__wbg_ptr) >>> 0
+      pGk() {
+        this.__wbg_generation !== Zk && Mk("Pmk");
+        return Tk.vCMM(this.__wbg_ptr) >>> 0
       }
-      nmE(EE, mE, XE) {
-        this.__wbg_generation !== CE && cE("dmE");
-        return 0 !== QE.lMIg(this.__wbg_ptr, EE, mE, XE)
+      lmk(kk, mk, Gk) {
+        this.__wbg_generation !== Zk && Mk("Pmk");
+        return 0 !== Tk.cO8T(this.__wbg_ptr, kk, mk, Gk)
       }
-      stage(EE) {
-        this.__wbg_generation !== CE && cE("dmE");
-        return QE.OWSt(this.__wbg_ptr, EE) >>> 0
+      stage(kk) {
+        this.__wbg_generation !== Zk && Mk("Pmk");
+        return Tk.eV2E(this.__wbg_ptr, kk) >>> 0
       }
       step() {
-        this.__wbg_generation !== CE && cE("dmE");
-        return QE.aLdC(this.__wbg_ptr) >>> 0
+        this.__wbg_generation !== Zk && Mk("Pmk");
+        return Tk.rdx0(this.__wbg_ptr) >>> 0
       }
     }
 
-    function pE(EE, mE) {
-      const XE = function(EE, mE, XE) {
-          if (void 0 === XE) {
-            const XE = hE.encode(EE),
-              uE = mE(XE.length, 1) >>> 0;
-            return PE().subarray(uE, uE + XE.length).set(XE), SE = XE.length, uE
+    function ck(kk, mk) {
+      const Gk = function(kk, mk, Gk) {
+          if (void 0 === Gk) {
+            const Gk = Lk.encode(kk),
+              Qk = mk(Gk.length, 1) >>> 0;
+            return gk().subarray(Qk, Qk + Gk.length).set(Gk), vk = Gk.length, Qk
           }
-          let uE = EE.length,
-            OE = mE(uE, 1) >>> 0;
-          const pE = PE();
-          let lE = 0;
-          for (; lE < uE; lE++) {
-            const mE = EE.charCodeAt(lE);
-            if (mE > 127) break;
-            pE[OE + lE] = mE
+          let Qk = kk.length,
+            hk = mk(Qk, 1) >>> 0;
+          const ck = gk();
+          let xk = 0;
+          for (; xk < Qk; xk++) {
+            const mk = kk.charCodeAt(xk);
+            if (mk > 127) break;
+            ck[hk + xk] = mk
           }
-          if (lE !== uE) {
-            0 !== lE && (EE = EE.slice(lE)), OE = XE(OE, uE, uE = lE + 3 * EE.length, 1) >>> 0;
-            const mE = PE().subarray(OE + lE, OE + uE);
-            lE += hE.encodeInto(EE, mE).written, OE = XE(OE, uE, lE, 1) >>> 0
+          if (xk !== Qk) {
+            0 !== xk && (kk = kk.slice(xk)), hk = Gk(hk, Qk, Qk = xk + 3 * kk.length, 1) >>> 0;
+            const mk = gk().subarray(hk + xk, hk + Qk);
+            xk += Lk.encodeInto(kk, mk).written, hk = Gk(hk, Qk, xk, 1) >>> 0
           }
-          return SE = lE, OE
-        }(EE, QE.BAHn, QE.opZT),
-        uE = SE,
-        OE = QE.vLsx(XE, uE, mE);
-      if (OE[1]) throw TE(OE[0])
+          return vk = xk, hk
+        }(kk, Tk.NfIa, Tk.ODlE),
+        Qk = vk,
+        hk = Tk.WygH(Gk, Qk, mk);
+      if (hk[1]) throw qk(hk[0])
     }
 
-    function lE() {
-      QE.rBV7()
+    function xk() {
+      Tk.whZ3()
     }
 
-    function UE() {
-      return QE.RqpH() >>> 0
+    function Hk() {
+      return Tk.Kh7z() >>> 0
     }
 
-    function DE() {
-      return TE(QE.zLO1())
+    function Jk() {
+      return qk(Tk.cu3l())
     }
 
-    function qE() {
+    function dk() {
       return {
         __proto__: null,
-        FbFM: {
+        h5e2: {
           __proto__: null,
-          IYy0: function(EE, mE) {
-            return ME(Error(eE(EE, mE)))
+          nvCH: function(kk, mk) {
+            return ek(Error(Xk(kk, mk)))
           },
-          fSR3: function() {
-            return ME(QE.memory)
+          owxr: function() {
+            return ek(Tk.memory)
           },
-          rMec: function(EE, mE) {
-            throw new Error(eE(EE, mE))
+          IHnT: function(kk, mk) {
+            throw new Error(Xk(kk, mk))
           },
-          ByxK: function(EE, mE) {
-            console.error(eE(EE, mE))
+          ASLH: function(kk, mk) {
+            console.error(Xk(kk, mk))
           },
-          jqVL: function() {
+          rYLO: function() {
             return performance.now()
           }
         }
       }
     }
-    Symbol.dispose && (OE.prototype[Symbol.dispose] = OE.prototype.free);
-    let CE = 0;
+    Symbol.dispose && (hk.prototype[Symbol.dispose] = hk.prototype.free);
+    let Zk = 0;
 
-    function IE(EE) {
+    function jk(kk) {
       if ("undefined" === typeof FinalizationRegistry) return {
         register: () => {},
         unregister: () => {}
       };
-      const mE = CE;
-      return new FinalizationRegistry((XE => {
-        mE === CE && void 0 !== QE && EE(XE)
+      const mk = Zk;
+      return new FinalizationRegistry((Gk => {
+        mk === Zk && void 0 !== Tk && kk(Gk)
       }))
     }
 
-    function cE(EE) {
-      throw new Error(`@bloxd/wasm: bloxd_wasm_recorder's ${EE} was used after its instance was recycled (__wbg_reset)`)
+    function Mk(kk) {
+      throw new Error(`@bloxd/wasm: bloxd_wasm_recorder's ${kk} was used after its instance was recycled (__wbg_reset)`)
     }
-    let LE = IE((EE => QE.hVmK(EE, 1)));
+    let nk = jk((kk => Tk.Hacw(kk, 1)));
 
-    function ME(EE) {
-      JE === oE.length && oE.push(oE.length + 1);
-      const mE = JE;
-      return JE = oE[mE], oE[mE] = EE, mE
+    function ek(kk) {
+      pk === lk.length && lk.push(lk.length + 1);
+      const mk = pk;
+      return pk = lk[mk], lk[mk] = kk, mk
     }
 
-    function eE(EE, mE) {
-      return function(EE, mE) {
-        HE += mE, HE >= bE && (yE = new TextDecoder("utf-8", {
+    function Xk(kk, mk) {
+      return function(kk, mk) {
+        Pk += mk, Pk >= Rk && (Ck = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), yE.decode(), HE = mE);
-        return yE.decode(PE().subarray(EE, EE + mE))
-      }(EE >>> 0, mE)
+        }), Ck.decode(), Pk = mk);
+        return Ck.decode(gk().subarray(kk, kk + mk))
+      }(kk >>> 0, mk)
     }
-    let AE = null;
+    let Uk = null;
 
-    function PE() {
-      return null !== AE && 0 !== AE.byteLength || (AE = new Uint8Array(QE.memory.buffer)), AE
+    function gk() {
+      return null !== Uk && 0 !== Uk.byteLength || (Uk = new Uint8Array(Tk.memory.buffer)), Uk
     }
-    let oE = new Array(1024).fill(void 0);
-    oE.push(void 0, null, !0, !1);
-    let JE = oE.length;
+    let lk = new Array(1024).fill(void 0);
+    lk.push(void 0, null, !0, !1);
+    let pk = lk.length;
 
-    function TE(EE) {
-      const mE = function(EE) {
-        return oE[EE]
-      }(EE);
-      return function(EE) {
-        EE < 1028 || (oE[EE] = JE, JE = EE)
-      }(EE), mE
+    function qk(kk) {
+      const mk = function(kk) {
+        return lk[kk]
+      }(kk);
+      return function(kk) {
+        kk < 1028 || (lk[kk] = pk, pk = kk)
+      }(kk), mk
     }
-    let yE = new TextDecoder("utf-8", {
+    let Ck = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    yE.decode();
-    const bE = 2146435072;
-    let HE = 0;
-    const hE = new TextEncoder;
-    "encodeInto" in hE || (hE.encodeInto = function(EE, mE) {
-      const XE = hE.encode(EE);
-      return mE.set(XE), {
-        read: EE.length,
-        written: XE.length
+    Ck.decode();
+    const Rk = 2146435072;
+    let Pk = 0;
+    const Lk = new TextEncoder;
+    "encodeInto" in Lk || (Lk.encodeInto = function(kk, mk) {
+      const Gk = Lk.encode(kk);
+      return mk.set(Gk), {
+        read: kk.length,
+        written: Gk.length
       }
     });
-    let jE, zE, QE, SE = 0;
+    let ik, Ik, Tk, vk = 0;
 
-    function iE(EE, mE) {
-      return zE = EE, QE = EE.exports, jE = mE, AE = null, QE.sipK(), QE
+    function Sk(kk, mk) {
+      return Ik = kk, Tk = kk.exports, ik = mk, Uk = null, Tk.Qihm(), Tk
     }
 
-    function sE(EE) {
-      if (void 0 !== QE) return QE;
-      void 0 !== EE && (Object.getPrototypeOf(EE) === Object.prototype ? ({
-        module: EE
-      } = EE) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const mE = qE();
-      EE instanceof WebAssembly.Module || (EE = new WebAssembly.Module(EE));
-      return iE(new WebAssembly.Instance(EE, mE), EE)
+    function uk(kk) {
+      if (void 0 !== Tk) return Tk;
+      void 0 !== kk && (Object.getPrototypeOf(kk) === Object.prototype ? ({
+        module: kk
+      } = kk) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const mk = dk();
+      kk instanceof WebAssembly.Module || (kk = new WebAssembly.Module(kk));
+      return Sk(new WebAssembly.Instance(kk, mk), kk)
     }
-    async function RE(EE) {
-      if (void 0 !== QE) return QE;
-      void 0 !== EE && (Object.getPrototypeOf(EE) === Object.prototype ? ({
-        module_or_path: EE
-      } = EE) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const mE = qE();
-      ("string" === typeof EE || "function" === typeof Request && EE instanceof Request || "function" === typeof URL && EE instanceof URL) && (EE = fetch(EE));
+    async function Dk(kk) {
+      if (void 0 !== Tk) return Tk;
+      void 0 !== kk && (Object.getPrototypeOf(kk) === Object.prototype ? ({
+        module_or_path: kk
+      } = kk) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const mk = dk();
+      ("string" === typeof kk || "function" === typeof Request && kk instanceof Request || "function" === typeof URL && kk instanceof URL) && (kk = fetch(kk));
       const {
-        instance: XE,
-        module: uE
-      } = await async function(EE, mE) {
-        if ("function" === typeof Response && EE instanceof Response) {
-          if (!EE.ok) throw new Error(`failed to fetch Wasm: ${EE.status} ${EE.statusText} fetching '${EE.url}'`);
+        instance: Gk,
+        module: Qk
+      } = await async function(kk, mk) {
+        if ("function" === typeof Response && kk instanceof Response) {
+          if (!kk.ok) throw new Error(`failed to fetch Wasm: ${kk.status} ${kk.statusText} fetching '${kk.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(EE, mE)
-          } catch (XE) {
-            if (! function(EE) {
-                switch (EE) {
+            return await WebAssembly.instantiateStreaming(kk, mk)
+          } catch (Gk) {
+            if (! function(kk) {
+                switch (kk) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(EE.type) || "application/wasm" === EE.headers.get("Content-Type")) throw XE;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", XE)
+              }(kk.type) || "application/wasm" === kk.headers.get("Content-Type")) throw Gk;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", Gk)
           }
-          const uE = await EE.arrayBuffer();
-          return await WebAssembly.instantiate(uE, mE)
+          const Qk = await kk.arrayBuffer();
+          return await WebAssembly.instantiate(Qk, mk)
         } {
-          const XE = await WebAssembly.instantiate(EE, mE);
-          return XE instanceof WebAssembly.Instance ? {
-            instance: XE,
-            module: EE
-          } : XE
+          const Gk = await WebAssembly.instantiate(kk, mk);
+          return Gk instanceof WebAssembly.Instance ? {
+            instance: Gk,
+            module: kk
+          } : Gk
         }
-      }(await EE, mE);
-      return iE(XE, uE)
+      }(await kk, mk);
+      return Sk(Gk, Qk)
     }
 
-    function BE() {
-      QE = void 0, zE = void 0, AE = null, oE = new Array(1024).fill(void 0), oE.push(void 0, null, !0, !1), JE = oE.length, CE++, LE = IE((EE => QE.hVmK(EE, 1)))
+    function ak() {
+      Tk = void 0, Ik = void 0, Uk = null, lk = new Array(1024).fill(void 0), lk.push(void 0, null, !0, !1), pk = lk.length, Zk++, nk = jk((kk => Tk.Hacw(kk, 1)))
     }
-    var fE = XE(3375),
-      KE = XE(10102);
-    const gE = 2;
-    class WE extends Error {
+    var wk = Gk(3363),
+      Ek = Gk(10358);
+    const Yk = 2;
+    class Ok extends Error {
       stage;
-      constructor(EE, mE) {
-        super((0, fE.z)(EE, mE), {
-          cause: mE
-        }), this.name = "BloxdRecorderWasmError", this.stage = EE
+      constructor(kk, mk) {
+        super((0, wk.C)(kk, mk), {
+          cause: mk
+        }), this.name = "BloxdRecorderWasmError", this.stage = kk
       }
     }
-    let xE = null;
-    const NE = function(EE) {
-      let mE = null,
-        XE = null,
-        uE = null,
-        OE = null;
-      const pE = async () => {
-        let XE = null;
+    let Kk = null;
+    const bk = function(kk) {
+      let mk = null,
+        Gk = null,
+        Qk = null,
+        hk = null;
+      const ck = async () => {
+        let Gk = null;
         try {
-          return XE = mE ??= (0, fE.B)(EE.url(), (0, KE.d)(EE.name, "optional")), await XE
-        } catch (uE) {
-          throw mE === XE && (mE = null), EE.error((0, fE.J)(uE), uE)
+          return Gk = mk ??= (0, wk.E)(kk.url(), (0, Ek.c)(kk.name, "optional")), await Gk
+        } catch (Qk) {
+          throw mk === Gk && (mk = null), kk.error((0, wk.I)(Qk), Qk)
         }
       };
       return {
         load: () => {
-          if (OE) return Promise.reject(OE);
-          if (XE) return XE;
-          const mE = (async () => {
-            const mE = await pE();
+          if (hk) return Promise.reject(hk);
+          if (Gk) return Gk;
+          const mk = (async () => {
+            const mk = await ck();
             try {
-              await EE.init(mE)
-            } catch (XE) {
-              throw EE.error("instantiate", XE)
+              await kk.init(mk)
+            } catch (Gk) {
+              throw kk.error("instantiate", Gk)
             }
-            return EE.bindings
+            return kk.bindings
           })();
-          XE = mE, uE = mE;
-          const lE = () => {
-            uE === mE && (uE = null)
+          Gk = mk, Qk = mk;
+          const xk = () => {
+            Qk === mk && (Qk = null)
           };
-          return mE.then(lE, (() => {
-            lE(), XE === mE && (XE = null)
-          })), mE
+          return mk.then(xk, (() => {
+            xk(), Gk === mk && (Gk = null)
+          })), mk
         },
         prefetch: async () => {
-          OE || XE || await pE()
+          hk || Gk || await ck()
         },
-        markTrapped: mE => (OE ??= EE.error("call", mE), OE),
+        markTrapped: mk => (hk ??= kk.error("call", mk), hk),
         unload: () => {
-          OE || !EE.reset || uE || (EE.reset(), XE = null)
+          hk || !kk.reset || Qk || (kk.reset(), Gk = null)
         }
       }
     }({
       name: "bloxd_wasm_recorder",
-      url: () => new XE.U(XE(64438)),
-      init: async EE => {
-        await RE({
-          module_or_path: EE
-        }), xE = DE()
+      url: () => new Gk.U(Gk(65330)),
+      init: async kk => {
+        await Dk({
+          module_or_path: kk
+        }), Kk = Jk()
       },
-      bindings: uE,
-      error: (EE, mE) => new WE(EE, mE),
+      bindings: Qk,
+      error: (kk, mk) => new Ok(kk, mk),
       reset: () => {
-        BE(), xE = null
+        ak(), Kk = null
       }
     });
 
-    function FE() {
-      return NE.load()
+    function tk() {
+      return bk.load()
     }
 
-    function wE() {
-      return NE.prefetch()
+    function Bk() {
+      return bk.prefetch()
     }
 
-    function GE(EE) {
-      return NE.markTrapped(EE)
+    function Nk(kk) {
+      return bk.markTrapped(kk)
     }
 
-    function vE() {
-      NE.unload()
+    function Wk() {
+      bk.unload()
     }
 
-    function nE() {
-      return xE?.buffer.byteLength ?? 0
+    function Vk() {
+      return Kk?.buffer.byteLength ?? 0
     }
   },
-  10102: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => lE
+  10358: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => xk
     });
-    var uE = XE(3375);
-    const OE = {
-      bloxd_wasm: () => "8ab64c79998e3c98525adb952881b85b2701bfc7f5c347deadb1582a50be12e6",
-      bloxd_wasm_client: () => "d0e1a3f2deeb3e3a92ac65d732d60a44357b361b54f97432c34aebbb13d1e54d",
-      bloxd_wasm_workers: () => "ceb9bf04698174a2db7197ca1e70e01cc1a68e9102e02c9f0cb4182520883e5d",
-      bloxd_wasm_models: () => "aa8ab38b7c41ed6278286976c851973bc1dad638d226ce0974319dc3c300b7a8",
-      bloxd_wasm_webgpu: () => "c401bbddc6d462cc7836c0b54266651d5459a8040bfe3b375302019fd3e05464",
-      bloxd_wasm_webgl: () => "8c7563d3717fa670490405d516eb56be4598f88dfdbb5010e2e76fd7d64148c7",
-      bloxd_wasm_webgl1: () => "fdac81676394e1b2fbda5194c6ad97794481ea284e9aff2b7b923ca2e0376109",
-      bloxd_wasm_replay: () => "a4b908ffd7f1b175046743967b33057d83fc068f2c4a7ad69349ddb7ef11e98f",
-      bloxd_wasm_recorder: () => "ef589f967cfe224f0543b8baf22105b794c9e0c9010606369dc45268639e75bb",
-      bloxd_wasm_anim: () => "eff941fa1e173d5055e6175b186cbac286759246731d719628e38f7503a2439e",
-      bloxd_wasm_textures: () => "220e7859d45dad1ee377644a1525b9aad22de7d4e670d08194b2a9943ddefdfb",
-      bloxd_wasm_shader_pack: () => "1747e0f7ea1510751652815afa1f59d663b9db6d7fa521d1b0e14c9097b8dfee"
+    var Qk = Gk(3363);
+    const hk = {
+      bloxd_wasm: () => "1588cb9bbdee13f0053759b5a58740c0f1fa26c3a2dd67120be4d43ae1b5bbaf",
+      bloxd_wasm_client: () => "76e233cfbf52a556d608282fc9ff8a1d30d2cbcb09e6f2b0ce78f6d33806433b",
+      bloxd_wasm_workers: () => "acb2639dd31e8995720a2bdd32eef36e4e9961076f9378e998a8ff2ea6af3ddd",
+      bloxd_wasm_models: () => "765a12d1f152b7a90d24cbe5ff2fbb41cc99e52b981225f3486e07cd111ca950",
+      bloxd_wasm_webgpu: () => "87b175f232207d5be32030488dde2c6628903d144fdb599f8ef24db4c87267c3",
+      bloxd_wasm_webgl: () => "22913a9318f812e94a363042831d002136b634cc4d8bcf26b0db7047e1290c58",
+      bloxd_wasm_webgl1: () => "3a50a6d447ccace5c7159178f38c261aee252e6f13008c6700de2622a44947d7",
+      bloxd_wasm_replay: () => "f97cd3f32f2d450e49d6c5b2f9667582524c9288e189b5bb24dd404e6b20d517",
+      bloxd_wasm_recorder: () => "e85551c38d36dd885fc71dc82efcfc8501283652f763a4de1f61f61875385c06",
+      bloxd_wasm_anim: () => "769b662ea827ada901daa79597f57f7037362c3ad13b2378edc432042e28b692",
+      bloxd_wasm_textures: () => "bb7e919be9910aaa703af5eecd0c919a54eb1f94bf38e82f3fc3222b84713507",
+      bloxd_wasm_shader_pack: () => "678d91441cee240b68f01589804c9e0dcaaf9369253c7272497c27b03035a76b"
     };
-    var pE = XE(7630);
+    var ck = Gk(7574);
 
-    function lE(EE, mE) {
-      const XE = Object.prototype.hasOwnProperty.call(OE, EE) ? OE[EE]() : void 0;
-      if (void 0 !== XE) return {
-        sha256: XE,
+    function xk(kk, mk) {
+      const Gk = Object.prototype.hasOwnProperty.call(hk, kk) ? hk[kk]() : void 0;
+      if (void 0 !== Gk) return {
+        sha256: Gk,
         onMismatch: () => {
-          (0, pE.m)(EE, mE)
+          (0, ck.p)(kk, mk)
         },
         onReloaded: () => {
-          (0, pE.m)(EE, "reload")
+          (0, ck.p)(kk, "reload")
         }
       };
-      throw new uE.i(`${EE} has no release digest, so this build refuses it`)
+      throw new Qk.l(`${kk} has no release digest, so this build refuses it`)
     }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

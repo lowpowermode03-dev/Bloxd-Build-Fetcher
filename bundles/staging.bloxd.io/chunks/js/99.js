@@ -1,11 +1,11 @@
 export const id = 99;
 export const ids = [99];
 export const modules = {
-  9815: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => uE
+  9889: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => Qk
     });
-    const uE = {
+    const Qk = {
       "AK-47": {
         gunType: "semi_automatic",
         scopeType: "none",
@@ -524,140 +524,140 @@ export const modules = {
         aimZoomFactor: 2.8
       }
     };
-    for (const OE of Object.values(uE)) OE.msPerRound = 60 / OE.fireRate * 1e3, OE.msPerRoundTouchScreen = void 0 !== OE.fireRateWithHeldTouch ? 60 / OE.fireRateWithHeldTouch * 1e3 : OE.msPerRound, OE.cadenceMs ??= OE.msPerRound, OE.altYVelocityInaccuracy ??= OE.yVelocityInaccuracy, OE.altInaccuracyFromJump ??= OE.inaccuracyFromJump
+    for (const hk of Object.values(Qk)) hk.msPerRound = 60 / hk.fireRate * 1e3, hk.msPerRoundTouchScreen = void 0 !== hk.fireRateWithHeldTouch ? 60 / hk.fireRateWithHeldTouch * 1e3 : hk.msPerRound, hk.cadenceMs ??= hk.msPerRound, hk.altYVelocityInaccuracy ??= hk.yVelocityInaccuracy, hk.altInaccuracyFromJump ??= hk.inaccuracyFromJump
   },
-  9701: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => WE,
-      f: () => wE,
-      g: () => vE
+  9752: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => Ok,
+      f: () => Bk,
+      g: () => Wk
     });
-    var uE = XE(460),
-      OE = XE(9741),
-      pE = XE(9778),
-      lE = XE(9704),
-      UE = XE(9721),
-      DE = XE(751),
-      qE = XE(9815);
+    var Qk = Gk(450),
+      hk = Gk(9799),
+      ck = Gk(9852),
+      xk = Gk(9761),
+      Hk = Gk(9784),
+      Jk = Gk(741),
+      dk = Gk(9889);
 
-    function CE(EE, mE) {
-      console.assert("meta|charging1" === mE.rootMetaDesc.split("|").slice(1).join("|"), "charging root item .rootMetaDesc must be |meta|charging1");
-      const XE = {
-        ...mE
+    function Zk(kk, mk) {
+      console.assert("meta|charging1" === mk.rootMetaDesc.split("|").slice(1).join("|"), "charging root item .rootMetaDesc must be |meta|charging1");
+      const Gk = {
+        ...mk
       };
-      return delete XE.rootMetaDesc, {
-        [EE]: {
-          ...mE,
-          textureInfo: mE.textureName
+      return delete Gk.rootMetaDesc, {
+        [kk]: {
+          ...mk,
+          textureInfo: mk.textureName
         },
-        [`${EE}|meta|charging2`]: {
-          ...XE,
-          textureInfo: `${mE.textureName}_charging_2`
+        [`${kk}|meta|charging2`]: {
+          ...Gk,
+          textureInfo: `${mk.textureName}_charging_2`
         },
-        [`${EE}|meta|charging3`]: {
-          ...XE,
-          textureInfo: `${mE.textureName}_charging_3`
+        [`${kk}|meta|charging3`]: {
+          ...Gk,
+          textureInfo: `${mk.textureName}_charging_3`
         },
-        [`${EE}|meta|charging4`]: {
-          ...XE,
-          textureInfo: `${mE.textureName}_charging_4`
+        [`${kk}|meta|charging4`]: {
+          ...Gk,
+          textureInfo: `${mk.textureName}_charging_4`
         }
       }
     }
-    const IE = "midday",
-      cE = ["midnight", "late_night", "sunrise", "early_day", IE, "late_day", "sunset", "early_night"].filter((EE => EE !== IE));
+    const jk = "midday",
+      Mk = ["midnight", "late_night", "sunrise", "early_day", jk, "late_day", "sunset", "early_night"].filter((kk => kk !== jk));
 
-    function LE(EE, mE, XE) {
-      const uE = {
-        [EE]: {
-          ...XE,
-          heldItemGlb: `${mE}_${IE}`,
-          textureInfo: `${mE}_${IE}`
+    function nk(kk, mk, Gk) {
+      const Qk = {
+        [kk]: {
+          ...Gk,
+          heldItemGlb: `${mk}_${jk}`,
+          textureInfo: `${mk}_${jk}`
         }
       };
-      for (const OE of cE) uE[`${EE}|meta|${OE}`] = {
-        ...XE,
-        heldItemGlb: `${mE}_${OE}`,
-        textureInfo: `${mE}_${OE}`
+      for (const hk of Mk) Qk[`${kk}|meta|${hk}`] = {
+        ...Gk,
+        heldItemGlb: `${mk}_${hk}`,
+        textureInfo: `${mk}_${hk}`
       };
-      return uE
+      return Qk
     }
-    const ME = {
-      Sheep: DE.j.Sheep,
+    const ek = {
+      Sheep: Jk.j.Sheep,
       "Cave Golem": ["corrupted"],
       "Draugr Zombie": ["flower", "flower2", "mushroom", "vine", "vine2", "corrupted", "corrupted2"],
       "Draugr Huntress": ["chainmail"],
       "Frost Wraith": ["tattered", "frostKing", "accursed"]
     };
 
-    function eE(EE, mE) {
-      var XE;
-      const uE = {
+    function Xk(kk, mk) {
+      var Gk;
+      const Qk = {
         type: "Gun",
-        textureInfo: EE,
+        textureInfo: kk,
         weight: 1,
         stackable: !1,
         keepMetaInChest: !0,
-        ...mE,
-        ...qE.c[EE]
+        ...mk,
+        ...dk.d[kk]
       };
       return {
-        [EE]: uE,
-        [`${EE}|RequiresAmmo`]: {
-          ...uE,
-          displayName: EE,
-          heldItemGlb: null !== (XE = uE.heldItemGlb) && void 0 !== XE ? XE : EE
+        [kk]: Qk,
+        [`${kk}|RequiresAmmo`]: {
+          ...Qk,
+          displayName: kk,
+          heldItemGlb: null !== (Gk = Qk.heldItemGlb) && void 0 !== Gk ? Gk : kk
         }
       }
     }
-    var AE = XE(743),
-      PE = XE(469);
-    const oE = ["", "|meta|charging2", "|meta|charging3", "|meta|charging4"];
+    var Uk = Gk(732),
+      gk = Gk(456);
+    const lk = ["", "|meta|charging2", "|meta|charging3", "|meta|charging4"];
 
-    function JE(EE, mE) {
-      return "" === mE ? EE : `${EE} ${mE}`
+    function pk(kk, mk) {
+      return "" === mk ? kk : `${kk} ${mk}`
     }
 
-    function TE(EE, mE, XE, OE) {
-      const pE = EE.replace((0, uE.od)(mE.material), (0, uE.od)(XE));
-      if (mE.kind === OE || "" === mE.kind) return pE;
-      const lE = (0, uE.od)(mE.kind);
-      if (!pE.includes(lE)) throw new Error(`Cannot name assets for "${JE(XE,OE)}": "${pE}" has no "${lE}" to replace`);
-      return pE.replace(lE, (0, uE.od)(OE))
+    function qk(kk, mk, Gk, hk) {
+      const ck = kk.replace((0, Qk.ed)(mk.material), (0, Qk.ed)(Gk));
+      if (mk.kind === hk || "" === mk.kind) return ck;
+      const xk = (0, Qk.ed)(mk.kind);
+      if (!ck.includes(xk)) throw new Error(`Cannot name assets for "${pk(Gk,hk)}": "${ck}" has no "${xk}" to replace`);
+      return ck.replace(xk, (0, Qk.ed)(hk))
     }
-    const yE = {
+    const Ck = {
       name: "diamondVariants",
-      materials: PE.n,
-      kinds: PE.m.map((EE => EE.trimStart())),
-      inheritsFrom: EE => ({
+      materials: gk.l,
+      kinds: gk.k.map((kk => kk.trimStart())),
+      inheritsFrom: kk => ({
         material: "Diamond",
-        kind: EE
+        kind: kk
       }),
       hiddenKinds: ["Crossbow Charged"],
       creativeKinds: ["", "Fragment", "Pickaxe", "Axe", "Spade", "Hoe", "Sword", "Bow", "Crossbow", "Spear", "Dagger", "Club", "Mace", "Whip", "Boomerang", "Helmet", "Chestplate", "Gauntlets", "Leggings", "Boots"],
-      description: (EE, mE) => {
-        if ("Fragment" === mE) return {
-          translationKey: "Magmasteel" === EE ? "item:forgeFragmentDescription" : "item:elementalShardDescription"
+      description: (kk, mk) => {
+        if ("Fragment" === mk) return {
+          translationKey: "Magmasteel" === kk ? "item:forgeFragmentDescription" : "item:elementalShardDescription"
         }
       }
     };
 
-    function bE(EE) {
+    function Rk(kk) {
       return {
-        translationKey: `item:${(0,uE.ld)(EE)}`
+        translationKey: `item:${(0,Qk.dd)(kk)}`
       }
     }
-    const HE = {
+    const Pk = {
         name: "decorativeArmour",
-        materials: PE.g,
-        kinds: AE.e,
-        inheritsFrom: EE => ({
+        materials: gk.d,
+        kinds: Uk.e,
+        inheritsFrom: kk => ({
           material: "Diamond",
-          kind: EE
+          kind: kk
         }),
-        displayName: bE
+        displayName: Rk
       },
-      hE = {
+      Lk = {
         name: "keys",
         materials: ["Wooden", "Stone", "Iron", "Gold", "Diamond"],
         kinds: ["Key"],
@@ -667,40 +667,40 @@ export const modules = {
           heldItemScale: 1,
           stackable: !0
         }),
-        displayName: bE
+        displayName: Rk
       },
-      jE = {
+      ik = {
         Staff: "Club",
         Shard: "Fragment"
       },
-      zE = [yE, HE, {
+      Ik = [Ck, Pk, {
         name: "elemental",
-        materials: PE.p,
-        kinds: ["Shard", "Sword", "Bow", "Crossbow", "Crossbow Charged", "Spear", "Dagger", "Club", "Mace", "Whip", "Staff", ...AE.e],
-        inheritsFrom: EE => {
-          var mE;
+        materials: gk.n,
+        kinds: ["Shard", "Sword", "Bow", "Crossbow", "Crossbow Charged", "Spear", "Dagger", "Club", "Mace", "Whip", "Staff", ...Uk.e],
+        inheritsFrom: kk => {
+          var mk;
           return {
             material: "Diamond",
-            kind: null !== (mE = jE[EE]) && void 0 !== mE ? mE : EE
+            kind: null !== (mk = ik[kk]) && void 0 !== mk ? mk : kk
           }
         },
         hiddenKinds: ["Crossbow Charged"],
-        displayName: bE,
-        description: (EE, mE) => {
-          if ("Shard" === mE) return {
-            translationKey: "Sanguine" === EE || "Astral" === EE ? "item:forgeFragmentDescription" : "item:elementalShardDescription"
+        displayName: Rk,
+        description: (kk, mk) => {
+          if ("Shard" === mk) return {
+            translationKey: "Sanguine" === kk || "Astral" === kk ? "item:forgeFragmentDescription" : "item:elementalShardDescription"
           }
         }
-      }, hE];
-    var QE = XE(9822),
-      SE = XE(9826),
-      iE = XE(9844);
-    const sE = {
+      }, Lk];
+    var Tk = Gk(9897),
+      vk = Gk(9901),
+      Sk = Gk(9905);
+    const uk = {
         comboWindowMs: 800,
         comboMultipliers: [.5, 2 / 3, 5 / 6, 1],
         backstabAngle: 2 * Math.PI / 3
       },
-      RE = {
+      Dk = {
         "Wood Pickaxe": {
           displayName: {
             translationKey: "item:woodPickaxe"
@@ -1223,7 +1223,7 @@ export const modules = {
           weight: 1,
           heldItemScale: 1,
           stackable: !1,
-          iK: [15, 15, 15],
+          pD: [15, 15, 15],
           spotlightRange: 20,
           spotlightConeAngle: 60,
           firstPersonHeldRotationOffset: [-.34, -.014, .081],
@@ -1242,7 +1242,7 @@ export const modules = {
           heldItemScale: 1,
           stackable: !1,
           armourReduction: .07,
-          iK: [15, 14, 11],
+          pD: [15, 14, 11],
           spotlightRange: 12,
           spotlightConeAngle: 90
         },
@@ -2624,40 +2624,40 @@ export const modules = {
           heldItemScale: 1,
           stackable: !0
         },
-        ... function(EE, mE, XE) {
-          console.assert(4 === XE.length, "Must have 4 textures for bowl fill metadatas");
-          const uE = {
-            ...mE
+        ... function(kk, mk, Gk) {
+          console.assert(4 === Gk.length, "Must have 4 textures for bowl fill metadatas");
+          const Qk = {
+            ...mk
           };
-          delete uE.rootMetaDesc, delete uE.textureInfo, delete uE.afterEatenItem;
-          const OE = `Partially Full ${EE}`,
-            pE = `Half Full ${EE}`,
-            lE = `Nearly Full ${EE}`,
-            UE = EE;
+          delete Qk.rootMetaDesc, delete Qk.textureInfo, delete Qk.afterEatenItem;
+          const hk = `Partially Full ${kk}`,
+            ck = `Half Full ${kk}`,
+            xk = `Nearly Full ${kk}`,
+            Hk = kk;
           return {
-            [OE]: {
-              ...mE,
-              textureInfo: XE[0],
+            [hk]: {
+              ...mk,
+              textureInfo: Gk[0],
               afterEatenItem: "Bowl",
-              rootMetaDesc: `${OE}|meta|charging1`
+              rootMetaDesc: `${hk}|meta|charging1`
             },
-            [pE]: {
-              ...mE,
-              textureInfo: XE[1],
-              afterEatenItem: OE,
-              rootMetaDesc: `${pE}|meta|charging1`
+            [ck]: {
+              ...mk,
+              textureInfo: Gk[1],
+              afterEatenItem: hk,
+              rootMetaDesc: `${ck}|meta|charging1`
             },
-            [lE]: {
-              ...mE,
-              textureInfo: XE[2],
-              afterEatenItem: pE,
-              rootMetaDesc: `${lE}|meta|charging1`
+            [xk]: {
+              ...mk,
+              textureInfo: Gk[2],
+              afterEatenItem: ck,
+              rootMetaDesc: `${xk}|meta|charging1`
             },
-            [UE]: {
-              ...mE,
-              textureInfo: XE[3],
-              afterEatenItem: lE,
-              rootMetaDesc: `${UE}|meta|charging1`
+            [Hk]: {
+              ...mk,
+              textureInfo: Gk[3],
+              afterEatenItem: xk,
+              rootMetaDesc: `${Hk}|meta|charging1`
             }
           }
         }("Bowl of Cranberries", {
@@ -2712,7 +2712,7 @@ export const modules = {
           description: {
             translationKey: "item:glowingSoupDescription"
           },
-          iK: [4, 11, 11],
+          pD: [4, 11, 11],
           rootMetaDesc: "Glowing Soup|meta|charging1"
         },
         "Night Vision Soup": {
@@ -2787,7 +2787,7 @@ export const modules = {
           weight: 1,
           heldItemScale: 1,
           stackable: !1,
-          iK: [12, 7, 2]
+          pD: [12, 7, 2]
         },
         Boat: {
           displayName: {
@@ -2944,20 +2944,20 @@ export const modules = {
           heldItemScale: 1,
           stackable: !1
         },
-        ...(0, UE.E)((EE => `${EE} Kart`), {
-          displayName: EE => ({
-            translationKey: `item:${(0,uE.ld)(EE)}Kart`
+        ...(0, Hk.E)((kk => `${kk} Kart`), {
+          displayName: kk => ({
+            translationKey: `item:${(0,Qk.dd)(kk)}Kart`
           }),
-          textureInfo: EE => `${(0,uE.od)(EE)}_kart`,
-          heldItemGlb: EE => `${EE} Kart Item`,
+          textureInfo: kk => `${(0,Qk.ed)(kk)}_kart`,
+          heldItemGlb: kk => `${kk} Kart Item`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
           stackable: !1
         }),
-        ...(0, UE.E)((EE => `INTERNAL_MESH_${EE} Kart`), {
-          textureInfo: EE => `${(0,uE.od)(EE)}_kart`,
-          heldItemGlb: EE => `${EE} Kart`,
+        ...(0, Hk.E)((kk => `INTERNAL_MESH_${kk} Kart`), {
+          textureInfo: kk => `${(0,Qk.ed)(kk)}_kart`,
+          heldItemGlb: kk => `${kk} Kart`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -3384,7 +3384,7 @@ export const modules = {
           description: "Primary spread shot from Scatter in Heroes v Brainrots",
           secondaryDamage: 8
         },
-        ...CE("Wood Bow", {
+        ...Zk("Wood Bow", {
           displayName: {
             translationKey: "item:woodBow"
           },
@@ -3403,7 +3403,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...CE("Stone Bow", {
+        ...Zk("Stone Bow", {
           displayName: {
             translationKey: "item:stoneBow"
           },
@@ -3422,7 +3422,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...CE("Iron Bow", {
+        ...Zk("Iron Bow", {
           displayName: {
             translationKey: "item:ironBow"
           },
@@ -3441,7 +3441,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...CE("Gold Bow", {
+        ...Zk("Gold Bow", {
           displayName: {
             translationKey: "item:goldBow"
           },
@@ -3460,7 +3460,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...CE("Diamond Bow", {
+        ...Zk("Diamond Bow", {
           displayName: {
             translationKey: "item:diamondBow"
           },
@@ -3479,7 +3479,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...CE("Wood Crossbow", {
+        ...Zk("Wood Crossbow", {
           displayName: {
             translationKey: "item:woodCrossbow"
           },
@@ -3497,7 +3497,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...CE("Stone Crossbow", {
+        ...Zk("Stone Crossbow", {
           displayName: {
             translationKey: "item:stoneCrossbow"
           },
@@ -3515,7 +3515,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...CE("Iron Crossbow", {
+        ...Zk("Iron Crossbow", {
           displayName: {
             translationKey: "item:ironCrossbow"
           },
@@ -3533,7 +3533,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...CE("Gold Crossbow", {
+        ...Zk("Gold Crossbow", {
           displayName: {
             translationKey: "item:goldCrossbow"
           },
@@ -3551,7 +3551,7 @@ export const modules = {
           },
           requiresArrow: !0
         }),
-        ...CE("Diamond Crossbow", {
+        ...Zk("Diamond Crossbow", {
           displayName: {
             translationKey: "item:diamondCrossbow"
           },
@@ -3655,71 +3655,71 @@ export const modules = {
           stackable: !0,
           secondaryDamage: 1
         },
-        ... function(EE, mE) {
-          console.assert("meta|dir1" === mE.rootMetaDesc.split("|").slice(1).join("|"), "charging root item .rootMetaDesc must be |meta|dir1");
-          const XE = {
-            ...mE
+        ... function(kk, mk) {
+          console.assert("meta|dir1" === mk.rootMetaDesc.split("|").slice(1).join("|"), "charging root item .rootMetaDesc must be |meta|dir1");
+          const Gk = {
+            ...mk
           };
-          return delete XE.rootMetaDesc, {
-            [EE]: {
-              ...mE,
-              heldItemGlb: EE,
-              textureInfo: mE.textureName
+          return delete Gk.rootMetaDesc, {
+            [kk]: {
+              ...mk,
+              heldItemGlb: kk,
+              textureInfo: mk.textureName
             },
-            [`${EE}|meta|dir2`]: {
-              ...XE,
-              displayName: EE,
-              textureInfo: `${mE.textureName}_dir_2`
+            [`${kk}|meta|dir2`]: {
+              ...Gk,
+              displayName: kk,
+              textureInfo: `${mk.textureName}_dir_2`
             },
-            [`${EE}|meta|dir3`]: {
-              ...XE,
-              displayName: EE,
-              textureInfo: `${mE.textureName}_dir_3`
+            [`${kk}|meta|dir3`]: {
+              ...Gk,
+              displayName: kk,
+              textureInfo: `${mk.textureName}_dir_3`
             },
-            [`${EE}|meta|dir4`]: {
-              ...XE,
-              displayName: EE,
-              textureInfo: `${mE.textureName}_dir_4`
+            [`${kk}|meta|dir4`]: {
+              ...Gk,
+              displayName: kk,
+              textureInfo: `${mk.textureName}_dir_4`
             },
-            [`${EE}|meta|dir5`]: {
-              ...XE,
-              displayName: EE,
-              textureInfo: `${mE.textureName}_dir_5`
+            [`${kk}|meta|dir5`]: {
+              ...Gk,
+              displayName: kk,
+              textureInfo: `${mk.textureName}_dir_5`
             },
-            [`${EE}|meta|dir6`]: {
-              ...XE,
-              displayName: EE,
-              textureInfo: `${mE.textureName}_dir_6`
+            [`${kk}|meta|dir6`]: {
+              ...Gk,
+              displayName: kk,
+              textureInfo: `${mk.textureName}_dir_6`
             },
-            [`${EE}|meta|dir7`]: {
-              ...XE,
-              displayName: EE,
-              textureInfo: `${mE.textureName}_dir_7`
+            [`${kk}|meta|dir7`]: {
+              ...Gk,
+              displayName: kk,
+              textureInfo: `${mk.textureName}_dir_7`
             },
-            [`${EE}|meta|dir8`]: {
-              ...XE,
-              displayName: EE,
-              textureInfo: `${mE.textureName}_dir_8`
+            [`${kk}|meta|dir8`]: {
+              ...Gk,
+              displayName: kk,
+              textureInfo: `${mk.textureName}_dir_8`
             },
-            [`${EE}|meta|dir9`]: {
-              ...XE,
-              displayName: EE,
-              textureInfo: `${mE.textureName}_dir_9`
+            [`${kk}|meta|dir9`]: {
+              ...Gk,
+              displayName: kk,
+              textureInfo: `${mk.textureName}_dir_9`
             },
-            [`${EE}|meta|dir10`]: {
-              ...XE,
-              displayName: EE,
-              textureInfo: `${mE.textureName}_dir_10`
+            [`${kk}|meta|dir10`]: {
+              ...Gk,
+              displayName: kk,
+              textureInfo: `${mk.textureName}_dir_10`
             },
-            [`${EE}|meta|dir11`]: {
-              ...XE,
-              displayName: EE,
-              textureInfo: `${mE.textureName}_dir_11`
+            [`${kk}|meta|dir11`]: {
+              ...Gk,
+              displayName: kk,
+              textureInfo: `${mk.textureName}_dir_11`
             },
-            [`${EE}|meta|dir12`]: {
-              ...XE,
-              displayName: EE,
-              textureInfo: `${mE.textureName}_dir_12`
+            [`${kk}|meta|dir12`]: {
+              ...Gk,
+              displayName: kk,
+              textureInfo: `${mk.textureName}_dir_12`
             }
           }
         }("Compass", {
@@ -5952,61 +5952,61 @@ export const modules = {
           heldItemScale: 1,
           stackable: !0
         },
-        ...eE("AK-47", {
+        ...Xk("AK-47", {
           heldItemScale: 2
         }),
-        ...eE("M16", {
+        ...Xk("M16", {
           heldItemScale: 2
         }),
-        ...eE("MP40", {
+        ...Xk("MP40", {
           heldItemScale: 2.5
         }),
-        ...eE("TAR-21", {
+        ...Xk("TAR-21", {
           heldItemScale: 2.5
         }),
-        ...eE("M1911", {
+        ...Xk("M1911", {
           heldItemScale: 2
         }),
-        ...eE("One Shot Pistol", {
+        ...Xk("One Shot Pistol", {
           heldItemScale: 2,
           heldItemGlb: "M1911",
           textureInfo: "M1911"
         }),
-        ...eE("Double Barrel", {
+        ...Xk("Double Barrel", {
           heldItemScale: 2.5,
           textureInfo: "Double-barreled"
         }),
-        ...eE("AWP", {
+        ...Xk("AWP", {
           heldItemScale: 3
         }),
-        ...eE("Deagle", {
+        ...Xk("Deagle", {
           heldItemScale: 2
         }),
-        ...eE("Striker-12", {
+        ...Xk("Striker-12", {
           heldItemScale: 2.5
         }),
-        ...eE("VSR", {
+        ...Xk("VSR", {
           heldItemScale: 2.5
         }),
-        ...eE("DMR", {
+        ...Xk("DMR", {
           heldItemScale: 2.5
         }),
-        ...eE("Minigun", {
+        ...Xk("Minigun", {
           heldItemScale: 3
         }),
-        ...eE("FMR", {
+        ...Xk("FMR", {
           heldItemScale: 2
         }),
-        ...eE("SKAR", {
+        ...Xk("SKAR", {
           heldItemScale: 2.5
         }),
-        ...eE("Block-19", {
+        ...Xk("Block-19", {
           heldItemScale: 2.5
         }),
-        ...eE("Mini Izu", {
+        ...Xk("Mini Izu", {
           heldItemScale: 2
         }),
-        ...eE("GPMG", {
+        ...Xk("GPMG", {
           heldItemScale: 2.8
         }),
         "Gold Coin": {
@@ -6129,12 +6129,12 @@ export const modules = {
           },
           bridgeLength: 16
         },
-        ...(0, UE.E)((EE => `${EE} Balloon`), {
-          displayName: EE => ({
-            translationKey: `item:${(0,uE.ld)(EE)}Balloon`
+        ...(0, Hk.E)((kk => `${kk} Balloon`), {
+          displayName: kk => ({
+            translationKey: `item:${(0,Qk.dd)(kk)}Balloon`
           }),
-          textureInfo: EE => `${(0,uE.od)(EE)}_balloon`,
-          heldItemGlb: EE => `${EE} Balloon Item`,
+          textureInfo: kk => `${(0,Qk.ed)(kk)}_balloon`,
+          heldItemGlb: kk => `${kk} Balloon Item`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -6143,19 +6143,19 @@ export const modules = {
             translationKey: "item:balloonDescription"
           }
         }),
-        ...(0, UE.E)((EE => `INTERNAL_MESH_${EE} Balloon`), {
-          textureInfo: EE => `${(0,uE.od)(EE)}_balloon`,
-          heldItemGlb: EE => `${EE} Balloon`,
+        ...(0, Hk.E)((kk => `INTERNAL_MESH_${kk} Balloon`), {
+          textureInfo: kk => `${(0,Qk.ed)(kk)}_balloon`,
+          heldItemGlb: kk => `${kk} Balloon`,
           type: "Item",
           weight: 1,
           heldItemScale: 4,
           stackable: !1
         }),
-        ...(0, UE.E)((EE => `${EE} Popup Tower`), {
-          displayName: EE => ({
-            translationKey: `item:${(0,uE.ld)(EE)}PopupTower`
+        ...(0, Hk.E)((kk => `${kk} Popup Tower`), {
+          displayName: kk => ({
+            translationKey: `item:${(0,Qk.dd)(kk)}PopupTower`
           }),
-          textureInfo: EE => `${(0,uE.od)(EE)}_popup_tower`,
+          textureInfo: kk => `${(0,Qk.ed)(kk)}_popup_tower`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -6164,11 +6164,11 @@ export const modules = {
             translationKey: "item:popupTowerDescription"
           }
         }),
-        ...(0, UE.E)((EE => `${EE} Paintball Gun`), {
-          displayName: EE => ({
-            translationKey: `item:${(0,uE.ld)(EE)}PaintballGun`
+        ...(0, Hk.E)((kk => `${kk} Paintball Gun`), {
+          displayName: kk => ({
+            translationKey: `item:${(0,Qk.dd)(kk)}PaintballGun`
           }),
-          textureInfo: EE => `${(0,uE.od)(EE)}_paintball_gun`,
+          textureInfo: kk => `${(0,Qk.ed)(kk)}_paintball_gun`,
           type: "FullAuto",
           weight: 1,
           heldItemScale: .5,
@@ -6181,11 +6181,11 @@ export const modules = {
           holdAsAiming: !0,
           hideAimingUI: !0
         }),
-        ...(0, UE.E)((EE => `${EE} Paintball`), {
-          displayName: EE => ({
-            translationKey: `item:${(0,uE.ld)(EE)}Paintball`
+        ...(0, Hk.E)((kk => `${kk} Paintball`), {
+          displayName: kk => ({
+            translationKey: `item:${(0,Qk.dd)(kk)}Paintball`
           }),
-          textureInfo: EE => `${(0,uE.od)(EE)}_paintball`,
+          textureInfo: kk => `${(0,Qk.ed)(kk)}_paintball`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -6194,11 +6194,11 @@ export const modules = {
             translationKey: "item:paintballDescription"
           }
         }),
-        ...(0, UE.E)((EE => `${EE} Heavy Paintball Gun`), {
-          displayName: EE => ({
-            translationKey: `item:${(0,uE.ld)(EE)}HeavyPaintballGun`
+        ...(0, Hk.E)((kk => `${kk} Heavy Paintball Gun`), {
+          displayName: kk => ({
+            translationKey: `item:${(0,Qk.dd)(kk)}HeavyPaintballGun`
           }),
-          textureInfo: EE => `${(0,uE.od)(EE)}_heavy_paintball_gun`,
+          textureInfo: kk => `${(0,Qk.ed)(kk)}_heavy_paintball_gun`,
           type: "FullAuto",
           weight: 1,
           heldItemScale: 1,
@@ -6211,11 +6211,11 @@ export const modules = {
           holdAsAiming: !0,
           hideAimingUI: !0
         }),
-        ...(0, UE.E)((EE => `${EE} Paintball Explosive Item`), {
-          displayName: EE => ({
-            translationKey: `item:${(0,uE.ld)(EE)}PaintballExplosive`
+        ...(0, Hk.E)((kk => `${kk} Paintball Explosive Item`), {
+          displayName: kk => ({
+            translationKey: `item:${(0,Qk.dd)(kk)}PaintballExplosive`
           }),
-          textureInfo: EE => `explosive_paint_${(0,uE.od)(EE)}`,
+          textureInfo: kk => `explosive_paint_${(0,Qk.ed)(kk)}`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -6224,11 +6224,11 @@ export const modules = {
             translationKey: "item:paintballExplosiveDescription"
           }
         }),
-        ...(0, UE.E)((EE => `${EE} Sticky Paintball Explosive Item`), {
-          displayName: EE => ({
-            translationKey: `item:${(0,uE.ld)(EE)}StickyPaintballExplosive`
+        ...(0, Hk.E)((kk => `${kk} Sticky Paintball Explosive Item`), {
+          displayName: kk => ({
+            translationKey: `item:${(0,Qk.dd)(kk)}StickyPaintballExplosive`
           }),
-          textureInfo: EE => `explosive_paint_sticky_${(0,uE.od)(EE)}`,
+          textureInfo: kk => `explosive_paint_sticky_${(0,Qk.ed)(kk)}`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -6237,11 +6237,11 @@ export const modules = {
             translationKey: "item:stickyPaintballExplosiveDescription"
           }
         }),
-        ...(0, UE.E)((EE => `${EE} Seeking Paintball Explosive Item`), {
-          displayName: EE => ({
-            translationKey: `item:${(0,uE.ld)(EE)}SeekingPaintballExplosive`
+        ...(0, Hk.E)((kk => `${kk} Seeking Paintball Explosive Item`), {
+          displayName: kk => ({
+            translationKey: `item:${(0,Qk.dd)(kk)}SeekingPaintballExplosive`
           }),
-          textureInfo: EE => `explosive_paint_seeking_${(0,uE.od)(EE)}`,
+          textureInfo: kk => `explosive_paint_seeking_${(0,Qk.ed)(kk)}`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -6250,11 +6250,11 @@ export const modules = {
             translationKey: "item:seekingPaintballExplosiveDescription"
           }
         }),
-        ...(0, UE.E)((EE => `${EE} Quick Paintball Explosive Item`), {
-          displayName: EE => ({
-            translationKey: `item:${(0,uE.ld)(EE)}QuickPaintballExplosive`
+        ...(0, Hk.E)((kk => `${kk} Quick Paintball Explosive Item`), {
+          displayName: kk => ({
+            translationKey: `item:${(0,Qk.dd)(kk)}QuickPaintballExplosive`
           }),
-          textureInfo: EE => `explosive_paint_quick_${(0,uE.od)(EE)}`,
+          textureInfo: kk => `explosive_paint_quick_${(0,Qk.ed)(kk)}`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -6263,17 +6263,17 @@ export const modules = {
             translationKey: "item:quickPaintballExplosiveDescription"
           }
         }),
-        ... function(EE, mE) {
-          const XE = {},
-            uE = (0, UE.E)(EE, mE);
-          for (const OE in uE) Object.assign(XE, CE(OE, uE[OE]));
-          return XE
-        }((EE => `${EE} Paint Bow`), {
-          displayName: EE => ({
-            translationKey: `item:${(0,uE.ld)(EE)}PaintBow`
+        ... function(kk, mk) {
+          const Gk = {},
+            Qk = (0, Hk.E)(kk, mk);
+          for (const hk in Qk) Object.assign(Gk, Zk(hk, Qk[hk]));
+          return Gk
+        }((kk => `${kk} Paint Bow`), {
+          displayName: kk => ({
+            translationKey: `item:${(0,Qk.dd)(kk)}PaintBow`
           }),
-          textureName: EE => `${(0,uE.od)(EE)}_paint_bow`,
-          rootMetaDesc: EE => `${EE} Paint Bow|meta|charging1`,
+          textureName: kk => `${(0,Qk.ed)(kk)}_paint_bow`,
+          rootMetaDesc: kk => `${kk} Paint Bow|meta|charging1`,
           type: "Chargeable",
           weight: 1,
           heldItemScale: 1.25,
@@ -6286,22 +6286,22 @@ export const modules = {
           },
           minChargeStateToUse: 0
         }),
-        ...Object.fromEntries(DE.l.map((EE => {
-          const mE = (0, uE.ld)(EE),
-            XE = (0, uE.od)(EE);
-          return [(0, uE.Ib)(EE), {
+        ...Object.fromEntries(Jk.k.map((kk => {
+          const mk = (0, Qk.dd)(kk),
+            Gk = (0, Qk.ed)(kk);
+          return [(0, Qk.Lb)(kk), {
             displayName: {
-              translationKey: `item:${mE}SpawnOrb`
+              translationKey: `item:${mk}SpawnOrb`
             },
             type: "Item",
-            textureInfo: `${XE}_spawn_orb`,
+            textureInfo: `${Gk}_spawn_orb`,
             weight: 1,
             heldItemScale: 1,
             stackable: !0,
             description: {
-              translationKey: `item:${mE}SpawnOrbDescription`,
+              translationKey: `item:${mk}SpawnOrbDescription`,
               params: {
-                mob: EE
+                mob: kk
               }
             }
           }]
@@ -6319,25 +6319,25 @@ export const modules = {
             translationKey: "item:mobCatcherDescription"
           }
         },
-        ...Object.fromEntries(DE.i.flatMap((EE => {
-          const mE = (0, uE.od)(EE);
-          return DE.j[EE].map((XE => {
-            var OE;
-            const pE = "default" !== XE && (null === (OE = ME[EE]) || void 0 === OE ? void 0 : OE.includes(XE)),
-              lE = pE ? {
-                heldItemGlb: (0, uE.sb)(EE, "default")
+        ...Object.fromEntries(Jk.i.flatMap((kk => {
+          const mk = (0, Qk.ed)(kk);
+          return Jk.j[kk].map((Gk => {
+            var hk;
+            const ck = "default" !== Gk && (null === (hk = ek[kk]) || void 0 === hk ? void 0 : hk.includes(Gk)),
+              xk = ck ? {
+                heldItemGlb: (0, Qk.tb)(kk, "default")
               } : {};
-            return [(0, uE.sb)(EE, XE), {
+            return [(0, Qk.tb)(kk, Gk), {
               type: "Item",
-              textureInfo: `caught_${mE}_${pE?"default":XE}`,
+              textureInfo: `caught_${mk}_${ck?"default":Gk}`,
               weight: 1,
               heldItemScale: 1,
               stackable: !1,
-              ...lE
+              ...xk
             }]
           }))
         }))),
-        ...CE("Timed Spike Bomb", {
+        ...Zk("Timed Spike Bomb", {
           displayName: {
             translationKey: "item:timedSpikeBomb"
           },
@@ -6507,11 +6507,11 @@ export const modules = {
           },
           secondaryDamage: 15
         },
-        ...(0, UE.E)((EE => `${EE} Firecracker`), {
-          displayName: EE => ({
-            translationKey: `item:${(0,uE.ld)(EE)}Firecracker`
+        ...(0, Hk.E)((kk => `${kk} Firecracker`), {
+          displayName: kk => ({
+            translationKey: `item:${(0,Qk.dd)(kk)}Firecracker`
           }),
-          textureInfo: EE => `firecracker_${(0,uE.od)(EE)}`,
+          textureInfo: kk => `firecracker_${(0,Qk.ed)(kk)}`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -6549,11 +6549,11 @@ export const modules = {
           },
           secondaryDamage: 15
         },
-        ...(0, UE.E)((EE => `${EE} Firecracker Pebble`), {
-          displayName: EE => ({
-            translationKey: `item:${(0,uE.ld)(EE)}FirecrackerPebble`
+        ...(0, Hk.E)((kk => `${kk} Firecracker Pebble`), {
+          displayName: kk => ({
+            translationKey: `item:${(0,Qk.dd)(kk)}FirecrackerPebble`
           }),
-          textureInfo: EE => `firecracker_pebble_${(0,uE.od)(EE)}`,
+          textureInfo: kk => `firecracker_pebble_${(0,Qk.ed)(kk)}`,
           type: "Item",
           weight: 1,
           heldItemScale: 1,
@@ -8464,7 +8464,7 @@ export const modules = {
           attackCooldownMs: 250,
           knockbackHorizontalScalar: .4,
           knockbackVerticalScalar: .8,
-          comboInfo: sE,
+          comboInfo: uk,
           description: {
             translationKey: "item:daggerDescription"
           },
@@ -8486,7 +8486,7 @@ export const modules = {
           attackCooldownMs: 250,
           knockbackHorizontalScalar: .4,
           knockbackVerticalScalar: .8,
-          comboInfo: sE,
+          comboInfo: uk,
           description: {
             translationKey: "item:daggerDescription"
           },
@@ -8508,7 +8508,7 @@ export const modules = {
           attackCooldownMs: 250,
           knockbackHorizontalScalar: .4,
           knockbackVerticalScalar: .8,
-          comboInfo: sE,
+          comboInfo: uk,
           description: {
             translationKey: "item:daggerDescription"
           },
@@ -8530,7 +8530,7 @@ export const modules = {
           attackCooldownMs: 250,
           knockbackHorizontalScalar: .4,
           knockbackVerticalScalar: .8,
-          comboInfo: sE,
+          comboInfo: uk,
           description: {
             translationKey: "item:daggerDescription"
           },
@@ -8552,7 +8552,7 @@ export const modules = {
           attackCooldownMs: 250,
           knockbackHorizontalScalar: .4,
           knockbackVerticalScalar: .8,
-          comboInfo: sE,
+          comboInfo: uk,
           description: {
             translationKey: "item:daggerDescription"
           },
@@ -8574,7 +8574,7 @@ export const modules = {
           attackCooldownMs: 250,
           knockbackHorizontalScalar: .4,
           knockbackVerticalScalar: .8,
-          comboInfo: sE,
+          comboInfo: uk,
           description: {
             translationKey: "item:daggerDescription"
           },
@@ -9319,7 +9319,7 @@ export const modules = {
           heldItemScale: 1,
           stackable: !0
         },
-        ...LE("Wood Clock", "clock_wood", {
+        ...nk("Wood Clock", "clock_wood", {
           displayName: {
             translationKey: "item:woodClock"
           },
@@ -9331,7 +9331,7 @@ export const modules = {
             translationKey: "item:clockDescription"
           }
         }),
-        ...LE("Gold Clock", "clock_gold", {
+        ...nk("Gold Clock", "clock_gold", {
           displayName: {
             translationKey: "item:goldClock"
           },
@@ -9506,111 +9506,111 @@ export const modules = {
           weight: 1,
           heldItemScale: 1,
           stackable: !1,
-          iK: [12, 7, 2]
+          pD: [12, 7, 2]
         }
       };
-    for (const nE of zE)
-      for (const EE of nE.materials)
-        for (const mE of nE.kinds) {
-          var BE, fE, KE, gE;
-          const XE = null === (BE = nE.inheritsFrom) || void 0 === BE ? void 0 : BE.call(nE, mE),
-            OE = JE(EE, mE);
-          if (RE[OE]) throw new Error(`Item family "${nE.name}" would overwrite the existing item "${OE}"`);
-          const pE = {
-              displayName: null !== (fE = null === (KE = nE.displayName) || void 0 === KE ? void 0 : KE.call(nE, OE)) && void 0 !== fE ? fE : OE
+    for (const Vk of Ik)
+      for (const kk of Vk.materials)
+        for (const mk of Vk.kinds) {
+          var ak, wk, Ek, Yk;
+          const Gk = null === (ak = Vk.inheritsFrom) || void 0 === ak ? void 0 : ak.call(Vk, mk),
+            hk = pk(kk, mk);
+          if (Dk[hk]) throw new Error(`Item family "${Vk.name}" would overwrite the existing item "${hk}"`);
+          const ck = {
+              displayName: null !== (wk = null === (Ek = Vk.displayName) || void 0 === Ek ? void 0 : Ek.call(Vk, hk)) && void 0 !== wk ? wk : hk
             },
-            lE = null === (gE = nE.description) || void 0 === gE ? void 0 : gE.call(nE, EE, mE);
-          if (void 0 !== lE && (pE.description = lE), !XE) {
-            if (!nE.metadata) throw new Error(`Item family "${nE.name}" declares neither inheritsFrom nor metadata`);
-            const EE = (0, uE.od)(OE);
-            RE[OE] = {
-              ...nE.metadata(mE),
-              ...pE,
-              textureInfo: EE,
-              heldItemGlb: EE
+            xk = null === (Yk = Vk.description) || void 0 === Yk ? void 0 : Yk.call(Vk, kk, mk);
+          if (void 0 !== xk && (ck.description = xk), !Gk) {
+            if (!Vk.metadata) throw new Error(`Item family "${Vk.name}" declares neither inheritsFrom nor metadata`);
+            const kk = (0, Qk.ed)(hk);
+            Dk[hk] = {
+              ...Vk.metadata(mk),
+              ...ck,
+              textureInfo: kk,
+              heldItemGlb: kk
             };
             continue
           }
-          const UE = JE(XE.material, XE.kind);
-          if (!RE[UE]) throw new Error(`Item family "${nE.name}" inherits "${OE}" from "${UE}", which is not registered`);
-          for (const uE of oE) {
-            const lE = RE[`${UE}${uE}`];
-            if (!lE) continue;
-            const DE = TE(lE.textureInfo, XE, EE, mE),
-              qE = {
-                ...lE,
-                ...pE,
-                textureInfo: DE,
-                heldItemGlb: DE
+          const Hk = pk(Gk.material, Gk.kind);
+          if (!Dk[Hk]) throw new Error(`Item family "${Vk.name}" inherits "${hk}" from "${Hk}", which is not registered`);
+          for (const Qk of lk) {
+            const xk = Dk[`${Hk}${Qk}`];
+            if (!xk) continue;
+            const Jk = qk(xk.textureInfo, Gk, kk, mk),
+              dk = {
+                ...xk,
+                ...ck,
+                textureInfo: Jk,
+                heldItemGlb: Jk
               };
-            lE.rootMetaDesc && (qE.rootMetaDesc = lE.rootMetaDesc.replace(UE, OE)), RE[`${OE}${uE}`] = qE
+            xk.rootMetaDesc && (dk.rootMetaDesc = xk.rootMetaDesc.replace(Hk, hk)), Dk[`${hk}${Qk}`] = dk
           }
         }
-    RE["Cracked Rubellite Pickaxe"] = {
-      ...RE["Rubellite Pickaxe"],
+    Dk["Cracked Rubellite Pickaxe"] = {
+      ...Dk["Rubellite Pickaxe"],
       displayName: "Cracked Rubellite Pickaxe",
       description: "Ruby calls it cracked, not beaten. A sturdy pickaxe ready for the stubborn stone in her mine.",
       multiplier: 4.75,
       level: 3,
       damage: 24
     };
-    for (const [nE, VE] of [
+    for (const [Vk, zk] of [
         ["Goldheart Engine", "goldheartEngine"],
         ["Deepbite Drill Tip", "deepbiteDrillTip"],
         ["Empty Fuel Cell", "emptyFuelCell"],
         ["Blackfire Fuel Cell", "blackfireFuelCell"]
-      ]) RE[nE] = {
+      ]) Dk[Vk] = {
       displayName: {
-        translationKey: `item:${VE}`
+        translationKey: `item:${zk}`
       },
       description: {
-        translationKey: `item:${VE}Description`
+        translationKey: `item:${zk}Description`
       },
       type: "Item",
-      textureInfo: (0, uE.od)(nE),
+      textureInfo: (0, Qk.ed)(Vk),
       weight: 1,
       heldItemScale: 1,
       stackable: !0
     };
-    for (const [nE, VE] of [
+    for (const [Vk, zk] of [
         ["Doom Rivet", "doomRivet"],
         ["Doom Crest", "doomCrest"]
-      ]) RE[nE] = {
+      ]) Dk[Vk] = {
       displayName: {
-        translationKey: `item:${VE}`
+        translationKey: `item:${zk}`
       },
       description: {
-        translationKey: `item:${VE}Description`
+        translationKey: `item:${zk}Description`
       },
       type: "Item",
-      textureInfo: (0, uE.od)(nE),
+      textureInfo: (0, Qk.ed)(Vk),
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const [nE, VE, YE] of [
+    for (const [Vk, zk, Ak] of [
         ["Raw Copper", "rawCopper", "raw_copper"],
         ["Copper Bar", "copperBar", "copper_bar"],
         ["Iron Grit", "ironGrit", "iron_grit"],
         ["Gold Grit", "goldGrit", "gold_grit"],
         ["Copper Grit", "copperGrit", "copper_grit"],
         ["Charcoal", "charcoal", "charcoal"]
-      ]) RE[nE] = {
+      ]) Dk[Vk] = {
       displayName: {
-        translationKey: `item:${VE}`
+        translationKey: `item:${zk}`
       },
       description: {
-        translationKey: `item:${VE}Description`
+        translationKey: `item:${zk}Description`
       },
       type: "Item",
-      textureInfo: YE,
+      textureInfo: Ak,
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    RE["Recall Beacon"] = {
+    Dk["Recall Beacon"] = {
       displayName: {
         translationKey: "item:recallBeacon"
       },
@@ -9623,7 +9623,7 @@ export const modules = {
       heldItemScale: 1,
       stackable: !1,
       showInCreativeInven: !1
-    }, RE["Iron Hammer"] = {
+    }, Dk["Iron Hammer"] = {
       displayName: {
         translationKey: "item:ironHammer"
       },
@@ -9641,25 +9641,25 @@ export const modules = {
       level: 3,
       showInCreativeInven: !1
     };
-    for (const [nE, VE, YE] of [
+    for (const [Vk, zk, Ak] of [
         ["Iron Plate", "ironPlate", "iron_plate"],
         ["Copper Wire", "copperWire", "copper_wire"],
         ["Motor", "motor", "motor"]
-      ]) RE[nE] = {
+      ]) Dk[Vk] = {
       displayName: {
-        translationKey: `item:${VE}`
+        translationKey: `item:${zk}`
       },
       description: {
-        translationKey: `item:${VE}Description`
+        translationKey: `item:${zk}Description`
       },
       type: "Item",
-      textureInfo: YE,
+      textureInfo: Ak,
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const [nE, VE, YE] of [
+    for (const [Vk, zk, Ak] of [
         ["Machine Parts", "machineParts", "machine_parts"],
         ["Relay Coil", "relayCoil", "relay_coil"],
         ["Deposit Seed (Copper)", "depositSeedCopper", "deposit_seed_copper"],
@@ -9668,21 +9668,21 @@ export const modules = {
         ["Deposit Seed (Coal)", "depositSeedCoal", "deposit_seed_coal"],
         ["Deposit Seed (Iron)", "depositSeedIron", "deposit_seed_iron"],
         ["Deposit Seed (Stone)", "depositSeedStone", "deposit_seed_stone"]
-      ]) RE[nE] = {
+      ]) Dk[Vk] = {
       displayName: {
-        translationKey: `item:${VE}`
+        translationKey: `item:${zk}`
       },
       description: {
-        translationKey: `item:${VE}Description`
+        translationKey: `item:${zk}Description`
       },
       type: "Item",
-      textureInfo: YE,
+      textureInfo: Ak,
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const [nE, VE, YE, kE] of [
+    for (const [Vk, zk, Ak, yk] of [
         ["Steel Bar", "steelBar", "steel_bar", !0],
         ["Gold Plate", "goldPlate", "gold_plate", !0],
         ["Logic Board", "logicBoard", "logic_board", !0],
@@ -9692,21 +9692,21 @@ export const modules = {
         ["Ore Lens", "oreLens", "ore_lens", !1],
         ["Homing Beacon", "homingBeacon", "homing_beacon", !1],
         ["Pull Charm", "pullCharm", "pull_charm", !1]
-      ]) RE[nE] = {
+      ]) Dk[Vk] = {
       displayName: {
-        translationKey: `item:${VE}`
+        translationKey: `item:${zk}`
       },
       description: {
-        translationKey: `item:${VE}Description`
+        translationKey: `item:${zk}Description`
       },
       type: "Item",
-      textureInfo: YE,
+      textureInfo: Ak,
       weight: 1,
       heldItemScale: 1,
-      stackable: kE,
+      stackable: yk,
       showInCreativeInven: !1
     };
-    RE["Vein Breaker"] = {
+    Dk["Vein Breaker"] = {
       displayName: {
         translationKey: "item:veinBreaker"
       },
@@ -9724,45 +9724,45 @@ export const modules = {
       level: 3,
       showInCreativeInven: !1
     };
-    for (const [nE, VE, YE, kE] of [
+    for (const [Vk, zk, Ak, yk] of [
         ["Voltite Dust", "voltiteDust", "voltite_dust", !0],
         ["Voltite Cell", "voltiteCell", "voltite_cell", !0],
         ["Sky Pack", "skyPack", "sky_pack", !1],
         ["Dusk Moss", "duskMoss", "dusk_moss", !0]
-      ]) RE[nE] = {
+      ]) Dk[Vk] = {
       displayName: {
-        translationKey: `item:${VE}`
+        translationKey: `item:${zk}`
       },
       description: {
-        translationKey: `item:${VE}Description`
+        translationKey: `item:${zk}Description`
       },
       type: "Item",
-      textureInfo: YE,
+      textureInfo: Ak,
       weight: 1,
       heldItemScale: 1,
-      stackable: kE,
+      stackable: yk,
       showInCreativeInven: !1
     };
-    for (const [nE, VE, YE] of [
+    for (const [Vk, zk, Ak] of [
         ["Star Alloy", "starAlloy", "star_alloy"],
         ["Moonstone Dust", "moonstoneDust", "moonstone_dust"],
         ["Comet Shard", "cometShard", "comet_shard"],
         ["Comet Core", "cometCore", "comet_core"]
-      ]) RE[nE] = {
+      ]) Dk[Vk] = {
       displayName: {
-        translationKey: `item:${VE}`
+        translationKey: `item:${zk}`
       },
       description: {
-        translationKey: `item:${VE}Description`
+        translationKey: `item:${zk}Description`
       },
       type: "Item",
-      textureInfo: YE,
+      textureInfo: Ak,
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    RE["Starbore Drill"] = {
+    Dk["Starbore Drill"] = {
       displayName: {
         translationKey: "item:starboreDrill"
       },
@@ -9780,21 +9780,21 @@ export const modules = {
       level: 5,
       showInCreativeInven: !1
     };
-    for (const nE of [2, 3, 4, 5, 6, 7, 8, 9, 10]) RE[`Core Tier ${nE}`] = {
+    for (const Vk of [2, 3, 4, 5, 6, 7, 8, 9, 10]) Dk[`Core Tier ${Vk}`] = {
       displayName: {
-        translationKey: `item:coreTier${nE}`
+        translationKey: `item:coreTier${Vk}`
       },
       description: {
-        translationKey: `item:coreTier${nE}Description`
+        translationKey: `item:coreTier${Vk}Description`
       },
       type: "Item",
-      textureInfo: `core_tier_${Math.min(nE,5)}`,
+      textureInfo: `core_tier_${Math.min(Vk,5)}`,
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    RE["Arc Caster"] = {
+    Dk["Arc Caster"] = {
       displayName: {
         translationKey: "item:arcCaster"
       },
@@ -9808,53 +9808,53 @@ export const modules = {
       stackable: !1,
       showInCreativeInven: !1
     };
-    for (const [nE, VE] of [
+    for (const [Vk, zk] of [
         ["Helmet", .14],
         ["Chestplate", .25],
         ["Gauntlets", .12],
         ["Leggings", .2],
         ["Boots", .11]
-      ]) RE[`Voltplate ${nE}`] = {
+      ]) Dk[`Voltplate ${Vk}`] = {
       displayName: {
-        translationKey: `item:voltplate${nE}`
+        translationKey: `item:voltplate${Vk}`
       },
       description: {
-        translationKey: `item:voltplate${nE}Description`
+        translationKey: `item:voltplate${Vk}Description`
       },
       type: "Armour",
-      textureInfo: `voltplate_${nE.toLowerCase()}`,
+      textureInfo: `voltplate_${Vk.toLowerCase()}`,
       weight: 1,
       heldItemScale: 1,
       stackable: !1,
-      armourReduction: VE,
+      armourReduction: zk,
       showInCreativeInven: !1
     };
-    for (const nE of SE.f)
-      for (const EE of SE.j) {
-        const mE = (0, SE.p)(nE, EE);
-        RE[mE] = {
+    for (const Vk of vk.h)
+      for (const kk of vk.m) {
+        const mk = (0, vk.p)(Vk, kk);
+        Dk[mk] = {
           displayName: {
-            translationKey: `item:${(0,uE.ld)(mE)}`
+            translationKey: `item:${(0,Qk.dd)(mk)}`
           },
           description: {
-            translationKey: `item:sword${EE}Description`
+            translationKey: `item:sword${kk}Description`
           },
           type: "Item",
-          textureInfo: (0, uE.od)(mE),
+          textureInfo: (0, Qk.ed)(mk),
           weight: 1,
           heldItemScale: 1,
           stackable: !0,
           showInCreativeInven: !1
         }
       }
-    RE["Moonstone Sword"] = {
-      ...RE["Diamond Sword"],
+    Dk["Moonstone Sword"] = {
+      ...Dk["Diamond Sword"],
       displayName: {
         translationKey: "item:moonstoneSword"
       },
       textureInfo: "moonstone_sword",
       showInCreativeInven: !1
-    }, RE["Magmaward Fuel"] = {
+    }, Dk["Magmaward Fuel"] = {
       displayName: {
         translationKey: "item:magmawardFuel"
       },
@@ -9868,7 +9868,7 @@ export const modules = {
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const [nE, VE, YE] of [
+    for (const [Vk, zk, Ak] of [
         ["Raw Uranium", "rawUranium", "raw_uranium"],
         ["Uranium Grit", "uraniumGrit", "uranium_grit"],
         ["Uranium Pellet", "uraniumPellet", "uranium_pellet"],
@@ -9882,46 +9882,46 @@ export const modules = {
         ["Focus Lens", "focusLens", "focus_lens"],
         ["Nova Matter", "novaMatter", "nova_matter"],
         ["Deposit Seed (Uranium)", "depositSeedUranium", "deposit_seed_uranium"]
-      ]) RE[nE] = {
+      ]) Dk[Vk] = {
       displayName: {
-        translationKey: `item:${VE}`
+        translationKey: `item:${zk}`
       },
       description: {
-        translationKey: `item:${VE}Description`
+        translationKey: `item:${zk}Description`
       },
       type: "Item",
-      textureInfo: YE,
+      textureInfo: Ak,
       weight: 1,
       heldItemScale: 1,
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const [nE, VE, YE] of [
+    for (const [Vk, zk, Ak] of [
         ["Reactor Blueprint", "reactorBlueprint", "reactor_blueprint"],
         ["Wrench", "wrench", "wrench"],
         ["Advanced Coupler", "advancedCoupler", "advanced_coupler"],
         ["Nova Coupler", "novaCoupler", "nova_upgrade"]
-      ]) RE[nE] = {
+      ]) Dk[Vk] = {
       displayName: {
-        translationKey: `item:${VE}`
+        translationKey: `item:${zk}`
       },
       description: {
-        translationKey: `item:${VE}Description`
+        translationKey: `item:${zk}Description`
       },
       type: "Item",
-      textureInfo: YE,
+      textureInfo: Ak,
       weight: 1,
       heldItemScale: 1,
       stackable: !1,
       showInCreativeInven: !1
     };
-    for (const nE of ["Arc Caster", "Power Coupler", "Advanced Coupler", "Nova Coupler"]) RE[nE].firstPersonHeldRotationOffset = RE.Flashlight.firstPersonHeldRotationOffset, RE[nE].thirdPersonHeldRotationOffset = RE.Flashlight.thirdPersonHeldRotationOffset;
-    for (const nE of [11, 12, 13, 14, 15]) RE[`Core Tier ${nE}`] = {
+    for (const Vk of ["Arc Caster", "Power Coupler", "Advanced Coupler", "Nova Coupler"]) Dk[Vk].firstPersonHeldRotationOffset = Dk.Flashlight.firstPersonHeldRotationOffset, Dk[Vk].thirdPersonHeldRotationOffset = Dk.Flashlight.thirdPersonHeldRotationOffset;
+    for (const Vk of [11, 12, 13, 14, 15]) Dk[`Core Tier ${Vk}`] = {
       displayName: {
-        translationKey: `item:coreTier${nE}`
+        translationKey: `item:coreTier${Vk}`
       },
       description: {
-        translationKey: `item:coreTier${nE}Description`
+        translationKey: `item:coreTier${Vk}Description`
       },
       type: "Item",
       textureInfo: "core_tier_5",
@@ -9930,46 +9930,46 @@ export const modules = {
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const [nE, VE, YE, kE] of [
+    for (const [Vk, zk, Ak, yk] of [
         ["Jet Chestplate", "jetChestplate", "jetpack", 0],
         ["Nova Jet Chestplate", "novaJetChestplate", "nova_jetpack", .27]
-      ]) RE[nE] = {
+      ]) Dk[Vk] = {
       displayName: {
-        translationKey: `item:${VE}`
+        translationKey: `item:${zk}`
       },
       description: {
-        translationKey: `item:${VE}Description`
+        translationKey: `item:${zk}Description`
       },
       type: "Armour",
-      textureInfo: YE,
+      textureInfo: Ak,
       weight: 1,
       heldItemScale: 1,
       stackable: !1,
-      armourReduction: kE,
+      armourReduction: yk,
       showInCreativeInven: !1
     };
-    for (const [nE, VE] of [
+    for (const [Vk, zk] of [
         ["Helmet", .15],
         ["Chestplate", .27],
         ["Gauntlets", .13],
         ["Leggings", .21],
         ["Boots", .12]
-      ]) RE[`Nova ${nE}`] = {
+      ]) Dk[`Nova ${Vk}`] = {
       displayName: {
-        translationKey: `item:nova${nE}`
+        translationKey: `item:nova${Vk}`
       },
       description: {
-        translationKey: `item:nova${nE}Description`
+        translationKey: `item:nova${Vk}Description`
       },
       type: "Armour",
-      textureInfo: `nova_${nE.toLowerCase()}`,
+      textureInfo: `nova_${Vk.toLowerCase()}`,
       weight: 1,
       heldItemScale: 1,
       stackable: !1,
-      armourReduction: VE,
+      armourReduction: zk,
       showInCreativeInven: !1
     };
-    RE["Nova Blade"] = {
+    Dk["Nova Blade"] = {
       displayName: {
         translationKey: "item:novaBlade"
       },
@@ -9986,7 +9986,7 @@ export const modules = {
       multiplier: 2,
       level: 1,
       showInCreativeInven: !1
-    }, RE["Mob Cage"] = {
+    }, Dk["Mob Cage"] = {
       displayName: {
         translationKey: "item:mobCage"
       },
@@ -10000,9 +10000,9 @@ export const modules = {
       stackable: !0,
       showInCreativeInven: !1
     };
-    for (const nE of ["Pig", "Cow", "Sheep", "Deer", "Stag"]) RE[`Caged ${nE}`] = {
+    for (const Vk of ["Pig", "Cow", "Sheep", "Deer", "Stag"]) Dk[`Caged ${Vk}`] = {
       displayName: {
-        translationKey: `item:caged${nE}`
+        translationKey: `item:caged${Vk}`
       },
       description: {
         translationKey: "item:cagedMobDescription"
@@ -10014,7 +10014,7 @@ export const modules = {
       stackable: !1,
       showInCreativeInven: !1
     };
-    RE["Nova Multitool"] = {
+    Dk["Nova Multitool"] = {
       displayName: {
         translationKey: "item:novaMultitool"
       },
@@ -10031,7 +10031,7 @@ export const modules = {
       multiplier: 1,
       level: 5,
       showInCreativeInven: !1
-    }, RE["Pocket Terminal"] = {
+    }, Dk["Pocket Terminal"] = {
       displayName: {
         translationKey: "item:pocketTerminal"
       },
@@ -10047,24 +10047,24 @@ export const modules = {
       firstPersonHeldRotationOffset: [-.53, 1.67, .02],
       thirdPersonHeldRotationOffset: [-Math.PI / 2, 0, 0]
     };
-    for (const [nE, VE, YE, kE] of [
+    for (const [Vk, zk, Ak, yk] of [
         ["Comet Beacon", "cometBeacon", "comet_beacon", !0],
         ["Nova Wrench", "novaWrench", "nova_wrench", !1]
-      ]) RE[nE] = {
+      ]) Dk[Vk] = {
       displayName: {
-        translationKey: `item:${VE}`
+        translationKey: `item:${zk}`
       },
       description: {
-        translationKey: `item:${VE}Description`
+        translationKey: `item:${zk}Description`
       },
       type: "Item",
-      textureInfo: YE,
+      textureInfo: Ak,
       weight: 1,
       heldItemScale: 1,
-      stackable: kE,
+      stackable: yk,
       showInCreativeInven: !1
     };
-    RE["River Water Bucket"] = {
+    Dk["River Water Bucket"] = {
       displayName: {
         translationKey: "item:riverWaterBucket"
       },
@@ -10079,23 +10079,23 @@ export const modules = {
       heldItemScale: 1,
       stackable: !1
     };
-    for (const [nE, VE] of Object.entries(function() {
-        const EE = {},
-          mE = (mE, XE) => {
-            EE[mE] = {
+    for (const [Vk, zk] of Object.entries(function() {
+        const kk = {},
+          mk = (mk, Gk) => {
+            kk[mk] = {
               type: "Item",
               textureInfo: "off_roader",
-              heldItemGlb: XE,
+              heldItemGlb: Gk,
               weight: 1,
               heldItemScale: 1,
               stackable: !1
             }
           };
-        for (const XE of iE.d) mE((0, iE.r)(XE), (0, iE.o)(XE));
-        for (let XE = 0; XE < iE.c; XE++) mE((0, iE.n)(XE), (0, iE.j)(XE));
-        return EE
-      }())) RE[nE] = VE;
-    for (const [nE, VE, YE] of [
+        for (const Gk of Sk.e) mk((0, Sk.o)(Gk), (0, Sk.m)(Gk));
+        for (let Gk = 0; Gk < Sk.c; Gk++) mk((0, Sk.k)(Gk), (0, Sk.i)(Gk));
+        return kk
+      }())) Dk[Vk] = zk;
+    for (const [Vk, zk, Ak] of [
         ["City Mini", "cityMini", "city_mini"],
         ["Muscle Car", "muscleCar", "muscle_car"],
         ["Police Car", "policeCar", "police_car"],
@@ -10104,51 +10104,51 @@ export const modules = {
         ["Monster Truck", "monsterTruck", "monster_truck"],
         ["Amphibious Buggy", "amphibiousBuggy", "amphibious_buggy"],
         ["Motorcycle", "motorcycle", "motorcycle"]
-      ]) RE[nE] = {
+      ]) Dk[Vk] = {
       displayName: {
-        translationKey: `item:${VE}`
+        translationKey: `item:${zk}`
       },
       type: "Item",
-      textureInfo: YE,
-      heldItemGlb: `${nE} Item`,
+      textureInfo: Ak,
+      heldItemGlb: `${Vk} Item`,
       weight: 1,
       heldItemScale: 1,
       stackable: !1
-    }, RE[`INTERNAL_MESH_${nE}`] = {
+    }, Dk[`INTERNAL_MESH_${Vk}`] = {
       type: "Item",
-      textureInfo: YE,
-      heldItemGlb: nE,
+      textureInfo: Ak,
+      heldItemGlb: Vk,
       weight: 1,
       heldItemScale: 1,
       stackable: !1
     };
-    const WE = .0018;
-    let xE = Object.values(lE.f).reduce(((EE, mE) => Math.max(EE, mE.id)), 0) + 1;
-    for (const nE in RE) RE[nE].id = xE, RE[nE].name = nE, RE[xE] = RE[nE], (0, OE.m)(RE, RE[nE]), ++xE;
-    const NE = {};
-    for (const nE in RE) {
-      var FE;
-      const EE = RE[nE];
-      NE[nE] = null !== (FE = NE[EE.id]) && void 0 !== FE ? FE : new pE.e(EE)
+    const Ok = .0018;
+    let Kk = Object.values(xk.g).reduce(((kk, mk) => Math.max(kk, mk.id)), 0) + 1;
+    for (const Vk in Dk) Dk[Vk].id = Kk, Dk[Vk].name = Vk, Dk[Kk] = Dk[Vk], (0, hk.g)(Dk, Dk[Vk]), ++Kk;
+    const bk = {};
+    for (const Vk in Dk) {
+      var tk;
+      const kk = Dk[Vk];
+      bk[Vk] = null !== (tk = bk[kk.id]) && void 0 !== tk ? tk : new ck.g(kk)
     }
-    const wE = {},
-      GE = [lE.f, NE].flatMap(Object.entries);
-    for (const [nE, VE] of GE) wE[nE] = VE, wE[VE.id] = VE;
-    for (const nE of QE.b) {
-      const EE = nE;
-      if (!wE[EE]) throw new Error(`Missing "${EE}" item for vehicle type "${nE}"`)
+    const Bk = {},
+      Nk = [xk.g, bk].flatMap(Object.entries);
+    for (const [Vk, zk] of Nk) Bk[Vk] = zk, Bk[zk.id] = zk;
+    for (const Vk of Tk.c) {
+      const kk = Vk;
+      if (!Bk[kk]) throw new Error(`Missing "${kk}" item for vehicle type "${Vk}"`)
     }
-    const vE = {};
-    for (const nE in RE)
-      if ("rock" === RE[nE].harvests) {
-        const EE = RE[nE].level;
-        if (void 0 !== EE && "string" === typeof nE)
-          for (let mE = 0; mE <= EE; mE++) {
-            const XE = vE[mE];
-            (void 0 === XE || EE < RE[XE].level) && (vE[mE] = nE)
+    const Wk = {};
+    for (const Vk in Dk)
+      if ("rock" === Dk[Vk].harvests) {
+        const kk = Dk[Vk].level;
+        if (void 0 !== kk && "string" === typeof Vk)
+          for (let mk = 0; mk <= kk; mk++) {
+            const Gk = Wk[mk];
+            (void 0 === Gk || kk < Dk[Gk].level) && (Wk[mk] = Vk)
           }
       }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

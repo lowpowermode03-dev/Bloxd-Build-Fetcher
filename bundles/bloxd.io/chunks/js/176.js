@@ -1,513 +1,249 @@
 export const id = 176;
 export const ids = [176];
 export const modules = {
-  9985: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      default: () => TE
+  43021: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      getBlockFaces: () => Mk,
+      getBlockTextureUrl: () => nk,
+      getIngameIconUrl: () => Uk,
+      getItemIconUrl: () => Xk,
+      getItemTextureUrl: () => ek,
+      getParticleTextureUrl: () => gk
     });
-    var uE = XE(86),
-      OE = XE(2059),
-      pE = XE(780),
-      lE = XE(2630),
-      UE = XE(1394),
-      DE = XE(7593),
-      qE = XE(1530),
-      CE = XE(1897),
-      IE = XE(2001),
-      cE = XE(2050),
-      LE = XE(1991),
-      ME = XE(7050),
-      eE = XE(1441),
-      AE = XE(9992),
-      PE = XE(10007),
-      oE = XE(1412);
-    const JE = (0, uE.lazy)((() => (0, PE.e)().then((EE => ({
-      default: EE.FriendsFeedList
-    })))));
+    var Qk = Gk(9852),
+      hk = Gk(9752),
+      ck = Gk(13507),
+      xk = Gk(6147);
+    const Hk = new Set,
+      Jk = new Set;
+    let dk = null;
 
-    function TE() {
+    function Zk(kk) {
+      Hk.has(kk) || (Hk.add(kk), Jk.add(kk), dk ??= setTimeout((() => {
+        console.warn(`Default textures: no default texture for ${Jk.size} names`, [...Jk]), Jk.clear(), dk = null
+      }), 1e3))
+    }
+
+    function jk(kk, mk) {
+      try {
+        return (0, ck.getDefaultTexture)(kk, mk).url
+      } catch {
+        return Zk(kk), null
+      }
+    }
+
+    function Mk(kk) {
+      var mk, Gk;
+      const ck = hk.f[kk];
+      if (!ck || ck.itemTexture || !ck.textureInfo) return null;
       const {
-        t: EE
-      } = (0, qE.F)(), mE = (0, cE.useNavigatePreserveSearch)(), XE = (0, OE.w)(), {
-        userContext: AE,
-        isUserContextUpdating: JE
-      } = (0, eE.d)(), {
-        feed: TE,
-        answer: bE,
-        refetch: HE
-      } = (0, PE.m)(AE, JE ? null : PE.i);
-      (0, uE.useEffect)((() => {
-        lE.gameBridge.send("leaveGame", {
-          reloadPath: null
-        }), UE.f.close({
-          gameState: "landingPage"
-        })
-      }), [XE.key]);
-      const hE = (0, pE.i)({
-          name: AE.getPlayerName()
-        }),
-        jE = () => {
-          const EE = (0, cE.getPreviousLocation)();
-          JE ? (0, cE.navigateToHomePage)() : null === EE || EE.startsWith("/play") ? mE(hE) : mE(-1)
-        };
-      (0, ME.d)(jE);
-      const zE = "answered" === bE && (null === TE || 0 === TE.entries.length);
-      return (0, uE.useEffect)((() => {
-        zE && mE(hE, {
-          replace: !0
-        })
-      }), [zE, mE, hE]), (0, oE.jsxs)("div", {
-        className: "FriendsFeedPage",
-        children: [(0, oE.jsx)("div", {
-          className: "FriendsFeedPageBackground",
-          children: (0, oE.jsx)("div", {
-            className: "FriendsFeedPageBackgroundTexture",
-            style: {
-              backgroundImage: `url(${DE})`
-            }
-          })
-        }), (0, oE.jsx)("div", {
-          className: "FriendsFeedPageHeader",
-          children: (0, oE.jsx)(LE.d, {
-            onClick: jE,
-            children: EE("general:back")
-          })
-        }), (0, oE.jsxs)("div", {
-          className: "FriendsFeedPageBody",
-          children: [(0, oE.jsx)("h1", {
-            className: "FriendsFeedPageTitle FullyFancyText",
-            children: EE("friendsFeed:title")
-          }), "failed" === bE && (0, oE.jsxs)("div", {
-            className: "FriendsFeedPageMessage",
-            children: [(0, oE.jsx)(CE.d, {
-              name: "face-dizzy"
-            }), (0, oE.jsx)("div", {
-              children: EE("friendsFeed:loadFailed")
-            }), (0, oE.jsx)(LE.f, {
-              onClick: () => {
-                HE()
-              },
-              children: EE("general:tryAgain")
-            })]
-          }), "waiting" === bE && (0, oE.jsx)("div", {
-            className: "FriendsFeedPageMessage",
-            children: (0, oE.jsx)(IE.b, {})
-          }), TE && TE.entries.length > 0 && (0, oE.jsx)(yE, {
-            feed: TE
-          })]
-        })]
-      })
+        textureInfo: Hk,
+        texturePerSide: Jk
+      } = ck, dk = kk => {
+        return "string" === typeof(mk = Jk && Array.isArray(Hk) ? Hk[Jk[kk]] : Hk) ? jk(mk, xk.h.BLOCK) : mk && "object" === typeof mk && "animTextures" in mk ? jk((0, Qk.i)(mk), xk.h.BLOCK) : null;
+        var mk
+      }, Zk = dk(2);
+      return Zk ? {
+        top: Zk,
+        left: null !== (mk = dk(4)) && void 0 !== mk ? mk : Zk,
+        right: null !== (Gk = dk(0)) && void 0 !== Gk ? Gk : Zk
+      } : null
     }
 
-    function yE(EE) {
-      let {
-        feed: mE
-      } = EE;
-      const XE = (0, uE.useMemo)((() => (0, AE.o)(mE.entries)), [mE]);
-      return (0, oE.jsx)(uE.Suspense, {
-        fallback: (0, oE.jsx)(IE.b, {}),
-        children: (0, oE.jsx)(JE, {
-          feed: mE,
-          entries: XE,
-          expanded: !0
-        })
-      })
+    function nk(kk) {
+      return jk(kk.replace(/\.png$/, ""), xk.h.BLOCK)
+    }
+
+    function ek(kk) {
+      var mk;
+      const Gk = hk.f[kk];
+      return jk(null !== (mk = null === Gk || void 0 === Gk ? void 0 : Gk.itemTexture) && void 0 !== mk ? mk : "string" === typeof(null === Gk || void 0 === Gk ? void 0 : Gk.textureInfo) ? Gk.textureInfo : kk, xk.h.ITEM)
+    }
+
+    function Xk(kk) {
+      var mk, Gk;
+      return hk.f[kk] ? null !== (mk = null === (Gk = Mk(kk)) || void 0 === Gk ? void 0 : Gk.top) && void 0 !== mk ? mk : ek(kk) : null
+    }
+
+    function Uk(kk) {
+      return jk(kk, xk.h.ICON)
+    }
+
+    function gk(kk) {
+      try {
+        return Object(function() {
+          var kk = new Error("Cannot find module 'undefined'");
+          throw kk.code = "MODULE_NOT_FOUND", kk
+        }())
+      } catch {
+        return Zk(kk), null
+      }
     }
   },
-  9992: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => lE,
-      d: () => pE,
-      e: () => AE,
-      f: () => DE,
-      h: () => UE,
-      k: () => eE,
-      o: () => ME,
-      r: () => CE
+  9903: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => Qk
     });
-    var uE = XE(9999),
-      OE = XE(460);
-    const pE = {
-        published: "hammer",
-        achievements: "trophy",
-        played: "gamepad",
-        streakMilestone: "fire",
-        streakLost: "heart-crack"
+    const Qk = {
+      "skyblock:forged:astral-astral-astral": {
+        name: "Heart of the Cosmos",
+        lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
+        damageMultiplier: 1.8,
+        cooldownMultiplier: .8,
+        ability: "starfall"
       },
-      lE = 3;
-
-    function UE(EE, mE, XE, uE) {
-      const OE = XE ? EE : EE.slice(0, uE);
-      return {
-        listed: OE,
-        more: Math.max(0, mE - OE.length),
-        canOpen: OE.length < EE.length
-      }
-    }
-
-    function DE(EE, mE, XE, uE) {
-      switch (mE.ffKind) {
-        case "published": {
-          const EE = uE.customGamePath({
-            schematicId: mE.ffSchematicId,
-            urlId: mE.ffGameUrlId,
-            name: mE.ffGameName
-          });
-          return {
-            key: "friendsFeed:published",
-            values: {},
-            game: {
-              name: mE.ffGameName,
-              path: EE
-            }
-          }
+      "skyblock:forged:astral-moonstone-sanguine": {
+        name: "Eclipse Edge",
+        lore: "Moonlight over starlight over blood: the sky goes dark wherever it is drawn.",
+        damageMultiplier: 1.7,
+        cooldownMultiplier: .81,
+        ability: "eclipseField"
+      },
+      "skyblock:forged:astral-diamond-moonstone": {
+        name: "Starcutter",
+        lore: "A blade so sharp the Forge Mother swears it once cut a falling star in two.",
+        damageMultiplier: 1.65,
+        cooldownMultiplier: .83,
+        ability: "starfall"
+      },
+      "skyblock:forged:astral-sanguine-magmasteel": {
+        name: "Triune Flame",
+        lore: "Each of Lord Vulcan's three faces, bound into one burning edge.",
+        damageMultiplier: 1.65,
+        cooldownMultiplier: .83,
+        ability: "magmaWave"
+      },
+      "skyblock:forged:magmasteel-magmasteel-magmasteel": {
+        name: "Vulcan's Bane",
+        lore: "Forged in the heat of his own rift. It remembers the way down.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "magmaWave"
+      },
+      "skyblock:forged:magmasteel-astral-sanguine": {
+        name: "Comet's Wake",
+        lore: "It leaves a trail of fire through the air, like something falling from very far up.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "starfall"
+      },
+      "skyblock:forged:magmasteel-sanguine-astral": {
+        name: "Vulcan's Ruin",
+        lore: "The Forge Mother made only one, then sat down for a long while.",
+        damageMultiplier: 1.6,
+        cooldownMultiplier: .83,
+        ability: "warcry"
+      },
+      "skyblock:forged:magmasteel-iron-stone": {
+        name: "Forgehand",
+        lore: "A smith's sword: plain to look at, and it hits like a hammer.",
+        damageMultiplier: 1.4,
+        cooldownMultiplier: .9,
+        ability: "quake"
+      },
+      "skyblock:forged:sanguine-sanguine-sanguine": {
+        name: "Crimson Covenant",
+        lore: "It drinks, and so do you.",
+        damageMultiplier: 1.53,
+        cooldownMultiplier: .83,
+        ability: "bloodPact"
+      },
+      "skyblock:forged:sanguine-astral-moonstone": {
+        name: "Nightbloom",
+        lore: "A red flower that only opens after dark.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "eclipseField"
+      },
+      "skyblock:forged:sanguine-iron-wood": {
+        name: "Butcher's Oath",
+        lore: "Heavy, honest and always hungry.",
+        damageMultiplier: 1.35,
+        cooldownMultiplier: .95,
+        ability: "bloodPact"
+      },
+      "skyblock:forged:moonstone-moonstone-moonstone": {
+        name: "Lunar Requiem",
+        lore: "Swung, it leaves a pale arc that lingers like a second moon.",
+        damageMultiplier: 1.35,
+        cooldownMultiplier: .85,
+        ability: "moonDash"
+      },
+      "skyblock:forged:moonstone-astral-moonstone": {
+        name: "Silver Tide",
+        lore: "Pulled by the same moon that pulls the sea.",
+        damageMultiplier: 1.4,
+        cooldownMultiplier: .84,
+        ability: "moonDash"
+      },
+      "skyblock:forged:diamond-diamond-diamond": {
+        name: "Prism Fang",
+        lore: "Every facet catches a different light, and every strike finds a different weakness.",
+        damageMultiplier: 1.29,
+        cooldownMultiplier: .88,
+        ability: "gildedEdge",
+        traits: {
+          crit: 1.8
         }
-        case "achievements": {
-          const EE = mE.ffKeys.map(uE.achievementTitle).find((EE => null !== EE));
-          if (EE) {
-            const XE = mE.ffCount - 1;
-            return XE > 0 ? {
-              key: "friendsFeed:achievementAndMore",
-              values: {
-                achievement: EE,
-                count: XE
-              },
-              game: null
-            } : {
-              key: "friendsFeed:achievement",
-              values: {
-                achievement: EE
-              },
-              game: null
-            }
-          }
-          return 1 === mE.ffCount ? {
-            key: "friendsFeed:achievementsOne",
-            values: {},
-            game: null
-          } : {
-            key: "friendsFeed:achievementsMany",
-            values: {
-              count: mE.ffCount
-            },
-            game: null
-          }
+      },
+      "skyblock:forged:diamond-moonstone-gold": {
+        name: "Jeweller's Pride",
+        lore: "Too pretty to fight with. Fight with it anyway.",
+        damageMultiplier: 1.24,
+        cooldownMultiplier: .91,
+        ability: "gildedEdge"
+      },
+      "skyblock:forged:gold-gold-gold": {
+        name: "King's Ransom",
+        lore: "Worth more than the treasure it guards.",
+        damageMultiplier: 1.18,
+        cooldownMultiplier: .91,
+        ability: "gildedEdge",
+        traits: {
+          coins: 2.5
         }
-        case "played": {
-          const XE = mE.ffPlayed;
-          let pE;
-          var OE;
-          if ("ffGame" in XE) pE = null !== (OE = uE.bloxdGame(XE.ffGame)) && void 0 !== OE ? OE : {
-            name: EE("friendsFeed:aGame"),
-            path: null
-          };
-          else pE = null === XE.ffGameName || null === XE.ffSchematicId ? {
-            name: EE("friendsFeed:aWorld"),
-            path: null
-          } : {
-            name: XE.ffGameName,
-            path: uE.customGamePath({
-              schematicId: XE.ffSchematicId,
-              urlId: XE.ffGameUrlId,
-              name: XE.ffGameName
-            })
-          };
-          return null === mE.ffMinutes ? {
-            key: "friendsFeed:played",
-            values: {},
-            game: pE
-          } : {
-            key: "friendsFeed:playedFor",
-            values: {
-              time: uE.formatMinutes(mE.ffMinutes)
-            },
-            game: pE
-          }
+      },
+      "skyblock:forged:gold-moonstone-gold": {
+        name: "Midas Moon",
+        lore: "Mobs it fells seem to rattle with coins.",
+        damageMultiplier: 1.18,
+        cooldownMultiplier: .92,
+        ability: "gildedEdge",
+        traits: {
+          coins: 2,
+          bossBane: .6
         }
-        case "streakMilestone":
-          return {
-            key: "friendsFeed:streakMilestone", values: {
-              count: mE.ffDays
-            }, game: null
-          };
-        case "streakLost":
-          return {
-            key: XE ? "friendsFeed:streakLostYou" : "friendsFeed:streakLost", values: {
-              count: mE.ffDays
-            }, game: null
-          }
+      },
+      "skyblock:forged:iron-iron-iron": {
+        name: "Old Faithful",
+        lore: "It has never let anyone down. It never will.",
+        damageMultiplier: 1.15,
+        cooldownMultiplier: .94,
+        ability: "warcry"
+      },
+      "skyblock:forged:iron-wood-wood": {
+        name: "Militia Blade",
+        lore: "Handed out at the outpost gate when the rift first opened.",
+        damageMultiplier: 1.09,
+        cooldownMultiplier: .97,
+        ability: "warcry"
+      },
+      "skyblock:forged:stone-stone-stone": {
+        name: "Quarryman's Cleaver",
+        lore: "Chipped from one block of stone, handle and all.",
+        damageMultiplier: 1.09,
+        cooldownMultiplier: .97,
+        ability: "quake"
+      },
+      "skyblock:forged:wood-wood-wood": {
+        name: "Lorenzo's Lesson",
+        lore: "Courage matters more than the blade. This one is mostly courage.",
+        damageMultiplier: 1.06,
+        cooldownMultiplier: .97,
+        ability: "warcry"
       }
     }
-    const qE = "\0";
-
-    function CE(EE, mE) {
-      return EE(mE.key, {
-        ...mE.values,
-        player: `${qE}player${qE}`,
-        game: `${qE}game${qE}`,
-        more: `${qE}more${qE}`
-      }).split(qE).map(((EE, mE) => mE % 2 === 1 ? {
-        ffSlot: EE
-      } : {
-        ffText: EE
-      })).filter((EE => !("ffText" in EE) || "" !== EE.ffText))
-    }
-
-    function IE(EE) {
-      const mE = new Date(EE);
-      return mE.setHours(0, 0, 0, 0), mE.getTime()
-    }
-
-    function cE(EE) {
-      switch (EE.ffKind) {
-        case "played": {
-          const mE = EE.ffPlayed;
-          if (!("ffGame" in mE) && null === mE.ffSchematicId) return null;
-          const XE = "ffGame" in mE ? `g${mE.ffGame}` : `c${mE.ffSchematicId}`;
-          return `${EE.ffPlayer}|played|${XE}|${IE(EE.ffAt)}`
-        }
-        case "achievements":
-          return `${EE.ffPlayer}|achievements|${IE(EE.ffAt)}`;
-        default:
-          return null
-      }
-    }
-
-    function LE(EE, mE) {
-      if ("played" === EE.ffKind && "played" === mE.ffKind) {
-        const XE = null === EE.ffMinutes || null === mE.ffMinutes ? null : EE.ffMinutes + mE.ffMinutes;
-        return {
-          ...EE,
-          ffAt: Math.max(EE.ffAt, mE.ffAt),
-          ffMinutes: XE
-        }
-      }
-      if ("achievements" === EE.ffKind && "achievements" === mE.ffKind) {
-        const XE = Array.from(new Set([...EE.ffKeys, ...mE.ffKeys])).slice(0, uE.b);
-        return {
-          ...EE,
-          ffAt: Math.max(EE.ffAt, mE.ffAt),
-          ffKeys: XE,
-          ffCount: EE.ffCount + mE.ffCount
-        }
-      }
-      return EE
-    }
-
-    function ME(EE) {
-      const mE = [],
-        XE = new Map;
-      for (const uE of function(EE) {
-          return EE.map((EE => {
-            if ("streakMilestone" !== EE.ffKind && "streakLost" !== EE.ffKind || EE.ffAt % OE.f !== OE.f - 1) return EE;
-            const mE = new Date(EE.ffAt),
-              XE = new Date(mE.getUTCFullYear(), mE.getUTCMonth(), mE.getUTCDate(), 12).getTime();
-            return {
-              ...EE,
-              ffAt: Math.min(EE.ffAt, XE)
-            }
-          })).sort(((EE, mE) => mE.ffAt - EE.ffAt))
-        }(EE)) {
-        const EE = cE(uE),
-          OE = null === EE ? void 0 : XE.get(EE);
-        void 0 === OE ? (null !== EE && XE.set(EE, mE.length), mE.push(uE)) : mE[OE] = LE(mE[OE], uE)
-      }
-      return mE
-    }
-
-    function eE(EE) {
-      const mE = [];
-      for (const XE of EE) {
-        const EE = IE(XE.ffAt),
-          uE = mE[mE.length - 1];
-        (null === uE || void 0 === uE ? void 0 : uE.dayStart) === EE ? uE.entries.push(XE) : mE.push({
-          dayStart: EE,
-          entries: [XE]
-        })
-      }
-      return mE
-    }
-
-    function AE(EE, mE, XE, uE) {
-      const OE = IE(uE);
-      if (XE >= OE) return EE("friendsFeed:today");
-      const pE = new Date(OE);
-      return pE.setDate(pE.getDate() - 1), XE >= pE.getTime() ? EE("friendsFeed:yesterday") : new Date(XE).toLocaleDateString(mE, {
-        weekday: "short",
-        month: "short",
-        day: "numeric"
-      })
-    }
-  },
-  10007: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => lE,
-      i: () => UE,
-      m: () => qE
-    });
-    var uE = XE(86),
-      OE = XE(2032),
-      pE = XE(10015);
-
-    function lE() {
-      return XE.e(177).then((() => XE(43475)))
-    }
-    const UE = "own";
-
-    function DE(EE, mE, XE) {
-      return OE.b.setFriendsFeedPrivacy(EE, mE, XE)
-    }
-
-    function qE(EE, mE) {
-      var XE;
-      const [qE, CE] = (0, uE.useState)(null), [IE, cE] = (0, uE.useState)(null), LE = (0, uE.useRef)({
-        userContext: EE,
-        target: mE
-      });
-      LE.current = {
-        userContext: EE,
-        target: mE
-      };
-      const ME = (0, uE.useRef)(0),
-        eE = (0, uE.useCallback)(((EE, mE) => {
-          const XE = () => LE.current.userContext === EE && LE.current.target === mE;
-          if (!XE()) return Promise.resolve(!1);
-          const uE = ++ME.current;
-          return cE(null), OE.b.getFriendsFeed(EE, mE === UE ? null : mE).then((OE => {
-            if (uE !== ME.current || !XE()) return !1;
-            const pE = null === OE.ffEntries ? null : {
-              entries: OE.ffEntries,
-              players: OE.ffPlayers,
-              isOwn: mE === UE,
-              viewerName: EE.getPlayerName(),
-              fetchedAt: Date.now()
-            };
-            return CE({
-              userContext: EE,
-              target: mE,
-              feed: pE,
-              privacy: OE.ffPrivacy
-            }), cE(null), !0
-          }), (OE => (console.error("Failed to get the friends feed", OE), uE === ME.current && XE() && cE({
-            userContext: EE,
-            target: mE
-          }), !1)))
-        }), []),
-        AE = (0, uE.useCallback)((() => {
-          ME.current++
-        }), []),
-        PE = (0, uE.useCallback)((() => null === mE ? Promise.resolve(!1) : eE(EE, mE)), [EE, mE, eE]),
-        {
-          picks: oE,
-          setPick: JE
-        } = (0, pE.e)(EE, mE, DE, PE, "Failed to set friends feed privacy");
-      (0, uE.useEffect)((() => {
-        if (null !== mE) return lE(), eE(EE, mE), AE
-      }), [EE, mE, eE, AE]);
-      const TE = (null === qE || void 0 === qE ? void 0 : qE.target) === mE && qE.userContext === EE ? qE : null,
-        yE = (0, uE.useMemo)((() => null !== TE && void 0 !== TE && TE.privacy ? {
-          ...TE.privacy,
-          ...oE
-        } : null), [TE, oE]);
-      let bE = "waiting";
-      return TE ? bE = "answered" : (null === IE || void 0 === IE ? void 0 : IE.target) === mE && IE.userContext === EE && (bE = "failed"), {
-        feed: null !== (XE = null === TE || void 0 === TE ? void 0 : TE.feed) && void 0 !== XE ? XE : null,
-        privacy: yE,
-        answer: bE,
-        setPrivacy: JE,
-        refetch: PE
-      }
-    }
-  },
-  10015: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => lE
-    });
-    var uE = XE(86),
-      OE = XE(1850);
-
-    function pE(EE, mE, XE) {
-      const uE = {
-        ...EE
-      };
-      return uE[mE] = XE, uE
-    }
-
-    function lE(EE, mE, XE, lE, UE) {
-      const [DE, qE] = (0, uE.useState)(null), [CE, IE] = (0, uE.useState)(mE);
-      CE !== mE && (IE(mE), qE(null));
-      const cE = (0, uE.useRef)({}),
-        LE = (0, uE.useRef)(0),
-        ME = (0, uE.useRef)(null),
-        eE = (0, uE.useRef)({}),
-        AE = (0, uE.useRef)(!0);
-      (0, uE.useEffect)((() => (AE.current = !0, () => {
-        AE.current = !1
-      })), []);
-      const PE = (0, uE.useCallback)(((EE, mE, XE) => {
-          qE((uE => {
-            const OE = (null === uE || void 0 === uE ? void 0 : uE.userContext) === EE ? uE.bySection : {};
-            return {
-              userContext: EE,
-              bySection: pE(OE, mE, XE)
-            }
-          }))
-        }), []),
-        oE = (0, uE.useCallback)(((mE, uE) => {
-          var DE;
-          const qE = ++LE.current;
-          cE.current[mE] = qE, PE(EE, mE, uE);
-          const CE = () => cE.current[mE] === qE;
-          eE.current[mE] = (null !== (DE = eE.current[mE]) && void 0 !== DE ? DE : Promise.resolve()).then((() => XE(EE, mE, uE))).then((() => {
-            var XE;
-            const OE = (null === (XE = ME.current) || void 0 === XE ? void 0 : XE.userContext) === EE ? ME.current.bySection : {};
-            ME.current = {
-              userContext: EE,
-              bySection: pE(OE, mE, uE)
-            }, CE() && lE(mE)
-          }), (XE => {
-            if (console.error(UE, mE, XE), CE()) {
-              if (AE.current) {
-                PE(EE, mE, (() => {
-                  var XE;
-                  return (null === (XE = ME.current) || void 0 === XE ? void 0 : XE.userContext) === EE ? ME.current.bySection[mE] : void 0
-                })());
-                const uE = null === XE || void 0 === XE ? void 0 : XE.errorMessageForUser;
-                OE.NotificationProvider.showAlertPopup({
-                  title: null !== uE && void 0 !== uE ? uE : "general:error",
-                  confirmText: "general:ok"
-                })
-              }
-              lE(mE).then((XE => {
-                XE && AE.current && CE() && PE(EE, mE, void 0)
-              }))
-            }
-          }))
-        }), [EE, XE, lE, UE, PE]);
-      return {
-        picks: (0, uE.useMemo)((() => {
-          const mE = {},
-            XE = (null === DE || void 0 === DE ? void 0 : DE.userContext) === EE ? DE.bySection : {};
-          for (const EE of Object.keys(XE)) {
-            const uE = XE[EE];
-            void 0 !== uE && (mE[EE] = uE)
-          }
-          return mE
-        }), [DE, EE]),
-        setPick: oE
-      }
-    }
-  },
-  9999: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => uE,
-      d: () => OE,
-      e: () => pE
-    });
-    const uE = 50,
-      OE = ["gameAndTime", "gameOnly", "hidden"],
-      pE = ["shown", "hidden"]
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

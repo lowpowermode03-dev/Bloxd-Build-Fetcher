@@ -1,23 +1,23 @@
 export const id = 87;
 export const ids = [87];
 export const modules = {
-  42312: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      InGameUi: () => OE.b,
-      JoinWaitPrewarm: () => pE.c,
-      LobbyLeaderboard: () => lE.b,
-      loadCharacterCustomisationUI: () => uE.loadCharacterCustomisationUI,
-      loadCharacterPreview: () => uE.loadCharacterPreview,
-      loadGameAheadOfCode: () => uE.loadGameAheadOfCode,
-      matchmakeAndPlay: () => uE.matchmakeAndPlay,
-      matchmakeForAhead: () => uE.matchmakeForAhead,
-      setUpGame: () => uE.setUpGame
+  42741: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      InGameUi: () => hk.e,
+      JoinWaitPrewarm: () => ck.d,
+      LobbyLeaderboard: () => xk.b,
+      loadCharacterCustomisationUI: () => Qk.loadCharacterCustomisationUI,
+      loadCharacterPreview: () => Qk.loadCharacterPreview,
+      loadGameAheadOfCode: () => Qk.loadGameAheadOfCode,
+      matchmakeAndPlay: () => Qk.matchmakeAndPlay,
+      matchmakeForAhead: () => Qk.matchmakeForAhead,
+      setUpGame: () => Qk.setUpGame
     });
-    var uE = XE(41672),
-      OE = XE(41734),
-      pE = XE(42308),
-      lE = XE(42297)
+    var Qk = Gk(42067),
+      hk = Gk(42120),
+      ck = Gk(42738),
+      xk = Gk(42719)
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

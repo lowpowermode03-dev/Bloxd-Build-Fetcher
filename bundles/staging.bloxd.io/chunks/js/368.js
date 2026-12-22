@@ -1,456 +1,433 @@
 export const id = 368;
 export const ids = [368];
 export const modules = {
-  54475: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      _KTXTextureLoader: () => eE
+  54987: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => dk
     });
-    var uE = XE(42898);
-    class OE {
-      constructor(EE, mE) {
-        if (this.data = EE, this.isInvalid = !1, !OE.IsValid(EE)) return this.isInvalid = !0, void uE.d.Error("texture missing KTX identifier");
-        const XE = Uint32Array.BYTES_PER_ELEMENT,
-          pE = new DataView(this.data.buffer, this.data.byteOffset + 12, 13 * XE),
-          lE = 67305985 === pE.getUint32(0, !0);
-        return this.glType = pE.getUint32(1 * XE, lE), this.glTypeSize = pE.getUint32(2 * XE, lE), this.glFormat = pE.getUint32(3 * XE, lE), this.glInternalFormat = pE.getUint32(4 * XE, lE), this.glBaseInternalFormat = pE.getUint32(5 * XE, lE), this.pixelWidth = pE.getUint32(6 * XE, lE), this.pixelHeight = pE.getUint32(7 * XE, lE), this.pixelDepth = pE.getUint32(8 * XE, lE), this.numberOfArrayElements = pE.getUint32(9 * XE, lE), this.numberOfFaces = pE.getUint32(10 * XE, lE), this.numberOfMipmapLevels = pE.getUint32(11 * XE, lE), this.bytesOfKeyValueData = pE.getUint32(12 * XE, lE), 0 !== this.glType ? (uE.d.Error("only compressed formats currently supported"), void(this.isInvalid = !0)) : (this.numberOfMipmapLevels = Math.max(1, this.numberOfMipmapLevels), 0 === this.pixelHeight || 0 !== this.pixelDepth ? (uE.d.Error("only 2D textures currently supported"), void(this.isInvalid = !0)) : 0 !== this.numberOfArrayElements ? (uE.d.Error("texture arrays not currently supported"), void(this.isInvalid = !0)) : this.numberOfFaces !== mE ? (uE.d.Error("number of faces expected" + mE + ", but found " + this.numberOfFaces), void(this.isInvalid = !0)) : void(this.loadType = OE.COMPRESSED_2D))
-      }
-      uploadLevels(EE, mE) {
-        switch (this.loadType) {
-          case OE.COMPRESSED_2D:
-            this._upload2DCompressedLevels(EE, mE);
-          case OE.TEX_2D:
-          case OE.COMPRESSED_3D:
-          case OE.TEX_3D:
-        }
-      }
-      _upload2DCompressedLevels(EE, mE) {
-        let XE = OE.HEADER_LEN + this.bytesOfKeyValueData,
-          uE = this.pixelWidth,
-          pE = this.pixelHeight;
-        const lE = mE ? this.numberOfMipmapLevels : 1;
-        for (let OE = 0; OE < lE; OE++) {
-          const mE = new Int32Array(this.data.buffer, this.data.byteOffset + XE, 1)[0];
-          XE += 4;
-          for (let lE = 0; lE < this.numberOfFaces; lE++) {
-            const UE = new Uint8Array(this.data.buffer, this.data.byteOffset + XE, mE);
-            EE.LJ()._uploadCompressedDataToTextureDirectly(EE, EE.format, uE, pE, UE, lE, OE), XE += mE, XE += 3 - (mE + 3) % 4
-          }
-          uE = Math.max(1, .5 * uE), pE = Math.max(1, .5 * pE)
-        }
-      }
-      static IsValid(EE) {
-        if (EE.byteLength >= 12) {
-          const mE = new Uint8Array(EE.buffer, EE.byteOffset, 12);
-          if (171 === mE[0] && 75 === mE[1] && 84 === mE[2] && 88 === mE[3] && 32 === mE[4] && 49 === mE[5] && 49 === mE[6] && 187 === mE[7] && 13 === mE[8] && 10 === mE[9] && 26 === mE[10] && 10 === mE[11]) return !0
-        }
-        return !1
+    var Qk = Gk(43497),
+      hk = Gk(43515),
+      ck = Gk(43493),
+      xk = Gk(43506),
+      Hk = Gk(43579);
+    class Jk {
+      constructor(kk, mk, Gk, Qk) {
+        this.name = kk, this.worldAxisForNormal = mk, this.worldAxisForFileX = Gk, this.worldAxisForFileY = Qk
       }
     }
-    OE.HEADER_LEN = 64, OE.COMPRESSED_2D = 0, OE.COMPRESSED_3D = 1, OE.TEX_2D = 2, OE.TEX_3D = 3;
-    class pE {
-      constructor(EE) {
-        this._pendingActions = new Array, this._workerInfos = EE.map((EE => ({
-          workerPromise: Promise.resolve(EE),
-          idle: !0
-        })))
+    class dk {
+      static _NearestPow2Floor(kk) {
+        return kk <= 1 ? 1 : 1 << Math.floor(Math.log2(kk))
       }
-      dispose() {
-        for (const EE of this._workerInfos) EE.workerPromise.then((EE => {
-          EE.terminate()
-        }));
-        this._workerInfos.length = 0, this._pendingActions.length = 0
-      }
-      push(EE) {
-        this._executeOnIdleWorker(EE) || this._pendingActions.push(EE)
-      }
-      _executeOnIdleWorker(EE) {
-        for (const mE of this._workerInfos)
-          if (mE.idle) return this._execute(mE, EE), !0;
-        return !1
-      }
-      _execute(EE, mE) {
-        EE.idle = !1, EE.workerPromise.then((XE => {
-          mE(XE, (() => {
-            const mE = this._pendingActions.shift();
-            mE ? this._execute(EE, mE) : EE.idle = !0
-          }))
-        }))
-      }
-    }
-    class lE extends pE {
-      constructor(EE, mE) {
-        let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : lE.DefaultOptions;
-        super([]), this._maxWorkers = EE, this._createWorkerAsync = mE, this._options = XE
-      }
-      push(EE) {
-        if (!this._executeOnIdleWorker(EE))
-          if (this._workerInfos.length < this._maxWorkers) {
-            const mE = {
-              workerPromise: this._createWorkerAsync(),
-              idle: !1
+      static ConvertCubeMapTextureToSphericalPolynomial(kk) {
+        if (!kk.isCube) return null;
+        kk.xGk()?.rU().flushFramebuffer();
+        const mk = kk.getSize().width,
+          Gk = kk._sphericalPolynomialTargetSize,
+          Qk = Gk > 0 ? this._NearestPow2Floor(Gk) : 0,
+          hk = !kk.noMipmap && !0 === kk._texture?.generateMipMaps,
+          ck = Qk > 0 && Qk < mk && hk,
+          xk = ck ? Math.max(0, Math.round(Math.log2(mk / Qk))) : 0,
+          Hk = ck ? Math.max(1, Math.floor(mk / Math.pow(2, xk))) : mk,
+          Jk = kk.readPixels(0, xk, void 0, !1),
+          dk = kk.readPixels(1, xk, void 0, !1);
+        let Zk, jk;
+        kk.isRenderTarget ? (Zk = kk.readPixels(3, xk, void 0, !1), jk = kk.readPixels(2, xk, void 0, !1)) : (Zk = kk.readPixels(2, xk, void 0, !1), jk = kk.readPixels(3, xk, void 0, !1));
+        const Mk = kk.readPixels(4, xk, void 0, !1),
+          nk = kk.readPixels(5, xk, void 0, !1),
+          ek = kk.gammaSpace,
+          Xk = Qk > 0 && Qk < mk && !ck;
+        return new Promise((kk => {
+          Promise.all([dk, Jk, Zk, jk, Mk, nk]).then((Gk => {
+            let [hk, ck, xk, Jk, dk, Zk] = Gk, jk = Hk;
+            if (Xk) {
+              const kk = 4;
+              hk = this._DownsampleFace(hk, mk, Qk, kk), ck = this._DownsampleFace(ck, mk, Qk, kk), xk = this._DownsampleFace(xk, mk, Qk, kk), Jk = this._DownsampleFace(Jk, mk, Qk, kk), dk = this._DownsampleFace(dk, mk, Qk, kk), Zk = this._DownsampleFace(Zk, mk, Qk, kk), jk = Qk
+            }
+            const Mk = {
+              size: jk,
+              right: ck,
+              left: hk,
+              up: xk,
+              down: Jk,
+              front: dk,
+              back: Zk,
+              format: 5,
+              type: hk instanceof Float32Array ? 1 : 0,
+              gammaSpace: ek
             };
-            this._workerInfos.push(mE), this._execute(mE, EE)
-          } else this._pendingActions.push(EE)
-      }
-      _execute(EE, mE) {
-        EE.timeoutId && (clearTimeout(EE.timeoutId), delete EE.timeoutId), super._execute(EE, ((XE, uE) => {
-          mE(XE, (() => {
-            uE(), EE.idle && (EE.timeoutId = setTimeout((() => {
-              EE.workerPromise.then((EE => {
-                EE.terminate()
-              }));
-              const mE = this._workerInfos.indexOf(EE); - 1 !== mE && this._workerInfos.splice(mE, 1)
-            }), this._options.idleTimeElapsedBeforeRelease))
+            kk(this.ConvertCubeMapToSphericalPolynomial(Mk))
           }))
         }))
       }
-    }
-    lE.DefaultOptions = {
-      idleTimeElapsedBeforeRelease: 1e3
-    };
-    var UE, DE, qE, CE = XE(43166);
-
-    function IE(EE, mE) {
-      const XE = mE?.jsDecoderModule || KTX2DECODER;
-      EE && (EE.wasmBaseUrl && (XE.Transcoder.WasmBaseUrl = EE.wasmBaseUrl), EE.wasmUASTCToASTC && (XE.LiteTranscoder_UASTC_ASTC.WasmModuleURL = EE.wasmUASTCToASTC), EE.wasmUASTCToBC7 && (XE.LiteTranscoder_UASTC_BC7.WasmModuleURL = EE.wasmUASTCToBC7), EE.wasmUASTCToRGBA_UNORM && (XE.LiteTranscoder_UASTC_RGBA_UNORM.WasmModuleURL = EE.wasmUASTCToRGBA_UNORM), EE.wasmUASTCToRGBA_SRGB && (XE.LiteTranscoder_UASTC_RGBA_SRGB.WasmModuleURL = EE.wasmUASTCToRGBA_SRGB), EE.wasmUASTCToR8_UNORM && (XE.LiteTranscoder_UASTC_R8_UNORM.WasmModuleURL = EE.wasmUASTCToR8_UNORM), EE.wasmUASTCToRG8_UNORM && (XE.LiteTranscoder_UASTC_RG8_UNORM.WasmModuleURL = EE.wasmUASTCToRG8_UNORM), EE.jsMSCTranscoder && (XE.MSCTranscoder.JSModuleURL = EE.jsMSCTranscoder), EE.wasmMSCTranscoder && (XE.MSCTranscoder.WasmModuleURL = EE.wasmMSCTranscoder), EE.wasmZSTDDecoder && (XE.ZSTDDecoder.WasmModuleURL = EE.wasmZSTDDecoder)), mE && (mE.wasmUASTCToASTC && (XE.LiteTranscoder_UASTC_ASTC.WasmBinary = mE.wasmUASTCToASTC), mE.wasmUASTCToBC7 && (XE.LiteTranscoder_UASTC_BC7.WasmBinary = mE.wasmUASTCToBC7), mE.wasmUASTCToRGBA_UNORM && (XE.LiteTranscoder_UASTC_RGBA_UNORM.WasmBinary = mE.wasmUASTCToRGBA_UNORM), mE.wasmUASTCToRGBA_SRGB && (XE.LiteTranscoder_UASTC_RGBA_SRGB.WasmBinary = mE.wasmUASTCToRGBA_SRGB), mE.wasmUASTCToR8_UNORM && (XE.LiteTranscoder_UASTC_R8_UNORM.WasmBinary = mE.wasmUASTCToR8_UNORM), mE.wasmUASTCToRG8_UNORM && (XE.LiteTranscoder_UASTC_RG8_UNORM.WasmBinary = mE.wasmUASTCToRG8_UNORM), mE.jsMSCTranscoder && (XE.MSCTranscoder.JSModule = mE.jsMSCTranscoder), mE.wasmMSCTranscoder && (XE.MSCTranscoder.WasmBinary = mE.wasmMSCTranscoder), mE.wasmZSTDDecoder && (XE.ZSTDDecoder.WasmBinary = mE.wasmZSTDDecoder))
-    }
-
-    function cE(EE) {
-      let mE;
-      "undefined" === typeof EE && "undefined" !== typeof KTX2DECODER && (EE = KTX2DECODER), onmessage = XE => {
-        if (XE.data) switch (XE.data.action) {
-          case "init": {
-            const uE = XE.data.urls;
-            uE && (uE.jsDecoderModule && "undefined" === typeof EE && (importScripts(uE.jsDecoderModule), EE = KTX2DECODER), IE(uE)), XE.data.wasmBinaries && IE(void 0, {
-              ...XE.data.wasmBinaries,
-              jsDecoderModule: EE
-            }), mE = new EE.KTX2Decoder, postMessage({
-              action: "init"
-            });
-            break
-          }
-          case "setDefaultDecoderOptions":
-            EE.KTX2Decoder.DefaultDecoderOptions = XE.data.options;
-            break;
-          case "decode":
-            mE.decode(XE.data.data, XE.data.caps, XE.data.options).then((EE => {
-              const mE = [];
-              for (let XE = 0; XE < EE.mipmaps.length; ++XE) {
-                const uE = EE.mipmaps[XE];
-                uE && uE.data && mE.push(uE.data.buffer)
-              }
-              postMessage({
-                action: "decoded",
-                success: !0,
-                decodedData: EE
-              }, mE)
-            })).catch((EE => {
-              postMessage({
-                action: "decoded",
-                success: !1,
-                iD: EE
-              })
-            }))
-        }
+      static _AreaElement(kk, mk) {
+        return Math.atan2(kk * mk, Math.sqrt(kk * kk + mk * mk + 1))
       }
-    }! function(EE) {
-      EE[EE.ETC1S = 0] = "ETC1S", EE[EE.UASTC4x4 = 1] = "UASTC4x4", EE[EE.RGBA32 = 2] = "RGBA32"
-    }(UE || (UE = {})),
-    function(EE) {
-      EE[EE.ASTC_4X4_RGBA = 0] = "ASTC_4X4_RGBA", EE[EE.ASTC_4x4_RGBA = 0] = "ASTC_4x4_RGBA", EE[EE.BC7_RGBA = 1] = "BC7_RGBA", EE[EE.BC3_RGBA = 2] = "BC3_RGBA", EE[EE.BC1_RGB = 3] = "BC1_RGB", EE[EE.PVRTC1_4_RGBA = 4] = "PVRTC1_4_RGBA", EE[EE.PVRTC1_4_RGB = 5] = "PVRTC1_4_RGB", EE[EE.ETC2_RGBA = 6] = "ETC2_RGBA", EE[EE.ETC1_RGB = 7] = "ETC1_RGB", EE[EE.RGBA32 = 8] = "RGBA32", EE[EE.R8 = 9] = "R8", EE[EE.RG8 = 10] = "RG8"
-    }(DE || (DE = {})),
-    function(EE) {
-      EE[EE.COMPRESSED_RGBA_BPTC_UNORM_EXT = 36492] = "COMPRESSED_RGBA_BPTC_UNORM_EXT", EE[EE.COMPRESSED_RGBA_ASTC_4X4_KHR = 37808] = "COMPRESSED_RGBA_ASTC_4X4_KHR", EE[EE.COMPRESSED_RGB_S3TC_DXT1_EXT = 33776] = "COMPRESSED_RGB_S3TC_DXT1_EXT", EE[EE.COMPRESSED_RGBA_S3TC_DXT5_EXT = 33779] = "COMPRESSED_RGBA_S3TC_DXT5_EXT", EE[EE.COMPRESSED_RGBA_PVRTC_4BPPV1_IMG = 35842] = "COMPRESSED_RGBA_PVRTC_4BPPV1_IMG", EE[EE.COMPRESSED_RGB_PVRTC_4BPPV1_IMG = 35840] = "COMPRESSED_RGB_PVRTC_4BPPV1_IMG", EE[EE.COMPRESSED_RGBA8_ETC2_EAC = 37496] = "COMPRESSED_RGBA8_ETC2_EAC", EE[EE.COMPRESSED_RGB8_ETC2 = 37492] = "COMPRESSED_RGB8_ETC2", EE[EE.COMPRESSED_RGB_ETC1_WEBGL = 36196] = "COMPRESSED_RGB_ETC1_WEBGL", EE[EE.RGBA8Format = 32856] = "RGBA8Format", EE[EE.R8Format = 33321] = "R8Format", EE[EE.RG8Format = 33323] = "RG8Format"
-    }(qE || (qE = {}));
-    class LE {
-      static GetDefaultNumWorkers() {
-        return "object" === typeof navigator && navigator.hardwareConcurrency ? Math.min(Math.floor(.5 * navigator.hardwareConcurrency), 4) : 1
-      }
-      static _Initialize(EE) {
-        if (LE._WorkerPoolPromise || LE._DecoderModulePromise) return;
-        const mE = {
-          wasmBaseUrl: CE.g.ScriptBaseUrl,
-          jsDecoderModule: CE.g.GetBabylonScriptURL(this.URLConfig.jsDecoderModule, !0),
-          wasmUASTCToASTC: CE.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToASTC, !0),
-          wasmUASTCToBC7: CE.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToBC7, !0),
-          wasmUASTCToRGBA_UNORM: CE.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_UNORM, !0),
-          wasmUASTCToRGBA_SRGB: CE.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_SRGB, !0),
-          wasmUASTCToR8_UNORM: CE.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToR8_UNORM, !0),
-          wasmUASTCToRG8_UNORM: CE.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRG8_UNORM, !0),
-          jsMSCTranscoder: CE.g.GetBabylonScriptURL(this.URLConfig.jsMSCTranscoder, !0),
-          wasmMSCTranscoder: CE.g.GetBabylonScriptURL(this.URLConfig.wasmMSCTranscoder, !0),
-          wasmZSTDDecoder: CE.g.GetBabylonScriptURL(this.URLConfig.wasmZSTDDecoder, !0)
-        };
-        EE && "function" === typeof Worker && "undefined" !== typeof URL ? LE._WorkerPoolPromise = new Promise((XE => {
-          const uE = `${IE}(${cE})()`,
-            OE = URL.createObjectURL(new Blob([uE], {
-              type: "application/javascript"
-            }));
-          XE(new lE(EE, (async () => await async function(EE, mE, XE) {
-            return await new Promise(((uE, OE) => {
-              const pE = mE => {
-                  EE.removeEventListener("error", pE), EE.removeEventListener("message", lE), OE(mE)
-                },
-                lE = mE => {
-                  "init" === mE.data.action && (EE.removeEventListener("error", pE), EE.removeEventListener("message", lE), uE(EE))
-                };
-              EE.addEventListener("error", pE), EE.addEventListener("message", lE), EE.postMessage({
-                action: "init",
-                urls: XE,
-                wasmBinaries: mE
-              })
-            }))
-          }(new Worker(OE), void 0, mE))))
-        })) : "undefined" === typeof LE._KTX2DecoderModule ? LE._DecoderModulePromise = CE.g.LoadBabylonScriptAsync(mE.jsDecoderModule).then((() => (LE._KTX2DecoderModule = KTX2DECODER, LE._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, LE._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, IE(mE, LE._KTX2DecoderModule), new LE._KTX2DecoderModule.KTX2Decoder))) : (LE._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, LE._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, LE._DecoderModulePromise = Promise.resolve(new LE._KTX2DecoderModule.KTX2Decoder))
-      }
-      constructor(EE) {
-        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : LE.DefaultNumWorkers;
-        this._engine = EE;
-        const XE = "object" === typeof mE && mE.workerPool || LE.WorkerPool;
-        if (XE) LE._WorkerPoolPromise = Promise.resolve(XE);
-        else {
-          "object" === typeof mE ? LE._KTX2DecoderModule = mE?.binariesAndModulesContainer?.jsDecoderModule : "undefined" !== typeof KTX2DECODER && (LE._KTX2DecoderModule = KTX2DECODER);
-          const EE = "number" === typeof mE ? mE : mE.numWorkers ?? LE.DefaultNumWorkers;
-          LE._Initialize(EE)
-        }
-      }
-      async _uploadAsync(EE, mE, XE) {
-        const uE = await this._decodeAsync(EE, XE);
-        this._createTexture(uE, mE, XE)
-      }
-      async _decodeAsync(EE, mE) {
-        const XE = this._engine.getCaps(),
-          uE = {
-            astc: !!XE.astc,
-            bptc: !!XE.bptc,
-            s3tc: !!XE.s3tc,
-            pvrtc: !!XE.pvrtc,
-            etc2: !!XE.etc2,
-            etc1: !!XE.etc1
-          };
-        if (LE._WorkerPoolPromise) {
-          const XE = await LE._WorkerPoolPromise;
-          return await new Promise(((OE, pE) => {
-            XE.push(((XE, lE) => {
-              const UE = EE => {
-                  XE.removeEventListener("error", UE), XE.removeEventListener("message", DE), pE(EE), lE()
-                },
-                DE = EE => {
-                  "decoded" === EE.data.action && (XE.removeEventListener("error", UE), XE.removeEventListener("message", DE), EE.data.success ? OE(EE.data.decodedData) : pE({
-                    message: EE.data.iD
-                  }), lE())
-                };
-              XE.addEventListener("error", UE), XE.addEventListener("message", DE), XE.postMessage({
-                action: "setDefaultDecoderOptions",
-                options: LE.DefaultDecoderOptions._getKTX2DecoderOptions()
-              });
-              const qE = new Uint8Array(EE.byteLength);
-              qE.set(new Uint8Array(EE.buffer, EE.byteOffset, EE.byteLength)), XE.postMessage({
-                action: "decode",
-                data: qE,
-                caps: uE,
-                options: mE
-              }, [qE.buffer])
-            }))
-          }))
-        }
-        if (LE._DecoderModulePromise) {
-          const uE = await LE._DecoderModulePromise;
-          return LE.DefaultDecoderOptions.isDirty && (LE._KTX2DecoderModule.KTX2Decoder.DefaultDecoderOptions = LE.DefaultDecoderOptions._getKTX2DecoderOptions()), await new Promise(((OE, pE) => {
-            uE.decode(EE, XE, mE).then((EE => {
-              OE(EE)
-            })).catch((EE => {
-              pE({
-                message: EE
-              })
-            }))
-          }))
-        }
-        throw new Error("KTX2 decoder module is not available")
-      }
-      _createTexture(EE, mE, XE) {
-        if ((EE.layerCount ?? 1) > 1) throw new Error("KTX2 container - array textures are not supported by this texture loader.");
-        this._engine._bindTextureDirectly(3553, mE), XE && (XE.transcodedFormat = EE.transcodedFormat, XE.isInGammaSpace = EE.isInGammaSpace, XE.hasAlpha = EE.hasAlpha, XE.transcoderName = EE.transcoderName);
-        let uE = !0;
-        switch (EE.transcodedFormat) {
-          case 32856:
-            mE.type = 0, mE.format = 5;
-            break;
-          case 33321:
-            mE.type = 0, mE.format = 6;
-            break;
-          case 33323:
-            mE.type = 0, mE.format = 7;
-            break;
-          default:
-            mE.format = EE.transcodedFormat, uE = !1
-        }
-        if (mE._gammaSpace = EE.isInGammaSpace, mE.generateMipMaps = EE.mipmaps.length > 1, mE.width = EE.mipmaps[0].width, mE.height = EE.mipmaps[0].height, EE.errors) throw new Error("KTX2 container - could not transcode the data. " + EE.errors);
-        for (let OE = 0; OE < EE.mipmaps.length; ++OE) {
-          const XE = EE.mipmaps[OE];
-          if (!XE || !XE.data) throw new Error("KTX2 container - could not transcode one of the image");
-          uE ? (mE.width = XE.width, mE.height = XE.height, this._engine._uploadDataToTextureDirectly(mE, XE.data, 0, OE, void 0, !0)) : this._engine._uploadCompressedDataToTextureDirectly(mE, EE.transcodedFormat, XE.width, XE.height, XE.data, 0, OE)
-        }
-        mE._extension = ".ktx2", mE.isReady = !0, this._engine._bindTextureDirectly(3553, null)
-      }
-      static IsValid(EE) {
-        if (EE.byteLength >= 12) {
-          const mE = new Uint8Array(EE.buffer, EE.byteOffset, 12);
-          if (171 === mE[0] && 75 === mE[1] && 84 === mE[2] && 88 === mE[3] && 32 === mE[4] && 50 === mE[5] && 48 === mE[6] && 187 === mE[7] && 13 === mE[8] && 10 === mE[9] && 26 === mE[10] && 10 === mE[11]) return !0
-        }
-        return !1
-      }
-    }
-
-    function ME(EE) {
-      switch (EE) {
-        case 35916:
-          return 33776;
-        case 35918:
-          return 33778;
-        case 35919:
-          return 33779;
-        case 37493:
-          return 37492;
-        case 37497:
-          return 37496;
-        case 37495:
-          return 37494;
-        case 37840:
-          return 37808;
-        case 37841:
-          return 37809;
-        case 37842:
-          return 37810;
-        case 37843:
-          return 37811;
-        case 37844:
-          return 37812;
-        case 37845:
-          return 37813;
-        case 37846:
-          return 37814;
-        case 37847:
-          return 37815;
-        case 37848:
-          return 37816;
-        case 37849:
-          return 37817;
-        case 37850:
-          return 37818;
-        case 37851:
-          return 37819;
-        case 37852:
-          return 37820;
-        case 37853:
-          return 37821;
-        case 36493:
-          return 36492
-      }
-      return null
-    }
-    LE.URLConfig = {
-      jsDecoderModule: "https://cdn.babylonjs.com/babylon.ktx2Decoder.js",
-      wasmUASTCToASTC: null,
-      wasmUASTCToBC7: null,
-      wasmUASTCToRGBA_UNORM: null,
-      wasmUASTCToRGBA_SRGB: null,
-      wasmUASTCToR8_UNORM: null,
-      wasmUASTCToRG8_UNORM: null,
-      jsMSCTranscoder: null,
-      wasmMSCTranscoder: null,
-      wasmZSTDDecoder: null
-    }, LE.DefaultNumWorkers = LE.GetDefaultNumWorkers(), LE.DefaultDecoderOptions = new class {
-      constructor() {
-        this._isDirty = !0, this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = !0, this._ktx2DecoderOptions = {}
-      }
-      get isDirty() {
-        return this._isDirty
-      }
-      get useRGBAIfASTCBC7NotAvailableWhenUASTC() {
-        return this._useRGBAIfASTCBC7NotAvailableWhenUASTC
-      }
-      set useRGBAIfASTCBC7NotAvailableWhenUASTC(EE) {
-        this._useRGBAIfASTCBC7NotAvailableWhenUASTC !== EE && (this._useRGBAIfASTCBC7NotAvailableWhenUASTC = EE, this._isDirty = !0)
-      }
-      get useRGBAIfOnlyBC1BC3AvailableWhenUASTC() {
-        return this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC
-      }
-      set useRGBAIfOnlyBC1BC3AvailableWhenUASTC(EE) {
-        this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC !== EE && (this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = EE, this._isDirty = !0)
-      }
-      get forceRGBA() {
-        return this._forceRGBA
-      }
-      set forceRGBA(EE) {
-        this._forceRGBA !== EE && (this._forceRGBA = EE, this._isDirty = !0)
-      }
-      get forceR8() {
-        return this._forceR8
-      }
-      set forceR8(EE) {
-        this._forceR8 !== EE && (this._forceR8 = EE, this._isDirty = !0)
-      }
-      get forceRG8() {
-        return this._forceRG8
-      }
-      set forceRG8(EE) {
-        this._forceRG8 !== EE && (this._forceRG8 = EE, this._isDirty = !0)
-      }
-      get bypassTranscoders() {
-        return this._bypassTranscoders
-      }
-      set bypassTranscoders(EE) {
-        this._bypassTranscoders !== EE && (this._bypassTranscoders = EE, this._isDirty = !0)
-      }
-      _getKTX2DecoderOptions() {
-        if (!this._isDirty) return this._ktx2DecoderOptions;
-        this._isDirty = !1;
-        const EE = {};
-        return void 0 !== this._useRGBAIfASTCBC7NotAvailableWhenUASTC && (EE.useRGBAIfASTCBC7NotAvailableWhenUASTC = this._useRGBAIfASTCBC7NotAvailableWhenUASTC), void 0 !== this._forceRGBA && (EE.forceRGBA = this._forceRGBA), void 0 !== this._forceR8 && (EE.forceR8 = this._forceR8), void 0 !== this._forceRG8 && (EE.forceRG8 = this._forceRG8), void 0 !== this._bypassTranscoders && (EE.bypassTranscoders = this._bypassTranscoders), this.useRGBAIfOnlyBC1BC3AvailableWhenUASTC && (EE.transcodeFormatDecisionTree = {
-          UASTC: {
-            transcodeFormat: [DE.BC1_RGB, DE.BC3_RGBA],
-            yes: {
-              transcodeFormat: DE.RGBA32,
-              engineFormat: 32856,
-              roundToMultiple4: !1
+      static _DownsampleFace(kk, mk, Gk, Qk) {
+        const hk = kk instanceof Float32Array ? kk : Float32Array.from(kk),
+          ck = Gk * Gk * Qk,
+          xk = new Float32Array(ck),
+          Hk = mk / Gk,
+          Jk = 1 / (Hk * Hk);
+        for (let Zk = 0; Zk < Gk; Zk++) {
+          const kk = Math.floor(Zk * Hk),
+            ck = Math.floor((Zk + 1) * Hk);
+          for (let dk = 0; dk < Gk; dk++) {
+            const jk = Math.floor(dk * Hk),
+              Mk = Math.floor((dk + 1) * Hk),
+              nk = (Zk * Gk + dk) * Qk;
+            for (let Gk = 0; Gk < Qk; Gk++) {
+              let Hk = 0;
+              for (let xk = kk; xk < ck; xk++)
+                for (let kk = jk; kk < Mk; kk++) Hk += hk[(xk * mk + kk) * Qk + Gk];
+              xk[nk + Gk] = Hk * Jk
             }
           }
-        }), this._ktx2DecoderOptions = EE, EE
+        }
+        if (kk instanceof Float32Array) return xk;
+        const dk = new(0, kk.constructor)(ck);
+        for (let Zk = 0; Zk < ck; Zk++) dk[Zk] = xk[Zk] + .5 | 0;
+        return dk
       }
-    };
-    class eE {
-      constructor() {
-        this.supportCascades = !1
-      }
-      loadCubeData(EE, mE, XE, uE) {
-        if (Array.isArray(EE)) return;
-        mE._invertVScale = !mE.invertY;
-        const pE = mE.LJ(),
-          lE = new OE(EE, 6),
-          UE = ME(lE.glInternalFormat);
-        null !== UE ? (mE.format = UE, mE._useSRGBBuffer = pE._getUseSRGBBuffer(!0, !mE.generateMipMaps), mE._gammaSpace = !0) : mE.format = lE.glInternalFormat;
-        const DE = lE.numberOfMipmapLevels > 1 && mE.generateMipMaps;
-        pE._unpackFlipY(!0), lE.uploadLevels(mE, mE.generateMipMaps), mE.width = lE.pixelWidth, mE.height = lE.pixelHeight, pE._setCubeMapTextureParams(mE, DE, lE.numberOfMipmapLevels - 1), mE.isReady = !0, mE.onLoadedObservable.notifyObservers(mE), mE.onLoadedObservable.clear(), uE && uE()
-      }
-      loadData(EE, mE, XE, pE) {
-        if (OE.IsValid(EE)) {
-          mE._invertVScale = !mE.invertY;
-          const uE = new OE(EE, 1),
-            pE = ME(uE.glInternalFormat);
-          null !== pE ? (mE.format = pE, mE._useSRGBBuffer = mE.LJ()._getUseSRGBBuffer(!0, !mE.generateMipMaps), mE._gammaSpace = !0) : mE.format = uE.glInternalFormat, XE(uE.pixelWidth, uE.pixelHeight, mE.generateMipMaps, !0, (() => {
-            uE.uploadLevels(mE, mE.generateMipMaps)
-          }), uE.isInvalid)
-        } else if (LE.IsValid(EE)) {
-          new LE(mE.LJ())._uploadAsync(EE, mE, pE).then((() => {
-            XE(mE.width, mE.height, mE.generateMipMaps, !0, (() => {}), !1)
-          }), (EE => {
-            uE.d.Warn(`Failed to load KTX2 texture data: ${EE.message}`), XE(0, 0, !1, !1, (() => {}), !0)
-          }))
-        } else uE.d.Error("texture missing KTX identifier"), XE(0, 0, !1, !1, (() => {}), !0)
+      static ConvertCubeMapToSphericalPolynomial(kk) {
+        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const Gk = mk > 0 ? this._NearestPow2Floor(mk) : 0;
+        if (Gk > 0 && kk.size > Gk) {
+          const mk = 5 === kk.format ? 4 : 3,
+            Qk = ["right", "left", "up", "down", "front", "back"],
+            hk = {};
+          for (const ck of Qk) hk[ck] = this._DownsampleFace(kk[ck], kk.size, Gk, mk);
+          kk = {
+            ...kk,
+            ...hk,
+            size: Gk
+          }
+        }
+        const Qk = new ck.c;
+        let Jk = 0;
+        const dk = 2 / kk.size,
+          Zk = dk,
+          jk = .5 * dk,
+          Mk = jk - 1;
+        for (let ck = 0; ck < 6; ck++) {
+          const mk = this._FileFaces[ck],
+            Gk = kk[mk.name];
+          let nk = Mk;
+          const ek = 5 === kk.format ? 4 : 3;
+          for (let ck = 0; ck < kk.size; ck++) {
+            let Xk = Mk;
+            for (let Zk = 0; Zk < kk.size; Zk++) {
+              const Mk = mk.worldAxisForFileX.scale(Xk).add(mk.worldAxisForFileY.scale(nk)).add(mk.worldAxisForNormal);
+              Mk.normalize();
+              const Uk = this._AreaElement(Xk - jk, nk - jk) - this._AreaElement(Xk - jk, nk + jk) - this._AreaElement(Xk + jk, nk - jk) + this._AreaElement(Xk + jk, nk + jk);
+              let gk = Gk[ck * kk.size * ek + Zk * ek + 0],
+                lk = Gk[ck * kk.size * ek + Zk * ek + 1],
+                pk = Gk[ck * kk.size * ek + Zk * ek + 2];
+              isNaN(gk) && (gk = 0), isNaN(lk) && (lk = 0), isNaN(pk) && (pk = 0), 0 === kk.type && (gk /= 255, lk /= 255, pk /= 255), kk.gammaSpace && (gk = Math.pow((0, hk.d)(gk), xk.i), lk = Math.pow((0, hk.d)(lk), xk.i), pk = Math.pow((0, hk.d)(pk), xk.i));
+              const qk = this.MAX_HDRI_VALUE;
+              if (this.PRESERVE_CLAMPED_COLORS) {
+                const kk = Math.max(gk, lk, pk);
+                if (kk > qk) {
+                  const mk = qk / kk;
+                  gk *= mk, lk *= mk, pk *= mk
+                }
+              } else gk = (0, hk.d)(gk, 0, qk), lk = (0, hk.d)(lk, 0, qk), pk = (0, hk.d)(pk, 0, qk);
+              const Ck = new Hk.d(gk, lk, pk);
+              Qk.addLight(Mk, Ck, Uk), Jk += Uk, Xk += dk
+            }
+            nk += Zk
+          }
+        }
+        const nk = 6 * (4 * Math.PI) / 6 / Jk;
+        return Qk.scaleInPlace(nk), Qk.convertIncidentRadianceToIrradiance(), Qk.convertIrradianceToLambertianRadiance(), ck.d.FromHarmonics(Qk)
       }
     }
+    dk._FileFaces = [new Jk("right", new Qk.m(1, 0, 0), new Qk.m(0, 0, -1), new Qk.m(0, -1, 0)), new Jk("left", new Qk.m(-1, 0, 0), new Qk.m(0, 0, 1), new Qk.m(0, -1, 0)), new Jk("up", new Qk.m(0, 1, 0), new Qk.m(1, 0, 0), new Qk.m(0, 0, 1)), new Jk("down", new Qk.m(0, -1, 0), new Qk.m(1, 0, 0), new Qk.m(0, 0, -1)), new Jk("front", new Qk.m(0, 0, 1), new Qk.m(1, 0, 0), new Qk.m(0, -1, 0)), new Jk("back", new Qk.m(0, 0, -1), new Qk.m(-1, 0, 0), new Qk.m(0, -1, 0))], dk.MAX_HDRI_VALUE = 4096, dk.PRESERVE_CLAMPED_COLORS = !1
+  },
+  54983: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      DDSTools: () => ek
+    });
+    var Qk = Gk(43515),
+      hk = Gk(43376),
+      ck = Gk(54987),
+      xk = Gk(43612);
+    const Hk = 131072,
+      Jk = 131072;
+
+    function dk(kk) {
+      return kk.charCodeAt(0) + (kk.charCodeAt(1) << 8) + (kk.charCodeAt(2) << 16) + (kk.charCodeAt(3) << 24)
+    }
+    const Zk = dk("DXT1"),
+      jk = dk("DXT3"),
+      Mk = dk("DXT5"),
+      nk = dk("DX10");
+    class ek {
+      static GetDDSInfo(kk) {
+        const mk = new Int32Array(kk.buffer, kk.byteOffset, 31),
+          Gk = new Int32Array(kk.buffer, kk.byteOffset, 35);
+        let Qk = 1;
+        mk[2] & Hk && (Qk = Math.max(1, mk[7]));
+        const hk = mk[21],
+          ck = hk === nk ? Gk[32] : 0;
+        let xk = 0;
+        switch (hk) {
+          case 113:
+            xk = 2;
+            break;
+          case 116:
+            xk = 1;
+            break;
+          case nk:
+            if (10 === ck) {
+              xk = 2;
+              break
+            }
+            if (2 === ck) {
+              xk = 1;
+              break
+            }
+        }
+        return {
+          width: mk[4],
+          height: mk[3],
+          mipmapCount: Qk,
+          isFourCC: 4 === (4 & mk[20]),
+          isRGB: 64 === (64 & mk[20]),
+          isLuminance: (mk[20] & Jk) === Jk,
+          isCube: 512 === (512 & mk[28]),
+          isCompressed: hk === Zk || hk === jk || hk === Mk,
+          dxgiFormat: ck,
+          textureType: xk
+        }
+      }
+      static _GetHalfFloatAsFloatRGBAArrayBuffer(kk, mk, Gk, Qk, hk, ck) {
+        const Hk = new Float32Array(Qk),
+          Jk = new Uint16Array(hk, Gk);
+        let dk = 0;
+        for (let Zk = 0; Zk < mk; Zk++)
+          for (let mk = 0; mk < kk; mk++) {
+            const Gk = 4 * (mk + Zk * kk);
+            Hk[dk] = (0, xk.c)(Jk[Gk]), Hk[dk + 1] = (0, xk.c)(Jk[Gk + 1]), Hk[dk + 2] = (0, xk.c)(Jk[Gk + 2]), ek.StoreLODInAlphaChannel ? Hk[dk + 3] = ck : Hk[dk + 3] = (0, xk.c)(Jk[Gk + 3]), dk += 4
+          }
+        return Hk
+      }
+      static _GetHalfFloatRGBAArrayBuffer(kk, mk, Gk, Qk, hk, ck) {
+        if (ek.StoreLODInAlphaChannel) {
+          const Hk = new Uint16Array(Qk),
+            Jk = new Uint16Array(hk, Gk);
+          let dk = 0;
+          for (let Gk = 0; Gk < mk; Gk++)
+            for (let mk = 0; mk < kk; mk++) {
+              const Qk = 4 * (mk + Gk * kk);
+              Hk[dk] = Jk[Qk], Hk[dk + 1] = Jk[Qk + 1], Hk[dk + 2] = Jk[Qk + 2], Hk[dk + 3] = (0, xk.j)(ck), dk += 4
+            }
+          return Hk
+        }
+        return new Uint16Array(hk, Gk, Qk)
+      }
+      static _GetFloatRGBAArrayBuffer(kk, mk, Gk, Qk, hk, ck) {
+        if (ek.StoreLODInAlphaChannel) {
+          const xk = new Float32Array(Qk),
+            Hk = new Float32Array(hk, Gk);
+          let Jk = 0;
+          for (let Gk = 0; Gk < mk; Gk++)
+            for (let mk = 0; mk < kk; mk++) {
+              const Qk = 4 * (mk + Gk * kk);
+              xk[Jk] = Hk[Qk], xk[Jk + 1] = Hk[Qk + 1], xk[Jk + 2] = Hk[Qk + 2], xk[Jk + 3] = ck, Jk += 4
+            }
+          return xk
+        }
+        return new Float32Array(hk, Gk, Qk)
+      }
+      static _GetFloatAsHalfFloatRGBAArrayBuffer(kk, mk, Gk, Qk, hk, ck) {
+        const Hk = new Uint16Array(Qk),
+          Jk = new Float32Array(hk, Gk);
+        let dk = 0;
+        for (let Zk = 0; Zk < mk; Zk++)
+          for (let mk = 0; mk < kk; mk++) Hk[dk] = (0, xk.j)(Jk[dk]), Hk[dk + 1] = (0, xk.j)(Jk[dk + 1]), Hk[dk + 2] = (0, xk.j)(Jk[dk + 2]), ek.StoreLODInAlphaChannel ? Hk[dk + 3] = (0, xk.j)(ck) : Hk[dk + 3] = (0, xk.j)(Jk[dk + 3]), dk += 4;
+        return Hk
+      }
+      static _GetFloatAsUIntRGBAArrayBuffer(kk, mk, Gk, hk, ck, xk) {
+        const Hk = new Uint8Array(hk),
+          Jk = new Float32Array(ck, Gk);
+        let dk = 0;
+        for (let Zk = 0; Zk < mk; Zk++)
+          for (let mk = 0; mk < kk; mk++) {
+            const Gk = 4 * (mk + Zk * kk);
+            Hk[dk] = 255 * (0, Qk.d)(Jk[Gk]), Hk[dk + 1] = 255 * (0, Qk.d)(Jk[Gk + 1]), Hk[dk + 2] = 255 * (0, Qk.d)(Jk[Gk + 2]), ek.StoreLODInAlphaChannel ? Hk[dk + 3] = xk : Hk[dk + 3] = 255 * (0, Qk.d)(Jk[Gk + 3]), dk += 4
+          }
+        return Hk
+      }
+      static _GetHalfFloatAsUIntRGBAArrayBuffer(kk, mk, Gk, hk, ck, Hk) {
+        const Jk = new Uint8Array(hk),
+          dk = new Uint16Array(ck, Gk);
+        let Zk = 0;
+        for (let jk = 0; jk < mk; jk++)
+          for (let mk = 0; mk < kk; mk++) {
+            const Gk = 4 * (mk + jk * kk);
+            Jk[Zk] = 255 * (0, Qk.d)((0, xk.c)(dk[Gk])), Jk[Zk + 1] = 255 * (0, Qk.d)((0, xk.c)(dk[Gk + 1])), Jk[Zk + 2] = 255 * (0, Qk.d)((0, xk.c)(dk[Gk + 2])), ek.StoreLODInAlphaChannel ? Jk[Zk + 3] = Hk : Jk[Zk + 3] = 255 * (0, Qk.d)((0, xk.c)(dk[Gk + 3])), Zk += 4
+          }
+        return Jk
+      }
+      static _GetRGBAArrayBuffer(kk, mk, Gk, Qk, hk, ck, xk, Hk, Jk) {
+        const dk = new Uint8Array(Qk),
+          Zk = new Uint8Array(hk, Gk);
+        let jk = 0;
+        for (let Mk = 0; Mk < mk; Mk++)
+          for (let mk = 0; mk < kk; mk++) {
+            const Gk = 4 * (mk + Mk * kk);
+            dk[jk] = Zk[Gk + ck], dk[jk + 1] = Zk[Gk + xk], dk[jk + 2] = Zk[Gk + Hk], dk[jk + 3] = Zk[Gk + Jk], jk += 4
+          }
+        return dk
+      }
+      static _ExtractLongWordOrder(kk) {
+        return 0 === kk || 255 === kk || -16777216 === kk ? 0 : 1 + ek._ExtractLongWordOrder(kk >> 8)
+      }
+      static _GetRGBArrayBuffer(kk, mk, Gk, Qk, hk, ck, xk, Hk) {
+        const Jk = new Uint8Array(Qk),
+          dk = new Uint8Array(hk, Gk);
+        let Zk = 0;
+        for (let jk = 0; jk < mk; jk++)
+          for (let mk = 0; mk < kk; mk++) {
+            const Gk = 3 * (mk + jk * kk);
+            Jk[Zk] = dk[Gk + ck], Jk[Zk + 1] = dk[Gk + xk], Jk[Zk + 2] = dk[Gk + Hk], Zk += 3
+          }
+        return Jk
+      }
+      static _GetLuminanceArrayBuffer(kk, mk, Gk, Qk, hk) {
+        const ck = new Uint8Array(Qk),
+          xk = new Uint8Array(hk, Gk);
+        let Hk = 0;
+        for (let Jk = 0; Jk < mk; Jk++)
+          for (let mk = 0; mk < kk; mk++) {
+            const Gk = mk + Jk * kk;
+            ck[Hk] = xk[Gk], Hk++
+          }
+        return ck
+      }
+      static UploadDDSLevels(kk, mk, Gk, Qk, xk, Jk) {
+        let dk = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : -1,
+          Xk = arguments.length > 7 ? arguments[7] : void 0,
+          Uk = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+          gk = null;
+        Qk.sphericalPolynomial && (gk = []);
+        const lk = !!kk.getCaps().s3tc;
+        mk.generateMipMaps = xk;
+        const pk = new Int32Array(Gk.buffer, Gk.byteOffset, 31);
+        let qk, Ck, Rk, Pk, Lk, ik, Ik, Tk = 0,
+          vk = 0,
+          Sk = 1;
+        if (542327876 !== pk[0]) return void hk.c.Error("Invalid magic number in DDS header");
+        if (!Qk.isFourCC && !Qk.isRGB && !Qk.isLuminance) return void hk.c.Error("Unsupported format, must contain a FourCC, RGB or LUMINANCE code");
+        if (Qk.isCompressed && !lk) return void hk.c.Error("Compressed textures are not supported on this platform.");
+        let uk = pk[22];
+        Pk = pk[1] + 4;
+        let Dk = !1;
+        if (Qk.isFourCC) switch (qk = pk[21], qk) {
+          case Zk:
+            Sk = 8, vk = 33777;
+            break;
+          case jk:
+            Sk = 16, vk = 33778;
+            break;
+          case Mk:
+            Sk = 16, vk = 33779;
+            break;
+          case 113:
+            Dk = !0, uk = 64;
+            break;
+          case 116:
+            Dk = !0, uk = 128;
+            break;
+          case nk: {
+            Pk += 20;
+            let kk = !1;
+            switch (Qk.dxgiFormat) {
+              case 10:
+                Dk = !0, uk = 64, kk = !0;
+                break;
+              case 2:
+                Dk = !0, uk = 128, kk = !0;
+                break;
+              case 88:
+                Qk.isRGB = !0, Qk.isFourCC = !1, uk = 32, kk = !0
+            }
+            if (kk) break
+          }
+          default:
+            return void hk.c.Error(["Unsupported FourCC code:", (ak = qk, String.fromCharCode(255 & ak, ak >> 8 & 255, ak >> 16 & 255, ak >> 24 & 255))])
+        }
+        var ak;
+        const wk = ek._ExtractLongWordOrder(pk[23]),
+          Ek = ek._ExtractLongWordOrder(pk[24]),
+          Yk = ek._ExtractLongWordOrder(pk[25]),
+          Ok = ek._ExtractLongWordOrder(pk[26]);
+        Dk && (vk = kk._getRGBABufferInternalSizedFormat(Qk.textureType)), ik = 1, pk[2] & Hk && !1 !== xk && (ik = Math.max(1, pk[7]));
+        const Kk = Xk || 0,
+          bk = kk.getCaps();
+        for (let hk = Kk; hk < Jk; hk++) {
+          for (Ck = pk[4], Rk = pk[3], Ik = 0; Ik < ik; ++Ik) {
+            if (-1 === dk || dk === Ik) {
+              const ck = -1 === dk ? Ik : 0;
+              if (!Qk.isCompressed && Qk.isFourCC) {
+                mk.format = 5, Tk = Ck * Rk * 4;
+                let Qk = null;
+                if (kk._badOS || kk._badDesktopOS || !bk.textureHalfFloat && !bk.textureFloat) 128 === uk ? (Qk = ek._GetFloatAsUIntRGBAArrayBuffer(Ck, Rk, Gk.byteOffset + Pk, Tk, Gk.buffer, ck), gk && 0 == ck && gk.push(ek._GetFloatRGBAArrayBuffer(Ck, Rk, Gk.byteOffset + Pk, Tk, Gk.buffer, ck))) : 64 === uk && (Qk = ek._GetHalfFloatAsUIntRGBAArrayBuffer(Ck, Rk, Gk.byteOffset + Pk, Tk, Gk.buffer, ck), gk && 0 == ck && gk.push(ek._GetHalfFloatAsFloatRGBAArrayBuffer(Ck, Rk, Gk.byteOffset + Pk, Tk, Gk.buffer, ck))), mk.type = 0;
+                else {
+                  const kk = bk.textureFloat && (Uk && bk.textureFloatLinearFiltering || !Uk),
+                    hk = bk.textureHalfFloat && (Uk && bk.textureHalfFloatLinearFiltering || !Uk),
+                    xk = (128 === uk || 64 === uk && !hk) && kk ? 1 : (64 === uk || 128 === uk && !kk) && hk ? 2 : 0;
+                  let Hk, Jk = null;
+                  if (128 === uk) switch (xk) {
+                    case 1:
+                      Hk = ek._GetFloatRGBAArrayBuffer, Jk = null;
+                      break;
+                    case 2:
+                      Hk = ek._GetFloatAsHalfFloatRGBAArrayBuffer, Jk = ek._GetFloatRGBAArrayBuffer;
+                      break;
+                    case 0:
+                      Hk = ek._GetFloatAsUIntRGBAArrayBuffer, Jk = ek._GetFloatRGBAArrayBuffer
+                  } else switch (xk) {
+                    case 1:
+                      Hk = ek._GetHalfFloatAsFloatRGBAArrayBuffer, Jk = null;
+                      break;
+                    case 2:
+                      Hk = ek._GetHalfFloatRGBAArrayBuffer, Jk = ek._GetHalfFloatAsFloatRGBAArrayBuffer;
+                      break;
+                    case 0:
+                      Hk = ek._GetHalfFloatAsUIntRGBAArrayBuffer, Jk = ek._GetHalfFloatAsFloatRGBAArrayBuffer
+                  }
+                  mk.type = xk, Qk = Hk(Ck, Rk, Gk.byteOffset + Pk, Tk, Gk.buffer, ck), gk && 0 == ck && gk.push(Jk ? Jk(Ck, Rk, Gk.byteOffset + Pk, Tk, Gk.buffer, ck) : Qk)
+                }
+                Qk && kk._uploadDataToTextureDirectly(mk, Qk, hk, ck)
+              } else if (Qk.isRGB) mk.type = 0, 24 === uk ? (mk.format = 4, Tk = Ck * Rk * 3, Lk = ek._GetRGBArrayBuffer(Ck, Rk, Gk.byteOffset + Pk, Tk, Gk.buffer, wk, Ek, Yk), kk._uploadDataToTextureDirectly(mk, Lk, hk, ck)) : (mk.format = 5, Tk = Ck * Rk * 4, Lk = ek._GetRGBAArrayBuffer(Ck, Rk, Gk.byteOffset + Pk, Tk, Gk.buffer, wk, Ek, Yk, Ok), kk._uploadDataToTextureDirectly(mk, Lk, hk, ck));
+              else if (Qk.isLuminance) {
+                const Qk = kk._getUnpackAlignement(),
+                  xk = Ck;
+                Tk = Math.floor((Ck + Qk - 1) / Qk) * Qk * (Rk - 1) + xk, Lk = ek._GetLuminanceArrayBuffer(Ck, Rk, Gk.byteOffset + Pk, Tk, Gk.buffer), mk.format = 1, mk.type = 0, kk._uploadDataToTextureDirectly(mk, Lk, hk, ck)
+              } else Tk = Math.max(4, Ck) / 4 * Math.max(4, Rk) / 4 * Sk, Lk = new Uint8Array(Gk.buffer, Gk.byteOffset + Pk, Tk), mk.type = 0, kk._uploadCompressedDataToTextureDirectly(mk, vk, Ck, Rk, Lk, hk, ck)
+            }
+            Pk += uk ? Ck * Rk * (uk / 8) : Tk, Ck *= .5, Rk *= .5, Ck = Math.max(1, Ck), Rk = Math.max(1, Rk)
+          }
+          if (void 0 !== Xk) break
+        }
+        gk && gk.length > 0 ? Qk.sphericalPolynomial = ck.d.ConvertCubeMapToSphericalPolynomial({
+          size: pk[4],
+          right: gk[0],
+          left: gk[1],
+          up: gk[2],
+          down: gk[3],
+          front: gk[4],
+          back: gk[5],
+          format: 5,
+          type: 1,
+          gammaSpace: !1
+        }) : Qk.sphericalPolynomial = void 0
+      }
+    }
+    ek.StoreLODInAlphaChannel = !1
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

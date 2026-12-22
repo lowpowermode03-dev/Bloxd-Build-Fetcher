@@ -1,235 +1,2623 @@
-.GameBackgroundScreen.GiftOpeningScreen {
-  z-index: 17
+.FloatingActions {
+  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  overflow: hidden;
+  position: fixed;
+  z-index: 3998
 }
 
-.GiftOpening {
+.FloatingActions .FloatingAction {
+  align-items: center;
   color: #fff;
-  inset: 0;
+  display: flex;
+  gap: .5rem;
+  padding: .8rem;
+  transition: background-color .1s, color .1s;
+  width: auto
+}
+
+@media(hover:hover) {
+  .FloatingActions .FloatingAction:hover {
+    background-color: #3c4b68;
+    color: #ffb914;
+    cursor: pointer
+  }
+}
+
+.FloatingActions .FloatingAction.pad-focused {
+  background-color: #3c4b68;
+  color: #ffb914;
+  cursor: pointer
+}
+
+@media(hover:none) {
+  .FloatingActions .FloatingAction:active {
+    background-color: #3c4b68;
+    color: #ffb914;
+    cursor: pointer
+  }
+}
+
+.FloatingActions .FloatingAction .svg-inline--fa {
+  color: #ffb914
+}
+
+.GameBackgroundScreen.CodeEditorBg {
+  z-index: 16
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg {
+  background-color: #282c34;
+  flex-direction: column
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.FullScreenMenu>* {
+  --notchLeft: 0px;
+  --notchRight: 0px;
+  --notchTop: 0px;
+  --notchBottom: 0px
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.FullScreenMenu .CodeEditorPresence {
+  border-left: var(--menuBleed-left, 0) solid transparent;
+  border-right: var(--menuBleed-right, 0) solid transparent;
+  margin-left: calc(var(--menuBleed-left, 0px)*-1);
+  margin-right: calc(var(--menuBleed-right, 0px)*-1);
+  width: auto
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.FullScreenMenu .CodeEditorButtons {
+  border-bottom: var(--menuBleed-bottom, 0) solid transparent;
+  border-left: var(--menuBleed-left, 0) solid transparent;
+  border-right: var(--menuBleed-right, 0) solid transparent;
+  margin-bottom: calc(var(--menuBleed-bottom, 0px)*-1);
+  margin-left: calc(var(--menuBleed-left, 0px)*-1);
+  margin-right: calc(var(--menuBleed-right, 0px)*-1);
+  width: auto
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorMainArea {
+  box-sizing: border-box;
+  display: flex;
+  flex: 1 1;
+  gap: 0;
+  min-height: 0;
+  padding-left: var(--notchLeft);
+  padding-right: var(--notchRight);
+  position: relative;
+  width: 100%
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorMainArea .LogoLoader {
+  align-self: center;
+  font-size: 4rem;
+  justify-self: center;
+  margin-top: 4rem
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorMainArea .CodeEditorPanelLoading {
+  display: flex;
+  flex-direction: column
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorContent {
+  background-color: #282c34;
+  flex: 1 1;
+  min-height: 0;
+  min-width: 160px;
+  position: relative
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorContent .cm-editor {
+  height: 100%
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorContent .CodeEditorTooltip,
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorContent .cm-content,
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorContent .cm-tooltip-hover {
+  user-select: text;
+  -webkit-user-select: text
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorContent .CodeEditorTooltip {
+  font-family: monospace;
+  padding: 1rem
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorTopBar {
+  display: flex;
+  justify-content: space-between;
+  left: var(--notchLeft);
+  pointer-events: none;
+  position: absolute;
+  right: var(--notchRight);
+  top: var(--notchTop);
+  z-index: 3
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorTopBar .CodeEditorTopLeft {
+  align-items: center;
+  display: flex;
+  padding: 1rem;
+  pointer-events: auto
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorTopBar .CodeEditorTopRight {
+  align-items: center;
+  display: flex;
+  pointer-events: auto
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorTopBar .CodeEditorTopRight .CodeEditorCloseButtonClickZone {
+  cursor: pointer;
+  padding: 1rem
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorTopBar .CodeEditorTopRight .CodeEditorCloseButtonClickZone .CodeEditorCloseButton {
+  font-size: 2.4rem
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorTitle {
+  background-color: #3c4b68;
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+  padding-bottom: .5rem;
+  padding-top: calc(.5rem + var(--notchTop));
+  text-align: center;
+  width: 100%
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorMessage {
+  align-items: center;
+  bottom: 0;
+  display: flex;
+  height: 2rem;
+  justify-content: center;
+  pointer-events: none;
+  position: absolute;
+  width: 100%;
+  z-index: 5
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorMessage .CodeEditorMessageText {
+  --boxBackground: #ffb914;
+  color: #000;
+  font-size: 1.5rem;
+  height: 100%;
+  padding-bottom: .5rem;
+  padding-top: .5rem;
+  text-align: center;
+  width: 100%
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorMessage.CodeEditorMessageHidden {
+  display: none
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorMessage.CodeEditorMessageSuccess .CodeEditorMessageText {
+  --boxBackground: #1dd06d;
+  color: #000
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorButtons {
+  align-items: center;
+  background-color: #3c4b68;
+  box-sizing: border-box;
+  display: flex;
+  gap: .5rem;
+  justify-content: center;
+  padding: .75rem;
+  padding-bottom: calc(.75rem + var(--notchBottom));
+  padding-left: calc(6rem + var(--notchLeft));
+  padding-right: calc(6rem + var(--notchRight));
+  position: relative;
+  width: 100%
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  :is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorButtons {
+    flex-wrap: wrap;
+    padding-left: calc(.75rem + var(--notchLeft));
+    padding-right: calc(.75rem + var(--notchRight))
+  }
+
+  :is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorButtons .CodeEditorButton {
+    flex-shrink: 0
+  }
+
+  :is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorButtons .CodeEditorMoreButton,
+  :is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorButtons .CodeEditorThemeButton {
+    left: auto;
+    position: relative;
+    right: auto;
+    top: var(--boxOffset)
+  }
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorEngineNotice,
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorLengthNotice {
+  background-color: #2e3a66;
+  box-sizing: border-box;
+  color: #fff;
+  font-size: 1.1rem;
+  padding: .4rem 1rem;
+  text-align: center;
+  width: 100%
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorEngineNotice.CodeEditorLengthCounter,
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorLengthNotice.CodeEditorLengthCounter {
+  color: #d2d2d2
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorEngineNotice .CodeEditorEngineNoticeLink,
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorLengthNotice .CodeEditorEngineNoticeLink {
+  background: none;
+  border: none;
+  color: #ffb914;
+  cursor: pointer;
+  font: inherit;
+  padding: 0;
+  text-decoration: underline
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorMoreButton {
+  position: absolute;
+  right: calc(1.25rem + var(--notchRight));
+  top: calc(.75rem + var(--boxOffset))
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorThemeButton {
+  left: calc(1.25rem + var(--notchLeft));
+  position: absolute;
+  top: calc(.75rem + var(--boxOffset))
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorMoreOptionsPopup .MiddleScreenPopupBackground {
+  z-index: 4
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorMoreOptionsPopup .MiddleScreenPopupBackground .MiddleScreenPopup {
+  --popupPadding: 1.5rem
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorButton {
+  font-size: 1rem
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorButton .ButtonBody {
+  padding: .7rem 1.4rem
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorHelpButton {
+  font-size: 3rem
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorHelpButton .ButtonBody {
+  padding: 0
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorHelpButton .ButtonBody .CodeEditorHelpButtonInner {
+  padding: .15em .3em;
+  text-shadow: -2px -2px 0 #2e3a66, -2px -1px 0 #2e3a66, -2px 0 0 #2e3a66, -2px 1px 0 #2e3a66, -2px 2px 0 #2e3a66, -1px -2px 0 #2e3a66, -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, -1px 2px 0 #2e3a66, 0 -2px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 0 2px 0 #2e3a66, 1px -2px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66, 1px 2px 0 #2e3a66, 2px -2px 0 #2e3a66, 2px -1px 0 #2e3a66, 2px 0 0 #2e3a66, 2px 1px 0 #2e3a66, 2px 2px 0 #2e3a66
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorHelpButton .ButtonBody .CodeEditorHelpButtonInner .svg-inline--fa,
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorHelpButton .ButtonBody .CodeEditorHelpButtonInner.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorHelpButton .ButtonBody .CodeEditorHelpButtonInner .svg-inline--fa path:only-of-type,
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorHelpButton .ButtonBody .CodeEditorHelpButtonInner.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 4px;
+  stroke-linejoin: round
+}
+
+@media(max-width:1500px) {
+  :is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorButton .ButtonBody {
+    padding: .7rem .8rem
+  }
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorMoreOptions {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  min-width: 24rem
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorMoreOptions .PopupHeader {
+  align-self: stretch
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorMoreOptions .CodeEditorMoreOptionsRow {
+  align-items: center;
+  display: flex;
+  gap: .75rem;
+  justify-content: center
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorMoreOptions .CodeEditorMoreOptionsRow .CodeEditorOptionText {
+  display: flex;
+  flex-direction: column;
+  gap: .25rem
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorMoreOptions .CodeEditorMoreOptionsRow .CodeEditorOptionHint {
+  color: #d2d2d2;
+  font-size: .9rem
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorMoreOptions .CodeEditorOptionSwitch {
+  cursor: pointer
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorMoreOptions .Label {
+  white-space: nowrap
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorMoreOptions .CodeEditorVariationInput {
+  width: 9rem
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorPresence {
+  align-items: center;
+  background-color: #3c4b68;
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  gap: .4rem;
+  height: 2.6rem;
+  justify-content: center;
+  padding: .3rem .5rem;
+  width: 100%
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorPresence .PresenceIcon {
+  align-items: center;
+  aspect-ratio: 1/1;
+  cursor: pointer;
+  display: flex;
+  height: calc(100% - .4rem);
+  justify-content: center;
+  padding: .2rem;
+  position: relative
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorPresence .PresenceIcon.Viewer {
+  opacity: .45
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg .CodeEditorPresence .PresenceTooltip {
+  bottom: 100%;
+  color: #fff;
+  font-size: .85rem;
+  left: 50%;
+  margin-bottom: .5rem;
+  opacity: .85;
+  padding: .2rem .5rem;
+  pointer-events: none;
+  position: absolute;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  z-index: 2
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.CodeEditorLight {
+  --codeTooltipText: #383a42;
+  --codeTooltipParameterName: #c45500;
+  --codeTooltipParameter: #0184bc;
+  --codeTooltipSuffix: #a626a4;
+  --codeTooltipDocs: #696c77;
+  background-color: #fafafa
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.CodeEditorLight .CodeEditorContent {
+  background-color: #fafafa
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.CodeEditorLight .CodeEditorButtons,
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.CodeEditorLight .CodeEditorPresence,
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.CodeEditorLight .CodeEditorTitle {
+  background-color: #dde2ec
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.CodeEditorLight .CodeEditorTitle {
+  color: #383a42
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.CodeEditorLight .CodeEditorEngineNotice,
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.CodeEditorLight .CodeEditorLengthNotice {
+  background-color: #e8ebf2;
+  color: #383a42
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.CodeEditorLight .CodeEditorEngineNotice.CodeEditorLengthCounter,
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.CodeEditorLight .CodeEditorLengthNotice.CodeEditorLengthCounter {
+  color: #383a42
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.CodeEditorLight .CodeEditorEngineNotice .CodeEditorEngineNoticeLink,
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.CodeEditorLight .CodeEditorLengthNotice .CodeEditorEngineNoticeLink {
+  color: #8f6400
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.CodeEditorLight ::-webkit-scrollbar-thumb {
+  background-color: rgba(29, 37, 64, .3)
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.CodeEditorLight .GenericPopup ::-webkit-scrollbar-thumb {
+  background-color: hsla(0, 0%, 96%, .3)
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.WorldShown {
+  --worldShownBg: #282c34;
+  background-color: transparent
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.WorldShown.CodeEditorLight {
+  --worldShownBg: #fafafa
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.WorldShown .CodeEditorMainArea {
+  background: linear-gradient(to right, var(--worldShownBg) var(--notchLeft), transparent var(--notchLeft), transparent calc(100% - var(--notchRight)), var(--worldShownBg) calc(100% - var(--notchRight)))
+}
+
+:is(.GameBackgroundScreen, .FullScreenMenu).CodeEditorBg.WorldShown.FullScreenMenu .CodeEditorMainArea {
+  border-left: var(--menuBleed-left, 0) solid transparent;
+  border-right: var(--menuBleed-right, 0) solid transparent;
+  border-color: var(--worldShownBg);
+  margin-left: calc(var(--menuBleed-left, 0px)*-1);
+  margin-right: calc(var(--menuBleed-right, 0px)*-1);
+  width: auto
+}
+
+.CodeEditorBarControls {
+  align-items: center;
+  display: flex;
+  gap: .8rem;
+  min-width: 0
+}
+
+.CodeEditorBarControls .CodeEditorButton {
+  font-size: 1rem
+}
+
+.CodeEditorBarControls .CodeEditorButton .ButtonBody {
+  padding: .7rem 1.4rem
+}
+
+.CodeEditorBarControls .CodeEditorHelpButton {
+  font-size: 2.4rem
+}
+
+.CodeEditorBarControls .CodeEditorHelpButton .ButtonBody {
+  padding: 0
+}
+
+.CodeEditorBarControls .CodeEditorHelpButton .ButtonBody .CodeEditorHelpButtonInner {
+  padding: .15em .3em;
+  text-shadow: -2px -2px 0 #2e3a66, -2px -1px 0 #2e3a66, -2px 0 0 #2e3a66, -2px 1px 0 #2e3a66, -2px 2px 0 #2e3a66, -1px -2px 0 #2e3a66, -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, -1px 2px 0 #2e3a66, 0 -2px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 0 2px 0 #2e3a66, 1px -2px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66, 1px 2px 0 #2e3a66, 2px -2px 0 #2e3a66, 2px -1px 0 #2e3a66, 2px 0 0 #2e3a66, 2px 1px 0 #2e3a66, 2px 2px 0 #2e3a66
+}
+
+.CodeEditorBarControls .CodeEditorHelpButton .ButtonBody .CodeEditorHelpButtonInner .svg-inline--fa,
+.CodeEditorBarControls .CodeEditorHelpButton .ButtonBody .CodeEditorHelpButtonInner.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.CodeEditorBarControls .CodeEditorHelpButton .ButtonBody .CodeEditorHelpButtonInner .svg-inline--fa path:only-of-type,
+.CodeEditorBarControls .CodeEditorHelpButton .ButtonBody .CodeEditorHelpButtonInner.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 4px;
+  stroke-linejoin: round
+}
+
+.CodeEditorBarControls .CodeEditorButton,
+.CodeEditorBarControls .CodeEditorHelpButton {
+  flex-shrink: 0
+}
+
+@media(pointer:coarse) {
+
+  .CodeEditorBarControls .CodeEditorButton:before,
+  .CodeEditorBarControls .CodeEditorHelpButton:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.CodeEditorBarControls .CodeEditorPaneSwitch {
+  margin-left: 0
+}
+
+.cm-remote-cursor-wrapper {
+  position: relative
+}
+
+.cm-remote-cursor-wrapper .cm-remote-cursor {
+  border-left: 2px solid;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 2px
+}
+
+.cm-remote-cursor-wrapper .cm-remote-cursor-name {
+  animation: cursorNameFade 2s forwards;
+  bottom: 100%;
+  color: #fff;
+  font-size: .7rem;
+  left: -1px;
+  padding: .1rem .25rem;
+  pointer-events: none;
+  position: absolute;
+  white-space: nowrap;
+  z-index: 2
+}
+
+.cm-remote-selection {
+  mix-blend-mode: multiply
+}
+
+@keyframes cursorNameFade {
+  0% {
+    opacity: 1
+  }
+
+  70% {
+    opacity: 1
+  }
+
+  to {
+    opacity: 0
+  }
+}
+
+.CodeEditorDirectorySyncPrompt {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: min(70vw, 70rem)
+}
+
+.CodeEditorDirectorySyncPrompt .PopupHeader {
+  align-self: stretch
+}
+
+.CodeEditorDirectorySyncPrompt .CodeEditorDirectorySyncPromptBody {
+  font-size: 1.25rem;
+  padding-bottom: 2rem;
+  text-align: center
+}
+
+.CodeEditorDirectorySyncPrompt .CodeEditorDirectorySyncOptions {
+  align-items: stretch;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 5rem;
+  justify-content: center;
+  width: 100%
+}
+
+.CodeEditorDirectorySyncPrompt .CodeEditorDirectorySyncOption {
+  align-items: center;
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  gap: .6rem;
+  min-width: 0;
+  text-align: center
+}
+
+.CodeEditorDirectorySyncPrompt .CodeEditorDirectorySyncOption .CodeEditorButton .ButtonBody {
+  padding: 1rem
+}
+
+.CodeEditorDirectorySyncPrompt .CodeEditorDirectorySyncOption .CodeEditorDirectorySyncOptionDescription {
+  text-wrap: balance;
+  font-size: .85rem;
+  opacity: .85
+}
+
+.cm-tooltip:has(>.CodeSelectionActions) {
+  background: none;
+  border: none
+}
+
+.CodeSelectionActions {
+  background-color: #1f2333;
+  box-shadow: 0 .15rem .5rem rgba(0, 0, 0, .45);
+  display: flex;
+  gap: .25rem;
+  padding: .2rem
+}
+
+.CodeSelectionActions button {
+  background-color: #3a4160;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: .85rem;
+  padding: .3rem .6rem;
+  white-space: nowrap
+}
+
+.CodeSelectionActions button:hover {
+  background-color: #4f5a85
+}
+
+.CodeEditorLight .CodeSelectionActions {
+  background-color: #dde2ec;
+  box-shadow: 0 .15rem .5rem rgba(29, 37, 64, .2)
+}
+
+.CodeEditorLight .CodeSelectionActions button {
+  background-color: #fafafa;
+  color: #383a42
+}
+
+.CodeEditorLight .CodeSelectionActions button:hover {
+  background-color: #d3dbef
+}
+
+.CodeEditorFileTree {
+  background-color: #21252b;
+  border-right: 1px solid #1d2540;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  max-width: 18rem;
+  min-height: 0;
+  min-width: 10rem;
+  width: 12rem
+}
+
+.CodeEditorFileTree .FileTreeHeader {
+  align-items: center;
+  border-bottom: 1px solid hsla(0, 0%, 96%, .1);
+  display: flex;
+  font-size: .85rem;
+  font-weight: 600;
+  justify-content: space-between;
+  padding: .5rem .75rem
+}
+
+.CodeEditorFileTree .FileTreeHeader.Secondary {
+  border-top: 1px solid hsla(0, 0%, 96%, .1);
+  font-weight: 500;
+  opacity: .9
+}
+
+.CodeEditorFileTree .FileTreeHeader .FileTreeHeaderButton {
+  font-size: .9rem;
+  min-width: 0
+}
+
+.CodeEditorFileTree .FileTreeHeader .FileTreeHeaderButton .ButtonBody {
+  padding: .15rem .45rem
+}
+
+.CodeEditorFileTree .FileTreeHeader .FileTreeHeaderButton .svg-inline--fa {
+  height: .85em;
+  width: .85em
+}
+
+.CodeEditorFileTree .FileTreeList {
+  flex: 1 1;
+  overflow-x: hidden;
+  overflow-y: auto
+}
+
+.CodeEditorFileTree .FileTreeFooter {
+  border-top: 1px solid hsla(0, 0%, 96%, .1);
+  display: flex;
+  padding: .5rem
+}
+
+.CodeEditorFileTree .FileTreeFooter .FileTreeFooterButton {
+  flex: 1 1;
+  font-size: .8rem
+}
+
+.CodeEditorFileTree .FileTreePluginName {
+  color: #adadad;
+  font-family: monospace;
+  font-size: .75rem;
   overflow: hidden;
+  padding: .35rem .35rem .1rem .65rem;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.CodeEditorFileTree .FileTreeItem {
+  align-items: center;
+  border-left: 3px solid transparent;
+  display: flex;
+  gap: .25rem;
+  padding: .15rem .35rem .15rem .5rem;
+  position: relative
+}
+
+.CodeEditorFileTree .FileTreeItem.Indented {
+  padding-left: calc(.5rem + var(--tree-depth)*.85rem)
+}
+
+.CodeEditorFileTree .FileTreeItem .FileTreeIndentGuide {
+  background-color: hsla(0, 0%, 96%, .1);
+  bottom: 0;
+  left: calc(.74rem + var(--guide-level)*.85rem);
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  width: 1px
+}
+
+.CodeEditorFileTree .FileTreeItem.Nested {
+  padding-left: 1.5rem
+}
+
+@media(hover:hover) {
+  .CodeEditorFileTree .FileTreeItem:hover {
+    background-color: rgba(57, 73, 128, .6)
+  }
+}
+
+.CodeEditorFileTree .FileTreeItem.pad-focused {
+  background-color: rgba(57, 73, 128, .6)
+}
+
+@media(hover:none) {
+  .CodeEditorFileTree .FileTreeItem:active {
+    background-color: rgba(57, 73, 128, .6)
+  }
+}
+
+.CodeEditorFileTree .FileTreeItem.Active {
+  background-color: #394980;
+  border-left-color: #ffb914;
+  color: #ffb914
+}
+
+.CodeEditorFileTree .FileTreeItem .FileTreeItemName {
+  background: none;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  flex: 1 1;
+  font-family: monospace;
+  font-size: .8rem;
+  min-width: 0;
+  overflow: hidden;
+  padding: .35rem 0;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.CodeEditorFileTree .FileTreeItem .FileTreeItemActions {
+  display: flex
+}
+
+.CodeEditorFileTree .FileTreeItem .FileTreeFolderCaret {
+  margin-right: .35rem;
+  opacity: .7;
+  width: .48rem
+}
+
+.CodeEditorFileTree .FileTreeItem .FileTreeFolderIcon {
+  color: #adadad;
+  margin-right: .4rem
+}
+
+.CodeEditorFileTree .FileTreeItem .FileTreeActionMenuButton {
+  align-items: center;
+  background: none;
+  border: none;
+  color: #adadad;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  padding: .25rem .35rem
+}
+
+.CodeEditorFileTree .FileTreeItem .FileTreeActionMenuButton .svg-inline--fa {
+  height: .9em;
+  width: .9em
+}
+
+.CodeEditorLight .CodeEditorFileTree {
+  background-color: #f2f2f2;
+  border-right-color: #d4d7de;
+  color: #383a42
+}
+
+.CodeEditorLight .CodeEditorFileTree .FileTreeFooter,
+.CodeEditorLight .CodeEditorFileTree .FileTreeHeader,
+.CodeEditorLight .CodeEditorFileTree .FileTreeHeader.Secondary {
+  border-color: #d4d7de
+}
+
+.CodeEditorLight .CodeEditorFileTree .FileTreePluginName {
+  color: #696c77
+}
+
+@media(hover:hover) {
+  .CodeEditorLight .CodeEditorFileTree .FileTreeItem:hover {
+    background-color: rgba(57, 73, 128, .1)
+  }
+}
+
+.CodeEditorLight .CodeEditorFileTree .FileTreeItem.pad-focused {
+  background-color: rgba(57, 73, 128, .1)
+}
+
+@media(hover:none) {
+  .CodeEditorLight .CodeEditorFileTree .FileTreeItem:active {
+    background-color: rgba(57, 73, 128, .1)
+  }
+}
+
+.CodeEditorLight .CodeEditorFileTree .FileTreeItem.Active {
+  background-color: #d3dbef;
+  color: #8f6400
+}
+
+.CodeEditorLight .CodeEditorFileTree .FileTreeItem .FileTreeActionMenuButton,
+.CodeEditorLight .CodeEditorFileTree .FileTreeItem .FileTreeFolderIcon {
+  color: #696c77
+}
+
+.CodeEditorLight .CodeEditorFileTree .FileTreeItem .FileTreeIndentGuide {
+  background-color: hsla(227, 6%, 44%, .3)
+}
+
+.FileTreePathPopup .InputGenericPopupInput {
+  font-family: monospace;
+  padding: .6rem .8rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicListWindow {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  min-height: 0
+}
+
+.SchematicList {
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  row-gap: .5rem;
+  width: 100%
+}
+
+.SchematicList .NoSchematicsText {
+  color: #d2d2d2;
+  font-size: 1rem;
+  margin: 2rem
+}
+
+.WorldCodeSchematicPanel {
+  max-height: 75vh;
+  max-width: 100%;
+  min-width: 0;
+  overflow-y: auto;
+  text-align: left;
+  width: 38rem
+}
+
+.WorldCodeSchematicPanel fieldset {
+  border: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 0;
+  min-width: 0;
+  padding: 0
+}
+
+.WorldCodeSchematicPanel .SchematicField {
+  display: flex;
+  flex-direction: column;
+  font-size: 1.25rem;
+  gap: .5rem
+}
+
+.WorldCodeSchematicPanel .SchematicDetails {
+  font-size: 1.1rem;
+  margin: 0
+}
+
+.WorldCodeSchematicPanel .SchematicPreview {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  height: min(18rem, 30vh);
+  justify-content: center;
+  width: 100%
+}
+
+.WorldCodeSchematicPanel .SchematicPreview img {
+  height: 100%;
+  object-fit: contain;
+  width: 100%
+}
+
+.WorldCodeSchematicPanel .InputGenericPopupButtons {
+  flex-wrap: wrap;
+  padding-top: 0
+}
+
+.WorldCodeSchematicPanel .SchematicPath {
+  overflow-wrap: anywhere
+}
+
+.WorldCodeSchematicPanel .SchematicProfilePicker {
+  max-height: 40vh;
+  overflow-y: auto
+}
+
+.WorldCodeSchematicPanel .SchematicProfilePicker .GameCardContainer {
+  flex: 0 0 50%
+}
+
+.WorldCodeSchematicPanel .SchematicProfilePicker[aria-disabled=true] {
+  opacity: .6;
+  pointer-events: none
+}
+
+.ResizableSidePanel {
+  --handleWidth: 0.7rem;
+  --panelCloseSize: 1.4rem;
+  --panelCloseWidth: max(1.6 * var(--panelCloseSize), 44px);
+  --panelCloseGap: 0.9rem;
+  --panelHeaderHeight: 3rem;
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 1;
+  min-height: 0;
+  min-width: 8rem;
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .ResizableSidePanel {
+    --handleWidth: 1.2rem
+  }
+}
+
+@media(max-height:520px) {
+  .ResizableSidePanel {
+    --panelCloseSize: 18px;
+    --panelCloseGap: 12px;
+    --panelHeaderHeight: 36px
+  }
+}
+
+.ResizableSidePanel>:first-child {
+  flex: 1 1;
+  min-width: 0
+}
+
+.ResizableSidePanel.ResizableSidePanel-left {
+  border-right: 2px solid #1d2540
+}
+
+.ResizableSidePanel.ResizableSidePanel-left>.ResizableSidePanelHandle {
+  right: -2px
+}
+
+.ResizableSidePanel.ResizableSidePanel-left>.ResizableSidePanelHandle:after {
+  left: auto;
+  right: 0;
+  transform: none
+}
+
+.ResizableSidePanel.ResizableSidePanel-right {
+  border-left: 2px solid #1d2540
+}
+
+.ResizableSidePanel.ResizableSidePanel-right>.ResizableSidePanelHandle {
+  left: -2px
+}
+
+.ResizableSidePanel.ResizableSidePanel-right>.ResizableSidePanelHandle:after {
+  left: 0;
+  transform: none
+}
+
+.ResizableSidePanel.ResizableSidePanel-bottom,
+.ResizableSidePanel.ResizableSidePanel-top {
+  border-bottom: 2px solid #1d2540;
+  min-width: 0
+}
+
+.ResizableSidePanel.ResizableSidePanel-bottom>.ResizableSidePanelHandle,
+.ResizableSidePanel.ResizableSidePanel-top>.ResizableSidePanelHandle {
+  bottom: -2px;
+  cursor: row-resize;
+  height: var(--handleWidth);
+  left: 0;
+  right: 0;
+  top: auto;
+  width: auto
+}
+
+.ResizableSidePanel.ResizableSidePanel-bottom>.ResizableSidePanelHandle:after,
+.ResizableSidePanel.ResizableSidePanel-top>.ResizableSidePanelHandle:after {
+  bottom: 0;
+  height: 2px;
+  left: 0;
+  right: 0;
+  top: auto;
+  transform: none;
+  width: auto
+}
+
+.ResizableSidePanel.ResizableSidePanel-bottom>.ResizableSidePanelHandle:before,
+.ResizableSidePanel.ResizableSidePanel-top>.ResizableSidePanelHandle:before {
+  background-color: #a6adc8;
+  bottom: 1px;
+  content: "";
+  height: .35rem;
+  left: 50%;
+  position: absolute;
+  transform: translate(-50%, 50%);
+  transition: background-color .15s;
+  width: 3rem
+}
+
+.ResizableSidePanel.ResizableSidePanel-bottom>.ResizableSidePanelHandle:active:before,
+.ResizableSidePanel.ResizableSidePanel-top>.ResizableSidePanelHandle:active:before {
+  background-color: #89b4fa
+}
+
+@media(hover:hover) {
+
+  .ResizableSidePanel.ResizableSidePanel-bottom>.ResizableSidePanelHandle:hover:before,
+  .ResizableSidePanel.ResizableSidePanel-top>.ResizableSidePanelHandle:hover:before {
+    background-color: #89b4fa
+  }
+}
+
+.ResizableSidePanel.ResizableSidePanel-bottom>.ResizableSidePanelHandle.pad-focused:before,
+.ResizableSidePanel.ResizableSidePanel-top>.ResizableSidePanelHandle.pad-focused:before {
+  background-color: #89b4fa
+}
+
+@media(hover:none) {
+
+  .ResizableSidePanel.ResizableSidePanel-bottom>.ResizableSidePanelHandle:active:before,
+  .ResizableSidePanel.ResizableSidePanel-top>.ResizableSidePanelHandle:active:before {
+    background-color: #89b4fa
+  }
+}
+
+.ResizableSidePanel.ResizableSidePanel-bottom {
+  border-bottom: none;
+  border-top: 2px solid #1d2540
+}
+
+.ResizableSidePanel.ResizableSidePanel-bottom>.ResizableSidePanelHandle {
+  bottom: auto;
+  top: -2px
+}
+
+.ResizableSidePanel.ResizableSidePanel-bottom>.ResizableSidePanelHandle:after {
+  bottom: auto;
+  top: 0
+}
+
+.ResizableSidePanel.ResizableSidePanel-bottom>.ResizableSidePanelHandle:before {
+  bottom: auto;
+  top: 1px;
+  transform: translate(-50%, -50%)
+}
+
+.ResizableSidePanel.Covers {
+  border: none;
+  bottom: 0;
+  height: auto !important;
+  left: var(--notchLeft);
+  max-height: none;
+  min-width: 0;
+  position: absolute;
+  right: var(--notchRight);
+  top: 0;
+  width: auto !important;
+  z-index: 5
+}
+
+.ResizableSidePanel.Covers .ResizableSidePanelHandle {
+  display: none
+}
+
+@media(max-width:900px) {
+  .ResizableSidePanel.CoversWhenNarrow {
+    border: none;
+    bottom: 0;
+    height: auto !important;
+    left: var(--notchLeft);
+    max-height: none;
+    min-width: 0;
+    position: absolute;
+    right: var(--notchRight);
+    top: 0;
+    width: auto !important;
+    z-index: 5
+  }
+
+  .ResizableSidePanel.CoversWhenNarrow .ResizableSidePanelHandle {
+    display: none
+  }
+}
+
+.ResizableSidePanel>.ResizableSidePanelClose {
+  font-size: var(--panelCloseSize);
+  height: var(--panelHeaderHeight);
+  position: absolute;
+  right: .8rem;
+  top: min(0px, (var(--panelHeaderHeight) - 44px)/2);
+  z-index: 1
+}
+
+.ResizableSidePanel .ResizableSidePanelHandle {
+  bottom: 0;
+  cursor: col-resize;
+  position: absolute;
+  top: 0;
+  touch-action: none;
+  width: var(--handleWidth);
+  z-index: 1
+}
+
+.ResizableSidePanel .ResizableSidePanelHandle:after {
+  bottom: 0;
+  content: "";
+  left: 50%;
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  transition: background-color .15s;
+  width: 2px
+}
+
+.ResizableSidePanel .ResizableSidePanelHandle:active:after,
+.ResizableSidePanel .ResizableSidePanelHandle:hover:after {
+  background-color: #89b4fa
+}
+
+.CodeEditorLight .ResizableSidePanel.ResizableSidePanel-left {
+  border-right-color: #ccd0da
+}
+
+.CodeEditorLight .ResizableSidePanel.ResizableSidePanel-right {
+  border-left-color: #ccd0da
+}
+
+.CodeEditorLight .ResizableSidePanel.ResizableSidePanel-top {
+  border-bottom-color: #ccd0da
+}
+
+.CodeEditorLight .ResizableSidePanel.ResizableSidePanel-bottom {
+  border-top-color: #ccd0da
+}
+
+.CodeEditorLight .ResizableSidePanel.ResizableSidePanel-bottom>.ResizableSidePanelHandle:before,
+.CodeEditorLight .ResizableSidePanel.ResizableSidePanel-top>.ResizableSidePanelHandle:before {
+  background-color: #6c6f85
+}
+
+.CodeEditorLight .ResizableSidePanel.ResizableSidePanel-bottom>.ResizableSidePanelHandle:active:before,
+.CodeEditorLight .ResizableSidePanel.ResizableSidePanel-top>.ResizableSidePanelHandle:active:before {
+  background-color: #1e66f5
+}
+
+@media(hover:hover) {
+
+  .CodeEditorLight .ResizableSidePanel.ResizableSidePanel-bottom>.ResizableSidePanelHandle:hover:before,
+  .CodeEditorLight .ResizableSidePanel.ResizableSidePanel-top>.ResizableSidePanelHandle:hover:before {
+    background-color: #1e66f5
+  }
+}
+
+.CodeEditorLight .ResizableSidePanel.ResizableSidePanel-bottom>.ResizableSidePanelHandle.pad-focused:before,
+.CodeEditorLight .ResizableSidePanel.ResizableSidePanel-top>.ResizableSidePanelHandle.pad-focused:before {
+  background-color: #1e66f5
+}
+
+@media(hover:none) {
+
+  .CodeEditorLight .ResizableSidePanel.ResizableSidePanel-bottom>.ResizableSidePanelHandle:active:before,
+  .CodeEditorLight .ResizableSidePanel.ResizableSidePanel-top>.ResizableSidePanelHandle:active:before {
+    background-color: #1e66f5
+  }
+}
+
+.CodeEditorLight .ResizableSidePanel .ResizableSidePanelHandle:active:after,
+.CodeEditorLight .ResizableSidePanel .ResizableSidePanelHandle:hover:after {
+  background-color: #1e66f5
+}
+
+.PanelTabStrip {
+  align-items: flex-end;
+  background-color: #181825;
+  border-bottom: 1px solid #313244;
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  gap: .2rem;
+  height: var(--panelHeaderHeight);
+  overflow-x: auto;
+  padding: 0 .8rem 0 .4rem;
+  scrollbar-width: none
+}
+
+.PanelTabStrip .PanelTab {
+  align-items: center;
+  border: 1px solid transparent;
+  border-bottom: none;
+  border-radius: 0 0 0 0;
+  color: #a6adc8;
+  display: flex;
+  height: calc(100% - .35rem);
+  min-width: 0
+}
+
+@media(hover:hover) {
+  .PanelTabStrip .PanelTab:hover {
+    color: #cdd6f4
+  }
+}
+
+.PanelTabStrip .PanelTab.pad-focused {
+  color: #cdd6f4
+}
+
+@media(hover:none) {
+  .PanelTabStrip .PanelTab:active {
+    color: #cdd6f4
+  }
+}
+
+.PanelTabStrip .PanelTab.Front {
+  background-color: #1e1e2e;
+  border-color: #313244;
+  border-top: 2px solid #89b4fa;
+  color: #cdd6f4
+}
+
+.PanelTabStrip .PanelTabButton {
+  align-items: center;
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  cursor: grab;
+  display: flex;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  gap: .45rem;
+  height: 100%;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  min-width: 0;
+  padding: 0 .7rem;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit;
+  touch-action: none;
+  white-space: nowrap
+}
+
+.PanelTabStrip .PanelTabButton:active {
+  cursor: grabbing
+}
+
+.PanelTabStrip .PanelTabButton .PanelTabGrip {
+  color: #a6adc8;
+  font-size: .85rem;
+  margin-right: -.15rem
+}
+
+.PanelTabStrip .PanelTabButton .PanelTabTitle {
+  overflow: hidden;
+  text-overflow: ellipsis
+}
+
+.PanelTabStrip .Closable .PanelTabButton {
+  padding-right: .3rem
+}
+
+.PanelTabStrip .PanelTabClose {
+  align-items: center;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-sizing: content-box;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  flex-shrink: 0;
+  font: inherit;
+  font-size: .9rem;
+  height: 1.6rem;
+  justify-content: center;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0 .3rem 0 0;
+  padding: 0;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit;
+  width: 1.6rem
+}
+
+@media(hover:hover) {
+  .PanelTabStrip .PanelTabClose:hover {
+    background-color: #313244;
+    color: #cdd6f4
+  }
+}
+
+.PanelTabStrip .PanelTabClose.pad-focused {
+  background-color: #313244;
+  color: #cdd6f4
+}
+
+@media(hover:none) {
+  .PanelTabStrip .PanelTabClose:active {
+    background-color: #313244;
+    color: #cdd6f4
+  }
+}
+
+.CodeEditorLight .PanelTabStrip {
+  background-color: #e6e9ef;
+  border-bottom-color: #ccd0da
+}
+
+.CodeEditorLight .PanelTabStrip .PanelTab,
+.CodeEditorLight .PanelTabStrip .PanelTabGrip {
+  color: #6c6f85
+}
+
+@media(hover:hover) {
+  .CodeEditorLight .PanelTabStrip .PanelTab:hover {
+    color: #4c4f69
+  }
+}
+
+.CodeEditorLight .PanelTabStrip .PanelTab.pad-focused {
+  color: #4c4f69
+}
+
+@media(hover:none) {
+  .CodeEditorLight .PanelTabStrip .PanelTab:active {
+    color: #4c4f69
+  }
+}
+
+.CodeEditorLight .PanelTabStrip .PanelTab.Front {
+  background-color: #eff1f5;
+  border-color: #1e66f5 #ccd0da #ccd0da;
+  color: #4c4f69
+}
+
+@media(hover:hover) {
+  .CodeEditorLight .PanelTabStrip .PanelTabClose:hover {
+    background-color: #ccd0da;
+    color: #4c4f69
+  }
+}
+
+.CodeEditorLight .PanelTabStrip .PanelTabClose.pad-focused {
+  background-color: #ccd0da;
+  color: #4c4f69
+}
+
+@media(hover:none) {
+  .CodeEditorLight .PanelTabStrip .PanelTabClose:active {
+    background-color: #ccd0da;
+    color: #4c4f69
+  }
+}
+
+.PanelDockGuides {
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: 6
+}
+
+.PanelDockGuides .PanelDockPreview {
+  background-color: rgba(137, 180, 250, .25);
+  border: 2px solid #89b4fa;
+  box-sizing: border-box;
+  position: absolute
+}
+
+.PanelDockGuides .PanelDockGuide {
+  align-items: center;
+  background-color: #181825;
+  border: 2px solid #89b4fa;
+  box-sizing: border-box;
+  color: #89b4fa;
+  display: flex;
+  font-size: 1.1rem;
+  justify-content: center;
+  position: absolute
+}
+
+.PanelDockGuides .PanelDockGuide.Targeted {
+  background-color: #89b4fa;
+  color: #181825
+}
+
+.PanelDockGuides .PanelDockCompassPlate {
+  --boxBackground: #313244;
+  position: absolute
+}
+
+.PanelDockGuides .PanelDockDragLabel {
+  --boxBackground: #181825;
+  color: #cdd6f4;
+  font-weight: 700;
+  padding: .3rem .6rem;
+  position: absolute;
+  transform: translate(.8rem, .8rem);
+  white-space: nowrap
+}
+
+.PanelDockGuides .PanelDockDragLabel.Left {
+  transform: translate(calc(-100% - .8rem), .8rem)
+}
+
+.PanelDockGuides .PanelDockDragLabel .PanelDockDragNote {
+  color: #a6adc8;
+  font-weight: 400
+}
+
+.CodeEditorLight .PanelDockGuides .PanelDockPreview {
+  background-color: rgba(30, 102, 245, .2);
+  border-color: #1e66f5
+}
+
+.CodeEditorLight .PanelDockGuides .PanelDockGuide {
+  background-color: #eff1f5;
+  border-color: #1e66f5;
+  color: #1e66f5
+}
+
+.CodeEditorLight .PanelDockGuides .PanelDockGuide.Targeted {
+  background-color: #1e66f5;
+  color: #eff1f5
+}
+
+.CodeEditorLight .PanelDockGuides .PanelDockCompassPlate {
+  background-color: #ccd0da
+}
+
+.CodeEditorLight .PanelDockGuides .PanelDockDragLabel {
+  background-color: #eff1f5;
+  color: #4c4f69
+}
+
+.CodeEditorLight .PanelDockGuides .PanelDockDragLabel .PanelDockDragNote {
+  color: #6c6f85
+}
+
+.CodeEditorCentre {
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 160px
+}
+
+.CodeEditorCentre:has(.CodeEditorFileTree) {
+  min-width: calc(10rem + 160px)
+}
+
+.CodeEditorCentre>.ResizableSidePanel {
+  min-width: 0
+}
+
+.CodeEditorCentre>.ResizableSidePanel-top {
+  background-color: #181825;
+  padding-bottom: .35rem
+}
+
+.CodeEditorLight .CodeEditorCentre>.ResizableSidePanel-top {
+  background-color: #e6e9ef
+}
+
+.CodeEditorCentre>.ResizableSidePanel-top.Covers {
+  padding-bottom: 0
+}
+
+@media(max-width:900px) {
+  .CodeEditorCentre>.ResizableSidePanel-top.CoversWhenNarrow {
+    padding-bottom: 0
+  }
+}
+
+.CodeEditorCentreRow {
+  display: flex;
+  flex: 1 1;
+  min-height: 12rem
+}
+
+.CodeEditorDock {
+  display: flex;
+  min-height: 0;
+  min-width: 0
+}
+
+.CodeEditorDock .CodeEditorPanelGroup {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+  position: relative
+}
+
+.CodeEditorDock .CodeEditorPanelGroup .CodeEditorPanelGroupHint {
+  --boxBackground: #181825;
+  color: #cdd6f4;
+  font-size: .95rem;
+  left: 50%;
+  max-width: calc(100% - 2rem);
+  padding: .5rem .8rem;
+  pointer-events: none;
+  position: absolute;
+  top: calc(var(--panelHeaderHeight) + .5rem);
+  transform: translateX(-50%);
+  width: max-content;
+  z-index: 1
+}
+
+.CodeEditorLight .CodeEditorDock .CodeEditorPanelGroup .CodeEditorPanelGroupHint {
+  --boxBackground: #e6e9ef;
+  color: #4c4f69
+}
+
+.CodeEditorDock .CodeEditorPanelGroupBody {
+  display: flex;
+  flex: 1 1;
+  min-height: 0;
+  min-width: 0;
+  position: relative
+}
+
+.CodeEditorDock .CodeEditorPanelGroupBody>.CodeEditorPanelSlot.Behind {
+  inset: 0;
+  position: absolute;
+  visibility: hidden
+}
+
+.CodeEditorDock .Tabbed {
+  --panelCloseWidth: 0px;
+  --panelCloseGap: 0px
+}
+
+.CodeEditorDock .Tabbed .CodeEditorChatHeader,
+.CodeEditorDock .Tabbed .DocsPanelHeader {
+  display: none
+}
+
+.CodeEditorDock .Tabbed .WorldPanelTitle {
+  visibility: hidden
+}
+
+.CodeEditorDock .CodeEditorPanelHost,
+.CodeEditorDock .CodeEditorPanelSlot {
+  display: flex;
+  flex: 1 1;
+  min-height: 0;
+  min-width: 0
+}
+
+.CodeEditorDock .CodeEditorPanelHost>*,
+.CodeEditorDock .CodeEditorPanelSlot>* {
+  flex: 1 1;
+  min-width: 0
+}
+
+.CodeEditorDock>.ResizableSidePanel:last-child {
+  flex: 1 1
+}
+
+.CodeEditorDock.Vertical {
+  flex-direction: column
+}
+
+.CodeEditorDock.Vertical>.ResizableSidePanel {
+  min-width: 0
+}
+
+.CodeEditorDock.Vertical>.ResizableSidePanel-top {
+  max-height: calc(100% - 10rem)
+}
+
+.CodeEditorDock.Vertical>.ResizableSidePanel-top~* {
+  min-height: 10rem
+}
+
+.CodeEditorDock.Vertical>.DockedWorld.ResizableSidePanel-top:not(.Tabbed):not(.Dragged) {
+  max-height: min(100% - 10rem, 50%)
+}
+
+.CodeEditorDock.Vertical>.DockedWorld.ResizableSidePanel-top:not(.Tabbed) .WorldPanelSlot {
+  aspect-ratio: 16/9;
+  flex: 1 1 auto
+}
+
+.CodeEditorDock.Horizontal {
+  flex-direction: row
+}
+
+.CodeEditorDock.Horizontal>.ResizableSidePanel-left {
+  max-width: calc(100% - 10rem)
+}
+
+.CodeEditorDock.Horizontal>.ResizableSidePanel-left~* {
+  min-width: 10rem
+}
+
+.CodeEditorDock>.DockedWorld:only-child {
+  border: none;
+  flex: 1 1;
+  height: auto !important;
+  max-height: none;
+  max-width: none;
+  width: auto !important
+}
+
+.CodeEditorDock>.DockedWorld:only-child .WorldPanelSlot {
+  aspect-ratio: auto;
+  flex: 1 1
+}
+
+.CodeEditorDock>.DockedWorld:only-child .ResizableSidePanelHandle {
+  display: none
+}
+
+.CodeEditorDock.WorldExpanded>.DockedWorld {
+  border: none;
+  flex: 1 1;
+  height: auto !important;
+  max-height: none;
+  max-width: none;
+  width: auto !important
+}
+
+.CodeEditorDock.WorldExpanded>.DockedWorld .WorldPanelSlot {
+  aspect-ratio: auto;
+  flex: 1 1
+}
+
+.CodeEditorDock.WorldExpanded>.DockedWorld .ResizableSidePanelHandle {
+  display: none
+}
+
+.CodeEditorDock.WorldExpanded>:not(.DockedWorld) {
+  inset: 0;
+  position: absolute;
+  visibility: hidden
+}
+
+.CodeEditorDock.WorldExpanded .PanelTabStrip {
+  display: none
+}
+
+@media(max-width:900px) {
+  .CodeEditorDock.WorldInFront>.DockedWorld {
+    border: none;
+    flex: 1 1;
+    height: auto !important;
+    max-height: none;
+    max-width: none;
+    width: auto !important
+  }
+
+  .CodeEditorDock.WorldInFront>.DockedWorld .WorldPanelSlot {
+    aspect-ratio: auto;
+    flex: 1 1
+  }
+
+  .CodeEditorDock.WorldInFront>.DockedWorld .ResizableSidePanelHandle {
+    display: none
+  }
+
+  .CodeEditorDock.WorldInFront>:not(.DockedWorld) {
+    inset: 0;
+    position: absolute;
+    visibility: hidden
+  }
+}
+
+.CodeEditorDock.Movable [data-panel-drag] {
+  cursor: grab;
+  touch-action: none
+}
+
+.tooltip-container.TutorialStep {
+  display: flex;
+  flex-direction: column;
+  font-size: 1rem;
+  gap: .6rem;
+  max-width: 18rem;
+  padding: .6rem .75rem
+}
+
+.tooltip-container.TutorialStep .TutorialStepText {
+  text-align: center
+}
+
+.tooltip-container.TutorialStep .TutorialStepText .TutorialStepList {
+  margin: .4rem 0;
+  padding-left: 1.4rem;
+  text-align: left
+}
+
+.tooltip-container.TutorialStep .TutorialStepText p {
+  margin: 0 0 .4rem
+}
+
+.tooltip-container.TutorialStep .TutorialStepText p:last-child {
+  margin-bottom: 0
+}
+
+.tooltip-container.TutorialStep .TutorialStepButtons {
+  display: flex;
+  gap: .5rem;
+  justify-content: center
+}
+
+.tooltip-container.TutorialStep .TutorialStepButtons .TutorialStepButton {
+  font-size: .9rem
+}
+
+.tooltip-container.TutorialStep .TutorialStepButtons .TutorialStepButton .ButtonBody {
+  padding: .35rem .8rem
+}
+
+.TutorialCentreBackdrop,
+.TutorialSpotlightBackdrop {
+  background-color: rgba(23, 29, 51, .6);
+  position: fixed;
+  z-index: 3999
+}
+
+.TutorialCentreBackdrop {
+  align-items: center;
+  display: flex;
+  inset: 0;
+  justify-content: center
+}
+
+.TutorialCentreBackdrop .tooltip-container.TutorialStep.TutorialCentreStep {
+  box-sizing: border-box;
+  font-size: 1.3rem;
+  gap: 1rem;
+  max-height: 90vh;
+  max-width: none;
+  overflow-y: auto;
+  padding: 1.25rem 1.5rem;
+  width: min(32rem, 90vw)
+}
+
+.TutorialCentreBackdrop .tooltip-container.TutorialStep.TutorialCentreStep .TutorialStepButtons .TutorialStepButton {
+  font-size: 1.1rem
+}
+
+.TutorialCentreBackdrop .tooltip-container.TutorialStep.TutorialCentreStep .TutorialStepButtons .TutorialStepButton .ButtonBody {
+  padding: .5rem 1.2rem
+}
+
+.CodeEditorTutorialsPopup {
+  min-width: min(24rem, 80vw)
+}
+
+.CodeEditorTutorialsPopup .CodeEditorTutorialsList {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  padding-top: .5rem
+}
+
+.CodeEditorTutorialsPopup .CodeEditorTutorialsList .CodeEditorTutorialsListButton {
+  font-size: 1.5rem
+}
+
+@keyframes chatMessageAppear {
+  0% {
+    opacity: 0;
+    transform: translateX(-.25rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.ChatMessages {
+  align-items: flex-start;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column-reverse;
+  font-size: 1rem;
+  font-weight: 500;
+  gap: .2rem;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+  scrollbar-gutter: stable
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .ChatMessages.NoScrolling {
+    overflow: hidden
+  }
+}
+
+.ChatMessages.HideScrollbar::-webkit-scrollbar-track {
+  background-color: transparent;
+  box-shadow: inset 0 0 6px transparent
+}
+
+.ChatMessages.HideScrollbar::-webkit-scrollbar {
+  background-color: transparent;
+  max-width: 12px;
+  width: 1.5vmin
+}
+
+.ChatMessages.HideScrollbar::-webkit-scrollbar-thumb {
+  background-color: transparent;
+  box-shadow: inset 0 0 6px transparent
+}
+
+@media(hover:hover) {
+  .ChatMessages.HideScrollbar:not(.NoScrolling):hover::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 6px rgba(0, 0, 0, .3)
+  }
+
+  .ChatMessages.HideScrollbar:not(.NoScrolling):hover::-webkit-scrollbar-thumb {
+    background-color: hsla(0, 0%, 96%, .3);
+    box-shadow: inset 0 0 6px rgba(0, 0, 0, .3)
+  }
+}
+
+.ChatMessages.HideScrollbar:not(.NoScrolling).pad-focused::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, .3)
+}
+
+.ChatMessages.HideScrollbar:not(.NoScrolling).pad-focused::-webkit-scrollbar-thumb {
+  background-color: hsla(0, 0%, 96%, .3);
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, .3)
+}
+
+.ChatMessages.LinesLimited>.MessageWrapper.HiddenLine {
+  display: none
+}
+
+.ChatMessages .MessageWrapper {
+  animation-duration: .2s;
+  animation-fill-mode: backwards;
+  animation-iteration-count: 1;
+  animation-name: chatMessageAppear;
+  contain: layout;
+  padding: .2rem .4rem;
+  position: relative
+}
+
+.ChatMessages .MessageWrapper.Still {
+  animation: none
+}
+
+.ChatMessages .MessageWrapper.ChatMsgSelectWrapper {
+  cursor: pointer;
+  transition: background-color .2s
+}
+
+.ChatMessages .MessageWrapper.ChatMsgSelectWrapper:not(:has(.ChatMessageBackground)) {
+  background-color: rgba(29, 37, 64, .6)
+}
+
+@media(hover:hover) {
+  .ChatMessages .MessageWrapper.ChatMsgSelectWrapper:not(:has(.ChatMessageBackground)):hover {
+    background-color: rgba(29, 37, 64, .7)
+  }
+}
+
+.ChatMessages .MessageWrapper.ChatMsgSelectWrapper:not(:has(.ChatMessageBackground)).pad-focused {
+  background-color: rgba(29, 37, 64, .7)
+}
+
+@media(hover:none) {
+  .ChatMessages .MessageWrapper.ChatMsgSelectWrapper:not(:has(.ChatMessageBackground)):active {
+    background-color: rgba(29, 37, 64, .7)
+  }
+}
+
+.ChatMessages .MessageWrapper:not(.ChatMsgSelectWrapper) {
+  background-color: rgba(46, 10, 10, .5)
+}
+
+.ChatMessages .MessageWrapper .ChatMessageBackground {
+  font-size: .7rem;
+  inset: 0;
+  opacity: .6;
+  pointer-events: none;
+  position: absolute;
+  transform: perspective(1px);
+  z-index: 0
+}
+
+.ChatMessages .MessageWrapper .ChatMessageBackground:after {
+  background-color: rgba(0, 0, 0, .5);
+  border-radius: inherit;
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  position: absolute
+}
+
+.ChatMessages .MessageWrapper .ChatMessageBackground.AuroraPackBackground .AuroraSparkle,
+.ChatMessages .MessageWrapper .ChatMessageBackground.JingleBellsPackBackground .JingleSwag :is(.JingleSwagGarland, .JingleSwagHang.JingleMistletoe, .JingleBell),
+.ChatMessages .MessageWrapper .ChatMessageBackground.SnowflakesPackBackground .SnowflakesCrystal .SnowflakesCrystalSpin {
+  filter: none
+}
+
+.ChatMessages .MessageWrapper .TextFromServer {
+  line-height: 0;
+  pointer-events: none;
+  position: relative;
+  z-index: 1
+}
+
+.ChatMessages .MessageWrapper .TextFromServer>:not(.TextFromServer) {
+  line-height: normal
+}
+
+.ChatMessages.ChatEffectPrewarm {
+  opacity: .004;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 19
+}
+
+.ChatMessages.ChatEffectPrewarm * {
+  pointer-events: none
+}
+
+.ChatMessages.ChatEffectPrewarm {
+  align-content: flex-start;
+  flex-flow: row wrap;
+  inset: 0;
   position: fixed
 }
 
-.GiftOpening .GiftOpeningBackdrop {
-  animation: fadeIn .3s ease-out;
-  background: radial-gradient(circle at 50% 58%, color-mix(in srgb, var(--gift-tier) 28%, #0d1030) 0, #070818 55%, #020208 100%);
-  inset: 0;
-  position: absolute
+.CodeEditorLight .ChatMessages .MessageWrapper {
+  color: #fff
 }
 
-.GiftOpening .GiftOpeningRays {
-  background: repeating-conic-gradient(from 0deg, color-mix(in srgb, var(--gift-tier) 45%, transparent) 0deg 7deg, transparent 7deg 30deg);
-  height: 90vmax;
-  left: 50%;
-  -webkit-mask-image: radial-gradient(closest-side, #000 0, rgba(0, 0, 0, .5) 42%, transparent 100%);
-  mask-image: radial-gradient(closest-side, #000 0, rgba(0, 0, 0, .5) 42%, transparent 100%);
-  opacity: 0;
-  pointer-events: none;
-  position: absolute;
-  top: 50%;
-  transition: opacity .4s ease-out;
-  translate: -50% -50%;
-  width: 90vmax
+.CodeEditorLight .ChatMessages .MessageWrapper.ChatMsgSelectWrapper {
+  background-color: #1d2540
 }
 
-.GiftOpening.GiftOpeningPhase_card .GiftOpeningRays,
-.GiftOpening.GiftOpeningPhase_done .GiftOpeningRays,
-.GiftOpening.GiftOpeningPhase_reveal .GiftOpeningRays {
-  animation: giftOpeningRaysTurn 5s cubic-bezier(.2, .6, .3, 1) both;
-  opacity: 1
+.CodeEditorLight .ChatMessages .MessageWrapper.ChatMsgSelectWrapper:not(:has(.ChatMessageBackground)) {
+  background-color: rgba(29, 37, 64, .85)
 }
 
-.GiftOpening.GiftOpeningPhase_card .GiftOpeningRays:after,
-.GiftOpening.GiftOpeningPhase_done .GiftOpeningRays:after,
-.GiftOpening.GiftOpeningPhase_reveal .GiftOpeningRays:after {
-  animation: giftOpeningRaysTurnBack 5s cubic-bezier(.2, .6, .3, 1) both
+@media(hover:hover) {
+  .CodeEditorLight .ChatMessages .MessageWrapper.ChatMsgSelectWrapper:not(:has(.ChatMessageBackground)):hover {
+    background-color: #1d2540
+  }
 }
 
-.GiftOpening.GiftOpeningPhase_card.GiftOpeningTier1 .GiftOpeningRays,
-.GiftOpening.GiftOpeningPhase_done.GiftOpeningTier1 .GiftOpeningRays,
-.GiftOpening.GiftOpeningPhase_reveal.GiftOpeningTier1 .GiftOpeningRays {
-  opacity: .5
+.CodeEditorLight .ChatMessages .MessageWrapper.ChatMsgSelectWrapper:not(:has(.ChatMessageBackground)).pad-focused {
+  background-color: #1d2540
 }
 
-.GiftOpening.GiftOpeningTier3 .GiftOpeningRays:after {
-  background: repeating-conic-gradient(from 15deg, rgba(255, 240, 200, .22) 0deg 3deg, transparent 3deg 22deg);
-  content: "";
-  inset: 0;
-  position: absolute
+@media(hover:none) {
+  .CodeEditorLight .ChatMessages .MessageWrapper.ChatMsgSelectWrapper:not(:has(.ChatMessageBackground)):active {
+    background-color: #1d2540
+  }
 }
 
-.GiftOpening .GiftOpeningStage {
-  height: min(80vmin, 31rem);
-  left: 50%;
-  pointer-events: none;
-  position: absolute;
-  top: 52%;
-  transform: translate(-50%, -50%);
-  width: min(62vmin, 24rem)
+.CodeEditorLight .ChatMessages .MessageWrapper:not(.ChatMsgSelectWrapper) {
+  background-color: rgba(46, 10, 10, .85)
 }
 
-.GiftOpening .GiftOpeningCharacter {
-  inset: 0;
-  opacity: 0;
-  position: absolute;
-  transform-origin: 50% 85%
+.WinterGameJamButton {
+  margin-left: .8rem
 }
 
-.GiftOpening .GiftOpeningCharacter .CharCustomisationPreview {
-  height: 100%;
-  outline: none;
-  width: 100%
+.WinterGameJamButton .WinterGameJamButtonLabel {
+  margin-left: .5em
 }
 
-.GiftOpening .GiftOpeningCharacter .GiftOpeningHead {
-  aspect-ratio: 1;
-  font-size: calc(min(62vmin, 24rem)*.45/1.5);
-  left: 50%;
-  position: absolute;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  width: 45%
+@media(max-width:900px) {
+  .WinterGameJamButton .WinterGameJamButtonLabel {
+    display: none
+  }
 }
 
-.GiftOpening .GiftOpeningBadge {
-  align-items: center;
-  background: radial-gradient(closest-side, color-mix(in srgb, var(--gift-tier) 60%, transparent), transparent);
-  color: #ffd572;
+@media(orientation:portrait)and (max-width:600px) {
+  .WinterGameJamButton.NewButton {
+    display: none
+  }
+}
+
+.PromptGenericPopup.WinterGameJamPopup {
+  max-width: min(32rem, 85vw)
+}
+
+.PromptGenericPopup.WinterGameJamPopup .WinterGameJamDescription {
+  text-wrap: balance;
   display: flex;
-  font-size: 1.6rem;
-  height: 3.2rem;
-  justify-content: center;
-  position: absolute;
-  right: 8%;
-  top: 12%;
-  width: 3.2rem
+  flex-direction: column;
+  gap: .6rem
 }
 
-.GiftOpening .GiftOpeningBadge img,
-.GiftOpening .GiftOpeningBadge svg {
-  height: 2rem;
-  width: 2rem
+.PromptGenericPopup.WinterGameJamPopup .WinterGameJamDescription p {
+  margin: 0
 }
 
-.GiftOpening .GiftOpeningBox {
-  bottom: 2%;
-  font-size: min(20vmin, 8rem);
-  left: 50%;
-  position: absolute;
-  transform: translateX(-50%)
+.PanelPromptInputRow {
+  align-items: stretch;
+  background-color: #181825;
+  border-top: 1px solid #313244;
+  display: flex
 }
 
-.GiftOpening .GiftOpeningBox.GiftOpeningBoxIdle .GiftBoxBody {
-  animation: giftOpeningBob 1.2s ease-in-out infinite
-}
-
-.GiftOpening .GiftOpeningBox.GiftOpeningBoxIdle .GiftBoxSeam {
-  animation: giftOpeningSeamBreathe 1.25s ease-in-out infinite
-}
-
-.GiftOpening .GiftOpeningBeam {
-  background: linear-gradient(to top, #fff, var(--gift-tier) 25%, transparent);
-  bottom: calc(2% + min(20vmin, 8rem)*.8);
-  filter: blur(.4rem);
-  height: 120%;
-  left: 50%;
-  mix-blend-mode: screen;
-  opacity: 0;
-  position: absolute;
-  transform: translateX(-50%) scaleY(0);
-  transform-origin: 50% 100%;
-  width: calc(min(20vmin, 8rem)*.9)
-}
-
-.GiftOpening .GiftOpeningRing {
-  border: .25rem solid var(--gift-tier);
-  border-radius: 50%;
-  bottom: calc(2% + min(20vmin, 8rem)*.75);
-  box-shadow: 0 0 1rem var(--gift-tier), inset 0 0 1rem var(--gift-tier);
-  height: calc(min(20vmin, 8rem)*1.4);
-  left: 50%;
-  opacity: 0;
-  position: absolute;
-  transform: translate(-50%, -50%) scale(.2);
-  transform-origin: 50% 50%;
-  width: calc(min(20vmin, 8rem)*1.4)
-}
-
-.GiftOpening .GiftOpeningFx {
-  height: 100%;
-  inset: 0;
-  pointer-events: none;
-  position: absolute;
-  visibility: hidden;
-  width: 100%
-}
-
-.GiftOpening .GiftOpeningFlash {
-  background: #fff;
-  inset: 0;
-  opacity: 0;
-  pointer-events: none;
-  position: absolute
-}
-
-.GiftOpening .GiftOpeningTap {
+.PanelPromptInputRow .PanelPromptInput {
   background: transparent;
   border: none;
+  border-radius: 0;
+  color: #cdd6f4;
+  flex: 1 1;
+  font: inherit;
+  min-width: 0;
+  outline: none;
+  padding: .75rem .9rem;
+  resize: none
+}
+
+.PanelPromptInputRow .PanelPromptInput::placeholder {
+  color: #a6adc8
+}
+
+.PanelPromptInputRow .PanelPromptSend {
+  flex-shrink: 0;
+  font-size: 1.3rem
+}
+
+.PanelPromptInputRow .PanelPromptSend .ButtonBody {
+  padding: 0 .9rem
+}
+
+.PanelPromptInputRow .PanelPromptSend .svg-inline--fa {
+  transform: rotate(90deg)
+}
+
+.CodeEditorLight .PanelPromptInputRow {
+  background-color: #e6e9ef;
+  border-top-color: #ccd0da
+}
+
+.CodeEditorLight .PanelPromptInputRow .PanelPromptInput {
+  color: #4c4f69
+}
+
+.CodeEditorLight .PanelPromptInputRow .PanelPromptInput::placeholder {
+  color: #6c6f85
+}
+
+.CodeEditorChatPanel {
+  background-color: #1e1e2e;
+  color: #cdd6f4;
+  display: flex;
+  flex-direction: column;
+  font-size: 1rem;
+  min-height: 0;
+  overflow-wrap: break-word;
+  word-break: break-word
+}
+
+.CodeEditorChatPanel .CodeEditorChatHeader {
+  align-items: center;
+  background-color: #181825;
+  border-bottom: 1px solid #313244;
+  box-sizing: border-box;
+  display: flex;
+  gap: .6rem;
+  min-height: var(--panelHeaderHeight);
+  padding: .6rem .8rem;
+  padding-right: calc(.8rem + var(--panelCloseGap) + var(--panelCloseWidth))
+}
+
+.CodeEditorChatPanel .CodeEditorChatHeader .CodeEditorChatTitle {
+  font-size: 1.1rem;
+  font-weight: 700
+}
+
+.CodeEditorChatPanel .CodeEditorChatMessages {
+  flex: 0 1 auto;
+  margin-right: calc(var(--handleWidth) - 2px);
+  min-height: 0;
+  padding: .6rem;
+  user-select: text;
+  -webkit-user-select: text
+}
+
+.CodeEditorChatPanel .CodeEditorChatEmpty {
+  color: #a6adc8;
+  flex: 1 1;
+  padding: .8rem
+}
+
+.CodeEditorChatPanel .PanelPromptInputRow {
+  margin-top: auto;
+  user-select: text;
+  -webkit-user-select: text
+}
+
+.CodeEditorChatPanel .CodeEditorChatChannel {
+  align-items: center;
+  border: none;
+  color: #fff;
   cursor: pointer;
+  display: flex;
+  flex-shrink: 0;
+  font: inherit;
+  font-weight: 700;
+  justify-content: center;
+  margin: .5rem 0 .5rem .6rem;
+  min-width: 2.5rem;
+  padding: 0 .5rem
+}
+
+.CodeEditorLight .CodeEditorChatPanel {
+  background-color: #eff1f5;
+  color: #4c4f69
+}
+
+.CodeEditorLight .CodeEditorChatPanel .CodeEditorChatHeader {
+  background-color: #e6e9ef;
+  border-bottom-color: #ccd0da
+}
+
+.CodeEditorLight .CodeEditorChatPanel .CodeEditorChatEmpty {
+  color: #6c6f85
+}
+
+.WorldPanel {
+  color: #cdd6f4;
+  display: flex;
+  flex-direction: column;
+  font-size: 1rem;
+  min-height: 0
+}
+
+.WorldPanel .WorldPanelHeader {
+  align-items: center;
+  background-color: #181825;
+  border-bottom: 1px solid #313244;
+  box-sizing: border-box;
+  display: flex;
+  gap: .6rem;
+  min-height: var(--panelHeaderHeight);
+  padding: .6rem .8rem;
+  padding-right: calc(.8rem + var(--panelCloseGap) + var(--panelCloseWidth))
+}
+
+.WorldPanel .WorldPanelHeader .WorldPanelTitle {
+  font-size: 1.1rem;
+  font-weight: 700
+}
+
+.WorldPanel .WorldPanelHeader {
+  flex-wrap: wrap
+}
+
+.WorldPanel .WorldPanelHeader .WorldPanelTitle {
+  flex: 1 1
+}
+
+.WorldPanel .WorldPanelHeader .WorldPanelButton {
+  font-size: 1rem
+}
+
+.WorldPanel .WorldPanelHeader .WorldPanelButton .ButtonBody {
+  align-items: center;
+  display: flex;
+  gap: .35rem;
+  line-height: 1;
+  padding: .3rem .7rem
+}
+
+.WorldPanel .WorldPanelCoordinates {
+  background-color: #1e1e2e;
+  border-bottom: 1px solid #313244;
+  column-gap: .5rem;
+  display: flex;
+  flex-wrap: wrap;
+  font-family: monospace;
+  font-size: .9rem;
+  padding: .3rem .8rem;
+  white-space: nowrap
+}
+
+.WorldPanel .WorldPanelCoordinates .WorldPanelCoordsLabel {
+  color: #a6adc8
+}
+
+.WorldPanel .WorldPanelCoordinates .WorldPanelCoordsLabel:not(:first-child) {
+  margin-left: .7rem
+}
+
+.WorldPanel .WorldPanelCoordinates .WorldPanelCoordsName {
+  color: #89b4fa
+}
+
+.WorldPanel .WorldPanelSlot {
+  cursor: pointer;
+  flex: 1 1;
+  min-height: 0;
+  position: relative
+}
+
+.WorldPanel .WorldPanelSlot.TouchControl {
+  pointer-events: none
+}
+
+.WorldPanel .WorldPanelSlot.Picking {
+  cursor: crosshair
+}
+
+.WorldPanel .WorldPanelSlot .WorldPanelCrosshair {
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 900;
+  left: 50%;
+  line-height: 1;
+  margin-top: -2px;
+  pointer-events: none;
+  position: absolute;
+  text-shadow: -1.2px 0 #000, 0 1.2px #000, 1.2px 0 #000, 0 -1.2px #000;
+  top: 50%;
+  translate: -50% -50%
+}
+
+.WorldPanel .WorldPanelSlot .WorldPanelHint {
+  align-items: center;
+  background-color: rgba(23, 29, 51, .6);
+  border-radius: 0;
+  bottom: .8rem;
+  color: #fff;
+  display: flex;
+  gap: .5rem;
+  left: 50%;
+  padding: .3rem .8rem;
+  pointer-events: none;
+  position: absolute;
+  translate: -50% 0;
+  white-space: nowrap
+}
+
+.WorldPanel .WorldPanelSlot .WorldPanelHint .KeyboardButtonRepresentation {
+  margin-bottom: .2em
+}
+
+.WorldPanel .WorldPanelSlot .WorldPanelWaiting {
+  align-items: center;
+  background-color: rgba(23, 29, 51, .6);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.4rem;
+  gap: .8rem;
   inset: 0;
+  justify-content: center;
   position: absolute
 }
 
-@media(max-height:520px)and (min-aspect-ratio:4/3) {
+.CodeEditorLight .WorldPanel {
+  color: #4c4f69
+}
 
-  .GiftOpening .GiftOpeningRays,
-  .GiftOpening .GiftOpeningStage {
-    left: 34%
-  }
+.CodeEditorLight .WorldPanel .WorldPanelHeader {
+  background-color: #e6e9ef;
+  border-bottom-color: #ccd0da
+}
 
-  .GiftOpening .GiftOpeningBackdrop {
-    background: radial-gradient(circle at 34% 58%, color-mix(in srgb, var(--gift-tier) 28%, #0d1030) 0, #070818 55%, #020208 100%)
+.CodeEditorLight .WorldPanel .WorldPanelCoordinates {
+  background-color: #eff1f5;
+  border-bottom-color: #ccd0da
+}
+
+.CodeEditorLight .WorldPanel .WorldPanelCoordinates .WorldPanelCoordsLabel {
+  color: #6c6f85
+}
+
+.CodeEditorLight .WorldPanel .WorldPanelCoordinates .WorldPanelCoordsName {
+  color: #1e66f5
+}
+
+.CodeEditorMainArea.WorldCovers>.CodeEditorCentre>:not(.Covers),
+.CodeEditorMainArea.WorldCovers>:not(.Covers, .CodeEditorCentre, .PanelDockGuides) {
+  visibility: hidden
+}
+
+@media(max-width:900px) {
+  .CodeEditorMainArea.WorldCoversWhenNarrow>:not(.CoversWhenNarrow) {
+    visibility: hidden
   }
 }
 
-@media(max-aspect-ratio:3/4) {
-
-  .GiftOpening .GiftOpeningRays,
-  .GiftOpening .GiftOpeningStage {
-    top: 44%
-  }
+.CodeEditorBg.WorldTouchControl,
+.CodeEditorBg.WorldTouchControl .CodeEditorCentre,
+.CodeEditorBg.WorldTouchControl .CodeEditorDock,
+.CodeEditorBg.WorldTouchControl .CodeEditorMainArea,
+.CodeEditorBg.WorldTouchControl .DockedWorld,
+.CodeEditorBg.WorldTouchControl .HoldsWorld,
+.CodeEditorBg.WorldTouchControl .WorldPanel {
+  pointer-events: none
 }
 
-@media(prefers-reduced-motion:reduce) {
-
-  .GiftOpening .GiftOpeningBox .GiftBoxBody,
-  .GiftOpening .GiftOpeningBox .GiftBoxSeam,
-  .GiftOpening .GiftOpeningRays,
-  .GiftOpening .GiftOpeningRays:after {
-    animation: none !important
-  }
+.CodeEditorBg.WorldTouchControl .CodeEditorCentre>:not(.HoldsWorld),
+.CodeEditorBg.WorldTouchControl .CodeEditorDock>:not(.DockedWorld),
+.CodeEditorBg.WorldTouchControl .CodeEditorMainArea>:not(.HoldsWorld, .CodeEditorMessage, .PanelDockGuides),
+.CodeEditorBg.WorldTouchControl .ResizableSidePanelClose,
+.CodeEditorBg.WorldTouchControl .ResizableSidePanelHandle,
+.CodeEditorBg.WorldTouchControl .WorldPanelCoordinates,
+.CodeEditorBg.WorldTouchControl .WorldPanelHeader,
+.CodeEditorBg.WorldTouchControl>:not(.CodeEditorMainArea, .CodeEditorTopBar, .CodeEditorMessage) {
+  pointer-events: auto
 }
 
-@keyframes giftOpeningBob {
-  50% {
-    transform: translateY(-3px)
-  }
+.CodeEditorConsolePanel {
+  background-color: #1e1e2e;
+  color: #cdd6f4;
+  display: flex;
+  flex-direction: column;
+  font-size: 1rem;
+  min-height: 0;
+  overflow-wrap: break-word;
+  word-break: break-word
 }
 
-@keyframes giftOpeningSeamBreathe {
-  50% {
-    opacity: .18
-  }
+.CodeEditorConsolePanel .CodeEditorConsoleHeader {
+  align-items: center;
+  background-color: #181825;
+  border-bottom: 1px solid #313244;
+  box-sizing: border-box;
+  display: flex;
+  gap: .6rem;
+  min-height: var(--panelHeaderHeight);
+  padding: .6rem .8rem;
+  padding-right: calc(.8rem + var(--panelCloseGap) + var(--panelCloseWidth))
 }
 
-@keyframes giftOpeningRaysTurn {
-  to {
-    rotate: 50deg
-  }
+.CodeEditorConsolePanel .CodeEditorConsoleHeader .CodeEditorConsoleTitle {
+  font-size: 1.1rem;
+  font-weight: 700
 }
 
-@keyframes giftOpeningRaysTurnBack {
-  to {
-    rotate: -100deg
+.CodeEditorConsolePanel .CodeEditorConsoleHeader {
+  flex-wrap: wrap
+}
+
+.CodeEditorConsolePanel .CodeEditorConsoleHeader .CodeEditorConsoleTitle {
+  flex: 1 1
+}
+
+.CodeEditorConsolePanel .CodeEditorConsoleHeader .CodeEditorConsoleButton {
+  font-size: 1rem
+}
+
+.CodeEditorConsolePanel .CodeEditorConsoleHeader .CodeEditorConsoleButton .ButtonBody {
+  align-items: center;
+  display: flex;
+  gap: .35rem;
+  line-height: 1;
+  padding: .3rem .7rem
+}
+
+.CodeEditorConsolePanel .CodeEditorConsoleFilters {
+  border-bottom: 1px solid #313244;
+  display: flex;
+  font-size: .9rem;
+  padding: .4rem .8rem
+}
+
+.CodeEditorConsolePanel .CodeEditorConsoleEmpty {
+  color: #a6adc8;
+  flex: 1 1;
+  padding: .8rem
+}
+
+.CodeEditorConsolePanel .ConsoleListView {
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  min-height: 0
+}
+
+.CodeEditorConsolePanel .ConsoleListView .ConsoleList {
+  flex: 1 1;
+  font-family: monospace;
+  font-size: .9rem;
+  margin-right: calc(var(--handleWidth) - 2px);
+  min-height: 0;
+  overflow-y: auto;
+  user-select: text;
+  -webkit-user-select: text
+}
+
+.CodeEditorConsolePanel .ConsoleListView .ConsoleRunDivider {
+  background-color: #181825;
+  border-bottom: 1px solid #313244;
+  color: #a6adc8;
+  font-weight: 700;
+  padding: .3rem .8rem
+}
+
+.CodeEditorConsolePanel .ConsoleListView .ConsoleRunDivider.ConsoleRunFailed {
+  color: #f38ba8
+}
+
+.CodeEditorConsolePanel .ConsoleListView .ConsoleRow {
+  border-bottom: 1px solid #313244;
+  padding: .3rem .8rem
+}
+
+.CodeEditorConsolePanel .ConsoleListView .ConsoleRow .ConsoleRowMain {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem .5rem
+}
+
+.CodeEditorConsolePanel .ConsoleListView .ConsoleRow .ConsoleRowCallback {
+  color: #a6adc8
+}
+
+.CodeEditorConsolePanel .ConsoleListView .ConsoleRow .ConsoleRowText {
+  flex: 1 1 10rem;
+  white-space: pre-wrap
+}
+
+.CodeEditorConsolePanel .ConsoleListView .ConsoleRow .ConsoleRowCount {
+  background-color: #313244;
+  font-size: .8rem;
+  padding: 0 .3rem
+}
+
+.CodeEditorConsolePanel .ConsoleListView .ConsoleRow .ConsoleRowDetails,
+.CodeEditorConsolePanel .ConsoleListView .ConsoleRow .ConsoleRowLine {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  color: #89b4fa;
+  cursor: pointer;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  text-align: inherit;
+  text-decoration: underline;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+.CodeEditorConsolePanel .ConsoleListView .ConsoleRow .ConsoleRowRaw {
+  color: #a6adc8;
+  font: inherit;
+  margin: .3rem 0 0;
+  white-space: pre-wrap
+}
+
+.CodeEditorConsolePanel .ConsoleListView .ConsoleRow.ConsoleRowError .ConsoleRowText {
+  color: #f38ba8
+}
+
+.CodeEditorConsolePanel .ConsoleListView .ConsoleRow.ConsoleRowNotice .ConsoleRowText {
+  color: #a6adc8
+}
+
+.CodeEditorConsolePanel .ConsoleListView .ConsoleRow.ConsoleRowResult .ConsoleRowText {
+  color: #a6e3a1
+}
+
+.CodeEditorLight .CodeEditorConsolePanel {
+  background-color: #eff1f5;
+  color: #4c4f69
+}
+
+.CodeEditorLight .CodeEditorConsolePanel .CodeEditorConsoleHeader {
+  background-color: #e6e9ef;
+  border-bottom-color: #ccd0da
+}
+
+.CodeEditorLight .CodeEditorConsolePanel .CodeEditorConsoleFilters {
+  border-bottom-color: #ccd0da
+}
+
+.CodeEditorLight .CodeEditorConsolePanel .CodeEditorConsoleEmpty {
+  color: #6c6f85
+}
+
+.CodeEditorLight .CodeEditorConsolePanel .ConsoleListView .ConsoleRunDivider {
+  background-color: #e6e9ef;
+  border-bottom-color: #ccd0da;
+  color: #6c6f85
+}
+
+.CodeEditorLight .CodeEditorConsolePanel .ConsoleListView .ConsoleRunDivider.ConsoleRunFailed {
+  color: #d20f39
+}
+
+.CodeEditorLight .CodeEditorConsolePanel .ConsoleListView .ConsoleRow {
+  border-bottom-color: #ccd0da
+}
+
+.CodeEditorLight .CodeEditorConsolePanel .ConsoleListView .ConsoleRow .ConsoleRowCallback,
+.CodeEditorLight .CodeEditorConsolePanel .ConsoleListView .ConsoleRow .ConsoleRowRaw {
+  color: #6c6f85
+}
+
+.CodeEditorLight .CodeEditorConsolePanel .ConsoleListView .ConsoleRow .ConsoleRowCount {
+  background-color: #ccd0da
+}
+
+.CodeEditorLight .CodeEditorConsolePanel .ConsoleListView .ConsoleRow .ConsoleRowDetails,
+.CodeEditorLight .CodeEditorConsolePanel .ConsoleListView .ConsoleRow .ConsoleRowLine {
+  color: #1e66f5
+}
+
+.CodeEditorLight .CodeEditorConsolePanel .ConsoleListView .ConsoleRow.ConsoleRowError .ConsoleRowText {
+  color: #d20f39
+}
+
+.CodeEditorLight .CodeEditorConsolePanel .ConsoleListView .ConsoleRow.ConsoleRowNotice .ConsoleRowText {
+  color: #6c6f85
+}
+
+.CodeEditorLight .CodeEditorConsolePanel .ConsoleListView .ConsoleRow.ConsoleRowResult .ConsoleRowText {
+  color: #40a02b
+}
+
+.CodeEditorPaneSwitch {
+  align-self: center;
+  display: none;
+  margin-left: .8rem;
+  pointer-events: auto
+}
+
+@media(max-width:900px) {
+  .CodeEditorPaneSwitch {
+    display: flex
   }
 }
 
@@ -332,360 +2720,62 @@
   }
 }
 
-.GiftOpening .GiftOpeningTitle {
-  animation: giftOpeningSlideIn .35s ease-out both;
-  font-size: 1.5rem;
-  left: 50%;
-  position: absolute;
-  text-align: center;
-  top: max(6vh, 2.5rem);
-  transform: translateX(-50%);
-  width: min(90vw, 30rem)
+.CodeEditorWindowsMenu {
+  flex-shrink: 0;
+  position: relative
 }
 
-.GiftOpening .GiftOpeningTitle .GiftOpeningIntroMessage {
-  font-size: 1.2rem;
-  margin-top: .5rem
+.CodeEditorWindowsMenu .CodeEditorWindowsCaret {
+  margin-left: .5em
 }
 
-.GiftOpening .GiftOpeningHint {
-  animation: fadeIn .3s ease-out both, giftOpeningPulse 1.25s ease-in-out .3s infinite;
-  bottom: max(10vh, 4rem);
-  font-size: 1.3rem;
-  left: 50%;
-  position: absolute;
-  transform: translateX(-50%)
-}
-
-.GiftOpening .GiftOpeningCard {
-  bottom: max(15vh, 6.5rem);
-  left: 50%;
-  opacity: 0;
-  pointer-events: none;
-  position: absolute;
-  text-align: center;
-  transform: translate(-50%, 1.5rem);
-  transition: opacity .3s ease-out, transform .3s ease-out;
-  width: min(90vw, 26rem)
-}
-
-.GiftOpening .GiftOpeningCard.GiftOpeningCardShown {
-  opacity: 1;
-  transform: translate(-50%)
-}
-
-.GiftOpening .GiftOpeningCard .GiftOpeningItem {
-  font-size: 1.7rem
-}
-
-.GiftOpening .GiftOpeningCard .GiftOpeningCardMessage {
-  font-size: 1.2rem;
-  margin-top: .4rem
-}
-
-.GiftOpening .GiftOpeningCard .GiftOpeningFrom {
-  color: #d2d2d2;
-  font-size: 1.1rem;
-  margin-top: .3rem
-}
-
-.GiftOpening .GiftOpeningSkip {
-  font-size: 1.1rem;
-  min-height: 44px;
-  min-width: 44px;
-  position: absolute;
-  right: max(2vw, .75rem);
-  top: calc(max(2vh, .75rem) + var(--boxOffset, 0px))
-}
-
-.GiftOpening .GiftOpeningButtons {
-  grid-gap: 1rem;
-  animation: giftOpeningSlideIn .3s ease-out both;
-  bottom: max(5vh, 1.5rem);
-  display: grid;
-  gap: 1rem;
-  grid-auto-columns: minmax(9rem, 1fr);
-  grid-auto-flow: column;
-  left: 50%;
-  max-width: calc(100vw - 2rem);
-  position: absolute;
-  transform: translateX(-50%);
-  width: max-content
-}
-
-.GiftOpening .GiftOpeningButtons .GiftOpeningButton {
-  font-size: 1.4rem
-}
-
-@media(max-height:520px)and (min-aspect-ratio:4/3) {
-
-  .GiftOpening .GiftOpeningButtons,
-  .GiftOpening .GiftOpeningCard,
-  .GiftOpening .GiftOpeningHint,
-  .GiftOpening .GiftOpeningTitle {
-    left: 72%
-  }
-
-  .GiftOpening .GiftOpeningHint {
-    bottom: 18%
-  }
-
-  .GiftOpening .GiftOpeningTitle {
-    top: 30%;
-    width: min(44vw, 24rem)
-  }
-
-  .GiftOpening .GiftOpeningCard {
-    bottom: auto;
-    top: 30%;
-    width: min(44vw, 24rem)
-  }
-
-  .GiftOpening .GiftOpeningButtons {
-    bottom: 14%
-  }
-}
-
-@media(prefers-reduced-motion:reduce) {
-  .GiftOpening .GiftOpeningHint {
-    animation: none
-  }
-}
-
-@keyframes giftOpeningSlideIn {
-  0% {
-    opacity: 0;
-    translate: 0 .75rem
-  }
-}
-
-@keyframes giftOpeningPulse {
-  50% {
-    opacity: .55
-  }
-}
-
-.GiftBox {
-  --gift-paper: #e63946;
-  --gift-ribbon: #ffd166;
-  height: 1.7em;
-  position: relative;
-  width: 1.7em
-}
-
-.GiftBox .GiftBoxPlinth {
-  background: radial-gradient(closest-side, color-mix(in srgb, var(--gift-tier) 75%, #fff), color-mix(in srgb, var(--gift-tier) 35%, transparent) 60%, transparent);
-  border-radius: 50%;
-  bottom: .05em;
-  height: .42em;
-  left: 50%;
-  opacity: .85;
-  position: absolute;
-  transform: translateX(-50%);
-  width: 1.9em
-}
-
-.GiftBox .GiftBoxBody {
-  align-items: center;
-  display: flex;
-  inset: 0;
-  justify-content: center;
-  perspective: 9em;
-  position: absolute;
-  transform-origin: 50% 85%
-}
-
-.GiftBox .GiftBoxCube {
-  height: 1em;
-  position: relative;
-  transform: rotateX(-22deg) rotateY(-38deg);
-  transform-style: preserve-3d;
-  width: 1em
-}
-
-.GiftBox .GiftBoxFace {
-  backface-visibility: hidden;
-  background: var(--gift-paper);
-  overflow: hidden;
-  position: absolute
-}
-
-.GiftBox .GiftBoxFace:after {
-  background: var(--gift-ribbon);
-  bottom: 0;
-  box-shadow: 0 0 .03em rgba(0, 0, 0, .35);
-  content: "";
-  left: 50%;
-  position: absolute;
-  top: 0;
-  transform: translateX(-50%);
-  width: .16em
-}
-
-.GiftBox .GiftBoxFront,
-.GiftBox .GiftBoxSide {
-  height: .8em;
-  left: 0;
-  top: .2em;
-  width: 1em
-}
-
-.GiftBox .GiftBoxFront {
-  transform: translateZ(.5em)
-}
-
-.GiftBox .GiftBoxSide {
-  filter: brightness(.75);
-  transform: rotateY(90deg) translateZ(.5em)
-}
-
-.GiftBox .GiftBoxLid {
-  inset: 0;
-  position: absolute;
-  transform: translateY(-.36em);
-  transform-style: preserve-3d
-}
-
-.GiftBox .GiftBoxLidFront,
-.GiftBox .GiftBoxLidSide {
-  filter: brightness(1.05);
-  height: .26em;
-  left: -.05em;
-  top: .37em;
-  width: 1.1em
-}
-
-.GiftBox .GiftBoxLidFront {
-  transform: translateZ(.55em)
-}
-
-.GiftBox .GiftBoxLidSide {
-  filter: brightness(.8);
-  transform: rotateY(90deg) translateZ(.55em)
-}
-
-.GiftBox .GiftBoxLidTop {
-  filter: brightness(1.15);
-  height: 1.1em;
-  left: -.05em;
-  top: -.05em;
-  transform: rotateX(90deg) translateZ(.13em);
-  width: 1.1em
-}
-
-.GiftBox .GiftBoxLidTop:before {
-  background: var(--gift-ribbon);
-  content: "";
-  height: .16em;
-  left: 0;
-  position: absolute;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%)
-}
-
-.GiftBox .GiftBoxBow {
-  height: .4em;
-  left: 50%;
-  position: absolute;
-  top: 50%;
-  transform: translate(-50%, -50%) translateY(-.28em) rotateY(38deg);
-  width: .7em
-}
-
-.GiftBox .GiftBoxBow .GiftBoxBowLoop {
-  border: .07em solid var(--gift-ribbon);
-  border-radius: 50% 50% 45% 45%;
-  box-sizing: border-box;
-  height: .26em;
-  position: absolute;
-  top: .04em;
-  width: .34em
-}
-
-.GiftBox .GiftBoxBow .GiftBoxBowLeft {
-  left: .02em;
-  transform: rotate(-22deg)
-}
-
-.GiftBox .GiftBoxBow .GiftBoxBowRight {
-  right: .02em;
-  transform: rotate(22deg)
-}
-
-.GiftBox .GiftBoxBow .GiftBoxBowKnot {
-  background: var(--gift-ribbon);
-  filter: brightness(.9);
-  height: .13em;
-  left: 50%;
-  position: absolute;
-  top: .13em;
-  transform: translateX(-50%);
-  width: .13em
-}
-
-.GiftBox .GiftBoxSeam {
-  background: radial-gradient(closest-side, #fff, var(--gift-tier) 45%, transparent);
-  border-radius: 50%;
-  filter: blur(.02em);
-  height: .22em;
-  left: 50%;
-  mix-blend-mode: screen;
-  opacity: 0;
-  pointer-events: none;
-  position: absolute;
-  top: 47%;
-  transform: translate(-50%, -50%);
-  width: 1.4em
-}
-
-.GiftBox .GiftBoxPrint {
+.CodeEditorWindowsMenu .CodeEditorWindowsList {
+  bottom: calc(100% + .5rem);
   color: #fff;
-  font-size: .22em;
+  display: flex;
+  flex-direction: column;
   left: 0;
-  letter-spacing: .2em;
+  min-width: 13rem;
+  padding: .4rem 0;
   position: absolute;
-  right: 0;
-  text-align: center;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 1
+  z-index: 600
 }
 
-.GiftBox .GiftBoxCracks {
-  fill: none;
-  stroke: rgba(20, 12, 6, .85);
-  stroke-width: 3;
-  height: 100%;
-  inset: 0;
-  opacity: 0;
-  position: absolute;
-  width: 100%;
-  z-index: 1
+.CodeEditorWindowsMenu .CodeEditorWindowsList .CodeEditorWindowEntry {
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  font-size: 1.1rem;
+  gap: .75rem;
+  padding: .5rem 1rem;
+  white-space: nowrap
 }
 
-.GiftBoxWrap_classic {
-  --gift-paper: repeating-linear-gradient(45deg, #e63946 0 0.1em, #fff4f0 0.1em 0.2em);
-  --gift-ribbon: #ffd166
+@media(hover:hover) {
+  .CodeEditorWindowsMenu .CodeEditorWindowsList .CodeEditorWindowEntry:hover {
+    background-color: #3c4b68;
+    color: #ffb914
+  }
 }
 
-.GiftBoxWrap_blocks {
-  --gift-paper: radial-gradient(#6d4426 18%, transparent 20%) 0 0 /0.2em 0.2em, linear-gradient(#6abe30 0 24%, #8a5a33 24%);
-  --gift-ribbon: #7ff3f0
+.CodeEditorWindowsMenu .CodeEditorWindowsList .CodeEditorWindowEntry.pad-focused {
+  background-color: #3c4b68;
+  color: #ffb914
 }
 
-.GiftBoxWrap_blocks .GiftBoxLidFront,
-.GiftBoxWrap_blocks .GiftBoxLidSide,
-.GiftBoxWrap_blocks .GiftBoxLidTop {
-  --gift-paper: radial-gradient(#4f9a20 20%, transparent 22%) 0 0 /0.18em 0.18em, #6abe30
+@media(hover:none) {
+  .CodeEditorWindowsMenu .CodeEditorWindowsList .CodeEditorWindowEntry:active {
+    background-color: #3c4b68;
+    color: #ffb914
+  }
 }
 
-.GiftBoxWrap_sweater {
-  --gift-paper: repeating-linear-gradient(90deg, transparent 0 0.06em, rgba(0, 0, 0, .08) 0.06em 0.07em), linear-gradient(#c1121f 0 30%, #fff 30% 36%, #2d6a4f 36% 64%, #fff 64% 70%, #c1121f 70%);
-  --gift-ribbon: #f8f9fa
+.CodeEditorWindowsMenu .CodeEditorWindowsList .CodeEditorWindowEntry .CodeEditorWindowName {
+  flex: 1 1
 }
 
-.GiftBoxWrap_festive {
-  --gift-paper: radial-gradient(circle, #2fa155 20%, transparent 22%) 0 0 /0.2em 0.2em, #1f7a3a;
-  --gift-ribbon: #e63946
+@media(max-width:900px) {
+  .CodeEditorWindowsMenu .CodeEditorWindowsList .CodeEditorWindowEntry.CodeEditorWorldEntry {
+    display: none
+  }
 }

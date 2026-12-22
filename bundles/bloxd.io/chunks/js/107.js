@@ -1,17 +1,17 @@
 export const id = 107;
 export const ids = [107];
 export const modules = {
-  12831: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => CE,
-      f: () => qE,
-      g: () => ME,
-      k: () => IE
+  13056: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => Zk,
+      f: () => dk,
+      j: () => ek,
+      l: () => jk
     });
-    var uE = XE(6932),
-      OE = XE(12787),
-      pE = XE(4396);
-    const lE = [{
+    var Qk = Gk(6873),
+      hk = Gk(13012),
+      ck = Gk(4408);
+    const xk = [{
         id: "shop",
         key: ".TouchInventoryKey.ShopKey",
         x: "--touch-shop-onscreen-x",
@@ -24,1142 +24,1142 @@ export const modules = {
         y: "--touch-bag-onscreen-y",
         on: null
       }],
-      UE = ".HotBarContainer.Touch .TouchInventoryKeys";
+      Hk = ".HotBarContainer.Touch .TouchInventoryKeys";
 
-    function DE(EE) {
-      return lE.find((mE => EE.matches(mE.key)))
+    function Jk(kk) {
+      return xk.find((mk => kk.matches(mk.key)))
     }
 
-    function qE(EE) {
-      var mE, XE;
-      return null !== (mE = null === (XE = DE(EE)) || void 0 === XE ? void 0 : XE.id) && void 0 !== mE ? mE : null
+    function dk(kk) {
+      var mk, Gk;
+      return null !== (mk = null === (Gk = Jk(kk)) || void 0 === Gk ? void 0 : Gk.id) && void 0 !== mk ? mk : null
     }
 
-    function CE(EE) {
-      const mE = EE.getBoundingClientRect(),
-        XE = function(EE) {
-          var mE;
-          const XE = DE(EE),
-            uE = null === (mE = EE.parentElement) || void 0 === mE ? void 0 : mE.style;
-          return XE && uE ? {
-            x: parseFloat(uE.getPropertyValue(XE.x)) || 0,
-            y: parseFloat(uE.getPropertyValue(XE.y)) || 0
+    function Zk(kk) {
+      const mk = kk.getBoundingClientRect(),
+        Gk = function(kk) {
+          var mk;
+          const Gk = Jk(kk),
+            Qk = null === (mk = kk.parentElement) || void 0 === mk ? void 0 : mk.style;
+          return Gk && Qk ? {
+            x: parseFloat(Qk.getPropertyValue(Gk.x)) || 0,
+            y: parseFloat(Qk.getPropertyValue(Gk.y)) || 0
           } : {
             x: 0,
             y: 0
           }
-        }(EE);
+        }(kk);
       return {
-        left: mE.left - XE.x,
-        top: mE.top - XE.y,
-        right: mE.right - XE.x,
-        bottom: mE.bottom - XE.y,
-        width: mE.width,
-        height: mE.height,
-        move: XE
+        left: mk.left - Gk.x,
+        top: mk.top - Gk.y,
+        right: mk.right - Gk.x,
+        bottom: mk.bottom - Gk.y,
+        width: mk.width,
+        height: mk.height,
+        move: Gk
       }
     }
 
-    function IE(EE, mE) {
-      return EE.classList.contains((0, pE.I)(mE))
+    function jk(kk, mk) {
+      return kk.classList.contains((0, ck.x)(mk))
     }
 
-    function cE(EE, mE) {
-      return ["hotbar", "inventory", mE].some((mE => EE.classList.contains((0, pE.I)(mE)) || "" !== EE.style.getPropertyValue((0, pE.O)(mE))))
+    function Mk(kk, mk) {
+      return ["hotbar", "inventory", mk].some((mk => kk.classList.contains((0, ck.x)(mk)) || "" !== kk.style.getPropertyValue((0, ck.B)(mk))))
     }
 
-    function LE(EE) {
-      return Math.abs(EE) < 1 ? 0 : Math.round(EE)
+    function nk(kk) {
+      return Math.abs(kk) < 1 ? 0 : Math.round(kk)
     }
 
-    function ME(EE) {
-      var mE, XE;
-      let pE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(EE) {
-        var mE;
-        const XE = EE.defaultView;
-        if (!XE || !EE.body) return null;
-        let uE = eE.get(EE);
-        null !== (mE = uE) && void 0 !== mE && mE.isConnected || (uE = EE.createElement("div"), uE.setAttribute("aria-hidden", "true"), uE.style.cssText = "position: fixed; inset: var(--hud-inset-top) var(--hud-inset-right) var(--hud-inset-bottom) var(--hud-inset-left); visibility: hidden; pointer-events: none", EE.body.appendChild(uE), eE.set(EE, uE));
-        const OE = uE.getBoundingClientRect();
-        if (OE.width <= 0 || OE.height <= 0) return null;
+    function ek(kk) {
+      var mk, Gk;
+      let ck = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(kk) {
+        var mk;
+        const Gk = kk.defaultView;
+        if (!Gk || !kk.body) return null;
+        let Qk = Xk.get(kk);
+        null !== (mk = Qk) && void 0 !== mk && mk.isConnected || (Qk = kk.createElement("div"), Qk.setAttribute("aria-hidden", "true"), Qk.style.cssText = "position: fixed; inset: var(--hud-inset-top) var(--hud-inset-right) var(--hud-inset-bottom) var(--hud-inset-left); visibility: hidden; pointer-events: none", kk.body.appendChild(Qk), Xk.set(kk, Qk));
+        const hk = Qk.getBoundingClientRect();
+        if (hk.width <= 0 || hk.height <= 0) return null;
         return {
-          top: OE.top,
-          right: XE.innerWidth - OE.right,
-          bottom: XE.innerHeight - OE.bottom,
-          left: OE.left
+          top: hk.top,
+          right: Gk.innerWidth - hk.right,
+          bottom: Gk.innerHeight - hk.bottom,
+          left: hk.left
         }
-      }(EE);
-      const DE = EE.querySelector(UE),
-        qE = EE.defaultView;
-      if (!DE || !qE || null === pE || DE.classList.contains("InventoryOpen") || DE.closest(".TouchInventoryOpen") || DE.querySelector("[data-pressing]")) return;
-      const ME = uE.c.heldHudSize(),
-        AE = (0, OE.D)(null !== (mE = null === ME || void 0 === ME ? void 0 : ME.width) && void 0 !== mE ? mE : qE.innerWidth, null !== (XE = null === ME || void 0 === ME ? void 0 : ME.height) && void 0 !== XE ? XE : qE.innerHeight, pE),
-        PE = lE.map((mE => {
-          var XE;
-          const uE = DE.querySelector(mE.key),
-            OE = uE ? CE(uE) : null;
+      }(kk);
+      const Jk = kk.querySelector(Hk),
+        dk = kk.defaultView;
+      if (!Jk || !dk || null === ck || Jk.classList.contains("InventoryOpen") || Jk.closest(".TouchInventoryOpen") || Jk.querySelector("[data-pressing]")) return;
+      const ek = Qk.e.heldHudSize(),
+        Uk = (0, hk.H)(null !== (mk = null === ek || void 0 === ek ? void 0 : ek.width) && void 0 !== mk ? mk : dk.innerWidth, null !== (Gk = null === ek || void 0 === ek ? void 0 : ek.height) && void 0 !== Gk ? Gk : dk.innerHeight, ck),
+        gk = xk.map((mk => {
+          var Gk;
+          const Qk = Jk.querySelector(mk.key),
+            hk = Qk ? Zk(Qk) : null;
           return {
-            vars: mE,
-            was: null !== (XE = null === OE || void 0 === OE ? void 0 : OE.move) && void 0 !== XE ? XE : {
+            vars: mk,
+            was: null !== (Gk = null === hk || void 0 === hk ? void 0 : hk.move) && void 0 !== Gk ? Gk : {
               x: 0,
               y: 0
             },
-            box: OE && OE.width > 0 && OE.height > 0 ? OE : null,
-            placed: cE(EE.documentElement, mE.id),
-            ownMove: IE(EE.documentElement, mE.id)
+            box: hk && hk.width > 0 && hk.height > 0 ? hk : null,
+            placed: Mk(kk.documentElement, mk.id),
+            ownMove: jk(kk.documentElement, mk.id)
           }
         })),
-        [oE, JE] = PE,
-        TE = oE.box && JE.box && !oE.ownMove && !JE.ownMove && (oE.placed || JE.placed) && oE.box.left < JE.box.right && JE.box.left < oE.box.right ? (0, OE.H)([oE.box, JE.box]) : null;
+        [lk, pk] = gk,
+        qk = lk.box && pk.box && !lk.ownMove && !pk.ownMove && (lk.placed || pk.placed) && lk.box.left < pk.box.right && pk.box.left < lk.box.right ? (0, hk.N)([lk.box, pk.box]) : null;
       for (const {
-          vars: uE,
-          was: lE,
-          box: UE,
-          placed: CE
+          vars: Qk,
+          was: xk,
+          box: Hk,
+          placed: Zk
         }
-        of PE) {
-        let EE = {
+        of gk) {
+        let kk = {
           x: 0,
           y: 0
         };
-        if (CE && !UE) continue;
-        const mE = null !== TE && void 0 !== TE ? TE : CE ? UE : null;
-        if (mE) {
-          const XE = (0, OE.E)(mE, AE);
-          EE = {
-            x: LE(XE.x),
-            y: LE(XE.y)
+        if (Zk && !Hk) continue;
+        const mk = null !== qk && void 0 !== qk ? qk : Zk ? Hk : null;
+        if (mk) {
+          const Gk = (0, hk.L)(mk, Uk);
+          kk = {
+            x: nk(Gk.x),
+            y: nk(Gk.y)
           }
         }
-        EE.x === lE.x && EE.y === lE.y || (0 === EE.x && 0 === EE.y ? (DE.style.removeProperty(uE.x), DE.style.removeProperty(uE.y), uE.on && DE.style.removeProperty(uE.on)) : (DE.style.setProperty(uE.x, `${EE.x}px`), DE.style.setProperty(uE.y, `${EE.y}px`), uE.on && DE.style.setProperty(uE.on, "1")))
+        kk.x === xk.x && kk.y === xk.y || (0 === kk.x && 0 === kk.y ? (Jk.style.removeProperty(Qk.x), Jk.style.removeProperty(Qk.y), Qk.on && Jk.style.removeProperty(Qk.on)) : (Jk.style.setProperty(Qk.x, `${kk.x}px`), Jk.style.setProperty(Qk.y, `${kk.y}px`), Qk.on && Jk.style.setProperty(Qk.on, "1")))
       }
     }
-    const eE = new WeakMap
+    const Xk = new WeakMap
   },
-  12816: (EE, mE, XE) => {
-    XE.d(mE, {
-      D: () => eE,
-      F: () => LE,
-      J: () => qE,
-      L: () => ME,
-      M: () => HE,
-      Q: () => hE,
-      T: () => CE,
-      d: () => OE,
-      h: () => pE,
-      k: () => AE,
-      n: () => UE,
-      o: () => lE,
-      p: () => TE,
-      r: () => IE,
-      u: () => bE,
-      y: () => DE,
-      z: () => JE
+  13044: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      A: () => nk,
+      B: () => dk,
+      F: () => ek,
+      I: () => Pk,
+      J: () => Lk,
+      M: () => Zk,
+      b: () => hk,
+      f: () => ck,
+      h: () => Uk,
+      i: () => Hk,
+      l: () => xk,
+      p: () => qk,
+      q: () => jk,
+      r: () => Rk,
+      v: () => Jk,
+      y: () => pk,
+      z: () => Xk
     });
-    var uE = XE(12824);
-    const OE = 6,
-      pE = 4,
-      lE = ["HudMove-inventory", "HudLocked-inventory"],
-      UE = ["HudMove-inventory", "HudMove-shop", "HudMove-bag"];
+    var Qk = Gk(13048);
+    const hk = 6,
+      ck = 4,
+      xk = ["HudMove-inventory", "HudLocked-inventory"],
+      Hk = ["HudMove-inventory", "HudMove-shop", "HudMove-bag"];
 
-    function DE(EE) {
-      return EE.contains("TouchHotbar") && !EE.contains("TouchHotbarKeysAbove") && !lE.some((mE => EE.contains(mE)))
+    function Jk(kk) {
+      return kk.contains("TouchHotbar") && !kk.contains("TouchHotbarKeysAbove") && !xk.some((mk => kk.contains(mk)))
     }
 
-    function qE(EE) {
+    function dk(kk) {
       let {
-        left: mE,
-        right: XE,
-        height: uE,
-        rowTop: lE,
-        besideBottom: UE,
-        obstacles: DE
-      } = EE;
-      const qE = DE.filter((EE => EE.left < XE + OE && EE.right > mE - OE));
-      let CE = UE;
-      for (let OE = 0; OE <= qE.length; OE++) {
-        const EE = qE.filter((EE => EE.top < CE + pE && EE.bottom > CE - uE - pE));
-        if (0 === EE.length) break;
-        CE = Math.min(...EE.map((EE => EE.top))) - pE
+        left: mk,
+        right: Gk,
+        height: Qk,
+        rowTop: xk,
+        besideBottom: Hk,
+        obstacles: Jk
+      } = kk;
+      const dk = Jk.filter((kk => kk.left < Gk + hk && kk.right > mk - hk));
+      let Zk = Hk;
+      for (let hk = 0; hk <= dk.length; hk++) {
+        const kk = dk.filter((kk => kk.top < Zk + ck && kk.bottom > Zk - Qk - ck));
+        if (0 === kk.length) break;
+        Zk = Math.min(...kk.map((kk => kk.top))) - ck
       }
-      return CE === UE ? null : Math.ceil(lE - CE)
+      return Zk === Hk ? null : Math.ceil(xk - Zk)
     }
 
-    function CE(EE) {
+    function Zk(kk) {
       let {
-        start: mE,
-        end: XE,
-        width: uE,
-        zoneRight: pE
-      } = EE;
-      const lE = Math.max(0, Math.floor(XE - mE - uE));
-      return null === pE ? 0 : Math.min(lE, Math.max(0, Math.ceil(pE + OE - mE)))
+        start: mk,
+        end: Gk,
+        width: Qk,
+        zoneRight: ck
+      } = kk;
+      const xk = Math.max(0, Math.floor(Gk - mk - Qk));
+      return null === ck ? 0 : Math.min(xk, Math.max(0, Math.ceil(ck + hk - mk)))
     }
 
-    function IE(EE) {
-      var mE;
-      const XE = EE.querySelector(".JoystickZone"),
-        uE = null === XE || void 0 === XE ? void 0 : XE.getBoundingClientRect();
-      if (!XE || !uE || 0 === uE.width) return null;
-      const OE = null === (mE = XE.parentElement) || void 0 === mE ? void 0 : mE.getBoundingClientRect();
-      return OE && OE.width > 0 ? Math.min(uE.right, OE.left + OE.width * cE) : uE.right
+    function jk(kk) {
+      var mk;
+      const Gk = kk.querySelector(".JoystickZone"),
+        Qk = null === Gk || void 0 === Gk ? void 0 : Gk.getBoundingClientRect();
+      if (!Gk || !Qk || 0 === Qk.width) return null;
+      const hk = null === (mk = Gk.parentElement) || void 0 === mk ? void 0 : mk.getBoundingClientRect();
+      return hk && hk.width > 0 ? Math.min(Qk.right, hk.left + hk.width * Mk) : Qk.right
     }
-    const cE = .35;
+    const Mk = .35;
 
-    function LE(EE) {
-      return Array.from(EE.children).filter((EE => !EE.classList.contains("HotBarRow")))
+    function nk(kk) {
+      return Array.from(kk.children).filter((kk => !kk.classList.contains("HotBarRow")))
     }
 
-    function ME(EE, mE, XE, uE) {
-      let OE = EE;
-      for (let pE = 0; pE < mE.length; pE++) {
-        const EE = XE(OE),
-          pE = mE.filter((mE => mE.left < EE.right && mE.right > EE.left && mE.top < EE.bottom && mE.bottom > EE.top));
-        if (0 === pE.length) break;
-        OE = uE(Math.min(...pE.map((EE => EE.top))))
+    function ek(kk, mk, Gk, Qk) {
+      let hk = kk;
+      for (let ck = 0; ck < mk.length; ck++) {
+        const kk = Gk(hk),
+          ck = mk.filter((mk => mk.left < kk.right && mk.right > kk.left && mk.top < kk.bottom && mk.bottom > kk.top));
+        if (0 === ck.length) break;
+        hk = Qk(Math.min(...ck.map((kk => kk.top))))
       }
-      return OE
+      return hk
     }
 
-    function eE(EE) {
-      return function(EE) {
-        const mE = [],
-          XE = (EE, uE) => {
-            const OE = EE.getBoundingClientRect();
-            if (OE.width > 0 && OE.height > 0) mE.push(EE);
-            else if (uE < 2)
-              for (const mE of Array.from(EE.children)) XE(mE, uE + 1)
+    function Xk(kk) {
+      return function(kk) {
+        const mk = [],
+          Gk = (kk, Qk) => {
+            const hk = kk.getBoundingClientRect();
+            if (hk.width > 0 && hk.height > 0) mk.push(kk);
+            else if (Qk < 2)
+              for (const mk of Array.from(kk.children)) Gk(mk, Qk + 1)
           };
-        for (const uE of EE) XE(uE, 0);
-        return mE
-      }(LE(EE).flatMap((EE => EE.classList.contains("AuraBarWrapper") ? [] : EE.classList.contains("BottomScreenStatBarList") ? Array.from(EE.children) : [EE]))).filter((EE => !EE.matches(AE)))
+        for (const Qk of kk) Gk(Qk, 0);
+        return mk
+      }(nk(kk).flatMap((kk => kk.classList.contains("AuraBarWrapper") ? [] : kk.classList.contains("BottomScreenStatBarList") ? Array.from(kk.children) : [kk]))).filter((kk => !kk.matches(Uk)))
     }
-    const AE = "[data-over-keys]",
-      PE = 8;
+    const Uk = "[data-over-keys]",
+      gk = 8;
 
-    function oE(EE, mE, XE) {
-      const uE = (EE.top + EE.bottom) / 2;
-      let OE = EE.bottom;
-      for (let lE = 0; lE <= mE.length; lE++) {
-        const XE = OE - (EE.bottom - EE.top),
-          pE = mE.filter((mE => mE.left < EE.right && mE.right > EE.left && mE.top < OE + PE && mE.bottom > XE));
-        if (0 === pE.length) break;
-        const lE = pE.reduce(((EE, mE) => mE.top < EE.top ? mE : EE));
-        if (lE.top < uE && lE.bottom < EE.bottom) return 0;
-        OE = lE.top - PE
+    function lk(kk, mk, Gk) {
+      const Qk = (kk.top + kk.bottom) / 2;
+      let hk = kk.bottom;
+      for (let xk = 0; xk <= mk.length; xk++) {
+        const Gk = hk - (kk.bottom - kk.top),
+          ck = mk.filter((mk => mk.left < kk.right && mk.right > kk.left && mk.top < hk + gk && mk.bottom > Gk));
+        if (0 === ck.length) break;
+        const xk = ck.reduce(((kk, mk) => mk.top < kk.top ? mk : kk));
+        if (xk.top < Qk && xk.bottom < kk.bottom) return 0;
+        hk = xk.top - gk
       }
-      const pE = Math.ceil(EE.bottom - OE);
-      return EE.top - pE < XE ? 0 : pE
+      const ck = Math.ceil(kk.bottom - hk);
+      return kk.top - ck < Gk ? 0 : ck
     }
 
-    function JE(EE) {
-      const mE = EE.querySelector(".BottomMiddleElements"),
-        XE = mE ? Array.from(mE.querySelectorAll(AE)) : [];
-      if (0 === XE.length || EE.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-      const OE = Array.from(EE.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(uE.f).filter((EE => null !== EE));
-      for (const uE of XE) {
-        const EE = uE.getBoundingClientRect(),
-          mE = parseFloat(uE.style.getPropertyValue("--over-keys-lift")) || 0,
-          XE = EE.width > 0 ? oE({
-            left: EE.left,
-            top: EE.top + mE,
-            right: EE.right,
-            bottom: EE.bottom + mE
-          }, OE, 0) : 0;
-        XE !== mE && (0 === XE ? uE.style.removeProperty("--over-keys-lift") : uE.style.setProperty("--over-keys-lift", `${XE}px`))
+    function pk(kk) {
+      const mk = kk.querySelector(".BottomMiddleElements"),
+        Gk = mk ? Array.from(mk.querySelectorAll(Uk)) : [];
+      if (0 === Gk.length || kk.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const hk = Array.from(kk.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(Qk.g).filter((kk => null !== kk));
+      for (const Qk of Gk) {
+        const kk = Qk.getBoundingClientRect(),
+          mk = parseFloat(Qk.style.getPropertyValue("--over-keys-lift")) || 0,
+          Gk = kk.width > 0 ? lk({
+            left: kk.left,
+            top: kk.top + mk,
+            right: kk.right,
+            bottom: kk.bottom + mk
+          }, hk, 0) : 0;
+        Gk !== mk && (0 === Gk ? Qk.style.removeProperty("--over-keys-lift") : Qk.style.setProperty("--over-keys-lift", `${Gk}px`))
       }
     }
 
-    function TE(EE, mE) {
-      var XE;
-      const uE = null === (XE = EE.querySelector(":scope > .AuraBarWrapper")) || void 0 === XE ? void 0 : XE.getBoundingClientRect();
-      return (uE && uE.height > 0 ? uE.top : mE) - pE
+    function qk(kk, mk) {
+      var Gk;
+      const Qk = null === (Gk = kk.querySelector(":scope > .AuraBarWrapper")) || void 0 === Gk ? void 0 : Gk.getBoundingClientRect();
+      return (Qk && Qk.height > 0 ? Qk.top : mk) - ck
     }
-    const yE = ".BottomScreenMessage, [data-passing-over-row]";
+    const Ck = ".BottomScreenMessage, [data-passing-over-row]";
 
-    function bE(EE, mE, XE, uE, OE) {
-      const pE = EE => EE.map((EE => EE.getBoundingClientRect())),
-        lE = qE({
-          ...XE,
-          obstacles: pE(XE.obstacles.filter((EE => !EE.matches(yE))))
+    function Rk(kk, mk, Gk, Qk, hk) {
+      const ck = kk => kk.map((kk => kk.getBoundingClientRect())),
+        xk = dk({
+          ...Gk,
+          obstacles: ck(Gk.obstacles.filter((kk => !kk.matches(Ck))))
         }),
-        UE = mE.ownerDocument.defaultView,
-        DE = `${null===UE||void 0===UE?void 0:UE.innerWidth}x${null===UE||void 0===UE?void 0:UE.innerHeight}:${uE}:${Math.round(XE.rowTop)}`,
-        CE = EE.get(mE),
-        IE = (null === CE || void 0 === CE ? void 0 : CE.at) === DE ? (cE = CE.rise, LE = lE, null === cE ? LE : null === LE ? cE : Math.max(cE, LE)) : lE;
-      var cE, LE;
-      const ME = qE({
-        ...XE,
-        besideBottom: null === IE ? XE.besideBottom : XE.rowTop - IE,
-        obstacles: pE(XE.obstacles)
+        Hk = mk.ownerDocument.defaultView,
+        Jk = `${null===Hk||void 0===Hk?void 0:Hk.innerWidth}x${null===Hk||void 0===Hk?void 0:Hk.innerHeight}:${Qk}:${Math.round(Gk.rowTop)}`,
+        Zk = kk.get(mk),
+        jk = (null === Zk || void 0 === Zk ? void 0 : Zk.at) === Jk ? (Mk = Zk.rise, nk = xk, null === Mk ? nk : null === nk ? Mk : Math.max(Mk, nk)) : xk;
+      var Mk, nk;
+      const ek = dk({
+        ...Gk,
+        besideBottom: null === jk ? Gk.besideBottom : Gk.rowTop - jk,
+        obstacles: ck(Gk.obstacles)
       });
-      return OE && EE.set(mE, {
-        at: DE,
-        rise: IE
-      }), null !== ME && void 0 !== ME ? ME : IE
+      return hk && kk.set(mk, {
+        at: Jk,
+        rise: jk
+      }), null !== ek && void 0 !== ek ? ek : jk
     }
 
-    function HE(EE, mE, XE, uE) {
-      var OE;
-      return (null === mE || void 0 === mE ? void 0 : mE.shift) !== XE.shift && EE.style.setProperty(uE.shift, `${XE.shift}px`), (null === mE || void 0 === mE ? void 0 : mE.rise) !== XE.rise && hE(EE, uE.riseClass, uE.rise, XE.rise), (null !== (OE = null === mE || void 0 === mE ? void 0 : mE.shift) && void 0 !== OE ? OE : 0) !== XE.shift
+    function Pk(kk, mk, Gk, Qk) {
+      var hk;
+      return (null === mk || void 0 === mk ? void 0 : mk.shift) !== Gk.shift && kk.style.setProperty(Qk.shift, `${Gk.shift}px`), (null === mk || void 0 === mk ? void 0 : mk.rise) !== Gk.rise && Lk(kk, Qk.riseClass, Qk.rise, Gk.rise), (null !== (hk = null === mk || void 0 === mk ? void 0 : mk.shift) && void 0 !== hk ? hk : 0) !== Gk.shift
     }
 
-    function hE(EE, mE, XE, uE) {
-      EE.classList.toggle(mE, null !== uE), null === uE ? EE.style.removeProperty(XE) : EE.style.setProperty(XE, `${uE}px`)
+    function Lk(kk, mk, Gk, Qk) {
+      kk.classList.toggle(mk, null !== Qk), null === Qk ? kk.style.removeProperty(Gk) : kk.style.setProperty(Gk, `${Qk}px`)
     }
   },
-  12814: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => IE
+  13041: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => jk
     });
-    var uE = XE(12816),
-      OE = XE(4396),
-      pE = XE(1433),
-      lE = XE(12831);
-    const UE = new WeakMap,
-      DE = new WeakMap,
-      qE = new WeakMap,
-      CE = 1.9;
+    var Qk = Gk(13044),
+      hk = Gk(4408),
+      ck = Gk(1347),
+      xk = Gk(13056);
+    const Hk = new WeakMap,
+      Jk = new WeakMap,
+      dk = new WeakMap,
+      Zk = 1.9;
 
-    function IE(EE) {
-      cE(EE) && cE(EE)
+    function jk(kk) {
+      Mk(kk) && Mk(kk)
     }
 
-    function cE(EE) {
-      var mE, XE, IE;
-      const cE = EE.documentElement,
-        LE = cE.classList;
-      if (!LE.contains("TouchHotbar") || !LE.contains("TouchHotbarKeysAbove") || uE.o.some((EE => LE.contains(EE))) || !1 !== (null === (mE = EE.defaultView) || void 0 === mE || null === (XE = mE.matchMedia) || void 0 === XE ? void 0 : XE.call(mE, pE.e).matches)) return !1;
-      const ME = EE.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
-        eE = null === ME || void 0 === ME ? void 0 : ME.closest(".BottomMiddleElements"),
-        AE = null === ME || void 0 === ME ? void 0 : ME.parentElement,
-        PE = null === AE || void 0 === AE ? void 0 : AE.querySelector(".HotBarGameItemsContainer");
-      if (!ME || !eE || !AE || !PE || eE.classList.contains("TouchInventoryOpen") || ME.querySelector("[data-pressing]")) return !1;
-      const oE = function(EE, mE) {
-          const XE = EE.getBoundingClientRect();
-          if (0 === XE.width) return null;
-          const uE = [XE, ...Array.from(EE.children).filter((EE => {
-            const XE = (0, lE.f)(EE);
-            return null !== XE && !(0, lE.k)(mE, XE)
-          })).map((EE => (0, lE.e)(EE))).filter((EE => EE.width > 0))];
+    function Mk(kk) {
+      var mk, Gk, jk;
+      const Mk = kk.documentElement,
+        nk = Mk.classList;
+      if (!nk.contains("TouchHotbar") || !nk.contains("TouchHotbarKeysAbove") || Qk.l.some((kk => nk.contains(kk))) || !1 !== (null === (mk = kk.defaultView) || void 0 === mk || null === (Gk = mk.matchMedia) || void 0 === Gk ? void 0 : Gk.call(mk, ck.f).matches)) return !1;
+      const ek = kk.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
+        Xk = null === ek || void 0 === ek ? void 0 : ek.closest(".BottomMiddleElements"),
+        Uk = null === ek || void 0 === ek ? void 0 : ek.parentElement,
+        gk = null === Uk || void 0 === Uk ? void 0 : Uk.querySelector(".HotBarGameItemsContainer");
+      if (!ek || !Xk || !Uk || !gk || Xk.classList.contains("TouchInventoryOpen") || ek.querySelector("[data-pressing]")) return !1;
+      const lk = function(kk, mk) {
+          const Gk = kk.getBoundingClientRect();
+          if (0 === Gk.width) return null;
+          const Qk = [Gk, ...Array.from(kk.children).filter((kk => {
+            const Gk = (0, xk.f)(kk);
+            return null !== Gk && !(0, xk.l)(mk, Gk)
+          })).map((kk => (0, xk.c)(kk))).filter((kk => kk.width > 0))];
           return {
-            left: Math.min(...uE.map((EE => EE.left))),
-            top: Math.min(...uE.map((EE => EE.top))),
-            right: Math.max(...uE.map((EE => EE.right))),
-            bottom: Math.max(...uE.map((EE => EE.bottom)))
+            left: Math.min(...Qk.map((kk => kk.left))),
+            top: Math.min(...Qk.map((kk => kk.top))),
+            right: Math.max(...Qk.map((kk => kk.right))),
+            bottom: Math.max(...Qk.map((kk => kk.bottom)))
           }
-        }(ME, cE),
-        JE = DE.get(eE),
-        TE = {
+        }(ek, Mk),
+        pk = Jk.get(Xk),
+        qk = {
           shift: 0,
           rise: null
         };
-      let yE = 0;
-      if (oE) {
-        var bE;
-        const mE = PE.getBoundingClientRect(),
-          XE = oE.right - oE.left,
-          pE = oE.bottom - oE.top;
-        TE.shift = (0, uE.T)({
-          start: mE.left,
-          end: mE.right,
-          width: XE,
-          zoneRight: (0, uE.r)(EE)
+      let Ck = 0;
+      if (lk) {
+        var Rk;
+        const mk = gk.getBoundingClientRect(),
+          Gk = lk.right - lk.left,
+          ck = lk.bottom - lk.top;
+        qk.shift = (0, Qk.M)({
+          start: mk.left,
+          end: mk.right,
+          width: Gk,
+          zoneRight: (0, Qk.q)(kk)
         });
-        const DE = AE.getBoundingClientRect().top,
-          qE = (0, uE.p)(eE, DE),
-          IE = (0, uE.D)(eE).filter((EE => !EE.classList.contains("BottomScreenMessage"))),
-          LE = mE.left + TE.shift;
-        if (TE.rise = (0, uE.u)(UE, eE, {
-            left: LE,
-            right: LE + XE,
-            height: pE,
-            rowTop: DE,
-            besideBottom: qE,
-            obstacles: IE
-          }, `${Math.round(mE.left)}+${TE.shift}:${Math.round(XE)}x${Math.round(pE)}`, (null !== (bE = null === JE || void 0 === JE ? void 0 : JE.shift) && void 0 !== bE ? bE : 0) === TE.shift), (0, lE.k)(cE, "shop") || (0, lE.k)(cE, "bag")) {
-          const mE = CE * (0, OE.U)(EE),
-            XE = null !== TE.rise ? DE - TE.rise : DE - uE.h - (ME.classList.contains("NoAuraBar") ? 0 : mE);
-          yE = Math.round(DE - uE.h - mE - XE)
+        const Jk = Uk.getBoundingClientRect().top,
+          dk = (0, Qk.p)(Xk, Jk),
+          jk = (0, Qk.z)(Xk).filter((kk => !kk.classList.contains("BottomScreenMessage"))),
+          nk = mk.left + qk.shift;
+        if (qk.rise = (0, Qk.r)(Hk, Xk, {
+            left: nk,
+            right: nk + Gk,
+            height: ck,
+            rowTop: Jk,
+            besideBottom: dk,
+            obstacles: jk
+          }, `${Math.round(mk.left)}+${qk.shift}:${Math.round(Gk)}x${Math.round(ck)}`, (null !== (Rk = null === pk || void 0 === pk ? void 0 : pk.shift) && void 0 !== Rk ? Rk : 0) === qk.shift), (0, xk.l)(Mk, "shop") || (0, xk.l)(Mk, "bag")) {
+          const mk = Zk * (0, hk.I)(kk),
+            Gk = null !== qk.rise ? Jk - qk.rise : Jk - Qk.f - (ek.classList.contains("NoAuraBar") ? 0 : mk);
+          Ck = Math.round(Jk - Qk.f - mk - Gk)
         }
       }
-      return DE.set(eE, TE), (null !== (IE = qE.get(eE)) && void 0 !== IE ? IE : 0) !== yE && (0 === yE ? eE.style.removeProperty("--touch-keys-above-moved-drop") : eE.style.setProperty("--touch-keys-above-moved-drop", `${yE}px`), qE.set(eE, yE)), (0, uE.M)(eE, JE, TE, {
+      return Jk.set(Xk, qk), (null !== (jk = dk.get(Xk)) && void 0 !== jk ? jk : 0) !== Ck && (0 === Ck ? Xk.style.removeProperty("--touch-keys-above-moved-drop") : Xk.style.setProperty("--touch-keys-above-moved-drop", `${Ck}px`), dk.set(Xk, Ck)), (0, Qk.I)(Xk, pk, qk, {
         shift: "--touch-keys-above-shift",
         riseClass: "KeysAboveUp",
         rise: "--touch-keys-above-rise"
       })
     }
   },
-  12833: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => bE
+  13060: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => Rk
     });
-    var uE = XE(12787),
-      OE = XE(12824),
-      pE = XE(1433),
-      lE = XE(12816),
-      UE = XE(12831);
-    const DE = 6;
-    var qE = XE(12814);
-    const CE = 8,
-      IE = 10,
-      cE = 6.5;
+    var Qk = Gk(13012),
+      hk = Gk(13048),
+      ck = Gk(1347),
+      xk = Gk(13044),
+      Hk = Gk(13056);
+    const Jk = 6;
+    var dk = Gk(13041);
+    const Zk = 8,
+      jk = 10,
+      Mk = 6.5;
 
-    function LE(EE) {
-      var mE, XE, uE, pE;
-      const UE = EE.querySelector(".BottomMiddleElements"),
-        DE = null === UE || void 0 === UE || null === (mE = UE.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === mE ? void 0 : mE.getBoundingClientRect();
-      if (!UE || !DE || 0 === DE.width || UE.classList.contains("TouchInventoryOpen")) return;
-      const qE = null === (XE = UE.querySelector(":scope > .AuraBarWrapper")) || void 0 === XE ? void 0 : XE.getBoundingClientRect(),
-        LE = parseFloat(null !== (uE = null === (pE = EE.defaultView) || void 0 === pE ? void 0 : pE.getComputedStyle(EE.documentElement).fontSize) && void 0 !== uE ? uE : "") || 16,
-        ME = [...(0, lE.D)(UE), ...Array.from(UE.querySelectorAll(lE.k)), ...Array.from(UE.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((EE => EE.classList.contains("TouchInventoryKey") ? (0, OE.f)(EE) : EE.getBoundingClientRect())).filter((EE => null !== EE && EE.right > EE.left && EE.bottom > EE.top)),
-        eE = qE && qE.height > 0 ? null : function(EE) {
+    function nk(kk) {
+      var mk, Gk, Qk, ck;
+      const Hk = kk.querySelector(".BottomMiddleElements"),
+        Jk = null === Hk || void 0 === Hk || null === (mk = Hk.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === mk ? void 0 : mk.getBoundingClientRect();
+      if (!Hk || !Jk || 0 === Jk.width || Hk.classList.contains("TouchInventoryOpen")) return;
+      const dk = null === (Gk = Hk.querySelector(":scope > .AuraBarWrapper")) || void 0 === Gk ? void 0 : Gk.getBoundingClientRect(),
+        nk = parseFloat(null !== (Qk = null === (ck = kk.defaultView) || void 0 === ck ? void 0 : ck.getComputedStyle(kk.documentElement).fontSize) && void 0 !== Qk ? Qk : "") || 16,
+        ek = [...(0, xk.z)(Hk), ...Array.from(Hk.querySelectorAll(xk.h)), ...Array.from(Hk.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((kk => kk.classList.contains("TouchInventoryKey") ? (0, hk.g)(kk) : kk.getBoundingClientRect())).filter((kk => null !== kk && kk.right > kk.left && kk.bottom > kk.top)),
+        Xk = dk && dk.height > 0 ? null : function(kk) {
           let {
-            slotsLeft: mE,
-            slotsRight: XE,
-            slotsTop: uE,
-            reach: OE,
-            minRoom: pE,
-            boxes: lE
-          } = EE, UE = XE + CE;
-          for (const qE of lE) qE.left < XE && qE.right > mE && qE.top < uE && qE.bottom > uE - OE && (UE = Math.min(UE, qE.left));
-          const DE = Math.floor(UE - CE - mE);
-          return DE >= pE ? DE : null
+            slotsLeft: mk,
+            slotsRight: Gk,
+            slotsTop: Qk,
+            reach: hk,
+            minRoom: ck,
+            boxes: xk
+          } = kk, Hk = Gk + Zk;
+          for (const dk of xk) dk.left < Gk && dk.right > mk && dk.top < Qk && dk.bottom > Qk - hk && (Hk = Math.min(Hk, dk.left));
+          const Jk = Math.floor(Hk - Zk - mk);
+          return Jk >= ck ? Jk : null
         }({
-          slotsLeft: DE.left,
-          slotsRight: DE.right,
-          slotsTop: DE.top,
-          reach: cE * LE,
-          minRoom: IE * LE,
-          boxes: ME
+          slotsLeft: Jk.left,
+          slotsRight: Jk.right,
+          slotsTop: Jk.top,
+          reach: Mk * nk,
+          minRoom: jk * nk,
+          boxes: ek
         }),
-        AE = null === eE ? "" : `${eE}px`;
-      UE.style.getPropertyValue("--selected-name-room") !== AE && (0, lE.Q)(UE, "NameOverSlots", "--selected-name-room", eE)
+        Uk = null === Xk ? "" : `${Xk}px`;
+      Hk.style.getPropertyValue("--selected-name-room") !== Uk && (0, xk.J)(Hk, "NameOverSlots", "--selected-name-room", Xk)
     }
-    var ME = XE(12839);
+    var ek = Gk(13062);
 
-    function eE(EE) {
-      var mE, XE, uE, OE;
-      let pE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mE => (0, lE.J)({
-        ...EE,
-        ...mE
+    function Xk(kk) {
+      var mk, Gk, Qk, hk;
+      let ck = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mk => (0, xk.B)({
+        ...kk,
+        ...mk
       });
-      if (EE.shopMoved) return {
+      if (kk.shopMoved) return {
         overSlots: !0,
-        shift: (0, lE.T)({
-          start: EE.slotsLeft,
-          end: EE.slotsRight,
-          width: EE.width,
-          zoneRight: EE.zoneRight
+        shift: (0, xk.M)({
+          start: kk.slotsLeft,
+          end: kk.slotsRight,
+          width: kk.width,
+          zoneRight: kk.zoneRight
         }),
         rise: null
       };
-      const UE = null !== (mE = EE.endLift) && void 0 !== mE ? mE : 0,
-        DE = Math.min(null !== (XE = EE.roomWidth) && void 0 !== XE ? XE : EE.width, EE.width),
-        qE = Math.min(null !== (uE = EE.roomHeight) && void 0 !== uE ? uE : EE.height, EE.height),
-        CE = UE > 0 || DE !== EE.width || qE !== EE.height,
-        IE = {
-          left: EE.endRight - DE,
-          right: EE.endRight,
-          height: qE,
-          besideBottom: EE.endBottom,
-          judge: CE
+      const Hk = null !== (mk = kk.endLift) && void 0 !== mk ? mk : 0,
+        Jk = Math.min(null !== (Gk = kk.roomWidth) && void 0 !== Gk ? Gk : kk.width, kk.width),
+        dk = Math.min(null !== (Qk = kk.roomHeight) && void 0 !== Qk ? Qk : kk.height, kk.height),
+        Zk = Hk > 0 || Jk !== kk.width || dk !== kk.height,
+        jk = {
+          left: kk.endRight - Jk,
+          right: kk.endRight,
+          height: dk,
+          besideBottom: kk.endBottom,
+          judge: Zk
         },
-        cE = function(EE, mE, XE, uE) {
-          const OE = lE.d;
-          return oE(EE, mE, XE, uE, EE.touchKeys, OE, (EE => ({
-            left: mE.left - OE,
-            top: EE - mE.height - OE,
-            right: mE.right + OE,
-            bottom: EE + OE
+        Mk = function(kk, mk, Gk, Qk) {
+          const hk = xk.b;
+          return lk(kk, mk, Gk, Qk, kk.touchKeys, hk, (kk => ({
+            left: mk.left - hk,
+            top: kk - mk.height - hk,
+            right: mk.right + hk,
+            bottom: kk + hk
           })))
-        }(EE, IE, pE(IE), pE);
-      if (!CE) return {
+        }(kk, jk, ck(jk), ck);
+      if (!Zk) return {
         overSlots: !1,
         shift: 0,
-        rise: AE(EE, PE(EE, IE, cE, pE))
+        rise: Uk(kk, gk(kk, jk, Mk, ck))
       };
-      const LE = EE.endBottom - UE,
-        ME = null === cE ? LE : Math.min(LE, EE.rowTop - cE),
-        eE = {
-          left: EE.endRight - EE.width,
-          right: EE.endRight,
-          height: EE.height,
-          besideBottom: ME
+      const nk = kk.endBottom - Hk,
+        ek = null === Mk ? nk : Math.min(nk, kk.rowTop - Mk),
+        Xk = {
+          left: kk.endRight - kk.width,
+          right: kk.endRight,
+          height: kk.height,
+          besideBottom: ek
         },
-        JE = ME === LE ? pE(eE) : null !== (OE = pE(eE)) && void 0 !== OE ? OE : Math.ceil(EE.rowTop - ME);
+        pk = ek === nk ? ck(Xk) : null !== (hk = ck(Xk)) && void 0 !== hk ? hk : Math.ceil(kk.rowTop - ek);
       return {
         overSlots: !1,
         shift: 0,
-        rise: AE(EE, PE(EE, eE, JE, pE))
+        rise: Uk(kk, gk(kk, Xk, pk, ck))
       }
     }
 
-    function AE(EE, mE) {
-      return null === mE ? null : Math.min(mE, Math.max(0, Math.floor(EE.rowTop - EE.height)))
+    function Uk(kk, mk) {
+      return null === mk ? null : Math.min(mk, Math.max(0, Math.floor(kk.rowTop - kk.height)))
     }
 
-    function PE(EE, mE, XE, uE) {
-      var OE;
-      const pE = mE.right - Math.max(EE.width, JE);
-      return oE(EE, mE, XE, uE, null !== (OE = EE.keyFaces) && void 0 !== OE ? OE : [], lE.h, (XE => ({
-        left: pE,
-        top: XE - Math.max(EE.height, JE),
-        right: mE.right,
-        bottom: XE
+    function gk(kk, mk, Gk, Qk) {
+      var hk;
+      const ck = mk.right - Math.max(kk.width, pk);
+      return lk(kk, mk, Gk, Qk, null !== (hk = kk.keyFaces) && void 0 !== hk ? hk : [], xk.f, (Gk => ({
+        left: ck,
+        top: Gk - Math.max(kk.height, pk),
+        right: mk.right,
+        bottom: Gk
       })))
     }
 
-    function oE(EE, mE, XE, uE, OE, pE, UE) {
-      return (0, lE.L)(XE, OE, (XE => UE(null === XE ? mE.besideBottom : EE.rowTop - XE)), (XE => {
-        var OE;
-        const lE = XE - pE;
-        return null !== (OE = uE({
-          ...mE,
-          besideBottom: lE,
+    function lk(kk, mk, Gk, Qk, hk, ck, Hk) {
+      return (0, xk.F)(Gk, hk, (Gk => Hk(null === Gk ? mk.besideBottom : kk.rowTop - Gk)), (Gk => {
+        var hk;
+        const xk = Gk - ck;
+        return null !== (hk = Qk({
+          ...mk,
+          besideBottom: xk,
           judge: !0
-        })) && void 0 !== OE ? OE : Math.ceil(EE.rowTop - lE)
+        })) && void 0 !== hk ? hk : Math.ceil(kk.rowTop - xk)
       }))
     }
-    const JE = 36,
-      TE = new WeakMap,
-      yE = new WeakMap;
+    const pk = 36,
+      qk = new WeakMap,
+      Ck = new WeakMap;
 
-    function bE(EE) {
+    function Rk(kk) {
       let {
-        inGame: mE = !0
+        inGame: mk = !0
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      HE(EE) && HE(EE), (0, qE.d)(EE), (0, ME.q)(EE), mE && (0, UE.g)(EE), (0, lE.z)(EE), LE(EE)
+      Pk(kk) && Pk(kk), (0, dk.b)(kk), (0, ek.n)(kk), mk && (0, Hk.j)(kk), (0, xk.y)(kk), nk(kk)
     }
 
-    function HE(EE) {
-      var mE, XE;
-      const OE = EE.documentElement.classList,
-        qE = (0, UE.k)(EE.documentElement, "shop"),
-        CE = EE.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        IE = null === CE || void 0 === CE ? void 0 : CE.parentElement,
-        cE = null === CE || void 0 === CE ? void 0 : CE.closest(".BottomMiddleElements"),
-        LE = null === cE || void 0 === cE ? void 0 : cE.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
-      if (!CE || !IE || !cE || !LE || cE.classList.contains("TouchInventoryOpen")) return !1;
-      const ME = TE.get(cE);
-      if (function(EE, mE) {
-          var XE;
-          return !(!EE.contains("TouchHotbar") || !EE.contains("TouchHotbarBagOnly")) && (lE.o.some((mE => EE.contains(mE))) || EE.contains("HudMove-shop") && !0 === (null === mE || void 0 === mE || null === (XE = mE.matchMedia) || void 0 === XE ? void 0 : XE.call(mE, pE.e).matches))
-        }(OE, EE.defaultView)) return hE(cE, ME, {
+    function Pk(kk) {
+      var mk, Gk;
+      const hk = kk.documentElement.classList,
+        dk = (0, Hk.l)(kk.documentElement, "shop"),
+        Zk = kk.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        jk = null === Zk || void 0 === Zk ? void 0 : Zk.parentElement,
+        Mk = null === Zk || void 0 === Zk ? void 0 : Zk.closest(".BottomMiddleElements"),
+        nk = null === Mk || void 0 === Mk ? void 0 : Mk.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
+      if (!Zk || !jk || !Mk || !nk || Mk.classList.contains("TouchInventoryOpen")) return !1;
+      const ek = qk.get(Mk);
+      if (function(kk, mk) {
+          var Gk;
+          return !(!kk.contains("TouchHotbar") || !kk.contains("TouchHotbarBagOnly")) && (xk.l.some((mk => kk.contains(mk))) || kk.contains("HudMove-shop") && !0 === (null === mk || void 0 === mk || null === (Gk = mk.matchMedia) || void 0 === Gk ? void 0 : Gk.call(mk, ck.f).matches))
+        }(hk, kk.defaultView)) return Lk(Mk, ek, {
         shift: 0,
         rise: null,
         overSlots: !1
       });
-      if (!(0, lE.y)(OE) || qE && (null === (mE = EE.defaultView) || void 0 === mE || null === (XE = mE.matchMedia) || void 0 === XE || !XE.call(mE, pE.c).matches)) return !1;
-      const AE = CE.getBoundingClientRect(),
-        PE = function(EE) {
-          const mE = EE.querySelector(".BagKey"),
-            XE = mE.offsetHeight;
-          if (0 === XE) return null;
-          const uE = EE.getBoundingClientRect(),
-            OE = Math.max(0, mE.getBoundingClientRect().height - XE);
+      if (!(0, xk.v)(hk) || dk && (null === (mk = kk.defaultView) || void 0 === mk || null === (Gk = mk.matchMedia) || void 0 === Gk || !Gk.call(mk, ck.b).matches)) return !1;
+      const Uk = Zk.getBoundingClientRect(),
+        gk = function(kk) {
+          const mk = kk.querySelector(".BagKey"),
+            Gk = mk.offsetHeight;
+          if (0 === Gk) return null;
+          const Qk = kk.getBoundingClientRect(),
+            hk = Math.max(0, mk.getBoundingClientRect().height - Gk);
           return {
-            right: uE.right,
-            bottom: uE.bottom - XE - DE,
-            lift: OE
+            right: Qk.right,
+            bottom: Qk.bottom - Gk - Jk,
+            lift: hk
           }
-        }(IE);
-      if (0 === AE.width || null === PE) return !1;
-      const oE = LE.getBoundingClientRect(),
-        JE = IE.getBoundingClientRect().top,
-        bE = (0, lE.D)(cE),
-        HE = eE({
-          slotsLeft: oE.left,
-          slotsRight: oE.right,
-          width: AE.width,
-          height: AE.height,
-          roomWidth: CE.offsetWidth || AE.width,
-          roomHeight: CE.offsetHeight || AE.height,
-          zoneRight: (0, lE.r)(EE),
-          rowTop: JE,
+        }(jk);
+      if (0 === Uk.width || null === gk) return !1;
+      const lk = nk.getBoundingClientRect(),
+        pk = jk.getBoundingClientRect().top,
+        Rk = (0, xk.z)(Mk),
+        Pk = Xk({
+          slotsLeft: lk.left,
+          slotsRight: lk.right,
+          width: Uk.width,
+          height: Uk.height,
+          roomWidth: Zk.offsetWidth || Uk.width,
+          roomHeight: Zk.offsetHeight || Uk.height,
+          zoneRight: (0, xk.q)(kk),
+          rowTop: pk,
           obstacles: [],
-          endRight: PE.right,
-          endBottom: PE.bottom,
-          endLift: PE.lift,
-          touchKeys: (0, uE.u)(EE.querySelectorAll(zE)),
-          keyFaces: jE(EE),
-          shopMoved: qE
-        }, (EE => {
-          var mE, XE;
-          return (0, lE.u)(yE, cE, {
-            ...EE,
-            rowTop: JE,
-            obstacles: bE
-          }, `end ${Math.round(PE.bottom-EE.besideBottom)}:${Math.round(EE.right-EE.left)}x${Math.round(EE.height)}`, !(null !== (mE = EE.judge) && void 0 !== mE && mE) && !(null !== (XE = null === ME || void 0 === ME ? void 0 : ME.overSlots) && void 0 !== XE && XE))
+          endRight: gk.right,
+          endBottom: gk.bottom,
+          endLift: gk.lift,
+          touchKeys: (0, Qk.v)(kk.querySelectorAll(Ik)),
+          keyFaces: ik(kk),
+          shopMoved: dk
+        }, (kk => {
+          var mk, Gk;
+          return (0, xk.r)(Ck, Mk, {
+            ...kk,
+            rowTop: pk,
+            obstacles: Rk
+          }, `end ${Math.round(gk.bottom-kk.besideBottom)}:${Math.round(kk.right-kk.left)}x${Math.round(kk.height)}`, !(null !== (mk = kk.judge) && void 0 !== mk && mk) && !(null !== (Gk = null === ek || void 0 === ek ? void 0 : ek.overSlots) && void 0 !== Gk && Gk))
         }));
-      return hE(cE, ME, HE)
+      return Lk(Mk, ek, Pk)
     }
 
-    function hE(EE, mE, XE) {
-      var uE;
-      TE.set(EE, XE), (null === mE || void 0 === mE ? void 0 : mE.overSlots) !== XE.overSlots && EE.classList.toggle("ShopOverSlots", XE.overSlots);
-      return (0, lE.M)(EE, mE, XE, {
+    function Lk(kk, mk, Gk) {
+      var Qk;
+      qk.set(kk, Gk), (null === mk || void 0 === mk ? void 0 : mk.overSlots) !== Gk.overSlots && kk.classList.toggle("ShopOverSlots", Gk.overSlots);
+      return (0, xk.I)(kk, mk, Gk, {
         shift: "--touch-shop-above-shift",
         riseClass: "ShopAboveUp",
         rise: "--touch-shop-above-rise"
-      }) || (null !== (uE = null === mE || void 0 === mE ? void 0 : mE.overSlots) && void 0 !== uE && uE) !== XE.overSlots
+      }) || (null !== (Qk = null === mk || void 0 === mk ? void 0 : mk.overSlots) && void 0 !== Qk && Qk) !== Gk.overSlots
     }
 
-    function jE(EE) {
-      return Array.from(EE.querySelectorAll(zE)).flatMap((EE => {
-        const mE = EE.firstElementChild ? (0, OE.e)(EE) : null;
-        return mE && mE.right > mE.left && mE.bottom > mE.top ? [mE] : []
+    function ik(kk) {
+      return Array.from(kk.querySelectorAll(Ik)).flatMap((kk => {
+        const mk = kk.firstElementChild ? (0, hk.e)(kk) : null;
+        return mk && mk.right > mk.left && mk.bottom > mk.top ? [mk] : []
       }))
     }
-    const zE = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)"
+    const Ik = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)"
   },
-  12839: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => oE,
-      i: () => JE,
-      m: () => eE,
-      n: () => AE,
-      q: () => yE,
-      r: () => TE
+  13062: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => lk,
+      f: () => pk,
+      j: () => Xk,
+      k: () => Uk,
+      n: () => Ck,
+      q: () => qk
     });
-    var uE = XE(12787),
-      OE = XE(12816),
-      pE = XE(12831),
-      lE = XE(1433),
-      UE = XE(6910),
-      DE = XE(7681);
-    const qE = 36;
+    var Qk = Gk(13012),
+      hk = Gk(13044),
+      ck = Gk(13056),
+      xk = Gk(1347),
+      Hk = Gk(6853),
+      Jk = Gk(7614);
+    const dk = 36;
 
-    function CE(EE) {
+    function Zk(kk) {
       return {
-        box: EE,
-        gap: DE.d.minGap
+        box: kk,
+        gap: Jk.c.minGap
       }
     }
-    const IE = new WeakMap,
-      cE = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
+    const jk = new WeakMap,
+      Mk = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
 
-    function LE(EE, mE) {
-      var XE;
-      const uE = `${mE.x},${mE.y}`;
-      if ((null !== (XE = IE.get(EE)) && void 0 !== XE ? XE : "0,0") !== uE) {
-        IE.set(EE, uE);
-        for (const [XE, OE] of [
-            [cE[0], 0 === mE.x ? "" : `${mE.x}px`],
-            [cE[1], 0 === mE.y ? "" : `${mE.y}px`],
-            [cE[2], "0,0" === uE ? "" : "1"]
-          ]) "" === OE ? EE.style.removeProperty(XE) : EE.style.setProperty(XE, OE)
+    function nk(kk, mk) {
+      var Gk;
+      const Qk = `${mk.x},${mk.y}`;
+      if ((null !== (Gk = jk.get(kk)) && void 0 !== Gk ? Gk : "0,0") !== Qk) {
+        jk.set(kk, Qk);
+        for (const [Gk, hk] of [
+            [Mk[0], 0 === mk.x ? "" : `${mk.x}px`],
+            [Mk[1], 0 === mk.y ? "" : `${mk.y}px`],
+            [Mk[2], "0,0" === Qk ? "" : "1"]
+          ]) "" === hk ? kk.style.removeProperty(Gk) : kk.style.setProperty(Gk, hk)
       }
     }
-    const ME = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", "),
-      eE = ".LeftCentre",
-      AE = `${eE} .CustomIcon`,
-      PE = ".ChatIconWrapper:not(.HudPreviewGhost), .QuickChatIconWrapper:not(.HudPreviewGhost)",
-      oE = ".InGameHeaderAndChat",
-      JE = `${oE} > .Chat`;
+    const ek = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", "),
+      Xk = ".LeftCentre",
+      Uk = `${Xk} .CustomIcon`,
+      gk = ".ChatIconWrapper:not(.HudPreviewGhost), .QuickChatIconWrapper:not(.HudPreviewGhost)",
+      lk = ".InGameHeaderAndChat",
+      pk = `${lk} > .Chat`;
 
-    function TE(EE) {
+    function qk(kk) {
       const {
-        classList: mE,
-        style: XE
-      } = EE, uE = mE.contains("Resting") || mE.contains("AutorunHome");
-      return [mE.contains("Resting"), uE, XE.display, XE.width, uE ? XE.transform : "" !== XE.transform].join("|")
+        classList: mk,
+        style: Gk
+      } = kk, Qk = mk.contains("Resting") || mk.contains("AutorunHome");
+      return [mk.contains("Resting"), Qk, Gk.display, Gk.width, Qk ? Gk.transform : "" !== Gk.transform].join("|")
     }
 
-    function yE(EE) {
-      var mE;
-      const XE = EE.documentElement.classList,
-        DE = EE.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        IE = null === DE || void 0 === DE ? void 0 : DE.closest(".BottomMiddleElements"),
-        cE = null !== IE && void 0 !== IE ? IE : EE.querySelector(".BottomMiddleElements"),
-        eE = EE.defaultView,
-        oE = (0, pE.k)(EE.documentElement, "shop"),
-        JE = (0, OE.y)(XE) && !oE;
-      if (!DE || !IE || !eE || !XE.contains("TouchHotbar") || oE || !JE && (!XE.contains("TouchHotbarKeysAbove") || !0 !== (null === (mE = eE.matchMedia) || void 0 === mE ? void 0 : mE.call(eE, lE.e).matches)) || "hidden" === getComputedStyle(DE).visibility) return void(cE && LE(cE, {
+    function Ck(kk) {
+      var mk;
+      const Gk = kk.documentElement.classList,
+        Jk = kk.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        jk = null === Jk || void 0 === Jk ? void 0 : Jk.closest(".BottomMiddleElements"),
+        Mk = null !== jk && void 0 !== jk ? jk : kk.querySelector(".BottomMiddleElements"),
+        Xk = kk.defaultView,
+        lk = (0, ck.l)(kk.documentElement, "shop"),
+        pk = (0, hk.v)(Gk) && !lk;
+      if (!Jk || !jk || !Xk || !Gk.contains("TouchHotbar") || lk || !pk && (!Gk.contains("TouchHotbarKeysAbove") || !0 !== (null === (mk = Xk.matchMedia) || void 0 === mk ? void 0 : mk.call(Xk, xk.f).matches)) || "hidden" === getComputedStyle(Jk).visibility) return void(Mk && nk(Mk, {
         x: 0,
         y: 0
       }));
-      if (DE.closest(".InventoryOpen") || EE.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-      const TE = function(EE, mE) {
-        const XE = EE.querySelector(".JoystickZone .Joystick"),
-          OE = null === XE || void 0 === XE ? void 0 : XE.closest(".JoystickZone");
-        if (!XE || !OE) return null;
-        const pE = XE.classList.contains("Resting"),
-          lE = pE && EE.documentElement.classList.contains(UE.e),
-          DE = function(EE) {
+      if (Jk.closest(".InventoryOpen") || kk.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const qk = function(kk, mk) {
+        const Gk = kk.querySelector(".JoystickZone .Joystick"),
+          hk = null === Gk || void 0 === Gk ? void 0 : Gk.closest(".JoystickZone");
+        if (!Gk || !hk) return null;
+        const ck = Gk.classList.contains("Resting"),
+          xk = ck && kk.documentElement.classList.contains(Hk.b),
+          Jk = function(kk) {
             let {
-              resting: mE,
-              shown: XE,
-              placed: uE
-            } = EE;
-            return mE ? XE ? "drawn" : "none" : XE ? uE ? "hold" : "drawn" : "placeholder"
+              resting: mk,
+              shown: Gk,
+              placed: Qk
+            } = kk;
+            return mk ? Gk ? "drawn" : "none" : Gk ? Qk ? "hold" : "drawn" : "placeholder"
           }({
-            resting: pE || XE.classList.contains("AutorunHome"),
-            shown: !lE && "none" !== mE.getComputedStyle(XE).display,
-            placed: "" !== XE.style.transform
+            resting: ck || Gk.classList.contains("AutorunHome"),
+            shown: !xk && "none" !== mk.getComputedStyle(Gk).display,
+            placed: "" !== Gk.style.transform
           });
-        if ("hold" === DE || "none" === DE) return "hold" === DE ? "hold" : null;
-        const qE = OE.getBoundingClientRect();
-        if (0 === qE.width || 0 === qE.height) return null;
-        const CE = "drawn" === DE && (pE || XE.classList.contains("AutorunHome")) ? function(EE, mE) {
-          const XE = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(EE.style.transform),
-            uE = parseFloat(EE.style.width);
-          if (!XE || !(uE > 0)) return null;
-          const OE = mE.left + Number(XE[1]),
-            pE = mE.top + Number(XE[2]);
+        if ("hold" === Jk || "none" === Jk) return "hold" === Jk ? "hold" : null;
+        const dk = hk.getBoundingClientRect();
+        if (0 === dk.width || 0 === dk.height) return null;
+        const Zk = "drawn" === Jk && (ck || Gk.classList.contains("AutorunHome")) ? function(kk, mk) {
+          const Gk = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(kk.style.transform),
+            Qk = parseFloat(kk.style.width);
+          if (!Gk || !(Qk > 0)) return null;
+          const hk = mk.left + Number(Gk[1]),
+            ck = mk.top + Number(Gk[2]);
           return {
-            left: OE,
-            top: pE,
-            right: OE + uE,
-            bottom: pE + uE
+            left: hk,
+            top: ck,
+            right: hk + Qk,
+            bottom: ck + Qk
           }
-        }(XE, qE) : null;
-        if (CE) return CE;
-        if ("drawn" === DE) {
-          var IE;
-          const EE = (null !== (IE = XE.querySelector(".JoystickBase")) && void 0 !== IE ? IE : XE).getBoundingClientRect();
-          return EE.width > 0 ? (0, uE.j)(EE) : null
+        }(Gk, dk) : null;
+        if (Zk) return Zk;
+        if ("drawn" === Jk) {
+          var jk;
+          const kk = (null !== (jk = Gk.querySelector(".JoystickBase")) && void 0 !== jk ? jk : Gk).getBoundingClientRect();
+          return kk.width > 0 ? (0, Qk.h)(kk) : null
         }
-        const cE = parseFloat(XE.style.width);
-        if (!(cE > 0)) return null;
-        const LE = qE.left + .15 * mE.innerWidth,
-          ME = qE.top + .5 * mE.innerHeight;
+        const Mk = parseFloat(Gk.style.width);
+        if (!(Mk > 0)) return null;
+        const nk = dk.left + .15 * mk.innerWidth,
+          ek = dk.top + .5 * mk.innerHeight;
         return {
-          left: LE,
-          top: ME,
-          right: LE + cE,
-          bottom: ME + cE
+          left: nk,
+          top: ek,
+          right: nk + Mk,
+          bottom: ek + Mk
         }
-      }(EE, eE);
-      if ("hold" === TE) return;
-      LE(IE, {
+      }(kk, Xk);
+      if ("hold" === qk) return;
+      nk(jk, {
         x: 0,
         y: 0
       });
-      const yE = (0, pE.e)(DE);
-      if (0 === yE.width) return;
-      const bE = {
-          left: Math.min(yE.left, yE.right - qE),
-          top: Math.min(yE.top, yE.bottom - qE),
-          right: yE.right,
-          bottom: yE.bottom
+      const Ck = (0, ck.c)(Jk);
+      if (0 === Ck.width) return;
+      const Rk = {
+          left: Math.min(Ck.left, Ck.right - dk),
+          top: Math.min(Ck.top, Ck.bottom - dk),
+          right: Ck.right,
+          bottom: Ck.bottom
         },
-        HE = EE.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
-        hE = HE && "hidden" !== getComputedStyle(HE).visibility ? (0, pE.e)(HE) : null,
-        jE = hE && hE.width > 0 && hE.height > 0 ? [{
-          left: hE.left,
-          top: Math.min(hE.top, hE.bottom - qE),
-          right: Math.max(hE.right, hE.left + qE),
-          bottom: hE.bottom
+        Pk = kk.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
+        Lk = Pk && "hidden" !== getComputedStyle(Pk).visibility ? (0, ck.c)(Pk) : null,
+        ik = Lk && Lk.width > 0 && Lk.height > 0 ? [{
+          left: Lk.left,
+          top: Math.min(Lk.top, Lk.bottom - dk),
+          right: Math.max(Lk.right, Lk.left + dk),
+          bottom: Lk.bottom
         }] : [],
-        zE = JE ? (0, OE.D)(IE) : [],
-        QE = (0, uE.u)([...EE.querySelectorAll(ME), ...zE]),
-        SE = {
+        Ik = pk ? (0, hk.z)(jk) : [],
+        Tk = (0, Qk.v)([...kk.querySelectorAll(ek), ...Ik]),
+        vk = {
           left: 0,
           top: 0,
-          right: eE.innerWidth,
-          bottom: eE.innerHeight
+          right: Xk.innerWidth,
+          bottom: Xk.innerHeight
         };
-      if (JE) return void LE(IE, function(EE, mE, XE, pE) {
-        if (!mE || !(0, uE.n)(EE, (0, uE.w)(mE, OE.d), 0)) return {
+      if (pk) return void nk(jk, function(kk, mk, Gk, ck) {
+        if (!mk || !(0, Qk.n)(kk, (0, Qk.y)(mk, hk.b), 0)) return {
           x: 0,
           y: 0
         };
-        const lE = (0, OE.L)(Math.floor(mE.top - OE.d - EE.bottom), pE, (mE => ({
-          left: EE.left,
-          top: EE.top + mE,
-          right: EE.right,
-          bottom: EE.bottom + mE
-        })), (mE => Math.floor(mE - OE.d - EE.bottom)));
-        return EE.top + lE >= XE.top ? {
+        const xk = (0, hk.F)(Math.floor(mk.top - hk.b - kk.bottom), ck, (mk => ({
+          left: kk.left,
+          top: kk.top + mk,
+          right: kk.right,
+          bottom: kk.bottom + mk
+        })), (mk => Math.floor(mk - hk.b - kk.bottom)));
+        return kk.top + xk >= Gk.top ? {
           x: 0,
-          y: lE
+          y: xk
         } : {
           x: 0,
           y: 0
         }
-      }(bE, TE, SE, jE.concat(QE)));
-      var iE;
-      LE(IE, function(EE, mE, XE, OE, pE) {
-        var lE, UE, DE;
-        const qE = mE.map((EE => {
+      }(Rk, qk, vk, ik.concat(Tk)));
+      var Sk;
+      nk(jk, function(kk, mk, Gk, hk, ck) {
+        var xk, Hk, Jk;
+        const dk = mk.map((kk => {
             let {
-              box: mE,
-              gap: XE
-            } = EE;
-            return (0, uE.w)(mE, XE)
+              box: mk,
+              gap: Gk
+            } = kk;
+            return (0, Qk.y)(mk, Gk)
           })),
-          CE = mE => ({
-            left: EE.left + mE.x,
-            top: EE.top + mE.y,
-            right: EE.right + mE.x,
-            bottom: EE.bottom + mE.y
+          Zk = mk => ({
+            left: kk.left + mk.x,
+            top: kk.top + mk.y,
+            right: kk.right + mk.x,
+            bottom: kk.bottom + mk.y
           }),
-          IE = (EE, mE) => !EE.some((EE => (0, uE.n)(CE(mE), EE, 0)));
-        if (IE(qE, {
+          jk = (kk, mk) => !kk.some((kk => (0, Qk.n)(Zk(mk), kk, 0)));
+        if (jk(dk, {
             x: 0,
             y: 0
           })) return {
           x: 0,
           y: 0
         };
-        const cE = qE.flatMap((mE => [{
+        const Mk = dk.flatMap((mk => [{
             x: 0,
-            y: mE.top - EE.bottom
+            y: mk.top - kk.bottom
           }, {
             x: 0,
-            y: mE.bottom - EE.top
+            y: mk.bottom - kk.top
           }, {
-            x: mE.left - EE.right,
+            x: mk.left - kk.right,
             y: 0
           }, {
-            x: mE.right - EE.left,
+            x: mk.right - kk.left,
             y: 0
-          }])).sort(((EE, mE) => Math.abs(EE.x) + Math.abs(EE.y) - (Math.abs(mE.x) + Math.abs(mE.y)))),
-          LE = EE => {
-            const mE = CE(EE);
-            return mE.left >= XE.left && mE.top >= XE.top && mE.right <= XE.right && mE.bottom <= XE.bottom
+          }])).sort(((kk, mk) => Math.abs(kk.x) + Math.abs(kk.y) - (Math.abs(mk.x) + Math.abs(mk.y)))),
+          nk = kk => {
+            const mk = Zk(kk);
+            return mk.left >= Gk.left && mk.top >= Gk.top && mk.right <= Gk.right && mk.bottom <= Gk.bottom
           },
-          ME = null !== (lE = null !== (UE = null !== (DE = cE.find((EE => IE(qE, EE) && LE(EE) && IE(OE, EE) && IE(pE, EE)))) && void 0 !== DE ? DE : cE.find((EE => IE(qE, EE) && LE(EE) && IE(OE, EE)))) && void 0 !== UE ? UE : cE.find(LE)) && void 0 !== lE ? lE : cE[0];
+          ek = null !== (xk = null !== (Hk = null !== (Jk = Mk.find((kk => jk(dk, kk) && nk(kk) && jk(hk, kk) && jk(ck, kk)))) && void 0 !== Jk ? Jk : Mk.find((kk => jk(dk, kk) && nk(kk) && jk(hk, kk)))) && void 0 !== Hk ? Hk : Mk.find(nk)) && void 0 !== xk ? xk : Mk[0];
         return {
-          x: Math.round(ME.x),
-          y: Math.round(ME.y)
+          x: Math.round(ek.x),
+          y: Math.round(ek.y)
         }
-      }(bE, (TE ? [(iE = TE, {
-        box: iE,
-        gap: OE.d
-      })] : []).concat((0, uE.u)(EE.querySelectorAll(AE)).map(CE)), SE, jE, QE.concat((0, uE.u)(EE.querySelectorAll(PE)))))
+      }(Rk, (qk ? [(Sk = qk, {
+        box: Sk,
+        gap: hk.b
+      })] : []).concat((0, Qk.v)(kk.querySelectorAll(Uk)).map(Zk)), vk, ik, Tk.concat((0, Qk.v)(kk.querySelectorAll(gk)))))
     }
   },
-  12841: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => CE,
-      e: () => IE
+  13068: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => Zk,
+      h: () => jk
     });
-    var uE = XE(86),
-      OE = XE(6932),
-      pE = XE(1184),
-      lE = XE(1433),
-      UE = XE(1979),
-      DE = XE(4396);
+    var Qk = Gk(68),
+      hk = Gk(6873),
+      ck = Gk(1111),
+      xk = Gk(1347),
+      Hk = Gk(1905),
+      Jk = Gk(4408);
 
-    function qE(EE, mE) {
-      return parseFloat(getComputedStyle(EE.documentElement).getPropertyValue(mE))
+    function dk(kk, mk) {
+      return parseFloat(getComputedStyle(kk.documentElement).getPropertyValue(mk))
     }
 
-    function CE(EE) {
-      var mE, XE;
-      if (qE(EE, "--touch-hotbar-ends-spare") >= 0) return "ends";
-      const uE = EE.defaultView;
-      return (!0 === (null === uE || void 0 === uE || null === (mE = uE.matchMedia) || void 0 === mE ? void 0 : mE.call(uE, lE.c).matches) || !0 === (null === uE || void 0 === uE || null === (XE = uE.matchMedia) || void 0 === XE ? void 0 : XE.call(uE, lE.e).matches)) && !EE.documentElement.classList.contains(DE.i) && qE(EE, "--touch-hotbar-bag-only-spare") >= 0 ? "bagOnly" : "above"
+    function Zk(kk) {
+      var mk, Gk;
+      if (dk(kk, "--touch-hotbar-ends-spare") >= 0) return "ends";
+      const Qk = kk.defaultView;
+      return (!0 === (null === Qk || void 0 === Qk || null === (mk = Qk.matchMedia) || void 0 === mk ? void 0 : mk.call(Qk, xk.b).matches) || !0 === (null === Qk || void 0 === Qk || null === (Gk = Qk.matchMedia) || void 0 === Gk ? void 0 : Gk.call(Qk, xk.f).matches)) && !kk.documentElement.classList.contains(Jk.i) && dk(kk, "--touch-hotbar-bag-only-spare") >= 0 ? "bagOnly" : "above"
     }
 
-    function IE() {
-      const EE = (0, pE.q)(((EE, mE) => `${EE}:${(0,lE.f)(EE,mE)?"portrait":"landscape"}`)),
-        [mE, XE] = (0, uE.useState)((() => CE(document)));
-      return (0, uE.useLayoutEffect)((() => {
-        OE.c.heldHudSize() || XE(CE(document))
-      }), [EE]), (0, UE.c)(DE.d, (() => {
-        XE(CE(document))
-      })), mE
+    function jk() {
+      const kk = (0, ck.i)(((kk, mk) => `${kk}:${(0,xk.g)(kk,mk)?"portrait":"landscape"}`)),
+        [mk, Gk] = (0, Qk.useState)((() => Zk(document)));
+      return (0, Qk.useLayoutEffect)((() => {
+        hk.e.heldHudSize() || Gk(Zk(document))
+      }), [kk]), (0, Hk.h)(Jk.d, (() => {
+        Gk(Zk(document))
+      })), mk
     }
   },
-  12824: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => cE,
-      f: () => IE,
-      g: () => eE
+  13048: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => Mk,
+      g: () => jk,
+      i: () => Xk
     });
-    var uE = XE(86),
-      OE = XE(33),
-      pE = XE(12787),
-      lE = XE(4396),
-      UE = XE(12797),
-      DE = XE(12789),
-      qE = XE(6448);
+    var Qk = Gk(68),
+      hk = Gk(27),
+      ck = Gk(13012),
+      xk = Gk(4408),
+      Hk = Gk(13030),
+      Jk = Gk(13021),
+      dk = Gk(6400);
 
-    function CE(EE) {
-      const mE = EE.getBoundingClientRect();
-      return mE.width > 0 && mE.height > 0 ? (0, pE.j)(mE) : null
+    function Zk(kk) {
+      const mk = kk.getBoundingClientRect();
+      return mk.width > 0 && mk.height > 0 ? (0, ck.h)(mk) : null
     }
 
-    function IE(EE) {
-      if (EE.classList.contains("TouchInventoryKey") && EE.classList.contains("Hidden")) return null;
-      const mE = EE.ownerDocument.documentElement.classList,
-        XE = EE.classList.contains("ShopKey") ? "HudHide-shop" : EE.classList.contains("BagKey") ? "HudHide-bag" : null;
-      return null !== XE && (mE.contains(XE) || mE.contains("HudHide-inventory")) ? null : CE(EE)
+    function jk(kk) {
+      if (kk.classList.contains("TouchInventoryKey") && kk.classList.contains("Hidden")) return null;
+      const mk = kk.ownerDocument.documentElement.classList,
+        Gk = kk.classList.contains("ShopKey") ? "HudHide-shop" : kk.classList.contains("BagKey") ? "HudHide-bag" : null;
+      return null !== Gk && (mk.contains(Gk) || mk.contains("HudHide-inventory")) ? null : Zk(kk)
     }
 
-    function cE(EE) {
-      const mE = CE(EE),
-        XE = EE.firstElementChild;
-      if (null === mE) return null;
+    function Mk(kk) {
+      const mk = Zk(kk),
+        Gk = kk.firstElementChild;
+      if (null === mk) return null;
       const {
-        x: uE,
-        y: OE
-      } = (0, pE.e)(mE), lE = XE.offsetWidth / 2, UE = XE.offsetHeight / 2;
+        x: Qk,
+        y: hk
+      } = (0, ck.c)(mk), xk = Gk.offsetWidth / 2, Hk = Gk.offsetHeight / 2;
       return {
-        left: uE - lE,
-        top: OE - UE,
-        right: uE + lE,
-        bottom: OE + UE
+        left: Qk - xk,
+        top: hk - Hk,
+        right: Qk + xk,
+        bottom: hk + Hk
       }
     }
-    const LE = `.TouchInventoryKey, .TouchSprintKey, ${lE.b}`;
+    const nk = `.TouchInventoryKey, .TouchSprintKey, ${xk.b}`;
 
-    function ME(EE, mE) {
-      const XE = mE.map((mE => {
-        const XE = EE.ownerDocument.createElement("div");
-        return XE.className = `TouchSlotProbe TouchSlot${mE}`, {
-          slot: mE,
-          probe: XE
+    function ek(kk, mk) {
+      const Gk = mk.map((mk => {
+        const Gk = kk.ownerDocument.createElement("div");
+        return Gk.className = `TouchSlotProbe TouchSlot${mk}`, {
+          slot: mk,
+          probe: Gk
         }
       }));
-      EE.append(...XE.map((EE => {
+      kk.append(...Gk.map((kk => {
         let {
-          probe: mE
-        } = EE;
-        return mE
+          probe: mk
+        } = kk;
+        return mk
       })));
       try {
-        const uE = XE.map((EE => {
+        const Qk = Gk.map((kk => {
           let {
-            slot: mE,
-            probe: XE
-          } = EE;
+            slot: mk,
+            probe: Gk
+          } = kk;
           return {
-            slot: mE,
-            face: CE(XE)
+            slot: mk,
+            face: Zk(Gk)
           }
         }));
-        if (uE.every((EE => {
+        if (Qk.every((kk => {
             let {
-              face: mE
-            } = EE;
-            return null === mE
+              face: mk
+            } = kk;
+            return null === mk
           }))) return null;
-        const OE = [...EE.querySelectorAll(":scope > .TouchKeyHit")].filter((EE => EE.classList.contains("BoostKey") || !mE.some((mE => EE.classList.contains(`TouchSlot${mE}`))))).map(cE),
-          lE = [...EE.ownerDocument.querySelectorAll(LE)].map(IE);
-        return function(EE, mE) {
-          const XE = [...mE],
-            uE = [],
-            OE = [];
+        const hk = [...kk.querySelectorAll(":scope > .TouchKeyHit")].filter((kk => kk.classList.contains("BoostKey") || !mk.some((mk => kk.classList.contains(`TouchSlot${mk}`))))).map(Mk),
+          xk = [...kk.ownerDocument.querySelectorAll(nk)].map(jk);
+        return function(kk, mk) {
+          const Gk = [...mk],
+            Qk = [],
+            hk = [];
           for (const {
-              face: UE,
-              slot: qE
+              face: Hk,
+              slot: dk
             }
-            of EE) null !== UE && (XE.some((EE => (0, pE.n)(UE, EE, DE.e))) ? OE.push(qE) : (uE.push(qE), XE.push(UE)));
-          const lE = [...uE, ...OE];
-          return EE.map((EE => {
+            of kk) null !== Hk && (Gk.some((kk => (0, ck.n)(Hk, kk, Jk.d))) ? hk.push(dk) : (Qk.push(dk), Gk.push(Hk)));
+          const xk = [...Qk, ...hk];
+          return kk.map((kk => {
             let {
-              slot: mE,
-              face: XE
-            } = EE;
-            return null === XE ? mE : lE.shift()
+              slot: mk,
+              face: Gk
+            } = kk;
+            return null === Gk ? mk : xk.shift()
           }))
-        }(uE, [...OE, ...lE].filter((EE => null !== EE)))
+        }(Qk, [...hk, ...xk].filter((kk => null !== kk)))
       } finally {
         for (const {
-            probe: EE
+            probe: kk
           }
-          of XE) EE.remove()
+          of Gk) kk.remove()
       }
     }
 
-    function eE(EE, mE) {
-      const [XE, pE] = (0, uE.useState)((() => (0, UE.k)(EE)));
-      return (0, uE.useLayoutEffect)((() => {
-        var XE;
-        const uE = mE.current;
-        if (!uE) return;
-        const DE = (0, UE.k)(EE),
-          CE = () => {
-            const EE = ME(uE, DE);
-            pE((mE => {
-              const XE = null !== EE && void 0 !== EE ? EE : mE.length === DE.length ? mE : DE;
-              return XE.join() === mE.join() ? mE : XE
+    function Xk(kk, mk) {
+      const [Gk, ck] = (0, Qk.useState)((() => (0, Hk.m)(kk)));
+      return (0, Qk.useLayoutEffect)((() => {
+        var Gk;
+        const Qk = mk.current;
+        if (!Qk) return;
+        const Jk = (0, Hk.m)(kk),
+          Zk = () => {
+            const kk = ek(Qk, Jk);
+            ck((mk => {
+              const Gk = null !== kk && void 0 !== kk ? kk : mk.length === Jk.length ? mk : Jk;
+              return Gk.join() === mk.join() ? mk : Gk
             }))
           };
-        CE(), window.addEventListener("resize", CE);
-        const IE = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(CE);
-        null === IE || void 0 === IE || IE.observe(null !== (XE = uE.closest(".BottomRightElements")) && void 0 !== XE ? XE : uE);
-        const cE = [(0, OE.q)(lE.d, CE), (0, OE.q)(qE.e, CE), (0, OE.q)(lE.v, CE)];
+        Zk(), window.addEventListener("resize", Zk);
+        const jk = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(Zk);
+        null === jk || void 0 === jk || jk.observe(null !== (Gk = Qk.closest(".BottomRightElements")) && void 0 !== Gk ? Gk : Qk);
+        const Mk = [(0, hk.n)(xk.d, Zk), (0, hk.n)(dk.e, Zk), (0, hk.n)(xk.n, Zk)];
         return () => {
-          window.removeEventListener("resize", CE), null === IE || void 0 === IE || IE.disconnect();
-          for (const EE of cE) EE()
+          window.removeEventListener("resize", Zk), null === jk || void 0 === jk || jk.disconnect();
+          for (const kk of Mk) kk()
         }
-      }), [EE, mE]), XE.length === (0, UE.k)(EE).length ? XE : (0, UE.k)(EE)
+      }), [kk, mk]), Gk.length === (0, Hk.m)(kk).length ? Gk : (0, Hk.m)(kk)
     }
   },
-  12787: (EE, mE, XE) => {
-    XE.d(mE, {
-      A: () => ME,
-      D: () => IE,
-      E: () => AE,
-      H: () => pE,
-      e: () => OE,
-      g: () => qE,
-      j: () => uE,
-      l: () => PE,
-      n: () => eE,
-      o: () => cE,
-      s: () => lE,
-      u: () => DE,
-      v: () => LE,
-      w: () => UE,
-      y: () => CE
+  13012: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      A: () => Zk,
+      D: () => ek,
+      H: () => jk,
+      L: () => Uk,
+      N: () => ck,
+      c: () => hk,
+      g: () => dk,
+      h: () => Qk,
+      l: () => gk,
+      n: () => Xk,
+      r: () => Mk,
+      s: () => xk,
+      v: () => Jk,
+      w: () => nk,
+      y: () => Hk
     });
-    const uE = EE => ({
-      left: EE.left,
-      top: EE.top,
-      right: EE.right,
-      bottom: EE.bottom
+    const Qk = kk => ({
+      left: kk.left,
+      top: kk.top,
+      right: kk.right,
+      bottom: kk.bottom
     });
 
-    function OE(EE) {
+    function hk(kk) {
       return {
-        x: (EE.left + EE.right) / 2,
-        y: (EE.top + EE.bottom) / 2
+        x: (kk.left + kk.right) / 2,
+        y: (kk.top + kk.bottom) / 2
       }
     }
 
-    function pE(EE) {
-      return 0 === EE.length ? null : EE.reduce(((EE, mE) => ({
-        left: Math.min(EE.left, mE.left),
-        top: Math.min(EE.top, mE.top),
-        right: Math.max(EE.right, mE.right),
-        bottom: Math.max(EE.bottom, mE.bottom)
+    function ck(kk) {
+      return 0 === kk.length ? null : kk.reduce(((kk, mk) => ({
+        left: Math.min(kk.left, mk.left),
+        top: Math.min(kk.top, mk.top),
+        right: Math.max(kk.right, mk.right),
+        bottom: Math.max(kk.bottom, mk.bottom)
       })))
     }
 
-    function lE(EE, mE) {
-      const XE = Math.max(0, (mE - (EE.right - EE.left)) / 2),
-        uE = Math.max(0, (mE - (EE.bottom - EE.top)) / 2);
+    function xk(kk, mk) {
+      const Gk = Math.max(0, (mk - (kk.right - kk.left)) / 2),
+        Qk = Math.max(0, (mk - (kk.bottom - kk.top)) / 2);
       return {
-        left: EE.left - XE,
-        top: EE.top - uE,
-        right: EE.right + XE,
-        bottom: EE.bottom + uE
+        left: kk.left - Gk,
+        top: kk.top - Qk,
+        right: kk.right + Gk,
+        bottom: kk.bottom + Qk
       }
     }
 
-    function UE(EE, mE) {
+    function Hk(kk, mk) {
       return {
-        left: EE.left - mE,
-        top: EE.top - mE,
-        right: EE.right + mE,
-        bottom: EE.bottom + mE
+        left: kk.left - mk,
+        top: kk.top - mk,
+        right: kk.right + mk,
+        bottom: kk.bottom + mk
       }
     }
 
-    function DE(EE) {
-      return Array.from(EE).flatMap((EE => {
-        const mE = EE.getBoundingClientRect();
-        return mE.width > 0 && mE.height > 0 ? [uE(mE)] : []
+    function Jk(kk) {
+      return Array.from(kk).flatMap((kk => {
+        const mk = kk.getBoundingClientRect();
+        return mk.width > 0 && mk.height > 0 ? [Qk(mk)] : []
       }))
     }
 
-    function qE(EE, mE) {
-      return mE.x >= EE.left && mE.x <= EE.right && mE.y >= EE.top && mE.y <= EE.bottom
+    function dk(kk, mk) {
+      return mk.x >= kk.left && mk.x <= kk.right && mk.y >= kk.top && mk.y <= kk.bottom
     }
 
-    function CE(EE, mE, XE) {
-      let uE = null,
-        pE = 1 / 0;
+    function Zk(kk, mk, Gk) {
+      let Qk = null,
+        ck = 1 / 0;
       for (const {
-          id: OE,
-          box: lE
+          id: hk,
+          box: xk
         }
-        of mE) {
-        const mE = (lE.right - lE.left) * (lE.bottom - lE.top);
-        qE(lE, EE) && mE < pE && (pE = mE, uE = OE)
+        of mk) {
+        const mk = (xk.right - xk.left) * (xk.bottom - xk.top);
+        dk(xk, kk) && mk < ck && (ck = mk, Qk = hk)
       }
-      if (null !== uE) return uE;
-      let UE = 1 / 0;
+      if (null !== Qk) return Qk;
+      let Hk = 1 / 0;
       for (const {
-          id: DE,
-          box: CE
+          id: Jk,
+          box: Zk
         }
-        of mE) {
-        if (!qE(lE(CE, XE), EE)) continue;
-        const mE = OE(CE),
-          pE = Math.hypot(EE.x - mE.x, EE.y - mE.y);
-        pE < UE && (UE = pE, uE = DE)
+        of mk) {
+        if (!dk(xk(Zk, Gk), kk)) continue;
+        const mk = hk(Zk),
+          ck = Math.hypot(kk.x - mk.x, kk.y - mk.y);
+        ck < Hk && (Hk = ck, Qk = Jk)
       }
-      return uE
+      return Qk
     }
 
-    function IE(EE, mE, XE) {
+    function jk(kk, mk, Gk) {
       return {
-        left: XE.left,
-        top: XE.top,
-        right: EE - XE.right,
-        bottom: mE - XE.bottom
+        left: Gk.left,
+        top: Gk.top,
+        right: kk - Gk.right,
+        bottom: mk - Gk.bottom
       }
     }
 
-    function cE(EE, mE, XE, uE) {
-      const OE = (EE, mE, XE) => Math.max(Math.min(mE, 0), Math.min(Math.max(XE, 0), EE));
+    function Mk(kk, mk, Gk, Qk) {
+      const hk = (kk, mk, Gk) => Math.max(Math.min(mk, 0), Math.min(Math.max(Gk, 0), kk));
       return {
-        x: OE(mE, uE.left - EE.left, uE.right - EE.right),
-        y: OE(XE, uE.top - EE.top, uE.bottom - EE.bottom)
+        x: hk(mk, Qk.left - kk.left, Qk.right - kk.right),
+        y: hk(Gk, Qk.top - kk.top, Qk.bottom - kk.bottom)
       }
     }
 
-    function LE(EE, mE, XE, uE, OE) {
-      const pE = EE.dx * uE + mE,
-        lE = EE.dy * OE + XE,
-        UE = EE => Math.max(-1, Math.min(1, EE));
+    function nk(kk, mk, Gk, Qk, hk) {
+      const ck = kk.dx * Qk + mk,
+        xk = kk.dy * hk + Gk,
+        Hk = kk => Math.max(-1, Math.min(1, kk));
       return {
-        dx: UE(pE / uE),
-        dy: UE(lE / OE)
+        dx: Hk(ck / Qk),
+        dy: Hk(xk / hk)
       }
     }
 
-    function ME(EE, mE, XE, uE) {
-      return mE <= 0 || XE <= 0 ? 1 : Math.max(.05, Math.min(1, EE / mE, uE / XE))
+    function ek(kk, mk, Gk, Qk) {
+      return mk <= 0 || Gk <= 0 ? 1 : Math.max(.05, Math.min(1, kk / mk, Qk / Gk))
     }
 
-    function eE(EE, mE, XE) {
-      return Math.min(EE.right, mE.right) - Math.max(EE.left, mE.left) > XE && Math.min(EE.bottom, mE.bottom) - Math.max(EE.top, mE.top) > XE
+    function Xk(kk, mk, Gk) {
+      return Math.min(kk.right, mk.right) - Math.max(kk.left, mk.left) > Gk && Math.min(kk.bottom, mk.bottom) - Math.max(kk.top, mk.top) > Gk
     }
 
-    function AE(EE, mE) {
-      const XE = (EE, mE, XE, uE) => mE - EE > uE - XE ? XE - EE > mE - uE ? uE - mE : XE - EE : EE < XE ? XE - EE : mE > uE ? uE - mE : 0;
+    function Uk(kk, mk) {
+      const Gk = (kk, mk, Gk, Qk) => mk - kk > Qk - Gk ? Gk - kk > mk - Qk ? Qk - mk : Gk - kk : kk < Gk ? Gk - kk : mk > Qk ? Qk - mk : 0;
       return {
-        x: XE(EE.left, EE.right, mE.left, mE.right),
-        y: XE(EE.top, EE.bottom, mE.top, mE.bottom)
+        x: Gk(kk.left, kk.right, mk.left, mk.right),
+        y: Gk(kk.top, kk.bottom, mk.top, mk.bottom)
       }
     }
 
-    function PE(EE, mE, XE) {
-      return eE(EE, {
+    function gk(kk, mk, Gk) {
+      return Xk(kk, {
         left: 0,
         top: 0,
-        right: mE,
-        bottom: XE
+        right: mk,
+        bottom: Gk
       }, 0)
     }
   },
-  12781: (EE, mE, XE) => {
-    XE.d(mE, {
-      C: () => QE,
-      D: () => LE,
-      H: () => PE,
-      L: () => AE,
-      O: () => eE,
-      e: () => IE,
-      g: () => zE,
-      k: () => jE,
-      o: () => cE,
-      s: () => oE,
-      t: () => ME,
-      x: () => hE,
-      z: () => SE
+  13010: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      A: () => Tk,
+      D: () => nk,
+      F: () => gk,
+      I: () => Uk,
+      L: () => Xk,
+      d: () => jk,
+      h: () => Ik,
+      k: () => ik,
+      n: () => Mk,
+      p: () => lk,
+      s: () => ek,
+      v: () => Lk,
+      x: () => vk
     });
-    var uE = XE(12787),
-      OE = XE(4307);
-    const pE = {
+    var Qk = Gk(13012),
+      hk = Gk(4322);
+    const ck = {
         sprint: "joystick",
         quickChat: "chat",
         jump: "cluster",
@@ -1173,111 +1173,111 @@ export const modules = {
         inventory: "hotbar",
         shop: "inventory",
         bag: "inventory",
-        ...Object.fromEntries(OE.M.map((EE => [EE, "menu"])))
+        ...Object.fromEntries(hk.F.map((kk => [kk, "menu"])))
       },
-      lE = {
-        ...pE,
-        ...Object.fromEntries(OE.ab.map((EE => [EE, "menuRow"])))
+      xk = {
+        ...ck,
+        ...Object.fromEntries(hk.W.map((kk => [kk, "menuRow"])))
       },
-      UE = ["menuRow", "menuChat", "social"],
-      DE = OE.B.filter((EE => !UE.includes(EE))),
-      qE = DE.filter((EE => !(0, OE.Z)(EE, !0) && "chat" !== EE && "quickChat" !== EE)).flatMap((EE => "menu" === EE ? ["menuRow", ...OE.ab] : [EE])),
-      CE = function(EE) {
-        let mE = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const XE = mE ? lE : pE;
-        return (mE ? qE : DE).filter((mE => XE[mE] === EE))
+      Hk = ["menuRow", "menuChat", "social"],
+      Jk = hk.A.filter((kk => !Hk.includes(kk))),
+      dk = Jk.filter((kk => !(0, hk.Q)(kk, !0) && "chat" !== kk && "quickChat" !== kk)).flatMap((kk => "menu" === kk ? ["menuRow", ...hk.W] : [kk])),
+      Zk = function(kk) {
+        let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const Gk = mk ? xk : ck;
+        return (mk ? dk : Jk).filter((mk => Gk[mk] === kk))
       },
-      IE = new Set(CE("cluster")),
-      cE = new Set(CE("inventory")),
-      LE = EE => "inventory" === EE || cE.has(EE),
-      ME = function(EE) {
-        let mE = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const XE = (mE ? lE : pE)[EE];
-        return void 0 === XE ? [] : [XE, ...ME(XE, mE)]
+      jk = new Set(Zk("cluster")),
+      Mk = new Set(Zk("inventory")),
+      nk = kk => "inventory" === kk || Mk.has(kk),
+      ek = function(kk) {
+        let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const Gk = (mk ? xk : ck)[kk];
+        return void 0 === Gk ? [] : [Gk, ...ek(Gk, mk)]
       },
-      eE = function(EE) {
-        return [EE, ...ME(EE, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])]
+      Xk = function(kk) {
+        return [kk, ...ek(kk, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])]
       },
-      AE = (EE, mE, XE) => "bag" === EE && mE ? XE("inventory") ? ["inventory"] : XE("shop") ? [EE, "shop"] : [EE] : [EE],
-      PE = (EE, mE, XE, OE) => {
-        const pE = EE => {
-          const pE = mE[EE],
+      Uk = (kk, mk, Gk) => "bag" === kk && mk ? Gk("inventory") ? ["inventory"] : Gk("shop") ? [kk, "shop"] : [kk] : [kk],
+      gk = (kk, mk, Gk, hk) => {
+        const ck = kk => {
+          const ck = mk[kk],
             {
-              x: lE,
-              y: UE
-            } = pE && OE(EE) ? (0, uE.E)(pE, XE) : {
+              x: xk,
+              y: Hk
+            } = ck && hk(kk) ? (0, Qk.L)(ck, Gk) : {
               x: 0,
               y: 0
             };
-          return pE && {
-            left: pE.left + lE,
-            top: pE.top + UE,
-            right: pE.right + lE,
-            bottom: pE.bottom + UE
+          return ck && {
+            left: ck.left + xk,
+            top: ck.top + Hk,
+            right: ck.right + xk,
+            bottom: ck.bottom + Hk
           }
         };
-        return EE.flatMap((EE => {
-          const lE = mE[EE];
-          if ("inventory" !== EE || !lE || lE.right - lE.left <= XE.right - XE.left && lE.bottom - lE.top <= XE.bottom - XE.top) return [EE];
-          const [UE, DE] = [pE("shop"), pE("bag")];
-          return UE && DE && !(0, uE.n)(UE, DE, 0) ? ["shop", "bag"].filter(OE) : [EE]
+        return kk.flatMap((kk => {
+          const xk = mk[kk];
+          if ("inventory" !== kk || !xk || xk.right - xk.left <= Gk.right - Gk.left && xk.bottom - xk.top <= Gk.bottom - Gk.top) return [kk];
+          const [Hk, Jk] = [ck("shop"), ck("bag")];
+          return Hk && Jk && !(0, Qk.n)(Hk, Jk, 0) ? ["shop", "bag"].filter(hk) : [kk]
         }))
       },
-      oE = new Map([
-        ["cluster", IE],
-        ["inventory", cE]
+      lk = new Map([
+        ["cluster", jk],
+        ["inventory", Mk]
       ]),
-      JE = function(EE) {
-        let mE = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      pk = function(kk) {
+        let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
         return {
-          id: EE,
-          label: `hudLayout:${EE}`,
-          ...OE.x[EE],
-          parent: (mE ? lE : pE)[EE]
+          id: kk,
+          label: `hudLayout:${kk}`,
+          ...hk.z[kk],
+          parent: (mk ? xk : ck)[kk]
         }
       },
-      TE = ["cluster"],
-      yE = EE => {
-        const mE = EE ? lE : pE,
-          XE = mE => [mE, ...CE(mE, EE).flatMap(XE)],
-          uE = [...TE, ...(EE ? qE : DE).filter((EE => !TE.includes(EE) && !mE[EE]))];
-        return uE.flatMap(XE).map((mE => JE(mE, EE)))
+      qk = ["cluster"],
+      Ck = kk => {
+        const mk = kk ? xk : ck,
+          Gk = mk => [mk, ...Zk(mk, kk).flatMap(Gk)],
+          Qk = [...qk, ...(kk ? dk : Jk).filter((kk => !qk.includes(kk) && !mk[kk]))];
+        return Qk.flatMap(Gk).map((mk => pk(mk, kk)))
       },
-      bE = yE(!1),
-      HE = yE(!0),
-      hE = EE => EE ? HE : bE,
-      jE = Object.fromEntries(OE.B.map((EE => [EE, JE(EE)]))),
-      zE = "data-hud-el";
+      Rk = Ck(!1),
+      Pk = Ck(!0),
+      Lk = kk => kk ? Pk : Rk,
+      ik = Object.fromEntries(hk.A.map((kk => [kk, pk(kk)]))),
+      Ik = "data-hud-el";
 
-    function QE(EE, mE, XE, uE) {
-      const OE = XE(function(EE, mE) {
-          return "attack" !== EE || mE ? jE[EE].label : "hudLayout:attackContext"
-        }(EE, mE)),
-        pE = uE[EE];
-      return pE ? XE("hudLayout:slotWithKey", {
-        slot: OE,
-        key: pE
-      }) : OE
+    function Tk(kk, mk, Gk, Qk) {
+      const hk = Gk(function(kk, mk) {
+          return "attack" !== kk || mk ? ik[kk].label : "hudLayout:attackContext"
+        }(kk, mk)),
+        ck = Qk[kk];
+      return ck ? Gk("hudLayout:slotWithKey", {
+        slot: hk,
+        key: ck
+      }) : hk
     }
 
-    function SE(EE, mE, XE, uE) {
-      return EE.map((EE => QE(EE, mE, XE, uE))).join(", ")
+    function vk(kk, mk, Gk, Qk) {
+      return kk.map((kk => Tk(kk, mk, Gk, Qk))).join(", ")
     }
   },
-  12797: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => lE,
-      f: () => OE,
-      h: () => uE,
-      k: () => pE,
-      n: () => IE,
-      q: () => DE,
-      r: () => CE,
-      s: () => qE,
-      w: () => UE
+  13030: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => xk,
+      i: () => hk,
+      l: () => Qk,
+      m: () => ck,
+      q: () => jk,
+      r: () => Jk,
+      t: () => Zk,
+      u: () => dk,
+      w: () => Hk
     });
-    const uE = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
-      OE = {
+    const Qk = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
+      hk = {
         J: "jump",
         C: "crouch",
         A: "attack",
@@ -1289,10 +1289,10 @@ export const modules = {
         D: "drop"
       };
 
-    function pE(EE) {
-      return EE ? ["X"] : ["P", "X"]
+    function ck(kk) {
+      return kk ? ["X"] : ["P", "X"]
     }
-    const lE = Object.freeze({
+    const xk = Object.freeze({
       faces: null,
       names: Object.freeze({}),
       shop: !0,
@@ -1301,199 +1301,199 @@ export const modules = {
       items: null
     });
 
-    function UE(EE) {
-      const mE = EE.querySelector(".InGameUi .TouchComponentsButtons");
-      if (!mE) return lE;
-      const XE = {},
-        OE = {};
-      for (const lE of uE) {
-        const EE = mE.querySelector(`.TouchSlot${lE} > .TouchKey`);
-        if (EE) {
-          var pE, UE;
-          XE[lE] = EE.cloneNode(!0);
-          const mE = (null !== (pE = null === (UE = EE.querySelector(".TouchKeyLabel")) || void 0 === UE ? void 0 : UE.textContent) && void 0 !== pE ? pE : "").split(/\s+/).filter((EE => !/[\d\xd7]/.test(EE))).join(" ");
-          mE && (OE[lE] = mE)
+    function Hk(kk) {
+      const mk = kk.querySelector(".InGameUi .TouchComponentsButtons");
+      if (!mk) return xk;
+      const Gk = {},
+        hk = {};
+      for (const xk of Qk) {
+        const kk = mk.querySelector(`.TouchSlot${xk} > .TouchKey`);
+        if (kk) {
+          var ck, Hk;
+          Gk[xk] = kk.cloneNode(!0);
+          const mk = (null !== (ck = null === (Hk = kk.querySelector(".TouchKeyLabel")) || void 0 === Hk ? void 0 : Hk.textContent) && void 0 !== ck ? ck : "").split(/\s+/).filter((kk => !/[\d\xd7]/.test(kk))).join(" ");
+          mk && (hk[xk] = mk)
         }
       }
-      const DE = mE => {
-          const XE = EE.querySelector(`.InGameUi ${mE}`);
-          return null !== XE && !XE.classList.contains("Hidden")
+      const Jk = mk => {
+          const Gk = kk.querySelector(`.InGameUi ${mk}`);
+          return null !== Gk && !Gk.classList.contains("Hidden")
         },
-        qE = [...EE.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((EE => EE.cloneNode(!0)));
+        dk = [...kk.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((kk => kk.cloneNode(!0)));
       return {
-        faces: Object.keys(XE).length > 0 ? XE : null,
-        names: OE,
-        shop: DE(".TouchInventoryKey.ShopKey"),
-        bag: DE(".TouchInventoryKey.BagKey"),
-        sprint: DE(".TouchSprintHit"),
-        items: qE.length > 0 ? qE : null
+        faces: Object.keys(Gk).length > 0 ? Gk : null,
+        names: hk,
+        shop: Jk(".TouchInventoryKey.ShopKey"),
+        bag: Jk(".TouchInventoryKey.BagKey"),
+        sprint: Jk(".TouchSprintHit"),
+        items: dk.length > 0 ? dk : null
       }
     }
 
-    function DE(EE, mE) {
+    function Jk(kk, mk) {
       const {
-        faces: XE
-      } = EE;
-      return null === XE || uE.some((EE => OE[EE] === mE && void 0 !== XE[EE]))
+        faces: Gk
+      } = kk;
+      return null === Gk || Qk.some((kk => hk[kk] === mk && void 0 !== Gk[kk]))
     }
 
-    function qE(EE, mE) {
-      const XE = {};
-      for (const uE of [...pE(mE), "G"]) {
-        const mE = EE.names[uE];
-        mE && (XE[OE[uE]] = mE)
+    function dk(kk, mk) {
+      const Gk = {};
+      for (const Qk of [...ck(mk), "G"]) {
+        const mk = kk.names[Qk];
+        mk && (Gk[hk[Qk]] = mk)
       }
-      return XE
+      return Gk
     }
 
-    function CE(EE, mE) {
+    function Zk(kk, mk) {
       const {
-        faces: XE
-      } = EE;
-      if (null === XE) return [];
-      const uE = new Set(Object.keys(XE).map((EE => OE[EE])));
-      return pE(mE).filter((EE => !uE.has(OE[EE])))
+        faces: Gk
+      } = kk;
+      if (null === Gk) return [];
+      const Qk = new Set(Object.keys(Gk).map((kk => hk[kk])));
+      return ck(mk).filter((kk => !Qk.has(hk[kk])))
     }
 
-    function IE(EE, mE) {
-      EE.replaceChildren(...[...mE.childNodes].map((EE => EE.cloneNode(!0))))
+    function jk(kk, mk) {
+      kk.replaceChildren(...[...mk.childNodes].map((kk => kk.cloneNode(!0))))
     }
   },
-  12789: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => UE,
-      i: () => CE
+  13021: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => Hk,
+      f: () => Zk
     });
-    var uE = XE(12787),
-      OE = XE(12781),
-      pE = XE(4307),
-      lE = XE(4384);
-    const UE = 2,
-      DE = new Set(["effects"]),
-      qE = (EE, mE, XE, uE) => {
-        const UE = (0, OE.t)(mE, uE).includes(EE) ? EE : (0, OE.t)(EE, uE).includes(mE) ? mE : null;
-        if (null === UE || "joystick" === UE || "chat" === UE) return !1;
-        const DE = UE === EE ? mE : EE;
-        if ((0, pE.$)(UE)) return (0, lE.v)(DE, XE.hudElements[DE], uE);
-        if ("hotbar" !== UE || !(0, OE.D)(DE)) return !0;
-        if ((0, pE.V)(XE.hudElements[DE]) || (0, pE.V)(XE.hudElements.inventory)) return !1;
-        return !(XE.hudLocked.includes(DE) || XE.hudLocked.includes("inventory")) || (0, pE.T)(XE.hudElements.hotbar)
+    var Qk = Gk(13012),
+      hk = Gk(13010),
+      ck = Gk(4322),
+      xk = Gk(4400);
+    const Hk = 2,
+      Jk = new Set(["effects"]),
+      dk = (kk, mk, Gk, Qk) => {
+        const Hk = (0, hk.s)(mk, Qk).includes(kk) ? kk : (0, hk.s)(kk, Qk).includes(mk) ? mk : null;
+        if (null === Hk || "joystick" === Hk || "chat" === Hk) return !1;
+        const Jk = Hk === kk ? mk : kk;
+        if ((0, ck.U)(Hk)) return (0, xk.w)(Jk, Gk.hudElements[Jk], Qk);
+        if ("hotbar" !== Hk || !(0, hk.D)(Jk)) return !0;
+        if ((0, ck.M)(Gk.hudElements[Jk]) || (0, ck.M)(Gk.hudElements.inventory)) return !1;
+        return !(Gk.hudLocked.includes(Jk) || Gk.hudLocked.includes("inventory")) || (0, ck.K)(Gk.hudElements.hotbar)
       };
 
-    function CE(EE, mE, XE) {
-      let lE = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const CE = EE => (0, OE.O)(EE, lE).some((EE => (0, pE.v)(XE.hudElements, EE)));
-      if (CE(EE) || DE.has(EE)) return [];
-      const IE = EE => {
-          var mE, uE;
-          return "shop" === EE && 1 !== (null !== (mE = null === (uE = XE.hudElements.bag) || void 0 === uE ? void 0 : uE[2]) && void 0 !== mE ? mE : 1) || (0, OE.O)(EE, lE).some((EE => void 0 !== XE.hudElements[EE]))
+    function Zk(kk, mk, Gk) {
+      let xk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const Zk = kk => (0, hk.L)(kk, xk).some((kk => (0, ck.v)(Gk.hudElements, kk)));
+      if (Zk(kk) || Jk.has(kk)) return [];
+      const jk = kk => {
+          var mk, Qk;
+          return "shop" === kk && 1 !== (null !== (mk = null === (Qk = Gk.hudElements.bag) || void 0 === Qk ? void 0 : Qk[2]) && void 0 !== mk ? mk : 1) || (0, hk.L)(kk, xk).some((kk => void 0 !== Gk.hudElements[kk]))
         },
-        cE = OE.s.get(EE),
-        LE = mE.filter((mE => {
+        Mk = hk.p.get(kk),
+        nk = mk.filter((mk => {
           let {
-            id: XE
-          } = mE;
-          return cE ? cE.has(XE) && !CE(XE) : XE === EE
+            id: Gk
+          } = mk;
+          return Mk ? Mk.has(Gk) && !Zk(Gk) : Gk === kk
         })),
-        ME = new Set;
-      for (const OE of mE) OE.id === EE || null !== cE && void 0 !== cE && cE.has(OE.id) || ME.has(OE.id) || CE(OE.id) || DE.has(OE.id) || LE.some((EE => {
+        ek = new Set;
+      for (const hk of mk) hk.id === kk || null !== Mk && void 0 !== Mk && Mk.has(hk.id) || ek.has(hk.id) || Zk(hk.id) || Jk.has(hk.id) || nk.some((kk => {
         let {
-          id: mE,
-          box: pE
-        } = EE;
-        return !qE(mE, OE.id, XE, lE) && (IE(mE) || IE(OE.id)) && (0, uE.n)(pE, OE.box, UE)
-      })) && ME.add(OE.id);
-      return [...ME]
+          id: mk,
+          box: ck
+        } = kk;
+        return !dk(mk, hk.id, Gk, xk) && (jk(mk) || jk(hk.id)) && (0, Qk.n)(ck, hk.box, Hk)
+      })) && ek.add(hk.id);
+      return [...ek]
     }
   },
-  10185: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => pE,
-      f: () => IE
+  10438: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => ck,
+      d: () => jk
     });
-    var uE = XE(86);
-    const OE = "data-tab-swipe-ignore",
-      pE = {
-        [OE]: ""
+    var Qk = Gk(68);
+    const hk = "data-tab-swipe-ignore",
+      ck = {
+        [hk]: ""
       },
-      lE = 60,
-      UE = 2.5,
-      DE = 700,
-      qE = 24,
-      CE = `input, textarea, select, [contenteditable], [${OE}]`;
+      xk = 60,
+      Hk = 2.5,
+      Jk = 700,
+      dk = 24,
+      Zk = `input, textarea, select, [contenteditable], [${hk}]`;
 
-    function IE(EE, mE, XE) {
-      const OE = (0, uE.useRef)(XE);
-      OE.current = XE, (0, uE.useEffect)((() => {
-        const XE = EE.current;
-        if (!mE || null === XE) return;
-        let uE = null;
-        const pE = EE => {
-            uE = null;
-            const mE = EE.touches[0];
-            1 !== EE.touches.length || !(EE.target instanceof Element) || mE.clientX < qE || mE.clientX > window.innerWidth - qE || null !== EE.target.closest(CE) || (uE = {
-              x: mE.clientX,
-              y: mE.clientY,
-              time: EE.timeStamp,
-              target: EE.target
+    function jk(kk, mk, Gk) {
+      const hk = (0, Qk.useRef)(Gk);
+      hk.current = Gk, (0, Qk.useEffect)((() => {
+        const Gk = kk.current;
+        if (!mk || null === Gk) return;
+        let Qk = null;
+        const ck = kk => {
+            Qk = null;
+            const mk = kk.touches[0];
+            1 !== kk.touches.length || !(kk.target instanceof Element) || mk.clientX < dk || mk.clientX > window.innerWidth - dk || null !== kk.target.closest(Zk) || (Qk = {
+              x: mk.clientX,
+              y: mk.clientY,
+              time: kk.timeStamp,
+              target: kk.target
             })
           },
-          IE = EE => {
-            const mE = uE;
-            if (uE = null, null === mE || EE.touches.length > 0 || EE.timeStamp - mE.time > DE) return;
-            const pE = EE.changedTouches[0],
-              qE = pE.clientX - mE.x,
-              CE = pE.clientY - mE.y;
-            Math.abs(qE) >= lE && Math.abs(qE) >= UE * Math.abs(CE) && ! function(EE, mE) {
-              for (let XE = EE; null !== XE && XE !== mE; XE = XE.parentElement)
-                if (XE.scrollWidth > XE.clientWidth + 1) {
-                  const EE = getComputedStyle(XE).overflowX;
-                  if ("auto" === EE || "scroll" === EE) return !0
+          jk = kk => {
+            const mk = Qk;
+            if (Qk = null, null === mk || kk.touches.length > 0 || kk.timeStamp - mk.time > Jk) return;
+            const ck = kk.changedTouches[0],
+              dk = ck.clientX - mk.x,
+              Zk = ck.clientY - mk.y;
+            Math.abs(dk) >= xk && Math.abs(dk) >= Hk * Math.abs(Zk) && ! function(kk, mk) {
+              for (let Gk = kk; null !== Gk && Gk !== mk; Gk = Gk.parentElement)
+                if (Gk.scrollWidth > Gk.clientWidth + 1) {
+                  const kk = getComputedStyle(Gk).overflowX;
+                  if ("auto" === kk || "scroll" === kk) return !0
                 } return !1
-            }(mE.target, XE) && OE.current(qE < 0 ? 1 : -1)
+            }(mk.target, Gk) && hk.current(dk < 0 ? 1 : -1)
           },
-          cE = () => {
-            uE = null
+          Mk = () => {
+            Qk = null
           };
-        return XE.addEventListener("touchstart", pE, {
+        return Gk.addEventListener("touchstart", ck, {
           passive: !0
-        }), XE.addEventListener("touchend", IE, {
+        }), Gk.addEventListener("touchend", jk, {
           passive: !0
-        }), XE.addEventListener("touchcancel", cE, {
+        }), Gk.addEventListener("touchcancel", Mk, {
           passive: !0
         }), () => {
-          XE.removeEventListener("touchstart", pE), XE.removeEventListener("touchend", IE), XE.removeEventListener("touchcancel", cE)
+          Gk.removeEventListener("touchstart", ck), Gk.removeEventListener("touchend", jk), Gk.removeEventListener("touchcancel", Mk)
         }
-      }), [EE, mE])
+      }), [kk, mk])
     }
   },
-  12491: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => OE,
-      h: () => uE
+  12724: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => hk,
+      h: () => Qk
     });
-    const uE = "controllerOpenKeyboard",
-      OE = "controllerKeyboardVisible"
+    const Qk = "controllerOpenKeyboard",
+      hk = "controllerKeyboardVisible"
   },
-  12630: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => PE,
-      d: () => yE,
-      e: () => TE,
-      i: () => JE,
-      m: () => bE,
-      q: () => HE
+  12848: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => gk,
+      g: () => Ck,
+      j: () => qk,
+      l: () => pk,
+      n: () => Rk,
+      p: () => Pk
     });
-    var uE = XE(460),
-      OE = XE(86),
-      pE = XE(1979),
-      lE = XE(1530),
-      UE = XE(33),
-      DE = XE(51),
-      qE = XE(12621);
-    const CE = "quickChatPhrases",
-      IE = "quickChatCustomPhrasesChanged",
-      cE = {
+    var Qk = Gk(450),
+      hk = Gk(68),
+      ck = Gk(1905),
+      xk = Gk(1424),
+      Hk = Gk(27),
+      Jk = Gk(39),
+      dk = Gk(12844);
+    const Zk = "quickChatPhrases",
+      jk = "quickChatCustomPhrasesChanged",
+      Mk = {
         "quickChat:gg": "gg",
         "quickChat:hi": "hi",
         "quickChat:thanks": "thanks",
@@ -1503,106 +1503,128 @@ export const modules = {
         "quickChat:no": "no",
         "quickChat:help": "help"
       },
-      LE = EE => {
-        if ("string" !== typeof EE) return null;
-        const mE = EE.trim().slice(0, uE.Dc).trim();
-        return "" === mE || mE.startsWith("/") ? null : mE
+      nk = kk => {
+        if ("string" !== typeof kk) return null;
+        const mk = kk.trim().slice(0, Qk.Bc).trim();
+        return "" === mk || mk.startsWith("/") ? null : mk
       },
-      ME = EE => {
-        const mE = {};
-        if (!Array.isArray(EE)) return mE;
-        for (const XE of EE) {
-          if (!Array.isArray(XE)) continue;
-          const EE = qE.g.find((EE => cE[EE] === XE[0])),
-            uE = LE(XE[1]);
-          void 0 !== EE && null !== uE && (mE[EE] = uE)
+      ek = kk => {
+        const mk = {};
+        if (!Array.isArray(kk)) return mk;
+        for (const Gk of kk) {
+          if (!Array.isArray(Gk)) continue;
+          const kk = dk.f.find((kk => Mk[kk] === Gk[0])),
+            Qk = nk(Gk[1]);
+          void 0 !== kk && null !== Qk && (mk[kk] = Qk)
         }
-        return mE
+        return mk
       };
-    let eE = ME(DE.f.getItem(CE));
-    const AE = () => {
-      eE = ME(DE.f.getItem(CE))
+    let Xk = ek(Jk.j.getItem(Zk));
+    const Uk = () => {
+      Xk = ek(Jk.j.getItem(Zk))
     };
-    "undefined" !== typeof window && window.addEventListener("storage", (EE => {
-      EE.key !== DE.f.userKeyToStorageKey(CE) && null !== EE.key || (AE(), UE.n.DI(IE, eE))
+    "undefined" !== typeof window && window.addEventListener("storage", (kk => {
+      kk.key !== Jk.j.userKeyToStorageKey(Zk) && null !== kk.key || (Uk(), Hk.l.Ij(jk, Xk))
     }));
-    const PE = () => eE,
-      oE = EE => {
-        eE = EE;
-        const mE = (EE => qE.g.flatMap((mE => {
-          const XE = EE[mE];
-          return void 0 === XE ? [] : [
-            [cE[mE], XE]
+    const gk = () => Xk,
+      lk = kk => {
+        Xk = kk;
+        const mk = (kk => dk.f.flatMap((mk => {
+          const Gk = kk[mk];
+          return void 0 === Gk ? [] : [
+            [Mk[mk], Gk]
           ]
-        })))(EE);
-        0 === mE.length ? DE.f.removeItem(CE) : DE.f.setItem(CE, mE), UE.n.DI(IE, EE)
+        })))(kk);
+        0 === mk.length ? Jk.j.removeItem(Zk) : Jk.j.setItem(Zk, mk), Hk.l.Ij(jk, kk)
       },
-      JE = (EE, mE, XE) => {
-        const uE = LE(mE),
-          OE = {
-            ...eE
+      pk = (kk, mk, Gk) => {
+        const Qk = nk(mk),
+          hk = {
+            ...Xk
           };
-        null === uE || uE === XE ? delete OE[EE] : OE[EE] = uE, OE[EE] !== eE[EE] && oE(OE)
+        null === Qk || Qk === Gk ? delete hk[kk] : hk[kk] = Qk, hk[kk] !== Xk[kk] && lk(hk)
       },
-      TE = EE => {
-        if (void 0 !== eE[EE]) {
-          const mE = {
-            ...eE
+      qk = kk => {
+        if (void 0 !== Xk[kk]) {
+          const mk = {
+            ...Xk
           };
-          delete mE[EE], oE(mE)
+          delete mk[kk], lk(mk)
         }
       },
-      yE = () => {
-        Object.keys(eE).length > 0 && oE({})
+      Ck = () => {
+        Object.keys(Xk).length > 0 && lk({})
       },
-      bE = () => (0, pE.f)(IE, eE),
-      HE = () => {
+      Rk = () => (0, ck.k)(jk, Xk),
+      Pk = () => {
         const {
-          t: EE
-        } = (0, lE.F)(), mE = bE();
-        return (0, OE.useMemo)((() => qE.g.map((XE => {
-          var uE;
-          return null !== (uE = mE[XE]) && void 0 !== uE ? uE : EE(XE)
-        }))), [EE, mE])
+          t: kk
+        } = (0, xk.F)(), mk = Rk();
+        return (0, hk.useMemo)((() => dk.f.map((Gk => {
+          var Qk;
+          return null !== (Qk = mk[Gk]) && void 0 !== Qk ? Qk : kk(Gk)
+        }))), [kk, mk])
       }
   },
-  12621: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => pE,
-      g: () => uE,
-      j: () => OE
+  12844: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => ck,
+      f: () => Qk,
+      i: () => hk
     });
-    const uE = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
-    const OE = new class {
+    const Qk = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
+    const hk = new class {
         constructor() {
           this.lastSendMs = -1 / 0
         }
-        claim(EE) {
-          return !(EE - this.lastSendMs < 2e3) && (this.lastSendMs = EE, !0)
+        claim(kk) {
+          return !(kk - this.lastSendMs < 2e3) && (this.lastSendMs = kk, !0)
         }
         nextClaimMs() {
           return this.lastSendMs + 2e3
         }
       },
-      pE = (EE, mE, XE) => {
-        if (!EE.startsWith("/")) return [];
-        const uE = [];
-        for (let OE = mE.length - 1; OE >= 0 && uE.length < XE; OE--) {
-          const XE = mE[OE].trim();
-          XE.startsWith(EE) && XE !== EE && !uE.includes(XE) && uE.push(XE)
+      ck = (kk, mk, Gk) => {
+        if (!kk.startsWith("/")) return [];
+        const Qk = [];
+        for (let hk = mk.length - 1; hk >= 0 && Qk.length < Gk; hk--) {
+          const Gk = mk[hk].trim();
+          Gk.startsWith(kk) && Gk !== kk && !Qk.includes(Gk) && Qk.push(Gk)
         }
-        return uE
+        return Qk
       }
   },
-  12769: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => UE,
-      i: () => DE
+  12959: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => Jk
     });
-    var uE = XE(25),
-      OE = XE(1817),
-      pE = XE(129);
-    const lE = {
+    var Qk = Gk(19),
+      hk = Gk(2997),
+      ck = Gk(1757),
+      xk = Gk(1830),
+      Hk = Gk(6642);
+    const Jk = async () => {
+      if ((0, xk.j)()) {
+        if (!0 !== await ck.NotificationProvider.showPromptPopup({
+            title: "controller:menusLeaveGameTitle",
+            confirmText: "controller:menusLeaveGameLeave",
+            cancelText: "controller:menusLeaveGameStay",
+            tone: "destructive"
+          }).getResult() || "inGame" !== Qk.b.get("gameState")) return
+      }
+      const kk = await (0, Hk.c)();
+      "stay" !== kk && "inGame" === Qk.b.get("gameState") && ("save" === kk && (0, Hk.h)(), (0, hk.d)())
+    }
+  },
+  12999: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => Hk,
+      d: () => Jk
+    });
+    var Qk = Gk(19),
+      hk = Gk(1724),
+      ck = Gk(110);
+    const xk = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -1650,73 +1672,73 @@ export const modules = {
       }
     };
 
-    function UE() {
-      return (0, pE.isMobile)() && "function" === typeof navigator.vibrate
+    function Hk() {
+      return (0, ck.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const DE = new class {
-      constructor(EE) {
-        this.deps = EE, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const Jk = new class {
+      constructor(kk) {
+        this.deps = kk, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(EE, mE) {
-        var XE;
+      play(kk, mk) {
+        var Gk;
         if (!this.deps.enabled()) return;
-        const uE = lE[EE],
-          OE = null !== mE && void 0 !== mE ? mE : uE.pattern;
-        if (null === OE) return void console.warn("No vibration pattern for", EE);
-        const pE = this.deps.now();
-        pE - this.lastAnyAt < 40 && uE.priority < this.playingPriority || pE - (null !== (XE = this.lastAt.get(EE)) && void 0 !== XE ? XE : -1 / 0) < uE.minGapMs || pE < this.playingUntil && uE.priority < this.playingPriority || (this.lastAt.set(EE, pE), this.lastAnyAt = pE, this.playingUntil = pE + OE.reduce(((EE, mE) => EE + mE), 0), this.playingPriority = uE.priority, this.deps.vibrate(OE))
+        const Qk = xk[kk],
+          hk = null !== mk && void 0 !== mk ? mk : Qk.pattern;
+        if (null === hk) return void console.warn("No vibration pattern for", kk);
+        const ck = this.deps.now();
+        ck - this.lastAnyAt < 40 && Qk.priority < this.playingPriority || ck - (null !== (Gk = this.lastAt.get(kk)) && void 0 !== Gk ? Gk : -1 / 0) < Qk.minGapMs || ck < this.playingUntil && Qk.priority < this.playingPriority || (this.lastAt.set(kk, ck), this.lastAnyAt = ck, this.playingUntil = ck + hk.reduce(((kk, mk) => kk + mk), 0), this.playingPriority = Qk.priority, this.deps.vibrate(hk))
       }
     }({
-      vibrate: EE => {
-        navigator.vibrate([...EE])
+      vibrate: kk => {
+        navigator.vibrate([...kk])
       },
       now: () => performance.now(),
-      enabled: () => UE() && uE.e.get("isTouchScreen") && uE.e.get("clientEscMenuOptions").vibration && !(0, OE.e)()
+      enabled: () => Hk() && Qk.b.get("isTouchScreen") && Qk.b.get("clientEscMenuOptions").vibration && !(0, hk.g)()
     })
   },
-  12698: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => pE,
-      g: () => OE
+  12919: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => ck,
+      g: () => hk
     });
-    let uE = null;
+    let Qk = null;
 
-    function OE() {
-      uE = performance.now()
+    function hk() {
+      Qk = performance.now()
     }
 
-    function pE() {
-      return uE
+    function ck() {
+      return Qk
     }
   },
-  12766: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => OE,
-      f: () => lE,
-      i: () => UE,
-      l: () => DE
+  12995: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => hk,
+      h: () => xk,
+      k: () => Hk,
+      m: () => Jk
     });
-    var uE = XE(33);
-    const OE = "touchSprintChanged";
-    let pE = !0;
+    var Qk = Gk(27);
+    const hk = "touchSprintChanged";
+    let ck = !0;
 
-    function lE() {
-      return pE
+    function xk() {
+      return ck
     }
 
-    function UE(EE) {
-      EE !== pE && (pE = EE, uE.n.DI(OE, EE))
+    function Hk(kk) {
+      kk !== ck && (ck = kk, Qk.l.Ij(hk, kk))
     }
 
-    function DE(EE, mE) {
-      return null !== EE && null !== mE && EE > mE
+    function Jk(kk, mk) {
+      return null !== kk && null !== mk && kk > mk
     }
   },
-  7681: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => uE
+  7614: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => Qk
     });
-    const uE = {
+    const Qk = {
       minTarget: 44,
       minFrequent: 60,
       minGap: 8,
@@ -1724,37 +1746,37 @@ export const modules = {
       reachPx: 360
     }
   },
-  12613: (EE, mE, XE) => {
-    function uE(EE, mE) {
-      return !EE.hidden && (mE || !EE.isRewardedAd)
+  12840: (kk, mk, Gk) => {
+    function Qk(kk, mk) {
+      return !kk.hidden && (mk || !kk.isRewardedAd)
     }
 
-    function OE(EE) {
-      return "object" === typeof EE ? EE.option : EE
+    function hk(kk) {
+      return "object" === typeof kk ? kk.option : kk
     }
 
-    function pE(EE, mE) {
-      var XE;
-      if ("dropdown" === (null === (XE = EE.userInput) || void 0 === XE ? void 0 : XE.type) && "object" === typeof EE.userInput.dropdownOptions[0]) {
-        for (const XE of EE.userInput.dropdownOptions)
-          if (OE(XE) === mE) return "object" === typeof XE ? XE.cost : EE.cost;
-        console.error("Didn't find matching option for dropdown item. Item:", EE, "input:", mE)
+    function ck(kk, mk) {
+      var Gk;
+      if ("dropdown" === (null === (Gk = kk.userInput) || void 0 === Gk ? void 0 : Gk.type) && "object" === typeof kk.userInput.dropdownOptions[0]) {
+        for (const Gk of kk.userInput.dropdownOptions)
+          if (hk(Gk) === mk) return "object" === typeof Gk ? Gk.cost : kk.cost;
+        console.error("Didn't find matching option for dropdown item. Item:", kk, "input:", mk)
       }
-      return EE.cost
+      return kk.cost
     }
 
-    function lE(EE, mE, XE) {
-      var uE;
-      const OE = null !== (uE = XE.excludedPlayers) && void 0 !== uE ? uE : [mE];
-      return EE.filter((EE => !OE.includes(EE)))
+    function xk(kk, mk, Gk) {
+      var Qk;
+      const hk = null !== (Qk = Gk.excludedPlayers) && void 0 !== Qk ? Qk : [mk];
+      return kk.filter((kk => !hk.includes(kk)))
     }
-    XE.d(mE, {
-      d: () => pE,
-      g: () => OE,
-      j: () => lE,
-      m: () => uE
+    Gk.d(mk, {
+      d: () => ck,
+      e: () => hk,
+      f: () => xk,
+      i: () => Qk
     })
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

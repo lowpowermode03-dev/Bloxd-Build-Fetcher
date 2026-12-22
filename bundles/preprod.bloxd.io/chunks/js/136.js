@@ -1,319 +1,323 @@
 export const id = 136;
-export const ids = [136, 192];
+export const ids = [136];
 export const modules = {
-  43482: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => LE,
-      installListedShaderPack: () => cE
+  10299: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => Mk,
+      e: () => nk,
+      g: () => jk,
+      k: () => ek
     });
-    var uE = XE(7934),
-      OE = XE(5769),
-      pE = XE(1547),
-      lE = XE(10098),
-      UE = XE(5766),
-      DE = XE(5758),
-      qE = XE(5801),
-      CE = XE(10127),
-      IE = XE(10115);
-    async function cE(EE) {
-      const mE = await (0, lE.loadPageShaderPackCompiler)();
-      if (null === mE) return {
-        kind: "failed",
-        reason: "compiler"
-      };
-      const XE = await LE(EE, mE);
-      return "failed" === XE.kind ? XE : await (0, CE.saveShaderPack)(XE.stored, mE) ? ((0, DE.i)(), (0, qE.noteShaderPackPresetV2Changed)(), XE) : {
-        kind: "failed",
-        reason: "save"
+    var Qk = Gk(68),
+      hk = Gk(7872),
+      ck = Gk(1958),
+      xk = Gk(7863),
+      Hk = Gk(10306),
+      Jk = Gk(1355);
+    const dk = "shaderPackListingView",
+      Zk = "shaderPackListingFilterOpen";
+
+    function jk() {
+      var kk;
+      const [mk, Gk] = (0, Hk.c)(dk, hk.Q[0]);
+      return [null !== (kk = hk.Q.find((kk => kk === mk))) && void 0 !== kk ? kk : hk.Q[0], Gk]
+    }
+
+    function Mk() {
+      (0, Qk.useEffect)((() => () => {
+        window.location.pathname.startsWith(xk.W) || (0, xk.l)()
+      }), [])
+    }
+
+    function nk() {
+      return (0, Hk.c)(Zk, !1)
+    }
+
+    function ek() {
+      const {
+        userContext: kk,
+        isUserContextUpdating: mk
+      } = (0, Jk.b)(), [Gk, hk] = (0, Qk.useState)(null), xk = (0, Qk.useRef)(new Set);
+
+      function Hk(kk, mk) {
+        hk((Gk => {
+          const Qk = new Set(Gk);
+          return mk ? Qk.add(kk) : Qk.delete(kk), Qk
+        }))
+      }
+      return (0, Qk.useEffect)((() => {
+        if (mk) return;
+        let Gk = !1;
+        return ck.b.getFavouriteShaderPacks(kk).then((kk => {
+          Gk || hk(new Set(kk))
+        })).catch((kk => {
+          console.error("Failed to get favourite shader packs", kk), Gk || hk(new Set)
+        })), () => {
+          Gk = !0
+        }
+      }), [kk, mk]), {
+        isFavourite: kk => null === Gk ? null : Gk.has(kk),
+        toggle: function(mk) {
+          if (null === Gk || xk.current.has(mk)) return;
+          xk.current.add(mk);
+          const Qk = !Gk.has(mk);
+          Hk(mk, Qk), (Qk ? ck.b.favouriteShaderPack(kk, mk) : ck.b.unfavouriteShaderPack(kk, mk)).catch((kk => {
+            console.error("Failed to change a favourite shader pack", kk), Hk(mk, !Qk)
+          })).finally((() => {
+            xk.current.delete(mk)
+          }))
+        }
       }
     }
-    async function LE(EE, mE) {
-      const XE = await async function(EE) {
-        let {
-          packId: mE,
-          sourceHash: XE
-        } = EE;
-        try {
-          const EE = await fetch(`${pE.clientSideServerUrls.s3Url}/${(0,uE.N)(mE,XE)}`, {
-            headers: {
-              Accept: "application/json"
-            }
-          });
-          if (!EE.ok) return console.error(`Failed to download shader pack ${mE} (${EE.status})`), null;
-          const OE = await EE.json();
-          return "object" !== typeof OE || null === OE ? (console.error(`Shader pack ${mE}'s source isn't an object`), null) : OE
-        } catch (OE) {
-          return console.error(`Failed to download shader pack ${mE}`, OE), null
-        }
-      }(EE);
-      if (null === XE) return {
-        kind: "failed",
-        reason: "download"
+  },
+  7863: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      $: () => dk,
+      B: () => Xk,
+      D: () => lk,
+      E: () => vk,
+      G: () => jk,
+      K: () => uk,
+      O: () => Uk,
+      S: () => bk,
+      V: () => Ok,
+      W: () => xk,
+      _: () => Kk,
+      d: () => Jk,
+      db: () => Hk,
+      eb: () => Ek,
+      f: () => pk,
+      h: () => Ik,
+      hb: () => Yk,
+      i: () => gk,
+      ib: () => qk,
+      jb: () => Sk,
+      l: () => nk,
+      p: () => Mk,
+      t: () => Dk,
+      u: () => ek,
+      w: () => ak,
+      x: () => tk
+    });
+    var Qk = Gk(7872),
+      hk = Gk(730),
+      ck = Gk(6992);
+    const xk = "/shader-packs",
+      Hk = `${xk}/publish`,
+      Jk = "/docs/shaders";
+
+    function dk(kk) {
+      return `${xk}/${encodeURIComponent(kk)}`
+    }
+    let Zk = null;
+
+    function jk(kk) {
+      Zk = {
+        path: kk,
+        onPauseMenu: arguments.length > 1 && void 0 !== arguments[1] && arguments[1]
+      }
+    }
+
+    function Mk() {
+      return Zk
+    }
+
+    function nk() {
+      Zk = null
+    }
+
+    function ek(kk) {
+      return kk.playerHasRank("developer") || kk.playerHasRank("admin")
+    }
+    const Xk = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
+      Uk = {
+        terrain: "shaderPackListing:filterTerrain",
+        water: "shaderPackListing:filterWater",
+        models: "shaderPackListing:filterModels",
+        sky: "shaderPackListing:filterSky",
+        sunShadows: "shaderPackListing:filterShadows",
+        strict: "shaderPackListing:filterAllGames"
       };
-      const {
-        apiVersion: lE,
-        keepCircleShadows: DE
-      } = XE;
-      if (!(0, UE.f)(lE)) return {
-        kind: "failed",
-        reason: "apiVersion"
-      };
-      const qE = (0, OE.t)(XE.files);
-      if ("string" === typeof qE) return console.error(`A listed shader pack breaks the pack rules: ${qE}`), {
-        kind: "failed",
-        reason: "invalid"
-      };
-      const cE = await (0, IE.m)(mE, qE);
-      if (!1 === (null === cE || void 0 === cE ? void 0 : cE.ok)) return {
-        kind: "failed",
-        reason: "errors"
-      };
-      const LE = {
-        manifest: (0, uE.j)(EE, {
-          apiVersion: lE,
-          keepCircleShadows: DE
-        }),
-        files: qE
-      };
+
+    function gk(kk, mk) {
+      return kk.withFeatures.includes(mk) ? "with" : kk.withoutFeatures.includes(mk) ? "without" : null
+    }
+
+    function lk(kk) {
+      return null === kk ? "with" : "with" === kk ? "without" : null
+    }
+
+    function pk(kk) {
+      return "with" === kk ? "only" : null === kk ? "include" : void 0
+    }
+
+    function qk(kk, mk) {
+      const Gk = gk(kk, mk),
+        Qk = kk => kk.filter((kk => kk !== mk));
       return {
-        kind: "loaded",
-        stored: (0, CE.toStoredShaderPack)(LE, cE, {
-          packId: EE.packId,
-          sourceHash: EE.sourceHash
+        withFeatures: null === Gk ? [...kk.withFeatures, mk] : Qk(kk.withFeatures),
+        withoutFeatures: "with" === Gk ? [...kk.withoutFeatures, mk] : Qk(kk.withoutFeatures)
+      }
+    }
+    const Ck = "section",
+      Rk = "sort",
+      Pk = "filters",
+      Lk = "q",
+      ik = "banned",
+      Ik = "popular",
+      Tk = "strict";
+
+    function vk(kk) {
+      var mk, Gk, hk;
+      const xk = kk.get(Ck),
+        Hk = (null !== (mk = kk.get(Pk)) && void 0 !== mk ? mk : Tk).split(","),
+        Jk = kk.get(ik);
+      return {
+        section: "favourites" === xk || "mine" === xk ? xk : "explore",
+        sort: null !== (Gk = Qk.H.find((mk => mk === kk.get(Rk)))) && void 0 !== Gk ? Gk : Ik,
+        withFeatures: Xk.filter((kk => Hk.includes(kk) && !Hk.includes(`-${kk}`))),
+        withoutFeatures: Xk.filter((kk => Hk.includes(`-${kk}`))),
+        searchQuery: (null === (hk = kk.get(Lk)) || void 0 === hk ? void 0 : hk.slice(0, Qk.T)) || null,
+        pageNumber: (0, ck.c)(kk.get(ck.b)),
+        banned: "only" === Jk ? "with" : "include" === Jk ? null : "without"
+      }
+    }
+
+    function Sk(kk, mk) {
+      var Gk;
+      const Qk = wk(mk);
+      (0, ck.f)(kk, Ck, "explore" === mk.section ? null : mk.section), (0, ck.f)(kk, Rk, mk.sort === Ik ? null : mk.sort), (0, ck.f)(kk, Pk, Qk === Tk ? null : Qk), (0, ck.f)(kk, Lk, mk.searchQuery), (0, ck.f)(kk, ik, null !== (Gk = pk(mk.banned)) && void 0 !== Gk ? Gk : null), (0, ck.j)(kk, mk.pageNumber)
+    }
+
+    function uk(kk) {
+      const mk = new URLSearchParams;
+      return Sk(mk, {
+        section: "explore",
+        sort: Ik,
+        withFeatures: "strict" === kk ? [kk] : [kk, "strict"],
+        withoutFeatures: [],
+        searchQuery: null,
+        pageNumber: 1,
+        banned: "without"
+      }), `${xk}?${mk.toString()}`
+    }
+
+    function Dk(kk) {
+      return wk(kk) === Tk
+    }
+
+    function ak(kk) {
+      return null !== kk.searchQuery || "with" === kk.banned || wk(kk) !== Tk
+    }
+
+    function wk(kk) {
+      return Xk.flatMap((mk => {
+        const Gk = gk(kk, mk);
+        return "with" === Gk ? [mk] : "without" === Gk ? [`-${mk}`] : []
+      })).join(",")
+    }
+    const Ek = {
+        popular: "shaderPackListing:sortPopular",
+        updated: "shaderPackListing:sortUpdated",
+        newest: "shaderPackListing:sortNewest"
+      },
+      Yk = {
+        forest: "shaderPackListing:viewForest",
+        desert: "shaderPackListing:viewDesert",
+        water: "shaderPackListing:viewWater",
+        night: "shaderPackListing:viewNight",
+        cave: "shaderPackListing:viewCave"
+      };
+
+    function Ok(kk) {
+      return Math.round(100 * Math.max(0, 1 - 1 / kk))
+    }
+
+    function Kk(kk, mk, Gk, hk) {
+      const ck = [];
+      kk.isBanned && ck.push({
+        tone: "warning",
+        text: hk("shaderPackListing:ownerBanned"),
+        detail: null
+      });
+      const {
+        pending: xk
+      } = kk;
+      if (null === kk.brokenError || xk && !xk.error || ck.push({
+          tone: "warning",
+          text: hk("shaderPackListing:ownerBroken"),
+          detail: kk.brokenError
+        }), null !== xk && void 0 !== xk && xk.error) ck.push({
+        tone: "warning",
+        text: hk(mk ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, Qk.o)(xk.error) ? null : xk.error
+      });
+      else if (xk) {
+        const kk = null === xk.renderNotBefore ? 0 : xk.renderNotBefore - Gk,
+          Qk = String(Math.ceil(kk / 6e4)),
+          Hk = hk(mk ? kk > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : kk > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: Qk
+          });
+        ck.push({
+          tone: "info",
+          text: Hk,
+          detail: null
         })
       }
-    }
-  },
-  53946: (EE, mE, XE) => {
-    XE.d(mE, {
-      followListingUpdates: () => ME
-    });
-    var uE = XE(170),
-      OE = XE(25),
-      pE = XE(2032),
-      lE = XE(1448),
-      UE = XE(10098),
-      DE = XE(5766),
-      qE = XE(5758),
-      CE = XE(43482),
-      IE = XE(10127),
-      cE = XE(5777);
-    const LE = ["apiVersion", "invalid", "errors"];
-    async function ME(EE, mE) {
-      const XE = await lE.userContextManager.getCurrentUserContext(),
-        ME = await pE.b.getShaderPackVersions(XE, [mE.packId]),
-        eE = function(EE, mE, XE) {
-          var uE;
-          if (void 0 === XE || "unlisted" === XE.status) return {
-            kind: "none"
-          };
-          if ("banned" === XE.status) return {
-            kind: "remove"
-          };
-          if (!(0, DE.f)(XE.apiVersion)) return {
-            kind: "none"
-          };
-          const {
-            sourceHash: OE,
-            name: pE,
-            ownerName: lE,
-            description: UE
-          } = XE;
-          return OE !== mE.sourceHash && OE !== mE.rejectedSourceHash ? {
-            kind: "update",
-            sourceHash: OE,
-            name: pE,
-            ownerName: lE,
-            description: UE
-          } : pE !== EE.manifest.name || lE !== EE.manifest.author || (UE || null) !== (null !== (uE = EE.manifest.description) && void 0 !== uE ? uE : null) ? {
-            kind: "rename",
-            name: pE,
-            ownerName: lE,
-            description: UE
-          } : {
-            kind: "none"
-          }
-        }(EE, mE, (0, uE.e)(ME, mE.packId));
-      if ("update" === eE.kind && "landingPage" !== OE.e.get("gameState")) return !1;
-      const AE = "update" === eE.kind || "rename" === eE.kind,
-        PE = AE ? await (0, UE.loadPageShaderPackCompiler)() : null;
-      if (AE && null === PE) return console.warn(`Didn't follow shader pack ${mE.packId}'s listing: the shader pack compiler couldn't load`), !0;
-      const oE = await async function(EE, mE, XE, uE) {
-        switch (XE.kind) {
-          case "none":
-            return;
-          case "remove":
-            return null;
-          case "rename":
-            return {
-              ...EE, manifest: {
-                ...EE.manifest,
-                name: XE.name,
-                author: XE.ownerName,
-                description: XE.description || null
-              }
-            };
-          case "update": {
-            if (null === uE) return;
-            const {
-              sourceHash: OE,
-              name: pE,
-              ownerName: lE,
-              description: UE
-            } = XE, DE = await (0, CE.b)({
-              packId: mE.packId,
-              sourceHash: OE,
-              name: pE,
-              ownerName: lE,
-              description: UE
-            }, uE);
-            if ("loaded" === DE.kind && null !== DE.stored.validation) return DE.stored;
-            const qE = "failed" === DE.kind ? DE.reason : "no WebGPU device could check it";
-            return console.warn(`Didn't update shader pack ${mE.packId}: ${qE}`), "failed" === DE.kind && LE.includes(DE.reason) ? {
-              ...EE,
-              listing: {
-                ...mE,
-                rejectedSourceHash: OE
-              }
-            } : void 0
-          }
-        }
-      }(EE, mE, eE, PE);
-      return void 0 === oE || (await (0, IE.replaceShaderPack)(EE, oE, PE) ? (null !== oE && oE.files === EE.files || (0, qE.i)(), !0) : (console.warn("Didn't apply the shader pack listing's update: the stored pack changed or couldn't be written"), JSON.stringify(await (0, cE.e)()) === JSON.stringify(EE)))
-    }
-  },
-  10115: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => CE,
-      i: () => LE,
-      m: () => IE
-    });
-    var uE = XE(5741),
-      OE = XE(10120),
-      pE = XE(10127),
-      lE = XE(5810),
-      UE = XE(803);
-    const DE = 100,
-      qE = ["Not implemented as constant expression", "invalid `switch` case selector value"];
-
-    function CE(EE) {
-      var mE;
-      const XE = null !== (mE = EE.warnings) && void 0 !== mE ? mE : [],
-        uE = EE.errors.length > 0 && 0 === EE.moreErrors && EE.errors.every((EE => null !== EE.file && qE.some((mE => EE.message.includes(mE))) && XE.some((mE => mE.file === EE.file && mE.line === EE.line))));
-      return uE ? {
-        forWarnings: uE,
-        errors: XE,
-        warnings: []
-      } : {
-        forWarnings: uE,
-        errors: EE.errors,
-        warnings: XE
-      }
+      return kk.listed || ck.push({
+        tone: "info",
+        text: hk("shaderPackListing:ownerUnlisted"),
+        detail: null
+      }), ck
     }
 
-    function IE(EE, mE, XE) {
-      let uE = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, UE.w)();
-      return cE(EE, EE.WG(mE, (0, lE.shaderPackTextures)()), XE, uE)
-    }
-    async function cE(EE, mE, XE, OE) {
-      if (mE.errors.length > 0) return ME(EE, mE.errors, mE);
-      const pE = await
-      function(EE) {
-        return (0, UE.e)(EE, "validate the shader pack")
-      }(OE);
-      if (!pE) return null;
-      if (void 0 !== XE && (0, uE.t)(XE)) return ME(EE, [], mE);
-      const lE = await async function(EE) {
-        try {
-          return await EE.requestDevice()
-        } catch (mE) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", mE), null
-        }
-      }(pE);
-      if (!lE) return null;
-      let DE = !1;
-      lE.lost.then((() => {
-        DE = !0
-      }));
-      try {
-        const XE = await Promise.all(mE.validationModules.map((mE => async function(EE, mE, XE) {
-          mE.pushErrorScope("validation");
-          const uE = mE.createShaderModule({
-              code: XE.code
-            }),
-            OE = mE.popErrorScope(),
-            {
-              messages: pE
-            } = await uE.getCompilationInfo(),
-            lE = pE.filter((EE => "error" === EE.type)).map((mE => EE.mapValidationMessage(XE, mE))),
-            UE = await OE;
-          UE && 0 === lE.length && lE.push({
-            file: null,
-            line: 0,
-            message: UE.message,
-            variants: [XE.key]
-          });
-          return lE
-        }(EE, lE, mE))));
-        return DE ? null : ME(EE, EE.xG(XE.flat()), mE)
-      } catch (qE) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", qE), null
-      } finally {
-        lE.destroy()
-      }
-    }
-    async function LE(EE, mE) {
-      var XE, uE;
-      let DE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => mE.WG((0, pE.storedShaderPackFiles)(EE), (0, lE.shaderPackTextures)());
-      if (!(0, pE.shaderPackNeedsCheck)(EE, mE) || (0, pE.isOtherApiVersion)(EE) || null !== (XE = EE.validation) && void 0 !== XE && XE.failedInGame) return EE;
-      const qE = await cE(mE, DE(), (0, OE.shippedPresetOf)(EE), (0, UE.w)());
-      if (!qE) return EE;
-      const CE = !1 === (null === (uE = EE.validation) || void 0 === uE ? void 0 : uE.ok) && !EE.validation.fromRecheck,
-        IE = {
-          ...EE,
-          validation: CE ? qE : {
-            ...qE,
-            fromRecheck: !0
-          }
-        };
-      return await (0, pE.replaceShaderPack)(EE, IE, mE) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), IE
+    function bk(kk) {
+      return Math.max(1, Math.round(kk / 1024))
     }
 
-    function ME(EE, mE, XE) {
-      return {
-        headerVersion: (0, pE.pageShaderPackValidationVersion)(EE),
-        ok: 0 === mE.length,
-        errors: mE.slice(0, DE),
-        moreErrors: Math.max(0, mE.length - DE),
-        offInStrict: XE.offInStrict,
-        warnings: XE.warnings
-      }
+    function tk(kk, mk, Gk) {
+      return kk instanceof hk.b && kk.errorMessageForUser ? kk.errorMessageForUser : mk(Gk)
     }
   },
-  7934: (EE, mE, XE) => {
-    XE.d(mE, {
-      B: () => lE,
-      E: () => uE,
-      H: () => cE,
-      J: () => CE,
-      N: () => yE,
-      Q: () => IE,
-      R: () => qE,
-      c: () => eE,
-      e: () => PE,
-      f: () => AE,
-      h: () => LE,
-      i: () => TE,
-      j: () => ME,
-      l: () => HE,
-      n: () => DE,
-      r: () => OE,
-      u: () => bE,
-      w: () => pE,
-      z: () => UE
+  10306: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => ck
     });
-    const uE = ["forest", "desert", "water", "night", "cave"];
-    const OE = {
+    var Qk = Gk(68),
+      hk = Gk(39);
+
+    function ck(kk, mk) {
+      var Gk;
+      const [ck, xk] = (0, Qk.useState)(null !== (Gk = hk.j.getItem(kk)) && void 0 !== Gk ? Gk : mk);
+      return [ck, mk => {
+        hk.j.setItem(kk, mk), xk(mk)
+      }]
+    }
+  },
+  7872: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      A: () => hk,
+      E: () => Rk,
+      H: () => ck,
+      K: () => Hk,
+      O: () => xk,
+      Q: () => Qk,
+      S: () => Mk,
+      T: () => Zk,
+      X: () => Ck,
+      Y: () => jk,
+      _: () => dk,
+      e: () => Xk,
+      f: () => gk,
+      h: () => Uk,
+      l: () => nk,
+      o: () => qk,
+      r: () => ek,
+      s: () => Pk,
+      w: () => Jk
+    });
+    const Qk = ["forest", "desert", "water", "night", "cave"];
+    const hk = {
         full: {
           width: 3840,
           height: 2160
@@ -327,59 +331,59 @@ export const modules = {
           height: 360
         }
       },
-      pE = ["popular", "updated", "newest"],
-      lE = 3,
-      UE = 32,
-      DE = 300;
+      ck = ["popular", "updated", "newest"],
+      xk = 3,
+      Hk = 32,
+      Jk = 300;
 
-    function qE(EE, mE) {
-      return EE.slice(0, mE).replace(/[\uD800-\uDBFF]$/, "")
+    function dk(kk, mk) {
+      return kk.slice(0, mk).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const CE = 64,
-      IE = 512,
-      cE = 18e5;
+    const Zk = 64,
+      jk = 512,
+      Mk = 18e5;
 
-    function LE(EE) {
-      const mE = EE,
-        XE = null === mE || void 0 === mE ? void 0 : mE.files;
-      return "number" === typeof(null === mE || void 0 === mE ? void 0 : mE.apiVersion) && "string" === typeof mE.name && (null === mE.author || "string" === typeof mE.author) && (void 0 === mE.keepCircleShadows || "boolean" === typeof mE.keepCircleShadows) && "object" === typeof XE && null !== XE && Object.values(XE).every((EE => "string" === typeof EE))
+    function nk(kk) {
+      const mk = kk,
+        Gk = null === mk || void 0 === mk ? void 0 : mk.files;
+      return "number" === typeof(null === mk || void 0 === mk ? void 0 : mk.apiVersion) && "string" === typeof mk.name && (null === mk.author || "string" === typeof mk.author) && (void 0 === mk.keepCircleShadows || "boolean" === typeof mk.keepCircleShadows) && "object" === typeof Gk && null !== Gk && Object.values(Gk).every((kk => "string" === typeof kk))
     }
 
-    function ME(EE, mE) {
+    function ek(kk, mk) {
       return {
-        apiVersion: mE.apiVersion,
-        name: EE.name,
-        author: EE.ownerName,
-        description: EE.description || null,
-        keepCircleShadows: !0 === mE.keepCircleShadows
+        apiVersion: mk.apiVersion,
+        name: kk.name,
+        author: kk.ownerName,
+        description: kk.description || null,
+        keepCircleShadows: !0 === mk.keepCircleShadows
       }
     }
-    const eE = "Bloxdhub",
-      AE = "https://bloxdhub.com/shaders";
+    const Xk = "Bloxdhub",
+      Uk = "https://bloxdhub.com/shaders";
 
-    function PE(EE) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(EE)}`
+    function gk(kk) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(kk)}`
     }
-    const oE = "Screenshot generation failed.",
-      JE = "Its screenshots couldn't be generated:";
+    const lk = "Screenshot generation failed.",
+      pk = "Its screenshots couldn't be generated:";
 
-    function TE(EE) {
-      var mE;
-      return EE === oE || null !== (mE = null === EE || void 0 === EE ? void 0 : EE.startsWith(JE)) && void 0 !== mE && mE
-    }
-
-    function yE(EE, mE) {
-      return `shaderPacks/${EE}/${mE}.json`
+    function qk(kk) {
+      var mk;
+      return kk === lk || null !== (mk = null === kk || void 0 === kk ? void 0 : kk.startsWith(pk)) && void 0 !== mk && mk
     }
 
-    function bE(EE, mE, XE, uE) {
-      return null === mE.renderId ? HE(EE, mE.baselineVersion, XE, uE) : `${EE}/${function(EE,mE,XE,uE){return`shaderPacks/${EE}/${mE}/${XE}-${uE}.webp`}(mE.packId,mE.renderId,XE,uE)}`
+    function Ck(kk, mk) {
+      return `shaderPacks/${kk}/${mk}.json`
     }
 
-    function HE(EE, mE, XE, uE) {
-      return `${EE}/${function(EE,mE,XE){return`shaderPacks/baseline/${EE}/${mE}-${XE}.webp`}(mE,XE,uE)}`
+    function Rk(kk, mk, Gk, Qk) {
+      return null === mk.renderId ? Pk(kk, mk.baselineVersion, Gk, Qk) : `${kk}/${function(kk,mk,Gk,Qk){return`shaderPacks/${kk}/${mk}/${Gk}-${Qk}.webp`}(mk.packId,mk.renderId,Gk,Qk)}`
+    }
+
+    function Pk(kk, mk, Gk, Qk) {
+      return `${kk}/${function(kk,mk,Gk){return`shaderPacks/baseline/${kk}/${mk}-${Gk}.webp`}(mk,Gk,Qk)}`
     }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

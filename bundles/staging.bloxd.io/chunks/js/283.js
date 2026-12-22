@@ -1,641 +1,450 @@
 export const id = 283;
 export const ids = [283];
 export const modules = {
-  41125: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => HE,
-      e: () => hE,
-      i: () => zE
+  38975: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => ak
     });
-    var uE = XE(41116),
-      OE = XE(6498),
-      pE = XE(41134),
-      lE = XE(6502);
-    const UE = new(XE(41141).c)(new URL(XE.p + XE.u(43), XE.b), {
-      name: "figurePictureWorker",
-      type: "module"
-    });
-    var DE = XE(1168),
-      qE = XE(129);
-    const CE = 3e4,
-      IE = 1e4;
-    let cE = null,
-      LE = !1,
-      ME = 0;
-    const eE = new Map;
-    const AE = !1;
-
-    function PE() {
-      return !LE && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, qE.isWebKit)()
-    }
-
-    function oE(EE) {
-      var mE;
-      LE || console.warn(`[loading-character] pictures are taken on the page, as their worker ${EE}`), LE = !0, null === (mE = cE) || void 0 === mE || mE.then((EE => {
-        EE.terminate()
-      }), (() => {})), cE = null;
-      for (const XE of eE.values()) XE("failed");
-      eE.clear()
-    }
-
-    function JE() {
-      return cE ??= (async () => {
-        const EE = await async function() {
-          return await UE.ready(), UE.start()
-        }(), mE = new Promise(((mE, XE) => {
-          EE.onmessage = XE => {
-            var uE;
-            let {
-              data: OE
-            } = XE;
-            "started" !== OE.type ? "failed" !== OE.type ? (null === (uE = eE.get(OE.id)) || void 0 === uE || uE(OE.url), eE.delete(OE.id)) : oE(`failed a picture (${OE.message})`) : mE(EE)
-          }, EE.onerror = EE => {
-            EE.preventDefault();
-            const mE = EE.message || "its script did not load or run";
-            oE(`stopped (${mE})`), XE(new Error(mE))
-          }
-        }));
-        return (0, DE.j)(mE, CE, `did not start in ${CE/1e3} s`).catch((mE => {
-          throw EE.terminate(), mE
-        }))
-      })(), cE
-    }
-    const TE = 480,
-      yE = {
-        page: "bloxd-figure-picture-page",
-        snapshot: "bloxd-figure-picture-snapshot",
-        worker: "bloxd-figure-picture-worker",
-        keep: "bloxd-figure-picture-keep"
-      };
-
-    function bE(EE, mE) {
+    var Qk = Gk(68),
+      hk = Gk(38992),
+      ck = Gk(19),
+      xk = Gk(1424),
+      Hk = Gk(4650),
+      Jk = Gk(7216),
+      dk = Gk(1919),
+      Zk = Gk(2940),
+      jk = Gk(1922),
+      Mk = Gk(4204),
+      nk = Gk(1913),
+      ek = Gk(1533),
+      Xk = Gk(2214),
+      Uk = Gk(2948),
+      gk = Gk(2983),
+      lk = Gk(1355),
+      pk = Gk(730),
+      qk = Gk(1439),
+      Ck = Gk(1362),
+      Rk = Gk(38980),
+      Pk = Gk(2435);
+    const Lk = new Set(Object.keys({
+      invalid: !0,
+      notYetRedeemable: !0,
+      loginRequired: !0,
+      verifyHuman: !0,
+      rateLimited: !0,
+      dailyLimit: !0,
+      notEligible: !0,
+      unavailable: !0
+    }));
+    async function ik(kk, mk, Gk) {
+      let Qk, hk;
       try {
-        performance.measure(EE, {
-          start: mE,
-          end: performance.now()
-        })
-      } catch {}
-    }
-
-    function HE(EE) {
-      const mE = Math.min(EE.width, Math.round(EE.height * OE.g));
-      return {
-        canvas: EE,
-        x: Math.round((EE.width - mE) / 2),
-        width: mE,
-        y: 0,
-        height: EE.height
+        Qk = await mk()
+      } catch (xk) {
+        return console.error("Redeeming a gift card couldn't get a traffic code:", xk), xk instanceof Pk.b ? {
+          ok: !1,
+          reason: "verifyHuman"
+        } : {
+          ok: !1,
+          reason: "failed",
+          unsent: !0
+        }
       }
+      try {
+        hk = await kk(Rk.g, {
+          code: Gk,
+          trafficCode: Qk
+        })
+      } catch (xk) {
+        return xk instanceof pk.b && 435 === xk.httpCode && xk.errorMessageForUser === Rk.h ? {
+          ok: !1,
+          reason: "tooFast"
+        } : (console.error("Redeeming a gift card failed:", xk), {
+          ok: !1,
+          reason: "failed"
+        })
+      }
+      const ck = function(kk) {
+        if ("object" !== typeof kk || null === kk) return null;
+        const mk = kk;
+        if (!0 === mk.ok) {
+          if ("number" !== typeof mk.gems || "number" !== typeof mk.balance) return null;
+          const kk = {
+            ok: !0,
+            gems: mk.gems,
+            balance: mk.balance
+          };
+          return !0 === mk.alreadyRedeemed ? {
+            ...kk,
+            alreadyRedeemed: !0
+          } : kk
+        }
+        if (!1 !== mk.ok || "string" !== typeof mk.reason) return null;
+        switch (mk.reason) {
+          case "notYetRedeemable":
+            return "number" === typeof mk.redeemableAt ? {
+              ok: !1,
+              reason: "notYetRedeemable",
+              redeemableAt: mk.redeemableAt
+            } : null;
+          case "rateLimited":
+          case "dailyLimit":
+            return "number" === typeof mk.retryAt ? {
+              ok: !1,
+              reason: mk.reason,
+              retryAt: mk.retryAt
+            } : null
+        }
+        return {
+          ok: !1,
+          reason: Lk.has(mk.reason) ? mk.reason : "unavailable"
+        }
+      }(hk);
+      return null === ck ? (console.error("Redeeming a gift card got an answer it can't read:", hk), {
+        ok: !1,
+        reason: "failed"
+      }) : ck
+    }
+    var Ik = Gk(38973),
+      Tk = Gk(38989),
+      vk = Gk(1322);
+    const Sk = 6e4,
+      uk = 5e3;
+
+    function Dk(kk) {
+      return null === (0, hk.i)(kk) && kk.replace(/[\s-]/g, "").length >= hk.b
     }
 
-    function hE(EE, mE, XE, OE) {
-      return new Promise((pE => {
-        let UE = !1;
-        const CE = OE => {
-          (0, uE.b)((() => {
-            if (!mE() || !EE.isConnected) return void pE();
-            const uE = HE(EE),
-              cE = jE(uE);
-            if (null === cE) return void pE();
-            if ("II" === XE.wanted(cE.height)) return XE.II(), void pE();
-            const TE = (0, lE.m)(),
-              hE = () => {
-                OE > 1 && mE() ? CE(OE - 1) : pE()
-              },
-              QE = EE => {
-                const mE = performance.now();
-                XE.taken(EE, cE.height, TE), bE(yE.keep, mE)
-              },
-              SE = performance.now(),
-              iE = !UE && AE && PE() ? function(EE, mE) {
-                const {
-                  canvas: XE,
-                  x: uE,
-                  width: OE
-                } = EE;
-                try {
-                  if ((0, qE.isBlink)()) {
-                    const EE = {
-                      resizeWidth: mE.width,
-                      resizeHeight: mE.height,
-                      resizeQuality: "low"
-                    };
-                    return createImageBitmap(XE, uE, 0, OE, XE.height, EE).then((EE => ({
-                      bitmap: EE,
-                      crop: {
-                        x: 0,
-                        width: EE.width
-                      }
-                    })))
-                  }
-                  return createImageBitmap(XE).then((EE => ({
-                    bitmap: EE,
-                    crop: {
-                      x: uE,
-                      width: OE
-                    }
-                  })))
-                } catch {
-                  return null
-                }
-              }(uE, cE) : null;
-            if (null === iE) {
-              const EE = zE(uE);
-              return bE(yE.page, SE), null === EE ? void hE() : (QE(EE), void pE())
+    function ak(kk) {
+      let {
+        initialCode: mk,
+        onSpend: Gk
+      } = kk;
+      const {
+        t: Rk
+      } = (0, xk.F)(), Pk = function() {
+        const kk = (0, Ik.e)(),
+          [mk, Gk] = (0, Qk.useState)(!1);
+        return (0, Qk.useEffect)((() => {
+          if (null !== kk) return;
+          const mk = setTimeout((() => {
+            Gk(!0)
+          }), uk);
+          return () => {
+            clearTimeout(mk)
+          }
+        }), [kk]), null !== kk && void 0 !== kk ? kk : mk ? "on" : null
+      }(), {
+        userContext: Lk,
+        isUserContextUpdating: ak
+      } = (0, lk.b)(), {
+        gameState: wk
+      } = (0, ck.o)(["gameState"]), Ek = (0, gk.b)(), [Yk, Ok] = (0, Qk.useState)((() => function(kk) {
+        if (null === kk) return "";
+        const mk = (0, hk.i)(kk);
+        return null === mk ? kk : (0, hk.e)(mk)
+      }(mk))), [Kk, bk] = (0, Qk.useState)({
+        kind: "enter"
+      }), [tk, Bk] = (0, Qk.useState)(!1), [Nk, Wk] = (0, Qk.useState)(null), [Vk, zk] = (0, Qk.useState)(null), [Ak, yk] = (0, Qk.useState)(0), Fk = (0, Qk.useRef)(null), fk = (0, Qk.useRef)(new Set), rk = (0, hk.i)(Yk), sk = Lk.isLoggedIn();
+      (0, Qk.useEffect)((() => {
+        Wk(null)
+      }), [sk]), (0, Qk.useEffect)((() => {
+        if (null === Vk) return;
+        const kk = setTimeout((() => {
+          zk(null)
+        }), Sk);
+        return () => {
+          clearTimeout(kk)
+        }
+      }), [Vk]);
+      const km = null === Nk || void 0 === Nk ? void 0 : Nk.reason;
+      if ((0, Qk.useEffect)((() => {
+          var kk, mk;
+          "enter" === Kk.kind && "invalid" === km && (null === (kk = Fk.current) || void 0 === kk || kk.focus(), null === (mk = Fk.current) || void 0 === mk || mk.select())
+        }), [Kk.kind, km]), "on" !== Pk) return (0, vk.jsxs)("div", {
+        className: "GiftCardRedeemStep",
+        children: [(0, vk.jsx)(ek.d, {
+          children: Rk("giftCardRedeem:title")
+        }), null === Pk ? (0, vk.jsx)(jk.b, {}) : (0, vk.jsx)("div", {
+          className: "GiftCardRedeemText",
+          children: Rk("offSite" === Pk ? "giftCardRedeem:notHere" : "giftCardRedeem:unavailable")
+        })]
+      });
+      async function mm() {
+        if (null === rk || tk) return;
+        Bk(!0), Wk(null);
+        const kk = await
+        function(kk) {
+          return ik(((kk, mk) => (0, Ck.postJsonWithMetricsCookiesAndJsonResponse)(`${qk.clientSideServerUrls.indexUrl}${kk}`, mk, {
+            retries: 1,
+            onFailedAttempt: kk => {
+              if (!(kk instanceof pk.b && 401 === kk.httpCode)) throw kk
             }
-            bE(yE.snapshot, SE);
-            (async () => {
-              let EE;
-              try {
-                EE = await iE
-              } catch {
-                return UE = !0, void hE()
-              }
-              const mE = await async function(EE, mE, XE, uE) {
-                let OE = null;
-                if (!LE) try {
-                  OE = await JE()
-                } catch (CE) {
-                  oE(`did not start (${String(CE)})`)
-                }
-                if (null === OE || LE) return EE.close(), "failed";
-                const pE = ++ME,
-                  lE = new Promise((EE => {
-                    eE.set(pE, EE)
-                  })),
-                  UE = {
-                    type: "picture",
-                    id: pE,
-                    bitmap: EE,
-                    crop: mE,
-                    width: XE,
-                    height: uE
-                  };
-                try {
-                  OE.postMessage(UE, [EE])
-                } catch (CE) {
-                  return eE.delete(pE), EE.close(), oE(`refused a picture (${String(CE)})`), "failed"
-                }
-                const qE = `did not answer in ${IE/1e3} s`;
-                return (0, DE.j)(lE, IE, qE).catch((() => (oE(qE), "failed")))
-              }(EE.bitmap, EE.crop, cE.width, cE.height).catch((() => "failed"));
-              bE(yE.worker, SE), null !== mE && "failed" !== mE ? (QE(mE), pE()) : hE()
-            })()
+          })), (async () => await (await Ck.userContextManager.getCurrentUserContext()).getTrafficCode()), kk)
+        }(rk), mk = !0 === kk.ok ? null : kk, Gk = "failed" === (null === mk || void 0 === mk ? void 0 : mk.reason) && !0 !== mk.unsent;
+        if ((null === mk || Gk) && Hk.premiumCurrencyWalletStore.refresh(), Ek.current) {
+          if (Bk(!1), Gk && fk.current.add(rk), !0 === kk.ok) {
+            const mk = !0 === kk.alreadyRedeemed && !fk.current.has(rk);
+            return fk.current.delete(rk), bk({
+              kind: "done",
+              gems: kk.gems,
+              balance: kk.balance,
+              alreadyRedeemed: mk
+            }), void(mk || yk((kk => kk + 1)))
+          }
+          Wk(mk), (0, Tk.j)(mk) && (zk(rk), bk({
+            kind: "enter"
+          }))
+        }
+      }
+      const Gm = Nk && (0, vk.jsx)("div", {
+          className: ("notYetRedeemable" === Nk.reason ? "GiftCardRedeemWait" : "GiftCardRedeemError") + " SmallTextBold",
+          children: (0, Tk.e)(Rk, Nk)
+        }),
+        Qm = (0, vk.jsx)(Uk.b, {
+          disabled: tk,
+          onClick: () => {
+            Wk(null), bk({
+              kind: "enter"
+            })
+          },
+          children: Rk("giftCardRedeem:changeCode")
+        });
+      if ("done" === Kk.kind) return (0, vk.jsxs)("div", {
+        className: "GiftCardRedeemStep GiftCardRedeemDone",
+        children: [(0, vk.jsx)(dk.c, {
+          showSignal: Ak
+        }), Kk.alreadyRedeemed ? (0, vk.jsxs)(vk.Fragment, {
+          children: [(0, vk.jsx)(ek.d, {
+            children: Rk("giftCardRedeem:title")
+          }), (0, vk.jsx)("div", {
+            className: "GiftCardRedeemText",
+            children: Rk("giftCardRedeem:alreadyRedeemed")
+          })]
+        }) : (0, vk.jsxs)(vk.Fragment, {
+          children: [(0, vk.jsx)(ek.d, {
+            children: Rk("giftCardRedeem:doneTitle")
+          }), (0, vk.jsxs)("div", {
+            className: "GiftCardRedeemAdded",
+            children: ["+", (0, vk.jsx)(Mk.f, {
+              amount: Kk.gems
+            })]
+          })]
+        }), (0, vk.jsxs)("div", {
+          className: "GiftCardRedeemBalance SmallTextBold",
+          children: [Rk("giftCardRedeem:balance"), " ", (0, vk.jsx)(Mk.f, {
+            amount: Kk.balance
+          })]
+        }), (0, vk.jsx)(nk.k, {
+          className: "GiftCardRedeemPrimary",
+          onClick: Gk,
+          children: Rk("giftCardRedeem:spend")
+        }), (0, vk.jsx)(Uk.b, {
+          onClick: () => {
+            Ok(""), bk({
+              kind: "enter"
+            })
+          },
+          children: Rk("giftCardRedeem:another")
+        })]
+      });
+      if ("confirm" === Kk.kind && (ak || !sk)) return (0, vk.jsxs)("div", {
+        className: "GiftCardRedeemStep",
+        children: [(0, vk.jsx)(ek.d, {
+          children: Rk("giftCardRedeem:loginTitle")
+        }), ak ? (0, vk.jsx)(jk.b, {}) : (0, vk.jsxs)(vk.Fragment, {
+          children: [(0, vk.jsx)("div", {
+            className: "GiftCardRedeemText",
+            children: Rk("giftCardRedeem:loginText")
+          }), (0, vk.jsx)(Zk.d, {
+            showProgressUpdateMessage: !1
+          })]
+        }), Qm]
+      });
+      if ("confirm" === Kk.kind && null !== rk) {
+        const kk = Lk.getPlayerName();
+        return (0, vk.jsxs)("div", {
+          className: "GiftCardRedeemStep",
+          children: [(0, vk.jsx)(ek.d, {
+            children: Rk("giftCardRedeem:title")
+          }), (0, vk.jsx)("div", {
+            className: "GiftCardRedeemText",
+            children: Rk("giftCardRedeem:confirmTo", {
+              name: kk
+            })
+          }), (0, vk.jsx)("div", {
+            className: "GiftCardRedeemCode",
+            children: (0, hk.e)(rk)
+          }), Gm, (0, vk.jsx)(nk.k, {
+            className: "GiftCardRedeemPrimary",
+            loading: tk,
+            padDefaultFocus: !0,
+            onClick: () => {
+              mm()
+            },
+            children: Rk("giftCardRedeem:redeem")
+          }), (0, vk.jsxs)("div", {
+            className: "GiftCardRedeemLinks",
+            children: [Qm, !(0, ck.e)(wk) && (0, vk.jsx)(Uk.b, {
+              disabled: tk,
+              onClick: () => {
+                (0, Jk.d)(Lk.whamm)
+              },
+              children: Rk("giftCardRedeem:switchAccount", {
+                name: kk
+              })
+            })]
+          })]
+        })
+      }
+      const hm = null !== rk && rk !== Vk,
+        cm = () => {
+          hm && (Wk(null), bk({
+            kind: "confirm"
           }))
         };
-        CE(OE)
-      }))
-    }
-
-    function jE(EE) {
-      let {
-        width: mE,
-        height: XE
-      } = EE;
-      if (mE <= 0 || XE <= 0) return null;
-      const uE = Math.min(1, TE / XE);
-      return {
-        width: Math.max(1, Math.round(mE * uE)),
-        height: Math.max(1, Math.round(XE * uE))
-      }
-    }
-
-    function zE(EE) {
-      const mE = jE(EE);
-      if (null === mE) return null;
-      const {
-        canvas: XE,
-        x: uE,
-        width: OE,
-        y: lE,
-        height: UE
-      } = EE, DE = document.createElement("canvas");
-      DE.width = mE.width, DE.height = mE.height;
-      const qE = DE.getContext("2d", {
-        willReadFrequently: !0
-      });
-      return qE ? (qE.drawImage(XE, uE, lE, OE, UE, 0, 0, DE.width, DE.height), (0, pE.c)(qE.getImageData(0, 0, DE.width, DE.height).data) ? DE.toDataURL("image/webp", .85) : null) : null
-    }
-  },
-  41134: (EE, mE, XE) => {
-    function uE(EE) {
-      for (let mE = 3; mE < EE.length; mE += 4)
-        if (0 !== EE[mE]) return !0;
-      return !1
-    }
-    XE.d(mE, {
-      c: () => uE
-    })
-  },
-  38919: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => pE,
-      e: () => qE
-    });
-    var uE = XE(2093),
-      OE = XE(4493);
-
-    function pE(EE) {
-      var mE;
-      return {
-        ...OE.c.store,
-        yaw: OE.c.store.yaw + (null !== (mE = uE.d[EE].previewYaw) && void 0 !== mE ? mE : 0)
-      }
-    }
-
-    function lE(EE, mE) {
-      EE instanceof Promise ? EE.then(mE).catch((EE => {
-        console.error("Couldn't open the preview", EE)
-      })) : mE(EE)
-    }
-    class UE {
-      constructor(EE) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, lE(EE, (EE => {
-          this.closed ? EE.close() : (this.opened = EE, null !== this.size && EE.resize(this.size.width, this.size.height), null !== this.view && EE.show(this.view))
-        }))
-      }
-      show(EE) {
-        var mE;
-        this.view = EE, null === (mE = this.opened) || void 0 === mE || mE.show(EE)
-      }
-      resize(EE, mE) {
-        var XE;
-        this.size = {
-          width: EE,
-          height: mE
-        }, null === (XE = this.opened) || void 0 === XE || XE.resize(EE, mE)
-      }
-      close() {
-        var EE;
-        this.closed = !0, null === (EE = this.opened) || void 0 === EE || EE.close(), this.opened = null
-      }
-    }
-    class DE {
-      constructor(EE) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(EE).then((EE => EE.ready)), lE(EE, (EE => {
-          if (this.closed) EE.close();
-          else {
-            this.opened = EE, null !== this.size && EE.resize(...this.size);
-            for (const [mE, XE] of this.cosmetics) EE.setCosmetic(mE, XE);
-            null !== this.armour && EE.setArmour(this.armour), this.still && EE.setStill(!0), this.sceneShown && EE.showScene(!0), this.parked && EE.setParked(!0)
-          }
-        }))
-      }
-      get dev() {
-        return this.opened.dev
-      }
-      isReady() {
-        var EE, mE;
-        return null !== (EE = null === (mE = this.opened) || void 0 === mE ? void 0 : mE.isReady()) && void 0 !== EE && EE
-      }
-      setCosmetic(EE, mE) {
-        var XE;
-        this.cosmetics.set(EE, mE), null === (XE = this.opened) || void 0 === XE || XE.setCosmetic(EE, mE)
-      }
-      setNametag(EE) {
-        var mE;
-        null === (mE = this.opened) || void 0 === mE || mE.setNametag(EE)
-      }
-      playEmote(EE) {
-        var mE;
-        null === (mE = this.opened) || void 0 === mE || mE.playEmote(EE)
-      }
-      setArmour(EE) {
-        var mE;
-        this.armour = EE, null === (mE = this.opened) || void 0 === mE || mE.setArmour(EE)
-      }
-      showScene(EE) {
-        var mE;
-        this.sceneShown = EE, null === (mE = this.opened) || void 0 === mE || mE.showScene(EE)
-      }
-      setParked(EE) {
-        var mE;
-        this.parked = EE, null === (mE = this.opened) || void 0 === mE || mE.setParked(EE)
-      }
-      setStill(EE) {
-        var mE;
-        this.still = EE, null === (mE = this.opened) || void 0 === mE || mE.setStill(EE)
-      }
-      setOrbit(EE) {
-        var mE;
-        null === (mE = this.opened) || void 0 === mE || mE.setOrbit(EE)
-      }
-      resetCamera() {
-        var EE;
-        null === (EE = this.opened) || void 0 === EE || EE.resetCamera()
-      }
-      setZoom(EE) {
-        var mE;
-        null === (mE = this.opened) || void 0 === mE || mE.setZoom(EE)
-      }
-      async untilDrawn(EE) {
-        var mE;
-        await this.ready, await (null === (mE = this.opened) || void 0 === mE ? void 0 : mE.untilDrawn(EE))
-      }
-      async untilShown() {
-        var EE, mE;
-        await this.ready, await (null === (EE = this.opened) || void 0 === EE || null === (mE = EE.untilShown) || void 0 === mE ? void 0 : mE.call(EE))
-      }
-      drawWaitState() {
-        var EE, mE, XE;
-        return null === this.opened ? {
-          opened: "false"
-        } : null !== (EE = null === (mE = (XE = this.opened).drawWaitState) || void 0 === mE ? void 0 : mE.call(XE)) && void 0 !== EE ? EE : {}
-      }
-      cantDraw() {
-        var EE, mE, XE;
-        return null !== (EE = null === (mE = this.opened) || void 0 === mE || null === (XE = mE.cantDraw) || void 0 === XE ? void 0 : XE.call(mE)) && void 0 !== EE && EE
-      }
-      resize() {
-        for (var EE, mE = arguments.length, XE = new Array(mE), uE = 0; uE < mE; uE++) XE[uE] = arguments[uE];
-        this.size = XE, null === (EE = this.opened) || void 0 === EE || EE.resize(...XE)
-      }
-      close() {
-        var EE;
-        this.closed = !0, null === (EE = this.opened) || void 0 === EE || EE.close(), this.opened = null
-      }
-    }
-    const qE = new class {
-      constructor() {
-        this.host = null, this.makeDefault = null
-      }
-      setHost(EE) {
-        this.host = EE
-      }
-      setDefaultHost(EE) {
-        this.makeDefault = EE
-      }
-      hostNow() {
-        return this.current()
-      }
-      current() {
-        if (null === this.host) {
-          if (null === this.makeDefault) throw new Error("no preview host");
-          this.host = this.makeDefault()
-        }
-        return this.host
-      }
-      openMob(EE) {
-        return new UE(this.current().openMob(EE))
-      }
-      openPet(EE) {
-        return new UE(this.current().openPet(EE))
-      }
-      openMobLineup(EE) {
-        return new UE(this.current().openMobLineup(EE))
-      }
-      client() {
-        return this.current().client
-      }
-      openCharacter(EE, mE) {
-        return new DE(this.current().openCharacter(EE, mE))
-      }
-    }
-  },
-  38912: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => uE.d,
-      g: () => pE,
-      h: () => uE.e
-    });
-    var uE = XE(38919);
-    class OE {
-      constructor() {
-        this.client = "wasm"
-      }
-      open(EE) {
-        return XE.e(218).then((() => XE(12882))).then((EE => EE.loadWasmPreviews())).then((() => {
-          const mE = uE.e.hostNow();
-          if (mE === this) throw new Error("the wasm client's previews set no host");
-          return EE(mE)
-        }))
-      }
-      openMob(EE) {
-        return this.open((mE => mE.openMob(EE)))
-      }
-      openPet(EE) {
-        return this.open((mE => mE.openPet(EE)))
-      }
-      openMobLineup(EE) {
-        return this.open((mE => mE.openMobLineup(EE)))
-      }
-      openCharacter(EE, mE) {
-        return this.open((XE => XE.openCharacter(EE, mE)))
-      }
-    }
-
-    function pE(EE) {
-      return uE.e.openMobLineup(EE)
-    }
-    uE.e.setDefaultHost((() => new OE))
-  },
-  41116: (EE, mE, XE) => {
-    XE.d(mE, {
-      A: () => bE,
-      D: () => hE,
-      b: () => RE,
-      f: () => JE,
-      j: () => sE,
-      l: () => jE,
-      n: () => yE,
-      p: () => HE,
-      q: () => TE,
-      u: () => BE,
-      w: () => zE,
-      z: () => QE
-    });
-    var uE = XE(7189);
-    const OE = 30,
-      pE = 4,
-      lE = 10,
-      UE = 5,
-      DE = 3;
-    let qE = 0,
-      CE = [],
-      IE = !1,
-      cE = !1,
-      LE = null,
-      ME = !1,
-      eE = Number.NEGATIVE_INFINITY,
-      AE = [],
-      PE = [],
-      oE = [];
-
-    function JE() {
-      0 === qE && (IE = !1, cE = !1, LE = null, ME = !1), qE++;
-      let EE = !1;
-      return () => {
-        EE || (EE = !0, qE--)
-      }
-    }
-
-    function TE() {
-      var EE;
-      let mE = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : OE,
-        XE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      qE + CE.length === 0 && (IE = !1);
-      const uE = {
-        fps: mE,
-        costAware: null !== (EE = XE.costAware) && void 0 !== EE && EE
-      };
-      return uE.costAware && !CE.some(SE) && (PE = []), CE.push(uE), () => {
-        const EE = CE.indexOf(uE);
-        EE >= 0 && CE.splice(EE, 1)
-      }
-    }
-
-    function yE(EE) {
-      EE && !cE && (cE = !0, LE = performance.now())
-    }
-
-    function bE() {
-      return LE
-    }
-
-    function HE(EE) {
-      ME = EE
-    }
-
-    function hE() {
-      return ME
-    }
-
-    function jE(EE) {
-      IE = EE
-    }
-
-    function zE() {
-      return qE > 0
-    }
-
-    function QE(EE) {
-      if ((0, uE.d)(EE), qE + CE.length > 0) {
-        const mE = iE() ? PE.length < DE ? 0 : Math.min(...PE) : 0;
-        if (IE || EE - eE < function(EE, mE) {
-            return Math.max(1e3 / EE, lE * mE)
-          }(Math.min(qE > 0 ? OE : 1 / 0, ...CE.map((EE => EE.fps))), mE) - pE) return !1
-      }
-      return eE = EE, !0
-    }
-
-    function SE(EE) {
-      return EE.costAware
-    }
-
-    function iE() {
-      return 0 === qE && CE.length > 0 && CE.every(SE)
-    }
-
-    function sE() {
-      const EE = {
-        draws: 0,
-        costMs: 0,
-        maxMs: 0
-      };
-      return oE.push(EE), () => (oE = oE.filter((mE => mE !== EE)), EE)
-    }
-
-    function RE(EE) {
-      return AE.push(EE), () => {
-        AE = AE.filter((mE => mE !== EE))
-      }
-    }
-
-    function BE(EE) {
-      iE() && (PE.push(EE), PE.length > UE && PE.shift());
-      for (const uE of oE) uE.draws++, uE.costMs += EE, uE.maxMs = Math.max(uE.maxMs, EE);
-      if (0 === AE.length) return;
-      const mE = AE;
-      AE = [];
-      for (const uE of mE) try {
-        uE()
-      } catch (XE) {
-        console.warn("[bloxd-previews] an after-draw callback threw", XE)
-      }
-    }
-  },
-  41141: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => OE
-    });
-    const uE = {
-      wait: function(EE) {
-        return new Promise((mE => {
-          setTimeout(mE, EE)
-        }))
-      },
-      stallMs: 2e4
-    };
-    class OE {
-      constructor(EE) {
-        let mE = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : uE;
-        this.url = EE, this.options = mE, this.timing = XE, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = EE
-      }
-      ready() {
-        if (null === this.fetched) {
-          const EE = new AbortController;
-          this.fetchAbort = EE, this.fetched = this.fetchWithRetries(EE.signal).then((mE => (this.fetchAbort === EE && (this.fetchAbort = null), mE)))
-        }
-        return this.fetched
-      }
-      cancel() {
-        null !== this.fetchAbort && (this.fetchAbort.abort(), this.fetchAbort = null, this.fetched = null)
-      }
-      forgetFailedFetch() {
-        this.fetched = null
-      }
-      get href() {
-        return this.url.href
-      }
-      start() {
-        return new Worker(this.scriptUrl, this.options)
-      }
-      async fetchWithRetries(EE) {
-        for (let mE = 0;; mE++) {
-          const XE = new URL(this.url);
-          if (mE > 0 && XE.searchParams.set("cache-bust", `${Date.now()}-${mE}`), await this.fetchWhole(XE, EE)) return this.scriptUrl = XE, !0;
-          if (mE >= 3 || EE.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** mE), EE.aborted) return !1
-        }
-      }
-      async fetchWhole(EE, mE) {
-        const XE = new AbortController;
-        let uE;
-        const OE = () => {
-            clearTimeout(uE), uE = setTimeout((() => {
-              XE.abort()
-            }), this.timing.stallMs)
+      return (0, vk.jsxs)("div", {
+        className: "GiftCardRedeemStep",
+        "data-replay-mask-input": !0,
+        children: [(0, vk.jsx)(ek.d, {
+          children: Rk("giftCardRedeem:title")
+        }), (0, vk.jsx)(Xk.d, {
+          className: "GiftCardRedeemInput",
+          domRef: Fk,
+          defaultValue: Yk,
+          placeholderText: Rk("giftCardRedeem:codePlaceholder"),
+          ariaLabel: Rk("giftCardRedeem:codeLabel"),
+          maxLength: 32,
+          autoCapitalize: "characters",
+          autoCorrect: "off",
+          enterKeyHint: "go",
+          onValueChange: kk => {
+            Ok(kk), null === Nk || null !== Vk && (0, hk.i)(kk) === Vk || Wk(null)
           },
-          pE = () => {
-            XE.abort()
-          };
-        mE.addEventListener("abort", pE, {
-          once: !0
-        }), OE();
-        try {
-          var lE;
-          const mE = await fetch(EE, {
-            signal: XE.signal
+          onEnter: cm
+        }), Gm, null === Nk && Dk(Yk) && (0, vk.jsx)("div", {
+          className: "GiftCardRedeemError SmallTextBold",
+          children: Rk("giftCardRedeem:codeShape")
+        }), (0, vk.jsx)(nk.k, {
+          className: "GiftCardRedeemPrimary",
+          disabled: !hm,
+          onClick: cm,
+          children: Rk("general:continue")
+        })]
+      })
+    }
+  },
+  38973: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => ck,
+      g: () => xk
+    });
+    var Qk = Gk(110),
+      hk = Gk(4176);
+
+    function ck() {
+      const kk = Qk.featureFlags.isOwnTopLevelSite,
+        mk = hk.c.useAnswer(kk);
+      return kk ? null === mk ? null : mk ? "on" : "off" : "offSite"
+    }
+
+    function xk() {
+      return "on" === ck()
+    }
+  },
+  38989: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => xk,
+      h: () => hk,
+      j: () => Hk
+    });
+    var Qk = Gk(38980);
+
+    function hk(kk) {
+      return new Date(kk).toLocaleString(void 0, {
+        dateStyle: "medium",
+        timeStyle: "short"
+      })
+    }
+
+    function ck(kk) {
+      const mk = new Date(kk);
+      return mk.toDateString() === (new Date).toDateString() ? mk.toLocaleTimeString(void 0, {
+        timeStyle: "short"
+      }) : hk(kk)
+    }
+
+    function xk(kk, mk) {
+      switch (mk.reason) {
+        case "notYetRedeemable":
+          return kk("giftCardRedeem:notYetRedeemable", {
+            time: hk(mk.redeemableAt)
           });
-          if (!mE.ok) return !1;
-          const uE = null === (lE = mE.body) || void 0 === lE ? void 0 : lE.getReader();
-          if (!uE) return !1;
-          for (;;) {
-            const {
-              done: EE
-            } = await uE.read();
-            if (EE) return !0;
-            OE()
-          }
-        } catch {
-          return !1
-        } finally {
-          clearTimeout(uE), mE.removeEventListener("abort", pE)
-        }
+        case "verifyHuman":
+          return kk("accountRecovery:verifyHuman");
+        case "tooFast":
+          return kk(Qk.h);
+        case "rateLimited":
+        case "dailyLimit":
+          return kk(`giftCardRedeem:${mk.reason}`, {
+            time: ck(mk.retryAt)
+          });
+        case "invalid":
+        case "loginRequired":
+        case "notEligible":
+        case "unavailable":
+        case "failed":
+          return kk(`giftCardRedeem:${mk.reason}`)
       }
+    }
+
+    function Hk(kk) {
+      return "invalid" === kk.reason || "notYetRedeemable" === kk.reason
+    }
+  },
+  38980: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => hk,
+      g: () => Qk,
+      h: () => ck,
+      l: () => Hk,
+      n: () => xk
+    });
+    const Qk = "/index/gift-cards/redeem",
+      hk = "/index/gift-cards/purchased",
+      ck = "giftCardRedeem:tooFast";
+
+    function xk(kk) {
+      return "notRequired" !== (null === kk || void 0 === kk ? void 0 : kk.cancellationWaiver)
+    }
+    const Hk = {
+      cancellationWaiver: "1"
+    }
+  },
+  38992: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => hk,
+      e: () => Hk,
+      i: () => xk
+    });
+    const Qk = "0123456789ABCDEFGHJKMNPQRSTVWXYZ",
+      hk = 16,
+      ck = 4;
+
+    function xk(kk) {
+      const mk = kk.toUpperCase().replace(/[\s-]/g, "").replace(/O/g, "0").replace(/[IL]/g, "1");
+      if (mk.length !== hk) return null;
+      for (const Gk of mk)
+        if (!Qk.includes(Gk)) return null;
+      return mk
+    }
+
+    function Hk(kk) {
+      const mk = [];
+      for (let Gk = 0; Gk < kk.length; Gk += ck) mk.push(kk.slice(Gk, Gk + ck));
+      return mk.join("-")
     }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

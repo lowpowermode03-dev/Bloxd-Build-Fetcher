@@ -1,0 +1,854 @@
+.CharCustomisationBody {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner {
+  --charItemsWidth: min(46rem, 60%);
+  align-items: stretch;
+  display: flex;
+  flex-grow: 1;
+  min-height: 0;
+  overflow: hidden;
+  position: relative;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper {
+  background: rgba(23, 29, 51, .6);
+  box-sizing: border-box;
+  flex-shrink: 0;
+  height: 100%;
+  isolation: isolate;
+  overflow-y: auto;
+  padding-bottom: calc(1rem + var(--notchBottom));
+  position: relative;
+  scroll-padding-bottom: var(--notchBottom);
+  scrollbar-gutter: stable;
+  width: var(--charItemsWidth)
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSection {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 40rem;
+  padding: 0 1.4rem 1rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSection.CharCustomisationSectionPending {
+  min-height: 40rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionHeading {
+  align-items: center;
+  background-color: #222c4d;
+  border-bottom: .2rem solid hsla(0, 0%, 96%, .1);
+  color: #ffb914;
+  display: flex;
+  font-size: 1.8rem;
+  gap: .6rem;
+  margin: 0 0 .5rem;
+  padding: .6rem .25rem;
+  position: sticky;
+  top: calc(var(--tabbedMenuCornerClear, 0px)*-1);
+  z-index: 2
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationFirstPersonToggle {
+  align-items: center;
+  color: #d2d2d2;
+  cursor: pointer;
+  display: flex;
+  font-size: .7em;
+  gap: .6rem;
+  margin-left: auto
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationBodyHeader {
+  align-items: center;
+  background-color: #2e3a66;
+  color: #ffb914;
+  display: flex;
+  gap: .5rem;
+  margin-bottom: .5rem;
+  padding: .5rem 1rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationBodyHeader .GoldButton {
+  margin-left: 1rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationBodyHeader .GoldButton .ButtonBody {
+  padding: .3rem .5rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .EmoteLoadoutSummary {
+  background-color: rgba(57, 73, 128, .4);
+  border: .3rem solid #394980;
+  box-sizing: border-box;
+  color: #ffb914;
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+  margin-bottom: .5rem;
+  padding: .5rem .75rem;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .EmoteLoadoutSummary .EmoteLoadoutSummaryText {
+  font-size: 1.4rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .EmoteLoadoutSummary .EmoteLoadoutSummaryHint {
+  color: #d2d2d2;
+  font-size: 1.1rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationActions {
+  align-items: stretch;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  padding-bottom: 1rem;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationActions .GoldButton {
+  flex: 1 1 10rem;
+  font-size: 1.1rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationActions .GoldButton .ButtonBody {
+  white-space: normal
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationGroup {
+  background-color: rgba(57, 73, 128, .4);
+  border: .3rem solid #394980;
+  font-size: .8rem;
+  margin-bottom: .5rem;
+  overflow: hidden;
+  position: relative
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationGroup .CharCustomisationGroupLabel {
+  color: #ffb914;
+  font-size: 1.5rem;
+  font-weight: 800;
+  padding: .4rem .75rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems {
+  grid-gap: .5rem;
+  align-items: center;
+  display: grid;
+  gap: .5rem;
+  grid-template-columns: repeat(6, minmax(0, 1fr))
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems.CharCustomisationSectionItemsWide {
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems+.CharCustomisationSectionItems {
+  margin-top: .5rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper {
+  margin: 0;
+  width: auto
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.CharCustomPartWrapperProfileEffect {
+  box-sizing: border-box;
+  height: 4rem;
+  padding: .3rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper {
+  align-items: center;
+  background-color: rgba(179, 130, 14, .2);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: center;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPart {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-bottom: .3rem;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPart .EmoteCustomPartIcon {
+  aspect-ratio: 1/1;
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPart .EmoteCustomPartLabel {
+  color: #ffce5b;
+  font-size: 1rem;
+  text-align: center
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer {
+  align-items: stretch;
+  display: flex;
+  height: 2.5rem;
+  justify-content: center;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartSlotBadge {
+  align-items: center;
+  background-color: #ffb914;
+  color: #2e3a66;
+  display: flex;
+  font-size: 1rem;
+  justify-content: center;
+  padding: 0 .3rem;
+  pointer-events: none;
+  width: 1.5rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartToggle {
+  align-items: center;
+  background-color: #ffb914;
+  border: none;
+  color: #2e3a66;
+  cursor: pointer;
+  display: flex;
+  flex-grow: 1;
+  font-size: 1.2rem;
+  justify-content: center;
+  transition: transform .1s, background-color .1s
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartToggle.EmoteCustomPartToggleEquipped {
+  background-color: #e94646
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartToggle.EmoteCustomPartToggleDisabled {
+  cursor: not-allowed;
+  opacity: .4
+}
+
+@media(hover:hover) {
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartToggle.EmoteCustomPartToggleDisabled:hover {
+    transform: none
+  }
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartToggle.EmoteCustomPartToggleDisabled.pad-focused {
+  transform: none
+}
+
+@media(hover:none) {
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartToggle.EmoteCustomPartToggleDisabled:active {
+    transform: none
+  }
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper {
+  align-items: center;
+  border: .2rem solid transparent;
+  cursor: pointer;
+  display: flex;
+  height: 7rem;
+  justify-content: center;
+  margin: .5rem;
+  position: relative;
+  transition: transform .1s, background-color .1s, border-color .1s;
+  width: 7rem
+}
+
+@media(hover:hover) {
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper:hover {
+    transform: scale(1.05)
+  }
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper.pad-focused {
+  transform: scale(1.05)
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper.SelectedCharCustomPartWrapper {
+  background-color: rgba(255, 185, 20, .15);
+  border-color: #ffb914
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper.TryingOnCharCustomPartWrapper {
+  background-color: rgba(255, 185, 20, .15);
+  border-color: #ffb914;
+  border-style: dashed
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper.DisabledCharCustomPartWrapper {
+  filter: brightness(.5)
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .LockedCosmeticIcon {
+  color: #ffb914;
+  font-size: 2rem;
+  opacity: .7;
+  position: absolute;
+  right: 50%;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
+  top: 50%;
+  transform: translate(50%, -50%)
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .LockedCosmeticIcon .svg-inline--fa,
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .LockedCosmeticIcon.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .LockedCosmeticIcon .svg-inline--fa path:only-of-type,
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .LockedCosmeticIcon.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPartColoursIcon {
+  bottom: .3rem;
+  color: #fff;
+  font-size: 1.1rem;
+  position: absolute;
+  right: .3rem;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPartColoursIcon .svg-inline--fa,
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPartColoursIcon.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPartColoursIcon .svg-inline--fa path:only-of-type,
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPartColoursIcon.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPart {
+  height: 85%;
+  width: 85%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPart.CharCustomProfileEffect {
+  height: 100%;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid {
+  grid-gap: .5rem;
+  box-sizing: border-box;
+  display: grid;
+  gap: .5rem;
+  grid-template-columns: repeat(4, 1fr);
+  padding: .5rem;
+  width: 100%
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard {
+  align-items: center;
+  border: .2rem solid transparent;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  position: relative;
+  transition: transform .15s, border-color .15s, background-color .15s
+}
+
+@media(hover:hover) {
+  .CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard:hover {
+    transform: scale(1.05)
+  }
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard.pad-focused {
+  transform: scale(1.05)
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard.CharacterPresetCardActive {
+  background-color: rgba(255, 185, 20, .15);
+  border-color: #ffb914
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard.CharacterPresetCardTryingOn {
+  background-color: rgba(255, 185, 20, .15);
+  border-color: #ffb914;
+  border-style: dashed
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard .LockedCosmeticIcon {
+  color: #ffb914;
+  font-size: 2.4rem;
+  opacity: .7;
+  position: absolute;
+  right: 50%;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
+  top: 50%;
+  transform: translate(50%, -50%)
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard .LockedCosmeticIcon .svg-inline--fa,
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard .LockedCosmeticIcon.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard .LockedCosmeticIcon .svg-inline--fa path:only-of-type,
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard .LockedCosmeticIcon.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard .CharacterPresetCardPreview {
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 10rem;
+  width: 8rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreviewColumn {
+  inset: 0;
+  position: absolute
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreviewColumn>.CharCustomisationPiecePanel {
+  left: calc(var(--charItemsWidth) + 1rem);
+  max-height: calc(100% - 2rem - var(--notchBottom));
+  position: absolute;
+  top: calc(50% - var(--notchBottom)/2);
+  transform: translateY(-50%)
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreviewColumn>.CharCustomisationPreviewActions {
+  bottom: calc(1rem + var(--notchBottom));
+  display: flex;
+  justify-content: flex-end;
+  left: calc(var(--charItemsWidth) + 1rem);
+  pointer-events: none;
+  position: absolute;
+  right: 1rem
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreviewColumn>.CharCustomisationPreviewActions .CharCustomisationGet {
+  font-size: 1.25rem;
+  min-width: 0;
+  pointer-events: auto
+}
+
+@media(pointer:coarse) {
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreviewColumn>.CharCustomisationPreviewActions .CharCustomisationGet {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreview {
+  align-items: center;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  left: 0;
+  min-height: 0;
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+  width: calc(100% + var(--charItemsWidth))
+}
+
+.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreviewFallback {
+  font-size: 5rem
+}
+
+@media(orientation:portrait)and (max-width:1200px) {
+  .CharCustomisationBody .CharCustomisationBodyInner {
+    --charItemsWidth: min(calc(11.2rem + 1.5vmin), 60%)
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper {
+    overflow-x: hidden
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSection {
+    padding-left: .9rem;
+    padding-right: .9rem
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionHeading {
+    font-size: 1.4rem
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionHeading.CharCustomisationSectionHeadingSwitch {
+    flex-wrap: wrap
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationFirstPersonToggle {
+    flex-basis: 100%;
+    justify-content: space-between;
+    margin-left: 0
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems,
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems.CharCustomisationSectionItemsWide {
+    grid-template-columns: minmax(0, 1fr)
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper {
+    justify-self: center
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper,
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper {
+    width: 7rem
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.CharCustomPartWrapperProfileEffect {
+    width: 100%
+  }
+
+  .CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid {
+    grid-template-columns: minmax(0, 1fr)
+  }
+}
+
+.SavedOutfits .SavedOutfitSlot {
+  display: grid;
+  position: relative
+}
+
+.SavedOutfits.CharCustomisationGroup .CharacterPresetsGrid.SavedOutfitsGrid {
+  padding-top: 1.75rem
+}
+
+.SavedOutfits .SavedOutfitDeleteButton {
+  background: none;
+  border: none;
+  bottom: calc(100% - .5rem);
+  box-sizing: content-box;
+  color: inherit;
+  color: #d2d2d2;
+  cursor: pointer;
+  font: inherit;
+  font-size: 1.2rem;
+  letter-spacing: inherit;
+  line-height: inherit;
+  line-height: 1;
+  margin: 0;
+  padding: .4rem .65rem;
+  position: absolute;
+  right: .4rem;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit;
+  z-index: 1
+}
+
+@media(hover:hover) {
+  .SavedOutfits .SavedOutfitDeleteButton:hover {
+    color: #f39898
+  }
+}
+
+.SavedOutfits .SavedOutfitDeleteButton.pad-focused {
+  color: #f39898
+}
+
+@media(hover:none) {
+  .SavedOutfits .SavedOutfitDeleteButton:active {
+    color: #f39898
+  }
+}
+
+@media(pointer:coarse) {
+  .SavedOutfits .SavedOutfitDeleteButton:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) max(1.2rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+@media(orientation:portrait)and (max-width:1200px) {
+  .SavedOutfits.CharCustomisationGroup .CharacterPresetsGrid.SavedOutfitsGrid {
+    padding-top: .5rem
+  }
+
+  .SavedOutfits .SavedOutfitSlot.SavedOutfitSlotFilled {
+    padding-right: 2rem
+  }
+
+  .SavedOutfits .SavedOutfitDeleteButton {
+    bottom: auto;
+    right: .25rem;
+    top: .4rem
+  }
+}
+
+@media(orientation:portrait)and (max-width:1200px)and (pointer:coarse) {
+  .SavedOutfits .SavedOutfitDeleteButton:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+@media(hover:hover) {
+  .SavedOutfits .SavedOutfitSlot:hover .SavedOutfitCard {
+    transform: scale(1.05)
+  }
+}
+
+.SavedOutfits .SavedOutfitSlot.pad-focused .SavedOutfitCard {
+  transform: scale(1.05)
+}
+
+.SavedOutfits .SavedOutfitCard {
+  font-size: 1rem;
+  font-weight: 800;
+  justify-content: center;
+  min-height: 10rem;
+  overflow: hidden
+}
+
+.SavedOutfits .SavedOutfitCard.SavedOutfitCardEmpty {
+  color: #d2d2d2
+}
+
+.SavedOutfits .SavedOutfitCard .SavedOutfitCardPicture {
+  font-size: 4rem;
+  isolation: isolate;
+  padding-bottom: .34em
+}
+
+.SavedOutfits .SavedOutfitCard .SecondaryButton {
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .SavedOutfits .SavedOutfitCard .SecondaryButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@media(orientation:portrait)and (max-width:1200px) {
+  .SavedOutfits .SavedOutfitCard.SavedOutfitCardEmpty {
+    min-height: 0;
+    padding: .5rem
+  }
+}
+
+@media(orientation:portrait)and (max-width:1200px)and (pointer:coarse) {
+  .SavedOutfits .SavedOutfitCard.SavedOutfitCardEmpty {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.RankLockedCosmeticPopup .RankLockedCosmeticPicture {
+  align-items: center;
+  background-color: #3c4b68;
+  display: flex;
+  height: 8rem;
+  justify-content: center;
+  margin: 1rem auto;
+  width: 8rem
+}
+
+.RankLockedCosmeticPopup .RankLockedCosmeticPicture .CharCustomPart {
+  height: 85%;
+  width: 85%
+}
+
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.CharCustomisationPiecePanel {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  max-height: 100%;
+  padding: .5rem
+}
+
+.CharCustomisationPiecePanel .CharCustomisationPiecePanelIcon {
+  color: #ffb914;
+  flex-shrink: 0;
+  font-size: 1.6rem
+}
+
+.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  min-height: 0;
+  overflow-y: auto;
+  padding: .2rem;
+  scrollbar-color: #3c4b68 transparent;
+  scrollbar-width: thin
+}
+
+.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours::-webkit-scrollbar {
+  height: 6px;
+  width: 6px
+}
+
+.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours::-webkit-scrollbar-track {
+  background-color: transparent
+}
+
+.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours::-webkit-scrollbar-thumb {
+  background-color: #3c4b68;
+  border-radius: 0
+}
+
+.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours .CosmeticColorOption {
+  border: .2rem solid #101010;
+  box-sizing: border-box;
+  cursor: pointer;
+  flex-shrink: 0;
+  height: 2.6rem;
+  padding: 0;
+  transition: transform .15s;
+  width: 2.6rem
+}
+
+@media(hover:hover) {
+  .CharCustomisationPiecePanel .CharCustomisationPiecePanelColours .CosmeticColorOption:hover {
+    transform: scale(1.1)
+  }
+}
+
+.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours .CosmeticColorOption.pad-focused {
+  transform: scale(1.1)
+}
+
+@media(hover:none) {
+  .CharCustomisationPiecePanel .CharCustomisationPiecePanelColours .CosmeticColorOption:active {
+    transform: scale(1.1)
+  }
+}
+
+.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours .CosmeticColorOption.CosmeticColorOptionSelected {
+  border: .25rem solid #ffb914
+}

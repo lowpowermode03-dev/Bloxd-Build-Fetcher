@@ -1,565 +1,565 @@
 export const id = 73;
 export const ids = [73];
 export const modules = {
-  42460: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      recoverReplayTails: () => gE
+  42894: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      recoverReplayTails: () => Yk
     });
-    var uE = XE(42362),
-      OE = XE(51),
-      pE = XE(42346),
-      lE = XE(42331),
-      UE = XE(42357),
-      DE = XE(1562);
-    const qE = 35e3;
-    async function CE(EE, mE, XE) {
-      const uE = {
-          token: EE.token,
-          sequence: mE
+    var Qk = Gk(42811),
+      hk = Gk(39),
+      ck = Gk(42794),
+      xk = Gk(42774),
+      Hk = Gk(42804),
+      Jk = Gk(1450);
+    const dk = 35e3;
+    async function Zk(kk, mk, Gk) {
+      const Qk = {
+          token: kk.token,
+          sequence: mk
         },
-        OE = (0, DE.y)(qE),
-        pE = void 0 === XE ? OE : (0, DE.q)([XE, OE]);
-      let lE = !1;
+        hk = (0, Jk.A)(dk),
+        ck = void 0 === Gk ? hk : (0, Jk.q)([Gk, hk]);
+      let xk = !1;
       try {
-        const mE = await fetch(EE.releaseUrl, {
+        const mk = await fetch(kk.releaseUrl, {
           method: "POST",
           headers: {
             "Content-Type": "text/plain"
           },
-          body: JSON.stringify(uE),
-          signal: pE
+          body: JSON.stringify(Qk),
+          signal: ck
         });
-        if (503 === mE.status) {
+        if (503 === mk.status) {
           const {
-            reason: EE
-          } = await mE.json();
-          lE = "release_retrying" === EE || "shutting_down" === EE
+            reason: kk
+          } = await mk.json();
+          xk = "release_retrying" === kk || "shutting_down" === kk
         }
-        if (!mE.ok) throw new Error(`HTTP ${mE.status}`);
-        const XE = await mE.json();
-        return "stored" === XE.outcome ? XE.stored : null
-      } catch (UE) {
-        if (pE.aborted || lE) throw UE;
-        return console.warn(`Session replay couldn't ask the part joiner about video segment ${mE}; uploading it from the journal.`, UE), null
+        if (!mk.ok) throw new Error(`HTTP ${mk.status}`);
+        const Gk = await mk.json();
+        return "stored" === Gk.outcome ? Gk.stored : null
+      } catch (Hk) {
+        if (ck.aborted || xk) throw Hk;
+        return console.warn(`Session replay couldn't ask the part joiner about video segment ${mk}; uploading it from the journal.`, Hk), null
       }
     }
-    var IE = XE(42383),
-      cE = XE(42430),
-      LE = XE(7302),
-      ME = XE(42452);
-    var eE = XE(42391);
-    async function AE(EE, mE, XE) {
-      if (!EE.mayStartUpload()) return "retryLater";
+    var jk = Gk(42825),
+      Mk = Gk(42862),
+      nk = Gk(7258),
+      ek = Gk(42887);
+    var Xk = Gk(42827);
+    async function Uk(kk, mk, Gk) {
+      if (!kk.mayStartUpload()) return "retryLater";
       const {
-        kind: uE,
-        sequence: OE,
-        contentType: pE
-      } = XE;
-      let lE;
+        kind: Qk,
+        sequence: hk,
+        contentType: ck
+      } = Gk;
+      let xk;
       try {
-        lE = await XE.bytes()
-      } catch (UE) {
-        return console.warn(`Session replay couldn't mux late ${uE} segment ${OE}; skipping it.`, UE), "refused"
+        xk = await Gk.bytes()
+      } catch (Hk) {
+        return console.warn(`Session replay couldn't mux late ${Qk} segment ${hk}; skipping it.`, Hk), "refused"
       }
       try {
-        const XE = EE.transportFor(mE),
-          UE = await XE.requestPutUrl({
-            uploadToken: mE.uploadToken,
-            kind: uE,
-            sequence: OE,
-            contentType: pE,
-            byteLength: lE.byteLength,
+        const Gk = kk.transportFor(mk),
+          Hk = await Gk.requestPutUrl({
+            uploadToken: mk.uploadToken,
+            kind: Qk,
+            sequence: hk,
+            contentType: ck,
+            byteLength: xk.byteLength,
             late: !0
           });
-        return "rejected" in UE ? (console.warn(`Session replay late ${uE} segment ${OE} refused: ${UE.reason}`), UE.retryable ? "retryLater" : "refused") : (await XE.put(UE.uploadUrl, lE, pE, UE.ifNoneMatch), "uploaded")
-      } catch (UE) {
-        return console.warn(`Session replay late ${uE} segment ${OE} upload failed; trying again later.`, UE), "retryLater"
+        return "rejected" in Hk ? (console.warn(`Session replay late ${Qk} segment ${hk} refused: ${Hk.reason}`), Hk.retryable ? "retryLater" : "refused") : (await Gk.put(Hk.uploadUrl, xk, ck, Hk.ifNoneMatch), "uploaded")
+      } catch (Hk) {
+        return console.warn(`Session replay late ${Qk} segment ${hk} upload failed; trying again later.`, Hk), "retryLater"
       }
     }
-    async function PE(EE, mE, XE) {
-      var uE;
-      const OE = EE.nowMs(),
-        pE = (null !== (uE = XE.domSegments) && void 0 !== uE ? uE : []).filter((EE => EE.endMs <= OE));
-      for (const lE of [...XE.videoSegments, ...XE.telemetrySegments, ...pE]) XE.endedAtMs = Math.max(XE.endedAtMs, lE.endMs);
-      for (const lE of (0, eE.e)({
-          uploadToken: mE.uploadToken,
-          manifest: XE,
+    async function gk(kk, mk, Gk) {
+      var Qk;
+      const hk = kk.nowMs(),
+        ck = (null !== (Qk = Gk.domSegments) && void 0 !== Qk ? Qk : []).filter((kk => kk.endMs <= hk));
+      for (const xk of [...Gk.videoSegments, ...Gk.telemetrySegments, ...ck]) Gk.endedAtMs = Math.max(Gk.endedAtMs, xk.endMs);
+      for (const xk of (0, Xk.e)({
+          uploadToken: mk.uploadToken,
+          manifest: Gk,
           creatorGrants: [],
           late: !0
         })) {
-        const XE = await EE.postManifest(mE, lE);
-        if ("uploaded" !== XE) return XE
+        const Gk = await kk.postManifest(mk, xk);
+        if ("uploaded" !== Gk) return Gk
       }
       return "uploaded"
     }
-    var oE = XE(42467),
-      JE = XE(42482),
-      TE = XE(42544),
-      yE = XE(42575),
-      bE = XE(42558);
-    class HE {
-      constructor(EE, mE, XE, uE, OE) {
-        this.frameDurationS = XE, this.onFragment = OE, this.firstTimestampUs = void 0, this.lastTimestampUs = void 0, this.output = void 0, this.source = void 0, this.pending = void 0, this.chunkCount = 0, this.boxes = [], this.addingTimestampUs = null, this.firstTimestampUs = mE, this.lastTimestampUs = mE;
-        const pE = EE => {
-          this.boxes.push(EE)
+    var lk = Gk(42896),
+      pk = Gk(42912),
+      qk = Gk(42971),
+      Ck = Gk(43001),
+      Rk = Gk(42984);
+    class Pk {
+      constructor(kk, mk, Gk, Qk, hk) {
+        this.frameDurationS = Gk, this.onFragment = hk, this.firstTimestampUs = void 0, this.lastTimestampUs = void 0, this.output = void 0, this.source = void 0, this.pending = void 0, this.chunkCount = 0, this.boxes = [], this.addingTimestampUs = null, this.firstTimestampUs = mk, this.lastTimestampUs = mk;
+        const ck = kk => {
+          this.boxes.push(kk)
         };
-        this.output = new oE.e({
-          format: new JE.h({
+        this.output = new lk.e({
+          format: new pk.h({
             fastStart: "fragmented",
-            minimumFragmentDuration: uE,
-            onFtyp: pE,
-            onMoov: pE,
-            onMoof: pE,
-            onMdat: EE => {
-              pE(EE), this.fragmentDone()
+            minimumFragmentDuration: Qk,
+            onFtyp: ck,
+            onMoov: ck,
+            onMoof: ck,
+            onMdat: kk => {
+              ck(kk), this.fragmentDone()
             }
           }),
-          target: new TE.e
-        }), this.source = new yE.i(EE), this.output.addVideoTrack(this.source), this.pending = this.output.start()
+          target: new qk.f
+        }), this.source = new Ck.g(kk), this.output.addVideoTrack(this.source), this.pending = this.output.start()
       }
       get durationUs() {
         return this.lastTimestampUs - this.firstTimestampUs
       }
-      add(EE, mE) {
-        const XE = new Uint8Array(EE.byteLength);
-        EE.copyTo(XE), this.addData(XE, EE.type, EE.timestamp, mE)
+      add(kk, mk) {
+        const Gk = new Uint8Array(kk.byteLength);
+        kk.copyTo(Gk), this.addData(Gk, kk.type, kk.timestamp, mk)
       }
-      addData(EE, mE, XE, uE) {
-        const OE = new bE.e(EE, mE, (XE - this.firstTimestampUs) / 1e6, this.frameDurationS),
-          pE = 0 === this.chunkCount++;
-        this.lastTimestampUs = Math.max(this.lastTimestampUs, XE), this.pending = this.pending.then((() => (this.addingTimestampUs = XE, this.source.add(OE, pE ? {
-          decoderConfig: uE
+      addData(kk, mk, Gk, Qk) {
+        const hk = new Rk.d(kk, mk, (Gk - this.firstTimestampUs) / 1e6, this.frameDurationS),
+          ck = 0 === this.chunkCount++;
+        this.lastTimestampUs = Math.max(this.lastTimestampUs, Gk), this.pending = this.pending.then((() => (this.addingTimestampUs = Gk, this.source.add(hk, ck ? {
+          decoderConfig: Qk
         } : void 0))))
       }
       async finish() {
         await this.pending, this.addingTimestampUs = null, await this.output.finalize()
       }
       fragmentDone() {
-        var EE;
-        const mE = hE(this.boxes);
+        var kk;
+        const mk = Lk(this.boxes);
         this.boxes = [], this.onFragment({
-          bytes: mE,
-          endUs: null !== (EE = this.addingTimestampUs) && void 0 !== EE ? EE : this.lastTimestampUs + 1e6 * this.frameDurationS
+          bytes: mk,
+          endUs: null !== (kk = this.addingTimestampUs) && void 0 !== kk ? kk : this.lastTimestampUs + 1e6 * this.frameDurationS
         })
       }
     }
 
-    function hE(EE) {
-      const mE = new Uint8Array(EE.reduce(((EE, mE) => EE + mE.byteLength), 0));
-      let XE = 0;
-      for (const uE of EE) mE.set(uE, XE), XE += uE.byteLength;
-      return mE
+    function Lk(kk) {
+      const mk = new Uint8Array(kk.reduce(((kk, mk) => kk + mk.byteLength), 0));
+      let Gk = 0;
+      for (const Qk of kk) mk.set(Qk, Gk), Gk += Qk.byteLength;
+      return mk
     }
-    XE(42353);
+    Gk(42802);
 
-    function jE(EE, mE, XE, uE) {
-      const OE = EE / 1e3 + XE;
+    function ik(kk, mk, Gk, Qk) {
+      const hk = kk / 1e3 + Gk;
       return {
-        startMs: OE,
-        endMs: OE + mE / 1e3 + 1e3 / uE
+        startMs: hk,
+        endMs: hk + mk / 1e3 + 1e3 / Qk
       }
     }
-    const zE = 2,
-      QE = 18e5;
+    const Ik = 2,
+      Tk = 18e5;
 
-    function SE(EE, mE) {
-      const XE = mE[mE.length - 1].timestampUs - EE.firstTimestampUs,
+    function vk(kk, mk) {
+      const Gk = mk[mk.length - 1].timestampUs - kk.firstTimestampUs,
         {
-          startMs: uE,
-          endMs: OE
-        } = jE(EE.firstTimestampUs, XE, EE.epochOffsetMs, EE.fps);
+          startMs: Qk,
+          endMs: hk
+        } = ik(kk.firstTimestampUs, Gk, kk.epochOffsetMs, kk.fps);
       return {
-        startMs: Math.round(uE),
-        endMs: Math.round(OE),
-        width: EE.width,
-        height: EE.height,
-        codec: EE.codec
+        startMs: Math.round(Qk),
+        endMs: Math.round(hk),
+        width: kk.width,
+        height: kk.height,
+        codec: kk.codec
       }
     }
-    async function iE(EE, mE) {
-      const XE = [],
-        uE = new HE(EE.containerCodec, EE.firstTimestampUs, 1 / EE.fps, zE, (EE => {
+    async function Sk(kk, mk) {
+      const Gk = [],
+        Qk = new Pk(kk.containerCodec, kk.firstTimestampUs, 1 / kk.fps, Ik, (kk => {
           let {
-            bytes: mE
-          } = EE;
-          XE.push(mE)
+            bytes: mk
+          } = kk;
+          Gk.push(mk)
         }));
-      for (const OE of mE) uE.addData(OE.data, OE.key ? "key" : "delta", OE.timestampUs, EE.decoderConfig);
-      return await uE.finish(), hE(XE).buffer
+      for (const hk of mk) Qk.addData(hk.data, hk.key ? "key" : "delta", hk.timestampUs, kk.decoderConfig);
+      return await Qk.finish(), Lk(Gk).buffer
     }
 
-    function sE(EE, mE, XE) {
-      var uE;
-      const OE = null === (uE = EE.videoProgress) || void 0 === uE ? void 0 : uE.find((EE => EE.segmentId === mE));
-      return void 0 !== OE && (null === XE || OE.partsLanded > XE.partsLanded) ? OE : XE
+    function uk(kk, mk, Gk) {
+      var Qk;
+      const hk = null === (Qk = kk.videoProgress) || void 0 === Qk ? void 0 : Qk.find((kk => kk.segmentId === mk));
+      return void 0 !== hk && (null === Gk || hk.partsLanded > Gk.partsLanded) ? hk : Gk
     }
-    const RE = 6e5;
-    async function BE(EE, mE) {
-      const XE = {
-        recordingId: mE.recordingId,
+    const Dk = 6e5;
+    async function ak(kk, mk) {
+      const Gk = {
+        recordingId: mk.recordingId,
         outcome: "nothing",
         videoSegments: 0,
         telemetrySegments: 0,
         domSegments: 0,
         timelineEvents: 0
       };
-      if (EE.nowMs() > EE.lateUploadUntilMs(mE) - RE) return {
-        ...XE,
+      if (kk.nowMs() > kk.lateUploadUntilMs(mk) - Dk) return {
+        ...Gk,
         outcome: "expired"
       };
-      const uE = new Set;
-      let OE;
+      const Qk = new Set;
+      let hk;
       try {
-        OE = await async function(EE, mE, XE, uE) {
+        hk = await async function(kk, mk, Gk, Qk) {
           const {
-            partJoiner: OE
-          } = mE;
-          if (void 0 === OE) return XE;
-          const pE = EE.nowMs() > mE.manifest.endedAtMs + QE,
-            lE = new Map;
+            partJoiner: hk
+          } = mk;
+          if (void 0 === hk) return Gk;
+          const ck = kk.nowMs() > mk.manifest.endedAtMs + Tk,
+            xk = new Map;
           for (const {
-              header: DE,
-              sequence: qE,
-              progress: CE
+              header: Jk,
+              sequence: dk,
+              progress: Zk
             }
-            of XE.video)
-            if (null !== qE && null === sE(mE, DE.segmentId, CE)) {
-              let mE;
+            of Gk.video)
+            if (null !== dk && null === uk(mk, Jk.segmentId, Zk)) {
+              let mk;
               try {
-                mE = await EE.releaseJoined(OE, qE)
-              } catch (UE) {
-                if (!pE) {
-                  uE.add(DE.segmentId);
+                mk = await kk.releaseJoined(hk, dk)
+              } catch (Hk) {
+                if (!ck) {
+                  Qk.add(Jk.segmentId);
                   continue
                 }
-                console.warn(`Session replay's part joiner didn't answer about video segment ${qE} in time; uploading it from the journal.`, UE), mE = null
+                console.warn(`Session replay's part joiner didn't answer about video segment ${dk} in time; uploading it from the journal.`, Hk), mk = null
               }
-              null !== mE && lE.set(DE.segmentId, mE)
+              null !== mk && xk.set(Jk.segmentId, mk)
             } return {
-            ...XE,
-            joined: lE
+            ...Gk,
+            joined: xk
           }
-        }(EE, mE, await EE.store.read(mE), uE)
-      } catch (yE) {
-        return console.warn(`Session replay couldn't read what an earlier page load left of ${mE.recordingId}; trying again later.`, yE), {
-          ...XE,
+        }(kk, mk, await kk.store.read(mk), Qk)
+      } catch (Ck) {
+        return console.warn(`Session replay couldn't read what an earlier page load left of ${mk.recordingId}; trying again later.`, Ck), {
+          ...Gk,
           outcome: "retryLater"
         }
       }
-      const pE = [],
-        lE = {
-          ...mE.manifest,
+      const ck = [],
+        xk = {
+          ...mk.manifest,
           videoSegments: [],
           telemetrySegments: [],
-          ...OE.dom.length + OE.domTails.length > 0 ? {
-            domSegments: pE
+          ...hk.dom.length + hk.domTails.length > 0 ? {
+            domSegments: ck
           } : {}
         },
-        UE = () => lE.videoSegments.length + lE.telemetrySegments.length + pE.length > 0,
-        DE = function(EE, mE) {
-          let XE = EE.video.reduce(((EE, mE) => {
+        Hk = () => xk.videoSegments.length + xk.telemetrySegments.length + ck.length > 0,
+        Jk = function(kk, mk) {
+          let Gk = kk.video.reduce(((kk, mk) => {
             let {
-              sequence: XE
-            } = mE;
-            return null === XE ? EE : Math.max(EE, XE + 1)
-          }), mE.nextVideoSequence);
+              sequence: Gk
+            } = mk;
+            return null === Gk ? kk : Math.max(kk, Gk + 1)
+          }), mk.nextVideoSequence);
           return {
-            segments: [...EE.video].sort(((EE, mE) => EE.header.segmentId - mE.header.segmentId)).map((uE => {
-              var OE, pE, lE;
+            segments: [...kk.video].sort(((kk, mk) => kk.header.segmentId - mk.header.segmentId)).map((Qk => {
+              var hk, ck, xk;
               let {
-                header: UE,
-                sequence: DE,
-                progress: qE,
-                chunks: CE
-              } = uE;
-              const IE = sE(mE, UE.segmentId, qE),
-                cE = null === (OE = EE.joined) || void 0 === OE ? void 0 : OE.get(UE.segmentId),
-                LE = null !== DE && void 0 !== cE ? {
-                  sequence: DE,
-                  ...cE.meta
-                } : null !== DE && null !== IE ? {
-                  sequence: DE,
-                  ...IE.meta,
-                  startMs: Math.round(IE.meta.startMs),
-                  endMs: Math.round(IE.meta.endMs),
-                  parts: IE.partsLanded
+                header: Hk,
+                sequence: Jk,
+                progress: dk,
+                chunks: Zk
+              } = Qk;
+              const jk = uk(mk, Hk.segmentId, dk),
+                Mk = null === (hk = kk.joined) || void 0 === hk ? void 0 : hk.get(Hk.segmentId),
+                nk = null !== Jk && void 0 !== Mk ? {
+                  sequence: Jk,
+                  ...Mk.meta
+                } : null !== Jk && null !== jk ? {
+                  sequence: Jk,
+                  ...jk.meta,
+                  startMs: Math.round(jk.meta.startMs),
+                  endMs: Math.round(jk.meta.endMs),
+                  parts: jk.partsLanded
                 } : null,
-                ME = null !== (pE = null !== (lE = null === cE || void 0 === cE ? void 0 : cE.completeUntilUs) && void 0 !== lE ? lE : null === IE || void 0 === IE ? void 0 : IE.completeUntilUs) && void 0 !== pE ? pE : null,
-                eE = function(EE) {
-                  const mE = [...EE].sort(((EE, mE) => EE.index - mE.index)),
-                    XE = [];
-                  for (const uE of mE) {
-                    if (0 === XE.length ? !uE.key : uE.index !== XE[0].index + XE.length) break;
-                    XE.push(uE)
+                ek = null !== (ck = null !== (xk = null === Mk || void 0 === Mk ? void 0 : Mk.completeUntilUs) && void 0 !== xk ? xk : null === jk || void 0 === jk ? void 0 : jk.completeUntilUs) && void 0 !== ck ? ck : null,
+                Xk = function(kk) {
+                  const mk = [...kk].sort(((kk, mk) => kk.index - mk.index)),
+                    Gk = [];
+                  for (const Qk of mk) {
+                    if (0 === Gk.length ? !Qk.key : Qk.index !== Gk[0].index + Gk.length) break;
+                    Gk.push(Qk)
                   }
-                  return XE
-                }(null === ME ? CE : CE.filter((EE => EE.timestampUs >= ME))),
-                AE = 0 === eE.length ? null : {
-                  sequence: XE++,
+                  return Gk
+                }(null === ek ? Zk : Zk.filter((kk => kk.timestampUs >= ek))),
+                Uk = 0 === Xk.length ? null : {
+                  sequence: Gk++,
                   header: {
-                    ...UE,
-                    firstTimestampUs: eE[0].timestampUs
+                    ...Hk,
+                    firstTimestampUs: Xk[0].timestampUs
                   },
-                  chunks: eE
+                  chunks: Xk
                 };
               return {
-                segmentId: UE.segmentId,
-                landed: LE,
-                tail: AE
+                segmentId: Hk.segmentId,
+                landed: nk,
+                tail: Uk
               }
             })),
-            nextSequence: XE
+            nextSequence: Gk
           }
-        }(OE, mE),
-        qE = function(EE, mE) {
-          var XE;
-          let uE = EE.dom.reduce(((EE, mE) => {
+        }(hk, mk),
+        dk = function(kk, mk) {
+          var Gk;
+          let Qk = kk.dom.reduce(((kk, mk) => {
             let {
-              sequence: XE
-            } = mE;
-            return Math.max(EE, XE + 1)
-          }), null !== (XE = mE.nextDomSequence) && void 0 !== XE ? XE : 0);
-          const OE = [...EE.domTails].sort(((EE, mE) => EE.chunkIndex - mE.chunkIndex || EE.fromChar - mE.fromChar)),
-            pE = [];
-          for (const lE of OE) {
-            const EE = pE[pE.length - 1],
-              mE = (null === EE || void 0 === EE ? void 0 : EE.chunkIndex) === lE.chunkIndex;
-            lE.fromChar === (mE ? EE.text.length : 0) && (mE ? (EE.text += lE.text, EE.last = lE) : pE.push({
-              chunkIndex: lE.chunkIndex,
-              sequence: uE++,
-              text: lE.text,
-              last: lE
+              sequence: Gk
+            } = mk;
+            return Math.max(kk, Gk + 1)
+          }), null !== (Gk = mk.nextDomSequence) && void 0 !== Gk ? Gk : 0);
+          const hk = [...kk.domTails].sort(((kk, mk) => kk.chunkIndex - mk.chunkIndex || kk.fromChar - mk.fromChar)),
+            ck = [];
+          for (const xk of hk) {
+            const kk = ck[ck.length - 1],
+              mk = (null === kk || void 0 === kk ? void 0 : kk.chunkIndex) === xk.chunkIndex;
+            xk.fromChar === (mk ? kk.text.length : 0) && (mk ? (kk.text += xk.text, kk.last = xk) : ck.push({
+              chunkIndex: xk.chunkIndex,
+              sequence: Qk++,
+              text: xk.text,
+              last: xk
             }))
           }
           return {
-            tails: pE,
-            nextSequence: uE
+            tails: ck,
+            nextSequence: Qk
           }
-        }(OE, mE),
-        CE = {
+        }(hk, mk),
+        Zk = {
           videoSegmentIds: [],
           telemetrySequences: [],
           domSequences: [],
           domTailChunks: [],
           timelineUuids: []
         };
-      let IE = !1;
-      const cE = async () => {
-        if (0 !== CE.timelineUuids.length) try {
-          await EE.store.forgetSent(mE, {
+      let jk = !1;
+      const Mk = async () => {
+        if (0 !== Zk.timelineUuids.length) try {
+          await kk.store.forgetSent(mk, {
             videoSegmentIds: [],
             telemetrySequences: [],
             domSequences: [],
             domTailChunks: [],
             timelineUuids: [],
-            timelineUuids: CE.timelineUuids
+            timelineUuids: Zk.timelineUuids
           })
-        } catch (yE) {
-          console.warn(`Session replay couldn't drop the timeline events it sent of ${mE.recordingId} from its journal.`, yE)
+        } catch (Ck) {
+          console.warn(`Session replay couldn't drop the timeline events it sent of ${mk.recordingId} from its journal.`, Ck)
         }
-      }, LE = async OE => {
-        let pE = !1;
-        if (UE()) {
-          const UE = await PE(EE, mE, lE);
-          if ("retryLater" === OE && "uploaded" === UE) {
-            pE = !0;
+      }, nk = async hk => {
+        let ck = !1;
+        if (Hk()) {
+          const Hk = await gk(kk, mk, xk);
+          if ("retryLater" === hk && "uploaded" === Hk) {
+            ck = !0;
             try {
-              var IE;
-              const XE = qE.tails.find((EE => {
+              var jk;
+              const Gk = dk.tails.find((kk => {
                   let {
-                    chunkIndex: mE
-                  } = EE;
-                  return !CE.domTailChunks.includes(mE)
+                    chunkIndex: mk
+                  } = kk;
+                  return !Zk.domTailChunks.includes(mk)
                 })),
-                uE = null !== (IE = null === XE || void 0 === XE ? void 0 : XE.sequence) && void 0 !== IE ? IE : qE.nextSequence;
-              await EE.store.forgetSent({
-                ...mE,
-                nextVideoSequence: DE.nextSequence,
-                nextDomSequence: uE
-              }, CE)
-            } catch (yE) {
-              console.warn(`Session replay couldn't drop what it sent of ${mE.recordingId} from its journal.`, yE)
+                Qk = null !== (jk = null === Gk || void 0 === Gk ? void 0 : Gk.sequence) && void 0 !== jk ? jk : dk.nextSequence;
+              await kk.store.forgetSent({
+                ...mk,
+                nextVideoSequence: Jk.nextSequence,
+                nextDomSequence: Qk
+              }, Zk)
+            } catch (Ck) {
+              console.warn(`Session replay couldn't drop what it sent of ${mk.recordingId} from its journal.`, Ck)
             }
           }
-          if ("refused" === UE && uE.size > 0) return {
-            ...XE,
+          if ("refused" === Hk && Qk.size > 0) return {
+            ...Gk,
             outcome: "refused"
           }
         }
-        return "retryLater" !== OE || pE || await cE(), {
-          ...XE,
-          outcome: OE
+        return "retryLater" !== hk || ck || await Mk(), {
+          ...Gk,
+          outcome: hk
         }
       };
       for (const {
-          segmentId: ME,
-          landed: PE,
-          tail: bE
+          segmentId: ek,
+          landed: gk,
+          tail: Rk
         }
-        of DE.segments)
-        if (!uE.has(ME)) {
-          if (null !== PE && lE.videoSegments.push(PE), null !== bE) {
-            const uE = await AE(EE, mE, {
+        of Jk.segments)
+        if (!Qk.has(ek)) {
+          if (null !== gk && xk.videoSegments.push(gk), null !== Rk) {
+            const Qk = await Uk(kk, mk, {
               kind: "video",
-              sequence: bE.sequence,
+              sequence: Rk.sequence,
               contentType: "video/mp4",
-              bytes: () => EE.mux(bE.header, bE.chunks)
+              bytes: () => kk.mux(Rk.header, Rk.chunks)
             });
-            if ("retryLater" === uE) return await LE(uE);
-            "refused" === uE ? IE = !0 : (lE.videoSegments.push({
-              sequence: bE.sequence,
-              ...SE(bE.header, bE.chunks)
-            }), XE.videoSegments++)
+            if ("retryLater" === Qk) return await nk(Qk);
+            "refused" === Qk ? jk = !0 : (xk.videoSegments.push({
+              sequence: Rk.sequence,
+              ...vk(Rk.header, Rk.chunks)
+            }), Gk.videoSegments++)
           }
-          CE.videoSegmentIds.push(ME)
-        } const eE = [...OE.telemetry].sort(((EE, mE) => EE.sequence - mE.sequence));
-      for (const ME of eE) {
-        const uE = ME.landed ? "uploaded" : await AE(EE, mE, {
+          Zk.videoSegmentIds.push(ek)
+        } const Xk = [...hk.telemetry].sort(((kk, mk) => kk.sequence - mk.sequence));
+      for (const ek of Xk) {
+        const Qk = ek.landed ? "uploaded" : await Uk(kk, mk, {
           kind: "telemetry",
-          sequence: ME.sequence,
+          sequence: ek.sequence,
           contentType: "application/octet-stream",
-          bytes: async () => ME.bytes
+          bytes: async () => ek.bytes
         });
-        if ("retryLater" === uE) return await LE(uE);
-        CE.telemetrySequences.push(ME.sequence), "refused" !== uE ? (lE.telemetrySegments.push({
-          sequence: ME.sequence,
-          startMs: Math.round(ME.startMs),
-          endMs: Math.round(ME.endMs)
-        }), XE.telemetrySegments++) : IE = !0
+        if ("retryLater" === Qk) return await nk(Qk);
+        Zk.telemetrySequences.push(ek.sequence), "refused" !== Qk ? (xk.telemetrySegments.push({
+          sequence: ek.sequence,
+          startMs: Math.round(ek.startMs),
+          endMs: Math.round(ek.endMs)
+        }), Gk.telemetrySegments++) : jk = !0
       }
-      const oE = [...OE.dom].sort(((EE, mE) => EE.sequence - mE.sequence));
+      const lk = [...hk.dom].sort(((kk, mk) => kk.sequence - mk.sequence));
       for (const {
-          sequence: ME,
-          chunk: PE,
-          bytes: bE
+          sequence: ek,
+          chunk: gk,
+          bytes: Rk
         }
-        of oE) {
-        const uE = null === bE ? "uploaded" : await AE(EE, mE, {
+        of lk) {
+        const Qk = null === Rk ? "uploaded" : await Uk(kk, mk, {
           kind: "dom",
-          sequence: ME,
+          sequence: ek,
           contentType: "application/octet-stream",
-          bytes: async () => bE
+          bytes: async () => Rk
         });
-        if ("retryLater" === uE) return await LE(uE);
-        CE.domSequences.push(ME), pE.push({
-          sequence: ME,
-          ...PE
-        }), "uploaded" === uE && XE.domSegments++
+        if ("retryLater" === Qk) return await nk(Qk);
+        Zk.domSequences.push(ek), ck.push({
+          sequence: ek,
+          ...gk
+        }), "uploaded" === Qk && Gk.domSegments++
       }
       for (const {
-          chunkIndex: ME,
-          sequence: PE,
-          text: bE,
-          last: HE
+          chunkIndex: ek,
+          sequence: gk,
+          text: Rk,
+          last: Pk
         }
-        of qE.tails) {
-        let uE;
-        const OE = await AE(EE, mE, {
+        of dk.tails) {
+        let Qk;
+        const hk = await Uk(kk, mk, {
           kind: "dom",
-          sequence: PE,
+          sequence: gk,
           contentType: "application/octet-stream",
-          bytes: async () => (uE = await EE.packDom(bE), uE.bytes.buffer)
+          bytes: async () => (Qk = await kk.packDom(Rk), Qk.bytes.buffer)
         });
-        if ("retryLater" === OE) return await LE(OE);
-        if (CE.domTailChunks.push(ME), "refused" === OE) {
-          IE = !0;
+        if ("retryLater" === hk) return await nk(hk);
+        if (Zk.domTailChunks.push(ek), "refused" === hk) {
+          jk = !0;
           continue
         }
         const {
-          bytes: lE,
-          inflatedBytes: UE
-        } = uE, {
-          startMs: DE,
-          endMs: qE,
-          summary: cE
-        } = HE;
-        pE.push({
-          sequence: PE,
-          startMs: DE,
-          endMs: qE,
-          byteLength: lE.byteLength,
+          bytes: xk,
+          inflatedBytes: Hk
+        } = Qk, {
+          startMs: Jk,
+          endMs: dk,
+          summary: Mk
+        } = Pk;
+        ck.push({
+          sequence: gk,
+          startMs: Jk,
+          endMs: dk,
+          byteLength: xk.byteLength,
           summary: {
-            ...cE,
-            size: UE
+            ...Mk,
+            size: Hk
           }
-        }), XE.domSegments++
+        }), Gk.domSegments++
       }
-      const JE = await async function(EE, mE, XE, uE) {
-        var OE;
-        const pE = null === (OE = mE.endpoints) || void 0 === OE ? void 0 : OE.timeline;
-        let lE = 0;
-        if (void 0 === pE || 0 === XE.timeline.length) return {
+      const pk = await async function(kk, mk, Gk, Qk) {
+        var hk;
+        const ck = null === (hk = mk.endpoints) || void 0 === hk ? void 0 : hk.timeline;
+        let xk = 0;
+        if (void 0 === ck || 0 === Gk.timeline.length) return {
           outcome: "done",
-          sentEvents: lE
+          sentEvents: xk
         };
-        const UE = [...XE.timeline].sort(((EE, mE) => EE.event.timestampMs - mE.event.timestampMs)).map((EE => {
+        const Hk = [...Gk.timeline].sort(((kk, mk) => kk.event.timestampMs - mk.event.timestampMs)).map((kk => {
             let {
-              event: mE
-            } = EE;
-            return mE
+              event: mk
+            } = kk;
+            return mk
           })),
-          DE = (0, ME.g)(mE.uploadToken, UE, pE, EE.nowMs());
-        for (const [qE, CE] of DE.entries()) {
-          if (!EE.mayStartUpload()) return {
+          Jk = (0, ek.j)(mk.uploadToken, Hk, ck, kk.nowMs());
+        for (const [dk, Zk] of Jk.entries()) {
+          if (!kk.mayStartUpload()) return {
             outcome: "retryLater",
-            sentEvents: lE
+            sentEvents: xk
           };
-          const mE = await EE.postTimeline(pE.url, {
-            ...CE,
-            sentAtMs: EE.nowMs()
+          const mk = await kk.postTimeline(ck.url, {
+            ...Zk,
+            sentAtMs: kk.nowMs()
           });
-          if ("retryLater" === mE) return {
-            outcome: mE,
-            sentEvents: lE
+          if ("retryLater" === mk) return {
+            outcome: mk,
+            sentEvents: xk
           };
-          if ("refused" === mE) {
+          if ("refused" === mk) {
             for (const {
-                uuid: EE
+                uuid: kk
               }
-              of DE.slice(qE).flatMap((EE => EE.events))) uE.timelineUuids.push(EE);
+              of Jk.slice(dk).flatMap((kk => kk.events))) Qk.timelineUuids.push(kk);
             return {
               outcome: "done",
-              sentEvents: lE
+              sentEvents: xk
             }
           }
           for (const {
-              uuid: EE
+              uuid: kk
             }
-            of CE.events) uE.timelineUuids.push(EE);
-          "uploaded" === mE && (lE += CE.events.length)
+            of Zk.events) Qk.timelineUuids.push(kk);
+          "uploaded" === mk && (xk += Zk.events.length)
         }
         return {
           outcome: "done",
-          sentEvents: lE
+          sentEvents: xk
         }
-      }(EE, mE, OE, CE);
-      if (XE.timelineEvents = JE.sentEvents, uE.size > 0 || "retryLater" === JE.outcome) return await LE("retryLater");
-      if (!UE()) return IE ? {
-        ...XE,
+      }(kk, mk, hk, Zk);
+      if (Gk.timelineEvents = pk.sentEvents, Qk.size > 0 || "retryLater" === pk.outcome) return await nk("retryLater");
+      if (!Hk()) return jk ? {
+        ...Gk,
         outcome: "refused"
-      } : JE.sentEvents > 0 ? {
-        ...XE,
+      } : pk.sentEvents > 0 ? {
+        ...Gk,
         outcome: "uploaded"
-      } : XE;
-      const TE = await PE(EE, mE, lE);
-      return "retryLater" === TE && await cE(), {
-        ...XE,
-        outcome: TE
+      } : Gk;
+      const qk = await gk(kk, mk, xk);
+      return "retryLater" === qk && await Mk(), {
+        ...Gk,
+        outcome: qk
       }
     }
-    var fE = XE(42393),
-      KE = XE(42400);
-    async function gE() {
-      const EE = "undefined" === typeof navigator ? void 0 : navigator.locks;
-      if (!cE.d.supported || void 0 === EE) return;
-      const mE = new cE.d,
-        XE = new fE.e,
-        DE = new pE.e,
-        qE = await async function(EE) {
-          const mE = [];
-          for (const uE of await EE.store.listRecordings()) {
-            let OE = {
-              recordingId: uE.recordingId,
+    var wk = Gk(42829),
+      Ek = Gk(42843);
+    async function Yk() {
+      const kk = "undefined" === typeof navigator ? void 0 : navigator.locks;
+      if (!Mk.b.supported || void 0 === kk) return;
+      const mk = new Mk.b,
+        Gk = new wk.c,
+        Jk = new ck.e,
+        dk = await async function(kk) {
+          const mk = [];
+          for (const Qk of await kk.store.listRecordings()) {
+            let hk = {
+              recordingId: Qk.recordingId,
               outcome: "live",
               videoSegments: 0,
               telemetrySegments: 0,
@@ -567,137 +567,137 @@ export const modules = {
               timelineEvents: 0
             };
             try {
-              await EE.withLock(uE.recordingId, (async () => {
-                const mE = (await EE.store.listRecordings()).find((EE => {
+              await kk.withLock(Qk.recordingId, (async () => {
+                const mk = (await kk.store.listRecordings()).find((kk => {
                   let {
-                    recordingId: mE
-                  } = EE;
-                  return mE === uE.recordingId
+                    recordingId: mk
+                  } = kk;
+                  return mk === Qk.recordingId
                 }));
-                if (void 0 !== mE) {
+                if (void 0 !== mk) {
                   try {
-                    OE = await BE(EE, mE)
-                  } catch (XE) {
-                    console.warn(`Session replay couldn't recover what an earlier page load left of ${uE.recordingId}; forgetting it.`, XE), OE = {
-                      ...OE,
+                    hk = await ak(kk, mk)
+                  } catch (Gk) {
+                    console.warn(`Session replay couldn't recover what an earlier page load left of ${Qk.recordingId}; forgetting it.`, Gk), hk = {
+                      ...hk,
                       outcome: "failed"
                     }
                   }
-                  "retryLater" !== OE.outcome && await EE.store.deleteRecording(uE.recordingId)
-                } else OE = {
-                  ...OE,
+                  "retryLater" !== hk.outcome && await kk.store.deleteRecording(Qk.recordingId)
+                } else hk = {
+                  ...hk,
                   outcome: "nothing"
                 }
               }))
-            } catch (XE) {
-              console.warn(`Session replay couldn't forget ${uE.recordingId}'s journal.`, XE)
+            } catch (Gk) {
+              console.warn(`Session replay couldn't forget ${Qk.recordingId}'s journal.`, Gk)
             }
-            mE.push(OE)
+            mk.push(hk)
           }
-          return mE
+          return mk
         }({
-          store: mE,
-          transportFor: EE => {
-            var mE;
-            return new KE.g((null !== (mE = EE.endpoints) && void 0 !== mE ? mE : (0, UE.c)()).segmentUploadUrl, {
-              relay: XE.for(EE)
+          store: mk,
+          transportFor: kk => {
+            var mk;
+            return new Ek.g((null !== (mk = kk.endpoints) && void 0 !== mk ? mk : (0, Hk.c)()).segmentUploadUrl, {
+              relay: Gk.for(kk)
             })
           },
-          postManifest: (EE, mE) => {
-            var XE;
-            return (0, IE.e)((null !== (XE = EE.endpoints) && void 0 !== XE ? XE : (0, UE.c)()).manifestUrl, mE)
+          postManifest: (kk, mk) => {
+            var Gk;
+            return (0, jk.d)((null !== (Gk = kk.endpoints) && void 0 !== Gk ? Gk : (0, Hk.c)()).manifestUrl, mk)
           },
-          withLock: async (mE, XE) => {
-            await EE.request((0, LE.s)(mE), {
+          withLock: async (mk, Gk) => {
+            await kk.request((0, nk.r)(mk), {
               ifAvailable: !0
-            }, (async EE => {
-              null !== EE && await XE()
+            }, (async kk => {
+              null !== kk && await Gk()
             }))
           },
-          postTimeline: ME.c,
-          mux: iE,
-          packDom: EE => DE.pack(EE).catch((() => (0, lE.d)(EE))),
-          releaseJoined: CE,
+          postTimeline: ek.d,
+          mux: Sk,
+          packDom: kk => Jk.pack(kk).catch((() => (0, xk.c)(kk))),
+          releaseJoined: Zk,
           nowMs: Date.now,
-          lateUploadUntilMs: EE => {
-            var mE;
-            return null !== (mE = EE.lateUploadUntilMs) && void 0 !== mE ? mE : EE.expiresAtMs + uE.f
+          lateUploadUntilMs: kk => {
+            var mk;
+            return null !== (mk = kk.lateUploadUntilMs) && void 0 !== mk ? mk : kk.expiresAtMs + Qk.g
           },
           mayStartUpload: () => !0
         }).finally((() => {
-          DE.close()
+          Jk.close()
         }));
-      for (const uE of qE) "live" !== uE.outcome && console.info(`Session replay: ${uE.outcome} what an earlier page load left of ${uE.recordingId} (${uE.videoSegments} video, ${uE.telemetrySegments} telemetry, ${uE.domSegments} page recording, ${uE.timelineEvents} timeline events).`);
-      0 === (await mE.listRecordings()).length && OE.f.removeItem(LE.l)
+      for (const Qk of dk) "live" !== Qk.outcome && console.info(`Session replay: ${Qk.outcome} what an earlier page load left of ${Qk.recordingId} (${Qk.videoSegments} video, ${Qk.telemetrySegments} telemetry, ${Qk.domSegments} page recording, ${Qk.timelineEvents} timeline events).`);
+      0 === (await mk.listRecordings()).length && hk.j.removeItem(nk.k)
     }
   },
-  42452: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => DE,
-      e: () => UE,
-      g: () => lE
+  42887: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => Jk,
+      h: () => Hk,
+      j: () => xk
     });
-    var uE = XE(42376),
-      OE = XE(1562);
-    const pE = 3e4;
+    var Qk = Gk(42820),
+      hk = Gk(1450);
+    const ck = 3e4;
 
-    function lE(EE, mE, XE, OE) {
-      const pE = (0, uE.i)(JSON.stringify({
-          uploadToken: EE,
-          sentAtMs: OE,
+    function xk(kk, mk, Gk, hk) {
+      const ck = (0, Qk.f)(JSON.stringify({
+          uploadToken: kk,
+          sentAtMs: hk,
           events: []
         })),
-        lE = [];
-      let UE = [],
-        DE = pE;
-      for (const qE of mE) {
-        const mE = (0, uE.i)(JSON.stringify(qE)) + 1;
-        UE.length > 0 && (UE.length >= XE.maxEvents || DE + mE > XE.maxBodyBytes) && (lE.push({
-          uploadToken: EE,
-          sentAtMs: OE,
-          events: UE
-        }), UE = [], DE = pE), UE.push(qE), DE += mE
+        xk = [];
+      let Hk = [],
+        Jk = ck;
+      for (const dk of mk) {
+        const mk = (0, Qk.f)(JSON.stringify(dk)) + 1;
+        Hk.length > 0 && (Hk.length >= Gk.maxEvents || Jk + mk > Gk.maxBodyBytes) && (xk.push({
+          uploadToken: kk,
+          sentAtMs: hk,
+          events: Hk
+        }), Hk = [], Jk = ck), Hk.push(dk), Jk += mk
       }
-      return UE.length > 0 && lE.push({
-        uploadToken: EE,
-        sentAtMs: OE,
-        events: UE
-      }), lE
+      return Hk.length > 0 && xk.push({
+        uploadToken: kk,
+        sentAtMs: hk,
+        events: Hk
+      }), xk
     }
-    async function UE(EE) {
-      if (!EE.ok) return {
-        outcome: 408 === EE.status || 429 === EE.status || EE.status >= 500 ? "retryLater" : "dropped"
+    async function Hk(kk) {
+      if (!kk.ok) return {
+        outcome: 408 === kk.status || 429 === kk.status || kk.status >= 500 ? "retryLater" : "dropped"
       };
-      const mE = await EE.json();
-      return "rejected" in mE ? {
-        outcome: mE.retryable ? "retryLater" : "refused",
-        reason: mE.reason
+      const mk = await kk.json();
+      return "rejected" in mk ? {
+        outcome: mk.retryable ? "retryLater" : "refused",
+        reason: mk.reason
       } : {
         outcome: "sent"
       }
     }
-    async function DE(EE, mE, XE) {
-      const uE = (0, OE.y)(pE);
+    async function Jk(kk, mk, Gk) {
+      const Qk = (0, hk.A)(ck);
       try {
-        const pE = await fetch(EE, {
+        const ck = await fetch(kk, {
             method: "POST",
             headers: {
               "Content-Type": "text/plain"
             },
-            body: JSON.stringify(mE),
-            signal: void 0 === XE ? uE : (0, OE.q)([uE, XE])
+            body: JSON.stringify(mk),
+            signal: void 0 === Gk ? Qk : (0, hk.q)([Qk, Gk])
           }),
           {
-            outcome: lE,
-            reason: DE
-          } = await UE(pE);
-        return "refused" === lE || "dropped" === lE ? (console.warn(`Session replay: an earlier page load's timeline events were refused: ${null!==DE&&void 0!==DE?DE:pE.status}`), lE) : "sent" === lE ? "uploaded" : "retryLater"
-      } catch (lE) {
-        return console.warn("Session replay: sending an earlier page load's timeline events failed.", lE), "retryLater"
+            outcome: xk,
+            reason: Jk
+          } = await Hk(ck);
+        return "refused" === xk || "dropped" === xk ? (console.warn(`Session replay: an earlier page load's timeline events were refused: ${null!==Jk&&void 0!==Jk?Jk:ck.status}`), xk) : "sent" === xk ? "uploaded" : "retryLater"
+      } catch (xk) {
+        return console.warn("Session replay: sending an earlier page load's timeline events failed.", xk), "retryLater"
       }
     }
   },
-  42553: () => {}
+  42978: () => {}
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

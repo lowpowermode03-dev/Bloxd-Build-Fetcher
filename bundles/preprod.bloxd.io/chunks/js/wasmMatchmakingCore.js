@@ -1,95 +1,95 @@
 export const id = 88;
 export const ids = [88];
 export const modules = {
-  38685: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => IE,
-      f: () => cE,
-      h: () => CE,
-      k: () => ME
+  39012: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => jk,
+      f: () => Mk,
+      g: () => Zk,
+      i: () => ek
     });
-    var uE = XE(86),
-      OE = XE(5584),
-      pE = XE(25),
-      lE = XE(2630),
-      UE = XE(1806),
-      DE = XE(1844),
-      qE = XE(1979);
+    var Qk = Gk(68),
+      hk = Gk(5656),
+      ck = Gk(19),
+      xk = Gk(2579),
+      Hk = Gk(1707),
+      Jk = Gk(1754),
+      dk = Gk(1905);
 
-    function CE() {
-      const [EE, mE] = (0, uE.useState)(UE.B);
-      return (0, uE.useEffect)((() => {
-        const EE = () => {
-          mE((0, UE.B)())
+    function Zk() {
+      const [kk, mk] = (0, Qk.useState)(Hk.E);
+      return (0, Qk.useEffect)((() => {
+        const kk = () => {
+          mk((0, Hk.E)())
         };
-        return EE(), (0, DE.f)(EE)
-      }), []), EE
+        return kk(), (0, Jk.i)(kk)
+      }), []), kk
     }
 
-    function IE() {
-      return null === (0, UE.B)() && pE.e.get("clientEscMenuOptions").showChat
+    function jk() {
+      return null === (0, Hk.E)() && ck.b.get("clientEscMenuOptions").showChat
     }
 
-    function cE() {
-      return (0, pE.m)(["clientEscMenuOptions"]), CE(), IE()
+    function Mk() {
+      return (0, ck.o)(["clientEscMenuOptions"]), Zk(), jk()
     }
 
-    function LE(EE) {
-      lE.gameBridge.send("setServerCookie", {
-        key: OE.b,
-        value: String(EE)
+    function nk(kk) {
+      xk.gameBridge.send("setServerCookie", {
+        key: hk.c,
+        value: String(kk)
       })
     }
 
-    function ME() {
-      const EE = !cE();
-      (0, uE.useEffect)((() => {
-        LE(EE)
-      }), [EE]), (0, qE.c)("gameConnectionResumed", (() => {
-        LE(EE)
+    function ek() {
+      const kk = !Mk();
+      (0, Qk.useEffect)((() => {
+        nk(kk)
+      }), [kk]), (0, dk.h)("gameConnectionResumed", (() => {
+        nk(kk)
       }))
     }
   },
-  41708: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => UE,
-      c: () => lE,
-      e: () => DE,
-      f: () => qE
+  42091: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => Hk,
+      h: () => xk,
+      k: () => Jk,
+      n: () => dk
     });
-    let uE = 0;
-    const OE = new Set;
+    let Qk = 0;
+    const hk = new Set;
 
-    function pE() {
-      for (const EE of [...OE]) EE()
+    function ck() {
+      for (const kk of [...hk]) kk()
     }
 
-    function lE(EE) {
-      let mE = !0;
-      uE++, 1 === uE && pE();
-      const XE = () => {
-        mE && (mE = !1, null === EE || void 0 === EE || EE.removeEventListener("abort", XE), uE--, 0 === uE && pE())
+    function xk(kk) {
+      let mk = !0;
+      Qk++, 1 === Qk && ck();
+      const Gk = () => {
+        mk && (mk = !1, null === kk || void 0 === kk || kk.removeEventListener("abort", Gk), Qk--, 0 === Qk && ck())
       };
-      return null !== EE && void 0 !== EE && EE.aborted ? XE() : null === EE || void 0 === EE || EE.addEventListener("abort", XE, {
+      return null !== kk && void 0 !== kk && kk.aborted ? Gk() : null === kk || void 0 === kk || kk.addEventListener("abort", Gk, {
         once: !0
-      }), XE
+      }), Gk
     }
 
-    function UE(EE, mE) {
-      const XE = lE(mE);
-      return EE.then(XE, XE), EE
+    function Hk(kk, mk) {
+      const Gk = xk(mk);
+      return kk.then(Gk, Gk), kk
     }
 
-    function DE() {
-      return uE > 0
+    function Jk() {
+      return Qk > 0
     }
 
-    function qE(EE) {
-      return OE.add(EE), () => {
-        OE.delete(EE)
+    function dk(kk) {
+      return hk.add(kk), () => {
+        hk.delete(kk)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

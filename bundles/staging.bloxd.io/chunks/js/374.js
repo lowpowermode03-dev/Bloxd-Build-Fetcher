@@ -1,35 +1,176 @@
 export const id = 374;
 export const ids = [374];
 export const modules = {
-  54510: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => lE
+  55019: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      _HDRTextureLoader: () => Zk
     });
-    var uE = XE(42905);
-    const OE = "helperFunctions",
-      pE = "const float PI=3.1415926535897932384626433832795;const float TWO_PI=6.283185307179586;const float HALF_PI=1.5707963267948966;const float RECIPROCAL_PI=0.3183098861837907;const float RECIPROCAL_PI2=0.15915494309189535;const float RECIPROCAL_PI4=0.07957747154594767;const float HALF_MIN=5.96046448e-08; \nconst float LinearEncodePowerApprox=2.2;const float GammaEncodePowerApprox=1.0/LinearEncodePowerApprox;const vec3 LuminanceEncodeApprox=vec3(0.2126,0.7152,0.0722);const float Epsilon=0.0000001;\n#define saturate(x) clamp(x,0.0,1.0)\n#define absEps(x) abs(x)+Epsilon\n#define maxEps(x) max(x,Epsilon)\n#define saturateEps(x) clamp(x,Epsilon,1.0)\nmat3 transposeMat3(mat3 inMatrix) {vec3 i0=inMatrix[0];vec3 i1=inMatrix[1];vec3 i2=inMatrix[2];mat3 outMatrix=mat3(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nmat3 inverseMat3(mat3 inMatrix) {float a00=inMatrix[0][0],a01=inMatrix[0][1],a02=inMatrix[0][2];float a10=inMatrix[1][0],a11=inMatrix[1][1],a12=inMatrix[1][2];float a20=inMatrix[2][0],a21=inMatrix[2][1],a22=inMatrix[2][2];float b01=a22*a11-a12*a21;float b11=-a22*a10+a12*a20;float b21=a21*a10-a11*a20;float det=a00*b01+a01*b11+a02*b21;return mat3(b01,(-a22*a01+a02*a21),(a12*a01-a02*a11),\nb11,(a22*a00-a02*a20),(-a12*a00+a02*a10),\nb21,(-a21*a00+a01*a20),(a11*a00-a01*a10))/det;}\n#if USE_EXACT_SRGB_CONVERSIONS\nvec3 toLinearSpaceExact(vec3 color)\n{vec3 nearZeroSection=0.0773993808*color;vec3 remainingSection=pow(0.947867299*(color+vec3(0.055)),vec3(2.4));\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.04045)));\n#else\nreturn\nvec3(\ncolor.r<=0.04045 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.04045 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.04045 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\nvec3 toGammaSpaceExact(vec3 color)\n{vec3 nearZeroSection=12.92*color;vec3 remainingSection=1.055*pow(color,vec3(0.41666))-vec3(0.055);\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.0031308)));\n#else\nreturn\nvec3(\ncolor.r<=0.0031308 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.0031308 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.0031308 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\n#endif\nfloat toLinearSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=0.0773993808*color;float remainingSection=pow(0.947867299*(color+0.055),2.4);return color<=0.04045 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nvec3 toLinearSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3(LinearEncodePowerApprox));\n#endif\n}\nvec4 toLinearSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfloat toGammaSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=12.92*color;float remainingSection=1.055*pow(color,0.41666)-0.055;return color<=0.0031308 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,GammaEncodePowerApprox);\n#endif\n}\nvec3 toGammaSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3(GammaEncodePowerApprox));\n#endif\n}\nvec4 toGammaSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfloat square(float value)\n{return value*value;}\nvec3 square(vec3 value)\n{return value*value;}\nfloat pow5(float value) {float sq=value*value;return sq*sq*value;}\nvec3 double_refract(vec3 I,vec3 N,float eta) {vec3 Tfront=refract(I,N,1.0/eta);vec3 Nback=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfloat getLuminanceUnclamped(vec3 color)\n{return dot(color,LuminanceEncodeApprox);}\nfloat getLuminance(vec3 color)\n{return saturate(getLuminanceUnclamped(color));}\nfloat getRand(vec2 seed) {return fract(sin(dot(seed.xy ,vec2(12.9898,78.233)))*43758.5453);}\nfloat dither(vec2 seed,float varianceAmount) {float rand=getRand(seed);float normVariance=varianceAmount/255.0;float dither=mix(-normVariance,normVariance,rand);return dither;}\nconst float rgbdMaxRange=255.;vec4 toRGBD(vec3 color) {float maxRGB=maxEps(max(color.r,max(color.g,color.b)));float D =max(rgbdMaxRange/maxRGB,1.);D =saturate(floor(D)/255.);vec3 rgb=color.rgb*D;rgb=toGammaSpace(rgb);return vec4(saturate(rgb),D);}\nvec3 fromRGBD(vec4 rgbd) {rgbd.rgb=toLinearSpace(rgbd.rgb);return rgbd.rgb/rgbd.a;}\nvec3 parallaxCorrectNormal( vec3 vertexPos,vec3 origVec,vec3 cubeSize,vec3 cubePos ) {vec3 invOrigVec=vec3(1.)/origVec;vec3 halfSize=cubeSize*0.5;vec3 intersecAtMaxPlane=(cubePos+halfSize-vertexPos)*invOrigVec;vec3 intersecAtMinPlane=(cubePos-halfSize-vertexPos)*invOrigVec;vec3 largestIntersec=max(intersecAtMaxPlane,intersecAtMinPlane);float distance=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);vec3 intersectPositionWS=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nvec3 equirectangularToCubemapDirection(vec2 uv) {float longitude=uv.x*TWO_PI-PI;float latitude=HALF_PI-uv.y*PI;vec3 direction;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfloat sqrtClamped(float value) {return sqrt(max(value,0.));}\nfloat avg(vec3 value) {return dot(value,vec3(0.333333333));}\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nprecision highp int;uint extractBits(uint value,int offset,int width) {return (value>>offset) & ((1u<<width)-1u);}\nint onlyBitPosition(uint value) {return (floatBitsToInt(float(value))>>23)-0x7f;}\nvec3 singleScatterToMultiScatterAlbedo(vec3 rho_ss) {vec3 s=sqrt(max(vec3(1.0)-rho_ss,vec3(0.0)));return (vec3(1.0)-s)*(vec3(1.0)-vec3(0.139)*s)/(vec3(1.0)+vec3(1.17)*s);}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return 1.0-s*s;}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms,float aniso) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return (1.0-s*s)/maxEps(1.0-aniso*s*s);}\nfloat min3(vec3 v) {return min(v.x,min(v.y,v.z));}\nfloat max3(vec3 v) {return max(v.x,max(v.y,v.z));}\nfloat uint2float(uint i) {return uintBitsToFloat(0x3F800000u | (i>>9u))-1.0;}\nvec2 plasticSequence(const uint rstate) {return vec2(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n#endif\n";
-    uE.d.IncludesShadersStore[OE] || (uE.d.IncludesShadersStore[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+    var Qk = Gk(43497);
+    class hk {
+      static ConvertPanoramaToCubemap(kk, mk, Gk, Qk) {
+        let hk, ck = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          xk = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+        if (!kk) throw "ConvertPanoramaToCubemap: input cannot be null";
+        if (kk.length != mk * Gk * 3) {
+          if (kk.length != mk * Gk * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
+          hk = 4
+        } else hk = 3;
+        return {
+          front: this.CreateCubemapTexture(Qk, this.FACE_FRONT, kk, mk, Gk, ck, xk, hk),
+          back: this.CreateCubemapTexture(Qk, this.FACE_BACK, kk, mk, Gk, ck, xk, hk),
+          left: this.CreateCubemapTexture(Qk, this.FACE_LEFT, kk, mk, Gk, ck, xk, hk),
+          right: this.CreateCubemapTexture(Qk, this.FACE_RIGHT, kk, mk, Gk, ck, xk, hk),
+          up: this.CreateCubemapTexture(Qk, this.FACE_UP, kk, mk, Gk, ck, xk, hk),
+          down: this.CreateCubemapTexture(Qk, this.FACE_DOWN, kk, mk, Gk, ck, xk, hk),
+          size: Qk,
+          type: 1,
+          format: 4,
+          gammaSpace: !1
+        }
+      }
+      static CreateCubemapTexture(kk, mk, Gk, Qk, hk, ck, xk, Hk) {
+        const Jk = new ArrayBuffer(kk * kk * 4 * 3),
+          dk = new Float32Array(Jk),
+          Zk = ck ? Math.max(1, Math.round(Qk / 4 / kk)) : 1,
+          jk = 1 / Zk,
+          Mk = jk * jk,
+          nk = mk[1].subtract(mk[0]).scale(jk / kk),
+          ek = mk[3].subtract(mk[2]).scale(jk / kk),
+          Xk = 1 / kk;
+        let Uk = 0;
+        for (let gk = 0; gk < kk; gk++)
+          for (let ck = 0; ck < Zk; ck++) {
+            let ck = mk[0],
+              Jk = mk[2];
+            for (let mk = 0; mk < kk; mk++)
+              for (let jk = 0; jk < Zk; jk++) {
+                const Zk = Jk.subtract(ck).scale(Uk).add(ck);
+                Zk.normalize();
+                const jk = this.CalcProjectionSpherical(Zk, Gk, Qk, hk, Hk, xk);
+                dk[gk * kk * 3 + 3 * mk + 0] += jk.r * Mk, dk[gk * kk * 3 + 3 * mk + 1] += jk.g * Mk, dk[gk * kk * 3 + 3 * mk + 2] += jk.b * Mk, ck = ck.add(nk), Jk = Jk.add(ek)
+              }
+            Uk += Xk * jk
+          }
+        return dk
+      }
+      static CalcProjectionSpherical(kk, mk, Gk, Qk, hk, ck) {
+        let xk = Math.atan2(kk.z, kk.x);
+        const Hk = Math.acos(kk.y);
+        for (; xk < -Math.PI;) xk += 2 * Math.PI;
+        for (; xk > Math.PI;) xk -= 2 * Math.PI;
+        let Jk = xk / Math.PI;
+        const dk = Hk / Math.PI;
+        Jk = .5 * Jk + .5;
+        let Zk = Math.round(Jk * Gk);
+        Zk < 0 ? Zk = 0 : Zk >= Gk && (Zk = Gk - 1);
+        let jk = Math.round(dk * Qk);
+        jk < 0 ? jk = 0 : jk >= Qk && (jk = Qk - 1);
+        const Mk = ck ? Qk - jk - 1 : jk;
+        return {
+          r: mk[Mk * Gk * hk + Zk * hk + 0],
+          g: mk[Mk * Gk * hk + Zk * hk + 1],
+          b: mk[Mk * Gk * hk + Zk * hk + 2]
+        }
+      }
     }
-  },
-  65381: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      rgbdEncodePixelShader: () => DE
-    });
-    var uE = XE(42905),
-      OE = XE(54510);
-    const pE = "rgbdEncodePixelShader",
-      lE = "varying vec2 vUV;uniform sampler2D textureSampler;\n#include<helperFunctions>\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) \n{gl_FragColor=toRGBD(texture2D(textureSampler,vUV).rgb);}";
-    uE.d.ShadersStore[pE] || (uE.d.ShadersStore[pE] = lE);
-    const UE = [OE.b];
-    for (const qE of UE) uE.d.IncludesShadersStore[qE.name] || (uE.d.IncludesShadersStore[qE.name] = qE.shader);
-    const DE = {
-      name: pE,
-      shader: lE
+
+    function ck(kk, mk, Gk, Qk, hk, ck) {
+      hk > 0 ? (hk = function(kk, mk) {
+        return mk > 1023 ? kk * Math.pow(2, 1023) * Math.pow(2, mk - 1023) : mk < -1074 ? kk * Math.pow(2, -1074) * Math.pow(2, mk + 1074) : kk * Math.pow(2, mk)
+      }(1, hk - 136), kk[ck + 0] = mk * hk, kk[ck + 1] = Gk * hk, kk[ck + 2] = Qk * hk) : (kk[ck + 0] = 0, kk[ck + 1] = 0, kk[ck + 2] = 0)
+    }
+
+    function xk(kk, mk) {
+      let Gk, Qk = "";
+      for (let hk = mk; hk < kk.length - mk && (Gk = String.fromCharCode(kk[hk]), "\n" != Gk); hk++) Qk += Gk;
+      return Qk
+    }
+
+    function Hk(kk) {
+      let mk = xk(kk, 0);
+      if ("#" != mk[0] || "?" != mk[1]) throw "Bad HDR Format.";
+      let Gk = !1,
+        Qk = !1,
+        hk = 0;
+      do {
+        hk += mk.length + 1, mk = xk(kk, hk), "FORMAT=32-bit_rle_rgbe" == mk ? Qk = !0 : 0 == mk.length && (Gk = !0)
+      } while (!Gk);
+      if (!Qk) throw "HDR Bad header format, unsupported FORMAT";
+      hk += mk.length + 1, mk = xk(kk, hk);
+      const ck = /^-Y (.*) \+X (.*)$/g.exec(mk);
+      if (!ck || ck.length < 3) throw "HDR Bad header format, no size";
+      const Hk = parseInt(ck[2]),
+        Jk = parseInt(ck[1]);
+      if (Hk < 8 || Hk > 32767) throw "HDR Bad header format, unsupported size";
+      return hk += mk.length + 1, {
+        height: Jk,
+        width: Hk,
+        dataPosition: hk
+      }
+    }
+
+    function Jk(kk, mk) {
+      return function(kk, mk) {
+        let Gk = mk.height;
+        const Qk = mk.width;
+        let hk, xk, Hk, Jk, Zk, jk, Mk, nk, ek = mk.dataPosition;
+        const Xk = new ArrayBuffer(4 * Qk),
+          Uk = new Uint8Array(Xk),
+          gk = new ArrayBuffer(mk.width * mk.height * 4 * 3),
+          lk = new Float32Array(gk);
+        for (; Gk > 0;) {
+          if (hk = kk[ek++], xk = kk[ek++], Hk = kk[ek++], Jk = kk[ek++], 2 != hk || 2 != xk || 128 & Hk || mk.width < 8 || mk.width > 32767) return dk(kk, mk);
+          if ((Hk << 8 | Jk) != Qk) throw "HDR Bad header format, wrong scan line width";
+          for (jk = 0, nk = 0; nk < 4; nk++)
+            for (Mk = (nk + 1) * Qk; jk < Mk;)
+              if (hk = kk[ek++], xk = kk[ek++], hk > 128) {
+                if (Zk = hk - 128, 0 == Zk || Zk > Mk - jk) throw "HDR Bad Format, bad scanline data (run)";
+                for (; Zk-- > 0;) Uk[jk++] = xk
+              } else {
+                if (Zk = hk, 0 == Zk || Zk > Mk - jk) throw "HDR Bad Format, bad scanline data (non-run)";
+                if (Uk[jk++] = xk, --Zk > 0)
+                  for (let mk = 0; mk < Zk; mk++) Uk[jk++] = kk[ek++]
+              } for (nk = 0; nk < Qk; nk++) hk = Uk[nk], xk = Uk[nk + Qk], Hk = Uk[nk + 2 * Qk], Jk = Uk[nk + 3 * Qk], ck(lk, hk, xk, Hk, Jk, (mk.height - Gk) * Qk * 3 + 3 * nk);
+          Gk--
+        }
+        return lk
+      }(kk, mk)
+    }
+
+    function dk(kk, mk) {
+      let Gk = mk.height;
+      const Qk = mk.width;
+      let hk, xk, Hk, Jk, dk, Zk = mk.dataPosition;
+      const jk = new ArrayBuffer(mk.width * mk.height * 4 * 3),
+        Mk = new Float32Array(jk);
+      for (; Gk > 0;) {
+        for (dk = 0; dk < mk.width; dk++) hk = kk[Zk++], xk = kk[Zk++], Hk = kk[Zk++], Jk = kk[Zk++], ck(Mk, hk, xk, Hk, Jk, (mk.height - Gk) * Qk * 3 + 3 * dk);
+        Gk--
+      }
+      return Mk
+    }
+    hk.FACE_LEFT = [new Qk.m(-1, -1, -1), new Qk.m(1, -1, -1), new Qk.m(-1, 1, -1), new Qk.m(1, 1, -1)], hk.FACE_RIGHT = [new Qk.m(1, -1, 1), new Qk.m(-1, -1, 1), new Qk.m(1, 1, 1), new Qk.m(-1, 1, 1)], hk.FACE_FRONT = [new Qk.m(1, -1, -1), new Qk.m(1, -1, 1), new Qk.m(1, 1, -1), new Qk.m(1, 1, 1)], hk.FACE_BACK = [new Qk.m(-1, -1, 1), new Qk.m(-1, -1, -1), new Qk.m(-1, 1, 1), new Qk.m(-1, 1, -1)], hk.FACE_DOWN = [new Qk.m(1, 1, -1), new Qk.m(1, 1, 1), new Qk.m(-1, 1, -1), new Qk.m(-1, 1, 1)], hk.FACE_UP = [new Qk.m(-1, -1, -1), new Qk.m(-1, -1, 1), new Qk.m(1, -1, -1), new Qk.m(1, -1, 1)];
+    class Zk {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData() {
+        throw ".hdr not supported in Cube."
+      }
+      loadData(kk, mk, Gk) {
+        const Qk = new Uint8Array(kk.buffer, kk.byteOffset, kk.byteLength),
+          hk = Hk(Qk),
+          ck = Jk(Qk, hk),
+          xk = hk.width * hk.height,
+          dk = new Float32Array(4 * xk);
+        for (let Hk = 0; Hk < xk; Hk += 1) dk[4 * Hk] = ck[3 * Hk], dk[4 * Hk + 1] = ck[3 * Hk + 1], dk[4 * Hk + 2] = ck[3 * Hk + 2], dk[4 * Hk + 3] = 1;
+        Gk(hk.width, hk.height, mk.generateMipMaps, !1, (() => {
+          const kk = mk.rU();
+          mk.type = 1, mk.format = 5, mk._gammaSpace = !1, kk._uploadDataToTextureDirectly(mk, dk)
+        }))
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

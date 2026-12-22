@@ -1,167 +1,167 @@
 export const id = 55;
 export const ids = [55];
 export const modules = {
-  7722: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      startMemoryDebug: () => HE
+  7664: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      startMemoryDebug: () => Pk
     });
-    var uE = XE(3369),
-      OE = XE(1726);
-    const pE = 6e4,
-      lE = 5,
-      UE = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "recorderMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
-    const DE = 900,
-      qE = 30;
-    const CE = 2e3,
-      IE = 20,
-      cE = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
-    class LE {
-      constructor(EE) {
-        this.startMs = EE, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
+    var Qk = Gk(3358),
+      hk = Gk(1612);
+    const ck = 6e4,
+      xk = 5,
+      Hk = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "recorderMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    const Jk = 900,
+      dk = 30;
+    const Zk = 2e3,
+      jk = 20,
+      Mk = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
+    class nk {
+      constructor(kk) {
+        this.startMs = kk, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
       }
-      sample(EE) {
+      sample(kk) {
         this.samples++;
-        for (const XE of cE) {
-          const uE = ME(EE[XE]);
-          var mE;
-          if (null !== uE) this.peak.set(XE, Math.max(null !== (mE = this.peak.get(XE)) && void 0 !== mE ? mE : uE, uE))
+        for (const Gk of Mk) {
+          const Qk = ek(kk[Gk]);
+          var mk;
+          if (null !== Qk) this.peak.set(Gk, Math.max(null !== (mk = this.peak.get(Gk)) && void 0 !== mk ? mk : Qk, Qk))
         }
       }
-      inGame(EE, mE) {
-        this.sample(mE), null === this.inGameMs && (this.inGameMs = EE, this.inGameFootprintMiB = ME(mE.footprintMiB), this.inGameGpuMiB = ME(mE.gpuMiB))
+      inGame(kk, mk) {
+        this.sample(mk), null === this.inGameMs && (this.inGameMs = kk, this.inGameFootprintMiB = ek(mk.footprintMiB), this.inGameGpuMiB = ek(mk.gpuMiB))
       }
-      due(EE) {
-        return null !== this.inGameMs ? EE - this.inGameMs >= 6e4 ? "settled" : null : EE - this.startMs >= 3e5 ? "unplayable" : null
+      due(kk) {
+        return null !== this.inGameMs ? kk - this.inGameMs >= 6e4 ? "settled" : null : kk - this.startMs >= 3e5 ? "unplayable" : null
       }
-      line(EE, mE) {
-        const XE = [`join peak (${EE}): joinS=${eE(mE-this.startMs)}`];
-        null !== this.inGameMs && XE.push(`inGameS=${eE(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && XE.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && XE.push(`inGameGpuMiB=${this.inGameGpuMiB}`), XE.push(`samples=${this.samples}`);
-        for (const uE of cE) {
-          const EE = this.peak.get(uE);
-          void 0 !== EE && XE.push(`${uE}=${EE}`)
+      line(kk, mk) {
+        const Gk = [`join peak (${kk}): joinS=${Xk(mk-this.startMs)}`];
+        null !== this.inGameMs && Gk.push(`inGameS=${Xk(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && Gk.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && Gk.push(`inGameGpuMiB=${this.inGameGpuMiB}`), Gk.push(`samples=${this.samples}`);
+        for (const Qk of Mk) {
+          const kk = this.peak.get(Qk);
+          void 0 !== kk && Gk.push(`${Qk}=${kk}`)
         }
-        return XE.join(" ")
+        return Gk.join(" ")
       }
     }
 
-    function ME(EE) {
-      return "number" === typeof EE && Number.isFinite(EE) ? EE : null
+    function ek(kk) {
+      return "number" === typeof kk && Number.isFinite(kk) ? kk : null
     }
 
-    function eE(EE) {
-      return Math.round(EE / 100) / 10
+    function Xk(kk) {
+      return Math.round(kk / 100) / 10
     }
-    var AE = XE(25),
-      PE = XE(1244),
-      oE = XE(33);
-    const JE = [];
-    let TE = 0,
-      yE = null,
-      bE = 0;
+    var Uk = Gk(19),
+      gk = Gk(1155),
+      lk = Gk(27);
+    const pk = [];
+    let qk = 0,
+      Ck = null,
+      Rk = 0;
 
-    function HE() {
-      (0, OE.m)() && (0, OE.x)(zE), jE(), setInterval(jE, pE),
+    function Pk() {
+      (0, hk.v)() && (0, hk.D)(Ik), ik(), setInterval(ik, ck),
         function() {
-          let EE = AE.e.get("gameState");
-          (0, AE.k)(EE) && SE();
-          oE.n.subscribe("appManagerUpdated|gameState", (mE => {
-            const XE = function(EE, mE, XE, uE) {
-              return uE.loading(mE) && !uE.loading(EE) ? XE ? "restart" : "start" : XE ? uE.inGame(mE) ? "inGame" : uE.loading(mE) ? null : "end" : null
-            }(EE, mE, null !== yE, QE);
-            if (EE = mE, "restart" !== XE && "end" !== XE || iE("left"), "start" === XE || "restart" === XE) SE();
-            else if ("inGame" === XE) {
-              var uE;
-              null === (uE = yE) || void 0 === uE || uE.peak.inGame(performance.now(), hE().snapshot)
+          let kk = Uk.b.get("gameState");
+          (0, Uk.h)(kk) && vk();
+          lk.l.subscribe("appManagerUpdated|gameState", (mk => {
+            const Gk = function(kk, mk, Gk, Qk) {
+              return Qk.loading(mk) && !Qk.loading(kk) ? Gk ? "restart" : "start" : Gk ? Qk.inGame(mk) ? "inGame" : Qk.loading(mk) ? null : "end" : null
+            }(kk, mk, null !== Ck, Tk);
+            if (kk = mk, "restart" !== Gk && "end" !== Gk || Sk("left"), "start" === Gk || "restart" === Gk) vk();
+            else if ("inGame" === Gk) {
+              var Qk;
+              null === (Qk = Ck) || void 0 === Qk || Qk.peak.inGame(performance.now(), Lk().snapshot)
             }
           }))
         }()
     }
 
-    function hE() {
-      var EE;
+    function Lk() {
+      var kk;
       const {
-        client: mE,
-        playedS: XE,
-        snapshot: OE
-      } = (0, PE.w)(), pE = null !== (EE = OE.wasmMainMiB) && void 0 !== EE ? EE : function() {
+        client: mk,
+        playedS: Gk,
+        snapshot: hk
+      } = (0, gk.t)(), ck = null !== (kk = hk.wasmMainMiB) && void 0 !== kk ? kk : function() {
         try {
-          return (0, PE._)((0, uE.r)().buffer.byteLength)
+          return (0, gk.W)((0, Qk.o)().buffer.byteLength)
         } catch {
           return null
         }
       }();
       return {
-        client: mE,
-        playedS: XE,
+        client: mk,
+        playedS: Gk,
         hidden: document.hidden,
         snapshot: {
-          ...OE,
-          wasmMainMiB: pE
+          ...hk,
+          wasmMainMiB: ck
         }
       }
     }
 
-    function jE() {
-      const EE = hE(),
-        mE = function(EE) {
+    function ik() {
+      const kk = Lk(),
+        mk = function(kk) {
           let {
-            client: mE,
-            playedS: XE,
-            hidden: uE,
-            snapshot: OE
-          } = EE;
-          const pE = [`client=${null!==mE&&void 0!==mE?mE:"none"}`];
-          null !== XE && pE.push(`playedS=${XE}`);
-          const lE = OE.pageAgeS;
-          "number" === typeof lE && pE.push(`pageAgeS=${lE}`), pE.push("hidden=" + (uE ? 1 : 0));
-          for (const qE of UE) {
-            const EE = OE[qE];
-            "number" === typeof EE && Number.isFinite(EE) && pE.push(`${qE}=${EE}`)
+            client: mk,
+            playedS: Gk,
+            hidden: Qk,
+            snapshot: hk
+          } = kk;
+          const ck = [`client=${null!==mk&&void 0!==mk?mk:"none"}`];
+          null !== Gk && ck.push(`playedS=${Gk}`);
+          const xk = hk.pageAgeS;
+          "number" === typeof xk && ck.push(`pageAgeS=${xk}`), ck.push("hidden=" + (Qk ? 1 : 0));
+          for (const dk of Hk) {
+            const kk = hk[dk];
+            "number" === typeof kk && Number.isFinite(kk) && ck.push(`${dk}=${kk}`)
           }
-          const DE = OE.recState;
-          return "string" === typeof DE && pE.push(`recState=${DE}`), pE.join(" ")
-        }(EE);
-      if (!(0, OE.m)()) return void(0, OE.f)("memory", mE);
-      JE.push(mE);
-      const XE = TE < qE && function(EE) {
+          const Jk = hk.recState;
+          return "string" === typeof Jk && ck.push(`recState=${Jk}`), ck.join(" ")
+        }(kk);
+      if (!(0, hk.v)()) return void(0, hk.m)("memory", mk);
+      pk.push(mk);
+      const Gk = qk < dk && function(kk) {
         let {
-          client: mE,
-          playedS: XE,
-          hidden: uE,
-          snapshot: OE
-        } = EE;
-        return "home" === mE && !0 === OE.afterJoin && !uE && null !== XE && XE < DE
-      }(EE);
-      XE && TE++, (XE || JE.length >= lE) && zE()
+          client: mk,
+          playedS: Gk,
+          hidden: Qk,
+          snapshot: hk
+        } = kk;
+        return "home" === mk && !0 === hk.afterJoin && !Qk && null !== Gk && Gk < Jk
+      }(kk);
+      Gk && qk++, (Gk || pk.length >= xk) && Ik()
     }
 
-    function zE() {
-      for (const EE of JE.splice(0))(0, OE.f)("memory", EE)
+    function Ik() {
+      for (const kk of pk.splice(0))(0, hk.m)("memory", kk)
     }
-    const QE = {
-      loading: AE.k,
-      inGame: EE => "inGame" === EE
+    const Tk = {
+      loading: Uk.h,
+      inGame: kk => "inGame" === kk
     };
 
-    function SE() {
-      if (bE >= IE) return;
-      const EE = new LE(performance.now());
-      EE.sample(hE().snapshot);
-      const mE = setInterval((() => {
-        EE.sample(hE().snapshot);
-        const mE = EE.due(performance.now());
-        null !== mE && iE(mE)
-      }), CE);
-      yE = {
-        peak: EE,
-        timer: mE
+    function vk() {
+      if (Rk >= jk) return;
+      const kk = new nk(performance.now());
+      kk.sample(Lk().snapshot);
+      const mk = setInterval((() => {
+        kk.sample(Lk().snapshot);
+        const mk = kk.due(performance.now());
+        null !== mk && Sk(mk)
+      }), Zk);
+      Ck = {
+        peak: kk,
+        timer: mk
       }
     }
 
-    function iE(EE) {
-      null !== yE && (clearInterval(yE.timer), bE++, (0, OE.f)("memory", yE.peak.line(EE, performance.now())), yE = null)
+    function Sk(kk) {
+      null !== Ck && (clearInterval(Ck.timer), Rk++, (0, hk.m)("memory", Ck.peak.line(kk, performance.now())), Ck = null)
     }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

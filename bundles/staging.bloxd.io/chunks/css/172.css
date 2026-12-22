@@ -1,1310 +1,978 @@
-.PlayerProfile .PlayerProfileContent {
+.StudioMonetise .StudioMonetiseSectionTitle {
   align-items: center;
   display: flex;
-  gap: 2rem;
-  justify-content: center
-}
-
-.PlayerProfile .PlayerProfileLeft {
-  align-items: center;
-  display: flex;
-  flex-direction: column
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileName {
-  font-size: 2rem;
-  text-align: center;
-  word-break: break-word
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName {
-  align-items: center;
-  background: none;
-  border: none;
-  color: inherit;
-  cursor: pointer;
-  display: inline-flex;
-  font: inherit;
-  font-size: 2rem;
-  gap: .4em;
-  justify-content: center;
-  max-width: 100%;
-  padding: .1em .3em;
-  position: relative
-}
-
-@media(pointer:coarse) {
-  .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName .PlayerProfileOwnNamePen {
-  color: #d2d2d2;
-  flex-shrink: 0;
-  font-size: .55em
-}
-
-@media(hover:hover) {
-  .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:hover {
-    background-color: rgba(57, 73, 128, .4)
-  }
-
-  .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:hover .PlayerProfileOwnNamePen {
-    color: #ffb914
-  }
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName.pad-focused {
-  background-color: rgba(57, 73, 128, .4)
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName.pad-focused .PlayerProfileOwnNamePen {
-  color: #ffb914
-}
-
-@media(hover:none) {
-  .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:active {
-    background-color: rgba(57, 73, 128, .4)
-  }
-
-  .PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:active .PlayerProfileOwnNamePen {
-    color: #ffb914
-  }
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileOwnName:focus-visible {
-  outline: 2px solid #ffb914;
-  outline-offset: 2px
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor {
-  align-items: stretch;
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  gap: .5rem;
-  max-width: 44rem;
-  min-width: min(100%, 20rem);
-  width: 100%
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .5rem 1rem
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterAccNameInputRow {
-  display: flex;
-  flex: 1000 1 18rem;
-  min-width: 0
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper input {
-  border-bottom-right-radius: 0;
-  border-top-right-radius: 0
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .ChooseRandomNameButton {
-  align-items: center;
-  border-bottom-left-radius: 0;
-  border-top-left-radius: 0;
-  display: flex;
-  flex-shrink: 0;
-  font-size: 2rem;
-  justify-content: center
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName {
-  background-color: #394980;
-  box-sizing: border-box;
-  flex-grow: 1;
-  font-size: 2rem;
-  min-width: 0;
-  padding: .5rem
-}
-
-@media(orientation:portrait)and (max-width:450px) {
-  .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName {
-    font-size: 1.5rem
-  }
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName.NoInput {
-  align-items: center;
-  background-color: rgba(0, 0, 0, .15);
-  display: flex;
-  justify-content: center
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName::placeholder {
-  color: #d2d2d2;
-  opacity: 1
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .ChooseNameButton {
-  align-items: center;
-  display: flex;
-  flex: 1 0 10rem;
-  font-size: 1.5rem;
-  justify-content: center
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .ChooseAccNameError {
-  color: #f39898;
-  font-size: 1rem;
-  padding: .5rem;
-  text-shadow: 1px 1px 3px #000
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper {
-  gap: .5rem
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterAccNameInputRow {
-  flex-basis: auto
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .EnterName {
-  font-size: 1.5rem;
-  width: calc(14.5em + 1.4rem)
-}
-
-@media(pointer:coarse) {
-
-  .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .ChooseNameButton,
-  .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .ChooseRandomNameButton {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .EnterAccNameDivWrapper .ChooseNameButton {
-  flex-basis: auto
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .ChooseAccNameError {
-  contain: inline-size;
-  text-align: center
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .PlayerProfileNameEditorCancel {
-  align-self: center
-}
-
-@media(pointer:coarse) {
-  .PlayerProfile .PlayerProfileLeft .PlayerProfileNameEditor .PlayerProfileNameEditorCancel {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileModel {
-  aspect-ratio: 2/3;
-  flex-grow: 1;
-  font-size: 3rem;
-  height: 35rem;
-  overflow: hidden;
-  position: relative
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .PlayerProfile .PlayerProfileLeft .PlayerProfileModel {
-    height: 31.5rem
-  }
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileModel:empty {
-  display: none
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileModel .CharCustomisationPreview {
-  align-items: center;
-  display: flex;
-  height: 100%;
-  justify-content: center;
-  width: 100%
-}
-
-.PlayerProfile .PlayerProfileLeft .PlayerProfileCustomise {
-  align-items: center;
-  display: flex;
-  font-size: 1.25rem;
-  gap: .5rem;
-  justify-content: center;
-  margin-top: .75rem
-}
-
-@media(pointer:coarse) {
-  .PlayerProfile .PlayerProfileLeft .PlayerProfileCustomise {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.PlayerProfile .PlayerProfileRight {
-  display: flex;
-  flex-direction: column;
-  gap: 2rem;
-  min-width: 0
-}
-
-.PlayerProfile .PlayerProfileRight .PlayerProfileStats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem
-}
-
-.PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat {
-  align-items: center;
-  display: flex;
-  gap: .75rem;
-  padding: .75rem 1rem;
-  width: -moz-fit-content;
-  width: fit-content
-}
-
-.PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat.PlayerProfileStat--indigo {
-  --boxBackground: #463bd9
-}
-
-.PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat.PlayerProfileStat--teal {
-  --boxBackground: #0ec28c
-}
-
-.PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat.PlayerProfileStat--pink {
-  --boxBackground: #c26e92
-}
-
-.PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat.PlayerProfileStat--orange {
-  --boxBackground: #cc7522
-}
-
-.PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat .PlayerProfileStatIcon {
-  color: #ffb914;
-  flex-shrink: 0;
-  font-size: 1.25rem
-}
-
-.PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat .PlayerProfileStatText {
-  display: flex;
-  flex-direction: column;
-  min-width: 0
-}
-
-.PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat .PlayerProfileStatText .PlayerProfileStatLabel {
-  font-size: .8rem;
-  opacity: .8
-}
-
-.PlayerProfile .PlayerProfileRight .PlayerProfileStats .PlayerProfileStat .PlayerProfileStatText .PlayerProfileStatValue {
-  font-size: 1.1rem;
-  font-weight: 700;
-  word-break: break-word
-}
-
-.PlayerProfile .PlayerProfileRight .PlayerProfileSectionTitle {
-  font-size: 1.25rem;
+  font-size: max(1.5rem, 16px);
+  gap: .5em;
   margin: 0
 }
 
-.PlayerProfile .PlayerProfileRight .PlayerProfileGames {
+.StudioMonetise .StudioMonetiseSectionTitle .svg-inline--fa {
+  color: #ffb914
+}
+
+.StudioMonetise .StudioMonetiseSection {
   display: flex;
   flex-direction: column;
-  gap: 1rem
+  gap: .8rem
 }
 
-.PlayerProfile .PlayerProfileRight .PlayerProfileGames .PlayerProfileNoGames {
-  opacity: .7
+.StudioMonetise .StudioMonetiseSection .StudioMonetiseSectionIntro,
+.StudioMonetise .StudioMonetiseSection .StudioMonetiseSectionNone {
+  color: #d2d2d2;
+  font-size: max(1.05rem, 12px)
 }
 
-.PlayerProfile .PlayerProfileRight .PlayerProfileGames .PlayerProfileGamesGrid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
-  max-height: 20rem;
-  overflow-y: auto
+.StudioMonetise .StudioMonetiseSection .StudioMonetiseSectionIntro {
+  margin: 0
 }
 
-.PlayerProfile:not(.PlayerProfilePortrait) .PlayerProfileContentTopAligned {
-  align-items: flex-start
+.StudioMonetise .StudioMonetiseDevNote {
+  color: #adadad
 }
 
-.PlayerProfile:not(.PlayerProfilePortrait) .PlayerProfileLeft:has(.PlayerProfileNameEditor) {
-  flex-shrink: 0;
-  max-width: max(60%, 23.5rem)
-}
-
-.PlayerProfile:not(.PlayerProfilePortrait) .PlayerProfileLeft .PlayerProfileModel.PlayerProfileModelWide {
-  overflow: visible
-}
-
-.PlayerProfile:not(.PlayerProfilePortrait) .PlayerProfileLeft .PlayerProfileModel.PlayerProfileModelWide .CharCustomisationPreview {
-  clip-path: inset(0 0 0 2rem);
-  height: auto;
-  inset: 0 -2rem;
-  position: absolute;
-  width: auto
-}
-
-.PlayerProfile.PlayerProfilePortrait .PlayerProfileContent {
-  flex-direction: column
-}
-
-.PlayerProfile.PlayerProfilePortrait .PlayerProfileLeft {
-  max-width: 100%
-}
-
-.PlayerProfile.PlayerProfilePortrait .PlayerProfileLeft .PlayerProfileModel.PlayerProfileModelWide {
-  aspect-ratio: 1.2;
-  max-width: 100%
-}
-
-.PlayerProfile.PlayerProfilePortrait .PlayerProfileRight {
-  align-self: stretch;
-  max-width: 100%
-}
-
-.PlayerProfile.PlayerProfilePortrait .PlayerProfileRight .PlayerProfileGames .PlayerProfileGamesGrid {
-  max-height: -moz-fit-content;
-  max-height: fit-content
-}
-
-.PlayerProfileLogin.PlayerProfileLoginProminent {
-  --boxEdgeColour: #ffb914;
-  --boxRimColour: #ffb914;
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  gap: .75rem;
-  max-width: 50rem;
-  padding: 1rem 1.25rem 1.25rem;
-  width: 100%
-}
-
-.PlayerProfileLogin.PlayerProfileLoginProminent .PlayerProfileLoginHeadline {
+.StudioMonetise .StudioMonetiseNotice {
   align-items: center;
+  color: #ffd572;
   display: flex;
-  font-size: 1.5rem;
-  font-weight: 800;
+  font-size: max(1.05rem, 12px);
   gap: .6rem
 }
 
-.PlayerProfileLogin.PlayerProfileLoginProminent .PlayerProfileLoginHeadline .PlayerProfileLoginHeadlineIcon {
-  color: #ffd572;
-  flex-shrink: 0
+.StudioMonetise .StudioMonetiseNotice.StudioMonetiseNoticeSuccess {
+  color: #1dd06d
 }
 
-.PlayerProfileLogin.PlayerProfileLoginProminent .PlayerProfileLoginBody {
-  color: #d2d2d2;
-  font-size: 1rem
+.StudioPage.StudioMonetise .StudioMonetiseSection {
+  padding: 1.4rem
 }
 
-.PlayerProfileLogin.PlayerProfileLoginQuiet {
-  display: flex;
-  flex-direction: column;
-  gap: .75rem;
-  max-width: 50rem;
-  width: 100%
-}
-
-@media(pointer:coarse) {
-  .PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow {
-  align-items: center;
-  box-sizing: border-box;
-  cursor: pointer;
-  display: flex;
-  gap: .85rem;
-  max-width: 50rem;
-  min-height: 3.9rem;
-  padding: 0 .85rem;
-  text-align: left;
-  width: 100%
-}
-
-@media(hover:hover) {
-  .PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow:hover {
-    --boxBackground: #394980
-  }
-}
-
-.PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow.pad-focused {
-  --boxBackground: #394980
-}
-
-@media(hover:none) {
-  .PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow:active {
-    --boxBackground: #394980
-  }
-}
-
-.PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow:focus-visible {
-  outline: 2px solid #ffb914;
-  outline-offset: -2px
-}
-
-.PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow .PlayerProfileLoginRowIcon {
-  align-items: center;
-  color: #ffb914;
-  display: flex;
-  flex-shrink: 0;
-  font-size: 1.2rem;
-  height: 2.5rem;
-  justify-content: center;
-  width: 2.5rem
-}
-
-.PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow .PlayerProfileLoginRowText {
-  display: flex;
-  flex: 1 1;
-  flex-direction: column;
-  min-width: 0;
-  padding: .7rem 0
-}
-
-.PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow .PlayerProfileLoginRowText .PlayerProfileLoginRowSubtitle {
-  color: #d2d2d2;
-  font-size: .85rem
-}
-
-.PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow .PlayerProfileLoginRowArrow {
-  color: #d2d2d2;
-  flex-shrink: 0;
-  transition: transform .15s
-}
-
-.PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginRow[aria-expanded=true] .PlayerProfileLoginRowArrow {
-  transform: rotate(180deg)
-}
-
-.PlayerProfileLogin.PlayerProfileLoginQuiet .PlayerProfileLoginOptions {
-  display: flex;
-  flex-direction: column;
-  gap: .75rem;
-  padding: 0 .25rem
-}
-
-.PlayerProfileLogin .PlayerProfileLoginSignOut {
-  align-items: center;
-  align-self: center;
-  display: flex;
-  font-size: 1.1rem;
-  gap: .5rem;
-  justify-content: center
-}
-
-@media(pointer:coarse) {
-  .PlayerProfileLogin .PlayerProfileLoginSignOut {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.MetaInventoryItemArt {
-  align-items: center;
-  background-color: #2e3a66;
-  display: flex;
-  flex-shrink: 0;
-  font-size: 2.6rem;
-  height: 4.5rem;
-  justify-content: center;
-  position: relative;
-  width: 4.5rem
-}
-
-.MetaInventoryItemArt .MetaInventoryItemArtPicture {
-  height: 85%;
-  object-fit: contain;
-  width: 85%
-}
-
-.MetaInventoryItemArt .SeasonPassRewardIcon {
-  align-items: center;
-  display: flex;
-  height: 100%;
-  justify-content: center;
-  width: 100%
-}
-
-.MetaInventoryItemArt .MetaInventoryItemCount {
-  background-color: #2e3a66;
-  border: 1px solid #101010;
-  bottom: -.4rem;
-  font-size: .95rem;
-  line-height: 1.4;
-  padding: 0 .3rem;
-  position: absolute;
-  right: -.4rem
-}
-
-.MetaInventoryPage {
-  animation-duration: .3s;
-  animation-duration: .2s;
-  animation-fill-mode: backwards;
-  animation-iteration-count: 1;
-  animation-name: fadeIn;
-  display: flex;
-  flex-direction: column;
-  gap: .5rem;
-  isolation: isolate;
-  min-height: 100%
-}
-
-.MetaInventoryPage .MetaInventoryPageBackground {
-  background-color: #1d2540;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-  position: absolute;
-  z-index: -1
-}
-
-.MetaInventoryPage .MetaInventoryPageBackground .MetaInventoryPageBackgroundTexture {
-  -ms-interpolation-mode: nearest-neighbor;
-  background-position: 50%;
-  background-size: 8rem;
-  filter: brightness(.6);
-  image-rendering: optimizeSpeed;
-  image-rendering: -o-crisp-edges;
-  image-rendering: pixelated;
-  image-rendering: optimize-contrast;
-  inset: 0;
-  position: absolute
-}
-
-.MetaInventoryPage .MetaInventoryPageHeader {
-  align-items: center;
-  display: flex;
-  padding: .6rem .75rem
-}
-
-.MetaInventoryPage .MetaInventoryPageHeader .BackButton {
-  font-size: 1.5rem;
-  padding-left: .3rem;
+.StudioMonetiseLink {
+  color: #82b3f5;
   position: relative
 }
 
 @media(pointer:coarse) {
-  .MetaInventoryPage .MetaInventoryPageHeader .BackButton:before {
+  .StudioMonetiseLink:before {
     content: "";
     inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
 
-.MetaInventoryPage .MetaInventoryPageBody {
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-  padding: 0 1.5rem 2rem;
-  width: 100%
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .MetaInventoryPage .MetaInventoryPageBody {
-    padding: 0 .75rem 1.5rem
-  }
-}
-
-.MetaInventoryPage .MetaInventoryPageBody .MetaInventoryPageTitle {
-  align-items: center;
-  display: flex;
-  font-size: 2rem;
-  font-weight: inherit;
-  gap: .6rem;
-  margin: 0
-}
-
-.MetaInventoryPage .MetaInventoryPageMessage {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  font-size: 2rem;
-  gap: .75rem;
-  justify-content: center;
-  min-height: 50vh;
-  text-align: center
-}
-
-.MetaInventoryPage .MetaInventoryPageMessage .svg-inline--fa {
-  color: #ffb914;
-  font-size: 3rem
-}
-
-.MetaInventoryPage .MetaInventoryPageMessage .MetaInventoryPageEmptyIcon {
-  height: 6rem;
-  width: 6rem
-}
-
-.MetaInventoryPage .MetaInventoryPageMessage .MetaInventoryPageMessageText {
-  font-size: 1.25rem
-}
-
-.MetaInventoryPage .MetaInventoryPageMessage .MetaInventoryPageMessageNote {
-  color: #d2d2d2;
-  font-size: 1.1rem;
-  max-width: 30rem
-}
-
-.MetaInventoryPage .MetaInventorySections {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem
-}
-
-.MetaInventoryPage .MetaInventorySection {
-  display: flex;
-  flex-direction: column;
-  gap: .75rem
-}
-
-.MetaInventoryPage .MetaInventorySection .MetaInventorySectionTitle {
-  align-items: baseline;
-  display: flex;
-  flex-wrap: wrap;
-  font-size: 1.25rem;
-  gap: .25rem 1rem;
-  margin: 0
-}
-
-.MetaInventoryPage .MetaInventorySection .MetaInventorySectionTitle .MetaInventorySectionNote {
-  color: #1dd06d;
-  font-size: 1rem
-}
-
-.MetaInventoryPage .MetaInventorySection .MetaInventoryGrid {
-  grid-gap: 1rem;
-  display: grid;
-  gap: 1rem;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr))
-}
-
-.MetaInventoryItem {
-  align-items: center;
-  background-color: #394980;
-  border: 2px solid #101010;
-  display: flex;
-  gap: 1.2rem;
-  padding: 1rem
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .MetaInventoryItem {
-    flex-wrap: wrap
-  }
-}
-
-.MetaInventoryItem {
-  cursor: pointer;
-  position: relative
-}
-
-.MetaInventoryItem .MetaInventoryItemNew {
-  background: linear-gradient(125deg, #14924c, #1dd06d);
-  font-size: .95rem;
-  font-weight: 700;
-  left: -.6rem;
-  padding: .05rem .5rem;
-  position: absolute;
-  top: -.6rem;
-  white-space: nowrap;
-  z-index: 1
-}
-
-.MetaInventoryItem .MetaInventoryItemText {
-  display: flex;
-  flex: 1 1 8rem;
-  flex-direction: column;
-  gap: .2rem;
-  min-width: 0;
-  overflow-wrap: anywhere
-}
-
-.MetaInventoryItem .MetaInventoryItemText .MetaInventoryItemTitle {
-  font-size: 1.4rem
-}
-
-.MetaInventoryItem .MetaInventoryItemActionSlot {
-  display: flex;
-  flex-shrink: 0
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .MetaInventoryItem .MetaInventoryItemActionSlot {
-    margin-left: auto
-  }
-}
-
-.MetaInventoryItem .MetaInventoryItemAction {
-  font-size: 1.2rem
-}
-
-.MetaInventoryItemDetail {
-  color: #d2d2d2;
-  font-size: 1.1rem
-}
-
-.MetaInventoryProfileRow {
-  display: flex;
-  flex-direction: column;
-  gap: .75rem;
-  max-width: 50rem
-}
-
-.MetaInventoryProfileRow .MetaInventoryProfileRowTitle {
-  align-items: center;
-  display: flex;
-  font-size: 1.25rem;
-  gap: .5rem;
-  margin: 0
-}
-
-.MetaInventoryProfileRow .MetaInventoryProfileRowLink {
-  --boxEdgeWidth: 1px;
-  --boxRimWidth: 0.15rem;
-  --boxStripDepth: calc(0.25rem - 1px);
-  --boxLift: 0.15rem;
-  --boxSink: min(0.15rem, var(--boxStripDepth));
-  --boxEdgeColour: #101010;
-  --boxRimColour: hsla(0, 0%, 96%, .12);
-  --boxStripColour: #1d2540;
-  --boxOffset: 0px;
-  --boxStripOffset: initial;
-  --boxArt: none;
-  --boxArtOrigin: padding-box;
-  --boxArtPosition: 0 0;
-  --boxArtSize: auto;
-  --boxArtRepeat: repeat;
-  align-items: center;
-  background-color: rgba(23, 29, 51, .92);
-  background-image: linear-gradient(var(--boxStripColour), var(--boxStripColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), var(--boxArt);
-  background-origin: padding-box, padding-box, padding-box, padding-box, padding-box, var(--boxArtOrigin);
-  background-position: left 0 bottom calc(var(--boxStripOffset, var(--boxOffset)) - var(--boxStripDepth)), left calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), left calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), right calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), left calc(var(--boxEdgeWidth)*-1) bottom calc((var(--boxStripDepth) + var(--boxEdgeWidth))*-1), var(--boxArtPosition);
-  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, var(--boxArtRepeat);
-  background-size: 100% calc(var(--boxStripDepth) - var(--boxStripOffset, var(--boxOffset))), calc(100% + var(--boxEdgeWidth)*2) var(--boxEdgeWidth), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), calc(100% + var(--boxEdgeWidth)*2) calc(var(--boxStripDepth) + var(--boxEdgeWidth)), var(--boxArtSize);
-  border: var(--boxEdgeWidth) solid transparent;
-  border-bottom-width: calc(var(--boxStripDepth) + var(--boxEdgeWidth));
-  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour);
-  color: #fff;
-  display: flex;
-  gap: 1rem;
-  padding: .6rem 1rem .6rem .6rem;
-  text-decoration: none;
-  transition: transform .1s
-}
-
-@media(hover:hover) {
-  .MetaInventoryProfileRow .MetaInventoryProfileRowLink:hover {
-    transform: scale(1.02)
-  }
-}
-
-.MetaInventoryProfileRow .MetaInventoryProfileRowLink.pad-focused {
-  transform: scale(1.02)
-}
-
-@media(hover:none) {
-  .MetaInventoryProfileRow .MetaInventoryProfileRowLink:active {
-    transform: scale(1.02)
-  }
-}
-
-.MetaInventoryProfileRow .MetaInventoryProfileRowLink[data-pressing] {
-  transform: scale(.98);
-  transition: none
-}
-
-.MetaInventoryProfileRow .MetaInventoryProfileRowLink .MetaInventoryProfileRowItems {
+.StudioMonetiseLink:is(button) {
+  background: none;
+  border: none;
   box-sizing: content-box;
-  display: flex;
-  flex: 1 1;
-  flex-wrap: wrap;
-  gap: .75rem;
-  height: 3.5rem;
-  min-width: 0;
-  overflow: hidden;
-  padding: 0 .4rem .4rem 0
-}
-
-.MetaInventoryProfileRow .MetaInventoryProfileRowLink .MetaInventoryProfileRowItems .MetaInventoryItemArt {
-  font-size: 2rem;
-  height: 3.5rem;
-  width: 3.5rem
-}
-
-.MetaInventoryProfileRow .MetaInventoryProfileRowLink .MetaInventoryProfileRowMore {
-  align-items: center;
-  display: flex;
-  flex-shrink: 0;
-  font-size: 1.1rem;
-  gap: .5rem
-}
-
-.MetaInventoryProfileRow .MetaInventoryProfileRowLink .MetaInventoryProfileRowMore .MetaInventoryProfileRowNew {
-  background: linear-gradient(125deg, #14924c, #1dd06d);
-  font-size: .95rem;
-  font-weight: 700;
-  padding: .05rem .5rem;
-  white-space: nowrap
-}
-
-.MetaInventoryGiftPopup {
-  display: flex;
-  flex-direction: column;
-  font-size: 1.25rem;
-  gap: .75rem;
-  min-width: min(80vw, 26rem);
-  white-space: normal
-}
-
-.MetaInventoryGiftPopup .MetaInventoryGiftPopupHead {
-  align-items: center;
-  display: flex;
-  gap: 1rem;
-  padding-right: 3rem
-}
-
-.MetaInventoryGiftPopup .MetaInventoryGiftPopupHead .PromptGenericPopupTitle {
-  font-size: 1.5rem;
-  padding-bottom: .2rem
-}
-
-.MetaInventoryGiftPopup .MetaInventoryGiftPopupName {
-  align-items: center;
-  display: flex;
-  gap: .5rem
-}
-
-.MetaInventoryGiftPopup .MetaInventoryGiftPopupName .MetaInventoryGiftPopupInput {
-  flex: 1 1;
-  min-width: 0
-}
-
-.MetaInventoryGiftPopup .MetaInventoryGiftPopupError {
-  color: #f39898;
-  font-size: 1.1rem
-}
-
-.MetaInventoryOwnedTag {
-  align-items: center;
-  background: #2e80ee;
-  color: #fff;
-  display: inline-flex;
-  font-size: .75rem;
-  gap: .25rem;
-  padding: .05rem .35rem;
-  white-space: nowrap
-}
-
-.MetaInventoryAddedLine,
-.MetaInventoryOwnedLine {
-  align-items: center;
+  color: inherit;
   color: #82b3f5;
-  display: flex;
-  font-size: .9rem;
+  cursor: pointer;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+.StudioMonetiseLink.StudioMonetiseArrowLink {
+  align-items: center;
+  align-self: flex-start;
+  display: inline-flex;
+  font-size: max(1.05rem, 12px);
   gap: .4rem
 }
 
-.MetaInventoryTutorialText {
+.PromptGenericPopup.CreatorAgreementPopup {
+  display: flex;
+  flex-direction: column;
+  height: min(100vh - 5rem, 48rem);
+  height: min(100dvh - 5rem, 48rem);
+  width: min(40rem, 80vw)
+}
+
+.PromptGenericPopup.CreatorAgreementPopup>* {
+  flex-shrink: 0
+}
+
+.PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText {
+  background-color: #3c4b68;
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  font-size: max(1.15rem, 13px);
+  gap: 1.2rem;
+  margin-bottom: 1rem;
+  min-height: 0;
+  padding: 1.2rem 1.4rem;
+  text-align: left
+}
+
+.PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText h3 {
+  color: #fff;
+  font-size: max(1.35rem, 15px);
+  line-height: 1.25;
+  margin: 0 0 .4rem
+}
+
+.PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText.CreatorAgreementTextPending {
+  align-items: center;
+  color: #f6f6f6;
+  justify-content: center;
+  overflow-y: auto;
+  text-align: center
+}
+
+.PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText p {
+  color: #f6f6f6;
+  line-height: 1.45;
+  margin: 0
+}
+
+.PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementText p+p {
+  margin-top: .6rem
+}
+
+.PromptGenericPopup.CreatorAgreementPopup .PromptGenericPopupBodyPrimaryButton {
+  min-width: 12.5em
+}
+
+.PromptGenericPopup.CreatorAgreementPopup .CreatorAgreementError {
+  color: #f39898;
+  margin-top: .75rem
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductListHead {
   align-items: flex-start;
   display: flex;
-  gap: .5rem
-}
-
-.MetaInventoryTutorialText .ItemsIcon {
-  height: 1.5rem;
-  width: 1.5rem
-}
-
-.MetaInventoryTutorialIcon {
-  height: 4rem;
-  margin: 0 auto;
-  width: 4rem
-}
-
-.PlayerProfile.PlayerProfilePortrait .PlayerProfileSocialLinksList {
-  grid-template-columns: 1fr
-}
-
-.PlayerProfileSocialLinks {
-  display: flex;
-  flex-direction: column;
-  gap: .75rem
-}
-
-.PlayerProfileSocialLinks .PlayerProfileSocialLinksList {
-  grid-gap: .6rem;
-  display: grid;
-  gap: .6rem;
-  grid-template-columns: repeat(auto-fill, minmax(max(min(100%, 18rem), (100% - .6rem)/2), 1fr));
-  max-width: 50rem
-}
-
-.PlayerProfileSocialLinks .PlayerProfileSocialLink {
-  align-items: center;
-  color: #fff;
-  display: flex;
-  gap: .85rem;
-  min-height: 3.9rem;
-  padding: 0 .85rem;
-  position: relative;
-  text-align: left;
-  transition: --boxOffset .1s, translate .1s var(--boxLiftEase, ease), background-color .2s
-}
-
-.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkMain {
-  align-items: center;
-  color: inherit;
-  display: flex;
-  flex: 1 1;
-  gap: .85rem;
-  min-width: 0;
-  padding: .7rem 0;
-  text-decoration: none
-}
-
-.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkIcon {
-  align-items: center;
-  color: #fff;
-  display: flex;
-  flex-shrink: 0;
-  font-size: 1.2rem;
-  height: 2.5rem;
-  justify-content: center;
-  overflow: hidden;
-  width: 2.5rem
-}
-
-.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkIcon svg:not(.YoutubeIcon) {
-  height: 100%;
-  width: 100%
-}
-
-.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkIcon.PlayerProfileSocialLinkIconYoutube {
-  min-width: 2.5rem;
-  overflow: visible;
-  width: auto
-}
-
-.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkText {
-  display: flex;
-  flex: 1 1;
-  flex-direction: column;
-  min-width: 0
-}
-
-.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkText .PlayerProfileSocialLinkName {
-  font-weight: 800;
-  word-break: break-word
-}
-
-.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkText .PlayerProfileSocialLinkCount {
-  font-size: .85rem
-}
-
-.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkArrow {
-  flex-shrink: 0;
-  font-size: .9rem;
-  opacity: .7
-}
-
-.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkEditButton {
-  --boxBackground: rgba(0, 0, 0, .2);
-  align-items: center;
-  box-sizing: border-box;
-  color: #fff;
-  cursor: pointer;
-  display: flex;
-  flex-shrink: 0;
-  font-size: .95rem;
-  height: 2rem;
-  justify-content: center;
-  padding: 0;
-  transition: background-color .2s;
-  width: 2rem
-}
-
-@media(hover:hover) {
-  .PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkEditButton:hover {
-    --boxBackground: rgba(57, 73, 128, .6)
-  }
-}
-
-.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkEditButton.pad-focused {
-  --boxBackground: rgba(57, 73, 128, .6)
-}
-
-@media(hover:none) {
-  .PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkEditButton:active {
-    --boxBackground: rgba(57, 73, 128, .6)
-  }
-}
-
-.PlayerProfileSocialLinks .PlayerProfileSocialLinkUnlinked {
-  cursor: pointer;
-  opacity: .85
-}
-
-@media(hover:hover) {
-  .PlayerProfileSocialLinks .PlayerProfileSocialLinkUnlinked:hover {
-    opacity: 1
-  }
-}
-
-.PlayerProfileSocialLinks .PlayerProfileSocialLinkUnlinked.pad-focused {
-  opacity: 1
-}
-
-@media(hover:none) {
-  .PlayerProfileSocialLinks .PlayerProfileSocialLinkUnlinked:active {
-    opacity: 1
-  }
-}
-
-.PlayerProfilePlayGraph {
-  --boxBackground: rgba(23, 29, 51, .92);
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  min-width: 0;
-  padding: .75rem 1rem
-}
-
-.PlayerProfilePlayGraph .PlayerProfilePlayGraphHeader {
-  align-items: baseline;
-  display: flex;
   flex-wrap: wrap;
-  gap: .5rem 1rem
+  gap: .8rem 1rem;
+  justify-content: space-between
 }
 
-.PlayerProfilePlayGraph .PlayerProfilePlayGraphTitle {
-  font-size: 1.25rem
+.StudioMonetise .StudioMonetiseSection .CreatorProductListHead .StudioMonetiseSectionIntro {
+  margin-top: .35rem
 }
 
-.PlayerProfilePlayGraph .PlayerProfilePlayGraphStreak {
-  font-size: 1rem;
-  white-space: nowrap
-}
-
-.PlayerProfilePlayGraph .PlayerProfilePlayGraphStreakActions {
-  align-items: center;
-  display: flex;
-  gap: .5rem
-}
-
-.PlayerProfilePlayGraph .PlayerProfilePlayGraphControls {
-  align-items: center;
-  display: flex;
-  gap: .5rem;
-  margin-left: auto
-}
-
-.PlayerProfilePlayGraph .PlayerProfilePlayGraphHidden {
-  color: #adadad;
-  font-size: .8rem
-}
-
-.PlayerProfilePlayGraph .PlayerProfilePlayGraphWeeks {
-  display: flex;
-  flex-direction: row-reverse;
-  flex-wrap: wrap;
-  gap: 0 3px;
-  height: calc(5.9rem + 21px);
-  justify-content: flex-end;
-  overflow: hidden
-}
-
-.PlayerProfilePlayGraph .PlayerProfilePlayGraphWeek {
-  display: flex;
-  flex-direction: column;
-  gap: 3px
-}
-
-.PlayerProfilePlayGraph .PlayerProfilePlayGraphMonth {
-  color: #adadad;
-  font-size: .7rem;
-  height: 1rem;
-  line-height: 1rem;
-  white-space: nowrap;
-  width: .7rem
-}
-
-.PlayerProfilePlayGraph .PlayerProfilePlayGraphWeek:nth-child(-n+2) .PlayerProfilePlayGraphMonth {
-  display: flex;
-  justify-content: flex-end
-}
-
-.PlayerProfilePlayGraph .PlayerProfilePlayGraphDay {
-  background-color: #3c4b68;
-  height: .7rem;
-  width: .7rem
-}
-
-.PlayerProfilePlayGraph .PlayerProfilePlayGraphDay.PlayerProfilePlayGraphPlayed {
-  background-color: #1dd06d
-}
-
-.PlayerProfilePlayGraph .PlayerProfilePlayGraphDay.PlayerProfilePlayGraphOutside {
-  visibility: hidden
-}
-
-.PlayerProfilePlayGraph .PlayerProfilePlayGraphDay.PlayerProfilePlayGraphSaved {
-  box-shadow: inset 0 0 0 2px #ffb914
-}
-
-.PlayerProfilePlayGraph .PlayerProfilePlayGraphDay.PlayerProfilePlayGraphFrozen {
-  background-color: #3fd2f2
-}
-
-.PlayerProfilePlayGraph .PlayerProfilePlayGraphDay.PlayerProfilePlayGraphShown {
-  outline: 1px solid #fff
-}
-
-.PlayerProfileTags {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem
-}
-
-.PlayerProfileTags .PlayerProfileTagsTitle {
-  font-size: 1.25rem
-}
-
-.PlayerProfileTags .PlayerProfileTagsList {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .5rem
-}
-
-.PlayerProfileTags .PlayerProfileTag {
-  border: 1px solid #101010
+.StudioMonetise .StudioMonetiseSection .CreatorProductListHead .CreatorProductListAdd {
+  font-size: max(1.1rem, 13px)
 }
 
 @media(pointer:coarse) {
-  .PlayerProfileTags .PlayerProfileTag {
+  .StudioMonetise .StudioMonetiseSection .CreatorProductListHead .CreatorProductListAdd {
     box-sizing: border-box;
     min-height: 44px;
     min-width: 44px
   }
 }
 
-.PlayerProfileTags .PlayerProfileTag {
-  --tag-colour: #82b3f5;
-  --tag-border: rgba(88, 153, 241, .6);
-  --tag-tint: rgba(41, 115, 214, .22)
+.StudioMonetise .StudioMonetiseSection .CreatorProductEmpty {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  justify-content: space-between;
+  padding: 1.2rem 1.4rem
 }
 
-.PlayerProfileTags .PlayerProfileTag.PlayerProfileTagEpic {
-  --tag-colour: #cd9cea;
-  --tag-border: rgba(165, 77, 217, .7);
-  --tag-tint: rgba(109, 40, 149, .4)
+.StudioMonetise .StudioMonetiseSection .CreatorProductEmpty .CreatorProductEmptySteps {
+  display: flex;
+  flex-direction: column;
+  font-size: max(1.1rem, 13px);
+  gap: .6rem;
+  list-style: none;
+  margin: 0;
+  padding: 0
 }
 
-.PlayerProfileTags .PlayerProfileTag.PlayerProfileTagLegendary {
-  --tag-colour: #ffce5b;
-  --tag-border: rgba(255, 185, 20, .6);
-  --tag-tint: rgba(179, 130, 14, .3)
+.StudioMonetise .StudioMonetiseSection .CreatorProductEmpty .CreatorProductEmptySteps li {
+  align-items: center;
+  display: flex;
+  gap: .7rem
 }
 
-.PlayerProfileTags .PlayerProfileTag {
-  background: linear-gradient(180deg, var(--tag-tint), rgba(57, 73, 128, .4) 80%);
-  border-color: var(--tag-border);
-  color: var(--tag-colour);
-  cursor: pointer;
-  font: inherit;
-  font-size: .9rem;
-  font-weight: 700;
-  letter-spacing: inherit;
-  line-height: 1.2;
+.StudioMonetise .StudioMonetiseSection .CreatorProductEmpty .CreatorProductEmptySteps .CreatorProductEmptyStepNumber {
+  align-items: center;
+  background-color: #4c3706;
+  color: #ffb914;
+  display: flex;
+  flex-shrink: 0;
+  font-weight: 800;
+  height: max(2rem, 22px);
+  justify-content: center;
+  width: max(2rem, 22px)
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductEmpty .CreatorProductEmptyAdd {
+  font-size: max(1.2rem, 14px)
+}
+
+@media(pointer:coarse) {
+  .StudioMonetise .StudioMonetiseSection .CreatorProductEmpty .CreatorProductEmptyAdd {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .StudioMonetise .StudioMonetiseSection .CreatorProductEmpty {
+    padding: 1rem .8rem
+  }
+
+  .StudioMonetise .StudioMonetiseSection .CreatorProductEmpty .CreatorProductEmptyAdd {
+    flex-grow: 1
+  }
+}
+
+.PromptGenericPopup.CreatorProductEditor {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 5rem);
+  max-height: calc(100dvh - 5rem);
   max-width: 100%;
-  overflow-wrap: anywhere;
-  padding: .35rem .7rem;
-  text-align: left
+  text-align: left;
+  width: 38rem
+}
+
+.PromptGenericPopup.CreatorProductEditor>* {
+  flex-shrink: 0
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductBadges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: .35rem
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductBadges .CreatorProductBadge {
+  background-color: #394980;
+  color: #d2d2d2;
+  font-size: max(.95rem, 11px);
+  font-weight: 800;
+  padding: .15rem .6rem;
+  white-space: nowrap
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_changePending,
+.PromptGenericPopup.CreatorProductEditor .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_pendingReview {
+  background-color: #4c3706;
+  color: #ffd572
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_changeRejected,
+.PromptGenericPopup.CreatorProductEditor .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_disabledByDeveloper,
+.PromptGenericPopup.CreatorProductEditor .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_rejected {
+  background-color: #5c1414;
+  color: #f39898
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorForm {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 1;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  min-height: 0;
+  overflow-y: auto;
+  padding: .2rem .2rem .4rem
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductStatusLine {
+  align-items: center;
+  background-color: #3c4b68;
+  color: #d2d2d2;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: max(1.05rem, 12px);
+  gap: .4rem .7rem;
+  padding: .7rem .9rem
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductStatusLine .CreatorProductStatusLineLive {
+  align-items: center;
+  color: #f6f6f6;
+  display: inline-flex;
+  flex-basis: 100%;
+  gap: .5rem
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductStatusLine .CreatorProductStatusLineLive .CreatorProductPrice {
+  align-items: center;
+  display: inline-flex;
+  font-weight: 800;
+  gap: .35rem;
+  white-space: nowrap
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductStatusLine .CreatorProductRejection {
+  color: #f39898;
+  flex-basis: 100%
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductStatusLine .CreatorProductEditorBackToLive {
+  font-size: inherit
+}
+
+@media(pointer:coarse) {
+  .PromptGenericPopup.CreatorProductEditor .CreatorProductStatusLine .CreatorProductEditorBackToLive {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductStatusLine .CreatorProductSaleActions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem .8rem
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductStatusLine .CreatorProductSaleActions .NewButton,
+.PromptGenericPopup.CreatorProductEditor .CreatorProductStatusLine .CreatorProductSaleActions .SecondaryButton {
+  font-size: max(1.05rem, 12px)
+}
+
+@media(pointer:coarse) {
+
+  .PromptGenericPopup.CreatorProductEditor .CreatorProductStatusLine .CreatorProductSaleActions .NewButton,
+  .PromptGenericPopup.CreatorProductEditor .CreatorProductStatusLine .CreatorProductSaleActions .SecondaryButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorTop {
+  align-items: flex-start;
+  display: flex;
+  gap: 1rem
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorTop .ManageStackedField {
+  flex: 1 1 auto;
+  min-width: 0
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorIcon {
+  flex-shrink: 0;
+  height: max(5.6rem, 56px);
+  padding: .5rem;
+  position: relative;
+  width: max(5.6rem, 56px)
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorIcon .CreatorProductIcon {
+  align-items: center;
+  background-color: #171d33;
+  display: flex;
+  flex-shrink: 0;
+  height: 100%;
+  image-rendering: pixelated;
+  justify-content: center;
+  width: 100%
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorIcon .CreatorProductIcon>.TintedImage,
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorIcon .CreatorProductIcon>img {
+  height: 80%;
+  width: 80%
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorIcon .CreatorProductIcon>img {
+  object-fit: contain
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorIcon .CreatorProductIcon>.TintedImage {
+  transform: translateZ(0)
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorIcon .CreatorProductIcon>.svg-inline--fa {
+  color: #f6f6f6;
+  height: 55%;
+  width: 55%
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorIcon .CreatorProductIcon {
+  background-color: transparent
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorIcon .CreatorProductEditorIconLabel {
+  bottom: .2rem;
+  color: #d2d2d2;
+  font-size: max(.95rem, 11px);
+  position: absolute;
+  right: .2rem
+}
+
+.PromptGenericPopup.CreatorProductEditor .ManageStackedField .ManageStackedFieldCaption,
+.PromptGenericPopup.CreatorProductEditor .ManageStackedField .ManageStackedFieldLabel {
+  font-size: max(.95rem, 11px)
+}
+
+.PromptGenericPopup.CreatorProductEditor .ManageStackedField .ManageStackedFieldProblem {
+  font-size: max(1rem, 12px)
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorInput {
+  box-shadow: none;
+  box-sizing: border-box;
+  font-size: max(1.3rem, 15px);
+  padding: .4rem .75rem;
+  text-align: start;
+  width: 100%
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorInput.CreatorProductEditorDescription {
+  font-size: max(1.15rem, 14px);
+  height: 5rem;
+  min-height: 5rem;
+  resize: vertical
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorInput.CreatorProductEditorSku {
+  font-family: monospace
+}
+
+@media(pointer:coarse) {
+  .PromptGenericPopup.CreatorProductEditor .CreatorProductEditorInput {
+    min-height: 44px
+  }
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorSkuText {
+  font-family: monospace;
+  font-size: max(1.2rem, 14px)
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorPrice {
+  align-items: center;
+  display: flex;
+  font-size: max(1.3rem, 15px);
+  gap: .6rem;
+  max-width: 14rem
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorPrice .CreatorProductEditorPriceLocked {
+  font-weight: 800
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 1;
+  gap: 1rem;
+  height: 34rem;
+  margin-bottom: 1rem;
+  min-height: 0;
+  overflow-y: auto;
+  padding: .2rem .2rem .4rem
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker>* {
+  flex-shrink: 0
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconKind {
+  align-self: flex-start
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconSearch {
+  box-sizing: border-box;
+  font-size: max(1.2rem, 14px);
+  padding: .4rem .75rem;
+  text-align: start;
+  width: 100%
+}
+
+@media(pointer:coarse) {
+  .PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconSearch {
+    min-height: 44px
+  }
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid {
+  grid-gap: max(.6rem, 8px);
+  align-content: flex-start;
+  display: grid;
+  flex: 1 1;
+  gap: max(.6rem, 8px);
+  grid-template-columns: repeat(auto-fill, minmax(max(4.4rem, 44px), 1fr));
+  min-height: max(10rem, 120px);
+  overflow-y: auto;
+  padding: 2px
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile .CreatorProductIcon {
+  align-items: center;
+  background-color: #171d33;
+  display: flex;
+  flex-shrink: 0;
+  height: 100%;
+  image-rendering: pixelated;
+  justify-content: center;
+  width: 100%
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile .CreatorProductIcon>.TintedImage,
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile .CreatorProductIcon>img {
+  height: 80%;
+  width: 80%
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile .CreatorProductIcon>img {
+  object-fit: contain
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile .CreatorProductIcon>.TintedImage {
+  transform: translateZ(0)
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile .CreatorProductIcon>.svg-inline--fa {
+  color: #f6f6f6;
+  height: 55%;
+  width: 55%
+}
+
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile {
+  aspect-ratio: 1;
+  cursor: pointer;
+  outline: 2px solid transparent
 }
 
 @media(hover:hover) {
-  .PlayerProfileTags .PlayerProfileTag:hover {
-    border-color: var(--tag-colour)
+  .PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile:hover .CreatorProductIcon {
+    background-color: #394980
   }
 }
 
-.PlayerProfileTags .PlayerProfileTag.pad-focused {
-  border-color: var(--tag-colour)
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile.pad-focused .CreatorProductIcon {
+  background-color: #394980
 }
 
 @media(hover:none) {
-  .PlayerProfileTags .PlayerProfileTag:active {
-    border-color: var(--tag-colour)
+  .PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile:active .CreatorProductIcon {
+    background-color: #394980
   }
 }
 
-.PlayerProfileTagPopup .PlayerProfileTagDetail {
-  --tag-colour: #82b3f5;
-  --tag-border: rgba(88, 153, 241, .6);
-  --tag-tint: rgba(41, 115, 214, .22)
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconGrid .CreatorProductIconTile.CreatorProductIconTilePicked {
+  outline-color: #ffb914
 }
 
-.PlayerProfileTagPopup .PlayerProfileTagDetail.PlayerProfileTagEpic {
-  --tag-colour: #cd9cea;
-  --tag-border: rgba(165, 77, 217, .7);
-  --tag-tint: rgba(109, 40, 149, .4)
+.PromptGenericPopup.CreatorProductEditor .CreatorProductIconPicker .CreatorProductIconNote {
+  color: #adadad;
+  font-size: max(1rem, 11px)
 }
 
-.PlayerProfileTagPopup .PlayerProfileTagDetail.PlayerProfileTagLegendary {
-  --tag-colour: #ffce5b;
-  --tag-border: rgba(255, 185, 20, .6);
-  --tag-tint: rgba(179, 130, 14, .3)
+.PromptGenericPopup.CreatorProductEditor .CreatorProductEditorAnswer,
+.PromptGenericPopup.CreatorProductEditorStop .CreatorProductEditorAnswer {
+  color: #f39898;
+  margin-top: .75rem
 }
 
-.PlayerProfileTagPopup .PlayerProfileTagDetail {
-  text-wrap: balance;
+.CodeSnippet {
+  background-color: #171d33;
+  position: relative
+}
+
+.CodeSnippet .CodeSnippetText {
+  color: #f6f6f6;
+  cursor: text;
+  font-family: monospace;
+  font-size: max(1rem, 11px);
+  line-height: 1.4;
+  margin: 0;
+  overflow-wrap: anywhere;
+  padding: .6rem .8rem;
+  tab-size: 2;
+  user-select: text;
+  -webkit-user-select: text;
+  white-space: pre-wrap
+}
+
+.CodeSnippet .CodeSnippetText:before {
+  content: "";
+  float: right;
+  height: 2.2rem;
+  width: 2.6rem
+}
+
+.CodeSnippet .CodeSnippetCopy {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(pointer:coarse) {
+  .CodeSnippet .CodeSnippetCopy {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.CodeSnippet .CodeSnippetCopy {
   align-items: center;
+  color: #d2d2d2;
+  cursor: pointer;
   display: flex;
-  flex-direction: column;
-  font-size: 1rem;
-  gap: .4rem;
-  max-width: 22rem;
-  padding: 2.4rem 1rem .75rem;
-  text-align: center
+  font-size: max(1.3rem, 14px);
+  height: 2.8rem;
+  justify-content: center;
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 2.8rem
 }
 
-.PlayerProfileTagPopup .PlayerProfileTagDetail .PlayerProfileTagDetailRarity {
-  font-size: .8rem
+@media(hover:hover) {
+  .CodeSnippet .CodeSnippetCopy:hover {
+    color: #fff
+  }
 }
 
-.PlayerProfileTagPopup .PlayerProfileTagDetail .PlayerProfileTagDetailName {
-  color: var(--tag-colour);
-  font-size: 1.35rem;
-  font-weight: 700;
-  line-height: 1.2
-}
-
-.PlayerProfileTagPopup .PlayerProfileTagDetail .PlayerProfileTagDetailDescription {
+.CodeSnippet .CodeSnippetCopy.pad-focused {
   color: #fff
 }
 
-.PlayerProfileTagPopup .PlayerProfileTagDetail .PlayerProfileTagDetailHolder {
-  color: var(--tag-colour);
-  font-weight: 700
+@media(hover:none) {
+  .CodeSnippet .CodeSnippetCopy:active {
+    color: #fff
+  }
 }
 
-.PlayerProfileTagPopup .PlayerProfileTagDetail .PlayerProfileTagDetailHolders {
+.CodeSnippet .CodeSnippetCopy.CodeSnippetCopied {
+  color: #1dd06d
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRows {
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  list-style: none;
+  margin: 0;
+  padding: 0
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  padding: .8rem 1rem
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: .35rem
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge {
+  background-color: #394980;
   color: #d2d2d2;
-  font-size: .9rem
+  font-size: max(.95rem, 11px);
+  font-weight: 800;
+  padding: .15rem .6rem;
+  white-space: nowrap
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_changePending,
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_pendingReview {
+  background-color: #4c3706;
+  color: #ffd572
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_changeRejected,
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_disabledByDeveloper,
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductBadges .CreatorProductBadge.CreatorProductBadge_rejected {
+  background-color: #5c1414;
+  color: #f39898
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon {
+  align-items: center;
+  background-color: #171d33;
+  display: flex;
+  flex-shrink: 0;
+  height: max(3.6rem, 40px);
+  image-rendering: pixelated;
+  justify-content: center;
+  width: max(3.6rem, 40px)
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>.TintedImage,
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>img {
+  height: 80%;
+  width: 80%
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>img {
+  object-fit: contain
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>.TintedImage {
+  transform: translateZ(0)
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductIcon>.svg-inline--fa {
+  color: #f6f6f6;
+  height: 55%;
+  width: 55%
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductSaleActions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem .8rem
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductSaleActions .NewButton,
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductSaleActions .SecondaryButton {
+  font-size: max(1.05rem, 12px)
+}
+
+@media(pointer:coarse) {
+
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductSaleActions .NewButton,
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductSaleActions .SecondaryButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem 1rem
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText {
+  flex: 1 1 14rem;
+  min-width: 0
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText .CreatorProductRowName {
+  font-size: max(1.25rem, 14px);
+  font-weight: 800;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText .CreatorProductRowDescription {
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  color: #d2d2d2;
+  display: -webkit-box;
+  font-size: max(1.05rem, 12px);
+  margin-top: .2rem;
+  overflow-wrap: anywhere;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  white-space: normal
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowText .CreatorProductRowSku {
+  color: #adadad;
+  font-family: monospace;
+  font-size: max(1rem, 11px);
+  margin-top: .2rem;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow.CreatorProductRowReviewing .CreatorProductRowText .CreatorProductRowName {
+  overflow-wrap: anywhere;
+  white-space: normal
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow.CreatorProductRowReviewing .CreatorProductRowText .CreatorProductRowDescription {
+  -webkit-line-clamp: unset
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowSide {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem .8rem;
+  justify-content: flex-end;
+  margin-left: auto
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowCount {
+  color: #d2d2d2;
+  font-size: max(1.05rem, 12px);
+  white-space: nowrap
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowOwner {
+  display: flex;
+  gap: .8rem
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowOwner .SecondaryButton {
+  font-size: max(1.05rem, 12px)
+}
+
+@media(pointer:coarse) {
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowOwner .SecondaryButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@container (max-width: 480px) or (max-width: 46rem) {
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain {
+    display: grid;
+    grid-template: "icon text text" auto "side side owner" auto/auto minmax(0, 1fr) auto
+  }
+
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain>.CreatorProductIcon {
+    grid-area: icon
+  }
+
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain .CreatorProductRowText {
+    grid-area: text
+  }
+
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain .CreatorProductRowOwner {
+    align-self: center;
+    grid-area: owner
+  }
+
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRowMain .CreatorProductRowSide {
+    grid-area: side;
+    justify-content: flex-start;
+    margin-left: 0
+  }
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductPrice {
+  align-items: center;
+  display: inline-flex;
+  font-size: max(1.2rem, 13px);
+  font-weight: 800;
+  gap: .35rem;
+  white-space: nowrap
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductRejection {
+  color: #f39898;
+  font-size: max(1.05rem, 12px)
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev {
+  border-top: 1px solid hsla(0, 0%, 96%, .1);
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  padding-top: .6rem
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange {
+  grid-gap: .4rem .8rem;
+  align-items: center;
+  display: grid;
+  gap: .4rem .8rem;
+  grid-template-columns: max-content minmax(0, 1fr);
+  margin: 0
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon {
+  align-items: center;
+  background-color: #171d33;
+  display: flex;
+  flex-shrink: 0;
+  height: max(2.8rem, 32px);
+  image-rendering: pixelated;
+  justify-content: center;
+  width: max(2.8rem, 32px)
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>.TintedImage,
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>img {
+  height: 80%;
+  width: 80%
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>img {
+  object-fit: contain
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>.TintedImage {
+  transform: translateZ(0)
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange .CreatorProductIcon>.svg-inline--fa {
+  color: #f6f6f6;
+  height: 55%;
+  width: 55%
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange dt {
+  color: #ffd572;
+  font-size: max(1rem, 11px);
+  font-weight: 800;
+  text-transform: uppercase
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevChange dd {
+  font-size: max(1.05rem, 12px);
+  margin: 0;
+  overflow-wrap: anywhere
+}
+
+.StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevButtons {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: max(1.05rem, 12px);
+  gap: .6rem .8rem
+}
+
+@media(pointer:coarse) {
+
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevButtons>.GoldButton,
+  .StudioMonetise .StudioMonetiseSection .CreatorProductRow .CreatorProductDev .CreatorProductDevButtons>.RedButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
 }
 
 @keyframes rainbowShimmer {
@@ -1406,127 +1074,75 @@
   }
 }
 
-.PlayerProfilePrivacyRow {
-  align-items: center;
-  box-sizing: border-box;
-  cursor: pointer;
-  display: flex;
-  gap: .85rem;
-  max-width: 50rem;
-  min-height: 3.9rem;
-  padding: 0 .85rem;
-  text-align: left;
-  width: 100%
-}
-
-@media(hover:hover) {
-  .PlayerProfilePrivacyRow:hover {
-    --boxBackground: #394980
-  }
-}
-
-.PlayerProfilePrivacyRow.pad-focused {
-  --boxBackground: #394980
-}
-
-@media(hover:none) {
-  .PlayerProfilePrivacyRow:active {
-    --boxBackground: #394980
-  }
-}
-
-.PlayerProfilePrivacyRow:focus-visible {
-  outline: 2px solid #ffb914;
-  outline-offset: -2px
-}
-
-.PlayerProfilePrivacyRow .PlayerProfilePrivacyRowIcon {
-  align-items: center;
-  color: #ffb914;
-  display: flex;
-  flex-shrink: 0;
-  font-size: 1.2rem;
-  height: 2.5rem;
-  justify-content: center;
-  width: 2.5rem
-}
-
-.PlayerProfilePrivacyRow .PlayerProfilePrivacyRowText {
-  display: flex;
-  flex: 1 1;
-  flex-direction: column;
-  min-width: 0;
-  padding: .7rem 0
-}
-
-.PlayerProfilePrivacyRow .PlayerProfilePrivacyRowText .PlayerProfilePrivacyRowSubtitle {
-  color: #d2d2d2;
-  font-size: .85rem
-}
-
-.PlayerProfilePrivacyRow .PlayerProfilePrivacyRowArrow {
-  color: #d2d2d2;
-  flex-shrink: 0
-}
-
-.PromptGenericPopup.PlayerProfilePrivacyPopup {
-  align-items: stretch;
-  display: flex;
-  flex-direction: column;
-  max-width: min(90vw, 40rem)
-}
-
-.PromptGenericPopup.PlayerProfilePrivacyPopup .PlayerProfilePrivacySections {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  padding-top: .5rem
-}
-
-.PromptGenericPopup.PlayerProfilePrivacyPopup .PlayerProfilePrivacySections .PlayerProfilePrivacyHeading {
-  border-top: 1px solid hsla(0, 0%, 96%, .1);
-  display: flex;
-  flex-direction: column;
-  gap: .2rem;
-  padding-top: 1rem;
-  text-align: start
-}
-
-.PromptGenericPopup.PlayerProfilePrivacyPopup .PlayerProfilePrivacySections .PlayerProfilePrivacyHeading .PlayerProfilePrivacyHeadingSubtitle {
-  color: #d2d2d2;
-  font-size: .85rem
-}
-
-.PromptGenericPopup.PlayerProfilePrivacyPopup .PlayerProfilePrivacySections .PlayerProfilePrivacySectionLabel {
-  font-size: 1.25rem;
-  text-align: start
-}
-
-.PromptGenericPopup.PlayerProfilePrivacyPopup .PlayerProfilePrivacySections .PlayerProfilePrivacySection {
-  align-items: stretch;
-  display: flex;
-  flex-direction: column;
-  gap: .4rem
-}
-
-.PromptGenericPopup.PlayerProfilePrivacyPopup .PlayerProfilePrivacySections .PlayerProfilePrivacySection .SegmentedToggle {
+.StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats {
+  grid-gap: .6rem;
   display: grid;
-  font-size: 1.25rem;
-  grid-auto-columns: minmax(0, 1fr);
-  grid-auto-flow: column;
-  min-width: 0
+  gap: .6rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(12rem, 150px)), 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0
 }
 
-.PromptGenericPopup.PlayerProfilePrivacyPopup .PlayerProfilePrivacySections .PlayerProfilePrivacySection .SegmentedToggle .SegmentedToggleOption {
-  min-width: 0;
-  overflow-wrap: anywhere;
-  padding-inline: .4em
-}
-
-@media(max-width:480px) {
-  .PromptGenericPopup.PlayerProfilePrivacyPopup .PlayerProfilePrivacySections .PlayerProfilePrivacySection.PlayerProfilePrivacySectionLongOptions .SegmentedToggle .SegmentedToggleOption {
-    font-size: 1rem;
-    min-height: 2.35rem;
-    padding-inline: .2em
+@media(orientation:portrait)and (max-width:600px) {
+  .StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats {
+    grid-template-columns: 1fr 1fr
   }
+
+  .StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats .StudioMonetiseSalesStat.StudioMonetiseSalesStatLead {
+    grid-column: span 2
+  }
+}
+
+.StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats .StudioMonetiseSalesStat {
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+  padding: .7rem .9rem
+}
+
+.StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats .StudioMonetiseSalesStat .StudioMonetiseSalesStatLabel {
+  align-items: center;
+  color: #d2d2d2;
+  display: flex;
+  font-size: max(1rem, 11px);
+  gap: .45rem
+}
+
+.StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats .StudioMonetiseSalesStat .StudioMonetiseSalesStatLabel .svg-inline--fa {
+  color: #ffb914
+}
+
+.StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesStats .StudioMonetiseSalesStat .StudioMonetiseSalesStatValue {
+  color: #fff;
+  font-size: max(1.3rem, 14px);
+  font-weight: 800;
+  margin-top: auto
+}
+
+.StudioMonetise .StudioMonetiseSales .StudioMonetiseSalesNote {
+  color: #adadad;
+  font-size: max(1rem, 11px);
+  margin: 0
+}
+
+.StudioLeaderboardEarnings {
+  white-space: nowrap
+}
+
+.StudioLeaderboardEarnings .StudioLeaderboardEarningsTotal {
+  font-weight: 800
+}
+
+.StudioLeaderboardEarnings .StudioLeaderboardEarningsParts {
+  color: #d2d2d2;
+  display: flex;
+  font-size: max(.75rem, 10px);
+  gap: .6rem
+}
+
+.StudioLeaderboardEarnings .StudioLeaderboardEarningsParts .StudioLeaderboardEarningsPart {
+  align-items: center;
+  display: flex;
+  gap: .2rem
 }

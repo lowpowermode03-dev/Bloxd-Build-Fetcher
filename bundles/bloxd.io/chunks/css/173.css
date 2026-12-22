@@ -1,3 +1,301 @@
+.PremiumCurrencyPurchase.CreatorPurchase {
+  gap: max(1rem, 8px)
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseHeader {
+  justify-content: space-between;
+  padding-left: calc(var(--popupPadding) - .35rem);
+  text-align: left
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBalance {
+  flex-shrink: 0;
+  font-size: 1.6rem
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBalance {
+    font-size: 1.2rem
+  }
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .PremiumCurrencyPurchaseCard {
+  background: none;
+  padding: 0
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .PremiumCurrencyPurchase.CreatorPurchase .PremiumCurrencyPurchaseCard.CreatorPurchaseCardPriced {
+    grid-row-gap: .4rem;
+    align-items: center;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    row-gap: .4rem
+  }
+
+  .PremiumCurrencyPurchase.CreatorPurchase .PremiumCurrencyPurchaseCard.CreatorPurchaseCardPriced .CreatorPurchaseIcon {
+    grid-row: span 2
+  }
+
+  .PremiumCurrencyPurchase.CreatorPurchase .PremiumCurrencyPurchaseCard.CreatorPurchaseCardPriced .CreatorPurchasePrice {
+    justify-self: flex-start
+  }
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseIcon {
+  align-items: center;
+  background: none
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseIcon>.svg-inline--fa {
+  color: #f6f6f6;
+  height: 55%;
+  width: 55%
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .PremiumCurrencyPurchaseCardText {
+  font-size: max(1.4rem, 11px)
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .PremiumCurrencyPurchaseCardText .CreatorPurchaseDescription,
+.PremiumCurrencyPurchase.CreatorPurchase .PremiumCurrencyPurchaseCardText b {
+  max-width: 100%;
+  overflow-wrap: break-word
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .PremiumCurrencyPurchaseCardText b {
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  display: -webkit-box;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  white-space: normal
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .PremiumCurrencyPurchase.CreatorPurchase .PremiumCurrencyPurchaseCardText b {
+    -webkit-line-clamp: 1
+  }
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchasePrice {
+  flex-shrink: 0;
+  font-size: 1.8rem;
+  font-weight: 800
+}
+
+@media(pointer:coarse) {
+  .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseMemberCores {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseShort {
+  color: #ffd572;
+  font-size: 1.6rem;
+  text-align: left
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundles {
+  display: flex;
+  flex-direction: column;
+  gap: max(.6rem, 8px)
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundlesLoading {
+  display: flex;
+  justify-content: center;
+  min-height: 6rem
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundle {
+  background: none;
+  background-color: #3c4b68;
+  border: .2rem solid transparent;
+  box-sizing: content-box;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(hover:hover) {
+  .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundle:not(:disabled):hover {
+    background-color: #394980
+  }
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundle:not(:disabled).pad-focused {
+  background-color: #394980
+}
+
+@media(hover:none) {
+  .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundle:not(:disabled):active {
+    background-color: #394980
+  }
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundle.Selected {
+  border-color: #ffb914
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundle.Off {
+  background: none;
+  color: #adadad
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundle:disabled {
+  cursor: default
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundle {
+  align-items: center;
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  font-size: 1.6rem;
+  gap: 1rem;
+  min-height: max(4.4rem, 44px);
+  padding: .6rem 1.2rem;
+  text-align: left
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundle .CreatorPurchaseBundleGems {
+  align-items: center;
+  display: flex;
+  flex: 1 1;
+  flex-wrap: wrap;
+  gap: .2rem .8rem;
+  min-width: 0
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundle .CreatorPurchaseBundleAmount {
+  font-weight: 800
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundle .CreatorPurchaseBundleRecommended {
+  background-color: #1dd06d;
+  color: #171d33;
+  font-size: .8rem;
+  font-size: max(1.2rem, 11px);
+  font-weight: 800;
+  padding: .1rem .6rem;
+  text-shadow: none;
+  white-space: nowrap
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBundle .CreatorPurchaseBundlePrice {
+  flex-shrink: 0;
+  font-weight: 800;
+  white-space: nowrap
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseHint {
+  color: #d2d2d2;
+  font-size: max(1.4rem, 11px);
+  text-align: left
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseTestNotice {
+  align-self: stretch;
+  background-color: #4c3706;
+  color: #ffd572;
+  font-size: max(1.4rem, 11px);
+  font-weight: 800;
+  padding: .5rem 1rem;
+  text-align: center
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseMoreGems {
+  align-self: flex-start;
+  font-size: max(1.4rem, 11px)
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseNotice {
+  font-size: max(1.4rem, 11px);
+  text-align: left
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseNotice.CreatorPurchaseFailed {
+  color: #f39898
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBuy,
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseMemberCores,
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseRetry,
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseWait {
+  font-size: 2rem
+}
+
+@media(pointer:coarse) {
+
+  .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBuy>.GoldButton,
+  .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseRetry,
+  .PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseWait {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBuy {
+  display: flex;
+  flex-direction: column;
+  position: relative
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBuy .CreatorPurchaseBuyBar {
+  background: rgba(23, 29, 51, .6);
+  display: none;
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  transform-origin: right center;
+  z-index: 2
+}
+
+.PremiumCurrencyPurchase.CreatorPurchase .CreatorPurchaseBuy.CreatorPurchaseBuyFilling .CreatorPurchaseBuyBar {
+  animation: CreatorPurchaseBuyFill linear both;
+  display: block
+}
+
+@keyframes CreatorPurchaseBuyFill {
+  0% {
+    transform: scaleX(1)
+  }
+
+  to {
+    transform: scaleX(0)
+  }
+}
+
+.CreatorPurchaseHeader {
+  align-items: center;
+  display: flex;
+  gap: 1rem
+}
+
+.CreatorPurchaseHeader .CreatorPurchaseTitle {
+  min-width: 0;
+  overflow-wrap: break-word
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .CreatorPurchaseHeader .CreatorPurchaseTitle {
+    font-size: 1.8rem
+  }
+}
+
 @keyframes rainbowShimmer {
   0% {
     transform: translateX(0)
@@ -97,499 +395,318 @@
   }
 }
 
-.MetaInventoryItemArt {
-  align-items: center;
-  background-color: #2e3a66;
-  display: flex;
-  flex-shrink: 0;
-  font-size: 2.6rem;
-  height: 4.5rem;
-  justify-content: center;
-  position: relative;
-  width: 4.5rem
+.GenericPopup.CreatorPurchaseSuccessScreen .MiddleScreenPopupBackground.ShowBackground {
+  background-color: rgba(23, 29, 51, .6)
 }
 
-.MetaInventoryItemArt .MetaInventoryItemArtPicture {
-  height: 85%;
-  object-fit: contain;
-  width: 85%
-}
-
-.MetaInventoryItemArt .SeasonPassRewardIcon {
-  align-items: center;
-  display: flex;
-  height: 100%;
-  justify-content: center;
-  width: 100%
-}
-
-.MetaInventoryItemArt .MetaInventoryItemCount {
-  background-color: #2e3a66;
-  border: 1px solid #101010;
-  bottom: -.4rem;
-  font-size: .95rem;
-  line-height: 1.4;
-  padding: 0 .3rem;
-  position: absolute;
-  right: -.4rem
-}
-
-.MetaInventoryPage {
-  animation-duration: .3s;
-  animation-duration: .2s;
-  animation-fill-mode: backwards;
-  animation-iteration-count: 1;
-  animation-name: fadeIn;
-  display: flex;
-  flex-direction: column;
-  gap: .5rem;
-  isolation: isolate;
-  min-height: 100%
-}
-
-.MetaInventoryPage .MetaInventoryPageBackground {
-  background-color: #1d2540;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-  position: absolute;
-  z-index: -1
-}
-
-.MetaInventoryPage .MetaInventoryPageBackground .MetaInventoryPageBackgroundTexture {
-  -ms-interpolation-mode: nearest-neighbor;
-  background-position: 50%;
-  background-size: 8rem;
-  filter: brightness(.6);
-  image-rendering: optimizeSpeed;
-  image-rendering: -o-crisp-edges;
-  image-rendering: pixelated;
-  image-rendering: optimize-contrast;
-  inset: 0;
-  position: absolute
-}
-
-.MetaInventoryPage .MetaInventoryPageHeader {
-  align-items: center;
-  display: flex;
-  padding: .6rem .75rem
-}
-
-.MetaInventoryPage .MetaInventoryPageHeader .BackButton {
-  font-size: 1.5rem;
-  padding-left: .3rem;
-  position: relative
-}
-
-@media(pointer:coarse) {
-  .MetaInventoryPage .MetaInventoryPageHeader .BackButton:before {
-    content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
-    position: absolute
-  }
-}
-
-.MetaInventoryPage .MetaInventoryPageBody {
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreatorPurchaseSuccessPopup {
   box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-  padding: 0 1.5rem 2rem;
-  width: 100%
+  max-height: 100%;
+  overflow: hidden auto
 }
 
 @media(orientation:portrait)and (max-width:600px) {
-  .MetaInventoryPage .MetaInventoryPageBody {
-    padding: 0 .75rem 1.5rem
+  .MiddleScreenPopupBackground .MiddleScreenPopup.CreatorPurchaseSuccessPopup {
+    box-sizing: border-box;
+    max-width: none;
+    width: calc(100vw - 2rem)
   }
 }
 
-.MetaInventoryPage .MetaInventoryPageBody .MetaInventoryPageTitle {
-  align-items: center;
-  display: flex;
-  font-size: 2rem;
-  font-weight: inherit;
-  gap: .6rem;
-  margin: 0
-}
-
-.MetaInventoryPage .MetaInventoryPageMessage {
+.CreatorPurchaseSuccess {
   align-items: center;
   display: flex;
   flex-direction: column;
-  font-size: 2rem;
-  gap: .75rem;
+  gap: max(1rem, 8px);
+  max-width: 100%;
+  width: 35rem
+}
+
+.CreatorPurchaseSuccess .CreatorPurchaseHeader {
+  animation: creatorPurchaseSuccessStamp .4s cubic-bezier(.2, .9, .3, 1) .15s both;
   justify-content: center;
-  min-height: 50vh;
-  text-align: center
-}
-
-.MetaInventoryPage .MetaInventoryPageMessage .svg-inline--fa {
-  color: #ffb914;
-  font-size: 3rem
-}
-
-.MetaInventoryPage .MetaInventoryPageMessage .MetaInventoryPageEmptyIcon {
-  height: 6rem;
-  width: 6rem
-}
-
-.MetaInventoryPage .MetaInventoryPageMessage .MetaInventoryPageMessageText {
-  font-size: 1.25rem
-}
-
-.MetaInventoryPage .MetaInventoryPageMessage .MetaInventoryPageMessageNote {
-  color: #d2d2d2;
-  font-size: 1.1rem;
-  max-width: 30rem
-}
-
-.MetaInventoryPage .MetaInventorySections {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem
-}
-
-.MetaInventoryPage .MetaInventorySection {
-  display: flex;
-  flex-direction: column;
-  gap: .75rem
-}
-
-.MetaInventoryPage .MetaInventorySection .MetaInventorySectionTitle {
-  align-items: baseline;
-  display: flex;
-  flex-wrap: wrap;
-  font-size: 1.25rem;
-  gap: .25rem 1rem;
-  margin: 0
-}
-
-.MetaInventoryPage .MetaInventorySection .MetaInventorySectionTitle .MetaInventorySectionNote {
-  color: #1dd06d;
-  font-size: 1rem
-}
-
-.MetaInventoryPage .MetaInventorySection .MetaInventoryGrid {
-  grid-gap: 1rem;
-  display: grid;
-  gap: 1rem;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr))
-}
-
-.MetaInventoryItem {
-  align-items: center;
-  background-color: #394980;
-  border: 2px solid #101010;
-  display: flex;
-  gap: 1.2rem;
-  padding: 1rem
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .MetaInventoryItem {
-    flex-wrap: wrap
-  }
-}
-
-.MetaInventoryItem {
-  cursor: pointer;
-  position: relative
-}
-
-.MetaInventoryItem .MetaInventoryItemNew {
-  background: linear-gradient(125deg, #14924c, #1dd06d);
-  font-size: .95rem;
-  font-weight: 700;
-  left: -.6rem;
-  padding: .05rem .5rem;
-  position: absolute;
-  top: -.6rem;
-  white-space: nowrap;
+  padding-inline: 1rem;
   z-index: 1
 }
 
-.MetaInventoryItem .MetaInventoryItemText {
-  display: flex;
-  flex: 1 1 8rem;
-  flex-direction: column;
-  gap: .2rem;
-  min-width: 0;
-  overflow-wrap: anywhere
-}
-
-.MetaInventoryItem .MetaInventoryItemText .MetaInventoryItemTitle {
-  font-size: 1.4rem
-}
-
-.MetaInventoryItem .MetaInventoryItemActionSlot {
-  display: flex;
-  flex-shrink: 0
+.CreatorPurchaseSuccess .CreatorPurchaseHeader .CreatorPurchaseTestBadge {
+  background-color: #4c3706;
+  color: #ffd572;
+  flex-shrink: 0;
+  font-size: 1.4rem;
+  font-weight: 800;
+  padding: .15rem .6rem
 }
 
 @media(orientation:portrait)and (max-width:600px) {
-  .MetaInventoryItem .MetaInventoryItemActionSlot {
-    margin-left: auto
+  .CreatorPurchaseSuccess .CreatorPurchaseHeader .CreatorPurchaseTestBadge {
+    font-size: 1.1rem
   }
 }
 
-.MetaInventoryItem .MetaInventoryItemAction {
-  font-size: 1.2rem
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessBody {
+  align-items: center;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: max(1rem, 8px);
+  padding-inline: 1.5rem
 }
 
-.MetaInventoryItemDetail {
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessStage {
+  align-items: center;
+  contain: layout;
+  display: flex;
+  height: min(30vmin, 12rem);
+  justify-content: center;
+  pointer-events: none;
+  position: relative;
+  width: min(30vmin, 12rem)
+}
+
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessRays {
+  animation: creatorPurchaseSuccessRays 1.4s cubic-bezier(.2, .9, .3, 1) .2s both;
+  background: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-100 -100 200 200%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%270.15%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270.45%27/><stop offset=%271%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -100.31L15.69 -99.07Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>") 50%/100% 100%;
+  height: 190%;
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  translate: -50% -50%;
+  width: 190%
+}
+
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessIcon {
+  align-items: center;
+  animation: creatorPurchaseSuccessPop .36s cubic-bezier(.2, .9, .3, 1) .1s both;
+  background: #394980;
+  border: .3rem solid #ffb914;
+  display: flex;
+  height: min(20vmin, 8rem);
+  image-rendering: pixelated;
+  justify-content: center;
+  position: relative;
+  width: min(20vmin, 8rem)
+}
+
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessIcon>.svg-inline--fa {
+  color: #f6f6f6;
+  color: #ffce5b;
+  height: 55%;
+  height: 70%;
+  width: 55%;
+  width: 70%
+}
+
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessIcon .TwoDImageIcon {
+  height: 100%;
+  width: 100%
+}
+
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessIcon .DrawnBlockIcon {
+  height: 85%;
+  width: 85%
+}
+
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessIcon .GunItem {
+  padding-bottom: 42.5%;
+  width: 85%
+}
+
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessConfetti {
+  --burst-x: min(30vmin, 13rem);
+  --burst-y: min(30vmin, 13rem);
+  left: 50%;
+  position: absolute;
+  top: 50%
+}
+
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessConfetti .Colour0 {
+  --confetti: #ffb914
+}
+
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessConfetti .Colour1 {
+  --confetti: #ffce5b
+}
+
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessConfetti .Colour2 {
+  --confetti: #61de99
+}
+
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessConfetti .Colour3 {
+  --confetti: #79e0f6
+}
+
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessConfetti .Colour4 {
+  --confetti: #f38ab6
+}
+
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessPiece {
+  animation: creatorPurchaseSuccessBurst .75s cubic-bezier(.2, .9, .3, 1) calc(.24s + var(--delay)) backwards;
+  background: var(--confetti);
+  height: calc(var(--size)*.8rem);
+  left: calc(var(--size)*-.7rem);
+  opacity: 0;
+  position: absolute;
+  rotate: var(--angle);
+  top: calc(var(--size)*-.4rem);
+  width: calc(var(--size)*1.4rem)
+}
+
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessText {
+  align-items: center;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: max(1rem, 8px);
+  z-index: 1
+}
+
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessDescription {
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
   color: #d2d2d2;
-  font-size: 1.1rem
-}
-
-.MetaInventoryProfileRow {
-  display: flex;
-  flex-direction: column;
-  gap: .75rem;
-  max-width: 50rem
-}
-
-.MetaInventoryProfileRow .MetaInventoryProfileRowTitle {
-  align-items: center;
-  display: flex;
-  font-size: 1.25rem;
-  gap: .5rem;
-  margin: 0
-}
-
-.MetaInventoryProfileRow .MetaInventoryProfileRowLink {
-  --boxEdgeWidth: 1px;
-  --boxRimWidth: 0.15rem;
-  --boxStripDepth: calc(0.25rem - 1px);
-  --boxLift: 0.15rem;
-  --boxSink: min(0.15rem, var(--boxStripDepth));
-  --boxEdgeColour: #101010;
-  --boxRimColour: hsla(0, 0%, 96%, .12);
-  --boxStripColour: #1d2540;
-  --boxOffset: 0px;
-  --boxStripOffset: initial;
-  --boxArt: none;
-  --boxArtOrigin: padding-box;
-  --boxArtPosition: 0 0;
-  --boxArtSize: auto;
-  --boxArtRepeat: repeat;
-  align-items: center;
-  background-color: rgba(23, 29, 51, .92);
-  background-image: linear-gradient(var(--boxStripColour), var(--boxStripColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), var(--boxArt);
-  background-origin: padding-box, padding-box, padding-box, padding-box, padding-box, var(--boxArtOrigin);
-  background-position: left 0 bottom calc(var(--boxStripOffset, var(--boxOffset)) - var(--boxStripDepth)), left calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), left calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), right calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), left calc(var(--boxEdgeWidth)*-1) bottom calc((var(--boxStripDepth) + var(--boxEdgeWidth))*-1), var(--boxArtPosition);
-  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, var(--boxArtRepeat);
-  background-size: 100% calc(var(--boxStripDepth) - var(--boxStripOffset, var(--boxOffset))), calc(100% + var(--boxEdgeWidth)*2) var(--boxEdgeWidth), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), calc(100% + var(--boxEdgeWidth)*2) calc(var(--boxStripDepth) + var(--boxEdgeWidth)), var(--boxArtSize);
-  border: var(--boxEdgeWidth) solid transparent;
-  border-bottom-width: calc(var(--boxStripDepth) + var(--boxEdgeWidth));
-  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour);
-  color: #fff;
-  display: flex;
-  gap: 1rem;
-  padding: .6rem 1rem .6rem .6rem;
-  text-decoration: none;
-  transition: transform .1s
-}
-
-@media(hover:hover) {
-  .MetaInventoryProfileRow .MetaInventoryProfileRowLink:hover {
-    transform: scale(1.02)
-  }
-}
-
-.MetaInventoryProfileRow .MetaInventoryProfileRowLink.pad-focused {
-  transform: scale(1.02)
-}
-
-@media(hover:none) {
-  .MetaInventoryProfileRow .MetaInventoryProfileRowLink:active {
-    transform: scale(1.02)
-  }
-}
-
-.MetaInventoryProfileRow .MetaInventoryProfileRowLink[data-pressing] {
-  transform: scale(.98);
-  transition: none
-}
-
-.MetaInventoryProfileRow .MetaInventoryProfileRowLink .MetaInventoryProfileRowItems {
-  box-sizing: content-box;
-  display: flex;
-  flex: 1 1;
-  flex-wrap: wrap;
-  gap: .75rem;
-  height: 3.5rem;
-  min-width: 0;
-  overflow: hidden;
-  padding: 0 .4rem .4rem 0
-}
-
-.MetaInventoryProfileRow .MetaInventoryProfileRowLink .MetaInventoryProfileRowItems .MetaInventoryItemArt {
-  font-size: 2rem;
-  height: 3.5rem;
-  width: 3.5rem
-}
-
-.MetaInventoryProfileRow .MetaInventoryProfileRowLink .MetaInventoryProfileRowMore {
-  align-items: center;
-  display: flex;
-  flex-shrink: 0;
-  font-size: 1.1rem;
-  gap: .5rem
-}
-
-.MetaInventoryProfileRow .MetaInventoryProfileRowLink .MetaInventoryProfileRowMore .MetaInventoryProfileRowNew {
-  background: linear-gradient(125deg, #14924c, #1dd06d);
-  font-size: .95rem;
-  font-weight: 700;
-  padding: .05rem .5rem;
-  white-space: nowrap
-}
-
-.MetaInventoryGiftPopup {
-  display: flex;
-  flex-direction: column;
-  font-size: 1.25rem;
-  gap: .75rem;
-  min-width: min(80vw, 26rem);
+  display: -webkit-box;
+  font-size: max(1.5rem, 11px);
+  overflow-wrap: break-word;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
   white-space: normal
 }
 
-.MetaInventoryGiftPopup .MetaInventoryGiftPopupHead {
-  align-items: center;
-  display: flex;
-  gap: 1rem;
-  padding-right: 3rem
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessDescription,
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessOk {
+  animation: creatorPurchaseSuccessRise .35s cubic-bezier(.2, .9, .3, 1) calc(var(--okDelay) - .35s) both
 }
 
-.MetaInventoryGiftPopup .MetaInventoryGiftPopupHead .PromptGenericPopupTitle {
-  font-size: 1.5rem;
-  padding-bottom: .2rem
+.CreatorPurchaseSuccess .CreatorPurchaseSuccessOk .GoldButton {
+  font-size: 2rem;
+  min-width: 12rem
 }
 
-.MetaInventoryGiftPopup .MetaInventoryGiftPopupName {
-  align-items: center;
-  display: flex;
-  gap: .5rem
+@media(pointer:coarse) {
+  .CreatorPurchaseSuccess .CreatorPurchaseSuccessOk .GoldButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
 }
 
-.MetaInventoryGiftPopup .MetaInventoryGiftPopupName .MetaInventoryGiftPopupInput {
-  flex: 1 1;
-  min-width: 0
+@media(orientation:landscape)and (max-height:500px) {
+  .CreatorPurchaseSuccess {
+    width: 47rem
+  }
+
+  .CreatorPurchaseSuccess .CreatorPurchaseSuccessBody {
+    flex-direction: row;
+    gap: 2rem;
+    justify-content: center
+  }
+
+  .CreatorPurchaseSuccess .CreatorPurchaseSuccessStage {
+    margin-block: calc(min(30vmin, 12rem)*.25);
+    margin-inline-start: calc(min(30vmin, 12rem)*.25)
+  }
+
+  .CreatorPurchaseSuccess .CreatorPurchaseSuccessRays {
+    height: 150%;
+    width: 150%
+  }
+
+  .CreatorPurchaseSuccess .CreatorPurchaseSuccessConfetti {
+    --burst-x: calc(min(30vmin, 12rem)*0.6)
+  }
+
+  .CreatorPurchaseSuccess .CreatorPurchaseSuccessText {
+    flex: 1 1;
+    justify-content: center
+  }
 }
 
-.MetaInventoryGiftPopup .MetaInventoryGiftPopupError {
-  color: #f39898;
-  font-size: 1.1rem
+@media(prefers-reduced-motion:reduce) {
+
+  .CreatorPurchaseSuccess,
+  .CreatorPurchaseSuccess * {
+    animation: none !important
+  }
+
+  .CreatorPurchaseSuccess .CreatorPurchaseSuccessConfetti {
+    display: none
+  }
 }
 
-.MetaInventoryOwnedTag {
-  align-items: center;
-  background: #2e80ee;
-  color: #fff;
-  display: inline-flex;
-  font-size: .75rem;
-  gap: .25rem;
-  padding: .05rem .35rem;
-  white-space: nowrap
+@keyframes creatorPurchaseSuccessPop {
+  0% {
+    opacity: 0;
+    scale: .3
+  }
+
+  60% {
+    opacity: 1;
+    scale: 1.15
+  }
+
+  to {
+    scale: 1
+  }
 }
 
-.MetaInventoryAddedLine,
-.MetaInventoryOwnedLine {
-  align-items: center;
-  color: #82b3f5;
-  display: flex;
-  font-size: .9rem;
-  gap: .4rem
+@keyframes creatorPurchaseSuccessStamp {
+  0% {
+    opacity: 0;
+    scale: 1.3
+  }
+
+  60% {
+    opacity: 1;
+    scale: .95
+  }
+
+  to {
+    scale: 1
+  }
 }
 
-.MetaInventoryTutorialText {
-  align-items: flex-start;
-  display: flex;
-  gap: .5rem
+@keyframes creatorPurchaseSuccessRise {
+  0% {
+    opacity: 0;
+    translate: 0 .8rem
+  }
 }
 
-.MetaInventoryTutorialText .ItemsIcon {
-  height: 1.5rem;
-  width: 1.5rem
+@keyframes creatorPurchaseSuccessRays {
+  0% {
+    opacity: 0;
+    rotate: -40deg;
+    scale: .6
+  }
+
+  30% {
+    opacity: 1
+  }
 }
 
-.MetaInventoryTutorialIcon {
-  height: 4rem;
-  margin: 0 auto;
-  width: 4rem
-}
+@keyframes creatorPurchaseSuccessBurst {
+  0% {
+    opacity: 0;
+    scale: .4;
+    translate: 0 0
+  }
 
-.tooltip-container.TutorialStep {
-  display: flex;
-  flex-direction: column;
-  font-size: 1rem;
-  gap: .6rem;
-  max-width: 18rem;
-  padding: .6rem .75rem
-}
+  15% {
+    opacity: 1;
+    scale: 1
+  }
 
-.tooltip-container.TutorialStep .TutorialStepText {
-  text-align: center
-}
+  65% {
+    opacity: 1
+  }
 
-.tooltip-container.TutorialStep .TutorialStepText .TutorialStepList {
-  margin: .4rem 0;
-  padding-left: 1.4rem;
-  text-align: left
-}
-
-.tooltip-container.TutorialStep .TutorialStepText p {
-  margin: 0 0 .4rem
-}
-
-.tooltip-container.TutorialStep .TutorialStepText p:last-child {
-  margin-bottom: 0
-}
-
-.tooltip-container.TutorialStep .TutorialStepButtons {
-  display: flex;
-  gap: .5rem;
-  justify-content: center
-}
-
-.tooltip-container.TutorialStep .TutorialStepButtons .TutorialStepButton {
-  font-size: .9rem
-}
-
-.tooltip-container.TutorialStep .TutorialStepButtons .TutorialStepButton .ButtonBody {
-  padding: .35rem .8rem
-}
-
-.TutorialCentreBackdrop,
-.TutorialSpotlightBackdrop {
-  background-color: rgba(23, 29, 51, .6);
-  position: fixed;
-  z-index: 3999
-}
-
-.TutorialCentreBackdrop {
-  align-items: center;
-  display: flex;
-  inset: 0;
-  justify-content: center
-}
-
-.TutorialCentreBackdrop .tooltip-container.TutorialStep.TutorialCentreStep {
-  box-sizing: border-box;
-  font-size: 1.3rem;
-  gap: 1rem;
-  max-height: 90vh;
-  max-width: none;
-  overflow-y: auto;
-  padding: 1.25rem 1.5rem;
-  width: min(32rem, 90vw)
-}
-
-.TutorialCentreBackdrop .tooltip-container.TutorialStep.TutorialCentreStep .TutorialStepButtons .TutorialStepButton {
-  font-size: 1.1rem
-}
-
-.TutorialCentreBackdrop .tooltip-container.TutorialStep.TutorialCentreStep .TutorialStepButtons .TutorialStepButton .ButtonBody {
-  padding: .5rem 1.2rem
+  to {
+    opacity: 0;
+    rotate: calc(var(--angle) + var(--spin));
+    scale: .5;
+    translate: calc(var(--burst-x)*var(--x)) calc(var(--burst-y)*var(--y))
+  }
 }

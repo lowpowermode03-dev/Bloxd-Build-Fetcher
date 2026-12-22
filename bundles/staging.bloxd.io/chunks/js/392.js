@@ -1,19 +1,70 @@
 export const id = 392;
 export const ids = [392];
 export const modules = {
-  65418: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      lodCubePixelShaderWGSL: () => lE
+  66097: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      WorldCodeAiNotEnoughGems: () => Mk
     });
-    var uE = XE(42905);
-    const OE = "lodCubePixelShader",
-      pE = "const GammaEncodePowerApprox=1.0/2.2;varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_cube<f32>;uniform lod: f32;uniform gamma: i32;@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {let uv=fragmentInputs.vUV*2.0-1.0;\n#ifdef POSITIVEX\nfragmentOutputs.color=textureSampleLevel(textureSampler,textureSamplerSampler,vec3f(1.001,uv.y,uv.x),uniforms.lod);\n#endif\n#ifdef NEGATIVEX\nfragmentOutputs.color=textureSampleLevel(textureSampler,textureSamplerSampler,vec3f(-1.001,uv.y,uv.x),uniforms.lod);\n#endif\n#ifdef POSITIVEY\nfragmentOutputs.color=textureSampleLevel(textureSampler,textureSamplerSampler,vec3f(uv.y,1.001,uv.x),uniforms.lod);\n#endif\n#ifdef NEGATIVEY\nfragmentOutputs.color=textureSampleLevel(textureSampler,textureSamplerSampler,vec3f(uv.y,-1.001,uv.x),uniforms.lod);\n#endif\n#ifdef POSITIVEZ\nfragmentOutputs.color=textureSampleLevel(textureSampler,textureSamplerSampler,vec3f(uv,1.001),uniforms.lod);\n#endif\n#ifdef NEGATIVEZ\nfragmentOutputs.color=textureSampleLevel(textureSampler,textureSamplerSampler,vec3f(uv,-1.001),uniforms.lod);\n#endif\nif (uniforms.gamma==0) {fragmentOutputs.color=vec4f(pow(fragmentOutputs.color.rgb,vec3f(GammaEncodePowerApprox)),fragmentOutputs.color.a);}}\n";
-    uE.d.ShadersStoreWGSL[OE] || (uE.d.ShadersStoreWGSL[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+    var Qk = Gk(1291),
+      hk = Gk.n(Qk),
+      ck = Gk(1424),
+      xk = Gk(4650),
+      Hk = Gk(1913),
+      Jk = Gk(1762),
+      dk = Gk(4204),
+      Zk = (Gk(66091), Gk(1322));
+    const jk = "\0";
+
+    function Mk(kk) {
+      let {
+        gems: mk,
+        onCancel: Gk,
+        onGetGems: Qk
+      } = kk;
+      const {
+        t: Mk
+      } = (0, ck.F)(), nk = (0, xk.usePremiumCurrencyBalance)(), ek = Mk("superBotXdTopUp:notEnoughCost", {
+        cost: `${jk}cost${jk}`,
+        balance: `${jk}balance${jk}`
+      });
+      return (0, Zk.jsx)(Jk.k, {
+        className: "WorldCodeAiNotEnoughGems",
+        title: "homePage:premiumCurrencyNotEnough",
+        subtitle: (0, Zk.jsx)(Zk.Fragment, {
+          children: ek.split(jk).map(((kk, Gk) => Gk % 2 === 0 ? kk : (0, Zk.jsx)(dk.f, {
+            className: "WorldCodeAiGemAmount",
+            amount: "cost" === kk ? mk : nk
+          }, kk)))
+        }),
+        footer: (0, Zk.jsxs)("div", {
+          className: hk()("WorldCodeAiNotEnoughGemsButtons", null === Qk && "WorldCodeAiNotEnoughGemsButtons-single"),
+          children: [null === Qk && (0, Zk.jsx)(Hk.d, {
+            padBack: !0,
+            padDefaultFocus: !0,
+            onClick: Gk,
+            children: Mk("general:ok")
+          }), null !== Qk && (0, Zk.jsxs)(Zk.Fragment, {
+            children: [(0, Zk.jsx)(Hk.S, {
+              padBack: !0,
+              onClick: Gk,
+              children: Mk("general:cancel")
+            }), (0, Zk.jsx)(Hk.k, {
+              padDefaultFocus: !0,
+              analyticsClick: {
+                id: "ai_helper.super_bot_get_super_gems"
+              },
+              onClick: Qk,
+              children: (0, Zk.jsxs)("span", {
+                className: "WorldCodeAiNotEnoughGemsGet",
+                children: [(0, Zk.jsx)(dk.g, {}), " ", Mk("homePage:getPremiumCurrency")]
+              })
+            })]
+          })]
+        })
+      })
     }
-  }
+  },
+  66091: () => {}
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

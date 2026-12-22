@@ -97,409 +97,239 @@
   }
 }
 
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup {
-  display: flex;
-  flex-direction: column;
-  max-height: 90vh;
-  max-height: 90dvh;
-  overflow: hidden;
-  position: relative
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup {
-    box-sizing: border-box;
-    max-width: none;
-    width: calc(100vw - 2rem)
-  }
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup:has(.OnboardingShort) {
+.MiddleScreenPopupBackground .MiddleScreenPopup.RankBenefitPopupPanel {
   box-sizing: border-box;
-  max-height: 100%;
-  padding-bottom: .75rem
+  max-height: calc(100dvh - 5rem);
+  overflow-x: hidden;
+  overflow-y: auto
 }
 
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding {
+.PromptGenericPopup.RankBenefitPopup {
+  align-items: center;
   display: flex;
   flex-direction: column;
-  max-width: 75vw;
-  min-height: 0;
-  width: 60rem
+  max-width: min(90vw, 34rem);
+  text-align: center
 }
 
-@media(orientation:portrait)and (max-width:600px) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding {
-    max-width: none;
-    width: 100%
+@media(max-height:500px) {
+  .PromptGenericPopup.RankBenefitPopup {
+    max-width: min(90vw, 48rem)
   }
 }
 
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .PopupHeader {
-  margin-bottom: 1.5rem
+.PromptGenericPopup.RankBenefitPopup .PopupHeader {
+  order: -2
 }
 
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingBody {
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupLogo {
+  flex-shrink: 0;
+  height: 4.5rem;
+  margin-bottom: .75rem;
+  order: -1;
+  width: 4.5rem
+}
+
+@media(max-height:600px) {
+  .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupLogo {
+    display: none
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px)and (min-height:341px) {
+  .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupLogo {
+    display: block;
+    height: max(4rem, 30px);
+    margin-bottom: .25rem;
+    width: max(4rem, 30px)
+  }
+}
+
+.PromptGenericPopup.RankBenefitPopup .PromptGenericPopupSubtitle {
+  color: #adadad
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe {
+  align-self: stretch;
+  margin-top: 1rem
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribe {
+  align-items: stretch;
   display: flex;
-  flex: 0 1 auto;
   flex-direction: column;
-  gap: 1rem;
-  min-height: 0;
-  overflow-x: hidden;
-  overflow-y: auto;
-  scrollbar-color: #3c4b68 #1d2540;
-  scrollbar-width: thin
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingBody::-webkit-scrollbar {
-  height: 6px;
-  width: 6px
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingBody::-webkit-scrollbar-track {
-  background-color: #1d2540
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingBody::-webkit-scrollbar-thumb {
-  background-color: #3c4b68;
-  border-radius: 0
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingNameField {
-  display: flex;
-  flex: none;
-  flex-direction: column;
-  gap: 1rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingNameField .OnboardingSubtitle {
-  color: #d2d2d2;
-  font-size: 1.6rem;
-  font-weight: 700;
-  text-align: left
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingNameField .OnboardingNameRow {
-  display: flex;
   gap: .5rem
 }
 
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingNameField .OnboardingNameRow .OnboardingNameInput {
-  box-sizing: border-box;
-  flex: 1 1 auto;
-  font-size: 2.2rem;
-  min-height: 44px;
-  min-width: 0;
-  padding-block-start: 0;
-  padding-inline: 1rem
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingNameField .OnboardingNameRow .OnboardingNameInput {
-    font-size: 1.5rem;
-    padding-inline: .6rem
-  }
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingNameField .OnboardingNameRow .OnboardingRandomName {
-  flex: none;
-  font-size: 2rem;
-  min-width: 44px
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingNameField .OnboardingNameNote {
-  color: #1dd06d;
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreCta .NewButton {
   font-size: 1.5rem;
-  text-align: left
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingNameField .OnboardingNameNote.OnboardingNameError {
-  color: #f39898
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingPresets {
-  grid-gap: .75rem;
-  display: grid;
-  gap: .75rem;
-  grid-template-columns: repeat(8, 1fr)
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingPresets {
-    grid-template-columns: repeat(4, 1fr)
-  }
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingPresets .OnboardingPreset {
-  align-items: center;
-  background: none;
-  background-color: #3c4b68;
-  border: .2rem solid transparent;
-  box-sizing: content-box;
-  color: inherit;
-  cursor: pointer;
-  display: flex;
-  font: inherit;
-  justify-content: center;
-  letter-spacing: inherit;
-  line-height: inherit;
-  margin: 0;
-  min-height: 44px;
-  padding: .5rem;
-  text-align: inherit;
-  text-shadow: inherit;
-  text-transform: inherit;
-  transition: transform .15s, border-color .15s, background-color .15s
-}
-
-@media(hover:hover) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingPresets .OnboardingPreset:hover {
-    transform: scale(1.05)
-  }
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingPresets .OnboardingPreset.pad-focused {
-  transform: scale(1.05)
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingPresets .OnboardingPreset.OnboardingPresetSelected {
-  background-color: rgba(255, 185, 20, .15);
-  border-color: #ffb914
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingPresets .OnboardingPreset .OnboardingPresetImage {
-  aspect-ratio: 4/5;
-  background-position: 50%;
-  background-repeat: no-repeat;
-  background-size: contain;
+  font-weight: 800;
   width: 100%
 }
 
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMoreOptions {
-  background: none;
-  border: none;
-  box-sizing: content-box;
-  color: inherit;
-  color: #d2d2d2;
-  cursor: pointer;
-  font: inherit;
-  letter-spacing: inherit;
-  line-height: inherit;
+@media(pointer:coarse) {
+  .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreCta .NewButton {
+    box-sizing: border-box;
+    min-height: 44px
+  }
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeCta {
+  margin-top: max(.6rem, 12px);
+  position: relative
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeChoices {
+  margin-top: max(.6rem, 12px)
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeChoices>.StoreSubscribeCta {
+  margin-top: 0
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeSave {
+  background-color: #1dd06d;
+  color: #171d33;
+  font-size: .8rem;
+  font-weight: 800;
+  padding: .1rem .6rem;
+  pointer-events: none;
+  position: absolute;
+  right: .5rem;
+  text-shadow: none;
+  top: 0;
+  transform: translateY(-55%);
+  white-space: nowrap;
+  z-index: 2
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeCta .GoldButton {
+  font-size: max(1.75rem, 18px);
+  min-height: max(3.5rem, 52px)
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeCta .GoldButton:not(.DisabledNewButton) {
+  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour)
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeCta .GoldButton:not(.DisabledNewButton) .ButtonClip {
+  background-image: linear-gradient(180deg, #ffd572, #ffb914 45%, #ff922b)
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeCta .GoldButton.GemSalientB:not(.DisabledNewButton) {
+  --boxArt: linear-gradient(180deg, #fcd373, #ffb914 45%, #ff922b);
+  --boxArtOrigin: padding-box;
+  --boxArtPosition: 0 0;
+  --boxArtSize: auto;
+  --boxArtRepeat: repeat;
+  --boxEdgeColour: #ffb914;
+  --gemSalientGlow: 0 0 1rem rgba(constants.$gold, 0.45);
+  box-shadow: var(--gemSalientShadow)
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeCta .GoldButton.GemSalientB:not(.DisabledNewButton) .ButtonClip {
+  background-image: none
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeSave {
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  font-size: max(1.15rem, 13px);
+  padding: .15rem .7rem;
+  transform: translateY(-55%) rotate(3deg)
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .RankBenefitPopupOneOff {
+  display: flex;
+  justify-content: center;
+  margin-top: .75rem
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .RankBenefitPopupBuy {
+  margin-top: .5rem
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .RankBenefitPopupBuy .NewButton {
+  font-size: max(1.25rem, 14px)
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .RankBenefitPopupBuy .ButtonBody {
+  align-items: center;
+  display: flex;
+  gap: .5rem;
+  justify-content: center;
+  white-space: nowrap
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .RankBenefitPopupBuy .StoreCtaPrice {
+  align-items: center;
+  display: flex;
+  gap: .5rem
+}
+
+.PromptGenericPopup.RankBenefitPopup .PromptGenericPopupBody {
+  align-self: stretch
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupDetails {
+  color: #adadad;
+  flex-shrink: 0;
+  font-size: 1.25rem;
+  list-style: none;
   margin: 0;
+  padding: 0
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupDetailsColumns {
+  column-count: 2;
+  column-gap: 1.5rem
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupDetailsColumns li {
+  break-inside: avoid;
+  page-break-inside: avoid
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupAllBenefits {
+  background: none;
+  border: 0;
+  color: #adadad;
+  cursor: pointer;
+  flex-shrink: 0;
+  font: inherit;
+  font-size: max(1.1rem, 13px);
+  margin-top: .75rem;
   padding: 0;
-  text-align: inherit;
-  text-shadow: inherit;
-  text-transform: inherit
-}
-
-@media(hover:hover) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMoreOptions:hover {
-    color: #fff
-  }
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMoreOptions.pad-focused {
-  color: #fff
-}
-
-@media(hover:none) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMoreOptions:active {
-    color: #fff
-  }
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMoreOptions:focus-visible {
-  outline: 2px solid #ffb914;
-  outline-offset: 2px
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMoreOptions:disabled {
-  color: #949494;
-  cursor: default
+  text-decoration: underline
 }
 
 @media(pointer:coarse) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMoreOptions {
+  .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupAllBenefits {
     box-sizing: border-box;
+    margin-top: 0;
     min-height: 44px;
     min-width: 44px
   }
 }
 
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMoreOptions {
-  align-items: center;
-  align-self: flex-start;
-  display: flex;
-  font-size: 1.2rem;
-  gap: .4rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore {
-  align-items: flex-start;
-  display: flex;
-  flex: none;
-  gap: 1.5rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMorePreview {
-  flex: none;
-  font-size: 6rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours {
-  display: flex;
-  flex: 1 1 auto;
-  flex-direction: column;
-  gap: 1rem;
-  min-width: 0
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours {
-  display: flex;
-  flex-direction: column;
-  gap: .5rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours .OnboardingColoursLabel {
-  color: #d2d2d2;
-  font-size: 1.4rem;
-  text-align: left
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours .OnboardingSwatches {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .4rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours .OnboardingSwatches .OnboardingSwatch {
-  background: none;
-  border: none;
-  box-sizing: content-box;
-  color: inherit;
-  font: inherit;
-  height: 3.2rem;
-  letter-spacing: inherit;
-  line-height: inherit;
-  margin: 0;
-  padding: 0;
-  text-align: inherit;
-  text-shadow: inherit;
-  text-transform: inherit;
-  width: 3.2rem
-}
-
-@media(pointer:coarse) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours .OnboardingSwatches .OnboardingSwatch {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours .OnboardingSwatches .OnboardingSwatch {
-  box-sizing: border-box;
-  cursor: pointer;
-  transition: transform .15s
-}
-
 @media(hover:hover) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours .OnboardingSwatches .OnboardingSwatch:hover {
-    transform: scale(1.1)
+  .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupAllBenefits:hover {
+    color: #d2d2d2
   }
 }
 
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours .OnboardingSwatches .OnboardingSwatch.pad-focused {
-  transform: scale(1.1)
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupAllBenefits.pad-focused {
+  color: #d2d2d2
 }
 
 @media(hover:none) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours .OnboardingSwatches .OnboardingSwatch:active {
-    transform: scale(1.1)
+  .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupAllBenefits:active {
+    color: #d2d2d2
   }
 }
 
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingMore .OnboardingMoreColours .OnboardingColours .OnboardingSwatches .OnboardingSwatch.OnboardingSwatchSelected {
-  border: .25rem solid #ffb914
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingSignIn {
-  align-items: center;
-  background-color: #3c4b68;
-  display: flex;
-  flex: none;
-  font-size: 1.5rem;
-  gap: 1rem;
-  padding: .75rem 1rem;
-  text-align: left
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingSignIn.OnboardingSignInHeld {
-  visibility: hidden
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingSignIn .OnboardingSignInIcon {
-  color: #d2d2d2;
-  flex: none
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingSignIn .OnboardingSignInText {
-  flex: 1 1 auto;
-  min-width: 0
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingSignIn .OnboardingSignInButton {
-  flex: none;
-  font-size: 1.5rem
-}
-
-@media(pointer:coarse) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingSignIn .OnboardingSignInButton {
-    min-height: 44px
-  }
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingFooter {
-  border-top: 2px solid hsla(0, 0%, 96%, .1);
-  display: flex;
-  flex: none;
-  gap: 1rem;
-  justify-content: flex-end;
-  margin-top: 1rem;
-  padding-top: 1rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingFooter .OnboardingMoreOptions {
-  align-self: center;
-  margin-right: auto
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingFooter .OnboardingPrimaryButton {
-  font-size: 1.8rem;
-  min-width: 12rem
-}
-
-@media(pointer:coarse) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding .OnboardingFooter .OnboardingPrimaryButton {
-    min-height: 44px
-  }
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding.OnboardingShort .PopupHeader {
-  margin-bottom: .5rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding.OnboardingShort .OnboardingBody,
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding.OnboardingShort .OnboardingNameField {
-  gap: .5rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.OnboardingPopup .Onboarding.OnboardingShort .OnboardingFooter {
-  margin-top: .5rem;
-  padding-top: .5rem
-}
-
-.MiddleScreenPopupBackground.AboveKeyboard .MiddleScreenPopup.OnboardingPopup {
-  max-height: 100%;
-  overflow: hidden
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupNote {
+  color: #adadad;
+  flex-shrink: 0;
+  font-size: 1.1rem;
+  margin: .5rem 0 0
 }

@@ -1,3 +1,360 @@
+.LegalPage .GiftCardPageBody {
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.3rem;
+  gap: 2rem;
+  line-height: 1.5;
+  margin: 0 auto;
+  max-width: 64rem;
+  padding-bottom: 2rem
+}
+
+.LegalPage .GiftCardPageBody h2 {
+  margin: 0
+}
+
+.LegalPage .GiftCardPageBody ol,
+.LegalPage .GiftCardPageBody ul {
+  color: #f6f6f6;
+  margin: .8rem 0 0;
+  padding-left: 1.6rem
+}
+
+.LegalPage .GiftCardPageBody ol li+li,
+.LegalPage .GiftCardPageBody ul li+li {
+  margin-top: .4rem
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPageLead {
+  margin: .8rem 0 0
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPageHeader {
+  text-align: center
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPageHeader h1 {
+  font-size: 3.2rem;
+  line-height: 1.2;
+  margin: 0
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPageHeader p {
+  color: #f6f6f6;
+  font-size: 1.5rem;
+  margin: .6rem 0 0
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardComingSoon {
+  color: #ffd572;
+  margin: 0
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPicker .PremiumCurrencyBundleGrid {
+  gap: .6rem;
+  grid-template-columns: repeat(var(--gift-card-columns, 4), minmax(0, 1fr))
+}
+
+@container bundleGrid (max-width: 560px) {
+  .LegalPage .GiftCardPageBody .GiftCardPicker .PremiumCurrencyBundleGrid {
+    grid-template-columns: repeat(var(--gift-card-phone-columns, 2), minmax(0, 1fr))
+  }
+}
+
+@media(pointer:coarse) {
+  .LegalPage .GiftCardPageBody .GiftCardPicker .PremiumCurrencyBundleBuy {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardTile {
+  padding: .8rem .8rem .6rem
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardTile .PremiumCurrencyBundlePile {
+  aspect-ratio: 1.6;
+  background: none;
+  height: auto
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardTile .PremiumCurrencyBundlePile img {
+  filter: drop-shadow(0 .2rem .4rem rgba(23, 29, 51, .6));
+  height: 100%;
+  width: 100%
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardTile .PremiumCurrencyBundlePile .PremiumCurrencyBundleBonus {
+  bottom: auto;
+  right: -.3rem;
+  top: -.3rem;
+  transform: rotate(6deg)
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardTileBuyable {
+  cursor: pointer
+}
+
+@media(hover:hover) {
+  .LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardTileBuyable:hover .PremiumCurrencyBundleBuy {
+    --boxOffset: calc(var(--boxLift)*-1)
+  }
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardTileBuyable.pad-focused .PremiumCurrencyBundleBuy {
+  --boxOffset: calc(var(--boxLift)*-1)
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardTileBuyable:active:not(:has(button:active, [role=button]:active)) .PremiumCurrencyBundleBuy {
+  --boxOffset: var(--boxSink)
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardTileBuyable[data-pressing]:not(:has(button:active, [role=button]:active)) .PremiumCurrencyBundleBuy {
+  --boxOffset: var(--boxSink);
+  transition: none
+}
+
+.LegalPage .GiftCardPageBody .GiftCardCodes {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem
+}
+
+.LegalPage .GiftCardPageBody .GiftCardCodes .GiftCardCodesLead {
+  color: #f6f6f6;
+  margin: 0
+}
+
+.LegalPage .GiftCardPageBody .GiftCardCodes .CheckoutNotice {
+  text-align: left
+}
+
+.LegalPage .GiftCardPageBody .GiftCardCodes .GiftCardCodeList {
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%
+}
+
+.LegalPage .GiftCardPageBody .GiftCardCodes .GiftCardCode,
+.LegalPage .GiftCardPageBody .GiftCardCodes .GiftCardCodesReference {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  width: 100%
+}
+
+.LegalPage .GiftCardPageBody .GiftCardCodes .GiftCardCodeStatus,
+.LegalPage .GiftCardPageBody .GiftCardCodes .GiftCardCodeWait {
+  color: #d2d2d2
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPrint {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPrint .GiftCardPrintFields {
+  grid-gap: max(.6rem, 8px);
+  display: grid;
+  gap: max(.6rem, 8px);
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  width: 100%
+}
+
+@media(pointer:coarse) {
+
+  .LegalPage .GiftCardPageBody .GiftCardPrint .GiftCardPrintFields .BloxdDropdownControl,
+  .LegalPage .GiftCardPageBody .GiftCardPrint .GiftCardPrintFields .TextInput {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+
+  .LegalPage .GiftCardPageBody .GiftCardPrint .GiftCardPrintFields .BloxdDropdownControl {
+    align-items: center;
+    display: flex
+  }
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPageColumns {
+  grid-gap: 2rem;
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(30rem, 100%), 1fr))
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPageMissingCode {
+  color: #f6f6f6;
+  margin: .8rem 0 0
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPageScam {
+  padding: 1rem 1.4rem
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPageScam h2 {
+  color: #ffd572;
+  font-size: 1.5rem
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPageScam p {
+  color: #f6f6f6;
+  margin: .4rem 0 0
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPageRedeemLink {
+  color: #82b3f5
+}
+
+@media(hover:hover) {
+  .LegalPage .GiftCardPageBody .GiftCardPageRedeemLink:hover {
+    color: #f6f6f6
+  }
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPageRedeemLink.pad-focused {
+  color: #f6f6f6
+}
+
+@media(hover:none) {
+  .LegalPage .GiftCardPageBody .GiftCardPageRedeemLink:active {
+    color: #f6f6f6
+  }
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPageLegalLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  justify-content: center
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPageLegalLinks .TextLinkButton,
+.LegalPage .GiftCardPageBody .GiftCardPageLegalLinks a {
+  color: #d2d2d2;
+  font-size: 1.1rem;
+  font-weight: 800;
+  text-decoration: none
+}
+
+@media(hover:hover) {
+
+  .LegalPage .GiftCardPageBody .GiftCardPageLegalLinks .TextLinkButton:hover,
+  .LegalPage .GiftCardPageBody .GiftCardPageLegalLinks a:hover {
+    color: #f6f6f6
+  }
+}
+
+.LegalPage .GiftCardPageBody .GiftCardPageLegalLinks .TextLinkButton.pad-focused,
+.LegalPage .GiftCardPageBody .GiftCardPageLegalLinks a.pad-focused {
+  color: #f6f6f6
+}
+
+@media(hover:none) {
+
+  .LegalPage .GiftCardPageBody .GiftCardPageLegalLinks .TextLinkButton:active,
+  .LegalPage .GiftCardPageBody .GiftCardPageLegalLinks a:active {
+    color: #f6f6f6
+  }
+}
+
+.GiftCardPrintCard {
+  align-items: center;
+  background: linear-gradient(160deg, #394980, #1d2540);
+  border: .2rem solid #ffb914;
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.3rem;
+  gap: .4rem;
+  overflow-wrap: anywhere;
+  padding: 1.6rem;
+  print-color-adjust: exact;
+  text-align: center;
+  width: min(100%, 37.6rem)
+}
+
+.GiftCardPrintCard .GiftCardPrintCardBrand,
+.GiftCardPrintCard .GiftCardPrintCardRedeem {
+  color: #f6f6f6;
+  font-size: 1.1rem
+}
+
+.GiftCardPrintCard .GiftCardPrintCardGems {
+  color: #ffd572;
+  font-size: 2.2rem;
+  font-weight: 800
+}
+
+.GiftCardPrintCard .GiftCardPrintCardMessage {
+  margin: .4rem 0;
+  white-space: pre-wrap
+}
+
+.GiftCardPrintCard .GiftCardPrintCardCode {
+  font-family: monospace;
+  font-size: 1.8rem;
+  letter-spacing: .1rem;
+  margin-top: .6rem
+}
+
+.GiftCardPrintRoot {
+  display: none
+}
+
+@media print {
+
+  html.GiftCardPrinting,
+  html.GiftCardPrinting>body {
+    background: #fff
+  }
+
+  html.GiftCardPrinting>body>:not(.GiftCardPrintRoot) {
+    display: none
+  }
+
+  html.GiftCardPrinting>body>.GiftCardPrintRoot {
+    display: flex;
+    justify-content: center;
+    padding-top: 2cm
+  }
+
+  html.GiftCardPrinting>body>.GiftCardPrintRoot .GiftCardPrintCard {
+    background: #fff;
+    color: #171d33
+  }
+
+  html.GiftCardPrinting>body>.GiftCardPrintRoot .GiftCardPrintCard .GiftCardPrintCardBrand,
+  html.GiftCardPrinting>body>.GiftCardPrintRoot .GiftCardPrintCard .GiftCardPrintCardRedeem {
+    color: #394980
+  }
+
+  html.GiftCardPrinting>body>.GiftCardPrintRoot .GiftCardPrintCard .GiftCardPrintCardGems {
+    color: #b3820e
+  }
+}
+
+.LegalPage .GiftCardRedeemPage .GiftCardRedeemPanel {
+  align-self: center;
+  box-sizing: border-box;
+  max-width: calc(100vw - 2rem);
+  max-width: 100%;
+  padding: 1.5rem;
+  width: 30rem
+}
+
 @keyframes rainbowShimmer {
   0% {
     transform: translateX(0)
@@ -97,262 +454,108 @@
   }
 }
 
-.StudioReplaysTab {
+.GiftCardRedeemStep {
+  --columnGap: 1.25rem;
+  text-wrap: balance;
+  align-items: stretch;
   display: flex;
   flex-direction: column;
-  gap: 1rem;
-  padding: 2rem
+  gap: var(--columnGap);
+  position: relative;
+  text-align: center
 }
 
-.StudioReplaysTab .StudioReplaysToolbar {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .5rem
+.GiftCardRedeemStep .GiftCardRedeemText {
+  font-size: 1.25rem;
+  overflow-wrap: anywhere
 }
 
-.StudioReplaysTab .StudioReplaysToolbar .StudioReplaysQuota {
-  color: #adadad;
-  font-size: .85rem;
-  margin-left: auto
-}
-
-.StudioReplaysTab .StudioReplaysBody {
-  grid-gap: 1rem;
-  align-items: start;
-  display: grid;
-  gap: 1rem;
-  grid-template-columns: minmax(14rem, 18rem) 1fr
-}
-
-@media(max-width:900px) {
-  .StudioReplaysTab .StudioReplaysBody {
-    grid-template-columns: 1fr
-  }
-}
-
-.StudioReplaysTab .StudioReplaysBody .StudioReplaysList {
-  display: flex;
-  flex-direction: column;
-  gap: .5rem;
-  max-height: 36rem;
-  overflow-y: auto
-}
-
-.StudioReplaysTab .StudioReplaysBody .StudioReplaysList .StudioReplaysListEmpty {
-  align-items: flex-start;
-  color: #d2d2d2;
-  display: flex;
-  flex-direction: column;
-  gap: .5rem;
-  padding: 1rem
-}
-
-.StudioReplaysTab .StudioReplaysBody .StudioReplaysList .StudioReplayListItem {
-  background-color: #3c4b68;
-  border: 2px solid transparent;
-  color: #f6f6f6;
-  cursor: pointer;
-  display: flex;
-  flex-direction: column;
-  font: inherit;
-  gap: .4rem;
-  padding: .6rem .75rem;
-  text-align: left
-}
-
-@media(hover:hover) {
-  .StudioReplaysTab .StudioReplaysBody .StudioReplaysList .StudioReplayListItem:hover {
-    background-color: #394980
-  }
-}
-
-.StudioReplaysTab .StudioReplaysBody .StudioReplaysList .StudioReplayListItem.pad-focused {
-  background-color: #394980
-}
-
-@media(hover:none) {
-  .StudioReplaysTab .StudioReplaysBody .StudioReplaysList .StudioReplayListItem:active {
-    background-color: #394980
-  }
-}
-
-.StudioReplaysTab .StudioReplaysBody .StudioReplaysList .StudioReplayListItem.StudioReplayListItemSelected {
-  border-color: #ffb914
-}
-
-.StudioReplaysTab .StudioReplaysBody .StudioReplaysList .StudioReplayListItem .StudioReplayListItemTop {
-  display: flex;
-  font-size: .9rem;
-  gap: .5rem;
-  justify-content: space-between
-}
-
-.StudioReplaysTab .StudioReplaysBody .StudioReplaysList .StudioReplayListItem .StudioReplayListItemTop .StudioReplayListItemDuration {
-  font-feature-settings: "tnum";
-  font-variant-numeric: tabular-nums;
-  font-weight: 800
-}
-
-.StudioReplaysTab .StudioReplaysBody .StudioReplaysList .StudioReplayListItem .StudioReplayListItemTags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .3rem
-}
-
-.StudioReplaysTab .StudioReplaysBody .StudioReplaysList .StudioReplayListItem .StudioReplayListItemTags .StudioReplayTag {
-  background-color: rgba(57, 73, 128, .4);
-  color: #d2d2d2;
-  font-size: .7rem;
-  padding: .1rem .45rem
-}
-
-.StudioReplaysTab .StudioReplaysBody .StudioReplaysList .StudioReplayListItem .StudioReplayListItemTags .StudioReplayTag.StudioReplayTag-newPlayer {
-  color: #1dd06d
-}
-
-.StudioReplaysTab .StudioReplaysBody .StudioReplaysList .StudioReplayListItem .StudioReplayListItemTags .StudioReplayTag.StudioReplayTag-error,
-.StudioReplaysTab .StudioReplaysBody .StudioReplaysList .StudioReplayListItem .StudioReplayListItemTags .StudioReplayTag.StudioReplayTag-leftAfterDying,
-.StudioReplaysTab .StudioReplaysBody .StudioReplaysList .StudioReplayListItem .StudioReplayListItemTags .StudioReplayTag.StudioReplayTag-lowFps {
-  color: #f39898
-}
-
-.StudioReplaysTab .StudioReplaysBody .StudioReplaysList .StudioReplayListItem .StudioReplayListItemTags .StudioReplayTag.StudioReplayTag-neverMoved,
-.StudioReplaysTab .StudioReplaysBody .StudioReplaysList .StudioReplayListItem .StudioReplayListItemTags .StudioReplayTag.StudioReplayTag-quickQuit,
-.StudioReplaysTab .StudioReplaysBody .StudioReplaysList .StudioReplayListItem .StudioReplayListItemTags .StudioReplayTag.StudioReplayTag-unboundKeys {
-  color: #ffd572
-}
-
-.StudioReplaysTab .StudioReplaysBody .StudioReplayViewer {
-  display: flex;
-  flex-direction: column;
-  max-width: calc(max(12rem, 100vh - 17rem)*16/9);
-  min-width: 0;
-  width: 100%
-}
-
-@media(max-width:900px) {
-  .StudioReplaysTab .StudioReplaysBody .StudioReplayViewer {
-    order: -1
-  }
-
-  .StudioReplaysTab .StudioReplaysBody .StudioReplayViewer.StudioReplayViewerWaiting {
-    display: none
-  }
-}
-
-.StudioReplaysTab .StudioReplaysBody .StudioReplayViewer .StudioReplayPlayer {
-  --brv-bg: #1d2540;
-  --brv-panel: #3c4b68;
-  --brv-track: #2e3a66;
-  --brv-accent: #ffb914;
-  --brv-text: #f6f6f6;
-  --brv-muted: #d2d2d2;
-  --brv-fps: #1dd06d;
-  --brv-low-fps: #f39898;
-  --brv-marker-error: #f39898;
-  --brv-marker-death: #82b3f5;
-  --brv-marker-note: #ffd572
-}
-
-.StudioReplaysTab .StudioReplaysBody .StudioReplayViewer .StudioReplayPlayer:not(:-webkit-full-screen) .brv-viewport {
-  aspect-ratio: 16/9;
-  flex: none;
-  max-height: max(12rem, 100vh - 17rem)
-}
-
-.StudioReplaysTab .StudioReplaysBody .StudioReplayViewer .StudioReplayPlayer:not(:fullscreen) .brv-viewport {
-  aspect-ratio: 16/9;
-  flex: none;
-  max-height: max(12rem, 100vh - 17rem)
-}
-
-.StudioReplaysTab .StudioReplaysBody .StudioReplayViewer .StudioReplayPlayer .brv-button,
-.StudioReplaysTab .StudioReplaysBody .StudioReplayViewer .StudioReplayPlayer .brv-switch {
-  position: relative
+.GiftCardRedeemStep .GiftCardRedeemInput {
+  font-size: 1.5rem;
+  padding: .5rem
 }
 
 @media(pointer:coarse) {
-
-  .StudioReplaysTab .StudioReplaysBody .StudioReplayViewer .StudioReplayPlayer .brv-button:before,
-  .StudioReplaysTab .StudioReplaysBody .StudioReplayViewer .StudioReplayPlayer .brv-switch:before {
-    content: "";
-    inset: min(0px, (100% - 44px)/2) max(.5rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
-    position: absolute
-  }
-
-  .StudioReplaysTab .StudioReplaysBody .StudioReplayViewer .StudioReplayPlayer .brv-chapter,
-  .StudioReplaysTab .StudioReplaysBody .StudioReplayViewer .StudioReplayPlayer .brv-speed {
+  .GiftCardRedeemStep .GiftCardRedeemInput {
     box-sizing: border-box;
     min-height: 44px;
     min-width: 44px
   }
 }
 
-.StudioReplaysTab .StudioReplaysBody .StudioReplayViewer .StudioReplaysMessage {
-  aspect-ratio: 16/9
+.GiftCardRedeemStep .GiftCardRedeemInput {
+  letter-spacing: .08em;
+  text-align: center;
+  text-transform: uppercase
 }
 
-.StudioReplaysTab .StudioReplaysBody .StudioReplayViewer .StudioReplayPlaceholder {
-  align-items: center;
-  aspect-ratio: 16/9;
-  background: none;
-  border: none;
-  color: #d2d2d2;
-  cursor: pointer;
+.GiftCardRedeemStep .GiftCardRedeemCode {
+  color: #f6f6f6;
+  font-size: 1.4rem;
+  letter-spacing: .08em
+}
+
+.GiftCardRedeemStep .GiftCardRedeemError {
+  color: #f39898;
+  font-size: 1.2rem
+}
+
+.GiftCardRedeemStep .GiftCardRedeemWait {
+  color: #ffd572;
+  font-size: 1.2rem
+}
+
+.GiftCardRedeemStep .GiftCardRedeemPrimary {
+  align-self: center;
+  font-size: 1.4rem;
+  min-width: 9rem
+}
+
+@media(pointer:coarse) {
+
+  .GiftCardRedeemStep .GiftCardRedeemPrimary,
+  .GiftCardRedeemStep .TextLinkButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.GiftCardRedeemStep .GiftCardRedeemLinks {
   display: flex;
-  flex-direction: column;
-  font: inherit;
-  gap: .75rem;
+  flex-wrap: wrap;
+  gap: .4rem 1.5rem;
   justify-content: center
 }
 
-.StudioReplaysTab .StudioReplaysBody .StudioReplayViewer .StudioReplayPlaceholder .StudioReplayPlaceholderPlay {
+.GiftCardRedeemStep .LogoLoader {
+  align-self: center
+}
+
+.GiftCardRedeemStep.GiftCardRedeemDone .GiftCardRedeemAdded {
   align-items: center;
-  background-color: #ffb914;
-  color: #1d2540;
   display: flex;
-  font-size: 1.75rem;
-  height: 4.5rem;
-  justify-content: center;
-  width: 4.5rem
+  font-size: 2.8rem;
+  gap: .3rem;
+  justify-content: center
 }
 
-@media(hover:hover) {
-  .StudioReplaysTab .StudioReplaysBody .StudioReplayViewer .StudioReplayPlaceholder:hover .StudioReplayPlaceholderPlay {
-    filter: brightness(1.1)
-  }
-}
-
-.StudioReplaysTab .StudioReplaysBody .StudioReplayViewer .StudioReplayPlaceholder.pad-focused .StudioReplayPlaceholderPlay {
-  filter: brightness(1.1)
-}
-
-@media(hover:none) {
-  .StudioReplaysTab .StudioReplaysBody .StudioReplayViewer .StudioReplayPlaceholder:active .StudioReplayPlaceholderPlay {
-    filter: brightness(1.1)
-  }
-}
-
-.StudioReplaysTab .StudioReplaysMessage,
-.StudioReplaysTab.StudioReplaysMessage {
+.GiftCardRedeemStep.GiftCardRedeemDone .GiftCardRedeemBalance {
   align-items: center;
-  color: #d2d2d2;
+  color: #f6f6f6;
   display: flex;
-  flex-direction: column;
-  gap: .75rem;
-  justify-content: center;
-  min-height: 12rem;
-  padding: 1rem;
-  text-align: center
+  font-size: 1.3rem;
+  gap: .5rem;
+  justify-content: center
 }
 
-.StudioReplaysTab .StudioReplaysMessage .svg-inline--fa,
-.StudioReplaysTab.StudioReplaysMessage .svg-inline--fa {
-  color: #ffb914;
-  font-size: 2rem
+.GiftCardRedeemPopup {
+  max-width: calc(100vw - 2rem);
+  width: 30rem
 }
 
-.StudioReplaysTab.StudioReplaysMessage {
-  min-height: 50vh
+@media(pointer:coarse) {
+  .GiftCardRedeemPopup .GiftCardRedeemStep>.PopupHeader+* {
+    margin-top: 12px
+  }
 }

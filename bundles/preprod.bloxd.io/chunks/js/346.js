@@ -1,156 +1,220 @@
 export const id = 346;
 export const ids = [346];
 export const modules = {
-  44098: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      BloxdInformation: () => LE
+  44169: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => xk
     });
-    var uE = XE(1530),
-      OE = XE(86),
-      pE = XE(129),
-      lE = XE(1991),
-      UE = XE(848),
-      DE = XE(1897),
-      qE = XE(1412);
-    const CE = (0, OE.lazy)((() => Promise.all([XE.e(178), XE.e(700)]).then((() => XE(10019))))),
-      IE = (0, OE.lazy)((() => XE.e(181).then((() => XE(10036)))));
+    var Qk = Gk(1858),
+      hk = Gk(862);
 
-    function cE() {
-      return (0, qE.jsxs)("div", {
-        className: "LegalText",
-        children: [(0, qE.jsx)("div", {
-          className: "BloxdInformationHeader FullyFancyText",
-          children: "Security Exploit Bounty Program"
-        }), (0, qE.jsx)("p", {
-          children: "We have a program for reporting security exploits. Find an important security flaw in Bloxd? Report it through the process below. Please include steps to reproduce the exploit, including any relevant code if the exploit requires it. You will receive the reward if we verify and fix the exploit."
-        }), (0, qE.jsx)("h3", {
-          children: "1. How to Report"
-        }), (0, qE.jsxs)("p", {
-          children: ["Please follow the instructions on", " ", (0, qE.jsx)("a", {
-            href: "https://forms.gle/wUL8WiH3LbGiJBzF7",
-            target: "_blank",
-            rel: "noreferrer",
-            children: "this form"
-          }), " ", "to report the exploit."]
-        }), (0, qE.jsx)("h3", {
-          children: "2. Frequently Asked Questions"
-        }), (0, qE.jsx)("p", {
-          children: (0, qE.jsx)("b", {
-            children: "Q: When can I expect a response?"
-          })
-        }), (0, qE.jsx)("p", {
-          children: "A: If you've left any contact details, you will typically receive a response within two to four weeks, but we will try to respond as soon as possible."
-        }), (0, qE.jsx)("p", {
-          children: (0, qE.jsx)("b", {
-            children: "Q: Can I remain anonymous?"
-          })
-        }), (0, qE.jsx)("p", {
-          children: "A: Yes, but we will be unable to contact you for rewards if you do not leave any contact details."
-        }), (0, qE.jsx)("p", {
-          children: (0, qE.jsx)("b", {
-            children: "Q: What if multiple people report the same exploit, complete with repro steps?"
-          })
-        }), (0, qE.jsx)("p", {
-          children: "A: Typically, only the first reporter will receive the reward."
-        }), (0, qE.jsx)("p", {
-          children: (0, qE.jsx)("b", {
-            children: "Q: What is out of scope?"
-          })
-        }), (0, qE.jsxs)("p", {
-          children: ["A:", (0, qE.jsxs)("ul", {
-            children: [(0, qE.jsx)("li", {
-              children: "Social engineering / phishing"
-            }), (0, qE.jsx)("li", {
-              children: "DDoS attacks. If an attack requires a large number of computers to hit our servers with packets, it is out of scope. However, if a single computer/script can execute the attack, it is in scope of this programme."
-            }), (0, qE.jsx)("li", {
-              children: "Use of stolen credentials"
-            }), (0, qE.jsx)("li", {
-              children: "Data that is already public or user-supplied (e.g. usernames, chat, etc)"
-            }), (0, qE.jsx)("li", {
-              children: "Non-security related bugs - please report in #report-a-bug in our discord"
-            })]
-          })]
-        }), (0, qE.jsx)("p", {
-          children: (0, qE.jsx)("b", {
-            children: "Q: I'm banned in Bloxd, am I still eligible to submit exploits through this program?"
-          })
-        }), (0, qE.jsx)("p", {
-          children: "A: Yes, as long as you follow the rules laid out with respect to the exploit you are reporting. I.e. don't abuse or share the exploit, etc."
-        })]
-      })
+    function ck() {
+      return Date.now() - performance.now()
+    }
+    class xk {
+      constructor() {
+        this.rafs = 0, this.held = 0, this.heldAtRaf = -1, this.heldRunStartMs = 0, this.startMs = performance.now(), this.startClockOffsetMs = ck(), this.focused = !0, this.blurred = !1, this.resumed = !1, this.viewChanges = [], this.viewObserver = null, this.viewSentinel = null, this.embedded = (0, hk.f)(), this.webView = "undefined" !== typeof navigator && (0, Qk.f)(navigator.userAgent), this.timers = 0, this.lastTimerMs = this.startMs, this.longestTimerGapMs = 0, this.heartbeat = null, this.watching = !1, this.onView = kk => {
+          for (const mk of kk) this.viewChanges.push([mk.time, mk.isIntersecting]);
+          this.viewChanges.length > 8 && this.viewChanges.splice(0, this.viewChanges.length - 8)
+        }, this.onHeartbeat = () => {
+          const kk = performance.now();
+          this.timers++, this.longestTimerGapMs = Math.max(this.longestTimerGapMs, kk - this.lastTimerMs), this.lastTimerMs = kk
+        }, this.onBlur = () => {
+          this.focused = !1, this.blurred = !0
+        }, this.onFocus = () => {
+          this.focused = !0
+        }, this.onLifecycle = () => {
+          this.resumed = !0
+        }
+      }
+      watch() {
+        if (!this.watching && (this.watching = !0, this.focused = document.hasFocus(), window.addEventListener("blur", this.onBlur), window.addEventListener("focus", this.onFocus), document.addEventListener("freeze", this.onLifecycle), document.addEventListener("resume", this.onLifecycle), "undefined" !== typeof IntersectionObserver)) {
+          const kk = document.createElement("div");
+          kk.style.cssText = "position:fixed;inset:0;visibility:hidden;pointer-events:none;z-index:-1", kk.setAttribute("aria-hidden", "true"), document.documentElement.appendChild(kk), this.viewSentinel = kk, this.viewObserver = new IntersectionObserver(this.onView), this.viewObserver.observe(kk)
+        }
+      }
+      animationFrame() {
+        this.rafs++
+      }
+      paced() {
+        (0 === this.held || this.heldAtRaf < this.rafs - 1) && (this.heldRunStartMs = 1 === this.rafs ? this.startMs : performance.now()), this.held++, this.heldAtRaf = this.rafs
+      }
+      words(kk, mk) {
+        let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          Qk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const hk = kk ? this.rafs - 1 : this.rafs;
+        return function(kk) {
+          let mk = 0 === kk.rafs ? "raf:none" : "raf:some";
+          return mk += kk.longestTimerGapMs > 2e3 ? " timers:stopped" : " timers:ran", kk.held > 0 && (mk += " pace:held"), kk.heldRunMs > 1e4 && (mk += " pace:stalled"), kk.blurred && (mk += " blur"), kk.resumed && (mk += " resumed"), kk.embedded && (mk += " embedded"), kk.offscreen && (mk += " offscreen"), kk.clockGainMs > 2e3 && (mk += " clockjump"), kk.webView && (mk += " wv"), kk.linkRead && (mk += " links:read"), kk.joinEarly && (mk += " join:early"), mk
+        }({
+          clockGainMs: ck() - this.startClockOffsetMs,
+          rafs: hk,
+          longestTimerGapMs: this.seenTimers(mk).longestGapMs,
+          held: this.held,
+          heldRunMs: this.held > 0 && this.heldAtRaf === hk ? performance.now() - this.heldRunStartMs : 0,
+          blurred: this.blurred,
+          resumed: this.resumed,
+          embedded: this.embedded,
+          offscreen: this.offscreenIn(mk),
+          webView: this.webView,
+          linkRead: Gk >= this.startMs && Gk <= mk,
+          joinEarly: Qk
+        })
+      }
+      seenTimers(kk) {
+        return {
+          timers: this.timers,
+          longestGapMs: Math.max(this.longestTimerGapMs, kk - this.lastTimerMs)
+        }
+      }
+      seen(kk) {
+        return {
+          spanMs: Math.max(kk - this.startMs, 0),
+          rafs: this.rafs,
+          ...this.seenTimers(kk)
+        }
+      }
+      restart(kk) {
+        this.watch(), this.rafs = 0, this.timers = 0, this.lastTimerMs = kk, this.longestTimerGapMs = 0, this.heartbeat ??= setInterval(this.onHeartbeat, 250), this.held = 0, this.heldAtRaf = -1, this.startMs = kk, this.startClockOffsetMs = ck(), this.blurred = !this.focused, this.resumed = !1
+      }
+      pause() {
+        null !== this.heartbeat && (clearInterval(this.heartbeat), this.heartbeat = null)
+      }
+      stop() {
+        var kk, mk;
+        this.pause(), this.watching && (this.watching = !1, window.removeEventListener("blur", this.onBlur), window.removeEventListener("focus", this.onFocus), document.removeEventListener("freeze", this.onLifecycle), document.removeEventListener("resume", this.onLifecycle), null === (kk = this.viewObserver) || void 0 === kk || kk.disconnect(), this.viewObserver = null, null === (mk = this.viewSentinel) || void 0 === mk || mk.remove(), this.viewSentinel = null, this.viewChanges.length = 0)
+      }
+      offscreenIn(kk) {
+        let mk = !0;
+        for (const [Gk, Qk] of this.viewChanges)
+          if (Gk <= this.startMs + 1e3) mk = Qk;
+          else if (Gk <= kk - 1e3 && !Qk) return !0;
+        return !mk
+      }
+    }
+  },
+  44192: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => hk,
+      d: () => ck
+    });
+    let Qk = Number.NEGATIVE_INFINITY;
+
+    function hk() {
+      Qk = performance.now()
     }
 
-    function LE() {
-      const {
-        t: EE
-      } = (0, uE.F)(), [mE, XE] = (0, OE.useState)("partnersAndCredits"), LE = {
-        partnersAndCredits: {
-          title: pE.featureFlags.usePartnerLinks ? EE("homePage:partnersAndCredits") : EE("homePage:credits"),
-          content: (0, qE.jsxs)(qE.Fragment, {
-            children: [(0, qE.jsx)("div", {
-              className: "BloxdInformationHeader FullyFancyText",
-              children: pE.featureFlags.usePartnerLinks ? EE("homePage:partnersAndCredits") : EE("homePage:credits")
-            }), pE.featureFlags.usePartnerLinks && "\n\t\t\t\t\tPartners:\n\n\t\t\t\t\tcrazygames.com - https://www.crazygames.com/c/io\n\t\t\t\t\tnow.gg - https://now.gg/\n\t\t\t\t\tminijuegos.com - https://www.minijuegos.com/\n\t\t\t\t\tkevin.games - https://kevin.games/\n\t\t\t\t\tsilvergames.com - https://www.silvergames.com/\n\t\t\t\t\tplay123.com - https://play123.com/\n\n\t\t\t\t\t", "\n\t\t\t\t\t\tCool sites:\n\n\t\t\t\t\t\tBloxd Youtube Videos - https://www.youtube.com/ (duh)\n\n\t\t\t\t\t", '\n\t\t\t\t\tCredits:\n\n\t\t\t\t\tMusic:\n\t\t\t\t\tSignificant amount of music by Adigold on envato elements. Titles by Adigold:\n\t\t\t\t\tA Place to be Free\n\t\t\t\t\tButterfly Effect\n\t\t\t\t\tDreamless Sleep\n\t\t\t\t\tFrozen Pulse\n\t\t\t\t\tFrozen Skies\n\t\t\t\t\tHealing Thoughts\n\t\t\t\t\tHere Forever\n\t\t\t\t\tJust a Little Hope\n\t\t\t\t\tJust Like Heaven\n\t\t\t\t\tMemories Remain\n\t\t\t\t\tPlace to be\n\t\t\t\t\tThe Riverside\n\t\t\t\t\tThe Wonder\n\t\t\t\t\tVetrar\n\t\t\t\t\tFurther titles:\n\t\t\t\t\thighway-1-retro-gaming-version: Accessible on lonepeakmusic\'s bandcamp\n\t\t\t\t\theroic-demise-updated-version: Accessible on opengameart\n\t\t\t\t\thappy-arcade-tune: Accessible on opengameart\n\t\t\t\t\ttown-theme-rpg: Accessible on opengameart\n\t\t\t\t\t5-chiptunes-action: Accessible on opengameart\n\t\t\t\t\tslow-motion: Accessible on bensound - royalty free music section\n\t\t\t\t\tI Have Often Told You Stories (guitar instrumental) by Ivan Chew (c) copyright 2013 Licensed under a Creative Commons Attribution (3.0) license. Accessible on ccmixter under "ramblinglibrarian"\n\t\t\t\t\tReverie (small theme) by _ghost (c) copyright 2010 Licensed under a Creative Commons Attribution (3.0) license. Ft: Pitx. Accessible on ccmixter under "_ghost"\n\t\t\t\t\tSilence Await by Analog By Nature (c) copyright 2008 Licensed under a Creative Commons Attribution (3.0) license. Ft: oldDog. Accessible on ccmixter under "cdk"\n\t\t\t\t\tEthereal Space by Snowflake (c) copyright 2011 Licensed under a Creative Commons Attribution (3.0) license. Ft: Zep Hurme. Accessible on ccmixter under "snowflake"\n\t\t\t\t\tbuild-up-scenes-battle-ship: By Hot_Dope. Accessible on pixabay\n\t\t\t\t\tRaise The Sails: By SergePavkinMusic. Accessible on pixabay\n\t\t\t\t\tThe Epic Adventure: By The_Mountain. Accessible on pixabay\n\t\t\t\t\tCorsairs: By StudioKolomna. Accessible on uppbeat\n\t\t\t\t\tI am the Sea - Epic Pirate Battle Music. Supported by #TheROOMnoCopyRMusic\n\t\t\t\t\tPirates by Mojo Productions\n\t\t\t\t\tSneaky Jazz by Mojo Productions\n\t\t\t\t\tThe Sneaky by Mojo Productions\n\t\t\t\t\tThe Sneaky Jazz by Mojo Productions\n\t\t\t\t\tSpooky Scary Skeletons - 3mp1r3 Orchestral Cover (Instrumental): By 3MP-The-Rook (c) copyright 2021 Licensed under a Creative Commons Attribution (3.0) license. Accessible on newgrounds\n\n\n\t\t\t\t\tSkybox:\n\t\t\t\t\tspace-skyboxes-0. By StumpyStrust. Accessible on opengameart\n\t\t\t\t\tinterstellar-skybox. By Jockum Skoglund (hipshot). Accessible on opengameart\n\t\t\t\t\tgloomy-skybox. By Spiney. Accessible on opengameart\n\n\n\t\t\t\t\tMap builds:\n\t\t\t\t\tjar9 - Medieval Castle\n\t\t\t\t\tjar9 - Iron Man\'s Mansion\n\t\t\t\t\tjar9 - Hawaiian pineapple resort\n\t\t\t\t\tNot_Tred - Pyrage and The Century\n\t\t\t\t\tBubblesAndSuch - Hide and Seek Office map\n\t\t\t\t\tWeark - Dinosaur Murder Mystery map\n\t\t\t\t\tMavers - Jungle Theme Skywars map\n\t\t\t\t\tPigiama-Party-Crew - Skywars Castle map\n\t\t\t\t\tPigiama-Party-Crew - Skywars frozen map\n\t\t\t\t\tPartyFinger - Skywars Mushroom map\n\t\t\t\t\tSadClown - Skywars Simple Lego map\n\t\t\t\t\tP2H - Hide and Seek Western map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Double Trouble pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Stowaway Seas pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Woesome Waters pirates map (made for bloxd)\n\t\t\t\t\tLadyHaley - Capture the Flag\n\n\n\t\t\t\t\tHome Screen Builds:\n\t\t\t\t\taxchitectmc (arch): valley town\n\t\t\t\t\tbush_man_ (B0ZO): Reactor Island / Elver\n\t\t\t\t\titz_parkour_queen (!Kat)\n\t\t\t\t\tthe_ccccc_83959 (the_ccccc)\n\t\t\t\t\tsnapshot0378 (AspectOfEntity)\n\t\t\t\t\tbanshee_61108 (Banshee)\n\t\t\t\t\tcreativeartisan856888 (L16_F51620)\n\t\t\t\t\tblazingcharlie (BlazingCharlie)\n\t\t\t\t\tkentaki65501 (\ud835\ude10\ud835\ude15\ud835\ude10\ud835\ude1b\ud835\ude10\ud835\ude08\ud835\ude13"\ud835\ude12")\n\n\n\t\t\t\t\tCharacter model:\n\t\t\t\t\tkenney bundle accessible on itch\n\n\n\t\t\t\t\tTextures:\n\t\t\t\t\tDronyazka\n\t\t\t\t\t1qayesy\n\t\t\t\t\tBlocd\n\t\t\t\t\tJanuaryBoy\n\t\t\t\t\tvinivieira\n\t\t\t\t\thttps://doughnutdev.itch.io/\n\t\t\t\t\tDigs - digs-simple-pack\n\t\t\t\t\thttps://dafluffypotato.itch.io/pixel-country-flags\n\n\n\t\t\t\t\tPet Paintings:\n\t\t\t\t\tJanuaryBoy\n\n\n\t\t\t\t\tSounds:\n\t\t\t\t\tgamemasteraudio\n\t\t\t\t\tSn0wShepherd - snowsong-total-sound-and-music-resource-pack\n\t\t\t\t\tFrawzy - enhanced-audio pack - accessible on curseforge\n\t\t\t\t\tOreCruncher (and sub contributors) - accessible on github via the OreCruncher/DynamicSurroundings repo\n\t\t\t\t\tWistanSound - pig, cow & sheep sounds pack\n\t\t\t\t\tKenney - rpg-audio pack - accessible on kenney.nl\n\n\n\t\t\t\t\tTranslations:\n\t\t\t\t\tArabic: GoldWaterMelon, MemeYou, faresaliahmed1234, Bloxd Builder, Toast123, Exinvity, Bruhbro, Coffee\n\t\t\t\t\tGerman: random, 1qayesy, LordDarknessYT, BRELJIS, Black_White, FJGaming, Tabby bee, Cougaran, SUPERJERRY, DigitalDragon\n\t\t\t\t\tSpanish: locomoco330, perky.11, mash_the_idiot, kilmepls, cisaa, Patata, MrT3, Sameiflovi, Monty Mole, MisterCasino\n\t\t\t\t\tFrench: .frenchgamer., ImBoop, Bloxd Builder, Elforeve, JaClol, lews123, LeVraiZouzou, Kontroleuh, kilmepls, _LightningStrike_, the_ccccc, ga\xeb, M.K, BearsBoi\n\t\t\t\t\tHindi: F22 Raptor, ObiloxYT, MucknDuck, SHUSH XD, __DUCK__\n\t\t\t\t\tIndonesian: zash, bool bola, kevin143, fedortam, Image\'s_MxD, THESECONDONE, Mozzy\n\t\t\t\t\tItalian: Star_mario, NAME VIOLTION4, Trespasser, Gabriel, Cougaran\n\t\t\t\t\tJapanese: tomoru1741, httpsnet, namu_namu, aaa_second, another_sky, pockymouse, Interactive\n\t\t\t\t\tDutch: brickswizard, Ryobagyatt-bloxd, MONKE, Thijssiee, Zethal_\n\t\t\t\t\tPortuguese: Da59Gigas, kilmepls, coding.cannoli\n\t\t\t\t\tPortuguese (Brazil): vinivieira, Muffinscott, pompom, kilmepls, noselastic, icyrlq, tokachiri\n\t\t\t\t\tRussian: Ryno2024, FOG_Batman17_WM, Bush, imlaggingbad, NahBro, Riddle, timofeycacti\n\t\t\t\t\tTamil: heheboi420, Tridentify\n\t\t\t\t\tTurkish: 1qayesy, iharqv, FOG_Batman17_WM, aryosta\n\t\t\t\t\tVietnamese: andye_da_Grass, that_asian_guy, ckn, Bready, Appa\n\t\t\t\t\tChinese (Simplified): AQLI, KHROTU, G2Lighter, Always yxZ, Baklava, Ender_, \u03c4Sean\ud83c\udde8\ud83c\uddf3\u03c4, ACreativeGoddess\n\t\t\t\t\tChinese (Traditional): AQLI, hkxd123, Jas_Mine_, Axolotl_Fox, happygamer, immortal, Idolized, Huh?\n\t\t\t\t\tUkrainian: xnutella, Ryno2024, shadow cat, Riddle\n\t\t\t\t\tPolish: PKcomander, ashxlek, tokachiri, LSVJ, 3ndii1337\n\t\t\t\t\tKorean: bobuk, Interactive\n\n\n\t\t\t\t\tMisc:\n\t\t\t\t\tMonogram font - https://datagoblin.itch.io/monogram\n\t\t\t\t\tTreasure Chests - DanSevenStar.xyz - treasure-chest-pixel-art-animation - accessible on opengameart\n\t\t\t\t\tTouch scroll icon created by Those Icons - accessible on Flaticon in the free-icons category under the "scroll" name\n\t\t\t\t\tThis product makes use of GeoLite2 data created by MaxMind, available from https://www.maxmind.com\n\t\t\t\t\t']
-          })
-        },
-        bloxdIngameRules: {
-          title: EE("homePage:bloxdIngameRules"),
-          content: (0, qE.jsxs)(qE.Fragment, {
-            children: [(0, qE.jsx)("div", {
-              className: "BloxdInformationHeader FullyFancyText",
-              children: EE("homePage:bloxdIngameRules")
-            }), "\n\t\t\t\t\t1. Be respectful of others.\n\n\t\t\t\t\t2. Don't harass or bully other players.\n\n\t\t\t\t\t3. Discriminatory jokes and hate speech (attacks on an individual or group based on their race, ethnicity, national origin, sex, gender, sexual orientation, religious affiliation, or disabilities) is not allowed.\n\n\t\t\t\t\t4. Cursing is not allowed, avoiding the swear filter is not allowed.\n\n\t\t\t\t\t5. Spamming is not allowed in any form.\n\n\t\t\t\t\t6. Don't post links.\n\n\t\t\t\t\t7. Don't do anything NSFW related or sexually suggestive.\n\n\t\t\t\t\t8. Online dating is not allowed.\n\n\t\t\t\t\t9. Don't use any offensive/inappropriate names.\n\n\t\t\t\t\t10. Don't impersonate staff or developers. This can include players if the player is clearly trying to impersonate you.\n\n\t\t\t\t\t11. No Hacking/Cheating/Autoclicking. Some clicking techniques such as drag clicking can be detected as autoclicking. Be careful using these techniques, if you are banned for autoclicking, you will not be unbanned.\n\n\t\t\t\t\t12. Creating, sharing, or using bloxd userscripts, extensions or other modifications is not allowed.\n\n\t\t\t\t\t13. Don't create boards/signs with inappropriate text.\n\n\t\t\t\t\t14. Don't create worlds lobbies for inappropriate purposes.\n\n\t\t\t\t\t15. Don't evade mutes or bans using alt accounts. Doing so will result in more action against your main account.\n\n\t\t\t\t\t16. Don't exploit duplication bugs. If you discover a serverside way to duplicate items, e.g.: the duped items stay when you leave and rejoin, then please carefully follow all the instructions in our Security Exploit Bounty Program.\n\n\t\t\t\t\t17. Don't trade ingame items for gift purchases (e.g. HyperRank).\n\t\t\t\t\t\n\t\t\t\t\t18. Advocating for or encouraging any of the above rule breaking is not allowed.\n\t\t\t\t"]
-          })
-        },
-        privacyPolicy: {
-          title: EE("homePage:privacyPolicy"),
-          content: (0, qE.jsx)(OE.Suspense, {
-            fallback: null,
-            children: (0, qE.jsx)(CE, {})
-          })
-        },
-        termsOfService: {
-          title: EE("homePage:termsOfService"),
-          content: (0, qE.jsx)(OE.Suspense, {
-            fallback: null,
-            children: (0, qE.jsx)(IE, {})
-          })
-        },
-        securityExploitBounties: {
-          title: EE("homePage:securityExploitBounties"),
-          content: (0, qE.jsx)(cE, {})
-        }
-      };
-      return (0, qE.jsxs)("div", {
-        className: "BloxdInformation",
-        children: [(0, qE.jsxs)("div", {
-          className: "BloxdInformationSectionList",
-          children: [Object.keys(LE).map((uE => (0, qE.jsx)(lE.V, {
-            active: mE === uE,
-            onClick: () => {
-              XE(uE)
-            },
-            children: EE(LE[uE].title)
-          }, uE))), pE.featureFlags.usePartnerLinks && (0, qE.jsx)(qE.Fragment, {
-            children: (0, qE.jsxs)(lE.V, {
-              onClick: () => {
-                window.open("https://www.crazygames.com/c/io")
-              },
-              children: [(0, qE.jsx)(DE.d, {
-                name: "arrow-up-right-from-square"
-              }), " Crazy Games"]
-            })
-          })]
-        }), (0, qE.jsx)("div", {
-          className: "BloxdInformationContentWrapper",
-          children: LE[mE].content
-        }), (0, qE.jsxs)("div", {
-          className: "BloxdInformationText",
-          children: ["SiteUsed: ", UE.siteUsed, " | SubSiteUsed: ", UE.subsiteUsed]
-        })]
-      })
+    function ck(kk, mk) {
+      return mk - Qk <= kk
+    }
+  },
+  44162: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => Qk
+    });
+    const Qk = {
+      stop: () => Qk,
+      fade: () => Qk,
+      rate: () => Qk,
+      getVolume: () => 0,
+      getRelativeVolume: () => 0,
+      setRelativeVolume: () => Qk,
+      setPannerAttr: () => Qk,
+      setPosition: () => Qk,
+      setMuffle: () => Qk
+    }
+  },
+  44199: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => Zk,
+      g: () => dk,
+      k: () => Jk
+    });
+    var Qk = Gk(7791),
+      hk = Gk(4210),
+      ck = Gk(7637);
+    let xk = !1,
+      Hk = !1;
+
+    function Jk(kk) {
+      xk = !0;
+      try {
+        kk()
+      } finally {
+        xk = !1
+      }
+    }
+
+    function dk(kk, mk) {
+      if (xk) return !1;
+      switch (kk) {
+        case Qk.T.MouseDown:
+        case Qk.T.MouseUp:
+        case Qk.T.TouchStart:
+        case Qk.T.TouchEnd:
+        case Qk.T.TouchCancel:
+        case Qk.T.TouchButton:
+          return !0;
+        case Qk.T.KeyDown:
+        case Qk.T.KeyUp:
+          return 0 === (mk & hk.g.Repeat) && !(0, ck.f)(document.activeElement);
+        default:
+          return !1
+      }
+    }
+
+    function Zk(kk) {
+      Hk || (Hk = !0, queueMicrotask((() => {
+        Hk = !1, kk()
+      })))
+    }
+  },
+  44298: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => Qk
+    });
+    const Qk = 2e3
+  },
+  44306: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => xk,
+      e: () => ck,
+      h: () => hk
+    });
+    let Qk = null;
+
+    function hk(kk) {
+      Qk = kk
+    }
+
+    function ck(kk) {
+      Qk === kk && (Qk = null)
+    }
+
+    function xk() {
+      var kk;
+      null === (kk = Qk) || void 0 === kk || kk()
+    }
+  },
+  44174: (kk, mk, Gk) => {
+    function Qk(kk, mk) {
+      if (!Object.prototype.hasOwnProperty.call(kk, mk)) throw new TypeError("attempted to use private field on non-instance");
+      return kk
+    }
+    Gk.d(mk, {
+      d: () => Qk
+    })
+  },
+  44176: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => hk
+    });
+    var Qk = 0;
+
+    function hk(kk) {
+      return "__private_" + Qk++ + "_" + kk
     }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

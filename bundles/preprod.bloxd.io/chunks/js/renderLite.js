@@ -1,88 +1,88 @@
 export const id = 66;
 export const ids = [66];
 export const modules = {
-  54777: (EE, mE, XE) => {
-    XE.d(mE, {
-      startRenderLite: () => VE
+  55346: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      startRenderLite: () => zk
     });
-    var uE = XE(3369),
-      OE = XE(2501),
-      pE = XE(5918),
-      lE = XE(817),
-      UE = XE(7849),
-      DE = XE(43906),
-      qE = XE(7843),
-      CE = XE(41268),
-      IE = XE(41428),
-      cE = XE(41371),
-      LE = XE(43797),
-      ME = XE(1726);
-    var eE = XE(6978),
-      AE = XE(38550);
-    const PE = new Map([
+    var Qk = Gk(3358),
+      hk = Gk(2418),
+      ck = Gk(5900),
+      xk = Gk(799),
+      Hk = Gk(7791),
+      Jk = Gk(44352),
+      dk = Gk(7786),
+      Zk = Gk(41625),
+      jk = Gk(41787),
+      Mk = Gk(41721),
+      nk = Gk(44224),
+      ek = Gk(1612);
+    var Xk = Gk(6911),
+      Uk = Gk(55351);
+    const gk = new Map([
       ["r", " retry"],
       ["f", " fallback"]
     ]);
-    class oE {
-      constructor(EE) {
-        this.label = void 0, this.noted = void 0, this.lines = 0, this.atMs = -1 / 0, this.label = EE
+    class lk {
+      constructor(kk) {
+        this.label = void 0, this.noted = void 0, this.lines = 0, this.atMs = -1 / 0, this.label = kk
       }
-      line(EE, mE) {
-        const XE = this.lines < 10 ? 6e4 : 6e5;
-        return void 0 === EE || EE === this.noted || mE - this.atMs < XE ? null : (this.noted = EE, this.lines++, this.atMs = mE, `${this.label}: ${EE}`)
+      line(kk, mk) {
+        const Gk = this.lines < 10 ? 6e4 : 6e5;
+        return void 0 === kk || kk === this.noted || mk - this.atMs < Gk ? null : (this.noted = kk, this.lines++, this.atMs = mk, `${this.label}: ${kk}`)
       }
     }
-    class JE {
+    class pk {
       constructor() {
-        this.failuresLogged = 0, this.linkLinesLogged = 0, this.heldLogged = !1, this.links = new oE("gl links"), this.programUse = new oE("gl programs")
+        this.failuresLogged = 0, this.linkLinesLogged = 0, this.heldLogged = !1, this.links = new lk("gl links"), this.programUse = new lk("gl programs")
       }
-      linkLines(EE) {
-        if (!EE) return [];
-        const [mE, ...XE] = EE.split("\n"), uE = Number(mE), OE = uE - this.linkLinesLogged, pE = XE.slice(Math.max(0, -OE));
-        return this.linkLinesLogged = uE + XE.length, OE > 0 ? [`gl link lines: ${OE} not logged`, ...pE] : pE
+      linkLines(kk) {
+        if (!kk) return [];
+        const [mk, ...Gk] = kk.split("\n"), Qk = Number(mk), hk = Qk - this.linkLinesLogged, ck = Gk.slice(Math.max(0, -hk));
+        return this.linkLinesLogged = Qk + Gk.length, hk > 0 ? [`gl link lines: ${hk} not logged`, ...ck] : ck
       }
-      failures(EE) {
-        const mE = EE ? EE.split(" ") : [],
-          XE = mE.slice(this.failuresLogged).map((EE => {
-            var mE;
-            const [XE, uE] = EE.split(":"), OE = null !== (mE = PE.get(XE.slice(-1))) && void 0 !== mE ? mE : "";
-            return `gl link failed: program row ${parseInt(XE)}${OE}, read ${uE} ms after issue`
+      failures(kk) {
+        const mk = kk ? kk.split(" ") : [],
+          Gk = mk.slice(this.failuresLogged).map((kk => {
+            var mk;
+            const [Gk, Qk] = kk.split(":"), hk = null !== (mk = gk.get(Gk.slice(-1))) && void 0 !== mk ? mk : "";
+            return `gl link failed: program row ${parseInt(Gk)}${hk}, read ${Qk} ms after issue`
           }));
-        return this.failuresLogged = mE.length, XE
+        return this.failuresLogged = mk.length, Gk
       }
-      heldAtBackstop(EE) {
-        return this.heldLogged || void 0 === EE ? null : (this.heldLogged = !0, `first view by the backstop, draws held for programs ${EE}`)
+      heldAtBackstop(kk) {
+        return this.heldLogged || void 0 === kk ? null : (this.heldLogged = !0, `first view by the backstop, draws held for programs ${kk}`)
       }
-      summaryLines(EE, mE, XE, uE) {
-        const OE = this.links.line(EE, XE);
-        return [OE && `${OE}; tab ${(0,AE.f)(uE)}`, this.programUse.line(mE, XE)].filter((EE => null !== EE))
+      summaryLines(kk, mk, Gk, Qk) {
+        const hk = this.links.line(kk, Gk);
+        return [hk && `${hk}; tab ${(0,Uk.f)(Qk)}`, this.programUse.line(mk, Gk)].filter((kk => null !== kk))
       }
     }
-    var TE = XE(7634),
-      yE = XE(12701);
-    class bE {
+    var qk = Gk(7581),
+      Ck = Gk(12923);
+    class Rk {
       constructor() {
         this.lastEndMs = -1, this.afterVisibility = !1
       }
       restart() {
         this.lastEndMs = -1, this.afterVisibility = !1
       }
-      visibilityChanged(EE) {
-        this.lastEndMs = -1, this.afterVisibility = EE
+      visibilityChanged(kk) {
+        this.lastEndMs = -1, this.afterVisibility = kk
       }
-      frame(EE) {
-        if (EE.nested) return "nested";
-        const mE = this.lastEndMs >= 0 ? EE.enteredMs - this.lastEndMs : this.afterVisibility ? "visibility" : "first";
-        return this.lastEndMs = EE.coreEndMs, this.afterVisibility = !1, mE
+      frame(kk) {
+        if (kk.nested) return "nested";
+        const mk = this.lastEndMs >= 0 ? kk.enteredMs - this.lastEndMs : this.afterVisibility ? "visibility" : "first";
+        return this.lastEndMs = kk.coreEndMs, this.afterVisibility = !1, mk
       }
     }
 
-    function HE(EE, mE) {
-      return "first" === EE ? "the first frame" : "visibility" === EE ? "the first frame since the tab was hidden or shown" : "nested" === EE ? "inside another frame's call" : `${(0,yE.b)(EE)} ms since the last frame's call${mE>0?` (${mE} animation frames skipped)`:""}`
+    function Pk(kk, mk) {
+      return "first" === kk ? "the first frame" : "visibility" === kk ? "the first frame since the tab was hidden or shown" : "nested" === kk ? "inside another frame's call" : `${(0,Ck.c)(kk)} ms since the last frame's call${mk>0?` (${mk} animation frames skipped)`:""}`
     }
-    class hE {
-      constructor(EE, mE) {
-        this.max = EE, this.unlogged = mE, this.used = 0
+    class Lk {
+      constructor(kk, mk) {
+        this.max = kk, this.unlogged = mk, this.used = 0
       }
       restart() {
         this.used = 0
@@ -90,80 +90,80 @@ export const modules = {
       get left() {
         return this.used < this.max
       }
-      take(EE) {
-        return this.used++, this.used === this.max ? `${EE}; ${this.unlogged}` : EE
+      take(kk) {
+        return this.used++, this.used === this.max ? `${kk}; ${this.unlogged}` : kk
       }
     }
-    class jE {
+    class ik {
       constructor() {
-        this.firstMs = -1, this.gap = new bE, this.lines = new hE(30, "later slow frames off the view's lines unlogged"), this.hiddenAtFirstMs = 0, this.viewMs = -1, this.hiddenAtViewMs = 0, this.viewLines = new hE(60, "later slow frames in the view's window unlogged")
+        this.firstMs = -1, this.gap = new Rk, this.lines = new Lk(30, "later slow frames off the view's lines unlogged"), this.hiddenAtFirstMs = 0, this.viewMs = -1, this.hiddenAtViewMs = 0, this.viewLines = new Lk(60, "later slow frames in the view's window unlogged")
       }
       restart() {
         this.firstMs = -1, this.gap.restart(), this.lines.restart()
       }
-      viewed(EE, mE) {
-        this.viewMs < 0 && (this.viewMs = EE, this.hiddenAtViewMs = mE)
+      viewed(kk, mk) {
+        this.viewMs < 0 && (this.viewMs = kk, this.hiddenAtViewMs = mk)
       }
       visibilityChanged() {
         this.gap.visibilityChanged(this.firstMs >= 0)
       }
-      frame(EE, mE) {
-        this.firstMs < 0 && (this.firstMs = EE.enteredMs, this.hiddenAtFirstMs = mE.hiddenMs);
-        const XE = this.gap.frame(EE);
-        if (mE.hidden || EE.coreEndMs - EE.enteredMs < 100 && ("number" !== typeof XE || XE < 150)) return null;
-        const uE = this.viewMs >= 0 && EE.enteredMs >= this.viewMs ? EE.enteredMs - this.viewMs : null;
-        if (null !== uE && uE - (mE.hiddenMs - this.hiddenAtViewMs) <= 3e4) return this.viewLines.left ? this.viewLines.take(zE(EE, XE, uE)) : null;
-        return EE.enteredMs - this.firstMs - (mE.hiddenMs - this.hiddenAtFirstMs) > 6e4 || !this.lines.left ? null : this.lines.take(zE(EE, XE, uE))
+      frame(kk, mk) {
+        this.firstMs < 0 && (this.firstMs = kk.enteredMs, this.hiddenAtFirstMs = mk.hiddenMs);
+        const Gk = this.gap.frame(kk);
+        if (mk.hidden || kk.coreEndMs - kk.enteredMs < 100 && ("number" !== typeof Gk || Gk < 150)) return null;
+        const Qk = this.viewMs >= 0 && kk.enteredMs >= this.viewMs ? kk.enteredMs - this.viewMs : null;
+        if (null !== Qk && Qk - (mk.hiddenMs - this.hiddenAtViewMs) <= 3e4) return this.viewLines.left ? this.viewLines.take(Ik(kk, Gk, Qk)) : null;
+        return kk.enteredMs - this.firstMs - (mk.hiddenMs - this.hiddenAtFirstMs) > 6e4 || !this.lines.left ? null : this.lines.take(Ik(kk, Gk, Qk))
       }
     }
 
-    function zE(EE, mE) {
-      let XE = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const uE = EE.coreReturnedMs - EE.coreStartMs,
-        OE = EE.tickUs / 1e3,
-        pE = EE.renderUs / 1e3,
-        lE = null === XE ? "" : `, view +${Math.round(XE)}`;
-      return `slow frame +${Math.round(EE.enteredMs)} (${function(EE){switch(EE.caller){case"animationFrame":return EE.nested?"event's frame":"animation frame";case"socket":return"socket's frame";case"starved":return"starved page's frame";case"other":return"event's frame"}}(EE)}, ${EE.kind}${lE}): ${HE(mE,EE.skippedAnimationFrames)}; feeds ${(0,yE.b)(EE.coreStartMs-EE.enteredMs)} ms, core ${(0,yE.b)(uE)} ms (before ticks ${(0,yE.b)(Math.max(0,uE-OE-pE))}, ${EE.ticks} ticks ${(0,yE.b)(OE)}, render ${(0,yE.b)(pE)}), events ${(0,yE.b)(EE.coreEndMs-EE.coreReturnedMs)} ms; net ${(0,yE.b)(EE.netUs/1e3)} ms, kept ${EE.netKept} B, streak ${EE.netStreak}${EE.netAll?", read all":""}` + function(EE) {
-        if (0 === EE.renderUs) return "";
-        const mE = Math.max(0, EE.renderUs - EE.sendsUs - EE.prepUs - EE.drawUs - EE.emitUs);
-        return `; render split: sends ${(0,yE.b)(EE.sendsUs/1e3)}, prep ${(0,yE.b)(EE.prepUs/1e3)}, gl ${(0,yE.b)(EE.drawUs/1e3)}, emit ${(0,yE.b)(EE.emitUs/1e3)}, other ${(0,yE.b)(mE/1e3)}`
-      }(EE) + function(EE) {
-        if (0 === EE.eventsReadMs) return "";
-        const mE = 0 === EE.afterWalkMs ? EE.coreEndMs : EE.afterWalkMs,
-          XE = EE.eventsReadMs - EE.coreReturnedMs;
-        return `; events split: read ${(0,yE.b)(XE)}, walk ${(0,yE.b)(mE-EE.eventsReadMs)}, after ${(0,yE.b)(EE.coreEndMs-mE)}`
-      }(EE)
+    function Ik(kk, mk) {
+      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Qk = kk.coreReturnedMs - kk.coreStartMs,
+        hk = kk.tickUs / 1e3,
+        ck = kk.renderUs / 1e3,
+        xk = null === Gk ? "" : `, view +${Math.round(Gk)}`;
+      return `slow frame +${Math.round(kk.enteredMs)} (${function(kk){switch(kk.caller){case"animationFrame":return kk.nested?"event's frame":"animation frame";case"socket":return"socket's frame";case"starved":return"starved page's frame";case"other":return"event's frame"}}(kk)}, ${kk.kind}${xk}): ${Pk(mk,kk.skippedAnimationFrames)}; feeds ${(0,Ck.c)(kk.coreStartMs-kk.enteredMs)} ms, core ${(0,Ck.c)(Qk)} ms (before ticks ${(0,Ck.c)(Math.max(0,Qk-hk-ck))}, ${kk.ticks} ticks ${(0,Ck.c)(hk)}, render ${(0,Ck.c)(ck)}), events ${(0,Ck.c)(kk.coreEndMs-kk.coreReturnedMs)} ms; net ${(0,Ck.c)(kk.netUs/1e3)} ms, kept ${kk.netKept} B, streak ${kk.netStreak}${kk.netAll?", read all":""}` + function(kk) {
+        if (0 === kk.renderUs) return "";
+        const mk = Math.max(0, kk.renderUs - kk.sendsUs - kk.prepUs - kk.drawUs - kk.emitUs);
+        return `; render split: sends ${(0,Ck.c)(kk.sendsUs/1e3)}, prep ${(0,Ck.c)(kk.prepUs/1e3)}, gl ${(0,Ck.c)(kk.drawUs/1e3)}, emit ${(0,Ck.c)(kk.emitUs/1e3)}, other ${(0,Ck.c)(mk/1e3)}`
+      }(kk) + function(kk) {
+        if (0 === kk.eventsReadMs) return "";
+        const mk = 0 === kk.afterWalkMs ? kk.coreEndMs : kk.afterWalkMs,
+          Gk = kk.eventsReadMs - kk.coreReturnedMs;
+        return `; events split: read ${(0,Ck.c)(Gk)}, walk ${(0,Ck.c)(mk-kk.eventsReadMs)}, after ${(0,Ck.c)(kk.coreEndMs-mk)}`
+      }(kk)
     }
-    const QE = ["glCalls", "glBufferWrites", "glBufferBytes", "glTextureUploads", "glTextureBytes", "glPrograms"],
-      SE = 2 ** 31;
+    const Tk = ["glCalls", "glBufferWrites", "glBufferBytes", "glTextureUploads", "glTextureBytes", "glPrograms"],
+      vk = 2 ** 31;
 
-    function iE(EE, mE) {
-      const XE = {};
-      for (const uE of QE) {
-        if (void 0 === mE) {
-          XE[uE] = EE[uE];
+    function Sk(kk, mk) {
+      const Gk = {};
+      for (const Qk of Tk) {
+        if (void 0 === mk) {
+          Gk[Qk] = kk[Qk];
           continue
         }
-        const OE = EE[uE] - mE[uE] >>> 0;
-        if (OE >= SE) return null;
-        XE[uE] = OE
+        const hk = kk[Qk] - mk[Qk] >>> 0;
+        if (hk >= vk) return null;
+        Gk[Qk] = hk
       }
-      return XE
+      return Gk
     }
 
-    function sE(EE) {
-      return `${Math.round(EE/1024)} KB`
+    function uk(kk) {
+      return `${Math.round(kk/1024)} KB`
     }
 
-    function RE(EE) {
-      const mE = null === EE.draws ? "draws unread" : `${EE.draws} draws`;
-      if (null === EE.gl) return `${EE.kind} ${mE}, GL counts unread`;
-      const XE = EE.gl;
-      return 0 === XE.glCalls && null !== EE.draws && EE.draws > 0 ? `${EE.kind} ${mE}` : `${EE.kind} ${mE}, ${XE.glCalls} GL calls, ${XE.glBufferWrites} buffer writes ${sE(XE.glBufferBytes)}, ${XE.glTextureUploads} texture uploads ${sE(XE.glTextureBytes)}, ${XE.glPrograms} program switches`
+    function Dk(kk) {
+      const mk = null === kk.draws ? "draws unread" : `${kk.draws} draws`;
+      if (null === kk.gl) return `${kk.kind} ${mk}, GL counts unread`;
+      const Gk = kk.gl;
+      return 0 === Gk.glCalls && null !== kk.draws && kk.draws > 0 ? `${kk.kind} ${mk}` : `${kk.kind} ${mk}, ${Gk.glCalls} GL calls, ${Gk.glBufferWrites} buffer writes ${uk(Gk.glBufferBytes)}, ${Gk.glTextureUploads} texture uploads ${uk(Gk.glTextureBytes)}, ${Gk.glPrograms} program switches`
     }
-    class BE {
+    class ak {
       constructor() {
-        this.gap = new bE, this.framesSeen = !1, this.lines = 0, this.lastGl = null, this.lastGpuTimed = null, this.lastGpuUs = 0, this.before = []
+        this.gap = new Rk, this.framesSeen = !1, this.lines = 0, this.lastGl = null, this.lastGpuTimed = null, this.lastGpuUs = 0, this.before = []
       }
       restart() {
         this.gap.restart(), this.framesSeen = !1, this.lines = 0, this.lastGl = null, this.lastGpuTimed = null, this.before.length = 0
@@ -171,55 +171,55 @@ export const modules = {
       visibilityChanged() {
         this.gap.visibilityChanged(this.framesSeen)
       }
-      frame(EE, mE) {
-        const XE = this.work(EE),
-          uE = this.gap.frame(EE);
+      frame(kk, mk) {
+        const Gk = this.work(kk),
+          Qk = this.gap.frame(kk);
         this.framesSeen = !0;
-        let OE = null;
-        return ("number" === typeof uE && uE >= 1e3 || EE.coreEndMs - EE.enteredMs >= 1e3) && !mE.hidden && this.lines < 10 && (this.lines++, OE = function(EE, mE, XE, uE) {
-          const OE = HE(mE, EE.skippedAnimationFrames),
-            pE = 0 === XE.length ? "no frames before it seen" : XE.map(RE).join(" | ");
-          return `stalled frame +${Math.round(EE.enteredMs)} (${EE.kind}): ${OE}, call ${(0,yE.b)(EE.coreEndMs-EE.enteredMs)} ms; the ${XE.length} frames before, oldest first: ${pE}; itself: ${RE(uE)}; ${function(EE){let mE=0,XE=0;for(const uE of EE)mE+=uE.gpuTimed,XE+=uE.gpuUs;return 0===mE?"gpu timer read none back":`gpu timer read ${mE} back, mean ${(0,yE.b)(XE/mE/1e3)} ms`}([...XE,uE])}`
-        }(EE, uE, this.before, XE), 10 === this.lines && (OE += "; later stalled frames unlogged")), this.before.push(XE), this.before.length > 4 && this.before.shift(), OE
+        let hk = null;
+        return ("number" === typeof Qk && Qk >= 1e3 || kk.coreEndMs - kk.enteredMs >= 1e3) && !mk.hidden && this.lines < 10 && (this.lines++, hk = function(kk, mk, Gk, Qk) {
+          const hk = Pk(mk, kk.skippedAnimationFrames),
+            ck = 0 === Gk.length ? "no frames before it seen" : Gk.map(Dk).join(" | ");
+          return `stalled frame +${Math.round(kk.enteredMs)} (${kk.kind}): ${hk}, call ${(0,Ck.c)(kk.coreEndMs-kk.enteredMs)} ms; the ${Gk.length} frames before, oldest first: ${ck}; itself: ${Dk(Qk)}; ${function(kk){let mk=0,Gk=0;for(const Qk of kk)mk+=Qk.gpuTimed,Gk+=Qk.gpuUs;return 0===mk?"gpu timer read none back":`gpu timer read ${mk} back, mean ${(0,Ck.c)(Gk/mk/1e3)} ms`}([...Gk,Qk])}`
+        }(kk, Qk, this.before, Gk), 10 === this.lines && (hk += "; later stalled frames unlogged")), this.before.push(Gk), this.before.length > 4 && this.before.shift(), hk
       }
-      work(EE) {
-        const mE = null === EE.census ? null : iE(EE.census),
-          XE = null !== EE.census && null !== this.lastGl ? iE(EE.census, this.lastGl) : null,
-          uE = null === this.lastGpuTimed ? 0 : EE.gpuTimed - this.lastGpuTimed >>> 0,
-          OE = null === this.lastGpuTimed ? 0 : EE.gpuUs - this.lastGpuUs >>> 0,
-          pE = uE >= SE || OE >= SE ? {
+      work(kk) {
+        const mk = null === kk.census ? null : Sk(kk.census),
+          Gk = null !== kk.census && null !== this.lastGl ? Sk(kk.census, this.lastGl) : null,
+          Qk = null === this.lastGpuTimed ? 0 : kk.gpuTimed - this.lastGpuTimed >>> 0,
+          hk = null === this.lastGpuTimed ? 0 : kk.gpuUs - this.lastGpuUs >>> 0,
+          ck = Qk >= vk || hk >= vk ? {
             gpuTimed: 0,
             gpuUs: 0
           } : {
-            gpuTimed: uE,
-            gpuUs: OE
+            gpuTimed: Qk,
+            gpuUs: hk
           };
-        return this.lastGl = mE, this.lastGpuTimed = EE.gpuTimed, this.lastGpuUs = EE.gpuUs, {
-          kind: EE.kind,
-          draws: null === EE.census ? null : "drawn" === EE.kind ? (0, DE.e)(EE.census) : 0,
-          gl: XE,
-          ...pE
+        return this.lastGl = mk, this.lastGpuTimed = kk.gpuTimed, this.lastGpuUs = kk.gpuUs, {
+          kind: kk.kind,
+          draws: null === kk.census ? null : "drawn" === kk.kind ? (0, Jk.c)(kk.census) : 0,
+          gl: Gk,
+          ...ck
         }
       }
     }
-    class fE {
+    class wk {
       constructor() {
         this.frames = 0, this.drawn = 0, this.paced = 0, this.gapMaxMs = 0, this.longGaps = 0, this.renderUs = 0, this.renderUsMax = 0, this.lastDrawnMs = null
       }
-      frame(EE, mE, XE) {
-        if ("none" !== mE && (this.frames++, "paced" === mE && this.paced++, "drawn" === mE)) {
-          if (this.drawn++, this.renderUs += XE, this.renderUsMax = Math.max(this.renderUsMax, XE), null !== this.lastDrawnMs) {
-            const mE = EE - this.lastDrawnMs;
-            this.gapMaxMs = Math.max(this.gapMaxMs, mE), mE >= 50 && this.longGaps++
+      frame(kk, mk, Gk) {
+        if ("none" !== mk && (this.frames++, "paced" === mk && this.paced++, "drawn" === mk)) {
+          if (this.drawn++, this.renderUs += Gk, this.renderUsMax = Math.max(this.renderUsMax, Gk), null !== this.lastDrawnMs) {
+            const mk = kk - this.lastDrawnMs;
+            this.gapMaxMs = Math.max(this.gapMaxMs, mk), mk >= 50 && this.longGaps++
           }
-          this.lastDrawnMs = EE
+          this.lastDrawnMs = kk
         }
       }
       restart() {
         this.take(), this.lastDrawnMs = null
       }
       take() {
-        const EE = {
+        const kk = {
           frames: this.frames,
           drawn: this.drawn,
           paced: this.paced,
@@ -228,23 +228,23 @@ export const modules = {
           renderUs: this.renderUs,
           renderUsMax: this.renderUsMax
         };
-        return this.frames = 0, this.drawn = 0, this.paced = 0, this.gapMaxMs = 0, this.longGaps = 0, this.renderUs = 0, this.renderUsMax = 0, EE
+        return this.frames = 0, this.drawn = 0, this.paced = 0, this.gapMaxMs = 0, this.longGaps = 0, this.renderUs = 0, this.renderUsMax = 0, kk
       }
     }
 
-    function KE(EE) {
-      return (EE / 1048576).toFixed(1)
+    function Ek(kk) {
+      return (kk / 1048576).toFixed(1)
     }
 
-    function gE(EE, mE) {
-      const XE = EE / mE;
-      return XE >= 10 ? `${Math.round(XE)}` : XE.toFixed(1).replace(/\.0$/, "")
+    function Yk(kk, mk) {
+      const Gk = kk / mk;
+      return Gk >= 10 ? `${Math.round(Gk)}` : Gk.toFixed(1).replace(/\.0$/, "")
     }
 
-    function WE(EE, mE) {
-      return `${(EE/mE/1024).toFixed(1)} KiB`
+    function Ok(kk, mk) {
+      return `${(kk/mk/1024).toFixed(1)} KiB`
     }
-    const xE = [
+    const Kk = [
         ["glDraws", "draws"],
         ["glBufferBinds", "bindBuffer"],
         ["glRangeBinds", "bindBufferRange"],
@@ -255,265 +255,271 @@ export const modules = {
         ["glPrograms", "useProgram"],
         ["glTextureBinds", "texture binds"]
       ],
-      NE = 2 ** 31;
+      bk = 2 ** 31;
 
-    function FE(EE, mE) {
-      const XE = mE.windowMs / 1e3,
-        uE = [`${Math.round(XE)}s: ${EE.drawn} drawn (${(EE.drawn/XE).toFixed(1)}/s), ${EE.paced} paced, ${EE.frames-EE.drawn-EE.paced} skipped`, `gap max ${Math.round(EE.gapMaxMs)} ms, ${EE.longGaps} over 50 ms`, `render cpu ${EE.drawn?(EE.renderUs/EE.drawn/1e3).toFixed(2):"-"} ms mean, ${(EE.renderUsMax/1e3).toFixed(1)} max`];
-      null !== mE.gpu && uE.push(`gpu ${mE.gpu.timed?(mE.gpu.us/mE.gpu.timed/1e3).toFixed(2):"-"} ms mean of ${mE.gpu.timed} timed`);
-      const OE = mE.census;
-      uE.push(null === OE ? "draws none yet" : `draws ${(0,DE.e)(OE)} (terrain ${OE.terrainOpaque}+${OE.terrainTransparent}, pack ${OE.terrainPack}, meshes ${OE.regular+OE.thin+OE.line+OE.text} (${OE.text} text, ${OE.thin} thin, ${OE.line} line), sky ${OE.earthSky+OE.skyMeshes}, particles ${OE.particles})`), null !== OE && OE.ringCopiesMax > 0 && uE.push(`frame rings ${OE.ringCopiesMax} copies max, ${OE.ringBusyWrites} busy writes so far`);
-      const pE = null !== OE && null !== mE.censusBefore ? function(EE, mE, XE) {
-        const uE = XE => mE[XE] - EE[XE] >>> 0,
-          OE = uE("glCalls");
-        if (XE <= 0 || 0 === OE || OE >= NE) return null;
-        let pE = OE;
-        const lE = [];
-        for (const [UE, DE, qE] of xE) {
-          const EE = uE(UE),
-            mE = void 0 === qE ? 0 : uE(qE);
-          if (pE -= EE, pE < 0 || mE >= NE) return null;
-          lE.push(`${DE} ${gE(EE,XE)}${void 0===qE?"":` of ${WE(mE,XE)}`}`)
+    function tk(kk, mk) {
+      const Gk = mk.windowMs / 1e3,
+        Qk = [`${Math.round(Gk)}s: ${kk.drawn} drawn (${(kk.drawn/Gk).toFixed(1)}/s), ${kk.paced} paced, ${kk.frames-kk.drawn-kk.paced} skipped`, `gap max ${Math.round(kk.gapMaxMs)} ms, ${kk.longGaps} over 50 ms`, `render cpu ${kk.drawn?(kk.renderUs/kk.drawn/1e3).toFixed(2):"-"} ms mean, ${(kk.renderUsMax/1e3).toFixed(1)} max`];
+      null !== mk.gpu && Qk.push(`gpu ${mk.gpu.timed?(mk.gpu.us/mk.gpu.timed/1e3).toFixed(2):"-"} ms mean of ${mk.gpu.timed} timed`);
+      const hk = mk.census;
+      Qk.push(null === hk ? "draws none yet" : `draws ${(0,Jk.c)(hk)} (terrain ${hk.terrainOpaque}+${hk.terrainTransparent}, pack ${hk.terrainPack}, meshes ${hk.regular+hk.thin+hk.line+hk.text} (${hk.text} text, ${hk.thin} thin, ${hk.line} line), sky ${hk.earthSky+hk.skyMeshes}, particles ${hk.particles})`), null !== hk && hk.ringCopiesMax > 0 && Qk.push(`frame rings ${hk.ringCopiesMax} copies max, ${hk.ringBusyWrites} busy writes so far`);
+      const ck = null !== hk && null !== mk.censusBefore ? function(kk, mk, Gk) {
+        const Qk = Gk => mk[Gk] - kk[Gk] >>> 0,
+          hk = Qk("glCalls");
+        if (Gk <= 0 || 0 === hk || hk >= bk) return null;
+        let ck = hk;
+        const xk = [];
+        for (const [Hk, Jk, dk] of Kk) {
+          const kk = Qk(Hk),
+            mk = void 0 === dk ? 0 : Qk(dk);
+          if (ck -= kk, ck < 0 || mk >= bk) return null;
+          xk.push(`${Jk} ${Yk(kk,Gk)}${void 0===dk?"":` of ${Ok(mk,Gk)}`}`)
         }
-        return `gl calls ${gE(OE,XE)} a drawn frame (${lE.join(", ")}, other ${gE(pE,XE)})`
-      }(mE.censusBefore, OE, EE.drawn) : null;
-      null !== pE && uE.push(pE);
-      const lE = null === mE.gpuBytesBefore ? "" : ` (${mE.gpuBytes>=mE.gpuBytesBefore?"+":"-"}${KE(Math.abs(mE.gpuBytes-mE.gpuBytesBefore))})`;
-      return uE.push(`gpu mem ${KE(mE.gpuBytes)} MiB${lE}`), uE.push(`pending ${mE.pending}`, "terrain " + (mE.terrainDrawn ? "drawn" : "not drawn yet")), mE.eventsUnlogged > 0 && uE.push(`${mE.eventsUnlogged} events unlogged`), uE.join("; ")
+        return `gl calls ${Yk(hk,Gk)} a drawn frame (${xk.join(", ")}, other ${Yk(ck,Gk)})`
+      }(mk.censusBefore, hk, kk.drawn) : null;
+      null !== ck && Qk.push(ck);
+      const xk = null === mk.gpuBytesBefore ? "" : ` (${mk.gpuBytes>=mk.gpuBytesBefore?"+":"-"}${Ek(Math.abs(mk.gpuBytes-mk.gpuBytesBefore))})`;
+      return Qk.push(`gpu mem ${Ek(mk.gpuBytes)} MiB${xk}`), Qk.push(`pending ${mk.pending}`, "terrain " + (mk.terrainDrawn ? "drawn" : "not drawn yet")), mk.eventsUnlogged > 0 && Qk.push(`${mk.eventsUnlogged} events unlogged`), Qk.join("; ")
     }
-    class wE {
+    class Bk {
       constructor() {
         this.logged = 0, this.seen = new Set, this.unlogged = 0
       }
-      admit(EE) {
-        return this.logged >= 20 || this.seen.has(EE) ? (this.unlogged++, null) : (this.seen.add(EE), this.logged++, 20 === this.logged ? `(the last event line: later ones are counted in the summaries) ${EE}` : EE)
+      admit(kk) {
+        return this.logged >= 20 || this.seen.has(kk) ? (this.unlogged++, null) : (this.seen.add(kk), this.logged++, 20 === this.logged ? `(the last event line: later ones are counted in the summaries) ${kk}` : kk)
       }
       takeUnlogged() {
-        const EE = this.unlogged;
-        return this.unlogged = 0, EE
+        const kk = this.unlogged;
+        return this.unlogged = 0, kk
       }
     }
 
-    function GE(EE) {
-      (0, ME.f)("renderlite", EE)
+    function Nk(kk) {
+      (0, ek.m)("renderlite", kk)
     }
-    class vE {
-      constructor(EE) {
-        this.frames = new fE, this.slowFrames = new jE, this.stalls = new BE, this.decodeLines = 0, this.events = new wE, this.programLines = new JE, this.compileSummary = new oE("webgpu compiles"), this.hidden = new AE.c, this.session = null, this.sampled = null, this.gpuTimed = 0, this.gpuUs = 0, this.gpuBytes = null, this.censusAtStart = null, this.windowStart = performance.now(), this.windows = 0, this.rendererLogged = !1, this.gridLogged = !1, this.prejoinLogged = null, this.underwaterPrewarmLogged = null, this.webGpu = void 0, this.decoded = EE => {
-          const mE = this.decodeLines < 20 ? function(EE) {
-            var mE;
-            const XE = EE.returnedMs - EE.startMs;
-            return XE < 20 && EE.width * EE.height * 4 < 1048576 ? null : `image decode ${null===EE.url?"bytes":null!==(mE=EE.url.split("?")[0].split("/").pop())&&void 0!==mE?mE:EE.url} ${EE.width}x${EE.height} (${Math.round(EE.bytes/1024)} KB PNG) +${Math.round(EE.startMs)}: call ${(0,yE.b)(XE)} ms, bitmap ${(0,yE.b)(EE.resolvedMs-EE.returnedMs)} ms after`
-          }(EE) : null;
-          null !== mE && (this.decodeLines++, GE(mE))
+    class Wk {
+      constructor(kk) {
+        this.frames = new wk, this.slowFrames = new ik, this.stalls = new ak, this.decodeLines = 0, this.events = new Bk, this.programLines = new pk, this.compileSummary = new lk("webgpu compiles"), this.hidden = new Uk.d, this.session = null, this.sampled = null, this.gpuTimed = 0, this.gpuUs = 0, this.gpuBytes = null, this.censusAtStart = null, this.windowStart = performance.now(), this.windows = 0, this.rendererLogged = !1, this.gridLogged = !1, this.prejoinLogged = null, this.underwaterPrewarmLogged = null, this.webGpu = void 0, this.decoded = kk => {
+          const mk = this.decodeLines < 20 ? function(kk) {
+            var mk;
+            const Gk = kk.returnedMs - kk.startMs;
+            return Gk < 20 && kk.width * kk.height * 4 < 1048576 ? null : `image decode ${null===kk.url?"bytes":null!==(mk=kk.url.split("?")[0].split("/").pop())&&void 0!==mk?mk:kk.url} ${kk.width}x${kk.height} (${Math.round(kk.bytes/1024)} KB PNG) +${Math.round(kk.startMs)}: call ${(0,Ck.c)(Gk)} ms, bitmap ${(0,Ck.c)(kk.resolvedMs-kk.returnedMs)} ms after`
+          }(kk) : null;
+          null !== mk && (this.decodeLines++, Nk(mk))
         }, this.visibilityChanged = () => {
-          const EE = performance.now();
-          this.hidden.changed(EE), this.slowFrames.visibilityChanged(), this.stalls.visibilityChanged(), this.restartWindow(EE)
-        }, this.KI = () => {
-          var EE, mE;
-          const XE = this.session,
-            OE = (0, IE.f)(),
-            pE = performance.now();
-          var lE;
-          if (this.logLinks(pE), this.logGrid(), null === XE || XE.isStopped || !0 !== (null === OE || void 0 === OE ? void 0 : OE.isCoreRunning)) return null === (lE = window.bloxdRenderDebug) || void 0 === lE || delete lE.meshMaterials, void this.restartWindow(pE);
+          const kk = performance.now();
+          this.hidden.changed(kk), this.slowFrames.visibilityChanged(), this.stalls.visibilityChanged(), this.restartWindow(kk)
+        }, this.kM = () => {
+          var kk, mk;
+          const Gk = this.session,
+            hk = (0, jk.i)(),
+            ck = performance.now();
+          var xk;
+          if (this.logLinks(ck), this.logGrid(), null === Gk || Gk.isStopped || !0 !== (null === hk || void 0 === hk ? void 0 : hk.isCoreRunning)) return null === (xk = window.bloxdRenderDebug) || void 0 === xk || delete xk.meshMaterials, void this.restartWindow(ck);
           if (document.hidden) return;
-          if (pE - this.windowStart < 2500) return;
-          if (! function(EE) {
-              return EE < 12 || (EE - 12) % 3 === 2
+          if (ck - this.windowStart < 2500) return;
+          if (! function(kk) {
+              return kk < 12 || (kk - 12) % 3 === 2
             }(this.windows++)) return;
           this.logRenderer();
-          const qE = XE.headerWord(UE.W.GpuTimed),
-            cE = XE.headerWord(UE.W.GpuFrameUs),
-            LE = this.sampled === XE ? {
-              timed: qE - this.gpuTimed >>> 0,
-              us: cE - this.gpuUs >>> 0
+          const dk = Gk.headerWord(Hk.R.GpuTimed),
+            Mk = Gk.headerWord(Hk.R.GpuFrameUs),
+            nk = this.sampled === Gk ? {
+              timed: dk - this.gpuTimed >>> 0,
+              us: Mk - this.gpuUs >>> 0
             } : null,
-            ME = (0, DE.h)(OE.api),
-            eE = this.sampled === XE ? this.censusAtStart : null;
-          this.censusAtStart = ME, this.sampled = XE, this.gpuTimed = qE, this.gpuUs = cE;
-          const AE = null !== (EE = null === (mE = (0, CE.lb)((0, uE.C)())) || void 0 === mE ? void 0 : mE.wZ()) && void 0 !== EE ? EE : 0;
-          GE(FE(this.frames.take(), {
-            windowMs: pE - this.windowStart,
-            gpu: LE,
-            census: ME,
-            censusBefore: eE,
-            gpuBytes: AE,
+            ek = (0, Jk.d)(hk.api),
+            Xk = this.sampled === Gk ? this.censusAtStart : null;
+          this.censusAtStart = ek, this.sampled = Gk, this.gpuTimed = dk, this.gpuUs = Mk;
+          const Uk = null !== (kk = null === (mk = (0, Zk.rb)((0, Qk.u)())) || void 0 === mk ? void 0 : mk.DW()) && void 0 !== kk ? kk : 0;
+          Nk(tk(this.frames.take(), {
+            windowMs: ck - this.windowStart,
+            gpu: nk,
+            census: ek,
+            censusBefore: Xk,
+            gpuBytes: Uk,
             gpuBytesBefore: this.gpuBytes,
-            pending: XE.headerWord(UE.W.RenderPending),
-            terrainDrawn: 0 !== (XE.headerWord(UE.W.LoadSteps) & UE.fb.TerrainDrawn),
+            pending: Gk.headerWord(Hk.R.RenderPending),
+            terrainDrawn: 0 !== (Gk.headerWord(Hk.R.LoadSteps) & Hk.cb.TerrainDrawn),
             eventsUnlogged: this.events.takeUnlogged()
           }));
-          const PE = window.bloxdRenderDebug;
-          void 0 !== (null === PE || void 0 === PE ? void 0 : PE.meshMaterials) && (GE(`mesh materials ${PE.meshMaterials}`), delete PE.meshMaterials), this.gpuBytes = AE, this.windowStart = pE
-        }, this.webGpu = "webgpu" === (null === EE || void 0 === EE ? void 0 : EE.backend), GE(`${(0,TE.c)(EE)}; client ${OE.m.client} (${OE.m.reason})`), setInterval(this.KI, 5e3), document.addEventListener("visibilitychange", this.visibilityChanged), (0, LE.l)(this.decoded)
+          const gk = window.bloxdRenderDebug;
+          void 0 !== (null === gk || void 0 === gk ? void 0 : gk.meshMaterials) && (Nk(`mesh materials ${gk.meshMaterials}`), delete gk.meshMaterials), this.gpuBytes = Uk, this.windowStart = ck
+        }, this.webGpu = "webgpu" === (null === kk || void 0 === kk ? void 0 : kk.backend), Nk(`${(0,qk.e)(kk)}; client ${hk.p.client} (${hk.p.reason})`), setInterval(this.kM, 5e3), document.addEventListener("visibilitychange", this.visibilityChanged), (0, nk.m)(this.decoded)
       }
-      frame(EE, mE, XE) {
-        const uE = performance.now();
-        var OE;
-        this.session !== EE && (null === (OE = window.bloxdRenderDebug) || void 0 === OE || delete OE.meshMaterials, this.slowFrames.restart(), this.stalls.restart(), EE.timesEvents = !0);
-        this.session = EE;
-        const pE = EE.headerWord(UE.W.RenderUs);
-        this.frames.frame(XE.coreStartMs, mE, "drawn" === mE ? pE : 0);
-        const lE = {
+      frame(kk, mk, Gk) {
+        const Qk = performance.now();
+        var hk;
+        this.session !== kk && (null === (hk = window.bloxdRenderDebug) || void 0 === hk || delete hk.meshMaterials, this.slowFrames.restart(), this.stalls.restart(), kk.timesEvents = !0);
+        this.session = kk;
+        const ck = kk.headerWord(Hk.R.RenderUs);
+        this.frames.frame(Gk.coreStartMs, mk, "drawn" === mk ? ck : 0);
+        const xk = {
             hidden: document.hidden,
-            hiddenMs: this.hidden.totals(uE).hiddenMs
+            hiddenMs: this.hidden.totals(Qk).hiddenMs
           },
-          qE = this.slowFrames.frame({
-            ...XE,
-            coreReturnedMs: EE.coreReturnedMs,
-            coreEndMs: uE,
-            tickUs: EE.headerWord(UE.W.TickUs),
-            renderUs: pE,
-            ticks: EE.headerWord(UE.W.TicksRun),
-            kind: mE,
-            netUs: EE.headerWord(UE.W.NetDrainUs),
-            netKept: EE.headerWord(UE.W.NetInKept),
-            netStreak: EE.headerWord(UE.W.NetKeptStreak),
-            sendsUs: EE.headerWord(UE.W.RenderSendsUs),
-            prepUs: EE.headerWord(UE.W.RenderPrepUs),
-            drawUs: EE.headerWord(UE.W.RenderDrawUs),
-            emitUs: EE.headerWord(UE.W.RenderEmitUs),
-            eventsReadMs: EE.eventsReadMs,
-            afterWalkMs: EE.afterWalkMs
-          }, lE);
-        null !== qE && GE(qE);
-        const CE = (0, IE.f)(),
-          cE = this.stalls.frame({
-            ...XE,
-            coreEndMs: uE,
-            kind: mE,
-            census: !0 === (null === CE || void 0 === CE ? void 0 : CE.isCoreRunning) ? (0, DE.h)(CE.api) : null,
-            gpuTimed: EE.headerWord(UE.W.GpuTimed),
-            gpuUs: EE.headerWord(UE.W.GpuFrameUs)
-          }, lE);
-        null !== cE && GE(cE)
+          dk = this.slowFrames.frame({
+            ...Gk,
+            coreReturnedMs: kk.coreReturnedMs,
+            coreEndMs: Qk,
+            tickUs: kk.headerWord(Hk.R.TickUs),
+            renderUs: ck,
+            ticks: kk.headerWord(Hk.R.TicksRun),
+            kind: mk,
+            netUs: kk.headerWord(Hk.R.NetDrainUs),
+            netKept: kk.headerWord(Hk.R.NetInKept),
+            netStreak: kk.headerWord(Hk.R.NetKeptStreak),
+            sendsUs: kk.headerWord(Hk.R.RenderSendsUs),
+            prepUs: kk.headerWord(Hk.R.RenderPrepUs),
+            drawUs: kk.headerWord(Hk.R.RenderDrawUs),
+            emitUs: kk.headerWord(Hk.R.RenderEmitUs),
+            eventsReadMs: kk.eventsReadMs,
+            afterWalkMs: kk.afterWalkMs
+          }, xk);
+        null !== dk && Nk(dk);
+        const Zk = (0, jk.i)(),
+          Mk = this.stalls.frame({
+            ...Gk,
+            coreEndMs: Qk,
+            kind: mk,
+            census: !0 === (null === Zk || void 0 === Zk ? void 0 : Zk.isCoreRunning) ? (0, Jk.d)(Zk.api) : null,
+            gpuTimed: kk.headerWord(Hk.R.GpuTimed),
+            gpuUs: kk.headerWord(Hk.R.GpuFrameUs)
+          }, xk);
+        null !== Mk && Nk(Mk)
       }
-      coreErrors(EE) {
+      coreErrors(kk) {
         for (const {
-            code: uE,
-            detail: OE
+            code: Qk,
+            detail: hk
           }
-          of EE) {
-          var mE, XE;
-          if (uE >= UE.E.RenderDeviceLost && uE <= UE.E.RenderSerialLinks) this.event(`render error ${(0,qE.oe)(uE)}${null!==(mE=null===(XE=(0,cE.k)(uE,OE))||void 0===XE?void 0:XE.words)&&void 0!==mE?mE:""} (detail ${OE})`)
+          of kk) {
+          var mk, Gk;
+          if (Qk >= Hk.x.RenderDeviceLost && Qk <= Hk.x.RenderSerialLinks) this.event(`render error ${(0,dk.pe)(Qk)}${null!==(mk=null===(Gk=(0,Mk.k)(Qk,hk))||void 0===Gk?void 0:Gk.words)&&void 0!==mk?mk:""} (detail ${hk})`)
         }
       }
-      reload(EE, mE, XE, uE) {
-        this.censusAtStart = null, this.event(`render reload: ${EE?"webgpu":"gl"} ${XE}, losses ${mE}${void 0===uE?"":`: ${uE}`}`)
+      reload(kk, mk, Gk, Qk) {
+        this.censusAtStart = null, this.event(`render reload: ${kk?"webgpu":"gl"} ${Gk}, losses ${mk}${void 0===Qk?"":`: ${Qk}`}`)
       }
-      glContextLost(EE, mE, XE) {
-        const uE = null === mE || void 0 === mE ? void 0 : mE.split(" "),
-          OE = 3 === (null === uE || void 0 === uE ? void 0 : uE.length) ? `vertex arrays ${uE[0]}, keyed draws peak ${uE[1]} (sweep floor ${uE[2]})` : "vertex arrays unnoted";
-        this.censusAtStart = null, this.event(`gl context lost ${EE?"in game":"at home"}: ${OE}, render distance ${null!==XE&&void 0!==XE?XE:"none"}`)
+      glContextLost(kk, mk, Gk) {
+        const Qk = null === mk || void 0 === mk ? void 0 : mk.split(" "),
+          hk = 3 === (null === Qk || void 0 === Qk ? void 0 : Qk.length) ? `vertex arrays ${Qk[0]}, keyed draws peak ${Qk[1]} (sweep floor ${Qk[2]})` : "vertex arrays unnoted";
+        this.censusAtStart = null, this.event(`gl context lost ${kk?"in game":"at home"}: ${hk}, render distance ${null!==Gk&&void 0!==Gk?Gk:"none"}`)
       }
-      playable(EE) {
-        GE(function(EE) {
+      playable(kk) {
+        Nk(function(kk) {
           let {
-            at: mE,
-            sinceBoundMs: XE,
-            rendererBound: uE,
-            shownBy: OE
-          } = EE;
-          return `first view playable at ${mE} ms, ${null===XE?"player never bound":`${Math.round(XE)} ms since the player was bound`}, ${null!==OE?`by the ${OE.backstop} backstop, ${OE.cause}`:uE?"drawn whole":"no renderer"}`
-        }(EE)), this.slowFrames.viewed(EE.at, this.hidden.totals(performance.now()).hiddenMs)
+            at: mk,
+            sinceBoundMs: Gk,
+            rendererBound: Qk,
+            shownBy: hk
+          } = kk;
+          return `first view playable at ${mk} ms, ${null===Gk?"player never bound":`${Math.round(Gk)} ms since the player was bound`}, ${null!==hk?`by the ${hk.backstop} backstop, ${hk.cause}`:Qk?"drawn whole":"no renderer"}`
+        }(kk)), this.slowFrames.viewed(kk.at, this.hidden.totals(performance.now()).hiddenMs)
       }
-      crashed(EE) {
+      crashed(kk) {
         let {
-          site: mE,
-          error: XE,
-          header: uE
-        } = EE;
-        const OE = null !== uE && 0 !== uE.lastError ? `, last error ${(0,qE.oe)(uE.lastError)} (detail ${uE.lastErrorDetail})` : "",
-          pE = XE instanceof Error ? `${XE.name}: ${XE.message}` : null === XE || void 0 === XE ? "" : String(XE);
-        this.event(`core stopped at ${mE}${OE}${pE&&`: ${pE}`}`)
+          site: mk,
+          error: Gk,
+          header: Qk
+        } = kk;
+        const hk = null !== Qk && 0 !== Qk.lastError ? `, last error ${(0,dk.pe)(Qk.lastError)} (detail ${Qk.lastErrorDetail})` : "",
+          ck = Gk instanceof Error ? `${Gk.name}: ${Gk.message}` : null === Gk || void 0 === Gk ? "" : String(Gk);
+        this.event(`core stopped at ${mk}${hk}${ck&&`: ${ck}`}`)
       }
-      event(EE) {
-        const mE = this.events.admit(EE);
-        null !== mE && GE(mE)
+      event(kk) {
+        const mk = this.events.admit(kk);
+        null !== mk && Nk(mk)
       }
-      restartWindow(EE) {
-        this.frames.restart(), this.windowStart = EE;
-        const mE = this.session,
-          XE = (0, IE.f)();
-        this.censusAtStart = null === mE || mE.isStopped || !0 !== (null === XE || void 0 === XE ? void 0 : XE.isCoreRunning) ? null : (0, DE.h)(XE.api), null === mE || mE.isStopped ? this.sampled = null : (this.sampled = mE, this.gpuTimed = mE.headerWord(UE.W.GpuTimed), this.gpuUs = mE.headerWord(UE.W.GpuFrameUs))
+      restartWindow(kk) {
+        this.frames.restart(), this.windowStart = kk;
+        const mk = this.session,
+          Gk = (0, jk.i)();
+        this.censusAtStart = null === mk || mk.isStopped || !0 !== (null === Gk || void 0 === Gk ? void 0 : Gk.isCoreRunning) ? null : (0, Jk.d)(Gk.api), null === mk || mk.isStopped ? this.sampled = null : (this.sampled = mk, this.gpuTimed = mk.headerWord(Hk.R.GpuTimed), this.gpuUs = mk.headerWord(Hk.R.GpuFrameUs))
       }
-      logLinks(EE) {
-        const mE = window.bloxdRenderDebug;
-        for (const OE of this.programLines.failures(null === mE || void 0 === mE ? void 0 : mE.linkFailures)) this.event(OE);
-        for (const OE of this.programLines.linkLines(null === mE || void 0 === mE ? void 0 : mE.linkLines)) GE(OE);
-        const XE = this.programLines.heldAtBackstop(null === mE || void 0 === mE ? void 0 : mE.heldAtBackstop);
-        null !== XE && GE(XE);
-        for (const OE of this.programLines.summaryLines(null === mE || void 0 === mE ? void 0 : mE.links, null === mE || void 0 === mE ? void 0 : mE.programUse, EE, this.hidden.totals(EE))) GE(OE);
-        const uE = this.compileSummary.line(null === mE || void 0 === mE ? void 0 : mE.compiles, EE);
-        if (null !== uE && GE(uE), void 0 !== (null === mE || void 0 === mE ? void 0 : mE.prejoin) && mE.prejoin !== this.prejoinLogged) {
-          this.prejoinLogged = mE.prejoin;
-          const EE = (0, pE.l)();
-          GE(`prejoin ${mE.prejoin}${null===EE?"":`; ${EE}`}`)
+      logLinks(kk) {
+        const mk = window.bloxdRenderDebug;
+        for (const hk of this.programLines.failures(null === mk || void 0 === mk ? void 0 : mk.linkFailures)) this.event(hk);
+        for (const hk of this.programLines.linkLines(null === mk || void 0 === mk ? void 0 : mk.linkLines)) Nk(hk);
+        const Gk = this.programLines.heldAtBackstop(null === mk || void 0 === mk ? void 0 : mk.heldAtBackstop);
+        null !== Gk && Nk(Gk);
+        for (const hk of this.programLines.summaryLines(null === mk || void 0 === mk ? void 0 : mk.links, null === mk || void 0 === mk ? void 0 : mk.programUse, kk, this.hidden.totals(kk))) Nk(hk);
+        const Qk = this.compileSummary.line(null === mk || void 0 === mk ? void 0 : mk.compiles, kk);
+        if (null !== Qk && Nk(Qk), void 0 !== (null === mk || void 0 === mk ? void 0 : mk.prejoin) && mk.prejoin !== this.prejoinLogged) {
+          this.prejoinLogged = mk.prejoin;
+          const kk = (0, ck.k)();
+          Nk(`prejoin ${mk.prejoin}${null===kk?"":`; ${kk}`}`)
         }
-        void 0 !== (null === mE || void 0 === mE ? void 0 : mE.underwaterPrewarm) && mE.underwaterPrewarm !== this.underwaterPrewarmLogged && (this.underwaterPrewarmLogged = mE.underwaterPrewarm, GE(`underwater ${mE.underwaterPrewarm}`))
+        void 0 !== (null === mk || void 0 === mk ? void 0 : mk.underwaterPrewarm) && mk.underwaterPrewarm !== this.underwaterPrewarmLogged && (this.underwaterPrewarmLogged = mk.underwaterPrewarm, Nk(`underwater ${mk.underwaterPrewarm}`))
       }
       logGrid() {
-        var EE;
-        const mE = null === (EE = window.bloxdRenderDebug) || void 0 === EE ? void 0 : EE.gridFaces;
-        this.gridLogged || void 0 === mE || (this.gridLogged = !0, GE(`gl1 grid ${mE}`))
+        var kk;
+        const mk = null === (kk = window.bloxdRenderDebug) || void 0 === kk ? void 0 : kk.gridFaces;
+        this.gridLogged || void 0 === mk || (this.gridLogged = !0, Nk(`gl1 grid ${mk}`))
       }
       logRenderer() {
-        var EE, mE;
+        var kk, mk;
         if (this.rendererLogged) return;
         this.rendererLogged = !0;
-        const XE = window.bloxdRenderDebug,
-          uE = (0, lE.q)(),
-          OE = void 0 === (null === XE || void 0 === XE ? void 0 : XE.parallelCompile) ? "" : `; parallel compile ${XE.parallelCompile}`;
-        GE(`renderer gl ${uE?`${uE.vendor} / ${uE.renderer}`:"(not read)"}; terrain fetch ${null!==(EE=null===XE||void 0===XE?void 0:XE.fetch)&&void 0!==EE?EE:"(not noted)"}${OE}`), GE(`renderer caps ${null!==(mE=null===XE||void 0===XE?void 0:XE.caps)&&void 0!==mE?mE:"(not noted)"}`), (0, pE.i)(this.webGpu) && GE(`prejoin held back: ${(0,pE.j)()?"the Android app's hold":"android_prejoin_warm_v1 off"} asked no stage before the join`)
+        const Gk = window.bloxdRenderDebug,
+          Qk = (0, xk.D)(),
+          hk = void 0 === (null === Gk || void 0 === Gk ? void 0 : Gk.parallelCompile) ? "" : `; parallel compile ${Gk.parallelCompile}`;
+        Nk(`renderer gl ${Qk?`${Qk.vendor} / ${Qk.renderer}`:"(not read)"}; terrain fetch ${null!==(kk=null===Gk||void 0===Gk?void 0:Gk.fetch)&&void 0!==kk?kk:"(not noted)"}${hk}`), Nk(`renderer caps ${null!==(mk=null===Gk||void 0===Gk?void 0:Gk.caps)&&void 0!==mk?mk:"(not noted)"}`), (0, ck.e)(this.webGpu) && Nk(`prejoin held back: ${(0,ck.g)()?"the Android app's hold":"android_prejoin_warm_v1 off"} asked no stage before the join`)
       }
     }
-    let nE = null;
+    let Vk = null;
 
-    function VE(EE) {
-      return (0, eE.d)(), nE ??= new vE(EE), nE
+    function zk(kk) {
+      return (0, Xk.h)(), Vk ??= new Wk(kk), Vk
     }
   },
-  7634: (EE, mE, XE) => {
-    function uE(EE) {
-      if (null === EE) return "backend: none picked (no renderer build)";
-      const mE = EE.adapter ? `${EE.adapter.vendor}/${EE.adapter.architecture}` : "none";
-      return `backend ${EE.backend}: reason ${EE.reason}, source ${EE.source}, adapter ${mE}`
-    }
-    XE.d(mE, {
-      c: () => uE
-    })
-  },
-  38550: (EE, mE, XE) => {
-    function uE(EE) {
-      return `hidden ${EE.changes} changes, ${Math.round(EE.hiddenMs)} ms`
-    }
-    XE.d(mE, {
-      c: () => OE,
-      f: () => uE
+  7581: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => hk
     });
-    class OE {
+    var Qk = Gk(5939);
+
+    function hk(kk) {
+      var mk;
+      let Gk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (0, Qk.e)();
+      if (null === kk) return "backend: none picked (no renderer build)";
+      const hk = kk.adapter ? `${kk.adapter.vendor}/${kk.adapter.architecture}` : "none",
+        ck = null !== (mk = kk.featureLevel) && void 0 !== mk ? mk : kk.adapter ? "core" : "none",
+        xk = null === Gk ? "" : `, android_compat_webgpu_v1 ${Gk}`;
+      return `backend ${kk.backend}: reason ${kk.reason}, source ${kk.source}, adapter ${hk}, featureLevel ${ck}${xk}`
+    }
+  },
+  55351: (kk, mk, Gk) => {
+    function Qk(kk) {
+      return `hidden ${kk.changes} changes, ${Math.round(kk.hiddenMs)} ms`
+    }
+    Gk.d(mk, {
+      d: () => hk,
+      f: () => Qk
+    });
+    class hk {
       constructor() {
         this.changes = 0, this.hiddenMs = 0, this.hiddenSinceMs = document.hidden ? performance.now() : -1
       }
-      changed(EE) {
-        this.changes++, document.hidden ? this.hiddenSinceMs = EE : this.hiddenSinceMs >= 0 && (this.hiddenMs += EE - this.hiddenSinceMs, this.hiddenSinceMs = -1)
+      changed(kk) {
+        this.changes++, document.hidden ? this.hiddenSinceMs = kk : this.hiddenSinceMs >= 0 && (this.hiddenMs += kk - this.hiddenSinceMs, this.hiddenSinceMs = -1)
       }
-      totals(EE) {
+      totals(kk) {
         return {
           changes: this.changes,
-          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? EE - this.hiddenSinceMs : 0)
+          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? kk - this.hiddenSinceMs : 0)
         }
       }
     }
   },
-  43906: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => lE,
-      h: () => pE,
-      k: () => UE
+  44352: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      c: () => xk,
+      d: () => ck,
+      g: () => Hk
     });
-    var uE = XE(43524),
-      OE = XE(41428);
+    var Qk = Gk(43969),
+      hk = Gk(41787);
     new Set(Object.keys({
       glCalls: !0,
       glDraws: !0,
@@ -529,90 +535,90 @@ export const modules = {
       glTextureBinds: !0
     }));
 
-    function pE(EE) {
-      if (EE.queries.drawCensus() < uE.yb.BYTES) return null;
-      const mE = EE.memoryData(EE.scratch(), uE.yb.BYTES, 4, "the draw census");
-      return null === mE ? null : {
-        terrainOpaque: uE.yb.terrainOpaque(mE, 0),
-        terrainTransparent: uE.yb.terrainTransparent(mE, 0),
-        terrainPack: uE.yb.terrainPack(mE, 0),
-        earthSky: uE.yb.earthSky(mE, 0),
-        skyMeshes: uE.yb.skyMeshes(mE, 0),
-        regular: uE.yb.regular(mE, 0),
-        thin: uE.yb.thin(mE, 0),
-        line: uE.yb.line(mE, 0),
-        text: uE.yb.text(mE, 0),
-        particles: uE.yb.particles(mE, 0),
-        terrainParts: uE.yb.terrainParts(mE, 0),
-        terrainCompiling: uE.yb.terrainCompiling(mE, 0),
-        ringCopiesMax: uE.yb.ringCopiesMax(mE, 0),
-        ringBusyWrites: uE.yb.ringBusyWrites(mE, 0),
-        glCalls: uE.yb.glCalls(mE, 0),
-        glDraws: uE.yb.glDraws(mE, 0),
-        glBufferBinds: uE.yb.glBufferBinds(mE, 0),
-        glRangeBinds: uE.yb.glRangeBinds(mE, 0),
-        glAttributes: uE.yb.glAttributes(mE, 0),
-        glUniforms: uE.yb.glUniforms(mE, 0),
-        glBufferWrites: uE.yb.glBufferWrites(mE, 0),
-        glBufferBytes: uE.yb.glBufferBytes(mE, 0),
-        glTextureUploads: uE.yb.glTextureUploads(mE, 0),
-        glTextureBytes: uE.yb.glTextureBytes(mE, 0),
-        glPrograms: uE.yb.glPrograms(mE, 0),
-        glTextureBinds: uE.yb.glTextureBinds(mE, 0)
+    function ck(kk) {
+      if (kk.queries.drawCensus() < Qk.Eb.BYTES) return null;
+      const mk = kk.memoryData(kk.scratch(), Qk.Eb.BYTES, 4, "the draw census");
+      return null === mk ? null : {
+        terrainOpaque: Qk.Eb.terrainOpaque(mk, 0),
+        terrainTransparent: Qk.Eb.terrainTransparent(mk, 0),
+        terrainPack: Qk.Eb.terrainPack(mk, 0),
+        earthSky: Qk.Eb.earthSky(mk, 0),
+        skyMeshes: Qk.Eb.skyMeshes(mk, 0),
+        regular: Qk.Eb.regular(mk, 0),
+        thin: Qk.Eb.thin(mk, 0),
+        line: Qk.Eb.line(mk, 0),
+        text: Qk.Eb.text(mk, 0),
+        particles: Qk.Eb.particles(mk, 0),
+        terrainParts: Qk.Eb.terrainParts(mk, 0),
+        terrainCompiling: Qk.Eb.terrainCompiling(mk, 0),
+        ringCopiesMax: Qk.Eb.ringCopiesMax(mk, 0),
+        ringBusyWrites: Qk.Eb.ringBusyWrites(mk, 0),
+        glCalls: Qk.Eb.glCalls(mk, 0),
+        glDraws: Qk.Eb.glDraws(mk, 0),
+        glBufferBinds: Qk.Eb.glBufferBinds(mk, 0),
+        glRangeBinds: Qk.Eb.glRangeBinds(mk, 0),
+        glAttributes: Qk.Eb.glAttributes(mk, 0),
+        glUniforms: Qk.Eb.glUniforms(mk, 0),
+        glBufferWrites: Qk.Eb.glBufferWrites(mk, 0),
+        glBufferBytes: Qk.Eb.glBufferBytes(mk, 0),
+        glTextureUploads: Qk.Eb.glTextureUploads(mk, 0),
+        glTextureBytes: Qk.Eb.glTextureBytes(mk, 0),
+        glPrograms: Qk.Eb.glPrograms(mk, 0),
+        glTextureBinds: Qk.Eb.glTextureBinds(mk, 0)
       }
     }
 
-    function lE(EE) {
+    function xk(kk) {
       const {
-        terrainOpaque: mE,
-        terrainTransparent: XE,
-        earthSky: uE,
-        skyMeshes: OE,
-        regular: pE,
-        thin: lE,
-        line: UE,
-        text: DE,
-        particles: qE
-      } = EE;
-      return mE + XE + uE + OE + pE + lE + UE + DE + qE
+        terrainOpaque: mk,
+        terrainTransparent: Gk,
+        earthSky: Qk,
+        skyMeshes: hk,
+        regular: ck,
+        thin: xk,
+        line: Hk,
+        text: Jk,
+        particles: dk
+      } = kk;
+      return mk + Gk + Qk + hk + ck + xk + Hk + Jk + dk
     }
 
-    function UE() {
-      const EE = (0, OE.f)();
-      return !0 === (null === EE || void 0 === EE ? void 0 : EE.isCoreRunning) ? function(EE) {
-        const mE = pE(EE);
-        if (null === mE) return [];
+    function Hk() {
+      const kk = (0, hk.i)();
+      return !0 === (null === kk || void 0 === kk ? void 0 : kk.isCoreRunning) ? function(kk) {
+        const mk = ck(kk);
+        if (null === mk) return [];
         const {
-          terrainOpaque: XE,
-          terrainTransparent: uE,
-          terrainPack: OE,
-          earthSky: UE,
-          skyMeshes: DE,
-          regular: qE,
-          thin: CE,
-          line: IE,
-          text: cE,
-          particles: LE
-        } = mE;
+          terrainOpaque: Gk,
+          terrainTransparent: Qk,
+          terrainPack: hk,
+          earthSky: Hk,
+          skyMeshes: Jk,
+          regular: dk,
+          thin: Zk,
+          line: jk,
+          text: Mk,
+          particles: nk
+        } = mk;
         return [{
           label: "Drawn",
-          value: `${lE(mE)}`
+          value: `${xk(mk)}`
         }, {
           label: "Terrain",
-          value: `${XE} opaque / ${uE} transparent (${OE} shader pack)`
+          value: `${Gk} opaque / ${Qk} transparent (${hk} shader pack)`
         }, {
           label: "Meshes / Thin bases",
-          value: `${qE} / ${CE}`
+          value: `${dk} / ${Zk}`
         }, {
           label: "Text / Lines",
-          value: `${cE} / ${IE}`
+          value: `${Mk} / ${jk}`
         }, {
           label: "Sky / Particles",
-          value: `${UE+DE} / ${LE}`
+          value: `${Hk+Jk} / ${nk}`
         }]
-      }(EE.api) : []
+      }(kk.api) : []
     }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

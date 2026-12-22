@@ -670,6 +670,14 @@
   border-color: #ffb914
 }
 
+.BloxdForm.GamemodeForm .SectionBody .MapType.Off,
+.BloxdForm.GamemodeForm .SectionBody .WorldGamemode.Off,
+.BloxdForm.MapTypeForm .SectionBody .MapType.Off,
+.BloxdForm.MapTypeForm .SectionBody .WorldGamemode.Off {
+  background: none;
+  color: #adadad
+}
+
 .BloxdForm.GamemodeForm .SectionBody .MapType:disabled,
 .BloxdForm.GamemodeForm .SectionBody .WorldGamemode:disabled,
 .BloxdForm.MapTypeForm .SectionBody .MapType:disabled,

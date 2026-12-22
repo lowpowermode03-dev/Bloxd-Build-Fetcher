@@ -1,472 +1,385 @@
 export const id = 317;
 export const ids = [317];
 export const modules = {
-  53619: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      CLASSIC_MAX_PLAYERS: () => fE.d,
-      DOCS_AGENT_PART_CHARS: () => Nm.d,
-      DOCS_LLMS_FULL_TXT_PATH: () => Nm.h,
-      DOCS_LLMS_TXT_PATH: () => Nm.j,
-      DOCS_LLMS_TXT_URL: () => Nm.l,
-      DOCS_SLUG_PATTERN: () => Nm.n,
-      ROOT_LLMS_TXT_PATH: () => Nm.p,
-      allGamemodeSettings: () => uE.c,
-      arcadeModeStaticConfig: () => AE.c,
-      arenaStaticConfig: () => Um,
-      backroomsStaticConfig: () => lm.e,
-      battleBoxStaticConfig: () => Im,
-      bedwarsStaticConfig: () => sE.b,
-      bloxdAggregatorConfig: () => DE.e,
-      bloxdPreprodAggregatorConfig: () => qE.d,
-      bloxdStagingAggregatorConfig: () => CE.c,
-      bridgeBattleStaticConfig: () => wE.b,
-      canCreateCustomLobbies: () => uE.e,
-      captureTheFlagStaticConfig: () => Am,
-      carDashStaticConfig: () => kE.b,
-      classicStaticConfig: () => fE.e,
-      clutchStaticConfig: () => dE.d,
-      conquerorStaticConfig: () => em,
-      containmentBreachStaticConfig: () => um.c,
-      cookingStaticConfig: () => nE.c,
-      coolMathGamesAggregatorConfig: () => IE.c,
-      coreDefendersStaticConfig: () => Xm.b,
-      crazyGamesNinetyNineNightsBundle: () => cE.d,
-      ctfStaticConfig: () => Mm,
-      customGameSettings: () => uE.g,
-      customGamesListingHeading: () => Wm.e,
-      customGamesListingPath: () => Wm.i,
-      defusalStaticConfig: () => Lm,
-      docsPageHtmlPath: () => Nm.t,
-      docsPageMarkdownPath: () => Nm.w,
-      docsPagePartPath: () => Nm.y,
-      docsPageTitles: () => Sm.b,
-      docsSitePageMarkdownPath: () => Nm.B,
-      dodgeBowStaticConfig: () => Cm,
-      doodleStaticConfig: () => SE.c,
-      dressUpStaticConfig: () => aE.d,
-      eatToGrowStaticConfig: () => pm.b,
-      escapeHtml: () => Sm.f,
-      eviltowerStaticConfig: () => JE.e,
-      exampleStaticConfig: () => PE.b,
-      extractionStaticConfig: () => VE.b,
-      firstPartyStudioGames: () => lE.c,
-      fishingStaticConfig: () => eE.b,
-      gameImageVariantHeights: () => zm.c,
-      gameImageVariantsEncoding: () => jm.b,
-      getAllAggregatorGameNames: () => UE.d,
-      getConfiguredGameImagePaths: () => Qm.d,
-      getCustomGameFromPath: () => Sm.j,
-      getCustomGameListingPage: () => Wm.j,
-      getCustomGamePagePath: () => Sm.l,
-      getCustomGamePageRedirectPath: () => Sm.n,
-      getCustomGameSchematicIdFromPath: () => Sm.r,
-      getCustomGameThumbnailCandidates: () => bm.d,
-      getCustomGameThumbnailUrls: () => bm.e,
-      getCustomGameUrlIdFromPath: () => Sm.v,
-      getFirstPartyStudioGameName: () => lE.d,
-      getGameCanonicalUrl: () => Sm.x,
-      getGameImageBlurhash: () => Hm.d,
-      getGameImagePath: () => Qm.g,
-      getGameImageVariantPath: () => zm.g,
-      getGameImageVariantSource: () => hm.e,
-      getGameImageVariants: () => hm.f,
-      getGamePage: () => Sm.I,
-      getGamePageContentHeadings: () => im.g,
-      getGamePagePath: () => Sm.A,
-      getGamePageRedirectPath: () => Sm.E,
-      getGameSeoMetadata: () => Sm.M,
-      getGameTileImagePaths: () => hm.j,
-      getIndexedCustomGameListingPaths: () => Wm.l,
-      getIndexedGamePages: () => Sm.O,
-      getJsonLdScriptText: () => Sm.S,
-      getPathGamePageContentGame: () => Sm.W,
-      getPathSeoMetadata: () => Sm.Z,
-      getPlayableGame: () => pE.c,
-      getPlayerSeoMetadata: () => Sm.ab,
-      getSeoMetaTagAttributes: () => Sm.cb,
-      getShaderPackPolicy: () => uE.o,
-      getShaderPackSeoMetadata: () => Sm.eb,
-      getStaticGameConfig: () => uE.s,
-      getStaticPageSeoMetadata: () => Sm.gb,
-      getUndescribedPageSeoMetadata: () => Sm.kb,
-      goalRushStaticConfig: () => Em.c,
-      goldrushStaticConfig: () => Dm,
-      greenvilleStaticConfig: () => iE.b,
-      heroesvbrainrotsStaticConfig: () => mm.d,
-      hideseekStaticConfig: () => BE.b,
-      infectionStaticConfig: () => KE.b,
-      isGameIndexed: () => Sm.mb,
-      knockoutStaticConfig: () => ZE.e,
-      lastStandStaticConfig: () => NE.b,
-      loadGamePageContent: () => im.j,
-      luckyBattlegroundsStaticConfig: () => QE.b,
-      luckyTowersStaticConfig: () => zE.e,
-      murderMysteryStaticConfig: () => RE.e,
-      naturalDisasterStaticConfig: () => WE.b,
-      ninetyNineNightsStaticConfig: () => xE.d,
-      normaliseFirstPartyGameNames: () => lE.f,
-      oneBlockStaticConfig: () => TE.d,
-      paintballStaticConfig: () => gE.d,
-      parkourStaticConfig: () => LE.b,
-      petSimulatorStaticConfig: () => cm,
-      piratesStaticConfig: () => hE.e,
-      plotsStaticConfig: () => HE.e,
-      prisonStaticConfig: () => ym,
-      pvpCivStaticConfig: () => Om.e,
-      racingStaticConfig: () => Tm,
-      rankedStaticConfig: () => GE.c,
-      readDocsPageMarkdownPath: () => Nm.E,
-      renderGamePageContentHtml: () => gm,
-      renderSeoMetaTags: () => Sm.pb,
-      rocketParkourStaticConfig: () => FE.b,
-      rocketSpleefStaticConfig: () => jE.d,
-      seoSiteOrigin: () => xm.c,
-      shootingStaticConfig: () => ME.d,
-      simonSaysStaticConfig: () => rE.d,
-      skyIslandsStaticConfig: () => tE.e,
-      skyblockStaticConfig: () => yE.c,
-      skywarsStaticConfig: () => bE.c,
-      snowballFortsStaticConfig: () => YE.c,
-      survivalRoyaleStaticConfig: () => Pm,
-      testGymStaticConfig: () => oE.d,
-      thePitStaticConfig: () => Jm,
-      tsunamiStaticConfig: () => vE.d,
-      uchStaticConfig: () => om,
-      unlistedPreprodGames: () => OE.d,
-      wallsStaticConfig: () => qm
+  41974: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      e: () => Zk,
+      h: () => Hk,
+      i: () => dk,
+      k: () => Jk,
+      n: () => pk
     });
-    var uE = XE(148),
-      OE = XE(1334),
-      pE = XE(41713),
-      lE = XE(1353),
-      UE = XE(1377),
-      DE = XE(1351),
-      qE = XE(1325),
-      CE = XE(1342),
-      IE = XE(1320),
-      cE = XE(1312),
-      LE = XE(178),
-      ME = XE(204),
-      eE = XE(185),
-      AE = XE(188),
-      PE = XE(195),
-      oE = XE(202),
-      JE = XE(212),
-      TE = XE(217),
-      yE = XE(219),
-      bE = XE(232),
-      HE = XE(240),
-      hE = XE(242),
-      jE = XE(250),
-      zE = XE(256),
-      QE = XE(265),
-      SE = XE(269),
-      iE = XE(275),
-      sE = XE(283),
-      RE = XE(287),
-      BE = XE(291),
-      fE = XE(298),
-      KE = XE(300),
-      gE = XE(302),
-      WE = XE(308),
-      xE = XE(314),
-      NE = XE(316),
-      FE = XE(319),
-      wE = XE(328),
-      GE = XE(337),
-      vE = XE(341),
-      nE = XE(343),
-      VE = XE(350),
-      YE = XE(352),
-      kE = XE(355),
-      rE = XE(364),
-      ZE = XE(367),
-      dE = XE(371),
-      aE = XE(380),
-      tE = XE(387),
-      Em = XE(389),
-      mm = XE(397),
-      Xm = XE(404),
-      um = XE(406),
-      Om = XE(408),
-      pm = XE(412),
-      lm = XE(418);
-    const Um = {
-        type: "Arena",
-        title: "Battle Arena",
-        description: "Fight for glory in a 2v2v2v2v2v2v2v2 arena!",
-        smallPicture: "battle_arena",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+    var Qk = Gk(749),
+      hk = Gk(2316),
+      ck = Gk(7791);
+    class xk {
+      constructor(kk, mk) {
+        this.width = kk, this.capacity = mk, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(kk * mk)
+      }
+      push(kk) {
+        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const Gk = this.data,
+          Qk = this.next * this.width;
+        for (let hk = 0; hk < this.width; hk++) Gk[Qk + hk] = kk[mk + hk];
+        this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
+      }
+      rows() {
+        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const Gk = [],
+          Qk = (this.next - this.size + this.capacity) % this.capacity;
+        for (let hk = 0; hk < this.size; hk++) {
+          const ck = (Qk + hk) % this.capacity * this.width;
+          this.data[ck + kk] >= mk && Gk.push(Array.from(this.data.subarray(ck, ck + this.width)))
+        }
+        return Gk
+      }
+      lines() {
+        return this.rows().map((kk => kk.join(",")))
+      }
+    }
+    const Hk = 16,
+      Jk = {
+        idle: 0,
+        Sj: 1,
+        cmk: 2,
+        xmk: 3,
+        Je: 4
       },
-      Dm = {
-        type: "Arena",
-        title: "Goldrush",
-        description: "Who is the best miner?\nMine gold and deposit it at your spawn, but beware of others killing you",
-        smallPicture: "goldrushThumbnail",
-        largePicture: "goldrushThumbnailLarge",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      dk = {
+        none: 0,
+        skipped: 1,
+        paced: 2,
+        drawn: 3
       },
-      qm = {
-        type: "Arena",
-        title: "Walls",
-        description: "Prepare with your team before the walls comes down and you need to fight to the death!",
-        smallPicture: "wallsThumbnail2",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      Zk = {
+        lockGained: 1,
+        lockLost: 2,
+        lockError: 3,
+        visible: 4,
+        hidden: 5,
+        focus: 6,
+        blur: 7,
+        jsClient: 8,
+        wasmClient: 9,
+        droppedCopies: 10,
+        stepsLost: 11,
+        cameraSetsLost: 12
       },
-      Cm = {
-        type: "Arena",
-        title: "Dodge Bow",
-        description: "Runners use speed and cover to survive until the timer ends. Hunters use bows, trying to eliminate all runners before time runs out.",
-        smallPicture: "image-c",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        firebaseConfig: {
-          apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
-          projectId: "bloxd-ee1aa",
-          storageBucket: "bloxd-ee1aa.appspot.com",
-          messagingSenderId: "758847442742",
-          appId: "1:758847442742:web:65e726de81c0cd0bf02d97",
-          measurementId: "G-KYV287K7XD"
-        },
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      Im = {
-        type: "Arena",
-        title: "BattleBox",
-        description: "Battle other teams in rounds!",
-        largePicture: "bloxd_battlebox_thumbnail_large",
-        smallPicture: "bloxd_battlebox_thumbnail_small",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        countdownInformation: {
-          type: "releaseCountdown",
-          previewText: "general:comingSoon",
-          countdownStartTime: new Date("2025-08-13T12:00:00Z"),
-          countdownToTime: new Date("2025-08-18T13:30:00Z")
-        },
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: ""
-      },
-      cm = {
-        type: "Simulator",
-        title: "game:petSim",
-        description: "game:petSimDescription",
-        smallPicture: "bloxd_pet_sim_thumbnail_small_1",
-        largePicture: "bloxd_pet_sim_thumbnail_large_1",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      Lm = {
-        type: "Shooting",
-        title: "Defusal",
-        description: "Defuse or detonate the spike!",
-        smallPicture: "thumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      Mm = {
-        type: "Arena",
-        title: "Capture the Flag",
-        description: "Classic 'Capture the Flag' with kits.",
-        smallPicture: "ctf",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: []
-      },
-      em = {
-        type: "Arena",
-        title: "Conqueror",
-        description: "Make tactical choices to conquer your enemies!",
-        smallPicture: "duos_combined_pic",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        firebaseConfig: {
-          apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
-          projectId: "bloxd-ee1aa",
-          storageBucket: "bloxd-ee1aa.appspot.com",
-          messagingSenderId: "758847442742",
-          appId: "1:758847442742:web:c3d095738f8bde05f02d97",
-          measurementId: "G-SCYFMGGGEW"
-        },
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      Am = {
-        type: "Arena",
-        title: "Capture the Flag",
-        description: "Capture the flag to win! It's that simple!",
-        smallPicture: "bloxd_capture_the_flag_thumbnail_small",
-        largePicture: "bloxd_capture_the_flag_thumbnail_large",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: []
-      },
-      Pm = {
-        type: "Survival",
-        title: "Survival Royale",
-        description: "Fortnite but way better ofc ;)",
-        smallPicture: "survivalRoyale",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      om = {
-        type: "Parkour",
-        title: "Parkour Builder",
-        description: "Race through a parkour map with a twist - each round, you get to add a new block to the course!",
-        smallPicture: "uchThumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        visibleBetweenDates: {
-          startDate: new Date("2025-10-24T14:00:00Z"),
-          endDate: new Date("2025-10-25T14:00:00Z")
-        },
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      Jm = {
-        type: "Arena",
-        title: "The Pit",
-        description: "Jump in the pit, beat everyone else!",
-        smallPicture: "thePitThumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      Tm = {
-        type: "Racing",
-        title: "Rush Racing",
-        description: "Compete against other players in a fast-paced racing game!",
-        smallPicture: "racing_thumbnail_compressed",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      ym = {
-        title: "Prison",
-        type: "Roleplay",
-        description: "Survive in maximum security prison!",
-        smallPicture: "prison_thumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        firebaseConfig: {
-          apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
-          projectId: "bloxd-ee1aa",
-          storageBucket: "bloxd-ee1aa.appspot.com",
-          messagingSenderId: "758847442742",
-          appId: "1:758847442742:web:bd6d1461bd147389f02d97",
-          measurementId: "G-3NHZG8TJSS"
-        },
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      };
-    var bm = XE(2110),
-      Hm = XE(2123),
-      hm = XE(6547),
-      jm = XE(6551),
-      zm = XE(2116),
-      Qm = XE(5160),
-      Sm = XE(2078),
-      im = XE(2141);
+      jk = 12e3,
+      Mk = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
+      nk = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      ek = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      Xk = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      Uk = ["nowMs", "change", "count"];
 
-    function sm(EE, mE, XE) {
-      return `<${EE}><h2>${(0,Sm.f)(mE)}</h2>${XE}</${EE}>`
+    function gk(kk) {
+      return "js" === kk ? Zk.jsClient : Zk.wasmClient
     }
-
-    function Rm(EE) {
-      return EE.map((EE => `<p>${(0,Sm.f)(EE)}</p>`)).join("")
+    class lk {
+      constructor() {
+        this.steps = new xk(Hk, jk), this.events = new xk(nk.length, jk), this.frames = new xk(ek.length, jk), this.cameraSets = new xk(ck.s, 256), this.changes = new xk(Uk.length, 256)
+      }
     }
-
-    function Bm(EE) {
-      return `<ul>${EE.map((EE=>`<li>${EE}</li>`)).join("")}</ul>`
+    const pk = new class {
+      constructor() {
+        this.rings = null, this.sample = new Float64Array(nk.length), this.startedClient = null, this.startedAtMs = 0
+      }
+      get client() {
+        return this.startedClient
+      }
+      start(kk, mk) {
+        this.startedClient = kk, this.startedAtMs = performance.now(), null !== this.rings ? this.change(gk(kk)) : mk && this.allocate()
+      }
+      lockGained() {
+        this.allocate(), this.change(Zk.lockGained)
+      }
+      allocate() {
+        null === this.rings && (this.rings = new lk, null !== this.startedClient && this.changeAt(this.startedAtMs, gk(this.startedClient), 1))
+      }
+      step(kk, mk) {
+        var Gk;
+        kk[mk + 6] !== Jk.Je && (null === (Gk = this.rings) || void 0 === Gk || Gk.steps.push(kk, mk))
+      }
+      cameraSet(kk, mk) {
+        var Gk;
+        null === (Gk = this.rings) || void 0 === Gk || Gk.cameraSets.push(kk, mk)
+      }
+      mouseMove(kk, mk) {
+        const Gk = this.rings;
+        if (null === Gk) return;
+        const Qk = this.sample;
+        Qk[0] = kk.timeStamp, Qk[1] = performance.now(), Qk[2] = kk.movementX, Qk[3] = kk.movementY, Qk[4] = mk ? 1 : 0, Gk.events.push(Qk)
+      }
+      frame(kk, mk, Gk, Qk) {
+        const hk = this.rings;
+        if (null === hk || Qk === dk.none) return;
+        const ck = this.sample;
+        ck[0] = performance.now(), ck[1] = kk, ck[2] = mk, ck[3] = Gk, ck[4] = Qk, hk.frames.push(ck)
+      }
+      change(kk) {
+        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), kk, mk)
+      }
+      changeAt(kk, mk, Gk) {
+        const Qk = this.rings;
+        if (null === Qk) return;
+        const hk = this.sample;
+        hk[0] = kk, hk[1] = mk, hk[2] = Gk, Qk.changes.push(hk)
+      }
+      dumpText() {
+        var kk, mk;
+        const Gk = this.rings;
+        return [`look records (${this.startedClient}): ${Mk.join(",")}`, ...null !== (kk = null === Gk || void 0 === Gk ? void 0 : Gk.steps.lines()) && void 0 !== kk ? kk : [], `mousemove events: ${nk.join(",")}`, ...null !== (mk = null === Gk || void 0 === Gk ? void 0 : Gk.events.lines()) && void 0 !== mk ? mk : []].join("\n")
+      }
+      toJson(kk, mk) {
+        var Gk;
+        const hk = kk - 6e4,
+          ck = this.rings,
+          xk = function(kk, mk) {
+            var Gk;
+            let Qk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const ck = null !== (Gk = null === kk || void 0 === kk ? void 0 : kk.rows(Qk, hk)) && void 0 !== Gk ? Gk : [];
+            return {
+              columns: mk,
+              fromMs: 0 === ck.length ? null : ck[0][Qk],
+              rows: ck
+            }
+          };
+        return {
+          version: Qk.c,
+          client: null !== (Gk = this.startedClient) && void 0 !== Gk ? Gk : "not started",
+          savedAt: (new Date).toISOString(),
+          savedAtMs: kk,
+          keptMs: 6e4,
+          page: window.location.href,
+          userAgent: navigator.userAgent,
+          devicePixelRatio: window.devicePixelRatio,
+          screen: {
+            width: window.screen.width,
+            height: window.screen.height
+          },
+          he: null !== document.pointerLockElement,
+          visibility: document.visibilityState,
+          ...mk,
+          outcomes: Jk,
+          frameKinds: dk,
+          changes: Zk,
+          lookSteps: xk(null === ck || void 0 === ck ? void 0 : ck.steps, Mk),
+          mouseMoves: xk(null === ck || void 0 === ck ? void 0 : ck.events, nk, 1),
+          frames: xk(null === ck || void 0 === ck ? void 0 : ck.frames, ek),
+          cameraSets: xk(null === ck || void 0 === ck ? void 0 : ck.cameraSets, Xk),
+          pageChanges: xk(null === ck || void 0 === ck ? void 0 : ck.changes, Uk)
+        }
+      }
+      save(kk) {
+        const mk = JSON.stringify(this.toJson(performance.now(), kk));
+        (0, hk.c)(new Blob([mk], {
+          type: "application/json"
+        }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
+      }
     }
-
-    function fm(EE) {
-      return Bm(EE.map(Sm.f))
-    }
-
-    function Km(EE, mE) {
-      return Bm(EE.similarGames.map((EE => {
-        var XE, OE;
-        const pE = null !== (XE = null === (OE = im.e[EE]) || void 0 === OE ? void 0 : OE.name) && void 0 !== XE ? XE : mE(uE.c[EE].title);
-        return `<a href="${(0,Sm.f)((0,Sm.A)(EE))}">${(0,Sm.f)(pE)}</a>`
-      })))
-    }
-    async function gm(EE, mE) {
-      const XE = (0, Sm.I)(EE);
-      if (!XE) return null;
-      const uE = await (0, im.j)(XE),
-        OE = (0, im.g)(uE),
-        pE = uE.faq.map((EE => {
-          let {
-            question: mE,
-            answer: XE
-          } = EE;
-          return `<h3>${(0,Sm.f)(mE)}</h3><p>${(0,Sm.f)(XE)}</p>`
-        })).join("");
-      return `<main style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"><article>${[`<header><h1>${(0,Sm.f)(uE.name)}</h1><p>${(0,Sm.f)(uE.description)}</p></header>`,sm("section",OE.whatIs,Rm(uE.whatIs)),sm("section",OE.howToPlay,Rm(uE.howToPlay)),sm("section",OE.features,fm(uE.features)),sm("aside",OE.tips,fm(uE.tips)),sm("section",OE.faq,pE),sm("nav",OE.similarGames,Km(uE,mE))].join("")}</article></main>`
-    }
-    var Wm = XE(2132),
-      xm = XE(791),
-      Nm = XE(2126)
   },
-  41713: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => OE
+  41966: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      LOOK_DEBUG_HEADER: () => jk,
+      endLookDebugTake: () => lk,
+      noteLookDroppedCopy: () => pk,
+      saveLookCapture: () => qk,
+      startLookDebug: () => gk
     });
-    var uE = XE(148);
+    var Qk = Gk(7791),
+      hk = Gk(1612),
+      ck = Gk(2542);
+    const xk = new Map(Object.entries(Qk.w).map((kk => {
+      let [mk, Gk] = kk;
+      return [Gk, mk]
+    })));
 
-    function OE(EE) {
-      var mE, XE;
-      return null !== (mE = null === (XE = (0, uE.s)(EE)) || void 0 === XE ? void 0 : XE.defaultListedVariation) && void 0 !== mE ? mE : EE
+    function Hk(kk) {
+      return (0, ck.s)(kk).toFixed(1)
+    }
+
+    function Jk(kk, mk) {
+      return `camera set by ${xk.get(kk[mk+1])}: heading ${`${Hk(kk[mk+2])} -> ${Hk(kk[mk+4])}`} deg, pitch ${`${Hk(kk[mk+3])} -> ${Hk(kk[mk+5])}`} deg, at ${kk[mk].toFixed(1)} ms`
+    }
+    var dk = Gk(41974),
+      Zk = Gk(1181);
+    const jk = 2;
+
+    function Mk(kk) {
+      return Number.isFinite(kk) ? String(Math.round(10 * kk) / 10) : String(kk)
+    }
+
+    function nk(kk) {
+      return Number.isFinite(kk) ? kk.toFixed(1) : String(kk)
+    }
+    class ek {
+      constructor() {
+        this.frames = 0, this.looked = 0, this.idle = 0, this.cmk = 0, this.pastLimit = 0, this.lockSkips = 0, this.Je = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
+      }
+      moved() {
+        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.cmk > 0 || this.dropped > 0 || this.cameraSets > 0
+      }
+      unlooked() {
+        return this.locklessFrames > 0 && this.pointerMoves >= 2 && 0 === this.rawFrames
+      }
+      inputWorthLogging() {
+        return this.locklessFrames > 0 || this.unpointedDrops > 0 || this.menuDrops > 0 || this.frozenDrops > 0
+      }
+      hasEvent() {
+        return this.cmk > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
+      }
+    }
+    class Xk {
+      constructor() {
+        var kk = this;
+        this.topicOn = (0, hk.u)("look"), this.remote = (0, hk.v)(), this.tally = new ek, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(mk) {
+          let Gk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          if (dk.n.step(mk, Gk), !kk.topicOn) return;
+          const Qk = mk[Gk],
+            hk = mk[Gk + 1],
+            ck = mk[Gk + 2],
+            xk = mk[Gk + 3],
+            Hk = mk[Gk + 4],
+            Jk = mk[Gk + 5],
+            Zk = mk[Gk + 6],
+            jk = mk[Gk + 7],
+            ek = mk[Gk + 8],
+            Xk = mk[Gk + 9],
+            Uk = kk.tally;
+          switch (Uk.frames++, Uk.menuFrames += mk[Gk + 10], Uk.frozenFrames += mk[Gk + 11], Uk.locklessFrames += mk[Gk + 12], Uk.unpointedDrops += mk[Gk + 13], Uk.menuDrops += mk[Gk + 14], Uk.frozenDrops += mk[Gk + 15], Zk) {
+            case dk.k.idle:
+              return void Uk.idle++;
+            case dk.k.Je:
+              return void Uk.Je++;
+            case dk.k.xmk:
+              return Uk.lockSkips++, void(0 === ck && 0 === xk || kk.outlier(`lock skip dropped raw (${Mk(ck)}, ${Mk(xk)}) at ${nk(Qk)} ms`))
+          }
+          Uk.looked++, Number.isFinite(hk) && (Uk.dtMin = Math.min(Uk.dtMin, hk), Uk.dtMax = Math.max(Uk.dtMax, hk), Uk.dtSum += hk, hk > 0 && (Uk.peakRate = Math.max(Uk.peakRate, Math.hypot(Hk, Jk) / hk))), Uk.raw[0] += ck, Uk.raw[1] += xk, 0 === ck && 0 === xk || Uk.rawFrames++, Uk.turned[0] += Hk, Uk.turned[1] += Jk;
+          const gk = Math.abs(ck) > Xk || Math.abs(xk) > Xk,
+            lk = `raw (${Mk(ck)}, ${Mk(xk)}) over ${nk(hk)} ms, limit ${Mk(Xk)}, filter v (${jk.toFixed(3)}, ${ek.toFixed(3)}) px/ms, at ${nk(Qk)} ms`;
+          Zk === dk.k.cmk ? (Uk.cmk++, kk.outlier(`spike put right: ${lk} -> turned (${Mk(Hk)}, ${Mk(Jk)})`)) : gk ? (Uk.pastLimit++, kk.outlier(`kept past limit: ${lk}`)) : hk > 50 && (Uk.longFrames++, kk.remote || kk.outlier(`long frame: ${lk}, turned in full`))
+        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = kk => {
+          this.pointerType = kk.pointerType, this.pointerMoved = "pointermove" === kk.type
+        }, this.onMouseMove = kk => {
+          var mk;
+          const Gk = null !== document.pointerLockElement;
+          if (dk.n.mouseMove(kk, Gk), !this.topicOn) return;
+          const Qk = this.tally,
+            {
+              movementX: hk,
+              movementY: ck
+            } = kk;
+          Qk.events++, Qk.pointers.set(this.pointerType, (null !== (mk = Qk.pointers.get(this.pointerType)) && void 0 !== mk ? mk : 0) + 1);
+          const xk = Math.max(Math.abs(hk), Math.abs(ck));
+          Qk.eventMax = Math.max(Qk.eventMax, xk), xk > 0 && ("touch" !== this.pointerType || this.pointerMoved) && Qk.pointerMoves++, xk >= 200 && (Qk.bigEvents++, this.eventOutlier(`big mousemove (${hk}, ${ck}) at ${nk(kk.timeStamp)} ms, lock ${Gk?"held":"free"}`))
+        }, this.onLockChange = () => {
+          const kk = document.pointerLockElement;
+          kk ? dk.n.lockGained() : dk.n.change(dk.e.lockLost), this.topicOn && (0, hk.m)("look", `pointer lock ${kk?`gained (${kk.tagName.toLowerCase()})`:"lost"} at ${nk(performance.now())} ms`)
+        }, this.onLockError = () => {
+          dk.n.change(dk.e.lockError), this.topicOn && (0, hk.m)("look", `pointer lock request failed at ${nk(performance.now())} ms`)
+        }, this.onVisibility = () => {
+          dk.n.change("hidden" === document.visibilityState ? dk.e.hidden : dk.e.visible), this.topicOn && (0, hk.m)("look", `page ${document.visibilityState} at ${nk(performance.now())} ms`)
+        }, this.onFocus = () => {
+          dk.n.change(dk.e.focus)
+        }, this.onBlur = () => {
+          dk.n.change(dk.e.blur)
+        }, this.flush = () => {
+          if (this.takeRecords(), !this.topicOn) return;
+          const kk = this.tally;
+          if (this.tally = new ek, !kk.moved()) return;
+          if (this.remote && !kk.hasEvent()) {
+            const mk = performance.now();
+            if (!kk.unlooked() || mk - this.unlookedAtMs < 1e4) return;
+            this.unlookedAtMs = mk
+          }
+          const mk = kk.looked > 0 ? kk.dtSum / kk.looked : NaN,
+            Gk = [`${kk.frames} frames (${kk.looked} looked, ${kk.idle} idle${"wasm"===dk.n.client?`, ${kk.Je} carried`:""})`, `dt avg ${nk(mk)} min ${nk(kk.dtMin)} max ${nk(kk.dtMax)}, ${kk.longFrames} long`, `${kk.events} mousemoves (max ${Mk(kk.eventMax)} px, ${kk.bigEvents} big)`, `raw (${Mk(kk.raw[0])}, ${Mk(kk.raw[1])}) turned (${Mk(kk.turned[0])}, ${Mk(kk.turned[1])})`, `peak ${kk.peakRate.toFixed(2)} px/ms`, `put right ${kk.cmk}, past limit ${kk.pastLimit}, lock skips ${kk.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
+          kk.dropped > 0 && Gk.push(`${kk.dropped} doubled spike copies dropped`), kk.cameraSets > 0 && Gk.push(`${kk.cameraSets} camera sets`), kk.cameraSetsLost > 0 && Gk.push(`${kk.cameraSetsLost} camera set records lost`), kk.lost > 0 && Gk.push(`${kk.lost} records lost`), kk.suppressed > 0 && Gk.push(`${kk.suppressed} outlier lines not shown`), (0, hk.m)("look", `1s: ${Gk.join("; ")}`);
+          const Qk = [];
+          kk.events > 0 && Qk.push(`moves by pointer: ${Array.from(kk.pointers,(kk=>{let[mk,Gk]=kk;return`${mk} ${Gk}`})).join(", ")}`), "wasm" === dk.n.client && Qk.push(`menu ${kk.menuFrames}, frozen ${kk.frozenFrames}, lockless ${kk.locklessFrames} frames`, `moves dropped: unpointed ${kk.unpointedDrops}, menu ${kk.menuDrops}, frozen ${kk.frozenDrops}`), Qk.length > 0 && (!this.remote || kk.inputWorthLogging()) && (0, hk.m)("look", `1s input: ${Qk.join("; ")}`)
+        }
+      }
+      start(kk, mk) {
+        if (dk.n.start(kk, null !== document.pointerLockElement), this.takes = mk, this.topicOn) {
+          const {
+            screen: mk
+          } = window;
+          (0, hk.m)("look", `start: ${kk} client, dpr ${window.devicePixelRatio}, screen ${mk.width}x${mk.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
+        }
+        if (!this.started) {
+          if (this.started = !0, (0, Zk.d)("mousemove", this.onMouseMove), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
+            for (const kk of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(kk, this.onPointer, {
+              capture: !0,
+              passive: !0
+            });
+          this.topicOn && !this.remote && (0, hk.j)("look", (() => dk.n.dumpText()))
+        }
+      }
+      outlier(kk) {
+        const mk = this.tally;
+        mk.outliers >= 20 ? mk.suppressed++ : (mk.outliers++, (0, hk.m)("look", kk))
+      }
+      eventOutlier(kk) {
+        const mk = this.tally;
+        mk.eventLines >= 10 ? mk.suppressed++ : (mk.eventLines++, (0, hk.m)("look", kk))
+      }
+      takeRecords() {
+        if (null === this.takes) return;
+        const kk = this.takes.look();
+        if (kk.length >= jk) {
+          this.counted(dk.e.stepsLost, kk[0]), this.counted(dk.e.droppedCopies, kk[1]);
+          for (let mk = jk; mk + dk.h <= kk.length; mk += dk.h) this.record(kk, mk)
+        }
+        const mk = this.takes.cameraSets();
+        if (mk.length >= Qk.p) {
+          this.counted(dk.e.cameraSetsLost, mk[0]);
+          for (let kk = Qk.p; kk + Qk.s <= mk.length; kk += Qk.s) dk.n.cameraSet(mk, kk), this.topicOn && (this.tally.cameraSets++, this.outlier(Jk(mk, kk)))
+        }
+      }
+      droppedCopy() {
+        this.counted(dk.e.droppedCopies, 1)
+      }
+      counted(kk, mk) {
+        if (0 === mk) return;
+        if (dk.n.change(kk, mk), !this.topicOn) return;
+        const Gk = this.tally;
+        kk === dk.e.droppedCopies ? Gk.dropped += mk : kk === dk.e.stepsLost ? Gk.lost += mk : Gk.cameraSetsLost += mk
+      }
+      endTake() {
+        this.takeRecords(), this.takes = null
+      }
+    }
+    let Uk = null;
+
+    function gk(kk) {
+      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return Uk ??= new Xk, Uk.start(kk, mk), Uk.record
+    }
+
+    function lk() {
+      var kk;
+      null === (kk = Uk) || void 0 === kk || kk.endTake()
+    }
+
+    function pk() {
+      var kk;
+      null === (kk = Uk) || void 0 === kk || kk.droppedCopy()
+    }
+    async function qk(kk) {
+      var mk;
+      null === (mk = Uk) || void 0 === mk || mk.takeRecords();
+      const {
+        clientHintsRead: Qk,
+        debugDeviceLines: hk
+      } = await Gk.e(38).then((() => Gk(10458)));
+      await Qk, dk.n.save({
+        ...kk,
+        device: hk()
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

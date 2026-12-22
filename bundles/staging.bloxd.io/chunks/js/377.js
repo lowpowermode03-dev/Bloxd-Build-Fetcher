@@ -1,386 +1,776 @@
 export const id = 377;
 export const ids = [377];
 export const modules = {
-  54679: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => lE
+  55041: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      ReadExrDataAsync: () => Mm,
+      _ExrTextureLoader: () => jm
     });
-    var uE = XE(42905);
-    const OE = "bakedVertexAnimation",
-      pE = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\n{\n#ifdef INSTANCES\nlet VATStartFrame: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.x;let VATEndFrame: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.y;let VATOffsetFrame: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.z;let VATSpeed: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.w;\n#else\nlet VATStartFrame: f32=uniforms.bakedVertexAnimationSettings.x;let VATEndFrame: f32=uniforms.bakedVertexAnimationSettings.y;let VATOffsetFrame: f32=uniforms.bakedVertexAnimationSettings.z;let VATSpeed: f32=uniforms.bakedVertexAnimationSettings.w;\n#endif\nlet totalFrames: f32=VATEndFrame-VATStartFrame+1.0;let time: f32=uniforms.bakedVertexAnimationTime*VATSpeed/totalFrames;let frameCorrection: f32=select(1.0,0.0,time<1.0);let numOfFrames: f32=totalFrames-frameCorrection;var VATFrameNum: f32=fract(time)*numOfFrames;VATFrameNum=(VATFrameNum+VATOffsetFrame) % numOfFrames;VATFrameNum=floor(VATFrameNum);VATFrameNum=VATFrameNum+VATStartFrame+frameCorrection;var VATInfluence : mat4x4<f32>;VATInfluence=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[0],VATFrameNum)*vertexInputs.matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[1],VATFrameNum)*vertexInputs.matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[2],VATFrameNum)*vertexInputs.matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[3],VATFrameNum)*vertexInputs.matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[0],VATFrameNum)*vertexInputs.matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[1],VATFrameNum)*vertexInputs.matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[2],VATFrameNum)*vertexInputs.matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[3],VATFrameNum)*vertexInputs.matricesWeightsExtra[3];\n#endif\nfinalWorld=finalWorld*VATInfluence;}\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+    var Qk = Gk(43376),
+      hk = Gk(43515),
+      ck = Gk(43612);
+    const xk = 4,
+      Hk = 4,
+      Jk = 1,
+      dk = 2,
+      Zk = 8,
+      jk = 65536,
+      Mk = jk >> 3,
+      nk = 14,
+      ek = 65537,
+      Xk = 1 << nk,
+      Uk = Xk - 1,
+      gk = 59,
+      lk = 63,
+      pk = 2 + lk - gk;
+    var qk, Ck;
+
+    function Rk(kk, mk) {
+      const Gk = new Uint8Array(kk);
+      let Qk = 0;
+      for (; 0 != Gk[mk.value + Qk];) Qk += 1;
+      const hk = (new TextDecoder).decode(Gk.slice(mk.value, mk.value + Qk));
+      return mk.value = mk.value + Qk + 1, hk
     }
-  },
-  54637: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => lE
-    });
-    var uE = XE(42905);
-    const OE = "bakedVertexAnimationDeclaration",
-      pE = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\nuniform bakedVertexAnimationTime: f32;uniform bakedVertexAnimationSettings: vec4<f32>;var bakedVertexAnimationTexture : texture_2d<f32>;\n#ifdef INSTANCES\nattribute bakedVertexAnimationSettingsInstanced : vec4<f32>;\n#endif\nfn readMatrixFromRawSamplerVAT(smp : texture_2d<f32>,index : f32,frame : f32)->mat4x4<f32>\n{let offset=i32(index)*4;let frameUV=i32(frame);let m0=textureLoad(smp,vec2<i32>(offset+0,frameUV),0);let m1=textureLoad(smp,vec2<i32>(offset+1,frameUV),0);let m2=textureLoad(smp,vec2<i32>(offset+2,frameUV),0);let m3=textureLoad(smp,vec2<i32>(offset+3,frameUV),0);return mat4x4<f32>(m0,m1,m2,m3);}\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+
+    function Pk(kk, mk) {
+      const Gk = kk.getInt32(mk.value, !0);
+      return mk.value += xk, Gk
     }
-  },
-  54634: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => lE
-    });
-    var uE = XE(42905);
-    const OE = "bonesDeclaration",
-      pE = "#if NUM_BONE_INFLUENCERS>0\n#ifndef USE_VERTEX_PULLING\nattribute matricesIndices : vec4f;attribute matricesWeights : vec4f;\n#if NUM_BONE_INFLUENCERS>4\nattribute matricesIndicesExtra : vec4f;attribute matricesWeightsExtra : vec4f;\n#endif\n#endif\n#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#ifdef BONETEXTURE\nvar boneSampler : texture_2d<f32>;uniform boneTextureInfo : vec2f;\n#else\nuniform mBones : array<mat4x4f,BonesPerMesh>;\n#endif\n#ifdef BONES_VELOCITY_ENABLED\nuniform mPreviousBones : array<mat4x4f,BonesPerMesh>;\n#endif\n#ifdef BONETEXTURE\nfn readMatrixFromRawSampler(smp : texture_2d<f32>,index : f32)->mat4x4f\n{let offset=i32(index)*4; \nlet textureWidth=i32(uniforms.boneTextureInfo.x);let y=offset/textureWidth;let x=offset % textureWidth;let m0=textureLoad(smp,vec2<i32>(x+0,y),0);let m1=textureLoad(smp,vec2<i32>(x+1,y),0);let m2=textureLoad(smp,vec2<i32>(x+2,y),0);let m3=textureLoad(smp,vec2<i32>(x+3,y),0);return mat4x4f(m0,m1,m2,m3);}\n#endif\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+
+    function Lk(kk, mk) {
+      const Gk = kk.getUint32(mk.value, !0);
+      return mk.value += xk, Gk
     }
-  },
-  54671: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => lE
-    });
-    var uE = XE(42905);
-    const OE = "bonesVertex",
-      pE = "#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#if NUM_BONE_INFLUENCERS>0\nvar influence : mat4x4<f32>;\n#ifdef BONETEXTURE\ninfluence=readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[0])*vertexInputs.matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[1])*vertexInputs.matricesWeights[1];\n#endif \n#if NUM_BONE_INFLUENCERS>2\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[2])*vertexInputs.matricesWeights[2];\n#endif \n#if NUM_BONE_INFLUENCERS>3\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[3])*vertexInputs.matricesWeights[3];\n#endif \n#if NUM_BONE_INFLUENCERS>4\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[0])*vertexInputs.matricesWeightsExtra[0];\n#endif \n#if NUM_BONE_INFLUENCERS>5\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[1])*vertexInputs.matricesWeightsExtra[1];\n#endif \n#if NUM_BONE_INFLUENCERS>6\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[2])*vertexInputs.matricesWeightsExtra[2];\n#endif \n#if NUM_BONE_INFLUENCERS>7\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[3])*vertexInputs.matricesWeightsExtra[3];\n#endif \n#else \ninfluence=uniforms.mBones[i32(vertexInputs.matricesIndices[0])]*vertexInputs.matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndices[1])]*vertexInputs.matricesWeights[1];\n#endif \n#if NUM_BONE_INFLUENCERS>2\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndices[2])]*vertexInputs.matricesWeights[2];\n#endif \n#if NUM_BONE_INFLUENCERS>3\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndices[3])]*vertexInputs.matricesWeights[3];\n#endif \n#if NUM_BONE_INFLUENCERS>4\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[0])]*vertexInputs.matricesWeightsExtra[0];\n#endif \n#if NUM_BONE_INFLUENCERS>5\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[1])]*vertexInputs.matricesWeightsExtra[1];\n#endif \n#if NUM_BONE_INFLUENCERS>6\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[2])]*vertexInputs.matricesWeightsExtra[2];\n#endif \n#if NUM_BONE_INFLUENCERS>7\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[3])]*vertexInputs.matricesWeightsExtra[3];\n#endif \n#endif\nfinalWorld=finalWorld*influence;\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+
+    function ik(kk, mk) {
+      const Gk = kk.getUint8(mk.value);
+      return mk.value += Jk, Gk
     }
-  },
-  54682: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => lE
-    });
-    var uE = XE(42905);
-    const OE = "clipPlaneVertex",
-      pE = "#ifdef CLIPPLANE\nvertexOutputs.fClipDistance=dot(worldPos,uniforms.vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nvertexOutputs.fClipDistance2=dot(worldPos,uniforms.vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nvertexOutputs.fClipDistance3=dot(worldPos,uniforms.vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nvertexOutputs.fClipDistance4=dot(worldPos,uniforms.vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nvertexOutputs.fClipDistance5=dot(worldPos,uniforms.vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nvertexOutputs.fClipDistance6=dot(worldPos,uniforms.vClipPlane6);\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+
+    function Ik(kk, mk) {
+      const Gk = kk.getUint16(mk.value, !0);
+      return mk.value += dk, Gk
     }
-  },
-  54648: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => lE
-    });
-    var uE = XE(42905);
-    const OE = "clipPlaneVertexDeclaration",
-      pE = "#ifdef CLIPPLANE\nuniform vClipPlane: vec4<f32>;varying fClipDistance: f32;\n#endif\n#ifdef CLIPPLANE2\nuniform vClipPlane2: vec4<f32>;varying fClipDistance2: f32;\n#endif\n#ifdef CLIPPLANE3\nuniform vClipPlane3: vec4<f32>;varying fClipDistance3: f32;\n#endif\n#ifdef CLIPPLANE4\nuniform vClipPlane4: vec4<f32>;varying fClipDistance4: f32;\n#endif\n#ifdef CLIPPLANE5\nuniform vClipPlane5: vec4<f32>;varying fClipDistance5: f32;\n#endif\n#ifdef CLIPPLANE6\nuniform vClipPlane6: vec4<f32>;varying fClipDistance6: f32;\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+
+    function Tk(kk, mk) {
+      const Gk = kk[mk.value];
+      return mk.value += Jk, Gk
     }
-  },
-  54628: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => lE
-    });
-    var uE = XE(42905);
-    XE(54618), XE(54623);
-    const OE = "defaultUboDeclaration",
-      pE = "uniform diffuseLeftColor: vec4f;uniform diffuseRightColor: vec4f;uniform opacityParts: vec4f;uniform reflectionLeftColor: vec4f;uniform reflectionRightColor: vec4f;uniform refractionLeftColor: vec4f;uniform refractionRightColor: vec4f;uniform emissiveLeftColor: vec4f;uniform emissiveRightColor: vec4f;uniform vDiffuseInfos: vec2f;uniform vAmbientInfos: vec2f;uniform vOpacityInfos: vec2f;uniform vEmissiveInfos: vec2f;uniform vLightmapInfos: vec2f;uniform vSpecularInfos: vec2f;uniform vBumpInfos: vec3f;uniform diffuseMatrix: mat4x4f;uniform ambientMatrix: mat4x4f;uniform opacityMatrix: mat4x4f;uniform emissiveMatrix: mat4x4f;uniform lightmapMatrix: mat4x4f;uniform specularMatrix: mat4x4f;uniform bumpMatrix: mat4x4f;uniform vTangentSpaceParams: vec2f;uniform pointSize: f32;uniform alphaCutOff: f32;uniform refractionMatrix: mat4x4f;uniform vRefractionInfos: vec4f;uniform vRefractionPosition: vec3f;uniform vRefractionSize: vec3f;uniform vSpecularColor: vec4f;uniform vEmissiveColor: vec3f;uniform vDiffuseColor: vec4f;uniform vAmbientColor: vec3f;uniform cameraInfo: vec4f;uniform vTextureRepetitionHexTilingParams: vec4f;uniform vReflectionInfos: vec2f;uniform reflectionMatrix: mat4x4f;uniform vReflectionPosition: vec3f;uniform vReflectionSize: vec3f;\n#define ADDITIONAL_UBO_DECLARATION\n#include<sceneUboDeclaration>\n#include<meshUboDeclaration>\n";
-    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+
+    function vk(kk, mk) {
+      let Gk;
+      return Gk = "getBigInt64" in DataView.prototype ? Number(kk.getBigInt64(mk.value, !0)) : kk.getUint32(mk.value + 4, !0) + Number(kk.getUint32(mk.value, !0) << 32), mk.value += Zk, Gk
     }
-  },
-  54689: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => lE
-    });
-    var uE = XE(42905);
-    const OE = "fogVertex",
-      pE = "#ifdef FOG\n#ifdef SCENE_UBO\nvertexOutputs.vFogDistance=(scene.view*worldPos).xyz;\n#else\nvertexOutputs.vFogDistance=(uniforms.view*worldPos).xyz;\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+
+    function Sk(kk, mk) {
+      const Gk = kk.getFloat32(mk.value, !0);
+      return mk.value += Hk, Gk
     }
-  },
-  54651: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => lE
-    });
-    var uE = XE(42905);
-    const OE = "fogVertexDeclaration",
-      pE = "#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+
+    function uk(kk, mk) {
+      return (0, ck.c)(Ik(kk, mk))
     }
-  },
-  54631: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => lE
-    });
-    var uE = XE(42905);
-    const OE = "helperFunctions",
-      pE = "const PI: f32=3.1415926535897932384626433832795;const TWO_PI: f32=6.283185307179586;const HALF_PI: f32=1.5707963267948966;const RECIPROCAL_PI: f32=0.3183098861837907;const RECIPROCAL_PI2: f32=0.15915494309189535;const RECIPROCAL_PI4: f32=0.07957747154594767;const HALF_MIN: f32=5.96046448e-08; \nconst LinearEncodePowerApprox: f32=2.2;const GammaEncodePowerApprox: f32=1.0/LinearEncodePowerApprox;const LuminanceEncodeApprox: vec3f=vec3f(0.2126,0.7152,0.0722);const Epsilon:f32=0.0000001;fn square(x: f32)->f32 {return x*x;}\nfn saturate(x: f32)->f32 {return clamp(x,0.0,1.0);}\nfn saturateVec3(x: vec3f)->vec3f {return clamp(x,vec3f(),vec3f(1.0));}\nfn saturateEps(x: f32)->f32 {return clamp(x,Epsilon,1.0);}\nfn maxEps(x: f32)->f32 {return max(x,Epsilon);}\nfn maxEpsVec3(x: vec3f)->vec3f {return max(x,vec3f(Epsilon));}\nfn absEps(x: f32)->f32 {return abs(x)+Epsilon;}\nfn transposeMat3(inMatrix: mat3x3f)->mat3x3f {let i0: vec3f=inMatrix[0];let i1: vec3f=inMatrix[1];let i2: vec3f=inMatrix[2];let outMatrix:mat3x3f=mat3x3f(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nfn inverseMat3(inMatrix: mat3x3f)->mat3x3f {let a00: f32=inMatrix[0][0];let a01: f32=inMatrix[0][1];let a02: f32=inMatrix[0][2];let a10: f32=inMatrix[1][0];let a11: f32=inMatrix[1][1];let a12: f32=inMatrix[1][2];let a20: f32=inMatrix[2][0];let a21: f32=inMatrix[2][1];let a22: f32=inMatrix[2][2];let b01: f32=a22*a11-a12*a21;let b11: f32=-a22*a10+a12*a20;let b21: f32=a21*a10-a11*a20;let det: f32=a00*b01+a01*b11+a02*b21;return mat3x3f(b01/det,(-a22*a01+a02*a21)/det,(a12*a01-a02*a11)/det,\nb11/det,(a22*a00-a02*a20)/det,(-a12*a00+a02*a10)/det,\nb21/det,(-a21*a00+a01*a20)/det,(a11*a00-a01*a10)/det);}\n#if USE_EXACT_SRGB_CONVERSIONS\nfn toLinearSpaceExact(color: vec3f)->vec3f\n{let nearZeroSection: vec3f=0.0773993808*color;let remainingSection: vec3f=pow(0.947867299*(color+vec3f(0.055)),vec3f(2.4));return select(remainingSection,nearZeroSection,color<=vec3f(0.04045));}\nfn toGammaSpaceExact(color: vec3f)->vec3f\n{let nearZeroSection: vec3f=12.92*color;let remainingSection: vec3f=1.055*pow(color,vec3f(0.41666))-vec3f(0.055);return select(remainingSection,nearZeroSection,color<=vec3f(0.0031308));}\n#endif\nfn toLinearSpace(color: f32)->f32\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nvar nearZeroSection=0.0773993808*color;var remainingSection=pow(0.947867299*(color+0.055),2.4);return select(remainingSection,nearZeroSection,color<=0.04045);\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nfn toLinearSpaceVec3(color: vec3f)->vec3f\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3f(LinearEncodePowerApprox));\n#endif\n}\nfn toLinearSpaceVec4(color: vec4<f32>)->vec4<f32>\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4f(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4f(pow(color.rgb,vec3f(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfn toGammaSpace(color: vec4<f32>)->vec4<f32>\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4<f32>(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4<f32>(pow(color.rgb,vec3f(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfn toGammaSpaceVec3(color: vec3f)->vec3f\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3f(GammaEncodePowerApprox));\n#endif\n}\nfn squareVec3(value: vec3f)->vec3f\n{return value*value;}\nfn pow5(value: f32)->f32 {let sq: f32=value*value;return sq*sq*value;}\nfn double_refract(I: vec3f,N: vec3f,eta: f32)->vec3f {let Tfront: vec3f=refract(I,N,1.0/eta);let Nback: vec3f=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfn getLuminanceUnclamped(color: vec3f)->f32\n{return dot(color,LuminanceEncodeApprox);}\nfn getLuminance(color: vec3f)->f32\n{return saturate(getLuminanceUnclamped(color));}\nfn getRand(seed: vec2<f32>)->f32 {return fract(sin(dot(seed.xy ,vec2<f32>(12.9898,78.233)))*43758.5453);}\nfn dither(seed: vec2<f32>,varianceAmount: f32)->f32 {let rand: f32=getRand(seed);let normVariance: f32=varianceAmount/255.0;let dither: f32=mix(-normVariance,normVariance,rand);return dither;}\nconst rgbdMaxRange: f32=255.0;fn toRGBD(color: vec3f)->vec4<f32> {let maxRGB: f32=max(max(color.r,max(color.g,color.b)),Epsilon);var D: f32 =max(rgbdMaxRange/maxRGB,1.);D =clamp(floor(D)/255.0,0.,1.);var rgb: vec3f =color.rgb*D;rgb=toGammaSpaceVec3(rgb);return vec4<f32>(saturateVec3(rgb),D);}\nfn fromRGBD(rgbd: vec4<f32>)->vec3f {let rgb=toLinearSpaceVec3(rgbd.rgb);return rgb/rgbd.a;}\nfn parallaxCorrectNormal(vertexPos: vec3f,origVec: vec3f,cubeSize: vec3f,cubePos: vec3f)->vec3f {let invOrigVec: vec3f=vec3f(1.)/origVec;let halfSize: vec3f=cubeSize*0.5;let intersecAtMaxPlane: vec3f=(cubePos+halfSize-vertexPos)*invOrigVec;let intersecAtMinPlane: vec3f=(cubePos-halfSize-vertexPos)*invOrigVec;let largestIntersec: vec3f=max(intersecAtMaxPlane,intersecAtMinPlane);let distance: f32=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);let intersectPositionWS: vec3f=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nfn equirectangularToCubemapDirection(uv : vec2f)->vec3f {var longitude : f32=uv.x*TWO_PI-PI;var latitude : f32=HALF_PI-uv.y*PI;var direction : vec3f;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfn sqrtClamped(value: f32)->f32 {return sqrt(max(value,0.));}\nfn avg(value: vec3f)->f32 {return dot(value,vec3f(0.333333333));}\nfn singleScatterToMultiScatterAlbedo(rho_ss: vec3f)->vec3f {let s: vec3f=sqrt(max(vec3f(1.0)-rho_ss,vec3f(0.0)));return (vec3f(1.0)-s)*(vec3f(1.0)-vec3f(0.139)*s)/(vec3f(1.0)+vec3f(1.17)*s);}\nfn multiScatterToSingleScatterAlbedo(rho_ms: vec3f)->vec3f {let s: vec3f=4.09712f+4.20863f*rho_ms-sqrt(9.59217f+41.6808f*rho_ms+17.7126f*rho_ms*rho_ms);return 1.0f-s*s;}\nfn multiScatterToSingleScatterAlbedoWithAniso(rho_ms: vec3f,aniso: f32)->vec3f {let s: vec3f=4.09712+4.20863f*rho_ms-sqrt(9.59217f+41.6808f*rho_ms+17.7126f*rho_ms*rho_ms);return (vec3f(1.0f)-s*s)/maxEpsVec3(vec3f(1.0f)-vec3f(aniso)*s*s);}\nfn min3(v: vec3f)->f32 {return min(v.x,min(v.y,v.z));}\nfn max3(v: vec3f)->f32 {return max(v.x,max(v.y,v.z));}\nfn uint2float(i: u32)->f32 {return bitcast<f32>(0x3F800000u | (i>>9u))-1.0;}\nfn plasticSequence(rstate: u32)->vec2f {return vec2f(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n";
-    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+
+    function Dk(kk, mk) {
+      return (0, ck.j)((0, hk.d)(Sk(kk, mk), -ck.g, ck.g))
     }
-  },
-  54640: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => lE
-    });
-    var uE = XE(42905);
-    const OE = "instancesDeclaration",
-      pE = "#ifdef INSTANCES\nattribute world0 : vec4<f32>;attribute world1 : vec4<f32>;attribute world2 : vec4<f32>;attribute world3 : vec4<f32>;\n#ifdef INSTANCESCOLOR\nattribute instanceColor : vec4<f32>;\n#endif\n#if defined(THIN_INSTANCES) && !defined(WORLD_UBO)\nuniform world : mat4x4<f32>;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nattribute previousWorld0 : vec4<f32>;attribute previousWorld1 : vec4<f32>;attribute previousWorld2 : vec4<f32>;attribute previousWorld3 : vec4<f32>;\n#ifdef THIN_INSTANCES\nuniform previousWorld : mat4x4<f32>;\n#endif\n#endif\n#else\n#if !defined(WORLD_UBO)\nuniform world : mat4x4<f32>;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nuniform previousWorld : mat4x4<f32>;\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+
+    function ak(kk, mk, Gk, Qk) {
+      switch (Gk) {
+        case "string":
+        case "stringvector":
+        case "iccProfile":
+          return function(kk, mk, Gk) {
+            const Qk = (new TextDecoder).decode(new Uint8Array(kk).slice(mk.value, mk.value + Gk));
+            return mk.value = mk.value + Gk, Qk
+          }(kk.buffer, mk, Qk);
+        case "chlist":
+          return function(kk, mk, Gk) {
+            const Qk = mk.value,
+              hk = [];
+            for (; mk.value < Qk + Gk - 1;) {
+              const Gk = Rk(kk.buffer, mk),
+                Qk = Pk(kk, mk),
+                ck = ik(kk, mk);
+              mk.value += 3;
+              const xk = Pk(kk, mk),
+                Hk = Pk(kk, mk);
+              hk.push({
+                name: Gk,
+                pixelType: Qk,
+                pLinear: ck,
+                xSampling: xk,
+                ySampling: Hk
+              })
+            }
+            return mk.value += 1, hk
+          }(kk, mk, Qk);
+        case "chromaticities":
+          return function(kk, mk) {
+            return {
+              redX: Sk(kk, mk),
+              redY: Sk(kk, mk),
+              greenX: Sk(kk, mk),
+              greenY: Sk(kk, mk),
+              blueX: Sk(kk, mk),
+              blueY: Sk(kk, mk),
+              whiteX: Sk(kk, mk),
+              whiteY: Sk(kk, mk)
+            }
+          }(kk, mk);
+        case "compression":
+          return function(kk, mk) {
+            return ik(kk, mk)
+          }(kk, mk);
+        case "box2i":
+          return function(kk, mk) {
+            return {
+              xMin: Pk(kk, mk),
+              yMin: Pk(kk, mk),
+              xMax: Pk(kk, mk),
+              yMax: Pk(kk, mk)
+            }
+          }(kk, mk);
+        case "lineOrder":
+          return function(kk, mk) {
+            const Gk = ik(kk, mk);
+            return Ck[Gk]
+          }(kk, mk);
+        case "float":
+          return Sk(kk, mk);
+        case "v2f":
+          return function(kk, mk) {
+            return [Sk(kk, mk), Sk(kk, mk)]
+          }(kk, mk);
+        case "v3f":
+          return function(kk, mk) {
+            return [Sk(kk, mk), Sk(kk, mk), Sk(kk, mk)]
+          }(kk, mk);
+        case "int":
+          return Pk(kk, mk);
+        case "rational":
+          return function(kk, mk) {
+            return [Pk(kk, mk), Lk(kk, mk)]
+          }(kk, mk);
+        case "timecode":
+          return function(kk, mk) {
+            return [Lk(kk, mk), Lk(kk, mk)]
+          }(kk, mk);
+        case "preview":
+          return mk.value += Qk, "skipped";
+        default:
+          return void(mk.value += Qk)
+      }
     }
-  },
-  54664: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => lE
-    });
-    var uE = XE(42905);
-    const OE = "instancesVertex",
-      pE = "#ifdef INSTANCES\nvar finalWorld=mat4x4<f32>(vertexInputs.world0,vertexInputs.world1,vertexInputs.world2,vertexInputs.world3);\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nvar finalPreviousWorld=mat4x4<f32>(\nvertexInputs.previousWorld0,vertexInputs.previousWorld1,\nvertexInputs.previousWorld2,vertexInputs.previousWorld3);\n#endif\n#ifdef THIN_INSTANCES\n#if !defined(WORLD_UBO)\nfinalWorld=uniforms.world*finalWorld;\n#else\nfinalWorld=mesh.world*finalWorld;\n#endif\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nfinalPreviousWorld=uniforms.previousWorld*finalPreviousWorld;\n#endif\n#endif\n#else\n#if !defined(WORLD_UBO)\nvar finalWorld=uniforms.world;\n#else\nvar finalWorld=mesh.world;\n#endif\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nvar finalPreviousWorld=uniforms.previousWorld;\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+
+    function wk(kk) {
+      for (let mk = 1; mk < kk.length; mk++) {
+        const Gk = kk[mk - 1] + kk[mk] - 128;
+        kk[mk] = Gk
+      }
     }
-  },
-  54659: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => lE
-    });
-    var uE = XE(42905);
-    const OE = "logDepthDeclaration",
-      pE = "#ifdef LOGARITHMICDEPTH\nuniform logarithmicDepthConstant: f32;varying vFragmentDepth: f32;\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+
+    function Ek(kk, mk) {
+      let Gk = 0,
+        Qk = Math.floor((kk.length + 1) / 2),
+        hk = 0;
+      const ck = kk.length - 1;
+      for (; !(hk > ck) && (mk[hk++] = kk[Gk++], !(hk > ck));) mk[hk++] = kk[Qk++]
+    }! function(kk) {
+      kk[kk.NO_COMPRESSION = 0] = "NO_COMPRESSION", kk[kk.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", kk[kk.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", kk[kk.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", kk[kk.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", kk[kk.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
+    }(qk || (qk = {})),
+    function(kk) {
+      kk[kk.INCREASING_Y = 0] = "INCREASING_Y", kk[kk.DECREASING_Y = 1] = "DECREASING_Y"
+    }(Ck || (Ck = {}));
+    const Yk = 20000630;
+
+    function Ok(kk, mk) {
+      if (kk.getUint32(0, !0) != Yk) throw new Error("Incorrect OpenEXR format");
+      const Gk = kk.getUint8(4),
+        hk = kk.getUint8(5),
+        ck = {
+          singleTile: !!(2 & hk),
+          longName: !!(4 & hk),
+          deepFormat: !!(8 & hk),
+          multiPart: !!(16 & hk)
+        };
+      mk.value = 8;
+      const xk = {};
+      let Hk = !0;
+      for (; Hk;) {
+        const Gk = Rk(kk.buffer, mk);
+        if (Gk) {
+          const hk = Rk(kk.buffer, mk),
+            ck = ak(kk, mk, hk, Lk(kk, mk));
+          void 0 === ck ? Qk.c.Warn(`Unknown header attribute type ${hk}'.`) : xk[Gk] = ck
+        } else Hk = !1
+      }
+      if (0 != (-5 & hk)) throw new Error("Unsupported file format");
+      return {
+        version: Gk,
+        spec: ck,
+        ...xk
+      }
     }
-  },
-  54643: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => lE
-    });
-    var uE = XE(42905);
-    const OE = "mainUVVaryingDeclaration",
-      pE = "#ifdef MAINUV{X}\nvarying vMainUV{X}: vec2f;\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+    const Kk = 32768,
+      bk = 65535;
+
+    function tk(kk, mk, Gk, Qk, hk) {
+      for (; Gk < kk;) mk = mk << 8 | Tk(Qk, hk), Gk += 8;
+      return {
+        l: mk >> (Gk -= kk) & (1 << kk) - 1,
+        c: mk,
+        lc: Gk
+      }
     }
-  },
-  54623: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => lE
-    });
-    var uE = XE(42905);
-    const OE = "meshUboDeclaration",
-      pE = "struct Mesh {world : mat4x4<f32>,\nvisibility : f32,};var<uniform> mesh : Mesh;\n#define WORLD_UBO\n";
-    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+
+    function Bk(kk, mk, Gk, Qk) {
+      return {
+        c: kk = kk << 8 | Tk(Gk, Qk),
+        lc: mk += 8
+      }
     }
-  },
-  54618: (EE, mE, XE) => {
-    XE.d(mE, {
-      d: () => lE
-    });
-    var uE = XE(42905);
-    const OE = "sceneUboDeclaration",
-      pE = "struct Scene {viewProjection : mat4x4<f32>,\n#ifdef MULTIVIEW\nviewProjectionR : mat4x4<f32>,\n#endif \nview : mat4x4<f32>,\nprojection : mat4x4<f32>,\nvEyePosition : vec4<f32>,\ninverseProjection : mat4x4<f32>,};\n#define SCENE_UBO\nvar<uniform> scene : Scene;\n";
-    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+
+    function Nk(kk, mk, Gk, Qk, hk, ck, xk, Hk, Jk) {
+      if (kk == mk) {
+        if (Qk < 8) {
+          const kk = Bk(Gk, Qk, hk, ck);
+          Gk = kk.c, Qk = kk.lc
+        }
+        let kk = Gk >> (Qk -= 8);
+        if (kk = new Uint8Array([kk])[0], Hk.value + kk > Jk) return null;
+        const mk = xk[Hk.value - 1];
+        for (; kk-- > 0;) xk[Hk.value++] = mk
+      } else {
+        if (!(Hk.value < Jk)) return null;
+        xk[Hk.value++] = kk
+      }
+      return {
+        c: Gk,
+        lc: Qk
+      }
     }
-  },
-  54696: (EE, mE, XE) => {
-    XE.d(mE, {
-      b: () => lE
-    });
-    var uE = XE(42905);
-    const OE = "vertexColorMixing",
-      pE = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvertexOutputs.vColor=vec4f(1.0);\n#ifdef VERTEXCOLOR\n#ifdef VERTEXALPHA\nvertexOutputs.vColor*=colorUpdated;\n#else\nvertexOutputs.vColor=vec4f(vertexOutputs.vColor.rgb*colorUpdated.rgb,vertexOutputs.vColor.a);\n#endif\n#endif\n#ifdef INSTANCESCOLOR\nvertexOutputs.vColor*=vertexInputs.instanceColor;\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[OE] || (uE.d.IncludesShadersStoreWGSL[OE] = pE);
-    const lE = {
-      name: OE,
-      shader: pE
+    const Wk = new Array(59);
+
+    function Vk(kk, mk, Gk, Qk, hk, ck) {
+      const xk = mk;
+      let Hk = 0,
+        Jk = 0;
+      for (; Qk <= hk; Qk++) {
+        if (xk.value - mk.value > Gk) return;
+        let dk = tk(6, Hk, Jk, kk, xk);
+        const Zk = dk.l;
+        if (Hk = dk.c, Jk = dk.lc, ck[Qk] = Zk, Zk == lk) {
+          if (xk.value - mk.value > Gk) throw new Error("Error in HufUnpackEncTable");
+          dk = tk(8, Hk, Jk, kk, xk);
+          let Zk = dk.l + pk;
+          if (Hk = dk.c, Jk = dk.lc, Qk + Zk > hk + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; Zk--;) ck[Qk++] = 0;
+          Qk--
+        } else if (Zk >= gk) {
+          let kk = Zk - gk + 2;
+          if (Qk + kk > hk + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; kk--;) ck[Qk++] = 0;
+          Qk--
+        }
+      }! function(kk) {
+        for (let Gk = 0; Gk <= 58; ++Gk) Wk[Gk] = 0;
+        for (let Gk = 0; Gk < ek; ++Gk) Wk[kk[Gk]] += 1;
+        let mk = 0;
+        for (let Gk = 58; Gk > 0; --Gk) {
+          const kk = mk + Wk[Gk] >> 1;
+          Wk[Gk] = mk, mk = kk
+        }
+        for (let Gk = 0; Gk < ek; ++Gk) {
+          const mk = kk[Gk];
+          mk > 0 && (kk[Gk] = mk | Wk[mk]++ << 6)
+        }
+      }(ck)
     }
-  },
-  54609: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      defaultVertexShaderWGSL: () => zm
-    });
-    var uE = XE(42905),
-      OE = XE(54618),
-      pE = XE(54623),
-      lE = XE(54628);
-    const UE = "uvAttributeDeclaration",
-      DE = "#if defined(UV{X}) && !defined(USE_VERTEX_PULLING)\nattribute uv{X}: vec2f;\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[UE] || (uE.d.IncludesShadersStoreWGSL[UE] = DE);
-    const qE = {
-      name: UE,
-      shader: DE
-    };
-    var CE = XE(54631),
-      IE = XE(54634),
-      cE = XE(54637),
-      LE = XE(54640);
-    const ME = "prePassVertexDeclaration",
-      eE = "#ifdef PREPASS\n#ifdef PREPASS_LOCAL_POSITION\nvarying vPosition : vec3f;\n#endif\n#ifdef PREPASS_DEPTH\nvarying vViewPos: vec3f;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvarying vNormViewDepth: f32;\n#endif\n#if defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)\nuniform previousViewProjection: mat4x4f;varying vCurrentPosition: vec4f;varying vPreviousPosition: vec4f;\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[ME] || (uE.d.IncludesShadersStoreWGSL[ME] = eE);
-    const AE = {
-      name: ME,
-      shader: eE
-    };
-    var PE = XE(54643);
-    const oE = "samplerVertexDeclaration",
-      JE = "#if defined(_DEFINENAME_) && _DEFINENAME_DIRECTUV==0\nvarying v_VARYINGNAME_UV: vec2f;\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[oE] || (uE.d.IncludesShadersStoreWGSL[oE] = JE);
-    const TE = {
-        name: oE,
-        shader: JE
-      },
-      yE = "bumpVertexDeclaration",
-      bE = "#if defined(BUMP) || defined(PARALLAX) || defined(CLEARCOAT_BUMP) || defined(ANISOTROPIC)\n#if defined(TANGENT) && defined(NORMAL) \nvarying vTBN0: vec3f;varying vTBN1: vec3f;varying vTBN2: vec3f;\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[yE] || (uE.d.IncludesShadersStoreWGSL[yE] = bE);
-    const HE = {
-      name: yE,
-      shader: bE
-    };
-    var hE = XE(54648),
-      jE = XE(54651);
-    const zE = "lightVxFragmentDeclaration",
-      QE = "#ifdef LIGHT{X}\nuniform vLightData{X}: vec4f;uniform vLightDiffuse{X}: vec4f;\n#ifdef SPECULARTERM\nuniform vLightSpecular{X}: vec4f;\n#else\nvar vLightSpecular{X}: vec4f= vec4f(0.);\n#endif\n#ifdef SHADOW{X}\n#ifdef SHADOWCSM{X}\nuniform lightMatrix{X}: mat4x4f[SHADOWCSMNUM_CASCADES{X}];varying var vPositionFromLight{X}: vec4f[SHADOWCSMNUM_CASCADES{X}];varying var vDepthMetric{X}: f32[SHADOWCSMNUM_CASCADES{X}];varying var vPositionFromCamera{X}: vec4f;\n#elif defined(SHADOWCUBE{X})\n#else\nvarying var vPositionFromLight{X}: vec4f;varying var vDepthMetric{X}: f32;uniform lightMatrix{X}: mat4x4f;\n#endif\nuniform shadowsInfo{X}: vec4f;uniform depthValues{X}: vec2f;\n#endif\n#ifdef SPOTLIGHT{X}\nuniform vLightDirection{X}: vec4f;uniform vLightFalloff{X}: vec4f;\n#elif defined(POINTLIGHT{X})\nuniform vLightFalloff{X}: vec4f;\n#elif defined(HEMILIGHT{X})\nuniform vLightGround{X}: vec3f;\n#endif\n#if defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\nuniform vLightWidth{X}: vec4f;uniform vLightHeight{X}: vec4f;\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[zE] || (uE.d.IncludesShadersStoreWGSL[zE] = QE);
-    const SE = {
-        name: zE,
-        shader: QE
-      },
-      iE = "lightVxUboDeclaration",
-      sE = "#ifdef LIGHT{X}\nstruct Light{X}\n{vLightData: vec4f,\nvLightDiffuse: vec4f,\nvLightSpecular: vec4f,\n#ifdef SPOTLIGHT{X}\nvLightDirection: vec4f,\nvLightFalloff: vec4f,\n#elif defined(POINTLIGHT{X})\nvLightFalloff: vec4f,\n#elif defined(HEMILIGHT{X})\nvLightGround: vec3f,\n#elif defined(CLUSTLIGHT{X})\nvSliceData: vec2f,\nvSliceRanges: array<vec4f,CLUSTLIGHT_SLICES>,\n#endif\n#if defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\nvLightWidth: vec4f,\nvLightHeight: vec4f,\n#endif\nshadowsInfo: vec4f,\ndepthValues: vec2f} ;var<uniform> light{X} : Light{X};\n#ifdef SHADOW{X}\n#ifdef SHADOWCSM{X}\nuniform lightMatrix{X}: array<mat4x4f,SHADOWCSMNUM_CASCADES{X}>;varying vPositionFromLight{X}_0: vec4f;varying vDepthMetric{X}_0: f32;varying vPositionFromLight{X}_1: vec4f;varying vDepthMetric{X}_1: f32;varying vPositionFromLight{X}_2: vec4f;varying vDepthMetric{X}_2: f32;varying vPositionFromLight{X}_3: vec4f;varying vDepthMetric{X}_3: f32;varying vPositionFromCamera{X}: vec4f;\n#elif defined(SHADOWCUBE{X})\n#else\nvarying vPositionFromLight{X}: vec4f;varying vDepthMetric{X}: f32;uniform lightMatrix{X}: mat4x4f;\n#endif\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[iE] || (uE.d.IncludesShadersStoreWGSL[iE] = sE);
-    const RE = {
-        name: iE,
-        shader: sE
-      },
-      BE = "morphTargetsVertexGlobalDeclaration",
-      fE = "#ifdef MORPHTARGETS\nuniform morphTargetInfluences : array<f32,NUM_MORPH_INFLUENCERS>;\n#ifdef MORPHTARGETS_TEXTURE \nuniform morphTargetTextureIndices : array<f32,NUM_MORPH_INFLUENCERS>;uniform morphTargetTextureInfo : vec3<f32>;var morphTargets : texture_2d_array<f32>;fn readVector3FromRawSampler(targetIndex : i32,vertexIndex : f32)->vec3<f32>\n{ \nlet textureWidth: i32=i32(uniforms.morphTargetTextureInfo.y);let y: i32=i32(vertexIndex)/textureWidth;let x: i32=i32(vertexIndex) % textureWidth;return textureLoad(morphTargets,vec2i(x,y),i32(uniforms.morphTargetTextureIndices[targetIndex]),0).xyz;}\nfn readVector4FromRawSampler(targetIndex : i32,vertexIndex : f32)->vec4<f32>\n{ \nlet textureWidth: i32=i32(uniforms.morphTargetTextureInfo.y); \nlet y: i32=i32(vertexIndex)/textureWidth;let x: i32=i32(vertexIndex) % textureWidth;return textureLoad(morphTargets,vec2i(x,y),i32(uniforms.morphTargetTextureIndices[targetIndex]),0);}\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[BE] || (uE.d.IncludesShadersStoreWGSL[BE] = fE);
-    const KE = {
-        name: BE,
-        shader: fE
-      },
-      gE = "morphTargetsVertexDeclaration",
-      WE = "#ifdef MORPHTARGETS\n#ifndef MORPHTARGETS_TEXTURE\n#ifdef MORPHTARGETS_POSITION\nattribute position{X} : vec3<f32>;\n#endif\n#ifdef MORPHTARGETS_NORMAL\nattribute normal{X} : vec3<f32>;\n#endif\n#ifdef MORPHTARGETS_TANGENT\nattribute tangent{X} : vec3<f32>;\n#endif\n#ifdef MORPHTARGETS_UV\nattribute uv_{X} : vec2<f32>;\n#endif\n#ifdef MORPHTARGETS_UV2\nattribute uv2_{X} : vec2<f32>;\n#endif\n#ifdef MORPHTARGETS_COLOR\nattribute color{X} : vec4<f32>;\n#endif\n#elif {X}==0\nuniform morphTargetCount: f32;\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[gE] || (uE.d.IncludesShadersStoreWGSL[gE] = WE);
-    const xE = {
-      name: gE,
-      shader: WE
-    };
-    var NE = XE(54659);
-    const FE = "vertexPullingDeclaration",
-      wE = "#ifdef USE_VERTEX_PULLING\n#ifdef VERTEX_PULLING_USE_INDEX_BUFFER\nvar<storage,read> indices : array<u32>;\n#endif\nvar<storage,read> position : array<f32>;uniform vp_position_info : vec4f;\n#ifdef NORMAL\nvar<storage,read> normal : array<f32>;uniform vp_normal_info : vec4f;\n#endif\n#ifdef TANGENT\nvar<storage,read> tangent : array<f32>;uniform vp_tangent_info : vec4f;\n#endif\n#ifdef UV1\nvar<storage,read> uv : array<f32>;uniform vp_uv_info : vec4f;\n#define VP_UV1_SUPPORTED\n#endif\n#ifdef UV2\nvar<storage,read> uv2 : array<f32>;uniform vp_uv2_info : vec4f;\n#define VP_UV2_SUPPORTED\n#endif\n#ifdef UV3\nvar<storage,read> uv3 : array<f32>;uniform vp_uv3_info : vec4f;\n#define VP_UV3_SUPPORTED\n#endif\n#ifdef UV4\nvar<storage,read> uv4 : array<f32>;uniform vp_uv4_info : vec4f;\n#define VP_UV4_SUPPORTED\n#endif\n#ifdef UV5\nvar<storage,read> uv5 : array<f32>;uniform vp_uv5_info : vec4f;\n#define VP_UV5_SUPPORTED\n#endif\n#ifdef UV6\nvar<storage,read> uv6 : array<f32>;uniform vp_uv6_info : vec4f;\n#define VP_UV6_SUPPORTED\n#endif\n#ifdef VERTEXCOLOR\nvar<storage,read> color : array<f32>;uniform vp_color_info : vec4f;\n#endif\n#if NUM_BONE_INFLUENCERS>0\nvar<storage,read> matricesIndices : array<u32>;var<storage,read> matricesWeights : array<f32>;uniform vp_matricesIndices_info : vec4f;uniform vp_matricesWeights_info : vec4f;\n#if NUM_BONE_INFLUENCERS>4\nvar<storage,read> matricesIndicesExtra : array<u32>;var<storage,read> matricesWeightsExtra : array<f32>;uniform vp_matricesIndicesExtra_info : vec4f;uniform vp_matricesWeightsExtra_info : vec4f;\n#endif\n#endif\nfn vp_convertToFloat(word : u32,byteInWord : u32,dataType : u32,normalized : bool)->f32 {switch (dataType) {case 5120u: { \nlet shift=byteInWord*8u;let value=(word>>shift) & 0xFFu;let signedValue=f32(i32(value<<24u)>>24u);if (normalized) { return signedValue/127.0; }\nreturn signedValue;}\ncase 5121u: { \nlet shift=byteInWord*8u;let value=(word>>shift) & 0xFFu;if (normalized) { return f32(value)/255.0; }\nreturn f32(value);}\ncase 5122u: { \nlet shift=(byteInWord & 0xFFFFFFFEu)*8u;let value=(word>>shift) & 0xFFFFu;let signedValue=f32(i32(value<<16u)>>16u);if (normalized) { return signedValue/32767.0; }\nreturn signedValue;}\ncase 5123u: { \nlet shift=(byteInWord & 0xFFFFFFFEu)*8u;let value=(word>>shift) & 0xFFFFu;if (normalized) { return f32(value)/65535.0; }\nreturn f32(value);}\ncase 5126u: { \nreturn bitcast<f32>(word);}\ndefault: { return 0.0; }}}\nfn vp_componentSize(dataType : u32)->u32 {return select(select(2u,1u,dataType==5120u || dataType==5121u),4u,dataType==5126u);}\nfn vp_readVertexIndex(index : u32)->u32 {\n#ifndef VERTEX_PULLING_USE_INDEX_BUFFER\nreturn index;\n#else\n#ifdef VERTEX_PULLING_INDEX_BUFFER_32BITS\nreturn indices[index];\n#else\nlet u32_index=index/2u;let bit_offset=(index & 1u)*16u;return (indices[u32_index]>>bit_offset) & 0xFFFFu;\n#endif\n#endif\n}\nfn vp_readPositionValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(position[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readPosition(info : vec4f,vertexIndex : u32)->vec3f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec3f(\nvp_readPositionValue(offset,dataType,normalized),\nvp_readPositionValue(offset+cs,dataType,normalized),\nvp_readPositionValue(offset+cs*2u,dataType,normalized)\n);}\n#ifdef NORMAL\nfn vp_readNormalValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(normal[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readNormal(info : vec4f,vertexIndex : u32)->vec3f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec3f(\nvp_readNormalValue(offset,dataType,normalized),\nvp_readNormalValue(offset+cs,dataType,normalized),\nvp_readNormalValue(offset+cs*2u,dataType,normalized)\n);}\n#endif\n#ifdef TANGENT\nfn vp_readTangentValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(tangent[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readTangent(info : vec4f,vertexIndex : u32)->vec4f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec4f(\nvp_readTangentValue(offset,dataType,normalized),\nvp_readTangentValue(offset+cs,dataType,normalized),\nvp_readTangentValue(offset+cs*2u,dataType,normalized),\nvp_readTangentValue(offset+cs*3u,dataType,normalized)\n);}\n#endif\n#ifdef UV1\nfn vp_readUVValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(uv[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readUV(info : vec4f,vertexIndex : u32)->vec2f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec2f(\nvp_readUVValue(offset,dataType,normalized),\nvp_readUVValue(offset+cs,dataType,normalized)\n);}\n#endif\n#ifdef UV2\nfn vp_readUV2Value(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(uv2[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readUV2(info : vec4f,vertexIndex : u32)->vec2f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec2f(\nvp_readUV2Value(offset,dataType,normalized),\nvp_readUV2Value(offset+cs,dataType,normalized)\n);}\n#endif\n#ifdef UV3\nfn vp_readUV3Value(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(uv3[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readUV3(info : vec4f,vertexIndex : u32)->vec2f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec2f(\nvp_readUV3Value(offset,dataType,normalized),\nvp_readUV3Value(offset+cs,dataType,normalized)\n);}\n#endif\n#ifdef UV4\nfn vp_readUV4Value(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(uv4[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readUV4(info : vec4f,vertexIndex : u32)->vec2f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec2f(\nvp_readUV4Value(offset,dataType,normalized),\nvp_readUV4Value(offset+cs,dataType,normalized)\n);}\n#endif\n#ifdef UV5\nfn vp_readUV5Value(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(uv5[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readUV5(info : vec4f,vertexIndex : u32)->vec2f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec2f(\nvp_readUV5Value(offset,dataType,normalized),\nvp_readUV5Value(offset+cs,dataType,normalized)\n);}\n#endif\n#ifdef UV6\nfn vp_readUV6Value(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(uv6[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readUV6(info : vec4f,vertexIndex : u32)->vec2f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec2f(\nvp_readUV6Value(offset,dataType,normalized),\nvp_readUV6Value(offset+cs,dataType,normalized)\n);}\n#endif\n#ifdef VERTEXCOLOR\nfn vp_readColorValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(color[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readColor(info : vec4f,vertexIndex : u32)->vec4f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec4f(\nvp_readColorValue(offset,dataType,normalized),\nvp_readColorValue(offset+cs,dataType,normalized),\nvp_readColorValue(offset+cs*2u,dataType,normalized),\nvp_readColorValue(offset+cs*3u,dataType,normalized)\n);}\n#endif\n#if NUM_BONE_INFLUENCERS>0\nfn vp_readMatrixIndexValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(matricesIndices[byteOffset/4u],byteOffset % 4u,dataType,normalized);}\nfn vp_readBoneIndices(info : vec4f,vertexIndex : u32)->vec4f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec4f(\nvp_readMatrixIndexValue(offset,dataType,normalized),\nvp_readMatrixIndexValue(offset+cs,dataType,normalized),\nvp_readMatrixIndexValue(offset+cs*2u,dataType,normalized),\nvp_readMatrixIndexValue(offset+cs*3u,dataType,normalized)\n);}\nfn vp_readMatrixWeightValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(matricesWeights[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readBoneWeights(info : vec4f,vertexIndex : u32)->vec4f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec4f(\nvp_readMatrixWeightValue(offset,dataType,normalized),\nvp_readMatrixWeightValue(offset+cs,dataType,normalized),\nvp_readMatrixWeightValue(offset+cs*2u,dataType,normalized),\nvp_readMatrixWeightValue(offset+cs*3u,dataType,normalized)\n);}\n#if NUM_BONE_INFLUENCERS>4\nfn vp_readMatrixIndexExtraValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(matricesIndicesExtra[byteOffset/4u],byteOffset % 4u,dataType,normalized);}\nfn vp_readBoneIndicesExtra(info : vec4f,vertexIndex : u32)->vec4f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec4f(\nvp_readMatrixIndexExtraValue(offset,dataType,normalized),\nvp_readMatrixIndexExtraValue(offset+cs,dataType,normalized),\nvp_readMatrixIndexExtraValue(offset+cs*2u,dataType,normalized),\nvp_readMatrixIndexExtraValue(offset+cs*3u,dataType,normalized)\n);}\nfn vp_readMatrixWeightExtraValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(matricesWeightsExtra[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readBoneWeightsExtra(info : vec4f,vertexIndex : u32)->vec4f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec4f(\nvp_readMatrixWeightExtraValue(offset,dataType,normalized),\nvp_readMatrixWeightExtraValue(offset+cs,dataType,normalized),\nvp_readMatrixWeightExtraValue(offset+cs*2u,dataType,normalized),\nvp_readMatrixWeightExtraValue(offset+cs*3u,dataType,normalized)\n);}\n#endif\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[FE] || (uE.d.IncludesShadersStoreWGSL[FE] = wE);
-    const GE = {
-        name: FE,
-        shader: wE
-      },
-      vE = "vertexPullingVertex",
-      nE = "#ifdef USE_VERTEX_PULLING\nlet vpVertexIndex: u32=vp_readVertexIndex(vertexInputs.vertexIndex);positionUpdated=vp_readPosition(uniforms.vp_position_info,vpVertexIndex);\n#ifdef NORMAL\nnormalUpdated=vp_readNormal(uniforms.vp_normal_info,vpVertexIndex);\n#endif\n#ifdef TANGENT\ntangentUpdated=vp_readTangent(uniforms.vp_tangent_info,vpVertexIndex);\n#endif\n#ifdef UV1\nuvUpdated=vp_readUV(uniforms.vp_uv_info,vpVertexIndex);\n#endif\n#ifdef UV2\nuv2Updated=vp_readUV2(uniforms.vp_uv2_info,vpVertexIndex);\n#endif\n#ifdef UV3\nvar uv3Updated: vec2f=vp_readUV3(uniforms.vp_uv3_info,vpVertexIndex);\n#endif\n#ifdef UV4\nvar uv4Updated: vec2f=vp_readUV4(uniforms.vp_uv4_info,vpVertexIndex);\n#endif\n#ifdef UV5\nvar uv5Updated: vec2f=vp_readUV5(uniforms.vp_uv5_info,vpVertexIndex);\n#endif\n#ifdef UV6\nvar uv6Updated: vec2f=vp_readUV6(uniforms.vp_uv6_info,vpVertexIndex);\n#endif\n#ifdef VERTEXCOLOR\ncolorUpdated=vp_readColor(uniforms.vp_color_info,vpVertexIndex);\n#endif\n#ifdef MORPHTARGETS\nlet vp_basePosition: vec3f=positionUpdated;\n#ifdef NORMAL\nlet vp_baseNormal: vec3f=normalUpdated;\n#endif\n#ifdef TANGENT\nlet vp_baseTangent: vec4f=tangentUpdated;\n#endif\n#ifdef UV1\nlet vp_baseUV: vec2f=uvUpdated;\n#endif\n#ifdef UV2\nlet vp_baseUV2: vec2f=uv2Updated;\n#endif\n#ifdef VERTEXCOLOR\nlet vp_baseColor: vec4f=colorUpdated;\n#endif\n#endif\n#if NUM_BONE_INFLUENCERS>0\nvar vp_matricesIndices: vec4f=vp_readBoneIndices(uniforms.vp_matricesIndices_info,vpVertexIndex);var vp_matricesWeights: vec4f=vp_readBoneWeights(uniforms.vp_matricesWeights_info,vpVertexIndex);\n#if NUM_BONE_INFLUENCERS>4\nvar vp_matricesIndicesExtra: vec4f=vp_readBoneIndicesExtra(uniforms.vp_matricesIndicesExtra_info,vpVertexIndex);var vp_matricesWeightsExtra: vec4f=vp_readBoneWeightsExtra(uniforms.vp_matricesWeightsExtra_info,vpVertexIndex);\n#endif\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[vE] || (uE.d.IncludesShadersStoreWGSL[vE] = nE);
-    const VE = {
-        name: vE,
-        shader: nE
-      },
-      YE = "morphTargetsVertexGlobal",
-      kE = "#ifdef MORPHTARGETS\n#ifdef MORPHTARGETS_TEXTURE\nvar vertexID : f32;\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[YE] || (uE.d.IncludesShadersStoreWGSL[YE] = kE);
-    const rE = {
-        name: YE,
-        shader: kE
-      },
-      ZE = "morphTargetsVertex",
-      dE = "#ifdef MORPHTARGETS\n#ifdef MORPHTARGETS_TEXTURE\n#if {X}==0\nfor (var i=0; i<NUM_MORPH_INFLUENCERS; i=i+1) {if (f32(i)>=uniforms.morphTargetCount) {break;}\n#ifdef USE_VERTEX_PULLING\nvertexID=f32(vpVertexIndex)*uniforms.morphTargetTextureInfo.x;\n#else\nvertexID=f32(vertexInputs.vertexIndex)*uniforms.morphTargetTextureInfo.x;\n#endif\n#ifdef MORPHTARGETS_POSITION\n#ifdef USE_VERTEX_PULLING\npositionUpdated=positionUpdated+(readVector3FromRawSampler(i,vertexID)-vp_basePosition)*uniforms.morphTargetInfluences[i];\n#else\npositionUpdated=positionUpdated+(readVector3FromRawSampler(i,vertexID)-vertexInputs.position)*uniforms.morphTargetInfluences[i];\n#endif\n#endif\n#ifdef MORPHTARGETTEXTURE_HASPOSITIONS\nvertexID=vertexID+1.0;\n#endif\n#ifdef MORPHTARGETS_NORMAL\n#ifdef USE_VERTEX_PULLING\nnormalUpdated=normalUpdated+(readVector3FromRawSampler(i,vertexID) -vp_baseNormal)*uniforms.morphTargetInfluences[i];\n#else\nnormalUpdated=normalUpdated+(readVector3FromRawSampler(i,vertexID) -vertexInputs.normal)*uniforms.morphTargetInfluences[i];\n#endif\n#endif\n#ifdef MORPHTARGETTEXTURE_HASNORMALS\nvertexID=vertexID+1.0;\n#endif\n#ifdef MORPHTARGETS_UV\n#ifdef USE_VERTEX_PULLING\nuvUpdated=uvUpdated+(readVector3FromRawSampler(i,vertexID).xy-vp_baseUV)*uniforms.morphTargetInfluences[i];\n#else\nuvUpdated=uvUpdated+(readVector3FromRawSampler(i,vertexID).xy-vertexInputs.uv)*uniforms.morphTargetInfluences[i];\n#endif\n#endif\n#ifdef MORPHTARGETTEXTURE_HASUVS\nvertexID=vertexID+1.0;\n#endif\n#ifdef MORPHTARGETS_TANGENT\n#ifdef USE_VERTEX_PULLING\ntangentUpdated=vec4f(tangentUpdated.xyz+(readVector3FromRawSampler(i,vertexID) -vp_baseTangent.xyz)*uniforms.morphTargetInfluences[i],tangentUpdated.a);\n#else\ntangentUpdated=vec4f(tangentUpdated.xyz+(readVector3FromRawSampler(i,vertexID) -vertexInputs.tangent.xyz)*uniforms.morphTargetInfluences[i],tangentUpdated.a);\n#endif\n#endif\n#ifdef MORPHTARGETTEXTURE_HASTANGENTS\nvertexID=vertexID+1.0;\n#endif\n#ifdef MORPHTARGETS_UV2\n#ifdef USE_VERTEX_PULLING\nuv2Updated=uv2Updated+(readVector3FromRawSampler(i,vertexID).xy-vp_baseUV2)*uniforms.morphTargetInfluences[i];\n#else\nuv2Updated=uv2Updated+(readVector3FromRawSampler(i,vertexID).xy-vertexInputs.uv2)*uniforms.morphTargetInfluences[i];\n#endif\n#endif\n#ifdef MORPHTARGETS_COLOR\n#ifdef USE_VERTEX_PULLING\ncolorUpdated=colorUpdated+(readVector4FromRawSampler(i,vertexID)-vp_baseColor)*uniforms.morphTargetInfluences[i];\n#else\ncolorUpdated=colorUpdated+(readVector4FromRawSampler(i,vertexID)-vertexInputs.color)*uniforms.morphTargetInfluences[i];\n#endif\n#endif\n}\n#endif\n#else\n#ifdef MORPHTARGETS_POSITION\n#ifdef USE_VERTEX_PULLING\npositionUpdated=positionUpdated+(vertexInputs.position{X}-vp_basePosition)*uniforms.morphTargetInfluences[{X}];\n#else\npositionUpdated=positionUpdated+(vertexInputs.position{X}-vertexInputs.position)*uniforms.morphTargetInfluences[{X}];\n#endif\n#endif\n#ifdef MORPHTARGETS_NORMAL\n#ifdef USE_VERTEX_PULLING\nnormalUpdated=normalUpdated+(vertexInputs.normal{X}-vp_baseNormal)*uniforms.morphTargetInfluences[{X}];\n#else\nnormalUpdated=normalUpdated+(vertexInputs.normal{X}-vertexInputs.normal)*uniforms.morphTargetInfluences[{X}];\n#endif\n#endif\n#ifdef MORPHTARGETS_TANGENT\n#ifdef USE_VERTEX_PULLING\ntangentUpdated=vec4f(tangentUpdated.xyz+(vertexInputs.tangent{X}-vp_baseTangent.xyz)*uniforms.morphTargetInfluences[{X}],tangentUpdated.a);\n#else\ntangentUpdated=vec4f(tangentUpdated.xyz+(vertexInputs.tangent{X}-vertexInputs.tangent.xyz)*uniforms.morphTargetInfluences[{X}],tangentUpdated.a);\n#endif\n#endif\n#ifdef MORPHTARGETS_UV\n#ifdef USE_VERTEX_PULLING\nuvUpdated=uvUpdated+(vertexInputs.uv_{X}-vp_baseUV)*uniforms.morphTargetInfluences[{X}];\n#else\nuvUpdated=uvUpdated+(vertexInputs.uv_{X}-vertexInputs.uv)*uniforms.morphTargetInfluences[{X}];\n#endif\n#endif\n#ifdef MORPHTARGETS_UV2\n#ifdef USE_VERTEX_PULLING\nuv2Updated=uv2Updated+(vertexInputs.uv2_{X}-vp_baseUV2)*uniforms.morphTargetInfluences[{X}];\n#else\nuv2Updated=uv2Updated+(vertexInputs.uv2_{X}-vertexInputs.uv2)*uniforms.morphTargetInfluences[{X}];\n#endif\n#endif\n#ifdef MORPHTARGETS_COLOR\n#ifdef USE_VERTEX_PULLING\ncolorUpdated=colorUpdated+(vertexInputs.color{X}-vp_baseColor)*uniforms.morphTargetInfluences[{X}];\n#else\ncolorUpdated=colorUpdated+(vertexInputs.color{X}-vertexInputs.color)*uniforms.morphTargetInfluences[{X}];\n#endif\n#endif\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[ZE] || (uE.d.IncludesShadersStoreWGSL[ZE] = dE);
-    const aE = {
-      name: ZE,
-      shader: dE
-    };
-    var tE = XE(54664),
-      Em = XE(54671),
-      mm = XE(54679);
-    const Xm = "prePassVertex",
-      um = "#ifdef PREPASS_DEPTH\nvertexOutputs.vViewPos=(scene.view*worldPos).rgb;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvertexOutputs.vNormViewDepth=((scene.view*worldPos).z-uniforms.cameraInfo.x)/(uniforms.cameraInfo.y-uniforms.cameraInfo.x);\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nvertexOutputs.vPosition=positionUpdated.xyz;\n#endif\n#if (defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)) && defined(BONES_VELOCITY_ENABLED)\nvertexOutputs.vCurrentPosition=scene.viewProjection*worldPos;\n#if NUM_BONE_INFLUENCERS>0\nvar previousInfluence: mat4x4f;previousInfluence=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndices[0])]*vertexInputs.matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndices[1])]*vertexInputs.matricesWeights[1];\n#endif \n#if NUM_BONE_INFLUENCERS>2\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndices[2])]*vertexInputs.matricesWeights[2];\n#endif \n#if NUM_BONE_INFLUENCERS>3\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndices[3])]*vertexInputs.matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndicesExtra[0])]*vertexInputs.matricesWeightsExtra[0];\n#endif \n#if NUM_BONE_INFLUENCERS>5\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndicesExtra[1])]*vertexInputs.matricesWeightsExtra[1];\n#endif \n#if NUM_BONE_INFLUENCERS>6\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndicesExtra[2])]*vertexInputs.matricesWeightsExtra[2];\n#endif \n#if NUM_BONE_INFLUENCERS>7\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndicesExtra[3])]*vertexInputs.matricesWeightsExtra[3];\n#endif\nvertexOutputs.vPreviousPosition=uniforms.previousViewProjection*finalPreviousWorld*previousInfluence* vec4f(positionUpdated,1.0);\n#else\nvertexOutputs.vPreviousPosition=uniforms.previousViewProjection*finalPreviousWorld* vec4f(positionUpdated,1.0);\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[Xm] || (uE.d.IncludesShadersStoreWGSL[Xm] = um);
-    const Om = {
-        name: Xm,
-        shader: um
-      },
-      pm = "uvVariableDeclaration",
-      lm = "#ifdef MAINUV{X}\n#if !defined(UV{X})\nvar uv{X}: vec2f=vec2f(0.,0.);\n#elif defined(USE_VERTEX_PULLING)\nvar uv{X}: vec2f=uv{X}Updated;\n#else\nvar uv{X}: vec2f=vertexInputs.uv{X};\n#endif\nvertexOutputs.vMainUV{X}=uv{X};\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[pm] || (uE.d.IncludesShadersStoreWGSL[pm] = lm);
-    const Um = {
-        name: pm,
-        shader: lm
-      },
-      Dm = "samplerVertexImplementation",
-      qm = "#if defined(_DEFINENAME_) && _DEFINENAME_DIRECTUV==0\nif (uniforms.v_INFONAME_==0.)\n{vertexOutputs.v_VARYINGNAME_UV= (uniforms._MATRIXNAME_Matrix* vec4f(uvUpdated,1.0,0.0)).xy;}\n#ifdef UV2\nelse if (uniforms.v_INFONAME_==1.)\n{vertexOutputs.v_VARYINGNAME_UV= (uniforms._MATRIXNAME_Matrix* vec4f(uv2Updated,1.0,0.0)).xy;}\n#endif\n#ifdef UV3\nelse if (uniforms.v_INFONAME_==2.)\n{vertexOutputs.v_VARYINGNAME_UV= (uniforms._MATRIXNAME_Matrix* vec4f(vertexInputs.uv3,1.0,0.0)).xy;}\n#endif\n#ifdef UV4\nelse if (uniforms.v_INFONAME_==3.)\n{vertexOutputs.v_VARYINGNAME_UV= (uniforms._MATRIXNAME_Matrix* vec4f(vertexInputs.uv4,1.0,0.0)).xy;}\n#endif\n#ifdef UV5\nelse if (uniforms.v_INFONAME_==4.)\n{vertexOutputs.v_VARYINGNAME_UV= (uniforms._MATRIXNAME_Matrix* vec4f(vertexInputs.uv5,1.0,0.0)).xy;}\n#endif\n#ifdef UV6\nelse if (uniforms.v_INFONAME_==5.)\n{vertexOutputs.v_VARYINGNAME_UV= (uniforms._MATRIXNAME_Matrix* vec4f(vertexInputs.uv6,1.0,0.0)).xy;}\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[Dm] || (uE.d.IncludesShadersStoreWGSL[Dm] = qm);
-    const Cm = {
-        name: Dm,
-        shader: qm
-      },
-      Im = "bumpVertex",
-      cm = "#if defined(BUMP) || defined(PARALLAX) || defined(CLEARCOAT_BUMP) || defined(ANISOTROPIC)\n#if defined(TANGENT) && defined(NORMAL)\nvar tbnNormal: vec3f=normalize(normalUpdated);var tbnTangent: vec3f=normalize(tangentUpdated.xyz);var tbnBitangent: vec3f=cross(tbnNormal,tbnTangent)*tangentUpdated.w;var matTemp= mat3x3f(finalWorld[0].xyz,finalWorld[1].xyz,finalWorld[2].xyz)* mat3x3f(tbnTangent,tbnBitangent,tbnNormal);vertexOutputs.vTBN0=matTemp[0];vertexOutputs.vTBN1=matTemp[1];vertexOutputs.vTBN2=matTemp[2];\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[Im] || (uE.d.IncludesShadersStoreWGSL[Im] = cm);
-    const Lm = {
-      name: Im,
-      shader: cm
-    };
-    var Mm = XE(54682),
-      em = XE(54689);
-    const Am = "shadowsVertex",
-      Pm = "#ifdef SHADOWS\n#if defined(SHADOWCSM{X})\n#ifdef SCENE_UBO\nvertexOutputs.vPositionFromCamera{X}=scene.view*worldPos;\n#else\nvertexOutputs.vPositionFromCamera{X}=uniforms.view*worldPos;\n#endif\n#if SHADOWCSMNUM_CASCADES{X}>0\nvertexOutputs.vPositionFromLight{X}_0=uniforms.lightMatrix{X}[0]*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvertexOutputs.vDepthMetric{X}_0=(-vertexOutputs.vPositionFromLight{X}_0.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvertexOutputs.vDepthMetric{X}_0= (vertexOutputs.vPositionFromLight{X}_0.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif\n#if SHADOWCSMNUM_CASCADES{X}>1\nvertexOutputs.vPositionFromLight{X}_1=uniforms.lightMatrix{X}[1]*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvertexOutputs.vDepthMetric{X}_1=(-vertexOutputs.vPositionFromLight{X}_1.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvertexOutputs.vDepthMetric{X}_1= (vertexOutputs.vPositionFromLight{X}_1.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif \n#if SHADOWCSMNUM_CASCADES{X}>2\nvertexOutputs.vPositionFromLight{X}_2=uniforms.lightMatrix{X}[2]*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvertexOutputs.vDepthMetric{X}_2=(-vertexOutputs.vPositionFromLight{X}_2.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvertexOutputs.vDepthMetric{X}_2= (vertexOutputs.vPositionFromLight{X}_2.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif \n#if SHADOWCSMNUM_CASCADES{X}>3\nvertexOutputs.vPositionFromLight{X}_3=uniforms.lightMatrix{X}[3]*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvertexOutputs.vDepthMetric{X}_3=(-vertexOutputs.vPositionFromLight{X}_3.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvertexOutputs.vDepthMetric{X}_3= (vertexOutputs.vPositionFromLight{X}_3.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif \n#elif defined(SHADOW{X}) && !defined(SHADOWCUBE{X})\nvertexOutputs.vPositionFromLight{X}=uniforms.lightMatrix{X}*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvertexOutputs.vDepthMetric{X}=(-vertexOutputs.vPositionFromLight{X}.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvertexOutputs.vDepthMetric{X}=(vertexOutputs.vPositionFromLight{X}.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[Am] || (uE.d.IncludesShadersStoreWGSL[Am] = Pm);
-    const om = {
-      name: Am,
-      shader: Pm
-    };
-    var Jm = XE(54696);
-    const Tm = "logDepthVertex",
-      ym = "#ifdef LOGARITHMICDEPTH\nvertexOutputs.vFragmentDepth=1.0+vertexOutputs.position.w;vertexOutputs.position.z=log2(max(0.000001,vertexOutputs.vFragmentDepth))*uniforms.logarithmicDepthConstant;\n#endif\n";
-    uE.d.IncludesShadersStoreWGSL[Tm] || (uE.d.IncludesShadersStoreWGSL[Tm] = ym);
-    const bm = {
-        name: Tm,
-        shader: ym
-      },
-      Hm = "defaultVertexShader",
-      hm = "#include<defaultUboDeclaration>\n#define CUSTOM_VERTEX_BEGIN\n#ifndef USE_VERTEX_PULLING\nattribute position: vec3f;\n#ifdef NORMAL\nattribute normal: vec3f;\n#endif\n#ifdef TANGENT\nattribute tangent: vec4f;\n#endif\n#ifdef UV1\nattribute uv: vec2f;\n#endif\n#include<uvAttributeDeclaration>[2..7]\n#ifdef VERTEXCOLOR\nattribute color: vec4f;\n#endif\n#endif\n#include<helperFunctions>\n#include<bonesDeclaration>\n#include<bakedVertexAnimationDeclaration>\n#include<instancesDeclaration>\n#include<prePassVertexDeclaration>\n#include<mainUVVaryingDeclaration>[1..7]\n#include<samplerVertexDeclaration>(_DEFINENAME_,DIFFUSE,_VARYINGNAME_,Diffuse)\n#include<samplerVertexDeclaration>(_DEFINENAME_,DETAIL,_VARYINGNAME_,Detail)\n#include<samplerVertexDeclaration>(_DEFINENAME_,AMBIENT,_VARYINGNAME_,Ambient)\n#include<samplerVertexDeclaration>(_DEFINENAME_,OPACITY,_VARYINGNAME_,Opacity)\n#include<samplerVertexDeclaration>(_DEFINENAME_,EMISSIVE,_VARYINGNAME_,Emissive)\n#include<samplerVertexDeclaration>(_DEFINENAME_,LIGHTMAP,_VARYINGNAME_,Lightmap)\n#if defined(SPECULARTERM)\n#include<samplerVertexDeclaration>(_DEFINENAME_,SPECULAR,_VARYINGNAME_,Specular)\n#endif\n#include<samplerVertexDeclaration>(_DEFINENAME_,BUMP,_VARYINGNAME_,Bump)\n#include<samplerVertexDeclaration>(_DEFINENAME_,DECAL,_VARYINGNAME_,Decal)\nvarying vPositionW: vec3f;\n#ifdef NORMAL\nvarying vNormalW: vec3f;\n#endif\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vColor: vec4f;\n#endif\n#include<bumpVertexDeclaration>\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#include<__decl__lightVxFragment>[0..maxSimultaneousLights]\n#include<morphTargetsVertexGlobalDeclaration>\n#include<morphTargetsVertexDeclaration>[0..maxSimultaneousMorphTargets]\n#ifdef REFLECTIONMAP_SKYBOX\nvarying vPositionUVW: vec3f;\n#endif\n#if defined(REFLECTIONMAP_EQUIRECTANGULAR_FIXED) || defined(REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED)\nvarying vDirectionW: vec3f;\n#endif\n#if defined(CLUSTLIGHT_BATCH) && CLUSTLIGHT_BATCH>0\nvarying vViewDepth: f32;\n#endif\n#include<logDepthDeclaration>\n#include<vertexPullingDeclaration>\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\n#ifdef USE_VERTEX_PULLING\nvar positionUpdated: vec3f=vec3f(0.0);\n#ifdef NORMAL\nvar normalUpdated: vec3f=vec3f(0.0);\n#endif\n#ifdef TANGENT\nvar tangentUpdated: vec4f=vec4f(0.0);\n#endif\n#ifdef UV1\nvar uvUpdated: vec2f=vec2f(0.0);\n#endif\n#ifdef UV2\nvar uv2Updated: vec2f=vec2f(0.0);\n#endif\n#ifdef VERTEXCOLOR\nvar colorUpdated: vec4f=vec4f(0.0);\n#endif\n#else\nvar positionUpdated: vec3f=vertexInputs.position;\n#ifdef NORMAL\nvar normalUpdated: vec3f=vertexInputs.normal;\n#endif\n#ifdef TANGENT\nvar tangentUpdated: vec4f=vertexInputs.tangent;\n#endif\n#ifdef UV1\nvar uvUpdated: vec2f=vertexInputs.uv;\n#endif\n#ifdef UV2\nvar uv2Updated: vec2f=vertexInputs.uv2;\n#endif\n#ifdef VERTEXCOLOR\nvar colorUpdated: vec4f=vertexInputs.color;\n#endif\n#endif\n#include<vertexPullingVertex>\n#include<morphTargetsVertexGlobal>\n#include<morphTargetsVertex>[0..maxSimultaneousMorphTargets]\n#ifdef REFLECTIONMAP_SKYBOX\nvertexOutputs.vPositionUVW=positionUpdated;\n#endif\n#define CUSTOM_VERTEX_UPDATE_POSITION\n#define CUSTOM_VERTEX_UPDATE_NORMAL\n#include<instancesVertex>\n#if defined(PREPASS) && ((defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)) && !defined(BONES_VELOCITY_ENABLED)\nvertexOutputs.vCurrentPosition=scene.viewProjection*finalWorld*vec4f(positionUpdated,1.0);vertexOutputs.vPreviousPosition=uniforms.previousViewProjection*finalPreviousWorld*vec4f(positionUpdated,1.0);\n#endif\n#ifdef USE_VERTEX_PULLING\n#include<bonesVertex>(vertexInputs.matricesIndices,vp_matricesIndices,vertexInputs.matricesWeights,vp_matricesWeights,vertexInputs.matricesIndicesExtra,vp_matricesIndicesExtra,vertexInputs.matricesWeightsExtra,vp_matricesWeightsExtra)\n#include<bakedVertexAnimation>(vertexInputs.matricesIndices,vp_matricesIndices,vertexInputs.matricesWeights,vp_matricesWeights,vertexInputs.matricesIndicesExtra,vp_matricesIndicesExtra,vertexInputs.matricesWeightsExtra,vp_matricesWeightsExtra)\n#else\n#include<bonesVertex>\n#include<bakedVertexAnimation>\n#endif\nvar worldPos: vec4f=finalWorld*vec4f(positionUpdated,1.0);\n#ifdef NORMAL\nvar normalWorld: mat3x3f= mat3x3f(finalWorld[0].xyz,finalWorld[1].xyz,finalWorld[2].xyz);\n#if defined(INSTANCES) && defined(THIN_INSTANCES)\nvertexOutputs.vNormalW=normalUpdated/ vec3f(dot(normalWorld[0],normalWorld[0]),dot(normalWorld[1],normalWorld[1]),dot(normalWorld[2],normalWorld[2]));vertexOutputs.vNormalW=normalize(normalWorld*vertexOutputs.vNormalW);\n#else\n#ifdef NONUNIFORMSCALING\nnormalWorld=transposeMat3(inverseMat3(normalWorld));\n#endif\nvertexOutputs.vNormalW=normalize(normalWorld*normalUpdated);\n#endif\n#endif\n#define CUSTOM_VERTEX_UPDATE_WORLDPOS\n#ifdef MULTIVIEW\nif (gl_ViewID_OVR==0u) {vertexOutputs.position=scene.viewProjection*worldPos;} else {vertexOutputs.position=scene.viewProjectionR*worldPos;}\n#else\nvertexOutputs.position=scene.viewProjection*worldPos;\n#endif\nvertexOutputs.vPositionW= worldPos.xyz;\n#ifdef PREPASS\n#include<prePassVertex>\n#endif\n#if defined(REFLECTIONMAP_EQUIRECTANGULAR_FIXED) || defined(REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED)\nvertexOutputs.vDirectionW=normalize((finalWorld* vec4f(positionUpdated,0.0)).xyz);\n#endif\n#if defined(CLUSTLIGHT_BATCH) && CLUSTLIGHT_BATCH>0\n#ifdef RIGHT_HANDED\nvertexOutputs.vViewDepth=-(scene.view*worldPos).z;\n#else\nvertexOutputs.vViewDepth=(scene.view*worldPos).z;\n#endif\n#endif\n#ifndef UV1\nvar uvUpdated: vec2f=vec2f(0.,0.);\n#endif\n#ifdef MAINUV1\nvertexOutputs.vMainUV1=uvUpdated;\n#endif\n#ifndef UV2\nvar uv2Updated: vec2f=vec2f(0.,0.);\n#endif\n#ifdef MAINUV2\nvertexOutputs.vMainUV2=uv2Updated;\n#endif\n#include<uvVariableDeclaration>[3..7]\n#include<samplerVertexImplementation>(_DEFINENAME_,DIFFUSE,_VARYINGNAME_,Diffuse,_MATRIXNAME_,diffuse,_INFONAME_,DiffuseInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,DETAIL,_VARYINGNAME_,Detail,_MATRIXNAME_,detail,_INFONAME_,DetailInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,AMBIENT,_VARYINGNAME_,Ambient,_MATRIXNAME_,ambient,_INFONAME_,AmbientInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,OPACITY,_VARYINGNAME_,Opacity,_MATRIXNAME_,opacity,_INFONAME_,OpacityInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,EMISSIVE,_VARYINGNAME_,Emissive,_MATRIXNAME_,emissive,_INFONAME_,EmissiveInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,LIGHTMAP,_VARYINGNAME_,Lightmap,_MATRIXNAME_,lightmap,_INFONAME_,LightmapInfos.x)\n#if defined(SPECULARTERM)\n#include<samplerVertexImplementation>(_DEFINENAME_,SPECULAR,_VARYINGNAME_,Specular,_MATRIXNAME_,specular,_INFONAME_,SpecularInfos.x)\n#endif\n#include<samplerVertexImplementation>(_DEFINENAME_,BUMP,_VARYINGNAME_,Bump,_MATRIXNAME_,bump,_INFONAME_,BumpInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,DECAL,_VARYINGNAME_,Decal,_MATRIXNAME_,decal,_INFONAME_,DecalInfos.x)\n#include<bumpVertex>\n#include<clipPlaneVertex>\n#include<fogVertex>\n#include<shadowsVertex>[0..maxSimultaneousLights]\n#include<vertexColorMixing>\n#include<logDepthVertex>\n#define CUSTOM_VERTEX_MAIN_END\n}\n";
-    uE.d.ShadersStoreWGSL[Hm] || (uE.d.ShadersStoreWGSL[Hm] = hm);
-    const jm = [OE.d, pE.c, lE.d, qE, CE.e, IE.e, cE.b, LE.e, AE, PE.b, TE, HE, hE.d, jE.b, SE, RE, KE, xE, NE.d, GE, VE, rE, aE, tE.e, Em.b, mm.c, Om, Um, Cm, Lm, Mm.b, em.e, om, Jm.b, bm];
-    for (const Qm of jm) uE.d.IncludesShadersStoreWGSL[Qm.name] || (uE.d.IncludesShadersStoreWGSL[Qm.name] = Qm.shader);
-    const zm = {
-      name: Hm,
-      shader: hm
+
+    function zk(kk) {
+      return 63 & kk
+    }
+
+    function Ak(kk) {
+      return kk >> 6
+    }
+
+    function yk(kk, mk, Gk, Qk, hk, ck) {
+      const xk = Gk.value,
+        Hk = Lk(mk, Gk),
+        Jk = Lk(mk, Gk);
+      Gk.value += 4;
+      const dk = Lk(mk, Gk);
+      if (Gk.value += 4, Hk < 0 || Hk >= ek || Jk < 0 || Jk >= ek) throw new Error("Wrong HUF_ENCSIZE");
+      const Zk = new Array(ek),
+        jk = new Array(Xk);
+      ! function(kk) {
+        for (let mk = 0; mk < Xk; mk++) kk[mk] = {}, kk[mk].len = 0, kk[mk].lit = 0, kk[mk].p = null
+      }(jk);
+      if (Vk(kk, Gk, Qk - (Gk.value - xk), Hk, Jk, Zk), dk > 8 * (Qk - (Gk.value - xk))) throw new Error("Wrong hufUncompress");
+      ! function(kk, mk, Gk, Qk) {
+        for (; mk <= Gk; mk++) {
+          const Gk = Ak(kk[mk]),
+            hk = zk(kk[mk]);
+          if (Gk >> hk) throw new Error("Invalid table entry");
+          if (hk > nk) {
+            const kk = Qk[Gk >> hk - nk];
+            if (kk.len) throw new Error("Invalid table entry");
+            if (kk.lit++, kk.p) {
+              const mk = kk.p;
+              kk.p = new Array(kk.lit);
+              for (let Gk = 0; Gk < kk.lit - 1; ++Gk) kk.p[Gk] = mk[Gk]
+            } else kk.p = new Array(1);
+            kk.p[kk.lit - 1] = mk
+          } else if (hk) {
+            let kk = 0;
+            for (let ck = 1 << nk - hk; ck > 0; ck--) {
+              const ck = Qk[(Gk << nk - hk) + kk];
+              if (ck.len || ck.p) throw new Error("Invalid table entry");
+              ck.len = hk, ck.lit = mk, kk++
+            }
+          }
+        }
+      }(Zk, Hk, Jk, jk),
+      function(kk, mk, Gk, Qk, hk, ck, xk, Hk, Jk) {
+        let dk = 0,
+          Zk = 0;
+        const jk = xk,
+          Mk = Math.trunc(Qk.value + (hk + 7) / 8);
+        for (; Qk.value < Mk;) {
+          let hk = Bk(dk, Zk, Gk, Qk);
+          for (dk = hk.c, Zk = hk.lc; Zk >= nk;) {
+            const xk = mk[dk >> Zk - nk & Uk];
+            if (xk.len) {
+              Zk -= xk.len;
+              const kk = Nk(xk.lit, ck, dk, Zk, Gk, Qk, Hk, Jk, jk);
+              kk && (dk = kk.c, Zk = kk.lc)
+            } else {
+              if (!xk.p) throw new Error("hufDecode issues");
+              let mk;
+              for (mk = 0; mk < xk.lit; mk++) {
+                const nk = zk(kk[xk.p[mk]]);
+                for (; Zk < nk && Qk.value < Mk;) hk = Bk(dk, Zk, Gk, Qk), dk = hk.c, Zk = hk.lc;
+                if (Zk >= nk && Ak(kk[xk.p[mk]]) == (dk >> Zk - nk & (1 << nk) - 1)) {
+                  Zk -= nk;
+                  const kk = Nk(xk.p[mk], ck, dk, Zk, Gk, Qk, Hk, Jk, jk);
+                  kk && (dk = kk.c, Zk = kk.lc);
+                  break
+                }
+              }
+              if (mk == xk.lit) throw new Error("HufDecode issues")
+            }
+          }
+        }
+        const ek = 8 - hk & 7;
+        for (dk >>= ek, Zk -= ek; Zk > 0;) {
+          const kk = mk[dk << nk - Zk & Uk];
+          if (!kk.len) throw new Error("HufDecode issues");
+          {
+            Zk -= kk.len;
+            const mk = Nk(kk.lit, ck, dk, Zk, Gk, Qk, Hk, Jk, jk);
+            mk && (dk = mk.c, Zk = mk.lc)
+          }
+        }
+      }(Zk, jk, kk, Gk, dk, Jk, ck, hk, {
+        value: 0
+      })
+    }
+
+    function Fk(kk) {
+      return 65535 & kk
+    }
+
+    function fk(kk) {
+      const mk = Fk(kk);
+      return mk > 32767 ? mk - 65536 : mk
+    }
+
+    function rk(kk, mk) {
+      const Gk = fk(kk),
+        Qk = fk(mk),
+        hk = Gk + (1 & Qk) + (Qk >> 1);
+      return {
+        a: hk,
+        b: hk - Qk
+      }
+    }
+
+    function sk(kk, mk) {
+      const Gk = Fk(kk),
+        Qk = Fk(mk),
+        hk = Gk - (Qk >> 1) & bk;
+      return {
+        a: Qk + hk - Kk & bk,
+        b: hk
+      }
+    }
+
+    function km(kk, mk, Gk, Qk, hk, ck, xk) {
+      const Hk = xk < 16384,
+        Jk = Gk > hk ? hk : Gk;
+      let dk, Zk, jk = 1;
+      for (; jk <= Jk;) jk <<= 1;
+      for (jk >>= 1, dk = jk, jk >>= 1; jk >= 1;) {
+        Zk = 0;
+        const xk = Zk + ck * (hk - dk),
+          Jk = ck * jk,
+          Mk = ck * dk,
+          nk = Qk * jk,
+          ek = Qk * dk;
+        let Xk, Uk, gk, lk;
+        for (; Zk <= xk; Zk += Mk) {
+          let hk = Zk;
+          const ck = Zk + Qk * (Gk - dk);
+          for (; hk <= ck; hk += ek) {
+            const Gk = hk + nk,
+              Qk = hk + Jk,
+              ck = Qk + nk;
+            if (Hk) {
+              let xk = rk(kk[hk + mk], kk[Qk + mk]);
+              Xk = xk.a, gk = xk.b, xk = rk(kk[Gk + mk], kk[ck + mk]), Uk = xk.a, lk = xk.b, xk = rk(Xk, Uk), kk[hk + mk] = xk.a, kk[Gk + mk] = xk.b, xk = rk(gk, lk), kk[Qk + mk] = xk.a, kk[ck + mk] = xk.b
+            } else {
+              let xk = sk(kk[hk + mk], kk[Qk + mk]);
+              Xk = xk.a, gk = xk.b, xk = sk(kk[Gk + mk], kk[ck + mk]), Uk = xk.a, lk = xk.b, xk = sk(Xk, Uk), kk[hk + mk] = xk.a, kk[Gk + mk] = xk.b, xk = sk(gk, lk), kk[Qk + mk] = xk.a, kk[ck + mk] = xk.b
+            }
+          }
+          if (Gk & jk) {
+            const Gk = hk + Jk;
+            let Qk;
+            Qk = Hk ? rk(kk[hk + mk], kk[Gk + mk]) : sk(kk[hk + mk], kk[Gk + mk]), Xk = Qk.a, kk[Gk + mk] = Qk.b, kk[hk + mk] = Xk
+          }
+        }
+        if (hk & jk) {
+          let hk = Zk;
+          const ck = Zk + Qk * (Gk - dk);
+          for (; hk <= ck; hk += ek) {
+            const Gk = hk + nk;
+            let Qk;
+            Qk = Hk ? rk(kk[hk + mk], kk[Gk + mk]) : sk(kk[hk + mk], kk[Gk + mk]), Xk = Qk.a, kk[Gk + mk] = Qk.b, kk[hk + mk] = Xk
+          }
+        }
+        dk = jk, jk >>= 1
+      }
+      return Zk
+    }
+
+    function mm(kk) {
+      return new DataView(kk.array.buffer, kk.offset.value, kk.size)
+    }
+
+    function Gm(kk) {
+      const mk = kk.viewer.buffer.slice(kk.offset.value, kk.offset.value + kk.size),
+        Gk = new Uint8Array(function(kk) {
+          let mk = kk.byteLength;
+          const Gk = [];
+          let Qk = 0;
+          const hk = new DataView(kk);
+          for (; mk > 0;) {
+            const kk = hk.getInt8(Qk++);
+            if (kk < 0) {
+              const ck = -kk;
+              mk -= ck + 1;
+              for (let kk = 0; kk < ck; kk++) Gk.push(hk.getUint8(Qk++))
+            } else {
+              const ck = kk;
+              mk -= 2;
+              const xk = hk.getUint8(Qk++);
+              for (let kk = 0; kk < ck + 1; kk++) Gk.push(xk)
+            }
+          }
+          return Gk
+        }(mk)),
+        Qk = new Uint8Array(Gk.length);
+      return wk(Gk), Ek(Gk, Qk), new DataView(Qk.buffer)
+    }
+
+    function Qm(kk) {
+      const mk = kk.array.slice(kk.offset.value, kk.offset.value + kk.size),
+        Gk = fflate.unzlibSync(mk),
+        Qk = new Uint8Array(Gk.length);
+      return wk(Gk), Ek(Gk, Qk), new DataView(Qk.buffer)
+    }
+
+    function hm(kk) {
+      const mk = kk.array.slice(kk.offset.value, kk.offset.value + kk.size),
+        Gk = fflate.unzlibSync(mk),
+        Qk = kk.lines * kk.channels * kk.width,
+        hk = 1 == kk.type ? new Uint16Array(Qk) : new Uint32Array(Qk);
+      let ck = 0,
+        xk = 0;
+      const Hk = new Array(4);
+      for (let Jk = 0; Jk < kk.lines; Jk++)
+        for (let mk = 0; mk < kk.channels; mk++) {
+          let mk = 0;
+          switch (kk.type) {
+            case 1:
+              Hk[0] = ck, Hk[1] = Hk[0] + kk.width, ck = Hk[1] + kk.width;
+              for (let Qk = 0; Qk < kk.width; ++Qk) {
+                mk += Gk[Hk[0]++] << 8 | Gk[Hk[1]++], hk[xk] = mk, xk++
+              }
+              break;
+            case 2:
+              Hk[0] = ck, Hk[1] = Hk[0] + kk.width, Hk[2] = Hk[1] + kk.width, ck = Hk[2] + kk.width;
+              for (let Qk = 0; Qk < kk.width; ++Qk) {
+                mk += Gk[Hk[0]++] << 24 | Gk[Hk[1]++] << 16 | Gk[Hk[2]++] << 8, hk[xk] = mk, xk++
+              }
+          }
+        }
+      return new DataView(hk.buffer)
+    }
+
+    function cm(kk) {
+      const mk = kk.viewer,
+        Gk = {
+          value: kk.offset.value
+        },
+        Qk = new Uint16Array(kk.width * kk.scanlineBlockSize * (kk.channels * kk.type)),
+        hk = new Uint8Array(Mk);
+      let ck = 0;
+      const xk = new Array(kk.channels);
+      for (let dk = 0; dk < kk.channels; dk++) xk[dk] = {}, xk[dk].start = ck, xk[dk].end = xk[dk].start, xk[dk].nx = kk.width, xk[dk].ny = kk.lines, xk[dk].size = kk.type, ck += xk[dk].nx * xk[dk].ny * xk[dk].size;
+      const Hk = Ik(mk, Gk),
+        Jk = Ik(mk, Gk);
+      if (Jk >= Mk) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
+      if (Hk <= Jk)
+        for (let dk = 0; dk < Jk - Hk + 1; dk++) hk[dk + Hk] = ik(mk, Gk);
+      const Zk = new Uint16Array(jk),
+        nk = function(kk, mk) {
+          let Gk = 0;
+          for (let hk = 0; hk < jk; ++hk)(0 == hk || kk[hk >> 3] & 1 << (7 & hk)) && (mk[Gk++] = hk);
+          const Qk = Gk - 1;
+          for (; Gk < jk;) mk[Gk++] = 0;
+          return Qk
+        }(hk, Zk),
+        ek = Lk(mk, Gk);
+      yk(kk.array, mk, Gk, ek, Qk, ck);
+      for (let dk = 0; dk < kk.channels; ++dk) {
+        const kk = xk[dk];
+        for (let mk = 0; mk < xk[dk].size; ++mk) km(Qk, kk.start + mk, kk.nx, kk.size, kk.ny, kk.nx * kk.size, nk)
+      }! function(kk, mk, Gk) {
+        for (let Qk = 0; Qk < Gk; ++Qk) mk[Qk] = kk[mk[Qk]]
+      }(Zk, Qk, ck);
+      let Xk = 0;
+      const Uk = new Uint8Array(Qk.buffer.byteLength);
+      for (let jk = 0; jk < kk.lines; jk++)
+        for (let mk = 0; mk < kk.channels; mk++) {
+          const kk = xk[mk],
+            Gk = kk.nx * kk.size,
+            hk = new Uint8Array(Qk.buffer, kk.end * dk, Gk * dk);
+          Uk.set(hk, Xk), Xk += Gk * dk, kk.end += Gk
+        }
+      return new DataView(Uk.buffer)
+    }
+    var xm, Hm = Gk(43628);
+    ! function(kk) {
+      kk[kk.Float = 0] = "Float", kk[kk.HalfFloat = 1] = "HalfFloat"
+    }(xm || (xm = {}));
+    class Jm {}
+    async function dm(kk, mk, Gk, Qk) {
+      const hk = {
+        size: 0,
+        viewer: mk,
+        array: new Uint8Array(mk.buffer),
+        offset: Gk,
+        width: kk.dataWindow.xMax - kk.dataWindow.xMin + 1,
+        height: kk.dataWindow.yMax - kk.dataWindow.yMin + 1,
+        channels: kk.channels.length,
+        channelLineOffsets: {},
+        scanOrder: () => 0,
+        bytesPerLine: 0,
+        outLineWidth: 0,
+        lines: 0,
+        scanlineBlockSize: 0,
+        inputSize: null,
+        type: 0,
+        uncompress: null,
+        getter: () => 0,
+        format: 5,
+        outputChannels: 0,
+        decodeChannels: {},
+        blockCount: null,
+        byteArray: null,
+        linearSpace: !1,
+        textureType: 0
+      };
+      switch (kk.compression) {
+        case qk.NO_COMPRESSION:
+          hk.lines = 1, hk.uncompress = mm;
+          break;
+        case qk.RLE_COMPRESSION:
+          hk.lines = 1, hk.uncompress = Gm;
+          break;
+        case qk.ZIPS_COMPRESSION:
+          hk.lines = 1, hk.uncompress = Qm, await Hm.f.LoadScriptAsync(Jm.FFLATEUrl);
+          break;
+        case qk.ZIP_COMPRESSION:
+          hk.lines = 16, hk.uncompress = Qm, await Hm.f.LoadScriptAsync(Jm.FFLATEUrl);
+          break;
+        case qk.PIZ_COMPRESSION:
+          hk.lines = 32, hk.uncompress = cm;
+          break;
+        case qk.PXR24_COMPRESSION:
+          hk.lines = 16, hk.uncompress = hm, await Hm.f.LoadScriptAsync(Jm.FFLATEUrl);
+          break;
+        default:
+          throw new Error(qk[kk.compression] + " is unsupported")
+      }
+      hk.scanlineBlockSize = hk.lines;
+      const ck = {};
+      for (const Hk of kk.channels) switch (Hk.name) {
+        case "R":
+        case "G":
+        case "B":
+        case "A":
+        case "Y":
+          ck[Hk.name] = !0, hk.type = Hk.pixelType
+      }
+      let xk = !1;
+      if (ck.R && ck.G && ck.B && ck.A) hk.outputChannels = 4, hk.decodeChannels = {
+        R: 0,
+        G: 1,
+        B: 2,
+        A: 3
+      };
+      else if (ck.R && ck.G && ck.B) xk = !0, hk.outputChannels = 4, hk.decodeChannels = {
+        R: 0,
+        G: 1,
+        B: 2,
+        A: 3
+      };
+      else if (ck.R && ck.G) hk.outputChannels = 2, hk.decodeChannels = {
+        R: 0,
+        G: 1
+      };
+      else if (ck.R) hk.outputChannels = 1, hk.decodeChannels = {
+        R: 0
+      };
+      else {
+        if (!ck.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
+        hk.outputChannels = 1, hk.decodeChannels = {
+          Y: 0
+        }
+      }
+      if (1 === hk.type) switch (Qk) {
+        case xm.Float:
+          hk.getter = uk, hk.inputSize = dk;
+          break;
+        case xm.HalfFloat:
+          hk.getter = Ik, hk.inputSize = dk
+      } else {
+        if (2 !== hk.type) throw new Error("Unsupported pixelType " + hk.type + " for " + kk.compression);
+        switch (Qk) {
+          case xm.Float:
+            hk.getter = Sk, hk.inputSize = Hk;
+            break;
+          case xm.HalfFloat:
+            hk.getter = Dk, hk.inputSize = Hk
+        }
+      }
+      hk.blockCount = hk.height / hk.scanlineBlockSize;
+      for (let Hk = 0; Hk < hk.blockCount; Hk++) vk(mk, Gk);
+      const Jk = hk.width * hk.height * hk.outputChannels;
+      switch (Qk) {
+        case xm.Float:
+          hk.byteArray = new Float32Array(Jk), hk.textureType = 1, xk && hk.byteArray.fill(1, 0, Jk);
+          break;
+        case xm.HalfFloat:
+          hk.byteArray = new Uint16Array(Jk), hk.textureType = 2, xk && hk.byteArray.fill(15360, 0, Jk);
+          break;
+        default:
+          throw new Error("Unsupported type: " + Qk)
+      }
+      let Zk = 0;
+      for (const Hk of kk.channels) void 0 !== hk.decodeChannels[Hk.name] && (hk.channelLineOffsets[Hk.name] = Zk * hk.width), Zk += 2 * Hk.pixelType;
+      return hk.bytesPerLine = hk.width * Zk, hk.outLineWidth = hk.width * hk.outputChannels, "INCREASING_Y" === kk.lineOrder ? hk.scanOrder = kk => kk : hk.scanOrder = kk => hk.height - 1 - kk, 4 == hk.outputChannels ? (hk.format = 5, hk.linearSpace = !0) : (hk.format = 6, hk.linearSpace = !1), hk
+    }
+
+    function Zm(kk, mk, Gk, Qk) {
+      const hk = {
+        value: 0
+      };
+      for (let ck = 0; ck < kk.height / kk.scanlineBlockSize; ck++) {
+        const xk = Pk(Gk, Qk) - mk.dataWindow.yMin;
+        kk.size = Lk(Gk, Qk), kk.lines = xk + kk.scanlineBlockSize > kk.height ? kk.height - xk : kk.scanlineBlockSize;
+        const Hk = kk.size < kk.lines * kk.bytesPerLine && kk.uncompress ? kk.uncompress(kk) : mm(kk);
+        Qk.value += kk.size;
+        for (let Gk = 0; Gk < kk.scanlineBlockSize; Gk++) {
+          const Qk = ck * kk.scanlineBlockSize,
+            xk = Gk + kk.scanOrder(Qk);
+          if (xk >= kk.height) continue;
+          const Jk = Gk * kk.bytesPerLine,
+            dk = (kk.height - 1 - xk) * kk.outLineWidth;
+          for (let Gk = 0; Gk < kk.channels; Gk++) {
+            const Qk = mk.channels[Gk].name,
+              ck = kk.channelLineOffsets[Qk],
+              xk = kk.decodeChannels[Qk];
+            if (void 0 !== xk) {
+              hk.value = Jk + ck;
+              for (let mk = 0; mk < kk.width; mk++) {
+                const Gk = dk + mk * kk.outputChannels + xk;
+                kk.byteArray && (kk.byteArray[Gk] = kk.getter(Hk, hk))
+              }
+            }
+          }
+        }
+      }
+    }
+    Jm.DefaultOutputType = xm.HalfFloat, Jm.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
+    class jm {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData(kk, mk, Gk, Qk, hk) {
+        throw ".exr not supported in Cube."
+      }
+      loadData(kk, mk, Gk) {
+        const hk = new DataView(kk.buffer),
+          ck = {
+            value: 0
+          },
+          xk = Ok(hk, ck);
+        dm(xk, hk, ck, Jm.DefaultOutputType).then((kk => {
+          Zm(kk, xk, hk, ck);
+          const Qk = xk.dataWindow.xMax - xk.dataWindow.xMin + 1,
+            Hk = xk.dataWindow.yMax - xk.dataWindow.yMin + 1;
+          Gk(Qk, Hk, mk.generateMipMaps, !1, (() => {
+            const Gk = mk.rU();
+            mk.format = xk.format, mk.type = kk.textureType, mk.invertY = !1, mk._gammaSpace = !xk.linearSpace, kk.byteArray && Gk._uploadDataToTextureDirectly(mk, kk.byteArray, 0, 0, void 0, !0)
+          }))
+        })).catch((kk => {
+          Qk.c.Error("Failed to load EXR texture: ", kk)
+        }))
+      }
+    }
+    async function Mm(kk) {
+      const mk = new DataView(kk),
+        Gk = {
+          value: 0
+        },
+        hk = Ok(mk, Gk);
+      try {
+        const kk = await dm(hk, mk, Gk, xm.Float);
+        return Zm(kk, hk, mk, Gk), kk.byteArray ? {
+          width: hk.dataWindow.xMax - hk.dataWindow.xMin + 1,
+          height: hk.dataWindow.yMax - hk.dataWindow.yMin + 1,
+          data: new Float32Array(kk.byteArray)
+        } : (Qk.c.Error("Failed to decode EXR data: No byte array available."), {
+          width: 0,
+          height: 0,
+          data: null
+        })
+      } catch (ck) {
+        Qk.c.Error("Failed to load EXR data: ", ck)
+      }
+      return {
+        width: 0,
+        height: 0,
+        data: null
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

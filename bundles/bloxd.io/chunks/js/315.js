@@ -1,84 +1,146 @@
 export const id = 315;
 export const ids = [315];
 export const modules = {
-  41670: (EE, mE, XE) => {
-    XE.d(mE, {
-      settleGuestBackupConflict: () => LE
+  41951: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      getPlayerAchievementsRequest: () => Ck,
+      invalidatePlayerAchievements: () => Xk,
+      prefetchPlayerAchievements: () => Rk,
+      usePlayerAchievements: () => Pk
     });
-    var uE = XE(1225),
-      OE = XE(2578),
-      pE = XE(1663),
-      lE = XE(2528),
-      UE = XE(25),
-      DE = XE(2947),
-      qE = XE(1547),
-      CE = XE(1159),
-      IE = XE(1448),
-      cE = XE(2966);
-    async function LE() {
-      try {
-        await lE.b;
-        const mE = await IE.userContextManager.getCurrentUserContext(),
-          XE = CE.d.heldConflict();
-        if (null === XE) return;
-        if (!ME(mE, XE)) return void eE("held", XE);
-        let uE;
+    var Qk = Gk(68),
+      hk = Gk(2161),
+      ck = Gk.n(hk),
+      xk = Gk(730),
+      Hk = Gk(745),
+      Jk = Gk(2349),
+      dk = Gk(1958),
+      Zk = Gk(2174),
+      jk = Gk(2168),
+      Mk = Gk(1355);
+    const nk = new(ck())({
+        ttl: 6e4,
+        max: 100
+      }),
+      ek = new Set;
+
+    function Xk() {
+      nk.clear();
+      for (const kk of ek) kk()
+    }
+
+    function Uk(kk) {
+      var mk, Gk, Qk;
+      return `${null!==(mk=kk.playerUrlId)&&void 0!==mk?mk:""}|${null!==(Gk=kk.playerLowerCaseName)&&void 0!==Gk?Gk:""}|${null!==(Qk=kk.achScope)&&void 0!==Qk?Qk:""}|${!0===kk.achAll}`
+    }
+    const gk = new Set([420, 435]),
+      lk = new WeakSet;
+    const pk = 1500;
+
+    function qk(kk, mk) {
+      const Gk = Uk(mk),
+        Qk = nk.get(Gk);
+      if ((null === Qk || void 0 === Qk ? void 0 : Qk.userContext) === kk) return Qk.response;
+      const hk = async function(kk, mk) {
         try {
-          uE = await (0, IE.postJsonWithMetricsCookiesAndJsonResponse)(`${qE.clientSideServerUrls.indexUrl}/index/guest-backup/yield`, {
-            token: XE.backup.token,
-            unread: XE.unread
-          }, {
-            retries: 2
-          }, mE.getMetricsCookies())
-        } catch (EE) {
-          return console.error("Couldn't ask whether the page's guest gives way to the app's guest backup's:", EE), void eE("held", XE)
+          return await kk()
+        } catch (Qk) {
+          var Gk;
+          if (!(Qk instanceof xk.b) || 429 !== Qk.httpCode) throw Qk;
+          if (await (0, Hk.L)((0, Zk.f)(Math.max(pk, null !== (Gk = Qk.retryAfterMs) && void 0 !== Gk ? Gk : 0))), !mk()) throw lk.add(Qk), Qk;
+          return kk()
         }
-        await async function(EE, mE) {
-          if ("reason" in mE) {
-            var XE;
-            return "hasProgress" === mE.reason && (null === (XE = CE.d.heldConflict()) || void 0 === XE ? void 0 : XE.pageAccountId) !== EE.pageAccountId ? void eE("held", EE) : (await CE.d.settle(), void eE("hasProgress" === mE.reason ? "II" : mE.reason, EE))
-          }
-          if (!ME(await IE.userContextManager.getCurrentUserContext(), EE)) return void eE("held", EE);
-          const {
-            backup: uE
-          } = EE;
-          eE("yielded", EE);
-          const {
-            gameAccountReleased: OE
-          } = mE, pE = await (0, cE.g)(uE, {
-            leftKeepsGameAccount: !OE,
-            gameAccountReleased: OE
-          });
-          if (pE !== uE.accountId) return void console.error(`The app's guest backup gave the device ${uE.accountId}, but it signed in as ${pE}`);
-          (0, DE.f)(await IE.userContextManager.getCurrentUserContext(), "welcomeBack")
-        }(XE, uE)
-      } catch (EE) {
-        console.error("Failed to settle the app's guest backup's conflict:", EE)
+      }((() => dk.b.makeSocialApiRequest("/social/get-player-achievements", kk, mk)), (() => {
+        var kk;
+        return (null === (kk = nk.get(Gk)) || void 0 === kk ? void 0 : kk.response) === hk
+      })).then((kk => function(kk) {
+        var mk, Gk;
+        return null === kk.achView ? kk : {
+          ...kk,
+          achReleasedScopes: null !== (mk = kk.achReleasedScopes) && void 0 !== mk ? mk : [],
+          achOwnAll: null !== (Gk = kk.achOwnAll) && void 0 !== Gk ? Gk : null
+        }
+      }(kk)));
+      return nk.set(Gk, {
+        userContext: kk,
+        response: hk
+      }), hk.catch((kk => {
+        var mk;
+        ! function(kk) {
+          kk instanceof xk.b && gk.has(kk.httpCode) || kk instanceof Error && lk.has(kk) || (0, Jk.reportClientError)("uncaught", kk, `achievements_${(0,jk.h)(kk)}`)
+        }(kk), (null === (mk = nk.get(Gk)) || void 0 === mk ? void 0 : mk.response) === hk && nk.delete(Gk)
+      })), hk
+    }
+
+    function Ck(kk) {
+      return kk.urlId ? {
+        playerUrlId: kk.urlId
+      } : {
+        playerLowerCaseName: kk.name.toLowerCase()
       }
     }
 
-    function ME(EE, mE) {
-      let {
-        whamm: XE,
-        type: pE
-      } = EE;
-      return XE === mE.pageAccountId && null !== pE && (pE === uE.b.ANONYMOUS || (0, OE.c)(pE)) && !(0, UE.h)(UE.e.get("gameState"))
+    function Rk(kk, mk) {
+      qk(kk, Ck(mk))
     }
 
-    function eE(EE, mE) {
-      let {
-        unread: XE,
-        pageAccountId: uE,
-        backup: OE
-      } = mE;
-      (0, pE.logClientLineFromEveryPage)("guest_backup_conflict", {
-        outcome: EE,
-        unread: XE ? "1" : "0",
-        page: uE,
-        backup: OE.accountId
-      })
+    function Pk(kk) {
+      const {
+        userContext: mk,
+        isUserContextUpdating: Gk
+      } = (0, Mk.b)(), hk = null === kk || void 0 === kk ? void 0 : kk.playerUrlId, ck = null === kk || void 0 === kk ? void 0 : kk.playerLowerCaseName, xk = null === kk || void 0 === kk ? void 0 : kk.achScope, Hk = null === kk || void 0 === kk ? void 0 : kk.achAll, Jk = kk && Uk(kk), [dk, Zk] = (0, Qk.useState)({
+        key: null,
+        userContext: null,
+        state: {
+          status: "loading"
+        }
+      }), [jk, nk] = (0, Qk.useState)(0);
+      return (0, Qk.useEffect)((() => {
+        const kk = () => {
+          nk((kk => kk + 1))
+        };
+        return ek.add(kk), () => {
+          ek.delete(kk)
+        }
+      }), []), (0, Qk.useEffect)((() => {
+        if (null === Jk || Gk) return;
+        let kk = !0;
+        return Zk((kk => kk.key === Jk && kk.userContext === mk && "loaded" === kk.state.status ? kk : {
+          key: Jk,
+          userContext: mk,
+          state: {
+            status: "loading"
+          }
+        })), qk(mk, {
+          playerUrlId: hk,
+          playerLowerCaseName: ck,
+          achScope: xk,
+          achAll: Hk
+        }).then((Gk => {
+          kk && Zk({
+            key: Jk,
+            userContext: mk,
+            state: {
+              status: "loaded",
+              response: Gk
+            }
+          })
+        })).catch((Gk => {
+          console.error("Failed to load player achievements", Gk), kk && Zk({
+            key: Jk,
+            userContext: mk,
+            state: {
+              status: "failed"
+            }
+          })
+        })), () => {
+          kk = !1
+        }
+      }), [Jk, Gk, mk, jk]), dk.key === Jk ? dk.state : {
+        status: "loading"
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);

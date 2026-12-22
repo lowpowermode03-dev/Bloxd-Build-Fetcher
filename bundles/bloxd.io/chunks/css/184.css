@@ -1,477 +1,3 @@
-.ShaderPackInformation {
-  display: flex;
-  flex-direction: column;
-  gap: .5rem;
-  padding-bottom: 1rem;
-  width: 100%
-}
-
-.ShaderPackInformation .BackButton {
-  font-size: 2rem;
-  padding-left: .3rem
-}
-
-.ShaderPackInformation .ShaderPackInformationBody {
-  container: shaderPackBody/inline-size;
-  align-self: center;
-  display: flex;
-  flex-direction: column;
-  gap: .5rem;
-  max-width: max(115.5555555556vh, 50rem);
-  width: 100%
-}
-
-.ShaderPackInformation .ShaderPackInformationBody>.ShaderPackPreviews {
-  align-self: center
-}
-
-.ShaderPackInformation .ShaderPackInformationMessage {
-  align-items: center;
-  color: #adadad;
-  display: flex;
-  flex-direction: column;
-  font-size: 1.2rem;
-  gap: 1rem;
-  padding-top: 4rem;
-  text-align: center
-}
-
-.ShaderPackInformation .ShaderPackInformationMessage .LogoLoaderOuter {
-  font-size: 3rem
-}
-
-.ShaderPackInformation .ShaderPackInformationHeader {
-  grid-gap: .75rem;
-  align-items: center;
-  display: grid;
-  gap: .75rem;
-  grid-template-columns: 1fr minmax(0, auto) 1fr;
-  padding: .5rem 0
-}
-
-.ShaderPackInformation .ShaderPackInformationHeader h1 {
-  font-size: 2.2rem;
-  grid-column: 2;
-  line-height: 2.6rem;
-  margin: 0;
-  overflow-wrap: anywhere;
-  text-align: center
-}
-
-.ShaderPackInformation .ShaderPackInformationHeader .ShaderPackInformationActions {
-  grid-column: 3;
-  justify-self: end;
-  margin-block: -.2166666667rem
-}
-
-@container shaderPackBody (max-width: 40rem) {
-
-  .ShaderPackInformation .ShaderPackInformationHeader .ShaderPackInformationActions,
-  .ShaderPackInformation .ShaderPackInformationHeader h1 {
-    grid-column: 1/-1
-  }
-
-  .ShaderPackInformation .ShaderPackInformationHeader .ShaderPackInformationActions {
-    justify-self: center;
-    margin-block: 0 .4166666667rem
-  }
-}
-
-.ShaderPackInformation .ShaderPackInformationActions {
-  zoom: 1.2;
-  align-items: flex-start;
-  display: flex;
-  gap: .5rem
-}
-
-.ShaderPackInformation .ShaderPackInformationActions .ShaderPackInformationLike {
-  box-sizing: border-box;
-  height: 2.6rem;
-  padding: 0 .6rem
-}
-
-.ShaderPackInformation .ShaderPackInformationActions .ShaderPackUse {
-  align-items: flex-end;
-  display: flex;
-  flex-direction: column;
-  font-size: 1.2rem;
-  gap: .3rem
-}
-
-.ShaderPackInformation .ShaderPackInformationActions .ShaderPackUse .ShaderPackUseNote {
-  color: #adadad;
-  font-size: .95rem;
-  max-width: 16rem;
-  text-align: right
-}
-
-.ShaderPackInformation .ShaderPackInformationActions .ShaderPackUse .ShaderPackUseNote.Error {
-  color: #f39898
-}
-
-.ShaderPackInformation .ShaderPackSectionTitle {
-  font-size: 1.4rem;
-  margin: 0
-}
-
-.ShaderPackInformation .ShaderPackFacts {
-  display: flex;
-  flex-direction: column;
-  gap: .75rem
-}
-
-.ShaderPackInformation .ShaderPackFacts .ShaderPackDescription {
-  font-size: 1.15rem;
-  margin: 0;
-  overflow-wrap: anywhere;
-  white-space: pre-wrap
-}
-
-.ShaderPackInformation .ShaderPackFacts>.ShaderPackInformationActions {
-  align-self: flex-end
-}
-
-@container shaderPackBody (max-width: 40rem) {
-  .ShaderPackInformation .ShaderPackFacts>.ShaderPackInformationActions {
-    align-self: center
-  }
-}
-
-.ShaderPackInformation .ShaderPackFacts:has(.ProfilePreview)>.ShaderPackInformationActions {
-  margin-bottom: .4166666667rem
-}
-
-.ShaderPackInformation .ShaderPackFacts .ShaderPackFeatureList {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .4rem
-}
-
-.ShaderPackInformation .ShaderPackFacts .ShaderPackFeatureList .ShaderPackAuthor {
-  align-items: center;
-  display: flex;
-  gap: .4rem;
-  margin-right: .4rem
-}
-
-.ShaderPackInformation .ShaderPackFacts .ShaderPackFeatureList .ShaderPackBloxdhubLogo {
-  display: flex;
-  flex-shrink: 0
-}
-
-.ShaderPackInformation .ShaderPackFacts .ShaderPackFeatureList .ShaderPackBloxdhubLogo img {
-  border-radius: 0;
-  height: 1.7rem;
-  width: 1.7rem
-}
-
-.ShaderPackInformation .ShaderPackFacts .ShaderPackFeatureList .ShaderPackBloxdhubName {
-  align-items: center;
-  border-radius: 0;
-  display: flex;
-  font-size: 1rem;
-  font-weight: 700;
-  gap: .4rem;
-  height: 1.7rem;
-  padding-left: .6rem
-}
-
-@media(hover:hover) {
-  .ShaderPackInformation .ShaderPackFacts .ShaderPackFeatureList .ShaderPackBloxdhubName:hover {
-    background-color: rgba(57, 73, 128, .6)
-  }
-}
-
-.ShaderPackInformation .ShaderPackFacts .ShaderPackFeatureList .ShaderPackBloxdhubName.pad-focused {
-  background-color: rgba(57, 73, 128, .6)
-}
-
-@media(hover:none) {
-  .ShaderPackInformation .ShaderPackFacts .ShaderPackFeatureList .ShaderPackBloxdhubName:active {
-    background-color: rgba(57, 73, 128, .6)
-  }
-}
-
-.ShaderPackInformation .ShaderPackFacts .ShaderPackFeatureList .ShaderPackBloxdhubName img {
-  border-radius: 0;
-  height: 1.7rem;
-  width: 1.7rem
-}
-
-.ShaderPackInformation .ShaderPackFacts .ShaderPackFeatureList .ShaderPackFeature {
-  align-items: center;
-  background-color: #3c4b68;
-  box-sizing: border-box;
-  color: inherit;
-  display: flex;
-  font-size: 1rem;
-  height: 1.7rem;
-  padding: 0 .6rem;
-  text-decoration: none;
-  transition: color .2s
-}
-
-@media(hover:hover) {
-  .ShaderPackInformation .ShaderPackFacts .ShaderPackFeatureList .ShaderPackFeature:hover {
-    color: #ffb914
-  }
-}
-
-.ShaderPackInformation .ShaderPackFacts .ShaderPackFeatureList .ShaderPackFeature.pad-focused {
-  color: #ffb914
-}
-
-@media(hover:none) {
-  .ShaderPackInformation .ShaderPackFacts .ShaderPackFeatureList .ShaderPackFeature:active {
-    color: #ffb914
-  }
-}
-
-.ShaderPackInformation .ShaderPackFacts .ShaderPackFactList {
-  grid-gap: .5rem;
-  display: grid;
-  gap: .5rem;
-  grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
-  margin: 0
-}
-
-.ShaderPackInformation .ShaderPackFacts .ShaderPackFactList div {
-  background-color: rgba(57, 73, 128, .4);
-  padding: .5rem .75rem
-}
-
-.ShaderPackInformation .ShaderPackFacts .ShaderPackFactList dt {
-  color: #adadad;
-  font-size: .95rem
-}
-
-.ShaderPackInformation .ShaderPackFacts .ShaderPackFactList dd {
-  font-size: 1.2rem;
-  margin: 0
-}
-
-.ShaderPackOwnerPanel {
-  background-color: rgba(57, 73, 128, .4);
-  display: flex;
-  flex-direction: column;
-  gap: .75rem;
-  padding: .75rem
-}
-
-.ShaderPackOwnerPanel .ShaderPackOwnerNotice {
-  align-items: flex-start;
-  color: #82b3f5;
-  display: flex;
-  font-size: 1.1rem;
-  gap: .5rem
-}
-
-.ShaderPackOwnerPanel .ShaderPackOwnerNotice.Warning {
-  color: #ffd572
-}
-
-.ShaderPackOwnerPanel .ShaderPackOwnerNotice .ShaderPackOwnerNoticeDetail {
-  color: #d2d2d2;
-  font-size: .95rem;
-  margin: .3rem 0 0;
-  overflow-wrap: anywhere;
-  white-space: pre-wrap
-}
-
-.ShaderPackOwnerPanel .ShaderPackOwnerError {
-  color: #f39898;
-  font-size: 1.05rem
-}
-
-.ShaderPackOwnerPanel .ShaderPackOwnerActions {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  font-size: 1.1rem;
-  gap: .5rem
-}
-
-.ShaderPackPreviews {
-  display: flex;
-  flex-direction: column;
-  gap: .5rem;
-  width: min(100%, 115.5555555556vh)
-}
-
-.ShaderPackPreviews .ShaderPackViewPicker {
-  align-self: center;
-  max-width: 100%
-}
-
-.ShaderPackPreviews .ShaderPackCompare,
-.ShaderPackPreviews .ShaderPackPreviewMain {
-  aspect-ratio: 16/9;
-  box-sizing: border-box;
-  display: block;
-  overflow: hidden;
-  position: relative;
-  width: 100%
-}
-
-.ShaderPackPreviews .ShaderPackCompare img,
-.ShaderPackPreviews .ShaderPackPreviewMain img {
-  display: block;
-  height: 100%;
-  object-fit: cover;
-  width: 100%
-}
-
-.ShaderPackPreviews .ShaderPackPreviewMain {
-  font: inherit;
-  letter-spacing: inherit;
-  padding: 0
-}
-
-.ShaderPackPreviews .ShaderPackPreviewMain:enabled {
-  cursor: zoom-in
-}
-
-.ShaderPackPreviews .ShaderPackCompare {
-  --line: 0.25rem;
-  cursor: ew-resize;
-  touch-action: pan-y;
-  -webkit-user-select: none;
-  user-select: none
-}
-
-.ShaderPackPreviews .ShaderPackCompare .ShaderPackCompareLine,
-.ShaderPackPreviews .ShaderPackCompare .ShaderPackComparePack {
-  left: 0;
-  position: absolute;
-  top: 0
-}
-
-.ShaderPackPreviews .ShaderPackCompare .ShaderPackCompareLine {
-  background: linear-gradient(90deg, #ff6b9d, #ffa64d, gold, #7dd87d, #6bb5ff, #c084fc, #ff6b9d) 0 0/33.3333333333% 100% repeat-x;
-  clip-path: inset(0 calc(100% - var(--split) - var(--line)/2) 0 0);
-  height: 100%;
-  pointer-events: none;
-  width: 100%
-}
-
-.ShaderPackPreviews .ShaderPackCompare .ShaderPackCompareBaseline {
-  background-size: cover
-}
-
-.ShaderPackPreviews .ShaderPackCompare .ShaderPackCompareNotice,
-.ShaderPackPreviews .ShaderPackCompare .ShaderPackComparePack {
-  clip-path: inset(var(--line) calc(100% - var(--split) + var(--line)/2) var(--line) 0)
-}
-
-.ShaderPackPreviews .ShaderPackCompare:focus-visible {
-  outline: .15rem solid #ffb914
-}
-
-.ShaderPackPreviews .ShaderPackPreviewStage {
-  position: relative
-}
-
-.ShaderPackPreviews .ShaderPackPreviewStage .ShaderPackStageButton {
-  background: none;
-  border: none;
-  bottom: 0;
-  color: inherit;
-  cursor: pointer;
-  font: inherit;
-  font-size: 1.2rem;
-  padding: .5rem;
-  position: absolute
-}
-
-.ShaderPackPreviews .ShaderPackPreviewStage .ShaderPackStageButton .ShaderPackStageButtonFace {
-  align-items: center;
-  background-color: rgba(23, 29, 51, .6);
-  display: flex;
-  gap: .3em;
-  padding: .2em .5em
-}
-
-@media(hover:hover) {
-  .ShaderPackPreviews .ShaderPackPreviewStage .ShaderPackStageButton:hover .ShaderPackStageButtonFace {
-    background-color: rgba(23, 29, 51, .85)
-  }
-}
-
-.ShaderPackPreviews .ShaderPackPreviewStage .ShaderPackStageButton.pad-focused .ShaderPackStageButtonFace {
-  background-color: rgba(23, 29, 51, .85)
-}
-
-@media(hover:none) {
-  .ShaderPackPreviews .ShaderPackPreviewStage .ShaderPackStageButton:active .ShaderPackStageButtonFace {
-    background-color: rgba(23, 29, 51, .85)
-  }
-}
-
-.ShaderPackPreviews .ShaderPackPreviewStage .ShaderPackStageButton.Left {
-  left: 0
-}
-
-.ShaderPackPreviews .ShaderPackPreviewStage .ShaderPackStageButton.Right {
-  right: 0
-}
-
-.ShaderPackFullSize {
-  align-items: center;
-  background-color: rgba(23, 29, 51, .85);
-  cursor: zoom-out;
-  display: flex;
-  inset: 0;
-  justify-content: center;
-  position: fixed;
-  z-index: 16
-}
-
-.ShaderPackFullSize .ShaderPackFullSizeImage {
-  aspect-ratio: 16/9;
-  background-size: cover;
-  width: min(100vw, 177.7777777778vh);
-  width: min(100vw, 177.7777777778dvh)
-}
-
-.ShaderPackFullSize .ShaderPackFullSizeClose {
-  font-size: 2.4rem;
-  position: absolute;
-  right: 1rem;
-  top: 1rem
-}
-
-.ShaderPackPreviewsNotice {
-  --diagonal: 29.3577535428deg;
-  container-type: size;
-  align-items: center;
-  display: flex;
-  inset: 0;
-  justify-content: center;
-  overflow: hidden;
-  pointer-events: none;
-  position: absolute
-}
-
-.ShaderPackCardTile .ShaderPackPreviewsNotice {
-  --diagonal: 33.690067526deg
-}
-
-.ShaderPackPreviewsNotice>span {
-  background-color: rgba(40, 51, 90, .85);
-  color: #fff;
-  flex: none;
-  font-size: 4.5cqw;
-  font-weight: 700;
-  opacity: .5;
-  padding: .2em .6em;
-  text-align: center;
-  text-transform: uppercase;
-  transform: rotate(var(--diagonal));
-  white-space: nowrap;
-  width: 150cqw
-}
-
 @keyframes rainbowShimmer {
   0% {
     transform: translateX(0)
@@ -571,42 +97,377 @@
   }
 }
 
-.ShaderPackViewPicker {
+.PlayerProfileFriendsFeed {
   display: flex;
-  gap: .4rem;
-  min-width: 0;
-  overflow-x: auto
+  flex-direction: column;
+  gap: .75rem;
+  max-width: 50rem
 }
 
-.ShaderPackViewPicker .ShaderPackViewOption {
-  aspect-ratio: 16/9;
-  background-color: #394980;
-  border: .15rem solid transparent;
-  color: inherit;
-  cursor: pointer;
-  flex-shrink: 0;
-  font: inherit;
-  padding: 0;
+.PlayerProfileFriendsFeed .PlayerProfileFriendsFeedMore {
+  align-self: flex-start
+}
+
+.PlayerProfileFriendsFeed .PlayerProfileFriendsFeedSeeAll {
+  align-self: flex-start;
+  color: #82b3f5;
+  font-size: .9rem;
+  margin-top: -.35rem;
   position: relative;
-  width: 7rem
+  text-decoration: none
 }
 
-.ShaderPackViewPicker .ShaderPackViewOption img {
-  display: block;
-  height: 100%;
-  object-fit: cover;
-  width: 100%
+@media(pointer:coarse) {
+  .PlayerProfileFriendsFeed .PlayerProfileFriendsFeedSeeAll {
+    box-sizing: border-box;
+    line-height: 1.25;
+    margin-top: -.75rem;
+    min-height: 44px;
+    min-width: 44px;
+    padding-bottom: max(0px, 44px - .75rem - 1.25em);
+    padding-top: .75rem
+  }
 }
 
-.ShaderPackViewPicker .ShaderPackViewOption span {
+@media(hover:hover) {
+  .PlayerProfileFriendsFeed .PlayerProfileFriendsFeedSeeAll:hover {
+    color: #fff;
+    text-decoration: underline
+  }
+}
+
+.PlayerProfileFriendsFeed .PlayerProfileFriendsFeedSeeAll.pad-focused {
+  color: #fff;
+  text-decoration: underline
+}
+
+@media(hover:none) {
+  .PlayerProfileFriendsFeed .PlayerProfileFriendsFeedSeeAll:active {
+    color: #fff;
+    text-decoration: underline
+  }
+}
+
+.PlayerProfileFriendsFeed .PlayerProfileFriendsFeedSeeAll:focus-visible {
+  color: #fff;
+  text-decoration: underline
+}
+
+.PlayerProfileFriendsFeedList {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  padding: .75rem 1rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay {
+  display: flex;
+  flex-direction: column;
+  gap: .25rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedDayLabel {
+  color: #d2d2d2;
+  font-size: .85rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  margin: 0;
+  padding: 0
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow {
+  align-content: center;
+  align-items: flex-start;
+  border-top: 1px solid hsla(0, 0%, 96%, .1);
+  box-sizing: border-box;
+  column-gap: .6rem;
+  display: flex;
+  flex-wrap: wrap;
+  min-height: 2.5rem;
+  padding: .2375rem 0
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow:first-child {
+  border-top: none
+}
+
+@media(pointer:coarse) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow {
+    min-height: 44px;
+    padding: .35rem 0
+  }
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowHead {
+  flex-shrink: 0;
+  font-size: 1.35rem;
+  line-height: 0
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowHead[href] {
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowHead[href]:before {
+    content: "";
+    inset: max(-1*0.75rem, min(0px, (100% - 44px)/2)) max(.6rem/-2, min(0px, (100% - 44px)/2)) max(-1*0.75rem, min(min(0px, (100% - 44px)/2), 100% - 44px - max(-1 * .75rem, min(0px, (100% - 44px)/2))));
+    position: absolute
+  }
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowKind {
   align-items: center;
   display: flex;
-  font-size: 1rem;
-  inset: 0;
+  flex-shrink: 0;
+  font-size: 1.1rem;
+  height: 2.025rem;
   justify-content: center;
-  position: absolute
+  width: 1.5rem
 }
 
-.ShaderPackViewPicker .ShaderPackViewOption.Selected {
-  border-color: #ffb914
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowKind.PlayerProfileFriendsFeedRowKind-played {
+  color: #65dbf5
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowKind.PlayerProfileFriendsFeedRowKind-achievements {
+  color: #ffb914
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowKind.PlayerProfileFriendsFeedRowKind-published {
+  color: #b974e2
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowKind.PlayerProfileFriendsFeedRowKind-streakMilestone {
+  color: #ff922b
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowKind.PlayerProfileFriendsFeedRowKind-streakLost {
+  color: #f39898
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowKind.PlayerProfileFriendsFeedRowAchievement {
+  font-size: .6rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText {
+  flex: 1 1;
+  line-height: 1.4;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding: calc(1.0125rem - .7em) 0
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedGame,
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedName {
+  font-weight: 800
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedLink {
+  color: inherit;
+  position: relative;
+  text-decoration: none
+}
+
+@media(pointer:coarse) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedLink:before {
+    content: "";
+    inset: max(-1*0.75rem, min(0px, (100% - 44px)/2)) max(.5em/-2, min(0px, (100% - 44px)/2)) max(-1*0.75rem, min(min(0px, (100% - 44px)/2), 100% - 44px - max(-1 * .75rem, min(0px, (100% - 44px)/2))));
+    position: absolute
+  }
+}
+
+@media(hover:hover) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedLink:hover {
+    text-decoration: underline
+  }
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedLink.pad-focused {
+  text-decoration: underline
+}
+
+@media(hover:none) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedLink:active {
+    text-decoration: underline
+  }
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedLink:focus-visible {
+  outline: 2px solid #ffb914
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedAchievementMore {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  color: #82b3f5;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  text-align: inherit;
+  text-decoration: underline;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(pointer:coarse) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedAchievementMore:before {
+    content: "";
+    inset: max(-1*0.75rem, min(0px, (100% - 44px)/2)) max(.5em/-2, min(0px, (100% - 44px)/2)) max(-1*0.75rem, min(min(0px, (100% - 44px)/2), 100% - 44px - max(-1 * .75rem, min(0px, (100% - 44px)/2))));
+    position: absolute
+  }
+}
+
+@media(hover:hover) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedAchievementMore:hover {
+    color: #fff
+  }
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedAchievementMore.pad-focused {
+  color: #fff
+}
+
+@media(hover:none) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedAchievementMore:active {
+    color: #fff
+  }
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowText .PlayerProfileFriendsFeedAchievementMore:focus-visible {
+  outline: 2px solid #ffb914
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowTime {
+  color: #d2d2d2;
+  flex-shrink: 0;
+  font-size: .85rem;
+  white-space: nowrap
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievementSingle {
+  color: #d2d2d2;
+  flex-basis: 100%;
+  font-size: .85rem;
+  padding: 0 0 .5rem 4.725rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements {
+  display: flex;
+  flex-basis: 100%;
+  flex-direction: column;
+  gap: .5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0 0 .6rem 4.725rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementItem {
+  align-items: center;
+  display: flex;
+  gap: .6rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementItem .AchievementIcon {
+  flex-shrink: 0;
+  font-size: .8rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementItem .PlayerProfileFriendsFeedRowKind {
+  font-size: 1.3rem;
+  height: auto;
+  width: 2rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementItem .PlayerProfileFriendsFeedRowAchievementText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementItem .PlayerProfileFriendsFeedRowAchievementText .PlayerProfileFriendsFeedRowAchievementTitle {
+  font-weight: 800
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementItem .PlayerProfileFriendsFeedRowAchievementText .PlayerProfileFriendsFeedRowAchievementDescription,
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementMore {
+  color: #d2d2d2;
+  font-size: .85rem
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementMore .PlayerProfileFriendsFeedRowAchievementMoreButton {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  color: #82b3f5;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  text-align: inherit;
+  text-decoration: underline;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(pointer:coarse) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementMore .PlayerProfileFriendsFeedRowAchievementMoreButton:before {
+    content: "";
+    inset: max(-1*1rem, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2) max(-1*0.75rem, min(min(0px, (100% - 44px)/2), 100% - 44px - max(-1 * 1rem, min(0px, (100% - 44px)/2))));
+    position: absolute
+  }
+}
+
+@media(hover:hover) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementMore .PlayerProfileFriendsFeedRowAchievementMoreButton:hover {
+    color: #fff
+  }
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementMore .PlayerProfileFriendsFeedRowAchievementMoreButton.pad-focused {
+  color: #fff
+}
+
+@media(hover:none) {
+  .PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementMore .PlayerProfileFriendsFeedRowAchievementMoreButton:active {
+    color: #fff
+  }
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementMore .PlayerProfileFriendsFeedRowAchievementMoreButton:focus-visible {
+  outline: 2px solid #ffb914
+}
+
+.PlayerProfileFriendsFeedList .PlayerProfileFriendsFeedDay .PlayerProfileFriendsFeedRows .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowAchievements .PlayerProfileFriendsFeedRowAchievementItem:focus:not(:focus-visible) {
+  outline: none
+}
+
+.PlayerProfileFriendsFeedList.PlayerProfileFriendsFeedListPortrait .PlayerProfileFriendsFeedRow {
+  row-gap: 0
+}
+
+.PlayerProfileFriendsFeedList.PlayerProfileFriendsFeedListPortrait .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowTime {
+  flex-basis: 100%;
+  padding-bottom: .35rem;
+  padding-left: 4.725rem
+}
+
+.PlayerProfileFriendsFeedList:not(.PlayerProfileFriendsFeedListPortrait) .PlayerProfileFriendsFeedRow .PlayerProfileFriendsFeedRowTime {
+  line-height: 2.025rem
 }

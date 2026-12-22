@@ -747,11 +747,11 @@
   min-width: 0
 }
 
-.HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .HomeHeaderAccountIdentity>:not(.PlayerNamePreview) {
+.HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .HomeHeaderAccountIdentity>:not(.PlayerNamePreviewWithEdit) {
   flex-shrink: 0
 }
 
-.HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .HomeHeaderAccountIdentity:has(>.LogoLoader:first-child) .PlayerNamePreview {
+.HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .HomeHeaderAccountIdentity:has(>.LogoLoader:first-child) .PlayerNamePreviewWithEdit {
   animation: PlayerNamePreviewShowAnyway 0s 1s forwards;
   visibility: hidden
 }
@@ -873,6 +873,67 @@
   padding: 0 .3em
 }
 
+.HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .PlayerNamePreviewWithEdit {
+  align-items: stretch;
+  display: flex;
+  min-width: 0
+}
+
+.HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .PlayerNamePreviewEdit {
+  align-items: center;
+  background: none;
+  background-color: rgba(57, 73, 128, .45);
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  color: #adadad;
+  cursor: pointer;
+  display: flex;
+  flex: none;
+  font: inherit;
+  font-size: 1.04rem;
+  justify-content: center;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  min-width: 44px;
+  padding: 0;
+  position: relative;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit;
+  transition: color .2s
+}
+
+@media(pointer:coarse) {
+  .HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .PlayerNamePreviewEdit:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) max(.5rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+@media(hover:hover) {
+  .HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .PlayerNamePreviewEdit:hover {
+    color: #fff
+  }
+}
+
+.HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .PlayerNamePreviewEdit.pad-focused {
+  color: #fff
+}
+
+@media(hover:none) {
+  .HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .PlayerNamePreviewEdit:active {
+    color: #fff
+  }
+}
+
+.HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .PlayerNamePreviewEdit[data-pressing] {
+  box-shadow: inset 0 0 0 2px #ffb914;
+  transition: none
+}
+
 .HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .PlayerNamePreview {
   align-items: center;
   background: none;
@@ -906,13 +967,6 @@
 
 .HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .PlayerNamePreview>.TextFromServer {
   overflow: hidden
-}
-
-.HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .PlayerNamePreview .PlayerNamePreviewIcon {
-  color: #adadad;
-  flex: none;
-  font-size: .65em;
-  margin: 0 .3em 0 .4em
 }
 
 .HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .PlayerNamePreview.PlayerNamePreviewLoading {
@@ -6877,7 +6931,7 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 }
 
 .MedievalPackBackground {
-  container-type: size;
+  container: medievalField/size;
   background: radial-gradient(ellipse at 50% 45%, #9c1820 0, #7e1217 45%, #530a0d 100%);
   inset: 0;
   overflow: hidden;
@@ -6918,6 +6972,24 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   transform: translate(-50%, -50%);
   -webkit-user-select: none;
   user-select: none
+}
+
+@container medievalField (min-aspect-ratio: 2/1) {
+  .MedievalPackBackground .MedievalPackBackgroundInner .MedievalRow3 {
+    display: none
+  }
+}
+
+@container medievalField (min-aspect-ratio: 3/1) {
+  .MedievalPackBackground .MedievalPackBackgroundInner .MedievalRow2 {
+    display: none
+  }
+}
+
+@container medievalField (min-aspect-ratio: 7/1) {
+  .MedievalPackBackground .MedievalPackBackgroundInner .MedievalRow1 {
+    display: none
+  }
 }
 
 .MedievalPackBackground .MedievalPackBackgroundInner .MedievalFleur {
@@ -7460,6 +7532,78 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 @container (min-height: 400px) {
   .JingleBellsPackBackground .JingleBellsPackBackgroundInner .JingleGarland.JingleGarlandExtra {
     display: flex
+  }
+}
+
+@container (max-width: 7.5em) {
+  .JingleBellsPackBackground .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag:nth-child(n+3) {
+    display: none
+  }
+}
+
+@container (max-width: 15em) {
+  .JingleBellsPackBackground .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag:nth-child(n+4) {
+    display: none
+  }
+}
+
+@container (max-width: 22.5em) {
+  .JingleBellsPackBackground .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag:nth-child(n+5) {
+    display: none
+  }
+}
+
+@container (max-width: 30em) {
+  .JingleBellsPackBackground .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag:nth-child(n+6) {
+    display: none
+  }
+}
+
+@container (max-width: 37.5em) {
+  .JingleBellsPackBackground .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag:nth-child(n+7) {
+    display: none
+  }
+}
+
+@container (max-width: 45em) {
+  .JingleBellsPackBackground .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag:nth-child(n+8) {
+    display: none
+  }
+}
+
+@container (max-width: 52.5em) {
+  .JingleBellsPackBackground .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag:nth-child(n+9) {
+    display: none
+  }
+}
+
+@container (max-width: 60em) {
+  .JingleBellsPackBackground .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag:nth-child(n+10) {
+    display: none
+  }
+}
+
+@container (max-width: 67.5em) {
+  .JingleBellsPackBackground .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag:nth-child(n+11) {
+    display: none
+  }
+}
+
+@container (max-width: 75em) {
+  .JingleBellsPackBackground .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag:nth-child(n+12) {
+    display: none
+  }
+}
+
+@container (max-width: 82.5em) {
+  .JingleBellsPackBackground .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag:nth-child(n+13) {
+    display: none
+  }
+}
+
+@container (max-width: 90em) {
+  .JingleBellsPackBackground .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag:nth-child(n+14) {
+    display: none
   }
 }
 
@@ -11366,6 +11510,10 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
   min-height: 9rem
 }
 
+.CosmeticShopDetail .CosmeticShopDetailFooter:has(.FriendGiftPickerMenu) {
+  z-index: 2
+}
+
 .CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopGiftReady {
   align-items: center;
   display: flex;
@@ -11392,6 +11540,34 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
   font-size: inherit;
   min-width: 0;
   padding: .4rem 0
+}
+
+.CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopGiftRow .CosmeticShopGiftNameColumn,
+.CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopGiftRow .CosmeticShopGiftPicker {
+  flex-grow: 1;
+  min-width: 0
+}
+
+.CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopGiftRow:has(.CosmeticShopGiftPicker, .CosmeticShopGiftNameColumn) {
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: .6rem 1.5rem;
+  justify-content: center
+}
+
+.CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopGiftRow:has(.CosmeticShopGiftPicker, .CosmeticShopGiftNameColumn) .CosmeticShopGiftNameColumn,
+.CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopGiftRow:has(.CosmeticShopGiftPicker, .CosmeticShopGiftNameColumn) .CosmeticShopGiftPicker {
+  min-width: min(22rem, 100vw - 4rem)
+}
+
+.CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopGiftRow:has(.CosmeticShopGiftPicker, .CosmeticShopGiftNameColumn) .StoreCta {
+  margin-left: 0
+}
+
+.CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopGiftRow .CosmeticShopGiftNameColumn {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem
 }
 
 .CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopGiftRow .StoreCta {
@@ -11933,6 +12109,26 @@ html[data-app-covered] .WholeAppWrapper .CosmeticShopDetail .CosmeticShopPurchas
   }
 }
 
+.PackAnimationBadges {
+  align-items: flex-end;
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  pointer-events: none;
+  position: absolute;
+  right: .4rem;
+  top: .4rem;
+  z-index: 3
+}
+
+.PackAnimationBadges.PackAnimationBadgesBesideRibbon {
+  right: 4.8rem
+}
+
+.PackAnimationBadges.PackAnimationBadgesBelowOwned {
+  top: 3.2rem
+}
+
 .PackAnimatedBadge {
   align-items: center;
   background-color: #b3820e;
@@ -11944,13 +12140,8 @@ html[data-app-covered] .WholeAppWrapper .CosmeticShopDetail .CosmeticShopPurchas
   gap: .3rem;
   line-height: 1;
   padding: .2rem .4rem;
-  pointer-events: none;
-  position: absolute;
-  right: .4rem;
   text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010;
-  text-transform: uppercase;
-  top: .4rem;
-  z-index: 3
+  text-transform: uppercase
 }
 
 .PackAnimatedBadge .svg-inline--fa,
@@ -11966,10 +12157,6 @@ html[data-app-covered] .WholeAppWrapper .CosmeticShopDetail .CosmeticShopPurchas
   stroke-linejoin: round
 }
 
-.PackAnimatedBadge.PackAnimatedBadgeBesideRibbon {
-  right: 4.8rem
-}
-
 .PackAnimatedBadge.PackAnimatedBadgeIcon {
   box-sizing: border-box;
   font-size: 1.3rem;
@@ -11983,10 +12170,6 @@ html[data-app-covered] .WholeAppWrapper .CosmeticShopDetail .CosmeticShopPurchas
   .PackAnimatedBadge.PackAnimatedBadgeIcon {
     pointer-events: auto
   }
-}
-
-.PackAnimatedBadge.PackAnimatedBadgeBelowOwned {
-  top: 3.2rem
 }
 
 .CharCustomPart {
@@ -12171,7 +12354,7 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
 
 .PremiumCurrencyBundle {
   --pileGlow: rgba(243, 138, 182, .18);
-  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-71 -71 142 142%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%2770%27><stop offset=%270.2143%27 stop-color=%27rgb%28139,132,232%29%27 stop-opacity=%270.35%27/><stop offset=%271%27 stop-color=%27rgb%28139,132,232%29%27 stop-opacity=%270%27/></radialGradient><radialGradient id=%27f2%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%2770%27><stop offset=%270.2143%27 stop-color=%27rgb%2849,41,152%29%27 stop-opacity=%270.2%27/><stop offset=%271%27 stop-color=%27rgb%2849,41,152%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -70.6L18.27 -68.2Z%27/><path fill=%27url%28%23f2%29%27 d=%27M0 0L18.27 -68.2L35.3 -61.14Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
+  --spinningRays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-71 -71 142 142%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%2770%27><stop offset=%270.2143%27 stop-color=%27rgb%28139,132,232%29%27 stop-opacity=%270.35%27/><stop offset=%271%27 stop-color=%27rgb%28139,132,232%29%27 stop-opacity=%270%27/></radialGradient><radialGradient id=%27f2%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%2770%27><stop offset=%270.2143%27 stop-color=%27rgb%2849,41,152%29%27 stop-opacity=%270.2%27/><stop offset=%271%27 stop-color=%27rgb%2849,41,152%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -70.6L18.27 -68.2Z%27/><path fill=%27url%28%23f2%29%27 d=%27M0 0L18.27 -68.2L35.3 -61.14Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
   --rayTurn: 60s;
   --boxArt: radial-gradient(circle at 50% 52%, #6b62e1, #463bd9 45%, #312998);
   --boxArtOrigin: padding-box;
@@ -12189,22 +12372,24 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
 }
 
 .PremiumCurrencyBundle:before {
-  animation: premiumCurrencyBundleRays var(--rayTurn) linear infinite;
   aspect-ratio: 1;
-  background: var(--rays) center/100% 100%;
+  background: var(--spinningRays) center/100% 100%;
   content: "";
   left: 50%;
   pointer-events: none;
   position: absolute;
   top: 52%;
-  transform: translate(-50%, -50%);
+  translate: -50% -50%;
   width: 142%;
   z-index: -1
 }
 
-@media(prefers-reduced-motion:reduce) {
+@media(prefers-reduced-motion:no-preference)and (pointer:fine) {
   .PremiumCurrencyBundle:before {
-    animation: none
+    animation-duration: var(--rayTurn);
+    animation-iteration-count: infinite;
+    animation-name: spinningRays;
+    animation-timing-function: linear
   }
 }
 
@@ -12284,21 +12469,15 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 .PremiumCurrencyBundle.PremiumCurrencyBundleTier3,
 .PremiumCurrencyBundle.PremiumCurrencyBundleTier4 {
   --pileGlow: rgba(243, 138, 182, .28);
-  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-71 -71 142 142%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%2770%27><stop offset=%270.2143%27 stop-color=%27rgb%28155,149,235%29%27 stop-opacity=%270.45%27/><stop offset=%271%27 stop-color=%27rgb%28155,149,235%29%27 stop-opacity=%270%27/></radialGradient><radialGradient id=%27f2%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%2770%27><stop offset=%270.2143%27 stop-color=%27rgb%2849,41,152%29%27 stop-opacity=%270.25%27/><stop offset=%271%27 stop-color=%27rgb%2849,41,152%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -70.27L12.2 -69.2Z%27/><path fill=%27url%28%23f2%29%27 d=%27M0 0L12.2 -69.2L24.03 -66.03Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2820%29%27/><use href=%27%23w%27 transform=%27rotate%2840%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2880%29%27/><use href=%27%23w%27 transform=%27rotate%28100%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28140%29%27/><use href=%27%23w%27 transform=%27rotate%28160%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28200%29%27/><use href=%27%23w%27 transform=%27rotate%28220%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28260%29%27/><use href=%27%23w%27 transform=%27rotate%28280%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28320%29%27/><use href=%27%23w%27 transform=%27rotate%28340%29%27/></svg>");
+  --spinningRays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-71 -71 142 142%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%2770%27><stop offset=%270.2143%27 stop-color=%27rgb%28155,149,235%29%27 stop-opacity=%270.45%27/><stop offset=%271%27 stop-color=%27rgb%28155,149,235%29%27 stop-opacity=%270%27/></radialGradient><radialGradient id=%27f2%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%2770%27><stop offset=%270.2143%27 stop-color=%27rgb%2849,41,152%29%27 stop-opacity=%270.25%27/><stop offset=%271%27 stop-color=%27rgb%2849,41,152%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -70.27L12.2 -69.2Z%27/><path fill=%27url%28%23f2%29%27 d=%27M0 0L12.2 -69.2L24.03 -66.03Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2820%29%27/><use href=%27%23w%27 transform=%27rotate%2840%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2880%29%27/><use href=%27%23w%27 transform=%27rotate%28100%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28140%29%27/><use href=%27%23w%27 transform=%27rotate%28160%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28200%29%27/><use href=%27%23w%27 transform=%27rotate%28220%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28260%29%27/><use href=%27%23w%27 transform=%27rotate%28280%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28320%29%27/><use href=%27%23w%27 transform=%27rotate%28340%29%27/></svg>");
   --rayTurn: 40s
 }
 
 .PremiumCurrencyBundle.PremiumCurrencyBundleTier5,
 .PremiumCurrencyBundle.PremiumCurrencyBundleTier6 {
   --pileGlow: rgba(243, 138, 182, .4);
-  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-71 -71 142 142%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%2770%27><stop offset=%270.2143%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270.3%27/><stop offset=%271%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270%27/></radialGradient><radialGradient id=%27f2%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%2770%27><stop offset=%270.2143%27 stop-color=%27rgb%2849,41,152%29%27 stop-opacity=%270.25%27/><stop offset=%271%27 stop-color=%27rgb%2849,41,152%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -70.15L9.16 -69.55Z%27/><path fill=%27url%28%23f2%29%27 d=%27M0 0L9.16 -69.55L18.16 -67.76Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2815%29%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2845%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2875%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28105%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28135%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28165%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28195%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28225%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28255%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28285%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28315%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/><use href=%27%23w%27 transform=%27rotate%28345%29%27/></svg>");
+  --spinningRays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-71 -71 142 142%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%2770%27><stop offset=%270.2143%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270.3%27/><stop offset=%271%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270%27/></radialGradient><radialGradient id=%27f2%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%2770%27><stop offset=%270.2143%27 stop-color=%27rgb%2849,41,152%29%27 stop-opacity=%270.25%27/><stop offset=%271%27 stop-color=%27rgb%2849,41,152%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -70.15L9.16 -69.55Z%27/><path fill=%27url%28%23f2%29%27 d=%27M0 0L9.16 -69.55L18.16 -67.76Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2815%29%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2845%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2875%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28105%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28135%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28165%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28195%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28225%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28255%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28285%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28315%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/><use href=%27%23w%27 transform=%27rotate%28345%29%27/></svg>");
   --rayTurn: 25s
-}
-
-@keyframes premiumCurrencyBundleRays {
-  to {
-    transform: translate(-50%, -50%) rotate(1turn)
-  }
 }
 
 .SeasonPassTicket {
@@ -14596,6 +14775,468 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   width: 1px
 }
 
+@keyframes friendGiftPickerMenuPop {
+  0% {
+    opacity: 0;
+    transform: translateY(-.4rem)
+  }
+}
+
+.FriendGiftPicker {
+  --pickerHeight: 4rem;
+  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  min-width: 0;
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .FriendGiftPicker {
+    gap: .8rem
+  }
+}
+
+.FriendGiftPicker .FriendGiftPickerBox {
+  display: flex;
+  min-width: 0;
+  position: relative
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerTrigger {
+  align-items: center;
+  background: none;
+  background-color: #2e3a66;
+  border: .2rem solid #3c4b68;
+  box-sizing: content-box;
+  box-sizing: border-box;
+  color: inherit;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  flex: 1 1 auto;
+  font: inherit;
+  font-size: 1.5rem;
+  font-weight: 800;
+  gap: .6rem;
+  height: var(--pickerHeight);
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  min-width: 0;
+  padding: 0 1rem;
+  text-align: inherit;
+  text-align: left;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerTrigger:focus-visible {
+  outline: .3rem solid #fff;
+  outline-offset: -.3rem
+}
+
+@media(hover:hover) {
+  .FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerTrigger:not(:disabled):hover {
+    border-color: rgba(255, 185, 20, .6)
+  }
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerTrigger:not(:disabled).pad-focused {
+  border-color: rgba(255, 185, 20, .6)
+}
+
+@media(hover:none) {
+  .FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerTrigger:not(:disabled):active {
+    border-color: rgba(255, 185, 20, .6)
+  }
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerTrigger.FriendGiftPickerChosen,
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerTrigger.FriendGiftPickerOpen {
+  border-color: #ffb914
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerTrigger.FriendGiftPickerPulse {
+  animation: storeSearchPulse .5s ease-in-out 3
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerTrigger:disabled {
+  color: #949494;
+  cursor: default
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerTrigger .FriendGiftPickerIcon {
+  color: #ffb914;
+  flex-shrink: 0;
+  font-size: 1.4rem
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerTrigger .FriendGiftPickerLabel {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerTrigger:not(.FriendGiftPickerChosen) .FriendGiftPickerLabel {
+  color: #f6f6f6
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerTrigger .FriendGiftPickerAvatar {
+  flex-shrink: 0;
+  font-size: 1.75rem;
+  height: 2.6rem;
+  position: relative;
+  width: 2.6rem
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerTrigger .FriendGiftPickerLoader {
+  flex-shrink: 0;
+  font-size: 1.4rem;
+  width: 1em
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerTrigger .FriendGiftPickerChevron {
+  color: #d2d2d2;
+  flex-shrink: 0;
+  font-size: 1.4rem;
+  transition: transform .15s
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerTrigger.FriendGiftPickerOpen .FriendGiftPickerChevron {
+  transform: rotate(180deg)
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerClear {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  color: #d2d2d2;
+  cursor: pointer;
+  flex-shrink: 0;
+  font: inherit;
+  font-size: 1.4rem;
+  height: var(--pickerHeight);
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit;
+  width: var(--pickerHeight)
+}
+
+@media(pointer:coarse) {
+  .FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerClear:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+@media(hover:hover) {
+  .FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerClear:hover {
+    color: #fff
+  }
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerClear.pad-focused {
+  color: #fff
+}
+
+@media(hover:none) {
+  .FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerClear:active {
+    color: #fff
+  }
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerMenu {
+  background-color: #3c4b68;
+  border: .2rem solid #101010;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  max-height: min(var(--menuRoom, 100vh), 23.2rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: .4rem;
+  position: fixed;
+  scrollbar-color: #3c4b68 #171d33;
+  scrollbar-width: thin;
+  visibility: hidden;
+  z-index: 22
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerMenu::-webkit-scrollbar {
+  height: 6px;
+  width: 6px
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerMenu::-webkit-scrollbar-track {
+  background-color: #171d33
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerMenu::-webkit-scrollbar-thumb {
+  background-color: #3c4b68;
+  border-radius: 0
+}
+
+@media(pointer:coarse) {
+  .FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerMenu {
+    max-height: min(var(--menuRoom, 100vh), 242px + 1.2rem)
+  }
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerMenu.FriendGiftPickerMenuPlaced {
+  animation: friendGiftPickerMenuPop .15s ease-out;
+  visibility: visible
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerMenu .FriendGiftPickerOption {
+  align-items: center;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: flex;
+  flex-shrink: 0;
+  font-size: 1.3rem;
+  min-height: 4rem;
+  overflow: hidden;
+  padding: .2rem .6rem
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerMenu .FriendGiftPickerOption .ProfilePreview {
+  align-items: center;
+  flex: 1 1 auto;
+  font-size: inherit;
+  min-width: 0
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerMenu .FriendGiftPickerOption .ProfilePreview .ProfilePicture {
+  font-size: .8em
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerMenu .FriendGiftPickerOption:focus-visible {
+  outline: .3rem solid #fff;
+  outline-offset: -.3rem
+}
+
+@media(hover:hover) {
+  .FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerMenu .FriendGiftPickerOption:hover {
+    background-color: rgba(57, 73, 128, .6)
+  }
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerMenu .FriendGiftPickerOption.pad-focused {
+  background-color: rgba(57, 73, 128, .6)
+}
+
+@media(hover:none) {
+  .FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerMenu .FriendGiftPickerOption:active {
+    background-color: rgba(57, 73, 128, .6)
+  }
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerMenu .FriendGiftPickerOption.FriendGiftPickerOptionSelected {
+  background-color: rgba(255, 185, 20, .15)
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerMenu .FriendGiftPickerOption.FriendGiftPickerOptionPending {
+  min-height: var(--friendRowHeight, 4rem)
+}
+
+@media(pointer:coarse) {
+  .FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerMenu .FriendGiftPickerOption {
+    min-height: 44px
+  }
+}
+
+.FriendGiftPicker .FriendGiftPickerBox .FriendGiftPickerMenu .FriendGiftPickerEmpty {
+  align-items: center;
+  color: #d2d2d2;
+  display: flex;
+  font-size: 1.3rem;
+  gap: .6rem;
+  padding: .8rem
+}
+
+.TextLinkButton.FriendGiftPickerTypeName {
+  align-self: flex-start;
+  color: #adadad;
+  font-size: 1.1rem;
+  font-weight: 600
+}
+
+@media(pointer:coarse) {
+  .TextLinkButton.FriendGiftPickerTypeName:before {
+    content: "";
+    inset: max(-1*0.8rem, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2) min(min(0px, (100% - 44px)/2), 100% - 44px - max(-1 * .8rem, min(0px, (100% - 44px)/2)));
+    position: absolute
+  }
+}
+
+@media(hover:hover) {
+  .TextLinkButton.FriendGiftPickerTypeName:hover {
+    color: #f6f6f6
+  }
+}
+
+.TextLinkButton.FriendGiftPickerTypeName.pad-focused {
+  color: #f6f6f6
+}
+
+@media(hover:none) {
+  .TextLinkButton.FriendGiftPickerTypeName:active {
+    color: #f6f6f6
+  }
+}
+
+.StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientNameColumn,
+.StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientPicker {
+  flex: 1 1;
+  max-width: 30rem;
+  min-width: 0
+}
+
+.StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientNameColumn {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem
+}
+
+@media(pointer:coarse) {
+  .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientNameColumn {
+    gap: .8rem
+  }
+}
+
+.StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientNameColumn .StoreRecipientSearch {
+  flex: 0 0 auto;
+  max-width: none
+}
+
+.StoreBarControls .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientNameColumn,
+.StoreBarControls .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientPicker {
+  --pickerHeight: calc(var(--stripHeight) - (var(--stripPad) + var(--stripBorder))*2);
+  align-items: center;
+  flex-direction: row;
+  gap: 1rem;
+  height: var(--pickerHeight);
+  max-width: 44rem
+}
+
+.StoreBarControls .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientNameColumn .FriendGiftPickerBox,
+.StoreBarControls .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientNameColumn .StoreRecipientSearch,
+.StoreBarControls .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientPicker .FriendGiftPickerBox,
+.StoreBarControls .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientPicker .StoreRecipientSearch {
+  flex: 1 1 auto
+}
+
+.StoreBarControls .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientNameColumn .FriendGiftPickerTypeName,
+.StoreBarControls .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientPicker .FriendGiftPickerTypeName {
+  align-self: center;
+  flex-shrink: 0;
+  white-space: nowrap
+}
+
+@media(pointer:coarse) {
+
+  .StoreBarControls .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientNameColumn .FriendGiftPickerTypeName:before,
+  .StoreBarControls .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientPicker .FriendGiftPickerTypeName:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) max(1rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.StoreBarControls .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientNameColumn .FriendGiftPickerBox,
+.StoreBarControls .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientNameColumn .StoreRecipientSearch,
+.StoreBarControls .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientPicker .FriendGiftPickerBox,
+.StoreBarControls .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientPicker .StoreRecipientSearch {
+  height: 100%
+}
+
+.StorePortrait .StoreRecipientStrip.StoreRecipientStripPicker {
+  grid-auto-rows: auto
+}
+
+.StorePortrait .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientMe {
+  align-self: start;
+  height: var(--stripRow)
+}
+
+.StorePortrait .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientNameColumn,
+.StorePortrait .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientPicker {
+  --pickerHeight: var(--stripRow);
+  grid-column: 2;
+  grid-row: 2;
+  max-width: none
+}
+
+.StorePortrait .StoreRecipientStrip.StoreRecipientStripPicker .StoreRecipientNameColumn .StoreRecipientSearch {
+  height: var(--stripRow)
+}
+
+.PremiumCurrencyPurchase.BuyOrGift .StoreRecipientStrip.BuyOrGiftStrip.StoreRecipientStripPicker .StoreRecipientNameColumn,
+.PremiumCurrencyPurchase.BuyOrGift .StoreRecipientStrip.BuyOrGiftStrip.StoreRecipientStripPicker .StoreRecipientPicker {
+  --pickerHeight: var(--chipHeight);
+  flex: 1 1 100%;
+  max-width: none
+}
+
+.PremiumCurrencyPurchase.BuyOrGift .StoreRecipientStrip.BuyOrGiftStrip.StoreRecipientStripPicker .StoreRecipientNameColumn .StoreRecipientSearch {
+  height: var(--chipHeight)
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+
+  .PremiumCurrencyPurchase.BuyOrGift .StoreRecipientStrip.BuyOrGiftStrip.StoreRecipientStripPicker .StoreRecipientNameColumn,
+  .PremiumCurrencyPurchase.BuyOrGift .StoreRecipientStrip.BuyOrGiftStrip.StoreRecipientStripPicker .StoreRecipientPicker {
+    align-items: center;
+    flex: 1 1;
+    flex-direction: row;
+    gap: 1rem
+  }
+
+  .PremiumCurrencyPurchase.BuyOrGift .StoreRecipientStrip.BuyOrGiftStrip.StoreRecipientStripPicker .StoreRecipientNameColumn .FriendGiftPickerBox,
+  .PremiumCurrencyPurchase.BuyOrGift .StoreRecipientStrip.BuyOrGiftStrip.StoreRecipientStripPicker .StoreRecipientNameColumn .StoreRecipientSearch,
+  .PremiumCurrencyPurchase.BuyOrGift .StoreRecipientStrip.BuyOrGiftStrip.StoreRecipientStripPicker .StoreRecipientPicker .FriendGiftPickerBox,
+  .PremiumCurrencyPurchase.BuyOrGift .StoreRecipientStrip.BuyOrGiftStrip.StoreRecipientStripPicker .StoreRecipientPicker .StoreRecipientSearch {
+    flex: 1 1 auto
+  }
+
+  .PremiumCurrencyPurchase.BuyOrGift .StoreRecipientStrip.BuyOrGiftStrip.StoreRecipientStripPicker .StoreRecipientNameColumn .FriendGiftPickerTypeName,
+  .PremiumCurrencyPurchase.BuyOrGift .StoreRecipientStrip.BuyOrGiftStrip.StoreRecipientStripPicker .StoreRecipientPicker .FriendGiftPickerTypeName {
+    align-self: center;
+    flex-shrink: 0;
+    white-space: nowrap
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px)and (pointer:coarse) {
+
+  .PremiumCurrencyPurchase.BuyOrGift .StoreRecipientStrip.BuyOrGiftStrip.StoreRecipientStripPicker .StoreRecipientNameColumn .FriendGiftPickerTypeName:before,
+  .PremiumCurrencyPurchase.BuyOrGift .StoreRecipientStrip.BuyOrGiftStrip.StoreRecipientStripPicker .StoreRecipientPicker .FriendGiftPickerTypeName:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) max(1rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+@media(pointer:coarse) {
+
+  .CosmeticShopGiftPicker,
+  .MetaInventoryGiftPopupPicker {
+    --pickerHeight: 44px
+  }
+}
+
 .StoreCta.StoreSubscribeCta .NewButton .ButtonBody {
   height: auto
 }
@@ -14687,8 +15328,7 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 }
 
 .StoreSubscribeSmall {
-  display: flex;
-  position: relative
+  display: flex
 }
 
 .StoreSubscribeSmall .StoreSubscribeSmallButton {
@@ -15454,6 +16094,71 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   min-width: 0
 }
 
+.OwnProfilePreview .OwnProfilePreviewCardWithEdit {
+  align-items: stretch;
+  display: flex;
+  flex: 1 1 auto;
+  min-width: 0
+}
+
+.OwnProfilePreview .OwnProfilePreviewEditColumn {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  width: max(3.24rem, 44px)
+}
+
+.OwnProfilePreview .OwnProfilePreviewEditSlot {
+  align-items: center;
+  display: flex;
+  height: max(3.24rem, 44px);
+  justify-content: center
+}
+
+.OwnProfilePreview .OwnProfilePreviewEdit {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  color: #adadad;
+  cursor: pointer;
+  font: inherit;
+  font-size: 1.3rem;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit;
+  transition: color .2s, background-color .2s
+}
+
+@media(hover:hover) {
+  .OwnProfilePreview .OwnProfilePreviewEdit:hover {
+    background-color: rgba(57, 73, 128, .6);
+    color: #fff
+  }
+}
+
+.OwnProfilePreview .OwnProfilePreviewEdit.pad-focused {
+  background-color: rgba(57, 73, 128, .6);
+  color: #fff
+}
+
+@media(hover:none) {
+  .OwnProfilePreview .OwnProfilePreviewEdit:active {
+    background-color: rgba(57, 73, 128, .6);
+    color: #fff
+  }
+}
+
+.OwnProfilePreview .OwnProfilePreviewEdit[data-pressing] {
+  background-color: #3c4b68;
+  color: #ffb914;
+  transition: none
+}
+
 .OwnProfilePreview .OwnProfilePreviewSettingsButton {
   background: none;
   border: none;
@@ -15529,37 +16234,20 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   .OwnProfilePreview .OwnProfilePreviewCard:hover {
     background-color: rgba(57, 73, 128, .6)
   }
-
-  .OwnProfilePreview .OwnProfilePreviewCard:hover .OwnProfilePreviewEdit {
-    color: #f6f6f6
-  }
 }
 
 .OwnProfilePreview .OwnProfilePreviewCard.pad-focused {
   background-color: rgba(57, 73, 128, .6)
 }
 
-.OwnProfilePreview .OwnProfilePreviewCard.pad-focused .OwnProfilePreviewEdit {
-  color: #f6f6f6
-}
-
 @media(hover:none) {
   .OwnProfilePreview .OwnProfilePreviewCard:active {
     background-color: rgba(57, 73, 128, .6)
-  }
-
-  .OwnProfilePreview .OwnProfilePreviewCard:active .OwnProfilePreviewEdit {
-    color: #f6f6f6
   }
 }
 
 .OwnProfilePreview .OwnProfilePreviewCard[data-pressing] {
   background-color: #3c4b68;
-  transition: none
-}
-
-.OwnProfilePreview .OwnProfilePreviewCard[data-pressing] .ProfilePreview .OwnProfilePreviewEdit {
-  color: #ffb914;
   transition: none
 }
 
@@ -15588,16 +16276,6 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 
 .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .ProfilePreviewStatusDot {
   display: none
-}
-
-.OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview .OwnProfilePreviewEdit {
-  align-items: center;
-  color: #adadad;
-  display: flex;
-  font-size: 1.3rem;
-  justify-content: center;
-  padding: 0 .7rem;
-  transition: color .2s
 }
 
 .OwnProfilePreview .OwnProfilePreviewCard .OwnProfilePreviewLoginWarning {
@@ -15710,9 +16388,8 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 }
 
 .OwnProfilePreview.OwnProfilePreviewLoading .OwnProfilePreviewSkeletonEdit {
-  flex: 0 0 1.3rem;
   height: 1.3rem;
-  margin-left: auto
+  width: 1.3rem
 }
 
 @keyframes ownProfilePreviewSkeletonPulse {

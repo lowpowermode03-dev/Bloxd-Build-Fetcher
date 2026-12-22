@@ -1,511 +1,703 @@
 export const id = 183;
 export const ids = [183];
 export const modules = {
-  10049: (EE, mE, XE) => {
-    XE.r(mE), XE.d(mE, {
-      default: () => WE
+  10082: (kk, mk, Gk) => {
+    Gk.r(mk), Gk.d(mk, {
+      default: () => Sk
     });
-    var uE = XE(86),
-      OE = XE(2059),
-      pE = XE(1392),
-      lE = XE.n(pE),
-      UE = XE(452),
-      DE = XE(7934),
-      qE = XE(1897),
-      CE = XE(2050),
-      IE = XE(7054),
-      cE = XE(1991),
-      LE = XE(5262),
-      ME = XE(7062),
-      eE = XE(2306),
-      AE = XE(7050),
-      PE = XE(1441),
-      oE = XE(1394),
-      JE = XE(2032),
-      TE = XE(1547),
-      yE = XE(129),
-      bE = XE(1530),
-      HE = XE(2001),
-      hE = XE(441),
-      jE = XE(7930),
-      zE = XE(10052),
-      QE = XE(1607),
-      SE = XE(1412);
+    var Qk = Gk(68),
+      hk = Gk(1991),
+      ck = Gk(763),
+      xk = Gk(2579),
+      Hk = Gk(1298),
+      Jk = Gk(7534),
+      dk = Gk(1424),
+      Zk = Gk(1807),
+      jk = Gk(1922),
+      Mk = Gk(1976),
+      nk = Gk(1913),
+      ek = Gk(6983),
+      Xk = Gk(1355),
+      Uk = Gk(1291),
+      gk = Gk.n(Uk),
+      lk = Gk(1513),
+      pk = Gk(1500),
+      qk = Gk(2902),
+      Ck = Gk(10086),
+      Rk = Gk(1322);
+    const Pk = {
+        played: "friendsFeed:filterPlayed",
+        achievements: "friendsFeed:filterAchievements",
+        published: "friendsFeed:filterPublished",
+        streakMilestone: "friendsFeed:filterStreakMilestone",
+        streakLost: "friendsFeed:filterStreakLost"
+      },
+      Lk = Object.keys(Pk);
 
-    function iE(EE) {
+    function ik(kk) {
       let {
-        pack: mE,
-        view: XE,
-        favourite: uE,
-        notice: OE
-      } = EE;
+        hidden: mk,
+        setHidden: Gk
+      } = kk;
       const {
-        width: pE,
-        height: UE
-      } = DE.r.thumb, {
-        live: IE
-      } = mE;
-      return (0, SE.jsx)("div", {
-        className: "ShaderPackCard",
-        children: (0, SE.jsx)(QE.e, {
-          level: 3,
-          size: "medium",
-          interactive: !0,
-          surface: "raised",
-          className: "ShaderPackCardTile",
-          children: (0, SE.jsxs)("div", {
-            className: "ShaderPackCardClip",
-            children: [(0, SE.jsxs)(CE.LinkPreserveSearch, {
-              to: (0, jE.ab)(mE.packId),
-              className: "ShaderPackCardLink",
-              children: [IE && (0, SE.jsx)("img", {
-                className: "ShaderPackCardImage",
-                src: (0, DE.u)(TE.clientSideServerUrls.s3Url, IE, XE, "thumb"),
-                width: pE,
-                height: UE,
-                loading: "lazy",
-                alt: "",
-                draggable: !1
-              }), IE && (0, SE.jsx)(zE.c, {
-                item: IE
-              }), !IE && (0, SE.jsx)("div", {
-                className: "ShaderPackCardImage ShaderPackCardImagePending",
-                children: (0, SE.jsx)(qE.d, {
-                  name: "hourglass"
-                })
-              }), (0, SE.jsxs)("div", {
-                className: "ShaderPackCardText",
-                children: [OE && (0, SE.jsx)("div", {
-                  className: lE()("ShaderPackCardNotice", {
-                    Warning: "warning" === OE.tone
-                  }),
-                  children: OE.text
-                }), (0, SE.jsx)("div", {
-                  className: "ShaderPackCardName SmallTextBold",
-                  children: mE.name
-                })]
-              })]
-            }), IE && (0, SE.jsxs)("div", {
-              className: "ShaderPackCardStats",
-              children: [(0, SE.jsxs)("div", {
-                className: "ShaderPackCardUses SmallTextBold",
-                children: [(0, SE.jsx)(qE.d, {
-                  name: "download"
-                }), (0, hE.F)(IE.downloads)]
-              }), uE && (0, SE.jsx)(cE.A, {
-                onClick: uE.onToggle,
-                isLiked: !0 === uE.isFavourite,
-                isLoading: null === uE.isFavourite
-              })]
-            })]
-          })
-        })
-      })
-    }
-    var sE = XE(10056);
-
-    function RE(EE) {
-      let {
-        results: mE,
-        loading: XE,
-        failed: uE,
-        onRetry: OE,
-        view: pE,
-        previewView: UE
-      } = EE;
-      const {
-        t: DE
-      } = (0, bE.F)(), qE = (0, sE.m)(), CE = Date.now(), IE = null === mE ? 0 : "owned" === mE.kind ? mE.packs.length : mE.page.results.length;
-      return (0, SE.jsxs)("div", {
-        className: lE()("ShaderPackBrowseResults", {
-          Loading: XE && null !== mE
-        }),
-        children: [XE && null === mE && (0, SE.jsx)("div", {
-          className: "ShaderPackBrowseMessage",
-          children: (0, SE.jsx)(HE.b, {})
-        }), uE && (0, SE.jsxs)("div", {
-          className: "ShaderPackBrowseMessage",
-          children: [DE("shaderPackListing:loadFailed"), (0, SE.jsx)(cE.f, {
-            onClick: OE,
-            children: DE("general:tryAgain")
-          })]
-        }), "listing" === (null === mE || void 0 === mE ? void 0 : mE.kind) && IE > 0 && (0, SE.jsx)("div", {
-          className: "ShaderPackBrowseGrid",
-          children: mE.page.results.map((EE => (0, SE.jsx)(iE, {
-            pack: {
-              packId: EE.packId,
-              name: EE.name,
-              live: EE
-            },
-            view: UE,
-            favourite: {
-              isFavourite: qE.isFavourite(EE.packId),
-              onToggle: () => {
-                qE.toggle(EE.packId)
-              }
-            }
-          }, EE.packId)))
-        }), "owned" === (null === mE || void 0 === mE ? void 0 : mE.kind) && IE > 0 && (0, SE.jsx)("div", {
-          className: "ShaderPackBrowseGrid",
-          children: mE.packs.map((EE => {
-            var mE;
-            return (0, SE.jsx)(iE, {
-              pack: EE,
-              view: UE,
-              notice: EE.owner ? (0, jE.$)(EE.owner, !(null === (mE = EE.live) || void 0 === mE || !mE.renderId), CE, DE)[0] : void 0
-            }, EE.packId)
-          }))
-        }), null !== mE && 0 === IE && (0, SE.jsx)("div", {
-          className: "ShaderPackBrowseMessage",
-          children: DE(BE(pE))
-        })]
-      })
-    }
-
-    function BE(EE) {
-      return "mine" === EE.section ? "shaderPackListing:noOwnPacks" : (0, jE.x)(EE) ? "general:noResults" : "favourites" === EE.section ? "shaderPackListing:noFavourites" : "general:noResults"
-    }
-    var fE = XE(10072);
-    const KE = 24,
-      gE = {
-        favourites: "general:favourites",
-        mine: "shaderPackListing:mine"
-      };
-
-    function WE() {
-      var EE, mE, XE, pE;
-      const {
-        t: HE
-      } = (0, bE.F)(), hE = (0, CE.useNavigatePreserveSearch)(), zE = (0, OE.w)(), {
-        userContext: QE,
-        isUserContextUpdating: iE
-      } = (0, PE.d)(), [BE, WE] = (0, sE.j)(), [xE, NE] = (0, sE.h)(), FE = (0, uE.useRef)(!1), [wE, GE] = (0, IE.l)(), vE = (0, jE.K)(wE), [nE, VE] = (0, uE.useState)(null !== (EE = vE.searchQuery) && void 0 !== EE ? EE : ""), YE = (0, uE.useRef)(null), {
-        searchQuery: kE
-      } = vE;
-      (0, uE.useEffect)((() => {
-        VE(null !== kE && void 0 !== kE ? kE : ""), YE.current && (YE.current.value = null !== kE && void 0 !== kE ? kE : "")
-      }), [kE]);
-      const [rE, ZE] = (0, uE.useState)(null), [dE, aE] = (0, uE.useState)(!1), [tE, Em] = (0, uE.useState)(!1), [mm, Xm] = (0, uE.useState)(0), um = (0, uE.useRef)(0), Om = JSON.stringify(vE), pm = (0, jE.r)();
-
-      function lm() {
-        null !== pm ? (hE(pm.path), pm.onPauseMenu && oE.f.openEscMenu(), oE.f.openPage(UE.o.SETTINGS, {
-          openSettingsCategory: "rc"
-        })) : hE("/")
-      }
-
-      function Um(EE) {
-        GE((mE => {
-          (0, jE.gb)(mE, {
-            ...vE,
-            pageNumber: 1,
-            ...EE
-          })
-        }))
-      }
-
-      function Dm() {
-        const EE = nE.trim() || null;
-        Um({
-          searchQuery: EE,
-          ...null !== EE && !FE.current && (0, jE.s)(vE) && {
-            withFeatures: [],
-            withoutFeatures: []
-          }
-        })
-      }(0, AE.d)(lm), (0, sE.e)(), (0, uE.useEffect)((() => {
-        if (iE) return;
-        const EE = ++um.current,
-          mE = JSON.parse(Om);
-        aE(!0), Em(!1), async function(EE) {
-          if ("mine" === EE.section) return {
-            kind: "owned",
-            packs: await JE.b.getOwnedShaderPacks(QE)
-          };
-          const mE = "favourites" === EE.section,
-            XE = mE && (0, jE.s)(EE),
-            uE = await JE.b.getShaderPacks(QE, {
-              sort: mE ? jE.j : EE.sort,
-              features: XE ? [] : EE.withFeatures,
-              withoutFeatures: XE ? [] : EE.withoutFeatures,
-              searchQuery: EE.searchQuery,
-              pageNumber: EE.pageNumber,
-              pageSize: KE,
-              onlyFavourites: mE,
-              banned: (0, jE.v)(QE) ? (0, jE.g)(EE.banned) : void 0
-            });
-          return {
-            kind: "listing",
-            page: uE
-          }
-        }(mE).then((mE => {
-          um.current === EE && ZE(mE)
-        })).catch((mE => {
-          um.current === EE && (console.error("Failed to get shader packs", mE), ZE(null), Em(!0))
-        })).finally((() => {
-          um.current === EE && aE(!1)
-        }))
-      }), [Om, QE, iE, mm]);
-      const [qm, Cm] = (0, uE.useState)(null), Im = null !== (XE = null === (pE = ("listing" === (null === rE || void 0 === rE ? void 0 : rE.kind) ? rE.page.results : (null !== (mE = null === rE || void 0 === rE ? void 0 : rE.packs) && void 0 !== mE ? mE : []).flatMap((EE => EE.live ? [EE.live] : [])))[0]) || void 0 === pE ? void 0 : pE.baselineVersion) && void 0 !== XE ? XE : null;
-      (0, uE.useEffect)((() => {
-        null !== Im && Cm(Im)
-      }), [Im]);
-      const cm = "mine" === vE.section,
-        Lm = (0, jE.v)(QE),
-        Mm = EE => {
-          "explore" !== vE.section && (EE.stopPropagation(), EE.preventDefault(), Um({
-            section: "explore"
-          }))
+        t: hk
+      } = (0, dk.F)(), [ck, xk] = (0, Qk.useState)(!1), Hk = (0, Qk.useRef)(null), Jk = (0, Qk.useRef)(null), jk = (0, Qk.useCallback)((() => {
+        xk(!1)
+      }), []);
+      (0, qk.d)(Hk, jk), (0, lk.w)("popup", Jk, jk, ck), (0, Qk.useEffect)((() => {
+        if (!ck) return;
+        const kk = kk => {
+          "Escape" === kk.key && (kk.stopPropagation(), jk())
         };
-      return (0, SE.jsxs)("div", {
-        className: "ShaderPackBrowse AnimFadeIn",
-        children: [(0, SE.jsx)(cE.d, {
-          onClick: lm,
-          children: HE(null === pm ? "homePage:backToGames" : "shaderPackListing:backToSettings")
-        }), (0, SE.jsxs)("div", {
-          className: "ShaderPackBrowseHeader",
-          children: [(0, SE.jsxs)("div", {
-            className: "ShaderPackBrowseHeaderRow",
-            children: [(0, SE.jsx)("h1", {
-              className: "VisuallyHidden",
-              children: HE("shaderPackListing:title")
-            }), (0, SE.jsxs)("div", {
-              className: "ShaderPackBrowseTabs",
-              children: [(0, SE.jsx)("div", {
-                className: lE()("ShaderPackBrowseSort", {
-                  Active: "explore" === vE.section
-                }),
-                onMouseDownCapture: Mm,
-                onTouchEndCapture: Mm,
-                children: (0, SE.jsx)(LE.e, {
-                  options: DE.w.map((EE => ({
-                    value: EE,
-                    label: HE(jE.db[EE])
-                  }))),
-                  value: vE.sort,
-                  onChange: EE => {
-                    Um({
-                      section: "explore",
-                      sort: EE.value
-                    })
-                  }
-                })
-              }), Object.keys(gE).map((EE => (0, SE.jsx)(cE.V, {
-                active: vE.section === EE,
-                onClick: () => {
-                  Um({
-                    section: EE
-                  })
-                },
-                children: HE(gE[EE])
-              }, EE)))]
-            }), !cm && (0, SE.jsx)("div", {
-              className: "ShaderPackBrowseDivider"
-            }), !cm && (0, SE.jsxs)("div", {
-              className: "ShaderPackBrowseSearch",
-              children: [(0, SE.jsx)("div", {
-                className: "ShaderPackBrowseSearchIcon",
-                children: (0, SE.jsx)(qE.d, {
-                  name: "magnifying-glass"
-                })
-              }), (0, SE.jsx)(eE.e, {
-                className: "ShaderPackBrowseSearchInput",
-                placeholderText: HE("shaderPackListing:searchPlaceholder"),
-                maxLength: DE.J,
-                defaultValue: nE,
-                domRef: YE,
-                onValueChange: VE,
-                onEnter: Dm
-              }), (0, SE.jsx)(cE.f, {
-                onClick: Dm,
-                children: HE("general:search")
-              })]
-            }), !cm && (0, SE.jsxs)(cE.V, {
-              className: lE()("ShaderPackBrowseFilterToggle", {
-                Open: xE
-              }),
-              pressed: xE,
-              onClick: () => {
-                NE(!xE)
-              },
-              children: [HE("shaderPackListing:filter"), " ", (0, SE.jsx)(qE.d, {
-                name: xE ? "angle-up" : "angle-down"
-              })]
-            }), (0, SE.jsx)("div", {
-              className: "ShaderPackBrowseSpace"
-            }), yE.featureFlags.settings.canUseShaderPacks && (0, SE.jsxs)(cE.o, {
-              onClick: () => {
-                hE(jE.cb)
-              },
-              children: [(0, SE.jsx)(qE.d, {
-                name: "upload"
-              }), " ", HE("shaderPackListing:publish")]
-            })]
-          }), !cm && xE && (0, SE.jsxs)("div", {
-            className: "ShaderPackBrowseFeatures",
-            children: [jE.F.map((EE => {
-              const mE = (0, jE.l)(vE, EE),
-                XE = HE(jE.T[EE]);
-              return (0, SE.jsx)(cE.V, {
-                className: lE()("ShaderPackBrowseFeature", {
-                  Without: "without" === mE
-                }),
-                active: "with" === mE,
-                pressed: null !== mE,
-                onClick: () => {
-                  FE.current = !0, Um((0, jE.fb)(vE, EE))
-                },
-                children: (0, SE.jsxs)("span", {
-                  className: "ShaderPackBrowseFeatureLabel",
-                  children: [(0, SE.jsxs)("span", {
-                    className: "ShaderPackBrowseFeatureReserve",
-                    children: [(0, SE.jsx)(qE.d, {
-                      name: "check"
-                    }), " ", XE]
-                  }), (0, SE.jsxs)("span", {
-                    children: [null !== mE && (0, SE.jsx)(qE.d, {
-                      name: "with" === mE ? "check" : "xmark"
-                    }), " ", XE]
-                  })]
-                })
-              }, EE)
-            })), Lm && (0, SE.jsx)(cE.V, {
-              className: lE()("ShaderPackBrowseFeature", {
-                Without: "without" === vE.banned
-              }),
-              active: "with" === vE.banned,
-              pressed: null !== vE.banned,
-              onClick: () => {
-                const EE = "without" === vE.banned && !FE.current && (0, jE.s)(vE);
-                Um({
-                  banned: (0, jE.G)(vE.banned),
-                  ...EE && {
-                    withFeatures: [],
-                    withoutFeatures: []
-                  }
-                })
-              },
-              children: (0, SE.jsxs)("span", {
-                className: "ShaderPackBrowseFeatureLabel",
-                children: [(0, SE.jsxs)("span", {
-                  className: "ShaderPackBrowseFeatureReserve",
-                  children: [(0, SE.jsx)(qE.d, {
-                    name: "check"
-                  }), " BANNED"]
-                }), (0, SE.jsxs)("span", {
-                  children: [null !== vE.banned && (0, SE.jsx)(qE.d, {
-                    name: "with" === vE.banned ? "check" : "xmark"
-                  }), " BANNED"]
-                })]
-              })
-            })]
+        return window.addEventListener("keydown", kk, !0), () => {
+          window.removeEventListener("keydown", kk, !0)
+        }
+      }), [ck, jk]);
+      return (0, Rk.jsxs)("div", {
+        ref: Hk,
+        className: "FriendsFeedFilter",
+        onClick: kk => {
+          kk.target === kk.currentTarget && xk(!ck)
+        },
+        children: [(0, Rk.jsxs)(nk.d, {
+          className: "FriendsFeedFilterButton",
+          ariaExpanded: ck,
+          onClick: () => {
+            xk(!ck)
+          },
+          children: [hk("friendsFeed:filter"), (0, Rk.jsx)(Zk.c, {
+            name: ck ? "caret-up" : "caret-down",
+            className: "FriendsFeedFilterCaret"
           })]
-        }), (!cm || null !== qm) && (0, SE.jsx)("div", {
-          className: "ShaderPackBrowseScenes",
-          children: (0, SE.jsx)(fE.e, {
-            selected: BE,
-            onSelect: WE,
-            imageUrl: EE => null === qm ? null : (0, DE.l)(TE.clientSideServerUrls.s3Url, qm, EE, "thumb")
-          })
-        }), (0, SE.jsx)(RE, {
-          results: rE,
-          loading: dE,
-          failed: tE,
-          onRetry: () => {
-            Xm((EE => EE + 1))
-          },
-          view: vE,
-          previewView: BE
-        }), "listing" === (null === rE || void 0 === rE ? void 0 : rE.kind) && (0, SE.jsx)(ME.b, {
-          className: "ShaderPackBrowsePagination",
-          page: rE.page.pageNumber,
-          totalPages: rE.page.totalPages,
-          onSetPage: EE => {
-            GE((mE => {
-              (0, IE.i)(mE, EE)
-            }))
-          },
-          getPageHref: function(EE) {
-            const mE = new URLSearchParams(wE);
-            (0, IE.i)(mE, EE);
-            const XE = mE.toString();
-            return XE ? `${zE.pathname}?${XE}` : zE.pathname
-          }
+        }), ck && (0, Rk.jsx)(pk.c, {
+          level: 3,
+          surface: "raised",
+          ref: Jk,
+          className: "FriendsFeedFilterMenu",
+          children: Lk.map((kk => (0, Rk.jsxs)("label", {
+            className: "FriendsFeedFilterEntry",
+            "data-pad-focusable": !0,
+            children: [(0, Rk.jsxs)("span", {
+              className: gk()("FriendsFeedFilterTick", !mk.has(kk) && "FriendsFeedFilterTickChecked"),
+              children: [(0, Rk.jsx)("input", {
+                type: "checkbox",
+                checked: !mk.has(kk),
+                onChange: () => {
+                  (kk => {
+                    const Qk = new Set(mk);
+                    Qk.has(kk) ? Qk.delete(kk) : Qk.add(kk), Gk(Qk)
+                  })(kk)
+                }
+              }), (0, Rk.jsx)(Zk.c, {
+                name: "check",
+                className: "FriendsFeedFilterTickMark"
+              })]
+            }), (0, Rk.jsx)("span", {
+              className: `FriendsFeedFilterKind FriendsFeedFilterKind-${kk}`,
+              children: (0, Rk.jsx)(Zk.c, {
+                name: Ck.g[kk]
+              })
+            }), (0, Rk.jsx)("span", {
+              className: "FriendsFeedFilterName",
+              children: hk(Pk[kk])
+            })]
+          }, kk)))
         })]
       })
     }
-  },
-  10052: (EE, mE, XE) => {
-    XE.d(mE, {
-      c: () => UE
-    });
-    var uE = XE(1392),
-      OE = XE.n(uE),
-      pE = XE(1530),
-      lE = XE(1412);
+    var Ik = Gk(10094);
+    const Tk = new Set,
+      vk = (0, Qk.lazy)((() => (0, Ik.d)().then((kk => ({
+        default: kk.FriendsFeedList
+      })))));
 
-    function UE(EE) {
-      let {
-        item: mE,
-        className: XE
-      } = EE;
+    function Sk() {
       const {
-        t: uE
-      } = (0, pE.F)();
-      return null === mE.renderId || mE.previewsOutdated ? (0, lE.jsx)("div", {
-        className: OE()("ShaderPackPreviewsNotice", XE),
-        children: (0, lE.jsx)("span", {
-          children: uE(null === mE.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
+        t: kk
+      } = (0, dk.F)(), mk = (0, Mk.useNavigatePreserveSearch)(), Gk = (0, hk.n)(), {
+        userContext: Uk,
+        isUserContextUpdating: gk
+      } = (0, Xk.b)(), {
+        feed: lk,
+        answer: pk,
+        refetch: qk
+      } = (0, Ik.h)(Uk, gk ? null : Ik.g), [Ck, Pk] = (0, Qk.useState)(Tk);
+      (0, Qk.useEffect)((() => {
+        xk.gameBridge.send("leaveGame", {
+          reloadPath: null
+        }), Hk.f.close({
+          gameState: "landingPage"
         })
-      }) : null
-    }
-  },
-  10072: (EE, mE, XE) => {
-    XE.d(mE, {
-      e: () => qE
-    });
-    var uE = XE(1392),
-      OE = XE.n(uE),
-      pE = XE(7934),
-      lE = XE(1530),
-      UE = XE(7930),
-      DE = XE(1412);
-
-    function qE(EE) {
-      let {
-        selected: mE,
-        onSelect: XE,
-        imageUrl: uE
-      } = EE;
-      const {
-        t: qE
-      } = (0, lE.F)();
-      return (0, DE.jsx)("div", {
-        className: "ShaderPackViewPicker",
-        children: pE.E.map((EE => {
-          const pE = uE(EE);
-          return (0, DE.jsxs)("button", {
-            type: "button",
-            "aria-pressed": EE === mE,
-            className: OE()("ShaderPackViewOption", {
-              Selected: EE === mE
-            }),
-            onClick: () => {
-              XE(EE)
-            },
-            children: [null !== pE && (0, DE.jsx)("img", {
-              src: pE,
-              alt: "",
-              loading: "lazy",
-              draggable: !1
-            }), (0, DE.jsx)("span", {
-              className: "SmallTextBold",
-              children: qE(UE.eb[EE])
+      }), [Gk.key]);
+      const Lk = (0, ck.d)({
+          name: Uk.getPlayerName()
+        }),
+        vk = () => {
+          const kk = (0, Mk.getPreviousLocation)();
+          gk ? (0, Mk.navigateToHomePage)() : null === kk || kk.startsWith("/play") ? mk(Lk) : mk(-1)
+        };
+      (0, ek.c)(vk);
+      const Sk = "answered" === pk && (null === lk || 0 === lk.entries.length);
+      return (0, Qk.useEffect)((() => {
+        Sk && mk(Lk, {
+          replace: !0
+        })
+      }), [Sk, mk, Lk]), (0, Rk.jsxs)("div", {
+        className: "FriendsFeedPage",
+        children: [(0, Rk.jsx)("div", {
+          className: "FriendsFeedPageBackground",
+          children: (0, Rk.jsx)("div", {
+            className: "FriendsFeedPageBackgroundTexture",
+            style: {
+              backgroundImage: `url(${Jk})`
+            }
+          })
+        }), (0, Rk.jsx)("div", {
+          className: "FriendsFeedPageHeader",
+          children: (0, Rk.jsx)(nk.b, {
+            onClick: vk,
+            children: kk("general:back")
+          })
+        }), (0, Rk.jsxs)("div", {
+          className: "FriendsFeedPageBody",
+          children: [(0, Rk.jsxs)("div", {
+            className: "FriendsFeedPageTitleRow",
+            children: [(0, Rk.jsx)("h1", {
+              className: "FriendsFeedPageTitle FullyFancyText",
+              children: kk("friendsFeed:title")
+            }), lk && lk.entries.length > 0 && (0, Rk.jsx)(ik, {
+              hidden: Ck,
+              setHidden: Pk
             })]
-          }, EE)
-        }))
+          }), "failed" === pk && (0, Rk.jsxs)("div", {
+            className: "FriendsFeedPageMessage",
+            children: [(0, Rk.jsx)(Zk.c, {
+              name: "face-dizzy"
+            }), (0, Rk.jsx)("div", {
+              children: kk("friendsFeed:loadFailed")
+            }), (0, Rk.jsx)(nk.d, {
+              onClick: () => {
+                qk()
+              },
+              children: kk("general:tryAgain")
+            })]
+          }), "waiting" === pk && (0, Rk.jsx)("div", {
+            className: "FriendsFeedPageMessage",
+            children: (0, Rk.jsx)(jk.b, {})
+          }), lk && lk.entries.length > 0 && (0, Rk.jsx)(uk, {
+            feed: lk,
+            hiddenKinds: Ck
+          })]
+        })]
       })
     }
+
+    function uk(kk) {
+      let {
+        feed: mk,
+        hiddenKinds: Gk
+      } = kk;
+      const {
+        t: hk
+      } = (0, dk.F)(), ck = (0, Qk.useMemo)((() => (0, Ck.x)(mk.entries)), [mk]), xk = (0, Qk.useMemo)((() => ck.filter((kk => !Gk.has(kk.ffKind)))), [ck, Gk]);
+      return 0 === xk.length ? (0, Rk.jsx)("div", {
+        className: "FriendsFeedPageFilteredEmpty",
+        children: hk("friendsFeed:filteredEmpty")
+      }) : (0, Rk.jsx)(Qk.Suspense, {
+        fallback: (0, Rk.jsx)(jk.b, {}),
+        children: (0, Rk.jsx)(vk, {
+          feed: mk,
+          entries: xk,
+          expanded: !0
+        })
+      })
+    }
+  },
+  10086: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      A: () => Mk,
+      d: () => xk,
+      g: () => ck,
+      k: () => qk,
+      n: () => Jk,
+      q: () => Hk,
+      t: () => pk,
+      x: () => lk
+    });
+    var Qk = Gk(10092),
+      hk = Gk(450);
+    const ck = {
+        published: "hammer",
+        achievements: "trophy",
+        played: "gamepad",
+        streakMilestone: "fire",
+        streakLost: "heart-crack"
+      },
+      xk = 3;
+
+    function Hk(kk, mk, Gk, Qk) {
+      const hk = Gk ? kk : kk.slice(0, Qk);
+      return {
+        listed: hk,
+        more: Math.max(0, mk - hk.length),
+        canOpen: hk.length < kk.length
+      }
+    }
+
+    function Jk(kk, mk, Gk, Qk) {
+      switch (mk.ffKind) {
+        case "published": {
+          const kk = Qk.customGamePath({
+            schematicId: mk.ffSchematicId,
+            urlId: mk.ffGameUrlId,
+            name: mk.ffGameName
+          });
+          return {
+            key: "friendsFeed:published",
+            values: {},
+            game: {
+              name: mk.ffGameName,
+              path: kk
+            }
+          }
+        }
+        case "achievements": {
+          const kk = mk.ffKeys.map(Qk.achievementTitle).find((kk => null !== kk));
+          if (kk) {
+            const Gk = mk.ffCount - 1;
+            return Gk > 0 ? {
+              key: "friendsFeed:achievementAndMore",
+              values: {
+                achievement: kk,
+                count: Gk
+              },
+              game: null
+            } : {
+              key: "friendsFeed:achievement",
+              values: {
+                achievement: kk
+              },
+              game: null
+            }
+          }
+          return 1 === mk.ffCount ? {
+            key: "friendsFeed:achievementsOne",
+            values: {},
+            game: null
+          } : {
+            key: "friendsFeed:achievementsMany",
+            values: {
+              count: mk.ffCount
+            },
+            game: null
+          }
+        }
+        case "played": {
+          var hk;
+          const Gk = function(kk) {
+            const mk = [];
+            for (const Gk of kk) {
+              const kk = null === Gk.game.path ? mk.find((kk => null === kk.game.path && kk.game.name === Gk.game.name)) : void 0;
+              kk ? kk.minutes = null === kk.minutes || null === Gk.minutes ? null : kk.minutes + Gk.minutes : mk.push({
+                ...Gk
+              })
+            }
+            return mk.sort(((kk, mk) => {
+              var Gk, Qk;
+              return (null !== (Gk = mk.minutes) && void 0 !== Gk ? Gk : -1) - (null !== (Qk = kk.minutes) && void 0 !== Qk ? Qk : -1)
+            }))
+          }((null !== (hk = mk.ffPlays) && void 0 !== hk ? hk : [mk]).map((mk => ({
+            game: dk(kk, mk, Qk),
+            minutes: mk.ffMinutes
+          }))));
+          if (Gk.length >= 2) {
+            const kk = Gk.map((kk => {
+              let {
+                game: mk,
+                minutes: Gk
+              } = kk;
+              return {
+                game: mk,
+                time: null === Gk ? null : Qk.formatMinutes(Gk)
+              }
+            }));
+            return {
+              key: "friendsFeed:playedGames",
+              values: {},
+              game: null,
+              games: kk
+            }
+          }
+          const {
+            game: ck,
+            minutes: xk
+          } = Gk[0];
+          return null === xk ? {
+            key: "friendsFeed:played",
+            values: {},
+            game: ck
+          } : {
+            key: "friendsFeed:playedFor",
+            values: {
+              time: Qk.formatMinutes(xk)
+            },
+            game: ck
+          }
+        }
+        case "streakMilestone":
+          return {
+            key: "friendsFeed:streakMilestone", values: {
+              count: mk.ffDays
+            }, game: null
+          };
+        case "streakLost":
+          return {
+            key: Gk ? "friendsFeed:streakLostYou" : "friendsFeed:streakLost", values: {
+              count: mk.ffDays
+            }, game: null
+          }
+      }
+    }
+
+    function dk(kk, mk, Gk) {
+      const Qk = mk.ffPlayed;
+      var hk;
+      return "ffGame" in Qk ? null !== (hk = Gk.bloxdGame(Qk.ffGame)) && void 0 !== hk ? hk : {
+        name: kk("friendsFeed:aGame"),
+        path: null
+      } : null === Qk.ffGameName || null === Qk.ffSchematicId ? {
+        name: kk("friendsFeed:aWorld"),
+        path: null
+      } : {
+        name: Qk.ffGameName,
+        path: Gk.customGamePath({
+          schematicId: Qk.ffSchematicId,
+          urlId: Qk.ffGameUrlId,
+          name: Qk.ffGameName
+        })
+      }
+    }
+    const Zk = "\0";
+
+    function jk(kk) {
+      return kk.split(Zk).map(((kk, mk) => mk % 2 === 1 ? {
+        ffSlotName: kk
+      } : {
+        ffText: kk
+      }))
+    }
+
+    function Mk(kk, mk) {
+      return jk(kk(mk.key, {
+        ...mk.values,
+        player: `${Zk}player${Zk}`,
+        game: `${Zk}game${Zk}`,
+        games: `${Zk}games${Zk}`,
+        more: `${Zk}more${Zk}`
+      })).flatMap((Gk => {
+        return "ffText" in Gk ? [Gk] : "games" === Gk.ffSlotName ? function(kk, mk) {
+          return mk.flatMap(((mk, Gk) => {
+            const Qk = 0 === Gk ? [] : [{
+              ffText: kk("friendsFeed:listSeparator")
+            }];
+            if (null === mk.time) return [...Qk, {
+              ffGame: mk.game
+            }];
+            const hk = jk(kk("friendsFeed:gameFor", {
+              game: `${Zk}game${Zk}`,
+              time: mk.time
+            })).map((kk => "ffText" in kk ? kk : {
+              ffGame: mk.game
+            }));
+            return [...Qk, ...hk]
+          }))
+        }(kk, null !== (Qk = mk.games) && void 0 !== Qk ? Qk : []) : [{
+          ffSlot: Gk.ffSlotName
+        }];
+        var Qk
+      })).filter((kk => !("ffText" in kk) || "" !== kk.ffText))
+    }
+
+    function nk(kk) {
+      const mk = new Date(kk);
+      return mk.setHours(0, 0, 0, 0), mk.getTime()
+    }
+
+    function ek(kk) {
+      const mk = kk.ffPlayed;
+      return "ffGame" in mk || null !== mk.ffSchematicId ? "ffGame" in mk ? `g${mk.ffGame}` : `c${mk.ffSchematicId}` : null
+    }
+
+    function Xk(kk) {
+      switch (kk.ffKind) {
+        case "played":
+          return `${kk.ffPlayer}|played|${nk(kk.ffAt)}`;
+        case "achievements":
+          return `${kk.ffPlayer}|achievements|${nk(kk.ffAt)}`;
+        default:
+          return null
+      }
+    }
+
+    function Uk(kk, mk) {
+      var Gk, Qk;
+      return (null !== (Gk = mk.ffMinutes) && void 0 !== Gk ? Gk : -1) - (null !== (Qk = kk.ffMinutes) && void 0 !== Qk ? Qk : -1) || mk.ffAt - kk.ffAt
+    }
+
+    function gk(kk, mk) {
+      if ("played" === kk.ffKind && "played" === mk.ffKind) {
+        const {
+          ffPlays: Gk,
+          ...Qk
+        } = kk, hk = function(kk, mk) {
+          const Gk = ek(mk),
+            Qk = null === Gk ? -1 : kk.findIndex((kk => ek(kk) === Gk));
+          if (-1 === Qk) return [...kk, mk];
+          const hk = kk[Qk],
+            ck = null === hk.ffMinutes || null === mk.ffMinutes ? null : hk.ffMinutes + mk.ffMinutes;
+          return kk.map(((kk, Gk) => Gk === Qk ? {
+            ...hk,
+            ffAt: Math.max(hk.ffAt, mk.ffAt),
+            ffMinutes: ck
+          } : kk))
+        }(null !== Gk && void 0 !== Gk ? Gk : [Qk], mk), ck = Math.max(kk.ffAt, mk.ffAt);
+        if (1 === hk.length) return {
+          ...hk[0],
+          ffAt: ck
+        };
+        const xk = [...hk].sort(Uk);
+        return {
+          ...xk[0],
+          ffAt: ck,
+          ffPlays: xk
+        }
+      }
+      if ("achievements" === kk.ffKind && "achievements" === mk.ffKind) {
+        const Gk = Array.from(new Set([...kk.ffKeys, ...mk.ffKeys])).slice(0, Qk.b);
+        return {
+          ...kk,
+          ffAt: Math.max(kk.ffAt, mk.ffAt),
+          ffKeys: Gk,
+          ffCount: kk.ffCount + mk.ffCount
+        }
+      }
+      return kk
+    }
+
+    function lk(kk) {
+      const mk = [],
+        Gk = new Map;
+      for (const Qk of function(kk) {
+          return kk.map((kk => {
+            if ("streakMilestone" !== kk.ffKind && "streakLost" !== kk.ffKind || kk.ffAt % hk.h !== hk.h - 1) return kk;
+            const mk = new Date(kk.ffAt),
+              Gk = new Date(mk.getUTCFullYear(), mk.getUTCMonth(), mk.getUTCDate(), 12).getTime();
+            return {
+              ...kk,
+              ffAt: Math.min(kk.ffAt, Gk)
+            }
+          })).sort(((kk, mk) => mk.ffAt - kk.ffAt))
+        }(kk)) {
+        const kk = Xk(Qk),
+          hk = null === kk ? void 0 : Gk.get(kk);
+        void 0 === hk ? (null !== kk && Gk.set(kk, mk.length), mk.push(Qk)) : mk[hk] = gk(mk[hk], Qk)
+      }
+      return mk
+    }
+
+    function pk(kk) {
+      const mk = [];
+      for (const Gk of kk) {
+        const kk = nk(Gk.ffAt),
+          Qk = mk[mk.length - 1];
+        (null === Qk || void 0 === Qk ? void 0 : Qk.dayStart) === kk ? Qk.entries.push(Gk) : mk.push({
+          dayStart: kk,
+          entries: [Gk]
+        })
+      }
+      return mk
+    }
+
+    function qk(kk, mk, Gk, Qk) {
+      const hk = nk(Qk);
+      if (Gk >= hk) return kk("friendsFeed:today");
+      const ck = new Date(hk);
+      return ck.setDate(ck.getDate() - 1), Gk >= ck.getTime() ? kk("friendsFeed:yesterday") : new Date(Gk).toLocaleDateString(mk, {
+        weekday: "short",
+        month: "short",
+        day: "numeric"
+      })
+    }
+  },
+  10094: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      d: () => xk,
+      g: () => Hk,
+      h: () => dk
+    });
+    var Qk = Gk(68),
+      hk = Gk(1958),
+      ck = Gk(10101);
+
+    function xk() {
+      return Gk.e(184).then((() => Gk(43899)))
+    }
+    const Hk = "own";
+
+    function Jk(kk, mk, Gk) {
+      return hk.b.setFriendsFeedPrivacy(kk, mk, Gk)
+    }
+
+    function dk(kk, mk) {
+      var Gk;
+      const [dk, Zk] = (0, Qk.useState)(null), [jk, Mk] = (0, Qk.useState)(null), nk = (0, Qk.useRef)({
+        userContext: kk,
+        target: mk
+      });
+      nk.current = {
+        userContext: kk,
+        target: mk
+      };
+      const ek = (0, Qk.useRef)(0),
+        Xk = (0, Qk.useCallback)(((kk, mk) => {
+          const Gk = () => nk.current.userContext === kk && nk.current.target === mk;
+          if (!Gk()) return Promise.resolve(!1);
+          const Qk = ++ek.current;
+          return Mk(null), hk.b.getFriendsFeed(kk, mk === Hk ? null : mk).then((hk => {
+            if (Qk !== ek.current || !Gk()) return !1;
+            const ck = null === hk.ffEntries ? null : {
+              entries: hk.ffEntries,
+              players: hk.ffPlayers,
+              isOwn: mk === Hk,
+              viewerName: kk.getPlayerName(),
+              fetchedAt: Date.now()
+            };
+            return Zk({
+              userContext: kk,
+              target: mk,
+              feed: ck,
+              privacy: hk.ffPrivacy
+            }), Mk(null), !0
+          }), (hk => (console.error("Failed to get the friends feed", hk), Qk === ek.current && Gk() && Mk({
+            userContext: kk,
+            target: mk
+          }), !1)))
+        }), []),
+        Uk = (0, Qk.useCallback)((() => {
+          ek.current++
+        }), []),
+        gk = (0, Qk.useCallback)((() => null === mk ? Promise.resolve(!1) : Xk(kk, mk)), [kk, mk, Xk]),
+        {
+          picks: lk,
+          setPick: pk
+        } = (0, ck.b)(kk, mk, Jk, gk, "Failed to set friends feed privacy");
+      (0, Qk.useEffect)((() => {
+        if (null !== mk) return xk(), Xk(kk, mk), Uk
+      }), [kk, mk, Xk, Uk]);
+      const qk = (null === dk || void 0 === dk ? void 0 : dk.target) === mk && dk.userContext === kk ? dk : null,
+        Ck = (0, Qk.useMemo)((() => null !== qk && void 0 !== qk && qk.privacy ? {
+          ...qk.privacy,
+          ...lk
+        } : null), [qk, lk]);
+      let Rk = "waiting";
+      return qk ? Rk = "answered" : (null === jk || void 0 === jk ? void 0 : jk.target) === mk && jk.userContext === kk && (Rk = "failed"), {
+        feed: null !== (Gk = null === qk || void 0 === qk ? void 0 : qk.feed) && void 0 !== Gk ? Gk : null,
+        privacy: Ck,
+        answer: Rk,
+        setPrivacy: pk,
+        refetch: gk
+      }
+    }
+  },
+  10101: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => xk
+    });
+    var Qk = Gk(68),
+      hk = Gk(1757);
+
+    function ck(kk, mk, Gk) {
+      const Qk = {
+        ...kk
+      };
+      return Qk[mk] = Gk, Qk
+    }
+
+    function xk(kk, mk, Gk, xk, Hk) {
+      const [Jk, dk] = (0, Qk.useState)(null), [Zk, jk] = (0, Qk.useState)(mk);
+      Zk !== mk && (jk(mk), dk(null));
+      const Mk = (0, Qk.useRef)({}),
+        nk = (0, Qk.useRef)(0),
+        ek = (0, Qk.useRef)(null),
+        Xk = (0, Qk.useRef)({}),
+        Uk = (0, Qk.useRef)(!0);
+      (0, Qk.useEffect)((() => (Uk.current = !0, () => {
+        Uk.current = !1
+      })), []);
+      const gk = (0, Qk.useCallback)(((kk, mk, Gk) => {
+          dk((Qk => {
+            const hk = (null === Qk || void 0 === Qk ? void 0 : Qk.userContext) === kk ? Qk.bySection : {};
+            return {
+              userContext: kk,
+              bySection: ck(hk, mk, Gk)
+            }
+          }))
+        }), []),
+        lk = (0, Qk.useCallback)(((mk, Qk) => {
+          var Jk;
+          const dk = ++nk.current;
+          Mk.current[mk] = dk, gk(kk, mk, Qk);
+          const Zk = () => Mk.current[mk] === dk;
+          Xk.current[mk] = (null !== (Jk = Xk.current[mk]) && void 0 !== Jk ? Jk : Promise.resolve()).then((() => Gk(kk, mk, Qk))).then((() => {
+            var Gk;
+            const hk = (null === (Gk = ek.current) || void 0 === Gk ? void 0 : Gk.userContext) === kk ? ek.current.bySection : {};
+            ek.current = {
+              userContext: kk,
+              bySection: ck(hk, mk, Qk)
+            }, Zk() && xk(mk)
+          }), (Gk => {
+            if (console.error(Hk, mk, Gk), Zk()) {
+              if (Uk.current) {
+                gk(kk, mk, (() => {
+                  var Gk;
+                  return (null === (Gk = ek.current) || void 0 === Gk ? void 0 : Gk.userContext) === kk ? ek.current.bySection[mk] : void 0
+                })());
+                const Qk = null === Gk || void 0 === Gk ? void 0 : Gk.errorMessageForUser;
+                hk.NotificationProvider.showAlertPopup({
+                  title: null !== Qk && void 0 !== Qk ? Qk : "general:error",
+                  confirmText: "general:ok"
+                })
+              }
+              xk(mk).then((Gk => {
+                Gk && Uk.current && Zk() && gk(kk, mk, void 0)
+              }))
+            }
+          }))
+        }), [kk, Gk, xk, Hk, gk]);
+      return {
+        picks: (0, Qk.useMemo)((() => {
+          const mk = {},
+            Gk = (null === Jk || void 0 === Jk ? void 0 : Jk.userContext) === kk ? Jk.bySection : {};
+          for (const kk of Object.keys(Gk)) {
+            const Qk = Gk[kk];
+            void 0 !== Qk && (mk[kk] = Qk)
+          }
+          return mk
+        }), [Jk, kk]),
+        setPick: lk
+      }
+    }
+  },
+  10092: (kk, mk, Gk) => {
+    Gk.d(mk, {
+      b: () => Qk,
+      e: () => hk,
+      f: () => ck
+    });
+    const Qk = 50,
+      hk = ["gameAndTime", "gameOnly", "hidden"],
+      ck = ["shown", "hidden"]
   }
 };
 Object.freeze(modules);
-for (const EE in modules) Object.freeze(modules[EE]);
+for (const kk in modules) Object.freeze(modules[kk]);
