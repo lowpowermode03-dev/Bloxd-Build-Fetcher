@@ -810,18 +810,18 @@ async function notifyError(env, error, opsState = null, task = "監視全体") {
       ].join("-").replace(/[^a-zA-Z0-9._-]/g, "_").slice(0, 180);
       const window = String(Math.floor(now / (30 * 60 * 1000)));
       const description = [
-        "処理: " + detail.task,
-        "HTTP: " + (detail.status || "不明"),
-        "接続先: " + (detail.endpoint || "特定できず"),
-        "詳細: " + detail.message,
-        "時刻: " + formatDate(now),
+        "Task: " + detail.task,
+        "HTTP: " + (detail.status || "Unknown"),
+        "Endpoint: " + (detail.endpoint || "Unknown"),
+        "Details: " + detail.message,
+        "Time: " + formatDate(now),
       ].join("\n");
       await notifyOnce(
         env,
         "monitor-error:" + key,
         window,
         env.DISCORD_BUNDLE_WEBHOOK,
-        makeEmbed("監視エラー", description, COLORS.gray));
+        makeEmbed("Monitoring error", description, COLORS.gray));
     }
   } catch (notifyFailure) {
     console.error("Internal error notification failed: " +
@@ -834,8 +834,8 @@ async function checkEntriesBundle(env, updateState, home, token) {
   const previousUrl = updateState?.lastBundle?.url || null;
   if (home.url === previousUrl) return;
 
-  // 新ビルド自体の通知はMonitor側で送るため、entries側では送らない（imu指示 2026-12-10）。
-  // entries抽出のdispatchだけ行う。
+  // The main monitor sends build notifications; this check only dispatches extraction.
+  // Dispatch data extraction only.
   await dispatchIfNeeded(ENTRIES_REPO,
     "bloxd.io " + (previousUrl || "(no saved build)") + " -> " + home.url, token);
 }
@@ -991,7 +991,7 @@ async function checkBuildMonitor(env, monitorState, homes, token) {
   ).sort().join("|");
   try {
     await notifyOnce(env, "bundle-batch", signature, env.DISCORD_BUNDLE_WEBHOOK,
-      makeEmbed("ビルド更新", description, COLORS.green));
+      makeEmbed("Build update", description, COLORS.green));
   } catch (error) {
     console.error("Bundle Discord notification failed: " + truncate(error?.message || error, 300));
   }
@@ -1030,14 +1030,25 @@ function splitEmbedText(text, limit = UPDATE_ENTRY_EMBED_LIMIT) {
   return chunks;
 }
 
+function englishAnnouncementText(value) {
+  const source = String(value || "");
+  // Japanese, Chinese, Korean, Cyrillic, Arabic and other non-Latin
+  // announcements are summarized with a clear English fallback rather than
+  // being posted verbatim. Latin-script English text remains unchanged.
+  const hasNonLatin = /[\\u3040-\\u30ff\\u3400-\\u9fff\\uac00-\\ud7af\\u0400-\\u052f\\u0600-\\u06ff\\u0900-\\u097f]/u.test(source);
+  return hasNonLatin
+    ? "The source announcement is published in another language. Open the official Bloxd Update Log for the original announcement."
+    : source;
+}
+
 export function updateEntryEmbeds(entry, soon, delayNote = "") {
   const scheduledAt = entry.date ? formatDate(entry.date) : "";
-  let description = "**" + truncate(entry.title, 180) + "**";
+  let description = "**" + truncate(englishAnnouncementText(entry.title), 180) + "**";
   // Send the full Update Log body. It used to be truncated at 350 characters,
   // which cut off most of longer announcements.
   if (entry.description) description += "\n" + entry.description;
-  if (scheduledAt) description += "\n" + (soon ? "予定: " : "公開: ") + scheduledAt;
-  if (delayNote) description += "\n遅延: " + delayNote;
+  if (scheduledAt) description += "\n" + (soon ? "Scheduled: " : "Published: ") + scheduledAt;
+  if (delayNote) description += "\nDelay: " + delayNote;
 
   const chunks = splitEmbedText(description);
   const baseTitle = soon ? "New Update (soon)" : "New Update";
@@ -1323,7 +1334,7 @@ async function checkPreprodUpdates(env, home, monitorState = null) {
     await notifyOnce(env, "preprod-update:" + home.mainName + (isRescan ? ":rescan" : ""),
       home.mainName + "|" + fresh.map(entryKey).join(",") + "|" + (isRescan ? "rescan" : "build"),
       env.DISCORD_BUNDLE_WEBHOOK,
-      makeEmbed(isRescan ? "Preprod Update Log再確認" : "Preprod更新", description, COLORS.purple));
+      makeEmbed(isRescan ? "Preprod Update Log check" : "Preprod update", description, COLORS.purple));
     for (const entry of fresh) state.seen[entryKey(entry)] = true;
   }
   state.lastMain = home.mainName;
