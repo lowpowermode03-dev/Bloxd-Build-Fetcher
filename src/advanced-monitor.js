@@ -1043,15 +1043,22 @@ function englishAnnouncementText(value) {
 
 export function updateEntryEmbeds(entry, soon, delayNote = "") {
   const scheduledAt = entry.date ? formatDate(entry.date) : "";
-  let description = "**" + truncate(englishAnnouncementText(entry.title), 180) + "**";
-  // Send the full Update Log body. It used to be truncated at 350 characters,
-  // which cut off most of longer announcements.
-  if (entry.description) description += "\n" + entry.description;
+  const title = englishAnnouncementText(entry.title);
+  const body = englishAnnouncementText(entry.description || "");
+  let description = "**" + truncate(title, 180) + "**";
+  // Upcoming/scheduled entries are presented as possible future-feature leaks,
+  // not as confirmed shipped features.
+  if (soon) {
+    description += "\n\n**Leaks:** " + truncate(title || "Upcoming Bloxd update", 240);
+  }
+  // Preserve the full announcement body, with a clear English fallback when
+  // the source announcement uses a non-Latin language.
+  if (body) description += "\n" + body;
   if (scheduledAt) description += "\n" + (soon ? "Scheduled: " : "Published: ") + scheduledAt;
   if (delayNote) description += "\nDelay: " + delayNote;
 
   const chunks = splitEmbedText(description);
-  const baseTitle = soon ? "New Update (soon)" : "New Update";
+  const baseTitle = soon ? "Upcoming Update / Feature Leak" : "New Update";
   return chunks.map((chunk, index) => makeEmbed(
     chunks.length > 1 ? baseTitle + " (" + (index + 1) + "/" + chunks.length + ")" : baseTitle,
     chunk,
