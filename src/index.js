@@ -156,7 +156,18 @@ async function scan(env, trigger = "scheduled") {
       item.lastError = String(e.message || e).slice(0, 240);
       if (item.attempts < 3) q.push(item);
       state.totals.failed++;
-      scanProblems.push(item.host + ": " + item.url + " — " + item.lastError);
+      // Asset fetch failures are not automatically service outages. Bloxd rotates
+      // hashed chunks and may expose optional/third-party scripts that reject bots.
+      // Keep every failure in status/history, but only alert on first-party 5xx.
+      const statusMatch = item.lastError.match(/HTTP (\d{3})/i);
+      const statusCode = statusMatch ? Number(statusMatch[1]) : 0;
+      let assetHost = "";
+      try { assetHost = new URL(item.url).hostname.toLowerCase(); } catch {}
+      const targetHost = String(item.host || "").toLowerCase();
+      const firstParty = assetHost === targetHost || assetHost.endsWith("." + targetHost);
+      if (firstParty && statusCode >= 500 && statusCode <= 599) {
+        scanProblems.push(item.host + ": first-party asset returned HTTP " + statusCode);
+      }
     }
   }
   state.lastScanAt = now();
