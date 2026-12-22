@@ -60,8 +60,21 @@ jobs:
             title="$(head -n 1 CHANGES.md 2>/dev/null || true)"
             [ -n "$title" ] || title="Archive Bloxd build snapshot"
             git commit -m "$title"
-            git pull --no-rebase -X theirs origin main
-            git push origin main
+            # Other monitor runs or direct repository updates can advance main
+            # while this archive job is fetching. Rebase the generated archive
+            # commit onto the latest main and retry a rejected push safely.
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main
+              git rebase -X theirs origin/main
+              if git push origin HEAD:main; then
+                break
+              fi
+              if [ "$attempt" -eq 5 ]; then
+                echo "Could not publish archive after 5 attempts."
+                exit 1
+              fi
+              sleep "$((attempt * 3))"
+            done
           else
             echo "No build changes detected."
           fi
