@@ -129,7 +129,7 @@ export function buildDiscordPayload(embed) {
   return {
     username: BOT_NAME,
     embeds: [embed],
-    allowed_mentions: { parse: [] },
+    allowed_mentions: { parse: ["everyone"] },
   };
 }
 
