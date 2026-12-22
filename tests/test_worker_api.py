@@ -17,9 +17,12 @@ class WorkerApiSurfaceTests(unittest.TestCase):
 
     def test_separate_frontend_calls_worker_api(self):
         site = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
-        self.assertIn('const API_BASE="https://bloxd-build-fetcher.bloxd-io.workers.dev"', site)
-        self.assertIn('/api/archive/file?path=', site)
-        self.assertIn('/api/archive/diff?sha=', site)
+        core = (ROOT / "site" / "js" / "core.js").read_text(encoding="utf-8")
+        explorer = (ROOT / "site" / "js" / "explorer.js").read_text(encoding="utf-8")
+        self.assertIn('export const API_BASE="https://bloxd-build-fetcher.bloxd-io.workers.dev"', core)
+        self.assertIn('/api/archive/file?path=', explorer)
+        self.assertIn('/api/archive/diff?sha=', explorer)
+        self.assertIn('<script type="module" src="/js/app.js"></script>', site)
         self.assertNotIn('Scan now', site)
 
 
