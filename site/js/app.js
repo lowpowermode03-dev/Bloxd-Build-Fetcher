@@ -1,1 +1,14 @@
-import {$} from "./core.js";import {load,setView} from "./dashboard.js";import {renderFiles,showSource,showDiff,copyCurrent,downloadCurrent} from "./explorer.js";import {renderHistory} from "./history.js";document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>setView(b.dataset.view));document.querySelectorAll("[data-jump]").forEach(b=>b.onclick=()=>setView(b.dataset.jump));$("#asset-search").oninput=renderFiles;$("#host-filter").onchange=renderFiles;$("#type-filter").onchange=renderFiles;$("#sort-filter").onchange=renderFiles;$("#history-search").oninput=renderHistory;$("#refresh").onclick=load;$("#view-source").onclick=showSource;$("#view-diff").onclick=showDiff;$("#copy-file").onclick=copyCurrent;$("#download-file").onclick=downloadCurrent;load();setInterval(load,60000)
+import {$} from "./core.js";
+import {load,setView} from "./dashboard.js";
+import {renderFiles,showSource,showDiff,copyCurrent,downloadCurrent} from "./explorer.js";
+import {renderHistory} from "./history.js";
+import {initWorkspace,refreshWorkspaceData} from "./workspace.js";
+document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>setView(b.dataset.view));
+document.querySelectorAll("[data-jump]").forEach(b=>b.onclick=()=>setView(b.dataset.jump));
+$("#asset-search").oninput=renderFiles;$("#host-filter").onchange=renderFiles;$("#type-filter").onchange=renderFiles;$("#sort-filter").onchange=renderFiles;$("#history-search").oninput=renderHistory;$("#refresh").onclick=load;$("#view-source").onclick=showSource;$("#view-diff").onclick=showDiff;$("#copy-file").onclick=copyCurrent;$("#download-file").onclick=downloadCurrent;
+$("#open-original").onclick=()=>{const a=window.oboSelected?.();if(a?.url)window.open(a.url,"_blank","noopener")};
+$("#file-find").oninput=e=>{const q=e.target.value.toLowerCase();document.querySelectorAll("#code-output .src").forEach(n=>{n.parentElement.classList.toggle("find-hit",!!q&&n.textContent.toLowerCase().includes(q))})};
+$("#go-line").onchange=e=>{const n=Number(e.target.value),row=document.querySelector("#code-output tr:nth-child("+(n)+")");row?.scrollIntoView({block:"center"});};
+$("#line-wrap").onchange=e=>document.documentElement.classList.toggle("wrap-code",e.target.checked);
+$("#copy-selection").onclick=async()=>{const sel=getSelection()?.toString();if(sel)try{await navigator.clipboard.writeText(sel)}catch{}};
+initWorkspace();load();setInterval(load,60000);
