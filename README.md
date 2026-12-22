@@ -1,5 +1,7 @@
 # Bloxd Build Fetcher
 
+See [FEATURE_PARITY.md](FEATURE_PARITY.md) for the monitoring and archive capability checklist.
+
 The Cloudflare Worker fetches live Bloxd production, preprod, and staging assets directly. GitHub Actions runs the Python archive/diff pipeline against those live Bloxd hosts and stores every build snapshot in this repository. This project does not use another monitor repository as a source of Bloxd code.
 
 The Worker runs on a 30-minute schedule. It monitors main bundle changes, production and preprod Update Logs, scheduled releases, the Bloxd homepage, and the 29 social shards. Changed builds dispatch this repository's own archive workflow.
