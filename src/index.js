@@ -114,11 +114,14 @@ async function scan(env, trigger = "scheduled") {
   const state = await read(env.STATE, STATE_KEY, { startedAt: now(), environments: {}, assets: {}, totals: { fetched: 0, changed: 0, failed: 0 }, events: [] });
   const targets = (env.TARGETS || DEFAULT_TARGETS.join(",")).split(",").map(x => x.trim()).filter(Boolean);
   const results = [];
+  const scanProblems = [];
   for (const target of targets) {
     try { results.push({ ok: true, ...(await enqueueTarget(env, target, state)) }); }
     catch (e) {
       const host = (() => { try { return new URL(target).hostname; } catch { return target; } })();
       state.environments[host] = { checkedAt: now(), status: "error", error: String(e.message || e).slice(0, 300) };
+      const problem = host + ": " + String(e.message || e).slice(0, 220);
+      scanProblems.push(problem);
       results.push({ ok: false, host, error: String(e.message || e) });
     }
   }
@@ -153,6 +156,7 @@ async function scan(env, trigger = "scheduled") {
       item.lastError = String(e.message || e).slice(0, 240);
       if (item.attempts < 3) q.push(item);
       state.totals.failed++;
+      scanProblems.push(item.host + ": " + item.url + " — " + item.lastError);
     }
   }
   state.lastScanAt = now();
@@ -161,10 +165,26 @@ async function scan(env, trigger = "scheduled") {
   state.events = state.events.slice(0, 250);
   await env.STATE.put(STATE_KEY, JSON.stringify(state));
   await env.STATE.put(QUEUE_KEY, JSON.stringify(q));
-  state.githubArchive = { dispatched: false, reason: "Advanced monitor handles build dispatches; GitHub Actions also runs on its five-hour fallback schedule." };
+  state.githubArchive = { dispatched: false, reason: "Advanced monitor handles build dispatches." };
+  const problemSignature = scanProblems.length ? [...new Set(scanProblems)].sort().join("\\n").slice(0, 3000) : "";
+  const previousProblemSignature = state.lastScanProblemSignature || "";
+  if (problemSignature && problemSignature !== previousProblemSignature) {
+    try {
+      await discord(env, "Bloxd scan problem", [problemSignature, "Time: " + now()], 15158332);
+      state.lastScanProblemSignature = problemSignature;
+    } catch (e) {
+      state.lastDiscordError = String(e.message || e).slice(0, 300);
+    }
+  } else if (!problemSignature && previousProblemSignature) {
+    try {
+      await discord(env, "Bloxd scan recovered", ["The previously reported scan errors have cleared.", "Time: " + now()], 5763719);
+      state.lastScanProblemSignature = "";
+    } catch (e) {
+      state.lastDiscordError = String(e.message || e).slice(0, 300);
+    }
+  }
   await env.STATE.put(STATE_KEY, JSON.stringify(state));
-  // Scheduled scans are silent. Advanced monitor sends deduplicated alerts only
-  // for detected updates, incidents, workflow failures, and recoveries.
+  // Normal scans are silent; only a changed problem signature or recovery is announced.
   return { checked: results, processed: batch.length, changes: changed.length, queueDepth: q.length, state };
 }
 
