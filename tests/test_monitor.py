@@ -871,10 +871,11 @@ class MonitorTests(unittest.TestCase):
         workflow_path = monitor.ROOT / ".github" / "workflows" / "monitor.yml"
         workflow = workflow_path.read_text(encoding="utf-8")
         self.assertIn("fetch-depth: 0", workflow)
-        self.assertIn("git push origin main", workflow)
+        self.assertIn("git push origin HEAD:main", workflow)
+        self.assertIn("git fetch origin main", workflow)
+        self.assertIn("git rebase -X theirs origin/main", workflow)
         self.assertNotIn("RETENTION:", workflow)
         self.assertNotIn("git push --force", workflow)
-        self.assertNotIn("git rebase", workflow)
         self.assertNotIn("Rolling baseline", workflow)
 
     def test_render_changes_baseline_section(self):
