@@ -1,6 +1,5 @@
-const OWNER = "imu31465";
-const MONITOR_OWNER = "lowpowermode03-dev";
-const ENTRIES_REPO = "Bloxd-Data"; // renamed from Bloxd-Entries-Data (GitHub redirects the old name, but dispatch POSTs must target the new one)
+const OWNER = "lowpowermode03-dev";
+const MONITOR_OWNER = OWNER;
 const MONITOR_REPO = "Bloxd-Build-Fetcher";
 const API = "https://api.github.com";
 const RAW = "https://raw.githubusercontent.com";
@@ -41,8 +40,6 @@ const KV = {
   ops: "v3:ops",
   production: "v3:update:production",
   preprod: "v3:update:preprod",
-  entriesData: "v3:entries:data",
-  entriesWorkflowRuns: "v3:entries:workflow-runs",
   buildWorkflowRuns: "v3:build:workflow-runs",
 };
 
@@ -827,55 +824,6 @@ async function notifyError(env, error, opsState = null, task = "監視全体") {
     console.error("Internal error notification failed: " +
       truncate(notifyFailure?.message || notifyFailure, 180));
   }
-}
-
-async function checkEntriesBundle(env, updateState, home, token) {
-  if (!home?.ok) return;
-  const previousUrl = updateState?.lastBundle?.url || null;
-  if (home.url === previousUrl) return;
-
-  // The main monitor sends build notifications; this check only dispatches extraction.
-  // Dispatch data extraction only.
-  await dispatchIfNeeded(ENTRIES_REPO,
-    "bloxd.io " + (previousUrl || "(no saved build)") + " -> " + home.url, token);
-}
-
-async function checkEntriesDataChanges(env, updateState) {
-  const runAt = String(updateState?.lastRunAt || "");
-  if (!runAt) return;
-
-  const cursor = await getState(env, KV.entriesData, {
-    initialized: false,
-    lastRunAt: null,
-  });
-  if (!cursor.initialized) {
-    await putState(env, KV.entriesData, { initialized: true, lastRunAt: runAt });
-    console.log("Entries data notification baseline initialized: " + runAt);
-    return;
-  }
-
-  const currentTime = Date.parse(runAt);
-  const previousTime = Date.parse(String(cursor.lastRunAt || ""));
-  if (runAt === cursor.lastRunAt ||
-      (Number.isFinite(currentTime) && Number.isFinite(previousTime) && currentTime <= previousTime)) {
-    return;
-  }
-
-  const notification = entriesDiffNotification(updateState);
-  if (notification) {
-    await notifyOnce(
-      env,
-      "entries-data-diff",
-      notification.signature,
-      (env.DISCORD_ENTRIES_WEBHOOK || env.DISCORD_BUNDLE_WEBHOOK),
-      makeEmbed(notification.title, notification.description, COLORS.green),
-    );
-    console.log("Entries data extraction notified: " + notification.signature);
-  } else {
-    console.log("Entries data diff unavailable or first extraction; no status notification: " + runAt);
-  }
-
-  await putState(env, KV.entriesData, { initialized: true, lastRunAt: runAt });
 }
 
 async function checkWorkflowFailures(env, repo, key, token) {
@@ -1834,28 +1782,6 @@ async function runChecks(env, buildCycle = false) {
       await notifyError(env, contextualError, ops, label);
     }
   };
-
-  if (buildCycle) {
-  let entriesState;
-  let entriesStateLoaded = false;
-  await runTask("Entries state fetch", async () => {
-    entriesState = await readRepoJson(
-      ENTRIES_REPO,
-      "update-state.json",
-      env.GITHUB_TOKEN,
-    );
-    entriesStateLoaded = true;
-  });
-
-  // Both Entries monitors consume the same immutable snapshot. A Raw/API
-  // failure is reported once, and the state file is fetched only once per run.
-  if (entriesStateLoaded) {
-    await runTask("Entries data diff monitor", async () => {
-      await checkEntriesDataChanges(env, entriesState);
-    });
-  }
-
-  }
 
   if (env.GITHUB_TOKEN) {
     await runTask("GitHub Actions failure monitor", async () => {
