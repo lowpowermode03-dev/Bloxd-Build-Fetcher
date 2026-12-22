@@ -1,6 +1,6 @@
 import {$} from "./core.js";
 import {load,setView} from "./dashboard.js";
-import {renderFiles,showSource,showDiff,copyCurrent,downloadCurrent} from "./explorer.js";
+import {renderFiles,showSource,showDiff,copyCurrent,downloadCurrent,selectAsset} from "./explorer.js";
 import {renderHistory} from "./history.js";
 import {initWorkspace,refreshWorkspaceData} from "./workspace.js";
 document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>setView(b.dataset.view));
@@ -11,4 +11,4 @@ $("#file-find").oninput=e=>{const q=e.target.value.toLowerCase();document.queryS
 $("#go-line").onchange=e=>{const n=Number(e.target.value),row=document.querySelector("#code-output tr:nth-child("+(n)+")");row?.scrollIntoView({block:"center"});};
 $("#line-wrap").onchange=e=>document.documentElement.classList.toggle("wrap-code",e.target.checked);
 $("#copy-selection").onclick=async()=>{const sel=getSelection()?.toString();if(sel)try{await navigator.clipboard.writeText(sel)}catch{}};
-initWorkspace();load();setInterval(load,60000);
+window.oboSelected=()=>window.__oboSelected||null;window.oboSelectedPath=()=>window.__oboSelected?.path||null;window.addEventListener("obo:open-file",e=>{import("./core.js").then(m=>selectAsset(m.archiveFiles.find(x=>x.path===e.detail))) });initWorkspace();load();setInterval(load,60000);
