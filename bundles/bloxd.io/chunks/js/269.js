@@ -1,370 +1,370 @@
 export const id = 269;
 export const ids = [268, 269];
 export const modules = {
-  54524: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      CharacterPreview: () => qk
+  54529: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      CharacterPreview: () => MF
     });
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(68),
-      xk = Gk(5760),
-      Hk = Gk(767),
-      Jk = Gk(4606),
-      dk = Gk(4504),
-      Zk = Gk(39215),
-      jk = Gk(5712),
-      Mk = Gk(4513),
-      nk = Gk(1561),
-      ek = Gk(4500),
-      Xk = Gk(4506),
-      Uk = Gk(38783),
-      gk = Gk(1322);
+    var EF = yF(1302),
+      VF = yF.n(EF),
+      UF = yF(70),
+      ZF = yF(5726),
+      pF = yF(727),
+      uF = yF(4598),
+      HF = yF(4483),
+      NF = yF(39377),
+      rF = yF(5678),
+      AF = yF(4492),
+      CF = yF(1616),
+      JF = yF(4474),
+      GF = yF(4485),
+      eF = yF(38912),
+      bF = yF(1343);
 
-    function lk(kk, mk, Gk, Qk) {
+    function vF(FF, LF, yF, EF) {
       let {
-        framing: hk,
-        owner: ck
-      } = Gk;
+        framing: VF,
+        owner: UF
+      } = yF;
       try {
-        (0, nk.logClientErrorFromEveryPage)(mk, {
+        (0, CF.logClientErrorFromEveryPage)(LF, {
           site: "characterPreview",
-          step: kk,
-          framing: hk,
-          owner: ck,
-          client: Zk.g.client(),
-          ...null === Qk || void 0 === Qk ? void 0 : Qk()
+          step: FF,
+          framing: VF,
+          owner: UF,
+          client: NF.g.client(),
+          ...null === EF || void 0 === EF ? void 0 : EF()
         })
-      } catch (xk) {
-        console.warn("Failed to log the character preview's failure", xk)
+      } catch (ZF) {
+        console.warn("Failed to log the character preview's failure", ZF)
       }
     }
-    const pk = new Set;
-    const qk = (0, ck.memo)((0, ck.forwardRef)((function(kk, mk) {
+    const QF = new Set;
+    const MF = (0, UF.memo)((0, UF.forwardRef)((function(FF, LF) {
       let {
-        onReady: Gk,
-        onDrawn: Qk,
-        onLateDrawn: nk,
-        onSetupFailed: qk,
-        owner: Ck = "other",
-        framing: Rk = "player",
-        forcedCosmetics: Pk,
-        ij: Lk,
-        emotePlaySeq: ik,
-        turntableFromYaw: Ik = null,
-        nametag: Tk,
-        loadingCover: vk = !0,
-        loadingOutfit: Sk,
-        zoom: uk,
-        still: Dk = !1,
-        xx: ak = !1
-      } = kk;
-      const wk = (0, ck.useRef)(null),
+        onReady: yF,
+        onDrawn: EF,
+        onLateDrawn: CF,
+        onSetupFailed: MF,
+        owner: wF = "other",
+        framing: aF = "player",
+        forcedCosmetics: RF,
+        ur: qF,
+        emotePlaySeq: gF,
+        turntableFromYaw: fF = null,
+        nametag: tF,
+        loadingCover: XF = !0,
+        loadingOutfit: kF,
+        zoom: PF,
+        still: nF = !1,
+        OF: IF = !1
+      } = FF;
+      const DF = (0, UF.useRef)(null),
         {
-          width: Ek,
-          height: Yk
-        } = (0, xk.b)(wk),
-        Ok = (0, ck.useRef)(null),
-        Kk = (0, ck.useRef)({}),
-        bk = (0, ck.useRef)({}),
-        [tk, Bk] = (0, ck.useState)(0),
-        Nk = (0, ck.useRef)(0),
-        Wk = tk > 0,
-        Vk = (0, ck.useRef)(Gk);
-      Vk.current = Gk;
-      const zk = (0, ck.useRef)(Qk);
-      zk.current = Qk;
-      const Ak = (0, ck.useRef)(nk);
-      Ak.current = nk;
-      const yk = (0, ck.useRef)(qk);
-      yk.current = qk;
-      const Fk = (0, ck.useRef)(null),
-        fk = (0, ck.useRef)(!1),
-        rk = (0, ck.useRef)(Tk);
-      rk.current = Tk;
-      const sk = (0, ck.useRef)(uk);
-      sk.current = uk;
-      const km = (0, ck.useRef)(uk),
-        mm = (0, ck.useRef)(0),
-        Gm = (0, ck.useRef)(!1),
-        [Qm, hm] = (0, ck.useState)(!0),
-        cm = (0, ck.useRef)(!0),
-        xm = (0, ck.useCallback)((kk => {
-          cm.current = kk, hm(kk)
+          width: WF,
+          height: KF
+        } = (0, ZF.b)(DF),
+        cF = (0, UF.useRef)(null),
+        mF = (0, UF.useRef)({}),
+        hF = (0, UF.useRef)({}),
+        [zF, BF] = (0, UF.useState)(0),
+        oF = (0, UF.useRef)(0),
+        sF = zF > 0,
+        SF = (0, UF.useRef)(yF);
+      SF.current = yF;
+      const lF = (0, UF.useRef)(EF);
+      lF.current = EF;
+      const OF = (0, UF.useRef)(CF);
+      OF.current = CF;
+      const jF = (0, UF.useRef)(MF);
+      jF.current = MF;
+      const YF = (0, UF.useRef)(null),
+        xF = (0, UF.useRef)(!1),
+        TF = (0, UF.useRef)(tF);
+      TF.current = tF;
+      const iF = (0, UF.useRef)(PF);
+      iF.current = PF;
+      const dF = (0, UF.useRef)(PF),
+        FL = (0, UF.useRef)(0),
+        LL = (0, UF.useRef)(!1),
+        [yL, EL] = (0, UF.useState)(!0),
+        VL = (0, UF.useRef)(!0),
+        UL = (0, UF.useCallback)((FF => {
+          VL.current = FF, EL(FF)
         }), []),
-        Hm = vk && Qm,
-        [Jm, dm] = (0, ck.useState)(Hm),
-        [Zm, jm] = (0, ck.useState)(!1);
-      Jm !== Hm && (dm(Hm), jm(!Hm && vk));
-      const Mm = (0, ck.useCallback)((() => {
-          jm(!1)
+        ZL = XF && yL,
+        [pL, uL] = (0, UF.useState)(ZL),
+        [HL, NL] = (0, UF.useState)(!1);
+      pL !== ZL && (uL(ZL), NL(!ZL && XF));
+      const rL = (0, UF.useCallback)((() => {
+          NL(!1)
         }), []),
-        [nm, em] = (0, ck.useState)(),
-        Xm = Object.keys(Kk.current).length > 0 ? Kk.current : null !== Sk && void 0 !== Sk ? Sk : {},
-        Um = null !== nm && void 0 !== nm ? nm : (0, Xk.v)(Xm, Pk),
-        gm = (0, ck.useRef)({
-          framing: Rk,
-          owner: Ck
+        [AL, CL] = (0, UF.useState)(),
+        JL = Object.keys(mF.current).length > 0 ? mF.current : null !== kF && void 0 !== kF ? kF : {},
+        GL = null !== AL && void 0 !== AL ? AL : (0, GF.t)(JL, RF),
+        eL = (0, UF.useRef)({
+          framing: aF,
+          owner: wF
         }),
-        lm = (0, ck.useCallback)((() => {
-          const kk = Ok.current,
-            mk = Boolean(zk.current) && !fk.current,
-            Gk = cm.current;
-          if (!kk || !mk && !Gk || !Gm.current) return;
-          const Qk = {};
-          Fk.current = Qk, queueMicrotask((() => {
-            if (Fk.current !== Qk) return;
-            Gk && Ok.current === kk && em((0, Xk.v)(Kk.current, bk.current));
-            const hk = Promise.all(Hk.s.map((mk => kk.untilDrawn(mk)))),
-              ck = hk.then((() => function(kk) {
-                var mk;
-                const Gk = null === (mk = kk.untilShown) || void 0 === mk ? void 0 : mk.call(kk);
-                return Gk ? new Promise((kk => {
-                  const mk = setTimeout(kk, 1e4);
-                  Gk.finally((() => {
-                    clearTimeout(mk), kk()
+        bL = (0, UF.useCallback)((() => {
+          const FF = cF.current,
+            LF = Boolean(lF.current) && !xF.current,
+            yF = VL.current;
+          if (!FF || !LF && !yF || !LL.current) return;
+          const EF = {};
+          YF.current = EF, queueMicrotask((() => {
+            if (YF.current !== EF) return;
+            yF && cF.current === FF && CL((0, GF.t)(mF.current, hF.current));
+            const VF = Promise.all(pF.r.map((LF => FF.untilDrawn(LF)))),
+              UF = VF.then((() => function(FF) {
+                var LF;
+                const yF = null === (LF = FF.untilShown) || void 0 === LF ? void 0 : LF.call(FF);
+                return yF ? new Promise((FF => {
+                  const LF = setTimeout(FF, 1e4);
+                  yF.finally((() => {
+                    clearTimeout(LF), FF()
                   }))
                 })) : Promise.resolve()
-              }(kk))).then((() => {
-                var mk;
-                return !(null !== (mk = kk.cantDraw) && void 0 !== mk && mk.call(kk))
-              }), (mk => (console.error("Failed to draw the character preview", mk), Ok.current === kk && Fk.current === Qk && kk.isReady() && lk("draw", mk, gm.current), !1))),
-              xk = new Promise((kk => {
+              }(FF))).then((() => {
+                var LF;
+                return !(null !== (LF = FF.cantDraw) && void 0 !== LF && LF.call(FF))
+              }), (LF => (console.error("Failed to draw the character preview", LF), cF.current === FF && YF.current === EF && FF.isReady() && vF("draw", LF, eL.current), !1))),
+              ZF = new Promise((FF => {
                 setTimeout((() => {
-                  kk("capped")
+                  FF("capped")
                 }), 1e4)
               })),
-              Jk = hk.then((() => "ended"), (() => "ended"));
-            Promise.race([Jk, xk]).then((kk => "capped" === kk ? kk : ck)).then((hk => {
-              if (Ok.current !== kk || Fk.current !== Qk) return;
-              Gk && cm.current && xm(!1);
-              const xk = zk.current;
-              mk && !fk.current && xk && (fk.current = !0, "capped" === hk ? function(kk, mk, Gk, Qk, hk) {
-                pk.has(Gk.owner) || (pk.add(Gk.owner), lk("unfinished", new Error("the character preview hadn't drawn after 10000 ms"), Gk, (() => {
-                  var mk;
+              uF = VF.then((() => "ended"), (() => "ended"));
+            Promise.race([uF, ZF]).then((FF => "capped" === FF ? FF : UF)).then((VF => {
+              if (cF.current !== FF || YF.current !== EF) return;
+              yF && VL.current && UL(!1);
+              const ZF = lF.current;
+              LF && !xF.current && ZF && (xF.current = !0, "capped" === VF ? function(FF, LF, yF, EF, VF) {
+                QF.has(yF.owner) || (QF.add(yF.owner), vF("unfinished", new Error("the character preview hadn't drawn after 10000 ms"), yF, (() => {
+                  var LF;
                   return {
-                    ...null === (mk = kk.drawWaitState) || void 0 === mk ? void 0 : mk.call(kk),
-                    ...(0, Uk.deviceLogFields)()
+                    ...null === (LF = FF.drawWaitState) || void 0 === LF ? void 0 : LF.call(FF),
+                    ...(0, eF.deviceLogFields)()
                   }
-                }))), Qk(!1), mk.then((kk => {
-                  kk && hk()
+                }))), EF(!1), LF.then((FF => {
+                  FF && VF()
                 }))
-              }(kk, ck, gm.current, xk, (() => {
-                var mk;
-                Ok.current === kk && Fk.current === Qk && kk.isReady() && (null === (mk = Ak.current) || void 0 === mk || mk.call(Ak))
-              })) : xk(hk))
+              }(FF, UF, eL.current, ZF, (() => {
+                var LF;
+                cF.current === FF && YF.current === EF && FF.isReady() && (null === (LF = OF.current) || void 0 === LF || LF.call(OF))
+              })) : ZF(VF))
             }))
           }))
-        }), [xm]);
-      return (0, ck.useImperativeHandle)(mk, (() => {
-        const kk = (kk, mk) => {
-          var Gk;
-          (Kk.current[kk] = mk, null !== Pk && void 0 !== Pk && Pk[kk]) || (null === (Gk = Ok.current) || void 0 === Gk || Gk.setCosmetic(kk, mk), lm())
+        }), [UL]);
+      return (0, UF.useImperativeHandle)(LF, (() => {
+        const FF = (FF, LF) => {
+          var yF;
+          (mF.current[FF] = LF, null !== RF && void 0 !== RF && RF[FF]) || (null === (yF = cF.current) || void 0 === yF || yF.setCosmetic(FF, LF), bL())
         };
         return {
-          updateCosmetic: kk,
-          setAllCosmetics(mk) {
-            for (const Qk of Hk.s) {
-              var Gk;
-              kk(Qk, null !== (Gk = mk[Qk]) && void 0 !== Gk ? Gk : (0, Jk.c)(Qk))
+          updateCosmetic: FF,
+          setAllCosmetics(LF) {
+            for (const EF of pF.r) {
+              var yF;
+              FF(EF, null !== (yF = LF[EF]) && void 0 !== yF ? yF : (0, uF.c)(EF))
             }
           },
           isReady() {
-            var kk, mk;
-            return null !== (kk = null === (mk = Ok.current) || void 0 === mk ? void 0 : mk.isReady()) && void 0 !== kk && kk
+            var FF, LF;
+            return null !== (FF = null === (LF = cF.current) || void 0 === LF ? void 0 : LF.isReady()) && void 0 !== FF && FF
           },
           resetCamera() {
-            var kk;
-            null === (kk = Ok.current) || void 0 === kk || kk.resetCamera()
+            var FF;
+            null === (FF = cF.current) || void 0 === FF || FF.resetCamera()
           },
-          setOrbit(kk) {
-            var mk;
-            null === (mk = Ok.current) || void 0 === mk || mk.setOrbit(kk)
+          setOrbit(FF) {
+            var LF;
+            null === (LF = cF.current) || void 0 === LF || LF.setOrbit(FF)
           },
-          turnCamera(kk) {
-            var mk;
-            const Gk = dk.e[Rk];
-            null === (mk = Ok.current) || void 0 === mk || mk.setOrbit({
-              ...Gk,
-              yaw: Gk.yaw + kk
+          turnCamera(FF) {
+            var LF;
+            const yF = HF.c[aF];
+            null === (LF = cF.current) || void 0 === LF || LF.setOrbit({
+              ...yF,
+              yaw: yF.yaw + FF
             })
           },
-          async ensureReadyForCapture(kk) {
-            var mk;
-            await (null === (mk = Ok.current) || void 0 === mk ? void 0 : mk.untilDrawn(kk))
+          async ensureReadyForCapture(FF) {
+            var LF;
+            await (null === (LF = cF.current) || void 0 === LF ? void 0 : LF.untilDrawn(FF))
           },
           getDevTools() {
-            var kk;
-            return null !== (kk = Ok.current) && void 0 !== kk && kk.isReady() ? Ok.current.dev : null
+            var FF;
+            return null !== (FF = cF.current) && void 0 !== FF && FF.isReady() ? cF.current.dev : null
           },
           hideNametag() {
-            var kk;
-            return mm.current++, null === (kk = Ok.current) || void 0 === kk || kk.setNametag(null), () => {
-              var kk, mk;
-              (mm.current--, 0 === mm.current) && (null === (kk = Ok.current) || void 0 === kk || kk.setNametag(null !== (mk = rk.current) && void 0 !== mk ? mk : null))
+            var FF;
+            return FL.current++, null === (FF = cF.current) || void 0 === FF || FF.setNametag(null), () => {
+              var FF, LF;
+              (FL.current--, 0 === FL.current) && (null === (FF = cF.current) || void 0 === FF || FF.setNametag(null !== (LF = TF.current) && void 0 !== LF ? LF : null))
             }
           }
         }
-      }), [Pk, Rk, lm]), (0, ck.useEffect)((() => {
-        const kk = jk.e.register(Ck);
-        let mk = !0;
+      }), [RF, aF, bL]), (0, UF.useEffect)((() => {
+        const FF = rF.b.register(wF);
+        let LF = !0;
         return (() => {
-          const kk = Zk.g.openCharacter(wk.current, Rk);
-          Ok.current = kk, bk.current = {}, Bk(0), kk.ready.then((() => {
-            mk && Ok.current === kk && (Nk.current++, Bk(Nk.current), km.current = sk.current, void 0 !== sk.current && kk.setZoom(sk.current), Vk.current())
-          })).catch((Gk => {
-            var Qk;
-            (console.error("Failed to set up the character preview", Gk), mk && Ok.current === kk) && (xm(!1), lk("setup", Gk, gm.current), null === (Qk = yk.current) || void 0 === Qk || Qk.call(yk))
+          const FF = NF.g.openCharacter(DF.current, aF);
+          cF.current = FF, hF.current = {}, BF(0), FF.ready.then((() => {
+            LF && cF.current === FF && (oF.current++, BF(oF.current), dF.current = iF.current, void 0 !== iF.current && FF.setZoom(iF.current), SF.current())
+          })).catch((yF => {
+            var EF;
+            (console.error("Failed to set up the character preview", yF), LF && cF.current === FF) && (UL(!1), vF("setup", yF, eL.current), null === (EF = jF.current) || void 0 === EF || EF.call(jF))
           }))
         })(), () => {
-          mk = !1, kk();
-          Ok.current.close(), Ok.current = null
+          LF = !1, FF();
+          cF.current.close(), cF.current = null
         }
-      }), []), (0, ck.useEffect)((() => {
-        Ok.current.setStill(Dk)
-      }), [Dk]), (0, ck.useEffect)((() => {
-        Ek <= 0 || Yk <= 0 || Ok.current.resize(Ek, Yk)
-      }), [Ek, Yk]), (0, ck.useEffect)((() => {
-        if (!Wk || km.current === uk) return;
-        km.current = uk;
-        const kk = Ok.current;
-        void 0 === uk ? (kk.resetCamera(), kk.setOrbit(dk.e[Rk])) : kk.setZoom(uk)
-      }), [uk, Wk, Rk]), (0, ck.useEffect)((() => {
-        if (0 === tk) return;
-        const kk = bk.current;
-        for (const mk of Hk.s) {
-          const Gk = null === Pk || void 0 === Pk ? void 0 : Pk[mk],
-            Qk = kk[mk];
-          Gk && Gk !== Qk ? Ok.current.setCosmetic(mk, Gk) : !Gk && Qk && Kk.current[mk] && Ok.current.setCosmetic(mk, Kk.current[mk])
+      }), []), (0, UF.useEffect)((() => {
+        cF.current.setStill(nF)
+      }), [nF]), (0, UF.useEffect)((() => {
+        WF <= 0 || KF <= 0 || cF.current.resize(WF, KF)
+      }), [WF, KF]), (0, UF.useEffect)((() => {
+        if (!sF || dF.current === PF) return;
+        dF.current = PF;
+        const FF = cF.current;
+        void 0 === PF ? (FF.resetCamera(), FF.setOrbit(HF.c[aF])) : FF.setZoom(PF)
+      }), [PF, sF, aF]), (0, UF.useEffect)((() => {
+        if (0 === zF) return;
+        const FF = hF.current;
+        for (const LF of pF.r) {
+          const yF = null === RF || void 0 === RF ? void 0 : RF[LF],
+            EF = FF[LF];
+          yF && yF !== EF ? cF.current.setCosmetic(LF, yF) : !yF && EF && mF.current[LF] && cF.current.setCosmetic(LF, mF.current[LF])
         }
-        bk.current = {
-          ...Pk
-        }, Gm.current = !0, lm()
-      }), [Pk, tk, lm]), (0, ck.useEffect)((() => {
-        Wk && Ok.current.playEmote(null !== Lk && void 0 !== Lk ? Lk : null)
-      }), [Lk, ik, Wk]), (0, ck.useEffect)((() => {
-        Wk && Ok.current.showScene(ak)
-      }), [ak, Wk]), (0, ck.useEffect)((() => {
-        Wk && 0 === mm.current && Ok.current.setNametag(null !== Tk && void 0 !== Tk ? Tk : null)
-      }), [Tk, Wk]), (0, ck.useEffect)((() => {
-        if (!Zm) return;
-        const kk = window.setTimeout(Mm, 500);
+        hF.current = {
+          ...RF
+        }, LL.current = !0, bL()
+      }), [RF, zF, bL]), (0, UF.useEffect)((() => {
+        sF && cF.current.playEmote(null !== qF && void 0 !== qF ? qF : null)
+      }), [qF, gF, sF]), (0, UF.useEffect)((() => {
+        sF && cF.current.showScene(IF)
+      }), [IF, sF]), (0, UF.useEffect)((() => {
+        sF && 0 === FL.current && cF.current.setNametag(null !== tF && void 0 !== tF ? tF : null)
+      }), [tF, sF]), (0, UF.useEffect)((() => {
+        if (!HL) return;
+        const FF = window.setTimeout(rL, 500);
         return () => {
-          window.clearTimeout(kk)
+          window.clearTimeout(FF)
         }
-      }), [Zm, Mm]), (0, ck.useEffect)((() => {
-        if (!Wk || null === Ik || Hm) return;
-        const kk = Ok.current,
+      }), [HL, rL]), (0, UF.useEffect)((() => {
+        if (!sF || null === fF || ZL) return;
+        const FF = cF.current,
           {
-            pitch: mk,
-            radius: Gk
-          } = dk.e[Rk];
-        if (kk.setOrbit({
-            yaw: (0, Xk.s)(Ik),
-            pitch: mk,
-            radius: Gk
-          }), (0, Mk.c)()) return () => {
-          Ok.current === kk && kk.resetCamera()
+            pitch: LF,
+            radius: yF
+          } = HF.c[aF];
+        if (FF.setOrbit({
+            yaw: (0, GF.m)(fF),
+            pitch: LF,
+            radius: yF
+          }), (0, AF.b)()) return () => {
+          cF.current === FF && FF.resetCamera()
         };
-        const Qk = performance.now();
-        let hk = 0;
-        const ck = xk => {
-          Ok.current === kk && (kk.setOrbit({
-            yaw: Ik + (xk - Qk) / 6e3 * 2 * Math.PI,
-            pitch: mk,
-            radius: Gk
-          }), hk = requestAnimationFrame(ck))
+        const EF = performance.now();
+        let VF = 0;
+        const UF = ZF => {
+          cF.current === FF && (FF.setOrbit({
+            yaw: fF + (ZF - EF) / 6e3 * 2 * Math.PI,
+            pitch: LF,
+            radius: yF
+          }), VF = requestAnimationFrame(UF))
         };
-        return hk = requestAnimationFrame(ck), () => {
-          cancelAnimationFrame(hk), Ok.current === kk && kk.resetCamera()
+        return VF = requestAnimationFrame(UF), () => {
+          cancelAnimationFrame(VF), cF.current === FF && FF.resetCamera()
         }
-      }), [Wk, Ik, Hm]), (0, gk.jsx)("div", {
-        className: hk()("CharCustomisationPreview", {
-          CharCustomisationPreviewLoading: Hm
+      }), [sF, fF, ZL]), (0, bF.jsx)("div", {
+        className: VF()("CharCustomisationPreview", {
+          CharCustomisationPreviewLoading: ZL
         }),
-        ref: wk,
-        children: (Hm || Zm) && (0, gk.jsx)(ek.f, {
-          framing: Rk,
-          turntableFromYaw: Ik,
-          zoom: uk,
-          outfit: Um,
-          leaving: !Hm,
-          onGone: Mm
+        ref: DF,
+        children: (ZL || HL) && (0, bF.jsx)(JF.d, {
+          framing: aF,
+          turntableFromYaw: fF,
+          zoom: PF,
+          outfit: GL,
+          leaving: !ZL,
+          onGone: rL
         })
       })
     })))
   },
-  38783: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      deviceLogFields: () => xk
+  38912: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      deviceLogFields: () => ZF
     });
-    var Qk = Gk(3117),
-      hk = Gk(948);
+    var EF = yF(3127),
+      VF = yF(909);
 
-    function ck(kk) {
-      return "number" === typeof kk && Number.isFinite(kk) && kk > 0 ? String(kk) : "unknown"
+    function UF(FF) {
+      return "number" === typeof FF && Number.isFinite(FF) && FF > 0 ? String(FF) : "unknown"
     }
 
-    function xk() {
-      var kk;
+    function ZF() {
+      var FF;
       return {
-        gpu: null !== (kk = (0, hk.A)()) && void 0 !== kk ? kk : "unknown",
-        deviceMemory: ck((0, Qk.v)()),
-        cores: ck(navigator.hardwareConcurrency)
+        gpu: null !== (FF = (0, VF.C)()) && void 0 !== FF ? FF : "unknown",
+        deviceMemory: UF((0, EF.q)()),
+        cores: UF(navigator.hardwareConcurrency)
       }
     }
   },
-  39223: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => ck,
-      d: () => dk
+  39380: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => UF,
+      g: () => HF
     });
-    var Qk = Gk(2024),
-      hk = Gk(4504);
+    var EF = yF(2063),
+      VF = yF(4483);
 
-    function ck(kk) {
-      var mk;
+    function UF(FF) {
+      var LF;
       return {
-        ...hk.e.store,
-        yaw: hk.e.store.yaw + (null !== (mk = Qk.c[kk].previewYaw) && void 0 !== mk ? mk : 0)
+        ...VF.c.store,
+        yaw: VF.c.store.yaw + (null !== (LF = EF.b[FF].previewYaw) && void 0 !== LF ? LF : 0)
       }
     }
 
-    function xk(kk, mk) {
-      kk instanceof Promise ? kk.then(mk).catch((kk => {
-        console.error("Couldn't open the preview", kk)
-      })) : mk(kk)
+    function ZF(FF, LF) {
+      FF instanceof Promise ? FF.then(LF).catch((FF => {
+        console.error("Couldn't open the preview", FF)
+      })) : LF(FF)
     }
-    class Hk {
-      constructor(kk) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, xk(kk, (kk => {
-          this.closed ? kk.close() : (this.opened = kk, null !== this.size && kk.resize(this.size.width, this.size.height), null !== this.view && kk.show(this.view))
+    class pF {
+      constructor(FF) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, ZF(FF, (FF => {
+          this.closed ? FF.close() : (this.opened = FF, null !== this.size && FF.resize(this.size.width, this.size.height), null !== this.view && FF.show(this.view))
         }))
       }
-      show(kk) {
-        var mk;
-        this.view = kk, null === (mk = this.opened) || void 0 === mk || mk.show(kk)
+      show(FF) {
+        var LF;
+        this.view = FF, null === (LF = this.opened) || void 0 === LF || LF.show(FF)
       }
-      resize(kk, mk) {
-        var Gk;
+      resize(FF, LF) {
+        var yF;
         this.size = {
-          width: kk,
-          height: mk
-        }, null === (Gk = this.opened) || void 0 === Gk || Gk.resize(kk, mk)
+          width: FF,
+          height: LF
+        }, null === (yF = this.opened) || void 0 === yF || yF.resize(FF, LF)
       }
       close() {
-        var kk;
-        this.closed = !0, null === (kk = this.opened) || void 0 === kk || kk.close(), this.opened = null
+        var FF;
+        this.closed = !0, null === (FF = this.opened) || void 0 === FF || FF.close(), this.opened = null
       }
     }
-    class Jk {
-      constructor(kk) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(kk).then((kk => kk.ready)), xk(kk, (kk => {
-          if (this.closed) kk.close();
+    class uF {
+      constructor(FF) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(FF).then((FF => FF.ready)), ZF(FF, (FF => {
+          if (this.closed) FF.close();
           else {
-            this.opened = kk, null !== this.size && kk.resize(...this.size);
-            for (const [mk, Gk] of this.cosmetics) kk.setCosmetic(mk, Gk);
-            null !== this.armour && kk.setArmour(this.armour), this.still && kk.setStill(!0), this.sceneShown && kk.showScene(!0), this.parked && kk.setParked(!0)
+            this.opened = FF, null !== this.size && FF.resize(...this.size);
+            for (const [LF, yF] of this.cosmetics) FF.setCosmetic(LF, yF);
+            null !== this.armour && FF.setArmour(this.armour), this.still && FF.setStill(!0), this.sceneShown && FF.showScene(!0), this.parked && FF.setParked(!0)
           }
         }))
       }
@@ -372,85 +372,85 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var kk, mk;
-        return null !== (kk = null === (mk = this.opened) || void 0 === mk ? void 0 : mk.isReady()) && void 0 !== kk && kk
+        var FF, LF;
+        return null !== (FF = null === (LF = this.opened) || void 0 === LF ? void 0 : LF.isReady()) && void 0 !== FF && FF
       }
-      setCosmetic(kk, mk) {
-        var Gk;
-        this.cosmetics.set(kk, mk), null === (Gk = this.opened) || void 0 === Gk || Gk.setCosmetic(kk, mk)
+      setCosmetic(FF, LF) {
+        var yF;
+        this.cosmetics.set(FF, LF), null === (yF = this.opened) || void 0 === yF || yF.setCosmetic(FF, LF)
       }
-      setNametag(kk) {
-        var mk;
-        null === (mk = this.opened) || void 0 === mk || mk.setNametag(kk)
+      setNametag(FF) {
+        var LF;
+        null === (LF = this.opened) || void 0 === LF || LF.setNametag(FF)
       }
-      playEmote(kk) {
-        var mk;
-        null === (mk = this.opened) || void 0 === mk || mk.playEmote(kk)
+      playEmote(FF) {
+        var LF;
+        null === (LF = this.opened) || void 0 === LF || LF.playEmote(FF)
       }
-      setArmour(kk) {
-        var mk;
-        this.armour = kk, null === (mk = this.opened) || void 0 === mk || mk.setArmour(kk)
+      setArmour(FF) {
+        var LF;
+        this.armour = FF, null === (LF = this.opened) || void 0 === LF || LF.setArmour(FF)
       }
-      showScene(kk) {
-        var mk;
-        this.sceneShown = kk, null === (mk = this.opened) || void 0 === mk || mk.showScene(kk)
+      showScene(FF) {
+        var LF;
+        this.sceneShown = FF, null === (LF = this.opened) || void 0 === LF || LF.showScene(FF)
       }
-      setParked(kk) {
-        var mk;
-        this.parked = kk, null === (mk = this.opened) || void 0 === mk || mk.setParked(kk)
+      setParked(FF) {
+        var LF;
+        this.parked = FF, null === (LF = this.opened) || void 0 === LF || LF.setParked(FF)
       }
-      setStill(kk) {
-        var mk;
-        this.still = kk, null === (mk = this.opened) || void 0 === mk || mk.setStill(kk)
+      setStill(FF) {
+        var LF;
+        this.still = FF, null === (LF = this.opened) || void 0 === LF || LF.setStill(FF)
       }
-      setOrbit(kk) {
-        var mk;
-        null === (mk = this.opened) || void 0 === mk || mk.setOrbit(kk)
+      setOrbit(FF) {
+        var LF;
+        null === (LF = this.opened) || void 0 === LF || LF.setOrbit(FF)
       }
       resetCamera() {
-        var kk;
-        null === (kk = this.opened) || void 0 === kk || kk.resetCamera()
+        var FF;
+        null === (FF = this.opened) || void 0 === FF || FF.resetCamera()
       }
-      setZoom(kk) {
-        var mk;
-        null === (mk = this.opened) || void 0 === mk || mk.setZoom(kk)
+      setZoom(FF) {
+        var LF;
+        null === (LF = this.opened) || void 0 === LF || LF.setZoom(FF)
       }
-      async untilDrawn(kk) {
-        var mk;
-        await this.ready, await (null === (mk = this.opened) || void 0 === mk ? void 0 : mk.untilDrawn(kk))
+      async untilDrawn(FF) {
+        var LF;
+        await this.ready, await (null === (LF = this.opened) || void 0 === LF ? void 0 : LF.untilDrawn(FF))
       }
       async untilShown() {
-        var kk, mk;
-        await this.ready, await (null === (kk = this.opened) || void 0 === kk || null === (mk = kk.untilShown) || void 0 === mk ? void 0 : mk.call(kk))
+        var FF, LF;
+        await this.ready, await (null === (FF = this.opened) || void 0 === FF || null === (LF = FF.untilShown) || void 0 === LF ? void 0 : LF.call(FF))
       }
       drawWaitState() {
-        var kk, mk, Gk;
+        var FF, LF, yF;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (kk = null === (mk = (Gk = this.opened).drawWaitState) || void 0 === mk ? void 0 : mk.call(Gk)) && void 0 !== kk ? kk : {}
+        } : null !== (FF = null === (LF = (yF = this.opened).drawWaitState) || void 0 === LF ? void 0 : LF.call(yF)) && void 0 !== FF ? FF : {}
       }
       cantDraw() {
-        var kk, mk, Gk;
-        return null !== (kk = null === (mk = this.opened) || void 0 === mk || null === (Gk = mk.cantDraw) || void 0 === Gk ? void 0 : Gk.call(mk)) && void 0 !== kk && kk
+        var FF, LF, yF;
+        return null !== (FF = null === (LF = this.opened) || void 0 === LF || null === (yF = LF.cantDraw) || void 0 === yF ? void 0 : yF.call(LF)) && void 0 !== FF && FF
       }
       resize() {
-        for (var kk, mk = arguments.length, Gk = new Array(mk), Qk = 0; Qk < mk; Qk++) Gk[Qk] = arguments[Qk];
-        this.size = Gk, null === (kk = this.opened) || void 0 === kk || kk.resize(...Gk)
+        for (var FF, LF = arguments.length, yF = new Array(LF), EF = 0; EF < LF; EF++) yF[EF] = arguments[EF];
+        this.size = yF, null === (FF = this.opened) || void 0 === FF || FF.resize(...yF)
       }
       close() {
-        var kk;
-        this.closed = !0, null === (kk = this.opened) || void 0 === kk || kk.close(), this.opened = null
+        var FF;
+        this.closed = !0, null === (FF = this.opened) || void 0 === FF || FF.close(), this.opened = null
       }
     }
-    const dk = new class {
+    const HF = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(kk) {
-        this.host = kk
+      setHost(FF) {
+        this.host = FF
       }
-      setDefaultHost(kk) {
-        this.makeDefault = kk
+      setDefaultHost(FF) {
+        this.makeDefault = FF
       }
       hostNow() {
         return this.current()
@@ -462,60 +462,60 @@ export const modules = {
         }
         return this.host
       }
-      openMob(kk) {
-        return new Hk(this.current().openMob(kk))
+      openMob(FF) {
+        return new pF(this.current().openMob(FF))
       }
-      openPet(kk) {
-        return new Hk(this.current().openPet(kk))
+      openPet(FF) {
+        return new pF(this.current().openPet(FF))
       }
-      openMobLineup(kk) {
-        return new Hk(this.current().openMobLineup(kk))
+      openMobLineup(FF) {
+        return new pF(this.current().openMobLineup(FF))
       }
       client() {
         return this.current().client
       }
-      openCharacter(kk, mk) {
-        return new Jk(this.current().openCharacter(kk, mk))
+      openCharacter(FF, LF) {
+        return new uF(this.current().openCharacter(FF, LF))
       }
     }
   },
-  39215: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Qk.c,
-      f: () => ck,
-      g: () => Qk.d
+  39377: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => EF.d,
+      f: () => UF,
+      g: () => EF.g
     });
-    var Qk = Gk(39223);
-    class hk {
+    var EF = yF(39380);
+    class VF {
       constructor() {
         this.client = "wasm"
       }
-      open(kk) {
-        return Gk.e(228).then((() => Gk(13108))).then((kk => kk.loadWasmPreviews())).then((() => {
-          const mk = Qk.d.hostNow();
-          if (mk === this) throw new Error("the wasm client's previews set no host");
-          return kk(mk)
+      open(FF) {
+        return yF.e(228).then((() => yF(13093))).then((FF => FF.loadWasmPreviews())).then((() => {
+          const LF = EF.g.hostNow();
+          if (LF === this) throw new Error("the wasm client's previews set no host");
+          return FF(LF)
         }))
       }
-      openMob(kk) {
-        return this.open((mk => mk.openMob(kk)))
+      openMob(FF) {
+        return this.open((LF => LF.openMob(FF)))
       }
-      openPet(kk) {
-        return this.open((mk => mk.openPet(kk)))
+      openPet(FF) {
+        return this.open((LF => LF.openPet(FF)))
       }
-      openMobLineup(kk) {
-        return this.open((mk => mk.openMobLineup(kk)))
+      openMobLineup(FF) {
+        return this.open((LF => LF.openMobLineup(FF)))
       }
-      openCharacter(kk, mk) {
-        return this.open((Gk => Gk.openCharacter(kk, mk)))
+      openCharacter(FF, LF) {
+        return this.open((yF => yF.openCharacter(FF, LF)))
       }
     }
 
-    function ck(kk) {
-      return Qk.d.openMobLineup(kk)
+    function UF(FF) {
+      return EF.g.openMobLineup(FF)
     }
-    Qk.d.setDefaultHost((() => new hk))
+    EF.g.setDefaultHost((() => new VF))
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

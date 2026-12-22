@@ -1,368 +1,368 @@
 export const id = 125;
 export const ids = [125];
 export const modules = {
-  10131: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Xk,
-      d: () => Uk,
-      f: () => pk,
-      g: () => ek,
-      i: () => gk
+  10093: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => GF,
+      f: () => eF,
+      g: () => QF,
+      j: () => JF,
+      n: () => bF
     });
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(1424),
-      xk = Gk(2629),
-      Hk = Gk(1807),
-      Jk = Gk(4191),
-      dk = Gk(2548),
-      Zk = Gk(10139),
-      jk = Gk(10147),
-      Mk = Gk(10156),
-      nk = Gk(1322);
+    var EF = yF(1302),
+      VF = yF.n(EF),
+      UF = yF(1469),
+      ZF = yF(2687),
+      pF = yF(1824),
+      uF = yF(4166),
+      HF = yF(2597),
+      NF = yF(10098),
+      rF = yF(10107),
+      AF = yF(10116),
+      CF = yF(1343);
 
-    function ek(kk) {
-      var mk;
+    function JF(FF) {
+      var LF;
       let {
-        Ej: Gk,
-        group: Qk
-      } = kk;
-      const hk = null === (mk = Gk.teamLabels) || void 0 === mk ? void 0 : mk[Qk.team];
-      return (0, nk.jsxs)("span", {
+        br: yF,
+        group: EF
+      } = FF;
+      const VF = null === (LF = yF.teamLabels) || void 0 === LF ? void 0 : LF[EF.team];
+      return (0, CF.jsxs)("span", {
         className: "PostMatchTeamName SmallTextBold",
         style: {
-          "--teamColour": null === Qk.colour ? void 0 : (0, Mk.c)(Qk.colour)
+          "--teamColour": null === EF.colour ? void 0 : (0, AF.d)(EF.colour)
         },
-        children: [void 0 !== hk && (0, nk.jsx)(dk.d, {
-          text: hk
-        }), void 0 === hk && Qk.team]
+        children: [void 0 !== VF && (0, CF.jsx)(HF.b, {
+          text: VF
+        }), void 0 === VF && EF.team]
       })
     }
 
-    function Xk(kk) {
+    function GF(FF) {
       let {
-        row: mk
-      } = kk;
+        row: LF
+      } = FF;
       const {
-        t: Gk
-      } = (0, ck.F)();
-      return mk.isMvp || mk.isSvp ? (0, nk.jsx)("span", {
-        className: hk()("PostMatchTag", mk.isMvp ? "Tag-mvp" : "Tag-svp"),
-        children: Gk(mk.isMvp ? "postMatch:mvp" : "postMatch:svp")
+        t: yF
+      } = (0, UF.H)();
+      return LF.isMvp || LF.isSvp ? (0, CF.jsx)("span", {
+        className: VF()("PostMatchTag", LF.isMvp ? "Tag-mvp" : "Tag-svp"),
+        children: yF(LF.isMvp ? "postMatch:mvp" : "postMatch:svp")
       }) : null
     }
 
-    function Uk(kk) {
+    function eF(FF) {
       let {
-        row: mk
-      } = kk;
+        row: LF
+      } = FF;
       const {
-        t: Gk
-      } = (0, ck.F)();
-      return !0 !== mk.left ? null : (0, nk.jsx)("span", {
+        t: yF
+      } = (0, UF.H)();
+      return !0 !== LF.left ? null : (0, CF.jsx)("span", {
         className: "PostMatchTag Tag-left",
-        children: Gk("postMatch:left")
+        children: yF("postMatch:left")
       })
     }
 
-    function gk(kk) {
+    function bF(FF) {
       let {
-        row: mk
-      } = kk;
+        row: LF
+      } = FF;
       const {
-        t: Gk
-      } = (0, ck.F)();
-      return mk.isViewer ? (0, nk.jsx)("span", {
+        t: yF
+      } = (0, UF.H)();
+      return LF.isViewer ? (0, CF.jsx)("span", {
         className: "PostMatchTag Tag-you",
-        children: Gk("postMatch:you")
+        children: yF("postMatch:you")
       }) : null
     }
-    const lk = 6;
+    const vF = 6;
 
-    function pk(kk) {
+    function QF(FF) {
       let {
-        view: mk,
-        lobbyOutfits: Gk
-      } = kk;
-      const Qk = mk.groups.flatMap((kk => {
-        if (mk.Ej.teams || kk.rows.length <= lk) return [{
-          key: kk.team,
-          group: kk
+        view: LF,
+        lobbyOutfits: yF
+      } = FF;
+      const EF = LF.groups.flatMap((FF => {
+        if (LF.br.teams || FF.rows.length <= vF) return [{
+          key: FF.team,
+          group: FF
         }];
-        const Gk = Math.ceil(kk.rows.length / 2);
+        const yF = Math.ceil(FF.rows.length / 2);
         return [{
-          key: `${kk.team}-1`,
+          key: `${FF.team}-1`,
           group: {
-            ...kk,
-            rows: kk.rows.slice(0, Gk)
+            ...FF,
+            rows: FF.rows.slice(0, yF)
           }
         }, {
-          key: `${kk.team}-2`,
+          key: `${FF.team}-2`,
           group: {
-            ...kk,
-            rows: kk.rows.slice(Gk)
+            ...FF,
+            rows: FF.rows.slice(yF)
           }
         }]
       }));
-      return (0, nk.jsx)("div", {
-        className: hk()("PostMatchScoreboard", {
-          SingleTable: 1 === Qk.length
+      return (0, CF.jsx)("div", {
+        className: VF()("PostMatchScoreboard", {
+          SingleTable: 1 === EF.length
         }),
-        children: Qk.map((kk => (0, nk.jsx)(qk, {
-          view: mk,
-          group: kk.group,
-          lobbyOutfits: Gk
-        }, kk.key)))
+        children: EF.map((FF => (0, CF.jsx)(MF, {
+          view: LF,
+          group: FF.group,
+          lobbyOutfits: yF
+        }, FF.key)))
       })
     }
 
-    function qk(kk) {
-      var mk;
+    function MF(FF) {
+      var LF;
       let {
-        view: Gk,
-        group: Qk,
-        lobbyOutfits: dk
-      } = kk;
+        view: yF,
+        group: EF,
+        lobbyOutfits: HF
+      } = FF;
       const {
-        t: Mk
-      } = (0, ck.F)(), lk = (0, xk.g)("players", Zk.e), pk = dk ? lk : Zk.e, {
-        columns: qk
-      } = Gk.Ej, Ck = !Gk.Ej.teams;
-      return (0, nk.jsxs)("table", {
-        className: hk()("PostMatchTable", {
-          Won: Qk.won
+        t: AF
+      } = (0, UF.H)(), vF = (0, ZF.d)("players", NF.b), QF = HF ? vF : NF.b, {
+        columns: MF
+      } = yF.br, wF = !yF.br.teams;
+      return (0, CF.jsxs)("table", {
+        className: VF()("PostMatchTable", {
+          Won: EF.won
         }),
         style: {
-          "--teamColour": null !== (mk = Qk.colour) && void 0 !== mk ? mk : void 0
+          "--teamColour": null !== (LF = EF.colour) && void 0 !== LF ? LF : void 0
         },
-        children: [(0, nk.jsx)("thead", {
-          children: (0, nk.jsxs)("tr", {
-            children: [(0, nk.jsxs)("th", {
+        children: [(0, CF.jsx)("thead", {
+          children: (0, CF.jsxs)("tr", {
+            children: [(0, CF.jsxs)("th", {
               className: "PostMatchTableName",
-              children: [Ck && Mk("postMatch:player"), !Ck && (0, nk.jsxs)("span", {
+              children: [wF && AF("postMatch:player"), !wF && (0, CF.jsxs)("span", {
                 className: "PostMatchTableTeam",
-                children: [(0, nk.jsx)(ek, {
-                  Ej: Gk.Ej,
-                  group: Qk
-                }), Qk.won && (0, nk.jsx)(Hk.c, {
+                children: [(0, CF.jsx)(JF, {
+                  br: yF.br,
+                  group: EF
+                }), EF.won && (0, CF.jsx)(pF.b, {
                   name: "trophy"
                 })]
               })]
-            }), qk.map((kk => (0, nk.jsx)("th", {
-              children: (0, nk.jsx)(jk.e, {
-                column: kk
+            }), MF.map((FF => (0, CF.jsx)("th", {
+              children: (0, CF.jsx)(rF.b, {
+                column: FF
               })
-            }, kk.key)))]
+            }, FF.key)))]
           })
-        }), (0, nk.jsx)("tbody", {
-          children: Qk.rows.map((kk => {
-            const mk = (0, Zk.t)(kk, pk.byId);
-            return (0, nk.jsxs)("tr", {
-              className: hk()({
-                IsLocal: kk.isLocal,
-                Won: kk.won,
-                Left: !0 === kk.left
+        }), (0, CF.jsx)("tbody", {
+          children: EF.rows.map((FF => {
+            const LF = (0, NF.r)(FF, QF.byId);
+            return (0, CF.jsxs)("tr", {
+              className: VF()({
+                IsLocal: FF.isLocal,
+                Won: FF.won,
+                Left: !0 === FF.left
               }),
-              children: [(0, nk.jsx)("td", {
+              children: [(0, CF.jsx)("td", {
                 className: "PostMatchTableName",
-                children: (0, nk.jsxs)("div", {
+                children: (0, CF.jsxs)("div", {
                   className: "PostMatchTablePlayer",
-                  children: [Ck && (0, nk.jsx)("span", {
+                  children: [wF && (0, CF.jsx)("span", {
                     className: "PostMatchTablePlace",
-                    children: (0, Zk.q)(kk)
-                  }), (0, nk.jsx)("span", {
+                    children: (0, NF.o)(FF)
+                  }), (0, CF.jsx)("span", {
                     className: "PostMatchTableAvatar",
-                    children: mk && (0, nk.jsx)(Jk.c, {
-                      cosmetics: mk
+                    children: LF && (0, CF.jsx)(uF.b, {
+                      cosmetics: LF
                     })
-                  }), (0, nk.jsx)("span", {
+                  }), (0, CF.jsx)("span", {
                     className: "PostMatchTablePlayerName",
-                    children: kk.name
-                  }), (0, nk.jsx)(gk, {
-                    row: kk
-                  }), (0, nk.jsx)(Xk, {
-                    row: kk
-                  }), (0, nk.jsx)(Uk, {
-                    row: kk
+                    children: FF.name
+                  }), (0, CF.jsx)(bF, {
+                    row: FF
+                  }), (0, CF.jsx)(GF, {
+                    row: FF
+                  }), (0, CF.jsx)(eF, {
+                    row: FF
                   })]
                 })
-              }), qk.map((mk => {
-                var Gk;
-                return (0, nk.jsx)("td", {
-                  children: null !== (Gk = kk.stats[mk.key]) && void 0 !== Gk ? Gk : 0
-                }, mk.key)
+              }), MF.map((LF => {
+                var yF;
+                return (0, CF.jsx)("td", {
+                  children: null !== (yF = FF.stats[LF.key]) && void 0 !== yF ? yF : 0
+                }, LF.key)
               }))]
-            }, kk.index)
+            }, FF.index)
           }))
         })]
       })
     }
   },
-  10147: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Jk
+  10107: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => uF
     });
-    var Qk = Gk(1807),
-      hk = Gk(2748),
-      ck = Gk(2548),
-      xk = Gk(1322);
+    var EF = yF(1824),
+      VF = yF(2783),
+      UF = yF(2597),
+      ZF = yF(1343);
 
-    function Hk(kk) {
+    function pF(FF) {
       let {
-        column: mk
-      } = kk;
-      const Gk = mk.icon;
-      return void 0 === Gk ? null : "item" in Gk ? (0, xk.jsx)("span", {
+        column: LF
+      } = FF;
+      const yF = LF.icon;
+      return void 0 === yF ? null : "item" in yF ? (0, ZF.jsx)("span", {
         className: "PostMatchStatIcon PostMatchItemIcon",
-        children: (0, xk.jsx)(hk.b, {
-          itemName: Gk.item,
+        children: (0, ZF.jsx)(VF.d, {
+          itemName: yF.item,
           amount: 0
         })
-      }) : (0, xk.jsx)(Qk.c, {
+      }) : (0, ZF.jsx)(EF.b, {
         className: "PostMatchStatIcon",
-        name: Gk.icon
+        name: yF.icon
       })
     }
 
-    function Jk(kk) {
+    function uF(FF) {
       let {
-        column: mk
-      } = kk;
-      return (0, xk.jsxs)("span", {
+        column: LF
+      } = FF;
+      return (0, ZF.jsxs)("span", {
         className: "PostMatchStatLabel",
-        children: [(0, xk.jsx)(Hk, {
-          column: mk
-        }), (0, xk.jsx)("span", {
+        children: [(0, ZF.jsx)(pF, {
+          column: LF
+        }), (0, ZF.jsx)("span", {
           className: "PostMatchStatName",
-          children: (0, xk.jsx)(ck.d, {
-            text: mk.label
+          children: (0, ZF.jsx)(UF.b, {
+            text: LF.label
           })
         })]
       })
     }
   },
-  10123: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Uk,
-      e: () => gk
+  10088: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => eF,
+      f: () => bF
     });
-    var Qk = Gk(10131),
-      hk = Gk(68),
-      ck = Gk(1291),
-      xk = Gk.n(ck),
-      Hk = Gk(2629),
-      Jk = Gk(1807),
-      dk = Gk(4191),
-      Zk = Gk(2548),
-      jk = Gk(10139),
-      Mk = Gk(10147),
-      nk = Gk(7014),
-      ek = Gk(1322);
+    var EF = yF(10093),
+      VF = yF(70),
+      UF = yF(1302),
+      ZF = yF.n(UF),
+      pF = yF(2687),
+      uF = yF(1824),
+      HF = yF(4166),
+      NF = yF(2597),
+      rF = yF(10098),
+      AF = yF(10107),
+      CF = yF(7046),
+      JF = yF(1343);
 
-    function Xk(kk) {
+    function GF(FF) {
       let {
-        view: mk,
-        lobbyOutfits: Gk
-      } = kk;
-      const ck = (0, Hk.g)("players", jk.e),
-        Xk = Gk ? ck : jk.e,
-        Uk = mk.advanced,
-        [gk, lk] = (0, hk.useState)((() => new Set)),
-        pk = mk.groups.flatMap((kk => kk.rows)),
-        qk = (0, hk.useRef)(null),
+        view: LF,
+        lobbyOutfits: yF
+      } = FF;
+      const UF = (0, pF.d)("players", rF.b),
+        GF = yF ? UF : rF.b,
+        eF = LF.advanced,
+        [bF, vF] = (0, VF.useState)((() => new Set)),
+        QF = LF.groups.flatMap((FF => FF.rows)),
+        MF = (0, VF.useRef)(null),
         {
-          after: Ck
-        } = (0, nk.d)(qk, "x");
-      return (0, ek.jsx)("div", {
-        ref: qk,
-        className: xk()("PostMatchAdvanced", {
-          MoreRight: Ck
+          after: wF
+        } = (0, CF.d)(MF, "x");
+      return (0, JF.jsx)("div", {
+        ref: MF,
+        className: ZF()("PostMatchAdvanced", {
+          MoreRight: wF
         }),
-        children: (0, ek.jsxs)("table", {
+        children: (0, JF.jsxs)("table", {
           className: "PostMatchAdvancedTable",
-          children: [(0, ek.jsx)("thead", {
-            children: (0, ek.jsxs)("tr", {
-              children: [(0, ek.jsx)("th", {
+          children: [(0, JF.jsx)("thead", {
+            children: (0, JF.jsxs)("tr", {
+              children: [(0, JF.jsx)("th", {
                 className: "PostMatchAdvancedCorner"
-              }), pk.map((kk => {
-                var mk;
-                const Gk = (0, jk.t)(kk, Xk.byId);
-                return (0, ek.jsxs)("th", {
-                  className: xk()("PostMatchAdvancedPlayer", {
-                    IsLocal: kk.isLocal,
-                    Left: !0 === kk.left
+              }), QF.map((FF => {
+                var LF;
+                const yF = (0, rF.r)(FF, GF.byId);
+                return (0, JF.jsxs)("th", {
+                  className: ZF()("PostMatchAdvancedPlayer", {
+                    IsLocal: FF.isLocal,
+                    Left: !0 === FF.left
                   }),
                   style: {
-                    "--teamColour": null !== (mk = kk.colour) && void 0 !== mk ? mk : void 0
+                    "--teamColour": null !== (LF = FF.colour) && void 0 !== LF ? LF : void 0
                   },
-                  children: [(0, ek.jsx)("span", {
+                  children: [(0, JF.jsx)("span", {
                     className: "PostMatchAdvancedAvatar",
-                    children: Gk && (0, ek.jsx)(dk.c, {
-                      cosmetics: Gk
+                    children: yF && (0, JF.jsx)(HF.b, {
+                      cosmetics: yF
                     })
-                  }), (0, ek.jsx)("span", {
+                  }), (0, JF.jsx)("span", {
                     className: "PostMatchAdvancedName",
-                    children: kk.name
-                  }), (0, ek.jsx)(Qk.i, {
-                    row: kk
-                  }), (0, ek.jsx)(Qk.b, {
-                    row: kk
-                  }), (0, ek.jsx)(Qk.d, {
-                    row: kk
+                    children: FF.name
+                  }), (0, JF.jsx)(EF.n, {
+                    row: FF
+                  }), (0, JF.jsx)(EF.c, {
+                    row: FF
+                  }), (0, JF.jsx)(EF.f, {
+                    row: FF
                   })]
-                }, kk.index)
+                }, FF.index)
               }))]
             })
-          }), (0, ek.jsx)("tbody", {
-            children: Uk.map((kk => {
-              const mk = gk.has(kk.key);
-              return (0, ek.jsxs)(hk.Fragment, {
-                children: [(0, ek.jsx)("tr", {
+          }), (0, JF.jsx)("tbody", {
+            children: eF.map((FF => {
+              const LF = bF.has(FF.key);
+              return (0, JF.jsxs)(VF.Fragment, {
+                children: [(0, JF.jsx)("tr", {
                   className: "PostMatchAdvancedSection",
-                  children: (0, ek.jsx)("th", {
-                    colSpan: pk.length + 1,
-                    children: (0, ek.jsxs)("button", {
+                  children: (0, JF.jsx)("th", {
+                    colSpan: QF.length + 1,
+                    children: (0, JF.jsxs)("button", {
                       type: "button",
                       className: "PostMatchAdvancedSectionToggle SmallTextBold",
-                      "aria-expanded": !mk,
+                      "aria-expanded": !LF,
                       onClick: () => {
-                        const Gk = new Set(gk);
-                        mk ? Gk.delete(kk.key) : Gk.add(kk.key), lk(Gk)
+                        const yF = new Set(bF);
+                        LF ? yF.delete(FF.key) : yF.add(FF.key), vF(yF)
                       },
-                      children: [(0, ek.jsx)(Jk.c, {
+                      children: [(0, JF.jsx)(uF.b, {
                         name: "angle-down",
-                        className: xk()("PostMatchAdvancedChevron", {
-                          Folded: mk
+                        className: ZF()("PostMatchAdvancedChevron", {
+                          Folded: LF
                         })
-                      }), (0, ek.jsx)(Zk.d, {
-                        text: kk.label
+                      }), (0, JF.jsx)(NF.b, {
+                        text: FF.label
                       })]
                     })
                   })
-                }), !mk && kk.columns.map((kk => (0, ek.jsxs)("tr", {
-                  children: [(0, ek.jsx)("th", {
+                }), !LF && FF.columns.map((FF => (0, JF.jsxs)("tr", {
+                  children: [(0, JF.jsx)("th", {
                     className: "PostMatchAdvancedStat",
-                    children: (0, ek.jsx)(Mk.e, {
-                      column: kk
+                    children: (0, JF.jsx)(AF.b, {
+                      column: FF
                     })
-                  }), pk.map((mk => {
-                    var Gk;
-                    return (0, ek.jsx)("td", {
-                      className: xk()({
-                        IsLocal: mk.isLocal,
-                        Left: !0 === mk.left
+                  }), QF.map((LF => {
+                    var yF;
+                    return (0, JF.jsx)("td", {
+                      className: ZF()({
+                        IsLocal: LF.isLocal,
+                        Left: !0 === LF.left
                       }),
-                      children: (null !== (Gk = mk.stats[kk.key]) && void 0 !== Gk ? Gk : 0).toLocaleString()
-                    }, mk.index)
+                      children: (null !== (yF = LF.stats[FF.key]) && void 0 !== yF ? yF : 0).toLocaleString()
+                    }, LF.index)
                   }))]
-                }, kk.key)))]
-              }, kk.key)
+                }, FF.key)))]
+              }, FF.key)
             }))
           })]
         })
       })
     }
-    const Uk = {
+    const eF = {
       victory: "postMatch:victory",
       defeat: "postMatch:defeat",
       draw: "postMatch:draw",
@@ -370,99 +370,99 @@ export const modules = {
       over: "postMatch:matchOver"
     };
 
-    function gk(kk) {
+    function bF(FF) {
       let {
-        Ej: mk,
-        view: Gk,
-        advancedOpen: hk,
-        lobbyOutfits: ck = !0
-      } = kk;
-      return (0, ek.jsxs)("div", {
+        br: LF,
+        view: yF,
+        advancedOpen: VF,
+        lobbyOutfits: UF = !0
+      } = FF;
+      return (0, JF.jsxs)("div", {
         className: "PostMatchBody",
-        children: [hk && (0, ek.jsx)(Xk, {
-          view: Gk,
-          lobbyOutfits: ck
-        }), !hk && mk.columns.length > 0 && (0, ek.jsx)(Qk.f, {
-          view: Gk,
-          lobbyOutfits: ck
+        children: [VF && (0, JF.jsx)(GF, {
+          view: yF,
+          lobbyOutfits: UF
+        }), !VF && LF.columns.length > 0 && (0, JF.jsx)(EF.g, {
+          view: yF,
+          lobbyOutfits: UF
         })]
       })
     }
   },
-  10139: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      A: () => xk,
-      e: () => jk,
-      i: () => Uk,
-      k: () => Mk,
-      n: () => Hk,
-      p: () => dk,
-      q: () => Zk,
-      t: () => nk,
-      u: () => gk,
-      w: () => Xk
+  10098: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => rF,
+      c: () => eF,
+      f: () => AF,
+      j: () => pF,
+      l: () => HF,
+      o: () => NF,
+      r: () => CF,
+      t: () => bF,
+      u: () => GF,
+      w: () => ZF
     });
-    var Qk = Gk(450),
-      hk = Gk(7179);
-    const ck = 4;
+    var EF = yF(439),
+      VF = yF(7174);
+    const UF = 4;
 
-    function xk(kk) {
-      return Math.min(kk.winners.length, ck)
+    function ZF(FF) {
+      return Math.min(FF.winners.length, UF)
     }
 
-    function Hk(kk, mk) {
-      var Gk;
-      let hk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const ck = new Set(kk.winnerIndices),
-        xk = new Set(kk.svpIndices),
-        Hk = kk.players.map(((Gk, Hk) => {
-          var Jk;
+    function pF(FF, LF) {
+      var yF;
+      let VF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const UF = new Set(FF.winnerIndices),
+        ZF = new Set(FF.svpIndices),
+        pF = FF.players.map(((yF, pF) => {
+          var uF;
           return {
-            ...Gk,
-            index: Hk,
-            isLocal: null !== mk && Gk.id === mk,
-            isViewer: null !== hk && hk !== mk && Gk.id === hk,
-            won: ck.has(Hk),
-            isMvp: kk.mvpIndex === Hk,
-            isSvp: xk.has(Hk),
-            colour: kk.teams && null !== Gk.team && null !== (Jk = (0, Qk.fb)(Gk.team)) && void 0 !== Jk ? Jk : null
+            ...yF,
+            index: pF,
+            isLocal: null !== LF && yF.id === LF,
+            isViewer: null !== VF && VF !== LF && yF.id === VF,
+            won: UF.has(pF),
+            isMvp: FF.mvpIndex === pF,
+            isSvp: ZF.has(pF),
+            colour: FF.teams && null !== yF.team && null !== (uF = (0, EF.gb)(yF.team)) && void 0 !== uF ? uF : null
           }
         })),
-        dk = null !== (Gk = Hk.find((kk => kk.isLocal))) && void 0 !== Gk ? Gk : null,
-        Zk = kk.teams ? function(kk) {
-          const mk = new Map;
-          for (const Qk of kk) {
-            var Gk;
-            const kk = null !== (Gk = Qk.team) && void 0 !== Gk ? Gk : "";
-            let hk = mk.get(kk);
-            void 0 === hk && (hk = {
-              team: kk,
-              colour: Qk.colour,
+        HF = null !== (yF = pF.find((FF => FF.isLocal))) && void 0 !== yF ? yF : null,
+        NF = FF.teams ? function(FF) {
+          const LF = new Map;
+          for (const EF of FF) {
+            var yF;
+            const FF = null !== (yF = EF.team) && void 0 !== yF ? yF : "";
+            let VF = LF.get(FF);
+            void 0 === VF && (VF = {
+              team: FF,
+              colour: EF.colour,
               won: !1,
               rows: []
-            }, mk.set(kk, hk)), hk.won ||= Qk.won, hk.rows.push(Qk)
+            }, LF.set(FF, VF)), VF.won ||= EF.won, VF.rows.push(EF)
           }
-          return [...mk.values()]
-        }(Hk) : [{
+          return [...LF.values()]
+        }(pF) : [{
           team: "",
           colour: null,
           won: !1,
-          rows: Hk
+          rows: pF
         }];
       return {
-        Ej: kk,
-        result: Jk(kk, dk),
-        rows: Hk,
-        local: dk,
-        groups: Zk,
-        winners: Hk.filter((kk => kk.won && !0 !== kk.left)),
-        winningGroup: kk.teams ? Zk.find((kk => kk.won)) : void 0,
-        advanced: ek(kk, Hk)
+        br: FF,
+        result: uF(FF, HF),
+        rows: pF,
+        local: HF,
+        groups: NF,
+        winners: pF.filter((FF => FF.won && !0 !== FF.left)),
+        winningGroup: FF.teams ? NF.find((FF => FF.won)) : void 0,
+        advanced: JF(FF, pF)
       }
     }
 
-    function Jk(kk, mk) {
-      switch (kk.outcome) {
+    function uF(FF, LF) {
+      switch (FF.outcome) {
         case "coop":
           return "coop";
         case "draw":
@@ -470,97 +470,97 @@ export const modules = {
         case "noWinner":
           return "over";
         case "teamWin":
-          return null === mk ? "over" : mk.won ? "victory" : "defeat"
+          return null === LF ? "over" : LF.won ? "victory" : "defeat"
       }
     }
 
-    function dk(kk) {
-      return kk.players.some((kk => null !== kk.place))
+    function HF(FF) {
+      return FF.players.some((FF => null !== FF.place))
     }
 
-    function Zk(kk) {
-      var mk;
-      return !0 === kk.left ? kk.index + 1 : null !== (mk = kk.place) && void 0 !== mk ? mk : kk.index + 1
+    function NF(FF) {
+      var LF;
+      return !0 === FF.left ? FF.index + 1 : null !== (LF = FF.place) && void 0 !== LF ? LF : FF.index + 1
     }
-    const jk = {
+    const rF = {
       ids: [],
       byId: {},
       localId: null
     };
 
-    function Mk(kk, mk) {
-      var Gk, Qk;
-      const ck = null === (Gk = mk[kk.id]) || void 0 === Gk ? void 0 : Gk.cosmetics;
-      return ck ? Object.entries((0, hk.p)(ck)) : null !== (Qk = kk.cosmetics) && void 0 !== Qk ? Qk : []
+    function AF(FF, LF) {
+      var yF, EF;
+      const UF = null === (yF = LF[FF.id]) || void 0 === yF ? void 0 : yF.cosmetics;
+      return UF ? Object.entries((0, VF.j)(UF)) : null !== (EF = FF.cosmetics) && void 0 !== EF ? EF : []
     }
 
-    function nk(kk, mk) {
-      var Gk;
-      const Qk = null === (Gk = mk[kk.id]) || void 0 === Gk ? void 0 : Gk.cosmetics;
-      return Qk || (void 0 !== kk.cosmetics ? Object.fromEntries(kk.cosmetics) : void 0)
+    function CF(FF, LF) {
+      var yF;
+      const EF = null === (yF = LF[FF.id]) || void 0 === yF ? void 0 : yF.cosmetics;
+      return EF || (void 0 !== FF.cosmetics ? Object.fromEntries(FF.cosmetics) : void 0)
     }
 
-    function ek(kk, mk) {
-      return kk.advanced.map((kk => ({
-        ...kk,
-        columns: kk.columns.filter((kk => mk.some((mk => {
-          var Gk;
-          return 0 !== (null !== (Gk = mk.stats[kk.key]) && void 0 !== Gk ? Gk : 0)
+    function JF(FF, LF) {
+      return FF.advanced.map((FF => ({
+        ...FF,
+        columns: FF.columns.filter((FF => LF.some((LF => {
+          var yF;
+          return 0 !== (null !== (yF = LF.stats[FF.key]) && void 0 !== yF ? yF : 0)
         }))))
-      }))).filter((kk => kk.columns.length > 0))
+      }))).filter((FF => FF.columns.length > 0))
     }
 
-    function Xk(kk) {
-      var mk;
-      const Gk = null === (mk = kk.winningGroup) || void 0 === mk ? void 0 : mk.rows;
-      return kk.groups.every((kk => 1 === kk.rows.length)) && 1 === (null === Gk || void 0 === Gk ? void 0 : Gk.length) && !0 !== Gk[0].left ? Gk[0] : void 0
+    function GF(FF) {
+      var LF;
+      const yF = null === (LF = FF.winningGroup) || void 0 === LF ? void 0 : LF.rows;
+      return FF.groups.every((FF => 1 === FF.rows.length)) && 1 === (null === yF || void 0 === yF ? void 0 : yF.length) && !0 !== yF[0].left ? yF[0] : void 0
     }
-    const Uk = 3e3;
+    const eF = 3e3;
 
-    function gk(kk) {
-      return "coop" !== kk.outcome
+    function bF(FF) {
+      return "coop" !== FF.outcome
     }
   },
-  10156: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk
+  10116: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => ZF
     });
-    var Qk = Gk(7822);
-    const hk = 3,
-      ck = Jk((0, Qk.d)("#35436e"));
+    var EF = yF(7791);
+    const VF = 3,
+      UF = uF((0, EF.c)("#35436e"));
 
-    function xk(kk) {
-      const mk = (0, Qk.d)(kk);
-      if (Hk(mk)) return kk;
-      for (let Gk = 5; Gk < 100; Gk += 5) {
-        const kk = (0, Qk.d)((0, Qk.h)(mk.map((kk => kk + (255 - kk) * Gk / 100))));
-        if (Hk(kk)) return (0, Qk.h)(kk)
+    function ZF(FF) {
+      const LF = (0, EF.c)(FF);
+      if (pF(LF)) return FF;
+      for (let yF = 5; yF < 100; yF += 5) {
+        const FF = (0, EF.c)((0, EF.g)(LF.map((FF => FF + (255 - FF) * yF / 100))));
+        if (pF(FF)) return (0, EF.g)(FF)
       }
       return "#ffffff"
     }
 
-    function Hk(kk) {
-      return mk = Jk(kk), Gk = ck, (Math.max(mk, Gk) + .05) / (Math.min(mk, Gk) + .05) >= hk;
-      var mk, Gk
+    function pF(FF) {
+      return LF = uF(FF), yF = UF, (Math.max(LF, yF) + .05) / (Math.min(LF, yF) + .05) >= VF;
+      var LF, yF
     }
 
-    function Jk(kk) {
-      const [mk, Gk, Qk] = kk.map((kk => {
-        const mk = kk / 255;
-        return mk <= .03928 ? mk / 12.92 : ((mk + .055) / 1.055) ** 2.4
+    function uF(FF) {
+      const [LF, yF, EF] = FF.map((FF => {
+        const LF = FF / 255;
+        return LF <= .03928 ? LF / 12.92 : ((LF + .055) / 1.055) ** 2.4
       }));
-      return .2126 * mk + .7152 * Gk + .0722 * Qk
+      return .2126 * LF + .7152 * yF + .0722 * EF
     }
   },
-  10185: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => xk,
-      i: () => ck
+  10144: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => ZF,
+      e: () => UF
     });
-    var Qk = Gk(10170);
-    let hk = {
+    var EF = yF(10131);
+    let VF = {
       open: async () => {
-        throw new Error(Qk.c.viewerLoadFailed.text)
+        throw new Error(EF.b.viewerLoadFailed.text)
       },
       replayKey: () => (console.warn("No game client has loaded to save a replay from"), null),
       encode: async () => null,
@@ -568,25 +568,25 @@ export const modules = {
       markSaved: () => {}
     };
 
-    function ck(kk) {
-      hk = kk
+    function UF(FF) {
+      VF = FF
     }
 
-    function xk() {
-      return hk
+    function ZF() {
+      return VF
     }
   },
-  10170: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk,
-      g: () => dk,
-      k: () => Zk,
-      n: () => Jk
+  10131: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => ZF,
+      e: () => HF,
+      g: () => NF,
+      j: () => uF
     });
-    var Qk = Gk(27);
-    const hk = 1500,
-      ck = 1e3,
-      xk = {
+    var EF = yF(22);
+    const VF = 1500,
+      UF = 1e3,
+      ZF = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -695,39 +695,39 @@ export const modules = {
           type: "Error"
         }
       },
-      Hk = new Set(Object.values(xk).filter((kk => "Error" === kk.type)).map((kk => kk.text)));
+      pF = new Set(Object.values(ZF).filter((FF => "Error" === FF.type)).map((FF => FF.text)));
 
-    function Jk(kk) {
-      return kk instanceof Error && Hk.has(kk.message) ? kk.message : void 0
+    function uF(FF) {
+      return FF instanceof Error && pF.has(FF.message) ? FF.message : void 0
     }
 
-    function dk(kk) {
-      Qk.l.Ij("hideBottomMessage", kk.text)
+    function HF(FF) {
+      EF.j.Hr("hideBottomMessage", FF.text)
     }
 
-    function Zk(kk) {
-      var mk;
-      const Gk = null !== (mk = kk.timeoutMs) && void 0 !== mk ? mk : "Error" === kk.type ? hk : ck;
-      Qk.l.Ij("showBottomMessage", {
-        message: kk.text,
-        timeoutLength: Gk,
-        type: kk.type
+    function NF(FF) {
+      var LF;
+      const yF = null !== (LF = FF.timeoutMs) && void 0 !== LF ? LF : "Error" === FF.type ? VF : UF;
+      EF.j.Hr("showBottomMessage", {
+        message: FF.text,
+        timeoutLength: yF,
+        type: FF.type
       })
     }
   },
-  7822: (kk, mk, Gk) => {
-    function Qk(kk) {
-      return `#${[0,1,2].map((mk=>Math.round(Math.min(255,Math.max(0,kk[mk]))).toString(16).padStart(2,"0"))).join("")}`
+  7791: (FF, LF, yF) => {
+    function EF(FF) {
+      return `#${[0,1,2].map((LF=>Math.round(Math.min(255,Math.max(0,FF[LF]))).toString(16).padStart(2,"0"))).join("")}`
     }
 
-    function hk(kk) {
-      return [parseInt(kk.slice(1, 3), 16), parseInt(kk.slice(3, 5), 16), parseInt(kk.slice(5, 7), 16)]
+    function VF(FF) {
+      return [parseInt(FF.slice(1, 3), 16), parseInt(FF.slice(3, 5), 16), parseInt(FF.slice(5, 7), 16)]
     }
-    Gk.d(mk, {
-      d: () => hk,
-      h: () => Qk
+    yF.d(LF, {
+      c: () => VF,
+      g: () => EF
     })
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

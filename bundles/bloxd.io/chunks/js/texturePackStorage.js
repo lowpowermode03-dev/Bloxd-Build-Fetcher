@@ -1,72 +1,72 @@
 export const id = 78;
 export const ids = [78];
 export const modules = {
-  39365: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      announceStoredTexturePack: () => hk.c,
-      takeOneShotTexturePack: () => Qk.i
+  39535: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      announceStoredTexturePack: () => VF.c,
+      takeOneShotTexturePack: () => EF.j
     });
-    var Qk = Gk(39367),
-      hk = Gk(39375)
+    var EF = yF(39541),
+      VF = yF(39545)
   },
-  39375: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => hk,
-      e: () => ck
+  39545: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => VF,
+      e: () => UF
     });
-    var Qk = Gk(6264);
+    var EF = yF(6263);
 
-    function hk() {
+    function VF() {
       if ("undefined" === typeof BroadcastChannel) return null;
-      const kk = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      const FF = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
       try {
-        const mk = new BroadcastChannel(Qk.m);
-        mk.postMessage({
-          stored: kk
-        }), mk.close()
+        const LF = new BroadcastChannel(EF.n);
+        LF.postMessage({
+          stored: FF
+        }), LF.close()
       } catch {
         return null
       }
-      return kk
+      return FF
     }
 
-    function ck(kk) {
-      const mk = "object" === typeof kk && null !== kk ? kk.stored : null;
-      return "string" === typeof mk ? mk : null
+    function UF(FF) {
+      const LF = "object" === typeof FF && null !== FF ? FF.stored : null;
+      return "string" === typeof LF ? LF : null
     }
   },
-  39367: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => xk,
-      h: () => hk,
-      i: () => ck
+  39541: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => ZF,
+      g: () => VF,
+      j: () => UF
     });
-    var Qk = Gk(6264);
-    async function hk(kk, mk, Gk) {
-      let hk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const ck = xk(await kk.getItem(Qk.g, mk));
-      if (null === ck || hk()) return null;
-      const Hk = await kk.getItem(Qk.k, mk);
-      return hk() ? null : (await async function(kk) {
-        await Promise.all([kk.removeItem(Qk.g), kk.removeItem(Qk.k)])
-      }(kk).catch(Gk), {
-        pack: ck,
-        source: "string" === typeof Hk ? Hk : null
+    var EF = yF(6263);
+    async function VF(FF, LF, yF) {
+      let VF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+      const UF = ZF(await FF.getItem(EF.h, LF));
+      if (null === UF || VF()) return null;
+      const pF = await FF.getItem(EF.l, LF);
+      return VF() ? null : (await async function(FF) {
+        await Promise.all([FF.removeItem(EF.h), FF.removeItem(EF.l)])
+      }(FF).catch(yF), {
+        pack: UF,
+        source: "string" === typeof pF ? pF : null
       })
     }
 
-    function ck(kk) {
-      return (0, Qk.s)() ? Promise.resolve(null) : hk(kk, !1, (kk => {
-        console.error("Error removing temporary texture pack: ", kk)
-      }), Qk.s)
+    function UF(FF) {
+      return (0, EF.y)() ? Promise.resolve(null) : VF(FF, !1, (FF => {
+        console.error("Error removing temporary texture pack: ", FF)
+      }), EF.y)
     }
 
-    function xk(kk) {
-      if ("object" !== typeof kk || null === kk) return null;
-      const mk = kk.metaData;
-      return "object" !== typeof mk || null === mk || "string" !== typeof mk.id ? null : kk
+    function ZF(FF) {
+      if ("object" !== typeof FF || null === FF) return null;
+      const LF = FF.metaData;
+      return "object" !== typeof LF || null === LF || "string" !== typeof LF.id ? null : FF
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

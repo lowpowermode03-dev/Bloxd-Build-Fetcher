@@ -1,13 +1,17 @@
 # WASM module: `bloxd_wasm_shader_pack_bg`
 
-> environment **staging.bloxd.io** · build `n07lhx.7a0e17e6` · analyzed 2026-12-23T01:02:08+09:00
-> source: https://staging.bloxd.io/static/media/bloxd_wasm_shader_pack_bg.f82818adf523c7ea6b0f.wasm
-> 354,964 bytes (346.6 KB) · sha256 `678d91441cee240b…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **staging.bloxd.io** · build `txy4so.c1788b14` · analyzed 2026-12-23T03:01:36+09:00
+> source: https://staging.bloxd.io/static/media/bloxd_wasm_shader_pack_bg.bb19ad0e4548a34bc7ce.wasm
+> 355,276 bytes (346.9 KB) · sha256 `12fdc2a2dfbb1b95…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- name-section module id `eb43cbd44ba44920.1237` → `c6c70a1eb4a588d9.1237` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- size 354,964 → 355,276 bytes (+312)
+- data bytes 60,718 → 61,030
+- name-section module id `c6c70a1eb4a588d9.1237` → `3d18edc3ff3dd1ce.1237` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/30 names kept (identifier names are randomly assigned per build; compare signatures instead)
+- new embedded strings: `Like bloxdShadow, but at a point between the camera (t = 0) `; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`
+- removed embedded strings: `    abs acos acosh asin asinh atan atan2 atanh ceil clamp co`; `    subgroupBroadcast subgroupBroadcastFirst subgroupElect s`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/`; `Like bloxdShadow, but at a point between the camera (t = 0) `
 
 ## Overview
 
@@ -18,10 +22,10 @@
 | Code bytes (function bodies) | 291,458 (284.6 KB) |
 | Total local variables | 2,085 |
 | Instructions (scanable bodies) | 143,402 |
-| Data segments / bytes | 128 / 60,718 |
+| Data segments / bytes | 128 / 61,030 |
 | Element segments / entries | 1 / 94 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `c6c70a1eb4a588d9.1237` |
+| name-section module id | `3d18edc3ff3dd1ce.1237` |
 | Sections | 12 |
 
 ## Sections
@@ -38,7 +42,7 @@
 | 9 | element | 191 | 1 |
 | 12 | datacount | 2 | — |
 | 10 | code | 291,921 | 276 |
-| 11 | data | 61,771 | 128 |
+| 11 | data | 62,083 | 128 |
 | 0 | custom:name | 29 | — |
 
 ## Types
@@ -51,16 +55,16 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `jcDo.Edlj` | func | `(i32 i32) -> ()` |
-| 1 | `jcDo.u32A` | func | `(i32) -> ()` |
-| 2 | `jcDo.qxw7` | func | `(i32) -> (i32)` |
-| 3 | `jcDo.bMvV` | func | `(i32 i32) -> (f64)` |
-| 4 | `jcDo.ITSd` | func | `(i32 i32) -> ()` |
-| 5 | `jcDo.OL27` | func | `(i32) -> (i32)` |
-| 6 | `jcDo.rW0F` | func | `(i32 i32) -> (i32)` |
-| 7 | `jcDo.TQhK` | func | `(i32) -> (i32)` |
-| 8 | `jcDo.eA1M` | func | `(i32 i32) -> ()` |
-| 9 | `jcDo.ESST` | func | `(i32 i32) -> (i32)` |
+| 0 | `BzYq.KDCT` | func | `(i32 i32) -> ()` |
+| 1 | `BzYq.JY8j` | func | `(i32) -> ()` |
+| 2 | `BzYq.XSLC` | func | `(i32) -> (i32)` |
+| 3 | `BzYq.n2Zl` | func | `(i32 i32) -> (f64)` |
+| 4 | `BzYq.yCon` | func | `(i32 i32) -> ()` |
+| 5 | `BzYq.kuRI` | func | `(i32) -> (i32)` |
+| 6 | `BzYq.NpSK` | func | `(i32 i32) -> (i32)` |
+| 7 | `BzYq.czQb` | func | `(i32) -> (i32)` |
+| 8 | `BzYq.H5ct` | func | `(i32 i32) -> ()` |
+| 9 | `BzYq.A7Zi` | func | `(i32 i32) -> (i32)` |
 
 ## Exports
 
@@ -68,36 +72,36 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `LE7f` | func | 281 | `() -> ()` |
-| `WNkB` | func | 238 | `() -> (i32 i32)` |
-| `J6rC` | func | 212 | `(i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
-| `M0H9` | func | 232 | `(i32) -> (i32 i32)` |
-| `e9KF` | func | 237 | `() -> (i32 i32)` |
+| `jcHd` | func | 220 | `(i32) -> (i32 i32 i32 i32)` |
+| `FtV3` | func | 213 | `(i32 i32 i32 i32) -> (i32)` |
+| `jAi1` | func | 212 | `(i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
+| `TYJz` | func | 209 | `(i32 i32 f64 f64 i32 i32) -> (i32 i32 i32 i32)` |
+| `NU7G` | global | 2 | `` |
+| `xYPr` | func | 227 | `(i32) -> (i32 i32)` |
+| `oT8k` | func | 238 | `() -> (i32 i32)` |
+| `ifiM` | func | 284 | `() -> (i32)` |
+| `PRIX` | func | 204 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
+| `siyD` | func | 240 | `() -> (i32 i32)` |
 | `memory` | memory | 0 | `` |
-| `GhpG` | func | 240 | `() -> (i32 i32)` |
-| `AmUB` | func | 156 | `(i32 i32) -> ()` |
-| `z0ix` | func | 284 | `() -> (i32)` |
-| `jSuA` | func | 239 | `() -> (i32 i32)` |
-| `nMFy` | func | 233 | `(i32) -> (i32 i32)` |
-| `iDhy` | func | 201 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
-| `qqfp` | func | 228 | `(i32) -> (i32 i32)` |
-| `TbVA` | func | 281 | `() -> ()` |
-| `pjt2` | func | 234 | `(i32) -> (i32 i32)` |
-| `wtDB` | func | 204 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
-| `Ek4z` | func | 226 | `(i32) -> (i32 i32)` |
-| `jEHW` | func | 229 | `(i32) -> (i32 i32)` |
-| `IzxA` | func | 220 | `(i32) -> (i32 i32 i32 i32)` |
-| `Nczt` | func | 209 | `(i32 i32 f64 f64 i32 i32) -> (i32 i32 i32 i32)` |
-| `yWjA` | global | 1 | `` |
-| `iuCQ` | func | 227 | `(i32) -> (i32 i32)` |
-| `RHo4` | func | 256 | `(i32 i32 i32) -> ()` |
-| `qFd1` | func | 219 | `(i32) -> (i32 i32 i32 i32)` |
-| `zSNd` | global | 2 | `` |
-| `QMNi` | func | 230 | `(i32) -> (i32 i32)` |
-| `fbj6` | func | 235 | `(i32) -> (i32 i32)` |
-| `VEqq` | func | 213 | `(i32 i32 i32 i32) -> (i32)` |
-| `WNco` | func | 211 | `(i32 i32) -> (i32)` |
-| `XMuX` | func | 231 | `(i32) -> (i32 i32)` |
+| `xoQK` | func | 237 | `() -> (i32 i32)` |
+| `oSeP` | func | 281 | `() -> ()` |
+| `N5oP` | func | 256 | `(i32 i32 i32) -> ()` |
+| `q0Za` | func | 219 | `(i32) -> (i32 i32 i32 i32)` |
+| `eWNo` | func | 226 | `(i32) -> (i32 i32)` |
+| `aUcK` | func | 228 | `(i32) -> (i32 i32)` |
+| `gsL5` | func | 234 | `(i32) -> (i32 i32)` |
+| `TGp4` | global | 1 | `` |
+| `CWV7` | func | 211 | `(i32 i32) -> (i32)` |
+| `C32A` | func | 232 | `(i32) -> (i32 i32)` |
+| `rRfG` | func | 233 | `(i32) -> (i32 i32)` |
+| `gaQx` | func | 239 | `() -> (i32 i32)` |
+| `TlsR` | func | 156 | `(i32 i32) -> ()` |
+| `FsuT` | func | 230 | `(i32) -> (i32 i32)` |
+| `bPdu` | func | 281 | `() -> ()` |
+| `IAF0` | func | 201 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
+| `GXxd` | func | 231 | `(i32) -> (i32 i32)` |
+| `xuFc` | func | 229 | `(i32) -> (i32 i32)` |
+| `rMLy` | func | 235 | `(i32) -> (i32 i32)` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 
@@ -105,7 +109,7 @@
 
 - memory 0: min 18 pages · max ∞ · shared=False
 - table 0: funcref · min 95 · max 95
-- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1113664, `i32` = i32.const 1114244
+- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1113984, `i32` = i32.const 1114564
 
 ## Functions
 
@@ -184,7 +188,7 @@ pathsourcetexture namealias namealias texturelineNumlinePosmessagemessage typete
 position: vec3f, normal: vec3ft: f32offset: f32, count: u32textureId: u32, uv: vec2f, mipLevel: f32vec4fmipLevel: f32vec2uarray<vec4f, 9>direction: vec3fsky: BloxdSkyInBloxdSkycover: f32
 Sunlight or moonlight reaching this fragment, along bloxdShadowDirection():0 in shadow, 1 lit. Falls as the sun or moon sets, and as faces turn away.1 on flags.emissive faces.
 , BLOXD_LIGHTING was removed in apiVersion 5; test bloxdLit() in code instead.This conditional isn't closed with #endif before the end of the file.bloxdSkyLight
-Like bloxdShadow, but at a point between the camera (t = 0) and the fragment(t = 1), t clamped. Blurred to whole blocks; players, mobs, items cast none.4
+Like bloxdShadow, but at a point between the camera (t = 0) and the fragment(t = 1), t clamped. Blurred to whole blocks; players, mobs, items cast none.l
 BloxdOpaqueBehindThe mean of bloxdAirShadow((i + offset) / count) for i = 0 to count - 1, inone call. offset is clamped to 0-1, and count to 1 to 2^24.
 ```
 

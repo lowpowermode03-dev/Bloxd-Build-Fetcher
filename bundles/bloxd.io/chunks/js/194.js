@@ -1,42 +1,42 @@
 export const id = 194;
 export const ids = [194];
 export const modules = {
-  10286: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      default: () => ek
+  10227: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      default: () => JF
     });
-    var Qk = Gk(1922),
-      hk = Gk(68),
-      ck = Gk(119),
-      xk = Gk(1991),
-      Hk = Gk(436),
-      Jk = Gk(439),
-      dk = Gk(2418);
-    const Zk = new URL(Hk.m[Jk.b.PRODUCTION]),
-      jk = Zk.origin,
-      Mk = [dk.b, ...[Zk.hostname, ...Jk.C].flatMap((kk => "bloxd.dev" === kk ? [kk] : [kk, `www.${kk}`]))].map((kk => `https://${kk}`));
-    var nk = Gk(1322);
+    var EF = yF(1945),
+      VF = yF(70),
+      UF = yF(113),
+      ZF = yF(2014),
+      pF = yF(427),
+      uF = yF(430),
+      HF = yF(2484);
+    const NF = new URL(pF.j[uF.d.PRODUCTION]),
+      rF = NF.origin,
+      AF = [HF.c, ...[NF.hostname, ...uF.E].flatMap((FF => "bloxd.dev" === FF ? [FF] : [FF, `www.${FF}`]))].map((FF => `https://${FF}`));
+    var CF = yF(1343);
 
-    function ek() {
-      const kk = (0, xk.v)();
-      return (0, hk.useEffect)((() => {
-        const mk = ck.currentUrl.getSearchParam("code");
-        ck.currentUrl.removeSearchParam("code"), null === mk && (console.error("No authorization code found in the URL"), window.close());
-        const Gk = {
-          type: `oauth_authentication_${kk.providerName}`,
-          code: mk
+    function JF() {
+      const FF = (0, ZF.s)();
+      return (0, VF.useEffect)((() => {
+        const LF = UF.currentUrl.getSearchParam("code");
+        UF.currentUrl.removeSearchParam("code"), null === LF && (console.error("No authorization code found in the URL"), window.close());
+        const yF = {
+          type: `oauth_authentication_${FF.providerName}`,
+          code: LF
         };
-        for (const kk of (hk = window.location.origin) === jk ? Mk : [hk]) {
-          var Qk;
-          null === (Qk = window.opener) || void 0 === Qk || Qk.postMessage(Gk, kk)
+        for (const FF of (VF = window.location.origin) === rF ? AF : [VF]) {
+          var EF;
+          null === (EF = window.opener) || void 0 === EF || EF.postMessage(yF, FF)
         }
-        var hk;
+        var VF;
         setTimeout((() => {
           window.close()
         }), 1e3)
-      })), (0, nk.jsx)("div", {
+      })), (0, CF.jsx)("div", {
         className: "AuthCallback",
-        children: (0, nk.jsx)(Qk.b, {
+        children: (0, CF.jsx)(EF.c, {
           showFace: !0,
           loading: !0
         })
@@ -45,4 +45,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

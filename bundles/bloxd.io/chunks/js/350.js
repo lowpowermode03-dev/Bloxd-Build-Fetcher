@@ -1,209 +1,209 @@
 export const id = 350;
 export const ids = [350];
 export const modules = {
-  44547: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      AchievementsMenuBody: () => Ik,
-      AchievementsTabLabel: () => qk,
-      AchievementsTabShown: () => Lk,
-      default: () => Rk
+  44636: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      AchievementsMenuBody: () => fF,
+      AchievementsTabLabel: () => MF,
+      AchievementsTabShown: () => qF,
+      default: () => aF
     });
-    Gk(41897);
-    var Qk = Gk(68),
-      hk = Gk(439),
-      ck = Gk(1298),
-      xk = Gk(1424),
-      Hk = Gk(1935),
-      Jk = Gk(44422),
-      dk = Gk(44413),
-      Zk = Gk(44511),
-      jk = Gk(44527),
-      Mk = Gk(44487),
-      nk = Gk(44534),
-      ek = Gk(44497),
-      Xk = Gk(41951),
-      Uk = Gk(44551),
-      gk = Gk(38941),
-      lk = Gk(1322);
-    const pk = 9;
+    yF(42027);
+    var EF = yF(70),
+      VF = yF(430),
+      UF = yF(1309),
+      ZF = yF(1469),
+      pF = yF(1965),
+      uF = yF(44512),
+      HF = yF(44509),
+      NF = yF(44604),
+      rF = yF(44611),
+      AF = yF(44580),
+      CF = yF(44617),
+      JF = yF(44585),
+      GF = yF(42083),
+      eF = yF(44645),
+      bF = yF(39073),
+      vF = yF(1343);
+    const QF = 9;
 
-    function qk(kk) {
-      var mk, Gk;
+    function MF(FF) {
+      var LF, yF;
       let {
-        nameClassName: Qk,
-        short: hk = !1
-      } = kk;
+        nameClassName: EF,
+        short: VF = !1
+      } = FF;
       const {
-        t: ck,
-        selectedLanguage: Hk
-      } = (0, xk.F)(), {
-        claimable: Jk
-      } = (0, dk.d)(), Zk = (0, dk.e)(), jk = (0, Xk.usePlayerAchievements)(Zk ? null : ek.h), Mk = (0, ek.j)("loaded" === jk.status ? jk.response : null, null), nk = Zk ? Jk.length : null !== (mk = null === (Gk = Mk.snapshot) || void 0 === Gk ? void 0 : Gk.claimable.length) && void 0 !== mk ? mk : 0, Uk = Hk.code;
-      return (0, lk.jsxs)(lk.Fragment, {
-        children: [(0, lk.jsx)("span", {
-          className: Qk,
-          children: (0, lk.jsx)("span", {
-            children: ck(hk ? "achievements:tabShort" : "achievements:tab")
+        t: UF,
+        selectedLanguage: pF
+      } = (0, ZF.H)(), {
+        claimable: uF
+      } = (0, HF.c)(), NF = (0, HF.g)(), rF = (0, GF.usePlayerAchievements)(NF ? null : JF.h), AF = (0, JF.j)("loaded" === rF.status ? rF.response : null, null), CF = NF ? uF.length : null !== (LF = null === (yF = AF.snapshot) || void 0 === yF ? void 0 : yF.claimable.length) && void 0 !== LF ? LF : 0, eF = pF.code;
+      return (0, vF.jsxs)(vF.Fragment, {
+        children: [(0, vF.jsx)("span", {
+          className: EF,
+          children: (0, vF.jsx)("span", {
+            children: UF(VF ? "achievements:tabShort" : "achievements:tab")
           })
-        }), nk > 0 && (0, lk.jsx)("span", {
+        }), CF > 0 && (0, vF.jsx)("span", {
           className: "AchievementsTabCount",
           role: "img",
-          "aria-label": ck("achievements:toClaim", {
-            count: nk.toLocaleString(Uk)
+          "aria-label": UF("achievements:toClaim", {
+            count: CF.toLocaleString(eF)
           }),
-          children: nk > pk ? `${pk.toLocaleString(Uk)}+` : nk.toLocaleString(Uk)
+          children: CF > QF ? `${QF.toLocaleString(eF)}+` : CF.toLocaleString(eF)
         })]
       })
     }
-    const Ck = {
-      claim: async kk => {
-        if (!Jk.achievementClientState.claim(kk)) throw new Error("The claim request wasn't sent");
-        (0, Xk.invalidatePlayerAchievements)()
+    const wF = {
+      claim: async FF => {
+        if (!uF.achievementClientState.claim(FF)) throw new Error("The claim request wasn't sent");
+        (0, GF.invalidatePlayerAchievements)()
       },
       claimAll: async () => {
-        if (!Jk.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
-        (0, Xk.invalidatePlayerAchievements)()
+        if (!uF.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
+        (0, GF.invalidatePlayerAchievements)()
       }
     };
 
-    function Rk() {
-      const kk = (0, dk.d)(),
-        mk = !0 === kk.hidden;
-      (0, Qk.useEffect)((() => {
-        mk && ck.f.openPage(hk.p.SETTINGS)
-      }), [mk]);
-      const Gk = (0, dk.e)(),
-        xk = (0, nk.f)(),
-        [Jk] = (0, Qk.useState)(Uk.i);
-      (0, Qk.useEffect)((() => {
-        (0, Hk.reportAnalyticsClick)({
+    function aF() {
+      const FF = (0, HF.c)(),
+        LF = !0 === FF.hidden;
+      (0, EF.useEffect)((() => {
+        LF && UF.e.openPage(VF.m.SETTINGS)
+      }), [LF]);
+      const yF = (0, HF.g)(),
+        ZF = (0, CF.e)(),
+        [uF] = (0, EF.useState)(eF.d);
+      (0, EF.useEffect)((() => {
+        (0, pF.reportAnalyticsClick)({
           id: "achievements.open_menu"
-        }), (0, Uk.e)()
+        }), (0, eF.b)()
       }), []);
-      const Zk = (0, Xk.usePlayerAchievements)(Gk ? null : ek.h),
-        jk = (0, ek.j)("loaded" === Zk.status ? Zk.response : null, ek.d);
-      return Gk || null !== jk.snapshot ? (0, lk.jsx)(Ik, {
-        snapshot: Gk ? kk : jk.snapshot,
-        canChange: Gk,
-        saveShowcase: Gk ? ik : jk.saveShowcase,
-        claims: Gk ? Ck : jk.claims,
-        friends: xk,
-        openOnKey: Jk
-      }) : (0, lk.jsx)(Pk, {
-        failed: "loading" !== Zk.status
+      const NF = (0, GF.usePlayerAchievements)(yF ? null : JF.h),
+        rF = (0, JF.j)("loaded" === NF.status ? NF.response : null, JF.e);
+      return yF || null !== rF.snapshot ? (0, vF.jsx)(fF, {
+        snapshot: yF ? FF : rF.snapshot,
+        canChange: yF,
+        saveShowcase: yF ? gF : rF.saveShowcase,
+        claims: yF ? wF : rF.claims,
+        friends: ZF,
+        openOnKey: uF
+      }) : (0, vF.jsx)(RF, {
+        failed: "loading" !== NF.status
       })
     }
 
-    function Pk(kk) {
+    function RF(FF) {
       let {
-        failed: mk
-      } = kk;
+        failed: LF
+      } = FF;
       const {
-        t: Gk
-      } = (0, xk.F)();
-      return (0, lk.jsx)(gk.d, {
+        t: yF
+      } = (0, ZF.H)();
+      return (0, vF.jsx)(bF.c, {
         className: "AchievementsMenu",
-        children: (0, lk.jsx)("div", {
+        children: (0, vF.jsx)("div", {
           className: "AchievementsMenuInner",
-          children: (0, lk.jsx)("div", {
+          children: (0, vF.jsx)("div", {
             className: "AchievementsMenuHeader",
-            children: mk && (0, lk.jsx)("span", {
+            children: LF && (0, vF.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: Gk("achievements:loadFailed")
+              children: yF("achievements:loadFailed")
             })
           })
         })
       })
     }
 
-    function Lk(kk) {
+    function qF(FF) {
       let {
-        children: mk
-      } = kk;
+        children: LF
+      } = FF;
       const {
-        hidden: Gk
-      } = (0, dk.d)();
-      return !0 === Gk ? null : (0, lk.jsx)(lk.Fragment, {
-        children: mk
+        hidden: yF
+      } = (0, HF.c)();
+      return !0 === yF ? null : (0, vF.jsx)(vF.Fragment, {
+        children: LF
       })
     }
-    async function ik(kk) {
-      if (!Jk.achievementClientState.setShowcase(kk)) throw new Error("The showcase request wasn't sent")
+    async function gF(FF) {
+      if (!uF.achievementClientState.setShowcase(FF)) throw new Error("The showcase request wasn't sent")
     }
 
-    function Ik(kk) {
+    function fF(FF) {
       let {
-        snapshot: mk,
-        canChange: Gk,
-        saveShowcase: Qk = (Gk ? ik : null),
-        claims: hk = (Gk ? Ck : null),
-        friends: ck,
-        openOnKey: Hk = null,
-        tabsInMenuBar: Jk = !0
-      } = kk;
+        snapshot: LF,
+        canChange: yF,
+        saveShowcase: EF = (yF ? gF : null),
+        claims: VF = (yF ? wF : null),
+        friends: UF,
+        openOnKey: pF = null,
+        tabsInMenuBar: uF = !0
+      } = FF;
       const {
-        t: nk
-      } = (0, xk.F)(), ek = {
-        claims: hk,
-        saveShowcase: Qk,
-        rarities: (0, dk.c)(),
-        friends: ck
+        t: CF
+      } = (0, ZF.H)(), JF = {
+        claims: VF,
+        saveShowcase: EF,
+        rarities: (0, HF.b)(),
+        friends: UF
       };
-      return (0, lk.jsx)(gk.d, {
+      return (0, vF.jsx)(bF.c, {
         className: "AchievementsMenu",
-        children: (0, lk.jsxs)("div", {
+        children: (0, vF.jsxs)("div", {
           className: "AchievementsMenuInner",
-          children: [(0, lk.jsxs)("div", {
+          children: [(0, vF.jsxs)("div", {
             className: "AchievementsMenuHeader",
-            children: [(0, lk.jsx)(Mk.d, {
-              level: mk.level,
+            children: [(0, vF.jsx)(AF.d, {
+              level: LF.level,
               wide: !0
-            }), hk && (0, lk.jsx)(jk.b, {
-              snapshot: mk,
-              claims: hk,
+            }), VF && (0, vF.jsx)(rF.d, {
+              snapshot: LF,
+              claims: VF,
               className: "AchievementsMenuClaimAll",
               failedClassName: "AchievementsMenuNotice"
-            }), !mk.hasRecord && (0, lk.jsx)("span", {
+            }), !LF.hasRecord && (0, vF.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: nk("achievements:noRecordYet")
-            }), !Gk && 0 === mk.claimable.length && mk.unclaimed.length > 0 && (0, lk.jsx)("span", {
+              children: CF("achievements:noRecordYet")
+            }), !yF && 0 === LF.claimable.length && LF.unclaimed.length > 0 && (0, vF.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: nk("achievements:readOnly")
+              children: CF("achievements:readOnly")
             })]
-          }), (0, lk.jsx)(Zk.e, {
-            snapshot: mk,
-            context: ek,
-            openOnKey: Hk,
-            tabsInMenuBar: Jk
+          }), (0, vF.jsx)(NF.d, {
+            snapshot: LF,
+            context: JF,
+            openOnKey: pF,
+            tabsInMenuBar: uF
           })]
         })
       })
     }
   },
-  44551: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Hk,
-      i: () => xk,
-      m: () => ck
+  44645: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => pF,
+      d: () => ZF,
+      g: () => UF
     });
-    const Qk = 5e3;
-    let hk = null;
+    const EF = 5e3;
+    let VF = null;
 
-    function ck(kk) {
-      hk = {
-        key: kk,
+    function UF(FF) {
+      VF = {
+        key: FF,
         atMs: performance.now()
       }
     }
 
-    function xk() {
-      return hk && performance.now() - hk.atMs < Qk ? hk.key : null
+    function ZF() {
+      return VF && performance.now() - VF.atMs < EF ? VF.key : null
     }
 
-    function Hk() {
-      hk = null
+    function pF() {
+      VF = null
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

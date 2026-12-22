@@ -1,24 +1,24 @@
 export const id = 175;
 export const ids = [175];
 export const modules = {
-  43909: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      FORMER_BLOCK_IMAGE_NAMES: () => Qk,
-      textureAnimationData: () => hk.m,
-      textureNameToIndex: () => hk.o
+  43989: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      FORMER_BLOCK_IMAGE_NAMES: () => EF,
+      textureAnimationData: () => VF.q,
+      textureNameToIndex: () => VF.t
     });
-    const Qk = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((kk => [kk, `${kk}_block`])));
-    var hk = Gk(9761)
+    const EF = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((FF => [FF, `${FF}_block`])));
+    var VF = yF(9693)
   },
-  9886: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => hk,
-      d: () => ck
+  9810: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => VF,
+      e: () => UF
     });
-    var Qk = Gk(9799);
-    const hk = "Air",
-      ck = Object.freeze(new Qk.d(hk, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var EF = yF(9733);
+    const VF = "Air",
+      UF = Object.freeze(new EF.e(VF, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

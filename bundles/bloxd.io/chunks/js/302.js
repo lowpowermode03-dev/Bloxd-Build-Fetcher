@@ -1,54 +1,54 @@
 export const id = 302;
 export const ids = [302];
 export const modules = {
-  44355: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => ck,
-      g: () => xk
+  44450: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => UF,
+      h: () => ZF
     });
-    var Qk = Gk(2586);
-    let hk = !1;
+    var EF = yF(2651);
+    let VF = !1;
 
-    function ck() {
-      hk = !0
+    function UF() {
+      VF = !0
     }
 
-    function xk() {
-      hk && (hk = !1, (0, Qk.b)())
+    function ZF() {
+      VF && (VF = !1, (0, EF.c)())
     }
   },
-  42099: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => ck,
-      g: () => xk,
-      i: () => Hk
+  42225: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => UF,
+      c: () => ZF,
+      f: () => pF
     });
-    let Qk = !1;
-    const hk = [];
+    let EF = !1;
+    const VF = [];
 
-    function ck() {
-      return Qk
+    function UF() {
+      return EF
     }
 
-    function xk(kk) {
-      if (Qk === kk) return !1;
-      Qk = kk;
-      for (const mk of hk) mk();
+    function ZF(FF) {
+      if (EF === FF) return !1;
+      EF = FF;
+      for (const LF of VF) LF();
       return !0
     }
 
-    function Hk(kk) {
-      hk.push(kk)
+    function pF(FF) {
+      VF.push(FF)
     }
   },
-  44352: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk,
-      d: () => ck,
-      g: () => Hk
+  44443: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => ZF,
+      h: () => UF,
+      k: () => pF
     });
-    var Qk = Gk(43969),
-      hk = Gk(41787);
+    var EF = yF(44048),
+      VF = yF(41917);
     new Set(Object.keys({
       glCalls: !0,
       glDraws: !0,
@@ -64,572 +64,572 @@ export const modules = {
       glTextureBinds: !0
     }));
 
-    function ck(kk) {
-      if (kk.queries.drawCensus() < Qk.Eb.BYTES) return null;
-      const mk = kk.memoryData(kk.scratch(), Qk.Eb.BYTES, 4, "the draw census");
-      return null === mk ? null : {
-        terrainOpaque: Qk.Eb.terrainOpaque(mk, 0),
-        terrainTransparent: Qk.Eb.terrainTransparent(mk, 0),
-        terrainPack: Qk.Eb.terrainPack(mk, 0),
-        earthSky: Qk.Eb.earthSky(mk, 0),
-        skyMeshes: Qk.Eb.skyMeshes(mk, 0),
-        regular: Qk.Eb.regular(mk, 0),
-        thin: Qk.Eb.thin(mk, 0),
-        line: Qk.Eb.line(mk, 0),
-        text: Qk.Eb.text(mk, 0),
-        particles: Qk.Eb.particles(mk, 0),
-        terrainParts: Qk.Eb.terrainParts(mk, 0),
-        terrainCompiling: Qk.Eb.terrainCompiling(mk, 0),
-        ringCopiesMax: Qk.Eb.ringCopiesMax(mk, 0),
-        ringBusyWrites: Qk.Eb.ringBusyWrites(mk, 0),
-        glCalls: Qk.Eb.glCalls(mk, 0),
-        glDraws: Qk.Eb.glDraws(mk, 0),
-        glBufferBinds: Qk.Eb.glBufferBinds(mk, 0),
-        glRangeBinds: Qk.Eb.glRangeBinds(mk, 0),
-        glAttributes: Qk.Eb.glAttributes(mk, 0),
-        glUniforms: Qk.Eb.glUniforms(mk, 0),
-        glBufferWrites: Qk.Eb.glBufferWrites(mk, 0),
-        glBufferBytes: Qk.Eb.glBufferBytes(mk, 0),
-        glTextureUploads: Qk.Eb.glTextureUploads(mk, 0),
-        glTextureBytes: Qk.Eb.glTextureBytes(mk, 0),
-        glPrograms: Qk.Eb.glPrograms(mk, 0),
-        glTextureBinds: Qk.Eb.glTextureBinds(mk, 0)
+    function UF(FF) {
+      if (FF.queries.drawCensus() < EF.ub.BYTES) return null;
+      const LF = FF.memoryData(FF.scratch(), EF.ub.BYTES, 4, "the draw census");
+      return null === LF ? null : {
+        terrainOpaque: EF.ub.terrainOpaque(LF, 0),
+        terrainTransparent: EF.ub.terrainTransparent(LF, 0),
+        terrainPack: EF.ub.terrainPack(LF, 0),
+        earthSky: EF.ub.earthSky(LF, 0),
+        skyMeshes: EF.ub.skyMeshes(LF, 0),
+        regular: EF.ub.regular(LF, 0),
+        thin: EF.ub.thin(LF, 0),
+        line: EF.ub.line(LF, 0),
+        text: EF.ub.text(LF, 0),
+        particles: EF.ub.particles(LF, 0),
+        terrainParts: EF.ub.terrainParts(LF, 0),
+        terrainCompiling: EF.ub.terrainCompiling(LF, 0),
+        ringCopiesMax: EF.ub.ringCopiesMax(LF, 0),
+        ringBusyWrites: EF.ub.ringBusyWrites(LF, 0),
+        glCalls: EF.ub.glCalls(LF, 0),
+        glDraws: EF.ub.glDraws(LF, 0),
+        glBufferBinds: EF.ub.glBufferBinds(LF, 0),
+        glRangeBinds: EF.ub.glRangeBinds(LF, 0),
+        glAttributes: EF.ub.glAttributes(LF, 0),
+        glUniforms: EF.ub.glUniforms(LF, 0),
+        glBufferWrites: EF.ub.glBufferWrites(LF, 0),
+        glBufferBytes: EF.ub.glBufferBytes(LF, 0),
+        glTextureUploads: EF.ub.glTextureUploads(LF, 0),
+        glTextureBytes: EF.ub.glTextureBytes(LF, 0),
+        glPrograms: EF.ub.glPrograms(LF, 0),
+        glTextureBinds: EF.ub.glTextureBinds(LF, 0)
       }
     }
 
-    function xk(kk) {
+    function ZF(FF) {
       const {
-        terrainOpaque: mk,
-        terrainTransparent: Gk,
-        earthSky: Qk,
-        skyMeshes: hk,
-        regular: ck,
-        thin: xk,
-        line: Hk,
-        text: Jk,
-        particles: dk
-      } = kk;
-      return mk + Gk + Qk + hk + ck + xk + Hk + Jk + dk
+        terrainOpaque: LF,
+        terrainTransparent: yF,
+        earthSky: EF,
+        skyMeshes: VF,
+        regular: UF,
+        thin: ZF,
+        line: pF,
+        text: uF,
+        particles: HF
+      } = FF;
+      return LF + yF + EF + VF + UF + ZF + pF + uF + HF
     }
 
-    function Hk() {
-      const kk = (0, hk.i)();
-      return !0 === (null === kk || void 0 === kk ? void 0 : kk.isCoreRunning) ? function(kk) {
-        const mk = ck(kk);
-        if (null === mk) return [];
+    function pF() {
+      const FF = (0, VF.h)();
+      return !0 === (null === FF || void 0 === FF ? void 0 : FF.isCoreRunning) ? function(FF) {
+        const LF = UF(FF);
+        if (null === LF) return [];
         const {
-          terrainOpaque: Gk,
-          terrainTransparent: Qk,
-          terrainPack: hk,
-          earthSky: Hk,
-          skyMeshes: Jk,
-          regular: dk,
-          thin: Zk,
-          line: jk,
-          text: Mk,
-          particles: nk
-        } = mk;
+          terrainOpaque: yF,
+          terrainTransparent: EF,
+          terrainPack: VF,
+          earthSky: pF,
+          skyMeshes: uF,
+          regular: HF,
+          thin: NF,
+          line: rF,
+          text: AF,
+          particles: CF
+        } = LF;
         return [{
           label: "Drawn",
-          value: `${xk(mk)}`
+          value: `${ZF(LF)}`
         }, {
           label: "Terrain",
-          value: `${Gk} opaque / ${Qk} transparent (${hk} shader pack)`
+          value: `${yF} opaque / ${EF} transparent (${VF} shader pack)`
         }, {
           label: "Meshes / Thin bases",
-          value: `${dk} / ${Zk}`
+          value: `${HF} / ${NF}`
         }, {
           label: "Text / Lines",
-          value: `${Mk} / ${jk}`
+          value: `${AF} / ${rF}`
         }, {
           label: "Sky / Particles",
-          value: `${Hk+Jk} / ${nk}`
+          value: `${pF+uF} / ${CF}`
         }]
-      }(kk.api) : []
+      }(FF.api) : []
     }
   },
-  44323: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Xk,
-      h: () => nk,
-      j: () => ek
+  44407: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => GF,
+      e: () => CF,
+      f: () => JF
     });
-    var Qk = Gk(2590),
-      hk = Gk(12781),
-      ck = Gk(1544),
-      xk = Gk(41787),
-      Hk = Gk(43995),
-      Jk = Gk(44002),
-      dk = Gk(44010);
-    const Zk = new ck.e;
-    let jk = !1;
+    var EF = yF(2655),
+      VF = yF(12761),
+      UF = yF(1600),
+      ZF = yF(41917),
+      pF = yF(44074),
+      uF = yF(44080),
+      HF = yF(44092);
+    const NF = new UF.d;
+    let rF = !1;
 
-    function Mk(kk) {
-      const mk = (0, xk.i)();
-      return null !== mk && +kk === mk.api.localId
+    function AF(FF) {
+      const LF = (0, ZF.h)();
+      return null !== LF && +FF === LF.api.localId
     }
 
-    function nk() {
-      jk || (jk = !0, (0, dk.p)(Hk.m, (kk => {
-        var mk, Gk;
-        const Qk = (0, Jk.d)(Hk.m, kk);
-        if (!(0, Jk.b)(Qk)) return;
-        const ck = Qk;
-        (0, hk.e)(ck.Lk, Mk) && ek(ck.ik, {
-          icon: ck.Tk,
-          level: ck.Sk,
-          displayName: null !== (mk = ck.Ik) && void 0 !== mk ? mk : null,
-          durationMs: null !== (Gk = ck.vk) && void 0 !== Gk ? Gk : null
+    function CF() {
+      rF || (rF = !0, (0, HF.l)(pF.k, (FF => {
+        var LF, yF;
+        const EF = (0, uF.g)(pF.k, FF);
+        if (!(0, uF.c)(EF)) return;
+        const UF = EF;
+        (0, VF.d)(UF.qF, AF) && JF(UF.gF, {
+          icon: UF.tF,
+          level: UF.kF,
+          displayName: null !== (LF = UF.fF) && void 0 !== LF ? LF : null,
+          durationMs: null !== (yF = UF.XF) && void 0 !== yF ? yF : null
         })
-      })), (0, dk.p)(Hk.O, (kk => {
-        const mk = (0, Jk.d)(Hk.O, kk);
-        if (!(0, Jk.b)(mk)) return;
-        const Gk = mk;
-        (0, hk.e)(Gk.Lk, Mk) && Qk.e.remove(Gk.ik)
-      })), (0, dk.h)((() => {
-        Qk.e.clear()
-      })), (0, hk.m)((() => {
-        Qk.e.clear()
+      })), (0, HF.l)(pF.P, (FF => {
+        const LF = (0, uF.g)(pF.P, FF);
+        if (!(0, uF.c)(LF)) return;
+        const yF = LF;
+        (0, VF.d)(yF.qF, AF) && EF.d.remove(yF.gF)
+      })), (0, HF.h)((() => {
+        EF.d.clear()
+      })), (0, VF.m)((() => {
+        EF.d.clear()
       })))
     }
 
-    function ek(kk, mk) {
-      Qk.e.update(kk, mk), Zk.forEach((mk => {
-        mk(kk)
+    function JF(FF, LF) {
+      EF.d.update(FF, LF), NF.forEach((LF => {
+        LF(FF)
       }))
     }
-    const Xk = {
+    const GF = {
       localEffectUpdated: {
-        watch: kk => Zk.add(kk)
+        watch: FF => NF.add(FF)
       }
     }
   },
-  44330: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Zk
+  44413: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => NF
     });
-    var Qk = Gk(7791),
-      hk = Gk(7786),
-      ck = Gk(44004),
-      xk = Gk(44010);
-    const Hk = new Set(Qk.X),
-      Jk = Qk.X.map((kk => (new TextEncoder).encode(kk))),
-      dk = new Map;
+    var EF = yF(7760),
+      VF = yF(7751),
+      UF = yF(44086),
+      ZF = yF(44092);
+    const pF = new Set(EF.O),
+      uF = EF.O.map((FF => (new TextEncoder).encode(FF))),
+      HF = new Map;
 
-    function Zk(kk, mk) {
-      var Gk;
-      return null === (Gk = dk.get(kk)) || void 0 === Gk ? void 0 : Gk[mk]
-    }(0, xk.p)(Qk.rc.NewOtherEntitySettings, (kk => {
-      kk.payloadKind === hk.Dc.Msgpack && Jk.some((mk => function(kk, mk) {
-        const Gk = mk[0];
-        for (let Qk = kk.indexOf(Gk); - 1 !== Qk && Qk + mk.length <= kk.length; Qk = kk.indexOf(Gk, Qk + 1)) {
-          let Gk = 1;
-          for (; Gk < mk.length && kk[Qk + Gk] === mk[Gk];) Gk++;
-          if (Gk === mk.length) return !0
+    function NF(FF, LF) {
+      var yF;
+      return null === (yF = HF.get(FF)) || void 0 === yF ? void 0 : yF[LF]
+    }(0, ZF.l)(EF.sc.NewOtherEntitySettings, (FF => {
+      FF.payloadKind === VF.Lc.Msgpack && uF.some((LF => function(FF, LF) {
+        const yF = LF[0];
+        for (let EF = FF.indexOf(yF); - 1 !== EF && EF + LF.length <= FF.length; EF = FF.indexOf(yF, EF + 1)) {
+          let yF = 1;
+          for (; yF < LF.length && FF[EF + yF] === LF[yF];) yF++;
+          if (yF === LF.length) return !0
         }
         return !1
-      }(kk.payload, mk))) && function(kk) {
-        if (null === kk || "object" !== typeof kk || null === kk.settings || "object" !== typeof kk.settings) return;
-        const mk = String(kk.eId),
-          Gk = kk.settings;
-        let Qk = dk.get(mk);
-        for (const hk in Gk) {
-          if (!Hk.has(hk)) continue;
-          const kk = Gk[hk];
-          null === kk || void 0 === kk ? Qk && delete Qk[hk] : (Qk ??= {}, Qk[hk] = kk)
+      }(FF.payload, LF))) && function(FF) {
+        if (null === FF || "object" !== typeof FF || null === FF.settings || "object" !== typeof FF.settings) return;
+        const LF = String(FF.eId),
+          yF = FF.settings;
+        let EF = HF.get(LF);
+        for (const VF in yF) {
+          if (!pF.has(VF)) continue;
+          const FF = yF[VF];
+          null === FF || void 0 === FF ? EF && delete EF[VF] : (EF ??= {}, EF[VF] = FF)
         }
-        Qk && dk.set(mk, Qk)
-      }((0, ck.e)(kk.payload))
-    })), (0, xk.h)((() => {
-      dk.clear()
+        EF && HF.set(LF, EF)
+      }((0, UF.d)(FF.payload))
+    })), (0, ZF.h)((() => {
+      HF.clear()
     }))
   },
-  44317: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Mk,
-      h: () => Jk,
-      i: () => Zk
+  44399: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => AF,
+      g: () => uF,
+      h: () => NF
     });
-    var Qk = Gk(2581),
-      hk = Gk(1544),
-      ck = Gk(43995),
-      xk = Gk(44002),
-      Hk = Gk(44010);
-    const Jk = new class {
+    var EF = yF(2648),
+      VF = yF(1600),
+      UF = yF(44074),
+      ZF = yF(44080),
+      pF = yF(44092);
+    const uF = new class {
       constructor() {
         this.members = new Map
       }
-      apply(kk) {
-        const mk = {
+      apply(FF) {
+        const LF = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const Qk of kk.OQ) {
-          let kk = this.members.get(Qk.KQ);
-          if (kk || (kk = {
+        for (const EF of FF.cE) {
+          let FF = this.members.get(EF.mE);
+          if (FF || (FF = {
               name: null,
               settings: {}
-            }, this.members.set(Qk.KQ, kk), mk.added.push(Qk.KQ)), null !== Qk.bQ && (kk.name = Qk.bQ), null !== Qk.tQ || Qk.BQ.length > 0) {
-            const Gk = null === Qk.tQ ? {} : JSON.parse(Qk.tQ);
-            Object.assign(kk.settings, Gk);
-            for (const mk of Qk.BQ) delete kk.settings[mk], Gk[mk] = void 0;
-            mk.settingChanges.push({
-              playerId: Qk.KQ,
-              settings: Gk
+            }, this.members.set(EF.mE, FF), LF.added.push(EF.mE)), null !== EF.hE && (FF.name = EF.hE), null !== EF.zE || EF.oE.length > 0) {
+            const yF = null === EF.zE ? {} : JSON.parse(EF.zE);
+            Object.assign(FF.settings, yF);
+            for (const LF of EF.oE) delete FF.settings[LF], yF[LF] = void 0;
+            LF.settingChanges.push({
+              playerId: EF.mE,
+              settings: yF
             })
           }
         }
-        for (const Qk of kk.NQ) {
-          const kk = this.members.get(Qk);
-          var Gk;
-          if (kk) this.members.delete(Qk), mk.removed.push({
-            playerId: Qk,
-            name: null !== (Gk = kk.name) && void 0 !== Gk ? Gk : void 0
+        for (const EF of FF.sE) {
+          const FF = this.members.get(EF);
+          var yF;
+          if (FF) this.members.delete(EF), LF.removed.push({
+            playerId: EF,
+            name: null !== (yF = FF.name) && void 0 !== yF ? yF : void 0
           })
         }
-        return mk
+        return LF
       }
-      has(kk) {
-        return this.members.has(kk)
+      has(FF) {
+        return this.members.has(FF)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(kk) {
-        var mk, Gk;
-        return null !== (mk = null === (Gk = this.members.get(kk)) || void 0 === Gk ? void 0 : Gk.name) && void 0 !== mk ? mk : void 0
+      getName(FF) {
+        var LF, yF;
+        return null !== (LF = null === (yF = this.members.get(FF)) || void 0 === yF ? void 0 : yF.name) && void 0 !== LF ? LF : void 0
       }
-      getSettings(kk) {
-        var mk;
-        return null === (mk = this.members.get(kk)) || void 0 === mk ? void 0 : mk.settings
+      getSettings(FF) {
+        var LF;
+        return null === (LF = this.members.get(FF)) || void 0 === LF ? void 0 : LF.settings
       }
-      getSetting(kk, mk) {
-        var Gk;
-        return null === (Gk = this.members.get(kk)) || void 0 === Gk ? void 0 : Gk.settings[mk]
+      getSetting(FF, LF) {
+        var yF;
+        return null === (yF = this.members.get(FF)) || void 0 === yF ? void 0 : yF.settings[LF]
       }
       clear() {
         this.members.clear()
       }
     };
-    let dk = {};
+    let HF = {};
 
-    function Zk(kk) {
-      return dk[kk]
+    function NF(FF) {
+      return HF[FF]
     }
-    const jk = new hk.e;
+    const rF = new VF.d;
 
-    function Mk(kk) {
-      return jk.add(kk)
+    function AF(FF) {
+      return rF.add(FF)
     }
 
-    function nk(kk) {
-      jk.callEach(kk, "a roster listener")
-    }(0, Hk.p)(ck.V, (kk => {
-      const mk = (0, xk.d)(ck.V, kk);
-      if (void 0 === mk) return;
-      const Gk = mk.OQ.some((kk => {
+    function CF(FF) {
+      rF.callEach(FF, "a roster listener")
+    }(0, pF.l)(UF._, (FF => {
+      const LF = (0, ZF.g)(UF._, FF);
+      if (void 0 === LF) return;
+      const yF = LF.cE.some((FF => {
           let {
-            KQ: mk,
-            bQ: Gk
-          } = kk;
-          return null !== Gk && Jk.has(mk) && Jk.getName(mk) !== Gk
+            mE: LF,
+            hE: yF
+          } = FF;
+          return null !== yF && uF.has(LF) && uF.getName(LF) !== yF
         })),
         {
-          added: hk,
-          removed: Hk,
-          settingChanges: dk
-        } = Jk.apply(mk),
-        Zk = new Set;
-      for (const Qk of dk)
-        for (const kk in Qk.settings) Zk.add(kk);
-      const jk = Gk || hk.length > 0 || Hk.length > 0;
-      (jk || Zk.has("hideNameSeed")) && function() {
-        const kk = new Map;
-        for (const mk of Jk.ids()) {
-          const Gk = Jk.getName(mk),
-            Qk = Jk.getSetting(mk, "hideNameSeed");
-          void 0 !== Gk && void 0 !== Qk && null !== Qk && kk.set(Gk, Qk)
+          added: VF,
+          removed: pF,
+          settingChanges: HF
+        } = uF.apply(LF),
+        NF = new Set;
+      for (const EF of HF)
+        for (const FF in EF.settings) NF.add(FF);
+      const rF = yF || VF.length > 0 || pF.length > 0;
+      (rF || NF.has("hideNameSeed")) && function() {
+        const FF = new Map;
+        for (const LF of uF.ids()) {
+          const yF = uF.getName(LF),
+            EF = uF.getSetting(LF, "hideNameSeed");
+          void 0 !== yF && void 0 !== EF && null !== EF && FF.set(yF, EF)
         }
-        Qk.d.replaceAll(kk)
-      }(), nk({
+        EF.d.replaceAll(FF)
+      }(), CF({
         kind: "roster",
-        members: jk,
-        settings: Zk
+        members: rF,
+        settings: NF
       })
-    })), (0, Hk.p)(ck.L, (kk => {
-      const mk = (0, xk.d)(ck.L, kk);
-      if (void 0 !== mk) {
+    })), (0, pF.l)(UF.O, (FF => {
+      const LF = (0, ZF.g)(UF.O, FF);
+      if (void 0 !== LF) {
         for (const {
-            Wk: kk,
-            Vk: Gk,
-            zk: Qk
+            sF: FF,
+            SF: yF,
+            lF: EF
           }
-          of mk) dk[kk] = {
-          ...dk[kk],
-          [Gk]: Qk
+          of LF) HF[FF] = {
+          ...HF[FF],
+          [yF]: EF
         };
-        nk({
+        CF({
           kind: "cosmetics",
-          updates: mk
+          updates: LF
         })
       }
-    })), (0, Hk.h)((() => {
-      Jk.clear(), dk = {}, Qk.d.clear(), nk({
+    })), (0, pF.h)((() => {
+      uF.clear(), HF = {}, EF.d.clear(), CF({
         kind: "reset",
         resume: !1
       })
-    })), (0, Hk.l)((() => {
-      Jk.clear(), nk({
+    })), (0, pF.k)((() => {
+      uF.clear(), CF({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  44346: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Tk,
-      f: () => Uk,
-      g: () => Dk,
-      h: () => ak
+  44423: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => tF,
+      i: () => eF,
+      l: () => nF,
+      o: () => IF
     });
-    var Qk = Gk(1494),
-      hk = Gk(732),
-      ck = Gk(110),
-      xk = Gk(7791),
-      Hk = Gk(43969),
-      Jk = Gk(43988),
-      dk = Gk(41787),
-      Zk = Gk(44330),
-      jk = Gk(44317),
-      Mk = Gk(44002),
-      nk = Gk(44010);
+    var EF = yF(1533),
+      VF = yF(691),
+      UF = yF(104),
+      ZF = yF(7760),
+      pF = yF(44048),
+      uF = yF(44070),
+      HF = yF(41917),
+      NF = yF(44413),
+      rF = yF(44399),
+      AF = yF(44080),
+      CF = yF(44092);
 
-    function ek(kk) {
+    function JF(FF) {
       let {
-        deadEId: mk,
-        killerEId: Gk,
-        killerLifeformType: Qk,
-        withItem: hk,
-        killstreak: ck
-      } = kk;
+        deadEId: LF,
+        killerEId: yF,
+        killerLifeformType: EF,
+        withItem: VF,
+        killstreak: UF
+      } = FF;
       return {
-        killer: qk({
-          eId: Gk,
-          lifeformType: Qk
+        killer: MF({
+          eId: yF,
+          lifeformType: EF
         }),
-        victim: qk({
-          eId: mk
+        victim: MF({
+          eId: LF
         }),
-        withItem: hk,
-        killstreak: ck
+        withItem: VF,
+        killstreak: UF
       }
     }
 
-    function Xk(kk) {
+    function GF(FF) {
       let {
-        killer: mk,
-        victim: Gk,
-        withItem: Qk
-      } = kk;
+        killer: LF,
+        victim: yF,
+        withItem: EF
+      } = FF;
       return {
-        killer: qk(mk),
-        victim: qk(Gk),
-        withItem: Qk,
+        killer: MF(LF),
+        victim: MF(yF),
+        withItem: EF,
         killstreak: 0
       }
     }
 
-    function Uk(kk) {
-      Lk && Ik((() => "killed" === kk.kind ? ek(kk.body) : Xk(kk.body)))
+    function eF(FF) {
+      qF && fF((() => "killed" === FF.kind ? JF(FF.body) : GF(FF.body)))
     }
-    const gk = "#2727f1",
-      lk = "#912c2c";
+    const bF = "#2727f1",
+      vF = "#912c2c";
 
-    function pk(kk, mk) {
-      var Gk;
-      return jk.h.has(kk) ? null === (Gk = jk.h.getSettings(kk)) || void 0 === Gk ? void 0 : Gk[mk] : (0, Zk.e)(kk, mk)
+    function QF(FF, LF) {
+      var yF;
+      return rF.g.has(FF) ? null === (yF = rF.g.getSettings(FF)) || void 0 === yF ? void 0 : yF[LF] : (0, NF.d)(FF, LF)
     }
 
-    function qk(kk) {
-      var mk, Gk, xk, Hk, Zk;
+    function MF(FF) {
+      var LF, yF, ZF, pF, NF;
       let {
-        eId: Mk,
-        name: nk,
-        colour: ek,
-        lifeformType: Xk
-      } = kk;
-      if (void 0 === Mk || null === Mk || "" === Mk) {
-        const kk = nk || null;
+        eId: AF,
+        name: CF,
+        colour: JF,
+        lifeformType: GF
+      } = FF;
+      if (void 0 === AF || null === AF || "" === AF) {
+        const FF = CF || null;
         return {
           id: null,
-          shownName: kk,
-          lifeformType: null === kk && null !== Xk && void 0 !== Xk ? Xk : null,
-          colour: ek || null,
+          shownName: FF,
+          lifeformType: null === FF && null !== GF && void 0 !== GF ? GF : null,
+          colour: JF || null,
           local: !1,
           realName: null
         }
       }
-      const Uk = String(Mk),
-        qk = null === (mk = (0, dk.i)()) || void 0 === mk ? void 0 : mk.api,
-        Ck = void 0 !== qk && String(qk.localId) === Uk,
-        Rk = null !== (Gk = jk.h.getName(Uk)) && void 0 !== Gk ? Gk : null,
-        Pk = null !== (xk = pk(Uk, "hideNameSeed")) && void 0 !== xk ? xk : null;
-      let Lk = null === Rk ? null : (0, Qk.c)(Rk, !ck.featureFlags.canSeeRealPlayerNames, Pk) || null,
-        ik = null;
-      if (null === Lk && void 0 !== qk) {
-        const kk = qk.getEntityType(Uk);
-        "Player" !== kk && (Lk = (0, Jk.g)(qk, +Uk) || null), ik = hk.g.includes(kk) ? kk : null
+      const eF = String(AF),
+        MF = null === (LF = (0, HF.h)()) || void 0 === LF ? void 0 : LF.api,
+        wF = void 0 !== MF && String(MF.localId) === eF,
+        aF = null !== (yF = rF.g.getName(eF)) && void 0 !== yF ? yF : null,
+        RF = null !== (ZF = QF(eF, "hideNameSeed")) && void 0 !== ZF ? ZF : null;
+      let qF = null === aF ? null : (0, EF.e)(aF, !UF.featureFlags.canSeeRealPlayerNames, RF) || null,
+        gF = null;
+      if (null === qF && void 0 !== MF) {
+        const FF = MF.getEntityType(eF);
+        "Player" !== FF && (qF = (0, uF.f)(MF, +eF) || null), gF = VF.e.includes(FF) ? FF : null
       }
       return {
-        id: Uk,
-        shownName: Lk,
-        lifeformType: null === Lk && null !== (Hk = null !== (Zk = ik) && void 0 !== Zk ? Zk : Xk) && void 0 !== Hk ? Hk : null,
-        colour: ek || pk(Uk, "killfeedColour") || (Ck ? gk : lk),
-        local: Ck,
-        realName: Rk
+        id: eF,
+        shownName: qF,
+        lifeformType: null === qF && null !== (pF = null !== (NF = gF) && void 0 !== NF ? NF : GF) && void 0 !== pF ? pF : null,
+        colour: JF || QF(eF, "killfeedColour") || (wF ? bF : vF),
+        local: wF,
+        realName: aF
       }
     }
-    const Ck = 32;
-    let Rk = [],
-      Pk = null,
-      Lk = !1,
-      ik = !1;
+    const wF = 32;
+    let aF = [],
+      RF = null,
+      qF = !1,
+      gF = !1;
 
-    function Ik(kk) {
-      null === Pk ? (Rk.length === Ck && Rk.shift(), Rk.push(kk)) : Pk(kk())
+    function fF(FF) {
+      null === RF ? (aF.length === wF && aF.shift(), aF.push(FF)) : RF(FF())
     }
 
-    function Tk() {
-      ik || (ik = !0, (0, nk.p)(xk.rc.PlayerKilled, (kk => {
-        const mk = (0, Mk.h)(kk);
-        (0, Mk.b)(mk) && Ik((() => ek(mk)))
-      })), (0, nk.p)(xk.rc.CustomKillfeed, (kk => {
-        const mk = (0, Mk.h)(kk);
-        (0, Mk.b)(mk) && (0, Mk.b)(mk.killer) && (0, Mk.b)(mk.victim) && Ik((() => Xk(mk)))
-      })), (0, nk.h)((() => {
-        Rk = []
+    function tF() {
+      gF || (gF = !0, (0, CF.l)(ZF.sc.PlayerKilled, (FF => {
+        const LF = (0, AF.i)(FF);
+        (0, AF.c)(LF) && fF((() => JF(LF)))
+      })), (0, CF.l)(ZF.sc.CustomKillfeed, (FF => {
+        const LF = (0, AF.i)(FF);
+        (0, AF.c)(LF) && (0, AF.c)(LF.killer) && (0, AF.c)(LF.victim) && fF((() => GF(LF)))
+      })), (0, CF.h)((() => {
+        aF = []
       })))
     }
-    const vk = Object.freeze([0, 0, 0]),
-      Sk = [0, 0, 0],
-      uk = [0, 0, 0],
-      Dk = {
+    const XF = Object.freeze([0, 0, 0]),
+      kF = [0, 0, 0],
+      PF = [0, 0, 0],
+      nF = {
         kill: {
-          watch(kk) {
-            if (Lk = !0, 0 === Rk.length) return Pk = kk, () => {
-              Lk = !1, Pk = null
+          watch(FF) {
+            if (qF = !0, 0 === aF.length) return RF = FF, () => {
+              qF = !1, RF = null
             };
-            const mk = setTimeout((() => {
-              const mk = Rk;
-              Rk = [], Pk = kk;
-              for (const Qk of mk) try {
-                kk(Qk())
-              } catch (Gk) {
-                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", Gk)
+            const LF = setTimeout((() => {
+              const LF = aF;
+              aF = [], RF = FF;
+              for (const EF of LF) try {
+                FF(EF())
+              } catch (yF) {
+                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", yF)
               }
             }), 0);
             return () => {
-              clearTimeout(mk), Lk = !1, Pk = null
+              clearTimeout(LF), qF = !1, RF = null
             }
           }
         }
       },
-      ak = {
+      IF = {
         localPos() {
-          const kk = (0, dk.i)();
-          if (null === kk) return vk;
-          const mk = kk.api.apiView;
-          for (let Gk = 0; Gk < 3; Gk++) Sk[Gk] = Hk.r.localPos(mk, 0, Gk);
-          return Sk
+          const FF = (0, HF.h)();
+          if (null === FF) return XF;
+          const LF = FF.api.apiView;
+          for (let yF = 0; yF < 3; yF++) kF[yF] = pF.v.localPos(LF, 0, yF);
+          return kF
         },
         targetedBlockPos() {
-          const kk = (0, dk.i)();
-          if (null === kk || Hk.r.targetBlockId(kk.api.apiView, 0) === Hk.bd) return null;
-          for (let mk = 0; mk < 3; mk++) uk[mk] = Hk.r.targetBlock(kk.api.apiView, 0, mk);
-          return uk
+          const FF = (0, HF.h)();
+          if (null === FF || pF.v.targetBlockId(FF.api.apiView, 0) === pF.Xc) return null;
+          for (let LF = 0; LF < 3; LF++) PF[LF] = pF.v.targetBlock(FF.api.apiView, 0, LF);
+          return PF
         }
       }
   },
-  41412: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Qk,
-      f: () => hk,
-      h: () => ck
+  41556: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => EF,
+      c: () => VF,
+      e: () => UF
     });
-    const Qk = 1024,
-      hk = 1024 * Qk;
+    const EF = 1024,
+      VF = 1024 * EF;
 
-    function ck(kk) {
-      return (kk / hk).toFixed(1)
+    function UF(FF) {
+      return (FF / VF).toFixed(1)
     }
   },
-  44338: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Hk,
-      i: () => hk,
-      l: () => xk
+  44419: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => pF,
+      d: () => VF,
+      h: () => ZF
     });
-    var Qk = Gk(44150);
-    const hk = {
+    var EF = yF(44224);
+    const VF = {
       reason: "none",
       blurToHideMs: NaN,
       lockLossToHideMs: NaN
     };
-    let ck = 0;
+    let UF = 0;
 
-    function xk() {
-      ck++
+    function ZF() {
+      UF++
     }
-    class Hk {
+    class pF {
       constructor() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => ck;
-        this.menus = kk, this.lastShowMs = -1, this.blurAtMs = -1, this.focusAtMs = -1, this.lockLostAtMs = -1, this.menusSeen = void 0, this.unlisten = null, this.menusSeen = kk()
+        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => UF;
+        this.menus = FF, this.lastShowMs = -1, this.blurAtMs = -1, this.focusAtMs = -1, this.lockLostAtMs = -1, this.menusSeen = void 0, this.unlisten = null, this.menusSeen = FF()
       }
-      blurred(kk) {
-        this.blurAtMs = kk
+      blurred(FF) {
+        this.blurAtMs = FF
       }
-      focused(kk) {
-        this.focusAtMs = kk
+      focused(FF) {
+        this.focusAtMs = FF
       }
-      lockChanged(kk, mk, Gk) {
-        this.lockLostAtMs = !kk && mk ? Gk : -1, kk && (this.menusSeen = this.menus())
+      lockChanged(FF, LF, yF) {
+        this.lockLostAtMs = !FF && LF ? yF : -1, FF && (this.menusSeen = this.menus())
       }
-      shown(kk) {
-        this.lastShowMs = kk, this.menusSeen = this.menus()
+      shown(FF) {
+        this.lastShowMs = FF, this.menusSeen = this.menus()
       }
-      causeAt(kk) {
-        const mk = mk => mk >= 0 && mk >= this.lastShowMs && kk - mk <= 3e3 ? kk - mk : NaN,
-          Gk = this.focusAtMs > this.blurAtMs && this.focusAtMs <= kk ? NaN : mk(this.blurAtMs),
-          Qk = mk(this.lockLostAtMs);
-        let hk = "none";
-        return Number.isNaN(Qk) || this.menus() === this.menusSeen ? !Number.isNaN(Qk) && (Number.isNaN(Gk) || this.lockLostAtMs <= this.blurAtMs) ? hk = "lock_loss_first" : Number.isNaN(Gk) || (hk = "blur") : hk = "lock_loss_menu", {
-          reason: hk,
-          blurToHideMs: Gk,
-          lockLossToHideMs: Qk
+      causeAt(FF) {
+        const LF = LF => LF >= 0 && LF >= this.lastShowMs && FF - LF <= 3e3 ? FF - LF : NaN,
+          yF = this.focusAtMs > this.blurAtMs && this.focusAtMs <= FF ? NaN : LF(this.blurAtMs),
+          EF = LF(this.lockLostAtMs);
+        let VF = "none";
+        return Number.isNaN(EF) || this.menus() === this.menusSeen ? !Number.isNaN(EF) && (Number.isNaN(yF) || this.lockLostAtMs <= this.blurAtMs) ? VF = "lock_loss_first" : Number.isNaN(yF) || (VF = "blur") : VF = "lock_loss_menu", {
+          reason: VF,
+          blurToHideMs: yF,
+          lockLossToHideMs: EF
         }
       }
       listen() {
-        const kk = kk => {
-            this.blurred(kk.timeStamp)
+        const FF = FF => {
+            this.blurred(FF.timeStamp)
           },
-          mk = kk => {
-            this.focused(kk.timeStamp)
+          LF = FF => {
+            this.focused(FF.timeStamp)
           };
-        window.addEventListener("blur", kk), window.addEventListener("focus", mk);
-        const Gk = (0, Qk.y)(((kk, mk) => {
-          this.lockChanged(kk, (0, Qk.h)(), mk)
+        window.addEventListener("blur", FF), window.addEventListener("focus", LF);
+        const yF = (0, EF.E)(((FF, LF) => {
+          this.lockChanged(FF, (0, EF.k)(), LF)
         }));
         this.unlisten = () => {
-          window.removeEventListener("blur", kk), window.removeEventListener("focus", mk), Gk()
+          window.removeEventListener("blur", FF), window.removeEventListener("focus", LF), yF()
         }
       }
       stop() {
-        var kk;
-        null === (kk = this.unlisten) || void 0 === kk || kk.call(this), this.unlisten = null
+        var FF;
+        null === (FF = this.unlisten) || void 0 === FF || FF.call(this), this.unlisten = null
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

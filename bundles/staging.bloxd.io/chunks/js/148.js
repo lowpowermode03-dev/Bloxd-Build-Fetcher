@@ -1,256 +1,256 @@
 export const id = 148;
 export const ids = [148];
 export const modules = {
-  38766: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Jk
+  38886: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => uF
     });
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(68),
-      xk = Gk(7014),
-      Hk = Gk(1322);
+    var EF = yF(1302),
+      VF = yF.n(EF),
+      UF = yF(70),
+      ZF = yF(7046),
+      pF = yF(1343);
 
-    function Jk(kk) {
+    function uF(FF) {
       let {
-        locked: mk,
-        children: Gk
-      } = kk;
-      const Qk = (0, ck.useRef)(null),
-        Jk = (0, xk.d)(Qk, "y");
-      return (0, Hk.jsx)("div", {
-        ref: Qk,
-        className: hk()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: Jk.before,
-          CreateCustomLobbyBodyMoreBelow: Jk.after
+        locked: LF,
+        children: yF
+      } = FF;
+      const EF = (0, UF.useRef)(null),
+        uF = (0, ZF.d)(EF, "y");
+      return (0, pF.jsx)("div", {
+        ref: EF,
+        className: VF()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: uF.before,
+          CreateCustomLobbyBodyMoreBelow: uF.after
         }),
-        "data-pad-ignore": mk || void 0,
-        children: Gk
+        "data-pad-ignore": LF || void 0,
+        children: yF
       })
     }
   },
-  42014: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      showFirstWorldSetupV2Popup: () => Uk
+  42145: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      showFirstWorldSetupV2Popup: () => eF
     });
-    Gk(7945), Gk(38751);
-    var Qk = Gk(7066),
-      hk = Gk(68),
-      ck = Gk(3070),
-      xk = Gk(1424),
-      Hk = Gk(1757),
-      Jk = Gk(38766),
-      dk = Gk(7949),
-      Zk = Gk(1913),
-      jk = Gk(1533),
-      Mk = Gk(2983),
-      nk = Gk(38760),
-      ek = Gk(7064),
-      Xk = Gk(1322);
+    yF(7930), yF(38875);
+    var EF = yF(7080),
+      VF = yF(70),
+      UF = yF(3086),
+      ZF = yF(1469),
+      pF = yF(1789),
+      uF = yF(38886),
+      HF = yF(7935),
+      NF = yF(1936),
+      rF = yF(1583),
+      AF = yF(2992),
+      CF = yF(38884),
+      JF = yF(7074),
+      GF = yF(1343);
 
-    function Uk(kk) {
-      const mk = {
+    function eF(FF) {
+      const LF = {
         requested: !1,
         closed: !1
       };
-      Hk.NotificationProvider.showCustomPopup({
-        body: Gk => (0, Xk.jsx)(gk, {
-          flow: mk,
-          close: Gk,
-          ...kk
+      pF.NotificationProvider.showCustomPopup({
+        body: yF => (0, GF.jsx)(bF, {
+          flow: LF,
+          close: yF,
+          ...FF
         }),
         middleScreenPopupClassName: "CreateCustomLobbyPopup",
         onClose: () => {
-          mk.closed = !0, mk.requested || (0, ek.m)("none")
+          LF.closed = !0, LF.requested || (0, JF.q)("none")
         }
       })
     }
 
-    function gk(kk) {
+    function bF(FF) {
       let {
-        flow: mk,
-        close: Gk,
-        onCreating: Hk,
-        onCreated: Uk,
-        onFailedClosed: gk,
-        join: lk
-      } = kk;
+        flow: LF,
+        close: yF,
+        onCreating: pF,
+        onCreated: eF,
+        onFailedClosed: bF,
+        join: vF
+      } = FF;
       const {
-        t: pk
-      } = (0, xk.F)(), [qk, Ck] = (0, hk.useState)(Qk.n), [Rk, Pk] = (0, hk.useState)(!1), [Lk, ik] = (0, hk.useState)(""), Ik = (0, Mk.b)();
-      (0, hk.useEffect)((() => {
-        (0, ek.y)()
+        t: QF
+      } = (0, ZF.H)(), [MF, wF] = (0, VF.useState)(EF.q), [aF, RF] = (0, VF.useState)(!1), [qF, gF] = (0, VF.useState)(""), fF = (0, AF.c)();
+      (0, VF.useEffect)((() => {
+        (0, JF.A)()
       }), []);
-      const Tk = kk => ({
-        isEnabled: () => qk.plugins[kk],
-        pT: mk => {
-          (0, ek.q)({
-            plugin: kk,
-            enabled: mk
-          }), Ck({
-            ...qk,
+      const tF = FF => ({
+        isEnabled: () => MF.plugins[FF],
+        Xk: LF => {
+          (0, JF.u)({
+            plugin: FF,
+            enabled: LF
+          }), wF({
+            ...MF,
             plugins: {
-              ...qk.plugins,
-              [kk]: mk
+              ...MF.plugins,
+              [FF]: LF
             }
           })
         }
       });
-      return (0, Xk.jsxs)("div", {
+      return (0, GF.jsxs)("div", {
         className: "CreateCustomLobby",
-        children: [(0, Xk.jsx)(jk.d, {
-          children: pk("homePage:myWorld")
-        }), (0, Xk.jsx)(Jk.b, {
-          locked: Rk,
-          children: (0, Xk.jsxs)("div", {
+        children: [(0, GF.jsx)(rF.e, {
+          children: QF("homePage:myWorld")
+        }), (0, GF.jsx)(uF.e, {
+          locked: aF,
+          children: (0, GF.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [(0, Xk.jsx)(nk.e, {
-              value: qk.defaultGamemode,
-              onChange: kk => {
-                (0, Qk.o)(kk) && kk !== qk.defaultGamemode && ((0, ek.q)({
-                  defaultGamemode: kk
-                }), Ck({
-                  ...qk,
-                  defaultGamemode: kk
+            children: [(0, GF.jsx)(CF.b, {
+              value: MF.defaultGamemode,
+              onChange: FF => {
+                (0, EF.u)(FF) && FF !== MF.defaultGamemode && ((0, JF.u)({
+                  defaultGamemode: FF
+                }), wF({
+                  ...MF,
+                  defaultGamemode: FF
                 }))
               },
               showAll: !1,
-              disabled: Rk
-            }), (0, Xk.jsx)(nk.g, {
-              mapTypes: Qk.g,
-              value: qk.mapType,
-              onChange: kk => {
-                (0, Qk.q)(kk) && kk !== qk.mapType && ((0, ek.q)({
-                  mapType: kk
-                }), Ck({
-                  ...qk,
-                  mapType: kk
+              disabled: aF
+            }), (0, GF.jsx)(CF.d, {
+              mapTypes: EF.i,
+              value: MF.mapType,
+              onChange: FF => {
+                (0, EF.x)(FF) && FF !== MF.mapType && ((0, JF.u)({
+                  mapType: FF
+                }), wF({
+                  ...MF,
+                  mapType: FF
                 }))
               },
               showAll: !1,
-              disabled: Rk
-            }), (0, Xk.jsx)(dk.e, {
+              disabled: aF
+            }), (0, GF.jsx)(HF.e, {
               callbacks: {
-                dayNight: Tk("dayNight"),
-                fallDamage: Tk("fallDamage"),
-                survivalGuns: Tk("survivalGuns")
+                dayNight: tF("dayNight"),
+                fallDamage: tF("fallDamage"),
+                survivalGuns: tF("survivalGuns")
               },
-              disabled: Rk,
+              disabled: aF,
               advancedMode: !1
             })]
           })
-        }), (0, Xk.jsxs)("div", {
+        }), (0, GF.jsxs)("div", {
           className: "CreateCustomLobbyFooter",
-          children: [(0, Xk.jsx)(Zk.k, {
+          children: [(0, GF.jsx)(NF.i, {
             className: "CreateCustomLobbyButton",
             padDefaultFocus: !0,
-            loading: Rk,
+            loading: aF,
             onClick: () => {
-              mk.requested = !0, Pk(!0), Hk(!0), ik(""), (0, ek.u)(qk), ck.b.createPersonalWorld(qk).then((kk => {
-                Hk(!1);
-                const Qk = Uk(kk);
-                !mk.closed && Ik.current ? (Gk(), lk(kk)) : Qk || (0, ek.m)("Sj")
-              }), (kk => {
-                if (console.error("Failed to create personal world:", kk), Hk(!1), mk.requested = !1, mk.closed || !Ik.current) return (0, ek.m)("none"), void gk(kk);
-                ik(kk.message), Pk(!1)
+              LF.requested = !0, RF(!0), pF(!0), gF(""), (0, JF.y)(MF), UF.e.createPersonalWorld(MF).then((FF => {
+                pF(!1);
+                const EF = eF(FF);
+                !LF.closed && fF.current ? (yF(), vF(FF)) : EF || (0, JF.q)("Ar")
+              }), (FF => {
+                if (console.error("Failed to create personal world:", FF), pF(!1), LF.requested = !1, LF.closed || !fF.current) return (0, JF.q)("none"), void bF(FF);
+                gF(FF.message), RF(!1)
               }))
             },
-            children: pk("general:play")
-          }), Lk && (0, Xk.jsx)("div", {
+            children: QF("general:play")
+          }), qF && (0, GF.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: Lk
+            children: qF
           })]
         })]
       })
     }
   },
-  7949: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Zk
+  7935: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => NF
     });
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(7066),
-      xk = Gk(1424),
-      Hk = Gk(1500),
-      Jk = Gk(1322);
-    const dk = [...ck.h, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var EF = yF(1302),
+      VF = yF.n(EF),
+      UF = yF(7080),
+      ZF = yF(1469),
+      pF = yF(1546),
+      uF = yF(1343);
+    const HF = [...UF.j, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function Zk(kk) {
+    function NF(FF) {
       const {
-        disabled: mk,
-        hideWrapper: Gk
-      } = kk, {
-        t: Qk
-      } = (0, xk.F)(), hk = (kk.advancedMode ? dk.map((mk => [mk, kk.callbacks[mk]])) : ck.h.map((mk => [mk, kk.callbacks[mk]]))).map((kk => {
-        let [Gk, Qk] = kk;
-        return (0, Jk.jsx)(jk, {
-          plugin: Gk,
-          callbacks: Qk,
-          disabled: mk
-        }, Gk)
+        disabled: LF,
+        hideWrapper: yF
+      } = FF, {
+        t: EF
+      } = (0, ZF.H)(), VF = (FF.advancedMode ? HF.map((LF => [LF, FF.callbacks[LF]])) : UF.j.map((LF => [LF, FF.callbacks[LF]]))).map((FF => {
+        let [yF, EF] = FF;
+        return (0, uF.jsx)(rF, {
+          plugin: yF,
+          callbacks: EF,
+          disabled: LF
+        }, yF)
       }));
-      return Gk ? (0, Jk.jsx)("div", {
+      return yF ? (0, uF.jsx)("div", {
         className: "PluginsGrid",
-        children: hk
-      }) : (0, Jk.jsxs)("div", {
+        children: VF
+      }) : (0, uF.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, Jk.jsx)("div", {
+        children: [(0, uF.jsx)("div", {
           className: "SectionTitle",
-          children: Qk("worldBuilder:pluginsSection")
-        }), (0, Jk.jsx)(Hk.c, {
+          children: EF("worldBuilder:pluginsSection")
+        }), (0, uF.jsx)(pF.d, {
           level: 2,
           className: "PluginsGrid SectionBody",
-          children: hk
+          children: VF
         })]
       })
     }
 
-    function jk(kk) {
+    function rF(FF) {
       let {
-        plugin: mk,
+        plugin: LF,
         callbacks: {
-          isEnabled: Gk,
-          pT: Qk
+          isEnabled: yF,
+          Xk: EF
         },
-        disabled: ck
-      } = kk;
+        disabled: UF
+      } = FF;
       const {
-        t: dk
-      } = (0, xk.F)(), Zk = Gk();
-      return (0, Jk.jsxs)(Hk.c, {
+        t: HF
+      } = (0, ZF.H)(), NF = yF();
+      return (0, uF.jsxs)(pF.d, {
         level: 2,
-        className: hk()("PluginCard", {
-          PluginCardEnabled: Zk,
-          PluginCardDisabledForm: ck
+        className: VF()("PluginCard", {
+          PluginCardEnabled: NF,
+          PluginCardDisabledForm: UF
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": ck || void 0,
+        "aria-disabled": UF || void 0,
         onClick: () => {
-          ck || Qk(!Zk)
+          UF || EF(!NF)
         },
-        children: [(0, Jk.jsx)("div", {
+        children: [(0, uF.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, Jk.jsx)("img", {
-            src: `/textures/games/classic/customGames/${mk}.png`,
-            alt: mk
+          children: (0, uF.jsx)("img", {
+            src: `/textures/games/classic/customGames/${LF}.png`,
+            alt: LF
           })
-        }), (0, Jk.jsxs)("div", {
+        }), (0, uF.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, Jk.jsx)("div", {
+          children: [(0, uF.jsx)("div", {
             className: "PluginCardTitle",
-            children: dk(Mk[mk])
-          }), (0, Jk.jsx)("div", {
+            children: HF(AF[LF])
+          }), (0, uF.jsx)("div", {
             className: "PluginCardDescription",
-            children: dk(nk[mk])
+            children: HF(CF[LF])
           })]
-        }), (0, Jk.jsx)("span", {
+        }), (0, uF.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: dk(Zk ? "general:on" : "general:off")
+          children: HF(NF ? "general:on" : "general:off")
         })]
       })
     }
-    const Mk = {
+    const AF = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -259,7 +259,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      nk = {
+      CF = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -269,99 +269,99 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  38760: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Zk,
-      g: () => jk
+  38884: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => NF,
+      d: () => rF
     });
-    var Qk = Gk(1500),
-      hk = (Gk(68), Gk(1291)),
-      ck = Gk.n(hk),
-      xk = Gk(7066),
-      Hk = Gk(439),
-      Jk = Gk(1424),
-      dk = Gk(1322);
+    var EF = yF(1546),
+      VF = (yF(70), yF(1302)),
+      UF = yF.n(VF),
+      ZF = yF(7080),
+      pF = yF(430),
+      uF = yF(1469),
+      HF = yF(1343);
 
-    function Zk(kk) {
+    function NF(FF) {
       let {
-        value: mk,
-        onChange: Gk,
-        showAll: hk,
-        disabled: Zk = !1
-      } = kk;
+        value: LF,
+        onChange: yF,
+        showAll: VF,
+        disabled: NF = !1
+      } = FF;
       const {
-        t: jk
-      } = (0, Jk.F)();
-      return (0, dk.jsxs)("div", {
-        className: ck()("BloxdForm GamemodeForm", {
-          BasicOptions: !hk
+        t: rF
+      } = (0, uF.H)();
+      return (0, HF.jsxs)("div", {
+        className: UF()("BloxdForm GamemodeForm", {
+          BasicOptions: !VF
         }),
-        children: [(0, dk.jsx)("div", {
+        children: [(0, HF.jsx)("div", {
           className: "SectionTitle",
-          children: jk("classic:defaultGamemode")
-        }), (0, dk.jsx)(Qk.c, {
+          children: rF("classic:defaultGamemode")
+        }), (0, HF.jsx)(EF.d, {
           level: 2,
           className: "SectionBody",
-          children: xk.y.map((kk => hk || (0, xk.o)(kk) ? (0, dk.jsx)("button", {
+          children: ZF.D.map((FF => VF || (0, ZF.u)(FF) ? (0, HF.jsx)("button", {
             type: "button",
-            className: ck()("WorldGamemode", {
-              Selected: mk === kk
+            className: UF()("WorldGamemode", {
+              Selected: LF === FF
             }),
-            disabled: Zk,
+            disabled: NF,
             onClick: () => {
-              Gk(kk)
+              yF(FF)
             },
             style: {
-              "--background-image": `url(${Hk.z[kk]})`
+              "--background-image": `url(${pF.z[FF]})`
             },
-            children: Hk.y[kk]
-          }, kk) : null))
+            children: pF.w[FF]
+          }, FF) : null))
         })]
       })
     }
 
-    function jk(kk) {
+    function rF(FF) {
       let {
-        mapTypes: mk,
-        value: Gk,
-        onChange: hk,
-        showAll: Zk,
-        disabled: jk = !1,
-        children: Mk
-      } = kk;
+        mapTypes: LF,
+        value: yF,
+        onChange: VF,
+        showAll: NF,
+        disabled: rF = !1,
+        children: AF
+      } = FF;
       const {
-        t: nk
-      } = (0, Jk.F)();
-      return (0, dk.jsxs)("div", {
-        className: ck()("BloxdForm MapTypeForm", {
-          BasicOptions: !Zk
+        t: CF
+      } = (0, uF.H)();
+      return (0, HF.jsxs)("div", {
+        className: UF()("BloxdForm MapTypeForm", {
+          BasicOptions: !NF
         }),
-        children: [(0, dk.jsx)("div", {
+        children: [(0, HF.jsx)("div", {
           className: "SectionTitle",
-          children: nk("customLobby:mapType")
-        }), (0, dk.jsx)(Qk.c, {
+          children: CF("customLobby:mapType")
+        }), (0, HF.jsx)(EF.d, {
           level: 2,
           className: "SectionBody",
-          children: mk.map((kk => Zk || (0, xk.q)(kk) ? (0, dk.jsx)("button", {
+          children: LF.map((FF => NF || (0, ZF.x)(FF) ? (0, HF.jsx)("button", {
             type: "button",
-            className: ck()("MapType", {
-              Selected: Gk === kk
+            className: UF()("MapType", {
+              Selected: yF === FF
             }),
-            disabled: jk,
+            disabled: rF,
             onClick: () => {
-              hk(kk)
+              VF(FF)
             },
             style: {
-              "--background-image": `url(${Hk.o[kk]})`
+              "--background-image": `url(${pF.i[FF]})`
             },
-            children: Hk.k[kk]
-          }, kk) : null))
-        }), Mk]
+            children: pF.g[FF]
+          }, FF) : null))
+        }), AF]
       })
     }
   },
-  7945: () => {},
-  38751: () => {}
+  7930: () => {},
+  38875: () => {}
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

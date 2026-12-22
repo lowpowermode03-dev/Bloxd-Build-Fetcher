@@ -1,59 +1,59 @@
 export const id = 187;
 export const ids = [187];
 export const modules = {
-  10247: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Hk,
-      i: () => xk
+  10194: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => pF,
+      d: () => ZF
     });
-    var Qk = Gk(1958),
-      hk = Gk(10220),
-      ck = Gk(10216);
-    const xk = {
-      save: ck.k,
-      remove: ck.h
+    var EF = yF(1984),
+      VF = yF(10176),
+      UF = yF(10172);
+    const ZF = {
+      save: UF.h,
+      remove: UF.f
     };
 
-    function Hk(kk, mk, Gk) {
+    function pF(FF, LF, yF) {
       return {
-        getPage: (Gk, hk) => Qk.b.getMatchHistory(kk, mk, Gk, hk),
-        getReport: hk => Qk.b.getMatchReport(kk, hk, Gk ? null : mk),
-        saver: Gk && (0, hk.d)(kk.type) ? xk : null
+        getPage: (yF, VF) => EF.b.getMatchHistory(FF, LF, yF, VF),
+        getReport: VF => EF.b.getMatchReport(FF, VF, yF ? null : LF),
+        saver: yF && (0, VF.c)(FF.type) ? ZF : null
       }
     }
   },
-  10211: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      A: () => ik,
-      B: () => Ik,
-      D: () => gk,
-      G: () => qk,
-      H: () => Ck,
-      J: () => Tk,
-      L: () => Rk,
-      e: () => Uk,
-      h: () => ek,
-      l: () => Pk,
-      n: () => pk,
-      o: () => Xk,
-      s: () => Lk,
-      w: () => lk
+  10166: (FF, LF, yF) => {
+    yF.d(LF, {
+      B: () => fF,
+      E: () => bF,
+      I: () => MF,
+      K: () => wF,
+      N: () => tF,
+      O: () => aF,
+      e: () => eF,
+      f: () => JF,
+      i: () => RF,
+      k: () => QF,
+      o: () => GF,
+      r: () => qF,
+      t: () => vF,
+      x: () => gF
     });
-    var Qk = Gk(450),
-      hk = Gk(151),
-      ck = Gk(730),
-      xk = Gk(10177),
-      Hk = Gk(128),
-      Jk = Gk(131),
-      dk = Gk(10163),
-      Zk = Gk(10139),
-      jk = Gk(10156);
-    const Mk = {
+    var EF = yF(439),
+      VF = yF(144),
+      UF = yF(683),
+      ZF = yF(10135),
+      pF = yF(120),
+      uF = yF(126),
+      HF = yF(10128),
+      NF = yF(10098),
+      rF = yF(10116);
+    const AF = {
         win: "matchHistory:win",
         loss: "matchHistory:loss",
         draw: "matchHistory:draw"
       },
-      nk = {
+      CF = {
         finalKills: {
           icon: "skull",
           labelKey: "postMatch:finalKills",
@@ -66,128 +66,128 @@ export const modules = {
         }
       };
 
-    function ek(kk) {
-      const mk = null === kk.team ? void 0 : (0, Qk.fb)(kk.team),
-        Gk = void 0 === mk ? null : (0, jk.c)(mk);
+    function JF(FF) {
+      const LF = null === FF.team ? void 0 : (0, EF.gb)(FF.team),
+        yF = void 0 === LF ? null : (0, rF.d)(LF);
       return {
-        result: kk.result,
-        resultKey: null === kk.result ? null : Mk[kk.result],
-        teamColour: Gk,
-        teamName: null === Gk ? null : kk.team,
-        place: kk.left ? null : kk.place,
-        kd: (ck = kk.kills, xk = kk.deaths, null === ck || null === xk ? null : {
-          kills: ck,
-          deaths: xk,
-          ratio: 0 === xk ? 0 === ck ? "0.00" : null : (ck / xk).toFixed(2)
+        result: FF.result,
+        resultKey: null === FF.result ? null : AF[FF.result],
+        teamColour: yF,
+        teamName: null === yF ? null : FF.team,
+        place: FF.left ? null : FF.place,
+        kd: (UF = FF.kills, ZF = FF.deaths, null === UF || null === ZF ? null : {
+          kills: UF,
+          deaths: ZF,
+          ratio: 0 === ZF ? 0 === UF ? "0.00" : null : (UF / ZF).toFixed(2)
         }),
-        stats: kk.stats.flatMap((kk => {
-          const mk = (0, hk.e)(nk, kk.key);
-          return void 0 === mk ? [] : [{
-            key: kk.key,
-            value: kk.value,
-            ...mk
+        stats: FF.stats.flatMap((FF => {
+          const LF = (0, VF.b)(CF, FF.key);
+          return void 0 === LF ? [] : [{
+            key: FF.key,
+            value: FF.value,
+            ...LF
           }]
         })),
-        award: kk.award,
-        potg: null !== kk.potgEntityId,
-        saved: kk.saved,
-        left: kk.left
+        award: FF.award,
+        potg: null !== FF.potgEntityId,
+        saved: FF.saved,
+        left: FF.left
       };
-      var ck, xk
+      var UF, ZF
     }
 
-    function Xk(kk) {
-      return kk instanceof ck.b && 435 === kk.httpCode && (0, xk.i)(kk.responseBody)
+    function GF(FF) {
+      return FF instanceof UF.d && 435 === FF.httpCode && (0, ZF.k)(FF.responseBody)
     }
 
-    function Uk(kk) {
-      const mk = Math.max(0, Math.round(kk / 1e3)),
-        Gk = Math.floor(mk / 3600),
-        Qk = Math.floor(mk % 3600 / 60),
-        hk = String(mk % 60).padStart(2, "0");
-      return Gk > 0 ? `${Gk}:${String(Qk).padStart(2,"0")}:${hk}` : `${Qk}:${hk}`
+    function eF(FF) {
+      const LF = Math.max(0, Math.round(FF / 1e3)),
+        yF = Math.floor(LF / 3600),
+        EF = Math.floor(LF % 3600 / 60),
+        VF = String(LF % 60).padStart(2, "0");
+      return yF > 0 ? `${yF}:${String(EF).padStart(2,"0")}:${VF}` : `${EF}:${VF}`
     }
 
-    function gk(kk, mk, Gk) {
-      return (0, Qk.V)(kk, mk, Gk)
+    function bF(FF, LF, yF) {
+      return (0, EF.T)(FF, LF, yF)
     }
 
-    function lk(kk) {
-      var mk, Gk;
-      const Qk = Jk.e,
-        ck = null !== (mk = (0, hk.e)(Qk, kk)) && void 0 !== mk ? mk : (0, hk.e)(Qk, kk.split("_")[0]);
-      return null !== (Gk = null === ck || void 0 === ck ? void 0 : ck.title) && void 0 !== Gk ? Gk : null
+    function vF(FF) {
+      var LF, yF;
+      const EF = uF.b,
+        UF = null !== (LF = (0, VF.b)(EF, FF)) && void 0 !== LF ? LF : (0, VF.b)(EF, FF.split("_")[0]);
+      return null !== (yF = null === UF || void 0 === UF ? void 0 : UF.title) && void 0 !== yF ? yF : null
     }
 
-    function pk(kk, mk, Gk) {
-      return !mk && kk + xk.f < Gk
+    function QF(FF, LF, yF) {
+      return !LF && FF + ZF.g < yF
     }
 
-    function qk(kk, mk) {
-      return null !== mk && void 0 !== mk ? mk : kk
+    function MF(FF, LF) {
+      return null !== LF && void 0 !== LF ? LF : FF
     }
 
-    function Ck(kk, mk, Gk) {
-      var Qk;
-      const hk = null !== (Qk = Gk.saved.get(kk)) && void 0 !== Qk ? Qk : mk;
-      return null !== hk && Gk.removed.has(hk) ? null : hk
+    function wF(FF, LF, yF) {
+      var EF;
+      const VF = null !== (EF = yF.saved.get(FF)) && void 0 !== EF ? EF : LF;
+      return null !== VF && yF.removed.has(VF) ? null : VF
     }
 
-    function Rk(kk, mk) {
-      const Gk = Ck(kk.key, kk.savedKey, mk),
-        Qk = null !== Gk;
-      return Qk === kk.saved && Gk === kk.savedKey ? kk : {
-        ...kk,
-        saved: Qk,
-        savedKey: Gk
+    function aF(FF, LF) {
+      const yF = wF(FF.key, FF.savedKey, LF),
+        EF = null !== yF;
+      return EF === FF.saved && yF === FF.savedKey ? FF : {
+        ...FF,
+        saved: EF,
+        savedKey: yF
       }
     }
 
-    function Pk(kk) {
-      var mk, Gk;
-      const Qk = null === kk.ownerIndex ? void 0 : kk.Ej.players[kk.ownerIndex],
-        hk = null === kk.viewerIndex || kk.viewerIndex === kk.ownerIndex ? void 0 : kk.Ej.players[kk.viewerIndex];
-      return (0, Zk.n)(kk.Ej, null !== (mk = null === Qk || void 0 === Qk ? void 0 : Qk.id) && void 0 !== mk ? mk : null, null !== (Gk = null === hk || void 0 === hk ? void 0 : hk.id) && void 0 !== Gk ? Gk : null)
+    function RF(FF) {
+      var LF, yF;
+      const EF = null === FF.ownerIndex ? void 0 : FF.br.players[FF.ownerIndex],
+        VF = null === FF.viewerIndex || FF.viewerIndex === FF.ownerIndex ? void 0 : FF.br.players[FF.viewerIndex];
+      return (0, NF.j)(FF.br, null !== (LF = null === EF || void 0 === EF ? void 0 : EF.id) && void 0 !== LF ? LF : null, null !== (yF = null === VF || void 0 === VF ? void 0 : VF.id) && void 0 !== yF ? yF : null)
     }
 
-    function Lk(kk) {
-      return null !== kk.potg && null !== kk.potg.playerIndex && kk.potg.playerIndex === kk.viewerIndex
+    function qF(FF) {
+      return null !== FF.potg && null !== FF.potg.playerIndex && FF.potg.playerIndex === FF.viewerIndex
     }
 
-    function ik(kk) {
-      var mk, Gk, Qk, hk;
-      const ck = null !== (mk = null === (Gk = kk.potg) || void 0 === Gk ? void 0 : Gk.playerIndex) && void 0 !== mk ? mk : null;
-      return null === ck ? null : null !== (Qk = null === (hk = kk.Ej.players[ck]) || void 0 === hk ? void 0 : hk.name) && void 0 !== Qk ? Qk : null
+    function gF(FF) {
+      var LF, yF, EF, VF;
+      const UF = null !== (LF = null === (yF = FF.potg) || void 0 === yF ? void 0 : yF.playerIndex) && void 0 !== LF ? LF : null;
+      return null === UF ? null : null !== (EF = null === (VF = FF.br.players[UF]) || void 0 === VF ? void 0 : VF.name) && void 0 !== EF ? EF : null
     }
 
-    function Ik(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Qk = (0, Hk.b)(mk);
-      return (0, dk.e)(Qk, (0, dk.m)(kk, null === Gk ? {
+    function fF(FF, LF) {
+      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const EF = (0, pF.e)(LF);
+      return (0, HF.g)(EF, (0, HF.m)(FF, null === yF ? {
         from: "start"
       } : {
         from: "playOfTheGame",
-        followEntityId: Gk
+        followEntityId: yF
       }))
     }
 
-    function Tk(kk) {
-      return void 0 === kk.highlights || !0 === kk.savedMatchesHidden ? null : kk.highlights
+    function tF(FF) {
+      return void 0 === FF.highlights || !0 === FF.savedMatchesHidden ? null : FF.highlights
     }
   },
-  10220: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk,
-      f: () => ck
+  10176: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => VF,
+      d: () => UF
     });
-    var Qk = Gk(1143);
+    var EF = yF(1121);
 
-    function hk(kk) {
-      return null !== kk && kk !== Qk.e.ANONYMOUS
+    function VF(FF) {
+      return null !== FF && FF !== EF.d.ANONYMOUS
     }
 
-    function ck(kk) {
-      switch (kk) {
+    function UF(FF) {
+      switch (FF) {
         case "saved":
           return {
             saved: !0, disabled: !0, loading: !1, note: null
@@ -227,48 +227,48 @@ export const modules = {
       }
     }
   },
-  10216: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Zk,
-      g: () => jk,
-      h: () => Jk,
-      k: () => Hk,
-      l: () => Mk
+  10172: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => NF,
+      d: () => rF,
+      f: () => uF,
+      h: () => pF,
+      i: () => AF
     });
-    var Qk = Gk(1958),
-      hk = Gk(1362),
-      ck = Gk(68),
-      xk = Gk(1544);
-    async function Hk(kk) {
+    var EF = yF(1984),
+      VF = yF(1379),
+      UF = yF(70),
+      ZF = yF(1600);
+    async function pF(FF) {
       try {
-        return await Qk.b.saveMatchHighlight(await hk.userContextManager.getCurrentUserContext(), kk)
-      } catch (mk) {
-        return console.warn("Couldn't save the match", mk), {
+        return await EF.b.saveMatchHighlight(await VF.userContextManager.getCurrentUserContext(), FF)
+      } catch (LF) {
+        return console.warn("Couldn't save the match", LF), {
           error: "failed"
         }
       }
     }
-    async function Jk(kk) {
+    async function uF(FF) {
       try {
-        return await Qk.b.removeMatchHighlight(await hk.userContextManager.getCurrentUserContext(), kk), !0
-      } catch (mk) {
-        return console.warn("Couldn't remove the saved match", mk), !1
+        return await EF.b.removeMatchHighlight(await VF.userContextManager.getCurrentUserContext(), FF), !0
+      } catch (LF) {
+        return console.warn("Couldn't remove the saved match", LF), !1
       }
     }
-    const dk = new class {
-      constructor(kk) {
-        this.value = kk, this.listeners = new xk.e
+    const HF = new class {
+      constructor(FF) {
+        this.value = FF, this.listeners = new ZF.d
       }
       get() {
         return this.value
       }
-      set(kk) {
-        this.value = kk, this.listeners.forEach((kk => {
-          kk()
+      set(FF) {
+        this.value = FF, this.listeners.forEach((FF => {
+          FF()
         }))
       }
-      subscribe(kk) {
-        return this.listeners.add(kk)
+      subscribe(FF) {
+        return this.listeners.add(FF)
       }
     }({
       saved: new Map,
@@ -276,53 +276,53 @@ export const modules = {
       version: 0
     });
 
-    function Zk(kk, mk) {
+    function NF(FF, LF) {
       const {
-        saved: Gk,
-        removed: Qk,
-        version: hk
-      } = dk.get(), ck = new Set(Qk);
-      ck.delete(mk), dk.set({
-        saved: new Map(Gk).set(kk, mk),
-        removed: ck,
-        version: hk + 1
+        saved: yF,
+        removed: EF,
+        version: VF
+      } = HF.get(), UF = new Set(EF);
+      UF.delete(LF), HF.set({
+        saved: new Map(yF).set(FF, LF),
+        removed: UF,
+        version: VF + 1
       })
     }
 
-    function jk(kk) {
+    function rF(FF) {
       const {
-        saved: mk,
-        removed: Gk,
-        version: Qk
-      } = dk.get();
-      dk.set({
-        saved: mk,
-        removed: new Set(Gk).add(kk),
-        version: Qk + 1
+        saved: LF,
+        removed: yF,
+        version: EF
+      } = HF.get();
+      HF.set({
+        saved: LF,
+        removed: new Set(yF).add(FF),
+        version: EF + 1
       })
     }
 
-    function Mk() {
-      return function(kk) {
-        const [mk, Gk] = (0, ck.useState)((() => kk.get()));
-        return (0, ck.useEffect)((() => {
-          const mk = () => {
-            Gk((() => kk.get()))
+    function AF() {
+      return function(FF) {
+        const [LF, yF] = (0, UF.useState)((() => FF.get()));
+        return (0, UF.useEffect)((() => {
+          const LF = () => {
+            yF((() => FF.get()))
           };
-          return mk(), kk.subscribe(mk)
-        }), [kk]), mk
-      }(dk)
+          return LF(), FF.subscribe(LF)
+        }), [FF]), LF
+      }(HF)
     }
   },
-  10236: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => hk,
-      g: () => Qk
+  10183: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => VF,
+      f: () => EF
     });
-    const Qk = 3,
-      hk = 20
+    const EF = 3,
+      VF = 20
   },
-  10118: () => {}
+  10084: () => {}
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

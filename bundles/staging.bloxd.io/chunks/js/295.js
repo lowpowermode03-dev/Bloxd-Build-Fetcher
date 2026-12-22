@@ -1,116 +1,116 @@
 export const id = 295;
 export const ids = [293, 295];
 export const modules = {
-  44382: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      GameAchievementsPanel: () => uk,
-      default: () => Sk
+  44481: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      GameAchievementsPanel: () => PF,
+      default: () => kF
     });
-    Gk(41897);
-    var Qk = Gk(68),
-      hk = Gk(1291),
-      ck = Gk.n(hk),
-      xk = Gk(1266),
-      Hk = Gk(41925),
-      Jk = Gk(44400),
-      dk = Gk(1424),
-      Zk = Gk(44390),
-      jk = Gk(1500),
-      Mk = Gk(1913),
-      nk = Gk(1807),
-      ek = Gk(44413),
-      Xk = Gk(44436),
-      Uk = (Gk(44441), Gk(4458)),
-      gk = Gk(41908),
-      lk = Gk(44447),
-      pk = Gk(44451),
-      qk = Gk(44470),
-      Ck = Gk(41939),
-      Rk = Gk(1322);
+    yF(42027);
+    var EF = yF(70),
+      VF = yF(1302),
+      UF = yF.n(VF),
+      ZF = yF(1275),
+      pF = yF(42056),
+      uF = yF(44499),
+      HF = yF(1469),
+      NF = yF(44490),
+      rF = yF(1546),
+      AF = yF(1936),
+      CF = yF(1824),
+      JF = yF(44509),
+      GF = yF(44533),
+      eF = (yF(44541), yF(4427)),
+      bF = yF(42043),
+      vF = yF(44543),
+      QF = yF(44548),
+      MF = yF(44568),
+      wF = yF(42075),
+      aF = yF(1343);
 
-    function Pk(kk) {
+    function RF(FF) {
       let {
-        view: mk,
-        className: Gk
-      } = kk;
+        view: LF,
+        className: yF
+      } = FF;
       const {
-        t: Qk
-      } = (0, dk.F)(), hk = (0, Ck.p)(Qk, mk);
-      return null !== hk && (0, Rk.jsx)("span", {
-        className: ck()("AchievementProgressNote", Gk),
-        title: Qk("achievements:progressLimitDetail"),
-        children: hk
+        t: EF
+      } = (0, HF.H)(), VF = (0, wF.t)(EF, LF);
+      return null !== VF && (0, aF.jsx)("span", {
+        className: UF()("AchievementProgressNote", yF),
+        title: EF("achievements:progressLimitDetail"),
+        children: VF
       })
     }
-    var Lk = Gk(44465);
+    var qF = yF(44561);
 
-    function ik(kk) {
+    function gF(FF) {
       let {
-        view: mk,
-        context: Gk
-      } = kk;
+        view: LF,
+        context: yF
+      } = FF;
       const {
-        t: Qk,
-        selectedLanguage: hk
-      } = (0, dk.F)(), xk = null === mk.unlockedAt, Hk = (0, Ck.k)(Qk, mk), Jk = xk || mk.toClaim ? (0, Ck.J)(Qk, hk.code, mk.xp) : null, Zk = Gk.rarities.get(mk.key), Mk = (0, pk.l)(Qk, hk.code, mk, Date.now()), ek = null === Gk.claims && mk.scope !== Uk.cb ? Qk("achievements:claimIn", {
-        game: (0, Ck.s)(Qk, mk.scope)
-      }) : Qk("achievements:toClaimTag");
-      return (0, Rk.jsxs)(jk.c, {
+        t: EF,
+        selectedLanguage: VF
+      } = (0, HF.H)(), ZF = null === LF.unlockedAt, pF = (0, wF.l)(EF, LF), uF = ZF || LF.toClaim ? (0, wF.R)(EF, VF.code, LF.xp) : null, NF = yF.rarities.get(LF.key), AF = (0, QF.n)(EF, VF.code, LF, Date.now()), JF = null === yF.claims && LF.scope !== eF.pb ? EF("achievements:claimIn", {
+        game: (0, wF.B)(EF, LF.scope)
+      }) : EF("achievements:toClaimTag");
+      return (0, aF.jsxs)(rF.d, {
         level: 2,
-        surface: xk ? "panel" : "card",
-        className: ck()("AchievementRow", (0, lk.c)(mk.difficulty), {
-          Locked: xk
+        surface: ZF ? "panel" : "card",
+        className: UF()("AchievementRow", (0, vF.d)(LF.difficulty), {
+          Locked: ZF
         }),
-        children: [(0, Rk.jsx)(gk.e, {
+        children: [(0, aF.jsx)(bF.c, {
           className: "AchievementRowIcon",
-          scope: mk.scope,
-          id: mk.id,
-          locked: xk,
-          hidden: mk.hidden
-        }), (0, Rk.jsxs)("div", {
+          scope: LF.scope,
+          id: LF.id,
+          locked: ZF,
+          hidden: LF.hidden
+        }), (0, aF.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, Rk.jsxs)("div", {
+          children: [(0, aF.jsxs)("div", {
             className: "AchievementRowHeading",
-            children: [(0, Rk.jsxs)("span", {
+            children: [(0, aF.jsxs)("span", {
               className: "AchievementRowTitle",
-              children: [(0, Ck.z)(Qk, mk), mk.tier && (0, Rk.jsx)("span", {
+              children: [(0, wF.J)(EF, LF), LF.tier && (0, aF.jsx)("span", {
                 className: "AchievementRowTier",
-                title: (0, Ck.u)(Qk, mk.tier),
-                children: `${(0,Lk.v)(mk.tier.index)}/${(0,Lk.v)(mk.tier.count)}`
+                title: (0, wF.D)(EF, LF.tier),
+                children: `${(0,qF.w)(LF.tier.index)}/${(0,qF.w)(LF.tier.count)}`
               })]
-            }), null !== Jk && (0, Rk.jsx)("span", {
+            }), null !== uF && (0, aF.jsx)("span", {
               className: "AchievementRowXp",
-              children: Jk
-            }), (0, Rk.jsx)(lk.b, {
-              difficulty: mk.difficulty
+              children: uF
+            }), (0, aF.jsx)(vF.b, {
+              difficulty: LF.difficulty
             })]
-          }), Hk && (0, Rk.jsx)("span", {
+          }), pF && (0, aF.jsx)("span", {
             className: "AchievementRowDescription",
-            children: Hk
-          }), (0, Rk.jsx)(Pk, {
-            view: mk
-          }), (0, Rk.jsxs)("div", {
+            children: pF
+          }), (0, aF.jsx)(RF, {
+            view: LF
+          }), (0, aF.jsxs)("div", {
             className: "AchievementRowMeta",
-            children: [mk.progress && (0, Rk.jsx)(Xk.d, {
-              value: mk.progress.value,
-              target: mk.progress.target
-            }), !xk && (0, Rk.jsx)("span", {
-              children: Qk("achievements:unlockedOn", {
-                date: (0, Ck.e)(hk.code, mk.unlockedAt)
+            children: [LF.progress && (0, aF.jsx)(GF.b, {
+              value: LF.progress.value,
+              target: LF.progress.target
+            }), !ZF && (0, aF.jsx)("span", {
+              children: EF("achievements:unlockedOn", {
+                date: (0, wF.c)(VF.code, LF.unlockedAt)
               })
-            }), mk.toClaim && (0, Rk.jsx)("span", {
+            }), LF.toClaim && (0, aF.jsx)("span", {
               className: "AchievementRowToClaim",
-              children: ek
-            }), null !== Mk && (0, Rk.jsx)("span", {
-              children: Mk
-            }), Zk && (0, Rk.jsx)(qk.e, {
-              rarity: Zk
-            }), null !== mk.companion && (0, Rk.jsxs)("span", {
+              children: JF
+            }), null !== AF && (0, aF.jsx)("span", {
+              children: AF
+            }), NF && (0, aF.jsx)(MF.d, {
+              rarity: NF
+            }), null !== LF.companion && (0, aF.jsxs)("span", {
               className: "AchievementRowCompanion",
-              children: [(0, Rk.jsx)(nk.c, {
+              children: [(0, aF.jsx)(CF.b, {
                 name: "user-group"
-              }), Qk("achievements:earnedWith", {
-                name: mk.companion
+              }), EF("achievements:earnedWith", {
+                name: LF.companion
               })]
             })]
           })]
@@ -118,153 +118,153 @@ export const modules = {
       })
     }
 
-    function Ik(kk) {
+    function fF(FF) {
       let {
-        secrets: mk
-      } = kk;
+        secrets: LF
+      } = FF;
       const {
-        t: Gk,
-        selectedLanguage: Qk
-      } = (0, dk.F)();
-      return (0, Rk.jsxs)(jk.c, {
+        t: yF,
+        selectedLanguage: EF
+      } = (0, HF.H)();
+      return (0, aF.jsxs)(rF.d, {
         level: 2,
         surface: "panel",
         className: "AchievementRow Locked AchievementSecretsRow",
-        children: [(0, Rk.jsx)(gk.e, {
+        children: [(0, aF.jsx)(bF.c, {
           className: "AchievementRowIcon",
-          scope: mk[0].scope,
-          id: mk[0].id,
+          scope: LF[0].scope,
+          id: LF[0].id,
           locked: !0,
           hidden: !0
-        }), (0, Rk.jsxs)("div", {
+        }), (0, aF.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, Rk.jsx)("span", {
+          children: [(0, aF.jsx)("span", {
             className: "AchievementRowTitle",
-            children: 1 === mk.length ? Gk("achievements:secretCountOne") : Gk("achievements:secretCountMany", {
-              count: mk.length.toLocaleString(Qk.code)
+            children: 1 === LF.length ? yF("achievements:secretCountOne") : yF("achievements:secretCountMany", {
+              count: LF.length.toLocaleString(EF.code)
             })
-          }), (0, Lk.m)(mk).map((kk => {
-            let [mk, hk] = kk;
-            return (0, Rk.jsx)("span", {
+          }), (0, qF.k)(LF).map((FF => {
+            let [LF, VF] = FF;
+            return (0, aF.jsx)("span", {
               className: "AchievementRowDescription",
-              children: 1 === hk ? Gk("achievements:secretHint", {
-                hint: mk
-              }) : Gk("achievements:secretHintShared", {
-                hint: mk,
-                count: hk.toLocaleString(Qk.code)
+              children: 1 === VF ? yF("achievements:secretHint", {
+                hint: LF
+              }) : yF("achievements:secretHintShared", {
+                hint: LF,
+                count: VF.toLocaleString(EF.code)
               })
-            }, mk)
+            }, LF)
           }))]
         })]
       })
     }
-    var Tk = Gk(41951);
-    const vk = 6;
+    var tF = yF(42083);
+    const XF = 6;
 
-    function Sk(kk) {
-      var mk;
+    function kF(FF) {
+      var LF;
       let {
-        gameNameWithVariation: Gk,
-        inEventPanel: Qk
-      } = kk;
-      const hk = function(kk) {
-          var mk;
-          return null !== (mk = Hk.d.getAchievementSetsForGame((0, xk.f)(kk, !0))[0]) && void 0 !== mk ? mk : null
-        }(Gk),
-        ck = (0, Tk.usePlayerAchievements)(hk && {
-          achScope: hk.scope
+        gameNameWithVariation: yF,
+        inEventPanel: EF
+      } = FF;
+      const VF = function(FF) {
+          var LF;
+          return null !== (LF = pF.d.getAchievementSetsForGame((0, ZF.i)(FF, !0))[0]) && void 0 !== LF ? LF : null
+        }(yF),
+        UF = (0, tF.usePlayerAchievements)(VF && {
+          achScope: VF.scope
         }),
-        dk = "loaded" === ck.status ? ck.response : null;
-      return hk && null !== (null === dk || void 0 === dk ? void 0 : dk.achView) && (0, Jk.g)(null !== (mk = null === dk || void 0 === dk ? void 0 : dk.achReleasedScopes) && void 0 !== mk ? mk : Jk.b.releasedSets, hk.scope) ? (0, Rk.jsx)(uk, {
-        set: hk,
-        response: dk,
-        inEventPanel: Qk
+        HF = "loaded" === UF.status ? UF.response : null;
+      return VF && null !== (null === HF || void 0 === HF ? void 0 : HF.achView) && (0, uF.j)(null !== (LF = null === HF || void 0 === HF ? void 0 : HF.achReleasedScopes) && void 0 !== LF ? LF : uF.b.releasedSets, VF.scope) ? (0, aF.jsx)(PF, {
+        set: VF,
+        response: HF,
+        inEventPanel: EF
       }) : null
     }
 
-    function uk(kk) {
+    function PF(FF) {
       let {
-        set: mk,
-        response: Gk,
-        inEventPanel: hk
-      } = kk;
+        set: LF,
+        response: yF,
+        inEventPanel: VF
+      } = FF;
       const {
-        t: xk,
-        selectedLanguage: Hk
-      } = (0, dk.F)(), [Uk, gk] = (0, Qk.useState)(!1), lk = (0, Qk.useMemo)((() => function(kk) {
-        var mk, Gk, Qk, hk, ck, xk, Hk, dk;
-        return (0, Zk.d)({
-          hasRecord: null !== kk,
-          releasedScopes: null !== (mk = null === kk || void 0 === kk ? void 0 : kk.achReleasedScopes) && void 0 !== mk ? mk : Jk.b.releasedSets,
+        t: ZF,
+        selectedLanguage: pF
+      } = (0, HF.H)(), [eF, bF] = (0, EF.useState)(!1), vF = (0, EF.useMemo)((() => function(FF) {
+        var LF, yF, EF, VF, UF, ZF, pF, HF;
+        return (0, NF.e)({
+          hasRecord: null !== FF,
+          releasedScopes: null !== (LF = null === FF || void 0 === FF ? void 0 : FF.achReleasedScopes) && void 0 !== LF ? LF : uF.b.releasedSets,
           scopes: [],
           rewardScopes: [],
-          unlocks: null !== (Gk = null === kk || void 0 === kk || null === (Qk = kk.achOwnSet) || void 0 === Qk ? void 0 : Qk.achUnlocks) && void 0 !== Gk ? Gk : {},
-          claims: null !== (hk = null === kk || void 0 === kk || null === (ck = kk.achOwnSet) || void 0 === ck ? void 0 : ck.achClaims) && void 0 !== hk ? hk : {},
-          counters: null !== (xk = null === kk || void 0 === kk || null === (Hk = kk.achOwnSet) || void 0 === Hk ? void 0 : Hk.achCounters) && void 0 !== xk ? xk : {},
-          showcase: null !== (dk = null === kk || void 0 === kk ? void 0 : kk.achView.achShowcase) && void 0 !== dk ? dk : [],
+          unlocks: null !== (yF = null === FF || void 0 === FF || null === (EF = FF.achOwnSet) || void 0 === EF ? void 0 : EF.achUnlocks) && void 0 !== yF ? yF : {},
+          claims: null !== (VF = null === FF || void 0 === FF || null === (UF = FF.achOwnSet) || void 0 === UF ? void 0 : UF.achClaims) && void 0 !== VF ? VF : {},
+          counters: null !== (ZF = null === FF || void 0 === FF || null === (pF = FF.achOwnSet) || void 0 === pF ? void 0 : pF.achCounters) && void 0 !== ZF ? ZF : {},
+          showcase: null !== (HF = null === FF || void 0 === FF ? void 0 : FF.achView.achShowcase) && void 0 !== HF ? HF : [],
           creatorGames: [],
           creatorSet: null,
           companions: {}
         })
-      }(Gk)), [Gk]), pk = (0, Lk.o)(lk, mk), qk = pk.filter((kk => !kk.hidden)), Ck = pk.filter((kk => kk.hidden)), Pk = (0, Lk.s)(lk, mk), Tk = {
+      }(yF)), [yF]), QF = (0, qF.o)(vF, LF), MF = QF.filter((FF => !FF.hidden)), wF = QF.filter((FF => FF.hidden)), RF = (0, qF.v)(vF, LF), tF = {
         claims: null,
         saveShowcase: null,
-        rarities: (0, ek.c)(),
+        rarities: (0, JF.b)(),
         friends: null
-      }, Sk = qk.length > vk || Ck.length > 0;
-      return 0 === pk.length ? null : (0, Rk.jsx)("section", {
-        className: ck()("GameAchievementsPanel", {
-          InEventPanel: hk
+      }, kF = MF.length > XF || wF.length > 0;
+      return 0 === QF.length ? null : (0, aF.jsx)("section", {
+        className: UF()("GameAchievementsPanel", {
+          InEventPanel: VF
         }),
-        children: (0, Rk.jsxs)(jk.c, {
+        children: (0, aF.jsxs)(rF.d, {
           level: 3,
           size: "medium",
           surface: "panel",
           className: "GameAchievementsPanelCard",
-          children: [(0, Rk.jsxs)("div", {
+          children: [(0, aF.jsxs)("div", {
             className: "GameAchievementsPanelHeader",
-            children: [(0, Rk.jsxs)("h2", {
+            children: [(0, aF.jsxs)("h2", {
               className: "GameAchievementsPanelTitle",
-              children: [(0, Rk.jsx)(nk.c, {
+              children: [(0, aF.jsx)(CF.b, {
                 name: "trophy"
-              }), xk("achievements:tab")]
-            }), null !== Gk && Pk.total > 0 && (0, Rk.jsx)(Xk.d, {
-              value: Pk.unlocked,
-              target: Pk.total,
+              }), ZF("achievements:tab")]
+            }), null !== yF && RF.total > 0 && (0, aF.jsx)(GF.b, {
+              value: RF.unlocked,
+              target: RF.total,
               compact: !0
-            }), null === Gk && Pk.total > 0 && (0, Rk.jsx)("span", {
+            }), null === yF && RF.total > 0 && (0, aF.jsx)("span", {
               className: "GameAchievementsPanelCount",
-              children: xk("achievements:gameToEarn", {
-                count: Pk.total.toLocaleString(Hk.code)
+              children: ZF("achievements:gameToEarn", {
+                count: RF.total.toLocaleString(pF.code)
               })
             })]
-          }), (0, Rk.jsxs)("div", {
+          }), (0, aF.jsxs)("div", {
             className: "GameAchievementsPanelList",
-            children: [(Uk ? qk : qk.slice(0, vk)).map((kk => (0, Rk.jsx)(ik, {
-              view: kk,
-              context: Tk
-            }, kk.key))), Uk && Ck.length > 0 && (0, Rk.jsx)(Ik, {
-              secrets: Ck
+            children: [(eF ? MF : MF.slice(0, XF)).map((FF => (0, aF.jsx)(gF, {
+              view: FF,
+              context: tF
+            }, FF.key))), eF && wF.length > 0 && (0, aF.jsx)(fF, {
+              secrets: wF
             })]
-          }), Sk && (0, Rk.jsx)(Mk.ab, {
+          }), kF && (0, aF.jsx)(AF.R, {
             className: "GameAchievementsPanelMore SmallTextLight",
             onClick: () => {
-              gk(!Uk)
+              bF(!eF)
             },
-            children: Uk ? xk("achievements:showLess") : xk("achievements:showAll", {
-              count: pk.length.toLocaleString(Hk.code)
+            children: eF ? ZF("achievements:showLess") : ZF("achievements:showAll", {
+              count: QF.length.toLocaleString(pF.code)
             })
           })]
         })
       })
     }
   },
-  39283: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Qk
+  39442: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => EF
     });
-    const Qk = 10
+    const EF = 10
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

@@ -1,215 +1,215 @@
 export const id = 305;
 export const ids = [305];
 export const modules = {
-  41484: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      rasterNametag: () => xk
+  41627: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      rasterNametag: () => ZF
     });
-    var Qk = Gk(41488),
-      hk = Gk(41495),
-      ck = Gk(41578);
-    async function xk(kk) {
-      var mk;
-      await ck.l.load();
-      const Gk = {
-          name: kk.name,
+    var EF = yF(41634),
+      VF = yF(41636),
+      UF = yF(41704);
+    async function ZF(FF) {
+      var LF;
+      await UF.m.load();
+      const yF = {
+          name: FF.name,
           info: null,
-          colour: null !== (mk = kk.nameColour) && void 0 !== mk ? mk : "default",
-          ranks: kk.ranks,
+          colour: null !== (LF = FF.nameColour) && void 0 !== LF ? LF : "default",
+          ranks: FF.ranks,
           effects: [],
           health: null,
-          Jj: null,
+          sN: null,
           hideNameSeed: null,
-          player: !kk.isYou && void 0 === kk.relation
+          player: !FF.isYou && void 0 === FF.relation
         },
-        xk = document.createElement("canvas");
-      xk.getContext("2d", {
+        ZF = document.createElement("canvas");
+      ZF.getContext("2d", {
         willReadFrequently: !0
       });
-      const [Hk, Jk] = (0, hk.b)((0, hk.d)(Qk.e.Nametag, Gk), xk, !0);
-      return 0 === Hk || 0 === Jk ? null : {
-        src: xk.toDataURL("image/png"),
-        width: Hk,
-        height: Jk
+      const [pF, uF] = (0, VF.c)((0, VF.g)(EF.b.Nametag, yF), ZF, !0);
+      return 0 === pF || 0 === uF ? null : {
+        src: ZF.toDataURL("image/png"),
+        width: pF,
+        height: uF
       }
     }
   },
-  41444: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      holdPreviewsLow: () => ck.h,
-      openLiveFigure: () => Ik,
-      pageRenderBackend: () => qk.G,
-      rasterNametag: () => pk.rasterNametag,
-      yoursOnly: () => Ck
+  41584: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      holdPreviewsLow: () => UF.e,
+      openLiveFigure: () => fF,
+      pageRenderBackend: () => MF.N,
+      rasterNametag: () => QF.rasterNametag,
+      yoursOnly: () => wF
     });
-    var Qk = Gk(4504),
-      hk = Gk(39215),
-      ck = Gk(41450),
-      xk = Gk(41458),
-      Hk = Gk(5708),
-      Jk = Gk(6444);
-    var dk = Gk(41465),
-      Zk = Gk(41471);
-    const jk = 16,
-      Mk = 40;
-    let nk = null;
+    var EF = yF(4483),
+      VF = yF(39377),
+      UF = yF(41591),
+      ZF = yF(41593),
+      pF = yF(5673),
+      uF = yF(6440);
+    var HF = yF(41602),
+      NF = yF(41611);
+    const rF = 16,
+      AF = 40;
+    let CF = null;
 
-    function ek(kk, mk) {
+    function JF(FF, LF) {
       let {
-        canvas: Gk,
-        x: Qk,
-        width: hk
-      } = kk;
-      if (0 === hk || 0 === Gk.height) return null;
-      if (nk ??= document.createElement("canvas").getContext("2d", {
+        canvas: yF,
+        x: EF,
+        width: VF
+      } = FF;
+      if (0 === VF || 0 === yF.height) return null;
+      if (CF ??= document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
-        }), null === nk) return null;
-      const ck = nk.canvas;
-      ck.height = Math.min(Gk.height, mk), ck.width = Math.max(1, Math.round(hk * ck.height / Gk.height));
-      const xk = nk;
-      return xk.imageSmoothingQuality = "high", xk.drawImage(Gk, Qk, 0, hk, Gk.height, 0, 0, ck.width, ck.height), {
-        cols: ck.width,
-        rows: ck.height,
-        pixels: xk.getImageData(0, 0, ck.width, ck.height).data
+        }), null === CF) return null;
+      const UF = CF.canvas;
+      UF.height = Math.min(yF.height, LF), UF.width = Math.max(1, Math.round(VF * UF.height / yF.height));
+      const ZF = CF;
+      return ZF.imageSmoothingQuality = "high", ZF.drawImage(yF, EF, 0, VF, yF.height, 0, 0, UF.width, UF.height), {
+        cols: UF.width,
+        rows: UF.height,
+        pixels: ZF.getImageData(0, 0, UF.width, UF.height).data
       }
     }
-    var Xk = Gk(767),
-      Uk = Gk(4606);
-    const gk = 30,
-      lk = 1e4;
-    var pk = Gk(41484),
-      qk = Gk(41623);
-    const Ck = !1,
-      Rk = (Pk = {
-        joinedAt: ck.G,
-        playable: ck.I
+    var GF = yF(727),
+      eF = yF(4598);
+    const bF = 30,
+      vF = 1e4;
+    var QF = yF(41627),
+      MF = yF(41740);
+    const wF = !1,
+      aF = (RF = {
+        joinedAt: UF.x,
+        playable: UF.z
       }, {
         minGapMs: () => {
-          const kk = Pk.joinedAt();
-          return null !== kk && Lk() - kk >= 1500 && !Pk.playable() ? 1e3 : 250
+          const FF = RF.joinedAt();
+          return null !== FF && qF() - FF >= 1500 && !RF.playable() ? 1e3 : 250
         },
-        now: Lk = () => performance.now()
+        now: qF = () => performance.now()
       });
-    var Pk, Lk;
-    const ik = xk.c * Jk.f / Jk.b;
+    var RF, qF;
+    const gF = ZF.d * uF.d / uF.b;
 
-    function Ik(kk, mk, Gk, Jk) {
-      const nk = hk.g.openCharacter(kk, "player");
-      let pk = !1,
-        qk = !1,
-        Ck = null,
-        Pk = {
-          alpha: Qk.e.player.yaw,
-          beta: Qk.e.player.pitch
+    function fF(FF, LF, yF, uF) {
+      const CF = VF.g.openCharacter(FF, "player");
+      let QF = !1,
+        MF = !1,
+        wF = null,
+        RF = {
+          alpha: EF.c.player.yaw,
+          beta: EF.c.player.pitch
         };
-      let Lk = null,
-        Ik = null;
-      const Tk = async () => {
-        const kk = nk.dev.canvas(),
-          mk = await (Qk = () => kk.isConnected && function(kk) {
-            const mk = ek((0, dk.b)(kk), jk);
-            return null !== mk && (0, Zk.d)(mk.pixels)
-          }(kk), hk = ck.d, xk = () => !pk && nk.isReady(), Hk = Rk, new Promise((kk => {
-            let mk = Number.NEGATIVE_INFINITY;
-            const Gk = () => {
-              hk((() => {
+      let qF = null,
+        fF = null;
+      const tF = async () => {
+        const FF = CF.dev.canvas(),
+          LF = await (EF = () => FF.isConnected && function(FF) {
+            const LF = JF((0, HF.e)(FF), rF);
+            return null !== LF && (0, NF.c)(LF.pixels)
+          }(FF), VF = UF.b, ZF = () => !QF && CF.isReady(), pF = aF, new Promise((FF => {
+            let LF = Number.NEGATIVE_INFINITY;
+            const yF = () => {
+              VF((() => {
                 try {
-                  if (!xk()) return void kk(!1);
-                  const hk = Hk.now(),
-                    ck = "function" === typeof Hk.minGapMs ? Hk.minGapMs() : Hk.minGapMs;
-                  if (hk - mk >= ck && (mk = hk, Qk())) return void kk(!0);
-                  Gk()
-                } catch (hk) {
-                  console.warn("[loading-character] couldn't read a figure's frame", hk), kk(!1)
+                  if (!ZF()) return void FF(!1);
+                  const VF = pF.now(),
+                    UF = "function" === typeof pF.minGapMs ? pF.minGapMs() : pF.minGapMs;
+                  if (VF - LF >= UF && (LF = VF, EF())) return void FF(!0);
+                  yF()
+                } catch (VF) {
+                  console.warn("[loading-character] couldn't read a figure's frame", VF), FF(!1)
                 }
               }))
             };
-            Gk()
+            yF()
           })));
-        var Qk, hk, xk, Hk;
-        return !mk || pk || qk || (qk = !0, Gk(!0)), mk
+        var EF, VF, ZF, pF;
+        return !LF || QF || MF || (MF = !0, yF(!0)), LF
       };
-      return nk.ready.then((() => !pk && function(kk, mk, Gk) {
-        for (const xk of Xk.s) {
-          var Qk;
-          kk.setCosmetic(xk, null !== (Qk = mk.cosmetics[xk]) && void 0 !== Qk ? Qk : (0, Uk.c)(xk))
+      return CF.ready.then((() => !QF && function(FF, LF, yF) {
+        for (const ZF of GF.r) {
+          var EF;
+          FF.setCosmetic(ZF, null !== (EF = LF.cosmetics[ZF]) && void 0 !== EF ? EF : (0, eF.c)(ZF))
         }
-        const hk = Promise.all(Xk.s.map((mk => kk.untilDrawn(mk)))).then((() => !0)),
-          ck = new Promise((kk => {
+        const VF = Promise.all(GF.r.map((LF => FF.untilDrawn(LF)))).then((() => !0)),
+          UF = new Promise((FF => {
             setTimeout((() => {
-              Gk((() => {
-                kk(!1)
+              yF((() => {
+                FF(!1)
               }))
-            }), lk)
+            }), vF)
           }));
-        return Promise.race([hk, ck])
-      }(nk, mk, ck.d))).then((async kk => {
-        if (!pk && nk.isReady() && await Tk() && kk) return (0, dk.e)(nk.dev.canvas(), (() => !pk && nk.isReady()), Jk, gk)
-      })).catch((kk => {
-        console.warn("[loading-character] a figure couldn't draw", kk)
+        return Promise.race([VF, UF])
+      }(CF, LF, UF.b))).then((async FF => {
+        if (!QF && CF.isReady() && await tF() && FF) return (0, HF.h)(CF.dev.canvas(), (() => !QF && CF.isReady()), uF, bF)
+      })).catch((FF => {
+        console.warn("[loading-character] a figure couldn't draw", FF)
       })), {
-        resize: (kk, mk) => {
-          const Qk = (0, xk.g)(kk, mk, window.devicePixelRatio, void 0, ik),
-            hk = null !== Ck && (Ck[0] !== Qk[0] || Ck[1] !== Qk[1]);
-          Ck = Qk, nk.resize(kk, mk, ik), hk && qk && (qk = !1, Gk(!1), Tk())
+        resize: (FF, LF) => {
+          const EF = (0, ZF.g)(FF, LF, window.devicePixelRatio, void 0, gF),
+            VF = null !== wF && (wF[0] !== EF[0] || wF[1] !== EF[1]);
+          wF = EF, CF.resize(FF, LF, gF), VF && MF && (MF = !1, yF(!1), tF())
         },
-        turn: (kk, mk) => {
-          !pk && nk.isReady() && ((kk, mk) => {
-            Pk = (0, Hk.h)(Pk, kk, mk), nk.setOrbit({
-              yaw: Pk.alpha,
-              pitch: Pk.beta
+        turn: (FF, LF) => {
+          !QF && CF.isReady() && ((FF, LF) => {
+            RF = (0, pF.l)(RF, FF, LF), CF.setOrbit({
+              yaw: RF.alpha,
+              pitch: RF.beta
             })
-          })(kk, mk)
+          })(FF, LF)
         },
         readHitMask: () => {
-          var kk;
-          null === (kk = Ik) || void 0 === kk || kk();
-          const mk = kk => {
-            Ik = (0, ck.d)((() => {
-              Ik = null;
-              const Gk = nk.dev.canvas(),
-                Qk = !pk && nk.isReady() && Gk.isConnected ? function(kk) {
-                  const mk = ek({
-                    canvas: kk,
+          var FF;
+          null === (FF = fF) || void 0 === FF || FF();
+          const LF = FF => {
+            fF = (0, UF.b)((() => {
+              fF = null;
+              const yF = CF.dev.canvas(),
+                EF = !QF && CF.isReady() && yF.isConnected ? function(FF) {
+                  const LF = JF({
+                    canvas: FF,
                     x: 0,
-                    width: kk.width
-                  }, Mk);
-                  if (null === mk || !(0, Zk.d)(mk.pixels)) return null;
-                  const Gk = new Uint8Array(mk.cols * mk.rows);
-                  for (let Qk = 0; Qk < Gk.length; Qk++) Gk[Qk] = 0 !== mk.pixels[4 * Qk + 3] ? 1 : 0;
+                    width: FF.width
+                  }, AF);
+                  if (null === LF || !(0, NF.c)(LF.pixels)) return null;
+                  const yF = new Uint8Array(LF.cols * LF.rows);
+                  for (let EF = 0; EF < yF.length; EF++) yF[EF] = 0 !== LF.pixels[4 * EF + 3] ? 1 : 0;
                   return {
-                    cols: mk.cols,
-                    rows: mk.rows,
-                    drawn: Gk
+                    cols: LF.cols,
+                    rows: LF.rows,
+                    drawn: yF
                   }
-                }(Gk) : null;
-              null !== Qk ? Lk = Qk : kk > 1 && !pk && mk(kk - 1)
+                }(yF) : null;
+              null !== EF ? qF = EF : FF > 1 && !QF && LF(FF - 1)
             }))
           };
-          mk(gk)
+          LF(bF)
         },
-        hitMask: () => Lk,
+        hitMask: () => qF,
         close: () => {
-          var kk;
-          pk = !0, null === (kk = Ik) || void 0 === kk || kk(), nk.close()
+          var FF;
+          QF = !0, null === (FF = fF) || void 0 === FF || FF(), CF.close()
         }
       }
     }
   },
-  41458: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Qk,
-      g: () => ck
+  41593: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => EF,
+      g: () => UF
     });
-    const Qk = 4e5,
-      hk = 2;
+    const EF = 4e5,
+      VF = 2;
 
-    function ck(kk, mk, Gk) {
-      let [ck, xk] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [kk, mk], Hk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Qk, Jk = Math.min(Number.isFinite(Gk) && Gk > 0 ? Gk : 1, hk);
-      const dk = Math.max(0, ck, kk) * Math.max(0, xk, mk) * Jk * Jk;
-      return dk > Hk && (Jk *= Math.sqrt(Hk / dk)), [Math.max(1, Math.floor(Math.max(0, kk) * Jk)), Math.max(1, Math.floor(Math.max(0, mk) * Jk))]
+    function UF(FF, LF, yF) {
+      let [UF, ZF] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [FF, LF], pF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : EF, uF = Math.min(Number.isFinite(yF) && yF > 0 ? yF : 1, VF);
+      const HF = Math.max(0, UF, FF) * Math.max(0, ZF, LF) * uF * uF;
+      return HF > pF && (uF *= Math.sqrt(pF / HF)), [Math.max(1, Math.floor(Math.max(0, FF) * uF)), Math.max(1, Math.floor(Math.max(0, LF) * uF))]
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

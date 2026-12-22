@@ -1,139 +1,139 @@
 export const id = 41;
 export const ids = [41];
 export const modules = {
-  10446: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      BaseExtension: () => GG,
-      BaseInstrumentation: () => QG,
-      BaseTransport: () => sh,
-      CSPInstrumentation: () => ih,
-      ConsoleInstrumentation: () => aG,
-      ConsoleTransport: () => hc,
-      EVENT_CLICK: () => qm,
-      EVENT_NAVIGATION: () => Cm,
-      EVENT_ROUTE_CHANGE: () => Im,
-      EVENT_SESSION_EXTEND: () => Lm,
-      EVENT_SESSION_RESUME: () => Pm,
-      EVENT_SESSION_START: () => Rm,
-      EVENT_VIEW_CHANGED: () => om,
-      ErrorsInstrumentation: () => EG,
-      FetchTransport: () => oc,
-      InternalLoggerLevel: () => zm,
-      LogLevel: () => CG,
-      MAX_SESSION_PERSISTENCE_TIME: () => Jk,
-      NavigationInstrumentation: () => Bh,
-      Observable: () => qG,
-      PerformanceInstrumentation: () => yQ,
-      PersistentSessionsManager: () => Km,
-      SESSION_EXPIRATION_TIME: () => ck,
-      SESSION_INACTIVITY_TIME: () => xk,
-      STORAGE_KEY: () => hk,
-      SessionInstrumentation: () => cG,
-      TransportItemType: () => kc,
-      UserActionInstrumentation: () => Lh,
-      UserActionState: () => Uh,
-      VERSION: () => hG,
-      ViewInstrumentation: () => OG,
-      VolatileSessionsManager: () => bm,
-      WebVitalsInstrumentation: () => wQ,
-      allLogLevels: () => RG,
-      browserMeta: () => yh,
-      buildStackFrame: () => xG,
-      captureMetas: () => Oc,
-      createInternalLogger: () => Ic,
-      createPromiseBuffer: () => ec,
-      createSession: () => fh,
-      deepEqual: () => pm,
-      defaultEventDomain: () => Qk,
-      defaultExceptionType: () => IG,
-      defaultGlobalObjectKey: () => Tc,
-      defaultInternalLoggerLevel: () => ym,
-      defaultLogLevel: () => oG,
-      faro: () => Xk,
-      genShortID: () => lm,
-      getCurrentTimestamp: () => Xm,
-      getDataFromSafariExtensions: () => eG,
-      getIgnoreUrls: () => yk,
-      getInternalFaroFromGlobalObject: () => Mk,
-      getStackFramesFromError: () => UG,
-      getTransportBody: () => Qc,
-      getUrlFromResource: () => fk,
-      getWebInstrumentations: () => Nh,
-      globalObject: () => Zk,
-      initializeFaro: () => sc,
-      internalGlobalObjectKey: () => jk,
-      isArray: () => Sk,
-      isBoolean: () => ik,
-      isDomError: () => bk,
-      isDomException: () => tk,
-      isElement: () => Nk,
-      isElementDefined: () => Bk,
-      isEmpty: () => Ak,
-      isError: () => Ok,
-      isErrorDefined: () => Yk,
-      isErrorEvent: () => Kk,
-      isEvent: () => Ek,
-      isEventDefined: () => wk,
-      isFunction: () => vk,
-      isInstanceOf: () => pk,
-      isInt: () => Lk,
-      isInternalFaroOnGlobalObject: () => ek,
-      isMap: () => Vk,
-      isMapDefined: () => Wk,
-      isNull: () => Ck,
-      isNumber: () => Pk,
-      isObject: () => Tk,
-      isPrimitive: () => ak,
-      isRegExp: () => uk,
-      isString: () => Rk,
-      isSymbol: () => Ik,
-      isSyntheticEvent: () => zk,
-      isThenable: () => Dk,
-      isToString: () => lk,
-      isTypeof: () => gk,
-      isUndefined: () => qk,
-      makeCoreConfig: () => uc,
-      noop: () => Vm,
-      osMeta: () => Fh,
-      parseStacktrace: () => gG,
-      sdkMeta: () => rh,
-      setInternalFaroOnGlobalObject: () => nk,
-      transportItemTypeToBodyKey: () => mc,
-      unknownString: () => YG,
-      userActionDataAttribute: () => FQ,
-      userActionTimeoutDataAttribute: () => fQ
+  10403: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      BaseExtension: () => Fy,
+      BaseInstrumentation: () => Ly,
+      BaseTransport: () => TV,
+      CSPInstrumentation: () => qV,
+      ConsoleInstrumentation: () => ny,
+      ConsoleTransport: () => yU,
+      EVENT_CLICK: () => QL,
+      EVENT_NAVIGATION: () => ML,
+      EVENT_ROUTE_CHANGE: () => fL,
+      EVENT_SESSION_EXTEND: () => qL,
+      EVENT_SESSION_RESUME: () => RL,
+      EVENT_SESSION_START: () => aL,
+      EVENT_VIEW_CHANGED: () => wL,
+      ErrorsInstrumentation: () => Dy,
+      FetchTransport: () => MU,
+      InternalLoggerLevel: () => SL,
+      LogLevel: () => Qy,
+      MAX_SESSION_PERSISTENCE_TIME: () => uF,
+      NavigationInstrumentation: () => zV,
+      Observable: () => vy,
+      PerformanceInstrumentation: () => OE,
+      PersistentSessionsManager: () => cL,
+      SESSION_EXPIRATION_TIME: () => UF,
+      SESSION_INACTIVITY_TIME: () => ZF,
+      STORAGE_KEY: () => VF,
+      SessionInstrumentation: () => Ey,
+      TransportItemType: () => iV,
+      UserActionInstrumentation: () => RV,
+      UserActionState: () => JV,
+      VERSION: () => yy,
+      ViewInstrumentation: () => Ky,
+      VolatileSessionsManager: () => mL,
+      WebVitalsInstrumentation: () => IE,
+      allLogLevels: () => wy,
+      browserMeta: () => OV,
+      buildStackFrame: () => Vy,
+      captureMetas: () => KU,
+      createInternalLogger: () => gU,
+      createPromiseBuffer: () => AU,
+      createSession: () => YV,
+      deepEqual: () => vL,
+      defaultEventDomain: () => EF,
+      defaultExceptionType: () => gy,
+      defaultGlobalObjectKey: () => fU,
+      defaultInternalLoggerLevel: () => OL,
+      defaultLogLevel: () => My,
+      faro: () => GF,
+      genShortID: () => bL,
+      getCurrentTimestamp: () => JL,
+      getDataFromSafariExtensions: () => Ay,
+      getIgnoreUrls: () => jF,
+      getInternalFaroFromGlobalObject: () => AF,
+      getStackFramesFromError: () => Jy,
+      getTransportBody: () => LU,
+      getUrlFromResource: () => xF,
+      getWebInstrumentations: () => BV,
+      globalObject: () => NF,
+      initializeFaro: () => TU,
+      internalGlobalObjectKey: () => rF,
+      isArray: () => kF,
+      isBoolean: () => gF,
+      isDomError: () => hF,
+      isDomException: () => zF,
+      isElement: () => oF,
+      isElementDefined: () => BF,
+      isEmpty: () => OF,
+      isError: () => cF,
+      isErrorDefined: () => KF,
+      isErrorEvent: () => mF,
+      isEvent: () => WF,
+      isEventDefined: () => DF,
+      isFunction: () => XF,
+      isInstanceOf: () => QF,
+      isInt: () => qF,
+      isInternalFaroOnGlobalObject: () => JF,
+      isMap: () => SF,
+      isMapDefined: () => sF,
+      isNull: () => wF,
+      isNumber: () => RF,
+      isObject: () => tF,
+      isPrimitive: () => IF,
+      isRegExp: () => PF,
+      isString: () => aF,
+      isSymbol: () => fF,
+      isSyntheticEvent: () => lF,
+      isThenable: () => nF,
+      isToString: () => vF,
+      isTypeof: () => bF,
+      isUndefined: () => MF,
+      makeCoreConfig: () => kU,
+      noop: () => sL,
+      osMeta: () => jV,
+      parseStacktrace: () => Gy,
+      sdkMeta: () => xV,
+      setInternalFaroOnGlobalObject: () => CF,
+      transportItemTypeToBodyKey: () => dV,
+      unknownString: () => Wy,
+      userActionDataAttribute: () => jE,
+      userActionTimeoutDataAttribute: () => YE
     });
-    const Qk = "browser",
-      hk = "com.grafana.faro.session",
-      ck = 144e5,
-      xk = 9e5,
-      Hk = 1e3,
-      Jk = xk,
-      dk = {
+    const EF = "browser",
+      VF = "com.grafana.faro.session",
+      UF = 144e5,
+      ZF = 9e5,
+      pF = 1e3,
+      uF = ZF,
+      HF = {
         enabled: !0,
         persistent: !1,
-        maxSessionPersistenceTime: Jk
+        maxSessionPersistenceTime: uF
       };
-    const Zk = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof Gk.g ? Gk.g : "undefined" !== typeof self ? self : void 0;
-    const jk = "_faroInternal";
+    const NF = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof yF.g ? yF.g : "undefined" !== typeof self ? self : void 0;
+    const rF = "_faroInternal";
 
-    function Mk() {
-      return Zk[jk]
+    function AF() {
+      return NF[rF]
     }
 
-    function nk(kk) {
-      kk.config.isolate ? kk.internalLogger.debug("Skipping registering internal Faro instance on global object") : (kk.internalLogger.debug("Registering internal Faro instance on global object"), Object.defineProperty(Zk, jk, {
+    function CF(FF) {
+      FF.config.isolate ? FF.internalLogger.debug("Skipping registering internal Faro instance on global object") : (FF.internalLogger.debug("Registering internal Faro instance on global object"), Object.defineProperty(NF, rF, {
         configurable: !1,
         enumerable: !1,
         writable: !1,
-        value: kk
+        value: FF
       }))
     }
 
-    function ek() {
-      return jk in Zk
+    function JF() {
+      return rF in NF
     }
-    let Xk = {
+    let GF = {
       api: {
         pushLog: () => {},
         pushError: () => {},
@@ -160,592 +160,592 @@ export const modules = {
       }
     };
 
-    function Uk(kk, mk, Gk, Qk, hk, ck, xk) {
-      return mk.debug("Initializing Faro"), Xk = {
-          api: ck,
-          config: Gk,
-          instrumentations: xk,
-          internalLogger: mk,
-          metas: Qk,
-          pause: hk.pause,
-          transports: hk,
-          unpatchedConsole: kk,
-          unpause: hk.unpause
-        }, nk(Xk),
-        function(kk) {
-          if (kk.config.preventGlobalExposure) kk.internalLogger.debug("Skipping registering public Faro instance in the global scope");
+    function eF(FF, LF, yF, EF, VF, UF, ZF) {
+      return LF.debug("Initializing Faro"), GF = {
+          api: UF,
+          config: yF,
+          instrumentations: ZF,
+          internalLogger: LF,
+          metas: EF,
+          pause: VF.pause,
+          transports: VF,
+          unpatchedConsole: FF,
+          unpause: VF.unpause
+        }, CF(GF),
+        function(FF) {
+          if (FF.config.preventGlobalExposure) FF.internalLogger.debug("Skipping registering public Faro instance in the global scope");
           else {
-            if (kk.internalLogger.debug(`Registering public faro reference in the global scope using "${kk.config.globalObjectKey}" key`), kk.config.globalObjectKey in Zk) return void kk.internalLogger.warn(`Skipping global registration due to key "${kk.config.globalObjectKey}" being used already. Please set "globalObjectKey" to something else or set "preventGlobalExposure" to "true"`);
-            Object.defineProperty(Zk, kk.config.globalObjectKey, {
+            if (FF.internalLogger.debug(`Registering public faro reference in the global scope using "${FF.config.globalObjectKey}" key`), FF.config.globalObjectKey in NF) return void FF.internalLogger.warn(`Skipping global registration due to key "${FF.config.globalObjectKey}" being used already. Please set "globalObjectKey" to something else or set "preventGlobalExposure" to "true"`);
+            Object.defineProperty(NF, FF.config.globalObjectKey, {
               configurable: !1,
               writable: !1,
-              value: kk
+              value: FF
             })
           }
-        }(Xk), Xk
+        }(GF), GF
     }
 
-    function gk(kk, mk) {
-      return typeof kk === mk
+    function bF(FF, LF) {
+      return typeof FF === LF
     }
 
-    function lk(kk, mk) {
-      return Object.prototype.toString.call(kk) === `[object ${mk}]`
+    function vF(FF, LF) {
+      return Object.prototype.toString.call(FF) === `[object ${LF}]`
     }
 
-    function pk(kk, mk) {
+    function QF(FF, LF) {
       try {
-        return kk instanceof mk
-      } catch (Gk) {
+        return FF instanceof LF
+      } catch (yF) {
         return !1
       }
     }
-    const qk = kk => gk(kk, "undefined"),
-      Ck = kk => gk(kk, "null"),
-      Rk = kk => gk(kk, "string"),
-      Pk = kk => gk(kk, "number") && !isNaN(kk) || gk(kk, "bigint"),
-      Lk = kk => Pk(kk) && Number.isInteger(kk),
-      ik = kk => gk(kk, "boolean"),
-      Ik = kk => gk(kk, "symbol"),
-      Tk = kk => !Ck(kk) && gk(kk, "object"),
-      vk = kk => gk(kk, "function"),
-      Sk = kk => lk(kk, "Array"),
-      uk = kk => lk(kk, "RegExp"),
-      Dk = kk => vk(null === kk || void 0 === kk ? void 0 : kk.then),
-      ak = kk => !Tk(kk) && !vk(kk),
-      wk = "undefined" !== typeof Event,
-      Ek = kk => wk && pk(kk, Event),
-      Yk = "undefined" !== typeof Error,
-      Ok = kk => Yk && pk(kk, Error),
-      Kk = kk => lk(kk, "ErrorEvent"),
-      bk = kk => lk(kk, "DOMError"),
-      tk = kk => lk(kk, "DOMException"),
-      Bk = "undefined" !== typeof Element,
-      Nk = kk => Bk && pk(kk, Element),
-      Wk = "undefined" !== typeof Map,
-      Vk = kk => Wk && pk(kk, Map),
-      zk = kk => Tk(kk) && "nativeEvent" in kk && "preventDefault" in kk && "stopPropagation" in kk;
+    const MF = FF => bF(FF, "undefined"),
+      wF = FF => bF(FF, "null"),
+      aF = FF => bF(FF, "string"),
+      RF = FF => bF(FF, "number") && !isNaN(FF) || bF(FF, "bigint"),
+      qF = FF => RF(FF) && Number.isInteger(FF),
+      gF = FF => bF(FF, "boolean"),
+      fF = FF => bF(FF, "symbol"),
+      tF = FF => !wF(FF) && bF(FF, "object"),
+      XF = FF => bF(FF, "function"),
+      kF = FF => vF(FF, "Array"),
+      PF = FF => vF(FF, "RegExp"),
+      nF = FF => XF(null === FF || void 0 === FF ? void 0 : FF.then),
+      IF = FF => !tF(FF) && !XF(FF),
+      DF = "undefined" !== typeof Event,
+      WF = FF => DF && QF(FF, Event),
+      KF = "undefined" !== typeof Error,
+      cF = FF => KF && QF(FF, Error),
+      mF = FF => vF(FF, "ErrorEvent"),
+      hF = FF => vF(FF, "DOMError"),
+      zF = FF => vF(FF, "DOMException"),
+      BF = "undefined" !== typeof Element,
+      oF = FF => BF && QF(FF, Element),
+      sF = "undefined" !== typeof Map,
+      SF = FF => sF && QF(FF, Map),
+      lF = FF => tF(FF) && "nativeEvent" in FF && "preventDefault" in FF && "stopPropagation" in FF;
 
-    function Ak(kk) {
-      return null == kk || (Sk(kk) || Rk(kk) ? 0 === kk.length : !!Tk(kk) && 0 === Object.keys(kk).length)
+    function OF(FF) {
+      return null == FF || (kF(FF) || aF(FF) ? 0 === FF.length : !!tF(FF) && 0 === Object.keys(FF).length)
     }
 
-    function yk() {
-      return Xk.transports.transports.flatMap((kk => kk.getIgnoreUrls()))
+    function jF() {
+      return GF.transports.transports.flatMap((FF => FF.getIgnoreUrls()))
     }
 
-    function Fk() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-      return yk().some((mk => kk && null != kk.match(mk)))
+    function YF() {
+      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+      return jF().some((LF => FF && null != FF.match(LF)))
     }
 
-    function fk(kk) {
-      return Rk(kk) ? kk : kk instanceof URL ? kk.href : !Ak(kk) && vk(null === kk || void 0 === kk ? void 0 : kk.toString) ? kk.toString() : void 0
+    function xF(FF) {
+      return aF(FF) ? FF : FF instanceof URL ? FF.href : !OF(FF) && XF(null === FF || void 0 === FF ? void 0 : FF.toString) ? FF.toString() : void 0
     }
-    const rk = "sessionStorage",
-      sk = "localStorage";
+    const TF = "sessionStorage",
+      iF = "localStorage";
 
-    function km(kk) {
+    function dF(FF) {
       try {
-        let mk;
-        mk = window[kk];
-        const Gk = "__faro_storage_test__";
-        return mk.setItem(Gk, Gk), mk.removeItem(Gk), !0
-      } catch (Gk) {
-        var mk;
-        return null === (mk = Xk.internalLogger) || void 0 === mk || mk.info(`Web storage of type ${kk} is not available. Reason: ${Gk}`), !1
+        let LF;
+        LF = window[FF];
+        const yF = "__faro_storage_test__";
+        return LF.setItem(yF, yF), LF.removeItem(yF), !0
+      } catch (yF) {
+        var LF;
+        return null === (LF = GF.internalLogger) || void 0 === LF || LF.info(`Web storage of type ${FF} is not available. Reason: ${yF}`), !1
       }
     }
 
-    function mm(kk, mk) {
-      return xm(mk) ? window[mk].getItem(kk) : null
+    function FL(FF, LF) {
+      return UL(LF) ? window[LF].getItem(FF) : null
     }
 
-    function Gm(kk, mk, Gk) {
-      if (xm(Gk)) try {
-        window[Gk].setItem(kk, mk)
-      } catch (Qk) {}
+    function LL(FF, LF, yF) {
+      if (UL(yF)) try {
+        window[yF].setItem(FF, LF)
+      } catch (EF) {}
     }
 
-    function Qm(kk, mk) {
-      xm(mk) && window[mk].removeItem(kk)
+    function yL(FF, LF) {
+      UL(LF) && window[LF].removeItem(FF)
     }
-    const hm = km(sk),
-      cm = km(rk);
+    const EL = dF(iF),
+      VL = dF(TF);
 
-    function xm(kk) {
-      return kk === sk ? hm : kk === rk && cm
-    }
-
-    function Hm(kk) {
-      return Hm = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(kk) {
-        return typeof kk
-      } : function(kk) {
-        return kk && "function" == typeof Symbol && kk.constructor === Symbol && kk !== Symbol.prototype ? "symbol" : typeof kk
-      }, Hm(kk)
+    function UL(FF) {
+      return FF === iF ? EL : FF === TF && VL
     }
 
-    function Jm(kk) {
-      var mk = function(kk, mk) {
-        if ("object" != Hm(kk) || !kk) return kk;
-        var Gk = kk[Symbol.toPrimitive];
-        if (void 0 !== Gk) {
-          var Qk = Gk.call(kk, mk || "default");
-          if ("object" != Hm(Qk)) return Qk;
+    function ZL(FF) {
+      return ZL = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(FF) {
+        return typeof FF
+      } : function(FF) {
+        return FF && "function" == typeof Symbol && FF.constructor === Symbol && FF !== Symbol.prototype ? "symbol" : typeof FF
+      }, ZL(FF)
+    }
+
+    function pL(FF) {
+      var LF = function(FF, LF) {
+        if ("object" != ZL(FF) || !FF) return FF;
+        var yF = FF[Symbol.toPrimitive];
+        if (void 0 !== yF) {
+          var EF = yF.call(FF, LF || "default");
+          if ("object" != ZL(EF)) return EF;
           throw new TypeError("@@toPrimitive must return a primitive value.")
         }
-        return ("string" === mk ? String : Number)(kk)
-      }(kk, "string");
-      return "symbol" == Hm(mk) ? mk : mk + ""
+        return ("string" === LF ? String : Number)(FF)
+      }(FF, "string");
+      return "symbol" == ZL(LF) ? LF : LF + ""
     }
 
-    function dm(kk, mk, Gk) {
-      return (mk = Jm(mk)) in kk ? Object.defineProperty(kk, mk, {
-        value: Gk,
+    function uL(FF, LF, yF) {
+      return (LF = pL(LF)) in FF ? Object.defineProperty(FF, LF, {
+        value: yF,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : kk[mk] = Gk, kk
+      }) : FF[LF] = yF, FF
     }
 
-    function Zm(kk, mk) {
-      var Gk = Object.keys(kk);
+    function HL(FF, LF) {
+      var yF = Object.keys(FF);
       if (Object.getOwnPropertySymbols) {
-        var Qk = Object.getOwnPropertySymbols(kk);
-        mk && (Qk = Qk.filter((function(mk) {
-          return Object.getOwnPropertyDescriptor(kk, mk).enumerable
-        }))), Gk.push.apply(Gk, Qk)
+        var EF = Object.getOwnPropertySymbols(FF);
+        LF && (EF = EF.filter((function(LF) {
+          return Object.getOwnPropertyDescriptor(FF, LF).enumerable
+        }))), yF.push.apply(yF, EF)
       }
-      return Gk
+      return yF
     }
 
-    function jm(kk) {
-      for (var mk = 1; mk < arguments.length; mk++) {
-        var Gk = null != arguments[mk] ? arguments[mk] : {};
-        mk % 2 ? Zm(Object(Gk), !0).forEach((function(mk) {
-          dm(kk, mk, Gk[mk])
-        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(kk, Object.getOwnPropertyDescriptors(Gk)) : Zm(Object(Gk)).forEach((function(mk) {
-          Object.defineProperty(kk, mk, Object.getOwnPropertyDescriptor(Gk, mk))
+    function NL(FF) {
+      for (var LF = 1; LF < arguments.length; LF++) {
+        var yF = null != arguments[LF] ? arguments[LF] : {};
+        LF % 2 ? HL(Object(yF), !0).forEach((function(LF) {
+          uL(FF, LF, yF[LF])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(FF, Object.getOwnPropertyDescriptors(yF)) : HL(Object(yF)).forEach((function(LF) {
+          Object.defineProperty(FF, LF, Object.getOwnPropertyDescriptor(yF, LF))
         }))
       }
-      return kk
+      return FF
     }
 
-    function Mm() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Xk;
-      var mk, Gk, Qk;
-      const hk = kk.config.sessionTracking,
-        ck = null !== (mk = null !== (Gk = null === hk || void 0 === hk || null === (Qk = hk.sampler) || void 0 === Qk ? void 0 : Qk.call(hk, {
-          metas: kk.metas.value
-        })) && void 0 !== Gk ? Gk : null === hk || void 0 === hk ? void 0 : hk.samplingRate) && void 0 !== mk ? mk : 1,
-        xk = "number" === typeof ck ? function(kk) {
-          return Math.min(1, Math.max(0, kk))
-        }(ck) : 0;
-      if (!(xk > 0)) return !1;
-      if (1 === xk) return !0;
+    function rL() {
+      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GF;
+      var LF, yF, EF;
+      const VF = FF.config.sessionTracking,
+        UF = null !== (LF = null !== (yF = null === VF || void 0 === VF || null === (EF = VF.sampler) || void 0 === EF ? void 0 : EF.call(VF, {
+          metas: FF.metas.value
+        })) && void 0 !== yF ? yF : null === VF || void 0 === VF ? void 0 : VF.samplingRate) && void 0 !== LF ? LF : 1,
+        ZF = "number" === typeof UF ? function(FF) {
+          return Math.min(1, Math.max(0, FF))
+        }(UF) : 0;
+      if (!(ZF > 0)) return !1;
+      if (1 === ZF) return !0;
       try {
-        const kk = "undefined" !== typeof window ? window.crypto : void 0;
-        if ("function" === typeof(null === kk || void 0 === kk ? void 0 : kk.getRandomValues)) {
-          const mk = new Uint32Array(1);
-          return kk.getRandomValues(mk), mk[0] / Math.pow(2, 32) < xk
+        const FF = "undefined" !== typeof window ? window.crypto : void 0;
+        if ("function" === typeof(null === FF || void 0 === FF ? void 0 : FF.getRandomValues)) {
+          const LF = new Uint32Array(1);
+          return FF.getRandomValues(LF), LF[0] / Math.pow(2, 32) < ZF
         }
-      } catch (Hk) {}
-      return Math.random() < xk
+      } catch (pF) {}
+      return Math.random() < ZF
     }
 
-    function nm() {
+    function AL() {
       return Date.now()
     }
 
-    function em() {
+    function CL() {
       return "undefined" !== typeof performance && "function" === typeof performance.now ? performance.now() : Date.now()
     }
 
-    function Xm() {
+    function JL() {
       return (new Date).toISOString()
     }
 
-    function Um(kk) {
-      return new Date(kk).toISOString()
+    function GL(FF) {
+      return new Date(FF).toISOString()
     }
-    const gm = "abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ0123456789";
+    const eL = "abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ0123456789";
 
-    function lm() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 10;
-      const mk = new Uint32Array(kk),
-        Gk = "undefined" !== typeof globalThis ? globalThis.crypto : void 0;
-      if (null === Gk || void 0 === Gk ? void 0 : Gk.getRandomValues) Gk.getRandomValues(mk);
+    function bL() {
+      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 10;
+      const LF = new Uint32Array(FF),
+        yF = "undefined" !== typeof globalThis ? globalThis.crypto : void 0;
+      if (null === yF || void 0 === yF ? void 0 : yF.getRandomValues) yF.getRandomValues(LF);
       else
-        for (let hk = 0; hk < kk; hk++) mk[hk] = Math.floor(4294967296 * Math.random());
-      let Qk = "";
-      for (let hk = 0; hk < kk; hk++) Qk += gm[mk[hk] % 59];
-      return Qk
+        for (let VF = 0; VF < FF; VF++) LF[VF] = Math.floor(4294967296 * Math.random());
+      let EF = "";
+      for (let VF = 0; VF < FF; VF++) EF += eL[LF[VF] % 59];
+      return EF
     }
 
-    function pm(kk, mk) {
-      if (kk === mk) return !0;
-      if (gk(kk, "number") && isNaN(kk)) return gk(mk, "number") && isNaN(mk);
-      const Gk = Sk(kk),
-        Qk = Sk(mk);
-      if (Gk !== Qk) return !1;
-      if (Gk && Qk) {
-        const Gk = kk.length;
-        if (Gk !== mk.length) return !1;
-        for (let Qk = Gk; 0 !== Qk--;)
-          if (!pm(kk[Qk], mk[Qk])) return !1;
+    function vL(FF, LF) {
+      if (FF === LF) return !0;
+      if (bF(FF, "number") && isNaN(FF)) return bF(LF, "number") && isNaN(LF);
+      const yF = kF(FF),
+        EF = kF(LF);
+      if (yF !== EF) return !1;
+      if (yF && EF) {
+        const yF = FF.length;
+        if (yF !== LF.length) return !1;
+        for (let EF = yF; 0 !== EF--;)
+          if (!vL(FF[EF], LF[EF])) return !1;
         return !0
       }
-      const hk = Tk(kk),
-        ck = Tk(mk);
-      if (hk !== ck) return !1;
-      if (kk && mk && hk && ck) {
-        const Gk = Object.keys(kk),
-          Qk = Object.keys(mk);
-        if (Gk.length !== Qk.length) return !1;
-        for (let kk of Gk)
-          if (!Qk.includes(kk)) return !1;
-        for (let hk of Gk)
-          if (!pm(kk[hk], mk[hk])) return !1;
+      const VF = tF(FF),
+        UF = tF(LF);
+      if (VF !== UF) return !1;
+      if (FF && LF && VF && UF) {
+        const yF = Object.keys(FF),
+          EF = Object.keys(LF);
+        if (yF.length !== EF.length) return !1;
+        for (let FF of yF)
+          if (!EF.includes(FF)) return !1;
+        for (let VF of yF)
+          if (!vL(FF[VF], LF[VF])) return !1;
         return !0
       }
       return !1
     }
-    const qm = "click",
-      Cm = "navigation",
-      om = "view_changed",
-      Rm = "session_start",
-      Pm = "session_resume",
-      Lm = "session_extend",
-      im = "service_name_override",
-      Im = "route_change";
+    const QL = "click",
+      ML = "navigation",
+      wL = "view_changed",
+      aL = "session_start",
+      RL = "session_resume",
+      qL = "session_extend",
+      gL = "service_name_override",
+      fL = "route_change";
 
-    function Tm() {
+    function tL() {
       let {
-        sessionId: kk,
-        started: mk,
-        lastActivity: Gk,
-        isSampled: Qk = !0
-      } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}, hk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xk;
-      var ck;
-      const xk = nm(),
-        Hk = null === (ck = hk.config) || void 0 === ck || null === (ck = ck.sessionTracking) || void 0 === ck ? void 0 : ck.generateSessionId;
-      return null == kk && (kk = "function" === typeof Hk ? Hk() : lm()), {
-        sessionId: kk,
-        lastActivity: null !== Gk && void 0 !== Gk ? Gk : xk,
-        started: null !== mk && void 0 !== mk ? mk : xk,
-        isSampled: Qk
+        sessionId: FF,
+        started: LF,
+        lastActivity: yF,
+        isSampled: EF = !0
+      } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}, VF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : GF;
+      var UF;
+      const ZF = AL(),
+        pF = null === (UF = VF.config) || void 0 === UF || null === (UF = UF.sessionTracking) || void 0 === UF ? void 0 : UF.generateSessionId;
+      return null == FF && (FF = "function" === typeof pF ? pF() : bL()), {
+        sessionId: FF,
+        lastActivity: null !== yF && void 0 !== yF ? yF : ZF,
+        started: null !== LF && void 0 !== LF ? LF : ZF,
+        isSampled: EF
       }
     }
 
-    function Sm(kk) {
-      if (null == kk) return !1;
-      const mk = nm();
-      return mk - kk.started < 144e5 && mk - kk.lastActivity < xk
+    function XL(FF) {
+      if (null == FF) return !1;
+      const LF = AL();
+      return LF - FF.started < 144e5 && LF - FF.lastActivity < ZF
     }
 
-    function um(kk) {
+    function kL(FF) {
       let {
-        fetchUserSession: mk,
-        storeUserSession: Gk,
-        adoptSession: Qk,
-        updateInterval: hk = 0
-      } = kk, Hk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xk, Jk = 0;
+        fetchUserSession: LF,
+        storeUserSession: yF,
+        adoptSession: EF,
+        updateInterval: VF = 0
+      } = FF, pF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : GF, uF = 0;
       return function() {
         let {
-          forceSessionExtend: kk = !1,
-          refreshActivity: dk = !0
+          forceSessionExtend: FF = !1,
+          refreshActivity: HF = !0
         } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        var Zk, jk;
-        if (!mk || !Gk) return;
-        const Mk = nm();
-        if (!kk && Mk < Jk && Jk - Mk <= hk) return;
-        const nk = Hk.config.sessionTracking,
-          ek = null === nk || void 0 === nk ? void 0 : nk.persistent;
-        if (ek && !hm || !ek && !cm) return;
-        const Xk = mk();
-        if (Jk = Math.min(Mk + hk, (null !== (Zk = null === Xk || void 0 === Xk ? void 0 : Xk.started) && void 0 !== Zk ? Zk : Mk) + ck, (null !== (jk = null === Xk || void 0 === Xk ? void 0 : Xk.lastActivity) && void 0 !== jk ? jk : Mk) + xk), !1 === kk && Sm(Xk)) {
-          var Uk;
-          dk && Gk(jm(jm({}, Xk), {}, {
-            lastActivity: Mk
+        var NF, rF;
+        if (!LF || !yF) return;
+        const AF = AL();
+        if (!FF && AF < uF && uF - AF <= VF) return;
+        const CF = pF.config.sessionTracking,
+          JF = null === CF || void 0 === CF ? void 0 : CF.persistent;
+        if (JF && !EL || !JF && !VL) return;
+        const GF = LF();
+        if (uF = Math.min(AF + VF, (null !== (NF = null === GF || void 0 === GF ? void 0 : GF.started) && void 0 !== NF ? NF : AF) + UF, (null !== (rF = null === GF || void 0 === GF ? void 0 : GF.lastActivity) && void 0 !== rF ? rF : AF) + ZF), !1 === FF && XL(GF)) {
+          var eF;
+          HF && yF(NL(NL({}, GF), {}, {
+            lastActivity: AF
           }));
-          const kk = null === (Uk = Hk.metas.value.session) || void 0 === Uk ? void 0 : Uk.id;
-          null != Qk && null != Xk.sessionMeta && Xk.sessionId !== kk && Qk(Xk.sessionMeta)
+          const FF = null === (eF = pF.metas.value.session) || void 0 === eF ? void 0 : eF.id;
+          null != EF && null != GF.sessionMeta && GF.sessionId !== FF && EF(GF.sessionMeta)
         } else {
-          var gk, lk, pk;
-          let kk = am(Tm({
-            isSampled: Mm(Hk)
-          }, Hk), Xk, Hk);
-          Jk = Mk + hk, Gk(kk), null === (gk = Hk.api) || void 0 === gk || gk.setSession(kk.sessionMeta), null === nk || void 0 === nk || null === (lk = nk.onSessionChange) || void 0 === lk || lk.call(nk, null !== (pk = null === Xk || void 0 === Xk ? void 0 : Xk.sessionMeta) && void 0 !== pk ? pk : null, kk.sessionMeta)
+          var bF, vF, QF;
+          let FF = nL(tL({
+            isSampled: rL(pF)
+          }, pF), GF, pF);
+          uF = AF + VF, yF(FF), null === (bF = pF.api) || void 0 === bF || bF.setSession(FF.sessionMeta), null === CF || void 0 === CF || null === (vF = CF.onSessionChange) || void 0 === vF || vF.call(CF, null !== (QF = null === GF || void 0 === GF ? void 0 : GF.sessionMeta) && void 0 !== QF ? QF : null, FF.sessionMeta)
         }
       }
     }
 
-    function Dm(kk) {
-      let mk, {
-          fetchUserSession: Gk,
-          storeUserSession: Qk,
-          updateInterval: hk = 0
-        } = kk,
-        ck = 0;
-      return kk => {
-        const xk = nm();
-        if (kk === mk && xk < ck && ck - xk <= hk) return;
-        mk = kk, ck = xk + hk;
-        const Hk = Gk();
-        (null === Hk || void 0 === Hk ? void 0 : Hk.sessionId) === kk && Sm(Hk) && Qk(jm(jm({}, Hk), {}, {
-          lastActivity: xk
+    function PL(FF) {
+      let LF, {
+          fetchUserSession: yF,
+          storeUserSession: EF,
+          updateInterval: VF = 0
+        } = FF,
+        UF = 0;
+      return FF => {
+        const ZF = AL();
+        if (FF === LF && ZF < UF && UF - ZF <= VF) return;
+        LF = FF, UF = ZF + VF;
+        const pF = yF();
+        (null === pF || void 0 === pF ? void 0 : pF.sessionId) === FF && XL(pF) && EF(NL(NL({}, pF), {}, {
+          lastActivity: ZF
         }))
       }
     }
 
-    function am(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Xk;
-      var Qk, hk, ck, xk, Hk, Jk;
-      const dk = jm(jm({}, kk), {}, {
+    function nL(FF, LF) {
+      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : GF;
+      var EF, VF, UF, ZF, pF, uF;
+      const HF = NL(NL({}, FF), {}, {
           sessionMeta: {
-            id: kk.sessionId,
-            attributes: Em(jm(jm(jm({}, null === (Qk = Gk.config.sessionTracking) || void 0 === Qk || null === (Qk = Qk.session) || void 0 === Qk ? void 0 : Qk.attributes), null !== (hk = null === (ck = Gk.metas.value.session) || void 0 === ck ? void 0 : ck.attributes) && void 0 !== hk ? hk : {}), {}, {
-              isSampled: kk.isSampled.toString()
+            id: FF.sessionId,
+            attributes: DL(NL(NL(NL({}, null === (EF = yF.config.sessionTracking) || void 0 === EF || null === (EF = EF.session) || void 0 === EF ? void 0 : EF.attributes), null !== (VF = null === (UF = yF.metas.value.session) || void 0 === UF ? void 0 : UF.attributes) && void 0 !== VF ? VF : {}), {}, {
+              isSampled: FF.isSampled.toString()
             }))
           }
         }),
-        Zk = null !== (xk = null === (Hk = Gk.metas.value.session) || void 0 === Hk ? void 0 : Hk.overrides) && void 0 !== xk ? xk : null === mk || void 0 === mk || null === (Jk = mk.sessionMeta) || void 0 === Jk ? void 0 : Jk.overrides;
-      Ak(Zk) || (dk.sessionMeta.overrides = Zk);
-      const jk = null === mk || void 0 === mk ? void 0 : mk.sessionId;
-      return null != jk && (dk.sessionMeta.attributes.previousSession = jk), dk
+        NF = null !== (ZF = null === (pF = yF.metas.value.session) || void 0 === pF ? void 0 : pF.overrides) && void 0 !== ZF ? ZF : null === LF || void 0 === LF || null === (uF = LF.sessionMeta) || void 0 === uF ? void 0 : uF.overrides;
+      OF(NF) || (HF.sessionMeta.overrides = NF);
+      const rF = null === LF || void 0 === LF ? void 0 : LF.sessionId;
+      return null != rF && (HF.sessionMeta.attributes.previousSession = rF), HF
     }
 
-    function wm(kk) {
+    function IL(FF) {
       let {
-        fetchUserSession: mk,
-        storeUserSession: Gk
-      } = kk, Qk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xk, hk = !1;
-      return function(kk) {
-        if (hk) return;
-        const ck = kk.session,
-          xk = mk();
-        let Hk = null === ck || void 0 === ck ? void 0 : ck.id;
-        const Jk = null === ck || void 0 === ck ? void 0 : ck.attributes,
-          dk = null === ck || void 0 === ck ? void 0 : ck.overrides,
-          Zk = null === xk || void 0 === xk ? void 0 : xk.sessionMeta,
-          jk = null === Zk || void 0 === Zk ? void 0 : Zk.overrides,
-          Mk = !!dk && !pm(dk, jk),
-          nk = !!Jk && !pm(Jk, null === Zk || void 0 === Zk ? void 0 : Zk.attributes);
-        if (ck && Hk !== (null === xk || void 0 === xk ? void 0 : xk.sessionId) || nk || Mk) {
-          var ek, Xk;
-          const kk = null != xk && Hk === xk.sessionId,
-            mk = am(kk ? xk : Tm({
-              sessionId: Hk,
-              isSampled: Mm(Qk)
-            }, Qk), xk, Qk),
-            ck = null === xk || void 0 === xk || null === (ek = xk.sessionMeta) || void 0 === ek || null === (ek = ek.attributes) || void 0 === ek ? void 0 : ek.previousSession;
-          kk && null != ck && ck !== mk.sessionId && (mk.sessionMeta.attributes.previousSession = ck), (null === (Xk = mk.sessionMeta.attributes) || void 0 === Xk ? void 0 : Xk.previousSession) === mk.sessionId && delete mk.sessionMeta.attributes.previousSession, Gk(mk),
-            function(kk, mk) {
-              let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-                Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-              var hk, ck, xk;
-              if (!mk) return;
-              const Hk = Gk.serviceName,
-                Jk = null !== (hk = null !== (ck = Qk.serviceName) && void 0 !== ck ? ck : null === (xk = kk.metas.value.app) || void 0 === xk ? void 0 : xk.name) && void 0 !== hk ? hk : "";
-              Hk && Hk !== Jk && kk.api.pushEvent(im, {
-                serviceName: Hk,
-                previousServiceName: Jk
+        fetchUserSession: LF,
+        storeUserSession: yF
+      } = FF, EF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : GF, VF = !1;
+      return function(FF) {
+        if (VF) return;
+        const UF = FF.session,
+          ZF = LF();
+        let pF = null === UF || void 0 === UF ? void 0 : UF.id;
+        const uF = null === UF || void 0 === UF ? void 0 : UF.attributes,
+          HF = null === UF || void 0 === UF ? void 0 : UF.overrides,
+          NF = null === ZF || void 0 === ZF ? void 0 : ZF.sessionMeta,
+          rF = null === NF || void 0 === NF ? void 0 : NF.overrides,
+          AF = !!HF && !vL(HF, rF),
+          CF = !!uF && !vL(uF, null === NF || void 0 === NF ? void 0 : NF.attributes);
+        if (UF && pF !== (null === ZF || void 0 === ZF ? void 0 : ZF.sessionId) || CF || AF) {
+          var JF, GF;
+          const FF = null != ZF && pF === ZF.sessionId,
+            LF = nL(FF ? ZF : tL({
+              sessionId: pF,
+              isSampled: rL(EF)
+            }, EF), ZF, EF),
+            UF = null === ZF || void 0 === ZF || null === (JF = ZF.sessionMeta) || void 0 === JF || null === (JF = JF.attributes) || void 0 === JF ? void 0 : JF.previousSession;
+          FF && null != UF && UF !== LF.sessionId && (LF.sessionMeta.attributes.previousSession = UF), (null === (GF = LF.sessionMeta.attributes) || void 0 === GF ? void 0 : GF.previousSession) === LF.sessionId && delete LF.sessionMeta.attributes.previousSession, yF(LF),
+            function(FF, LF) {
+              let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+                EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+              var VF, UF, ZF;
+              if (!LF) return;
+              const pF = yF.serviceName,
+                uF = null !== (VF = null !== (UF = EF.serviceName) && void 0 !== UF ? UF : null === (ZF = FF.metas.value.app) || void 0 === ZF ? void 0 : ZF.name) && void 0 !== VF ? VF : "";
+              pF && pF !== uF && FF.api.pushEvent(gL, {
+                serviceName: pF,
+                previousServiceName: uF
               })
-            }(Qk, Mk, dk, jk), hk = !0;
+            }(EF, AF, HF, rF), VF = !0;
           try {
-            Qk.api.setSession(mk.sessionMeta)
+            EF.api.setSession(LF.sessionMeta)
           } finally {
-            hk = !1
+            VF = !1
           }
         }
       }
     }
 
-    function Em(kk) {
-      const mk = {};
-      for (const Gk of Object.keys(kk)) {
-        const Qk = kk[Gk];
-        void 0 !== Qk && (mk[Gk] = Qk)
+    function DL(FF) {
+      const LF = {};
+      for (const yF of Object.keys(FF)) {
+        const EF = FF[yF];
+        void 0 !== EF && (LF[yF] = EF)
       }
-      return mk
+      return LF
     }
 
-    function Ym() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      return JSON.stringify(null !== kk && void 0 !== kk ? kk : {}, function() {
-        const kk = new WeakSet;
-        return function(mk, Gk) {
-          if (Tk(Gk) && null !== Gk) {
-            if (kk.has(Gk)) return null;
-            kk.add(Gk)
+    function WL() {
+      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      return JSON.stringify(null !== FF && void 0 !== FF ? FF : {}, function() {
+        const FF = new WeakSet;
+        return function(LF, yF) {
+          if (tF(yF) && null !== yF) {
+            if (FF.has(yF)) return null;
+            FF.add(yF)
           }
-          return Gk
+          return yF
         }
       }())
     }
 
-    function Om() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      const mk = {};
-      for (const [Gk, Qk] of Object.entries(kk)) mk[Gk] = Tk(Qk) && null !== Qk ? Ym(Qk) : String(Qk);
-      return mk
+    function KL() {
+      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      const LF = {};
+      for (const [yF, EF] of Object.entries(FF)) LF[yF] = tF(EF) && null !== EF ? WL(EF) : String(EF);
+      return LF
     }
-    var Km = class kk {
+    var cL = class FF {
       constructor() {
-        var mk = this;
-        let Gk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Xk;
-        this.context = Gk, this.adopting = !1, this.isAdopting = () => this.adopting, this.adoptSession = kk => {
+        var LF = this;
+        let yF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GF;
+        this.context = yF, this.adopting = !1, this.isAdopting = () => this.adopting, this.adoptSession = FF => {
           this.adopting = !0;
           try {
-            var mk;
-            null === (mk = this.context.api) || void 0 === mk || mk.setSession(kk)
+            var LF;
+            null === (LF = this.context.api) || void 0 === LF || LF.setSession(FF)
           } finally {
             this.adopting = !1
           }
         }, this.updateSession = function() {
           let {
-            refreshActivity: kk = !0
+            refreshActivity: FF = !0
           } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return mk.updateUserSession({
-            refreshActivity: kk
+          return LF.updateUserSession({
+            refreshActivity: FF
           })
-        }, this.recordActivity = Dm({
-          fetchUserSession: kk.fetchUserSession,
-          storeUserSession: kk.storeUserSession,
-          updateInterval: Hk
-        }), this.updateUserSession = um({
-          fetchUserSession: kk.fetchUserSession,
-          storeUserSession: kk.storeUserSession,
+        }, this.recordActivity = PL({
+          fetchUserSession: FF.fetchUserSession,
+          storeUserSession: FF.storeUserSession,
+          updateInterval: pF
+        }), this.updateUserSession = kL({
+          fetchUserSession: FF.fetchUserSession,
+          storeUserSession: FF.storeUserSession,
           adoptSession: this.adoptSession,
-          updateInterval: Hk
-        }, Gk), this.init()
+          updateInterval: pF
+        }, yF), this.init()
       }
       static removeUserSession() {
-        Qm(hk, kk.storageTypeLocal)
+        yL(VF, FF.storageTypeLocal)
       }
-      static storeUserSession(mk) {
-        Gm(hk, Ym(mk), kk.storageTypeLocal)
+      static storeUserSession(LF) {
+        LL(VF, WL(LF), FF.storageTypeLocal)
       }
       static fetchUserSession() {
-        const mk = mm(hk, kk.storageTypeLocal);
-        return mk ? JSON.parse(mk) : null
+        const LF = FL(VF, FF.storageTypeLocal);
+        return LF ? JSON.parse(LF) : null
       }
       init() {
         document.addEventListener("visibilitychange", (() => {
           if ("visible" === document.visibilityState) {
-            var kk;
+            var FF;
             this.updateSession({
               refreshActivity: !1
             });
-            const mk = null === (kk = this.context.api) || void 0 === kk || null === (kk = kk.getSession()) || void 0 === kk ? void 0 : kk.id;
-            mk && this.recordActivity(mk)
+            const LF = null === (FF = this.context.api) || void 0 === FF || null === (FF = FF.getSession()) || void 0 === FF ? void 0 : FF.id;
+            LF && this.recordActivity(LF)
           }
-        })), this.context.metas.addListener(wm({
-          fetchUserSession: kk.fetchUserSession,
-          storeUserSession: kk.storeUserSession
+        })), this.context.metas.addListener(IL({
+          fetchUserSession: FF.fetchUserSession,
+          storeUserSession: FF.storeUserSession
         }, this.context))
       }
     };
-    Km.storageTypeLocal = sk;
-    var bm = class kk {
+    cL.storageTypeLocal = iF;
+    var mL = class FF {
       constructor() {
-        var mk = this;
-        let Gk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Xk;
-        this.context = Gk, this.isAdopting = () => !1, this.updateSession = function() {
+        var LF = this;
+        let yF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GF;
+        this.context = yF, this.isAdopting = () => !1, this.updateSession = function() {
           let {
-            refreshActivity: kk = !0
+            refreshActivity: FF = !0
           } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return mk.updateUserSession({
-            refreshActivity: kk
+          return LF.updateUserSession({
+            refreshActivity: FF
           })
-        }, this.recordActivity = Dm({
-          fetchUserSession: kk.fetchUserSession,
-          storeUserSession: kk.storeUserSession,
-          updateInterval: Hk
-        }), this.updateUserSession = um({
-          fetchUserSession: kk.fetchUserSession,
-          storeUserSession: kk.storeUserSession,
-          updateInterval: Hk
-        }, Gk), this.init()
+        }, this.recordActivity = PL({
+          fetchUserSession: FF.fetchUserSession,
+          storeUserSession: FF.storeUserSession,
+          updateInterval: pF
+        }), this.updateUserSession = kL({
+          fetchUserSession: FF.fetchUserSession,
+          storeUserSession: FF.storeUserSession,
+          updateInterval: pF
+        }, yF), this.init()
       }
       static removeUserSession() {
-        Qm(hk, kk.storageTypeSession)
+        yL(VF, FF.storageTypeSession)
       }
-      static storeUserSession(mk) {
-        Gm(hk, Ym(mk), kk.storageTypeSession)
+      static storeUserSession(LF) {
+        LL(VF, WL(LF), FF.storageTypeSession)
       }
       static fetchUserSession() {
-        const mk = mm(hk, kk.storageTypeSession);
-        return mk ? JSON.parse(mk) : null
+        const LF = FL(VF, FF.storageTypeSession);
+        return LF ? JSON.parse(LF) : null
       }
       init() {
         document.addEventListener("visibilitychange", (() => {
           if ("visible" === document.visibilityState) {
-            var kk;
+            var FF;
             this.updateSession({
               refreshActivity: !1
             });
-            const mk = null === (kk = this.context.api) || void 0 === kk || null === (kk = kk.getSession()) || void 0 === kk ? void 0 : kk.id;
-            mk && this.recordActivity(mk)
+            const LF = null === (FF = this.context.api) || void 0 === FF || null === (FF = FF.getSession()) || void 0 === FF ? void 0 : FF.id;
+            LF && this.recordActivity(LF)
           }
-        })), this.context.metas.addListener(wm({
-          fetchUserSession: kk.fetchUserSession,
-          storeUserSession: kk.storeUserSession
+        })), this.context.metas.addListener(IL({
+          fetchUserSession: FF.fetchUserSession,
+          storeUserSession: FF.storeUserSession
         }, this.context))
       }
     };
-    bm.storageTypeSession = rk;
-    const tm = new WeakMap;
+    mL.storageTypeSession = TF;
+    const hL = new WeakMap;
 
-    function Bm(kk) {
-      let mk = tm.get(kk);
-      if (!mk) {
-        let Gk = [],
-          Qk = [];
-        mk = {
-          addSessionUpdateListener: kk => {
-            Gk.push(kk)
+    function zL(FF) {
+      let LF = hL.get(FF);
+      if (!LF) {
+        let yF = [],
+          EF = [];
+        LF = {
+          addSessionUpdateListener: FF => {
+            yF.push(FF)
           },
-          removeSessionUpdateListener: kk => {
-            Gk = Gk.filter((mk => mk !== kk))
+          removeSessionUpdateListener: FF => {
+            yF = yF.filter((LF => LF !== FF))
           },
-          notifySessionUpdate: kk => {
-            Gk.forEach((mk => mk(kk)))
+          notifySessionUpdate: FF => {
+            yF.forEach((LF => LF(FF)))
           },
-          shouldCapture: () => Qk.every((kk => kk())),
-          addCaptureFilter: kk => {
-            Qk.push(kk)
+          shouldCapture: () => EF.every((FF => FF())),
+          addCaptureFilter: FF => {
+            EF.push(FF)
           },
-          removeCaptureFilter: kk => {
-            Qk = Qk.filter((mk => mk !== kk))
+          removeCaptureFilter: FF => {
+            EF = EF.filter((LF => LF !== FF))
           }
-        }, tm.set(kk, mk)
+        }, hL.set(FF, LF)
       }
-      return mk
+      return LF
     }
-    var Nm = class {
-      constructor(kk, mk, Gk) {
-        this.metas = kk, this.transports = mk, this.onActivate = Gk, this.waiting = !1, this.shouldCapture = () => !document.prerendering, this.discard = () => null, this.recordUpdate = kk => {
-          var mk, Gk, Qk;
-          const hk = this.pending;
-          var ck, xk;
-          if ("overrides" === kk.type) return void(this.pending = {
-            reset: null !== (ck = null === hk || void 0 === hk ? void 0 : hk.reset) && void 0 !== ck && ck,
-            inheritOverrides: null === (xk = null === hk || void 0 === hk ? void 0 : hk.inheritOverrides) || void 0 === xk || xk,
-            session: jm(jm({}, null === hk || void 0 === hk ? void 0 : hk.session), {}, {
-              overrides: jm(jm({}, null === hk || void 0 === hk ? void 0 : hk.session.overrides), kk.overrides)
+    var BL = class {
+      constructor(FF, LF, yF) {
+        this.metas = FF, this.transports = LF, this.onActivate = yF, this.waiting = !1, this.shouldCapture = () => !document.prerendering, this.discard = () => null, this.recordUpdate = FF => {
+          var LF, yF, EF;
+          const VF = this.pending;
+          var UF, ZF;
+          if ("overrides" === FF.type) return void(this.pending = {
+            reset: null !== (UF = null === VF || void 0 === VF ? void 0 : VF.reset) && void 0 !== UF && UF,
+            inheritOverrides: null === (ZF = null === VF || void 0 === VF ? void 0 : VF.inheritOverrides) || void 0 === ZF || ZF,
+            session: NL(NL({}, null === VF || void 0 === VF ? void 0 : VF.session), {}, {
+              overrides: NL(NL({}, null === VF || void 0 === VF ? void 0 : VF.session.overrides), FF.overrides)
             })
           });
-          const Hk = kk.session,
-            Jk = Ak(Hk) || null != Hk && "id" in Hk && !Hk.id,
-            dk = null !== (mk = null === Hk || void 0 === Hk ? void 0 : Hk.overrides) && void 0 !== mk ? mk : null === hk || void 0 === hk ? void 0 : hk.session.overrides;
+          const pF = FF.session,
+            uF = OF(pF) || null != pF && "id" in pF && !pF.id,
+            HF = null !== (LF = null === pF || void 0 === pF ? void 0 : pF.overrides) && void 0 !== LF ? LF : null === VF || void 0 === VF ? void 0 : VF.session.overrides;
           this.pending = {
-            reset: Jk || !(null === Hk || void 0 === Hk ? void 0 : Hk.id) && null !== (Gk = null === hk || void 0 === hk ? void 0 : hk.reset) && void 0 !== Gk && Gk,
-            inheritOverrides: !(!kk.overrides && void 0 !== (null === Hk || void 0 === Hk ? void 0 : Hk.overrides)) && (null === (Qk = null === hk || void 0 === hk ? void 0 : hk.inheritOverrides) || void 0 === Qk || Qk),
+            reset: uF || !(null === pF || void 0 === pF ? void 0 : pF.id) && null !== (yF = null === VF || void 0 === VF ? void 0 : VF.reset) && void 0 !== yF && yF,
+            inheritOverrides: !(!FF.overrides && void 0 !== (null === pF || void 0 === pF ? void 0 : pF.overrides)) && (null === (EF = null === VF || void 0 === VF ? void 0 : VF.inheritOverrides) || void 0 === EF || EF),
             session: {
-              id: null === Hk || void 0 === Hk ? void 0 : Hk.id,
-              attributes: (null === Hk || void 0 === Hk ? void 0 : Hk.attributes) && jm({}, Hk.attributes),
-              overrides: kk.overrides ? jm(jm({}, null === hk || void 0 === hk ? void 0 : hk.session.overrides), kk.overrides) : dk && jm({}, dk)
+              id: null === pF || void 0 === pF ? void 0 : pF.id,
+              attributes: (null === pF || void 0 === pF ? void 0 : pF.attributes) && NL({}, pF.attributes),
+              overrides: FF.overrides ? NL(NL({}, null === VF || void 0 === VF ? void 0 : VF.session.overrides), FF.overrides) : HF && NL({}, HF)
             }
           }
         }, this.activate = () => {
@@ -753,553 +753,553 @@ export const modules = {
         }
       }
       initialize() {
-        var kk, mk;
-        this.waiting = !0, Bm(this.metas).addSessionUpdateListener(this.recordUpdate), Bm(this.metas).addCaptureFilter(this.shouldCapture), this.transports.addBeforeSendHooks(this.discard), document.addEventListener("prerenderingchange", this.activate), null === (kk = (mk = this.metas).addCaptureListener) || void 0 === kk || kk.call(mk, this.activate), this.activate()
+        var FF, LF;
+        this.waiting = !0, zL(this.metas).addSessionUpdateListener(this.recordUpdate), zL(this.metas).addCaptureFilter(this.shouldCapture), this.transports.addBeforeSendHooks(this.discard), document.addEventListener("prerenderingchange", this.activate), null === (FF = (LF = this.metas).addCaptureListener) || void 0 === FF || FF.call(LF, this.activate), this.activate()
       }
       destroy() {
-        var kk, mk;
-        this.waiting = !1, document.removeEventListener("prerenderingchange", this.activate), Bm(this.metas).removeSessionUpdateListener(this.recordUpdate), null === (kk = (mk = this.metas).removeCaptureListener) || void 0 === kk || kk.call(mk, this.activate), Bm(this.metas).removeCaptureFilter(this.shouldCapture), this.transports.removeBeforeSendHooks(this.discard)
+        var FF, LF;
+        this.waiting = !1, document.removeEventListener("prerenderingchange", this.activate), zL(this.metas).removeSessionUpdateListener(this.recordUpdate), null === (FF = (LF = this.metas).removeCaptureListener) || void 0 === FF || FF.call(LF, this.activate), zL(this.metas).removeCaptureFilter(this.shouldCapture), this.transports.removeBeforeSendHooks(this.discard)
       }
     };
 
-    function Wm(kk) {
-      return (null === kk || void 0 === kk ? void 0 : kk.persistent) ? Km : bm
+    function oL(FF) {
+      return (null === FF || void 0 === FF ? void 0 : FF.persistent) ? cL : mL
     }
 
-    function Vm() {}
-    let zm = function(kk) {
-      return kk[kk.OFF = 0] = "OFF", kk[kk.ERROR = 1] = "ERROR", kk[kk.WARN = 2] = "WARN", kk[kk.INFO = 3] = "INFO", kk[kk.VERBOSE = 4] = "VERBOSE", kk
+    function sL() {}
+    let SL = function(FF) {
+      return FF[FF.OFF = 0] = "OFF", FF[FF.ERROR = 1] = "ERROR", FF[FF.WARN = 2] = "WARN", FF[FF.INFO = 3] = "INFO", FF[FF.VERBOSE = 4] = "VERBOSE", FF
     }({});
-    const Am = {
-        debug: Vm,
-        error: Vm,
-        info: Vm,
+    const lL = {
+        debug: sL,
+        error: sL,
+        info: sL,
         prefix: "Faro",
-        warn: Vm
+        warn: sL
       },
-      ym = 1;
+      OL = 1;
 
-    function Fm(kk) {
-      return Fm = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(kk) {
-        return typeof kk
-      } : function(kk) {
-        return kk && "function" == typeof Symbol && kk.constructor === Symbol && kk !== Symbol.prototype ? "symbol" : typeof kk
-      }, Fm(kk)
+    function jL(FF) {
+      return jL = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(FF) {
+        return typeof FF
+      } : function(FF) {
+        return FF && "function" == typeof Symbol && FF.constructor === Symbol && FF !== Symbol.prototype ? "symbol" : typeof FF
+      }, jL(FF)
     }
 
-    function fm(kk) {
-      var mk = function(kk, mk) {
-        if ("object" != Fm(kk) || !kk) return kk;
-        var Gk = kk[Symbol.toPrimitive];
-        if (void 0 !== Gk) {
-          var Qk = Gk.call(kk, mk || "default");
-          if ("object" != Fm(Qk)) return Qk;
+    function YL(FF) {
+      var LF = function(FF, LF) {
+        if ("object" != jL(FF) || !FF) return FF;
+        var yF = FF[Symbol.toPrimitive];
+        if (void 0 !== yF) {
+          var EF = yF.call(FF, LF || "default");
+          if ("object" != jL(EF)) return EF;
           throw new TypeError("@@toPrimitive must return a primitive value.")
         }
-        return ("string" === mk ? String : Number)(kk)
-      }(kk, "string");
-      return "symbol" == Fm(mk) ? mk : mk + ""
+        return ("string" === LF ? String : Number)(FF)
+      }(FF, "string");
+      return "symbol" == jL(LF) ? LF : LF + ""
     }
 
-    function rm(kk, mk, Gk) {
-      return (mk = fm(mk)) in kk ? Object.defineProperty(kk, mk, {
-        value: Gk,
+    function xL(FF, LF, yF) {
+      return (LF = YL(LF)) in FF ? Object.defineProperty(FF, LF, {
+        value: yF,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : kk[mk] = Gk, kk
+      }) : FF[LF] = yF, FF
     }
 
-    function sm(kk, mk) {
-      var Gk = Object.keys(kk);
+    function TL(FF, LF) {
+      var yF = Object.keys(FF);
       if (Object.getOwnPropertySymbols) {
-        var Qk = Object.getOwnPropertySymbols(kk);
-        mk && (Qk = Qk.filter((function(mk) {
-          return Object.getOwnPropertyDescriptor(kk, mk).enumerable
-        }))), Gk.push.apply(Gk, Qk)
+        var EF = Object.getOwnPropertySymbols(FF);
+        LF && (EF = EF.filter((function(LF) {
+          return Object.getOwnPropertyDescriptor(FF, LF).enumerable
+        }))), yF.push.apply(yF, EF)
       }
-      return Gk
+      return yF
     }
 
-    function kG(kk) {
-      for (var mk = 1; mk < arguments.length; mk++) {
-        var Gk = null != arguments[mk] ? arguments[mk] : {};
-        mk % 2 ? sm(Object(Gk), !0).forEach((function(mk) {
-          rm(kk, mk, Gk[mk])
-        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(kk, Object.getOwnPropertyDescriptors(Gk)) : sm(Object(Gk)).forEach((function(mk) {
-          Object.defineProperty(kk, mk, Object.getOwnPropertyDescriptor(Gk, mk))
+    function iL(FF) {
+      for (var LF = 1; LF < arguments.length; LF++) {
+        var yF = null != arguments[LF] ? arguments[LF] : {};
+        LF % 2 ? TL(Object(yF), !0).forEach((function(LF) {
+          xL(FF, LF, yF[LF])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(FF, Object.getOwnPropertyDescriptors(yF)) : TL(Object(yF)).forEach((function(LF) {
+          Object.defineProperty(FF, LF, Object.getOwnPropertyDescriptor(yF, LF))
         }))
       }
-      return kk
+      return FF
     }
-    const mG = kG({}, console);
-    var GG = class {
+    const dL = iL({}, console);
+    var Fy = class {
         constructor() {
-          this.unpatchedConsole = mG, this.internalLogger = Am, this.config = {}, this.metas = {}
+          this.unpatchedConsole = dL, this.internalLogger = lL, this.config = {}, this.metas = {}
         }
         logDebug() {
-          for (var kk = arguments.length, mk = new Array(kk), Gk = 0; Gk < kk; Gk++) mk[Gk] = arguments[Gk];
-          this.internalLogger.debug(`${this.name}\n`, ...mk)
+          for (var FF = arguments.length, LF = new Array(FF), yF = 0; yF < FF; yF++) LF[yF] = arguments[yF];
+          this.internalLogger.debug(`${this.name}\n`, ...LF)
         }
         logInfo() {
-          for (var kk = arguments.length, mk = new Array(kk), Gk = 0; Gk < kk; Gk++) mk[Gk] = arguments[Gk];
-          this.internalLogger.info(`${this.name}\n`, ...mk)
+          for (var FF = arguments.length, LF = new Array(FF), yF = 0; yF < FF; yF++) LF[yF] = arguments[yF];
+          this.internalLogger.info(`${this.name}\n`, ...LF)
         }
         logWarn() {
-          for (var kk = arguments.length, mk = new Array(kk), Gk = 0; Gk < kk; Gk++) mk[Gk] = arguments[Gk];
-          this.internalLogger.warn(`${this.name}\n`, ...mk)
+          for (var FF = arguments.length, LF = new Array(FF), yF = 0; yF < FF; yF++) LF[yF] = arguments[yF];
+          this.internalLogger.warn(`${this.name}\n`, ...LF)
         }
         logError() {
-          for (var kk = arguments.length, mk = new Array(kk), Gk = 0; Gk < kk; Gk++) mk[Gk] = arguments[Gk];
-          this.internalLogger.error(`${this.name}\n`, ...mk)
+          for (var FF = arguments.length, LF = new Array(FF), yF = 0; yF < FF; yF++) LF[yF] = arguments[yF];
+          this.internalLogger.error(`${this.name}\n`, ...LF)
         }
       },
-      QG = class extends GG {
+      Ly = class extends Fy {
         constructor() {
           super(...arguments), this.api = {}, this.transports = {}
         }
       };
-    const hG = "2.12.1";
-    var cG = class extends QG {
+    const yy = "2.12.1";
+    var Ey = class extends Ly {
       constructor() {
-        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-session", this.version = hG, this.isAdoptingSession = () => !1
+        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-session", this.version = yy, this.isAdoptingSession = () => !1
       }
-      sendSessionStartEvent(kk) {
-        var mk;
-        const Gk = kk.session;
-        if (Gk && Gk.id !== (null === (mk = this.notifiedSession) || void 0 === mk ? void 0 : mk.id)) {
-          var Qk;
-          if (this.isAdoptingSession()) return void(this.notifiedSession = Gk);
-          if (this.notifiedSession && this.notifiedSession.id === (null === (Qk = Gk.attributes) || void 0 === Qk ? void 0 : Qk.previousSession)) return this.api.pushEvent(Lm, {}, void 0, {
+      sendSessionStartEvent(FF) {
+        var LF;
+        const yF = FF.session;
+        if (yF && yF.id !== (null === (LF = this.notifiedSession) || void 0 === LF ? void 0 : LF.id)) {
+          var EF;
+          if (this.isAdoptingSession()) return void(this.notifiedSession = yF);
+          if (this.notifiedSession && this.notifiedSession.id === (null === (EF = yF.attributes) || void 0 === EF ? void 0 : EF.previousSession)) return this.api.pushEvent(qL, {}, void 0, {
             skipDedupe: !0
-          }), void(this.notifiedSession = Gk);
-          this.notifiedSession = Gk, this.api.pushEvent(Rm, {}, void 0, {
+          }), void(this.notifiedSession = yF);
+          this.notifiedSession = yF, this.api.pushEvent(aL, {}, void 0, {
             skipDedupe: !0
           })
         }
       }
-      createInitialSession(kk, mk, Gk) {
-        const Qk = null === Gk || void 0 === Gk ? void 0 : Gk.session;
-        let hk, ck, xk = kk.fetchUserSession();
-        if (mk.persistent && mk.maxSessionPersistenceTime && xk) {
-          const kk = nm();
-          xk.lastActivity < kk - mk.maxSessionPersistenceTime && (Km.removeUserSession(), xk = null)
+      createInitialSession(FF, LF, yF) {
+        const EF = null === yF || void 0 === yF ? void 0 : yF.session;
+        let VF, UF, ZF = FF.fetchUserSession();
+        if (LF.persistent && LF.maxSessionPersistenceTime && ZF) {
+          const FF = AL();
+          ZF.lastActivity < FF - LF.maxSessionPersistenceTime && (cL.removeUserSession(), ZF = null)
         }
-        const Hk = Sm(xk);
-        if ((null === Gk || void 0 === Gk ? void 0 : Gk.reset) || !Hk || (null === Qk || void 0 === Qk ? void 0 : Qk.id) && Qk.id !== (null === xk || void 0 === xk ? void 0 : xk.sessionId)) {
-          var Jk, dk, Zk, jk, Mk, nk;
-          ck = Tm({
-            sessionId: (null === Gk || void 0 === Gk ? void 0 : Gk.reset) ? void 0 : null !== (Jk = null === Qk || void 0 === Qk ? void 0 : Qk.id) && void 0 !== Jk ? Jk : null === (dk = mk.session) || void 0 === dk ? void 0 : dk.id,
-            isSampled: Mm(this)
+        const pF = XL(ZF);
+        if ((null === yF || void 0 === yF ? void 0 : yF.reset) || !pF || (null === EF || void 0 === EF ? void 0 : EF.id) && EF.id !== (null === ZF || void 0 === ZF ? void 0 : ZF.sessionId)) {
+          var uF, HF, NF, rF, AF, CF;
+          UF = tL({
+            sessionId: (null === yF || void 0 === yF ? void 0 : yF.reset) ? void 0 : null !== (uF = null === EF || void 0 === EF ? void 0 : EF.id) && void 0 !== uF ? uF : null === (HF = LF.session) || void 0 === HF ? void 0 : HF.id,
+            isSampled: rL(this)
           }, this);
-          const kk = ck.sessionId,
-            ek = Gk && Hk ? null === xk || void 0 === xk || null === (Zk = xk.sessionMeta) || void 0 === Zk ? void 0 : Zk.overrides : void 0,
-            Xk = ek ? jm(jm({}, null === (jk = mk.session) || void 0 === jk ? void 0 : jk.overrides), ek) : null === (Mk = mk.session) || void 0 === Mk ? void 0 : Mk.overrides;
-          ck.sessionMeta = jm({
-            id: kk,
-            attributes: jm({
-              isSampled: ck.isSampled.toString()
-            }, null === (nk = mk.session) || void 0 === nk ? void 0 : nk.attributes)
-          }, Xk ? {
-            overrides: Xk
-          } : {}), hk = Rm
+          const FF = UF.sessionId,
+            JF = yF && pF ? null === ZF || void 0 === ZF || null === (NF = ZF.sessionMeta) || void 0 === NF ? void 0 : NF.overrides : void 0,
+            GF = JF ? NL(NL({}, null === (rF = LF.session) || void 0 === rF ? void 0 : rF.overrides), JF) : null === (AF = LF.session) || void 0 === AF ? void 0 : AF.overrides;
+          UF.sessionMeta = NL({
+            id: FF,
+            attributes: NL({
+              isSampled: UF.isSampled.toString()
+            }, null === (CF = LF.session) || void 0 === CF ? void 0 : CF.attributes)
+          }, GF ? {
+            overrides: GF
+          } : {}), VF = aL
         } else {
-          var ek, Xk;
-          const kk = null === xk || void 0 === xk ? void 0 : xk.sessionId;
-          ck = Tm({
-            sessionId: kk,
-            isSampled: xk.isSampled || !1,
-            started: null === xk || void 0 === xk ? void 0 : xk.started
+          var JF, GF;
+          const FF = null === ZF || void 0 === ZF ? void 0 : ZF.sessionId;
+          UF = tL({
+            sessionId: FF,
+            isSampled: ZF.isSampled || !1,
+            started: null === ZF || void 0 === ZF ? void 0 : ZF.started
           }, this);
-          const Gk = null === xk || void 0 === xk ? void 0 : xk.sessionMeta,
-            Qk = jm(jm({}, null === (ek = mk.session) || void 0 === ek ? void 0 : ek.overrides), null === Gk || void 0 === Gk ? void 0 : Gk.overrides);
-          ck.sessionMeta = jm(jm({}, mk.session), {}, {
-            id: kk,
-            attributes: jm(jm(jm({}, null === (Xk = mk.session) || void 0 === Xk ? void 0 : Xk.attributes), null === Gk || void 0 === Gk ? void 0 : Gk.attributes), {}, {
-              isSampled: ck.isSampled.toString()
+          const yF = null === ZF || void 0 === ZF ? void 0 : ZF.sessionMeta,
+            EF = NL(NL({}, null === (JF = LF.session) || void 0 === JF ? void 0 : JF.overrides), null === yF || void 0 === yF ? void 0 : yF.overrides);
+          UF.sessionMeta = NL(NL({}, LF.session), {}, {
+            id: FF,
+            attributes: NL(NL(NL({}, null === (GF = LF.session) || void 0 === GF ? void 0 : GF.attributes), null === yF || void 0 === yF ? void 0 : yF.attributes), {}, {
+              isSampled: UF.isSampled.toString()
             }),
-            overrides: Qk
-          }), hk = Pm
+            overrides: EF
+          }), VF = RL
         }
-        var Uk;
-        if (Qk && (ck.sessionMeta = jm(jm({}, ck.sessionMeta), {}, {
-            attributes: jm(jm(jm({}, null === (Uk = ck.sessionMeta) || void 0 === Uk ? void 0 : Uk.attributes), Qk.attributes), {}, {
-              isSampled: ck.isSampled.toString()
+        var eF;
+        if (EF && (UF.sessionMeta = NL(NL({}, UF.sessionMeta), {}, {
+            attributes: NL(NL(NL({}, null === (eF = UF.sessionMeta) || void 0 === eF ? void 0 : eF.attributes), EF.attributes), {}, {
+              isSampled: UF.isSampled.toString()
             })
-          }), Qk.overrides)) {
-          const kk = (null === Gk || void 0 === Gk ? void 0 : Gk.inheritOverrides) ? jm(jm({}, ck.sessionMeta.overrides), Qk.overrides) : Qk.overrides;
-          Object.keys(kk).length > 0 ? ck.sessionMeta.overrides = kk : delete ck.sessionMeta.overrides
+          }), EF.overrides)) {
+          const FF = (null === yF || void 0 === yF ? void 0 : yF.inheritOverrides) ? NL(NL({}, UF.sessionMeta.overrides), EF.overrides) : EF.overrides;
+          Object.keys(FF).length > 0 ? UF.sessionMeta.overrides = FF : delete UF.sessionMeta.overrides
         }
         return {
-          initialSession: ck,
-          lifecycleType: hk
+          initialSession: UF,
+          lifecycleType: VF
         }
       }
-      registerBeforeSendHook(kk) {
-        var mk;
-        this.beforeSendHook = mk => {
-          var Gk, Qk;
-          const hk = null === (Gk = mk.meta.session) || void 0 === Gk ? void 0 : Gk.id;
-          hk && !this.transports.isPaused() && kk(hk);
-          const ck = null === (Qk = mk.meta.session) || void 0 === Qk ? void 0 : Qk.attributes;
-          if (ck && "true" === (null === ck || void 0 === ck ? void 0 : ck.isSampled)) {
-            var xk;
-            let kk = JSON.parse(JSON.stringify(mk));
-            const Gk = null === (xk = kk.meta.session) || void 0 === xk ? void 0 : xk.attributes;
-            var Hk;
-            if (null === Gk || void 0 === Gk || delete Gk.isSampled, 0 === Object.keys(null !== Gk && void 0 !== Gk ? Gk : {}).length) null === (Hk = kk.meta.session) || void 0 === Hk || delete Hk.attributes;
-            return kk
+      registerBeforeSendHook(FF) {
+        var LF;
+        this.beforeSendHook = LF => {
+          var yF, EF;
+          const VF = null === (yF = LF.meta.session) || void 0 === yF ? void 0 : yF.id;
+          VF && !this.transports.isPaused() && FF(VF);
+          const UF = null === (EF = LF.meta.session) || void 0 === EF ? void 0 : EF.attributes;
+          if (UF && "true" === (null === UF || void 0 === UF ? void 0 : UF.isSampled)) {
+            var ZF;
+            let FF = JSON.parse(JSON.stringify(LF));
+            const yF = null === (ZF = FF.meta.session) || void 0 === ZF ? void 0 : ZF.attributes;
+            var pF;
+            if (null === yF || void 0 === yF || delete yF.isSampled, 0 === Object.keys(null !== yF && void 0 !== yF ? yF : {}).length) null === (pF = FF.meta.session) || void 0 === pF || delete pF.attributes;
+            return FF
           }
           return null
-        }, null === (mk = this.transports) || void 0 === mk || mk.addBeforeSendHooks(this.beforeSendHook)
+        }, null === (LF = this.transports) || void 0 === LF || LF.addBeforeSendHooks(this.beforeSendHook)
       }
       initialize() {
-        var kk;
+        var FF;
         this.logDebug("init session instrumentation");
-        const mk = document.prerendering;
-        var Gk;
-        if ((null === (kk = this.config.sessionTracking) || void 0 === kk ? void 0 : kk.enabled) && (mk || this.prerenderSession)) return null !== (Gk = this.prerenderSession) && void 0 !== Gk || (this.prerenderSession = new Nm(this.metas, this.transports, (kk => {
-          this.prerenderSession = void 0, this.initializeSession(kk)
+        const LF = document.prerendering;
+        var yF;
+        if ((null === (FF = this.config.sessionTracking) || void 0 === FF ? void 0 : FF.enabled) && (LF || this.prerenderSession)) return null !== (yF = this.prerenderSession) && void 0 !== yF || (this.prerenderSession = new BL(this.metas, this.transports, (FF => {
+          this.prerenderSession = void 0, this.initializeSession(FF)
         }))), void this.prerenderSession.initialize();
         this.initializeSession()
       }
-      initializeSession(kk) {
-        const mk = this.config.sessionTracking;
-        if (null === mk || void 0 === mk ? void 0 : mk.enabled) {
-          var Gk, Qk;
-          const hk = Wm(mk),
-            ck = new hk(this);
-          this.isAdoptingSession = ck.isAdopting, this.registerBeforeSendHook(ck.recordActivity);
+      initializeSession(FF) {
+        const LF = this.config.sessionTracking;
+        if (null === LF || void 0 === LF ? void 0 : LF.enabled) {
+          var yF, EF;
+          const VF = oL(LF),
+            UF = new VF(this);
+          this.isAdoptingSession = UF.isAdopting, this.registerBeforeSendHook(UF.recordActivity);
           const {
-            initialSession: xk,
-            lifecycleType: Hk
-          } = this.createInitialSession(hk, mk, kk);
-          hk.storeUserSession(xk);
-          const Jk = xk.sessionMeta;
-          this.notifiedSession = Jk, this.api.setSession(Jk), this.captureListener = () => {
-            this.transports.isPaused() || ck.updateSession({
+            initialSession: ZF,
+            lifecycleType: pF
+          } = this.createInitialSession(VF, LF, FF);
+          VF.storeUserSession(ZF);
+          const uF = ZF.sessionMeta;
+          this.notifiedSession = uF, this.api.setSession(uF), this.captureListener = () => {
+            this.transports.isPaused() || UF.updateSession({
               refreshActivity: !1
             })
-          }, null === (Gk = (Qk = this.metas).addCaptureListener) || void 0 === Gk || Gk.call(Qk, this.captureListener), Hk === Rm && this.api.pushEvent(Rm, {}, void 0, {
+          }, null === (yF = (EF = this.metas).addCaptureListener) || void 0 === yF || yF.call(EF, this.captureListener), pF === aL && this.api.pushEvent(aL, {}, void 0, {
             skipDedupe: !0
-          }), Hk === Pm && this.api.pushEvent(Pm, {}, void 0, {
+          }), pF === RL && this.api.pushEvent(RL, {}, void 0, {
             skipDedupe: !0
           })
         }
         this.sessionStartListener = this.sendSessionStartEvent.bind(this), this.metas.addListener(this.sessionStartListener)
       }
       destroy() {
-        var kk, mk, Gk;
-        (null === (kk = this.prerenderSession) || void 0 === kk || kk.destroy(), this.captureListener) && (null === (mk = (Gk = this.metas).removeCaptureListener) || void 0 === mk || mk.call(Gk, this.captureListener), this.captureListener = void 0);
+        var FF, LF, yF;
+        (null === (FF = this.prerenderSession) || void 0 === FF || FF.destroy(), this.captureListener) && (null === (LF = (yF = this.metas).removeCaptureListener) || void 0 === LF || LF.call(yF, this.captureListener), this.captureListener = void 0);
         this.beforeSendHook && (this.transports.removeBeforeSendHooks(this.beforeSendHook), this.beforeSendHook = void 0), this.sessionStartListener && (this.metas.removeListener(this.sessionStartListener), this.sessionStartListener = void 0)
       }
     };
 
-    function xG(kk, mk, Gk, Qk) {
-      const hk = {
-        filename: kk || document.location.href,
-        function: mk || "?"
+    function Vy(FF, LF, yF, EF) {
+      const VF = {
+        filename: FF || document.location.href,
+        function: LF || "?"
       };
-      return void 0 !== Gk && (hk.lineno = Gk), void 0 !== Qk && (hk.colno = Qk), hk
+      return void 0 !== yF && (VF.lineno = yF), void 0 !== EF && (VF.colno = EF), VF
     }
-    const HG = /^\s*at (?:(?![a-z]+:\/\/)([^(]+?) ?\((?:address at )?)?((?:file|https?|blob|chrome-extension|address|native|eval|webpack|<anonymous>|[-a-z]+:|.*bundle|\/)?.*?)(?::(\d+))?(?::(\d+))?\)?\s*$/i,
-      JG = /\((\S*)(?::(\d+))(?::(\d+))\)/,
-      dG = /^(?=[\s\S]*?(?:\/|bundle|\.js|\[native code]))\s*(.*?)(?:\((.*?)\))?(?:^|@)?((?:file|https?|blob|chrome|webpack|resource|moz-extension|safari-extension|safari-web-extension|capacitor)?:\/.*?|\[native code]|[^@]*(?:bundle|\d+\.js)|\/[\w\-. /=]+)(?::(\d+))?(?::(\d+))?\s*$/i,
-      ZG = /(\S+) line (\d+)(?: > eval line \d+)* > eval/i,
-      jG = "safari-extension",
-      MG = "safari-web-extension",
-      nG = /Minified React error #\d+;/i;
+    const Uy = /^\s*at (?:(?![a-z]+:\/\/)([^(]+?) ?\((?:address at )?)?((?:file|https?|blob|chrome-extension|address|native|eval|webpack|<anonymous>|[-a-z]+:|.*bundle|\/)?.*?)(?::(\d+))?(?::(\d+))?\)?\s*$/i,
+      Zy = /\((\S*)(?::(\d+))(?::(\d+))\)/,
+      py = /^(?=[\s\S]*?(?:\/|bundle|\.js|\[native code]))\s*(.*?)(?:\((.*?)\))?(?:^|@)?((?:file|https?|blob|chrome|webpack|resource|moz-extension|safari-extension|safari-web-extension|capacitor)?:\/.*?|\[native code]|[^@]*(?:bundle|\d+\.js)|\/[\w\-. /=]+)(?::(\d+))?(?::(\d+))?\s*$/i,
+      uy = /(\S+) line (\d+)(?: > eval line \d+)* > eval/i,
+      Hy = "safari-extension",
+      Ny = "safari-web-extension",
+      ry = /Minified React error #\d+;/i;
 
-    function eG(kk, mk) {
-      const Gk = null === kk || void 0 === kk ? void 0 : kk.includes(jG),
-        Qk = !Gk && (null === kk || void 0 === kk ? void 0 : kk.includes("safari-web-extension"));
-      return Gk || Qk ? [(null === kk || void 0 === kk ? void 0 : kk.includes("@")) ? kk.split("@")[0] : kk, Gk ? `${jG}:${mk}` : `${MG}:${mk}`] : [kk, mk]
+    function Ay(FF, LF) {
+      const yF = null === FF || void 0 === FF ? void 0 : FF.includes(Hy),
+        EF = !yF && (null === FF || void 0 === FF ? void 0 : FF.includes("safari-web-extension"));
+      return yF || EF ? [(null === FF || void 0 === FF ? void 0 : FF.includes("@")) ? FF.split("@")[0] : FF, yF ? `${Hy}:${LF}` : `${Ny}:${LF}`] : [FF, LF]
     }
-    const XG = 1024;
+    const Cy = 1024;
 
-    function UG(kk) {
-      let mk = [];
-      kk.stacktrace ? mk = kk.stacktrace.split("\n").filter(((kk, mk) => mk % 2 === 0)) : kk.stack && (mk = kk.stack.split("\n"));
-      const Gk = mk.reduce(((mk, Gk, Qk) => {
-        if (Gk.length > XG) return mk;
-        let hk, ck, xk, Hk, Jk;
-        if (hk = HG.exec(Gk)) {
-          if (ck = hk[1], xk = hk[2], Hk = hk[3], Jk = hk[4], null === xk || void 0 === xk ? void 0 : xk.startsWith("eval")) {
-            const kk = JG.exec(xk);
-            kk && (xk = kk[1], Hk = kk[2], Jk = kk[3])
+    function Jy(FF) {
+      let LF = [];
+      FF.stacktrace ? LF = FF.stacktrace.split("\n").filter(((FF, LF) => LF % 2 === 0)) : FF.stack && (LF = FF.stack.split("\n"));
+      const yF = LF.reduce(((LF, yF, EF) => {
+        if (yF.length > Cy) return LF;
+        let VF, UF, ZF, pF, uF;
+        if (VF = Uy.exec(yF)) {
+          if (UF = VF[1], ZF = VF[2], pF = VF[3], uF = VF[4], null === ZF || void 0 === ZF ? void 0 : ZF.startsWith("eval")) {
+            const FF = Zy.exec(ZF);
+            FF && (ZF = FF[1], pF = FF[2], uF = FF[3])
           }
-          xk = (null === xk || void 0 === xk ? void 0 : xk.startsWith("address at ")) ? xk.substring(11) : xk, [ck, xk] = eG(ck, xk)
-        } else if (hk = dG.exec(Gk)) {
-          if (ck = hk[1], xk = hk[3], Hk = hk[4], Jk = hk[5], xk && xk.includes(" > eval")) {
-            const kk = ZG.exec(xk);
-            kk && (ck = ck || "eval", xk = kk[1], Hk = kk[2])
-          } else 0 === Qk && !Jk && Pk(kk.columnNumber) && (Jk = String(kk.columnNumber + 1));
-          [ck, xk] = eG(ck, xk)
+          ZF = (null === ZF || void 0 === ZF ? void 0 : ZF.startsWith("address at ")) ? ZF.substring(11) : ZF, [UF, ZF] = Ay(UF, ZF)
+        } else if (VF = py.exec(yF)) {
+          if (UF = VF[1], ZF = VF[3], pF = VF[4], uF = VF[5], ZF && ZF.includes(" > eval")) {
+            const FF = uy.exec(ZF);
+            FF && (UF = UF || "eval", ZF = FF[1], pF = FF[2])
+          } else 0 === EF && !uF && RF(FF.columnNumber) && (uF = String(FF.columnNumber + 1));
+          [UF, ZF] = Ay(UF, ZF)
         }
-        return (xk || ck) && mk.push(xG(xk, ck, Hk ? Number(Hk) : void 0, Jk ? Number(Jk) : void 0)), mk
+        return (ZF || UF) && LF.push(Vy(ZF, UF, pF ? Number(pF) : void 0, uF ? Number(uF) : void 0)), LF
       }), []);
-      return nG.test(kk.message) ? Gk.slice(1) : Gk
+      return ry.test(FF.message) ? yF.slice(1) : yF
     }
 
-    function gG(kk) {
+    function Gy(FF) {
       return {
-        frames: UG(kk)
+        frames: Jy(FF)
       }
     }
-    const lG = "http-request-start",
-      pG = "http-request-end";
-    var qG = class kk {
+    const ey = "http-request-start",
+      by = "http-request-end";
+    var vy = class FF {
       constructor() {
         this.subscribers = []
       }
-      subscribe(kk) {
-        return this.subscribers.push(kk), {
-          unsubscribe: () => this.unsubscribe(kk)
+      subscribe(FF) {
+        return this.subscribers.push(FF), {
+          unsubscribe: () => this.unsubscribe(FF)
         }
       }
-      unsubscribe(kk) {
-        this.subscribers = this.subscribers.filter((mk => mk !== kk))
+      unsubscribe(FF) {
+        this.subscribers = this.subscribers.filter((LF => LF !== FF))
       }
-      notify(kk) {
-        this.subscribers.forEach((mk => mk(kk)))
+      notify(FF) {
+        this.subscribers.forEach((LF => LF(FF)))
       }
       first() {
-        const mk = new kk,
-          Gk = kk => {
-            mk.notify(kk), Qk.unsubscribe()
+        const LF = new FF,
+          yF = FF => {
+            LF.notify(FF), EF.unsubscribe()
           },
-          Qk = this.subscribe(Gk),
-          hk = mk.unsubscribe.bind(mk);
-        return this.withUnsubscribeOverride(mk, hk, Gk)
+          EF = this.subscribe(yF),
+          VF = LF.unsubscribe.bind(LF);
+        return this.withUnsubscribeOverride(LF, VF, yF)
       }
-      takeWhile(mk) {
-        const Gk = new kk,
-          Qk = kk => {
-            mk(kk) ? Gk.notify(kk) : Gk.unsubscribe(Qk)
+      takeWhile(LF) {
+        const yF = new FF,
+          EF = FF => {
+            LF(FF) ? yF.notify(FF) : yF.unsubscribe(EF)
           };
-        this.subscribe(Qk);
-        const hk = Gk.unsubscribe.bind(Gk);
-        return this.withUnsubscribeOverride(Gk, hk, Qk)
+        this.subscribe(EF);
+        const VF = yF.unsubscribe.bind(yF);
+        return this.withUnsubscribeOverride(yF, VF, EF)
       }
-      filter(mk) {
-        const Gk = new kk,
-          Qk = kk => {
-            mk(kk) && Gk.notify(kk)
+      filter(LF) {
+        const yF = new FF,
+          EF = FF => {
+            LF(FF) && yF.notify(FF)
           };
-        this.subscribe(Qk);
-        const hk = Gk.unsubscribe.bind(Gk);
-        return this.withUnsubscribeOverride(Gk, hk, Qk)
+        this.subscribe(EF);
+        const VF = yF.unsubscribe.bind(yF);
+        return this.withUnsubscribeOverride(yF, VF, EF)
       }
       merge() {
-        const mk = new kk,
-          Gk = [];
-        for (var Qk = arguments.length, hk = new Array(Qk), ck = 0; ck < Qk; ck++) hk[ck] = arguments[ck];
-        hk.forEach((kk => {
-          const Qk = kk.subscribe((kk => {
-            mk.notify(kk)
+        const LF = new FF,
+          yF = [];
+        for (var EF = arguments.length, VF = new Array(EF), UF = 0; UF < EF; UF++) VF[UF] = arguments[UF];
+        VF.forEach((FF => {
+          const EF = FF.subscribe((FF => {
+            LF.notify(FF)
           }));
-          Gk.push(Qk)
+          yF.push(EF)
         }));
-        const xk = mk.unsubscribeAll.bind(mk);
-        return mk.unsubscribe = () => {
-          Gk.forEach((kk => kk.unsubscribe())), xk()
-        }, mk
+        const ZF = LF.unsubscribeAll.bind(LF);
+        return LF.unsubscribe = () => {
+          yF.forEach((FF => FF.unsubscribe())), ZF()
+        }, LF
       }
-      withUnsubscribeOverride(kk, mk, Gk) {
-        return kk.unsubscribe = kk => {
-          mk(kk), this.unsubscribe(Gk)
-        }, kk
+      withUnsubscribeOverride(FF, LF, yF) {
+        return FF.unsubscribe = FF => {
+          LF(FF), this.unsubscribe(yF)
+        }, FF
       }
       unsubscribeAll() {
         this.subscribers = []
       }
     };
-    let CG = function(kk) {
-      return kk.TRACE = "trace", kk.DEBUG = "debug", kk.INFO = "info", kk.LOG = "log", kk.WARN = "warn", kk.ERROR = "error", kk
+    let Qy = function(FF) {
+      return FF.TRACE = "trace", FF.DEBUG = "debug", FF.INFO = "info", FF.LOG = "log", FF.WARN = "warn", FF.ERROR = "error", FF
     }({});
-    const oG = "log",
-      RG = ["trace", "debug", "info", "log", "warn", "error"];
-    let PG, LG = !1;
-    const iG = /^(?:[Uu]ncaught (?:exception: )?)?(?:((?:Eval|Internal|Range|Reference|Syntax|Type|URI|)Error): )?(.*)$/i,
-      IG = "Error",
-      TG = kk => kk.map((kk => Tk(kk) ? Ym(kk) : String(kk))).join(" ");
+    const My = "log",
+      wy = ["trace", "debug", "info", "log", "warn", "error"];
+    let ay, Ry = !1;
+    const qy = /^(?:[Uu]ncaught (?:exception: )?)?(?:((?:Eval|Internal|Range|Reference|Syntax|Type|URI|)Error): )?(.*)$/i,
+      gy = "Error",
+      fy = FF => FF.map((FF => tF(FF) ? WL(FF) : String(FF))).join(" ");
 
-    function vG(kk) {
-      let mk, Gk, Qk, hk, ck = [];
-      if (Kk(kk) && kk.error) mk = kk.error.message, Gk = kk.error.name, ck = UG(kk.error);
-      else if ((Qk = bk(kk)) || tk(kk)) {
+    function ty(FF) {
+      let LF, yF, EF, VF, UF = [];
+      if (mF(FF) && FF.error) LF = FF.error.message, yF = FF.error.name, UF = Jy(FF.error);
+      else if ((EF = hF(FF)) || zF(FF)) {
         const {
-          name: hk,
-          message: ck
-        } = kk;
-        Gk = null !== hk && void 0 !== hk ? hk : Qk ? "DOMError" : "DOMException", mk = ck ? `${Gk}: ${ck}` : Gk
-      } else Ok(kk) ? (Gk = kk.name, mk = kk.message, ck = UG(kk)) : (Tk(kk) || (hk = Ek(kk))) && (Gk = hk ? kk.constructor.name : void 0, mk = `Non-Error exception captured with keys: ${Object.keys(kk)}`);
-      return [mk, Gk, ck]
+          name: VF,
+          message: UF
+        } = FF;
+        yF = null !== VF && void 0 !== VF ? VF : EF ? "DOMError" : "DOMException", LF = UF ? `${yF}: ${UF}` : yF
+      } else cF(FF) ? (yF = FF.name, LF = FF.message, UF = Jy(FF)) : (tF(FF) || (VF = WF(FF))) && (yF = VF ? FF.constructor.name : void 0, LF = `Non-Error exception captured with keys: ${Object.keys(FF)}`);
+      return [LF, yF, UF]
     }
 
-    function SG(kk) {
-      const [mk, Gk, Qk, hk, ck] = kk;
-      let xk, Hk, Jk = [];
-      const dk = Rk(mk),
-        Zk = xG(Gk, "?", Qk, hk);
-      return ck || !dk ? ([xk, Hk, Jk] = vG(null !== ck && void 0 !== ck ? ck : mk), 0 === Jk.length && (Jk = [Zk])) : dk && ([xk, Hk] = function(kk) {
-        var mk, Gk;
-        const Qk = kk.match(iG),
-          hk = null !== (mk = null === Qk || void 0 === Qk ? void 0 : Qk[1]) && void 0 !== mk ? mk : IG;
-        return [null !== (Gk = null === Qk || void 0 === Qk ? void 0 : Qk[2]) && void 0 !== Gk ? Gk : kk, hk]
-      }(mk), Jk = [Zk]), {
-        value: xk,
-        type: Hk,
-        stackFrames: Jk
+    function Xy(FF) {
+      const [LF, yF, EF, VF, UF] = FF;
+      let ZF, pF, uF = [];
+      const HF = aF(LF),
+        NF = Vy(yF, "?", EF, VF);
+      return UF || !HF ? ([ZF, pF, uF] = ty(null !== UF && void 0 !== UF ? UF : LF), 0 === uF.length && (uF = [NF])) : HF && ([ZF, pF] = function(FF) {
+        var LF, yF;
+        const EF = FF.match(qy),
+          VF = null !== (LF = null === EF || void 0 === EF ? void 0 : EF[1]) && void 0 !== LF ? LF : gy;
+        return [null !== (yF = null === EF || void 0 === EF ? void 0 : EF[2]) && void 0 !== yF ? yF : FF, VF]
+      }(LF), uF = [NF]), {
+        value: ZF,
+        type: pF,
+        stackFrames: uF
       }
     }
 
-    function uG(kk, mk) {
-      return Ok(kk[0]) ? SG(kk) : {
-        value: mk(kk)
+    function ky(FF, LF) {
+      return cF(FF[0]) ? Xy(FF) : {
+        value: LF(FF)
       }
     }
-    const DG = kk => kk.map((kk => {
+    const Py = FF => FF.map((FF => {
       try {
-        return String(kk)
-      } catch (mk) {
+        return String(FF)
+      } catch (LF) {
         return ""
       }
     })).join(" ");
-    var aG = class kk extends QG {
+    var ny = class FF extends Ly {
       constructor() {
-        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-console", this.version = hG, this.errorSerializer = DG
+        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-console", this.version = yy, this.errorSerializer = Py
       }
       initialize() {
-        var mk, Gk;
-        const Qk = this.config.consoleInstrumentation,
-          hk = (null === Qk || void 0 === Qk ? void 0 : Qk.serializeErrors) || !!(null === Qk || void 0 === Qk ? void 0 : Qk.errorSerializer);
-        this.errorSerializer = hk ? null !== (mk = null === Qk || void 0 === Qk ? void 0 : Qk.errorSerializer) && void 0 !== mk ? mk : TG : DG;
-        const ck = null !== (Gk = null === Qk || void 0 === Qk ? void 0 : Qk.disabledLevels) && void 0 !== Gk ? Gk : kk.defaultDisabledLevels,
-          xk = function(kk) {
-            if (PG || (PG = new qG), !LG) {
-              const mk = null !== kk && void 0 !== kk ? kk : mG;
-              RG.forEach((kk => {
-                console[kk] = function() {
-                  for (var Gk, Qk = arguments.length, hk = new Array(Qk), ck = 0; ck < Qk; ck++) hk[ck] = arguments[ck];
-                  PG.notify({
+        var LF, yF;
+        const EF = this.config.consoleInstrumentation,
+          VF = (null === EF || void 0 === EF ? void 0 : EF.serializeErrors) || !!(null === EF || void 0 === EF ? void 0 : EF.errorSerializer);
+        this.errorSerializer = VF ? null !== (LF = null === EF || void 0 === EF ? void 0 : EF.errorSerializer) && void 0 !== LF ? LF : fy : Py;
+        const UF = null !== (yF = null === EF || void 0 === EF ? void 0 : EF.disabledLevels) && void 0 !== yF ? yF : FF.defaultDisabledLevels,
+          ZF = function(FF) {
+            if (ay || (ay = new vy), !Ry) {
+              const LF = null !== FF && void 0 !== FF ? FF : dL;
+              wy.forEach((FF => {
+                console[FF] = function() {
+                  for (var yF, EF = arguments.length, VF = new Array(EF), UF = 0; UF < EF; UF++) VF[UF] = arguments[UF];
+                  ay.notify({
                     type: "console",
-                    level: kk,
-                    args: hk
-                  }), null === (Gk = mk[kk]) || void 0 === Gk || Gk.apply(console, hk)
+                    level: FF,
+                    args: VF
+                  }), null === (yF = LF[FF]) || void 0 === yF || yF.apply(console, VF)
                 }
-              })), LG = !0
+              })), Ry = !0
             }
-            return PG
+            return ay
           }(this.unpatchedConsole);
-        this.subscription = xk.subscribe((mk => {
+        this.subscription = ZF.subscribe((LF => {
           let {
-            level: Gk,
-            args: hk
-          } = mk;
-          if (!ck.includes(Gk)) try {
-            if (Gk !== CG.ERROR || (null === Qk || void 0 === Qk ? void 0 : Qk.consoleErrorAsLog))
-              if (Gk === CG.ERROR && (null === Qk || void 0 === Qk ? void 0 : Qk.consoleErrorAsLog)) {
+            level: yF,
+            args: VF
+          } = LF;
+          if (!UF.includes(yF)) try {
+            if (yF !== Qy.ERROR || (null === EF || void 0 === EF ? void 0 : EF.consoleErrorAsLog))
+              if (yF === Qy.ERROR && (null === EF || void 0 === EF ? void 0 : EF.consoleErrorAsLog)) {
                 const {
-                  value: mk,
-                  type: Qk,
-                  stackFrames: ck
-                } = uG(hk, this.errorSerializer);
-                this.api.pushLog(mk ? [kk.consoleErrorPrefix + mk] : hk, {
-                  level: Gk,
+                  value: LF,
+                  type: EF,
+                  stackFrames: UF
+                } = ky(VF, this.errorSerializer);
+                this.api.pushLog(LF ? [FF.consoleErrorPrefix + LF] : VF, {
+                  level: yF,
                   context: {
-                    value: null !== mk && void 0 !== mk ? mk : "",
-                    type: null !== Qk && void 0 !== Qk ? Qk : "",
-                    stackFrames: (null === ck || void 0 === ck ? void 0 : ck.length) ? TG(ck) : ""
+                    value: null !== LF && void 0 !== LF ? LF : "",
+                    type: null !== EF && void 0 !== EF ? EF : "",
+                    stackFrames: (null === UF || void 0 === UF ? void 0 : UF.length) ? fy(UF) : ""
                   }
                 })
-              } else this.api.pushLog(hk, {
-                level: Gk
+              } else this.api.pushLog(VF, {
+                level: yF
               });
             else {
               const {
-                value: mk,
-                type: Gk,
-                stackFrames: Qk
-              } = uG(hk, this.errorSerializer);
-              if (mk && !Gk && !Qk) return void this.api.pushError(new Error(kk.consoleErrorPrefix + mk));
-              this.api.pushError(new Error(kk.consoleErrorPrefix + mk), {
-                type: Gk,
-                stackFrames: Qk
+                value: LF,
+                type: yF,
+                stackFrames: EF
+              } = ky(VF, this.errorSerializer);
+              if (LF && !yF && !EF) return void this.api.pushError(new Error(FF.consoleErrorPrefix + LF));
+              this.api.pushError(new Error(FF.consoleErrorPrefix + LF), {
+                type: yF,
+                stackFrames: EF
               })
             }
-          } catch (xk) {
-            this.logError(xk)
+          } catch (ZF) {
+            this.logError(ZF)
           }
         }))
       }
       destroy() {
-        var kk;
-        null === (kk = this.subscription) || void 0 === kk || kk.unsubscribe(), this.subscription = void 0
+        var FF;
+        null === (FF = this.subscription) || void 0 === FF || FF.unsubscribe(), this.subscription = void 0
       }
     };
-    aG.defaultDisabledLevels = [CG.DEBUG, CG.TRACE, CG.LOG], aG.consoleErrorPrefix = "console.error: ";
-    const wG = [];
-    var EG = class extends QG {
+    ny.defaultDisabledLevels = [Qy.DEBUG, Qy.TRACE, Qy.LOG], ny.consoleErrorPrefix = "console.error: ";
+    const Iy = [];
+    var Dy = class extends Ly {
       constructor() {
-        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-errors", this.version = hG
+        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-errors", this.version = yy
       }
       initialize() {
         this.logDebug("Initializing"),
-          function(kk) {
-            const mk = window.onerror;
+          function(FF) {
+            const LF = window.onerror;
             window.onerror = function() {
-              for (var Gk = arguments.length, Qk = new Array(Gk), hk = 0; hk < Gk; hk++) Qk[hk] = arguments[hk];
+              for (var yF = arguments.length, EF = new Array(yF), VF = 0; VF < yF; VF++) EF[VF] = arguments[VF];
               try {
                 const {
-                  value: mk,
-                  type: Gk,
-                  stackFrames: hk
-                } = SG(Qk), ck = Qk[4];
-                if (mk) {
-                  const Qk = {
-                    type: Gk,
-                    stackFrames: hk
+                  value: LF,
+                  type: yF,
+                  stackFrames: VF
+                } = Xy(EF), UF = EF[4];
+                if (LF) {
+                  const EF = {
+                    type: yF,
+                    stackFrames: VF
                   };
-                  null != ck && (Qk.originalError = ck), kk.pushError(new Error(mk), Qk)
+                  null != UF && (EF.originalError = UF), FF.pushError(new Error(LF), EF)
                 }
               } finally {
-                null === mk || void 0 === mk || mk.apply(window, Qk)
+                null === LF || void 0 === LF || LF.apply(window, EF)
               }
             }
           }(this.api),
-          function(kk) {
-            const mk = mk => {
-              var Gk;
-              let Qk, hk, ck = mk;
-              if (ck.reason) ck = mk.reason;
-              else if (null === (Gk = mk.detail) || void 0 === Gk ? void 0 : Gk.reason) {
-                var xk;
-                ck = null === (xk = mk.detail) || void 0 === xk ? void 0 : xk.reason
+          function(FF) {
+            const LF = LF => {
+              var yF;
+              let EF, VF, UF = LF;
+              if (UF.reason) UF = LF.reason;
+              else if (null === (yF = LF.detail) || void 0 === yF ? void 0 : yF.reason) {
+                var ZF;
+                UF = null === (ZF = LF.detail) || void 0 === ZF ? void 0 : ZF.reason
               }
-              let Hk = [];
-              ak(ck) ? (Qk = `Non-Error promise rejection captured with value: ${String(ck)}`, hk = "UnhandledRejection") : [Qk, hk, Hk] = vG(ck), Qk && kk.pushError(new Error(Qk), {
-                type: hk,
-                stackFrames: Hk
+              let pF = [];
+              IF(UF) ? (EF = `Non-Error promise rejection captured with value: ${String(UF)}`, VF = "UnhandledRejection") : [EF, VF, pF] = ty(UF), EF && FF.pushError(new Error(EF), {
+                type: VF,
+                stackFrames: pF
               })
             };
-            window.addEventListener("unhandledrejection", mk), wG.push(mk)
+            window.addEventListener("unhandledrejection", LF), Iy.push(LF)
           }(this.api)
       }
     };
-    const YG = "unknown";
-    var OG = class extends QG {
+    const Wy = "unknown";
+    var Ky = class extends Ly {
       constructor() {
-        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-view", this.version = hG, this.waitingForActivation = !1, this.sendViewChangedEvent = kk => {
-          var mk;
+        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-view", this.version = yy, this.waitingForActivation = !1, this.sendViewChangedEvent = FF => {
+          var LF;
           if (this.waitingForActivation || document.prerendering) return;
-          const Gk = kk.view;
-          if (Gk && Gk.name !== (null === (mk = this.notifiedView) || void 0 === mk ? void 0 : mk.name)) {
-            var Qk, hk, ck;
-            const kk = null !== (Qk = null === (hk = this.notifiedView) || void 0 === hk ? void 0 : hk.name) && void 0 !== Qk ? Qk : YG;
-            this.notifiedView = Gk, this.api.pushEvent(om, {
-              fromView: kk,
-              toView: null !== (ck = Gk.name) && void 0 !== ck ? ck : YG
+          const yF = FF.view;
+          if (yF && yF.name !== (null === (LF = this.notifiedView) || void 0 === LF ? void 0 : LF.name)) {
+            var EF, VF, UF;
+            const FF = null !== (EF = null === (VF = this.notifiedView) || void 0 === VF ? void 0 : VF.name) && void 0 !== EF ? EF : Wy;
+            this.notifiedView = yF, this.api.pushEvent(wL, {
+              fromView: FF,
+              toView: null !== (UF = yF.name) && void 0 !== UF ? UF : Wy
             }, void 0, {
               skipDedupe: !0
             })
@@ -1319,1292 +1319,1292 @@ export const modules = {
         this.waitingForActivation = !1, this.metas.removeListener(this.sendViewChangedEvent), document.removeEventListener("prerenderingchange", this.prerenderListener)
       }
     };
-    class KG {
+    class cy {
       t;
       o = 0;
       i = [];
-      l(kk) {
-        if (kk.hadRecentInput) return;
-        const mk = this.i[0],
-          Gk = this.i.at(-1);
-        this.o && mk && Gk && kk.startTime - Gk.startTime < 1e3 && kk.startTime - mk.startTime < 5e3 ? (this.o += kk.value, this.i.push(kk)) : (this.o = kk.value, this.i = [kk]), this.t?.(kk)
+      l(FF) {
+        if (FF.hadRecentInput) return;
+        const LF = this.i[0],
+          yF = this.i.at(-1);
+        this.o && LF && yF && FF.startTime - yF.startTime < 1e3 && FF.startTime - LF.startTime < 5e3 ? (this.o += FF.value, this.i.push(FF)) : (this.o = FF.value, this.i = [FF]), this.t?.(FF)
       }
     }
-    const bG = () => {
-        const kk = performance.getEntriesByType("navigation")[0];
-        if (kk && kk.responseStart > 0 && kk.responseStart < performance.now()) return kk
+    const my = () => {
+        const FF = performance.getEntriesByType("navigation")[0];
+        if (FF && FF.responseStart > 0 && FF.responseStart < performance.now()) return FF
       },
-      tG = kk => {
+      hy = FF => {
         if ("loading" === document.readyState) return "loading";
-        const mk = bG();
-        if (mk) {
-          if (kk < mk.domInteractive) return "loading";
-          if (0 === mk.domContentLoadedEventStart || kk < mk.domContentLoadedEventStart) return "dom-interactive";
-          if (0 === mk.domComplete || kk < mk.domComplete) return "dom-content-loaded"
+        const LF = my();
+        if (LF) {
+          if (FF < LF.domInteractive) return "loading";
+          if (0 === LF.domContentLoadedEventStart || FF < LF.domContentLoadedEventStart) return "dom-interactive";
+          if (0 === LF.domComplete || FF < LF.domComplete) return "dom-content-loaded"
         }
         return "complete"
       },
-      BG = kk => {
-        const mk = kk.nodeName;
-        return 1 === kk.nodeType ? mk.toLowerCase() : mk.toUpperCase().replace(/^#/, "")
+      zy = FF => {
+        const LF = FF.nodeName;
+        return 1 === FF.nodeType ? LF.toLowerCase() : LF.toUpperCase().replace(/^#/, "")
       },
-      NG = kk => {
-        let mk = "";
+      By = FF => {
+        let LF = "";
         try {
-          for (; 9 !== kk?.nodeType;) {
-            const Gk = kk,
-              Qk = Gk.id ? "#" + Gk.id : [BG(Gk), ...Array.from(Gk.classList ?? []).sort()].join(".");
-            if (mk.length + Qk.length > 99) return mk || Qk;
-            if (mk = mk ? Qk + ">" + mk : Qk, Gk.id) break;
-            kk = Gk.parentNode
+          for (; 9 !== FF?.nodeType;) {
+            const yF = FF,
+              EF = yF.id ? "#" + yF.id : [zy(yF), ...Array.from(yF.classList ?? []).sort()].join(".");
+            if (LF.length + EF.length > 99) return LF || EF;
+            if (LF = LF ? EF + ">" + LF : EF, yF.id) break;
+            FF = yF.parentNode
           }
         } catch {}
-        return mk
+        return LF
       },
-      WG = new WeakMap;
+      oy = new WeakMap;
 
-    function VG(kk, mk) {
-      let Gk = WG.get(mk);
-      return Gk || (Gk = new WeakMap, WG.set(mk, Gk)), Gk.get(kk) || Gk.set(kk, new mk), Gk.get(kk)
+    function sy(FF, LF) {
+      let yF = oy.get(LF);
+      return yF || (yF = new WeakMap, oy.set(LF, yF)), yF.get(FF) || yF.set(FF, new LF), yF.get(FF)
     }
-    let zG = -1;
-    const AG = () => zG,
-      yG = kk => {
-        addEventListener("pageshow", (mk => {
-          mk.persisted && (zG = mk.timeStamp, kk(mk))
+    let Sy = -1;
+    const ly = () => Sy,
+      Oy = FF => {
+        addEventListener("pageshow", (LF => {
+          LF.persisted && (Sy = LF.timeStamp, FF(LF))
         }), !0)
       },
-      FG = (kk, mk, Gk, Qk) => {
-        let hk, ck;
-        return xk => {
-          mk.value >= 0 && (xk || Qk) && (ck = mk.value - (hk ?? 0), (ck || void 0 === hk) && (hk = mk.value, mk.delta = ck, mk.rating = ((kk, mk) => kk > mk[1] ? "poor" : kk > mk[0] ? "needs-improvement" : "good")(mk.value, Gk), kk(mk)))
+      jy = (FF, LF, yF, EF) => {
+        let VF, UF;
+        return ZF => {
+          LF.value >= 0 && (ZF || EF) && (UF = LF.value - (VF ?? 0), (UF || void 0 === VF) && (VF = LF.value, LF.delta = UF, LF.rating = ((FF, LF) => FF > LF[1] ? "poor" : FF > LF[0] ? "needs-improvement" : "good")(LF.value, yF), FF(LF)))
         }
       },
-      fG = kk => {
-        requestAnimationFrame((() => requestAnimationFrame((() => kk()))))
+      Yy = FF => {
+        requestAnimationFrame((() => requestAnimationFrame((() => FF()))))
       },
-      rG = () => bG()?.activationStart ?? 0;
-    let sG = -1;
-    const kQ = new Set,
-      mQ = () => "hidden" !== document.visibilityState || document.prerendering ? 1 / 0 : 0,
-      GQ = kk => {
+      xy = () => my()?.activationStart ?? 0;
+    let Ty = -1;
+    const iy = new Set,
+      dy = () => "hidden" !== document.visibilityState || document.prerendering ? 1 / 0 : 0,
+      FE = FF => {
         if ("hidden" === document.visibilityState) {
-          if ("visibilitychange" === kk.type)
-            for (const kk of kQ) kk();
-          isFinite(sG) || (sG = "visibilitychange" === kk.type ? kk.timeStamp : 0, removeEventListener("prerenderingchange", GQ, !0))
+          if ("visibilitychange" === FF.type)
+            for (const FF of iy) FF();
+          isFinite(Ty) || (Ty = "visibilitychange" === FF.type ? FF.timeStamp : 0, removeEventListener("prerenderingchange", FE, !0))
         }
       },
-      QQ = function() {
-        if (arguments.length > 0 && void 0 !== arguments[0] && arguments[0] && (sG = 1 / 0), sG < 0) {
-          const kk = rG(),
-            mk = document.prerendering ? void 0 : globalThis.performance.getEntriesByType("visibility-state").find((mk => "hidden" === mk.name && mk.startTime >= kk))?.startTime;
-          sG = mk ?? mQ(), addEventListener("visibilitychange", GQ, !0), addEventListener("prerenderingchange", GQ, !0), yG((() => {
+      LE = function() {
+        if (arguments.length > 0 && void 0 !== arguments[0] && arguments[0] && (Ty = 1 / 0), Ty < 0) {
+          const FF = xy(),
+            LF = document.prerendering ? void 0 : globalThis.performance.getEntriesByType("visibility-state").find((LF => "hidden" === LF.name && LF.startTime >= FF))?.startTime;
+          Ty = LF ?? dy(), addEventListener("visibilitychange", FE, !0), addEventListener("prerenderingchange", FE, !0), Oy((() => {
             setTimeout((() => {
-              sG = mQ()
+              Ty = dy()
             }))
           }))
         }
         return {
           get firstHiddenTime() {
-            return sG
+            return Ty
           },
-          onHidden(kk) {
-            kQ.add(kk)
+          onHidden(FF) {
+            iy.add(FF)
           }
         }
       },
-      hQ = function(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          Gk = arguments.length > 2 ? arguments[2] : void 0,
-          Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          hk = arguments.length > 4 ? arguments[4] : void 0,
-          ck = arguments.length > 5 ? arguments[5] : void 0,
-          xk = arguments.length > 6 ? arguments[6] : void 0;
-        const Hk = bG(),
-          Jk = Hk?.navigationId || 0;
-        let dk = "navigate";
-        return Gk ? dk = Gk : AG() >= 0 ? dk = "back-forward-cache" : Hk && (document.prerendering || rG() > 0 ? dk = "prerender" : document.wasDiscarded ? dk = "restore" : Hk.type && (dk = Hk.type.replace(/_/g, "-"))), {
-          name: kk,
-          value: mk,
+      yE = function(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          yF = arguments.length > 2 ? arguments[2] : void 0,
+          EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          VF = arguments.length > 4 ? arguments[4] : void 0,
+          UF = arguments.length > 5 ? arguments[5] : void 0,
+          ZF = arguments.length > 6 ? arguments[6] : void 0;
+        const pF = my(),
+          uF = pF?.navigationId || 0;
+        let HF = "navigate";
+        return yF ? HF = yF : ly() >= 0 ? HF = "back-forward-cache" : pF && (document.prerendering || xy() > 0 ? HF = "prerender" : document.wasDiscarded ? HF = "restore" : pF.type && (HF = pF.type.replace(/_/g, "-"))), {
+          name: FF,
+          value: LF,
           rating: "good",
           delta: 0,
           entries: [],
           id: `v6-${Date.now()}-${Math.floor(8999999999999*Math.random())+1e12}`,
-          navigationType: dk,
-          navigationId: Qk || Jk,
-          navigationInteractionId: hk,
-          navigationURL: ck || Hk?.name,
-          navigationStartTime: xk || 0
+          navigationType: HF,
+          navigationId: EF || uF,
+          navigationInteractionId: VF,
+          navigationURL: UF || pF?.name,
+          navigationStartTime: ZF || 0
         }
       },
-      cQ = function(kk, mk) {
-        let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      EE = function(FF, LF) {
+        let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
         try {
-          const Qk = kk.filter((kk => PerformanceObserver.supportedEntryTypes.includes(kk)));
-          if (Qk.length > 0) {
-            const kk = new PerformanceObserver((kk => {
+          const EF = FF.filter((FF => PerformanceObserver.supportedEntryTypes.includes(FF)));
+          if (EF.length > 0) {
+            const FF = new PerformanceObserver((FF => {
               queueMicrotask((() => {
-                const Gk = kk.getEntries();
-                Qk.length > 1 && Gk.sort(((kk, mk) => kk.startTime + kk.duration - (mk.startTime + mk.duration))), mk(Gk)
+                const yF = FF.getEntries();
+                EF.length > 1 && yF.sort(((FF, LF) => FF.startTime + FF.duration - (LF.startTime + LF.duration))), LF(yF)
               }))
             }));
-            for (const mk of Qk) kk.observe({
-              type: mk,
+            for (const LF of EF) FF.observe({
+              type: LF,
               buffered: !0,
-              ...Gk
+              ...yF
             });
-            return kk
+            return FF
           }
         } catch {}
       },
-      xQ = kk => globalThis.PerformanceObserver?.supportedEntryTypes?.includes("soft-navigation") && "function" == typeof globalThis.PerformanceSoftNavigation?.prototype?.getLargestInteractionContentfulPaint && kk && kk.reportSoftNavs,
-      HQ = (kk, mk) => {
-        if (kk.set(mk.navigationId, mk), kk.size > 2) {
-          const mk = kk.keys().next().value;
-          void 0 !== mk && kk.delete(mk)
+      VE = FF => globalThis.PerformanceObserver?.supportedEntryTypes?.includes("soft-navigation") && "function" == typeof globalThis.PerformanceSoftNavigation?.prototype?.getLargestInteractionContentfulPaint && FF && FF.reportSoftNavs,
+      UE = (FF, LF) => {
+        if (FF.set(LF.navigationId, LF), FF.size > 2) {
+          const LF = FF.keys().next().value;
+          void 0 !== LF && FF.delete(LF)
         }
       },
-      JQ = kk => {
-        let mk = !1;
+      ZE = FF => {
+        let LF = !1;
         return () => {
-          mk || (kk(), mk = !0)
+          LF || (FF(), LF = !0)
         }
       };
-    class dQ {
+    class pE {
       u
     }
-    const ZQ = kk => {
-        document.prerendering ? addEventListener("prerenderingchange", kk, !0) : kk()
+    const uE = FF => {
+        document.prerendering ? addEventListener("prerenderingchange", FF, !0) : FF()
       },
-      jQ = [1800, 3e3],
-      MQ = function(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const Gk = xQ(mk);
-        ZQ((() => {
-          const Qk = VG(mk, dQ),
-            hk = QQ();
-          let ck, xk = hQ("FCP");
-          const Hk = cQ(["paint"], (kk => {
-            for (const mk of kk) "first-contentful-paint" === mk.name && (Hk.disconnect(), mk.startTime < hk.firstHiddenTime && (xk.value = Math.max(mk.startTime - rG(), 0), xk.entries.push(mk), xk.navigationId = mk.navigationId || xk.navigationId, ck(!0)))
+      HE = [1800, 3e3],
+      NE = function(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const yF = VE(LF);
+        uE((() => {
+          const EF = sy(LF, pE),
+            VF = LE();
+          let UF, ZF = yE("FCP");
+          const pF = EE(["paint"], (FF => {
+            for (const LF of FF) "first-contentful-paint" === LF.name && (pF.disconnect(), LF.startTime < VF.firstHiddenTime && (ZF.value = Math.max(LF.startTime - xy(), 0), ZF.entries.push(LF), ZF.navigationId = LF.navigationId || ZF.navigationId, UF(!0)))
           }));
-          Hk && (ck = FG(kk, xk, jQ, mk.reportAllChanges), yG((Gk => {
-            xk = hQ("FCP", -1, "back-forward-cache", xk.navigationId, xk.navigationInteractionId, xk.navigationURL, AG()), ck = FG(kk, xk, jQ, mk.reportAllChanges), fG((() => {
-              xk.value = performance.now() - Gk.timeStamp, ck(!0)
+          pF && (UF = jy(FF, ZF, HE, LF.reportAllChanges), Oy((yF => {
+            ZF = yE("FCP", -1, "back-forward-cache", ZF.navigationId, ZF.navigationInteractionId, ZF.navigationURL, ly()), UF = jy(FF, ZF, HE, LF.reportAllChanges), Yy((() => {
+              ZF.value = performance.now() - yF.timeStamp, UF(!0)
             }))
-          }))), Gk && cQ(["soft-navigation"], (Gk => {
-            Gk.forEach((Gk => {
-              Qk.u && Gk.navigationId && HQ(Qk.u, Gk);
-              const hk = Math.max((Gk.presentationTime || Gk.paintTime || 0) - Gk.startTime, 0);
-              xk = hQ("FCP", hk, "soft-navigation", Gk.navigationId, Gk.interactionId, Gk.name, Gk.startTime), ck = FG(kk, xk, jQ, mk.reportAllChanges), ck(!0)
+          }))), yF && EE(["soft-navigation"], (yF => {
+            yF.forEach((yF => {
+              EF.u && yF.navigationId && UE(EF.u, yF);
+              const VF = Math.max((yF.presentationTime || yF.paintTime || 0) - yF.startTime, 0);
+              ZF = yE("FCP", VF, "soft-navigation", yF.navigationId, yF.interactionId, yF.name, yF.startTime), UF = jy(FF, ZF, HE, LF.reportAllChanges), UF(!0)
             }))
-          }), mk)
+          }), LF)
         }))
       },
-      nQ = [.1, .25],
-      eQ = kk => kk.find((kk => 1 === kk.node?.nodeType)) || kk[0];
-    let XQ = 0,
-      UQ = 1 / 0,
-      gQ = 0;
-    const lQ = kk => {
-      for (const mk of kk) mk.interactionId && (UQ = Math.min(UQ, mk.interactionId), gQ = Math.max(gQ, mk.interactionId), XQ = gQ ? (gQ - UQ) / 7 + 1 : 0)
+      rE = [.1, .25],
+      AE = FF => FF.find((FF => 1 === FF.node?.nodeType)) || FF[0];
+    let CE = 0,
+      JE = 1 / 0,
+      GE = 0;
+    const eE = FF => {
+      for (const LF of FF) LF.interactionId && (JE = Math.min(JE, LF.interactionId), GE = Math.max(GE, LF.interactionId), CE = GE ? (GE - JE) / 7 + 1 : 0)
     };
-    let pQ;
-    const qQ = () => pQ ? XQ : performance.interactionCount ?? 0;
-    class CQ {
+    let bE;
+    const vE = () => bE ? CE : performance.interactionCount ?? 0;
+    class QE {
       h = 0;
       v = [];
       p = new Map;
       m;
       M;
       T() {
-        return qQ() - this.h
+        return vE() - this.h
       }
       D() {
-        this.h = qQ(), this.v.length = 0, this.p.clear()
+        this.h = vE(), this.v.length = 0, this.p.clear()
       }
-      S(kk) {
-        const mk = this.T(),
-          Gk = Math.min(this.v.length - 1, Math.floor(mk / 50));
-        return !mk || -1 !== Gk || "soft-navigation" !== kk && "back-forward-cache" !== kk ? this.v[Gk] : {
+      S(FF) {
+        const LF = this.T(),
+          yF = Math.min(this.v.length - 1, Math.floor(LF / 50));
+        return !LF || -1 !== yF || "soft-navigation" !== FF && "back-forward-cache" !== FF ? this.v[yF] : {
           k: 8,
           id: -1,
           entries: []
         }
       }
-      l(kk) {
-        if (this.m?.(kk), !kk.interactionId) return;
-        const mk = this.v.at(-1);
-        let Gk = this.p.get(kk.interactionId);
-        if (Gk || this.v.length < 10 || kk.duration > mk.k) {
-          if (Gk ? kk.duration > Gk.k ? (Gk.entries = [kk], Gk.k = kk.duration) : kk.duration === Gk.k && kk.startTime === Gk.entries[0].startTime && Gk.entries.push(kk) : (Gk = {
-              id: kk.interactionId,
-              entries: [kk],
-              k: kk.duration
-            }, this.p.set(Gk.id, Gk), this.v.push(Gk)), this.v.sort(((kk, mk) => mk.k - kk.k)), this.v.length > 10) {
-            const kk = this.v.splice(10);
-            for (const mk of kk) this.p.delete(mk.id)
+      l(FF) {
+        if (this.m?.(FF), !FF.interactionId) return;
+        const LF = this.v.at(-1);
+        let yF = this.p.get(FF.interactionId);
+        if (yF || this.v.length < 10 || FF.duration > LF.k) {
+          if (yF ? FF.duration > yF.k ? (yF.entries = [FF], yF.k = FF.duration) : FF.duration === yF.k && FF.startTime === yF.entries[0].startTime && yF.entries.push(FF) : (yF = {
+              id: FF.interactionId,
+              entries: [FF],
+              k: FF.duration
+            }, this.p.set(yF.id, yF), this.v.push(yF)), this.v.sort(((FF, LF) => LF.k - FF.k)), this.v.length > 10) {
+            const FF = this.v.splice(10);
+            for (const LF of FF) this.p.delete(LF.id)
           }
-          this.M?.(Gk)
+          this.M?.(yF)
         }
       }
     }
-    const oQ = kk => {
-        const mk = "requestIdleCallback" in globalThis ? 1e3 : 0,
-          Gk = globalThis.requestIdleCallback || setTimeout,
-          Qk = globalThis.cancelIdleCallback || clearTimeout;
-        if ("hidden" === document.visibilityState) kk();
+    const ME = FF => {
+        const LF = "requestIdleCallback" in globalThis ? 1e3 : 0,
+          yF = globalThis.requestIdleCallback || setTimeout,
+          EF = globalThis.cancelIdleCallback || clearTimeout;
+        if ("hidden" === document.visibilityState) FF();
         else {
-          const hk = JQ(kk);
-          let ck = -1;
-          const xk = () => {
-            Qk(ck), hk()
+          const VF = ZE(FF);
+          let UF = -1;
+          const ZF = () => {
+            EF(UF), VF()
           };
-          addEventListener("visibilitychange", xk, {
+          addEventListener("visibilitychange", ZF, {
             once: !0,
             capture: !0
-          }), ck = Gk((() => {
-            removeEventListener("visibilitychange", xk, {
+          }), UF = yF((() => {
+            removeEventListener("visibilitychange", ZF, {
               capture: !0
-            }), hk()
+            }), VF()
           }), {
-            timeout: mk
+            timeout: LF
           })
         }
       },
-      RQ = [200, 500],
-      PQ = function(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const Gk = VG(mk = Object.assign({}, mk), CQ);
-        let Qk = [],
-          hk = [],
-          ck = 0;
-        const xk = new WeakMap,
-          Hk = new WeakMap;
-        let Jk = !1;
-        const dk = () => {
-            Jk || (Jk = !0, oQ(Zk))
+      wE = [200, 500],
+      aE = function(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const yF = sy(LF = Object.assign({}, LF), QE);
+        let EF = [],
+          VF = [],
+          UF = 0;
+        const ZF = new WeakMap,
+          pF = new WeakMap;
+        let uF = !1;
+        const HF = () => {
+            uF || (uF = !0, ME(NF))
           },
-          Zk = () => {
-            const kk = new Set(Gk.v.map((kk => xk.get(kk.entries[0])))),
-              mk = hk.length - 10;
-            hk = hk.filter(((Gk, Qk) => Qk >= mk || kk.has(Gk)));
-            const Hk = new Set;
-            for (const Gk of hk) {
-              const kk = jk(Gk.startTime, Gk.processingEnd);
-              for (const mk of kk) Hk.add(mk)
+          NF = () => {
+            const FF = new Set(yF.v.map((FF => ZF.get(FF.entries[0])))),
+              LF = VF.length - 10;
+            VF = VF.filter(((yF, EF) => EF >= LF || FF.has(yF)));
+            const pF = new Set;
+            for (const yF of VF) {
+              const FF = rF(yF.startTime, yF.processingEnd);
+              for (const LF of FF) pF.add(LF)
             }
-            const dk = Qk.length - 10;
-            Qk = Qk.filter(((kk, mk) => Hk.has(kk) || mk >= dk && kk.startTime > ck)), Jk = !1
+            const HF = EF.length - 10;
+            EF = EF.filter(((FF, LF) => pF.has(FF) || LF >= HF && FF.startTime > UF)), uF = !1
           };
-        Gk.m = kk => {
-          const Gk = kk.startTime + kk.duration;
-          let Qk;
-          ck = Math.max(ck, kk.processingEnd);
-          for (let ck = hk.length - 1; ck >= 0; ck--) {
-            const xk = hk[ck];
-            if (Math.abs(Gk - xk.renderTime) <= 8) {
-              Qk = xk, Qk.startTime = Math.min(kk.startTime, Qk.startTime), Qk.processingStart = Math.min(kk.processingStart, Qk.processingStart), Qk.processingEnd = Math.max(kk.processingEnd, Qk.processingEnd), mk.includeProcessedEventEntries && Qk.entries.push(kk);
+        yF.m = FF => {
+          const yF = FF.startTime + FF.duration;
+          let EF;
+          UF = Math.max(UF, FF.processingEnd);
+          for (let UF = VF.length - 1; UF >= 0; UF--) {
+            const ZF = VF[UF];
+            if (Math.abs(yF - ZF.renderTime) <= 8) {
+              EF = ZF, EF.startTime = Math.min(FF.startTime, EF.startTime), EF.processingStart = Math.min(FF.processingStart, EF.processingStart), EF.processingEnd = Math.max(FF.processingEnd, EF.processingEnd), LF.includeProcessedEventEntries && EF.entries.push(FF);
               break
             }
           }
-          Qk || (Qk = {
-            startTime: kk.startTime,
-            processingStart: kk.processingStart,
-            processingEnd: kk.processingEnd,
-            renderTime: Gk,
-            entries: mk.includeProcessedEventEntries ? [kk] : []
-          }, hk.push(Qk)), kk.interactionId && xk.set(kk, Qk), dk()
-        }, Gk.M = kk => {
-          if (!Hk.get(kk)) {
-            const Gk = kk.entries.find((kk => kk.target))?.target;
-            if (Gk) {
-              const Qk = mk.generateTarget?.(Gk) ?? NG(Gk);
-              Hk.set(kk, Qk)
+          EF || (EF = {
+            startTime: FF.startTime,
+            processingStart: FF.processingStart,
+            processingEnd: FF.processingEnd,
+            renderTime: yF,
+            entries: LF.includeProcessedEventEntries ? [FF] : []
+          }, VF.push(EF)), FF.interactionId && ZF.set(FF, EF), HF()
+        }, yF.M = FF => {
+          if (!pF.get(FF)) {
+            const yF = FF.entries.find((FF => FF.target))?.target;
+            if (yF) {
+              const EF = LF.generateTarget?.(yF) ?? By(yF);
+              pF.set(FF, EF)
             } else {
-              const mk = kk.entries.find((kk => kk.targetSelector))?.targetSelector;
-              mk && Hk.set(kk, mk)
+              const LF = FF.entries.find((FF => FF.targetSelector))?.targetSelector;
+              LF && pF.set(FF, LF)
             }
           }
         };
-        const jk = (kk, mk) => {
-          const Gk = [];
-          for (const hk of Qk)
-            if (!(hk.startTime + hk.duration < kk)) {
-              if (hk.startTime > mk) break;
-              Gk.push(hk)
-            } return Gk
+        const rF = (FF, LF) => {
+          const yF = [];
+          for (const VF of EF)
+            if (!(VF.startTime + VF.duration < FF)) {
+              if (VF.startTime > LF) break;
+              yF.push(VF)
+            } return yF
         };
-        cQ(["long-animation-frame"], (kk => {
-            Qk = Qk.concat(kk), dk()
-          }), mk),
-          function(kk) {
-            let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        EE(["long-animation-frame"], (FF => {
+            EF = EF.concat(FF), HF()
+          }), LF),
+          function(FF) {
+            let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
             if (!globalThis.PerformanceEventTiming || !("interactionId" in PerformanceEventTiming.prototype)) return;
-            const Gk = QQ();
-            ZQ((() => {
-              "interactionCount" in performance || pQ || (pQ = cQ(["event"], lQ, {
+            const yF = LE();
+            uE((() => {
+              "interactionCount" in performance || bE || (bE = EE(["event"], eE, {
                 durationThreshold: 0
               }));
-              let Qk, hk = hQ("INP");
-              const ck = VG(mk, CQ),
-                xk = (Gk, xk, Hk, Jk, dk) => {
-                  ck.D(), hk = hQ("INP", -1, Gk, xk, Hk, Jk, dk), Qk = FG(kk, hk, RQ, mk.reportAllChanges)
+              let EF, VF = yE("INP");
+              const UF = sy(LF, QE),
+                ZF = (yF, ZF, pF, uF, HF) => {
+                  UF.D(), VF = yE("INP", -1, yF, ZF, pF, uF, HF), EF = jy(FF, VF, wE, LF.reportAllChanges)
                 },
-                Hk = () => {
-                  const kk = ck.S(hk.navigationType);
-                  kk && kk.k !== hk.value && (hk.value = kk.k, hk.entries = kk.entries, Qk())
+                pF = () => {
+                  const FF = UF.S(VF.navigationType);
+                  FF && FF.k !== VF.value && (VF.value = FF.k, VF.entries = FF.entries, EF())
                 },
-                Jk = kk => {
-                  Hk(), Qk(!0), xk("soft-navigation", kk.navigationId, kk.interactionId, kk.name, kk.startTime)
+                uF = FF => {
+                  pF(), EF(!0), ZF("soft-navigation", FF.navigationId, FF.interactionId, FF.name, FF.startTime)
                 },
-                dk = function(kk) {
-                  let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-                  oQ((() => {
-                    for (const mk of kk) "soft-navigation" !== mk.entryType ? ck.l(mk) : Jk(mk);
-                    Hk(), mk && Qk(!0)
+                HF = function(FF) {
+                  let LF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+                  ME((() => {
+                    for (const LF of FF) "soft-navigation" !== LF.entryType ? UF.l(LF) : uF(LF);
+                    pF(), LF && EF(!0)
                   }))
                 },
-                Zk = ["event", "first-input"];
-              xQ(mk) && Zk.push("soft-navigation");
-              const jk = cQ(Zk, dk, {
-                ...mk,
-                durationThreshold: mk.durationThreshold ?? 40
+                NF = ["event", "first-input"];
+              VE(LF) && NF.push("soft-navigation");
+              const rF = EE(NF, HF, {
+                ...LF,
+                durationThreshold: LF.durationThreshold ?? 40
               });
-              Qk = FG(kk, hk, RQ, mk.reportAllChanges), jk && (Gk.onHidden((() => {
-                dk(jk.takeRecords(), !0)
-              })), yG((() => {
-                xk("back-forward-cache", hk.navigationId, hk.navigationInteractionId, hk.navigationURL, AG())
+              EF = jy(FF, VF, wE, LF.reportAllChanges), rF && (yF.onHidden((() => {
+                HF(rF.takeRecords(), !0)
+              })), Oy((() => {
+                ZF("back-forward-cache", VF.navigationId, VF.navigationInteractionId, VF.navigationURL, ly())
               })))
             }))
-          }((mk => {
-            kk((kk => {
-              if (0 === kk.entries.length) {
-                const mk = kk.navigationStartTime || 0,
-                  Gk = {
+          }((LF => {
+            FF((FF => {
+              if (0 === FF.entries.length) {
+                const LF = FF.navigationStartTime || 0,
+                  yF = {
                     processedEventEntries: [],
                     longAnimationFrameEntries: [],
                     inputDelay: 0,
                     processingDuration: 0,
-                    presentationDelay: kk.value,
-                    loadState: tG(mk)
+                    presentationDelay: FF.value,
+                    loadState: hy(LF)
                   };
-                return Object.assign(kk, {
-                  attribution: Gk
+                return Object.assign(FF, {
+                  attribution: yF
                 })
               }
-              const mk = kk.entries[0],
-                Qk = xk.get(mk),
-                hk = Math.max(Qk.processingStart, mk.startTime),
-                ck = Math.max(mk.startTime + mk.duration, hk),
-                Jk = Math.min(Qk.processingEnd, ck),
-                dk = Qk.entries.sort(((kk, mk) => kk.processingStart - mk.processingStart)),
-                Zk = jk(mk.startTime, Jk),
-                Mk = Gk.p.get(mk.interactionId),
-                nk = {
-                  interactionTarget: Hk.get(Mk),
-                  interactionType: mk.name.startsWith("key") ? "keyboard" : "pointer",
-                  interactionTime: mk.startTime,
-                  nextPaintTime: ck,
-                  processedEventEntries: dk,
-                  longAnimationFrameEntries: Zk,
-                  inputDelay: hk - mk.startTime,
-                  processingDuration: Jk - hk,
-                  presentationDelay: ck - Jk,
-                  loadState: tG(mk.startTime),
+              const LF = FF.entries[0],
+                EF = ZF.get(LF),
+                VF = Math.max(EF.processingStart, LF.startTime),
+                UF = Math.max(LF.startTime + LF.duration, VF),
+                uF = Math.min(EF.processingEnd, UF),
+                HF = EF.entries.sort(((FF, LF) => FF.processingStart - LF.processingStart)),
+                NF = rF(LF.startTime, uF),
+                AF = yF.p.get(LF.interactionId),
+                CF = {
+                  interactionTarget: pF.get(AF),
+                  interactionType: LF.name.startsWith("key") ? "keyboard" : "pointer",
+                  interactionTime: LF.startTime,
+                  nextPaintTime: UF,
+                  processedEventEntries: HF,
+                  longAnimationFrameEntries: NF,
+                  inputDelay: VF - LF.startTime,
+                  processingDuration: uF - VF,
+                  presentationDelay: UF - uF,
+                  loadState: hy(LF.startTime),
                   longestScript: void 0,
                   totalScriptDuration: void 0,
                   totalStyleAndLayoutDuration: void 0,
                   totalPaintDuration: void 0,
                   totalUnattributedDuration: void 0
                 };
-              return (kk => {
-                const mk = kk.interactionTime,
-                  Gk = kk.nextPaintTime;
-                if (!kk.longAnimationFrameEntries?.length || !mk || !Gk) return;
-                const Qk = kk.inputDelay,
-                  hk = kk.processingDuration;
-                let ck, xk, Hk = 0,
-                  Jk = 0,
-                  dk = 0,
-                  Zk = 0;
-                for (const nk of kk.longAnimationFrameEntries) {
-                  Jk = Jk + nk.startTime + nk.duration - nk.styleAndLayoutStart;
-                  for (const kk of nk.scripts) {
-                    const Gk = kk.startTime + kk.duration;
-                    if (Gk < mk) continue;
-                    const dk = Gk - Math.max(mk, kk.startTime),
-                      jk = kk.duration ? dk / kk.duration * kk.forcedStyleAndLayoutDuration : 0;
-                    Hk += dk - jk, Jk += jk, dk > Zk && (xk = kk.startTime < mk + Qk ? "input-delay" : kk.startTime >= mk + Qk + hk ? "presentation-delay" : "processing-duration", ck = kk, Zk = dk)
+              return (FF => {
+                const LF = FF.interactionTime,
+                  yF = FF.nextPaintTime;
+                if (!FF.longAnimationFrameEntries?.length || !LF || !yF) return;
+                const EF = FF.inputDelay,
+                  VF = FF.processingDuration;
+                let UF, ZF, pF = 0,
+                  uF = 0,
+                  HF = 0,
+                  NF = 0;
+                for (const CF of FF.longAnimationFrameEntries) {
+                  uF = uF + CF.startTime + CF.duration - CF.styleAndLayoutStart;
+                  for (const FF of CF.scripts) {
+                    const yF = FF.startTime + FF.duration;
+                    if (yF < LF) continue;
+                    const HF = yF - Math.max(LF, FF.startTime),
+                      rF = FF.duration ? HF / FF.duration * FF.forcedStyleAndLayoutDuration : 0;
+                    pF += HF - rF, uF += rF, HF > NF && (ZF = FF.startTime < LF + EF ? "input-delay" : FF.startTime >= LF + EF + VF ? "presentation-delay" : "processing-duration", UF = FF, NF = HF)
                   }
                 }
-                const jk = kk.longAnimationFrameEntries.at(-1),
-                  Mk = jk ? jk.startTime + jk.duration : 0;
-                Mk >= mk + Qk + hk && (dk = Gk - Mk), ck && xk && (kk.longestScript = {
-                  entry: ck,
-                  subpart: xk,
-                  intersectingDuration: Zk
-                }), kk.totalScriptDuration = Hk, kk.totalStyleAndLayoutDuration = Jk, kk.totalPaintDuration = dk, kk.totalUnattributedDuration = Gk - mk - Hk - Jk - dk
-              })(nk), Object.assign(kk, {
-                attribution: nk
+                const rF = FF.longAnimationFrameEntries.at(-1),
+                  AF = rF ? rF.startTime + rF.duration : 0;
+                AF >= LF + EF + VF && (HF = yF - AF), UF && ZF && (FF.longestScript = {
+                  entry: UF,
+                  subpart: ZF,
+                  intersectingDuration: NF
+                }), FF.totalScriptDuration = pF, FF.totalStyleAndLayoutDuration = uF, FF.totalPaintDuration = HF, FF.totalUnattributedDuration = yF - LF - pF - uF - HF
+              })(CF), Object.assign(FF, {
+                attribution: CF
               })
-            })(mk))
-          }), mk)
+            })(LF))
+          }), LF)
       };
-    class LQ {
+    class RE {
       m;
       u;
-      l(kk) {
-        this.m?.(kk)
+      l(FF) {
+        this.m?.(FF)
       }
     }
-    const iQ = [2500, 4e3];
-    let IQ = 50;
-    const TQ = [];
-    cQ(["resource"], (kk => {
-      for (const mk of kk) TQ.push(mk), TQ.length > IQ && TQ.shift()
+    const qE = [2500, 4e3];
+    let gE = 50;
+    const fE = [];
+    EE(["resource"], (FF => {
+      for (const LF of FF) fE.push(LF), fE.length > gE && fE.shift()
     }));
-    const vQ = [800, 1800],
-      SQ = kk => {
-        document.prerendering ? ZQ((() => SQ(kk))) : "complete" !== document.readyState ? addEventListener("load", (() => SQ(kk)), !0) : setTimeout(kk)
+    const tE = [800, 1800],
+      XE = FF => {
+        document.prerendering ? uE((() => XE(FF))) : "complete" !== document.readyState ? addEventListener("load", (() => XE(FF)), !0) : setTimeout(FF)
       },
-      uQ = "load_state",
-      DQ = "time_to_first_byte";
-    var aQ = class {
-        constructor(kk, mk) {
-          this.corePushMeasurement = kk, this.webVitalConfig = mk
+      kE = "load_state",
+      PE = "time_to_first_byte";
+    var nE = class {
+        constructor(FF, LF) {
+          this.corePushMeasurement = FF, this.webVitalConfig = LF
         }
         initialize() {
           this.measureCLS(), this.measureFCP(), this.measureINP(), this.measureLCP(), this.measureTTFB()
         }
         measureCLS() {
-          var kk;
-          ! function(kk) {
-            let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-            const Gk = VG(mk = Object.assign({}, mk), KG),
-              Qk = new WeakMap;
-            Gk.t = kk => {
-                if (kk?.sources?.length) {
-                  const Gk = eQ(kk.sources),
-                    hk = Gk?.node;
-                  if (hk) {
-                    const kk = mk.generateTarget?.(hk) ?? NG(hk);
-                    Qk.set(Gk, kk)
+          var FF;
+          ! function(FF) {
+            let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+            const yF = sy(LF = Object.assign({}, LF), cy),
+              EF = new WeakMap;
+            yF.t = FF => {
+                if (FF?.sources?.length) {
+                  const yF = AE(FF.sources),
+                    VF = yF?.node;
+                  if (VF) {
+                    const FF = LF.generateTarget?.(VF) ?? By(VF);
+                    EF.set(yF, FF)
                   }
                 }
               },
-              function(kk) {
-                let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-                const Gk = QQ();
-                MQ(JQ((() => {
-                  let Qk, hk = hQ("CLS", 0);
-                  const ck = VG(mk, KG),
-                    xk = (Gk, xk, Hk, Jk, dk) => {
-                      hk = hQ("CLS", 0, Gk, xk, Hk, Jk, dk), ck.o = 0, Qk = FG(kk, hk, nQ, mk.reportAllChanges)
+              function(FF) {
+                let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+                const yF = LE();
+                NE(ZE((() => {
+                  let EF, VF = yE("CLS", 0);
+                  const UF = sy(LF, cy),
+                    ZF = (yF, ZF, pF, uF, HF) => {
+                      VF = yE("CLS", 0, yF, ZF, pF, uF, HF), UF.o = 0, EF = jy(FF, VF, rE, LF.reportAllChanges)
                     },
-                    Hk = function() {
-                      let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-                      ck.o > hk.value && (hk.value = ck.o, hk.entries = ck.i), Qk(kk)
+                    pF = function() {
+                      let FF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+                      UF.o > VF.value && (VF.value = UF.o, VF.entries = UF.i), EF(FF)
                     },
-                    Jk = kk => {
-                      Hk(!0), xk("soft-navigation", kk.navigationId, kk.interactionId, kk.name, kk.startTime)
+                    uF = FF => {
+                      pF(!0), ZF("soft-navigation", FF.navigationId, FF.interactionId, FF.name, FF.startTime)
                     },
-                    dk = kk => {
-                      for (const mk of kk) "soft-navigation" !== mk.entryType ? ck.l(mk) : Jk(mk);
-                      Hk()
+                    HF = FF => {
+                      for (const LF of FF) "soft-navigation" !== LF.entryType ? UF.l(LF) : uF(LF);
+                      pF()
                     },
-                    Zk = ["layout-shift"];
-                  xQ(mk) && Zk.push("soft-navigation");
-                  const jk = cQ(Zk, dk);
-                  jk && (Qk = FG(kk, hk, nQ, mk.reportAllChanges), Gk.onHidden((() => {
-                    dk(jk.takeRecords()), Qk(!0)
-                  })), yG((() => {
-                    xk("back-forward-cache", hk.navigationId, hk.navigationInteractionId, hk.navigationURL, AG()), fG(Qk)
-                  })), setTimeout(Qk))
+                    NF = ["layout-shift"];
+                  VE(LF) && NF.push("soft-navigation");
+                  const rF = EE(NF, HF);
+                  rF && (EF = jy(FF, VF, rE, LF.reportAllChanges), yF.onHidden((() => {
+                    HF(rF.takeRecords()), EF(!0)
+                  })), Oy((() => {
+                    ZF("back-forward-cache", VF.navigationId, VF.navigationInteractionId, VF.navigationURL, ly()), Yy(EF)
+                  })), setTimeout(EF))
                 })))
-              }((mk => {
-                kk((kk => {
-                  let mk = {};
-                  if (kk.entries.length) {
-                    const Gk = kk.entries.reduce(((kk, mk) => kk.value > mk.value ? kk : mk));
-                    if (Gk?.sources?.length) {
-                      const kk = eQ(Gk.sources);
-                      kk && (mk = {
-                        largestShiftTarget: Qk.get(kk),
-                        largestShiftTime: Gk.startTime,
-                        largestShiftValue: Gk.value,
-                        largestShiftSource: kk,
-                        largestShiftEntry: Gk,
-                        loadState: tG(Gk.startTime)
+              }((LF => {
+                FF((FF => {
+                  let LF = {};
+                  if (FF.entries.length) {
+                    const yF = FF.entries.reduce(((FF, LF) => FF.value > LF.value ? FF : LF));
+                    if (yF?.sources?.length) {
+                      const FF = AE(yF.sources);
+                      FF && (LF = {
+                        largestShiftTarget: EF.get(FF),
+                        largestShiftTime: yF.startTime,
+                        largestShiftValue: yF.value,
+                        largestShiftSource: FF,
+                        largestShiftEntry: yF,
+                        loadState: hy(yF.startTime)
                       })
                     }
                   }
-                  return Object.assign(kk, {
-                    attribution: mk
+                  return Object.assign(FF, {
+                    attribution: LF
                   })
-                })(mk))
-              }), mk)
-          }((kk => {
+                })(LF))
+              }), LF)
+          }((FF => {
             const {
-              loadState: mk,
-              largestShiftValue: Gk,
-              largestShiftTime: Qk,
-              largestShiftTarget: hk
-            } = kk.attribution, ck = this.buildInitialValues(kk);
-            this.addIfPresent(ck, "largest_shift_value", Gk), this.addIfPresent(ck, "largest_shift_time", Qk);
-            const xk = this.buildInitialContext(kk);
-            this.addIfPresent(xk, uQ, mk), this.addIfPresent(xk, "largest_shift_target", hk), this.pushMeasurement(ck, xk)
+              loadState: LF,
+              largestShiftValue: yF,
+              largestShiftTime: EF,
+              largestShiftTarget: VF
+            } = FF.attribution, UF = this.buildInitialValues(FF);
+            this.addIfPresent(UF, "largest_shift_value", yF), this.addIfPresent(UF, "largest_shift_time", EF);
+            const ZF = this.buildInitialContext(FF);
+            this.addIfPresent(ZF, kE, LF), this.addIfPresent(ZF, "largest_shift_target", VF), this.pushMeasurement(UF, ZF)
           }), {
-            reportAllChanges: null === (kk = this.webVitalConfig) || void 0 === kk ? void 0 : kk.reportAllChanges
+            reportAllChanges: null === (FF = this.webVitalConfig) || void 0 === FF ? void 0 : FF.reportAllChanges
           })
         }
         measureFCP() {
-          var kk;
-          ! function(kk) {
-            let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-            const Gk = VG(mk = Object.assign({}, mk), dQ);
-            xQ(mk) && (Gk.u = new Map), MQ((mk => {
-              kk((kk => {
-                let mk = {
+          var FF;
+          ! function(FF) {
+            let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+            const yF = sy(LF = Object.assign({}, LF), pE);
+            VE(LF) && (yF.u = new Map), NE((LF => {
+              FF((FF => {
+                let LF = {
                   timeToFirstByte: 0,
-                  firstByteToFCP: kk.value,
-                  loadState: tG(AG())
+                  firstByteToFCP: FF.value,
+                  loadState: hy(ly())
                 };
-                if ("soft-navigation" !== kk.navigationType) {
-                  if (kk.entries.length) {
-                    const Gk = bG(),
-                      Qk = kk.entries.at(-1);
-                    if (Gk) {
-                      const hk = Gk.responseStart,
-                        ck = Gk.activationStart || 0,
-                        xk = Math.max(0, hk - ck);
-                      mk = {
-                        timeToFirstByte: xk,
-                        firstByteToFCP: kk.value - xk,
-                        loadState: tG(kk.entries[0].startTime),
-                        navigationEntry: Gk,
-                        fcpEntry: Qk
+                if ("soft-navigation" !== FF.navigationType) {
+                  if (FF.entries.length) {
+                    const yF = my(),
+                      EF = FF.entries.at(-1);
+                    if (yF) {
+                      const VF = yF.responseStart,
+                        UF = yF.activationStart || 0,
+                        ZF = Math.max(0, VF - UF);
+                      LF = {
+                        timeToFirstByte: ZF,
+                        firstByteToFCP: FF.value - ZF,
+                        loadState: hy(FF.entries[0].startTime),
+                        navigationEntry: yF,
+                        fcpEntry: EF
                       }
                     }
                   }
                 } else {
-                  const Qk = Gk.u?.get(kk.navigationId);
-                  Qk && (mk = {
+                  const EF = yF.u?.get(FF.navigationId);
+                  EF && (LF = {
                     timeToFirstByte: 0,
-                    firstByteToFCP: kk.value,
+                    firstByteToFCP: FF.value,
                     loadState: "complete",
-                    navigationEntry: Qk
+                    navigationEntry: EF
                   })
                 }
-                return Object.assign(kk, {
-                  attribution: mk
+                return Object.assign(FF, {
+                  attribution: LF
                 })
-              })(mk))
-            }), mk)
-          }((kk => {
+              })(LF))
+            }), LF)
+          }((FF => {
             const {
-              firstByteToFCP: mk,
-              timeToFirstByte: Gk,
-              loadState: Qk
-            } = kk.attribution, hk = this.buildInitialValues(kk);
-            this.addIfPresent(hk, "first_byte_to_fcp", mk), this.addIfPresent(hk, DQ, Gk);
-            const ck = this.buildInitialContext(kk);
-            this.addIfPresent(ck, uQ, Qk), this.pushMeasurement(hk, ck)
+              firstByteToFCP: LF,
+              timeToFirstByte: yF,
+              loadState: EF
+            } = FF.attribution, VF = this.buildInitialValues(FF);
+            this.addIfPresent(VF, "first_byte_to_fcp", LF), this.addIfPresent(VF, PE, yF);
+            const UF = this.buildInitialContext(FF);
+            this.addIfPresent(UF, kE, EF), this.pushMeasurement(VF, UF)
           }), {
-            reportAllChanges: null === (kk = this.webVitalConfig) || void 0 === kk ? void 0 : kk.reportAllChanges
+            reportAllChanges: null === (FF = this.webVitalConfig) || void 0 === FF ? void 0 : FF.reportAllChanges
           })
         }
         measureINP() {
-          var kk;
-          PQ((kk => {
-            var mk;
+          var FF;
+          aE((FF => {
+            var LF;
             const {
-              interactionTime: Gk,
-              presentationDelay: Qk,
-              inputDelay: hk,
-              processingDuration: ck,
-              nextPaintTime: xk,
-              loadState: Hk,
-              interactionTarget: Jk,
-              interactionType: dk,
-              totalScriptDuration: Zk,
-              totalStyleAndLayoutDuration: jk,
-              totalPaintDuration: Mk,
-              totalUnattributedDuration: nk,
-              longestScript: ek
-            } = kk.attribution, Xk = this.buildInitialValues(kk);
-            this.addIfPresent(Xk, "interaction_time", Gk), this.addIfPresent(Xk, "presentation_delay", Qk), this.addIfPresent(Xk, "input_delay", hk), this.addIfPresent(Xk, "processing_duration", ck), this.addIfPresent(Xk, "next_paint_time", xk), this.addNumberIfDefined(Xk, "total_script_duration", Zk), this.addNumberIfDefined(Xk, "total_style_and_layout_duration", jk), this.addNumberIfDefined(Xk, "total_paint_duration", Mk), this.addNumberIfDefined(Xk, "total_unattributed_duration", nk), this.addNumberIfDefined(Xk, "longest_script_intersecting_duration", null === ek || void 0 === ek ? void 0 : ek.intersectingDuration);
-            const Uk = this.buildInitialContext(kk);
-            this.addIfPresent(Uk, uQ, Hk), this.addIfPresent(Uk, "interaction_target", Jk), this.addIfPresent(Uk, "interaction_type", dk), this.addIfPresent(Uk, "longest_script_subpart", null === ek || void 0 === ek ? void 0 : ek.subpart), this.addIfPresent(Uk, "longest_script_invoker_type", null === ek || void 0 === ek ? void 0 : ek.entry.invokerType), (null === (mk = this.webVitalConfig) || void 0 === mk ? void 0 : mk.trackAttributionSources) && (this.addIfPresent(Uk, "longest_script_invoker", null === ek || void 0 === ek ? void 0 : ek.entry.invoker), this.addIfPresent(Uk, "longest_script_source_url", null === ek || void 0 === ek ? void 0 : ek.entry.sourceURL), this.addIfPresent(Uk, "longest_script_source_function_name", null === ek || void 0 === ek ? void 0 : ek.entry.sourceFunctionName), this.addIfPresent(Uk, "longest_script_source_char_position", void 0 !== (null === ek || void 0 === ek ? void 0 : ek.entry.sourceCharPosition) ? String(ek.entry.sourceCharPosition) : void 0)), this.pushMeasurement(Xk, Uk)
+              interactionTime: yF,
+              presentationDelay: EF,
+              inputDelay: VF,
+              processingDuration: UF,
+              nextPaintTime: ZF,
+              loadState: pF,
+              interactionTarget: uF,
+              interactionType: HF,
+              totalScriptDuration: NF,
+              totalStyleAndLayoutDuration: rF,
+              totalPaintDuration: AF,
+              totalUnattributedDuration: CF,
+              longestScript: JF
+            } = FF.attribution, GF = this.buildInitialValues(FF);
+            this.addIfPresent(GF, "interaction_time", yF), this.addIfPresent(GF, "presentation_delay", EF), this.addIfPresent(GF, "input_delay", VF), this.addIfPresent(GF, "processing_duration", UF), this.addIfPresent(GF, "next_paint_time", ZF), this.addNumberIfDefined(GF, "total_script_duration", NF), this.addNumberIfDefined(GF, "total_style_and_layout_duration", rF), this.addNumberIfDefined(GF, "total_paint_duration", AF), this.addNumberIfDefined(GF, "total_unattributed_duration", CF), this.addNumberIfDefined(GF, "longest_script_intersecting_duration", null === JF || void 0 === JF ? void 0 : JF.intersectingDuration);
+            const eF = this.buildInitialContext(FF);
+            this.addIfPresent(eF, kE, pF), this.addIfPresent(eF, "interaction_target", uF), this.addIfPresent(eF, "interaction_type", HF), this.addIfPresent(eF, "longest_script_subpart", null === JF || void 0 === JF ? void 0 : JF.subpart), this.addIfPresent(eF, "longest_script_invoker_type", null === JF || void 0 === JF ? void 0 : JF.entry.invokerType), (null === (LF = this.webVitalConfig) || void 0 === LF ? void 0 : LF.trackAttributionSources) && (this.addIfPresent(eF, "longest_script_invoker", null === JF || void 0 === JF ? void 0 : JF.entry.invoker), this.addIfPresent(eF, "longest_script_source_url", null === JF || void 0 === JF ? void 0 : JF.entry.sourceURL), this.addIfPresent(eF, "longest_script_source_function_name", null === JF || void 0 === JF ? void 0 : JF.entry.sourceFunctionName), this.addIfPresent(eF, "longest_script_source_char_position", void 0 !== (null === JF || void 0 === JF ? void 0 : JF.entry.sourceCharPosition) ? String(JF.entry.sourceCharPosition) : void 0)), this.pushMeasurement(GF, eF)
           }), {
-            reportAllChanges: null === (kk = this.webVitalConfig) || void 0 === kk ? void 0 : kk.reportAllChanges
+            reportAllChanges: null === (FF = this.webVitalConfig) || void 0 === FF ? void 0 : FF.reportAllChanges
           })
         }
         measureLCP() {
-          var kk;
-          ! function(kk) {
-            let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-            null != (mk = Object.assign({}, mk)).resourceBufferSize && (IQ = mk.resourceBufferSize);
-            const Gk = VG(mk, LQ),
-              Qk = new WeakMap;
-            xQ(mk) && (Gk.u = new Map), Gk.m = kk => {
-                const Gk = kk.element;
-                if (Gk) {
-                  const hk = mk.generateTarget?.(Gk) ?? NG(Gk);
-                  Qk.set(kk, hk)
-                } else kk.id && Qk.set(kk, `#${kk.id}`)
+          var FF;
+          ! function(FF) {
+            let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+            null != (LF = Object.assign({}, LF)).resourceBufferSize && (gE = LF.resourceBufferSize);
+            const yF = sy(LF, RE),
+              EF = new WeakMap;
+            VE(LF) && (yF.u = new Map), yF.m = FF => {
+                const yF = FF.element;
+                if (yF) {
+                  const VF = LF.generateTarget?.(yF) ?? By(yF);
+                  EF.set(FF, VF)
+                } else FF.id && EF.set(FF, `#${FF.id}`)
               },
-              function(kk) {
-                let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-                  Gk = !1;
-                const Qk = xQ(mk);
-                ZQ((() => {
-                  let hk, ck = QQ(),
-                    xk = hQ("LCP");
-                  const Hk = VG(mk, LQ),
-                    Jk = (Qk, Hk, Jk, dk, Zk) => {
-                      xk = hQ("LCP", -1, Qk, Hk, Jk, dk, Zk), hk = FG(kk, xk, iQ, mk.reportAllChanges), Gk = !1, "soft-navigation" === Qk && (ck = QQ(!0))
+              function(FF) {
+                let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+                  yF = !1;
+                const EF = VE(LF);
+                uE((() => {
+                  let VF, UF = LE(),
+                    ZF = yE("LCP");
+                  const pF = sy(LF, RE),
+                    uF = (EF, pF, uF, HF, NF) => {
+                      ZF = yE("LCP", -1, EF, pF, uF, HF, NF), VF = jy(FF, ZF, qE, LF.reportAllChanges), yF = !1, "soft-navigation" === EF && (UF = LE(!0))
                     },
-                    dk = kk => {
-                      Hk.u && kk.navigationId && HQ(Hk.u, kk), Gk || hk(!0), Jk("soft-navigation", kk.navigationId, kk.interactionId, kk.name, kk.startTime);
-                      const mk = kk.getLargestInteractionContentfulPaint?.();
-                      mk && Zk([mk])
+                    HF = FF => {
+                      pF.u && FF.navigationId && UE(pF.u, FF), yF || VF(!0), uF("soft-navigation", FF.navigationId, FF.interactionId, FF.name, FF.startTime);
+                      const LF = FF.getLargestInteractionContentfulPaint?.();
+                      LF && NF([LF])
                     },
-                    Zk = kk => {
-                      mk.reportAllChanges || Qk || (kk = kk.slice(-1));
-                      for (const mk of kk) {
-                        if (!mk) continue;
-                        if ("soft-navigation" === mk.entryType) {
-                          dk(mk);
+                    NF = FF => {
+                      LF.reportAllChanges || EF || (FF = FF.slice(-1));
+                      for (const LF of FF) {
+                        if (!LF) continue;
+                        if ("soft-navigation" === LF.entryType) {
+                          HF(LF);
                           continue
                         }
-                        let kk = 0,
-                          Gk = [],
-                          Qk = mk.startTime;
-                        if ("largest-contentful-paint" === mk.entryType) kk = Math.max(mk.startTime - rG(), 0), Hk.l(mk), Gk = [mk];
-                        else if ("interaction-contentful-paint" === mk.entryType) {
-                          const hk = mk;
-                          if (!xk.navigationId) continue;
-                          if ("interactionId" in hk && hk.interactionId != xk.navigationInteractionId) continue;
-                          Qk = hk.largestContentfulPaint?.renderTime || 0, kk = Math.max(Qk - mk.startTime, 0), hk.largestContentfulPaint && (Hk.l(hk.largestContentfulPaint), Gk = [hk.largestContentfulPaint])
+                        let FF = 0,
+                          yF = [],
+                          EF = LF.startTime;
+                        if ("largest-contentful-paint" === LF.entryType) FF = Math.max(LF.startTime - xy(), 0), pF.l(LF), yF = [LF];
+                        else if ("interaction-contentful-paint" === LF.entryType) {
+                          const VF = LF;
+                          if (!ZF.navigationId) continue;
+                          if ("interactionId" in VF && VF.interactionId != ZF.navigationInteractionId) continue;
+                          EF = VF.largestContentfulPaint?.renderTime || 0, FF = Math.max(EF - LF.startTime, 0), VF.largestContentfulPaint && (pF.l(VF.largestContentfulPaint), yF = [VF.largestContentfulPaint])
                         }
-                        Qk < ck.firstHiddenTime && (xk.value = kk, xk.entries = Gk, hk())
+                        EF < UF.firstHiddenTime && (ZF.value = FF, ZF.entries = yF, VF())
                       }
                     },
-                    jk = ["largest-contentful-paint"];
-                  Qk && jk.push("interaction-contentful-paint", "soft-navigation");
-                  const Mk = cQ(jk, Zk);
-                  if (Mk) {
-                    hk = FG(kk, xk, iQ, mk.reportAllChanges);
-                    const ck = ["keydown", "click", "visibilitychange"],
-                      Hk = kk => {
-                        if (kk.isTrusted && !Gk) {
-                          const kk = xk.id;
-                          oQ((() => {
-                            if (!Gk) {
-                              if (!Qk) {
-                                Mk.disconnect();
-                                for (const kk of ck) removeEventListener(kk, Hk, {
+                    rF = ["largest-contentful-paint"];
+                  EF && rF.push("interaction-contentful-paint", "soft-navigation");
+                  const AF = EE(rF, NF);
+                  if (AF) {
+                    VF = jy(FF, ZF, qE, LF.reportAllChanges);
+                    const UF = ["keydown", "click", "visibilitychange"],
+                      pF = FF => {
+                        if (FF.isTrusted && !yF) {
+                          const FF = ZF.id;
+                          ME((() => {
+                            if (!yF) {
+                              if (!EF) {
+                                AF.disconnect();
+                                for (const FF of UF) removeEventListener(FF, pF, {
                                   capture: !0
                                 })
                               }
-                              kk === xk.id && (Gk = !0, hk(!0))
+                              FF === ZF.id && (yF = !0, VF(!0))
                             }
                           }))
                         }
                       };
-                    for (const kk of ck) addEventListener(kk, Hk, {
+                    for (const FF of UF) addEventListener(FF, pF, {
                       capture: !0
                     });
-                    yG((Qk => {
-                      Jk("back-forward-cache", xk.navigationId, xk.navigationInteractionId, xk.navigationURL, AG()), hk = FG(kk, xk, iQ, mk.reportAllChanges), fG((() => {
-                        xk.value = performance.now() - Qk.timeStamp, Gk = !0, hk(!0)
+                    Oy((EF => {
+                      uF("back-forward-cache", ZF.navigationId, ZF.navigationInteractionId, ZF.navigationURL, ly()), VF = jy(FF, ZF, qE, LF.reportAllChanges), Yy((() => {
+                        ZF.value = performance.now() - EF.timeStamp, yF = !0, VF(!0)
                       }))
                     }))
                   }
                 }))
-              }((mk => {
-                kk((kk => {
-                  let mk = {
+              }((LF => {
+                FF((FF => {
+                  let LF = {
                     timeToFirstByte: 0,
                     resourceLoadDelay: 0,
                     resourceLoadDuration: 0,
-                    elementRenderDelay: kk.value
+                    elementRenderDelay: FF.value
                   };
-                  if (kk.entries.length) {
-                    const hk = kk.entries.at(-1),
-                      ck = kk => kk.name === hk.url && (kk.requestStart || kk.startTime) <= hk.startTime,
-                      xk = hk.url && (TQ.findLast(ck) || performance.getEntriesByType("resource").findLast(ck));
-                    let Hk;
-                    mk.target = Qk.get(hk), mk.lcpEntry = hk, hk.url && (mk.url = hk.url), xk && (mk.lcpResourceEntry = xk);
-                    let Jk = 0,
-                      dk = 0;
-                    if ("soft-navigation" !== kk.navigationType ? (Hk = bG(), Jk = Hk?.activationStart ?? 0, dk = Hk?.responseStart ?? 0) : (Jk = kk.navigationStartTime || 0, Hk = Gk.u?.get(kk.navigationId)), Hk) {
-                      const Gk = Math.max(0, dk - Jk),
-                        Qk = Math.max(Gk, xk ? (xk.requestStart || xk.startTime) - Jk : 0),
-                        hk = Math.min(kk.value, Math.max(Qk, xk ? xk.responseEnd - Jk : 0));
-                      mk = {
-                        ...mk,
-                        timeToFirstByte: Gk,
-                        resourceLoadDelay: Qk - Gk,
-                        resourceLoadDuration: hk - Qk,
-                        elementRenderDelay: kk.value - hk,
-                        navigationEntry: Hk
+                  if (FF.entries.length) {
+                    const VF = FF.entries.at(-1),
+                      UF = FF => FF.name === VF.url && (FF.requestStart || FF.startTime) <= VF.startTime,
+                      ZF = VF.url && (fE.findLast(UF) || performance.getEntriesByType("resource").findLast(UF));
+                    let pF;
+                    LF.target = EF.get(VF), LF.lcpEntry = VF, VF.url && (LF.url = VF.url), ZF && (LF.lcpResourceEntry = ZF);
+                    let uF = 0,
+                      HF = 0;
+                    if ("soft-navigation" !== FF.navigationType ? (pF = my(), uF = pF?.activationStart ?? 0, HF = pF?.responseStart ?? 0) : (uF = FF.navigationStartTime || 0, pF = yF.u?.get(FF.navigationId)), pF) {
+                      const yF = Math.max(0, HF - uF),
+                        EF = Math.max(yF, ZF ? (ZF.requestStart || ZF.startTime) - uF : 0),
+                        VF = Math.min(FF.value, Math.max(EF, ZF ? ZF.responseEnd - uF : 0));
+                      LF = {
+                        ...LF,
+                        timeToFirstByte: yF,
+                        resourceLoadDelay: EF - yF,
+                        resourceLoadDuration: VF - EF,
+                        elementRenderDelay: FF.value - VF,
+                        navigationEntry: pF
                       }
                     }
                   }
-                  return Object.assign(kk, {
-                    attribution: mk
+                  return Object.assign(FF, {
+                    attribution: LF
                   })
-                })(mk))
-              }), mk)
-          }((kk => {
-            var mk;
+                })(LF))
+              }), LF)
+          }((FF => {
+            var LF;
             const {
-              elementRenderDelay: Gk,
-              resourceLoadDelay: Qk,
-              resourceLoadDuration: hk,
-              timeToFirstByte: ck,
-              target: xk,
-              url: Hk,
-              lcpResourceEntry: Jk
-            } = kk.attribution, dk = this.buildInitialValues(kk);
-            this.addIfPresent(dk, "element_render_delay", Gk), this.addIfPresent(dk, "resource_load_delay", Qk), this.addIfPresent(dk, "resource_load_duration", hk), this.addIfPresent(dk, DQ, ck);
-            const Zk = this.buildInitialContext(kk);
-            this.addIfPresent(Zk, "element", xk), (null === (mk = this.webVitalConfig) || void 0 === mk ? void 0 : mk.trackAttributionSources) && (this.addIfPresent(Zk, "resource_url", Hk), this.addIfPresent(Zk, "resource_delivery_type", null === Jk || void 0 === Jk ? void 0 : Jk.deliveryType), this.addIfPresent(Zk, "resource_initiator_type", null === Jk || void 0 === Jk ? void 0 : Jk.initiatorType)), this.pushMeasurement(dk, Zk)
+              elementRenderDelay: yF,
+              resourceLoadDelay: EF,
+              resourceLoadDuration: VF,
+              timeToFirstByte: UF,
+              target: ZF,
+              url: pF,
+              lcpResourceEntry: uF
+            } = FF.attribution, HF = this.buildInitialValues(FF);
+            this.addIfPresent(HF, "element_render_delay", yF), this.addIfPresent(HF, "resource_load_delay", EF), this.addIfPresent(HF, "resource_load_duration", VF), this.addIfPresent(HF, PE, UF);
+            const NF = this.buildInitialContext(FF);
+            this.addIfPresent(NF, "element", ZF), (null === (LF = this.webVitalConfig) || void 0 === LF ? void 0 : LF.trackAttributionSources) && (this.addIfPresent(NF, "resource_url", pF), this.addIfPresent(NF, "resource_delivery_type", null === uF || void 0 === uF ? void 0 : uF.deliveryType), this.addIfPresent(NF, "resource_initiator_type", null === uF || void 0 === uF ? void 0 : uF.initiatorType)), this.pushMeasurement(HF, NF)
           }), {
-            reportAllChanges: null === (kk = this.webVitalConfig) || void 0 === kk ? void 0 : kk.reportAllChanges
+            reportAllChanges: null === (FF = this.webVitalConfig) || void 0 === FF ? void 0 : FF.reportAllChanges
           })
         }
         measureTTFB() {
-          var kk;
-          ! function(kk) {
-            ! function(kk) {
-              let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-              const Gk = xQ(mk);
-              let Qk = hQ("TTFB"),
-                hk = FG(kk, Qk, vQ, mk.reportAllChanges);
-              SQ((() => {
-                const ck = bG();
-                if (ck) {
-                  const xk = ck.responseStart;
-                  Qk.value = Math.max(xk - rG(), 0), Qk.entries = [ck], hk(!0), yG((() => {
-                    Qk = hQ("TTFB", 0, "back-forward-cache", Qk.navigationId, Qk.navigationInteractionId, Qk.navigationURL, AG()), hk = FG(kk, Qk, vQ, mk.reportAllChanges), hk(!0)
-                  })), Gk && cQ(["soft-navigation"], (Gk => {
-                    Gk.forEach((Gk => {
-                      Gk.navigationId && (Qk = hQ("TTFB", 0, "soft-navigation", Gk.navigationId, Gk.interactionId, Gk.name, Gk.startTime), Qk.entries = [Gk], hk = FG(kk, Qk, vQ, mk.reportAllChanges), hk(!0))
+          var FF;
+          ! function(FF) {
+            ! function(FF) {
+              let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+              const yF = VE(LF);
+              let EF = yE("TTFB"),
+                VF = jy(FF, EF, tE, LF.reportAllChanges);
+              XE((() => {
+                const UF = my();
+                if (UF) {
+                  const ZF = UF.responseStart;
+                  EF.value = Math.max(ZF - xy(), 0), EF.entries = [UF], VF(!0), Oy((() => {
+                    EF = yE("TTFB", 0, "back-forward-cache", EF.navigationId, EF.navigationInteractionId, EF.navigationURL, ly()), VF = jy(FF, EF, tE, LF.reportAllChanges), VF(!0)
+                  })), yF && EE(["soft-navigation"], (yF => {
+                    yF.forEach((yF => {
+                      yF.navigationId && (EF = yE("TTFB", 0, "soft-navigation", yF.navigationId, yF.interactionId, yF.name, yF.startTime), EF.entries = [yF], VF = jy(FF, EF, tE, LF.reportAllChanges), VF(!0))
                     }))
-                  }), mk)
+                  }), LF)
                 }
               }))
-            }((mk => {
-              kk((kk => {
-                const mk = kk.entries[0];
-                let Gk = {
+            }((LF => {
+              FF((FF => {
+                const LF = FF.entries[0];
+                let yF = {
                   waitingDuration: 0,
                   cacheDuration: 0,
                   dnsDuration: 0,
                   connectionDuration: 0,
                   requestDuration: 0,
-                  navigationEntry: mk
+                  navigationEntry: LF
                 };
-                if (kk.entries.length && mk instanceof PerformanceNavigationTiming) {
-                  const Qk = mk.activationStart || 0,
-                    hk = Math.max((mk.workerStart || mk.fetchStart || 0) - Qk, 0),
-                    ck = Math.max(mk.domainLookupStart - Qk, 0),
-                    xk = Math.max(mk.connectStart - Qk, 0),
-                    Hk = Math.max(mk.connectEnd - Qk, 0);
-                  Gk = {
-                    waitingDuration: hk,
-                    cacheDuration: ck - hk,
-                    dnsDuration: xk - ck,
-                    connectionDuration: Hk - xk,
-                    requestDuration: kk.value - Hk,
-                    navigationEntry: mk
+                if (FF.entries.length && LF instanceof PerformanceNavigationTiming) {
+                  const EF = LF.activationStart || 0,
+                    VF = Math.max((LF.workerStart || LF.fetchStart || 0) - EF, 0),
+                    UF = Math.max(LF.domainLookupStart - EF, 0),
+                    ZF = Math.max(LF.connectStart - EF, 0),
+                    pF = Math.max(LF.connectEnd - EF, 0);
+                  yF = {
+                    waitingDuration: VF,
+                    cacheDuration: UF - VF,
+                    dnsDuration: ZF - UF,
+                    connectionDuration: pF - ZF,
+                    requestDuration: FF.value - pF,
+                    navigationEntry: LF
                   }
                 }
-                return Object.assign(kk, {
-                  attribution: Gk
+                return Object.assign(FF, {
+                  attribution: yF
                 })
-              })(mk))
+              })(LF))
             }), arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
-          }((kk => {
+          }((FF => {
             const {
-              dnsDuration: mk,
-              connectionDuration: Gk,
-              requestDuration: Qk,
-              waitingDuration: hk,
-              cacheDuration: ck
-            } = kk.attribution, xk = this.buildInitialValues(kk);
-            this.addIfPresent(xk, "dns_duration", mk), this.addIfPresent(xk, "connection_duration", Gk), this.addIfPresent(xk, "request_duration", Qk), this.addIfPresent(xk, "waiting_duration", hk), this.addIfPresent(xk, "cache_duration", ck);
-            const Hk = this.buildInitialContext(kk);
-            this.pushMeasurement(xk, Hk)
+              dnsDuration: LF,
+              connectionDuration: yF,
+              requestDuration: EF,
+              waitingDuration: VF,
+              cacheDuration: UF
+            } = FF.attribution, ZF = this.buildInitialValues(FF);
+            this.addIfPresent(ZF, "dns_duration", LF), this.addIfPresent(ZF, "connection_duration", yF), this.addIfPresent(ZF, "request_duration", EF), this.addIfPresent(ZF, "waiting_duration", VF), this.addIfPresent(ZF, "cache_duration", UF);
+            const pF = this.buildInitialContext(FF);
+            this.pushMeasurement(ZF, pF)
           }), {
-            reportAllChanges: null === (kk = this.webVitalConfig) || void 0 === kk ? void 0 : kk.reportAllChanges
+            reportAllChanges: null === (FF = this.webVitalConfig) || void 0 === FF ? void 0 : FF.reportAllChanges
           })
         }
-        buildInitialValues(kk) {
+        buildInitialValues(FF) {
           return {
-            [kk.name.toLowerCase()]: kk.value,
-            delta: kk.delta
+            [FF.name.toLowerCase()]: FF.value,
+            delta: FF.delta
           }
         }
-        buildInitialContext(kk) {
-          var mk;
-          const Gk = null !== (mk = mm("com.grafana.faro.lastNavigationId", rk)) && void 0 !== mk ? mk : YG;
+        buildInitialContext(FF) {
+          var LF;
+          const yF = null !== (LF = FL("com.grafana.faro.lastNavigationId", TF)) && void 0 !== LF ? LF : Wy;
           return {
-            id: kk.id,
-            rating: kk.rating,
-            navigation_type: kk.navigationType,
-            navigation_entry_id: Gk
+            id: FF.id,
+            rating: FF.rating,
+            navigation_type: FF.navigationType,
+            navigation_entry_id: yF
           }
         }
-        pushMeasurement(kk, mk) {
+        pushMeasurement(FF, LF) {
           this.corePushMeasurement({
             type: "web-vitals",
-            values: kk
+            values: FF
           }, {
-            context: mk
+            context: LF
           })
         }
-        addIfPresent(kk, mk, Gk) {
-          Gk && (kk[mk] = Gk)
+        addIfPresent(FF, LF, yF) {
+          yF && (FF[LF] = yF)
         }
-        addNumberIfDefined(kk, mk, Gk) {
-          void 0 !== Gk && (kk[mk] = Gk)
+        addNumberIfDefined(FF, LF, yF) {
+          void 0 !== yF && (FF[LF] = yF)
         }
       },
-      wQ = class extends QG {
+      IE = class extends Ly {
         constructor() {
-          super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-web-vitals", this.version = hG
+          super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-web-vitals", this.version = yy
         }
         initialize() {
-          this.logDebug("Initializing"), new aQ(this.api.pushMeasurement, this.config.webVitalsInstrumentation).initialize()
+          this.logDebug("Initializing"), new nE(this.api.pushMeasurement, this.config.webVitalsInstrumentation).initialize()
         }
       };
-    const EQ = /^00-[a-f0-9]{32}-[a-f0-9]{16}-[0-9]{1,2}$/;
+    const DE = /^00-[a-f0-9]{32}-[a-f0-9]{16}-[0-9]{1,2}$/;
 
-    function YQ() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-      for (const mk of kk)
-        if ("traceparent" === mk.name) {
-          if (!EQ.test(mk.description)) continue;
-          const [, kk, Gk] = mk.description.split("-");
-          if (null != kk && null != Gk) return {
-            traceId: kk,
-            spanId: Gk
+    function WE() {
+      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+      for (const LF of FF)
+        if ("traceparent" === LF.name) {
+          if (!DE.test(LF.description)) continue;
+          const [, FF, yF] = LF.description.split("-");
+          if (null != FF && null != yF) return {
+            traceId: FF,
+            spanId: yF
           };
           break
         }
     }
 
-    function OQ(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+    function KE(FF) {
+      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
         wallNow: Date.now(),
         monoNow: performance.now()
       };
       const {
-        wallNow: Gk,
-        monoNow: Qk
-      } = mk;
-      return Math.min(Gk, Gk - (Qk - kk))
+        wallNow: yF,
+        monoNow: EF
+      } = LF;
+      return Math.min(yF, yF - (EF - FF))
     }
 
-    function KQ(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      for (const [Gk, Qk] of Object.entries(mk)) {
-        const mk = kk[Gk];
-        return null != mk && (Sk(Qk) ? Qk.includes(mk) : mk === Qk)
+    function cE(FF) {
+      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      for (const [yF, EF] of Object.entries(LF)) {
+        const LF = FF[yF];
+        return null != LF && (kF(EF) ? EF.includes(LF) : LF === EF)
       }
       return !0
     }
 
-    function bQ(kk) {
+    function mE(FF) {
       const {
-        connectEnd: mk,
-        connectStart: Gk,
-        decodedBodySize: Qk,
-        domainLookupEnd: hk,
-        domainLookupStart: ck,
-        duration: xk,
-        encodedBodySize: Hk,
-        fetchStart: Jk,
-        initiatorType: dk,
-        name: Zk,
-        nextHopProtocol: jk,
-        redirectEnd: Mk,
-        redirectStart: nk,
-        renderBlockingStatus: ek,
-        requestStart: Xk,
-        responseEnd: Uk,
-        responseStart: gk,
-        responseStatus: lk,
-        secureConnectionStart: pk,
-        transferSize: qk,
-        workerStart: Ck
-      } = kk;
+        connectEnd: LF,
+        connectStart: yF,
+        decodedBodySize: EF,
+        domainLookupEnd: VF,
+        domainLookupStart: UF,
+        duration: ZF,
+        encodedBodySize: pF,
+        fetchStart: uF,
+        initiatorType: HF,
+        name: NF,
+        nextHopProtocol: rF,
+        redirectEnd: AF,
+        redirectStart: CF,
+        renderBlockingStatus: JF,
+        requestStart: GF,
+        responseEnd: eF,
+        responseStart: bF,
+        responseStatus: vF,
+        secureConnectionStart: QF,
+        transferSize: MF,
+        workerStart: wF
+      } = FF;
       return {
-        name: Zk,
-        httpHost: BQ(Zk),
-        duration: NQ(xk),
-        tcpHandshakeTime: NQ(mk - Gk),
-        dnsLookupTime: NQ(hk - ck),
-        tlsNegotiationTime: NQ(mk - pk),
-        responseStatus: NQ(lk),
-        redirectTime: NQ(Mk - nk),
-        requestTime: NQ(gk - Xk),
-        responseTime: NQ(Uk - gk),
-        fetchTime: NQ(Uk - Jk),
-        serviceWorkerTime: NQ(Ck > 0 ? Jk - Ck : 0),
-        decodedBodySize: NQ(Qk),
-        encodedBodySize: NQ(Hk),
+        name: NF,
+        httpHost: zE(NF),
+        duration: BE(ZF),
+        tcpHandshakeTime: BE(LF - yF),
+        dnsLookupTime: BE(VF - UF),
+        tlsNegotiationTime: BE(LF - QF),
+        responseStatus: BE(vF),
+        redirectTime: BE(AF - CF),
+        requestTime: BE(bF - GF),
+        responseTime: BE(eF - bF),
+        fetchTime: BE(eF - uF),
+        serviceWorkerTime: BE(wF > 0 ? uF - wF : 0),
+        decodedBodySize: BE(EF),
+        encodedBodySize: BE(pF),
         cacheHitStatus: function() {
-          let kk = "fullLoad";
-          0 === qk ? Qk > 0 && (kk = "cache") : null != lk ? 304 === lk && (kk = "conditionalFetch") : Hk > 0 && qk < Hk && (kk = "conditionalFetch");
-          return kk
+          let FF = "fullLoad";
+          0 === MF ? EF > 0 && (FF = "cache") : null != vF ? 304 === vF && (FF = "conditionalFetch") : pF > 0 && MF < pF && (FF = "conditionalFetch");
+          return FF
         }(),
-        renderBlockingStatus: NQ(ek),
-        protocol: jk,
-        initiatorType: dk,
+        renderBlockingStatus: BE(JF),
+        protocol: rF,
+        initiatorType: HF,
         visibilityState: document.visibilityState,
-        ttfb: NQ(gk - Xk),
-        transferSize: NQ(qk)
+        ttfb: BE(bF - GF),
+        transferSize: BE(MF)
       }
     }
 
-    function tQ(kk) {
+    function hE(FF) {
       const {
-        activationStart: mk,
-        domComplete: Gk,
-        domContentLoadedEventEnd: Qk,
-        domContentLoadedEventStart: hk,
-        domInteractive: ck,
-        fetchStart: xk,
-        loadEventEnd: Hk,
-        loadEventStart: Jk,
-        responseStart: dk,
-        type: Zk
-      } = kk, jk = function() {
-        var kk;
-        return null != (null === (kk = performance.timing) || void 0 === kk ? void 0 : kk.domLoading) ? performance.timing.domLoading - performance.timeOrigin : null
+        activationStart: LF,
+        domComplete: yF,
+        domContentLoadedEventEnd: EF,
+        domContentLoadedEventStart: VF,
+        domInteractive: UF,
+        fetchStart: ZF,
+        loadEventEnd: pF,
+        loadEventStart: uF,
+        responseStart: HF,
+        type: NF
+      } = FF, rF = function() {
+        var FF;
+        return null != (null === (FF = performance.timing) || void 0 === FF ? void 0 : FF.domLoading) ? performance.timing.domLoading - performance.timeOrigin : null
       }();
-      return jm(jm({}, bQ(kk)), {}, {
-        pageLoadTime: NQ(Gk - xk),
-        documentParsingTime: NQ(jk ? ck - jk : null),
-        domProcessingTime: NQ(Gk - ck),
-        domContentLoadHandlerTime: NQ(Qk - hk),
-        onLoadTime: NQ(Hk - Jk),
-        ttfb: NQ(Math.max(dk - (null !== mk && void 0 !== mk ? mk : 0), 0)),
-        type: Zk
+      return NL(NL({}, mE(FF)), {}, {
+        pageLoadTime: BE(yF - ZF),
+        documentParsingTime: BE(rF ? UF - rF : null),
+        domProcessingTime: BE(yF - UF),
+        domContentLoadHandlerTime: BE(EF - VF),
+        onLoadTime: BE(pF - uF),
+        ttfb: BE(Math.max(HF - (null !== LF && void 0 !== LF ? LF : 0), 0)),
+        type: NF
       })
     }
 
-    function BQ(kk) {
+    function zE(FF) {
       try {
-        return new URL(kk).host || YG
-      } catch (mk) {
-        return YG
+        return new URL(FF).host || Wy
+      } catch (LF) {
+        return Wy
       }
     }
 
-    function NQ(kk) {
-      return null == kk ? YG : "number" === typeof kk ? Math.round(kk > 0 ? kk : 0).toString() : kk.toString()
+    function BE(FF) {
+      return null == FF ? Wy : "number" === typeof FF ? Math.round(FF > 0 ? FF : 0).toString() : FF.toString()
     }
-    const WQ = {
+    const oE = {
       initiatorType: ["xmlhttprequest", "fetch"]
     };
 
-    function VQ(kk, mk, Gk, Qk, hk, ck, xk) {
+    function sE(FF, LF, yF, EF, VF, UF, ZF) {
       try {
-        var Hk = kk[ck](xk),
-          Jk = Hk.value
-      } catch (kk) {
-        return void Gk(kk)
+        var pF = FF[UF](ZF),
+          uF = pF.value
+      } catch (FF) {
+        return void yF(FF)
       }
-      Hk.done ? mk(Jk) : Promise.resolve(Jk).then(Qk, hk)
+      pF.done ? LF(uF) : Promise.resolve(uF).then(EF, VF)
     }
 
-    function zQ(kk) {
+    function SE(FF) {
       return function() {
-        var mk = this,
-          Gk = arguments;
-        return new Promise((function(Qk, hk) {
-          var ck = kk.apply(mk, Gk);
+        var LF = this,
+          yF = arguments;
+        return new Promise((function(EF, VF) {
+          var UF = FF.apply(LF, yF);
 
-          function xk(kk) {
-            VQ(ck, Qk, hk, xk, Hk, "next", kk)
+          function ZF(FF) {
+            sE(UF, EF, VF, ZF, pF, "next", FF)
           }
 
-          function Hk(kk) {
-            VQ(ck, Qk, hk, xk, Hk, "throw", kk)
+          function pF(FF) {
+            sE(UF, EF, VF, ZF, pF, "throw", FF)
           }
-          xk(void 0)
+          ZF(void 0)
         }))
       }
     }
-    const AQ = new qG;
-    var yQ = class extends QG {
+    const lE = new vy;
+    var OE = class extends Ly {
       constructor() {
-        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-performance", this.version = hG
+        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-performance", this.version = yy
       }
       initialize() {
-        var kk = this;
+        var FF = this;
         if (!("PerformanceObserver" in window)) return void this.logDebug("performance observer not supported. Disable performance instrumentation.");
-        let mk = !1;
-        const Gk = () => {
-          ! function(kk) {
-            if ("complete" === document.readyState) kk();
+        let LF = !1;
+        const yF = () => {
+          ! function(FF) {
+            if ("complete" === document.readyState) FF();
             else {
-              const mk = () => {
-                "complete" === document.readyState && (kk(), document.removeEventListener("readystatechange", mk))
+              const LF = () => {
+                "complete" === document.readyState && (FF(), document.removeEventListener("readystatechange", LF))
               };
-              document.addEventListener("readystatechange", mk)
+              document.addEventListener("readystatechange", LF)
             }
-          }(zQ((function*() {
-            if (mk) return;
-            const Gk = kk.api.pushEvent,
+          }(SE((function*() {
+            if (LF) return;
+            const yF = FF.api.pushEvent,
               {
-                faroNavigationId: Qk
-              } = yield function(kk) {
-                let mk;
-                const Gk = new Promise((kk => {
-                  mk = kk
+                faroNavigationId: EF
+              } = yield function(FF) {
+                let LF;
+                const yF = new Promise((FF => {
+                  LF = FF
                 }));
-                return new PerformanceObserver((Gk => {
-                  var Qk;
-                  const [hk] = Gk.getEntries();
-                  if (null == hk || Fk(hk.name)) return;
-                  const ck = hk.toJSON();
-                  let xk = YQ(null === ck || void 0 === ck ? void 0 : ck.serverTiming);
-                  const Hk = null !== (Qk = mm("com.grafana.faro.lastNavigationId", rk)) && void 0 !== Qk ? Qk : YG,
-                    Jk = jm(jm({}, tQ(ck)), {}, {
-                      faroNavigationId: lm(),
-                      faroPreviousNavigationId: Hk
+                return new PerformanceObserver((yF => {
+                  var EF;
+                  const [VF] = yF.getEntries();
+                  if (null == VF || YF(VF.name)) return;
+                  const UF = VF.toJSON();
+                  let ZF = WE(null === UF || void 0 === UF ? void 0 : UF.serverTiming);
+                  const pF = null !== (EF = FL("com.grafana.faro.lastNavigationId", TF)) && void 0 !== EF ? EF : Wy,
+                    uF = NL(NL({}, hE(UF)), {}, {
+                      faroNavigationId: bL(),
+                      faroPreviousNavigationId: pF
                     });
-                  Gm("com.grafana.faro.lastNavigationId", Jk.faroNavigationId, rk), kk("faro.performance.navigation", Jk, void 0, {
-                    spanContext: xk,
-                    timestampOverwriteMs: OQ(ck.startTime)
-                  }), mk(Jk)
+                  LL("com.grafana.faro.lastNavigationId", uF.faroNavigationId, TF), FF("faro.performance.navigation", uF, void 0, {
+                    spanContext: ZF,
+                    timestampOverwriteMs: KE(UF.startTime)
+                  }), LF(uF)
                 })).observe({
                   type: "navigation",
                   buffered: !0
-                }), Gk
-              }(Gk);
-            mk || null == Qk || function(kk, mk, Gk, Qk) {
-              const hk = Qk.trackResources;
-              new PerformanceObserver((Qk => {
-                const ck = Qk.getEntries(),
-                  xk = {
+                }), yF
+              }(yF);
+            LF || null == EF || function(FF, LF, yF, EF) {
+              const VF = EF.trackResources;
+              new PerformanceObserver((EF => {
+                const UF = EF.getEntries(),
+                  ZF = {
                     wallNow: Date.now(),
                     monoNow: performance.now()
                   };
-                for (const Hk of ck) {
-                  if (Fk(Hk.name)) continue;
-                  null === Gk || void 0 === Gk || Gk.notify({
+                for (const pF of UF) {
+                  if (YF(pF.name)) continue;
+                  null === yF || void 0 === yF || yF.notify({
                     type: "resource"
                   });
-                  const Qk = Hk.toJSON();
-                  let ck = YQ(null === Qk || void 0 === Qk ? void 0 : Qk.serverTiming);
-                  (null == hk && KQ(Qk, WQ) || hk) && mk("faro.performance.resource", jm(jm({}, bQ(Qk)), {}, {
-                    faroNavigationId: kk,
-                    faroResourceId: lm()
+                  const EF = pF.toJSON();
+                  let UF = WE(null === EF || void 0 === EF ? void 0 : EF.serverTiming);
+                  (null == VF && cE(EF, oE) || VF) && LF("faro.performance.resource", NL(NL({}, mE(EF)), {}, {
+                    faroNavigationId: FF,
+                    faroResourceId: bL()
                   }), void 0, {
-                    spanContext: ck,
-                    timestampOverwriteMs: OQ(Qk.startTime, xk)
+                    spanContext: UF,
+                    timestampOverwriteMs: KE(EF.startTime, ZF)
                   })
                 }
               })).observe({
                 type: "resource",
                 buffered: !0
               })
-            }(Qk, Gk, AQ, kk.config)
+            }(EF, yF, lE, FF.config)
           })))
         };
         this.cancelInitialization = () => {
-          mk = !0, document.removeEventListener("prerenderingchange", Gk)
-        }, document.prerendering ? document.addEventListener("prerenderingchange", Gk, {
+          LF = !0, document.removeEventListener("prerenderingchange", yF)
+        }, document.prerendering ? document.addEventListener("prerenderingchange", yF, {
           once: !0
-        }) : Gk()
+        }) : yF()
       }
       destroy() {
-        var kk;
-        null === (kk = this.cancelInitialization) || void 0 === kk || kk.call(this), this.cancelInitialization = void 0
+        var FF;
+        null === (FF = this.cancelInitialization) || void 0 === FF || FF.call(this), this.cancelInitialization = void 0
       }
     };
-    const FQ = "data-faro-user-action-name",
-      fQ = FQ.replace(/-name$/, "-timeout"),
-      rQ = 1e3;
+    const jE = "data-faro-user-action-name",
+      YE = jE.replace(/-name$/, "-timeout"),
+      xE = 1e3;
 
-    function sQ(kk) {
-      return `data-${(kk.startsWith("data-")?kk.slice(5):kk).replace(/([a-z0-9])([A-Z])/g,"$1-$2").toLowerCase()}`
+    function TE(FF) {
+      return `data-${(FF.startsWith("data-")?FF.slice(5):FF).replace(/([a-z0-9])([A-Z])/g,"$1-$2").toLowerCase()}`
     }
 
-    function kh(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 100,
-        Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Vm;
-      if (void 0 === kk) return mk;
-      let Qk = NaN;
+    function iE(FF) {
+      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 100,
+        yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : sL;
+      if (void 0 === FF) return LF;
+      let EF = NaN;
       try {
-        Qk = "string" === typeof kk && "" === kk.trim() ? NaN : Number(kk)
-      } catch (hk) {}
-      return !Number.isFinite(Qk) || Qk <= 0 ? (Gk(`initialActivityTimeout must be a finite number greater than zero; using ${mk} ms`), mk) : Qk > 1e3 ? (Gk(`initialActivityTimeout cannot exceed ${rQ} ms; clamping to the maximum`), rQ) : Qk
+        EF = "string" === typeof FF && "" === FF.trim() ? NaN : Number(FF)
+      } catch (VF) {}
+      return !Number.isFinite(EF) || EF <= 0 ? (yF(`initialActivityTimeout must be a finite number greater than zero; using ${LF} ms`), LF) : EF > 1e3 ? (yF(`initialActivityTimeout cannot exceed ${xE} ms; clamping to the maximum`), xE) : EF
     }
 
-    function mh(kk, mk, Gk) {
-      return void 0 !== kk && window.clearTimeout(kk), window.setTimeout((() => {
-        mk()
-      }), Gk)
+    function dE(FF, LF, yF) {
+      return void 0 !== FF && window.clearTimeout(FF), window.setTimeout((() => {
+        LF()
+      }), yF)
     }
 
-    function Gh(kk) {
-      return kk.type === pG
+    function FV(FF) {
+      return FF.type === by
     }
-    let Qh, hh;
+    let LV, yV;
 
-    function ch() {
-      return Qh || (Qh = new qG), hh || (hh = new MutationObserver(((kk, mk) => {
-        Qh.notify({
+    function EV() {
+      return LV || (LV = new vy), yV || (yV = new MutationObserver(((FF, LF) => {
+        LV.notify({
           type: "dom-mutation"
         })
-      })), hh.observe(document, {
+      })), yV.observe(document, {
         attributes: !0,
         childList: !0,
         subtree: !0,
         characterData: !0
-      })), Qh
+      })), LV
     }
-    const xh = "fetch",
-      Hh = "xhr";
-    let Jh, dh, Zh, jh, Mh = !1;
+    const VV = "fetch",
+      UV = "xhr";
+    let ZV, pV, uV, HV, NV = !1;
 
-    function nh() {
-      if (Jh) return Jh;
+    function rV() {
+      if (ZV) return ZV;
 
-      function kk(kk) {
-        Jh.notify({
-          type: lG,
-          request: kk
+      function FF(FF) {
+        ZV.notify({
+          type: ey,
+          request: FF
         })
       }
 
-      function mk(kk) {
-        Jh.notify({
-          type: pG,
-          request: kk
+      function LF(FF) {
+        ZV.notify({
+          type: by,
+          request: FF
         })
       }
-      return Jh = new qG, Mh || (! function(kk) {
+      return ZV = new vy, NV || (! function(FF) {
         let {
-          onRequestEnd: mk,
-          onRequestStart: Gk
-        } = kk;
-        Zh || (Zh = window.fetch);
+          onRequestEnd: LF,
+          onRequestStart: yF
+        } = FF;
+        uV || (uV = window.fetch);
         window.fetch = function() {
-          var kk, Qk;
-          const hk = null !== (kk = fk(arguments[0])) && void 0 !== kk ? kk : "",
-            ck = Fk(hk),
-            xk = (null !== (Qk = arguments[1]) && void 0 !== Qk ? Qk : {}).method,
-            Hk = lm();
-          return ck || Gk({
-            url: hk,
-            method: xk,
-            requestId: Hk,
-            apiType: xh
-          }), Zh.apply(this, arguments).then((kk => (ck || mk({
-            url: hk,
-            method: xk,
-            requestId: Hk,
-            apiType: xh
-          }), kk))).catch((kk => {
-            throw ck || mk({
-              url: hk,
-              method: xk,
-              requestId: Hk,
-              apiType: xh
-            }), kk
+          var FF, EF;
+          const VF = null !== (FF = xF(arguments[0])) && void 0 !== FF ? FF : "",
+            UF = YF(VF),
+            ZF = (null !== (EF = arguments[1]) && void 0 !== EF ? EF : {}).method,
+            pF = bL();
+          return UF || yF({
+            url: VF,
+            method: ZF,
+            requestId: pF,
+            apiType: VV
+          }), uV.apply(this, arguments).then((FF => (UF || LF({
+            url: VF,
+            method: ZF,
+            requestId: pF,
+            apiType: VV
+          }), FF))).catch((FF => {
+            throw UF || LF({
+              url: VF,
+              method: ZF,
+              requestId: pF,
+              apiType: VV
+            }), FF
           }))
         }
       }({
-        onRequestStart: kk,
-        onRequestEnd: mk
-      }), function(kk) {
+        onRequestStart: FF,
+        onRequestEnd: LF
+      }), function(FF) {
         let {
-          onRequestStart: mk,
-          onRequestEnd: Gk
-        } = kk;
-        dh || (dh = XMLHttpRequest.prototype.open);
+          onRequestStart: LF,
+          onRequestEnd: yF
+        } = FF;
+        pV || (pV = XMLHttpRequest.prototype.open);
         XMLHttpRequest.prototype.open = function() {
-          const kk = arguments[1],
-            Qk = Fk(kk),
-            hk = arguments[0],
-            ck = lm();
+          const FF = arguments[1],
+            EF = YF(FF),
+            VF = arguments[0],
+            UF = bL();
           this.addEventListener("loadstart", (function() {
-            Qk || mk({
-              url: kk,
-              method: hk,
-              requestId: ck,
-              apiType: Hh
+            EF || LF({
+              url: FF,
+              method: VF,
+              requestId: UF,
+              apiType: UV
             })
           })), this.addEventListener("load", (function() {
-            Qk || Gk({
-              url: kk,
-              method: hk,
-              requestId: ck,
-              apiType: Hh
+            EF || yF({
+              url: FF,
+              method: VF,
+              requestId: UF,
+              apiType: UV
             })
           })), this.addEventListener("error", (function() {
-            Qk || Gk({
-              url: kk,
-              method: hk,
-              requestId: ck,
-              apiType: Hh
+            EF || yF({
+              url: FF,
+              method: VF,
+              requestId: UF,
+              apiType: UV
             })
           })), this.addEventListener("abort", (function() {
-            Qk || Gk({
-              url: kk,
-              method: hk,
-              requestId: ck,
-              apiType: Hh
+            EF || yF({
+              url: FF,
+              method: VF,
+              requestId: UF,
+              apiType: UV
             })
-          })), dh.apply(this, arguments)
+          })), pV.apply(this, arguments)
         }
       }({
-        onRequestStart: kk,
-        onRequestEnd: mk
-      }), Mh = !0), Jh
+        onRequestStart: FF,
+        onRequestEnd: LF
+      }), NV = !0), ZV
     }
-    let eh, Xh = !1;
-    let Uh = function(kk) {
-      return kk[kk.Started = 0] = "Started", kk[kk.Halted = 1] = "Halted", kk[kk.Cancelled = 2] = "Cancelled", kk[kk.Ended = 3] = "Ended", kk
+    let AV, CV = !1;
+    let JV = function(FF) {
+      return FF[FF.Started = 0] = "Started", FF[FF.Halted = 1] = "Halted", FF[FF.Cancelled = 2] = "Cancelled", FF[FF.Ended = 3] = "Ended", FF
     }({});
-    var gh = class {
-      constructor(kk, mk) {
-        let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 100;
-        this.userAction = kk, this.logDebug = mk, this.initialActivityTimeout = Gk, this.http = nh(), this.dom = ch(), this.perf = (jh || (jh = new qG), Xh || (eh = AQ.subscribe((kk => {
-          "resource" === kk.type && jh.notify({
+    var GV = class {
+      constructor(FF, LF) {
+        let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 100;
+        this.userAction = FF, this.logDebug = LF, this.initialActivityTimeout = yF, this.http = rV(), this.dom = EV(), this.perf = (HV || (HV = new vy), CV || (AV = lE.subscribe((FF => {
+          "resource" === FF.type && HV.notify({
             type: "resource-entry"
           })
-        })), Xh = !0), jh), this.isValid = !1, this.runningRequests = new Map
+        })), CV = !0), HV), this.isValid = !1, this.runningRequests = new Map
       }
       attach() {
-        this.allMonitorsSub = (new qG).merge(this.http, this.dom, this.perf).takeWhile((() => [Uh.Started, Uh.Halted].includes(this.userAction.getState()))).filter((kk => !!(this.userAction.getState() !== Uh.Halted || Gh(kk) && this.runningRequests.has(kk.request.requestId)))).subscribe((kk => {
-          (function(kk) {
-            return kk.type === lG
-          })(kk) && this.runningRequests.set(kk.request.requestId, kk.request), Gh(kk) && this.runningRequests.delete(kk.request.requestId), Gh(kk) ? this.userAction.getState() === Uh.Halted && 0 === this.runningRequests.size && this.endAction() : (this.isValid || (this.isValid = !0, this.clearTimer(this.startupTid)), this.scheduleFollowUp())
-        })), this.stateSub = this.userAction.filter((kk => [Uh.Ended, Uh.Cancelled].includes(kk))).first().subscribe((() => this.cleanup())), this.startupTid = mh(this.startupTid, (() => {
+        this.allMonitorsSub = (new vy).merge(this.http, this.dom, this.perf).takeWhile((() => [JV.Started, JV.Halted].includes(this.userAction.getState()))).filter((FF => !!(this.userAction.getState() !== JV.Halted || FV(FF) && this.runningRequests.has(FF.request.requestId)))).subscribe((FF => {
+          (function(FF) {
+            return FF.type === ey
+          })(FF) && this.runningRequests.set(FF.request.requestId, FF.request), FV(FF) && this.runningRequests.delete(FF.request.requestId), FV(FF) ? this.userAction.getState() === JV.Halted && 0 === this.runningRequests.size && this.endAction() : (this.isValid || (this.isValid = !0, this.clearTimer(this.startupTid)), this.scheduleFollowUp())
+        })), this.stateSub = this.userAction.filter((FF => [JV.Ended, JV.Cancelled].includes(FF))).first().subscribe((() => this.cleanup())), this.startupTid = dE(this.startupTid, (() => {
           this.logDebug("User action not sent; no DOM, resource, or HTTP activity:", this.userAction.name), this.cancelAction()
         }), this.initialActivityTimeout)
       }
       scheduleFollowUp() {
         this.clearTimer(this.followUpTid), this.followUpTid = window.setTimeout((() => {
-          this.userAction.getState() === Uh.Started && this.runningRequests.size > 0 ? this.haltAction() : this.isValid ? this.endAction() : this.cancelAction()
+          this.userAction.getState() === JV.Started && this.runningRequests.size > 0 ? this.haltAction() : this.isValid ? this.endAction() : this.cancelAction()
         }), 100)
       }
       haltAction() {
-        this.userAction.getState() === Uh.Started && (this.userAction.halt(), this.startHaltTimeout())
+        this.userAction.getState() === JV.Started && (this.userAction.halt(), this.startHaltTimeout())
       }
       startHaltTimeout() {
-        this.clearTimer(this.haltTid), this.haltTid = mh(this.haltTid, (() => {
-          this.userAction.getState() === Uh.Halted && this.endAction()
+        this.clearTimer(this.haltTid), this.haltTid = dE(this.haltTid, (() => {
+          this.userAction.getState() === JV.Halted && this.endAction()
         }), 1e4)
       }
       endAction() {
@@ -2614,183 +2614,183 @@ export const modules = {
         this.userAction.cancel(), this.cleanup()
       }
       cleanup() {
-        var kk, mk;
-        this.clearTimer(this.startupTid), this.clearTimer(this.followUpTid), this.clearTimer(this.haltTid), null === (kk = this.allMonitorsSub) || void 0 === kk || kk.unsubscribe(), null === (mk = this.stateSub) || void 0 === mk || mk.unsubscribe(), this.allMonitorsSub = void 0, this.stateSub = void 0, this.runningRequests.clear()
+        var FF, LF;
+        this.clearTimer(this.startupTid), this.clearTimer(this.followUpTid), this.clearTimer(this.haltTid), null === (FF = this.allMonitorsSub) || void 0 === FF || FF.unsubscribe(), null === (LF = this.stateSub) || void 0 === LF || LF.unsubscribe(), this.allMonitorsSub = void 0, this.stateSub = void 0, this.runningRequests.clear()
       }
-      clearTimer(kk) {
-        void 0 !== kk && window.clearTimeout(kk)
+      clearTimer(FF) {
+        void 0 !== FF && window.clearTimeout(FF)
       }
     };
 
-    function lh(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vm;
-      var Gk;
+    function eV(FF) {
+      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sL;
+      var yF;
       const {
-        api: Qk,
-        config: hk,
-        internalLogger: ck
-      } = kk, xk = kh(null === (Gk = hk.userActionsInstrumentation) || void 0 === Gk ? void 0 : Gk.initialActivityTimeout, 100, mk);
+        api: EF,
+        config: VF,
+        internalLogger: UF
+      } = FF, ZF = iE(null === (yF = VF.userActionsInstrumentation) || void 0 === yF ? void 0 : yF.initialActivityTimeout, 100, LF);
       return {
-        processUserEvent: function(kk) {
-          var mk, Gk;
-          const ck = null !== (mk = null === (Gk = hk.userActionsInstrumentation) || void 0 === Gk ? void 0 : Gk.dataAttributeName) && void 0 !== mk ? mk : FQ,
-            xk = kk.target;
-          if (!(xk instanceof Element)) return;
-          const Hk = function(kk, mk) {
-              let Gk = kk;
-              for (; Gk;) {
-                if (Gk.hasAttribute(mk)) return Gk;
-                Gk = Gk.parentElement
+        processUserEvent: function(FF) {
+          var LF, yF;
+          const UF = null !== (LF = null === (yF = VF.userActionsInstrumentation) || void 0 === yF ? void 0 : yF.dataAttributeName) && void 0 !== LF ? LF : jE,
+            ZF = FF.target;
+          if (!(ZF instanceof Element)) return;
+          const pF = function(FF, LF) {
+              let yF = FF;
+              for (; yF;) {
+                if (yF.hasAttribute(LF)) return yF;
+                yF = yF.parentElement
               }
               return null
-            }(xk, sQ(ck)),
-            Jk = function(kk, mk) {
-              if (!kk) return;
-              const Gk = function(kk) {
-                  return sQ(kk).slice(5).replace(/-(.)/g, ((kk, mk) => mk.toUpperCase()))
-                }(mk),
-                Qk = kk.dataset;
-              for (const hk in Qk)
-                if (hk === Gk) return Qk[hk]
-            }(Hk, ck);
-          if (!Hk || !Jk) return;
-          const dk = function(kk, mk) {
-            const Gk = kk.getAttribute(function(kk) {
-              const mk = sQ(kk);
-              return mk.endsWith("-name") ? `${mk.slice(0,-5)}-timeout` : `${mk}-timeout`
-            }(mk));
-            return null === Gk ? void 0 : Number(Gk)
-          }(Hk, ck);
-          Qk.startUserAction(Jk, {}, {
-            triggerName: kk.type,
-            initialActivityTimeout: dk
+            }(ZF, TE(UF)),
+            uF = function(FF, LF) {
+              if (!FF) return;
+              const yF = function(FF) {
+                  return TE(FF).slice(5).replace(/-(.)/g, ((FF, LF) => LF.toUpperCase()))
+                }(LF),
+                EF = FF.dataset;
+              for (const VF in EF)
+                if (VF === yF) return EF[VF]
+            }(pF, UF);
+          if (!pF || !uF) return;
+          const HF = function(FF, LF) {
+            const yF = FF.getAttribute(function(FF) {
+              const LF = TE(FF);
+              return LF.endsWith("-name") ? `${LF.slice(0,-5)}-timeout` : `${LF}-timeout`
+            }(LF));
+            return null === yF ? void 0 : Number(yF)
+          }(pF, UF);
+          EF.startUserAction(uF, {}, {
+            triggerName: FF.type,
+            initialActivityTimeout: HF
           })
         },
-        processUserActionStarted: function(kk, Gk) {
-          const Qk = kk,
-            hk = kh(Gk, xk, mk);
-          new gh(Qk, ck.debug, hk).attach()
+        processUserActionStarted: function(FF, yF) {
+          const EF = FF,
+            VF = iE(yF, ZF, LF);
+          new GV(EF, UF.debug, VF).attach()
         }
       }
     }
-    const ph = "user_action_start",
-      qh = {
+    const bV = "user_action_start",
+      vV = {
         Normal: "normal",
         Critical: "critical"
       };
-    var Ch = class {
+    var QV = class {
         constructor() {
           this.buffer = []
         }
-        addItem(kk) {
-          this.buffer.push(kk)
+        addItem(FF) {
+          this.buffer.push(FF)
         }
-        flushBuffer(kk) {
-          if (vk(kk))
-            for (const mk of this.buffer) kk(mk);
+        flushBuffer(FF) {
+          if (XF(FF))
+            for (const LF of this.buffer) FF(LF);
           this.buffer.length = 0
         }
         size() {
           return this.buffer.length
         }
       },
-      oh = class extends qG {
-        constructor(kk) {
+      MV = class extends vy {
+        constructor(FF) {
           let {
-            name: mk,
-            parentId: Gk,
-            trigger: Qk,
-            transports: hk,
-            attributes: ck,
-            trackUserActionsExcludeItem: xk,
-            importance: Hk = qh.Normal,
-            pushEvent: Jk
-          } = kk;
-          super(), this.name = mk, this.attributes = ck, this.id = lm(), this.trigger = Qk, this.parentId = null !== Gk && void 0 !== Gk ? Gk : this.id, this.trackUserActionsExcludeItem = xk, this.importance = Hk, this._pushEvent = Jk, this._itemBuffer = new Ch, this._transports = hk, this._state = 0, this._start()
+            name: LF,
+            parentId: yF,
+            trigger: EF,
+            transports: VF,
+            attributes: UF,
+            trackUserActionsExcludeItem: ZF,
+            importance: pF = vV.Normal,
+            pushEvent: uF
+          } = FF;
+          super(), this.name = LF, this.attributes = UF, this.id = bL(), this.trigger = EF, this.parentId = null !== yF && void 0 !== yF ? yF : this.id, this.trackUserActionsExcludeItem = ZF, this.importance = pF, this._pushEvent = uF, this._itemBuffer = new QV, this._transports = VF, this._state = 0, this._start()
         }
-        addItem(kk) {
-          return 0 === this._state && (this._itemBuffer.addItem(kk), !0)
+        addItem(FF) {
+          return 0 === this._state && (this._itemBuffer.addItem(FF), !0)
         }
         _start() {
-          this._state = 0, 0 === this._state && (this.startTime = nm(), this._startTimeMono = em())
+          this._state = 0, 0 === this._state && (this.startTime = AL(), this._startTimeMono = CL())
         }
         halt() {
           0 === this._state && (this._state = 1, this.notify(this._state))
         }
         cancel() {
-          0 === this._state && this._itemBuffer.flushBuffer((kk => {
-            this._transports.execute(kk)
+          0 === this._state && this._itemBuffer.flushBuffer((FF => {
+            this._transports.execute(FF)
           })), this._state = 2, this.notify(this._state)
         }
         end() {
           if (2 === this._state) return;
-          const kk = nm(),
-            mk = em() - this._startTimeMono;
-          this._state = 3, this._itemBuffer.flushBuffer((kk => {
-            if (function(kk, mk) {
-                return (null === mk || void 0 === mk ? void 0 : mk(kk)) || "measurement" === kk.type && "web-vitals" === kk.payload.type
-              }(kk, this.trackUserActionsExcludeItem)) return void this._transports.execute(kk);
-            const mk = kG(kG({}, kk), {}, {
-              payload: kG(kG({}, kk.payload), {}, {
+          const FF = AL(),
+            LF = CL() - this._startTimeMono;
+          this._state = 3, this._itemBuffer.flushBuffer((FF => {
+            if (function(FF, LF) {
+                return (null === LF || void 0 === LF ? void 0 : LF(FF)) || "measurement" === FF.type && "web-vitals" === FF.payload.type
+              }(FF, this.trackUserActionsExcludeItem)) return void this._transports.execute(FF);
+            const LF = iL(iL({}, FF), {}, {
+              payload: iL(iL({}, FF.payload), {}, {
                 action: {
                   parentId: this.id,
                   name: this.name
                 }
               })
             });
-            this._transports.execute(mk)
-          })), this._state = 3, this.notify(this._state), this._pushEvent("faro.user.action", kG({
+            this._transports.execute(LF)
+          })), this._state = 3, this.notify(this._state), this._pushEvent("faro.user.action", iL({
             userActionName: this.name,
             userActionStartTime: this.startTime.toString(),
-            userActionEndTime: kk.toString(),
-            userActionDuration: mk.toString(),
+            userActionEndTime: FF.toString(),
+            userActionDuration: LF.toString(),
             userActionTrigger: this.trigger,
             userActionImportance: this.importance
-          }, Om(this.attributes)), void 0, {
+          }, KL(this.attributes)), void 0, {
             timestampOverwriteMs: this.startTime,
-            customPayloadTransformer: kk => (kk.action = {
+            customPayloadTransformer: FF => (FF.action = {
               id: this.id,
               name: this.name
-            }, kk)
+            }, FF)
           })
         }
         getState() {
           return this._state
         }
       };
-    const Rh = new qG;
+    const wV = new vy;
 
-    function Ph(kk, mk) {
-      return !!kk && (0 === (null === kk || void 0 === kk ? void 0 : kk.getState()) && (kk.addItem(mk), !0))
+    function aV(FF, LF) {
+      return !!FF && (0 === (null === FF || void 0 === FF ? void 0 : FF.getState()) && (FF.addItem(LF), !0))
     }
-    var Lh = class extends QG {
+    var RV = class extends Ly {
         constructor() {
-          super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-user-action", this.version = hG
+          super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-user-action", this.version = yy
         }
         initialize() {
           const {
-            processUserEvent: kk,
-            processUserActionStarted: mk
-          } = lh(Xk, (kk => this.logWarn(kk)));
-          this._processUserEvent = kk, this._processKeydown = mk => {
-            [" ", "Enter"].includes(mk.key) && kk(mk)
-          }, window.addEventListener("pointerdown", this._processUserEvent), window.addEventListener("keydown", this._processKeydown), this._userActionSub = Rh.subscribe((kk => {
+            processUserEvent: FF,
+            processUserActionStarted: LF
+          } = eV(GF, (FF => this.logWarn(FF)));
+          this._processUserEvent = FF, this._processKeydown = LF => {
+            [" ", "Enter"].includes(LF.key) && FF(LF)
+          }, window.addEventListener("pointerdown", this._processUserEvent), window.addEventListener("keydown", this._processKeydown), this._userActionSub = wV.subscribe((FF => {
             let {
-              type: Gk,
-              userAction: Qk,
-              initialActivityTimeout: hk
-            } = kk;
-            "user_action_start" === Gk && mk(Qk, hk)
+              type: yF,
+              userAction: EF,
+              initialActivityTimeout: VF
+            } = FF;
+            "user_action_start" === yF && LF(EF, VF)
           }))
         }
         destroy() {
-          var kk;
-          this._processUserEvent && window.removeEventListener("pointerdown", this._processUserEvent), this._processKeydown && window.removeEventListener("keydown", this._processKeydown), null === (kk = this._userActionSub) || void 0 === kk || kk.unsubscribe()
+          var FF;
+          this._processUserEvent && window.removeEventListener("pointerdown", this._processUserEvent), this._processKeydown && window.removeEventListener("keydown", this._processKeydown), null === (FF = this._userActionSub) || void 0 === FF || FF.unsubscribe()
         }
       },
-      ih = class extends QG {
+      qV = class extends Ly {
         constructor() {
-          super(), this.name = "@grafana/faro-web-sdk:instrumentation-csp", this.version = hG, this.boundSecuritypolicyviolationHandler = this.securitypolicyviolationHandler.bind(this)
+          super(), this.name = "@grafana/faro-web-sdk:instrumentation-csp", this.version = yy, this.boundSecuritypolicyviolationHandler = this.securitypolicyviolationHandler.bind(this)
         }
         initialize() {
           document.addEventListener("securitypolicyviolation", this.boundSecuritypolicyviolationHandler)
@@ -2798,239 +2798,239 @@ export const modules = {
         destroy() {
           document.removeEventListener("securitypolicyviolation", this.boundSecuritypolicyviolationHandler)
         }
-        securitypolicyviolationHandler(kk) {
-          const mk = {
-            blockedURI: kk.blockedURI,
-            columnNumber: kk.columnNumber,
-            disposition: kk.disposition,
-            documentURI: kk.documentURI,
-            effectiveDirective: kk.effectiveDirective,
-            lineNumber: kk.lineNumber,
-            originalPolicy: kk.originalPolicy,
-            referrer: kk.referrer,
-            sample: kk.sample,
-            sourceFile: kk.sourceFile,
-            statusCode: kk.statusCode,
-            violatedDirective: kk.violatedDirective
+        securitypolicyviolationHandler(FF) {
+          const LF = {
+            blockedURI: FF.blockedURI,
+            columnNumber: FF.columnNumber,
+            disposition: FF.disposition,
+            documentURI: FF.documentURI,
+            effectiveDirective: FF.effectiveDirective,
+            lineNumber: FF.lineNumber,
+            originalPolicy: FF.originalPolicy,
+            referrer: FF.referrer,
+            sample: FF.sample,
+            sourceFile: FF.sourceFile,
+            statusCode: FF.statusCode,
+            violatedDirective: FF.violatedDirective
           };
-          this.api.pushEvent("securitypolicyviolation", Om(mk))
+          this.api.pushEvent("securitypolicyviolation", KL(LF))
         }
       };
-    var Ih = class extends qG {
-      constructor(kk, mk) {
-        var Gk, Qk, hk, ck;
-        super(), this._tracking = !1, this.eventsObservable = kk, this._options = {
-          inactivityMs: null !== (Gk = null === mk || void 0 === mk ? void 0 : mk.inactivityMs) && void 0 !== Gk ? Gk : 100,
-          drainTimeoutMs: null !== (Qk = null === mk || void 0 === mk ? void 0 : mk.drainTimeoutMs) && void 0 !== Qk ? Qk : 1e4,
-          isOperationStart: null !== (hk = null === mk || void 0 === mk ? void 0 : mk.isOperationStart) && void 0 !== hk ? hk : () => {},
-          isOperationEnd: null !== (ck = null === mk || void 0 === mk ? void 0 : mk.isOperationEnd) && void 0 !== ck ? ck : () => {}
+    var gV = class extends vy {
+      constructor(FF, LF) {
+        var yF, EF, VF, UF;
+        super(), this._tracking = !1, this.eventsObservable = FF, this._options = {
+          inactivityMs: null !== (yF = null === LF || void 0 === LF ? void 0 : LF.inactivityMs) && void 0 !== yF ? yF : 100,
+          drainTimeoutMs: null !== (EF = null === LF || void 0 === LF ? void 0 : LF.drainTimeoutMs) && void 0 !== EF ? EF : 1e4,
+          isOperationStart: null !== (VF = null === LF || void 0 === LF ? void 0 : LF.isOperationStart) && void 0 !== VF ? VF : () => {},
+          isOperationEnd: null !== (UF = null === LF || void 0 === LF ? void 0 : LF.isOperationEnd) && void 0 !== UF ? UF : () => {}
         }, this._initialize()
       }
       _initialize() {
-        this.eventsObservable.filter((() => this._tracking)).subscribe((kk => {
-          var mk;
-          this._lastEventTime = em(), null === (mk = this._currentEvents) || void 0 === mk || mk.push(kk);
-          const Gk = this._options.isOperationStart(kk);
-          var Qk;
-          Gk && (null === (Qk = this._activeOperations) || void 0 === Qk || Qk.set(Gk, !0));
-          const hk = this._options.isOperationEnd(kk);
-          var ck;
-          hk && (null === (ck = this._activeOperations) || void 0 === ck || ck.delete(hk));
+        this.eventsObservable.filter((() => this._tracking)).subscribe((FF => {
+          var LF;
+          this._lastEventTime = CL(), null === (LF = this._currentEvents) || void 0 === LF || LF.push(FF);
+          const yF = this._options.isOperationStart(FF);
+          var EF;
+          yF && (null === (EF = this._activeOperations) || void 0 === EF || EF.set(yF, !0));
+          const VF = this._options.isOperationEnd(FF);
+          var UF;
+          VF && (null === (UF = this._activeOperations) || void 0 === UF || UF.delete(VF));
           this._scheduleInactivityCheck()
         }))
       }
       startTracking() {
-        this._tracking || (this._tracking = !0, this._startTime = em(), this._lastEventTime = this._startTime, this.notify({
+        this._tracking || (this._tracking = !0, this._startTime = CL(), this._lastEventTime = this._startTime, this.notify({
           message: "tracking-started"
         }), this._currentEvents = [], this._activeOperations = new Map, this._scheduleInactivityCheck())
       }
       stopTracking() {
-        let kk;
-        this._tracking = !1, this._clearTimer(this._inactivityTid), this._clearTimer(this._drainTid), kk = this.hasActiveOperations() ? em() - this._startTime : this._lastEventTime ? this._lastEventTime - this._startTime : 0, this.notify({
+        let FF;
+        this._tracking = !1, this._clearTimer(this._inactivityTid), this._clearTimer(this._drainTid), FF = this.hasActiveOperations() ? CL() - this._startTime : this._lastEventTime ? this._lastEventTime - this._startTime : 0, this.notify({
           message: "tracking-ended",
           events: this._currentEvents,
-          duration: kk
+          duration: FF
         })
       }
       _scheduleInactivityCheck() {
-        this._inactivityTid = Th(this._inactivityTid, (() => {
+        this._inactivityTid = fV(this._inactivityTid, (() => {
           this.hasActiveOperations() ? this._startDrainTimeout() : this.stopTracking()
         }), this._options.inactivityMs)
       }
       _startDrainTimeout() {
-        this._drainTid = Th(this._drainTid, (() => {
+        this._drainTid = fV(this._drainTid, (() => {
           this.stopTracking()
         }), this._options.drainTimeoutMs)
       }
       hasActiveOperations() {
         return !!this._activeOperations && this._activeOperations.size > 0
       }
-      _clearTimer(kk) {
-        kk && clearTimeout(kk)
+      _clearTimer(FF) {
+        FF && clearTimeout(FF)
       }
     };
 
-    function Th(kk, mk, Gk) {
-      return kk && clearTimeout(kk), kk = setTimeout((() => {
-        mk()
-      }), Gk)
+    function fV(FF, LF, yF) {
+      return FF && clearTimeout(FF), FF = setTimeout((() => {
+        LF()
+      }), yF)
     }
-    let vh;
-    const Sh = new Set,
-      uh = new Map;
-    let Dh, ah, wh, Eh, Yh, Oh, Kh, bh, th = !1;
-    var Bh = class extends QG {
+    let tV;
+    const XV = new Set,
+      kV = new Map;
+    let PV, nV, IV, DV, WV, KV, cV, mV, hV = !1;
+    var zV = class extends Ly {
       constructor() {
-        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-navigation", this.version = hG
+        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-navigation", this.version = yy
       }
       initialize() {
-        const kk = nh(),
-          mk = ch(),
-          Gk = function() {
-            function kk(kk, mk) {
-              const Gk = null !== mk && void 0 !== mk ? mk : location.href;
-              Gk !== ah && (Dh.notify({
+        const FF = rV(),
+          LF = EV(),
+          yF = function() {
+            function FF(FF, LF) {
+              const yF = null !== LF && void 0 !== LF ? LF : location.href;
+              yF !== nV && (PV.notify({
                 type: "url-change",
-                from: ah,
-                to: Gk,
-                trigger: kk
-              }), ah = Gk)
+                from: nV,
+                to: yF,
+                trigger: FF
+              }), nV = yF)
             }
-            if (Dh || (Dh = new qG, ah = location.href), !th)
+            if (PV || (PV = new vy, nV = location.href), !hV)
               if ("navigation" in window && "NavigateEvent" in window) {
-                Kh = mk => {
+                cV = LF => {
                   try {
-                    const Gk = null === mk || void 0 === mk ? void 0 : mk.destination;
-                    (null === Gk || void 0 === Gk ? void 0 : Gk.sameDocument) && "string" === typeof Gk.url && kk("navigate", Gk.url)
-                  } catch (Gk) {}
-                }, window.navigation.addEventListener("navigate", Kh);
-                const mk = window.NavigateEvent;
-                mk && mk.prototype && "function" === typeof mk.prototype.intercept && (bh || (bh = mk.prototype.intercept), mk.prototype.intercept = function(mk) {
+                    const yF = null === LF || void 0 === LF ? void 0 : LF.destination;
+                    (null === yF || void 0 === yF ? void 0 : yF.sameDocument) && "string" === typeof yF.url && FF("navigate", yF.url)
+                  } catch (yF) {}
+                }, window.navigation.addEventListener("navigate", cV);
+                const LF = window.NavigateEvent;
+                LF && LF.prototype && "function" === typeof LF.prototype.intercept && (mV || (mV = LF.prototype.intercept), LF.prototype.intercept = function(LF) {
                   try {
-                    const mk = !!(null === this || void 0 === this ? void 0 : this.canIntercept),
-                      Gk = null === this || void 0 === this ? void 0 : this.destination;
-                    mk && Gk && !1 === Gk.sameDocument && "string" === typeof Gk.url && kk("navigate-intercept", Gk.url)
-                  } catch (Gk) {}
-                  return bh.call(this, mk)
-                }), th = !0
-              } else wh || (wh = window.history.pushState), window.history.pushState = function() {
-                for (var mk = arguments.length, Gk = new Array(mk), Qk = 0; Qk < mk; Qk++) Gk[Qk] = arguments[Qk];
-                const hk = wh.apply(window.history, Gk);
-                return kk("pushState"), hk
-              }, Eh || (Eh = window.history.replaceState), window.history.replaceState = function() {
-                for (var mk = arguments.length, Gk = new Array(mk), Qk = 0; Qk < mk; Qk++) Gk[Qk] = arguments[Qk];
-                const hk = Eh.apply(window.history, Gk);
-                return kk("replaceState"), hk
-              }, Yh = () => kk("popstate"), Oh = () => kk("hashchange"), window.addEventListener("popstate", Yh), window.addEventListener("hashchange", Oh), th = !0;
-            return Dh
+                    const LF = !!(null === this || void 0 === this ? void 0 : this.canIntercept),
+                      yF = null === this || void 0 === this ? void 0 : this.destination;
+                    LF && yF && !1 === yF.sameDocument && "string" === typeof yF.url && FF("navigate-intercept", yF.url)
+                  } catch (yF) {}
+                  return mV.call(this, LF)
+                }), hV = !0
+              } else IV || (IV = window.history.pushState), window.history.pushState = function() {
+                for (var LF = arguments.length, yF = new Array(LF), EF = 0; EF < LF; EF++) yF[EF] = arguments[EF];
+                const VF = IV.apply(window.history, yF);
+                return FF("pushState"), VF
+              }, DV || (DV = window.history.replaceState), window.history.replaceState = function() {
+                for (var LF = arguments.length, yF = new Array(LF), EF = 0; EF < LF; EF++) yF[EF] = arguments[EF];
+                const VF = DV.apply(window.history, yF);
+                return FF("replaceState"), VF
+              }, WV = () => FF("popstate"), KV = () => FF("hashchange"), window.addEventListener("popstate", WV), window.addEventListener("hashchange", KV), hV = !0;
+            return PV
           }(),
-          Qk = (hk = ["pointerdown", "keydown"], vh || (vh = new qG), hk.forEach((kk => {
-            if (!Sh.has(kk)) {
-              const mk = () => {
-                vh.notify({
+          EF = (VF = ["pointerdown", "keydown"], tV || (tV = new vy), VF.forEach((FF => {
+            if (!XV.has(FF)) {
+              const LF = () => {
+                tV.notify({
                   type: "interaction",
-                  name: kk
+                  name: FF
                 })
               };
-              window.addEventListener(kk, mk), Sh.add(kk), uh.set(kk, mk)
+              window.addEventListener(FF, LF), XV.add(FF), kV.set(FF, LF)
             }
-          })), vh);
-        var hk;
-        const ck = new Ih((new qG).merge(kk, mk, Gk), {
+          })), tV);
+        var VF;
+        const UF = new gV((new vy).merge(FF, LF, yF), {
           inactivityMs: 100,
           drainTimeoutMs: 1e4,
-          isOperationStart: kk => function(kk) {
-            return kk.type === lG
-          }(kk) ? kk.request.requestId : void 0,
-          isOperationEnd: kk => function(kk) {
-            return kk.type === pG
-          }(kk) ? kk.request.requestId : void 0
+          isOperationStart: FF => function(FF) {
+            return FF.type === ey
+          }(FF) ? FF.request.requestId : void 0,
+          isOperationEnd: FF => function(FF) {
+            return FF.type === by
+          }(FF) ? FF.request.requestId : void 0
         });
-        ck.filter((kk => "tracking-ended" === kk.message)).subscribe((kk => {
-          var mk, Gk;
-          if ((null === (mk = kk.events) || void 0 === mk ? void 0 : mk.some((kk => "url-change" === kk.type))) && (null === (Gk = kk.events) || void 0 === Gk ? void 0 : Gk.some((kk => "dom-mutation" === kk.type)))) {
-            var Qk;
-            const mk = null === (Qk = kk.events) || void 0 === Qk ? void 0 : Qk.find((kk => "url-change" === kk.type));
-            Xk.api.pushEvent("faro.navigation", {
-              fromUrl: null === mk || void 0 === mk ? void 0 : mk.from,
-              toUrl: null === mk || void 0 === mk ? void 0 : mk.to,
+        UF.filter((FF => "tracking-ended" === FF.message)).subscribe((FF => {
+          var LF, yF;
+          if ((null === (LF = FF.events) || void 0 === LF ? void 0 : LF.some((FF => "url-change" === FF.type))) && (null === (yF = FF.events) || void 0 === yF ? void 0 : yF.some((FF => "dom-mutation" === FF.type)))) {
+            var EF;
+            const LF = null === (EF = FF.events) || void 0 === EF ? void 0 : EF.find((FF => "url-change" === FF.type));
+            GF.api.pushEvent("faro.navigation", {
+              fromUrl: null === LF || void 0 === LF ? void 0 : LF.from,
+              toUrl: null === LF || void 0 === LF ? void 0 : LF.to,
               sameDocument: String(!0),
-              duration: kk.duration
+              duration: FF.duration
             })
           }
-        })), Qk.subscribe((() => {
-          ck.startTracking()
+        })), EF.subscribe((() => {
+          UF.startTracking()
         }))
       }
     };
 
-    function Nh() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      const mk = [new Lh, new EG, new wQ, new cG, new OG, new Bh];
-      return !1 !== kk.enablePerformanceInstrumentation && mk.unshift(new yQ), !1 !== kk.enableContentSecurityPolicyInstrumentation && mk.push(new ih), !1 !== kk.captureConsole && mk.push(new aG), mk
+    function BV() {
+      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      const LF = [new RV, new Dy, new IE, new Ey, new Ky, new zV];
+      return !1 !== FF.enablePerformanceInstrumentation && LF.unshift(new OE), !1 !== FF.enableContentSecurityPolicyInstrumentation && LF.push(new qV), !1 !== FF.captureConsole && LF.push(new ny), LF
     }
-    var Wh = Gk(10454);
-    let Vh, zh;
+    var oV = yF(10405);
+    let sV, SV;
 
-    function Ah() {
-      const kk = "undefined" !== typeof navigator ? navigator.userAgent : "";
-      return Vh === kk && zh || (zh = new Wh.UAParser(kk).getResult(), Vh = kk), zh
+    function lV() {
+      const FF = "undefined" !== typeof navigator ? navigator.userAgent : "";
+      return sV === FF && SV || (SV = new oV.UAParser(FF).getResult(), sV = FF), SV
     }
-    const yh = () => {
+    const OV = () => {
         const {
-          browser: kk,
-          os: mk,
-          ua: Gk
-        } = Ah(), {
-          name: Qk,
-          version: hk
-        } = kk, {
-          name: ck,
-          version: xk
-        } = mk, Hk = navigator.language, Jk = Gk.includes("Mobi"), dk = function() {
-          if (!Qk || !hk) return;
+          browser: FF,
+          os: LF,
+          ua: yF
+        } = lV(), {
+          name: EF,
+          version: VF
+        } = FF, {
+          name: UF,
+          version: ZF
+        } = LF, pF = navigator.language, uF = yF.includes("Mobi"), HF = function() {
+          if (!EF || !VF) return;
           if ("userAgentData" in navigator && navigator.userAgentData) return navigator.userAgentData.brands
         }();
         return {
           browser: {
-            name: null !== Qk && void 0 !== Qk ? Qk : YG,
-            version: null !== hk && void 0 !== hk ? hk : YG,
-            os: `${null!==ck&&void 0!==ck?ck:YG} ${null!==xk&&void 0!==xk?xk:YG}`,
-            userAgent: null !== Gk && void 0 !== Gk ? Gk : YG,
-            language: null !== Hk && void 0 !== Hk ? Hk : YG,
-            mobile: Jk,
-            brands: null !== dk && void 0 !== dk ? dk : YG,
+            name: null !== EF && void 0 !== EF ? EF : Wy,
+            version: null !== VF && void 0 !== VF ? VF : Wy,
+            os: `${null!==UF&&void 0!==UF?UF:Wy} ${null!==ZF&&void 0!==ZF?ZF:Wy}`,
+            userAgent: null !== yF && void 0 !== yF ? yF : Wy,
+            language: null !== pF && void 0 !== pF ? pF : Wy,
+            mobile: uF,
+            brands: null !== HF && void 0 !== HF ? HF : Wy,
             viewportWidth: `${window.innerWidth}`,
             viewportHeight: `${window.innerHeight}`
           }
         }
       },
-      Fh = () => {
+      jV = () => {
         const {
-          name: kk,
-          version: mk
-        } = Ah().os;
-        if (!kk && !mk) return {};
-        const Gk = {};
-        return kk && (Gk.name = kk), mk && (Gk.version = mk), {
-          os: Gk
+          name: FF,
+          version: LF
+        } = lV().os;
+        if (!FF && !LF) return {};
+        const yF = {};
+        return FF && (yF.name = FF), LF && (yF.version = LF), {
+          os: yF
         }
       };
 
-    function fh(kk) {
-      var mk, Gk, Qk;
+    function YV(FF) {
+      var LF, yF, EF;
       return {
-        id: null !== (mk = null === (Gk = Xk.config) || void 0 === Gk || null === (Gk = Gk.sessionTracking) || void 0 === Gk || null === (Qk = Gk.generateSessionId) || void 0 === Qk ? void 0 : Qk.call(Gk)) && void 0 !== mk ? mk : lm(),
-        attributes: kk
+        id: null !== (LF = null === (yF = GF.config) || void 0 === yF || null === (yF = yF.sessionTracking) || void 0 === yF || null === (EF = yF.generateSessionId) || void 0 === EF ? void 0 : EF.call(yF)) && void 0 !== LF ? LF : bL(),
+        attributes: FF
       }
     }
-    const rh = () => ({
+    const xV = () => ({
       sdk: {
         name: "faro-web",
-        version: hG
+        version: yy
       }
     });
-    var sh = class extends GG {
+    var TV = class extends Fy {
       isBatched() {
         return !1
       }
@@ -3038,10 +3038,10 @@ export const modules = {
         return []
       }
     };
-    let kc = function(kk) {
-      return kk.EXCEPTION = "exception", kk.LOG = "log", kk.MEASUREMENT = "measurement", kk.TRACE = "trace", kk.EVENT = "event", kk
+    let iV = function(FF) {
+      return FF.EXCEPTION = "exception", FF.LOG = "log", FF.MEASUREMENT = "measurement", FF.TRACE = "trace", FF.EVENT = "event", FF
     }({});
-    const mc = {
+    const dV = {
       exception: "exceptions",
       log: "logs",
       measurement: "measurements",
@@ -3049,356 +3049,356 @@ export const modules = {
       event: "events"
     };
 
-    function Gc(kk, mk) {
-      var Gk, Qk;
-      if (void 0 === mk) return kk;
-      if (void 0 === kk) return {
-        resourceSpans: mk
+    function FU(FF, LF) {
+      var yF, EF;
+      if (void 0 === LF) return FF;
+      if (void 0 === FF) return {
+        resourceSpans: LF
       };
-      const hk = null === (Gk = kk.resourceSpans) || void 0 === Gk ? void 0 : Gk[0];
-      if (void 0 === hk) return kk;
-      const ck = (null === hk || void 0 === hk ? void 0 : hk.scopeSpans) || [],
-        xk = (null === mk || void 0 === mk || null === (Qk = mk[0]) || void 0 === Qk ? void 0 : Qk.scopeSpans) || [];
-      return kG(kG({}, kk), {}, {
-        resourceSpans: [kG(kG({}, hk), {}, {
-          scopeSpans: [...ck, ...xk]
+      const VF = null === (yF = FF.resourceSpans) || void 0 === yF ? void 0 : yF[0];
+      if (void 0 === VF) return FF;
+      const UF = (null === VF || void 0 === VF ? void 0 : VF.scopeSpans) || [],
+        ZF = (null === LF || void 0 === LF || null === (EF = LF[0]) || void 0 === EF ? void 0 : EF.scopeSpans) || [];
+      return iL(iL({}, FF), {}, {
+        resourceSpans: [iL(iL({}, VF), {}, {
+          scopeSpans: [...UF, ...ZF]
         })]
       })
     }
 
-    function Qc(kk) {
-      let mk = {
+    function LU(FF) {
+      let LF = {
         meta: {}
       };
-      return void 0 !== kk[0] && (mk.meta = kk[0].meta), kk.forEach((kk => {
-        switch (kk.type) {
+      return void 0 !== FF[0] && (LF.meta = FF[0].meta), FF.forEach((FF => {
+        switch (FF.type) {
           case "log":
           case "event":
           case "exception":
           case "measurement": {
-            const Gk = mc[kk.type],
-              Qk = mk[Gk];
-            mk = kG(kG({}, mk), {}, {
-              [Gk]: void 0 === Qk ? [kk.payload] : [...Qk, kk.payload]
+            const yF = dV[FF.type],
+              EF = LF[yF];
+            LF = iL(iL({}, LF), {}, {
+              [yF]: void 0 === EF ? [FF.payload] : [...EF, FF.payload]
             });
             break
           }
           case "trace":
-            mk = kG(kG({}, mk), {}, {
-              traces: Gc(mk.traces, kk.payload.resourceSpans)
+            LF = iL(iL({}, LF), {}, {
+              traces: FU(LF.traces, FF.payload.resourceSpans)
             })
         }
-      })), mk
+      })), LF
     }
-    var hc = class extends sh {
+    var yU = class extends TV {
       constructor() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        super(), this.options = kk, this.name = "@grafana/faro-web-sdk:transport-console", this.version = hG
+        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        super(), this.options = FF, this.name = "@grafana/faro-web-sdk:transport-console", this.version = yy
       }
-      send(kk) {
-        var mk;
-        return this.unpatchedConsole[null !== (mk = this.options.level) && void 0 !== mk ? mk : CG.DEBUG]("New event", Qc([kk]))
+      send(FF) {
+        var LF;
+        return this.unpatchedConsole[null !== (LF = this.options.level) && void 0 !== LF ? LF : Qy.DEBUG]("New event", LU([FF]))
       }
     };
-    const cc = /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun), ([0-9]{2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) ([0-9]{4}) ([0-9]{2}):([0-9]{2}):([0-9]{2}) GMT$/,
-      xc = /^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday), ([0-9]{2})-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)-([0-9]{2}) ([0-9]{2}):([0-9]{2}):([0-9]{2}) GMT$/,
-      Hc = /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (?:(?:([0-9]{2}))|(?: ([0-9]))) ([0-9]{2}):([0-9]{2}):([0-9]{2}) ([0-9]{4})$/,
-      Jc = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
-      dc = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      Zc = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    const EU = /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun), ([0-9]{2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) ([0-9]{4}) ([0-9]{2}):([0-9]{2}):([0-9]{2}) GMT$/,
+      VU = /^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday), ([0-9]{2})-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)-([0-9]{2}) ([0-9]{2}):([0-9]{2}):([0-9]{2}) GMT$/,
+      UU = /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (?:(?:([0-9]{2}))|(?: ([0-9]))) ([0-9]{2}):([0-9]{2}):([0-9]{2}) ([0-9]{4})$/,
+      ZU = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+      pU = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      uU = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-    function jc(kk) {
+    function HU(FF) {
       let {
-        weekday: mk,
-        day: Gk,
-        month: Qk,
-        year: hk,
-        hour: ck,
-        minute: xk,
-        second: Hk
-      } = kk;
-      if (hk < 1900 || Gk < 1 || ck > 23 || xk > 59 || Hk > 60) return;
-      const Jk = 60 === Hk,
-        dk = new Date(0);
-      return dk.setUTCFullYear(hk, Qk, Gk), dk.setUTCHours(ck, xk, Jk ? 59 : Hk, 0), dk.getUTCDay() === mk && dk.getUTCDate() === Gk && dk.getUTCMonth() === Qk && dk.getUTCFullYear() === hk && dk.getUTCHours() === ck && dk.getUTCMinutes() === xk && dk.getUTCSeconds() === (Jk ? 59 : Hk) ? dk.getTime() + (Jk ? 1e3 : 0) : void 0
+        weekday: LF,
+        day: yF,
+        month: EF,
+        year: VF,
+        hour: UF,
+        minute: ZF,
+        second: pF
+      } = FF;
+      if (VF < 1900 || yF < 1 || UF > 23 || ZF > 59 || pF > 60) return;
+      const uF = 60 === pF,
+        HF = new Date(0);
+      return HF.setUTCFullYear(VF, EF, yF), HF.setUTCHours(UF, ZF, uF ? 59 : pF, 0), HF.getUTCDay() === LF && HF.getUTCDate() === yF && HF.getUTCMonth() === EF && HF.getUTCFullYear() === VF && HF.getUTCHours() === UF && HF.getUTCMinutes() === ZF && HF.getUTCSeconds() === (uF ? 59 : pF) ? HF.getTime() + (uF ? 1e3 : 0) : void 0
     }
-    var Mc = class {
-      constructor(kk) {
-        this.options = kk, this.admitted = 0, this.inProgress = 0, this.sequence = 0, this.nextSendAt = 0, this.attemptQueue = [], this.waiting = [], this.unloading = !1
+    var NU = class {
+      constructor(FF) {
+        this.options = FF, this.admitted = 0, this.inProgress = 0, this.sequence = 0, this.nextSendAt = 0, this.attemptQueue = [], this.waiting = [], this.unloading = !1
       }
       reserve() {
-        var kk = this;
+        var FF = this;
         if (this.admitted >= this.options.bufferSize) return;
         this.admitted++;
-        const mk = this.sequence++;
-        let Gk = !1;
+        const LF = this.sequence++;
+        let yF = !1;
         return {
           deliver: function() {
-            var Gk = zQ((function*(Gk) {
-              const Qk = kk.options.getNow();
-              let hk, ck = 0;
+            var yF = SE((function*(yF) {
+              const EF = FF.options.getNow();
+              let VF, UF = 0;
               for (;;) {
-                var xk, Hk, Jk;
-                const dk = kk.options.retry.maxAttempts - ck,
-                  Zk = yield kk.runAttempt((() => Gk(dk, kk.unloading)), ck > 0);
-                if (ck += Zk.attemptsMade, "success" === Zk.kind) return {
+                var ZF, pF, uF;
+                const HF = FF.options.retry.maxAttempts - UF,
+                  NF = yield FF.runAttempt((() => yF(HF, FF.unloading)), UF > 0);
+                if (UF += NF.attemptsMade, "success" === NF.kind) return {
                   kind: "success",
-                  attempts: ck,
-                  elapsedTimeMs: kk.options.getNow() - Qk
+                  attempts: UF,
+                  elapsedTimeMs: FF.options.getNow() - EF
                 };
-                if (hk = Zk.failure, "terminal" === Zk.kind || kk.unloading) return {
+                if (VF = NF.failure, "terminal" === NF.kind || FF.unloading) return {
                   kind: "terminal",
-                  attempts: ck,
-                  elapsedTimeMs: kk.options.getNow() - Qk,
-                  failure: hk
+                  attempts: UF,
+                  elapsedTimeMs: FF.options.getNow() - EF,
+                  failure: VF
                 };
-                if (ck >= kk.options.retry.maxAttempts) return {
+                if (UF >= FF.options.retry.maxAttempts) return {
                   kind: "terminal",
-                  attempts: ck,
-                  elapsedTimeMs: kk.options.getNow() - Qk,
-                  failure: hk,
+                  attempts: UF,
+                  elapsedTimeMs: FF.options.getNow() - EF,
+                  failure: VF,
                   reason: "retries-exhausted"
                 };
-                if (null != Zk.retryAfterMs && Zk.retryAfterMs > kk.options.retry.maxBackoffMs) return {
+                if (null != NF.retryAfterMs && NF.retryAfterMs > FF.options.retry.maxBackoffMs) return {
                   kind: "terminal",
-                  attempts: ck,
-                  elapsedTimeMs: kk.options.getNow() - Qk,
-                  failure: hk,
+                  attempts: UF,
+                  elapsedTimeMs: FF.options.getNow() - EF,
+                  failure: VF,
                   reason: "retry-after-too-long"
                 };
-                const jk = Math.min(null !== (xk = Zk.retryAfterMs) && void 0 !== xk ? xk : kk.options.retry.initialBackoffMs * Math.pow(kk.options.retry.backoffMultiplier, ck - 1), kk.options.retry.maxBackoffMs);
-                if (null === (Hk = (Jk = kk.options).onRetry) || void 0 === Hk || Hk.call(Jk, jk, ck + 1), yield kk.waitForTurn(mk, jk)) {
-                  const mk = kk.options.retry.maxAttempts - ck,
-                    hk = yield kk.runAttempt((() => Gk(mk, !0)));
-                  return ck += hk.attemptsMade, {
-                    kind: "success" === hk.kind ? "success" : "terminal",
-                    attempts: ck,
-                    elapsedTimeMs: kk.options.getNow() - Qk,
-                    failure: "success" === hk.kind ? void 0 : hk.failure
+                const rF = Math.min(null !== (ZF = NF.retryAfterMs) && void 0 !== ZF ? ZF : FF.options.retry.initialBackoffMs * Math.pow(FF.options.retry.backoffMultiplier, UF - 1), FF.options.retry.maxBackoffMs);
+                if (null === (pF = (uF = FF.options).onRetry) || void 0 === pF || pF.call(uF, rF, UF + 1), yield FF.waitForTurn(LF, rF)) {
+                  const LF = FF.options.retry.maxAttempts - UF,
+                    VF = yield FF.runAttempt((() => yF(LF, !0)));
+                  return UF += VF.attemptsMade, {
+                    kind: "success" === VF.kind ? "success" : "terminal",
+                    attempts: UF,
+                    elapsedTimeMs: FF.options.getNow() - EF,
+                    failure: "success" === VF.kind ? void 0 : VF.failure
                   }
                 }
               }
             }));
-            return function(kk) {
-              return Gk.apply(this, arguments)
+            return function(FF) {
+              return yF.apply(this, arguments)
             }
           }(),
           release: () => {
-            Gk || (Gk = !0, this.admitted--)
+            yF || (yF = !0, this.admitted--)
           }
         }
       }
       flush() {
         this.unloading = !0, this.nextSendAt = 0;
-        const kk = this.waiting.splice(0);
+        const FF = this.waiting.splice(0);
         null != this.redeliveryTimer && (clearTimeout(this.redeliveryTimer), this.redeliveryTimer = void 0), null != this.waitingTimer && (clearTimeout(this.waitingTimer), this.waitingTimer = void 0);
-        for (const mk of kk) mk.resolve(!0);
+        for (const LF of FF) LF.resolve(!0);
         this.runNextAttempt()
       }
       resume() {
         this.unloading = !1
       }
-      runAttempt(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return new Promise(((Gk, Qk) => {
+      runAttempt(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return new Promise(((yF, EF) => {
           this.attemptQueue.push({
             run: () => {
               this.inProgress++;
-              const mk = () => {
+              const LF = () => {
                 this.inProgress--, this.runNextAttempt()
               };
-              kk().then((kk => {
-                mk(), Gk(kk)
-              }), (kk => {
-                mk(), Qk(kk)
+              FF().then((FF => {
+                LF(), yF(FF)
+              }), (FF => {
+                LF(), EF(FF)
               }))
             },
-            isRedelivery: mk
+            isRedelivery: LF
           }), this.runNextAttempt()
         }))
       }
       runNextAttempt() {
         for (null != this.redeliveryTimer && (clearTimeout(this.redeliveryTimer), this.redeliveryTimer = void 0); this.inProgress < this.options.concurrency && this.attemptQueue.length > 0;) {
-          const kk = this.options.getNow(),
-            mk = this.attemptQueue.findIndex((mk => {
+          const FF = this.options.getNow(),
+            LF = this.attemptQueue.findIndex((LF => {
               let {
-                isRedelivery: Gk
-              } = mk;
-              return this.unloading || !Gk || kk >= this.nextSendAt
+                isRedelivery: yF
+              } = LF;
+              return this.unloading || !yF || FF >= this.nextSendAt
             }));
-          if (mk < 0) return void(this.redeliveryTimer = setTimeout((() => {
+          if (LF < 0) return void(this.redeliveryTimer = setTimeout((() => {
             this.redeliveryTimer = void 0, this.runNextAttempt()
-          }), Math.max(0, this.nextSendAt - kk)));
-          const [Gk] = this.attemptQueue.splice(mk, 1);
-          Gk.isRedelivery && !this.unloading && (this.nextSendAt = kk + 1), Gk.run()
+          }), Math.max(0, this.nextSendAt - FF)));
+          const [yF] = this.attemptQueue.splice(LF, 1);
+          yF.isRedelivery && !this.unloading && (this.nextSendAt = FF + 1), yF.run()
         }
       }
-      waitForTurn(kk, mk) {
-        const Gk = Math.min(mk * (1 + .2 * this.options.getRandom()), this.options.retry.maxBackoffMs);
-        return new Promise((mk => {
+      waitForTurn(FF, LF) {
+        const yF = Math.min(LF * (1 + .2 * this.options.getRandom()), this.options.retry.maxBackoffMs);
+        return new Promise((LF => {
           this.waiting.push({
-            sequence: kk,
-            readyAt: this.options.getNow() + Gk,
-            resolve: mk
-          }), this.waiting.sort(((kk, mk) => kk.readyAt === mk.readyAt ? kk.sequence - mk.sequence : kk.readyAt - mk.readyAt)), null != this.waitingTimer && (clearTimeout(this.waitingTimer), this.waitingTimer = void 0), this.scheduleNext()
+            sequence: FF,
+            readyAt: this.options.getNow() + yF,
+            resolve: LF
+          }), this.waiting.sort(((FF, LF) => FF.readyAt === LF.readyAt ? FF.sequence - LF.sequence : FF.readyAt - LF.readyAt)), null != this.waitingTimer && (clearTimeout(this.waitingTimer), this.waitingTimer = void 0), this.scheduleNext()
         }))
       }
       scheduleNext() {
         if (null != this.waitingTimer || 0 === this.waiting.length) return;
-        const kk = this.waiting[0],
-          mk = kk.readyAt;
+        const FF = this.waiting[0],
+          LF = FF.readyAt;
         this.waitingTimer = setTimeout((() => {
           this.waitingTimer = void 0;
-          const mk = this.waiting.indexOf(kk);
-          mk >= 0 && this.waiting.splice(mk, 1), kk.resolve(!1), this.scheduleNext()
-        }), Math.max(0, mk - this.options.getNow()))
+          const LF = this.waiting.indexOf(FF);
+          LF >= 0 && this.waiting.splice(LF, 1), FF.resolve(!1), this.scheduleNext()
+        }), Math.max(0, LF - this.options.getNow()))
       }
     };
 
-    function nc(kk, mk) {
-      if (null == kk) return {};
-      var Gk, Qk, hk = function(kk, mk) {
-        if (null == kk) return {};
-        var Gk = {};
-        for (var Qk in kk)
-          if ({}.hasOwnProperty.call(kk, Qk)) {
-            if (mk.includes(Qk)) continue;
-            Gk[Qk] = kk[Qk]
-          } return Gk
-      }(kk, mk);
+    function rU(FF, LF) {
+      if (null == FF) return {};
+      var yF, EF, VF = function(FF, LF) {
+        if (null == FF) return {};
+        var yF = {};
+        for (var EF in FF)
+          if ({}.hasOwnProperty.call(FF, EF)) {
+            if (LF.includes(EF)) continue;
+            yF[EF] = FF[EF]
+          } return yF
+      }(FF, LF);
       if (Object.getOwnPropertySymbols) {
-        var ck = Object.getOwnPropertySymbols(kk);
-        for (Qk = 0; Qk < ck.length; Qk++) Gk = ck[Qk], mk.includes(Gk) || {}.propertyIsEnumerable.call(kk, Gk) && (hk[Gk] = kk[Gk])
+        var UF = Object.getOwnPropertySymbols(FF);
+        for (EF = 0; EF < UF.length; EF++) yF = UF[EF], LF.includes(yF) || {}.propertyIsEnumerable.call(FF, yF) && (VF[yF] = FF[yF])
       }
-      return hk
+      return VF
     }
 
-    function ec(kk) {
+    function AU(FF) {
       const {
-        size: mk,
-        concurrency: Gk
-      } = kk, Qk = [];
-      let hk = 0;
-      const ck = () => {
-        if (hk < Gk && Qk.length) {
+        size: LF,
+        concurrency: yF
+      } = FF, EF = [];
+      let VF = 0;
+      const UF = () => {
+        if (VF < yF && EF.length) {
           const {
-            producer: kk,
-            resolve: mk,
-            reject: Gk
-          } = Qk.shift();
-          hk++, kk().then((kk => {
-            hk--, ck(), mk(kk)
-          }), (kk => {
-            hk--, ck(), Gk(kk)
+            producer: FF,
+            resolve: LF,
+            reject: yF
+          } = EF.shift();
+          VF++, FF().then((FF => {
+            VF--, UF(), LF(FF)
+          }), (FF => {
+            VF--, UF(), yF(FF)
           }))
         }
       };
       return {
-        add: kk => {
-          if (Qk.length + hk >= mk) throw new Error("Task buffer full");
-          return new Promise(((mk, Gk) => {
-            Qk.push({
-              producer: kk,
-              resolve: mk,
-              reject: Gk
-            }), ck()
+        add: FF => {
+          if (EF.length + VF >= LF) throw new Error("Task buffer full");
+          return new Promise(((LF, yF) => {
+            EF.push({
+              producer: FF,
+              resolve: LF,
+              reject: yF
+            }), UF()
           }))
         }
       }
     }
-    const Xc = ["headers"],
-      Uc = ["keepalive", "signal"],
-      gc = new Set([408, 425, 429, 500, 502, 503, 504]),
-      lc = new Set([429, 503]);
-    let pc = 0,
-      qc = 0;
-    var Cc = class extends Error {};
-    var oc = class extends sh {
-      constructor(kk) {
-        var mk, Gk, Qk, hk, ck, xk, Hk, Jk, dk, Zk, jk, Mk, nk, ek, Xk, Uk, gk;
-        super(), this.options = kk, this.name = "@grafana/faro-web-sdk:transport-fetch", this.version = hG, this.pendingCustomSends = 0, this.getNow = null !== (mk = kk.getNow) && void 0 !== mk ? mk : Date.now, this.requestTimeoutMs = null !== (Gk = kk.requestTimeoutMs) && void 0 !== Gk ? Gk : 1e4, this.compressionEnabled = null !== (Qk = kk.requestCompression) && void 0 !== Qk && Qk && "undefined" !== typeof CompressionStream, kk.requestCompression && !this.compressionEnabled && this.logWarn("requestCompression is enabled but CompressionStream is not available. Falling back to uncompressed."), this.requestTimeoutMs > 0 && "undefined" === typeof AbortController && this.logWarn("AbortController is unavailable. Requests will be sent without the configured timeout."), this.deliveryQueue = new Mc({
-          bufferSize: null !== (hk = kk.bufferSize) && void 0 !== hk ? hk : 30,
-          concurrency: null !== (ck = kk.concurrency) && void 0 !== ck ? ck : 5,
+    const CU = ["headers"],
+      JU = ["keepalive", "signal"],
+      GU = new Set([408, 425, 429, 500, 502, 503, 504]),
+      eU = new Set([429, 503]);
+    let bU = 0,
+      vU = 0;
+    var QU = class extends Error {};
+    var MU = class extends TV {
+      constructor(FF) {
+        var LF, yF, EF, VF, UF, ZF, pF, uF, HF, NF, rF, AF, CF, JF, GF, eF, bF;
+        super(), this.options = FF, this.name = "@grafana/faro-web-sdk:transport-fetch", this.version = yy, this.pendingCustomSends = 0, this.getNow = null !== (LF = FF.getNow) && void 0 !== LF ? LF : Date.now, this.requestTimeoutMs = null !== (yF = FF.requestTimeoutMs) && void 0 !== yF ? yF : 1e4, this.compressionEnabled = null !== (EF = FF.requestCompression) && void 0 !== EF && EF && "undefined" !== typeof CompressionStream, FF.requestCompression && !this.compressionEnabled && this.logWarn("requestCompression is enabled but CompressionStream is not available. Falling back to uncompressed."), this.requestTimeoutMs > 0 && "undefined" === typeof AbortController && this.logWarn("AbortController is unavailable. Requests will be sent without the configured timeout."), this.deliveryQueue = new NU({
+          bufferSize: null !== (VF = FF.bufferSize) && void 0 !== VF ? VF : 30,
+          concurrency: null !== (UF = FF.concurrency) && void 0 !== UF ? UF : 5,
           retry: {
-            maxAttempts: null !== (xk = null === (Hk = kk.retry) || void 0 === Hk ? void 0 : Hk.maxAttempts) && void 0 !== xk ? xk : 3,
-            initialBackoffMs: null !== (Jk = null !== (dk = null === (Zk = kk.retry) || void 0 === Zk ? void 0 : Zk.initialBackoffMs) && void 0 !== dk ? dk : kk.defaultRateLimitBackoffMs) && void 0 !== Jk ? Jk : 1e3,
-            maxBackoffMs: null !== (jk = null === (Mk = kk.retry) || void 0 === Mk ? void 0 : Mk.maxBackoffMs) && void 0 !== jk ? jk : 3e4,
-            backoffMultiplier: null !== (nk = null === (ek = kk.retry) || void 0 === ek ? void 0 : ek.backoffMultiplier) && void 0 !== nk ? nk : 2
+            maxAttempts: null !== (ZF = null === (pF = FF.retry) || void 0 === pF ? void 0 : pF.maxAttempts) && void 0 !== ZF ? ZF : 3,
+            initialBackoffMs: null !== (uF = null !== (HF = null === (NF = FF.retry) || void 0 === NF ? void 0 : NF.initialBackoffMs) && void 0 !== HF ? HF : FF.defaultRateLimitBackoffMs) && void 0 !== uF ? uF : 1e3,
+            maxBackoffMs: null !== (rF = null === (AF = FF.retry) || void 0 === AF ? void 0 : AF.maxBackoffMs) && void 0 !== rF ? rF : 3e4,
+            backoffMultiplier: null !== (CF = null === (JF = FF.retry) || void 0 === JF ? void 0 : JF.backoffMultiplier) && void 0 !== CF ? CF : 2
           },
           getNow: this.getNow,
-          getRandom: null !== (Xk = kk.getRandom) && void 0 !== Xk ? Xk : Math.random,
-          onRetry: (kk, mk) => {
-            this.logDebug(`Retrying failed request after ${kk}ms. Attempt ${mk}.`)
+          getRandom: null !== (GF = FF.getRandom) && void 0 !== GF ? GF : Math.random,
+          onRetry: (FF, LF) => {
+            this.logDebug(`Retrying failed request after ${FF}ms. Attempt ${LF}.`)
           }
-        }), this.customPromiseBuffer = ec({
-          size: null !== (Uk = kk.bufferSize) && void 0 !== Uk ? Uk : 30,
-          concurrency: null !== (gk = kk.concurrency) && void 0 !== gk ? gk : 5
+        }), this.customPromiseBuffer = AU({
+          size: null !== (eF = FF.bufferSize) && void 0 !== eF ? eF : 30,
+          concurrency: null !== (bF = FF.concurrency) && void 0 !== bF ? bF : 5
         }), this.defaultPromiseBuffer = {
-          add: kk => {
-            if (this.promiseBuffer !== this.defaultPromiseBuffer || this.promiseBuffer.add !== this.defaultBufferAdd || this.pendingCustomSends > 0) return this.customPromiseBuffer.add(kk);
-            const mk = this.deliveryQueue.reserve();
-            if (!mk) throw new Error("Task buffer full");
-            return this.runBufferedTask(mk, kk)
+          add: FF => {
+            if (this.promiseBuffer !== this.defaultPromiseBuffer || this.promiseBuffer.add !== this.defaultBufferAdd || this.pendingCustomSends > 0) return this.customPromiseBuffer.add(FF);
+            const LF = this.deliveryQueue.reserve();
+            if (!LF) throw new Error("Task buffer full");
+            return this.runBufferedTask(LF, FF)
           }
-        }, this.defaultBufferAdd = this.defaultPromiseBuffer.add, this.promiseBuffer = this.defaultPromiseBuffer, "undefined" !== typeof window && (window.addEventListener("pagehide", (() => this.deliveryQueue.flush())), window.addEventListener("pageshow", (kk => {
-          kk.persisted && this.deliveryQueue.resume()
+        }, this.defaultBufferAdd = this.defaultPromiseBuffer.add, this.promiseBuffer = this.defaultPromiseBuffer, "undefined" !== typeof window && (window.addEventListener("pagehide", (() => this.deliveryQueue.flush())), window.addEventListener("pageshow", (FF => {
+          FF.persisted && this.deliveryQueue.resume()
         })))
       }
-      send(kk) {
-        var mk = this;
-        return zQ((function*() {
-          const Gk = mk.promiseBuffer;
-          if (Gk !== mk.defaultPromiseBuffer || Gk.add !== mk.defaultBufferAdd) {
-            mk.pendingCustomSends++;
+      send(FF) {
+        var LF = this;
+        return SE((function*() {
+          const yF = LF.promiseBuffer;
+          if (yF !== LF.defaultPromiseBuffer || yF.add !== LF.defaultBufferAdd) {
+            LF.pendingCustomSends++;
             try {
-              yield Gk.add((() => mk.deliver(kk)))
-            } catch (Qk) {
-              mk.logError("Permanent delivery failure", {
-                error: Qk,
+              yield yF.add((() => LF.deliver(FF)))
+            } catch (EF) {
+              LF.logError("Permanent delivery failure", {
+                error: EF,
                 attempts: 0,
                 elapsedTimeMs: 0
               })
             } finally {
-              mk.pendingCustomSends--
+              LF.pendingCustomSends--
             }
-          } else yield mk.deliver(kk)
+          } else yield LF.deliver(FF)
         }))()
       }
-      runBufferedTask(kk, mk) {
-        return zQ((function*() {
-          let Gk;
+      runBufferedTask(FF, LF) {
+        return SE((function*() {
+          let yF;
           try {
-            return yield kk.deliver(zQ((function*() {
-              return Gk = yield mk(), {
+            return yield FF.deliver(SE((function*() {
+              return yF = yield LF(), {
                 kind: "success",
                 attemptsMade: 1
               }
-            }))), Gk
+            }))), yF
           } finally {
-            kk.release()
+            FF.release()
           }
         }))()
       }
-      deliver(kk) {
-        var mk = this;
-        return zQ((function*() {
-          const Gk = mk.deliveryQueue.reserve();
-          if (Gk) try {
-            const Qk = yield mk.prepareRequest(kk), hk = yield Gk.deliver(((kk, Gk) => mk.performAttempt(Qk, kk, Gk)));
-            "terminal" === hk.kind && mk.logError("retries-exhausted" === hk.reason ? "Delivery retries exhausted" : "Permanent delivery failure", jm(jm({}, hk.failure), {}, {
-              reason: hk.reason,
-              attempts: hk.attempts,
-              elapsedTimeMs: hk.elapsedTimeMs
+      deliver(FF) {
+        var LF = this;
+        return SE((function*() {
+          const yF = LF.deliveryQueue.reserve();
+          if (yF) try {
+            const EF = yield LF.prepareRequest(FF), VF = yield yF.deliver(((FF, yF) => LF.performAttempt(EF, FF, yF)));
+            "terminal" === VF.kind && LF.logError("retries-exhausted" === VF.reason ? "Delivery retries exhausted" : "Permanent delivery failure", NL(NL({}, VF.failure), {}, {
+              reason: VF.reason,
+              attempts: VF.attempts,
+              elapsedTimeMs: VF.elapsedTimeMs
             }))
-          } catch (Qk) {
-            mk.logError("Permanent delivery failure", {
-              error: Qk,
+          } catch (EF) {
+            LF.logError("Permanent delivery failure", {
+              error: EF,
               attempts: 0,
               elapsedTimeMs: 0
             })
           } finally {
-            Gk.release()
-          } else mk.logError("Permanent delivery failure", {
+            yF.release()
+          } else LF.logError("Permanent delivery failure", {
             error: "Reliable delivery queue is full",
             attempts: 0,
             elapsedTimeMs: 0
@@ -3406,477 +3406,477 @@ export const modules = {
         }))()
       }
       getIgnoreUrls() {
-        var kk;
-        return [this.options.url].concat(null !== (kk = this.config.ignoreUrls) && void 0 !== kk ? kk : [])
+        var FF;
+        return [this.options.url].concat(null !== (FF = this.config.ignoreUrls) && void 0 !== FF ? FF : [])
       }
       isBatched() {
         return !0
       }
-      prepareRequest(kk) {
-        var mk = this;
-        return zQ((function*() {
-          var Gk, Qk;
-          const hk = Qc(kk),
-            ck = null === (Gk = hk.meta.session) || void 0 === Gk ? void 0 : Gk.id,
-            xk = JSON.stringify(hk),
-            Hk = null !== (Qk = mk.options.requestOptions) && void 0 !== Qk ? Qk : {},
+      prepareRequest(FF) {
+        var LF = this;
+        return SE((function*() {
+          var yF, EF;
+          const VF = LU(FF),
+            UF = null === (yF = VF.meta.session) || void 0 === yF ? void 0 : yF.id,
+            ZF = JSON.stringify(VF),
+            pF = null !== (EF = LF.options.requestOptions) && void 0 !== EF ? EF : {},
             {
-              headers: Jk = {}
-            } = Hk,
-            dk = nc(Hk, Xc),
+              headers: uF = {}
+            } = pF,
+            HF = rU(pF, CU),
             {
-              keepalive: Zk,
-              signal: jk
-            } = dk,
-            Mk = nc(dk, Uc),
-            nk = {};
-          for (const [kk, mk] of Object.entries(Jk)) nk[kk] = "function" === typeof mk ? yield mk(): mk;
-          let ek = xk,
-            Xk = function(kk) {
-              return "undefined" === typeof TextEncoder ? kk.length : (new TextEncoder).encode(kk).byteLength
-            }(xk);
-          const Uk = {};
-          return mk.compressionEnabled && (ek = yield mk.compress(xk), Xk = ek.size, Uk["Content-Encoding"] = "gzip"), {
-            bodySize: Xk,
-            sessionId: ck,
-            requestInit: jm({
+              keepalive: NF,
+              signal: rF
+            } = HF,
+            AF = rU(HF, JU),
+            CF = {};
+          for (const [FF, LF] of Object.entries(uF)) CF[FF] = "function" === typeof LF ? yield LF(): LF;
+          let JF = ZF,
+            GF = function(FF) {
+              return "undefined" === typeof TextEncoder ? FF.length : (new TextEncoder).encode(FF).byteLength
+            }(ZF);
+          const eF = {};
+          return LF.compressionEnabled && (JF = yield LF.compress(ZF), GF = JF.size, eF["Content-Encoding"] = "gzip"), {
+            bodySize: GF,
+            sessionId: UF,
+            requestInit: NL({
               method: "POST",
-              headers: jm(jm(jm(jm(jm({
+              headers: NL(NL(NL(NL(NL({
                 "Content-Type": "application/json"
-              }, Uk), nk), mk.options.apiKey ? {
-                "x-api-key": mk.options.apiKey
-              } : {}), ck ? {
-                "x-faro-session-id": ck
+              }, eF), CF), LF.options.apiKey ? {
+                "x-api-key": LF.options.apiKey
+              } : {}), UF ? {
+                "x-faro-session-id": UF
               } : {}), {}, {
-                "Idempotency-Key": lm(20)
+                "Idempotency-Key": bL(20)
               }),
-              body: ek
-            }, Mk)
+              body: JF
+            }, AF)
           }
         }))()
       }
-      performAttempt(kk, mk, Gk) {
-        var Qk = this;
-        return zQ((function*() {
-          var hk;
-          const ck = null === (hk = Qk.options.requestOptions) || void 0 === hk ? void 0 : hk.signal;
-          if (null === ck || void 0 === ck ? void 0 : ck.aborted) return {
+      performAttempt(FF, LF, yF) {
+        var EF = this;
+        return SE((function*() {
+          var VF;
+          const UF = null === (VF = EF.options.requestOptions) || void 0 === VF ? void 0 : VF.signal;
+          if (null === UF || void 0 === UF ? void 0 : UF.aborted) return {
             kind: "terminal",
             failure: {
-              error: ck.reason
+              error: UF.reason
             },
             attemptsMade: 0
           };
-          let xk = 0;
+          let ZF = 0;
           try {
-            var Hk;
-            const hk = yield Qk.fetchWithKeepaliveFallback(kk.requestInit, kk.bodySize, !!Gk || (null === (Hk = Qk.options.requestOptions) || void 0 === Hk ? void 0 : Hk.keepalive), mk, (() => xk++));
-            if (Qk.handleResponse(hk, kk.sessionId), hk.status >= 200 && hk.status < 300) return {
+            var pF;
+            const VF = yield EF.fetchWithKeepaliveFallback(FF.requestInit, FF.bodySize, !!yF || (null === (pF = EF.options.requestOptions) || void 0 === pF ? void 0 : pF.keepalive), LF, (() => ZF++));
+            if (EF.handleResponse(VF, FF.sessionId), VF.status >= 200 && VF.status < 300) return {
               kind: "success",
-              attemptsMade: xk
+              attemptsMade: ZF
             };
-            const ck = {
-              status: hk.status
+            const UF = {
+              status: VF.status
             };
-            return !gc.has(hk.status) || Gk ? {
+            return !GU.has(VF.status) || yF ? {
               kind: "terminal",
-              failure: ck,
-              attemptsMade: xk
+              failure: UF,
+              attemptsMade: ZF
             } : {
               kind: "retry",
-              failure: ck,
-              attemptsMade: xk,
-              retryAfterMs: lc.has(hk.status) ? Qk.getRetryAfterDelayMs(hk) : void 0
+              failure: UF,
+              attemptsMade: ZF,
+              retryAfterMs: eU.has(VF.status) ? EF.getRetryAfterDelayMs(VF) : void 0
             }
-          } catch (Jk) {
-            const kk = {
-              error: Jk
+          } catch (uF) {
+            const FF = {
+              error: uF
             };
-            return (null === ck || void 0 === ck ? void 0 : ck.aborted) || !Qk.isFetchNetworkError(Jk) || Gk ? {
+            return (null === UF || void 0 === UF ? void 0 : UF.aborted) || !EF.isFetchNetworkError(uF) || yF ? {
               kind: "terminal",
-              failure: kk,
-              attemptsMade: xk
+              failure: FF,
+              attemptsMade: ZF
             } : {
               kind: "retry",
-              failure: kk,
-              attemptsMade: xk
+              failure: FF,
+              attemptsMade: ZF
             }
           }
         }))()
       }
-      fetchWithKeepaliveFallback(kk, mk, Gk, Qk, hk) {
-        var ck = this;
-        return zQ((function*() {
-          const xk = ck.getNow(),
-            Hk = ck.reserveKeepalive(mk, Gk);
+      fetchWithKeepaliveFallback(FF, LF, yF, EF, VF) {
+        var UF = this;
+        return SE((function*() {
+          const ZF = UF.getNow(),
+            pF = UF.reserveKeepalive(LF, yF);
           try {
-            return yield ck.fetchWithTimeout(jm(jm({}, kk), {}, {
-              keepalive: Hk.keepalive
-            }), ck.requestTimeoutMs, hk)
-          } catch (dk) {
-            var Jk;
-            if (Hk.keepalive && Qk > 1 && ck.isFetchNetworkError(dk) && !(dk instanceof Cc) && !(null === (Jk = ck.options.requestOptions) || void 0 === Jk || null === (Jk = Jk.signal) || void 0 === Jk ? void 0 : Jk.aborted)) {
-              ck.logDebug("Retrying failed keepalive request with keepalive disabled.");
-              const mk = ck.requestTimeoutMs - (ck.getNow() - xk);
-              return ck.fetchWithTimeout(jm(jm({}, kk), {}, {
+            return yield UF.fetchWithTimeout(NL(NL({}, FF), {}, {
+              keepalive: pF.keepalive
+            }), UF.requestTimeoutMs, VF)
+          } catch (HF) {
+            var uF;
+            if (pF.keepalive && EF > 1 && UF.isFetchNetworkError(HF) && !(HF instanceof QU) && !(null === (uF = UF.options.requestOptions) || void 0 === uF || null === (uF = uF.signal) || void 0 === uF ? void 0 : uF.aborted)) {
+              UF.logDebug("Retrying failed keepalive request with keepalive disabled.");
+              const LF = UF.requestTimeoutMs - (UF.getNow() - ZF);
+              return UF.fetchWithTimeout(NL(NL({}, FF), {}, {
                 keepalive: !1
-              }), mk, hk)
+              }), LF, VF)
             }
-            throw dk
+            throw HF
           } finally {
-            Hk.release()
+            pF.release()
           }
         }))()
       }
-      fetchWithTimeout(kk, mk, Gk) {
-        var Qk = this;
-        return zQ((function*() {
-          var hk;
-          const ck = null === (hk = Qk.options.requestOptions) || void 0 === hk ? void 0 : hk.signal;
-          if (Qk.requestTimeoutMs <= 0 || "undefined" === typeof AbortController) return Gk(), fetch(Qk.options.url, jm(jm({}, kk), {}, {
-            signal: ck
+      fetchWithTimeout(FF, LF, yF) {
+        var EF = this;
+        return SE((function*() {
+          var VF;
+          const UF = null === (VF = EF.options.requestOptions) || void 0 === VF ? void 0 : VF.signal;
+          if (EF.requestTimeoutMs <= 0 || "undefined" === typeof AbortController) return yF(), fetch(EF.options.url, NL(NL({}, FF), {}, {
+            signal: UF
           }));
-          if (mk <= 0) throw new Cc("Request timed out");
-          const xk = new AbortController,
-            Hk = () => xk.abort(null === ck || void 0 === ck ? void 0 : ck.reason);
-          null === ck || void 0 === ck || ck.addEventListener("abort", Hk, {
+          if (LF <= 0) throw new QU("Request timed out");
+          const ZF = new AbortController,
+            pF = () => ZF.abort(null === UF || void 0 === UF ? void 0 : UF.reason);
+          null === UF || void 0 === UF || UF.addEventListener("abort", pF, {
             once: !0
           });
-          let Jk = !1;
-          const dk = setTimeout((() => {
-            Jk = !0, xk.abort()
-          }), mk);
+          let uF = !1;
+          const HF = setTimeout((() => {
+            uF = !0, ZF.abort()
+          }), LF);
           try {
-            return Gk(), yield fetch(Qk.options.url, jm(jm({}, kk), {}, {
-              signal: xk.signal
+            return yF(), yield fetch(EF.options.url, NL(NL({}, FF), {}, {
+              signal: ZF.signal
             }))
-          } catch (Zk) {
-            if (Jk && !(null === ck || void 0 === ck ? void 0 : ck.aborted)) throw new Cc("Request timed out");
-            throw Zk
+          } catch (NF) {
+            if (uF && !(null === UF || void 0 === UF ? void 0 : UF.aborted)) throw new QU("Request timed out");
+            throw NF
           } finally {
-            clearTimeout(dk), null === ck || void 0 === ck || ck.removeEventListener("abort", Hk)
+            clearTimeout(HF), null === UF || void 0 === UF || UF.removeEventListener("abort", pF)
           }
         }))()
       }
-      getRetryAfterDelayMs(kk) {
-        const mk = kk.headers.get("Retry-After");
-        if (!mk) return;
-        if (/^\d+$/.test(mk)) {
-          const kk = 1e3 * Number(mk);
-          return Number.isFinite(kk) ? kk : Number.POSITIVE_INFINITY
+      getRetryAfterDelayMs(FF) {
+        const LF = FF.headers.get("Retry-After");
+        if (!LF) return;
+        if (/^\d+$/.test(LF)) {
+          const FF = 1e3 * Number(LF);
+          return Number.isFinite(FF) ? FF : Number.POSITIVE_INFINITY
         }
-        const Gk = this.getNow(),
-          Qk = function(kk, mk) {
-            const Gk = cc.exec(kk);
-            if (Gk) {
-              const [, kk, mk, Qk, hk, ck, xk, Hk] = Gk;
-              return jc({
-                weekday: Jc.indexOf(kk),
-                day: Number(mk),
-                month: Zc.indexOf(Qk),
-                year: Number(hk),
-                hour: Number(ck),
-                minute: Number(xk),
-                second: Number(Hk)
+        const yF = this.getNow(),
+          EF = function(FF, LF) {
+            const yF = EU.exec(FF);
+            if (yF) {
+              const [, FF, LF, EF, VF, UF, ZF, pF] = yF;
+              return HU({
+                weekday: ZU.indexOf(FF),
+                day: Number(LF),
+                month: uU.indexOf(EF),
+                year: Number(VF),
+                hour: Number(UF),
+                minute: Number(ZF),
+                second: Number(pF)
               })
             }
-            const Qk = xc.exec(kk);
-            if (Qk) {
-              const [, kk, Gk, xk, Hk, Jk, dk, Zk] = Qk, jk = new Date(mk);
-              if (Number.isNaN(jk.getTime())) return;
-              const Mk = jk.getUTCFullYear();
-              let nk = 100 * Math.floor(Mk / 100) + Number(Hk);
-              nk < Mk && (nk += 100);
-              const ek = Zc.indexOf(xk),
-                Xk = {
-                  month: ek,
-                  day: Number(Gk),
-                  hour: Number(Jk),
-                  minute: Number(dk),
-                  second: Number(Zk),
+            const EF = VU.exec(FF);
+            if (EF) {
+              const [, FF, yF, ZF, pF, uF, HF, NF] = EF, rF = new Date(LF);
+              if (Number.isNaN(rF.getTime())) return;
+              const AF = rF.getUTCFullYear();
+              let CF = 100 * Math.floor(AF / 100) + Number(pF);
+              CF < AF && (CF += 100);
+              const JF = uU.indexOf(ZF),
+                GF = {
+                  month: JF,
+                  day: Number(yF),
+                  hour: Number(uF),
+                  minute: Number(HF),
+                  second: Number(NF),
                   millisecond: 0
                 },
-                Uk = {
-                  month: jk.getUTCMonth(),
-                  day: jk.getUTCDate(),
-                  hour: jk.getUTCHours(),
-                  minute: jk.getUTCMinutes(),
-                  second: jk.getUTCSeconds(),
-                  millisecond: jk.getUTCMilliseconds()
+                eF = {
+                  month: rF.getUTCMonth(),
+                  day: rF.getUTCDate(),
+                  hour: rF.getUTCHours(),
+                  minute: rF.getUTCMinutes(),
+                  second: rF.getUTCSeconds(),
+                  millisecond: rF.getUTCMilliseconds()
                 };
-              return (nk > Mk + 50 || nk === Mk + 50 && (ck = Uk, ((hk = Xk).month - ck.month || hk.day - ck.day || hk.hour - ck.hour || hk.minute - ck.minute || hk.second - ck.second || hk.millisecond - ck.millisecond) > 0)) && (nk -= 100), jc({
-                weekday: dc.indexOf(kk),
-                day: Number(Gk),
-                month: ek,
-                year: nk,
-                hour: Number(Jk),
-                minute: Number(dk),
-                second: Number(Zk)
+              return (CF > AF + 50 || CF === AF + 50 && (UF = eF, ((VF = GF).month - UF.month || VF.day - UF.day || VF.hour - UF.hour || VF.minute - UF.minute || VF.second - UF.second || VF.millisecond - UF.millisecond) > 0)) && (CF -= 100), HU({
+                weekday: pU.indexOf(FF),
+                day: Number(yF),
+                month: JF,
+                year: CF,
+                hour: Number(uF),
+                minute: Number(HF),
+                second: Number(NF)
               })
             }
-            var hk, ck;
-            const xk = Hc.exec(kk);
-            if (!xk) return;
-            const [, Hk, Jk, dk, Zk, jk, Mk, nk, ek] = xk;
-            return jc({
-              weekday: Jc.indexOf(Hk),
-              day: Number(null !== dk && void 0 !== dk ? dk : Zk),
-              month: Zc.indexOf(Jk),
-              year: Number(ek),
-              hour: Number(jk),
-              minute: Number(Mk),
-              second: Number(nk)
+            var VF, UF;
+            const ZF = UU.exec(FF);
+            if (!ZF) return;
+            const [, pF, uF, HF, NF, rF, AF, CF, JF] = ZF;
+            return HU({
+              weekday: ZU.indexOf(pF),
+              day: Number(null !== HF && void 0 !== HF ? HF : NF),
+              month: uU.indexOf(uF),
+              year: Number(JF),
+              hour: Number(rF),
+              minute: Number(AF),
+              second: Number(CF)
             })
-          }(mk, Gk);
-        return null == Qk ? void 0 : Math.max(0, Qk - Gk)
+          }(LF, yF);
+        return null == EF ? void 0 : Math.max(0, EF - yF)
       }
-      reserveKeepalive(kk, mk) {
-        if (!1 === mk || kk > 6e4 || pc + kk > 6e4 || qc >= 9) return {
+      reserveKeepalive(FF, LF) {
+        if (!1 === LF || FF > 6e4 || bU + FF > 6e4 || vU >= 9) return {
           keepalive: !1,
-          release: Vm
+          release: sL
         };
-        pc += kk, qc++;
-        let Gk = !1;
+        bU += FF, vU++;
+        let yF = !1;
         return {
           keepalive: !0,
           release: () => {
-            Gk || (Gk = !0, pc -= kk, qc--)
+            yF || (yF = !0, bU -= FF, vU--)
           }
         }
       }
-      handleResponse(kk, mk) {
-        202 === kk.status && "invalid" === kk.headers.get("X-Faro-Session-Status") && this.extendFaroSession(this.config, this.logDebug.bind(this), mk), kk.text().catch(Vm)
+      handleResponse(FF, LF) {
+        202 === FF.status && "invalid" === FF.headers.get("X-Faro-Session-Status") && this.extendFaroSession(this.config, this.logDebug.bind(this), LF), FF.text().catch(sL)
       }
-      isFetchNetworkError(kk) {
-        return kk instanceof TypeError || kk instanceof Cc || kk instanceof DOMException && "AbortError" === kk.name
+      isFetchNetworkError(FF) {
+        return FF instanceof TypeError || FF instanceof QU || FF instanceof DOMException && "AbortError" === FF.name
       }
-      compress(kk) {
-        return zQ((function*() {
-          const mk = [],
-            Gk = new ReadableStream({
-              start(mk) {
-                mk.enqueue((new TextEncoder).encode(kk)), mk.close()
+      compress(FF) {
+        return SE((function*() {
+          const LF = [],
+            yF = new ReadableStream({
+              start(LF) {
+                LF.enqueue((new TextEncoder).encode(FF)), LF.close()
               }
             }).pipeThrough(new CompressionStream("gzip")).getReader();
           for (;;) {
             const {
-              done: kk,
-              value: Qk
-            } = yield Gk.read();
-            if (kk) return new Blob(mk);
-            mk.push(Qk)
+              done: FF,
+              value: EF
+            } = yield yF.read();
+            if (FF) return new Blob(LF);
+            LF.push(EF)
           }
         }))()
       }
-      extendFaroSession(kk, mk, Gk) {
-        var Qk, hk;
-        const ck = kk.sessionTracking;
-        if (!(null === ck || void 0 === ck ? void 0 : ck.enabled)) return void mk("Session expired.");
+      extendFaroSession(FF, LF, yF) {
+        var EF, VF;
+        const UF = FF.sessionTracking;
+        if (!(null === UF || void 0 === UF ? void 0 : UF.enabled)) return void LF("Session expired.");
         const {
-          fetchUserSession: xk,
-          storeUserSession: Hk
-        } = Wm(ck), Jk = null === (Qk = this.metas.value.session) || void 0 === Qk ? void 0 : Qk.id, dk = null === (hk = xk()) || void 0 === hk ? void 0 : hk.sessionId;
-        Gk && Gk === Jk && Gk === dk ? (um({
-          fetchUserSession: xk,
-          storeUserSession: Hk
+          fetchUserSession: ZF,
+          storeUserSession: pF
+        } = oL(UF), uF = null === (EF = this.metas.value.session) || void 0 === EF ? void 0 : EF.id, HF = null === (VF = ZF()) || void 0 === VF ? void 0 : VF.sessionId;
+        yF && yF === uF && yF === HF ? (kL({
+          fetchUserSession: ZF,
+          storeUserSession: pF
         })({
           forceSessionExtend: !0
-        }), mk("Session expired; created new session.")) : mk("Ignoring stale or cross-tab session-invalid response; request session no longer current.")
+        }), LF("Session expired; created new session.")) : LF("Ignoring stale or cross-tab session-invalid response; request session no longer current.")
       }
     };
-    const Rc = () => {
-      const kk = window.k6;
+    const wU = () => {
+      const FF = window.k6;
       return {
-        k6: jm({
+        k6: NL({
           isK6Browser: !0
-        }, (null === kk || void 0 === kk ? void 0 : kk.testRunId) && {
-          testRunId: null === kk || void 0 === kk ? void 0 : kk.testRunId
+        }, (null === FF || void 0 === FF ? void 0 : FF.testRunId) && {
+          testRunId: null === FF || void 0 === FF ? void 0 : FF.testRunId
         })
       }
     };
-    let Pc, Lc;
+    let aU, RU;
 
-    function ic() {
+    function qU() {
       let {
-        generatePageId: kk,
-        initialPageMeta: mk
+        generatePageId: FF,
+        initialPageMeta: LF
       } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
       return () => {
-        const Gk = location.href;
-        return vk(kk) && Pc !== Gk && (Pc = Gk, Lc = kk(location)), {
-          page: jm(jm({
-            url: Gk
-          }, Lc ? {
-            id: Lc
-          } : {}), mk)
+        const yF = location.href;
+        return XF(FF) && aU !== yF && (aU = yF, RU = FF(location)), {
+          page: NL(NL({
+            url: yF
+          }, RU ? {
+            id: RU
+          } : {}), LF)
         }
       }
     }
 
-    function Ic() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : mG,
-        mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const Gk = Am;
-      return mk > 0 && (Gk.error = mk >= 1 ? function() {
-        for (var mk = arguments.length, Qk = new Array(mk), hk = 0; hk < mk; hk++) Qk[hk] = arguments[hk];
-        kk.error(`${Gk.prefix}\n`, ...Qk)
-      } : Vm, Gk.warn = mk >= 2 ? function() {
-        for (var mk = arguments.length, Qk = new Array(mk), hk = 0; hk < mk; hk++) Qk[hk] = arguments[hk];
-        kk.warn(`${Gk.prefix}\n`, ...Qk)
-      } : Vm, Gk.info = mk >= 3 ? function() {
-        for (var mk = arguments.length, Qk = new Array(mk), hk = 0; hk < mk; hk++) Qk[hk] = arguments[hk];
-        kk.info(`${Gk.prefix}\n`, ...Qk)
-      } : Vm, Gk.debug = mk >= 4 ? function() {
-        for (var mk = arguments.length, Qk = new Array(mk), hk = 0; hk < mk; hk++) Qk[hk] = arguments[hk];
-        kk.debug(`${Gk.prefix}\n`, ...Qk)
-      } : Vm), Gk
+    function gU() {
+      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : dL,
+        LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const yF = lL;
+      return LF > 0 && (yF.error = LF >= 1 ? function() {
+        for (var LF = arguments.length, EF = new Array(LF), VF = 0; VF < LF; VF++) EF[VF] = arguments[VF];
+        FF.error(`${yF.prefix}\n`, ...EF)
+      } : sL, yF.warn = LF >= 2 ? function() {
+        for (var LF = arguments.length, EF = new Array(LF), VF = 0; VF < LF; VF++) EF[VF] = arguments[VF];
+        FF.warn(`${yF.prefix}\n`, ...EF)
+      } : sL, yF.info = LF >= 3 ? function() {
+        for (var LF = arguments.length, EF = new Array(LF), VF = 0; VF < LF; VF++) EF[VF] = arguments[VF];
+        FF.info(`${yF.prefix}\n`, ...EF)
+      } : sL, yF.debug = LF >= 4 ? function() {
+        for (var LF = arguments.length, EF = new Array(LF), VF = 0; VF < LF; VF++) EF[VF] = arguments[VF];
+        FF.debug(`${yF.prefix}\n`, ...EF)
+      } : sL), yF
     }
-    const Tc = "faro",
-      vc = {
+    const fU = "faro",
+      tU = {
         enabled: !0,
         sendTimeout: 250,
         itemLimit: 50
       },
-      Sc = ["dedupe", "eventDomain", "globalObjectKey", "instrumentations", "internalLoggerLevel", "isolate", "logArgsSerializer", "metas", "paused", "preventGlobalExposure", "unpatchedConsole", "url", "experimental"];
+      XU = ["dedupe", "eventDomain", "globalObjectKey", "instrumentations", "internalLoggerLevel", "isolate", "logArgsSerializer", "metas", "paused", "preventGlobalExposure", "unpatchedConsole", "url", "experimental"];
 
-    function uc(kk) {
-      var mk, Gk, hk, ck, xk, Hk;
-      const Jk = [],
-        Zk = Ic(kk.unpatchedConsole, kk.internalLoggerLevel);
-      kk.transports ? ((kk.url || kk.apiKey) && Zk.error('if "transports" is defined, "url" and "apiKey" should not be defined'), Jk.push(...kk.transports)) : kk.url ? Jk.push(new oc({
-        url: kk.url,
-        apiKey: kk.apiKey,
-        requestCompression: kk.requestCompression
-      })) : Zk.error('either "url" or "transports" must be defined');
+    function kU(FF) {
+      var LF, yF, VF, UF, ZF, pF;
+      const uF = [],
+        NF = gU(FF.unpatchedConsole, FF.internalLoggerLevel);
+      FF.transports ? ((FF.url || FF.apiKey) && NF.error('if "transports" is defined, "url" and "apiKey" should not be defined'), uF.push(...FF.transports)) : FF.url ? uF.push(new MU({
+        url: FF.url,
+        apiKey: FF.apiKey,
+        requestCompression: FF.requestCompression
+      })) : NF.error('either "url" or "transports" must be defined');
       const {
-        dedupe: jk = !0,
-        eventDomain: Mk = Qk,
-        globalObjectKey: nk = Tc,
-        instrumentations: ek = Nh(),
-        internalLoggerLevel: Xk = ym,
-        isolate: Uk = !1,
-        logArgsSerializer: gk = DG,
-        metas: lk = ac(kk),
-        paused: pk = !1,
-        preventGlobalExposure: qk = !1,
-        unpatchedConsole: Ck = mG,
-        url: Rk,
-        experimental: Pk
-      } = kk, Lk = nc(kk, Sc), ik = null !== (mk = null === Pk || void 0 === Pk ? void 0 : Pk.trackNavigation) && void 0 !== mk && mk, Ik = {
-        dataAttributeName: sQ(null !== (Gk = null === (hk = kk.userActionsInstrumentation) || void 0 === hk ? void 0 : hk.dataAttributeName) && void 0 !== Gk ? Gk : FQ),
-        excludeItem: null === (ck = kk.userActionsInstrumentation) || void 0 === ck ? void 0 : ck.excludeItem,
-        initialActivityTimeout: kh(null === (xk = kk.userActionsInstrumentation) || void 0 === xk ? void 0 : xk.initialActivityTimeout, 100, (kk => Zk.warn(kk)))
+        dedupe: rF = !0,
+        eventDomain: AF = EF,
+        globalObjectKey: CF = fU,
+        instrumentations: JF = BV(),
+        internalLoggerLevel: GF = OL,
+        isolate: eF = !1,
+        logArgsSerializer: bF = Py,
+        metas: vF = nU(FF),
+        paused: QF = !1,
+        preventGlobalExposure: MF = !1,
+        unpatchedConsole: wF = dL,
+        url: aF,
+        experimental: RF
+      } = FF, qF = rU(FF, XU), gF = null !== (LF = null === RF || void 0 === RF ? void 0 : RF.trackNavigation) && void 0 !== LF && LF, fF = {
+        dataAttributeName: TE(null !== (yF = null === (VF = FF.userActionsInstrumentation) || void 0 === VF ? void 0 : VF.dataAttributeName) && void 0 !== yF ? yF : jE),
+        excludeItem: null === (UF = FF.userActionsInstrumentation) || void 0 === UF ? void 0 : UF.excludeItem,
+        initialActivityTimeout: iE(null === (ZF = FF.userActionsInstrumentation) || void 0 === ZF ? void 0 : ZF.initialActivityTimeout, 100, (FF => NF.warn(FF)))
       };
-      return jm(jm({}, Lk), {}, {
-        batching: jm(jm({}, vc), kk.batching),
-        dedupe: jk,
-        globalObjectKey: nk,
-        instrumentations: Dc(ek, kk),
-        internalLoggerLevel: Xk,
-        isolate: Uk,
-        logArgsSerializer: gk,
-        metas: lk,
-        parseStacktrace: gG,
-        paused: pk,
-        preventGlobalExposure: qk,
-        transports: Jk,
-        unpatchedConsole: Ck,
-        eventDomain: Mk,
-        ignoreUrls: [...null !== (Hk = kk.ignoreUrls) && void 0 !== Hk ? Hk : [], ...Rk ? [Rk] : [], /\/collect(?:\/[\w]*)?$/],
-        sessionTracking: jm(jm(jm({}, dk), kk.sessionTracking), wc({
-          trackGeolocation: kk.trackGeolocation,
-          sessionTracking: kk.sessionTracking
+      return NL(NL({}, qF), {}, {
+        batching: NL(NL({}, tU), FF.batching),
+        dedupe: rF,
+        globalObjectKey: CF,
+        instrumentations: PU(JF, FF),
+        internalLoggerLevel: GF,
+        isolate: eF,
+        logArgsSerializer: bF,
+        metas: vF,
+        parseStacktrace: Gy,
+        paused: QF,
+        preventGlobalExposure: MF,
+        transports: uF,
+        unpatchedConsole: wF,
+        eventDomain: AF,
+        ignoreUrls: [...null !== (pF = FF.ignoreUrls) && void 0 !== pF ? pF : [], ...aF ? [aF] : [], /\/collect(?:\/[\w]*)?$/],
+        sessionTracking: NL(NL(NL({}, HF), FF.sessionTracking), IU({
+          trackGeolocation: FF.trackGeolocation,
+          sessionTracking: FF.sessionTracking
         })),
-        userActionsInstrumentation: Ik,
+        userActionsInstrumentation: fF,
         experimental: {
-          trackNavigation: ik
+          trackNavigation: gF
         }
       })
     }
 
-    function Dc(kk, mk) {
+    function PU(FF, LF) {
       let {
-        experimental: Gk
-      } = mk;
-      var Qk;
-      const hk = null !== (Qk = null === Gk || void 0 === Gk ? void 0 : Gk.trackNavigation) && void 0 !== Qk && Qk;
-      return kk.filter((kk => !("@grafana/faro-web-sdk:instrumentation-navigation" === kk.name && !hk)))
+        experimental: yF
+      } = LF;
+      var EF;
+      const VF = null !== (EF = null === yF || void 0 === yF ? void 0 : yF.trackNavigation) && void 0 !== EF && EF;
+      return FF.filter((FF => !("@grafana/faro-web-sdk:instrumentation-navigation" === FF.name && !VF)))
     }
 
-    function ac(kk) {
-      var mk, Gk, Qk;
+    function nU(FF) {
+      var LF, yF, EF;
       const {
-        page: hk,
-        generatePageId: ck
-      } = null !== (mk = null === kk || void 0 === kk ? void 0 : kk.pageTracking) && void 0 !== mk ? mk : {}, xk = [yh, Fh, ic({
-        generatePageId: ck,
-        initialPageMeta: hk
-      }), ...null !== (Gk = kk.metas) && void 0 !== Gk ? Gk : [], rh];
-      return Tk(null === (Qk = window) || void 0 === Qk ? void 0 : Qk.k6) ? [...xk, Rc] : xk
+        page: VF,
+        generatePageId: UF
+      } = null !== (LF = null === FF || void 0 === FF ? void 0 : FF.pageTracking) && void 0 !== LF ? LF : {}, ZF = [OV, jV, qU({
+        generatePageId: UF,
+        initialPageMeta: VF
+      }), ...null !== (yF = FF.metas) && void 0 !== yF ? yF : [], xV];
+      return tF(null === (EF = window) || void 0 === EF ? void 0 : EF.k6) ? [...ZF, wU] : ZF
     }
 
-    function wc(kk) {
+    function IU(FF) {
       let {
-        trackGeolocation: mk,
-        sessionTracking: Gk
-      } = kk;
-      var Qk;
-      const hk = {};
-      return ik(mk) && (hk.geoLocationTrackingEnabled = mk), Ak(hk) ? {} : {
-        session: jm(jm({}, null !== (Qk = null === Gk || void 0 === Gk ? void 0 : Gk.session) && void 0 !== Qk ? Qk : {}), {}, {
-          overrides: hk
+        trackGeolocation: LF,
+        sessionTracking: yF
+      } = FF;
+      var EF;
+      const VF = {};
+      return gF(LF) && (VF.geoLocationTrackingEnabled = LF), OF(VF) ? {} : {
+        session: NL(NL({}, null !== (EF = null === yF || void 0 === yF ? void 0 : yF.session) && void 0 !== EF ? EF : {}), {}, {
+          overrides: VF
         })
       }
     }
-    const Ec = new WeakSet;
+    const DU = new WeakSet;
 
-    function Yc(kk) {
-      return Ec.add(kk), kk
+    function WU(FF) {
+      return DU.add(FF), FF
     }
 
-    function Oc(kk, mk) {
-      if (kk.capture) return Yc(kk.capture(mk));
-      const Gk = Yc(kk.value);
-      return null === mk || void 0 === mk || mk(), Gk
+    function KU(FF, LF) {
+      if (FF.capture) return WU(FF.capture(LF));
+      const yF = WU(FF.value);
+      return null === LF || void 0 === LF || LF(), yF
     }
 
-    function Kc(kk) {
-      const mk = `__faroBundleId_${kk}`,
-        Gk = null === Zk || void 0 === Zk ? void 0 : Zk[mk];
-      if ("string" === typeof Gk && "" !== Gk) return Gk;
-      const Qk = "undefined" !== typeof window ? window[mk] : void 0;
-      return "string" === typeof Qk && "" !== Qk ? Qk : void 0
+    function cU(FF) {
+      const LF = `__faroBundleId_${FF}`,
+        yF = null === NF || void 0 === NF ? void 0 : NF[LF];
+      if ("string" === typeof yF && "" !== yF) return yF;
+      const EF = "undefined" !== typeof window ? window[LF] : void 0;
+      return "string" === typeof EF && "" !== EF ? EF : void 0
     }
 
-    function bc(kk) {
-      var mk, Gk;
-      const Qk = kk.config.app.name,
-        hk = Qk ? function(kk) {
-          return null === Zk || void 0 === Zk ? void 0 : Zk[`__faroGitHash_${kk}`]
-        }(Qk) : void 0,
-        ck = {
+    function mU(FF) {
+      var LF, yF;
+      const EF = FF.config.app.name,
+        VF = EF ? function(FF) {
+          return null === NF || void 0 === NF ? void 0 : NF[`__faroGitHash_${FF}`]
+        }(EF) : void 0,
+        UF = {
           sdk: {
-            version: hG,
+            version: yy,
             name: "faro"
           },
-          app: kG({
-            bundleId: Qk && Kc(Qk)
-          }, void 0 !== hk ? {
-            gitHash: hk
+          app: iL({
+            bundleId: EF && cU(EF)
+          }, void 0 !== VF ? {
+            gitHash: VF
           } : {})
         },
-        xk = null === (mk = kk.config.sessionTracking) || void 0 === mk ? void 0 : mk.session;
-      xk && kk.api.setSession(xk), kk.config.app && (ck.app = kG(kG({}, kk.config.app), ck.app)), kk.config.user && (ck.user = kk.config.user), kk.config.view && (ck.view = kk.config.view), kk.metas.add(ck, ...null !== (Gk = kk.config.metas) && void 0 !== Gk ? Gk : [])
+        ZF = null === (LF = FF.config.sessionTracking) || void 0 === LF ? void 0 : LF.session;
+      ZF && FF.api.setSession(ZF), FF.config.app && (UF.app = iL(iL({}, FF.config.app), UF.app)), FF.config.user && (UF.user = FF.config.user), FF.config.view && (UF.view = FF.config.view), FF.metas.add(UF, ...null !== (yF = FF.config.metas) && void 0 !== yF ? yF : [])
     }
-    var tc = class {
-      constructor(kk, mk) {
-        var Gk, Qk;
-        this.signalBuffer = [], this.itemLimit = null !== (Gk = null === mk || void 0 === mk ? void 0 : mk.itemLimit) && void 0 !== Gk ? Gk : 50, this.sendTimeout = null !== (Qk = null === mk || void 0 === mk ? void 0 : mk.sendTimeout) && void 0 !== Qk ? Qk : 250, this.paused = (null === mk || void 0 === mk ? void 0 : mk.paused) || !1, this.sendFn = kk, this.paused || this.start(), "undefined" !== typeof document && document.addEventListener("visibilitychange", (() => {
+    var hU = class {
+      constructor(FF, LF) {
+        var yF, EF;
+        this.signalBuffer = [], this.itemLimit = null !== (yF = null === LF || void 0 === LF ? void 0 : LF.itemLimit) && void 0 !== yF ? yF : 50, this.sendTimeout = null !== (EF = null === LF || void 0 === LF ? void 0 : LF.sendTimeout) && void 0 !== EF ? EF : 250, this.paused = (null === LF || void 0 === LF ? void 0 : LF.paused) || !1, this.sendFn = FF, this.paused || this.start(), "undefined" !== typeof document && document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.flush()
         }))
       }
-      addItem(kk) {
-        this.paused || (this.signalBuffer.push(kk), this.signalBuffer.length >= this.itemLimit && this.flush())
+      addItem(FF) {
+        this.paused || (this.signalBuffer.push(FF), this.signalBuffer.length >= this.itemLimit && this.flush())
       }
       start() {
         this.paused = !1, this.sendTimeout > 0 && (this.flushInterval = setInterval((() => this.flush()), this.sendTimeout))
@@ -3884,22 +3884,22 @@ export const modules = {
       pause() {
         this.paused = !0, clearInterval(this.flushInterval)
       }
-      groupItems(kk) {
-        const mk = new Map;
-        return kk.forEach((kk => {
-          const Gk = JSON.stringify(kk.meta);
-          let Qk = mk.get(Gk);
-          Qk = void 0 === Qk ? [kk] : [...Qk, kk], mk.set(Gk, Qk)
-        })), Array.from(mk.values())
+      groupItems(FF) {
+        const LF = new Map;
+        return FF.forEach((FF => {
+          const yF = JSON.stringify(FF.meta);
+          let EF = LF.get(yF);
+          EF = void 0 === EF ? [FF] : [...EF, FF], LF.set(yF, EF)
+        })), Array.from(LF.values())
       }
       flush() {
         if (this.paused || 0 === this.signalBuffer.length) return;
-        const kk = this.signalBuffer;
+        const FF = this.signalBuffer;
         this.signalBuffer = [];
         try {
-          this.groupItems(kk).forEach(this.sendFn)
-        } catch (mk) {
-          throw this.signalBuffer = [...kk, ...this.signalBuffer], this.trimBufferToLimit(), mk
+          this.groupItems(FF).forEach(this.sendFn)
+        } catch (LF) {
+          throw this.signalBuffer = [...FF, ...this.signalBuffer], this.trimBufferToLimit(), LF
         }
       }
       trimBufferToLimit() {
@@ -3907,710 +3907,710 @@ export const modules = {
       }
     };
 
-    function Bc(kk, mk, Gk, Qk) {
-      var hk;
-      mk.debug("Initializing transports");
-      const ck = [];
-      let xk = [];
-      const Hk = kk => {
-        let mk = kk;
-        for (const Qk of xk) {
-          const kk = mk.map(Qk).filter(Boolean);
-          if (0 === kk.length) return [];
-          mk = Nc(kk, Gk)
+    function zU(FF, LF, yF, EF) {
+      var VF;
+      LF.debug("Initializing transports");
+      const UF = [];
+      let ZF = [];
+      const pF = FF => {
+        let LF = FF;
+        for (const EF of ZF) {
+          const FF = LF.map(EF).filter(Boolean);
+          if (0 === FF.length) return [];
+          LF = BU(FF, yF)
         }
-        return mk
+        return LF
       };
-      let Jk;
-      (null === (hk = Gk.batching) || void 0 === hk ? void 0 : hk.enabled) && (Jk = new tc((kk => {
-        const Gk = Hk(kk);
-        if (0 !== Gk.length)
-          for (const Qk of ck) mk.debug(`Transporting item using ${Qk.name}\n`, Gk), Qk.isBatched() && Qk.send(Gk)
+      let uF;
+      (null === (VF = yF.batching) || void 0 === VF ? void 0 : VF.enabled) && (uF = new hU((FF => {
+        const yF = pF(FF);
+        if (0 !== yF.length)
+          for (const EF of UF) LF.debug(`Transporting item using ${EF.name}\n`, yF), EF.isBatched() && EF.send(yF)
       }), {
-        sendTimeout: Gk.batching.sendTimeout,
-        itemLimit: Gk.batching.itemLimit,
-        paused: Gk.paused
+        sendTimeout: yF.batching.sendTimeout,
+        itemLimit: yF.batching.itemLimit,
+        paused: yF.paused
       }));
       return {
         add: function() {
-          mk.debug("Adding transports");
-          for (var hk = arguments.length, xk = new Array(hk), Hk = 0; Hk < hk; Hk++) xk[Hk] = arguments[Hk];
-          xk.forEach((hk => {
-            mk.debug(`Adding "${hk.name}" transport`), ck.some((kk => kk === hk)) ? mk.warn(`Transport ${hk.name} is already added`) : (hk.unpatchedConsole = kk, hk.internalLogger = mk, hk.config = Gk, hk.metas = Qk, ck.push(hk))
+          LF.debug("Adding transports");
+          for (var VF = arguments.length, ZF = new Array(VF), pF = 0; pF < VF; pF++) ZF[pF] = arguments[pF];
+          ZF.forEach((VF => {
+            LF.debug(`Adding "${VF.name}" transport`), UF.some((FF => FF === VF)) ? LF.warn(`Transport ${VF.name} is already added`) : (VF.unpatchedConsole = FF, VF.internalLogger = LF, VF.config = yF, VF.metas = EF, UF.push(VF))
           }))
         },
         addBeforeSendHooks: function() {
-          mk.debug("Adding beforeSendHooks\n", xk);
-          for (var kk = arguments.length, Gk = new Array(kk), Qk = 0; Qk < kk; Qk++) Gk[Qk] = arguments[Qk];
-          Gk.forEach((kk => {
-            kk && xk.push(kk)
+          LF.debug("Adding beforeSendHooks\n", ZF);
+          for (var FF = arguments.length, yF = new Array(FF), EF = 0; EF < FF; EF++) yF[EF] = arguments[EF];
+          yF.forEach((FF => {
+            FF && ZF.push(FF)
           }))
         },
-        getBeforeSendHooks: () => [...xk],
-        execute: kk => {
-          var hk;
-          if (!Gk.paused && Bm(Qk).shouldCapture()) {
-            if (jk = kk.meta, !Ec.has(jk)) {
-              var xk, dk, Zk;
-              const mk = null === (xk = Qk.value.session) || void 0 === xk ? void 0 : xk.id,
-                hk = Oc(Qk);
-              if (Gk.paused) return;
-              const ck = kG({}, kk.meta);
-              (null === (dk = ck.session) || void 0 === dk ? void 0 : dk.id) === mk && (null === (Zk = hk.session) || void 0 === Zk ? void 0 : Zk.id) !== mk && (void 0 === hk.session ? delete ck.session : ck.session = hk.session), kk = kG(kG({}, kk), {}, {
-                meta: Yc(ck)
+        getBeforeSendHooks: () => [...ZF],
+        execute: FF => {
+          var VF;
+          if (!yF.paused && zL(EF).shouldCapture()) {
+            if (rF = FF.meta, !DU.has(rF)) {
+              var ZF, HF, NF;
+              const LF = null === (ZF = EF.value.session) || void 0 === ZF ? void 0 : ZF.id,
+                VF = KU(EF);
+              if (yF.paused) return;
+              const UF = iL({}, FF.meta);
+              (null === (HF = UF.session) || void 0 === HF ? void 0 : HF.id) === LF && (null === (NF = VF.session) || void 0 === NF ? void 0 : NF.id) !== LF && (void 0 === VF.session ? delete UF.session : UF.session = VF.session), FF = iL(iL({}, FF), {}, {
+                meta: WU(UF)
               })
             }
-            var jk;
-            (null === (hk = Gk.batching) || void 0 === hk ? void 0 : hk.enabled) && (null === Jk || void 0 === Jk || Jk.addItem(kk)), (kk => {
-              var Qk;
-              if ((null === (Qk = Gk.batching) || void 0 === Qk ? void 0 : Qk.enabled) && ck.every((kk => kk.isBatched()))) return;
-              const [hk] = Hk([kk]);
-              if (void 0 !== hk)
-                for (const Hk of ck) {
-                  var xk;
-                  mk.debug(`Transporting item using ${Hk.name}\n`, hk), Hk.isBatched() ? (null === (xk = Gk.batching) || void 0 === xk ? void 0 : xk.enabled) || Hk.send([hk]) : Hk.send(hk)
+            var rF;
+            (null === (VF = yF.batching) || void 0 === VF ? void 0 : VF.enabled) && (null === uF || void 0 === uF || uF.addItem(FF)), (FF => {
+              var EF;
+              if ((null === (EF = yF.batching) || void 0 === EF ? void 0 : EF.enabled) && UF.every((FF => FF.isBatched()))) return;
+              const [VF] = pF([FF]);
+              if (void 0 !== VF)
+                for (const pF of UF) {
+                  var ZF;
+                  LF.debug(`Transporting item using ${pF.name}\n`, VF), pF.isBatched() ? (null === (ZF = yF.batching) || void 0 === ZF ? void 0 : ZF.enabled) || pF.send([VF]) : pF.send(VF)
                 }
-            })(kk)
+            })(FF)
           }
         },
-        isPaused: () => Gk.paused,
+        isPaused: () => yF.paused,
         pause: () => {
-          mk.debug("Pausing transports"), null === Jk || void 0 === Jk || Jk.pause(), Gk.paused = !0
+          LF.debug("Pausing transports"), null === uF || void 0 === uF || uF.pause(), yF.paused = !0
         },
         remove: function() {
-          mk.debug("Removing transports");
-          for (var kk = arguments.length, Gk = new Array(kk), Qk = 0; Qk < kk; Qk++) Gk[Qk] = arguments[Qk];
-          Gk.forEach((kk => {
-            mk.debug(`Removing "${kk.name}" transport`);
-            const Gk = ck.indexOf(kk); - 1 !== Gk ? ck.splice(Gk, 1) : mk.warn(`Transport "${kk.name}" is not added`)
+          LF.debug("Removing transports");
+          for (var FF = arguments.length, yF = new Array(FF), EF = 0; EF < FF; EF++) yF[EF] = arguments[EF];
+          yF.forEach((FF => {
+            LF.debug(`Removing "${FF.name}" transport`);
+            const yF = UF.indexOf(FF); - 1 !== yF ? UF.splice(yF, 1) : LF.warn(`Transport "${FF.name}" is not added`)
           }))
         },
         removeBeforeSendHooks: function() {
-          for (var kk = arguments.length, Gk = new Array(kk), Qk = 0; Qk < kk; Qk++) Gk[Qk] = arguments[Qk];
-          mk.debug("Removing beforeSendHooks"), xk = xk.filter((kk => !Gk.includes(kk)))
+          for (var FF = arguments.length, yF = new Array(FF), EF = 0; EF < FF; EF++) yF[EF] = arguments[EF];
+          LF.debug("Removing beforeSendHooks"), ZF = ZF.filter((FF => !yF.includes(FF)))
         },
         get transports() {
-          return [...ck]
+          return [...UF]
         },
         unpause: () => {
-          mk.debug("Unpausing transports"), null === Jk || void 0 === Jk || Jk.start(), Gk.paused = !1
+          LF.debug("Unpausing transports"), null === uF || void 0 === uF || uF.start(), yF.paused = !1
         }
       }
     }
 
-    function Nc(kk, mk) {
-      if (mk.preserveOriginalError)
-        for (const Gk of kk) "exception" === Gk.type && delete Gk.payload.originalError;
-      return kk
+    function BU(FF, LF) {
+      if (LF.preserveOriginalError)
+        for (const yF of FF) "exception" === yF.type && delete yF.payload.originalError;
+      return FF
     }
-    let Wc = mG;
+    let oU = dL;
 
-    function Vc(kk) {
-      var mk;
-      return Wc = null !== (mk = kk.unpatchedConsole) && void 0 !== mk ? mk : Wc, Wc
+    function sU(FF) {
+      var LF;
+      return oU = null !== (LF = FF.unpatchedConsole) && void 0 !== LF ? LF : oU, oU
     }
-    let zc, Ac = Am;
+    let SU, lU = lL;
 
-    function yc(kk, mk) {
-      return Ac = Ic(kk, mk.internalLoggerLevel), Ac
+    function OU(FF, LF) {
+      return lU = gU(FF, LF.internalLoggerLevel), lU
     }
 
-    function Fc(kk) {
+    function jU(FF) {
       let {
-        internalLogger: mk,
-        config: Gk,
-        metas: Qk,
-        transports: hk,
-        tracesApi: ck,
-        userActionsApi: xk
-      } = kk;
-      var Hk;
-      mk.debug("Initializing exceptions API");
-      let Jk = null;
-      zc = null !== (Hk = Gk.parseStacktrace) && void 0 !== Hk ? Hk : zc;
-      const dk = kk => {
-          mk.debug("Changing stacktrace parser"), zc = null !== kk && void 0 !== kk ? kk : zc
+        internalLogger: LF,
+        config: yF,
+        metas: EF,
+        transports: VF,
+        tracesApi: UF,
+        userActionsApi: ZF
+      } = FF;
+      var pF;
+      LF.debug("Initializing exceptions API");
+      let uF = null;
+      SU = null !== (pF = yF.parseStacktrace) && void 0 !== pF ? pF : SU;
+      const HF = FF => {
+          LF.debug("Changing stacktrace parser"), SU = null !== FF && void 0 !== FF ? FF : SU
         },
         {
-          ignoreErrors: Zk = [],
-          preserveOriginalError: jk
-        } = Gk;
-      return dk(Gk.parseStacktrace), {
-        changeStacktraceParser: dk,
-        getStacktraceParser: () => zc,
-        pushError: function(kk) {
+          ignoreErrors: NF = [],
+          preserveOriginalError: rF
+        } = yF;
+      return HF(yF.parseStacktrace), {
+        changeStacktraceParser: HF,
+        getStacktraceParser: () => SU,
+        pushError: function(FF) {
           let {
-            skipDedupe: Hk,
-            stackFrames: dk,
-            type: Mk,
-            context: nk,
-            spanContext: ek,
-            timestampOverwriteMs: Xk,
-            originalError: Uk,
-            fingerprint: gk,
-            fatal: lk
+            skipDedupe: pF,
+            stackFrames: HF,
+            type: AF,
+            context: CF,
+            spanContext: JF,
+            timestampOverwriteMs: GF,
+            originalError: eF,
+            fingerprint: bF,
+            fatal: vF
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (! function(kk, mk) {
+          if (! function(FF, LF) {
               const {
-                message: Gk,
-                name: Qk,
-                stack: hk
-              } = mk;
-              return ck = kk, xk = Gk + " " + Qk + " " + hk, ck.some((kk => Rk(kk) ? xk.includes(kk) : !!xk.match(kk)));
-              var ck, xk
-            }(Zk, null !== Uk && void 0 !== Uk ? Uk : kk)) try {
-            var pk, qk;
-            if (!Bm(Qk).shouldCapture()) return;
-            const Zk = Om(kG(kG({}, function(kk) {
-                let mk = kk.cause;
-                Ok(mk) ? mk = kk.cause.toString() : null !== mk && (Tk(kk.cause) || Sk(kk.cause)) ? mk = Ym(kk.cause) : null != mk && (mk = kk.cause.toString());
-                return null == mk ? {} : {
-                  cause: mk
+                message: yF,
+                name: EF,
+                stack: VF
+              } = LF;
+              return UF = FF, ZF = yF + " " + EF + " " + VF, UF.some((FF => aF(FF) ? ZF.includes(FF) : !!ZF.match(FF)));
+              var UF, ZF
+            }(NF, null !== eF && void 0 !== eF ? eF : FF)) try {
+            var QF, MF;
+            if (!zL(EF).shouldCapture()) return;
+            const NF = KL(iL(iL({}, function(FF) {
+                let LF = FF.cause;
+                cF(LF) ? LF = FF.cause.toString() : null !== LF && (tF(FF.cause) || kF(FF.cause)) ? LF = WL(FF.cause) : null != LF && (LF = FF.cause.toString());
+                return null == LF ? {} : {
+                  cause: LF
                 }
-              }(null !== Uk && void 0 !== Uk ? Uk : kk)), null !== nk && void 0 !== nk ? nk : {})),
-              Rk = kG(kG(kG(kG({
-                type: Mk || kk.name || "Error",
-                value: kk.message,
-                timestamp: Xk ? Um(Xk) : Xm(),
-                trace: ek ? {
-                  trace_id: ek.traceId,
-                  span_id: ek.spanId
-                } : ck.getTraceContext()
-              }, Ak(Zk) ? {} : {
-                context: Zk
-              }), jk ? {
-                originalError: Uk
-              } : {}), gk ? {
-                fingerprint: gk
-              } : {}), void 0 !== lk ? {
-                fatal: lk
+              }(null !== eF && void 0 !== eF ? eF : FF)), null !== CF && void 0 !== CF ? CF : {})),
+              aF = iL(iL(iL(iL({
+                type: AF || FF.name || "Error",
+                value: FF.message,
+                timestamp: GF ? GL(GF) : JL(),
+                trace: JF ? {
+                  trace_id: JF.traceId,
+                  span_id: JF.spanId
+                } : UF.getTraceContext()
+              }, OF(NF) ? {} : {
+                context: NF
+              }), rF ? {
+                originalError: eF
+              } : {}), bF ? {
+                fingerprint: bF
+              } : {}), void 0 !== vF ? {
+                fatal: vF
               } : {});
-            dk = null !== (pk = dk) && void 0 !== pk ? pk : kk.stack ? null === zc || void 0 === zc ? void 0 : zc(kk).frames : void 0, (null === dk || void 0 === dk ? void 0 : dk.length) && (Rk.stacktrace = {
-              frames: dk
+            HF = null !== (QF = HF) && void 0 !== QF ? QF : FF.stack ? null === SU || void 0 === SU ? void 0 : SU(FF).frames : void 0, (null === HF || void 0 === HF ? void 0 : HF.length) && (aF.stacktrace = {
+              frames: HF
             });
-            const Pk = {
-              type: Rk.type,
-              value: Rk.value,
-              stacktrace: Rk.stacktrace,
-              context: Rk.context,
-              fingerprint: Rk.fingerprint,
-              fatal: null !== (qk = Rk.fatal) && void 0 !== qk && qk
+            const RF = {
+              type: aF.type,
+              value: aF.value,
+              stacktrace: aF.stacktrace,
+              context: aF.context,
+              fingerprint: aF.fingerprint,
+              fatal: null !== (MF = aF.fatal) && void 0 !== MF && MF
             };
-            if (!Hk && Gk.dedupe && !Ck(Jk) && pm(Pk, Jk)) return void mk.debug("Skipping error push because it is the same as the last one\n", Rk);
-            const Lk = Jk,
-              ik = Oc(Qk);
-            if (Jk !== Lk && !Hk && Gk.dedupe && pm(Pk, Jk)) return;
-            Jk = Pk;
-            const Ik = {
-              meta: ik,
-              payload: Rk,
+            if (!pF && yF.dedupe && !wF(uF) && vL(RF, uF)) return void LF.debug("Skipping error push because it is the same as the last one\n", aF);
+            const qF = uF,
+              gF = KU(EF);
+            if (uF !== qF && !pF && yF.dedupe && vL(RF, uF)) return;
+            uF = RF;
+            const fF = {
+              meta: gF,
+              payload: aF,
               type: "exception"
             };
-            mk.debug("Pushing exception\n", Ik), Ph(xk.getActiveUserAction(), Ik) || hk.execute(Ik)
-          } catch (Pk) {
-            mk.error("Error pushing event", Pk)
+            LF.debug("Pushing exception\n", fF), aV(ZF.getActiveUserAction(), fF) || VF.execute(fF)
+          } catch (RF) {
+            LF.error("Error pushing event", RF)
           }
         }
       }
     }
 
-    function fc(kk, mk, Gk, Qk, hk) {
-      mk.debug("Initializing API");
-      let ck = null;
-      const xk = function(kk) {
+    function YU(FF, LF, yF, EF, VF) {
+      LF.debug("Initializing API");
+      let UF = null;
+      const ZF = function(FF) {
           let {
-            transports: mk,
-            internalLogger: Gk,
-            config: Qk,
-            pushEvent: hk
-          } = kk;
-          var ck;
-          const xk = null === (ck = Qk.userActionsInstrumentation) || void 0 === ck ? void 0 : ck.excludeItem;
-          let Hk;
-          const Jk = () => Hk;
+            transports: LF,
+            internalLogger: yF,
+            config: EF,
+            pushEvent: VF
+          } = FF;
+          var UF;
+          const ZF = null === (UF = EF.userActionsInstrumentation) || void 0 === UF ? void 0 : UF.excludeItem;
+          let pF;
+          const uF = () => pF;
           return {
-            startUserAction: (kk, Qk, ck) => {
-              if (void 0 === Jk()) {
-                const Gk = new oh({
-                  name: kk,
-                  transports: mk,
-                  attributes: Qk,
-                  trigger: (null === ck || void 0 === ck ? void 0 : ck.triggerName) || "faroApiCall",
-                  importance: (null === ck || void 0 === ck ? void 0 : ck.importance) || qh.Normal,
-                  trackUserActionsExcludeItem: xk,
-                  pushEvent: hk
+            startUserAction: (FF, EF, UF) => {
+              if (void 0 === uF()) {
+                const yF = new MV({
+                  name: FF,
+                  transports: LF,
+                  attributes: EF,
+                  trigger: (null === UF || void 0 === UF ? void 0 : UF.triggerName) || "faroApiCall",
+                  importance: (null === UF || void 0 === UF ? void 0 : UF.importance) || vV.Normal,
+                  trackUserActionsExcludeItem: ZF,
+                  pushEvent: VF
                 });
-                return Gk.filter((kk => [3, 2].includes(kk))).first().subscribe((() => {
-                  Hk = void 0
-                })), Rh.notify({
-                  type: ph,
-                  userAction: Gk,
-                  initialActivityTimeout: null === ck || void 0 === ck ? void 0 : ck.initialActivityTimeout
-                }), Hk = Gk, Hk
+                return yF.filter((FF => [3, 2].includes(FF))).first().subscribe((() => {
+                  pF = void 0
+                })), wV.notify({
+                  type: bV,
+                  userAction: yF,
+                  initialActivityTimeout: null === UF || void 0 === UF ? void 0 : UF.initialActivityTimeout
+                }), pF = yF, pF
               }
-              Gk.error("Attempted to create a new user action while one is already running. This is not possible.")
+              yF.error("Attempted to create a new user action while one is already running. This is not possible.")
             },
-            getActiveUserAction: Jk
+            getActiveUserAction: uF
           }
         }({
-          transports: hk,
-          config: Gk,
-          internalLogger: mk,
-          pushEvent: (kk, Gk, Qk, hk) => {
-            ck ? ck(kk, Gk, Qk, hk) : mk.warn("pushEventImpl is not initialized. Event dropped:", {
-              name: kk,
-              attributes: Gk,
-              domain: Qk,
-              options: hk
+          transports: VF,
+          config: yF,
+          internalLogger: LF,
+          pushEvent: (FF, yF, EF, VF) => {
+            UF ? UF(FF, yF, EF, VF) : LF.warn("pushEventImpl is not initialized. Event dropped:", {
+              name: FF,
+              attributes: yF,
+              domain: EF,
+              options: VF
             })
           }
         }),
-        Hk = function(kk, mk, Gk, Qk, hk) {
-          let ck;
-          return mk.debug("Initializing traces API"), {
-            getOTEL: () => ck,
+        pF = function(FF, LF, yF, EF, VF) {
+          let UF;
+          return LF.debug("Initializing traces API"), {
+            getOTEL: () => UF,
             getTraceContext: () => {
-              const kk = null === ck || void 0 === ck ? void 0 : ck.trace.getSpanContext(ck.context.active());
-              return kk ? {
-                trace_id: kk.traceId,
-                span_id: kk.spanId
+              const FF = null === UF || void 0 === UF ? void 0 : UF.trace.getSpanContext(UF.context.active());
+              return FF ? {
+                trace_id: FF.traceId,
+                span_id: FF.spanId
               } : void 0
             },
-            initOTEL: (kk, Gk) => {
-              mk.debug("Initializing OpenTelemetry"), ck = {
-                trace: kk,
-                context: Gk
+            initOTEL: (FF, yF) => {
+              LF.debug("Initializing OpenTelemetry"), UF = {
+                trace: FF,
+                context: yF
               }
             },
-            isOTELInitialized: () => !!ck,
-            pushTraces: kk => {
+            isOTELInitialized: () => !!UF,
+            pushTraces: FF => {
               try {
-                if (!Bm(Qk).shouldCapture()) return;
-                const Gk = {
+                if (!zL(EF).shouldCapture()) return;
+                const yF = {
                   type: "trace",
-                  payload: kk,
-                  meta: Oc(Qk)
+                  payload: FF,
+                  meta: KU(EF)
                 };
-                mk.debug("Pushing trace\n", Gk), hk.execute(Gk)
-              } catch (Gk) {
-                mk.error("Error pushing trace\n", Gk)
+                LF.debug("Pushing trace\n", yF), VF.execute(yF)
+              } catch (yF) {
+                LF.error("Error pushing trace\n", yF)
               }
             }
           }
-        }(0, mk, 0, Qk, hk),
-        Jk = {
-          unpatchedConsole: kk,
-          internalLogger: mk,
-          userActionsApi: xk,
-          config: Gk,
-          metas: Qk,
-          transports: hk,
-          tracesApi: Hk
+        }(0, LF, 0, EF, VF),
+        uF = {
+          unpatchedConsole: FF,
+          internalLogger: LF,
+          userActionsApi: ZF,
+          config: yF,
+          metas: EF,
+          transports: VF,
+          tracesApi: pF
         },
-        dk = function(kk) {
+        HF = function(FF) {
           let {
-            internalLogger: mk,
-            config: Gk,
-            metas: Qk,
-            transports: hk,
-            tracesApi: ck,
-            userActionsApi: xk
-          } = kk, Hk = null;
+            internalLogger: LF,
+            config: yF,
+            metas: EF,
+            transports: VF,
+            tracesApi: UF,
+            userActionsApi: ZF
+          } = FF, pF = null;
           return {
-            pushEvent: function(kk, Jk, dk) {
+            pushEvent: function(FF, uF, HF) {
               let {
-                skipDedupe: Zk,
-                spanContext: jk,
-                timestampOverwriteMs: Mk,
-                customPayloadTransformer: nk = kk => kk
+                skipDedupe: NF,
+                spanContext: rF,
+                timestampOverwriteMs: AF,
+                customPayloadTransformer: CF = FF => FF
               } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
               try {
-                if (!Bm(Qk).shouldCapture()) return;
-                const ek = Om(Jk),
-                  Xk = nk({
-                    name: kk,
-                    domain: null !== dk && void 0 !== dk ? dk : Gk.eventDomain,
-                    attributes: Ak(ek) ? void 0 : ek,
-                    timestamp: Mk ? Um(Mk) : Xm(),
-                    trace: jk ? {
-                      trace_id: jk.traceId,
-                      span_id: jk.spanId
-                    } : ck.getTraceContext()
+                if (!zL(EF).shouldCapture()) return;
+                const JF = KL(uF),
+                  GF = CF({
+                    name: FF,
+                    domain: null !== HF && void 0 !== HF ? HF : yF.eventDomain,
+                    attributes: OF(JF) ? void 0 : JF,
+                    timestamp: AF ? GL(AF) : JL(),
+                    trace: rF ? {
+                      trace_id: rF.traceId,
+                      span_id: rF.spanId
+                    } : UF.getTraceContext()
                   }),
-                  Uk = {
-                    name: Xk.name,
-                    attributes: Xk.attributes,
-                    domain: Xk.domain
+                  eF = {
+                    name: GF.name,
+                    attributes: GF.attributes,
+                    domain: GF.domain
                   };
-                if (!Zk && Gk.dedupe && !Ck(Hk) && pm(Uk, Hk)) return void mk.debug("Skipping event push because it is the same as the last one\n", Xk);
-                const gk = Hk,
-                  lk = Oc(Qk);
-                if (Hk !== gk && !Zk && Gk.dedupe && pm(Uk, Hk)) return;
-                Hk = Uk;
-                const pk = {
-                  meta: lk,
-                  payload: Xk,
+                if (!NF && yF.dedupe && !wF(pF) && vL(eF, pF)) return void LF.debug("Skipping event push because it is the same as the last one\n", GF);
+                const bF = pF,
+                  vF = KU(EF);
+                if (pF !== bF && !NF && yF.dedupe && vL(eF, pF)) return;
+                pF = eF;
+                const QF = {
+                  meta: vF,
+                  payload: GF,
                   type: "event"
                 };
-                mk.debug("Pushing event\n", pk), Ph(xk.getActiveUserAction(), pk) || hk.execute(pk)
-              } catch (ek) {
-                mk.error("Error pushing event", ek)
+                LF.debug("Pushing event\n", QF), aV(ZF.getActiveUserAction(), QF) || VF.execute(QF)
+              } catch (JF) {
+                LF.error("Error pushing event", JF)
               }
             }
           }
-        }(Jk);
-      return ck = dk.pushEvent, kG(kG(kG(kG(kG(kG(kG({}, Hk), Fc(Jk)), function(kk) {
-        let mk, Gk, Qk, hk, {
-          internalLogger: ck,
-          metas: xk
-        } = kk;
-        ck.debug("Initializing meta API");
-        const Hk = kk => {
-            Gk && xk.remove(Gk), Gk = {
-              user: kk
-            }, xk.add(Gk)
+        }(uF);
+      return UF = HF.pushEvent, iL(iL(iL(iL(iL(iL(iL({}, pF), jU(uF)), function(FF) {
+        let LF, yF, EF, VF, {
+          internalLogger: UF,
+          metas: ZF
+        } = FF;
+        UF.debug("Initializing meta API");
+        const pF = FF => {
+            yF && ZF.remove(yF), yF = {
+              user: FF
+            }, ZF.add(yF)
           },
-          Jk = (kk, Gk) => {
-            var Qk;
-            const hk = null === Gk || void 0 === Gk ? void 0 : Gk.overrides,
-              ck = hk ? {
-                overrides: kG(kG({}, null === mk || void 0 === mk || null === (Qk = mk.session) || void 0 === Qk ? void 0 : Qk.overrides), hk)
+          uF = (FF, yF) => {
+            var EF;
+            const VF = null === yF || void 0 === yF ? void 0 : yF.overrides,
+              UF = VF ? {
+                overrides: iL(iL({}, null === LF || void 0 === LF || null === (EF = LF.session) || void 0 === EF ? void 0 : EF.overrides), VF)
               } : {};
-            mk && xk.remove(mk), mk = {
-              session: kG(kG({}, Ak(kk) ? void 0 : kk), ck)
-            }, xk.add(mk)
+            LF && ZF.remove(LF), LF = {
+              session: iL(iL({}, OF(FF) ? void 0 : FF), UF)
+            }, ZF.add(LF)
           },
-          dk = (kk, mk) => {
-            Bm(xk).notifySessionUpdate({
+          HF = (FF, LF) => {
+            zL(ZF).notifySessionUpdate({
               type: "replace",
-              session: kk,
-              overrides: null === mk || void 0 === mk ? void 0 : mk.overrides
-            }), Jk(kk, mk)
+              session: FF,
+              overrides: null === LF || void 0 === LF ? void 0 : LF.overrides
+            }), uF(FF, LF)
           },
-          Zk = () => xk.value.session,
-          jk = () => xk.value.page;
+          NF = () => ZF.value.session,
+          rF = () => ZF.value.page;
         return {
-          setUser: Hk,
-          resetUser: Hk,
-          setSession: dk,
-          resetSession: dk,
-          getSession: Zk,
-          setView: (kk, mk) => {
-            var Gk;
-            if ((null === mk || void 0 === mk ? void 0 : mk.overrides) && (Bm(xk).notifySessionUpdate({
+          setUser: pF,
+          resetUser: pF,
+          setSession: HF,
+          resetSession: HF,
+          getSession: NF,
+          setView: (FF, LF) => {
+            var yF;
+            if ((null === LF || void 0 === LF ? void 0 : LF.overrides) && (zL(ZF).notifySessionUpdate({
                 type: "overrides",
-                overrides: mk.overrides
-              }), Jk(Zk(), {
-                overrides: mk.overrides
-              })), (null === Qk || void 0 === Qk || null === (Gk = Qk.view) || void 0 === Gk ? void 0 : Gk.name) === (null === kk || void 0 === kk ? void 0 : kk.name)) return;
-            const hk = Qk;
-            Qk = {
-              view: kk
-            }, xk.add(Qk), hk && xk.remove(hk)
+                overrides: LF.overrides
+              }), uF(NF(), {
+                overrides: LF.overrides
+              })), (null === EF || void 0 === EF || null === (yF = EF.view) || void 0 === yF ? void 0 : yF.name) === (null === FF || void 0 === FF ? void 0 : FF.name)) return;
+            const VF = EF;
+            EF = {
+              view: FF
+            }, ZF.add(EF), VF && ZF.remove(VF)
           },
-          getView: () => xk.value.view,
-          setPage: kk => {
-            var mk;
-            const Gk = Rk(kk) ? kG(kG({}, null !== (mk = null === hk || void 0 === hk ? void 0 : hk.page) && void 0 !== mk ? mk : jk()), {}, {
-              id: kk
-            }) : kk;
-            hk && xk.remove(hk), hk = {
-              page: Gk
-            }, xk.add(hk)
+          getView: () => ZF.value.view,
+          setPage: FF => {
+            var LF;
+            const yF = aF(FF) ? iL(iL({}, null !== (LF = null === VF || void 0 === VF ? void 0 : VF.page) && void 0 !== LF ? LF : rF()), {}, {
+              id: FF
+            }) : FF;
+            VF && ZF.remove(VF), VF = {
+              page: yF
+            }, ZF.add(VF)
           },
-          getPage: jk
+          getPage: rF
         }
-      }(Jk)), function(kk) {
+      }(uF)), function(FF) {
         let {
-          internalLogger: mk,
-          config: Gk,
-          metas: Qk,
-          transports: hk,
-          tracesApi: ck,
-          userActionsApi: xk
-        } = kk;
-        var Hk;
-        mk.debug("Initializing logs API");
-        let Jk = null;
-        const dk = null !== (Hk = Gk.logArgsSerializer) && void 0 !== Hk ? Hk : DG;
+          internalLogger: LF,
+          config: yF,
+          metas: EF,
+          transports: VF,
+          tracesApi: UF,
+          userActionsApi: ZF
+        } = FF;
+        var pF;
+        LF.debug("Initializing logs API");
+        let uF = null;
+        const HF = null !== (pF = yF.logArgsSerializer) && void 0 !== pF ? pF : Py;
         return {
-          pushLog: function(kk) {
+          pushLog: function(FF) {
             let {
-              context: Hk,
-              level: Zk,
-              skipDedupe: jk,
-              spanContext: Mk,
-              timestampOverwriteMs: nk
+              context: pF,
+              level: NF,
+              skipDedupe: rF,
+              spanContext: AF,
+              timestampOverwriteMs: CF
             } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
             try {
-              if (!Bm(Qk).shouldCapture()) return;
-              const ek = Om(Hk),
-                Xk = {
-                  message: dk(kk),
-                  level: null !== Zk && void 0 !== Zk ? Zk : "log",
-                  context: Ak(ek) ? void 0 : ek,
-                  timestamp: nk ? Um(nk) : Xm(),
-                  trace: Mk ? {
-                    trace_id: Mk.traceId,
-                    span_id: Mk.spanId
-                  } : ck.getTraceContext()
+              if (!zL(EF).shouldCapture()) return;
+              const JF = KL(pF),
+                GF = {
+                  message: HF(FF),
+                  level: null !== NF && void 0 !== NF ? NF : "log",
+                  context: OF(JF) ? void 0 : JF,
+                  timestamp: CF ? GL(CF) : JL(),
+                  trace: AF ? {
+                    trace_id: AF.traceId,
+                    span_id: AF.spanId
+                  } : UF.getTraceContext()
                 },
-                Uk = {
-                  message: Xk.message,
-                  level: Xk.level,
-                  context: Xk.context
+                eF = {
+                  message: GF.message,
+                  level: GF.level,
+                  context: GF.context
                 };
-              if (!jk && Gk.dedupe && !Ck(Jk) && pm(Uk, Jk)) return void mk.debug("Skipping log push because it is the same as the last one\n", Xk);
-              const gk = Jk,
-                lk = Oc(Qk);
-              if (Jk !== gk && !jk && Gk.dedupe && pm(Uk, Jk)) return;
-              Jk = Uk;
-              const pk = {
+              if (!rF && yF.dedupe && !wF(uF) && vL(eF, uF)) return void LF.debug("Skipping log push because it is the same as the last one\n", GF);
+              const bF = uF,
+                vF = KU(EF);
+              if (uF !== bF && !rF && yF.dedupe && vL(eF, uF)) return;
+              uF = eF;
+              const QF = {
                 type: "log",
-                payload: Xk,
-                meta: lk
+                payload: GF,
+                meta: vF
               };
-              mk.debug("Pushing log\n", pk), Ph(xk.getActiveUserAction(), pk) || hk.execute(pk)
-            } catch (ek) {
-              mk.error("Error pushing log\n", ek)
+              LF.debug("Pushing log\n", QF), aV(ZF.getActiveUserAction(), QF) || VF.execute(QF)
+            } catch (JF) {
+              LF.error("Error pushing log\n", JF)
             }
           }
         }
-      }(Jk)), function(kk) {
+      }(uF)), function(FF) {
         let {
-          internalLogger: mk,
-          config: Gk,
-          metas: Qk,
-          transports: hk,
-          tracesApi: ck,
-          userActionsApi: xk
-        } = kk;
-        mk.debug("Initializing measurements API");
-        let Hk = null;
+          internalLogger: LF,
+          config: yF,
+          metas: EF,
+          transports: VF,
+          tracesApi: UF,
+          userActionsApi: ZF
+        } = FF;
+        LF.debug("Initializing measurements API");
+        let pF = null;
         return {
-          pushMeasurement: function(kk) {
+          pushMeasurement: function(FF) {
             let {
-              skipDedupe: Jk,
-              context: dk,
-              spanContext: Zk,
-              timestampOverwriteMs: jk
+              skipDedupe: uF,
+              context: HF,
+              spanContext: NF,
+              timestampOverwriteMs: rF
             } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
             try {
-              if (!Bm(Qk).shouldCapture()) return;
-              const Mk = Om(dk),
-                nk = kG(kG({}, kk), {}, {
-                  trace: Zk ? {
-                    trace_id: Zk.traceId,
-                    span_id: Zk.spanId
-                  } : ck.getTraceContext(),
-                  timestamp: jk ? Um(jk) : Xm(),
-                  context: Ak(Mk) ? void 0 : Mk
+              if (!zL(EF).shouldCapture()) return;
+              const AF = KL(HF),
+                CF = iL(iL({}, FF), {}, {
+                  trace: NF ? {
+                    trace_id: NF.traceId,
+                    span_id: NF.spanId
+                  } : UF.getTraceContext(),
+                  timestamp: rF ? GL(rF) : JL(),
+                  context: OF(AF) ? void 0 : AF
                 }),
-                ek = {
-                  type: nk.type,
-                  values: nk.values,
-                  context: nk.context
+                JF = {
+                  type: CF.type,
+                  values: CF.values,
+                  context: CF.context
                 };
-              if (!Jk && Gk.dedupe && !Ck(Hk) && pm(ek, Hk)) return void mk.debug("Skipping measurement push because it is the same as the last one\n", nk);
-              const Xk = Hk,
-                Uk = Oc(Qk);
-              if (Hk !== Xk && !Jk && Gk.dedupe && pm(ek, Hk)) return;
-              Hk = ek;
-              const gk = {
+              if (!uF && yF.dedupe && !wF(pF) && vL(JF, pF)) return void LF.debug("Skipping measurement push because it is the same as the last one\n", CF);
+              const GF = pF,
+                eF = KU(EF);
+              if (pF !== GF && !uF && yF.dedupe && vL(JF, pF)) return;
+              pF = JF;
+              const bF = {
                 type: "measurement",
-                payload: nk,
-                meta: Uk
+                payload: CF,
+                meta: eF
               };
-              mk.debug("Pushing measurement\n", gk), Ph(xk.getActiveUserAction(), gk) || hk.execute(gk)
-            } catch (Mk) {
-              mk.error("Error pushing measurement\n", Mk)
+              LF.debug("Pushing measurement\n", bF), aV(ZF.getActiveUserAction(), bF) || VF.execute(bF)
+            } catch (AF) {
+              LF.error("Error pushing measurement\n", AF)
             }
           }
         }
-      }(Jk)), dk), xk)
+      }(uF)), HF), ZF)
     }
 
-    function rc(kk) {
-      const mk = Vc(kk),
-        Gk = yc(mk, kk);
-      if (ek() && !kk.isolate) return void Gk.error('Faro is already registered. Either add instrumentations, transports etc. to the global faro instance or use the "isolate" property');
-      Gk.debug("Initializing");
-      const Qk = function(kk, mk) {
-          let Gk, Qk = [],
-            hk = [],
-            ck = [],
-            xk = 0,
-            Hk = 0;
-          const Jk = () => Qk.reduce(((kk, mk) => Object.assign(kk, vk(mk) ? mk() : mk)), {}),
-            dk = () => {
-              if (hk.length) {
-                const kk = Jk();
-                hk.forEach((mk => mk(kk)))
+    function xU(FF) {
+      const LF = sU(FF),
+        yF = OU(LF, FF);
+      if (JF() && !FF.isolate) return void yF.error('Faro is already registered. Either add instrumentations, transports etc. to the global faro instance or use the "isolate" property');
+      yF.debug("Initializing");
+      const EF = function(FF, LF) {
+          let yF, EF = [],
+            VF = [],
+            UF = [],
+            ZF = 0,
+            pF = 0;
+          const uF = () => EF.reduce(((FF, LF) => Object.assign(FF, XF(LF) ? LF() : LF)), {}),
+            HF = () => {
+              if (VF.length) {
+                const FF = uF();
+                VF.forEach((LF => LF(FF)))
               }
             };
           return {
             add: function() {
-              for (var kk = arguments.length, Gk = new Array(kk), hk = 0; hk < kk; hk++) Gk[hk] = arguments[hk];
-              mk.debug("Adding metas\n", Gk), Qk.push(...Gk), dk()
+              for (var FF = arguments.length, yF = new Array(FF), VF = 0; VF < FF; VF++) yF[VF] = arguments[VF];
+              LF.debug("Adding metas\n", yF), EF.push(...yF), HF()
             },
             remove: function() {
-              for (var kk = arguments.length, Gk = new Array(kk), hk = 0; hk < kk; hk++) Gk[hk] = arguments[hk];
-              mk.debug("Removing metas\n", Gk), Qk = Qk.filter((kk => !Gk.includes(kk))), dk()
+              for (var FF = arguments.length, yF = new Array(FF), VF = 0; VF < FF; VF++) yF[VF] = arguments[VF];
+              LF.debug("Removing metas\n", yF), EF = EF.filter((FF => !yF.includes(FF))), HF()
             },
-            addListener: kk => {
-              mk.debug("Adding metas listener\n", kk), hk.push(kk)
+            addListener: FF => {
+              LF.debug("Adding metas listener\n", FF), VF.push(FF)
             },
-            removeListener: kk => {
-              mk.debug("Removing metas listener\n", kk), hk = hk.filter((mk => mk !== kk))
+            removeListener: FF => {
+              LF.debug("Removing metas listener\n", FF), VF = VF.filter((LF => LF !== FF))
             },
-            capture: kk => {
-              var mk;
-              const Qk = void 0 !== Gk,
-                hk = null !== (mk = Gk) && void 0 !== mk ? mk : ck;
-              Qk || (Gk = hk, xk = 0, Hk = hk.length);
+            capture: FF => {
+              var LF;
+              const EF = void 0 !== yF,
+                VF = null !== (LF = yF) && void 0 !== LF ? LF : UF;
+              EF || (yF = VF, ZF = 0, pF = VF.length);
               try {
-                for (; xk < Hk;) {
-                  const kk = hk[xk++];
-                  null === kk || void 0 === kk || kk()
+                for (; ZF < pF;) {
+                  const FF = VF[ZF++];
+                  null === FF || void 0 === FF || FF()
                 }
-                const mk = Yc(Jk());
-                return null === kk || void 0 === kk || kk(), mk
+                const LF = WU(uF());
+                return null === FF || void 0 === FF || FF(), LF
               } finally {
-                Qk || (Gk = void 0)
+                EF || (yF = void 0)
               }
             },
-            addCaptureListener: kk => {
-              ck.push(kk)
+            addCaptureListener: FF => {
+              UF.push(FF)
             },
-            removeCaptureListener: kk => {
-              ck = ck.filter((mk => mk !== kk))
+            removeCaptureListener: FF => {
+              UF = UF.filter((LF => LF !== FF))
             },
             get value() {
-              return Jk()
+              return uF()
             }
           }
-        }(0, Gk),
-        hk = Bc(mk, Gk, kk, Qk),
-        ck = fc(mk, Gk, kk, Qk, hk),
-        xk = function(kk, mk, Gk, Qk, hk, ck) {
-          mk.debug("Initializing instrumentations");
-          const xk = [];
+        }(0, yF),
+        VF = zU(LF, yF, FF, EF),
+        UF = YU(LF, yF, FF, EF, VF),
+        ZF = function(FF, LF, yF, EF, VF, UF) {
+          LF.debug("Initializing instrumentations");
+          const ZF = [];
           return {
             add: function() {
-              mk.debug("Adding instrumentations");
-              for (var Hk = arguments.length, Jk = new Array(Hk), dk = 0; dk < Hk; dk++) Jk[dk] = arguments[dk];
-              Jk.forEach((Hk => {
-                mk.debug(`Adding "${Hk.name}" instrumentation`), xk.some((kk => kk.name === Hk.name)) ? mk.warn(`Instrumentation ${Hk.name} is already added`) : (Hk.unpatchedConsole = kk, Hk.internalLogger = mk, Hk.config = Gk, Hk.metas = Qk, Hk.transports = hk, Hk.api = ck, xk.push(Hk), Hk.initialize())
+              LF.debug("Adding instrumentations");
+              for (var pF = arguments.length, uF = new Array(pF), HF = 0; HF < pF; HF++) uF[HF] = arguments[HF];
+              uF.forEach((pF => {
+                LF.debug(`Adding "${pF.name}" instrumentation`), ZF.some((FF => FF.name === pF.name)) ? LF.warn(`Instrumentation ${pF.name} is already added`) : (pF.unpatchedConsole = FF, pF.internalLogger = LF, pF.config = yF, pF.metas = EF, pF.transports = VF, pF.api = UF, ZF.push(pF), pF.initialize())
               }))
             },
             get instrumentations() {
-              return [...xk]
+              return [...ZF]
             },
             remove: function() {
-              mk.debug("Removing instrumentations");
-              for (var kk = arguments.length, Gk = new Array(kk), Qk = 0; Qk < kk; Qk++) Gk[Qk] = arguments[Qk];
-              Gk.forEach((kk => {
-                var Gk, Qk;
-                mk.debug(`Removing "${kk.name}" instrumentation`);
-                const hk = xk.reduce(((mk, Gk, Qk) => null === mk && Gk.name === kk.name ? Qk : null), null);
-                null !== hk ? (null === (Gk = (Qk = xk[hk]).destroy) || void 0 === Gk || Gk.call(Qk), xk.splice(hk, 1)) : mk.warn(`Instrumentation "${kk.name}" is not added`)
+              LF.debug("Removing instrumentations");
+              for (var FF = arguments.length, yF = new Array(FF), EF = 0; EF < FF; EF++) yF[EF] = arguments[EF];
+              yF.forEach((FF => {
+                var yF, EF;
+                LF.debug(`Removing "${FF.name}" instrumentation`);
+                const VF = ZF.reduce(((LF, yF, EF) => null === LF && yF.name === FF.name ? EF : null), null);
+                null !== VF ? (null === (yF = (EF = ZF[VF]).destroy) || void 0 === yF || yF.call(EF), ZF.splice(VF, 1)) : LF.warn(`Instrumentation "${FF.name}" is not added`)
               }))
             }
           }
-        }(mk, Gk, kk, Qk, hk, ck),
-        Hk = Uk(mk, Gk, kk, Qk, hk, ck, xk);
-      return bc(Hk),
-        function(kk) {
-          kk.transports.add(...kk.config.transports), kk.transports.addBeforeSendHooks(kk.config.beforeSend)
-        }(Hk),
-        function(kk) {
-          kk.instrumentations.add(...kk.config.instrumentations)
-        }(Hk), Hk
+        }(LF, yF, FF, EF, VF, UF),
+        pF = eF(LF, yF, FF, EF, VF, UF, ZF);
+      return mU(pF),
+        function(FF) {
+          FF.transports.add(...FF.config.transports), FF.transports.addBeforeSendHooks(FF.config.beforeSend)
+        }(pF),
+        function(FF) {
+          FF.instrumentations.add(...FF.config.instrumentations)
+        }(pF), pF
     }
 
-    function sc(kk) {
-      const mk = uc(kk);
-      if (mk) return rc(mk)
+    function TU(FF) {
+      const LF = kU(FF);
+      if (LF) return xU(LF)
     }
   },
-  10454: function(kk, mk, Gk) {
-    var Qk;
-    ! function(hk, ck) {
-      var xk = "function",
-        Hk = "undefined",
-        Jk = "object",
-        dk = "string",
-        Zk = "major",
-        jk = "model",
-        Mk = "name",
-        nk = "type",
-        ek = "vendor",
-        Xk = "version",
-        Uk = "architecture",
-        gk = "console",
-        lk = "mobile",
-        pk = "tablet",
-        qk = "smarttv",
-        Ck = "wearable",
-        Rk = "embedded",
-        Pk = "Amazon",
-        Lk = "Apple",
-        ik = "ASUS",
-        Ik = "BlackBerry",
-        Tk = "Browser",
-        vk = "Chrome",
-        Sk = "Firefox",
-        uk = "Google",
-        Dk = "Honor",
-        ak = "Huawei",
-        wk = "LG",
-        Ek = "Microsoft",
-        Yk = "Motorola",
-        Ok = "Nvidia",
-        Kk = "OnePlus",
-        bk = "Opera",
-        tk = "OPPO",
-        Bk = "Samsung",
-        Nk = "Sharp",
-        Wk = "Sony",
-        Vk = "Xiaomi",
-        zk = "Zebra",
-        Ak = "Facebook",
-        yk = "Chromium OS",
-        Fk = "Mac OS",
-        fk = " Browser",
-        rk = function(kk) {
-          for (var mk = {}, Gk = 0; Gk < kk.length; Gk++) mk[kk[Gk].toUpperCase()] = kk[Gk];
-          return mk
+  10405: function(FF, LF, yF) {
+    var EF;
+    ! function(VF, UF) {
+      var ZF = "function",
+        pF = "undefined",
+        uF = "object",
+        HF = "string",
+        NF = "major",
+        rF = "model",
+        AF = "name",
+        CF = "type",
+        JF = "vendor",
+        GF = "version",
+        eF = "architecture",
+        bF = "console",
+        vF = "mobile",
+        QF = "tablet",
+        MF = "smarttv",
+        wF = "wearable",
+        aF = "embedded",
+        RF = "Amazon",
+        qF = "Apple",
+        gF = "ASUS",
+        fF = "BlackBerry",
+        tF = "Browser",
+        XF = "Chrome",
+        kF = "Firefox",
+        PF = "Google",
+        nF = "Honor",
+        IF = "Huawei",
+        DF = "LG",
+        WF = "Microsoft",
+        KF = "Motorola",
+        cF = "Nvidia",
+        mF = "OnePlus",
+        hF = "Opera",
+        zF = "OPPO",
+        BF = "Samsung",
+        oF = "Sharp",
+        sF = "Sony",
+        SF = "Xiaomi",
+        lF = "Zebra",
+        OF = "Facebook",
+        jF = "Chromium OS",
+        YF = "Mac OS",
+        xF = " Browser",
+        TF = function(FF) {
+          for (var LF = {}, yF = 0; yF < FF.length; yF++) LF[FF[yF].toUpperCase()] = FF[yF];
+          return LF
         },
-        sk = function(kk, mk) {
-          return typeof kk === dk && -1 !== km(mk).indexOf(km(kk))
+        iF = function(FF, LF) {
+          return typeof FF === HF && -1 !== dF(LF).indexOf(dF(FF))
         },
-        km = function(kk) {
-          return kk.toLowerCase()
+        dF = function(FF) {
+          return FF.toLowerCase()
         },
-        mm = function(kk, mk) {
-          if (typeof kk === dk) return kk = kk.replace(/^\s\s*/, ""), typeof mk === Hk ? kk : kk.substring(0, 500)
+        FL = function(FF, LF) {
+          if (typeof FF === HF) return FF = FF.replace(/^\s\s*/, ""), typeof LF === pF ? FF : FF.substring(0, 500)
         },
-        Gm = function(kk, mk) {
-          for (var Gk, Qk, hk, Hk, dk, Zk, jk = 0; jk < mk.length && !dk;) {
-            var Mk = mk[jk],
-              nk = mk[jk + 1];
-            for (Gk = Qk = 0; Gk < Mk.length && !dk && Mk[Gk];)
-              if (dk = Mk[Gk++].exec(kk))
-                for (hk = 0; hk < nk.length; hk++) Zk = dk[++Qk], typeof(Hk = nk[hk]) === Jk && Hk.length > 0 ? 2 === Hk.length ? typeof Hk[1] == xk ? this[Hk[0]] = Hk[1].call(this, Zk) : this[Hk[0]] = Hk[1] : 3 === Hk.length ? typeof Hk[1] !== xk || Hk[1].exec && Hk[1].test ? this[Hk[0]] = Zk ? Zk.replace(Hk[1], Hk[2]) : ck : this[Hk[0]] = Zk ? Hk[1].call(this, Zk, Hk[2]) : ck : 4 === Hk.length && (this[Hk[0]] = Zk ? Hk[3].call(this, Zk.replace(Hk[1], Hk[2])) : ck) : this[Hk] = Zk || ck;
-            jk += 2
+        LL = function(FF, LF) {
+          for (var yF, EF, VF, pF, HF, NF, rF = 0; rF < LF.length && !HF;) {
+            var AF = LF[rF],
+              CF = LF[rF + 1];
+            for (yF = EF = 0; yF < AF.length && !HF && AF[yF];)
+              if (HF = AF[yF++].exec(FF))
+                for (VF = 0; VF < CF.length; VF++) NF = HF[++EF], typeof(pF = CF[VF]) === uF && pF.length > 0 ? 2 === pF.length ? typeof pF[1] == ZF ? this[pF[0]] = pF[1].call(this, NF) : this[pF[0]] = pF[1] : 3 === pF.length ? typeof pF[1] !== ZF || pF[1].exec && pF[1].test ? this[pF[0]] = NF ? NF.replace(pF[1], pF[2]) : UF : this[pF[0]] = NF ? pF[1].call(this, NF, pF[2]) : UF : 4 === pF.length && (this[pF[0]] = NF ? pF[3].call(this, NF.replace(pF[1], pF[2])) : UF) : this[pF] = NF || UF;
+            rF += 2
           }
         },
-        Qm = function(kk, mk) {
-          for (var Gk in mk)
-            if (typeof mk[Gk] === Jk && mk[Gk].length > 0) {
-              for (var Qk = 0; Qk < mk[Gk].length; Qk++)
-                if (sk(mk[Gk][Qk], kk)) return "?" === Gk ? ck : Gk
-            } else if (sk(mk[Gk], kk)) return "?" === Gk ? ck : Gk;
-          return mk.hasOwnProperty("*") ? mk["*"] : kk
+        yL = function(FF, LF) {
+          for (var yF in LF)
+            if (typeof LF[yF] === uF && LF[yF].length > 0) {
+              for (var EF = 0; EF < LF[yF].length; EF++)
+                if (iF(LF[yF][EF], FF)) return "?" === yF ? UF : yF
+            } else if (iF(LF[yF], FF)) return "?" === yF ? UF : yF;
+          return LF.hasOwnProperty("*") ? LF["*"] : FF
         },
-        hm = {
+        EL = {
           ME: "4.90",
           "NT 3.11": "NT3.51",
           "NT 4.0": "NT4.0",
@@ -4623,110 +4623,110 @@ export const modules = {
           10: ["NT 6.4", "NT 10.0"],
           RT: "ARM"
         },
-        cm = {
+        VL = {
           browser: [
             [/\b(?:crmo|crios)\/([\w\.]+)/i],
-            [Xk, [Mk, "Chrome"]],
+            [GF, [AF, "Chrome"]],
             [/edg(?:e|ios|a)?\/([\w\.]+)/i],
-            [Xk, [Mk, "Edge"]],
+            [GF, [AF, "Edge"]],
             [/(opera mini)\/([-\w\.]+)/i, /(opera [mobiletab]{3,6})\b.+version\/([-\w\.]+)/i, /(opera)(?:.+version\/|[\/ ]+)([\w\.]+)/i],
-            [Mk, Xk],
+            [AF, GF],
             [/opios[\/ ]+([\w\.]+)/i],
-            [Xk, [Mk, bk + " Mini"]],
+            [GF, [AF, hF + " Mini"]],
             [/\bop(?:rg)?x\/([\w\.]+)/i],
-            [Xk, [Mk, bk + " GX"]],
+            [GF, [AF, hF + " GX"]],
             [/\bopr\/([\w\.]+)/i],
-            [Xk, [Mk, bk]],
+            [GF, [AF, hF]],
             [/\bb[ai]*d(?:uhd|[ub]*[aekoprswx]{5,6})[\/ ]?([\w\.]+)/i],
-            [Xk, [Mk, "Baidu"]],
+            [GF, [AF, "Baidu"]],
             [/\b(?:mxbrowser|mxios|myie2)\/?([-\w\.]*)\b/i],
-            [Xk, [Mk, "Maxthon"]],
+            [GF, [AF, "Maxthon"]],
             [/(kindle)\/([\w\.]+)/i, /(lunascape|maxthon|netfront|jasmine|blazer|sleipnir)[\/ ]?([\w\.]*)/i, /(avant|iemobile|slim(?:browser|boat|jet))[\/ ]?([\d\.]*)/i, /(?:ms|\()(ie) ([\w\.]+)/i, /(flock|rockmelt|midori|epiphany|silk|skyfire|ovibrowser|bolt|iron|vivaldi|iridium|phantomjs|bowser|qupzilla|falkon|rekonq|puffin|brave|whale(?!.+naver)|qqbrowserlite|duckduckgo|klar|helio|(?=comodo_)?dragon)\/([-\w\.]+)/i, /(heytap|ovi|115)browser\/([\d\.]+)/i, /(weibo)__([\d\.]+)/i],
-            [Mk, Xk],
+            [AF, GF],
             [/quark(?:pc)?\/([-\w\.]+)/i],
-            [Xk, [Mk, "Quark"]],
+            [GF, [AF, "Quark"]],
             [/\bddg\/([\w\.]+)/i],
-            [Xk, [Mk, "DuckDuckGo"]],
+            [GF, [AF, "DuckDuckGo"]],
             [/(?:\buc? ?browser|(?:juc.+)ucweb)[\/ ]?([\w\.]+)/i],
-            [Xk, [Mk, "UC" + Tk]],
+            [GF, [AF, "UC" + tF]],
             [/microm.+\bqbcore\/([\w\.]+)/i, /\bqbcore\/([\w\.]+).+microm/i, /micromessenger\/([\w\.]+)/i],
-            [Xk, [Mk, "WeChat"]],
+            [GF, [AF, "WeChat"]],
             [/konqueror\/([\w\.]+)/i],
-            [Xk, [Mk, "Konqueror"]],
+            [GF, [AF, "Konqueror"]],
             [/trident.+rv[: ]([\w\.]{1,9})\b.+like gecko/i],
-            [Xk, [Mk, "IE"]],
+            [GF, [AF, "IE"]],
             [/ya(?:search)?browser\/([\w\.]+)/i],
-            [Xk, [Mk, "Yandex"]],
+            [GF, [AF, "Yandex"]],
             [/slbrowser\/([\w\.]+)/i],
-            [Xk, [Mk, "Smart Lenovo " + Tk]],
+            [GF, [AF, "Smart Lenovo " + tF]],
             [/(avast|avg)\/([\w\.]+)/i],
             [
-              [Mk, /(.+)/, "$1 Secure " + Tk], Xk
+              [AF, /(.+)/, "$1 Secure " + tF], GF
             ],
             [/\bfocus\/([\w\.]+)/i],
-            [Xk, [Mk, Sk + " Focus"]],
+            [GF, [AF, kF + " Focus"]],
             [/\bopt\/([\w\.]+)/i],
-            [Xk, [Mk, bk + " Touch"]],
+            [GF, [AF, hF + " Touch"]],
             [/coc_coc\w+\/([\w\.]+)/i],
-            [Xk, [Mk, "Coc Coc"]],
+            [GF, [AF, "Coc Coc"]],
             [/dolfin\/([\w\.]+)/i],
-            [Xk, [Mk, "Dolphin"]],
+            [GF, [AF, "Dolphin"]],
             [/coast\/([\w\.]+)/i],
-            [Xk, [Mk, bk + " Coast"]],
+            [GF, [AF, hF + " Coast"]],
             [/miuibrowser\/([\w\.]+)/i],
-            [Xk, [Mk, "MIUI" + fk]],
+            [GF, [AF, "MIUI" + xF]],
             [/fxios\/([\w\.-]+)/i],
-            [Xk, [Mk, Sk]],
+            [GF, [AF, kF]],
             [/\bqihoobrowser\/?([\w\.]*)/i],
-            [Xk, [Mk, "360"]],
+            [GF, [AF, "360"]],
             [/\b(qq)\/([\w\.]+)/i],
             [
-              [Mk, /(.+)/, "$1Browser"], Xk
+              [AF, /(.+)/, "$1Browser"], GF
             ],
             [/(oculus|sailfish|huawei|vivo|pico)browser\/([\w\.]+)/i],
             [
-              [Mk, /(.+)/, "$1" + fk], Xk
+              [AF, /(.+)/, "$1" + xF], GF
             ],
             [/samsungbrowser\/([\w\.]+)/i],
-            [Xk, [Mk, Bk + " Internet"]],
+            [GF, [AF, BF + " Internet"]],
             [/metasr[\/ ]?([\d\.]+)/i],
-            [Xk, [Mk, "Sogou Explorer"]],
+            [GF, [AF, "Sogou Explorer"]],
             [/(sogou)mo\w+\/([\d\.]+)/i],
             [
-              [Mk, "Sogou Mobile"], Xk
+              [AF, "Sogou Mobile"], GF
             ],
             [/(electron)\/([\w\.]+) safari/i, /(tesla)(?: qtcarbrowser|\/(20\d\d\.[-\w\.]+))/i, /m?(qqbrowser|2345(?=browser|chrome|explorer))\w*[\/ ]?v?([\w\.]+)/i],
-            [Mk, Xk],
+            [AF, GF],
             [/(lbbrowser|rekonq)/i, /\[(linkedin)app\]/i],
-            [Mk],
+            [AF],
             [/ome\/([\w\.]+) \w* ?(iron) saf/i, /ome\/([\w\.]+).+qihu (360)[es]e/i],
-            [Xk, Mk],
+            [GF, AF],
             [/((?:fban\/fbios|fb_iab\/fb4a)(?!.+fbav)|;fbav\/([\w\.]+);)/i],
             [
-              [Mk, Ak], Xk
+              [AF, OF], GF
             ],
             [/(Klarna)\/([\w\.]+)/i, /(kakao(?:talk|story))[\/ ]([\w\.]+)/i, /(naver)\(.*?(\d+\.[\w\.]+).*\)/i, /(daum)apps[\/ ]([\w\.]+)/i, /safari (line)\/([\w\.]+)/i, /\b(line)\/([\w\.]+)\/iab/i, /(alipay)client\/([\w\.]+)/i, /(twitter)(?:and| f.+e\/([\w\.]+))/i, /(chromium|instagram|snapchat)[\/ ]([-\w\.]+)/i],
-            [Mk, Xk],
+            [AF, GF],
             [/\bgsa\/([\w\.]+) .*safari\//i],
-            [Xk, [Mk, "GSA"]],
+            [GF, [AF, "GSA"]],
             [/musical_ly(?:.+app_?version\/|_)([\w\.]+)/i],
-            [Xk, [Mk, "TikTok"]],
+            [GF, [AF, "TikTok"]],
             [/headlesschrome(?:\/([\w\.]+)| )/i],
-            [Xk, [Mk, vk + " Headless"]],
+            [GF, [AF, XF + " Headless"]],
             [/ wv\).+(chrome)\/([\w\.]+)/i],
             [
-              [Mk, vk + " WebView"], Xk
+              [AF, XF + " WebView"], GF
             ],
             [/droid.+ version\/([\w\.]+)\b.+(?:mobile safari|safari)/i],
-            [Xk, [Mk, "Android " + Tk]],
+            [GF, [AF, "Android " + tF]],
             [/(chrome|omniweb|arora|[tizenoka]{5} ?browser)\/v?([\w\.]+)/i],
-            [Mk, Xk],
+            [AF, GF],
             [/version\/([\w\.\,]+) .*mobile\/\w+ (safari)/i],
-            [Xk, [Mk, "Mobile Safari"]],
+            [GF, [AF, "Mobile Safari"]],
             [/version\/([\w(\.|\,)]+) .*(mobile ?safari|safari)/i],
-            [Xk, Mk],
+            [GF, AF],
             [/webkit.+?(mobile ?safari|safari)(\/[\w\.]+)/i],
-            [Mk, [Xk, Qm, {
+            [AF, [GF, yL, {
               "1.0": "/8",
               1.2: "/1",
               1.3: "/3",
@@ -4737,642 +4737,642 @@ export const modules = {
               "?": "/"
             }]],
             [/(webkit|khtml)\/([\w\.]+)/i],
-            [Mk, Xk],
+            [AF, GF],
             [/(navigator|netscape\d?)\/([-\w\.]+)/i],
             [
-              [Mk, "Netscape"], Xk
+              [AF, "Netscape"], GF
             ],
             [/(wolvic|librewolf)\/([\w\.]+)/i],
-            [Mk, Xk],
+            [AF, GF],
             [/mobile vr; rv:([\w\.]+)\).+firefox/i],
-            [Xk, [Mk, Sk + " Reality"]],
+            [GF, [AF, kF + " Reality"]],
             [/ekiohf.+(flow)\/([\w\.]+)/i, /(swiftfox)/i, /(icedragon|iceweasel|camino|chimera|fennec|maemo browser|minimo|conkeror)[\/ ]?([\w\.\+]+)/i, /(seamonkey|k-meleon|icecat|iceape|firebird|phoenix|palemoon|basilisk|waterfox)\/([-\w\.]+)$/i, /(firefox)\/([\w\.]+)/i, /(mozilla)\/([\w\.]+) .+rv\:.+gecko\/\d+/i, /(amaya|dillo|doris|icab|ladybird|lynx|mosaic|netsurf|obigo|polaris|w3m|(?:go|ice|up)[\. ]?browser)[-\/ ]?v?([\w\.]+)/i, /\b(links) \(([\w\.]+)/i],
-            [Mk, [Xk, /_/g, "."]],
+            [AF, [GF, /_/g, "."]],
             [/(cobalt)\/([\w\.]+)/i],
-            [Mk, [Xk, /master.|lts./, ""]]
+            [AF, [GF, /master.|lts./, ""]]
           ],
           cpu: [
             [/\b((amd|x|x86[-_]?|wow|win)64)\b/i],
             [
-              [Uk, "amd64"]
+              [eF, "amd64"]
             ],
             [/(ia32(?=;))/i, /\b((i[346]|x)86)(pc)?\b/i],
             [
-              [Uk, "ia32"]
+              [eF, "ia32"]
             ],
             [/\b(aarch64|arm(v?[89]e?l?|_?64))\b/i],
             [
-              [Uk, "arm64"]
+              [eF, "arm64"]
             ],
             [/\b(arm(v[67])?ht?n?[fl]p?)\b/i],
             [
-              [Uk, "armhf"]
+              [eF, "armhf"]
             ],
             [/( (ce|mobile); ppc;|\/[\w\.]+arm\b)/i],
             [
-              [Uk, "arm"]
+              [eF, "arm"]
             ],
             [/((ppc|powerpc)(64)?)( mac|;|\))/i],
             [
-              [Uk, /ower/, "", km]
+              [eF, /ower/, "", dF]
             ],
             [/ sun4\w[;\)]/i],
             [
-              [Uk, "sparc"]
+              [eF, "sparc"]
             ],
             [/\b(avr32|ia64(?=;)|68k(?=\))|\barm(?=v([1-7]|[5-7]1)l?|;|eabi)|(irix|mips|sparc)(64)?\b|pa-risc)/i],
             [
-              [Uk, km]
+              [eF, dF]
             ]
           ],
           device: [
             [/\b(sch-i[89]0\d|shw-m380s|sm-[ptx]\w{2,4}|gt-[pn]\d{2,4}|sgh-t8[56]9|nexus 10)/i],
-            [jk, [ek, Bk],
-              [nk, pk]
+            [rF, [JF, BF],
+              [CF, QF]
             ],
             [/\b((?:s[cgp]h|gt|sm)-(?![lr])\w+|sc[g-]?[\d]+a?|galaxy nexus)/i, /samsung[- ]((?!sm-[lr])[-\w]+)/i, /sec-(sgh\w+)/i],
-            [jk, [ek, Bk],
-              [nk, lk]
+            [rF, [JF, BF],
+              [CF, vF]
             ],
             [/(?:\/|\()(ip(?:hone|od)[\w, ]*)(?:\/|;)/i],
-            [jk, [ek, Lk],
-              [nk, lk]
+            [rF, [JF, qF],
+              [CF, vF]
             ],
             [/\((ipad);[-\w\),; ]+apple/i, /applecoremedia\/[\w\.]+ \((ipad)/i, /\b(ipad)\d\d?,\d\d?[;\]].+ios/i],
-            [jk, [ek, Lk],
-              [nk, pk]
+            [rF, [JF, qF],
+              [CF, QF]
             ],
             [/(macintosh);/i],
-            [jk, [ek, Lk]],
+            [rF, [JF, qF]],
             [/\b(sh-?[altvz]?\d\d[a-ekm]?)/i],
-            [jk, [ek, Nk],
-              [nk, lk]
+            [rF, [JF, oF],
+              [CF, vF]
             ],
             [/\b((?:brt|eln|hey2?|gdi|jdn)-a?[lnw]09|(?:ag[rm]3?|jdn2|kob2)-a?[lw]0[09]hn)(?: bui|\)|;)/i],
-            [jk, [ek, Dk],
-              [nk, pk]
+            [rF, [JF, nF],
+              [CF, QF]
             ],
             [/honor([-\w ]+)[;\)]/i],
-            [jk, [ek, Dk],
-              [nk, lk]
+            [rF, [JF, nF],
+              [CF, vF]
             ],
             [/\b((?:ag[rs][2356]?k?|bah[234]?|bg[2o]|bt[kv]|cmr|cpn|db[ry]2?|jdn2|got|kob2?k?|mon|pce|scm|sht?|[tw]gr|vrd)-[ad]?[lw][0125][09]b?|605hw|bg2-u03|(?:gem|fdr|m2|ple|t1)-[7a]0[1-4][lu]|t1-a2[13][lw]|mediapad[\w\. ]*(?= bui|\)))\b(?!.+d\/s)/i],
-            [jk, [ek, ak],
-              [nk, pk]
+            [rF, [JF, IF],
+              [CF, QF]
             ],
             [/(?:huawei)([-\w ]+)[;\)]/i, /\b(nexus 6p|\w{2,4}e?-[atu]?[ln][\dx][012359c][adn]?)\b(?!.+d\/s)/i],
-            [jk, [ek, ak],
-              [nk, lk]
+            [rF, [JF, IF],
+              [CF, vF]
             ],
             [/oid[^\)]+; (2[\dbc]{4}(182|283|rp\w{2})[cgl]|m2105k81a?c)(?: bui|\))/i, /\b((?:red)?mi[-_ ]?pad[\w- ]*)(?: bui|\))/i],
             [
-              [jk, /_/g, " "],
-              [ek, Vk],
-              [nk, pk]
+              [rF, /_/g, " "],
+              [JF, SF],
+              [CF, QF]
             ],
             [/\b(poco[\w ]+|m2\d{3}j\d\d[a-z]{2})(?: bui|\))/i, /\b; (\w+) build\/hm\1/i, /\b(hm[-_ ]?note?[_ ]?(?:\d\w)?) bui/i, /\b(redmi[\-_ ]?(?:note|k)?[\w_ ]+)(?: bui|\))/i, /oid[^\)]+; (m?[12][0-389][01]\w{3,6}[c-y])( bui|; wv|\))/i, /\b(mi[-_ ]?(?:a\d|one|one[_ ]plus|note lte|max|cc)?[_ ]?(?:\d?\w?)[_ ]?(?:plus|se|lite|pro)?)(?: bui|\))/i, / ([\w ]+) miui\/v?\d/i],
             [
-              [jk, /_/g, " "],
-              [ek, Vk],
-              [nk, lk]
+              [rF, /_/g, " "],
+              [JF, SF],
+              [CF, vF]
             ],
             [/; (\w+) bui.+ oppo/i, /\b(cph[12]\d{3}|p(?:af|c[al]|d\w|e[ar])[mt]\d0|x9007|a101op)\b/i],
-            [jk, [ek, tk],
-              [nk, lk]
+            [rF, [JF, zF],
+              [CF, vF]
             ],
             [/\b(opd2(\d{3}a?))(?: bui|\))/i],
-            [jk, [ek, Qm, {
+            [rF, [JF, yL, {
                 OnePlus: ["304", "403", "203"],
-                "*": tk
+                "*": zF
               }],
-              [nk, pk]
+              [CF, QF]
             ],
             [/vivo (\w+)(?: bui|\))/i, /\b(v[12]\d{3}\w?[at])(?: bui|;)/i],
-            [jk, [ek, "Vivo"],
-              [nk, lk]
+            [rF, [JF, "Vivo"],
+              [CF, vF]
             ],
             [/\b(rmx[1-3]\d{3})(?: bui|;|\))/i],
-            [jk, [ek, "Realme"],
-              [nk, lk]
+            [rF, [JF, "Realme"],
+              [CF, vF]
             ],
             [/\b(milestone|droid(?:[2-4x]| (?:bionic|x2|pro|razr))?:?( 4g)?)\b[\w ]+build\//i, /\bmot(?:orola)?[- ](\w*)/i, /((?:moto(?! 360)[\w\(\) ]+|xt\d{3,4}|nexus 6)(?= bui|\)))/i],
-            [jk, [ek, Yk],
-              [nk, lk]
+            [rF, [JF, KF],
+              [CF, vF]
             ],
             [/\b(mz60\d|xoom[2 ]{0,2}) build\//i],
-            [jk, [ek, Yk],
-              [nk, pk]
+            [rF, [JF, KF],
+              [CF, QF]
             ],
             [/((?=lg)?[vl]k\-?\d{3}) bui| 3\.[-\w; ]{10}lg?-([06cv9]{3,4})/i],
-            [jk, [ek, wk],
-              [nk, pk]
+            [rF, [JF, DF],
+              [CF, QF]
             ],
             [/(lm(?:-?f100[nv]?|-[\w\.]+)(?= bui|\))|nexus [45])/i, /\blg[-e;\/ ]+((?!browser|netcast|android tv|watch)\w+)/i, /\blg-?([\d\w]+) bui/i],
-            [jk, [ek, wk],
-              [nk, lk]
+            [rF, [JF, DF],
+              [CF, vF]
             ],
             [/(ideatab[-\w ]+|602lv|d-42a|a101lv|a2109a|a3500-hv|s[56]000|pb-6505[my]|tb-?x?\d{3,4}(?:f[cu]|xu|[av])|yt\d?-[jx]?\d+[lfmx])( bui|;|\)|\/)/i, /lenovo ?(b[68]0[08]0-?[hf]?|tab(?:[\w- ]+?)|tb[\w-]{6,7})( bui|;|\)|\/)/i],
-            [jk, [ek, "Lenovo"],
-              [nk, pk]
+            [rF, [JF, "Lenovo"],
+              [CF, QF]
             ],
             [/(nokia) (t[12][01])/i],
-            [ek, jk, [nk, pk]],
+            [JF, rF, [CF, QF]],
             [/(?:maemo|nokia).*(n900|lumia \d+|rm-\d+)/i, /nokia[-_ ]?(([-\w\. ]*))/i],
             [
-              [jk, /_/g, " "],
-              [nk, lk],
-              [ek, "Nokia"]
+              [rF, /_/g, " "],
+              [CF, vF],
+              [JF, "Nokia"]
             ],
             [/(pixel (c|tablet))\b/i],
-            [jk, [ek, uk],
-              [nk, pk]
+            [rF, [JF, PF],
+              [CF, QF]
             ],
             [/droid.+; (pixel[\daxl ]{0,6})(?: bui|\))/i],
-            [jk, [ek, uk],
-              [nk, lk]
+            [rF, [JF, PF],
+              [CF, vF]
             ],
             [/droid.+; (a?\d[0-2]{2}so|[c-g]\d{4}|so[-gl]\w+|xq-a\w[4-7][12])(?= bui|\).+chrome\/(?![1-6]{0,1}\d\.))/i],
-            [jk, [ek, Wk],
-              [nk, lk]
+            [rF, [JF, sF],
+              [CF, vF]
             ],
             [/sony tablet [ps]/i, /\b(?:sony)?sgp\w+(?: bui|\))/i],
             [
-              [jk, "Xperia Tablet"],
-              [ek, Wk],
-              [nk, pk]
+              [rF, "Xperia Tablet"],
+              [JF, sF],
+              [CF, QF]
             ],
             [/ (kb2005|in20[12]5|be20[12][59])\b/i, /(?:one)?(?:plus)? (a\d0\d\d)(?: b|\))/i],
-            [jk, [ek, Kk],
-              [nk, lk]
+            [rF, [JF, mF],
+              [CF, vF]
             ],
             [/(alexa)webm/i, /(kf[a-z]{2}wi|aeo(?!bc)\w\w)( bui|\))/i, /(kf[a-z]+)( bui|\)).+silk\//i],
-            [jk, [ek, Pk],
-              [nk, pk]
+            [rF, [JF, RF],
+              [CF, QF]
             ],
             [/((?:sd|kf)[0349hijorstuw]+)( bui|\)).+silk\//i],
             [
-              [jk, /(.+)/g, "Fire Phone $1"],
-              [ek, Pk],
-              [nk, lk]
+              [rF, /(.+)/g, "Fire Phone $1"],
+              [JF, RF],
+              [CF, vF]
             ],
             [/(playbook);[-\w\),; ]+(rim)/i],
-            [jk, ek, [nk, pk]],
+            [rF, JF, [CF, QF]],
             [/\b((?:bb[a-f]|st[hv])100-\d)/i, /\(bb10; (\w+)/i],
-            [jk, [ek, Ik],
-              [nk, lk]
+            [rF, [JF, fF],
+              [CF, vF]
             ],
             [/(?:\b|asus_)(transfo[prime ]{4,10} \w+|eeepc|slider \w+|nexus 7|padfone|p00[cj])/i],
-            [jk, [ek, ik],
-              [nk, pk]
+            [rF, [JF, gF],
+              [CF, QF]
             ],
             [/ (z[bes]6[027][012][km][ls]|zenfone \d\w?)\b/i],
-            [jk, [ek, ik],
-              [nk, lk]
+            [rF, [JF, gF],
+              [CF, vF]
             ],
             [/(nexus 9)/i],
-            [jk, [ek, "HTC"],
-              [nk, pk]
+            [rF, [JF, "HTC"],
+              [CF, QF]
             ],
             [/(htc)[-;_ ]{1,2}([\w ]+(?=\)| bui)|\w+)/i, /(zte)[- ]([\w ]+?)(?: bui|\/|\))/i, /(alcatel|geeksphone|nexian|panasonic(?!(?:;|\.))|sony(?!-bra))[-_ ]?([-\w]*)/i],
-            [ek, [jk, /_/g, " "],
-              [nk, lk]
+            [JF, [rF, /_/g, " "],
+              [CF, vF]
             ],
             [/droid [\w\.]+; ((?:8[14]9[16]|9(?:0(?:48|60|8[01])|1(?:3[27]|66)|2(?:6[69]|9[56])|466))[gqswx])\w*(\)| bui)/i],
-            [jk, [ek, "TCL"],
-              [nk, pk]
+            [rF, [JF, "TCL"],
+              [CF, QF]
             ],
             [/(itel) ((\w+))/i],
             [
-              [ek, km], jk, [nk, Qm, {
+              [JF, dF], rF, [CF, yL, {
                 tablet: ["p10001l", "w7001"],
                 "*": "mobile"
               }]
             ],
             [/droid.+; ([ab][1-7]-?[0178a]\d\d?)/i],
-            [jk, [ek, "Acer"],
-              [nk, pk]
+            [rF, [JF, "Acer"],
+              [CF, QF]
             ],
             [/droid.+; (m[1-5] note) bui/i, /\bmz-([-\w]{2,})/i],
-            [jk, [ek, "Meizu"],
-              [nk, lk]
+            [rF, [JF, "Meizu"],
+              [CF, vF]
             ],
             [/; ((?:power )?armor(?:[\w ]{0,8}))(?: bui|\))/i],
-            [jk, [ek, "Ulefone"],
-              [nk, lk]
+            [rF, [JF, "Ulefone"],
+              [CF, vF]
             ],
             [/; (energy ?\w+)(?: bui|\))/i, /; energizer ([\w ]+)(?: bui|\))/i],
-            [jk, [ek, "Energizer"],
-              [nk, lk]
+            [rF, [JF, "Energizer"],
+              [CF, vF]
             ],
             [/; cat (b35);/i, /; (b15q?|s22 flip|s48c|s62 pro)(?: bui|\))/i],
-            [jk, [ek, "Cat"],
-              [nk, lk]
+            [rF, [JF, "Cat"],
+              [CF, vF]
             ],
             [/((?:new )?andromax[\w- ]+)(?: bui|\))/i],
-            [jk, [ek, "Smartfren"],
-              [nk, lk]
+            [rF, [JF, "Smartfren"],
+              [CF, vF]
             ],
             [/droid.+; (a(?:015|06[35]|142p?))/i],
-            [jk, [ek, "Nothing"],
-              [nk, lk]
+            [rF, [JF, "Nothing"],
+              [CF, vF]
             ],
             [/; (x67 5g|tikeasy \w+|ac[1789]\d\w+)( b|\))/i, /archos ?(5|gamepad2?|([\w ]*[t1789]|hello) ?\d+[\w ]*)( b|\))/i],
-            [jk, [ek, "Archos"],
-              [nk, pk]
+            [rF, [JF, "Archos"],
+              [CF, QF]
             ],
             [/archos ([\w ]+)( b|\))/i, /; (ac[3-6]\d\w{2,8})( b|\))/i],
-            [jk, [ek, "Archos"],
-              [nk, lk]
+            [rF, [JF, "Archos"],
+              [CF, vF]
             ],
             [/(imo) (tab \w+)/i, /(infinix) (x1101b?)/i],
-            [ek, jk, [nk, pk]],
+            [JF, rF, [CF, QF]],
             [/(blackberry|benq|palm(?=\-)|sonyericsson|acer|asus(?! zenw)|dell|jolla|meizu|motorola|polytron|infinix|tecno|micromax|advan)[-_ ]?([-\w]*)/i, /; (hmd|imo) ([\w ]+?)(?: bui|\))/i, /(hp) ([\w ]+\w)/i, /(microsoft); (lumia[\w ]+)/i, /(lenovo)[-_ ]?([-\w ]+?)(?: bui|\)|\/)/i, /(oppo) ?([\w ]+) bui/i],
-            [ek, jk, [nk, lk]],
+            [JF, rF, [CF, vF]],
             [/(kobo)\s(ereader|touch)/i, /(hp).+(touchpad(?!.+tablet)|tablet)/i, /(kindle)\/([\w\.]+)/i, /(nook)[\w ]+build\/(\w+)/i, /(dell) (strea[kpr\d ]*[\dko])/i, /(le[- ]+pan)[- ]+(\w{1,9}) bui/i, /(trinity)[- ]*(t\d{3}) bui/i, /(gigaset)[- ]+(q\w{1,9}) bui/i, /(vodafone) ([\w ]+)(?:\)| bui)/i],
-            [ek, jk, [nk, pk]],
+            [JF, rF, [CF, QF]],
             [/(surface duo)/i],
-            [jk, [ek, Ek],
-              [nk, pk]
+            [rF, [JF, WF],
+              [CF, QF]
             ],
             [/droid [\d\.]+; (fp\du?)(?: b|\))/i],
-            [jk, [ek, "Fairphone"],
-              [nk, lk]
+            [rF, [JF, "Fairphone"],
+              [CF, vF]
             ],
             [/(u304aa)/i],
-            [jk, [ek, "AT&T"],
-              [nk, lk]
+            [rF, [JF, "AT&T"],
+              [CF, vF]
             ],
             [/\bsie-(\w*)/i],
-            [jk, [ek, "Siemens"],
-              [nk, lk]
+            [rF, [JF, "Siemens"],
+              [CF, vF]
             ],
             [/\b(rct\w+) b/i],
-            [jk, [ek, "RCA"],
-              [nk, pk]
+            [rF, [JF, "RCA"],
+              [CF, QF]
             ],
             [/\b(venue[\d ]{2,7}) b/i],
-            [jk, [ek, "Dell"],
-              [nk, pk]
+            [rF, [JF, "Dell"],
+              [CF, QF]
             ],
             [/\b(q(?:mv|ta)\w+) b/i],
-            [jk, [ek, "Verizon"],
-              [nk, pk]
+            [rF, [JF, "Verizon"],
+              [CF, QF]
             ],
             [/\b(?:barnes[& ]+noble |bn[rt])([\w\+ ]*) b/i],
-            [jk, [ek, "Barnes & Noble"],
-              [nk, pk]
+            [rF, [JF, "Barnes & Noble"],
+              [CF, QF]
             ],
             [/\b(tm\d{3}\w+) b/i],
-            [jk, [ek, "NuVision"],
-              [nk, pk]
+            [rF, [JF, "NuVision"],
+              [CF, QF]
             ],
             [/\b(k88) b/i],
-            [jk, [ek, "ZTE"],
-              [nk, pk]
+            [rF, [JF, "ZTE"],
+              [CF, QF]
             ],
             [/\b(nx\d{3}j) b/i],
-            [jk, [ek, "ZTE"],
-              [nk, lk]
+            [rF, [JF, "ZTE"],
+              [CF, vF]
             ],
             [/\b(gen\d{3}) b.+49h/i],
-            [jk, [ek, "Swiss"],
-              [nk, lk]
+            [rF, [JF, "Swiss"],
+              [CF, vF]
             ],
             [/\b(zur\d{3}) b/i],
-            [jk, [ek, "Swiss"],
-              [nk, pk]
+            [rF, [JF, "Swiss"],
+              [CF, QF]
             ],
             [/\b((zeki)?tb.*\b) b/i],
-            [jk, [ek, "Zeki"],
-              [nk, pk]
+            [rF, [JF, "Zeki"],
+              [CF, QF]
             ],
             [/\b([yr]\d{2}) b/i, /\b(dragon[- ]+touch |dt)(\w{5}) b/i],
             [
-              [ek, "Dragon Touch"], jk, [nk, pk]
+              [JF, "Dragon Touch"], rF, [CF, QF]
             ],
             [/\b(ns-?\w{0,9}) b/i],
-            [jk, [ek, "Insignia"],
-              [nk, pk]
+            [rF, [JF, "Insignia"],
+              [CF, QF]
             ],
             [/\b((nxa|next)-?\w{0,9}) b/i],
-            [jk, [ek, "NextBook"],
-              [nk, pk]
+            [rF, [JF, "NextBook"],
+              [CF, QF]
             ],
             [/\b(xtreme\_)?(v(1[045]|2[015]|[3469]0|7[05])) b/i],
             [
-              [ek, "Voice"], jk, [nk, lk]
+              [JF, "Voice"], rF, [CF, vF]
             ],
             [/\b(lvtel\-)?(v1[12]) b/i],
             [
-              [ek, "LvTel"], jk, [nk, lk]
+              [JF, "LvTel"], rF, [CF, vF]
             ],
             [/\b(ph-1) /i],
-            [jk, [ek, "Essential"],
-              [nk, lk]
+            [rF, [JF, "Essential"],
+              [CF, vF]
             ],
             [/\b(v(100md|700na|7011|917g).*\b) b/i],
-            [jk, [ek, "Envizen"],
-              [nk, pk]
+            [rF, [JF, "Envizen"],
+              [CF, QF]
             ],
             [/\b(trio[-\w\. ]+) b/i],
-            [jk, [ek, "MachSpeed"],
-              [nk, pk]
+            [rF, [JF, "MachSpeed"],
+              [CF, QF]
             ],
             [/\btu_(1491) b/i],
-            [jk, [ek, "Rotor"],
-              [nk, pk]
+            [rF, [JF, "Rotor"],
+              [CF, QF]
             ],
             [/((?:tegranote|shield t(?!.+d tv))[\w- ]*?)(?: b|\))/i],
-            [jk, [ek, Ok],
-              [nk, pk]
+            [rF, [JF, cF],
+              [CF, QF]
             ],
             [/(sprint) (\w+)/i],
-            [ek, jk, [nk, lk]],
+            [JF, rF, [CF, vF]],
             [/(kin\.[onetw]{3})/i],
             [
-              [jk, /\./g, " "],
-              [ek, Ek],
-              [nk, lk]
+              [rF, /\./g, " "],
+              [JF, WF],
+              [CF, vF]
             ],
             [/droid.+; (cc6666?|et5[16]|mc[239][23]x?|vc8[03]x?)\)/i],
-            [jk, [ek, zk],
-              [nk, pk]
+            [rF, [JF, lF],
+              [CF, QF]
             ],
             [/droid.+; (ec30|ps20|tc[2-8]\d[kx])\)/i],
-            [jk, [ek, zk],
-              [nk, lk]
+            [rF, [JF, lF],
+              [CF, vF]
             ],
             [/smart-tv.+(samsung)/i],
-            [ek, [nk, qk]],
+            [JF, [CF, MF]],
             [/hbbtv.+maple;(\d+)/i],
             [
-              [jk, /^/, "SmartTV"],
-              [ek, Bk],
-              [nk, qk]
+              [rF, /^/, "SmartTV"],
+              [JF, BF],
+              [CF, MF]
             ],
             [/(nux; netcast.+smarttv|lg (netcast\.tv-201\d|android tv))/i],
             [
-              [ek, wk],
-              [nk, qk]
+              [JF, DF],
+              [CF, MF]
             ],
             [/(apple) ?tv/i],
-            [ek, [jk, Lk + " TV"],
-              [nk, qk]
+            [JF, [rF, qF + " TV"],
+              [CF, MF]
             ],
             [/crkey/i],
             [
-              [jk, vk + "cast"],
-              [ek, uk],
-              [nk, qk]
+              [rF, XF + "cast"],
+              [JF, PF],
+              [CF, MF]
             ],
             [/droid.+aft(\w+)( bui|\))/i],
-            [jk, [ek, Pk],
-              [nk, qk]
+            [rF, [JF, RF],
+              [CF, MF]
             ],
             [/(shield \w+ tv)/i],
-            [jk, [ek, Ok],
-              [nk, qk]
+            [rF, [JF, cF],
+              [CF, MF]
             ],
             [/\(dtv[\);].+(aquos)/i, /(aquos-tv[\w ]+)\)/i],
-            [jk, [ek, Nk],
-              [nk, qk]
+            [rF, [JF, oF],
+              [CF, MF]
             ],
             [/(bravia[\w ]+)( bui|\))/i],
-            [jk, [ek, Wk],
-              [nk, qk]
+            [rF, [JF, sF],
+              [CF, MF]
             ],
             [/(mi(tv|box)-?\w+) bui/i],
-            [jk, [ek, Vk],
-              [nk, qk]
+            [rF, [JF, SF],
+              [CF, MF]
             ],
             [/Hbbtv.*(technisat) (.*);/i],
-            [ek, jk, [nk, qk]],
+            [JF, rF, [CF, MF]],
             [/\b(roku)[\dx]*[\)\/]((?:dvp-)?[\d\.]*)/i, /hbbtv\/\d+\.\d+\.\d+ +\([\w\+ ]*; *([\w\d][^;]*);([^;]*)/i],
             [
-              [ek, mm],
-              [jk, mm],
-              [nk, qk]
+              [JF, FL],
+              [rF, FL],
+              [CF, MF]
             ],
             [/droid.+; ([\w- ]+) (?:android tv|smart[- ]?tv)/i],
-            [jk, [nk, qk]],
+            [rF, [CF, MF]],
             [/\b(android tv|smart[- ]?tv|opera tv|tv; rv:)\b/i],
             [
-              [nk, qk]
+              [CF, MF]
             ],
             [/(ouya)/i, /(nintendo) ([wids3utch]+)/i],
-            [ek, jk, [nk, gk]],
+            [JF, rF, [CF, bF]],
             [/droid.+; (shield)( bui|\))/i],
-            [jk, [ek, Ok],
-              [nk, gk]
+            [rF, [JF, cF],
+              [CF, bF]
             ],
             [/(playstation \w+)/i],
-            [jk, [ek, Wk],
-              [nk, gk]
+            [rF, [JF, sF],
+              [CF, bF]
             ],
             [/\b(xbox(?: one)?(?!; xbox))[\); ]/i],
-            [jk, [ek, Ek],
-              [nk, gk]
+            [rF, [JF, WF],
+              [CF, bF]
             ],
             [/\b(sm-[lr]\d\d[0156][fnuw]?s?|gear live)\b/i],
-            [jk, [ek, Bk],
-              [nk, Ck]
+            [rF, [JF, BF],
+              [CF, wF]
             ],
             [/((pebble))app/i, /(asus|google|lg|oppo) ((pixel |zen)?watch[\w ]*)( bui|\))/i],
-            [ek, jk, [nk, Ck]],
+            [JF, rF, [CF, wF]],
             [/(ow(?:19|20)?we?[1-3]{1,3})/i],
-            [jk, [ek, tk],
-              [nk, Ck]
+            [rF, [JF, zF],
+              [CF, wF]
             ],
             [/(watch)(?: ?os[,\/]|\d,\d\/)[\d\.]+/i],
-            [jk, [ek, Lk],
-              [nk, Ck]
+            [rF, [JF, qF],
+              [CF, wF]
             ],
             [/(opwwe\d{3})/i],
-            [jk, [ek, Kk],
-              [nk, Ck]
+            [rF, [JF, mF],
+              [CF, wF]
             ],
             [/(moto 360)/i],
-            [jk, [ek, Yk],
-              [nk, Ck]
+            [rF, [JF, KF],
+              [CF, wF]
             ],
             [/(smartwatch 3)/i],
-            [jk, [ek, Wk],
-              [nk, Ck]
+            [rF, [JF, sF],
+              [CF, wF]
             ],
             [/(g watch r)/i],
-            [jk, [ek, wk],
-              [nk, Ck]
+            [rF, [JF, DF],
+              [CF, wF]
             ],
             [/droid.+; (wt63?0{2,3})\)/i],
-            [jk, [ek, zk],
-              [nk, Ck]
+            [rF, [JF, lF],
+              [CF, wF]
             ],
             [/droid.+; (glass) \d/i],
-            [jk, [ek, uk],
-              [nk, Ck]
+            [rF, [JF, PF],
+              [CF, wF]
             ],
             [/(pico) (4|neo3(?: link|pro)?)/i],
-            [ek, jk, [nk, Ck]],
+            [JF, rF, [CF, wF]],
             [/; (quest( \d| pro)?)/i],
-            [jk, [ek, Ak],
-              [nk, Ck]
+            [rF, [JF, OF],
+              [CF, wF]
             ],
             [/(tesla)(?: qtcarbrowser|\/[-\w\.]+)/i],
-            [ek, [nk, Rk]],
+            [JF, [CF, aF]],
             [/(aeobc)\b/i],
-            [jk, [ek, Pk],
-              [nk, Rk]
+            [rF, [JF, RF],
+              [CF, aF]
             ],
             [/(homepod).+mac os/i],
-            [jk, [ek, Lk],
-              [nk, Rk]
+            [rF, [JF, qF],
+              [CF, aF]
             ],
             [/windows iot/i],
             [
-              [nk, Rk]
+              [CF, aF]
             ],
             [/droid .+?; ([^;]+?)(?: bui|; wv\)|\) applew).+? mobile safari/i],
-            [jk, [nk, lk]],
+            [rF, [CF, vF]],
             [/droid .+?; ([^;]+?)(?: bui|\) applew).+?(?! mobile) safari/i],
-            [jk, [nk, pk]],
+            [rF, [CF, QF]],
             [/\b((tablet|tab)[;\/]|focus\/\d(?!.+mobile))/i],
             [
-              [nk, pk]
+              [CF, QF]
             ],
             [/(phone|mobile(?:[;\/]| [ \w\/\.]*safari)|pda(?=.+windows ce))/i],
             [
-              [nk, lk]
+              [CF, vF]
             ],
             [/droid .+?; ([\w\. -]+)( bui|\))/i],
-            [jk, [ek, "Generic"]]
+            [rF, [JF, "Generic"]]
           ],
           engine: [
             [/windows.+ edge\/([\w\.]+)/i],
-            [Xk, [Mk, "EdgeHTML"]],
+            [GF, [AF, "EdgeHTML"]],
             [/(arkweb)\/([\w\.]+)/i],
-            [Mk, Xk],
+            [AF, GF],
             [/webkit\/537\.36.+chrome\/(?!27)([\w\.]+)/i],
-            [Xk, [Mk, "Blink"]],
+            [GF, [AF, "Blink"]],
             [/(presto)\/([\w\.]+)/i, /(webkit|trident|netfront|netsurf|amaya|lynx|w3m|goanna|servo)\/([\w\.]+)/i, /ekioh(flow)\/([\w\.]+)/i, /(khtml|tasman|links)[\/ ]\(?([\w\.]+)/i, /(icab)[\/ ]([23]\.[\d\.]+)/i, /\b(libweb)/i],
-            [Mk, Xk],
+            [AF, GF],
             [/ladybird\//i],
             [
-              [Mk, "LibWeb"]
+              [AF, "LibWeb"]
             ],
             [/rv\:([\w\.]{1,9})\b.+(gecko)/i],
-            [Xk, Mk]
+            [GF, AF]
           ],
           os: [
             [/microsoft (windows) (vista|xp)/i],
-            [Mk, Xk],
+            [AF, GF],
             [/(windows (?:phone(?: os)?|mobile|iot))[\/ ]?([\d\.\w ]*)/i],
-            [Mk, [Xk, Qm, hm]],
+            [AF, [GF, yL, EL]],
             [/windows nt 6\.2; (arm)/i, /windows[\/ ]([ntce\d\. ]+\w)(?!.+xbox)/i, /(?:win(?=3|9|n)|win 9x )([nt\d\.]+)/i],
             [
-              [Xk, Qm, hm],
-              [Mk, "Windows"]
+              [GF, yL, EL],
+              [AF, "Windows"]
             ],
             [/[adehimnop]{4,7}\b(?:.*os ([\w]+) like mac|; opera)/i, /(?:ios;fbsv\/|iphone.+ios[\/ ])([\d\.]+)/i, /cfnetwork\/.+darwin/i],
             [
-              [Xk, /_/g, "."],
-              [Mk, "iOS"]
+              [GF, /_/g, "."],
+              [AF, "iOS"]
             ],
             [/(mac os x) ?([\w\. ]*)/i, /(macintosh|mac_powerpc\b)(?!.+haiku)/i],
             [
-              [Mk, Fk],
-              [Xk, /_/g, "."]
+              [AF, YF],
+              [GF, /_/g, "."]
             ],
             [/droid ([\w\.]+)\b.+(android[- ]x86|harmonyos)/i],
-            [Xk, Mk],
+            [GF, AF],
             [/(ubuntu) ([\w\.]+) like android/i],
             [
-              [Mk, /(.+)/, "$1 Touch"], Xk
+              [AF, /(.+)/, "$1 Touch"], GF
             ],
             [/(android|bada|blackberry|kaios|maemo|meego|openharmony|qnx|rim tablet os|sailfish|series40|symbian|tizen|webos)\w*[-\/; ]?([\d\.]*)/i],
-            [Mk, Xk],
+            [AF, GF],
             [/\(bb(10);/i],
-            [Xk, [Mk, Ik]],
+            [GF, [AF, fF]],
             [/(?:symbian ?os|symbos|s60(?=;)|series ?60)[-\/ ]?([\w\.]*)/i],
-            [Xk, [Mk, "Symbian"]],
+            [GF, [AF, "Symbian"]],
             [/mozilla\/[\d\.]+ \((?:mobile|tablet|tv|mobile; [\w ]+); rv:.+ gecko\/([\w\.]+)/i],
-            [Xk, [Mk, Sk + " OS"]],
+            [GF, [AF, kF + " OS"]],
             [/web0s;.+rt(tv)/i, /\b(?:hp)?wos(?:browser)?\/([\w\.]+)/i],
-            [Xk, [Mk, "webOS"]],
+            [GF, [AF, "webOS"]],
             [/watch(?: ?os[,\/]|\d,\d\/)([\d\.]+)/i],
-            [Xk, [Mk, "watchOS"]],
+            [GF, [AF, "watchOS"]],
             [/crkey\/([\d\.]+)/i],
-            [Xk, [Mk, vk + "cast"]],
+            [GF, [AF, XF + "cast"]],
             [/(cros) [\w]+(?:\)| ([\w\.]+)\b)/i],
             [
-              [Mk, yk], Xk
+              [AF, jF], GF
             ],
             [/panasonic;(viera)/i, /(netrange)mmh/i, /(nettv)\/(\d+\.[\w\.]+)/i, /(nintendo|playstation) ([wids345portablevuch]+)/i, /(xbox); +xbox ([^\);]+)/i, /\b(joli|palm)\b ?(?:os)?\/?([\w\.]*)/i, /(mint)[\/\(\) ]?(\w*)/i, /(mageia|vectorlinux)[; ]/i, /([kxln]?ubuntu|debian|suse|opensuse|gentoo|arch(?= linux)|slackware|fedora|mandriva|centos|pclinuxos|red ?hat|zenwalk|linpus|raspbian|plan 9|minix|risc os|contiki|deepin|manjaro|elementary os|sabayon|linspire)(?: gnu\/linux)?(?: enterprise)?(?:[- ]linux)?(?:-gnu)?[-\/ ]?(?!chrom|package)([-\w\.]*)/i, /(hurd|linux)(?: arm\w*| x86\w*| ?)([\w\.]*)/i, /(gnu) ?([\w\.]*)/i, /\b([-frentopcghs]{0,5}bsd|dragonfly)[\/ ]?(?!amd|[ix346]{1,2}86)([\w\.]*)/i, /(haiku) (\w+)/i],
-            [Mk, Xk],
+            [AF, GF],
             [/(sunos) ?([\w\.\d]*)/i],
             [
-              [Mk, "Solaris"], Xk
+              [AF, "Solaris"], GF
             ],
             [/((?:open)?solaris)[-\/ ]?([\w\.]*)/i, /(aix) ((\d)(?=\.|\)| )[\w\.])*/i, /\b(beos|os\/2|amigaos|morphos|openvms|fuchsia|hp-ux|serenityos)/i, /(unix) ?([\w\.]*)/i],
-            [Mk, Xk]
+            [AF, GF]
           ]
         },
-        xm = function(kk, mk) {
-          if (typeof kk === Jk && (mk = kk, kk = ck), !(this instanceof xm)) return new xm(kk, mk).getResult();
-          var Gk = typeof hk !== Hk && hk.navigator ? hk.navigator : ck,
-            Qk = kk || (Gk && Gk.userAgent ? Gk.userAgent : ""),
-            gk = Gk && Gk.userAgentData ? Gk.userAgentData : ck,
-            qk = mk ? function(kk, mk) {
-              var Gk = {};
-              for (var Qk in kk) mk[Qk] && mk[Qk].length % 2 === 0 ? Gk[Qk] = mk[Qk].concat(kk[Qk]) : Gk[Qk] = kk[Qk];
-              return Gk
-            }(cm, mk) : cm,
-            Ck = Gk && Gk.userAgent == Qk;
+        UL = function(FF, LF) {
+          if (typeof FF === uF && (LF = FF, FF = UF), !(this instanceof UL)) return new UL(FF, LF).getResult();
+          var yF = typeof VF !== pF && VF.navigator ? VF.navigator : UF,
+            EF = FF || (yF && yF.userAgent ? yF.userAgent : ""),
+            bF = yF && yF.userAgentData ? yF.userAgentData : UF,
+            MF = LF ? function(FF, LF) {
+              var yF = {};
+              for (var EF in FF) LF[EF] && LF[EF].length % 2 === 0 ? yF[EF] = LF[EF].concat(FF[EF]) : yF[EF] = FF[EF];
+              return yF
+            }(VL, LF) : VL,
+            wF = yF && yF.userAgent == EF;
           return this.getBrowser = function() {
-            var kk, mk = {};
-            return mk[Mk] = ck, mk[Xk] = ck, Gm.call(mk, Qk, qk.browser), mk[Zk] = typeof(kk = mk[Xk]) === dk ? kk.replace(/[^\d\.]/g, "").split(".")[0] : ck, Ck && Gk && Gk.brave && typeof Gk.brave.isBrave == xk && (mk[Mk] = "Brave"), mk
+            var FF, LF = {};
+            return LF[AF] = UF, LF[GF] = UF, LL.call(LF, EF, MF.browser), LF[NF] = typeof(FF = LF[GF]) === HF ? FF.replace(/[^\d\.]/g, "").split(".")[0] : UF, wF && yF && yF.brave && typeof yF.brave.isBrave == ZF && (LF[AF] = "Brave"), LF
           }, this.getCPU = function() {
-            var kk = {};
-            return kk[Uk] = ck, Gm.call(kk, Qk, qk.cpu), kk
+            var FF = {};
+            return FF[eF] = UF, LL.call(FF, EF, MF.cpu), FF
           }, this.getDevice = function() {
-            var kk = {};
-            return kk[ek] = ck, kk[jk] = ck, kk[nk] = ck, Gm.call(kk, Qk, qk.device), Ck && !kk[nk] && gk && gk.mobile && (kk[nk] = lk), Ck && "Macintosh" == kk[jk] && Gk && typeof Gk.standalone !== Hk && Gk.maxTouchPoints && Gk.maxTouchPoints > 2 && (kk[jk] = "iPad", kk[nk] = pk), kk
-          }, this.rU = function() {
-            var kk = {};
-            return kk[Mk] = ck, kk[Xk] = ck, Gm.call(kk, Qk, qk.engine), kk
+            var FF = {};
+            return FF[JF] = UF, FF[rF] = UF, FF[CF] = UF, LL.call(FF, EF, MF.device), wF && !FF[CF] && bF && bF.mobile && (FF[CF] = vF), wF && "Macintosh" == FF[rF] && yF && typeof yF.standalone !== pF && yF.maxTouchPoints && yF.maxTouchPoints > 2 && (FF[rF] = "iPad", FF[CF] = QF), FF
+          }, this.pG = function() {
+            var FF = {};
+            return FF[AF] = UF, FF[GF] = UF, LL.call(FF, EF, MF.engine), FF
           }, this.getOS = function() {
-            var kk = {};
-            return kk[Mk] = ck, kk[Xk] = ck, Gm.call(kk, Qk, qk.os), Ck && !kk[Mk] && gk && gk.platform && "Unknown" != gk.platform && (kk[Mk] = gk.platform.replace(/chrome os/i, yk).replace(/macos/i, Fk)), kk
+            var FF = {};
+            return FF[AF] = UF, FF[GF] = UF, LL.call(FF, EF, MF.os), wF && !FF[AF] && bF && bF.platform && "Unknown" != bF.platform && (FF[AF] = bF.platform.replace(/chrome os/i, jF).replace(/macos/i, YF)), FF
           }, this.getResult = function() {
             return {
               ua: this.getUA(),
               browser: this.getBrowser(),
-              engine: this.rU(),
+              engine: this.pG(),
               os: this.getOS(),
               device: this.getDevice(),
               cpu: this.getCPU()
             }
           }, this.getUA = function() {
-            return Qk
-          }, this.setUA = function(kk) {
-            return Qk = typeof kk === dk && kk.length > 500 ? mm(kk, 500) : kk, this
-          }, this.setUA(Qk), this
+            return EF
+          }, this.setUA = function(FF) {
+            return EF = typeof FF === HF && FF.length > 500 ? FL(FF, 500) : FF, this
+          }, this.setUA(EF), this
         };
-      xm.VERSION = "1.0.41", xm.BROWSER = rk([Mk, Xk, Zk]), xm.CPU = rk([Uk]), xm.DEVICE = rk([jk, ek, nk, gk, lk, qk, pk, Ck, Rk]), xm.ENGINE = xm.OS = rk([Mk, Xk]), typeof mk !== Hk ? (kk.exports && (mk = kk.exports = xm), mk.UAParser = xm) : Gk.amdO ? (Qk = function() {
-        return xm
-      }.call(mk, Gk, mk, kk)) === ck || (kk.exports = Qk) : typeof hk !== Hk && (hk.UAParser = xm);
-      var Hm = typeof hk !== Hk && (hk.jQuery || hk.Zepto);
-      if (Hm && !Hm.ua) {
-        var Jm = new xm;
-        Hm.ua = Jm.getResult(), Hm.ua.get = function() {
-          return Jm.getUA()
-        }, Hm.ua.set = function(kk) {
-          Jm.setUA(kk);
-          var mk = Jm.getResult();
-          for (var Gk in mk) Hm.ua[Gk] = mk[Gk]
+      UL.VERSION = "1.0.41", UL.BROWSER = TF([AF, GF, NF]), UL.CPU = TF([eF]), UL.DEVICE = TF([rF, JF, CF, bF, vF, MF, QF, wF, aF]), UL.ENGINE = UL.OS = TF([AF, GF]), typeof LF !== pF ? (FF.exports && (LF = FF.exports = UL), LF.UAParser = UL) : yF.amdO ? (EF = function() {
+        return UL
+      }.call(LF, yF, LF, FF)) === UF || (FF.exports = EF) : typeof VF !== pF && (VF.UAParser = UL);
+      var ZL = typeof VF !== pF && (VF.jQuery || VF.Zepto);
+      if (ZL && !ZL.ua) {
+        var pL = new UL;
+        ZL.ua = pL.getResult(), ZL.ua.get = function() {
+          return pL.getUA()
+        }, ZL.ua.set = function(FF) {
+          pL.setUA(FF);
+          var LF = pL.getResult();
+          for (var yF in LF) ZL.ua[yF] = LF[yF]
         }
       }
     }("object" === typeof window ? window : this)
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

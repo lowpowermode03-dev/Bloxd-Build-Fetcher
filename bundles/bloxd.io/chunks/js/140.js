@@ -1,102 +1,102 @@
 export const id = 140;
 export const ids = [140];
 export const modules = {
-  7884: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => lk,
-      e: () => ek,
-      h: () => Xk,
-      j: () => Zk,
-      k: () => gk,
-      n: () => nk,
-      o: () => Uk,
-      r: () => jk,
-      v: () => Mk
+  7869: (FF, LF, yF) => {
+    yF.d(LF, {
+      A: () => rF,
+      B: () => AF,
+      e: () => vF,
+      g: () => JF,
+      k: () => GF,
+      o: () => NF,
+      r: () => bF,
+      u: () => CF,
+      x: () => eF
     });
-    var Qk = Gk(68),
-      hk = Gk(7888),
-      ck = Gk(1958),
-      xk = Gk(4786),
-      Hk = Gk(1355);
-    const Jk = {
+    var EF = yF(70),
+      VF = yF(7875),
+      UF = yF(1984),
+      ZF = yF(4756),
+      pF = yF(1374);
+    const uF = {
         kind: "loading"
       },
-      dk = "own";
-    const Zk = new class {
+      HF = "own";
+    const NF = new class {
       constructor() {
         this.states = new Map, this.listeners = new Set, this.fetching = new Set, this.generations = new Map, this.userContext = null
       }
       getState() {
         return this.states
       }
-      subscribe(kk) {
-        return this.listeners.add(kk), () => {
-          this.listeners.delete(kk)
+      subscribe(FF) {
+        return this.listeners.add(FF), () => {
+          this.listeners.delete(FF)
         }
       }
-      load(kk, mk, Gk) {
-        kk !== this.userContext && (this.userContext = kk, this.states = new Map, this.fetching.clear(), this.generations.clear());
-        const Qk = this.states.get(mk);
-        if (this.fetching.has(mk) || "loaded" === (null === Qk || void 0 === Qk ? void 0 : Qk.kind) && !Gk) return;
-        this.fetching.add(mk), "loaded" !== (null === Qk || void 0 === Qk ? void 0 : Qk.kind) && this.set(mk, Jk);
-        const hk = mk === dk ? {} : {
-            dbId: mk
+      load(FF, LF, yF) {
+        FF !== this.userContext && (this.userContext = FF, this.states = new Map, this.fetching.clear(), this.generations.clear());
+        const EF = this.states.get(LF);
+        if (this.fetching.has(LF) || "loaded" === (null === EF || void 0 === EF ? void 0 : EF.kind) && !yF) return;
+        this.fetching.add(LF), "loaded" !== (null === EF || void 0 === EF ? void 0 : EF.kind) && this.set(LF, uF);
+        const VF = LF === HF ? {} : {
+            dbId: LF
           },
-          xk = this.generations.get(mk),
-          Hk = Gk => {
-            var Qk;
-            kk === this.userContext && (this.fetching.delete(mk), xk === this.generations.get(mk) && ("loaded" !== Gk.kind && "loaded" === (null === (Qk = this.states.get(mk)) || void 0 === Qk ? void 0 : Qk.kind) || this.set(mk, Gk)))
+          ZF = this.generations.get(LF),
+          pF = yF => {
+            var EF;
+            FF === this.userContext && (this.fetching.delete(LF), ZF === this.generations.get(LF) && ("loaded" !== yF.kind && "loaded" === (null === (EF = this.states.get(LF)) || void 0 === EF ? void 0 : EF.kind) || this.set(LF, yF)))
           };
-        ck.b.makeSocialApiRequest("/social/creator-monetisation/status", kk, hk, {
+        UF.b.makeSocialApiRequest("/social/creator-monetisation/status", FF, VF, {
           retries: 2
-        }).then((kk => {
-          Hk("ok" === kk.outcome ? {
+        }).then((FF => {
+          pF("ok" === FF.outcome ? {
             kind: "loaded",
-            status: kk.status
+            status: FF.status
           } : {
             kind: "error"
           })
-        })).catch((kk => {
-          console.error("Failed to load creator monetisation status", kk), Hk({
+        })).catch((FF => {
+          console.error("Failed to load creator monetisation status", FF), pF({
             kind: "error"
           })
         }))
       }
-      answered(kk, mk) {
-        kk === this.userContext && (this.setAnswer(mk.dbId, mk), this.setAnswer(dk, mk))
+      answered(FF, LF) {
+        FF === this.userContext && (this.setAnswer(LF.dbId, LF), this.setAnswer(HF, LF))
       }
-      setAnswer(kk, mk) {
-        var Gk;
-        this.generations.set(kk, (null !== (Gk = this.generations.get(kk)) && void 0 !== Gk ? Gk : 0) + 1), this.set(kk, {
+      setAnswer(FF, LF) {
+        var yF;
+        this.generations.set(FF, (null !== (yF = this.generations.get(FF)) && void 0 !== yF ? yF : 0) + 1), this.set(FF, {
           kind: "loaded",
-          status: mk
+          status: LF
         })
       }
-      set(kk, mk) {
-        this.states = new Map(this.states).set(kk, mk);
-        for (const Gk of this.listeners) Gk()
+      set(FF, LF) {
+        this.states = new Map(this.states).set(FF, LF);
+        for (const yF of this.listeners) yF()
       }
     };
 
-    function jk(kk) {
-      var mk;
+    function rF(FF) {
+      var LF;
       let {
-        refresh: Gk = !1
+        refresh: yF = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
       const {
-        userContext: hk,
-        isUserContextUpdating: ck
-      } = (0, Hk.b)(), jk = null !== kk && void 0 !== kk ? kk : dk, Mk = (0, xk.e)(Zk);
-      return (0, Qk.useEffect)((() => {
-        ck || Zk.load(hk, jk, Gk)
-      }), [hk, ck, jk, Gk]), null !== (mk = Mk.get(jk)) && void 0 !== mk ? mk : Jk
+        userContext: VF,
+        isUserContextUpdating: UF
+      } = (0, pF.e)(), rF = null !== FF && void 0 !== FF ? FF : HF, AF = (0, ZF.e)(NF);
+      return (0, EF.useEffect)((() => {
+        UF || NF.load(VF, rF, yF)
+      }), [VF, UF, rF, yF]), null !== (LF = AF.get(rF)) && void 0 !== LF ? LF : uF
     }
 
-    function Mk(kk, mk) {
-      const Gk = jk();
-      return mk || !kk ? mk : "loaded" === Gk.kind ? null !== Gk.status.tab : null
+    function AF(FF, LF) {
+      const yF = rF();
+      return LF || !FF ? LF : "loaded" === yF.kind ? null !== yF.status.tab : null
     }
-    const nk = hk.e ? {
+    const CF = VF.d ? {
       icon: "file-lines",
       labelKey: "creatorMonetise:accept",
       lineKey: "creatorMonetise:acceptLine"
@@ -105,139 +105,139 @@ export const modules = {
       labelKey: "creatorMonetise:enableButton",
       lineKey: "creatorMonetise:enableLine"
     };
-    const ek = new class {
+    const JF = new class {
         constructor() {
           this.prefetched = null
         }
-        prefetch(kk) {
-          const mk = {
-            userContext: kk,
-            response: this.fetch(kk)
+        prefetch(FF) {
+          const LF = {
+            userContext: FF,
+            response: this.fetch(FF)
           };
-          this.prefetched = mk;
-          const Gk = () => {
-            this.prefetched === mk && (this.prefetched = null)
+          this.prefetched = LF;
+          const yF = () => {
+            this.prefetched === LF && (this.prefetched = null)
           };
-          return mk.response.then((kk => {
-            "ok" !== kk.outcome && Gk()
-          }), Gk), Gk
+          return LF.response.then((FF => {
+            "ok" !== FF.outcome && yF()
+          }), yF), yF
         }
-        load(kk) {
-          const mk = this.prefetched;
-          return this.prefetched = null, (null === mk || void 0 === mk ? void 0 : mk.userContext) === kk ? mk.response : this.fetch(kk)
+        load(FF) {
+          const LF = this.prefetched;
+          return this.prefetched = null, (null === LF || void 0 === LF ? void 0 : LF.userContext) === FF ? LF.response : this.fetch(FF)
         }
-        fetch(kk) {
-          const mk = ck.b.makeSocialApiRequest("/social/creator-monetisation/agreement", kk, {}, {
+        fetch(FF) {
+          const LF = UF.b.makeSocialApiRequest("/social/creator-monetisation/agreement", FF, {}, {
             retries: 2
           });
-          return mk.catch((kk => {
-            console.error("Failed to load the creator agreement", kk)
-          })), mk
+          return LF.catch((FF => {
+            console.error("Failed to load the creator agreement", FF)
+          })), LF
         }
       },
-      Xk = ["accountLogin", "creatorRank"];
+      GF = ["accountLogin", "creatorRank"];
 
-    function Uk(kk, mk) {
+    function eF(FF, LF) {
       const {
-        userContext: Gk
-      } = (0, Hk.b)(), ck = null !== kk.agreement ? 0 : Xk.filter((mk => !kk.requirements[mk])).length, xk = mk && 0 === ck;
-      return (0, Qk.useEffect)((() => {
-        if (xk && hk.e) return ek.prefetch(Gk)
-      }), [xk, Gk]), {
-        unmetCount: ck,
-        canAccept: xk
+        userContext: yF
+      } = (0, pF.e)(), UF = null !== FF.agreement ? 0 : GF.filter((LF => !FF.requirements[LF])).length, ZF = LF && 0 === UF;
+      return (0, EF.useEffect)((() => {
+        if (ZF && VF.d) return JF.prefetch(yF)
+      }), [ZF, yF]), {
+        unmetCount: UF,
+        canAccept: ZF
       }
     }
 
-    function gk(kk, mk) {
-      var Gk;
-      return kk("creatorMonetise:creatorTitle", {
-        name: null !== (Gk = mk.name) && void 0 !== Gk ? Gk : mk.dbId
+    function bF(FF, LF) {
+      var yF;
+      return FF("creatorMonetise:creatorTitle", {
+        name: null !== (yF = LF.name) && void 0 !== yF ? yF : LF.dbId
       })
     }
-    async function lk(kk, mk) {
-      return await ck.b.makeSocialApiRequest("/social/creator-monetisation/accept", kk, {
-        agreementVersion: mk
+    async function vF(FF, LF) {
+      return await UF.b.makeSocialApiRequest("/social/creator-monetisation/accept", FF, {
+        agreementVersion: LF
       }, {
         retries: 1
       })
     }
   },
-  7879: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      default: () => Lk
+  7860: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      default: () => qF
     });
-    var Qk = Gk(1991),
-      hk = Gk(68),
-      ck = Gk(1424),
-      xk = Gk(1355),
-      Hk = Gk(1347),
-      Jk = Gk(2863),
-      dk = Gk(1976),
-      Zk = Gk(1922),
-      jk = Gk(1339),
-      Mk = Gk(1298),
-      nk = Gk(1913),
-      ek = Gk(5403),
-      Xk = Gk(2005),
-      Uk = Gk(1807),
-      gk = Gk(1322);
+    var EF = yF(2014),
+      VF = yF(70),
+      UF = yF(1469),
+      ZF = yF(1374),
+      pF = yF(1368),
+      uF = yF(2888),
+      HF = yF(2001),
+      NF = yF(1945),
+      rF = yF(1364),
+      AF = yF(1309),
+      CF = yF(1936),
+      JF = yF(5365),
+      GF = yF(2038),
+      eF = yF(1824),
+      bF = yF(1343);
 
-    function lk(kk) {
+    function vF(FF) {
       let {
-        tab: mk,
-        icon: Gk,
-        active: Qk,
-        rainbow: hk = !1,
-        className: ck,
-        children: xk
-      } = kk;
-      const Hk = (0, dk.useNavigatePreserveSearch)(),
-        Jk = hk ? nk.P : nk.ab;
-      return (0, gk.jsxs)(Jk, {
-        className: ck,
-        active: Qk,
-        href: Xk.u[mk],
+        tab: LF,
+        icon: yF,
+        active: EF,
+        rainbow: VF = !1,
+        className: UF,
+        children: ZF
+      } = FF;
+      const pF = (0, HF.useNavigatePreserveSearch)(),
+        uF = VF ? CF.G : CF.R;
+      return (0, bF.jsxs)(uF, {
+        className: UF,
+        active: EF,
+        href: GF.r[LF],
         onClick: () => {
-          Hk(Xk.u[mk])
+          pF(GF.r[LF])
         },
-        children: [(0, gk.jsx)(Uk.c, {
-          name: Gk
-        }), xk]
+        children: [(0, bF.jsx)(eF.b, {
+          name: yF
+        }), ZF]
       })
     }
-    var pk = Gk(1291),
-      qk = Gk.n(pk),
-      Ck = Gk(7884);
+    var QF = yF(1302),
+      MF = yF.n(QF),
+      wF = yF(7869);
 
-    function Rk(kk) {
-      var mk;
+    function aF(FF) {
+      var LF;
       let {
-        active: Gk,
-        isPortrait: Qk
-      } = kk;
+        active: yF,
+        isPortrait: EF
+      } = FF;
       const {
-        t: hk
-      } = (0, ck.F)(), xk = (0, Ck.r)(), Hk = "loaded" === xk.kind ? xk.status : null, Jk = null !== (mk = null === Hk || void 0 === Hk ? void 0 : Hk.tab) && void 0 !== mk ? mk : null;
-      if (null === Jk && !0 !== (null === Hk || void 0 === Hk ? void 0 : Hk.viewerIsDeveloper)) return null;
-      const dk = "monetiseOnboarding" === Jk;
-      return (0, gk.jsxs)(lk, {
+        t: VF
+      } = (0, UF.H)(), ZF = (0, wF.A)(), pF = "loaded" === ZF.kind ? ZF.status : null, uF = null !== (LF = null === pF || void 0 === pF ? void 0 : pF.tab) && void 0 !== LF ? LF : null;
+      if (null === uF && !0 !== (null === pF || void 0 === pF ? void 0 : pF.viewerIsDeveloper)) return null;
+      const HF = "monetiseOnboarding" === uF;
+      return (0, bF.jsxs)(vF, {
         tab: "monetise",
         icon: "sparkle",
-        active: Gk,
-        rainbow: dk,
-        className: qk()({
-          StudioMonetiseTab: dk
+        active: yF,
+        rainbow: HF,
+        className: MF()({
+          StudioMonetiseTab: HF
         }),
-        children: [dk && (0, gk.jsx)("span", {
-          className: qk()("StudioMonetiseTabLabel", {
-            StudioMonetiseTabLabelShimmer: !Gk
+        children: [HF && (0, bF.jsx)("span", {
+          className: MF()("StudioMonetiseTabLabel", {
+            StudioMonetiseTabLabelShimmer: !yF
           }),
-          children: hk("creatorMonetise:tab")
-        }), !dk && !Qk && hk("creatorMonetise:tab")]
+          children: VF("creatorMonetise:tab")
+        }), !HF && !EF && VF("creatorMonetise:tab")]
       })
     }
-    const Pk = [{
+    const RF = [{
       id: "myGames",
       icon: "joystick",
       title: "studio:myGames"
@@ -251,81 +251,81 @@ export const modules = {
       title: "general:docs"
     }];
 
-    function Lk() {
+    function qF() {
       const {
-        t: kk
-      } = (0, ck.F)(), mk = (0, dk.useNavigatePreserveSearch)(), Gk = (0, Qk.n)(), {
-        isUserContextUpdating: Uk
-      } = (0, xk.b)(), pk = (0, Jk.g)("studio"), qk = (0, Hk.t)(), Ck = (Lk = Gk.pathname).startsWith(Xk.q) ? null : Lk.startsWith(Xk.u.docs) ? "docs" : Lk.startsWith(Xk.u.leaderboard) ? "leaderboard" : Lk.startsWith(Xk.u.monetise) ? "monetise" : "myGames";
-      var Lk;
-      const ik = function(kk) {
-        return kk.startsWith(Xk.q) ? {
+        t: FF
+      } = (0, UF.H)(), LF = (0, HF.useNavigatePreserveSearch)(), yF = (0, EF.l)(), {
+        isUserContextUpdating: eF
+      } = (0, ZF.e)(), QF = (0, uF.d)("studio"), MF = (0, pF.w)(), wF = (qF = yF.pathname).startsWith(GF.q) ? null : qF.startsWith(GF.r.docs) ? "docs" : qF.startsWith(GF.r.leaderboard) ? "leaderboard" : qF.startsWith(GF.r.monetise) ? "monetise" : "myGames";
+      var qF;
+      const gF = function(FF) {
+        return FF.startsWith(GF.q) ? {
           title: "studio:backToStudio",
           icon: "arrow-left",
-          to: Xk.u.myGames
+          to: GF.r.myGames
         } : {
           title: "studio:leaveStudio",
           icon: "left-from-bracket",
           to: "/"
         }
-      }(Gk.pathname);
-      return (0, hk.useEffect)((() => {
-        Mk.f.close({
+      }(yF.pathname);
+      return (0, VF.useEffect)((() => {
+        AF.e.close({
           gameState: "studio"
         })
-      }), []), (0, gk.jsxs)("div", {
+      }), []), (0, bF.jsxs)("div", {
         className: "StudioLayout AnimFadeIn",
-        children: [pk && (0, gk.jsx)("aside", {
+        children: [QF && (0, bF.jsx)("aside", {
           className: "StudioLayoutLeft",
-          children: (0, gk.jsx)(ek.d, {})
-        }), (0, gk.jsxs)("div", {
+          children: (0, bF.jsx)(JF.c, {})
+        }), (0, bF.jsxs)("div", {
           className: "StudioLayoutRight",
-          children: [(0, gk.jsxs)("div", {
+          children: [(0, bF.jsxs)("div", {
             className: "StudioTop",
-            children: [(0, gk.jsx)(jk.e, {
+            children: [(0, bF.jsx)(rF.c, {
               show: !0,
-              socialBarIsDocked: pk
-            }), (0, gk.jsxs)("nav", {
+              socialBarIsDocked: QF
+            }), (0, bF.jsxs)("nav", {
               className: "StudioNav",
-              children: [(0, gk.jsx)(nk.b, {
-                icon: ik.icon,
+              children: [(0, bF.jsx)(CF.c, {
+                icon: gF.icon,
                 onClick: () => {
-                  mk(ik.to)
+                  LF(gF.to)
                 },
-                children: kk(ik.title)
-              }), (0, gk.jsxs)("div", {
+                children: FF(gF.title)
+              }), (0, bF.jsxs)("div", {
                 className: "StudioNavTabs",
-                children: [Pk.map((mk => (0, gk.jsx)(lk, {
-                  tab: mk.id,
-                  icon: mk.icon,
-                  active: Ck === mk.id,
-                  children: !qk && kk(mk.title)
-                }, mk.id))), (0, gk.jsx)(Rk, {
-                  active: "monetise" === Ck,
-                  isPortrait: qk
+                children: [RF.map((LF => (0, bF.jsx)(vF, {
+                  tab: LF.id,
+                  icon: LF.icon,
+                  active: wF === LF.id,
+                  children: !MF && FF(LF.title)
+                }, LF.id))), (0, bF.jsx)(aF, {
+                  active: "monetise" === wF,
+                  isPortrait: MF
                 })]
               })]
             })]
-          }), (0, gk.jsxs)("main", {
+          }), (0, bF.jsxs)("main", {
             className: "StudioBottom",
-            children: [Uk && (0, gk.jsx)("div", {
+            children: [eF && (0, bF.jsx)("div", {
               className: "StudioCentredMessage",
-              children: (0, gk.jsx)(Zk.b, {})
-            }), !Uk && (0, gk.jsx)("div", {
+              children: (0, bF.jsx)(NF.c, {})
+            }), !eF && (0, bF.jsx)("div", {
               className: "StudioContent",
-              children: (0, gk.jsx)(Qk.e, {})
+              children: (0, bF.jsx)(EF.c, {})
             })]
           })]
         })]
       })
     }
   },
-  7888: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Qk
+  7875: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => EF
     });
-    const Qk = !0
+    const EF = !0
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

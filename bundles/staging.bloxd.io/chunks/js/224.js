@@ -1,489 +1,489 @@
 export const id = 224;
 export const ids = [224];
 export const modules = {
-  42350: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Uk,
-      g: () => lk,
-      i: () => nk,
-      j: () => qk,
-      l: () => Mk,
-      o: () => pk,
-      q: () => gk
+  42453: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => eF,
+      f: () => vF,
+      g: () => CF,
+      j: () => MF,
+      n: () => AF,
+      q: () => QF,
+      u: () => bF
     });
-    var Qk = Gk(39111),
-      hk = Gk(4287),
-      ck = Gk(4290),
-      xk = Gk(12767),
-      Hk = Gk(1905),
-      Jk = Gk(6615),
-      dk = Gk(68),
-      Zk = Gk(87),
-      jk = Gk(1322);
+    var EF = yF(39270),
+      VF = yF(4263),
+      UF = yF(4271),
+      ZF = yF(12743),
+      pF = yF(1920),
+      uF = yF(6615),
+      HF = yF(70),
+      NF = yF(87),
+      rF = yF(1343);
 
-    function Mk() {
-      var kk;
-      return (0, Hk.k)(hk.f, (0, hk.D)()), (0, jk.jsx)(jk.Fragment, {
-        children: null === (kk = (0, hk.D)()) || void 0 === kk ? void 0 : kk.content
+    function AF() {
+      var FF;
+      return (0, pF.g)(VF.c, (0, VF.z)()), (0, rF.jsx)(rF.Fragment, {
+        children: null === (FF = (0, VF.z)()) || void 0 === FF ? void 0 : FF.content
       })
     }
 
-    function nk(kk) {
-      var mk;
+    function CF(FF) {
+      var LF;
       let {
-        show: Gk
-      } = kk;
-      (0, Hk.k)(hk.f, (0, hk.D)());
-      const Jk = null === (mk = (0, hk.D)()) || void 0 === mk ? void 0 : mk.menu;
-      return (0, dk.useEffect)((() => {
-        var kk;
-        Gk || (null === Jk || void 0 === Jk || null === (kk = Jk.onClose) || void 0 === kk || kk.call(Jk), (0, ck.p)())
-      }), [Gk, Jk]), (0, dk.useEffect)((() => Gk ? (0, xk.g)(ck.y, ck.e) : void 0), [Gk]), (0, jk.jsx)(Qk.d, {
-        showing: Gk,
+        show: yF
+      } = FF;
+      (0, pF.g)(VF.c, (0, VF.z)());
+      const uF = null === (LF = (0, VF.z)()) || void 0 === LF ? void 0 : LF.menu;
+      return (0, HF.useEffect)((() => {
+        var FF;
+        yF || (null === uF || void 0 === uF || null === (FF = uF.onClose) || void 0 === FF || FF.call(uF), (0, UF.k)())
+      }), [yF, uF]), (0, HF.useEffect)((() => yF ? (0, ZF.e)(UF.r, UF.f) : void 0), [yF]), (0, rF.jsx)(EF.b, {
+        showing: yF,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Jk || void 0 === Jk ? void 0 : Jk.content
+        children: null === uF || void 0 === uF ? void 0 : uF.content
       })
     }
-    const ek = new Map;
+    const JF = new Map;
 
-    function Xk(kk) {
-      let mk = ek.get(kk);
-      return mk || (mk = new Jk.e, ek.set(kk, mk)), mk
+    function GF(FF) {
+      let LF = JF.get(FF);
+      return LF || (LF = new uF.c, JF.set(FF, LF)), LF
     }
 
-    function Uk(kk) {
+    function eF(FF) {
       let {
-        placement: mk = "bottom"
-      } = kk;
-      const Gk = (0, dk.useRef)(null);
-      return (0, dk.useLayoutEffect)((() => Xk(mk).claim(Gk.current)), [mk]), (0, jk.jsx)("div", {
-        ref: Gk,
-        id: `clientGameHud-${mk}`,
+        placement: LF = "bottom"
+      } = FF;
+      const yF = (0, HF.useRef)(null);
+      return (0, HF.useLayoutEffect)((() => GF(LF).claim(yF.current)), [LF]), (0, rF.jsx)("div", {
+        ref: yF,
+        id: `clientGameHud-${LF}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function gk(kk) {
-      return (0, Jk.i)(Xk(kk))
+    function bF(FF) {
+      return (0, uF.e)(GF(FF))
     }
 
-    function lk(kk) {
+    function vF(FF) {
       let {
-        children: mk,
-        placement: Gk = "bottom"
-      } = kk;
-      const Qk = gk(Gk);
-      return Qk ? (0, Zk.createPortal)(mk, Qk) : null
+        children: LF,
+        placement: yF = "bottom"
+      } = FF;
+      const EF = bF(yF);
+      return EF ? (0, NF.createPortal)(LF, EF) : null
     }
-    const pk = new Jk.e;
+    const QF = new uF.c;
 
-    function qk() {
-      const kk = (0, Jk.i)(pk);
-      return (0, jk.jsx)("div", {
+    function MF() {
+      const FF = (0, uF.e)(QF);
+      return (0, rF.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === kk ? void 0 : {
-          "--top-hud-floor": `${kk}px`
+        style: null === FF ? void 0 : {
+          "--top-hud-floor": `${FF}px`
         },
-        children: (0, jk.jsx)(Uk, {
+        children: (0, rF.jsx)(eF, {
           placement: "topCentre"
         })
       })
     }
   },
-  39111: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => ck
+  39270: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => UF
     });
-    var Qk = Gk(6957),
-      hk = Gk(6946);
+    var EF = yF(6991),
+      VF = yF(6981);
 
-    function ck(kk) {
+    function UF(FF) {
       let {
-        children: mk,
-        showing: Gk,
-        globallyUniqueKey: ck,
-        alwaysMountChildren: xk = !1,
-        doGameplayStartStopOnShow: Hk = !0,
-        keepsMovement: Jk = !1
-      } = kk;
-      return (0, hk.e)(!0, Gk, ck, Jk), (0, Qk.b)(Hk, Gk), Gk || xk ? mk : null
+        children: LF,
+        showing: yF,
+        globallyUniqueKey: UF,
+        alwaysMountChildren: ZF = !1,
+        doGameplayStartStopOnShow: pF = !0,
+        keepsMovement: uF = !1
+      } = FF;
+      return (0, VF.c)(!0, yF, UF, uF), (0, EF.e)(pF, yF), yF || ZF ? LF : null
     }
   },
-  13034: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      A: () => Mk,
-      C: () => Xk,
-      E: () => Pk,
-      I: () => Lk,
-      K: () => ik,
-      N: () => Uk,
-      O: () => Sk,
-      S: () => ek,
-      e: () => Rk,
-      f: () => Ck,
-      j: () => nk,
-      l: () => pk,
-      o: () => qk,
-      s: () => Zk,
-      t: () => Jk,
-      v: () => dk,
-      y: () => jk
+  13025: (FF, LF, yF) => {
+    yF.d(LF, {
+      A: () => AF,
+      C: () => GF,
+      G: () => RF,
+      J: () => qF,
+      K: () => gF,
+      L: () => eF,
+      O: () => kF,
+      S: () => JF,
+      d: () => aF,
+      g: () => wF,
+      h: () => CF,
+      j: () => QF,
+      k: () => MF,
+      o: () => NF,
+      s: () => uF,
+      u: () => HF,
+      w: () => rF
     });
-    var Qk = Gk(68),
-      hk = Gk(5009),
-      ck = Gk(4408),
-      xk = Gk(27),
-      Hk = Gk(6603);
-    const Jk = 8,
-      dk = "InGameHeaderContainer",
-      Zk = "TopLeftStack",
-      jk = `.${dk}, .${Zk}`,
-      Mk = "TopRightElements",
-      nk = "--InGameHeaderRowsHeight";
+    var EF = yF(70),
+      VF = yF(4973),
+      UF = yF(4380),
+      ZF = yF(22),
+      pF = yF(6592);
+    const uF = 8,
+      HF = "InGameHeaderContainer",
+      NF = "TopLeftStack",
+      rF = `.${HF}, .${NF}`,
+      AF = "TopRightElements",
+      CF = "--InGameHeaderRowsHeight";
 
-    function ek(kk, mk, Gk) {
-      const Qk = new ResizeObserver((() => {
-        const Qk = `${kk.offsetHeight}px`;
-        mk.style.getPropertyValue(Gk) !== Qk && mk.style.setProperty(Gk, Qk)
+    function JF(FF, LF, yF) {
+      const EF = new ResizeObserver((() => {
+        const EF = `${FF.offsetHeight}px`;
+        LF.style.getPropertyValue(yF) !== EF && LF.style.setProperty(yF, EF)
       }));
-      return Qk.observe(kk), () => {
-        Qk.disconnect(), mk.style.removeProperty(Gk)
+      return EF.observe(FF), () => {
+        EF.disconnect(), LF.style.removeProperty(yF)
       }
     }
-    const Xk = "TopRightAlerts";
+    const GF = "TopRightAlerts";
 
-    function Uk(kk) {
-      const [mk] = (0, hk.d)(), [Gk, ck] = (0, Qk.useState)(!1);
-      return (0, Qk.useLayoutEffect)((() => {
-        if (!kk) return;
-        const mk = document.querySelector(jk),
-          Gk = document.querySelector(`.${Mk}`),
-          Qk = () => {
-            const Qk = kk.getBoundingClientRect(),
-              hk = mk ? mk.getBoundingClientRect().right : 0,
-              xk = Gk ? Gk.getBoundingClientRect().left : window.innerWidth,
-              Hk = Qk.left < hk + Jk,
-              dk = Qk.right > xk - Jk;
-            ck(Hk || dk)
+    function eF(FF) {
+      const [LF] = (0, VF.b)(), [yF, UF] = (0, EF.useState)(!1);
+      return (0, EF.useLayoutEffect)((() => {
+        if (!FF) return;
+        const LF = document.querySelector(rF),
+          yF = document.querySelector(`.${AF}`),
+          EF = () => {
+            const EF = FF.getBoundingClientRect(),
+              VF = LF ? LF.getBoundingClientRect().right : 0,
+              ZF = yF ? yF.getBoundingClientRect().left : window.innerWidth,
+              pF = EF.left < VF + uF,
+              HF = EF.right > ZF - uF;
+            UF(pF || HF)
           };
-        Qk();
-        const hk = new ResizeObserver(Qk);
-        return hk.observe(kk), mk && hk.observe(mk), Gk && hk.observe(Gk), () => {
-          hk.disconnect()
+        EF();
+        const VF = new ResizeObserver(EF);
+        return VF.observe(FF), LF && VF.observe(LF), yF && VF.observe(yF), () => {
+          VF.disconnect()
         }
-      }), [kk, mk]), Gk
+      }), [FF, LF]), yF
     }
-    const gk = `.InGameUi .${dk}, .InGameUi .${Zk}`,
-      lk = [gk, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      pk = `.InGameUi .${Mk}`,
-      qk = `${pk} .${Hk.b}`,
-      Ck = "cornerPushed",
-      Rk = 1e3;
+    const bF = `.InGameUi .${HF}, .InGameUi .${NF}`,
+      vF = [bF, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      QF = `.InGameUi .${AF}`,
+      MF = `${QF} .${pF.b}`,
+      wF = "cornerPushed",
+      aF = 1e3;
 
-    function Pk(kk, mk, Gk) {
-      for (const Qk of Gk) mk.includes(Qk) || kk.observe(Qk);
-      for (const Qk of mk) Gk.includes(Qk) || kk.unobserve(Qk);
-      return Gk
-    }
-
-    function Lk(kk, mk) {
-      return Ik(kk).some((kk => Tk(kk, mk)))
+    function RF(FF, LF, yF) {
+      for (const EF of yF) LF.includes(EF) || FF.observe(EF);
+      for (const EF of LF) yF.includes(EF) || FF.unobserve(EF);
+      return yF
     }
 
-    function ik(kk, mk) {
-      return Ik(kk).some((kk => {
-        var Gk;
-        return kk.getBoundingClientRect().bottom > mk.top && 0 !== (null === (Gk = kk.closest(`.${Hk.i}-exit`)) || void 0 === Gk ? void 0 : Gk.getBoundingClientRect().height) && Tk(kk, mk)
+    function qF(FF, LF) {
+      return fF(FF).some((FF => tF(FF, LF)))
+    }
+
+    function gF(FF, LF) {
+      return fF(FF).some((FF => {
+        var yF;
+        return FF.getBoundingClientRect().bottom > LF.top && 0 !== (null === (yF = FF.closest(`.${pF.g}-exit`)) || void 0 === yF ? void 0 : yF.getBoundingClientRect().height) && tF(FF, LF)
       }))
     }
 
-    function Ik(kk) {
-      return Array.from(kk.querySelectorAll(`:scope > .${Hk.i} .NotificationToast`))
+    function fF(FF) {
+      return Array.from(FF.querySelectorAll(`:scope > .${pF.g} .NotificationToast`))
     }
 
-    function Tk(kk, mk) {
-      const Gk = kk.getBoundingClientRect(),
-        Qk = new DOMMatrixReadOnly(getComputedStyle(kk).transform).m41;
-      return Gk.width > 0 && mk.left < Gk.right - Qk + Jk && mk.right > Gk.left - Qk - Jk
+    function tF(FF, LF) {
+      const yF = FF.getBoundingClientRect(),
+        EF = new DOMMatrixReadOnly(getComputedStyle(FF).transform).m41;
+      return yF.width > 0 && LF.left < yF.right - EF + uF && LF.right > yF.left - EF - uF
     }
-    const vk = {
+    const XF = {
       top: null,
       bottom: null,
       belowToasts: null
     };
 
-    function Sk(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kk,
-        Gk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        hk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [Hk, dk] = (0, Qk.useState)(vk), Zk = (0, Qk.useRef)(null);
-      return (0, Qk.useLayoutEffect)((() => {
-        if (!kk) return;
-        const Qk = new ResizeObserver((() => {
-          ek()
+    function kF(FF) {
+      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FF,
+        yF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        VF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [pF, HF] = (0, EF.useState)(XF), NF = (0, EF.useRef)(null);
+      return (0, EF.useLayoutEffect)((() => {
+        if (!FF) return;
+        const EF = new ResizeObserver((() => {
+          JF()
         }));
-        Qk.observe(kk), mk && mk !== kk && Qk.observe(mk);
-        let Hk = [],
-          jk = null;
+        EF.observe(FF), LF && LF !== FF && EF.observe(LF);
+        let pF = [],
+          rF = null;
 
-        function Mk(kk, mk, Gk) {
-          dk((Qk => Qk.top === kk && Qk.bottom === mk && Qk.belowToasts === Gk ? Qk : {
-            top: kk,
-            bottom: mk,
-            belowToasts: Gk
+        function AF(FF, LF, yF) {
+          HF((EF => EF.top === FF && EF.bottom === LF && EF.belowToasts === yF ? EF : {
+            top: FF,
+            bottom: LF,
+            belowToasts: yF
           }))
         }
 
-        function nk(kk) {
-          var Gk, Qk;
-          const hk = null !== (Gk = null === mk || void 0 === mk || null === (Qk = mk.offsetParent) || void 0 === Qk ? void 0 : Qk.getBoundingClientRect().top) && void 0 !== Gk ? Gk : 0;
-          return Math.ceil(kk + Jk / 2) - Math.round(hk)
+        function CF(FF) {
+          var yF, EF;
+          const VF = null !== (yF = null === LF || void 0 === LF || null === (EF = LF.offsetParent) || void 0 === EF ? void 0 : EF.getBoundingClientRect().top) && void 0 !== yF ? yF : 0;
+          return Math.ceil(FF + uF / 2) - Math.round(VF)
         }
 
-        function ek() {
-          var mk;
-          const ck = kk.getBoundingClientRect(),
-            xk = Math.ceil(ck.bottom),
-            dk = function() {
-              var kk, mk;
-              const Gk = lk.map((kk => document.querySelector(kk))).filter((kk => null !== kk));
-              jk = hk ? document.querySelector(qk) : null;
-              const ck = null === (kk = jk) || void 0 === kk ? void 0 : kk.closest(pk),
-                xk = null === (mk = jk) || void 0 === mk ? void 0 : mk.closest(`.${Xk}`);
-              return Hk = Pk(Qk, Hk, jk && ck && xk ? [...Gk, jk, ck, xk] : Gk), Gk
+        function JF() {
+          var LF;
+          const UF = FF.getBoundingClientRect(),
+            ZF = Math.ceil(UF.bottom),
+            HF = function() {
+              var FF, LF;
+              const yF = vF.map((FF => document.querySelector(FF))).filter((FF => null !== FF));
+              rF = VF ? document.querySelector(MF) : null;
+              const UF = null === (FF = rF) || void 0 === FF ? void 0 : FF.closest(QF),
+                ZF = null === (LF = rF) || void 0 === LF ? void 0 : LF.closest(`.${GF}`);
+              return pF = RF(EF, pF, rF && UF && ZF ? [...yF, rF, UF, ZF] : yF), yF
             }(),
-            Zk = function(kk) {
-              if (!jk) return null;
-              const mk = jk.getBoundingClientRect();
-              return mk.height <= 0 ? null : Lk(jk, kk) ? nk(mk.bottom) : null
-            }(ck),
-            ek = dk.filter((kk => {
-              const mk = kk.getBoundingClientRect();
-              return mk.width > 0 && mk.height > 0 && ck.left < mk.right + Jk && ck.right > mk.left - Jk
+            NF = function(FF) {
+              if (!rF) return null;
+              const LF = rF.getBoundingClientRect();
+              return LF.height <= 0 ? null : qF(rF, FF) ? CF(LF.bottom) : null
+            }(UF),
+            JF = HF.filter((FF => {
+              const LF = FF.getBoundingClientRect();
+              return LF.width > 0 && LF.height > 0 && UF.left < LF.right + uF && UF.right > LF.left - uF
             }));
-          if (0 === ek.length && !Gk) return void Mk(null, xk, Zk);
-          const Uk = dk.find((kk => kk.matches(gk)));
-          Mk(nk(Math.max(null !== (mk = null === Uk || void 0 === Uk ? void 0 : Uk.getBoundingClientRect().bottom) && void 0 !== mk ? mk : 0, ...ek.map((kk => kk.getBoundingClientRect().bottom)))), xk, Zk)
+          if (0 === JF.length && !yF) return void AF(null, ZF, NF);
+          const eF = HF.find((FF => FF.matches(bF)));
+          AF(CF(Math.max(null !== (LF = null === eF || void 0 === eF ? void 0 : eF.getBoundingClientRect().bottom) && void 0 !== LF ? LF : 0, ...JF.map((FF => FF.getBoundingClientRect().bottom)))), ZF, NF)
         }
-        Zk.current = ek;
-        const Uk = setInterval(ek, Rk);
-        ek(), window.addEventListener("resize", ek);
-        const Ck = (0, xk.n)(ck.d, ek);
+        NF.current = JF;
+        const eF = setInterval(JF, aF);
+        JF(), window.addEventListener("resize", JF);
+        const wF = (0, ZF.l)(UF.f, JF);
         return () => {
-          Zk.current = null, Qk.disconnect(), clearInterval(Uk), window.removeEventListener("resize", ek), Ck()
+          NF.current = null, EF.disconnect(), clearInterval(eF), window.removeEventListener("resize", JF), wF()
         }
-      }), [kk, mk, Gk, hk]), (0, Qk.useLayoutEffect)((() => {
-        var kk;
-        null === (kk = Zk.current) || void 0 === kk || kk.call(Zk)
-      }), [Hk.top, Hk.belowToasts]), Hk
+      }), [FF, LF, yF, VF]), (0, EF.useLayoutEffect)((() => {
+        var FF;
+        null === (FF = NF.current) || void 0 === FF || FF.call(NF)
+      }), [pF.top, pF.belowToasts]), pF
     }
   },
-  12767: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => ck,
-      g: () => hk
+  12743: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => UF,
+      e: () => VF
     });
-    let Qk = null;
-    const hk = function(kk) {
-        const mk = {
-          cycle: kk,
+    let EF = null;
+    const VF = function(FF) {
+        const LF = {
+          cycle: FF,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Qk = mk, () => {
-          Qk === mk && (Qk = null)
+        return EF = LF, () => {
+          EF === LF && (EF = null)
         }
       },
-      ck = () => {
-        var kk;
-        return null !== (kk = Qk) && void 0 !== kk && kk.canCycle() ? Qk.cycle : null
+      UF = () => {
+        var FF;
+        return null !== (FF = EF) && void 0 !== FF && FF.canCycle() ? EF.cycle : null
       }
   },
-  65323: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Jk,
-      h: () => xk,
-      j: () => Hk,
-      m: () => dk,
-      n: () => jk,
-      p: () => Mk,
-      r: () => Zk
+  65283: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => uF,
+      f: () => ZF,
+      j: () => pF,
+      l: () => HF,
+      m: () => rF,
+      q: () => AF,
+      r: () => NF
     });
-    const Qk = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      hk = [0, 1, 2, 0, 2, 3],
-      ck = [4, 5];
+    const EF = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      VF = [0, 1, 2, 0, 2, 3],
+      UF = [4, 5];
 
-    function xk(kk, mk, Gk, Qk, hk) {
-      for (let xk = 0; xk < 6; xk++) ck.includes(xk) === hk && nk(kk, mk, Gk, Qk, xk)
+    function ZF(FF, LF, yF, EF, VF) {
+      for (let ZF = 0; ZF < 6; ZF++) UF.includes(ZF) === VF && CF(FF, LF, yF, EF, ZF)
     }
 
-    function Hk(kk, mk, Gk, Qk) {
-      for (let hk = 0; hk < 6; hk++) nk(kk, mk, Gk, Qk, hk)
+    function pF(FF, LF, yF, EF) {
+      for (let VF = 0; VF < 6; VF++) CF(FF, LF, yF, EF, VF)
     }
 
-    function Jk(kk, mk, Gk, Qk, hk) {
-      for (let ck = 0; ck < 3; ck++) {
-        const [xk, Jk] = [(ck + 1) % 3, (ck + 2) % 3];
-        for (const dk of [-1, 1])
-          for (const Zk of [-1, 1]) {
-            const jk = [Gk[0], Gk[1], Gk[2]];
-            jk[xk] += dk * Qk[xk] / 2, jk[Jk] += Zk * Qk[Jk] / 2;
-            const Mk = [hk, hk, hk];
-            Mk[ck] = Qk[ck] + hk, Hk(kk, mk, jk, Mk)
+    function uF(FF, LF, yF, EF, VF) {
+      for (let UF = 0; UF < 3; UF++) {
+        const [ZF, uF] = [(UF + 1) % 3, (UF + 2) % 3];
+        for (const HF of [-1, 1])
+          for (const NF of [-1, 1]) {
+            const rF = [yF[0], yF[1], yF[2]];
+            rF[ZF] += HF * EF[ZF] / 2, rF[uF] += NF * EF[uF] / 2;
+            const AF = [VF, VF, VF];
+            AF[UF] = EF[UF] + VF, pF(FF, LF, rF, AF)
           }
       }
     }
 
-    function dk(kk, mk, Gk, ck, xk) {
-      for (let Hk = 0; Hk < 6; Hk++)
-        for (const Jk of [0, 1]) {
-          const [dk, Zk, jk] = [Jk + 2, Jk + 1, (Jk + 3) % 4], Mk = kk.length / 3;
-          for (const [mk, hk] of [
-              [Jk, Zk],
-              [dk, Zk],
-              [dk, jk],
-              [Jk, jk]
+    function HF(FF, LF, yF, UF, ZF) {
+      for (let pF = 0; pF < 6; pF++)
+        for (const uF of [0, 1]) {
+          const [HF, NF, rF] = [uF + 2, uF + 1, (uF + 3) % 4], AF = FF.length / 3;
+          for (const [LF, VF] of [
+              [uF, NF],
+              [HF, NF],
+              [HF, rF],
+              [uF, rF]
             ])
-            for (let Jk = 0; Jk < 3; Jk++) {
-              const dk = Qk[3 * (4 * Hk + mk) + Jk],
-                Zk = Qk[3 * (4 * Hk + hk) + Jk];
-              kk.push((dk + (Zk - dk) * xk) * ck / 2 + Gk[Jk])
+            for (let uF = 0; uF < 3; uF++) {
+              const HF = EF[3 * (4 * pF + LF) + uF],
+                NF = EF[3 * (4 * pF + VF) + uF];
+              FF.push((HF + (NF - HF) * ZF) * UF / 2 + yF[uF])
             }
-          for (const kk of hk) mk.push(Mk + kk)
+          for (const FF of VF) LF.push(AF + FF)
         }
     }
 
-    function Zk(kk, mk, Gk) {
-      const Qk = [mk[0] - kk[0], mk[1] - kk[1], mk[2] - kk[2]],
-        hk = [(kk[0] + mk[0]) / 2, (kk[1] + mk[1]) / 2, (kk[2] + mk[2]) / 2],
-        ck = [];
-      for (let xk = 0; xk < 3; xk++) {
-        const Hk = (xk + 1) % 3,
-          Jk = (xk + 2) % 3;
-        for (const dk of [kk[Hk], mk[Hk]])
-          for (const Zk of [kk[Jk], mk[Jk]]) {
-            const kk = [0, 0, 0],
-              mk = [Gk, Gk, Gk];
-            kk[xk] = hk[xk], mk[xk] = Qk[xk] + Gk, kk[Hk] = dk, kk[Jk] = Zk, ck.push([kk, mk])
+    function NF(FF, LF, yF) {
+      const EF = [LF[0] - FF[0], LF[1] - FF[1], LF[2] - FF[2]],
+        VF = [(FF[0] + LF[0]) / 2, (FF[1] + LF[1]) / 2, (FF[2] + LF[2]) / 2],
+        UF = [];
+      for (let ZF = 0; ZF < 3; ZF++) {
+        const pF = (ZF + 1) % 3,
+          uF = (ZF + 2) % 3;
+        for (const HF of [FF[pF], LF[pF]])
+          for (const NF of [FF[uF], LF[uF]]) {
+            const FF = [0, 0, 0],
+              LF = [yF, yF, yF];
+            FF[ZF] = VF[ZF], LF[ZF] = EF[ZF] + yF, FF[pF] = HF, FF[uF] = NF, UF.push([FF, LF])
           }
       }
-      return ck
+      return UF
     }
 
-    function jk(kk, mk, Gk) {
-      const Qk = mk[0][0],
-        hk = [],
-        ck = [];
-      for (const [xk, Jk] of mk) Hk(hk, ck, [xk[0] - Qk[0], xk[1] - Qk[1], xk[2] - Qk[2]], Jk);
-      return kk.createGameMesh({
-        positions: hk,
-        indices: ck
-      }, Gk, Qk)
+    function rF(FF, LF, yF) {
+      const EF = LF[0][0],
+        VF = [],
+        UF = [];
+      for (const [ZF, uF] of LF) pF(VF, UF, [ZF[0] - EF[0], ZF[1] - EF[1], ZF[2] - EF[2]], uF);
+      return FF.createGameMesh({
+        positions: VF,
+        indices: UF
+      }, yF, EF)
     }
 
-    function Mk(kk, mk, Gk, Qk) {
-      const hk = [],
-        ck = [];
-      for (const [xk, Jk, dk, Zk, jk, Mk] of mk) Hk(hk, ck, [Zk + .5, jk + .5, Mk + .5], [xk, Jk, dk]);
-      return kk.createGameMesh({
-        positions: hk,
-        indices: ck
-      }, Gk, Qk)
+    function AF(FF, LF, yF, EF) {
+      const VF = [],
+        UF = [];
+      for (const [ZF, uF, HF, NF, rF, AF] of LF) pF(VF, UF, [NF + .5, rF + .5, AF + .5], [ZF, uF, HF]);
+      return FF.createGameMesh({
+        positions: VF,
+        indices: UF
+      }, yF, EF)
     }
 
-    function nk(kk, mk, Gk, ck, xk) {
-      let [Hk, Jk, dk] = Gk, [Zk, jk, Mk] = ck;
-      const nk = kk.length / 3;
-      for (let hk = 4 * xk; hk < 4 * xk + 4; hk++) kk.push(Qk[3 * hk] * Zk / 2 + Hk, Qk[3 * hk + 1] * jk / 2 + Jk, Qk[3 * hk + 2] * Mk / 2 + dk);
-      for (const Qk of hk) mk.push(nk + Qk)
+    function CF(FF, LF, yF, UF, ZF) {
+      let [pF, uF, HF] = yF, [NF, rF, AF] = UF;
+      const CF = FF.length / 3;
+      for (let VF = 4 * ZF; VF < 4 * ZF + 4; VF++) FF.push(EF[3 * VF] * NF / 2 + pF, EF[3 * VF + 1] * rF / 2 + uF, EF[3 * VF + 2] * AF / 2 + HF);
+      for (const EF of VF) LF.push(CF + EF)
     }
   },
-  65526: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Hk
+  65473: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => pF
     });
-    var Qk = Gk(65519);
-    const hk = 5,
-      ck = [0, 0, 0],
-      xk = {
+    var EF = yF(65466);
+    const VF = 5,
+      UF = [0, 0, 0],
+      ZF = {
         x: 0,
         y: 0,
         distSq: 0
       };
 
-    function Hk(kk, mk, Gk, Hk, Jk, dk) {
-      let [Zk, jk, Mk] = Hk;
-      const nk = (Zk + .5 - Gk[0]) ** 2 + (jk - Gk[1]) ** 2 + (Mk + .5 - Gk[2]) ** 2;
-      let ek = null;
-      nk <= dk ** 2 && (ck[0] = Zk + .5, ck[1] = jk + Jk, ck[2] = Mk + .5, ek = mk.projectWorldPosToViewport(ck));
-      const Xk = null !== ek && ek.x > -hk && ek.x < 100 + hk && ek.y > -hk && ek.y < 100 + hk;
-      return (0, Qk.g)(kk, !Xk), Xk ? (xk.x = ek.x, xk.y = ek.y, xk.distSq = nk, xk) : null
+    function pF(FF, LF, yF, pF, uF, HF) {
+      let [NF, rF, AF] = pF;
+      const CF = (NF + .5 - yF[0]) ** 2 + (rF - yF[1]) ** 2 + (AF + .5 - yF[2]) ** 2;
+      let JF = null;
+      CF <= HF ** 2 && (UF[0] = NF + .5, UF[1] = rF + uF, UF[2] = AF + .5, JF = LF.projectWorldPosToViewport(UF));
+      const GF = null !== JF && JF.x > -VF && JF.x < 100 + VF && JF.y > -VF && JF.y < 100 + VF;
+      return (0, EF.d)(FF, !GF), GF ? (ZF.x = JF.x, ZF.y = JF.y, ZF.distSq = CF, ZF) : null
     }
   },
-  65519: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => xk,
-      g: () => ck
+  65466: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => ZF,
+      d: () => UF
     });
-    const Qk = new WeakMap;
+    const EF = new WeakMap;
 
-    function hk(kk) {
-      let mk = Qk.get(kk);
-      return mk || (mk = {
-        hidden: kk.hidden,
+    function VF(FF) {
+      let LF = EF.get(FF);
+      return LF || (LF = {
+        hidden: FF.hidden,
         x: NaN,
         y: NaN
-      }, Qk.set(kk, mk)), mk
+      }, EF.set(FF, LF)), LF
     }
 
-    function ck(kk, mk) {
-      const Gk = hk(kk);
-      Gk.hidden !== mk && (Gk.hidden = mk, kk.hidden = mk)
+    function UF(FF, LF) {
+      const yF = VF(FF);
+      yF.hidden !== LF && (yF.hidden = LF, FF.hidden = LF)
     }
 
-    function xk(kk, mk, Gk) {
-      const Qk = hk(kk);
-      Qk.x === mk && Qk.y === Gk || (Qk.x = mk, Qk.y = Gk, kk.style.translate = `${mk}vw ${Gk}vh`)
+    function ZF(FF, LF, yF) {
+      const EF = VF(FF);
+      EF.x === LF && EF.y === yF || (EF.x = LF, EF.y = yF, FF.style.translate = `${LF}vw ${yF}vh`)
     }
   },
-  65512: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      C: () => Ck,
-      G: () => qk,
-      J: () => Mk,
-      M: () => Xk,
-      N: () => gk,
-      Q: () => hk,
-      c: () => Zk,
-      f: () => Jk,
-      h: () => pk,
-      j: () => dk,
-      n: () => Hk,
-      o: () => xk,
-      q: () => ck,
-      u: () => nk,
-      v: () => Rk,
-      z: () => Pk
+  65458: (FF, LF, yF) => {
+    yF.d(LF, {
+      A: () => RF,
+      B: () => wF,
+      F: () => MF,
+      H: () => AF,
+      L: () => GF,
+      N: () => bF,
+      P: () => VF,
+      e: () => NF,
+      f: () => uF,
+      i: () => QF,
+      k: () => HF,
+      o: () => pF,
+      q: () => ZF,
+      s: () => UF,
+      v: () => CF,
+      x: () => aF
     });
-    var Qk = Gk(9859);
+    var EF = yF(9778);
 
-    function hk(kk) {
-      return Math.floor(kk).toLocaleString("en-US")
+    function VF(FF) {
+      return Math.floor(FF).toLocaleString("en-US")
     }
-    const ck = 2e3,
-      xk = .005,
-      Hk = .001,
-      Jk = 2,
-      dk = "Fluid Tank",
-      Zk = "Coolant Mixer",
-      jk = 144;
+    const UF = 2e3,
+      ZF = .005,
+      pF = .001,
+      uF = 2,
+      HF = "Fluid Tank",
+      NF = "Coolant Mixer",
+      rF = 144;
 
-    function Mk(kk) {
-      const mk = kk.split("|")[0];
-      return (0, Qk.n)(mk) ? mk === Qk.e ? "cryo" : "water" : null
+    function AF(FF) {
+      const LF = FF.split("|")[0];
+      return (0, EF.k)(LF) ? LF === EF.c ? "cryo" : "water" : null
     }
-    const nk = [
+    const CF = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -491,43 +491,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      ek = 63;
+      JF = 63;
 
-    function Xk(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const Gk = mk ? function(kk, mk, Gk) {
-        const Qk = nk.findIndex((Qk => {
-          let [hk, ck, xk] = Qk;
-          return hk === kk && ck === mk && xk === Gk
+    function GF(FF) {
+      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const yF = LF ? function(FF, LF, yF) {
+        const EF = CF.findIndex((EF => {
+          let [VF, UF, ZF] = EF;
+          return VF === FF && UF === LF && ZF === yF
         }));
-        return Qk < 0 ? 0 : 1 << Qk
-      }(mk[0], mk[1], mk[2]) : 0;
-      return "maker" === kk ? {
-        kind: kk,
-        faces: Gk
-      } : "user" === kk ? {
-        kind: kk,
-        faces: ek & ~Gk
+        return EF < 0 ? 0 : 1 << EF
+      }(LF[0], LF[1], LF[2]) : 0;
+      return "maker" === FF ? {
+        kind: FF,
+        faces: yF
+      } : "user" === FF ? {
+        kind: FF,
+        faces: JF & ~yF
       } : {
-        kind: kk,
-        faces: ek
+        kind: FF,
+        faces: JF
       }
     }
 
-    function Uk(kk) {
-      return "pipe" === kk || "tank" === kk || "maker" === kk
+    function eF(FF) {
+      return "pipe" === FF || "tank" === FF || "maker" === FF
     }
 
-    function gk(kk, mk, Gk) {
-      return 0 !== (kk.faces & 1 << Gk) && 0 !== (mk.faces & 1 << (1 ^ Gk)) && (Uk(kk.kind) || Uk(mk.kind))
+    function bF(FF, LF, yF) {
+      return 0 !== (FF.faces & 1 << yF) && 0 !== (LF.faces & 1 << (1 ^ yF)) && (eF(FF.kind) || eF(LF.kind))
     }
-    const lk = (kk, mk, Gk, Qk) => ({
-        input: kk,
-        inputAmount: Qk,
-        output: mk,
-        outputAmount: Gk
+    const vF = (FF, LF, yF, EF) => ({
+        input: FF,
+        inputAmount: EF,
+        output: LF,
+        outputAmount: yF
       }),
-      pk = {
+      QF = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -546,7 +546,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [lk("Uranium Grit", "Uranium Pellet", 1, 12), lk("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [vF("Uranium Grit", "Uranium Pellet", 1, 12), vF("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -567,56 +567,56 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [lk("Biomass", "", 0, 1)],
+          recipes: [vF("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: jk,
+          cryoMade: rF,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function qk(kk, mk) {
-      return 1e3 * (null !== mk && void 0 !== mk ? mk : 0) / kk.opMs
+    function MF(FF, LF) {
+      return 1e3 * (null !== LF && void 0 !== LF ? LF : 0) / FF.opMs
     }
 
-    function Ck(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const Gk = qk(pk["Coolant Mixer"], jk) * mk;
-      return kk <= 0 ? 0 : Math.ceil(kk / Gk - 1e-9)
+    function wF(FF) {
+      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const yF = MF(QF["Coolant Mixer"], rF) * LF;
+      return FF <= 0 ? 0 : Math.ceil(FF / yF - 1e-9)
     }
-    const Rk = "baf2Water",
-      Pk = "baf2WaterRequest"
+    const aF = "baf2Water",
+      RF = "baf2WaterRequest"
   },
-  65548: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => ik,
-      i: () => qk,
-      j: () => pk
+  65499: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => gF,
+      h: () => MF,
+      i: () => QF
     });
-    var Qk = Gk(9761),
-      hk = Gk(9784),
-      ck = Gk(9859),
-      xk = Gk(65512),
-      Hk = Gk(9843);
-    const Jk = (0, xk.M)("pipe"),
-      dk = (0, xk.M)("tank"),
-      Zk = (0, xk.M)("port"),
-      jk = "Reactor Port";
+    var EF = yF(9693),
+      VF = yF(9712),
+      UF = yF(9778),
+      ZF = yF(65458),
+      pF = yF(9762);
+    const uF = (0, ZF.L)("pipe"),
+      HF = (0, ZF.L)("tank"),
+      NF = (0, ZF.L)("port"),
+      rF = "Reactor Port";
 
-    function Mk(kk, mk, Gk) {
-      const Qk = new Set([ck.h, ck.e, jk, ...mk, ...Gk, ...kk ? [xk.j] : []]);
+    function AF(FF, LF, yF) {
+      const EF = new Set([UF.f, UF.c, rF, ...LF, ...yF, ...FF ? [ZF.k] : []]);
       return {
-        makers: new Set(mk),
-        roots: Qk
+        makers: new Set(LF),
+        roots: EF
       }
     }
-    const nk = {
-        water: Mk(!0, ["Condenser"], ["Centrifuge", "Synthesizer", xk.c]),
-        cryo: Mk(!1, [xk.c], [])
+    const CF = {
+        water: AF(!0, ["Condenser"], ["Centrifuge", "Synthesizer", ZF.e]),
+        cryo: AF(!1, [ZF.e], [])
       },
-      ek = new Set([...nk.water.roots, ...nk.cryo.roots]),
-      Xk = {
+      JF = new Set([...CF.water.roots, ...CF.cryo.roots]),
+      GF = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -624,120 +624,120 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      Uk = hk.h.map((kk => Xk[kk])),
-      gk = Uk.map((kk => {
-        let [mk, Gk, Qk] = kk;
-        return xk.u.findIndex((kk => {
-          let [hk, ck, xk] = kk;
-          return hk === mk && ck === Gk && xk === Qk
+      eF = VF.h.map((FF => GF[FF])),
+      bF = eF.map((FF => {
+        let [LF, yF, EF] = FF;
+        return ZF.v.findIndex((FF => {
+          let [VF, UF, ZF] = FF;
+          return VF === LF && UF === yF && ZF === EF
         }))
       }));
 
-    function lk(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const Gk = Qk.g[kk],
-        hk = null === Gk || void 0 === Gk ? void 0 : Gk.meta.rootName,
-        Mk = nk[mk];
-      if (!hk || !Mk.roots.has(hk)) return null;
-      if ((0, ck.n)(hk)) return (0, xk.J)(Gk.name) === mk ? Jk : null;
-      if (hk === xk.j) return dk;
-      if (hk === jk) return Gk.name.endsWith("|Water") ? Zk : null;
-      const [ek, Xk] = Hk.e[(Gk.meta.rot || 1) - 1];
-      return (0, xk.M)(Mk.makers.has(hk) ? "maker" : "user", [-ek, 0, -Xk])
+    function vF(FF) {
+      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const yF = EF.f[FF],
+        VF = null === yF || void 0 === yF ? void 0 : yF.meta.rootName,
+        AF = CF[LF];
+      if (!VF || !AF.roots.has(VF)) return null;
+      if ((0, UF.k)(VF)) return (0, ZF.H)(yF.name) === LF ? uF : null;
+      if (VF === ZF.k) return HF;
+      if (VF === rF) return yF.name.endsWith("|Water") ? NF : null;
+      const [JF, GF] = pF.d[(yF.meta.rot || 1) - 1];
+      return (0, ZF.L)(AF.makers.has(VF) ? "maker" : "user", [-JF, 0, -GF])
     }
 
-    function pk(kk, mk, Gk, hk) {
-      let ck = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function QF(FF, LF, yF, VF) {
+      let UF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: Hk
-      } = nk[ck];
-      return Uk.some(((dk, Zk) => {
-        var jk, Mk;
-        let [nk, ek, Xk] = dk;
-        const Uk = kk(mk + nk, Gk + ek, hk + Xk),
-          pk = lk(Uk, ck);
-        return null !== pk && Hk.has(null !== (jk = null === (Mk = Qk.g[Uk]) || void 0 === Mk ? void 0 : Mk.meta.rootName) && void 0 !== jk ? jk : "") && !(0, xk.N)(Jk, pk, gk[Zk])
+        makers: pF
+      } = CF[UF];
+      return eF.some(((HF, NF) => {
+        var rF, AF;
+        let [CF, JF, GF] = HF;
+        const eF = FF(LF + CF, yF + JF, VF + GF),
+          QF = vF(eF, UF);
+        return null !== QF && pF.has(null !== (rF = null === (AF = EF.f[eF]) || void 0 === AF ? void 0 : AF.meta.rootName) && void 0 !== rF ? rF : "") && !(0, ZF.N)(uF, QF, bF[NF])
       }))
     }
 
-    function qk(kk) {
-      const mk = Qk.g[kk];
-      return mk ? (0, xk.J)(mk.name) : null
+    function MF(FF) {
+      const LF = EF.f[FF];
+      return LF ? (0, ZF.H)(LF.name) : null
     }
-    let Ck = null;
+    let wF = null;
 
-    function Rk(kk) {
-      if (!Ck) {
-        Ck = new Map;
-        for (const kk of ["water", "cryo"])
-          for (let mk = 0; mk < 64; mk++)
-            for (const Gk of [!1, !0]) Ck.set((0, ck.r)(kk, mk, Gk), {
-              CM: kk,
-              mask: mk,
-              full: Gk
+    function aF(FF) {
+      if (!wF) {
+        wF = new Map;
+        for (const FF of ["water", "cryo"])
+          for (let LF = 0; LF < 64; LF++)
+            for (const yF of [!1, !0]) wF.set((0, UF.n)(FF, LF, yF), {
+              NA: FF,
+              mask: LF,
+              full: yF
             })
       }
-      return Ck.get(kk)
+      return wF.get(FF)
     }
-    const Pk = new Map(Array.from({
-      length: ck.j + 1
-    }, ((kk, mk) => [(0, ck.t)(mk), mk])));
+    const RF = new Map(Array.from({
+      length: UF.j + 1
+    }, ((FF, LF) => [(0, UF.p)(LF), LF])));
 
-    function Lk(kk, mk, Gk, hk, ck, xk) {
-      return Uk.some(((Hk, Jk) => {
-        var dk, Zk, jk;
-        let [Mk, nk, ek] = Hk;
-        if (0 === (xk >> Jk & 1)) return !1;
-        const Xk = null !== (dk = null === (Zk = Qk.g[kk(mk + Mk, Gk + nk, hk + ek)]) || void 0 === Zk ? void 0 : Zk.name) && void 0 !== dk ? dk : "",
-          Uk = Rk(Xk);
-        return Uk ? Uk.CM === ck && Uk.full : (null !== (jk = function(kk) {
-          var mk;
-          return null !== (mk = Pk.get(kk)) && void 0 !== mk ? mk : null
-        }(Xk)) && void 0 !== jk ? jk : 0) > 0
+    function qF(FF, LF, yF, VF, UF, ZF) {
+      return eF.some(((pF, uF) => {
+        var HF, NF, rF;
+        let [AF, CF, JF] = pF;
+        if (0 === (ZF >> uF & 1)) return !1;
+        const GF = null !== (HF = null === (NF = EF.f[FF(LF + AF, yF + CF, VF + JF)]) || void 0 === NF ? void 0 : NF.name) && void 0 !== HF ? HF : "",
+          eF = aF(GF);
+        return eF ? eF.NA === UF && eF.full : (null !== (rF = function(FF) {
+          var LF;
+          return null !== (LF = RF.get(FF)) && void 0 !== LF ? LF : null
+        }(GF)) && void 0 !== rF ? rF : 0) > 0
       }))
     }
-    class ik {
+    class gF {
       constructor() {
-        this.reshapeOffsets = Uk
+        this.reshapeOffsets = eF
       }
-      handles(kk) {
-        return null !== qk(kk)
+      handles(FF) {
+        return null !== MF(FF)
       }
-      affects(kk) {
-        var mk, Gk;
-        return ek.has(null !== (mk = null === (Gk = Qk.g[kk]) || void 0 === Gk ? void 0 : Gk.meta.rootName) && void 0 !== mk ? mk : "")
+      affects(FF) {
+        var LF, yF;
+        return JF.has(null !== (LF = null === (yF = EF.f[FF]) || void 0 === yF ? void 0 : yF.meta.rootName) && void 0 !== LF ? LF : "")
       }
-      placedBy(kk) {
-        var mk;
-        return (null === (mk = Qk.g[kk]) || void 0 === mk ? void 0 : mk.meta.rootName) === ck.e ? ck.h : null
+      placedBy(FF) {
+        var LF;
+        return (null === (LF = EF.f[FF]) || void 0 === LF ? void 0 : LF.meta.rootName) === UF.c ? UF.f : null
       }
-      shape(kk, mk, Gk, hk, Hk, dk) {
-        var Zk, jk, Mk;
-        const nk = null !== (Zk = null === (jk = Qk.g[Hk]) || void 0 === jk ? void 0 : jk.name) && void 0 !== Zk ? Zk : "",
-          ek = dk || nk !== ck.h ? null !== (Mk = (0, xk.J)(nk)) && void 0 !== Mk ? Mk : "water" : function(kk, mk, Gk, Qk) {
-            return Uk.some(((hk, ck) => {
-              let [Hk, dk, Zk] = hk;
-              const jk = lk(kk(mk + Hk, Gk + dk, Qk + Zk), "cryo");
-              return null !== jk && "port" !== jk.kind && (0, xk.N)(Jk, jk, gk[ck])
+      shape(FF, LF, yF, VF, pF, HF) {
+        var NF, rF, AF;
+        const CF = null !== (NF = null === (rF = EF.f[pF]) || void 0 === rF ? void 0 : rF.name) && void 0 !== NF ? NF : "",
+          JF = HF || CF !== UF.f ? null !== (AF = (0, ZF.H)(CF)) && void 0 !== AF ? AF : "water" : function(FF, LF, yF, EF) {
+            return eF.some(((VF, UF) => {
+              let [pF, HF, NF] = VF;
+              const rF = vF(FF(LF + pF, yF + HF, EF + NF), "cryo");
+              return null !== rF && "port" !== rF.kind && (0, ZF.N)(uF, rF, bF[UF])
             })) ? "cryo" : "water"
-          }(kk, mk, Gk, hk),
-          Xk = function(kk, mk, Gk, Qk) {
-            let hk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              ck = 0;
-            return Uk.forEach(((Hk, dk) => {
-              let [Zk, jk, Mk] = Hk;
-              const nk = lk(kk(mk + Zk, Gk + jk, Qk + Mk), hk);
-              nk && (0, xk.N)(Jk, nk, gk[dk]) && (ck |= 1 << dk)
-            })), ck
-          }(kk, mk, Gk, hk, ek),
-          pk = dk ? function(kk) {
-            var mk;
-            return !0 === (null === (mk = Rk(kk)) || void 0 === mk ? void 0 : mk.full)
-          }(nk) : Lk(kk, mk, Gk, hk, ek, Xk);
-        return (0, Qk.h)((0, ck.r)(ek, Xk, pk))
+          }(FF, LF, yF, VF),
+          GF = function(FF, LF, yF, EF) {
+            let VF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              UF = 0;
+            return eF.forEach(((pF, HF) => {
+              let [NF, rF, AF] = pF;
+              const CF = vF(FF(LF + NF, yF + rF, EF + AF), VF);
+              CF && (0, ZF.N)(uF, CF, bF[HF]) && (UF |= 1 << HF)
+            })), UF
+          }(FF, LF, yF, VF, JF),
+          QF = HF ? function(FF) {
+            var LF;
+            return !0 === (null === (LF = aF(FF)) || void 0 === LF ? void 0 : LF.full)
+          }(CF) : qF(FF, LF, yF, VF, JF, GF);
+        return (0, EF.i)((0, UF.n)(JF, GF, QF))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

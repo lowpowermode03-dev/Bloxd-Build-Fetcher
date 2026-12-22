@@ -1,256 +1,256 @@
 export const id = 225;
 export const ids = [225];
 export const modules = {
-  42350: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Uk,
-      g: () => lk,
-      i: () => nk,
-      j: () => qk,
-      l: () => Mk,
-      o: () => pk,
-      q: () => gk
+  42453: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => eF,
+      f: () => vF,
+      g: () => CF,
+      j: () => MF,
+      n: () => AF,
+      q: () => QF,
+      u: () => bF
     });
-    var Qk = Gk(39111),
-      hk = Gk(4287),
-      ck = Gk(4290),
-      xk = Gk(12767),
-      Hk = Gk(1905),
-      Jk = Gk(6615),
-      dk = Gk(68),
-      Zk = Gk(87),
-      jk = Gk(1322);
+    var EF = yF(39270),
+      VF = yF(4263),
+      UF = yF(4271),
+      ZF = yF(12743),
+      pF = yF(1920),
+      uF = yF(6615),
+      HF = yF(70),
+      NF = yF(87),
+      rF = yF(1343);
 
-    function Mk() {
-      var kk;
-      return (0, Hk.k)(hk.f, (0, hk.D)()), (0, jk.jsx)(jk.Fragment, {
-        children: null === (kk = (0, hk.D)()) || void 0 === kk ? void 0 : kk.content
+    function AF() {
+      var FF;
+      return (0, pF.g)(VF.c, (0, VF.z)()), (0, rF.jsx)(rF.Fragment, {
+        children: null === (FF = (0, VF.z)()) || void 0 === FF ? void 0 : FF.content
       })
     }
 
-    function nk(kk) {
-      var mk;
+    function CF(FF) {
+      var LF;
       let {
-        show: Gk
-      } = kk;
-      (0, Hk.k)(hk.f, (0, hk.D)());
-      const Jk = null === (mk = (0, hk.D)()) || void 0 === mk ? void 0 : mk.menu;
-      return (0, dk.useEffect)((() => {
-        var kk;
-        Gk || (null === Jk || void 0 === Jk || null === (kk = Jk.onClose) || void 0 === kk || kk.call(Jk), (0, ck.p)())
-      }), [Gk, Jk]), (0, dk.useEffect)((() => Gk ? (0, xk.g)(ck.y, ck.e) : void 0), [Gk]), (0, jk.jsx)(Qk.d, {
-        showing: Gk,
+        show: yF
+      } = FF;
+      (0, pF.g)(VF.c, (0, VF.z)());
+      const uF = null === (LF = (0, VF.z)()) || void 0 === LF ? void 0 : LF.menu;
+      return (0, HF.useEffect)((() => {
+        var FF;
+        yF || (null === uF || void 0 === uF || null === (FF = uF.onClose) || void 0 === FF || FF.call(uF), (0, UF.k)())
+      }), [yF, uF]), (0, HF.useEffect)((() => yF ? (0, ZF.e)(UF.r, UF.f) : void 0), [yF]), (0, rF.jsx)(EF.b, {
+        showing: yF,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Jk || void 0 === Jk ? void 0 : Jk.content
+        children: null === uF || void 0 === uF ? void 0 : uF.content
       })
     }
-    const ek = new Map;
+    const JF = new Map;
 
-    function Xk(kk) {
-      let mk = ek.get(kk);
-      return mk || (mk = new Jk.e, ek.set(kk, mk)), mk
+    function GF(FF) {
+      let LF = JF.get(FF);
+      return LF || (LF = new uF.c, JF.set(FF, LF)), LF
     }
 
-    function Uk(kk) {
+    function eF(FF) {
       let {
-        placement: mk = "bottom"
-      } = kk;
-      const Gk = (0, dk.useRef)(null);
-      return (0, dk.useLayoutEffect)((() => Xk(mk).claim(Gk.current)), [mk]), (0, jk.jsx)("div", {
-        ref: Gk,
-        id: `clientGameHud-${mk}`,
+        placement: LF = "bottom"
+      } = FF;
+      const yF = (0, HF.useRef)(null);
+      return (0, HF.useLayoutEffect)((() => GF(LF).claim(yF.current)), [LF]), (0, rF.jsx)("div", {
+        ref: yF,
+        id: `clientGameHud-${LF}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function gk(kk) {
-      return (0, Jk.i)(Xk(kk))
+    function bF(FF) {
+      return (0, uF.e)(GF(FF))
     }
 
-    function lk(kk) {
+    function vF(FF) {
       let {
-        children: mk,
-        placement: Gk = "bottom"
-      } = kk;
-      const Qk = gk(Gk);
-      return Qk ? (0, Zk.createPortal)(mk, Qk) : null
+        children: LF,
+        placement: yF = "bottom"
+      } = FF;
+      const EF = bF(yF);
+      return EF ? (0, NF.createPortal)(LF, EF) : null
     }
-    const pk = new Jk.e;
+    const QF = new uF.c;
 
-    function qk() {
-      const kk = (0, Jk.i)(pk);
-      return (0, jk.jsx)("div", {
+    function MF() {
+      const FF = (0, uF.e)(QF);
+      return (0, rF.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === kk ? void 0 : {
-          "--top-hud-floor": `${kk}px`
+        style: null === FF ? void 0 : {
+          "--top-hud-floor": `${FF}px`
         },
-        children: (0, jk.jsx)(Uk, {
+        children: (0, rF.jsx)(eF, {
           placement: "topCentre"
         })
       })
     }
   },
-  39111: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => ck
+  39270: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => UF
     });
-    var Qk = Gk(6957),
-      hk = Gk(6946);
+    var EF = yF(6991),
+      VF = yF(6981);
 
-    function ck(kk) {
+    function UF(FF) {
       let {
-        children: mk,
-        showing: Gk,
-        globallyUniqueKey: ck,
-        alwaysMountChildren: xk = !1,
-        doGameplayStartStopOnShow: Hk = !0,
-        keepsMovement: Jk = !1
-      } = kk;
-      return (0, hk.e)(!0, Gk, ck, Jk), (0, Qk.b)(Hk, Gk), Gk || xk ? mk : null
+        children: LF,
+        showing: yF,
+        globallyUniqueKey: UF,
+        alwaysMountChildren: ZF = !1,
+        doGameplayStartStopOnShow: pF = !0,
+        keepsMovement: uF = !1
+      } = FF;
+      return (0, VF.c)(!0, yF, UF, uF), (0, EF.e)(pF, yF), yF || ZF ? LF : null
     }
   },
-  12767: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => ck,
-      g: () => hk
+  12743: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => UF,
+      e: () => VF
     });
-    let Qk = null;
-    const hk = function(kk) {
-        const mk = {
-          cycle: kk,
+    let EF = null;
+    const VF = function(FF) {
+        const LF = {
+          cycle: FF,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Qk = mk, () => {
-          Qk === mk && (Qk = null)
+        return EF = LF, () => {
+          EF === LF && (EF = null)
         }
       },
-      ck = () => {
-        var kk;
-        return null !== (kk = Qk) && void 0 !== kk && kk.canCycle() ? Qk.cycle : null
+      UF = () => {
+        var FF;
+        return null !== (FF = EF) && void 0 !== FF && FF.canCycle() ? EF.cycle : null
       }
   },
-  68002: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      Smp2OnboardingUi: () => Uk
+  68013: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      Smp2OnboardingUi: () => eF
     });
-    var Qk = Gk(68),
-      hk = Gk(1291),
-      ck = Gk.n(hk),
-      xk = Gk(65585),
-      Hk = Gk(27),
-      Jk = Gk(42350),
-      dk = Gk(3973),
-      Zk = Gk(2748),
-      jk = Gk(1500),
-      Mk = Gk(5408),
-      nk = Gk(1298),
-      ek = Gk(65578),
-      Xk = Gk(1322);
+    var EF = yF(70),
+      VF = yF(1302),
+      UF = yF.n(VF),
+      ZF = yF(65527),
+      pF = yF(22),
+      uF = yF(42453),
+      HF = yF(3940),
+      NF = yF(2783),
+      rF = yF(1546),
+      AF = yF(5369),
+      CF = yF(1309),
+      JF = yF(65522),
+      GF = yF(1343);
 
-    function Uk(kk) {
+    function eF(FF) {
       let {
-        store: mk
-      } = kk;
-      const Gk = function(kk) {
-          const [mk, Gk] = (0, Qk.useState)((() => kk.get()));
-          return (0, Qk.useEffect)((() => {
-            const mk = Hk.l.subscribe(ek.c, (kk => {
-              Gk(kk)
+        store: LF
+      } = FF;
+      const yF = function(FF) {
+          const [LF, yF] = (0, EF.useState)((() => FF.get()));
+          return (0, EF.useEffect)((() => {
+            const LF = pF.j.subscribe(JF.e, (FF => {
+              yF(FF)
             }));
-            return Gk(kk.get()), () => {
-              Hk.l.unsubscribe(mk)
+            return yF(FF.get()), () => {
+              pF.j.unsubscribe(LF)
             }
-          }), [kk]), mk
-        }(mk),
-        hk = (0, Mk.e)(),
-        ck = (0, nk.j)().length > 0,
-        xk = !hk && !ck;
-      (0, Qk.useEffect)((() => {
-        mk.setShowing(xk)
-      }), [mk, xk]);
-      const Uk = Boolean(Gk.path);
-      return (0, Qk.useEffect)((() => {
-        if (Uk) return (0, dk.g)()
-      }), [Uk]), xk ? (0, Xk.jsxs)(Xk.Fragment, {
-        children: [Gk.path && (0, Xk.jsx)(Jk.g, {
+          }), [FF]), LF
+        }(LF),
+        VF = (0, AF.c)(),
+        UF = (0, CF.l)().length > 0,
+        ZF = !VF && !UF;
+      (0, EF.useEffect)((() => {
+        LF.setShowing(ZF)
+      }), [LF, ZF]);
+      const eF = Boolean(yF.path);
+      return (0, EF.useEffect)((() => {
+        if (eF) return (0, HF.g)()
+      }), [eF]), ZF ? (0, GF.jsxs)(GF.Fragment, {
+        children: [yF.path && (0, GF.jsx)(uF.f, {
           placement: "topRight",
-          children: (0, Xk.jsx)(gk, {
-            path: Gk.path
+          children: (0, GF.jsx)(bF, {
+            path: yF.path
           })
-        }), Gk.reward && (0, Xk.jsxs)(jk.c, {
+        }), yF.reward && (0, GF.jsxs)(rF.d, {
           level: 3,
           surface: "hud",
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${ek.f}ms`
+            "--smp2-reward-show-ms": `${JF.h}ms`
           },
-          children: [(0, Xk.jsx)("span", {
+          children: [(0, GF.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, Xk.jsx)("div", {
+          }), (0, GF.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, Xk.jsx)(Zk.b, {
-              itemName: Gk.reward.icon,
+            children: (0, GF.jsx)(NF.d, {
+              itemName: yF.reward.icon,
               amount: 1
             })
-          }), (0, Xk.jsxs)("div", {
+          }), (0, GF.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, Xk.jsx)("strong", {
-              children: Gk.reward.title
-            }), (0, Xk.jsx)("span", {
-              children: Gk.reward.text
+            children: [(0, GF.jsx)("strong", {
+              children: yF.reward.title
+            }), (0, GF.jsx)("span", {
+              children: yF.reward.text
             })]
           })]
-        }, Gk.reward.id)]
+        }, yF.reward.id)]
       }) : null
     }
 
-    function gk(kk) {
+    function bF(FF) {
       let {
-        path: mk
-      } = kk;
-      const Gk = mk.steps[mk.step],
-        Qk = (0, xk.l)(Gk);
-      return (0, Xk.jsxs)(jk.c, {
+        path: LF
+      } = FF;
+      const yF = LF.steps[LF.step],
+        EF = (0, ZF.j)(yF);
+      return (0, GF.jsxs)(rF.d, {
         level: 2,
         surface: "hud",
         className: "Smp2PathCard",
-        children: [(0, Xk.jsx)("span", {
+        children: [(0, GF.jsx)("span", {
           className: "Smp2PathTitle",
-          children: mk.title
-        }), (0, Xk.jsx)("div", {
+          children: LF.title
+        }), (0, GF.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: mk.steps.map(((kk, Gk) => (0, Xk.jsx)("span", {
-            className: ck()("Smp2PathSegment", {
-              Filled: Gk < mk.step,
-              Current: Gk === mk.step
+          children: LF.steps.map(((FF, yF) => (0, GF.jsx)("span", {
+            className: UF()("Smp2PathSegment", {
+              Filled: yF < LF.step,
+              Current: yF === LF.step
             })
-          }, kk.key)))
-        }), (0, Xk.jsxs)("div", {
+          }, FF.key)))
+        }), (0, GF.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, Xk.jsx)(jk.c, {
+          children: [(0, GF.jsx)(rF.d, {
             level: 2,
             surface: "tint",
             className: "Smp2PathStepIcon",
-            children: (0, Xk.jsx)(Zk.b, {
-              itemName: Gk.icon,
+            children: (0, GF.jsx)(NF.d, {
+              itemName: yF.icon,
               amount: 1
             })
-          }), (0, Xk.jsx)("span", {
+          }), (0, GF.jsx)("span", {
             className: "Smp2PathStepText",
-            children: Gk.text
-          }), Qk > 1 && (0, Xk.jsxs)("span", {
+            children: yF.text
+          }), EF > 1 && (0, GF.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [mk.progress, "/", Qk]
+            children: [LF.progress, "/", EF]
           })]
-        }, `${mk.step}`)]
+        }, `${LF.step}`)]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

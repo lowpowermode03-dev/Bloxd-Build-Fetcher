@@ -1,173 +1,173 @@
 export const id = 172;
 export const ids = [172];
 export const modules = {
-  43895: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      default: () => gm
+  43971: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      default: () => eL
     });
-    Gk(7901), Gk(9701), Gk(9657);
-    var Qk = Gk(68),
-      hk = Gk(7888),
-      ck = Gk(1424),
-      xk = Gk(7810),
-      Hk = Gk(1807),
-      Jk = Gk(1922),
-      dk = Gk(1976),
-      Zk = Gk(1913),
-      jk = Gk(2005),
-      Mk = Gk(9685),
-      nk = Gk(9692),
-      ek = Gk(7884),
-      Xk = Gk(9720),
-      Uk = Gk(1500),
-      gk = Gk(1762),
-      lk = Gk(1355),
-      pk = Gk(932),
-      qk = Gk(1291),
-      Ck = Gk.n(qk),
-      Rk = Gk(9736),
-      Pk = Gk(5066),
-      Lk = Gk(2214),
-      ik = Gk(7187),
-      Ik = Gk(9947),
-      Tk = Gk(9732),
-      vk = Gk(1322);
-    const Sk = 40,
-      uk = (0, Qk.memo)((function(kk) {
+    yF(7883), yF(9635), yF(9593);
+    var EF = yF(70),
+      VF = yF(7875),
+      UF = yF(1469),
+      ZF = yF(7780),
+      pF = yF(1824),
+      uF = yF(1945),
+      HF = yF(2001),
+      NF = yF(1936),
+      rF = yF(2038),
+      AF = yF(9623),
+      CF = yF(9628),
+      JF = yF(7869),
+      GF = yF(9652),
+      eF = yF(1546),
+      bF = yF(1798),
+      vF = yF(1374),
+      QF = yF(894),
+      MF = yF(1302),
+      wF = yF.n(MF),
+      aF = yF(9670),
+      RF = yF(5022),
+      qF = yF(2289),
+      gF = yF(7178),
+      fF = yF(9892),
+      tF = yF(9666),
+      XF = yF(1343);
+    const kF = 40,
+      PF = (0, EF.memo)((function(FF) {
         let {
-          name: mk,
-          assets: Gk,
-          picked: Qk,
-          onPick: hk
-        } = kk;
-        const ck = (0, Rk.j)(mk) ? (0, Tk.k)(mk) : mk;
-        return (0, vk.jsx)("button", {
+          name: LF,
+          assets: yF,
+          picked: EF,
+          onPick: VF
+        } = FF;
+        const UF = (0, aF.m)(LF) ? (0, tF.j)(LF) : LF;
+        return (0, XF.jsx)("button", {
           type: "button",
-          className: Ck()("CreatorProductIconTile", {
-            CreatorProductIconTilePicked: Qk
+          className: wF()("CreatorProductIconTile", {
+            CreatorProductIconTilePicked: EF
           }),
-          title: ck,
-          "aria-label": ck,
-          "aria-pressed": Qk,
+          title: UF,
+          "aria-label": UF,
+          "aria-pressed": EF,
           onClick: () => {
-            hk(mk)
+            VF(LF)
           },
-          children: (0, vk.jsx)(Ik.d, {
-            name: mk,
-            assets: Gk
+          children: (0, XF.jsx)(fF.e, {
+            name: LF,
+            assets: yF
           })
         })
       }));
 
-    function Dk(kk) {
+    function nF(FF) {
       let {
-        names: mk,
-        assets: Gk,
-        picked: Qk,
-        onPick: hk
-      } = kk;
-      const ck = (0, ik.b)();
-      return (0, vk.jsx)("div", {
+        names: LF,
+        assets: yF,
+        picked: EF,
+        onPick: VF
+      } = FF;
+      const UF = (0, gF.b)();
+      return (0, XF.jsx)("div", {
         className: "CreatorProductIconGrid",
-        children: (ck ? mk : mk.slice(0, Sk)).map((kk => (0, vk.jsx)(uk, {
-          name: kk,
-          assets: Gk,
-          picked: kk === Qk,
-          onPick: hk
-        }, kk)))
+        children: (UF ? LF : LF.slice(0, kF)).map((FF => (0, XF.jsx)(PF, {
+          name: FF,
+          assets: yF,
+          picked: FF === EF,
+          onPick: VF
+        }, FF)))
       })
     }
 
-    function ak(kk) {
+    function IF(FF) {
       let {
-        picked: mk,
-        assets: Gk,
-        onPick: hk
-      } = kk;
+        picked: LF,
+        assets: yF,
+        onPick: VF
+      } = FF;
       const {
-        t: xk
-      } = (0, ck.F)(), [Hk, Jk] = (0, Qk.useState)((() => (0, Rk.j)(mk) ? "symbols" : "items")), [dk, Zk] = (0, Qk.useState)(""), jk = (0, Tk.m)(dk), Mk = "" !== jk, {
-        shown: nk,
-        total: ek
-      } = (0, Qk.useMemo)((() => (0, Tk.c)(Hk, jk)), [Hk, jk]), Xk = (0, Qk.useMemo)((() => [{
+        t: ZF
+      } = (0, UF.H)(), [pF, uF] = (0, EF.useState)((() => (0, aF.m)(LF) ? "symbols" : "items")), [HF, NF] = (0, EF.useState)(""), rF = (0, tF.k)(HF), AF = "" !== rF, {
+        shown: CF,
+        total: JF
+      } = (0, EF.useMemo)((() => (0, tF.e)(pF, rF)), [pF, rF]), GF = (0, EF.useMemo)((() => [{
         value: "items",
-        label: xk("creatorMonetise:iconKind_items")
+        label: ZF("creatorMonetise:iconKind_items")
       }, {
         value: "symbols",
-        label: xk("creatorMonetise:iconKind_symbols")
-      }]), [xk]);
-      return (0, vk.jsxs)("div", {
+        label: ZF("creatorMonetise:iconKind_symbols")
+      }]), [ZF]);
+      return (0, XF.jsxs)("div", {
         className: "CreatorProductIconPicker",
-        children: [(0, vk.jsx)(Lk.d, {
+        children: [(0, XF.jsx)(qF.e, {
           className: "CreatorProductIconSearch",
-          placeholderText: xk("creatorMonetise:iconSearch"),
-          ariaLabel: xk("creatorMonetise:iconSearch"),
-          onValueChange: Zk,
+          placeholderText: ZF("creatorMonetise:iconSearch"),
+          ariaLabel: ZF("creatorMonetise:iconSearch"),
+          onValueChange: NF,
           enterKeyHint: "search",
           passEscape: !0
-        }), !Mk && (0, vk.jsx)(Pk.d, {
+        }), !AF && (0, XF.jsx)(RF.b, {
           className: "CreatorProductIconKind",
-          options: Xk,
-          value: Hk,
-          onChange: Jk,
-          ariaLabel: xk("creatorMonetise:iconKindLabel")
-        }), 0 === ek && (0, vk.jsx)("div", {
+          options: GF,
+          value: pF,
+          onChange: uF,
+          ariaLabel: ZF("creatorMonetise:iconKindLabel")
+        }), 0 === JF && (0, XF.jsx)("div", {
           className: "CreatorProductIconNote",
-          children: xk("creatorMonetise:iconNone")
-        }), (0, vk.jsx)(Dk, {
-          names: nk,
-          assets: Gk,
-          picked: mk,
-          onPick: hk
-        }, Mk ? `search:${jk}` : Hk), nk.length < ek && (0, vk.jsx)("div", {
+          children: ZF("creatorMonetise:iconNone")
+        }), (0, XF.jsx)(nF, {
+          names: CF,
+          assets: yF,
+          picked: LF,
+          onPick: VF
+        }, AF ? `search:${rF}` : pF), CF.length < JF && (0, XF.jsx)("div", {
           className: "CreatorProductIconNote",
-          children: xk(Mk ? "creatorMonetise:iconMoreSearching" : "creatorMonetise:iconMore", {
-            shown: nk.length,
-            total: ek.toLocaleString()
+          children: ZF(AF ? "creatorMonetise:iconMoreSearching" : "creatorMonetise:iconMore", {
+            shown: CF.length,
+            total: JF.toLocaleString()
           })
         })]
       })
     }
-    var wk = Gk(9729),
-      Ek = Gk(7939),
-      Yk = Gk(771),
-      Ok = Gk(4156),
-      Kk = Gk(5436),
-      bk = Gk(5482);
+    var DF = yF(9657),
+      WF = yF(7916),
+      KF = yF(731),
+      cF = yF(4129),
+      mF = yF(5405),
+      hF = yF(5446);
 
-    function tk(kk) {
+    function zF(FF) {
       let {
-        code: mk
-      } = kk;
+        code: LF
+      } = FF;
       const {
-        t: Gk
-      } = (0, ck.F)(), [hk, xk] = (0, bk.m)(), Jk = (0, Qk.useRef)(null), dk = Gk(hk ? "general:copied" : "general:copy");
-      return (0, vk.jsxs)("div", {
+        t: yF
+      } = (0, UF.H)(), [VF, ZF] = (0, hF.n)(), uF = (0, EF.useRef)(null), HF = yF(VF ? "general:copied" : "general:copy");
+      return (0, XF.jsxs)("div", {
         className: "CodeSnippet",
-        children: [(0, vk.jsx)("pre", {
-          ref: Jk,
+        children: [(0, XF.jsx)("pre", {
+          ref: uF,
           className: "CodeSnippetText",
-          children: mk
-        }), (0, vk.jsx)("button", {
+          children: LF
+        }), (0, XF.jsx)("button", {
           type: "button",
-          className: Ck()("CodeSnippetCopy", {
-            CodeSnippetCopied: hk
+          className: wF()("CodeSnippetCopy", {
+            CodeSnippetCopied: VF
           }),
-          title: dk,
-          "aria-label": dk,
+          title: HF,
+          "aria-label": HF,
           onClick: () => {
-            (0, Kk.g)(mk).then(xk, (kk => {
-              console.error("Failed to copy a code snippet", kk), document.getSelection().selectAllChildren(Jk.current)
+            (0, mF.f)(LF).then(ZF, (FF => {
+              console.error("Failed to copy a code snippet", FF), document.getSelection().selectAllChildren(uF.current)
             }))
           },
-          children: (0, vk.jsx)(Hk.c, {
-            name: hk ? "check" : "file-clipboard"
+          children: (0, XF.jsx)(pF.b, {
+            name: VF ? "check" : "file-clipboard"
           })
         })]
       })
     }
-    var Bk = Gk(9920);
-    const Nk = {
+    var BF = yF(9854);
+    const oF = {
       product: {
         promptMethod: "api.promptProductPurchase",
         callback: "onPlayerProductPurchased = (playerId, productId, promptId, isTest) => {",
@@ -180,636 +180,636 @@ export const modules = {
       }
     };
 
-    function Wk(kk, mk, Gk) {
-      const Qk = JSON.stringify(mk),
+    function sF(FF, LF, yF) {
+      const EF = JSON.stringify(LF),
         {
-          promptMethod: hk,
-          callback: ck,
-          idParam: xk
-        } = Nk[kk];
-      return [`// ${Gk.prompt}`, `// ${hk}(playerId, ${Qk})`, "", ck, `\tif (${xk} === ${Qk}) {`, `\t\t// ${Gk.grant}`, "\t}", "}"].join("\n")
+          promptMethod: VF,
+          callback: UF,
+          idParam: ZF
+        } = oF[FF];
+      return [`// ${yF.prompt}`, `// ${VF}(playerId, ${EF})`, "", UF, `\tif (${ZF} === ${EF}) {`, `\t\t// ${yF.grant}`, "\t}", "}"].join("\n")
     }
 
-    function Vk(kk) {
+    function SF(FF) {
       let {
-        kind: mk,
-        sku: Gk
-      } = kk;
+        kind: LF,
+        sku: yF
+      } = FF;
       const {
-        t: Qk
-      } = (0, ck.F)();
-      return (0, vk.jsxs)(vk.Fragment, {
-        children: [(0, vk.jsx)(tk, {
-          code: Wk(mk, Gk, {
-            prompt: Qk(`creatorMonetise:codePrompt_${mk}`),
-            grant: Qk(`creatorMonetise:codeGrant_${mk}`)
+        t: EF
+      } = (0, UF.H)();
+      return (0, XF.jsxs)(XF.Fragment, {
+        children: [(0, XF.jsx)(zF, {
+          code: sF(LF, yF, {
+            prompt: EF(`creatorMonetise:codePrompt_${LF}`),
+            grant: EF(`creatorMonetise:codeGrant_${LF}`)
           })
-        }), (0, vk.jsxs)("a", {
+        }), (0, XF.jsxs)("a", {
           className: "StudioMonetiseLink StudioMonetiseArrowLink",
-          href: Bk.h,
+          href: BF.i,
           target: "_blank",
           rel: "noopener noreferrer",
-          onClick: kk => {
-            (0, Ok.f)(kk, `${Yk.e}${Bk.h}`)
+          onClick: FF => {
+            (0, cF.f)(FF, `${KF.c}${BF.i}`)
           },
-          children: [Qk("creatorMonetise:codeExample"), (0, vk.jsx)(Hk.c, {
+          children: [EF("creatorMonetise:codeExample"), (0, XF.jsx)(pF.b, {
             name: "arrow-up-right-from-square"
           })]
         })]
       })
     }
-    var zk = Gk(9957),
-      Ak = Gk(9954);
+    var lF = yF(9903),
+      OF = yF(9901);
 
-    function yk(kk) {
+    function jF(FF) {
       let {
-        kind: mk,
-        product: Gk,
-        statusAction: hk,
-        form: xk,
-        assets: Jk,
-        skuFollowsName: dk,
-        iconFollowsName: jk,
-        showCode: Mk,
-        problemOf: nk,
-        update: ek,
-        showProblem: Uk,
-        onSkuTyped: gk,
-        onPickIcon: lk
-      } = kk;
+        kind: LF,
+        product: yF,
+        statusAction: VF,
+        form: ZF,
+        assets: uF,
+        skuFollowsName: HF,
+        iconFollowsName: rF,
+        showCode: AF,
+        problemOf: CF,
+        update: JF,
+        showProblem: eF,
+        onSkuTyped: bF,
+        onPickIcon: vF
+      } = FF;
       const {
-        t: pk
-      } = (0, ck.F)(), qk = (0, Qk.useRef)(null), Ck = null === Gk, Rk = "membership" === mk && null != (null === Gk || void 0 === Gk ? void 0 : Gk.live), Pk = nk("icon");
-      return (0, vk.jsxs)("div", {
+        t: QF
+      } = (0, UF.H)(), MF = (0, EF.useRef)(null), wF = null === yF, aF = "membership" === LF && null != (null === yF || void 0 === yF ? void 0 : yF.live), RF = CF("icon");
+      return (0, XF.jsxs)("div", {
         className: "CreatorProductEditorForm",
-        children: [null !== Gk && (0, vk.jsx)(zk.k, {
-          product: Gk,
-          action: hk
-        }), (0, vk.jsxs)("div", {
+        children: [null !== yF && (0, XF.jsx)(lF.h, {
+          product: yF,
+          action: VF
+        }), (0, XF.jsxs)("div", {
           className: "CreatorProductEditorTop",
           "data-pad-initial-area": !0,
-          children: [(0, vk.jsxs)(Zk.ab, {
+          children: [(0, XF.jsxs)(NF.R, {
             className: "CreatorProductEditorIcon",
-            ariaLabel: pk("creatorMonetise:iconChange"),
-            onClick: lk,
-            children: [(0, vk.jsx)(Ik.d, {
-              name: xk.icon,
-              assets: Jk
-            }), (0, vk.jsx)("span", {
+            ariaLabel: QF("creatorMonetise:iconChange"),
+            onClick: vF,
+            children: [(0, XF.jsx)(fF.e, {
+              name: ZF.icon,
+              assets: uF
+            }), (0, XF.jsx)("span", {
               className: "CreatorProductEditorIconLabel",
-              children: (0, vk.jsx)(Hk.c, {
+              children: (0, XF.jsx)(pF.b, {
                 name: "pen"
               })
             })]
-          }), (0, vk.jsx)(Ek.f, {
-            label: pk("creatorMonetise:nameLabel"),
-            problem: nk("name"),
-            children: (0, vk.jsx)(Lk.d, {
+          }), (0, XF.jsx)(WF.e, {
+            label: QF("creatorMonetise:nameLabel"),
+            problem: CF("name"),
+            children: (0, XF.jsx)(qF.e, {
               className: "CreatorProductEditorInput",
-              defaultValue: xk.name,
-              maxLength: Xk.p,
-              placeholderText: pk(`creatorMonetise:namePlaceholder_${mk}`),
-              onValueChange: kk => {
-                const Gk = jk ? {
-                  icon: (0, wk.r)(mk, kk)
+              defaultValue: ZF.name,
+              maxLength: GF.v,
+              placeholderText: QF(`creatorMonetise:namePlaceholder_${LF}`),
+              onValueChange: FF => {
+                const yF = rF ? {
+                  icon: (0, DF.m)(LF, FF)
                 } : {};
-                if (!dk) return void ek({
-                  name: kk,
-                  ...Gk
+                if (!HF) return void JF({
+                  name: FF,
+                  ...yF
                 });
-                const Qk = (0, wk.t)(kk);
-                qk.current && (qk.current.value = Qk), ek({
-                  name: kk,
-                  ...Gk,
-                  sku: Qk
+                const EF = (0, DF.p)(FF);
+                MF.current && (MF.current.value = EF), JF({
+                  name: FF,
+                  ...yF,
+                  sku: EF
                 })
               },
               onBlur: () => {
-                Uk("name")
+                eF("name")
               }
             })
           })]
-        }), null !== Pk && (0, vk.jsx)(Ek.f, {
-          problem: Pk
-        }), (0, vk.jsx)(Ek.f, {
-          label: pk(`creatorMonetise:descriptionLabel_${mk}`),
-          caption: xk.description.length >= .75 * Xk.f ? `${xk.description.length} / ${Xk.f}` : void 0,
-          problem: nk("description"),
-          children: (0, vk.jsx)(Lk.d, {
+        }), null !== RF && (0, XF.jsx)(WF.e, {
+          problem: RF
+        }), (0, XF.jsx)(WF.e, {
+          label: QF(`creatorMonetise:descriptionLabel_${LF}`),
+          caption: ZF.description.length >= .75 * GF.k ? `${ZF.description.length} / ${GF.k}` : void 0,
+          problem: CF("description"),
+          children: (0, XF.jsx)(qF.e, {
             className: "CreatorProductEditorInput CreatorProductEditorDescription",
             useTextarea: !0,
-            defaultValue: xk.description,
-            maxLength: Xk.f,
-            placeholderText: pk(`creatorMonetise:descriptionPlaceholder_${mk}`),
-            onValueChange: kk => {
-              ek({
-                description: kk
+            defaultValue: ZF.description,
+            maxLength: GF.k,
+            placeholderText: QF(`creatorMonetise:descriptionPlaceholder_${LF}`),
+            onValueChange: FF => {
+              JF({
+                description: FF
               })
             },
             onBlur: () => {
-              Uk("description")
+              eF("description")
             }
           })
-        }), (0, vk.jsx)(Fk, {
-          kind: mk,
-          price: xk.price,
-          locked: Rk,
-          problem: nk("price"),
-          onChange: kk => {
-            ek({
-              price: kk
+        }), (0, XF.jsx)(YF, {
+          kind: LF,
+          price: ZF.price,
+          locked: aF,
+          problem: CF("price"),
+          onChange: FF => {
+            JF({
+              price: FF
             })
           },
           onBlur: () => {
-            Uk("price")
+            eF("price")
           }
-        }), (0, vk.jsxs)(Ek.f, {
-          label: pk("creatorMonetise:skuLabel"),
-          caption: Ck ? pk("creatorMonetise:skuHint") : void 0,
-          problem: nk("sku"),
-          children: [Ck && (0, vk.jsx)(Lk.d, {
+        }), (0, XF.jsxs)(WF.e, {
+          label: QF("creatorMonetise:skuLabel"),
+          caption: wF ? QF("creatorMonetise:skuHint") : void 0,
+          problem: CF("sku"),
+          children: [wF && (0, XF.jsx)(qF.e, {
             className: "CreatorProductEditorInput CreatorProductEditorSku",
-            domRef: qk,
-            defaultValue: xk.sku,
-            maxLength: Xk.v,
-            placeholderText: "membership" === mk ? "vip" : "speed_boost",
+            domRef: MF,
+            defaultValue: ZF.sku,
+            maxLength: GF.A,
+            placeholderText: "membership" === LF ? "vip" : "speed_boost",
             autoCapitalize: "none",
             autoCorrect: "off",
-            onValueChange: kk => {
-              gk(), ek({
-                sku: kk
+            onValueChange: FF => {
+              bF(), JF({
+                sku: FF
               })
             },
             onBlur: () => {
-              Uk("sku")
+              eF("sku")
             }
-          }), !Ck && (0, vk.jsx)("div", {
+          }), !wF && (0, XF.jsx)("div", {
             className: "CreatorProductEditorSkuText",
-            children: xk.sku
+            children: ZF.sku
           })]
-        }), Mk && (0, vk.jsx)(Ek.f, {
-          label: pk("creatorMonetise:codeLabel"),
-          children: (0, vk.jsx)(Vk, {
-            kind: mk,
-            sku: xk.sku
+        }), AF && (0, XF.jsx)(WF.e, {
+          label: QF("creatorMonetise:codeLabel"),
+          children: (0, XF.jsx)(SF, {
+            kind: LF,
+            sku: ZF.sku
           })
         })]
       })
     }
 
-    function Fk(kk) {
+    function YF(FF) {
       let {
-        kind: mk,
-        price: Gk,
-        locked: Qk,
-        problem: hk,
-        onChange: xk,
-        onBlur: Hk
-      } = kk;
+        kind: LF,
+        price: yF,
+        locked: EF,
+        problem: VF,
+        onChange: ZF,
+        onBlur: pF
+      } = FF;
       const {
-        t: Jk
-      } = (0, ck.F)();
-      return (0, vk.jsx)(Ek.f, {
-        label: Jk(`creatorMonetise:priceLabel_${mk}`),
-        caption: Jk(Qk ? "creatorMonetise:membershipPriceLocked" : `creatorMonetise:priceHint_${mk}`, wk.g),
-        problem: hk,
-        children: (0, vk.jsxs)("div", {
+        t: uF
+      } = (0, UF.H)();
+      return (0, XF.jsx)(WF.e, {
+        label: uF(`creatorMonetise:priceLabel_${LF}`),
+        caption: uF(EF ? "creatorMonetise:membershipPriceLocked" : `creatorMonetise:priceHint_${LF}`, DF.e),
+        problem: VF,
+        children: (0, XF.jsxs)("div", {
           className: "CreatorProductEditorPrice",
-          children: [(0, vk.jsx)(Ak.b, {
-            kind: mk
-          }), Qk && (0, vk.jsx)("div", {
+          children: [(0, XF.jsx)(OF.e, {
+            kind: LF
+          }), EF && (0, XF.jsx)("div", {
             className: "CreatorProductEditorPriceLocked",
-            children: Gk
-          }), !Qk && (0, vk.jsx)(Lk.d, {
+            children: yF
+          }), !EF && (0, XF.jsx)(qF.e, {
             className: "CreatorProductEditorInput",
-            defaultValue: Gk,
+            defaultValue: yF,
             inputMode: "numeric",
-            maxLength: Xk.t[mk].max.toLocaleString("en").length + 1,
-            ariaLabel: Jk(`creatorMonetise:priceLabel_${mk}`),
-            onValueChange: xk,
-            onBlur: Hk
+            maxLength: GF.x[LF].max.toLocaleString("en").length + 1,
+            ariaLabel: uF(`creatorMonetise:priceLabel_${LF}`),
+            onValueChange: ZF,
+            onBlur: pF
           })]
         })
       })
     }
-    var fk = Gk(9933),
-      rk = Gk(9913),
-      sk = Gk(9708);
+    var xF = yF(9875),
+      TF = yF(9851),
+      iF = yF(9648);
 
-    function km(kk) {
+    function dF(FF) {
       let {
-        kind: mk,
-        game: Gk,
-        product: hk,
-        assets: xk,
-        onSaved: Hk,
-        close: Jk
-      } = kk;
+        kind: LF,
+        game: yF,
+        product: VF,
+        assets: ZF,
+        onSaved: pF,
+        close: uF
+      } = FF;
       const {
-        t: dk
-      } = (0, ck.F)(), {
-        userContext: jk
-      } = (0, lk.b)(), Mk = null === hk, [nk, ek] = (0, Qk.useState)((() => null === hk ? (0, wk.x)(mk) : (0, wk.d)(hk))), [Xk, Uk] = (0, Qk.useState)(new Set), [qk, Ck] = (0, Qk.useState)(!1), [Rk, Pk] = (0, Qk.useState)(!1), [Lk, ik] = (0, Qk.useState)(!1), [Ik, Sk] = (0, Qk.useState)(!1), [uk, Dk] = (0, Qk.useState)(!1), [Ek, Yk] = (0, Qk.useState)(null);
-      (0, Qk.useEffect)((() => {
-        if (Mk) return (0, pk.h)((() => {
-          (0, Tk.g)()
+        t: HF
+      } = (0, UF.H)(), {
+        userContext: rF
+      } = (0, vF.e)(), AF = null === VF, [CF, JF] = (0, EF.useState)((() => null === VF ? (0, DF.y)(LF) : (0, DF.c)(VF))), [GF, eF] = (0, EF.useState)(new Set), [MF, wF] = (0, EF.useState)(!1), [aF, RF] = (0, EF.useState)(!1), [qF, gF] = (0, EF.useState)(!1), [fF, kF] = (0, EF.useState)(!1), [PF, nF] = (0, EF.useState)(!1), [WF, KF] = (0, EF.useState)(null);
+      (0, EF.useEffect)((() => {
+        if (AF) return (0, QF.i)((() => {
+          (0, tF.h)()
         }))
-      }), [Mk]);
-      const Ok = (0, wk.i)(mk, nk, Mk ? Gk.products : null),
-        Kk = Object.keys(Ok).length > 0,
-        bk = (0, wk.v)(hk, nk),
-        tk = kk => {
-          Yk(null), ek((mk => ({
-            ...mk,
-            ...kk
+      }), [AF]);
+      const cF = (0, DF.f)(LF, CF, AF ? yF.products : null),
+        mF = Object.keys(cF).length > 0,
+        hF = (0, DF.t)(VF, CF),
+        zF = FF => {
+          KF(null), JF((LF => ({
+            ...LF,
+            ...FF
           })))
         },
-        Bk = kk => {
-          Hk(kk), Jk()
+        BF = FF => {
+          pF(FF), uF()
         },
-        Nk = kk => {
-          Dk(!0), Yk(null), (0, sk.l)(jk, {
-            schematicId: Gk.schematicId,
-            sku: nk.sku,
-            kind: mk,
-            listing: kk,
-            ...null === hk ? {} : {
-              expectedVersion: hk.version
+        oF = FF => {
+          nF(!0), KF(null), (0, iF.n)(rF, {
+            schematicId: yF.schematicId,
+            sku: CF.sku,
+            kind: LF,
+            listing: FF,
+            ...null === VF ? {} : {
+              expectedVersion: VF.version
             }
-          }).then((Gk => {
-            if ("saved" !== Gk.outcome) {
-              if ("conflict" === Gk.outcome && null !== Gk.product) {
-                if (Gk.product.kind === mk && (0, wk.w)(Gk.product, kk) && null === Gk.product.rejectionReason) return void Bk(Gk.product);
-                Hk(Gk.product)
+          }).then((yF => {
+            if ("saved" !== yF.outcome) {
+              if ("conflict" === yF.outcome && null !== yF.product) {
+                if (yF.product.kind === LF && (0, DF.w)(yF.product, FF) && null === yF.product.rejectionReason) return void BF(yF.product);
+                pF(yF.product)
               }
-              Yk((0, wk.u)(Gk, Mk)), Dk(!1)
-            } else Bk(Gk.product)
-          })).catch((kk => {
-            console.error("Failed to save a creator product", kk), Yk({
+              KF((0, DF.q)(yF, AF)), nF(!1)
+            } else BF(yF.product)
+          })).catch((FF => {
+            console.error("Failed to save a creator product", FF), KF({
               field: null,
               key: "creatorMonetise:saveFailed"
-            }), Dk(!1)
+            }), nF(!1)
           }))
         },
-        Wk = null === hk ? null : hk.live,
-        Vk = null !== hk && null !== Wk && (null !== hk.draft || (0, rk.s)(hk)) && (0, vk.jsx)(Zk.ab, {
+        sF = null === VF ? null : VF.live,
+        SF = null !== VF && null !== sF && (null !== VF.draft || (0, TF.l)(VF)) && (0, XF.jsx)(NF.R, {
           className: "CreatorProductEditorBackToLive",
-          disabled: uk,
+          disabled: PF,
           onClick: () => {
-            Nk(Wk)
+            oF(sF)
           },
-          children: dk(null === hk.draft ? "creatorMonetise:dismissRejection" : "creatorMonetise:withdrawChange")
+          children: HF(null === VF.draft ? "creatorMonetise:dismissRejection" : "creatorMonetise:withdrawChange")
         }),
-        zk = kk => {
-          Dk(!0), Yk(null), kk.then((kk => {
+        lF = FF => {
+          nF(!0), KF(null), FF.then((FF => {
             const {
-              product: mk,
-              problemKey: Gk
-            } = "deleted" in kk ? {
+              product: LF,
+              problemKey: yF
+            } = "deleted" in FF ? {
               product: null,
               problemKey: "creatorMonetise:saveConflict"
-            } : kk;
-            null !== Gk || null === mk ? (null !== mk && Hk(mk), Sk(!1), Yk({
+            } : FF;
+            null !== yF || null === LF ? (null !== LF && pF(LF), kF(!1), KF({
               field: null,
-              key: null !== Gk && void 0 !== Gk ? Gk : "creatorMonetise:saveFailed"
-            }), Dk(!1)) : Bk(mk)
+              key: null !== yF && void 0 !== yF ? yF : "creatorMonetise:saveFailed"
+            }), nF(!1)) : BF(LF)
           }))
         },
-        Ak = null !== Ek && null === Ek.field && (0, vk.jsx)("div", {
+        OF = null !== WF && null === WF.field && (0, XF.jsx)("div", {
           className: "CreatorProductEditorAnswer",
-          children: dk(Ek.key, wk.g)
+          children: HF(WF.key, DF.e)
         }),
-        Fk = null !== hk && (0, vk.jsxs)(vk.Fragment, {
-          children: [Vk, (0, vk.jsx)(fk.b, {
-            product: hk,
-            disabled: uk,
+        YF = null !== VF && (0, XF.jsxs)(XF.Fragment, {
+          children: [SF, (0, XF.jsx)(xF.e, {
+            product: VF,
+            disabled: PF,
             asDeveloper: !1,
             askStop: () => {
-              Yk(null), Sk(!0)
+              KF(null), kF(!0)
             },
-            act: zk
+            act: lF
           })]
         }),
-        km = `creatorMonetise:${Mk?"add":"edit"}Title_${mk}`;
-      return Ik && null !== hk ? (0, vk.jsx)(fk.e, {
-        product: hk,
-        saving: uk,
-        answer: Ak,
-        act: zk,
+        dF = `creatorMonetise:${AF?"add":"edit"}Title_${LF}`;
+      return fF && null !== VF ? (0, XF.jsx)(xF.g, {
+        product: VF,
+        saving: PF,
+        answer: OF,
+        act: lF,
         onKeep: () => {
-          Sk(!1)
+          kF(!1)
         }
-      }) : (0, vk.jsxs)(gk.i, {
-        close: Jk,
+      }) : (0, XF.jsxs)(bF.h, {
+        close: uF,
         className: "CreatorProductEditor",
-        title: Rk ? "creatorMonetise:iconTitle" : km,
+        title: aF ? "creatorMonetise:iconTitle" : dF,
         padStartsOn: "content",
-        confirm: Rk ? void 0 : {
+        confirm: aF ? void 0 : {
           text: "creatorMonetise:sendForReview",
-          disabled: bk || uk,
-          loading: uk,
+          disabled: hF || PF,
+          loading: PF,
           onClick: () => {
-            Kk ? Uk(new Set(Object.keys(Ok))) : Nk((0, wk.l)(nk))
+            mF ? eF(new Set(Object.keys(cF))) : oF((0, DF.h)(CF))
           }
         },
-        cancel: Rk ? {
+        cancel: aF ? {
           text: "general:back",
           onClick: () => {
-            Pk(!1)
+            RF(!1)
           }
         } : {
           text: "general:cancel",
-          onClick: Jk
+          onClick: uF
         },
-        footer: Ak,
-        children: [Rk && (0, vk.jsx)(ak, {
-          picked: nk.icon,
-          assets: xk,
-          onPick: kk => {
-            tk({
-              icon: kk
-            }), ik(!0), Pk(!1)
+        footer: OF,
+        children: [aF && (0, XF.jsx)(IF, {
+          picked: CF.icon,
+          assets: ZF,
+          onPick: FF => {
+            zF({
+              icon: FF
+            }), gF(!0), RF(!1)
           }
-        }), !Rk && (0, vk.jsx)(yk, {
-          kind: mk,
-          product: hk,
-          statusAction: Fk,
-          form: nk,
-          assets: xk,
-          skuFollowsName: Mk && !qk,
-          iconFollowsName: Mk && !Lk,
-          showCode: void 0 === Ok.sku,
-          problemOf: kk => {
-            if ((null === Ek || void 0 === Ek ? void 0 : Ek.field) === kk) return dk(Ek.key, wk.g);
-            const mk = Xk.has(kk) ? Ok[kk] : void 0;
-            return void 0 === mk ? null : dk(mk, wk.g)
+        }), !aF && (0, XF.jsx)(jF, {
+          kind: LF,
+          product: VF,
+          statusAction: YF,
+          form: CF,
+          assets: ZF,
+          skuFollowsName: AF && !MF,
+          iconFollowsName: AF && !qF,
+          showCode: void 0 === cF.sku,
+          problemOf: FF => {
+            if ((null === WF || void 0 === WF ? void 0 : WF.field) === FF) return HF(WF.key, DF.e);
+            const LF = GF.has(FF) ? cF[FF] : void 0;
+            return void 0 === LF ? null : HF(LF, DF.e)
           },
-          update: tk,
-          showProblem: kk => {
-            Uk((mk => new Set([...mk, kk])))
+          update: zF,
+          showProblem: FF => {
+            eF((LF => new Set([...LF, FF])))
           },
           onSkuTyped: () => {
-            Ck(!0)
+            wF(!0)
           },
           onPickIcon: () => {
-            Pk(!0)
+            RF(!0)
           }
         })]
       })
     }
-    var mm = Gk(9930);
-    const Gm = ["emptyStepAdd_product", "emptyStepSell_product", "emptyStepReview_product"];
+    var FL = yF(9866);
+    const LL = ["emptyStepAdd_product", "emptyStepSell_product", "emptyStepReview_product"];
 
-    function Qm(kk) {
+    function yL(FF) {
       let {
-        rD: mk
-      } = kk;
+        cD: LF
+      } = FF;
       const {
-        t: Gk
-      } = (0, ck.F)();
-      return (0, vk.jsxs)(Uk.c, {
+        t: yF
+      } = (0, UF.H)();
+      return (0, XF.jsxs)(eF.d, {
         level: 2,
         surface: "card",
         className: "CreatorProductEmpty",
-        children: [(0, vk.jsx)("ol", {
+        children: [(0, XF.jsx)("ol", {
           className: "CreatorProductEmptySteps",
-          children: Gm.map(((kk, mk) => (0, vk.jsxs)("li", {
-            children: [(0, vk.jsx)("span", {
+          children: LL.map(((FF, LF) => (0, XF.jsxs)("li", {
+            children: [(0, XF.jsx)("span", {
               className: "CreatorProductEmptyStepNumber",
-              children: mk + 1
-            }), Gk(`creatorMonetise:${kk}`)]
-          }, kk)))
-        }), (0, vk.jsxs)(Zk.k, {
+              children: LF + 1
+            }), yF(`creatorMonetise:${FF}`)]
+          }, FF)))
+        }), (0, XF.jsxs)(NF.i, {
           className: "CreatorProductEmptyAdd",
-          onClick: mk,
-          children: [(0, vk.jsx)(Hk.c, {
+          onClick: LF,
+          children: [(0, XF.jsx)(pF.b, {
             name: "plus"
-          }), Gk("creatorMonetise:add_product")]
+          }), yF("creatorMonetise:add_product")]
         })]
       })
     }
 
-    function hm(kk) {
-      var mk;
+    function EL(FF) {
+      var LF;
       let {
-        kind: Gk,
-        game: hk,
-        countBySku: xk,
-        assets: Jk,
-        canEdit: dk,
-        isDeveloper: jk,
-        onProduct: Mk,
-        onDeleted: nk
-      } = kk;
+        kind: yF,
+        game: VF,
+        countBySku: ZF,
+        assets: uF,
+        canEdit: HF,
+        isDeveloper: rF,
+        onProduct: AF,
+        onDeleted: CF
+      } = FF;
       const {
-        t: ek
-      } = (0, ck.F)(), [Uk, gk] = (0, Qk.useState)(void 0), lk = (0, Qk.useMemo)((() => (0, rk.D)(hk.products.filter((kk => kk.kind === Gk)))), [hk.products, Gk]), pk = lk.filter((kk => "approved" === kk.status || "pendingReview" === kk.status)).length >= Xk.h[Gk], qk = dk && "product" === Gk && 0 === lk.length, Ck = (0, Qk.useCallback)((kk => {
-        gk(kk)
-      }), []), Rk = (0, Qk.useCallback)((() => {
-        gk(null)
-      }), []), Pk = (0, Qk.useCallback)((() => {
-        gk(void 0)
-      }), []), Lk = void 0 === Uk || null === Uk ? null : null !== (mk = lk.find((kk => kk.sku === Uk))) && void 0 !== mk ? mk : null;
-      return (0, vk.jsxs)("section", {
+        t: JF
+      } = (0, UF.H)(), [eF, bF] = (0, EF.useState)(void 0), vF = (0, EF.useMemo)((() => (0, TF.y)(VF.products.filter((FF => FF.kind === yF)))), [VF.products, yF]), QF = vF.filter((FF => "approved" === FF.status || "pendingReview" === FF.status)).length >= GF.p[yF], MF = HF && "product" === yF && 0 === vF.length, wF = (0, EF.useCallback)((FF => {
+        bF(FF)
+      }), []), aF = (0, EF.useCallback)((() => {
+        bF(null)
+      }), []), RF = (0, EF.useCallback)((() => {
+        bF(void 0)
+      }), []), qF = void 0 === eF || null === eF ? null : null !== (LF = vF.find((FF => FF.sku === eF))) && void 0 !== LF ? LF : null;
+      return (0, XF.jsxs)("section", {
         className: "StudioMonetiseSection",
-        children: [(0, vk.jsxs)("div", {
+        children: [(0, XF.jsxs)("div", {
           className: "CreatorProductListHead",
-          children: [(0, vk.jsxs)("div", {
+          children: [(0, XF.jsxs)("div", {
             className: "CreatorProductListTitle",
-            children: [(0, vk.jsxs)("h2", {
+            children: [(0, XF.jsxs)("h2", {
               className: "StudioMonetiseSectionTitle",
-              children: [(0, vk.jsx)(Ak.b, {
-                kind: Gk
-              }), ek(`creatorMonetise:${Gk}sTitle`)]
-            }), 0 === lk.length && (0, vk.jsx)("p", {
+              children: [(0, XF.jsx)(OF.e, {
+                kind: yF
+              }), JF(`creatorMonetise:${yF}sTitle`)]
+            }), 0 === vF.length && (0, XF.jsx)("p", {
               className: "StudioMonetiseSectionIntro",
-              children: ek(`creatorMonetise:${Gk}sBody`)
-            }), "membership" === Gk && dk && (0, vk.jsx)("p", {
+              children: JF(`creatorMonetise:${yF}sBody`)
+            }), "membership" === yF && HF && (0, XF.jsx)("p", {
               className: "StudioMonetiseSectionIntro",
-              children: ek("creatorMonetise:membershipsBarSoon")
+              children: JF("creatorMonetise:membershipsBarSoon")
             })]
-          }), dk && !qk && (0, vk.jsxs)(Zk.d, {
+          }), HF && !MF && (0, XF.jsxs)(NF.d, {
             className: "CreatorProductListAdd",
-            disabled: pk,
-            onClick: Rk,
-            children: [(0, vk.jsx)(Hk.c, {
+            disabled: QF,
+            onClick: aF,
+            children: [(0, XF.jsx)(pF.b, {
               name: "plus"
-            }), ek(`creatorMonetise:add_${Gk}`)]
+            }), JF(`creatorMonetise:add_${yF}`)]
           })]
-        }), dk && pk && (0, vk.jsx)("div", {
+        }), HF && QF && (0, XF.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: ek(`creatorMonetise:full_${Gk}`, {
-            count: Xk.h[Gk]
+          children: JF(`creatorMonetise:full_${yF}`, {
+            count: GF.p[yF]
           })
-        }), 0 === lk.length && !dk && (0, vk.jsx)("div", {
+        }), 0 === vF.length && !HF && (0, XF.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: ek(`creatorMonetise:none_${Gk}`)
-        }), qk && (0, vk.jsx)(Qm, {
-          rD: Rk
-        }), lk.length > 0 && (0, vk.jsx)("ul", {
+          children: JF(`creatorMonetise:none_${yF}`)
+        }), MF && (0, XF.jsx)(yL, {
+          cD: aF
+        }), vF.length > 0 && (0, XF.jsx)("ul", {
           className: "CreatorProductRows",
-          children: lk.map((kk => {
-            var mk;
-            return (0, vk.jsx)(mm.b, {
-              product: kk,
-              count: null === xk ? null : null !== (mk = xk.get(kk.sku)) && void 0 !== mk ? mk : 0,
-              assets: Jk,
-              isDeveloper: jk,
-              onEdit: dk ? Ck : void 0,
-              onProduct: Mk,
-              onDeleted: nk
-            }, kk.sku)
+          children: vF.map((FF => {
+            var LF;
+            return (0, XF.jsx)(FL.e, {
+              product: FF,
+              count: null === ZF ? null : null !== (LF = ZF.get(FF.sku)) && void 0 !== LF ? LF : 0,
+              assets: uF,
+              isDeveloper: rF,
+              onEdit: HF ? wF : void 0,
+              onProduct: AF,
+              onDeleted: CF
+            }, FF.sku)
           }))
-        }), void 0 !== Uk && (null === Uk || null !== Lk) && (0, vk.jsx)(km, {
-          kind: Gk,
-          game: hk,
-          product: Lk,
-          assets: Jk,
-          onSaved: Mk,
-          close: Pk
+        }), void 0 !== eF && (null === eF || null !== qF) && (0, XF.jsx)(dF, {
+          kind: yF,
+          game: VF,
+          product: qF,
+          assets: uF,
+          onSaved: AF,
+          close: RF
         })]
       })
     }
-    var cm = Gk(439),
-      xm = Gk(4204),
-      Hm = Gk(9672);
-    const Jm = [{
+    var VL = yF(430),
+      UL = yF(4183),
+      ZL = yF(9609);
+    const pL = [{
         id: "superGems",
-        icon: (0, vk.jsx)(xm.g, {}),
+        icon: (0, XF.jsx)(UL.n, {}),
         lead: !0
       }, {
         id: "members",
-        icon: (0, vk.jsx)(Hk.c, {
+        icon: (0, XF.jsx)(pF.b, {
           name: "user-group"
         })
       }, {
         id: "coresDelegated",
-        icon: (0, vk.jsx)(xm.e, {})
+        icon: (0, XF.jsx)(UL.h, {})
       }],
-      dm = [{
+      uL = [{
         id: "total",
-        icon: (0, vk.jsx)(Hk.c, {
+        icon: (0, XF.jsx)(pF.b, {
           name: "coins"
         }),
         lead: !0
-      }, ...Hm.f];
+      }, ...ZL.g];
 
-    function Zm(kk) {
+    function HL(FF) {
       let {
-        label: mk,
-        icon: Gk,
-        value: Qk,
-        lead: hk
-      } = kk;
-      return (0, vk.jsxs)(Uk.c, {
+        label: LF,
+        icon: yF,
+        value: EF,
+        lead: VF
+      } = FF;
+      return (0, XF.jsxs)(eF.d, {
         level: 2,
         surface: "card",
         as: "li",
-        className: Ck()("StudioMonetiseSalesStat", {
-          StudioMonetiseSalesStatLead: hk
+        className: wF()("StudioMonetiseSalesStat", {
+          StudioMonetiseSalesStatLead: VF
         }),
-        children: [(0, vk.jsxs)("span", {
+        children: [(0, XF.jsxs)("span", {
           className: "StudioMonetiseSalesStatLabel",
-          children: [Gk, mk]
-        }), (0, vk.jsx)("span", {
+          children: [yF, LF]
+        }), (0, XF.jsx)("span", {
           className: "StudioMonetiseSalesStatValue",
-          children: Qk
+          children: EF
         })]
       })
     }
 
-    function jm(kk) {
+    function NL(FF) {
       let {
-        state: mk,
-        hasApproved: Gk,
-        earnings: Qk
-      } = kk;
+        state: LF,
+        hasApproved: yF,
+        earnings: EF
+      } = FF;
       const {
-        t: hk
-      } = (0, ck.F)(), xk = "loaded" === mk.status && (mk.data.superGems > 0 || mk.data.bySku.length > 0);
-      return Gk || xk || "error" === mk.status ? (0, vk.jsxs)("section", {
+        t: VF
+      } = (0, UF.H)(), ZF = "loaded" === LF.status && (LF.data.superGems > 0 || LF.data.bySku.length > 0);
+      return yF || ZF || "error" === LF.status ? (0, XF.jsxs)("section", {
         className: "StudioMonetiseSection StudioMonetiseSales",
-        children: [(0, vk.jsxs)("h2", {
+        children: [(0, XF.jsxs)("h2", {
           className: "StudioMonetiseSectionTitle",
-          children: [(0, vk.jsx)(Hk.c, {
+          children: [(0, XF.jsx)(pF.b, {
             name: "coins"
-          }), hk("creatorMonetise:salesTitle")]
-        }), (0, vk.jsx)("ul", {
+          }), VF("creatorMonetise:salesTitle")]
+        }), (0, XF.jsx)("ul", {
           className: "StudioMonetiseSalesStats",
-          children: Jm.map((kk => {
+          children: pL.map((FF => {
             let {
-              id: Gk,
-              icon: Qk,
-              lead: ck
-            } = kk;
-            return (0, vk.jsx)(Zm, {
-              label: hk(`creatorMonetise:sales_${Gk}`),
-              icon: Qk,
-              value: "loaded" === mk.status ? mk.data[Gk].toLocaleString() : "\u2026",
-              lead: ck
-            }, Gk)
+              id: yF,
+              icon: EF,
+              lead: UF
+            } = FF;
+            return (0, XF.jsx)(HL, {
+              label: VF(`creatorMonetise:sales_${yF}`),
+              icon: EF,
+              value: "loaded" === LF.status ? LF.data[yF].toLocaleString() : "\u2026",
+              lead: UF
+            }, yF)
           }))
-        }), "error" === mk.status && (0, vk.jsx)("p", {
+        }), "error" === LF.status && (0, XF.jsx)("p", {
           className: "StudioMonetiseSalesNote",
-          children: hk("creatorMonetise:salesFailed")
-        }), null !== Qk && (0, vk.jsxs)(vk.Fragment, {
-          children: [(0, vk.jsx)("ul", {
+          children: VF("creatorMonetise:salesFailed")
+        }), null !== EF && (0, XF.jsxs)(XF.Fragment, {
+          children: [(0, XF.jsx)("ul", {
             className: "StudioMonetiseSalesStats",
-            children: dm.map((kk => {
+            children: uL.map((FF => {
               let {
-                id: mk,
-                icon: Gk,
-                lead: ck
-              } = kk;
-              return (0, vk.jsx)(Zm, {
-                label: hk(`creatorMonetise:earningsPerPlayer_${mk}`),
-                icon: Gk,
-                value: (0, Hm.g)(Qk[mk]),
-                lead: ck
-              }, mk)
+                id: LF,
+                icon: yF,
+                lead: UF
+              } = FF;
+              return (0, XF.jsx)(HL, {
+                label: VF(`creatorMonetise:earningsPerPlayer_${LF}`),
+                icon: yF,
+                value: (0, ZL.j)(EF[LF]),
+                lead: UF
+              }, LF)
             }))
-          }), (0, vk.jsx)("p", {
+          }), (0, XF.jsx)("p", {
             className: "StudioMonetiseSalesNote",
-            children: hk("creatorMonetise:earningsPerPlayerNote", {
-              days: cm.nb
+            children: VF("creatorMonetise:earningsPerPlayerNote", {
+              days: VL.jb
             })
           })]
-        }), null === Qk && (0, vk.jsx)("p", {
+        }), null === EF && (0, XF.jsx)("p", {
           className: "StudioMonetiseSalesNote",
-          children: hk("creatorMonetise:earningsPerPlayerNone", {
-            days: cm.nb
+          children: VF("creatorMonetise:earningsPerPlayerNone", {
+            days: VL.jb
           })
         })]
       }) : null
     }
-    const Mm = [];
+    const rL = [];
 
-    function nm(kk) {
+    function AL(FF) {
       let {
-        status: mk
-      } = kk;
+        status: LF
+      } = FF;
       const {
-        t: Gk
-      } = (0, ck.F)(), [xk, Jk] = (0, Qk.useState)(!1), dk = (0, ek.o)(mk, !0).canAccept && hk.e, nk = (0, vk.jsxs)(vk.Fragment, {
-        children: [(0, vk.jsx)(Hk.c, {
-          name: ek.n.icon
-        }), Gk(ek.n.labelKey)]
+        t: yF
+      } = (0, UF.H)(), [ZF, uF] = (0, EF.useState)(!1), HF = (0, JF.x)(LF, !0).canAccept && VF.d, CF = (0, XF.jsxs)(XF.Fragment, {
+        children: [(0, XF.jsx)(pF.b, {
+          name: JF.u.icon
+        }), yF(JF.u.labelKey)]
       });
-      return (0, vk.jsxs)("div", {
+      return (0, XF.jsxs)("div", {
         className: "StudioGameMonetiseEnable",
-        children: [(0, vk.jsx)("p", {
-          children: Gk(null !== mk.agreement ? "creatorMonetise:reacceptLine" : ek.n.lineKey)
-        }), dk && (0, vk.jsx)(Zk.k, {
+        children: [(0, XF.jsx)("p", {
+          children: yF(null !== LF.agreement ? "creatorMonetise:reacceptLine" : JF.u.lineKey)
+        }), HF && (0, XF.jsx)(NF.i, {
           onClick: () => {
-            Jk(!0)
+            uF(!0)
           },
-          children: nk
-        }), !dk && (0, vk.jsx)(Zk.k, {
-          to: jk.u.monetise,
-          children: nk
-        }), xk && (0, vk.jsx)(Mk.b, {
+          children: CF
+        }), !HF && (0, XF.jsx)(NF.i, {
+          to: rF.r.monetise,
+          children: CF
+        }), ZF && (0, XF.jsx)(AF.b, {
           close: () => {
-            Jk(!1)
+            uF(!1)
           },
           mode: {
             kind: "accept"
@@ -818,213 +818,213 @@ export const modules = {
       })
     }
 
-    function em(kk) {
+    function CL(FF) {
       let {
-        schematicId: mk,
-        gameName: Gk,
-        published: hk,
-        earnings: dk,
-        isOwner: Zk,
-        isDeveloper: jk
-      } = kk;
+        schematicId: LF,
+        gameName: yF,
+        published: VF,
+        earnings: HF,
+        isOwner: NF,
+        isDeveloper: rF
+      } = FF;
       const {
-        t: Mk
-      } = (0, ck.F)(), {
-        state: nk,
-        onProduct: ek,
-        onDeleted: Xk
-      } = (0, sk.m)(mk), Uk = (0, sk.s)(mk), gk = (0, Qk.useMemo)((() => "loaded" === Uk.status ? new Map(Uk.data.bySku.map((kk => {
+        t: AF
+      } = (0, UF.H)(), {
+        state: CF,
+        onProduct: JF,
+        onDeleted: GF
+      } = (0, iF.q)(LF), eF = (0, iF.w)(LF), bF = (0, EF.useMemo)((() => "loaded" === eF.status ? new Map(eF.data.bySku.map((FF => {
         let {
-          sku: mk,
-          count: Gk
-        } = kk;
-        return [mk, Gk]
-      }))) : null), [Uk]), lk = (0, xk.e)(), pk = "loaded" === nk.status ? nk.data.products : Mm, qk = (0, Qk.useMemo)((() => ({
-        schematicId: mk,
-        name: Gk,
-        published: hk,
-        products: pk
-      })), [mk, Gk, hk, pk]);
-      if ("loading" === nk.status) return (0, vk.jsx)("div", {
+          sku: LF,
+          count: yF
+        } = FF;
+        return [LF, yF]
+      }))) : null), [eF]), vF = (0, ZF.d)(), QF = "loaded" === CF.status ? CF.data.products : rL, MF = (0, EF.useMemo)((() => ({
+        schematicId: LF,
+        name: yF,
+        published: VF,
+        products: QF
+      })), [LF, yF, VF, QF]);
+      if ("loading" === CF.status) return (0, XF.jsx)("div", {
         className: "StudioPageLoader",
-        children: (0, vk.jsx)(Jk.b, {})
+        children: (0, XF.jsx)(uF.c, {})
       });
-      if ("error" === nk.status) return (0, vk.jsx)("div", {
+      if ("error" === CF.status) return (0, XF.jsx)("div", {
         className: "StudioPageMessage",
-        children: Mk("creatorMonetise:productsFailed")
+        children: AF("creatorMonetise:productsFailed")
       });
-      const Ck = pk.some((kk => "approved" === kk.status)),
-        Rk = jk && !Zk && pk.some((kk => (0, rk.p)(kk)));
-      return (0, vk.jsxs)(vk.Fragment, {
-        children: [Rk && (0, vk.jsx)("div", {
+      const wF = QF.some((FF => "approved" === FF.status)),
+        aF = rF && !NF && QF.some((FF => (0, TF.j)(FF)));
+      return (0, XF.jsxs)(XF.Fragment, {
+        children: [aF && (0, XF.jsx)("div", {
           className: "StudioMonetiseDevNote SmallTextLight",
-          children: Mk("creatorMonetise:devOnly")
-        }), Ck && !hk && (0, vk.jsxs)("div", {
+          children: AF("creatorMonetise:devOnly")
+        }), wF && !VF && (0, XF.jsxs)("div", {
           className: "StudioMonetiseNotice",
-          children: [(0, vk.jsx)(Hk.c, {
+          children: [(0, XF.jsx)(pF.b, {
             name: "lock"
-          }), Mk("creatorMonetise:gameUnpublished")]
-        }), (0, vk.jsx)(jm, {
-          state: Uk,
-          hasApproved: Ck,
-          earnings: dk
-        }), (0, vk.jsx)(hm, {
+          }), AF("creatorMonetise:gameUnpublished")]
+        }), (0, XF.jsx)(NL, {
+          state: eF,
+          hasApproved: wF,
+          earnings: HF
+        }), (0, XF.jsx)(EL, {
           kind: "product",
-          game: qk,
-          countBySku: gk,
-          assets: lk,
-          canEdit: Zk,
-          isDeveloper: jk,
-          onProduct: ek,
-          onDeleted: Xk
-        }), (0, vk.jsx)(hm, {
+          game: MF,
+          countBySku: bF,
+          assets: vF,
+          canEdit: NF,
+          isDeveloper: rF,
+          onProduct: JF,
+          onDeleted: GF
+        }), (0, XF.jsx)(EL, {
           kind: "membership",
-          game: qk,
-          countBySku: gk,
-          assets: lk,
-          canEdit: Zk,
-          isDeveloper: jk,
-          onProduct: ek,
-          onDeleted: Xk
-        }), jk && !Zk && (0, vk.jsx)(Xm, {
-          ownerDbId: nk.data.ownerDbId
+          game: MF,
+          countBySku: bF,
+          assets: vF,
+          canEdit: NF,
+          isDeveloper: rF,
+          onProduct: JF,
+          onDeleted: GF
+        }), rF && !NF && (0, XF.jsx)(JL, {
+          ownerDbId: CF.data.ownerDbId
         })]
       })
     }
 
-    function Xm(kk) {
+    function JL(FF) {
       let {
-        ownerDbId: mk
-      } = kk;
+        ownerDbId: LF
+      } = FF;
       const {
-        t: Gk
-      } = (0, ck.F)();
-      return (0, vk.jsxs)(dk.LinkPreserveSearch, {
+        t: yF
+      } = (0, UF.H)();
+      return (0, XF.jsxs)(HF.LinkPreserveSearch, {
         className: "StudioMonetiseLink StudioMonetiseArrowLink",
-        to: (0, Bk.c)(mk),
-        children: [Gk("creatorMonetise:creatorDashboard"), (0, vk.jsx)(Hk.c, {
+        to: (0, BF.b)(LF),
+        children: [yF("creatorMonetise:creatorDashboard"), (0, XF.jsx)(pF.b, {
           name: "arrow-right"
         })]
       })
     }
 
-    function Um(kk) {
+    function GL(FF) {
       let {
-        isDeveloper: mk,
-        ...Gk
-      } = kk;
+        isDeveloper: LF,
+        ...yF
+      } = FF;
       const {
-        t: Qk
-      } = (0, ck.F)(), hk = (0, ek.r)(void 0, {
+        t: EF
+      } = (0, UF.H)(), VF = (0, JF.A)(void 0, {
         refresh: !0
       });
-      if ("loading" === hk.kind) return (0, vk.jsx)("div", {
+      if ("loading" === VF.kind) return (0, XF.jsx)("div", {
         className: "StudioPageLoader",
-        children: (0, vk.jsx)(Jk.b, {})
+        children: (0, XF.jsx)(uF.c, {})
       });
-      if ("error" === hk.kind) return (0, vk.jsx)("div", {
+      if ("error" === VF.kind) return (0, XF.jsx)("div", {
         className: "StudioPageMessage",
-        children: Qk("creatorMonetise:failedToLoad")
+        children: EF("creatorMonetise:failedToLoad")
       });
       const {
-        tab: xk
-      } = hk.status;
-      return (0, vk.jsxs)(vk.Fragment, {
-        children: ["monetiseManage" === xk && (0, vk.jsx)(em, {
-          ...Gk,
+        tab: ZF
+      } = VF.status;
+      return (0, XF.jsxs)(XF.Fragment, {
+        children: ["monetiseManage" === ZF && (0, XF.jsx)(CL, {
+          ...yF,
           isOwner: !0,
-          isDeveloper: mk
-        }), "monetiseRevoked" === xk && (0, vk.jsx)(nk.c, {
-          status: hk.status
-        }), "monetiseOnboarding" === xk && (0, vk.jsx)(nm, {
-          status: hk.status
-        }), null === xk && (0, vk.jsx)("div", {
+          isDeveloper: LF
+        }), "monetiseRevoked" === ZF && (0, XF.jsx)(CF.b, {
+          status: VF.status
+        }), "monetiseOnboarding" === ZF && (0, XF.jsx)(AL, {
+          status: VF.status
+        }), null === ZF && (0, XF.jsx)("div", {
           className: "StudioPageMessage",
-          children: Qk("creatorMonetise:notOpenYet")
+          children: EF("creatorMonetise:notOpenYet")
         })]
       })
     }
 
-    function gm(kk) {
+    function eL(FF) {
       let {
-        isOwner: mk,
-        isDeveloper: Gk,
-        ...Qk
-      } = kk;
-      return (0, vk.jsxs)("div", {
+        isOwner: LF,
+        isDeveloper: yF,
+        ...EF
+      } = FF;
+      return (0, XF.jsxs)("div", {
         className: "StudioMonetise StudioGameMonetise",
-        children: [mk && (0, vk.jsx)(Um, {
-          ...Qk,
-          isDeveloper: Gk
-        }), !mk && (0, vk.jsx)(em, {
-          ...Qk,
+        children: [LF && (0, XF.jsx)(GL, {
+          ...EF,
+          isDeveloper: yF
+        }), !LF && (0, XF.jsx)(CL, {
+          ...EF,
           isOwner: !1,
-          isDeveloper: Gk
+          isDeveloper: yF
         })]
       })
     }
   },
-  9672: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => jk,
-      f: () => Zk,
-      g: () => dk
+  9609: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => rF,
+      g: () => NF,
+      j: () => HF
     });
-    var Qk = Gk(9661),
-      hk = Gk(434),
-      ck = Gk(1424),
-      xk = Gk(4204),
-      Hk = Gk(1770),
-      Jk = Gk(1322);
+    var EF = yF(9597),
+      VF = yF(419),
+      UF = yF(1469),
+      ZF = yF(4183),
+      pF = yF(1803),
+      uF = yF(1343);
 
-    function dk(kk) {
-      const mk = (0, Qk.b)(kk);
-      return 0 === mk ? (0, hk.x)(Math.round(kk)) : kk.toLocaleString(void 0, {
-        minimumFractionDigits: mk,
-        maximumFractionDigits: mk
+    function HF(FF) {
+      const LF = (0, EF.d)(FF);
+      return 0 === LF ? (0, VF.C)(Math.round(FF)) : FF.toLocaleString(void 0, {
+        minimumFractionDigits: LF,
+        maximumFractionDigits: LF
       })
     }
-    const Zk = [{
+    const NF = [{
       id: "superGems",
-      icon: (0, Jk.jsx)(xk.g, {})
+      icon: (0, uF.jsx)(ZF.n, {})
     }, {
       id: "memberCores",
-      icon: (0, Jk.jsx)(xk.e, {})
+      icon: (0, uF.jsx)(ZF.h, {})
     }];
 
-    function jk(kk) {
+    function rF(FF) {
       let {
-        earnings: mk
-      } = kk;
+        earnings: LF
+      } = FF;
       const {
-        t: Gk
-      } = (0, ck.F)();
-      return null === mk ? (0, Jk.jsx)("td", {
+        t: yF
+      } = (0, UF.H)();
+      return null === LF ? (0, uF.jsx)("td", {
         children: "-"
-      }) : (0, Jk.jsxs)("td", {
+      }) : (0, uF.jsxs)("td", {
         className: "StudioLeaderboardEarnings",
-        children: [(0, Jk.jsx)("div", {
+        children: [(0, uF.jsx)("div", {
           className: "StudioLeaderboardEarningsTotal",
-          children: dk(mk.total)
-        }), (0, Jk.jsx)("div", {
+          children: HF(LF.total)
+        }), (0, uF.jsx)("div", {
           className: "StudioLeaderboardEarningsParts",
-          children: Zk.map((kk => {
+          children: NF.map((FF => {
             let {
-              id: Qk,
-              icon: hk
-            } = kk;
-            const ck = Gk(`creatorMonetise:earningsPerPlayer_${Qk}`),
-              xk = dk(mk[Qk]);
-            return (0, Jk.jsx)(Hk.h, {
-              tooltipInner: ck,
+              id: EF,
+              icon: VF
+            } = FF;
+            const UF = yF(`creatorMonetise:earningsPerPlayer_${EF}`),
+              ZF = HF(LF[EF]);
+            return (0, uF.jsx)(pF.e, {
+              tooltipInner: UF,
               hoverOnly: !0,
-              children: (0, Jk.jsxs)("span", {
+              children: (0, uF.jsxs)("span", {
                 className: "StudioLeaderboardEarningsPart",
                 role: "img",
-                "aria-label": `${ck}: ${xk}`,
-                children: [hk, xk]
+                "aria-label": `${UF}: ${ZF}`,
+                children: [VF, ZF]
               })
-            }, Qk)
+            }, EF)
           }))
         })]
       })
@@ -1032,4 +1032,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

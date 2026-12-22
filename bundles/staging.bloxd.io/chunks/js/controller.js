@@ -1,160 +1,64 @@
 export const id = 37;
 export const ids = [37];
 export const modules = {
-  12263: (kk, mk, Gk) => {
-    var Qk = {
-      "./nintendo/A.svg": 12271,
-      "./nintendo/B.svg": 12277,
-      "./nintendo/Down.svg": 12285,
-      "./nintendo/Home.svg": 12294,
-      "./nintendo/LB.svg": 12301,
-      "./nintendo/LS.svg": 12310,
-      "./nintendo/LT.svg": 12316,
-      "./nintendo/Left.svg": 12325,
-      "./nintendo/LeftStick.svg": 12331,
-      "./nintendo/Menu.svg": 12340,
-      "./nintendo/RB.svg": 12342,
-      "./nintendo/RS.svg": 12345,
-      "./nintendo/RT.svg": 12354,
-      "./nintendo/Right.svg": 12358,
-      "./nintendo/RightStick.svg": 12362,
-      "./nintendo/Up.svg": 12368,
-      "./nintendo/View.svg": 12375,
-      "./nintendo/X.svg": 12382,
-      "./nintendo/Y.svg": 12386,
-      "./playstation/A.svg": 12394,
-      "./playstation/B.svg": 12396,
-      "./playstation/Down.svg": 12398,
-      "./playstation/Home.svg": 12404,
-      "./playstation/LB.svg": 12406,
-      "./playstation/LS.svg": 12413,
-      "./playstation/LT.svg": 12421,
-      "./playstation/Left.svg": 12426,
-      "./playstation/LeftStick.svg": 12429,
-      "./playstation/Menu.svg": 12435,
-      "./playstation/RB.svg": 12444,
-      "./playstation/RS.svg": 12451,
-      "./playstation/RT.svg": 12453,
-      "./playstation/Right.svg": 12460,
-      "./playstation/RightStick.svg": 12465,
-      "./playstation/Up.svg": 12471,
-      "./playstation/View.svg": 12477,
-      "./playstation/X.svg": 12482,
-      "./playstation/Y.svg": 12491,
-      "./steamdeck/A.svg": 12496,
-      "./steamdeck/B.svg": 12498,
-      "./steamdeck/Down.svg": 12503,
-      "./steamdeck/Home.svg": 12511,
-      "./steamdeck/LB.svg": 12520,
-      "./steamdeck/LS.svg": 12525,
-      "./steamdeck/LT.svg": 12534,
-      "./steamdeck/Left.svg": 12538,
-      "./steamdeck/LeftStick.svg": 12543,
-      "./steamdeck/Menu.svg": 12549,
-      "./steamdeck/RB.svg": 12552,
-      "./steamdeck/RS.svg": 12554,
-      "./steamdeck/RT.svg": 12556,
-      "./steamdeck/Right.svg": 12560,
-      "./steamdeck/RightStick.svg": 12566,
-      "./steamdeck/Up.svg": 12575,
-      "./steamdeck/View.svg": 12584,
-      "./steamdeck/X.svg": 12589,
-      "./steamdeck/Y.svg": 12593,
-      "./xbox/A.svg": 12597,
-      "./xbox/B.svg": 12601,
-      "./xbox/Down.svg": 12610,
-      "./xbox/Home.svg": 12616,
-      "./xbox/LB.svg": 12620,
-      "./xbox/LS.svg": 12628,
-      "./xbox/LT.svg": 12634,
-      "./xbox/Left.svg": 12639,
-      "./xbox/LeftStick.svg": 12642,
-      "./xbox/Menu.svg": 12645,
-      "./xbox/RB.svg": 12648,
-      "./xbox/RS.svg": 12656,
-      "./xbox/RT.svg": 12659,
-      "./xbox/Right.svg": 12664,
-      "./xbox/RightStick.svg": 12671,
-      "./xbox/Up.svg": 12675,
-      "./xbox/View.svg": 12681,
-      "./xbox/X.svg": 12684,
-      "./xbox/Y.svg": 12688
-    };
-
-    function hk(kk) {
-      var mk = ck(kk);
-      return Gk(mk)
-    }
-
-    function ck(kk) {
-      if (!Gk.o(Qk, kk)) {
-        var mk = new Error("Cannot find module '" + kk + "'");
-        throw mk.code = "MODULE_NOT_FOUND", mk
-      }
-      return Qk[kk]
-    }
-    hk.keys = function() {
-      return Object.keys(Qk)
-    }, hk.resolve = ck, kk.exports = hk, hk.id = 12263
-  },
-  12781: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Hk,
-      g: () => ck,
-      i: () => xk,
-      m: () => Jk
+  12761: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => pF,
+      h: () => UF,
+      i: () => ZF,
+      m: () => uF
     });
-    var Qk = Gk(2600);
+    var EF = yF(2669);
 
-    function hk() {
-      var kk, mk;
-      return null !== (kk = null === (mk = Qk.c.get("_spectatorHud")) || void 0 === mk ? void 0 : mk.watchingId) && void 0 !== kk ? kk : null
+    function VF() {
+      var FF, LF;
+      return null !== (FF = null === (LF = EF.c.get("_spectatorHud")) || void 0 === LF ? void 0 : LF.watchingId) && void 0 !== FF ? FF : null
     }
 
-    function ck() {
-      return null !== hk()
+    function UF() {
+      return null !== VF()
     }
 
-    function xk(kk) {
+    function ZF(FF) {
       return function() {
-        ck() || kk(...arguments)
+        UF() || FF(...arguments)
       }
     }
 
-    function Hk(kk, mk) {
-      if (null === kk || void 0 === kk) return !1;
-      const Gk = hk();
-      return null === Gk ? mk(kk) : `${kk}` === `${Gk}`
+    function pF(FF, LF) {
+      if (null === FF || void 0 === FF) return !1;
+      const yF = VF();
+      return null === yF ? LF(FF) : `${FF}` === `${yF}`
     }
 
-    function Jk(kk) {
-      let mk = hk();
-      return Qk.c.subscribe("_spectatorHud", (() => {
-        const Gk = hk();
-        Gk !== mk && (mk = Gk, kk(Gk))
+    function uF(FF) {
+      let LF = VF();
+      return EF.c.subscribe("_spectatorHud", (() => {
+        const yF = VF();
+        yF !== LF && (LF = yF, FF(yF))
       }))
     }
   },
-  12224: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      B: () => ek,
-      c: () => xk,
-      f: () => hk,
-      j: () => ck,
-      m: () => Mk,
-      o: () => jk,
-      q: () => dk,
-      t: () => Hk,
-      v: () => Qk,
-      z: () => nk
+  12226: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => ZF,
+      c: () => VF,
+      f: () => UF,
+      j: () => AF,
+      n: () => rF,
+      p: () => HF,
+      q: () => pF,
+      s: () => EF,
+      u: () => CF,
+      y: () => JF
     });
-    const Qk = ["menuConfirm", "menuBack", "menuTabPrevious", "menuTabNext", "menuPageUp", "menuPageDown", "menuSecondary", "menuToggleCursor"],
-      hk = [{
+    const EF = ["menuConfirm", "menuBack", "menuTabPrevious", "menuTabNext", "menuPageUp", "menuPageDown", "menuSecondary", "menuToggleCursor"],
+      VF = [{
         group: "gameplay",
         actions: ["jump", "sneak", "sneakToggle", "zoom", "sprint", "attack", "use", "hotbarPrevious", "hotbarNext", "inventory", "actionButton", "perspective", "pickBlock", "drop", "emoteWheel", "chat", "pause", "leaderboard"]
       }, {
         group: "menu",
-        actions: Qk
+        actions: EF
       }, {
         group: "inventory",
         actions: ["inventoryPrimary", "inventorySecondary", "inventoryQuickMove", "inventoryClose", "inventoryPanelPrevious", "inventoryPanelNext", "inventoryDrop", "inventoryHotbarSwap"]
@@ -162,7 +66,7 @@ export const modules = {
         group: "keyboard",
         actions: ["keyboardType", "keyboardBackspace", "keyboardSpace", "keyboardCaretLeft", "keyboardCaretRight", "keyboardShift", "keyboardSymbols", "keyboardSubmit", "keyboardClose", "keyboardChannel"]
       }],
-      ck = {
+      UF = {
         jump: "A",
         sneak: "B",
         sneakToggle: "RS",
@@ -208,35 +112,35 @@ export const modules = {
         keyboardClose: "B",
         keyboardChannel: "View"
       },
-      xk = [
+      ZF = [
         ["pickBlock", "perspective"],
         ["zoom", "sneakToggle"]
       ],
-      Hk = kk => {
-        var mk;
-        return null !== (mk = xk.find((mk => mk.includes(kk)))) && void 0 !== mk ? mk : [kk]
+      pF = FF => {
+        var LF;
+        return null !== (LF = ZF.find((LF => LF.includes(FF)))) && void 0 !== LF ? LF : [FF]
       },
-      Jk = Object.fromEntries(hk.flatMap((kk => {
+      uF = Object.fromEntries(VF.flatMap((FF => {
         let {
-          group: mk,
-          actions: Gk
-        } = kk;
-        return Gk.map((kk => [kk, mk]))
+          group: LF,
+          actions: yF
+        } = FF;
+        return yF.map((FF => [FF, LF]))
       }))),
-      dk = kk => Jk[kk],
-      Zk = {
+      HF = FF => uF[FF],
+      NF = {
         pause: ["menu"],
         leaderboard: ["menu"],
         inventory: ["menu"],
         menuPageUp: ["inventory"],
         menuPageDown: ["inventory"]
       },
-      jk = kk => {
-        var mk;
-        return [dk(kk), ...null !== (mk = Zk[kk]) && void 0 !== mk ? mk : []]
+      rF = FF => {
+        var LF;
+        return [HF(FF), ...null !== (LF = NF[FF]) && void 0 !== LF ? LF : []]
       },
-      Mk = new Set(["menu", "inventory", "keyboard"]),
-      nk = {
+      AF = new Set(["menu", "inventory", "keyboard"]),
+      CF = {
         jump: "jump",
         crouch: "sneak",
         sprint: "sprint",
@@ -255,98 +159,98 @@ export const modules = {
         OpenShop: "leaderboard",
         OpenEmoteWheel: "emoteWheel"
       },
-      ek = new Set(["forward", "backward", "left", "right"])
+      JF = new Set(["forward", "backward", "left", "right"])
   },
-  12215: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      B: () => pk,
-      D: () => Ik,
-      H: () => Zk,
-      J: () => ik,
-      K: () => Sk,
-      b: () => lk,
-      f: () => Ck,
-      h: () => Mk,
-      j: () => nk,
-      n: () => Dk,
-      r: () => vk,
-      t: () => Tk,
-      u: () => qk,
-      w: () => uk,
-      z: () => Lk
+  12222: (FF, LF, yF) => {
+    yF.d(LF, {
+      D: () => QF,
+      E: () => fF,
+      H: () => NF,
+      K: () => gF,
+      N: () => kF,
+      c: () => vF,
+      d: () => wF,
+      e: () => AF,
+      g: () => CF,
+      k: () => nF,
+      n: () => XF,
+      q: () => tF,
+      t: () => MF,
+      x: () => PF,
+      z: () => qF
     });
-    var Qk = Gk(12224),
-      hk = Gk(12231),
-      ck = Gk(12190),
-      xk = Gk(12240);
-    const Hk = kk => {
-        var mk, Gk;
-        return null !== (mk = null === (Gk = Qk.c.find((mk => {
-          let [Gk] = mk;
-          return Gk === kk
-        }))) || void 0 === Gk ? void 0 : Gk[1]) && void 0 !== mk ? mk : kk
+    var EF = yF(12226),
+      VF = yF(12233),
+      UF = yF(12195),
+      ZF = yF(12253);
+    const pF = FF => {
+        var LF, yF;
+        return null !== (LF = null === (yF = EF.b.find((LF => {
+          let [yF] = LF;
+          return yF === FF
+        }))) || void 0 === yF ? void 0 : yF[1]) && void 0 !== LF ? LF : FF
       },
-      Jk = (kk, mk) => {
-        var Gk;
-        const hk = Hk(mk);
-        return null !== (Gk = kk[hk]) && void 0 !== Gk ? Gk : Qk.j[hk]
+      uF = (FF, LF) => {
+        var yF;
+        const VF = pF(LF);
+        return null !== (yF = FF[VF]) && void 0 !== yF ? yF : EF.f[VF]
       },
-      dk = new Map([
+      HF = new Map([
         ["menuConfirm", "menuBack"],
         ["inventoryPrimary", "inventoryClose"],
         ["keyboardType", "keyboardClose"]
-      ].flatMap((kk => {
-        let [mk, Gk] = kk;
+      ].flatMap((FF => {
+        let [LF, yF] = FF;
         return [
-          [mk, Gk],
-          [Gk, mk]
+          [LF, yF],
+          [yF, LF]
         ]
       }))),
-      Zk = (kk, mk) => null !== kk && void 0 !== kk ? kk : "nintendo" === mk,
-      jk = kk => Zk((0, hk.i)().swapConfirmBack, (0, hk.m)()) && dk.get(kk) || kk,
-      Mk = kk => Jk((0, hk.i)().bindings, jk(kk)),
-      nk = kk => Qk.j[Hk(jk(kk))],
-      ek = Object.keys(Qk.j),
-      Xk = kk => "gameplay" === (0, Qk.q)(kk) ? ["gameplay"] : (0, Qk.o)(kk),
-      Uk = (kk, mk) => {
-        const Gk = Xk(mk);
-        return Xk(kk).some((kk => Gk.includes(kk)))
+      NF = (FF, LF) => null !== FF && void 0 !== FF ? FF : "nintendo" === LF,
+      rF = FF => NF((0, VF.h)().swapConfirmBack, (0, VF.j)()) && HF.get(FF) || FF,
+      AF = FF => uF((0, VF.h)().bindings, rF(FF)),
+      CF = FF => EF.f[pF(rF(FF))],
+      JF = Object.keys(EF.f),
+      GF = FF => "gameplay" === (0, EF.p)(FF) ? ["gameplay"] : (0, EF.n)(FF),
+      eF = (FF, LF) => {
+        const yF = GF(LF);
+        return GF(FF).some((FF => yF.includes(FF)))
       },
-      gk = (kk, mk, Gk) => {
-        const hk = Jk(kk, mk),
-          xk = new Set((0, Qk.t)(mk)),
-          dk = [...xk];
-        for (let Qk = dk.pop(); Qk; Qk = dk.pop())
-          for (const mk of ek) {
-            const ck = Jk(kk, mk);
-            xk.has(mk) || ck !== Gk && ck !== hk || !Uk(Qk, mk) || (xk.add(mk), dk.push(mk))
+      bF = (FF, LF, yF) => {
+        const VF = uF(FF, LF),
+          ZF = new Set((0, EF.q)(LF)),
+          HF = [...ZF];
+        for (let EF = HF.pop(); EF; EF = HF.pop())
+          for (const LF of JF) {
+            const UF = uF(FF, LF);
+            ZF.has(LF) || UF !== yF && UF !== VF || !eF(EF, LF) || (ZF.add(LF), HF.push(LF))
           }
-        const Zk = {
-          ...kk
+        const NF = {
+          ...FF
         };
-        for (const jk of xk) {
-          const mk = Jk(kk, jk) === hk ? Gk : hk,
-            xk = (0, Qk.o)(jk).some((kk => Qk.m.has(kk)));
-          if ((0, ck.E)(mk) && xk) return null;
-          Zk[Hk(jk)] = mk
+        for (const rF of ZF) {
+          const LF = uF(FF, rF) === VF ? yF : VF,
+            ZF = (0, EF.n)(rF).some((FF => EF.j.has(FF)));
+          if ((0, UF.H)(LF) && ZF) return null;
+          NF[pF(rF)] = LF
         }
-        for (const ck of Object.keys(Zk)) Zk[ck] === Qk.j[ck] && delete Zk[ck];
-        return Zk
+        for (const UF of Object.keys(NF)) NF[UF] === EF.f[UF] && delete NF[UF];
+        return NF
       },
-      lk = (kk, mk) => null !== gk((0, hk.i)().bindings, jk(kk), mk),
-      pk = (kk, mk) => {
-        if (Mk(kk) === mk) return !0;
-        const Gk = gk((0, hk.i)().bindings, jk(kk), mk);
-        return !!Gk && ((0, hk.p)({
-          bindings: Gk
+      vF = (FF, LF) => null !== bF((0, VF.h)().bindings, rF(FF), LF),
+      QF = (FF, LF) => {
+        if (AF(FF) === LF) return !0;
+        const yF = bF((0, VF.h)().bindings, rF(FF), LF);
+        return !!yF && ((0, VF.n)({
+          bindings: yF
         }), !0)
       },
-      qk = (kk, mk) => {
-        const Gk = (0, Qk.t)(mk);
-        return ek.filter((mk => Hk(mk) === mk && !Gk.includes(mk) && Jk(kk, jk(mk)) !== Mk(mk)))
+      MF = (FF, LF) => {
+        const yF = (0, EF.q)(LF);
+        return JF.filter((LF => pF(LF) === LF && !yF.includes(LF) && uF(FF, rF(LF)) !== AF(LF)))
       },
-      Ck = ["southpaw", "triggersSwapped"],
-      Rk = {
+      wF = ["southpaw", "triggersSwapped"],
+      aF = {
         southpaw: {
           sprint: "RS",
           sneakToggle: "LS"
@@ -356,580 +260,580 @@ export const modules = {
           use: "RT"
         }
       },
-      Pk = kk => Object.keys(Rk[kk]),
-      Lk = (kk, mk) => "southpaw" === kk ? mk.swapSticks : Pk(kk).every((Gk => Jk(mk.bindings, Gk) === Rk[kk][Gk])),
-      ik = (kk, mk) => {
-        const Gk = (0, hk.i)();
-        let ck = Gk.bindings;
-        for (const hk of Pk(kk)) {
-          const Gk = mk ? Rk[kk][hk] : Qk.j[hk];
-          if (ck = gk(ck, hk, Gk), !ck) return !1
+      RF = FF => Object.keys(aF[FF]),
+      qF = (FF, LF) => "southpaw" === FF ? LF.swapSticks : RF(FF).every((yF => uF(LF.bindings, yF) === aF[FF][yF])),
+      gF = (FF, LF) => {
+        const yF = (0, VF.h)();
+        let UF = yF.bindings;
+        for (const VF of RF(FF)) {
+          const yF = LF ? aF[FF][VF] : EF.f[VF];
+          if (UF = bF(UF, VF, yF), !UF) return !1
         }
-        return (0, hk.p)({
-          swapSticks: "southpaw" === kk ? mk : Gk.swapSticks,
-          bindings: ck
+        return (0, VF.n)({
+          swapSticks: "southpaw" === FF ? LF : yF.swapSticks,
+          bindings: UF
         }), !0
       },
-      Ik = () => {
-        (0, hk.p)({
+      fF = () => {
+        (0, VF.n)({
           swapSticks: !1,
           bindings: {}
         })
       },
-      Tk = () => (0, hk.i)().swapSticks ? "RightStick" : "LeftStick",
-      vk = () => (0, hk.i)().swapSticks ? "LeftStick" : "RightStick",
-      Sk = kk => (0, hk.i)().swapSticks && (0, ck.E)(kk),
-      uk = kk => Sk(kk) ? Tk() : vk(),
-      Dk = kk => {
-        if (Qk.B.has(kk)) return Tk();
-        const mk = Qk.z[kk];
-        return mk && ("leaderboard" !== mk || (0, xk.f)(kk, (0, xk.d)())) ? Mk(mk) : null
+      tF = () => (0, VF.h)().swapSticks ? "RightStick" : "LeftStick",
+      XF = () => (0, VF.h)().swapSticks ? "LeftStick" : "RightStick",
+      kF = FF => (0, VF.h)().swapSticks && (0, UF.H)(FF),
+      PF = FF => kF(FF) ? tF() : XF(),
+      nF = FF => {
+        if (EF.y.has(FF)) return tF();
+        const LF = EF.u[FF];
+        return LF && ("leaderboard" !== LF || (0, ZF.e)(FF, (0, ZF.b)())) ? AF(LF) : null
       }
   },
-  12183: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      ControllerCategory: () => lH,
-      ControllerGlyph: () => Ch,
-      ControllerRoot: () => gx,
-      PadLobbyShortcuts: () => wx,
-      PadSneakChip: () => Px,
-      PadTooltip: () => ix,
-      attachPressToContinue: () => Nx,
-      getBoundButton: () => Zk.h,
-      getControllerSettings: () => Mk.i,
-      getGlyphForNoaAction: () => Zk.n,
-      getInventoryCursorState: () => qH,
-      getMenuShortcutButton: () => rG,
-      getPadGlyphIconName: () => Cx,
-      getPadGlyphIconUrl: () => ox,
-      getPadRepeatTiming: () => Xk.g,
-      handOverPadFocus: () => oH,
-      hasActivePad: () => pH,
-      isPadSteppingSlots: () => CH
+  12185: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      ControllerCategory: () => bp,
+      ControllerGlyph: () => QV,
+      ControllerRoot: () => GZ,
+      PadLobbyShortcuts: () => IZ,
+      PadSneakChip: () => aZ,
+      PadTooltip: () => qZ,
+      attachPressToContinue: () => BZ,
+      getBoundButton: () => NF.e,
+      getControllerSettings: () => AF.h,
+      getGlyphForNoaAction: () => NF.k,
+      getInventoryCursorState: () => Qp,
+      getMenuShortcutButton: () => xy,
+      getPadGlyphIconName: () => QZ,
+      getPadGlyphIconUrl: () => MZ,
+      getPadRepeatTiming: () => GF.f,
+      handOverPadFocus: () => wp,
+      hasActivePad: () => vp,
+      isPadSteppingSlots: () => Mp
     });
-    const Qk = JSON.parse('{"controller":{"inventoryTake":"Take","inventoryTakeHalf":"Take half","inventoryPlace":"Place","inventoryPlaceOne":"Place one","inventoryQuickMove":"Quick move","inventoryToHotbar":"To hotbar","inventoryPutBack":"Put back","inventoryHotbarSwap":"Swap with hotbar","inventorySwapHere":"Swap here","inventoryCancel":"Cancel","inventoryClose":"Close","inventoryDrop":"Drop (hold: stack)","inventorySelect":"Select","inventoryCraft":"Craft (hold to repeat)","inventoryCraftAll":"Craft all","inventoryChooseRecipe":"Choose","inventoryBackToRecipes":"Back to recipes","inventoryType":"Type","inventoryPanels":"Switch panel","inventoryCategory":"Category","inventoryPage":"Page","disconnected":"Controller disconnected","gameplayReload":"Reload","gameplayActionWheelHint":"(hold for more)","gameplaySneaking":"Sneaking","gameplayLoadFailedTitle":"Controller unavailable","gameplayLoadFailedSubtitle":"Reload the page to play with your controller.","gameplayDropStack":"Keep holding to drop the stack","gameplayAttackLatched":"Attacking","gameplayPickBlock":"Pick block","padButtonView":"View","padButtonMenu":"Menu","padButtonHome":"Home","padButtonCreate":"Create","padButtonOptions":"Options","padButtonDpadUp":"D-pad \u2191","padButtonDpadDown":"D-pad \u2193","padButtonDpadLeft":"D-pad \u2190","padButtonDpadRight":"D-pad \u2192","padButtonLeftStick":"L Stick","padButtonRightStick":"R Stick","settingsLook":"Look","settingsLookSensitivityX":"Look sensitivity (horizontal)","settingsLookSensitivityY":"Look sensitivity (vertical)","settingsAimLookSensitivity":"Look sensitivity while aiming (use held)","settingsInvertLookX":"Invert horizontal look","settingsInvertLookY":"Invert vertical look","settingsLookCurve":"Look curve","settingsLookCurveHint":"Steep gives finer aim near the centre, Linear turns at an even rate, and Boost turns faster when you hold the stick all the way.","settingsCurveExponential":"Steep","settingsCurveLinear":"Linear","settingsCurveBoost":"Boost","settingsLookDeadzone":"Look deadzone","settingsGyro":"Gyro aiming","settingsGyroToggle":"Aim by moving the controller","settingsGyroToggleInfo":"Turn and tilt the controller to aim, on top of the right stick.","settingsGyroTogglePhone":"Aim by moving your phone or tablet","settingsGyroToggleInfoPhone":"Turn and tilt your phone or tablet to aim, on top of the right stick.","settingsGyroUnsupported":"Gyro aiming needs Chrome or Edge.","settingsGyroBlocked":"Gyro aiming isn\'t available on this site.","settingsGyroPhoneNeedsController":"Connect a controller to aim by moving your phone or tablet.","settingsGyroSteamHint":"If Steam already turns your gyro into mouse movement, leave this off.","settingsGyroConnect":"Connect motion controller","settingsGyroConnectHint":"Works with DualSense, DualShock 4 and Switch controllers.","settingsGyroConnectNeedsClick":"Click Connect with your mouse: the browser asks before sharing a controller.","settingsGyroOpenFailed":"Another app is using the controller. Close apps such as Steam or DS4Windows, then try again.","settingsGyroConnected":"Aiming with {{name}}.","settingsGyroAllowMotion":"Allow motion sensor","settingsGyroAllowNeedsTap":"Tap Allow motion sensor on your screen to turn it on.","settingsGyroPhoneOn":"Aiming with this device\'s motion sensor.","settingsGyroPhoneWaiting":"Waiting for this device\'s motion sensor\u2026","settingsGyroPhoneNoSensor":"No motion sensor found on this device.","settingsGyroPhoneDenied":"Motion access is blocked. Allow it in your browser settings.","settingsGyroSensitivity":"Gyro sensitivity","settingsGyroActivation":"Gyro turns on","settingsGyroAlways":"Always","settingsGyroWhileAiming":"While aiming","settingsGyroWhileButton":"While holding a button","settingsGyroAimingHint":"Hold {{button}} to aim with motion.","settingsGyroButton":"Gyro button","settingsGyroButtonHint":"While gyro aiming is on, this button only turns the gyro on in game, so pick one you rarely use.","settingsMovement":"Movement","settingsMoveDeadzone":"Move deadzone","settingsAutoSprint":"Sprint at full tilt","settingsAutoSprintInfo":"Push the movement stick all the way to sprint.","settingsSneak":"Sneak","settingsSneakHold":"Hold","settingsSneakToggle":"Toggle","settingsButtons":"Buttons","settingsPromptFamily":"Button prompts","settingsPromptAuto":"Match my controller","settingsPromptXbox":"Xbox","settingsPromptPlayStation":"PlayStation","settingsPromptNintendo":"Nintendo","settingsPromptSteamDeck":"Steam Deck","settingsPromptGeneric":"Generic","settingsHideButtonHints":"Hide button hints","settingsVibration":"Vibration","settingsCursorSpeed":"Virtual cursor speed","settingsCursorMagnetism":"Cursor snaps onto buttons","settingsMenuBackToCategories":"Back returns to the category list first","settingsAccessibility":"Accessibility","settingsSwapConfirmBack":"Swap confirm and back","settingsSwapToast":"Select and Back have swapped buttons.","settingsLayoutRefusedToast":"This layout doesn\'t fit your current buttons. Reset them to use it.","settingsSwapConfirmBackInfo":"Select with the right face button and go back with the bottom one, in menus, the inventory and the on-screen keyboard. On by default for Nintendo controllers.","settingsButtonRepeat":"Button repeat","settingsButtonRepeatHint":"How a held button repeats in menus, sliders, the on-screen keyboard and crafting. Off acts once per press, and holding drop in game drops just one item.","settingsButtonRepeatDefault":"Default","settingsButtonRepeatSlow":"Slow (0.8 s, then 4 a second)","settingsButtonRepeatOff":"Off (once per press)","settingsTapHoldTime":"Tap/hold time","settingsTapHoldTimeHint":"How long to hold the chat, emote or action button to open its wheel, or the view button to change view where a tap picks a block. Dropping a whole stack takes 0.8, 1 or 1.3 s.","settingsTapHoldShort":"Short (0.25 s)","settingsTapHoldMedium":"Medium (0.5 s)","settingsTapHoldLong":"Long (0.8 s)","settingsEmoteButton":"Emote button","settingsEmoteButtonTapHoldHint":"Tap to repeat your last emote, or hold to open the emote wheel.","settingsEmoteButtonWheelHint":"Any press opens the emote wheel, with no hold to time. Pick with the stick, then select.","settingsEmoteButtonTapHold":"Tap repeats, hold opens wheel","settingsEmoteButtonWheel":"Opens the wheel","settingsAttackMode":"Attack / mine","settingsAttackHoldHint":"Hold attack to keep attacking or mining.","settingsAttackToggleHint":"Press attack once to keep attacking or mining, and again to stop.","settingsAttackHold":"Hold","settingsAttackToggle":"Toggle","settingsLargePointer":"Large pointer and focus","settingsLargePointerInfo":"A bigger menu cursor, thicker selection brackets and bigger button hints.","settingsRemap":"Remap buttons","settingsRemapHint":"Select an action, then press a button. If that button is taken, the two swap.","settingsLayoutSouthpaw":"Southpaw (move with the right stick)","settingsLayoutTriggersSwapped":"Triggers swapped (attack with the left trigger)","settingsCapturePrompt":"Press a button","settingsCaptureCancelHint":"Press {{button}} to cancel","settingsCaptureCancelOrBindHint":"Tap {{button}} to cancel, or hold it to choose it","settingsReset":"Reset","settingsSwapNotice":"{{action}} moved to {{button}}","settingsResetAll":"Reset all buttons and sticks","settingsGroupGameplay":"Movement & gameplay","settingsGroupMenus":"Menus","settingsGroupInventory":"Inventory","settingsGroupKeyboard":"On-screen keyboard","settingsActionMove":"Move","settingsActionLook":"Look around","settingsActionJump":"Jump","settingsActionSneak":"Sneak","settingsActionSneakToggle":"Toggle sneak","settingsActionZoom":"Zoom (hold)","settingsActionSprint":"Sprint","settingsActionAttack":"Attack / mine","settingsActionUse":"Use / place","settingsActionHotbarPrevious":"Previous hotbar slot","settingsActionHotbarNext":"Next hotbar slot","settingsActionInventory":"Inventory","settingsActionActionButton":"Game action","settingsActionPerspective":"Change view","settingsActionPickBlock":"Pick block (creative)","settingsActionDrop":"Drop item","settingsActionEmoteWheel":"Emotes","settingsActionChat":"Chat","settingsActionPause":"Pause menu","settingsActionLeaderboard":"Shop / leaderboard","settingsActionMenuConfirm":"Select","settingsActionMenuBack":"Back","settingsActionMenuTabPrevious":"Previous tab","settingsActionMenuTabNext":"Next tab","settingsActionMenuPageUp":"Page up","settingsActionMenuPageDown":"Page down","settingsActionMenuSecondary":"Secondary action","settingsActionMenuToggleCursor":"Switch to virtual cursor","settingsActionInventoryPrimary":"Pick up / place","settingsActionInventorySecondary":"Pick up half / place one","settingsActionInventoryQuickMove":"Quick move","settingsActionInventoryHotbarSwap":"Swap with hotbar slot","settingsActionInventoryClose":"Close","settingsActionInventoryPanelPrevious":"Previous panel","settingsActionInventoryPanelNext":"Next panel","settingsActionInventoryDrop":"Drop item","settingsActionKeyboardType":"Type key","settingsActionKeyboardBackspace":"Backspace","settingsActionKeyboardSpace":"Space","settingsActionKeyboardCaretLeft":"Move cursor left","settingsActionKeyboardCaretRight":"Move cursor right","settingsActionKeyboardShift":"Shift","settingsActionKeyboardSymbols":"Accents and symbols","settingsActionKeyboardSubmit":"Send","settingsActionKeyboardClose":"Close keyboard","settingsActionKeyboardChannel":"Chat channel","settingsAlternatives":"Try alternatives","settingsAlternativesHint":"Try each way of playing and keep the one that feels best.","settingsMenuNavigation":"Menu navigation","settingsMenuNavigationHint":"Steer a cursor with the stick and jump between buttons with the D-pad, or use just one.","settingsNavHybrid":"Cursor and D-pad","settingsMenuNavFocus":"Jump between buttons","settingsVirtualCursor":"Virtual cursor","settingsInventoryNavigation":"Inventory","settingsInventoryNavigationHint":"Steer a cursor with the stick and step slot by slot with the D-pad, or use just one.","settingsInventoryNavSlot":"Slot by slot","settingsQuickChat":"Hold chat button","settingsQuickChatHint":"Hold the chat button to pick a quick phrase. Tapping it still opens chat.","settingsQuickChatWheel":"Quick chat wheel","settingsQuickChatOff":"Off","settingsLeaderboardButton":"Shop / leaderboard button","settingsLeaderboardButtonHint":"Open the shop in one press in games that have one. The lobby leaderboard is still in the pause menu.","settingsLeaderboardButtonShop":"Shop, in games with one","settingsLeaderboardButtonLeaderboard":"Always the leaderboard","settingsTester":"Gamepad tester","settingsTesterNoPad":"Connect a gamepad and press any button to test it.","settingsTesterFamily":"Detected: {{family}}","settingsTesterHint":"Start a test to try every button and stick without moving through the menu.","settingsTesterStart":"Start test","settingsTesterStop":"Stop test","settingsTesterTesting":"Press anything to see it light up. To stop, hold {{button}} or press it three times.","settingsControlsNote":"Playing with a gamepad? Change its buttons and feel in Gamepad settings.","settingsOpenController":"Gamepad settings","keyboardSpace":"Space","keyboardSend":"Send","keyboardDone":"Done","keyboardTargetChat":"Chat","keyboardTargetSign":"Sign","keyboardTargetNameTag":"Name tag","keyboardTargetBook":"Book page","keyboardTargetBookTitle":"Book title","keyboardTargetText":"Text","quickChatPick":"Pick a phrase","actionWheelPick":"Pick an action","wheelReleaseToPick":"Release to pick","wheelClose":"Close","wheelChoose":"Choose","menusSelect":"Select","menusBack":"Back","menusClose":"Close","menusQuickChat":"Quick chat (hold)","menusSkipTutorial":"Skip tutorial","menusTabs":"Tabs","menusRows":"Rows","menusCursorMode":"Cursor","menusFocusMode":"Focus","menusClick":"Click","menusRightClick":"Right-click","menusScroll":"Scroll","menusFriends":"Friends","menusSearch":"Search","menusLeaveGameTitle":"Leave the game?","menusLeaveGameLeave":"Leave","menusLeaveGameStay":"Stay","menusNotifications":"Notifications","menusLobby":"Lobby","menusShop":"Shop","menusTasks":"Tasks & leaderboards","menusInvite":"Invite friends","menusAdjust":"Adjust","menusFavourite":"Favourite","screensPressToContinue":"Press {{button}} to continue","screensPressToEnterGame":"Press {{button}} to enter game","screensEnterGame":"Enter game","screensBackToGames":"Back to games","tutorialMine":"Mine","tutorialPlace":"Place / Use","tutorialInventory":"Inventory","tutorialPause":"Pause","menusUseMouse":"Use a mouse or touch here"}}');
-    var hk = Gk(1424),
-      ck = Gk(1849),
-      xk = Gk(12186),
-      Hk = Gk(87),
-      Jk = Gk(19),
-      dk = Gk(27),
-      Zk = Gk(12215),
-      jk = Gk(12247),
-      Mk = Gk(12231),
-      nk = Gk(12254),
-      ek = Gk(12190),
-      Xk = Gk(12705),
-      Uk = Gk(12708),
-      gk = Gk(2202);
-    const lk = (kk, mk, Gk) => Math.max(mk, Math.min(Gk, kk)),
-      pk = kk => Math.min(kk.width, kk.height) / 720,
-      qk = kk => Math.max(.15, kk);
-    class Ck {
+    const EF = JSON.parse('{"controller":{"inventoryTake":"Take","inventoryTakeHalf":"Take half","inventoryPlace":"Place","inventoryPlaceOne":"Place one","inventoryQuickMove":"Quick move","inventoryToHotbar":"To hotbar","inventoryPutBack":"Put back","inventoryHotbarSwap":"Swap with hotbar","inventorySwapHere":"Swap here","inventoryCancel":"Cancel","inventoryClose":"Close","inventoryDrop":"Drop (hold: stack)","inventorySelect":"Select","inventoryCraft":"Craft (hold to repeat)","inventoryCraftAll":"Craft all","inventoryChooseRecipe":"Choose","inventoryBackToRecipes":"Back to recipes","inventoryType":"Type","inventoryPanels":"Switch panel","inventoryCategory":"Category","inventoryPage":"Page","disconnected":"Controller disconnected","gameplayReload":"Reload","gameplayActionWheelHint":"(hold for more)","gameplaySneaking":"Sneaking","gameplayLoadFailedTitle":"Controller unavailable","gameplayLoadFailedSubtitle":"Reload the page to play with your controller.","gameplayDropStack":"Keep holding to drop the stack","gameplayAttackLatched":"Attacking","gameplayPickBlock":"Pick block","padButtonView":"View","padButtonMenu":"Menu","padButtonHome":"Home","padButtonCreate":"Create","padButtonOptions":"Options","padButtonDpadUp":"D-pad \u2191","padButtonDpadDown":"D-pad \u2193","padButtonDpadLeft":"D-pad \u2190","padButtonDpadRight":"D-pad \u2192","padButtonLeftStick":"L Stick","padButtonRightStick":"R Stick","settingsLook":"Look","settingsLookSensitivityX":"Look sensitivity (horizontal)","settingsLookSensitivityY":"Look sensitivity (vertical)","settingsAimLookSensitivity":"Look sensitivity while aiming (use held)","settingsInvertLookX":"Invert horizontal look","settingsInvertLookY":"Invert vertical look","settingsLookCurve":"Look curve","settingsLookCurveHint":"Steep gives finer aim near the centre, Linear turns at an even rate, and Boost turns faster when you hold the stick all the way.","settingsCurveExponential":"Steep","settingsCurveLinear":"Linear","settingsCurveBoost":"Boost","settingsLookDeadzone":"Look deadzone","settingsGyro":"Gyro aiming","settingsGyroToggle":"Aim by moving the controller","settingsGyroToggleInfo":"Turn and tilt the controller to aim, on top of the right stick.","settingsGyroTogglePhone":"Aim by moving your phone or tablet","settingsGyroToggleInfoPhone":"Turn and tilt your phone or tablet to aim, on top of the right stick.","settingsGyroUnsupported":"Gyro aiming needs Chrome or Edge.","settingsGyroBlocked":"Gyro aiming isn\'t available on this site.","settingsGyroPhoneNeedsController":"Connect a controller to aim by moving your phone or tablet.","settingsGyroSteamHint":"If Steam already turns your gyro into mouse movement, leave this off.","settingsGyroConnect":"Connect motion controller","settingsGyroConnectHint":"Works with DualSense, DualShock 4 and Switch controllers.","settingsGyroConnectNeedsClick":"Click Connect with your mouse: the browser asks before sharing a controller.","settingsGyroOpenFailed":"Another app is using the controller. Close apps such as Steam or DS4Windows, then try again.","settingsGyroConnected":"Aiming with {{name}}.","settingsGyroAllowMotion":"Allow motion sensor","settingsGyroAllowNeedsTap":"Tap Allow motion sensor on your screen to turn it on.","settingsGyroPhoneOn":"Aiming with this device\'s motion sensor.","settingsGyroPhoneWaiting":"Waiting for this device\'s motion sensor\u2026","settingsGyroPhoneNoSensor":"No motion sensor found on this device.","settingsGyroPhoneDenied":"Motion access is blocked. Allow it in your browser settings.","settingsGyroSensitivity":"Gyro sensitivity","settingsGyroActivation":"Gyro turns on","settingsGyroAlways":"Always","settingsGyroWhileAiming":"While aiming","settingsGyroWhileButton":"While holding a button","settingsGyroAimingHint":"Hold {{button}} to aim with motion.","settingsGyroButton":"Gyro button","settingsGyroButtonHint":"While gyro aiming is on, this button only turns the gyro on in game, so pick one you rarely use.","settingsMovement":"Movement","settingsMoveDeadzone":"Move deadzone","settingsAutoSprint":"Sprint at full tilt","settingsAutoSprintInfo":"Push the movement stick all the way to sprint.","settingsSneak":"Sneak","settingsSneakHold":"Hold","settingsSneakToggle":"Toggle","settingsButtons":"Buttons","settingsPromptFamily":"Button prompts","settingsPromptAuto":"Match my controller","settingsPromptXbox":"Xbox","settingsPromptPlayStation":"PlayStation","settingsPromptNintendo":"Nintendo","settingsPromptSteamDeck":"Steam Deck","settingsPromptGeneric":"Generic","settingsHideButtonHints":"Hide button hints","settingsVibration":"Vibration","settingsCursorSpeed":"Virtual cursor speed","settingsCursorMagnetism":"Cursor snaps onto buttons","settingsMenuBackToCategories":"Back returns to the category list first","settingsAccessibility":"Accessibility","settingsSwapConfirmBack":"Swap confirm and back","settingsSwapToast":"Select and Back have swapped buttons.","settingsLayoutRefusedToast":"This layout doesn\'t fit your current buttons. Reset them to use it.","settingsSwapConfirmBackInfo":"Select with the right face button and go back with the bottom one, in menus, the inventory and the on-screen keyboard. On by default for Nintendo controllers.","settingsButtonRepeat":"Button repeat","settingsButtonRepeatHint":"How a held button repeats in menus, sliders, the on-screen keyboard and crafting. Off acts once per press, and holding drop in game drops just one item.","settingsButtonRepeatDefault":"Default","settingsButtonRepeatSlow":"Slow (0.8 s, then 4 a second)","settingsButtonRepeatOff":"Off (once per press)","settingsTapHoldTime":"Tap/hold time","settingsTapHoldTimeHint":"How long to hold the chat, emote or action button to open its wheel, or the view button to change view where a tap picks a block. Dropping a whole stack takes 0.8, 1 or 1.3 s.","settingsTapHoldShort":"Short (0.25 s)","settingsTapHoldMedium":"Medium (0.5 s)","settingsTapHoldLong":"Long (0.8 s)","settingsEmoteButton":"Emote button","settingsEmoteButtonTapHoldHint":"Tap to repeat your last emote, or hold to open the emote wheel.","settingsEmoteButtonWheelHint":"Any press opens the emote wheel, with no hold to time. Pick with the stick, then select.","settingsEmoteButtonTapHold":"Tap repeats, hold opens wheel","settingsEmoteButtonWheel":"Opens the wheel","settingsAttackMode":"Attack / mine","settingsAttackHoldHint":"Hold attack to keep attacking or mining.","settingsAttackToggleHint":"Press attack once to keep attacking or mining, and again to stop.","settingsAttackHold":"Hold","settingsAttackToggle":"Toggle","settingsLargePointer":"Large pointer and focus","settingsLargePointerInfo":"A bigger menu cursor, thicker selection brackets and bigger button hints.","settingsRemap":"Remap buttons","settingsRemapHint":"Select an action, then press a button. If that button is taken, the two swap.","settingsLayoutSouthpaw":"Southpaw (move with the right stick)","settingsLayoutTriggersSwapped":"Triggers swapped (attack with the left trigger)","settingsCapturePrompt":"Press a button","settingsCaptureCancelHint":"Press {{button}} to cancel","settingsCaptureCancelOrBindHint":"Tap {{button}} to cancel, or hold it to choose it","settingsReset":"Reset","settingsSwapNotice":"{{action}} moved to {{button}}","settingsResetAll":"Reset all buttons and sticks","settingsGroupGameplay":"Movement & gameplay","settingsGroupMenus":"Menus","settingsGroupInventory":"Inventory","settingsGroupKeyboard":"On-screen keyboard","settingsActionMove":"Move","settingsActionLook":"Look around","settingsActionJump":"Jump","settingsActionSneak":"Sneak","settingsActionSneakToggle":"Toggle sneak","settingsActionZoom":"Zoom (hold)","settingsActionSprint":"Sprint","settingsActionAttack":"Attack / mine","settingsActionUse":"Use / place","settingsActionHotbarPrevious":"Previous hotbar slot","settingsActionHotbarNext":"Next hotbar slot","settingsActionInventory":"Inventory","settingsActionActionButton":"Game action","settingsActionPerspective":"Change view","settingsActionPickBlock":"Pick block (creative)","settingsActionDrop":"Drop item","settingsActionEmoteWheel":"Emotes","settingsActionChat":"Chat","settingsActionPause":"Pause menu","settingsActionLeaderboard":"Shop / leaderboard","settingsActionMenuConfirm":"Select","settingsActionMenuBack":"Back","settingsActionMenuTabPrevious":"Previous tab","settingsActionMenuTabNext":"Next tab","settingsActionMenuPageUp":"Page up","settingsActionMenuPageDown":"Page down","settingsActionMenuSecondary":"Secondary action","settingsActionMenuToggleCursor":"Switch to virtual cursor","settingsActionInventoryPrimary":"Pick up / place","settingsActionInventorySecondary":"Pick up half / place one","settingsActionInventoryQuickMove":"Quick move","settingsActionInventoryHotbarSwap":"Swap with hotbar slot","settingsActionInventoryClose":"Close","settingsActionInventoryPanelPrevious":"Previous panel","settingsActionInventoryPanelNext":"Next panel","settingsActionInventoryDrop":"Drop item","settingsActionKeyboardType":"Type key","settingsActionKeyboardBackspace":"Backspace","settingsActionKeyboardSpace":"Space","settingsActionKeyboardCaretLeft":"Move cursor left","settingsActionKeyboardCaretRight":"Move cursor right","settingsActionKeyboardShift":"Shift","settingsActionKeyboardSymbols":"Accents and symbols","settingsActionKeyboardSubmit":"Send","settingsActionKeyboardClose":"Close keyboard","settingsActionKeyboardChannel":"Chat channel","settingsAlternatives":"Try alternatives","settingsAlternativesHint":"Try each way of playing and keep the one that feels best.","settingsMenuNavigation":"Menu navigation","settingsMenuNavigationHint":"Steer a cursor with the stick and jump between buttons with the D-pad, or use just one.","settingsNavHybrid":"Cursor and D-pad","settingsMenuNavFocus":"Jump between buttons","settingsVirtualCursor":"Virtual cursor","settingsInventoryNavigation":"Inventory","settingsInventoryNavigationHint":"Steer a cursor with the stick and step slot by slot with the D-pad, or use just one.","settingsInventoryNavSlot":"Slot by slot","settingsQuickChat":"Hold chat button","settingsQuickChatHint":"Hold the chat button to pick a quick phrase. Tapping it still opens chat.","settingsQuickChatWheel":"Quick chat wheel","settingsQuickChatOff":"Off","settingsLeaderboardButton":"Shop / leaderboard button","settingsLeaderboardButtonHint":"Open the shop in one press in games that have one. The lobby leaderboard is still in the pause menu.","settingsLeaderboardButtonShop":"Shop, in games with one","settingsLeaderboardButtonLeaderboard":"Always the leaderboard","settingsTester":"Gamepad tester","settingsTesterNoPad":"Connect a gamepad and press any button to test it.","settingsTesterFamily":"Detected: {{family}}","settingsTesterHint":"Start a test to try every button and stick without moving through the menu.","settingsTesterStart":"Start test","settingsTesterStop":"Stop test","settingsTesterTesting":"Press anything to see it light up. To stop, hold {{button}} or press it three times.","settingsControlsNote":"Playing with a gamepad? Change its buttons and feel in Gamepad settings.","settingsOpenController":"Gamepad settings","keyboardSpace":"Space","keyboardSend":"Send","keyboardDone":"Done","keyboardTargetChat":"Chat","keyboardTargetSign":"Sign","keyboardTargetNameTag":"Name tag","keyboardTargetBook":"Book page","keyboardTargetBookTitle":"Book title","keyboardTargetText":"Text","quickChatPick":"Pick a phrase","actionWheelPick":"Pick an action","wheelReleaseToPick":"Release to pick","wheelClose":"Close","wheelChoose":"Choose","menusSelect":"Select","menusBack":"Back","menusClose":"Close","menusQuickChat":"Quick chat (hold)","menusSkipTutorial":"Skip tutorial","menusTabs":"Tabs","menusRows":"Rows","menusCursorMode":"Cursor","menusFocusMode":"Focus","menusClick":"Click","menusRightClick":"Right-click","menusScroll":"Scroll","menusFriends":"Friends","menusSearch":"Search","menusLeaveGameTitle":"Leave the game?","menusLeaveGameLeave":"Leave","menusLeaveGameStay":"Stay","menusNotifications":"Notifications","menusLobby":"Lobby","menusShop":"Shop","menusTasks":"Tasks & leaderboards","menusInvite":"Invite friends","menusAdjust":"Adjust","menusFavourite":"Favourite","screensPressToContinue":"Press {{button}} to continue","screensPressToEnterGame":"Press {{button}} to enter game","screensEnterGame":"Enter game","screensBackToGames":"Back to games","tutorialMine":"Mine","tutorialPlace":"Place / Use","tutorialInventory":"Inventory","tutorialPause":"Pause","menusUseMouse":"Use a mouse or touch here"}}');
+    var VF = yF(1469),
+      UF = yF(1867),
+      ZF = yF(12192),
+      pF = yF(87),
+      uF = yF(15),
+      HF = yF(22),
+      NF = yF(12222),
+      rF = yF(12256),
+      AF = yF(12233),
+      CF = yF(12265),
+      JF = yF(12195),
+      GF = yF(12690),
+      eF = yF(12698),
+      bF = yF(2269);
+    const vF = (FF, LF, yF) => Math.max(LF, Math.min(yF, FF)),
+      QF = FF => Math.min(FF.width, FF.height) / 720,
+      MF = FF => Math.max(.15, FF);
+    class wF {
       constructor() {
         this.locked = !1
       }
       lock() {
         this.locked = !0
       }
-      update(kk, mk) {
-        const Gk = Math.hypot(kk.x, kk.y) >= (kk => Math.max(.3, kk))(mk);
-        return this.locked ? (this.locked = Gk, !1) : Gk
+      update(FF, LF) {
+        const yF = Math.hypot(FF.x, FF.y) >= (FF => Math.max(.3, FF))(LF);
+        return this.locked ? (this.locked = yF, !1) : yF
       }
     }
-    const Rk = (kk, mk) => {
-        const Gk = lk(mk.dtMs, 0, 100),
-          Qk = Gk / 1e3,
-          hk = pk(mk.viewport) * (mk.cursorSpeedPercent / 100),
-          ck = (0, ek.m)(mk.stick, qk(mk.moveDeadzone)),
-          xk = Math.hypot(ck.x, ck.y),
-          Hk = ((kk, mk, Gk) => {
-            if (mk < .3) return 0;
-            const Qk = Gk / 350;
-            return mk >= .85 ? Math.min(1, kk + Qk) : Math.max(0, kk - Qk)
-          })(kk.speedRamp, xk, Gk);
-        let Jk = kk.x,
-          dk = kk.y;
-        if (xk > 0) {
-          const kk = .45 + .55 * Hk,
-            Gk = mk.context.overInteractive ? .45 : 1,
-            Zk = 1400 * (kk => {
-              const mk = lk(kk, 0, 1);
-              return .3 * mk + .7 * mk * mk
-            })(xk) * hk * kk * Gk;
-          Jk += ck.x / xk * Zk * Qk, dk += ck.y / xk * Zk * Qk
+    const aF = (FF, LF) => {
+        const yF = vF(LF.dtMs, 0, 100),
+          EF = yF / 1e3,
+          VF = QF(LF.viewport) * (LF.cursorSpeedPercent / 100),
+          UF = (0, JF.l)(LF.stick, MF(LF.moveDeadzone)),
+          ZF = Math.hypot(UF.x, UF.y),
+          pF = ((FF, LF, yF) => {
+            if (LF < .3) return 0;
+            const EF = yF / 350;
+            return LF >= .85 ? Math.min(1, FF + EF) : Math.max(0, FF - EF)
+          })(FF.speedRamp, ZF, yF);
+        let uF = FF.x,
+          HF = FF.y;
+        if (ZF > 0) {
+          const FF = .45 + .55 * pF,
+            yF = LF.context.overInteractive ? .45 : 1,
+            NF = 1400 * (FF => {
+              const LF = vF(FF, 0, 1);
+              return .3 * LF + .7 * LF * LF
+            })(ZF) * VF * FF * yF;
+          uF += UF.x / ZF * NF * EF, HF += UF.y / ZF * NF * EF
         }
-        const Zk = Math.hypot(mk.dpad.x, mk.dpad.y);
-        if (Zk > 0) {
-          const kk = 500 * hk;
-          Jk += mk.dpad.x / Zk * kk * Qk, dk += mk.dpad.y / Zk * kk * Qk
+        const NF = Math.hypot(LF.dpad.x, LF.dpad.y);
+        if (NF > 0) {
+          const FF = 500 * VF;
+          uF += LF.dpad.x / NF * FF * EF, HF += LF.dpad.y / NF * FF * EF
         }
-        const jk = mk.context.magnetTarget;
-        if (jk && xk < .3 && 0 === Zk) {
-          const kk = ((kk, mk, Gk, Qk, hk) => {
-            const ck = mk.x - kk.x,
-              xk = mk.y - kk.y,
-              Hk = Math.hypot(ck, xk);
-            if (0 === Hk) return {
+        const rF = LF.context.magnetTarget;
+        if (rF && ZF < .3 && 0 === NF) {
+          const FF = ((FF, LF, yF, EF, VF) => {
+            const UF = LF.x - FF.x,
+              ZF = LF.y - FF.y,
+              pF = Math.hypot(UF, ZF);
+            if (0 === pF) return {
               x: 0,
               y: 0
             };
-            const Jk = Math.min(Hk, hk * (1 - Qk / .3));
-            let dk = ck / Hk * Jk,
-              Zk = xk / Hk * Jk;
-            if (Qk > 0) {
-              const kk = Gk.x / Qk,
-                mk = Gk.y / Qk,
-                hk = dk * kk + Zk * mk;
-              hk < 0 && (dk -= hk * kk, Zk -= hk * mk)
+            const uF = Math.min(pF, VF * (1 - EF / .3));
+            let HF = UF / pF * uF,
+              NF = ZF / pF * uF;
+            if (EF > 0) {
+              const FF = yF.x / EF,
+                LF = yF.y / EF,
+                VF = HF * FF + NF * LF;
+              VF < 0 && (HF -= VF * FF, NF -= VF * LF)
             }
             return {
-              x: dk,
-              y: Zk
+              x: HF,
+              y: NF
             }
           })({
-            x: Jk,
-            y: dk
-          }, jk, ck, xk, 120 * pk(mk.viewport) * Qk);
-          Jk += kk.x, dk += kk.y
+            x: uF,
+            y: HF
+          }, rF, UF, ZF, 120 * QF(LF.viewport) * EF);
+          uF += FF.x, HF += FF.y
         }
         return {
-          x: lk(Jk, 0, Math.max(0, mk.viewport.width - 1)),
-          y: lk(dk, 0, Math.max(0, mk.viewport.height - 1)),
-          speedRamp: Hk
+          x: vF(uF, 0, Math.max(0, LF.viewport.width - 1)),
+          y: vF(HF, 0, Math.max(0, LF.viewport.height - 1)),
+          speedRamp: pF
         }
       },
-      Pk = kk => {
-        const mk = (0, ek.m)(kk, .2);
-        return 0 !== mk.x || 0 !== mk.y
+      RF = FF => {
+        const LF = (0, JF.l)(FF, .2);
+        return 0 !== LF.x || 0 !== LF.y
       },
-      Lk = (kk, mk) => {
-        const Gk = (0, ek.m)(kk, .2),
-          Qk = Math.hypot(Gk.x, Gk.y);
-        if (0 === Qk) return {
+      qF = (FF, LF) => {
+        const yF = (0, JF.l)(FF, .2),
+          EF = Math.hypot(yF.x, yF.y);
+        if (0 === EF) return {
           x: 0,
           y: 0
         };
-        const hk = Qk * Qk * 1600,
-          ck = lk(mk, 0, 100) / 1e3;
+        const VF = EF * EF * 1600,
+          UF = vF(LF, 0, 100) / 1e3;
         return {
-          x: Gk.x / Qk * hk * ck,
-          y: Gk.y / Qk * hk * ck
+          x: yF.x / EF * VF * UF,
+          y: yF.y / EF * VF * UF
         }
       },
-      ik = (kk, mk) => "y" === mk ? kk.scrollHeight > kk.clientHeight + 1 : kk.scrollWidth > kk.clientWidth + 1,
-      Ik = (kk, mk) => {
-        if (!ik(kk, mk)) return !1;
-        const Gk = getComputedStyle(kk),
-          Qk = "y" === mk ? Gk.overflowY : Gk.overflowX;
-        return "auto" === Qk || "scroll" === Qk
+      gF = (FF, LF) => "y" === LF ? FF.scrollHeight > FF.clientHeight + 1 : FF.scrollWidth > FF.clientWidth + 1,
+      fF = (FF, LF) => {
+        if (!gF(FF, LF)) return !1;
+        const yF = getComputedStyle(FF),
+          EF = "y" === LF ? yF.overflowY : yF.overflowX;
+        return "auto" === EF || "scroll" === EF
       },
-      Tk = (kk, mk, Gk) => {
-        for (let ck = kk instanceof HTMLElement ? kk : null !== (Qk = null === kk || void 0 === kk ? void 0 : kk.parentElement) && void 0 !== Qk ? Qk : null; ck; ck = ck.parentElement) {
-          var Qk;
-          if (Ik(ck, mk)) return ck;
-          if (ck === Gk) return null
+      tF = (FF, LF, yF) => {
+        for (let UF = FF instanceof HTMLElement ? FF : null !== (EF = null === FF || void 0 === FF ? void 0 : FF.parentElement) && void 0 !== EF ? EF : null; UF; UF = UF.parentElement) {
+          var EF;
+          if (fF(UF, LF)) return UF;
+          if (UF === yF) return null
         }
-        if (Gk) return null;
-        const hk = document.scrollingElement;
-        return hk instanceof HTMLElement && ik(hk, mk) ? hk : null
+        if (yF) return null;
+        const VF = document.scrollingElement;
+        return VF instanceof HTMLElement && gF(VF, LF) ? VF : null
       },
-      vk = new WeakMap,
-      Sk = (kk, mk) => {
-        const Gk = performance.now(),
-          Qk = vk.get(kk);
-        if (Qk && Qk.axis === mk && Gk - Qk.atMs < 500 && (!Qk.container || Qk.container.isConnected)) return Qk.container;
-        const hk = uk(kk, mk);
-        return vk.set(kk, {
-          axis: mk,
-          atMs: Gk,
-          container: hk
-        }), hk
+      XF = new WeakMap,
+      kF = (FF, LF) => {
+        const yF = performance.now(),
+          EF = XF.get(FF);
+        if (EF && EF.axis === LF && yF - EF.atMs < 500 && (!EF.container || EF.container.isConnected)) return EF.container;
+        const VF = PF(FF, LF);
+        return XF.set(FF, {
+          axis: LF,
+          atMs: yF,
+          container: VF
+        }), VF
       },
-      uk = (kk, mk) => {
-        let Gk = Ik(kk, mk) ? kk : null,
-          Qk = Gk ? Gk.clientWidth * Gk.clientHeight : 0;
-        for (const hk of kk.querySelectorAll("*")) {
-          const kk = hk.clientWidth * hk.clientHeight;
-          kk > Qk && Ik(hk, mk) && (Gk = hk, Qk = kk)
+      PF = (FF, LF) => {
+        let yF = fF(FF, LF) ? FF : null,
+          EF = yF ? yF.clientWidth * yF.clientHeight : 0;
+        for (const VF of FF.querySelectorAll("*")) {
+          const FF = VF.clientWidth * VF.clientHeight;
+          FF > EF && fF(VF, LF) && (yF = VF, EF = FF)
         }
-        return Gk
+        return yF
       },
-      Dk = (kk, mk, Gk) => "y" === mk ? Gk < 0 ? kk.scrollTop > 0 : kk.scrollTop + kk.clientHeight < kk.scrollHeight - 1 : Gk < 0 ? kk.scrollLeft > 0 : kk.scrollLeft + kk.clientWidth < kk.scrollWidth - 1,
-      ak = (kk, mk, Gk) => {
-        "y" === mk ? kk.scrollBy({
-          top: Gk,
+      nF = (FF, LF, yF) => "y" === LF ? yF < 0 ? FF.scrollTop > 0 : FF.scrollTop + FF.clientHeight < FF.scrollHeight - 1 : yF < 0 ? FF.scrollLeft > 0 : FF.scrollLeft + FF.clientWidth < FF.scrollWidth - 1,
+      IF = (FF, LF, yF) => {
+        "y" === LF ? FF.scrollBy({
+          top: yF,
           behavior: "instant"
-        }) : kk.scrollBy({
-          left: Gk,
+        }) : FF.scrollBy({
+          left: yF,
           behavior: "instant"
         })
       },
-      wk = kk => {
-        if (!kk || kk === document.scrollingElement) return new DOMRect(0, 0, window.innerWidth, window.innerHeight);
-        const mk = kk.getBoundingClientRect(),
-          Gk = Math.max(0, mk.left),
-          Qk = Math.max(0, mk.top);
-        return new DOMRect(Gk, Qk, Math.min(window.innerWidth, mk.right) - Gk, Math.min(window.innerHeight, mk.bottom) - Qk)
+      DF = FF => {
+        if (!FF || FF === document.scrollingElement) return new DOMRect(0, 0, window.innerWidth, window.innerHeight);
+        const LF = FF.getBoundingClientRect(),
+          yF = Math.max(0, LF.left),
+          EF = Math.max(0, LF.top);
+        return new DOMRect(yF, EF, Math.min(window.innerWidth, LF.right) - yF, Math.min(window.innerHeight, LF.bottom) - EF)
       },
-      Ek = (kk, mk) => kk.left < mk.right && mk.left < kk.right && kk.top < mk.bottom && mk.top < kk.bottom;
-    var Yk = Gk(68),
-      Ok = Gk(1291),
-      Kk = Gk.n(Ok),
-      bk = Gk(1322);
-    let tk = 0,
-      Bk = !1;
-    class Nk {
+      WF = (FF, LF) => FF.left < LF.right && LF.left < FF.right && FF.top < LF.bottom && LF.top < FF.bottom;
+    var KF = yF(70),
+      cF = yF(1302),
+      mF = yF.n(cF),
+      hF = yF(1343);
+    let zF = 0,
+      BF = !1;
+    class oF {
       constructor() {
         this.element = null, this.shownKey = "", this.gap = null
       }
-      setElement(kk) {
-        this.element = kk, this.shownKey = "", this.gap = null
+      setElement(FF) {
+        this.element = FF, this.shownKey = "", this.gap = null
       }
-      show(kk) {
-        const mk = this.element;
-        if (!mk) return;
-        const Gk = kk ? this.keepOnScreen(mk, kk) : null,
-          Qk = Gk ? `${Gk.left},${Gk.top},${Gk.width},${Gk.height}` : "";
-        if (Qk === this.shownKey) return;
-        const hk = "" === this.shownKey;
-        this.shownKey = Qk, mk.classList.toggle("Visible", null !== Gk), Gk && (mk.classList.toggle("Snap", hk), mk.style.width = `${Gk.width}px`, mk.style.height = `${Gk.height}px`, mk.style.transform = `translate(${Gk.left}px, ${Gk.top}px)`, hk && (mk.offsetWidth, mk.classList.remove("Snap")))
+      show(FF) {
+        const LF = this.element;
+        if (!LF) return;
+        const yF = FF ? this.keepOnScreen(LF, FF) : null,
+          EF = yF ? `${yF.left},${yF.top},${yF.width},${yF.height}` : "";
+        if (EF === this.shownKey) return;
+        const VF = "" === this.shownKey;
+        this.shownKey = EF, LF.classList.toggle("Visible", null !== yF), yF && (LF.classList.toggle("Snap", VF), LF.style.width = `${yF.width}px`, LF.style.height = `${yF.height}px`, LF.style.transform = `translate(${yF.left}px, ${yF.top}px)`, VF && (LF.offsetWidth, LF.classList.remove("Snap")))
       }
       hide() {
         this.show(null)
       }
-      keepOnScreen(kk, mk) {
-        var Gk;
-        const Qk = `${window.innerWidth}x${window.innerHeight}@${(()=>{if("undefined"===typeof ResizeObserver)return getComputedStyle(document.documentElement).fontSize;if(!Bk){Bk=!0;const kk=document.createElement("div");kk.setAttribute("aria-hidden","true"),kk.style.cssText="position: fixed; top: 0; left: 0; width: 1rem; height: 0; visibility: hidden; pointer-events: none",document.body.appendChild(kk),new ResizeObserver((()=>{tk++})).observe(kk)}return String(tk)})()}`;
-        (null === (Gk = this.gap) || void 0 === Gk ? void 0 : Gk.key) !== Qk && (this.gap = {
-          px: parseFloat(getComputedStyle(kk).paddingLeft) || 0,
-          key: Qk
+      keepOnScreen(FF, LF) {
+        var yF;
+        const EF = `${window.innerWidth}x${window.innerHeight}@${(()=>{if("undefined"===typeof ResizeObserver)return getComputedStyle(document.documentElement).fontSize;if(!BF){BF=!0;const FF=document.createElement("div");FF.setAttribute("aria-hidden","true"),FF.style.cssText="position: fixed; top: 0; left: 0; width: 1rem; height: 0; visibility: hidden; pointer-events: none",document.body.appendChild(FF),new ResizeObserver((()=>{zF++})).observe(FF)}return String(zF)})()}`;
+        (null === (yF = this.gap) || void 0 === yF ? void 0 : yF.key) !== EF && (this.gap = {
+          px: parseFloat(getComputedStyle(FF).paddingLeft) || 0,
+          key: EF
         });
-        const hk = this.gap.px + 2,
-          ck = Math.max(mk.left, hk),
-          xk = Math.max(mk.top, hk),
-          Hk = Math.min(mk.left + mk.width, window.innerWidth - hk),
-          Jk = Math.min(mk.top + mk.height, window.innerHeight - hk);
-        return Hk <= ck || Jk <= xk ? mk : {
-          left: ck,
-          top: xk,
-          width: Hk - ck,
-          height: Jk - xk
+        const VF = this.gap.px + 2,
+          UF = Math.max(LF.left, VF),
+          ZF = Math.max(LF.top, VF),
+          pF = Math.min(LF.left + LF.width, window.innerWidth - VF),
+          uF = Math.min(LF.top + LF.height, window.innerHeight - VF);
+        return pF <= UF || uF <= ZF ? LF : {
+          left: UF,
+          top: ZF,
+          width: pF - UF,
+          height: uF - ZF
         }
       }
     }
-    const Wk = kk => {
+    const sF = FF => {
       let {
-        placer: mk,
-        className: Gk
-      } = kk;
-      const Qk = (0, Yk.useCallback)((kk => {
-        mk.setElement(kk)
-      }), [mk]);
-      return (0, bk.jsx)("div", {
-        ref: Qk,
-        className: Kk()("PadReticle", Gk),
+        placer: LF,
+        className: yF
+      } = FF;
+      const EF = (0, KF.useCallback)((FF => {
+        LF.setElement(FF)
+      }), [LF]);
+      return (0, hF.jsx)("div", {
+        ref: EF,
+        className: mF()("PadReticle", yF),
         "aria-hidden": !0
       })
     };
-    var Vk = Gk(12715);
-    const zk = {
+    var SF = yF(12701);
+    const lF = {
       x: 0,
       y: 0,
       visible: !1,
       pressed: !1
     };
-    const Ak = new class {
+    const OF = new class {
       constructor() {
-        this.state = zk, this.listeners = new Set
+        this.state = lF, this.listeners = new Set
       }
       get() {
         return this.state
       }
-      set(kk) {
-        if (mk = this.state, Gk = kk, (mk.visible || Gk.visible) && (mk.visible !== Gk.visible || mk.x !== Gk.x || mk.y !== Gk.y || mk.pressed !== Gk.pressed)) {
-          var mk, Gk;
-          this.state = kk;
-          for (const mk of this.listeners) mk(kk)
+      set(FF) {
+        if (LF = this.state, yF = FF, (LF.visible || yF.visible) && (LF.visible !== yF.visible || LF.x !== yF.x || LF.y !== yF.y || LF.pressed !== yF.pressed)) {
+          var LF, yF;
+          this.state = FF;
+          for (const LF of this.listeners) LF(FF)
         }
       }
       hide() {
-        this.set(zk)
+        this.set(lF)
       }
-      subscribe(kk) {
-        return this.listeners.add(kk), () => {
-          this.listeners.delete(kk)
+      subscribe(FF) {
+        return this.listeners.add(FF), () => {
+          this.listeners.delete(FF)
         }
       }
     };
-    var yk = Gk(12731);
-    const Fk = (kk, mk) => {
+    var jF = yF(12712);
+    const YF = (FF, LF) => {
         let {
-          kind: Gk,
-          holding: Qk,
-          hasPress: hk,
-          hasBack: ck,
-          slotHasItem: xk
-        } = mk;
-        switch (kk) {
+          kind: yF,
+          holding: EF,
+          hasPress: VF,
+          hasBack: UF,
+          slotHasItem: ZF
+        } = LF;
+        switch (FF) {
           case "primary":
-            return "slot" === Gk ? "slotPrimary" : "recipe" === Gk || "button" === Gk ? hk ? "pressPrimary" : "click" : "textField" === Gk ? "openKeyboard" : null;
+            return "slot" === yF ? "slotPrimary" : "recipe" === yF || "button" === yF ? VF ? "pressPrimary" : "click" : "textField" === yF ? "openKeyboard" : null;
           case "secondary":
-            return "slot" === Gk ? "slotSecondary" : "button" !== Gk && "recipe" !== Gk || !hk ? null : "pressSecondary";
+            return "slot" === yF ? "slotSecondary" : "button" !== yF && "recipe" !== yF || !VF ? null : "pressSecondary";
           case "quickMove":
-            return "slot" === Gk && xk ? "slotQuickMove" : null;
+            return "slot" === yF && ZF ? "slotQuickMove" : null;
           case "hotbarSwap":
-            return "slot" === Gk && xk && !Qk ? "hotbarPick" : null;
+            return "slot" === yF && ZF && !EF ? "hotbarPick" : null;
           case "openButton":
             return "close";
           case "back":
-            return Qk ? "cancel" : ck ? "pressBack" : "close"
+            return EF ? "cancel" : UF ? "pressBack" : "close"
         }
       },
-      fk = kk => {
-        const mk = [];
-        if (kk.hotbarPicking) return mk.push({
+      xF = FF => {
+        const LF = [];
+        if (FF.hotbarPicking) return LF.push({
           actions: ["inventoryPrimary", "inventoryHotbarSwap"],
           labelKey: "inventorySwapHere"
-        }), mk.push({
+        }), LF.push({
           actions: ["inventoryClose"],
           labelKey: "inventoryCancel"
-        }), mk;
-        if (kk.holding) "slot" === kk.kind ? (mk.push({
+        }), LF;
+        if (FF.holding) "slot" === FF.kind ? (LF.push({
           actions: ["inventoryPrimary"],
           labelKey: "inventoryPlace"
-        }), mk.push({
+        }), LF.push({
           actions: ["inventorySecondary"],
           labelKey: "inventoryPlaceOne"
-        })) : "textField" === kk.kind && mk.push({
+        })) : "textField" === FF.kind && LF.push({
           actions: ["inventoryPrimary"],
           labelKey: "inventoryType"
-        }), mk.push({
+        }), LF.push({
           actions: ["inventoryClose"],
           labelKey: "inventoryPutBack"
-        }), mk.push({
+        }), LF.push({
           actions: ["inventoryDrop"],
           labelKey: "inventoryDrop"
-        }), kk.openButtonCloses && mk.push({
+        }), FF.openButtonCloses && LF.push({
           actions: ["inventory"],
           labelKey: "inventoryClose"
         });
         else {
-          var Gk;
-          "slot" === kk.kind && kk.slotHasItem ? (mk.push({
+          var yF;
+          "slot" === FF.kind && FF.slotHasItem ? (LF.push({
             actions: ["inventoryPrimary"],
             labelKey: "inventoryTake"
-          }), mk.push({
+          }), LF.push({
             actions: ["inventorySecondary"],
             labelKey: "inventoryTakeHalf"
-          }), mk.push({
+          }), LF.push({
             actions: ["inventoryQuickMove"],
-            labelKey: kk.quickMoveToHotbar ? "inventoryToHotbar" : "inventoryQuickMove"
-          }), mk.push({
+            labelKey: FF.quickMoveToHotbar ? "inventoryToHotbar" : "inventoryQuickMove"
+          }), LF.push({
             actions: ["inventoryHotbarSwap"],
             labelKey: "inventoryHotbarSwap"
-          }), mk.push({
+          }), LF.push({
             actions: ["inventoryDrop"],
             labelKey: "inventoryDrop"
-          })) : "button" !== kk.kind && "recipe" !== kk.kind || !kk.pressHints ? "button" === kk.kind || "recipe" === kk.kind ? mk.push({
+          })) : "button" !== FF.kind && "recipe" !== FF.kind || !FF.pressHints ? "button" === FF.kind || "recipe" === FF.kind ? LF.push({
             actions: ["inventoryPrimary"],
             labelKey: "inventorySelect"
-          }) : "textField" === kk.kind && mk.push({
+          }) : "textField" === FF.kind && LF.push({
             actions: ["inventoryPrimary"],
             labelKey: "inventoryType"
-          }) : (kk.pressHints.primary && mk.push({
+          }) : (FF.pressHints.primary && LF.push({
             actions: ["inventoryPrimary"],
-            labelKey: kk.pressHints.primary
-          }), kk.pressHints.secondary && mk.push({
+            labelKey: FF.pressHints.primary
+          }), FF.pressHints.secondary && LF.push({
             actions: ["inventorySecondary"],
-            labelKey: kk.pressHints.secondary
+            labelKey: FF.pressHints.secondary
           }));
-          const Qk = null === (Gk = kk.pressHints) || void 0 === Gk ? void 0 : Gk.back;
-          Qk && mk.push({
+          const EF = null === (yF = FF.pressHints) || void 0 === yF ? void 0 : yF.back;
+          EF && LF.push({
             actions: ["inventoryClose"],
-            labelKey: Qk
+            labelKey: EF
           });
-          const hk = [];
-          kk.openButtonCloses && hk.push("inventory"), Qk || hk.push("inventoryClose"), hk.length > 0 && mk.push({
-            actions: hk,
+          const VF = [];
+          FF.openButtonCloses && VF.push("inventory"), EF || VF.push("inventoryClose"), VF.length > 0 && LF.push({
+            actions: VF,
             labelKey: "inventoryClose"
           })
         }
-        return mk.push({
+        return LF.push({
           actions: ["inventoryPanelPrevious", "inventoryPanelNext"],
           labelKey: "inventoryPanels"
-        }), kk.hasCategories ? mk.push({
+        }), FF.hasCategories ? LF.push({
           actions: ["menuPageUp", "menuPageDown"],
           labelKey: "inventoryCategory"
-        }) : kk.hasList && mk.push({
+        }) : FF.hasList && LF.push({
           actions: ["menuPageUp", "menuPageDown"],
           labelKey: "inventoryPage"
-        }), mk
+        }), LF
       };
-    var rk = Gk(12740),
-      sk = Gk(3167);
-    class km {
-      constructor(kk) {
-        this.probes = kk, this.byContainer = new Map, this.byParent = new Map
+    var TF = yF(12717),
+      iF = yF(3175);
+    class dF {
+      constructor(FF) {
+        this.probes = FF, this.byContainer = new Map, this.byParent = new Map
       }
-      find(kk, mk) {
-        const Gk = Tk(kk, "y", mk);
-        if (!Gk) return null;
-        let Qk = this.byContainer.get(Gk);
-        return Qk || (this.probes.push({
-          element: Gk,
-          rect: hm(Gk.getBoundingClientRect())
-        }), Qk = {
-          container: Gk,
-          box: wk(Gk),
-          group: Qm(Gk)
-        }, this.byContainer.set(Gk, Qk)), Qk
+      find(FF, LF) {
+        const yF = tF(FF, "y", LF);
+        if (!yF) return null;
+        let EF = this.byContainer.get(yF);
+        return EF || (this.probes.push({
+          element: yF,
+          rect: EL(yF.getBoundingClientRect())
+        }), EF = {
+          container: yF,
+          box: DF(yF),
+          group: yL(yF)
+        }, this.byContainer.set(yF, EF)), EF
       }
-      findForParent(kk, mk) {
-        let Gk = this.byParent.get(kk);
-        return void 0 === Gk && (Gk = this.find(kk, mk), this.byParent.set(kk, Gk)), Gk
+      findForParent(FF, LF) {
+        let yF = this.byParent.get(FF);
+        return void 0 === yF && (yF = this.find(FF, LF), this.byParent.set(FF, yF)), yF
       }
     }
-    const mm = new WeakMap;
-    let Gm = 0;
-    const Qm = kk => {
-        let mk = mm.get(kk);
-        return mk || (mk = "el:" + Gm++, mm.set(kk, mk)), mk
+    const FL = new WeakMap;
+    let LL = 0;
+    const yL = FF => {
+        let LF = FL.get(FF);
+        return LF || (LF = "el:" + LL++, FL.set(FF, LF)), LF
       },
-      hm = kk => ({
-        left: kk.left,
-        top: kk.top,
-        width: kk.width,
-        height: kk.height
+      EL = FF => ({
+        left: FF.left,
+        top: FF.top,
+        width: FF.width,
+        height: FF.height
       }),
-      cm = kk => kk.width > 0 && kk.height > 0,
-      xm = (kk, mk) => cm(kk) && kk.left + kk.width > 0 && kk.top + kk.height > 0 && kk.left < mk.width && kk.top < mk.height,
-      Hm = (kk, mk, Gk) => {
-        const Qk = kk.top + kk.height / 2;
-        return xm(kk, mk) && (!Gk || Qk >= Gk.top && Qk <= Gk.bottom)
+      VL = FF => FF.width > 0 && FF.height > 0,
+      UL = (FF, LF) => VL(FF) && FF.left + FF.width > 0 && FF.top + FF.height > 0 && FF.left < LF.width && FF.top < LF.height,
+      ZL = (FF, LF, yF) => {
+        const EF = FF.top + FF.height / 2;
+        return UL(FF, LF) && (!yF || EF >= yF.top && EF <= yF.bottom)
       },
-      Jm = kk => ({
-        x: kk.left + kk.width / 2,
-        y: kk.top + kk.height / 2
+      pL = FF => ({
+        x: FF.left + FF.width / 2,
+        y: FF.top + FF.height / 2
       }),
-      dm = (kk, mk, Gk) => kk < 0 ? Gk >= 0 ? 0 : mk - 1 : ((kk + Gk) % mk + mk) % mk,
-      Zm = kk => "Left" === kk || "Right" === kk,
-      jm = (kk, mk, Gk) => {
-        const Qk = Zm(Gk),
-          hk = Qk ? kk.top : kk.left,
-          ck = Qk ? kk.height : kk.width,
-          xk = Qk ? mk.top : mk.left,
-          Hk = Qk ? mk.height : mk.width,
-          Jk = Math.max(0, Math.max(xk - (hk + ck), hk - (xk + Hk)));
-        return ck > 1.5 * Hk ? {
-          gap: Jk,
-          offset: Math.max(0, xk - hk) + .1 * Math.max(0, hk - xk)
+      uL = (FF, LF, yF) => FF < 0 ? yF >= 0 ? 0 : LF - 1 : ((FF + yF) % LF + LF) % LF,
+      HL = FF => "Left" === FF || "Right" === FF,
+      NL = (FF, LF, yF) => {
+        const EF = HL(yF),
+          VF = EF ? FF.top : FF.left,
+          UF = EF ? FF.height : FF.width,
+          ZF = EF ? LF.top : LF.left,
+          pF = EF ? LF.height : LF.width,
+          uF = Math.max(0, Math.max(ZF - (VF + UF), VF - (ZF + pF)));
+        return UF > 1.5 * pF ? {
+          gap: uF,
+          offset: Math.max(0, ZF - VF) + .1 * Math.max(0, VF - ZF)
         } : {
-          gap: Jk,
-          offset: Math.abs(xk + Hk / 2 - (hk + ck / 2))
+          gap: uF,
+          offset: Math.abs(ZF + pF / 2 - (VF + UF / 2))
         }
       },
-      Mm = (kk, mk, Gk) => {
-        const Qk = ((kk, mk, Gk) => {
-          const Qk = Jm(kk),
-            hk = Jm(mk),
-            ck = Zm(Gk) ? Math.min(kk.width, mk.width) / 4 : Math.min(kk.height, mk.height) / 4;
-          switch (Gk) {
+      rL = (FF, LF, yF) => {
+        const EF = ((FF, LF, yF) => {
+          const EF = pL(FF),
+            VF = pL(LF),
+            UF = HL(yF) ? Math.min(FF.width, LF.width) / 4 : Math.min(FF.height, LF.height) / 4;
+          switch (yF) {
             case "Right":
-              return hk.x - Qk.x >= ck ? Math.max(0, mk.left - (kk.left + kk.width)) : null;
+              return VF.x - EF.x >= UF ? Math.max(0, LF.left - (FF.left + FF.width)) : null;
             case "Left":
-              return Qk.x - hk.x >= ck ? Math.max(0, kk.left - (mk.left + mk.width)) : null;
+              return EF.x - VF.x >= UF ? Math.max(0, FF.left - (LF.left + LF.width)) : null;
             case "Down":
-              return hk.y - Qk.y >= ck ? Math.max(0, mk.top - (kk.top + kk.height)) : null;
+              return VF.y - EF.y >= UF ? Math.max(0, LF.top - (FF.top + FF.height)) : null;
             case "Up":
-              return Qk.y - hk.y >= ck ? Math.max(0, kk.top - (mk.top + mk.height)) : null
+              return EF.y - VF.y >= UF ? Math.max(0, FF.top - (LF.top + LF.height)) : null
           }
-        })(kk, mk, Gk);
-        if (null === Qk) return null;
-        const hk = jm(kk, mk, Gk);
-        return Qk + 3 * hk.gap + .5 * hk.offset
+        })(FF, LF, yF);
+        if (null === EF) return null;
+        const VF = NL(FF, LF, yF);
+        return EF + 3 * VF.gap + .5 * VF.offset
       },
-      nm = (kk, mk) => mk.visible || null !== mk.scrollGroup && mk.scrollGroup === kk.scrollGroup,
-      em = (kk, mk, Gk, Qk) => {
-        let hk = null,
-          ck = 1 / 0;
-        for (const xk of mk) {
-          if (xk.key === kk.key || !nm(kk, xk) || !Qk(xk)) continue;
-          const mk = Mm(kk.rect, xk.rect, Gk);
-          null !== mk && mk < ck && (hk = xk, ck = mk)
+      AL = (FF, LF) => LF.visible || null !== LF.scrollGroup && LF.scrollGroup === FF.scrollGroup,
+      CL = (FF, LF, yF, EF) => {
+        let VF = null,
+          UF = 1 / 0;
+        for (const ZF of LF) {
+          if (ZF.key === FF.key || !AL(FF, ZF) || !EF(ZF)) continue;
+          const LF = rL(FF.rect, ZF.rect, yF);
+          null !== LF && LF < UF && (VF = ZF, UF = LF)
         }
-        return hk
+        return VF
       },
-      Xm = (kk, mk, Gk) => {
-        const Qk = em(kk, mk, Gk, (() => !0));
-        if (!Qk || Zm(Gk) || null === kk.scrollGroup || Qk.scrollGroup === kk.scrollGroup) return Qk;
-        const hk = em(kk, mk, Gk, (mk => 0 === jm(kk.rect, mk.rect, Gk).gap));
-        return null !== hk && void 0 !== hk ? hk : Qk
+      JL = (FF, LF, yF) => {
+        const EF = CL(FF, LF, yF, (() => !0));
+        if (!EF || HL(yF) || null === FF.scrollGroup || EF.scrollGroup === FF.scrollGroup) return EF;
+        const VF = CL(FF, LF, yF, (LF => 0 === NL(FF.rect, LF.rect, yF).gap));
+        return null !== VF && void 0 !== VF ? VF : EF
       },
-      Um = (kk, mk, Gk) => {
-        let Qk = null,
-          hk = 1 / 0;
-        for (const ck of mk) {
-          if (!ck.visible || Gk && !Gk(ck)) continue;
-          const mk = Jm(ck.rect),
-            xk = Math.hypot(mk.x - kk.x, mk.y - kk.y);
-          xk < hk && (Qk = ck, hk = xk)
+      GL = (FF, LF, yF) => {
+        let EF = null,
+          VF = 1 / 0;
+        for (const UF of LF) {
+          if (!UF.visible || yF && !yF(UF)) continue;
+          const LF = pL(UF.rect),
+            ZF = Math.hypot(LF.x - FF.x, LF.y - FF.y);
+          ZF < VF && (EF = UF, VF = ZF)
         }
-        return Qk
+        return EF
       },
-      gm = kk => {
+      eL = FF => {
         const {
-          rect: mk,
-          clip: Gk
-        } = kk;
-        if (!Gk) return mk;
-        const Qk = Math.max(mk.left, Gk.left),
-          hk = Math.max(mk.top, Gk.top);
+          rect: LF,
+          clip: yF
+        } = FF;
+        if (!yF) return LF;
+        const EF = Math.max(LF.left, yF.left),
+          VF = Math.max(LF.top, yF.top);
         return {
-          left: Qk,
-          top: hk,
-          width: Math.min(mk.left + mk.width, Gk.left + Gk.width) - Qk,
-          height: Math.min(mk.top + mk.height, Gk.top + Gk.height) - hk
+          left: EF,
+          top: VF,
+          width: Math.min(LF.left + LF.width, yF.left + yF.width) - EF,
+          height: Math.min(LF.top + LF.height, yF.top + yF.height) - VF
         }
       },
-      lm = (kk, mk) => mk.x >= kk.left && mk.x < kk.left + kk.width && mk.y >= kk.top && mk.y < kk.top + kk.height,
-      pm = (kk, mk) => {
-        let Gk = null,
-          Qk = 1 / 0;
-        for (const hk of mk) {
-          const mk = gm(hk);
-          (hk.visible || hk.clip) && lm(mk, kk) && (mk.width * mk.height < Qk && (Gk = hk, Qk = mk.width * mk.height))
+      bL = (FF, LF) => LF.x >= FF.left && LF.x < FF.left + FF.width && LF.y >= FF.top && LF.y < FF.top + FF.height,
+      vL = (FF, LF) => {
+        let yF = null,
+          EF = 1 / 0;
+        for (const VF of LF) {
+          const LF = eL(VF);
+          (VF.visible || VF.clip) && bL(LF, FF) && (LF.width * LF.height < EF && (yF = VF, EF = LF.width * LF.height))
         }
-        return Gk
+        return yF
       },
-      qm = kk => {
-        let mk = null;
-        for (const Gk of kk) {
-          if (!Gk.visible) continue;
-          if (!mk) {
-            mk = Gk;
+      QL = FF => {
+        let LF = null;
+        for (const yF of FF) {
+          if (!yF.visible) continue;
+          if (!LF) {
+            LF = yF;
             continue
           }
-          const kk = Math.min(mk.rect.height, Gk.rect.height) / 2,
-            Qk = Gk.rect.top - mk.rect.top;
-          (Qk < -kk || Math.abs(Qk) <= kk && Gk.rect.left < mk.rect.left) && (mk = Gk)
+          const FF = Math.min(LF.rect.height, yF.rect.height) / 2,
+            EF = yF.rect.top - LF.rect.top;
+          (EF < -FF || Math.abs(EF) <= FF && yF.rect.left < LF.rect.left) && (LF = yF)
         }
-        return mk
+        return LF
       },
-      Cm = (kk, mk, Gk, Qk, hk) => {
-        const ck = hk % mk,
-          xk = Math.floor(hk / mk);
+      ML = (FF, LF, yF, EF, VF) => {
+        const UF = VF % LF,
+          ZF = Math.floor(VF / LF);
         return {
-          left: kk.left + ck * Gk,
-          top: kk.top + xk * Qk,
-          width: kk.width,
-          height: kk.height
+          left: FF.left + UF * yF,
+          top: FF.top + ZF * EF,
+          width: FF.width,
+          height: FF.height
         }
       },
-      om = ".EntireInventoryWrapper .Inventory, .HotBarGameItemsContainer",
-      Rm = ".LazyLoadedItemWrapper",
-      Pm = ["[data-inven-idx]", "[data-recipe-key]", "[role=button]", "button", "input:not([type=hidden])", "textarea", ".CreativeCategoryTab", ".CreativeCategoryDropdownButton", ".CreativeCategoryDropdownOption", "[data-craft-ingredient]"].join(","),
-      Lm = [
+      wL = ".EntireInventoryWrapper .Inventory, .HotBarGameItemsContainer",
+      aL = ".LazyLoadedItemWrapper",
+      RL = ["[data-inven-idx]", "[data-recipe-key]", "[role=button]", "button", "input:not([type=hidden])", "textarea", ".CreativeCategoryTab", ".CreativeCategoryDropdownButton", ".CreativeCategoryDropdownOption", "[data-craft-ingredient]"].join(","),
+      qL = [
         ["hotbar", ".HotBarGameItemsContainer"],
         ["gameButtons", ".ClientGameInventoryButtons"],
         ["categories", ".CreativeCategoryRail"],
@@ -938,219 +842,219 @@ export const modules = {
         ["main", ".InvenBodyRight"],
         ["left", ".InvenLeftSide"]
       ],
-      im = ["gameButtons", "categories", "left", "recipe", "armour", "main", "hotbar"],
-      Im = kk => kk.hasAttribute("data-inven-idx") ? "slot" : kk.hasAttribute("data-recipe-key") ? "recipe" : kk.hasAttribute("data-craft-ingredient") || (0, sk.t)(kk) ? "info" : (0, Vk.L)(kk) ? "textField" : "button",
-      Tm = (kk, mk) => "slot" === mk ? Number(kk.getAttribute("data-inven-idx")) : null,
-      Sm = kk => kk.matches(Rm) ? kk.querySelector(Pm) : kk,
-      um = kk => {
-        var mk, Gk;
+      gL = ["gameButtons", "categories", "left", "recipe", "armour", "main", "hotbar"],
+      fL = FF => FF.hasAttribute("data-inven-idx") ? "slot" : FF.hasAttribute("data-recipe-key") ? "recipe" : FF.hasAttribute("data-craft-ingredient") || (0, iF.o)(FF) ? "info" : (0, SF.H)(FF) ? "textField" : "button",
+      tL = (FF, LF) => "slot" === LF ? Number(FF.getAttribute("data-inven-idx")) : null,
+      XL = FF => FF.matches(aL) ? FF.querySelector(RL) : FF,
+      kL = FF => {
+        var LF, yF;
         return {
-          element: kk,
-          recipe: null !== (mk = kk && (null === (Gk = Sm(kk)) || void 0 === Gk ? void 0 : Gk.getAttribute("data-recipe-key"))) && void 0 !== mk ? mk : null
+          element: FF,
+          recipe: null !== (LF = FF && (null === (yF = XL(FF)) || void 0 === yF ? void 0 : yF.getAttribute("data-recipe-key"))) && void 0 !== LF ? LF : null
         }
       },
-      Dm = kk => {
-        const mk = Sm(kk);
-        if (!mk) return {
+      PL = FF => {
+        const LF = XL(FF);
+        if (!LF) return {
           kind: "pending",
           idx: null
         };
-        const Gk = Im(mk);
+        const yF = fL(LF);
         return {
-          kind: Gk,
-          idx: Tm(mk, Gk)
+          kind: yF,
+          idx: tL(LF, yF)
         }
       },
-      am = kk => {
-        const mk = [];
-        for (const [Gk, Qk] of Lm) {
-          kk.matches(Qk) && mk.push([Gk, kk]);
-          for (const hk of kk.querySelectorAll(Qk)) mk.push([Gk, hk])
+      nL = FF => {
+        const LF = [];
+        for (const [yF, EF] of qL) {
+          FF.matches(EF) && LF.push([yF, FF]);
+          for (const VF of FF.querySelectorAll(EF)) LF.push([yF, VF])
         }
-        return mk
+        return LF
       },
-      wm = (kk, mk) => {
-        for (const [Gk, Qk] of kk)
-          if (Qk.contains(mk)) return Gk;
+      IL = (FF, LF) => {
+        for (const [yF, EF] of FF)
+          if (EF.contains(LF)) return yF;
         return "other"
       },
-      Em = (kk, mk, Gk, Qk, hk, ck, xk, Hk) => {
-        var Jk;
-        const dk = kk.children,
-          Zk = hm(dk[0].getBoundingClientRect()),
-          jk = [{
-            element: dk[0],
-            rect: Zk
+      DL = (FF, LF, yF, EF, VF, UF, ZF, pF) => {
+        var uF;
+        const HF = FF.children,
+          NF = EL(HF[0].getBoundingClientRect()),
+          rF = [{
+            element: HF[0],
+            rect: NF
           }];
-        if (ck.push(jk[0]), 0 === Zk.width || 0 === Zk.height) return;
-        let Mk = 1;
-        for (; Mk < dk.length && Math.abs(dk[Mk].getBoundingClientRect().top - Zk.top) < 1;) Mk++;
-        const nk = kk => {
-            const mk = {
-              element: dk[kk],
-              rect: hm(dk[kk].getBoundingClientRect())
+        if (UF.push(rF[0]), 0 === NF.width || 0 === NF.height) return;
+        let AF = 1;
+        for (; AF < HF.length && Math.abs(HF[AF].getBoundingClientRect().top - NF.top) < 1;) AF++;
+        const CF = FF => {
+            const LF = {
+              element: HF[FF],
+              rect: EL(HF[FF].getBoundingClientRect())
             };
-            return ck.push(mk), jk.push(mk), mk.rect
+            return UF.push(LF), rF.push(LF), LF.rect
           },
-          ek = Mk > 1 ? nk(1).left - Zk.left : Zk.width,
-          Xk = dk.length > Mk ? nk(Mk).top - Zk.top : Zk.height,
-          Uk = xk.find(kk, mk);
-        let gk = null;
-        if (Uk) {
-          var lk;
+          JF = AF > 1 ? CF(1).left - NF.left : NF.width,
+          GF = HF.length > AF ? CF(AF).top - NF.top : NF.height,
+          eF = ZF.find(FF, LF);
+        let bF = null;
+        if (eF) {
+          var vF;
           const {
-            container: kk,
-            box: mk
-          } = Uk;
-          gk = null !== (lk = Hk.get(kk)) && void 0 !== lk ? lk : null, gk || (gk = {
-            top: kk.scrollTop,
-            left: kk.scrollLeft,
-            box: mk,
-            viewport: Qk,
+            container: FF,
+            box: LF
+          } = eF;
+          bF = null !== (vF = pF.get(FF)) && void 0 !== vF ? vF : null, bF || (bF = {
+            top: FF.scrollTop,
+            left: FF.scrollLeft,
+            box: LF,
+            viewport: EF,
             targets: [],
             probes: [],
             holdsOthers: !1
-          }, Hk.set(kk, gk)), gk.probes.push(...jk)
+          }, pF.set(FF, bF)), bF.probes.push(...rF)
         }
-        const pk = hk.length;
-        for (let Pk = 0; Pk < dk.length; Pk++) {
-          var qk, Ck, Rk;
-          const kk = dk[Pk],
-            mk = Cm(Zk, Mk, ek, Xk, Pk),
-            ck = kk.firstElementChild ? kk.querySelector(Pm) : null,
-            xk = ck ? Im(ck) : "pending";
-          hk.push({
-            key: Qm(kk),
-            rect: mk,
-            panel: Gk,
-            scrollGroup: null !== (qk = null === Uk || void 0 === Uk ? void 0 : Uk.group) && void 0 !== qk ? qk : null,
-            visible: Hm(mk, Qk, null === Uk || void 0 === Uk ? void 0 : Uk.box),
-            clip: null !== (Ck = null === Uk || void 0 === Uk ? void 0 : Uk.box) && void 0 !== Ck ? Ck : null,
-            element: kk,
-            kind: xk,
-            idx: ck ? Tm(ck, xk) : null,
-            scrollContainer: null !== (Rk = null === Uk || void 0 === Uk ? void 0 : Uk.container) && void 0 !== Rk ? Rk : null
+        const QF = VF.length;
+        for (let RF = 0; RF < HF.length; RF++) {
+          var MF, wF, aF;
+          const FF = HF[RF],
+            LF = ML(NF, AF, JF, GF, RF),
+            UF = FF.firstElementChild ? FF.querySelector(RL) : null,
+            ZF = UF ? fL(UF) : "pending";
+          VF.push({
+            key: yL(FF),
+            rect: LF,
+            panel: yF,
+            scrollGroup: null !== (MF = null === eF || void 0 === eF ? void 0 : eF.group) && void 0 !== MF ? MF : null,
+            visible: ZL(LF, EF, null === eF || void 0 === eF ? void 0 : eF.box),
+            clip: null !== (wF = null === eF || void 0 === eF ? void 0 : eF.box) && void 0 !== wF ? wF : null,
+            element: FF,
+            kind: ZF,
+            idx: UF ? tL(UF, ZF) : null,
+            scrollContainer: null !== (aF = null === eF || void 0 === eF ? void 0 : eF.container) && void 0 !== aF ? aF : null
           })
         }
-        null === (Jk = gk) || void 0 === Jk || Jk.targets.push(...hk.slice(pk))
+        null === (uF = bF) || void 0 === uF || uF.targets.push(...VF.slice(QF))
       },
-      Ym = kk => kk instanceof Element && null !== kk.closest(Rm),
-      Om = kk => null !== kk.scrollContainer && Ym(kk.element);
-    class Km {
+      WL = FF => FF instanceof Element && null !== FF.closest(aL),
+      KL = FF => null !== FF.scrollContainer && WL(FF.element);
+    class cL {
       constructor() {
         this.latched = null, this.presses = 0
       }
-      press(kk, mk, Gk, Qk) {
+      press(FF, LF, yF, EF) {
         this.latched = {
-          source: kk,
-          focusKey: mk,
-          sinceMs: Gk,
+          source: FF,
+          focusKey: LF,
+          sinceMs: yF,
           hold: {
             id: ++this.presses,
-            holdMs: Qk
+            holdMs: EF
           }
         }
       }
-      update(kk, mk, Gk) {
-        const Qk = this.latched;
-        return Qk ? kk && mk === Qk.focusKey ? Gk - Qk.sinceMs < Qk.hold.holdMs ? null : (this.latched = null, Qk.source) : (this.latched = null, null) : null
+      update(FF, LF, yF) {
+        const EF = this.latched;
+        return EF ? FF && LF === EF.focusKey ? yF - EF.sinceMs < EF.hold.holdMs ? null : (this.latched = null, EF.source) : (this.latched = null, null) : null
       }
       getHold() {
-        var kk, mk;
-        return null !== (kk = null === (mk = this.latched) || void 0 === mk ? void 0 : mk.hold) && void 0 !== kk ? kk : null
+        var FF, LF;
+        return null !== (FF = null === (LF = this.latched) || void 0 === LF ? void 0 : LF.hold) && void 0 !== FF ? FF : null
       }
       reset() {
         this.latched = null
       }
     }
-    var bm = Gk(12747);
-    const tm = {
+    var mL = yF(12721);
+    const hL = {
         kind: "none"
       },
-      Bm = kk => ({
-        x: kk.clientX,
-        y: kk.clientY
+      zL = FF => ({
+        x: FF.clientX,
+        y: FF.clientY
       }),
-      Nm = () => 2 * (parseFloat(getComputedStyle(document.documentElement).fontSize) || 16);
-    class Wm {
+      BL = () => 2 * (parseFloat(getComputedStyle(document.documentElement).fontSize) || 16);
+    class oL {
       constructor() {
-        this.hovered = tm, this.signature = "", this.holding = !1, this.lastPoint = {
+        this.hovered = hL, this.signature = "", this.holding = !1, this.lastPoint = {
           clientX: 0,
           clientY: 0
         }
       }
-      sync(kk, mk, Gk, Qk, hk) {
-        const ck = null !== mk ? {
+      sync(FF, LF, yF, EF, VF) {
+        const UF = null !== LF ? {
             kind: "slot",
-            idx: mk
-          } : Gk ? {
+            idx: LF
+          } : yF ? {
             kind: "element",
-            element: Gk
-          } : tm,
-          xk = `${hk}|${Math.round(Qk.clientX)},${Math.round(Qk.clientY)}`,
-          Hk = (Jk = this.hovered, dk = ck, "slot" === Jk.kind && "slot" === dk.kind ? Jk.idx === dk.idx : "element" === Jk.kind && "element" === dk.kind ? Jk.element === dk.element : Jk.kind === dk.kind);
-        var Jk, dk;
-        if (Hk && xk === this.signature) return;
-        const Zk = !Hk || hk !== this.holding || "" === this.signature;
-        this.signature = xk, this.holding = hk, this.lastPoint = Qk;
-        const jk = this.hovered;
-        if (this.hovered = ck, "slot" === ck.kind) return this.leaveElement(jk, null, Qk), void(Zk ? kk.hover(ck.idx, Qk) : kk.moveTo(Qk));
-        if (Hk) return void("element" === ck.kind ? (0, Vk.o)(ck.element, ck.element, Bm(Qk)) : kk.hover(null, Qk));
-        kk.hover(null, Qk);
-        const Mk = "element" === ck.kind ? ck.element : null;
-        "element" === jk.kind ? (0, Vk.o)(jk.element, Mk, Bm(Qk)) : Mk && (0, Vk.o)(null, Mk, Bm(Qk))
+            element: yF
+          } : hL,
+          ZF = `${VF}|${Math.round(EF.clientX)},${Math.round(EF.clientY)}`,
+          pF = (uF = this.hovered, HF = UF, "slot" === uF.kind && "slot" === HF.kind ? uF.idx === HF.idx : "element" === uF.kind && "element" === HF.kind ? uF.element === HF.element : uF.kind === HF.kind);
+        var uF, HF;
+        if (pF && ZF === this.signature) return;
+        const NF = !pF || VF !== this.holding || "" === this.signature;
+        this.signature = ZF, this.holding = VF, this.lastPoint = EF;
+        const rF = this.hovered;
+        if (this.hovered = UF, "slot" === UF.kind) return this.leaveElement(rF, null, EF), void(NF ? FF.hover(UF.idx, EF) : FF.moveTo(EF));
+        if (pF) return void("element" === UF.kind ? (0, SF.s)(UF.element, UF.element, zL(EF)) : FF.hover(null, EF));
+        FF.hover(null, EF);
+        const AF = "element" === UF.kind ? UF.element : null;
+        "element" === rF.kind ? (0, SF.s)(rF.element, AF, zL(EF)) : AF && (0, SF.s)(null, AF, zL(EF))
       }
       invalidate() {
         this.signature = ""
       }
-      clear(kk) {
-        const mk = this.hovered;
-        this.hovered = tm, this.signature = "", "none" !== mk.kind && (this.leaveElement(mk, null, this.lastPoint), kk && "slot" === mk.kind && kk.hover(null, this.lastPoint))
+      clear(FF) {
+        const LF = this.hovered;
+        this.hovered = hL, this.signature = "", "none" !== LF.kind && (this.leaveElement(LF, null, this.lastPoint), FF && "slot" === LF.kind && FF.hover(null, this.lastPoint))
       }
-      leaveElement(kk, mk, Gk) {
-        "element" === kk.kind && (0, Vk.o)(kk.element, mk, Bm(Gk))
+      leaveElement(FF, LF, yF) {
+        "element" === FF.kind && (0, SF.s)(FF.element, LF, zL(yF))
       }
     }
-    class Vm {
+    class sL {
       constructor() {
         this.lastTiltedMs = -1 / 0
       }
-      update(kk, mk) {
-        Pk(kk) && (this.lastTiltedMs = mk)
+      update(FF, LF) {
+        RF(FF) && (this.lastTiltedMs = LF)
       }
-      allowsClick(kk) {
-        return kk - this.lastTiltedMs > 150
+      allowsClick(FF) {
+        return FF - this.lastTiltedMs > 150
       }
     }
-    class zm {
+    class SL {
       constructor() {
         this.remainder = 0, this.container = null
       }
-      isScrolling(kk) {
-        return 0 !== (0, ek.m)(kk, .2).y
+      isScrolling(FF) {
+        return 0 !== (0, JF.l)(FF, .2).y
       }
-      step(kk, mk, Gk) {
-        kk !== this.container && (this.container = kk, this.remainder = 0);
-        const Qk = Lk(mk, Gk).y;
-        if (0 === Qk) return this.remainder = 0, !1;
-        const hk = this.remainder + Qk,
-          ck = Math.trunc(hk);
-        if (this.remainder = hk - ck, 0 === ck) return !1;
-        const xk = kk.scrollTop;
-        return kk.scrollTop = xk + ck, kk.scrollTop !== xk
+      step(FF, LF, yF) {
+        FF !== this.container && (this.container = FF, this.remainder = 0);
+        const EF = qF(LF, yF).y;
+        if (0 === EF) return this.remainder = 0, !1;
+        const VF = this.remainder + EF,
+          UF = Math.trunc(VF);
+        if (this.remainder = VF - UF, 0 === UF) return !1;
+        const ZF = FF.scrollTop;
+        return FF.scrollTop = ZF + UF, FF.scrollTop !== ZF
       }
       current() {
-        var kk;
-        return null !== (kk = this.container) && void 0 !== kk && kk.isConnected ? this.container : null
+        var FF;
+        return null !== (FF = this.container) && void 0 !== FF && FF.isConnected ? this.container : null
       }
       reset() {
         this.remainder = 0, this.container = null
       }
     }
-    var Am = Gk(12749);
-    const ym = "[data-pad-inventory-default]",
-      Fm = ".HotBarGameItemsContainer .InvenItem.Selected",
-      fm = {
+    var lL = yF(12728);
+    const OL = "[data-pad-inventory-default]",
+      jL = ".HotBarGameItemsContainer .InvenItem.Selected",
+      YL = {
         Up: {
           x: 0,
           y: -1
@@ -1168,7 +1072,7 @@ export const modules = {
           y: 0
         }
       },
-      rm = [
+      xL = [
         ["primary", "inventoryPrimary"],
         ["secondary", "inventorySecondary"],
         ["quickMove", "inventoryQuickMove"],
@@ -1176,102 +1080,102 @@ export const modules = {
         ["back", "inventoryClose"],
         ["openButton", "inventory"]
       ],
-      sm = ["inventoryPrimary", "inventorySecondary", "inventoryQuickMove", "inventoryHotbarSwap", "inventoryClose", "inventoryDrop"],
-      kG = ["inventoryPanelPrevious", "inventoryPanelNext", "menuPageUp", "menuPageDown"],
-      mG = [...sm, ...kG],
-      GG = () => {
-        return kk = (0, Zk.h)("inventory"), !mG.map(Zk.h).includes(kk) && !(0, ek.E)(kk);
-        var kk
+      TL = ["inventoryPrimary", "inventorySecondary", "inventoryQuickMove", "inventoryHotbarSwap", "inventoryClose", "inventoryDrop"],
+      iL = ["inventoryPanelPrevious", "inventoryPanelNext", "menuPageUp", "menuPageDown"],
+      dL = [...TL, ...iL],
+      Fy = () => {
+        return FF = (0, NF.e)("inventory"), !dL.map(NF.e).includes(FF) && !(0, JF.H)(FF);
+        var FF
       },
-      QG = new Set(["slotPrimary", "slotSecondary", "slotQuickMove", "pressPrimary", "pressSecondary", "openKeyboard"]),
-      hG = (kk, mk) => {
-        const Gk = !(null === mk || void 0 === mk || !mk.isHolding());
-        return function(kk, mk) {
-          const Gk = kk.find((kk => kk.visible && mk(kk)));
-          if (Gk) return Gk;
-          for (var Qk = arguments.length, hk = new Array(Qk > 2 ? Qk - 2 : 0), ck = 2; ck < Qk; ck++) hk[ck - 2] = arguments[ck];
-          for (const xk of hk) {
-            const mk = qm(kk.filter(xk));
-            if (mk) return mk
+      Ly = new Set(["slotPrimary", "slotSecondary", "slotQuickMove", "pressPrimary", "pressSecondary", "openKeyboard"]),
+      yy = (FF, LF) => {
+        const yF = !(null === LF || void 0 === LF || !LF.isHolding());
+        return function(FF, LF) {
+          const yF = FF.find((FF => FF.visible && LF(FF)));
+          if (yF) return yF;
+          for (var EF = arguments.length, VF = new Array(EF > 2 ? EF - 2 : 0), UF = 2; UF < EF; UF++) VF[UF - 2] = arguments[UF];
+          for (const ZF of VF) {
+            const LF = QL(FF.filter(ZF));
+            if (LF) return LF
           }
-          return qm(kk)
-        }(kk, (kk => {
+          return QL(FF)
+        }(FF, (FF => {
           const {
-            element: mk
-          } = kk;
-          return mk.matches(ym) || null !== mk.querySelector(ym) || mk.matches(Fm)
-        }), (kk => "slot" === kk.kind ? Gk || null !== kk.idx && !(null === mk || void 0 === mk || !mk.hasItemAt(kk.idx)) : "recipe" === kk.kind || "pending" === kk.kind), (kk => "slot" === kk.kind || "button" === kk.kind))
+            element: LF
+          } = FF;
+          return LF.matches(OL) || null !== LF.querySelector(OL) || LF.matches(jL)
+        }), (FF => "slot" === FF.kind ? yF || null !== FF.idx && !(null === LF || void 0 === LF || !LF.hasItemAt(FF.idx)) : "recipe" === FF.kind || "pending" === FF.kind), (FF => "slot" === FF.kind || "button" === FF.kind))
       };
-    class cG {
+    class Ey {
       constructor() {
-        this.set = null, this.observer = new MutationObserver((kk => {
-          kk.some((kk => !Ym(kk.target))) && (this.set = null)
+        this.set = null, this.observer = new MutationObserver((FF => {
+          FF.some((FF => !WL(FF.target))) && (this.set = null)
         })), this.invalidate = () => {
           this.set = null
-        }, this.onScroll = kk => {
-          this.scrolled(kk.target)
+        }, this.onScroll = FF => {
+          this.scrolled(FF.target)
         }
       }
       get() {
         if (!this.set) {
           this.set = (() => {
-            const kk = [],
-              mk = [];
-            let Gk = !1;
-            const Qk = {
+            const FF = [],
+              LF = [];
+            let yF = !1;
+            const EF = {
                 width: window.innerWidth,
                 height: window.innerHeight
               },
-              hk = new Map,
-              ck = new km(mk);
-            for (const jk of document.querySelectorAll(om)) {
-              const Zk = am(jk);
-              Gk ||= null !== jk.querySelector(".CreativeCategoryTab");
-              for (const Gk of jk.querySelectorAll(`${Rm}:first-child`)) {
-                const xk = Gk.parentElement;
-                Em(xk, jk, wm(Zk, xk), Qk, kk, mk, ck, hk)
+              VF = new Map,
+              UF = new dF(LF);
+            for (const rF of document.querySelectorAll(wL)) {
+              const NF = nL(rF);
+              yF ||= null !== rF.querySelector(".CreativeCategoryTab");
+              for (const yF of rF.querySelectorAll(`${aL}:first-child`)) {
+                const ZF = yF.parentElement;
+                DL(ZF, rF, IL(NF, ZF), EF, FF, LF, UF, VF)
               }
-              for (const Gk of jk.querySelectorAll(Pm)) {
-                var xk, Hk, Jk, dk;
-                if (Gk.closest(Rm) || Gk.closest("[data-pad-ignore]")) continue;
-                const Mk = null === (xk = Gk.parentElement) || void 0 === xk ? void 0 : xk.closest(Pm);
-                if (Mk && jk.contains(Mk)) continue;
-                const nk = Im(Gk),
-                  ek = Tm(Gk, nk);
-                if (-1 === ek) continue;
-                const Xk = hm(Gk.getBoundingClientRect());
-                mk.push({
-                  element: Gk,
-                  rect: Xk
+              for (const yF of rF.querySelectorAll(RL)) {
+                var ZF, pF, uF, HF;
+                if (yF.closest(aL) || yF.closest("[data-pad-ignore]")) continue;
+                const AF = null === (ZF = yF.parentElement) || void 0 === ZF ? void 0 : ZF.closest(RL);
+                if (AF && rF.contains(AF)) continue;
+                const CF = fL(yF),
+                  JF = tL(yF, CF);
+                if (-1 === JF) continue;
+                const GF = EL(yF.getBoundingClientRect());
+                LF.push({
+                  element: yF,
+                  rect: GF
                 });
-                const Uk = ck.findForParent(Gk.parentElement, jk),
-                  gk = Uk && !hk.has(Uk.container) ? Uk : null;
-                (gk ? cm(Xk) : xm(Xk, Qk)) && kk.push({
-                  key: Qm(Gk),
-                  rect: Xk,
-                  panel: wm(Zk, Gk),
-                  scrollGroup: null !== (Hk = null === gk || void 0 === gk ? void 0 : gk.group) && void 0 !== Hk ? Hk : null,
-                  visible: Hm(Xk, Qk, null === gk || void 0 === gk ? void 0 : gk.box),
-                  clip: null !== (Jk = null === gk || void 0 === gk ? void 0 : gk.box) && void 0 !== Jk ? Jk : null,
-                  element: Gk,
-                  kind: nk,
-                  idx: ek,
-                  scrollContainer: null !== (dk = null === gk || void 0 === gk ? void 0 : gk.container) && void 0 !== dk ? dk : null
+                const eF = UF.findForParent(yF.parentElement, rF),
+                  bF = eF && !VF.has(eF.container) ? eF : null;
+                (bF ? VL(GF) : UL(GF, EF)) && FF.push({
+                  key: yL(yF),
+                  rect: GF,
+                  panel: IL(NF, yF),
+                  scrollGroup: null !== (pF = null === bF || void 0 === bF ? void 0 : bF.group) && void 0 !== pF ? pF : null,
+                  visible: ZL(GF, EF, null === bF || void 0 === bF ? void 0 : bF.box),
+                  clip: null !== (uF = null === bF || void 0 === bF ? void 0 : bF.box) && void 0 !== uF ? uF : null,
+                  element: yF,
+                  kind: CF,
+                  idx: JF,
+                  scrollContainer: null !== (HF = null === bF || void 0 === bF ? void 0 : bF.container) && void 0 !== HF ? HF : null
                 })
               }
             }
-            for (const [jk, Mk] of hk) Mk.holdsOthers = mk.some((kk => kk.element !== jk && jk.contains(kk.element) && !kk.element.closest(Rm)));
-            const Zk = new Map;
-            for (const jk of kk) Zk.set(jk.element, jk);
+            for (const [rF, AF] of VF) AF.holdsOthers = LF.some((FF => FF.element !== rF && rF.contains(FF.element) && !FF.element.closest(aL)));
+            const NF = new Map;
+            for (const rF of FF) NF.set(rF.element, rF);
             return {
-              targets: kk,
-              byElement: Zk,
-              hasCategories: Gk,
-              probes: mk,
-              scrollers: hk
+              targets: FF,
+              byElement: NF,
+              hasCategories: yF,
+              probes: LF,
+              scrollers: VF
             }
           })(), this.observer.disconnect();
-          for (const kk of document.querySelectorAll(om)) this.observer.observe(kk, {
+          for (const FF of document.querySelectorAll(wL)) this.observer.observe(FF, {
             childList: !0,
             subtree: !0,
             attributes: !0,
@@ -1280,242 +1184,242 @@ export const modules = {
         }
         return this.set
       }
-      scrolled(kk) {
-        !this.set || kk instanceof Element && ((kk, mk) => {
-          const Gk = kk.scrollers.get(mk);
-          if (!Gk || Gk.holdsOthers || mk.scrollLeft !== Gk.left) return !1;
-          const Qk = mk.scrollTop - Gk.top;
-          if (0 === Qk) return !0;
-          Gk.top = mk.scrollTop;
-          for (const hk of Gk.probes) hk.rect.top -= Qk;
-          for (const hk of Gk.targets) hk.rect.top -= Qk, hk.visible = Hm(hk.rect, Gk.viewport, Gk.box);
+      scrolled(FF) {
+        !this.set || FF instanceof Element && ((FF, LF) => {
+          const yF = FF.scrollers.get(LF);
+          if (!yF || yF.holdsOthers || LF.scrollLeft !== yF.left) return !1;
+          const EF = LF.scrollTop - yF.top;
+          if (0 === EF) return !0;
+          yF.top = LF.scrollTop;
+          for (const VF of yF.probes) VF.rect.top -= EF;
+          for (const VF of yF.targets) VF.rect.top -= EF, VF.visible = ZL(VF.rect, yF.viewport, yF.box);
           return !0
-        })(this.set, kk) || (this.set = null)
+        })(this.set, FF) || (this.set = null)
       }
       revalidate() {
-        this.set && this.set.probes.some((kk => {
-          return mk = kk.rect, Gk = kk.element.getBoundingClientRect(), !(mk.left === Gk.left && mk.top === Gk.top && mk.width === Gk.width && mk.height === Gk.height);
-          var mk, Gk
+        this.set && this.set.probes.some((FF => {
+          return LF = FF.rect, yF = FF.element.getBoundingClientRect(), !(LF.left === yF.left && LF.top === yF.top && LF.width === yF.width && LF.height === yF.height);
+          var LF, yF
         })) && (this.set = null)
       }
       disconnect() {
         this.observer.disconnect(), this.set = null
       }
     }
-    const xG = new class {
+    const Vy = new class {
         constructor() {
-          this.focused = null, this.focusTarget = null, this.lastRect = null, this.panelMemory = new Map, this.reopenSlotIdx = null, this.dpadTimers = new Map(ek.z.map((kk => [kk, (0, Xk.c)(ek.C)]))), this.stickRepeat = new ek.c((0, Xk.c)(ek.bb)), this.pageUpTimer = (0, Xk.c)(ek.W), this.pageDownTimer = (0, Xk.c)(ek.W), this.stickGate = new Ck, this.pointer = null, this.activePress = null, this.dropLatch = new Km, this.scroller = new zm, this.scrollStickClick = new Vm, this.hover = new Wm, this.lastRealPointer = null, this.placeAfterCategory = null, this.hotbarPick = null, this.ring = new Nk, this.targets = new cG, this.hasCategories = !1, this.wasShowing = !1, this.state = bm.e, this.isActive = () => (0, rk.k)(), this.isShowing = () => "inventory" === jk.d.getActiveConsumerName() && (0, nk.l)(), this.getState = () => this.state, this.isSteppingSlots = () => this.isShowing() && null === this.pointer, this.onDeactivate = () => {
-            this.endInteraction((0, rk.g)()), (0, rk.k)() || this.forgetSurface()
+          this.focused = null, this.focusTarget = null, this.lastRect = null, this.panelMemory = new Map, this.reopenSlotIdx = null, this.dpadTimers = new Map(JF.D.map((FF => [FF, (0, GF.c)(JF.G)]))), this.stickRepeat = new JF.d((0, GF.c)(JF.cb)), this.pageUpTimer = (0, GF.c)(JF.Y), this.pageDownTimer = (0, GF.c)(JF.Y), this.stickGate = new wF, this.pointer = null, this.activePress = null, this.dropLatch = new cL, this.scroller = new SL, this.scrollStickClick = new sL, this.hover = new oL, this.lastRealPointer = null, this.placeAfterCategory = null, this.hotbarPick = null, this.ring = new oF, this.targets = new Ey, this.hasCategories = !1, this.wasShowing = !1, this.state = mL.d, this.isActive = () => (0, TF.i)(), this.isShowing = () => "inventory" === rF.d.getActiveConsumerName() && (0, CF.j)(), this.getState = () => this.state, this.isSteppingSlots = () => this.isShowing() && null === this.pointer, this.onDeactivate = () => {
+            this.endInteraction((0, TF.g)()), (0, TF.i)() || this.forgetSurface()
           }, this.forgetSurface = () => {
-            var kk;
-            this.reopenSlotIdx = null !== (kk = this.focused ? Dm(this.focused).idx : null) && void 0 !== kk ? kk : this.reopenSlotIdx, this.focused = null, this.focusTarget = null, this.lastRect = null, this.placeAfterCategory = null, (0, rk.t)(), this.panelMemory.clear(), this.targets.disconnect()
-          }, this.onFrame = kk => {
-            (0, Hk.unstable_batchedUpdates)((() => {
-              this.frame(kk)
+            var FF;
+            this.reopenSlotIdx = null !== (FF = this.focused ? PL(this.focused).idx : null) && void 0 !== FF ? FF : this.reopenSlotIdx, this.focused = null, this.focusTarget = null, this.lastRect = null, this.placeAfterCategory = null, (0, TF.u)(), this.panelMemory.clear(), this.targets.disconnect()
+          }, this.onFrame = FF => {
+            (0, pF.unstable_batchedUpdates)((() => {
+              this.frame(FF)
             }))
-          }, this.shouldBlockRealPointer = kk => kk.isTrusted && !(0, gk.l)(kk) && this.isShowing(), this.noteRealPointer = kk => {
-            kk instanceof MouseEvent && kk.isTrusted && !(0, gk.l)(kk) && (this.lastRealPointer ??= {
+          }, this.shouldBlockRealPointer = FF => FF.isTrusted && !(0, bF.t)(FF) && this.isShowing(), this.noteRealPointer = FF => {
+            FF instanceof MouseEvent && FF.isTrusted && !(0, bF.t)(FF) && (this.lastRealPointer ??= {
               x: 0,
               y: 0
-            }, this.lastRealPointer.x = kk.clientX, this.lastRealPointer.y = kk.clientY)
-          }, this.wakePressActs = kk => {
-            var mk;
-            return kk === (0, Zk.h)("inventoryClose") ? !(null !== (mk = (0, rk.g)()) && void 0 !== mk && mk.isHolding()) : !(kk !== (0, Zk.h)("inventory") || !GG()) || ((0, ek.E)(kk) ? this.isNavButton(kk) : kG.some((mk => (0, Zk.h)(mk) === kk)))
+            }, this.lastRealPointer.x = FF.clientX, this.lastRealPointer.y = FF.clientY)
+          }, this.wakePressActs = FF => {
+            var LF;
+            return FF === (0, NF.e)("inventoryClose") ? !(null !== (LF = (0, TF.g)()) && void 0 !== LF && LF.isHolding()) : !(FF !== (0, NF.e)("inventory") || !Fy()) || ((0, JF.H)(FF) ? this.isNavButton(FF) : iL.some((LF => (0, NF.e)(LF) === FF)))
           }
         }
-        frame(kk) {
-          var mk, Gk, Qk, hk, ck;
-          const xk = (0, rk.g)();
-          if (!(0, nk.l)()) return void(this.wasShowing && (this.endInteraction(xk), this.rehoverRealPointer()));
-          this.wasShowing = !0, this.applyFocusRequest(), kk.wokeDevice && this.focusWakePointer(!(null === xk || void 0 === xk || !xk.isHolding())), this.applyCategoryPlace(), this.ensureFocus(), "cursor" !== (0, Mk.i)().inventoryNavigation || this.pointer || this.engagePointer();
-          const Hk = performance.now();
-          this.handleNavigation(kk, Hk), this.handlePanels(kk), this.handlePaging(kk, Hk), this.handleScroll(kk), this.handleButtons(kk, Hk, xk), this.applyFocusRequest(), this.pointer && this.hoverAtPointer();
-          const Jk = this.ensureFocus(),
-            dk = this.focusContext(xk);
-          this.ring.show(Jk);
-          const jk = "slot" === dk.kind ? dk.idx : null,
-            ek = null !== (mk = null === (Gk = dk.actionElement) || void 0 === Gk ? void 0 : Gk.querySelector(".DoCraftItem")) && void 0 !== mk ? mk : dk.actionElement;
-          this.pointer ? (this.hover.sync(xk, jk, ek, ((kk, mk) => {
-            const Gk = mk ? Nm() : 0;
+        frame(FF) {
+          var LF, yF, EF, VF, UF;
+          const ZF = (0, TF.g)();
+          if (!(0, CF.j)()) return void(this.wasShowing && (this.endInteraction(ZF), this.rehoverRealPointer()));
+          this.wasShowing = !0, this.applyFocusRequest(), FF.wokeDevice && this.focusWakePointer(!(null === ZF || void 0 === ZF || !ZF.isHolding())), this.applyCategoryPlace(), this.ensureFocus(), "cursor" !== (0, AF.h)().inventoryNavigation || this.pointer || this.engagePointer();
+          const pF = performance.now();
+          this.handleNavigation(FF, pF), this.handlePanels(FF), this.handlePaging(FF, pF), this.handleScroll(FF), this.handleButtons(FF, pF, ZF), this.applyFocusRequest(), this.pointer && this.hoverAtPointer();
+          const uF = this.ensureFocus(),
+            HF = this.focusContext(ZF);
+          this.ring.show(uF);
+          const rF = "slot" === HF.kind ? HF.idx : null,
+            JF = null !== (LF = null === (yF = HF.actionElement) || void 0 === yF ? void 0 : yF.querySelector(".DoCraftItem")) && void 0 !== LF ? LF : HF.actionElement;
+          this.pointer ? (this.hover.sync(ZF, rF, JF, ((FF, LF) => {
+            const yF = LF ? BL() : 0;
             return {
-              clientX: kk.x - Gk,
-              clientY: kk.y - Gk
+              clientX: FF.x - yF,
+              clientY: FF.y - yF
             }
-          })(this.pointer, dk.holding), dk.holding), Ak.set({
+          })(this.pointer, HF.holding), HF.holding), OF.set({
             x: this.pointer.x,
             y: this.pointer.y,
             visible: !0,
-            pressed: kk.isHeld((0, Zk.h)("inventoryPrimary"))
-          })) : Jk && this.focused && this.hover.sync(xk, jk, ek, ((kk, mk) => {
-            if (!mk) return {
-              clientX: kk.left + kk.width - 10,
-              clientY: kk.top + kk.height / 2 - 10
+            pressed: FF.isHeld((0, NF.e)("inventoryPrimary"))
+          })) : uF && this.focused && this.hover.sync(ZF, rF, JF, ((FF, LF) => {
+            if (!LF) return {
+              clientX: FF.left + FF.width - 10,
+              clientY: FF.top + FF.height / 2 - 10
             };
-            const Gk = Nm();
+            const yF = BL();
             return {
-              clientX: kk.left + kk.width / 2 - Gk,
-              clientY: kk.top + kk.height / 2 - Gk
+              clientX: FF.left + FF.width / 2 - yF,
+              clientY: FF.top + FF.height / 2 - yF
             }
-          })(Jk, dk.holding), dk.holding), this.publishState({
+          })(uF, HF.holding), HF.holding), this.publishState({
             showing: !0,
-            kind: dk.kind,
-            holding: dk.holding,
-            slotHasItem: dk.slotHasItem,
-            pressHints: null !== (Qk = null === (hk = dk.press) || void 0 === hk ? void 0 : hk.hints) && void 0 !== Qk ? Qk : null,
+            kind: HF.kind,
+            holding: HF.holding,
+            slotHasItem: HF.slotHasItem,
+            pressHints: null !== (EF = null === (VF = HF.press) || void 0 === VF ? void 0 : VF.hints) && void 0 !== EF ? EF : null,
             hasCategories: this.hasCategories,
-            hasList: !!this.focusTarget && Om(this.focusTarget),
-            openButtonCloses: GG(),
+            hasList: !!this.focusTarget && KL(this.focusTarget),
+            openButtonCloses: Fy(),
             steppingSlots: null === this.pointer,
-            quickMoveToHotbar: "slot" === dk.kind && !(null === (ck = dk.actionElement) || void 0 === ck || !ck.closest(".CreativeItemSlots")),
+            quickMoveToHotbar: "slot" === HF.kind && !(null === (UF = HF.actionElement) || void 0 === UF || !UF.closest(".CreativeItemSlots")),
             dropStackHold: this.dropLatch.getHold(),
             hotbarPicking: null !== this.hotbarPick
           })
         }
-        focusWakePointer(kk) {
-          var mk;
-          const Gk = (0, nk.c)();
-          if (!Gk) return;
+        focusWakePointer(FF) {
+          var LF;
+          const yF = (0, CF.b)();
+          if (!yF) return;
           this.targets.revalidate();
-          const Qk = this.getTargets().targets;
-          this.setFocus(null !== (mk = pm(Gk, Qk)) && void 0 !== mk ? mk : kk ? Um(Gk, Qk, (kk => {
+          const EF = this.getTargets().targets;
+          this.setFocus(null !== (LF = vL(yF, EF)) && void 0 !== LF ? LF : FF ? GL(yF, EF, (FF => {
             let {
-              rect: mk
-            } = kk;
-            const Qk = Math.max(mk.left - Gk.x, 0, Gk.x - (mk.left + mk.width)),
-              hk = Math.max(mk.top - Gk.y, 0, Gk.y - (mk.top + mk.height));
-            return Math.hypot(Qk, hk) <= Math.min(mk.width, mk.height) / 2
-          })) : null, !1), "cursor" === (0, Mk.i)().inventoryNavigation && (this.pointer = {
-            x: Gk.x,
-            y: Gk.y,
+              rect: LF
+            } = FF;
+            const EF = Math.max(LF.left - yF.x, 0, yF.x - (LF.left + LF.width)),
+              VF = Math.max(LF.top - yF.y, 0, yF.y - (LF.top + LF.height));
+            return Math.hypot(EF, VF) <= Math.min(LF.width, LF.height) / 2
+          })) : null, !1), "cursor" === (0, AF.h)().inventoryNavigation && (this.pointer = {
+            x: yF.x,
+            y: yF.y,
             speedRamp: 0
           })
         }
         rehoverRealPointer() {
-          const kk = this.lastRealPointer;
-          if (!kk || "keyboardMouse" !== Jk.b.get("activeInputDevice")) return;
-          const mk = document.elementFromPoint(kk.x, kk.y);
-          mk && (0, Vk.o)(null, mk, kk)
+          const FF = this.lastRealPointer;
+          if (!FF || "keyboardMouse" !== uF.b.get("activeInputDevice")) return;
+          const LF = document.elementFromPoint(FF.x, FF.y);
+          LF && (0, SF.s)(null, LF, FF)
         }
-        endInteraction(kk) {
+        endInteraction(FF) {
           this.wasShowing = !1, this.hotbarPick = null, this.releasePress(), this.dropLatch.reset(), this.scroller.reset();
-          for (const mk of this.dpadTimers.values()) mk.reset();
-          this.stickRepeat.reset(), this.pageUpTimer.reset(), this.pageDownTimer.reset(), this.hover.clear(kk), this.ring.hide(), this.releasePointer(), this.publishState(bm.e)
+          for (const LF of this.dpadTimers.values()) LF.reset();
+          this.stickRepeat.reset(), this.pageUpTimer.reset(), this.pageDownTimer.reset(), this.hover.clear(FF), this.ring.hide(), this.releasePointer(), this.publishState(mL.d)
         }
         getTargets() {
-          const kk = this.targets.get();
-          return this.hasCategories = kk.hasCategories, kk
+          const FF = this.targets.get();
+          return this.hasCategories = FF.hasCategories, FF
         }
         currentTarget() {
-          var kk;
-          return this.focused && null !== (kk = this.getTargets().byElement.get(this.focused)) && void 0 !== kk ? kk : null
+          var FF;
+          return this.focused && null !== (FF = this.getTargets().byElement.get(this.focused)) && void 0 !== FF ? FF : null
         }
         readFocusRect() {
-          const kk = this.focused;
-          if (null === kk || void 0 === kk || !kk.isConnected || !kk.closest(om)) return null;
-          const mk = kk.getBoundingClientRect();
-          return mk.width > 0 && mk.height > 0 ? {
-            left: mk.left,
-            top: mk.top,
-            width: mk.width,
-            height: mk.height
+          const FF = this.focused;
+          if (null === FF || void 0 === FF || !FF.isConnected || !FF.closest(wL)) return null;
+          const LF = FF.getBoundingClientRect();
+          return LF.width > 0 && LF.height > 0 ? {
+            left: LF.left,
+            top: LF.top,
+            width: LF.width,
+            height: LF.height
           } : null
         }
         ensureFocus() {
-          const kk = this.readFocusRect();
-          if (kk || this.pointer) return kk;
+          const FF = this.readFocusRect();
+          if (FF || this.pointer) return FF;
           const {
-            targets: mk,
-            byElement: Gk
+            targets: LF,
+            byElement: yF
           } = this.getTargets();
-          let Qk = null,
-            hk = !1;
-          if (this.lastRect) Qk = Um(Jm(this.lastRect), mk);
+          let EF = null,
+            VF = !1;
+          if (this.lastRect) EF = GL(pL(this.lastRect), LF);
           else {
-            var ck, xk;
-            const kk = ((kk, mk) => {
-                const Gk = document.querySelector(".EntireInventoryWrapper [data-pad-inventory-start]");
-                return Gk ? hG(kk.filter((kk => Gk.contains(kk.element))), mk) : null
-              })(mk, (0, rk.g)()),
-              Hk = mk.find((kk => null !== kk.idx && kk.idx === this.reopenSlotIdx)),
-              Jk = document.querySelector(Fm);
-            hk = null !== kk || void 0 !== Hk, Qk = null !== (ck = null !== (xk = null !== kk && void 0 !== kk ? kk : Hk) && void 0 !== xk ? xk : Jk && Gk.get(Jk)) && void 0 !== ck ? ck : qm(mk)
+            var UF, ZF;
+            const FF = ((FF, LF) => {
+                const yF = document.querySelector(".EntireInventoryWrapper [data-pad-inventory-start]");
+                return yF ? yy(FF.filter((FF => yF.contains(FF.element))), LF) : null
+              })(LF, (0, TF.g)()),
+              pF = LF.find((FF => null !== FF.idx && FF.idx === this.reopenSlotIdx)),
+              uF = document.querySelector(jL);
+            VF = null !== FF || void 0 !== pF, EF = null !== (UF = null !== (ZF = null !== FF && void 0 !== FF ? FF : pF) && void 0 !== ZF ? ZF : uF && yF.get(uF)) && void 0 !== UF ? UF : QL(LF)
           }
-          return this.setFocus(Qk, hk), this.lastRect
+          return this.setFocus(EF, VF), this.lastRect
         }
-        setFocus(kk) {
-          let mk = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          kk && (this.focused = kk.element, this.focusTarget = kk, this.panelMemory.set(kk.panel, kk.element), mk && kk.scrollContainer && ((kk, mk) => {
-            const Gk = kk.getBoundingClientRect(),
-              Qk = wk(mk),
-              hk = mk.scrollTop;
-            return Gk.top < Qk.top ? mk.scrollTop -= Qk.top - Gk.top : Gk.bottom > Qk.bottom && (mk.scrollTop += Gk.bottom - Qk.bottom), mk.scrollTop !== hk
-          })(kk.element, kk.scrollContainer) && this.targets.invalidate(), this.lastRect = this.readFocusRect(), this.followFocusJump())
+        setFocus(FF) {
+          let LF = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+          FF && (this.focused = FF.element, this.focusTarget = FF, this.panelMemory.set(FF.panel, FF.element), LF && FF.scrollContainer && ((FF, LF) => {
+            const yF = FF.getBoundingClientRect(),
+              EF = DF(LF),
+              VF = LF.scrollTop;
+            return yF.top < EF.top ? LF.scrollTop -= EF.top - yF.top : yF.bottom > EF.bottom && (LF.scrollTop += yF.bottom - EF.bottom), LF.scrollTop !== VF
+          })(FF.element, FF.scrollContainer) && this.targets.invalidate(), this.lastRect = this.readFocusRect(), this.followFocusJump())
         }
         followFocusJump() {
           if (this.pointer)
-            if ("cursor" === (0, Mk.i)().inventoryNavigation) {
+            if ("cursor" === (0, AF.h)().inventoryNavigation) {
               if (this.lastRect) {
-                const kk = Jm(this.lastRect);
+                const FF = pL(this.lastRect);
                 this.pointer = {
-                  x: kk.x,
-                  y: kk.y,
+                  x: FF.x,
+                  y: FF.y,
                   speedRamp: 0
                 }
               }
             } else this.releasePointer()
         }
         engagePointer() {
-          const kk = this.lastRect ? Jm(this.lastRect) : {
+          const FF = this.lastRect ? pL(this.lastRect) : {
             x: window.innerWidth / 2,
             y: window.innerHeight / 2
           };
           this.pointer = {
-            x: kk.x,
-            y: kk.y,
+            x: FF.x,
+            y: FF.y,
             speedRamp: 0
           }
         }
         releasePointer() {
-          this.pointer = null, Ak.hide()
+          this.pointer = null, OF.hide()
         }
         hoverAtPointer() {
-          var kk;
-          const mk = pm(this.pointer, this.getTargets().targets);
-          this.focusTarget = mk, (null === mk || void 0 === mk ? void 0 : mk.element) !== this.focused && (this.focused = null !== (kk = null === mk || void 0 === mk ? void 0 : mk.element) && void 0 !== kk ? kk : null, mk && (this.panelMemory.set(mk.panel, mk.element), this.lastRect = this.readFocusRect()))
+          var FF;
+          const LF = vL(this.pointer, this.getTargets().targets);
+          this.focusTarget = LF, (null === LF || void 0 === LF ? void 0 : LF.element) !== this.focused && (this.focused = null !== (FF = null === LF || void 0 === LF ? void 0 : LF.element) && void 0 !== FF ? FF : null, LF && (this.panelMemory.set(LF.panel, LF.element), this.lastRect = this.readFocusRect()))
         }
-        moveCursor(kk, mk) {
-          const Gk = this.focusTarget,
-            Qk = Gk && (0, Mk.i)().cursorMagnetism ? Jm(gm(Gk)) : null;
-          this.pointer = Rk(this.pointer, {
-            stick: kk.leftStick,
-            moveDeadzone: (0, Mk.i)().moveDeadzone,
-            dpad: mk,
-            dtMs: kk.dtMs,
-            cursorSpeedPercent: (0, Mk.i)().cursorSpeed,
+        moveCursor(FF, LF) {
+          const yF = this.focusTarget,
+            EF = yF && (0, AF.h)().cursorMagnetism ? pL(eL(yF)) : null;
+          this.pointer = aF(this.pointer, {
+            stick: FF.leftStick,
+            moveDeadzone: (0, AF.h)().moveDeadzone,
+            dpad: LF,
+            dtMs: FF.dtMs,
+            cursorSpeedPercent: (0, AF.h)().cursorSpeed,
             viewport: {
               width: window.innerWidth,
               height: window.innerHeight
             },
             context: {
               overInteractive: !1,
-              magnetTarget: Qk
+              magnetTarget: EF
             }
           })
         }
-        move(kk) {
+        move(FF) {
           this.targets.revalidate();
-          const mk = this.currentTarget();
-          mk && this.setFocus(Xm(mk, this.getTargets().targets, kk))
+          const LF = this.currentTarget();
+          LF && this.setFocus(JL(LF, this.getTargets().targets, FF))
         }
-        step(kk) {
-          const mk = this.pointer;
-          if (mk && (this.releasePointer(), !this.focused)) return this.targets.revalidate(), void this.setFocus(((kk, mk, Gk) => {
-            var Qk;
-            const hk = {
+        step(FF) {
+          const LF = this.pointer;
+          if (LF && (this.releasePointer(), !this.focused)) return this.targets.revalidate(), void this.setFocus(((FF, LF, yF) => {
+            var EF;
+            const VF = {
               key: "",
               rect: {
-                left: kk.x,
-                top: kk.y,
+                left: FF.x,
+                top: FF.y,
                 width: 0,
                 height: 0
               },
@@ -1524,925 +1428,925 @@ export const modules = {
               visible: !0,
               clip: null
             };
-            return null !== (Qk = Xm(hk, mk, Gk)) && void 0 !== Qk ? Qk : Um(kk, mk)
-          })(mk, this.getTargets().targets, kk));
-          this.move(kk)
+            return null !== (EF = JL(VF, LF, yF)) && void 0 !== EF ? EF : GL(FF, LF)
+          })(LF, this.getTargets().targets, FF));
+          this.move(FF)
         }
-        isNavButton(kk) {
-          return !sm.some((mk => (0, Zk.h)(mk) === kk)) && !(kk === (0, Zk.h)("inventory") && GG())
+        isNavButton(FF) {
+          return !TL.some((LF => (0, NF.e)(LF) === FF)) && !(FF === (0, NF.e)("inventory") && Fy())
         }
-        handleNavigation(kk, mk) {
-          const Gk = (0, Mk.i)().inventoryNavigation,
-            Qk = {
+        handleNavigation(FF, LF) {
+          const yF = (0, AF.h)().inventoryNavigation,
+            EF = {
               x: 0,
               y: 0
             };
-          let hk = null;
-          for (const Jk of ek.z) {
-            const ck = this.isNavButton(Jk) && kk.isHeld(Jk);
-            ck && (Qk.x += fm[Jk].x, Qk.y += fm[Jk].y), this.dpadTimers.get(Jk).update(ck, mk) && "cursor" !== Gk && (hk ??= Jk)
+          let VF = null;
+          for (const uF of JF.D) {
+            const UF = this.isNavButton(uF) && FF.isHeld(uF);
+            UF && (EF.x += YL[uF].x, EF.y += YL[uF].y), this.dpadTimers.get(uF).update(UF, LF) && "cursor" !== yF && (VF ??= uF)
           }
-          const ck = this.stickGate.update(kk.leftStick, (0, Mk.i)().moveDeadzone);
-          if (hk && (this.step(hk), this.stickGate.lock()), "slot" !== Gk) {
-            const mk = ((kk, mk, Gk, Qk) => "hybrid" !== kk ? "cursor" === kk : !Qk && (mk || Gk))(Gk, null !== this.pointer, ck, null !== hk);
-            return mk && !this.pointer && this.engagePointer(), void(this.pointer && this.moveCursor(kk, "cursor" === Gk ? Qk : {
+          const UF = this.stickGate.update(FF.leftStick, (0, AF.h)().moveDeadzone);
+          if (VF && (this.step(VF), this.stickGate.lock()), "slot" !== yF) {
+            const LF = ((FF, LF, yF, EF) => "hybrid" !== FF ? "cursor" === FF : !EF && (LF || yF))(yF, null !== this.pointer, UF, null !== VF);
+            return LF && !this.pointer && this.engagePointer(), void(this.pointer && this.moveCursor(FF, "cursor" === yF ? EF : {
               x: 0,
               y: 0
             }))
           }
-          const xk = (0, ek.m)(kk.leftStick, (0, Mk.i)().moveDeadzone),
-            Hk = this.stickRepeat.update(ck ? (0, ek.fb)(xk) : null, mk);
-          Hk && this.move(Hk)
+          const ZF = (0, JF.l)(FF.leftStick, (0, AF.h)().moveDeadzone),
+            pF = this.stickRepeat.update(UF ? (0, JF.fb)(ZF) : null, LF);
+          pF && this.move(pF)
         }
         applyCategoryPlace() {
-          const kk = this.placeAfterCategory;
-          if (!kk) return;
+          const FF = this.placeAfterCategory;
+          if (!FF) return;
           this.placeAfterCategory = null, this.targets.invalidate();
-          const mk = Um(Jm(kk.rect), this.getTargets().targets, (mk => mk.scrollGroup === kk.scrollGroup));
-          this.setFocus(mk, !1)
+          const LF = GL(pL(FF.rect), this.getTargets().targets, (LF => LF.scrollGroup === FF.scrollGroup));
+          this.setFocus(LF, !1)
         }
         applyFocusRequest() {
-          const kk = (0, rk.t)();
-          kk && (this.targets.invalidate(), this.setFocus((0, rk.d)(this.getTargets().targets, kk)))
+          const FF = (0, TF.u)();
+          FF && (this.targets.invalidate(), this.setFocus((0, TF.c)(this.getTargets().targets, FF)))
         }
-        handlePanels(kk) {
-          var mk, Gk, Qk;
-          const hk = kk.wasPressed((0, Zk.h)("inventoryPanelPrevious")),
-            ck = kk.wasPressed((0, Zk.h)("inventoryPanelNext"));
-          if (!hk && !ck) return;
+        handlePanels(FF) {
+          var LF, yF, EF;
+          const VF = FF.wasPressed((0, NF.e)("inventoryPanelPrevious")),
+            UF = FF.wasPressed((0, NF.e)("inventoryPanelNext"));
+          if (!VF && !UF) return;
           const {
-            targets: xk
-          } = this.getTargets(), Hk = (Jk = ((kk, mk) => {
-            const Gk = [];
-            for (const hk of kk) hk.visible && !Gk.includes(hk.panel) && Gk.push(hk.panel);
-            const Qk = kk => {
-              const Qk = mk.indexOf(kk);
-              return -1 === Qk ? mk.length + Gk.indexOf(kk) : Qk
+            targets: ZF
+          } = this.getTargets(), pF = (uF = ((FF, LF) => {
+            const yF = [];
+            for (const VF of FF) VF.visible && !yF.includes(VF.panel) && yF.push(VF.panel);
+            const EF = FF => {
+              const EF = LF.indexOf(FF);
+              return -1 === EF ? LF.length + yF.indexOf(FF) : EF
             };
-            return Gk.sort(((kk, mk) => Qk(kk) - Qk(mk)))
-          })(xk, im), dk = null !== (mk = null === (Gk = this.focusTarget) || void 0 === Gk ? void 0 : Gk.panel) && void 0 !== mk ? mk : null, jk = ck ? 1 : -1, 0 === Jk.length ? null : Jk[dm(null === dk ? -1 : Jk.indexOf(dk), Jk.length, jk)]);
-          var Jk, dk, jk;
-          if (null === Hk) return;
-          const Mk = this.panelMemory.get(Hk),
-            nk = xk.filter((kk => kk.panel === Hk)),
-            ek = null !== (Qk = nk.find((kk => kk.element === Mk && kk.visible))) && void 0 !== Qk ? Qk : hG(nk, (0, rk.g)());
-          this.setFocus(ek)
+            return yF.sort(((FF, LF) => EF(FF) - EF(LF)))
+          })(ZF, gL), HF = null !== (LF = null === (yF = this.focusTarget) || void 0 === yF ? void 0 : yF.panel) && void 0 !== LF ? LF : null, rF = UF ? 1 : -1, 0 === uF.length ? null : uF[uL(null === HF ? -1 : uF.indexOf(HF), uF.length, rF)]);
+          var uF, HF, rF;
+          if (null === pF) return;
+          const AF = this.panelMemory.get(pF),
+            CF = ZF.filter((FF => FF.panel === pF)),
+            JF = null !== (EF = CF.find((FF => FF.element === AF && FF.visible))) && void 0 !== EF ? EF : yy(CF, (0, TF.g)());
+          this.setFocus(JF)
         }
-        handlePaging(kk, mk) {
-          const Gk = (0, Zk.h)("menuPageUp"),
-            Qk = (0, Zk.h)("menuPageDown"),
-            hk = this.pageUpTimer.update(kk.isHeld(Gk), mk),
-            ck = this.pageDownTimer.update(kk.isHeld(Qk), mk);
-          if (!hk && !ck) return;
-          const xk = ck ? 1 : -1;
-          if (!kk.wasPressed(ck ? Qk : Gk) && this.hasCategories) return;
-          if ((kk => {
-              const mk = Array.from(document.querySelectorAll(".EntireInventoryWrapper .CreativeCategoryTab"));
-              if (0 === mk.length) return !1;
-              const Gk = mk.findIndex((kk => kk.classList.contains("Selected"))),
-                Qk = mk[dm(Gk, mk.length, kk)];
-              return (0, Vk.l)(Qk, (0, Vk.y)(Qk)), !0
-            })(xk)) {
-            var Hk, Jk;
+        handlePaging(FF, LF) {
+          const yF = (0, NF.e)("menuPageUp"),
+            EF = (0, NF.e)("menuPageDown"),
+            VF = this.pageUpTimer.update(FF.isHeld(yF), LF),
+            UF = this.pageDownTimer.update(FF.isHeld(EF), LF);
+          if (!VF && !UF) return;
+          const ZF = UF ? 1 : -1;
+          if (!FF.wasPressed(UF ? EF : yF) && this.hasCategories) return;
+          if ((FF => {
+              const LF = Array.from(document.querySelectorAll(".EntireInventoryWrapper .CreativeCategoryTab"));
+              if (0 === LF.length) return !1;
+              const yF = LF.findIndex((FF => FF.classList.contains("Selected"))),
+                EF = LF[uL(yF, LF.length, FF)];
+              return (0, SF.o)(EF, (0, SF.y)(EF)), !0
+            })(ZF)) {
+            var pF, uF;
             this.targets.invalidate();
-            const kk = null !== (Hk = null === (Jk = this.focusTarget) || void 0 === Jk ? void 0 : Jk.scrollGroup) && void 0 !== Hk ? Hk : null,
-              mk = this.readFocusRect();
-            return void(this.placeAfterCategory = null !== kk && mk && !this.pointer ? {
-              rect: mk,
-              scrollGroup: kk
+            const FF = null !== (pF = null === (uF = this.focusTarget) || void 0 === uF ? void 0 : uF.scrollGroup) && void 0 !== pF ? pF : null,
+              LF = this.readFocusRect();
+            return void(this.placeAfterCategory = null !== FF && LF && !this.pointer ? {
+              rect: LF,
+              scrollGroup: FF
             } : null)
           }
           const {
-            targets: dk
-          } = this.getTargets(), jk = this.currentTarget(), Mk = jk && Om(jk) ? jk : dk.find((kk => Om(kk) && kk.visible));
-          if (!Mk) return;
-          const nk = ((kk, mk, Gk, Qk) => {
-            if (null === kk.scrollGroup) return null;
-            const hk = Jm(kk.rect),
-              ck = hk.x,
-              xk = hk.y + ("Down" === Gk ? Qk : -Qk);
-            let Hk = null,
-              Jk = 1 / 0;
-            for (const dk of mk) {
-              if (dk.scrollGroup !== kk.scrollGroup || dk.key === kk.key) continue;
-              const mk = Jm(dk.rect);
-              if ("Down" === Gk ? mk.y <= hk.y : mk.y >= hk.y) continue;
-              const Qk = Math.hypot(mk.x - ck, mk.y - xk);
-              Qk < Jk && (Hk = dk, Jk = Qk)
+            targets: HF
+          } = this.getTargets(), rF = this.currentTarget(), AF = rF && KL(rF) ? rF : HF.find((FF => KL(FF) && FF.visible));
+          if (!AF) return;
+          const CF = ((FF, LF, yF, EF) => {
+            if (null === FF.scrollGroup) return null;
+            const VF = pL(FF.rect),
+              UF = VF.x,
+              ZF = VF.y + ("Down" === yF ? EF : -EF);
+            let pF = null,
+              uF = 1 / 0;
+            for (const HF of LF) {
+              if (HF.scrollGroup !== FF.scrollGroup || HF.key === FF.key) continue;
+              const LF = pL(HF.rect);
+              if ("Down" === yF ? LF.y <= VF.y : LF.y >= VF.y) continue;
+              const EF = Math.hypot(LF.x - UF, LF.y - ZF);
+              EF < uF && (pF = HF, uF = EF)
             }
-            return Hk
-          })(Mk, dk, xk > 0 ? "Down" : "Up", Mk.scrollContainer.clientHeight);
-          this.setFocus(null !== nk && void 0 !== nk ? nk : Mk)
+            return pF
+          })(AF, HF, ZF > 0 ? "Down" : "Up", AF.scrollContainer.clientHeight);
+          this.setFocus(null !== CF && void 0 !== CF ? CF : AF)
         }
-        handleScroll(kk) {
-          var mk, Gk, Qk, hk, ck, xk;
-          if (!this.scroller.isScrolling(kk.rightStick)) return void this.scroller.reset();
+        handleScroll(FF) {
+          var LF, yF, EF, VF, UF, ZF;
+          if (!this.scroller.isScrolling(FF.rightStick)) return void this.scroller.reset();
           const {
-            targets: Hk
-          } = this.getTargets(), Jk = this.pointer, dk = !Jk && this.focusTarget && Om(this.focusTarget) ? this.focusTarget.scrollContainer : null, Zk = Jk && (null === (mk = Hk.find((kk => kk.clip && lm(kk.clip, Jk)))) || void 0 === mk ? void 0 : mk.scrollContainer), jk = null !== (Gk = null !== (Qk = null !== (hk = this.scroller.current()) && void 0 !== hk ? hk : Zk) && void 0 !== Qk ? Qk : dk) && void 0 !== Gk ? Gk : null === (ck = Hk.find(Om)) || void 0 === ck ? void 0 : ck.scrollContainer;
-          if (!jk || !this.scroller.step(jk, kk.rightStick, kk.dtMs)) return;
-          this.targets.scrolled(jk);
-          const Mk = Jk || (null === (xk = this.focusTarget) || void 0 === xk ? void 0 : xk.scrollContainer) !== jk ? null : this.readFocusRect();
-          if (!Mk) return;
-          const nk = wk(jk),
-            ek = Jm(Mk);
-          if (ek.y < nk.top || ek.y > nk.bottom) {
-            const kk = this.focusTarget.scrollGroup,
-              mk = Um(ek, this.getTargets().targets, (mk => mk.scrollGroup === kk));
-            this.setFocus(mk, !1)
+            targets: pF
+          } = this.getTargets(), uF = this.pointer, HF = !uF && this.focusTarget && KL(this.focusTarget) ? this.focusTarget.scrollContainer : null, NF = uF && (null === (LF = pF.find((FF => FF.clip && bL(FF.clip, uF)))) || void 0 === LF ? void 0 : LF.scrollContainer), rF = null !== (yF = null !== (EF = null !== (VF = this.scroller.current()) && void 0 !== VF ? VF : NF) && void 0 !== EF ? EF : HF) && void 0 !== yF ? yF : null === (UF = pF.find(KL)) || void 0 === UF ? void 0 : UF.scrollContainer;
+          if (!rF || !this.scroller.step(rF, FF.rightStick, FF.dtMs)) return;
+          this.targets.scrolled(rF);
+          const AF = uF || (null === (ZF = this.focusTarget) || void 0 === ZF ? void 0 : ZF.scrollContainer) !== rF ? null : this.readFocusRect();
+          if (!AF) return;
+          const CF = DF(rF),
+            JF = pL(AF);
+          if (JF.y < CF.top || JF.y > CF.bottom) {
+            const FF = this.focusTarget.scrollGroup,
+              LF = GL(JF, this.getTargets().targets, (LF => LF.scrollGroup === FF));
+            this.setFocus(LF, !1)
           }
         }
-        focusContext(kk) {
+        focusContext(FF) {
           const {
-            kind: mk,
-            idx: Gk
-          } = this.focused ? Dm(this.focused) : {
+            kind: LF,
+            idx: yF
+          } = this.focused ? PL(this.focused) : {
             kind: null,
             idx: null
-          }, Qk = this.focused ? Sm(this.focused) : null, hk = Qk ? (0, Am.d)(Qk) : null;
+          }, EF = this.focused ? XL(this.focused) : null, VF = EF ? (0, lL.c)(EF) : null;
           return {
-            kind: mk,
-            idx: Gk,
-            actionElement: Qk,
-            press: hk,
-            hasPress: null !== hk,
-            hasBack: !(null === hk || void 0 === hk || !hk.back),
-            holding: kk.isHolding(),
-            slotHasItem: null !== Gk && kk.hasItemAt(Gk)
+            kind: LF,
+            idx: yF,
+            actionElement: EF,
+            press: VF,
+            hasPress: null !== VF,
+            hasBack: !(null === VF || void 0 === VF || !VF.back),
+            holding: FF.isHolding(),
+            slotHasItem: null !== yF && FF.hasItemAt(yF)
           }
         }
-        handleButtons(kk, mk, Gk) {
-          var Qk, hk;
-          if (!this.activePress || kk.isHeld(this.activePress.button) && (Qk = this.activePress.target, hk = this.focused, null !== Qk.recipe ? um(hk).recipe === Qk.recipe : hk === Qk.element) || this.releasePress(), this.scrollStickClick.update(kk.rightStick, mk), !this.handleHotbarPick(kk, Gk)) {
-            for (const [Qk, hk] of rm) {
-              const ck = (0, Zk.h)(hk);
-              if (!kk.wasPressed(ck) || "openButton" === Qk && !GG()) continue;
-              if ("RS" === ck && !this.scrollStickClick.allowsClick(mk)) continue;
-              const xk = this.focusContext(Gk),
-                Hk = Fk(Qk, xk);
-              Hk && this.runIntent(Hk, xk, ck, Gk)
+        handleButtons(FF, LF, yF) {
+          var EF, VF;
+          if (!this.activePress || FF.isHeld(this.activePress.button) && (EF = this.activePress.target, VF = this.focused, null !== EF.recipe ? kL(VF).recipe === EF.recipe : VF === EF.element) || this.releasePress(), this.scrollStickClick.update(FF.rightStick, LF), !this.handleHotbarPick(FF, yF)) {
+            for (const [EF, VF] of xL) {
+              const UF = (0, NF.e)(VF);
+              if (!FF.wasPressed(UF) || "openButton" === EF && !Fy()) continue;
+              if ("RS" === UF && !this.scrollStickClick.allowsClick(LF)) continue;
+              const ZF = this.focusContext(yF),
+                pF = YF(EF, ZF);
+              pF && this.runIntent(pF, ZF, UF, yF)
             }
-            this.handleDrop(kk, mk, Gk)
+            this.handleDrop(FF, LF, yF)
           }
         }
-        handleHotbarPick(kk, mk) {
-          const Gk = this.hotbarPick;
-          if (!Gk) return !1;
-          const Qk = kk.wasPressed((0, Zk.h)("inventoryPrimary")) || kk.wasPressed((0, Zk.h)("inventoryHotbarSwap"));
-          if (!Qk && !kk.wasPressed((0, Zk.h)("inventoryClose")) && !mk.isHolding()) return !(kk.wasPressed((0, Zk.h)("inventory")) && GG());
-          const hk = this.focusTarget;
-          Qk && "hotbar" === (null === hk || void 0 === hk ? void 0 : hk.panel) && null !== hk.idx && hk.idx !== Gk.idx && (mk.swapWithHotbar(hk.idx, Gk.idx), this.afterAction()), this.hotbarPick = null;
-          const ck = Gk.element.isConnected ? this.getTargets().byElement.get(Gk.element) : void 0;
-          return ck && this.setFocus(ck), !0
+        handleHotbarPick(FF, LF) {
+          const yF = this.hotbarPick;
+          if (!yF) return !1;
+          const EF = FF.wasPressed((0, NF.e)("inventoryPrimary")) || FF.wasPressed((0, NF.e)("inventoryHotbarSwap"));
+          if (!EF && !FF.wasPressed((0, NF.e)("inventoryClose")) && !LF.isHolding()) return !(FF.wasPressed((0, NF.e)("inventory")) && Fy());
+          const VF = this.focusTarget;
+          EF && "hotbar" === (null === VF || void 0 === VF ? void 0 : VF.panel) && null !== VF.idx && VF.idx !== yF.idx && (LF.swapWithHotbar(VF.idx, yF.idx), this.afterAction()), this.hotbarPick = null;
+          const UF = yF.element.isConnected ? this.getTargets().byElement.get(yF.element) : void 0;
+          return UF && this.setFocus(UF), !0
         }
-        startHotbarPick(kk) {
-          var mk;
+        startHotbarPick(FF) {
+          var LF;
           const {
-            targets: Gk,
-            byElement: Qk
-          } = this.getTargets(), hk = document.querySelector(Fm), ck = null !== (mk = hk && Qk.get(hk)) && void 0 !== mk ? mk : Gk.find((kk => "hotbar" === kk.panel));
-          ck && this.focused && (this.hotbarPick = {
-            idx: kk,
+            targets: yF,
+            byElement: EF
+          } = this.getTargets(), VF = document.querySelector(jL), UF = null !== (LF = VF && EF.get(VF)) && void 0 !== LF ? LF : yF.find((FF => "hotbar" === FF.panel));
+          UF && this.focused && (this.hotbarPick = {
+            idx: FF,
             element: this.focused
-          }, this.setFocus(ck))
+          }, this.setFocus(UF))
         }
         focusKey() {
-          return this.focused ? Qm(this.focused) : null
+          return this.focused ? yL(this.focused) : null
         }
-        handleDrop(kk, mk, Gk) {
-          const Qk = (0, Zk.h)("inventoryDrop");
-          if (kk.wasPressed(Qk)) {
-            const kk = (hk = this.focusContext(Gk)).holding ? {
+        handleDrop(FF, LF, yF) {
+          const EF = (0, NF.e)("inventoryDrop");
+          if (FF.wasPressed(EF)) {
+            const FF = (VF = this.focusContext(yF)).holding ? {
               kind: "held"
-            } : "slot" === hk.kind && hk.slotHasItem && null !== hk.idx ? {
+            } : "slot" === VF.kind && VF.slotHasItem && null !== VF.idx ? {
               kind: "slot",
-              idx: hk.idx
+              idx: VF.idx
             } : null;
-            return void(kk && (this.dropFrom(kk, !1, Gk), this.dropLatch.press(kk, this.focusKey(), mk, Uk.c[(0, Mk.i)().tapHoldTime].dropStackMs), this.afterAction()))
+            return void(FF && (this.dropFrom(FF, !1, yF), this.dropLatch.press(FF, this.focusKey(), LF, eF.c[(0, AF.h)().tapHoldTime].dropStackMs), this.afterAction()))
           }
-          var hk;
-          const ck = this.dropLatch.update(kk.isHeld(Qk), this.focusKey(), mk);
-          ck && ((kk, mk, Gk) => "held" === kk.kind ? mk : !mk && Gk(kk.idx))(ck, Gk.isHolding(), Gk.hasItemAt) && (this.dropFrom(ck, !0, Gk), this.afterAction())
+          var VF;
+          const UF = this.dropLatch.update(FF.isHeld(EF), this.focusKey(), LF);
+          UF && ((FF, LF, yF) => "held" === FF.kind ? LF : !LF && yF(FF.idx))(UF, yF.isHolding(), yF.hasItemAt) && (this.dropFrom(UF, !0, yF), this.afterAction())
         }
-        dropFrom(kk, mk, Gk) {
-          "held" === kk.kind ? Gk.dropHeld(mk, this.slotPoint()) : Gk.dropSlot(kk.idx, mk)
+        dropFrom(FF, LF, yF) {
+          "held" === FF.kind ? yF.dropHeld(LF, this.slotPoint()) : yF.dropSlot(FF.idx, LF)
         }
         slotPoint() {
           return this.pointer ? {
             clientX: this.pointer.x,
             clientY: this.pointer.y
-          } : this.lastRect ? (kk => {
-            const mk = Jm(kk);
+          } : this.lastRect ? (FF => {
+            const LF = pL(FF);
             return {
-              clientX: mk.x,
-              clientY: mk.y
+              clientX: LF.x,
+              clientY: LF.y
             }
           })(this.lastRect) : {
             clientX: 0,
             clientY: 0
           }
         }
-        runIntent(kk, mk, Gk, Qk) {
-          const hk = mk.idx,
-            ck = mk.actionElement;
-          switch (ck && QG.has(kk) && (0, gk.q)(ck), kk) {
+        runIntent(FF, LF, yF, EF) {
+          const VF = LF.idx,
+            UF = LF.actionElement;
+          switch (UF && Ly.has(FF) && (0, bF.A)(UF), FF) {
             case "slotPrimary":
-              Qk.primary(hk, this.slotPoint());
+              EF.primary(VF, this.slotPoint());
               break;
             case "slotSecondary":
-              Qk.secondary(hk, this.slotPoint());
+              EF.secondary(VF, this.slotPoint());
               break;
             case "slotQuickMove":
-              Qk.quickMove(hk, this.slotPoint());
+              EF.quickMove(VF, this.slotPoint());
               break;
             case "hotbarPick":
-              this.startHotbarPick(hk);
+              this.startHotbarPick(VF);
               break;
             case "pressPrimary":
             case "pressSecondary":
-              this.startPress(mk.press, "pressPrimary" === kk ? "primary" : "secondary", Gk);
+              this.startPress(LF.press, "pressPrimary" === FF ? "primary" : "secondary", yF);
               break;
             case "click":
-              (0, Vk.l)(ck, (0, Vk.y)(ck));
+              (0, SF.o)(UF, (0, SF.y)(UF));
               break;
             case "openKeyboard":
-              (0, Vk.L)(ck) && (0, Vk.H)(ck);
+              (0, SF.H)(UF) && (0, SF.G)(UF);
               break;
             case "pressBack":
-              mk.press.back();
+              LF.press.back();
               break;
             case "cancel":
-              Qk.cancel();
+              EF.cancel();
               break;
             case "close":
-              return this.releasePress(), void Qk.close()
+              return this.releasePress(), void EF.close()
           }
           this.afterAction()
         }
-        startPress(kk, mk, Gk) {
-          this.releasePress(), kk.press(mk) && (this.activePress = {
-            handlers: kk,
-            button: Gk,
-            target: um(this.focused)
+        startPress(FF, LF, yF) {
+          this.releasePress(), FF.press(LF) && (this.activePress = {
+            handlers: FF,
+            button: yF,
+            target: kL(this.focused)
           })
         }
         releasePress() {
-          var kk, mk, Gk;
-          null === (kk = this.activePress) || void 0 === kk || null === (mk = (Gk = kk.handlers).release) || void 0 === mk || mk.call(Gk), this.activePress = null
+          var FF, LF, yF;
+          null === (FF = this.activePress) || void 0 === FF || null === (LF = (yF = FF.handlers).release) || void 0 === LF || LF.call(yF), this.activePress = null
         }
         afterAction() {
           this.targets.invalidate(), this.hover.invalidate()
         }
-        publishState(kk) {
-          ((kk, mk) => {
-            var Gk, Qk, hk, ck, xk, Hk;
-            return kk.showing === mk.showing && kk.kind === mk.kind && kk.holding === mk.holding && kk.slotHasItem === mk.slotHasItem && (null === (Gk = kk.pressHints) || void 0 === Gk ? void 0 : Gk.primary) === (null === (Qk = mk.pressHints) || void 0 === Qk ? void 0 : Qk.primary) && (null === (hk = kk.pressHints) || void 0 === hk ? void 0 : hk.secondary) === (null === (ck = mk.pressHints) || void 0 === ck ? void 0 : ck.secondary) && (null === (xk = kk.pressHints) || void 0 === xk ? void 0 : xk.back) === (null === (Hk = mk.pressHints) || void 0 === Hk ? void 0 : Hk.back) && kk.hasCategories === mk.hasCategories && kk.hasList === mk.hasList && kk.openButtonCloses === mk.openButtonCloses && kk.steppingSlots === mk.steppingSlots && kk.hotbarPicking === mk.hotbarPicking && kk.quickMoveToHotbar === mk.quickMoveToHotbar && kk.dropStackHold === mk.dropStackHold
-          })(kk, this.state) || (this.state = kk, dk.l.Ij(bm.g, kk))
+        publishState(FF) {
+          ((FF, LF) => {
+            var yF, EF, VF, UF, ZF, pF;
+            return FF.showing === LF.showing && FF.kind === LF.kind && FF.holding === LF.holding && FF.slotHasItem === LF.slotHasItem && (null === (yF = FF.pressHints) || void 0 === yF ? void 0 : yF.primary) === (null === (EF = LF.pressHints) || void 0 === EF ? void 0 : EF.primary) && (null === (VF = FF.pressHints) || void 0 === VF ? void 0 : VF.secondary) === (null === (UF = LF.pressHints) || void 0 === UF ? void 0 : UF.secondary) && (null === (ZF = FF.pressHints) || void 0 === ZF ? void 0 : ZF.back) === (null === (pF = LF.pressHints) || void 0 === pF ? void 0 : pF.back) && FF.hasCategories === LF.hasCategories && FF.hasList === LF.hasList && FF.openButtonCloses === LF.openButtonCloses && FF.steppingSlots === LF.steppingSlots && FF.hotbarPicking === LF.hotbarPicking && FF.quickMoveToHotbar === LF.quickMoveToHotbar && FF.dropStackHold === LF.dropStackHold
+          })(FF, this.state) || (this.state = FF, HF.j.Hr(mL.e, FF))
         }
       },
-      HG = ["pointermove", "pointerover", "pointerout", "mouseover", "mouseout"];
-    var JG = Gk(12754),
-      dG = Gk(439),
-      ZG = Gk(2113),
-      jG = Gk(1298),
-      MG = Gk(1307),
-      nG = Gk(2600),
-      eG = Gk(4316),
-      XG = Gk(4287),
-      UG = Gk(12224);
-    const gG = "[data-pad-secondary]",
-      lG = kk => kk instanceof HTMLElement && (0, sk.o)(kk) && !(0, sk.t)(kk),
-      pG = kk => {
-        const mk = kk.querySelector(gG);
-        if (mk && lG(mk)) return mk;
-        for (const hk of null !== (Gk = null === (Qk = kk.parentElement) || void 0 === Qk ? void 0 : Qk.children) && void 0 !== Gk ? Gk : []) {
-          var Gk, Qk;
-          if (hk !== kk && hk.matches(gG) && lG(hk)) return hk
+      Uy = ["pointermove", "pointerover", "pointerout", "mouseover", "mouseout"];
+    var Zy = yF(12735),
+      py = yF(430),
+      uy = yF(2172),
+      Hy = yF(1309),
+      Ny = yF(1325),
+      ry = yF(2669),
+      Ay = yF(4293),
+      Cy = yF(4263),
+      Jy = yF(12226);
+    const Gy = "[data-pad-secondary]",
+      ey = FF => FF instanceof HTMLElement && (0, iF.m)(FF) && !(0, iF.o)(FF),
+      by = FF => {
+        const LF = FF.querySelector(Gy);
+        if (LF && ey(LF)) return LF;
+        for (const VF of null !== (yF = null === (EF = FF.parentElement) || void 0 === EF ? void 0 : EF.children) && void 0 !== yF ? yF : []) {
+          var yF, EF;
+          if (VF !== FF && VF.matches(Gy) && ey(VF)) return VF
         }
         return null
       },
-      qG = (kk, mk, Gk, Qk) => Math.max(0, Math.max(kk, Gk) - Math.min(mk, Qk)),
-      CG = (kk, mk, Gk, Qk) => Math.max(0, Math.min(mk, Qk) - Math.max(kk, Gk)),
-      oG = (kk, mk, Gk) => {
-        const Qk = (kk.left + kk.right) / 2,
-          hk = (kk.top + kk.bottom) / 2,
-          ck = (mk.left + mk.right) / 2,
-          xk = (mk.top + mk.bottom) / 2;
-        if ("Left" === Gk || "Right" === Gk) {
-          const Hk = "Right" === Gk ? 1 : -1;
+      vy = (FF, LF, yF, EF) => Math.max(0, Math.max(FF, yF) - Math.min(LF, EF)),
+      Qy = (FF, LF, yF, EF) => Math.max(0, Math.min(LF, EF) - Math.max(FF, yF)),
+      My = (FF, LF, yF) => {
+        const EF = (FF.left + FF.right) / 2,
+          VF = (FF.top + FF.bottom) / 2,
+          UF = (LF.left + LF.right) / 2,
+          ZF = (LF.top + LF.bottom) / 2;
+        if ("Left" === yF || "Right" === yF) {
+          const pF = "Right" === yF ? 1 : -1;
           return {
-            forwardGap: "Right" === Gk ? mk.left - kk.right : kk.left - mk.right,
-            centreForward: (ck - Qk) * Hk,
-            sidewaysGap: qG(kk.top, kk.bottom, mk.top, mk.bottom),
-            sidewaysOverlap: CG(kk.top, kk.bottom, mk.top, mk.bottom),
-            centreSideways: Math.abs(xk - hk),
-            startSideways: Math.abs(mk.top - kk.top),
-            fromSidewaysSize: kk.bottom - kk.top,
-            toSidewaysSize: mk.bottom - mk.top,
-            toLength: mk.right - mk.left
+            forwardGap: "Right" === yF ? LF.left - FF.right : FF.left - LF.right,
+            centreForward: (UF - EF) * pF,
+            sidewaysGap: vy(FF.top, FF.bottom, LF.top, LF.bottom),
+            sidewaysOverlap: Qy(FF.top, FF.bottom, LF.top, LF.bottom),
+            centreSideways: Math.abs(ZF - VF),
+            startSideways: Math.abs(LF.top - FF.top),
+            fromSidewaysSize: FF.bottom - FF.top,
+            toSidewaysSize: LF.bottom - LF.top,
+            toLength: LF.right - LF.left
           }
         }
-        const Hk = "Down" === Gk ? 1 : -1;
+        const pF = "Down" === yF ? 1 : -1;
         return {
-          forwardGap: "Down" === Gk ? mk.top - kk.bottom : kk.top - mk.bottom,
-          centreForward: (xk - hk) * Hk,
-          sidewaysGap: qG(kk.left, kk.right, mk.left, mk.right),
-          sidewaysOverlap: CG(kk.left, kk.right, mk.left, mk.right),
-          centreSideways: Math.abs(ck - Qk),
-          startSideways: Math.abs(mk.left - kk.left),
-          fromSidewaysSize: kk.right - kk.left,
-          toSidewaysSize: mk.right - mk.left,
-          toLength: mk.bottom - mk.top
+          forwardGap: "Down" === yF ? LF.top - FF.bottom : FF.top - LF.bottom,
+          centreForward: (ZF - VF) * pF,
+          sidewaysGap: vy(FF.left, FF.right, LF.left, LF.right),
+          sidewaysOverlap: Qy(FF.left, FF.right, LF.left, LF.right),
+          centreSideways: Math.abs(UF - EF),
+          startSideways: Math.abs(LF.left - FF.left),
+          fromSidewaysSize: FF.right - FF.left,
+          toSidewaysSize: LF.right - LF.left,
+          toLength: LF.bottom - LF.top
         }
       },
-      RG = kk => kk.centreForward > .5 && kk.forwardGap >= -kk.toLength / 2,
-      PG = kk => {
-        const mk = kk.sidewaysOverlap > 0 ? 0 : 2 * kk.fromSidewaysSize,
-          Gk = kk.fromSidewaysSize > 1.5 * kk.toSidewaysSize ? kk.startSideways : kk.centreSideways;
-        return Math.max(0, kk.forwardGap) + 3 * kk.sidewaysGap + mk + .1 * Gk
+      wy = FF => FF.centreForward > .5 && FF.forwardGap >= -FF.toLength / 2,
+      ay = FF => {
+        const LF = FF.sidewaysOverlap > 0 ? 0 : 2 * FF.fromSidewaysSize,
+          yF = FF.fromSidewaysSize > 1.5 * FF.toSidewaysSize ? FF.startSideways : FF.centreSideways;
+        return Math.max(0, FF.forwardGap) + 3 * FF.sidewaysGap + LF + .1 * yF
       },
-      LG = (kk, mk) => CG(kk.top, kk.bottom, mk.top, mk.bottom) > 0 || mk.bottom - mk.top > mk.right - mk.left,
-      iG = (kk, mk, Gk, Qk, hk, ck) => {
-        const xk = hk ? TG(kk, mk, Gk, hk) : new Set,
-          Hk = SG(kk, mk, Gk, xk);
-        return Hk < 0 && xk.size > 0 && ck ? IG(kk, mk, Gk, ck) : Qk && Hk >= 0 ? vG(kk, mk, Gk, Qk, Hk, xk) : Hk
+      Ry = (FF, LF) => Qy(FF.top, FF.bottom, LF.top, LF.bottom) > 0 || LF.bottom - LF.top > LF.right - LF.left,
+      qy = (FF, LF, yF, EF, VF, UF) => {
+        const ZF = VF ? fy(FF, LF, yF, VF) : new Set,
+          pF = Xy(FF, LF, yF, ZF);
+        return pF < 0 && ZF.size > 0 && UF ? gy(FF, LF, yF, UF) : EF && pF >= 0 ? ty(FF, LF, yF, EF, pF, ZF) : pF
       },
-      IG = (kk, mk, Gk, Qk) => {
-        const hk = new Set,
-          ck = SG(kk, mk, "Up", hk) >= 0,
-          xk = SG(kk, mk, "Down", hk) >= 0,
-          Hk = new Set;
-        return mk.forEach(((mk, Gk) => {
-          const hk = mk.top + mk.bottom < kk.top + kk.bottom;
-          Qk[Gk] && !(hk ? ck : xk) || Hk.add(Gk)
-        })), SG(kk, mk, Gk, Hk)
+      gy = (FF, LF, yF, EF) => {
+        const VF = new Set,
+          UF = Xy(FF, LF, "Up", VF) >= 0,
+          ZF = Xy(FF, LF, "Down", VF) >= 0,
+          pF = new Set;
+        return LF.forEach(((LF, yF) => {
+          const VF = LF.top + LF.bottom < FF.top + FF.bottom;
+          EF[yF] && !(VF ? UF : ZF) || pF.add(yF)
+        })), Xy(FF, LF, yF, pF)
       },
-      TG = (kk, mk, Gk, Qk) => {
-        const hk = new Set;
-        return "Left" !== Gk && "Right" !== Gk || mk.forEach(((mk, Gk) => {
-          Qk[Gk] && CG(kk.top, kk.bottom, mk.top, mk.bottom) <= 0 && hk.add(Gk)
-        })), hk
+      fy = (FF, LF, yF, EF) => {
+        const VF = new Set;
+        return "Left" !== yF && "Right" !== yF || LF.forEach(((LF, yF) => {
+          EF[yF] && Qy(FF.top, FF.bottom, LF.top, LF.bottom) <= 0 && VF.add(yF)
+        })), VF
       },
-      vG = (kk, mk, Gk, Qk, hk, ck) => {
-        const xk = oG(kk, mk[hk], Gk).forwardGap;
-        let Hk = hk,
-          Jk = Qk[hk],
-          dk = 1 / 0;
-        return mk.forEach(((mk, Zk) => {
-          const jk = Qk[Zk];
-          if (ck.has(Zk) || jk < Jk || jk === Jk && Hk === hk) return;
-          const Mk = oG(kk, mk, Gk);
-          if (!RG(Mk) || Mk.forwardGap < 0 || Mk.forwardGap >= xk) return;
-          const nk = PG(Mk);
-          (jk > Jk || nk < dk) && (Hk = Zk, Jk = jk, dk = nk)
-        })), Hk
+      ty = (FF, LF, yF, EF, VF, UF) => {
+        const ZF = My(FF, LF[VF], yF).forwardGap;
+        let pF = VF,
+          uF = EF[VF],
+          HF = 1 / 0;
+        return LF.forEach(((LF, NF) => {
+          const rF = EF[NF];
+          if (UF.has(NF) || rF < uF || rF === uF && pF === VF) return;
+          const AF = My(FF, LF, yF);
+          if (!wy(AF) || AF.forwardGap < 0 || AF.forwardGap >= ZF) return;
+          const CF = ay(AF);
+          (rF > uF || CF < HF) && (pF = NF, uF = rF, HF = CF)
+        })), pF
       },
-      SG = (kk, mk, Gk, Qk) => {
-        let hk = -1,
-          ck = 1 / 0;
-        if (mk.forEach(((mk, xk) => {
-            const Hk = ((kk, mk, Gk) => {
-              const Qk = oG(kk, mk, Gk);
-              if (!RG(Qk)) return null;
-              const hk = Math.max(0, Qk.forwardGap);
-              return Qk.sidewaysOverlap <= 0 && Qk.sidewaysGap > 2 * (hk + 1) ? null : PG(Qk)
-            })(kk, mk, Gk);
-            null !== Hk && Hk < ck && !Qk.has(xk) && (ck = Hk, hk = xk)
-          })), hk < 0) return -1;
-        const xk = mk[hk],
-          Hk = oG(kk, xk, Gk).forwardGap;
-        let Jk = Hk,
-          dk = hk;
-        return mk.forEach(((mk, ck) => {
-          if (ck === hk || Qk.has(ck) || !((kk, mk, Gk) => {
-              const Qk = "Left" === Gk || "Right" === Gk,
-                hk = Qk ? CG(kk.top, kk.bottom, mk.top, mk.bottom) : CG(kk.left, kk.right, mk.left, mk.right),
-                ck = Qk ? Math.min(kk.bottom - kk.top, mk.bottom - mk.top) : Math.min(kk.right - kk.left, mk.right - mk.left);
-              return hk > 0 && hk >= ck / 2
-            })(mk, xk, Gk)) return;
-          const Zk = oG(kk, mk, Gk);
-          RG(Zk) && Zk.forwardGap + Zk.toLength <= Hk + 1 && Zk.forwardGap < Jk && (Jk = Zk.forwardGap, dk = ck)
-        })), dk
+      Xy = (FF, LF, yF, EF) => {
+        let VF = -1,
+          UF = 1 / 0;
+        if (LF.forEach(((LF, ZF) => {
+            const pF = ((FF, LF, yF) => {
+              const EF = My(FF, LF, yF);
+              if (!wy(EF)) return null;
+              const VF = Math.max(0, EF.forwardGap);
+              return EF.sidewaysOverlap <= 0 && EF.sidewaysGap > 2 * (VF + 1) ? null : ay(EF)
+            })(FF, LF, yF);
+            null !== pF && pF < UF && !EF.has(ZF) && (UF = pF, VF = ZF)
+          })), VF < 0) return -1;
+        const ZF = LF[VF],
+          pF = My(FF, ZF, yF).forwardGap;
+        let uF = pF,
+          HF = VF;
+        return LF.forEach(((LF, UF) => {
+          if (UF === VF || EF.has(UF) || !((FF, LF, yF) => {
+              const EF = "Left" === yF || "Right" === yF,
+                VF = EF ? Qy(FF.top, FF.bottom, LF.top, LF.bottom) : Qy(FF.left, FF.right, LF.left, LF.right),
+                UF = EF ? Math.min(FF.bottom - FF.top, LF.bottom - LF.top) : Math.min(FF.right - FF.left, LF.right - LF.left);
+              return VF > 0 && VF >= UF / 2
+            })(LF, ZF, yF)) return;
+          const NF = My(FF, LF, yF);
+          wy(NF) && NF.forwardGap + NF.toLength <= pF + 1 && NF.forwardGap < uF && (uF = NF.forwardGap, HF = UF)
+        })), HF
       },
-      uG = (kk, mk) => {
-        let Gk = -1,
-          Qk = 1 / 0;
-        return mk.forEach(((mk, hk) => {
-          const ck = Math.max(mk.left - kk.x, 0, kk.x - mk.right),
-            xk = Math.max(mk.top - kk.y, 0, kk.y - mk.bottom),
-            Hk = Math.hypot(ck, xk);
-          Hk < Qk && (Qk = Hk, Gk = hk)
-        })), Gk
+      ky = (FF, LF) => {
+        let yF = -1,
+          EF = 1 / 0;
+        return LF.forEach(((LF, VF) => {
+          const UF = Math.max(LF.left - FF.x, 0, FF.x - LF.right),
+            ZF = Math.max(LF.top - FF.y, 0, FF.y - LF.bottom),
+            pF = Math.hypot(UF, ZF);
+          pF < EF && (EF = pF, yF = VF)
+        })), yF
       },
-      DG = (kk, mk) => {
-        const Gk = Math.min(kk.bottom - kk.top, mk.bottom - mk.top) / 2;
-        return Math.abs(kk.top - mk.top) > Gk ? kk.top - mk.top : kk.left - mk.left
+      Py = (FF, LF) => {
+        const yF = Math.min(FF.bottom - FF.top, LF.bottom - LF.top) / 2;
+        return Math.abs(FF.top - LF.top) > yF ? FF.top - LF.top : FF.left - LF.left
       },
-      aG = kk => {
-        let mk = -1;
-        for (let Gk = 0; Gk < kk.length; Gk++)(mk < 0 || DG(kk[Gk], kk[mk]) < 0) && (mk = Gk);
-        return mk
+      ny = FF => {
+        let LF = -1;
+        for (let yF = 0; yF < FF.length; yF++)(LF < 0 || Py(FF[yF], FF[LF]) < 0) && (LF = yF);
+        return LF
       };
-    var wG = Gk(2216),
-      EG = Gk(12760),
-      YG = Gk(12764);
-    const OG = kk => {
-        if ("death" !== kk || "inGame" !== Jk.b.get("gameState") || "off" === (0, Mk.i)().quickChat || null === (0, wG.c)()) return !1;
-        const mk = (0, Zk.h)("chat");
-        return mk !== (0, Zk.h)("menuConfirm") && mk !== (0, Zk.h)("menuBack")
+    var Iy = yF(2298),
+      Dy = yF(12737),
+      Wy = yF(12740);
+    const Ky = FF => {
+        if ("death" !== FF || "inGame" !== uF.b.get("gameState") || "off" === (0, AF.h)().quickChat || null === (0, Iy.d)()) return !1;
+        const LF = (0, NF.e)("chat");
+        return LF !== (0, NF.e)("menuConfirm") && LF !== (0, NF.e)("menuBack")
       },
-      KG = new EG.b;
-    var bG = Gk(6600),
-      tG = Gk(12767),
-      BG = Gk(12772);
-    const NG = kk => {
-        let mk = null;
-        for (const Gk of kk.querySelectorAll("[data-pad-tabs]"))(0, sk.o)(Gk) && (!mk || Number(Gk.dataset.padTabs) < Number(mk.dataset.padTabs)) && (mk = Gk);
-        return mk
+      cy = new Dy.b;
+    var my = yF(6586),
+      hy = yF(12743),
+      zy = yF(12751);
+    const By = FF => {
+        let LF = null;
+        for (const yF of FF.querySelectorAll("[data-pad-tabs]"))(0, iF.m)(yF) && (!LF || Number(yF.dataset.padTabs) < Number(LF.dataset.padTabs)) && (LF = yF);
+        return LF
       },
-      WG = (kk, mk, Gk, Qk) => {
-        kk.focusWhenFound((() => {
-          const hk = kk.pickInitial(mk);
-          if (hk && !Gk.has(hk) && (null === Qk || void 0 === Qk || !Qk.contains(hk))) return hk;
-          const ck = ((kk, mk) => {
-              const Gk = mk => kk.getEnabledCandidates(mk).filter((kk => !kk.closest("[data-pad-tabs]")));
-              for (const Qk of (0, sk.g)(mk)) {
-                const kk = Gk(Qk);
-                if (kk.length > 0) return kk
+      oy = (FF, LF, yF, EF) => {
+        FF.focusWhenFound((() => {
+          const VF = FF.pickInitial(LF);
+          if (VF && !yF.has(VF) && (null === EF || void 0 === EF || !EF.contains(VF))) return VF;
+          const UF = ((FF, LF) => {
+              const yF = LF => FF.getEnabledCandidates(LF).filter((FF => !FF.closest("[data-pad-tabs]")));
+              for (const EF of (0, iF.h)(LF)) {
+                const FF = yF(EF);
+                if (FF.length > 0) return FF
               }
-              return Gk(mk)
-            })(kk, mk).filter((kk => !Gk.has(kk))),
-            xk = aG(ck.map((kk => kk.getBoundingClientRect())));
-          return xk >= 0 ? ck[xk] : null
+              return yF(LF)
+            })(FF, LF).filter((FF => !yF.has(FF))),
+            ZF = ny(UF.map((FF => FF.getBoundingClientRect())));
+          return ZF >= 0 ? UF[ZF] : null
         }), 3e3)
       },
-      VG = (kk, mk, Gk, Qk) => {
-        var hk;
-        const ck = ((kk, mk) => {
-          if (0 === kk.length) return null;
-          const Gk = kk.findIndex((kk => "true" === kk.dataset.padSelected));
-          return Gk < 0 ? mk > 0 ? kk[0] : kk[kk.length - 1] : kk[(Gk + mk + kk.length) % kk.length]
-        })([...Gk.querySelectorAll("[data-pad-tab]")].filter((kk => (0, sk.o)(kk) && !(0, sk.t)(kk))), Qk);
-        if (!ck) return;
-        const xk = null !== (hk = null === kk || void 0 === kk ? void 0 : kk.getFocused()) && void 0 !== hk ? hk : null,
-          Hk = !(null === xk || void 0 === xk || !xk.isConnected) && Gk.contains(xk),
-          Jk = kk && !Hk ? new Set(kk.getEnabledCandidates(mk)) : null;
-        (0, Vk.e)(ck), kk && (Jk ? WG(kk, mk, Jk, Gk) : kk.setFocus(ck, {
+      sy = (FF, LF, yF, EF) => {
+        var VF;
+        const UF = ((FF, LF) => {
+          if (0 === FF.length) return null;
+          const yF = FF.findIndex((FF => "true" === FF.dataset.padSelected));
+          return yF < 0 ? LF > 0 ? FF[0] : FF[FF.length - 1] : FF[(yF + LF + FF.length) % FF.length]
+        })([...yF.querySelectorAll("[data-pad-tab]")].filter((FF => (0, iF.m)(FF) && !(0, iF.o)(FF))), EF);
+        if (!UF) return;
+        const ZF = null !== (VF = null === FF || void 0 === FF ? void 0 : FF.getFocused()) && void 0 !== VF ? VF : null,
+          pF = !(null === ZF || void 0 === ZF || !ZF.isConnected) && yF.contains(ZF),
+          uF = FF && !pF ? new Set(FF.getEnabledCandidates(LF)) : null;
+        (0, SF.b)(UF), FF && (uF ? oy(FF, LF, uF, yF) : FF.setFocus(UF, {
           byUser: !0
         }))
       },
-      zG = kk => {
-        var mk;
-        const Gk = wk(null !== (mk = Tk(kk, "x")) && void 0 !== mk ? mk : kk),
-          Qk = (0, sk.c)(kk).filter((kk => !(0, sk.t)(kk))),
-          hk = Qk.filter((kk => Ek(kk.getBoundingClientRect(), Gk)));
-        return (hk.length > 0 ? hk : Qk).sort(((kk, mk) => DG(kk.getBoundingClientRect(), mk.getBoundingClientRect())))
+      Sy = FF => {
+        var LF;
+        const yF = DF(null !== (LF = tF(FF, "x")) && void 0 !== LF ? LF : FF),
+          EF = (0, iF.e)(FF).filter((FF => !(0, iF.o)(FF))),
+          VF = EF.filter((FF => WF(FF.getBoundingClientRect(), yF)));
+        return (VF.length > 0 ? VF : EF).sort(((FF, LF) => Py(FF.getBoundingClientRect(), LF.getBoundingClientRect())))
       },
-      AG = (kk, mk, Gk) => {
-        const Qk = [...mk.querySelectorAll("[data-pad-row]")].filter(sk.o),
-          hk = kk.getFocused(),
-          ck = hk ? Qk.findIndex((kk => kk.contains(hk))) : -1;
-        let xk = 0,
-          Hk = Gk > 0 ? 0 : Qk.length - 1;
-        if (ck >= 0 && hk) xk = Math.max(0, zG(Qk[ck]).indexOf(hk)), Hk = ck + Gk;
-        else if (hk) {
-          const kk = hk.getBoundingClientRect(),
-            mk = Qk.map((mk => {
-              const Qk = mk.getBoundingClientRect();
-              return Gk > 0 ? Qk.top >= kk.top : Qk.bottom <= kk.bottom
+      ly = (FF, LF, yF) => {
+        const EF = [...LF.querySelectorAll("[data-pad-row]")].filter(iF.m),
+          VF = FF.getFocused(),
+          UF = VF ? EF.findIndex((FF => FF.contains(VF))) : -1;
+        let ZF = 0,
+          pF = yF > 0 ? 0 : EF.length - 1;
+        if (UF >= 0 && VF) ZF = Math.max(0, Sy(EF[UF]).indexOf(VF)), pF = UF + yF;
+        else if (VF) {
+          const FF = VF.getBoundingClientRect(),
+            LF = EF.map((LF => {
+              const EF = LF.getBoundingClientRect();
+              return yF > 0 ? EF.top >= FF.top : EF.bottom <= FF.bottom
             }));
-          Hk = Gk > 0 ? mk.indexOf(!0) : mk.lastIndexOf(!0)
+          pF = yF > 0 ? LF.indexOf(!0) : LF.lastIndexOf(!0)
         }
-        for (let Jk = Hk; Jk >= 0 && Jk < Qk.length; Jk += Gk) {
-          const mk = zG(Qk[Jk]);
-          if (mk.length > 0) return void kk.setFocus(mk[Math.min(xk, mk.length - 1)], {
+        for (let uF = pF; uF >= 0 && uF < EF.length; uF += yF) {
+          const LF = Sy(EF[uF]);
+          if (LF.length > 0) return void FF.setFocus(LF[Math.min(ZF, LF.length - 1)], {
             byUser: !0
           })
         }
       },
-      yG = (kk, mk, Gk) => {
-        var Qk, hk;
-        const ck = null !== (Qk = null === kk || void 0 === kk ? void 0 : kk.getFocused()) && void 0 !== Qk ? Qk : null,
-          xk = null !== ck && void 0 !== ck && ck.closest("[data-pad-row]") ? "x" : "y",
-          Hk = null !== (hk = ck ? Tk(ck, xk, mk) : null) && void 0 !== hk ? hk : Sk(mk, xk);
-        if (!Hk) return;
-        const Jk = ck ? (0, Vk.y)(ck) : null;
-        if (ak(Hk, xk, Gk * ("y" === xk ? Hk.clientHeight : Hk.clientWidth) * .85), !kk || !Jk) return;
-        const dk = wk(Hk),
-          Zk = kk.getEnabledCandidates(mk).filter((kk => Hk.contains(kk) && Ek(kk.getBoundingClientRect(), dk))),
-          jk = uG(Jk, Zk.map((kk => kk.getBoundingClientRect())));
-        jk >= 0 && kk.setFocus(Zk[jk], {
+      Oy = (FF, LF, yF) => {
+        var EF, VF;
+        const UF = null !== (EF = null === FF || void 0 === FF ? void 0 : FF.getFocused()) && void 0 !== EF ? EF : null,
+          ZF = null !== UF && void 0 !== UF && UF.closest("[data-pad-row]") ? "x" : "y",
+          pF = null !== (VF = UF ? tF(UF, ZF, LF) : null) && void 0 !== VF ? VF : kF(LF, ZF);
+        if (!pF) return;
+        const uF = UF ? (0, SF.y)(UF) : null;
+        if (IF(pF, ZF, yF * ("y" === ZF ? pF.clientHeight : pF.clientWidth) * .85), !FF || !uF) return;
+        const HF = DF(pF),
+          NF = FF.getEnabledCandidates(LF).filter((FF => pF.contains(FF) && WF(FF.getBoundingClientRect(), HF))),
+          rF = ky(uF, NF.map((FF => FF.getBoundingClientRect())));
+        rF >= 0 && FF.setFocus(NF[rF], {
           scroll: !1,
           byUser: !0
         })
       };
-    let FG = null;
-    const fG = (kk, mk) => {
-        var Gk, Qk;
-        const hk = mk.querySelector("[data-pad-friends-column]"),
-          ck = kk.getFocused();
-        if (!hk || !ck || !hk.contains(ck)) return !1;
-        const xk = kk.getEnabledCandidates(mk).filter((kk => !hk.contains(kk))),
-          Hk = uG((0, Vk.y)(ck), xk.map((kk => kk.getBoundingClientRect()))),
-          Jk = null === (Gk = FG) || void 0 === Gk ? void 0 : Gk.deref();
-        return kk.setFocus(null !== Jk && void 0 !== Jk && Jk.isConnected ? Jk : null !== (Qk = xk[Hk]) && void 0 !== Qk ? Qk : null, {
+    let jy = null;
+    const Yy = (FF, LF) => {
+        var yF, EF;
+        const VF = LF.querySelector("[data-pad-friends-column]"),
+          UF = FF.getFocused();
+        if (!VF || !UF || !VF.contains(UF)) return !1;
+        const ZF = FF.getEnabledCandidates(LF).filter((FF => !VF.contains(FF))),
+          pF = ky((0, SF.y)(UF), ZF.map((FF => FF.getBoundingClientRect()))),
+          uF = null === (yF = jy) || void 0 === yF ? void 0 : yF.deref();
+        return FF.setFocus(null !== uF && void 0 !== uF && uF.isConnected ? uF : null !== (EF = ZF[pF]) && void 0 !== EF ? EF : null, {
           byUser: !0
         }), !0
       },
-      rG = kk => {
-        const mk = (0, Zk.h)(kk);
-        return (0, ek.E)(mk) || UG.v.some((kk => (0, Zk.h)(kk) === mk)) ? null : mk
+      xy = FF => {
+        const LF = (0, NF.e)(FF);
+        return (0, JF.H)(LF) || Jy.s.some((FF => (0, NF.e)(FF) === LF)) ? null : LF
       },
-      sG = (kk, mk) => {
-        const Gk = rG(mk);
-        return null !== Gk && kk.wasPressed(Gk)
+      Ty = (FF, LF) => {
+        const yF = xy(LF);
+        return null !== yF && FF.wasPressed(yF)
       },
-      kQ = () => ((0, JG.d)(), (0, BG.d)("padMenuShortcut")),
-      mQ = () => (0, eG.d)(Jk.b.get("gameState"), {
-        lobbyLeaderboardInfo: nG.c.get("lobbyLeaderboardInfo"),
-        lobbyManage: nG.c.get("lobbyManage")
+      iy = () => ((0, Zy.e)(), (0, zy.d)("padMenuShortcut")),
+      dy = () => (0, Ay.i)(uF.b.get("gameState"), {
+        lobbyLeaderboardInfo: ry.c.get("lobbyLeaderboardInfo"),
+        lobbyManage: ry.c.get("lobbyManage")
       }),
-      GQ = kk => null !== kk.closest(".Dropdown-root") || null !== kk.querySelector(".Dropdown-root.is-open"),
-      QQ = kk => null !== (0, tG.e)() && "popup" !== kk.layer.kind && !NG(kk.root) && !GQ(kk.root),
-      hQ = (0, Xk.c)(ek.W),
-      cQ = (0, Xk.c)(ek.W),
-      xQ = (kk, mk, Gk) => {
-        if (((kk, mk) => {
-            const Gk = (0, Zk.h)("chat");
-            return OG(mk) && kk.isHeld(Gk) ? "hold" === KG.update(kk.wasPressed(Gk), kk.isHeld(Gk), performance.now(), Uk.c[(0, Mk.i)().tapHoldTime].wheelMs) && (jk.d.consumeButton(Gk), dk.l.Ij(YG.n), !0) : (KG.release(), !1)
-          })(mk, Gk.layer.kind)) return !0;
-        const Qk = Gk.root;
-        for (const [xk, Hk] of [
+      FE = FF => null !== FF.closest(".Dropdown-root") || null !== FF.querySelector(".Dropdown-root.is-open"),
+      LE = FF => null !== (0, hy.d)() && "popup" !== FF.layer.kind && !By(FF.root) && !FE(FF.root),
+      yE = (0, GF.c)(JF.Y),
+      EE = (0, GF.c)(JF.Y),
+      VE = (FF, LF, yF) => {
+        if (((FF, LF) => {
+            const yF = (0, NF.e)("chat");
+            return Ky(LF) && FF.isHeld(yF) ? "hold" === cy.update(FF.wasPressed(yF), FF.isHeld(yF), performance.now(), eF.c[(0, AF.h)().tapHoldTime].wheelMs) && (rF.d.consumeButton(yF), HF.j.Hr(Wy.m), !0) : (cy.release(), !1)
+          })(LF, yF.layer.kind)) return !0;
+        const EF = yF.root;
+        for (const [ZF, pF] of [
             ["menuTabPrevious", -1],
             ["menuTabNext", 1]
           ])
-          if (mk.wasPressed((0, Zk.h)(xk))) {
-            const mk = GQ(Qk) ? null : NG(Qk);
-            if (mk) VG(kk, Qk, mk, Hk);
-            else if (QQ(Gk)) {
-              var hk;
-              const mk = kk ? new Set(kk.getEnabledCandidates(Qk)) : null;
-              null !== (hk = (0, tG.e)()) && void 0 !== hk && hk(Hk) && kk && mk && WG(kk, Qk, mk, null)
-            } else kk && AG(kk, Qk, Hk);
+          if (LF.wasPressed((0, NF.e)(ZF))) {
+            const LF = FE(EF) ? null : By(EF);
+            if (LF) sy(FF, EF, LF, pF);
+            else if (LE(yF)) {
+              var VF;
+              const LF = FF ? new Set(FF.getEnabledCandidates(EF)) : null;
+              null !== (VF = (0, hy.d)()) && void 0 !== VF && VF(pF) && FF && LF && oy(FF, EF, LF, null)
+            } else FF && ly(FF, EF, pF);
             return !0
-          } for (const [xk, Hk, Jk] of [
-            ["menuPageUp", -1, hQ],
-            ["menuPageDown", 1, cQ]
+          } for (const [ZF, pF, uF] of [
+            ["menuPageUp", -1, yE],
+            ["menuPageDown", 1, EE]
           ]) {
-          const Gk = (0, Zk.h)(xk);
-          if (mk.wasPressed(Gk) && Jk.reset(), Jk.update(mk.isHeld(Gk), performance.now())) return yG(kk, Qk, Hk), !0
+          const yF = (0, NF.e)(ZF);
+          if (LF.wasPressed(yF) && uF.reset(), uF.update(LF.isHeld(yF), performance.now())) return Oy(FF, EF, pF), !0
         }
-        const ck = "popup" === Gk.layer.kind;
-        if (sG(mk, "pause")) return ck || (0, ZG.s)() && "menu" !== Gk.layer.kind || (0, bG.d)(kQ()), !0;
-        if (sG(mk, "leaderboard")) {
-          if ("home" === Gk.layer.kind)(kk => {
-            const mk = [...kk.querySelectorAll("[data-pad-notifications]")].find(sk.o);
-            mk && (0, Vk.e)(mk)
-          })(Qk);
-          else if (!ck) {
-            const mk = mQ(),
-              Gk = mk ? (0, XG.x)() : null,
-              hk = kk && mk && null === Gk && (0, MG.l)(jG.f.stack()) ? new Set(kk.getEnabledCandidates(Qk)) : null;
-            (0, ZG.P)(kQ(), mk, Gk), kk && hk && WG(kk, Qk, hk, null)
+        const UF = "popup" === yF.layer.kind;
+        if (Ty(LF, "pause")) return UF || (0, uy.q)() && "menu" !== yF.layer.kind || (0, my.g)(iy()), !0;
+        if (Ty(LF, "leaderboard")) {
+          if ("home" === yF.layer.kind)(FF => {
+            const LF = [...FF.querySelectorAll("[data-pad-notifications]")].find(iF.m);
+            LF && (0, SF.b)(LF)
+          })(EF);
+          else if (!UF) {
+            const LF = dy(),
+              yF = LF ? (0, Cy.r)() : null,
+              VF = FF && LF && null === yF && (0, Ny.q)(Hy.e.stack()) ? new Set(FF.getEnabledCandidates(EF)) : null;
+            (0, uy.R)(iy(), LF, yF), FF && VF && oy(FF, EF, VF, null)
           }
           return !0
         }
         return !1
       },
-      HQ = (kk, mk, Gk) => {
-        if (xQ(kk, mk, Gk)) return !0;
-        const Qk = "home" === Gk.layer.kind;
-        if (mk.wasPressed((0, Zk.h)("menuSecondary"))) {
-          const mk = kk.getFocused(),
-            hk = mk ? pG(mk) : null;
-          if (hk) return (0, Vk.e)(hk), !0;
-          if (Qk) {
-            const mk = Gk.root.querySelector("[data-pad-search] input");
-            return mk && (0, sk.s)(mk, Gk.root) ? (kk.setFocus(mk, {
+      UE = (FF, LF, yF) => {
+        if (VE(FF, LF, yF)) return !0;
+        const EF = "home" === yF.layer.kind;
+        if (LF.wasPressed((0, NF.e)("menuSecondary"))) {
+          const LF = FF.getFocused(),
+            VF = LF ? by(LF) : null;
+          if (VF) return (0, SF.b)(VF), !0;
+          if (EF) {
+            const LF = yF.root.querySelector("[data-pad-search] input");
+            return LF && (0, iF.n)(LF, yF.root) ? (FF.setFocus(LF, {
               byUser: !0
-            }), (0, Vk.e)(mk)) : Jk.b.set({
+            }), (0, SF.b)(LF)) : uF.b.set({
               searchOpen: !0
             }), !0
           }
         }
-        return !(!Qk || !sG(mk, "inventory")) && (((kk, mk) => {
-          var Gk, Qk;
-          const hk = mk.querySelector("[data-pad-friends-column]");
-          if (!hk || !(0, sk.o)(hk)) return void(0, ZG.M)((0, BG.d)("padMenuShortcut"), dG.p.SOCIAL);
-          if (fG(kk, mk)) return;
-          const ck = null !== (Gk = null === (Qk = hk.querySelector("[data-pad-friends-start]")) || void 0 === Qk ? void 0 : Qk.getBoundingClientRect().top) && void 0 !== Gk ? Gk : -1 / 0,
-            xk = kk.getEnabledCandidates(hk),
-            Hk = xk.filter((kk => kk.getBoundingClientRect().top >= ck)),
-            Jk = Hk.length > 0 ? Hk : xk,
-            dk = aG(Jk.map((kk => kk.getBoundingClientRect())));
-          kk.setFocus(dk >= 0 ? Jk[dk] : null, {
+        return !(!EF || !Ty(LF, "inventory")) && (((FF, LF) => {
+          var yF, EF;
+          const VF = LF.querySelector("[data-pad-friends-column]");
+          if (!VF || !(0, iF.m)(VF)) return void(0, uy.N)((0, zy.d)("padMenuShortcut"), py.m.SOCIAL);
+          if (Yy(FF, LF)) return;
+          const UF = null !== (yF = null === (EF = VF.querySelector("[data-pad-friends-start]")) || void 0 === EF ? void 0 : EF.getBoundingClientRect().top) && void 0 !== yF ? yF : -1 / 0,
+            ZF = FF.getEnabledCandidates(VF),
+            pF = ZF.filter((FF => FF.getBoundingClientRect().top >= UF)),
+            uF = pF.length > 0 ? pF : ZF,
+            HF = ny(uF.map((FF => FF.getBoundingClientRect())));
+          FF.setFocus(HF >= 0 ? uF[HF] : null, {
             byUser: !0
           })
-        })(kk, Gk.root), !0)
+        })(FF, yF.root), !0)
       },
-      JQ = kk => {
-        var mk, Gk, Qk;
-        const hk = (0, Vk.z)(kk);
-        if (null !== hk) return hk;
-        const ck = (null !== (mk = null !== (Gk = null !== (Qk = kk.getAttribute("aria-label")) && void 0 !== Qk ? Qk : kk.getAttribute("title")) && void 0 !== Gk ? Gk : kk.textContent) && void 0 !== mk ? mk : "").replace(/\s+/g, " ").trim();
-        return ck ? `${kk.tagName}:${ck.slice(0,100)}` : null
+      ZE = FF => {
+        var LF, yF, EF;
+        const VF = (0, SF.z)(FF);
+        if (null !== VF) return VF;
+        const UF = (null !== (LF = null !== (yF = null !== (EF = FF.getAttribute("aria-label")) && void 0 !== EF ? EF : FF.getAttribute("title")) && void 0 !== yF ? yF : FF.textContent) && void 0 !== LF ? LF : "").replace(/\s+/g, " ").trim();
+        return UF ? `${FF.tagName}:${UF.slice(0,100)}` : null
       };
-    class dQ {
+    class pE {
       constructor() {
         this.remembered = new Map, this.history = []
       }
-      enter(kk) {
-        const mk = this.history.indexOf(kk);
-        if (mk >= 0) {
-          for (const kk of this.history.splice(mk + 1)) this.remembered.delete(kk);
+      enter(FF) {
+        const LF = this.history.indexOf(FF);
+        if (LF >= 0) {
+          for (const FF of this.history.splice(LF + 1)) this.remembered.delete(FF);
           return !0
         }
-        return this.remembered.delete(kk), this.history.push(kk), this.history.length > 32 && this.forget(this.history[0]), !1
+        return this.remembered.delete(FF), this.history.push(FF), this.history.length > 32 && this.forget(this.history[0]), !1
       }
-      forget(kk) {
-        this.remembered.delete(kk);
-        const mk = this.history.indexOf(kk);
-        mk >= 0 && this.history.splice(mk, 1)
+      forget(FF) {
+        this.remembered.delete(FF);
+        const LF = this.history.indexOf(FF);
+        LF >= 0 && this.history.splice(LF, 1)
       }
-      remember(kk, mk, Gk, Qk) {
-        const hk = JQ(mk),
-          ck = (0, Vk.z)(mk),
-          xk = null !== ck && ((kk, mk) => {
-            let Gk = 0;
-            for (const Qk of kk.querySelectorAll("[data-pad-key], [href]"))
-              if ((Qk.getAttribute("data-pad-key") === mk || Qk.getAttribute("href") === mk) && (Gk++, Gk > 1)) return !0;
+      remember(FF, LF, yF, EF) {
+        const VF = ZE(LF),
+          UF = (0, SF.z)(LF),
+          ZF = null !== UF && ((FF, LF) => {
+            let yF = 0;
+            for (const EF of FF.querySelectorAll("[data-pad-key], [href]"))
+              if ((EF.getAttribute("data-pad-key") === LF || EF.getAttribute("href") === LF) && (yF++, yF > 1)) return !0;
             return !1
-          })(Gk, ck) ? Math.max(0, this.twins(Qk(), ck).indexOf(mk)) : 0;
-        this.remembered.set(kk, {
-          element: new WeakRef(mk),
-          identity: hk,
-          ordinal: xk
+          })(yF, UF) ? Math.max(0, this.twins(EF(), UF).indexOf(LF)) : 0;
+        this.remembered.set(FF, {
+          element: new WeakRef(LF),
+          identity: VF,
+          ordinal: ZF
         })
       }
-      has(kk) {
-        return this.remembered.has(kk)
+      has(FF) {
+        return this.remembered.has(FF)
       }
-      recall(kk, mk) {
-        var Gk, Qk;
-        const hk = this.remembered.get(kk);
-        if (!hk) return null;
-        const ck = hk.element.deref();
-        if (ck && mk.includes(ck)) return ck;
-        if (null === hk.identity) return null;
-        const xk = this.twins(mk, hk.identity);
-        return null !== (Gk = null !== (Qk = xk[hk.ordinal]) && void 0 !== Qk ? Qk : xk[0]) && void 0 !== Gk ? Gk : null
+      recall(FF, LF) {
+        var yF, EF;
+        const VF = this.remembered.get(FF);
+        if (!VF) return null;
+        const UF = VF.element.deref();
+        if (UF && LF.includes(UF)) return UF;
+        if (null === VF.identity) return null;
+        const ZF = this.twins(LF, VF.identity);
+        return null !== (yF = null !== (EF = ZF[VF.ordinal]) && void 0 !== EF ? EF : ZF[0]) && void 0 !== yF ? yF : null
       }
-      twins(kk, mk) {
-        return kk.filter((kk => JQ(kk) === mk))
+      twins(FF, LF) {
+        return FF.filter((FF => ZE(FF) === LF))
       }
     }
-    var ZQ = Gk(12776);
-    const jQ = () => {
-        var kk, mk;
-        return null !== (kk = null === (mk = (0, ZQ.d)()) || void 0 === mk ? void 0 : mk.root) && void 0 !== kk ? kk : null
+    var uE = yF(12757);
+    const HE = () => {
+        var FF, LF;
+        return null !== (FF = null === (LF = (0, uE.f)()) || void 0 === LF ? void 0 : LF.root) && void 0 !== FF ? FF : null
       },
-      MQ = kk => kk ? {
-        ...kk,
-        root: jQ()
+      NE = FF => FF ? {
+        ...FF,
+        root: HE()
       } : null;
-    let nQ = null,
-      eQ = null,
-      XQ = (0, Mk.i)().menuNavigation,
-      UQ = null;
-    const gQ = new Ck;
-    let lQ = null;
-    dk.l.subscribe(Mk.e, (() => {
-      const kk = (0, Mk.i)().menuNavigation;
-      kk !== XQ && (XQ = kk, nQ = null, eQ = null)
+    let rE = null,
+      AE = null,
+      CE = (0, AF.h)().menuNavigation,
+      JE = null;
+    const GE = new wF;
+    let eE = null;
+    HF.j.subscribe(AF.f, (() => {
+      const FF = (0, AF.h)().menuNavigation;
+      FF !== CE && (CE = FF, rE = null, AE = null)
     }));
-    const pQ = () => {
-        var kk;
-        return null !== (kk = nQ) && void 0 !== kk ? kk : (0, Mk.i)().menuNavigation
+    const bE = () => {
+        var FF;
+        return null !== (FF = rE) && void 0 !== FF ? FF : (0, AF.h)().menuNavigation
       },
-      qQ = kk => {
-        if (PQ()) {
-          if (UQ = MQ(kk), "hybrid" === pQ()) return gQ.lock(), void(eQ = eQ ? null : jQ());
-          nQ = "focus" === pQ() ? "cursor" : "focus"
+      vE = FF => {
+        if (aE()) {
+          if (JE = NE(FF), "hybrid" === bE()) return GE.lock(), void(AE = AE ? null : HE());
+          rE = "focus" === bE() ? "cursor" : "focus"
         }
       },
-      CQ = () => {
-        const kk = UQ;
-        return UQ = null, kk
+      QE = () => {
+        const FF = JE;
+        return JE = null, FF
       };
-    let oQ = {
+    let ME = {
       root: null,
       firstSeenMs: -1 / 0,
       atMs: -1 / 0,
       has: !1
     };
-    const RQ = function(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        const Gk = oQ.root === kk,
-          Qk = Gk ? oQ.firstSeenMs : mk,
-          hk = oQ.has || mk - Qk > 1e3;
-        return (!Gk || !hk || mk - oQ.atMs > 250) && (oQ = {
-          root: kk,
-          firstSeenMs: Qk,
-          atMs: mk,
-          has: (0, sk.k)(kk)
-        }), oQ.has
+    const wE = function(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        const yF = ME.root === FF,
+          EF = yF ? ME.firstSeenMs : LF,
+          VF = ME.has || LF - EF > 1e3;
+        return (!yF || !VF || LF - ME.atMs > 250) && (ME = {
+          root: FF,
+          firstSeenMs: EF,
+          atMs: LF,
+          has: (0, iF.i)(FF)
+        }), ME.has
       },
-      PQ = () => {
-        const kk = jQ();
-        return null !== kk && RQ(kk)
+      aE = () => {
+        const FF = HE();
+        return null !== FF && wE(FF)
       },
-      LQ = () => {
-        const kk = (0, ZQ.d)();
-        return eQ && (null === kk || void 0 === kk ? void 0 : kk.root) !== eQ && (eQ = null), (kk => {
+      RE = () => {
+        const FF = (0, uE.f)();
+        return AE && (null === FF || void 0 === FF ? void 0 : FF.root) !== AE && (AE = null), (FF => {
           let {
-            mode: mk,
-            hasLayer: Gk,
-            hasCandidates: Qk,
-            hybridCursorEngaged: hk
-          } = kk;
-          return Gk ? "cursor" !== mk && Qk() ? "hybrid" === mk && hk ? "cursor" : "focus" : "cursor" : null
+            mode: LF,
+            hasLayer: yF,
+            hasCandidates: EF,
+            hybridCursorEngaged: VF
+          } = FF;
+          return yF ? "cursor" !== LF && EF() ? "hybrid" === LF && VF ? "cursor" : "focus" : "cursor" : null
         })({
-          mode: pQ(),
-          hasLayer: null !== kk,
-          hasCandidates: () => null !== kk && RQ(kk.root),
-          hybridCursorEngaged: null !== eQ
+          mode: bE(),
+          hasLayer: null !== FF,
+          hasCandidates: () => null !== FF && wE(FF.root),
+          hybridCursorEngaged: null !== AE
         })
       },
-      iQ = () => "hybrid" === pQ() && PQ(),
-      IQ = "pad-focused";
-    var TQ = Gk(6959),
-      vQ = Gk(10412);
-    const SQ = "[data-pad-destructive]",
-      uQ = `${SQ}, [data-pad-back]`,
-      DQ = kk => ({
-        rect: kk.getBoundingClientRect(),
-        destructive: kk.matches(SQ),
-        closes: null !== kk.closest("[data-pad-close-button]"),
-        unavailable: kk.matches("[data-pad-unavailable]")
+      qE = () => "hybrid" === bE() && aE(),
+      gE = "pad-focused";
+    var fE = yF(7e3),
+      tE = yF(10357);
+    const XE = "[data-pad-destructive]",
+      kE = `${XE}, [data-pad-back]`,
+      PE = FF => ({
+        rect: FF.getBoundingClientRect(),
+        destructive: FF.matches(XE),
+        closes: null !== FF.closest("[data-pad-close-button]"),
+        unavailable: FF.matches("[data-pad-unavailable]")
       }),
-      aQ = kk => {
+      nE = FF => {
         let {
-          destructive: mk,
-          closes: Gk,
-          unavailable: Qk
-        } = kk;
-        return mk ? Gk ? 2 : 3 : Qk ? 1 : 0
+          destructive: LF,
+          closes: yF,
+          unavailable: EF
+        } = FF;
+        return LF ? yF ? 2 : 3 : EF ? 1 : 0
       },
-      wQ = kk => {
-        let mk = -1;
-        for (let Gk = 0; Gk < kk.length; Gk++) {
-          if (mk < 0) {
-            mk = Gk;
+      IE = FF => {
+        let LF = -1;
+        for (let yF = 0; yF < FF.length; yF++) {
+          if (LF < 0) {
+            LF = yF;
             continue
           }
-          const Qk = kk[Gk],
-            hk = kk[mk];
-          aQ(Qk) === aQ(hk) ? DG(Qk.rect, hk.rect) < 0 && (mk = Gk) : aQ(Qk) < aQ(hk) && (mk = Gk)
+          const EF = FF[yF],
+            VF = FF[LF];
+          nE(EF) === nE(VF) ? Py(EF.rect, VF.rect) < 0 && (LF = yF) : nE(EF) < nE(VF) && (LF = yF)
         }
-        return mk
+        return LF
       },
-      EQ = "[data-pad-tabs]",
-      YQ = "[data-pad-tab]",
-      OQ = (kk, mk) => {
-        const Gk = kk.querySelector(`${YQ}[data-pad-selected='true']`);
-        return Gk && mk.includes(Gk) ? Gk : null
+      DE = "[data-pad-tabs]",
+      WE = "[data-pad-tab]",
+      KE = (FF, LF) => {
+        const yF = FF.querySelector(`${WE}[data-pad-selected='true']`);
+        return yF && LF.includes(yF) ? yF : null
       },
-      KQ = (kk, mk) => {
-        for (let Gk = kk.parentElement; Gk && mk.contains(Gk); Gk = Gk.parentElement)
-          for (const mk of Gk.querySelectorAll("[data-pad-tab-panel]"))
-            if (!mk.contains(kk)) return mk;
+      cE = (FF, LF) => {
+        for (let yF = FF.parentElement; yF && LF.contains(yF); yF = yF.parentElement)
+          for (const LF of yF.querySelectorAll("[data-pad-tab-panel]"))
+            if (!LF.contains(FF)) return LF;
         return null
       };
-    class bQ {
+    class mE {
       constructor() {
         this.contentReturn = null
       }
-      redirect(kk, mk, Gk, Qk) {
-        var hk, ck;
-        const xk = kk.closest(EQ),
-          Hk = mk.closest(EQ);
-        var Jk;
-        if (Hk && Hk !== xk) return xk || (this.contentReturn = new WeakRef(kk)), null !== (Jk = OQ(Hk, Gk)) && void 0 !== Jk ? Jk : mk;
-        const dk = xk && !Hk ? KQ(xk, Qk) : null;
-        if (null === dk || void 0 === dk || !dk.contains(mk)) return mk;
-        const Zk = null === (hk = this.contentReturn) || void 0 === hk ? void 0 : hk.deref();
-        return Zk && dk.contains(Zk) && Gk.includes(Zk) ? Zk : null !== (ck = this.pickRegionStart(dk, Tk(mk, "y", Qk), Gk)) && void 0 !== ck ? ck : mk
+      redirect(FF, LF, yF, EF) {
+        var VF, UF;
+        const ZF = FF.closest(DE),
+          pF = LF.closest(DE);
+        var uF;
+        if (pF && pF !== ZF) return ZF || (this.contentReturn = new WeakRef(FF)), null !== (uF = KE(pF, yF)) && void 0 !== uF ? uF : LF;
+        const HF = ZF && !pF ? cE(ZF, EF) : null;
+        if (null === HF || void 0 === HF || !HF.contains(LF)) return LF;
+        const NF = null === (VF = this.contentReturn) || void 0 === VF ? void 0 : VF.deref();
+        return NF && HF.contains(NF) && yF.includes(NF) ? NF : null !== (UF = this.pickRegionStart(HF, tF(LF, "y", EF), yF)) && void 0 !== UF ? UF : LF
       }
-      findTabContent(kk, mk, Gk) {
-        const Qk = kk.closest(EQ);
-        if (!Qk || !kk.matches(YQ) || Qk.contains(mk)) return null;
-        const hk = KQ(Qk, Gk);
-        return null !== hk && void 0 !== hk && hk.contains(mk) ? hk : null
+      findTabContent(FF, LF, yF) {
+        const EF = FF.closest(DE);
+        if (!EF || !FF.matches(WE) || EF.contains(LF)) return null;
+        const VF = cE(EF, yF);
+        return null !== VF && void 0 !== VF && VF.contains(LF) ? VF : null
       }
-      pickContentStart(kk, mk, Gk) {
-        return this.contentReturn = null, this.pickRegionStart(kk, Tk(kk, "y", Gk), mk)
+      pickContentStart(FF, LF, yF) {
+        return this.contentReturn = null, this.pickRegionStart(FF, tF(FF, "y", yF), LF)
       }
-      backToStrip(kk, mk, Gk) {
-        if (kk.closest(EQ)) return null;
-        const Qk = NG(Gk);
-        for (const ck of Gk.querySelectorAll(EQ)) {
-          var hk;
-          if (Number(ck.dataset.padTabs) <= 1 || ck === Qk) continue;
-          const xk = OQ(ck, mk);
-          if (xk && null !== (hk = KQ(ck, Gk)) && void 0 !== hk && hk.contains(kk)) return this.contentReturn = new WeakRef(kk), xk
+      backToStrip(FF, LF, yF) {
+        if (FF.closest(DE)) return null;
+        const EF = By(yF);
+        for (const UF of yF.querySelectorAll(DE)) {
+          var VF;
+          if (Number(UF.dataset.padTabs) <= 1 || UF === EF) continue;
+          const ZF = KE(UF, LF);
+          if (ZF && null !== (VF = cE(UF, yF)) && void 0 !== VF && VF.contains(FF)) return this.contentReturn = new WeakRef(FF), ZF
         }
         return null
       }
-      pickRegionStart(kk, mk, Gk) {
-        const Qk = wk(mk),
-          hk = kk => {
-            const mk = Gk.filter((mk => kk.contains(mk) && !mk.closest(EQ) && Ek(mk.getBoundingClientRect(), Qk))),
-              hk = wQ(mk.map(DQ));
-            return hk >= 0 ? mk[hk] : null
+      pickRegionStart(FF, LF, yF) {
+        const EF = DF(LF),
+          VF = FF => {
+            const LF = yF.filter((LF => FF.contains(LF) && !LF.closest(DE) && WF(LF.getBoundingClientRect(), EF))),
+              VF = IE(LF.map(PE));
+            return VF >= 0 ? LF[VF] : null
           };
-        for (const ck of (0, sk.g)(kk)) {
-          const kk = hk(ck);
-          if (kk) return kk
+        for (const UF of (0, iF.h)(FF)) {
+          const FF = VF(UF);
+          if (FF) return FF
         }
-        for (const ck of kk.querySelectorAll(EQ)) {
-          const kk = OQ(ck, Gk);
-          if (kk) return kk
+        for (const UF of FF.querySelectorAll(DE)) {
+          const FF = KE(UF, yF);
+          if (FF) return FF
         }
-        return hk(kk)
+        return VF(FF)
       }
     }
-    const tQ = "[data-pad-default-focus], .Dropdown-option.is-selected",
-      BQ = ".Dropdown-root.is-open > .Dropdown-menu",
-      NQ = "[data-pad-no-step-in]",
-      WQ = "[data-pad-tabs]",
-      VQ = "[data-pad-press-area]",
-      zQ = kk => {
-        let mk = kk;
-        for (let Gk = 0; mk && Gk <= 4; Gk++, mk = mk.parentElement) {
-          const Gk = mk.querySelector(".CircleInfo");
-          if (Gk) return mk === kk || mk.querySelectorAll(sk.b).length <= 1 ? Gk : null;
-          if (mk !== kk && mk.querySelectorAll(sk.b).length > 1) return null
+    const hE = "[data-pad-default-focus], .Dropdown-option.is-selected",
+      zE = ".Dropdown-root.is-open > .Dropdown-menu",
+      BE = "[data-pad-no-step-in]",
+      oE = "[data-pad-tabs]",
+      sE = "[data-pad-press-area]",
+      SE = FF => {
+        let LF = FF;
+        for (let yF = 0; LF && yF <= 4; yF++, LF = LF.parentElement) {
+          const yF = LF.querySelector(".CircleInfo");
+          if (yF) return LF === FF || LF.querySelectorAll(iF.c).length <= 1 ? yF : null;
+          if (LF !== FF && LF.querySelectorAll(iF.c).length > 1) return null
         }
         return null
       },
-      AQ = (kk, mk, Gk) => {
-        (0, Vk.o)(kk, mk, Gk);
-        const Qk = null !== kk && void 0 !== kk && kk.isConnected ? zQ(kk) : null,
-          hk = zQ(mk);
-        Qk !== hk && (0, Vk.o)(Qk, hk, hk ? (0, Vk.y)(hk) : Gk, {
-          leaveBelow: kk,
-          enterBelow: mk
+      lE = (FF, LF, yF) => {
+        (0, SF.s)(FF, LF, yF);
+        const EF = null !== FF && void 0 !== FF && FF.isConnected ? SE(FF) : null,
+          VF = SE(LF);
+        EF !== VF && (0, SF.s)(EF, VF, VF ? (0, SF.y)(VF) : yF, {
+          leaveBelow: FF,
+          enterBelow: LF
         })
       },
-      yQ = kk => kk.getBoundingClientRect(),
-      FQ = (kk, mk, Gk) => {
-        const Qk = new Set(Gk);
-        for (let hk = kk; hk; hk = hk === mk ? null : hk.parentElement)
-          if (Qk.has(hk)) return hk;
+      OE = FF => FF.getBoundingClientRect(),
+      jE = (FF, LF, yF) => {
+        const EF = new Set(yF);
+        for (let VF = FF; VF; VF = VF === LF ? null : VF.parentElement)
+          if (EF.has(VF)) return VF;
         return null
       },
-      fQ = (kk, mk) => !kk.root || kk.root === mk || mk.matches(BQ) && kk.root.contains(mk);
-    const rQ = new class {
+      YE = (FF, LF) => !FF.root || FF.root === LF || LF.matches(zE) && FF.root.contains(LF);
+    const xE = new class {
       constructor() {
-        this.focused = null, this.layerKey = null, this.layerRoot = null, this.memory = new dQ, this.tabStripNav = new bQ, this.movedInLayer = !1, this.scrolledInLayer = !1, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1, this.confirmPressedOn = null, this.confirmRepeatKey = null, this.confirmRepeated = !1, this.confirmRepeat = (0, Xk.c)(ek.t), this.dpadRepeats = new Map(ek.z.map((kk => [kk, (0, Xk.c)(ek.C)]))), this.stickRepeat = new ek.c((0, Xk.c)(ek.bb)), this.lastRefocusCheckMs = -1 / 0, this.enteredLayerAtMs = 0, this.lastFocusedCentre = null, this.lastActivatedKey = null, this.lastActivated = null, this.lastActivatedAtMs = -1 / 0, this.pendingFocus = null, this.tabOpenWait = null, this.retryMove = null, this.scrollRemainder = {
+        this.focused = null, this.layerKey = null, this.layerRoot = null, this.memory = new pE, this.tabStripNav = new mE, this.movedInLayer = !1, this.scrolledInLayer = !1, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1, this.confirmPressedOn = null, this.confirmRepeatKey = null, this.confirmRepeated = !1, this.confirmRepeat = (0, GF.c)(JF.w), this.dpadRepeats = new Map(JF.D.map((FF => [FF, (0, GF.c)(JF.G)]))), this.stickRepeat = new JF.d((0, GF.c)(JF.cb)), this.lastRefocusCheckMs = -1 / 0, this.enteredLayerAtMs = 0, this.lastFocusedCentre = null, this.lastActivatedKey = null, this.lastActivated = null, this.lastActivatedAtMs = -1 / 0, this.pendingFocus = null, this.tabOpenWait = null, this.retryMove = null, this.scrollRemainder = {
           x: 0,
           y: 0
         }, this.wasActive = !1, this.layerKind = null, this.pressGuardUntilMs = -1 / 0, this.pressGuardExtends = !1, this.listeners = new Set, this.dropdownLayers = new WeakMap, this.dropdownLayerCounter = 0
       }
       install() {
-        const kk = jk.d.register({
+        const FF = rF.d.register({
             name: "focus",
-            isActive: () => (0, nk.l)() && "focus" === LQ(),
-            onFrame: kk => {
-              this.onFrame(kk)
+            isActive: () => (0, CF.j)() && "focus" === RE(),
+            onFrame: FF => {
+              this.onFrame(FF)
             },
             onDeactivate: () => {
               this.deactivate()
             },
-            wakePressActs: kk => (0, jk.e)(kk) || kk === (0, Zk.h)("menuConfirm") && (0, Vk.D)((0, nk.c)())
+            wakePressActs: FF => (0, rF.f)(FF) || FF === (0, NF.e)("menuConfirm") && (0, SF.E)((0, CF.b)())
           }),
-          mk = (0, ZQ.e)((kk => {
-            const mk = (0, ZQ.l)(kk);
-            null === kk.memoryKey && this.memory.forget(mk), mk === this.layerKey && (this.layerKey = null)
+          LF = (0, uE.j)((FF => {
+            const LF = (0, uE.p)(FF);
+            null === FF.memoryKey && this.memory.forget(LF), LF === this.layerKey && (this.layerKey = null)
           }));
-        let Gk = -1 / 0;
-        const Qk = xk.e.onFrame((kk => {
-            (0, nk.l)() || kk.timestampMs - Gk < 100 || (Gk = kk.timestampMs, (0, ZQ.d)())
+        let yF = -1 / 0;
+        const EF = ZF.e.onFrame((FF => {
+            (0, CF.j)() || FF.timestampMs - yF < 100 || (yF = FF.timestampMs, (0, uE.f)())
           })),
-          hk = kk => {
-            kk.isTrusted && kk.target instanceof Element && xk.e.getActivePad() && this.noteChosenStop(kk.target)
+          VF = FF => {
+            FF.isTrusted && FF.target instanceof Element && ZF.e.getActivePad() && this.noteChosenStop(FF.target)
           };
-        return document.addEventListener("click", hk, !0), () => {
-          kk(), mk(), Qk(), document.removeEventListener("click", hk, !0), this.deactivate()
+        return document.addEventListener("click", VF, !0), () => {
+          FF(), LF(), EF(), document.removeEventListener("click", VF, !0), this.deactivate()
         }
       }
-      noteChosenStop(kk) {
-        var mk, Gk;
-        const Qk = (0, ZQ.d)();
-        if (!Qk || !Qk.root.contains(kk)) return;
-        const hk = null !== (mk = null === (Gk = kk.closest(".Dropdown-root")) || void 0 === Gk ? void 0 : Gk.querySelector(".Dropdown-control")) && void 0 !== mk ? mk : kk,
-          ck = FQ(hk, Qk.root, this.getEnabledCandidates(Qk.root));
-        if (!ck) return;
-        const xk = (0, ZQ.l)(Qk.layer);
-        xk === this.layerKey && Qk.root === this.layerRoot || this.beginLayer(Qk, xk), this.wasActive ? this.setFocus(ck, {
+      noteChosenStop(FF) {
+        var LF, yF;
+        const EF = (0, uE.f)();
+        if (!EF || !EF.root.contains(FF)) return;
+        const VF = null !== (LF = null === (yF = FF.closest(".Dropdown-root")) || void 0 === yF ? void 0 : yF.querySelector(".Dropdown-control")) && void 0 !== LF ? LF : FF,
+          UF = jE(VF, EF.root, this.getEnabledCandidates(EF.root));
+        if (!UF) return;
+        const ZF = (0, uE.p)(EF.layer);
+        ZF === this.layerKey && EF.root === this.layerRoot || this.beginLayer(EF, ZF), this.wasActive ? this.setFocus(UF, {
           scroll: !1,
           byUser: !0
-        }) : (this.pendingFocus = null, this.movedInLayer = !0, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1, this.focused = ck, this.lastFocusedCentre = (0, Vk.y)(ck), this.rememberFocus(ck), this.notify())
+        }) : (this.pendingFocus = null, this.movedInLayer = !0, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1, this.focused = UF, this.lastFocusedCentre = (0, SF.y)(UF), this.rememberFocus(UF), this.notify())
       }
       getFocused() {
         return this.focused
@@ -2450,513 +2354,513 @@ export const modules = {
       isActive() {
         return this.wasActive
       }
-      onChange(kk) {
-        return this.listeners.add(kk), () => {
-          this.listeners.delete(kk)
+      onChange(FF) {
+        return this.listeners.add(FF), () => {
+          this.listeners.delete(FF)
         }
       }
       notify() {
-        for (const kk of this.listeners) kk()
+        for (const FF of this.listeners) FF()
       }
       deactivate() {
-        var kk;
+        var FF;
         if (this.wasActive) {
           this.wasActive = !1, this.layerKind = null, this.confirmPressedOn = null, this.retryMove = null, this.pendingFocus = null;
-          for (const kk of this.dpadRepeats.values()) kk.reset();
-          this.stickRepeat.reset(), null !== (kk = this.focused) && void 0 !== kk && kk.isConnected && AQ(this.focused, null, (0, Vk.y)(this.focused)), this.notify()
+          for (const FF of this.dpadRepeats.values()) FF.reset();
+          this.stickRepeat.reset(), null !== (FF = this.focused) && void 0 !== FF && FF.isConnected && lE(this.focused, null, (0, SF.y)(this.focused)), this.notify()
         }
       }
-      setFocus(kk) {
-        var mk;
+      setFocus(FF) {
+        var LF;
         let {
-          scroll: Gk = !0,
-          byUser: Qk = !1
+          scroll: yF = !0,
+          byUser: EF = !1
         } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (Qk && (this.pendingFocus = null, this.movedInLayer = !0, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1), kk === this.focused) return;
-        const hk = null !== (mk = this.focused) && void 0 !== mk && mk.isConnected ? this.focused : null;
-        if (this.focused = kk, kk) {
-          Gk && (kk.classList.add(IQ), kk.scrollIntoView({
+        if (EF && (this.pendingFocus = null, this.movedInLayer = !0, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1), FF === this.focused) return;
+        const VF = null !== (LF = this.focused) && void 0 !== LF && LF.isConnected ? this.focused : null;
+        if (this.focused = FF, FF) {
+          yF && (FF.classList.add(gE), FF.scrollIntoView({
             block: "nearest",
             inline: "nearest",
             behavior: "instant"
-          })), Qk && ((kk, mk) => {
-            const Gk = mk.closest("[data-pad-friends-column]");
-            Gk && kk && !Gk.contains(kk) && (FG = new WeakRef(kk))
-          })(hk, kk);
-          const mk = (0, Vk.y)(kk);
-          this.lastFocusedCentre = mk, this.movedInLayer && this.rememberFocus(kk), AQ(hk, kk, mk), "false" === kk.getAttribute("aria-pressed") && kk.closest("[data-pad-select-on-focus]") && (0, Vk.e)(kk)
-        } else hk && AQ(hk, null, (0, Vk.y)(hk));
+          })), EF && ((FF, LF) => {
+            const yF = LF.closest("[data-pad-friends-column]");
+            yF && FF && !yF.contains(FF) && (jy = new WeakRef(FF))
+          })(VF, FF);
+          const LF = (0, SF.y)(FF);
+          this.lastFocusedCentre = LF, this.movedInLayer && this.rememberFocus(FF), lE(VF, FF, LF), "false" === FF.getAttribute("aria-pressed") && FF.closest("[data-pad-select-on-focus]") && (0, SF.b)(FF)
+        } else VF && lE(VF, null, (0, SF.y)(VF));
         this.notify()
       }
-      rememberFocus(kk) {
-        const mk = this.layerRoot;
-        this.layerKey && mk && this.memory.remember(this.layerKey, kk, mk, (() => this.getEnabledCandidates(mk)))
+      rememberFocus(FF) {
+        const LF = this.layerRoot;
+        this.layerKey && LF && this.memory.remember(this.layerKey, FF, LF, (() => this.getEnabledCandidates(LF)))
       }
-      noteCursorActivation(kk) {
-        const mk = (0, ZQ.d)();
-        if (!mk || !mk.root.contains(kk)) return;
-        const Gk = this.getEnabledCandidates(mk.root),
-          Qk = new Set(Gk);
-        let hk = kk;
-        for (; hk && !Qk.has(hk);) hk = hk === mk.root ? null : hk.parentElement;
-        if (!(hk instanceof HTMLElement)) return;
-        const ck = (0, ZQ.l)(mk.layer);
-        this.memory.enter(ck), this.memory.remember(ck, hk, mk.root, (() => Gk))
+      noteCursorActivation(FF) {
+        const LF = (0, uE.f)();
+        if (!LF || !LF.root.contains(FF)) return;
+        const yF = this.getEnabledCandidates(LF.root),
+          EF = new Set(yF);
+        let VF = FF;
+        for (; VF && !EF.has(VF);) VF = VF === LF.root ? null : VF.parentElement;
+        if (!(VF instanceof HTMLElement)) return;
+        const UF = (0, uE.p)(LF.layer);
+        this.memory.enter(UF), this.memory.remember(UF, VF, LF.root, (() => yF))
       }
-      notePageEnteredByCursor(kk) {
-        return this.memory.enter(kk)
+      notePageEnteredByCursor(FF) {
+        return this.memory.enter(FF)
       }
-      recallStop(kk, mk) {
-        return this.findRemembered(kk, mk)
+      recallStop(FF, LF) {
+        return this.findRemembered(FF, LF)
       }
-      focusWhenFound(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 500,
-          Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      focusWhenFound(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 500,
+          yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
         this.pendingFocus = {
-          find: kk,
-          untilMs: performance.now() + mk,
-          holdWhile: Gk
+          find: FF,
+          untilMs: performance.now() + LF,
+          holdWhile: yF
         }
       }
-      getEnabledCandidates(kk) {
-        return (0, sk.c)(kk).filter((kk => !(0, sk.t)(kk)))
+      getEnabledCandidates(FF) {
+        return (0, iF.e)(FF).filter((FF => !(0, iF.o)(FF)))
       }
-      onFrame(kk) {
-        var mk;
-        const Gk = (0, ZQ.d)();
-        if (!Gk) return;
-        const Qk = null !== (mk = this.findOpenDropdown(Gk)) && void 0 !== mk ? mk : Gk,
-          hk = performance.now(),
-          ck = (0, ZQ.l)(Qk.layer);
-        if (ck !== this.layerKey || Qk.root !== this.layerRoot) {
-          const mk = this.focused;
-          if (null !== this.layerKey && Qk.root === this.layerRoot && mk && (0, sk.s)(mk, Qk.root)) this.continueLayer(ck, mk), this.wasActive || this.resume(Qk.root, hk);
+      onFrame(FF) {
+        var LF;
+        const yF = (0, uE.f)();
+        if (!yF) return;
+        const EF = null !== (LF = this.findOpenDropdown(yF)) && void 0 !== LF ? LF : yF,
+          VF = performance.now(),
+          UF = (0, uE.p)(EF.layer);
+        if (UF !== this.layerKey || EF.root !== this.layerRoot) {
+          const LF = this.focused;
+          if (null !== this.layerKey && EF.root === this.layerRoot && LF && (0, iF.n)(LF, EF.root)) this.continueLayer(UF, LF), this.wasActive || this.resume(EF.root, VF);
           else {
-            const mk = !this.wasActive && !kk.wokeDevice,
-              xk = "death" === this.layerKind || mk,
-              Hk = this.enterLayer(Qk, ck);
-            "popup" !== Qk.layer.kind || Qk !== Gk || Hk ? "menu" === Qk.layer.kind && xk && "inGame" === Jk.b.get("gameState") && !(0, JG.h)(3e3) && (this.pressGuardExtends = !0, this.pressGuardUntilMs = hk + TQ.c) : (this.pressGuardExtends = mk, this.pressGuardUntilMs = hk + (mk ? TQ.c : xk ? 500 : 250))
+            const LF = !this.wasActive && !FF.wokeDevice,
+              ZF = "death" === this.layerKind || LF,
+              pF = this.enterLayer(EF, UF);
+            "popup" !== EF.layer.kind || EF !== yF || pF ? "menu" === EF.layer.kind && ZF && "inGame" === uF.b.get("gameState") && !(0, Zy.g)(3e3) && (this.pressGuardExtends = !0, this.pressGuardUntilMs = VF + fE.b) : (this.pressGuardExtends = LF, this.pressGuardUntilMs = VF + (LF ? fE.b : ZF ? 500 : 250))
           }
-        } else this.wasActive || this.resume(Qk.root, hk);
-        if (this.layerKind = Qk.layer.kind, this.wasActive || (this.wasActive = !0, this.notify()), kk.wokeDevice && this.focusPointedStop(Qk.root), this.validateFocus(Qk, hk), hk < this.pressGuardUntilMs && this.pressGuardExtends && (kk.wasPressed((0, Zk.h)("menuConfirm")) || kk.wasPressed((0, Zk.h)("menuBack"))) && (this.pressGuardUntilMs = hk + TQ.c), hk >= this.pressGuardUntilMs && this.handleButtons(kk, Qk)) return;
-        const xk = "hybrid" === pQ();
-        if (xk && (kk => {
-            const mk = jQ();
-            return mk !== lQ && (lQ = mk, gQ.lock()), gQ.update(kk, (0, Mk.i)().moveDeadzone)
-          })(kk.leftStick)) return Hk = this.getHandoff(), UQ = MQ(Hk), eQ = jQ(), void jk.d.handOffHeldInput();
-        var Hk;
-        this.handleDirections(kk, Qk, hk, !xk), this.handleScroll(kk, Qk)
+        } else this.wasActive || this.resume(EF.root, VF);
+        if (this.layerKind = EF.layer.kind, this.wasActive || (this.wasActive = !0, this.notify()), FF.wokeDevice && this.focusPointedStop(EF.root), this.validateFocus(EF, VF), VF < this.pressGuardUntilMs && this.pressGuardExtends && (FF.wasPressed((0, NF.e)("menuConfirm")) || FF.wasPressed((0, NF.e)("menuBack"))) && (this.pressGuardUntilMs = VF + fE.b), VF >= this.pressGuardUntilMs && this.handleButtons(FF, EF)) return;
+        const ZF = "hybrid" === bE();
+        if (ZF && (FF => {
+            const LF = HE();
+            return LF !== eE && (eE = LF, GE.lock()), GE.update(FF, (0, AF.h)().moveDeadzone)
+          })(FF.leftStick)) return pF = this.getHandoff(), JE = NE(pF), AE = HE(), void rF.d.handOffHeldInput();
+        var pF;
+        this.handleDirections(FF, EF, VF, !ZF), this.handleScroll(FF, EF)
       }
-      findOpenDropdown(kk) {
-        const mk = kk.root.querySelector(BQ);
-        if (!mk || !(0, sk.o)(mk)) return null;
-        let Gk = this.dropdownLayers.get(mk);
-        return Gk || (this.dropdownLayerCounter++, Gk = {
+      findOpenDropdown(FF) {
+        const LF = FF.root.querySelector(zE);
+        if (!LF || !(0, iF.m)(LF)) return null;
+        let yF = this.dropdownLayers.get(LF);
+        return yF || (this.dropdownLayerCounter++, yF = {
           id: `dropdown-${this.dropdownLayerCounter}`,
-          kind: kk.layer.kind,
-          getRoot: () => mk,
+          kind: FF.layer.kind,
+          getRoot: () => LF,
           close: () => {
-            (0, Vk.k)(mk)
+            (0, SF.k)(LF)
           },
           memoryKey: null
-        }, this.dropdownLayers.set(mk, Gk)), {
-          layer: Gk,
-          root: mk,
-          order: kk.order
+        }, this.dropdownLayers.set(LF, yF)), {
+          layer: yF,
+          root: LF,
+          order: FF.order
         }
       }
-      focusPointedStop(kk) {
-        const mk = (0, nk.c)(),
-          Gk = mk ? document.elementFromPoint(mk.x, mk.y) : null;
-        if (!Gk || !kk.contains(Gk)) return;
-        const Qk = FQ(Gk, kk, this.getEnabledCandidates(kk));
-        Qk && this.setFocus(Qk, {
+      focusPointedStop(FF) {
+        const LF = (0, CF.b)(),
+          yF = LF ? document.elementFromPoint(LF.x, LF.y) : null;
+        if (!yF || !FF.contains(yF)) return;
+        const EF = jE(yF, FF, this.getEnabledCandidates(FF));
+        EF && this.setFocus(EF, {
           scroll: !1,
           byUser: !0
         })
       }
-      enterLayer(kk, mk) {
-        const Gk = this.beginLayer(kk, mk),
-          Qk = CQ();
-        return Qk && fQ(Qk, kk.root) ? (this.takeOver(kk.root, Qk, this.enteredLayerAtMs), Gk) : (this.restoreLayerFocus(kk.root, Gk), Gk)
+      enterLayer(FF, LF) {
+        const yF = this.beginLayer(FF, LF),
+          EF = QE();
+        return EF && YE(EF, FF.root) ? (this.takeOver(FF.root, EF, this.enteredLayerAtMs), yF) : (this.restoreLayerFocus(FF.root, yF), yF)
       }
-      beginLayer(kk, mk) {
-        return this.layerKey = mk, this.layerRoot = kk.root, this.lastActivatedKey = null, this.movedInLayer = !1, this.scrolledInLayer = !1, this.restoreOnFocusLoss = !1, this.retryMove = null, this.pendingFocus = null, this.confirmPressedOn = null, this.lastRefocusCheckMs = -1 / 0, this.pressGuardUntilMs = -1 / 0, this.pressGuardExtends = !1, this.enteredLayerAtMs = performance.now(), this.lastFocusedCentre = null, this.memory.enter(mk)
+      beginLayer(FF, LF) {
+        return this.layerKey = LF, this.layerRoot = FF.root, this.lastActivatedKey = null, this.movedInLayer = !1, this.scrolledInLayer = !1, this.restoreOnFocusLoss = !1, this.retryMove = null, this.pendingFocus = null, this.confirmPressedOn = null, this.lastRefocusCheckMs = -1 / 0, this.pressGuardUntilMs = -1 / 0, this.pressGuardExtends = !1, this.enteredLayerAtMs = performance.now(), this.lastFocusedCentre = null, this.memory.enter(LF)
       }
-      restoreLayerFocus(kk, mk) {
-        const Gk = mk && this.layerKey ? this.findRemembered(kk, this.layerKey) : null;
-        this.restoredFromMemory = null !== Gk, this.setFocus(null !== Gk && void 0 !== Gk ? Gk : this.pickInitial(kk, {
+      restoreLayerFocus(FF, LF) {
+        const yF = LF && this.layerKey ? this.findRemembered(FF, this.layerKey) : null;
+        this.restoredFromMemory = null !== yF, this.setFocus(null !== yF && void 0 !== yF ? yF : this.pickInitial(FF, {
           waitForContent: !0
         }))
       }
-      continueLayer(kk, mk) {
-        this.layerKey = kk;
-        const Gk = this.memory.enter(kk);
-        this.restoreOnFocusLoss = Gk, this.movedInLayer && !Gk && this.rememberFocus(mk)
+      continueLayer(FF, LF) {
+        this.layerKey = FF;
+        const yF = this.memory.enter(FF);
+        this.restoreOnFocusLoss = yF, this.movedInLayer && !yF && this.rememberFocus(LF)
       }
-      resume(kk, mk) {
-        var Gk;
-        const Qk = CQ();
-        Qk && fQ(Qk, kk) ? this.takeOver(kk, Qk, mk) : null !== (Gk = this.focused) && void 0 !== Gk && Gk.isConnected && AQ(null, this.focused, (0, Vk.y)(this.focused))
+      resume(FF, LF) {
+        var yF;
+        const EF = QE();
+        EF && YE(EF, FF) ? this.takeOver(FF, EF, LF) : null !== (yF = this.focused) && void 0 !== yF && yF.isConnected && lE(null, this.focused, (0, SF.y)(this.focused))
       }
-      pickPreferred(kk) {
-        var mk;
-        return null !== (mk = this.layerKey ? this.findRemembered(kk, this.layerKey) : null) && void 0 !== mk ? mk : this.pickInitial(kk, {
+      pickPreferred(FF) {
+        var LF;
+        return null !== (LF = this.layerKey ? this.findRemembered(FF, this.layerKey) : null) && void 0 !== LF ? LF : this.pickInitial(FF, {
           waitForContent: !0
         })
       }
-      findRemembered(kk, mk) {
-        return this.memory.has(mk) ? this.memory.recall(mk, this.getEnabledCandidates(kk)) : null
+      findRemembered(FF, LF) {
+        return this.memory.has(LF) ? this.memory.recall(LF, this.getEnabledCandidates(FF)) : null
       }
       getHandoff() {
-        var kk, mk, Gk;
-        const Qk = null !== (kk = this.focused) && void 0 !== kk && kk.isConnected ? this.focused : null,
-          hk = null !== (mk = this.layerRoot) && void 0 !== mk && mk.isConnected ? this.layerRoot : null;
+        var FF, LF, yF;
+        const EF = null !== (FF = this.focused) && void 0 !== FF && FF.isConnected ? this.focused : null,
+          VF = null !== (LF = this.layerRoot) && void 0 !== LF && LF.isConnected ? this.layerRoot : null;
         return {
-          point: Qk ? (0, Vk.y)(Qk) : null !== (Gk = this.lastFocusedCentre) && void 0 !== Gk ? Gk : this.getLayerStartPoint(hk),
-          element: Qk,
+          point: EF ? (0, SF.y)(EF) : null !== (yF = this.lastFocusedCentre) && void 0 !== yF ? yF : this.getLayerStartPoint(VF),
+          element: EF,
           direction: null
         }
       }
-      getLayerStartPoint(kk) {
-        if (!kk) return {
+      getLayerStartPoint(FF) {
+        if (!FF) return {
           x: window.innerWidth / 2,
           y: window.innerHeight / 2
         };
-        const mk = this.pickInitial(kk, {
+        const LF = this.pickInitial(FF, {
           includeDisabled: !0
         });
-        return (0, Vk.y)(null !== mk && void 0 !== mk ? mk : kk)
+        return (0, SF.y)(null !== LF && void 0 !== LF ? LF : FF)
       }
-      takeOver(kk, mk, Gk) {
+      takeOver(FF, LF, yF) {
         const {
-          element: Qk,
-          direction: hk,
-          point: ck
-        } = mk, xk = Qk instanceof HTMLElement && (0, sk.s)(Qk, kk) ? Qk : null;
-        if (!hk) {
-          const mk = this.focused;
-          return xk ? this.setFocus(xk, {
+          element: EF,
+          direction: VF,
+          point: UF
+        } = LF, ZF = EF instanceof HTMLElement && (0, iF.n)(EF, FF) ? EF : null;
+        if (!VF) {
+          const LF = this.focused;
+          return ZF ? this.setFocus(ZF, {
             scroll: !1,
             byUser: !0
-          }) : this.focusNearest(kk, ck), void(this.focused && this.focused === mk && this.focused.isConnected && AQ(null, this.focused, (0, Vk.y)(this.focused)))
+          }) : this.focusNearest(FF, UF), void(this.focused && this.focused === LF && this.focused.isConnected && lE(null, this.focused, (0, SF.y)(this.focused)))
         }
-        if (this.dpadRepeats.get(hk).update(!0, Gk), xk) return this.setFocus(xk, {
+        if (this.dpadRepeats.get(VF).update(!0, yF), ZF) return this.setFocus(ZF, {
           scroll: !1,
           byUser: !0
-        }), void this.move(kk, hk, Gk, !0);
-        const Hk = this.getEnabledCandidates(kk),
-          Jk = Hk.map(yQ),
-          dk = iG(new DOMRect(ck.x, ck.y, 0, 0), Jk, hk),
-          Zk = dk >= 0 ? dk : uG(ck, Jk);
-        this.setFocus(Zk >= 0 ? Hk[Zk] : this.pickInitial(kk), {
+        }), void this.move(FF, VF, yF, !0);
+        const pF = this.getEnabledCandidates(FF),
+          uF = pF.map(OE),
+          HF = qy(new DOMRect(UF.x, UF.y, 0, 0), uF, VF),
+          NF = HF >= 0 ? HF : ky(UF, uF);
+        this.setFocus(NF >= 0 ? pF[NF] : this.pickInitial(FF), {
           byUser: !0
         })
       }
-      focusNearest(kk, mk) {
-        const Gk = this.getEnabledCandidates(kk),
-          Qk = uG(mk, Gk.map(yQ));
-        this.setFocus(Qk >= 0 ? Gk[Qk] : this.pickInitial(kk), {
+      focusNearest(FF, LF) {
+        const yF = this.getEnabledCandidates(FF),
+          EF = ky(LF, yF.map(OE));
+        this.setFocus(EF >= 0 ? yF[EF] : this.pickInitial(FF), {
           byUser: !0
         })
       }
-      pickDefault(kk) {
+      pickDefault(FF) {
         let {
-          includeDisabled: mk = !1,
-          exclude: Gk = null
+          includeDisabled: LF = !1,
+          exclude: yF = null
         } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const Qk = [...kk.querySelectorAll(tQ)].filter((Qk => (null === Gk || void 0 === Gk || !Gk.has(Qk)) && (mk ? (0, sk.x)(Qk, kk) : (0, sk.s)(Qk, kk)))),
-          hk = wQ(Qk.map(DQ));
-        return hk >= 0 ? Qk[hk] : null
+        const EF = [...FF.querySelectorAll(hE)].filter((EF => (null === yF || void 0 === yF || !yF.has(EF)) && (LF ? (0, iF.r)(EF, FF) : (0, iF.n)(EF, FF)))),
+          VF = IE(EF.map(PE));
+        return VF >= 0 ? EF[VF] : null
       }
-      pickNewAreaStart(kk, mk) {
-        const Gk = [...kk.querySelectorAll(VQ)].filter(sk.o);
-        for (const Qk of [...(0, sk.g)(kk), ...Gk]) {
-          if (mk.has(Qk)) continue;
-          const kk = this.getEnabledCandidates(Qk),
-            Gk = wQ(kk.map(DQ));
-          if (Gk >= 0) return kk[Gk]
+      pickNewAreaStart(FF, LF) {
+        const yF = [...FF.querySelectorAll(sE)].filter(iF.m);
+        for (const EF of [...(0, iF.h)(FF), ...yF]) {
+          if (LF.has(EF)) continue;
+          const FF = this.getEnabledCandidates(EF),
+            yF = IE(FF.map(PE));
+          if (yF >= 0) return FF[yF]
         }
         return null
       }
-      pickInitial(kk) {
+      pickInitial(FF) {
         let {
-          includeDisabled: mk = !1,
-          waitForContent: Gk = !1,
-          enteredAtMs: Qk = this.enteredLayerAtMs
+          includeDisabled: LF = !1,
+          waitForContent: yF = !1,
+          enteredAtMs: EF = this.enteredLayerAtMs
         } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const hk = this.pickDefault(kk, {
-          includeDisabled: mk
+        const VF = this.pickDefault(FF, {
+          includeDisabled: LF
         });
-        if (hk) return hk;
-        const ck = kk => mk ? (0, sk.c)(kk) : this.getEnabledCandidates(kk);
-        let xk = [];
-        for (const Mk of (0, sk.g)(kk))
-          if (xk = ck(Mk), xk.length > 0) break;
-        if (0 === xk.length) {
-          if (Gk && performance.now() - Qk < 1e4 && (0, sk.l)(kk)) return null;
-          xk = ck(kk)
+        if (VF) return VF;
+        const UF = FF => LF ? (0, iF.e)(FF) : this.getEnabledCandidates(FF);
+        let ZF = [];
+        for (const AF of (0, iF.h)(FF))
+          if (ZF = UF(AF), ZF.length > 0) break;
+        if (0 === ZF.length) {
+          if (yF && performance.now() - EF < 1e4 && (0, iF.l)(FF)) return null;
+          ZF = UF(FF)
         }
-        const Hk = xk.map(yQ),
-          Jk = wk(null),
-          dk = xk.filter(((kk, mk) => Ek(Hk[mk], Jk))),
-          Zk = dk.length > 0 ? dk : xk,
-          jk = wQ(Zk.map(DQ));
-        return jk >= 0 ? Zk[jk] : null
+        const pF = ZF.map(OE),
+          uF = DF(null),
+          HF = ZF.filter(((FF, LF) => WF(pF[LF], uF))),
+          NF = HF.length > 0 ? HF : ZF,
+          rF = IE(NF.map(PE));
+        return rF >= 0 ? NF[rF] : null
       }
-      validateFocus(kk, mk) {
+      validateFocus(FF, LF) {
         if (this.pendingFocus) {
-          var Gk, Qk;
-          const hk = this.pendingFocus.find();
-          if (hk && (0, sk.s)(hk, kk.root)) return this.pendingFocus = null, void this.setFocus(hk, {
+          var yF, EF;
+          const VF = this.pendingFocus.find();
+          if (VF && (0, iF.n)(VF, FF.root)) return this.pendingFocus = null, void this.setFocus(VF, {
             byUser: !0
           });
-          mk > this.pendingFocus.untilMs && (null === (Gk = (Qk = this.pendingFocus).holdWhile) || void 0 === Gk || !Gk.call(Qk)) && (this.pendingFocus = null)
+          LF > this.pendingFocus.untilMs && (null === (yF = (EF = this.pendingFocus).holdWhile) || void 0 === yF || !yF.call(EF)) && (this.pendingFocus = null)
         }
-        const hk = this.focused,
-          ck = !!hk && (0, sk.s)(hk, kk.root);
-        if (!(!ck && hk && hk === this.lastActivated && mk - this.lastActivatedAtMs < 5e3 && kk.root.contains(hk) && (0, sk.o)(hk) && (0, sk.t)(hk))) {
-          if (!ck && this.restoreOnFocusLoss && this.layerKey) return this.restoreOnFocusLoss = !1, this.movedInLayer = !1, this.scrolledInLayer = !1, this.enteredLayerAtMs = mk, void this.restoreLayerFocus(kk.root, !0);
-          if ((!ck || !this.movedInLayer && !this.scrolledInLayer) && !(mk - this.lastRefocusCheckMs < (ck ? 200 : 50)))
-            if (this.lastRefocusCheckMs = mk, ck) {
-              const Gk = mk - this.enteredLayerAtMs < 15e3 ? this.pickPreferred(kk.root) : null,
-                Qk = null !== Gk && void 0 !== Gk ? Gk : this.restoredFromMemory ? null : this.pickDefault(kk.root);
-              Qk && Qk !== hk && this.setFocus(Qk)
+        const VF = this.focused,
+          UF = !!VF && (0, iF.n)(VF, FF.root);
+        if (!(!UF && VF && VF === this.lastActivated && LF - this.lastActivatedAtMs < 5e3 && FF.root.contains(VF) && (0, iF.m)(VF) && (0, iF.o)(VF))) {
+          if (!UF && this.restoreOnFocusLoss && this.layerKey) return this.restoreOnFocusLoss = !1, this.movedInLayer = !1, this.scrolledInLayer = !1, this.enteredLayerAtMs = LF, void this.restoreLayerFocus(FF.root, !0);
+          if ((!UF || !this.movedInLayer && !this.scrolledInLayer) && !(LF - this.lastRefocusCheckMs < (UF ? 200 : 50)))
+            if (this.lastRefocusCheckMs = LF, UF) {
+              const yF = LF - this.enteredLayerAtMs < 15e3 ? this.pickPreferred(FF.root) : null,
+                EF = null !== yF && void 0 !== yF ? yF : this.restoredFromMemory ? null : this.pickDefault(FF.root);
+              EF && EF !== VF && this.setFocus(EF)
             } else {
               if (this.lastFocusedCentre && this.movedInLayer) {
-                const mk = this.pendingFocus;
-                return this.focusNearest(kk.root, this.lastFocusedCentre), void(this.pendingFocus = mk)
+                const LF = this.pendingFocus;
+                return this.focusNearest(FF.root, this.lastFocusedCentre), void(this.pendingFocus = LF)
               }
-              this.setFocus(this.pickPreferred(kk.root))
+              this.setFocus(this.pickPreferred(FF.root))
             }
         }
       }
-      handleButtons(kk, mk) {
-        if (kk.wasPressed((0, Zk.h)("menuToggleCursor"))) return qQ(this.getHandoff()), !0;
-        if (kk.wasPressed((0, Zk.h)("menuBack"))) {
-          const kk = (0, Vk.k)(mk.root);
-          return kk ? this.setFocus(kk, {
+      handleButtons(FF, LF) {
+        if (FF.wasPressed((0, NF.e)("menuToggleCursor"))) return vE(this.getHandoff()), !0;
+        if (FF.wasPressed((0, NF.e)("menuBack"))) {
+          const FF = (0, SF.k)(LF.root);
+          return FF ? this.setFocus(FF, {
             byUser: !0
-          }) : fG(this, mk.root) || ((0, Vk.f)(mk.root) ? this.returnToOpener(mk.root) : this.backToStrip(mk.root) || (0, ZQ.c)()), !0
+          }) : Yy(this, LF.root) || ((0, SF.f)(LF.root) ? this.returnToOpener(LF.root) : this.backToStrip(LF.root) || (0, uE.c)()), !0
         }
-        const Gk = (0, Zk.h)("menuConfirm");
-        var Qk, hk, ck;
-        kk.wasPressed(Gk) && (this.confirmPressedOn = null !== (Qk = this.focused) && void 0 !== Qk && Qk.closest("[data-pad-arming]") ? null : this.focused, this.confirmRepeatKey = null !== (hk = null === (ck = this.focused) || void 0 === ck ? void 0 : ck.getAttribute("data-pad-repeat")) && void 0 !== hk ? hk : null, this.confirmRepeated = kk.wokeDevice, this.confirmRepeat.reset(), this.confirmRepeat.update(!0, performance.now()));
-        if (kk.wasReleased(Gk)) {
-          const kk = this.confirmPressedOn;
-          if (this.confirmPressedOn = null, kk && !this.confirmRepeated && kk === this.focused && kk.isConnected && !(0, sk.t)(kk)) {
-            const Gk = kk.matches("[data-pad-tab]") ? kk.closest(WQ) : null;
-            Gk ? this.enterTab(kk, Gk, mk.root, performance.now()) : this.activate(kk)
+        const yF = (0, NF.e)("menuConfirm");
+        var EF, VF, UF;
+        FF.wasPressed(yF) && (this.confirmPressedOn = null !== (EF = this.focused) && void 0 !== EF && EF.closest("[data-pad-arming]") ? null : this.focused, this.confirmRepeatKey = null !== (VF = null === (UF = this.focused) || void 0 === UF ? void 0 : UF.getAttribute("data-pad-repeat")) && void 0 !== VF ? VF : null, this.confirmRepeated = FF.wokeDevice, this.confirmRepeat.reset(), this.confirmRepeat.update(!0, performance.now()));
+        if (FF.wasReleased(yF)) {
+          const FF = this.confirmPressedOn;
+          if (this.confirmPressedOn = null, FF && !this.confirmRepeated && FF === this.focused && FF.isConnected && !(0, iF.o)(FF)) {
+            const yF = FF.matches("[data-pad-tab]") ? FF.closest(oE) : null;
+            yF ? this.enterTab(FF, yF, LF.root, performance.now()) : this.activate(FF)
           }
           return !0
         }
-        return this.repeatConfirm(kk, Gk), HQ(this, kk, mk)
+        return this.repeatConfirm(FF, yF), UE(this, FF, LF)
       }
-      repeatConfirm(kk, mk) {
-        const Gk = this.confirmPressedOn;
-        Gk && null !== this.confirmRepeatKey && kk.isHeld(mk) && (Gk === this.focused && Gk.isConnected && !(0, sk.t)(Gk) && Gk.getAttribute("data-pad-repeat") === this.confirmRepeatKey ? Gk.hasAttribute("data-pad-repeat-wait") || this.confirmRepeat.update(!0, performance.now()) && (this.confirmRepeated = !0, this.activate(Gk)) : this.confirmRepeatKey = null)
+      repeatConfirm(FF, LF) {
+        const yF = this.confirmPressedOn;
+        yF && null !== this.confirmRepeatKey && FF.isHeld(LF) && (yF === this.focused && yF.isConnected && !(0, iF.o)(yF) && yF.getAttribute("data-pad-repeat") === this.confirmRepeatKey ? yF.hasAttribute("data-pad-repeat-wait") || this.confirmRepeat.update(!0, performance.now()) && (this.confirmRepeated = !0, this.activate(yF)) : this.confirmRepeatKey = null)
       }
-      backToStrip(kk) {
-        const mk = this.focused;
-        if (!(0, Mk.i)().menuBackToCategories) return !1;
-        const Gk = null !== mk && void 0 !== mk && mk.isConnected ? this.tabStripNav.backToStrip(mk, this.getEnabledCandidates(kk), kk) : null;
-        return Gk && this.setFocus(Gk, {
+      backToStrip(FF) {
+        const LF = this.focused;
+        if (!(0, AF.h)().menuBackToCategories) return !1;
+        const yF = null !== LF && void 0 !== LF && LF.isConnected ? this.tabStripNav.backToStrip(LF, this.getEnabledCandidates(FF), FF) : null;
+        return yF && this.setFocus(yF, {
           byUser: !0
-        }), null !== Gk
+        }), null !== yF
       }
-      returnToOpener(kk) {
-        const mk = this.lastActivatedKey;
-        mk && (this.lastActivatedKey = null, this.focusWhenFound((() => {
-          var Gk;
-          return null !== (Gk = this.getEnabledCandidates(kk).find((kk => (0, Vk.z)(kk) === mk))) && void 0 !== Gk ? Gk : null
+      returnToOpener(FF) {
+        const LF = this.lastActivatedKey;
+        LF && (this.lastActivatedKey = null, this.focusWhenFound((() => {
+          var yF;
+          return null !== (yF = this.getEnabledCandidates(FF).find((FF => (0, SF.z)(FF) === LF))) && void 0 !== yF ? yF : null
         })))
       }
-      activate(kk) {
-        var mk;
-        if ((0, vQ.b)(kk) || (0, Vk.C)(kk)) return;
-        this.lastActivatedKey = null !== (mk = (0, Vk.z)(kk)) && void 0 !== mk ? mk : this.lastActivatedKey, this.lastActivated = kk, this.lastActivatedAtMs = performance.now(), this.rememberFocus(kk);
-        const Gk = this.layerRoot;
-        if (Gk) {
-          const mk = new Set(Gk.querySelectorAll(tQ)),
-            Qk = new Set(Gk.querySelectorAll(`[data-pad-initial-area], ${VQ}`)),
-            hk = this.lastActivatedAtMs;
+      activate(FF) {
+        var LF;
+        if ((0, tE.d)(FF) || (0, SF.C)(FF)) return;
+        this.lastActivatedKey = null !== (LF = (0, SF.z)(FF)) && void 0 !== LF ? LF : this.lastActivatedKey, this.lastActivated = FF, this.lastActivatedAtMs = performance.now(), this.rememberFocus(FF);
+        const yF = this.layerRoot;
+        if (yF) {
+          const LF = new Set(yF.querySelectorAll(hE)),
+            EF = new Set(yF.querySelectorAll(`[data-pad-initial-area], ${sE}`)),
+            VF = this.lastActivatedAtMs;
           this.focusWhenFound((() => {
-            var hk;
-            return (0, sk.s)(kk, Gk) ? null : null !== (hk = this.pickDefault(Gk, {
-              exclude: mk
-            })) && void 0 !== hk ? hk : this.pickNewAreaStart(Gk, Qk)
-          }), 5e3, (() => kk.isConnected && (0, sk.t)(kk) && performance.now() - hk < 6e4))
-        }(0, Vk.e)(kk), (0, Vk.i)(kk)
+            var VF;
+            return (0, iF.n)(FF, yF) ? null : null !== (VF = this.pickDefault(yF, {
+              exclude: LF
+            })) && void 0 !== VF ? VF : this.pickNewAreaStart(yF, EF)
+          }), 5e3, (() => FF.isConnected && (0, iF.o)(FF) && performance.now() - VF < 6e4))
+        }(0, SF.b)(FF), (0, SF.h)(FF)
       }
-      handleDirections(kk, mk, Gk, Qk) {
-        const hk = OG(mk.layer.kind) ? (0, Zk.h)("chat") : null;
-        for (const Hk of ek.z) {
-          this.dpadRepeats.get(Hk).update(kk.isHeld(Hk), Gk) && (Hk !== hk || kk.wasPressed(Hk)) && this.move(mk.root, Hk, Gk, !0)
+      handleDirections(FF, LF, yF, EF) {
+        const VF = Ky(LF.layer.kind) ? (0, NF.e)("chat") : null;
+        for (const pF of JF.D) {
+          this.dpadRepeats.get(pF).update(FF.isHeld(pF), yF) && (pF !== VF || FF.wasPressed(pF)) && this.move(LF.root, pF, yF, !0)
         }
-        const ck = Qk ? (0, ek.m)(kk.leftStick, (0, Mk.i)().moveDeadzone) : {
+        const UF = EF ? (0, JF.l)(FF.leftStick, (0, AF.h)().moveDeadzone) : {
             x: 0,
             y: 0
           },
-          xk = this.stickRepeat.update((0, ek.fb)(ck), Gk);
-        if (xk && this.move(mk.root, xk, Gk, !0), this.retryMove && Gk >= this.retryMove.atMs) {
+          ZF = this.stickRepeat.update((0, JF.fb)(UF), yF);
+        if (ZF && this.move(LF.root, ZF, yF, !0), this.retryMove && yF >= this.retryMove.atMs) {
           const {
-            direction: kk
+            direction: FF
           } = this.retryMove;
-          this.retryMove = null, this.move(mk.root, kk, Gk, !1)
+          this.retryMove = null, this.move(LF.root, FF, yF, !1)
         }
       }
-      move(kk, mk, Gk, Qk) {
-        var hk;
-        let ck = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (this.pendingFocus && this.pendingFocus === (null === (hk = this.tabOpenWait) || void 0 === hk ? void 0 : hk.wait) && mk === this.tabOpenWait.direction) return;
+      move(FF, LF, yF, EF) {
+        var VF;
+        let UF = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if (this.pendingFocus && this.pendingFocus === (null === (VF = this.tabOpenWait) || void 0 === VF ? void 0 : VF.wait) && LF === this.tabOpenWait.direction) return;
         this.pendingFocus = null;
-        const xk = this.focused;
-        if (!xk || !xk.isConnected) {
-          const mk = this.pickInitial(kk);
-          return void(mk && this.setFocus(mk, {
+        const ZF = this.focused;
+        if (!ZF || !ZF.isConnected) {
+          const LF = this.pickInitial(FF);
+          return void(LF && this.setFocus(LF, {
             byUser: !0
           }))
         }
-        const Hk = "Left" === mk || "Right" === mk,
-          Jk = Hk ? (0, vQ.b)(xk) : null;
-        if (Jk) return void Jk.adjust("Left" === mk ? -1 : 1);
-        const dk = kk => null !== kk.closest("[data-pad-friends-column]"),
-          Zk = dk(xk),
-          jk = yQ(xk),
-          Mk = Hk || xk.closest(WQ) ? null : (kk => {
-            const mk = new Map;
-            return Gk => {
-              const Qk = Gk.closest(WQ);
-              if (!Qk) return !1;
-              let hk = mk.get(Qk);
-              if (void 0 === hk) {
-                const Gk = yQ(Qk);
-                hk = LG(kk, Gk) && (Gk.right <= kk.left || Gk.left >= kk.right), mk.set(Qk, hk)
+        const pF = "Left" === LF || "Right" === LF,
+          uF = pF ? (0, tE.d)(ZF) : null;
+        if (uF) return void uF.adjust("Left" === LF ? -1 : 1);
+        const HF = FF => null !== FF.closest("[data-pad-friends-column]"),
+          NF = HF(ZF),
+          rF = OE(ZF),
+          AF = pF || ZF.closest(oE) ? null : (FF => {
+            const LF = new Map;
+            return yF => {
+              const EF = yF.closest(oE);
+              if (!EF) return !1;
+              let VF = LF.get(EF);
+              if (void 0 === VF) {
+                const yF = OE(EF);
+                VF = Ry(FF, yF) && (yF.right <= FF.left || yF.left >= FF.right), LF.set(EF, VF)
               }
-              return hk
+              return VF
             }
-          })(jk),
-          nk = null !== xk.closest(NQ),
-          ek = this.getEnabledCandidates(kk).filter((kk => kk !== xk && (Hk || dk(kk) === Zk) && !(null !== Mk && void 0 !== Mk && Mk(kk)) && (nk || !kk.closest(NQ)))),
-          Xk = ek.map(yQ),
-          Uk = Tk(xk, "y", kk),
-          gk = wk(Uk);
-        if (!ck && !Ek(jk, gk)) {
-          const kk = ek.filter(((kk, mk) => Ek(Xk[mk], gk)));
-          if (kk.length > 0) {
-            const mk = {
-              x: gk.left + gk.width / 2,
-              y: gk.top + gk.height / 2
+          })(rF),
+          CF = null !== ZF.closest(BE),
+          JF = this.getEnabledCandidates(FF).filter((FF => FF !== ZF && (pF || HF(FF) === NF) && !(null !== AF && void 0 !== AF && AF(FF)) && (CF || !FF.closest(BE)))),
+          GF = JF.map(OE),
+          eF = tF(ZF, "y", FF),
+          bF = DF(eF);
+        if (!UF && !WF(rF, bF)) {
+          const FF = JF.filter(((FF, LF) => WF(GF[LF], bF)));
+          if (FF.length > 0) {
+            const LF = {
+              x: bF.left + bF.width / 2,
+              y: bF.top + bF.height / 2
             };
-            return void this.setFocus(kk[uG(mk, kk.map(yQ))], {
+            return void this.setFocus(FF[ky(LF, FF.map(OE))], {
               byUser: !0
             })
           }
         }
-        const lk = Hk ? ((kk, mk, Gk) => {
-            const Qk = yQ(kk),
-              hk = kk.closest(WQ),
-              ck = hk ? yQ(hk) : null;
-            return mk.map(((mk, xk) => {
-              const Hk = Gk[xk];
-              if (Hk.bottom > Qk.top && Hk.top < Qk.bottom) return !0;
-              const Jk = mk.closest(WQ);
-              if (hk && ck) return Jk !== hk && (null !== Jk || Hk.bottom <= ck.top || Hk.top >= ck.bottom);
-              if (Jk) return !LG(Qk, yQ(Jk));
-              let dk = kk;
-              for (let Gk = kk.parentElement; Gk && !Gk.contains(mk); Gk = Gk.parentElement) dk = Gk;
-              const Zk = yQ(dk);
-              return Hk.right > Zk.left && Hk.left < Zk.right
+        const vF = pF ? ((FF, LF, yF) => {
+            const EF = OE(FF),
+              VF = FF.closest(oE),
+              UF = VF ? OE(VF) : null;
+            return LF.map(((LF, ZF) => {
+              const pF = yF[ZF];
+              if (pF.bottom > EF.top && pF.top < EF.bottom) return !0;
+              const uF = LF.closest(oE);
+              if (VF && UF) return uF !== VF && (null !== uF || pF.bottom <= UF.top || pF.top >= UF.bottom);
+              if (uF) return !Ry(EF, OE(uF));
+              let HF = FF;
+              for (let yF = FF.parentElement; yF && !yF.contains(LF); yF = yF.parentElement) HF = yF;
+              const NF = OE(HF);
+              return pF.right > NF.left && pF.left < NF.right
             }))
-          })(xk, ek, Xk) : void 0,
-          pk = Hk && !xk.closest(WQ) ? (kk => kk.map((kk => !kk.closest(uQ))))(ek) : void 0,
-          qk = ((kk, mk) => {
-            const Gk = [];
-            for (let hk = kk; hk; hk = hk.parentElement) Gk.push(hk);
-            const Qk = new Map;
-            return Gk.forEach(((kk, mk) => {
-              Qk.set(kk, Gk.length - 1 - mk)
-            })), mk.map((kk => {
-              for (let mk = kk; mk; mk = mk.parentElement) {
-                const kk = Qk.get(mk);
-                if (void 0 !== kk) return kk
+          })(ZF, JF, GF) : void 0,
+          QF = pF && !ZF.closest(oE) ? (FF => FF.map((FF => !FF.closest(kE))))(JF) : void 0,
+          MF = ((FF, LF) => {
+            const yF = [];
+            for (let VF = FF; VF; VF = VF.parentElement) yF.push(VF);
+            const EF = new Map;
+            return yF.forEach(((FF, LF) => {
+              EF.set(FF, yF.length - 1 - LF)
+            })), LF.map((FF => {
+              for (let LF = FF; LF; LF = LF.parentElement) {
+                const FF = EF.get(LF);
+                if (void 0 !== FF) return FF
               }
               return -1
             }))
-          })(xk, ek),
-          Ck = Hk ? "x" : "y",
-          Rk = Tk(xk, Ck, kk);
-        let Pk = iG(jk, Xk, mk, qk, lk, pk);
-        if (Pk >= 0 && Rk && !Rk.contains(ek[Pk])) {
-          const kk = ek.flatMap(((kk, mk) => Rk.contains(kk) ? [mk] : [])),
-            Gk = mk => mk && kk.map((kk => mk[kk])),
-            Qk = iG(jk, kk.map((kk => Xk[kk])), mk, kk.map((kk => qk[kk])), Gk(lk), Gk(pk));
-          Pk = Qk >= 0 ? kk[Qk] : Pk
+          })(ZF, JF),
+          wF = pF ? "x" : "y",
+          aF = tF(ZF, wF, FF);
+        let RF = qy(rF, GF, LF, MF, vF, QF);
+        if (RF >= 0 && aF && !aF.contains(JF[RF])) {
+          const FF = JF.flatMap(((FF, LF) => aF.contains(FF) ? [LF] : [])),
+            yF = LF => LF && FF.map((FF => LF[FF])),
+            EF = qy(rF, FF.map((FF => GF[FF])), LF, FF.map((FF => MF[FF])), yF(vF), yF(QF));
+          RF = EF >= 0 ? FF[EF] : RF
         }
-        if (Pk >= 0) return void this.moveTo(xk, ek[Pk], ek, kk, mk, ck);
-        if (!Qk) return;
-        const Lk = "Right" === mk || "Down" === mk ? 1 : -1;
-        if (Rk && Dk(Rk, Ck, Lk)) {
-          const kk = "y" === Ck ? Rk.clientHeight : Rk.clientWidth;
-          ak(Rk, Ck, Lk * kk * .5), this.retryMove = {
-            direction: mk,
-            atMs: Gk + 80
+        if (RF >= 0) return void this.moveTo(ZF, JF[RF], JF, FF, LF, UF);
+        if (!EF) return;
+        const qF = "Right" === LF || "Down" === LF ? 1 : -1;
+        if (aF && nF(aF, wF, qF)) {
+          const FF = "y" === wF ? aF.clientHeight : aF.clientWidth;
+          IF(aF, wF, qF * FF * .5), this.retryMove = {
+            direction: LF,
+            atMs: yF + 80
           }
         }
       }
-      moveTo(kk, mk, Gk, Qk, hk, ck) {
-        const xk = this.tabStripNav.findTabContent(kk, mk, Qk);
-        xk && "true" !== kk.dataset.padSelected ? this.openTab(kk, xk, Qk, hk) : ck && !xk || this.setFocus(this.tabStripNav.redirect(kk, mk, Gk, Qk), {
+      moveTo(FF, LF, yF, EF, VF, UF) {
+        const ZF = this.tabStripNav.findTabContent(FF, LF, EF);
+        ZF && "true" !== FF.dataset.padSelected ? this.openTab(FF, ZF, EF, VF) : UF && !ZF || this.setFocus(this.tabStripNav.redirect(FF, LF, yF, EF), {
           byUser: !0
         })
       }
-      openTab(kk, mk, Gk, Qk) {
-        (0, Vk.e)(kk), this.focusWhenFound((() => "true" !== kk.dataset.padSelected ? null : this.tabStripNav.pickContentStart(mk, this.getEnabledCandidates(Gk), Gk)), 3e3), this.tabOpenWait = {
+      openTab(FF, LF, yF, EF) {
+        (0, SF.b)(FF), this.focusWhenFound((() => "true" !== FF.dataset.padSelected ? null : this.tabStripNav.pickContentStart(LF, this.getEnabledCandidates(yF), yF)), 3e3), this.tabOpenWait = {
           wait: this.pendingFocus,
-          direction: Qk
+          direction: EF
         }
       }
-      enterTab(kk, mk, Gk, Qk) {
-        this.move(Gk, (kk => {
-          const mk = [...kk.querySelectorAll(YQ)].filter((mk => mk.closest(EQ) === kk));
-          if (mk.length >= 2) {
-            const kk = mk[0].getBoundingClientRect(),
-              Gk = mk[1].getBoundingClientRect();
-            return Math.abs(Gk.top - kk.top) > Math.abs(Gk.left - kk.left) ? "Right" : "Down"
+      enterTab(FF, LF, yF, EF) {
+        this.move(yF, (FF => {
+          const LF = [...FF.querySelectorAll(WE)].filter((LF => LF.closest(DE) === FF));
+          if (LF.length >= 2) {
+            const FF = LF[0].getBoundingClientRect(),
+              yF = LF[1].getBoundingClientRect();
+            return Math.abs(yF.top - FF.top) > Math.abs(yF.left - FF.left) ? "Right" : "Down"
           }
-          const Gk = kk.getBoundingClientRect();
-          return Gk.height > Gk.width ? "Right" : "Down"
-        })(mk), Qk, !1, !0), this.focused !== kk || this.pendingFocus || this.activate(kk)
+          const yF = FF.getBoundingClientRect();
+          return yF.height > yF.width ? "Right" : "Down"
+        })(LF), EF, !1, !0), this.focused !== FF || this.pendingFocus || this.activate(FF)
       }
-      handleScroll(kk, mk) {
-        const Gk = (0, ek.m)(kk.rightStick, .2);
-        if (0 === Gk.x && 0 === Gk.y) return void(this.scrollRemainder = {
+      handleScroll(FF, LF) {
+        const yF = (0, JF.l)(FF.rightStick, .2);
+        if (0 === yF.x && 0 === yF.y) return void(this.scrollRemainder = {
           x: 0,
           y: 0
         });
-        const Qk = kk.dtMs / 1e3;
-        for (const ck of ["x", "y"]) {
-          var hk;
-          const kk = Gk[ck];
-          if (0 === kk) continue;
-          const xk = null !== (hk = Tk(this.focused, ck, mk.root)) && void 0 !== hk ? hk : Sk(mk.root, ck);
-          if (!xk) continue;
-          const Hk = Math.sign(kk) * kk * kk * 1500 * Qk + this.scrollRemainder[ck],
-            Jk = Math.trunc(Hk);
-          this.scrollRemainder[ck] = Hk - Jk, 0 !== Jk && (ak(xk, ck, Jk), this.scrolledInLayer = !0)
+        const EF = FF.dtMs / 1e3;
+        for (const UF of ["x", "y"]) {
+          var VF;
+          const FF = yF[UF];
+          if (0 === FF) continue;
+          const ZF = null !== (VF = tF(this.focused, UF, LF.root)) && void 0 !== VF ? VF : kF(LF.root, UF);
+          if (!ZF) continue;
+          const pF = Math.sign(FF) * FF * FF * 1500 * EF + this.scrollRemainder[UF],
+            uF = Math.trunc(pF);
+          this.scrollRemainder[UF] = pF - uF, 0 !== uF && (IF(ZF, UF, uF), this.scrolledInLayer = !0)
         }
       }
     };
-    var sQ = Gk(12256);
-    var kh = Gk(12781),
-      mh = Gk(12790);
-    const Gh = {
+    var TE = yF(12267);
+    var iE = yF(12761),
+      dE = yF(12769);
+    const FV = {
         duration: 80,
         strongMagnitude: .2,
         weakMagnitude: .2,
         needsPadInUse: !1
       },
-      Qh = {
+      LV = {
         damage: {
           duration: 120,
           strongMagnitude: .45,
@@ -2979,81 +2883,81 @@ export const modules = {
           needsPadInUse: !0
         },
         connect: {
-          ...Gh,
+          ...FV,
           minIntervalMs: 1e3
         },
         preview: {
-          ...Gh,
+          ...FV,
           minIntervalMs: 0
         }
       };
-    const hh = new class {
-        constructor(kk) {
-          this.deps = kk, this.lastPlayedMs = {}, this.loggedFailure = !1, this.logFailure = kk => {
-            this.loggedFailure || (this.loggedFailure = !0, console.warn("Controller vibration failed; further failures are not logged.", kk))
+    const yV = new class {
+        constructor(FF) {
+          this.deps = FF, this.lastPlayedMs = {}, this.loggedFailure = !1, this.logFailure = FF => {
+            this.loggedFailure || (this.loggedFailure = !0, console.warn("Controller vibration failed; further failures are not logged.", FF))
           }
         }
-        play(kk, mk) {
-          const Gk = Qh[kk];
-          if (!this.deps.isVibrationOn() || Gk.needsPadInUse && !this.deps.isPadInUse()) return !1;
-          const Qk = this.lastPlayedMs[kk];
-          if (void 0 !== Qk && mk - Qk < Gk.minIntervalMs) return !1;
-          const hk = this.deps.getActuator();
-          if (!hk) return !1;
-          this.lastPlayedMs[kk] = mk;
+        play(FF, LF) {
+          const yF = LV[FF];
+          if (!this.deps.isVibrationOn() || yF.needsPadInUse && !this.deps.isPadInUse()) return !1;
+          const EF = this.lastPlayedMs[FF];
+          if (void 0 !== EF && LF - EF < yF.minIntervalMs) return !1;
+          const VF = this.deps.getActuator();
+          if (!VF) return !1;
+          this.lastPlayedMs[FF] = LF;
           const {
-            duration: ck,
-            strongMagnitude: xk,
-            weakMagnitude: Hk
-          } = Gk;
+            duration: UF,
+            strongMagnitude: ZF,
+            weakMagnitude: pF
+          } = yF;
           try {
-            hk.playEffect("dual-rumble", {
-              duration: ck,
-              strongMagnitude: xk,
-              weakMagnitude: Hk
+            VF.playEffect("dual-rumble", {
+              duration: UF,
+              strongMagnitude: ZF,
+              weakMagnitude: pF
             }).catch(this.logFailure)
-          } catch (Jk) {
-            this.logFailure(Jk)
+          } catch (uF) {
+            this.logFailure(uF)
           }
           return !0
         }
       }({
-        getActuator: () => (kk => {
-          const mk = null === kk || void 0 === kk ? void 0 : kk.vibrationActuator;
-          return "function" === typeof(null === mk || void 0 === mk ? void 0 : mk.playEffect) ? mk : null
-        })(xk.e.getActiveGamepad()),
-        isVibrationOn: () => (0, Mk.i)().vibration,
-        isPadInUse: nk.l
+        getActuator: () => (FF => {
+          const LF = null === FF || void 0 === FF ? void 0 : FF.vibrationActuator;
+          return "function" === typeof(null === LF || void 0 === LF ? void 0 : LF.playEffect) ? LF : null
+        })(ZF.e.getActiveGamepad()),
+        isVibrationOn: () => (0, AF.h)().vibration,
+        isPadInUse: CF.j
       }),
-      ch = kk => {
-        hh.play(kk, performance.now())
+      EV = FF => {
+        yV.play(FF, performance.now())
       };
-    var xh = Gk(12258),
-      Hh = Gk(5800),
-      Jh = Gk(780),
-      dh = Gk(39),
-      Zh = Gk(1164);
-    class jh {
-      constructor(kk) {
-        this.deps = kk
+    var VV = yF(12272),
+      UV = yF(5763),
+      ZV = yF(736),
+      pV = yF(36),
+      uV = yF(1153);
+    class HV {
+      constructor(FF) {
+        this.deps = FF
       }
       check() {
-        let kk = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        const mk = this.deps.isPadActive() ? this.deps.getPadFamily() : null;
-        if (!mk) return "skipped";
-        const Gk = kk ? this.deps.getVisitId() : this.deps.peekVisitId();
-        return null === Gk || this.deps.readReportedVisitId() === Gk ? "skipped" : this.deps.canReport() ? (this.deps.writeReportedVisitId(Gk), this.deps.Ej(mk, this.deps.getInputType()), "reported") : "notReady"
+        let FF = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        const LF = this.deps.isPadActive() ? this.deps.getPadFamily() : null;
+        if (!LF) return "skipped";
+        const yF = FF ? this.deps.getVisitId() : this.deps.peekVisitId();
+        return null === yF || this.deps.readReportedVisitId() === yF ? "skipped" : this.deps.canReport() ? (this.deps.writeReportedVisitId(yF), this.deps.br(LF, this.deps.getInputType()), "reported") : "notReady"
       }
     }
-    const Mh = "controllerUsageReportedVisit";
-    var nh = Gk(1757),
-      eh = Gk(2300),
-      Xh = Gk(1905),
-      Uh = Gk(1480);
-    const gh = kk => ({
-        translationKey: `controller:${kk}`
+    const NV = "controllerUsageReportedVisit";
+    var rV = yF(1789),
+      AV = yF(2378),
+      CV = yF(1920),
+      JV = yF(1516);
+    const GV = FF => ({
+        translationKey: `controller:${FF}`
       }),
-      lh = {
+      eV = {
         A: "A",
         B: "B",
         X: "X",
@@ -3062,19 +2966,19 @@ export const modules = {
         RB: "RB",
         LT: "LT",
         RT: "RT",
-        View: gh("padButtonView"),
-        Menu: gh("padButtonMenu"),
+        View: GV("padButtonView"),
+        Menu: GV("padButtonMenu"),
         LS: "L3",
         RS: "R3",
-        Up: gh("padButtonDpadUp"),
-        Down: gh("padButtonDpadDown"),
-        Left: gh("padButtonDpadLeft"),
-        Right: gh("padButtonDpadRight"),
-        Home: gh("padButtonHome"),
-        LeftStick: gh("padButtonLeftStick"),
-        RightStick: gh("padButtonRightStick")
+        Up: GV("padButtonDpadUp"),
+        Down: GV("padButtonDpadDown"),
+        Left: GV("padButtonDpadLeft"),
+        Right: GV("padButtonDpadRight"),
+        Home: GV("padButtonHome"),
+        LeftStick: GV("padButtonLeftStick"),
+        RightStick: GV("padButtonRightStick")
       },
-      ph = {
+      bV = {
         xbox: {
           LS: "LS",
           RS: "RS"
@@ -3095,8 +2999,8 @@ export const modules = {
           RB: "R1",
           LT: "L2",
           RT: "R2",
-          View: gh("padButtonCreate"),
-          Menu: gh("padButtonOptions")
+          View: GV("padButtonCreate"),
+          Menu: GV("padButtonOptions")
         },
         nintendo: {
           A: "B",
@@ -3111,251 +3015,251 @@ export const modules = {
           Menu: "+"
         }
       },
-      qh = (kk, mk) => {
-        var Gk;
-        const Qk = null !== (Gk = ph[kk][mk]) && void 0 !== Gk ? Gk : lh[mk];
-        return "string" === typeof Qk ? Qk : (0, hk.y)(Uh.e.get().getCurrentLanguageCode(), Qk.translationKey)
+      vV = (FF, LF) => {
+        var yF;
+        const EF = null !== (yF = bV[FF][LF]) && void 0 !== yF ? yF : eV[LF];
+        return "string" === typeof EF ? EF : (0, VF.A)(JV.f.get().getCurrentLanguageCode(), EF.translationKey)
       },
-      Ch = kk => {
+      QV = FF => {
         let {
-          glyph: mk,
-          family: Gk,
-          className: Qk
-        } = kk;
-        const hk = (0, nk.C)(),
-          ck = null !== Gk && void 0 !== Gk ? Gk : hk,
-          xk = (0, xh.f)(ck, mk);
-        return (0, bk.jsx)("span", {
-          className: Kk()("ControllerGlyph", Qk),
+          glyph: LF,
+          family: yF,
+          className: EF
+        } = FF;
+        const VF = (0, CF.B)(),
+          UF = null !== yF && void 0 !== yF ? yF : VF,
+          ZF = (0, VV.d)(UF, LF);
+        return (0, hF.jsx)("span", {
+          className: mF()("ControllerGlyph", EF),
           role: "img",
-          "aria-label": qh(ck, mk),
+          "aria-label": vV(UF, LF),
           style: {
-            "--pad-glyph-mask": `url(${xk})`,
-            "--pad-glyph-aspect": (0, xh.b)(ck, mk)
+            "--pad-glyph-mask": `url(${ZF})`,
+            "--pad-glyph-aspect": (0, VV.c)(UF, LF)
           }
         })
       };
-    var oh = Gk(2548);
-    const Rh = kk => {
+    var MV = yF(2597);
+    const wV = FF => {
       let {
-        action: mk
-      } = kk;
+        action: LF
+      } = FF;
       const {
-        t: Gk
-      } = (0, hk.F)();
-      switch (mk.kind) {
+        t: yF
+      } = (0, VF.H)();
+      switch (LF.kind) {
         case "reload":
-          return (0, bk.jsx)("span", {
-            children: Gk("controller:gameplayReload")
+          return (0, hF.jsx)("span", {
+            children: yF("controller:gameplayReload")
           });
         case "specialAction":
           return null;
         case "customButton":
-          return (0, bk.jsx)(oh.d, {
-            text: mk.description ? [{
-              icon: mk.icon
-            }, ` ${mk.description}`] : [{
-              icon: mk.icon
+          return (0, hF.jsx)(MV.b, {
+            text: LF.description ? [{
+              icon: LF.icon
+            }, ` ${LF.description}`] : [{
+              icon: LF.icon
             }]
           });
         case "touchButton":
-          return (0, bk.jsx)(oh.d, {
-            text: mk.label
+          return (0, hF.jsx)(MV.b, {
+            text: LF.label
           })
       }
     };
-    var Ph = Gk(12798);
-    const Lh = kk => {
+    var aV = yF(12772);
+    const RV = FF => {
       let {
-        hold: mk
-      } = kk;
-      return (0, bk.jsx)("div", {
+        hold: LF
+      } = FF;
+      return (0, hF.jsx)("div", {
         className: "DropStackFillTrack",
         style: {
-          "--pad-drop-stack-hold": `${mk.holdMs}ms`
+          "--pad-drop-stack-hold": `${LF.holdMs}ms`
         },
-        children: (0, bk.jsx)("div", {
+        children: (0, hF.jsx)("div", {
           className: "DropStackFillBar"
         })
-      }, mk.id)
+      }, LF.id)
     };
-    var ih = Gk(12816),
-      Ih = Gk(12822),
-      Th = Gk(12831),
-      vh = Gk(12812);
-    const Sh = () => {
+    var qV = yF(12800),
+      gV = yF(12802),
+      fV = yF(12806),
+      tV = yF(12793);
+    const XV = () => {
         const {
-          gameState: kk
-        } = (0, Jk.o)(["gameState"]), mk = (0, nk.z)(), [Qk, hk] = (0, Yk.useState)(!1), [ck, xk] = (0, Yk.useState)(!1);
-        return (0, Yk.useEffect)((() => {
-          "inGame" === kk && hk(!0)
-        }), [kk]), (0, Yk.useEffect)((() => {
-          if (!Qk) return;
-          let kk = null,
-            mk = !1;
-          return Promise.all([Gk.e(100), Gk.e(119), Gk.e(343), Gk.e(344), Gk.e(109), Gk.e(311), Gk.e(327)]).then((() => Gk(43965))).then((kk => kk.startWasmPadGameplay)).then((Gk => {
-            mk || (kk = Gk())
-          })).catch((kk => {
-            console.error("Pad gameplay failed to load", kk), mk || xk(!0)
+          gameState: FF
+        } = (0, uF.k)(["gameState"]), LF = (0, CF.A)(), [EF, VF] = (0, KF.useState)(!1), [UF, ZF] = (0, KF.useState)(!1);
+        return (0, KF.useEffect)((() => {
+          "inGame" === FF && VF(!0)
+        }), [FF]), (0, KF.useEffect)((() => {
+          if (!EF) return;
+          let FF = null,
+            LF = !1;
+          return Promise.all([yF.e(100), yF.e(119), yF.e(343), yF.e(344), yF.e(109), yF.e(311), yF.e(327)]).then((() => yF(44044))).then((FF => FF.startWasmPadGameplay)).then((yF => {
+            LF || (FF = yF())
+          })).catch((FF => {
+            console.error("Pad gameplay failed to load", FF), LF || ZF(!0)
           })), () => {
-            var Gk;
-            mk = !0, null === (Gk = kk) || void 0 === Gk || Gk()
+            var yF;
+            LF = !0, null === (yF = FF) || void 0 === yF || yF()
           }
-        }), [Qk]), (0, Yk.useEffect)((() => {
-          ck && mk && (xk(!1), nh.NotificationProvider.showPromptPopup({
+        }), [EF]), (0, KF.useEffect)((() => {
+          UF && LF && (ZF(!1), rV.NotificationProvider.showPromptPopup({
             title: "controller:gameplayLoadFailedTitle",
             subtitle: "controller:gameplayLoadFailedSubtitle",
             confirmText: "settingsMenu:reloadPagePopupConfirm",
             confirmTooltip: "",
             cancelText: "general:cancel",
             cancelTooltip: ""
-          }).getResult().then((kk => {
-            !0 === kk && (0, eh.reloadBloxd)()
+          }).getResult().then((FF => {
+            !0 === FF && (0, AV.reloadBloxd)()
           })))
-        }), [ck, mk]), (0, bk.jsxs)(bk.Fragment, {
-          children: [(0, bk.jsx)(uh, {}), (0, bk.jsx)(Dh, {}), (0, bk.jsx)(ah, {})]
+        }), [UF, LF]), (0, hF.jsxs)(hF.Fragment, {
+          children: [(0, hF.jsx)(kV, {}), (0, hF.jsx)(PV, {}), (0, hF.jsx)(nV, {})]
         })
       },
-      uh = () => {
+      kV = () => {
         const {
-          t: kk
-        } = (0, hk.F)(), mk = (0, nk.z)(), {
-          gameState: Gk,
-          isUiHidden: Qk
-        } = (0, Jk.o)(["gameState", "isUiHidden"]), {
-          hideButtonHints: ck
-        } = (0, Mk.r)(), xk = (0, Ph.g)(), Hk = (0, Ph.i)(), [dk, jk] = (0, Yk.useState)(Th.e);
-        return (0, Xh.h)(vh.n, jk), !mk || ck || Qk || "inGame" !== Gk || !xk && !dk ? null : (0, bk.jsxs)("div", {
+          t: FF
+        } = (0, VF.H)(), LF = (0, CF.A)(), {
+          gameState: yF,
+          isUiHidden: EF
+        } = (0, uF.k)(["gameState", "isUiHidden"]), {
+          hideButtonHints: UF
+        } = (0, AF.p)(), ZF = (0, aV.f)(), pF = (0, aV.j)(), [HF, rF] = (0, KF.useState)(fV.b);
+        return (0, CV.f)(tV.s, rF), !LF || UF || EF || "inGame" !== yF || !ZF && !HF ? null : (0, hF.jsxs)("div", {
           className: "PadActionHint SmallTextBold",
-          children: [xk && (0, bk.jsxs)("span", {
+          children: [ZF && (0, hF.jsxs)("span", {
             className: "PadActionHintEntry",
-            children: [(0, bk.jsx)(Ch, {
-              glyph: (0, Zk.h)("actionButton")
-            }), (0, bk.jsx)(Rh, {
-              action: xk
-            }), Hk && (0, bk.jsx)("span", {
+            children: [(0, hF.jsx)(QV, {
+              glyph: (0, NF.e)("actionButton")
+            }), (0, hF.jsx)(wV, {
+              action: ZF
+            }), pF && (0, hF.jsx)("span", {
               className: "PadActionHintMore",
-              children: kk("controller:gameplayActionWheelHint")
+              children: FF("controller:gameplayActionWheelHint")
             })]
-          }), dk && (0, bk.jsxs)("span", {
+          }), HF && (0, hF.jsxs)("span", {
             className: "PadActionHintEntry",
-            children: [(0, bk.jsx)(Ch, {
-              glyph: (0, Zk.h)("pickBlock")
-            }), (0, bk.jsx)("span", {
-              children: kk("controller:gameplayPickBlock")
+            children: [(0, hF.jsx)(QV, {
+              glyph: (0, NF.e)("pickBlock")
+            }), (0, hF.jsx)("span", {
+              children: FF("controller:gameplayPickBlock")
             })]
           })]
         })
       },
-      Dh = () => {
+      PV = () => {
         const {
-          t: kk
-        } = (0, hk.F)(), mk = (0, nk.z)(), {
-          gameState: Gk,
-          isUiHidden: Qk
-        } = (0, Jk.o)(["gameState", "isUiHidden"]), [ck, xk] = (0, Yk.useState)(ih.c);
-        return (0, Xh.h)(vh.k, xk), mk && !Qk && "inGame" === Gk && ck ? (0, bk.jsxs)("div", {
+          t: FF
+        } = (0, VF.H)(), LF = (0, CF.A)(), {
+          gameState: yF,
+          isUiHidden: EF
+        } = (0, uF.k)(["gameState", "isUiHidden"]), [UF, ZF] = (0, KF.useState)(qV.b);
+        return (0, CV.f)(tV.p, ZF), LF && !EF && "inGame" === yF && UF ? (0, hF.jsxs)("div", {
           className: "PadDropStackFill SmallTextBold",
-          children: [(0, bk.jsx)("span", {
-            children: kk("controller:gameplayDropStack")
-          }), (0, bk.jsx)(Lh, {
-            hold: ck
+          children: [(0, hF.jsx)("span", {
+            children: FF("controller:gameplayDropStack")
+          }), (0, hF.jsx)(RV, {
+            hold: UF
           })]
         }) : null
       },
-      ah = () => {
+      nV = () => {
         const {
-          t: kk
-        } = (0, hk.F)(), mk = (0, nk.z)(), {
-          gameState: Gk,
-          isUiHidden: Qk
-        } = (0, Jk.o)(["gameState", "isUiHidden"]), {
-          hideButtonHints: ck
-        } = (0, Mk.r)(), [xk, Hk] = (0, Yk.useState)(Ih.c);
-        return (0, Xh.h)(vh.j, Hk), mk && !Qk && "inGame" === Gk && xk ? (0, bk.jsxs)("div", {
+          t: FF
+        } = (0, VF.H)(), LF = (0, CF.A)(), {
+          gameState: yF,
+          isUiHidden: EF
+        } = (0, uF.k)(["gameState", "isUiHidden"]), {
+          hideButtonHints: UF
+        } = (0, AF.p)(), [ZF, pF] = (0, KF.useState)(gV.d);
+        return (0, CV.f)(tV.m, pF), LF && !EF && "inGame" === yF && ZF ? (0, hF.jsxs)("div", {
           className: "PadAttackLatchedHint SmallTextBold",
-          children: [!ck && (0, bk.jsx)(Ch, {
-            glyph: (0, Zk.h)("attack")
-          }), (0, bk.jsx)("span", {
-            children: kk("controller:gameplayAttackLatched")
+          children: [!UF && (0, hF.jsx)(QV, {
+            glyph: (0, NF.e)("attack")
+          }), (0, hF.jsx)("span", {
+            children: FF("controller:gameplayAttackLatched")
           })]
         }) : null
       };
-    var wh = Gk(12837),
-      Eh = Gk(4249),
-      Yh = Gk(12240);
-    const Oh = kk => kk && !(0, wh.b)(nG.c.get("shopInfo")),
-      Kh = () => {
-        const kk = "inGame" === (0, Jk.o)(["gameState"]).gameState;
-        return (0, Eh.k)("shopInfo", (() => {
-          (0, Yh.h)(Oh(kk))
-        })), (0, Yk.useEffect)((() => {
-          (0, Yh.h)(Oh(kk))
-        }), [kk]), null
+    var IV = yF(12810),
+      DV = yF(4224),
+      WV = yF(12253);
+    const KV = FF => FF && !(0, IV.d)(ry.c.get("shopInfo")),
+      cV = () => {
+        const FF = "inGame" === (0, uF.k)(["gameState"]).gameState;
+        return (0, DV.g)("shopInfo", (() => {
+          (0, WV.i)(KV(FF))
+        })), (0, KF.useEffect)((() => {
+          (0, WV.i)(KV(FF))
+        }), [FF]), null
       },
-      bh = () => {
+      mV = () => {
         const {
-          t: kk
-        } = (0, hk.F)(), {
-          hideButtonHints: mk
-        } = (0, Mk.r)();
-        (0, nk.C)();
-        const Gk = (0, bm.n)();
-        return (0, Yk.useEffect)((() => (() => {
-          const kk = jk.d.register({
+          t: FF
+        } = (0, VF.H)(), {
+          hideButtonHints: LF
+        } = (0, AF.p)();
+        (0, CF.B)();
+        const yF = (0, mL.i)();
+        return (0, KF.useEffect)((() => (() => {
+          const FF = rF.d.register({
               name: "inventory",
-              isActive: xG.isActive,
-              onFrame: xG.onFrame,
-              onDeactivate: xG.onDeactivate,
-              wakePressActs: xG.wakePressActs
+              isActive: Vy.isActive,
+              onFrame: Vy.onFrame,
+              onDeactivate: Vy.onDeactivate,
+              wakePressActs: Vy.wakePressActs
             }),
-            mk = kk => {
-              xG.noteRealPointer(kk), xG.shouldBlockRealPointer(kk) && kk.stopPropagation()
+            LF = FF => {
+              Vy.noteRealPointer(FF), Vy.shouldBlockRealPointer(FF) && FF.stopPropagation()
             };
-          for (const xk of HG) window.addEventListener(xk, mk, !0);
-          const Gk = (0, rk.m)((() => {
-              "inventory" !== jk.d.getActiveConsumerName() && xG.forgetSurface()
+          for (const ZF of Uy) window.addEventListener(ZF, LF, !0);
+          const yF = (0, TF.l)((() => {
+              "inventory" !== rF.d.getActiveConsumerName() && Vy.forgetSurface()
             })),
-            Qk = kk => {
-              const mk = kk.target;
-              (0, nk.l)() && (0, yk.k)(mk) && mk.closest(om) && (0, rk.k)() && (0, rk.r)(mk)
+            EF = FF => {
+              const LF = FF.target;
+              (0, CF.j)() && (0, jF.k)(LF) && LF.closest(wL) && (0, TF.i)() && (0, TF.q)(LF)
             };
-          document.addEventListener("focusout", Qk, !0);
+          document.addEventListener("focusout", EF, !0);
           const {
-            invalidate: hk,
-            onScroll: ck
-          } = xG.targets;
-          return document.addEventListener("scroll", ck, !0), window.addEventListener("resize", hk), () => {
-            kk(), Gk();
-            for (const kk of HG) window.removeEventListener(kk, mk, !0);
-            document.removeEventListener("scroll", ck, !0), document.removeEventListener("focusout", Qk, !0), window.removeEventListener("resize", hk), xG.targets.disconnect()
+            invalidate: VF,
+            onScroll: UF
+          } = Vy.targets;
+          return document.addEventListener("scroll", UF, !0), window.addEventListener("resize", VF), () => {
+            FF(), yF();
+            for (const FF of Uy) window.removeEventListener(FF, LF, !0);
+            document.removeEventListener("scroll", UF, !0), document.removeEventListener("focusout", EF, !0), window.removeEventListener("resize", VF), Vy.targets.disconnect()
           }
-        })()), []), (0, bk.jsxs)(bk.Fragment, {
-          children: [(0, bk.jsx)(Wk, {
-            placer: xG.ring,
+        })()), []), (0, hF.jsxs)(hF.Fragment, {
+          children: [(0, hF.jsx)(sF, {
+            placer: Vy.ring,
             className: "InventorySlotCursorRing"
-          }), Gk.showing && !mk && (0, bk.jsx)("div", {
+          }), yF.showing && !LF && (0, hF.jsx)("div", {
             className: "InventorySlotCursorHints SmallTextBold",
-            children: fk(Gk).map((mk => {
+            children: xF(yF).map((LF => {
               let {
-                actions: Qk,
-                labelKey: hk
-              } = mk;
-              return (0, bk.jsxs)("div", {
+                actions: EF,
+                labelKey: VF
+              } = LF;
+              return (0, hF.jsxs)("div", {
                 className: "InventorySlotCursorHint",
-                children: [Qk.map((kk => (0, bk.jsx)(Ch, {
-                  glyph: (0, Zk.h)(kk)
-                }, kk))), (0, bk.jsx)("span", {
-                  children: kk(`controller:${hk}`)
-                }), "inventoryDrop" === hk && Gk.dropStackHold && (0, bk.jsx)(Lh, {
-                  hold: Gk.dropStackHold
+                children: [EF.map((FF => (0, hF.jsx)(QV, {
+                  glyph: (0, NF.e)(FF)
+                }, FF))), (0, hF.jsx)("span", {
+                  children: FF(`controller:${VF}`)
+                }), "inventoryDrop" === VF && yF.dropStackHold && (0, hF.jsx)(RV, {
+                  hold: yF.dropStackHold
                 })]
-              }, hk)
+              }, VF)
             }))
           })]
         })
       },
-      th = [{
+      hV = [{
         command: "close",
         action: "keyboardClose",
         repeats: !1
@@ -3392,35 +3296,35 @@ export const modules = {
         action: "keyboardChannel",
         repeats: !1
       }],
-      Bh = kk => Array.from(kk).map((kk => ({
+      zV = FF => Array.from(FF).map((FF => ({
         type: "char",
-        char: kk,
+        char: FF,
         width: 1
       }))),
-      Nh = function(kk) {
+      BV = function(FF) {
         return {
           type: "command",
-          command: kk,
+          command: FF,
           width: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1
         }
       },
-      Wh = [Nh("page", 2), Nh("otherPage"), Nh("caretLeft"), Nh("space", 3), Nh("caretRight"), Nh("close", 1.5), Nh("submit", 1.5)],
-      Vh = [Nh("page", 2), Nh("otherPage"), Nh("caretLeft"), Nh("space", 2), Nh("caretRight"), Nh("newline"), Nh("close", 1.5), Nh("submit", 1.5)],
-      zh = [
-        [...Bh("1234567890"), Nh("backspace")], Bh("qwertyuiop/"), Bh("asdfghjkl'?"), [Nh("shift", 2), ...Bh("zxcvbnm,.")]
+      oV = [BV("page", 2), BV("otherPage"), BV("caretLeft"), BV("space", 3), BV("caretRight"), BV("close", 1.5), BV("submit", 1.5)],
+      sV = [BV("page", 2), BV("otherPage"), BV("caretLeft"), BV("space", 2), BV("caretRight"), BV("newline"), BV("close", 1.5), BV("submit", 1.5)],
+      SV = [
+        [...zV("1234567890"), BV("backspace")], zV("qwertyuiop/"), zV("asdfghjkl'?"), [BV("shift", 2), ...zV("zxcvbnm,.")]
       ],
-      Ah = [
-        [...Bh("1234567890"), Nh("backspace")], Bh("!@#$%^&*()/"), Bh('-_=+[]{};:"'), Bh("~`|\\<>'\u20ac\xa3,.")
+      lV = [
+        [...zV("1234567890"), BV("backspace")], zV("!@#$%^&*()/"), zV('-_=+[]{};:"'), zV("~`|\\<>'\u20ac\xa3,.")
       ],
-      yh = {
-        letters: zh,
+      OV = {
+        letters: SV,
         accents: [
-          [...Bh("1234567890"), Nh("backspace")], Bh("\xe1\xe9\xed\xf3\xfa\xe0\xe8\xec\xf2\xf9\xf1"), Bh("\xe2\xea\xee\xf4\xfb\xe4\xeb\xef\xf6\xfc\xe7"), [Nh("shift", 2), ...Bh("\xe3\xf5\xdf\u0153\u011f\u015f\u0131\xbf\xa1")]
+          [...zV("1234567890"), BV("backspace")], zV("\xe1\xe9\xed\xf3\xfa\xe0\xe8\xec\xf2\xf9\xf1"), zV("\xe2\xea\xee\xf4\xfb\xe4\xeb\xef\xf6\xfc\xe7"), [BV("shift", 2), ...zV("\xe3\xf5\xdf\u0153\u011f\u015f\u0131\xbf\xa1")]
         ],
-        symbols: Ah
+        symbols: lV
       },
-      Fh = new Set(["de", "es", "fr", "it", "nl", "pt", "pt-BR", "tr", "vi"]),
-      fh = (kk, mk) => "letters" === kk ? mk ? {
+      jV = new Set(["de", "es", "fr", "it", "nl", "pt", "pt-BR", "tr", "vi"]),
+      YV = (FF, LF) => "letters" === FF ? LF ? {
         page: "accents",
         otherPage: "symbols"
       } : {
@@ -3428,57 +3332,57 @@ export const modules = {
         otherPage: "accents"
       } : {
         page: "letters",
-        otherPage: "accents" === kk ? "symbols" : "accents"
+        otherPage: "accents" === FF ? "symbols" : "accents"
       },
-      rh = function(kk, mk) {
-        const Gk = ((kk, mk) => [...yh[kk], mk ? Vh : Wh])(kk, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]);
-        if (0 === mk) return Gk;
-        const Qk = Math.min(2, sh(Gk[0]) / mk);
+      xV = function(FF, LF) {
+        const yF = ((FF, LF) => [...OV[FF], LF ? sV : oV])(FF, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]);
+        if (0 === LF) return yF;
+        const EF = Math.min(2, TV(yF[0]) / LF);
         return [Array.from({
-          length: mk
-        }, ((kk, mk) => ({
+          length: LF
+        }, ((FF, LF) => ({
           type: "phrase",
-          phraseIndex: mk,
-          width: Qk
-        }))), ...Gk]
+          phraseIndex: LF,
+          width: EF
+        }))), ...yF]
       },
-      sh = kk => kk.reduce(((kk, mk) => kk + mk.width), 0),
-      kc = kk => Math.max(...kk.map(sh)),
-      mc = (kk, mk) => {
-        const Gk = kk[mk.row];
-        let Qk = (kc(kk) - sh(Gk)) / 2;
-        for (let hk = 0; hk < mk.col; hk++) Qk += Gk[hk].width;
-        return Qk + Gk[mk.col].width / 2
+      TV = FF => FF.reduce(((FF, LF) => FF + LF.width), 0),
+      iV = FF => Math.max(...FF.map(TV)),
+      dV = (FF, LF) => {
+        const yF = FF[LF.row];
+        let EF = (iV(FF) - TV(yF)) / 2;
+        for (let VF = 0; VF < LF.col; VF++) EF += yF[VF].width;
+        return EF + yF[LF.col].width / 2
       },
-      Gc = (kk, mk, Gk) => {
-        let Qk = 0,
-          hk = 1 / 0;
-        for (let ck = 0; ck < kk[mk].length; ck++) {
-          const xk = Math.abs(mc(kk, {
-            row: mk,
-            col: ck
-          }) - Gk);
-          xk < hk - 1e-9 && (Qk = ck, hk = xk)
+      FU = (FF, LF, yF) => {
+        let EF = 0,
+          VF = 1 / 0;
+        for (let UF = 0; UF < FF[LF].length; UF++) {
+          const ZF = Math.abs(dV(FF, {
+            row: LF,
+            col: UF
+          }) - yF);
+          ZF < VF - 1e-9 && (EF = UF, VF = ZF)
         }
-        return Qk
+        return EF
       },
-      Qc = (kk, mk) => {
-        const Gk = Math.max(0, Math.min(kk.length - 1, mk.row));
+      LU = (FF, LF) => {
+        const yF = Math.max(0, Math.min(FF.length - 1, LF.row));
         return {
-          row: Gk,
-          col: Math.max(0, Math.min(kk[Gk].length - 1, mk.col))
+          row: yF,
+          col: Math.max(0, Math.min(FF[yF].length - 1, LF.col))
         }
       },
-      hc = (kk, mk, Gk) => "once" === kk && mk - Gk <= 400 ? "caps" : "off" === kk ? "once" : "off",
-      cc = (kk, mk) => "once" === kk && (kk => kk.toLowerCase() !== kk.toUpperCase())(mk) ? "off" : kk,
-      xc = (kk, mk, Gk) => {
-        if ("symbols" === mk || "off" === Gk) return kk;
-        const Qk = kk.toUpperCase();
-        return 1 === Qk.length ? Qk : kk
+      yU = (FF, LF, yF) => "once" === FF && LF - yF <= 400 ? "caps" : "off" === FF ? "once" : "off",
+      EU = (FF, LF) => "once" === FF && (FF => FF.toLowerCase() !== FF.toUpperCase())(LF) ? "off" : FF,
+      VU = (FF, LF, yF) => {
+        if ("symbols" === LF || "off" === yF) return FF;
+        const EF = FF.toUpperCase();
+        return 1 === EF.length ? EF : FF
       };
-    var Hc = Gk(12696),
-      Jc = Gk(12844);
-    const dc = {
+    var UU = yF(12687),
+      ZU = yF(12823);
+    const pU = {
         visible: !1,
         target: null,
         kind: null,
@@ -3493,77 +3397,77 @@ export const modules = {
         placement: "bottom",
         maxHeightPx: 0
       },
-      Zc = ["jj", "nameTag"],
-      jc = kk => {
-        const mk = kk.target instanceof HTMLTextAreaElement && !Zc.includes(kk.kind);
-        return rh(kk.page, "chat" === kk.kind ? Jc.f.length : 0, mk)
+      uU = ["ON", "nameTag"],
+      HU = FF => {
+        const LF = FF.target instanceof HTMLTextAreaElement && !uU.includes(FF.kind);
+        return xV(FF.page, "chat" === FF.kind ? ZU.g.length : 0, LF)
       },
-      Mc = kk => {
-        const mk = kk.getBoundingClientRect(),
-          Gk = window.innerHeight,
-          Qk = mk.top + mk.height / 2 < Gk / 2 ? "bottom" : "top",
-          hk = "bottom" === Qk ? Gk - mk.bottom - 6 : mk.top - 6;
+      NU = FF => {
+        const LF = FF.getBoundingClientRect(),
+          yF = window.innerHeight,
+          EF = LF.top + LF.height / 2 < yF / 2 ? "bottom" : "top",
+          VF = "bottom" === EF ? yF - LF.bottom - 6 : LF.top - 6;
         return {
-          placement: Qk,
-          maxHeightPx: Math.min(.46 * Gk, Math.max(.3 * Gk, hk))
+          placement: EF,
+          maxHeightPx: Math.min(.46 * yF, Math.max(.3 * yF, VF))
         }
       },
-      nc = kk => {
-        (0, wG.j)(kk) ? (0, wG.c)().close(): (rQ.noteChosenStop(kk), kk.blur())
+      rU = FF => {
+        (0, Iy.l)(FF) ? (0, Iy.d)().close(): (xE.noteChosenStop(FF), FF.blur())
       };
-    class ec {
-      constructor(kk) {
-        this.host = kk, this.lastShiftPressMs = -1 / 0, this.phraseTexts = [], this.phrasesFill = !1
+    class AU {
+      constructor(FF) {
+        this.host = FF, this.lastShiftPressMs = -1 / 0, this.phraseTexts = [], this.phrasesFill = !1
       }
-      setPhraseRow(kk, mk) {
-        this.phraseTexts = kk, this.phrasesFill = mk
+      setPhraseRow(FF, LF) {
+        this.phraseTexts = FF, this.phrasesFill = LF
       }
-      pressKey(kk) {
-        const mk = this.host.getState(),
-          Gk = jc(mk),
-          Qk = Gk[kk.row][kk.col];
+      pressKey(FF) {
+        const LF = this.host.getState(),
+          yF = HU(LF),
+          EF = yF[FF.row][FF.col];
         this.host.setState({
-          ...mk,
-          focus: kk,
-          preferredX: mc(Gk, kk)
-        }), "char" === Qk.type ? this.typeChar(Qk.char) : "command" === Qk.type ? this.runCommand(Qk.command) : this.sendPhrase(Qk.phraseIndex)
+          ...LF,
+          focus: FF,
+          preferredX: dV(yF, FF)
+        }), "char" === EF.type ? this.typeChar(EF.char) : "command" === EF.type ? this.runCommand(EF.command) : this.sendPhrase(EF.phraseIndex)
       }
-      runCommand(kk) {
-        const mk = this.host.getState();
-        switch (kk) {
+      runCommand(FF) {
+        const LF = this.host.getState();
+        switch (FF) {
           case "backspace":
-            (0, yk.d)(mk.target);
+            (0, jF.d)(LF.target);
             break;
           case "space":
-            (0, yk.h)(mk.target, " ");
+            (0, jF.g)(LF.target, " ");
             break;
           case "newline":
-            (0, yk.h)(mk.target, "\n");
+            (0, jF.g)(LF.target, "\n");
             break;
           case "caretLeft":
-            (0, yk.n)(mk.target, -1);
+            (0, jF.m)(LF.target, -1);
             break;
           case "caretRight":
-            (0, yk.n)(mk.target, 1);
+            (0, jF.m)(LF.target, 1);
             break;
           case "shift": {
-            const kk = performance.now();
+            const FF = performance.now();
             this.host.setState({
-              ...mk,
-              shift: hc(mk.shift, kk, this.lastShiftPressMs)
-            }), this.lastShiftPressMs = kk;
+              ...LF,
+              shift: yU(LF.shift, FF, this.lastShiftPressMs)
+            }), this.lastShiftPressMs = FF;
             break
           }
           case "page":
           case "otherPage": {
-            const Gk = fh(mk.page, mk.accentsFirst)[kk];
+            const yF = YV(LF.page, LF.accentsFirst)[FF];
             this.host.setState({
-              ...mk,
-              page: Gk,
-              focus: Qc(jc({
-                ...mk,
-                page: Gk
-              }), mk.focus)
+              ...LF,
+              page: yF,
+              focus: LU(HU({
+                ...LF,
+                page: yF
+              }), LF.focus)
             });
             break
           }
@@ -3574,356 +3478,356 @@ export const modules = {
             this.close();
             break;
           case "channel":
-            (0, wG.j)(mk.target) && (0, wG.c)().selectNextChannel()
+            (0, Iy.l)(LF.target) && (0, Iy.d)().selectNextChannel()
         }
       }
       submit() {
-        var kk, mk;
+        var FF, LF;
         const {
-          target: Gk
+          target: yF
         } = this.host.getState();
-        this.host.hide(), (0, wG.j)(Gk) ? (0, wG.c)().submit() : (rQ.noteChosenStop(Gk), null === (kk = (mk = (0, wG.g)(Gk)).submit) || void 0 === kk || kk.call(mk), document.activeElement === Gk && Gk.blur())
+        this.host.hide(), (0, Iy.l)(yF) ? (0, Iy.d)().submit() : (xE.noteChosenStop(yF), null === (FF = (LF = (0, Iy.h)(yF)).submit) || void 0 === FF || FF.call(LF), document.activeElement === yF && yF.blur())
       }
       close() {
         const {
-          target: kk
+          target: FF
         } = this.host.getState();
-        this.host.hide(), nc(kk)
+        this.host.hide(), rU(FF)
       }
-      typeChar(kk) {
+      typeChar(FF) {
         const {
-          target: mk,
-          page: Gk,
-          shift: Qk
+          target: LF,
+          page: yF,
+          shift: EF
         } = this.host.getState();
-        (0, yk.h)(mk, xc(kk, Gk, Qk)), this.host.setState({
+        (0, jF.g)(LF, VU(FF, yF, EF)), this.host.setState({
           ...this.host.getState(),
-          shift: cc(Qk, kk)
+          shift: EU(EF, FF)
         })
       }
-      sendPhrase(kk) {
+      sendPhrase(FF) {
         if (this.phrasesFill) {
           const {
-            target: mk
-          } = this.host.getState(), Gk = this.phraseTexts[kk];
-          Gk && (mk.setSelectionRange(0, mk.value.length), (0, yk.h)(mk, Gk))
-        } else Jc.i.claim(performance.now()) && (this.host.hide(), (0, wG.c)().sendLine(this.phraseTexts[kk]))
+            target: LF
+          } = this.host.getState(), yF = this.phraseTexts[FF];
+          yF && (LF.setSelectionRange(0, LF.value.length), (0, jF.g)(LF, yF))
+        } else ZU.j.claim(performance.now()) && (this.host.hide(), (0, Iy.d)().sendLine(this.phraseTexts[FF]))
       }
     }
-    var Xc = Gk(12724);
-    const Uc = {
+    var CU = yF(12707);
+    const JU = {
         initialDelayMs: 380,
         intervalMs: 85
       },
-      gc = {
+      GU = {
         initialDelayMs: 400,
         intervalMs: 55
       };
-    class lc {
-      constructor(kk, mk) {
-        this.host = kk, this.editor = mk, this.lastDirection = null, this.navRepeat = new ek.c((0, Xk.c)(Uc)), this.commandRepeats = new Map(th.filter((kk => {
+    class eU {
+      constructor(FF, LF) {
+        this.host = FF, this.editor = LF, this.lastDirection = null, this.navRepeat = new JF.d((0, GF.c)(JU)), this.commandRepeats = new Map(hV.filter((FF => {
           let {
-            repeats: mk
-          } = kk;
-          return mk
-        })).map((kk => {
+            repeats: LF
+          } = FF;
+          return LF
+        })).map((FF => {
           let {
-            command: mk
-          } = kk;
-          return [mk, (0, Xk.c)(gc)]
+            command: LF
+          } = FF;
+          return [LF, (0, GF.c)(GU)]
         })))
       }
       reset() {
         this.navRepeat.reset();
-        for (const kk of this.commandRepeats.values()) kk.reset()
+        for (const FF of this.commandRepeats.values()) FF.reset()
       }
-      onVisibleFrame(kk) {
-        const mk = performance.now();
+      onVisibleFrame(FF) {
+        const LF = performance.now();
         for (const {
-            command: hk,
-            action: ck
+            command: VF,
+            action: UF
           }
-          of th) {
-          const Gk = (0, Zk.h)(ck),
-            Qk = this.commandRepeats.get(hk);
-          if ((Qk ? Qk.update(kk.isHeld(Gk), mk) : kk.wasPressed(Gk)) && (this.editor.runCommand(hk), !this.host.getState().visible)) return
+          of hV) {
+          const yF = (0, NF.e)(UF),
+            EF = this.commandRepeats.get(VF);
+          if ((EF ? EF.update(FF.isHeld(yF), LF) : FF.wasPressed(yF)) && (this.editor.runCommand(VF), !this.host.getState().visible)) return
         }
-        if (kk.wasPressed((0, Zk.h)("keyboardType")) && (this.editor.pressKey(this.host.getState().focus), !this.host.getState().visible)) return;
-        const Gk = this.readNavDirection(kk);
-        this.lastDirection = Gk;
-        const Qk = this.navRepeat.update(Gk, mk);
-        Qk && this.navigate(Qk)
+        if (FF.wasPressed((0, NF.e)("keyboardType")) && (this.editor.pressKey(this.host.getState().focus), !this.host.getState().visible)) return;
+        const yF = this.readNavDirection(FF);
+        this.lastDirection = yF;
+        const EF = this.navRepeat.update(yF, LF);
+        EF && this.navigate(EF)
       }
-      onHiddenFrame(kk, mk) {
-        var Gk;
-        if (kk.wasPressed((0, Zk.h)("keyboardClose"))) return void nc(mk);
-        const Qk = (0, Zk.h)("keyboardType");
-        if (kk.wasPressed(Qk)) return jk.d.consumeButton(Qk), void this.host.open(mk);
-        const hk = this.readNavDirection(kk),
-          ck = null !== hk && hk !== this.lastDirection;
-        if (this.lastDirection = hk, !ck || (0, wG.j)(mk)) return;
-        const xk = (null === (Gk = (0, ZQ.d)()) || void 0 === Gk ? void 0 : Gk.root.contains(mk)) || null !== mk.closest(".EntireInventoryWrapper");
-        nc(mk), xk && jk.d.handOffHeldInput()
+      onHiddenFrame(FF, LF) {
+        var yF;
+        if (FF.wasPressed((0, NF.e)("keyboardClose"))) return void rU(LF);
+        const EF = (0, NF.e)("keyboardType");
+        if (FF.wasPressed(EF)) return rF.d.consumeButton(EF), void this.host.open(LF);
+        const VF = this.readNavDirection(FF),
+          UF = null !== VF && VF !== this.lastDirection;
+        if (this.lastDirection = VF, !UF || (0, Iy.l)(LF)) return;
+        const ZF = (null === (yF = (0, uE.f)()) || void 0 === yF ? void 0 : yF.root.contains(LF)) || null !== LF.closest(".EntireInventoryWrapper");
+        rU(LF), ZF && rF.d.handOffHeldInput()
       }
-      navigate(kk) {
-        const mk = this.host.getState();
-        if ("Up" === kk && 0 === mk.focus.row && "chat" === mk.kind) return (0, wG.c)().stepHistory(), void this.host.setState({
-          ...mk
+      navigate(FF) {
+        const LF = this.host.getState();
+        if ("Up" === FF && 0 === LF.focus.row && "chat" === LF.kind) return (0, Iy.d)().stepHistory(), void this.host.setState({
+          ...LF
         });
-        const Gk = ((kk, mk, Gk, Qk) => {
-          if ("Left" === Gk || "Right" === Gk) {
-            const Qk = kk[mk.row].length,
-              hk = (mk.col + ("Right" === Gk ? 1 : -1) + Qk) % Qk,
-              ck = {
-                row: mk.row,
-                col: hk
+        const yF = ((FF, LF, yF, EF) => {
+          if ("Left" === yF || "Right" === yF) {
+            const EF = FF[LF.row].length,
+              VF = (LF.col + ("Right" === yF ? 1 : -1) + EF) % EF,
+              UF = {
+                row: LF.row,
+                col: VF
               };
             return {
-              pos: ck,
-              preferredX: mc(kk, ck)
+              pos: UF,
+              preferredX: dV(FF, UF)
             }
           }
-          const hk = (mk.row + ("Down" === Gk ? 1 : -1) + kk.length) % kk.length;
+          const VF = (LF.row + ("Down" === yF ? 1 : -1) + FF.length) % FF.length;
           return {
             pos: {
-              row: hk,
-              col: Gc(kk, hk, Qk)
+              row: VF,
+              col: FU(FF, VF, EF)
             },
-            preferredX: Qk
+            preferredX: EF
           }
-        })(jc(mk), mk.focus, kk, mk.preferredX);
+        })(HU(LF), LF.focus, FF, LF.preferredX);
         this.host.setState({
-          ...mk,
-          focus: Gk.pos,
-          preferredX: Gk.preferredX
+          ...LF,
+          focus: yF.pos,
+          preferredX: yF.preferredX
         })
       }
-      readNavDirection(kk) {
-        for (const mk of ek.z)
-          if (kk.isHeld(mk)) return mk;
-        return (0, ek.fb)((0, ek.m)(kk.leftStick, (0, Mk.i)().moveDeadzone))
+      readNavDirection(FF) {
+        for (const LF of JF.D)
+          if (FF.isHeld(LF)) return LF;
+        return (0, JF.fb)((0, JF.l)(FF.leftStick, (0, AF.h)().moveDeadzone))
       }
     }
-    const pc = ["Up", "Down", "Left", "Right"],
-      qc = new Set(["CapsLock", "Control", "Fn", "FnLock", "Hyper", "NumLock", "ScrollLock", "Shift", "Super"]);
-    const Cc = new class {
+    const bU = ["Up", "Down", "Left", "Right"],
+      vU = new Set(["CapsLock", "Control", "Fn", "FnLock", "Hyper", "NumLock", "ScrollLock", "Shift", "Super"]);
+    const QU = new class {
       constructor() {
-        this.state = dc, this.listeners = new Set, this.ownedField = null, this.pendingChatInput = null, this.pendingChatTimeout = 0, this.savedInputMode = null, this.editor = new ec(this), this.padInput = new lc(this, this.editor)
+        this.state = pU, this.listeners = new Set, this.ownedField = null, this.pendingChatInput = null, this.pendingChatTimeout = 0, this.savedInputMode = null, this.editor = new AU(this), this.padInput = new eU(this, this.editor)
       }
       getState() {
         return this.state
       }
-      setState(kk) {
-        const mk = kk.visible !== this.state.visible;
-        this.state = kk;
-        for (const Gk of this.listeners) Gk();
-        mk && dk.l.Ij(Xc.d, kk.visible)
+      setState(FF) {
+        const LF = FF.visible !== this.state.visible;
+        this.state = FF;
+        for (const yF of this.listeners) yF();
+        LF && HF.j.Hr(CU.d, FF.visible)
       }
-      subscribe(kk) {
-        return this.listeners.add(kk), () => {
-          this.listeners.delete(kk)
+      subscribe(FF) {
+        return this.listeners.add(FF), () => {
+          this.listeners.delete(FF)
         }
       }
       install() {
-        const kk = jk.d.register({
+        const FF = rF.d.register({
             name: "keyboard",
-            isActive: () => this.state.visible || (0, yk.k)(document.activeElement),
-            onFrame: kk => {
-              this.onFrame(kk)
+            isActive: () => this.state.visible || (0, jF.k)(document.activeElement),
+            onFrame: FF => {
+              this.onFrame(FF)
             },
             onDeactivate: () => {
               this.padInput.reset()
             },
-            wakePressActs: kk => pc.includes(kk) || !this.state.visible && kk === (0, Zk.h)("keyboardType")
+            wakePressActs: FF => bU.includes(FF) || !this.state.visible && FF === (0, NF.e)("keyboardType")
           }),
-          mk = kk => {
-            const mk = kk.target;
-            (0, yk.k)(mk) && (mk === this.pendingChatInput || (0, nk.l)() ? this.open(mk) : this.state.visible && mk !== this.state.target && (this.ownedField = null, this.hide()))
+          LF = FF => {
+            const LF = FF.target;
+            (0, jF.k)(LF) && (LF === this.pendingChatInput || (0, CF.j)() ? this.open(LF) : this.state.visible && LF !== this.state.target && (this.ownedField = null, this.hide()))
           },
-          Gk = () => {
+          yF = () => {
             setTimeout((() => {
               this.releaseLostField()
             }), 0)
           },
-          Qk = kk => {
-            kk.isTrusted && this.state.visible && (kk => !kk.repeat && !qc.has(kk.key) && !(0, Hc.b)(kk.key) && !/^(Audio|Media|Browser|Launch|Gamepad)/.test(kk.key))(kk) && this.hide()
+          EF = FF => {
+            FF.isTrusted && this.state.visible && (FF => !FF.repeat && !vU.has(FF.key) && !(0, UU.b)(FF.key) && !/^(Audio|Media|Browser|Launch|Gamepad)/.test(FF.key))(FF) && this.hide()
           },
-          hk = () => {
+          VF = () => {
             this.state.visible && this.setState({
               ...this.state,
-              ...Mc(this.state.target)
+              ...NU(this.state.target)
             })
           };
-        document.addEventListener("focusin", mk, !0), document.addEventListener("focusout", Gk, !0), window.addEventListener("keydown", Qk, !0), window.addEventListener("resize", hk);
-        const ck = dk.l.subscribe(vh.c, (() => {
+        document.addEventListener("focusin", LF, !0), document.addEventListener("focusout", yF, !0), window.addEventListener("keydown", EF, !0), window.addEventListener("resize", VF);
+        const UF = HF.j.subscribe(tV.d, (() => {
             this.openChat()
           })),
-          xk = dk.l.subscribe(Xc.h, (kk => {
-            this.openForField(kk)
+          ZF = HF.j.subscribe(CU.f, (FF => {
+            this.openForField(FF)
           }));
         return () => {
-          kk(), document.removeEventListener("focusin", mk, !0), document.removeEventListener("focusout", Gk, !0), window.removeEventListener("keydown", Qk, !0), window.removeEventListener("resize", hk), dk.l.unsubscribe(ck), dk.l.unsubscribe(xk), this.clearPendingChat(), this.hide(), this.ownedField = null
+          FF(), document.removeEventListener("focusin", LF, !0), document.removeEventListener("focusout", yF, !0), window.removeEventListener("keydown", EF, !0), window.removeEventListener("resize", VF), HF.j.unsubscribe(UF), HF.j.unsubscribe(ZF), this.clearPendingChat(), this.hide(), this.ownedField = null
         }
       }
       openChat() {
-        const kk = (0, wG.c)();
-        kk ? document.activeElement !== kk.input ? (this.clearPendingChat(), this.pendingChatInput = kk.input, this.pendingChatTimeout = window.setTimeout((() => {
+        const FF = (0, Iy.d)();
+        FF ? document.activeElement !== FF.input ? (this.clearPendingChat(), this.pendingChatInput = FF.input, this.pendingChatTimeout = window.setTimeout((() => {
           this.pendingChatInput = null
-        }), 250), kk.open()) : this.open(kk.input) : console.warn("controllerOpenChat with no chat mounted")
+        }), 250), FF.open()) : this.open(FF.input) : console.warn("controllerOpenChat with no chat mounted")
       }
-      openForField(kk) {
-        (0, yk.k)(kk) ? (document.activeElement !== kk && kk.focus(), document.activeElement === kk && this.open(kk)) : console.warn("controllerOpenKeyboard needs an editable input or textarea", kk)
+      openForField(FF) {
+        (0, jF.k)(FF) ? (document.activeElement !== FF && FF.focus(), document.activeElement === FF && this.open(FF)) : console.warn("controllerOpenKeyboard needs an editable input or textarea", FF)
       }
-      open(kk) {
-        var mk;
-        if (this.clearPendingChat(), this.ownedField = kk, this.state.visible && this.state.target === kk) return;
-        this.restoreInputMode(), (0, yk.r)(kk), this.savedInputMode = kk.getAttribute("inputmode"), kk.setAttribute("inputmode", "none");
-        const Gk = {
-          ...dc,
+      open(FF) {
+        var LF;
+        if (this.clearPendingChat(), this.ownedField = FF, this.state.visible && this.state.target === FF) return;
+        this.restoreInputMode(), (0, jF.q)(FF), this.savedInputMode = FF.getAttribute("inputmode"), FF.setAttribute("inputmode", "none");
+        const yF = {
+          ...pU,
           visible: !0,
-          target: kk,
-          kind: (0, wG.j)(kk) ? "chat" : null !== (mk = (0, wG.g)(kk).kind) && void 0 !== mk ? mk : null,
-          accentsFirst: (Qk = Uh.e.get().getCurrentLanguageCode(), Fh.has(Qk)),
-          ...Mc(kk)
+          target: FF,
+          kind: (0, Iy.l)(FF) ? "chat" : null !== (LF = (0, Iy.h)(FF).kind) && void 0 !== LF ? LF : null,
+          accentsFirst: (EF = JV.f.get().getCurrentLanguageCode(), jV.has(EF)),
+          ...NU(FF)
         };
-        var Qk;
-        const hk = jc(Gk),
-          ck = ((kk, mk) => {
-            for (let Gk = 0; Gk < kk.length; Gk++) {
-              const Qk = kk[Gk].findIndex((kk => "char" === kk.type && kk.char === mk));
-              if (-1 !== Qk) return {
-                row: Gk,
-                col: Qk
+        var EF;
+        const VF = HU(yF),
+          UF = ((FF, LF) => {
+            for (let yF = 0; yF < FF.length; yF++) {
+              const EF = FF[yF].findIndex((FF => "char" === FF.type && FF.char === LF));
+              if (-1 !== EF) return {
+                row: yF,
+                col: EF
               }
             }
             return null
-          })(hk, "q");
+          })(VF, "q");
         this.padInput.reset(), this.setState({
-          ...Gk,
-          focus: ck,
-          preferredX: mc(hk, ck)
+          ...yF,
+          focus: UF,
+          preferredX: dV(VF, UF)
         })
       }
       hide() {
-        this.state.visible && (this.restoreInputMode(), this.padInput.reset(), this.setState(dc))
+        this.state.visible && (this.restoreInputMode(), this.padInput.reset(), this.setState(pU))
       }
-      onFrame(kk) {
+      onFrame(FF) {
         if (this.releaseLostField()) return;
-        const mk = document.activeElement;
-        this.state.visible ? this.padInput.onVisibleFrame(kk) : (0, yk.k)(mk) && this.padInput.onHiddenFrame(kk, mk)
+        const LF = document.activeElement;
+        this.state.visible ? this.padInput.onVisibleFrame(FF) : (0, jF.k)(LF) && this.padInput.onHiddenFrame(FF, LF)
       }
       releaseLostField() {
-        const kk = this.ownedField;
-        return !(null === kk || kk.isConnected && document.activeElement === kk) && (this.ownedField = null, this.hide(), !0)
+        const FF = this.ownedField;
+        return !(null === FF || FF.isConnected && document.activeElement === FF) && (this.ownedField = null, this.hide(), !0)
       }
       clearPendingChat() {
         window.clearTimeout(this.pendingChatTimeout), this.pendingChatInput = null
       }
       restoreInputMode() {
         const {
-          target: kk
+          target: FF
         } = this.state;
-        kk && (null === this.savedInputMode ? kk.removeAttribute("inputmode") : kk.setAttribute("inputmode", this.savedInputMode), this.savedInputMode = null)
+        FF && (null === this.savedInputMode ? FF.removeAttribute("inputmode") : FF.setAttribute("inputmode", this.savedInputMode), this.savedInputMode = null)
       }
     };
-    var oc = Gk(12848),
-      Rc = Gk(5647),
-      Pc = Gk(1500);
-    const Lc = new Map(th.map((kk => {
+    var MU = yF(12832),
+      wU = yF(5620),
+      aU = yF(1546);
+    const RU = new Map(hV.map((FF => {
         let {
-          command: mk,
-          action: Gk
-        } = kk;
-        return [mk, Gk]
+          command: LF,
+          action: yF
+        } = FF;
+        return [LF, yF]
       }))),
-      ic = {
+      qU = {
         letters: "ABC",
         accents: "\xe0\xe9",
         symbols: "&123"
       },
-      Ic = {
+      gU = {
         chat: "controller:keyboardTargetChat",
         sign: "controller:keyboardTargetSign",
         nameTag: "controller:keyboardTargetNameTag",
         book: "controller:keyboardTargetBook",
-        jj: "controller:keyboardTargetBookTitle"
+        ON: "controller:keyboardTargetBookTitle"
       },
-      Tc = kk => {
-        const mk = (() => {
-          const [, kk] = (0, Yk.useReducer)((kk => kk + 1), 0);
-          return kk
+      fU = FF => {
+        const LF = (() => {
+          const [, FF] = (0, KF.useReducer)((FF => FF + 1), 0);
+          return FF
         })();
-        (0, Yk.useEffect)((() => {
-          if (!kk) return;
-          const Gk = ["input", "select", "selectionchange", "keyup", "pointerup"];
-          for (const hk of Gk) kk.addEventListener(hk, mk);
-          document.addEventListener("selectionchange", mk);
-          const Qk = new MutationObserver(mk);
-          return Qk.observe(kk, {
+        (0, KF.useEffect)((() => {
+          if (!FF) return;
+          const yF = ["input", "select", "selectionchange", "keyup", "pointerup"];
+          for (const VF of yF) FF.addEventListener(VF, LF);
+          document.addEventListener("selectionchange", LF);
+          const EF = new MutationObserver(LF);
+          return EF.observe(FF, {
             attributeFilter: ["placeholder"]
           }), () => {
-            Qk.disconnect();
-            for (const Qk of Gk) kk.removeEventListener(Qk, mk);
-            document.removeEventListener("selectionchange", mk)
+            EF.disconnect();
+            for (const EF of yF) FF.removeEventListener(EF, LF);
+            document.removeEventListener("selectionchange", LF)
           }
-        }), [kk, mk])
+        }), [FF, LF])
       },
-      vc = kk => {
-        kk.preventDefault()
+      tU = FF => {
+        FF.preventDefault()
       },
-      Sc = kk => {
-        "mouse" !== kk.pointerType && kk.preventDefault()
+      XU = FF => {
+        "mouse" !== FF.pointerType && FF.preventDefault()
       },
-      uc = () => {
-        var kk;
+      kU = () => {
+        var FF;
         const {
-          t: mk
-        } = (0, hk.F)(), Gk = (() => {
-          const [kk, mk] = (0, Yk.useState)(Cc.getState());
-          return (0, Yk.useEffect)((() => Cc.subscribe((() => {
-            mk(Cc.getState())
-          }))), []), kk
-        })(), Qk = (0, nk.z)(), ck = (0, Yk.useRef)(null);
-        (0, Mk.r)(), (0, nk.C)(), (0, Yk.useEffect)((() => {
-          const kk = Cc.install(),
-            mk = null;
+          t: LF
+        } = (0, VF.H)(), yF = (() => {
+          const [FF, LF] = (0, KF.useState)(QU.getState());
+          return (0, KF.useEffect)((() => QU.subscribe((() => {
+            LF(QU.getState())
+          }))), []), FF
+        })(), EF = (0, CF.A)(), UF = (0, KF.useRef)(null);
+        (0, AF.p)(), (0, CF.B)(), (0, KF.useEffect)((() => {
+          const FF = QU.install(),
+            LF = null;
           return () => {
-            kk(), null === mk || void 0 === mk || mk()
+            FF(), null === LF || void 0 === LF || LF()
           }
         }), []);
-        const xk = (0, oc.p)(),
-          Hk = Gk.visible && "chat" === Gk.kind ? Gk.target : null;
-        Tc(Hk);
-        const Jk = null !== (kk = null === Hk || void 0 === Hk ? void 0 : Hk.value) && void 0 !== kk ? kk : "",
-          dk = (0, Jc.e)(Jk, Jk.startsWith("/") ? (0, Rc.g)() : [], Jc.f.length),
-          jk = Jk.startsWith("/"),
-          ek = jk ? Jc.f.map(((kk, mk) => {
-            var Gk;
-            return null !== (Gk = dk[mk]) && void 0 !== Gk ? Gk : ""
-          })) : xk;
-        if ((0, Yk.useEffect)((() => {
-            Cc.editor.setPhraseRow(ek, jk)
-          })), (0, Yk.useEffect)((() => {
-            const kk = ck.current;
-            if (kk) return kk.addEventListener("touchstart", vc, {
+        const ZF = (0, MU.r)(),
+          pF = yF.visible && "chat" === yF.kind ? yF.target : null;
+        fU(pF);
+        const uF = null !== (FF = null === pF || void 0 === pF ? void 0 : pF.value) && void 0 !== FF ? FF : "",
+          HF = (0, ZU.e)(uF, uF.startsWith("/") ? (0, wU.h)() : [], ZU.g.length),
+          rF = uF.startsWith("/"),
+          JF = rF ? ZU.g.map(((FF, LF) => {
+            var yF;
+            return null !== (yF = HF[LF]) && void 0 !== yF ? yF : ""
+          })) : ZF;
+        if ((0, KF.useEffect)((() => {
+            QU.editor.setPhraseRow(JF, rF)
+          })), (0, KF.useEffect)((() => {
+            const FF = UF.current;
+            if (FF) return FF.addEventListener("touchstart", tU, {
               passive: !1
             }), () => {
-              kk.removeEventListener("touchstart", vc)
+              FF.removeEventListener("touchstart", tU)
             }
-          }), [Gk.visible]), !Gk.visible) return null;
-        const Xk = jc(Gk),
-          Uk = kc(Xk),
-          gk = kk => "char" === kk.type ? xc(kk.char, Gk.page, Gk.shift) : "phrase" === kk.type ? ek[kk.phraseIndex] : (kk => {
-            switch (kk) {
+          }), [yF.visible]), !yF.visible) return null;
+        const GF = HU(yF),
+          eF = iV(GF),
+          bF = FF => "char" === FF.type ? VU(FF.char, yF.page, yF.shift) : "phrase" === FF.type ? JF[FF.phraseIndex] : (FF => {
+            switch (FF) {
               case "backspace":
                 return "\u232b";
               case "shift":
-                return "caps" === Gk.shift ? "\u21ea" : "\u21e7";
+                return "caps" === yF.shift ? "\u21ea" : "\u21e7";
               case "page":
               case "otherPage":
-                return ic[fh(Gk.page, Gk.accentsFirst)[kk]];
+                return qU[YV(yF.page, yF.accentsFirst)[FF]];
               case "space":
-                return mk("controller:keyboardSpace");
+                return LF("controller:keyboardSpace");
               case "caretLeft":
                 return "\u2190";
               case "caretRight":
@@ -3931,390 +3835,390 @@ export const modules = {
               case "newline":
                 return "\u21b5";
               case "submit":
-                return mk("chat" === Gk.kind ? "controller:keyboardSend" : "controller:keyboardDone");
+                return LF("chat" === yF.kind ? "controller:keyboardSend" : "controller:keyboardDone");
               case "close":
                 return "\u2715";
               case "channel":
                 return "\u21c4"
             }
-          })(kk.command),
-          lk = kk => {
-            Cc.editor.pressKey(kk)
+          })(FF.command),
+          vF = FF => {
+            QU.editor.pressKey(FF)
           };
-        return (0, bk.jsxs)(Pc.c, {
+        return (0, hF.jsxs)(aU.d, {
           level: 3,
-          ref: ck,
-          className: Kk()(wG.n, "top" === Gk.placement ? "PadKeyboardTop" : "PadKeyboardBottom", {
-            PadKeyboardMultiline: Gk.target instanceof HTMLTextAreaElement
+          ref: UF,
+          className: mF()(Iy.q, "top" === yF.placement ? "PadKeyboardTop" : "PadKeyboardBottom", {
+            PadKeyboardMultiline: yF.target instanceof HTMLTextAreaElement
           }),
           style: {
-            "--pad-keyboard-rows": Xk.length,
-            "--pad-keyboard-height": `${Gk.maxHeightPx}px`
+            "--pad-keyboard-rows": GF.length,
+            "--pad-keyboard-height": `${yF.maxHeightPx}px`
           },
-          onPointerDown: Sc,
-          onMouseDown: vc,
-          children: [(0, bk.jsx)(Dc, {
-            target: Gk.target,
-            label: Gk.kind ? mk(Ic[Gk.kind]) : Gk.target.placeholder || mk("controller:keyboardTargetText")
-          }), (0, bk.jsx)("div", {
+          onPointerDown: XU,
+          onMouseDown: tU,
+          children: [(0, hF.jsx)(PU, {
+            target: yF.target,
+            label: yF.kind ? LF(gU[yF.kind]) : yF.target.placeholder || LF("controller:keyboardTargetText")
+          }), (0, hF.jsx)("div", {
             className: "PadKeyboardRows",
-            children: Xk.map(((kk, mk) => (0, bk.jsx)("div", {
-              className: Kk()("PadKeyboardRow", {
-                PadKeyboardPhraseRow: "phrase" === kk[0].type
+            children: GF.map(((FF, LF) => (0, hF.jsx)("div", {
+              className: mF()("PadKeyboardRow", {
+                PadKeyboardPhraseRow: "phrase" === FF[0].type
               }),
-              children: kk.map(((kk, hk) => {
-                const ck = Qk && Gk.focus.row === mk && Gk.focus.col === hk,
-                  xk = "command" === kk.type ? Lc.get(kk.command) : void 0;
-                return (0, bk.jsx)("div", {
+              children: FF.map(((FF, VF) => {
+                const UF = EF && yF.focus.row === LF && yF.focus.col === VF,
+                  ZF = "command" === FF.type ? RU.get(FF.command) : void 0;
+                return (0, hF.jsx)("div", {
                   className: "PadKeyboardKeySlot",
                   style: {
-                    width: kk.width / Uk * 100 + "%"
+                    width: FF.width / eF * 100 + "%"
                   },
-                  children: (0, bk.jsxs)(Pc.c, {
+                  children: (0, hF.jsxs)(aU.d, {
                     level: 2,
-                    className: Kk()("PadKeyboardKey", {
-                      PadKeyboardKeyFocused: ck,
-                      PadKeyboardKeyCommand: "command" === kk.type,
-                      PadKeyboardKeyPhrase: "phrase" === kk.type,
-                      PadKeyboardKeyActive: "command" === kk.type && "shift" === kk.command && "off" !== Gk.shift,
-                      PadKeyboardKeySubmit: "command" === kk.type && "submit" === kk.command
+                    className: mF()("PadKeyboardKey", {
+                      PadKeyboardKeyFocused: UF,
+                      PadKeyboardKeyCommand: "command" === FF.type,
+                      PadKeyboardKeyPhrase: "phrase" === FF.type,
+                      PadKeyboardKeyActive: "command" === FF.type && "shift" === FF.command && "off" !== yF.shift,
+                      PadKeyboardKeySubmit: "command" === FF.type && "submit" === FF.command
                     }),
                     role: "button",
                     onClick: () => {
-                      lk({
-                        row: mk,
-                        col: hk
+                      vF({
+                        row: LF,
+                        col: VF
                       })
                     },
-                    onTouchEnd: kk => {
-                      var Gk, Qk;
-                      kk.preventDefault(), Gk = kk.changedTouches[0], Qk = kk.currentTarget.getBoundingClientRect(), Gk && Gk.clientX >= Qk.left && Gk.clientX <= Qk.right && Gk.clientY >= Qk.top && Gk.clientY <= Qk.bottom && lk({
-                        row: mk,
-                        col: hk
+                    onTouchEnd: FF => {
+                      var yF, EF;
+                      FF.preventDefault(), yF = FF.changedTouches[0], EF = FF.currentTarget.getBoundingClientRect(), yF && yF.clientX >= EF.left && yF.clientX <= EF.right && yF.clientY >= EF.top && yF.clientY <= EF.bottom && vF({
+                        row: LF,
+                        col: VF
                       })
                     },
-                    children: [(0, bk.jsx)("span", {
+                    children: [(0, hF.jsx)("span", {
                       className: "PadKeyboardKeyLabel",
-                      children: gk(kk)
-                    }), Qk && xk && (0, bk.jsx)(Ch, {
+                      children: bF(FF)
+                    }), EF && ZF && (0, hF.jsx)(QV, {
                       className: "PadKeyboardKeyGlyph",
-                      glyph: (0, Zk.h)(xk)
+                      glyph: (0, NF.e)(ZF)
                     })]
                   })
-                }, hk)
+                }, VF)
               }))
-            }, mk)))
+            }, LF)))
           })]
         })
       },
-      Dc = kk => {
+      PU = FF => {
         let {
-          target: mk,
-          label: Gk
-        } = kk;
-        Tc(mk);
-        const Qk = (0, Yk.useRef)(null),
-          hk = (0, Yk.useRef)(null),
-          ck = mk instanceof HTMLTextAreaElement;
-        (0, Yk.useLayoutEffect)((() => {
-          const kk = Qk.current,
-            mk = hk.current;
-          ck ? kk.scrollTop = mk.offsetTop - kk.clientHeight / 2 : kk.scrollLeft = mk.offsetLeft - kk.clientWidth / 2
+          target: LF,
+          label: yF
+        } = FF;
+        fU(LF);
+        const EF = (0, KF.useRef)(null),
+          VF = (0, KF.useRef)(null),
+          UF = LF instanceof HTMLTextAreaElement;
+        (0, KF.useLayoutEffect)((() => {
+          const FF = EF.current,
+            LF = VF.current;
+          UF ? FF.scrollTop = LF.offsetTop - FF.clientHeight / 2 : FF.scrollLeft = LF.offsetLeft - FF.clientWidth / 2
         }));
         const {
-          value: xk,
-          start: Hk,
-          end: Jk
-        } = (0, yk.s)(mk), dk = "password" === mk.type ? "\u2022".repeat(xk.length) : xk;
-        return (0, bk.jsxs)(Pc.c, {
+          value: ZF,
+          start: pF,
+          end: uF
+        } = (0, jF.r)(LF), HF = "password" === LF.type ? "\u2022".repeat(ZF.length) : ZF;
+        return (0, hF.jsxs)(aU.d, {
           level: 2,
           className: "PadKeyboardPreview",
-          children: [(0, bk.jsx)("div", {
+          children: [(0, hF.jsx)("div", {
             className: "PadKeyboardPreviewLabel SmallTextBold",
-            children: Gk
-          }), (0, bk.jsxs)("div", {
-            ref: Qk,
-            className: Kk()("PadKeyboardPreviewText", {
-              PadKeyboardPreviewMultiline: ck
+            children: yF
+          }), (0, hF.jsxs)("div", {
+            ref: EF,
+            className: mF()("PadKeyboardPreviewText", {
+              PadKeyboardPreviewMultiline: UF
             }),
-            children: [(0, bk.jsx)("span", {
-              children: dk.slice(0, Hk)
-            }), (0, bk.jsx)("span", {
-              ref: hk,
+            children: [(0, hF.jsx)("span", {
+              children: HF.slice(0, pF)
+            }), (0, hF.jsx)("span", {
+              ref: VF,
               className: "PadKeyboardCaret"
-            }), Hk !== Jk && (0, bk.jsx)("span", {
+            }), pF !== uF && (0, hF.jsx)("span", {
               className: "PadKeyboardPreviewSelection",
-              children: dk.slice(Hk, Jk)
-            }), (0, bk.jsx)("span", {
-              children: dk.slice(Jk)
-            }), 0 === dk.length && mk.placeholder && mk.placeholder !== Gk && (0, bk.jsx)("span", {
+              children: HF.slice(pF, uF)
+            }), (0, hF.jsx)("span", {
+              children: HF.slice(uF)
+            }), 0 === HF.length && LF.placeholder && LF.placeholder !== yF && (0, hF.jsx)("span", {
               className: "PadKeyboardPreviewPlaceholder",
-              children: mk.placeholder
+              children: LF.placeholder
             })]
           })]
         })
       };
-    var ac = Gk(1830),
-      wc = Gk(6413);
-    const Ec = function() {
-        for (var kk = arguments.length, mk = new Array(kk), Gk = 0; Gk < kk; Gk++) mk[Gk] = arguments[Gk];
-        return mk.map(Zk.h)
+    var nU = yF(1842),
+      IU = yF(6397);
+    const DU = function() {
+        for (var FF = arguments.length, LF = new Array(FF), yF = 0; yF < FF; yF++) LF[yF] = arguments[yF];
+        return LF.map(NF.e)
       },
-      Yc = (kk, mk) => {
-        const Gk = rG(kk);
-        return Gk ? [{
-          glyphs: [Gk],
-          labelKey: mk
+      WU = (FF, LF) => {
+        const yF = xy(FF);
+        return yF ? [{
+          glyphs: [yF],
+          labelKey: LF
         }] : []
       },
-      Oc = [".BottomMiddleElements", ".BottomLeftElements > *", ".BottomRightElements > *", ".MiddleTextBottom .MiddleText"],
-      Kc = "--pad-hint-bar-clearance",
-      bc = "[data-pad-hint-bar-avoid]",
-      tc = kk => {
-        const mk = [];
-        for (const Gk of kk)(0, sk.o)(Gk) && mk.push(Gk.getBoundingClientRect());
-        return mk
+      KU = [".BottomMiddleElements", ".BottomLeftElements > *", ".BottomRightElements > *", ".MiddleTextBottom .MiddleText"],
+      cU = "--pad-hint-bar-clearance",
+      mU = "[data-pad-hint-bar-avoid]",
+      hU = FF => {
+        const LF = [];
+        for (const yF of FF)(0, iF.m)(yF) && LF.push(yF.getBoundingClientRect());
+        return LF
       },
-      Bc = kk => {
-        if (!kk) return null;
-        const mk = (0, ZQ.d)(),
-          Gk = mk ? tc(((kk, mk) => {
-            const Gk = kk.closest(bc);
-            return Gk ? [Gk] : ("popup" === mk ? document : kk).querySelectorAll(bc)
-          })(mk.root, mk.layer.kind)) : [],
-          Qk = !mk || mk.root.hasAttribute("data-pad-shows-hud");
-        if (((0, wc.i)(null === mk || void 0 === mk ? void 0 : mk.layer.kind, (0, wc.j)()) || Qk) && Gk.push(...tc(document.querySelectorAll(Oc.join(",")))), 0 === Gk.length) return null;
+      zU = FF => {
+        if (!FF) return null;
+        const LF = (0, uE.f)(),
+          yF = LF ? hU(((FF, LF) => {
+            const yF = FF.closest(mU);
+            return yF ? [yF] : ("popup" === LF ? document : FF).querySelectorAll(mU)
+          })(LF.root, LF.layer.kind)) : [],
+          EF = !LF || LF.root.hasAttribute("data-pad-shows-hud");
+        if (((0, IU.i)(null === LF || void 0 === LF ? void 0 : LF.layer.kind, (0, IU.j)()) || EF) && yF.push(...hU(document.querySelectorAll(KU.join(",")))), 0 === yF.length) return null;
         const {
-          width: hk,
-          height: ck
-        } = kk.getBoundingClientRect(), xk = window.innerHeight - 8, Hk = (0, wc.r)(xk, {
-          width: hk,
-          height: ck
-        }, window.innerWidth / 2, Gk, 8);
-        return Hk === xk ? null : Math.round(window.innerHeight - Hk)
+          width: VF,
+          height: UF
+        } = FF.getBoundingClientRect(), ZF = window.innerHeight - 8, pF = (0, IU.o)(ZF, {
+          width: VF,
+          height: UF
+        }, window.innerWidth / 2, yF, 8);
+        return pF === ZF ? null : Math.round(window.innerHeight - pF)
       },
-      Nc = kk => {
-        const mk = document.documentElement.style,
-          Gk = kk ? `${Math.round(window.innerHeight-kk.getBoundingClientRect().top)}px` : "";
-        mk.getPropertyValue(Kc) !== Gk && (Gk ? mk.setProperty(Kc, Gk) : mk.removeProperty(Kc))
+      BU = FF => {
+        const LF = document.documentElement.style,
+          yF = FF ? `${Math.round(window.innerHeight-FF.getBoundingClientRect().top)}px` : "";
+        LF.getPropertyValue(cU) !== yF && (yF ? LF.setProperty(cU, yF) : LF.removeProperty(cU))
       },
-      Wc = () => {
+      oU = () => {
         const {
-          t: kk
-        } = (0, hk.F)(), {
-          hideButtonHints: mk
-        } = (0, Mk.r)(), Gk = (0, nk.z)(), [Qk, ck] = (0, Yk.useState)(!1), [xk, dk] = (0, Yk.useState)([]), [Xk, Uk] = (0, Yk.useState)(null), gk = (0, Yk.useRef)(null), lk = (0, Yk.useRef)(null);
-        (0, Xh.h)(Xc.d, (kk => {
-          ck(kk)
-        })), (0, Xh.h)(wc.n, (() => {
-          var kk;
-          null === (kk = lk.current) || void 0 === kk || kk.call(lk)
+          t: FF
+        } = (0, VF.H)(), {
+          hideButtonHints: LF
+        } = (0, AF.p)(), yF = (0, CF.A)(), [EF, UF] = (0, KF.useState)(!1), [ZF, HF] = (0, KF.useState)([]), [GF, eF] = (0, KF.useState)(null), bF = (0, KF.useRef)(null), vF = (0, KF.useRef)(null);
+        (0, CV.f)(CU.d, (FF => {
+          UF(FF)
+        })), (0, CV.f)(IU.n, (() => {
+          var FF;
+          null === (FF = vF.current) || void 0 === FF || FF.call(vF)
         }));
-        const pk = Gk && !mk && !Qk;
-        return (0, Yk.useEffect)((() => {
-          if (!pk) return;
-          let kk = null;
-          const mk = () => {
-            const mk = (() => {
-                var kk;
-                const mk = jk.d.getActiveConsumerName(),
-                  Gk = (0, wc.h)();
-                if (Gk) {
-                  const kk = (0, Zk.h)(Gk),
-                    mk = "emoteWheel" === Gk && "wheel" === (0, Mk.i)().emoteButton || !(0, ek.G)(jk.d.getLastFrame().values, kk) ? {
-                      glyphs: Ec("menuConfirm"),
+        const QF = yF && !LF && !EF;
+        return (0, KF.useEffect)((() => {
+          if (!QF) return;
+          let FF = null;
+          const LF = () => {
+            const LF = (() => {
+                var FF;
+                const LF = rF.d.getActiveConsumerName(),
+                  yF = (0, IU.e)();
+                if (yF) {
+                  const FF = (0, NF.e)(yF),
+                    LF = "emoteWheel" === yF && "wheel" === (0, AF.h)().emoteButton || !(0, JF.J)(rF.d.getLastFrame().values, FF) ? {
+                      glyphs: DU("menuConfirm"),
                       labelKey: "controller:menusSelect"
                     } : {
-                      glyphs: [kk],
+                      glyphs: [FF],
                       labelKey: "controller:wheelReleaseToPick"
                     };
                   return [{
-                    glyphs: [(0, Zk.w)(kk)],
+                    glyphs: [(0, NF.x)(FF)],
                     labelKey: "controller:wheelChoose"
-                  }, mk, {
-                    glyphs: Ec("menuBack"),
+                  }, LF, {
+                    glyphs: DU("menuBack"),
                     labelKey: "controller:wheelClose"
                   }]
                 }
-                const Qk = (0, ZQ.d)();
-                if (!Qk || "focus" !== mk && "cursor" !== mk) return (0, wc.e)(Zk.h);
-                const hk = [],
-                  ck = {
-                    glyphs: Ec("menuBack"),
+                const EF = (0, uE.f)();
+                if (!EF || "focus" !== LF && "cursor" !== LF) return (0, IU.c)(NF.e);
+                const VF = [],
+                  UF = {
+                    glyphs: DU("menuBack"),
                     labelKey: "controller:menusBack"
                   },
-                  xk = (0, Vk.u)(Qk.root),
-                  Hk = xk ? !(0, sk.t)(xk) : Boolean(Qk.layer.close),
-                  dk = !xk && Qk.layer.closeLabelKey ? Qk.layer.closeLabelKey : ck.labelKey,
-                  nk = Hk ? [{
-                    ...ck,
-                    labelKey: dk
+                  ZF = (0, SF.w)(EF.root),
+                  pF = ZF ? !(0, iF.o)(ZF) : Boolean(EF.layer.close),
+                  HF = !ZF && EF.layer.closeLabelKey ? EF.layer.closeLabelKey : UF.labelKey,
+                  CF = pF ? [{
+                    ...UF,
+                    labelKey: HF
                   }] : [],
-                  Xk = OG(Qk.layer.kind) ? [{
-                    glyphs: Ec("chat"),
+                  GF = Ky(EF.layer.kind) ? [{
+                    glyphs: DU("chat"),
                     labelKey: "controller:menusQuickChat"
                   }] : [];
-                if ("cursor" === mk) return hk.push({
-                  glyphs: Ec("menuConfirm"),
+                if ("cursor" === LF) return VF.push({
+                  glyphs: DU("menuConfirm"),
                   labelKey: "controller:menusClick"
-                }), hk.push({
-                  glyphs: Ec("menuSecondary"),
+                }), VF.push({
+                  glyphs: DU("menuSecondary"),
                   labelKey: "controller:menusRightClick"
-                }), hk.push(...nk), hk.push(...Xk), hk.push({
+                }), VF.push(...CF), VF.push(...GF), VF.push({
                   glyphs: ["RightStick"],
                   labelKey: "controller:menusScroll"
-                }), PQ() && hk.push({
-                  glyphs: Ec("menuToggleCursor"),
+                }), aE() && VF.push({
+                  glyphs: DU("menuToggleCursor"),
                   labelKey: "controller:menusFocusMode"
-                }), hk;
-                const Uk = rQ.getFocused();
-                Uk && (0, vQ.b)(Uk) ? hk.push({
+                }), VF;
+                const eF = xE.getFocused();
+                eF && (0, tE.d)(eF) ? VF.push({
                   glyphs: ["Left", "Right"],
                   labelKey: "controller:menusAdjust"
-                }) : Uk && (0, Vk.C)(Uk) ? hk.push({
+                }) : eF && (0, SF.C)(eF) ? VF.push({
                   glyphs: [],
                   labelKey: "controller:menusUseMouse"
-                }) : hk.push({
-                  glyphs: Ec("menuConfirm"),
+                }) : VF.push({
+                  glyphs: DU("menuConfirm"),
                   labelKey: "controller:menusSelect"
                 });
-                const gk = Uk ? null === (kk = pG(Uk)) || void 0 === kk ? void 0 : kk.dataset.padSecondary : void 0;
-                gk && hk.push({
-                  glyphs: Ec("menuSecondary"),
-                  labelKey: gk
-                }), hk.push(...null !== Uk && void 0 !== Uk && Uk.closest("[data-pad-friends-column]") ? [ck] : nk), hk.push(...Xk);
-                const lk = "home" === Qk.layer.kind;
-                if (GQ(Qk.root) || !NG(Qk.root) && !QQ(Qk) ? lk && hk.push({
-                    glyphs: Ec("menuTabPrevious", "menuTabNext"),
+                const bF = eF ? null === (FF = by(eF)) || void 0 === FF ? void 0 : FF.dataset.padSecondary : void 0;
+                bF && VF.push({
+                  glyphs: DU("menuSecondary"),
+                  labelKey: bF
+                }), VF.push(...null !== eF && void 0 !== eF && eF.closest("[data-pad-friends-column]") ? [UF] : CF), VF.push(...GF);
+                const vF = "home" === EF.layer.kind;
+                if (FE(EF.root) || !By(EF.root) && !LE(EF) ? vF && VF.push({
+                    glyphs: DU("menuTabPrevious", "menuTabNext"),
                     labelKey: "controller:menusRows"
-                  }) : hk.push({
-                    glyphs: Ec("menuTabPrevious", "menuTabNext"),
+                  }) : VF.push({
+                    glyphs: DU("menuTabPrevious", "menuTabNext"),
                     labelKey: "controller:menusTabs"
-                  }), lk && (hk.push(...Yc("inventory", "controller:menusFriends")), gk || hk.push({
-                    glyphs: Ec("menuSecondary"),
+                  }), vF && (VF.push(...WU("inventory", "controller:menusFriends")), bF || VF.push({
+                    glyphs: DU("menuSecondary"),
                     labelKey: "controller:menusSearch"
-                  }), hk.push(...Yc("pause", "general:menu")), hk.push(...Yc("leaderboard", "controller:menusNotifications"))), "inGame" === Jk.b.get("gameState") && "popup" !== Qk.layer.kind && (0, ZG.s)()) {
-                  const kk = (0, MG.l)(jG.f.stack()) && mQ();
-                  hk.push(...Yc("leaderboard", kk ? "controller:menusLobby" : "controller:menusClose"))
+                  }), VF.push(...WU("pause", "general:menu")), VF.push(...WU("leaderboard", "controller:menusNotifications"))), "inGame" === uF.b.get("gameState") && "popup" !== EF.layer.kind && (0, uy.q)()) {
+                  const FF = (0, Ny.q)(Hy.e.stack()) && dy();
+                  VF.push(...WU("leaderboard", FF ? "controller:menusLobby" : "controller:menusClose"))
                 }
-                return hk.push({
-                  glyphs: Ec("menuToggleCursor"),
+                return VF.push({
+                  glyphs: DU("menuToggleCursor"),
                   labelKey: "controller:menusCursorMode"
-                }), hk
+                }), VF
               })(),
-              Gk = Bc(gk.current),
-              Qk = ((kk, mk) => `${kk.map((kk=>`${kk.glyphs.join("+")}:${kk.labelKey}`)).join("|")}@${mk}`)(mk, Gk);
-            Qk !== kk && (kk = Qk, (0, Hk.unstable_batchedUpdates)((() => {
-              dk(mk), Uk(Gk)
-            }))), Nc(gk.current)
+              yF = zU(bF.current),
+              EF = ((FF, LF) => `${FF.map((FF=>`${FF.glyphs.join("+")}:${FF.labelKey}`)).join("|")}@${LF}`)(LF, yF);
+            EF !== FF && (FF = EF, (0, pF.unstable_batchedUpdates)((() => {
+              HF(LF), eF(yF)
+            }))), BU(bF.current)
           };
-          mk(), lk.current = mk;
-          const Gk = requestAnimationFrame(mk),
-            Qk = setInterval(mk, 150);
+          LF(), vF.current = LF;
+          const yF = requestAnimationFrame(LF),
+            EF = setInterval(LF, 150);
           return () => {
-            lk.current = null, cancelAnimationFrame(Gk), clearInterval(Qk), Nc(null)
+            vF.current = null, cancelAnimationFrame(yF), clearInterval(EF), BU(null)
           }
-        }), [pk]), (0, Yk.useLayoutEffect)((() => {
-          if (!pk) return;
-          if (0 === xk.length) return void Nc(null);
-          const kk = Bc(gk.current);
-          kk === Xk ? Nc(gk.current) : Uk(kk)
-        }), [pk, xk, Xk]), pk && 0 !== xk.length ? (0, bk.jsx)("div", {
-          ref: gk,
+        }), [QF]), (0, KF.useLayoutEffect)((() => {
+          if (!QF) return;
+          if (0 === ZF.length) return void BU(null);
+          const FF = zU(bF.current);
+          FF === GF ? BU(bF.current) : eF(FF)
+        }), [QF, ZF, GF]), QF && 0 !== ZF.length ? (0, hF.jsx)("div", {
+          ref: bF,
           className: "PadButtonHintBar SmallTextBold",
-          style: null === Xk ? void 0 : {
-            bottom: Xk
+          style: null === GF ? void 0 : {
+            bottom: GF
           },
           "aria-hidden": !0,
-          children: xk.map((mk => (0, bk.jsxs)("div", {
+          children: ZF.map((LF => (0, hF.jsxs)("div", {
             className: "PadButtonHint",
-            children: [mk.glyphs.map((kk => (0, bk.jsx)(Ch, {
-              glyph: kk,
+            children: [LF.glyphs.map((FF => (0, hF.jsx)(QV, {
+              glyph: FF,
               className: "PadButtonHintGlyph"
-            }, kk))), (0, bk.jsx)("span", {
-              children: kk(mk.labelKey)
+            }, FF))), (0, hF.jsx)("span", {
+              children: FF(LF.labelKey)
             })]
-          }, mk.labelKey)))
+          }, LF.labelKey)))
         }) : null
       };
-    var Vc = Gk(2308);
-    const zc = [sk.b, "label", "[data-pad-slider]"].join(","),
-      Ac = "data-pad-cursor-probe",
-      yc = kk => {
-        var mk;
-        const Gk = (kk => {
-          const mk = [];
-          for (let Qk = kk; Qk && Qk !== document.body && Qk !== document.documentElement && (mk.push(Qk), !(mk.length > 8)); Qk = Qk.parentElement);
-          const Gk = document.documentElement.classList.contains(nk.t) ? mk[mk.length - 1] : void 0;
-          null === Gk || void 0 === Gk || Gk.setAttribute(Ac, "");
+    var sU = yF(2384);
+    const SU = [iF.c, "label", "[data-pad-slider]"].join(","),
+      lU = "data-pad-cursor-probe",
+      OU = FF => {
+        var LF;
+        const yF = (FF => {
+          const LF = [];
+          for (let EF = FF; EF && EF !== document.body && EF !== document.documentElement && (LF.push(EF), !(LF.length > 8)); EF = EF.parentElement);
+          const yF = document.documentElement.classList.contains(CF.t) ? LF[LF.length - 1] : void 0;
+          null === yF || void 0 === yF || yF.setAttribute(lU, "");
           try {
-            return mk.map((kk => ({
-              element: kk,
-              cursor: getComputedStyle(kk).cursor
+            return LF.map((FF => ({
+              element: FF,
+              cursor: getComputedStyle(FF).cursor
             })))
           } finally {
-            null === Gk || void 0 === Gk || Gk.removeAttribute(Ac)
+            null === yF || void 0 === yF || yF.removeAttribute(lU)
           }
-        })(kk);
-        if ("pointer" !== (null === (mk = Gk[0]) || void 0 === mk ? void 0 : mk.cursor)) return null;
-        let Qk = 0;
-        for (; Qk + 1 < Gk.length && "pointer" === Gk[Qk + 1].cursor;) Qk++;
-        return Gk[Qk].element
+        })(FF);
+        if ("pointer" !== (null === (LF = yF[0]) || void 0 === LF ? void 0 : LF.cursor)) return null;
+        let EF = 0;
+        for (; EF + 1 < yF.length && "pointer" === yF[EF + 1].cursor;) EF++;
+        return yF[EF].element
       },
-      Fc = (kk, mk, Gk, Qk) => {
-        const hk = Qk.root.contains(kk) ? Qk.root : null;
-        for (let ck = kk; ck && ck !== document.body && ck !== document.documentElement; ck = ck.parentElement) {
-          if (ck instanceof HTMLElement && Ik(ck, mk) && Dk(ck, mk, Gk)) return ck;
-          if (ck === hk) break
+      jU = (FF, LF, yF, EF) => {
+        const VF = EF.root.contains(FF) ? EF.root : null;
+        for (let UF = FF; UF && UF !== document.body && UF !== document.documentElement; UF = UF.parentElement) {
+          if (UF instanceof HTMLElement && fF(UF, LF) && nF(UF, LF, yF)) return UF;
+          if (UF === VF) break
         }
-        return "home" === Qk.layer.kind || "gamePage" === Qk.layer.kind ? ((kk, mk) => {
-          const Gk = document.scrollingElement;
-          return Gk instanceof HTMLElement && ![document.documentElement, document.body].some((mk => {
-            const Gk = getComputedStyle(mk),
-              Qk = "y" === kk ? Gk.overflowY : Gk.overflowX;
-            return "hidden" === Qk || "clip" === Qk
-          })) && Dk(Gk, kk, mk) ? Gk : null
-        })(mk, Gk) : null
+        return "home" === EF.layer.kind || "gamePage" === EF.layer.kind ? ((FF, LF) => {
+          const yF = document.scrollingElement;
+          return yF instanceof HTMLElement && ![document.documentElement, document.body].some((LF => {
+            const yF = getComputedStyle(LF),
+              EF = "y" === FF ? yF.overflowY : yF.overflowX;
+            return "hidden" === EF || "clip" === EF
+          })) && nF(yF, FF, LF) ? yF : null
+        })(LF, yF) : null
       };
-    const fc = new class {
+    const YU = new class {
         constructor() {
           this.state = {
             x: 0,
             y: 0,
             speedRamp: 0
-          }, this.hasPosition = !1, this.active = !1, this.hidden = !1, this.hit = null, this.interactive = null, this.magnet = null, this.lastHitTestMs = -1 / 0, this.press = null, this.draggedSlider = null, this.repeatStop = null, this.repeatKey = null, this.repeated = !1, this.confirmRepeat = (0, Xk.c)(ek.t), this.secondaryArmed = !1, this.scrollRemainder = {
+          }, this.hasPosition = !1, this.active = !1, this.hidden = !1, this.hit = null, this.interactive = null, this.magnet = null, this.lastHitTestMs = -1 / 0, this.press = null, this.draggedSlider = null, this.repeatStop = null, this.repeatKey = null, this.repeated = !1, this.confirmRepeat = (0, GF.c)(JF.w), this.secondaryArmed = !1, this.scrollRemainder = {
             x: 0,
             y: 0
           }, this.layerRoot = null, this.layerOrder = 0, this.layerPoints = new WeakMap, this.page = null, this.pendingPageStart = null
         }
         install() {
-          const kk = jk.d.register({
+          const FF = rF.d.register({
               name: "cursor",
-              isActive: () => "cursor" === LQ(),
-              onFrame: kk => {
-                this.onFrame(kk)
+              isActive: () => "cursor" === RE(),
+              onFrame: FF => {
+                this.onFrame(FF)
               },
               onDeactivate: () => {
                 this.deactivate()
               },
-              wakePressActs: kk => (0, jk.e)(kk) || kk === (0, Zk.h)("menuConfirm") && (0, Vk.D)((0, nk.c)())
+              wakePressActs: FF => (0, rF.f)(FF) || FF === (0, NF.e)("menuConfirm") && (0, SF.E)((0, CF.b)())
             }),
-            mk = (0, ZQ.e)((kk => {
-              const mk = kk.getRoot();
-              mk && this.layerPoints.delete(mk), mk === this.layerRoot && (this.layerRoot = null)
+            LF = (0, uE.j)((FF => {
+              const LF = FF.getRoot();
+              LF && this.layerPoints.delete(LF), LF === this.layerRoot && (this.layerRoot = null)
             })),
-            Gk = dk.l.subscribe("appManagerUpdated|activeInputDevice", (kk => {
-              "gamepad" !== kk && this.active && !this.hidden && this.hide()
+            yF = HF.j.subscribe("appManagerUpdated|activeInputDevice", (FF => {
+              "gamepad" !== FF && this.active && !this.hidden && this.hide()
             }));
           return () => {
-            kk(), mk(), dk.l.unsubscribe(Gk), this.deactivate()
+            FF(), LF(), HF.j.unsubscribe(yF), this.deactivate()
           }
         }
         getHighlighted() {
           return this.isVisible() ? this.interactive : null
         }
         isVisible() {
-          return this.active && !this.hidden && (0, nk.l)()
+          return this.active && !this.hidden && (0, CF.j)()
         }
         getPoint() {
           return {
@@ -4323,20 +4227,20 @@ export const modules = {
           }
         }
         hide() {
-          this.hidden = !0, this.cancelPress(), this.secondaryArmed = !1, this.clearHover(), this.Ij()
+          this.hidden = !0, this.cancelPress(), this.secondaryArmed = !1, this.clearHover(), this.Hr()
         }
-        activate(kk) {
+        activate(FF) {
           this.active = !0, this.hidden = !1;
-          const mk = CQ();
-          !mk || mk.root && mk.root !== kk.root ? this.jumpTo(this.hasPosition ? this.getPoint() : {
+          const LF = QE();
+          !LF || LF.root && LF.root !== FF.root ? this.jumpTo(this.hasPosition ? this.getPoint() : {
             x: window.innerWidth / 2,
             y: window.innerHeight / 2
-          }) : (this.setLayer(kk), this.jumpTo(mk.point))
+          }) : (this.setLayer(FF), this.jumpTo(LF.point))
         }
-        jumpTo(kk) {
+        jumpTo(FF) {
           this.state = {
-            x: kk.x,
-            y: kk.y,
+            x: FF.x,
+            y: FF.y,
             speedRamp: 0
           }, this.hasPosition = !0, this.lastHitTestMs = -1 / 0
         }
@@ -4344,306 +4248,306 @@ export const modules = {
           this.active && (this.active = !1, this.page = null, this.pendingPageStart = null, this.cancelPress(), this.clearHover(), this.draggedSlider = null, this.secondaryArmed = !1, this.scrollRemainder = {
             x: 0,
             y: 0
-          }, this.Ij())
+          }, this.Hr())
         }
-        onFrame(kk) {
-          const mk = (0, ZQ.d)();
-          if (!mk) return;
-          if (this.active || this.activate(mk), this.followPage(mk)) return;
-          this.followLayer(mk);
-          const Gk = kk.wokeDevice ? (0, nk.c)() : null;
-          if (Gk && this.jumpTo(Gk), !(0, nk.l)()) return void this.hide();
-          const Qk = (0, Zk.h)("menuToggleCursor");
-          if (kk.wasPressed(Qk)) return jk.d.consumeButton(Qk), void qQ(this.getHandoff(null));
-          if (this.handBackToFocus(kk)) return;
-          const hk = (0, Zk.h)("menuConfirm"),
-            ck = (0, Zk.h)("menuSecondary");
-          if (kk.wasPressed((0, Zk.h)("menuBack"))) return (0, Vk.k)(mk.root) || (0, Vk.f)(mk.root) || (0, ZQ.c)(), void this.Ij();
-          if (xQ(null, kk, mk)) return kk.wasReleased(hk) && this.press && (this.updateHit(!1), this.updateConfirm(kk, hk)), void this.Ij();
+        onFrame(FF) {
+          const LF = (0, uE.f)();
+          if (!LF) return;
+          if (this.active || this.activate(LF), this.followPage(LF)) return;
+          this.followLayer(LF);
+          const yF = FF.wokeDevice ? (0, CF.b)() : null;
+          if (yF && this.jumpTo(yF), !(0, CF.j)()) return void this.hide();
+          const EF = (0, NF.e)("menuToggleCursor");
+          if (FF.wasPressed(EF)) return rF.d.consumeButton(EF), void vE(this.getHandoff(null));
+          if (this.handBackToFocus(FF)) return;
+          const VF = (0, NF.e)("menuConfirm"),
+            UF = (0, NF.e)("menuSecondary");
+          if (FF.wasPressed((0, NF.e)("menuBack"))) return (0, SF.k)(LF.root) || (0, SF.f)(LF.root) || (0, uE.c)(), void this.Hr();
+          if (VE(null, FF, LF)) return FF.wasReleased(VF) && this.press && (this.updateHit(!1), this.updateConfirm(FF, VF)), void this.Hr();
           if (document.pointerLockElement) return void this.hide();
-          const xk = iQ() ? {
+          const ZF = qE() ? {
               x: 0,
               y: 0
-            } : (kk => {
-              const mk = (kk, mk) => (kk ? 1 : 0) - (mk ? 1 : 0);
+            } : (FF => {
+              const LF = (FF, LF) => (FF ? 1 : 0) - (LF ? 1 : 0);
               return {
-                x: mk(kk.isHeld("Right"), kk.isHeld("Left")),
-                y: mk(kk.isHeld("Down"), kk.isHeld("Up"))
+                x: LF(FF.isHeld("Right"), FF.isHeld("Left")),
+                y: LF(FF.isHeld("Down"), FF.isHeld("Up"))
               }
-            })(kk),
-            Hk = (0, Mk.i)().moveDeadzone,
-            Jk = ((kk, mk) => {
-              const Gk = (0, ek.m)(kk, qk(mk));
-              return Math.hypot(Gk.x, Gk.y)
-            })(kk.leftStick, Hk) > 0 || 0 !== xk.x || 0 !== xk.y;
+            })(FF),
+            pF = (0, AF.h)().moveDeadzone,
+            uF = ((FF, LF) => {
+              const yF = (0, JF.l)(FF, MF(LF));
+              return Math.hypot(yF.x, yF.y)
+            })(FF.leftStick, pF) > 0 || 0 !== ZF.x || 0 !== ZF.y;
           if (this.hidden) {
-            const mk = kk.wasPressed(hk),
-              Gk = kk.wasPressed(ck);
-            if (!Jk && !Pk(kk.rightStick) && !mk && !Gk && !kk.wokeDevice) return void this.Ij();
-            if (this.hidden = !1, this.updateHit(!1), mk || Gk) return mk && (this.press = {
+            const LF = FF.wasPressed(VF),
+              yF = FF.wasPressed(UF);
+            if (!uF && !RF(FF.rightStick) && !LF && !yF && !FF.wokeDevice) return void this.Hr();
+            if (this.hidden = !1, this.updateHit(!1), LF || yF) return LF && (this.press = {
               kind: "ignored"
-            }, kk.wokeDevice && this.beginRepeat()), this.secondaryArmed = !1, void this.Ij()
+            }, FF.wokeDevice && this.beginRepeat()), this.secondaryArmed = !1, void this.Hr()
           }
-          this.movePendingPageStart(Jk);
-          const dk = this.getPoint();
-          this.state = Rk(this.state, {
-            stick: kk.leftStick,
-            moveDeadzone: Hk,
-            dpad: xk,
-            dtMs: kk.dtMs,
-            cursorSpeedPercent: (0, Mk.i)().cursorSpeed,
+          this.movePendingPageStart(uF);
+          const HF = this.getPoint();
+          this.state = aF(this.state, {
+            stick: FF.leftStick,
+            moveDeadzone: pF,
+            dpad: ZF,
+            dtMs: FF.dtMs,
+            cursorSpeedPercent: (0, AF.h)().cursorSpeed,
             viewport: {
               width: window.innerWidth,
               height: window.innerHeight
             },
             context: this.getAssistContext()
           });
-          const Xk = this.state.x !== dk.x || this.state.y !== dk.y,
-            Uk = [hk, ck].some((mk => kk.wasPressed(mk) || kk.wasReleased(mk)));
-          (Xk || Uk || performance.now() - this.lastHitTestMs >= 100) && this.updateHit(Xk), this.updateConfirm(kk, hk), this.updateSecondary(kk, ck), this.updateScroll(kk, mk), this.Ij()
+          const GF = this.state.x !== HF.x || this.state.y !== HF.y,
+            eF = [VF, UF].some((LF => FF.wasPressed(LF) || FF.wasReleased(LF)));
+          (GF || eF || performance.now() - this.lastHitTestMs >= 100) && this.updateHit(GF), this.updateConfirm(FF, VF), this.updateSecondary(FF, UF), this.updateScroll(FF, LF), this.Hr()
         }
-        followPage(kk) {
-          const mk = "home" === kk.layer.kind || "gamePage" === kk.layer.kind,
-            Gk = this.page;
-          if (this.page = mk ? {
-              key: (0, ZQ.l)(kk.layer),
-              root: kk.root
-            } : null, !this.page || !Gk || Gk.root !== kk.root || Gk.key === this.page.key) return !1;
-          if (this.cancelPress(), this.secondaryArmed = !1, this.setLayer(kk), "hybrid" === pQ()) return UQ = null, eQ = null, gQ.lock(), !0;
+        followPage(FF) {
+          const LF = "home" === FF.layer.kind || "gamePage" === FF.layer.kind,
+            yF = this.page;
+          if (this.page = LF ? {
+              key: (0, uE.p)(FF.layer),
+              root: FF.root
+            } : null, !this.page || !yF || yF.root !== FF.root || yF.key === this.page.key) return !1;
+          if (this.cancelPress(), this.secondaryArmed = !1, this.setLayer(FF), "hybrid" === bE()) return JE = null, AE = null, GE.lock(), !0;
           const {
-            key: Qk
+            key: EF
           } = this.page;
           return this.pendingPageStart = {
-            root: kk.root,
-            key: Qk,
-            returning: rQ.notePageEnteredByCursor(Qk),
+            root: FF.root,
+            key: EF,
+            returning: xE.notePageEnteredByCursor(EF),
             enteredAtMs: performance.now()
           }, !1
         }
-        movePendingPageStart(kk) {
-          const mk = this.pendingPageStart;
-          if (!mk) return;
-          if (kk || mk.root !== this.layerRoot) return void(this.pendingPageStart = null);
-          const Gk = mk.returning ? rQ.recallStop(mk.root, mk.key) : null;
-          if (!Gk && mk.returning && performance.now() - mk.enteredAtMs < 1e3) return;
-          const Qk = null !== Gk && void 0 !== Gk ? Gk : rQ.pickInitial(mk.root, {
+        movePendingPageStart(FF) {
+          const LF = this.pendingPageStart;
+          if (!LF) return;
+          if (FF || LF.root !== this.layerRoot) return void(this.pendingPageStart = null);
+          const yF = LF.returning ? xE.recallStop(LF.root, LF.key) : null;
+          if (!yF && LF.returning && performance.now() - LF.enteredAtMs < 1e3) return;
+          const EF = null !== yF && void 0 !== yF ? yF : xE.pickInitial(LF.root, {
             includeDisabled: !0,
             waitForContent: !0,
-            enteredAtMs: mk.enteredAtMs
+            enteredAtMs: LF.enteredAtMs
           });
-          Qk && (this.pendingPageStart = null, this.jumpTo((0, Vk.y)(Qk)))
+          EF && (this.pendingPageStart = null, this.jumpTo((0, SF.y)(EF)))
         }
-        setLayer(kk) {
-          this.layerRoot = kk.root, this.layerOrder = kk.order
+        setLayer(FF) {
+          this.layerRoot = FF.root, this.layerOrder = FF.order
         }
-        followLayer(kk) {
-          var mk;
-          if (kk.root === this.layerRoot) return;
-          null !== (mk = this.layerRoot) && void 0 !== mk && mk.isConnected && this.layerPoints.set(this.layerRoot, this.getPoint()), this.cancelPress(), this.draggedSlider = null, this.secondaryArmed = !1;
-          const Gk = this.layerPoints.get(kk.root),
-            Qk = Gk && kk.order <= this.layerOrder ? Gk : rQ.getLayerStartPoint(kk.root);
-          this.setLayer(kk), this.jumpTo(Qk)
+        followLayer(FF) {
+          var LF;
+          if (FF.root === this.layerRoot) return;
+          null !== (LF = this.layerRoot) && void 0 !== LF && LF.isConnected && this.layerPoints.set(this.layerRoot, this.getPoint()), this.cancelPress(), this.draggedSlider = null, this.secondaryArmed = !1;
+          const yF = this.layerPoints.get(FF.root),
+            EF = yF && FF.order <= this.layerOrder ? yF : xE.getLayerStartPoint(FF.root);
+          this.setLayer(FF), this.jumpTo(EF)
         }
-        getHandoff(kk) {
-          var mk;
+        getHandoff(FF) {
+          var LF;
           return {
             point: this.getPoint(),
-            element: null !== (mk = this.interactive) && void 0 !== mk ? mk : this.findDraggedSliderNearby(),
-            direction: kk
+            element: null !== (LF = this.interactive) && void 0 !== LF ? LF : this.findDraggedSliderNearby(),
+            direction: FF
           }
         }
         findDraggedSliderNearby() {
-          const kk = this.draggedSlider;
-          if (null === kk || void 0 === kk || !kk.isConnected) return null;
-          const mk = kk.getBoundingClientRect(),
+          const FF = this.draggedSlider;
+          if (null === FF || void 0 === FF || !FF.isConnected) return null;
+          const LF = FF.getBoundingClientRect(),
             {
-              y: Gk
+              y: yF
             } = this.getPoint();
-          return Gk >= mk.top - 40 && Gk <= mk.bottom + 40 ? kk : null
+          return yF >= LF.top - 40 && yF <= LF.bottom + 40 ? FF : null
         }
-        handBackToFocus(kk) {
-          if (!iQ()) return !1;
-          const mk = ek.z.find((mk => kk.wasPressed(mk)));
-          return !!mk && (Gk = this.getHandoff(mk), UQ = MQ(Gk), eQ = null, gQ.lock(), jk.d.handOffHeldInput(), !0);
-          var Gk
+        handBackToFocus(FF) {
+          if (!qE()) return !1;
+          const LF = JF.D.find((LF => FF.wasPressed(LF)));
+          return !!LF && (yF = this.getHandoff(LF), JE = NE(yF), AE = null, GE.lock(), rF.d.handOffHeldInput(), !0);
+          var yF
         }
         getAssistContext() {
-          const kk = this.interactive;
-          if (null === kk || void 0 === kk || !kk.isConnected) return {
+          const FF = this.interactive;
+          if (null === FF || void 0 === FF || !FF.isConnected) return {
             overInteractive: !1,
             magnetTarget: null
           };
-          const mk = kk.getBoundingClientRect();
-          if (mk.width > .4 * window.innerWidth || mk.height > .4 * window.innerHeight) return {
+          const LF = FF.getBoundingClientRect();
+          if (LF.width > .4 * window.innerWidth || LF.height > .4 * window.innerHeight) return {
             overInteractive: !1,
             magnetTarget: null
           };
-          const Gk = (0, Mk.i)().cursorMagnetism && !(0, Vc.f)(kk) && !kk.closest("[data-pad-slider]"),
-            Qk = this.magnet && this.magnet !== kk && this.magnet.isConnected ? this.magnet.getBoundingClientRect() : mk;
+          const yF = (0, AF.h)().cursorMagnetism && !(0, sU.g)(FF) && !FF.closest("[data-pad-slider]"),
+            EF = this.magnet && this.magnet !== FF && this.magnet.isConnected ? this.magnet.getBoundingClientRect() : LF;
           return {
             overInteractive: !0,
-            magnetTarget: Gk ? {
-              x: Qk.left + Qk.width / 2,
-              y: Qk.top + Qk.height / 2
+            magnetTarget: yF ? {
+              x: EF.left + EF.width / 2,
+              y: EF.top + EF.height / 2
             } : null
           }
         }
-        updateHit(kk) {
+        updateHit(FF) {
           this.lastHitTestMs = performance.now();
-          const mk = this.getPoint(),
-            Gk = document.elementFromPoint(mk.x, mk.y),
-            Qk = Gk && !(0, gk.k)(Gk) && (kk => {
-              var mk;
-              const Gk = (0, ZQ.d)();
-              return !(Gk && !Gk.root.contains(kk) && !kk.closest(".tooltip-container")) || !(null !== (mk = document.getElementById("root")) && void 0 !== mk && mk.contains(kk))
-            })(Gk) ? Gk : null;
-          if (Qk !== this.hit) return (0, Vk.o)(this.hit, Qk, mk), this.hit = Qk, void this.setInteractive(Qk ? (kk => {
-            const mk = kk.closest(zc);
-            if (mk) {
-              var Gk, Qk;
-              const kk = null !== (Gk = null === (Qk = mk.parentElement) || void 0 === Qk ? void 0 : Qk.closest("[data-pad-focusable]")) && void 0 !== Gk ? Gk : mk;
-              return (0, sk.t)(kk) ? {
+          const LF = this.getPoint(),
+            yF = document.elementFromPoint(LF.x, LF.y),
+            EF = yF && !(0, bF.q)(yF) && (FF => {
+              var LF;
+              const yF = (0, uE.f)();
+              return !(yF && !yF.root.contains(FF) && !FF.closest(".tooltip-container")) || !(null !== (LF = document.getElementById("root")) && void 0 !== LF && LF.contains(FF))
+            })(yF) ? yF : null;
+          if (EF !== this.hit) return (0, SF.s)(this.hit, EF, LF), this.hit = EF, void this.setInteractive(EF ? (FF => {
+            const LF = FF.closest(SU);
+            if (LF) {
+              var yF, EF;
+              const FF = null !== (yF = null === (EF = LF.parentElement) || void 0 === EF ? void 0 : EF.closest("[data-pad-focusable]")) && void 0 !== yF ? yF : LF;
+              return (0, iF.o)(FF) ? {
                 element: null,
                 magnet: null
               } : {
-                element: kk,
-                magnet: mk
+                element: FF,
+                magnet: LF
               }
             }
-            const hk = yc(kk);
+            const VF = OU(FF);
             return {
-              element: hk,
-              magnet: hk
+              element: VF,
+              magnet: VF
             }
-          })(Qk) : {
+          })(EF) : {
             element: null,
             magnet: null
           });
-          kk && Qk && (0, Vk.o)(Qk, Qk, mk)
+          FF && EF && (0, SF.s)(EF, EF, LF)
         }
-        setInteractive(kk) {
+        setInteractive(FF) {
           let {
-            element: mk,
-            magnet: Gk
-          } = kk;
-          this.interactive = mk, this.magnet = Gk
+            element: LF,
+            magnet: yF
+          } = FF;
+          this.interactive = LF, this.magnet = yF
         }
         clearHover() {
-          this.hit && (0, Vk.o)(this.hit, null, this.getPoint()), this.hit = null, this.setInteractive({
+          this.hit && (0, SF.s)(this.hit, null, this.getPoint()), this.hit = null, this.setInteractive({
             element: null,
             magnet: null
           })
         }
         beginPress() {
-          const kk = this.hit;
-          if (!kk || (0, Vk.C)(kk)) return {
+          const FF = this.hit;
+          if (!FF || (0, SF.C)(FF)) return {
             kind: "ignored"
           };
-          const mk = (0, vQ.b)(kk),
-            Gk = kk.closest("[data-pad-slider]");
-          return mk && Gk ? {
+          const LF = (0, tE.d)(FF),
+            yF = FF.closest("[data-pad-slider]");
+          return LF && yF ? {
             kind: "slider",
-            slider: Gk,
-            adjuster: mk
-          } : ((0, Vk.p)(kk, this.getPoint()), {
+            slider: yF,
+            adjuster: LF
+          } : ((0, SF.u)(FF, this.getPoint()), {
             kind: "pointer",
-            target: kk
+            target: FF
           })
         }
-        applySliderFraction(kk) {
-          var mk;
-          const Gk = kk.slider.getBoundingClientRect(),
-            Qk = Gk.height > Gk.width,
-            hk = null === (mk = kk.slider.querySelector("[data-pad-slider-handle]")) || void 0 === mk ? void 0 : mk.getBoundingClientRect(),
-            ck = hk ? Qk ? hk.height : hk.width : 0,
-            xk = (Qk ? Gk.height : Gk.width) - ck;
-          if (xk <= 0) return;
-          const Hk = Qk ? Gk.bottom - ck / 2 - this.state.y : this.state.x - Gk.left - ck / 2;
-          kk.adjuster.setFraction(Math.max(0, Math.min(1, Hk / xk)))
+        applySliderFraction(FF) {
+          var LF;
+          const yF = FF.slider.getBoundingClientRect(),
+            EF = yF.height > yF.width,
+            VF = null === (LF = FF.slider.querySelector("[data-pad-slider-handle]")) || void 0 === LF ? void 0 : LF.getBoundingClientRect(),
+            UF = VF ? EF ? VF.height : VF.width : 0,
+            ZF = (EF ? yF.height : yF.width) - UF;
+          if (ZF <= 0) return;
+          const pF = EF ? yF.bottom - UF / 2 - this.state.y : this.state.x - yF.left - UF / 2;
+          FF.adjuster.setFraction(Math.max(0, Math.min(1, pF / ZF)))
         }
-        updateConfirm(kk, mk) {
-          kk.wasPressed(mk) && (this.press = kk.wokeDevice ? {
+        updateConfirm(FF, LF) {
+          FF.wasPressed(LF) && (this.press = FF.wokeDevice ? {
             kind: "ignored"
           } : this.beginPress(), this.draggedSlider = "slider" === this.press.kind ? this.press.slider : null, this.beginRepeat());
-          const Gk = this.press;
-          if (!Gk) return;
-          if (kk.isHeld(mk)) return "slider" === Gk.kind && this.applySliderFraction(Gk), void this.updateRepeat();
+          const yF = this.press;
+          if (!yF) return;
+          if (FF.isHeld(LF)) return "slider" === yF.kind && this.applySliderFraction(yF), void this.updateRepeat();
           this.press = null;
-          const Qk = this.repeated;
-          if (this.endRepeat(), !kk.wasReleased(mk)) return void this.endPressWithoutClick(Gk);
-          const hk = this.getPoint(),
-            ck = this.hit;
-          if ("slider" === Gk.kind && Gk.adjuster.endDrag(), "pointer" === Gk.kind) {
-            const kk = null !== ck && void 0 !== ck ? ck : Gk.target.isConnected ? Gk.target : null;
-            kk && (0, Vk.q)(kk, hk);
-            const mk = ck && Gk.target.isConnected && !Qk ? ((kk, mk) => {
-              for (let Gk = kk; Gk; Gk = Gk.parentElement)
-                if (Gk.contains(mk)) return Gk;
+          const EF = this.repeated;
+          if (this.endRepeat(), !FF.wasReleased(LF)) return void this.endPressWithoutClick(yF);
+          const VF = this.getPoint(),
+            UF = this.hit;
+          if ("slider" === yF.kind && yF.adjuster.endDrag(), "pointer" === yF.kind) {
+            const FF = null !== UF && void 0 !== UF ? UF : yF.target.isConnected ? yF.target : null;
+            FF && (0, SF.v)(FF, VF);
+            const LF = UF && yF.target.isConnected && !EF ? ((FF, LF) => {
+              for (let yF = FF; yF; yF = yF.parentElement)
+                if (yF.contains(LF)) return yF;
               return null
-            })(Gk.target, ck) : null;
-            mk && (rQ.noteCursorActivation(mk), (0, gk.d)(mk, new MouseEvent("click", (0, Vk.P)(hk, 0, 0))), (0, Vk.i)(mk), (0, Vk.L)(mk) && (0, Vk.H)(mk))
+            })(yF.target, UF) : null;
+            LF && (xE.noteCursorActivation(LF), (0, bF.h)(LF, new MouseEvent("click", (0, SF.J)(VF, 0, 0))), (0, SF.h)(LF), (0, SF.H)(LF) && (0, SF.G)(LF))
           }
         }
         beginRepeat() {
-          var kk, mk, Gk;
-          const Qk = null !== (kk = null === (mk = this.hit) || void 0 === mk ? void 0 : mk.closest("[data-pad-repeat]")) && void 0 !== kk ? kk : null;
-          this.repeatStop = Qk, this.repeatKey = null !== (Gk = null === Qk || void 0 === Qk ? void 0 : Qk.getAttribute("data-pad-repeat")) && void 0 !== Gk ? Gk : null, this.repeated = !1, this.confirmRepeat.reset(), this.confirmRepeat.update(!0, performance.now())
+          var FF, LF, yF;
+          const EF = null !== (FF = null === (LF = this.hit) || void 0 === LF ? void 0 : LF.closest("[data-pad-repeat]")) && void 0 !== FF ? FF : null;
+          this.repeatStop = EF, this.repeatKey = null !== (yF = null === EF || void 0 === EF ? void 0 : EF.getAttribute("data-pad-repeat")) && void 0 !== yF ? yF : null, this.repeated = !1, this.confirmRepeat.reset(), this.confirmRepeat.update(!0, performance.now())
         }
         updateRepeat() {
-          const kk = this.repeatStop;
-          if (!kk) return;
-          const mk = this.hit;
-          kk.isConnected && !(0, sk.t)(kk) && kk.getAttribute("data-pad-repeat") === this.repeatKey && mk && kk.contains(mk) ? kk.hasAttribute("data-pad-repeat-wait") || this.confirmRepeat.update(!0, performance.now()) && (this.repeated = !0, rQ.noteCursorActivation(kk), (0, gk.d)(kk, new MouseEvent("click", (0, Vk.P)(this.getPoint(), 0, 0)))) : this.repeatStop = null
+          const FF = this.repeatStop;
+          if (!FF) return;
+          const LF = this.hit;
+          FF.isConnected && !(0, iF.o)(FF) && FF.getAttribute("data-pad-repeat") === this.repeatKey && LF && FF.contains(LF) ? FF.hasAttribute("data-pad-repeat-wait") || this.confirmRepeat.update(!0, performance.now()) && (this.repeated = !0, xE.noteCursorActivation(FF), (0, bF.h)(FF, new MouseEvent("click", (0, SF.J)(this.getPoint(), 0, 0)))) : this.repeatStop = null
         }
         endRepeat() {
           this.repeatStop = null, this.repeated = !1
         }
-        endPressWithoutClick(kk) {
-          "slider" === kk.kind && kk.adjuster.endDrag(), "pointer" === kk.kind && kk.target.isConnected && (0, Vk.q)(kk.target, this.getPoint())
+        endPressWithoutClick(FF) {
+          "slider" === FF.kind && FF.adjuster.endDrag(), "pointer" === FF.kind && FF.target.isConnected && (0, SF.v)(FF.target, this.getPoint())
         }
         cancelPress() {
           this.endRepeat(), this.press && (this.endPressWithoutClick(this.press), this.press = null)
         }
-        updateSecondary(kk, mk) {
-          kk.wasPressed(mk) && (this.secondaryArmed = null !== this.hit), this.secondaryArmed && !kk.isHeld(mk) && (this.secondaryArmed = !1, kk.wasReleased(mk) && this.hit && (0, Vk.l)(this.hit, this.getPoint(), 2))
+        updateSecondary(FF, LF) {
+          FF.wasPressed(LF) && (this.secondaryArmed = null !== this.hit), this.secondaryArmed && !FF.isHeld(LF) && (this.secondaryArmed = !1, FF.wasReleased(LF) && this.hit && (0, SF.o)(this.hit, this.getPoint(), 2))
         }
-        updateScroll(kk, mk) {
-          const Gk = Lk(kk.rightStick, kk.dtMs);
-          if (0 === Gk.x && 0 === Gk.y) return void(this.scrollRemainder = {
+        updateScroll(FF, LF) {
+          const yF = qF(FF.rightStick, FF.dtMs);
+          if (0 === yF.x && 0 === yF.y) return void(this.scrollRemainder = {
             x: 0,
             y: 0
           });
           this.scrollRemainder = {
-            x: this.scrollRemainder.x + Gk.x,
-            y: this.scrollRemainder.y + Gk.y
+            x: this.scrollRemainder.x + yF.x,
+            y: this.scrollRemainder.y + yF.y
           };
-          const Qk = Math.trunc(this.scrollRemainder.x),
-            hk = Math.trunc(this.scrollRemainder.y);
+          const EF = Math.trunc(this.scrollRemainder.x),
+            VF = Math.trunc(this.scrollRemainder.y);
           this.scrollRemainder = {
-            x: this.scrollRemainder.x - Qk,
-            y: this.scrollRemainder.y - hk
+            x: this.scrollRemainder.x - EF,
+            y: this.scrollRemainder.y - VF
           };
-          const ck = this.hit;
-          if (!ck) return;
-          let xk = !1;
-          if (0 !== hk) {
-            const kk = Fc(ck, "y", hk > 0 ? 1 : -1, mk);
-            kk && (kk.scrollBy({
-              top: hk,
+          const UF = this.hit;
+          if (!UF) return;
+          let ZF = !1;
+          if (0 !== VF) {
+            const FF = jU(UF, "y", VF > 0 ? 1 : -1, LF);
+            FF && (FF.scrollBy({
+              top: VF,
               behavior: "instant"
-            }), xk = !0)
+            }), ZF = !0)
           }
-          if (0 !== Qk) {
-            const kk = Fc(ck, "x", Qk > 0 ? 1 : -1, mk);
-            kk && (kk.scrollBy({
-              left: Qk,
+          if (0 !== EF) {
+            const FF = jU(UF, "x", EF > 0 ? 1 : -1, LF);
+            FF && (FF.scrollBy({
+              left: EF,
               behavior: "instant"
-            }), xk = !0)
+            }), ZF = !0)
           }
-          xk && (this.lastHitTestMs = -1 / 0)
+          ZF && (this.lastHitTestMs = -1 / 0)
         }
-        Ij() {
-          Ak.set({
+        Hr() {
+          OF.set({
             x: this.state.x,
             y: this.state.y,
             visible: this.isVisible(),
@@ -4651,499 +4555,499 @@ export const modules = {
           })
         }
       },
-      rc = () => {
-        const kk = (0, Yk.useMemo)((() => new Nk), []),
-          mk = (0, nk.z)();
-        return (0, Yk.useEffect)((() => {
-          if (!mk) return;
-          let Gk = 0,
-            Qk = {
+      xU = () => {
+        const FF = (0, KF.useMemo)((() => new oF), []),
+          LF = (0, CF.A)();
+        return (0, KF.useEffect)((() => {
+          if (!LF) return;
+          let yF = 0,
+            EF = {
               of: null,
               atMs: 0,
               list: []
             };
-          const hk = document.getElementsByClassName(IQ),
-            ck = kk => {
-              for (const mk of [...hk]) mk !== kk && mk.classList.remove(IQ)
+          const VF = document.getElementsByClassName(gE),
+            UF = FF => {
+              for (const LF of [...VF]) LF !== FF && LF.classList.remove(gE)
             },
-            xk = () => {
-              var mk;
-              Gk = requestAnimationFrame(xk);
-              const hk = (() => {
-                const kk = rQ.getFocused();
-                if (rQ.isActive() && null !== kk && void 0 !== kk && kk.isConnected) return kk;
-                const mk = fc.getHighlighted();
-                return null !== mk && void 0 !== mk && mk.isConnected ? mk : null
+            ZF = () => {
+              var LF;
+              yF = requestAnimationFrame(ZF);
+              const VF = (() => {
+                const FF = xE.getFocused();
+                if (xE.isActive() && null !== FF && void 0 !== FF && FF.isConnected) return FF;
+                const LF = YU.getHighlighted();
+                return null !== LF && void 0 !== LF && LF.isConnected ? LF : null
               })();
-              ck(hk), hk && !hk.classList.contains(IQ) && hk.classList.add(IQ);
-              const Hk = null !== (mk = null === hk || void 0 === hk ? void 0 : hk.closest("[data-pad-reticle-box]")) && void 0 !== mk ? mk : hk;
-              kk.show(Hk ? ((kk, mk) => {
-                let Gk = kk.left,
-                  Qk = kk.top,
-                  hk = kk.right,
-                  ck = kk.bottom;
-                for (const xk of mk) {
-                  if (!xk) continue;
-                  const kk = wk(xk);
-                  Gk = Math.max(Gk, kk.left), Qk = Math.max(Qk, kk.top), hk = Math.min(hk, kk.right), ck = Math.min(ck, kk.bottom)
+              UF(VF), VF && !VF.classList.contains(gE) && VF.classList.add(gE);
+              const pF = null !== (LF = null === VF || void 0 === VF ? void 0 : VF.closest("[data-pad-reticle-box]")) && void 0 !== LF ? LF : VF;
+              FF.show(pF ? ((FF, LF) => {
+                let yF = FF.left,
+                  EF = FF.top,
+                  VF = FF.right,
+                  UF = FF.bottom;
+                for (const ZF of LF) {
+                  if (!ZF) continue;
+                  const FF = DF(ZF);
+                  yF = Math.max(yF, FF.left), EF = Math.max(EF, FF.top), VF = Math.min(VF, FF.right), UF = Math.min(UF, FF.bottom)
                 }
-                return hk <= Gk || ck <= Qk ? null : {
-                  left: Gk,
-                  top: Qk,
-                  width: hk - Gk,
-                  height: ck - Qk
+                return VF <= yF || UF <= EF ? null : {
+                  left: yF,
+                  top: EF,
+                  width: VF - yF,
+                  height: UF - EF
                 }
-              })(Hk.getBoundingClientRect(), (kk => {
-                const mk = performance.now();
-                return (Qk.of !== kk || mk - Qk.atMs > 500) && (Qk = {
-                  of: kk,
-                  atMs: mk,
-                  list: [Tk(kk, "y"), Tk(kk, "x")]
-                }), Qk.list
-              })(Hk)) : null)
+              })(pF.getBoundingClientRect(), (FF => {
+                const LF = performance.now();
+                return (EF.of !== FF || LF - EF.atMs > 500) && (EF = {
+                  of: FF,
+                  atMs: LF,
+                  list: [tF(FF, "y"), tF(FF, "x")]
+                }), EF.list
+              })(pF)) : null)
             };
-          return Gk = requestAnimationFrame(xk), () => {
-            cancelAnimationFrame(Gk), ck(null), kk.hide()
+          return yF = requestAnimationFrame(ZF), () => {
+            cancelAnimationFrame(yF), UF(null), FF.hide()
           }
-        }), [mk, kk]), (0, bk.jsx)(Wk, {
-          placer: kk,
+        }), [LF, FF]), (0, hF.jsx)(sF, {
+          placer: FF,
           className: "PadFocusRing"
         })
       },
-      sc = (kk, mk) => {
-        kk.style.transform = `translate3d(${mk.x}px, ${mk.y}px, 0)`, kk.classList.toggle("Visible", mk.visible), kk.classList.toggle("Pressed", mk.pressed)
+      TU = (FF, LF) => {
+        FF.style.transform = `translate3d(${LF.x}px, ${LF.y}px, 0)`, FF.classList.toggle("Visible", LF.visible), FF.classList.toggle("Pressed", LF.pressed)
       },
-      kx = () => {
-        const kk = (0, Yk.useRef)(null);
-        return (0, Yk.useEffect)((() => {
-          const mk = Ak.subscribe((mk => {
-            kk.current && sc(kk.current, mk)
+      iU = () => {
+        const FF = (0, KF.useRef)(null);
+        return (0, KF.useEffect)((() => {
+          const LF = OF.subscribe((LF => {
+            FF.current && TU(FF.current, LF)
           }));
-          return kk.current && sc(kk.current, Ak.get()), mk
-        }), []), (0, bk.jsx)("div", {
-          ref: kk,
+          return FF.current && TU(FF.current, OF.get()), LF
+        }), []), (0, hF.jsx)("div", {
+          ref: FF,
           className: "PadCursorView",
           "aria-hidden": "true",
-          children: (0, bk.jsx)("div", {
+          children: (0, hF.jsx)("div", {
             className: "PadCursorGlyph",
             children: "+"
           })
         })
       },
-      mx = [{
+      dU = [{
         id: "google-consent",
         find: () => document.querySelector(".fc-consent-root"),
         startSelectors: [".fc-cta-do-not-consent", ".fc-cta-manage-options"]
       }],
-      Gx = "PadOverThirdParty",
-      Qx = new Set(mx.map((kk => kk.id))),
-      hx = () => {
-        const kk = mx.map((kk => {
+      FZ = "PadOverThirdParty",
+      LZ = new Set(dU.map((FF => FF.id))),
+      yZ = () => {
+        const FF = dU.map((FF => {
             let {
-              id: mk,
-              find: Gk,
-              startSelectors: Qk
-            } = kk;
-            return (0, ZQ.i)({
-              id: mk,
+              id: LF,
+              find: yF,
+              startSelectors: EF
+            } = FF;
+            return (0, uE.l)({
+              id: LF,
               kind: "popup",
               getRoot: () => {
-                const kk = Gk(),
-                  mk = kk ? ((kk, mk) => {
-                    var Gk;
-                    for (const Qk of mk) {
-                      const mk = kk.querySelector(Qk);
-                      if (mk) return mk
+                const FF = yF(),
+                  LF = FF ? ((FF, LF) => {
+                    var yF;
+                    for (const EF of LF) {
+                      const LF = FF.querySelector(EF);
+                      if (LF) return LF
                     }
-                    return null !== (Gk = [...kk.querySelectorAll("button")].find((kk => !kk.matches(".fc-cta-consent")))) && void 0 !== Gk ? Gk : null
-                  })(kk, Qk) : null;
-                if (kk && mk && !mk.hasAttribute("data-pad-default-focus")) {
-                  for (const mk of kk.querySelectorAll("[data-pad-default-focus]")) mk.removeAttribute("data-pad-default-focus");
-                  for (const mk of kk.querySelectorAll("[data-pad-hint-bar-avoid]")) mk.removeAttribute("data-pad-hint-bar-avoid");
-                  mk.setAttribute("data-pad-default-focus", ""), ((kk, mk) => {
-                    let Gk = kk;
-                    for (let Qk = kk.parentElement; Qk && mk.contains(Qk) && !(Qk.getBoundingClientRect().height >= window.innerHeight / 2); Qk = Qk.parentElement) Gk = Qk;
-                    return Gk
-                  })(mk, kk).setAttribute("data-pad-hint-bar-avoid", "")
+                    return null !== (yF = [...FF.querySelectorAll("button")].find((FF => !FF.matches(".fc-cta-consent")))) && void 0 !== yF ? yF : null
+                  })(FF, EF) : null;
+                if (FF && LF && !LF.hasAttribute("data-pad-default-focus")) {
+                  for (const LF of FF.querySelectorAll("[data-pad-default-focus]")) LF.removeAttribute("data-pad-default-focus");
+                  for (const LF of FF.querySelectorAll("[data-pad-hint-bar-avoid]")) LF.removeAttribute("data-pad-hint-bar-avoid");
+                  LF.setAttribute("data-pad-default-focus", ""), ((FF, LF) => {
+                    let yF = FF;
+                    for (let EF = FF.parentElement; EF && LF.contains(EF) && !(EF.getBoundingClientRect().height >= window.innerHeight / 2); EF = EF.parentElement) yF = EF;
+                    return yF
+                  })(LF, FF).setAttribute("data-pad-hint-bar-avoid", "")
                 }
-                return kk
+                return FF
               },
               close: null,
               memoryKey: null
             })
           })),
-          mk = document.documentElement,
-          Gk = xk.e.onFrame((() => {
-            const kk = (0, nk.l)() ? (0, ZQ.d)() : null,
-              Gk = !!kk && (Qk = kk.layer, Qx.has(Qk.id));
-            var Qk;
-            mk.classList.contains(Gx) !== Gk && mk.classList.toggle(Gx, Gk)
+          LF = document.documentElement,
+          yF = ZF.e.onFrame((() => {
+            const FF = (0, CF.j)() ? (0, uE.f)() : null,
+              yF = !!FF && (EF = FF.layer, LZ.has(EF.id));
+            var EF;
+            LF.classList.contains(FZ) !== yF && LF.classList.toggle(FZ, yF)
           }));
         return () => {
-          for (const mk of kk) mk();
-          Gk(), mk.classList.remove(Gx)
+          for (const LF of FF) LF();
+          yF(), LF.classList.remove(FZ)
         }
       },
-      cx = "PadLargePointer",
-      xx = () => {
-        (0, Yk.useEffect)((() => {
-          const kk = (0, gk.j)(document.body),
-            mk = rQ.install(),
-            Gk = fc.install(),
-            Qk = hx();
+      EZ = "PadLargePointer",
+      VZ = () => {
+        (0, KF.useEffect)((() => {
+          const FF = (0, bF.n)(document.body),
+            LF = xE.install(),
+            yF = YU.install(),
+            EF = yZ();
           return () => {
-            kk(), mk(), Gk(), Qk()
+            FF(), LF(), yF(), EF()
           }
         }), []);
         const {
-          largePointer: kk
-        } = (0, Mk.r)(), mk = (0, ac.s)() && kk;
-        return (0, Yk.useEffect)((() => {
-          if (mk) return document.documentElement.classList.add(cx), () => {
-            document.documentElement.classList.remove(cx)
+          largePointer: FF
+        } = (0, AF.p)(), LF = (0, nU.D)() && FF;
+        return (0, KF.useEffect)((() => {
+          if (LF) return document.documentElement.classList.add(EZ), () => {
+            document.documentElement.classList.remove(EZ)
           }
-        }), [mk]), (0, Hk.createPortal)((0, bk.jsxs)(bk.Fragment, {
-          children: [(0, bk.jsx)(Wc, {}), (0, bk.jsx)(rc, {}), (0, bk.jsx)(kx, {})]
+        }), [LF]), (0, pF.createPortal)((0, hF.jsxs)(hF.Fragment, {
+          children: [(0, hF.jsx)(oU, {}), (0, hF.jsx)(xU, {}), (0, hF.jsx)(iU, {})]
         }), document.body)
       };
-    var Hx = Gk(12857),
-      Jx = Gk(12884),
-      dx = Gk(12867);
-    Gk(12928);
-    const Zx = (kk, mk) => {
-        const [Gk, Qk] = (0, Yk.useState)(!1), [hk, ck] = (0, Yk.useState)(null), xk = (0, Yk.useRef)(null), Hk = (0, Yk.useCallback)((kk => {
-          xk.current = kk, ck(kk)
-        }), []), Jk = (0, Yk.useCallback)((() => {
-          Qk(!1), Hk(null)
-        }), [Hk]), Zk = (0, Yk.useCallback)((() => {
-          Qk(!0)
-        }), []), jk = (0, Yk.useCallback)(((kk, mk) => {
-          Hk((0, dx.C)(kk, mk, xk.current))
-        }), [Hk]);
-        return (0, Yk.useLayoutEffect)((() => (mk(Gk), (0, wc.v)(kk, Gk), dk.l.Ij(wc.n), () => {
-          mk(!1), (0, wc.v)(kk, !1), dk.l.Ij(wc.n)
-        })), [Gk, kk, mk]), (0, Xh.h)("appManagerUpdated|activeInputDevice", (kk => {
-          "gamepad" !== kk && Jk()
-        })), (0, Xh.h)("appManagerUpdated|gameState", (kk => {
-          "inGame" !== kk && Jk()
-        })), (0, Xh.h)("appManagerUpdated|menuStack", (() => {
-          (0, ZG.p)() && Jk()
+    var UZ = yF(12839),
+      ZZ = yF(12865),
+      pZ = yF(12853);
+    yF(12910);
+    const uZ = (FF, LF) => {
+        const [yF, EF] = (0, KF.useState)(!1), [VF, UF] = (0, KF.useState)(null), ZF = (0, KF.useRef)(null), pF = (0, KF.useCallback)((FF => {
+          ZF.current = FF, UF(FF)
+        }), []), uF = (0, KF.useCallback)((() => {
+          EF(!1), pF(null)
+        }), [pF]), NF = (0, KF.useCallback)((() => {
+          EF(!0)
+        }), []), rF = (0, KF.useCallback)(((FF, LF) => {
+          pF((0, pZ.E)(FF, LF, ZF.current))
+        }), [pF]);
+        return (0, KF.useLayoutEffect)((() => (LF(yF), (0, IU.t)(FF, yF), HF.j.Hr(IU.n), () => {
+          LF(!1), (0, IU.t)(FF, !1), HF.j.Hr(IU.n)
+        })), [yF, FF, LF]), (0, CV.f)("appManagerUpdated|activeInputDevice", (FF => {
+          "gamepad" !== FF && uF()
+        })), (0, CV.f)("appManagerUpdated|gameState", (FF => {
+          "inGame" !== FF && uF()
+        })), (0, CV.f)("appManagerUpdated|menuStack", (() => {
+          (0, uy.p)() && uF()
         })), {
-          open: Gk,
-          picked: hk,
-          pickedRef: xk,
-          show: Zk,
-          aim: jk,
-          close: Jk
+          open: yF,
+          picked: VF,
+          pickedRef: ZF,
+          show: NF,
+          aim: rF,
+          close: uF
         }
       },
-      jx = kk => {
+      HZ = FF => {
         let {
-          className: mk,
-          slotCount: Gk,
-          picked: Qk,
-          slotLabel: hk,
-          renderSlot: ck,
-          centre: xk,
-          maskedSlot: Hk
-        } = kk;
-        const Jk = Array.from({
-          length: Gk
-        }, ((kk, mk) => mk));
-        return (0, bk.jsx)("div", {
-          className: Kk()("EmoteWheelOverlay PadRadialWheel", mk),
-          children: (0, bk.jsxs)("div", {
+          className: LF,
+          slotCount: yF,
+          picked: EF,
+          slotLabel: VF,
+          renderSlot: UF,
+          centre: ZF,
+          maskedSlot: pF
+        } = FF;
+        const uF = Array.from({
+          length: yF
+        }, ((FF, LF) => LF));
+        return (0, hF.jsx)("div", {
+          className: mF()("EmoteWheelOverlay PadRadialWheel", LF),
+          children: (0, hF.jsxs)("div", {
             className: "EmoteWheel",
             style: {
-              width: 2 * dx.s + "rem",
-              height: 2 * dx.s + "rem"
+              width: 2 * pZ.r + "rem",
+              height: 2 * pZ.r + "rem"
             },
-            children: [(0, bk.jsxs)("svg", {
+            children: [(0, hF.jsxs)("svg", {
               className: "EmoteWheelSvg",
-              viewBox: `0 0 ${dx.p} ${dx.p}`,
-              children: [Jk.map((kk => (0, bk.jsx)("path", {
-                d: (0, dx.t)(kk, Gk, dx.f, dx.h, dx.l),
-                className: Kk()("EmoteWheelWedge", {
-                  EmoteWheelWedgeHighlighted: kk === Qk
+              viewBox: `0 0 ${pZ.p} ${pZ.p}`,
+              children: [uF.map((FF => (0, hF.jsx)("path", {
+                d: (0, pZ.v)(FF, yF, pZ.i, pZ.l, pZ.m),
+                className: mF()("EmoteWheelWedge", {
+                  EmoteWheelWedgeHighlighted: FF === EF
                 }),
-                "aria-label": hk(kk),
-                "data-replay-mask-text": (null === Hk || void 0 === Hk ? void 0 : Hk(kk)) || void 0
-              }, kk))), (0, bk.jsx)("circle", {
+                "aria-label": VF(FF),
+                "data-replay-mask-text": (null === pF || void 0 === pF ? void 0 : pF(FF)) || void 0
+              }, FF))), (0, hF.jsx)("circle", {
                 className: "EmoteWheelOuterRing",
-                cx: dx.f,
-                cy: dx.f,
-                r: dx.l
-              }), (0, bk.jsx)("circle", {
+                cx: pZ.i,
+                cy: pZ.i,
+                r: pZ.m
+              }), (0, hF.jsx)("circle", {
                 className: "EmoteWheelInnerRing",
-                cx: dx.f,
-                cy: dx.f,
-                r: dx.h
-              }), null !== Qk && (0, bk.jsx)("path", {
+                cx: pZ.i,
+                cy: pZ.i,
+                r: pZ.l
+              }), null !== EF && (0, hF.jsx)("path", {
                 className: "EmoteWheelWedgeOutline",
-                d: (0, dx.t)(Qk, Gk, dx.f, dx.h, dx.l)
+                d: (0, pZ.v)(EF, yF, pZ.i, pZ.l, pZ.m)
               })]
-            }), Jk.map((kk => {
-              const mk = (0, dx.z)(kk, Gk);
-              return (0, bk.jsx)("div", {
-                className: Kk()("PadRadialWheelSlot SmallTextBold", {
-                  PadRadialWheelSlotPicked: kk === Qk
+            }), uF.map((FF => {
+              const LF = (0, pZ.C)(FF, yF);
+              return (0, hF.jsx)("div", {
+                className: mF()("PadRadialWheelSlot SmallTextBold", {
+                  PadRadialWheelSlotPicked: FF === EF
                 }),
                 style: {
-                  left: `calc(50% + ${dx.c*Math.cos(mk)}rem)`,
-                  top: `calc(50% + ${dx.c*Math.sin(mk)}rem)`
+                  left: `calc(50% + ${pZ.e*Math.cos(LF)}rem)`,
+                  top: `calc(50% + ${pZ.e*Math.sin(LF)}rem)`
                 },
                 "aria-hidden": !0,
-                "data-replay-mask-text": (null === Hk || void 0 === Hk ? void 0 : Hk(kk)) || void 0,
-                children: ck(kk)
-              }, kk)
-            })), (0, bk.jsx)("div", {
+                "data-replay-mask-text": (null === pF || void 0 === pF ? void 0 : pF(FF)) || void 0,
+                children: UF(FF)
+              }, FF)
+            })), (0, hF.jsx)("div", {
               className: "EmoteWheelHint SmallTextBold",
-              children: xk
+              children: ZF
             })]
           })
         })
       },
-      Mx = Jc.f.length,
-      nx = () => {
+      NZ = ZU.g.length,
+      rZ = () => {
         const {
-          t: kk
-        } = (0, hk.F)(), mk = Zx("chat", YG.r), Gk = (0, oc.p)(), Qk = (0, oc.n)(), ck = kk => void 0 !== Qk[Jc.f[kk]];
-        return (0, Xh.h)(YG.n, (() => {
-          mk.open || (0, Hx.f)() || (0, Jx.q)() || "inGame" !== Jk.b.get("gameState") || (0, ZG.p)() || !(0, wG.c)() || mk.show()
-        })), (0, Xh.h)(YG.h, (kk => {
-          mk.open && mk.aim(kk, Mx)
-        })), (0, Xh.h)(YG.m, (() => {
-          var kk;
-          if (!mk.open) return;
-          const Qk = mk.pickedRef.current;
-          null !== Qk ? Jc.i.claim(performance.now()) && (mk.close(), null === (kk = (0, wG.c)()) || void 0 === kk || kk.sendLine(Gk[Qk])) : mk.close()
-        })), (0, Xh.h)(YG.i, mk.close), mk.open ? (0, bk.jsx)(jx, {
+          t: FF
+        } = (0, VF.H)(), LF = uZ("chat", Wy.o), yF = (0, MU.r)(), EF = (0, MU.n)(), UF = FF => void 0 !== EF[ZU.g[FF]];
+        return (0, CV.f)(Wy.m, (() => {
+          LF.open || (0, UZ.h)() || (0, ZZ.t)() || "inGame" !== uF.b.get("gameState") || (0, uy.p)() || !(0, Iy.d)() || LF.show()
+        })), (0, CV.f)(Wy.e, (FF => {
+          LF.open && LF.aim(FF, NZ)
+        })), (0, CV.f)(Wy.j, (() => {
+          var FF;
+          if (!LF.open) return;
+          const EF = LF.pickedRef.current;
+          null !== EF ? ZU.j.claim(performance.now()) && (LF.close(), null === (FF = (0, Iy.d)()) || void 0 === FF || FF.sendLine(yF[EF])) : LF.close()
+        })), (0, CV.f)(Wy.h, LF.close), LF.open ? (0, hF.jsx)(HZ, {
           className: "QuickChatWheel",
-          slotCount: Mx,
-          picked: mk.picked,
-          slotLabel: kk => Gk[kk],
-          renderSlot: kk => Gk[kk],
-          maskedSlot: ck,
-          centre: null === mk.picked ? kk("controller:quickChatPick") : (0, bk.jsx)("span", {
-            "data-replay-mask-text": ck(mk.picked) || void 0,
-            children: Gk[mk.picked]
+          slotCount: NZ,
+          picked: LF.picked,
+          slotLabel: FF => yF[FF],
+          renderSlot: FF => yF[FF],
+          maskedSlot: UF,
+          centre: null === LF.picked ? FF("controller:quickChatPick") : (0, hF.jsx)("span", {
+            "data-replay-mask-text": UF(LF.picked) || void 0,
+            children: yF[LF.picked]
           })
         }) : null
       },
-      ex = () => {
+      AZ = () => {
         const {
-          t: kk
-        } = (0, hk.F)(), mk = Zx("actionButton", Jx.u), [Gk, Qk] = (0, Yk.useState)([]);
-        if ((0, Xh.h)(Jx.n, (kk => {
-            mk.open || (0, Hx.f)() || (0, YG.e)() || "inGame" !== Jk.b.get("gameState") || (0, ZG.p)() || (Qk(kk), mk.show())
-          })), (0, Xh.h)(Jx.d, (kk => {
-            mk.open && mk.aim(kk, Gk.length)
-          })), (0, Xh.h)(Jx.k, (() => {
-            if (!mk.open) return;
-            const kk = mk.pickedRef.current;
-            mk.close(), null !== kk && dk.l.Ij(Jx.p, Gk[kk])
-          })), (0, Xh.h)(Jx.h, mk.close), !mk.open) return null;
-        const ck = null !== mk.picked ? Gk[mk.picked] : null;
-        return (0, bk.jsx)(jx, {
+          t: FF
+        } = (0, VF.H)(), LF = uZ("actionButton", ZZ.v), [yF, EF] = (0, KF.useState)([]);
+        if ((0, CV.f)(ZZ.n, (FF => {
+            LF.open || (0, UZ.h)() || (0, Wy.b)() || "inGame" !== uF.b.get("gameState") || (0, uy.p)() || (EF(FF), LF.show())
+          })), (0, CV.f)(ZZ.e, (FF => {
+            LF.open && LF.aim(FF, yF.length)
+          })), (0, CV.f)(ZZ.l, (() => {
+            if (!LF.open) return;
+            const FF = LF.pickedRef.current;
+            LF.close(), null !== FF && HF.j.Hr(ZZ.r, yF[FF])
+          })), (0, CV.f)(ZZ.i, LF.close), !LF.open) return null;
+        const UF = null !== LF.picked ? yF[LF.picked] : null;
+        return (0, hF.jsx)(HZ, {
           className: "ActionWheel",
-          slotCount: Gk.length,
-          picked: mk.picked,
-          slotLabel: mk => {
-            const Qk = Gk[mk];
-            return "reload" === Qk.kind ? kk("controller:gameplayReload") : "customButton" === Qk.kind ? Qk.description || Qk.icon : "touchButton" === Qk.kind && "string" === typeof Qk.label ? Qk.label : ""
+          slotCount: yF.length,
+          picked: LF.picked,
+          slotLabel: LF => {
+            const EF = yF[LF];
+            return "reload" === EF.kind ? FF("controller:gameplayReload") : "customButton" === EF.kind ? EF.description || EF.icon : "touchButton" === EF.kind && "string" === typeof EF.label ? EF.label : ""
           },
-          renderSlot: kk => (0, bk.jsx)(Rh, {
-            action: Gk[kk]
+          renderSlot: FF => (0, hF.jsx)(wV, {
+            action: yF[FF]
           }),
-          centre: ck ? (0, bk.jsx)(Rh, {
-            action: ck
-          }) : kk("controller:actionWheelPick")
+          centre: UF ? (0, hF.jsx)(wV, {
+            action: UF
+          }) : FF("controller:actionWheelPick")
         })
       };
-    var Xx = Gk(110);
-    const Ux = () => ((0, Yk.useEffect)((() => {
-        var kk, mk;
-        const Gk = (0, gk.j)(document.getElementById("root")),
-          Qk = (0, nk.g)(),
-          hk = (() => {
-            const kk = [dk.l.subscribe(mh.g, (() => {
-                ch("blockBreak")
-              })), dk.l.subscribe("damagedByOtherPlayer", (0, kh.i)((() => {
-                ch("damage")
-              }))), dk.l.subscribe("yourAttackHit", (0, kh.i)((kk => {
+    var CZ = yF(104);
+    const JZ = () => ((0, KF.useEffect)((() => {
+        var FF, LF;
+        const yF = (0, bF.n)(document.getElementById("root")),
+          EF = (0, CF.d)(),
+          VF = (() => {
+            const FF = [HF.j.subscribe(dE.e, (() => {
+                EV("blockBreak")
+              })), HF.j.subscribe("damagedByOtherPlayer", (0, iE.i)((() => {
+                EV("damage")
+              }))), HF.j.subscribe("yourAttackHit", (0, iE.i)((FF => {
                 let {
-                  hitSelf: mk
-                } = kk;
-                mk || ch("hit")
+                  hitSelf: LF
+                } = FF;
+                LF || EV("hit")
               })))],
-              mk = xk.e.onActivePadChanged((kk => {
-                kk && ch("connect")
+              LF = ZF.e.onActivePadChanged((FF => {
+                FF && EV("connect")
               }));
             return () => {
-              for (const mk of kk) dk.l.unsubscribe(mk);
-              mk()
+              for (const LF of FF) HF.j.unsubscribe(LF);
+              LF()
             }
           })(),
-          ck = (() => {
-            const kk = new jh({
-              getVisitId: Zh.getVisitSessionId,
-              peekVisitId: Zh.peekVisitSessionId,
+          UF = (() => {
+            const FF = new HV({
+              getVisitId: uV.getVisitSessionId,
+              peekVisitId: uV.peekVisitSessionId,
               readReportedVisitId: () => {
-                const kk = dh.l.getItem(Mh);
-                return "string" === typeof kk ? kk : null
+                const FF = pV.j.getItem(NV);
+                return "string" === typeof FF ? FF : null
               },
-              writeReportedVisitId: kk => {
-                dh.l.setItem(Mh, kk)
+              writeReportedVisitId: FF => {
+                pV.j.setItem(NV, FF)
               },
-              isPadActive: nk.l,
+              isPadActive: CF.j,
               getPadFamily: () => {
-                var kk, mk;
-                return null !== (kk = null === (mk = xk.e.getActivePad()) || void 0 === mk ? void 0 : mk.family) && void 0 !== kk ? kk : null
+                var FF, LF;
+                return null !== (FF = null === (LF = ZF.e.getActivePad()) || void 0 === LF ? void 0 : LF.family) && void 0 !== FF ? FF : null
               },
-              canReport: Hh.isBloxdGa4Ready,
-              getInputType: Jh.b,
-              Ej: Hh.logControllerUsedToGtag
+              canReport: UV.isBloxdGa4Ready,
+              getInputType: ZV.c,
+              br: UV.logControllerUsedToGtag
             });
-            let mk = 0,
-              Gk = null;
-            const Qk = hk => {
-                null === Gk && ("notReady" !== kk.check(hk) || null !== Gk || mk >= 20 || (mk++, Gk = setTimeout((() => {
-                  Gk = null, Qk(!1)
+            let LF = 0,
+              yF = null;
+            const EF = VF => {
+                null === yF && ("notReady" !== FF.check(VF) || null !== yF || LF >= 20 || (LF++, yF = setTimeout((() => {
+                  yF = null, EF(!1)
                 }), 3e3)))
               },
-              hk = dk.l.subscribe("appManagerUpdated|activeInputDevice", (() => {
-                Qk(!0)
+              VF = HF.j.subscribe("appManagerUpdated|activeInputDevice", (() => {
+                EF(!0)
               })),
-              ck = (0, Zh.onVisitStarted)((() => {
-                mk = 0, Qk(!0)
+              UF = (0, uV.onVisitStarted)((() => {
+                LF = 0, EF(!0)
               }));
             return () => {
-              dk.l.unsubscribe(hk), ck(), null !== Gk && clearTimeout(Gk)
+              HF.j.unsubscribe(VF), UF(), null !== yF && clearTimeout(yF)
             }
           })(),
-          Hk = xk.e.onFrame(((kk, mk, Gk) => {
-            const Qk = (0, nk.q)(kk, Gk);
-            jk.d.dispatch(kk, mk, Qk)
+          pF = ZF.e.onFrame(((FF, LF, yF) => {
+            const EF = (0, CF.q)(FF, yF);
+            rF.d.dispatch(FF, LF, EF)
           }));
-        let Zk = null !== (kk = null === (mk = xk.e.getActivePad()) || void 0 === mk ? void 0 : mk.family) && void 0 !== kk ? kk : null;
-        const ek = xk.e.onActivePadChanged((kk => {
-            var mk, Gk;
-            (jk.d.reset(), (0, nk.v)(), dk.l.Ij(xk.c, kk), (null !== (mk = null === kk || void 0 === kk ? void 0 : kk.family) && void 0 !== mk ? mk : null) !== Zk) && (Zk = null !== (Gk = null === kk || void 0 === kk ? void 0 : kk.family) && void 0 !== Gk ? Gk : null, dk.l.Ij(Mk.d, (0, Mk.i)()));
-            !kk && (0, nk.l)() && (0, nk.x)(Jk.b.get("isTouchScreen") ? "touch" : "keyboardMouse")
+        let NF = null !== (FF = null === (LF = ZF.e.getActivePad()) || void 0 === LF ? void 0 : LF.family) && void 0 !== FF ? FF : null;
+        const JF = ZF.e.onActivePadChanged((FF => {
+            var LF, yF;
+            (rF.d.reset(), (0, CF.w)(), HF.j.Hr(ZF.b, FF), (null !== (LF = null === FF || void 0 === FF ? void 0 : FF.family) && void 0 !== LF ? LF : null) !== NF) && (NF = null !== (yF = null === FF || void 0 === FF ? void 0 : FF.family) && void 0 !== yF ? yF : null, HF.j.Hr(AF.e, (0, AF.h)()));
+            !FF && (0, CF.j)() && (0, CF.z)(uF.b.get("isTouchScreen") ? "touch" : "keyboardMouse")
           })),
-          Xk = () => {
-            "visible" !== document.visibilityState && jk.d.clear()
+          GF = () => {
+            "visible" !== document.visibilityState && rF.d.clear()
           },
-          Uk = () => {
-            jk.d.clear()
+          eF = () => {
+            rF.d.clear()
           };
-        document.addEventListener("visibilitychange", Xk), window.addEventListener("blur", Uk), xk.e.start(), (0, xh.k)();
-        const lk = null;
+        document.addEventListener("visibilitychange", GF), window.addEventListener("blur", eF), ZF.e.start(), (0, VV.k)();
+        const vF = null;
         return () => {
-          Gk(), Qk(), hk(), ck(), Hk(), ek(), document.removeEventListener("visibilitychange", Xk), window.removeEventListener("blur", Uk), xk.e.stop(), null === lk || void 0 === lk || lk()
+          yF(), EF(), VF(), UF(), pF(), JF(), document.removeEventListener("visibilitychange", GF), window.removeEventListener("blur", eF), ZF.e.stop(), null === vF || void 0 === vF || vF()
         }
-      }), []), (0, bk.jsxs)("div", {
+      }), []), (0, hF.jsxs)("div", {
         className: "ControllerRoot",
-        children: [(0, bk.jsx)(Sh, {}), (0, bk.jsx)(Kh, {}), (0, bk.jsx)(bh, {}), (0, bk.jsx)(uc, {}), (0, bk.jsx)(xx, {}), (0, bk.jsx)(nx, {}), (0, bk.jsx)(ex, {})]
+        children: [(0, hF.jsx)(XV, {}), (0, hF.jsx)(cV, {}), (0, hF.jsx)(mV, {}), (0, hF.jsx)(kU, {}), (0, hF.jsx)(VZ, {}), (0, hF.jsx)(rZ, {}), (0, hF.jsx)(AZ, {})]
       })),
-      gx = () => Xx.featureFlags.useControllerSupport ? (0, bk.jsx)(Ux, {}) : null;
-    var lx = Gk(12234),
-      px = Gk(12936);
-    const qx = new Set(xh.g),
-      Cx = kk => `${px.k}${(0,Mk.m)()}/${kk}`,
-      ox = kk => {
-        if (!(0, px.h)(kk)) return null;
-        const [mk, Gk] = kk.slice(px.k.length).split("/");
-        return (0, lx.h)(mk) && qx.has(Gk) ? (0, xh.f)(mk, Gk) : null
+      GZ = () => CZ.featureFlags.useControllerSupport ? (0, hF.jsx)(JZ, {}) : null;
+    var eZ = yF(12237),
+      bZ = yF(12916);
+    const vZ = new Set(VV.h),
+      QZ = FF => `${bZ.i}${(0,AF.j)()}/${FF}`,
+      MZ = FF => {
+        if (!(0, bZ.f)(FF)) return null;
+        const [LF, yF] = FF.slice(bZ.i.length).split("/");
+        return (0, eZ.d)(LF) && vZ.has(yF) ? (0, VV.d)(LF, yF) : null
       };
-    var Rx = Gk(12943);
-    const Px = () => {
+    var wZ = yF(12918);
+    const aZ = () => {
         const {
-          t: kk
-        } = (0, hk.F)(), mk = (0, nk.z)(), {
-          gameState: Gk,
-          isUiHidden: Qk
-        } = (0, Jk.o)(["gameState", "isUiHidden"]), {
-          hideButtonHints: ck,
-          sneakMode: xk
-        } = (0, Mk.r)(), [Hk, dk] = (0, Yk.useState)(Rx.c);
-        return (0, Xh.h)(vh.q, dk), mk && !Qk && "inGame" === Gk && Hk ? (0, bk.jsxs)("div", {
+          t: FF
+        } = (0, VF.H)(), LF = (0, CF.A)(), {
+          gameState: yF,
+          isUiHidden: EF
+        } = (0, uF.k)(["gameState", "isUiHidden"]), {
+          hideButtonHints: UF,
+          sneakMode: ZF
+        } = (0, AF.p)(), [pF, HF] = (0, KF.useState)(wZ.d);
+        return (0, CV.f)(tV.u, HF), LF && !EF && "inGame" === yF && pF ? (0, hF.jsxs)("div", {
           className: "PadSneakChip SmallTextBold",
-          children: [!ck && (0, bk.jsx)(Ch, {
-            glyph: (0, Zk.h)("toggle" === xk ? "sneak" : "sneakToggle")
-          }), (0, bk.jsx)("span", {
-            children: kk("controller:gameplaySneaking")
+          children: [!UF && (0, hF.jsx)(QV, {
+            glyph: (0, NF.e)("toggle" === ZF ? "sneak" : "sneakToggle")
+          }), (0, hF.jsx)("span", {
+            children: FF("controller:gameplaySneaking")
           })]
         }) : null
       },
-      Lx = 12,
-      ix = kk => {
+      RZ = 12,
+      qZ = FF => {
         let {
-          trigger: mk,
-          className: Gk,
-          children: Qk
-        } = kk;
-        const hk = (0, Yk.useRef)(null);
-        return (0, Yk.useEffect)((() => {
-          let kk = 0;
-          const Gk = Tk(mk, "y"),
-            Qk = () => {
-              kk = requestAnimationFrame(Qk);
-              const ck = hk.current;
-              if (!ck || null === mk || void 0 === mk || !mk.isConnected) return;
+          trigger: LF,
+          className: yF,
+          children: EF
+        } = FF;
+        const VF = (0, KF.useRef)(null);
+        return (0, KF.useEffect)((() => {
+          let FF = 0;
+          const yF = tF(LF, "y"),
+            EF = () => {
+              FF = requestAnimationFrame(EF);
+              const UF = VF.current;
+              if (!UF || null === LF || void 0 === LF || !LF.isConnected) return;
               const {
-                left: xk,
-                top: Hk
-              } = function(kk, mk, Gk) {
-                let Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-                  hk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-                const ck = kk.left + kk.width / 2,
-                  xk = Math.max(Lx, Gk.width - Lx - mk.width),
-                  Hk = Math.min(Math.max(ck - mk.width / 2, Lx), xk),
-                  Jk = Gk.height - Qk;
-                let dk = 0,
-                  Zk = Jk;
-                if (hk) {
-                  const kk = Math.max(0, hk.top),
-                    Qk = Math.min(Jk, hk.bottom);
-                  Qk - kk >= Math.max(Gk.height / 2, mk.height + 24) && (dk = kk, Zk = Qk)
+                left: ZF,
+                top: pF
+              } = function(FF, LF, yF) {
+                let EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+                  VF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+                const UF = FF.left + FF.width / 2,
+                  ZF = Math.max(RZ, yF.width - RZ - LF.width),
+                  pF = Math.min(Math.max(UF - LF.width / 2, RZ), ZF),
+                  uF = yF.height - EF;
+                let HF = 0,
+                  NF = uF;
+                if (VF) {
+                  const FF = Math.max(0, VF.top),
+                    EF = Math.min(uF, VF.bottom);
+                  EF - FF >= Math.max(yF.height / 2, LF.height + 24) && (HF = FF, NF = EF)
                 }
-                const jk = kk.top + kk.height / 2 < (dk + Zk) / 2 ? Zk - Lx - mk.height : dk + Lx;
+                const rF = FF.top + FF.height / 2 < (HF + NF) / 2 ? NF - RZ - LF.height : HF + RZ;
                 return {
-                  left: Hk,
-                  top: Math.max(Lx, jk)
+                  left: pF,
+                  top: Math.max(RZ, rF)
                 }
-              }(mk.getBoundingClientRect(), {
-                width: ck.offsetWidth,
-                height: ck.offsetHeight
+              }(LF.getBoundingClientRect(), {
+                width: UF.offsetWidth,
+                height: UF.offsetHeight
               }, {
                 width: window.innerWidth,
                 height: window.innerHeight
-              }, parseFloat(document.documentElement.style.getPropertyValue(Kc)) || 0, null !== Gk && void 0 !== Gk && Gk.isConnected ? Gk.getBoundingClientRect() : null);
-              ck.style.transform = `translate3d(${Math.round(xk)}px, ${Math.round(Hk)}px, 0)`, ck.style.visibility = "visible"
+              }, parseFloat(document.documentElement.style.getPropertyValue(cU)) || 0, null !== yF && void 0 !== yF && yF.isConnected ? yF.getBoundingClientRect() : null);
+              UF.style.transform = `translate3d(${Math.round(ZF)}px, ${Math.round(pF)}px, 0)`, UF.style.visibility = "visible"
             };
-          return Qk(), () => {
-            cancelAnimationFrame(kk)
+          return EF(), () => {
+            cancelAnimationFrame(FF)
           }
-        }), [mk]), (0, bk.jsx)("div", {
-          ref: hk,
-          className: Gk,
+        }), [LF]), (0, hF.jsx)("div", {
+          ref: VF,
+          className: yF,
           style: {
             position: "fixed",
             left: 0,
             top: 0,
             visibility: "hidden"
           },
-          children: Qk
+          children: EF
         })
       };
-    var Ix = Gk(1807),
-      Tx = Gk(12952),
-      vx = Gk(1913),
-      Sx = Gk(4299),
-      ux = Gk(12959),
-      Dx = Gk(12966);
-    const ax = {
+    var gZ = yF(1824),
+      fZ = yF(12925),
+      tZ = yF(1936),
+      XZ = yF(4276),
+      kZ = yF(12928),
+      PZ = yF(12931);
+    const nZ = {
         shop: {
           icon: "cart-shopping",
           labelKey: "controller:menusShop"
@@ -5161,539 +5065,539 @@ export const modules = {
           labelKey: "settingsMenu:exitGame"
         }
       },
-      wx = () => {
+      IZ = () => {
         const {
-          t: kk
-        } = (0, hk.F)(), mk = (0, nk.z)(), Gk = (0, Tx.e)(), Qk = (0, Eh.n)("_tasks"), ck = (0, Eh.n)("_availableLeaderboards");
-        if (!mk) return null;
-        const xk = (kk => {
+          t: FF
+        } = (0, VF.H)(), LF = (0, CF.A)(), yF = (0, fZ.e)(), EF = (0, DV.j)("_tasks"), UF = (0, DV.j)("_availableLeaderboards");
+        if (!LF) return null;
+        const ZF = (FF => {
           let {
-            hasShop: mk,
-            hasTasksOrLeaderboards: Gk,
-            canInvite: Qk
-          } = kk;
-          const hk = [];
-          return mk && hk.push("shop"), Gk && hk.push("tasks"), Qk && hk.push("invite"), hk.push("leave"), hk
+            hasShop: LF,
+            hasTasksOrLeaderboards: yF,
+            canInvite: EF
+          } = FF;
+          const VF = [];
+          return LF && VF.push("shop"), yF && VF.push("tasks"), EF && VF.push("invite"), VF.push("leave"), VF
         })({
-          hasShop: Gk,
-          hasTasksOrLeaderboards: !(!Qk && !ck),
-          canInvite: (0, Sx.e)()
+          hasShop: yF,
+          hasTasksOrLeaderboards: !(!EF && !UF),
+          canInvite: (0, XZ.d)()
         });
-        return (0, bk.jsx)("div", {
+        return (0, hF.jsx)("div", {
           className: "PadLobbyShortcuts",
-          children: xk.map((mk => {
+          children: ZF.map((LF => {
             const {
-              icon: Gk,
-              labelKey: Qk
-            } = ax[mk], hk = "leave" === mk ? vx.S : vx.d;
-            return (0, bk.jsx)(hk, {
+              icon: yF,
+              labelKey: EF
+            } = nZ[LF], VF = "leave" === LF ? tZ.I : tZ.d;
+            return (0, hF.jsx)(VF, {
               className: "PadLobbyShortcut",
               onClick: () => {
-                (kk => {
-                  switch (kk) {
+                (FF => {
+                  switch (FF) {
                     case "shop":
-                      return dk.l.Ij(Dx.l), void jG.f.openPage(dG.p.SHOP);
+                      return HF.j.Hr(PZ.h), void Hy.e.openPage(py.m.SHOP);
                     case "tasks":
-                      return void jG.f.toggleDialog("retentionFeatures");
+                      return void Hy.e.toggleDialog("retentionFeatures");
                     case "invite":
-                      return void(0, Sx.h)();
+                      return void(0, XZ.i)();
                     case "leave":
-                      (0, ux.e)()
+                      (0, kZ.d)()
                   }
-                })(mk)
+                })(LF)
               },
-              children: (0, bk.jsxs)("div", {
+              children: (0, hF.jsxs)("div", {
                 className: "PadLobbyShortcutInner",
-                children: [(0, bk.jsx)(Ix.c, {
-                  name: Gk
-                }), (0, bk.jsx)("span", {
-                  children: kk(Qk)
+                children: [(0, hF.jsx)(gZ.b, {
+                  name: yF
+                }), (0, hF.jsx)("span", {
+                  children: FF(EF)
                 })]
               })
-            }, mk)
+            }, LF)
           }))
         })
       };
-    var Ex = Gk(2560);
-    const Yx = ek.w,
-      Ox = ["forward", "backward", "left", "right", "sprint"],
-      Kx = kk => kk.ctrlKey || kk.altKey || "Alt" === kk.key || "ArrowUp" === kk.key || "ArrowDown" === kk.key || "Tab" === kk.code || "/" === kk.key || "Slash" === kk.code;
-    class bx {
+    var DZ = yF(2611);
+    const WZ = JF.C,
+      KZ = ["forward", "backward", "left", "right", "sprint"],
+      cZ = FF => FF.ctrlKey || FF.altKey || "Alt" === FF.key || "ArrowUp" === FF.key || "ArrowDown" === FF.key || "Tab" === FF.code || "/" === FF.key || "Slash" === FF.code;
+    class mZ {
       constructor() {
-        this.armed = !1, this.swallowedKeys = new Set, this.previousHeld = new Array(ek.S).fill(!1), this.leftStickWasPressed = !1, this.rightStickWasPressed = !1, this.consumeNextFrame = !1, this.consumeAfterContinue = !1
+        this.armed = !1, this.swallowedKeys = new Set, this.previousHeld = new Array(JF.R).fill(!1), this.leftStickWasPressed = !1, this.rightStickWasPressed = !1, this.consumeNextFrame = !1, this.consumeAfterContinue = !1
       }
-      setArmed(kk) {
-        this.armed = kk
+      setArmed(FF) {
+        this.armed = FF
       }
       blocksGameplay() {
         return this.armed || this.consumeNextFrame
       }
-      onKeyDown(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Gk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        return !this.armed || mk ? !kk.repeat && this.swallowedKeys.delete(kk.code) ? {
+      onKeyDown(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          yF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        return !this.armed || LF ? !FF.repeat && this.swallowedKeys.delete(FF.code) ? {
           swallow: !1,
           continues: !1
         } : {
-          swallow: this.swallowedKeys.has(kk.code),
+          swallow: this.swallowedKeys.has(FF.code),
           continues: !1
-        } : "Escape" === kk.key || kk.repeat && !this.swallowedKeys.has(kk.code) ? {
+        } : "Escape" === FF.key || FF.repeat && !this.swallowedKeys.has(FF.code) ? {
           swallow: !1,
           continues: !1
-        } : Gk ? {
+        } : yF ? {
           swallow: !1,
           continues: !0
-        } : (this.swallowedKeys.add(kk.code), {
+        } : (this.swallowedKeys.add(FF.code), {
           swallow: !0,
-          continues: (0, nk.k)(kk)
+          continues: (0, CF.g)(FF)
         })
       }
-      onKeyUp(kk) {
-        return this.swallowedKeys.delete(kk.code)
+      onKeyUp(FF) {
+        return this.swallowedKeys.delete(FF.code)
       }
       forgetKeys() {
         this.swallowedKeys.clear()
       }
-      onPadFrame(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          Qk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const hk = (0, ek.s)(kk.values, this.previousHeld),
-          ck = null === Gk ? -1 : (0, ek.o)(Gk),
-          xk = ck >= 0 && hk[ck] && !this.previousHeld[ck],
-          Hk = hk.some(((kk, mk) => kk && !this.previousHeld[mk] && mk !== ck)),
-          Jk = Math.hypot(kk.leftStick.x, kk.leftStick.y) >= Yx,
-          dk = Math.hypot(kk.rightStick.x, kk.rightStick.y) >= Yx,
-          Zk = Jk && !this.leftStickWasPressed || dk && !this.rightStickWasPressed;
-        this.previousHeld = hk, this.leftStickWasPressed = Jk, this.rightStickWasPressed = dk;
-        let jk = !1;
-        this.consumeNextFrame && (this.consumeNextFrame = !1, jk = !0);
-        const Mk = !mk && xk && !Qk,
-          nk = !Mk && this.armed && !mk && (Hk || Zk);
-        return (Mk || nk) && (this.consumeNextFrame = !0, this.consumeAfterContinue = nk, jk = !0), {
-          continues: nk,
-          back: Mk,
-          consumeHeld: jk
+      onPadFrame(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          EF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const VF = (0, JF.s)(FF.values, this.previousHeld),
+          UF = null === yF ? -1 : (0, JF.n)(yF),
+          ZF = UF >= 0 && VF[UF] && !this.previousHeld[UF],
+          pF = VF.some(((FF, LF) => FF && !this.previousHeld[LF] && LF !== UF)),
+          uF = Math.hypot(FF.leftStick.x, FF.leftStick.y) >= WZ,
+          HF = Math.hypot(FF.rightStick.x, FF.rightStick.y) >= WZ,
+          NF = uF && !this.leftStickWasPressed || HF && !this.rightStickWasPressed;
+        this.previousHeld = VF, this.leftStickWasPressed = uF, this.rightStickWasPressed = HF;
+        let rF = !1;
+        this.consumeNextFrame && (this.consumeNextFrame = !1, rF = !0);
+        const AF = !LF && ZF && !EF,
+          CF = !AF && this.armed && !LF && (pF || NF);
+        return (AF || CF) && (this.consumeNextFrame = !0, this.consumeAfterContinue = CF, rF = !0), {
+          continues: CF,
+          back: AF,
+          consumeHeld: rF
         }
       }
       consumeLeavesMoveStick() {
         return this.consumeAfterContinue
       }
     }
-    const tx = new Set([...Ex.n, ...Ex.H]),
-      Bx = kk => ((kk, mk, Gk) => {
-        const Qk = Object.keys(mk).filter((Qk => !Gk.has(Qk) && mk[Qk].includes(kk)));
-        return Qk.length > 0 && Qk.every((kk => Ox.includes(kk)))
-      })(kk, Ex.A, tx),
-      Nx = (kk, mk, Gk) => {
-        const Qk = new bx,
-          hk = kk => {
-            if (!kk.isTrusted) return;
+    const hZ = new Set([...DZ.l, ...DZ.D]),
+      zZ = FF => ((FF, LF, yF) => {
+        const EF = Object.keys(LF).filter((EF => !yF.has(EF) && LF[EF].includes(FF)));
+        return EF.length > 0 && EF.every((FF => KZ.includes(FF)))
+      })(FF, DZ.x, hZ),
+      BZ = (FF, LF, yF) => {
+        const EF = new mZ,
+          VF = FF => {
+            if (!FF.isTrusted) return;
             const {
-              swallow: Gk,
-              continues: hk
-            } = Qk.onKeyDown(kk, !(0, nk.E)(kk) || (0, sQ.k)() || (0, ZG.p)(), Bx(kk.code));
-            Gk && (kk.stopImmediatePropagation(), Kx(kk) && kk.preventDefault()), hk && ((0, nk.x)("keyboardMouse"), mk())
+              swallow: yF,
+              continues: VF
+            } = EF.onKeyDown(FF, !(0, CF.E)(FF) || (0, TE.j)() || (0, uy.p)(), zZ(FF.code));
+            yF && (FF.stopImmediatePropagation(), cZ(FF) && FF.preventDefault()), VF && ((0, CF.z)("keyboardMouse"), LF())
           },
-          ck = kk => {
-            kk.isTrusted && Qk.onKeyUp(kk) && (kk.stopImmediatePropagation(), Kx(kk) && kk.preventDefault())
+          UF = FF => {
+            FF.isTrusted && EF.onKeyUp(FF) && (FF.stopImmediatePropagation(), cZ(FF) && FF.preventDefault())
           },
-          Hk = () => {
-            Qk.forgetKeys()
+          pF = () => {
+            EF.forgetKeys()
           };
-        window.addEventListener("keydown", hk, !0), window.addEventListener("keyup", ck, !0), window.addEventListener("blur", Hk);
-        const Jk = xk.e.onFrame((kk => {
-            const hk = jk.d.getActiveConsumerName(),
-              ck = Gk(),
-              xk = ck ? (0, Zk.h)("menuBack") : null,
-              Hk = null !== hk && "gameplay" !== hk,
+        window.addEventListener("keydown", VF, !0), window.addEventListener("keyup", UF, !0), window.addEventListener("blur", pF);
+        const uF = ZF.e.onFrame((FF => {
+            const VF = rF.d.getActiveConsumerName(),
+              UF = yF(),
+              ZF = UF ? (0, NF.e)("menuBack") : null,
+              pF = null !== VF && "gameplay" !== VF,
               {
-                continues: Jk,
-                back: dk,
-                consumeHeld: ek
-              } = Qk.onPadFrame(kk, Hk, xk, (0, nk.m)(kk));
-            if (ek) {
-              const kk = (0, Mk.i)().swapSticks ? "right" : "left";
-              jk.d.consumeAllHeld(Qk.consumeLeavesMoveStick() ? kk : null)
+                continues: uF,
+                back: HF,
+                consumeHeld: JF
+              } = EF.onPadFrame(FF, pF, ZF, (0, CF.n)(FF));
+            if (JF) {
+              const FF = (0, AF.h)().swapSticks ? "right" : "left";
+              rF.d.consumeAllHeld(EF.consumeLeavesMoveStick() ? FF : null)
             }
-            dk ? null === ck || void 0 === ck || ck() : Jk && mk()
+            HF ? null === UF || void 0 === UF || UF() : uF && LF()
           })),
-          dk = (0, sQ.l)(`pressToContinue:${kk}`, (() => Qk.blocksGameplay()));
+          HF = (0, TE.n)(`pressToContinue:${FF}`, (() => EF.blocksGameplay()));
         return {
-          setArmed: kk => {
-            Qk.setArmed(kk)
+          setArmed: FF => {
+            EF.setArmed(FF)
           },
           dispose: () => {
-            window.removeEventListener("keydown", hk, !0), window.removeEventListener("keyup", ck, !0), window.removeEventListener("blur", Hk), Jk(), dk()
+            window.removeEventListener("keydown", VF, !0), window.removeEventListener("keyup", UF, !0), window.removeEventListener("blur", pF), uF(), HF()
           }
         }
       };
-    var Wx = Gk(10414),
-      Vx = Gk(6417),
-      zx = Gk(5296),
-      Ax = Gk(12237);
-    const yx = kk => {
+    var oZ = yF(10365),
+      sZ = yF(6406),
+      SZ = yF(5245),
+      lZ = yF(12244);
+    const OZ = FF => {
         let {
-          text: mk
-        } = kk;
-        return (0, bk.jsx)("div", {
+          text: LF
+        } = FF;
+        return (0, hF.jsx)("div", {
           className: "ControllerSettingsHeading",
-          children: mk
+          children: LF
         })
       },
-      Fx = kk => {
+      jZ = FF => {
         let {
-          label: mk,
-          hint: Gk,
-          options: Qk,
-          value: ck,
-          onChange: xk
-        } = kk;
+          label: LF,
+          hint: yF,
+          options: EF,
+          value: UF,
+          onChange: ZF
+        } = FF;
         const {
-          t: Hk
-        } = (0, hk.F)();
-        return (0, bk.jsx)("div", {
+          t: pF
+        } = (0, VF.H)();
+        return (0, hF.jsx)("div", {
           className: "SettingBox ControllerChoiceSetting",
-          children: (0, bk.jsxs)("div", {
+          children: (0, hF.jsxs)("div", {
             className: "ControllerChoiceRow",
-            children: [(0, bk.jsxs)("div", {
+            children: [(0, hF.jsxs)("div", {
               className: "ControllerChoiceText",
-              children: [(0, bk.jsx)("div", {
+              children: [(0, hF.jsx)("div", {
                 className: "SliderText",
-                children: mk
-              }), Gk && (0, bk.jsx)("div", {
+                children: LF
+              }), yF && (0, hF.jsx)("div", {
                 className: "ControllerSettingsHint",
-                children: Gk
+                children: yF
               })]
-            }), (0, bk.jsx)(zx.b, {
-              options: Qk.map((kk => ({
-                label: "label" in kk ? kk.label : Hk(kk.labelKey),
-                value: kk.value
+            }), (0, hF.jsx)(SZ.b, {
+              options: EF.map((FF => ({
+                label: "label" in FF ? FF.label : pF(FF.labelKey),
+                value: FF.value
               }))),
-              value: ck,
-              onChange: kk => {
-                xk(kk.value)
+              value: UF,
+              onChange: FF => {
+                ZF(FF.value)
               }
             })]
           })
         })
       },
-      fx = kk => {
+      YZ = FF => {
         let {
-          settingKey: mk,
-          label: Gk,
-          range: Qk,
-          format: hk
-        } = kk;
-        const ck = (0, Mk.r)();
-        return (0, bk.jsx)(Wx.g, {
-          name: Gk,
-          min: Qk.min,
-          max: Qk.max,
-          step: Qk.step,
-          padStep: Qk.step,
-          initValue: ck[mk],
-          format: hk,
-          onChange: kk => {
-            (0, Mk.p)({
-              [mk]: (0, Ax.t)(kk, Qk)
+          settingKey: LF,
+          label: yF,
+          range: EF,
+          format: VF
+        } = FF;
+        const UF = (0, AF.p)();
+        return (0, hF.jsx)(oZ.i, {
+          name: yF,
+          min: EF.min,
+          max: EF.max,
+          step: EF.step,
+          padStep: EF.step,
+          initValue: UF[LF],
+          format: VF,
+          onChange: FF => {
+            (0, AF.n)({
+              [LF]: (0, lZ.x)(FF, EF)
             })
           }
         })
       };
-    var rx = Gk(12970),
-      sx = Gk(12974);
-    const kH = kk => kk instanceof DOMException && ("SecurityError" === kk.name || "NotAllowedError" === kk.name),
-      mH = kk => {
-        const [mk] = [...kk.controllers].sort(((kk, mk) => sx.s[kk] - sx.s[mk]));
-        return sx.o[mk]
+    var xZ = yF(12939),
+      TZ = yF(12946);
+    const iZ = FF => FF instanceof DOMException && ("SecurityError" === FF.name || "NotAllowedError" === FF.name),
+      dZ = FF => {
+        const [LF] = [...FF.controllers].sort(((FF, LF) => TZ.n[FF] - TZ.n[LF]));
+        return TZ.m[LF]
       },
-      GH = kk => {
-        (0, rx.c)().allowPhoneMotion().catch((mk => {
-          kk && kH(mk) ? kk() : console.warn("Could not enable the motion sensor", mk)
+      Fp = FF => {
+        (0, xZ.e)().allowPhoneMotion().catch((LF => {
+          FF && iZ(LF) ? FF() : console.warn("Could not enable the motion sensor", LF)
         }))
       },
-      QH = {
+      Lp = {
         waiting: "controller:settingsGyroPhoneWaiting",
         noSensor: "controller:settingsGyroPhoneNoSensor",
         on: "controller:settingsGyroPhoneOn",
         denied: "controller:settingsGyroPhoneDenied"
       },
-      hH = kk => {
+      yp = FF => {
         let {
-          status: mk
-        } = kk;
+          status: LF
+        } = FF;
         const {
-          t: Gk
-        } = (0, hk.F)(), [Qk, ck] = (0, Yk.useState)(null), xk = `${mk.controllers.join(",")}|${mk.phoneMotion}`;
-        (0, Yk.useEffect)((() => {
-          ck(null)
-        }), [xk]);
-        const Hk = () => {
-          (0, rx.c)().connectController().then((kk => {
-            ck(kk > 0 ? "openFailed" : null)
-          })).catch((kk => {
-            kH(kk) ? ck("needsClick") : console.warn("Could not connect motion controller", kk)
+          t: yF
+        } = (0, VF.H)(), [EF, UF] = (0, KF.useState)(null), ZF = `${LF.controllers.join(",")}|${LF.phoneMotion}`;
+        (0, KF.useEffect)((() => {
+          UF(null)
+        }), [ZF]);
+        const pF = () => {
+          (0, xZ.e)().connectController().then((FF => {
+            UF(FF > 0 ? "openFailed" : null)
+          })).catch((FF => {
+            iZ(FF) ? UF("needsClick") : console.warn("Could not connect motion controller", FF)
           }))
         };
-        if (mk.hidSupported) {
-          let kk = Gk("controller:settingsGyroConnectHint");
-          return "needsClick" === Qk ? kk = Gk("controller:settingsGyroConnectNeedsClick") : "openFailed" === Qk ? kk = Gk("controller:settingsGyroOpenFailed") : mk.controllers.length > 0 && (kk = Gk("controller:settingsGyroConnected", {
-            name: mH(mk)
-          })), (0, bk.jsx)("div", {
+        if (LF.hidSupported) {
+          let FF = yF("controller:settingsGyroConnectHint");
+          return "needsClick" === EF ? FF = yF("controller:settingsGyroConnectNeedsClick") : "openFailed" === EF ? FF = yF("controller:settingsGyroOpenFailed") : LF.controllers.length > 0 && (FF = yF("controller:settingsGyroConnected", {
+            name: dZ(LF)
+          })), (0, hF.jsx)("div", {
             className: "SettingBox ControllerChoiceSetting",
-            children: (0, bk.jsxs)("div", {
+            children: (0, hF.jsxs)("div", {
               className: "ControllerChoiceRow",
-              children: [(0, bk.jsx)("div", {
+              children: [(0, hF.jsx)("div", {
                 className: "ControllerSettingsHint",
-                children: kk
-              }), (0, bk.jsx)(vx.d, {
-                onClick: Hk,
-                children: Gk("controller:settingsGyroConnect")
+                children: FF
+              }), (0, hF.jsx)(tZ.d, {
+                onClick: pF,
+                children: yF("controller:settingsGyroConnect")
               })]
             })
           })
         }
-        if ("needsPermission" === mk.phoneMotion) return (0, bk.jsx)("div", {
+        if ("needsPermission" === LF.phoneMotion) return (0, hF.jsx)("div", {
           className: "SettingBox ControllerChoiceSetting",
-          children: (0, bk.jsxs)("div", {
+          children: (0, hF.jsxs)("div", {
             className: "ControllerChoiceRow",
-            children: ["needsTap" === Qk && (0, bk.jsx)("div", {
+            children: ["needsTap" === EF && (0, hF.jsx)("div", {
               className: "ControllerSettingsHint",
-              children: Gk("controller:settingsGyroAllowNeedsTap")
-            }), (0, bk.jsx)(vx.d, {
+              children: yF("controller:settingsGyroAllowNeedsTap")
+            }), (0, hF.jsx)(tZ.d, {
               onClick: () => {
-                GH((() => {
-                  ck("needsTap")
+                Fp((() => {
+                  UF("needsTap")
                 }))
               },
-              children: Gk("controller:settingsGyroAllowMotion")
+              children: yF("controller:settingsGyroAllowMotion")
             })]
           })
         });
-        const Jk = QH[mk.phoneMotion];
-        return Jk ? (0, bk.jsx)("div", {
+        const uF = Lp[LF.phoneMotion];
+        return uF ? (0, hF.jsx)("div", {
           className: "ControllerSettingsHint",
-          children: Gk(Jk)
+          children: yF(uF)
         }) : null
       },
-      cH = () => {
+      Ep = () => {
         const {
-          t: kk
-        } = (0, hk.F)(), mk = (0, Mk.r)(), Gk = (0, rx.d)(), Qk = (0, nk.C)(), ck = !Gk.hidSupported && Gk.phoneSupported && !Gk.padConnected, xk = (Gk.hidSupported || Gk.phoneSupported) && !ck, Hk = (0, Zk.h)("pause");
-        return (0, bk.jsxs)(bk.Fragment, {
-          children: [(0, bk.jsx)(yx, {
-            text: kk("controller:settingsGyro")
-          }), ck && (0, bk.jsx)("div", {
+          t: FF
+        } = (0, VF.H)(), LF = (0, AF.p)(), yF = (0, xZ.h)(), EF = (0, CF.B)(), UF = !yF.hidSupported && yF.phoneSupported && !yF.padConnected, ZF = (yF.hidSupported || yF.phoneSupported) && !UF, pF = (0, NF.e)("pause");
+        return (0, hF.jsxs)(hF.Fragment, {
+          children: [(0, hF.jsx)(OZ, {
+            text: FF("controller:settingsGyro")
+          }), UF && (0, hF.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: kk("controller:settingsGyroPhoneNeedsController")
-          }), !xk && !ck && (0, bk.jsx)("div", {
+            children: FF("controller:settingsGyroPhoneNeedsController")
+          }), !ZF && !UF && (0, hF.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: kk(Gk.hidBlocked || Gk.phoneBlocked ? "controller:settingsGyroBlocked" : "controller:settingsGyroUnsupported")
-          }), xk && (0, bk.jsx)(Wx.b, {
-            label: kk(Gk.hidSupported ? "controller:settingsGyroToggle" : "controller:settingsGyroTogglePhone"),
-            checked: mk.gyroAiming,
-            onClick: kk => {
-              var mk, Gk;
-              (0, Mk.p)({
-                gyroAiming: kk
+            children: FF(yF.hidBlocked || yF.phoneBlocked ? "controller:settingsGyroBlocked" : "controller:settingsGyroUnsupported")
+          }), ZF && (0, hF.jsx)(oZ.e, {
+            label: FF(yF.hidSupported ? "controller:settingsGyroToggle" : "controller:settingsGyroTogglePhone"),
+            checked: LF.gyroAiming,
+            onClick: FF => {
+              var LF, yF;
+              (0, AF.n)({
+                gyroAiming: FF
               });
-              const Qk = null === (mk = null === (Gk = navigator.userActivation) || void 0 === Gk ? void 0 : Gk.isActive) || void 0 === mk || mk;
-              if (!kk || !Qk) return;
-              const hk = (0, rx.c)(),
-                ck = hk.getStatus();
-              ck.hidSupported ? hk.connectControllerIfNoneGranted().catch((kk => {
-                console.warn("Motion controller picker unavailable", kk)
-              })) : "needsPermission" === ck.phoneMotion && GH()
+              const EF = null === (LF = null === (yF = navigator.userActivation) || void 0 === yF ? void 0 : yF.isActive) || void 0 === LF || LF;
+              if (!FF || !EF) return;
+              const VF = (0, xZ.e)(),
+                UF = VF.getStatus();
+              UF.hidSupported ? VF.connectControllerIfNoneGranted().catch((FF => {
+                console.warn("Motion controller picker unavailable", FF)
+              })) : "needsPermission" === UF.phoneMotion && Fp()
             },
-            circleInfoText: kk(Gk.hidSupported ? "controller:settingsGyroToggleInfo" : "controller:settingsGyroToggleInfoPhone")
-          }), xk && Gk.hidSupported && (0, bk.jsx)("div", {
+            circleInfoText: FF(yF.hidSupported ? "controller:settingsGyroToggleInfo" : "controller:settingsGyroToggleInfoPhone")
+          }), ZF && yF.hidSupported && (0, hF.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: kk("controller:settingsGyroSteamHint")
-          }), xk && mk.gyroAiming && (0, bk.jsxs)(bk.Fragment, {
-            children: [(0, bk.jsx)(hH, {
-              status: Gk
-            }), (0, bk.jsx)(fx, {
+            children: FF("controller:settingsGyroSteamHint")
+          }), ZF && LF.gyroAiming && (0, hF.jsxs)(hF.Fragment, {
+            children: [(0, hF.jsx)(yp, {
+              status: yF
+            }), (0, hF.jsx)(YZ, {
               settingKey: "gyroSensitivity",
-              label: kk("controller:settingsGyroSensitivity"),
-              range: Ax.M,
-              format: Ax.G
-            }), (0, bk.jsx)(Fx, {
-              label: kk("controller:settingsGyroActivation"),
-              hint: "aiming" === mk.gyroActivation && (0, bk.jsx)(Vx.d, {
-                text: kk("controller:settingsGyroAimingHint", {
-                  button: Vx.e
+              label: FF("controller:settingsGyroSensitivity"),
+              range: lZ.W,
+              format: lZ.N
+            }), (0, hF.jsx)(jZ, {
+              label: FF("controller:settingsGyroActivation"),
+              hint: "aiming" === LF.gyroActivation && (0, hF.jsx)(sZ.e, {
+                text: FF("controller:settingsGyroAimingHint", {
+                  button: sZ.f
                 }),
-                glyph: (0, Zk.h)("use")
+                glyph: (0, NF.e)("use")
               }),
-              options: Ax.L,
-              value: mk.gyroActivation,
-              onChange: kk => {
-                (0, Mk.p)({
-                  gyroActivation: kk
+              options: lZ.S,
+              value: LF.gyroActivation,
+              onChange: FF => {
+                (0, AF.n)({
+                  gyroActivation: FF
                 })
               }
-            }), "button" === mk.gyroActivation && (0, bk.jsx)(Fx, {
-              label: kk("controller:settingsGyroButton"),
-              hint: kk("controller:settingsGyroButtonHint"),
-              options: Ax.n.filter((kk => kk !== Hk || kk === mk.gyroButton)).map((kk => ({
-                label: qh(Qk, kk),
-                value: kk
+            }), "button" === LF.gyroActivation && (0, hF.jsx)(jZ, {
+              label: FF("controller:settingsGyroButton"),
+              hint: FF("controller:settingsGyroButtonHint"),
+              options: lZ.t.filter((FF => FF !== pF || FF === LF.gyroButton)).map((FF => ({
+                label: vV(EF, FF),
+                value: FF
               }))),
-              value: mk.gyroButton,
-              onChange: kk => {
-                (0, Mk.p)({
-                  gyroButton: kk
+              value: LF.gyroButton,
+              onChange: FF => {
+                (0, AF.n)({
+                  gyroButton: FF
                 })
               }
             })]
           })]
         })
       };
-    var xH = Gk(2132);
-    const HH = () => {
+    var Vp = yF(2194);
+    const Up = () => {
       const {
-        t: kk
-      } = (0, hk.F)(), mk = (0, Mk.r)(), Gk = (0, nk.C)();
-      return (0, bk.jsxs)(bk.Fragment, {
-        children: [(0, bk.jsx)(yx, {
-          text: kk("controller:settingsAccessibility")
-        }), (0, bk.jsx)(Wx.b, {
-          label: kk("controller:settingsSwapConfirmBack"),
-          checked: (0, Zk.H)(mk.swapConfirmBack, Gk),
-          onClick: kk => {
-            (0, Mk.p)({
-              swapConfirmBack: kk === (0, Zk.H)(null, Gk) ? null : kk
-            }), xH.i.showMessage({
+        t: FF
+      } = (0, VF.H)(), LF = (0, AF.p)(), yF = (0, CF.B)();
+      return (0, hF.jsxs)(hF.Fragment, {
+        children: [(0, hF.jsx)(OZ, {
+          text: FF("controller:settingsAccessibility")
+        }), (0, hF.jsx)(oZ.e, {
+          label: FF("controller:settingsSwapConfirmBack"),
+          checked: (0, NF.H)(LF.swapConfirmBack, yF),
+          onClick: FF => {
+            (0, AF.n)({
+              swapConfirmBack: FF === (0, NF.H)(null, yF) ? null : FF
+            }), Vp.g.showMessage({
               translationKey: "controller:settingsSwapToast"
             })
           },
-          circleInfoText: kk("controller:settingsSwapConfirmBackInfo")
-        }), (0, bk.jsx)(Fx, {
-          label: kk("controller:settingsButtonRepeat"),
-          hint: kk("controller:settingsButtonRepeatHint"),
-          options: Ax.l,
-          value: mk.buttonRepeat,
-          onChange: kk => {
-            (0, Mk.p)({
-              buttonRepeat: kk
+          circleInfoText: FF("controller:settingsSwapConfirmBackInfo")
+        }), (0, hF.jsx)(jZ, {
+          label: FF("controller:settingsButtonRepeat"),
+          hint: FF("controller:settingsButtonRepeatHint"),
+          options: lZ.r,
+          value: LF.buttonRepeat,
+          onChange: FF => {
+            (0, AF.n)({
+              buttonRepeat: FF
             })
           }
-        }), (0, bk.jsx)(Fx, {
-          label: kk("controller:settingsTapHoldTime"),
-          hint: kk("controller:settingsTapHoldTimeHint"),
-          options: Ax.ib,
-          value: mk.tapHoldTime,
-          onChange: kk => {
-            (0, Mk.p)({
-              tapHoldTime: kk
+        }), (0, hF.jsx)(jZ, {
+          label: FF("controller:settingsTapHoldTime"),
+          hint: FF("controller:settingsTapHoldTimeHint"),
+          options: lZ.Ab,
+          value: LF.tapHoldTime,
+          onChange: FF => {
+            (0, AF.n)({
+              tapHoldTime: FF
             })
           }
-        }), (0, bk.jsx)(Fx, {
-          label: kk("controller:settingsEmoteButton"),
-          hint: kk("wheel" === mk.emoteButton ? "controller:settingsEmoteButtonWheelHint" : "controller:settingsEmoteButtonTapHoldHint"),
-          options: Ax.z,
-          value: mk.emoteButton,
-          onChange: kk => {
-            (0, Mk.p)({
-              emoteButton: kk
+        }), (0, hF.jsx)(jZ, {
+          label: FF("controller:settingsEmoteButton"),
+          hint: FF("wheel" === LF.emoteButton ? "controller:settingsEmoteButtonWheelHint" : "controller:settingsEmoteButtonTapHoldHint"),
+          options: lZ.G,
+          value: LF.emoteButton,
+          onChange: FF => {
+            (0, AF.n)({
+              emoteButton: FF
             })
           }
-        }), (0, bk.jsx)(Fx, {
-          label: kk("controller:settingsAttackMode"),
-          hint: kk("toggle" === mk.attackMode ? "controller:settingsAttackToggleHint" : "controller:settingsAttackHoldHint"),
-          options: Ax.k,
-          value: mk.attackMode,
-          onChange: kk => {
-            (0, Mk.p)({
-              attackMode: kk
+        }), (0, hF.jsx)(jZ, {
+          label: FF("controller:settingsAttackMode"),
+          hint: FF("toggle" === LF.attackMode ? "controller:settingsAttackToggleHint" : "controller:settingsAttackHoldHint"),
+          options: lZ.p,
+          value: LF.attackMode,
+          onChange: FF => {
+            (0, AF.n)({
+              attackMode: FF
             })
           }
-        }), (0, bk.jsx)(Wx.b, {
-          label: kk("controller:settingsLargePointer"),
-          checked: mk.largePointer,
-          onClick: kk => {
-            (0, Mk.p)({
-              largePointer: kk
+        }), (0, hF.jsx)(oZ.e, {
+          label: FF("controller:settingsLargePointer"),
+          checked: LF.largePointer,
+          onClick: FF => {
+            (0, AF.n)({
+              largePointer: FF
             })
           },
-          circleInfoText: kk("controller:settingsLargePointerInfo")
+          circleInfoText: FF("controller:settingsLargePointerInfo")
         })]
       })
     };
-    var JH = Gk(12980);
-    const dH = new class {
-        constructor(kk) {
-          this.router = kk, this.current = null
+    var Zp = yF(12950);
+    const pp = new class {
+        constructor(FF) {
+          this.router = FF, this.current = null
         }
-        claim(kk, mk) {
-          const Gk = this.current;
-          Gk && (this.current = null, Gk.release(), Gk.onTakenOver());
-          const Qk = this.router.register({
-              ...kk,
+        claim(FF, LF) {
+          const yF = this.current;
+          yF && (this.current = null, yF.release(), yF.onTakenOver());
+          const EF = this.router.register({
+              ...FF,
               name: "capture"
             }),
-            hk = {
-              release: Qk,
-              onTakenOver: mk
+            VF = {
+              release: EF,
+              onTakenOver: LF
             };
-          return this.current = hk, () => {
-            this.current === hk && (this.current = null), Qk()
+          return this.current = VF, () => {
+            this.current === VF && (this.current = null), EF()
           }
         }
-      }(jk.d),
-      ZH = kk => {
-        (0, Yk.useEffect)((() => {
-          if (!kk) return;
-          const mk = kk();
-          let Gk = !1;
-          const Qk = () => {
-              Gk || (Gk = !0, mk.onEnd())
+      }(rF.d),
+      Hp = FF => {
+        (0, KF.useEffect)((() => {
+          if (!FF) return;
+          const LF = FF();
+          let yF = !1;
+          const EF = () => {
+              yF || (yF = !0, LF.onEnd())
             },
-            hk = dH.claim({
-              isActive: () => !Gk,
-              onFrame: kk => {
-                mk.onFrame(kk, Qk)
+            VF = pp.claim({
+              isActive: () => !yF,
+              onFrame: FF => {
+                LF.onFrame(FF, EF)
               }
-            }, Qk),
-            ck = void 0 === mk.timeoutMs ? void 0 : window.setTimeout(Qk, mk.timeoutMs),
-            xk = kk => {
-              "Escape" === kk.key && (kk.preventDefault(), kk.stopPropagation(), Qk())
+            }, EF),
+            UF = void 0 === LF.timeoutMs ? void 0 : window.setTimeout(EF, LF.timeoutMs),
+            ZF = FF => {
+              "Escape" === FF.key && (FF.preventDefault(), FF.stopPropagation(), EF())
             };
-          return window.addEventListener("keydown", xk, !0), () => {
-            Gk = !0, hk(), window.clearTimeout(ck), window.removeEventListener("keydown", xk, !0)
+          return window.addEventListener("keydown", ZF, !0), () => {
+            yF = !0, VF(), window.clearTimeout(UF), window.removeEventListener("keydown", ZF, !0)
           }
-        }), [kk])
+        }), [FF])
       },
-      jH = kk => {
+      Np = FF => {
         let {
-          row: mk,
-          capturing: Gk,
-          onCapture: Qk,
-          holdFillRef: ck,
-          onRebind: xk,
-          swapped: Hk
-        } = kk;
+          row: LF,
+          capturing: yF,
+          onCapture: EF,
+          holdFillRef: UF,
+          onRebind: ZF,
+          swapped: pF
+        } = FF;
         const {
-          t: Jk
-        } = (0, hk.F)();
-        if ("fixed" === mk.kind) return (0, bk.jsx)(Pc.c, {
+          t: uF
+        } = (0, VF.H)();
+        if ("fixed" === LF.kind) return (0, hF.jsx)(aU.d, {
           level: 2,
           surface: "panel",
           className: "ControlRow PadControlRow PadControlRowFixed",
-          children: (0, bk.jsxs)("div", {
+          children: (0, hF.jsxs)("div", {
             className: "ControlRowInner",
-            children: [(0, bk.jsx)("div", {
+            children: [(0, hF.jsx)("div", {
               className: "ControlName",
-              children: Jk(mk.labelKey)
-            }), (0, bk.jsx)("div", {
+              children: uF(LF.labelKey)
+            }), (0, hF.jsx)("div", {
               className: "ControlBindingsContainer",
-              children: (0, bk.jsx)("div", {
+              children: (0, hF.jsx)("div", {
                 className: "ControlBindingsList",
-                children: (0, bk.jsx)("div", {
+                children: (0, hF.jsx)("div", {
                   className: "ControlBinding PadBinding",
-                  children: (0, bk.jsx)(Ch, {
-                    glyph: "move" === mk.stick ? (0, Zk.t)() : (0, Zk.r)()
+                  children: (0, hF.jsx)(QV, {
+                    glyph: "move" === LF.stick ? (0, NF.q)() : (0, NF.n)()
                   })
                 })
               })
@@ -5701,605 +5605,605 @@ export const modules = {
           })
         });
         const {
-          action: dk
-        } = mk, jk = (0, Zk.h)(dk), Mk = (0, Zk.j)(dk), nk = jk !== Mk && (0, Zk.b)(dk, Mk);
-        return (0, bk.jsxs)(Pc.c, {
+          action: HF
+        } = LF, rF = (0, NF.e)(HF), AF = (0, NF.g)(HF), CF = rF !== AF && (0, NF.c)(HF, AF);
+        return (0, hF.jsxs)(aU.d, {
           level: 2,
           surface: "panel",
-          className: Kk()("ControlRow PadControlRow", {
-            Capturing: Gk
+          className: mF()("ControlRow PadControlRow", {
+            Capturing: yF
           }),
-          children: [(0, bk.jsxs)("div", {
+          children: [(0, hF.jsxs)("div", {
             className: "ControlRowInner",
-            children: [(0, bk.jsx)("div", {
+            children: [(0, hF.jsx)("div", {
               className: "ControlName",
-              children: Jk(Ax.e[dk])
-            }), (0, bk.jsxs)("div", {
+              children: uF(lZ.j[HF])
+            }), (0, hF.jsxs)("div", {
               className: "ControlBindingsContainer",
-              children: [!Gk && (0, bk.jsxs)("div", {
+              children: [!yF && (0, hF.jsxs)("div", {
                 className: "ControlBindingsList",
-                children: [(0, bk.jsx)("div", {
+                children: [(0, hF.jsx)("div", {
                   className: "ControlBinding PadBinding",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    Qk(dk)
+                    EF(HF)
                   },
-                  children: (0, bk.jsx)(Ch, {
-                    glyph: jk
+                  children: (0, hF.jsx)(QV, {
+                    glyph: rF
                   })
-                }), nk && (0, bk.jsx)("div", {
+                }), CF && (0, hF.jsx)("div", {
                   className: "ControlBinding PadBindingReset",
-                  title: Jk("controller:settingsReset"),
+                  title: uF("controller:settingsReset"),
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    xk(dk, Mk)
+                    ZF(HF, AF)
                   },
-                  children: (0, bk.jsx)(Ix.c, {
+                  children: (0, hF.jsx)(gZ.b, {
                     name: "arrows-rotate"
                   })
                 })]
-              }), Gk && (0, bk.jsxs)("div", {
+              }), yF && (0, hF.jsxs)("div", {
                 className: "ControlBindingAddInput",
-                children: [(0, bk.jsxs)("div", {
+                children: [(0, hF.jsxs)("div", {
                   className: "PadCaptureBox",
-                  children: [(0, bk.jsx)("span", {
-                    children: Jk("controller:settingsCapturePrompt")
-                  }), (0, bk.jsx)("div", {
-                    ref: ck,
+                  children: [(0, hF.jsx)("span", {
+                    children: uF("controller:settingsCapturePrompt")
+                  }), (0, hF.jsx)("div", {
+                    ref: UF,
                     className: "PadCaptureHoldFill"
                   })]
-                }), (0, bk.jsx)("div", {
+                }), (0, hF.jsx)("div", {
                   className: "ControlBindingAddCancel",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    Qk(null)
+                    EF(null)
                   },
                   children: "\xd7"
                 })]
-              }), Gk && (0, bk.jsx)("div", {
+              }), yF && (0, hF.jsx)("div", {
                 className: "PadCaptureHint",
-                children: (0, bk.jsx)(Vx.d, {
-                  text: Jk((0, Zk.b)(dk, (0, Zk.h)("menuBack")) ? "controller:settingsCaptureCancelOrBindHint" : "controller:settingsCaptureCancelHint", {
-                    button: Vx.e
+                children: (0, hF.jsx)(sZ.e, {
+                  text: uF((0, NF.c)(HF, (0, NF.e)("menuBack")) ? "controller:settingsCaptureCancelOrBindHint" : "controller:settingsCaptureCancelHint", {
+                    button: sZ.f
                   }),
-                  glyph: (0, Zk.h)("menuBack")
+                  glyph: (0, NF.e)("menuBack")
                 })
               })]
             })]
-          }), Hk.map((kk => (0, bk.jsx)("div", {
+          }), pF.map((FF => (0, hF.jsx)("div", {
             className: "ControlRowWarning PadSwapNotice",
-            children: (0, bk.jsx)(Vx.d, {
-              text: Jk("controller:settingsSwapNotice", {
-                action: Jk(Ax.e[kk]),
-                button: Vx.e
+            children: (0, hF.jsx)(sZ.e, {
+              text: uF("controller:settingsSwapNotice", {
+                action: uF(lZ.j[FF]),
+                button: sZ.f
               }),
-              glyph: (0, Zk.h)(kk)
+              glyph: (0, NF.e)(FF)
             })
-          }, kk))), Gk && (0, bk.jsx)("div", {
+          }, FF))), yF && (0, hF.jsx)("div", {
             className: "PadCaptureTimer",
             style: {
-              animationDuration: `${Ax.p}ms`
+              animationDuration: `${lZ.v}ms`
             }
           })]
         })
       },
-      MH = [],
-      nH = kk => {
+      rp = [],
+      Ap = FF => {
         let {
-          layoutSetting: mk
-        } = kk;
+          layoutSetting: LF
+        } = FF;
         const {
-          t: Gk
-        } = (0, hk.F)(), Qk = (0, Mk.r)();
-        (0, nk.C)();
-        const ck = (0, Yk.useRef)(null),
-          [xk, Hk] = (0, Yk.useState)(null),
-          Jk = (0, Yk.useCallback)(((kk, mk) => {
-            const Gk = (0, Mk.i)().bindings;
-            (0, Zk.B)(kk, mk);
-            const Qk = (0, Zk.u)(Gk, kk);
-            Hk(Qk.length > 0 ? {
-              action: kk,
-              swapped: Qk
+          t: yF
+        } = (0, VF.H)(), EF = (0, AF.p)();
+        (0, CF.B)();
+        const UF = (0, KF.useRef)(null),
+          [ZF, pF] = (0, KF.useState)(null),
+          uF = (0, KF.useCallback)(((FF, LF) => {
+            const yF = (0, AF.h)().bindings;
+            (0, NF.D)(FF, LF);
+            const EF = (0, NF.t)(yF, FF);
+            pF(EF.length > 0 ? {
+              action: FF,
+              swapped: EF
             } : null)
           }), []),
-          [dk, Xk] = ((kk, mk) => {
-            const [Gk, Qk] = (0, Yk.useState)(null), hk = (0, Yk.useMemo)((() => Gk ? () => {
-              const hk = (0, Zk.h)("menuBack"),
-                ck = new Ax.b(hk, (0, Zk.h)("menuConfirm"), (kk => (0, Zk.b)(Gk, kk)));
+          [HF, GF] = ((FF, LF) => {
+            const [yF, EF] = (0, KF.useState)(null), VF = (0, KF.useMemo)((() => yF ? () => {
+              const VF = (0, NF.e)("menuBack"),
+                UF = new lZ.d(VF, (0, NF.e)("menuConfirm"), (FF => (0, NF.c)(yF, FF)));
               return {
-                onFrame: (Qk, xk) => {
-                  var Hk;
-                  const Jk = Qk.frame.timestampMs,
-                    dk = ck.update({
-                      ...Qk,
-                      isDown: kk => (0, ek.G)(Qk.frame.values, kk)
-                    }, Jk);
-                  null === (Hk = kk.current) || void 0 === Hk || Hk.style.setProperty("width", 100 * ck.getBindHoldProgress(Jk) + "%"), dk && ("bind" === dk.kind ? (jk.d.consumeButton(dk.button), mk(Gk, dk.button)) : jk.d.consumeButton(hk), xk())
+                onFrame: (EF, ZF) => {
+                  var pF;
+                  const uF = EF.frame.timestampMs,
+                    HF = UF.update({
+                      ...EF,
+                      isDown: FF => (0, JF.J)(EF.frame.values, FF)
+                    }, uF);
+                  null === (pF = FF.current) || void 0 === pF || pF.style.setProperty("width", 100 * UF.getBindHoldProgress(uF) + "%"), HF && ("bind" === HF.kind ? (rF.d.consumeButton(HF.button), LF(yF, HF.button)) : rF.d.consumeButton(VF), ZF())
                 },
                 onEnd: () => {
-                  Qk(null)
+                  EF(null)
                 },
-                timeoutMs: Ax.p
+                timeoutMs: lZ.v
               }
-            } : null), [Gk, kk, mk]);
-            return ZH(hk), [Gk, Qk]
-          })(ck, Jk),
-          Uk = kk => {
-            kk && Hk(null), Xk(kk)
+            } : null), [yF, FF, LF]);
+            return Hp(VF), [yF, EF]
+          })(UF, uF),
+          eF = FF => {
+            FF && pF(null), GF(FF)
           };
-        (0, Yk.useEffect)((() => {
-          if (!xk) return;
-          const kk = window.setTimeout((() => {
-            Hk(null)
-          }), Ax.hb);
+        (0, KF.useEffect)((() => {
+          if (!ZF) return;
+          const FF = window.setTimeout((() => {
+            pF(null)
+          }), lZ.xb);
           return () => {
-            window.clearTimeout(kk)
+            window.clearTimeout(FF)
           }
-        }), [xk]);
-        const gk = !Qk.swapSticks && 0 === Object.keys(Qk.bindings).length;
-        return (0, bk.jsxs)("div", {
+        }), [ZF]);
+        const bF = !EF.swapSticks && 0 === Object.keys(EF.bindings).length;
+        return (0, hF.jsxs)("div", {
           className: "ControlsContainer PadControlsContainer",
-          children: [(0, bk.jsx)("div", {
+          children: [(0, hF.jsx)("div", {
             className: "SliderText",
-            children: Gk("controller:settingsRemap")
-          }), (0, bk.jsx)("div", {
+            children: yF("controller:settingsRemap")
+          }), (0, hF.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: Gk("controller:settingsRemapHint")
-          }), (0, bk.jsx)(vx.S, {
+            children: yF("controller:settingsRemapHint")
+          }), (0, hF.jsx)(tZ.I, {
             className: "ResetBindingsButton PadResetAllButton",
-            disabled: gk,
+            disabled: bF,
             onClick: () => {
-              Uk(null), Hk(null), (0, Zk.D)()
+              eF(null), pF(null), (0, NF.E)()
             },
-            children: Gk("controller:settingsResetAll")
-          }), mk, Ax._.map(((kk, mk) => (0, bk.jsx)(JH.d, {
-            title: Gk(kk.titleKey),
-            defaultOpen: 0 === mk,
-            children: kk.rows.map((kk => (0, bk.jsx)(jH, {
-              row: kk,
-              capturing: "action" === kk.kind && kk.action === dk,
-              onCapture: Uk,
-              holdFillRef: ck,
-              onRebind: Jk,
-              swapped: "action" === kk.kind && (null === xk || void 0 === xk ? void 0 : xk.action) === kk.action ? xk.swapped : MH
-            }, "action" === kk.kind ? kk.action : kk.labelKey)))
-          }, kk.titleKey)))]
+            children: yF("controller:settingsResetAll")
+          }), LF, lZ.ob.map(((FF, LF) => (0, hF.jsx)(Zp.e, {
+            title: yF(FF.titleKey),
+            defaultOpen: 0 === LF,
+            children: FF.rows.map((FF => (0, hF.jsx)(Np, {
+              row: FF,
+              capturing: "action" === FF.kind && FF.action === HF,
+              onCapture: eF,
+              holdFillRef: UF,
+              onRebind: uF,
+              swapped: "action" === FF.kind && (null === ZF || void 0 === ZF ? void 0 : ZF.action) === FF.action ? ZF.swapped : rp
+            }, "action" === FF.kind ? FF.action : FF.labelKey)))
+          }, FF.titleKey)))]
         })
       },
-      eH = kk => {
+      Cp = FF => {
         let {
-          deadzone: mk,
-          dotRef: Gk,
-          labelKey: Qk
-        } = kk;
+          deadzone: LF,
+          dotRef: yF,
+          labelKey: EF
+        } = FF;
         const {
-          t: ck
-        } = (0, hk.F)();
-        return (0, bk.jsxs)("div", {
+          t: UF
+        } = (0, VF.H)();
+        return (0, hF.jsxs)("div", {
           className: "ControllerTesterStick",
-          children: [(0, bk.jsxs)("div", {
+          children: [(0, hF.jsxs)("div", {
             className: "ControllerTesterStickCircle",
-            children: [(0, bk.jsx)("div", {
+            children: [(0, hF.jsx)("div", {
               className: "ControllerTesterDeadzone",
               style: {
-                width: 100 * mk + "%",
-                height: 100 * mk + "%"
+                width: 100 * LF + "%",
+                height: 100 * LF + "%"
               }
-            }), (0, bk.jsx)("div", {
-              ref: Gk,
+            }), (0, hF.jsx)("div", {
+              ref: yF,
               className: "ControllerTesterDot"
             })]
-          }), (0, bk.jsx)("div", {
+          }), (0, hF.jsx)("div", {
             className: "ControllerTesterStickLabel",
-            children: ck(Qk)
+            children: UF(EF)
           })]
         })
       },
-      XH = (kk, mk, Gk, Qk) => {
-        var hk;
-        kk && (kk.style.left = 50 + 50 * Math.max(-1, Math.min(1, mk.x)) + "%", kk.style.top = 50 + 50 * Math.max(-1, Math.min(1, mk.y)) + "%", null === (hk = kk.parentElement) || void 0 === hk || hk.classList.toggle("Active", Qk || Math.hypot(mk.x, mk.y) > Gk))
+      Jp = (FF, LF, yF, EF) => {
+        var VF;
+        FF && (FF.style.left = 50 + 50 * Math.max(-1, Math.min(1, LF.x)) + "%", FF.style.top = 50 + 50 * Math.max(-1, Math.min(1, LF.y)) + "%", null === (VF = FF.parentElement) || void 0 === VF || VF.classList.toggle("Active", EF || Math.hypot(LF.x, LF.y) > yF))
       },
-      UH = kk => {
-        const mk = {
-            deadzone: kk.moveDeadzone,
+      Gp = FF => {
+        const LF = {
+            deadzone: FF.moveDeadzone,
             labelKey: "controller:settingsActionMove"
           },
-          Gk = {
-            deadzone: kk.lookDeadzone,
+          yF = {
+            deadzone: FF.lookDeadzone,
             labelKey: "controller:settingsActionLook"
           };
-        return kk.swapSticks ? {
-          left: Gk,
-          right: mk
+        return FF.swapSticks ? {
+          left: yF,
+          right: LF
         } : {
-          left: mk,
-          right: Gk
+          left: LF,
+          right: yF
         }
       },
-      gH = () => {
+      ep = () => {
         const {
-          t: kk
-        } = (0, hk.F)(), mk = (() => {
-          const [kk, mk] = (0, Yk.useState)((() => xk.e.getActivePad()));
-          return (0, Xh.h)(xk.c, (() => {
-            mk(xk.e.getActivePad())
-          })), kk
-        })(), Gk = UH((0, Mk.r)()), Qk = (0, Yk.useRef)(null), ck = (0, Yk.useRef)(null), Hk = (0, Yk.useRef)([]), Jk = (0, Yk.useRef)(null), dk = (0, Yk.useRef)(null), [nk, Xk] = (kk => {
-          const [mk, Gk] = (0, Yk.useState)(!1), Qk = (0, Yk.useMemo)((() => mk ? () => {
-            const mk = (0, Zk.h)("menuBack"),
-              Qk = new Ax.d;
+          t: FF
+        } = (0, VF.H)(), LF = (() => {
+          const [FF, LF] = (0, KF.useState)((() => ZF.e.getActivePad()));
+          return (0, CV.f)(ZF.b, (() => {
+            LF(ZF.e.getActivePad())
+          })), FF
+        })(), yF = Gp((0, AF.p)()), EF = (0, KF.useRef)(null), UF = (0, KF.useRef)(null), pF = (0, KF.useRef)([]), uF = (0, KF.useRef)(null), HF = (0, KF.useRef)(null), [CF, GF] = (FF => {
+          const [LF, yF] = (0, KF.useState)(!1), EF = (0, KF.useMemo)((() => LF ? () => {
+            const LF = (0, NF.e)("menuBack"),
+              EF = new lZ.h;
             return {
-              onFrame: (Gk, hk) => {
-                var ck;
-                const xk = Qk.update({
-                  pressed: Gk.wasPressed(mk),
-                  held: Gk.isHeld(mk)
-                }, Gk.frame.timestampMs);
-                null === (ck = kk.current) || void 0 === ck || ck.style.setProperty("width", 100 * xk + "%"), xk >= 1 && (jk.d.consumeButton(mk), hk())
+              onFrame: (yF, VF) => {
+                var UF;
+                const ZF = EF.update({
+                  pressed: yF.wasPressed(LF),
+                  held: yF.isHeld(LF)
+                }, yF.frame.timestampMs);
+                null === (UF = FF.current) || void 0 === UF || UF.style.setProperty("width", 100 * ZF + "%"), ZF >= 1 && (rF.d.consumeButton(LF), VF())
               },
               onEnd: () => {
-                Gk(!1)
+                yF(!1)
               }
             }
-          } : null), [mk, kk]);
-          return ZH(Qk), [mk, Gk]
-        })(ck);
-        (0, Yk.useEffect)((() => {
-          const kk = kk => {
-            for (const Gk of ek.U) {
-              const mk = (0, ek.o)(Gk),
-                Qk = Hk.current[mk];
-              if (!Qk) continue;
-              const hk = kk.values[mk];
-              Qk.classList.toggle("Pressed", hk >= ek.w), (0, ek.J)(mk) && Qk.style.setProperty("--trigger-fill", `${Math.round(100*hk)}%`)
+          } : null), [LF, FF]);
+          return Hp(EF), [LF, yF]
+        })(UF);
+        (0, KF.useEffect)((() => {
+          const FF = FF => {
+            for (const yF of JF.V) {
+              const LF = (0, JF.n)(yF),
+                EF = pF.current[LF];
+              if (!EF) continue;
+              const VF = FF.values[LF];
+              EF.classList.toggle("Pressed", VF >= JF.C), (0, JF.K)(LF) && EF.style.setProperty("--trigger-fill", `${Math.round(100*VF)}%`)
             }
-            const mk = UH((0, Mk.i)());
-            XH(Jk.current, kk.leftStick, mk.left.deadzone, kk.values[(0, ek.o)("LS")] >= ek.w), XH(dk.current, kk.rightStick, mk.right.deadzone, kk.values[(0, ek.o)("RS")] >= ek.w)
+            const LF = Gp((0, AF.h)());
+            Jp(uF.current, FF.leftStick, LF.left.deadzone, FF.values[(0, JF.n)("LS")] >= JF.C), Jp(HF.current, FF.rightStick, LF.right.deadzone, FF.values[(0, JF.n)("RS")] >= JF.C)
           };
-          return mk || kk((0, ek.u)()), xk.e.onFrame(kk)
-        }), [mk]), (0, Yk.useEffect)((() => {
-          mk || Xk(!1)
-        }), [mk, Xk]), (0, Yk.useEffect)((() => {
-          var kk;
-          nk && (null === (kk = Qk.current) || void 0 === kk || kk.scrollIntoView({
+          return LF || FF((0, JF.y)()), ZF.e.onFrame(FF)
+        }), [LF]), (0, KF.useEffect)((() => {
+          LF || GF(!1)
+        }), [LF, GF]), (0, KF.useEffect)((() => {
+          var FF;
+          CF && (null === (FF = EF.current) || void 0 === FF || FF.scrollIntoView({
             block: "nearest"
           }))
-        }), [nk]);
-        const Uk = Ax.X.find((kk => kk.value === (null === mk || void 0 === mk ? void 0 : mk.family)));
-        return (0, bk.jsxs)("div", {
-          ref: Qk,
-          className: Kk()("SettingBox ControllerTester", {
-            Testing: nk
+        }), [CF]);
+        const eF = lZ.jb.find((FF => FF.value === (null === LF || void 0 === LF ? void 0 : LF.family)));
+        return (0, hF.jsxs)("div", {
+          ref: EF,
+          className: mF()("SettingBox ControllerTester", {
+            Testing: CF
           }),
-          children: [(0, bk.jsxs)("div", {
+          children: [(0, hF.jsxs)("div", {
             className: "ControllerTesterHeader",
-            children: [(0, bk.jsxs)("div", {
+            children: [(0, hF.jsxs)("div", {
               className: "ControllerTesterInfo",
-              children: [mk && (0, bk.jsx)("div", {
-                children: kk("controller:settingsTesterFamily", {
-                  family: Uk ? kk(Uk.labelKey) : mk.family
+              children: [LF && (0, hF.jsx)("div", {
+                children: FF("controller:settingsTesterFamily", {
+                  family: eF ? FF(eF.labelKey) : LF.family
                 })
-              }), mk && (0, bk.jsx)("div", {
+              }), LF && (0, hF.jsx)("div", {
                 className: "ControllerTesterPadId",
-                children: mk.id
-              }), !mk && (0, bk.jsx)("div", {
-                children: kk("controller:settingsTesterNoPad")
+                children: LF.id
+              }), !LF && (0, hF.jsx)("div", {
+                children: FF("controller:settingsTesterNoPad")
               })]
-            }), (mk || nk) && (0, bk.jsx)(vx.d, {
+            }), (LF || CF) && (0, hF.jsx)(tZ.d, {
               className: "ControllerTesterToggle",
               onClick: () => {
-                Xk(!nk)
+                GF(!CF)
               },
-              children: kk(nk ? "controller:settingsTesterStop" : "controller:settingsTesterStart")
+              children: FF(CF ? "controller:settingsTesterStop" : "controller:settingsTesterStart")
             })]
-          }), mk && !nk && (0, bk.jsx)("div", {
+          }), LF && !CF && (0, hF.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: kk("controller:settingsTesterHint")
-          }), nk && (0, bk.jsxs)("div", {
+            children: FF("controller:settingsTesterHint")
+          }), CF && (0, hF.jsxs)("div", {
             className: "ControllerTesterBanner",
-            children: [(0, bk.jsx)(Vx.d, {
-              text: kk("controller:settingsTesterTesting", {
-                button: Vx.e
+            children: [(0, hF.jsx)(sZ.e, {
+              text: FF("controller:settingsTesterTesting", {
+                button: sZ.f
               }),
-              glyph: (0, Zk.h)("menuBack")
-            }), (0, bk.jsx)("div", {
-              ref: ck,
+              glyph: (0, NF.e)("menuBack")
+            }), (0, hF.jsx)("div", {
+              ref: UF,
               className: "ControllerTesterExitFill"
             })]
-          }), (0, bk.jsxs)("div", {
+          }), (0, hF.jsxs)("div", {
             className: "ControllerTesterBody",
-            children: [(0, bk.jsx)(eH, {
-              deadzone: Gk.left.deadzone,
-              dotRef: Jk,
-              labelKey: Gk.left.labelKey
-            }), (0, bk.jsx)("div", {
+            children: [(0, hF.jsx)(Cp, {
+              deadzone: yF.left.deadzone,
+              dotRef: uF,
+              labelKey: yF.left.labelKey
+            }), (0, hF.jsx)("div", {
               className: "ControllerTesterButtons",
-              children: ek.U.map((kk => {
-                const Gk = (0, ek.o)(kk);
-                return (0, bk.jsx)(Pc.c, {
+              children: JF.V.map((FF => {
+                const yF = (0, JF.n)(FF);
+                return (0, hF.jsx)(aU.d, {
                   level: 2,
-                  ref: kk => {
-                    Hk.current[Gk] = kk
+                  ref: FF => {
+                    pF.current[yF] = FF
                   },
-                  className: (0, ek.J)(Gk) ? "ControllerTesterButton ControllerTesterTrigger" : "ControllerTesterButton",
-                  children: (0, bk.jsx)(Ch, {
-                    glyph: kk,
-                    family: null === mk || void 0 === mk ? void 0 : mk.family
+                  className: (0, JF.K)(yF) ? "ControllerTesterButton ControllerTesterTrigger" : "ControllerTesterButton",
+                  children: (0, hF.jsx)(QV, {
+                    glyph: FF,
+                    family: null === LF || void 0 === LF ? void 0 : LF.family
                   })
-                }, kk)
+                }, FF)
               }))
-            }), (0, bk.jsx)(eH, {
-              deadzone: Gk.right.deadzone,
-              dotRef: dk,
-              labelKey: Gk.right.labelKey
+            }), (0, hF.jsx)(Cp, {
+              deadzone: yF.right.deadzone,
+              dotRef: HF,
+              labelKey: yF.right.labelKey
             })]
           })]
         })
       },
-      lH = (0, Yk.memo)((function() {
+      bp = (0, KF.memo)((function() {
         const {
-          t: kk
-        } = (0, hk.F)(), mk = (0, Mk.r)(), [Gk, Qk] = (0, Yk.useState)(!1);
-        return (0, Yk.useEffect)((() => {
-          if (!Gk) return;
-          const kk = window.setTimeout((() => {
-            Qk(!1)
-          }), Ax.hb);
+          t: FF
+        } = (0, VF.H)(), LF = (0, AF.p)(), [yF, EF] = (0, KF.useState)(!1);
+        return (0, KF.useEffect)((() => {
+          if (!yF) return;
+          const FF = window.setTimeout((() => {
+            EF(!1)
+          }), lZ.xb);
           return () => {
-            window.clearTimeout(kk)
+            window.clearTimeout(FF)
           }
-        }), [Gk]), (0, bk.jsxs)("div", {
+        }), [yF]), (0, hF.jsxs)("div", {
           className: "SettingsMenuRightInner ControllerCategory",
-          children: [(0, bk.jsx)(yx, {
-            text: kk("controller:settingsLook")
-          }), (0, bk.jsx)(fx, {
+          children: [(0, hF.jsx)(OZ, {
+            text: FF("controller:settingsLook")
+          }), (0, hF.jsx)(YZ, {
             settingKey: "lookSensitivityX",
-            label: kk("controller:settingsLookSensitivityX"),
-            range: Ax.ab,
-            format: Ax.J
-          }), (0, bk.jsx)(fx, {
+            label: FF("controller:settingsLookSensitivityX"),
+            range: lZ.qb,
+            format: lZ.P
+          }), (0, hF.jsx)(YZ, {
             settingKey: "lookSensitivityY",
-            label: kk("controller:settingsLookSensitivityY"),
-            range: Ax.ab,
-            format: Ax.J
-          }), (0, bk.jsx)(fx, {
+            label: FF("controller:settingsLookSensitivityY"),
+            range: lZ.qb,
+            format: lZ.P
+          }), (0, hF.jsx)(YZ, {
             settingKey: "aimLookSensitivity",
-            label: kk("controller:settingsAimLookSensitivity"),
-            range: Ax.h,
-            format: Ax.J
-          }), (0, bk.jsx)(Fx, {
-            label: kk("controller:settingsLookCurve"),
-            hint: kk("controller:settingsLookCurveHint"),
-            options: Ax.U,
-            value: mk.lookCurve,
-            onChange: kk => {
-              (0, Mk.p)({
-                lookCurve: kk
+            label: FF("controller:settingsAimLookSensitivity"),
+            range: lZ.n,
+            format: lZ.P
+          }), (0, hF.jsx)(jZ, {
+            label: FF("controller:settingsLookCurve"),
+            hint: FF("controller:settingsLookCurveHint"),
+            options: lZ.hb,
+            value: LF.lookCurve,
+            onChange: FF => {
+              (0, AF.n)({
+                lookCurve: FF
               })
             }
-          }), (0, bk.jsx)(Wx.b, {
-            label: kk("controller:settingsInvertLookX"),
-            checked: mk.invertLookX,
-            onClick: kk => {
-              (0, Mk.p)({
-                invertLookX: kk
+          }), (0, hF.jsx)(oZ.e, {
+            label: FF("controller:settingsInvertLookX"),
+            checked: LF.invertLookX,
+            onClick: FF => {
+              (0, AF.n)({
+                invertLookX: FF
               })
             }
-          }), (0, bk.jsx)(Wx.b, {
-            label: kk("controller:settingsInvertLookY"),
-            checked: mk.invertLookY,
-            onClick: kk => {
-              (0, Mk.p)({
-                invertLookY: kk
+          }), (0, hF.jsx)(oZ.e, {
+            label: FF("controller:settingsInvertLookY"),
+            checked: LF.invertLookY,
+            onClick: FF => {
+              (0, AF.n)({
+                invertLookY: FF
               })
             }
-          }), (0, bk.jsx)(fx, {
+          }), (0, hF.jsx)(YZ, {
             settingKey: "lookDeadzone",
-            label: kk("controller:settingsLookDeadzone"),
-            range: Ax.w,
-            format: Ax.C
-          }), (0, bk.jsx)(cH, {}), (0, bk.jsx)(yx, {
-            text: kk("controller:settingsMovement")
-          }), (0, bk.jsx)(fx, {
+            label: FF("controller:settingsLookDeadzone"),
+            range: lZ.F,
+            format: lZ.K
+          }), (0, hF.jsx)(Ep, {}), (0, hF.jsx)(OZ, {
+            text: FF("controller:settingsMovement")
+          }), (0, hF.jsx)(YZ, {
             settingKey: "moveDeadzone",
-            label: kk("controller:settingsMoveDeadzone"),
-            range: Ax.w,
-            format: Ax.C
-          }), (0, bk.jsx)(Wx.b, {
-            label: kk("controller:settingsAutoSprint"),
-            checked: mk.autoSprint,
-            onClick: kk => {
-              (0, Mk.p)({
-                autoSprint: kk
+            label: FF("controller:settingsMoveDeadzone"),
+            range: lZ.F,
+            format: lZ.K
+          }), (0, hF.jsx)(oZ.e, {
+            label: FF("controller:settingsAutoSprint"),
+            checked: LF.autoSprint,
+            onClick: FF => {
+              (0, AF.n)({
+                autoSprint: FF
               })
             },
-            circleInfoText: kk("controller:settingsAutoSprintInfo")
-          }), (0, bk.jsx)(Fx, {
-            label: kk("controller:settingsSneak"),
-            options: Ax.db,
-            value: mk.sneakMode,
-            onChange: kk => {
-              (0, Mk.p)({
-                sneakMode: kk
+            circleInfoText: FF("controller:settingsAutoSprintInfo")
+          }), (0, hF.jsx)(jZ, {
+            label: FF("controller:settingsSneak"),
+            options: lZ.ub,
+            value: LF.sneakMode,
+            onChange: FF => {
+              (0, AF.n)({
+                sneakMode: FF
               })
             }
-          }), (0, bk.jsx)(yx, {
-            text: kk("controller:settingsButtons")
-          }), (0, bk.jsx)(Fx, {
-            label: kk("controller:settingsPromptFamily"),
-            options: Ax.X,
-            value: mk.promptFamily,
-            onChange: kk => {
-              (0, Mk.p)({
-                promptFamily: kk
+          }), (0, hF.jsx)(OZ, {
+            text: FF("controller:settingsButtons")
+          }), (0, hF.jsx)(jZ, {
+            label: FF("controller:settingsPromptFamily"),
+            options: lZ.jb,
+            value: LF.promptFamily,
+            onChange: FF => {
+              (0, AF.n)({
+                promptFamily: FF
               })
             }
-          }), (0, bk.jsx)(Wx.b, {
-            label: kk("controller:settingsHideButtonHints"),
-            checked: mk.hideButtonHints,
-            onClick: kk => {
-              (0, Mk.p)({
-                hideButtonHints: kk
+          }), (0, hF.jsx)(oZ.e, {
+            label: FF("controller:settingsHideButtonHints"),
+            checked: LF.hideButtonHints,
+            onClick: FF => {
+              (0, AF.n)({
+                hideButtonHints: FF
               })
             }
-          }), (0, bk.jsx)(Wx.b, {
-            label: kk("controller:settingsVibration"),
-            checked: mk.vibration,
-            onClick: kk => {
-              (0, Mk.p)({
-                vibration: kk
-              }), kk && ch("preview")
+          }), (0, hF.jsx)(oZ.e, {
+            label: FF("controller:settingsVibration"),
+            checked: LF.vibration,
+            onClick: FF => {
+              (0, AF.n)({
+                vibration: FF
+              }), FF && EV("preview")
             }
-          }), (0, bk.jsx)(fx, {
+          }), (0, hF.jsx)(YZ, {
             settingKey: "cursorSpeed",
-            label: kk("controller:settingsCursorSpeed"),
-            range: Ax.u,
-            format: Ax.J
-          }), (0, bk.jsx)(Wx.b, {
-            label: kk("controller:settingsCursorMagnetism"),
-            checked: mk.cursorMagnetism,
-            onClick: kk => {
-              (0, Mk.p)({
-                cursorMagnetism: kk
+            label: FF("controller:settingsCursorSpeed"),
+            range: lZ.B,
+            format: lZ.P
+          }), (0, hF.jsx)(oZ.e, {
+            label: FF("controller:settingsCursorMagnetism"),
+            checked: LF.cursorMagnetism,
+            onClick: FF => {
+              (0, AF.n)({
+                cursorMagnetism: FF
               })
             }
-          }), (0, bk.jsx)(Wx.b, {
-            label: kk("controller:settingsMenuBackToCategories"),
-            checked: mk.menuBackToCategories,
-            onClick: kk => {
-              (0, Mk.p)({
-                menuBackToCategories: kk
+          }), (0, hF.jsx)(oZ.e, {
+            label: FF("controller:settingsMenuBackToCategories"),
+            checked: LF.menuBackToCategories,
+            onClick: FF => {
+              (0, AF.n)({
+                menuBackToCategories: FF
               })
             }
-          }), (0, bk.jsx)(nH, {
-            layoutSetting: (0, bk.jsxs)(bk.Fragment, {
-              children: [Zk.f.map((Gk => (0, bk.jsx)(Wx.b, {
-                label: kk(Ax.O[Gk]),
-                checked: (0, Zk.z)(Gk, mk),
-                onClick: kk => {
-                  Qk(!(0, Zk.J)(Gk, kk))
+          }), (0, hF.jsx)(Ap, {
+            layoutSetting: (0, hF.jsxs)(hF.Fragment, {
+              children: [NF.d.map((yF => (0, hF.jsx)(oZ.e, {
+                label: FF(lZ.ab[yF]),
+                checked: (0, NF.z)(yF, LF),
+                onClick: FF => {
+                  EF(!(0, NF.K)(yF, FF))
                 }
-              }, Gk))), Gk && (0, bk.jsx)("div", {
+              }, yF))), yF && (0, hF.jsx)("div", {
                 className: "PadLayoutRefusedNotice",
                 role: "status",
-                children: kk("controller:settingsLayoutRefusedToast")
+                children: FF("controller:settingsLayoutRefusedToast")
               })]
             })
-          }), (0, bk.jsx)(HH, {}), (0, bk.jsx)(yx, {
-            text: kk("controller:settingsAlternatives")
-          }), (0, bk.jsx)("div", {
+          }), (0, hF.jsx)(Up, {}), (0, hF.jsx)(OZ, {
+            text: FF("controller:settingsAlternatives")
+          }), (0, hF.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: kk("controller:settingsAlternativesHint")
-          }), (0, bk.jsx)(Fx, {
-            label: kk("controller:settingsMenuNavigation"),
-            hint: kk("controller:settingsMenuNavigationHint"),
-            options: Ax.V,
-            value: mk.menuNavigation,
-            onChange: kk => {
-              (0, Mk.p)({
-                menuNavigation: kk
+            children: FF("controller:settingsAlternativesHint")
+          }), (0, hF.jsx)(jZ, {
+            label: FF("controller:settingsMenuNavigation"),
+            hint: FF("controller:settingsMenuNavigationHint"),
+            options: lZ.ib,
+            value: LF.menuNavigation,
+            onChange: FF => {
+              (0, AF.n)({
+                menuNavigation: FF
               })
             }
-          }), (0, bk.jsx)(Fx, {
-            label: kk("controller:settingsInventoryNavigation"),
-            hint: kk("controller:settingsInventoryNavigationHint"),
-            options: Ax.N,
-            value: mk.inventoryNavigation,
-            onChange: kk => {
-              (0, Mk.p)({
-                inventoryNavigation: kk
+          }), (0, hF.jsx)(jZ, {
+            label: FF("controller:settingsInventoryNavigation"),
+            hint: FF("controller:settingsInventoryNavigationHint"),
+            options: lZ.Z,
+            value: LF.inventoryNavigation,
+            onChange: FF => {
+              (0, AF.n)({
+                inventoryNavigation: FF
               })
             }
-          }), (0, bk.jsx)(Fx, {
-            label: kk("controller:settingsQuickChat"),
-            hint: kk("controller:settingsQuickChatHint"),
-            options: Ax.Y,
-            value: mk.quickChat,
-            onChange: kk => {
-              (0, Mk.p)({
-                quickChat: kk
+          }), (0, hF.jsx)(jZ, {
+            label: FF("controller:settingsQuickChat"),
+            hint: FF("controller:settingsQuickChatHint"),
+            options: lZ.kb,
+            value: LF.quickChat,
+            onChange: FF => {
+              (0, AF.n)({
+                quickChat: FF
               })
             }
-          }), (0, bk.jsx)(Fx, {
-            label: kk("controller:settingsLeaderboardButton"),
-            hint: kk("controller:settingsLeaderboardButtonHint"),
-            options: Ax.R,
-            value: mk.leaderboardButton,
-            onChange: kk => {
-              (0, Mk.p)({
-                leaderboardButton: kk
+          }), (0, hF.jsx)(jZ, {
+            label: FF("controller:settingsLeaderboardButton"),
+            hint: FF("controller:settingsLeaderboardButtonHint"),
+            options: lZ.eb,
+            value: LF.leaderboardButton,
+            onChange: FF => {
+              (0, AF.n)({
+                leaderboardButton: FF
               })
             }
-          }), (0, bk.jsx)(yx, {
-            text: kk("controller:settingsTester")
-          }), (0, bk.jsx)(gH, {})]
+          }), (0, hF.jsx)(OZ, {
+            text: FF("controller:settingsTester")
+          }), (0, hF.jsx)(ep, {})]
         })
       }));
-    (0, hk.c)(Qk);
-    for (const RH of (0, ck.v)()) RH.connected ? xk.e.handleConnectionEvent(RH) : xk.e.handleDisconnectionEvent(RH);
-    const pH = () => null !== xk.e.getActivePad(),
-      qH = () => xG.getState(),
-      CH = () => xG.isSteppingSlots(),
-      oH = (kk, mk) => {
-        const Gk = rQ.getFocused();
-        rQ.isActive() && Gk && kk.contains(Gk) && rQ.setFocus(mk, {
+    (0, VF.d)(EF);
+    for (const ap of (0, UF.o)()) ap.connected ? ZF.e.handleConnectionEvent(ap) : ZF.e.handleDisconnectionEvent(ap);
+    const vp = () => null !== ZF.e.getActivePad(),
+      Qp = () => Vy.getState(),
+      Mp = () => Vy.isSteppingSlots(),
+      wp = (FF, LF) => {
+        const yF = xE.getFocused();
+        xE.isActive() && yF && FF.contains(yF) && xE.setFocus(LF, {
           scroll: !1
         })
       }
   },
-  12195: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Jk,
-      f: () => dk
+  12199: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => uF,
+      c: () => HF
     });
-    var Qk = Gk(1868),
-      hk = Gk(1865);
-    const ck = {
+    var EF = yF(1889),
+      VF = yF(1882);
+    const UF = {
         "054c": "playstation",
         "057e": "nintendo"
       },
-      xk = "28de",
-      Hk = new Set(["1205"]),
-      Jk = (kk, mk) => {
-        const Gk = (0, Qk.d)(kk);
-        if ((null === Gk || void 0 === Gk ? void 0 : Gk.vendor) === xk) return Hk.has(Gk.product) ? "steamdeck" : "xbox";
-        if (Gk && ck[Gk.vendor]) return ck[Gk.vendor];
-        if ((0, hk.e)(kk)) return "nintendo";
-        const Jk = `${kk} ${null!==mk&&void 0!==mk?mk:""}`.toLowerCase();
-        return /dualsense|dualshock|playstation|sony/.test(Jk) ? "playstation" : /nintendo|switch|joy-con|pro controller/.test(Jk) ? "nintendo" : /steam deck/.test(Jk) ? "steamdeck" : "xbox"
+      ZF = "28de",
+      pF = new Set(["1205"]),
+      uF = (FF, LF) => {
+        const yF = (0, EF.d)(FF);
+        if ((null === yF || void 0 === yF ? void 0 : yF.vendor) === ZF) return pF.has(yF.product) ? "steamdeck" : "xbox";
+        if (yF && UF[yF.vendor]) return UF[yF.vendor];
+        if ((0, VF.c)(FF)) return "nintendo";
+        const uF = `${FF} ${null!==LF&&void 0!==LF?LF:""}`.toLowerCase();
+        return /dualsense|dualshock|playstation|sony/.test(uF) ? "playstation" : /nintendo|switch|joy-con|pro controller/.test(uF) ? "nintendo" : /steam deck/.test(uF) ? "steamdeck" : "xbox"
       },
-      dk = kk => {
-        var mk;
-        return (null === (mk = (0, Qk.d)(kk)) || void 0 === mk ? void 0 : mk.vendor) === xk
+      HF = FF => {
+        var LF;
+        return (null === (LF = (0, EF.d)(FF)) || void 0 === LF ? void 0 : LF.vendor) === ZF
       }
   },
-  12247: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => dk,
-      e: () => Hk
+  12256: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => HF,
+      f: () => pF
     });
-    var Qk = Gk(12190);
-    const hk = ["capture", "keyboard", "wheel", "inventory", "cursor", "focus", "gameplay"],
-      ck = new Set(["capture", "gameplay"]),
-      xk = ["Up", "Down", "Left", "Right"],
-      Hk = kk => xk.includes(kk),
-      Jk = .25;
-    const dk = new class {
+    var EF = yF(12195);
+    const VF = ["capture", "keyboard", "wheel", "inventory", "cursor", "focus", "gameplay"],
+      UF = new Set(["capture", "gameplay"]),
+      ZF = ["Up", "Down", "Left", "Right"],
+      pF = FF => ZF.includes(FF),
+      uF = .25;
+    const HF = new class {
       constructor() {
-        this.consumers = new Map, this.activeName = null, this.held = new Array(Qk.S).fill(!1), this.previousHeld = new Array(Qk.S).fill(!1), this.consumedButtons = new Array(Qk.S).fill(!1), this.suppressedReleases = new Array(Qk.S).fill(!1), this.wakeOwned = new Array(Qk.S).fill(!1), this.leftStickConsumed = !1, this.rightStickConsumed = !1, this.handOffPending = !1, this.idleResume = null, this.peek = null, this.lastFrame = (0, Qk.u)()
+        this.consumers = new Map, this.activeName = null, this.held = new Array(EF.R).fill(!1), this.previousHeld = new Array(EF.R).fill(!1), this.consumedButtons = new Array(EF.R).fill(!1), this.suppressedReleases = new Array(EF.R).fill(!1), this.wakeOwned = new Array(EF.R).fill(!1), this.leftStickConsumed = !1, this.rightStickConsumed = !1, this.handOffPending = !1, this.idleResume = null, this.peek = null, this.lastFrame = (0, EF.y)()
       }
-      register(kk) {
-        return this.consumers.has(kk.name) && console.warn(`Controller consumer "${kk.name}" registered twice; the newer one replaces it.`), this.consumers.set(kk.name, kk), () => {
-          var mk;
-          this.consumers.get(kk.name) === kk && (this.activeName === kk.name ? (this.deactivateCurrent(), this.activeName = null, this.consumeAllHeld()) : (null === (mk = this.peek) || void 0 === mk ? void 0 : mk.over) === kk.name && (this.peek = null), this.consumers.delete(kk.name))
+      register(FF) {
+        return this.consumers.has(FF.name) && console.warn(`Controller consumer "${FF.name}" registered twice; the newer one replaces it.`), this.consumers.set(FF.name, FF), () => {
+          var LF;
+          this.consumers.get(FF.name) === FF && (this.activeName === FF.name ? (this.deactivateCurrent(), this.activeName = null, this.consumeAllHeld()) : (null === (LF = this.peek) || void 0 === LF ? void 0 : LF.over) === FF.name && (this.peek = null), this.consumers.delete(FF.name))
         }
       }
       getActiveConsumerName() {
         return this.activeName
       }
-      isButtonHeld(kk) {
-        return this.held[(0, Qk.o)(kk)]
+      isButtonHeld(FF) {
+        return this.held[(0, EF.n)(FF)]
       }
       getLastFrame() {
         return this.lastFrame
@@ -6308,136 +6212,136 @@ export const modules = {
         this.deactivateCurrent(), this.activeName = null, this.consumeAllHeld()
       }
       reset() {
-        this.deactivateCurrent(), this.activeName = null, this.held = new Array(Qk.S).fill(!1), this.previousHeld = new Array(Qk.S).fill(!1), this.consumedButtons.fill(!1), this.suppressedReleases.fill(!1), this.wakeOwned.fill(!1), this.leftStickConsumed = !1, this.rightStickConsumed = !1, this.handOffPending = !1, this.idleResume = null, this.lastFrame = (0, Qk.u)()
+        this.deactivateCurrent(), this.activeName = null, this.held = new Array(EF.R).fill(!1), this.previousHeld = new Array(EF.R).fill(!1), this.consumedButtons.fill(!1), this.suppressedReleases.fill(!1), this.wakeOwned.fill(!1), this.leftStickConsumed = !1, this.rightStickConsumed = !1, this.handOffPending = !1, this.idleResume = null, this.lastFrame = (0, EF.y)()
       }
-      dispatch(kk, mk) {
-        let Gk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        this.lastFrame = kk, this.previousHeld = this.held, this.held = (0, Qk.s)(kk.values, this.previousHeld);
-        for (let ck = 0; ck < Qk.S; ck++) this.suppressedReleases[ck] = !this.held[ck] && this.consumedButtons[ck], this.held[ck] || (this.consumedButtons[ck] = !1), this.wakeOwned[ck] && (this.held[ck] ? (this.consumedButtons[ck] = !0, this.wakeOwned[ck] = !1) : kk.values[ck] < Qk.Q && (this.wakeOwned[ck] = !1));
-        Math.hypot(kk.leftStick.x, kk.leftStick.y) < Jk && (this.leftStickConsumed = !1), Math.hypot(kk.rightStick.x, kk.rightStick.y) < Jk && (this.rightStickConsumed = !1);
-        const hk = this.pickActive();
-        if ((null === hk || void 0 === hk ? void 0 : hk.name) !== this.activeName) {
-          var xk, Hk, dk, Zk, jk, Mk;
-          const kk = this.activeName,
-            mk = {
+      dispatch(FF, LF) {
+        let yF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this.lastFrame = FF, this.previousHeld = this.held, this.held = (0, EF.s)(FF.values, this.previousHeld);
+        for (let UF = 0; UF < EF.R; UF++) this.suppressedReleases[UF] = !this.held[UF] && this.consumedButtons[UF], this.held[UF] || (this.consumedButtons[UF] = !1), this.wakeOwned[UF] && (this.held[UF] ? (this.consumedButtons[UF] = !0, this.wakeOwned[UF] = !1) : FF.values[UF] < EF.Q && (this.wakeOwned[UF] = !1));
+        Math.hypot(FF.leftStick.x, FF.leftStick.y) < uF && (this.leftStickConsumed = !1), Math.hypot(FF.rightStick.x, FF.rightStick.y) < uF && (this.rightStickConsumed = !1);
+        const VF = this.pickActive();
+        if ((null === VF || void 0 === VF ? void 0 : VF.name) !== this.activeName) {
+          var ZF, pF, HF, NF, rF, AF;
+          const FF = this.activeName,
+            LF = {
               left: !this.leftStickConsumed,
               right: !this.rightStickConsumed
             },
-            Gk = null !== (xk = null === hk || void 0 === hk || null === (Hk = hk.peek) || void 0 === Hk ? void 0 : Hk.call(hk)) && void 0 !== xk ? xk : null,
-            ck = null === kk && !!Gk && !(null === (dk = this.consumers.get(Gk.over)) || void 0 === dk || !dk.onPeekFrame),
-            Jk = Gk && (Gk.over === kk || ck) ? Gk : null,
-            nk = null !== this.peek && this.peek.over === (null === hk || void 0 === hk ? void 0 : hk.name) ? this.peek : null;
-          this.deactivateCurrent(null !== Jk, null !== nk), this.activeName = null !== (Zk = null === hk || void 0 === hk ? void 0 : hk.name) && void 0 !== Zk ? Zk : null, null === kk || this.handOffPending || this.consumeAllHeld();
-          const ek = null === (jk = null !== Jk && void 0 !== Jk ? Jk : nk) || void 0 === jk ? void 0 : jk.stick;
-          "left" === ek && mk.left ? this.leftStickConsumed = !1 : "right" === ek && mk.right && (this.rightStickConsumed = !1), this.peek = Jk, hk || null === kk ? hk && (null === (Mk = this.idleResume) || void 0 === Mk ? void 0 : Mk.name) === hk.name && (this.idleResume.left && (this.leftStickConsumed = !1), this.idleResume.right && (this.rightStickConsumed = !1)) : this.idleResume = {
-            name: kk,
-            left: mk.left && this.leftStickConsumed,
-            right: mk.right && this.rightStickConsumed
-          }, hk && (this.idleResume = null);
-          for (let hk = 0; hk < Qk.S; hk++) this.previousHeld[hk] && !this.held[hk] && (this.suppressedReleases[hk] = !0)
+            yF = null !== (ZF = null === VF || void 0 === VF || null === (pF = VF.peek) || void 0 === pF ? void 0 : pF.call(VF)) && void 0 !== ZF ? ZF : null,
+            UF = null === FF && !!yF && !(null === (HF = this.consumers.get(yF.over)) || void 0 === HF || !HF.onPeekFrame),
+            uF = yF && (yF.over === FF || UF) ? yF : null,
+            CF = null !== this.peek && this.peek.over === (null === VF || void 0 === VF ? void 0 : VF.name) ? this.peek : null;
+          this.deactivateCurrent(null !== uF, null !== CF), this.activeName = null !== (NF = null === VF || void 0 === VF ? void 0 : VF.name) && void 0 !== NF ? NF : null, null === FF || this.handOffPending || this.consumeAllHeld();
+          const JF = null === (rF = null !== uF && void 0 !== uF ? uF : CF) || void 0 === rF ? void 0 : rF.stick;
+          "left" === JF && LF.left ? this.leftStickConsumed = !1 : "right" === JF && LF.right && (this.rightStickConsumed = !1), this.peek = uF, VF || null === FF ? VF && (null === (AF = this.idleResume) || void 0 === AF ? void 0 : AF.name) === VF.name && (this.idleResume.left && (this.leftStickConsumed = !1), this.idleResume.right && (this.rightStickConsumed = !1)) : this.idleResume = {
+            name: FF,
+            left: LF.left && this.leftStickConsumed,
+            right: LF.right && this.rightStickConsumed
+          }, VF && (this.idleResume = null);
+          for (let VF = 0; VF < EF.R; VF++) this.previousHeld[VF] && !this.held[VF] && (this.suppressedReleases[VF] = !0)
         }
-        var nk, ek;
-        (this.handOffPending = !1, hk) && (Gk && !ck.has(hk.name) && this.consumeWakePress(hk), hk.onFrame(this.buildInput(kk, mk, Gk)), this.peek && (null === (nk = this.consumers.get(this.peek.over)) || void 0 === nk || null === (ek = nk.onPeekFrame) || void 0 === ek || ek.call(nk, this.buildInput(kk, mk, !1, this.peek.stick))))
+        var CF, JF;
+        (this.handOffPending = !1, VF) && (yF && !UF.has(VF.name) && this.consumeWakePress(VF), VF.onFrame(this.buildInput(FF, LF, yF)), this.peek && (null === (CF = this.consumers.get(this.peek.over)) || void 0 === CF || null === (JF = CF.onPeekFrame) || void 0 === JF || JF.call(CF, this.buildInput(FF, LF, !1, this.peek.stick))))
       }
-      consumeWakePress(kk) {
-        for (let hk = 0; hk < Qk.S; hk++) {
-          var mk, Gk;
-          const ck = Qk.U[hk];
-          (null !== (mk = null === (Gk = kk.wakePressActs) || void 0 === Gk ? void 0 : Gk.call(kk, ck)) && void 0 !== mk ? mk : xk.includes(ck)) || (this.held[hk] ? this.consumedButtons[hk] = !0 : this.lastFrame.values[hk] >= Qk.N && (this.wakeOwned[hk] = !0))
+      consumeWakePress(FF) {
+        for (let VF = 0; VF < EF.R; VF++) {
+          var LF, yF;
+          const UF = EF.V[VF];
+          (null !== (LF = null === (yF = FF.wakePressActs) || void 0 === yF ? void 0 : yF.call(FF, UF)) && void 0 !== LF ? LF : ZF.includes(UF)) || (this.held[VF] ? this.consumedButtons[VF] = !0 : this.lastFrame.values[VF] >= EF.N && (this.wakeOwned[VF] = !0))
         }
       }
       pickActive() {
-        for (const kk of hk) {
-          const mk = this.consumers.get(kk);
-          if (mk && mk.isActive()) return mk
+        for (const FF of VF) {
+          const LF = this.consumers.get(FF);
+          if (LF && LF.isActive()) return LF
         }
         return null
       }
       deactivateCurrent() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        var Gk, Qk, hk, ck;
-        this.activeName && (null === (Gk = this.consumers.get(this.activeName)) || void 0 === Gk || null === (Qk = Gk.onDeactivate) || void 0 === Qk || Qk.call(Gk, kk));
-        this.peek && !mk && (null === (hk = this.consumers.get(this.peek.over)) || void 0 === hk || null === (ck = hk.onDeactivate) || void 0 === ck || ck.call(hk, !1));
+        let FF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          LF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        var yF, EF, VF, UF;
+        this.activeName && (null === (yF = this.consumers.get(this.activeName)) || void 0 === yF || null === (EF = yF.onDeactivate) || void 0 === EF || EF.call(yF, FF));
+        this.peek && !LF && (null === (VF = this.consumers.get(this.peek.over)) || void 0 === VF || null === (UF = VF.onDeactivate) || void 0 === UF || UF.call(VF, !1));
         this.peek = null
       }
       consumeAllHeld() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
         this.idleResume = null;
-        for (let hk = 0; hk < Qk.S; hk++) this.held[hk] && (this.consumedButtons[hk] = !0);
+        for (let VF = 0; VF < EF.R; VF++) this.held[VF] && (this.consumedButtons[VF] = !0);
         const {
-          leftStick: mk,
-          rightStick: Gk
+          leftStick: LF,
+          rightStick: yF
         } = this.lastFrame;
-        this.leftStickConsumed = "left" !== kk && (this.leftStickConsumed || Math.hypot(mk.x, mk.y) >= Jk), this.rightStickConsumed = "right" !== kk && (this.rightStickConsumed || Math.hypot(Gk.x, Gk.y) >= Jk)
+        this.leftStickConsumed = "left" !== FF && (this.leftStickConsumed || Math.hypot(LF.x, LF.y) >= uF), this.rightStickConsumed = "right" !== FF && (this.rightStickConsumed || Math.hypot(yF.x, yF.y) >= uF)
       }
       handOffHeldInput() {
         this.handOffPending = !0
       }
-      consumeButton(kk) {
-        const mk = (0, Qk.o)(kk);
-        this.held[mk] && (this.consumedButtons[mk] = !0)
+      consumeButton(FF) {
+        const LF = (0, EF.n)(FF);
+        this.held[LF] && (this.consumedButtons[LF] = !0)
       }
-      buildInput(kk, mk, Gk, hk) {
-        const ck = this.held,
-          xk = this.previousHeld,
-          Hk = hk ? new Array(Qk.S).fill(!0) : [...this.consumedButtons],
-          Jk = hk ? Hk : [...this.suppressedReleases],
-          dk = !this.leftStickConsumed && (!hk || "left" === hk),
-          Zk = !this.rightStickConsumed && (!hk || "right" === hk);
+      buildInput(FF, LF, yF, VF) {
+        const UF = this.held,
+          ZF = this.previousHeld,
+          pF = VF ? new Array(EF.R).fill(!0) : [...this.consumedButtons],
+          uF = VF ? pF : [...this.suppressedReleases],
+          HF = !this.leftStickConsumed && (!VF || "left" === VF),
+          NF = !this.rightStickConsumed && (!VF || "right" === VF);
         return {
-          frame: kk,
-          dtMs: mk,
-          isHeld: kk => {
-            const mk = (0, Qk.o)(kk);
-            return ck[mk] && !Hk[mk]
+          frame: FF,
+          dtMs: LF,
+          isHeld: FF => {
+            const LF = (0, EF.n)(FF);
+            return UF[LF] && !pF[LF]
           },
-          wasPressed: kk => {
-            const mk = (0, Qk.o)(kk);
-            return ck[mk] && !xk[mk] && !Hk[mk]
+          wasPressed: FF => {
+            const LF = (0, EF.n)(FF);
+            return UF[LF] && !ZF[LF] && !pF[LF]
           },
-          wasReleased: kk => {
-            const mk = (0, Qk.o)(kk);
-            return !ck[mk] && xk[mk] && !Jk[mk]
+          wasReleased: FF => {
+            const LF = (0, EF.n)(FF);
+            return !UF[LF] && ZF[LF] && !uF[LF]
           },
-          value: mk => {
-            const Gk = (0, Qk.o)(mk);
-            return Hk[Gk] ? 0 : kk.values[Gk]
+          value: LF => {
+            const yF = (0, EF.n)(LF);
+            return pF[yF] ? 0 : FF.values[yF]
           },
-          leftStick: dk ? kk.leftStick : {
+          leftStick: HF ? FF.leftStick : {
             x: 0,
             y: 0
           },
-          rightStick: Zk ? kk.rightStick : {
+          rightStick: NF ? FF.rightStick : {
             x: 0,
             y: 0
           },
-          wokeDevice: Gk
+          wokeDevice: yF
         }
       }
     }
   },
-  12231: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Mk.i,
-      e: () => Mk.k,
-      i: () => Tk,
-      m: () => vk,
-      p: () => Sk,
-      r: () => uk
+  12233: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => AF.d,
+      f: () => AF.f,
+      h: () => tF,
+      j: () => XF,
+      n: () => kF,
+      p: () => PF
     });
-    var Qk = Gk(68),
-      hk = Gk(1055),
-      ck = Gk(27),
-      xk = Gk(1905),
-      Hk = Gk(39),
-      Jk = Gk(12234),
-      dk = Gk(12190),
-      Zk = Gk(12224),
-      jk = Gk(12186),
-      Mk = Gk(2573),
-      nk = Gk(12237);
-    const ek = {
+    var EF = yF(70),
+      VF = yF(1005),
+      UF = yF(22),
+      ZF = yF(1920),
+      pF = yF(36),
+      uF = yF(12237),
+      HF = yF(12195),
+      NF = yF(12226),
+      rF = yF(12192),
+      AF = yF(2633),
+      CF = yF(12244);
+    const JF = {
         lookSensitivityX: 100,
         lookSensitivityY: 100,
         aimLookSensitivity: 100,
@@ -6471,46 +6375,46 @@ export const modules = {
         emoteButton: "tapHold",
         bindings: {}
       },
-      Xk = "controllerSettings",
-      Uk = ["bindings", "promptFamily", "hideButtonHints", "swapSticks", "swapConfirmBack", "leaderboardButton"],
-      gk = ["auto", ...Jk.d],
-      lk = kk => mk => "number" === typeof mk && Number.isFinite(mk) ? (0, nk.t)(mk, kk) : void 0,
-      pk = kk => "boolean" === typeof kk ? kk : void 0,
-      qk = kk => mk => (0, hk.k)(kk, mk) ? mk : void 0,
-      Ck = {
-        lookSensitivityX: lk(nk.ab),
-        lookSensitivityY: lk(nk.ab),
-        aimLookSensitivity: lk(nk.h),
-        invertLookX: pk,
-        invertLookY: pk,
-        lookCurve: qk(dk.K),
-        lookDeadzone: lk(nk.w),
-        moveDeadzone: lk(nk.w),
-        swapSticks: pk,
-        autoSprint: pk,
-        sneakMode: qk(["toggle", "hold"]),
-        tapHoldTime: qk(["short", "medium", "long"]),
-        attackMode: qk(["hold", "toggle"]),
-        promptFamily: qk(gk),
-        hideButtonHints: pk,
-        vibration: pk,
-        cursorSpeed: lk(nk.u),
-        cursorMagnetism: pk,
-        buttonRepeat: qk(dk.q),
-        largePointer: pk,
-        menuBackToCategories: pk,
-        swapConfirmBack: pk,
-        menuNavigation: qk(["hybrid", "focus", "cursor"]),
-        inventoryNavigation: qk(["hybrid", "slot", "cursor"]),
-        quickChat: qk(["wheel", "off"]),
-        leaderboardButton: qk(["shop", "leaderboard"]),
-        gyroAiming: pk,
-        gyroSensitivity: lk(nk.M),
-        gyroActivation: qk(["always", "aiming", "button"]),
-        gyroButton: qk(dk.U),
-        emoteButton: qk(["tapHold", "wheel"])
+      GF = "controllerSettings",
+      eF = ["bindings", "promptFamily", "hideButtonHints", "swapSticks", "swapConfirmBack", "leaderboardButton"],
+      bF = ["auto", ...uF.c],
+      vF = FF => LF => "number" === typeof LF && Number.isFinite(LF) ? (0, CF.x)(LF, FF) : void 0,
+      QF = FF => "boolean" === typeof FF ? FF : void 0,
+      MF = FF => LF => (0, VF.f)(FF, LF) ? LF : void 0,
+      wF = {
+        lookSensitivityX: vF(CF.qb),
+        lookSensitivityY: vF(CF.qb),
+        aimLookSensitivity: vF(CF.n),
+        invertLookX: QF,
+        invertLookY: QF,
+        lookCurve: MF(HF.M),
+        lookDeadzone: vF(CF.F),
+        moveDeadzone: vF(CF.F),
+        swapSticks: QF,
+        autoSprint: QF,
+        sneakMode: MF(["toggle", "hold"]),
+        tapHoldTime: MF(["short", "medium", "long"]),
+        attackMode: MF(["hold", "toggle"]),
+        promptFamily: MF(bF),
+        hideButtonHints: QF,
+        vibration: QF,
+        cursorSpeed: vF(CF.B),
+        cursorMagnetism: QF,
+        buttonRepeat: MF(HF.o),
+        largePointer: QF,
+        menuBackToCategories: QF,
+        swapConfirmBack: QF,
+        menuNavigation: MF(["hybrid", "focus", "cursor"]),
+        inventoryNavigation: MF(["hybrid", "slot", "cursor"]),
+        quickChat: MF(["wheel", "off"]),
+        leaderboardButton: MF(["shop", "leaderboard"]),
+        gyroAiming: QF,
+        gyroSensitivity: vF(CF.W),
+        gyroActivation: MF(["always", "aiming", "button"]),
+        gyroButton: MF(HF.V),
+        emoteButton: MF(["tapHold", "wheel"])
       },
-      Rk = [{
+      aF = [{
         param: "padMenuNav",
         key: "menuNavigation"
       }, {
@@ -6529,126 +6433,126 @@ export const modules = {
         param: "padLeaderboardButton",
         key: "leaderboardButton"
       }],
-      Pk = kk => {
-        const mk = {};
-        if ("object" !== typeof kk || null === kk) return mk;
-        for (const [Gk, Qk] of Object.entries(kk)) Object.prototype.hasOwnProperty.call(Zk.j, Gk) && (0, hk.k)(dk.U, Qk) && (mk[Gk] = Qk);
-        return mk
+      RF = FF => {
+        const LF = {};
+        if ("object" !== typeof FF || null === FF) return LF;
+        for (const [yF, EF] of Object.entries(FF)) Object.prototype.hasOwnProperty.call(NF.f, yF) && (0, VF.f)(HF.V, EF) && (LF[yF] = EF);
+        return LF
       },
-      Lk = kk => {
-        const mk = {};
-        for (const Gk of Object.keys(ek))("bindings" === Gk ? Object.keys(kk.bindings).length > 0 : kk[Gk] !== ek[Gk]) && (mk[Gk] = kk[Gk]);
-        0 !== Object.keys(mk).length ? Hk.j.setItem(Xk, mk) : Hk.j.removeItem(Xk)
+      qF = FF => {
+        const LF = {};
+        for (const yF of Object.keys(JF))("bindings" === yF ? Object.keys(FF.bindings).length > 0 : FF[yF] !== JF[yF]) && (LF[yF] = FF[yF]);
+        0 !== Object.keys(LF).length ? pF.g.setItem(GF, LF) : pF.g.removeItem(GF)
       };
-    let ik = (() => {
-        const kk = Hk.j.getItem(Xk),
-          mk = (kk => {
-            const mk = "object" === typeof kk && null !== kk ? kk : {},
-              Gk = {
-                ...ek,
-                bindings: Pk(mk.bindings)
+    let gF = (() => {
+        const FF = pF.g.getItem(GF),
+          LF = (FF => {
+            const LF = "object" === typeof FF && null !== FF ? FF : {},
+              yF = {
+                ...JF,
+                bindings: RF(LF.bindings)
               };
-            for (const hk of Object.keys(Ck)) {
-              const kk = Ck[hk](mk[hk]);
-              void 0 !== kk && (Gk[hk] = kk)
+            for (const VF of Object.keys(wF)) {
+              const FF = wF[VF](LF[VF]);
+              void 0 !== FF && (yF[VF] = FF)
             }
-            const Qk = Object.keys(mk).filter((kk => !!Object.prototype.hasOwnProperty.call(ek, kk) && ("bindings" === kk ? "object" !== typeof mk.bindings || null === mk.bindings || Object.keys(mk.bindings).length !== Object.keys(Gk.bindings).length : Gk[kk] !== mk[kk])));
-            return Qk.length > 0 && console.warn(`Stored controller settings had invalid values, replaced with defaults: ${Qk.join(", ")}`), Gk
-          })(kk);
-        return null !== kk && void 0 !== kk && Lk(mk), mk
+            const EF = Object.keys(LF).filter((FF => !!Object.prototype.hasOwnProperty.call(JF, FF) && ("bindings" === FF ? "object" !== typeof LF.bindings || null === LF.bindings || Object.keys(LF.bindings).length !== Object.keys(yF.bindings).length : yF[FF] !== LF[FF])));
+            return EF.length > 0 && console.warn(`Stored controller settings had invalid values, replaced with defaults: ${EF.join(", ")}`), yF
+          })(FF);
+        return null !== FF && void 0 !== FF && qF(LF), LF
       })(),
-      Ik = {
-        ...ik,
+      fF = {
+        ...gF,
         ...(() => {
           if ("undefined" === typeof window) return {};
-          const kk = {},
-            mk = new URLSearchParams(window.location.search);
+          const FF = {},
+            LF = new URLSearchParams(window.location.search);
           for (const {
-              param: Gk,
-              key: Qk
+              param: yF,
+              key: EF
             }
-            of Rk) {
-            const hk = Ck[Qk](mk.get(Gk));
-            void 0 !== hk && (kk[Qk] = hk)
+            of aF) {
+            const VF = wF[EF](LF.get(yF));
+            void 0 !== VF && (FF[EF] = VF)
           }
-          return kk
+          return FF
         })()
       };
-    const Tk = () => Ik,
-      vk = () => {
-        var kk, mk;
-        const Gk = Tk().promptFamily;
-        return "auto" !== Gk ? Gk : null !== (kk = null === (mk = jk.e.getActivePad()) || void 0 === mk ? void 0 : mk.family) && void 0 !== kk ? kk : "xbox"
+    const tF = () => fF,
+      XF = () => {
+        var FF, LF;
+        const yF = tF().promptFamily;
+        return "auto" !== yF ? yF : null !== (FF = null === (LF = rF.e.getActivePad()) || void 0 === LF ? void 0 : LF.family) && void 0 !== FF ? FF : "xbox"
       },
-      Sk = kk => {
-        const mk = Ik;
-        ik = {
-          ...ik,
-          ...kk
-        }, Lk(ik), Ik = {
-          ...Ik,
-          ...kk
-        }, (kk => {
-          ck.l.Ij(Mk.k, Ik), Uk.some((mk => kk[mk] !== Ik[mk])) && ck.l.Ij(Mk.i, Ik)
-        })(mk)
+      kF = FF => {
+        const LF = fF;
+        gF = {
+          ...gF,
+          ...FF
+        }, qF(gF), fF = {
+          ...fF,
+          ...FF
+        }, (FF => {
+          UF.j.Hr(AF.f, fF), eF.some((LF => FF[LF] !== fF[LF])) && UF.j.Hr(AF.d, fF)
+        })(LF)
       },
-      uk = () => {
-        const [kk, mk] = (0, Qk.useState)(Ik);
-        return (0, xk.h)(Mk.k, mk), kk
+      PF = () => {
+        const [FF, LF] = (0, EF.useState)(fF);
+        return (0, ZF.f)(AF.f, LF), FF
       }
   },
-  12696: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => hk
+  12687: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => VF
     });
-    const Qk = new Set(["Alt", "AltGraph", "Meta", "OS", "AudioVolumeUp", "AudioVolumeDown", "AudioVolumeMute", "MediaPlayPause", "MediaPlay", "MediaPause", "MediaStop", "MediaTrackNext", "MediaTrackPrevious", "BrowserBack", "BrowserForward", "BrowserHome", "GoBack", "LaunchApplication1", "LaunchApplication2", "LaunchMail", "PrintScreen", "Unidentified"]),
-      hk = kk => Qk.has(kk)
+    const EF = new Set(["Alt", "AltGraph", "Meta", "OS", "AudioVolumeUp", "AudioVolumeDown", "AudioVolumeMute", "MediaPlayPause", "MediaPlay", "MediaPause", "MediaStop", "MediaTrackNext", "MediaTrackPrevious", "BrowserBack", "BrowserForward", "BrowserHome", "GoBack", "LaunchApplication1", "LaunchApplication2", "LaunchMail", "PrintScreen", "Unidentified"]),
+      VF = FF => EF.has(FF)
   },
-  12186: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => jk.e,
-      e: () => Xk
+  12192: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => rF.b,
+      e: () => GF
     });
-    var Qk = Gk(12190),
-      hk = Gk(12195),
-      ck = Gk(12203),
-      xk = Gk(12206),
-      Hk = Gk(1852),
-      Jk = Gk(1883),
-      dk = Gk(1865),
-      Zk = Gk(12208),
-      jk = Gk(2573);
-    const Mk = ck.e.max,
-      nk = kk => {
-        const mk = new Array(Qk.S).fill(0);
-        for (let Gk = 0; Gk < Qk.S && Gk < kk.buttons.length; Gk++) {
-          const hk = kk.buttons[Gk];
-          mk[Gk] = hk.pressed && !(0, Qk.J)(Gk) ? Math.max(hk.value, Qk.w) : hk.value
+    var EF = yF(12195),
+      VF = yF(12199),
+      UF = yF(12208),
+      ZF = yF(12210),
+      pF = yF(1874),
+      uF = yF(1895),
+      HF = yF(1882),
+      NF = yF(12218),
+      rF = yF(2633);
+    const AF = UF.d.max,
+      CF = FF => {
+        const LF = new Array(EF.R).fill(0);
+        for (let yF = 0; yF < EF.R && yF < FF.buttons.length; yF++) {
+          const VF = FF.buttons[yF];
+          LF[yF] = VF.pressed && !(0, EF.K)(yF) ? Math.max(VF.value, EF.C) : VF.value
         }
-        return mk
+        return LF
       },
-      ek = (kk, mk) => {
-        var Gk, Qk;
+      JF = (FF, LF) => {
+        var yF, EF;
         return {
-          x: null !== (Gk = kk.axes[mk]) && void 0 !== Gk ? Gk : 0,
-          y: null !== (Qk = kk.axes[mk + 1]) && void 0 !== Qk ? Qk : 0
+          x: null !== (yF = FF.axes[LF]) && void 0 !== yF ? yF : 0,
+          y: null !== (EF = FF.axes[LF + 1]) && void 0 !== EF ? EF : 0
         }
       };
-    const Xk = new class {
-      constructor(kk, mk) {
-        let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : xk.c;
-        this.readGamepads = kk, this.requireTrustedPads = mk, this.nativeReader = Gk, this.running = !1, this.listening = !1, this.rafId = 0, this.lastTimestampMs = 0, this.activeInfo = null, this.slots = [], this.trustedIndices = new Set, this.warnedNonStandardIds = new Set, this.androidChromium = (0, Hk.d)(), this.loggedReadError = !1, this.frameListeners = new Set, this.connectionListeners = new Set, this.anyPadConnected = !1, this.connectedListeners = new Set, this.handleConnectionEvent = kk => {
-          kk.isTrusted && this.trustedIndices.add(kk.gamepad.index), this.wake()
-        }, this.handleDisconnectionEvent = kk => {
-          this.trustedIndices.delete(kk.gamepad.index)
-        }, this.kM = kk => {
+    const GF = new class {
+      constructor(FF, LF) {
+        let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ZF.b;
+        this.readGamepads = FF, this.requireTrustedPads = LF, this.nativeReader = yF, this.running = !1, this.listening = !1, this.rafId = 0, this.lastTimestampMs = 0, this.activeInfo = null, this.slots = [], this.trustedIndices = new Set, this.warnedNonStandardIds = new Set, this.androidChromium = (0, pF.e)(), this.loggedReadError = !1, this.frameListeners = new Set, this.connectionListeners = new Set, this.anyPadConnected = !1, this.connectedListeners = new Set, this.handleConnectionEvent = FF => {
+          FF.isTrusted && this.trustedIndices.add(FF.gamepad.index), this.wake()
+        }, this.handleDisconnectionEvent = FF => {
+          this.trustedIndices.delete(FF.gamepad.index)
+        }, this.Kr = FF => {
           if (this.rafId = 0, !this.running) return;
-          const mk = 0 === this.lastTimestampMs ? 16 : Math.min(100, kk - this.lastTimestampMs);
-          this.lastTimestampMs = kk;
+          const LF = 0 === this.lastTimestampMs ? 16 : Math.min(100, FF - this.lastTimestampMs);
+          this.lastTimestampMs = FF;
           try {
-            this.poll(kk, mk)
+            this.poll(FF, LF)
           } finally {
-            this.anyPadConnected && (this.rafId = requestAnimationFrame(this.kM))
+            this.anyPadConnected && (this.rafId = requestAnimationFrame(this.Kr))
           }
         }
       }
@@ -6661,14 +6565,14 @@ export const modules = {
       listenForConnections() {
         this.listening || "undefined" === typeof window || (this.listening = !0, window.addEventListener("gamepadconnected", this.handleConnectionEvent), window.addEventListener("gamepaddisconnected", this.handleDisconnectionEvent))
       }
-      onFrame(kk) {
-        return this.frameListeners.add(kk), () => {
-          this.frameListeners.delete(kk)
+      onFrame(FF) {
+        return this.frameListeners.add(FF), () => {
+          this.frameListeners.delete(FF)
         }
       }
-      onActivePadChanged(kk) {
-        return this.connectionListeners.add(kk), () => {
-          this.connectionListeners.delete(kk)
+      onActivePadChanged(FF) {
+        return this.connectionListeners.add(FF), () => {
+          this.connectionListeners.delete(FF)
         }
       }
       getActivePad() {
@@ -6677,131 +6581,131 @@ export const modules = {
       hasConnectedPad() {
         return this.anyPadConnected
       }
-      onConnectedPadsChanged(kk) {
-        return this.connectedListeners.add(kk), () => {
-          this.connectedListeners.delete(kk)
+      onConnectedPadsChanged(FF) {
+        return this.connectedListeners.add(FF), () => {
+          this.connectedListeners.delete(FF)
         }
       }
       getActiveGamepad() {
         if (!this.activeInfo) return null;
-        const kk = this.readPads()[this.activeInfo.index],
-          mk = kk ? this.readPad(kk) : null;
-        return mk && mk.id === this.activeInfo.id ? kk : null
+        const FF = this.readPads()[this.activeInfo.index],
+          LF = FF ? this.readPad(FF) : null;
+        return LF && LF.id === this.activeInfo.id ? FF : null
       }
-      poll(kk, mk) {
-        var Gk, hk;
-        const xk = this.readPads();
-        let Hk = null,
-          Jk = !1;
-        const dk = [],
-          Zk = Math.max(xk.length, this.slots.length);
-        for (let pk = 0; pk < Zk; pk++) {
-          var jk;
-          const mk = pk < xk.length ? xk[pk] : null,
-            Gk = mk ? this.readPad(mk) : null;
-          if (!Gk || !Gk.connected || !this.isUsable(Gk)) {
-            this.slots[pk] = null;
+      poll(FF, LF) {
+        var yF, VF;
+        const ZF = this.readPads();
+        let pF = null,
+          uF = !1;
+        const HF = [],
+          NF = Math.max(ZF.length, this.slots.length);
+        for (let QF = 0; QF < NF; QF++) {
+          var rF;
+          const LF = QF < ZF.length ? ZF[QF] : null,
+            yF = LF ? this.readPad(LF) : null;
+          if (!yF || !yF.connected || !this.isUsable(yF)) {
+            this.slots[QF] = null;
             continue
           }
-          let hk = this.slots[pk];
-          hk && hk.id === Gk.id || (hk = {
-            id: Gk.id,
+          let VF = this.slots[QF];
+          VF && VF.id === yF.id || (VF = {
+            id: yF.id,
             held: [],
             leftSettled: !1,
             rightSettled: !1,
             leftInBandMs: null,
             rightInBandMs: null,
             lastPollMs: null,
-            leftRest: new ck.d,
-            rightRest: new ck.d
-          }, this.slots[pk] = hk);
-          const Zk = ek(Gk, 0),
-            Xk = ek(Gk, 2),
-            Uk = "standard" === Gk.mapping ? 0 : ck.j,
-            gk = null === hk.lastPollMs ? 0 : Math.min(Math.max(0, kk - hk.lastPollMs), ck.h);
-          hk.lastPollMs = kk, hk.leftInBandMs = Math.hypot(Zk.x, Zk.y) < Mk ? null === hk.leftInBandMs ? 0 : hk.leftInBandMs + gk : null, hk.rightInBandMs = Math.hypot(Xk.x, Xk.y) < Mk ? null === hk.rightInBandMs ? 0 : hk.rightInBandMs + gk : null, !hk.leftSettled && null !== hk.leftInBandMs && hk.leftInBandMs >= Uk && (hk.leftSettled = !0), !hk.rightSettled && null !== hk.rightInBandMs && hk.rightInBandMs >= Uk && (hk.rightSettled = !0), hk.leftRest.observe(Zk, kk), hk.rightRest.observe(Xk, kk);
-          const lk = nk(Gk),
-            qk = (0, Qk.s)(lk, hk.held),
-            Ck = hk.held,
-            Rk = qk.map(((kk, mk) => kk && !Ck[mk]));
-          hk.held = qk;
-          const Pk = {
-            pad: Gk,
-            slot: hk,
-            values: lk
+            leftRest: new UF.b,
+            rightRest: new UF.b
+          }, this.slots[QF] = VF);
+          const NF = JF(yF, 0),
+            GF = JF(yF, 2),
+            eF = "standard" === yF.mapping ? 0 : UF.k,
+            bF = null === VF.lastPollMs ? 0 : Math.min(Math.max(0, FF - VF.lastPollMs), UF.g);
+          VF.lastPollMs = FF, VF.leftInBandMs = Math.hypot(NF.x, NF.y) < AF ? null === VF.leftInBandMs ? 0 : VF.leftInBandMs + bF : null, VF.rightInBandMs = Math.hypot(GF.x, GF.y) < AF ? null === VF.rightInBandMs ? 0 : VF.rightInBandMs + bF : null, !VF.leftSettled && null !== VF.leftInBandMs && VF.leftInBandMs >= eF && (VF.leftSettled = !0), !VF.rightSettled && null !== VF.rightInBandMs && VF.rightInBandMs >= eF && (VF.rightSettled = !0), VF.leftRest.observe(NF, FF), VF.rightRest.observe(GF, FF);
+          const vF = CF(yF),
+            MF = (0, EF.s)(vF, VF.held),
+            wF = VF.held,
+            aF = MF.map(((FF, LF) => FF && !wF[LF]));
+          VF.held = MF;
+          const RF = {
+            pad: yF,
+            slot: VF,
+            values: vF
           };
-          pk === (null === (jk = this.activeInfo) || void 0 === jk ? void 0 : jk.index) && Gk.id === this.activeInfo.id ? (Hk = Pk, Jk = Rk.includes(!0)) : Rk.includes(!0) && dk.push({
-            polled: Pk,
-            rose: Rk
+          QF === (null === (rF = this.activeInfo) || void 0 === rF ? void 0 : rF.index) && yF.id === this.activeInfo.id ? (pF = RF, uF = aF.includes(!0)) : aF.includes(!0) && HF.push({
+            polled: RF,
+            rose: aF
           })
         }
-        const Xk = this.slots.some((kk => null !== kk));
-        if (Xk !== this.anyPadConnected) {
-          this.anyPadConnected = Xk;
-          for (const kk of this.connectedListeners) kk()
+        const GF = this.slots.some((FF => null !== FF));
+        if (GF !== this.anyPadConnected) {
+          this.anyPadConnected = GF;
+          for (const FF of this.connectedListeners) FF()
         }
-        const Uk = null !== (Gk = null === (hk = Hk) || void 0 === hk ? void 0 : hk.slot.held) && void 0 !== Gk ? Gk : [],
-          gk = Jk ? void 0 : dk.find((kk => {
+        const eF = null !== (yF = null === (VF = pF) || void 0 === VF ? void 0 : VF.slot.held) && void 0 !== yF ? yF : [],
+          bF = uF ? void 0 : HF.find((FF => {
             let {
-              rose: mk
-            } = kk;
-            return mk.some(((kk, mk) => kk && !Uk[mk]))
+              rose: LF
+            } = FF;
+            return LF.some(((FF, LF) => FF && !eF[LF]))
           }));
-        if (gk ? (Hk = gk.polled, this.setActive(gk.polled.pad)) : this.activeInfo && !Hk && this.setActive(null), !Hk || !this.activeInfo) return;
-        const lk = ((kk, mk) => {
+        if (bF ? (pF = bF.polled, this.setActive(bF.polled.pad)) : this.activeInfo && !pF && this.setActive(null), !pF || !this.activeInfo) return;
+        const vF = ((FF, LF) => {
           let {
-            pad: Gk,
-            slot: hk,
-            values: ck
-          } = kk;
-          const xk = (0, Qk.u)(mk);
-          return xk.values = ck, hk.leftSettled && (xk.leftStick = hk.leftRest.apply(ek(Gk, 0))), hk.rightSettled && (xk.rightStick = hk.rightRest.apply(ek(Gk, 2))), xk
-        })(Hk, kk);
-        for (const Qk of this.frameListeners) Qk(lk, mk, this.activeInfo)
+            pad: yF,
+            slot: VF,
+            values: UF
+          } = FF;
+          const ZF = (0, EF.y)(LF);
+          return ZF.values = UF, VF.leftSettled && (ZF.leftStick = VF.leftRest.apply(JF(yF, 0))), VF.rightSettled && (ZF.rightStick = VF.rightRest.apply(JF(yF, 2))), ZF
+        })(pF, FF);
+        for (const EF of this.frameListeners) EF(vF, LF, this.activeInfo)
       }
-      readPad(kk) {
-        const mk = this.readSnapshot(kk);
-        return mk && (0, dk.g)(mk) ? (0, Zk.b)(mk) : mk
+      readPad(FF) {
+        const LF = this.readSnapshot(FF);
+        return LF && (0, HF.d)(LF) ? (0, NF.d)(LF) : LF
       }
-      readSnapshot(kk) {
+      readSnapshot(FF) {
         if (this.nativeReader) try {
-          return this.nativeReader(kk)
+          return this.nativeReader(FF)
         } catch {
           if (this.requireTrustedPads) return null
         }
-        return this.requireTrustedPads ? null : (0, xk.e)(kk)
+        return this.requireTrustedPads ? null : (0, ZF.e)(FF)
       }
-      isUsable(kk) {
-        if ((0, Hk.h)(kk.id)) return !1;
-        const mk = !this.requireTrustedPads || this.trustedIndices.has(kk.index);
-        return (0, Hk.c)(kk, this.androidChromium) ? mk : (this.warnedNonStandardIds.has(kk.id) || (this.warnedNonStandardIds.add(kk.id), console.warn(`Controller "${kk.id}" has no standard button mapping, so it is ignored.`)), mk && (0, Jk.d)(kk), !1)
+      isUsable(FF) {
+        if ((0, pF.g)(FF.id)) return !1;
+        const LF = !this.requireTrustedPads || this.trustedIndices.has(FF.index);
+        return (0, pF.d)(FF, this.androidChromium) ? LF : (this.warnedNonStandardIds.has(FF.id) || (this.warnedNonStandardIds.add(FF.id), console.warn(`Controller "${FF.id}" has no standard button mapping, so it is ignored.`)), LF && (0, uF.c)(FF), !1)
       }
-      setActive(kk) {
-        this.activeInfo = kk ? {
-          index: kk.index,
-          id: kk.id,
-          family: (0, hk.c)(kk.id, kk.vendorName)
+      setActive(FF) {
+        this.activeInfo = FF ? {
+          index: FF.index,
+          id: FF.id,
+          family: (0, VF.b)(FF.id, FF.vendorName)
         } : null;
-        for (const mk of this.connectionListeners) mk(this.activeInfo)
+        for (const LF of this.connectionListeners) LF(this.activeInfo)
       }
       readPads() {
         try {
           return this.readGamepads()
-        } catch (kk) {
-          return this.loggedReadError || (this.loggedReadError = !0, console.warn("Reading gamepads failed; controller input is unavailable.", kk)), []
+        } catch (FF) {
+          return this.loggedReadError || (this.loggedReadError = !0, console.warn("Reading gamepads failed; controller input is unavailable.", FF)), []
         }
       }
       wake() {
-        this.running && 0 === this.rafId && (this.lastTimestampMs = 0, this.rafId = requestAnimationFrame(this.kM))
+        this.running && 0 === this.rafId && (this.lastTimestampMs = 0, this.rafId = requestAnimationFrame(this.Kr))
       }
-    }(xk.d, !0);
-    Xk.listenForConnections()
+    }(ZF.d, !0);
+    GF.listenForConnections()
   },
-  12708: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Qk
+  12698: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => EF
     });
-    const Qk = {
+    const EF = {
       short: {
         wheelMs: 250,
         dropStackMs: 800
@@ -6816,109 +6720,109 @@ export const modules = {
       }
     }
   },
-  12822: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk,
-      d: () => Hk
+  12802: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => ZF,
+      h: () => pF
     });
-    var Qk = Gk(27),
-      hk = Gk(12812);
-    let ck = !1;
-    const xk = () => ck,
-      Hk = kk => {
-        kk !== ck && (ck = kk, Qk.l.Ij(hk.j, ck))
+    var EF = yF(22),
+      VF = yF(12793);
+    let UF = !1;
+    const ZF = () => UF,
+      pF = FF => {
+        FF !== UF && (UF = FF, EF.j.Hr(VF.m, UF))
       }
   },
-  12816: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Hk,
-      d: () => Jk
+  12800: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => pF,
+      e: () => uF
     });
-    var Qk = Gk(27),
-      hk = Gk(12812);
-    let ck = null,
-      xk = 0;
-    const Hk = () => ck,
-      Jk = kk => {
-        null === kk && null === ck || (ck = null === kk ? null : {
-          id: ++xk,
-          holdMs: kk
-        }, Qk.l.Ij(hk.k, ck))
+    var EF = yF(22),
+      VF = yF(12793);
+    let UF = null,
+      ZF = 0;
+    const pF = () => UF,
+      uF = FF => {
+        null === FF && null === UF || (UF = null === FF ? null : {
+          id: ++ZF,
+          holdMs: FF
+        }, EF.j.Hr(VF.p, UF))
       }
   },
-  12831: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => xk,
-      h: () => Hk
+  12806: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => ZF,
+      f: () => pF
     });
-    var Qk = Gk(27),
-      hk = Gk(12812);
-    let ck = !1;
-    const xk = () => ck,
-      Hk = kk => {
-        kk !== ck && (ck = kk, Qk.l.Ij(hk.n, ck))
+    var EF = yF(22),
+      VF = yF(12793);
+    let UF = !1;
+    const ZF = () => UF,
+      pF = FF => {
+        FF !== UF && (UF = FF, EF.j.Hr(VF.s, UF))
       }
   },
-  12943: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk,
-      g: () => Hk
+  12918: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => ZF,
+      f: () => pF
     });
-    var Qk = Gk(27),
-      hk = Gk(12812);
-    let ck = !1;
-    const xk = () => ck,
-      Hk = kk => {
-        kk !== ck && (ck = kk, Qk.l.Ij(hk.q, ck))
+    var EF = yF(22),
+      VF = yF(12793);
+    let UF = !1;
+    const ZF = () => UF,
+      pF = FF => {
+        FF !== UF && (UF = FF, EF.j.Hr(VF.u, UF))
       }
   },
-  12760: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Qk
+  12737: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => EF
     });
-    class Qk {
+    class EF {
       constructor() {
         this.downAtMs = null
       }
-      update(kk, mk, Gk, Qk) {
-        if (kk) return this.downAtMs = Gk, null;
+      update(FF, LF, yF, EF) {
+        if (FF) return this.downAtMs = yF, null;
         if (null === this.downAtMs) return null;
-        const hk = Gk - this.downAtMs >= Qk;
-        return mk ? hk ? (this.downAtMs = null, "hold") : null : (this.downAtMs = null, hk ? "hold" : "tap")
+        const VF = yF - this.downAtMs >= EF;
+        return LF ? VF ? (this.downAtMs = null, "hold") : null : (this.downAtMs = null, VF ? "hold" : "tap")
       }
       release() {
         this.downAtMs = null
       }
     }
   },
-  12258: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => jk,
-      f: () => Mk,
-      g: () => Hk,
-      k: () => pk,
-      l: () => lk
+  12272: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => rF,
+      d: () => AF,
+      h: () => pF,
+      k: () => QF,
+      n: () => vF
     });
-    var Qk = Gk(39),
-      hk = Gk(12234),
-      ck = Gk(12190);
-    const xk = (() => {
+    var EF = yF(36),
+      VF = yF(12237),
+      UF = yF(12195);
+    const ZF = (() => {
         try {
-          return Gk(12263)
+          return yF(12280)
         } catch {
           return null
         }
       })(),
-      Hk = [...ck.U, "LeftStick", "RightStick"],
-      Jk = new Map,
-      dk = {
+      pF = [...UF.V, "LeftStick", "RightStick"],
+      uF = new Map,
+      HF = {
         xbox: "xbox",
         playstation: "playstation",
         nintendo: "nintendo",
         steamdeck: "steamdeck",
         generic: "xbox"
       },
-      Zk = (new Set(Object.values(dk)), {
+      NF = (new Set(Object.values(HF)), {
         xbox: {
           LB: 1.5,
           RB: 1.5
@@ -6929,115 +6833,115 @@ export const modules = {
           View: 2
         }
       }),
-      jk = (kk, mk) => {
-        var Gk, Qk;
-        return null !== (Gk = null === (Qk = Zk[dk[kk]]) || void 0 === Qk ? void 0 : Qk[mk]) && void 0 !== Gk ? Gk : 1
+      rF = (FF, LF) => {
+        var yF, EF;
+        return null !== (yF = null === (EF = NF[HF[FF]]) || void 0 === EF ? void 0 : EF[LF]) && void 0 !== yF ? yF : 1
       },
-      Mk = (kk, mk) => {
-        const Gk = `./${dk[kk]}/${mk}.svg`;
-        let Qk = Jk.get(Gk);
-        return void 0 === Qk && (Qk = xk ? xk(Gk) : "", Jk.set(Gk, Qk)), Qk
+      AF = (FF, LF) => {
+        const yF = `./${HF[FF]}/${LF}.svg`;
+        let EF = uF.get(yF);
+        return void 0 === EF && (EF = ZF ? ZF(yF) : "", uF.set(yF, EF)), EF
       },
-      nk = new Set,
-      ek = [],
-      Xk = kk => {
-        if (!nk.has(kk)) {
-          nk.add(kk);
-          for (const mk of Hk) {
-            const Gk = Mk(kk, mk);
-            if (Gk) {
-              const kk = new Image;
-              kk.crossOrigin = "anonymous", kk.src = Gk, ek.push(kk)
+      CF = new Set,
+      JF = [],
+      GF = FF => {
+        if (!CF.has(FF)) {
+          CF.add(FF);
+          for (const LF of pF) {
+            const yF = AF(FF, LF);
+            if (yF) {
+              const FF = new Image;
+              FF.crossOrigin = "anonymous", FF.src = yF, JF.push(FF)
             }
           }
         }
       },
-      Uk = "controllerGlyphFamily";
-    let gk = null;
-    const lk = kk => {
-        kk !== gk && (gk = kk, Qk.j.setItem(Uk, kk), Xk(kk))
+      eF = "controllerGlyphFamily";
+    let bF = null;
+    const vF = FF => {
+        FF !== bF && (bF = FF, EF.g.setItem(eF, FF), GF(FF))
       },
-      pk = () => {
-        const kk = Qk.j.getItem(Uk);
-        (0, hk.h)(kk) && kk !== gk && (gk = kk, Xk(kk))
+      QF = () => {
+        const FF = EF.g.getItem(eF);
+        (0, VF.d)(FF) && FF !== bF && (bF = FF, GF(FF))
       }
   },
-  12970: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Kk,
-      d: () => bk
+  12939: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => mF,
+      h: () => hF
     });
-    var Qk = Gk(68),
-      hk = Gk(27),
-      ck = Gk(1905),
-      xk = Gk(12215),
-      Hk = Gk(12186),
-      Jk = Gk(12247),
-      dk = Gk(12231);
-    const Zk = {
+    var EF = yF(70),
+      VF = yF(22),
+      UF = yF(1920),
+      ZF = yF(12222),
+      pF = yF(12192),
+      uF = yF(12256),
+      HF = yF(12233);
+    const NF = {
         x: 0,
         y: 0,
         z: 0
       },
-      jk = Math.PI / 180,
-      Mk = kk => Math.hypot(kk.x, kk.y, kk.z),
-      nk = (kk, mk) => ({
-        x: kk.x * mk,
-        y: kk.y * mk,
-        z: kk.z * mk
+      rF = Math.PI / 180,
+      AF = FF => Math.hypot(FF.x, FF.y, FF.z),
+      CF = (FF, LF) => ({
+        x: FF.x * LF,
+        y: FF.y * LF,
+        z: FF.z * LF
       }),
-      ek = (kk, mk) => ({
-        x: kk.x + mk.x,
-        y: kk.y + mk.y,
-        z: kk.z + mk.z
+      JF = (FF, LF) => ({
+        x: FF.x + LF.x,
+        y: FF.y + LF.y,
+        z: FF.z + LF.z
       }),
-      Xk = (kk, mk) => ({
-        x: kk.x - mk.x,
-        y: kk.y - mk.y,
-        z: kk.z - mk.z
+      GF = (FF, LF) => ({
+        x: FF.x - LF.x,
+        y: FF.y - LF.y,
+        z: FF.z - LF.z
       }),
-      Uk = kk => {
-        const mk = Mk(kk);
-        return 0 === mk ? Zk : nk(kk, 1 / mk)
+      eF = FF => {
+        const LF = AF(FF);
+        return 0 === LF ? NF : CF(FF, 1 / LF)
       },
-      gk = kk => ({
+      bF = FF => ({
         min: {
-          ...kk
+          ...FF
         },
         max: {
-          ...kk
+          ...FF
         }
       }),
-      lk = (kk, mk) => ({
+      vF = (FF, LF) => ({
         min: {
-          x: Math.min(kk.min.x, mk.x),
-          y: Math.min(kk.min.y, mk.y),
-          z: Math.min(kk.min.z, mk.z)
+          x: Math.min(FF.min.x, LF.x),
+          y: Math.min(FF.min.y, LF.y),
+          z: Math.min(FF.min.z, LF.z)
         },
         max: {
-          x: Math.max(kk.max.x, mk.x),
-          y: Math.max(kk.max.y, mk.y),
-          z: Math.max(kk.max.z, mk.z)
+          x: Math.max(FF.max.x, LF.x),
+          y: Math.max(FF.max.y, LF.y),
+          z: Math.max(FF.max.z, LF.z)
         }
       }),
-      pk = (kk, mk) => kk.max.x - kk.min.x <= mk && kk.max.y - kk.min.y <= mk && kk.max.z - kk.min.z <= mk;
-    class qk {
+      QF = (FF, LF) => FF.max.x - FF.min.x <= LF && FF.max.y - FF.min.y <= LF && FF.max.z - FF.min.z <= LF;
+    class MF {
       constructor() {
-        this.bias = Zk, this.calibrated = !1, this.gyroRange = null, this.accelRange = null, this.sum = Zk, this.windowSec = 0
+        this.bias = NF, this.calibrated = !1, this.gyroRange = null, this.accelRange = null, this.sum = NF, this.windowSec = 0
       }
-      update(kk) {
-        const mk = this.gyroRange ? lk(this.gyroRange, kk.gyro) : gk(kk.gyro),
-          Gk = kk.accel ? this.accelRange ? lk(this.accelRange, kk.accel) : gk(kk.accel) : null;
-        if (!pk(mk, 1) || Gk && !pk(Gk, .01)) return void this.restartWindow(kk);
-        if (this.gyroRange = mk, this.accelRange = Gk, this.sum = ek(this.sum, nk(kk.gyro, kk.dtSec)), this.windowSec += kk.dtSec, this.windowSec < 1) return;
-        const Qk = nk(this.sum, 1 / this.windowSec);
-        if (Mk(Qk) > 5) return;
-        const hk = Xk(Qk, this.bias);
-        let ck = 0;
-        !this.calibrated || this.windowSec >= 3 ? ck = 1 : Mk(hk) <= 1 && (ck = Math.min(1, kk.dtSec / 1)), this.bias = ek(this.bias, nk(hk, ck)), this.calibrated = this.calibrated || ck > 0
+      update(FF) {
+        const LF = this.gyroRange ? vF(this.gyroRange, FF.gyro) : bF(FF.gyro),
+          yF = FF.accel ? this.accelRange ? vF(this.accelRange, FF.accel) : bF(FF.accel) : null;
+        if (!QF(LF, 1) || yF && !QF(yF, .01)) return void this.restartWindow(FF);
+        if (this.gyroRange = LF, this.accelRange = yF, this.sum = JF(this.sum, CF(FF.gyro, FF.dtSec)), this.windowSec += FF.dtSec, this.windowSec < 1) return;
+        const EF = CF(this.sum, 1 / this.windowSec);
+        if (AF(EF) > 5) return;
+        const VF = GF(EF, this.bias);
+        let UF = 0;
+        !this.calibrated || this.windowSec >= 3 ? UF = 1 : AF(VF) <= 1 && (UF = Math.min(1, FF.dtSec / 1)), this.bias = JF(this.bias, CF(VF, UF)), this.calibrated = this.calibrated || UF > 0
       }
-      correct(kk) {
-        return Xk(kk, this.bias)
+      correct(FF) {
+        return GF(FF, this.bias)
       }
       getBias() {
         return this.bias
@@ -7046,98 +6950,98 @@ export const modules = {
         return this.calibrated
       }
       reset() {
-        this.bias = Zk, this.calibrated = !1, this.gyroRange = null, this.accelRange = null, this.sum = Zk, this.windowSec = 0
+        this.bias = NF, this.calibrated = !1, this.gyroRange = null, this.accelRange = null, this.sum = NF, this.windowSec = 0
       }
-      restartWindow(kk) {
-        this.gyroRange = gk(kk.gyro), this.accelRange = kk.accel ? gk(kk.accel) : null, this.sum = Zk, this.windowSec = 0
+      restartWindow(FF) {
+        this.gyroRange = bF(FF.gyro), this.accelRange = FF.accel ? bF(FF.accel) : null, this.sum = NF, this.windowSec = 0
       }
     }
-    class Ck {
+    class wF {
       constructor() {
         this.down = null
       }
-      update(kk, mk, Gk) {
-        const Qk = Uk(nk(mk, -1));
-        if (!this.down) return this.down = Qk, Qk;
-        const hk = nk(kk, jk * Gk),
-          ck = this.down,
-          xk = {
-            x: ck.x - (hk.y * ck.z - hk.z * ck.y),
-            y: ck.y - (hk.z * ck.x - hk.x * ck.z),
-            z: ck.z - (hk.x * ck.y - hk.y * ck.x)
+      update(FF, LF, yF) {
+        const EF = eF(CF(LF, -1));
+        if (!this.down) return this.down = EF, EF;
+        const VF = CF(FF, rF * yF),
+          UF = this.down,
+          ZF = {
+            x: UF.x - (VF.y * UF.z - VF.z * UF.y),
+            y: UF.y - (VF.z * UF.x - VF.x * UF.z),
+            z: UF.z - (VF.x * UF.y - VF.y * UF.x)
           },
-          Hk = 0 === Mk(Qk) ? 0 : Math.min(1, Gk / .25);
-        var Jk, dk;
-        return this.down = Uk((dk = Hk, ek(Jk = xk, nk(Xk(Qk, Jk), dk)))), this.down
+          pF = 0 === AF(EF) ? 0 : Math.min(1, yF / .25);
+        var uF, HF;
+        return this.down = eF((HF = pF, JF(uF = ZF, CF(GF(EF, uF), HF)))), this.down
       }
       reset() {
         this.down = null
       }
     }
-    class Rk {
+    class aF {
       constructor() {
         this.entries = [], this.windowSec = 0
       }
-      apply(kk, mk, Gk) {
-        const Qk = Math.hypot(kk, mk),
-          hk = Math.max(0, Math.min(1, (Qk - 2) / 2)),
-          ck = {
-            yaw: kk * (1 - hk),
-            pitch: mk * (1 - hk),
-            dtSec: Gk
+      apply(FF, LF, yF) {
+        const EF = Math.hypot(FF, LF),
+          VF = Math.max(0, Math.min(1, (EF - 2) / 2)),
+          UF = {
+            yaw: FF * (1 - VF),
+            pitch: LF * (1 - VF),
+            dtSec: yF
           };
-        for (this.entries.push(ck), this.windowSec += Gk; this.entries.length > 1 && this.windowSec - this.entries[0].dtSec >= .125;) this.windowSec -= this.entries[0].dtSec, this.entries.shift();
-        let xk = 0,
-          Hk = 0;
-        for (const dk of this.entries) xk += dk.yaw * dk.dtSec, Hk += dk.pitch * dk.dtSec;
-        const Jk = this.windowSec > 0 ? {
-          yaw: xk / this.windowSec,
-          pitch: Hk / this.windowSec
+        for (this.entries.push(UF), this.windowSec += yF; this.entries.length > 1 && this.windowSec - this.entries[0].dtSec >= .125;) this.windowSec -= this.entries[0].dtSec, this.entries.shift();
+        let ZF = 0,
+          pF = 0;
+        for (const HF of this.entries) ZF += HF.yaw * HF.dtSec, pF += HF.pitch * HF.dtSec;
+        const uF = this.windowSec > 0 ? {
+          yaw: ZF / this.windowSec,
+          pitch: pF / this.windowSec
         } : {
-          yaw: ck.yaw,
-          pitch: ck.pitch
+          yaw: UF.yaw,
+          pitch: UF.pitch
         };
         return {
-          yaw: kk * hk + Jk.yaw,
-          pitch: mk * hk + Jk.pitch
+          yaw: FF * VF + uF.yaw,
+          pitch: LF * VF + uF.pitch
         }
       }
       reset() {
         this.entries = [], this.windowSec = 0
       }
     }
-    class Pk {
+    class RF {
       constructor() {
-        this.calibrator = new qk, this.gravity = new Ck, this.smoother = new Rk
+        this.calibrator = new MF, this.gravity = new wF, this.smoother = new aF
       }
-      process(kk, mk, Gk) {
-        const Qk = Math.max(0, Math.min(.05, mk));
+      process(FF, LF, yF) {
+        const EF = Math.max(0, Math.min(.05, LF));
         this.calibrator.update({
-          ...kk,
-          dtSec: Qk
+          ...FF,
+          dtSec: EF
         });
-        const hk = this.calibrator.correct(kk.gyro);
-        let ck = hk.y;
-        "player" === Gk && kk.accel && (ck = ((kk, mk) => {
-          const Gk = kk.y * mk.y + kk.z * mk.z;
-          return -Math.sign(Gk) * Math.min(1.41 * Math.abs(Gk), Math.hypot(kk.y, kk.z))
-        })(hk, this.gravity.update(hk, kk.accel, Qk)));
-        const xk = this.smoother.apply(ck, hk.x, Qk),
-          Hk = ((kk, mk) => {
-            const Gk = Math.hypot(kk, mk);
-            if (Gk >= 1) return {
-              yaw: kk,
-              pitch: mk
+        const VF = this.calibrator.correct(FF.gyro);
+        let UF = VF.y;
+        "player" === yF && FF.accel && (UF = ((FF, LF) => {
+          const yF = FF.y * LF.y + FF.z * LF.z;
+          return -Math.sign(yF) * Math.min(1.41 * Math.abs(yF), Math.hypot(FF.y, FF.z))
+        })(VF, this.gravity.update(VF, FF.accel, EF)));
+        const ZF = this.smoother.apply(UF, VF.x, EF),
+          pF = ((FF, LF) => {
+            const yF = Math.hypot(FF, LF);
+            if (yF >= 1) return {
+              yaw: FF,
+              pitch: LF
             };
-            const Qk = Gk / 1;
+            const EF = yF / 1;
             return {
-              yaw: kk * Qk,
-              pitch: mk * Qk
+              yaw: FF * EF,
+              pitch: LF * EF
             }
-          })(xk.yaw, xk.pitch);
+          })(ZF.yaw, ZF.pitch);
         return {
-          yawDeg: Hk.yaw * Qk,
-          pitchDeg: Hk.pitch * Qk
+          yawDeg: pF.yaw * EF,
+          pitchDeg: pF.pitch * EF
         }
       }
       getCalibration() {
@@ -7150,165 +7054,165 @@ export const modules = {
         this.calibrator.reset(), this.gravity.reset(), this.smoother.reset()
       }
     }
-    const Lk = (kk, mk) => {
-      var Gk, Qk, hk;
-      const ck = mk * jk,
-        xk = null !== (Gk = kk.beta) && void 0 !== Gk ? Gk : 0,
-        Hk = null !== (Qk = kk.gamma) && void 0 !== Qk ? Qk : 0;
+    const qF = (FF, LF) => {
+      var yF, EF, VF;
+      const UF = LF * rF,
+        ZF = null !== (yF = FF.beta) && void 0 !== yF ? yF : 0,
+        pF = null !== (EF = FF.gamma) && void 0 !== EF ? EF : 0;
       return {
-        x: xk * Math.cos(ck) - Hk * Math.sin(ck),
-        y: xk * Math.sin(ck) + Hk * Math.cos(ck),
-        z: null !== (hk = kk.alpha) && void 0 !== hk ? hk : 0
+        x: ZF * Math.cos(UF) - pF * Math.sin(UF),
+        y: ZF * Math.sin(UF) + pF * Math.cos(UF),
+        z: null !== (VF = FF.alpha) && void 0 !== VF ? VF : 0
       }
     };
-    var ik = Gk(12974);
-    class Ik {
-      constructor(kk, mk, Gk) {
-        this.hid = kk, this.sink = mk, this.onControllersChanged = Gk, this.controllers = new Map, this.running = !1, this.openedCount = 0, this.opening = new Set, this.disconnectedWhileOpening = new Set, this.switchPacketCounter = 0, this.onConnect = kk => {
-          this.openController(kk.device).catch((kk => {
-            console.warn("Could not open motion controller", kk)
+    var gF = yF(12946);
+    class fF {
+      constructor(FF, LF, yF) {
+        this.hid = FF, this.sink = LF, this.onControllersChanged = yF, this.controllers = new Map, this.running = !1, this.openedCount = 0, this.opening = new Set, this.disconnectedWhileOpening = new Set, this.switchPacketCounter = 0, this.onConnect = FF => {
+          this.openController(FF.device).catch((FF => {
+            console.warn("Could not open motion controller", FF)
           }))
-        }, this.onDisconnect = kk => {
-          this.opening.has(kk.device) && this.disconnectedWhileOpening.add(kk.device);
-          const mk = this.controllers.get(kk.device);
-          mk && (this.forget(mk), this.onControllersChanged())
+        }, this.onDisconnect = FF => {
+          this.opening.has(FF.device) && this.disconnectedWhileOpening.add(FF.device);
+          const LF = this.controllers.get(FF.device);
+          LF && (this.forget(LF), this.onControllersChanged())
         }
       }
       async start() {
         if (this.running) return;
         this.running = !0, this.hid.addEventListener("connect", this.onConnect), this.hid.addEventListener("disconnect", this.onDisconnect);
-        const kk = await this.hid.getDevices();
-        for (const mk of kk) await this.openController(mk).catch((kk => {
-          console.warn("Could not open motion controller", kk)
+        const FF = await this.hid.getDevices();
+        for (const LF of FF) await this.openController(LF).catch((FF => {
+          console.warn("Could not open motion controller", FF)
         }))
       }
       stop() {
         this.running = !1, this.hid.removeEventListener("connect", this.onConnect), this.hid.removeEventListener("disconnect", this.onDisconnect);
-        for (const kk of [...this.controllers.values()]) this.forget(kk);
+        for (const FF of [...this.controllers.values()]) this.forget(FF);
         this.onControllersChanged()
       }
       async request() {
-        const kk = await this.hid.requestDevice({
-          filters: ik.m
+        const FF = await this.hid.requestDevice({
+          filters: gF.l
         });
-        let mk = 0;
-        for (const Gk of kk) await this.openController(Gk).catch((kk => {
-          console.warn("Could not open motion controller", kk), mk++
+        let LF = 0;
+        for (const yF of FF) await this.openController(yF).catch((FF => {
+          console.warn("Could not open motion controller", FF), LF++
         }));
-        return mk
+        return LF
       }
       async hasGrantedController() {
-        return (await this.hid.getDevices()).some((kk => null !== (0, ik.g)(kk.vendorId, kk.productId)))
+        return (await this.hid.getDevices()).some((FF => null !== (0, gF.g)(FF.vendorId, FF.productId)))
       }
       getConnectedKinds() {
-        return [...this.controllers.values()].map((kk => kk.kind))
+        return [...this.controllers.values()].map((FF => FF.kind))
       }
-      forget(kk) {
-        kk.device.removeEventListener("inputreport", kk.onReport), this.controllers.get(kk.device) === kk && this.controllers.delete(kk.device)
+      forget(FF) {
+        FF.device.removeEventListener("inputreport", FF.onReport), this.controllers.get(FF.device) === FF && this.controllers.delete(FF.device)
       }
-      async openController(kk) {
-        const mk = (0, ik.g)(kk.vendorId, kk.productId);
-        if (!mk || !this.running || this.controllers.has(kk) || this.opening.has(kk)) return;
-        this.opening.add(kk);
-        let Gk = !1;
+      async openController(FF) {
+        const LF = (0, gF.g)(FF.vendorId, FF.productId);
+        if (!LF || !this.running || this.controllers.has(FF) || this.opening.has(FF)) return;
+        this.opening.add(FF);
+        let yF = !1;
         try {
-          kk.opened || await kk.open()
+          FF.opened || await FF.open()
         } finally {
-          this.opening.delete(kk), Gk = this.disconnectedWhileOpening.delete(kk)
+          this.opening.delete(FF), yF = this.disconnectedWhileOpening.delete(FF)
         }
-        if (Gk) return void kk.close().catch((kk => {
-          console.debug("Could not close an unplugged motion controller", kk)
+        if (yF) return void FF.close().catch((FF => {
+          console.debug("Could not close an unplugged motion controller", FF)
         }));
         if (!this.running) return;
-        const Qk = {
-          device: kk,
-          kind: mk,
+        const EF = {
+          device: FF,
+          kind: LF,
           lastClock: null,
           lastEventMs: null,
           lastReadingMs: -1 / 0,
           openedOrder: this.openedCount++,
-          onReport: kk => {
-            this.onReport(Qk, kk)
+          onReport: FF => {
+            this.onReport(EF, FF)
           }
         };
-        this.controllers.set(kk, Qk), kk.addEventListener("inputreport", Qk.onReport), this.onControllersChanged();
+        this.controllers.set(FF, EF), FF.addEventListener("inputreport", EF.onReport), this.onControllersChanged();
         try {
-          await this.enableMotion(Qk)
-        } catch (hk) {
-          console.warn(`Could not turn on motion for ${mk}`, hk), this.controllers.get(kk) === Qk && (this.forget(Qk), this.onControllersChanged())
+          await this.enableMotion(EF)
+        } catch (VF) {
+          console.warn(`Could not turn on motion for ${LF}`, VF), this.controllers.get(FF) === EF && (this.forget(EF), this.onControllersChanged())
         }
       }
-      async enableMotion(kk) {
+      async enableMotion(FF) {
         let {
-          device: mk,
-          kind: Gk
-        } = kk;
-        if ((0, ik.i)(Gk))
-          for (const Qk of ik.C[Gk]) await mk.receiveFeatureReport(Qk).catch((kk => {
-            console.debug(`Motion controller feature report ${Qk} unavailable`, kk)
+          device: LF,
+          kind: yF
+        } = FF;
+        if ((0, gF.k)(yF))
+          for (const EF of gF.v[yF]) await LF.receiveFeatureReport(EF).catch((FF => {
+            console.debug(`Motion controller feature report ${EF} unavailable`, FF)
           }));
         else
-          for (let Qk = 0; Qk < 2; Qk++)
+          for (let EF = 0; EF < 2; EF++)
             for (const {
-                subcommand: kk,
-                args: Gk
+                subcommand: FF,
+                args: yF
               }
-              of ik.D) await mk.sendReport(ik.E, (0, ik.e)(this.switchPacketCounter++, kk, Gk)), await new Promise((kk => {
-              setTimeout(kk, 60)
+              of gF.z) await LF.sendReport(gF.D, (0, gF.d)(this.switchPacketCounter++, FF, yF)), await new Promise((FF => {
+              setTimeout(FF, 60)
             }))
       }
-      onReport(kk, mk) {
-        const Gk = (0, ik.v)(kk.kind, mk.reportId, mk.data, kk.device.productId);
-        if (!Gk) return;
-        const Qk = null === kk.lastEventMs ? 0 : (mk.timeStamp - kk.lastEventMs) / 1e3;
-        kk.lastEventMs = mk.timeStamp;
-        let hk = Gk.dtSec;
-        if (null !== hk && Qk > 0 && (hk = Math.max(.001, Math.min(.017, Qk / Gk.readings.length))), null === hk && null !== Gk.sensorClock && (0, ik.i)(kk.kind)) {
-          const mk = (0, ik.z)(kk.kind, kk.lastClock, Gk.sensorClock);
-          kk.lastClock = Gk.sensorClock, hk = 0 === mk ? null : mk
+      onReport(FF, LF) {
+        const yF = (0, gF.p)(FF.kind, LF.reportId, LF.data, FF.device.productId);
+        if (!yF) return;
+        const EF = null === FF.lastEventMs ? 0 : (LF.timeStamp - FF.lastEventMs) / 1e3;
+        FF.lastEventMs = LF.timeStamp;
+        let VF = yF.dtSec;
+        if (null !== VF && EF > 0 && (VF = Math.max(.001, Math.min(.017, EF / yF.readings.length))), null === VF && null !== yF.sensorClock && (0, gF.k)(FF.kind)) {
+          const LF = (0, gF.t)(FF.kind, FF.lastClock, yF.sensorClock);
+          FF.lastClock = yF.sensorClock, VF = 0 === LF ? null : LF
         }
-        if (kk.lastReadingMs = mk.timeStamp, this.isPreferred(kk, mk.timeStamp))
-          for (const xk of Gk.readings) {
-            var ck;
-            this.sink(xk, null !== (ck = hk) && void 0 !== ck ? ck : Qk, `hid${kk.openedOrder}`)
+        if (FF.lastReadingMs = LF.timeStamp, this.isPreferred(FF, LF.timeStamp))
+          for (const ZF of yF.readings) {
+            var UF;
+            this.sink(ZF, null !== (UF = VF) && void 0 !== UF ? UF : EF, `hid${FF.openedOrder}`)
           }
       }
-      isPreferred(kk, mk) {
-        const Gk = kk => 1e6 * ik.s[kk.kind] + kk.openedOrder;
-        for (const Qk of this.controllers.values())
-          if (Qk !== kk && mk - Qk.lastReadingMs < 500 && Gk(Qk) < Gk(kk)) return !1;
+      isPreferred(FF, LF) {
+        const yF = FF => 1e6 * gF.n[FF.kind] + FF.openedOrder;
+        for (const EF of this.controllers.values())
+          if (EF !== FF && LF - EF.lastReadingMs < 500 && yF(EF) < yF(FF)) return !1;
         return !0
       }
     }
-    var Tk = Gk(110);
-    const vk = () => DeviceMotionEvent,
-      Sk = () => "undefined" !== typeof window && "undefined" !== typeof DeviceMotionEvent && window.isSecureContext && (0, Tk.isMobile)(),
-      uk = () => {
-        var kk;
-        const mk = null === (kk = window.screen.orientation) || void 0 === kk ? void 0 : kk.angle;
-        return "number" === typeof mk ? mk : "number" === typeof window.orientation ? window.orientation : 0
+    var tF = yF(104);
+    const XF = () => DeviceMotionEvent,
+      kF = () => "undefined" !== typeof window && "undefined" !== typeof DeviceMotionEvent && window.isSecureContext && (0, tF.isMobile)(),
+      PF = () => {
+        var FF;
+        const LF = null === (FF = window.screen.orientation) || void 0 === FF ? void 0 : FF.angle;
+        return "number" === typeof LF ? LF : "number" === typeof window.orientation ? window.orientation : 0
       };
-    class Dk {
-      constructor(kk, mk) {
-        this.sink = kk, this.onStateChanged = mk, this.state = "off", this.lastEventMs = null, this.noSensorTimer = null, this.wanted = !1, this.permissionRequest = null, this.granted = !1, this.onGesture = () => {
-          this.requestPermission().catch((kk => {
-            console.warn("Could not enable the motion sensor", kk)
+    class nF {
+      constructor(FF, LF) {
+        this.sink = FF, this.onStateChanged = LF, this.state = "off", this.lastEventMs = null, this.noSensorTimer = null, this.wanted = !1, this.permissionRequest = null, this.granted = !1, this.onGesture = () => {
+          this.requestPermission().catch((FF => {
+            console.warn("Could not enable the motion sensor", FF)
           }))
-        }, this.onMotion = kk => {
-          const mk = kk.rotationRate;
-          if (!mk || null === mk.alpha && null === mk.beta && null === mk.gamma) return;
-          const Gk = null === this.lastEventMs ? 0 : (kk.timeStamp - this.lastEventMs) / 1e3;
-          this.lastEventMs = kk.timeStamp, this.clearNoSensorTimer(), this.setState("on"), this.sink({
-            gyro: Lk(mk, uk()),
+        }, this.onMotion = FF => {
+          const LF = FF.rotationRate;
+          if (!LF || null === LF.alpha && null === LF.beta && null === LF.gamma) return;
+          const yF = null === this.lastEventMs ? 0 : (FF.timeStamp - this.lastEventMs) / 1e3;
+          this.lastEventMs = FF.timeStamp, this.clearNoSensorTimer(), this.setState("on"), this.sink({
+            gyro: qF(LF, PF()),
             accel: null
-          }, Gk, "phone")
+          }, yF, "phone")
         }
       }
       getState() {
         return this.state
       }
       start() {
-        if (this.wanted = !0, "off" === this.state) return "function" !== typeof vk().requestPermission || this.granted ? void this.listen() : (this.setState("needsPermission"), void this.armGestureRequest())
+        if (this.wanted = !0, "off" === this.state) return "function" !== typeof XF().requestPermission || this.granted ? void this.listen() : (this.setState("needsPermission"), void this.armGestureRequest())
       }
       requestPermission() {
         return this.permissionRequest || (this.permissionRequest = this.askPermission().finally((() => {
@@ -7316,17 +7220,17 @@ export const modules = {
         }))), this.permissionRequest
       }
       async askPermission() {
-        const kk = vk().requestPermission;
+        const FF = XF().requestPermission;
         if (!this.wanted) return;
-        if ("function" !== typeof kk) return void this.listen();
-        let mk;
+        if ("function" !== typeof FF) return void this.listen();
+        let LF;
         this.disarmGestureRequest();
         try {
-          mk = await kk.call(DeviceMotionEvent)
-        } catch (Gk) {
-          throw this.wanted && "needsPermission" === this.state && this.armGestureRequest(), Gk
+          LF = await FF.call(DeviceMotionEvent)
+        } catch (yF) {
+          throw this.wanted && "needsPermission" === this.state && this.armGestureRequest(), yF
         }
-        this.wanted && ("granted" === mk ? (this.granted = !0, this.listen()) : this.setState("denied"))
+        this.wanted && ("granted" === LF ? (this.granted = !0, this.listen()) : this.setState("denied"))
       }
       stop() {
         this.wanted = !1, this.disarmGestureRequest(), window.removeEventListener("devicemotion", this.onMotion), this.clearNoSensorTimer(), this.lastEventMs = null, this.setState("off")
@@ -7345,64 +7249,64 @@ export const modules = {
       clearNoSensorTimer() {
         null !== this.noSensorTimer && (clearTimeout(this.noSensorTimer), this.noSensorTimer = null)
       }
-      setState(kk) {
-        this.state !== kk && (this.state = kk, this.onStateChanged())
+      setState(FF) {
+        this.state !== FF && (this.state = FF, this.onStateChanged())
       }
     }
-    const ak = "controllerGyroStatusChanged",
-      wk = {
-        mY: 0,
-        ZY: 0
+    const IF = "controllerGyroStatusChanged",
+      DF = {
+        rK: 0,
+        GK: 0
       },
-      Ek = kk => {
-        var mk, Gk;
-        return "undefined" === typeof document || (null === (mk = null === (Gk = document.featurePolicy) || void 0 === Gk ? void 0 : Gk.allowsFeature(kk)) || void 0 === mk || mk)
+      WF = FF => {
+        var LF, yF;
+        return "undefined" === typeof document || (null === (LF = null === (yF = document.featurePolicy) || void 0 === yF ? void 0 : yF.allowsFeature(FF)) || void 0 === LF || LF)
       };
-    class Yk {
+    class KF {
       constructor() {
-        this.processor = new Pk, this.hid = void 0, this.hidBlocked = void 0, this.phone = void 0, this.phoneBlocked = void 0, this.source = null, this.pendingYawDeg = 0, this.pendingPitchDeg = 0, this.lastDrainMs = -1 / 0, this.lastHidReadingMs = -1 / 0, this.running = !1, this.phoneRunning = !1, this.syncWithSettings = kk => {
-          const mk = kk.gyroAiming && Hk.e.hasConnectedPad();
-          var Gk, Qk;
-          mk !== this.phoneRunning && (this.phoneRunning = mk, mk ? null === (Gk = this.phone) || void 0 === Gk || Gk.start() : null === (Qk = this.phone) || void 0 === Qk || Qk.stop());
-          if (kk.gyroAiming !== this.running) {
-            var hk, ck;
-            if (this.running = kk.gyroAiming, this.running) null === (hk = this.hid) || void 0 === hk || hk.start().catch((kk => {
-              console.warn("Could not open motion controllers", kk)
+        this.processor = new RF, this.hid = void 0, this.hidBlocked = void 0, this.phone = void 0, this.phoneBlocked = void 0, this.source = null, this.pendingYawDeg = 0, this.pendingPitchDeg = 0, this.lastDrainMs = -1 / 0, this.lastHidReadingMs = -1 / 0, this.running = !1, this.phoneRunning = !1, this.syncWithSettings = FF => {
+          const LF = FF.gyroAiming && pF.e.hasConnectedPad();
+          var yF, EF;
+          LF !== this.phoneRunning && (this.phoneRunning = LF, LF ? null === (yF = this.phone) || void 0 === yF || yF.start() : null === (EF = this.phone) || void 0 === EF || EF.stop());
+          if (FF.gyroAiming !== this.running) {
+            var VF, UF;
+            if (this.running = FF.gyroAiming, this.running) null === (VF = this.hid) || void 0 === VF || VF.start().catch((FF => {
+              console.warn("Could not open motion controllers", FF)
             }));
-            else null === (ck = this.hid) || void 0 === ck || ck.stop(), this.processor.reset(), this.source = null, this.discardPending();
+            else null === (UF = this.hid) || void 0 === UF || UF.stop(), this.processor.reset(), this.source = null, this.discardPending();
             this.publishStatus()
           }
         }, this.publishStatus = () => {
-          hk.l.Ij(ak, this.getStatus())
+          VF.j.Hr(IF, this.getStatus())
         };
-        const kk = (() => {
-            var kk;
-            return "undefined" !== typeof navigator && window.isSecureContext && null !== (kk = navigator.hid) && void 0 !== kk ? kk : null
+        const FF = (() => {
+            var FF;
+            return "undefined" !== typeof navigator && window.isSecureContext && null !== (FF = navigator.hid) && void 0 !== FF ? FF : null
           })(),
-          mk = Ek("hid");
-        this.hidBlocked = null !== kk && !mk, this.hid = kk && mk ? new Ik(kk, ((kk, mk, Gk) => {
-          this.lastHidReadingMs = performance.now(), this.feed(kk, mk, "player", Gk)
+          LF = WF("hid");
+        this.hidBlocked = null !== FF && !LF, this.hid = FF && LF ? new fF(FF, ((FF, LF, yF) => {
+          this.lastHidReadingMs = performance.now(), this.feed(FF, LF, "player", yF)
         }), this.publishStatus) : null;
-        const Gk = Ek("accelerometer") && Ek("gyroscope");
-        this.phoneBlocked = Sk() && !Gk, this.phone = Sk() && Gk ? new Dk(((kk, mk, Gk) => {
-          performance.now() - this.lastHidReadingMs >= 500 && this.feed(kk, mk, "local", Gk)
-        }), this.publishStatus) : null, hk.l.subscribe(dk.e, this.syncWithSettings), Hk.e.onConnectedPadsChanged((() => {
-          this.syncWithSettings((0, dk.i)()), this.publishStatus()
-        })), this.syncWithSettings((0, dk.i)())
+        const yF = WF("accelerometer") && WF("gyroscope");
+        this.phoneBlocked = kF() && !yF, this.phone = kF() && yF ? new nF(((FF, LF, yF) => {
+          performance.now() - this.lastHidReadingMs >= 500 && this.feed(FF, LF, "local", yF)
+        }), this.publishStatus) : null, VF.j.subscribe(HF.f, this.syncWithSettings), pF.e.onConnectedPadsChanged((() => {
+          this.syncWithSettings((0, HF.h)()), this.publishStatus()
+        })), this.syncWithSettings((0, HF.h)())
       }
       isSupported() {
         return null !== this.hid || null !== this.phone
       }
       getStatus() {
-        var kk, mk, Gk, Qk;
+        var FF, LF, yF, EF;
         return {
           hidSupported: null !== this.hid,
           hidBlocked: this.hidBlocked,
           phoneSupported: null !== this.phone,
           phoneBlocked: this.phoneBlocked,
-          controllers: null !== (kk = null === (mk = this.hid) || void 0 === mk ? void 0 : mk.getConnectedKinds()) && void 0 !== kk ? kk : [],
-          phoneMotion: null !== (Gk = null === (Qk = this.phone) || void 0 === Qk ? void 0 : Qk.getState()) && void 0 !== Gk ? Gk : "off",
-          padConnected: Hk.e.hasConnectedPad()
+          controllers: null !== (FF = null === (LF = this.hid) || void 0 === LF ? void 0 : LF.getConnectedKinds()) && void 0 !== FF ? FF : [],
+          phoneMotion: null !== (yF = null === (EF = this.phone) || void 0 === EF ? void 0 : EF.getState()) && void 0 !== yF ? yF : "off",
+          padConnected: pF.e.hasConnectedPad()
         }
       }
       async connectController() {
@@ -7412,505 +7316,505 @@ export const modules = {
         this.hid && !await this.hid.hasGrantedController() && await this.hid.request()
       }
       async allowPhoneMotion() {
-        var kk;
-        await (null === (kk = this.phone) || void 0 === kk ? void 0 : kk.requestPermission())
+        var FF;
+        await (null === (FF = this.phone) || void 0 === FF ? void 0 : FF.requestPermission())
       }
       drainLookDelta() {
-        const kk = performance.now();
-        kk - this.lastDrainMs > 500 && this.discardPending(), this.lastDrainMs = kk;
-        const mk = {
+        const FF = performance.now();
+        FF - this.lastDrainMs > 500 && this.discardPending(), this.lastDrainMs = FF;
+        const LF = {
           yawDeg: this.pendingYawDeg,
           pitchDeg: this.pendingPitchDeg
         };
         this.pendingYawDeg = 0, this.pendingPitchDeg = 0;
-        const Gk = (0, dk.i)();
-        return Gk.gyroAiming && (kk => {
+        const yF = (0, HF.h)();
+        return yF.gyroAiming && (FF => {
           let {
-            activation: mk,
-            isHeld: Gk,
-            useButton: Qk,
-            gyroButton: hk
-          } = kk;
-          return "always" === mk || Gk("aiming" === mk ? Qk : hk)
+            activation: LF,
+            isHeld: yF,
+            useButton: EF,
+            gyroButton: VF
+          } = FF;
+          return "always" === LF || yF("aiming" === LF ? EF : VF)
         })({
-          activation: Gk.gyroActivation,
-          isHeld: kk => Jk.d.isButtonHeld(kk),
-          useButton: (0, xk.h)("use"),
-          gyroButton: Gk.gyroButton
-        }) ? ((kk, mk) => ({
-          mY: -kk.yawDeg * mk * jk,
-          ZY: -kk.pitchDeg * mk * jk
-        }))(mk, Gk.gyroSensitivity) : wk
+          activation: yF.gyroActivation,
+          isHeld: FF => uF.d.isButtonHeld(FF),
+          useButton: (0, ZF.e)("use"),
+          gyroButton: yF.gyroButton
+        }) ? ((FF, LF) => ({
+          rK: -FF.yawDeg * LF * rF,
+          GK: -FF.pitchDeg * LF * rF
+        }))(LF, yF.gyroSensitivity) : DF
       }
       discardPending() {
         this.pendingYawDeg = 0, this.pendingPitchDeg = 0
       }
-      injectMotion(kk, mk) {
-        this.feed(kk, mk, "local", "injected")
+      injectMotion(FF, LF) {
+        this.feed(FF, LF, "local", "injected")
       }
       getCalibration() {
         return this.processor.getCalibration()
       }
-      feed(kk, mk, Gk, Qk) {
-        this.source !== Qk && (this.processor.reset(), this.source = Qk);
-        const hk = this.processor.process(kk, mk, Gk);
-        this.pendingYawDeg += hk.yawDeg, this.pendingPitchDeg += hk.pitchDeg
+      feed(FF, LF, yF, EF) {
+        this.source !== EF && (this.processor.reset(), this.source = EF);
+        const VF = this.processor.process(FF, LF, yF);
+        this.pendingYawDeg += VF.yawDeg, this.pendingPitchDeg += VF.pitchDeg
       }
     }
-    let Ok = null;
-    const Kk = () => (Ok || (Ok = new Yk), Ok),
-      bk = () => {
-        const [kk, mk] = (0, Qk.useState)((() => Kk().getStatus()));
-        return (0, ck.h)(ak, mk), (0, Qk.useEffect)((() => {
-          mk(Kk().getStatus())
-        }), []), kk
+    let cF = null;
+    const mF = () => (cF || (cF = new KF), cF),
+      hF = () => {
+        const [FF, LF] = (0, EF.useState)((() => mF().getStatus()));
+        return (0, UF.f)(IF, LF), (0, EF.useEffect)((() => {
+          LF(mF().getStatus())
+        }), []), FF
       }
   },
-  12974: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      C: () => Pk,
-      D: () => Rk,
-      E: () => pk,
-      e: () => Ck,
-      g: () => Jk,
-      i: () => Qk,
-      m: () => Hk,
-      o: () => dk,
-      s: () => Zk,
-      v: () => lk,
-      z: () => Uk
+  12946: (FF, LF, yF) => {
+    yF.d(LF, {
+      D: () => QF,
+      d: () => wF,
+      g: () => uF,
+      k: () => EF,
+      l: () => pF,
+      m: () => HF,
+      n: () => NF,
+      p: () => vF,
+      t: () => eF,
+      v: () => RF,
+      z: () => aF
     });
-    const Qk = kk => "dualShock4" === kk || "dualSense" === kk,
-      hk = 1356,
-      ck = 1406,
-      xk = [{
-        vendorId: hk,
+    const EF = FF => "dualShock4" === FF || "dualSense" === FF,
+      VF = 1356,
+      UF = 1406,
+      ZF = [{
+        vendorId: VF,
         productId: 1476,
         kind: "dualShock4"
       }, {
-        vendorId: hk,
+        vendorId: VF,
         productId: 2508,
         kind: "dualShock4"
       }, {
-        vendorId: hk,
+        vendorId: VF,
         productId: 2976,
         kind: "dualShock4"
       }, {
-        vendorId: hk,
+        vendorId: VF,
         productId: 3302,
         kind: "dualSense"
       }, {
-        vendorId: hk,
+        vendorId: VF,
         productId: 3570,
         kind: "dualSense"
       }, {
-        vendorId: ck,
+        vendorId: UF,
         productId: 8201,
         kind: "switchPro"
       }, {
-        vendorId: ck,
+        vendorId: UF,
         productId: 8198,
         kind: "joyConLeft"
       }, {
-        vendorId: ck,
+        vendorId: UF,
         productId: 8199,
         kind: "joyConRight"
       }],
-      Hk = xk.map((kk => {
+      pF = ZF.map((FF => {
         let {
-          vendorId: mk,
-          productId: Gk
-        } = kk;
+          vendorId: LF,
+          productId: yF
+        } = FF;
         return {
-          vendorId: mk,
-          productId: Gk
+          vendorId: LF,
+          productId: yF
         }
       })),
-      Jk = (kk, mk) => {
-        var Gk, Qk;
-        return null !== (Gk = null === (Qk = xk.find((Gk => Gk.vendorId === kk && Gk.productId === mk))) || void 0 === Qk ? void 0 : Qk.kind) && void 0 !== Gk ? Gk : null
+      uF = (FF, LF) => {
+        var yF, EF;
+        return null !== (yF = null === (EF = ZF.find((yF => yF.vendorId === FF && yF.productId === LF))) || void 0 === EF ? void 0 : EF.kind) && void 0 !== yF ? yF : null
       },
-      dk = {
+      HF = {
         dualShock4: "DualShock 4",
         dualSense: "DualSense",
         switchPro: "Switch Pro Controller",
         joyConLeft: "Joy-Con (L)",
         joyConRight: "Joy-Con (R)"
       },
-      Zk = {
+      NF = {
         dualSense: 0,
         dualShock4: 0,
         switchPro: 0,
         joyConRight: 1,
         joyConLeft: 2
       },
-      jk = 2e3 / 32767,
-      Mk = 1 / 8192,
-      nk = 936 / 13371,
-      ek = (kk, mk, Gk) => ({
-        x: kk.getInt16(mk, !0) * Gk,
-        y: kk.getInt16(mk + 2, !0) * Gk,
-        z: kk.getInt16(mk + 4, !0) * Gk
+      rF = 2e3 / 32767,
+      AF = 1 / 8192,
+      CF = 936 / 13371,
+      JF = (FF, LF, yF) => ({
+        x: FF.getInt16(LF, !0) * yF,
+        y: FF.getInt16(LF + 2, !0) * yF,
+        z: FF.getInt16(LF + 4, !0) * yF
       }),
-      Xk = kk => 0 === kk.x && 0 === kk.y && 0 === kk.z,
-      Uk = (kk, mk, Gk) => null === mk ? null : "dualShock4" === kk ? 16 * (Gk - mk & 65535) / 3 / 1e6 : (Gk - mk >>> 0) / 3 / 1e6,
-      gk = (kk, mk) => "joyConRight" === mk ? {
-        x: kk.y,
-        y: -kk.z,
-        z: -kk.x
+      GF = FF => 0 === FF.x && 0 === FF.y && 0 === FF.z,
+      eF = (FF, LF, yF) => null === LF ? null : "dualShock4" === FF ? 16 * (yF - LF & 65535) / 3 / 1e6 : (yF - LF >>> 0) / 3 / 1e6,
+      bF = (FF, LF) => "joyConRight" === LF ? {
+        x: FF.y,
+        y: -FF.z,
+        z: -FF.x
       } : {
-        x: -kk.y,
-        y: kk.z,
-        z: -kk.x
+        x: -FF.y,
+        y: FF.z,
+        z: -FF.x
       },
-      lk = (kk, mk, Gk, hk) => Qk(kk) ? ((kk, mk, Gk, Qk) => {
-        const hk = ((kk, mk, Gk) => "dualShock4" === kk ? 1 === mk && Gk >= 63 ? 0 : 17 === mk && Gk >= 65 ? 2 : null : 1 === mk && Gk >= 62 ? 0 : 49 === mk && Gk >= 63 ? 1 : null)(kk, mk, Gk.byteLength);
-        if (null === hk) return null;
-        if (2976 === Qk && 1 === mk && 0 !== (4 & Gk.getUint8(30))) return null;
-        const ck = hk + ("dualShock4" === kk ? 12 : 15),
-          xk = ek(Gk, ck, jk),
-          Hk = ek(Gk, ck + 6, Mk);
-        return Xk(xk) && Xk(Hk) ? null : {
+      vF = (FF, LF, yF, VF) => EF(FF) ? ((FF, LF, yF, EF) => {
+        const VF = ((FF, LF, yF) => "dualShock4" === FF ? 1 === LF && yF >= 63 ? 0 : 17 === LF && yF >= 65 ? 2 : null : 1 === LF && yF >= 62 ? 0 : 49 === LF && yF >= 63 ? 1 : null)(FF, LF, yF.byteLength);
+        if (null === VF) return null;
+        if (2976 === EF && 1 === LF && 0 !== (4 & yF.getUint8(30))) return null;
+        const UF = VF + ("dualShock4" === FF ? 12 : 15),
+          ZF = JF(yF, UF, rF),
+          pF = JF(yF, UF + 6, AF);
+        return GF(ZF) && GF(pF) ? null : {
           readings: [{
-            gyro: xk,
-            accel: Hk
+            gyro: ZF,
+            accel: pF
           }],
           dtSec: null,
-          sensorClock: "dualShock4" === kk ? Gk.getUint16(hk + 9, !0) : Gk.getUint32(hk + 27, !0)
+          sensorClock: "dualShock4" === FF ? yF.getUint16(VF + 9, !0) : yF.getUint32(VF + 27, !0)
         }
-      })(kk, mk, Gk, hk) : ((kk, mk, Gk) => {
-        if (48 !== mk && 49 !== mk || Gk.byteLength < 48) return null;
-        const Qk = [];
-        for (let hk = 0; hk < 3; hk++) {
-          const mk = ek(Gk, 12 + 12 * hk, 244e-6),
-            ck = ek(Gk, 18 + 12 * hk, nk);
-          if (Xk(ck) && Xk(mk)) return null;
-          Qk.push({
-            gyro: gk(ck, kk),
-            accel: gk(mk, kk)
+      })(FF, LF, yF, VF) : ((FF, LF, yF) => {
+        if (48 !== LF && 49 !== LF || yF.byteLength < 48) return null;
+        const EF = [];
+        for (let VF = 0; VF < 3; VF++) {
+          const LF = JF(yF, 12 + 12 * VF, 244e-6),
+            UF = JF(yF, 18 + 12 * VF, CF);
+          if (GF(UF) && GF(LF)) return null;
+          EF.push({
+            gyro: bF(UF, FF),
+            accel: bF(LF, FF)
           })
         }
         return {
-          readings: Qk,
+          readings: EF,
           dtSec: .005,
           sensorClock: null
         }
-      })(kk, mk, Gk),
-      pk = 1,
-      qk = [0, 1, 64, 64, 0, 1, 64, 64],
-      Ck = (kk, mk, Gk) => new Uint8Array([15 & kk, ...qk, mk, ...Gk]),
-      Rk = [{
+      })(FF, LF, yF),
+      QF = 1,
+      MF = [0, 1, 64, 64, 0, 1, 64, 64],
+      wF = (FF, LF, yF) => new Uint8Array([15 & FF, ...MF, LF, ...yF]),
+      aF = [{
         subcommand: 64,
         args: [1]
       }, {
         subcommand: 3,
         args: [48]
       }],
-      Pk = {
+      RF = {
         dualShock4: [2, 5],
         dualSense: [5]
       }
   },
-  12254: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Yk,
-      g: () => Wk,
-      k: () => Rk,
-      l: () => nk.j,
-      m: () => bk,
-      q: () => Kk,
-      t: () => Pk,
-      v: () => tk,
-      x: () => nk.n,
-      z: () => nk.s,
-      C: () => Vk,
-      E: () => nk.A,
-      H: () => Dk
+  12265: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => KF,
+      d: () => sF,
+      g: () => aF,
+      j: () => CF.m,
+      n: () => hF,
+      q: () => mF,
+      t: () => RF,
+      w: () => zF,
+      z: () => CF.x,
+      A: () => CF.D,
+      B: () => SF,
+      E: () => CF.F,
+      G: () => nF
     });
-    var Qk = Gk(68),
-      hk = Gk(19),
-      ck = Gk(27),
-      xk = Gk(1905),
-      Hk = Gk(1542),
-      Jk = Gk(12231),
-      dk = Gk(12256),
-      Zk = Gk(12195),
-      jk = Gk(12186),
-      Mk = Gk(12258),
-      nk = Gk(1830),
-      ek = Gk(12190),
-      Xk = Gk(12696),
-      Uk = Gk(6777),
-      gk = Gk(780);
-    class lk {
-      constructor(kk) {
-        this.deps = kk, this.pads = new Map
+    var EF = yF(70),
+      VF = yF(15),
+      UF = yF(22),
+      ZF = yF(1920),
+      pF = yF(1591),
+      uF = yF(12233),
+      HF = yF(12267),
+      NF = yF(12199),
+      rF = yF(12192),
+      AF = yF(12272),
+      CF = yF(1842),
+      JF = yF(12195),
+      GF = yF(12687),
+      eF = yF(6768),
+      bF = yF(736);
+    class vF {
+      constructor(FF) {
+        this.deps = FF, this.pads = new Map
       }
-      observe(kk, mk, Gk) {
+      observe(FF, LF, yF) {
         if (!this.deps.touchOnly) return;
-        const Qk = this.pads.get(mk.id);
-        "proven" !== Qk && Gk ? (this.pads.set(mk.id, "proven"), void 0 !== Qk && this.deps.onReleased(mk, kk, kk.timestampMs - Qk)) : void 0 === Qk && (this.pads.set(mk.id, kk.timestampMs), this.deps.onHeld(mk, kk)), this.deps.setMayHide("proven" === this.pads.get(mk.id))
+        const EF = this.pads.get(LF.id);
+        "proven" !== EF && yF ? (this.pads.set(LF.id, "proven"), void 0 !== EF && this.deps.onReleased(LF, FF, FF.timestampMs - EF)) : void 0 === EF && (this.pads.set(LF.id, FF.timestampMs), this.deps.onHeld(LF, FF)), this.deps.setMayHide("proven" === this.pads.get(LF.id))
       }
     }
-    const pk = kk => kk.values.flatMap(((kk, mk) => kk >= ek.N ? [String(mk)] : [])).join(",") || "none",
-      qk = (kk, mk, Qk, hk, ck) => {
-        const xk = (0, nk.d)(),
-          Hk = document.visibilityState,
-          Jk = document.hasFocus(),
-          dk = "held" === kk ? "touch HUD pad held" : "touch HUD pad released";
-        Promise.all([Promise.resolve().then((() => Gk(5800))), Promise.resolve().then((() => Gk(1561))), Promise.resolve().then((() => Gk(822)))]).then((Gk => {
+    const QF = FF => FF.values.flatMap(((FF, LF) => FF >= JF.N ? [String(LF)] : [])).join(",") || "none",
+      MF = (FF, LF, EF, VF, UF) => {
+        const ZF = (0, CF.f)(),
+          pF = document.visibilityState,
+          uF = document.hasFocus(),
+          HF = "held" === FF ? "touch HUD pad held" : "touch HUD pad released";
+        Promise.all([Promise.resolve().then((() => yF(5763))), Promise.resolve().then((() => yF(1616))), Promise.resolve().then((() => yF(784)))]).then((yF => {
           let [{
-            logControllerHudHoldToGtag: Zk
+            logControllerHudHoldToGtag: NF
           }, {
-            logClientLineFromEveryPage: jk
+            logClientLineFromEveryPage: rF
           }, {
-            siteUsed: Mk
-          }] = Gk;
-          Zk(kk, mk.family, null === ck ? void 0 : Math.round(ck / 1e3)), jk(dk, Ck(mk, Qk, hk, ck, xk, Hk, Jk, Mk))
+            siteUsed: AF
+          }] = yF;
+          NF(FF, LF.family, null === UF ? void 0 : Math.round(UF / 1e3)), rF(HF, wF(LF, EF, VF, UF, ZF, pF, uF, AF))
         }), (() => {}))
       },
-      Ck = (kk, mk, Gk, Qk, hk, ck, xk, Hk) => {
-        var Jk;
-        const dk = {
-          pad_id: kk.id.slice(0, 120),
-          pad_family: kk.family,
-          pad_mapping: null !== (Jk = null === Gk || void 0 === Gk ? void 0 : Gk.mapping) && void 0 !== Jk ? Jk : "unread",
-          pad_axes: Gk ? String(Gk.axes.length) : "unread",
-          pad_buttons: Gk ? String(Gk.buttons.length) : "unread",
-          pressed: pk(mk),
-          ms_since_touch: null === hk ? "none" : String(Math.round(mk.timestampMs - hk)),
-          visibility: ck,
-          focused: String(xk),
-          site: Hk
+      wF = (FF, LF, yF, EF, VF, UF, ZF, pF) => {
+        var uF;
+        const HF = {
+          pad_id: FF.id.slice(0, 120),
+          pad_family: FF.family,
+          pad_mapping: null !== (uF = null === yF || void 0 === yF ? void 0 : yF.mapping) && void 0 !== uF ? uF : "unread",
+          pad_axes: yF ? String(yF.axes.length) : "unread",
+          pad_buttons: yF ? String(yF.buttons.length) : "unread",
+          pressed: QF(LF),
+          ms_since_touch: null === VF ? "none" : String(Math.round(LF.timestampMs - VF)),
+          visibility: UF,
+          focused: String(ZF),
+          site: pF
         };
-        return null !== Qk && (dk.held_ms = String(Math.round(Qk))), dk
+        return null !== EF && (HF.held_ms = String(Math.round(EF))), HF
       };
-    const Rk = kk => !kk.repeat && !(0, Xk.b)(kk.key),
-      Pk = "PadHidesCursor";
-    let Lk = !1;
-    const ik = kk => {
-        kk !== Lk && (Lk = kk, document.documentElement.classList.toggle(Pk, kk))
+    const aF = FF => !FF.repeat && !(0, GF.b)(FF.key),
+      RF = "PadHidesCursor";
+    let qF = !1;
+    const gF = FF => {
+        FF !== qF && (qF = FF, document.documentElement.classList.toggle(RF, FF))
       },
-      Ik = new class {
+      fF = new class {
         constructor() {
           this.buttonsDown = [], this.stickAnchors = [null, null], this.lastActivityMs = -1 / 0, this.onlyMovedOn = !1
         }
-        observe(kk) {
-          let mk = !1,
-            Gk = !1;
-          kk.values.forEach(((kk, Qk) => {
-            const hk = kk >= (this.buttonsDown[Qk] ? ek.Q : ek.N);
-            hk && !this.buttonsDown[Qk] && (mk = !0, Gk = !0), this.buttonsDown[Qk] = hk
+        observe(FF) {
+          let LF = !1,
+            yF = !1;
+          FF.values.forEach(((FF, EF) => {
+            const VF = FF >= (this.buttonsDown[EF] ? JF.Q : JF.N);
+            VF && !this.buttonsDown[EF] && (LF = !0, yF = !0), this.buttonsDown[EF] = VF
           }));
-          return [kk.leftStick, kk.rightStick].forEach(((kk, Qk) => {
-            const hk = this.stickAnchors[Qk];
-            Math.hypot(kk.x, kk.y) < (hk ? ek.Q : .3) ? this.stickAnchors[Qk] = null : (!hk || Math.hypot(kk.x - hk.x, kk.y - hk.y) >= .3) && (this.stickAnchors[Qk] = {
-              x: kk.x,
-              y: kk.y
-            }, mk = !0, Gk ||= !hk)
-          })), mk && (this.lastActivityMs = kk.timestampMs), this.onlyMovedOn = mk && !Gk, mk
+          return [FF.leftStick, FF.rightStick].forEach(((FF, EF) => {
+            const VF = this.stickAnchors[EF];
+            Math.hypot(FF.x, FF.y) < (VF ? JF.Q : .3) ? this.stickAnchors[EF] = null : (!VF || Math.hypot(FF.x - VF.x, FF.y - VF.y) >= .3) && (this.stickAnchors[EF] = {
+              x: FF.x,
+              y: FF.y
+            }, LF = !0, yF ||= !VF)
+          })), LF && (this.lastActivityMs = FF.timestampMs), this.onlyMovedOn = LF && !yF, LF
         }
         wasOnlyMoveOn() {
           return this.onlyMovedOn
         }
-        isHolding(kk) {
-          return !(kk - this.lastActivityMs >= 1e3) && (this.buttonsDown.some((kk => kk)) || this.stickAnchors.some((kk => null !== kk)))
+        isHolding(FF) {
+          return !(FF - this.lastActivityMs >= 1e3) && (this.buttonsDown.some((FF => FF)) || this.stickAnchors.some((FF => null !== FF)))
         }
         isStickOffRest() {
-          return this.stickAnchors.some((kk => null !== kk))
+          return this.stickAnchors.some((FF => null !== FF))
         }
         reset() {
           this.buttonsDown = [], this.stickAnchors = [null, null], this.lastActivityMs = -1 / 0, this.onlyMovedOn = !1
         }
       },
-      Tk = (vk = () => jk.e.getActiveGamepad(), new lk({
-        touchOnly: "touchOnly" === (0, gk.b)(),
-        setMayHide: nk.p,
-        onHeld: (kk, mk) => {
-          qk("held", kk, mk, vk(), null)
+      tF = (XF = () => rF.e.getActiveGamepad(), new vF({
+        touchOnly: "touchOnly" === (0, bF.c)(),
+        setMayHide: CF.B,
+        onHeld: (FF, LF) => {
+          MF("held", FF, LF, XF(), null)
         },
-        onReleased: (kk, mk, Gk) => {
-          qk("released", kk, mk, vk(), Gk)
+        onReleased: (FF, LF, yF) => {
+          MF("released", FF, LF, XF(), yF)
         }
       }));
-    var vk;
-    let Sk = null,
-      uk = !1;
-    const Dk = () => uk;
-    let ak = null,
-      wk = !1,
-      Ek = null;
-    const Yk = () => Ek;
-    let Ok = !1;
-    const Kk = (kk, mk) => {
-        if (!Ik.observe(kk)) return !1;
-        if (Tk.observe(kk, mk, Ik.isStickOffRest()), Ok && Ik.wasOnlyMoveOn() && !(0, nk.j)()) return !1;
-        Ok = !1, uk = !1;
-        const Gk = !(0, nk.j)();
-        return Gk && (Sk = kk, Ek = !Lk && wk && ak ? {
-          ...ak
-        } : null), wk = !1, (0, nk.n)("gamepad"), ik(!0), (0, Mk.l)((0, Jk.m)()), Gk
+    var XF;
+    let kF = null,
+      PF = !1;
+    const nF = () => PF;
+    let IF = null,
+      DF = !1,
+      WF = null;
+    const KF = () => WF;
+    let cF = !1;
+    const mF = (FF, LF) => {
+        if (!fF.observe(FF)) return !1;
+        if (tF.observe(FF, LF, fF.isStickOffRest()), cF && fF.wasOnlyMoveOn() && !(0, CF.m)()) return !1;
+        cF = !1, PF = !1;
+        const yF = !(0, CF.m)();
+        return yF && (kF = FF, WF = !qF && DF && IF ? {
+          ...IF
+        } : null), DF = !1, (0, CF.x)("gamepad"), gF(!0), (0, AF.n)((0, uF.j)()), yF
       },
-      bk = kk => !(0, nk.j)() || kk === Sk,
-      tk = () => {
-        Ik.reset()
+      hF = FF => !(0, CF.m)() || FF === kF,
+      zF = () => {
+        fF.reset()
       },
-      Bk = () => {
-        const kk = hk.b.get("activeInputDevice"),
-          mk = "gamepad" === kk ? jk.e.getActivePad() : null;
+      BF = () => {
+        const FF = VF.b.get("activeInputDevice"),
+          LF = "gamepad" === FF ? rF.e.getActivePad() : null;
         return {
-          device: kk,
-          inGame: (0, Hk.F)(),
-          padMovesMouse: null !== mk && (0, Zk.f)(mk.id)
+          device: FF,
+          inGame: (0, pF.B)(),
+          padMovesMouse: null !== LF && (0, NF.c)(LF.id)
         }
       },
-      Nk = kk => {
-        document.pointerLockElement ? ak = null : (ak ??= {
+      oF = FF => {
+        document.pointerLockElement ? IF = null : (IF ??= {
           x: 0,
           y: 0
-        }, ak.x = kk.clientX, ak.y = kk.clientY)
+        }, IF.x = FF.clientX, IF.y = FF.clientY)
       },
-      Wk = () => {
-        const kk = new Uk.b,
-          mk = mk => {
-            kk.reset(), Ok = !1, (0, nk.n)(mk)
+      sF = () => {
+        const FF = new eF.d,
+          LF = LF => {
+            FF.reset(), cF = !1, (0, CF.x)(LF)
           },
-          Gk = kk => {
-            if (kk.isTrusted) {
-              if (kk instanceof KeyboardEvent) {
-                if ((0, nk.m)(kk), !Rk(kk)) return;
-                uk = !0
+          yF = FF => {
+            if (FF.isTrusted) {
+              if (FF instanceof KeyboardEvent) {
+                if ((0, CF.t)(FF), !aF(FF)) return;
+                PF = !0
               }
-              if (kk instanceof PointerEvent && "touch" === kk.pointerType) return ak = null, void mk("touch");
-              kk instanceof PointerEvent && (Nk(kk), wk = !0), ("pointerdown" !== kk.type || (kk => {
+              if (FF instanceof PointerEvent && "touch" === FF.pointerType) return IF = null, void LF("touch");
+              FF instanceof PointerEvent && (oF(FF), DF = !0), ("pointerdown" !== FF.type || (FF => {
                 let {
-                  device: mk,
-                  inGame: Gk,
-                  padMovesMouse: Qk
-                } = kk;
-                return !("gamepad" === mk && Qk && Gk)
-              })(Bk())) && mk("keyboardMouse")
+                  device: LF,
+                  inGame: yF,
+                  padMovesMouse: EF
+                } = FF;
+                return !("gamepad" === LF && EF && yF)
+              })(BF())) && LF("keyboardMouse")
             }
           },
-          Qk = kk => {
-            kk.isTrusted && (ak = null, mk("touch"))
+          EF = FF => {
+            FF.isTrusted && (IF = null, LF("touch"))
           },
-          xk = kk => {
-            kk.isTrusted && "touch" !== kk.pointerType && !kk.relatedTarget && (ak = null)
+          ZF = FF => {
+            FF.isTrusted && "touch" !== FF.pointerType && !FF.relatedTarget && (IF = null)
           },
-          Hk = Gk => {
-            if (!Gk.isTrusted || "touch" === Gk.pointerType) return;
-            Nk(Gk);
-            const Qk = Gk.movementX || 0,
-              ck = Gk.movementY || 0;
-            if (0 === Qk && 0 === ck) return;
-            if (wk = !0, ik(!1), "keyboardMouse" === hk.b.get("activeInputDevice")) return;
-            const xk = Ik.isHolding(Gk.timeStamp),
-              Hk = Bk(),
-              Jk = (kk => {
+          pF = yF => {
+            if (!yF.isTrusted || "touch" === yF.pointerType) return;
+            oF(yF);
+            const EF = yF.movementX || 0,
+              UF = yF.movementY || 0;
+            if (0 === EF && 0 === UF) return;
+            if (DF = !0, gF(!1), "keyboardMouse" === VF.b.get("activeInputDevice")) return;
+            const ZF = fF.isHolding(yF.timeStamp),
+              pF = BF(),
+              uF = (FF => {
                 let {
-                  device: mk,
-                  inGame: Gk,
-                  padMovesMouse: Qk,
-                  padHolding: hk
-                } = kk;
-                return ("gamepad" !== mk || !Qk) && "keyboardMouse" !== mk && (Gk || !hk)
+                  device: LF,
+                  inGame: yF,
+                  padMovesMouse: EF,
+                  padHolding: VF
+                } = FF;
+                return ("gamepad" !== LF || !EF) && "keyboardMouse" !== LF && (yF || !VF)
               })({
-                ...Hk,
-                inGame: Hk.inGame && (0, dk.i)(),
-                padHolding: xk
+                ...pF,
+                inGame: pF.inGame && (0, HF.f)(),
+                padHolding: ZF
               });
-            Jk && kk.add(Qk, ck, Gk.timeStamp) && (mk("keyboardMouse"), Ok = Ik.isStickOffRest())
+            uF && FF.add(EF, UF, yF.timeStamp) && (LF("keyboardMouse"), cF = fF.isStickOffRest())
           },
-          Jk = kk => {
-            ik("gamepad" === kk)
+          uF = FF => {
+            gF("gamepad" === FF)
           },
-          Zk = {
+          NF = {
             capture: !0,
             passive: !0
           };
-        window.addEventListener("keydown", Gk, Zk), window.addEventListener("pointerdown", Gk, Zk), window.addEventListener("wheel", Gk, Zk), window.addEventListener("touchstart", Qk, Zk), window.addEventListener("pointermove", Hk, Zk), window.addEventListener("pointerout", xk, Zk);
-        const jk = ck.l.subscribe("appManagerUpdated|activeInputDevice", Jk);
-        return Jk(hk.b.get("activeInputDevice")), () => {
-          window.removeEventListener("keydown", Gk, Zk), window.removeEventListener("pointerdown", Gk, Zk), window.removeEventListener("wheel", Gk, Zk), window.removeEventListener("touchstart", Qk, Zk), window.removeEventListener("pointermove", Hk, Zk), window.removeEventListener("pointerout", xk, Zk), ak = null, ck.l.unsubscribe(jk), ik(!1)
+        window.addEventListener("keydown", yF, NF), window.addEventListener("pointerdown", yF, NF), window.addEventListener("wheel", yF, NF), window.addEventListener("touchstart", EF, NF), window.addEventListener("pointermove", pF, NF), window.addEventListener("pointerout", ZF, NF);
+        const rF = UF.j.subscribe("appManagerUpdated|activeInputDevice", uF);
+        return uF(VF.b.get("activeInputDevice")), () => {
+          window.removeEventListener("keydown", yF, NF), window.removeEventListener("pointerdown", yF, NF), window.removeEventListener("wheel", yF, NF), window.removeEventListener("touchstart", EF, NF), window.removeEventListener("pointermove", pF, NF), window.removeEventListener("pointerout", ZF, NF), IF = null, UF.j.unsubscribe(rF), gF(!1)
         }
       },
-      Vk = () => {
-        const [kk, mk] = (0, Qk.useState)(Jk.m);
-        return (0, xk.h)(Jk.d, (() => {
-          mk((0, Jk.m)())
-        })), (0, xk.h)(jk.c, (() => {
-          mk((0, Jk.m)())
-        })), kk
+      SF = () => {
+        const [FF, LF] = (0, EF.useState)(uF.j);
+        return (0, ZF.f)(uF.e, (() => {
+          LF((0, uF.j)())
+        })), (0, ZF.f)(rF.b, (() => {
+          LF((0, uF.j)())
+        })), FF
       }
   },
-  12234: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Qk,
-      h: () => hk
+  12237: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => EF,
+      d: () => VF
     });
-    const Qk = ["xbox", "playstation", "nintendo", "steamdeck", "generic"],
-      hk = kk => Qk.includes(kk)
+    const EF = ["xbox", "playstation", "nintendo", "steamdeck", "generic"],
+      VF = FF => EF.includes(FF)
   },
-  12256: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => dk,
-      i: () => Zk,
-      k: () => Jk,
-      l: () => Hk
+  12267: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => HF,
+      f: () => NF,
+      j: () => uF,
+      n: () => pF
     });
-    var Qk = Gk(19),
-      hk = Gk(2113),
-      ck = Gk(2308);
-    const xk = new Map,
-      Hk = (kk, mk) => (xk.has(kk) && console.warn(`Gameplay blocker "${kk}" registered twice; the newer one replaces it.`), xk.set(kk, mk), () => {
-        xk.get(kk) === mk && xk.delete(kk)
+    var EF = yF(15),
+      VF = yF(2172),
+      UF = yF(2384);
+    const ZF = new Map,
+      pF = (FF, LF) => (ZF.has(FF) && console.warn(`Gameplay blocker "${FF}" registered twice; the newer one replaces it.`), ZF.set(FF, LF), () => {
+        ZF.get(FF) === LF && ZF.delete(FF)
       }),
-      Jk = () => (0, ck.f)(document.activeElement),
-      dk = function() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        for (const [mk, Gk] of xk)
-          if (!kk.includes(mk) && Gk()) return mk;
+      uF = () => (0, UF.g)(document.activeElement),
+      HF = function() {
+        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        for (const [LF, yF] of ZF)
+          if (!FF.includes(LF) && yF()) return LF;
         return null
       },
-      Zk = function() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        return "inGame" === Qk.b.get("gameState") && (!(0, hk.p)() && (!Jk() && null === dk(kk)))
+      NF = function() {
+        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        return "inGame" === EF.b.get("gameState") && (!(0, VF.p)() && (!uF() && null === HF(FF)))
       }
   },
-  12190: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      C: () => Sk,
-      E: () => qk,
-      G: () => gk,
-      J: () => Uk,
-      K: () => dk,
-      N: () => Mk,
-      Q: () => nk,
-      S: () => hk,
-      U: () => Qk,
-      W: () => Rk,
-      _: () => Tk,
-      bb: () => uk,
-      c: () => Dk,
-      fb: () => Ck,
-      g: () => vk,
-      j: () => Zk,
-      m: () => Jk,
-      o: () => Hk,
-      q: () => Lk,
-      s: () => lk,
-      t: () => Pk,
-      u: () => ck,
-      w: () => jk,
-      z: () => pk
+  12195: (FF, LF, yF) => {
+    yF.d(LF, {
+      C: () => rF,
+      D: () => QF,
+      G: () => kF,
+      H: () => MF,
+      J: () => bF,
+      K: () => eF,
+      M: () => HF,
+      N: () => AF,
+      Q: () => CF,
+      R: () => VF,
+      V: () => EF,
+      Y: () => aF,
+      ab: () => tF,
+      cb: () => PF,
+      d: () => nF,
+      fb: () => wF,
+      g: () => XF,
+      k: () => NF,
+      l: () => uF,
+      n: () => pF,
+      o: () => qF,
+      s: () => vF,
+      w: () => RF,
+      y: () => UF
     });
-    const Qk = ["A", "B", "X", "Y", "LB", "RB", "LT", "RT", "View", "Menu", "LS", "RS", "Up", "Down", "Left", "Right", "Home"],
-      hk = Qk.length,
-      ck = function() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+    const EF = ["A", "B", "X", "Y", "LB", "RB", "LT", "RT", "View", "Menu", "LS", "RS", "Up", "Down", "Left", "Right", "Home"],
+      VF = EF.length,
+      UF = function() {
+        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
         return {
-          values: new Array(hk).fill(0),
+          values: new Array(VF).fill(0),
           leftStick: {
             x: 0,
             y: 0
@@ -7919,209 +7823,209 @@ export const modules = {
             x: 0,
             y: 0
           },
-          timestampMs: kk
+          timestampMs: FF
         }
       },
-      xk = Object.fromEntries(Qk.map(((kk, mk) => [kk, mk]))),
-      Hk = kk => xk[kk],
-      Jk = function(kk, mk) {
-        let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .95;
-        const Qk = Math.hypot(kk.x, kk.y);
-        if (Qk <= mk) return {
+      ZF = Object.fromEntries(EF.map(((FF, LF) => [FF, LF]))),
+      pF = FF => ZF[FF],
+      uF = function(FF, LF) {
+        let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .95;
+        const EF = Math.hypot(FF.x, FF.y);
+        if (EF <= LF) return {
           x: 0,
           y: 0
         };
-        const hk = Math.min(1, (Qk - mk) / Math.max(1e-4, Gk - mk));
+        const VF = Math.min(1, (EF - LF) / Math.max(1e-4, yF - LF));
         return {
-          x: kk.x / Qk * hk,
-          y: kk.y / Qk * hk
+          x: FF.x / EF * VF,
+          y: FF.y / EF * VF
         }
       },
-      dk = ["exponential", "linear", "boost"],
-      Zk = (kk, mk) => {
-        const Gk = Math.hypot(kk.x, kk.y);
-        if (0 === Gk) return {
+      HF = ["exponential", "linear", "boost"],
+      NF = (FF, LF) => {
+        const yF = Math.hypot(FF.x, FF.y);
+        if (0 === yF) return {
           x: 0,
           y: 0
         };
-        const Qk = ((kk, mk) => {
-          const Gk = Math.max(0, Math.min(1, kk));
-          return "linear" === mk ? Gk : Gk * Gk
-        })(Gk, mk);
+        const EF = ((FF, LF) => {
+          const yF = Math.max(0, Math.min(1, FF));
+          return "linear" === LF ? yF : yF * yF
+        })(yF, LF);
         return {
-          x: kk.x / Gk * Qk,
-          y: kk.y / Gk * Qk
+          x: FF.x / yF * EF,
+          y: FF.y / yF * EF
         }
       },
-      jk = .5,
-      Mk = .3,
-      nk = .2,
-      ek = Hk("LT"),
-      Xk = Hk("RT"),
-      Uk = kk => kk === ek || kk === Xk,
-      gk = (kk, mk) => {
-        const Gk = Hk(mk);
-        return Uk(Gk) ? kk[Gk] > .35 : kk[Gk] >= jk
+      rF = .5,
+      AF = .3,
+      CF = .2,
+      JF = pF("LT"),
+      GF = pF("RT"),
+      eF = FF => FF === JF || FF === GF,
+      bF = (FF, LF) => {
+        const yF = pF(LF);
+        return eF(yF) ? FF[yF] > .35 : FF[yF] >= rF
       },
-      lk = (kk, mk) => kk.map(((kk, Gk) => Uk(Gk) ? mk[Gk] ? kk > .35 : kk >= .55 : kk >= jk)),
-      pk = ["Up", "Down", "Left", "Right"],
-      qk = kk => pk.includes(kk),
-      Ck = function(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : .5;
-        return Math.hypot(kk.x, kk.y) < mk ? null : Math.abs(kk.x) > Math.abs(kk.y) ? kk.x > 0 ? "Right" : "Left" : kk.y > 0 ? "Down" : "Up"
+      vF = (FF, LF) => FF.map(((FF, yF) => eF(yF) ? LF[yF] ? FF > .35 : FF >= .55 : FF >= rF)),
+      QF = ["Up", "Down", "Left", "Right"],
+      MF = FF => QF.includes(FF),
+      wF = function(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : .5;
+        return Math.hypot(FF.x, FF.y) < LF ? null : Math.abs(FF.x) > Math.abs(FF.y) ? FF.x > 0 ? "Right" : "Left" : FF.y > 0 ? "Down" : "Up"
       },
-      Rk = {
+      aF = {
         initialDelayMs: 350,
         intervalMs: 120
       },
-      Pk = {
+      RF = {
         initialDelayMs: 350,
         intervalMs: 150
       },
-      Lk = ["default", "slow", "off"],
-      ik = 800,
-      Ik = 250,
-      Tk = (kk, mk) => "off" === mk ? null : "slow" === mk ? {
-        initialDelayMs: Math.max(kk.initialDelayMs, ik),
-        intervalMs: Math.max(kk.intervalMs, Ik)
-      } : kk;
-    class vk {
-      constructor(kk) {
-        this.readTiming = kk, this.held = !1, this.timing = null, this.nextFireMs = 0
+      qF = ["default", "slow", "off"],
+      gF = 800,
+      fF = 250,
+      tF = (FF, LF) => "off" === LF ? null : "slow" === LF ? {
+        initialDelayMs: Math.max(FF.initialDelayMs, gF),
+        intervalMs: Math.max(FF.intervalMs, fF)
+      } : FF;
+    class XF {
+      constructor(FF) {
+        this.readTiming = FF, this.held = !1, this.timing = null, this.nextFireMs = 0
       }
-      update(kk, mk) {
-        return kk ? this.held ? !!(this.timing && mk >= this.nextFireMs) && (this.nextFireMs = mk + this.timing.intervalMs, !0) : (this.held = !0, this.timing = this.readTiming(), this.nextFireMs = mk + (null !== (Gk = null === (Qk = this.timing) || void 0 === Qk ? void 0 : Qk.initialDelayMs) && void 0 !== Gk ? Gk : 0), !0) : (this.held = !1, !1);
-        var Gk, Qk
+      update(FF, LF) {
+        return FF ? this.held ? !!(this.timing && LF >= this.nextFireMs) && (this.nextFireMs = LF + this.timing.intervalMs, !0) : (this.held = !0, this.timing = this.readTiming(), this.nextFireMs = LF + (null !== (yF = null === (EF = this.timing) || void 0 === EF ? void 0 : EF.initialDelayMs) && void 0 !== yF ? yF : 0), !0) : (this.held = !1, !1);
+        var yF, EF
       }
       reset() {
         this.held = !1
       }
     }
-    const Sk = {
+    const kF = {
         initialDelayMs: 350,
         intervalMs: 80
       },
-      uk = {
+      PF = {
         initialDelayMs: 400,
         intervalMs: 90
       };
-    class Dk {
-      constructor(kk) {
-        this.timer = kk, this.direction = null
+    class nF {
+      constructor(FF) {
+        this.timer = FF, this.direction = null
       }
-      update(kk, mk) {
-        return kk !== this.direction && (this.timer.reset(), this.direction = kk), this.timer.update(null !== kk, mk) ? kk : null
+      update(FF, LF) {
+        return FF !== this.direction && (this.timer.reset(), this.direction = FF), this.timer.update(null !== FF, LF) ? FF : null
       }
       reset() {
         this.timer.reset(), this.direction = null
       }
     }
   },
-  12754: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk,
-      h: () => ck
+  12735: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => VF,
+      g: () => UF
     });
-    let Qk = -1 / 0;
-    const hk = () => {
-        Qk = performance.now()
+    let EF = -1 / 0;
+    const VF = () => {
+        EF = performance.now()
       },
-      ck = kk => performance.now() - Qk < kk
+      UF = FF => performance.now() - EF < FF
   },
-  12705: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk,
-      g: () => ck
+  12690: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => ZF,
+      f: () => UF
     });
-    var Qk = Gk(12231),
-      hk = Gk(12190);
-    const ck = kk => (0, hk._)(kk, (0, Qk.i)().buttonRepeat),
-      xk = kk => new hk.g((() => ck(kk)))
+    var EF = yF(12233),
+      VF = yF(12195);
+    const UF = FF => (0, VF.ab)(FF, (0, EF.h)().buttonRepeat),
+      ZF = FF => new VF.g((() => UF(FF)))
   },
-  12240: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Jk,
-      f: () => ck,
-      h: () => Hk
+  12253: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => uF,
+      e: () => UF,
+      i: () => pF
     });
-    var Qk = Gk(27),
-      hk = Gk(12231);
-    const ck = (kk, mk) => "OpenShop" === kk ? "shop" === mk : "OpenLobbyLeaderboard" !== kk || "leaderboard" === mk;
-    let xk = !1;
-    const Hk = kk => {
-        kk !== xk && (xk = kk, Qk.l.Ij(hk.d, (0, hk.i)()))
+    var EF = yF(22),
+      VF = yF(12233);
+    const UF = (FF, LF) => "OpenShop" === FF ? "shop" === LF : "OpenLobbyLeaderboard" !== FF || "leaderboard" === LF;
+    let ZF = !1;
+    const pF = FF => {
+        FF !== ZF && (ZF = FF, EF.j.Hr(VF.e, (0, VF.h)()))
       },
-      Jk = () => ((kk, mk) => "shop" === kk && mk ? "shop" : "leaderboard")((0, hk.i)().leaderboardButton, xk)
+      uF = () => ((FF, LF) => "shop" === FF && LF ? "shop" : "leaderboard")((0, VF.h)().leaderboardButton, ZF)
   },
-  12237: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      C: () => Mk,
-      G: () => nk,
-      J: () => jk,
-      L: () => qk,
-      M: () => dk,
-      N: () => gk,
-      O: () => Ik,
-      R: () => pk,
-      U: () => Xk,
-      V: () => Uk,
-      X: () => ek,
-      Y: () => lk,
-      _: () => uk,
-      ab: () => ck,
-      b: () => wk,
-      d: () => Yk,
-      db: () => Rk,
-      e: () => Tk,
-      h: () => xk,
-      hb: () => Ek,
-      ib: () => Lk,
-      k: () => ik,
-      l: () => Pk,
-      n: () => Dk,
-      p: () => ak,
-      t: () => Zk,
-      u: () => Jk,
-      w: () => Hk,
-      z: () => Ck
+  12244: (FF, LF, yF) => {
+    yF.d(LF, {
+      Ab: () => qF,
+      B: () => uF,
+      F: () => pF,
+      G: () => wF,
+      K: () => AF,
+      N: () => CF,
+      P: () => rF,
+      S: () => MF,
+      W: () => HF,
+      Z: () => bF,
+      ab: () => fF,
+      d: () => DF,
+      eb: () => QF,
+      h: () => KF,
+      hb: () => GF,
+      ib: () => eF,
+      j: () => tF,
+      jb: () => JF,
+      kb: () => vF,
+      n: () => ZF,
+      ob: () => PF,
+      p: () => gF,
+      qb: () => UF,
+      r: () => RF,
+      t: () => nF,
+      ub: () => aF,
+      v: () => IF,
+      x: () => NF,
+      xb: () => WF
     });
-    var Qk = Gk(12224),
-      hk = Gk(12190);
-    const ck = {
+    var EF = yF(12226),
+      VF = yF(12195);
+    const UF = {
         min: 25,
         max: 500,
         step: 5
       },
-      xk = {
+      ZF = {
         min: 25,
         max: 100,
         step: 5
       },
-      Hk = {
+      pF = {
         min: 0,
         max: .4,
         step: .01
       },
-      Jk = {
+      uF = {
         min: 25,
         max: 300,
         step: 5
       },
-      dk = {
+      HF = {
         min: .5,
         max: 6,
         step: .1
       },
-      Zk = (kk, mk) => {
-        if (!Number.isFinite(kk)) return mk.min;
-        const Gk = mk.min + Math.round((kk - mk.min) / mk.step) * mk.step,
-          Qk = Math.min(mk.max, Math.max(mk.min, Gk));
-        return Math.round(1e3 * Qk) / 1e3
+      NF = (FF, LF) => {
+        if (!Number.isFinite(FF)) return LF.min;
+        const yF = LF.min + Math.round((FF - LF.min) / LF.step) * LF.step,
+          EF = Math.min(LF.max, Math.max(LF.min, yF));
+        return Math.round(1e3 * EF) / 1e3
       },
-      jk = kk => `${Math.round(kk)}%`,
-      Mk = kk => jk(100 * kk),
-      nk = kk => `${kk.toFixed(1)}\xd7`,
-      ek = [{
+      rF = FF => `${Math.round(FF)}%`,
+      AF = FF => rF(100 * FF),
+      CF = FF => `${FF.toFixed(1)}\xd7`,
+      JF = [{
         value: "auto",
         labelKey: "controller:settingsPromptAuto"
       }, {
@@ -8140,7 +8044,7 @@ export const modules = {
         value: "generic",
         labelKey: "controller:settingsPromptGeneric"
       }],
-      Xk = [{
+      GF = [{
         value: "exponential",
         labelKey: "controller:settingsCurveExponential"
       }, {
@@ -8150,7 +8054,7 @@ export const modules = {
         value: "boost",
         labelKey: "controller:settingsCurveBoost"
       }],
-      Uk = [{
+      eF = [{
         value: "hybrid",
         labelKey: "controller:settingsNavHybrid"
       }, {
@@ -8160,7 +8064,7 @@ export const modules = {
         value: "cursor",
         labelKey: "controller:settingsVirtualCursor"
       }],
-      gk = [{
+      bF = [{
         value: "hybrid",
         labelKey: "controller:settingsNavHybrid"
       }, {
@@ -8170,21 +8074,21 @@ export const modules = {
         value: "cursor",
         labelKey: "controller:settingsVirtualCursor"
       }],
-      lk = [{
+      vF = [{
         value: "wheel",
         labelKey: "controller:settingsQuickChatWheel"
       }, {
         value: "off",
         labelKey: "controller:settingsQuickChatOff"
       }],
-      pk = [{
+      QF = [{
         value: "shop",
         labelKey: "controller:settingsLeaderboardButtonShop"
       }, {
         value: "leaderboard",
         labelKey: "controller:settingsLeaderboardButtonLeaderboard"
       }],
-      qk = [{
+      MF = [{
         value: "always",
         labelKey: "controller:settingsGyroAlways"
       }, {
@@ -8194,21 +8098,21 @@ export const modules = {
         value: "button",
         labelKey: "controller:settingsGyroWhileButton"
       }],
-      Ck = [{
+      wF = [{
         value: "tapHold",
         labelKey: "controller:settingsEmoteButtonTapHold"
       }, {
         value: "wheel",
         labelKey: "controller:settingsEmoteButtonWheel"
       }],
-      Rk = [{
+      aF = [{
         value: "toggle",
         labelKey: "controller:settingsSneakToggle"
       }, {
         value: "hold",
         labelKey: "controller:settingsSneakHold"
       }],
-      Pk = [{
+      RF = [{
         value: "default",
         labelKey: "controller:settingsButtonRepeatDefault"
       }, {
@@ -8218,7 +8122,7 @@ export const modules = {
         value: "off",
         labelKey: "controller:settingsButtonRepeatOff"
       }],
-      Lk = [{
+      qF = [{
         value: "short",
         labelKey: "controller:settingsTapHoldShort"
       }, {
@@ -8228,18 +8132,18 @@ export const modules = {
         value: "long",
         labelKey: "controller:settingsTapHoldLong"
       }],
-      ik = [{
+      gF = [{
         value: "hold",
         labelKey: "controller:settingsAttackHold"
       }, {
         value: "toggle",
         labelKey: "controller:settingsAttackToggle"
       }],
-      Ik = {
+      fF = {
         southpaw: "controller:settingsLayoutSouthpaw",
         triggersSwapped: "controller:settingsLayoutTriggersSwapped"
       },
-      Tk = {
+      tF = {
         jump: "controller:settingsActionJump",
         sneak: "controller:settingsActionSneak",
         sneakToggle: "controller:settingsActionSneakToggle",
@@ -8285,13 +8189,13 @@ export const modules = {
         keyboardClose: "controller:settingsActionKeyboardClose",
         keyboardChannel: "controller:settingsActionKeyboardChannel"
       },
-      vk = {
+      XF = {
         gameplay: "controller:settingsGroupGameplay",
         menu: "controller:settingsGroupMenus",
         inventory: "controller:settingsGroupInventory",
         keyboard: "controller:settingsGroupKeyboard"
       },
-      Sk = [{
+      kF = [{
         kind: "fixed",
         stick: "move",
         labelKey: "controller:settingsActionMove"
@@ -8300,439 +8204,535 @@ export const modules = {
         stick: "look",
         labelKey: "controller:settingsActionLook"
       }],
-      uk = Qk.f.map((kk => {
+      PF = EF.c.map((FF => {
         let {
-          group: mk,
-          actions: Gk
-        } = kk;
-        const Qk = Gk.map((kk => ({
+          group: LF,
+          actions: yF
+        } = FF;
+        const EF = yF.map((FF => ({
           kind: "action",
-          action: kk
+          action: FF
         })));
         return {
-          titleKey: vk[mk],
-          rows: "gameplay" === mk ? [...Sk, ...Qk] : Qk
+          titleKey: XF[LF],
+          rows: "gameplay" === LF ? [...kF, ...EF] : EF
         }
       })),
-      Dk = hk.U.filter((kk => "Home" !== kk)),
-      ak = 1e4;
-    class wk {
-      constructor(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0;
-        this.cancelButton = kk, this.openButton = mk, this.accepts = Gk, this.startMs = null, this.ignoredUntilMs = new Map, this.cancelDownAtMs = null
+      nF = VF.V.filter((FF => "Home" !== FF)),
+      IF = 1e4;
+    class DF {
+      constructor(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0;
+        this.cancelButton = FF, this.openButton = LF, this.accepts = yF, this.startMs = null, this.ignoredUntilMs = new Map, this.cancelDownAtMs = null
       }
-      update(kk, mk) {
-        var Gk;
-        this.updateIgnored(kk, mk);
-        const Qk = mk - (null !== (Gk = this.startMs) && void 0 !== Gk ? Gk : mk) >= 250;
-        for (const hk of Dk)
-          if (hk !== this.cancelButton && Qk && !this.ignoredUntilMs.has(hk) && kk.wasPressed(hk) && this.accepts(hk)) return {
+      update(FF, LF) {
+        var yF;
+        this.updateIgnored(FF, LF);
+        const EF = LF - (null !== (yF = this.startMs) && void 0 !== yF ? yF : LF) >= 250;
+        for (const VF of nF)
+          if (VF !== this.cancelButton && EF && !this.ignoredUntilMs.has(VF) && FF.wasPressed(VF) && this.accepts(VF)) return {
             kind: "bind",
-            button: hk
+            button: VF
           };
         if (this.ignoredUntilMs.has(this.cancelButton)) return null;
-        if (kk.wasPressed(this.cancelButton)) {
+        if (FF.wasPressed(this.cancelButton)) {
           if (!this.accepts(this.cancelButton)) return {
             kind: "cancel"
           };
-          this.cancelDownAtMs = mk
+          this.cancelDownAtMs = LF
         }
-        return null === this.cancelDownAtMs ? null : kk.isHeld(this.cancelButton) && mk - this.cancelDownAtMs >= 700 ? (this.cancelDownAtMs = null, {
+        return null === this.cancelDownAtMs ? null : FF.isHeld(this.cancelButton) && LF - this.cancelDownAtMs >= 700 ? (this.cancelDownAtMs = null, {
           kind: "bind",
           button: this.cancelButton
-        }) : kk.wasReleased(this.cancelButton) ? (this.cancelDownAtMs = null, {
+        }) : FF.wasReleased(this.cancelButton) ? (this.cancelDownAtMs = null, {
           kind: "cancel"
         }) : null
       }
-      getBindHoldProgress(kk) {
-        return null === this.cancelDownAtMs ? 0 : Math.min(1, (kk - this.cancelDownAtMs) / 700)
+      getBindHoldProgress(FF) {
+        return null === this.cancelDownAtMs ? 0 : Math.min(1, (FF - this.cancelDownAtMs) / 700)
       }
-      updateIgnored(kk, mk) {
+      updateIgnored(FF, LF) {
         if (null === this.startMs) {
-          this.startMs = mk;
-          for (const mk of Dk) kk.isDown(mk) && this.ignoredUntilMs.set(mk, 1 / 0);
-          this.openButton && !this.ignoredUntilMs.has(this.openButton) && this.ignoredUntilMs.set(this.openButton, mk + 250)
+          this.startMs = LF;
+          for (const LF of nF) FF.isDown(LF) && this.ignoredUntilMs.set(LF, 1 / 0);
+          this.openButton && !this.ignoredUntilMs.has(this.openButton) && this.ignoredUntilMs.set(this.openButton, LF + 250)
         }
-        for (const [Gk, Qk] of this.ignoredUntilMs) {
-          const hk = kk.isDown(Gk);
-          Qk === 1 / 0 ? hk || Gk !== this.openButton ? hk || this.ignoredUntilMs.delete(Gk) : this.ignoredUntilMs.set(Gk, mk + 250) : mk >= Qk ? this.ignoredUntilMs.delete(Gk) : hk && this.ignoredUntilMs.set(Gk, 1 / 0)
+        for (const [yF, EF] of this.ignoredUntilMs) {
+          const VF = FF.isDown(yF);
+          EF === 1 / 0 ? VF || yF !== this.openButton ? VF || this.ignoredUntilMs.delete(yF) : this.ignoredUntilMs.set(yF, LF + 250) : LF >= EF ? this.ignoredUntilMs.delete(yF) : VF && this.ignoredUntilMs.set(yF, 1 / 0)
         }
       }
     }
-    const Ek = 6e3;
-    class Yk {
+    const WF = 6e3;
+    class KF {
       constructor() {
         this.downAtMs = null, this.pressesAtMs = []
       }
-      update(kk, mk) {
+      update(FF, LF) {
         let {
-          pressed: Gk,
-          held: Qk
-        } = kk;
-        if (Gk) {
-          const kk = this.pressesAtMs.at(-1);
-          if (this.pressesAtMs = void 0 !== kk && mk - kk < 1500 ? [...this.pressesAtMs, mk] : [mk], this.pressesAtMs.length >= 3) return 1
+          pressed: yF,
+          held: EF
+        } = FF;
+        if (yF) {
+          const FF = this.pressesAtMs.at(-1);
+          if (this.pressesAtMs = void 0 !== FF && LF - FF < 1500 ? [...this.pressesAtMs, LF] : [LF], this.pressesAtMs.length >= 3) return 1
         }
-        return Qk ? (this.downAtMs ??= mk, Math.min(1, (mk - this.downAtMs) / 1500)) : (this.downAtMs = null, 0)
+        return EF ? (this.downAtMs ??= LF, Math.min(1, (LF - this.downAtMs) / 1500)) : (this.downAtMs = null, 0)
       }
     }
   },
-  12776: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => nk,
-      d: () => Mk,
-      e: () => hk.n,
-      i: () => hk.p,
-      l: () => hk.t,
-      p: () => hk.w
+  12757: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => CF,
+      f: () => AF,
+      j: () => VF.l,
+      l: () => VF.m,
+      p: () => VF.n,
+      s: () => VF.p
     });
-    var Qk = Gk(3167),
-      hk = Gk(1513);
-    const ck = kk => {
-        const mk = [];
-        let Gk = kk;
-        for (; Gk && Gk !== document.body;) {
-          const kk = getComputedStyle(Gk).zIndex;
-          "auto" !== kk && mk.push(Number(kk) || 0), Gk = Gk.parentElement
+    var EF = yF(3175),
+      VF = yF(1563);
+    const UF = FF => {
+        const LF = [];
+        let yF = FF;
+        for (; yF && yF !== document.body;) {
+          const FF = getComputedStyle(yF).zIndex;
+          "auto" !== FF && LF.push(Number(FF) || 0), yF = yF.parentElement
         }
-        return mk.reverse()
+        return LF.reverse()
       },
-      xk = (kk, mk) => {
-        const Gk = ((kk, mk) => {
-          const Gk = Math.max(kk.length, mk.length);
-          for (let ck = 0; ck < Gk; ck++) {
-            var Qk, hk;
-            const Gk = (null !== (Qk = kk[ck]) && void 0 !== Qk ? Qk : 0) - (null !== (hk = mk[ck]) && void 0 !== hk ? hk : 0);
-            if (0 !== Gk) return Gk
+      ZF = (FF, LF) => {
+        const yF = ((FF, LF) => {
+          const yF = Math.max(FF.length, LF.length);
+          for (let UF = 0; UF < yF; UF++) {
+            var EF, VF;
+            const yF = (null !== (EF = FF[UF]) && void 0 !== EF ? EF : 0) - (null !== (VF = LF[UF]) && void 0 !== VF ? VF : 0);
+            if (0 !== yF) return yF
           }
           return 0
-        })(ck(kk), ck(mk));
-        if (0 !== Gk) return Gk > 0;
-        if (kk.contains(mk)) return !1;
-        if (mk.contains(kk)) return !0;
-        const Qk = kk.compareDocumentPosition(mk);
-        return !!(Qk & Node.DOCUMENT_POSITION_PRECEDING) || !(Qk & Node.DOCUMENT_POSITION_FOLLOWING) && null
+        })(UF(FF), UF(LF));
+        if (0 !== yF) return yF > 0;
+        if (FF.contains(LF)) return !1;
+        if (LF.contains(FF)) return !0;
+        const EF = FF.compareDocumentPosition(LF);
+        return !!(EF & Node.DOCUMENT_POSITION_PRECEDING) || !(EF & Node.DOCUMENT_POSITION_FOLLOWING) && null
       },
-      Hk = (kk, mk) => {
-        var Gk;
-        return null !== (Gk = xk(kk.root, mk.root)) && void 0 !== Gk ? Gk : kk.order > mk.order
+      pF = (FF, LF) => {
+        var yF;
+        return null !== (yF = ZF(FF.root, LF.root)) && void 0 !== yF ? yF : FF.order > LF.order
       },
-      Jk = (kk, mk) => mk.some((mk => !mk.contains(kk) && !kk.contains(mk) && !0 === xk(mk, kk)));
-    let dk = null,
-      Zk = null,
-      jk = -1;
-    const Mk = () => {
-        var kk;
-        const mk = null === (kk = document.timeline) || void 0 === kk ? void 0 : kk.currentTime,
-          Gk = "number" === typeof mk ? mk : null;
-        if (null !== Gk && Gk === Zk && jk === (0, hk.e)()) return dk;
-        let ck = null;
-        const xk = [],
-          Mk = [...document.querySelectorAll("[data-pad-covers]")].filter(Qk.o);
-        for (const dk of (0, hk.i)()) {
-          const kk = dk.getRoot(),
-            mk = !!kk && (0, Qk.o)(kk) && !Jk(kk, Mk);
-          if (dk.shown && !mk && xk.push(dk), dk.shown = mk, !kk || !mk) continue;
-          const Gk = {
-            layer: dk,
-            root: kk,
-            order: dk.order
+      uF = (FF, LF) => LF.some((LF => !LF.contains(FF) && !FF.contains(LF) && !0 === ZF(LF, FF)));
+    let HF = null,
+      NF = null,
+      rF = -1;
+    const AF = () => {
+        var FF;
+        const LF = null === (FF = document.timeline) || void 0 === FF ? void 0 : FF.currentTime,
+          yF = "number" === typeof LF ? LF : null;
+        if (null !== yF && yF === NF && rF === (0, VF.d)()) return HF;
+        let UF = null;
+        const ZF = [],
+          AF = [...document.querySelectorAll("[data-pad-covers]")].filter(EF.m);
+        for (const HF of (0, VF.f)()) {
+          const FF = HF.getRoot(),
+            LF = !!FF && (0, EF.m)(FF) && !uF(FF, AF);
+          if (HF.shown && !LF && ZF.push(HF), HF.shown = LF, !FF || !LF) continue;
+          const yF = {
+            layer: HF,
+            root: FF,
+            order: HF.order
           };
-          ck && !Hk(Gk, ck) || (ck = Gk)
+          UF && !pF(yF, UF) || (UF = yF)
         }
-        dk = ck, Zk = Gk, jk = (0, hk.e)();
-        for (const Qk of xk)(0, hk.l)(Qk);
-        return dk
+        HF = UF, NF = yF, rF = (0, VF.d)();
+        for (const EF of ZF)(0, VF.j)(EF);
+        return HF
       },
-      nk = () => {
-        const kk = Mk();
-        return !(null === kk || void 0 === kk || !kk.layer.close) && (kk.layer.close(), Zk = null, !0)
+      CF = () => {
+        const FF = AF();
+        return !(null === FF || void 0 === FF || !FF.layer.close) && (FF.layer.close(), NF = null, !0)
       }
   },
-  12767: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => ck,
-      g: () => hk
+  12743: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => UF,
+      e: () => VF
     });
-    let Qk = null;
-    const hk = function(kk) {
-        const mk = {
-          cycle: kk,
+    let EF = null;
+    const VF = function(FF) {
+        const LF = {
+          cycle: FF,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Qk = mk, () => {
-          Qk === mk && (Qk = null)
+        return EF = LF, () => {
+          EF === LF && (EF = null)
         }
       },
-      ck = () => {
-        var kk;
-        return null !== (kk = Qk) && void 0 !== kk && kk.canCycle() ? Qk.cycle : null
+      UF = () => {
+        var FF;
+        return null !== (FF = EF) && void 0 !== FF && FF.canCycle() ? EF.cycle : null
       }
   },
-  12790: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => ck,
-      g: () => hk
+  12769: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => UF,
+      e: () => VF
     });
-    var Qk = Gk(27);
-    const hk = "localBlockBroken";
+    var EF = yF(22);
+    const VF = "localBlockBroken";
 
-    function ck() {
+    function UF() {
       return {
-        onPlayerChangeBlock(kk, mk, Gk, ck, xk, Hk) {
-          "Air" === Hk && Qk.l.Ij(hk)
+        onPlayerChangeBlock(FF, LF, yF, UF, ZF, pF) {
+          "Air" === pF && EF.j.Hr(VF)
         }
       }
     }
   },
-  12772: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk
+  12751: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => VF
     });
-    var Qk = Gk(1484);
+    var EF = yF(1521);
 
-    function hk(kk, mk) {
-      var Gk, hk;
+    function VF(FF, LF) {
+      var yF, VF;
       try {
-        const Gk = (0, Qk.e)();
-        if ("function" === typeof Gk) {
-          const Qk = new Gk(kk, mk);
-          if (Qk.type === kk) return Qk
+        const yF = (0, EF.c)();
+        if ("function" === typeof yF) {
+          const EF = new yF(FF, LF);
+          if (EF.type === FF) return EF
         }
       } catch {}
-      const ck = document.createEvent("Event");
-      return ck.initEvent(kk, null !== (Gk = null === mk || void 0 === mk ? void 0 : mk.bubbles) && void 0 !== Gk && Gk, null !== (hk = null === mk || void 0 === mk ? void 0 : mk.cancelable) && void 0 !== hk && hk), ck
+      const UF = document.createEvent("Event");
+      return UF.initEvent(FF, null !== (yF = null === LF || void 0 === LF ? void 0 : LF.bubbles) && void 0 !== yF && yF, null !== (VF = null === LF || void 0 === LF ? void 0 : LF.cancelable) && void 0 !== VF && VF), UF
     }
   },
-  12271: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/A.926fb88933484dfbde14.svg"
+  12280: (FF, LF, yF) => {
+    var EF = {
+      "./nintendo/A.svg": 12284,
+      "./nintendo/B.svg": 12288,
+      "./nintendo/Down.svg": 12292,
+      "./nintendo/Home.svg": 12296,
+      "./nintendo/LB.svg": 12304,
+      "./nintendo/LS.svg": 12308,
+      "./nintendo/LT.svg": 12314,
+      "./nintendo/Left.svg": 12321,
+      "./nintendo/LeftStick.svg": 12326,
+      "./nintendo/Menu.svg": 12329,
+      "./nintendo/RB.svg": 12336,
+      "./nintendo/RS.svg": 12339,
+      "./nintendo/RT.svg": 12345,
+      "./nintendo/Right.svg": 12347,
+      "./nintendo/RightStick.svg": 12350,
+      "./nintendo/Up.svg": 12356,
+      "./nintendo/View.svg": 12360,
+      "./nintendo/X.svg": 12363,
+      "./nintendo/Y.svg": 12372,
+      "./playstation/A.svg": 12376,
+      "./playstation/B.svg": 12382,
+      "./playstation/Down.svg": 12390,
+      "./playstation/Home.svg": 12392,
+      "./playstation/LB.svg": 12396,
+      "./playstation/LS.svg": 12398,
+      "./playstation/LT.svg": 12400,
+      "./playstation/Left.svg": 12406,
+      "./playstation/LeftStick.svg": 12413,
+      "./playstation/Menu.svg": 12418,
+      "./playstation/RB.svg": 12426,
+      "./playstation/RS.svg": 12434,
+      "./playstation/RT.svg": 12439,
+      "./playstation/Right.svg": 12448,
+      "./playstation/RightStick.svg": 12451,
+      "./playstation/Up.svg": 12457,
+      "./playstation/View.svg": 12464,
+      "./playstation/X.svg": 12473,
+      "./playstation/Y.svg": 12479,
+      "./steamdeck/A.svg": 12485,
+      "./steamdeck/B.svg": 12487,
+      "./steamdeck/Down.svg": 12496,
+      "./steamdeck/Home.svg": 12503,
+      "./steamdeck/LB.svg": 12507,
+      "./steamdeck/LS.svg": 12509,
+      "./steamdeck/LT.svg": 12511,
+      "./steamdeck/Left.svg": 12518,
+      "./steamdeck/LeftStick.svg": 12521,
+      "./steamdeck/Menu.svg": 12525,
+      "./steamdeck/RB.svg": 12532,
+      "./steamdeck/RS.svg": 12539,
+      "./steamdeck/RT.svg": 12542,
+      "./steamdeck/Right.svg": 12546,
+      "./steamdeck/RightStick.svg": 12552,
+      "./steamdeck/Up.svg": 12559,
+      "./steamdeck/View.svg": 12568,
+      "./steamdeck/X.svg": 12573,
+      "./steamdeck/Y.svg": 12577,
+      "./xbox/A.svg": 12579,
+      "./xbox/B.svg": 12586,
+      "./xbox/Down.svg": 12592,
+      "./xbox/Home.svg": 12595,
+      "./xbox/LB.svg": 12604,
+      "./xbox/LS.svg": 12610,
+      "./xbox/LT.svg": 12613,
+      "./xbox/Left.svg": 12621,
+      "./xbox/LeftStick.svg": 12623,
+      "./xbox/Menu.svg": 12629,
+      "./xbox/RB.svg": 12635,
+      "./xbox/RS.svg": 12637,
+      "./xbox/RT.svg": 12640,
+      "./xbox/Right.svg": 12647,
+      "./xbox/RightStick.svg": 12655,
+      "./xbox/Up.svg": 12663,
+      "./xbox/View.svg": 12666,
+      "./xbox/X.svg": 12672,
+      "./xbox/Y.svg": 12681
+    };
+
+    function VF(FF) {
+      var LF = UF(FF);
+      return yF(LF)
+    }
+
+    function UF(FF) {
+      if (!yF.o(EF, FF)) {
+        var LF = new Error("Cannot find module '" + FF + "'");
+        throw LF.code = "MODULE_NOT_FOUND", LF
+      }
+      return EF[FF]
+    }
+    VF.keys = function() {
+      return Object.keys(EF)
+    }, VF.resolve = UF, FF.exports = VF, VF.id = 12280
+  },
+  12284: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/A.926fb88933484dfbde14.svg"
+  },
+  12288: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/B.9f5ec099f78f84e44427.svg"
   },
-  12277: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/B.9f5ec099f78f84e44427.svg"
+  12292: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Down.b1852f687e6dd088dc83.svg"
   },
-  12285: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Down.b1852f687e6dd088dc83.svg"
+  12296: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Home.4f2ce08049843c0d68cc.svg"
   },
-  12294: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Home.4f2ce08049843c0d68cc.svg"
+  12304: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/LB.3a20b15927b55d5d8b60.svg"
   },
-  12301: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/LB.3a20b15927b55d5d8b60.svg"
+  12308: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
   },
-  12310: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
+  12314: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/LT.9fdc5e69011b9d41f50a.svg"
   },
-  12316: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/LT.9fdc5e69011b9d41f50a.svg"
+  12321: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Left.c380211d278e5ad37395.svg"
   },
-  12325: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Left.c380211d278e5ad37395.svg"
+  12326: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
   },
-  12331: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
+  12329: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Menu.c903a662eb685211e52e.svg"
   },
-  12340: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Menu.c903a662eb685211e52e.svg"
+  12336: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/RB.bba470ddb76ceec5d168.svg"
   },
-  12342: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/RB.bba470ddb76ceec5d168.svg"
+  12339: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/RS.faed29b08b9895ac7291.svg"
   },
-  12345: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/RS.faed29b08b9895ac7291.svg"
+  12345: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/RT.e5a9fbcc3c79550111ca.svg"
   },
-  12354: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/RT.e5a9fbcc3c79550111ca.svg"
+  12347: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Right.01eea634de7e4fea174f.svg"
   },
-  12358: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Right.01eea634de7e4fea174f.svg"
+  12350: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
   },
-  12362: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
+  12356: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Up.0c878a914746e22612b1.svg"
   },
-  12368: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Up.0c878a914746e22612b1.svg"
+  12360: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/View.0c9378b5d720a636d50d.svg"
   },
-  12375: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/View.0c9378b5d720a636d50d.svg"
+  12363: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/X.c9377519af94e6dce1d7.svg"
   },
-  12382: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/X.c9377519af94e6dce1d7.svg"
+  12372: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Y.62d8c17731dd2e172426.svg"
   },
-  12386: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Y.62d8c17731dd2e172426.svg"
+  12376: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/A.958a6de9474f8d0c9caf.svg"
   },
-  12394: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/A.958a6de9474f8d0c9caf.svg"
+  12382: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/B.d05958bfa88a1162b47a.svg"
   },
-  12396: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/B.d05958bfa88a1162b47a.svg"
+  12390: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Down.db68fb3980768eb54671.svg"
   },
-  12398: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Down.db68fb3980768eb54671.svg"
+  12392: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Home.4f2ce08049843c0d68cc.svg"
   },
-  12404: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Home.4f2ce08049843c0d68cc.svg"
+  12396: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/LB.37a3c5128c958ec2a0c2.svg"
   },
-  12406: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/LB.37a3c5128c958ec2a0c2.svg"
+  12398: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/LS.15b0cc5bf3f2fe7bbd8b.svg"
   },
-  12413: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/LS.15b0cc5bf3f2fe7bbd8b.svg"
+  12400: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/LT.5412ae5222c69f8c833f.svg"
   },
-  12421: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/LT.5412ae5222c69f8c833f.svg"
+  12406: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Left.4457b2895ce94a5df32e.svg"
   },
-  12426: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Left.4457b2895ce94a5df32e.svg"
+  12413: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
   },
-  12429: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
+  12418: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Menu.1e8427f8133c9d456c53.svg"
   },
-  12435: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Menu.1e8427f8133c9d456c53.svg"
+  12426: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/RB.c96c4aa2590209e930c7.svg"
   },
-  12444: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/RB.c96c4aa2590209e930c7.svg"
+  12434: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/RS.8d70d147cf1ab136e845.svg"
   },
-  12451: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/RS.8d70d147cf1ab136e845.svg"
+  12439: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/RT.1e4691bb5a7c049693df.svg"
   },
-  12453: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/RT.1e4691bb5a7c049693df.svg"
+  12448: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Right.a1e101413040c540b879.svg"
   },
-  12460: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Right.a1e101413040c540b879.svg"
+  12451: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
   },
-  12465: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
+  12457: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Up.7544a65ad4f611a55775.svg"
   },
-  12471: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Up.7544a65ad4f611a55775.svg"
+  12464: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/View.003cae39de89cae0b9d8.svg"
   },
-  12477: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/View.003cae39de89cae0b9d8.svg"
+  12473: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/X.d88b6e62dd8fb4bda32a.svg"
   },
-  12482: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/X.d88b6e62dd8fb4bda32a.svg"
+  12479: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Y.428d3e70775877892f82.svg"
   },
-  12491: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Y.428d3e70775877892f82.svg"
+  12485: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/A.9f5ec099f78f84e44427.svg"
   },
-  12496: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/A.9f5ec099f78f84e44427.svg"
+  12487: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/B.926fb88933484dfbde14.svg"
   },
-  12498: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/B.926fb88933484dfbde14.svg"
+  12496: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Down.b1852f687e6dd088dc83.svg"
   },
-  12503: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Down.b1852f687e6dd088dc83.svg"
+  12503: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Home.ea8b009cfa9562aa644e.svg"
   },
-  12511: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Home.ea8b009cfa9562aa644e.svg"
+  12507: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/LB.f283d355d22fc107d6d6.svg"
   },
-  12520: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/LB.f283d355d22fc107d6d6.svg"
+  12509: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
   },
-  12525: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
+  12511: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/LT.13e66c122e7ee04bb876.svg"
   },
-  12534: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/LT.13e66c122e7ee04bb876.svg"
+  12518: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Left.c380211d278e5ad37395.svg"
   },
-  12538: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Left.c380211d278e5ad37395.svg"
+  12521: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
   },
-  12543: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
+  12525: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Menu.90fc4e918900eb5062a0.svg"
   },
-  12549: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Menu.90fc4e918900eb5062a0.svg"
+  12532: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/RB.918a7f16dc054d96b6f3.svg"
   },
-  12552: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/RB.918a7f16dc054d96b6f3.svg"
+  12539: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/RS.faed29b08b9895ac7291.svg"
   },
-  12554: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/RS.faed29b08b9895ac7291.svg"
+  12542: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/RT.a0523211130959598bed.svg"
   },
-  12556: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/RT.a0523211130959598bed.svg"
+  12546: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Right.01eea634de7e4fea174f.svg"
   },
-  12560: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Right.01eea634de7e4fea174f.svg"
+  12552: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
   },
-  12566: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
+  12559: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Up.0c878a914746e22612b1.svg"
   },
-  12575: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Up.0c878a914746e22612b1.svg"
+  12568: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/View.0bc952e292c28c3baac2.svg"
   },
-  12584: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/View.0bc952e292c28c3baac2.svg"
+  12573: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/X.62d8c17731dd2e172426.svg"
   },
-  12589: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/X.62d8c17731dd2e172426.svg"
+  12577: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Y.c9377519af94e6dce1d7.svg"
   },
-  12593: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Y.c9377519af94e6dce1d7.svg"
+  12579: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/A.9f5ec099f78f84e44427.svg"
   },
-  12597: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/A.9f5ec099f78f84e44427.svg"
+  12586: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/B.926fb88933484dfbde14.svg"
   },
-  12601: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/B.926fb88933484dfbde14.svg"
+  12592: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Down.b1852f687e6dd088dc83.svg"
   },
-  12610: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Down.b1852f687e6dd088dc83.svg"
+  12595: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Home.8898f76b20962fe52ab7.svg"
   },
-  12616: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Home.8898f76b20962fe52ab7.svg"
+  12604: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/LB.689ba3703ae248f2e4cc.svg"
   },
-  12620: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/LB.689ba3703ae248f2e4cc.svg"
+  12610: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
   },
-  12628: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
+  12613: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/LT.9c2d10d335ab5c590525.svg"
   },
-  12634: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/LT.9c2d10d335ab5c590525.svg"
+  12621: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Left.c380211d278e5ad37395.svg"
   },
-  12639: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Left.c380211d278e5ad37395.svg"
+  12623: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
   },
-  12642: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
+  12629: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Menu.9e485791ea97009871ca.svg"
   },
-  12645: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Menu.9e485791ea97009871ca.svg"
+  12635: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/RB.7ee5ce48dd551f993f80.svg"
   },
-  12648: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/RB.7ee5ce48dd551f993f80.svg"
+  12637: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/RS.faed29b08b9895ac7291.svg"
   },
-  12656: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/RS.faed29b08b9895ac7291.svg"
+  12640: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/RT.903ecadc55a9e9e00f07.svg"
   },
-  12659: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/RT.903ecadc55a9e9e00f07.svg"
+  12647: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Right.01eea634de7e4fea174f.svg"
   },
-  12664: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Right.01eea634de7e4fea174f.svg"
+  12655: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
   },
-  12671: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
+  12663: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Up.0c878a914746e22612b1.svg"
   },
-  12675: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Up.0c878a914746e22612b1.svg"
+  12666: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/View.3c5eeb34f0413bde4a65.svg"
   },
-  12681: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/View.3c5eeb34f0413bde4a65.svg"
+  12672: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/X.62d8c17731dd2e172426.svg"
   },
-  12684: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/X.62d8c17731dd2e172426.svg"
-  },
-  12688: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/Y.c9377519af94e6dce1d7.svg"
+  12681: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/Y.c9377519af94e6dce1d7.svg"
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

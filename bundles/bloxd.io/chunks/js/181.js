@@ -1,295 +1,295 @@
 export const id = 181;
 export const ids = [181];
 export const modules = {
-  10041: (kk, mk, Gk) => {
-    function Qk(kk, mk) {
-      return kk.active.reduce(((kk, mk) => kk + mk.cores), mk)
+  9986: (FF, LF, yF) => {
+    function EF(FF, LF) {
+      return FF.active.reduce(((FF, LF) => FF + LF.cores), LF)
     }
 
-    function hk(kk, mk, Gk) {
-      const hk = mk - kk.freeCores;
-      if (hk <= 0) return null;
-      const ck = Qk(kk, mk);
-      if (kk.ownedCores < mk) return {
-        shortBy: hk,
+    function VF(FF, LF, yF) {
+      const VF = LF - FF.freeCores;
+      if (VF <= 0) return null;
+      const UF = EF(FF, LF);
+      if (FF.ownedCores < LF) return {
+        shortBy: VF,
         kind: "ownTooFew",
-        owned: kk.ownedCores,
-        delegated: ck - mk,
-        upgradeTo: ck
+        owned: FF.ownedCores,
+        delegated: UF - LF,
+        upgradeTo: UF
       };
-      const xk = ck - kk.ownedCores;
-      let Hk = 0;
-      const Jk = [],
-        dk = [];
-      for (const Qk of kk.active) Qk.unlocked || Qk.lockedUntil <= Gk ? (Hk += Qk.cores, Jk.push(Qk)) : dk.push(Qk);
-      if (Hk >= xk) return {
-        shortBy: hk,
+      const ZF = UF - FF.ownedCores;
+      let pF = 0;
+      const uF = [],
+        HF = [];
+      for (const EF of FF.active) EF.unlocked || EF.lockedUntil <= yF ? (pF += EF.cores, uF.push(EF)) : HF.push(EF);
+      if (pF >= ZF) return {
+        shortBy: VF,
         kind: "freeable",
-        upgradeTo: ck
+        upgradeTo: UF
       };
-      dk.sort(((kk, mk) => kk.lockedUntil - mk.lockedUntil));
-      let Zk = Gk;
-      for (const Qk of dk) {
-        if (Hk >= xk && Qk.lockedUntil > Zk) break;
-        Zk = Qk.lockedUntil, Jk.push(Qk), Hk += Qk.cores
+      HF.sort(((FF, LF) => FF.lockedUntil - LF.lockedUntil));
+      let NF = yF;
+      for (const EF of HF) {
+        if (pF >= ZF && EF.lockedUntil > NF) break;
+        NF = EF.lockedUntil, uF.push(EF), pF += EF.cores
       }
-      Jk.sort(((kk, mk) => mk.cores - kk.cores));
-      const jk = [];
-      let Mk = 0,
-        nk = 0;
-      for (const [Qk, Uk] of Jk.entries()) {
-        if (Mk >= xk) break;
-        jk.push(Uk), Mk += Uk.cores, nk = Qk
+      uF.sort(((FF, LF) => LF.cores - FF.cores));
+      const rF = [];
+      let AF = 0,
+        CF = 0;
+      for (const [EF, eF] of uF.entries()) {
+        if (AF >= ZF) break;
+        rF.push(eF), AF += eF.cores, CF = EF
       }
-      const ek = jk[jk.length - 1],
-        Xk = Jk.findLast(((kk, mk) => mk > nk && Mk - ek.cores + kk.cores >= xk));
-      return void 0 !== Xk && (jk[jk.length - 1] = Xk), {
-        shortBy: hk,
+      const JF = rF[rF.length - 1],
+        GF = uF.findLast(((FF, LF) => LF > CF && AF - JF.cores + FF.cores >= ZF));
+      return void 0 !== GF && (rF[rF.length - 1] = GF), {
+        shortBy: VF,
         kind: "locked",
-        until: Zk,
-        toEnd: jk,
-        upgradeTo: ck
+        until: NF,
+        toEnd: rF,
+        upgradeTo: UF
       }
     }
 
-    function ck(kk, mk) {
-      return mk && "ownTooFew" === (null === kk || void 0 === kk ? void 0 : kk.kind) && 0 === kk.owned && 0 === kk.delegated
+    function UF(FF, LF) {
+      return LF && "ownTooFew" === (null === FF || void 0 === FF ? void 0 : FF.kind) && 0 === FF.owned && 0 === FF.delegated
     }
 
-    function xk(kk) {
-      return "ownTooFew" === kk.kind && 0 === kk.owned && kk.delegated > 0
+    function ZF(FF) {
+      return "ownTooFew" === FF.kind && 0 === FF.owned && FF.delegated > 0
     }
-    Gk.d(mk, {
-      d: () => hk,
-      g: () => xk,
-      j: () => Qk,
-      k: () => ck
+    yF.d(LF, {
+      d: () => VF,
+      g: () => ZF,
+      k: () => EF,
+      o: () => UF
     })
   },
-  10002: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      default: () => Kk
+  9944: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      default: () => mF
     });
-    var Qk = Gk(68),
-      hk = Gk(10009),
-      ck = Gk(10014),
-      xk = Gk(10021),
-      Hk = Gk(10023),
-      Jk = Gk(7534),
-      dk = Gk(1424),
-      Zk = Gk(1807),
-      jk = Gk(1922),
-      Mk = Gk(10025),
-      nk = Gk(1913),
-      ek = Gk(9976),
-      Xk = Gk(1355),
-      Uk = Gk(4819),
-      gk = Gk(10033),
-      lk = Gk(10041),
-      pk = Gk(10045),
-      qk = Gk(10049),
-      Ck = Gk(10054),
-      Rk = Gk(4915),
-      Pk = Gk(10063),
-      Lk = Gk(1322);
+    var EF = yF(70),
+      VF = yF(9951),
+      UF = yF(9953),
+      ZF = yF(9964),
+      pF = yF(9972),
+      uF = yF(7540),
+      HF = yF(1469),
+      NF = yF(1824),
+      rF = yF(1945),
+      AF = yF(9974),
+      CF = yF(1936),
+      JF = yF(9923),
+      GF = yF(1374),
+      eF = yF(4788),
+      bF = yF(9980),
+      vF = yF(9986),
+      QF = yF(9994),
+      MF = yF(9996),
+      wF = yF(10013),
+      aF = yF(4877),
+      RF = yF(10021),
+      qF = yF(1343);
 
-    function ik(kk) {
+    function gF(FF) {
       let {
-        noneSold: mk,
-        startOnCores: Gk,
-        loadingLevels: Qk
-      } = kk;
+        noneSold: LF,
+        startOnCores: yF,
+        loadingLevels: EF
+      } = FF;
       const {
-        t: hk
-      } = (0, dk.F)(), {
-        plans: ck,
-        loadFailed: Hk,
-        retry: Jk,
-        purchaseUnderWay: Zk,
-        subscribeHeld: Mk,
-        notice: nk,
-        subscribePlan: ek
-      } = (0, xk.d)(Rk.d);
-      return Hk ? (0, Lk.jsx)(Pk.f, {
-        retry: Jk
-      }) : 0 === (null === ck || void 0 === ck ? void 0 : ck.length) ? mk : null === ck && 0 === Qk.length ? null === mk ? null : (0, Lk.jsx)("div", {
+        t: VF
+      } = (0, HF.H)(), {
+        plans: UF,
+        loadFailed: pF,
+        retry: uF,
+        purchaseUnderWay: NF,
+        subscribeHeld: AF,
+        notice: CF,
+        subscribePlan: JF
+      } = (0, ZF.c)(aF.e);
+      return pF ? (0, qF.jsx)(RF.f, {
+        retry: uF
+      }) : 0 === (null === UF || void 0 === UF ? void 0 : UF.length) ? LF : null === UF && 0 === EF.length ? null === LF ? null : (0, qF.jsx)("div", {
         className: "MemberCoresPageMessage",
-        children: (0, Lk.jsx)(jk.b, {})
-      }) : (0, Lk.jsxs)("section", {
+        children: (0, qF.jsx)(rF.c, {})
+      }) : (0, qF.jsxs)("section", {
         className: "MemberCoresSection",
-        children: [(0, Lk.jsx)("div", {
+        children: [(0, qF.jsx)("div", {
           className: "MemberCoresNote",
-          children: hk("memberCores:getNote")
-        }), (0, Lk.jsx)(Pk.d, {
-          plans: ck,
-          loadingLevels: Qk,
-          actionLabel: kk => hk("payments:subscribe", {
-            price: kk
+          children: VF("memberCores:getNote")
+        }), (0, qF.jsx)(RF.e, {
+          plans: UF,
+          loadingLevels: EF,
+          actionLabel: FF => VF("payments:subscribe", {
+            price: FF
           }),
-          busy: Zk,
-          paymentPending: Mk,
-          notice: nk,
+          busy: NF,
+          paymentPending: AF,
+          notice: CF,
           analyticsClick: {
             id: "store.buy",
             value: "memberCores"
           },
-          startOnCores: Gk,
-          onChoose: kk => {
-            ek(kk, "memberCores")
+          startOnCores: yF,
+          onChoose: FF => {
+            JF(FF, "memberCores")
           }
         })]
       })
     }
-    var Ik = Gk(2711),
-      Tk = Gk(10016),
-      vk = Gk(5104),
-      Sk = Gk(1757),
-      uk = Gk(2948),
-      Dk = Gk(10051),
-      ak = Gk(10072);
+    var fF = yF(2753),
+      tF = yF(9955),
+      XF = yF(5062),
+      kF = yF(1789),
+      PF = yF(2950),
+      nF = yF(10004),
+      IF = yF(10028);
 
-    function wk(kk) {
+    function DF(FF) {
       let {
-        management: mk,
-        renewalMoves: Gk,
-        ownedCores: hk,
-        delegations: Hk
-      } = kk;
+        management: LF,
+        renewalMoves: yF,
+        ownedCores: VF,
+        delegations: pF
+      } = FF;
       const {
-        t: Jk,
-        selectedLanguage: Zk
-      } = (0, dk.F)(), [jk, Mk] = (0, Qk.useState)(!1), {
-        plans: nk,
-        loadFailed: ek,
-        retry: Xk
-      } = (0, xk.d)(Rk.d), {
-        subscription: Uk,
-        levels: gk,
-        movingTo: lk
-      } = Gk, {
-        busy: pk,
-        change: qk
-      } = mk, Ck = kk => (0, Dk.c)(Zk.code, kk, Uk.info.currentPeriodEnd), ik = null === nk ? null : (0, ck.g)(nk, gk), wk = gk.every((kk => kk < hk)), Ek = Uk.actions.planChangedToday;
-      return (0, Lk.jsxs)("section", {
+        t: uF,
+        selectedLanguage: NF
+      } = (0, HF.H)(), [rF, AF] = (0, EF.useState)(!1), {
+        plans: CF,
+        loadFailed: JF,
+        retry: GF
+      } = (0, ZF.c)(aF.e), {
+        subscription: eF,
+        levels: bF,
+        movingTo: vF
+      } = yF, {
+        busy: QF,
+        change: MF
+      } = LF, wF = FF => (0, nF.c)(NF.code, FF, eF.info.currentPeriodEnd), gF = null === CF ? null : (0, UF.c)(CF, bF), DF = bF.every((FF => FF < VF)), WF = eF.actions.planChangedToday;
+      return (0, qF.jsxs)("section", {
         className: "MemberCoresSection",
-        children: [null !== lk && (0, Lk.jsxs)("div", {
+        children: [null !== vF && (0, qF.jsxs)("div", {
           className: "MemberCoresNote",
-          children: [Jk("memberCores:movingTo", {
-            cores: (0, Ik.C)(lk),
-            date: Ck("memberCores:movingTo")
-          }), Uk.actions.cancelChangeAtRenewal && (0, Lk.jsxs)(Lk.Fragment, {
-            children: [" ", (0, Lk.jsx)(uk.b, {
-              disabled: pk,
+          children: [uF("memberCores:movingTo", {
+            cores: (0, fF.I)(vF),
+            date: wF("memberCores:movingTo")
+          }), eF.actions.cancelChangeAtRenewal && (0, qF.jsxs)(qF.Fragment, {
+            children: [" ", (0, qF.jsx)(PF.e, {
+              disabled: QF,
               analyticsClick: {
                 id: "store.member_cores_renewal",
                 value: "keep"
               },
               onClick: () => {
-                qk({
+                MF({
                   changeAtRenewalTo: null
                 })
               },
-              children: Jk("memberCores:keepPlan", {
-                cores: (0, Ik.C)(hk)
+              children: uF("memberCores:keepPlan", {
+                cores: (0, fF.I)(VF)
               })
             })]
           })]
-        }), !jk && gk.length > 0 && 0 !== (null === ik || void 0 === ik ? void 0 : ik.length) && (0, Lk.jsx)(uk.b, {
+        }), !rF && bF.length > 0 && 0 !== (null === gF || void 0 === gF ? void 0 : gF.length) && (0, qF.jsx)(PF.e, {
           className: "MemberCoresRenewalLink",
-          disabled: pk || Ek,
+          disabled: QF || WF,
           onClick: () => {
-            Mk(!0)
+            AF(!0)
           },
-          children: wk ? Jk("memberCores:moveDown") : Jk("memberCores:changeAtRenewal", {
-            date: Ck("memberCores:changeAtRenewal")
+          children: DF ? uF("memberCores:moveDown") : uF("memberCores:changeAtRenewal", {
+            date: wF("memberCores:changeAtRenewal")
           })
-        }), jk && ek && (0, Lk.jsx)(Pk.f, {
-          retry: Xk
-        }), jk && !ek && (0, Lk.jsx)(Pk.d, {
-          plans: ik,
-          loadingLevels: gk,
-          actionLabel: () => Jk("memberCores:moveOn", {
-            date: Ck("memberCores:moveOn")
+        }), rF && JF && (0, qF.jsx)(RF.f, {
+          retry: GF
+        }), rF && !JF && (0, qF.jsx)(RF.e, {
+          plans: gF,
+          loadingLevels: bF,
+          actionLabel: () => uF("memberCores:moveOn", {
+            date: wF("memberCores:moveOn")
           }),
-          busy: pk,
+          busy: QF,
           notice: null,
-          closed: Ek,
+          closed: WF,
           analyticsClick: {
             id: "store.member_cores_renewal",
             value: "move"
           },
           quiet: !0,
-          startOnCores: Math.max(...gk),
-          onChoose: kk => {
-            qk({
-              changeAtRenewalTo: kk.pkg.productId
-            }, (() => async function(kk, mk, Gk, Qk, hk) {
-              const ck = (0, Ik.C)(kk.cores),
-                xk = (0, Ik.C)(mk),
-                Hk = Gk.length > 0,
-                Jk = 1 === Gk.length ? "memberCores:moveEnds_one" : "memberCores:moveEnds_other",
-                Zk = (0, vk.h)(((kk, mk) => (0, dk.y)(Qk, kk, mk)), kk.pkg, "long");
-              return !0 === await Sk.NotificationProvider.showPromptPopup({
+          startOnCores: Math.max(...bF),
+          onChoose: FF => {
+            MF({
+              changeAtRenewalTo: FF.pkg.productId
+            }, (() => async function(FF, LF, yF, EF, VF) {
+              const UF = (0, fF.I)(FF.cores),
+                ZF = (0, fF.I)(LF),
+                pF = yF.length > 0,
+                uF = 1 === yF.length ? "memberCores:moveEnds_one" : "memberCores:moveEnds_other",
+                NF = (0, XF.f)(((FF, LF) => (0, HF.A)(EF, FF, LF)), FF.pkg, "long");
+              return !0 === await kF.NotificationProvider.showPromptPopup({
                 title: "memberCores:moveTitle",
-                subtitle: Hk ? Jk : "memberCores:moveKeeps",
+                subtitle: pF ? uF : "memberCores:moveKeeps",
                 textOpts: {
                   title: {
-                    cores: ck,
-                    date: (0, Dk.c)(Qk, "memberCores:moveTitle", hk)
+                    cores: UF,
+                    date: (0, nF.c)(EF, "memberCores:moveTitle", VF)
                   },
-                  subtitle: Hk ? {
-                    owned: xk,
-                    cores: ck,
-                    price: Zk,
-                    memberships: (0, ak.b)(Qk, Jk, Gk)
+                  subtitle: pF ? {
+                    owned: ZF,
+                    cores: UF,
+                    price: NF,
+                    memberships: (0, IF.d)(EF, uF, yF)
                   } : {
-                    owned: xk,
-                    cores: ck,
-                    price: Zk
+                    owned: ZF,
+                    cores: UF,
+                    price: NF
                   },
                   confirmText: {
-                    cores: ck
+                    cores: UF
                   },
                   cancelText: {
-                    cores: xk
+                    cores: ZF
                   }
                 },
                 confirmText: "memberCores:moveConfirm",
                 confirmTooltip: "",
                 cancelText: "memberCores:keepPlan",
                 cancelTooltip: "",
-                tone: Hk ? "destructive" : "neutral",
+                tone: pF ? "destructive" : "neutral",
                 unlockPointerKey: "memberCoresRenewalMove"
               }).getResult()
-            }(kk, hk, (0, Tk.b)(Hk, kk.cores), Zk.code, Uk.info.currentPeriodEnd))).then((kk => {
-              Mk(kk)
+            }(FF, VF, (0, tF.e)(pF, FF.cores), NF.code, eF.info.currentPeriodEnd))).then((FF => {
+              AF(FF)
             }))
           }
         })]
       })
     }
-    var Ek = Gk(10077),
-      Yk = Gk(5684);
+    var WF = yF(10037),
+      KF = yF(5660);
 
-    function Ok(kk) {
-      var mk;
+    function cF(FF) {
+      var LF;
       let {
-        whereToLook: Gk
-      } = kk;
+        whereToLook: yF
+      } = FF;
       const {
-        t: Qk
-      } = (0, dk.F)(), hk = null !== (mk = (0, pk.e)()) && void 0 !== mk ? mk : [];
-      return 0 !== hk.length || Gk ? (0, Lk.jsxs)("section", {
+        t: EF
+      } = (0, HF.H)(), VF = null !== (LF = (0, QF.d)()) && void 0 !== LF ? LF : [];
+      return 0 !== VF.length || yF ? (0, qF.jsxs)("section", {
         className: "MemberCoresSection",
-        children: [0 === hk.length && (0, Lk.jsx)("div", {
+        children: [0 === VF.length && (0, qF.jsx)("div", {
           className: "MemberCoresNote",
-          children: Qk("memberCores:emptyNote")
-        }), hk.length > 0 && (0, Lk.jsxs)(Lk.Fragment, {
-          children: [(0, Lk.jsx)("h2", {
+          children: EF("memberCores:emptyNote")
+        }), VF.length > 0 && (0, qF.jsxs)(qF.Fragment, {
+          children: [(0, qF.jsx)("h2", {
             className: "MemberCoresSectionTitle",
-            children: Qk("memberCores:storePitch")
-          }), (0, Lk.jsx)(gk.e, {
-            games: hk,
+            children: EF("memberCores:storePitch")
+          }), (0, qF.jsx)(bF.c, {
+            games: VF,
             layout: "page",
             analyticsValue: "page_game"
           })]
@@ -297,207 +297,207 @@ export const modules = {
       }) : null
     }
 
-    function Kk() {
-      var kk, mk, Gk, gk, Rk;
+    function mF() {
+      var FF, LF, yF, bF, aF;
       const {
-        t: Pk
-      } = (0, dk.F)(), {
-        isUserContextUpdating: Ik
-      } = (0, Xk.b)(), {
-        data: Tk,
-        failed: vk
-      } = (0, hk.j)(), Sk = (0, Hk.e)(ck.o, !0), uk = (0, xk.h)(Sk), Dk = (0, xk.e)(Sk), ak = (0, Yk.f)(), Kk = (0, ek.e)(null !== (kk = null === ak || void 0 === ak ? void 0 : ak.gamePath) && void 0 !== kk ? kk : null), [bk, tk] = (0, Qk.useState)(!1), Bk = null !== (mk = null === Tk || void 0 === Tk ? void 0 : Tk.active) && void 0 !== mk ? mk : [], Nk = (0, ck.n)(Sk.subscription, null !== (Gk = null === Dk || void 0 === Dk ? void 0 : Dk.movingTo) && void 0 !== Gk ? Gk : null, Bk), Wk = Sk.loaded && null === Sk.subscription, Vk = (0, pk.f)(Wk), zk = (0, hk.f)(Tk, Sk), Ak = null === Tk && (!vk || Ik), yk = null !== Tk && 0 === Tk.ownedCores && 0 === Bk.length, Fk = null !== ak && null !== Tk && Tk.freeCores >= ak.cores, fk = null === ak || null === Tk ? 0 : (0, lk.j)(Tk, ak.cores), rk = (0, Lk.jsx)("div", {
+        t: RF
+      } = (0, HF.H)(), {
+        isUserContextUpdating: fF
+      } = (0, GF.e)(), {
+        data: tF,
+        failed: XF
+      } = (0, VF.i)(), kF = (0, pF.e)(UF.h, !0), PF = (0, ZF.h)(kF), nF = (0, ZF.f)(kF), IF = (0, KF.e)(), mF = (0, JF.e)(null !== (FF = null === IF || void 0 === IF ? void 0 : IF.gamePath) && void 0 !== FF ? FF : null), [hF, zF] = (0, EF.useState)(!1), BF = null !== (LF = null === tF || void 0 === tF ? void 0 : tF.active) && void 0 !== LF ? LF : [], oF = (0, UF.g)(kF.subscription, null !== (yF = null === nF || void 0 === nF ? void 0 : nF.movingTo) && void 0 !== yF ? yF : null, BF), sF = kF.loaded && null === kF.subscription, SF = (0, QF.h)(sF), lF = (0, VF.g)(tF, kF), OF = null === tF && (!XF || fF), jF = null !== tF && 0 === tF.ownedCores && 0 === BF.length, YF = null !== IF && null !== tF && tF.freeCores >= IF.cores, xF = null === IF || null === tF ? 0 : (0, vF.k)(tF, IF.cores), TF = (0, qF.jsx)("div", {
         className: "MemberCoresPageMessage",
-        children: (0, Lk.jsx)("div", {
+        children: (0, qF.jsx)("div", {
           className: "MemberCoresPageMessageText",
-          children: Pk("memberCores:noCores")
+          children: RF("memberCores:noCores")
         })
       });
-      return (0, Lk.jsxs)("div", {
+      return (0, qF.jsxs)("div", {
         className: "MemberCoresPage",
-        children: [(0, Lk.jsx)("div", {
+        children: [(0, qF.jsx)("div", {
           className: "MemberCoresPageBackground",
-          children: (0, Lk.jsx)("div", {
+          children: (0, qF.jsx)("div", {
             className: "MemberCoresPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${Jk})`
+              backgroundImage: `url(${uF})`
             }
           })
-        }), (0, Lk.jsx)("div", {
+        }), (0, qF.jsx)("div", {
           className: "MemberCoresPageHeader",
-          children: (0, Lk.jsx)(nk.b, {
-            onClick: Kk,
-            children: null === ak ? Pk("general:back") : Pk("memberCores:backToGame", {
-              game: ak.gameName
+          children: (0, qF.jsx)(CF.c, {
+            onClick: mF,
+            children: null === IF ? RF("general:back") : RF("memberCores:backToGame", {
+              game: IF.gameName
             })
           })
-        }), (0, Lk.jsxs)("div", {
+        }), (0, qF.jsxs)("div", {
           className: "MemberCoresPageBody",
-          children: [(0, Lk.jsx)("h1", {
+          children: [(0, qF.jsx)("h1", {
             className: "MemberCoresPageTitle FullyFancyText",
-            children: Pk("memberCores:title")
-          }), Ak && (0, Lk.jsx)("div", {
+            children: RF("memberCores:title")
+          }), OF && (0, qF.jsx)("div", {
             className: "MemberCoresPageMessage",
-            children: (0, Lk.jsx)(jk.b, {})
-          }), null === Tk && !Ak && (0, Lk.jsxs)("div", {
+            children: (0, qF.jsx)(rF.c, {})
+          }), null === tF && !OF && (0, qF.jsxs)("div", {
             className: "MemberCoresPageMessage",
-            children: [(0, Lk.jsx)(Zk.c, {
+            children: [(0, qF.jsx)(NF.b, {
               name: "face-dizzy"
-            }), (0, Lk.jsx)("div", {
+            }), (0, qF.jsx)("div", {
               className: "MemberCoresPageMessageText",
-              children: Pk("memberCores:loadFailed")
-            }), (0, Lk.jsx)(nk.d, {
+              children: RF("memberCores:loadFailed")
+            }), (0, qF.jsx)(CF.d, {
               className: "MemberCoresButton",
-              loading: bk,
+              loading: hF,
               onClick: () => {
-                tk(!0), hk.d.refresh().finally((() => {
-                  tk(!1)
+                zF(!0), VF.c.refresh().finally((() => {
+                  zF(!1)
                 }))
               },
-              children: Pk("general:tryAgain")
+              children: RF("general:tryAgain")
             })]
-          }), null !== Tk && (0, Lk.jsxs)(Lk.Fragment, {
-            children: [(Tk.ownedCores > 0 || null !== Sk.subscription || Sk.loadFailed) && (0, Lk.jsxs)("section", {
+          }), null !== tF && (0, qF.jsxs)(qF.Fragment, {
+            children: [(tF.ownedCores > 0 || null !== kF.subscription || kF.loadFailed) && (0, qF.jsxs)("section", {
               className: "MemberCoresSummary",
-              children: [Tk.ownedCores > 0 && (0, Lk.jsx)("div", {
+              children: [tF.ownedCores > 0 && (0, qF.jsx)("div", {
                 className: "MemberCoresCount",
-                children: (0, Lk.jsx)(Ck.d, {
-                  mine: Tk,
+                children: (0, qF.jsx)(wF.c, {
+                  mine: tF,
                   amountClassName: "MemberCoresCountFree"
                 })
-              }), (0, Lk.jsx)(Mk.b, {
-                management: Sk,
-                backsMemberships: Bk.length > 0
-              }), (null === (gk = null !== Dk && void 0 !== Dk ? Dk : uk) || void 0 === gk ? void 0 : gk.subscription.actions.planChangedToday) && (0, Lk.jsx)("div", {
+              }), (0, qF.jsx)(AF.b, {
+                management: kF,
+                backsMemberships: BF.length > 0
+              }), (null === (bF = null !== nF && void 0 !== nF ? nF : PF) || void 0 === bF ? void 0 : bF.subscription.actions.planChangedToday) && (0, qF.jsx)("div", {
                 className: "MemberCoresNote",
-                children: Pk(Uk.h)
+                children: RF(eF.i)
               })]
-            }), Fk && (0, Lk.jsxs)("div", {
+            }), YF && (0, qF.jsxs)("div", {
               className: "MemberCoresReturn",
-              children: [(0, Lk.jsx)(nk.k, {
+              children: [(0, qF.jsx)(CF.i, {
                 className: "MemberCoresButton MemberCoresReturnToJoin",
                 analyticsClick: {
                   id: "creator_purchase.back_to_join",
-                  value: ak.sku
+                  value: IF.sku
                 },
-                onClick: Kk,
-                children: Pk("memberCores:backToGame", {
-                  game: ak.gameName
+                onClick: mF,
+                children: RF("memberCores:backToGame", {
+                  game: IF.gameName
                 })
-              }), (0, Lk.jsx)("div", {
+              }), (0, qF.jsx)("div", {
                 className: "MemberCoresNote",
-                children: Pk("memberCores:joinOnReturn", {
-                  membership: ak.membership
+                children: RF("memberCores:joinOnReturn", {
+                  membership: IF.membership
                 })
               })]
-            }), null !== Dk && (0, Lk.jsx)(wk, {
-              management: Sk,
-              renewalMoves: Dk,
-              ownedCores: Tk.ownedCores,
-              delegations: Bk
-            }), Bk.length > 0 && (0, Lk.jsxs)("section", {
+            }), null !== nF && (0, qF.jsx)(DF, {
+              management: kF,
+              renewalMoves: nF,
+              ownedCores: tF.ownedCores,
+              delegations: BF
+            }), BF.length > 0 && (0, qF.jsxs)("section", {
               className: "MemberCoresSection",
-              children: [(0, Lk.jsx)("h2", {
+              children: [(0, qF.jsx)("h2", {
                 className: "MemberCoresSectionTitle",
-                children: Pk("memberCores:memberships")
-              }), zk && (0, Lk.jsx)("div", {
+                children: RF("memberCores:memberships")
+              }), lF && (0, qF.jsx)("div", {
                 className: "MemberCoresNote",
-                children: Pk("memberCores:coresEnded")
-              }), (0, Lk.jsx)("div", {
+                children: RF("memberCores:coresEnded")
+              }), (0, qF.jsx)("div", {
                 className: "MemberCoresList",
-                children: Bk.map((kk => {
-                  var mk;
-                  return (0, Lk.jsx)(qk.c, {
-                    delegation: kk,
-                    endsAt: null !== (mk = Nk.get(kk.delegationId)) && void 0 !== mk ? mk : null
-                  }, kk.delegationId)
+                children: BF.map((FF => {
+                  var LF;
+                  return (0, qF.jsx)(MF.e, {
+                    delegation: FF,
+                    endsAt: null !== (LF = oF.get(FF.delegationId)) && void 0 !== LF ? LF : null
+                  }, FF.delegationId)
                 }))
               })]
-            }), null !== uk && (0, Lk.jsx)(Ek.b, {
-              upgrading: uk,
-              startOnCores: fk,
+            }), null !== PF && (0, qF.jsx)(WF.b, {
+              upgrading: PF,
+              startOnCores: xF,
               saysWhyClosed: !1
-            }), Wk && (0, Lk.jsx)(ik, {
-              noneSold: yk ? rk : null,
-              startOnCores: fk,
-              loadingLevels: null !== (Rk = null === Vk || void 0 === Vk ? void 0 : Vk.levels) && void 0 !== Rk ? Rk : []
-            }), yk && !Wk && rk, (Vk || Tk.freeCores > 0) && !Fk && (0, Lk.jsx)(Ok, {
-              whereToLook: Tk.freeCores > 0
+            }), sF && (0, qF.jsx)(gF, {
+              noneSold: jF ? TF : null,
+              startOnCores: xF,
+              loadingLevels: null !== (aF = null === SF || void 0 === SF ? void 0 : SF.levels) && void 0 !== aF ? aF : []
+            }), jF && !sF && TF, (SF || tF.freeCores > 0) && !YF && (0, qF.jsx)(cF, {
+              whereToLook: tF.freeCores > 0
             })]
           })]
         })]
       })
     }
   },
-  10072: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => hk
+  10028: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => VF
     });
-    var Qk = Gk(1424);
+    var EF = yF(1469);
 
-    function hk(kk, mk, Gk) {
-      const hk = (0, Qk.o)(kk, mk),
-        ck = Gk.map((kk => {
+    function VF(FF, LF, yF) {
+      const VF = (0, EF.q)(FF, LF),
+        UF = yF.map((FF => {
           let {
-            membershipName: mk,
-            game: Gk
-          } = kk;
-          return null === Gk ? mk : (0, Qk.y)(hk, "memberCores:membershipInGame", {
-            membership: mk,
-            game: Gk.name
+            membershipName: LF,
+            game: yF
+          } = FF;
+          return null === yF ? LF : (0, EF.A)(VF, "memberCores:membershipInGame", {
+            membership: LF,
+            game: yF.name
           })
         }));
-      return new Intl.ListFormat(hk, {
+      return new Intl.ListFormat(VF, {
         type: "conjunction"
-      }).format(ck)
+      }).format(UF)
     }
   },
-  9981: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Hk
+  9932: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => pF
     });
-    var Qk = Gk(68),
-      hk = Gk(1991),
-      ck = Gk(2579),
-      xk = Gk(1298);
+    var EF = yF(70),
+      VF = yF(2014),
+      UF = yF(2639),
+      ZF = yF(1309);
 
-    function Hk() {
-      const kk = (0, hk.n)();
-      (0, Qk.useEffect)((() => {
-        ck.gameBridge.send("leaveGame", {
+    function pF() {
+      const FF = (0, VF.l)();
+      (0, EF.useEffect)((() => {
+        UF.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), xk.f.close({
+        }), ZF.e.close({
           gameState: "landingPage"
         })
-      }), [kk.key])
+      }), [FF.key])
     }
   },
-  9976: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Jk
+  9923: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => uF
     });
-    var Qk = Gk(763),
-      hk = Gk(1976),
-      ck = Gk(6983),
-      xk = Gk(9981),
-      Hk = Gk(1355);
+    var EF = yF(725),
+      VF = yF(2001),
+      UF = yF(7023),
+      ZF = yF(9932),
+      pF = yF(1374);
 
-    function Jk() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-      const mk = (0, hk.useNavigatePreserveSearch)(),
+    function uF() {
+      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+      const LF = (0, VF.useNavigatePreserveSearch)(),
         {
-          userContext: Gk
-        } = (0, Hk.b)();
-      (0, xk.b)();
-      const Jk = () => {
-        const ck = (0, hk.getPreviousLocation)();
-        null !== kk ? mk(ck === kk ? -1 : kk) : null === ck || ck.startsWith("/play") ? mk((0, Qk.d)({
-          name: Gk.getPlayerName()
-        })) : mk(-1)
+          userContext: yF
+        } = (0, pF.e)();
+      (0, ZF.d)();
+      const uF = () => {
+        const UF = (0, VF.getPreviousLocation)();
+        null !== FF ? LF(UF === FF ? -1 : FF) : null === UF || UF.startsWith("/play") ? LF((0, EF.g)({
+          name: yF.getPlayerName()
+        })) : LF(-1)
       };
-      return (0, ck.c)(Jk), Jk
+      return (0, UF.b)(uF), uF
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

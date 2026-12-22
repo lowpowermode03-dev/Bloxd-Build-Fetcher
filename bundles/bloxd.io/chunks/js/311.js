@@ -1,338 +1,338 @@
 export const id = 311;
 export const ids = [311];
 export const modules = {
-  44035: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Qk,
-      c: () => hk
+  44116: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => EF,
+      e: () => VF
     });
-    const Qk = "The world isn't loaded, so no blocks can be seen.",
-      hk = "The world isn't loaded, so nothing in it can be seen."
+    const EF = "The world isn't loaded, so no blocks can be seen.",
+      VF = "The world isn't loaded, so nothing in it can be seen."
   },
-  43981: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Xk,
-      h: () => pk,
-      i: () => lk,
-      j: () => Uk
+  44063: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => GF,
+      d: () => QF,
+      e: () => vF,
+      g: () => eF
     });
-    var Qk = Gk(27),
-      hk = Gk(43988),
-      ck = Gk(41787),
-      xk = Gk(43995),
-      Hk = Gk(43975),
-      Jk = Gk(44002),
-      dk = Gk(44010);
+    var EF = yF(22),
+      VF = yF(44070),
+      UF = yF(41917),
+      ZF = yF(44074),
+      pF = yF(44061),
+      uF = yF(44080),
+      HF = yF(44092);
 
-    function Zk(kk) {
-      var mk, Gk;
-      const Qk = (0, ck.i)();
-      return Qk ? null === (mk = (0, hk.d)(Qk.api, kk[0], kk[1], kk[2])) || void 0 === mk || null === (Gk = mk.persisted) || void 0 === Gk ? void 0 : Gk.shared : void 0
+    function NF(FF) {
+      var LF, yF;
+      const EF = (0, UF.h)();
+      return EF ? null === (LF = (0, VF.b)(EF.api, FF[0], FF[1], FF[2])) || void 0 === LF || null === (yF = LF.persisted) || void 0 === yF ? void 0 : yF.shared : void 0
     }
 
-    function jk(kk) {
-      return `${kk[0]},${kk[1]},${kk[2]}`
+    function rF(FF) {
+      return `${FF[0]},${FF[1]},${FF[2]}`
     }
-    const Mk = new Map;
-    let nk = null,
-      ek = 0;
+    const AF = new Map;
+    let CF = null,
+      JF = 0;
 
-    function Xk() {
-      return ek
+    function GF() {
+      return JF
     }
 
-    function Uk(kk) {
-      const mk = null !== nk && nk.key === jk(kk.pos) ? nk.type : null;
-      if (null === mk) return kk;
-      let Gk = null;
-      if ("Iron" === mk) {
+    function eF(FF) {
+      const LF = null !== CF && CF.key === rF(FF.pos) ? CF.type : null;
+      if (null === LF) return FF;
+      let yF = null;
+      if ("Iron" === LF) {
         const {
-          cachedPasskey: mk,
-          ...Qk
-        } = gk(kk.pos);
-        Gk = {
-          IH: null !== mk && void 0 !== mk ? mk : [0, 0, 0, 0],
-          ...Qk
+          cachedPasskey: LF,
+          ...EF
+        } = bF(FF.pos);
+        yF = {
+          Zp: null !== LF && void 0 !== LF ? LF : [0, 0, 0, 0],
+          ...EF
         }
       }
       return {
-        ...kk,
-        type: mk,
-        ironChest: Gk
+        ...FF,
+        type: LF,
+        ironChest: yF
       }
     }
 
-    function gk(kk) {
-      const mk = Zk(kk),
-        Gk = null === mk || void 0 === mk ? void 0 : mk.ownerDbId,
-        Qk = function(kk) {
-          var mk;
-          let Gk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zk(kk);
-          const Qk = jk(kk),
-            hk = Mk.get(Qk);
-          return hk ? hk.lastOpened < (null !== (mk = null === Gk || void 0 === Gk ? void 0 : Gk.passkeyLastUpdated) && void 0 !== mk ? mk : 0) ? (Mk.delete(Qk), null) : [...hk.IH] : null
-        }(kk, mk);
-      return void 0 === Gk ? {
-        cachedPasskey: Qk
+    function bF(FF) {
+      const LF = NF(FF),
+        yF = null === LF || void 0 === LF ? void 0 : LF.ownerDbId,
+        EF = function(FF) {
+          var LF;
+          let yF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : NF(FF);
+          const EF = rF(FF),
+            VF = AF.get(EF);
+          return VF ? VF.lastOpened < (null !== (LF = null === yF || void 0 === yF ? void 0 : yF.passkeyLastUpdated) && void 0 !== LF ? LF : 0) ? (AF.delete(EF), null) : [...VF.Zp] : null
+        }(FF, LF);
+      return void 0 === yF ? {
+        cachedPasskey: EF
       } : {
-        ownerDbId: Gk,
-        cachedPasskey: Qk
+        ownerDbId: yF,
+        cachedPasskey: EF
       }
-    }(0, dk.p)(xk.e, (kk => {
-      const mk = (0, Jk.d)(xk.e, kk);
-      if (!(0, Jk.b)(mk) || mk.Em) return;
-      if (ek++, !mk.Sm || null === mk.am) return void(nk = null);
-      const Gk = jk(mk.am);
-      nk = {
-        key: Gk,
-        type: mk.Dm
-      }, null !== mk.wm && Mk.set(Gk, {
-        IH: [...mk.wm],
+    }(0, HF.l)(ZF.b, (FF => {
+      const LF = (0, uF.g)(ZF.b, FF);
+      if (!(0, uF.c)(LF) || LF.nL) return;
+      if (JF++, !LF.fL || null === LF.kL) return void(CF = null);
+      const yF = rF(LF.kL);
+      CF = {
+        key: yF,
+        type: LF.XL
+      }, null !== LF.PL && AF.set(yF, {
+        Zp: [...LF.PL],
         lastOpened: Date.now()
       })
-    })), (0, dk.h)((() => {
-      Mk.clear(), nk = null, ek++
-    })), (0, dk.l)((() => {
-      Qk.l.Ij("gameConnectionResumed"), null !== nk && (nk = null, ek++, Qk.l.Ij("chestToggleFromServer", !1, !0))
+    })), (0, HF.h)((() => {
+      AF.clear(), CF = null, JF++
+    })), (0, HF.k)((() => {
+      EF.j.Hr("gameConnectionResumed"), null !== CF && (CF = null, JF++, EF.j.Hr("chestToggleFromServer", !1, !0))
     }));
-    const lk = {
+    const vF = {
         boardEditRequested: {
-          watch: kk => (0, Qk.n)("EditBoard", (mk => {
+          watch: FF => (0, EF.l)("EditBoard", (LF => {
             let {
-              pos: Gk
-            } = mk;
-            if (null === Gk) return void kk(null);
-            const Qk = (0, ck.i)(),
-              hk = (0, ck.p)();
-            Qk && hk && kk(hk.readBoardToEdit(Qk.api, Qk.chunks, Gk))
+              pos: yF
+            } = LF;
+            if (null === yF) return void FF(null);
+            const EF = (0, UF.h)(),
+              VF = (0, UF.x)();
+            EF && VF && FF(VF.readBoardToEdit(EF.api, EF.chunks, yF))
           }))
         },
         ironChestOpenRequested: {
-          watch: kk => (0, Qk.n)("OpenIronChest", (mk => {
+          watch: FF => (0, EF.l)("OpenIronChest", (LF => {
             let {
-              pos: Gk
-            } = mk;
-            kk(function(kk) {
+              pos: yF
+            } = LF;
+            FF(function(FF) {
               return {
-                pos: kk,
-                ...gk(kk)
+                pos: FF,
+                ...bF(FF)
               }
-            }(Gk))
+            }(yF))
           }))
         }
       },
-      pk = {
-        writeOnBoard(kk) {
-          var mk;
+      QF = {
+        writeOnBoard(FF) {
+          var LF;
           let {
-            pos: Gk,
-            text: Qk,
-            wJ: hk,
-            textSize: xk
-          } = kk;
-          null === (mk = (0, ck.i)()) || void 0 === mk || mk.send(Hk.b.UpdateBoard, (0, Hk.V)({
-            DJ: Gk,
-            aJ: Qk,
-            wJ: hk,
-            EJ: xk
+            pos: yF,
+            text: EF,
+            bu: VF,
+            textSize: ZF
+          } = FF;
+          null === (LF = (0, UF.h)()) || void 0 === LF || LF.send(pF.d.UpdateBoard, (0, pF._)({
+            Gu: yF,
+            eu: EF,
+            bu: VF,
+            vu: ZF
           }))
         },
-        writeBook(kk) {
-          var mk;
+        writeBook(FF) {
+          var LF;
           let {
-            pages: Gk,
-            title: Qk,
-            published: hk
-          } = kk;
-          null === (mk = (0, ck.i)()) || void 0 === mk || mk.send(Hk.b.UpdateBook, (0, Hk.Z)({
-            Zj: Gk,
-            jj: Qk,
-            Mj: hk
+            pages: yF,
+            title: EF,
+            published: VF
+          } = FF;
+          null === (LF = (0, UF.h)()) || void 0 === LF || LF.send(pF.d.UpdateBook, (0, pF.ab)({
+            lN: yF,
+            ON: EF,
+            jN: VF
           }))
         },
-        writeNameTag(kk) {
-          var mk;
-          null === (mk = (0, ck.i)()) || void 0 === mk || mk.send(Hk.b.UpdateNameTag, kk)
+        writeNameTag(FF) {
+          var LF;
+          null === (LF = (0, UF.h)()) || void 0 === LF || LF.send(pF.d.UpdateNameTag, FF)
         },
-        setCustomLobbyBlock(kk) {
+        setCustomLobbyBlock(FF) {
           let {
-            pos: mk,
-            blockName: Gk
-          } = kk;
-          const Qk = (0, ck.p)(),
-            hk = (0, ck.i)();
-          Qk && hk && hk.send(Hk.b.SetCustomLobbyBlock, (0, Hk.J)({
-            vH: Qk.blockIdOf(Gk),
-            TH: mk
+            pos: LF,
+            blockName: yF
+          } = FF;
+          const EF = (0, UF.x)(),
+            VF = (0, UF.h)();
+          EF && VF && VF.send(pF.d.SetCustomLobbyBlock, (0, pF.S)({
+            Hp: EF.blockIdOf(yF),
+            pp: LF
           }))
         }
       }
   },
-  44026: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => jk,
-      e: () => xk,
-      h: () => Zk
+  44106: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => rF,
+      f: () => ZF,
+      i: () => NF
     });
-    var Qk = Gk(43969),
-      hk = Gk(7773),
-      ck = Gk(41787);
+    var EF = yF(44048),
+      VF = yF(7739),
+      UF = yF(41917);
 
-    function xk() {
-      var kk;
-      const mk = null === (kk = (0, ck.i)()) || void 0 === kk ? void 0 : kk.api.localId;
-      return void 0 === mk || mk === Qk._c ? null : String(mk)
+    function ZF() {
+      var FF;
+      const LF = null === (FF = (0, UF.h)()) || void 0 === FF ? void 0 : FF.api.localId;
+      return void 0 === LF || LF === EF.Wc ? null : String(LF)
     }
-    const Hk = new Set;
-    let Jk = null;
+    const pF = new Set;
+    let uF = null;
 
-    function dk() {
-      const kk = (0, ck.i)();
-      if (null === kk) return;
-      let mk = null;
-      for (const Qk of Hk) try {
-        Qk.follow(kk)
-      } catch (Gk) {
-        mk ??= {
-          error: Gk
+    function HF() {
+      const FF = (0, UF.h)();
+      if (null === FF) return;
+      let LF = null;
+      for (const EF of pF) try {
+        EF.follow(FF)
+      } catch (yF) {
+        LF ??= {
+          error: yF
         }
       }
-      if (null !== mk) throw mk.error
+      if (null !== LF) throw LF.error
     }
 
-    function Zk(kk) {
-      let mk = null,
-        Gk = null,
-        Qk = !1;
-      const xk = {
-        follow(hk) {
-          if (Qk || hk === mk) return;
-          const ck = Gk;
-          if (mk = hk, Gk = null, null === ck || void 0 === ck || ck(), Qk) return;
-          const xk = kk(hk);
-          Qk ? xk() : Gk = xk
+    function NF(FF) {
+      let LF = null,
+        yF = null,
+        EF = !1;
+      const ZF = {
+        follow(VF) {
+          if (EF || VF === LF) return;
+          const UF = yF;
+          if (LF = VF, yF = null, null === UF || void 0 === UF || UF(), EF) return;
+          const ZF = FF(VF);
+          EF ? ZF() : yF = ZF
         }
       };
-      Hk.add(xk), Jk ??= (0, hk.u)(dk);
-      const Zk = () => {
-          var kk;
-          (Qk = !0, Hk.delete(xk), 0 === Hk.size) && (null === (kk = Jk) || void 0 === kk || kk(), Jk = null);
-          const hk = Gk;
-          mk = null, Gk = null, null === hk || void 0 === hk || hk()
+      pF.add(ZF), uF ??= (0, VF.y)(HF);
+      const NF = () => {
+          var FF;
+          (EF = !0, pF.delete(ZF), 0 === pF.size) && (null === (FF = uF) || void 0 === FF || FF(), uF = null);
+          const VF = yF;
+          LF = null, yF = null, null === VF || void 0 === VF || VF()
         },
-        jk = (0, ck.i)();
-      if (null !== jk) try {
-        xk.follow(jk)
-      } catch (Mk) {
-        throw Zk(), Mk
+        rF = (0, UF.h)();
+      if (null !== rF) try {
+        ZF.follow(rF)
+      } catch (AF) {
+        throw NF(), AF
       }
-      return Zk
+      return NF
     }
 
-    function jk(kk, mk, Gk) {
+    function rF(FF, LF, yF) {
       return {
         current: () => {
-          const Gk = (0, ck.i)();
-          return null === Gk ? mk : kk(Gk)()
+          const yF = (0, UF.h)();
+          return null === yF ? LF : FF(yF)()
         },
-        watch: mk => Zk((Qk => {
-          const hk = kk(Qk);
-          let ck = hk();
-          return mk(ck), Gk((() => {
-            const kk = hk();
-            kk !== ck && (ck = kk, mk(kk))
+        watch: LF => NF((EF => {
+          const VF = FF(EF);
+          let UF = VF();
+          return LF(UF), yF((() => {
+            const FF = VF();
+            FF !== UF && (UF = FF, LF(FF))
           }))
         }))
       }
     }
   },
-  44019: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => dk
+  44097: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => HF
     });
-    var Qk = Gk(41787),
-      hk = Gk(44026),
-      ck = Gk(44031);
+    var EF = yF(41917),
+      VF = yF(44106),
+      UF = yF(44113);
 
-    function xk() {
-      var kk, mk;
-      return null !== (kk = null === (mk = (0, Qk.i)()) || void 0 === mk ? void 0 : mk.itemBridgeSources) && void 0 !== kk ? kk : ck.b
+    function ZF() {
+      var FF, LF;
+      return null !== (FF = null === (LF = (0, EF.h)()) || void 0 === LF ? void 0 : LF.itemBridgeSources) && void 0 !== FF ? FF : UF.b
     }
 
-    function Hk(kk) {
+    function pF(FF) {
       return {
-        current: () => xk().states[kk].current(),
-        watch: mk => (0, hk.h)((Gk => {
-          const Qk = Gk.itemBridgeSources.states[kk];
-          return mk(Qk.current()), Qk.watch(mk)
+        current: () => ZF().states[FF].current(),
+        watch: LF => (0, VF.i)((yF => {
+          const EF = yF.itemBridgeSources.states[FF];
+          return LF(EF.current()), EF.watch(LF)
         }))
       }
     }
 
-    function Jk(kk) {
+    function uF(FF) {
       return {
-        watch: mk => (0, hk.h)((Gk => Gk.itemBridgeSources.events[kk].watch(mk)))
+        watch: LF => (0, VF.i)((yF => yF.itemBridgeSources.events[FF].watch(LF)))
       }
     }
-    const dk = {
+    const HF = {
       states: {
-        inventory: Hk("inventory"),
-        hotbar: Hk("hotbar"),
-        crafting: Hk("crafting"),
-        heldItemAim: Hk("heldItemAim")
+        inventory: pF("inventory"),
+        hotbar: pF("hotbar"),
+        crafting: pF("crafting"),
+        heldItemAim: pF("heldItemAim")
       },
       events: {
-        hotbarSlotRequested: Jk("hotbarSlotRequested"),
-        hotbarScrolled: Jk("hotbarScrolled"),
-        numberKeyPressed: Jk("numberKeyPressed"),
-        inventoryDropRequested: Jk("inventoryDropRequested"),
-        chestToggled: Jk("chestToggled"),
-        chestRefreshed: Jk("chestRefreshed"),
-        inventorySynced: Jk("inventorySynced"),
-        enchantingTableOpened: Jk("enchantingTableOpened")
+        hotbarSlotRequested: uF("hotbarSlotRequested"),
+        hotbarScrolled: uF("hotbarScrolled"),
+        numberKeyPressed: uF("numberKeyPressed"),
+        inventoryDropRequested: uF("inventoryDropRequested"),
+        chestToggled: uF("chestToggled"),
+        chestRefreshed: uF("chestRefreshed"),
+        inventorySynced: uF("inventorySynced"),
+        enchantingTableOpened: uF("enchantingTableOpened")
       },
       commands: {
-        selectHotbarSlot: kk => xk().commands.selectHotbarSlot(kk),
-        removeInventoryItem: kk => xk().commands.removeInventoryItem(kk),
-        swapInventorySlots: kk => xk().commands.swapInventorySlots(kk),
-        moveInventoryItem: kk => xk().commands.moveInventoryItem(kk),
-        quickMoveInventoryItem: kk => xk().commands.quickMoveInventoryItem(kk),
-        closeChest: kk => xk().commands.closeChest(kk),
-        focusCrafting: kk => xk().commands.focusCrafting(kk),
-        craftRecipe: kk => xk().commands.craftRecipe(kk),
-        salvageItem: kk => xk().commands.salvageItem(kk),
-        enchantItem: kk => xk().commands.enchantItem(kk)
+        selectHotbarSlot: FF => ZF().commands.selectHotbarSlot(FF),
+        removeInventoryItem: FF => ZF().commands.removeInventoryItem(FF),
+        swapInventorySlots: FF => ZF().commands.swapInventorySlots(FF),
+        moveInventoryItem: FF => ZF().commands.moveInventoryItem(FF),
+        quickMoveInventoryItem: FF => ZF().commands.quickMoveInventoryItem(FF),
+        closeChest: FF => ZF().commands.closeChest(FF),
+        focusCrafting: FF => ZF().commands.focusCrafting(FF),
+        craftRecipe: FF => ZF().commands.craftRecipe(FF),
+        salvageItem: FF => ZF().commands.salvageItem(FF),
+        enchantItem: FF => ZF().commands.enchantItem(FF)
       },
       queries: {
-        enchantingOffer: kk => xk().queries.enchantingOffer(kk)
+        enchantingOffer: FF => ZF().queries.enchantingOffer(FF)
       }
     }
   },
-  44031: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Jk
+  44113: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => uF
     });
-    var Qk = Gk(44035),
-      hk = Gk(42455);
+    var EF = yF(44116),
+      VF = yF(42555);
 
-    function ck(kk) {
+    function UF(FF) {
       return {
-        current: () => kk,
+        current: () => FF,
         watch: () => () => {}
       }
     }
 
-    function xk() {}
-    const Hk = Object.freeze([0, 0, 0]),
-      Jk = {
+    function ZF() {}
+    const pF = Object.freeze([0, 0, 0]),
+      uF = {
         states: {
-          health: ck({
+          health: UF({
             health: null,
             maxHealth: null,
             shield: null,
             maxShield: null
           }),
-          inventory: ck({
+          inventory: UF({
             player: [],
             chestOrCreative: [],
             chest: null,
@@ -340,59 +340,59 @@ export const modules = {
             selectedSlot: 0,
             freeSlots: 0
           }),
-          hotbar: ck({
+          hotbar: UF({
             items: [],
             ammo: 0,
             selectedSlot: null
           }),
-          stationItems: ck({
+          stationItems: UF({
             enchantable: {},
             salvageable: {}
           }),
-          itemInfo: ck({}),
-          creativeVisibility: ck({
+          itemInfo: UF({}),
+          creativeVisibility: UF({
             publicLobby: !1,
             shownInGame: {}
           }),
-          aura: ck(null),
-          heldItemAim: ck({
+          aura: UF(null),
+          heldItemAim: UF({
             gun: !1,
             aimable: !1,
             chargeName: null,
             dashName: null
           }),
-          crouching: ck(!1),
-          gliderBoostFuel: ck(0),
-          flight: ck({
+          crouching: UF(!1),
+          gliderBoostFuel: UF(0),
+          flight: UF({
             canFly: !1,
             flying: !1
           }),
-          crafting: ck({
+          crafting: UF({
             focus: null,
             recipes: [],
             detail: null
           }),
-          players: ck({
+          players: UF({
             ids: [],
             byId: {},
             localId: null
           }),
-          lobbyLeaderboardRows: ck({}),
-          fullInventory: ck(!1),
-          crosshairTarget: ck({
+          lobbyLeaderboardRows: UF({}),
+          fullInventory: UF(!1),
+          crosshairTarget: UF({
             interactPrompt: null,
             blockText: null,
             neededTool: null
           }),
-          localPlayerAlive: ck(!0),
-          freeCamera: ck({
+          localPlayerAlive: UF(!0),
+          freeCamera: UF({
             allowed: !1,
             movesFly: !1
           }),
-          replay: ck(null),
-          replayEdits: ck(null),
-          replayRecorder: ck(hk.c),
-          replayVideoExporting: ck(!1)
+          replay: UF(null),
+          replayEdits: UF(null),
+          replayRecorder: UF(VF.b),
+          replayVideoExporting: UF(!1)
         },
         events: {
           hotbarSlotRequested: {
@@ -457,92 +457,92 @@ export const modules = {
           }
         },
         commands: {
-          selectHotbarSlot: xk,
+          selectHotbarSlot: ZF,
           removeInventoryItem: () => !1,
           swapInventorySlots: () => !1,
           moveInventoryItem: () => !1,
           quickMoveInventoryItem: () => null,
-          closeChest: xk,
-          setInventoryOpen: xk,
-          changeIronChestPasskey: xk,
-          dragReplayCamera: xk,
-          applyTemporaryThirdPerson: xk,
-          holdEmoteWheel: xk,
-          recordFlyingMiddleText: xk,
-          focusCrafting: xk,
+          closeChest: ZF,
+          setInventoryOpen: ZF,
+          changeIronChestPasskey: ZF,
+          dragReplayCamera: ZF,
+          applyTemporaryThirdPerson: ZF,
+          holdEmoteWheel: ZF,
+          recordFlyingMiddleText: ZF,
+          focusCrafting: ZF,
           craftRecipe: () => ({
-            UH: 0,
-            AJ: null,
+            xZ: 0,
+            ku: null,
             amountAddedToSlot: 0
           }),
           salvageItem: () => !1,
-          enchantItem: xk,
-          setShopOpen: xk,
-          buyShopItem: xk,
-          saveBedwarsQuickBuy: xk,
-          setLobbyPromoShown: xk,
-          lobbyManage: xk,
+          enchantItem: ZF,
+          setShopOpen: ZF,
+          buyShopItem: ZF,
+          saveBedwarsQuickBuy: ZF,
+          setLobbyPromoShown: ZF,
+          lobbyManage: ZF,
           sendChatMessage: () => !1,
-          ignorePlayer: xk,
-          reportPlayer: xk,
-          reportWorldCodeChat: xk,
-          requestDiscordReportKey: xk,
-          reportLobbyOrGame: xk,
-          playEmote: xk,
-          updateMyCosmetic: xk,
-          writeOnBoard: xk,
-          writeBook: xk,
-          writeNameTag: xk,
-          setCustomLobbyBlock: xk,
-          openIronChest: xk,
-          sendCodeCollab: xk,
-          clickCodeBlock: xk,
-          bindCustomButtonKeys: xk,
-          pressCustomButton: xk,
-          moveReplayFreecam: xk,
-          holdReplayFreecamVertical: xk,
-          respawn: xk,
-          wakeUp: xk,
-          requestLeaderboard: xk,
-          completeTask: xk,
-          setServerCookie: xk,
-          achievementRequest: xk,
-          answerUiRequest: xk,
-          chooseRewardedAd: xk,
-          answerCreatorPurchase: xk,
-          setCameraZoom: xk,
-          setFreeCameraMovesFly: xk,
-          setBlockHighlight: xk,
-          setCrosshairInteractPrompt: xk,
-          setLookSensitivity: xk,
-          replayAction: xk,
-          setReplayPlaying: xk,
-          seekReplay: xk,
-          setReplayCameraMode: xk,
-          syncReplayCameraMode: xk,
-          setReplayCameraKeyframe: xk,
-          moveReplayCameraKeyframe: xk,
-          deleteReplayCameraKeyframes: xk,
-          setReplayPlaybackMark: xk,
-          playReplayFromStart: xk,
+          ignorePlayer: ZF,
+          reportPlayer: ZF,
+          reportWorldCodeChat: ZF,
+          requestDiscordReportKey: ZF,
+          reportLobbyOrGame: ZF,
+          playEmote: ZF,
+          updateMyCosmetic: ZF,
+          writeOnBoard: ZF,
+          writeBook: ZF,
+          writeNameTag: ZF,
+          setCustomLobbyBlock: ZF,
+          openIronChest: ZF,
+          sendCodeCollab: ZF,
+          clickCodeBlock: ZF,
+          bindCustomButtonKeys: ZF,
+          pressCustomButton: ZF,
+          moveReplayFreecam: ZF,
+          holdReplayFreecamVertical: ZF,
+          respawn: ZF,
+          wakeUp: ZF,
+          requestLeaderboard: ZF,
+          completeTask: ZF,
+          setServerCookie: ZF,
+          achievementRequest: ZF,
+          answerUiRequest: ZF,
+          chooseRewardedAd: ZF,
+          answerCreatorPurchase: ZF,
+          setCameraZoom: ZF,
+          setFreeCameraMovesFly: ZF,
+          setBlockHighlight: ZF,
+          setCrosshairInteractPrompt: ZF,
+          setLookSensitivity: ZF,
+          replayAction: ZF,
+          setReplayPlaying: ZF,
+          seekReplay: ZF,
+          setReplayCameraMode: ZF,
+          syncReplayCameraMode: ZF,
+          setReplayCameraKeyframe: ZF,
+          moveReplayCameraKeyframe: ZF,
+          deleteReplayCameraKeyframes: ZF,
+          setReplayPlaybackMark: ZF,
+          playReplayFromStart: ZF,
           cropReplay: () => !1,
-          holdReplayForShaderPackFailure: xk,
-          exportReplayVideo: xk,
-          toggleRecording: xk,
-          saveClip: xk,
-          setRecorderPrefs: xk,
-          setReplayViewerOpen: xk
+          holdReplayForShaderPackFailure: ZF,
+          exportReplayVideo: ZF,
+          toggleRecording: ZF,
+          saveClip: ZF,
+          setRecorderPrefs: ZF,
+          setReplayViewerOpen: ZF
         },
         queries: {
           enchantingOffer: () => ({
             perks: [],
             options: []
           }),
-          worldCodeAiChunk: () => Qk.b,
-          worldCodeAiGameState: () => Qk.c
+          worldCodeAiChunk: () => EF.b,
+          worldCodeAiGameState: () => EF.e
         },
         lookups: {
-          localPos: () => Hk,
+          localPos: () => pF,
           targetedBlockPos: () => null,
           blockAtViewPoint: () => null,
           momentumFrac: () => 0,
@@ -560,368 +560,368 @@ export const modules = {
         }
       }
   },
-  43971: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => ik,
-      c: () => Lk,
-      d: () => Ik,
-      e: () => Pk,
-      f: () => Ck
+  44053: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => gF,
+      g: () => qF,
+      h: () => fF,
+      i: () => RF,
+      k: () => wF
     });
-    var Qk = Gk(44042),
-      hk = Gk(434),
-      ck = Gk(2600),
-      xk = Gk(2612),
-      Hk = Gk(6291),
-      Jk = Gk(42463),
-      dk = Gk(1724),
-      Zk = Gk(41787),
-      jk = Gk(7637),
-      Mk = Gk(4210),
-      nk = Gk(43975),
-      ek = Gk(43981),
-      Xk = Gk(44019);
-    let Uk = null;
+    var EF = yF(44121),
+      VF = yF(419),
+      UF = yF(2669),
+      ZF = yF(2679),
+      pF = yF(6283),
+      uF = yF(42561),
+      HF = yF(1765),
+      NF = yF(41917),
+      rF = yF(7639),
+      AF = yF(4195),
+      CF = yF(44061),
+      JF = yF(44063),
+      GF = yF(44097);
+    let eF = null;
 
-    function gk(kk) {
-      const mk = new Map,
-        Gk = Gk => {
-          if ("string" !== typeof Gk) return;
-          let Qk = mk.get(Gk);
-          return void 0 === Qk && (Qk = kk(Gk), void 0 !== Qk && mk.set(Gk, Qk)), Qk
+    function bF(FF) {
+      const LF = new Map,
+        yF = yF => {
+          if ("string" !== typeof yF) return;
+          let EF = LF.get(yF);
+          return void 0 === EF && (EF = FF(yF), void 0 !== EF && LF.set(yF, EF)), EF
         };
       return new Proxy({}, {
-        get: (kk, mk) => Gk(mk),
-        has: (kk, mk) => void 0 !== Gk(mk)
+        get: (FF, LF) => yF(LF),
+        has: (FF, LF) => void 0 !== yF(LF)
       })
     }
 
-    function lk(kk) {
-      const mk = (0, Hk.e)(kk);
-      return void 0 !== mk && (0, Hk.f)(mk) === kk
+    function vF(FF) {
+      const LF = (0, pF.e)(FF);
+      return void 0 !== LF && (0, pF.h)(LF) === FF
     }
 
-    function pk(kk) {
-      var mk;
-      const Gk = null === (mk = (0, Zk.i)()) || void 0 === mk ? void 0 : mk.tables;
-      if (void 0 === Gk || !lk(kk)) return;
-      const Qk = {
-          displayName: Gk.getDisplayName(kk)
+    function QF(FF) {
+      var LF;
+      const yF = null === (LF = (0, NF.h)()) || void 0 === LF ? void 0 : LF.tables;
+      if (void 0 === yF || !vF(FF)) return;
+      const EF = {
+          displayName: yF.getDisplayName(FF)
         },
-        hk = Gk.getItemStat(kk, "description");
-      void 0 !== hk && null !== hk && (Qk.description = hk);
+        VF = yF.getItemStat(FF, "description");
+      void 0 !== VF && null !== VF && (EF.description = VF);
       const {
-        rootName: ck
-      } = Gk.getMetaInfo(kk);
-      ck !== kk && (Qk.rootName = ck);
-      const xk = Gk.getItemStat(kk, "armourReduction");
-      return void 0 !== xk && null !== xk && (Qk.armourReduction = xk), Qk
-    }(0, Zk.s)((kk => {
-      Uk = kk
+        rootName: UF
+      } = yF.getMetaInfo(FF);
+      UF !== FF && (EF.rootName = UF);
+      const ZF = yF.getItemStat(FF, "armourReduction");
+      return void 0 !== ZF && null !== ZF && (EF.armourReduction = ZF), EF
+    }(0, NF.A)((FF => {
+      eF = FF
     }));
-    const qk = (0, xk.g)("DisplayName", "Description");
+    const MF = (0, ZF.g)("DisplayName", "Description");
 
-    function Ck() {
-      return Boolean(ck.c.get("useInventory") && ck.c.get("useFullInventory"))
+    function wF() {
+      return Boolean(UF.c.get("useInventory") && UF.c.get("useFullInventory"))
     }
-    let Rk = null;
-    const Pk = {
+    let aF = null;
+    const RF = {
         inventory: function() {
-          const kk = Xk.b.states.inventory;
-          let mk = null;
-          const Gk = kk => {
-            var Gk;
-            return null === kk.chest ? kk : ((null === (Gk = mk) || void 0 === Gk ? void 0 : Gk.from) === kk && mk.chestVersion === (0, ek.d)() || (mk = {
-              from: kk,
-              chestVersion: (0, ek.d)(),
+          const FF = GF.e.states.inventory;
+          let LF = null;
+          const yF = FF => {
+            var yF;
+            return null === FF.chest ? FF : ((null === (yF = LF) || void 0 === yF ? void 0 : yF.from) === FF && LF.chestVersion === (0, JF.b)() || (LF = {
+              from: FF,
+              chestVersion: (0, JF.b)(),
               view: {
-                ...kk,
-                chest: (0, ek.j)(kk.chest)
+                ...FF,
+                chest: (0, JF.g)(FF.chest)
               }
-            }), mk.view)
+            }), LF.view)
           };
           return {
-            current: () => Gk(kk.current()),
-            watch: mk => kk.watch((kk => {
-              mk(Gk(kk))
+            current: () => yF(FF.current()),
+            watch: LF => FF.watch((FF => {
+              LF(yF(FF))
             }))
           }
         }(),
-        crafting: Xk.b.states.crafting,
+        crafting: GF.e.states.crafting,
         stationItems: {
           current() {
-            var kk;
-            return (null === (kk = Rk) || void 0 === kk ? void 0 : kk.namesVersion) !== (0, Hk.j)() && (Rk = {
-              namesVersion: (0, Hk.j)(),
+            var FF;
+            return (null === (FF = aF) || void 0 === FF ? void 0 : FF.namesVersion) !== (0, pF.l)() && (aF = {
+              namesVersion: (0, pF.l)(),
               items: {
-                enchantable: gk((kk => {
-                  const mk = (0, Hk.e)(kk);
-                  return void 0 !== mk && null !== Uk && Uk.enchantmentPerksOf(mk).length > 0 || void 0
+                enchantable: bF((FF => {
+                  const LF = (0, pF.e)(FF);
+                  return void 0 !== LF && null !== eF && eF.enchantmentPerksOf(LF).length > 0 || void 0
                 })),
-                salvageable: gk((kk => !(!lk(kk) || null === (0, Jk.b)(kk)) || void 0))
+                salvageable: bF((FF => !(!vF(FF) || null === (0, uF.c)(FF)) || void 0))
               }
-            }), Rk.items
+            }), aF.items
           },
           watch: () => () => {}
         },
         itemInfo: function() {
-          let kk = null;
-          const mk = () => {
-            var mk;
-            return (null === (mk = kk) || void 0 === mk ? void 0 : mk.namesVersion) !== (0, Hk.j)() && (kk = {
-              namesVersion: (0, Hk.j)(),
-              infos: gk(pk)
-            }), kk.infos
+          let FF = null;
+          const LF = () => {
+            var LF;
+            return (null === (LF = FF) || void 0 === LF ? void 0 : LF.namesVersion) !== (0, pF.l)() && (FF = {
+              namesVersion: (0, pF.l)(),
+              infos: bF(QF)
+            }), FF.infos
           };
           return {
-            current: mk,
-            watch: Gk => (0, xk.s)((Qk => {
-              Qk.some(qk) && (kk = null, Gk(mk()))
+            current: LF,
+            watch: yF => (0, ZF.t)((EF => {
+              EF.some(MF) && (FF = null, yF(LF()))
             }))
           }
         }(),
-        creativeVisibility: (0, xk.l)((function() {
-          const kk = {};
-          for (const hk of null !== (mk = null === (Gk = Uk) || void 0 === Gk ? void 0 : Gk.creativeItemIds()) && void 0 !== mk ? mk : []) {
-            var mk, Gk, xk, Jk;
-            const dk = (0, Hk.f)(hk);
-            if (void 0 === dk) continue;
-            const Zk = null !== (xk = ck.c.get((0, Qk.f)(dk, "showInCreativeInven"))) && void 0 !== xk ? xk : null === (Jk = Uk) || void 0 === Jk ? void 0 : Jk.showInCreativeInvenOf(hk);
-            "boolean" === typeof Zk && (kk[dk] = Zk)
+        creativeVisibility: (0, ZF.l)((function() {
+          const FF = {};
+          for (const VF of null !== (LF = null === (yF = eF) || void 0 === yF ? void 0 : yF.creativeItemIds()) && void 0 !== LF ? LF : []) {
+            var LF, yF, ZF, uF;
+            const HF = (0, pF.h)(VF);
+            if (void 0 === HF) continue;
+            const NF = null !== (ZF = UF.c.get((0, EF.i)(HF, "showInCreativeInven"))) && void 0 !== ZF ? ZF : null === (uF = eF) || void 0 === uF ? void 0 : uF.showInCreativeInvenOf(VF);
+            "boolean" === typeof NF && (FF[HF] = NF)
           }
           return {
-            publicLobby: (0, hk.t)((0, dk.c)().lobbyName),
-            shownInGame: kk
+            publicLobby: (0, VF.v)((0, HF.b)().lobbyName),
+            shownInGame: FF
           }
-        }), ["connectedGameChanged"], (0, xk.g)("ShowInCreativeInven")),
-        fullInventory: (0, xk.l)(Ck, [], (0, xk.k)("useInventory", "useFullInventory"))
+        }), ["connectedGameChanged"], (0, ZF.g)("ShowInCreativeInven")),
+        fullInventory: (0, ZF.l)(wF, [], (0, ZF.i)("useInventory", "useFullInventory"))
       },
-      Lk = {
-        inventoryDropRequested: Xk.b.events.inventoryDropRequested,
-        chestToggled: Xk.b.events.chestToggled,
-        chestRefreshed: Xk.b.events.chestRefreshed,
-        inventorySynced: Xk.b.events.inventorySynced,
-        enchantingTableOpened: Xk.b.events.enchantingTableOpened
+      qF = {
+        inventoryDropRequested: GF.e.events.inventoryDropRequested,
+        chestToggled: GF.e.events.chestToggled,
+        chestRefreshed: GF.e.events.chestRefreshed,
+        inventorySynced: GF.e.events.inventorySynced,
+        enchantingTableOpened: GF.e.events.enchantingTableOpened
       },
-      ik = {
-        removeInventoryItem: Xk.b.commands.removeInventoryItem,
-        swapInventorySlots: Xk.b.commands.swapInventorySlots,
-        moveInventoryItem: Xk.b.commands.moveInventoryItem,
-        quickMoveInventoryItem: Xk.b.commands.quickMoveInventoryItem,
-        closeChest: Xk.b.commands.closeChest,
-        setInventoryOpen(kk) {
-          (0, jk.j)(Mk.z.InventoryOpen, kk ? Mk.z.InventoryOpen : 0)
+      gF = {
+        removeInventoryItem: GF.e.commands.removeInventoryItem,
+        swapInventorySlots: GF.e.commands.swapInventorySlots,
+        moveInventoryItem: GF.e.commands.moveInventoryItem,
+        quickMoveInventoryItem: GF.e.commands.quickMoveInventoryItem,
+        closeChest: GF.e.commands.closeChest,
+        setInventoryOpen(FF) {
+          (0, rF.e)(AF.s.InventoryOpen, FF ? AF.s.InventoryOpen : 0)
         },
-        focusCrafting: Xk.b.commands.focusCrafting,
-        craftRecipe: Xk.b.commands.craftRecipe,
-        salvageItem: Xk.b.commands.salvageItem,
-        enchantItem: Xk.b.commands.enchantItem,
-        changeIronChestPasskey(kk) {
-          var mk;
+        focusCrafting: GF.e.commands.focusCrafting,
+        craftRecipe: GF.e.commands.craftRecipe,
+        salvageItem: GF.e.commands.salvageItem,
+        enchantItem: GF.e.commands.enchantItem,
+        changeIronChestPasskey(FF) {
+          var LF;
           let {
-            pos: Gk,
-            IH: Qk
-          } = kk;
-          null === (mk = (0, Zk.i)()) || void 0 === mk || mk.send(nk.b.ChangeIronChestPasskey, (0, nk.i)({
-            am: Gk,
-            IH: Qk
+            pos: yF,
+            Zp: EF
+          } = FF;
+          null === (LF = (0, NF.h)()) || void 0 === LF || LF.send(CF.d.ChangeIronChestPasskey, (0, CF.m)({
+            kL: yF,
+            Zp: EF
           }))
         },
-        openIronChest(kk) {
-          var mk;
+        openIronChest(FF) {
+          var LF;
           let {
-            pos: Gk,
-            IH: Qk
-          } = kk;
-          null === (mk = (0, Zk.i)()) || void 0 === mk || mk.send(nk.b.OpenIronChest, (0, nk.A)({
-            am: Gk,
-            IH: Qk
+            pos: yF,
+            Zp: EF
+          } = FF;
+          null === (LF = (0, NF.h)()) || void 0 === LF || LF.send(CF.d.OpenIronChest, (0, CF.L)({
+            kL: yF,
+            Zp: EF
           }))
         }
       },
-      Ik = {
-        enchantingOffer: Xk.b.queries.enchantingOffer
+      fF = {
+        enchantingOffer: GF.e.queries.enchantingOffer
       }
   },
-  43988: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => dk,
-      f: () => Jk,
-      g: () => Hk
+  44070: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => HF,
+      e: () => uF,
+      f: () => pF
     });
-    var Qk = Gk(1494),
-      hk = Gk(43969);
-    const ck = new TextDecoder,
-      xk = new TextEncoder;
+    var EF = yF(1533),
+      VF = yF(44048);
+    const UF = new TextDecoder,
+      ZF = new TextEncoder;
 
-    function Hk(kk, mk) {
-      const Gk = kk.queries.entityName(mk);
-      if (Gk === hk.Hc) return;
-      const xk = kk.memoryData(kk.scratch(), 4 + Gk, 4, "entity_name's answer");
-      if (!xk) return;
-      const Hk = xk.getUint32(0, !0),
-        Jk = ck.decode(new Uint8Array(xk.buffer, xk.byteOffset + 4, Gk));
-      return (0, Qk.c)(Jk, !1, Hk === hk.Ld ? null : Hk)
+    function pF(FF, LF) {
+      const yF = FF.queries.entityName(LF);
+      if (yF === VF.Ac) return;
+      const ZF = FF.memoryData(FF.scratch(), 4 + yF, 4, "entity_name's answer");
+      if (!ZF) return;
+      const pF = ZF.getUint32(0, !0),
+        uF = UF.decode(new Uint8Array(ZF.buffer, ZF.byteOffset + 4, yF));
+      return (0, EF.e)(uF, !1, pF === VF.Ld ? null : pF)
     }
 
-    function Jk(kk, mk, Gk) {
-      const Qk = xk.encode(Gk);
-      if (Qk.length > hk.Gb) return !1;
-      const ck = kk.memoryView(Uint8Array, kk.scratch(), Qk.length, "has_effect's name");
-      return !!ck && (ck.set(Qk), 1 === kk.queries.hasEffect(mk, Qk.length))
+    function uF(FF, LF, yF) {
+      const EF = ZF.encode(yF);
+      if (EF.length > VF.xb) return !1;
+      const UF = FF.memoryView(Uint8Array, FF.scratch(), EF.length, "has_effect's name");
+      return !!UF && (UF.set(EF), 1 === FF.queries.hasEffect(LF, EF.length))
     }
 
-    function dk(kk, mk, Gk, Qk) {
-      const xk = kk.queries.blockData(mk, Gk, Qk);
-      if (xk === hk.Hc) return;
-      const Hk = kk.memoryView(Uint8Array, kk.scratch(), xk, "block_data's answer");
-      return Hk ? JSON.parse(ck.decode(Hk)) : void 0
+    function HF(FF, LF, yF, EF) {
+      const ZF = FF.queries.blockData(LF, yF, EF);
+      if (ZF === VF.Ac) return;
+      const pF = FF.memoryView(Uint8Array, FF.scratch(), ZF, "block_data's answer");
+      return pF ? JSON.parse(UF.decode(pF)) : void 0
     }
   },
-  41746: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Qk,
-      g: () => Zk,
-      h: () => xk,
-      l: () => hk,
-      o: () => Hk,
-      r: () => dk
+  41883: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => EF,
+      f: () => NF,
+      i: () => ZF,
+      m: () => VF,
+      p: () => pF,
+      q: () => HF
     });
-    class Qk extends Error {
+    class EF extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function hk(kk) {
-      return kk instanceof RangeError && /call stack/i.test(kk.message) || kk instanceof Error && "InternalError" === kk.name && /recursion/i.test(kk.message)
+    function VF(FF) {
+      return FF instanceof RangeError && /call stack/i.test(FF.message) || FF instanceof Error && "InternalError" === FF.name && /recursion/i.test(FF.message)
     }
-    const ck = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const UF = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function xk(kk) {
-      var mk;
-      return kk instanceof WebAssembly.RuntimeError || kk instanceof Qk || hk(kk) && ck.test(null !== (mk = kk.stack) && void 0 !== mk ? mk : "")
-    }
-
-    function Hk(kk, mk) {
-      if (xk(kk)) throw kk;
-      console.error(mk, kk)
+    function ZF(FF) {
+      var LF;
+      return FF instanceof WebAssembly.RuntimeError || FF instanceof EF || VF(FF) && UF.test(null !== (LF = FF.stack) && void 0 !== LF ? LF : "")
     }
 
-    function Jk(kk, mk, Gk, hk, ck) {
-      if (mk % hk !== 0 || mk + Gk > kk.byteLength) throw new Qk(`${ck}: ${Gk} bytes at ${mk}, ${hk}-aligned, outside ${kk.byteLength} bytes of memory`)
+    function pF(FF, LF) {
+      if (ZF(FF)) throw FF;
+      console.error(LF, FF)
     }
 
-    function dk(kk, mk, Gk, Qk, hk) {
-      return 0 === Gk ? null : (Jk(mk, Gk, Qk * kk.BYTES_PER_ELEMENT, kk.BYTES_PER_ELEMENT, hk), new kk(mk, Gk, Qk))
+    function uF(FF, LF, yF, VF, UF) {
+      if (LF % VF !== 0 || LF + yF > FF.byteLength) throw new EF(`${UF}: ${yF} bytes at ${LF}, ${VF}-aligned, outside ${FF.byteLength} bytes of memory`)
     }
 
-    function Zk(kk, mk, Gk, Qk, hk) {
-      return 0 === mk ? null : (Jk(kk, mk, Gk, Qk, hk), new DataView(kk, mk, Gk))
+    function HF(FF, LF, yF, EF, VF) {
+      return 0 === yF ? null : (uF(LF, yF, EF * FF.BYTES_PER_ELEMENT, FF.BYTES_PER_ELEMENT, VF), new FF(LF, yF, EF))
+    }
+
+    function NF(FF, LF, yF, EF, VF) {
+      return 0 === LF ? null : (uF(FF, LF, yF, EF, VF), new DataView(FF, LF, yF))
     }
   },
-  41787: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Qk,
-      g: () => gk,
-      i: () => Xk,
-      j: () => Uk,
-      k: () => Mk,
-      m: () => nk,
-      p: () => Zk,
-      s: () => jk,
-      t: () => ek
+  41917: (FF, LF, yF) => {
+    yF.d(LF, {
+      A: () => rF,
+      D: () => JF,
+      d: () => EF,
+      f: () => bF,
+      h: () => GF,
+      l: () => eF,
+      p: () => AF,
+      t: () => CF,
+      x: () => NF
     });
-    class Qk extends Error {
-      constructor(kk) {
-        super(`the join's code did not load: ${kk instanceof Error?kk.message:String(kk)}`, {
-          cause: kk
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === kk || void 0 === kk ? void 0 : kk.request
+    class EF extends Error {
+      constructor(FF) {
+        super(`the join's code did not load: ${FF instanceof Error?FF.message:String(FF)}`, {
+          cause: FF
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === FF || void 0 === FF ? void 0 : FF.request
       }
     }
-    let hk = null,
-      ck = null,
-      xk = null;
-    const Hk = [];
-    let Jk = null;
+    let VF = null,
+      UF = null,
+      ZF = null;
+    const pF = [];
+    let uF = null;
 
-    function dk(kk, mk) {
+    function HF(FF, LF) {
       try {
-        kk(mk)
-      } catch (Gk) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", Gk)
+        FF(LF)
+      } catch (yF) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", yF)
       }
     }
 
-    function Zk() {
-      return Jk
+    function NF() {
+      return uF
     }
 
-    function jk(kk) {
-      null === Jk ? Hk.push(kk) : dk(kk, Jk)
+    function rF(FF) {
+      null === uF ? pF.push(FF) : HF(FF, uF)
     }
 
-    function Mk(kk) {
-      return hk ??= Promise.all([Gk.e(100), Gk.e(133), Gk.e(221), Gk.e(104), Gk.e(259), Gk.e(162), Gk.e(303), Gk.e(288), Gk.e(131), Gk.e(343), Gk.e(344), Gk.e(109), Gk.e(110), Gk.e(285), Gk.e(166), Gk.e(263), Gk.e(58), Gk.e(122), Gk.e(345), Gk.e(331), Gk.e(302), Gk.e(346), Gk.e(80)]).then((() => Gk(45242))).then((mk => {
-        mk.loadAudio(kk), Jk = mk;
-        for (const kk of Hk.splice(0)) dk(kk, mk);
-        return mk
-      })).catch((kk => {
-        throw hk = null, kk
-      })), hk
+    function AF(FF) {
+      return VF ??= Promise.all([yF.e(100), yF.e(133), yF.e(221), yF.e(104), yF.e(259), yF.e(162), yF.e(303), yF.e(288), yF.e(131), yF.e(343), yF.e(344), yF.e(109), yF.e(110), yF.e(285), yF.e(166), yF.e(263), yF.e(58), yF.e(122), yF.e(345), yF.e(331), yF.e(302), yF.e(346), yF.e(80)]).then((() => yF(45379))).then((LF => {
+        LF.loadAudio(FF), uF = LF;
+        for (const FF of pF.splice(0)) HF(FF, LF);
+        return LF
+      })).catch((FF => {
+        throw VF = null, FF
+      })), VF
     }
-    async function nk(kk, mk) {
+    async function CF(FF, LF) {
       try {
-        const Gk = await Mk(kk);
-        await Gk.loadClientGame(mk)
-      } catch (Gk) {
-        throw new Qk(Gk)
+        const yF = await AF(FF);
+        await yF.loadClientGame(LF)
+      } catch (yF) {
+        throw new EF(yF)
       }
     }
 
-    function ek(kk, mk) {
-      ck = {
-        running: kk,
-        shell: mk
+    function JF(FF, LF) {
+      UF = {
+        running: FF,
+        shell: LF
       }
     }
 
-    function Xk() {
-      return xk
+    function GF() {
+      return ZF
     }
-    async function Uk(kk) {
-      const mk = ck;
-      if ((null === mk || void 0 === mk ? void 0 : mk.running) !== kk) throw new Error("the core's session has ended");
-      const Gk = await Mk(mk.shell.audio).catch((kk => {
-        throw new Qk(kk)
+    async function eF(FF) {
+      const LF = UF;
+      if ((null === LF || void 0 === LF ? void 0 : LF.running) !== FF) throw new Error("the core's session has ended");
+      const yF = await AF(LF.shell.audio).catch((FF => {
+        throw new EF(FF)
       }));
-      if (null !== xk) return xk;
-      if (ck !== mk || kk.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (xk = Gk.startGameHost(kk, mk.shell), null === xk) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return xk
+      if (null !== ZF) return ZF;
+      if (UF !== LF || FF.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (ZF = yF.startGameHost(FF, LF.shell), null === ZF) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return ZF
     }
 
-    function gk() {
-      null !== xk && (null !== Jk ? Jk.endGameHost(xk) : xk.closeGame()), xk = null, ck = null
+    function bF() {
+      null !== ZF && (null !== uF ? uF.endGameHost(ZF) : ZF.closeGame()), ZF = null, UF = null
     }
   },
-  44042: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => ck,
-      f: () => Hk
+  44121: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => UF,
+      i: () => pF
     });
-    var Qk = Gk(450),
-      hk = Gk(9852);
-    const ck = new Set(hk.k),
-      xk = new Map;
+    var EF = yF(439),
+      VF = yF(9769);
+    const UF = new Set(VF.i),
+      ZF = new Map;
 
-    function Hk(kk, mk) {
-      let Gk = xk.get(mk);
-      void 0 === Gk && (Gk = new Map, xk.set(mk, Gk));
-      let hk = Gk.get(kk);
-      return void 0 === hk && (hk = `${kk}${(0,Qk.o)(mk)}`, Gk.set(kk, hk)), hk
+    function pF(FF, LF) {
+      let yF = ZF.get(LF);
+      void 0 === yF && (yF = new Map, ZF.set(LF, yF));
+      let VF = yF.get(FF);
+      return void 0 === VF && (VF = `${FF}${(0,EF.q)(LF)}`, yF.set(FF, VF)), VF
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

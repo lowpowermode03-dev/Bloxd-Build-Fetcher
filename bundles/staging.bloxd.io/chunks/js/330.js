@@ -1,44 +1,44 @@
 export const id = 330;
 export const ids = [330];
 export const modules = {
-  42862: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => dk
+  42967: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => HF
     });
-    var Qk = Gk(7258);
-    const hk = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
+    var EF = yF(7256);
+    const VF = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
 
-    function ck(kk) {
-      return new Promise(((mk, Gk) => {
-        kk.onsuccess = () => {
-          mk(kk.result)
-        }, kk.onerror = () => {
-          Gk(kk.error)
+    function UF(FF) {
+      return new Promise(((LF, yF) => {
+        FF.onsuccess = () => {
+          LF(FF.result)
+        }, FF.onerror = () => {
+          yF(FF.error)
         }
       }))
     }
 
-    function xk(kk) {
-      return new Promise(((mk, Gk) => {
-        kk.oncomplete = () => {
-          mk()
-        }, kk.onerror = () => {
-          Gk(kk.error)
-        }, kk.onabort = () => {
-          var mk;
-          Gk(null !== (mk = kk.error) && void 0 !== mk ? mk : new Error("IndexedDB transaction aborted"))
+    function ZF(FF) {
+      return new Promise(((LF, yF) => {
+        FF.oncomplete = () => {
+          LF()
+        }, FF.onerror = () => {
+          yF(FF.error)
+        }, FF.onabort = () => {
+          var LF;
+          yF(null !== (LF = FF.error) && void 0 !== LF ? LF : new Error("IndexedDB transaction aborted"))
         }
       }))
     }
 
-    function Hk(kk) {
-      return IDBKeyRange.bound([kk], [kk, []])
+    function pF(FF) {
+      return IDBKeyRange.bound([FF], [FF, []])
     }
 
-    function Jk(kk, mk) {
-      return IDBKeyRange.bound([kk, mk], [kk, mk, []])
+    function uF(FF, LF) {
+      return IDBKeyRange.bound([FF, LF], [FF, LF, []])
     }
-    class dk {
+    class HF {
       constructor() {
         this.db = null, this.opening = null, this.failed = !1, this.tailRecordings = new Set
       }
@@ -52,419 +52,419 @@ export const modules = {
           return !1
         }
       }
-      putRecording(kk) {
-        this.write(["recordings"], (mk => {
-          mk.objectStore("recordings").put(kk)
+      putRecording(FF) {
+        this.write(["recordings"], (LF => {
+          LF.objectStore("recordings").put(FF)
         }))
       }
-      putVideoSequence(kk, mk, Gk) {
-        this.write(["recordings", "videoSequences"], (Qk => {
-          Qk.objectStore("recordings").put(kk), Qk.objectStore("videoSequences").put({
-            recordingId: kk.recordingId,
-            segmentId: mk,
-            sequence: Gk
+      putVideoSequence(FF, LF, yF) {
+        this.write(["recordings", "videoSequences"], (EF => {
+          EF.objectStore("recordings").put(FF), EF.objectStore("videoSequences").put({
+            recordingId: FF.recordingId,
+            segmentId: LF,
+            sequence: yF
           })
         }))
       }
-      appendVideo(kk, mk) {
-        this.write(["videoHeaders", "videoChunks"], (Gk => {
-          Gk.objectStore("videoHeaders").put(kk);
-          const Qk = Gk.objectStore("videoChunks");
-          for (const kk of mk) Qk.put(kk)
+      appendVideo(FF, LF) {
+        this.write(["videoHeaders", "videoChunks"], (yF => {
+          yF.objectStore("videoHeaders").put(FF);
+          const EF = yF.objectStore("videoChunks");
+          for (const FF of LF) EF.put(FF)
         }))
       }
-      putVideoProgress(kk, mk) {
-        this.write(["videoProgress", "videoChunks"], (Gk => {
-          if (Gk.objectStore("videoProgress").put(kk), mk > 0) {
+      putVideoProgress(FF, LF) {
+        this.write(["videoProgress", "videoChunks"], (yF => {
+          if (yF.objectStore("videoProgress").put(FF), LF > 0) {
             const {
-              recordingId: Qk,
-              segmentId: hk
-            } = kk;
-            Gk.objectStore("videoChunks").delete(IDBKeyRange.bound([Qk, hk, 0], [Qk, hk, mk], !1, !0))
+              recordingId: EF,
+              segmentId: VF
+            } = FF;
+            yF.objectStore("videoChunks").delete(IDBKeyRange.bound([EF, VF, 0], [EF, VF, LF], !1, !0))
           }
         }))
       }
-      removeVideoChunks(kk, mk) {
-        this.write(["videoChunks"], (Gk => {
-          Gk.objectStore("videoChunks").delete(Jk(kk, mk))
+      removeVideoChunks(FF, LF) {
+        this.write(["videoChunks"], (yF => {
+          yF.objectStore("videoChunks").delete(uF(FF, LF))
         }))
       }
-      removeVideo(kk, mk) {
-        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (Gk => {
-          Gk.objectStore("videoHeaders").delete([kk, mk]), Gk.objectStore("videoChunks").delete(Jk(kk, mk)), Gk.objectStore("videoSequences").delete([kk, mk]), Gk.objectStore("videoProgress").delete([kk, mk])
+      removeVideo(FF, LF) {
+        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (yF => {
+          yF.objectStore("videoHeaders").delete([FF, LF]), yF.objectStore("videoChunks").delete(uF(FF, LF)), yF.objectStore("videoSequences").delete([FF, LF]), yF.objectStore("videoProgress").delete([FF, LF])
         }))
       }
-      putTelemetry(kk) {
-        this.write(["telemetry"], (mk => {
-          mk.objectStore("telemetry").put(kk)
+      putTelemetry(FF) {
+        this.write(["telemetry"], (LF => {
+          LF.objectStore("telemetry").put(FF)
         }))
       }
-      removeTelemetry(kk, mk) {
-        this.write(["telemetry"], (Gk => {
-          Gk.objectStore("telemetry").delete([kk, mk])
+      removeTelemetry(FF, LF) {
+        this.write(["telemetry"], (yF => {
+          yF.objectStore("telemetry").delete([FF, LF])
         }))
       }
-      putDom(kk) {
-        this.write(["dom"], (mk => {
-          mk.objectStore("dom").put(kk)
+      putDom(FF) {
+        this.write(["dom"], (LF => {
+          LF.objectStore("dom").put(FF)
         }))
       }
-      queueDom(kk, mk, Gk) {
-        this.write(["recordings", "dom", "domTail"], (Qk => {
-          Qk.objectStore("recordings").put(kk), Qk.objectStore("dom").put(mk), Qk.objectStore("domTail").delete(Jk(mk.recordingId, Gk))
-        }), (Qk => {
-          console.warn(`Session replay couldn't journal page recording chunk ${mk.sequence}; a closing tab may lose it.`, Qk), this.write(["recordings", "domTail"], (Qk => {
-            Qk.objectStore("recordings").put(kk), Qk.objectStore("domTail").delete(Jk(mk.recordingId, Gk))
+      queueDom(FF, LF, yF) {
+        this.write(["recordings", "dom", "domTail"], (EF => {
+          EF.objectStore("recordings").put(FF), EF.objectStore("dom").put(LF), EF.objectStore("domTail").delete(uF(LF.recordingId, yF))
+        }), (EF => {
+          console.warn(`Session replay couldn't journal page recording chunk ${LF.sequence}; a closing tab may lose it.`, EF), this.write(["recordings", "domTail"], (EF => {
+            EF.objectStore("recordings").put(FF), EF.objectStore("domTail").delete(uF(LF.recordingId, yF))
           }))
         }))
       }
-      putDomTail(kk) {
-        this.tailRecordings.add(kk.recordingId), this.write(["domTail"], (mk => {
-          mk.objectStore("domTail").put(kk)
+      putDomTail(FF) {
+        this.tailRecordings.add(FF.recordingId), this.write(["domTail"], (LF => {
+          LF.objectStore("domTail").put(FF)
         }))
       }
-      removeDomTail(kk, mk) {
-        this.write(["domTail"], (Gk => {
-          Gk.objectStore("domTail").delete(Jk(kk, mk))
+      removeDomTail(FF, LF) {
+        this.write(["domTail"], (yF => {
+          yF.objectStore("domTail").delete(uF(FF, LF))
         }))
       }
-      removeDom(kk, mk) {
-        this.write(["dom"], (Gk => {
-          Gk.objectStore("dom").delete([kk, mk])
+      removeDom(FF, LF) {
+        this.write(["dom"], (yF => {
+          yF.objectStore("dom").delete([FF, LF])
         }))
       }
-      putTimeline(kk) {
-        this.write(["timeline"], (mk => {
-          mk.objectStore("timeline").put(kk)
+      putTimeline(FF) {
+        this.write(["timeline"], (LF => {
+          LF.objectStore("timeline").put(FF)
         }))
       }
-      removeTimeline(kk, mk) {
-        0 !== mk.length && this.write(["timeline"], (Gk => {
-          const Qk = Gk.objectStore("timeline");
-          for (const hk of mk) Qk.delete([kk, hk])
+      removeTimeline(FF, LF) {
+        0 !== LF.length && this.write(["timeline"], (yF => {
+          const EF = yF.objectStore("timeline");
+          for (const VF of LF) EF.delete([FF, VF])
         }))
       }
       async listRecordings() {
-        const kk = await this.open();
-        return await ck(kk.transaction("recordings", "readonly").objectStore("recordings").getAll())
+        const FF = await this.open();
+        return await UF(FF.transaction("recordings", "readonly").objectStore("recordings").getAll())
       }
-      async read(kk) {
-        const mk = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
-          Gk = Hk(kk.recordingId),
-          Qk = kk => ck(mk.objectStore(kk).getAll(Gk)),
-          [hk, xk, Jk, dk, Zk, jk, Mk, nk] = await Promise.all([Qk("videoHeaders"), Qk("videoChunks"), Qk("videoSequences"), Qk("videoProgress"), Qk("telemetry"), Qk("dom"), Qk("domTail"), Qk("timeline")]);
+      async read(FF) {
+        const LF = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
+          yF = pF(FF.recordingId),
+          EF = FF => UF(LF.objectStore(FF).getAll(yF)),
+          [VF, ZF, uF, HF, NF, rF, AF, CF] = await Promise.all([EF("videoHeaders"), EF("videoChunks"), EF("videoSequences"), EF("videoProgress"), EF("telemetry"), EF("dom"), EF("domTail"), EF("timeline")]);
         return {
-          recording: kk,
-          telemetry: Zk,
-          dom: jk,
-          domTails: Mk,
-          timeline: nk,
-          video: hk.map((kk => {
-            var mk, Gk, Qk;
+          recording: FF,
+          telemetry: NF,
+          dom: rF,
+          domTails: AF,
+          timeline: CF,
+          video: VF.map((FF => {
+            var LF, yF, EF;
             return {
-              header: kk,
-              sequence: null !== (mk = null === (Gk = Jk.find((mk => mk.segmentId === kk.segmentId))) || void 0 === Gk ? void 0 : Gk.sequence) && void 0 !== mk ? mk : null,
-              progress: null !== (Qk = dk.find((mk => mk.segmentId === kk.segmentId))) && void 0 !== Qk ? Qk : null,
-              chunks: xk.filter((mk => mk.segmentId === kk.segmentId))
+              header: FF,
+              sequence: null !== (LF = null === (yF = uF.find((LF => LF.segmentId === FF.segmentId))) || void 0 === yF ? void 0 : yF.sequence) && void 0 !== LF ? LF : null,
+              progress: null !== (EF = HF.find((LF => LF.segmentId === FF.segmentId))) && void 0 !== EF ? EF : null,
+              chunks: ZF.filter((LF => LF.segmentId === FF.segmentId))
             }
           }))
         }
       }
-      async deleteRecording(kk) {
-        const mk = (await this.open()).transaction([...hk], "readwrite");
-        mk.objectStore("recordings").delete(kk);
-        for (const Gk of hk.slice(1)) mk.objectStore(Gk).delete(Hk(kk));
-        await xk(mk)
+      async deleteRecording(FF) {
+        const LF = (await this.open()).transaction([...VF], "readwrite");
+        LF.objectStore("recordings").delete(FF);
+        for (const yF of VF.slice(1)) LF.objectStore(yF).delete(pF(FF));
+        await ZF(LF)
       }
-      async forgetSent(kk, mk) {
-        const Gk = (await this.open()).transaction([...hk], "readwrite"),
+      async forgetSent(FF, LF) {
+        const yF = (await this.open()).transaction([...VF], "readwrite"),
           {
-            recordingId: Qk
-          } = kk;
-        Gk.objectStore("recordings").put(kk);
-        for (const hk of mk.videoSegmentIds) Gk.objectStore("videoHeaders").delete([Qk, hk]), Gk.objectStore("videoChunks").delete(Jk(Qk, hk)), Gk.objectStore("videoSequences").delete([Qk, hk]), Gk.objectStore("videoProgress").delete([Qk, hk]);
-        for (const hk of mk.telemetrySequences) Gk.objectStore("telemetry").delete([Qk, hk]);
-        for (const hk of mk.domSequences) Gk.objectStore("dom").delete([Qk, hk]);
-        for (const hk of mk.domTailChunks) Gk.objectStore("domTail").delete(Jk(Qk, hk));
-        for (const hk of mk.timelineUuids) Gk.objectStore("timeline").delete([Qk, hk]);
-        await xk(Gk)
+            recordingId: EF
+          } = FF;
+        yF.objectStore("recordings").put(FF);
+        for (const VF of LF.videoSegmentIds) yF.objectStore("videoHeaders").delete([EF, VF]), yF.objectStore("videoChunks").delete(uF(EF, VF)), yF.objectStore("videoSequences").delete([EF, VF]), yF.objectStore("videoProgress").delete([EF, VF]);
+        for (const VF of LF.telemetrySequences) yF.objectStore("telemetry").delete([EF, VF]);
+        for (const VF of LF.domSequences) yF.objectStore("dom").delete([EF, VF]);
+        for (const VF of LF.domTailChunks) yF.objectStore("domTail").delete(uF(EF, VF));
+        for (const VF of LF.timelineUuids) yF.objectStore("timeline").delete([EF, VF]);
+        await ZF(yF)
       }
-      write(kk, mk) {
-        let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : kk => {
-          this.fail(kk)
+      write(FF, LF) {
+        let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : FF => {
+          this.fail(FF)
         };
         if (this.failed) return;
-        const Qk = Qk => {
+        const EF = EF => {
           try {
-            var hk;
-            const ck = Qk.transaction(kk, "readwrite");
-            mk(ck), null === (hk = ck.commit) || void 0 === hk || hk.call(ck), xk(ck).catch(Gk)
-          } catch (ck) {
-            Gk(ck)
+            var VF;
+            const UF = EF.transaction(FF, "readwrite");
+            LF(UF), null === (VF = UF.commit) || void 0 === VF || VF.call(UF), ZF(UF).catch(yF)
+          } catch (UF) {
+            yF(UF)
           }
         };
-        null === this.db ? this.open().then(Qk, (kk => {
-          this.fail(kk)
-        })) : Qk(this.db)
+        null === this.db ? this.open().then(EF, (FF => {
+          this.fail(FF)
+        })) : EF(this.db)
       }
-      fail(kk) {
-        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", kk), this.dropTails())
+      fail(FF) {
+        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", FF), this.dropTails())
       }
       dropTails() {
         if (null === this.db || 0 === this.tailRecordings.size) return;
-        const kk = kk => {
-          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", kk)
+        const FF = FF => {
+          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", FF)
         };
         try {
-          const mk = this.db.transaction(["domTail"], "readwrite");
-          for (const kk of this.tailRecordings) mk.objectStore("domTail").delete(Hk(kk));
-          xk(mk).catch(kk)
-        } catch (mk) {
-          kk(mk)
+          const LF = this.db.transaction(["domTail"], "readwrite");
+          for (const FF of this.tailRecordings) LF.objectStore("domTail").delete(pF(FF));
+          ZF(LF).catch(FF)
+        } catch (LF) {
+          FF(LF)
         }
       }
       open() {
-        return this.opening ??= new Promise(((kk, mk) => {
-          const Gk = indexedDB.open(Qk.i, 5);
-          Gk.onupgradeneeded = kk => {
-            const mk = Gk.result;
-            kk.oldVersion < 1 && (mk.createObjectStore("recordings", {
+        return this.opening ??= new Promise(((FF, LF) => {
+          const yF = indexedDB.open(EF.i, 5);
+          yF.onupgradeneeded = FF => {
+            const LF = yF.result;
+            FF.oldVersion < 1 && (LF.createObjectStore("recordings", {
               keyPath: "recordingId"
-            }), mk.createObjectStore("videoHeaders", {
+            }), LF.createObjectStore("videoHeaders", {
               keyPath: ["recordingId", "segmentId"]
-            }), mk.createObjectStore("videoChunks", {
+            }), LF.createObjectStore("videoChunks", {
               keyPath: ["recordingId", "segmentId", "index"]
-            }), mk.createObjectStore("videoSequences", {
+            }), LF.createObjectStore("videoSequences", {
               keyPath: ["recordingId", "segmentId"]
-            }), mk.createObjectStore("telemetry", {
+            }), LF.createObjectStore("telemetry", {
               keyPath: ["recordingId", "sequence"]
-            })), kk.oldVersion < 2 && mk.createObjectStore("videoProgress", {
+            })), FF.oldVersion < 2 && LF.createObjectStore("videoProgress", {
               keyPath: ["recordingId", "segmentId"]
-            }), kk.oldVersion < 3 && mk.createObjectStore("dom", {
+            }), FF.oldVersion < 3 && LF.createObjectStore("dom", {
               keyPath: ["recordingId", "sequence"]
-            }), kk.oldVersion < 4 && mk.createObjectStore("domTail", {
+            }), FF.oldVersion < 4 && LF.createObjectStore("domTail", {
               keyPath: ["recordingId", "chunkIndex", "fromChar"]
-            }), mk.createObjectStore("timeline", {
+            }), LF.createObjectStore("timeline", {
               keyPath: ["recordingId", "uuid"]
             })
           };
-          let hk = !1;
-          Gk.onblocked = () => {
-            hk = !0, mk(new Error("An older tab holds the upload journal at an earlier version"))
-          }, Gk.onsuccess = () => {
-            hk ? Gk.result.close() : (this.db = Gk.result, this.db.onversionchange = () => {
-              var kk;
-              this.dropTails(), null === (kk = this.db) || void 0 === kk || kk.close(), this.db = null, this.opening = null
-            }, kk(Gk.result))
-          }, Gk.onerror = () => {
-            mk(Gk.error)
+          let VF = !1;
+          yF.onblocked = () => {
+            VF = !0, LF(new Error("An older tab holds the upload journal at an earlier version"))
+          }, yF.onsuccess = () => {
+            VF ? yF.result.close() : (this.db = yF.result, this.db.onversionchange = () => {
+              var FF;
+              this.dropTails(), null === (FF = this.db) || void 0 === FF || FF.close(), this.db = null, this.opening = null
+            }, FF(yF.result))
+          }, yF.onerror = () => {
+            LF(yF.error)
           }
         })), this.opening
       }
     }
   },
-  42829: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Jk,
-      g: () => ck,
-      h: () => Hk
+  42919: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => uF,
+      d: () => UF,
+      e: () => pF
     });
-    var Qk = Gk(42820);
-    const hk = new TextEncoder;
+    var EF = yF(42897);
+    const VF = new TextEncoder;
 
-    function ck(kk, mk) {
-      return new Blob([hk.encode(`${JSON.stringify(kk)}\n`), mk], {
+    function UF(FF, LF) {
+      return new Blob([VF.encode(`${JSON.stringify(FF)}\n`), LF], {
         type: "text/plain"
       })
     }
-    class xk {
-      constructor(kk, mk) {
-        let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.token = kk, this.relay = mk, this.nowMs = Gk, this.refused = !1, this.skipUntilMs = 0
+    class ZF {
+      constructor(FF, LF) {
+        let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.token = FF, this.relay = LF, this.nowMs = yF, this.refused = !1, this.skipUntilMs = 0
       }
-      async send(kk, mk, Gk, hk, xk) {
-        if (this.goesDirect(mk, Gk)) return null;
-        const Hk = ck({
+      async send(FF, LF, yF, VF, ZF) {
+        if (this.goesDirect(LF, yF)) return null;
+        const pF = UF({
             token: this.token,
-            contentType: Gk,
-            target: kk
-          }, mk),
-          Jk = {
+            contentType: yF,
+            target: FF
+          }, LF),
+          uF = {
             method: "POST",
             headers: {
               "Content-Type": "text/plain"
             },
-            body: Hk,
-            signal: hk
+            body: pF,
+            signal: VF
           };
-        let dk;
+        let HF;
         try {
-          const kk = mk.byteLength <= Qk.b ? await Qk.e.fetch(this.relay.url, Jk, Hk.size, Gk) : await fetch(this.relay.url, Jk);
-          if (!kk.ok) throw new Error(`HTTP ${kk.status}`);
-          if (dk = await kk.json(), "refused" !== dk.outcome && ("forwarded" !== dk.outcome || !Number.isInteger(dk.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(dk)}`)
-        } catch (Zk) {
-          if (!0 === (null === xk || void 0 === xk ? void 0 : xk.aborted)) throw Zk;
-          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", Zk), this.skipUntilMs = this.nowMs() + 12e4, null
+          const FF = LF.byteLength <= EF.c ? await EF.e.fetch(this.relay.url, uF, pF.size, yF) : await fetch(this.relay.url, uF);
+          if (!FF.ok) throw new Error(`HTTP ${FF.status}`);
+          if (HF = await FF.json(), "refused" !== HF.outcome && ("forwarded" !== HF.outcome || !Number.isInteger(HF.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(HF)}`)
+        } catch (NF) {
+          if (!0 === (null === ZF || void 0 === ZF ? void 0 : ZF.aborted)) throw NF;
+          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", NF), this.skipUntilMs = this.nowMs() + 12e4, null
         }
-        return "refused" === dk.outcome ? (console.info(`Session replay's part joiner refused to relay (${dk.reason}); uploading straight to storage.`), this.refused = !0, null) : dk.status
+        return "refused" === HF.outcome ? (console.info(`Session replay's part joiner refused to relay (${HF.reason}); uploading straight to storage.`), this.refused = !0, null) : HF.status
       }
-      beacon(kk, mk, Gk, Qk) {
-        if (this.goesDirect(mk, Gk)) return null;
-        const hk = ck({
+      beacon(FF, LF, yF, EF) {
+        if (this.goesDirect(LF, yF)) return null;
+        const VF = UF({
           token: this.token,
-          contentType: Gk,
-          target: kk
-        }, mk);
-        return Qk.sendUploadBeacon(this.relay.url, hk, hk.size)
+          contentType: yF,
+          target: FF
+        }, LF);
+        return EF.sendUploadBeacon(this.relay.url, VF, VF.size)
       }
-      goesDirect(kk, mk) {
-        return this.refused || this.nowMs() < this.skipUntilMs || kk.byteLength > this.relay.maxBytes || "video/mp4" === mk
+      goesDirect(FF, LF) {
+        return this.refused || this.nowMs() < this.skipUntilMs || FF.byteLength > this.relay.maxBytes || "video/mp4" === LF
       }
     }
 
-    function Hk(kk) {
-      return void 0 === (null === kk || void 0 === kk ? void 0 : kk.relay) ? null : new xk(kk.token, kk.relay)
+    function pF(FF) {
+      return void 0 === (null === FF || void 0 === FF ? void 0 : FF.relay) ? null : new ZF(FF.token, FF.relay)
     }
-    class Jk {
+    class uF {
       constructor() {
         this.relays = new Map
       }
-      for (kk) {
-        let mk = this.relays.get(kk.recordingId);
-        return void 0 === mk && (mk = Hk(kk.partJoiner), this.relays.set(kk.recordingId, mk)), mk
+      for (FF) {
+        let LF = this.relays.get(FF.recordingId);
+        return void 0 === LF && (LF = pF(FF.partJoiner), this.relays.set(FF.recordingId, LF)), LF
       }
     }
   },
-  42843: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => ek,
-      g: () => nk,
-      h: () => Jk
+  42930: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => JF,
+      g: () => CF,
+      h: () => uF
     });
-    var Qk = Gk(42820),
-      hk = Gk(1450),
-      ck = Gk(42837);
-    const xk = 1024;
+    var EF = yF(42897),
+      VF = yF(1494),
+      UF = yF(42927);
+    const ZF = 1024;
 
-    function Hk(kk) {
-      return 6e4 + Math.ceil(kk / 16384 * 1e3)
+    function pF(FF) {
+      return 6e4 + Math.ceil(FF / 16384 * 1e3)
     }
 
-    function Jk(kk, mk, Gk) {
-      const hk = new FormData;
-      let ck = mk.byteLength + xk;
-      for (const [xk, Hk] of Object.entries(kk.fields)) hk.append(xk, Hk), ck += (0, Qk.f)(xk) + (0, Qk.f)(Hk);
-      return hk.append("file", new Blob([mk], {
-        type: Gk
+    function uF(FF, LF, yF) {
+      const VF = new FormData;
+      let UF = LF.byteLength + ZF;
+      for (const [ZF, pF] of Object.entries(FF.fields)) VF.append(ZF, pF), UF += (0, EF.f)(ZF) + (0, EF.f)(pF);
+      return VF.append("file", new Blob([LF], {
+        type: yF
       })), {
-        form: hk,
-        byteLength: ck
+        form: VF,
+        byteLength: UF
       }
     }
 
-    function dk(kk, mk, Gk) {
-      return new ck.d(`Segment ${kk} failed with ${mk}${null===Gk?"":` (${Gk})`}`, mk, Gk)
+    function HF(FF, LF, yF) {
+      return new UF.b(`Segment ${FF} failed with ${LF}${null===yF?"":` (${yF})`}`, LF, yF)
     }
 
-    function Zk(kk) {
-      if (kk < 200 || kk > 299) throw dk("POST", kk, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
+    function NF(FF) {
+      if (FF < 200 || FF > 299) throw HF("POST", FF, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
     }
 
-    function jk(kk, mk) {
-      if ((kk < 200 || kk > 299) && (!mk || 412 !== kk)) throw dk("PUT", kk, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
+    function rF(FF, LF) {
+      if ((FF < 200 || FF > 299) && (!LF || 412 !== FF)) throw HF("PUT", FF, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
     }
-    async function Mk(kk) {
-      var mk, Gk;
-      if (kk.ok) return null;
-      let Qk;
+    async function AF(FF) {
+      var LF, yF;
+      if (FF.ok) return null;
+      let EF;
       try {
-        Qk = await kk.text()
-      } catch (hk) {
-        return console.warn("Session replay couldn't read storage's error answer", hk), null
+        EF = await FF.text()
+      } catch (VF) {
+        return console.warn("Session replay couldn't read storage's error answer", VF), null
       }
-      return null !== (mk = null === (Gk = /<Code>([^<]+)<\/Code>/.exec(Qk)) || void 0 === Gk ? void 0 : Gk[1]) && void 0 !== mk ? mk : null
+      return null !== (LF = null === (yF = /<Code>([^<]+)<\/Code>/.exec(EF)) || void 0 === yF ? void 0 : yF[1]) && void 0 !== LF ? LF : null
     }
-    class nk {
-      constructor(kk) {
-        var mk;
-        let Gk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.segmentUploadUrl = kk, this.deadline = void 0, this.relay = void 0, this.deadline = Gk.deadline, this.relay = null !== (mk = Gk.relay) && void 0 !== mk ? mk : null
+    class CF {
+      constructor(FF) {
+        var LF;
+        let yF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.segmentUploadUrl = FF, this.deadline = void 0, this.relay = void 0, this.deadline = yF.deadline, this.relay = null !== (LF = yF.relay) && void 0 !== LF ? LF : null
       }
-      requestPutUrl(kk) {
-        return this.presign(kk)
+      requestPutUrl(FF) {
+        return this.presign(FF)
       }
-      requestPostTargets(kk) {
-        return this.presign(kk)
+      requestPostTargets(FF) {
+        return this.presign(FF)
       }
-      async presign(kk) {
-        const mk = await fetch(this.segmentUploadUrl, {
+      async presign(FF) {
+        const LF = await fetch(this.segmentUploadUrl, {
           method: "POST",
           headers: {
             "Content-Type": "application/json"
           },
-          body: JSON.stringify(kk),
+          body: JSON.stringify(FF),
           signal: this.signal(6e4)
         });
-        if (!mk.ok) throw new ck.d(`Segment presign failed with ${mk.status}`, mk.status);
-        return await mk.json()
+        if (!LF.ok) throw new UF.b(`Segment presign failed with ${LF.status}`, LF.status);
+        return await LF.json()
       }
-      async put(kk, mk, Gk, hk) {
-        const ck = await this.sendThroughRelay({
+      async put(FF, LF, yF, VF) {
+        const UF = await this.sendThroughRelay({
           method: "PUT",
-          url: kk,
-          ifNoneMatch: hk
-        }, mk, Gk);
-        if (null !== ck) return void jk(ck, hk);
-        const xk = {
+          url: FF,
+          ifNoneMatch: VF
+        }, LF, yF);
+        if (null !== UF) return void rF(UF, VF);
+        const ZF = {
             method: "PUT",
             headers: {
-              "Content-Type": Gk,
-              ...hk ? {
+              "Content-Type": yF,
+              ...VF ? {
                 "If-None-Match": "*"
               } : {}
             },
-            body: mk,
-            signal: this.signal(Hk(mk.byteLength))
+            body: LF,
+            signal: this.signal(pF(LF.byteLength))
           },
-          Jk = mk.byteLength <= Qk.b ? await Qk.e.fetch(kk, xk, mk.byteLength, Gk) : await fetch(kk, xk);
-        jk(Jk.status, hk, await Mk(Jk))
+          uF = LF.byteLength <= EF.c ? await EF.e.fetch(FF, ZF, LF.byteLength, yF) : await fetch(FF, ZF);
+        rF(uF.status, VF, await AF(uF))
       }
-      async post(kk, mk, Gk) {
-        const hk = await this.sendThroughRelay({
+      async post(FF, LF, yF) {
+        const VF = await this.sendThroughRelay({
           method: "POST",
-          url: kk.url,
-          fields: kk.fields
-        }, mk, Gk);
-        if (null !== hk) return void Zk(hk);
+          url: FF.url,
+          fields: FF.fields
+        }, LF, yF);
+        if (null !== VF) return void NF(VF);
         const {
-          form: ck,
-          byteLength: xk
-        } = Jk(kk, mk, Gk), dk = {
+          form: UF,
+          byteLength: ZF
+        } = uF(FF, LF, yF), HF = {
           method: "POST",
-          body: ck,
-          signal: this.signal(Hk(xk))
-        }, jk = xk <= Qk.b ? await Qk.e.fetch(kk.url, dk, xk, Gk) : await fetch(kk.url, dk);
-        Zk(jk.status, await Mk(jk))
+          body: UF,
+          signal: this.signal(pF(ZF))
+        }, rF = ZF <= EF.c ? await EF.e.fetch(FF.url, HF, ZF, yF) : await fetch(FF.url, HF);
+        NF(rF.status, await AF(rF))
       }
-      async sendThroughRelay(kk, mk, Gk) {
-        return null === this.relay ? null : await this.relay.send(kk, mk, Gk, this.signal(Hk(mk.byteLength)), this.deadline)
+      async sendThroughRelay(FF, LF, yF) {
+        return null === this.relay ? null : await this.relay.send(FF, LF, yF, this.signal(pF(LF.byteLength)), this.deadline)
       }
-      signal(kk) {
-        const mk = (0, hk.A)(kk);
-        return void 0 === this.deadline ? mk : (0, hk.q)([this.deadline, mk])
+      signal(FF) {
+        const LF = (0, VF.C)(FF);
+        return void 0 === this.deadline ? LF : (0, VF.n)([this.deadline, LF])
       }
     }
-    class ek {
-      async requestPutUrl(kk) {
+    class JF {
+      async requestPutUrl(FF) {
         return {
           uploadUrl: "",
           ifNoneMatch: !1
         }
       }
-      async requestPostTargets(kk) {
+      async requestPostTargets(FF) {
         return {
           targets: Array.from({
-            length: kk.parts.count
+            length: FF.parts.count
           }, (() => ({
             url: "",
             fields: {}
@@ -480,36 +480,36 @@ export const modules = {
       }
     }
   },
-  42794: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => xk
+  42870: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => ZF
     });
-    var Qk = Gk(41397),
-      hk = Gk.n(Qk);
+    var EF = yF(41546),
+      VF = yF.n(EF);
 
-    function ck() {
-      return hk()('(()=>{var kk={8:(kk,mk,Gk)=>{function Qk(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function hk(kk){return kk instanceof Uint8Array&&(!Qk()||!Buffer.isBuffer(kk))}function ck(kk){return kk instanceof ArrayBuffer}function xk(kk){return!!Qk()&&Buffer.isBuffer(kk)}var Hk=Gk(14).b,Jk=Gk(23).c,dk="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";mk.b=function(kk){if(!hk(kk)&&!ck(kk)&&!xk(kk))throw new TypeError(dk);var mk=!1,Gk=!1;hk(kk)?mk=!0:ck(kk)&&(Gk=!0,kk=new Uint8Array(kk));var Qk,Hk,Zk,jk=new Jk(kk),Mk=jk.maxCompressedLength();if(mk?(Qk=new Uint8Array(Mk),Zk=jk.compressToBuffer(Qk)):Gk?(Qk=new ArrayBuffer(Mk),Hk=new Uint8Array(Qk),Zk=jk.compressToBuffer(Hk)):(Qk=Buffer.alloc(Mk),Zk=jk.compressToBuffer(Qk)),!Qk.slice){var nk=new Uint8Array(Array.prototype.slice.call(Qk,0,Zk));if(mk)return nk;if(Gk)return nk.buffer;throw new Error("Not implemented")}return Qk.slice(0,Zk)}},23:(kk,mk)=>{var Gk=new Array(15);function Qk(kk,mk){return 506832829*kk>>>mk}function hk(kk,mk){return kk[mk]+(kk[mk+1]<<8)+(kk[mk+2]<<16)+(kk[mk+3]<<24)}function ck(kk,mk,Gk){return kk[mk]===kk[Gk]&&kk[mk+1]===kk[Gk+1]&&kk[mk+2]===kk[Gk+2]&&kk[mk+3]===kk[Gk+3]}function xk(kk,mk,Gk,Qk,hk){return Gk<=60?(Qk[hk]=Gk-1<<2,hk+=1):Gk<256?(Qk[hk]=240,Qk[hk+1]=Gk-1,hk+=2):(Qk[hk]=244,Qk[hk+1]=Gk-1&255,Qk[hk+2]=Gk-1>>>8,hk+=3),function(kk,mk,Gk,Qk,hk){var ck;for(ck=0;ck<hk;ck++)Gk[Qk+ck]=kk[mk+ck]}(kk,mk,Qk,hk,Gk),hk+Gk}function Hk(kk,mk,Gk,Qk){return Qk<12&&Gk<2048?(kk[mk]=1+(Qk-4<<2)+(Gk>>>8<<5),kk[mk+1]=255&Gk,mk+2):(kk[mk]=2+(Qk-1<<2),kk[mk+1]=255&Gk,kk[mk+2]=Gk>>>8,mk+3)}function Jk(kk,mk,Gk,Qk){for(;Qk>=68;)mk=Hk(kk,mk,Gk,64),Qk-=64;return Qk>64&&(mk=Hk(kk,mk,Gk,60),Qk-=60),Hk(kk,mk,Gk,Qk)}function dk(kk,mk,Hk,dk,Zk){for(var jk=1;1<<jk<=Hk&&jk<=14;)jk+=1;var Mk=32-(jk-=1);"undefined"===typeof Gk[jk]&&(Gk[jk]=new Uint16Array(1<<jk));var nk,ek=Gk[jk];for(nk=0;nk<ek.length;nk++)ek[nk]=0;var Xk,Uk,gk,lk,pk,qk,Ck,Rk,Pk,Lk,ik=mk+Hk,Ik=mk,Tk=mk,vk=!0;if(Hk>=15)for(Xk=ik-15,gk=Qk(hk(kk,mk+=1),Mk);vk;){qk=32,lk=mk;do{if(Uk=gk,Ck=qk>>>5,qk+=1,lk=(mk=lk)+Ck,mk>Xk){vk=!1;break}gk=Qk(hk(kk,lk),Mk),pk=Ik+ek[Uk],ek[Uk]=mk-Ik}while(!ck(kk,mk,pk));if(!vk)break;Zk=xk(kk,Tk,mk-Tk,dk,Zk);do{for(Rk=mk,Pk=4;mk+Pk<ik&&kk[mk+Pk]===kk[pk+Pk];)Pk+=1;if(mk+=Pk,Zk=Jk(dk,Zk,Rk-pk,Pk),Tk=mk,mk>=Xk){vk=!1;break}ek[Qk(hk(kk,mk-1),Mk)]=mk-1-Ik,pk=Ik+ek[Lk=Qk(hk(kk,mk),Mk)],ek[Lk]=mk-Ik}while(ck(kk,mk,pk));if(!vk)break;gk=Qk(hk(kk,mk+=1),Mk)}return Tk<ik&&(Zk=xk(kk,Tk,ik-Tk,dk,Zk)),Zk}function Zk(kk){this.array=kk}Zk.prototype.maxCompressedLength=function(){var kk=this.array.length;return 32+kk+Math.floor(kk/6)},Zk.prototype.compressToBuffer=function(kk){var mk,Gk=this.array,Qk=Gk.length,hk=0,ck=0;for(ck=function(kk,mk,Gk){do{mk[Gk]=127&kk,(kk>>>=7)>0&&(mk[Gk]+=128),Gk+=1}while(kk>0);return Gk}(Qk,kk,ck);hk<Qk;)ck=dk(Gk,hk,mk=Math.min(Qk-hk,65536),kk,ck),hk+=mk;return ck},mk.c=Zk},14:(kk,mk)=>{var Gk=[0,255,65535,16777215,4294967295];function Qk(kk,mk,Gk,Qk,hk){var ck;for(ck=0;ck<hk;ck++)Gk[Qk+ck]=kk[mk+ck]}function hk(kk,mk,Gk,Qk){var hk;for(hk=0;hk<Qk;hk++)kk[mk+hk]=kk[mk-Gk+hk]}function ck(kk){this.array=kk,this.pos=0}ck.prototype.readUncompressedLength=function(){for(var kk,mk,Gk=0,Qk=0;Qk<32&&this.pos<this.array.length;){if(kk=this.array[this.pos],this.pos+=1,(mk=127&kk)<<Qk>>>Qk!==mk)return-1;if(Gk|=mk<<Qk,kk<128)return Gk;Qk+=7}return-1},ck.prototype.uncompressToBuffer=function(kk){for(var mk,ck,xk,Hk,Jk=this.array,dk=Jk.length,Zk=this.pos,jk=0;Zk<Jk.length;)if(mk=Jk[Zk],Zk+=1,0===(3&mk)){if((ck=1+(mk>>>2))>60){if(Zk+3>=dk)return!1;xk=ck-60,ck=1+((ck=Jk[Zk]+(Jk[Zk+1]<<8)+(Jk[Zk+2]<<16)+(Jk[Zk+3]<<24))&Gk[xk]),Zk+=xk}if(Zk+ck>dk)return!1;Qk(Jk,Zk,kk,jk,ck),Zk+=ck,jk+=ck}else{switch(3&mk){case 1:ck=4+(mk>>>2&7),Hk=Jk[Zk]+(mk>>>5<<8),Zk+=1;break;case 2:if(Zk+1>=dk)return!1;ck=1+(mk>>>2),Hk=Jk[Zk]+(Jk[Zk+1]<<8),Zk+=2;break;case 3:if(Zk+3>=dk)return!1;ck=1+(mk>>>2),Hk=Jk[Zk]+(Jk[Zk+1]<<8)+(Jk[Zk+2]<<16)+(Jk[Zk+3]<<24),Zk+=4}if(0===Hk||Hk>jk)return!1;hk(kk,jk,Hk,ck),jk+=ck}return!0},mk.b=ck}},mk={};var Gk=function Gk(Qk){var hk=mk[Qk];if(void 0!==hk)return hk.exports;var ck=mk[Qk]={exports:{}};return kk[Qk](ck,ck.exports,Gk),ck.exports}(8);function Qk(kk){const mk=(new TextEncoder).encode(kk);return{bytes:(0,Gk.b)(mk),inflatedBytes:mk.byteLength}}const hk=self;self.onmessage=kk=>{const{id:mk,text:Gk}=kk.data,ck={id:mk,...Qk(Gk)};hk.postMessage(ck,[ck.bytes.buffer])}})();', "Worker", void 0, Gk.p + "replayDomChunk.worker.451877cc.worker.js")
+    function UF() {
+      return VF()('(()=>{var FF={11:(FF,LF,yF)=>{function EF(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function VF(FF){return FF instanceof Uint8Array&&(!EF()||!Buffer.isBuffer(FF))}function UF(FF){return FF instanceof ArrayBuffer}function ZF(FF){return!!EF()&&Buffer.isBuffer(FF)}var pF=yF(16).c,uF=yF(20).b,HF="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";LF.d=function(FF){if(!VF(FF)&&!UF(FF)&&!ZF(FF))throw new TypeError(HF);var LF=!1,yF=!1;VF(FF)?LF=!0:UF(FF)&&(yF=!0,FF=new Uint8Array(FF));var EF,pF,NF,rF=new uF(FF),AF=rF.maxCompressedLength();if(LF?(EF=new Uint8Array(AF),NF=rF.compressToBuffer(EF)):yF?(EF=new ArrayBuffer(AF),pF=new Uint8Array(EF),NF=rF.compressToBuffer(pF)):(EF=Buffer.alloc(AF),NF=rF.compressToBuffer(EF)),!EF.slice){var CF=new Uint8Array(Array.prototype.slice.call(EF,0,NF));if(LF)return CF;if(yF)return CF.buffer;throw new Error("Not implemented")}return EF.slice(0,NF)}},20:(FF,LF)=>{var yF=new Array(15);function EF(FF,LF){return 506832829*FF>>>LF}function VF(FF,LF){return FF[LF]+(FF[LF+1]<<8)+(FF[LF+2]<<16)+(FF[LF+3]<<24)}function UF(FF,LF,yF){return FF[LF]===FF[yF]&&FF[LF+1]===FF[yF+1]&&FF[LF+2]===FF[yF+2]&&FF[LF+3]===FF[yF+3]}function ZF(FF,LF,yF,EF,VF){return yF<=60?(EF[VF]=yF-1<<2,VF+=1):yF<256?(EF[VF]=240,EF[VF+1]=yF-1,VF+=2):(EF[VF]=244,EF[VF+1]=yF-1&255,EF[VF+2]=yF-1>>>8,VF+=3),function(FF,LF,yF,EF,VF){var UF;for(UF=0;UF<VF;UF++)yF[EF+UF]=FF[LF+UF]}(FF,LF,EF,VF,yF),VF+yF}function pF(FF,LF,yF,EF){return EF<12&&yF<2048?(FF[LF]=1+(EF-4<<2)+(yF>>>8<<5),FF[LF+1]=255&yF,LF+2):(FF[LF]=2+(EF-1<<2),FF[LF+1]=255&yF,FF[LF+2]=yF>>>8,LF+3)}function uF(FF,LF,yF,EF){for(;EF>=68;)LF=pF(FF,LF,yF,64),EF-=64;return EF>64&&(LF=pF(FF,LF,yF,60),EF-=60),pF(FF,LF,yF,EF)}function HF(FF,LF,pF,HF,NF){for(var rF=1;1<<rF<=pF&&rF<=14;)rF+=1;var AF=32-(rF-=1);"undefined"===typeof yF[rF]&&(yF[rF]=new Uint16Array(1<<rF));var CF,JF=yF[rF];for(CF=0;CF<JF.length;CF++)JF[CF]=0;var GF,eF,bF,vF,QF,MF,wF,aF,RF,qF,gF=LF+pF,fF=LF,tF=LF,XF=!0;if(pF>=15)for(GF=gF-15,bF=EF(VF(FF,LF+=1),AF);XF;){MF=32,vF=LF;do{if(eF=bF,wF=MF>>>5,MF+=1,vF=(LF=vF)+wF,LF>GF){XF=!1;break}bF=EF(VF(FF,vF),AF),QF=fF+JF[eF],JF[eF]=LF-fF}while(!UF(FF,LF,QF));if(!XF)break;NF=ZF(FF,tF,LF-tF,HF,NF);do{for(aF=LF,RF=4;LF+RF<gF&&FF[LF+RF]===FF[QF+RF];)RF+=1;if(LF+=RF,NF=uF(HF,NF,aF-QF,RF),tF=LF,LF>=GF){XF=!1;break}JF[EF(VF(FF,LF-1),AF)]=LF-1-fF,QF=fF+JF[qF=EF(VF(FF,LF),AF)],JF[qF]=LF-fF}while(UF(FF,LF,QF));if(!XF)break;bF=EF(VF(FF,LF+=1),AF)}return tF<gF&&(NF=ZF(FF,tF,gF-tF,HF,NF)),NF}function NF(FF){this.array=FF}NF.prototype.maxCompressedLength=function(){var FF=this.array.length;return 32+FF+Math.floor(FF/6)},NF.prototype.compressToBuffer=function(FF){var LF,yF=this.array,EF=yF.length,VF=0,UF=0;for(UF=function(FF,LF,yF){do{LF[yF]=127&FF,(FF>>>=7)>0&&(LF[yF]+=128),yF+=1}while(FF>0);return yF}(EF,FF,UF);VF<EF;)UF=HF(yF,VF,LF=Math.min(EF-VF,65536),FF,UF),VF+=LF;return UF},LF.b=NF},16:(FF,LF)=>{var yF=[0,255,65535,16777215,4294967295];function EF(FF,LF,yF,EF,VF){var UF;for(UF=0;UF<VF;UF++)yF[EF+UF]=FF[LF+UF]}function VF(FF,LF,yF,EF){var VF;for(VF=0;VF<EF;VF++)FF[LF+VF]=FF[LF-yF+VF]}function UF(FF){this.array=FF,this.pos=0}UF.prototype.readUncompressedLength=function(){for(var FF,LF,yF=0,EF=0;EF<32&&this.pos<this.array.length;){if(FF=this.array[this.pos],this.pos+=1,(LF=127&FF)<<EF>>>EF!==LF)return-1;if(yF|=LF<<EF,FF<128)return yF;EF+=7}return-1},UF.prototype.uncompressToBuffer=function(FF){for(var LF,UF,ZF,pF,uF=this.array,HF=uF.length,NF=this.pos,rF=0;NF<uF.length;)if(LF=uF[NF],NF+=1,0===(3&LF)){if((UF=1+(LF>>>2))>60){if(NF+3>=HF)return!1;ZF=UF-60,UF=1+((UF=uF[NF]+(uF[NF+1]<<8)+(uF[NF+2]<<16)+(uF[NF+3]<<24))&yF[ZF]),NF+=ZF}if(NF+UF>HF)return!1;EF(uF,NF,FF,rF,UF),NF+=UF,rF+=UF}else{switch(3&LF){case 1:UF=4+(LF>>>2&7),pF=uF[NF]+(LF>>>5<<8),NF+=1;break;case 2:if(NF+1>=HF)return!1;UF=1+(LF>>>2),pF=uF[NF]+(uF[NF+1]<<8),NF+=2;break;case 3:if(NF+3>=HF)return!1;UF=1+(LF>>>2),pF=uF[NF]+(uF[NF+1]<<8)+(uF[NF+2]<<16)+(uF[NF+3]<<24),NF+=4}if(0===pF||pF>rF)return!1;VF(FF,rF,pF,UF),rF+=UF}return!0},LF.c=UF}},LF={};var yF=function yF(EF){var VF=LF[EF];if(void 0!==VF)return VF.exports;var UF=LF[EF]={exports:{}};return FF[EF](UF,UF.exports,yF),UF.exports}(11);function EF(FF){const LF=(new TextEncoder).encode(FF);return{bytes:(0,yF.d)(LF),inflatedBytes:LF.byteLength}}const VF=self;self.onmessage=FF=>{const{id:LF,text:yF}=FF.data,UF={id:LF,...EF(yF)};VF.postMessage(UF,[UF.bytes.buffer])}})();', "Worker", void 0, yF.p + "replayDomChunk.worker.f027437b.worker.js")
     }
-    class xk {
+    class ZF {
       constructor() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
-        this.quietMs = kk, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
+        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
+        this.quietMs = FF, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
       }
-      pack(kk) {
-        return new Promise(((mk, Gk) => {
-          var Qk;
-          const hk = null !== (Qk = this.worker) && void 0 !== Qk ? Qk : this.start();
-          if (null === hk) return void Gk(this.failure);
-          const ck = this.nextId++;
-          this.waiting.set(ck, {
-            resolve: mk,
-            reject: Gk
+      pack(FF) {
+        return new Promise(((LF, yF) => {
+          var EF;
+          const VF = null !== (EF = this.worker) && void 0 !== EF ? EF : this.start();
+          if (null === VF) return void yF(this.failure);
+          const UF = this.nextId++;
+          this.waiting.set(UF, {
+            resolve: LF,
+            reject: yF
           });
-          const xk = {
-            id: ck,
-            text: kk
+          const ZF = {
+            id: UF,
+            text: FF
           };
-          hk.postMessage(xk), this.watchdog ??= this.startWatchdog()
+          VF.postMessage(ZF), this.watchdog ??= this.startWatchdog()
         }))
       }
       forgetWaiting() {
@@ -521,305 +521,305 @@ export const modules = {
       start() {
         if (null !== this.failure) return null;
         try {
-          this.worker = new ck
-        } catch (kk) {
-          return this.broke(`didn't start: ${String(kk)}`), null
+          this.worker = new UF
+        } catch (FF) {
+          return this.broke(`didn't start: ${String(FF)}`), null
         }
-        return this.worker.onmessage = kk => {
+        return this.worker.onmessage = FF => {
           const {
-            id: mk,
-            bytes: Gk,
-            inflatedBytes: Qk
-          } = kk.data, hk = this.waiting.get(mk);
-          this.waiting.delete(mk), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === hk || void 0 === hk || hk.resolve({
-            bytes: Gk,
-            inflatedBytes: Qk
+            id: LF,
+            bytes: yF,
+            inflatedBytes: EF
+          } = FF.data, VF = this.waiting.get(LF);
+          this.waiting.delete(LF), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === VF || void 0 === VF || VF.resolve({
+            bytes: yF,
+            inflatedBytes: EF
           })
-        }, this.worker.onerror = kk => {
-          this.broke(kk.message || "it didn't load")
+        }, this.worker.onerror = FF => {
+          this.broke(FF.message || "it didn't load")
         }, this.worker.onmessageerror = () => {
           this.broke("a reply couldn't be read")
         }, this.worker
       }
       startWatchdog() {
-        const kk = performance.now();
+        const FF = performance.now();
         return setTimeout((() => {
-          if (!this.rearmed && performance.now() - kk > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
+          if (!this.rearmed && performance.now() - FF > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
           this.watchdog = null, this.broke(`no reply in ${this.quietMs} ms`)
         }), this.quietMs)
       }
       stopWatchdog() {
         this.rearmed = !1, null !== this.watchdog && (clearTimeout(this.watchdog), this.watchdog = null)
       }
-      broke(kk) {
-        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${kk}`), this.fail(new Error(`page recording worker failed: ${kk}`))
+      broke(FF) {
+        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${FF}`), this.fail(new Error(`page recording worker failed: ${FF}`))
       }
-      fail(kk) {
-        var mk;
-        this.failure ??= kk, this.stopWatchdog(), null === (mk = this.worker) || void 0 === mk || mk.terminate(), this.worker = null;
+      fail(FF) {
+        var LF;
+        this.failure ??= FF, this.stopWatchdog(), null === (LF = this.worker) || void 0 === LF || LF.terminate(), this.worker = null;
         for (const {
-            reject: Gk
+            reject: yF
           }
-          of this.waiting.values()) Gk(kk);
+          of this.waiting.values()) yF(FF);
         this.waiting.clear()
       }
     }
   },
-  42774: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => hk
+  42848: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => VF
     });
-    var Qk = Gk(42779);
+    var EF = yF(42851);
 
-    function hk(kk) {
-      const mk = (new TextEncoder).encode(kk);
+    function VF(FF) {
+      const LF = (new TextEncoder).encode(FF);
       return {
-        bytes: (0, Qk.e)(mk),
-        inflatedBytes: mk.byteLength
+        bytes: (0, EF.e)(LF),
+        inflatedBytes: LF.byteLength
       }
     }
   },
-  42802: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => ck
+  42873: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => UF
     });
-    const Qk = 20;
-    let hk = Date.now() - performance.now();
+    const EF = 20;
+    let VF = Date.now() - performance.now();
 
-    function ck() {
-      const kk = performance.now(),
-        mk = Date.now();
-      return Math.abs(mk - (kk + hk)) > Qk && (hk = mk - kk), kk + hk
+    function UF() {
+      const FF = performance.now(),
+        LF = Date.now();
+      return Math.abs(LF - (FF + VF)) > EF && (VF = LF - FF), FF + VF
     }
   },
-  42804: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk
+  42879: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => ZF
     });
-    var Qk = Gk(42811),
-      hk = Gk(42817),
-      ck = Gk(1439);
+    var EF = yF(42888),
+      VF = yF(42891),
+      UF = yF(1484);
 
-    function xk() {
+    function ZF() {
       return {
-        segmentUploadUrl: `${ck.clientSideServerUrls.indexUrl}${Qk.p}`,
-        manifestUrl: `${ck.clientSideServerUrls.indexUrl}${Qk.i}`,
+        segmentUploadUrl: `${UF.clientSideServerUrls.indexUrl}${EF.j}`,
+        manifestUrl: `${UF.clientSideServerUrls.indexUrl}${EF.h}`,
         timeline: {
-          url: `${ck.clientSideServerUrls.indexUrl}${hk.m}`,
-          maxEvents: hk.d,
-          maxBodyBytes: hk.b
+          url: `${UF.clientSideServerUrls.indexUrl}${VF.q}`,
+          maxEvents: VF.i,
+          maxBodyBytes: VF.e
         }
       }
     }
   },
-  42820: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => hk,
-      e: () => xk,
-      f: () => ck
+  42897: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => VF,
+      e: () => ZF,
+      f: () => UF
     });
-    var Qk = Gk(2180);
-    const hk = 32768;
+    var EF = yF(2243);
+    const VF = 32768;
 
-    function ck(kk) {
-      return (new TextEncoder).encode(kk).byteLength
+    function UF(FF) {
+      return (new TextEncoder).encode(FF).byteLength
     }
-    const xk = new class {
+    const ZF = new class {
       constructor() {
         this.inFlightBytes = 0, this.inFlightLabels = new Map
       }
-      async fetch(kk, mk, Gk, hk, ck) {
-        if (this.inFlightBytes + Gk > 49152) return await fetch(kk, mk);
-        this.inFlightBytes += Gk, this.countLabel(hk, 1), null === ck || void 0 === ck || ck(!0);
-        const xk = () => {
-          this.inFlightBytes -= Gk, this.countLabel(hk, -1)
+      async fetch(FF, LF, yF, VF, UF) {
+        if (this.inFlightBytes + yF > 49152) return await fetch(FF, LF);
+        this.inFlightBytes += yF, this.countLabel(VF, 1), null === UF || void 0 === UF || UF(!0);
+        const ZF = () => {
+          this.inFlightBytes -= yF, this.countLabel(VF, -1)
         };
-        let Hk;
+        let pF;
         try {
-          Hk = await fetch(kk, {
-            ...mk,
+          pF = await fetch(FF, {
+            ...LF,
             keepalive: !0
           })
-        } catch (dk) {
-          var Jk;
-          if (xk(), null !== (Jk = mk.signal) && void 0 !== Jk && Jk.aborted || (0, Qk.b)()) throw dk;
-          return console.info("Session replay keepalive request failed; retrying without keepalive.", dk), null === ck || void 0 === ck || ck(!1), await fetch(kk, mk)
+        } catch (HF) {
+          var uF;
+          if (ZF(), null !== (uF = LF.signal) && void 0 !== uF && uF.aborted || (0, EF.c)()) throw HF;
+          return console.info("Session replay keepalive request failed; retrying without keepalive.", HF), null === UF || void 0 === UF || UF(!1), await fetch(FF, LF)
         }
-        return xk(), Hk
+        return ZF(), pF
       }
-      isInFlight(kk) {
-        var mk;
-        return (null !== (mk = this.inFlightLabels.get(kk)) && void 0 !== mk ? mk : 0) > 0
+      isInFlight(FF) {
+        var LF;
+        return (null !== (LF = this.inFlightLabels.get(FF)) && void 0 !== LF ? LF : 0) > 0
       }
-      sendBeacon(kk, mk) {
-        const Gk = ck(mk);
-        return !(this.inFlightBytes + Gk > 57344) && this.beaconSent(navigator.sendBeacon(kk, new Blob([mk], {
+      sendBeacon(FF, LF) {
+        const yF = UF(LF);
+        return !(this.inFlightBytes + yF > 57344) && this.beaconSent(navigator.sendBeacon(FF, new Blob([LF], {
           type: "text/plain"
-        })), Gk)
+        })), yF)
       }
-      sendUploadBeacon(kk, mk, Gk) {
-        return !(this.inFlightBytes + Gk > 40960) && this.beaconSent(navigator.sendBeacon(kk, mk), Gk)
+      sendUploadBeacon(FF, LF, yF) {
+        return !(this.inFlightBytes + yF > 40960) && this.beaconSent(navigator.sendBeacon(FF, LF), yF)
       }
-      countLabel(kk, mk) {
-        var Gk;
-        void 0 !== kk && this.inFlightLabels.set(kk, (null !== (Gk = this.inFlightLabels.get(kk)) && void 0 !== Gk ? Gk : 0) + mk)
+      countLabel(FF, LF) {
+        var yF;
+        void 0 !== FF && this.inFlightLabels.set(FF, (null !== (yF = this.inFlightLabels.get(FF)) && void 0 !== yF ? yF : 0) + LF)
       }
-      beaconSent(kk, mk) {
-        return kk && (this.inFlightBytes += mk, setTimeout((() => {
-          this.inFlightBytes -= mk
-        }), 1e4)), kk
+      beaconSent(FF, LF) {
+        return FF && (this.inFlightBytes += LF, setTimeout((() => {
+          this.inFlightBytes -= LF
+        }), 1e4)), FF
       }
     }
   },
-  42825: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => xk
+  42906: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => ZF
     });
-    var Qk = Gk(42820),
-      hk = Gk(1450);
-    const ck = 6e4;
-    async function xk(kk, mk) {
-      const Gk = JSON.stringify(mk);
+    var EF = yF(42897),
+      VF = yF(1494);
+    const UF = 6e4;
+    async function ZF(FF, LF) {
+      const yF = JSON.stringify(LF);
       try {
-        const mk = await Qk.e.fetch(kk, {
+        const LF = await EF.e.fetch(FF, {
           method: "POST",
           headers: {
             "Content-Type": "text/plain"
           },
-          body: Gk,
-          signal: (0, hk.A)(ck)
-        }, (0, Qk.f)(Gk));
-        return await async function(kk) {
-          if (!kk.ok) return 413 === kk.status ? "refused" : "retryLater";
-          const mk = await kk.json();
-          return "rejected" in mk ? (console.warn(`Session replay manifest refused: ${mk.reason}`), mk.retryable ? "retryLater" : "refused") : "uploaded"
-        }(mk)
-      } catch (xk) {
-        return console.warn("Session replay manifest upload failed.", xk), "retryLater"
+          body: yF,
+          signal: (0, VF.C)(UF)
+        }, (0, EF.f)(yF));
+        return await async function(FF) {
+          if (!FF.ok) return 413 === FF.status ? "refused" : "retryLater";
+          const LF = await FF.json();
+          return "rejected" in LF ? (console.warn(`Session replay manifest refused: ${LF.reason}`), LF.retryable ? "retryLater" : "refused") : "uploaded"
+        }(LF)
+      } catch (ZF) {
+        return console.warn("Session replay manifest upload failed.", ZF), "retryLater"
       }
     }
   },
-  42827: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Hk,
-      e: () => Jk
+  42911: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => pF,
+      g: () => uF
     });
-    var Qk = Gk(42820);
-    const hk = 16384,
-      ck = 100,
-      xk = (0, Qk.f)(',"domSegments":[]');
+    var EF = yF(42897);
+    const VF = 16384,
+      UF = 100,
+      ZF = (0, EF.f)(',"domSegments":[]');
 
-    function Hk(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : hk;
+    function pF(FF, LF) {
+      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : VF;
       const {
-        domSegments: Hk,
-        ...Jk
-      } = kk.manifest, dk = () => ({
-        ...kk,
+        domSegments: pF,
+        ...uF
+      } = FF.manifest, HF = () => ({
+        ...FF,
         manifest: {
-          ...Jk,
+          ...uF,
           videoSegments: [],
           telemetrySegments: [],
           games: []
         },
         creatorGrants: []
-      }), Zk = (0, Qk.f)(JSON.stringify(dk())), jk = [];
-      let Mk = {
-          request: dk(),
+      }), NF = (0, EF.f)(JSON.stringify(HF())), rF = [];
+      let AF = {
+          request: HF(),
           items: []
         },
-        nk = Zk;
-      const ek = (kk, mk) => {
-          var Gk;
-          return "domSegments" === mk ? null !== (Gk = kk.manifest.domSegments) && void 0 !== Gk ? Gk : [] : "creatorGrants" === mk ? kk.creatorGrants : kk.manifest[mk]
+        CF = NF;
+      const JF = (FF, LF) => {
+          var yF;
+          return "domSegments" === LF ? null !== (yF = FF.manifest.domSegments) && void 0 !== yF ? yF : [] : "creatorGrants" === LF ? FF.creatorGrants : FF.manifest[LF]
         },
-        Xk = (kk, mk, Gk) => Gk + (kk.length > 0 ? 1 : "domSegments" === mk.list ? xk : 0);
-      for (const hk of mk) {
-        const kk = (0, Qk.f)(JSON.stringify(hk.value));
-        let mk = ek(Mk.request, hk.list);
-        Mk.items.length > 0 && (nk + Xk(mk, hk, kk) > Gk || mk.length >= ck) && (jk.push(Mk), Mk = {
-          request: dk(),
+        GF = (FF, LF, yF) => yF + (FF.length > 0 ? 1 : "domSegments" === LF.list ? ZF : 0);
+      for (const VF of LF) {
+        const FF = (0, EF.f)(JSON.stringify(VF.value));
+        let LF = JF(AF.request, VF.list);
+        AF.items.length > 0 && (CF + GF(LF, VF, FF) > yF || LF.length >= UF) && (rF.push(AF), AF = {
+          request: HF(),
           items: []
-        }, nk = Zk, mk = ek(Mk.request, hk.list)), nk += Xk(mk, hk, kk), "domSegments" === hk.list && (Mk.request.manifest.domSegments = mk), mk.push(hk.value), Mk.items.push(hk)
+        }, CF = NF, LF = JF(AF.request, VF.list)), CF += GF(LF, VF, FF), "domSegments" === VF.list && (AF.request.manifest.domSegments = LF), LF.push(VF.value), AF.items.push(VF)
       }
-      return jk.push(Mk), jk
+      return rF.push(AF), rF
     }
 
-    function Jk(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : hk;
-      return Hk(kk, function(kk) {
-        var mk;
-        return [...kk.creatorGrants.map((kk => ({
+    function uF(FF) {
+      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : VF;
+      return pF(FF, function(FF) {
+        var LF;
+        return [...FF.creatorGrants.map((FF => ({
           list: "creatorGrants",
-          value: kk
-        }))), ...kk.manifest.games.map((kk => ({
+          value: FF
+        }))), ...FF.manifest.games.map((FF => ({
           list: "games",
-          value: kk
-        }))), ...kk.manifest.videoSegments.map((kk => ({
+          value: FF
+        }))), ...FF.manifest.videoSegments.map((FF => ({
           list: "videoSegments",
-          value: kk
-        }))), ...kk.manifest.telemetrySegments.map((kk => ({
+          value: FF
+        }))), ...FF.manifest.telemetrySegments.map((FF => ({
           list: "telemetrySegments",
-          value: kk
-        }))), ...(null !== (mk = kk.manifest.domSegments) && void 0 !== mk ? mk : []).map((kk => ({
+          value: FF
+        }))), ...(null !== (LF = FF.manifest.domSegments) && void 0 !== LF ? LF : []).map((FF => ({
           list: "domSegments",
-          value: kk
+          value: FF
         })))]
-      }(kk), mk).map((kk => {
+      }(FF), LF).map((FF => {
         let {
-          request: mk
-        } = kk;
-        return mk
+          request: LF
+        } = FF;
+        return LF
       }))
     }
   },
-  42837: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Qk
+  42927: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => EF
     });
-    class Qk extends Error {
-      constructor(kk, mk) {
-        let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(kk), this.status = mk, this.storageCode = Gk
+    class EF extends Error {
+      constructor(FF, LF) {
+        let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(FF), this.status = LF, this.storageCode = yF
       }
     }
   },
-  42817: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => hk,
-      d: () => ck,
-      h: () => xk,
-      l: () => Hk,
-      m: () => Qk
+  42891: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => VF,
+      i: () => UF,
+      m: () => ZF,
+      p: () => pF,
+      q: () => EF
     });
-    const Qk = "/index/replay/timeline",
-      hk = 102400,
-      ck = 100,
-      xk = 64,
-      Hk = 32768
+    const EF = "/index/replay/timeline",
+      VF = 102400,
+      UF = 100,
+      ZF = 64,
+      pF = 32768
   },
-  42811: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Hk,
-      g: () => Jk,
-      i: () => hk,
-      m: () => ck,
-      p: () => Qk,
-      r: () => xk
+  42888: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => pF,
+      d: () => uF,
+      h: () => VF,
+      i: () => UF,
+      j: () => EF,
+      l: () => ZF
     });
-    const Qk = "/index/replay/segment-upload-url",
-      hk = "/index/replay/manifest";
-    const ck = 65536;
+    const EF = "/index/replay/segment-upload-url",
+      VF = "/index/replay/manifest";
+    const UF = 65536;
 
-    function xk(kk) {
+    function ZF(FF) {
       return {
-        count: Math.ceil(kk.segmentDurationMs / kk.partDurationMs) + 1,
-        maxBytes: Math.ceil(1.5 * kk.bitrate / 8 * (kk.partDurationMs / 1e3)) + 32768
+        count: Math.ceil(FF.segmentDurationMs / FF.partDurationMs) + 1,
+        maxBytes: Math.ceil(1.5 * FF.bitrate / 8 * (FF.partDurationMs / 1e3)) + 32768
       }
     }
-    const Hk = 24576,
-      Jk = (Math.ceil(Hk / 3), 432e5)
+    const pF = 24576,
+      uF = (Math.ceil(pF / 3), 432e5)
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

@@ -1,95 +1,95 @@
 export const id = 88;
 export const ids = [88];
 export const modules = {
-  39012: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => jk,
-      f: () => Mk,
-      g: () => Zk,
-      i: () => ek
+  39167: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => rF,
+      h: () => AF,
+      k: () => NF,
+      o: () => JF
     });
-    var Qk = Gk(68),
-      hk = Gk(5656),
-      ck = Gk(19),
-      xk = Gk(2579),
-      Hk = Gk(1707),
-      Jk = Gk(1754),
-      dk = Gk(1905);
+    var EF = yF(70),
+      VF = yF(5628),
+      UF = yF(15),
+      ZF = yF(2639),
+      pF = yF(1750),
+      uF = yF(1780),
+      HF = yF(1920);
 
-    function Zk() {
-      const [kk, mk] = (0, Qk.useState)(Hk.E);
-      return (0, Qk.useEffect)((() => {
-        const kk = () => {
-          mk((0, Hk.E)())
+    function NF() {
+      const [FF, LF] = (0, EF.useState)(pF.A);
+      return (0, EF.useEffect)((() => {
+        const FF = () => {
+          LF((0, pF.A)())
         };
-        return kk(), (0, Jk.i)(kk)
-      }), []), kk
+        return FF(), (0, uF.h)(FF)
+      }), []), FF
     }
 
-    function jk() {
-      return null === (0, Hk.E)() && ck.b.get("clientEscMenuOptions").showChat
+    function rF() {
+      return null === (0, pF.A)() && UF.b.get("clientEscMenuOptions").showChat
     }
 
-    function Mk() {
-      return (0, ck.o)(["clientEscMenuOptions"]), Zk(), jk()
+    function AF() {
+      return (0, UF.k)(["clientEscMenuOptions"]), NF(), rF()
     }
 
-    function nk(kk) {
-      xk.gameBridge.send("setServerCookie", {
-        key: hk.c,
-        value: String(kk)
+    function CF(FF) {
+      ZF.gameBridge.send("setServerCookie", {
+        key: VF.d,
+        value: String(FF)
       })
     }
 
-    function ek() {
-      const kk = !Mk();
-      (0, Qk.useEffect)((() => {
-        nk(kk)
-      }), [kk]), (0, dk.h)("gameConnectionResumed", (() => {
-        nk(kk)
+    function JF() {
+      const FF = !AF();
+      (0, EF.useEffect)((() => {
+        CF(FF)
+      }), [FF]), (0, HF.f)("gameConnectionResumed", (() => {
+        CF(FF)
       }))
     }
   },
-  42091: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Hk,
-      h: () => xk,
-      k: () => Jk,
-      n: () => dk
+  42215: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => pF,
+      d: () => ZF,
+      g: () => uF,
+      h: () => HF
     });
-    let Qk = 0;
-    const hk = new Set;
+    let EF = 0;
+    const VF = new Set;
 
-    function ck() {
-      for (const kk of [...hk]) kk()
+    function UF() {
+      for (const FF of [...VF]) FF()
     }
 
-    function xk(kk) {
-      let mk = !0;
-      Qk++, 1 === Qk && ck();
-      const Gk = () => {
-        mk && (mk = !1, null === kk || void 0 === kk || kk.removeEventListener("abort", Gk), Qk--, 0 === Qk && ck())
+    function ZF(FF) {
+      let LF = !0;
+      EF++, 1 === EF && UF();
+      const yF = () => {
+        LF && (LF = !1, null === FF || void 0 === FF || FF.removeEventListener("abort", yF), EF--, 0 === EF && UF())
       };
-      return null !== kk && void 0 !== kk && kk.aborted ? Gk() : null === kk || void 0 === kk || kk.addEventListener("abort", Gk, {
+      return null !== FF && void 0 !== FF && FF.aborted ? yF() : null === FF || void 0 === FF || FF.addEventListener("abort", yF, {
         once: !0
-      }), Gk
+      }), yF
     }
 
-    function Hk(kk, mk) {
-      const Gk = xk(mk);
-      return kk.then(Gk, Gk), kk
+    function pF(FF, LF) {
+      const yF = ZF(LF);
+      return FF.then(yF, yF), FF
     }
 
-    function Jk() {
-      return Qk > 0
+    function uF() {
+      return EF > 0
     }
 
-    function dk(kk) {
-      return hk.add(kk), () => {
-        hk.delete(kk)
+    function HF(FF) {
+      return VF.add(FF), () => {
+        VF.delete(FF)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

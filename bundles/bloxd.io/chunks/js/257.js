@@ -1,2445 +1,2445 @@
 export const id = 257;
 export const ids = [257];
 export const modules = {
-  13453: (kk, mk) => {
-    mk.discordURLBuilder = function(kk) {
-      var mk;
-      const Gk = (null === (mk = null === window || void 0 === window ? void 0 : window.location) || void 0 === mk ? void 0 : mk.hostname) || "localhost",
-        Qk = kk.hostname.split("."),
-        hk = !kk.hostname.includes("trycloudflare.com") && !kk.hostname.includes("discordsays.com") && Qk.length > 2 ? `/${Qk[0]}` : "";
-      return kk.pathname.startsWith("/.proxy") ? `${kk.protocol}//${Gk}${hk}${kk.pathname}${kk.search}` : `${kk.protocol}//${Gk}/.proxy/colyseus${hk}${kk.pathname}${kk.search}`
+  13435: (FF, LF) => {
+    LF.discordURLBuilder = function(FF) {
+      var LF;
+      const yF = (null === (LF = null === window || void 0 === window ? void 0 : window.location) || void 0 === LF ? void 0 : LF.hostname) || "localhost",
+        EF = FF.hostname.split("."),
+        VF = !FF.hostname.includes("trycloudflare.com") && !FF.hostname.includes("discordsays.com") && EF.length > 2 ? `/${EF[0]}` : "";
+      return FF.pathname.startsWith("/.proxy") ? `${FF.protocol}//${yF}${VF}${FF.pathname}${FF.search}` : `${FF.protocol}//${yF}/.proxy/colyseus${VF}${FF.pathname}${FF.search}`
     }
   },
-  13442: (kk, mk, Gk) => {
-    var Qk, hk, ck, xk, Hk = Gk(13351),
-      Jk = Gk(13446),
-      dk = Gk(13406);
-    Qk = new WeakMap, hk = new WeakMap, ck = new WeakMap, xk = new WeakMap, mk.Auth = class {
-      constructor(kk) {
-        this.http = kk, this.settings = {
+  13427: (FF, LF, yF) => {
+    var EF, VF, UF, ZF, pF = yF(13319),
+      uF = yF(13430),
+      HF = yF(13391);
+    EF = new WeakMap, VF = new WeakMap, UF = new WeakMap, ZF = new WeakMap, LF.Auth = class {
+      constructor(FF) {
+        this.http = FF, this.settings = {
           path: "/auth",
           key: "colyseus-auth-token"
-        }, Qk.set(this, !1), hk.set(this, void 0), ck.set(this, void 0), xk.set(this, dk.createNanoEvents()), Jk.getItem(this.settings.key, (kk => this.token = kk))
+        }, EF.set(this, !1), VF.set(this, void 0), UF.set(this, void 0), ZF.set(this, HF.createNanoEvents()), uF.getItem(this.settings.key, (FF => this.token = FF))
       }
-      set token(kk) {
-        this.http.authToken = kk
+      set token(FF) {
+        this.http.authToken = FF
       }
       get token() {
         return this.http.authToken
       }
-      onChange(kk) {
-        const mk = Hk.__classPrivateFieldGet(this, xk, "f").on("change", kk);
-        return Hk.__classPrivateFieldGet(this, Qk, "f") || Hk.__classPrivateFieldSet(this, hk, new Promise(((kk, mk) => {
-          this.getUserData().then((kk => {
-            this.emitChange(Object.assign(Object.assign({}, kk), {
+      onChange(FF) {
+        const LF = pF.__classPrivateFieldGet(this, ZF, "f").on("change", FF);
+        return pF.__classPrivateFieldGet(this, EF, "f") || pF.__classPrivateFieldSet(this, VF, new Promise(((FF, LF) => {
+          this.getUserData().then((FF => {
+            this.emitChange(Object.assign(Object.assign({}, FF), {
               token: this.token
             }))
-          })).catch((kk => {
+          })).catch((FF => {
             this.emitChange({
               user: null,
               token: void 0
             })
           })).finally((() => {
-            kk()
+            FF()
           }))
-        })), "f"), Hk.__classPrivateFieldSet(this, Qk, !0, "f"), mk
+        })), "f"), pF.__classPrivateFieldSet(this, EF, !0, "f"), LF
       }
       getUserData() {
-        return Hk.__awaiter(this, void 0, void 0, (function*() {
+        return pF.__awaiter(this, void 0, void 0, (function*() {
           if (this.token) return (yield this.http.get(`${this.settings.path}/userdata`)).data;
           throw new Error("missing auth.token")
         }))
       }
-      registerWithEmailAndPassword(kk, mk, Gk) {
-        return Hk.__awaiter(this, void 0, void 0, (function*() {
-          const Qk = (yield this.http.post(`${this.settings.path}/register`, {
+      registerWithEmailAndPassword(FF, LF, yF) {
+        return pF.__awaiter(this, void 0, void 0, (function*() {
+          const EF = (yield this.http.post(`${this.settings.path}/register`, {
             body: {
-              email: kk,
-              password: mk,
-              options: Gk
+              email: FF,
+              password: LF,
+              options: yF
             }
           })).data;
-          return this.emitChange(Qk), Qk
+          return this.emitChange(EF), EF
         }))
       }
-      signInWithEmailAndPassword(kk, mk) {
-        return Hk.__awaiter(this, void 0, void 0, (function*() {
-          const Gk = (yield this.http.post(`${this.settings.path}/login`, {
+      signInWithEmailAndPassword(FF, LF) {
+        return pF.__awaiter(this, void 0, void 0, (function*() {
+          const yF = (yield this.http.post(`${this.settings.path}/login`, {
             body: {
-              email: kk,
-              password: mk
+              email: FF,
+              password: LF
             }
           })).data;
-          return this.emitChange(Gk), Gk
+          return this.emitChange(yF), yF
         }))
       }
-      signInAnonymously(kk) {
-        return Hk.__awaiter(this, void 0, void 0, (function*() {
-          const mk = (yield this.http.post(`${this.settings.path}/anonymous`, {
+      signInAnonymously(FF) {
+        return pF.__awaiter(this, void 0, void 0, (function*() {
+          const LF = (yield this.http.post(`${this.settings.path}/anonymous`, {
             body: {
-              options: kk
+              options: FF
             }
           })).data;
-          return this.emitChange(mk), mk
+          return this.emitChange(LF), LF
         }))
       }
-      sendPasswordResetEmail(kk) {
-        return Hk.__awaiter(this, void 0, void 0, (function*() {
+      sendPasswordResetEmail(FF) {
+        return pF.__awaiter(this, void 0, void 0, (function*() {
           return (yield this.http.post(`${this.settings.path}/forgot-password`, {
             body: {
-              email: kk
+              email: FF
             }
           })).data
         }))
       }
-      signInWithProvider(kk) {
-        return Hk.__awaiter(this, arguments, void 0, (function*(kk) {
-          let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          return new Promise(((Gk, Qk) => {
-            const hk = mk.width || 480,
-              xk = mk.height || 768,
-              Jk = this.token ? `?token=${this.token}` : "",
-              dk = `Login with ${kk[0].toUpperCase()+kk.substring(1)}`,
-              Zk = this.http.client.getHttpEndpoint(`${mk.prefix||`${this.settings.path}/provider`}/${kk}${Jk}`),
-              jk = screen.width / 2 - hk / 2,
-              Mk = screen.height / 2 - xk / 2;
-            Hk.__classPrivateFieldSet(this, ck, window.open(Zk, dk, "toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=" + hk + ", height=" + xk + ", top=" + Mk + ", left=" + jk), "f");
-            const nk = kk => {
-                void 0 === kk.data.user && void 0 === kk.data.token || (clearInterval(ek), Hk.__classPrivateFieldGet(this, ck, "f").close(), Hk.__classPrivateFieldSet(this, ck, void 0, "f"), window.removeEventListener("message", nk), void 0 !== kk.data.error ? Qk(kk.data.error) : (Gk(kk.data), this.emitChange(kk.data)))
+      signInWithProvider(FF) {
+        return pF.__awaiter(this, arguments, void 0, (function*(FF) {
+          let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          return new Promise(((yF, EF) => {
+            const VF = LF.width || 480,
+              ZF = LF.height || 768,
+              uF = this.token ? `?token=${this.token}` : "",
+              HF = `Login with ${FF[0].toUpperCase()+FF.substring(1)}`,
+              NF = this.http.client.getHttpEndpoint(`${LF.prefix||`${this.settings.path}/provider`}/${FF}${uF}`),
+              rF = screen.width / 2 - VF / 2,
+              AF = screen.height / 2 - ZF / 2;
+            pF.__classPrivateFieldSet(this, UF, window.open(NF, HF, "toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=" + VF + ", height=" + ZF + ", top=" + AF + ", left=" + rF), "f");
+            const CF = FF => {
+                void 0 === FF.data.user && void 0 === FF.data.token || (clearInterval(JF), pF.__classPrivateFieldGet(this, UF, "f").close(), pF.__classPrivateFieldSet(this, UF, void 0, "f"), window.removeEventListener("message", CF), void 0 !== FF.data.error ? EF(FF.data.error) : (yF(FF.data), this.emitChange(FF.data)))
               },
-              ek = setInterval((() => {
-                Hk.__classPrivateFieldGet(this, ck, "f") && !Hk.__classPrivateFieldGet(this, ck, "f").closed || (Hk.__classPrivateFieldSet(this, ck, void 0, "f"), Qk("Nm"), window.removeEventListener("message", nk))
+              JF = setInterval((() => {
+                pF.__classPrivateFieldGet(this, UF, "f") && !pF.__classPrivateFieldGet(this, UF, "f").closed || (pF.__classPrivateFieldSet(this, UF, void 0, "f"), EF("hL"), window.removeEventListener("message", CF))
               }), 200);
-            window.addEventListener("message", nk)
+            window.addEventListener("message", CF)
           }))
         }))
       }
       signOut() {
-        return Hk.__awaiter(this, void 0, void 0, (function*() {
+        return pF.__awaiter(this, void 0, void 0, (function*() {
           this.emitChange({
             user: null,
             token: null
           })
         }))
       }
-      emitChange(kk) {
-        void 0 !== kk.token && (this.token = kk.token, null === kk.token ? Jk.removeItem(this.settings.key) : Jk.setItem(this.settings.key, kk.token)), Hk.__classPrivateFieldGet(this, xk, "f").emit("change", kk)
+      emitChange(FF) {
+        void 0 !== FF.token && (this.token = FF.token, null === FF.token ? uF.removeItem(this.settings.key) : uF.setItem(this.settings.key, FF.token)), pF.__classPrivateFieldGet(this, ZF, "f").emit("change", FF)
       }
     }
   },
-  13342: (kk, mk, Gk) => {
-    var Qk, hk = Gk(13351),
-      ck = Gk(13354),
-      xk = Gk(13356),
-      Hk = Gk(13429),
-      Jk = Gk(13442),
-      dk = Gk(13453);
-    class Zk extends Error {
-      constructor(kk, mk) {
-        super(kk), this.code = mk, this.name = "MatchMakeError", Object.setPrototypeOf(this, Zk.prototype)
+  13313: (FF, LF, yF) => {
+    var EF, VF = yF(13319),
+      UF = yF(13323),
+      ZF = yF(13332),
+      pF = yF(13417),
+      uF = yF(13427),
+      HF = yF(13435);
+    class NF extends Error {
+      constructor(FF, LF) {
+        super(FF), this.code = LF, this.name = "MatchMakeError", Object.setPrototypeOf(this, NF.prototype)
       }
     }
-    const jk = "undefined" !== typeof window && "undefined" !== typeof(null === (Qk = null === window || void 0 === window ? void 0 : window.location) || void 0 === Qk ? void 0 : Qk.hostname) ? `${window.location.protocol.replace("http","ws")}//${window.location.hostname}${window.location.port&&`:${window.location.port}`}` : "ws://127.0.0.1:2567";
-    class Mk {
+    const rF = "undefined" !== typeof window && "undefined" !== typeof(null === (EF = null === window || void 0 === window ? void 0 : window.location) || void 0 === EF ? void 0 : EF.hostname) ? `${window.location.protocol.replace("http","ws")}//${window.location.hostname}${window.location.port&&`:${window.location.port}`}` : "ws://127.0.0.1:2567";
+    class AF {
       constructor() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : jk,
-          mk = arguments.length > 1 ? arguments[1] : void 0;
-        var Gk, Qk;
-        if ("string" === typeof kk) {
-          const mk = kk.startsWith("/") ? new URL(kk, jk) : new URL(kk),
-            Gk = "https:" === mk.protocol || "wss:" === mk.protocol,
-            Qk = Number(mk.port || (Gk ? 443 : 80));
+        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : rF,
+          LF = arguments.length > 1 ? arguments[1] : void 0;
+        var yF, EF;
+        if ("string" === typeof FF) {
+          const LF = FF.startsWith("/") ? new URL(FF, rF) : new URL(FF),
+            yF = "https:" === LF.protocol || "wss:" === LF.protocol,
+            EF = Number(LF.port || (yF ? 443 : 80));
           this.settings = {
-            hostname: mk.hostname,
-            pathname: mk.pathname,
-            port: Qk,
-            secure: Gk,
-            searchParams: mk.searchParams.toString() || void 0
+            hostname: LF.hostname,
+            pathname: LF.pathname,
+            port: EF,
+            secure: yF,
+            searchParams: LF.searchParams.toString() || void 0
           }
-        } else void 0 === kk.port && (kk.port = kk.secure ? 443 : 80), void 0 === kk.pathname && (kk.pathname = ""), this.settings = kk;
-        this.settings.pathname.endsWith("/") && (this.settings.pathname = this.settings.pathname.slice(0, -1)), this.http = new Hk.HTTP(this, (null === mk || void 0 === mk ? void 0 : mk.headers) || {}), this.auth = new Jk.Auth(this.http), this.urlBuilder = null === mk || void 0 === mk ? void 0 : mk.urlBuilder, !this.urlBuilder && "undefined" !== typeof window && (null === (Qk = null === (Gk = null === window || void 0 === window ? void 0 : window.location) || void 0 === Gk ? void 0 : Gk.hostname) || void 0 === Qk ? void 0 : Qk.includes("discordsays.com")) && (this.urlBuilder = dk.discordURLBuilder, console.log("Colyseus SDK: Discord Embedded SDK detected. Using custom URL builder."))
+        } else void 0 === FF.port && (FF.port = FF.secure ? 443 : 80), void 0 === FF.pathname && (FF.pathname = ""), this.settings = FF;
+        this.settings.pathname.endsWith("/") && (this.settings.pathname = this.settings.pathname.slice(0, -1)), this.http = new pF.HTTP(this, (null === LF || void 0 === LF ? void 0 : LF.headers) || {}), this.auth = new uF.Auth(this.http), this.urlBuilder = null === LF || void 0 === LF ? void 0 : LF.urlBuilder, !this.urlBuilder && "undefined" !== typeof window && (null === (EF = null === (yF = null === window || void 0 === window ? void 0 : window.location) || void 0 === yF ? void 0 : yF.hostname) || void 0 === EF ? void 0 : EF.includes("discordsays.com")) && (this.urlBuilder = HF.discordURLBuilder, console.log("Colyseus SDK: Discord Embedded SDK detected. Using custom URL builder."))
       }
-      joinOrCreate(kk) {
-        return hk.__awaiter(this, arguments, void 0, (function*(kk) {
-          let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            Gk = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("joinOrCreate", kk, mk, Gk)
+      joinOrCreate(FF) {
+        return VF.__awaiter(this, arguments, void 0, (function*(FF) {
+          let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            yF = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("joinOrCreate", FF, LF, yF)
         }))
       }
-      create(kk) {
-        return hk.__awaiter(this, arguments, void 0, (function*(kk) {
-          let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            Gk = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("create", kk, mk, Gk)
+      create(FF) {
+        return VF.__awaiter(this, arguments, void 0, (function*(FF) {
+          let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            yF = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("create", FF, LF, yF)
         }))
       }
-      join(kk) {
-        return hk.__awaiter(this, arguments, void 0, (function*(kk) {
-          let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            Gk = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("join", kk, mk, Gk)
+      join(FF) {
+        return VF.__awaiter(this, arguments, void 0, (function*(FF) {
+          let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            yF = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("join", FF, LF, yF)
         }))
       }
-      joinById(kk) {
-        return hk.__awaiter(this, arguments, void 0, (function*(kk) {
-          let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            Gk = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("joinById", kk, mk, Gk)
+      joinById(FF) {
+        return VF.__awaiter(this, arguments, void 0, (function*(FF) {
+          let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            yF = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("joinById", FF, LF, yF)
         }))
       }
-      reconnect(kk, mk) {
-        return hk.__awaiter(this, void 0, void 0, (function*() {
-          if ("string" === typeof kk && "string" === typeof mk) throw new Error("DEPRECATED: .reconnect() now only accepts 'reconnectionToken' as argument.\nYou can get this token from previously connected `room.reconnectionToken`");
-          const [Gk, Qk] = kk.split(":");
-          if (!Gk || !Qk) throw new Error("Invalid reconnection token format.\nThe format should be roomId:reconnectionToken");
-          return yield this.createMatchMakeRequest("reconnect", Gk, {
-            reconnectionToken: Qk
-          }, mk)
+      reconnect(FF, LF) {
+        return VF.__awaiter(this, void 0, void 0, (function*() {
+          if ("string" === typeof FF && "string" === typeof LF) throw new Error("DEPRECATED: .reconnect() now only accepts 'reconnectionToken' as argument.\nYou can get this token from previously connected `room.reconnectionToken`");
+          const [yF, EF] = FF.split(":");
+          if (!yF || !EF) throw new Error("Invalid reconnection token format.\nThe format should be roomId:reconnectionToken");
+          return yield this.createMatchMakeRequest("reconnect", yF, {
+            reconnectionToken: EF
+          }, LF)
         }))
       }
-      consumeSeatReservation(kk, mk, Gk) {
-        return hk.__awaiter(this, void 0, void 0, (function*() {
-          const Qk = this.createRoom(kk.room.name, mk);
-          Qk.roomId = kk.room.roomId, Qk.sessionId = kk.sessionId;
-          const xk = {
-            sessionId: Qk.sessionId
+      consumeSeatReservation(FF, LF, yF) {
+        return VF.__awaiter(this, void 0, void 0, (function*() {
+          const EF = this.createRoom(FF.room.name, LF);
+          EF.roomId = FF.room.roomId, EF.sessionId = FF.sessionId;
+          const ZF = {
+            sessionId: EF.sessionId
           };
-          kk.reconnectionToken && (xk.reconnectionToken = kk.reconnectionToken);
-          const Hk = Gk || Qk;
-          return Qk.connect(this.buildEndpoint(kk.room, xk, kk.protocol), kk.devMode && (() => hk.__awaiter(this, void 0, void 0, (function*() {
-            console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} Re-establishing connection with room id '${Qk.roomId}'...`);
-            let Gk = 0;
-            const ck = () => hk.__awaiter(this, void 0, void 0, (function*() {
-              Gk++;
+          FF.reconnectionToken && (ZF.reconnectionToken = FF.reconnectionToken);
+          const pF = yF || EF;
+          return EF.connect(this.buildEndpoint(FF.room, ZF, FF.protocol), FF.devMode && (() => VF.__awaiter(this, void 0, void 0, (function*() {
+            console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} Re-establishing connection with room id '${EF.roomId}'...`);
+            let yF = 0;
+            const UF = () => VF.__awaiter(this, void 0, void 0, (function*() {
+              yF++;
               try {
-                yield this.consumeSeatReservation(kk, mk, Hk), console.info(`[Colyseus devMode]: ${String.fromCodePoint(9989)} Successfully re-established connection with room '${Qk.roomId}'`)
-              } catch (hk) {
-                Gk < 8 ? (console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} retrying... (${Gk} out of 8)`), setTimeout(ck, 2e3)) : console.info(`[Colyseus devMode]: ${String.fromCodePoint(10060)} Failed to reconnect. Is your server running? Please check server logs.`)
+                yield this.consumeSeatReservation(FF, LF, pF), console.info(`[Colyseus devMode]: ${String.fromCodePoint(9989)} Successfully re-established connection with room '${EF.roomId}'`)
+              } catch (VF) {
+                yF < 8 ? (console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} retrying... (${yF} out of 8)`), setTimeout(UF, 2e3)) : console.info(`[Colyseus devMode]: ${String.fromCodePoint(10060)} Failed to reconnect. Is your server running? Please check server logs.`)
               }
             }));
-            setTimeout(ck, 2e3)
-          }))), Hk, kk, this.http.headers), new Promise(((kk, mk) => {
-            const Gk = (kk, Gk) => mk(new ck.ServerError(kk, Gk));
-            Hk.onError.once(Gk), Hk.onJoin.once((() => {
-              Hk.onError.remove(Gk), setTimeout((() => {
+            setTimeout(UF, 2e3)
+          }))), pF, FF, this.http.headers), new Promise(((FF, LF) => {
+            const yF = (FF, yF) => LF(new UF.ServerError(FF, yF));
+            pF.onError.once(yF), pF.onJoin.once((() => {
+              pF.onError.remove(yF), setTimeout((() => {
                 try {
-                  const kk = [128, 133, 253, 99, 188, 98, 202, 90, 223, 124, 30, 245, 134, 175, 161, 134, 183, 140, 171, 37];
-                  kk && Hk.gI(128, new Uint8Array(kk))
+                  const FF = [128, 133, 253, 99, 188, 98, 202, 90, 223, 124, 30, 245, 134, 175, 161, 134, 183, 140, 171, 37];
+                  FF && pF.lX(128, new Uint8Array(FF))
                 } catch {}
-              }), 3e3), kk(Hk)
+              }), 3e3), FF(pF)
             }))
           }))
         }))
       }
-      createMatchMakeRequest(kk, mk) {
-        return hk.__awaiter(this, arguments, void 0, (function*(kk, mk) {
-          let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-            Qk = arguments.length > 3 ? arguments[3] : void 0,
-            hk = arguments.length > 4 ? arguments[4] : void 0;
-          const ck = (yield this.http.post(`matchmake/${kk}/${mk}`, {
+      createMatchMakeRequest(FF, LF) {
+        return VF.__awaiter(this, arguments, void 0, (function*(FF, LF) {
+          let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+            EF = arguments.length > 3 ? arguments[3] : void 0,
+            VF = arguments.length > 4 ? arguments[4] : void 0;
+          const UF = (yield this.http.post(`matchmake/${FF}/${LF}`, {
             headers: {
               "X-Requested-With": "XMLHtttpRequest",
               Accept: "application/json",
               "Content-Type": "application/json"
             },
-            body: JSON.stringify(Gk)
+            body: JSON.stringify(yF)
           })).data;
-          if (ck.error) throw new Zk(ck.error, ck.code);
-          return "reconnect" === kk && (ck.reconnectionToken = Gk.reconnectionToken), yield this.consumeSeatReservation(ck, Qk, hk)
+          if (UF.error) throw new NF(UF.error, UF.code);
+          return "reconnect" === FF && (UF.reconnectionToken = yF.reconnectionToken), yield this.consumeSeatReservation(UF, EF, VF)
         }))
       }
-      createRoom(kk, mk) {
-        return new xk.ee(kk, mk)
+      createRoom(FF, LF) {
+        return new ZF.LJ(FF, LF)
       }
-      buildEndpoint(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ws",
-          Qk = this.settings.searchParams || "";
-        this.http.authToken && (mk._authToken = this.http.authToken);
-        for (const xk in mk) mk.hasOwnProperty(xk) && (Qk += (Qk ? "&" : "") + `${xk}=${mk[xk]}`);
-        "h3" === Gk && (Gk = "http");
-        let hk = this.settings.secure ? `${Gk}s://` : `${Gk}://`;
-        kk.publicAddress ? hk += `${kk.publicAddress}` : hk += `${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}`;
-        const ck = `${hk}/${kk.processId}/${kk.roomId}?${Qk}`;
-        return this.urlBuilder ? this.urlBuilder(new URL(ck)) : ck
+      buildEndpoint(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ws",
+          EF = this.settings.searchParams || "";
+        this.http.authToken && (LF._authToken = this.http.authToken);
+        for (const ZF in LF) LF.hasOwnProperty(ZF) && (EF += (EF ? "&" : "") + `${ZF}=${LF[ZF]}`);
+        "h3" === yF && (yF = "http");
+        let VF = this.settings.secure ? `${yF}s://` : `${yF}://`;
+        FF.publicAddress ? VF += `${FF.publicAddress}` : VF += `${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}`;
+        const UF = `${VF}/${FF.processId}/${FF.roomId}?${EF}`;
+        return this.urlBuilder ? this.urlBuilder(new URL(UF)) : UF
       }
       getHttpEndpoint() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-        const mk = kk.startsWith("/") ? kk : `/${kk}`;
-        let Gk = `${this.settings.secure?"https":"http"}://${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}${mk}`;
-        return this.settings.searchParams && (Gk += `?${this.settings.searchParams}`), this.urlBuilder ? this.urlBuilder(new URL(Gk)) : Gk
+        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+        const LF = FF.startsWith("/") ? FF : `/${FF}`;
+        let yF = `${this.settings.secure?"https":"http"}://${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}${LF}`;
+        return this.settings.searchParams && (yF += `?${this.settings.searchParams}`), this.urlBuilder ? this.urlBuilder(new URL(yF)) : yF
       }
       getEndpointPort() {
         return 80 !== this.settings.port && 443 !== this.settings.port ? `:${this.settings.port}` : ""
       }
     }
-    Mk.VERSION = "0.16.22", mk.Client = Mk, mk.MatchMakeError = Zk
+    AF.VERSION = "0.16.22", LF.Client = AF, LF.MatchMakeError = NF
   },
-  13359: (kk, mk, Gk) => {
-    var Qk = Gk(13364),
-      hk = Gk(13377);
-    mk.Connection = class {
-      constructor(kk) {
-        if (this.events = {}, "h3" === kk) this.transport = new Qk.H3TransportTransport(this.events);
-        else this.transport = new hk.WebSocketTransport(this.events)
+  13341: (FF, LF, yF) => {
+    var EF = yF(13347),
+      VF = yF(13364);
+    LF.Connection = class {
+      constructor(FF) {
+        if (this.events = {}, "h3" === FF) this.transport = new EF.H3TransportTransport(this.events);
+        else this.transport = new VF.WebSocketTransport(this.events)
       }
-      connect(kk, mk) {
-        this.transport.connect.call(this.transport, kk, mk)
+      connect(FF, LF) {
+        this.transport.connect.call(this.transport, FF, LF)
       }
-      send(kk) {
-        this.transport.send(kk)
+      send(FF) {
+        this.transport.send(FF)
       }
-      sendUnreliable(kk) {
-        this.transport.sendUnreliable(kk)
+      sendUnreliable(FF) {
+        this.transport.sendUnreliable(FF)
       }
-      close(kk, mk) {
-        this.transport.close(kk, mk)
+      close(FF, LF) {
+        this.transport.close(FF, LF)
       }
       get isOpen() {
         return this.transport.isOpen
       }
     }
   },
-  13429: (kk, mk, Gk) => {
-    var Qk = Gk(13354);
+  13417: (FF, LF, yF) => {
+    var EF = yF(13323);
 
-    function hk(kk) {
-      var mk = Object.create(null);
-      return kk && Object.keys(kk).forEach((function(Gk) {
-        if ("default" !== Gk) {
-          var Qk = Object.getOwnPropertyDescriptor(kk, Gk);
-          Object.defineProperty(mk, Gk, Qk.get ? Qk : {
+    function VF(FF) {
+      var LF = Object.create(null);
+      return FF && Object.keys(FF).forEach((function(yF) {
+        if ("default" !== yF) {
+          var EF = Object.getOwnPropertyDescriptor(FF, yF);
+          Object.defineProperty(LF, yF, EF.get ? EF : {
             enumerable: !0,
             get: function() {
-              return kk[Gk]
+              return FF[yF]
             }
           })
         }
-      })), mk.default = kk, Object.freeze(mk)
+      })), LF.default = FF, Object.freeze(LF)
     }
-    var ck = hk(Gk(13438));
-    mk.HTTP = class {
-      constructor(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.client = kk, this.headers = mk
+    var UF = VF(yF(13422));
+    LF.HTTP = class {
+      constructor(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.client = FF, this.headers = LF
       }
-      get(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("get", kk, mk)
+      get(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("get", FF, LF)
       }
-      post(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("post", kk, mk)
+      post(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("post", FF, LF)
       }
-      del(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("del", kk, mk)
+      del(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("del", FF, LF)
       }
-      put(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("put", kk, mk)
+      put(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("put", FF, LF)
       }
-      request(kk, mk) {
-        let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        return ck[kk](this.client.getHttpEndpoint(mk), this.getOptions(Gk)).catch((kk => {
-          var mk;
-          if (kk.aborted) throw new Qk.AbortError("Request aborted");
-          const Gk = kk.statusCode,
-            hk = (null === (mk = kk.data) || void 0 === mk ? void 0 : mk.error) || kk.statusMessage || kk.message;
-          if (!Gk && !hk) throw kk;
-          throw new Qk.ServerError(Gk, hk)
+      request(FF, LF) {
+        let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        return UF[FF](this.client.getHttpEndpoint(LF), this.getOptions(yF)).catch((FF => {
+          var LF;
+          if (FF.aborted) throw new EF.AbortError("Request aborted");
+          const yF = FF.statusCode,
+            VF = (null === (LF = FF.data) || void 0 === LF ? void 0 : LF.error) || FF.statusMessage || FF.message;
+          if (!yF && !VF) throw FF;
+          throw new EF.ServerError(yF, VF)
         }))
       }
-      getOptions(kk) {
-        return kk.headers = Object.assign({}, this.headers, kk.headers), this.authToken && (kk.headers.Authorization = `Bearer ${this.authToken}`), "undefined" !== typeof cc && cc.sys && cc.sys.isNative || (kk.withCredentials = !0), kk
+      getOptions(FF) {
+        return FF.headers = Object.assign({}, this.headers, FF.headers), this.authToken && (FF.headers.Authorization = `Bearer ${this.authToken}`), "undefined" !== typeof cc && cc.sys && cc.sys.isNative || (FF.withCredentials = !0), FF
       }
     }
   },
-  13391: (kk, mk) => {
-    var Gk, Qk;
-    mk.Protocol = void 0, (Gk = mk.Protocol || (mk.Protocol = {}))[Gk.HANDSHAKE = 9] = "HANDSHAKE", Gk[Gk.JOIN_ROOM = 10] = "JOIN_ROOM", Gk[Gk.ERROR = 11] = "ERROR", Gk[Gk.LEAVE_ROOM = 12] = "LEAVE_ROOM", Gk[Gk.ROOM_DATA = 13] = "ROOM_DATA", Gk[Gk.ROOM_STATE = 14] = "ROOM_STATE", Gk[Gk.ROOM_STATE_PATCH = 15] = "ROOM_STATE_PATCH", Gk[Gk.ROOM_DATA_SCHEMA = 16] = "ROOM_DATA_SCHEMA", Gk[Gk.ROOM_DATA_BYTES = 17] = "ROOM_DATA_BYTES", mk.ErrorCode = void 0, (Qk = mk.ErrorCode || (mk.ErrorCode = {}))[Qk.MATCHMAKE_NO_HANDLER = 4210] = "MATCHMAKE_NO_HANDLER", Qk[Qk.MATCHMAKE_INVALID_CRITERIA = 4211] = "MATCHMAKE_INVALID_CRITERIA", Qk[Qk.MATCHMAKE_INVALID_ROOM_ID = 4212] = "MATCHMAKE_INVALID_ROOM_ID", Qk[Qk.MATCHMAKE_UNHANDLED = 4213] = "MATCHMAKE_UNHANDLED", Qk[Qk.MATCHMAKE_EXPIRED = 4214] = "MATCHMAKE_EXPIRED", Qk[Qk.AUTH_FAILED = 4215] = "AUTH_FAILED", Qk[Qk.APPLICATION_ERROR = 4216] = "APPLICATION_ERROR"
+  13376: (FF, LF) => {
+    var yF, EF;
+    LF.Protocol = void 0, (yF = LF.Protocol || (LF.Protocol = {}))[yF.HANDSHAKE = 9] = "HANDSHAKE", yF[yF.JOIN_ROOM = 10] = "JOIN_ROOM", yF[yF.ERROR = 11] = "ERROR", yF[yF.LEAVE_ROOM = 12] = "LEAVE_ROOM", yF[yF.ROOM_DATA = 13] = "ROOM_DATA", yF[yF.ROOM_STATE = 14] = "ROOM_STATE", yF[yF.ROOM_STATE_PATCH = 15] = "ROOM_STATE_PATCH", yF[yF.ROOM_DATA_SCHEMA = 16] = "ROOM_DATA_SCHEMA", yF[yF.ROOM_DATA_BYTES = 17] = "ROOM_DATA_BYTES", LF.ErrorCode = void 0, (EF = LF.ErrorCode || (LF.ErrorCode = {}))[EF.MATCHMAKE_NO_HANDLER = 4210] = "MATCHMAKE_NO_HANDLER", EF[EF.MATCHMAKE_INVALID_CRITERIA = 4211] = "MATCHMAKE_INVALID_CRITERIA", EF[EF.MATCHMAKE_INVALID_ROOM_ID = 4212] = "MATCHMAKE_INVALID_ROOM_ID", EF[EF.MATCHMAKE_UNHANDLED = 4213] = "MATCHMAKE_UNHANDLED", EF[EF.MATCHMAKE_EXPIRED = 4214] = "MATCHMAKE_EXPIRED", EF[EF.AUTH_FAILED = 4215] = "AUTH_FAILED", EF[EF.APPLICATION_ERROR = 4216] = "APPLICATION_ERROR"
   },
-  13356: (kk, mk, Gk) => {
-    var Qk = Gk(13359),
-      hk = Gk(13391),
-      ck = Gk(13398),
-      xk = Gk(13406),
-      Hk = Gk(13414),
-      Jk = Gk(13370),
-      dk = Gk(13423),
-      Zk = Gk(13354),
-      jk = Gk(13427);
-    class Mk {
-      constructor(kk, mk) {
-        this.onStateChange = Hk.createSignal(), this.onError = Hk.createSignal(), this.rC = Hk.createSignal(), this.onJoin = Hk.createSignal(), this.hasJoined = !1, this.onMessageHandlers = xk.createNanoEvents(), this.roomId = null, this.name = kk, this.packr = new jk.Packr, this.packr.encode(void 0), mk && (this.WU = new(ck.getSerializer("schema")), this.rootSchema = mk, this.WU.state = new mk), this.onError(((kk, mk) => {
-          var Gk;
-          return null === (Gk = console.warn) || void 0 === Gk ? void 0 : Gk.call(console, `colyseus.js - onError => (${kk}) ${mk}`)
-        })), this.rC((() => this.PM()))
+  13332: (FF, LF, yF) => {
+    var EF = yF(13341),
+      VF = yF(13376),
+      UF = yF(13383),
+      ZF = yF(13391),
+      pF = yF(13397),
+      uF = yF(13356),
+      HF = yF(13405),
+      NF = yF(13323),
+      rF = yF(13414);
+    class AF {
+      constructor(FF, LF) {
+        this.onStateChange = pF.createSignal(), this.onError = pF.createSignal(), this.Iw = pF.createSignal(), this.onJoin = pF.createSignal(), this.hasJoined = !1, this.onMessageHandlers = ZF.createNanoEvents(), this.roomId = null, this.name = FF, this.packr = new rF.Packr, this.packr.encode(void 0), LF && (this.xJ = new(UF.getSerializer("schema")), this.rootSchema = LF, this.xJ.state = new LF), this.onError(((FF, LF) => {
+          var yF;
+          return null === (yF = console.warn) || void 0 === yF ? void 0 : yF.call(console, `colyseus.js - onError => (${FF}) ${LF}`)
+        })), this.Iw((() => this.CA()))
       }
-      connect(kk, mk) {
-        let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this,
-          hk = arguments.length > 3 ? arguments[3] : void 0,
-          ck = arguments.length > 4 ? arguments[4] : void 0;
-        const xk = new Qk.Connection(hk.protocol);
-        if (Gk.connection = xk, xk.events.onmessage = Mk.prototype.onMessageCallback.bind(Gk), xk.events.onclose = function(kk) {
-            var Qk;
-            if (!Gk.hasJoined) return null === (Qk = console.warn) || void 0 === Qk || Qk.call(console, `Room connection was closed unexpectedly (${kk.code}): ${kk.reason}`), void Gk.onError.invoke(kk.code, kk.reason);
-            kk.code === Zk.CloseCode.DEVMODE_RESTART && mk ? mk() : (Gk.rC.invoke(kk.code, kk.reason), Gk.destroy())
-          }, xk.events.onerror = function(kk) {
-            var mk;
-            null === (mk = console.warn) || void 0 === mk || mk.call(console, `Room, onError (${kk.code}): ${kk.reason}`), Gk.onError.invoke(kk.code, kk.reason)
-          }, "h3" === hk.protocol) {
-          const mk = new URL(kk);
-          xk.connect(mk.origin, hk)
-        } else xk.connect(kk, ck)
+      connect(FF, LF) {
+        let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this,
+          VF = arguments.length > 3 ? arguments[3] : void 0,
+          UF = arguments.length > 4 ? arguments[4] : void 0;
+        const ZF = new EF.Connection(VF.protocol);
+        if (yF.connection = ZF, ZF.events.onmessage = AF.prototype.onMessageCallback.bind(yF), ZF.events.onclose = function(FF) {
+            var EF;
+            if (!yF.hasJoined) return null === (EF = console.warn) || void 0 === EF || EF.call(console, `Room connection was closed unexpectedly (${FF.code}): ${FF.reason}`), void yF.onError.invoke(FF.code, FF.reason);
+            FF.code === NF.CloseCode.DEVMODE_RESTART && LF ? LF() : (yF.Iw.invoke(FF.code, FF.reason), yF.destroy())
+          }, ZF.events.onerror = function(FF) {
+            var LF;
+            null === (LF = console.warn) || void 0 === LF || LF.call(console, `Room, onError (${FF.code}): ${FF.reason}`), yF.onError.invoke(FF.code, FF.reason)
+          }, "h3" === VF.protocol) {
+          const LF = new URL(FF);
+          ZF.connect(LF.origin, VF)
+        } else ZF.connect(FF, UF)
       }
       leave() {
-        let kk = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return new Promise((mk => {
-          this.rC((kk => mk(kk))), this.connection ? kk ? (this.packr.buffer[0] = hk.Protocol.LEAVE_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))) : this.connection.close() : this.rC.invoke(Zk.CloseCode.CONSENTED)
+        let FF = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return new Promise((LF => {
+          this.Iw((FF => LF(FF))), this.connection ? FF ? (this.packr.buffer[0] = VF.Protocol.LEAVE_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))) : this.connection.close() : this.Iw.invoke(NF.CloseCode.CONSENTED)
         }))
       }
-      oM(kk, mk) {
-        return this.onMessageHandlers.on(this.getMessageHandlerKey(kk), mk)
+      rA(FF, LF) {
+        return this.onMessageHandlers.on(this.getMessageHandlerKey(FF), LF)
       }
-      send(kk, mk) {
-        const Gk = {
+      send(FF, LF) {
+        const yF = {
           offset: 1
         };
-        this.packr.buffer[0] = hk.Protocol.ROOM_DATA, "string" === typeof kk ? Jk.encode.string(this.packr.buffer, kk, Gk) : Jk.encode.number(this.packr.buffer, kk, Gk), this.packr.position = 0;
-        const Qk = void 0 !== mk ? this.packr.pack(mk, 2048 + Gk.offset) : this.packr.buffer.subarray(0, Gk.offset);
-        this.connection.send(Qk)
+        this.packr.buffer[0] = VF.Protocol.ROOM_DATA, "string" === typeof FF ? uF.encode.string(this.packr.buffer, FF, yF) : uF.encode.number(this.packr.buffer, FF, yF), this.packr.position = 0;
+        const EF = void 0 !== LF ? this.packr.pack(LF, 2048 + yF.offset) : this.packr.buffer.subarray(0, yF.offset);
+        this.connection.send(EF)
       }
-      sendUnreliable(kk, mk) {
-        const Gk = {
+      sendUnreliable(FF, LF) {
+        const yF = {
           offset: 1
         };
-        this.packr.buffer[0] = hk.Protocol.ROOM_DATA, "string" === typeof kk ? Jk.encode.string(this.packr.buffer, kk, Gk) : Jk.encode.number(this.packr.buffer, kk, Gk), this.packr.position = 0;
-        const Qk = void 0 !== mk ? this.packr.pack(mk, 2048 + Gk.offset) : this.packr.buffer.subarray(0, Gk.offset);
-        this.connection.sendUnreliable(Qk)
+        this.packr.buffer[0] = VF.Protocol.ROOM_DATA, "string" === typeof FF ? uF.encode.string(this.packr.buffer, FF, yF) : uF.encode.number(this.packr.buffer, FF, yF), this.packr.position = 0;
+        const EF = void 0 !== LF ? this.packr.pack(LF, 2048 + yF.offset) : this.packr.buffer.subarray(0, yF.offset);
+        this.connection.sendUnreliable(EF)
       }
-      gI(kk, mk) {
-        const Gk = {
+      lX(FF, LF) {
+        const yF = {
           offset: 1
         };
-        if (this.packr.buffer[0] = hk.Protocol.ROOM_DATA_BYTES, "string" === typeof kk ? Jk.encode.string(this.packr.buffer, kk, Gk) : Jk.encode.number(this.packr.buffer, kk, Gk), mk.byteLength + Gk.offset > this.packr.buffer.byteLength) {
-          const kk = new Uint8Array(Gk.offset + mk.byteLength);
-          kk.set(this.packr.buffer), this.packr.useBuffer(kk)
+        if (this.packr.buffer[0] = VF.Protocol.ROOM_DATA_BYTES, "string" === typeof FF ? uF.encode.string(this.packr.buffer, FF, yF) : uF.encode.number(this.packr.buffer, FF, yF), LF.byteLength + yF.offset > this.packr.buffer.byteLength) {
+          const FF = new Uint8Array(yF.offset + LF.byteLength);
+          FF.set(this.packr.buffer), this.packr.useBuffer(FF)
         }
-        this.packr.buffer.set(mk, Gk.offset), this.connection.send(this.packr.buffer.subarray(0, Gk.offset + mk.byteLength))
+        this.packr.buffer.set(LF, yF.offset), this.connection.send(this.packr.buffer.subarray(0, yF.offset + LF.byteLength))
       }
       get state() {
-        return this.WU.getState()
+        return this.xJ.getState()
       }
-      PM() {
-        this.onJoin.clear(), this.onStateChange.clear(), this.onError.clear(), this.rC.clear(), this.onMessageHandlers.events = {}, this.WU instanceof dk.aY && (this.WU.Yj.root.callbacks = {})
+      CA() {
+        this.onJoin.clear(), this.onStateChange.clear(), this.onError.clear(), this.Iw.clear(), this.onMessageHandlers.events = {}, this.xJ instanceof HF.hK && (this.xJ.vr.root.callbacks = {})
       }
-      onMessageCallback(kk) {
-        const mk = new Uint8Array(kk.data),
-          Gk = {
+      onMessageCallback(FF) {
+        const LF = new Uint8Array(FF.data),
+          yF = {
             offset: 1
           },
-          Qk = mk[0];
-        if (Qk === hk.Protocol.JOIN_ROOM) {
-          const kk = Jk.decode.utf8Read(mk, Gk, mk[Gk.offset++]);
-          if (this.serializerId = Jk.decode.utf8Read(mk, Gk, mk[Gk.offset++]), !this.WU) {
-            const kk = ck.getSerializer(this.serializerId);
-            this.WU = new kk
+          EF = LF[0];
+        if (EF === VF.Protocol.JOIN_ROOM) {
+          const FF = uF.decode.utf8Read(LF, yF, LF[yF.offset++]);
+          if (this.serializerId = uF.decode.utf8Read(LF, yF, LF[yF.offset++]), !this.xJ) {
+            const FF = UF.getSerializer(this.serializerId);
+            this.xJ = new FF
           }
-          mk.byteLength > Gk.offset && this.WU.handshake && this.WU.handshake(mk, Gk), this.reconnectionToken = `${this.roomId}:${kk}`, this.hasJoined = !0, this.onJoin.invoke(), this.packr.buffer[0] = hk.Protocol.JOIN_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))
-        } else if (Qk === hk.Protocol.ERROR) {
-          const kk = Jk.decode.number(mk, Gk),
-            Qk = Jk.decode.string(mk, Gk);
-          this.onError.invoke(kk, Qk)
-        } else if (Qk === hk.Protocol.LEAVE_ROOM) this.leave();
-        else if (Qk === hk.Protocol.ROOM_STATE) this.WU.setState(mk, Gk), this.onStateChange.invoke(this.WU.getState());
-        else if (Qk === hk.Protocol.ROOM_STATE_PATCH) this.WU.patch(mk, Gk), this.onStateChange.invoke(this.WU.getState());
-        else if (Qk === hk.Protocol.ROOM_DATA) {
-          const kk = Jk.decode.stringCheck(mk, Gk) ? Jk.decode.string(mk, Gk) : Jk.decode.number(mk, Gk),
-            Qk = mk.byteLength > Gk.offset ? jk.unpack(mk, {
-              start: Gk.offset
+          LF.byteLength > yF.offset && this.xJ.handshake && this.xJ.handshake(LF, yF), this.reconnectionToken = `${this.roomId}:${FF}`, this.hasJoined = !0, this.onJoin.invoke(), this.packr.buffer[0] = VF.Protocol.JOIN_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))
+        } else if (EF === VF.Protocol.ERROR) {
+          const FF = uF.decode.number(LF, yF),
+            EF = uF.decode.string(LF, yF);
+          this.onError.invoke(FF, EF)
+        } else if (EF === VF.Protocol.LEAVE_ROOM) this.leave();
+        else if (EF === VF.Protocol.ROOM_STATE) this.xJ.setState(LF, yF), this.onStateChange.invoke(this.xJ.getState());
+        else if (EF === VF.Protocol.ROOM_STATE_PATCH) this.xJ.patch(LF, yF), this.onStateChange.invoke(this.xJ.getState());
+        else if (EF === VF.Protocol.ROOM_DATA) {
+          const FF = uF.decode.stringCheck(LF, yF) ? uF.decode.string(LF, yF) : uF.decode.number(LF, yF),
+            EF = LF.byteLength > yF.offset ? rF.unpack(LF, {
+              start: yF.offset
             }) : void 0;
-          this.dispatchMessage(kk, Qk)
-        } else if (Qk === hk.Protocol.ROOM_DATA_BYTES) {
-          const kk = Jk.decode.stringCheck(mk, Gk) ? Jk.decode.string(mk, Gk) : Jk.decode.number(mk, Gk);
-          this.dispatchMessage(kk, mk.subarray(Gk.offset))
+          this.dispatchMessage(FF, EF)
+        } else if (EF === VF.Protocol.ROOM_DATA_BYTES) {
+          const FF = uF.decode.stringCheck(LF, yF) ? uF.decode.string(LF, yF) : uF.decode.number(LF, yF);
+          this.dispatchMessage(FF, LF.subarray(yF.offset))
         }
       }
-      dispatchMessage(kk, mk) {
-        var Gk;
-        const Qk = this.getMessageHandlerKey(kk);
-        this.onMessageHandlers.events[Qk] ? this.onMessageHandlers.emit(Qk, mk) : this.onMessageHandlers.events["*"] ? this.onMessageHandlers.emit("*", kk, mk) : null === (Gk = console.warn) || void 0 === Gk || Gk.call(console, `colyseus.js: onMessage() not registered for type '${kk}'.`)
+      dispatchMessage(FF, LF) {
+        var yF;
+        const EF = this.getMessageHandlerKey(FF);
+        this.onMessageHandlers.events[EF] ? this.onMessageHandlers.emit(EF, LF) : this.onMessageHandlers.events["*"] ? this.onMessageHandlers.emit("*", FF, LF) : null === (yF = console.warn) || void 0 === yF || yF.call(console, `colyseus.js: onMessage() not registered for type '${FF}'.`)
       }
       destroy() {
-        this.WU && this.WU.teardown()
+        this.xJ && this.xJ.teardown()
       }
-      getMessageHandlerKey(kk) {
-        switch (typeof kk) {
+      getMessageHandlerKey(FF) {
+        switch (typeof FF) {
           case "string":
-            return kk;
+            return FF;
           case "number":
-            return `i${kk}`;
+            return `i${FF}`;
           default:
             throw new Error("invalid message type.")
         }
       }
     }
-    mk.ee = Mk
+    LF.LJ = AF
   },
-  13446: (kk, mk, Gk) => {
-    var Qk = Gk(13351);
-    let hk;
+  13430: (FF, LF, yF) => {
+    var EF = yF(13319);
+    let VF;
 
-    function ck() {
-      if (!hk) try {
-        hk = "undefined" !== typeof cc && cc.sys && cc.sys.localStorage ? cc.sys.localStorage : window.localStorage
-      } catch (kk) {}
-      return hk || "undefined" === typeof globalThis.indexedDB || (hk = new xk), hk || (hk = {
+    function UF() {
+      if (!VF) try {
+        VF = "undefined" !== typeof cc && cc.sys && cc.sys.localStorage ? cc.sys.localStorage : window.localStorage
+      } catch (FF) {}
+      return VF || "undefined" === typeof globalThis.indexedDB || (VF = new ZF), VF || (VF = {
         cache: {},
-        setItem: function(kk, mk) {
-          this.cache[kk] = mk
+        setItem: function(FF, LF) {
+          this.cache[FF] = LF
         },
-        getItem: function(kk) {
-          this.cache[kk]
+        getItem: function(FF) {
+          this.cache[FF]
         },
-        removeItem: function(kk) {
-          delete this.cache[kk]
+        removeItem: function(FF) {
+          delete this.cache[FF]
         }
-      }), hk
+      }), VF
     }
-    class xk {
+    class ZF {
       constructor() {
-        this.dbPromise = new Promise((kk => {
-          const mk = indexedDB.open("_colyseus_storage", 1);
-          mk.onupgradeneeded = () => mk.result.createObjectStore("store"), mk.onsuccess = () => kk(mk.result)
+        this.dbPromise = new Promise((FF => {
+          const LF = indexedDB.open("_colyseus_storage", 1);
+          LF.onupgradeneeded = () => LF.result.createObjectStore("store"), LF.onsuccess = () => FF(LF.result)
         }))
       }
-      tx(kk, mk) {
-        return Qk.__awaiter(this, void 0, void 0, (function*() {
-          const Gk = (yield this.dbPromise).transaction("store", kk).objectStore("store");
-          return mk(Gk)
+      tx(FF, LF) {
+        return EF.__awaiter(this, void 0, void 0, (function*() {
+          const yF = (yield this.dbPromise).transaction("store", FF).objectStore("store");
+          return LF(yF)
         }))
       }
-      setItem(kk, mk) {
-        return this.tx("readwrite", (Gk => Gk.put(mk, kk))).then()
+      setItem(FF, LF) {
+        return this.tx("readwrite", (yF => yF.put(LF, FF))).then()
       }
-      getItem(kk) {
-        return Qk.__awaiter(this, void 0, void 0, (function*() {
-          const mk = yield this.tx("readonly", (mk => mk.get(kk)));
-          return new Promise((kk => {
-            mk.onsuccess = () => kk(mk.result)
+      getItem(FF) {
+        return EF.__awaiter(this, void 0, void 0, (function*() {
+          const LF = yield this.tx("readonly", (LF => LF.get(FF)));
+          return new Promise((FF => {
+            LF.onsuccess = () => FF(LF.result)
           }))
         }))
       }
-      removeItem(kk) {
-        return this.tx("readwrite", (mk => mk.delete(kk))).then()
+      removeItem(FF) {
+        return this.tx("readwrite", (LF => LF.delete(FF))).then()
       }
     }
-    mk.getItem = function(kk, mk) {
-      const Gk = ck().getItem(kk);
-      "undefined" !== typeof Promise && Gk instanceof Promise ? Gk.then((kk => mk(kk))) : mk(Gk)
-    }, mk.removeItem = function(kk) {
-      ck().removeItem(kk)
-    }, mk.setItem = function(kk, mk) {
-      ck().setItem(kk, mk)
+    LF.getItem = function(FF, LF) {
+      const yF = UF().getItem(FF);
+      "undefined" !== typeof Promise && yF instanceof Promise ? yF.then((FF => LF(FF))) : LF(yF)
+    }, LF.removeItem = function(FF) {
+      UF().removeItem(FF)
+    }, LF.setItem = function(FF, LF) {
+      UF().setItem(FF, LF)
     }
   },
-  13406: (kk, mk) => {
-    mk.createNanoEvents = () => ({
-      emit(kk) {
-        let mk = this.events[kk] || [];
-        for (var Gk = arguments.length, Qk = new Array(Gk > 1 ? Gk - 1 : 0), hk = 1; hk < Gk; hk++) Qk[hk - 1] = arguments[hk];
-        for (let ck = 0, xk = mk.length; ck < xk; ck++) mk[ck](...Qk)
+  13391: (FF, LF) => {
+    LF.createNanoEvents = () => ({
+      emit(FF) {
+        let LF = this.events[FF] || [];
+        for (var yF = arguments.length, EF = new Array(yF > 1 ? yF - 1 : 0), VF = 1; VF < yF; VF++) EF[VF - 1] = arguments[VF];
+        for (let UF = 0, ZF = LF.length; UF < ZF; UF++) LF[UF](...EF)
       },
       events: {},
-      on(kk, mk) {
-        var Gk;
-        return (null === (Gk = this.events[kk]) || void 0 === Gk ? void 0 : Gk.push(mk)) || (this.events[kk] = [mk]), () => {
-          var Gk;
-          this.events[kk] = null === (Gk = this.events[kk]) || void 0 === Gk ? void 0 : Gk.filter((kk => mk !== kk))
+      on(FF, LF) {
+        var yF;
+        return (null === (yF = this.events[FF]) || void 0 === yF ? void 0 : yF.push(LF)) || (this.events[FF] = [LF]), () => {
+          var yF;
+          this.events[FF] = null === (yF = this.events[FF]) || void 0 === yF ? void 0 : yF.filter((FF => LF !== FF))
         }
       }
     })
   },
-  13414: (kk, mk) => {
-    class Gk {
+  13397: (FF, LF) => {
+    class yF {
       constructor() {
         this.handlers = []
       }
-      register(kk) {
-        return this.handlers.push(kk), this
+      register(FF) {
+        return this.handlers.push(FF), this
       }
       invoke() {
-        for (var kk = arguments.length, mk = new Array(kk), Gk = 0; Gk < kk; Gk++) mk[Gk] = arguments[Gk];
-        this.handlers.forEach((kk => kk.apply(this, mk)))
+        for (var FF = arguments.length, LF = new Array(FF), yF = 0; yF < FF; yF++) LF[yF] = arguments[yF];
+        this.handlers.forEach((FF => FF.apply(this, LF)))
       }
       invokeAsync() {
-        for (var kk = arguments.length, mk = new Array(kk), Gk = 0; Gk < kk; Gk++) mk[Gk] = arguments[Gk];
-        return Promise.all(this.handlers.map((kk => kk.apply(this, mk))))
+        for (var FF = arguments.length, LF = new Array(FF), yF = 0; yF < FF; yF++) LF[yF] = arguments[yF];
+        return Promise.all(this.handlers.map((FF => FF.apply(this, LF))))
       }
-      remove(kk) {
-        const mk = this.handlers.indexOf(kk);
-        this.handlers[mk] = this.handlers[this.handlers.length - 1], this.handlers.pop()
+      remove(FF) {
+        const LF = this.handlers.indexOf(FF);
+        this.handlers[LF] = this.handlers[this.handlers.length - 1], this.handlers.pop()
       }
       clear() {
         this.handlers = []
       }
     }
-    mk.EventEmitter = Gk, mk.createSignal = function() {
-      const kk = new Gk;
+    LF.EventEmitter = yF, LF.createSignal = function() {
+      const FF = new yF;
 
-      function mk(mk) {
-        return kk.register(mk, null === this)
+      function LF(LF) {
+        return FF.register(LF, null === this)
       }
-      return mk.once = mk => {
-        const Gk = function() {
-          for (var Qk = arguments.length, hk = new Array(Qk), ck = 0; ck < Qk; ck++) hk[ck] = arguments[ck];
-          mk.apply(this, hk), kk.remove(Gk)
+      return LF.once = LF => {
+        const yF = function() {
+          for (var EF = arguments.length, VF = new Array(EF), UF = 0; UF < EF; UF++) VF[UF] = arguments[UF];
+          LF.apply(this, VF), FF.remove(yF)
         };
-        kk.register(Gk)
-      }, mk.remove = mk => kk.remove(mk), mk.invoke = function() {
-        return kk.invoke(...arguments)
-      }, mk.invokeAsync = function() {
-        return kk.invokeAsync(...arguments)
-      }, mk.clear = () => kk.clear(), mk
+        FF.register(yF)
+      }, LF.remove = LF => FF.remove(LF), LF.invoke = function() {
+        return FF.invoke(...arguments)
+      }, LF.invokeAsync = function() {
+        return FF.invokeAsync(...arguments)
+      }, LF.clear = () => FF.clear(), LF
     }
   },
-  13354: (kk, mk) => {
-    var Gk;
-    mk.CloseCode = void 0, (Gk = mk.CloseCode || (mk.CloseCode = {}))[Gk.CONSENTED = 4e3] = "CONSENTED", Gk[Gk.DEVMODE_RESTART = 4010] = "DEVMODE_RESTART";
-    class Qk extends Error {
-      constructor(kk, mk) {
-        super(mk), this.name = "ServerError", this.code = kk
+  13323: (FF, LF) => {
+    var yF;
+    LF.CloseCode = void 0, (yF = LF.CloseCode || (LF.CloseCode = {}))[yF.CONSENTED = 4e3] = "CONSENTED", yF[yF.DEVMODE_RESTART = 4010] = "DEVMODE_RESTART";
+    class EF extends Error {
+      constructor(FF, LF) {
+        super(LF), this.name = "ServerError", this.code = FF
       }
     }
-    class hk extends Error {
-      constructor(kk) {
-        super(kk), this.name = "AbortError"
+    class VF extends Error {
+      constructor(FF) {
+        super(FF), this.name = "AbortError"
       }
     }
-    mk.AbortError = hk, mk.ServerError = Qk
+    LF.AbortError = VF, LF.ServerError = EF
   },
-  13331: (kk, mk, Gk) => {
-    Gk(13335);
-    var Qk = Gk(13342),
-      hk = Gk(13391),
-      ck = Gk(13356),
-      xk = Gk(13442),
-      Hk = Gk(13354),
-      Jk = Gk(13423),
-      dk = Gk(13458),
-      Zk = Gk(13398);
-    Zk.registerSerializer("schema", Jk.aY), Zk.registerSerializer("none", dk.NoneSerializer), mk.Client = Qk.Client, mk.MatchMakeError = Qk.MatchMakeError, Object.defineProperty(mk, "ErrorCode", {
+  13302: (FF, LF, yF) => {
+    yF(13305);
+    var EF = yF(13313),
+      VF = yF(13376),
+      UF = yF(13332),
+      ZF = yF(13427),
+      pF = yF(13323),
+      uF = yF(13405),
+      HF = yF(13439),
+      NF = yF(13383);
+    NF.registerSerializer("schema", uF.hK), NF.registerSerializer("none", HF.NoneSerializer), LF.Client = EF.Client, LF.MatchMakeError = EF.MatchMakeError, Object.defineProperty(LF, "ErrorCode", {
       enumerable: !0,
       get: function() {
-        return hk.ErrorCode
+        return VF.ErrorCode
       }
-    }), Object.defineProperty(mk, "Protocol", {
+    }), Object.defineProperty(LF, "Protocol", {
       enumerable: !0,
       get: function() {
-        return hk.Protocol
+        return VF.Protocol
       }
-    }), mk.ee = ck.ee, mk.Auth = xk.Auth, mk.ServerError = Hk.ServerError, mk.aY = Jk.aY, mk.getStateCallbacks = Jk.getStateCallbacks, mk.registerSerializer = Zk.registerSerializer
+    }), LF.LJ = UF.LJ, LF.Auth = ZF.Auth, LF.ServerError = pF.ServerError, LF.hK = uF.hK, LF.getStateCallbacks = uF.getStateCallbacks, LF.registerSerializer = NF.registerSerializer
   },
-  13335: () => {
-    ArrayBuffer.isView || (ArrayBuffer.isView = kk => null !== kk && "object" === typeof kk && kk.buffer instanceof ArrayBuffer), "undefined" === typeof globalThis && "undefined" !== typeof window && (window.globalThis = window), "undefined" === typeof FormData && (globalThis.FormData = class {})
+  13305: () => {
+    ArrayBuffer.isView || (ArrayBuffer.isView = FF => null !== FF && "object" === typeof FF && FF.buffer instanceof ArrayBuffer), "undefined" === typeof globalThis && "undefined" !== typeof window && (window.globalThis = window), "undefined" === typeof FormData && (globalThis.FormData = class {})
   },
-  13458: (kk, mk) => {
-    mk.NoneSerializer = class {
-      setState(kk) {}
+  13439: (FF, LF) => {
+    LF.NoneSerializer = class {
+      setState(FF) {}
       getState() {
         return null
       }
-      patch(kk) {}
+      patch(FF) {}
       teardown() {}
-      handshake(kk) {}
+      handshake(FF) {}
     }
   },
-  13423: (kk, mk, Gk) => {
-    var Qk = Gk(13370);
-    mk.aY = class {
-      setState(kk, mk) {
-        this.Yj.decode(kk, mk)
+  13405: (FF, LF, yF) => {
+    var EF = yF(13356);
+    LF.hK = class {
+      setState(FF, LF) {
+        this.vr.decode(FF, LF)
       }
       getState() {
         return this.state
       }
-      patch(kk, mk) {
-        return this.Yj.decode(kk, mk)
+      patch(FF, LF) {
+        return this.vr.decode(FF, LF)
       }
       teardown() {
-        this.Yj.root.clearRefs()
+        this.vr.root.clearRefs()
       }
-      handshake(kk, mk) {
-        this.state ? (Qk.Reflection.decode(kk, mk), this.Yj = new Qk.Decoder(this.state)) : (this.Yj = Qk.Reflection.decode(kk, mk), this.state = this.Yj.state)
+      handshake(FF, LF) {
+        this.state ? (EF.Reflection.decode(FF, LF), this.vr = new EF.Decoder(this.state)) : (this.vr = EF.Reflection.decode(FF, LF), this.state = this.vr.state)
       }
-    }, mk.getStateCallbacks = function(kk) {
+    }, LF.getStateCallbacks = function(FF) {
       try {
-        return Qk.getDecoderStateCallbacks(kk.WU.Yj)
-      } catch (mk) {
+        return EF.getDecoderStateCallbacks(FF.xJ.vr)
+      } catch (LF) {
         return
       }
     }
   },
-  13398: (kk, mk) => {
-    const Gk = {};
-    mk.getSerializer = function(kk) {
-      const mk = Gk[kk];
-      if (!mk) throw new Error("missing serializer: " + kk);
-      return mk
-    }, mk.registerSerializer = function(kk, mk) {
-      Gk[kk] = mk
+  13383: (FF, LF) => {
+    const yF = {};
+    LF.getSerializer = function(FF) {
+      const LF = yF[FF];
+      if (!LF) throw new Error("missing serializer: " + FF);
+      return LF
+    }, LF.registerSerializer = function(FF, LF) {
+      yF[FF] = LF
     }
   },
-  13364: (kk, mk, Gk) => {
-    var Qk = Gk(13351),
-      hk = Gk(13370);
-    mk.H3TransportTransport = class {
-      constructor(kk) {
-        this.events = kk, this.isOpen = !1, this.lengthPrefixBuffer = new Uint8Array(9)
+  13347: (FF, LF, yF) => {
+    var EF = yF(13319),
+      VF = yF(13356);
+    LF.H3TransportTransport = class {
+      constructor(FF) {
+        this.events = FF, this.isOpen = !1, this.lengthPrefixBuffer = new Uint8Array(9)
       }
-      connect(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const Gk = mk.fingerprint && {
+      connect(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const yF = LF.fingerprint && {
           serverCertificateHashes: [{
             algorithm: "sha-256",
-            value: new Uint8Array(mk.fingerprint).buffer
+            value: new Uint8Array(LF.fingerprint).buffer
           }]
         } || void 0;
-        this.wt = new WebTransport(kk, Gk), this.wt.ready.then((kk => {
-          console.log("WebTransport ready!", kk), this.isOpen = !0, this.unreliableReader = this.wt.datagrams.readable.getReader(), this.unreliableWriter = this.wt.datagrams.writable.getWriter();
-          this.wt.incomingBidirectionalStreams.getReader().read().then((kk => {
-            this.reader = kk.value.readable.getReader(), this.writer = kk.value.writable.getWriter(), this.sendSeatReservation(mk.room.roomId, mk.sessionId, mk.reconnectionToken), this.readIncomingData(), this.readIncomingUnreliableData()
-          })).catch((kk => {
-            console.error("failed to read incoming stream", kk), console.error("TODO: close the connection")
+        this.wt = new WebTransport(FF, yF), this.wt.ready.then((FF => {
+          console.log("WebTransport ready!", FF), this.isOpen = !0, this.unreliableReader = this.wt.datagrams.readable.getReader(), this.unreliableWriter = this.wt.datagrams.writable.getWriter();
+          this.wt.incomingBidirectionalStreams.getReader().read().then((FF => {
+            this.reader = FF.value.readable.getReader(), this.writer = FF.value.writable.getWriter(), this.sendSeatReservation(LF.room.roomId, LF.sessionId, LF.reconnectionToken), this.readIncomingData(), this.readIncomingUnreliableData()
+          })).catch((FF => {
+            console.error("failed to read incoming stream", FF), console.error("TODO: close the connection")
           }))
-        })).catch((kk => {
-          console.log("WebTransport not ready!", kk), this._close()
-        })), this.wt.closed.then((kk => {
-          console.log("WebTransport closed w/ success", kk), this.events.onclose({
-            code: kk.closeCode,
-            reason: kk.reason
+        })).catch((FF => {
+          console.log("WebTransport not ready!", FF), this._close()
+        })), this.wt.closed.then((FF => {
+          console.log("WebTransport closed w/ success", FF), this.events.onclose({
+            code: FF.closeCode,
+            reason: FF.reason
           })
-        })).catch((kk => {
-          console.log("WebTransport closed w/ error", kk), this.events.onerror(kk), this.events.onclose({
-            code: kk.closeCode,
-            reason: kk.reason
+        })).catch((FF => {
+          console.log("WebTransport closed w/ error", FF), this.events.onerror(FF), this.events.onclose({
+            code: FF.closeCode,
+            reason: FF.reason
           })
         })).finally((() => {
           this._close()
         }))
       }
-      send(kk) {
-        const mk = hk.encode.number(this.lengthPrefixBuffer, kk.length, {
+      send(FF) {
+        const LF = VF.encode.number(this.lengthPrefixBuffer, FF.length, {
             offset: 0
           }),
-          Gk = new Uint8Array(mk + kk.length);
-        Gk.set(this.lengthPrefixBuffer.subarray(0, mk), 0), Gk.set(kk, mk), this.writer.write(Gk)
+          yF = new Uint8Array(LF + FF.length);
+        yF.set(this.lengthPrefixBuffer.subarray(0, LF), 0), yF.set(FF, LF), this.writer.write(yF)
       }
-      sendUnreliable(kk) {
-        const mk = hk.encode.number(this.lengthPrefixBuffer, kk.length, {
+      sendUnreliable(FF) {
+        const LF = VF.encode.number(this.lengthPrefixBuffer, FF.length, {
             offset: 0
           }),
-          Gk = new Uint8Array(mk + kk.length);
-        Gk.set(this.lengthPrefixBuffer.subarray(0, mk), 0), Gk.set(kk, mk), this.unreliableWriter.write(Gk)
+          yF = new Uint8Array(LF + FF.length);
+        yF.set(this.lengthPrefixBuffer.subarray(0, LF), 0), yF.set(FF, LF), this.unreliableWriter.write(yF)
       }
-      close(kk, mk) {
+      close(FF, LF) {
         try {
           this.wt.close({
-            closeCode: kk,
-            reason: mk
+            closeCode: FF,
+            reason: LF
           })
-        } catch (Gk) {
-          console.error(Gk)
+        } catch (yF) {
+          console.error(yF)
         }
       }
       readIncomingData() {
-        return Qk.__awaiter(this, void 0, void 0, (function*() {
-          let kk;
+        return EF.__awaiter(this, void 0, void 0, (function*() {
+          let FF;
           for (; this.isOpen;) {
             try {
-              kk = yield this.reader.read();
-              const mk = kk.value,
-                Gk = {
+              FF = yield this.reader.read();
+              const LF = FF.value,
+                yF = {
                   offset: 0
                 };
               do {
-                const kk = hk.decode.number(mk, Gk);
+                const FF = VF.decode.number(LF, yF);
                 this.events.onmessage({
-                  data: mk.subarray(Gk.offset, Gk.offset + kk)
-                }), Gk.offset += kk
-              } while (Gk.offset < mk.length)
-            } catch (mk) {
-              -1 === mk.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", mk);
+                  data: LF.subarray(yF.offset, yF.offset + FF)
+                }), yF.offset += FF
+              } while (yF.offset < LF.length)
+            } catch (LF) {
+              -1 === LF.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", LF);
               break
             }
-            if (kk.done) break
+            if (FF.done) break
           }
         }))
       }
       readIncomingUnreliableData() {
-        return Qk.__awaiter(this, void 0, void 0, (function*() {
-          let kk;
+        return EF.__awaiter(this, void 0, void 0, (function*() {
+          let FF;
           for (; this.isOpen;) {
             try {
-              kk = yield this.unreliableReader.read();
-              const mk = kk.value,
-                Gk = {
+              FF = yield this.unreliableReader.read();
+              const LF = FF.value,
+                yF = {
                   offset: 0
                 };
               do {
-                const kk = hk.decode.number(mk, Gk);
+                const FF = VF.decode.number(LF, yF);
                 this.events.onmessage({
-                  data: mk.subarray(Gk.offset, Gk.offset + kk)
-                }), Gk.offset += kk
-              } while (Gk.offset < mk.length)
-            } catch (mk) {
-              -1 === mk.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", mk);
+                  data: LF.subarray(yF.offset, yF.offset + FF)
+                }), yF.offset += FF
+              } while (yF.offset < LF.length)
+            } catch (LF) {
+              -1 === LF.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", LF);
               break
             }
-            if (kk.done) break
+            if (FF.done) break
           }
         }))
       }
-      sendSeatReservation(kk, mk, Gk) {
-        const Qk = {
+      sendSeatReservation(FF, LF, yF) {
+        const EF = {
             offset: 0
           },
-          ck = [];
-        hk.encode.string(ck, kk, Qk), hk.encode.string(ck, mk, Qk), Gk && hk.encode.string(ck, Gk, Qk), this.writer.write(new Uint8Array(ck).buffer)
+          UF = [];
+        VF.encode.string(UF, FF, EF), VF.encode.string(UF, LF, EF), yF && VF.encode.string(UF, yF, EF), this.writer.write(new Uint8Array(UF).buffer)
       }
       _close() {
         this.isOpen = !1
       }
     }
   },
-  13377: (kk, mk, Gk) => {
-    var Qk = Gk(13386);
-    const hk = globalThis.WebSocket || Qk;
-    mk.WebSocketTransport = class {
-      constructor(kk) {
-        this.events = kk
+  13364: (FF, LF, yF) => {
+    var EF = yF(13370);
+    const VF = globalThis.WebSocket || EF;
+    LF.WebSocketTransport = class {
+      constructor(FF) {
+        this.events = FF
       }
-      send(kk) {
-        this.ws.send(kk)
+      send(FF) {
+        this.ws.send(FF)
       }
-      sendUnreliable(kk) {
+      sendUnreliable(FF) {
         console.warn("colyseus.js: The WebSocket transport does not support unreliable messages")
       }
-      connect(kk, mk) {
+      connect(FF, LF) {
         try {
-          this.ws = new hk(kk, {
-            headers: mk,
+          this.ws = new VF(FF, {
+            headers: LF,
             protocols: this.protocols
           })
-        } catch (Gk) {
-          this.ws = new hk(kk, this.protocols)
+        } catch (yF) {
+          this.ws = new VF(FF, this.protocols)
         }
         this.ws.binaryType = "arraybuffer", this.ws.onopen = this.events.onopen, this.ws.onmessage = this.events.onmessage, this.ws.onclose = this.events.onclose, this.ws.onerror = this.events.onerror
       }
-      close(kk, mk) {
-        this.ws.close(kk, mk)
+      close(FF, LF) {
+        this.ws.close(FF, LF)
       }
       get isOpen() {
-        return this.ws.readyState === hk.OPEN
+        return this.ws.readyState === VF.OPEN
       }
     }
   },
-  13386: kk => {
-    kk.exports = function() {
+  13370: FF => {
+    FF.exports = function() {
       throw new Error("ws does not work in the browser. Browser clients must use the native WebSocket object")
     }
   },
-  13438: (kk, mk, Gk) => {
-    function Qk(kk, mk) {
-      mk.headers = kk.headers || {}, mk.statusMessage = kk.statusText, mk.statusCode = kk.status, mk.data = kk.response
+  13422: (FF, LF, yF) => {
+    function EF(FF, LF) {
+      LF.headers = FF.headers || {}, LF.statusMessage = FF.statusText, LF.statusCode = FF.status, LF.data = FF.response
     }
 
-    function hk(kk, mk, Gk) {
-      return new Promise((function(hk, ck) {
-        Gk = Gk || {};
-        var xk, Hk, Jk, dk = new XMLHttpRequest,
-          Zk = Gk.body,
-          jk = Gk.headers || {};
-        for (xk in Gk.timeout && (dk.timeout = Gk.timeout), dk.ontimeout = dk.onerror = function(kk) {
-            kk.timeout = "timeout" == kk.type, ck(kk)
-          }, dk.onabort = function(kk) {
-            kk.aborted = !0, ck(kk)
-          }, dk.open(kk, mk.href || mk), dk.onload = function() {
-            for (Jk = dk.getAllResponseHeaders().trim().split(/[\r\n]+/), Qk(dk, dk); Hk = Jk.shift();) Hk = Hk.split(": "), dk.headers[Hk.shift().toLowerCase()] = Hk.join(": ");
-            if ((Hk = dk.headers["content-type"]) && ~Hk.indexOf("application/json")) try {
-              dk.data = JSON.parse(dk.data, Gk.reviver)
-            } catch (kk) {
-              return Qk(dk, kk), ck(kk)
-            }(dk.status >= 400 ? ck : hk)(dk)
-          }, typeof FormData < "u" && Zk instanceof FormData || Zk && "object" == typeof Zk && (jk["content-type"] = "application/json", Zk = JSON.stringify(Zk)), dk.withCredentials = !!Gk.withCredentials, jk) dk.setRequestHeader(xk, jk[xk]);
-        dk.send(Zk), Gk.signal && Gk.signal.addEventListener("abort", (function() {
-          dk.abort()
+    function VF(FF, LF, yF) {
+      return new Promise((function(VF, UF) {
+        yF = yF || {};
+        var ZF, pF, uF, HF = new XMLHttpRequest,
+          NF = yF.body,
+          rF = yF.headers || {};
+        for (ZF in yF.timeout && (HF.timeout = yF.timeout), HF.ontimeout = HF.onerror = function(FF) {
+            FF.timeout = "timeout" == FF.type, UF(FF)
+          }, HF.onabort = function(FF) {
+            FF.aborted = !0, UF(FF)
+          }, HF.open(FF, LF.href || LF), HF.onload = function() {
+            for (uF = HF.getAllResponseHeaders().trim().split(/[\r\n]+/), EF(HF, HF); pF = uF.shift();) pF = pF.split(": "), HF.headers[pF.shift().toLowerCase()] = pF.join(": ");
+            if ((pF = HF.headers["content-type"]) && ~pF.indexOf("application/json")) try {
+              HF.data = JSON.parse(HF.data, yF.reviver)
+            } catch (FF) {
+              return EF(HF, FF), UF(FF)
+            }(HF.status >= 400 ? UF : VF)(HF)
+          }, typeof FormData < "u" && NF instanceof FormData || NF && "object" == typeof NF && (rF["content-type"] = "application/json", NF = JSON.stringify(NF)), HF.withCredentials = !!yF.withCredentials, rF) HF.setRequestHeader(ZF, rF[ZF]);
+        HF.send(NF), yF.signal && yF.signal.addEventListener("abort", (function() {
+          HF.abort()
         }))
       }))
     }
-    Gk.r(mk), Gk.d(mk, {
-      del: () => Jk,
-      get: () => ck,
-      patch: () => Hk,
-      post: () => xk,
-      put: () => dk,
-      send: () => hk
+    yF.r(LF), yF.d(LF, {
+      del: () => uF,
+      get: () => UF,
+      patch: () => pF,
+      post: () => ZF,
+      put: () => HF,
+      send: () => VF
     });
-    var ck = hk.bind(hk, "GET"),
-      xk = hk.bind(hk, "POST"),
-      Hk = hk.bind(hk, "PATCH"),
-      Jk = hk.bind(hk, "DELETE"),
-      dk = hk.bind(hk, "PUT")
+    var UF = VF.bind(VF, "GET"),
+      ZF = VF.bind(VF, "POST"),
+      pF = VF.bind(VF, "PATCH"),
+      uF = VF.bind(VF, "DELETE"),
+      HF = VF.bind(VF, "PUT")
   },
-  13427: (kk, mk, Gk) => {
-    var Qk, hk, ck;
-    Gk.r(mk), Gk.d(mk, {
-      ALWAYS: () => ym,
-      C1: () => Ck,
-      DECIMAL_FIT: () => fm,
-      DECIMAL_ROUND: () => Fm,
-      Decoder: () => dm,
-      Encoder: () => zm,
-      FLOAT32_OPTIONS: () => em,
-      NEVER: () => Am,
-      Packr: () => Em,
-      RESERVE_START_SPACE: () => kG,
-      RESET_BUFFER_MODE: () => sm,
-      REUSE_BUFFER_MODE: () => rm,
-      Unpackr: () => Tk,
-      addExtension: () => tm,
-      clearSource: () => Hm,
-      decode: () => nm,
-      decodeIter: () => mG,
-      encode: () => Vm,
-      encodeIter: () => GG,
-      isNativeAccelerationEnabled: () => tk,
-      mapsAsObjects: () => hG,
-      pack: () => Wm,
-      roundFloat32: () => qm,
-      unpack: () => jm,
-      unpackMultiple: () => Mm,
-      useRecords: () => QG
+  13414: (FF, LF, yF) => {
+    var EF, VF, UF;
+    yF.r(LF), yF.d(LF, {
+      ALWAYS: () => OL,
+      C1: () => wF,
+      DECIMAL_FIT: () => YL,
+      DECIMAL_ROUND: () => jL,
+      Decoder: () => uL,
+      Encoder: () => SL,
+      FLOAT32_OPTIONS: () => CL,
+      NEVER: () => lL,
+      Packr: () => DL,
+      RESERVE_START_SPACE: () => iL,
+      RESET_BUFFER_MODE: () => TL,
+      REUSE_BUFFER_MODE: () => xL,
+      Unpackr: () => tF,
+      addExtension: () => hL,
+      clearSource: () => ZL,
+      decode: () => AL,
+      decodeIter: () => dL,
+      encode: () => sL,
+      encodeIter: () => Fy,
+      isNativeAccelerationEnabled: () => zF,
+      mapsAsObjects: () => yy,
+      pack: () => oL,
+      roundFloat32: () => QL,
+      unpack: () => NL,
+      unpackMultiple: () => rL,
+      useRecords: () => Ly
     });
     try {
-      Qk = new TextDecoder
-    } catch (cG) {}
-    var xk = 0;
-    const Hk = [];
-    var Jk, dk, Zk, jk, Mk, nk = Hk,
-      ek = 0,
-      Xk = {},
-      Uk = 0,
-      gk = 0,
-      lk = [],
-      pk = {
+      EF = new TextDecoder
+    } catch (Ey) {}
+    var ZF = 0;
+    const pF = [];
+    var uF, HF, NF, rF, AF, CF = pF,
+      JF = 0,
+      GF = {},
+      eF = 0,
+      bF = 0,
+      vF = [],
+      QF = {
         useRecords: !1,
         mapsAsObjects: !0
       };
-    class qk {}
-    const Ck = new qk;
-    Ck.name = "MessagePack 0xC1";
-    var Rk, Pk, Lk, ik = !1,
-      Ik = 2;
+    class MF {}
+    const wF = new MF;
+    wF.name = "MessagePack 0xC1";
+    var aF, RF, qF, gF = !1,
+      fF = 2;
     try {
       new Function("")
-    } catch (cG) {
-      Ik = 1 / 0
+    } catch (Ey) {
+      fF = 1 / 0
     }
-    class Tk {
-      constructor(kk) {
-        kk && (!1 === kk.useRecords && void 0 === kk.mapsAsObjects && (kk.mapsAsObjects = !0), kk.sequential && !1 !== kk.trusted && (kk.trusted = !0, kk.structures || 0 == kk.useRecords || (kk.structures = [], kk.maxSharedStructures || (kk.maxSharedStructures = 0))), kk.structures ? kk.structures.sharedLength = kk.structures.length : kk.getStructures && ((kk.structures = []).uninitialized = !0, kk.structures.sharedLength = 0), kk.int64AsNumber && (kk.int64AsType = "number")), Object.assign(this, kk)
+    class tF {
+      constructor(FF) {
+        FF && (!1 === FF.useRecords && void 0 === FF.mapsAsObjects && (FF.mapsAsObjects = !0), FF.sequential && !1 !== FF.trusted && (FF.trusted = !0, FF.structures || 0 == FF.useRecords || (FF.structures = [], FF.maxSharedStructures || (FF.maxSharedStructures = 0))), FF.structures ? FF.structures.sharedLength = FF.structures.length : FF.getStructures && ((FF.structures = []).uninitialized = !0, FF.structures.sharedLength = 0), FF.int64AsNumber && (FF.int64AsType = "number")), Object.assign(this, FF)
       }
-      unpack(kk, mk) {
-        if (hk) return xm((() => (Hm(), this ? this.unpack(kk, mk) : Tk.prototype.unpack.call(pk, kk, mk))));
-        kk.buffer || kk.constructor !== ArrayBuffer || (kk = "undefined" !== typeof Buffer ? Buffer.from(kk) : new Uint8Array(kk)), "object" === typeof mk ? (ck = mk.end || kk.length, xk = mk.start || 0) : (xk = 0, ck = mk > -1 ? mk : kk.length), ek = 0, gk = 0, dk = null, nk = Hk, Zk = null, hk = kk;
+      unpack(FF, LF) {
+        if (VF) return UL((() => (ZL(), this ? this.unpack(FF, LF) : tF.prototype.unpack.call(QF, FF, LF))));
+        FF.buffer || FF.constructor !== ArrayBuffer || (FF = "undefined" !== typeof Buffer ? Buffer.from(FF) : new Uint8Array(FF)), "object" === typeof LF ? (UF = LF.end || FF.length, ZF = LF.start || 0) : (ZF = 0, UF = LF > -1 ? LF : FF.length), JF = 0, bF = 0, HF = null, CF = pF, NF = null, VF = FF;
         try {
-          Mk = kk.dataView || (kk.dataView = new DataView(kk.buffer, kk.byteOffset, kk.byteLength))
-        } catch (cG) {
-          if (hk = null, kk instanceof Uint8Array) throw cG;
-          throw new Error("Source must be a Uint8Array or Buffer but was a " + (kk && "object" == typeof kk ? kk.constructor.name : typeof kk))
+          AF = FF.dataView || (FF.dataView = new DataView(FF.buffer, FF.byteOffset, FF.byteLength))
+        } catch (Ey) {
+          if (VF = null, FF instanceof Uint8Array) throw Ey;
+          throw new Error("Source must be a Uint8Array or Buffer but was a " + (FF && "object" == typeof FF ? FF.constructor.name : typeof FF))
         }
-        if (this instanceof Tk) {
-          if (Xk = this, this.structures) return Jk = this.structures, vk(mk);
-          (!Jk || Jk.length > 0) && (Jk = [])
-        } else Xk = pk, (!Jk || Jk.length > 0) && (Jk = []);
-        return vk(mk)
+        if (this instanceof tF) {
+          if (GF = this, this.structures) return uF = this.structures, XF(LF);
+          (!uF || uF.length > 0) && (uF = [])
+        } else GF = QF, (!uF || uF.length > 0) && (uF = []);
+        return XF(LF)
       }
-      unpackMultiple(kk, mk) {
-        let Gk, Qk = 0;
+      unpackMultiple(FF, LF) {
+        let yF, EF = 0;
         try {
-          ik = !0;
-          let hk = kk.length,
-            ck = this ? this.unpack(kk, hk) : Zm.unpack(kk, hk);
-          if (!mk) {
-            for (Gk = [ck]; xk < hk;) Qk = xk, Gk.push(vk());
-            return Gk
+          gF = !0;
+          let VF = FF.length,
+            UF = this ? this.unpack(FF, VF) : HL.unpack(FF, VF);
+          if (!LF) {
+            for (yF = [UF]; ZF < VF;) EF = ZF, yF.push(XF());
+            return yF
           }
-          if (!1 === mk(ck, Qk, xk)) return;
-          for (; xk < hk;)
-            if (Qk = xk, !1 === mk(vk(), Qk, xk)) return
-        } catch (cG) {
-          throw cG.lastPosition = Qk, cG.values = Gk, cG
+          if (!1 === LF(UF, EF, ZF)) return;
+          for (; ZF < VF;)
+            if (EF = ZF, !1 === LF(XF(), EF, ZF)) return
+        } catch (Ey) {
+          throw Ey.lastPosition = EF, Ey.values = yF, Ey
         } finally {
-          ik = !1, Hm()
+          gF = !1, ZL()
         }
       }
-      _mergeStructures(kk, mk) {
-        Pk && (kk = Pk.call(this, kk)), kk = kk || [], Object.isFrozen(kk) && (kk = kk.map((kk => kk.slice(0))));
-        for (let Gk = 0, Qk = kk.length; Gk < Qk; Gk++) {
-          let mk = kk[Gk];
-          mk && (mk.isShared = !0, Gk >= 32 && (mk.highByte = Gk - 32 >> 5))
+      _mergeStructures(FF, LF) {
+        RF && (FF = RF.call(this, FF)), FF = FF || [], Object.isFrozen(FF) && (FF = FF.map((FF => FF.slice(0))));
+        for (let yF = 0, EF = FF.length; yF < EF; yF++) {
+          let LF = FF[yF];
+          LF && (LF.isShared = !0, yF >= 32 && (LF.highByte = yF - 32 >> 5))
         }
-        kk.sharedLength = kk.length;
-        for (let Gk in mk || [])
-          if (Gk >= 0) {
-            let Qk = kk[Gk],
-              hk = mk[Gk];
-            hk && (Qk && ((kk.restoreStructures || (kk.restoreStructures = []))[Gk] = Qk), kk[Gk] = hk)
-          } return this.structures = kk
+        FF.sharedLength = FF.length;
+        for (let yF in LF || [])
+          if (yF >= 0) {
+            let EF = FF[yF],
+              VF = LF[yF];
+            VF && (EF && ((FF.restoreStructures || (FF.restoreStructures = []))[yF] = EF), FF[yF] = VF)
+          } return this.structures = FF
       }
-      decode(kk, mk) {
-        return this.unpack(kk, mk)
+      decode(FF, LF) {
+        return this.unpack(FF, LF)
       }
     }
 
-    function vk(kk) {
+    function XF(FF) {
       try {
-        if (!Xk.trusted && !ik) {
-          let kk = Jk.sharedLength || 0;
-          kk < Jk.length && (Jk.length = kk)
+        if (!GF.trusted && !gF) {
+          let FF = uF.sharedLength || 0;
+          FF < uF.length && (uF.length = FF)
         }
-        let mk;
-        if (Xk.randomAccessStructure && hk[xk] < 64 && hk[xk] >= 32 && Rk ? (mk = Rk(hk, xk, ck, Xk), hk = null, kk && kk.lazy || !mk || (mk = mk.toJSON()), xk = ck) : mk = uk(), Zk && (xk = Zk.postBundlePosition, Zk = null), ik && (Jk.restoreStructures = null), xk == ck) Jk && Jk.restoreStructures && Sk(), Jk = null, hk = null, jk && (jk = null);
+        let LF;
+        if (GF.randomAccessStructure && VF[ZF] < 64 && VF[ZF] >= 32 && aF ? (LF = aF(VF, ZF, UF, GF), VF = null, FF && FF.lazy || !LF || (LF = LF.toJSON()), ZF = UF) : LF = PF(), NF && (ZF = NF.postBundlePosition, NF = null), gF && (uF.restoreStructures = null), ZF == UF) uF && uF.restoreStructures && kF(), uF = null, VF = null, rF && (rF = null);
         else {
-          if (xk > ck) throw new Error("Unexpected end of MessagePack data");
-          if (!ik) {
-            let kk;
+          if (ZF > UF) throw new Error("Unexpected end of MessagePack data");
+          if (!gF) {
+            let FF;
             try {
-              kk = JSON.stringify(mk, ((kk, mk) => "bigint" === typeof mk ? `${mk}n` : mk)).slice(0, 100)
-            } catch (cG) {
-              kk = "(JSON view not available " + cG + ")"
+              FF = JSON.stringify(LF, ((FF, LF) => "bigint" === typeof LF ? `${LF}n` : LF)).slice(0, 100)
+            } catch (Ey) {
+              FF = "(JSON view not available " + Ey + ")"
             }
-            throw new Error("Data read, but end of buffer not reached " + kk)
+            throw new Error("Data read, but end of buffer not reached " + FF)
           }
         }
-        return mk
-      } catch (cG) {
-        throw Jk && Jk.restoreStructures && Sk(), Hm(), (cG instanceof RangeError || cG.message.startsWith("Unexpected end of buffer") || xk > ck) && (cG.incomplete = !0), cG
+        return LF
+      } catch (Ey) {
+        throw uF && uF.restoreStructures && kF(), ZL(), (Ey instanceof RangeError || Ey.message.startsWith("Unexpected end of buffer") || ZF > UF) && (Ey.incomplete = !0), Ey
       }
     }
 
-    function Sk() {
-      for (let kk in Jk.restoreStructures) Jk[kk] = Jk.restoreStructures[kk];
-      Jk.restoreStructures = null
+    function kF() {
+      for (let FF in uF.restoreStructures) uF[FF] = uF.restoreStructures[FF];
+      uF.restoreStructures = null
     }
 
-    function uk() {
-      let kk = hk[xk++];
-      if (kk < 160) {
-        if (kk < 128) {
-          if (kk < 64) return kk;
+    function PF() {
+      let FF = VF[ZF++];
+      if (FF < 160) {
+        if (FF < 128) {
+          if (FF < 64) return FF;
           {
-            let mk = Jk[63 & kk] || Xk.getStructures && Ek()[63 & kk];
-            return mk ? (mk.read || (mk.read = ak(mk, 63 & kk)), mk.read()) : kk
+            let LF = uF[63 & FF] || GF.getStructures && WF()[63 & FF];
+            return LF ? (LF.read || (LF.read = IF(LF, 63 & FF)), LF.read()) : FF
           }
         }
-        if (kk < 144) {
-          if (kk -= 128, Xk.mapsAsObjects) {
-            let mk = {};
-            for (let Gk = 0; Gk < kk; Gk++) {
-              let kk = sk();
-              "__proto__" === kk && (kk = "__proto_"), mk[kk] = uk()
+        if (FF < 144) {
+          if (FF -= 128, GF.mapsAsObjects) {
+            let LF = {};
+            for (let yF = 0; yF < FF; yF++) {
+              let FF = iF();
+              "__proto__" === FF && (FF = "__proto_"), LF[FF] = PF()
             }
-            return mk
+            return LF
           } {
-            let mk = new Map;
-            for (let Gk = 0; Gk < kk; Gk++) mk.set(uk(), uk());
-            return mk
+            let LF = new Map;
+            for (let yF = 0; yF < FF; yF++) LF.set(PF(), PF());
+            return LF
           }
         } {
-          kk -= 144;
-          let mk = new Array(kk);
-          for (let Gk = 0; Gk < kk; Gk++) mk[Gk] = uk();
-          return Xk.freezeData ? Object.freeze(mk) : mk
+          FF -= 144;
+          let LF = new Array(FF);
+          for (let yF = 0; yF < FF; yF++) LF[yF] = PF();
+          return GF.freezeData ? Object.freeze(LF) : LF
         }
       }
-      if (kk < 192) {
-        let mk = kk - 160;
-        if (gk >= xk) return dk.slice(xk - Uk, (xk += mk) - Uk);
-        if (0 == gk && ck < 140) {
-          let kk = mk < 16 ? Ak(mk) : zk(mk);
-          if (null != kk) return kk
+      if (FF < 192) {
+        let LF = FF - 160;
+        if (bF >= ZF) return HF.slice(ZF - eF, (ZF += LF) - eF);
+        if (0 == bF && UF < 140) {
+          let FF = LF < 16 ? OF(LF) : lF(LF);
+          if (null != FF) return FF
         }
-        return Yk(mk)
+        return KF(LF)
       } {
-        let mk;
-        switch (kk) {
+        let LF;
+        switch (FF) {
           case 192:
             return null;
           case 193:
-            return Zk ? (mk = uk(), mk > 0 ? Zk[1].slice(Zk.position1, Zk.position1 += mk) : Zk[0].slice(Zk.position0, Zk.position0 -= mk)) : Ck;
+            return NF ? (LF = PF(), LF > 0 ? NF[1].slice(NF.position1, NF.position1 += LF) : NF[0].slice(NF.position0, NF.position0 -= LF)) : wF;
           case 194:
             return !1;
           case 195:
             return !0;
           case 196:
-            if (mk = hk[xk++], void 0 === mk) throw new Error("Unexpected end of buffer");
-            return Fk(mk);
+            if (LF = VF[ZF++], void 0 === LF) throw new Error("Unexpected end of buffer");
+            return YF(LF);
           case 197:
-            return mk = Mk.getUint16(xk), xk += 2, Fk(mk);
+            return LF = AF.getUint16(ZF), ZF += 2, YF(LF);
           case 198:
-            return mk = Mk.getUint32(xk), xk += 4, Fk(mk);
+            return LF = AF.getUint32(ZF), ZF += 4, YF(LF);
           case 199:
-            return fk(hk[xk++]);
+            return xF(VF[ZF++]);
           case 200:
-            return mk = Mk.getUint16(xk), xk += 2, fk(mk);
+            return LF = AF.getUint16(ZF), ZF += 2, xF(LF);
           case 201:
-            return mk = Mk.getUint32(xk), xk += 4, fk(mk);
+            return LF = AF.getUint32(ZF), ZF += 4, xF(LF);
           case 202:
-            if (mk = Mk.getFloat32(xk), Xk.useFloat32 > 2) {
-              let kk = Jm[(127 & hk[xk]) << 1 | hk[xk + 1] >> 7];
-              return xk += 4, (kk * mk + (mk > 0 ? .5 : -.5) | 0) / kk
+            if (LF = AF.getFloat32(ZF), GF.useFloat32 > 2) {
+              let FF = pL[(127 & VF[ZF]) << 1 | VF[ZF + 1] >> 7];
+              return ZF += 4, (FF * LF + (LF > 0 ? .5 : -.5) | 0) / FF
             }
-            return xk += 4, mk;
+            return ZF += 4, LF;
           case 203:
-            return mk = Mk.getFloat64(xk), xk += 8, mk;
+            return LF = AF.getFloat64(ZF), ZF += 8, LF;
           case 204:
-            return hk[xk++];
+            return VF[ZF++];
           case 205:
-            return mk = Mk.getUint16(xk), xk += 2, mk;
+            return LF = AF.getUint16(ZF), ZF += 2, LF;
           case 206:
-            return mk = Mk.getUint32(xk), xk += 4, mk;
+            return LF = AF.getUint32(ZF), ZF += 4, LF;
           case 207:
-            return "number" === Xk.int64AsType ? (mk = 4294967296 * Mk.getUint32(xk), mk += Mk.getUint32(xk + 4)) : "string" === Xk.int64AsType ? mk = Mk.getBigUint64(xk).toString() : "auto" === Xk.int64AsType ? (mk = Mk.getBigUint64(xk), mk <= BigInt(2) << BigInt(52) && (mk = Number(mk))) : mk = Mk.getBigUint64(xk), xk += 8, mk;
+            return "number" === GF.int64AsType ? (LF = 4294967296 * AF.getUint32(ZF), LF += AF.getUint32(ZF + 4)) : "string" === GF.int64AsType ? LF = AF.getBigUint64(ZF).toString() : "auto" === GF.int64AsType ? (LF = AF.getBigUint64(ZF), LF <= BigInt(2) << BigInt(52) && (LF = Number(LF))) : LF = AF.getBigUint64(ZF), ZF += 8, LF;
           case 208:
-            return Mk.getInt8(xk++);
+            return AF.getInt8(ZF++);
           case 209:
-            return mk = Mk.getInt16(xk), xk += 2, mk;
+            return LF = AF.getInt16(ZF), ZF += 2, LF;
           case 210:
-            return mk = Mk.getInt32(xk), xk += 4, mk;
+            return LF = AF.getInt32(ZF), ZF += 4, LF;
           case 211:
-            return "number" === Xk.int64AsType ? (mk = 4294967296 * Mk.getInt32(xk), mk += Mk.getUint32(xk + 4)) : "string" === Xk.int64AsType ? mk = Mk.getBigInt64(xk).toString() : "auto" === Xk.int64AsType ? (mk = Mk.getBigInt64(xk), mk >= BigInt(-2) << BigInt(52) && mk <= BigInt(2) << BigInt(52) && (mk = Number(mk))) : mk = Mk.getBigInt64(xk), xk += 8, mk;
+            return "number" === GF.int64AsType ? (LF = 4294967296 * AF.getInt32(ZF), LF += AF.getUint32(ZF + 4)) : "string" === GF.int64AsType ? LF = AF.getBigInt64(ZF).toString() : "auto" === GF.int64AsType ? (LF = AF.getBigInt64(ZF), LF >= BigInt(-2) << BigInt(52) && LF <= BigInt(2) << BigInt(52) && (LF = Number(LF))) : LF = AF.getBigInt64(ZF), ZF += 8, LF;
           case 212:
-            if (mk = hk[xk++], 114 == mk) return mm(63 & hk[xk++]);
+            if (LF = VF[ZF++], 114 == LF) return FL(63 & VF[ZF++]);
             {
-              let kk = lk[mk];
-              if (kk) return kk.read ? (xk++, kk.read(uk())) : kk.noBuffer ? (xk++, kk()) : kk(hk.subarray(xk, ++xk));
-              throw new Error("Unknown extension " + mk)
+              let FF = vF[LF];
+              if (FF) return FF.read ? (ZF++, FF.read(PF())) : FF.noBuffer ? (ZF++, FF()) : FF(VF.subarray(ZF, ++ZF));
+              throw new Error("Unknown extension " + LF)
             }
           case 213:
-            return mk = hk[xk], 114 == mk ? (xk++, mm(63 & hk[xk++], hk[xk++])) : fk(2);
+            return LF = VF[ZF], 114 == LF ? (ZF++, FL(63 & VF[ZF++], VF[ZF++])) : xF(2);
           case 214:
-            return fk(4);
+            return xF(4);
           case 215:
-            return fk(8);
+            return xF(8);
           case 216:
-            return fk(16);
+            return xF(16);
           case 217:
-            return mk = hk[xk++], gk >= xk ? dk.slice(xk - Uk, (xk += mk) - Uk) : Ok(mk);
+            return LF = VF[ZF++], bF >= ZF ? HF.slice(ZF - eF, (ZF += LF) - eF) : cF(LF);
           case 218:
-            return mk = Mk.getUint16(xk), gk >= (xk += 2) ? dk.slice(xk - Uk, (xk += mk) - Uk) : Kk(mk);
+            return LF = AF.getUint16(ZF), bF >= (ZF += 2) ? HF.slice(ZF - eF, (ZF += LF) - eF) : mF(LF);
           case 219:
-            return mk = Mk.getUint32(xk), gk >= (xk += 4) ? dk.slice(xk - Uk, (xk += mk) - Uk) : bk(mk);
+            return LF = AF.getUint32(ZF), bF >= (ZF += 4) ? HF.slice(ZF - eF, (ZF += LF) - eF) : hF(LF);
           case 220:
-            return mk = Mk.getUint16(xk), xk += 2, Nk(mk);
+            return LF = AF.getUint16(ZF), ZF += 2, oF(LF);
           case 221:
-            return mk = Mk.getUint32(xk), xk += 4, Nk(mk);
+            return LF = AF.getUint32(ZF), ZF += 4, oF(LF);
           case 222:
-            return mk = Mk.getUint16(xk), xk += 2, Wk(mk);
+            return LF = AF.getUint16(ZF), ZF += 2, sF(LF);
           case 223:
-            return mk = Mk.getUint32(xk), xk += 4, Wk(mk);
+            return LF = AF.getUint32(ZF), ZF += 4, sF(LF);
           default:
-            if (kk >= 224) return kk - 256;
-            if (void 0 === kk) {
-              let kk = new Error("Unexpected end of MessagePack data");
-              throw kk.incomplete = !0, kk
+            if (FF >= 224) return FF - 256;
+            if (void 0 === FF) {
+              let FF = new Error("Unexpected end of MessagePack data");
+              throw FF.incomplete = !0, FF
             }
-            throw new Error("Unknown MessagePack token " + kk)
+            throw new Error("Unknown MessagePack token " + FF)
         }
       }
     }
-    const Dk = /^[a-zA-Z_$][a-zA-Z\d_$]*$/;
+    const nF = /^[a-zA-Z_$][a-zA-Z\d_$]*$/;
 
-    function ak(kk, mk) {
-      function Gk() {
-        if (Gk.count++ > Ik) {
-          let Gk = kk.read = new Function("r", "return function(){return " + (Xk.freezeData ? "Object.freeze" : "") + "({" + kk.map((kk => "__proto__" === kk ? "__proto_:r()" : Dk.test(kk) ? kk + ":r()" : "[" + JSON.stringify(kk) + "]:r()")).join(",") + "})}")(uk);
-          return 0 === kk.highByte && (kk.read = wk(mk, kk.read)), Gk()
+    function IF(FF, LF) {
+      function yF() {
+        if (yF.count++ > fF) {
+          let yF = FF.read = new Function("r", "return function(){return " + (GF.freezeData ? "Object.freeze" : "") + "({" + FF.map((FF => "__proto__" === FF ? "__proto_:r()" : nF.test(FF) ? FF + ":r()" : "[" + JSON.stringify(FF) + "]:r()")).join(",") + "})}")(PF);
+          return 0 === FF.highByte && (FF.read = DF(LF, FF.read)), yF()
         }
-        let Qk = {};
-        for (let mk = 0, Gk = kk.length; mk < Gk; mk++) {
-          let Gk = kk[mk];
-          "__proto__" === Gk && (Gk = "__proto_"), Qk[Gk] = uk()
+        let EF = {};
+        for (let LF = 0, yF = FF.length; LF < yF; LF++) {
+          let yF = FF[LF];
+          "__proto__" === yF && (yF = "__proto_"), EF[yF] = PF()
         }
-        return Xk.freezeData ? Object.freeze(Qk) : Qk
+        return GF.freezeData ? Object.freeze(EF) : EF
       }
-      return Gk.count = 0, 0 === kk.highByte ? wk(mk, Gk) : Gk
+      return yF.count = 0, 0 === FF.highByte ? DF(LF, yF) : yF
     }
-    const wk = (kk, mk) => function() {
-      let Gk = hk[xk++];
-      if (0 === Gk) return mk();
-      let Qk = kk < 32 ? -(kk + (Gk << 5)) : kk + (Gk << 5),
-        ck = Jk[Qk] || Ek()[Qk];
-      if (!ck) throw new Error("Record id is not defined for " + Qk);
-      return ck.read || (ck.read = ak(ck, kk)), ck.read()
+    const DF = (FF, LF) => function() {
+      let yF = VF[ZF++];
+      if (0 === yF) return LF();
+      let EF = FF < 32 ? -(FF + (yF << 5)) : FF + (yF << 5),
+        UF = uF[EF] || WF()[EF];
+      if (!UF) throw new Error("Record id is not defined for " + EF);
+      return UF.read || (UF.read = IF(UF, FF)), UF.read()
     };
 
-    function Ek() {
-      let kk = xm((() => (hk = null, Xk.getStructures())));
-      return Jk = Xk._mergeStructures(kk, Jk)
+    function WF() {
+      let FF = UL((() => (VF = null, GF.getStructures())));
+      return uF = GF._mergeStructures(FF, uF)
     }
-    var Yk = Bk,
-      Ok = Bk,
-      Kk = Bk,
-      bk = Bk;
-    let tk = !1;
+    var KF = BF,
+      cF = BF,
+      mF = BF,
+      hF = BF;
+    let zF = !1;
 
-    function Bk(kk) {
-      let mk;
-      if (kk < 16 && (mk = Ak(kk))) return mk;
-      if (kk > 64 && Qk) return Qk.decode(hk.subarray(xk, xk += kk));
-      const Gk = xk + kk,
-        ck = [];
-      for (mk = ""; xk < Gk;) {
-        const kk = hk[xk++];
-        if (0 === (128 & kk)) ck.push(kk);
-        else if (192 === (224 & kk)) {
-          const mk = 63 & hk[xk++];
-          ck.push((31 & kk) << 6 | mk)
-        } else if (224 === (240 & kk)) {
-          const mk = 63 & hk[xk++],
-            Gk = 63 & hk[xk++];
-          ck.push((31 & kk) << 12 | mk << 6 | Gk)
-        } else if (240 === (248 & kk)) {
-          let mk = (7 & kk) << 18 | (63 & hk[xk++]) << 12 | (63 & hk[xk++]) << 6 | 63 & hk[xk++];
-          mk > 65535 && (mk -= 65536, ck.push(mk >>> 10 & 1023 | 55296), mk = 56320 | 1023 & mk), ck.push(mk)
-        } else ck.push(kk);
-        ck.length >= 4096 && (mk += Vk.apply(String, ck), ck.length = 0)
+    function BF(FF) {
+      let LF;
+      if (FF < 16 && (LF = OF(FF))) return LF;
+      if (FF > 64 && EF) return EF.decode(VF.subarray(ZF, ZF += FF));
+      const yF = ZF + FF,
+        UF = [];
+      for (LF = ""; ZF < yF;) {
+        const FF = VF[ZF++];
+        if (0 === (128 & FF)) UF.push(FF);
+        else if (192 === (224 & FF)) {
+          const LF = 63 & VF[ZF++];
+          UF.push((31 & FF) << 6 | LF)
+        } else if (224 === (240 & FF)) {
+          const LF = 63 & VF[ZF++],
+            yF = 63 & VF[ZF++];
+          UF.push((31 & FF) << 12 | LF << 6 | yF)
+        } else if (240 === (248 & FF)) {
+          let LF = (7 & FF) << 18 | (63 & VF[ZF++]) << 12 | (63 & VF[ZF++]) << 6 | 63 & VF[ZF++];
+          LF > 65535 && (LF -= 65536, UF.push(LF >>> 10 & 1023 | 55296), LF = 56320 | 1023 & LF), UF.push(LF)
+        } else UF.push(FF);
+        UF.length >= 4096 && (LF += SF.apply(String, UF), UF.length = 0)
       }
-      return ck.length > 0 && (mk += Vk.apply(String, ck)), mk
+      return UF.length > 0 && (LF += SF.apply(String, UF)), LF
     }
 
-    function Nk(kk) {
-      let mk = new Array(kk);
-      for (let Gk = 0; Gk < kk; Gk++) mk[Gk] = uk();
-      return Xk.freezeData ? Object.freeze(mk) : mk
+    function oF(FF) {
+      let LF = new Array(FF);
+      for (let yF = 0; yF < FF; yF++) LF[yF] = PF();
+      return GF.freezeData ? Object.freeze(LF) : LF
     }
 
-    function Wk(kk) {
-      if (Xk.mapsAsObjects) {
-        let mk = {};
-        for (let Gk = 0; Gk < kk; Gk++) {
-          let kk = sk();
-          "__proto__" === kk && (kk = "__proto_"), mk[kk] = uk()
+    function sF(FF) {
+      if (GF.mapsAsObjects) {
+        let LF = {};
+        for (let yF = 0; yF < FF; yF++) {
+          let FF = iF();
+          "__proto__" === FF && (FF = "__proto_"), LF[FF] = PF()
         }
-        return mk
+        return LF
       } {
-        let mk = new Map;
-        for (let Gk = 0; Gk < kk; Gk++) mk.set(uk(), uk());
-        return mk
+        let LF = new Map;
+        for (let yF = 0; yF < FF; yF++) LF.set(PF(), PF());
+        return LF
       }
     }
-    var Vk = String.fromCharCode;
+    var SF = String.fromCharCode;
 
-    function zk(kk) {
-      let mk = xk,
-        Gk = new Array(kk);
-      for (let Qk = 0; Qk < kk; Qk++) {
-        const kk = hk[xk++];
-        if ((128 & kk) > 0) return void(xk = mk);
-        Gk[Qk] = kk
+    function lF(FF) {
+      let LF = ZF,
+        yF = new Array(FF);
+      for (let EF = 0; EF < FF; EF++) {
+        const FF = VF[ZF++];
+        if ((128 & FF) > 0) return void(ZF = LF);
+        yF[EF] = FF
       }
-      return Vk.apply(String, Gk)
+      return SF.apply(String, yF)
     }
 
-    function Ak(kk) {
-      if (kk < 4) {
-        if (kk < 2) {
-          if (0 === kk) return "";
+    function OF(FF) {
+      if (FF < 4) {
+        if (FF < 2) {
+          if (0 === FF) return "";
           {
-            let kk = hk[xk++];
-            return (128 & kk) > 1 ? void(xk -= 1) : Vk(kk)
+            let FF = VF[ZF++];
+            return (128 & FF) > 1 ? void(ZF -= 1) : SF(FF)
           }
         } {
-          let mk = hk[xk++],
-            Gk = hk[xk++];
-          if ((128 & mk) > 0 || (128 & Gk) > 0) return void(xk -= 2);
-          if (kk < 3) return Vk(mk, Gk);
-          let Qk = hk[xk++];
-          return (128 & Qk) > 0 ? void(xk -= 3) : Vk(mk, Gk, Qk)
+          let LF = VF[ZF++],
+            yF = VF[ZF++];
+          if ((128 & LF) > 0 || (128 & yF) > 0) return void(ZF -= 2);
+          if (FF < 3) return SF(LF, yF);
+          let EF = VF[ZF++];
+          return (128 & EF) > 0 ? void(ZF -= 3) : SF(LF, yF, EF)
         }
       } {
-        let mk = hk[xk++],
-          Gk = hk[xk++],
-          Qk = hk[xk++],
-          ck = hk[xk++];
-        if ((128 & mk) > 0 || (128 & Gk) > 0 || (128 & Qk) > 0 || (128 & ck) > 0) return void(xk -= 4);
-        if (kk < 6) {
-          if (4 === kk) return Vk(mk, Gk, Qk, ck);
+        let LF = VF[ZF++],
+          yF = VF[ZF++],
+          EF = VF[ZF++],
+          UF = VF[ZF++];
+        if ((128 & LF) > 0 || (128 & yF) > 0 || (128 & EF) > 0 || (128 & UF) > 0) return void(ZF -= 4);
+        if (FF < 6) {
+          if (4 === FF) return SF(LF, yF, EF, UF);
           {
-            let kk = hk[xk++];
-            return (128 & kk) > 0 ? void(xk -= 5) : Vk(mk, Gk, Qk, ck, kk)
+            let FF = VF[ZF++];
+            return (128 & FF) > 0 ? void(ZF -= 5) : SF(LF, yF, EF, UF, FF)
           }
         }
-        if (kk < 8) {
-          let Hk = hk[xk++],
-            Jk = hk[xk++];
-          if ((128 & Hk) > 0 || (128 & Jk) > 0) return void(xk -= 6);
-          if (kk < 7) return Vk(mk, Gk, Qk, ck, Hk, Jk);
-          let dk = hk[xk++];
-          return (128 & dk) > 0 ? void(xk -= 7) : Vk(mk, Gk, Qk, ck, Hk, Jk, dk)
+        if (FF < 8) {
+          let pF = VF[ZF++],
+            uF = VF[ZF++];
+          if ((128 & pF) > 0 || (128 & uF) > 0) return void(ZF -= 6);
+          if (FF < 7) return SF(LF, yF, EF, UF, pF, uF);
+          let HF = VF[ZF++];
+          return (128 & HF) > 0 ? void(ZF -= 7) : SF(LF, yF, EF, UF, pF, uF, HF)
         } {
-          let Hk = hk[xk++],
-            Jk = hk[xk++],
-            dk = hk[xk++],
-            Zk = hk[xk++];
-          if ((128 & Hk) > 0 || (128 & Jk) > 0 || (128 & dk) > 0 || (128 & Zk) > 0) return void(xk -= 8);
-          if (kk < 10) {
-            if (8 === kk) return Vk(mk, Gk, Qk, ck, Hk, Jk, dk, Zk);
+          let pF = VF[ZF++],
+            uF = VF[ZF++],
+            HF = VF[ZF++],
+            NF = VF[ZF++];
+          if ((128 & pF) > 0 || (128 & uF) > 0 || (128 & HF) > 0 || (128 & NF) > 0) return void(ZF -= 8);
+          if (FF < 10) {
+            if (8 === FF) return SF(LF, yF, EF, UF, pF, uF, HF, NF);
             {
-              let kk = hk[xk++];
-              return (128 & kk) > 0 ? void(xk -= 9) : Vk(mk, Gk, Qk, ck, Hk, Jk, dk, Zk, kk)
+              let FF = VF[ZF++];
+              return (128 & FF) > 0 ? void(ZF -= 9) : SF(LF, yF, EF, UF, pF, uF, HF, NF, FF)
             }
           }
-          if (kk < 12) {
-            let jk = hk[xk++],
-              Mk = hk[xk++];
-            if ((128 & jk) > 0 || (128 & Mk) > 0) return void(xk -= 10);
-            if (kk < 11) return Vk(mk, Gk, Qk, ck, Hk, Jk, dk, Zk, jk, Mk);
-            let nk = hk[xk++];
-            return (128 & nk) > 0 ? void(xk -= 11) : Vk(mk, Gk, Qk, ck, Hk, Jk, dk, Zk, jk, Mk, nk)
+          if (FF < 12) {
+            let rF = VF[ZF++],
+              AF = VF[ZF++];
+            if ((128 & rF) > 0 || (128 & AF) > 0) return void(ZF -= 10);
+            if (FF < 11) return SF(LF, yF, EF, UF, pF, uF, HF, NF, rF, AF);
+            let CF = VF[ZF++];
+            return (128 & CF) > 0 ? void(ZF -= 11) : SF(LF, yF, EF, UF, pF, uF, HF, NF, rF, AF, CF)
           } {
-            let jk = hk[xk++],
-              Mk = hk[xk++],
-              nk = hk[xk++],
-              ek = hk[xk++];
-            if ((128 & jk) > 0 || (128 & Mk) > 0 || (128 & nk) > 0 || (128 & ek) > 0) return void(xk -= 12);
-            if (kk < 14) {
-              if (12 === kk) return Vk(mk, Gk, Qk, ck, Hk, Jk, dk, Zk, jk, Mk, nk, ek);
+            let rF = VF[ZF++],
+              AF = VF[ZF++],
+              CF = VF[ZF++],
+              JF = VF[ZF++];
+            if ((128 & rF) > 0 || (128 & AF) > 0 || (128 & CF) > 0 || (128 & JF) > 0) return void(ZF -= 12);
+            if (FF < 14) {
+              if (12 === FF) return SF(LF, yF, EF, UF, pF, uF, HF, NF, rF, AF, CF, JF);
               {
-                let kk = hk[xk++];
-                return (128 & kk) > 0 ? void(xk -= 13) : Vk(mk, Gk, Qk, ck, Hk, Jk, dk, Zk, jk, Mk, nk, ek, kk)
+                let FF = VF[ZF++];
+                return (128 & FF) > 0 ? void(ZF -= 13) : SF(LF, yF, EF, UF, pF, uF, HF, NF, rF, AF, CF, JF, FF)
               }
             } {
-              let Xk = hk[xk++],
-                Uk = hk[xk++];
-              if ((128 & Xk) > 0 || (128 & Uk) > 0) return void(xk -= 14);
-              if (kk < 15) return Vk(mk, Gk, Qk, ck, Hk, Jk, dk, Zk, jk, Mk, nk, ek, Xk, Uk);
-              let gk = hk[xk++];
-              return (128 & gk) > 0 ? void(xk -= 15) : Vk(mk, Gk, Qk, ck, Hk, Jk, dk, Zk, jk, Mk, nk, ek, Xk, Uk, gk)
+              let GF = VF[ZF++],
+                eF = VF[ZF++];
+              if ((128 & GF) > 0 || (128 & eF) > 0) return void(ZF -= 14);
+              if (FF < 15) return SF(LF, yF, EF, UF, pF, uF, HF, NF, rF, AF, CF, JF, GF, eF);
+              let bF = VF[ZF++];
+              return (128 & bF) > 0 ? void(ZF -= 15) : SF(LF, yF, EF, UF, pF, uF, HF, NF, rF, AF, CF, JF, GF, eF, bF)
             }
           }
         }
       }
     }
 
-    function yk() {
-      let kk, mk = hk[xk++];
-      if (mk < 192) kk = mk - 160;
-      else switch (mk) {
+    function jF() {
+      let FF, LF = VF[ZF++];
+      if (LF < 192) FF = LF - 160;
+      else switch (LF) {
         case 217:
-          kk = hk[xk++];
+          FF = VF[ZF++];
           break;
         case 218:
-          kk = Mk.getUint16(xk), xk += 2;
+          FF = AF.getUint16(ZF), ZF += 2;
           break;
         case 219:
-          kk = Mk.getUint32(xk), xk += 4;
+          FF = AF.getUint32(ZF), ZF += 4;
           break;
         default:
           throw new Error("Expected string")
       }
-      return Bk(kk)
+      return BF(FF)
     }
 
-    function Fk(kk) {
-      return Xk.copyBuffers ? Uint8Array.prototype.slice.call(hk, xk, xk += kk) : hk.subarray(xk, xk += kk)
+    function YF(FF) {
+      return GF.copyBuffers ? Uint8Array.prototype.slice.call(VF, ZF, ZF += FF) : VF.subarray(ZF, ZF += FF)
     }
 
-    function fk(kk) {
-      let mk = hk[xk++];
-      if (lk[mk]) {
-        let Gk;
-        return lk[mk](hk.subarray(xk, Gk = xk += kk), (kk => {
-          xk = kk;
+    function xF(FF) {
+      let LF = VF[ZF++];
+      if (vF[LF]) {
+        let yF;
+        return vF[LF](VF.subarray(ZF, yF = ZF += FF), (FF => {
+          ZF = FF;
           try {
-            return uk()
+            return PF()
           } finally {
-            xk = Gk
+            ZF = yF
           }
         }))
       }
-      throw new Error("Unknown extension type " + mk)
+      throw new Error("Unknown extension type " + LF)
     }
-    var rk = new Array(4096);
+    var TF = new Array(4096);
 
-    function sk() {
-      let kk = hk[xk++];
-      if (!(kk >= 160 && kk < 192)) return xk--, km(uk());
-      if (kk -= 160, gk >= xk) return dk.slice(xk - Uk, (xk += kk) - Uk);
-      if (!(0 == gk && ck < 180)) return Yk(kk);
-      let mk, Gk = 4095 & (kk << 5 ^ (kk > 1 ? Mk.getUint16(xk) : kk > 0 ? hk[xk] : 0)),
-        Qk = rk[Gk],
-        Hk = xk,
-        Jk = xk + kk - 3,
-        Zk = 0;
-      if (Qk && Qk.bytes == kk) {
-        for (; Hk < Jk;) {
-          if (mk = Mk.getUint32(Hk), mk != Qk[Zk++]) {
-            Hk = 1879048192;
+    function iF() {
+      let FF = VF[ZF++];
+      if (!(FF >= 160 && FF < 192)) return ZF--, dF(PF());
+      if (FF -= 160, bF >= ZF) return HF.slice(ZF - eF, (ZF += FF) - eF);
+      if (!(0 == bF && UF < 180)) return KF(FF);
+      let LF, yF = 4095 & (FF << 5 ^ (FF > 1 ? AF.getUint16(ZF) : FF > 0 ? VF[ZF] : 0)),
+        EF = TF[yF],
+        pF = ZF,
+        uF = ZF + FF - 3,
+        NF = 0;
+      if (EF && EF.bytes == FF) {
+        for (; pF < uF;) {
+          if (LF = AF.getUint32(pF), LF != EF[NF++]) {
+            pF = 1879048192;
             break
           }
-          Hk += 4
+          pF += 4
         }
-        for (Jk += 3; Hk < Jk;)
-          if (mk = hk[Hk++], mk != Qk[Zk++]) {
-            Hk = 1879048192;
+        for (uF += 3; pF < uF;)
+          if (LF = VF[pF++], LF != EF[NF++]) {
+            pF = 1879048192;
             break
-          } if (Hk === Jk) return xk = Hk, Qk.string;
-        Jk -= 3, Hk = xk
+          } if (pF === uF) return ZF = pF, EF.string;
+        uF -= 3, pF = ZF
       }
-      for (Qk = [], rk[Gk] = Qk, Qk.bytes = kk; Hk < Jk;) mk = Mk.getUint32(Hk), Qk.push(mk), Hk += 4;
-      for (Jk += 3; Hk < Jk;) mk = hk[Hk++], Qk.push(mk);
-      let jk = kk < 16 ? Ak(kk) : zk(kk);
-      return Qk.string = null != jk ? jk : Yk(kk)
+      for (EF = [], TF[yF] = EF, EF.bytes = FF; pF < uF;) LF = AF.getUint32(pF), EF.push(LF), pF += 4;
+      for (uF += 3; pF < uF;) LF = VF[pF++], EF.push(LF);
+      let rF = FF < 16 ? OF(FF) : lF(FF);
+      return EF.string = null != rF ? rF : KF(FF)
     }
 
-    function km(kk) {
-      if ("string" === typeof kk) return kk;
-      if ("number" === typeof kk || "boolean" === typeof kk || "bigint" === typeof kk) return kk.toString();
-      if (null == kk) return kk + "";
-      if (Xk.allowArraysInMapKeys && Array.isArray(kk) && kk.flat().every((kk => ["string", "number", "boolean", "bigint"].includes(typeof kk)))) return kk.flat().toString();
-      throw new Error("Invalid property type for record: " + typeof kk)
+    function dF(FF) {
+      if ("string" === typeof FF) return FF;
+      if ("number" === typeof FF || "boolean" === typeof FF || "bigint" === typeof FF) return FF.toString();
+      if (null == FF) return FF + "";
+      if (GF.allowArraysInMapKeys && Array.isArray(FF) && FF.flat().every((FF => ["string", "number", "boolean", "bigint"].includes(typeof FF)))) return FF.flat().toString();
+      throw new Error("Invalid property type for record: " + typeof FF)
     }
-    const mm = (kk, mk) => {
-      let Gk = uk().map(km),
-        Qk = kk;
-      void 0 !== mk && (kk = kk < 32 ? -((mk << 5) + kk) : (mk << 5) + kk, Gk.highByte = mk);
-      let hk = Jk[kk];
-      return hk && (hk.isShared || ik) && ((Jk.restoreStructures || (Jk.restoreStructures = []))[kk] = hk), Jk[kk] = Gk, Gk.read = ak(Gk, Qk), Gk.read()
+    const FL = (FF, LF) => {
+      let yF = PF().map(dF),
+        EF = FF;
+      void 0 !== LF && (FF = FF < 32 ? -((LF << 5) + FF) : (LF << 5) + FF, yF.highByte = LF);
+      let VF = uF[FF];
+      return VF && (VF.isShared || gF) && ((uF.restoreStructures || (uF.restoreStructures = []))[FF] = VF), uF[FF] = yF, yF.read = IF(yF, EF), yF.read()
     };
-    lk[0] = () => {}, lk[0].noBuffer = !0, lk[66] = kk => {
-      let mk = kk.length,
-        Gk = BigInt(128 & kk[0] ? kk[0] - 256 : kk[0]);
-      for (let Qk = 1; Qk < mk; Qk++) Gk <<= BigInt(8), Gk += BigInt(kk[Qk]);
-      return Gk
+    vF[0] = () => {}, vF[0].noBuffer = !0, vF[66] = FF => {
+      let LF = FF.length,
+        yF = BigInt(128 & FF[0] ? FF[0] - 256 : FF[0]);
+      for (let EF = 1; EF < LF; EF++) yF <<= BigInt(8), yF += BigInt(FF[EF]);
+      return yF
     };
-    let Gm = {
+    let LL = {
       Error: Error,
       TypeError: TypeError,
       ReferenceError: ReferenceError
     };
-    lk[101] = () => {
-      let kk = uk();
-      return (Gm[kk[0]] || Error)(kk[1], {
-        cause: kk[2]
+    vF[101] = () => {
+      let FF = PF();
+      return (LL[FF[0]] || Error)(FF[1], {
+        cause: FF[2]
       })
-    }, lk[105] = kk => {
-      if (!1 === Xk.structuredClone) throw new Error("Structured clone extension is disabled");
-      let mk = Mk.getUint32(xk - 4);
-      jk || (jk = new Map);
-      let Gk, Qk = hk[xk];
-      Gk = Qk >= 144 && Qk < 160 || 220 == Qk || 221 == Qk ? [] : {};
-      let ck = {
-        target: Gk
+    }, vF[105] = FF => {
+      if (!1 === GF.structuredClone) throw new Error("Structured clone extension is disabled");
+      let LF = AF.getUint32(ZF - 4);
+      rF || (rF = new Map);
+      let yF, EF = VF[ZF];
+      yF = EF >= 144 && EF < 160 || 220 == EF || 221 == EF ? [] : {};
+      let UF = {
+        target: yF
       };
-      jk.set(mk, ck);
-      let Hk = uk();
-      return ck.used ? Object.assign(Gk, Hk) : (ck.target = Hk, Hk)
-    }, lk[112] = kk => {
-      if (!1 === Xk.structuredClone) throw new Error("Structured clone extension is disabled");
-      let mk = Mk.getUint32(xk - 4),
-        Gk = jk.get(mk);
-      return Gk.used = !0, Gk.target
-    }, lk[115] = () => new Set(uk());
-    const Qm = ["Int8", "Uint8", "Uint8Clamped", "Int16", "Uint16", "Int32", "Uint32", "Float32", "Float64", "BigInt64", "BigUint64"].map((kk => kk + "Array"));
-    let hm = "object" === typeof globalThis ? globalThis : window;
-    lk[116] = kk => {
-      let mk = kk[0],
-        Gk = Qm[mk];
-      if (!Gk) {
-        if (16 === mk) {
-          let mk = new ArrayBuffer(kk.length - 1);
-          return new Uint8Array(mk).set(kk.subarray(1)), mk
+      rF.set(LF, UF);
+      let pF = PF();
+      return UF.used ? Object.assign(yF, pF) : (UF.target = pF, pF)
+    }, vF[112] = FF => {
+      if (!1 === GF.structuredClone) throw new Error("Structured clone extension is disabled");
+      let LF = AF.getUint32(ZF - 4),
+        yF = rF.get(LF);
+      return yF.used = !0, yF.target
+    }, vF[115] = () => new Set(PF());
+    const yL = ["Int8", "Uint8", "Uint8Clamped", "Int16", "Uint16", "Int32", "Uint32", "Float32", "Float64", "BigInt64", "BigUint64"].map((FF => FF + "Array"));
+    let EL = "object" === typeof globalThis ? globalThis : window;
+    vF[116] = FF => {
+      let LF = FF[0],
+        yF = yL[LF];
+      if (!yF) {
+        if (16 === LF) {
+          let LF = new ArrayBuffer(FF.length - 1);
+          return new Uint8Array(LF).set(FF.subarray(1)), LF
         }
-        throw new Error("Could not find typed array for code " + mk)
+        throw new Error("Could not find typed array for code " + LF)
       }
-      return new hm[Gk](Uint8Array.prototype.slice.call(kk, 1).buffer)
-    }, lk[120] = () => {
-      let kk = uk();
-      return new RegExp(kk[0], kk[1])
+      return new EL[yF](Uint8Array.prototype.slice.call(FF, 1).buffer)
+    }, vF[120] = () => {
+      let FF = PF();
+      return new RegExp(FF[0], FF[1])
     };
-    const cm = [];
+    const VL = [];
 
-    function xm(kk) {
-      Lk && Lk();
-      let mk = ck,
-        Gk = xk,
-        Qk = ek,
-        Hk = Uk,
-        lk = gk,
-        pk = dk,
-        qk = nk,
-        Ck = jk,
-        Rk = Zk,
-        Pk = new Uint8Array(hk.slice(0, ck)),
-        Ik = Jk,
-        Tk = Jk.slice(0, Jk.length),
-        vk = Xk,
-        Sk = ik,
-        uk = kk();
-      return ck = mk, xk = Gk, ek = Qk, Uk = Hk, gk = lk, dk = pk, nk = qk, jk = Ck, Zk = Rk, hk = Pk, ik = Sk, (Jk = Ik).splice(0, Jk.length, ...Tk), Xk = vk, Mk = new DataView(hk.buffer, hk.byteOffset, hk.byteLength), uk
+    function UL(FF) {
+      qF && qF();
+      let LF = UF,
+        yF = ZF,
+        EF = JF,
+        pF = eF,
+        vF = bF,
+        QF = HF,
+        MF = CF,
+        wF = rF,
+        aF = NF,
+        RF = new Uint8Array(VF.slice(0, UF)),
+        fF = uF,
+        tF = uF.slice(0, uF.length),
+        XF = GF,
+        kF = gF,
+        PF = FF();
+      return UF = LF, ZF = yF, JF = EF, eF = pF, bF = vF, HF = QF, CF = MF, rF = wF, NF = aF, VF = RF, gF = kF, (uF = fF).splice(0, uF.length, ...tF), GF = XF, AF = new DataView(VF.buffer, VF.byteOffset, VF.byteLength), PF
     }
 
-    function Hm() {
-      hk = null, jk = null, Jk = null
+    function ZL() {
+      VF = null, rF = null, uF = null
     }
-    lk[98] = kk => {
-      let mk = (kk[0] << 24) + (kk[1] << 16) + (kk[2] << 8) + kk[3],
-        Gk = xk;
-      return xk += mk - kk.length, Zk = cm, (Zk = [yk(), yk()]).position0 = 0, Zk.position1 = 0, Zk.postBundlePosition = xk, xk = Gk, uk()
-    }, lk[255] = kk => 4 == kk.length ? new Date(1e3 * (16777216 * kk[0] + (kk[1] << 16) + (kk[2] << 8) + kk[3])) : 8 == kk.length ? new Date(((kk[0] << 22) + (kk[1] << 14) + (kk[2] << 6) + (kk[3] >> 2)) / 1e6 + 1e3 * (4294967296 * (3 & kk[3]) + 16777216 * kk[4] + (kk[5] << 16) + (kk[6] << 8) + kk[7])) : 12 == kk.length ? new Date(((kk[0] << 24) + (kk[1] << 16) + (kk[2] << 8) + kk[3]) / 1e6 + 1e3 * ((128 & kk[4] ? -281474976710656 : 0) + 1099511627776 * kk[6] + 4294967296 * kk[7] + 16777216 * kk[8] + (kk[9] << 16) + (kk[10] << 8) + kk[11])) : new Date("invalid");
-    const Jm = new Array(147);
-    for (let xG = 0; xG < 256; xG++) Jm[xG] = +("1e" + Math.floor(45.15 - .30103 * xG));
-    const dm = Tk;
-    var Zm = new Tk({
+    vF[98] = FF => {
+      let LF = (FF[0] << 24) + (FF[1] << 16) + (FF[2] << 8) + FF[3],
+        yF = ZF;
+      return ZF += LF - FF.length, NF = VL, (NF = [jF(), jF()]).position0 = 0, NF.position1 = 0, NF.postBundlePosition = ZF, ZF = yF, PF()
+    }, vF[255] = FF => 4 == FF.length ? new Date(1e3 * (16777216 * FF[0] + (FF[1] << 16) + (FF[2] << 8) + FF[3])) : 8 == FF.length ? new Date(((FF[0] << 22) + (FF[1] << 14) + (FF[2] << 6) + (FF[3] >> 2)) / 1e6 + 1e3 * (4294967296 * (3 & FF[3]) + 16777216 * FF[4] + (FF[5] << 16) + (FF[6] << 8) + FF[7])) : 12 == FF.length ? new Date(((FF[0] << 24) + (FF[1] << 16) + (FF[2] << 8) + FF[3]) / 1e6 + 1e3 * ((128 & FF[4] ? -281474976710656 : 0) + 1099511627776 * FF[6] + 4294967296 * FF[7] + 16777216 * FF[8] + (FF[9] << 16) + (FF[10] << 8) + FF[11])) : new Date("invalid");
+    const pL = new Array(147);
+    for (let Vy = 0; Vy < 256; Vy++) pL[Vy] = +("1e" + Math.floor(45.15 - .30103 * Vy));
+    const uL = tF;
+    var HL = new tF({
       useRecords: !1
     });
-    const jm = Zm.unpack,
-      Mm = Zm.unpackMultiple,
-      nm = Zm.unpack,
-      em = {
+    const NL = HL.unpack,
+      rL = HL.unpackMultiple,
+      AL = HL.unpack,
+      CL = {
         NEVER: 0,
         ALWAYS: 1,
         DECIMAL_ROUND: 3,
         DECIMAL_FIT: 4
       };
-    let Xm, Um, gm, lm = new Float32Array(1),
-      pm = new Uint8Array(lm.buffer, 0, 4);
+    let JL, GL, eL, bL = new Float32Array(1),
+      vL = new Uint8Array(bL.buffer, 0, 4);
 
-    function qm(kk) {
-      lm[0] = kk;
-      let mk = Jm[(127 & pm[3]) << 1 | pm[2] >> 7];
-      return (mk * kk + (kk > 0 ? .5 : -.5) | 0) / mk
+    function QL(FF) {
+      bL[0] = FF;
+      let LF = pL[(127 & vL[3]) << 1 | vL[2] >> 7];
+      return (LF * FF + (FF > 0 ? .5 : -.5) | 0) / LF
     }
     try {
-      Xm = new TextEncoder
-    } catch (cG) {}
-    const Cm = "undefined" !== typeof Buffer,
-      om = Cm ? function(kk) {
-        return Buffer.allocUnsafeSlow(kk)
+      JL = new TextEncoder
+    } catch (Ey) {}
+    const ML = "undefined" !== typeof Buffer,
+      wL = ML ? function(FF) {
+        return Buffer.allocUnsafeSlow(FF)
       } : Uint8Array,
-      Rm = Cm ? Buffer : Uint8Array,
-      Pm = Cm ? 4294967296 : 2144337920;
-    let Lm, im, Im, Tm, Sm, um = 0,
-      Dm = null;
-    const am = /[\u0080-\uFFFF]/,
-      wm = Symbol("record-id");
-    class Em extends Tk {
-      constructor(kk) {
-        let mk, Gk, Qk, hk;
-        super(kk), this.offset = 0;
-        let ck = Rm.prototype.utf8Write ? function(kk, mk) {
-            return Lm.utf8Write(kk, mk, Lm.byteLength - mk)
-          } : !(!Xm || !Xm.encodeInto) && function(kk, mk) {
-            return Xm.encodeInto(kk, Lm.subarray(mk)).written
+      aL = ML ? Buffer : Uint8Array,
+      RL = ML ? 4294967296 : 2144337920;
+    let qL, gL, fL, tL, XL, kL = 0,
+      PL = null;
+    const nL = /[\u0080-\uFFFF]/,
+      IL = Symbol("record-id");
+    class DL extends tF {
+      constructor(FF) {
+        let LF, yF, EF, VF;
+        super(FF), this.offset = 0;
+        let UF = aL.prototype.utf8Write ? function(FF, LF) {
+            return qL.utf8Write(FF, LF, qL.byteLength - LF)
+          } : !(!JL || !JL.encodeInto) && function(FF, LF) {
+            return JL.encodeInto(FF, qL.subarray(LF)).written
           },
-          xk = this;
-        kk || (kk = {});
-        let Hk = kk && kk.sequential,
-          Jk = kk.structures || kk.saveStructures,
-          dk = kk.maxSharedStructures;
-        if (null == dk && (dk = Jk ? 32 : 0), dk > 8160) throw new Error("Maximum maxSharedStructure is 8160");
-        kk.structuredClone && void 0 == kk.moreTypes && (this.moreTypes = !0);
-        let Zk = kk.maxOwnStructures;
-        null == Zk && (Zk = Jk ? 32 : 64), this.structures || 0 == kk.useRecords || (this.structures = []);
-        let jk = dk > 32 || Zk + dk > 64,
-          Mk = dk + 64,
-          nk = dk + Zk + 64;
-        if (nk > 8256) throw new Error("Maximum maxSharedStructure + maxOwnStructure is 8192");
-        let ek = [],
-          Xk = 0,
-          Uk = 0;
-        this.pack = this.encode = function(kk, ck) {
-          if (Lm || (Lm = new om(8192), Im = Lm.dataView || (Lm.dataView = new DataView(Lm.buffer, 0, 8192)), um = 0), Tm = Lm.length - 10, Tm - um < 2048 ? (Lm = new om(Lm.length), Im = Lm.dataView || (Lm.dataView = new DataView(Lm.buffer, 0, Lm.length)), Tm = Lm.length - 10, um = 0) : um = um + 7 & 2147483640, mk = um, ck & kG && (um += 255 & ck), hk = xk.structuredClone ? new Map : null, xk.bundleStrings && "string" !== typeof kk ? (Dm = [], Dm.size = 1 / 0) : Dm = null, Qk = xk.structures, Qk) {
-            Qk.uninitialized && (Qk = xk._mergeStructures(xk.getStructures()));
-            let kk = Qk.sharedLength || 0;
-            if (kk > dk) throw new Error("Shared structures is larger than maximum shared structures, try increasing maxSharedStructures to " + Qk.sharedLength);
-            if (!Qk.transitions) {
-              Qk.transitions = Object.create(null);
-              for (let mk = 0; mk < kk; mk++) {
-                let kk = Qk[mk];
-                if (!kk) continue;
-                let Gk, hk = Qk.transitions;
-                for (let mk = 0, Qk = kk.length; mk < Qk; mk++) {
-                  let Qk = kk[mk];
-                  Gk = hk[Qk], Gk || (Gk = hk[Qk] = Object.create(null)), hk = Gk
+          ZF = this;
+        FF || (FF = {});
+        let pF = FF && FF.sequential,
+          uF = FF.structures || FF.saveStructures,
+          HF = FF.maxSharedStructures;
+        if (null == HF && (HF = uF ? 32 : 0), HF > 8160) throw new Error("Maximum maxSharedStructure is 8160");
+        FF.structuredClone && void 0 == FF.moreTypes && (this.moreTypes = !0);
+        let NF = FF.maxOwnStructures;
+        null == NF && (NF = uF ? 32 : 64), this.structures || 0 == FF.useRecords || (this.structures = []);
+        let rF = HF > 32 || NF + HF > 64,
+          AF = HF + 64,
+          CF = HF + NF + 64;
+        if (CF > 8256) throw new Error("Maximum maxSharedStructure + maxOwnStructure is 8192");
+        let JF = [],
+          GF = 0,
+          eF = 0;
+        this.pack = this.encode = function(FF, UF) {
+          if (qL || (qL = new wL(8192), fL = qL.dataView || (qL.dataView = new DataView(qL.buffer, 0, 8192)), kL = 0), tL = qL.length - 10, tL - kL < 2048 ? (qL = new wL(qL.length), fL = qL.dataView || (qL.dataView = new DataView(qL.buffer, 0, qL.length)), tL = qL.length - 10, kL = 0) : kL = kL + 7 & 2147483640, LF = kL, UF & iL && (kL += 255 & UF), VF = ZF.structuredClone ? new Map : null, ZF.bundleStrings && "string" !== typeof FF ? (PL = [], PL.size = 1 / 0) : PL = null, EF = ZF.structures, EF) {
+            EF.uninitialized && (EF = ZF._mergeStructures(ZF.getStructures()));
+            let FF = EF.sharedLength || 0;
+            if (FF > HF) throw new Error("Shared structures is larger than maximum shared structures, try increasing maxSharedStructures to " + EF.sharedLength);
+            if (!EF.transitions) {
+              EF.transitions = Object.create(null);
+              for (let LF = 0; LF < FF; LF++) {
+                let FF = EF[LF];
+                if (!FF) continue;
+                let yF, VF = EF.transitions;
+                for (let LF = 0, EF = FF.length; LF < EF; LF++) {
+                  let EF = FF[LF];
+                  yF = VF[EF], yF || (yF = VF[EF] = Object.create(null)), VF = yF
                 }
-                hk[wm] = mk + 64
+                VF[IL] = LF + 64
               }
-              this.lastNamedStructuresLength = kk
+              this.lastNamedStructuresLength = FF
             }
-            Hk || (Qk.nextId = kk + 64)
+            pF || (EF.nextId = FF + 64)
           }
-          let Jk;
-          Gk && (Gk = !1);
+          let uF;
+          yF && (yF = !1);
           try {
-            xk.randomAccessStructure && kk && kk.constructor && kk.constructor === Object ? Tk(kk) : pk(kk);
-            let Gk = Dm;
-            if (Dm && bm(mk, pk, 0), hk && hk.idsToInsert) {
-              let kk = hk.idsToInsert.sort(((kk, mk) => kk.offset > mk.offset ? 1 : -1)),
-                Qk = kk.length,
-                ck = -1;
-              for (; Gk && Qk > 0;) {
-                let hk = kk[--Qk].offset + mk;
-                hk < Gk.stringsPosition + mk && -1 === ck && (ck = 0), hk > Gk.position + mk ? ck >= 0 && (ck += 6) : (ck >= 0 && (Im.setUint32(Gk.position + mk, Im.getUint32(Gk.position + mk) + ck), ck = -1), Gk = Gk.previous, Qk++)
+            ZF.randomAccessStructure && FF && FF.constructor && FF.constructor === Object ? tF(FF) : QF(FF);
+            let yF = PL;
+            if (PL && mL(LF, QF, 0), VF && VF.idsToInsert) {
+              let FF = VF.idsToInsert.sort(((FF, LF) => FF.offset > LF.offset ? 1 : -1)),
+                EF = FF.length,
+                UF = -1;
+              for (; yF && EF > 0;) {
+                let VF = FF[--EF].offset + LF;
+                VF < yF.stringsPosition + LF && -1 === UF && (UF = 0), VF > yF.position + LF ? UF >= 0 && (UF += 6) : (UF >= 0 && (fL.setUint32(yF.position + LF, fL.getUint32(yF.position + LF) + UF), UF = -1), yF = yF.previous, EF++)
               }
-              ck >= 0 && Gk && Im.setUint32(Gk.position + mk, Im.getUint32(Gk.position + mk) + ck), um += 6 * kk.length, um > Tm && Lk(um), xk.offset = um;
-              let Hk = function(kk, mk) {
-                let Gk, Qk = 6 * mk.length,
-                  hk = kk.length - Qk;
-                for (; Gk = mk.pop();) {
-                  let mk = Gk.offset,
-                    ck = Gk.id;
-                  kk.copyWithin(mk + Qk, mk, hk), Qk -= 6;
-                  let xk = mk + Qk;
-                  kk[xk++] = 214, kk[xk++] = 105, kk[xk++] = ck >> 24, kk[xk++] = ck >> 16 & 255, kk[xk++] = ck >> 8 & 255, kk[xk++] = 255 & ck, hk = mk
+              UF >= 0 && yF && fL.setUint32(yF.position + LF, fL.getUint32(yF.position + LF) + UF), kL += 6 * FF.length, kL > tL && qF(kL), ZF.offset = kL;
+              let pF = function(FF, LF) {
+                let yF, EF = 6 * LF.length,
+                  VF = FF.length - EF;
+                for (; yF = LF.pop();) {
+                  let LF = yF.offset,
+                    UF = yF.id;
+                  FF.copyWithin(LF + EF, LF, VF), EF -= 6;
+                  let ZF = LF + EF;
+                  FF[ZF++] = 214, FF[ZF++] = 105, FF[ZF++] = UF >> 24, FF[ZF++] = UF >> 16 & 255, FF[ZF++] = UF >> 8 & 255, FF[ZF++] = 255 & UF, VF = LF
                 }
-                return kk
-              }(Lm.subarray(mk, um), kk);
-              return hk = null, Hk
+                return FF
+              }(qL.subarray(LF, kL), FF);
+              return VF = null, pF
             }
-            return xk.offset = um, ck & rm ? (Lm.start = mk, Lm.end = um, Lm) : Lm.subarray(mk, um)
-          } catch (cG) {
-            throw Jk = cG, cG
+            return ZF.offset = kL, UF & xL ? (qL.start = LF, qL.end = kL, qL) : qL.subarray(LF, kL)
+          } catch (Ey) {
+            throw uF = Ey, Ey
           } finally {
-            if (Qk && (gk(), Gk && xk.saveStructures)) {
-              let Gk = Qk.sharedLength || 0,
-                hk = Lm.subarray(mk, um),
-                Hk = Bm(Qk, xk);
-              if (!Jk) return !1 === xk.saveStructures(Hk, Hk.isCompatible) ? xk.pack(kk, ck) : (xk.lastNamedStructuresLength = Gk, Lm.length > 1073741824 && (Lm = null), hk)
+            if (EF && (bF(), yF && ZF.saveStructures)) {
+              let yF = EF.sharedLength || 0,
+                VF = qL.subarray(LF, kL),
+                pF = zL(EF, ZF);
+              if (!uF) return !1 === ZF.saveStructures(pF, pF.isCompatible) ? ZF.pack(FF, UF) : (ZF.lastNamedStructuresLength = yF, qL.length > 1073741824 && (qL = null), VF)
             }
-            Lm.length > 1073741824 && (Lm = null), ck & sm && (um = mk)
+            qL.length > 1073741824 && (qL = null), UF & TL && (kL = LF)
           }
         };
-        const gk = () => {
-            Uk < 10 && Uk++;
-            let kk = Qk.sharedLength || 0;
-            if (Qk.length > kk && !Hk && (Qk.length = kk), Xk > 1e4) Qk.transitions = null, Uk = 0, Xk = 0, ek.length > 0 && (ek = []);
-            else if (ek.length > 0 && !Hk) {
-              for (let kk = 0, mk = ek.length; kk < mk; kk++) ek[kk][wm] = 0;
-              ek = []
+        const bF = () => {
+            eF < 10 && eF++;
+            let FF = EF.sharedLength || 0;
+            if (EF.length > FF && !pF && (EF.length = FF), GF > 1e4) EF.transitions = null, eF = 0, GF = 0, JF.length > 0 && (JF = []);
+            else if (JF.length > 0 && !pF) {
+              for (let FF = 0, LF = JF.length; FF < LF; FF++) JF[FF][IL] = 0;
+              JF = []
             }
           },
-          lk = kk => {
-            var mk = kk.length;
-            mk < 16 ? Lm[um++] = 144 | mk : mk < 65536 ? (Lm[um++] = 220, Lm[um++] = mk >> 8, Lm[um++] = 255 & mk) : (Lm[um++] = 221, Im.setUint32(um, mk), um += 4);
-            for (let Gk = 0; Gk < mk; Gk++) pk(kk[Gk])
+          vF = FF => {
+            var LF = FF.length;
+            LF < 16 ? qL[kL++] = 144 | LF : LF < 65536 ? (qL[kL++] = 220, qL[kL++] = LF >> 8, qL[kL++] = 255 & LF) : (qL[kL++] = 221, fL.setUint32(kL, LF), kL += 4);
+            for (let yF = 0; yF < LF; yF++) QF(FF[yF])
           },
-          pk = kk => {
-            um > Tm && (Lm = Lk(um));
-            var Gk, Qk = typeof kk;
-            if ("string" === Qk) {
-              let Qk, hk = kk.length;
-              if (Dm && hk >= 4 && hk < 4096) {
-                if ((Dm.size += hk) > 21760) {
-                  let kk, Gk, Qk = (Dm[0] ? 3 * Dm[0].length + Dm[1].length : 0) + 10;
-                  um + Qk > Tm && (Lm = Lk(um + Qk)), Dm.position ? (Gk = Dm, Lm[um] = 200, um += 3, Lm[um++] = 98, kk = um - mk, um += 4, bm(mk, pk, 0), Im.setUint16(kk + mk - 3, um - mk - kk)) : (Lm[um++] = 214, Lm[um++] = 98, kk = um - mk, um += 4), Dm = ["", ""], Dm.previous = Gk, Dm.size = 0, Dm.position = kk
+          QF = FF => {
+            kL > tL && (qL = qF(kL));
+            var yF, EF = typeof FF;
+            if ("string" === EF) {
+              let EF, VF = FF.length;
+              if (PL && VF >= 4 && VF < 4096) {
+                if ((PL.size += VF) > 21760) {
+                  let FF, yF, EF = (PL[0] ? 3 * PL[0].length + PL[1].length : 0) + 10;
+                  kL + EF > tL && (qL = qF(kL + EF)), PL.position ? (yF = PL, qL[kL] = 200, kL += 3, qL[kL++] = 98, FF = kL - LF, kL += 4, mL(LF, QF, 0), fL.setUint16(FF + LF - 3, kL - LF - FF)) : (qL[kL++] = 214, qL[kL++] = 98, FF = kL - LF, kL += 4), PL = ["", ""], PL.previous = yF, PL.size = 0, PL.position = FF
                 }
-                let Gk = am.test(kk);
-                return Dm[Gk ? 0 : 1] += kk, Lm[um++] = 193, void pk(Gk ? -hk : hk)
+                let yF = nL.test(FF);
+                return PL[yF ? 0 : 1] += FF, qL[kL++] = 193, void QF(yF ? -VF : VF)
               }
-              Qk = hk < 32 ? 1 : hk < 256 ? 2 : hk < 65536 ? 3 : 5;
-              let xk = 3 * hk;
-              if (um + xk > Tm && (Lm = Lk(um + xk)), hk < 64 || !ck) {
-                let mk, ck, xk, Hk = um + Qk;
-                for (mk = 0; mk < hk; mk++) ck = kk.charCodeAt(mk), ck < 128 ? Lm[Hk++] = ck : ck < 2048 ? (Lm[Hk++] = ck >> 6 | 192, Lm[Hk++] = 63 & ck | 128) : 55296 === (64512 & ck) && 56320 === (64512 & (xk = kk.charCodeAt(mk + 1))) ? (ck = 65536 + ((1023 & ck) << 10) + (1023 & xk), mk++, Lm[Hk++] = ck >> 18 | 240, Lm[Hk++] = ck >> 12 & 63 | 128, Lm[Hk++] = ck >> 6 & 63 | 128, Lm[Hk++] = 63 & ck | 128) : (Lm[Hk++] = ck >> 12 | 224, Lm[Hk++] = ck >> 6 & 63 | 128, Lm[Hk++] = 63 & ck | 128);
-                Gk = Hk - um - Qk
-              } else Gk = ck(kk, um + Qk);
-              Gk < 32 ? Lm[um++] = 160 | Gk : Gk < 256 ? (Qk < 2 && Lm.copyWithin(um + 2, um + 1, um + 1 + Gk), Lm[um++] = 217, Lm[um++] = Gk) : Gk < 65536 ? (Qk < 3 && Lm.copyWithin(um + 3, um + 2, um + 2 + Gk), Lm[um++] = 218, Lm[um++] = Gk >> 8, Lm[um++] = 255 & Gk) : (Qk < 5 && Lm.copyWithin(um + 5, um + 3, um + 3 + Gk), Lm[um++] = 219, Im.setUint32(um, Gk), um += 4), um += Gk
-            } else if ("number" === Qk)
-              if (kk >>> 0 === kk) kk < 32 || kk < 128 && !1 === this.useRecords || kk < 64 && !this.randomAccessStructure ? Lm[um++] = kk : kk < 256 ? (Lm[um++] = 204, Lm[um++] = kk) : kk < 65536 ? (Lm[um++] = 205, Lm[um++] = kk >> 8, Lm[um++] = 255 & kk) : (Lm[um++] = 206, Im.setUint32(um, kk), um += 4);
-              else if ((kk | 0) === kk) kk >= -32 ? Lm[um++] = 256 + kk : kk >= -128 ? (Lm[um++] = 208, Lm[um++] = kk + 256) : kk >= -32768 ? (Lm[um++] = 209, Im.setInt16(um, kk), um += 2) : (Lm[um++] = 210, Im.setInt32(um, kk), um += 4);
+              EF = VF < 32 ? 1 : VF < 256 ? 2 : VF < 65536 ? 3 : 5;
+              let ZF = 3 * VF;
+              if (kL + ZF > tL && (qL = qF(kL + ZF)), VF < 64 || !UF) {
+                let LF, UF, ZF, pF = kL + EF;
+                for (LF = 0; LF < VF; LF++) UF = FF.charCodeAt(LF), UF < 128 ? qL[pF++] = UF : UF < 2048 ? (qL[pF++] = UF >> 6 | 192, qL[pF++] = 63 & UF | 128) : 55296 === (64512 & UF) && 56320 === (64512 & (ZF = FF.charCodeAt(LF + 1))) ? (UF = 65536 + ((1023 & UF) << 10) + (1023 & ZF), LF++, qL[pF++] = UF >> 18 | 240, qL[pF++] = UF >> 12 & 63 | 128, qL[pF++] = UF >> 6 & 63 | 128, qL[pF++] = 63 & UF | 128) : (qL[pF++] = UF >> 12 | 224, qL[pF++] = UF >> 6 & 63 | 128, qL[pF++] = 63 & UF | 128);
+                yF = pF - kL - EF
+              } else yF = UF(FF, kL + EF);
+              yF < 32 ? qL[kL++] = 160 | yF : yF < 256 ? (EF < 2 && qL.copyWithin(kL + 2, kL + 1, kL + 1 + yF), qL[kL++] = 217, qL[kL++] = yF) : yF < 65536 ? (EF < 3 && qL.copyWithin(kL + 3, kL + 2, kL + 2 + yF), qL[kL++] = 218, qL[kL++] = yF >> 8, qL[kL++] = 255 & yF) : (EF < 5 && qL.copyWithin(kL + 5, kL + 3, kL + 3 + yF), qL[kL++] = 219, fL.setUint32(kL, yF), kL += 4), kL += yF
+            } else if ("number" === EF)
+              if (FF >>> 0 === FF) FF < 32 || FF < 128 && !1 === this.useRecords || FF < 64 && !this.randomAccessStructure ? qL[kL++] = FF : FF < 256 ? (qL[kL++] = 204, qL[kL++] = FF) : FF < 65536 ? (qL[kL++] = 205, qL[kL++] = FF >> 8, qL[kL++] = 255 & FF) : (qL[kL++] = 206, fL.setUint32(kL, FF), kL += 4);
+              else if ((FF | 0) === FF) FF >= -32 ? qL[kL++] = 256 + FF : FF >= -128 ? (qL[kL++] = 208, qL[kL++] = FF + 256) : FF >= -32768 ? (qL[kL++] = 209, fL.setInt16(kL, FF), kL += 2) : (qL[kL++] = 210, fL.setInt32(kL, FF), kL += 4);
             else {
-              let mk;
-              if ((mk = this.useFloat32) > 0 && kk < 4294967296 && kk >= -2147483648) {
-                let Gk;
-                if (Lm[um++] = 202, Im.setFloat32(um, kk), mk < 4 || ((Gk = kk * Jm[(127 & Lm[um]) << 1 | Lm[um + 1] >> 7]) | 0) === Gk) return void(um += 4);
-                um--
+              let LF;
+              if ((LF = this.useFloat32) > 0 && FF < 4294967296 && FF >= -2147483648) {
+                let yF;
+                if (qL[kL++] = 202, fL.setFloat32(kL, FF), LF < 4 || ((yF = FF * pL[(127 & qL[kL]) << 1 | qL[kL + 1] >> 7]) | 0) === yF) return void(kL += 4);
+                kL--
               }
-              Lm[um++] = 203, Im.setFloat64(um, kk), um += 8
-            } else if ("object" === Qk || "function" === Qk)
-              if (kk) {
-                if (hk) {
-                  let Gk = hk.get(kk);
-                  if (Gk) {
-                    if (!Gk.id) {
-                      let kk = hk.idsToInsert || (hk.idsToInsert = []);
-                      Gk.id = kk.push(Gk)
+              qL[kL++] = 203, fL.setFloat64(kL, FF), kL += 8
+            } else if ("object" === EF || "function" === EF)
+              if (FF) {
+                if (VF) {
+                  let yF = VF.get(FF);
+                  if (yF) {
+                    if (!yF.id) {
+                      let FF = VF.idsToInsert || (VF.idsToInsert = []);
+                      yF.id = FF.push(yF)
                     }
-                    return Lm[um++] = 214, Lm[um++] = 112, Im.setUint32(um, Gk.id), void(um += 4)
+                    return qL[kL++] = 214, qL[kL++] = 112, fL.setUint32(kL, yF.id), void(kL += 4)
                   }
-                  hk.set(kk, {
-                    offset: um - mk
+                  VF.set(FF, {
+                    offset: kL - LF
                   })
                 }
-                let ck = kk.constructor;
-                if (ck === Object) Pk(kk);
-                else if (ck === Array) lk(kk);
-                else if (ck === Map)
-                  if (this.mapAsEmptyObject) Lm[um++] = 128;
+                let UF = FF.constructor;
+                if (UF === Object) RF(FF);
+                else if (UF === Array) vF(FF);
+                else if (UF === Map)
+                  if (this.mapAsEmptyObject) qL[kL++] = 128;
                   else {
-                    (Gk = kk.size) < 16 ? Lm[um++] = 128 | Gk : Gk < 65536 ? (Lm[um++] = 222, Lm[um++] = Gk >> 8, Lm[um++] = 255 & Gk) : (Lm[um++] = 223, Im.setUint32(um, Gk), um += 4);
-                    for (let [mk, Gk] of kk) pk(mk), pk(Gk)
+                    (yF = FF.size) < 16 ? qL[kL++] = 128 | yF : yF < 65536 ? (qL[kL++] = 222, qL[kL++] = yF >> 8, qL[kL++] = 255 & yF) : (qL[kL++] = 223, fL.setUint32(kL, yF), kL += 4);
+                    for (let [LF, yF] of FF) QF(LF), QF(yF)
                   }
                 else {
-                  for (let mk = 0, Gk = Um.length; mk < Gk; mk++) {
-                    if (kk instanceof gm[mk]) {
-                      let Gk = Um[mk];
-                      if (Gk.write) {
-                        Gk.type && (Lm[um++] = 212, Lm[um++] = Gk.type, Lm[um++] = 0);
-                        let mk = Gk.write.call(this, kk);
-                        return void(mk === kk ? Array.isArray(kk) ? lk(kk) : Pk(kk) : pk(mk))
+                  for (let LF = 0, yF = GL.length; LF < yF; LF++) {
+                    if (FF instanceof eL[LF]) {
+                      let yF = GL[LF];
+                      if (yF.write) {
+                        yF.type && (qL[kL++] = 212, qL[kL++] = yF.type, qL[kL++] = 0);
+                        let LF = yF.write.call(this, FF);
+                        return void(LF === FF ? Array.isArray(FF) ? vF(FF) : RF(FF) : QF(LF))
                       }
-                      let Qk, hk = Lm,
-                        ck = Im,
-                        xk = um;
-                      Lm = null;
+                      let EF, VF = qL,
+                        UF = fL,
+                        ZF = kL;
+                      qL = null;
                       try {
-                        Qk = Gk.pack.call(this, kk, (kk => (Lm = hk, hk = null, um += kk, um > Tm && Lk(um), {
-                          target: Lm,
-                          targetView: Im,
-                          position: um - kk
-                        })), pk)
+                        EF = yF.pack.call(this, FF, (FF => (qL = VF, VF = null, kL += FF, kL > tL && qF(kL), {
+                          target: qL,
+                          targetView: fL,
+                          position: kL - FF
+                        })), QF)
                       } finally {
-                        hk && (Lm = hk, Im = ck, um = xk, Tm = Lm.length - 10)
+                        VF && (qL = VF, fL = UF, kL = ZF, tL = qL.length - 10)
                       }
-                      return void(Qk && (Qk.length + um > Tm && Lk(Qk.length + um), um = Km(Qk, Lm, um, Gk.type)))
+                      return void(EF && (EF.length + kL > tL && qF(EF.length + kL), kL = cL(EF, qL, kL, yF.type)))
                     }
                   }
-                  if (Array.isArray(kk)) lk(kk);
+                  if (Array.isArray(FF)) vF(FF);
                   else {
-                    if (kk.toJSON) {
-                      const mk = kk.toJSON();
-                      if (mk !== kk) return pk(mk)
+                    if (FF.toJSON) {
+                      const LF = FF.toJSON();
+                      if (LF !== FF) return QF(LF)
                     }
-                    if ("function" === Qk) return pk(this.writeFunction && this.writeFunction(kk));
-                    Pk(kk)
+                    if ("function" === EF) return QF(this.writeFunction && this.writeFunction(FF));
+                    RF(FF)
                   }
                 }
-              } else Lm[um++] = 192;
-            else if ("boolean" === Qk) Lm[um++] = kk ? 195 : 194;
-            else if ("bigint" === Qk) {
-              if (kk < BigInt(1) << BigInt(63) && kk >= -(BigInt(1) << BigInt(63))) Lm[um++] = 211, Im.setBigInt64(um, kk);
-              else if (kk < BigInt(1) << BigInt(64) && kk > 0) Lm[um++] = 207, Im.setBigUint64(um, kk);
+              } else qL[kL++] = 192;
+            else if ("boolean" === EF) qL[kL++] = FF ? 195 : 194;
+            else if ("bigint" === EF) {
+              if (FF < BigInt(1) << BigInt(63) && FF >= -(BigInt(1) << BigInt(63))) qL[kL++] = 211, fL.setBigInt64(kL, FF);
+              else if (FF < BigInt(1) << BigInt(64) && FF > 0) qL[kL++] = 207, fL.setBigUint64(kL, FF);
               else {
                 if (!this.largeBigIntToFloat) {
-                  if (this.largeBigIntToString) return pk(kk.toString());
-                  if (this.useBigIntExtension && kk < BigInt(2) ** BigInt(1023) && kk > -(BigInt(2) ** BigInt(1023))) {
-                    Lm[um++] = 199, um++, Lm[um++] = 66;
-                    let mk, Gk = [];
+                  if (this.largeBigIntToString) return QF(FF.toString());
+                  if (this.useBigIntExtension && FF < BigInt(2) ** BigInt(1023) && FF > -(BigInt(2) ** BigInt(1023))) {
+                    qL[kL++] = 199, kL++, qL[kL++] = 66;
+                    let LF, yF = [];
                     do {
-                      let Qk = kk & BigInt(255);
-                      mk = (Qk & BigInt(128)) === (kk < BigInt(0) ? BigInt(128) : BigInt(0)), Gk.push(Qk), kk >>= BigInt(8)
-                    } while (kk !== BigInt(0) && kk !== BigInt(-1) || !mk);
-                    Lm[um - 2] = Gk.length;
-                    for (let kk = Gk.length; kk > 0;) Lm[um++] = Number(Gk[--kk]);
+                      let EF = FF & BigInt(255);
+                      LF = (EF & BigInt(128)) === (FF < BigInt(0) ? BigInt(128) : BigInt(0)), yF.push(EF), FF >>= BigInt(8)
+                    } while (FF !== BigInt(0) && FF !== BigInt(-1) || !LF);
+                    qL[kL - 2] = yF.length;
+                    for (let FF = yF.length; FF > 0;) qL[kL++] = Number(yF[--FF]);
                     return
                   }
-                  throw new RangeError(kk + " was too large to fit in MessagePack 64-bit integer format, use useBigIntExtension, or set largeBigIntToFloat to convert to float-64, or set largeBigIntToString to convert to string")
+                  throw new RangeError(FF + " was too large to fit in MessagePack 64-bit integer format, use useBigIntExtension, or set largeBigIntToFloat to convert to float-64, or set largeBigIntToString to convert to string")
                 }
-                Lm[um++] = 203, Im.setFloat64(um, Number(kk))
+                qL[kL++] = 203, fL.setFloat64(kL, Number(FF))
               }
-              um += 8
+              kL += 8
             } else {
-              if ("undefined" !== Qk) throw new Error("Unknown type: " + Qk);
-              this.encodeUndefinedAsNil ? Lm[um++] = 192 : (Lm[um++] = 212, Lm[um++] = 0, Lm[um++] = 0)
+              if ("undefined" !== EF) throw new Error("Unknown type: " + EF);
+              this.encodeUndefinedAsNil ? qL[kL++] = 192 : (qL[kL++] = 212, qL[kL++] = 0, qL[kL++] = 0)
             }
           },
-          qk = this.variableMapSize || this.coercibleKeyAsNumber || this.skipValues ? kk => {
-            let mk;
+          MF = this.variableMapSize || this.coercibleKeyAsNumber || this.skipValues ? FF => {
+            let LF;
             if (this.skipValues) {
-              mk = [];
-              for (let Gk in kk) "function" === typeof kk.hasOwnProperty && !kk.hasOwnProperty(Gk) || this.skipValues.includes(kk[Gk]) || mk.push(Gk)
-            } else mk = Object.keys(kk);
-            let Gk, Qk = mk.length;
-            if (Qk < 16 ? Lm[um++] = 128 | Qk : Qk < 65536 ? (Lm[um++] = 222, Lm[um++] = Qk >> 8, Lm[um++] = 255 & Qk) : (Lm[um++] = 223, Im.setUint32(um, Qk), um += 4), this.coercibleKeyAsNumber)
-              for (let hk = 0; hk < Qk; hk++) {
-                Gk = mk[hk];
-                let Qk = Number(Gk);
-                pk(isNaN(Qk) ? Gk : Qk), pk(kk[Gk])
+              LF = [];
+              for (let yF in FF) "function" === typeof FF.hasOwnProperty && !FF.hasOwnProperty(yF) || this.skipValues.includes(FF[yF]) || LF.push(yF)
+            } else LF = Object.keys(FF);
+            let yF, EF = LF.length;
+            if (EF < 16 ? qL[kL++] = 128 | EF : EF < 65536 ? (qL[kL++] = 222, qL[kL++] = EF >> 8, qL[kL++] = 255 & EF) : (qL[kL++] = 223, fL.setUint32(kL, EF), kL += 4), this.coercibleKeyAsNumber)
+              for (let VF = 0; VF < EF; VF++) {
+                yF = LF[VF];
+                let EF = Number(yF);
+                QF(isNaN(EF) ? yF : EF), QF(FF[yF])
               } else
-                for (let hk = 0; hk < Qk; hk++) pk(Gk = mk[hk]), pk(kk[Gk])
-          } : kk => {
-            Lm[um++] = 222;
-            let Gk = um - mk;
-            um += 2;
-            let Qk = 0;
-            for (let mk in kk)("function" !== typeof kk.hasOwnProperty || kk.hasOwnProperty(mk)) && (pk(mk), pk(kk[mk]), Qk++);
-            if (Qk > 65535) throw new Error('Object is too large to serialize with fast 16-bit map size, use the "variableMapSize" option to serialize this object');
-            Lm[Gk++ + mk] = Qk >> 8, Lm[Gk + mk] = 255 & Qk
+                for (let VF = 0; VF < EF; VF++) QF(yF = LF[VF]), QF(FF[yF])
+          } : FF => {
+            qL[kL++] = 222;
+            let yF = kL - LF;
+            kL += 2;
+            let EF = 0;
+            for (let LF in FF)("function" !== typeof FF.hasOwnProperty || FF.hasOwnProperty(LF)) && (QF(LF), QF(FF[LF]), EF++);
+            if (EF > 65535) throw new Error('Object is too large to serialize with fast 16-bit map size, use the "variableMapSize" option to serialize this object');
+            qL[yF++ + LF] = EF >> 8, qL[yF + LF] = 255 & EF
           },
-          Ck = !1 === this.useRecords ? qk : kk.progressiveRecords && !jk ? kk => {
-            let Gk, hk, ck = Qk.transitions || (Qk.transitions = Object.create(null)),
-              xk = um++ - mk;
-            for (let Hk in kk)
-              if ("function" !== typeof kk.hasOwnProperty || kk.hasOwnProperty(Hk)) {
-                if (Gk = ck[Hk], Gk) ck = Gk;
+          wF = !1 === this.useRecords ? MF : FF.progressiveRecords && !rF ? FF => {
+            let yF, VF, UF = EF.transitions || (EF.transitions = Object.create(null)),
+              ZF = kL++ - LF;
+            for (let pF in FF)
+              if ("function" !== typeof FF.hasOwnProperty || FF.hasOwnProperty(pF)) {
+                if (yF = UF[pF], yF) UF = yF;
                 else {
-                  let Jk = Object.keys(kk),
-                    dk = ck;
-                  ck = Qk.transitions;
-                  let Zk = 0;
-                  for (let kk = 0, mk = Jk.length; kk < mk; kk++) {
-                    let mk = Jk[kk];
-                    Gk = ck[mk], Gk || (Gk = ck[mk] = Object.create(null), Zk++), ck = Gk
+                  let uF = Object.keys(FF),
+                    HF = UF;
+                  UF = EF.transitions;
+                  let NF = 0;
+                  for (let FF = 0, LF = uF.length; FF < LF; FF++) {
+                    let LF = uF[FF];
+                    yF = UF[LF], yF || (yF = UF[LF] = Object.create(null), NF++), UF = yF
                   }
-                  xk + mk + 1 == um ? (um--, ik(ck, Jk, Zk)) : Ik(ck, Jk, xk, Zk), hk = !0, ck = dk[Hk]
+                  ZF + LF + 1 == kL ? (kL--, gF(UF, uF, NF)) : fF(UF, uF, ZF, NF), VF = !0, UF = HF[pF]
                 }
-                pk(kk[Hk])
-              } if (!hk) {
-              let Gk = ck[wm];
-              Gk ? Lm[xk + mk] = Gk : Ik(ck, Object.keys(kk), xk, 0)
+                QF(FF[pF])
+              } if (!VF) {
+              let yF = UF[IL];
+              yF ? qL[ZF + LF] = yF : fF(UF, Object.keys(FF), ZF, 0)
             }
-          } : kk => {
-            let mk, Gk = Qk.transitions || (Qk.transitions = Object.create(null)),
-              hk = 0;
-            for (let Qk in kk)("function" !== typeof kk.hasOwnProperty || kk.hasOwnProperty(Qk)) && (mk = Gk[Qk], mk || (mk = Gk[Qk] = Object.create(null), hk++), Gk = mk);
-            let ck = Gk[wm];
-            ck ? ck >= 96 && jk ? (Lm[um++] = 96 + (31 & (ck -= 96)), Lm[um++] = ck >> 5) : Lm[um++] = ck : ik(Gk, Gk.__keys__ || Object.keys(kk), hk);
-            for (let Qk in kk)("function" !== typeof kk.hasOwnProperty || kk.hasOwnProperty(Qk)) && pk(kk[Qk])
+          } : FF => {
+            let LF, yF = EF.transitions || (EF.transitions = Object.create(null)),
+              VF = 0;
+            for (let EF in FF)("function" !== typeof FF.hasOwnProperty || FF.hasOwnProperty(EF)) && (LF = yF[EF], LF || (LF = yF[EF] = Object.create(null), VF++), yF = LF);
+            let UF = yF[IL];
+            UF ? UF >= 96 && rF ? (qL[kL++] = 96 + (31 & (UF -= 96)), qL[kL++] = UF >> 5) : qL[kL++] = UF : gF(yF, yF.__keys__ || Object.keys(FF), VF);
+            for (let EF in FF)("function" !== typeof FF.hasOwnProperty || FF.hasOwnProperty(EF)) && QF(FF[EF])
           },
-          Rk = "function" == typeof this.useRecords && this.useRecords,
-          Pk = Rk ? kk => {
-            Rk(kk) ? Ck(kk) : qk(kk)
-          } : Ck,
-          Lk = kk => {
-            let Gk;
-            if (kk > 16777216) {
-              if (kk - mk > Pm) throw new Error("Packed buffer would be larger than maximum buffer size");
-              Gk = Math.min(Pm, 4096 * Math.round(Math.max((kk - mk) * (kk > 67108864 ? 1.25 : 2), 4194304) / 4096))
-            } else Gk = 1 + (Math.max(kk - mk << 2, Lm.length - 1) >> 12) << 12;
-            let Qk = new om(Gk);
-            return Im = Qk.dataView || (Qk.dataView = new DataView(Qk.buffer, 0, Gk)), kk = Math.min(kk, Lm.length), Lm.copy ? Lm.copy(Qk, 0, mk, kk) : Qk.set(Lm.slice(mk, kk)), um -= mk, mk = 0, Tm = Qk.length - 10, Lm = Qk
+          aF = "function" == typeof this.useRecords && this.useRecords,
+          RF = aF ? FF => {
+            aF(FF) ? wF(FF) : MF(FF)
+          } : wF,
+          qF = FF => {
+            let yF;
+            if (FF > 16777216) {
+              if (FF - LF > RL) throw new Error("Packed buffer would be larger than maximum buffer size");
+              yF = Math.min(RL, 4096 * Math.round(Math.max((FF - LF) * (FF > 67108864 ? 1.25 : 2), 4194304) / 4096))
+            } else yF = 1 + (Math.max(FF - LF << 2, qL.length - 1) >> 12) << 12;
+            let EF = new wL(yF);
+            return fL = EF.dataView || (EF.dataView = new DataView(EF.buffer, 0, yF)), FF = Math.min(FF, qL.length), qL.copy ? qL.copy(EF, 0, LF, FF) : EF.set(qL.slice(LF, FF)), kL -= LF, LF = 0, tL = EF.length - 10, qL = EF
           },
-          ik = (kk, mk, hk) => {
-            let ck = Qk.nextId;
-            ck || (ck = 64), ck < Mk && this.shouldShareStructure && !this.shouldShareStructure(mk) ? (ck = Qk.nextOwnId, ck < nk || (ck = Mk), Qk.nextOwnId = ck + 1) : (ck >= nk && (ck = Mk), Qk.nextId = ck + 1);
-            let xk = mk.highByte = ck >= 96 && jk ? ck - 96 >> 5 : -1;
-            kk[wm] = ck, kk.__keys__ = mk, Qk[ck - 64] = mk, ck < Mk ? (mk.isShared = !0, Qk.sharedLength = ck - 63, Gk = !0, xk >= 0 ? (Lm[um++] = 96 + (31 & ck), Lm[um++] = xk) : Lm[um++] = ck) : (xk >= 0 ? (Lm[um++] = 213, Lm[um++] = 114, Lm[um++] = 96 + (31 & ck), Lm[um++] = xk) : (Lm[um++] = 212, Lm[um++] = 114, Lm[um++] = ck), hk && (Xk += Uk * hk), ek.length >= Zk && (ek.shift()[wm] = 0), ek.push(kk), pk(mk))
+          gF = (FF, LF, VF) => {
+            let UF = EF.nextId;
+            UF || (UF = 64), UF < AF && this.shouldShareStructure && !this.shouldShareStructure(LF) ? (UF = EF.nextOwnId, UF < CF || (UF = AF), EF.nextOwnId = UF + 1) : (UF >= CF && (UF = AF), EF.nextId = UF + 1);
+            let ZF = LF.highByte = UF >= 96 && rF ? UF - 96 >> 5 : -1;
+            FF[IL] = UF, FF.__keys__ = LF, EF[UF - 64] = LF, UF < AF ? (LF.isShared = !0, EF.sharedLength = UF - 63, yF = !0, ZF >= 0 ? (qL[kL++] = 96 + (31 & UF), qL[kL++] = ZF) : qL[kL++] = UF) : (ZF >= 0 ? (qL[kL++] = 213, qL[kL++] = 114, qL[kL++] = 96 + (31 & UF), qL[kL++] = ZF) : (qL[kL++] = 212, qL[kL++] = 114, qL[kL++] = UF), VF && (GF += eF * VF), JF.length >= NF && (JF.shift()[IL] = 0), JF.push(FF), QF(LF))
           },
-          Ik = (kk, Gk, Qk, hk) => {
-            let ck = Lm,
-              xk = um,
-              Hk = Tm,
-              Jk = mk;
-            Lm = im, um = 0, mk = 0, Lm || (im = Lm = new om(8192)), Tm = Lm.length - 10, ik(kk, Gk, hk), im = Lm;
-            let dk = um;
-            if (Lm = ck, um = xk, Tm = Hk, mk = Jk, dk > 1) {
-              let kk = um + dk - 1;
-              kk > Tm && Lk(kk);
-              let Gk = Qk + mk;
-              Lm.copyWithin(Gk + dk, Gk + 1, um), Lm.set(im.slice(0, dk), Gk), um = kk
-            } else Lm[Qk + mk] = im[0]
+          fF = (FF, yF, EF, VF) => {
+            let UF = qL,
+              ZF = kL,
+              pF = tL,
+              uF = LF;
+            qL = gL, kL = 0, LF = 0, qL || (gL = qL = new wL(8192)), tL = qL.length - 10, gF(FF, yF, VF), gL = qL;
+            let HF = kL;
+            if (qL = UF, kL = ZF, tL = pF, LF = uF, HF > 1) {
+              let FF = kL + HF - 1;
+              FF > tL && qF(FF);
+              let yF = EF + LF;
+              qL.copyWithin(yF + HF, yF + 1, kL), qL.set(gL.slice(0, HF), yF), kL = FF
+            } else qL[EF + LF] = gL[0]
           },
-          Tk = kk => {
-            let hk = Sm(kk, Lm, mk, um, Qk, Lk, ((kk, mk, Qk) => {
-              if (Qk) return Gk = !0;
-              um = mk;
-              let hk = Lm;
-              return pk(kk), gk(), hk !== Lm ? {
-                position: um,
-                targetView: Im,
-                target: Lm
-              } : um
+          tF = FF => {
+            let VF = XL(FF, qL, LF, kL, EF, qF, ((FF, LF, EF) => {
+              if (EF) return yF = !0;
+              kL = LF;
+              let VF = qL;
+              return QF(FF), bF(), VF !== qL ? {
+                position: kL,
+                targetView: fL,
+                target: qL
+              } : kL
             }), this);
-            if (0 === hk) return Pk(kk);
-            um = hk
+            if (0 === VF) return RF(FF);
+            kL = VF
           }
       }
-      useBuffer(kk) {
-        Lm = kk, Im = Lm.dataView || (Lm.dataView = new DataView(Lm.buffer, Lm.byteOffset, Lm.byteLength)), um = 0
+      useBuffer(FF) {
+        qL = FF, fL = qL.dataView || (qL.dataView = new DataView(qL.buffer, qL.byteOffset, qL.byteLength)), kL = 0
       }
-      set position(kk) {
-        um = kk
+      set position(FF) {
+        kL = FF
       }
       get position() {
-        return um
+        return kL
       }
-      set buffer(kk) {
-        Lm = kk
+      set buffer(FF) {
+        qL = FF
       }
       get buffer() {
-        return Lm
+        return qL
       }
       clearSharedData() {
         this.structures && (this.structures = []), this.typedStructs && (this.typedStructs = [])
       }
     }
 
-    function Ym(kk, mk, Gk, Qk) {
-      let hk = kk.byteLength;
-      if (hk + 1 < 256) {
+    function WL(FF, LF, yF, EF) {
+      let VF = FF.byteLength;
+      if (VF + 1 < 256) {
         var {
-          target: ck,
-          position: xk
-        } = Gk(4 + hk);
-        ck[xk++] = 199, ck[xk++] = hk + 1
-      } else if (hk + 1 < 65536) {
+          target: UF,
+          position: ZF
+        } = yF(4 + VF);
+        UF[ZF++] = 199, UF[ZF++] = VF + 1
+      } else if (VF + 1 < 65536) {
         var {
-          target: ck,
-          position: xk
-        } = Gk(5 + hk);
-        ck[xk++] = 200, ck[xk++] = hk + 1 >> 8, ck[xk++] = hk + 1 & 255
+          target: UF,
+          position: ZF
+        } = yF(5 + VF);
+        UF[ZF++] = 200, UF[ZF++] = VF + 1 >> 8, UF[ZF++] = VF + 1 & 255
       } else {
         var {
-          target: ck,
-          position: xk,
-          targetView: Hk
-        } = Gk(7 + hk);
-        ck[xk++] = 201, Hk.setUint32(xk, hk + 1), xk += 4
+          target: UF,
+          position: ZF,
+          targetView: pF
+        } = yF(7 + VF);
+        UF[ZF++] = 201, pF.setUint32(ZF, VF + 1), ZF += 4
       }
-      ck[xk++] = 116, ck[xk++] = mk, kk.buffer || (kk = new Uint8Array(kk)), ck.set(new Uint8Array(kk.buffer, kk.byteOffset, kk.byteLength), xk)
+      UF[ZF++] = 116, UF[ZF++] = LF, FF.buffer || (FF = new Uint8Array(FF)), UF.set(new Uint8Array(FF.buffer, FF.byteOffset, FF.byteLength), ZF)
     }
 
-    function Om(kk, mk) {
-      let Gk = kk.byteLength;
-      var Qk, hk;
-      if (Gk < 256) {
+    function KL(FF, LF) {
+      let yF = FF.byteLength;
+      var EF, VF;
+      if (yF < 256) {
         var {
-          target: Qk,
-          position: hk
-        } = mk(Gk + 2);
-        Qk[hk++] = 196, Qk[hk++] = Gk
-      } else if (Gk < 65536) {
+          target: EF,
+          position: VF
+        } = LF(yF + 2);
+        EF[VF++] = 196, EF[VF++] = yF
+      } else if (yF < 65536) {
         var {
-          target: Qk,
-          position: hk
-        } = mk(Gk + 3);
-        Qk[hk++] = 197, Qk[hk++] = Gk >> 8, Qk[hk++] = 255 & Gk
+          target: EF,
+          position: VF
+        } = LF(yF + 3);
+        EF[VF++] = 197, EF[VF++] = yF >> 8, EF[VF++] = 255 & yF
       } else {
         var {
-          target: Qk,
-          position: hk,
-          targetView: ck
-        } = mk(Gk + 5);
-        Qk[hk++] = 198, ck.setUint32(hk, Gk), hk += 4
+          target: EF,
+          position: VF,
+          targetView: UF
+        } = LF(yF + 5);
+        EF[VF++] = 198, UF.setUint32(VF, yF), VF += 4
       }
-      Qk.set(kk, hk)
+      EF.set(FF, VF)
     }
 
-    function Km(kk, mk, Gk, Qk) {
-      let hk = kk.length;
-      switch (hk) {
+    function cL(FF, LF, yF, EF) {
+      let VF = FF.length;
+      switch (VF) {
         case 1:
-          mk[Gk++] = 212;
+          LF[yF++] = 212;
           break;
         case 2:
-          mk[Gk++] = 213;
+          LF[yF++] = 213;
           break;
         case 4:
-          mk[Gk++] = 214;
+          LF[yF++] = 214;
           break;
         case 8:
-          mk[Gk++] = 215;
+          LF[yF++] = 215;
           break;
         case 16:
-          mk[Gk++] = 216;
+          LF[yF++] = 216;
           break;
         default:
-          hk < 256 ? (mk[Gk++] = 199, mk[Gk++] = hk) : hk < 65536 ? (mk[Gk++] = 200, mk[Gk++] = hk >> 8, mk[Gk++] = 255 & hk) : (mk[Gk++] = 201, mk[Gk++] = hk >> 24, mk[Gk++] = hk >> 16 & 255, mk[Gk++] = hk >> 8 & 255, mk[Gk++] = 255 & hk)
+          VF < 256 ? (LF[yF++] = 199, LF[yF++] = VF) : VF < 65536 ? (LF[yF++] = 200, LF[yF++] = VF >> 8, LF[yF++] = 255 & VF) : (LF[yF++] = 201, LF[yF++] = VF >> 24, LF[yF++] = VF >> 16 & 255, LF[yF++] = VF >> 8 & 255, LF[yF++] = 255 & VF)
       }
-      return mk[Gk++] = Qk, mk.set(kk, Gk), Gk += hk
+      return LF[yF++] = EF, LF.set(FF, yF), yF += VF
     }
 
-    function bm(kk, mk, Gk) {
-      if (Dm.length > 0) {
-        Im.setUint32(Dm.position + kk, um + Gk - Dm.position - kk), Dm.stringsPosition = um - kk;
-        let Qk = Dm;
-        Dm = null, mk(Qk[0]), mk(Qk[1])
+    function mL(FF, LF, yF) {
+      if (PL.length > 0) {
+        fL.setUint32(PL.position + FF, kL + yF - PL.position - FF), PL.stringsPosition = kL - FF;
+        let EF = PL;
+        PL = null, LF(EF[0]), LF(EF[1])
       }
     }
 
-    function tm(kk) {
-      if (kk.Class) {
-        if (!kk.pack && !kk.write) throw new Error("Extension has no pack or write function");
-        if (kk.pack && !kk.type) throw new Error("Extension has no type (numeric code to identify the extension)");
-        gm.unshift(kk.Class), Um.unshift(kk)
-      }! function(kk) {
-        kk.unpack ? lk[kk.type] = kk.unpack : lk[kk.type] = kk
-      }(kk)
+    function hL(FF) {
+      if (FF.Class) {
+        if (!FF.pack && !FF.write) throw new Error("Extension has no pack or write function");
+        if (FF.pack && !FF.type) throw new Error("Extension has no type (numeric code to identify the extension)");
+        eL.unshift(FF.Class), GL.unshift(FF)
+      }! function(FF) {
+        FF.unpack ? vF[FF.type] = FF.unpack : vF[FF.type] = FF
+      }(FF)
     }
 
-    function Bm(kk, mk) {
-      return kk.isCompatible = kk => {
-        let Gk = !kk || (mk.lastNamedStructuresLength || 0) === kk.length;
-        return Gk || mk._mergeStructures(kk), Gk
-      }, kk
+    function zL(FF, LF) {
+      return FF.isCompatible = FF => {
+        let yF = !FF || (LF.lastNamedStructuresLength || 0) === FF.length;
+        return yF || LF._mergeStructures(FF), yF
+      }, FF
     }
-    gm = [Date, Set, Error, RegExp, ArrayBuffer, Object.getPrototypeOf(Uint8Array.prototype).constructor, qk], Um = [{
-      pack(kk, mk, Gk) {
-        let Qk = kk.getTime() / 1e3;
-        if ((this.useTimestamp32 || 0 === kk.getMilliseconds()) && Qk >= 0 && Qk < 4294967296) {
+    eL = [Date, Set, Error, RegExp, ArrayBuffer, Object.getPrototypeOf(Uint8Array.prototype).constructor, MF], GL = [{
+      pack(FF, LF, yF) {
+        let EF = FF.getTime() / 1e3;
+        if ((this.useTimestamp32 || 0 === FF.getMilliseconds()) && EF >= 0 && EF < 4294967296) {
           let {
-            target: kk,
-            targetView: Gk,
-            position: hk
-          } = mk(6);
-          kk[hk++] = 214, kk[hk++] = 255, Gk.setUint32(hk, Qk)
-        } else if (Qk > 0 && Qk < 4294967296) {
+            target: FF,
+            targetView: yF,
+            position: VF
+          } = LF(6);
+          FF[VF++] = 214, FF[VF++] = 255, yF.setUint32(VF, EF)
+        } else if (EF > 0 && EF < 4294967296) {
           let {
-            target: Gk,
-            targetView: hk,
-            position: ck
-          } = mk(10);
-          Gk[ck++] = 215, Gk[ck++] = 255, hk.setUint32(ck, 4e6 * kk.getMilliseconds() + (Qk / 1e3 / 4294967296 | 0)), hk.setUint32(ck + 4, Qk)
-        } else if (isNaN(Qk)) {
-          if (this.onInvalidDate) return mk(0), Gk(this.onInvalidDate());
+            target: yF,
+            targetView: VF,
+            position: UF
+          } = LF(10);
+          yF[UF++] = 215, yF[UF++] = 255, VF.setUint32(UF, 4e6 * FF.getMilliseconds() + (EF / 1e3 / 4294967296 | 0)), VF.setUint32(UF + 4, EF)
+        } else if (isNaN(EF)) {
+          if (this.onInvalidDate) return LF(0), yF(this.onInvalidDate());
           let {
-            target: kk,
-            targetView: Qk,
-            position: hk
-          } = mk(3);
-          kk[hk++] = 212, kk[hk++] = 255, kk[hk++] = 255
+            target: FF,
+            targetView: EF,
+            position: VF
+          } = LF(3);
+          FF[VF++] = 212, FF[VF++] = 255, FF[VF++] = 255
         } else {
           let {
-            target: Gk,
-            targetView: hk,
-            position: ck
-          } = mk(15);
-          Gk[ck++] = 199, Gk[ck++] = 12, Gk[ck++] = 255, hk.setUint32(ck, 1e6 * kk.getMilliseconds()), hk.setBigInt64(ck + 4, BigInt(Math.floor(Qk)))
+            target: yF,
+            targetView: VF,
+            position: UF
+          } = LF(15);
+          yF[UF++] = 199, yF[UF++] = 12, yF[UF++] = 255, VF.setUint32(UF, 1e6 * FF.getMilliseconds()), VF.setBigInt64(UF + 4, BigInt(Math.floor(EF)))
         }
       }
     }, {
-      pack(kk, mk, Gk) {
-        if (this.setAsEmptyObject) return mk(0), Gk({});
-        let Qk = Array.from(kk),
+      pack(FF, LF, yF) {
+        if (this.setAsEmptyObject) return LF(0), yF({});
+        let EF = Array.from(FF),
           {
-            target: hk,
-            position: ck
-          } = mk(this.moreTypes ? 3 : 0);
-        this.moreTypes && (hk[ck++] = 212, hk[ck++] = 115, hk[ck++] = 0), Gk(Qk)
+            target: VF,
+            position: UF
+          } = LF(this.moreTypes ? 3 : 0);
+        this.moreTypes && (VF[UF++] = 212, VF[UF++] = 115, VF[UF++] = 0), yF(EF)
       }
     }, {
-      pack(kk, mk, Gk) {
+      pack(FF, LF, yF) {
         let {
-          target: Qk,
-          position: hk
-        } = mk(this.moreTypes ? 3 : 0);
-        this.moreTypes && (Qk[hk++] = 212, Qk[hk++] = 101, Qk[hk++] = 0), Gk([kk.name, kk.message, kk.cause])
+          target: EF,
+          position: VF
+        } = LF(this.moreTypes ? 3 : 0);
+        this.moreTypes && (EF[VF++] = 212, EF[VF++] = 101, EF[VF++] = 0), yF([FF.name, FF.message, FF.cause])
       }
     }, {
-      pack(kk, mk, Gk) {
+      pack(FF, LF, yF) {
         let {
-          target: Qk,
-          position: hk
-        } = mk(this.moreTypes ? 3 : 0);
-        this.moreTypes && (Qk[hk++] = 212, Qk[hk++] = 120, Qk[hk++] = 0), Gk([kk.source, kk.flags])
+          target: EF,
+          position: VF
+        } = LF(this.moreTypes ? 3 : 0);
+        this.moreTypes && (EF[VF++] = 212, EF[VF++] = 120, EF[VF++] = 0), yF([FF.source, FF.flags])
       }
     }, {
-      pack(kk, mk) {
-        this.moreTypes ? Ym(kk, 16, mk) : Om(Cm ? Buffer.from(kk) : new Uint8Array(kk), mk)
+      pack(FF, LF) {
+        this.moreTypes ? WL(FF, 16, LF) : KL(ML ? Buffer.from(FF) : new Uint8Array(FF), LF)
       }
     }, {
-      pack(kk, mk) {
-        let Gk = kk.constructor;
-        Gk !== Rm && this.moreTypes ? Ym(kk, Qm.indexOf(Gk.name), mk) : Om(kk, mk)
+      pack(FF, LF) {
+        let yF = FF.constructor;
+        yF !== aL && this.moreTypes ? WL(FF, yL.indexOf(yF.name), LF) : KL(FF, LF)
       }
     }, {
-      pack(kk, mk) {
+      pack(FF, LF) {
         let {
-          target: Gk,
-          position: Qk
-        } = mk(1);
-        Gk[Qk] = 193
+          target: yF,
+          position: EF
+        } = LF(1);
+        yF[EF] = 193
       }
     }];
-    let Nm = new Em({
+    let BL = new DL({
       useRecords: !1
     });
-    const Wm = Nm.pack,
-      Vm = Nm.pack,
-      zm = Em,
+    const oL = BL.pack,
+      sL = BL.pack,
+      SL = DL,
       {
-        NEVER: Am,
-        ALWAYS: ym,
-        DECIMAL_ROUND: Fm,
-        DECIMAL_FIT: fm
-      } = em,
-      rm = 512,
-      sm = 1024,
-      kG = 2048;
-    const mG = function(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!kk || "object" !== typeof kk) throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a promise");
-        const Gk = new Tk(mk);
-        let Qk;
-        const hk = kk => {
-          let mk;
-          Qk && (kk = Buffer.concat([Qk, kk]), Qk = void 0);
+        NEVER: lL,
+        ALWAYS: OL,
+        DECIMAL_ROUND: jL,
+        DECIMAL_FIT: YL
+      } = CL,
+      xL = 512,
+      TL = 1024,
+      iL = 2048;
+    const dL = function(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!FF || "object" !== typeof FF) throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a promise");
+        const yF = new tF(LF);
+        let EF;
+        const VF = FF => {
+          let LF;
+          EF && (FF = Buffer.concat([EF, FF]), EF = void 0);
           try {
-            mk = Gk.unpackMultiple(kk)
-          } catch (hk) {
-            if (!hk.incomplete) throw hk;
-            Qk = kk.slice(hk.lastPosition), mk = hk.values
+            LF = yF.unpackMultiple(FF)
+          } catch (VF) {
+            if (!VF.incomplete) throw VF;
+            EF = FF.slice(VF.lastPosition), LF = VF.values
           }
-          return mk
+          return LF
         };
-        return "function" === typeof kk[Symbol.iterator] ? function*() {
-          for (const mk of kk) yield* hk(mk)
-        }() : "function" === typeof kk[Symbol.asyncIterator] ? async function*() {
-          for await (const mk of kk) yield* hk(mk)
+        return "function" === typeof FF[Symbol.iterator] ? function*() {
+          for (const LF of FF) yield* VF(LF)
+        }() : "function" === typeof FF[Symbol.asyncIterator] ? async function*() {
+          for await (const LF of FF) yield* VF(LF)
         }(): void 0
       },
-      GG = function(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (kk && "object" === typeof kk) {
-          if ("function" === typeof kk[Symbol.iterator]) return function*(kk, mk) {
-            const Gk = new Em(mk);
-            for (const Qk of kk) yield Gk.pack(Qk)
-          }(kk, mk);
-          if ("function" === typeof kk.then || "function" === typeof kk[Symbol.asyncIterator]) return async function*(kk, mk) {
-            const Gk = new Em(mk);
-            for await (const Qk of kk) yield Gk.pack(Qk)
-          }(kk, mk);
+      Fy = function(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (FF && "object" === typeof FF) {
+          if ("function" === typeof FF[Symbol.iterator]) return function*(FF, LF) {
+            const yF = new DL(LF);
+            for (const EF of FF) yield yF.pack(EF)
+          }(FF, LF);
+          if ("function" === typeof FF.then || "function" === typeof FF[Symbol.asyncIterator]) return async function*(FF, LF) {
+            const yF = new DL(LF);
+            for await (const EF of FF) yield yF.pack(EF)
+          }(FF, LF);
           throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a Promise")
         }
         throw new Error("first argument must be an Iterable, Async Iterable, or a Promise for an Async Iterable")
       },
-      QG = !1,
-      hG = !0
+      Ly = !1,
+      yy = !0
   },
-  13370: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      $changes: () => Xk,
-      $childType: () => Uk,
-      $decoder: () => Zk,
-      $deleteByIndex: () => nk,
-      $encoder: () => dk,
-      $filter: () => jk,
-      $getByIndex: () => Mk,
-      $numFields: () => Ik,
-      $refId: () => Hk,
-      $track: () => Jk,
-      $values: () => Ck,
-      ArraySchema: () => hQ,
-      Callbacks: () => hh,
-      ChangeTree: () => uG,
-      CollectionSchema: () => HQ,
-      Decoder: () => FQ,
-      Encoder: () => VQ,
-      FieldBuilder: () => ZQ,
-      MapSchema: () => xQ,
-      Metadata: () => Fm,
-      OPERATION: () => hk,
-      Reflection: () => kh,
-      ReflectionField: () => rQ,
-      ReflectionType: () => sQ,
-      Root: () => DQ,
-      Schema: () => SQ,
-      SetSchema: () => JQ,
-      StateCallbackStrategy: () => Qh,
-      StateView: () => OQ,
-      StreamSchema: () => dQ,
-      TypeContext: () => Bm,
-      createPool: () => xh,
-      decode: () => qm,
-      decodeKeyValueOperation: () => rG,
-      decodeSchemaOperation: () => fG,
-      defineCustomTypes: () => Pm,
-      defineTypes: () => IQ,
-      deprecated: () => LQ,
-      dumpChanges: () => vQ,
-      encode: () => Gm,
-      encodeArray: () => bG,
-      encodeIndexedEntry: () => OG,
-      encodeKeyValueOperation: () => KG,
-      encodeMapEntry: () => YG,
-      encodeSchemaOperation: () => EG,
-      LM: () => gQ,
-      fullStateOnly: () => CQ,
-      getDecoderStateCallbacks: () => mh,
-      getEncodeDescriptor: () => GG,
-      getRawChangesCallback: () => Gh,
-      isBuilder: () => jQ,
-      patchOnly: () => qQ,
-      registerType: () => Rm,
-      schema: () => TQ,
-      t: () => XQ,
-      type: () => oQ,
-      unreliable: () => pQ,
-      view: () => lQ
+  13356: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      $changes: () => GF,
+      $childType: () => eF,
+      $decoder: () => NF,
+      $deleteByIndex: () => CF,
+      $encoder: () => HF,
+      $filter: () => rF,
+      $getByIndex: () => AF,
+      $numFields: () => fF,
+      $refId: () => pF,
+      $track: () => uF,
+      $values: () => wF,
+      ArraySchema: () => yE,
+      Callbacks: () => yV,
+      ChangeTree: () => ky,
+      CollectionSchema: () => UE,
+      Decoder: () => jE,
+      Encoder: () => sE,
+      FieldBuilder: () => uE,
+      MapSchema: () => VE,
+      Metadata: () => jL,
+      OPERATION: () => VF,
+      Reflection: () => iE,
+      ReflectionField: () => xE,
+      ReflectionType: () => TE,
+      Root: () => PE,
+      Schema: () => XE,
+      SetSchema: () => ZE,
+      StateCallbackStrategy: () => LV,
+      StateView: () => KE,
+      StreamSchema: () => pE,
+      TypeContext: () => zL,
+      createPool: () => VV,
+      decode: () => QL,
+      decodeKeyValueOperation: () => xy,
+      decodeSchemaOperation: () => Yy,
+      defineCustomTypes: () => RL,
+      defineTypes: () => gE,
+      deprecated: () => RE,
+      dumpChanges: () => tE,
+      encode: () => LL,
+      encodeArray: () => my,
+      encodeIndexedEntry: () => Ky,
+      encodeKeyValueOperation: () => cy,
+      encodeMapEntry: () => Wy,
+      encodeSchemaOperation: () => Dy,
+      JA: () => GE,
+      fullStateOnly: () => QE,
+      getDecoderStateCallbacks: () => dE,
+      getEncodeDescriptor: () => Fy,
+      getRawChangesCallback: () => FV,
+      isBuilder: () => HE,
+      patchOnly: () => vE,
+      registerType: () => aL,
+      schema: () => fE,
+      t: () => CE,
+      type: () => ME,
+      unreliable: () => bE,
+      view: () => eE
     });
-    const Qk = 255;
-    var hk;
+    const EF = 255;
+    var VF;
 
-    function ck(kk) {
-      Object.defineProperty(kk, Symbol.metadata, {
+    function UF(FF) {
+      Object.defineProperty(FF, Symbol.metadata, {
         value: void 0,
         writable: !0,
         configurable: !0,
         enumerable: !1
       })
-    }! function(kk) {
-      kk[kk.ADD = 128] = "ADD", kk[kk.REPLACE = 0] = "REPLACE", kk[kk.DELETE = 64] = "DELETE", kk[kk.DELETE_AND_MOVE = 96] = "DELETE_AND_MOVE", kk[kk.MOVE_AND_ADD = 160] = "MOVE_AND_ADD", kk[kk.DELETE_AND_ADD = 192] = "DELETE_AND_ADD", kk[kk.CLEAR = 10] = "CLEAR", kk[kk.REVERSE = 15] = "REVERSE", kk[kk.MOVE = 32] = "MOVE", kk[kk.DELETE_BY_REFID = 33] = "DELETE_BY_REFID", kk[kk.ADD_BY_REFID = 129] = "ADD_BY_REFID"
-    }(hk || (hk = {})), Symbol.metadata ??= Symbol.for("Symbol.metadata");
-    const xk = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof global ? global : "undefined" !== typeof self ? self : "undefined" !== typeof window ? window : {};
+    }! function(FF) {
+      FF[FF.ADD = 128] = "ADD", FF[FF.REPLACE = 0] = "REPLACE", FF[FF.DELETE = 64] = "DELETE", FF[FF.DELETE_AND_MOVE = 96] = "DELETE_AND_MOVE", FF[FF.MOVE_AND_ADD = 160] = "MOVE_AND_ADD", FF[FF.DELETE_AND_ADD = 192] = "DELETE_AND_ADD", FF[FF.CLEAR = 10] = "CLEAR", FF[FF.REVERSE = 15] = "REVERSE", FF[FF.MOVE = 32] = "MOVE", FF[FF.DELETE_BY_REFID = 33] = "DELETE_BY_REFID", FF[FF.ADD_BY_REFID = 129] = "ADD_BY_REFID"
+    }(VF || (VF = {})), Symbol.metadata ??= Symbol.for("Symbol.metadata");
+    const ZF = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof global ? global : "undefined" !== typeof self ? self : "undefined" !== typeof window ? window : {};
     if ("function" === typeof Symbol && "function" !== typeof Symbol.for) {
-      const kk = "colyseus.symbolRegistry",
-        mk = xk[kk] || (xk[kk] = Object.create(null));
-      Symbol.for = function(kk) {
-        return mk[kk] || (mk[kk] = Symbol(kk))
-      }, Symbol.keyFor = function(kk) {
-        for (const Gk in mk)
-          if (mk[Gk] === kk) return Gk
+      const FF = "colyseus.symbolRegistry",
+        LF = ZF[FF] || (ZF[FF] = Object.create(null));
+      Symbol.for = function(FF) {
+        return LF[FF] || (LF[FF] = Symbol(FF))
+      }, Symbol.keyFor = function(FF) {
+        for (const yF in LF)
+          if (LF[yF] === FF) return yF
       }
     }
-    const Hk = Symbol.for("$refId"),
-      Jk = "~track",
-      dk = "~encoder",
-      Zk = "~decoder",
-      jk = "~filter",
-      Mk = "~getByIndex",
-      nk = "~deleteByIndex",
-      ek = "~resyncPrune",
-      Xk = Symbol.for("$changes"),
-      Uk = Symbol.for("$childType"),
-      gk = Symbol.for("$proxyTarget"),
-      lk = "~onEncodeEnd",
-      pk = "~reset",
-      qk = "~onDecodeEnd",
-      Ck = Symbol.for("$values"),
-      Rk = "~builder",
-      Pk = "~descriptors",
-      Lk = "~__encodeDescriptor",
-      ik = "~encoders",
-      Ik = "~__numFields",
-      Tk = "~__refTypeFieldIndexes",
-      vk = "~__viewFieldIndexes",
-      Sk = "$__fieldIndexesByViewTag",
-      uk = "~__unreliableFieldIndexes",
-      Dk = "~__patchOnlyFieldIndexes",
-      ak = "~__fullSyncSkipIndexes",
-      wk = "~__fullStateOnlyFieldIndexes",
-      Ek = "~__streamFieldIndexes",
-      Yk = "~__streamPriorities";
-    let Ok;
+    const pF = Symbol.for("$refId"),
+      uF = "~track",
+      HF = "~encoder",
+      NF = "~decoder",
+      rF = "~filter",
+      AF = "~getByIndex",
+      CF = "~deleteByIndex",
+      JF = "~resyncPrune",
+      GF = Symbol.for("$changes"),
+      eF = Symbol.for("$childType"),
+      bF = Symbol.for("$proxyTarget"),
+      vF = "~onEncodeEnd",
+      QF = "~reset",
+      MF = "~onDecodeEnd",
+      wF = Symbol.for("$values"),
+      aF = "~builder",
+      RF = "~descriptors",
+      qF = "~__encodeDescriptor",
+      gF = "~encoders",
+      fF = "~__numFields",
+      tF = "~__refTypeFieldIndexes",
+      XF = "~__viewFieldIndexes",
+      kF = "$__fieldIndexesByViewTag",
+      PF = "~__unreliableFieldIndexes",
+      nF = "~__patchOnlyFieldIndexes",
+      IF = "~__fullSyncSkipIndexes",
+      DF = "~__fullStateOnlyFieldIndexes",
+      WF = "~__streamFieldIndexes",
+      KF = "~__streamPriorities";
+    let cF;
     try {
-      Ok = new TextEncoder
-    } catch (Hh) {}
-    const Kk = new ArrayBuffer(8),
-      bk = new Int32Array(Kk),
-      tk = new Float32Array(Kk),
-      Bk = new Float64Array(Kk),
-      Nk = new BigInt64Array(Kk),
-      Wk = "undefined" !== typeof Buffer && Buffer.byteLength ? Buffer.byteLength : function(kk, mk) {
-        for (var Gk = 0, Qk = 0, hk = 0, ck = kk.length; hk < ck; hk++)(Gk = kk.charCodeAt(hk)) < 128 ? Qk += 1 : Gk < 2048 ? Qk += 2 : Gk < 55296 || Gk >= 57344 ? Qk += 3 : (hk++, Qk += 4);
-        return Qk
+      cF = new TextEncoder
+    } catch (UV) {}
+    const mF = new ArrayBuffer(8),
+      hF = new Int32Array(mF),
+      zF = new Float32Array(mF),
+      BF = new Float64Array(mF),
+      oF = new BigInt64Array(mF),
+      sF = "undefined" !== typeof Buffer && Buffer.byteLength ? Buffer.byteLength : function(FF, LF) {
+        for (var yF = 0, EF = 0, VF = 0, UF = FF.length; VF < UF; VF++)(yF = FF.charCodeAt(VF)) < 128 ? EF += 1 : yF < 2048 ? EF += 2 : yF < 55296 || yF >= 57344 ? EF += 3 : (VF++, EF += 4);
+        return EF
       };
 
-    function Vk(kk, mk, Gk) {
-      for (var Qk = 0, hk = 0, ck = mk.length; hk < ck; hk++)(Qk = mk.charCodeAt(hk)) < 128 ? kk[Gk.offset++] = Qk : Qk < 2048 ? (kk[Gk.offset] = 192 | Qk >> 6, kk[Gk.offset + 1] = 128 | 63 & Qk, Gk.offset += 2) : Qk < 55296 || Qk >= 57344 ? (kk[Gk.offset] = 224 | Qk >> 12, kk[Gk.offset + 1] = 128 | Qk >> 6 & 63, kk[Gk.offset + 2] = 128 | 63 & Qk, Gk.offset += 3) : (hk++, Qk = 65536 + ((1023 & Qk) << 10 | 1023 & mk.charCodeAt(hk)), kk[Gk.offset] = 240 | Qk >> 18, kk[Gk.offset + 1] = 128 | Qk >> 12 & 63, kk[Gk.offset + 2] = 128 | Qk >> 6 & 63, kk[Gk.offset + 3] = 128 | 63 & Qk, Gk.offset += 4)
+    function SF(FF, LF, yF) {
+      for (var EF = 0, VF = 0, UF = LF.length; VF < UF; VF++)(EF = LF.charCodeAt(VF)) < 128 ? FF[yF.offset++] = EF : EF < 2048 ? (FF[yF.offset] = 192 | EF >> 6, FF[yF.offset + 1] = 128 | 63 & EF, yF.offset += 2) : EF < 55296 || EF >= 57344 ? (FF[yF.offset] = 224 | EF >> 12, FF[yF.offset + 1] = 128 | EF >> 6 & 63, FF[yF.offset + 2] = 128 | 63 & EF, yF.offset += 3) : (VF++, EF = 65536 + ((1023 & EF) << 10 | 1023 & LF.charCodeAt(VF)), FF[yF.offset] = 240 | EF >> 18, FF[yF.offset + 1] = 128 | EF >> 12 & 63, FF[yF.offset + 2] = 128 | EF >> 6 & 63, FF[yF.offset + 3] = 128 | 63 & EF, yF.offset += 4)
     }
 
-    function zk(kk, mk, Gk) {
-      kk[Gk.offset++] = 255 & mk
+    function lF(FF, LF, yF) {
+      FF[yF.offset++] = 255 & LF
     }
 
-    function Ak(kk, mk, Gk) {
-      kk[Gk.offset++] = 255 & mk, kk[Gk.offset++] = mk >> 8 & 255
+    function OF(FF, LF, yF) {
+      FF[yF.offset++] = 255 & LF, FF[yF.offset++] = LF >> 8 & 255
     }
 
-    function yk(kk, mk, Gk) {
-      kk[Gk.offset++] = 255 & mk, kk[Gk.offset++] = mk >> 8 & 255
+    function jF(FF, LF, yF) {
+      FF[yF.offset++] = 255 & LF, FF[yF.offset++] = LF >> 8 & 255
     }
 
-    function Fk(kk, mk, Gk) {
-      kk[Gk.offset++] = 255 & mk, kk[Gk.offset++] = mk >> 8 & 255, kk[Gk.offset++] = mk >> 16 & 255, kk[Gk.offset++] = mk >> 24 & 255
+    function YF(FF, LF, yF) {
+      FF[yF.offset++] = 255 & LF, FF[yF.offset++] = LF >> 8 & 255, FF[yF.offset++] = LF >> 16 & 255, FF[yF.offset++] = LF >> 24 & 255
     }
 
-    function fk(kk, mk, Gk) {
-      const Qk = mk >> 24,
-        hk = mk >> 16,
-        ck = mk >> 8,
-        xk = mk;
-      kk[Gk.offset++] = 255 & xk, kk[Gk.offset++] = 255 & ck, kk[Gk.offset++] = 255 & hk, kk[Gk.offset++] = 255 & Qk
+    function xF(FF, LF, yF) {
+      const EF = LF >> 24,
+        VF = LF >> 16,
+        UF = LF >> 8,
+        ZF = LF;
+      FF[yF.offset++] = 255 & ZF, FF[yF.offset++] = 255 & UF, FF[yF.offset++] = 255 & VF, FF[yF.offset++] = 255 & EF
     }
 
-    function rk(kk, mk, Gk) {
-      const Qk = Math.floor(mk / Math.pow(2, 32));
-      fk(kk, mk >>> 0, Gk), fk(kk, Qk, Gk)
+    function TF(FF, LF, yF) {
+      const EF = Math.floor(LF / Math.pow(2, 32));
+      xF(FF, LF >>> 0, yF), xF(FF, EF, yF)
     }
 
-    function sk(kk, mk, Gk) {
-      const Qk = mk / Math.pow(2, 32) | 0;
-      fk(kk, mk >>> 0, Gk), fk(kk, Qk, Gk)
+    function iF(FF, LF, yF) {
+      const EF = LF / Math.pow(2, 32) | 0;
+      xF(FF, LF >>> 0, yF), xF(FF, EF, yF)
     }
 
-    function km(kk, mk, Gk) {
-      tk[0] = mk, Fk(kk, bk[0], Gk)
+    function dF(FF, LF, yF) {
+      zF[0] = LF, YF(FF, hF[0], yF)
     }
 
-    function mm(kk, mk, Gk) {
-      Bk[0] = mk, Fk(kk, bk[0], Gk), Fk(kk, bk[1], Gk)
+    function FL(FF, LF, yF) {
+      BF[0] = LF, YF(FF, hF[0], yF), YF(FF, hF[1], yF)
     }
-    const Gm = {
-        int8: zk,
-        uint8: function(kk, mk, Gk) {
-          kk[Gk.offset++] = 255 & mk
+    const LL = {
+        int8: lF,
+        uint8: function(FF, LF, yF) {
+          FF[yF.offset++] = 255 & LF
         },
-        int16: Ak,
-        uint16: yk,
-        int32: Fk,
-        uint32: fk,
-        int64: rk,
-        uint64: sk,
-        bigint64: function(kk, mk, Gk) {
-          Nk[0] = BigInt.asIntN(64, mk), Fk(kk, bk[0], Gk), Fk(kk, bk[1], Gk)
+        int16: OF,
+        uint16: jF,
+        int32: YF,
+        uint32: xF,
+        int64: TF,
+        uint64: iF,
+        bigint64: function(FF, LF, yF) {
+          oF[0] = BigInt.asIntN(64, LF), YF(FF, hF[0], yF), YF(FF, hF[1], yF)
         },
-        biguint64: function(kk, mk, Gk) {
-          Nk[0] = BigInt.asIntN(64, mk), Fk(kk, bk[0], Gk), Fk(kk, bk[1], Gk)
+        biguint64: function(FF, LF, yF) {
+          oF[0] = BigInt.asIntN(64, LF), YF(FF, hF[0], yF), YF(FF, hF[1], yF)
         },
-        float32: km,
-        float64: mm,
-        boolean: function(kk, mk, Gk) {
-          kk[Gk.offset++] = mk ? 1 : 0
+        float32: dF,
+        float64: FL,
+        boolean: function(FF, LF, yF) {
+          FF[yF.offset++] = LF ? 1 : 0
         },
-        string: function(kk, mk, Gk) {
-          mk || (mk = "");
-          let Qk = Wk(mk, "utf8"),
-            hk = 0;
-          if (Qk < 32) kk[Gk.offset++] = 160 | Qk, hk = 1;
-          else if (Qk < 256) kk[Gk.offset++] = 217, kk[Gk.offset++] = Qk, hk = 2;
-          else if (Qk < 65536) kk[Gk.offset++] = 218, yk(kk, Qk, Gk), hk = 3;
+        string: function(FF, LF, yF) {
+          LF || (LF = "");
+          let EF = sF(LF, "utf8"),
+            VF = 0;
+          if (EF < 32) FF[yF.offset++] = 160 | EF, VF = 1;
+          else if (EF < 256) FF[yF.offset++] = 217, FF[yF.offset++] = EF, VF = 2;
+          else if (EF < 65536) FF[yF.offset++] = 218, jF(FF, EF, yF), VF = 3;
           else {
-            if (!(Qk < 4294967296)) throw new Error("String too long");
-            kk[Gk.offset++] = 219, fk(kk, Qk, Gk), hk = 5
+            if (!(EF < 4294967296)) throw new Error("String too long");
+            FF[yF.offset++] = 219, xF(FF, EF, yF), VF = 5
           }
-          return Vk(kk, mk, Gk), hk + Qk
+          return SF(FF, LF, yF), VF + EF
         },
-        number: function kk(mk, Gk, Qk) {
-          return isNaN(Gk) ? kk(mk, 0, Qk) : isFinite(Gk) ? Gk !== (0 | Gk) ? Math.abs(Gk) <= 34028235e31 && (tk[0] = Gk, Math.abs(Math.abs(tk[0]) - Math.abs(Gk)) < 1e-4) ? (mk[Qk.offset++] = 202, km(mk, Gk, Qk), 5) : (mk[Qk.offset++] = 203, mm(mk, Gk, Qk), 9) : Gk >= 0 ? Gk < 128 ? (mk[Qk.offset++] = 255 & Gk, 1) : Gk < 256 ? (mk[Qk.offset++] = 204, mk[Qk.offset++] = 255 & Gk, 2) : Gk < 65536 ? (mk[Qk.offset++] = 205, yk(mk, Gk, Qk), 3) : Gk < 4294967296 ? (mk[Qk.offset++] = 206, fk(mk, Gk, Qk), 5) : (mk[Qk.offset++] = 207, sk(mk, Gk, Qk), 9) : Gk >= -32 ? (mk[Qk.offset++] = 224 | Gk + 32, 1) : Gk >= -128 ? (mk[Qk.offset++] = 208, zk(mk, Gk, Qk), 2) : Gk >= -32768 ? (mk[Qk.offset++] = 209, Ak(mk, Gk, Qk), 3) : Gk >= -2147483648 ? (mk[Qk.offset++] = 210, Fk(mk, Gk, Qk), 5) : (mk[Qk.offset++] = 211, rk(mk, Gk, Qk), 9) : kk(mk, Gk > 0 ? Number.MAX_SAFE_INTEGER : -Number.MAX_SAFE_INTEGER, Qk)
+        number: function FF(LF, yF, EF) {
+          return isNaN(yF) ? FF(LF, 0, EF) : isFinite(yF) ? yF !== (0 | yF) ? Math.abs(yF) <= 34028235e31 && (zF[0] = yF, Math.abs(Math.abs(zF[0]) - Math.abs(yF)) < 1e-4) ? (LF[EF.offset++] = 202, dF(LF, yF, EF), 5) : (LF[EF.offset++] = 203, FL(LF, yF, EF), 9) : yF >= 0 ? yF < 128 ? (LF[EF.offset++] = 255 & yF, 1) : yF < 256 ? (LF[EF.offset++] = 204, LF[EF.offset++] = 255 & yF, 2) : yF < 65536 ? (LF[EF.offset++] = 205, jF(LF, yF, EF), 3) : yF < 4294967296 ? (LF[EF.offset++] = 206, xF(LF, yF, EF), 5) : (LF[EF.offset++] = 207, iF(LF, yF, EF), 9) : yF >= -32 ? (LF[EF.offset++] = 224 | yF + 32, 1) : yF >= -128 ? (LF[EF.offset++] = 208, lF(LF, yF, EF), 2) : yF >= -32768 ? (LF[EF.offset++] = 209, OF(LF, yF, EF), 3) : yF >= -2147483648 ? (LF[EF.offset++] = 210, YF(LF, yF, EF), 5) : (LF[EF.offset++] = 211, TF(LF, yF, EF), 9) : FF(LF, yF > 0 ? Number.MAX_SAFE_INTEGER : -Number.MAX_SAFE_INTEGER, EF)
         },
-        utf8Write: Vk,
-        utf8Length: Wk
+        utf8Write: SF,
+        utf8Length: sF
       },
-      Qm = new ArrayBuffer(8),
-      hm = new Int32Array(Qm),
-      cm = new Float32Array(Qm),
-      xm = new Float64Array(Qm),
-      Hm = new BigUint64Array(Qm),
-      Jm = new BigInt64Array(Qm);
+      yL = new ArrayBuffer(8),
+      EL = new Int32Array(yL),
+      VL = new Float32Array(yL),
+      UL = new Float64Array(yL),
+      ZL = new BigUint64Array(yL),
+      pL = new BigInt64Array(yL);
 
-    function dm(kk, mk, Gk) {
-      Gk > kk.length - mk.offset && (Gk = kk.length - mk.offset);
-      for (var Qk = "", hk = 0, ck = mk.offset, xk = mk.offset + Gk; ck < xk; ck++) {
-        var Hk = kk[ck];
-        if (0 !== (128 & Hk))
-          if (192 !== (224 & Hk))
-            if (224 !== (240 & Hk)) {
-              if (240 !== (248 & Hk)) {
-                console.error("decode.utf8Read(): Invalid byte " + Hk + " at offset " + ck + ". Skip to end of string: " + (mk.offset + Gk));
+    function uL(FF, LF, yF) {
+      yF > FF.length - LF.offset && (yF = FF.length - LF.offset);
+      for (var EF = "", VF = 0, UF = LF.offset, ZF = LF.offset + yF; UF < ZF; UF++) {
+        var pF = FF[UF];
+        if (0 !== (128 & pF))
+          if (192 !== (224 & pF))
+            if (224 !== (240 & pF)) {
+              if (240 !== (248 & pF)) {
+                console.error("decode.utf8Read(): Invalid byte " + pF + " at offset " + UF + ". Skip to end of string: " + (LF.offset + yF));
                 break
-              }(hk = (7 & Hk) << 18 | (63 & kk[++ck]) << 12 | (63 & kk[++ck]) << 6 | 63 & kk[++ck]) >= 65536 ? (hk -= 65536, Qk += String.fromCharCode(55296 + (hk >>> 10), 56320 + (1023 & hk))) : Qk += String.fromCharCode(hk)
-            } else Qk += String.fromCharCode((15 & Hk) << 12 | (63 & kk[++ck]) << 6 | 63 & kk[++ck]);
-        else Qk += String.fromCharCode((31 & Hk) << 6 | 63 & kk[++ck]);
-        else Qk += String.fromCharCode(Hk)
+              }(VF = (7 & pF) << 18 | (63 & FF[++UF]) << 12 | (63 & FF[++UF]) << 6 | 63 & FF[++UF]) >= 65536 ? (VF -= 65536, EF += String.fromCharCode(55296 + (VF >>> 10), 56320 + (1023 & VF))) : EF += String.fromCharCode(VF)
+            } else EF += String.fromCharCode((15 & pF) << 12 | (63 & FF[++UF]) << 6 | 63 & FF[++UF]);
+        else EF += String.fromCharCode((31 & pF) << 6 | 63 & FF[++UF]);
+        else EF += String.fromCharCode(pF)
       }
-      return mk.offset += Gk, Qk
+      return LF.offset += yF, EF
     }
 
-    function Zm(kk, mk) {
-      return jm(kk, mk) << 24 >> 24
+    function HL(FF, LF) {
+      return NL(FF, LF) << 24 >> 24
     }
 
-    function jm(kk, mk) {
-      return kk[mk.offset++]
+    function NL(FF, LF) {
+      return FF[LF.offset++]
     }
 
-    function Mm(kk, mk) {
-      return nm(kk, mk) << 16 >> 16
+    function rL(FF, LF) {
+      return AL(FF, LF) << 16 >> 16
     }
 
-    function nm(kk, mk) {
-      return kk[mk.offset++] | kk[mk.offset++] << 8
+    function AL(FF, LF) {
+      return FF[LF.offset++] | FF[LF.offset++] << 8
     }
 
-    function em(kk, mk) {
-      return kk[mk.offset++] | kk[mk.offset++] << 8 | kk[mk.offset++] << 16 | kk[mk.offset++] << 24
+    function CL(FF, LF) {
+      return FF[LF.offset++] | FF[LF.offset++] << 8 | FF[LF.offset++] << 16 | FF[LF.offset++] << 24
     }
 
-    function Xm(kk, mk) {
-      return em(kk, mk) >>> 0
+    function JL(FF, LF) {
+      return CL(FF, LF) >>> 0
     }
 
-    function Um(kk, mk) {
-      return hm[0] = em(kk, mk), cm[0]
+    function GL(FF, LF) {
+      return EL[0] = CL(FF, LF), VL[0]
     }
 
-    function gm(kk, mk) {
-      return hm[0] = em(kk, mk), hm[1] = em(kk, mk), xm[0]
+    function eL(FF, LF) {
+      return EL[0] = CL(FF, LF), EL[1] = CL(FF, LF), UL[0]
     }
 
-    function lm(kk, mk) {
-      const Gk = Xm(kk, mk);
-      return em(kk, mk) * Math.pow(2, 32) + Gk
+    function bL(FF, LF) {
+      const yF = JL(FF, LF);
+      return CL(FF, LF) * Math.pow(2, 32) + yF
     }
 
-    function pm(kk, mk) {
-      const Gk = Xm(kk, mk);
-      return Xm(kk, mk) * Math.pow(2, 32) + Gk
+    function vL(FF, LF) {
+      const yF = JL(FF, LF);
+      return JL(FF, LF) * Math.pow(2, 32) + yF
     }
-    const qm = {
-        utf8Read: dm,
-        int8: Zm,
-        uint8: jm,
-        int16: Mm,
-        uint16: nm,
-        int32: em,
-        uint32: Xm,
-        float32: Um,
-        float64: gm,
-        int64: lm,
-        uint64: pm,
-        bigint64: function(kk, mk) {
-          return hm[0] = em(kk, mk), hm[1] = em(kk, mk), Jm[0]
+    const QL = {
+        utf8Read: uL,
+        int8: HL,
+        uint8: NL,
+        int16: rL,
+        uint16: AL,
+        int32: CL,
+        uint32: JL,
+        float32: GL,
+        float64: eL,
+        int64: bL,
+        uint64: vL,
+        bigint64: function(FF, LF) {
+          return EL[0] = CL(FF, LF), EL[1] = CL(FF, LF), pL[0]
         },
-        biguint64: function(kk, mk) {
-          return hm[0] = em(kk, mk), hm[1] = em(kk, mk), Hm[0]
+        biguint64: function(FF, LF) {
+          return EL[0] = CL(FF, LF), EL[1] = CL(FF, LF), ZL[0]
         },
-        boolean: function(kk, mk) {
-          return jm(kk, mk) > 0
+        boolean: function(FF, LF) {
+          return NL(FF, LF) > 0
         },
-        string: function(kk, mk) {
-          const Gk = kk[mk.offset++];
-          let Qk;
-          return Gk < 192 ? Qk = 31 & Gk : 217 === Gk ? Qk = jm(kk, mk) : 218 === Gk ? Qk = nm(kk, mk) : 219 === Gk && (Qk = Xm(kk, mk)), dm(kk, mk, Qk)
+        string: function(FF, LF) {
+          const yF = FF[LF.offset++];
+          let EF;
+          return yF < 192 ? EF = 31 & yF : 217 === yF ? EF = NL(FF, LF) : 218 === yF ? EF = AL(FF, LF) : 219 === yF && (EF = JL(FF, LF)), uL(FF, LF, EF)
         },
-        number: function(kk, mk) {
-          const Gk = kk[mk.offset++];
-          return Gk < 128 ? Gk : 202 === Gk ? Um(kk, mk) : 203 === Gk ? gm(kk, mk) : 204 === Gk ? jm(kk, mk) : 205 === Gk ? nm(kk, mk) : 206 === Gk ? Xm(kk, mk) : 207 === Gk ? pm(kk, mk) : 208 === Gk ? Zm(kk, mk) : 209 === Gk ? Mm(kk, mk) : 210 === Gk ? em(kk, mk) : 211 === Gk ? lm(kk, mk) : Gk > 223 ? -1 * (255 - Gk + 1) : void 0
+        number: function(FF, LF) {
+          const yF = FF[LF.offset++];
+          return yF < 128 ? yF : 202 === yF ? GL(FF, LF) : 203 === yF ? eL(FF, LF) : 204 === yF ? NL(FF, LF) : 205 === yF ? AL(FF, LF) : 206 === yF ? JL(FF, LF) : 207 === yF ? vL(FF, LF) : 208 === yF ? HL(FF, LF) : 209 === yF ? rL(FF, LF) : 210 === yF ? CL(FF, LF) : 211 === yF ? bL(FF, LF) : yF > 223 ? -1 * (255 - yF + 1) : void 0
         },
-        stringCheck: function(kk, mk) {
-          const Gk = kk[mk.offset];
-          return Gk < 192 && Gk > 160 || 217 === Gk || 218 === Gk || 219 === Gk
+        stringCheck: function(FF, LF) {
+          const yF = FF[LF.offset];
+          return yF < 192 && yF > 160 || 217 === yF || 218 === yF || 219 === yF
         }
       },
-      Cm = {},
-      om = new Map;
+      ML = {},
+      wL = new Map;
 
-    function Rm(kk, mk) {
-      mk.constructor && (Object.prototype.hasOwnProperty.call(mk, "constructor") && null == mk.constructor[Symbol.metadata] && ck(mk.constructor), om.set(mk.constructor, kk), Cm[kk] = mk), mk.encode && (Gm[kk] = mk.encode), mk.decode && (qm[kk] = mk.decode)
+    function aL(FF, LF) {
+      LF.constructor && (Object.prototype.hasOwnProperty.call(LF, "constructor") && null == LF.constructor[Symbol.metadata] && UF(LF.constructor), wL.set(LF.constructor, FF), ML[FF] = LF), LF.encode && (LL[FF] = LF.encode), LF.decode && (QL[FF] = LF.decode)
     }
 
-    function Pm(kk) {
-      for (const mk in kk) Rm(mk, kk[mk]);
-      return kk => oQ(kk)
+    function RL(FF) {
+      for (const LF in FF) aL(LF, FF[LF]);
+      return FF => ME(FF)
     }
-    const Lm = "ArraySchema does not support streaming \u2014 positional ops (splice / unshift / reverse) shift subsequent indexes, so holding ADDs back for a later tick under `maxPerTick` would desync the decoder. Use `t.stream(X)` (stable monotonic positions) or `t.map(X).stream()` (stable keys) instead.";
+    const qL = "ArraySchema does not support streaming \u2014 positional ops (splice / unshift / reverse) shift subsequent indexes, so holding ADDs back for a later tick under `maxPerTick` would desync the decoder. Use `t.stream(X)` (stable monotonic positions) or `t.map(X).stream()` (stable keys) instead.";
 
-    function im() {
+    function gL() {
       return {
         pendingByView: new Map,
         sentByView: new Map,
@@ -2450,160 +2450,160 @@ export const modules = {
       }
     }
 
-    function Im(kk) {
-      return kk._stream ??= im()
+    function fL(FF) {
+      return FF._stream ??= gL()
     }
 
-    function Tm(kk, mk, Gk) {
-      0 === mk.activeViews.size && Im(kk).broadcastPending.add(Gk)
+    function tL(FF, LF, yF) {
+      0 === LF.activeViews.size && fL(FF).broadcastPending.add(yF)
     }
 
-    function Sm(kk, mk, Gk, Qk) {
-      const ck = kk._stream;
-      if (void 0 === ck) return !0;
-      let xk = !1;
-      return ck.broadcastPending.delete(Qk) ? xk = !0 : ck.sentBroadcast.delete(Qk) && ck.broadcastDeletes.add(Qk), mk.forEachActiveView((kk => {
-        const mk = ck.pendingByView.get(kk.id);
-        if (mk?.has(Qk)) return mk.delete(Qk), void(xk = !0);
-        const Hk = ck.sentByView.get(kk.id);
-        if (Hk?.has(Qk)) {
-          Hk.delete(Qk);
-          let mk = kk.changes.get(Gk);
-          void 0 === mk && (mk = new Map, kk.changes.set(Gk, mk)), mk.set(Qk, hk.DELETE)
+    function XL(FF, LF, yF, EF) {
+      const UF = FF._stream;
+      if (void 0 === UF) return !0;
+      let ZF = !1;
+      return UF.broadcastPending.delete(EF) ? ZF = !0 : UF.sentBroadcast.delete(EF) && UF.broadcastDeletes.add(EF), LF.forEachActiveView((FF => {
+        const LF = UF.pendingByView.get(FF.id);
+        if (LF?.has(EF)) return LF.delete(EF), void(ZF = !0);
+        const pF = UF.sentByView.get(FF.id);
+        if (pF?.has(EF)) {
+          pF.delete(EF);
+          let LF = FF.changes.get(yF);
+          void 0 === LF && (LF = new Map, FF.changes.set(yF, LF)), LF.set(EF, VF.DELETE)
         }
-      })), xk
+      })), ZF
     }
 
-    function um(kk, mk) {
-      const Gk = kk._stream?.pendingByView;
-      if (void 0 === Gk) return !1;
-      for (const [Qk, hk] of Gk)
-        if (hk.size > 0 && void 0 !== mk.activeViews.get(Qk)?.deref()) return !0;
+    function kL(FF, LF) {
+      const yF = FF._stream?.pendingByView;
+      if (void 0 === yF) return !1;
+      for (const [EF, VF] of yF)
+        if (VF.size > 0 && void 0 !== LF.activeViews.get(EF)?.deref()) return !0;
       return !1
     }
 
-    function Dm(kk) {
-      const mk = kk._stream;
-      return void 0 !== mk && (mk.broadcastPending.size > 0 || mk.broadcastDeletes.size > 0)
+    function PL(FF) {
+      const LF = FF._stream;
+      return void 0 !== LF && (LF.broadcastPending.size > 0 || LF.broadcastDeletes.size > 0)
     }
 
-    function am(kk, mk, Gk) {
-      const Qk = Im(kk);
-      let hk = Qk.pendingByView.get(mk);
-      void 0 === hk && (hk = new Set, Qk.pendingByView.set(mk, hk)), hk.add(Gk)
+    function nL(FF, LF, yF) {
+      const EF = fL(FF);
+      let VF = EF.pendingByView.get(LF);
+      void 0 === VF && (VF = new Set, EF.pendingByView.set(LF, VF)), VF.add(yF)
     }
 
-    function wm(kk, mk) {
-      const Gk = kk._stream;
-      void 0 !== Gk && (Gk.pendingByView.delete(mk), Gk.sentByView.delete(mk), Gk.priorityByView?.delete(mk))
+    function IL(FF, LF) {
+      const yF = FF._stream;
+      void 0 !== yF && (yF.pendingByView.delete(LF), yF.sentByView.delete(LF), yF.priorityByView?.delete(LF))
     }
-    const Em = {
+    const DL = {
       8: "uint8",
       16: "uint16",
       32: "uint32"
     };
 
-    function Ym(kk) {
-      if (null == kk || "object" !== typeof kk) throw new Error("t.quantized(): options object with { min, max } is required.");
+    function WL(FF) {
+      if (null == FF || "object" !== typeof FF) throw new Error("t.quantized(): options object with { min, max } is required.");
       const {
-        min: mk,
-        max: Gk
-      } = kk;
-      if ("number" !== typeof mk || "number" !== typeof Gk || !(Gk > mk) || !Number.isFinite(mk) || !Number.isFinite(Gk)) throw new Error(`t.quantized(): require finite min < max (got min=${mk}, max=${Gk}).`);
-      const Qk = kk.bits ?? 16;
-      if (8 !== Qk && 16 !== Qk && 32 !== Qk) throw new Error(`t.quantized(): bits must be 8, 16 or 32 (got ${Qk}).`);
-      const hk = kk.mode ?? "clamp";
-      if ("clamp" !== hk && "wrap" !== hk) throw new Error(`t.quantized(): mode must be "clamp" or "wrap" (got ${JSON.stringify(hk)}).`);
-      const ck = "wrap" === hk,
-        xk = Math.pow(2, Qk);
+        min: LF,
+        max: yF
+      } = FF;
+      if ("number" !== typeof LF || "number" !== typeof yF || !(yF > LF) || !Number.isFinite(LF) || !Number.isFinite(yF)) throw new Error(`t.quantized(): require finite min < max (got min=${LF}, max=${yF}).`);
+      const EF = FF.bits ?? 16;
+      if (8 !== EF && 16 !== EF && 32 !== EF) throw new Error(`t.quantized(): bits must be 8, 16 or 32 (got ${EF}).`);
+      const VF = FF.mode ?? "clamp";
+      if ("clamp" !== VF && "wrap" !== VF) throw new Error(`t.quantized(): mode must be "clamp" or "wrap" (got ${JSON.stringify(VF)}).`);
+      const UF = "wrap" === VF,
+        ZF = Math.pow(2, EF);
       return {
-        min: mk,
-        max: Gk,
-        bits: Qk,
-        wrap: ck,
-        wire: Em[Qk],
-        range: Gk - mk,
-        span: ck ? xk : mk === -Gk ? xk - 2 : xk - 1
+        min: LF,
+        max: yF,
+        bits: EF,
+        wrap: UF,
+        wire: DL[EF],
+        range: yF - LF,
+        span: UF ? ZF : LF === -yF ? ZF - 2 : ZF - 1
       }
     }
 
-    function Om(kk) {
-      return null !== kk && "object" === typeof kk && void 0 !== kk.quantized
+    function KL(FF) {
+      return null !== FF && "object" === typeof FF && void 0 !== FF.quantized
     }
 
-    function Km(kk, mk) {
-      if (kk.wrap) {
-        if (!Number.isFinite(mk)) return 0;
-        const Gk = kk.range;
-        let Qk = (mk - kk.min) % Gk;
-        Qk < 0 && (Qk += Gk);
-        const hk = kk.span;
-        return Math.floor(Qk / Gk * hk + .5) % hk
+    function cL(FF, LF) {
+      if (FF.wrap) {
+        if (!Number.isFinite(LF)) return 0;
+        const yF = FF.range;
+        let EF = (LF - FF.min) % yF;
+        EF < 0 && (EF += yF);
+        const VF = FF.span;
+        return Math.floor(EF / yF * VF + .5) % VF
       }
-      if (mk !== mk) return 0;
-      const Gk = mk < kk.min ? kk.min : mk > kk.max ? kk.max : mk;
-      return Math.floor((Gk - kk.min) / kk.range * kk.span + .5)
+      if (LF !== LF) return 0;
+      const yF = LF < FF.min ? FF.min : LF > FF.max ? FF.max : LF;
+      return Math.floor((yF - FF.min) / FF.range * FF.span + .5)
     }
 
-    function bm(kk, mk) {
-      return kk.min + mk / kk.span * kk.range
+    function mL(FF, LF) {
+      return FF.min + LF / FF.span * FF.range
     }
 
-    function tm(kk) {
-      const mk = Gm[kk.wire];
-      return (Gk, Qk, hk) => mk(Gk, Km(kk, Qk), hk)
+    function hL(FF) {
+      const LF = LL[FF.wire];
+      return (yF, EF, VF) => LF(yF, cL(FF, EF), VF)
     }
-    class Bm {
+    class zL {
       types = {};
       schemas = new Map;
       hasFilters = !1;
       static inheritedTypes = new WeakMap;
       static cachedContexts = new WeakMap;
-      static register(kk) {
-        const mk = Object.getPrototypeOf(kk);
-        if (mk !== SQ) {
-          let Gk = Bm.inheritedTypes.get(mk);
-          Gk || (Gk = new Set, Bm.inheritedTypes.set(mk, Gk)), Gk.add(kk)
+      static register(FF) {
+        const LF = Object.getPrototypeOf(FF);
+        if (LF !== XE) {
+          let yF = zL.inheritedTypes.get(LF);
+          yF || (yF = new Set, zL.inheritedTypes.set(LF, yF)), yF.add(FF)
         }
       }
-      static cache(kk) {
-        let mk = Bm.cachedContexts.get(kk);
-        return mk || (mk = new Bm(kk), Bm.cachedContexts.set(kk, mk)), mk
+      static cache(FF) {
+        let LF = zL.cachedContexts.get(FF);
+        return LF || (LF = new zL(FF), zL.cachedContexts.set(FF, LF)), LF
       }
-      constructor(kk) {
-        kk && this.discoverTypes(kk)
+      constructor(FF) {
+        FF && this.discoverTypes(FF)
       }
-      has(kk) {
-        return this.schemas.has(kk)
+      has(FF) {
+        return this.schemas.has(FF)
       }
-      get(kk) {
-        return this.types[kk]
+      get(FF) {
+        return this.types[FF]
       }
-      add(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.schemas.size;
-        return !this.schemas.has(kk) && (this.types[mk] = kk, null == kk[Symbol.metadata] && Fm.initialize(kk), this.schemas.set(kk, mk), !0)
+      add(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.schemas.size;
+        return !this.schemas.has(FF) && (this.types[LF] = FF, null == FF[Symbol.metadata] && jL.initialize(FF), this.schemas.set(FF, LF), !0)
       }
-      getTypeId(kk) {
-        return this.schemas.get(kk)
+      getTypeId(FF) {
+        return this.schemas.get(FF)
       }
-      discoverTypes(kk) {
-        if (!this.add(kk)) return;
-        Bm.inheritedTypes.get(kk)?.forEach((kk => {
-          this.discoverTypes(kk)
+      discoverTypes(FF) {
+        if (!this.add(FF)) return;
+        zL.inheritedTypes.get(FF)?.forEach((FF => {
+          this.discoverTypes(FF)
         }));
-        let mk = kk;
+        let LF = FF;
         for (;
-          (mk = Object.getPrototypeOf(mk)) && mk !== SQ && mk !== Function.prototype;) this.discoverTypes(mk);
-        const Gk = kk[Symbol.metadata];
-        (Gk[vk] || Gk[Ek]) && (this.hasFilters = !0);
-        for (const Qk in Gk) {
-          const kk = Gk[Qk].type;
-          if ("string" !== typeof kk && !Om(kk))
-            if ("function" === typeof kk) this.discoverTypes(kk);
+          (LF = Object.getPrototypeOf(LF)) && LF !== XE && LF !== Function.prototype;) this.discoverTypes(LF);
+        const yF = FF[Symbol.metadata];
+        (yF[XF] || yF[WF]) && (this.hasFilters = !0);
+        for (const EF in yF) {
+          const FF = yF[EF].type;
+          if ("string" !== typeof FF && !KL(FF))
+            if ("function" === typeof FF) this.discoverTypes(FF);
             else {
-              const mk = Object.values(kk)[0];
-              if ("string" === typeof mk) continue;
-              this.discoverTypes(mk)
+              const LF = Object.values(FF)[0];
+              if ("string" === typeof LF) continue;
+              this.discoverTypes(LF)
             }
         }
       }
@@ -2612,303 +2612,303 @@ export const modules = {
       }
     }
 
-    function Nm(kk) {
-      const mk = Vm(kk);
-      return mk ? {
-        complexTypeKlass: Cm[mk],
-        childType: kk[mk]
+    function BL(FF) {
+      const LF = sL(FF);
+      return LF ? {
+        complexTypeKlass: ML[LF],
+        childType: FF[LF]
       } : {
         complexTypeKlass: !1,
-        childType: kk
+        childType: FF
       }
     }
 
-    function Wm(kk, mk) {
-      const Gk = zm(kk),
-        Qk = Vm(Gk),
-        hk = Qk && Vm(Gk[Qk]);
-      if (hk) throw new Error(`${mk?`${mk}: `:""}@colyseus/schema: nested collections are not supported ("${Qk}" of "${hk}"). Collections can only hold primitive types or Schema classes, wrap the inner ${hk} in a Schema class.`);
-      return Gk
+    function oL(FF, LF) {
+      const yF = SL(FF),
+        EF = sL(yF),
+        VF = EF && sL(yF[EF]);
+      if (VF) throw new Error(`${LF?`${LF}: `:""}@colyseus/schema: nested collections are not supported ("${EF}" of "${VF}"). Collections can only hold primitive types or Schema classes, wrap the inner ${VF} in a Schema class.`);
+      return yF
     }
 
-    function Vm(kk) {
-      return "object" === typeof kk && null !== kk ? Object.keys(kk).find((kk => void 0 !== Cm[kk])) : void 0
+    function sL(FF) {
+      return "object" === typeof FF && null !== FF ? Object.keys(FF).find((FF => void 0 !== ML[FF])) : void 0
     }
 
-    function zm(kk) {
-      if ("object" !== typeof kk || null === kk) return kk;
-      if (Array.isArray(kk)) return {
-        array: zm(kk[0])
+    function SL(FF) {
+      if ("object" !== typeof FF || null === FF) return FF;
+      if (Array.isArray(FF)) return {
+        array: SL(FF[0])
       };
-      const mk = function(kk) {
-        const mk = Object.keys(kk),
-          Gk = mk.filter((kk => /\d+/.test(kk)));
-        if (Gk.length > 0 && Gk.length === mk.length / 2 && kk[kk[Gk[0]]] == Gk[0]) return "number";
-        if (mk.length > 0 && mk.every((mk => kk[mk] === mk))) return "string"
-      }(kk);
-      if (mk) return mk;
-      if (Om(kk)) return "string" === typeof kk.quantized.wire ? kk : {
-        quantized: Ym(kk.quantized)
+      const LF = function(FF) {
+        const LF = Object.keys(FF),
+          yF = LF.filter((FF => /\d+/.test(FF)));
+        if (yF.length > 0 && yF.length === LF.length / 2 && FF[FF[yF[0]]] == yF[0]) return "number";
+        if (LF.length > 0 && LF.every((LF => FF[LF] === LF))) return "string"
+      }(FF);
+      if (LF) return LF;
+      if (KL(FF)) return "string" === typeof FF.quantized.wire ? FF : {
+        quantized: WL(FF.quantized)
       };
-      if (void 0 !== kk.type) return zm(kk.type);
-      const Gk = Vm(kk);
-      return Gk && (kk[Gk] = zm(kk[Gk])), kk
+      if (void 0 !== FF.type) return SL(FF.type);
+      const yF = sL(FF);
+      return yF && (FF[yF] = SL(FF[yF])), FF
     }
-    const Am = [Tk, uk, Dk, ak, wk, Ek, ik];
+    const lL = [tF, PF, nF, IF, DF, WF, gF];
 
-    function ym(kk, mk, Gk) {
-      kk[mk] || Object.defineProperty(kk, mk, {
+    function OL(FF, LF, yF) {
+      FF[LF] || Object.defineProperty(FF, LF, {
         value: [],
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), kk[mk].push(Gk)
+      }), FF[LF].push(yF)
     }
-    const Fm = {
-        addField(kk, mk, Gk, Qk, hk) {
-          if (mk >= 63) throw new Error(`Can't define field '${Gk}'.\nSchema instances may only have up to 63 fields.`);
-          kk[mk] = Object.assign(kk[mk] || {}, {
-            type: Qk,
-            index: mk,
-            name: Gk
-          }), Object.defineProperty(kk, Pk, {
-            value: kk[Pk] || {},
+    const jL = {
+        addField(FF, LF, yF, EF, VF) {
+          if (LF >= 63) throw new Error(`Can't define field '${yF}'.\nSchema instances may only have up to 63 fields.`);
+          FF[LF] = Object.assign(FF[LF] || {}, {
+            type: EF,
+            index: LF,
+            name: yF
+          }), Object.defineProperty(FF, RF, {
+            value: FF[RF] || {},
             enumerable: !1,
             configurable: !0
-          }), kk[Pk][Gk] = hk || {
+          }), FF[RF][yF] = VF || {
             value: void 0,
             writable: !0,
             enumerable: !0,
             configurable: !0
-          }, Object.defineProperty(kk, Ik, {
-            value: mk,
+          }, Object.defineProperty(FF, fF, {
+            value: LF,
             enumerable: !1,
             configurable: !0
-          }), Object.defineProperty(kk, Gk, {
-            value: mk,
+          }), Object.defineProperty(FF, yF, {
+            value: LF,
             enumerable: !1,
             configurable: !0
-          }), "string" === typeof kk[mk].type || Om(kk[mk].type) || (void 0 === kk[Tk] && Object.defineProperty(kk, Tk, {
+          }), "string" === typeof FF[LF].type || KL(FF[LF].type) || (void 0 === FF[tF] && Object.defineProperty(FF, tF, {
             value: [],
             enumerable: !1,
             configurable: !0
-          }), kk[Tk].push(mk));
-          const ck = kk[mk].type;
-          if (ck && "object" === typeof ck && void 0 !== ck.stream) {
-            if (void 0 !== ck.array) throw new Error(Lm);
-            kk[mk].stream = !0, kk[Ek] || Object.defineProperty(kk, Ek, {
+          }), FF[tF].push(LF));
+          const UF = FF[LF].type;
+          if (UF && "object" === typeof UF && void 0 !== UF.stream) {
+            if (void 0 !== UF.array) throw new Error(qL);
+            FF[LF].stream = !0, FF[WF] || Object.defineProperty(FF, WF, {
               value: [],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), kk[Ek].includes(mk) || kk[Ek].push(mk);
-            const hk = Qk?.priority;
-            "function" === typeof hk && Fm.setStreamPriority(kk, Gk, hk)
+            }), FF[WF].includes(LF) || FF[WF].push(LF);
+            const VF = EF?.priority;
+            "function" === typeof VF && jL.setStreamPriority(FF, yF, VF)
           }
         },
-        setTag(kk, mk, Gk) {
-          const Qk = kk[mk];
-          if (kk[Qk].tag = Gk, kk[vk] || (Object.defineProperty(kk, vk, {
+        setTag(FF, LF, yF) {
+          const EF = FF[LF];
+          if (FF[EF].tag = yF, FF[XF] || (Object.defineProperty(FF, XF, {
               value: [],
               enumerable: !1,
               configurable: !0
-            }), Object.defineProperty(kk, Sk, {
+            }), Object.defineProperty(FF, kF, {
               value: {},
               enumerable: !1,
               configurable: !0
-            })), kk[vk].push(Qk), Gk < 0) kk[Sk][Gk] || (kk[Sk][Gk] = []), kk[Sk][Gk].push(Qk);
+            })), FF[XF].push(EF), yF < 0) FF[kF][yF] || (FF[kF][yF] = []), FF[kF][yF].push(EF);
           else
-            for (let hk = Gk; hk > 0; hk &= hk - 1) {
-              const mk = hk & -hk;
-              kk[Sk][mk] || (kk[Sk][mk] = []), kk[Sk][mk].push(Qk)
+            for (let VF = yF; VF > 0; VF &= VF - 1) {
+              const LF = VF & -VF;
+              FF[kF][LF] || (FF[kF][LF] = []), FF[kF][LF].push(EF)
             }
         },
-        setUnreliable(kk, mk) {
-          const Gk = kk[mk];
-          if ("string" !== typeof kk[Gk].type) throw new Error(`@unreliable cannot be applied to ref-type field "${mk}". For ref-type fields, mark each primitive sub-field with @unreliable instead. See README "Limitations and best practices".`);
-          kk[Gk].unreliable = !0, kk[uk] || Object.defineProperty(kk, uk, {
+        setUnreliable(FF, LF) {
+          const yF = FF[LF];
+          if ("string" !== typeof FF[yF].type) throw new Error(`@unreliable cannot be applied to ref-type field "${LF}". For ref-type fields, mark each primitive sub-field with @unreliable instead. See README "Limitations and best practices".`);
+          FF[yF].unreliable = !0, FF[PF] || Object.defineProperty(FF, PF, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), kk[uk].push(Gk)
+          }), FF[PF].push(yF)
         },
-        setPatchOnly(kk, mk) {
-          const Gk = kk[mk];
-          if (kk[Gk].fullStateOnly) throw new Error(`field "${mk}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
-          kk[Gk].patchOnly = !0, ym(kk, Dk, Gk), ym(kk, ak, Gk)
+        setPatchOnly(FF, LF) {
+          const yF = FF[LF];
+          if (FF[yF].fullStateOnly) throw new Error(`field "${LF}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
+          FF[yF].patchOnly = !0, OL(FF, nF, yF), OL(FF, IF, yF)
         },
-        setDeprecated(kk, mk) {
-          const Gk = kk[mk];
-          kk[Gk].deprecated = !0, ym(kk, ak, Gk), Object.defineProperty(kk, Gk, {
-            value: kk[Gk],
+        setDeprecated(FF, LF) {
+          const yF = FF[LF];
+          FF[yF].deprecated = !0, OL(FF, IF, yF), Object.defineProperty(FF, yF, {
+            value: FF[yF],
             enumerable: !1,
             configurable: !0
           })
         },
-        setFullStateOnly(kk, mk) {
-          const Gk = kk[mk];
-          if (kk[Gk].patchOnly) throw new Error(`field "${mk}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
-          kk[Gk].fullStateOnly = !0, ym(kk, wk, Gk)
+        setFullStateOnly(FF, LF) {
+          const yF = FF[LF];
+          if (FF[yF].patchOnly) throw new Error(`field "${LF}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
+          FF[yF].fullStateOnly = !0, OL(FF, DF, yF)
         },
-        setStream(kk, mk) {
-          const Gk = kk[mk];
-          kk[Gk].stream = !0, kk[Ek] || Object.defineProperty(kk, Ek, {
+        setStream(FF, LF) {
+          const yF = FF[LF];
+          FF[yF].stream = !0, FF[WF] || Object.defineProperty(FF, WF, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), kk[Ek].push(Gk)
+          }), FF[WF].push(yF)
         },
-        setStreamPriority(kk, mk, Gk) {
-          const Qk = kk[mk];
-          kk[Yk] || Object.defineProperty(kk, Yk, {
+        setStreamPriority(FF, LF, yF) {
+          const EF = FF[LF];
+          FF[KF] || Object.defineProperty(FF, KF, {
             value: {},
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), kk[Yk][Qk] = Gk
+          }), FF[KF][EF] = yF
         },
-        getStreamPriority: (kk, mk) => kk?.[Yk]?.[mk],
-        defineField(kk, mk, Gk, Qk, hk) {
-          const ck = Wm(hk, `${kk.name}.${Qk}`),
+        getStreamPriority: (FF, LF) => FF?.[KF]?.[LF],
+        defineField(FF, LF, yF, EF, VF) {
+          const UF = oL(VF, `${FF.name}.${EF}`),
             {
-              complexTypeKlass: xk,
-              childType: Hk
-            } = Nm(ck);
-          Fm.addField(mk, Gk, Qk, ck, PQ(Qk, Gk, Hk, xk)), mk[Pk][Qk] && Object.defineProperty(kk.prototype, Qk, mk[Pk][Qk]), ("string" === typeof ck || Om(ck)) && (mk[ik] || Object.defineProperty(mk, ik, {
+              complexTypeKlass: ZF,
+              childType: pF
+            } = BL(UF);
+          jL.addField(LF, yF, EF, UF, aE(EF, yF, pF, ZF)), LF[RF][EF] && Object.defineProperty(FF.prototype, EF, LF[RF][EF]), ("string" === typeof UF || KL(UF)) && (LF[gF] || Object.defineProperty(LF, gF, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), mk[ik][Gk] = "string" === typeof ck ? Gm[ck] : tm(ck.quantized))
+          }), LF[gF][yF] = "string" === typeof UF ? LL[UF] : hL(UF.quantized))
         },
-        setFields(kk, mk) {
-          const Gk = kk.prototype.constructor;
-          Bm.register(Gk);
-          const Qk = Object.getPrototypeOf(Gk),
-            hk = Qk && Qk[Symbol.metadata],
-            ck = Fm.initialize(Gk);
-          Gk[Jk] || (Gk[Jk] = SQ[Jk]), Gk[dk] || (Gk[dk] = SQ[dk]), Gk[Zk] || (Gk[Zk] = SQ[Zk]), Gk.prototype.toJSON || (Gk.prototype.toJSON = SQ.prototype.toJSON);
-          let xk = ck[Ik] ?? (hk && hk[Ik]) ?? -1;
-          xk++, ck[ik] || Object.defineProperty(ck, ik, {
-            value: hk?.[ik] ? [...hk[ik]] : [],
+        setFields(FF, LF) {
+          const yF = FF.prototype.constructor;
+          zL.register(yF);
+          const EF = Object.getPrototypeOf(yF),
+            VF = EF && EF[Symbol.metadata],
+            UF = jL.initialize(yF);
+          yF[uF] || (yF[uF] = XE[uF]), yF[HF] || (yF[HF] = XE[HF]), yF[NF] || (yF[NF] = XE[NF]), yF.prototype.toJSON || (yF.prototype.toJSON = XE.prototype.toJSON);
+          let ZF = UF[fF] ?? (VF && VF[fF]) ?? -1;
+          ZF++, UF[gF] || Object.defineProperty(UF, gF, {
+            value: VF?.[gF] ? [...VF[gF]] : [],
             enumerable: !1,
             configurable: !0,
             writable: !0
           });
-          for (const Hk in mk) {
-            if (void 0 !== ck[Hk]) throw new Error(`@colyseus/schema: Duplicate '${Hk}' definition on '${Gk.name||"(anonymous)"}'.`);
-            Fm.defineField(Gk, ck, xk, Hk, mk[Hk]), xk++
+          for (const pF in LF) {
+            if (void 0 !== UF[pF]) throw new Error(`@colyseus/schema: Duplicate '${pF}' definition on '${yF.name||"(anonymous)"}'.`);
+            jL.defineField(yF, UF, ZF, pF, LF[pF]), ZF++
           }
-          return kk
+          return FF
         },
-        isDeprecated: (kk, mk) => !0 === kk[mk].deprecated,
-        initialize(kk) {
-          const mk = Object.getPrototypeOf(kk),
-            Gk = mk[Symbol.metadata];
-          let Qk = kk[Symbol.metadata] ?? Object.create(null);
-          if (mk !== SQ && Qk === Gk && (Qk = Object.create(null), Gk)) {
-            Object.setPrototypeOf(Qk, Gk), Object.defineProperty(Qk, Ik, {
-              value: Gk[Ik],
+        isDeprecated: (FF, LF) => !0 === FF[LF].deprecated,
+        initialize(FF) {
+          const LF = Object.getPrototypeOf(FF),
+            yF = LF[Symbol.metadata];
+          let EF = FF[Symbol.metadata] ?? Object.create(null);
+          if (LF !== XE && EF === yF && (EF = Object.create(null), yF)) {
+            Object.setPrototypeOf(EF, yF), Object.defineProperty(EF, fF, {
+              value: yF[fF],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), void 0 !== Gk[vk] && (Object.defineProperty(Qk, vk, {
-              value: [...Gk[vk]],
+            }), void 0 !== yF[XF] && (Object.defineProperty(EF, XF, {
+              value: [...yF[XF]],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), Object.defineProperty(Qk, Sk, {
+            }), Object.defineProperty(EF, kF, {
               value: {
-                ...Gk[Sk]
+                ...yF[kF]
               },
               enumerable: !1,
               configurable: !0,
               writable: !0
             }));
-            for (const kk of Am) {
-              const mk = Gk[kk];
-              void 0 !== mk && Object.defineProperty(Qk, kk, {
-                value: [...mk],
+            for (const FF of lL) {
+              const LF = yF[FF];
+              void 0 !== LF && Object.defineProperty(EF, FF, {
+                value: [...LF],
                 enumerable: !1,
                 configurable: !0,
                 writable: !0
               })
             }
-            Object.defineProperty(Qk, Pk, {
+            Object.defineProperty(EF, RF, {
               value: {
-                ...Gk[Pk]
+                ...yF[RF]
               },
               enumerable: !1,
               configurable: !0,
               writable: !0
             })
           }
-          return Object.defineProperty(kk, Symbol.metadata, {
-            value: Qk,
+          return Object.defineProperty(FF, Symbol.metadata, {
+            value: EF,
             writable: !1,
             configurable: !0
-          }), Qk
+          }), EF
         },
-        isValidInstance: kk => kk.constructor[Symbol.metadata] && Object.prototype.hasOwnProperty.call(kk.constructor[Symbol.metadata], Ik),
-        getFields(kk) {
-          const mk = kk[Symbol.metadata],
-            Gk = {};
-          for (let Qk = 0; Qk <= mk[Ik]; Qk++) Gk[mk[Qk].name] = mk[Qk].type;
-          return Gk
+        isValidInstance: FF => FF.constructor[Symbol.metadata] && Object.prototype.hasOwnProperty.call(FF.constructor[Symbol.metadata], fF),
+        getFields(FF) {
+          const LF = FF[Symbol.metadata],
+            yF = {};
+          for (let EF = 0; EF <= LF[fF]; EF++) yF[LF[EF].name] = LF[EF].type;
+          return yF
         },
-        hasViewTagAtIndex: (kk, mk) => kk?.[vk]?.includes(mk),
-        hasUnreliableAtIndex: (kk, mk) => kk?.[uk]?.includes(mk),
-        hasPatchOnlyAtIndex: (kk, mk) => kk?.[Dk]?.includes(mk),
-        hasFullStateOnlyAtIndex: (kk, mk) => kk?.[wk]?.includes(mk),
-        hasStreamAtIndex: (kk, mk) => kk?.[Ek]?.includes(mk)
+        hasViewTagAtIndex: (FF, LF) => FF?.[XF]?.includes(LF),
+        hasUnreliableAtIndex: (FF, LF) => FF?.[PF]?.includes(LF),
+        hasPatchOnlyAtIndex: (FF, LF) => FF?.[nF]?.includes(LF),
+        hasFullStateOnlyAtIndex: (FF, LF) => FF?.[DF]?.includes(LF),
+        hasStreamAtIndex: (FF, LF) => FF?.[WF]?.includes(LF)
       },
-      fm = (kk, mk, Gk) => kk(mk, Gk);
-    class rm {
+      YL = (FF, LF, yF) => FF(LF, yF);
+    class xL {
       dirtyLow = 0;
       dirtyHigh = 0;
       ops;
-      constructor(kk) {
-        this.ops = new Uint8Array(Math.max(kk + 1, 1))
+      constructor(FF) {
+        this.ops = new Uint8Array(Math.max(FF + 1, 1))
       }
-      record(kk, mk) {
-        const Gk = this.ops[kk];
-        0 === Gk ? this.ops[kk] = mk : (Gk === hk.DELETE || Gk === hk.ADD && mk === hk.DELETE_AND_ADD) && (this.ops[kk] = hk.DELETE_AND_ADD), kk < 32 ? this.dirtyLow |= 1 << kk : this.dirtyHigh |= 1 << kk - 32
+      record(FF, LF) {
+        const yF = this.ops[FF];
+        0 === yF ? this.ops[FF] = LF : (yF === VF.DELETE || yF === VF.ADD && LF === VF.DELETE_AND_ADD) && (this.ops[FF] = VF.DELETE_AND_ADD), FF < 32 ? this.dirtyLow |= 1 << FF : this.dirtyHigh |= 1 << FF - 32
       }
-      recordDelete(kk, mk) {
-        this.ops[kk] = mk, kk < 32 ? this.dirtyLow |= 1 << kk : this.dirtyHigh |= 1 << kk - 32
+      recordDelete(FF, LF) {
+        this.ops[FF] = LF, FF < 32 ? this.dirtyLow |= 1 << FF : this.dirtyHigh |= 1 << FF - 32
       }
-      recordRaw(kk, mk) {
-        this.record(kk, mk)
+      recordRaw(FF, LF) {
+        this.record(FF, LF)
       }
-      operationAt(kk) {
-        const mk = this.ops[kk];
-        return 0 === mk ? void 0 : mk
+      operationAt(FF) {
+        const LF = this.ops[FF];
+        return 0 === LF ? void 0 : LF
       }
-      setOperationAt(kk, mk) {
-        this.ops[kk] = mk
+      setOperationAt(FF, LF) {
+        this.ops[FF] = LF
       }
-      forEach(kk) {
-        this.forEachWithCtx(kk, fm)
+      forEach(FF) {
+        this.forEachWithCtx(FF, YL)
       }
-      forEachWithCtx(kk, mk) {
-        let Gk = this.dirtyLow,
-          Qk = this.dirtyHigh;
-        const hk = this.ops;
-        for (; 0 !== Gk;) {
-          const Qk = Gk & -Gk,
-            ck = 31 - Math.clz32(Qk);
-          Gk ^= Qk, mk(kk, ck, hk[ck])
+      forEachWithCtx(FF, LF) {
+        let yF = this.dirtyLow,
+          EF = this.dirtyHigh;
+        const VF = this.ops;
+        for (; 0 !== yF;) {
+          const EF = yF & -yF,
+            UF = 31 - Math.clz32(EF);
+          yF ^= EF, LF(FF, UF, VF[UF])
         }
-        for (; 0 !== Qk;) {
-          const Gk = Qk & -Qk,
-            ck = 31 - Math.clz32(Gk) + 32;
-          Qk ^= Gk, mk(kk, ck, hk[ck])
+        for (; 0 !== EF;) {
+          const yF = EF & -EF,
+            UF = 31 - Math.clz32(yF) + 32;
+          EF ^= yF, LF(FF, UF, VF[UF])
         }
       }
       size() {
-        return kG(this.dirtyLow) + kG(this.dirtyHigh)
+        return iL(this.dirtyLow) + iL(this.dirtyHigh)
       }
       has() {
         return 0 !== (this.dirtyLow | this.dirtyHigh)
@@ -2917,359 +2917,359 @@ export const modules = {
         this.dirtyLow = 0, this.dirtyHigh = 0, this.ops.fill(0)
       }
     }
-    class sm {
-      kE = new Map;
+    class TL {
+      FW = new Map;
       pureOps = [];
-      record(kk, mk) {
-        const Gk = this.kE.get(kk);
-        void 0 === Gk ? this.kE.set(kk, mk) : (Gk === hk.DELETE || Gk === hk.ADD && mk === hk.DELETE_AND_ADD) && this.kE.set(kk, hk.DELETE_AND_ADD)
+      record(FF, LF) {
+        const yF = this.FW.get(FF);
+        void 0 === yF ? this.FW.set(FF, LF) : (yF === VF.DELETE || yF === VF.ADD && LF === VF.DELETE_AND_ADD) && this.FW.set(FF, VF.DELETE_AND_ADD)
       }
-      recordDelete(kk, mk) {
-        this.kE.set(kk, mk)
+      recordDelete(FF, LF) {
+        this.FW.set(FF, LF)
       }
-      recordRaw(kk, mk) {
-        this.kE.set(kk, mk)
+      recordRaw(FF, LF) {
+        this.FW.set(FF, LF)
       }
-      recordPure(kk) {
-        this.pureOps.push([this.kE.size, kk])
+      recordPure(FF) {
+        this.pureOps.push([this.FW.size, FF])
       }
-      operationAt(kk) {
-        return this.kE.get(kk)
+      operationAt(FF) {
+        return this.FW.get(FF)
       }
-      setOperationAt(kk, mk) {
-        this.kE.has(kk) && this.kE.set(kk, mk)
+      setOperationAt(FF, LF) {
+        this.FW.has(FF) && this.FW.set(FF, LF)
       }
-      forEach(kk) {
-        this.forEachWithCtx(kk, fm)
+      forEach(FF) {
+        this.forEachWithCtx(FF, YL)
       }
-      forEachWithCtx(kk, mk) {
-        const Gk = this.pureOps;
-        if (Gk.length > 0) {
-          let Qk = 0,
-            hk = 0;
-          for (const [ck, xk] of this.kE) {
-            for (; Qk < Gk.length && Gk[Qk][0] <= hk;) {
-              const hk = Gk[Qk++][1];
-              mk(kk, -hk, hk)
+      forEachWithCtx(FF, LF) {
+        const yF = this.pureOps;
+        if (yF.length > 0) {
+          let EF = 0,
+            VF = 0;
+          for (const [UF, ZF] of this.FW) {
+            for (; EF < yF.length && yF[EF][0] <= VF;) {
+              const VF = yF[EF++][1];
+              LF(FF, -VF, VF)
             }
-            mk(kk, ck, xk), hk++
+            LF(FF, UF, ZF), VF++
           }
-          for (; Qk < Gk.length;) {
-            const hk = Gk[Qk++][1];
-            mk(kk, -hk, hk)
+          for (; EF < yF.length;) {
+            const VF = yF[EF++][1];
+            LF(FF, -VF, VF)
           }
         } else
-          for (const [Qk, hk] of this.kE) mk(kk, Qk, hk)
+          for (const [EF, VF] of this.FW) LF(FF, EF, VF)
       }
       size() {
-        return this.kE.size + this.pureOps.length
+        return this.FW.size + this.pureOps.length
       }
       has() {
-        return this.kE.size > 0 || this.pureOps.length > 0
+        return this.FW.size > 0 || this.pureOps.length > 0
       }
       reset() {
-        this.kE.clear(), this.pureOps.length = 0
+        this.FW.clear(), this.pureOps.length = 0
       }
-      shift(kk) {
-        const mk = new Map;
-        for (const [Gk, Qk] of this.kE) mk.set(Gk + kk, Qk);
-        this.kE = mk
+      shift(FF) {
+        const LF = new Map;
+        for (const [yF, EF] of this.FW) LF.set(yF + FF, EF);
+        this.FW = LF
       }
     }
 
-    function kG(kk) {
-      return 16843009 * ((kk = (858993459 & (kk -= kk >>> 1 & 1431655765)) + (kk >>> 2 & 858993459)) + (kk >>> 4) & 252645135) >>> 24
+    function iL(FF) {
+      return 16843009 * ((FF = (858993459 & (FF -= FF >>> 1 & 1431655765)) + (FF >>> 2 & 858993459)) + (FF >>> 4) & 252645135) >>> 24
     }
 
-    function mG(kk) {
-      if (void 0 === kk) return 0;
-      let mk = 0;
-      for (let Gk = 0, Qk = kk.length; Gk < Qk; Gk++) {
-        const Qk = kk[Gk];
-        Qk < 32 && (mk |= 1 << Qk)
+    function dL(FF) {
+      if (void 0 === FF) return 0;
+      let LF = 0;
+      for (let yF = 0, EF = FF.length; yF < EF; yF++) {
+        const EF = FF[yF];
+        EF < 32 && (LF |= 1 << EF)
       }
-      return mk
+      return LF
     }
 
-    function GG(kk) {
-      const mk = kk.constructor;
-      if (Object.prototype.hasOwnProperty.call(mk, Lk)) return mk[Lk];
-      const Gk = mk[Symbol.metadata],
-        Qk = Fm.isValidInstance(kk),
-        hk = (Gk?.[vk]?.length ?? 0) > 0,
-        ck = function(kk) {
-          const mk = [],
-            Gk = [],
-            Qk = [],
-            hk = [],
-            ck = kk?.[Ik];
-          if (void 0 === ck) return {
-            names: mk,
-            types: Gk,
-            tags: Qk,
-            encoders: hk
+    function Fy(FF) {
+      const LF = FF.constructor;
+      if (Object.prototype.hasOwnProperty.call(LF, qF)) return LF[qF];
+      const yF = LF[Symbol.metadata],
+        EF = jL.isValidInstance(FF),
+        VF = (yF?.[XF]?.length ?? 0) > 0,
+        UF = function(FF) {
+          const LF = [],
+            yF = [],
+            EF = [],
+            VF = [],
+            UF = FF?.[fF];
+          if (void 0 === UF) return {
+            names: LF,
+            types: yF,
+            tags: EF,
+            encoders: VF
           };
-          const xk = kk[ik];
-          for (let Hk = 0; Hk <= ck; Hk++) {
-            const ck = kk[Hk];
-            void 0 !== ck ? (mk[Hk] = ck.name, Gk[Hk] = ck.type, Qk[Hk] = ck.tag, hk[Hk] = xk?.[Hk]) : (mk[Hk] = void 0, Gk[Hk] = void 0, Qk[Hk] = void 0, hk[Hk] = void 0)
+          const ZF = FF[gF];
+          for (let pF = 0; pF <= UF; pF++) {
+            const UF = FF[pF];
+            void 0 !== UF ? (LF[pF] = UF.name, yF[pF] = UF.type, EF[pF] = UF.tag, VF[pF] = ZF?.[pF]) : (LF[pF] = void 0, yF[pF] = void 0, EF[pF] = void 0, VF[pF] = void 0)
           }
           return {
-            names: mk,
-            types: Gk,
-            tags: Qk,
-            encoders: hk
+            names: LF,
+            types: yF,
+            tags: EF,
+            encoders: VF
           }
-        }(Gk),
-        xk = Qk && !hk ? void 0 : mk[jk],
-        Hk = {
-          encoder: mk[dk],
-          filter: xk,
-          metadata: Gk,
-          isSchema: Qk,
-          filterBitmask: Qk ? mG(Gk?.[vk]) : 0,
-          hasAnyFullStateOnly: (Gk?.[wk]?.length ?? 0) > 0,
-          hasAnyUnreliable: (Gk?.[uk]?.length ?? 0) > 0,
-          hasAnyStream: (Gk?.[Ek]?.length ?? 0) > 0,
-          hasAnyView: hk,
-          fullStateOnlyBitmask: mG(Gk?.[wk]),
-          unreliableBitmask: mG(Gk?.[uk]),
-          streamBitmask: mG(Gk?.[Ek]),
-          names: ck.names,
-          types: ck.types,
-          tags: ck.tags,
-          encoders: ck.encoders
+        }(yF),
+        ZF = EF && !VF ? void 0 : LF[rF],
+        pF = {
+          encoder: LF[HF],
+          filter: ZF,
+          metadata: yF,
+          isSchema: EF,
+          filterBitmask: EF ? dL(yF?.[XF]) : 0,
+          hasAnyFullStateOnly: (yF?.[DF]?.length ?? 0) > 0,
+          hasAnyUnreliable: (yF?.[PF]?.length ?? 0) > 0,
+          hasAnyStream: (yF?.[WF]?.length ?? 0) > 0,
+          hasAnyView: VF,
+          fullStateOnlyBitmask: dL(yF?.[DF]),
+          unreliableBitmask: dL(yF?.[PF]),
+          streamBitmask: dL(yF?.[WF]),
+          names: UF.names,
+          types: UF.types,
+          tags: UF.tags,
+          encoders: UF.encoders
         };
-      return Object.defineProperty(mk, Lk, {
-        value: Hk,
+      return Object.defineProperty(LF, qF, {
+        value: pF,
         enumerable: !1,
         writable: !0,
         configurable: !0
-      }), Hk
+      }), pF
     }
 
-    function QG(kk, mk) {
-      if (void 0 !== kk.parentRef && mk(kk.parentRef, kk._parentIndex)) return !0;
-      for (let Gk = kk.extraParents; void 0 !== Gk; Gk = Gk.next)
-        if (mk(Gk.ref, Gk.index)) return !0;
+    function Ly(FF, LF) {
+      if (void 0 !== FF.parentRef && LF(FF.parentRef, FF._parentIndex)) return !0;
+      for (let yF = FF.extraParents; void 0 !== yF; yF = yF.next)
+        if (LF(yF.ref, yF.index)) return !0;
       return !1
     }
-    const hG = (kk, mk) => {
-        kk.isFieldUnreliable(mk) ? kk.ensureUnreliableRecorder().record(mk, hk.ADD) : kk.record(mk, hk.ADD)
+    const yy = (FF, LF) => {
+        FF.isFieldUnreliable(LF) ? FF.ensureUnreliableRecorder().record(LF, VF.ADD) : FF.record(LF, VF.ADD)
       },
-      cG = (kk, mk) => kk(mk);
+      Ey = (FF, LF) => FF(LF);
 
-    function xG(kk, mk, Gk) {
-      const Qk = kk.refTarget;
-      if (void 0 !== Qk[Uk]) {
-        if (kk.isPatchOnly) return;
-        if (Array.isArray(Qk.items)) {
-          const kk = Qk.items;
-          for (let Qk = 0, hk = kk.length; Qk < hk; Qk++) void 0 !== kk[Qk] && Gk(mk, Qk)
-        } else if (void 0 !== Qk.journal)
-          for (const [kk, hk] of Qk.journal.keyByIndex) Qk.$items.has(hk) && Gk(mk, kk);
-        else if (void 0 !== Qk.$items)
-          for (const kk of Qk.$items.keys()) Gk(mk, kk)
+    function Vy(FF, LF, yF) {
+      const EF = FF.refTarget;
+      if (void 0 !== EF[eF]) {
+        if (FF.isPatchOnly) return;
+        if (Array.isArray(EF.items)) {
+          const FF = EF.items;
+          for (let EF = 0, VF = FF.length; EF < VF; EF++) void 0 !== FF[EF] && yF(LF, EF)
+        } else if (void 0 !== EF.journal)
+          for (const [FF, VF] of EF.journal.keyByIndex) EF.$items.has(VF) && yF(LF, FF);
+        else if (void 0 !== EF.$items)
+          for (const FF of EF.$items.keys()) yF(LF, FF)
       } else {
-        const hk = kk.metadata;
-        if (!hk) return;
-        const ck = hk[Ik] ?? -1,
-          xk = hk[ak],
-          Hk = kk.encDescriptor.names;
-        for (let kk = 0; kk <= ck; kk++) {
-          const hk = Hk[kk];
-          if (void 0 === hk) continue;
-          if (xk && xk.includes(kk)) continue;
-          const ck = Qk[hk];
-          void 0 !== ck && null !== ck && Gk(mk, kk)
+        const VF = FF.metadata;
+        if (!VF) return;
+        const UF = VF[fF] ?? -1,
+          ZF = VF[IF],
+          pF = FF.encDescriptor.names;
+        for (let FF = 0; FF <= UF; FF++) {
+          const VF = pF[FF];
+          if (void 0 === VF) continue;
+          if (ZF && ZF.includes(FF)) continue;
+          const UF = EF[VF];
+          void 0 !== UF && null !== UF && yF(LF, FF)
         }
       }
     }
 
-    function HG(kk, mk, Gk, Qk) {
-      ! function(kk, mk, Gk) {
-        if (!mk) return;
-        const Qk = mk[Xk],
-          hk = !Qk._isSchema;
-        let ck;
-        hk ? (mk = Qk.parent, Gk = Qk.parentIndex, ck = mk?.[Xk].metadata) : ck = Qk.metadata;
-        const xk = (ck?.[Dk]?.includes(Gk) ? iG : 0) | (ck?.[wk]?.includes(Gk) ? IG : 0),
-          Hk = Qk.flags & SG | xk,
-          Jk = kk.flags;
-        kk.flags = Jk | Hk;
-        Hk & ~Jk & IG && (kk.reset(), kk.unreliableRecorder?.reset());
-        const dk = kk.root?.types;
-        if (!dk?.hasFilters) return;
-        const Zk = ck?.[vk]?.includes(Gk) ?? !1,
-          jk = ck?.[Ek]?.includes(Gk) ?? !1,
-          Mk = Qk.isFiltered || Zk || jk;
-        if (kk.isFiltered = Mk, jk && !hk) {
-          kk.isStreamCollection = !0;
-          const mk = Im(kk.ref);
-          if (void 0 === mk.priority) {
-            const kk = Fm.getStreamPriority(ck, Gk);
-            void 0 !== kk && (mk.priority = kk)
+    function Uy(FF, LF, yF, EF) {
+      ! function(FF, LF, yF) {
+        if (!LF) return;
+        const EF = LF[GF],
+          VF = !EF._isSchema;
+        let UF;
+        VF ? (LF = EF.parent, yF = EF.parentIndex, UF = LF?.[GF].metadata) : UF = EF.metadata;
+        const ZF = (UF?.[nF]?.includes(yF) ? qy : 0) | (UF?.[DF]?.includes(yF) ? gy : 0),
+          pF = EF.flags & Xy | ZF,
+          uF = FF.flags;
+        FF.flags = uF | pF;
+        pF & ~uF & gy && (FF.reset(), FF.unreliableRecorder?.reset());
+        const HF = FF.root?.types;
+        if (!HF?.hasFilters) return;
+        const NF = UF?.[XF]?.includes(yF) ?? !1,
+          rF = UF?.[WF]?.includes(yF) ?? !1,
+          AF = EF.isFiltered || NF || rF;
+        if (FF.isFiltered = AF, rF && !VF) {
+          FF.isStreamCollection = !0;
+          const LF = fL(FF.ref);
+          if (void 0 === LF.priority) {
+            const FF = jL.getStreamPriority(UF, yF);
+            void 0 !== FF && (LF.priority = FF)
           }
-          kk.root?.registerStream(kk.ref)
+          FF.root?.registerStream(FF.ref)
         }
-        if (Mk) {
-          const mk = dG(kk);
-          kk.isVisibilitySharedWithParent = Qk.isFiltered && mk && !jk && (!Zk || hk && ck[Gk].tag !== UQ)
+        if (AF) {
+          const LF = py(FF);
+          FF.isVisibilitySharedWithParent = EF.isFiltered && LF && !rF && (!NF || VF && UF[yF].tag !== JE)
         }
-      }(kk, mk, Gk), kk.isFullStateOnly || (kk.has() && kk.root?.enqueueChangeTree(kk), kk.unreliableRecorder?.has() && kk.root?.enqueueUnreliable(kk), kk.has() || kk.unreliableRecorder?.has() || kk.root?.enqueueChangeTree(kk))
+      }(FF, LF, yF), FF.isFullStateOnly || (FF.has() && FF.root?.enqueueChangeTree(FF), FF.unreliableRecorder?.has() && FF.root?.enqueueUnreliable(FF), FF.has() || FF.unreliableRecorder?.has() || FF.root?.enqueueChangeTree(FF))
     }
 
-    function JG(kk) {
-      const mk = kk.pendingFilterRefresh;
-      for (let Gk = 0; Gk < mk.length; Gk++) {
-        const kk = mk[Gk];
-        0 !== (kk.flags & vG) && ZG(kk)
+    function Zy(FF) {
+      const LF = FF.pendingFilterRefresh;
+      for (let yF = 0; yF < LF.length; yF++) {
+        const FF = LF[yF];
+        0 !== (FF.flags & ty) && uy(FF)
       }
-      mk.length = 0
+      LF.length = 0
     }
 
-    function dG(kk) {
-      return kk._isSchema || "string" !== typeof kk.refTarget[Uk]
+    function py(FF) {
+      return FF._isSchema || "string" !== typeof FF.refTarget[eF]
     }
 
-    function ZG(kk) {
-      kk.flags &= ~vG;
-      const mk = kk.root;
-      if (void 0 === mk || void 0 === kk.parentRef) return;
-      const Gk = dG(kk);
-      let Qk = XG(kk, kk.parentRef, kk._parentIndex, Gk);
-      for (let ck = kk.extraParents; void 0 !== ck && Qk !== eG; ck = ck.next) Qk |= XG(kk, ck.ref, ck.index, Gk);
-      if (0 === Qk) return;
-      kk.isVisibilitySharedWithParent = 0 !== (Qk & nG);
-      const hk = 0 === (Qk & MG);
-      hk !== kk.isFiltered && (kk.isFiltered = hk, hk || kk.isFullStateOnly || (kk.forEachLiveWithCtx(kk, hG), kk.has() && mk.enqueueChangeTree(kk), kk.unreliableRecorder?.has() && mk.enqueueUnreliable(kk)), kk.forEachChildWithCtx(kk, UG))
+    function uy(FF) {
+      FF.flags &= ~ty;
+      const LF = FF.root;
+      if (void 0 === LF || void 0 === FF.parentRef) return;
+      const yF = py(FF);
+      let EF = Cy(FF, FF.parentRef, FF._parentIndex, yF);
+      for (let UF = FF.extraParents; void 0 !== UF && EF !== Ay; UF = UF.next) EF |= Cy(FF, UF.ref, UF.index, yF);
+      if (0 === EF) return;
+      FF.isVisibilitySharedWithParent = 0 !== (EF & ry);
+      const VF = 0 === (EF & Ny);
+      VF !== FF.isFiltered && (FF.isFiltered = VF, VF || FF.isFullStateOnly || (FF.forEachLiveWithCtx(FF, yy), FF.has() && LF.enqueueChangeTree(FF), FF.unreliableRecorder?.has() && LF.enqueueUnreliable(FF)), FF.forEachChildWithCtx(FF, Jy))
     }
-    const jG = 1,
-      MG = 2,
-      nG = 4,
-      eG = jG | MG | nG;
+    const Hy = 1,
+      Ny = 2,
+      ry = 4,
+      Ay = Hy | Ny | ry;
 
-    function XG(kk, mk, Gk, Qk) {
-      const hk = mk[Xk];
-      if (hk.root !== kk.root || ! function(kk, mk, Gk) {
-          const Qk = mk.refTarget;
-          if (mk.isArray) {
-            const mk = Qk.items,
-              hk = mk[Gk];
-            if (void 0 !== hk && hk[Xk] === kk) return !0;
-            for (let Gk = 0, Qk = mk.length; Gk < Qk; Gk++) {
-              const Qk = mk[Gk];
-              if (void 0 !== Qk && Qk[Xk] === kk) return !0
+    function Cy(FF, LF, yF, EF) {
+      const VF = LF[GF];
+      if (VF.root !== FF.root || ! function(FF, LF, yF) {
+          const EF = LF.refTarget;
+          if (LF.isArray) {
+            const LF = EF.items,
+              VF = LF[yF];
+            if (void 0 !== VF && VF[GF] === FF) return !0;
+            for (let yF = 0, EF = LF.length; yF < EF; yF++) {
+              const EF = LF[yF];
+              if (void 0 !== EF && EF[GF] === FF) return !0
             }
             return !1
           }
-          const hk = mk.getValue(Gk);
-          return void 0 !== hk && hk[Xk] === kk
-        }(kk, hk, Gk)) return 0;
-      hk.flags & vG && ZG(hk);
-      let ck = jG;
-      if (hk._isSchema) {
-        void 0 !== hk.encDescriptor.tags[Gk] || hk.isFieldStream(Gk) || (hk.isFiltered ? Qk && (ck |= nG) : ck |= MG)
-      } else if (hk.isFiltered) {
-        if (Qk && !hk.isStreamCollection) {
-          const kk = hk.parent?.[Xk];
-          (kk?._isSchema ? kk.encDescriptor.tags[hk.parentIndex] : void 0) !== UQ && (ck |= nG)
+          const VF = LF.getValue(yF);
+          return void 0 !== VF && VF[GF] === FF
+        }(FF, VF, yF)) return 0;
+      VF.flags & ty && uy(VF);
+      let UF = Hy;
+      if (VF._isSchema) {
+        void 0 !== VF.encDescriptor.tags[yF] || VF.isFieldStream(yF) || (VF.isFiltered ? EF && (UF |= ry) : UF |= Ny)
+      } else if (VF.isFiltered) {
+        if (EF && !VF.isStreamCollection) {
+          const FF = VF.parent?.[GF];
+          (FF?._isSchema ? FF.encDescriptor.tags[VF.parentIndex] : void 0) !== JE && (UF |= ry)
         }
-      } else ck |= MG;
-      return ck
+      } else UF |= Ny;
+      return UF
     }
-    const UG = (kk, mk, Gk) => {
-      ZG(mk)
+    const Jy = (FF, LF, yF) => {
+      uy(LF)
     };
 
-    function gG(kk, mk, Gk, Qk) {
-      if (kk.addParent(mk, Qk), !Gk) return;
-      const hk = Gk.add(kk);
-      Gk !== kk.root && (kk.root = Gk, HG(kk, mk, Qk));
-      const ck = mk?.[Xk];
-      if (void 0 !== ck && void 0 !== ck.subscribedViews && void 0 !== mk[Uk] && function(kk, mk, Gk, Qk) {
-          const hk = kk.subscribedViews;
-          if (void 0 === hk) return;
-          const ck = kk.isStreamCollection,
-            xk = ck ? kk.ref : void 0,
-            Hk = ck ? void 0 : Gk[Xk];
-          for (let Jk = 0, dk = hk.length; Jk < dk; Jk++) {
-            let kk = hk[Jk];
-            for (; 0 !== kk;) {
-              const Gk = kk & -kk;
-              kk ^= Gk;
-              const dk = 32 * Jk + (31 - Math.clz32(Gk)),
-                Zk = Qk.activeViews.get(dk),
-                jk = Zk?.deref();
-              void 0 !== jk ? ck ? am(xk, dk, mk) : void 0 !== Hk && jk.markVisible(Hk) : hk[Jk] &= ~Gk
+    function Gy(FF, LF, yF, EF) {
+      if (FF.addParent(LF, EF), !yF) return;
+      const VF = yF.add(FF);
+      yF !== FF.root && (FF.root = yF, Uy(FF, LF, EF));
+      const UF = LF?.[GF];
+      if (void 0 !== UF && void 0 !== UF.subscribedViews && void 0 !== LF[eF] && function(FF, LF, yF, EF) {
+          const VF = FF.subscribedViews;
+          if (void 0 === VF) return;
+          const UF = FF.isStreamCollection,
+            ZF = UF ? FF.ref : void 0,
+            pF = UF ? void 0 : yF[GF];
+          for (let uF = 0, HF = VF.length; uF < HF; uF++) {
+            let FF = VF[uF];
+            for (; 0 !== FF;) {
+              const yF = FF & -FF;
+              FF ^= yF;
+              const HF = 32 * uF + (31 - Math.clz32(yF)),
+                NF = EF.activeViews.get(HF),
+                rF = NF?.deref();
+              void 0 !== rF ? UF ? nL(ZF, HF, LF) : void 0 !== pF && rF.markVisible(pF) : VF[uF] &= ~yF
             }
           }
-        }(ck, Qk, kk.ref, Gk), hk) {
-        let mk = CG[oG];
-        void 0 === mk && (mk = {
+        }(UF, EF, FF.ref, yF), VF) {
+        let LF = Qy[My];
+        void 0 === LF && (LF = {
           parentRef: void 0,
           root: void 0
-        }, CG[oG] = mk), mk.parentRef = kk.ref, mk.root = Gk, oG++, pG(kk, mk, RG), oG--
+        }, Qy[My] = LF), LF.parentRef = FF.ref, LF.root = yF, My++, by(FF, LF, wy), My--
       }
     }
 
-    function lG(kk, mk, Gk) {
-      kk(mk, Gk)
+    function ey(FF, LF, yF) {
+      FF(LF, yF)
     }
 
-    function pG(kk, mk, Gk) {
-      const Qk = kk.refTarget;
-      if (Qk[Uk]) {
-        if ("string" !== typeof Qk[Uk]) {
-          const kk = Qk.items;
-          if (void 0 !== kk)
-            for (let Qk = 0, hk = kk.length; Qk < hk; Qk++) {
-              const hk = kk[Qk];
-              hk && Gk(mk, hk[Xk], Qk)
+    function by(FF, LF, yF) {
+      const EF = FF.refTarget;
+      if (EF[eF]) {
+        if ("string" !== typeof EF[eF]) {
+          const FF = EF.items;
+          if (void 0 !== FF)
+            for (let EF = 0, VF = FF.length; EF < VF; EF++) {
+              const VF = FF[EF];
+              VF && yF(LF, VF[GF], EF)
             } else {
-              const kk = Qk.$items,
-                hk = Qk._collectionIndexes;
-              for (const Qk of kk.keys()) {
-                const ck = kk.get(Qk);
-                ck && Gk(mk, ck[Xk], hk?.[Qk] ?? Qk)
+              const FF = EF.$items,
+                VF = EF._collectionIndexes;
+              for (const EF of FF.keys()) {
+                const UF = FF.get(EF);
+                UF && yF(LF, UF[GF], VF?.[EF] ?? EF)
               }
             }
         }
       } else {
-        const hk = kk.metadata,
-          ck = hk?.[Tk];
-        if (!ck) return;
-        const xk = kk.encDescriptor.names;
-        for (let kk = 0, Hk = ck.length; kk < Hk; kk++) {
-          const hk = ck[kk],
-            Hk = Qk[xk[hk]];
-          Hk && Gk(mk, Hk[Xk], hk)
+        const VF = FF.metadata,
+          UF = VF?.[tF];
+        if (!UF) return;
+        const ZF = FF.encDescriptor.names;
+        for (let FF = 0, pF = UF.length; FF < pF; FF++) {
+          const VF = UF[FF],
+            pF = EF[ZF[VF]];
+          pF && yF(LF, pF[GF], VF)
         }
       }
     }
 
-    function qG(kk, mk, Gk) {
-      mk.root !== kk ? mk.setRoot(kk) : kk.add(mk)
+    function vy(FF, LF, yF) {
+      LF.root !== FF ? LF.setRoot(FF) : FF.add(LF)
     }
-    const CG = [];
-    let oG = 0;
+    const Qy = [];
+    let My = 0;
 
-    function RG(kk, mk, Gk) {
-      if (mk.root === kk.root) return kk.root.add(mk), void kk.root.moveNextToParent(mk);
-      mk.setParent(kk.parentRef, kk.root, Gk)
+    function wy(FF, LF, yF) {
+      if (LF.root === FF.root) return FF.root.add(LF), void FF.root.moveNextToParent(LF);
+      LF.setParent(FF.parentRef, FF.root, yF)
     }
 
-    function PG(kk, mk, Gk) {
-      const Qk = (3 & Gk) << 3;
-      return Gk < 4 ? kk >>> Qk & 255 : mk >>> Qk & 255
+    function ay(FF, LF, yF) {
+      const EF = (3 & yF) << 3;
+      return yF < 4 ? FF >>> EF & 255 : LF >>> EF & 255
     }
-    const LG = (kk, mk, Gk) => kk(mk, Gk);
-    const iG = 16,
-      IG = 32,
-      TG = 128,
-      vG = 256,
-      SG = iG | IG;
-    class uG {
+    const Ry = (FF, LF, yF) => FF(LF, yF);
+    const qy = 16,
+      gy = 32,
+      fy = 128,
+      ty = 256,
+      Xy = qy | gy;
+    class ky {
       ref;
       refTarget;
       get isArray() {
@@ -3302,183 +3302,183 @@ export const modules = {
       get isFiltered() {
         return 0 !== (1 & this.flags)
       }
-      set isFiltered(kk) {
-        this.flags = kk ? 1 | this.flags : -2 & this.flags
+      set isFiltered(FF) {
+        this.flags = FF ? 1 | this.flags : -2 & this.flags
       }
       get isVisibilitySharedWithParent() {
         return 0 !== (2 & this.flags)
       }
-      set isVisibilitySharedWithParent(kk) {
-        this.flags = kk ? 2 | this.flags : -3 & this.flags
+      set isVisibilitySharedWithParent(FF) {
+        this.flags = FF ? 2 | this.flags : -3 & this.flags
       }
       get isNew() {
         return 0 !== (4 & this.flags)
       }
-      set isNew(kk) {
-        this.flags = kk ? 4 | this.flags : -5 & this.flags
+      set isNew(FF) {
+        this.flags = FF ? 4 | this.flags : -5 & this.flags
       }
       get isUnreliable() {
         return 0 !== (8 & this.flags)
       }
-      set isUnreliable(kk) {
-        this.flags = kk ? 8 | this.flags : -9 & this.flags
+      set isUnreliable(FF) {
+        this.flags = FF ? 8 | this.flags : -9 & this.flags
       }
       get isPatchOnly() {
-        return 0 !== (this.flags & iG)
+        return 0 !== (this.flags & qy)
       }
-      set isPatchOnly(kk) {
-        this.flags = kk ? this.flags | iG : this.flags & ~iG
+      set isPatchOnly(FF) {
+        this.flags = FF ? this.flags | qy : this.flags & ~qy
       }
       get isFullStateOnly() {
-        return 0 !== (this.flags & IG)
+        return 0 !== (this.flags & gy)
       }
-      set isFullStateOnly(kk) {
-        this.flags = kk ? this.flags | IG : this.flags & ~IG
+      set isFullStateOnly(FF) {
+        this.flags = FF ? this.flags | gy : this.flags & ~gy
       }
       get isStreamCollection() {
         return 0 !== (64 & this.flags)
       }
-      set isStreamCollection(kk) {
-        this.flags = kk ? 64 | this.flags : -65 & this.flags
+      set isStreamCollection(FF) {
+        this.flags = FF ? 64 | this.flags : -65 & this.flags
       }
       get needsRestage() {
-        return 0 !== (this.flags & TG)
+        return 0 !== (this.flags & fy)
       }
-      set needsRestage(kk) {
-        this.flags = kk ? this.flags | TG : -129 & this.flags
+      set needsRestage(FF) {
+        this.flags = FF ? this.flags | fy : -129 & this.flags
       }
       get hasFilteredFields() {
         return this.isFiltered || this.encDescriptor.hasAnyView
       }
       ensureUnreliableRecorder() {
-        return void 0 === this.unreliableRecorder && (this.unreliableRecorder = this._isSchema ? new rm(this.metadata?.[Ik] ?? 0) : new sm), this.unreliableRecorder
+        return void 0 === this.unreliableRecorder && (this.unreliableRecorder = this._isSchema ? new xL(this.metadata?.[fF] ?? 0) : new TL), this.unreliableRecorder
       }
-      isFieldUnreliable(kk) {
-        const mk = this.encDescriptor;
-        return !!mk.hasAnyUnreliable && (kk < 32 ? 0 !== (mk.unreliableBitmask & 1 << kk) : Fm.hasUnreliableAtIndex(this.metadata, kk))
+      isFieldUnreliable(FF) {
+        const LF = this.encDescriptor;
+        return !!LF.hasAnyUnreliable && (FF < 32 ? 0 !== (LF.unreliableBitmask & 1 << FF) : jL.hasUnreliableAtIndex(this.metadata, FF))
       }
-      isFieldFullStateOnly(kk) {
+      isFieldFullStateOnly(FF) {
         if (this.isFullStateOnly) return !0;
-        const mk = this.encDescriptor;
-        return !!mk.hasAnyFullStateOnly && (kk < 32 ? 0 !== (mk.fullStateOnlyBitmask & 1 << kk) : Fm.hasFullStateOnlyAtIndex(this.metadata, kk))
+        const LF = this.encDescriptor;
+        return !!LF.hasAnyFullStateOnly && (FF < 32 ? 0 !== (LF.fullStateOnlyBitmask & 1 << FF) : jL.hasFullStateOnlyAtIndex(this.metadata, FF))
       }
-      isFieldStream(kk) {
-        const mk = this.encDescriptor;
-        return !!mk.hasAnyStream && (kk < 32 ? 0 !== (mk.streamBitmask & 1 << kk) : Fm.hasStreamAtIndex(this.metadata, kk))
+      isFieldStream(FF) {
+        const LF = this.encDescriptor;
+        return !!LF.hasAnyStream && (FF < 32 ? 0 !== (LF.streamBitmask & 1 << FF) : jL.hasStreamAtIndex(this.metadata, FF))
       }
-      constructor(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kk;
-        this.ref = kk, this.refTarget = mk;
-        const Gk = GG(kk);
-        this.encDescriptor = Gk, this.metadata = Gk.metadata;
-        const Qk = Gk.isSchema;
-        if (this._isSchema = Qk, this.ops = void 0, this.collDirty = void 0, this.collPureOps = void 0, Qk) {
-          const kk = this.metadata?.[Ik] ?? 0;
-          kk > 7 && (this.ops = new Uint8Array(kk + 1))
+      constructor(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FF;
+        this.ref = FF, this.refTarget = LF;
+        const yF = Fy(FF);
+        this.encDescriptor = yF, this.metadata = yF.metadata;
+        const EF = yF.isSchema;
+        if (this._isSchema = EF, this.ops = void 0, this.collDirty = void 0, this.collPureOps = void 0, EF) {
+          const FF = this.metadata?.[fF] ?? 0;
+          FF > 7 && (this.ops = new Uint8Array(FF + 1))
         } else this.collDirty = new Map
       }
-      _opAt(kk) {
-        const mk = this.ops;
-        if (void 0 !== mk) return mk[kk];
-        const Gk = (3 & kk) << 3;
-        return kk < 4 ? this.opsLow >>> Gk & 255 : this.opsHigh >>> Gk & 255
+      _opAt(FF) {
+        const LF = this.ops;
+        if (void 0 !== LF) return LF[FF];
+        const yF = (3 & FF) << 3;
+        return FF < 4 ? this.opsLow >>> yF & 255 : this.opsHigh >>> yF & 255
       }
-      _opPut(kk, mk) {
-        const Gk = this.ops;
-        if (void 0 !== Gk) return void(Gk[kk] = mk);
-        const Qk = (3 & kk) << 3,
-          hk = ~(255 << Qk);
-        kk < 4 ? this.opsLow = this.opsLow & hk | mk << Qk : this.opsHigh = this.opsHigh & hk | mk << Qk
+      _opPut(FF, LF) {
+        const yF = this.ops;
+        if (void 0 !== yF) return void(yF[FF] = LF);
+        const EF = (3 & FF) << 3,
+          VF = ~(255 << EF);
+        FF < 4 ? this.opsLow = this.opsLow & VF | LF << EF : this.opsHigh = this.opsHigh & VF | LF << EF
       }
-      _markDirty(kk) {
-        kk < 32 ? this.dirtyLow |= 1 << kk : this.dirtyHigh |= 1 << kk - 32
+      _markDirty(FF) {
+        FF < 32 ? this.dirtyLow |= 1 << FF : this.dirtyHigh |= 1 << FF - 32
       }
-      record(kk, mk) {
+      record(FF, LF) {
         if (this._isSchema) {
-          const Gk = this._opAt(kk);
-          0 === Gk ? this._opPut(kk, mk) : (Gk === hk.DELETE || Gk === hk.ADD && mk === hk.DELETE_AND_ADD) && this._opPut(kk, hk.DELETE_AND_ADD), this._markDirty(kk)
+          const yF = this._opAt(FF);
+          0 === yF ? this._opPut(FF, LF) : (yF === VF.DELETE || yF === VF.ADD && LF === VF.DELETE_AND_ADD) && this._opPut(FF, VF.DELETE_AND_ADD), this._markDirty(FF)
         } else {
-          const Gk = this.collDirty,
-            Qk = Gk.get(kk);
-          let ck;
-          ck = void 0 === Qk ? mk : Qk === hk.DELETE || Qk === hk.ADD && mk === hk.DELETE_AND_ADD ? hk.DELETE_AND_ADD : Qk, Gk.set(kk, ck)
+          const yF = this.collDirty,
+            EF = yF.get(FF);
+          let UF;
+          UF = void 0 === EF ? LF : EF === VF.DELETE || EF === VF.ADD && LF === VF.DELETE_AND_ADD ? VF.DELETE_AND_ADD : EF, yF.set(FF, UF)
         }
       }
-      recordDelete(kk, mk) {
-        this._isSchema ? (this._opPut(kk, mk), this._markDirty(kk)) : this.collDirty.set(kk, mk)
+      recordDelete(FF, LF) {
+        this._isSchema ? (this._opPut(FF, LF), this._markDirty(FF)) : this.collDirty.set(FF, LF)
       }
-      recordRaw(kk, mk) {
-        this._isSchema ? (this._opPut(kk, mk), this._markDirty(kk)) : this.collDirty.set(kk, mk)
+      recordRaw(FF, LF) {
+        this._isSchema ? (this._opPut(FF, LF), this._markDirty(FF)) : this.collDirty.set(FF, LF)
       }
-      recordPure(kk) {
+      recordPure(FF) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): pure operations are not supported");
-        (this.collPureOps ??= []).push([this.collDirty.size, kk])
+        (this.collPureOps ??= []).push([this.collDirty.size, FF])
       }
-      operationAt(kk) {
+      operationAt(FF) {
         if (this._isSchema) {
-          const mk = this._opAt(kk);
-          return 0 === mk ? void 0 : mk
+          const LF = this._opAt(FF);
+          return 0 === LF ? void 0 : LF
         }
-        return this.collDirty.get(kk)
+        return this.collDirty.get(FF)
       }
-      setOperationAt(kk, mk) {
-        if (this._isSchema) this._opPut(kk, mk);
+      setOperationAt(FF, LF) {
+        if (this._isSchema) this._opPut(FF, LF);
         else {
-          const Gk = this.collDirty;
-          Gk.has(kk) && Gk.set(kk, mk)
+          const yF = this.collDirty;
+          yF.has(FF) && yF.set(FF, LF)
         }
       }
-      forEach(kk) {
-        this.forEachWithCtx(kk, LG)
+      forEach(FF) {
+        this.forEachWithCtx(FF, Ry)
       }
-      forEachWithCtx(kk, mk) {
+      forEachWithCtx(FF, LF) {
         if (this._isSchema) {
-          let Gk = this.dirtyLow,
-            Qk = this.dirtyHigh;
-          const hk = this.ops;
-          if (void 0 !== hk) {
-            for (; 0 !== Gk;) {
-              const Qk = Gk & -Gk,
-                ck = 31 - Math.clz32(Qk);
-              Gk ^= Qk, mk(kk, ck, hk[ck])
+          let yF = this.dirtyLow,
+            EF = this.dirtyHigh;
+          const VF = this.ops;
+          if (void 0 !== VF) {
+            for (; 0 !== yF;) {
+              const EF = yF & -yF,
+                UF = 31 - Math.clz32(EF);
+              yF ^= EF, LF(FF, UF, VF[UF])
             }
-            for (; 0 !== Qk;) {
-              const Gk = Qk & -Qk,
-                ck = 31 - Math.clz32(Gk) + 32;
-              Qk ^= Gk, mk(kk, ck, hk[ck])
+            for (; 0 !== EF;) {
+              const yF = EF & -EF,
+                UF = 31 - Math.clz32(yF) + 32;
+              EF ^= yF, LF(FF, UF, VF[UF])
             }
           } else {
-            const Qk = this.opsLow,
-              hk = this.opsHigh;
-            for (; 0 !== Gk;) {
-              const ck = Gk & -Gk,
-                xk = 31 - Math.clz32(ck);
-              Gk ^= ck, mk(kk, xk, PG(Qk, hk, xk))
+            const EF = this.opsLow,
+              VF = this.opsHigh;
+            for (; 0 !== yF;) {
+              const UF = yF & -yF,
+                ZF = 31 - Math.clz32(UF);
+              yF ^= UF, LF(FF, ZF, ay(EF, VF, ZF))
             }
           }
           return
         }
-        const Gk = this.collDirty,
-          Qk = this.collPureOps;
-        if (void 0 !== Qk && Qk.length > 0) {
-          let hk = 0,
-            ck = 0;
-          for (const [xk, Hk] of Gk) {
-            for (; hk < Qk.length && Qk[hk][0] <= ck;) {
-              const Gk = Qk[hk++][1];
-              mk(kk, -Gk, Gk)
+        const yF = this.collDirty,
+          EF = this.collPureOps;
+        if (void 0 !== EF && EF.length > 0) {
+          let VF = 0,
+            UF = 0;
+          for (const [ZF, pF] of yF) {
+            for (; VF < EF.length && EF[VF][0] <= UF;) {
+              const yF = EF[VF++][1];
+              LF(FF, -yF, yF)
             }
-            mk(kk, xk, Hk), ck++
+            LF(FF, ZF, pF), UF++
           }
-          for (; hk < Qk.length;) {
-            const Gk = Qk[hk++][1];
-            mk(kk, -Gk, Gk)
+          for (; VF < EF.length;) {
+            const yF = EF[VF++][1];
+            LF(FF, -yF, yF)
           }
         } else
-          for (const [hk, ck] of Gk) mk(kk, hk, ck)
+          for (const [VF, UF] of yF) LF(FF, VF, UF)
       }
       size() {
-        return this._isSchema ? kG(this.dirtyLow) + kG(this.dirtyHigh) : this.collDirty.size + (this.collPureOps?.length ?? 0)
+        return this._isSchema ? iL(this.dirtyLow) + iL(this.dirtyHigh) : this.collDirty.size + (this.collPureOps?.length ?? 0)
       }
       has() {
         return this._isSchema ? 0 !== (this.dirtyLow | this.dirtyHigh) : this.collDirty.size > 0 || void 0 !== this.collPureOps && this.collPureOps.length > 0
@@ -3491,81 +3491,81 @@ export const modules = {
         if (void 0 !== this.root) throw new Error(`@colyseus/schema: cannot recycle an attached ChangeTree (${this.ref?.constructor?.name}). Remove the instance from its parent collection before releasing it to a pool.`);
         this.reset(), this.unreliableRecorder?.reset(), this.flags = 132, this._fullSyncGen = 0, this.parentRef = void 0, this._parentIndex = void 0, this.extraParents = void 0, this.changesNode = void 0, this.unreliableChangesNode = void 0, this.paused = !1, this.visibleViews = void 0, this.tagViews = void 0, this.subscribedViews = void 0
       }
-      insertAt(kk, mk) {
+      insertAt(FF, LF) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): insertAt is not supported");
-        const Gk = this.collDirty,
-          Qk = new Map,
-          ck = !this.paused && !this.isFullStateOnly;
-        if (kk > 0)
-          for (const [hk, xk] of Gk) hk < kk && Qk.set(hk, xk);
-        if (ck)
-          for (let xk = 0; xk < mk; xk++) Qk.set(kk + xk, hk.ADD);
-        for (const [hk, xk] of Gk) hk >= kk && Qk.set(hk + mk, xk);
-        this.collDirty = Qk, ck && this.root?.enqueueChangeTree(this)
+        const yF = this.collDirty,
+          EF = new Map,
+          UF = !this.paused && !this.isFullStateOnly;
+        if (FF > 0)
+          for (const [VF, ZF] of yF) VF < FF && EF.set(VF, ZF);
+        if (UF)
+          for (let ZF = 0; ZF < LF; ZF++) EF.set(FF + ZF, VF.ADD);
+        for (const [VF, ZF] of yF) VF >= FF && EF.set(VF + LF, ZF);
+        this.collDirty = EF, UF && this.root?.enqueueChangeTree(this)
       }
-      removeAt(kk, mk) {
+      removeAt(FF, LF) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): removeAt is not supported");
-        const Gk = this.collDirty,
-          Qk = kk + mk;
-        let hk = !1;
-        for (const xk of Gk.keys())
-          if (xk >= Qk) {
-            hk = !0;
+        const yF = this.collDirty,
+          EF = FF + LF;
+        let VF = !1;
+        for (const ZF of yF.keys())
+          if (ZF >= EF) {
+            VF = !0;
             break
-          } if (!hk) {
-          for (let mk = kk; mk < Qk; mk++) Gk.delete(mk);
+          } if (!VF) {
+          for (let LF = FF; LF < EF; LF++) yF.delete(LF);
           return
         }
-        const ck = new Map;
-        for (const [xk, Hk] of Gk) xk < kk ? ck.set(xk, Hk) : xk >= Qk && ck.set(xk - mk, Hk);
-        this.collDirty = ck
+        const UF = new Map;
+        for (const [ZF, pF] of yF) ZF < FF ? UF.set(ZF, pF) : ZF >= EF && UF.set(ZF - LF, pF);
+        this.collDirty = UF
       }
-      unshift(kk) {
-        this.insertAt(0, kk)
+      unshift(FF) {
+        this.insertAt(0, FF)
       }
-      setRoot(kk) {
-        ! function(kk, mk) {
-          kk.root = mk;
-          const Gk = mk.add(kk);
-          HG(kk, kk.parent, kk.parentIndex), Gk && pG(kk, mk, qG)
-        }(this, kk)
+      setRoot(FF) {
+        ! function(FF, LF) {
+          FF.root = LF;
+          const yF = LF.add(FF);
+          Uy(FF, FF.parent, FF.parentIndex), yF && by(FF, LF, vy)
+        }(this, FF)
       }
-      setParent(kk, mk, Gk) {
-        gG(this, kk, mk, Gk)
+      setParent(FF, LF, yF) {
+        Gy(this, FF, LF, yF)
       }
-      forEachChild(kk) {
-        pG(this, kk, lG)
+      forEachChild(FF) {
+        by(this, FF, ey)
       }
-      forEachChildWithCtx(kk, mk) {
-        pG(this, kk, mk)
+      forEachChildWithCtx(FF, LF) {
+        by(this, FF, LF)
       }
-      forEachLive(kk) {
-        xG(this, kk, cG)
+      forEachLive(FF) {
+        Vy(this, FF, Ey)
       }
-      forEachLiveWithCtx(kk, mk) {
-        xG(this, kk, mk)
+      forEachLiveWithCtx(FF, LF) {
+        Vy(this, FF, LF)
       }
-      operation(kk) {
-        this.paused || this.isFullStateOnly || (this.recordPure(kk), this.root?.enqueueChangeTree(this))
+      operation(FF) {
+        this.paused || this.isFullStateOnly || (this.recordPure(FF), this.root?.enqueueChangeTree(this))
       }
-      _routeAndRecord(kk, mk, Gk) {
-        if (!this.paused && !this.isFieldFullStateOnly(kk)) {
-          if (this.isFieldUnreliable(kk) && !this.isNew) {
-            const Qk = this.ensureUnreliableRecorder();
-            return Gk ? Qk.recordRaw(kk, mk) : Qk.record(kk, mk), void this.root?.enqueueUnreliable(this)
+      _routeAndRecord(FF, LF, yF) {
+        if (!this.paused && !this.isFieldFullStateOnly(FF)) {
+          if (this.isFieldUnreliable(FF) && !this.isNew) {
+            const EF = this.ensureUnreliableRecorder();
+            return yF ? EF.recordRaw(FF, LF) : EF.record(FF, LF), void this.root?.enqueueUnreliable(this)
           }
-          Gk ? this.recordRaw(kk, mk) : this.record(kk, mk), this.root?.enqueueChangeTree(this)
+          yF ? this.recordRaw(FF, LF) : this.record(FF, LF), this.root?.enqueueChangeTree(this)
         }
       }
-      change(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : hk.ADD;
-        this._routeAndRecord(kk, mk, !1)
+      change(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : VF.ADD;
+        this._routeAndRecord(FF, LF, !1)
       }
-      indexedOperation(kk, mk) {
-        this._routeAndRecord(kk, mk, !0)
+      indexedOperation(FF, LF) {
+        this._routeAndRecord(FF, LF, !0)
       }
-      getChange(kk) {
-        return this.operationAt(kk)
+      getChange(FF) {
+        return this.operationAt(FF)
       }
       pause() {
         this.paused = !0
@@ -3573,60 +3573,60 @@ export const modules = {
       resume() {
         this.paused = !1
       }
-      untracked(kk) {
-        const mk = this.paused;
+      untracked(FF) {
+        const LF = this.paused;
         this.paused = !0;
         try {
-          return kk()
+          return FF()
         } finally {
-          this.paused = mk
+          this.paused = LF
         }
       }
-      markDirty(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : hk.ADD;
-        const Gk = this.paused;
+      markDirty(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : VF.ADD;
+        const yF = this.paused;
         this.paused = !1;
         try {
-          this.change(kk, mk)
+          this.change(FF, LF)
         } finally {
-          this.paused = Gk
+          this.paused = yF
         }
       }
-      getValue(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.refTarget[Mk](kk, mk)
+      getValue(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.refTarget[AF](FF, LF)
       }
-      delete(kk, mk) {
-        if (void 0 === kk) {
+      delete(FF, LF) {
+        if (void 0 === FF) {
           try {
-            throw new Error(`@colyseus/schema ${this.ref.constructor.name}: trying to delete non-existing index '${kk}'`)
-          } catch (Hh) {
-            console.warn(Hh)
+            throw new Error(`@colyseus/schema ${this.ref.constructor.name}: trying to delete non-existing index '${FF}'`)
+          } catch (UV) {
+            console.warn(UV)
           }
           return
         }
-        if (this.paused || this.isFieldFullStateOnly(kk)) return this.getValue(kk);
-        const Gk = this.isFieldUnreliable(kk) && !this.isNew;
-        Gk ? this.ensureUnreliableRecorder().recordDelete(kk, mk ?? hk.DELETE) : this.recordDelete(kk, mk ?? hk.DELETE);
-        const Qk = this.getValue(kk);
-        return Qk && Qk[Xk] && this.root?.remove(Qk[Xk]), Gk ? this.root?.enqueueUnreliable(this) : this.root?.enqueueChangeTree(this), Qk
+        if (this.paused || this.isFieldFullStateOnly(FF)) return this.getValue(FF);
+        const yF = this.isFieldUnreliable(FF) && !this.isNew;
+        yF ? this.ensureUnreliableRecorder().recordDelete(FF, LF ?? VF.DELETE) : this.recordDelete(FF, LF ?? VF.DELETE);
+        const EF = this.getValue(FF);
+        return EF && EF[GF] && this.root?.remove(EF[GF]), yF ? this.root?.enqueueUnreliable(this) : this.root?.enqueueChangeTree(this), EF
       }
       endEncode() {
-        this.reset(), this.changesNode = void 0, this._isSchema || this.refTarget[lk]?.(), this.isNew = !1
+        this.reset(), this.changesNode = void 0, this._isSchema || this.refTarget[vF]?.(), this.isNew = !1
       }
       endEncodeUnreliable() {
-        this.unreliableRecorder?.reset(), this.unreliableChangesNode = void 0, this._isSchema || this.refTarget[lk]?.()
+        this.unreliableRecorder?.reset(), this.unreliableChangesNode = void 0, this._isSchema || this.refTarget[vF]?.()
       }
       discard() {
-        this._isSchema || this.refTarget[lk]?.(), this.reset(), this.unreliableRecorder?.reset()
+        this._isSchema || this.refTarget[vF]?.(), this.reset(), this.unreliableRecorder?.reset()
       }
       discardAll() {
-        const kk = kk => {
-          if (kk < 0) return;
-          const mk = this.getValue(kk);
-          mk && mk[Xk] && mk[Xk].discardAll()
+        const FF = FF => {
+          if (FF < 0) return;
+          const LF = this.getValue(FF);
+          LF && LF[GF] && LF[GF].discardAll()
         };
-        this.forEach(kk), this.unreliableRecorder?.forEach(kk), this.discard()
+        this.forEach(FF), this.unreliableRecorder?.forEach(FF), this.discard()
       }
       get changed() {
         return this.has() || (this.unreliableRecorder?.has() ?? !1)
@@ -3637,89 +3637,89 @@ export const modules = {
       get parentIndex() {
         return this._parentIndex
       }
-      addParent(kk, mk) {
-        ! function(kk, mk, Gk) {
-          if (kk.parentRef) {
-            if (kk.parentRef[Xk] === mk[Xk]) return void(kk._parentIndex = Gk);
-            if (QG(kk, ((kk, Gk) => kk[Xk] === mk[Xk]))) return void(kk._parentIndex = Gk)
+      addParent(FF, LF) {
+        ! function(FF, LF, yF) {
+          if (FF.parentRef) {
+            if (FF.parentRef[GF] === LF[GF]) return void(FF._parentIndex = yF);
+            if (Ly(FF, ((FF, yF) => FF[GF] === LF[GF]))) return void(FF._parentIndex = yF)
           }
-          void 0 === kk.parentRef ? (kk.parentRef = mk, kk._parentIndex = Gk) : (kk.extraParents = {
-            ref: kk.parentRef,
-            index: kk._parentIndex,
-            next: kk.extraParents
-          }, kk.parentRef = mk, kk._parentIndex = Gk)
-        }(this, kk, mk)
+          void 0 === FF.parentRef ? (FF.parentRef = LF, FF._parentIndex = yF) : (FF.extraParents = {
+            ref: FF.parentRef,
+            index: FF._parentIndex,
+            next: FF.extraParents
+          }, FF.parentRef = LF, FF._parentIndex = yF)
+        }(this, FF, LF)
       }
-      setParentIndex(kk, mk) {
-        ! function(kk, mk, Gk) {
-          if (void 0 !== kk.extraParents)
-            if (kk.parentRef[Xk] !== mk[Xk]) {
-              for (let Qk = kk.extraParents; void 0 !== Qk; Qk = Qk.next)
-                if (Qk.ref[Xk] === mk[Xk]) return void(Qk.index = Gk)
-            } else kk._parentIndex = Gk;
-          else kk._parentIndex = Gk
-        }(this, kk, mk)
+      setParentIndex(FF, LF) {
+        ! function(FF, LF, yF) {
+          if (void 0 !== FF.extraParents)
+            if (FF.parentRef[GF] !== LF[GF]) {
+              for (let EF = FF.extraParents; void 0 !== EF; EF = EF.next)
+                if (EF.ref[GF] === LF[GF]) return void(EF.index = yF)
+            } else FF._parentIndex = yF;
+          else FF._parentIndex = yF
+        }(this, FF, LF)
       }
       removeParent() {
-        return function(kk, mk) {
-          if (kk.parentRef && kk.parentRef[Xk] === mk[Xk]) return kk.extraParents ? (kk.parentRef = kk.extraParents.ref, kk._parentIndex = kk.extraParents.index, kk.extraParents = kk.extraParents.next) : (kk.parentRef = void 0, kk._parentIndex = void 0), !0;
-          let Gk = kk.extraParents,
-            Qk = null;
-          for (; Gk;) {
-            if (Gk.ref[Xk] === mk[Xk]) return Qk ? Qk.next = Gk.next : kk.extraParents = Gk.next, !0;
-            Qk = Gk, Gk = Gk.next
+        return function(FF, LF) {
+          if (FF.parentRef && FF.parentRef[GF] === LF[GF]) return FF.extraParents ? (FF.parentRef = FF.extraParents.ref, FF._parentIndex = FF.extraParents.index, FF.extraParents = FF.extraParents.next) : (FF.parentRef = void 0, FF._parentIndex = void 0), !0;
+          let yF = FF.extraParents,
+            EF = null;
+          for (; yF;) {
+            if (yF.ref[GF] === LF[GF]) return EF ? EF.next = yF.next : FF.extraParents = yF.next, !0;
+            EF = yF, yF = yF.next
           }
-          return void 0 === kk.parentRef
+          return void 0 === FF.parentRef
         }(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.parent)
       }
-      findParent(kk) {
-        return function(kk, mk) {
-          if (void 0 !== kk.parentRef && mk(kk.parentRef, kk._parentIndex)) return {
-            ref: kk.parentRef,
-            index: kk._parentIndex
+      findParent(FF) {
+        return function(FF, LF) {
+          if (void 0 !== FF.parentRef && LF(FF.parentRef, FF._parentIndex)) return {
+            ref: FF.parentRef,
+            index: FF._parentIndex
           };
-          for (let Gk = kk.extraParents; void 0 !== Gk; Gk = Gk.next)
-            if (mk(Gk.ref, Gk.index)) return {
-              ref: Gk.ref,
-              index: Gk.index
+          for (let yF = FF.extraParents; void 0 !== yF; yF = yF.next)
+            if (LF(yF.ref, yF.index)) return {
+              ref: yF.ref,
+              index: yF.index
             }
-        }(this, kk)
+        }(this, FF)
       }
-      hasParent(kk) {
-        return QG(this, kk)
+      hasParent(FF) {
+        return Ly(this, FF)
       }
-      indexInParent(kk) {
-        return function(kk, mk) {
-          if (kk.parentRef && kk.parentRef[Xk] === mk[Xk]) return kk._parentIndex;
-          for (let Gk = kk.extraParents; void 0 !== Gk; Gk = Gk.next)
-            if (Gk.ref[Xk] === mk[Xk]) return Gk.index
-        }(this, kk)
+      indexInParent(FF) {
+        return function(FF, LF) {
+          if (FF.parentRef && FF.parentRef[GF] === LF[GF]) return FF._parentIndex;
+          for (let yF = FF.extraParents; void 0 !== yF; yF = yF.next)
+            if (yF.ref[GF] === LF[GF]) return yF.index
+        }(this, FF)
       }
       getAllParents() {
-        return function(kk) {
-          const mk = [];
-          kk.parentRef && mk.push({
-            ref: kk.parentRef,
-            index: kk._parentIndex
+        return function(FF) {
+          const LF = [];
+          FF.parentRef && LF.push({
+            ref: FF.parentRef,
+            index: FF._parentIndex
           });
-          let Gk = kk.extraParents;
-          for (; Gk;) mk.push({
-            ref: Gk.ref,
-            index: Gk.index
-          }), Gk = Gk.next;
-          return mk
+          let yF = FF.extraParents;
+          for (; yF;) LF.push({
+            ref: yF.ref,
+            index: yF.index
+          }), yF = yF.next;
+          return LF
         }(this)
       }
     }
-    class DG {
+    class Py {
       ref;
       root = void 0;
       parentRef = void 0;
       paused = !1;
       isNew = !1;
       flags = 0;
-      constructor(kk) {
-        this.ref = kk
+      constructor(FF) {
+        this.ref = FF
       }
       change() {}
       delete() {}
@@ -3738,606 +3738,606 @@ export const modules = {
       discardAll() {}
       pause() {}
       resume() {}
-      untracked(kk) {
-        return kk()
+      untracked(FF) {
+        return FF()
       }
       markDirty() {}
-      forEachChild(kk) {
-        const mk = this.ref;
-        if (mk[Uk]) {
-          if ("string" !== typeof mk[Uk])
-            for (const [Gk, Qk] of mk.entries()) Qk && kk(Qk[Xk], mk._collectionIndexes?.[Gk] ?? Gk);
+      forEachChild(FF) {
+        const LF = this.ref;
+        if (LF[eF]) {
+          if ("string" !== typeof LF[eF])
+            for (const [yF, EF] of LF.entries()) EF && FF(EF[GF], LF._collectionIndexes?.[yF] ?? yF);
           return
         }
-        const Gk = mk.constructor,
-          Qk = Gk?.[Symbol.metadata];
-        if (!Qk) return;
-        const hk = Qk[Tk] ?? [];
-        for (let ck = 0; ck < hk.length; ck++) {
-          const Gk = hk[ck],
-            xk = mk[Qk[Gk].name];
-          xk && kk(xk[Xk], Gk)
+        const yF = LF.constructor,
+          EF = yF?.[Symbol.metadata];
+        if (!EF) return;
+        const VF = EF[tF] ?? [];
+        for (let UF = 0; UF < VF.length; UF++) {
+          const yF = VF[UF],
+            ZF = LF[EF[yF].name];
+          ZF && FF(ZF[GF], yF)
         }
       }
-      forEachChildWithCtx(kk, mk) {
-        this.forEachChild(((Gk, Qk) => mk(kk, Gk, Qk)))
+      forEachChildWithCtx(FF, LF) {
+        this.forEachChild(((yF, EF) => LF(FF, yF, EF)))
       }
       forEachLive() {}
       forEachLiveWithCtx() {}
       forEach() {}
     }
 
-    function aG(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kk;
-      var Gk;
-      Object.defineProperty(kk, Xk, {
-        value: (Gk = mk, new DG(Gk)),
+    function ny(FF) {
+      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FF;
+      var yF;
+      Object.defineProperty(FF, GF, {
+        value: (yF = LF, new Py(yF)),
         enumerable: !1,
         writable: !0
       })
     }
 
-    function wG(kk, mk, Gk, Qk, ck, xk, Jk) {
-      void 0 !== Jk ? Jk(mk, Qk, xk) : "string" === typeof Gk ? Gm[Gk]?.(mk, Qk, xk) : null != Gk[Symbol.metadata] ? (Gm.number(mk, Qk[Hk], xk), (ck & hk.ADD) === hk.ADD && kk.tryEncodeTypeId(mk, Gk, Qk.constructor, xk)) : Gm.number(mk, Qk[Hk], xk)
+    function Iy(FF, LF, yF, EF, UF, ZF, uF) {
+      void 0 !== uF ? uF(LF, EF, ZF) : "string" === typeof yF ? LL[yF]?.(LF, EF, ZF) : null != yF[Symbol.metadata] ? (LL.number(LF, EF[pF], ZF), (UF & VF.ADD) === VF.ADD && FF.tryEncodeTypeId(LF, yF, EF.constructor, ZF)) : LL.number(LF, EF[pF], ZF)
     }
-    const EG = function(kk, mk, Gk, Qk, ck, xk, Hk, Jk) {
-        if (mk[xk.offset++] = 255 & (Qk | ck), ck === hk.DELETE) return;
-        const dk = Gk.encDescriptor,
-          Zk = Gk.ref,
-          jk = Zk[Ck][Qk] ?? Zk[dk.names[Qk]];
-        wG(kk, mk, dk.types[Qk], jk, ck, xk, dk.encoders[Qk])
+    const Dy = function(FF, LF, yF, EF, UF, ZF, pF, uF) {
+        if (LF[ZF.offset++] = 255 & (EF | UF), UF === VF.DELETE) return;
+        const HF = yF.encDescriptor,
+          NF = yF.ref,
+          rF = NF[wF][EF] ?? NF[HF.names[EF]];
+        Iy(FF, LF, HF.types[EF], rF, UF, ZF, HF.encoders[EF])
       },
-      YG = function(kk, mk, Gk, Qk, ck, xk) {
-        if (mk[xk.offset++] = 255 & ck, Gm.number(mk, Qk, xk), ck === hk.DELETE) return;
-        const Hk = Gk.ref;
-        if ((ck & hk.ADD) === hk.ADD) {
-          const kk = Hk.$indexes.get(Qk);
-          Gm.string(mk, kk, xk)
+      Wy = function(FF, LF, yF, EF, UF, ZF) {
+        if (LF[ZF.offset++] = 255 & UF, LL.number(LF, EF, ZF), UF === VF.DELETE) return;
+        const pF = yF.ref;
+        if ((UF & VF.ADD) === VF.ADD) {
+          const FF = pF.$indexes.get(EF);
+          LL.string(LF, FF, ZF)
         }
-        wG(kk, mk, Hk[Uk], Hk[Mk](Qk), ck, xk)
+        Iy(FF, LF, pF[eF], pF[AF](EF), UF, ZF)
       },
-      OG = function(kk, mk, Gk, Qk, ck, xk) {
-        if (mk[xk.offset++] = 255 & ck, Gm.number(mk, Qk, xk), ck === hk.DELETE) return;
-        const Hk = Gk.ref;
-        wG(kk, mk, Hk[Uk], Hk[Mk](Qk), ck, xk)
+      Ky = function(FF, LF, yF, EF, UF, ZF) {
+        if (LF[ZF.offset++] = 255 & UF, LL.number(LF, EF, ZF), UF === VF.DELETE) return;
+        const pF = yF.ref;
+        Iy(FF, LF, pF[eF], pF[AF](EF), UF, ZF)
       },
-      KG = function(kk, mk, Gk, Qk, ck, xk) {
-        const Hk = Gk.ref;
-        (ck & hk.ADD) === hk.ADD && "function" === typeof Hk.set ? YG(kk, mk, Gk, Qk, ck, xk) : OG(kk, mk, Gk, Qk, ck, xk)
+      cy = function(FF, LF, yF, EF, UF, ZF) {
+        const pF = yF.ref;
+        (UF & VF.ADD) === VF.ADD && "function" === typeof pF.set ? Wy(FF, LF, yF, EF, UF, ZF) : Ky(FF, LF, yF, EF, UF, ZF)
       },
-      bG = function(kk, mk, Gk, Qk, ck, xk, Jk, dk) {
-        const Zk = Gk.refTarget,
-          jk = Zk[Uk],
-          nk = "string" !== typeof jk;
-        let ek;
-        if (dk && Gk.isFiltered && nk) {
-          const kk = Zk.tmpItems[Qk];
-          if (!kk) return;
-          if (ek = kk[Hk], ck === hk.DELETE) ck = hk.DELETE_BY_REFID;
-          else if ((ck & hk.ADD) === hk.ADD) ck = hk.ADD_BY_REFID;
-          else if ((ck & hk.MOVE) === hk.MOVE) return
-        } else if (ck === hk.DELETE && nk) {
-          const kk = Zk.tmpItems[Qk];
-          if (!kk) return;
-          ek = kk[Hk], ck = hk.DELETE_BY_REFID
-        } else ek = Qk;
-        if (mk[xk.offset++] = 255 & ck, Gm.number(mk, ek, xk), ck === hk.DELETE || ck === hk.DELETE_BY_REFID) return;
-        wG(kk, mk, jk, Zk[Mk](Qk, Jk), ck, xk)
+      my = function(FF, LF, yF, EF, UF, ZF, uF, HF) {
+        const NF = yF.refTarget,
+          rF = NF[eF],
+          CF = "string" !== typeof rF;
+        let JF;
+        if (HF && yF.isFiltered && CF) {
+          const FF = NF.tmpItems[EF];
+          if (!FF) return;
+          if (JF = FF[pF], UF === VF.DELETE) UF = VF.DELETE_BY_REFID;
+          else if ((UF & VF.ADD) === VF.ADD) UF = VF.ADD_BY_REFID;
+          else if ((UF & VF.MOVE) === VF.MOVE) return
+        } else if (UF === VF.DELETE && CF) {
+          const FF = NF.tmpItems[EF];
+          if (!FF) return;
+          JF = FF[pF], UF = VF.DELETE_BY_REFID
+        } else JF = EF;
+        if (LF[ZF.offset++] = 255 & UF, LL.number(LF, JF, ZF), UF === VF.DELETE || UF === VF.DELETE_BY_REFID) return;
+        Iy(FF, LF, rF, NF[AF](EF, uF), UF, ZF)
       };
 
-    function tG(kk, mk, Gk, Qk, ck, xk, Jk) {
-      const dk = kk.resyncVisited;
-      let Zk = dk.get(kk.currentRefId);
-      if (void 0 === Zk && dk.set(kk.currentRefId, Zk = new Set), Zk.add(Qk), void 0 !== ck && Gk === hk.ADD && ck !== xk) {
-        const Gk = ck[Hk];
-        void 0 !== Gk && (kk.root.removeRef(Gk), Jk?.push({
-          ref: mk,
-          refId: kk.currentRefId,
-          op: hk.DELETE,
-          dynamicIndex: Qk,
+    function hy(FF, LF, yF, EF, UF, ZF, uF) {
+      const HF = FF.resyncVisited;
+      let NF = HF.get(FF.currentRefId);
+      if (void 0 === NF && HF.set(FF.currentRefId, NF = new Set), NF.add(EF), void 0 !== UF && yF === VF.ADD && UF !== ZF) {
+        const yF = UF[pF];
+        void 0 !== yF && (FF.root.removeRef(yF), uF?.push({
+          ref: LF,
+          refId: FF.currentRefId,
+          op: VF.DELETE,
+          dynamicIndex: EF,
           value: void 0,
-          previousValue: ck
+          previousValue: UF
         }))
       }
     }
 
-    function BG(kk, mk, Gk, Qk) {
-      const hk = mk[Hk];
-      if (void 0 === hk || Gk.has(hk)) return;
-      Gk.add(hk);
-      const ck = mk.constructor[Symbol.metadata],
-        xk = ck?.[Tk];
-      if (void 0 === xk) return;
-      const Jk = ck[Dk];
-      for (let Hk = 0; Hk < xk.length; Hk++) {
-        const hk = xk[Hk];
-        if (void 0 !== Jk && Jk.includes(hk)) continue;
-        const dk = ck[hk],
-          Zk = mk[dk.name];
-        Zk && (SQ.is(dk.type) ? BG(kk, Zk, Gk, Qk) : NG(kk, Zk, Gk, Qk))
+    function zy(FF, LF, yF, EF) {
+      const VF = LF[pF];
+      if (void 0 === VF || yF.has(VF)) return;
+      yF.add(VF);
+      const UF = LF.constructor[Symbol.metadata],
+        ZF = UF?.[tF];
+      if (void 0 === ZF) return;
+      const uF = UF[nF];
+      for (let pF = 0; pF < ZF.length; pF++) {
+        const VF = ZF[pF];
+        if (void 0 !== uF && uF.includes(VF)) continue;
+        const HF = UF[VF],
+          NF = LF[HF.name];
+        NF && (XE.is(HF.type) ? zy(FF, NF, yF, EF) : By(FF, NF, yF, EF))
       }
     }
 
-    function NG(kk, mk, Gk, Qk) {
-      const ck = mk[gk] ?? mk,
-        xk = ck[Hk];
-      if (void 0 === xk || Gk.has(xk)) return;
-      Gk.add(xk);
-      const Jk = kk.resyncVisited.get(xk);
-      if (void 0 === Jk) return;
-      const dk = kk.root;
-      ck[ek](Jk, ((kk, Gk) => {
-        Qk?.push({
-          ref: mk,
-          refId: xk,
-          op: hk.DELETE,
-          dynamicIndex: Gk,
+    function By(FF, LF, yF, EF) {
+      const UF = LF[bF] ?? LF,
+        ZF = UF[pF];
+      if (void 0 === ZF || yF.has(ZF)) return;
+      yF.add(ZF);
+      const uF = FF.resyncVisited.get(ZF);
+      if (void 0 === uF) return;
+      const HF = FF.root;
+      UF[JF](uF, ((FF, yF) => {
+        EF?.push({
+          ref: LF,
+          refId: ZF,
+          op: VF.DELETE,
+          dynamicIndex: yF,
           value: void 0,
-          previousValue: kk
+          previousValue: FF
         });
-        const ck = kk?.[Hk];
-        void 0 !== ck && dk.removeRef(ck)
-      }), (mk => {
-        SQ.isSchema(mk) && BG(kk, mk, Gk, Qk)
+        const UF = FF?.[pF];
+        void 0 !== UF && HF.removeRef(UF)
+      }), (LF => {
+        XE.isSchema(LF) && zy(FF, LF, yF, EF)
       }))
     }
-    const WG = 1,
-      VG = 2,
-      zG = 3,
-      AG = 4,
-      yG = 5;
+    const oy = 1,
+      sy = 2,
+      Sy = 3,
+      ly = 4,
+      Oy = 5;
 
-    function FG(kk, mk, Gk, Qk, ck, xk, Jk, dk, Zk) {
-      const jk = kk.root;
-      let Mk;
-      if ((mk & hk.DELETE) === hk.DELETE) {
-        const kk = ck?.[Hk];
-        void 0 !== kk && jk.removeRef(kk), mk !== hk.DELETE_AND_ADD && Gk[nk](Qk), Mk = void 0
+    function jy(FF, LF, yF, EF, UF, ZF, uF, HF, NF) {
+      const rF = FF.root;
+      let AF;
+      if ((LF & VF.DELETE) === VF.DELETE) {
+        const FF = UF?.[pF];
+        void 0 !== FF && rF.removeRef(FF), LF !== VF.DELETE_AND_ADD && yF[CF](EF), AF = void 0
       }
-      if (mk === hk.DELETE);
-      else if ("string" === typeof xk) Mk = qm[xk](Jk, dk);
-      else if (Om(xk)) Mk = function(kk, mk, Gk) {
-        return bm(kk, (0, qm[kk.wire])(mk, Gk))
-      }(xk.quantized, Jk, dk);
-      else if (SQ.is(xk)) {
-        const Gk = qm.number(Jk, dk);
-        if (Mk = jk.refs.get(Gk), (mk & hk.ADD) === hk.ADD) {
-          const Qk = kk.getInstanceType(Jk, dk, xk);
-          Mk || (Mk = kk.createInstanceOfType(Qk)), jk.addRef(Gk, Mk, Mk !== ck || mk === hk.DELETE_AND_ADD && Mk === ck)
+      if (LF === VF.DELETE);
+      else if ("string" === typeof ZF) AF = QL[ZF](uF, HF);
+      else if (KL(ZF)) AF = function(FF, LF, yF) {
+        return mL(FF, (0, QL[FF.wire])(LF, yF))
+      }(ZF.quantized, uF, HF);
+      else if (XE.is(ZF)) {
+        const yF = QL.number(uF, HF);
+        if (AF = rF.refs.get(yF), (LF & VF.ADD) === VF.ADD) {
+          const EF = FF.getInstanceType(uF, HF, ZF);
+          AF || (AF = FF.createInstanceOfType(EF)), rF.addRef(yF, AF, AF !== UF || LF === VF.DELETE_AND_ADD && AF === UF)
         }
       } else {
-        const Gk = (ek = Object.keys(xk)[0], Cm[ek]),
-          Qk = qm.number(Jk, dk);
-        null !== kk.resyncVisited && function(kk, mk) {
-          const Gk = kk.resyncVisited;
-          Gk.has(mk) || Gk.set(mk, new Set)
-        }(kk, Qk);
-        const nk = jk.refs.has(Qk) ? ck || jk.refs.get(Qk) : Gk.constructor.initializeForDecoder();
-        if (Mk = nk.clone(!0), Mk[Uk] = Object.values(xk)[0], ck) {
-          let kk = ck[Hk];
-          if (void 0 !== kk && Qk !== kk) {
-            (mk & hk.DELETE) !== hk.DELETE && jk.removeRef(kk);
-            const Gk = ck.entries();
-            let Qk;
+        const yF = (JF = Object.keys(ZF)[0], ML[JF]),
+          EF = QL.number(uF, HF);
+        null !== FF.resyncVisited && function(FF, LF) {
+          const yF = FF.resyncVisited;
+          yF.has(LF) || yF.set(LF, new Set)
+        }(FF, EF);
+        const CF = rF.refs.has(EF) ? UF || rF.refs.get(EF) : yF.constructor.initializeForDecoder();
+        if (AF = CF.clone(!0), AF[eF] = Object.values(ZF)[0], UF) {
+          let FF = UF[pF];
+          if (void 0 !== FF && EF !== FF) {
+            (LF & VF.DELETE) !== VF.DELETE && rF.removeRef(FF);
+            const yF = UF.entries();
+            let EF;
             for (;
-              (Qk = Gk.next()) && !Qk.done;) {
-              const [mk, Gk] = Qk.value;
-              "object" === typeof Gk && (kk = Gk[Hk]), Zk?.push({
-                ref: ck,
-                refId: kk,
-                op: hk.DELETE,
-                field: mk,
+              (EF = yF.next()) && !EF.done;) {
+              const [LF, yF] = EF.value;
+              "object" === typeof yF && (FF = yF[pF]), NF?.push({
+                ref: UF,
+                refId: FF,
+                op: VF.DELETE,
+                field: LF,
                 value: void 0,
-                previousValue: Gk
+                previousValue: yF
               })
             }
           }
         }
-        jk.addRef(Qk, Mk, nk !== ck || mk === hk.DELETE_AND_ADD && nk === ck)
+        rF.addRef(EF, AF, CF !== UF || LF === VF.DELETE_AND_ADD && CF === UF)
       }
-      var ek;
-      return Mk
+      var JF;
+      return AF
     }
-    const fG = function(kk, mk, Gk, Qk, hk) {
-        const ck = mk[Gk.offset++],
-          xk = Qk.constructor[Symbol.metadata],
-          Hk = ck >> 6 << 6,
-          Jk = ck % (Hk || 255),
-          dk = xk[Jk];
-        if (void 0 === dk) return console.warn("@colyseus/schema: field not defined at", {
-          index: Jk,
-          ref: Qk.constructor.name,
-          metadata: xk
+    const Yy = function(FF, LF, yF, EF, VF) {
+        const UF = LF[yF.offset++],
+          ZF = EF.constructor[Symbol.metadata],
+          pF = UF >> 6 << 6,
+          uF = UF % (pF || 255),
+          HF = ZF[uF];
+        if (void 0 === HF) return console.warn("@colyseus/schema: field not defined at", {
+          index: uF,
+          ref: EF.constructor.name,
+          metadata: ZF
         }), -1;
-        const Zk = !0 === dk.deprecated,
-          jk = Zk ? void 0 : Qk[Mk](Jk),
-          nk = FG(kk, Hk, Qk, Jk, jk, dk.type, mk, Gk, hk);
-        Zk || (null !== nk && void 0 !== nk && (Qk[dk.name] = nk), jk !== nk && hk?.push({
-          ref: Qk,
-          refId: kk.currentRefId,
-          op: Hk,
-          field: dk.name,
-          value: nk,
-          previousValue: jk
+        const NF = !0 === HF.deprecated,
+          rF = NF ? void 0 : EF[AF](uF),
+          CF = jy(FF, pF, EF, uF, rF, HF.type, LF, yF, VF);
+        NF || (null !== CF && void 0 !== CF && (EF[HF.name] = CF), rF !== CF && VF?.push({
+          ref: EF,
+          refId: FF.currentRefId,
+          op: pF,
+          field: HF.name,
+          value: CF,
+          previousValue: rF
         }))
       },
-      rG = function(kk, mk, Gk, Qk, ck) {
-        const xk = Qk[gk] ?? Qk,
-          Hk = mk[Gk.offset++];
-        if (Hk === hk.CLEAR) return kk.removeChildRefs(xk, ck), void xk.clear();
-        const Jk = qm.number(mk, Gk),
-          dk = xk[Uk],
-          Zk = xk.constructor.COLLECTION_KIND;
-        let jk;
-        (Hk & hk.ADD) === hk.ADD ? Zk === WG ? (jk = qm.string(mk, Gk), xk.setIndex(Jk, jk)) : jk = Jk : jk = xk.getIndex(Jk);
-        const nk = xk[Mk](Jk),
-          ek = FG(kk, Hk, Qk, Jk, nk, dk, mk, Gk, ck);
-        if (null !== kk.resyncVisited && tG(kk, Qk, Hk, jk, nk, ek, ck), null !== ek && void 0 !== ek) switch (Zk) {
-          case WG:
-            xk.$items.set(jk, ek);
+      xy = function(FF, LF, yF, EF, UF) {
+        const ZF = EF[bF] ?? EF,
+          pF = LF[yF.offset++];
+        if (pF === VF.CLEAR) return FF.removeChildRefs(ZF, UF), void ZF.clear();
+        const uF = QL.number(LF, yF),
+          HF = ZF[eF],
+          NF = ZF.constructor.COLLECTION_KIND;
+        let rF;
+        (pF & VF.ADD) === VF.ADD ? NF === oy ? (rF = QL.string(LF, yF), ZF.setIndex(uF, rF)) : rF = uF : rF = ZF.getIndex(uF);
+        const CF = ZF[AF](uF),
+          JF = jy(FF, pF, EF, uF, CF, HF, LF, yF, UF);
+        if (null !== FF.resyncVisited && hy(FF, EF, pF, rF, CF, JF, UF), null !== JF && void 0 !== JF) switch (NF) {
+          case oy:
+            ZF.$items.set(rF, JF);
             break;
-          case VG:
-            xk.$setAt(Jk, ek, null !== kk.resyncVisited && Hk === hk.ADD ? hk.REPLACE : Hk);
+          case sy:
+            ZF.$setAt(uF, JF, null !== FF.resyncVisited && pF === VF.ADD ? VF.REPLACE : pF);
             break;
-          case zG:
-          case AG:
-          case yG:
-            xk.$items.has(Jk) || (xk.$items.set(Jk, ek), "number" === typeof xk.$refId && Jk >= xk.$refId && (xk.$refId = Jk + 1));
+          case Sy:
+          case ly:
+          case Oy:
+            ZF.$items.has(uF) || (ZF.$items.set(uF, JF), "number" === typeof ZF.$refId && uF >= ZF.$refId && (ZF.$refId = uF + 1));
             break;
           default:
-            console.warn(`@colyseus/schema: missing COLLECTION_KIND on ${xk.constructor?.name} \u2014 item at index ${Jk} was not stored.`)
+            console.warn(`@colyseus/schema: missing COLLECTION_KIND on ${ZF.constructor?.name} \u2014 item at index ${uF} was not stored.`)
         }
-        nk !== ek && ck?.push({
-          ref: Qk,
-          refId: kk.currentRefId,
-          op: Hk,
-          dynamicIndex: jk,
-          value: ek,
-          previousValue: nk
+        CF !== JF && UF?.push({
+          ref: EF,
+          refId: FF.currentRefId,
+          op: pF,
+          dynamicIndex: rF,
+          value: JF,
+          previousValue: CF
         })
       },
-      sG = function(kk, mk, Gk, Qk, ck) {
-        const xk = Qk[gk] ?? Qk;
-        let Hk, Jk = mk[Gk.offset++];
-        if (Jk === hk.CLEAR) return kk.removeChildRefs(xk, ck), void xk.clear();
-        if (Jk === hk.REVERSE) return void xk.items.reverse();
-        if (Jk === hk.DELETE_BY_REFID) {
-          const Jk = qm.number(mk, Gk),
-            dk = kk.root.refs.get(Jk);
-          if (void 0 === dk) return;
-          if (kk.root.removeRef(Jk), Hk = xk.findIndex((kk => kk === dk)), -1 === Hk) return;
-          return xk[nk](Hk), void ck?.push({
-            ref: Qk,
-            refId: kk.currentRefId,
-            op: hk.DELETE,
-            dynamicIndex: Hk,
+      Ty = function(FF, LF, yF, EF, UF) {
+        const ZF = EF[bF] ?? EF;
+        let pF, uF = LF[yF.offset++];
+        if (uF === VF.CLEAR) return FF.removeChildRefs(ZF, UF), void ZF.clear();
+        if (uF === VF.REVERSE) return void ZF.items.reverse();
+        if (uF === VF.DELETE_BY_REFID) {
+          const uF = QL.number(LF, yF),
+            HF = FF.root.refs.get(uF);
+          if (void 0 === HF) return;
+          if (FF.root.removeRef(uF), pF = ZF.findIndex((FF => FF === HF)), -1 === pF) return;
+          return ZF[CF](pF), void UF?.push({
+            ref: EF,
+            refId: FF.currentRefId,
+            op: VF.DELETE,
+            dynamicIndex: pF,
             value: void 0,
-            previousValue: dk
+            previousValue: HF
           })
         }
-        if (Jk === hk.ADD_BY_REFID) {
-          const Qk = qm.number(mk, Gk),
-            hk = kk.root.refs.get(Qk);
-          hk && (Hk = xk.findIndex((kk => kk === hk))), -1 !== Hk && void 0 !== Hk || (Hk = xk.length)
-        } else Hk = qm.number(mk, Gk);
-        const dk = xk[Uk];
-        let Zk = Hk;
-        const jk = xk.items[Hk],
-          Mk = FG(kk, Jk, Qk, Hk, jk, dk, mk, Gk, ck);
-        null !== kk.resyncVisited && tG(kk, Qk, Jk, Hk, jk, Mk, ck), null !== Mk && void 0 !== Mk && Mk !== jk && xk.$setAt(Hk, Mk, null !== kk.resyncVisited && Jk === hk.ADD ? hk.REPLACE : Jk), jk !== Mk && ck?.push({
-          ref: Qk,
-          refId: kk.currentRefId,
-          op: Jk,
-          dynamicIndex: Zk,
-          value: Mk,
-          previousValue: jk
+        if (uF === VF.ADD_BY_REFID) {
+          const EF = QL.number(LF, yF),
+            VF = FF.root.refs.get(EF);
+          VF && (pF = ZF.findIndex((FF => FF === VF))), -1 !== pF && void 0 !== pF || (pF = ZF.length)
+        } else pF = QL.number(LF, yF);
+        const HF = ZF[eF];
+        let NF = pF;
+        const rF = ZF.items[pF],
+          AF = jy(FF, uF, EF, pF, rF, HF, LF, yF, UF);
+        null !== FF.resyncVisited && hy(FF, EF, uF, pF, rF, AF, UF), null !== AF && void 0 !== AF && AF !== rF && ZF.$setAt(pF, AF, null !== FF.resyncVisited && uF === VF.ADD ? VF.REPLACE : uF), rF !== AF && UF?.push({
+          ref: EF,
+          refId: FF.currentRefId,
+          op: uF,
+          dynamicIndex: NF,
+          value: AF,
+          previousValue: rF
         })
       };
-    class kQ extends Error {}
+    class iy extends Error {}
 
-    function mQ(kk, mk, Gk, Qk) {
-      if (!(kk instanceof mk)) throw new kQ(`a '${mk.name}' was expected, but '${kk&&kk.constructor.name}' was provided in ${Gk.constructor.name}#${Qk}`)
+    function dy(FF, LF, yF, EF) {
+      if (!(FF instanceof LF)) throw new iy(`a '${LF.name}' was expected, but '${FF&&FF.constructor.name}' was provided in ${yF.constructor.name}#${EF}`)
     }
-    const GQ = (kk, mk) => {
-        const Gk = kk.toString(),
-          Qk = mk.toString();
-        return Gk < Qk ? -1 : Gk > Qk ? 1 : 0
+    const FE = (FF, LF) => {
+        const yF = FF.toString(),
+          EF = LF.toString();
+        return yF < EF ? -1 : yF > EF ? 1 : 0
       },
-      QQ = {
-        get: (kk, mk) => "symbol" === typeof mk || isNaN(mk) ? Reflect.get(kk, mk) : kk.items[mk],
-        set: (kk, mk, Gk) => {
-          if ("symbol" !== typeof mk && !isNaN(mk)) {
-            if (void 0 === Gk || null === Gk) kk.$deleteAt(mk);
+      LE = {
+        get: (FF, LF) => "symbol" === typeof LF || isNaN(LF) ? Reflect.get(FF, LF) : FF.items[LF],
+        set: (FF, LF, yF) => {
+          if ("symbol" !== typeof LF && !isNaN(LF)) {
+            if (void 0 === yF || null === yF) FF.$deleteAt(LF);
             else {
-              let Qk;
-              if (Gk[Xk]) {
-                mQ(Gk, kk[Uk], kk, mk);
-                const ck = kk.items[mk];
-                kk.isMovingItems ? (Qk = kk.$wireIndex(Number(mk)), void 0 !== ck ? Gk[Xk].isNew ? kk[Xk].indexedOperation(Qk, hk.MOVE_AND_ADD) : (kk[Xk].getChange(Qk) & hk.DELETE) === hk.DELETE ? kk[Xk].indexedOperation(Qk, hk.DELETE_AND_MOVE) : kk[Xk].indexedOperation(Qk, hk.MOVE) : Gk[Xk].isNew && kk[Xk].indexedOperation(Qk, hk.ADD), Gk[Xk].setParent(kk, kk[Xk].root, Qk)) : Qk = kk.$changeAt(Number(mk), Gk), void 0 !== ck && ck[Xk].root?.remove(ck[Xk])
-              } else Qk = kk.$changeAt(Number(mk), Gk);
-              kk.items[mk] = Gk, void 0 !== Qk && (kk.tmpItems[Qk] = Gk)
+              let EF;
+              if (yF[GF]) {
+                dy(yF, FF[eF], FF, LF);
+                const UF = FF.items[LF];
+                FF.isMovingItems ? (EF = FF.$wireIndex(Number(LF)), void 0 !== UF ? yF[GF].isNew ? FF[GF].indexedOperation(EF, VF.MOVE_AND_ADD) : (FF[GF].getChange(EF) & VF.DELETE) === VF.DELETE ? FF[GF].indexedOperation(EF, VF.DELETE_AND_MOVE) : FF[GF].indexedOperation(EF, VF.MOVE) : yF[GF].isNew && FF[GF].indexedOperation(EF, VF.ADD), yF[GF].setParent(FF, FF[GF].root, EF)) : EF = FF.$changeAt(Number(LF), yF), void 0 !== UF && UF[GF].root?.remove(UF[GF])
+              } else EF = FF.$changeAt(Number(LF), yF);
+              FF.items[LF] = yF, void 0 !== EF && (FF.tmpItems[EF] = yF)
             }
             return !0
           }
-          return Reflect.set(kk, mk, Gk)
+          return Reflect.set(FF, LF, yF)
         },
-        deleteProperty: (kk, mk) => ("number" === typeof mk ? kk.$deleteAt(mk) : delete kk[mk], !0),
-        has: (kk, mk) => "symbol" === typeof mk || isNaN(Number(mk)) ? Reflect.has(kk, mk) : Reflect.has(kk.items, mk)
+        deleteProperty: (FF, LF) => ("number" === typeof LF ? FF.$deleteAt(LF) : delete FF[LF], !0),
+        has: (FF, LF) => "symbol" === typeof LF || isNaN(Number(LF)) ? Reflect.has(FF, LF) : Reflect.has(FF.items, LF)
       };
-    class hQ {
-      [Xk];
-      [Hk];
-      [gk];
-      [Uk];
+    class yE {
+      [GF];
+      [pF];
+      [bF];
+      [eF];
       items = [];
       tmpItems = [];
       deletedIndexes = [];
       isMovingItems = !1;
       _needsCompaction = !1;
-      static[dk] = bG;
-      static[Zk] = sG;
-      static COLLECTION_KIND = VG;
-      static[jk](kk, mk, Gk) {
-        if (!Gk) return !0;
-        const Qk = kk[gk] ?? kk;
-        return "string" === typeof Qk[Uk] || Gk.isChangeTreeVisible(Qk.tmpItems[mk]?.[Xk])
+      static[HF] = my;
+      static[NF] = Ty;
+      static COLLECTION_KIND = sy;
+      static[rF](FF, LF, yF) {
+        if (!yF) return !0;
+        const EF = FF[bF] ?? FF;
+        return "string" === typeof EF[eF] || yF.isChangeTreeVisible(EF.tmpItems[LF]?.[GF])
       }
-      static is(kk) {
-        return Array.isArray(kk) || void 0 !== kk.array
+      static is(FF) {
+        return Array.isArray(FF) || void 0 !== FF.array
       }
-      static from(kk) {
-        return new hQ(...Array.from(kk))
+      static from(FF) {
+        return new yE(...Array.from(FF))
       }
       constructor() {
-        this[Uk] = void 0, this[gk] = this;
-        const kk = new Proxy(this, QQ);
-        return Object.defineProperty(this, Xk, {
-          value: new uG(kk, this),
+        this[eF] = void 0, this[bF] = this;
+        const FF = new Proxy(this, LE);
+        return Object.defineProperty(this, GF, {
+          value: new ky(FF, this),
           enumerable: !1,
           writable: !0
-        }), arguments.length > 0 && this.push(...arguments), kk
+        }), arguments.length > 0 && this.push(...arguments), FF
       }
       static initializeForDecoder() {
-        const kk = Object.create(hQ.prototype);
-        kk.items = [], kk.isMovingItems = !1, kk._needsCompaction = !1, kk[Uk] = void 0, kk[gk] = kk;
-        const mk = new Proxy(kk, QQ);
-        return aG(kk, mk), mk
+        const FF = Object.create(yE.prototype);
+        FF.items = [], FF.isMovingItems = !1, FF._needsCompaction = !1, FF[eF] = void 0, FF[bF] = FF;
+        const LF = new Proxy(FF, LE);
+        return ny(FF, LF), LF
       }
-      set length(kk) {
-        0 === kk ? this.clear() : kk < this.items.length ? this.splice(kk, this.length - kk) : console.warn("ArraySchema: can't set .length to a higher value than its length.")
+      set length(FF) {
+        0 === FF ? this.clear() : FF < this.items.length ? this.splice(FF, this.length - FF) : console.warn("ArraySchema: can't set .length to a higher value than its length.")
       }
       get length() {
         return this.items.length
       }
       pauseTracking() {
-        this[Xk].pause()
+        this[GF].pause()
       }
       resumeTracking() {
-        this[Xk].resume()
+        this[GF].resume()
       }
-      untracked(kk) {
-        return this[Xk].untracked(kk)
+      untracked(FF) {
+        return this[GF].untracked(FF)
       }
       get isTrackingPaused() {
-        return this[Xk].paused
+        return this[GF].paused
       }
       push() {
-        const kk = this[gk],
-          mk = kk.items,
-          Gk = kk.tmpItems,
-          Qk = kk[Xk],
-          ck = kk[Uk];
-        let xk = Gk.length;
-        for (let Hk = 0, Jk = arguments.length; Hk < Jk; Hk++, xk++) {
-          const Jk = Hk < 0 || arguments.length <= Hk ? void 0 : arguments[Hk];
-          if (void 0 === Jk || null === Jk) return;
-          "object" === typeof Jk && ck && mQ(Jk, ck, kk, Hk), Qk.indexedOperation(xk, hk.ADD), mk.push(Jk), Gk.push(Jk), Jk[Xk]?.setParent(this, Qk.root, xk)
+        const FF = this[bF],
+          LF = FF.items,
+          yF = FF.tmpItems,
+          EF = FF[GF],
+          UF = FF[eF];
+        let ZF = yF.length;
+        for (let pF = 0, uF = arguments.length; pF < uF; pF++, ZF++) {
+          const uF = pF < 0 || arguments.length <= pF ? void 0 : arguments[pF];
+          if (void 0 === uF || null === uF) return;
+          "object" === typeof uF && UF && dy(uF, UF, FF, pF), EF.indexedOperation(ZF, VF.ADD), LF.push(uF), yF.push(uF), uF[GF]?.setParent(this, EF.root, ZF)
         }
-        return xk
+        return ZF
       }
       pop() {
-        const kk = this[gk],
-          mk = kk.tmpItems,
-          Gk = kk.deletedIndexes;
-        let Qk = -1;
-        for (let ck = mk.length - 1; ck >= 0; ck--)
-          if (!0 !== Gk[ck]) {
-            Qk = ck;
+        const FF = this[bF],
+          LF = FF.tmpItems,
+          yF = FF.deletedIndexes;
+        let EF = -1;
+        for (let UF = LF.length - 1; UF >= 0; UF--)
+          if (!0 !== yF[UF]) {
+            EF = UF;
             break
-          } if (Qk < 0) return;
-        const hk = kk.$isUnsentAdd(Qk);
-        return kk[Xk].delete(Qk), hk ? kk.$cancelAdd(Qk) : Gk[Qk] = !0, kk.items.pop()
+          } if (EF < 0) return;
+        const VF = FF.$isUnsentAdd(EF);
+        return FF[GF].delete(EF), VF ? FF.$cancelAdd(EF) : yF[EF] = !0, FF.items.pop()
       }
-      at(kk) {
-        return kk < 0 && (kk += this.length), this.items[kk]
+      at(FF) {
+        return FF < 0 && (FF += this.length), this.items[FF]
       }
-      $wireIndex(kk) {
-        const mk = this.deletedIndexes;
-        if (0 === mk.length) return kk;
-        const Gk = this.tmpItems;
-        let Qk = 0;
-        for (let hk = 0; hk < Gk.length; hk++)
-          if (!0 !== mk[hk]) {
-            if (Qk === kk) return hk;
-            Qk++
-          } return Gk.length + (kk - Qk)
+      $wireIndex(FF) {
+        const LF = this.deletedIndexes;
+        if (0 === LF.length) return FF;
+        const yF = this.tmpItems;
+        let EF = 0;
+        for (let VF = 0; VF < yF.length; VF++)
+          if (!0 !== LF[VF]) {
+            if (EF === FF) return VF;
+            EF++
+          } return yF.length + (FF - EF)
       }
-      $isUnsentAdd(kk) {
-        const mk = this[Xk];
-        return 0 === (576 & mk.flags) && !mk.paused && "string" !== typeof this[Uk] && mk.operationAt(kk) === hk.ADD
+      $isUnsentAdd(FF) {
+        const LF = this[GF];
+        return 0 === (576 & LF.flags) && !LF.paused && "string" !== typeof this[eF] && LF.operationAt(FF) === VF.ADD
       }
-      $cancelAdd(kk) {
-        let mk = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        const Gk = this[Xk],
-          Qk = this.tmpItems[kk];
-        this.tmpItems.splice(kk, 1), this.deletedIndexes.length > 0 && this.deletedIndexes.splice(kk, 1), Gk.removeAt(kk, 1);
-        const hk = Qk?.[Xk];
-        void 0 !== hk && void 0 === hk.root && hk.removeParent(this), mk && this.$reindexChildren(kk)
+      $cancelAdd(FF) {
+        let LF = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        const yF = this[GF],
+          EF = this.tmpItems[FF];
+        this.tmpItems.splice(FF, 1), this.deletedIndexes.length > 0 && this.deletedIndexes.splice(FF, 1), yF.removeAt(FF, 1);
+        const VF = EF?.[GF];
+        void 0 !== VF && void 0 === VF.root && VF.removeParent(this), LF && this.$reindexChildren(FF)
       }
-      $reindexChildren(kk, mk) {
-        if (!this[Xk].hasFilteredFields) return;
-        if ("string" === typeof this[Uk]) return;
-        const Gk = this.tmpItems,
-          Qk = Gk.length;
-        if (void 0 !== mk)
-          for (; kk < Qk && Gk[kk] === mk[kk];) kk++;
-        for (let hk = kk; hk < Qk; hk++) Gk[hk]?.[Xk]?.setParentIndex(this, hk)
+      $reindexChildren(FF, LF) {
+        if (!this[GF].hasFilteredFields) return;
+        if ("string" === typeof this[eF]) return;
+        const yF = this.tmpItems,
+          EF = yF.length;
+        if (void 0 !== LF)
+          for (; FF < EF && yF[FF] === LF[FF];) FF++;
+        for (let VF = FF; VF < EF; VF++) yF[VF]?.[GF]?.setParentIndex(this, VF)
       }
-      $changeAt(kk, mk) {
-        if (void 0 === mk || null === mk) return void console.error("ArraySchema items cannot be null nor undefined; Use `splice(index, 1)` instead.");
-        if (this.items[kk] === mk) return;
-        const Gk = void 0 !== this.items[kk] ? "object" === typeof mk ? hk.DELETE_AND_ADD : hk.REPLACE : hk.ADD,
-          Qk = this.$wireIndex(kk),
-          ck = this[Xk];
-        return ck.change(Qk, Gk), mk[Xk]?.setParent(this, ck.root, Qk), Qk
+      $changeAt(FF, LF) {
+        if (void 0 === LF || null === LF) return void console.error("ArraySchema items cannot be null nor undefined; Use `splice(index, 1)` instead.");
+        if (this.items[FF] === LF) return;
+        const yF = void 0 !== this.items[FF] ? "object" === typeof LF ? VF.DELETE_AND_ADD : VF.REPLACE : VF.ADD,
+          EF = this.$wireIndex(FF),
+          UF = this[GF];
+        return UF.change(EF, yF), LF[GF]?.setParent(this, UF.root, EF), EF
       }
-      $deleteAt(kk, mk) {
-        this[Xk].delete(this.$wireIndex(kk), mk)
+      $deleteAt(FF, LF) {
+        this[GF].delete(this.$wireIndex(FF), LF)
       }
-      $setAt(kk, mk, Gk) {
-        Gk === hk.ADD && void 0 !== this.items[kk] ? this.items.splice(kk, 0, mk) : Gk === hk.DELETE_AND_MOVE ? (this.items.splice(kk, 1), this.items[kk] = mk) : (kk > this.items.length && (this._needsCompaction = !0), this.items[kk] = mk)
+      $setAt(FF, LF, yF) {
+        yF === VF.ADD && void 0 !== this.items[FF] ? this.items.splice(FF, 0, LF) : yF === VF.DELETE_AND_MOVE ? (this.items.splice(FF, 1), this.items[FF] = LF) : (FF > this.items.length && (this._needsCompaction = !0), this.items[FF] = LF)
       }
       clear() {
-        const kk = this[gk];
-        if (0 === kk.items.length) return;
-        const mk = kk[Xk];
-        mk.forEachChild(((kk, Gk) => {
-          mk.root?.remove(kk)
-        })), mk.discard(), mk.operation(hk.CLEAR), kk.items.length = 0, kk.tmpItems.length = 0
-      } [pk]() {
-        const kk = this[gk] ?? this,
-          mk = kk[Xk];
-        if (mk.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed ArraySchema (pooling not supported).");
-        const Gk = kk.items;
-        for (let Qk = 0; Qk < Gk.length; Qk++) Gk[Qk]?.[pk]?.();
-        kk.items.length = 0, kk.tmpItems.length = 0, kk.deletedIndexes.length = 0, mk.recycle(), kk[Hk] = void 0
+        const FF = this[bF];
+        if (0 === FF.items.length) return;
+        const LF = FF[GF];
+        LF.forEachChild(((FF, yF) => {
+          LF.root?.remove(FF)
+        })), LF.discard(), LF.operation(VF.CLEAR), FF.items.length = 0, FF.tmpItems.length = 0
+      } [QF]() {
+        const FF = this[bF] ?? this,
+          LF = FF[GF];
+        if (LF.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed ArraySchema (pooling not supported).");
+        const yF = FF.items;
+        for (let EF = 0; EF < yF.length; EF++) yF[EF]?.[QF]?.();
+        FF.items.length = 0, FF.tmpItems.length = 0, FF.deletedIndexes.length = 0, LF.recycle(), FF[pF] = void 0
       }
       concat() {
-        return new hQ(...this.items.concat(...arguments))
+        return new yE(...this.items.concat(...arguments))
       }
-      join(kk) {
-        return this.items.join(kk)
+      join(FF) {
+        return this.items.join(FF)
       }
       reverse() {
-        const kk = this[gk],
-          mk = kk[Xk];
-        if (mk.has() || kk.deletedIndexes.length > 0) {
-          const mk = kk.items.slice().reverse();
-          return this.clear(), this.push(...mk), this
+        const FF = this[bF],
+          LF = FF[GF];
+        if (LF.has() || FF.deletedIndexes.length > 0) {
+          const LF = FF.items.slice().reverse();
+          return this.clear(), this.push(...LF), this
         }
-        return mk.operation(hk.REVERSE), kk.items.reverse(), kk.tmpItems.reverse(), kk.$reindexChildren(0), this
+        return LF.operation(VF.REVERSE), FF.items.reverse(), FF.tmpItems.reverse(), FF.$reindexChildren(0), this
       }
       shift() {
-        const kk = this[gk],
-          mk = kk.items;
-        if (0 === mk.length) return;
-        const Gk = kk[Xk],
-          Qk = kk.deletedIndexes;
-        let ck = 0;
-        for (; !0 === Qk[ck];) ck++;
-        const xk = kk.$isUnsentAdd(ck);
-        return Gk.delete(ck, hk.DELETE), xk ? kk.$cancelAdd(ck) : Qk[ck] = !0, mk.shift()
+        const FF = this[bF],
+          LF = FF.items;
+        if (0 === LF.length) return;
+        const yF = FF[GF],
+          EF = FF.deletedIndexes;
+        let UF = 0;
+        for (; !0 === EF[UF];) UF++;
+        const ZF = FF.$isUnsentAdd(UF);
+        return yF.delete(UF, VF.DELETE), ZF ? FF.$cancelAdd(UF) : EF[UF] = !0, LF.shift()
       }
-      slice(kk, mk) {
-        const Gk = new hQ;
-        return Gk.push(...this.items.slice(kk, mk)), Gk
+      slice(FF, LF) {
+        const yF = new yE;
+        return yF.push(...this.items.slice(FF, LF)), yF
       }
       sort() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GQ;
-        const mk = this[gk];
-        mk.isMovingItems = !0;
-        const Gk = mk[Xk];
-        return mk.items.sort(kk).forEach(((kk, mk) => Gk.change(mk, hk.REPLACE))), mk.tmpItems.sort(kk), mk.$reindexChildren(0), mk.isMovingItems = !1, this
+        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : FE;
+        const LF = this[bF];
+        LF.isMovingItems = !0;
+        const yF = LF[GF];
+        return LF.items.sort(FF).forEach(((FF, LF) => yF.change(LF, VF.REPLACE))), LF.tmpItems.sort(FF), LF.$reindexChildren(0), LF.isMovingItems = !1, this
       }
-      splice(kk, mk) {
-        const Gk = this[gk],
-          Qk = Gk[Xk],
-          ck = Gk.items,
-          xk = Gk.tmpItems,
-          Hk = Gk.deletedIndexes,
-          Jk = ck.length,
-          dk = xk.length;
-        for (var Zk = arguments.length, jk = new Array(Zk > 2 ? Zk - 2 : 0), Mk = 2; Mk < Zk; Mk++) jk[Mk - 2] = arguments[Mk];
-        const nk = jk.length,
-          ek = [];
-        for (let hk = 0; hk < dk; hk++) !0 !== Hk[hk] && ek.push(hk);
-        let Uk;
-        if (Jk > kk) {
-          void 0 === mk && (mk = Jk - kk);
-          for (let ck = kk; ck < kk + mk; ck++) {
-            const kk = ek[ck],
-              mk = Gk.$isUnsentAdd(kk);
-            Qk.delete(kk, hk.DELETE), mk ? (Uk ??= []).push(kk) : Hk[kk] = !0
+      splice(FF, LF) {
+        const yF = this[bF],
+          EF = yF[GF],
+          UF = yF.items,
+          ZF = yF.tmpItems,
+          pF = yF.deletedIndexes,
+          uF = UF.length,
+          HF = ZF.length;
+        for (var NF = arguments.length, rF = new Array(NF > 2 ? NF - 2 : 0), AF = 2; AF < NF; AF++) rF[AF - 2] = arguments[AF];
+        const CF = rF.length,
+          JF = [];
+        for (let VF = 0; VF < HF; VF++) !0 !== pF[VF] && JF.push(VF);
+        let eF;
+        if (uF > FF) {
+          void 0 === LF && (LF = uF - FF);
+          for (let UF = FF; UF < FF + LF; UF++) {
+            const FF = JF[UF],
+              LF = yF.$isUnsentAdd(FF);
+            EF.delete(FF, VF.DELETE), LF ? (eF ??= []).push(FF) : pF[FF] = !0
           }
-        } else mk = 0;
-        if (nk > 0) {
-          const ck = ek[kk] ?? Jk,
-            dk = Math.min(nk, mk);
-          for (let kk = 0; kk < dk; kk++) {
-            const mk = ck + kk;
-            let Gk;
-            const Jk = void 0 !== Uk ? Uk.indexOf(mk) : -1; - 1 !== Jk ? (Uk.splice(Jk, 1), Gk = hk.ADD) : Gk = Hk[mk] ? hk.DELETE_AND_ADD : hk.ADD, Qk.indexedOperation(mk, Gk), xk[mk] = jk[kk], Hk[mk] = !1, jk[kk][Xk]?.setParent(this, Qk.root, mk)
+        } else LF = 0;
+        if (CF > 0) {
+          const UF = JF[FF] ?? uF,
+            HF = Math.min(CF, LF);
+          for (let FF = 0; FF < HF; FF++) {
+            const LF = UF + FF;
+            let yF;
+            const uF = void 0 !== eF ? eF.indexOf(LF) : -1; - 1 !== uF ? (eF.splice(uF, 1), yF = VF.ADD) : yF = pF[LF] ? VF.DELETE_AND_ADD : VF.ADD, EF.indexedOperation(LF, yF), ZF[LF] = rF[FF], pF[LF] = !1, rF[FF][GF]?.setParent(this, EF.root, LF)
           }
-          const Zk = nk - dk;
-          if (Zk > 0) {
-            const kk = ck + dk;
-            Qk.insertAt(kk, Zk);
-            for (let mk = 0; mk < Zk; mk++) jk[dk + mk][Xk]?.setParent(this, Qk.root, kk + mk);
-            Hk.length > 0 && Hk.splice(kk, 0, ...new Array(Zk).fill(!1)), xk.splice(kk, 0, ...jk.slice(dk)), Gk.$reindexChildren(kk + Zk)
+          const NF = CF - HF;
+          if (NF > 0) {
+            const FF = UF + HF;
+            EF.insertAt(FF, NF);
+            for (let LF = 0; LF < NF; LF++) rF[HF + LF][GF]?.setParent(this, EF.root, FF + LF);
+            pF.length > 0 && pF.splice(FF, 0, ...new Array(NF).fill(!1)), ZF.splice(FF, 0, ...rF.slice(HF)), yF.$reindexChildren(FF + NF)
           }
         }
-        if (void 0 !== Uk && Uk.length > 0) {
-          for (let kk = Uk.length - 1; kk >= 0; kk--) Gk.$cancelAdd(Uk[kk], !1);
-          Gk.$reindexChildren(Uk[0])
+        if (void 0 !== eF && eF.length > 0) {
+          for (let FF = eF.length - 1; FF >= 0; FF--) yF.$cancelAdd(eF[FF], !1);
+          yF.$reindexChildren(eF[0])
         }
-        return Qk.root?.enqueueChangeTree(Qk), ck.splice(kk, mk, ...jk)
+        return EF.root?.enqueueChangeTree(EF), UF.splice(FF, LF, ...rF)
       }
       unshift() {
-        const kk = this[gk],
-          mk = kk[Xk];
-        mk.unshift(arguments.length);
-        for (let Qk = 0; Qk < arguments.length; Qk++)(Qk < 0 || arguments.length <= Qk ? void 0 : arguments[Qk])?.[Xk]?.setParent(this, mk.root, Qk);
-        const Gk = kk.deletedIndexes;
-        return Gk.length > 0 && Gk.unshift(...new Array(arguments.length).fill(!1)), kk.tmpItems.unshift(...arguments), kk.$reindexChildren(arguments.length), kk.items.unshift(...arguments)
+        const FF = this[bF],
+          LF = FF[GF];
+        LF.unshift(arguments.length);
+        for (let EF = 0; EF < arguments.length; EF++)(EF < 0 || arguments.length <= EF ? void 0 : arguments[EF])?.[GF]?.setParent(this, LF.root, EF);
+        const yF = FF.deletedIndexes;
+        return yF.length > 0 && yF.unshift(...new Array(arguments.length).fill(!1)), FF.tmpItems.unshift(...arguments), FF.$reindexChildren(arguments.length), FF.items.unshift(...arguments)
       }
-      indexOf(kk, mk) {
-        return this.items.indexOf(kk, mk)
+      indexOf(FF, LF) {
+        return this.items.indexOf(FF, LF)
       }
-      lastIndexOf(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length - 1;
-        return this.items.lastIndexOf(kk, mk)
+      lastIndexOf(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length - 1;
+        return this.items.lastIndexOf(FF, LF)
       }
-      every(kk, mk) {
-        return this.items.every(kk, mk)
+      every(FF, LF) {
+        return this.items.every(FF, LF)
       }
-      some(kk, mk) {
-        return this.items.some(kk, mk)
+      some(FF, LF) {
+        return this.items.some(FF, LF)
       }
-      forEach(kk, mk) {
-        return this.items.forEach(kk, mk)
+      forEach(FF, LF) {
+        return this.items.forEach(FF, LF)
       }
-      map(kk, mk) {
-        return this.items.map(kk, mk)
+      map(FF, LF) {
+        return this.items.map(FF, LF)
       }
-      filter(kk, mk) {
-        return this.items.filter(kk, mk)
+      filter(FF, LF) {
+        return this.items.filter(FF, LF)
       }
-      reduce(kk, mk) {
+      reduce(FF, LF) {
         return this.items.reduce.apply(this.items, arguments)
       }
-      reduceRight(kk, mk) {
+      reduceRight(FF, LF) {
         return this.items.reduceRight.apply(this.items, arguments)
       }
-      find(kk, mk) {
-        return this.items.find(kk, mk)
+      find(FF, LF) {
+        return this.items.find(FF, LF)
       }
-      findIndex(kk, mk) {
-        return this.items.findIndex(kk, mk)
+      findIndex(FF, LF) {
+        return this.items.findIndex(FF, LF)
       }
-      fill(kk, mk, Gk) {
+      fill(FF, LF, yF) {
         throw new Error("ArraySchema#fill() not implemented")
       }
-      copyWithin(kk, mk, Gk) {
+      copyWithin(FF, LF, yF) {
         throw new Error("ArraySchema#copyWithin() not implemented")
       }
       toString() {
@@ -4349,7 +4349,7 @@ export const modules = {
         return this.items[Symbol.iterator]()
       }
       static get[Symbol.species]() {
-        return hQ
+        return yE
       } [Symbol.unscopables];
       entries() {
         return this.items.entries()
@@ -4360,118 +4360,118 @@ export const modules = {
       values() {
         return this.items.values()
       }
-      includes(kk, mk) {
-        return this.items.includes(kk, mk)
+      includes(FF, LF) {
+        return this.items.includes(FF, LF)
       }
-      flatMap(kk, mk) {
+      flatMap(FF, LF) {
         throw new Error("ArraySchema#flatMap() is not supported.")
       }
-      flat(kk) {
+      flat(FF) {
         throw new Error("ArraySchema#flat() is not supported.")
       }
       findLast() {
         return this.items.findLast.apply(this.items, arguments)
       }
       findLastIndex() {
-        for (var kk = arguments.length, mk = new Array(kk), Gk = 0; Gk < kk; Gk++) mk[Gk] = arguments[Gk];
+        for (var FF = arguments.length, LF = new Array(FF), yF = 0; yF < FF; yF++) LF[yF] = arguments[yF];
         return this.items.findLastIndex.apply(this.items, arguments)
       }
-      with(kk, mk) {
-        const Gk = this.items.slice();
-        return kk < 0 && (kk += this.length), Gk[kk] = mk, new hQ(...Gk)
+      with(FF, LF) {
+        const yF = this.items.slice();
+        return FF < 0 && (FF += this.length), yF[FF] = LF, new yE(...yF)
       }
       toReversed() {
         return this.items.slice().reverse()
       }
-      toSorted(kk) {
-        return this.items.slice().sort(kk)
+      toSorted(FF) {
+        return this.items.slice().sort(FF)
       }
-      toSpliced(kk, mk) {
-        for (var Gk = arguments.length, Qk = new Array(Gk > 2 ? Gk - 2 : 0), hk = 2; hk < Gk; hk++) Qk[hk - 2] = arguments[hk];
-        const ck = this.items.slice();
-        return ck.splice.apply(ck, arguments), ck
+      toSpliced(FF, LF) {
+        for (var yF = arguments.length, EF = new Array(yF > 2 ? yF - 2 : 0), VF = 2; VF < yF; VF++) EF[VF - 2] = arguments[VF];
+        const UF = this.items.slice();
+        return UF.splice.apply(UF, arguments), UF
       }
       shuffle() {
-        return this.move((kk => {
-          let mk = this.items.length;
-          for (; 0 != mk;) {
-            let kk = Math.floor(Math.random() * mk);
-            mk--, [this[mk], this[kk]] = [this[kk], this[mk]]
+        return this.move((FF => {
+          let LF = this.items.length;
+          for (; 0 != LF;) {
+            let FF = Math.floor(Math.random() * LF);
+            LF--, [this[LF], this[FF]] = [this[FF], this[LF]]
           }
         }))
       }
-      move(kk) {
-        return this.isMovingItems = !0, kk(this), this.isMovingItems = !1, this
-      } [Mk](kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const Gk = this[gk] ?? this;
-        return mk || Gk.deletedIndexes[kk] ? Gk.items[kk] : Gk.tmpItems[kk] || Gk.items[kk]
-      } [nk](kk) {
-        const mk = this[gk] ?? this;
-        mk.items[kk] = void 0, mk._needsCompaction = !0
-      } [lk]() {
-        const kk = this.tmpItems;
-        this.tmpItems = this.items.slice(), this.deletedIndexes.length > 0 && (this.$reindexChildren(0, kk), this.deletedIndexes.length = 0)
-      } [qk]() {
-        const kk = this[gk] ?? this;
-        kk._needsCompaction && (kk._needsCompaction = !1, kk.items = kk.items.filter((kk => void 0 !== kk)))
-      } [ek](kk, mk, Gk) {
-        const Qk = this[gk] ?? this,
-          hk = Qk.items;
-        let ck = !1;
-        for (let xk = 0; xk < hk.length; xk++) {
-          const Hk = hk[xk];
-          kk.has(xk) ? Gk(Hk) : (ck = !0, mk(Hk, xk), Qk[nk](xk))
+      move(FF) {
+        return this.isMovingItems = !0, FF(this), this.isMovingItems = !1, this
+      } [AF](FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const yF = this[bF] ?? this;
+        return LF || yF.deletedIndexes[FF] ? yF.items[FF] : yF.tmpItems[FF] || yF.items[FF]
+      } [CF](FF) {
+        const LF = this[bF] ?? this;
+        LF.items[FF] = void 0, LF._needsCompaction = !0
+      } [vF]() {
+        const FF = this.tmpItems;
+        this.tmpItems = this.items.slice(), this.deletedIndexes.length > 0 && (this.$reindexChildren(0, FF), this.deletedIndexes.length = 0)
+      } [MF]() {
+        const FF = this[bF] ?? this;
+        FF._needsCompaction && (FF._needsCompaction = !1, FF.items = FF.items.filter((FF => void 0 !== FF)))
+      } [JF](FF, LF, yF) {
+        const EF = this[bF] ?? this,
+          VF = EF.items;
+        let UF = !1;
+        for (let ZF = 0; ZF < VF.length; ZF++) {
+          const pF = VF[ZF];
+          FF.has(ZF) ? yF(pF) : (UF = !0, LF(pF, ZF), EF[CF](ZF))
         }
-        ck && Qk[qk]()
+        UF && EF[MF]()
       }
       toArray() {
         return this.items.slice(0)
       }
       toJSON() {
-        return this.toArray().map((kk => "function" === typeof kk.toJSON ? kk.toJSON() : kk))
+        return this.toArray().map((FF => "function" === typeof FF.toJSON ? FF.toJSON() : FF))
       }
-      clone(kk) {
-        let mk;
-        return kk ? (mk = new hQ, mk.push(...this.items)) : mk = new hQ(...this.map((kk => kk[Xk] ? kk.clone() : kk))), mk
+      clone(FF) {
+        let LF;
+        return FF ? (LF = new yE, LF.push(...this.items)) : LF = new yE(...this.map((FF => FF[GF] ? FF.clone() : FF))), LF
       }
     }
-    Rm("array", {
-      constructor: hQ
+    aL("array", {
+      constructor: yE
     });
-    class cQ {
+    class EE {
       keyByIndex = new Map;
       indexByKey = Object.create(null);
       nextIndex = 0;
       snapshots;
-      indexOf(kk) {
-        const mk = this.indexByKey[kk];
-        return void 0 === mk ? void 0 : mk
+      indexOf(FF) {
+        const LF = this.indexByKey[FF];
+        return void 0 === LF ? void 0 : LF
       }
-      assign(kk) {
-        const mk = this.nextIndex++;
-        return this.indexByKey[kk] = mk, this.keyByIndex.set(mk, kk), mk
+      assign(FF) {
+        const LF = this.nextIndex++;
+        return this.indexByKey[FF] = LF, this.keyByIndex.set(LF, FF), LF
       }
-      snapshot(kk, mk) {
-        (this.snapshots ??= new Map).set(kk, mk)
+      snapshot(FF, LF) {
+        (this.snapshots ??= new Map).set(FF, LF)
       }
-      forgetSnapshot(kk) {
-        this.snapshots?.delete(kk)
+      forgetSnapshot(FF) {
+        this.snapshots?.delete(FF)
       }
-      snapshotAt(kk) {
-        return this.snapshots?.get(kk)
+      snapshotAt(FF) {
+        return this.snapshots?.get(FF)
       }
-      setIndex(kk, mk) {
-        this.keyByIndex.set(kk, mk), this.indexByKey[mk] = kk
+      setIndex(FF, LF) {
+        this.keyByIndex.set(FF, LF), this.indexByKey[LF] = FF
       }
-      keyOf(kk) {
-        return this.keyByIndex.get(kk)
+      keyOf(FF) {
+        return this.keyByIndex.get(FF)
       }
       cleanupAfterEncode() {
         if (void 0 !== this.snapshots) {
-          for (const [kk] of this.snapshots) {
-            const mk = this.keyByIndex.get(kk);
-            void 0 !== mk && (delete this.indexByKey[mk], this.keyByIndex.delete(kk))
+          for (const [FF] of this.snapshots) {
+            const LF = this.keyByIndex.get(FF);
+            void 0 !== LF && (delete this.indexByKey[LF], this.keyByIndex.delete(FF))
           }
           this.snapshots.clear()
         }
@@ -4480,25 +4480,25 @@ export const modules = {
         this.indexByKey = Object.create(null), this.keyByIndex.clear(), this.snapshots?.clear(), this.nextIndex = 0
       }
     }
-    class xQ {
-      [Xk];
-      [Hk];
+    class VE {
+      [GF];
+      [pF];
       childType;
-      [Uk];
+      [eF];
       $items = new Map;
-      journal = new cQ;
+      journal = new EE;
       _stream;
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(kk) {
-        (this._stream ??= im()).maxPerTick = kk
+      set maxPerTick(FF) {
+        (this._stream ??= gL()).maxPerTick = FF
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(kk) {
-        (this._stream ??= im()).priority = kk
+      set priority(FF) {
+        (this._stream ??= gL()).priority = FF
       }
       get $indexes() {
         return this.journal.keyByIndex
@@ -4506,30 +4506,30 @@ export const modules = {
       get _collectionIndexes() {
         return this.journal.indexByKey
       }
-      static[dk] = YG;
-      static[Zk] = rG;
-      static COLLECTION_KIND = WG;
-      static[jk](kk, mk, Gk) {
-        if (!Gk || "string" === typeof kk[Uk]) return !0;
-        const Qk = kk[Mk](mk) ?? kk.journal.snapshotAt(mk);
-        return Gk.isChangeTreeVisible(Qk[Xk])
+      static[HF] = Wy;
+      static[NF] = xy;
+      static COLLECTION_KIND = oy;
+      static[rF](FF, LF, yF) {
+        if (!yF || "string" === typeof FF[eF]) return !0;
+        const EF = FF[AF](LF) ?? FF.journal.snapshotAt(LF);
+        return yF.isChangeTreeVisible(EF[GF])
       }
-      static is(kk) {
-        return void 0 !== kk.map
+      static is(FF) {
+        return void 0 !== FF.map
       }
-      constructor(kk) {
-        if (Object.defineProperty(this, Xk, {
-            value: new uG(this),
+      constructor(FF) {
+        if (Object.defineProperty(this, GF, {
+            value: new ky(this),
             enumerable: !1,
             writable: !0
-          }), this[Uk] = void 0, kk)
-          if (kk instanceof Map || kk instanceof xQ) kk.forEach(((kk, mk) => this.set(mk, kk)));
+          }), this[eF] = void 0, FF)
+          if (FF instanceof Map || FF instanceof VE) FF.forEach(((FF, LF) => this.set(LF, FF)));
           else
-            for (const mk in kk) this.set(mk, kk[mk])
+            for (const LF in FF) this.set(LF, FF[LF])
       }
       static initializeForDecoder() {
-        const kk = Object.create(xQ.prototype);
-        return kk.$items = new Map, kk.journal = new cQ, kk[Uk] = void 0, aG(kk), kk
+        const FF = Object.create(VE.prototype);
+        return FF.$items = new Map, FF.journal = new EE, FF[eF] = void 0, ny(FF), FF
       } [Symbol.iterator]() {
         return this.$items[Symbol.iterator]()
       }
@@ -4537,61 +4537,61 @@ export const modules = {
         return this.$items[Symbol.toStringTag]
       }
       static get[Symbol.species]() {
-        return xQ
+        return VE
       }
-      set(kk, mk) {
-        if (void 0 === mk || null === mk) throw new Error(`MapSchema#set('${kk}', ${mk}): trying to set ${mk} value on '${kk}'.`);
-        "object" === typeof mk && this[Uk] && mQ(mk, this[Uk], this, kk), kk = kk.toString();
-        const Gk = this[Xk],
-          Qk = void 0 !== mk[Xk],
-          ck = this.journal;
-        let xk, Hk = ck.indexOf(kk);
-        if (void 0 !== Hk) {
-          xk = hk.REPLACE;
-          const Gk = this.$items.get(kk);
-          if (Gk === mk) return;
-          Qk && (xk = hk.DELETE_AND_ADD, void 0 !== Gk && Gk[Xk].root?.remove(Gk[Xk])), void 0 !== ck.snapshotAt(Hk) && ck.forgetSnapshot(Hk)
-        } else Hk = ck.assign(kk), xk = hk.ADD;
-        return this.$items.set(kk, mk), xk === hk.ADD && Gk.isStreamCollection ? void 0 !== Gk.root && Tm(this, Gk.root, Hk) : Gk.change(Hk, xk), Qk && mk[Xk].setParent(this, Gk.root, Hk), this
+      set(FF, LF) {
+        if (void 0 === LF || null === LF) throw new Error(`MapSchema#set('${FF}', ${LF}): trying to set ${LF} value on '${FF}'.`);
+        "object" === typeof LF && this[eF] && dy(LF, this[eF], this, FF), FF = FF.toString();
+        const yF = this[GF],
+          EF = void 0 !== LF[GF],
+          UF = this.journal;
+        let ZF, pF = UF.indexOf(FF);
+        if (void 0 !== pF) {
+          ZF = VF.REPLACE;
+          const yF = this.$items.get(FF);
+          if (yF === LF) return;
+          EF && (ZF = VF.DELETE_AND_ADD, void 0 !== yF && yF[GF].root?.remove(yF[GF])), void 0 !== UF.snapshotAt(pF) && UF.forgetSnapshot(pF)
+        } else pF = UF.assign(FF), ZF = VF.ADD;
+        return this.$items.set(FF, LF), ZF === VF.ADD && yF.isStreamCollection ? void 0 !== yF.root && tL(this, yF.root, pF) : yF.change(pF, ZF), EF && LF[GF].setParent(this, yF.root, pF), this
       }
-      get(kk) {
-        return this.$items.get(kk)
+      get(FF) {
+        return this.$items.get(FF)
       }
-      getOrInsert(kk, mk) {
-        return this.$items.has(kk) ? this.$items.get(kk) : (this.set(kk, mk), mk)
+      getOrInsert(FF, LF) {
+        return this.$items.has(FF) ? this.$items.get(FF) : (this.set(FF, LF), LF)
       }
-      getOrInsertComputed(kk, mk) {
-        if (this.$items.has(kk)) return this.$items.get(kk);
-        const Gk = mk(kk);
-        return this.set(kk, Gk), Gk
+      getOrInsertComputed(FF, LF) {
+        if (this.$items.has(FF)) return this.$items.get(FF);
+        const yF = LF(FF);
+        return this.set(FF, yF), yF
       }
-      delete(kk) {
-        if (!this.$items.has(kk)) return !1;
-        const mk = this.journal.indexOf(kk),
-          Gk = this.$items.get(kk),
-          Qk = this[Xk];
-        if (Qk.isStreamCollection) {
-          const hk = Qk.root;
-          let ck = !1;
-          return void 0 !== hk && (ck = Sm(this, hk, this[Hk], mk)), void 0 !== Gk?.[Xk] && hk?.remove(Gk[Xk]), this.$items.delete(kk), ck || this.journal.snapshot(mk, Gk), !0
+      delete(FF) {
+        if (!this.$items.has(FF)) return !1;
+        const LF = this.journal.indexOf(FF),
+          yF = this.$items.get(FF),
+          EF = this[GF];
+        if (EF.isStreamCollection) {
+          const VF = EF.root;
+          let UF = !1;
+          return void 0 !== VF && (UF = XL(this, VF, this[pF], LF)), void 0 !== yF?.[GF] && VF?.remove(yF[GF]), this.$items.delete(FF), UF || this.journal.snapshot(LF, yF), !0
         }
-        return this.journal.snapshot(mk, Gk), Qk.delete(mk), this.$items.delete(kk)
+        return this.journal.snapshot(LF, yF), EF.delete(LF), this.$items.delete(FF)
       }
       clear() {
-        const kk = this[Xk];
-        kk.discard(), kk.forEachChild(((mk, Gk) => {
-          kk.root?.remove(mk)
-        })), this.journal.reset(), this.$items.clear(), kk.operation(hk.CLEAR)
-      } [pk]() {
-        const kk = this[Xk];
-        if (kk.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed MapSchema (pooling not supported).");
-        this.$items.forEach((kk => kk?.[pk]?.())), this.$items.clear(), this.journal.reset(), kk.recycle(), this[Hk] = void 0
+        const FF = this[GF];
+        FF.discard(), FF.forEachChild(((LF, yF) => {
+          FF.root?.remove(LF)
+        })), this.journal.reset(), this.$items.clear(), FF.operation(VF.CLEAR)
+      } [QF]() {
+        const FF = this[GF];
+        if (FF.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed MapSchema (pooling not supported).");
+        this.$items.forEach((FF => FF?.[QF]?.())), this.$items.clear(), this.journal.reset(), FF.recycle(), this[pF] = void 0
       }
-      has(kk) {
-        return this.$items.has(kk)
+      has(FF) {
+        return this.$items.has(FF)
       }
-      forEach(kk) {
-        this.$items.forEach(kk)
+      forEach(FF) {
+        this.$items.forEach(FF)
       }
       entries() {
         return this.$items.entries()
@@ -4606,69 +4606,69 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[Xk].pause()
+        this[GF].pause()
       }
       resumeTracking() {
-        this[Xk].resume()
+        this[GF].resume()
       }
-      untracked(kk) {
-        return this[Xk].untracked(kk)
+      untracked(FF) {
+        return this[GF].untracked(FF)
       }
       get isTrackingPaused() {
-        return this[Xk].paused
+        return this[GF].paused
       }
-      setIndex(kk, mk) {
-        this.journal.setIndex(kk, mk)
+      setIndex(FF, LF) {
+        this.journal.setIndex(FF, LF)
       }
-      getIndex(kk) {
-        return this.journal.keyOf(kk)
-      } [Mk](kk) {
-        const mk = this.journal.keyOf(kk);
-        return void 0 !== mk ? this.$items.get(mk) : void 0
-      } [nk](kk) {
-        const mk = this.journal.keyOf(kk);
-        void 0 !== mk && (this.$items.delete(mk), this.journal.keyByIndex.delete(kk))
-      } [ek](kk, mk, Gk) {
-        let Qk = null;
-        if (this.$items.forEach(((hk, ck) => {
-            kk.has(ck) ? Gk(hk) : ((Qk ??= new Set).add(ck), mk(hk, ck))
-          })), null !== Qk) {
-          Qk.forEach((kk => {
-            this.$items.delete(kk), delete this.journal.indexByKey[kk]
+      getIndex(FF) {
+        return this.journal.keyOf(FF)
+      } [AF](FF) {
+        const LF = this.journal.keyOf(FF);
+        return void 0 !== LF ? this.$items.get(LF) : void 0
+      } [CF](FF) {
+        const LF = this.journal.keyOf(FF);
+        void 0 !== LF && (this.$items.delete(LF), this.journal.keyByIndex.delete(FF))
+      } [JF](FF, LF, yF) {
+        let EF = null;
+        if (this.$items.forEach(((VF, UF) => {
+            FF.has(UF) ? yF(VF) : ((EF ??= new Set).add(UF), LF(VF, UF))
+          })), null !== EF) {
+          EF.forEach((FF => {
+            this.$items.delete(FF), delete this.journal.indexByKey[FF]
           }));
-          const kk = [];
-          this.journal.keyByIndex.forEach(((mk, Gk) => {
-            Qk.has(mk) && kk.push(Gk)
+          const FF = [];
+          this.journal.keyByIndex.forEach(((LF, yF) => {
+            EF.has(LF) && FF.push(yF)
           }));
-          for (let mk = 0; mk < kk.length; mk++) this.journal.keyByIndex.delete(kk[mk])
+          for (let LF = 0; LF < FF.length; LF++) this.journal.keyByIndex.delete(FF[LF])
         }
-      } [lk]() {
+      } [vF]() {
         this.journal.cleanupAfterEncode()
       }
-      _dropView(kk) {
-        wm(this, kk)
+      _dropView(FF) {
+        IL(this, FF)
       }
       _unregister() {}
       toJSON() {
-        return Object.fromEntries(Array.from(this, (kk => {
-          let [mk, Gk] = kk;
-          return [mk, "function" === typeof Gk.toJSON ? Gk.toJSON() : Gk]
+        return Object.fromEntries(Array.from(this, (FF => {
+          let [LF, yF] = FF;
+          return [LF, "function" === typeof yF.toJSON ? yF.toJSON() : yF]
         })))
       }
-      clone(kk) {
-        let mk;
-        return kk ? mk = Object.assign(new xQ, this) : (mk = new xQ, this.forEach(((kk, Gk) => {
-          kk[Xk] ? mk.set(Gk, kk.clone()) : mk.set(Gk, kk)
-        }))), mk
+      clone(FF) {
+        let LF;
+        return FF ? LF = Object.assign(new VE, this) : (LF = new VE, this.forEach(((FF, yF) => {
+          FF[GF] ? LF.set(yF, FF.clone()) : LF.set(yF, FF)
+        }))), LF
       }
     }
-    Rm("map", {
-      constructor: xQ
+    aL("map", {
+      constructor: VE
     });
-    class HQ {
-      [Xk];
-      [Hk];
-      [Uk];
+    class UE {
+      [GF];
+      [pF];
+      [eF];
       $items = new Map;
       deletedItems = {};
       $refId = 0;
@@ -4676,79 +4676,79 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(kk) {
-        (this._stream ??= im()).maxPerTick = kk
+      set maxPerTick(FF) {
+        (this._stream ??= gL()).maxPerTick = FF
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(kk) {
-        (this._stream ??= im()).priority = kk
+      set priority(FF) {
+        (this._stream ??= gL()).priority = FF
       }
-      static[dk] = OG;
-      static[Zk] = rG;
-      static COLLECTION_KIND = AG;
-      static[jk](kk, mk, Gk) {
-        return !Gk || "string" === typeof kk[Uk] || Gk.isChangeTreeVisible((kk[Mk](mk) ?? kk.deletedItems[mk])[Xk])
+      static[HF] = Ky;
+      static[NF] = xy;
+      static COLLECTION_KIND = ly;
+      static[rF](FF, LF, yF) {
+        return !yF || "string" === typeof FF[eF] || yF.isChangeTreeVisible((FF[AF](LF) ?? FF.deletedItems[LF])[GF])
       }
-      static is(kk) {
-        return void 0 !== kk.collection
+      static is(FF) {
+        return void 0 !== FF.collection
       }
-      constructor(kk) {
-        Object.defineProperty(this, Xk, {
-          value: new uG(this),
+      constructor(FF) {
+        Object.defineProperty(this, GF, {
+          value: new ky(this),
           enumerable: !1,
           writable: !0
-        }), this[Uk] = void 0, kk && kk.forEach((kk => this.add(kk)))
+        }), this[eF] = void 0, FF && FF.forEach((FF => this.add(FF)))
       }
       static initializeForDecoder() {
-        const kk = Object.create(HQ.prototype);
-        return kk.$items = new Map, kk.deletedItems = {}, kk.$refId = 0, kk[Uk] = void 0, aG(kk), kk
+        const FF = Object.create(UE.prototype);
+        return FF.$items = new Map, FF.deletedItems = {}, FF.$refId = 0, FF[eF] = void 0, ny(FF), FF
       }
-      add(kk) {
-        const mk = this.$refId++,
-          Gk = this[Xk];
-        return this.$items.set(mk, kk), Gk.isStreamCollection ? void 0 !== Gk.root && Tm(this, Gk.root, mk) : Gk.change(mk), void 0 !== kk[Xk] && kk[Xk].setParent(this, Gk.root, mk), mk
+      add(FF) {
+        const LF = this.$refId++,
+          yF = this[GF];
+        return this.$items.set(LF, FF), yF.isStreamCollection ? void 0 !== yF.root && tL(this, yF.root, LF) : yF.change(LF), void 0 !== FF[GF] && FF[GF].setParent(this, yF.root, LF), LF
       }
-      at(kk) {
-        const mk = Array.from(this.$items.keys())[kk];
-        return this.$items.get(mk)
+      at(FF) {
+        const LF = Array.from(this.$items.keys())[FF];
+        return this.$items.get(LF)
       }
       entries() {
         return this.$items.entries()
       }
-      delete(kk) {
-        const mk = this.$items.entries();
-        let Gk, Qk;
+      delete(FF) {
+        const LF = this.$items.entries();
+        let yF, EF;
         for (;
-          (Qk = mk.next()) && !Qk.done;)
-          if (kk === Qk.value[1]) {
-            Gk = Qk.value[0];
+          (EF = LF.next()) && !EF.done;)
+          if (FF === EF.value[1]) {
+            yF = EF.value[0];
             break
-          } if (void 0 === Gk) return !1;
-        const hk = this[Xk];
-        if (hk.isStreamCollection) {
-          const kk = hk.root,
-            mk = this.$items.get(Gk);
-          return void 0 !== kk && Sm(this, kk, this[Hk], Gk), void 0 !== mk?.[Xk] && kk?.remove(mk[Xk]), this.deletedItems[Gk] = mk, this.$items.delete(Gk)
+          } if (void 0 === yF) return !1;
+        const VF = this[GF];
+        if (VF.isStreamCollection) {
+          const FF = VF.root,
+            LF = this.$items.get(yF);
+          return void 0 !== FF && XL(this, FF, this[pF], yF), void 0 !== LF?.[GF] && FF?.remove(LF[GF]), this.deletedItems[yF] = LF, this.$items.delete(yF)
         }
-        return this.deletedItems[Gk] = hk.delete(Gk), this.$items.delete(Gk)
+        return this.deletedItems[yF] = VF.delete(yF), this.$items.delete(yF)
       }
       clear() {
-        const kk = this[Xk];
-        kk.discard(), kk.forEachChild(((mk, Gk) => {
-          kk.root?.remove(mk)
-        })), this.$items.clear(), kk.operation(hk.CLEAR)
-      } [pk]() {
-        const kk = this[Xk];
-        if (kk.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed CollectionSchema (pooling not supported).");
-        this.$items.forEach((kk => kk?.[pk]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, kk.recycle(), this[Hk] = void 0
+        const FF = this[GF];
+        FF.discard(), FF.forEachChild(((LF, yF) => {
+          FF.root?.remove(LF)
+        })), this.$items.clear(), FF.operation(VF.CLEAR)
+      } [QF]() {
+        const FF = this[GF];
+        if (FF.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed CollectionSchema (pooling not supported).");
+        this.$items.forEach((FF => FF?.[QF]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, FF.recycle(), this[pF] = void 0
       }
-      has(kk) {
-        return Array.from(this.$items.values()).some((mk => mk === kk))
+      has(FF) {
+        return Array.from(this.$items.values()).some((LF => LF === FF))
       }
-      forEach(kk) {
-        this.$items.forEach(((mk, Gk, Qk) => kk(mk, Gk, this)))
+      forEach(FF) {
+        this.$items.forEach(((LF, yF, EF) => FF(LF, yF, this)))
       }
       values() {
         return this.$items.values()
@@ -4757,62 +4757,62 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[Xk].pause()
+        this[GF].pause()
       }
       resumeTracking() {
-        this[Xk].resume()
+        this[GF].resume()
       }
-      untracked(kk) {
-        return this[Xk].untracked(kk)
+      untracked(FF) {
+        return this[GF].untracked(FF)
       }
       get isTrackingPaused() {
-        return this[Xk].paused
+        return this[GF].paused
       } [Symbol.iterator]() {
         return this.$items.values()
       }
-      setIndex(kk, mk) {}
-      getIndex(kk) {
-        return kk
-      } [Mk](kk) {
-        return this.$items.get(kk)
-      } [nk](kk) {
-        this.$items.delete(kk)
-      } [ek](kk, mk, Gk) {
-        let Qk = null;
-        if (this.$items.forEach(((hk, ck) => {
-            kk.has(ck) ? Gk(hk) : ((Qk ??= []).push(ck), mk(hk, ck))
-          })), null !== Qk)
-          for (let hk = 0; hk < Qk.length; hk++) this[nk](Qk[hk])
-      } [lk]() {
-        for (const kk in this.deletedItems) delete this.deletedItems[kk]
+      setIndex(FF, LF) {}
+      getIndex(FF) {
+        return FF
+      } [AF](FF) {
+        return this.$items.get(FF)
+      } [CF](FF) {
+        this.$items.delete(FF)
+      } [JF](FF, LF, yF) {
+        let EF = null;
+        if (this.$items.forEach(((VF, UF) => {
+            FF.has(UF) ? yF(VF) : ((EF ??= []).push(UF), LF(VF, UF))
+          })), null !== EF)
+          for (let VF = 0; VF < EF.length; VF++) this[CF](EF[VF])
+      } [vF]() {
+        for (const FF in this.deletedItems) delete this.deletedItems[FF]
       }
-      _dropView(kk) {
-        wm(this, kk)
+      _dropView(FF) {
+        IL(this, FF)
       }
       _unregister() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const kk = [];
-        return this.forEach(((mk, Gk) => {
-          kk.push("function" === typeof mk.toJSON ? mk.toJSON() : mk)
-        })), kk
+        const FF = [];
+        return this.forEach(((LF, yF) => {
+          FF.push("function" === typeof LF.toJSON ? LF.toJSON() : LF)
+        })), FF
       }
-      clone(kk) {
-        let mk;
-        return kk ? mk = Object.assign(new HQ, this) : (mk = new HQ, this.forEach((kk => {
-          kk[Xk] ? mk.add(kk.clone()) : mk.add(kk)
-        }))), mk
+      clone(FF) {
+        let LF;
+        return FF ? LF = Object.assign(new UE, this) : (LF = new UE, this.forEach((FF => {
+          FF[GF] ? LF.add(FF.clone()) : LF.add(FF)
+        }))), LF
       }
     }
-    Rm("collection", {
-      constructor: HQ
+    aL("collection", {
+      constructor: UE
     });
-    class JQ {
-      [Xk];
-      [Hk];
-      [Uk];
+    class ZE {
+      [GF];
+      [pF];
+      [eF];
       $items = new Map;
       deletedItems = {};
       $refId = 0;
@@ -4820,81 +4820,81 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(kk) {
-        (this._stream ??= im()).maxPerTick = kk
+      set maxPerTick(FF) {
+        (this._stream ??= gL()).maxPerTick = FF
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(kk) {
-        (this._stream ??= im()).priority = kk
+      set priority(FF) {
+        (this._stream ??= gL()).priority = FF
       }
-      static[dk] = OG;
-      static[Zk] = rG;
-      static COLLECTION_KIND = zG;
-      static[jk](kk, mk, Gk) {
-        return !Gk || "string" === typeof kk[Uk] || Gk.isVisible((kk[Mk](mk) ?? kk.deletedItems[mk])[Xk])
+      static[HF] = Ky;
+      static[NF] = xy;
+      static COLLECTION_KIND = Sy;
+      static[rF](FF, LF, yF) {
+        return !yF || "string" === typeof FF[eF] || yF.isVisible((FF[AF](LF) ?? FF.deletedItems[LF])[GF])
       }
-      static is(kk) {
-        return void 0 !== kk.set
+      static is(FF) {
+        return void 0 !== FF.set
       }
-      constructor(kk) {
-        Object.defineProperty(this, Xk, {
-          value: new uG(this),
+      constructor(FF) {
+        Object.defineProperty(this, GF, {
+          value: new ky(this),
           enumerable: !1,
           writable: !0
-        }), this[Uk] = void 0, kk && kk.forEach((kk => this.add(kk)))
+        }), this[eF] = void 0, FF && FF.forEach((FF => this.add(FF)))
       }
       static initializeForDecoder() {
-        const kk = Object.create(JQ.prototype);
-        return kk.$items = new Map, kk.deletedItems = {}, kk.$refId = 0, kk[Uk] = void 0, aG(kk), kk
+        const FF = Object.create(ZE.prototype);
+        return FF.$items = new Map, FF.deletedItems = {}, FF.$refId = 0, FF[eF] = void 0, ny(FF), FF
       }
-      add(kk) {
-        if (this.has(kk)) return !1;
-        const mk = this.$refId++,
-          Gk = this[Xk];
-        return this.$items.set(mk, kk), Gk.isStreamCollection ? void 0 !== Gk.root && Tm(this, Gk.root, mk) : Gk.change(mk, hk.ADD), void 0 !== kk[Xk] && kk[Xk].setParent(this, Gk.root, mk), mk
+      add(FF) {
+        if (this.has(FF)) return !1;
+        const LF = this.$refId++,
+          yF = this[GF];
+        return this.$items.set(LF, FF), yF.isStreamCollection ? void 0 !== yF.root && tL(this, yF.root, LF) : yF.change(LF, VF.ADD), void 0 !== FF[GF] && FF[GF].setParent(this, yF.root, LF), LF
       }
       entries() {
         return this.$items.entries()
       }
-      delete(kk) {
-        const mk = this.$items.entries();
-        let Gk, Qk;
+      delete(FF) {
+        const LF = this.$items.entries();
+        let yF, EF;
         for (;
-          (Qk = mk.next()) && !Qk.done;)
-          if (kk === Qk.value[1]) {
-            Gk = Qk.value[0];
+          (EF = LF.next()) && !EF.done;)
+          if (FF === EF.value[1]) {
+            yF = EF.value[0];
             break
-          } if (void 0 === Gk) return !1;
-        const hk = this[Xk];
-        if (hk.isStreamCollection) {
-          const kk = hk.root,
-            mk = this.$items.get(Gk);
-          return void 0 !== kk && Sm(this, kk, this[Hk], Gk), void 0 !== mk?.[Xk] && kk?.remove(mk[Xk]), this.deletedItems[Gk] = mk, this.$items.delete(Gk)
+          } if (void 0 === yF) return !1;
+        const VF = this[GF];
+        if (VF.isStreamCollection) {
+          const FF = VF.root,
+            LF = this.$items.get(yF);
+          return void 0 !== FF && XL(this, FF, this[pF], yF), void 0 !== LF?.[GF] && FF?.remove(LF[GF]), this.deletedItems[yF] = LF, this.$items.delete(yF)
         }
-        return this.deletedItems[Gk] = hk.delete(Gk), this.$items.delete(Gk)
+        return this.deletedItems[yF] = VF.delete(yF), this.$items.delete(yF)
       }
       clear() {
-        const kk = this[Xk];
-        kk.discard(), this.$items.clear(), kk.operation(hk.CLEAR)
-      } [pk]() {
-        const kk = this[Xk];
-        if (kk.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed SetSchema (pooling not supported).");
-        this.$items.forEach((kk => kk?.[pk]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, kk.recycle(), this[Hk] = void 0
+        const FF = this[GF];
+        FF.discard(), this.$items.clear(), FF.operation(VF.CLEAR)
+      } [QF]() {
+        const FF = this[GF];
+        if (FF.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed SetSchema (pooling not supported).");
+        this.$items.forEach((FF => FF?.[QF]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, FF.recycle(), this[pF] = void 0
       }
-      has(kk) {
-        const mk = this.$items.values();
-        let Gk, Qk = !1;
+      has(FF) {
+        const LF = this.$items.values();
+        let yF, EF = !1;
         for (;
-          (Gk = mk.next()) && !Gk.done;)
-          if (kk === Gk.value) {
-            Qk = !0;
+          (yF = LF.next()) && !yF.done;)
+          if (FF === yF.value) {
+            EF = !0;
             break
-          } return Qk
+          } return EF
       }
-      forEach(kk) {
-        this.$items.forEach(((mk, Gk, Qk) => kk(mk, Gk, this)))
+      forEach(FF) {
+        this.$items.forEach(((LF, yF, EF) => FF(LF, yF, this)))
       }
       values() {
         return this.$items.values()
@@ -4903,62 +4903,62 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[Xk].pause()
+        this[GF].pause()
       }
       resumeTracking() {
-        this[Xk].resume()
+        this[GF].resume()
       }
-      untracked(kk) {
-        return this[Xk].untracked(kk)
+      untracked(FF) {
+        return this[GF].untracked(FF)
       }
       get isTrackingPaused() {
-        return this[Xk].paused
+        return this[GF].paused
       } [Symbol.iterator]() {
         return this.$items.values()
       }
-      setIndex(kk, mk) {}
-      getIndex(kk) {
-        return kk
-      } [Mk](kk) {
-        return this.$items.get(kk)
-      } [nk](kk) {
-        this.$items.delete(kk)
-      } [ek](kk, mk, Gk) {
-        let Qk = null;
-        if (this.$items.forEach(((hk, ck) => {
-            kk.has(ck) ? Gk(hk) : ((Qk ??= []).push(ck), mk(hk, ck))
-          })), null !== Qk)
-          for (let hk = 0; hk < Qk.length; hk++) this[nk](Qk[hk])
-      } [lk]() {
-        for (const kk in this.deletedItems) delete this.deletedItems[kk]
+      setIndex(FF, LF) {}
+      getIndex(FF) {
+        return FF
+      } [AF](FF) {
+        return this.$items.get(FF)
+      } [CF](FF) {
+        this.$items.delete(FF)
+      } [JF](FF, LF, yF) {
+        let EF = null;
+        if (this.$items.forEach(((VF, UF) => {
+            FF.has(UF) ? yF(VF) : ((EF ??= []).push(UF), LF(VF, UF))
+          })), null !== EF)
+          for (let VF = 0; VF < EF.length; VF++) this[CF](EF[VF])
+      } [vF]() {
+        for (const FF in this.deletedItems) delete this.deletedItems[FF]
       }
-      _dropView(kk) {
-        wm(this, kk)
+      _dropView(FF) {
+        IL(this, FF)
       }
       _unregister() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const kk = [];
-        return this.forEach(((mk, Gk) => {
-          kk.push("function" === typeof mk.toJSON ? mk.toJSON() : mk)
-        })), kk
+        const FF = [];
+        return this.forEach(((LF, yF) => {
+          FF.push("function" === typeof LF.toJSON ? LF.toJSON() : LF)
+        })), FF
       }
-      clone(kk) {
-        let mk;
-        return kk ? mk = Object.assign(new JQ, this) : (mk = new JQ, this.forEach((kk => {
-          kk[Xk] ? mk.add(kk.clone()) : mk.add(kk)
-        }))), mk
+      clone(FF) {
+        let LF;
+        return FF ? LF = Object.assign(new ZE, this) : (LF = new ZE, this.forEach((FF => {
+          FF[GF] ? LF.add(FF.clone()) : LF.add(FF)
+        }))), LF
       }
     }
-    Rm("set", {
-      constructor: JQ
+    aL("set", {
+      constructor: ZE
     });
-    class dQ {
-      [Xk];
-      [Hk];
-      [Uk];
+    class pE {
+      [GF];
+      [pF];
+      [eF];
       $items = new Map;
       $nextPosition = 0;
       _itemIndex = new Map;
@@ -4966,81 +4966,81 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(kk) {
-        (this._stream ??= im()).maxPerTick = kk
+      set maxPerTick(FF) {
+        (this._stream ??= gL()).maxPerTick = FF
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(kk) {
-        (this._stream ??= im()).priority = kk
+      set priority(FF) {
+        (this._stream ??= gL()).priority = FF
       }
       static $isStream = !0;
-      static[dk] = OG;
-      static[Zk] = rG;
-      static COLLECTION_KIND = yG;
-      static[jk](kk, mk, Gk) {
-        if (!Gk) return !0;
-        const Qk = kk[Mk](mk);
-        return void 0 !== Qk && Gk.isVisible(Qk[Xk])
+      static[HF] = Ky;
+      static[NF] = xy;
+      static COLLECTION_KIND = Oy;
+      static[rF](FF, LF, yF) {
+        if (!yF) return !0;
+        const EF = FF[AF](LF);
+        return void 0 !== EF && yF.isVisible(EF[GF])
       }
-      static is(kk) {
-        return kk && void 0 !== kk.stream
+      static is(FF) {
+        return FF && void 0 !== FF.stream
       }
       constructor() {
-        Object.defineProperty(this, Xk, {
-          value: new uG(this),
+        Object.defineProperty(this, GF, {
+          value: new ky(this),
           enumerable: !1,
           writable: !0
-        }), this[Uk] = void 0
+        }), this[eF] = void 0
       }
       static initializeForDecoder() {
-        const kk = Object.create(dQ.prototype);
-        return kk.$items = new Map, kk.$nextPosition = 0, kk._itemIndex = new Map, kk[Uk] = void 0, aG(kk), kk
+        const FF = Object.create(pE.prototype);
+        return FF.$items = new Map, FF.$nextPosition = 0, FF._itemIndex = new Map, FF[eF] = void 0, ny(FF), FF
       }
-      add(kk) {
-        if (this._itemIndex.has(kk)) return -1;
-        const mk = this.$nextPosition++;
-        this.$items.set(mk, kk), this._itemIndex.set(kk, mk);
-        const Gk = this[Xk].root;
-        return void 0 !== kk[Xk] && kk[Xk].setParent(this, Gk, mk), void 0 !== Gk && Tm(this, Gk, mk), mk
+      add(FF) {
+        if (this._itemIndex.has(FF)) return -1;
+        const LF = this.$nextPosition++;
+        this.$items.set(LF, FF), this._itemIndex.set(FF, LF);
+        const yF = this[GF].root;
+        return void 0 !== FF[GF] && FF[GF].setParent(this, yF, LF), void 0 !== yF && tL(this, yF, LF), LF
       }
-      remove(kk) {
-        const mk = this._itemIndex.get(kk);
-        if (void 0 === mk) return !1;
-        this._itemIndex.delete(kk), this.$items.delete(mk);
-        const Gk = this[Xk].root;
-        return void 0 !== Gk && (Sm(this, Gk, this[Hk], mk), void 0 !== kk[Xk] && Gk.remove(kk[Xk])), !0
+      remove(FF) {
+        const LF = this._itemIndex.get(FF);
+        if (void 0 === LF) return !1;
+        this._itemIndex.delete(FF), this.$items.delete(LF);
+        const yF = this[GF].root;
+        return void 0 !== yF && (XL(this, yF, this[pF], LF), void 0 !== FF[GF] && yF.remove(FF[GF])), !0
       }
-      has(kk) {
-        return this._itemIndex.has(kk)
+      has(FF) {
+        return this._itemIndex.has(FF)
       }
       clear() {
-        const kk = this[Xk].root;
-        if (void 0 !== kk) {
-          ! function(kk, mk, Gk) {
-            const Qk = kk._stream;
-            if (void 0 !== Qk) {
-              Qk.broadcastPending.clear();
-              for (const kk of Qk.sentBroadcast) Qk.broadcastDeletes.add(kk);
-              Qk.sentBroadcast.clear(), mk.forEachActiveView((kk => {
-                Qk.pendingByView.get(kk.id)?.clear();
-                const mk = Qk.sentByView.get(kk.id);
-                if (void 0 !== mk && mk.size > 0) {
-                  let Qk = kk.changes.get(Gk);
-                  void 0 === Qk && (Qk = new Map, kk.changes.set(Gk, Qk));
-                  for (const kk of mk) Qk.set(kk, hk.DELETE);
-                  mk.clear()
+        const FF = this[GF].root;
+        if (void 0 !== FF) {
+          ! function(FF, LF, yF) {
+            const EF = FF._stream;
+            if (void 0 !== EF) {
+              EF.broadcastPending.clear();
+              for (const FF of EF.sentBroadcast) EF.broadcastDeletes.add(FF);
+              EF.sentBroadcast.clear(), LF.forEachActiveView((FF => {
+                EF.pendingByView.get(FF.id)?.clear();
+                const LF = EF.sentByView.get(FF.id);
+                if (void 0 !== LF && LF.size > 0) {
+                  let EF = FF.changes.get(yF);
+                  void 0 === EF && (EF = new Map, FF.changes.set(yF, EF));
+                  for (const FF of LF) EF.set(FF, VF.DELETE);
+                  LF.clear()
                 }
               }))
             }
-          }(this, kk, this[Hk]);
-          for (const mk of this.$items.values()) void 0 !== mk[Xk] && kk.remove(mk[Xk])
+          }(this, FF, this[pF]);
+          for (const LF of this.$items.values()) void 0 !== LF[GF] && FF.remove(LF[GF])
         }
         this.$items.clear(), this._itemIndex.clear()
       }
-      forEach(kk) {
-        for (const [mk, Gk] of this.$items) kk(Gk, mk, this)
+      forEach(FF) {
+        for (const [LF, yF] of this.$items) FF(yF, LF, this)
       }
       values() {
         return this.$items.values()
@@ -5056,43 +5056,43 @@ export const modules = {
       get length() {
         return this.$items.size
       }
-      setIndex(kk, mk) {}
-      getIndex(kk) {
-        return kk
-      } [Mk](kk) {
-        return this.$items.get(kk)
-      } [nk](kk) {
-        const mk = this.$items.get(kk);
-        void 0 !== mk && (this._itemIndex.delete(mk), this.$items.delete(kk))
-      } [ek]() {} [lk]() {}
+      setIndex(FF, LF) {}
+      getIndex(FF) {
+        return FF
+      } [AF](FF) {
+        return this.$items.get(FF)
+      } [CF](FF) {
+        const LF = this.$items.get(FF);
+        void 0 !== LF && (this._itemIndex.delete(LF), this.$items.delete(FF))
+      } [JF]() {} [vF]() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const kk = [];
-        return this.forEach((mk => {
-          kk.push("function" === typeof mk?.toJSON ? mk.toJSON() : mk)
-        })), kk
+        const FF = [];
+        return this.forEach((LF => {
+          FF.push("function" === typeof LF?.toJSON ? LF.toJSON() : LF)
+        })), FF
       }
-      clone(kk) {
-        if (kk) {
-          return Object.assign(new dQ, this)
+      clone(FF) {
+        if (FF) {
+          return Object.assign(new pE, this)
         }
-        const mk = new dQ;
-        return mk.maxPerTick = this.maxPerTick, this.forEach((kk => {
-          mk.add("function" === typeof kk?.clone ? kk.clone() : kk)
-        })), mk
+        const LF = new pE;
+        return LF.maxPerTick = this.maxPerTick, this.forEach((FF => {
+          LF.add("function" === typeof FF?.clone ? FF.clone() : FF)
+        })), LF
       }
-      _dropView(kk) {
-        wm(this, kk)
+      _dropView(FF) {
+        IL(this, FF)
       }
       _unregister() {}
     }
-    Rm("stream", {
-      constructor: dQ
+    aL("stream", {
+      constructor: pE
     });
-    class ZQ {
-      [Rk] = !0;
+    class uE {
+      [aF] = !0;
       _type;
       _default = void 0;
       _hasDefault = !1;
@@ -5106,14 +5106,14 @@ export const modules = {
       _optional = !1;
       _noSync = !1;
       _streamPriority = void 0;
-      constructor(kk) {
-        this._type = kk
+      constructor(FF) {
+        this._type = FF
       }
-      default (kk) {
-        return this._default = kk, this._hasDefault = !0, this
+      default (FF) {
+        return this._default = FF, this._hasDefault = !0, this
       }
-      view(kk) {
-        return this._view = kk ?? -1, this
+      view(FF) {
+        return this._view = FF ?? -1, this
       }
       unreliable() {
         return this._unreliable = !0, this
@@ -5128,16 +5128,16 @@ export const modules = {
         return this._noSync = !0, this
       }
       stream() {
-        const kk = this._type;
-        if (kk && "object" === typeof kk && void 0 !== kk.array) throw new Error(Lm);
+        const FF = this._type;
+        if (FF && "object" === typeof FF && void 0 !== FF.array) throw new Error(qL);
         return this._stream = !0, this
       }
-      priority(kk) {
-        return this._streamPriority = kk, this
+      priority(FF) {
+        return this._streamPriority = FF, this
       }
       deprecated() {
-        let kk = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return this._deprecated = !0, this._deprecatedThrows = kk, this
+        let FF = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return this._deprecated = !0, this._deprecatedThrows = FF, this
       }
       optional() {
         return this._optional = !0, this
@@ -5161,135 +5161,135 @@ export const modules = {
       }
     }
 
-    function jQ(kk) {
-      return null != kk && !0 === kk[Rk]
+    function HE(FF) {
+      return null != FF && !0 === FF[aF]
     }
 
-    function MQ(kk) {
-      return () => new ZQ(kk)
+    function NE(FF) {
+      return () => new uE(FF)
     }
 
-    function nQ(kk) {
-      if (jQ(kk)) {
-        const mk = kk._type;
-        throw new Error(`t.array/map/set/collection(): a t.* builder is not a valid element type \u2014 ${"string"===typeof mk?`use the type name instead: t.array("${mk}")`:'collections accept a Schema class or a primitive type name ("string", "number", \u2026)'}.`)
+    function rE(FF) {
+      if (HE(FF)) {
+        const LF = FF._type;
+        throw new Error(`t.array/map/set/collection(): a t.* builder is not a valid element type \u2014 ${"string"===typeof LF?`use the type name instead: t.array("${LF}")`:'collections accept a Schema class or a primitive type name ("string", "number", \u2026)'}.`)
       }
-      return kk
+      return FF
     }
 
-    function eQ(kk) {
-      return new ZQ({
-        quantized: Ym(kk)
+    function AE(FF) {
+      return new uE({
+        quantized: WL(FF)
       })
     }
-    const XQ = Object.freeze({
-        string: MQ("string"),
-        number: MQ("number"),
-        boolean: MQ("boolean"),
-        int8: MQ("int8"),
-        uint8: MQ("uint8"),
-        int16: MQ("int16"),
-        uint16: MQ("uint16"),
-        int32: MQ("int32"),
-        uint32: MQ("uint32"),
-        int64: MQ("int64"),
-        uint64: MQ("uint64"),
-        float32: MQ("float32"),
-        float64: MQ("float64"),
-        bigint64: MQ("bigint64"),
-        biguint64: MQ("biguint64"),
-        ref: kk => new ZQ(kk),
-        array: kk => new ZQ({
-          array: nQ(kk)
+    const CE = Object.freeze({
+        string: NE("string"),
+        number: NE("number"),
+        boolean: NE("boolean"),
+        int8: NE("int8"),
+        uint8: NE("uint8"),
+        int16: NE("int16"),
+        uint16: NE("uint16"),
+        int32: NE("int32"),
+        uint32: NE("uint32"),
+        int64: NE("int64"),
+        uint64: NE("uint64"),
+        float32: NE("float32"),
+        float64: NE("float64"),
+        bigint64: NE("bigint64"),
+        biguint64: NE("biguint64"),
+        ref: FF => new uE(FF),
+        array: FF => new uE({
+          array: rE(FF)
         }),
-        map: kk => new ZQ({
-          map: nQ(kk)
+        map: FF => new uE({
+          map: rE(FF)
         }),
-        set: kk => new ZQ({
-          set: nQ(kk)
+        set: FF => new uE({
+          set: rE(FF)
         }),
-        collection: kk => new ZQ({
-          collection: nQ(kk)
+        collection: FF => new uE({
+          collection: rE(FF)
         }),
-        stream: kk => {
-          const mk = new ZQ({
-            stream: nQ(kk)
+        stream: FF => {
+          const LF = new uE({
+            stream: rE(FF)
           });
-          return mk._stream = !0, mk
+          return LF._stream = !0, LF
         },
-        quantized: eQ,
-        angle: kk => eQ({
+        quantized: AE,
+        angle: FF => AE({
           min: 0,
           max: 2 * Math.PI,
           mode: "wrap",
-          bits: kk?.bits ?? 16
+          bits: FF?.bits ?? 16
         })
       }),
-      UQ = -1;
+      JE = -1;
 
-    function gQ(kk) {
-      return Bm.register(kk), kk
+    function GE(FF) {
+      return zL.register(FF), FF
     }
 
-    function lQ() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : UQ;
-      return function(mk, Gk) {
-        const Qk = Fm.initialize(mk.constructor);
-        Fm.setTag(Qk, Gk, kk)
+    function eE() {
+      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : JE;
+      return function(LF, yF) {
+        const EF = jL.initialize(LF.constructor);
+        jL.setTag(EF, yF, FF)
       }
     }
 
-    function pQ(kk, mk) {
-      const Gk = Fm.initialize(kk.constructor);
-      Fm.setUnreliable(Gk, mk)
+    function bE(FF, LF) {
+      const yF = jL.initialize(FF.constructor);
+      jL.setUnreliable(yF, LF)
     }
 
-    function qQ(kk, mk) {
-      const Gk = Fm.initialize(kk.constructor);
-      Fm.setPatchOnly(Gk, mk)
+    function vE(FF, LF) {
+      const yF = jL.initialize(FF.constructor);
+      jL.setPatchOnly(yF, LF)
     }
 
-    function CQ(kk, mk) {
-      const Gk = Fm.initialize(kk.constructor);
-      Fm.setFullStateOnly(Gk, mk)
+    function QE(FF, LF) {
+      const yF = jL.initialize(FF.constructor);
+      jL.setFullStateOnly(yF, LF)
     }
 
-    function oQ(kk, mk) {
-      return function(Gk, Qk) {
-        const hk = Gk.constructor;
-        if (!kk) throw new Error(`${hk.name}: @type() reference provided for "${Qk}" is undefined. Make sure you don't have any circular dependencies.`);
-        kk = Wm(kk, `${hk.name}.${Qk}`), Bm.register(hk);
-        const ck = Object.getPrototypeOf(hk)[Symbol.metadata],
-          xk = Fm.initialize(hk);
-        let Hk = xk[Qk];
-        if (void 0 !== xk[Hk]) {
-          if (xk[Hk].deprecated) return;
-          if (void 0 !== xk[Hk].type) {
-            const kk = new Error(`@colyseus/schema: Duplicate '${Qk}' definition on '${hk.name}'.\nCheck @type() annotation`);
-            throw new Error(`${kk.message} ${kk.stack.split("\n")[4].trim()}`)
+    function ME(FF, LF) {
+      return function(yF, EF) {
+        const VF = yF.constructor;
+        if (!FF) throw new Error(`${VF.name}: @type() reference provided for "${EF}" is undefined. Make sure you don't have any circular dependencies.`);
+        FF = oL(FF, `${VF.name}.${EF}`), zL.register(VF);
+        const UF = Object.getPrototypeOf(VF)[Symbol.metadata],
+          ZF = jL.initialize(VF);
+        let pF = ZF[EF];
+        if (void 0 !== ZF[pF]) {
+          if (ZF[pF].deprecated) return;
+          if (void 0 !== ZF[pF].type) {
+            const FF = new Error(`@colyseus/schema: Duplicate '${EF}' definition on '${VF.name}'.\nCheck @type() annotation`);
+            throw new Error(`${FF.message} ${FF.stack.split("\n")[4].trim()}`)
           }
-        } else Hk = xk[Ik] ?? (ck && ck[Ik]) ?? -1, Hk++;
-        if (mk && mk.manual) Fm.addField(xk, Hk, Qk, kk, {
+        } else pF = ZF[fF] ?? (UF && UF[fF]) ?? -1, pF++;
+        if (LF && LF.manual) jL.addField(ZF, pF, EF, FF, {
           enumerable: !0,
           configurable: !0,
           writable: !0
         });
         else {
           const {
-            complexTypeKlass: mk,
-            childType: Gk
-          } = Nm(kk);
-          Fm.addField(xk, Hk, Qk, kk, PQ(Qk, Hk, Gk, mk))
+            complexTypeKlass: LF,
+            childType: yF
+          } = BL(FF);
+          jL.addField(ZF, pF, EF, FF, aE(EF, pF, yF, LF))
         }
-        xk[Pk][Qk] && Object.defineProperty(Gk, Qk, xk[Pk][Qk]), ("string" === typeof kk || Om(kk)) && (xk[ik] || Object.defineProperty(xk, ik, {
+        ZF[RF][EF] && Object.defineProperty(yF, EF, ZF[RF][EF]), ("string" === typeof FF || KL(FF)) && (ZF[gF] || Object.defineProperty(ZF, gF, {
           value: [],
           enumerable: !1,
           configurable: !0,
           writable: !0
-        }), xk[ik][Hk] = "string" === typeof kk ? Gm[kk] : tm(kk.quantized))
+        }), ZF[gF][pF] = "string" === typeof FF ? LL[FF] : hL(FF.quantized))
       }
     }
-    const RQ = {
+    const wE = {
       number: "number",
       int8: "number",
       uint8: "number",
@@ -5307,432 +5307,432 @@ export const modules = {
       boolean: "boolean"
     };
 
-    function PQ(kk, mk, Gk, Qk) {
-      let ck;
-      return ck = Qk ? function(kk, mk, Gk, Qk) {
-        const ck = Qk.constructor === hQ,
-          xk = Qk.constructor === xQ;
-        return function(kk) {
-          const Qk = this[Ck],
-            Hk = Qk[mk];
-          if (kk !== Hk) {
-            if (void 0 !== kk && null !== kk) {
-              if (!ck || kk instanceof hQ)
-                if (!xk || kk instanceof xQ) kk[Uk] = Gk;
+    function aE(FF, LF, yF, EF) {
+      let UF;
+      return UF = EF ? function(FF, LF, yF, EF) {
+        const UF = EF.constructor === yE,
+          ZF = EF.constructor === VE;
+        return function(FF) {
+          const EF = this[wF],
+            pF = EF[LF];
+          if (FF !== pF) {
+            if (void 0 !== FF && null !== FF) {
+              if (!UF || FF instanceof yE)
+                if (!ZF || FF instanceof VE) FF[eF] = yF;
                 else {
-                  const mk = new xQ;
-                  if (mk[Uk] = Gk, kk instanceof Map) kk.forEach(((kk, Gk) => mk.set(Gk, kk)));
+                  const LF = new VE;
+                  if (LF[eF] = yF, FF instanceof Map) FF.forEach(((FF, yF) => LF.set(yF, FF)));
                   else
-                    for (const Gk in kk) mk.set(Gk, kk[Gk]);
-                  kk = mk
+                    for (const yF in FF) LF.set(yF, FF[yF]);
+                  FF = LF
                 }
               else {
-                const mk = new hQ;
-                mk[Uk] = Gk, mk.push(...kk), kk = mk
+                const LF = new yE;
+                LF[eF] = yF, LF.push(...FF), FF = LF
               }
-              const Qk = this[Xk],
-                dk = this.constructor;
-              void 0 !== Hk && null !== Hk && Hk[Xk] ? (Qk.root?.remove(Hk[Xk]), dk[Jk](Qk, mk, hk.DELETE_AND_ADD)) : dk[Jk](Qk, mk, hk.ADD), kk[Xk]?.setParent(this, Qk.root, mk)
-            } else void 0 !== Hk && null !== Hk && this[Xk].delete(mk);
-            Qk[mk] = kk
+              const EF = this[GF],
+                HF = this.constructor;
+              void 0 !== pF && null !== pF && pF[GF] ? (EF.root?.remove(pF[GF]), HF[uF](EF, LF, VF.DELETE_AND_ADD)) : HF[uF](EF, LF, VF.ADD), FF[GF]?.setParent(this, EF.root, LF)
+            } else void 0 !== pF && null !== pF && this[GF].delete(LF);
+            EF[LF] = FF
           }
         }
-      }(0, mk, Gk, Qk) : "string" === typeof Gk ? function(kk, mk, Gk) {
-        const Qk = RQ[Gk],
-          ck = "string" === Gk,
-          xk = "boolean" === Gk;
-        return function(Gk) {
-          const Hk = this[Ck],
-            dk = Hk[mk];
-          if (Gk !== dk) {
-            if (void 0 !== Gk && null !== Gk) {
-              if (!xk && void 0 !== Qk && typeof Gk !== Qk && (!ck || null !== Gk)) {
-                const mk = Gk && Gk.constructor ? ` (${Gk.constructor.name})` : "";
-                throw new kQ(`a '${Qk}' was expected, but '${JSON.stringify(Gk)}'${mk} was provided in ${this.constructor.name}#${kk}`)
+      }(0, LF, yF, EF) : "string" === typeof yF ? function(FF, LF, yF) {
+        const EF = wE[yF],
+          UF = "string" === yF,
+          ZF = "boolean" === yF;
+        return function(yF) {
+          const pF = this[wF],
+            HF = pF[LF];
+          if (yF !== HF) {
+            if (void 0 !== yF && null !== yF) {
+              if (!ZF && void 0 !== EF && typeof yF !== EF && (!UF || null !== yF)) {
+                const LF = yF && yF.constructor ? ` (${yF.constructor.name})` : "";
+                throw new iy(`a '${EF}' was expected, but '${JSON.stringify(yF)}'${LF} was provided in ${this.constructor.name}#${FF}`)
               }
-              this.constructor[Jk](this[Xk], mk, hk.ADD)
-            } else void 0 !== dk && null !== dk && this[Xk].delete(mk);
-            Hk[mk] = Gk
+              this.constructor[uF](this[GF], LF, VF.ADD)
+            } else void 0 !== HF && null !== HF && this[GF].delete(LF);
+            pF[LF] = yF
           }
         }
-      }(kk, mk, Gk) : Om(Gk) ? function(kk, mk, Gk) {
-        return function(Qk) {
-          const ck = this[Ck],
-            xk = ck[mk];
-          if (void 0 !== Qk && null !== Qk) {
-            if ("number" !== typeof Qk) throw new kQ(`a 'number' was expected, but '${JSON.stringify(Qk)}' was provided in ${this.constructor.name}#${kk}`);
-            if ((Qk = bm(Gk, Km(Gk, Qk))) === xk) return;
-            this.constructor[Jk](this[Xk], mk, hk.ADD)
+      }(FF, LF, yF) : KL(yF) ? function(FF, LF, yF) {
+        return function(EF) {
+          const UF = this[wF],
+            ZF = UF[LF];
+          if (void 0 !== EF && null !== EF) {
+            if ("number" !== typeof EF) throw new iy(`a 'number' was expected, but '${JSON.stringify(EF)}' was provided in ${this.constructor.name}#${FF}`);
+            if ((EF = mL(yF, cL(yF, EF))) === ZF) return;
+            this.constructor[uF](this[GF], LF, VF.ADD)
           } else {
-            if (Qk === xk) return;
-            void 0 !== xk && null !== xk && this[Xk].delete(mk)
+            if (EF === ZF) return;
+            void 0 !== ZF && null !== ZF && this[GF].delete(LF)
           }
-          ck[mk] = Qk
+          UF[LF] = EF
         }
-      }(kk, mk, Gk.quantized) : function(kk, mk, Gk) {
-        return function(Qk) {
-          const ck = this[Ck],
-            xk = ck[mk];
-          if (Qk !== xk) {
-            if (void 0 !== Qk && null !== Qk) {
-              mQ(Qk, Gk, this, kk);
-              const ck = this[Xk],
-                Hk = this.constructor;
-              void 0 !== xk && null !== xk && xk[Xk] ? (ck.root?.remove(xk[Xk]), Hk[Jk](ck, mk, hk.DELETE_AND_ADD)) : Hk[Jk](ck, mk, hk.ADD), Qk[Xk]?.setParent(this, ck.root, mk)
-            } else void 0 !== xk && null !== xk && this[Xk].delete(mk);
-            ck[mk] = Qk
+      }(FF, LF, yF.quantized) : function(FF, LF, yF) {
+        return function(EF) {
+          const UF = this[wF],
+            ZF = UF[LF];
+          if (EF !== ZF) {
+            if (void 0 !== EF && null !== EF) {
+              dy(EF, yF, this, FF);
+              const UF = this[GF],
+                pF = this.constructor;
+              void 0 !== ZF && null !== ZF && ZF[GF] ? (UF.root?.remove(ZF[GF]), pF[uF](UF, LF, VF.DELETE_AND_ADD)) : pF[uF](UF, LF, VF.ADD), EF[GF]?.setParent(this, UF.root, LF)
+            } else void 0 !== ZF && null !== ZF && this[GF].delete(LF);
+            UF[LF] = EF
           }
         }
-      }(kk, mk, Gk), {
+      }(FF, LF, yF), {
         get: function() {
-          return this[Ck][mk]
+          return this[wF][LF]
         },
-        set: ck,
+        set: UF,
         enumerable: !0,
         configurable: !0
       }
     }
 
-    function LQ() {
-      let kk = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      return function(mk, Gk) {
-        const Qk = Fm.initialize(mk.constructor);
-        Fm.setDeprecated(Qk, Gk), kk && (Qk[Pk] ??= {}, Qk[Pk][Gk] = {
+    function RE() {
+      let FF = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      return function(LF, yF) {
+        const EF = jL.initialize(LF.constructor);
+        jL.setDeprecated(EF, yF), FF && (EF[RF] ??= {}, EF[RF][yF] = {
           get: function() {
-            throw new Error(`${Gk} is deprecated.`)
+            throw new Error(`${yF} is deprecated.`)
           },
-          set: function(kk) {},
+          set: function(FF) {},
           enumerable: !1,
           configurable: !0
-        }, Object.defineProperty(mk, Gk, Qk[Pk][Gk]))
+        }, Object.defineProperty(LF, yF, EF[RF][yF]))
       }
     }
-    let iQ = !1;
+    let qE = !1;
 
-    function IQ(kk, mk, Gk) {
-      iQ || (iQ = !0, console.warn("@colyseus/schema: defineTypes() is deprecated and will be removed in a future release. Use schema() with t.* field builders instead \u2192 https://docs.colyseus.io/state/schema"));
-      for (let Qk in mk) oQ(mk[Qk], Gk)(kk.prototype, Qk);
-      return kk
+    function gE(FF, LF, yF) {
+      qE || (qE = !0, console.warn("@colyseus/schema: defineTypes() is deprecated and will be removed in a future release. Use schema() with t.* field builders instead \u2192 https://docs.colyseus.io/state/schema"));
+      for (let EF in LF) ME(LF[EF], yF)(FF.prototype, EF);
+      return FF
     }
 
-    function TQ(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : SQ;
-      if (null == kk || "object" !== typeof kk) throw new Error(`schema(): first argument must be a fields object (got ${typeof kk}).`);
-      const Qk = {},
-        hk = {},
-        ck = {},
-        xk = {},
-        Hk = (kk, mk) => {
-          if (mk.hasDefault)((kk, mk) => {
-            "function" === typeof mk ? xk[kk] = mk : mk && "function" === typeof mk.clone ? xk[kk] = () => mk.clone() : ck[kk] = mk
-          })(kk, mk.default);
-          else if (!mk.optional) {
-            const Gk = function(kk) {
-              if (kk && "object" === typeof kk) {
-                if (void 0 !== kk.array) return () => new hQ;
-                if (void 0 !== kk.map) return () => new xQ;
-                if (void 0 !== kk.set) return () => new JQ;
-                if (void 0 !== kk.collection) return () => new HQ;
-                if (void 0 !== kk.stream) return () => new dQ
-              } else if ("function" === typeof kk && SQ.is(kk) && (!kk.prototype.initialize || 0 === kk.prototype.initialize.length)) return () => new kk
-            }(mk.type);
-            Gk && (xk[kk] = Gk)
+    function fE(FF, LF) {
+      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : XE;
+      if (null == FF || "object" !== typeof FF) throw new Error(`schema(): first argument must be a fields object (got ${typeof FF}).`);
+      const EF = {},
+        VF = {},
+        UF = {},
+        ZF = {},
+        pF = (FF, LF) => {
+          if (LF.hasDefault)((FF, LF) => {
+            "function" === typeof LF ? ZF[FF] = LF : LF && "function" === typeof LF.clone ? ZF[FF] = () => LF.clone() : UF[FF] = LF
+          })(FF, LF.default);
+          else if (!LF.optional) {
+            const yF = function(FF) {
+              if (FF && "object" === typeof FF) {
+                if (void 0 !== FF.array) return () => new yE;
+                if (void 0 !== FF.map) return () => new VE;
+                if (void 0 !== FF.set) return () => new ZE;
+                if (void 0 !== FF.collection) return () => new UE;
+                if (void 0 !== FF.stream) return () => new pE
+              } else if ("function" === typeof FF && XE.is(FF) && (!FF.prototype.initialize || 0 === FF.prototype.initialize.length)) return () => new FF
+            }(LF.type);
+            yF && (ZF[FF] = yF)
           }
         },
-        Jk = {},
-        dk = [],
-        Zk = [],
-        jk = {},
-        Mk = [],
-        nk = [],
-        ek = {},
-        Xk = [];
-      for (const Ck in kk) {
-        const Gk = kk[Ck],
-          ck = `schema(${mk?`'${mk}'`:""}): field '${Ck}'`;
-        if (jQ(Gk)) {
-          const kk = Gk.toDefinition();
-          if (kk.noSync) {
-            if (void 0 !== kk.view || kk.unreliable || kk.patchOnly || kk.fullStateOnly || kk.stream) throw new Error(`${ck} uses .noSync() together with a sync-only modifier (.view/.unreliable/.patchOnly/.fullStateOnly/.stream). A local-only field cannot be synchronized.`);
-            Hk(Ck, kk);
+        uF = {},
+        HF = [],
+        NF = [],
+        rF = {},
+        AF = [],
+        CF = [],
+        JF = {},
+        GF = [];
+      for (const wF in FF) {
+        const yF = FF[wF],
+          UF = `schema(${LF?`'${LF}'`:""}): field '${wF}'`;
+        if (HE(yF)) {
+          const FF = yF.toDefinition();
+          if (FF.noSync) {
+            if (void 0 !== FF.view || FF.unreliable || FF.patchOnly || FF.fullStateOnly || FF.stream) throw new Error(`${UF} uses .noSync() together with a sync-only modifier (.view/.unreliable/.patchOnly/.fullStateOnly/.stream). A local-only field cannot be synchronized.`);
+            pF(wF, FF);
             continue
           }
-          if (kk.patchOnly && kk.fullStateOnly) throw new Error(`${ck} uses .patchOnly() together with .fullStateOnly(). Those are the only two delivery channels, so the field would never reach a client \u2014 use .noSync() if that is intended.`);
-          const mk = Wm(kk.type, ck);
-          if ("function" === typeof mk && !SQ.is(mk)) throw new Error(`${ck} is a synced ref to non-Schema class '${mk.name||"(anonymous)"}' \u2014 use .noSync(), or Metadata.setFields().`);
-          Qk[Ck] = mk, void 0 !== kk.view && (Jk[Ck] = kk.view), kk.unreliable && dk.push(Ck), kk.patchOnly && Zk.push(Ck), kk.deprecated && (jk[Ck] = kk.deprecatedThrows), kk.fullStateOnly && Mk.push(Ck), kk.stream && nk.push(Ck), void 0 !== kk.streamPriority && (ek[Ck] = kk.streamPriority), kk.optional && Xk.push(Ck), Hk(Ck, kk)
+          if (FF.patchOnly && FF.fullStateOnly) throw new Error(`${UF} uses .patchOnly() together with .fullStateOnly(). Those are the only two delivery channels, so the field would never reach a client \u2014 use .noSync() if that is intended.`);
+          const LF = oL(FF.type, UF);
+          if ("function" === typeof LF && !XE.is(LF)) throw new Error(`${UF} is a synced ref to non-Schema class '${LF.name||"(anonymous)"}' \u2014 use .noSync(), or Metadata.setFields().`);
+          EF[wF] = LF, void 0 !== FF.view && (uF[wF] = FF.view), FF.unreliable && HF.push(wF), FF.patchOnly && NF.push(wF), FF.deprecated && (rF[wF] = FF.deprecatedThrows), FF.fullStateOnly && AF.push(wF), FF.stream && CF.push(wF), void 0 !== FF.streamPriority && (JF[wF] = FF.streamPriority), FF.optional && GF.push(wF), pF(wF, FF)
         } else {
-          if ("function" !== typeof Gk) throw new Error(`${ck} must be a t.* builder, Schema subclass, or method (got ${typeof Gk}).`);
-          SQ.is(Gk) ? (Qk[Ck] = Gk, Gk.prototype.initialize && 0 !== Gk.prototype.initialize.length || (xk[Ck] = () => new Gk)) : hk[Ck] = Gk
+          if ("function" !== typeof yF) throw new Error(`${UF} must be a t.* builder, Schema subclass, or method (got ${typeof yF}).`);
+          XE.is(yF) ? (EF[wF] = yF, yF.prototype.initialize && 0 !== yF.prototype.initialize.length || (ZF[wF] = () => new yF)) : VF[wF] = yF
         }
       }
-      const Uk = kk => {
-          for (const mk in ck) kk[mk] = ck[mk];
-          for (const mk in xk) kk[mk] = xk[mk]()
+      const eF = FF => {
+          for (const LF in UF) FF[LF] = UF[LF];
+          for (const LF in ZF) FF[LF] = ZF[LF]()
         },
-        gk = () => {
-          const kk = {};
-          return Uk(kk), kk
+        bF = () => {
+          const FF = {};
+          return eF(FF), FF
         },
-        lk = "function" === typeof hk.initialize,
-        pk = hk.initialize ?? Gk._initialize,
-        qk = class extends Gk {
+        vF = "function" === typeof VF.initialize,
+        QF = VF.initialize ?? yF._initialize,
+        MF = class extends yF {
           constructor() {
-            for (var kk = arguments.length, mk = new Array(kk), Gk = 0; Gk < kk; Gk++) mk[Gk] = arguments[Gk];
-            const hk = mk[0];
-            void 0 === hk ? (super(), Uk(this)) : super(Object.assign(gk(), lk ? (kk => {
-              const mk = Object.keys(Qk),
-                Gk = {};
-              for (const Qk in kk) mk.includes(Qk) || (Gk[Qk] = kk[Qk]);
-              return Gk
-            })(hk) : hk)), pk && new.target === qk && pk.apply(this, mk)
+            for (var FF = arguments.length, LF = new Array(FF), yF = 0; yF < FF; yF++) LF[yF] = arguments[yF];
+            const VF = LF[0];
+            void 0 === VF ? (super(), eF(this)) : super(Object.assign(bF(), vF ? (FF => {
+              const LF = Object.keys(EF),
+                yF = {};
+              for (const EF in FF) LF.includes(EF) || (yF[EF] = FF[EF]);
+              return yF
+            })(VF) : VF)), QF && new.target === MF && QF.apply(this, LF)
           }
         };
-      mk && Object.defineProperty(qk, "name", {
-        value: mk
-      }), Fm.setFields(qk, Qk), qk._getDefaultValues = gk, qk._initialize = pk, Object.assign(qk.prototype, hk);
-      for (const Ck in Jk) lQ(Jk[Ck])(qk.prototype, Ck);
-      for (const Ck of dk) pQ(qk.prototype, Ck);
-      for (const Ck of Zk) qQ(qk.prototype, Ck);
-      for (const Ck in jk) LQ(jk[Ck])(qk.prototype, Ck);
-      if (Mk.length > 0 || nk.length > 0) {
-        const kk = qk[Symbol.metadata];
-        for (const mk of Mk) Fm.setFullStateOnly(kk, mk);
-        for (const mk of nk) Fm.setStream(kk, mk);
-        for (const mk in ek) Fm.setStreamPriority(kk, mk, ek[mk])
+      LF && Object.defineProperty(MF, "name", {
+        value: LF
+      }), jL.setFields(MF, EF), MF._getDefaultValues = bF, MF._initialize = QF, Object.assign(MF.prototype, VF);
+      for (const wF in uF) eE(uF[wF])(MF.prototype, wF);
+      for (const wF of HF) bE(MF.prototype, wF);
+      for (const wF of NF) vE(MF.prototype, wF);
+      for (const wF in rF) RE(rF[wF])(MF.prototype, wF);
+      if (AF.length > 0 || CF.length > 0) {
+        const FF = MF[Symbol.metadata];
+        for (const LF of AF) jL.setFullStateOnly(FF, LF);
+        for (const LF of CF) jL.setStream(FF, LF);
+        for (const LF in JF) jL.setStreamPriority(FF, LF, JF[LF])
       }
-      if (Xk.length > 0) {
-        const kk = qk[Symbol.metadata];
-        for (const mk of Xk) kk[kk[mk]].optional = !0
+      if (GF.length > 0) {
+        const FF = MF[Symbol.metadata];
+        for (const LF of GF) FF[FF[LF]].optional = !0
       }
-      return qk.extend = (kk, mk) => TQ(kk, mk, qk), qk
+      return MF.extend = (FF, LF) => fE(FF, LF, MF), MF
     }
 
-    function vQ(kk) {
-      const mk = kk[Xk].root,
-        Gk = {
+    function tE(FF) {
+      const LF = FF[GF].root,
+        yF = {
           ops: {},
           refs: []
         };
-      let Qk = mk.changes.next;
-      for (; Qk;) {
-        const kk = Qk.changeTree;
-        void 0 !== kk ? (Gk.refs.push(`refId#${kk.ref[Hk]}`), kk.forEach(((kk, mk) => {
-          if (kk < 0 || !mk) return;
-          const Qk = hk[mk];
-          Gk.ops[Qk] || (Gk.ops[Qk] = 0), Gk.ops[Qk]++
-        })), Qk = Qk.next) : Qk = Qk.next
+      let EF = LF.changes.next;
+      for (; EF;) {
+        const FF = EF.changeTree;
+        void 0 !== FF ? (yF.refs.push(`refId#${FF.ref[pF]}`), FF.forEach(((FF, LF) => {
+          if (FF < 0 || !LF) return;
+          const EF = VF[LF];
+          yF.ops[EF] || (yF.ops[EF] = 0), yF.ops[EF]++
+        })), EF = EF.next) : EF = EF.next
       }
-      return Gk
+      return yF
     }
-    class SQ {
-      static[dk] = EG;
-      static[Zk] = fG;
-      [Hk];
-      [Ck];
-      static initialize(kk) {
-        Object.defineProperty(kk, Xk, {
-          value: new uG(kk),
+    class XE {
+      static[HF] = Dy;
+      static[NF] = Yy;
+      [pF];
+      [wF];
+      static initialize(FF) {
+        Object.defineProperty(FF, GF, {
+          value: new ky(FF),
           enumerable: !1,
           writable: !0
-        }), kk[Ck] = []
+        }), FF[wF] = []
       }
       static initializeForDecoder() {
-        const kk = Object.create(this.prototype);
-        return aG(kk), kk[Ck] = [], kk
+        const FF = Object.create(this.prototype);
+        return ny(FF), FF[wF] = [], FF
       }
-      static reset(kk) {
-        const mk = kk?.[Xk];
-        if (void 0 === mk || "function" !== typeof mk.recycle) throw new Error("@colyseus/schema: Schema.reset() requires a tracked (encoder-side) instance.");
-        if (void 0 !== mk.extraParents) throw new Error(`@colyseus/schema: cannot reset a shared instance (${kk.constructor.name}) with multiple parents.`);
-        kk[pk]()
-      } [pk]() {
-        const kk = this.constructor[Symbol.metadata],
-          mk = kk?.[Tk] ?? [],
-          Gk = this[Ck];
-        for (let Qk = 0; Qk < mk.length; Qk++) {
-          const kk = Gk[mk[Qk]];
-          kk?.[pk]?.()
+      static reset(FF) {
+        const LF = FF?.[GF];
+        if (void 0 === LF || "function" !== typeof LF.recycle) throw new Error("@colyseus/schema: Schema.reset() requires a tracked (encoder-side) instance.");
+        if (void 0 !== LF.extraParents) throw new Error(`@colyseus/schema: cannot reset a shared instance (${FF.constructor.name}) with multiple parents.`);
+        FF[QF]()
+      } [QF]() {
+        const FF = this.constructor[Symbol.metadata],
+          LF = FF?.[tF] ?? [],
+          yF = this[wF];
+        for (let EF = 0; EF < LF.length; EF++) {
+          const FF = yF[LF[EF]];
+          FF?.[QF]?.()
         }
-        this[Xk].recycle(), this[Hk] = void 0
+        this[GF].recycle(), this[pF] = void 0
       }
-      static is(kk) {
-        const mk = kk[Symbol.metadata];
-        return "object" === typeof mk && null !== mk
+      static is(FF) {
+        const LF = FF[Symbol.metadata];
+        return "object" === typeof LF && null !== LF
       }
-      static isSchema(kk) {
-        return "function" === typeof kk?.assign
+      static isSchema(FF) {
+        return "function" === typeof FF?.assign
       }
-      static[Jk](kk, mk) {
-        let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : hk.ADD;
-        kk.change(mk, Gk)
+      static[uF](FF, LF) {
+        let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : VF.ADD;
+        FF.change(LF, yF)
       }
-      static[jk](kk, mk, Gk) {
-        const Qk = kk.constructor[Symbol.metadata],
-          hk = Qk[mk]?.tag;
-        return void 0 === Gk ? void 0 === hk : void 0 === hk || (hk === UQ ? Gk.isChangeTreeVisible(kk[Xk]) : Gk.hasTagOnTree(kk[Xk], hk))
+      static[rF](FF, LF, yF) {
+        const EF = FF.constructor[Symbol.metadata],
+          VF = EF[LF]?.tag;
+        return void 0 === yF ? void 0 === VF : void 0 === VF || (VF === JE ? yF.isChangeTreeVisible(FF[GF]) : yF.hasTagOnTree(FF[GF], VF))
       }
-      constructor(kk) {
-        SQ.initialize(this), kk && SQ.assignProps(this, kk)
+      constructor(FF) {
+        XE.initialize(this), FF && XE.assignProps(this, FF)
       }
-      assign(kk) {
-        return SQ.assignProps(this, kk), this
+      assign(FF) {
+        return XE.assignProps(this, FF), this
       }
-      static assignProps(kk, mk) {
-        const Gk = kk.constructor[Symbol.metadata];
-        if (Gk && void 0 !== Gk[Ik])
-          for (let hk = 0; hk <= Gk[Ik]; hk++) {
-            const Qk = Gk[hk];
-            if (!Qk) continue;
-            const ck = mk[Qk.name];
-            void 0 !== ck && (kk[Qk.name] = ck)
+      static assignProps(FF, LF) {
+        const yF = FF.constructor[Symbol.metadata];
+        if (yF && void 0 !== yF[fF])
+          for (let VF = 0; VF <= yF[fF]; VF++) {
+            const EF = yF[VF];
+            if (!EF) continue;
+            const UF = LF[EF.name];
+            void 0 !== UF && (FF[EF.name] = UF)
           }
-        const Qk = Object.keys(mk);
-        for (let hk = 0; hk < Qk.length; hk++) {
-          const ck = Qk[hk];
-          Gk && void 0 !== Gk[ck] || (kk[ck] = mk[ck])
+        const EF = Object.keys(LF);
+        for (let VF = 0; VF < EF.length; VF++) {
+          const UF = EF[VF];
+          yF && void 0 !== yF[UF] || (FF[UF] = LF[UF])
         }
       }
-      restore(kk) {
-        const mk = this.constructor[Symbol.metadata];
-        for (const Gk in mk) {
-          const Qk = mk[Gk],
-            hk = Qk.name,
-            ck = Qk.type,
-            xk = kk[hk];
-          if (void 0 !== xk && null !== xk)
-            if ("string" === typeof ck) this[hk] = xk;
-            else if (SQ.is(ck)) {
-            const kk = new ck;
-            kk.restore(xk), this[hk] = kk
-          } else if ("object" === typeof ck) {
-            const kk = Object.keys(ck)[0],
-              mk = ck[kk];
-            if ("map" === kk) {
-              const kk = this[hk];
-              for (const Gk in xk)
-                if (SQ.is(mk)) {
-                  const Qk = new mk;
-                  Qk.restore(xk[Gk]), kk.set(Gk, Qk)
-                } else kk.set(Gk, xk[Gk])
-            } else if ("array" === kk) {
-              const kk = this[hk];
-              for (let Gk = 0; Gk < xk.length; Gk++)
-                if (SQ.is(mk)) {
-                  const Qk = new mk;
-                  Qk.restore(xk[Gk]), kk.push(Qk)
-                } else kk.push(xk[Gk])
+      restore(FF) {
+        const LF = this.constructor[Symbol.metadata];
+        for (const yF in LF) {
+          const EF = LF[yF],
+            VF = EF.name,
+            UF = EF.type,
+            ZF = FF[VF];
+          if (void 0 !== ZF && null !== ZF)
+            if ("string" === typeof UF) this[VF] = ZF;
+            else if (XE.is(UF)) {
+            const FF = new UF;
+            FF.restore(ZF), this[VF] = FF
+          } else if ("object" === typeof UF) {
+            const FF = Object.keys(UF)[0],
+              LF = UF[FF];
+            if ("map" === FF) {
+              const FF = this[VF];
+              for (const yF in ZF)
+                if (XE.is(LF)) {
+                  const EF = new LF;
+                  EF.restore(ZF[yF]), FF.set(yF, EF)
+                } else FF.set(yF, ZF[yF])
+            } else if ("array" === FF) {
+              const FF = this[VF];
+              for (let yF = 0; yF < ZF.length; yF++)
+                if (XE.is(LF)) {
+                  const EF = new LF;
+                  EF.restore(ZF[yF]), FF.push(EF)
+                } else FF.push(ZF[yF])
             }
           }
         }
         return this
       }
-      setDirty(kk, mk) {
-        const Gk = this.constructor[Symbol.metadata];
-        this[Xk].change(Gk[Gk[kk]].index, mk)
+      setDirty(FF, LF) {
+        const yF = this.constructor[Symbol.metadata];
+        this[GF].change(yF[yF[FF]].index, LF)
       }
       pauseTracking() {
-        this[Xk].pause()
+        this[GF].pause()
       }
       resumeTracking() {
-        this[Xk].resume()
+        this[GF].resume()
       }
-      untracked(kk) {
-        return this[Xk].untracked(kk)
+      untracked(FF) {
+        return this[GF].untracked(FF)
       }
       get isTrackingPaused() {
-        return this[Xk].paused
+        return this[GF].paused
       }
       clone() {
-        const kk = Object.create(this.constructor.prototype);
-        SQ.initialize(kk);
-        const mk = this.constructor[Symbol.metadata];
-        for (const Gk in mk) {
-          const Qk = mk[Gk].name;
-          "object" === typeof this[Qk] && "function" === typeof this[Qk]?.clone ? kk[Qk] = this[Qk].clone() : kk[Qk] = this[Qk]
+        const FF = Object.create(this.constructor.prototype);
+        XE.initialize(FF);
+        const LF = this.constructor[Symbol.metadata];
+        for (const yF in LF) {
+          const EF = LF[yF].name;
+          "object" === typeof this[EF] && "function" === typeof this[EF]?.clone ? FF[EF] = this[EF].clone() : FF[EF] = this[EF]
         }
-        return kk
+        return FF
       }
       toJSON() {
-        const kk = {},
-          mk = this.constructor[Symbol.metadata];
-        for (const Gk in mk) {
-          const Qk = mk[Gk],
-            hk = Qk.name;
-          Qk.deprecated || null === this[hk] || "undefined" === typeof this[hk] || (kk[hk] = "function" === typeof this[hk].toJSON ? this[hk].toJSON() : this[hk])
+        const FF = {},
+          LF = this.constructor[Symbol.metadata];
+        for (const yF in LF) {
+          const EF = LF[yF],
+            VF = EF.name;
+          EF.deprecated || null === this[VF] || "undefined" === typeof this[VF] || (FF[VF] = "function" === typeof this[VF].toJSON ? this[VF].toJSON() : this[VF])
         }
-        return kk
+        return FF
       }
       discardAllChanges() {
-        this[Xk].discardAll()
-      } [Mk](kk) {
-        return this[this.constructor[Symbol.metadata][kk].name]
-      } [nk](kk) {
-        this[this.constructor[Symbol.metadata][kk].name] = void 0
+        this[GF].discardAll()
+      } [AF](FF) {
+        return this[this.constructor[Symbol.metadata][FF].name]
+      } [CF](FF) {
+        this[this.constructor[Symbol.metadata][FF].name] = void 0
       }
-      static debugRefIds(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          Qk = arguments.length > 3 ? arguments[3] : void 0,
-          hk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
-        const ck = mk ? ` - ${JSON.stringify(kk.toJSON())}` : "",
-          xk = kk[Xk],
-          Jk = kk[Hk],
-          dk = Qk ? Qk.root.refCount[Jk] : xk.refCount,
-          Zk = dk > 1 ? ` [\xd7${dk}]` : "";
-        let jk = `${function(kk){return new Array(kk).fill(0).map(((mk,Gk)=>Gk===kk-1?"\u2514\u2500 ":"   ")).join("")}(Gk)}${hk}${kk.constructor.name} (refId: ${Jk})${Zk}${ck}\n`;
-        return xk.forEachChild(((hk, ck) => {
-          let xk = ck;
-          "number" === typeof ck && kk.$indexes && (xk = kk.$indexes.get(ck) ?? ck);
-          const Hk = void 0 !== kk.forEach && void 0 !== xk ? `["${xk}"]: ` : "";
-          jk += this.debugRefIds(hk.ref, mk, Gk + 1, Qk, Hk)
-        })), jk
+      static debugRefIds(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          EF = arguments.length > 3 ? arguments[3] : void 0,
+          VF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
+        const UF = LF ? ` - ${JSON.stringify(FF.toJSON())}` : "",
+          ZF = FF[GF],
+          uF = FF[pF],
+          HF = EF ? EF.root.refCount[uF] : ZF.refCount,
+          NF = HF > 1 ? ` [\xd7${HF}]` : "";
+        let rF = `${function(FF){return new Array(FF).fill(0).map(((LF,yF)=>yF===FF-1?"\u2514\u2500 ":"   ")).join("")}(yF)}${VF}${FF.constructor.name} (refId: ${uF})${NF}${UF}\n`;
+        return ZF.forEachChild(((VF, UF) => {
+          let ZF = UF;
+          "number" === typeof UF && FF.$indexes && (ZF = FF.$indexes.get(UF) ?? UF);
+          const pF = void 0 !== FF.forEach && void 0 !== ZF ? `["${ZF}"]: ` : "";
+          rF += this.debugRefIds(VF.ref, LF, yF + 1, EF, pF)
+        })), rF
       }
-      static debugRefIdEncodingOrder(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "allChanges";
-        const Gk = [],
-          Qk = kk[Xk];
-        if ("changes" === mk) {
-          let kk = Qk.root.changes?.next;
-          for (; kk;) kk.changeTree && Gk.push(kk.changeTree.ref[Hk]), kk = kk.next;
-          return Gk
+      static debugRefIdEncodingOrder(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "allChanges";
+        const yF = [],
+          EF = FF[GF];
+        if ("changes" === LF) {
+          let FF = EF.root.changes?.next;
+          for (; FF;) FF.changeTree && yF.push(FF.changeTree.ref[pF]), FF = FF.next;
+          return yF
         }
-        const hk = "allFilteredChanges" === mk,
-          ck = new Set,
-          xk = kk => {
-            ck.has(kk) || (ck.add(kk), kk.isFiltered === hk && Gk.push(kk.ref[Hk]), kk.forEachChild(((kk, mk) => xk(kk))))
+        const VF = "allFilteredChanges" === LF,
+          UF = new Set,
+          ZF = FF => {
+            UF.has(FF) || (UF.add(FF), FF.isFiltered === VF && yF.push(FF.ref[pF]), FF.forEachChild(((FF, LF) => ZF(FF))))
           };
-        return xk(Qk), Gk
+        return ZF(EF), yF
       }
-      static debugRefIdsFromDecoder(kk) {
-        return this.debugRefIds(kk.state, !1, 0, kk)
+      static debugRefIdsFromDecoder(FF) {
+        return this.debugRefIds(FF.state, !1, 0, FF)
       }
-      static debugChanges(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const Gk = kk[Xk],
-          Qk = mk ? "allChanges" : "changes";
-        let ck = `${kk.constructor.name} (${kk[Hk]}) -> .${Qk}:\n`;
-        return mk ? Gk.forEachLive((kk => {
-          ck += `- [${kk}]: ADD (${JSON.stringify(Gk.getValue(Number(kk),!0))})\n`
-        })) : Gk.forEach(((kk, mk) => {
-          kk < 0 || !mk || (ck += `- [${kk}]: ${hk[mk]} (${JSON.stringify(Gk.getValue(Number(kk),!1))})\n`)
-        })), ck
+      static debugChanges(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const yF = FF[GF],
+          EF = LF ? "allChanges" : "changes";
+        let UF = `${FF.constructor.name} (${FF[pF]}) -> .${EF}:\n`;
+        return LF ? yF.forEachLive((FF => {
+          UF += `- [${FF}]: ADD (${JSON.stringify(yF.getValue(Number(FF),!0))})\n`
+        })) : yF.forEach(((FF, LF) => {
+          FF < 0 || !LF || (UF += `- [${FF}]: ${VF[LF]} (${JSON.stringify(yF.getValue(Number(FF),!1))})\n`)
+        })), UF
       }
     }
-    ck(SQ);
-    const uQ = {
+    UF(XE);
+    const kE = {
       value: 0,
       enumerable: !1,
       writable: !0
     };
-    class DQ {
+    class PE {
       types;
       nextUniqueId = 0;
       changeTrees = {};
       get refCount() {
-        const kk = {};
-        for (const mk in this.changeTrees) kk[mk] = this.changeTrees[mk].refCount;
-        return kk
+        const FF = {};
+        for (const LF in this.changeTrees) FF[LF] = this.changeTrees[LF].refCount;
+        return FF
       }
       changes = {
         next: void 0,
@@ -5745,8 +5745,8 @@ export const modules = {
         nextPosition: 0
       };
       pendingFilterRefresh = [];
-      enqueueFilterRefresh(kk) {
-        this.types.hasFilters && (kk.flags & vG || (kk.flags |= vG, this.pendingFilterRefresh.push(kk)))
+      enqueueFilterRefresh(FF) {
+        this.types.hasFilters && (FF.flags & ty || (FF.flags |= ty, this.pendingFilterRefresh.push(FF)))
       }
       _nodePool = [];
       _nextViewId = 0;
@@ -5754,144 +5754,144 @@ export const modules = {
       acquireViewId() {
         return this._freeViewIds.length > 0 ? this._freeViewIds.pop() : this._nextViewId++
       }
-      releaseViewId(kk) {
-        this._freeViewIds.push(kk)
+      releaseViewId(FF) {
+        this._freeViewIds.push(FF)
       }
       activeViews = new Map;
       streamTrees = new Set;
-      registerView(kk) {
-        this.activeViews.set(kk.id, new WeakRef(kk))
+      registerView(FF) {
+        this.activeViews.set(FF.id, new WeakRef(FF))
       }
-      unregisterView(kk) {
-        this.activeViews.delete(kk.id);
-        const mk = kk.id;
-        for (const Gk of this.streamTrees) Gk._dropView(mk)
+      unregisterView(FF) {
+        this.activeViews.delete(FF.id);
+        const LF = FF.id;
+        for (const yF of this.streamTrees) yF._dropView(LF)
       }
-      forEachActiveView(kk) {
-        for (const [mk, Gk] of this.activeViews) {
-          const Qk = Gk.deref();
-          if (void 0 !== Qk) kk(Qk);
+      forEachActiveView(FF) {
+        for (const [LF, yF] of this.activeViews) {
+          const EF = yF.deref();
+          if (void 0 !== EF) FF(EF);
           else {
-            this.activeViews.delete(mk);
-            for (const kk of this.streamTrees) kk._dropView(mk)
+            this.activeViews.delete(LF);
+            for (const FF of this.streamTrees) FF._dropView(LF)
           }
         }
       }
-      registerStream(kk) {
-        this.streamTrees.add(kk)
+      registerStream(FF) {
+        this.streamTrees.add(FF)
       }
-      unregisterStream(kk) {
-        this.streamTrees.delete(kk)
+      unregisterStream(FF) {
+        this.streamTrees.delete(FF)
       }
-      constructor(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.types = kk, this.nextUniqueId = mk
+      constructor(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.types = FF, this.nextUniqueId = LF
       }
-      add(kk) {
-        const mk = kk.ref;
-        void 0 === mk[Hk] && (uQ.value = this.nextUniqueId++, Object.defineProperty(mk, Hk, uQ));
-        const Gk = mk[Hk],
-          Qk = void 0 === this.changeTrees[Gk];
-        Qk && (this.changeTrees[Gk] = kk), kk.needsRestage && (kk.needsRestage = !1, kk.forEachLiveWithCtx(kk, hG));
-        const hk = Qk ? 0 : kk.refCount;
-        return kk.refCount = hk + 1, hk > 0 && this.enqueueFilterRefresh(kk), Qk
+      add(FF) {
+        const LF = FF.ref;
+        void 0 === LF[pF] && (kE.value = this.nextUniqueId++, Object.defineProperty(LF, pF, kE));
+        const yF = LF[pF],
+          EF = void 0 === this.changeTrees[yF];
+        EF && (this.changeTrees[yF] = FF), FF.needsRestage && (FF.needsRestage = !1, FF.forEachLiveWithCtx(FF, yy));
+        const VF = EF ? 0 : FF.refCount;
+        return FF.refCount = VF + 1, VF > 0 && this.enqueueFilterRefresh(FF), EF
       }
-      remove(kk) {
-        const mk = kk.refCount - 1;
-        if (mk <= 0) {
-          if (kk.root = void 0, delete this.changeTrees[kk.ref[Hk]], kk.isStreamCollection) {
-            const mk = kk.ref;
-            mk._unregister?.(), this.unregisterStream(mk)
+      remove(FF) {
+        const LF = FF.refCount - 1;
+        if (LF <= 0) {
+          if (FF.root = void 0, delete this.changeTrees[FF.ref[pF]], FF.isStreamCollection) {
+            const LF = FF.ref;
+            LF._unregister?.(), this.unregisterStream(LF)
           }
-          this.removeFromQueue(kk), this.removeFromUnreliableQueue(kk), kk.refCount = 0, kk.needsRestage = !0, kk.forEachChild(((mk, Gk) => {
-            mk.removeParent(kk.ref) && (void 0 === mk.parentRef || mk.refCount > 0 ? this.remove(mk) : this.moveNextToParent(mk))
+          this.removeFromQueue(FF), this.removeFromUnreliableQueue(FF), FF.refCount = 0, FF.needsRestage = !0, FF.forEachChild(((LF, yF) => {
+            LF.removeParent(FF.ref) && (void 0 === LF.parentRef || LF.refCount > 0 ? this.remove(LF) : this.moveNextToParent(LF))
           }))
-        } else kk.refCount = mk, this.enqueueFilterRefresh(kk), this.recursivelyMoveNextToParent(kk);
-        return mk
+        } else FF.refCount = LF, this.enqueueFilterRefresh(FF), this.recursivelyMoveNextToParent(FF);
+        return LF
       }
-      recursivelyMoveNextToParent(kk) {
-        this.moveNextToParent(kk), kk.forEachChild(((kk, mk) => this.recursivelyMoveNextToParent(kk)))
+      recursivelyMoveNextToParent(FF) {
+        this.moveNextToParent(FF), FF.forEachChild(((FF, LF) => this.recursivelyMoveNextToParent(FF)))
       }
-      moveNextToParent(kk) {
-        kk.changesNode && this._moveNextToParentInList(this.changes, kk, kk.changesNode, "changesNode"), kk.unreliableChangesNode && this._moveNextToParentInList(this.unreliableChanges, kk, kk.unreliableChangesNode, "unreliableChangesNode")
+      moveNextToParent(FF) {
+        FF.changesNode && this._moveNextToParentInList(this.changes, FF, FF.changesNode, "changesNode"), FF.unreliableChangesNode && this._moveNextToParentInList(this.unreliableChanges, FF, FF.unreliableChangesNode, "unreliableChangesNode")
       }
-      _moveNextToParentInList(kk, mk, Gk, Qk) {
-        const hk = mk.parent;
-        if (!hk || !hk[Xk]) return;
-        const ck = hk[Xk][Qk];
-        ck && ck !== Gk && (Gk.position > ck.position || (Gk.prev ? Gk.prev.next = Gk.next : kk.next = Gk.next, Gk.next ? Gk.next.prev = Gk.prev : kk.tail = Gk.prev, Gk.prev = kk.tail, Gk.next = void 0, kk.tail.next = Gk, kk.tail = Gk, Gk.position = kk.nextPosition++))
+      _moveNextToParentInList(FF, LF, yF, EF) {
+        const VF = LF.parent;
+        if (!VF || !VF[GF]) return;
+        const UF = VF[GF][EF];
+        UF && UF !== yF && (yF.position > UF.position || (yF.prev ? yF.prev.next = yF.next : FF.next = yF.next, yF.next ? yF.next.prev = yF.prev : FF.tail = yF.prev, yF.prev = FF.tail, yF.next = void 0, FF.tail.next = yF, FF.tail = yF, yF.position = FF.nextPosition++))
       }
-      enqueueChangeTree(kk) {
-        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kk.changesNode) || (kk.changesNode = this._appendToList(this.changes, kk))
+      enqueueChangeTree(FF) {
+        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FF.changesNode) || (FF.changesNode = this._appendToList(this.changes, FF))
       }
-      enqueueUnreliable(kk) {
-        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kk.unreliableChangesNode) || (kk.unreliableChangesNode = this._appendToList(this.unreliableChanges, kk))
+      enqueueUnreliable(FF) {
+        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FF.unreliableChangesNode) || (FF.unreliableChangesNode = this._appendToList(this.unreliableChanges, FF))
       }
-      _appendToList(kk, mk) {
-        const Gk = this._nodePool;
-        let Qk;
-        return Gk.length > 0 ? (Qk = Gk.pop(), Qk.changeTree = mk, Qk.next = void 0, Qk.prev = void 0) : Qk = {
-          changeTree: mk,
+      _appendToList(FF, LF) {
+        const yF = this._nodePool;
+        let EF;
+        return yF.length > 0 ? (EF = yF.pop(), EF.changeTree = LF, EF.next = void 0, EF.prev = void 0) : EF = {
+          changeTree: LF,
           next: void 0,
           prev: void 0,
           position: 0
-        }, kk.next ? (Qk.prev = kk.tail, kk.tail.next = Qk, kk.tail = Qk) : (kk.nextPosition = 0, kk.next = Qk, kk.tail = Qk), Qk.position = kk.nextPosition++, Qk
+        }, FF.next ? (EF.prev = FF.tail, FF.tail.next = EF, FF.tail = EF) : (FF.nextPosition = 0, FF.next = EF, FF.tail = EF), EF.position = FF.nextPosition++, EF
       }
-      releaseNode(kk) {
-        kk.changeTree = void 0, kk.prev = void 0, kk.next = void 0, this._nodePool.push(kk)
+      releaseNode(FF) {
+        FF.changeTree = void 0, FF.prev = void 0, FF.next = void 0, this._nodePool.push(FF)
       }
-      removeFromQueue(kk) {
-        return this._removeNode(this.changes, kk, kk.changesNode, "changesNode")
+      removeFromQueue(FF) {
+        return this._removeNode(this.changes, FF, FF.changesNode, "changesNode")
       }
-      removeFromUnreliableQueue(kk) {
-        return this._removeNode(this.unreliableChanges, kk, kk.unreliableChangesNode, "unreliableChangesNode")
+      removeFromUnreliableQueue(FF) {
+        return this._removeNode(this.unreliableChanges, FF, FF.unreliableChangesNode, "unreliableChangesNode")
       }
-      _removeNode(kk, mk, Gk, Qk) {
-        return !(!Gk || Gk.changeTree !== mk) && (Gk.prev ? Gk.prev.next = Gk.next : kk.next = Gk.next, Gk.next ? Gk.next.prev = Gk.prev : kk.tail = Gk.prev, mk[Qk] = void 0, this.releaseNode(Gk), !0)
+      _removeNode(FF, LF, yF, EF) {
+        return !(!yF || yF.changeTree !== LF) && (yF.prev ? yF.prev.next = yF.next : FF.next = yF.next, yF.next ? yF.next.prev = yF.prev : FF.tail = yF.prev, LF[EF] = void 0, this.releaseNode(yF), !0)
       }
     }
 
-    function aQ(kk, mk) {
-      if (-1 === mk || mk >= kk.length) return !1;
-      const Gk = kk.length - 1;
-      for (let Qk = mk; Qk < Gk; Qk++) kk[Qk] = kk[Qk + 1];
-      return kk.length = Gk, !0
+    function nE(FF, LF) {
+      if (-1 === LF || LF >= FF.length) return !1;
+      const yF = FF.length - 1;
+      for (let EF = LF; EF < yF; EF++) FF[EF] = FF[EF + 1];
+      return FF.length = yF, !0
     }
 
-    function wQ(kk, mk, Gk) {
-      const Qk = ~Gk,
-        hk = kk.changeTrees;
-      for (const ck in hk) {
-        const kk = hk[ck],
-          Gk = kk.visibleViews;
-        void 0 !== Gk && mk < Gk.length && (Gk[mk] &= Qk);
-        const xk = kk.subscribedViews;
-        void 0 !== xk && mk < xk.length && (xk[mk] &= Qk);
-        const Hk = kk.tagViews;
-        void 0 !== Hk && Hk.forEach((kk => {
-          mk < kk.length && (kk[mk] &= Qk)
+    function IE(FF, LF, yF) {
+      const EF = ~yF,
+        VF = FF.changeTrees;
+      for (const UF in VF) {
+        const FF = VF[UF],
+          yF = FF.visibleViews;
+        void 0 !== yF && LF < yF.length && (yF[LF] &= EF);
+        const ZF = FF.subscribedViews;
+        void 0 !== ZF && LF < ZF.length && (ZF[LF] &= EF);
+        const pF = FF.tagViews;
+        void 0 !== pF && pF.forEach((FF => {
+          LF < FF.length && (FF[LF] &= EF)
         }))
       }
     }
-    const EQ = new FinalizationRegistry((kk => {
+    const DE = new FinalizationRegistry((FF => {
       let {
-        root: mk,
-        id: Gk,
-        slot: Qk,
-        bit: hk
-      } = kk;
-      wQ(mk, Qk, hk), mk.activeViews.delete(Gk);
-      for (const ck of mk.streamTrees) ck._dropView(Gk);
-      mk.releaseViewId(Gk)
+        root: LF,
+        id: yF,
+        slot: EF,
+        bit: VF
+      } = FF;
+      IE(LF, EF, VF), LF.activeViews.delete(yF);
+      for (const UF of LF.streamTrees) UF._dropView(yF);
+      LF.releaseViewId(yF)
     }));
 
-    function YQ(kk) {
-      if (void 0 === kk) return "undefined";
-      if (null === kk) return "null";
-      const mk = typeof kk;
-      return "string" === mk ? JSON.stringify(kk.length > 30 ? `${kk.slice(0,30)}\u2026` : kk) : "object" !== mk && "function" !== mk ? `${mk} ${String(kk)}` : Array.isArray(kk) ? `Array(${kk.length})` : kk.constructor?.name ?? "Object"
+    function WE(FF) {
+      if (void 0 === FF) return "undefined";
+      if (null === FF) return "null";
+      const LF = typeof FF;
+      return "string" === LF ? JSON.stringify(FF.length > 30 ? `${FF.slice(0,30)}\u2026` : FF) : "object" !== LF && "function" !== LF ? `${LF} ${String(FF)}` : Array.isArray(FF) ? `Array(${FF.length})` : FF.constructor?.name ?? "Object"
     }
-    class OQ {
+    class KE {
       iterable;
       items;
       id = -1;
@@ -5900,385 +5900,385 @@ export const modules = {
       _bit = 0;
       changes = new Map;
       constructor() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this.iterable = kk, kk && (this.items = [])
+        let FF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this.iterable = FF, FF && (this.items = [])
       }
-      _bindRoot(kk) {
-        void 0 === this._root && (this._root = kk, this.id = kk.acquireViewId(), this._slot = this.id >> 5, this._bit = 1 << (31 & this.id), kk.registerView(this), EQ.register(this, {
-          root: kk,
+      _bindRoot(FF) {
+        void 0 === this._root && (this._root = FF, this.id = FF.acquireViewId(), this._slot = this.id >> 5, this._bit = 1 << (31 & this.id), FF.registerView(this), DE.register(this, {
+          root: FF,
           id: this.id,
           slot: this._slot,
           bit: this._bit
         }, this))
       }
       dispose() {
-        void 0 !== this._root && (this._root.unregisterView(this), wQ(this._root, this._slot, this._bit), this._root.releaseViewId(this.id), EQ.unregister(this), this._root = void 0, this.id = -1)
+        void 0 !== this._root && (this._root.unregisterView(this), IE(this._root, this._slot, this._bit), this._root.releaseViewId(this.id), DE.unregister(this), this._root = void 0, this.id = -1)
       }
-      isVisible(kk) {
-        const mk = kk.visibleViews,
-          Gk = this._slot;
-        return void 0 !== mk && Gk < mk.length && 0 !== (mk[Gk] & this._bit)
+      isVisible(FF) {
+        const LF = FF.visibleViews,
+          yF = this._slot;
+        return void 0 !== LF && yF < LF.length && 0 !== (LF[yF] & this._bit)
       }
-      markVisible(kk) {
-        const mk = this._slot;
-        let Gk = kk.visibleViews;
-        for (void 0 === Gk && (Gk = kk.visibleViews = []); Gk.length <= mk;) Gk.push(0);
-        Gk[mk] |= this._bit
+      markVisible(FF) {
+        const LF = this._slot;
+        let yF = FF.visibleViews;
+        for (void 0 === yF && (yF = FF.visibleViews = []); yF.length <= LF;) yF.push(0);
+        yF[LF] |= this._bit
       }
-      unmarkVisible(kk) {
-        const mk = kk.visibleViews;
-        if (void 0 === mk) return;
-        const Gk = this._slot;
-        Gk < mk.length && (mk[Gk] &= ~this._bit)
+      unmarkVisible(FF) {
+        const LF = FF.visibleViews;
+        if (void 0 === LF) return;
+        const yF = this._slot;
+        yF < LF.length && (LF[yF] &= ~this._bit)
       }
-      isSubscribed(kk) {
-        const mk = kk.subscribedViews,
-          Gk = this._slot;
-        return void 0 !== mk && Gk < mk.length && 0 !== (mk[Gk] & this._bit)
+      isSubscribed(FF) {
+        const LF = FF.subscribedViews,
+          yF = this._slot;
+        return void 0 !== LF && yF < LF.length && 0 !== (LF[yF] & this._bit)
       }
-      _setSubscribed(kk) {
-        const mk = this._slot;
-        let Gk = kk.subscribedViews;
-        for (void 0 === Gk && (Gk = kk.subscribedViews = []); Gk.length <= mk;) Gk.push(0);
-        Gk[mk] |= this._bit
+      _setSubscribed(FF) {
+        const LF = this._slot;
+        let yF = FF.subscribedViews;
+        for (void 0 === yF && (yF = FF.subscribedViews = []); yF.length <= LF;) yF.push(0);
+        yF[LF] |= this._bit
       }
-      _clearSubscribed(kk) {
-        const mk = kk.subscribedViews;
-        if (void 0 === mk) return;
-        const Gk = this._slot;
-        Gk < mk.length && (mk[Gk] &= ~this._bit)
+      _clearSubscribed(FF) {
+        const LF = FF.subscribedViews;
+        if (void 0 === LF) return;
+        const yF = this._slot;
+        yF < LF.length && (LF[yF] &= ~this._bit)
       }
-      hasTagOnTree(kk, mk) {
-        const Gk = kk.tagViews;
-        if (void 0 === Gk) return !1;
-        const Qk = this._slot,
-          hk = this._bit;
-        for (let ck = mk; 0 !== ck; ck &= ck - 1) {
-          const kk = Gk.get(ck & -ck);
-          if (void 0 !== kk && Qk < kk.length && 0 !== (kk[Qk] & hk)) return !0
+      hasTagOnTree(FF, LF) {
+        const yF = FF.tagViews;
+        if (void 0 === yF) return !1;
+        const EF = this._slot,
+          VF = this._bit;
+        for (let UF = LF; 0 !== UF; UF &= UF - 1) {
+          const FF = yF.get(UF & -UF);
+          if (void 0 !== FF && EF < FF.length && 0 !== (FF[EF] & VF)) return !0
         }
         return !1
       }
-      addTag(kk, mk) {
-        if (mk === UQ) return;
-        let Gk = kk.tagViews;
-        void 0 === Gk && (Gk = kk.tagViews = new Map);
-        const Qk = this._slot,
-          hk = this._bit;
-        for (let ck = mk; ck > 0; ck &= ck - 1) {
-          const kk = ck & -ck;
-          let mk = Gk.get(kk);
-          for (void 0 === mk && (mk = [], Gk.set(kk, mk)); mk.length <= Qk;) mk.push(0);
-          mk[Qk] |= hk
+      addTag(FF, LF) {
+        if (LF === JE) return;
+        let yF = FF.tagViews;
+        void 0 === yF && (yF = FF.tagViews = new Map);
+        const EF = this._slot,
+          VF = this._bit;
+        for (let UF = LF; UF > 0; UF &= UF - 1) {
+          const FF = UF & -UF;
+          let LF = yF.get(FF);
+          for (void 0 === LF && (LF = [], yF.set(FF, LF)); LF.length <= EF;) LF.push(0);
+          LF[EF] |= VF
         }
       }
-      removeTag(kk, mk) {
-        if (mk === UQ) return;
-        const Gk = kk.tagViews;
-        if (void 0 === Gk) return;
-        const Qk = this._slot,
-          hk = ~this._bit;
-        for (let ck = mk; ck > 0; ck &= ck - 1) {
-          const kk = Gk.get(ck & -ck);
-          void 0 !== kk && Qk < kk.length && (kk[Qk] &= hk)
+      removeTag(FF, LF) {
+        if (LF === JE) return;
+        const yF = FF.tagViews;
+        if (void 0 === yF) return;
+        const EF = this._slot,
+          VF = ~this._bit;
+        for (let UF = LF; UF > 0; UF &= UF - 1) {
+          const FF = yF.get(UF & -UF);
+          void 0 !== FF && EF < FF.length && (FF[EF] &= VF)
         }
       }
-      removeAllTagsOnTree(kk) {
-        const mk = kk.tagViews;
-        if (void 0 === mk) return;
-        const Gk = this._slot,
-          Qk = ~this._bit;
-        mk.forEach((kk => {
-          Gk < kk.length && (kk[Gk] &= Qk)
+      removeAllTagsOnTree(FF) {
+        const LF = FF.tagViews;
+        if (void 0 === LF) return;
+        const yF = this._slot,
+          EF = ~this._bit;
+        LF.forEach((FF => {
+          yF < FF.length && (FF[yF] &= EF)
         }))
       }
-      add(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UQ,
-          Gk = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        return this._add(kk, mk, Gk, !1)
+      add(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : JE,
+          yF = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        return this._add(FF, LF, yF, !1)
       }
-      _addImmediate(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UQ;
-        this._add(kk, mk, !0, !0)
+      _addImmediate(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : JE;
+        this._add(FF, LF, !0, !0)
       }
-      _add(kk, mk, Gk, Qk) {
-        const ck = kk?.[Xk];
-        if (!ck) return console.warn(`StateView#add(): expected a Schema instance or collection, received ${YQ(kk)}`), !1;
-        const xk = ck.parent;
-        if (!xk && 0 !== kk[Hk]) throw new Error(`Cannot add a detached instance to the StateView. Make sure to assign the "${ck.ref.constructor.name}" instance to the state before calling view.add()`);
-        void 0 === this._root && void 0 !== ck.root && this._bindRoot(ck.root);
-        const Jk = xk?.[Xk];
-        if (!Qk && Jk?.isStreamCollection) return am(xk, this.id, ck.parentIndex), !0;
-        const dk = kk.constructor[Symbol.metadata],
-          Zk = this.isVisible(ck);
-        if (!this.iterable || !Gk || Zk && -1 !== this.items.indexOf(kk) || this.items.push(kk), this.markVisible(ck), Gk && xk && this.addParentOf(ck, mk), !Qk && ck.isStreamCollection) return !0;
-        if (mk === UQ && ck.isNew) return this._markSubtreeVisible(ck, mk), !1;
-        let jk = this.changes.get(kk[Hk]);
-        void 0 === jk && (jk = new Map, this.changes.set(kk[Hk], jk));
-        let Mk = !1;
-        const nk = ck.encDescriptor.tags;
-        if (ck.forEachChild(((kk, Gk) => {
-            const Qk = nk[Gk];
-            if (void 0 !== Qk) {
-              if (!(Qk === UQ || mk !== UQ && 0 !== (Qk & mk))) return
+      _add(FF, LF, yF, EF) {
+        const UF = FF?.[GF];
+        if (!UF) return console.warn(`StateView#add(): expected a Schema instance or collection, received ${WE(FF)}`), !1;
+        const ZF = UF.parent;
+        if (!ZF && 0 !== FF[pF]) throw new Error(`Cannot add a detached instance to the StateView. Make sure to assign the "${UF.ref.constructor.name}" instance to the state before calling view.add()`);
+        void 0 === this._root && void 0 !== UF.root && this._bindRoot(UF.root);
+        const uF = ZF?.[GF];
+        if (!EF && uF?.isStreamCollection) return nL(ZF, this.id, UF.parentIndex), !0;
+        const HF = FF.constructor[Symbol.metadata],
+          NF = this.isVisible(UF);
+        if (!this.iterable || !yF || NF && -1 !== this.items.indexOf(FF) || this.items.push(FF), this.markVisible(UF), yF && ZF && this.addParentOf(UF, LF), !EF && UF.isStreamCollection) return !0;
+        if (LF === JE && UF.isNew) return this._markSubtreeVisible(UF, LF), !1;
+        let rF = this.changes.get(FF[pF]);
+        void 0 === rF && (rF = new Map, this.changes.set(FF[pF], rF));
+        let AF = !1;
+        const CF = UF.encDescriptor.tags;
+        if (UF.forEachChild(((FF, yF) => {
+            const EF = CF[yF];
+            if (void 0 !== EF) {
+              if (!(EF === JE || LF !== JE && 0 !== (EF & LF))) return
             }
-            this.add(kk.ref, mk, !1) && (Mk = !0)
-          })), mk !== UQ) {
-          this.addTag(ck, mk);
-          const kk = dk?.[Sk];
-          if (void 0 !== kk)
-            for (let Gk = mk; Gk > 0; Gk &= Gk - 1) kk[Gk & -Gk]?.forEach((kk => {
-              ck.getChange(kk) !== hk.DELETE && jk.set(kk, hk.ADD)
+            this.add(FF.ref, LF, !1) && (AF = !0)
+          })), LF !== JE) {
+          this.addTag(UF, LF);
+          const FF = HF?.[kF];
+          if (void 0 !== FF)
+            for (let yF = LF; yF > 0; yF &= yF - 1) FF[yF & -yF]?.forEach((FF => {
+              UF.getChange(FF) !== VF.DELETE && rF.set(FF, VF.ADD)
             }))
         }
-        if ((mk === UQ || !Zk) && (!ck.isNew || Mk))
-          if (ck.isArray && "string" !== typeof ck.refTarget[Uk]) ck.refTarget.items.length > 0 && (jk.set(-1, hk.ADD), Mk = !0);
+        if ((LF === JE || !NF) && (!UF.isNew || AF))
+          if (UF.isArray && "string" !== typeof UF.refTarget[eF]) UF.refTarget.items.length > 0 && (rF.set(-1, VF.ADD), AF = !0);
           else {
-            const kk = ck.encDescriptor.tags;
-            ck.forEachLive((Gk => {
-              const Qk = kk[Gk];
-              (void 0 === Qk || Qk === UQ || mk !== UQ && 0 !== (Qk & mk)) && (jk.set(Gk, hk.ADD), Mk = !0)
+            const FF = UF.encDescriptor.tags;
+            UF.forEachLive((yF => {
+              const EF = FF[yF];
+              (void 0 === EF || EF === JE || LF !== JE && 0 !== (EF & LF)) && (rF.set(yF, VF.ADD), AF = !0)
             }))
-          } return Mk
+          } return AF
       }
-      _markSubtreeVisible(kk, mk) {
-        const Gk = kk.encDescriptor.tags;
-        kk.forEachChild(((kk, Qk) => {
-          const hk = Gk[Qk];
-          if (void 0 !== hk) {
-            if (!(hk === UQ || mk !== UQ && 0 !== (hk & mk))) return
+      _markSubtreeVisible(FF, LF) {
+        const yF = FF.encDescriptor.tags;
+        FF.forEachChild(((FF, EF) => {
+          const VF = yF[EF];
+          if (void 0 !== VF) {
+            if (!(VF === JE || LF !== JE && 0 !== (VF & LF))) return
           }
-          kk.isNew ? (this.markVisible(kk), this._markSubtreeVisible(kk, mk)) : this._add(kk.ref, mk, !1, !1)
+          FF.isNew ? (this.markVisible(FF), this._markSubtreeVisible(FF, LF)) : this._add(FF.ref, LF, !1, !1)
         }))
       }
-      addParentOf(kk, mk) {
-        const Gk = kk.parent[Xk],
-          Qk = kk.parentIndex;
-        this.isVisible(Gk) || this.markVisible(Gk);
-        const ck = Gk.parent?.[Xk];
-        if (ck && this.addParentOf(Gk, mk), Gk.hasFilteredFields && Gk.getChange(Qk) !== hk.DELETE) {
-          let ck = this.changes.get(Gk.ref[Hk]);
-          void 0 === ck && (ck = new Map, this.changes.set(Gk.ref[Hk], ck));
-          const xk = Gk.encDescriptor.tags[Qk];
-          void 0 !== xk && xk !== UQ && 0 !== (xk & mk) && this.addTag(Gk, mk), ck.set(Gk.isArray ? kk : Qk, hk.ADD)
+      addParentOf(FF, LF) {
+        const yF = FF.parent[GF],
+          EF = FF.parentIndex;
+        this.isVisible(yF) || this.markVisible(yF);
+        const UF = yF.parent?.[GF];
+        if (UF && this.addParentOf(yF, LF), yF.hasFilteredFields && yF.getChange(EF) !== VF.DELETE) {
+          let UF = this.changes.get(yF.ref[pF]);
+          void 0 === UF && (UF = new Map, this.changes.set(yF.ref[pF], UF));
+          const ZF = yF.encDescriptor.tags[EF];
+          void 0 !== ZF && ZF !== JE && 0 !== (ZF & LF) && this.addTag(yF, LF), UF.set(yF.isArray ? FF : EF, VF.ADD)
         }
       }
-      _touchAncestorsOf(kk) {
-        let mk = kk.parent?.[Xk];
-        if (void 0 === mk) return;
-        const Gk = [];
-        for (; void 0 !== mk;) {
-          if (mk.hasFilteredFields) {
-            const kk = mk.ref[Hk];
-            if (this.changes.has(kk)) break;
-            Gk.push(mk)
+      _touchAncestorsOf(FF) {
+        let LF = FF.parent?.[GF];
+        if (void 0 === LF) return;
+        const yF = [];
+        for (; void 0 !== LF;) {
+          if (LF.hasFilteredFields) {
+            const FF = LF.ref[pF];
+            if (this.changes.has(FF)) break;
+            yF.push(LF)
           }
-          mk = mk.parent?.[Xk]
+          LF = LF.parent?.[GF]
         }
-        for (let Qk = Gk.length - 1; Qk >= 0; Qk--) this.changes.set(Gk[Qk].ref[Hk], new Map)
+        for (let EF = yF.length - 1; EF >= 0; EF--) this.changes.set(yF[EF].ref[pF], new Map)
       }
-      remove(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UQ,
-          Gk = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const Qk = kk?.[Xk];
-        if (!Qk) return console.warn(`StateView#remove(): expected a Schema instance or collection, received ${YQ(kk)}`), this;
-        const ck = Qk.parent?.[Xk];
-        if (ck?.isStreamCollection) return this.unmarkVisible(Qk), this.iterable && !Gk && aQ(this.items, this.items.indexOf(kk)),
-          function(kk, mk, Gk, Qk, ck) {
-            const xk = kk._stream;
-            if (void 0 === xk) return !1;
-            const Hk = xk.pendingByView.get(mk);
-            if (Hk?.has(Qk)) return Hk.delete(Qk), !1;
-            const Jk = xk.sentByView.get(mk);
-            if (Jk?.has(Qk)) {
-              Jk.delete(Qk);
-              let kk = ck.get(Gk);
-              return void 0 === kk && (kk = new Map, ck.set(Gk, kk)), kk.set(Qk, hk.DELETE), !0
+      remove(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : JE,
+          yF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const EF = FF?.[GF];
+        if (!EF) return console.warn(`StateView#remove(): expected a Schema instance or collection, received ${WE(FF)}`), this;
+        const UF = EF.parent?.[GF];
+        if (UF?.isStreamCollection) return this.unmarkVisible(EF), this.iterable && !yF && nE(this.items, this.items.indexOf(FF)),
+          function(FF, LF, yF, EF, UF) {
+            const ZF = FF._stream;
+            if (void 0 === ZF) return !1;
+            const pF = ZF.pendingByView.get(LF);
+            if (pF?.has(EF)) return pF.delete(EF), !1;
+            const uF = ZF.sentByView.get(LF);
+            if (uF?.has(EF)) {
+              uF.delete(EF);
+              let FF = UF.get(yF);
+              return void 0 === FF && (FF = new Map, UF.set(yF, FF)), FF.set(EF, VF.DELETE), !0
             }
-          }(Qk.parent, this.id, Qk.parent[Hk], Qk.parentIndex, this.changes), this._recursiveDeleteVisibleChangeTree(Qk), this;
-        if (Qk.isStreamCollection) {
-          this.unmarkVisible(Qk), this.iterable && !Gk && aQ(this.items, this.items.indexOf(kk));
-          const mk = Qk.ref,
-            ck = mk._stream;
-          if (void 0 !== ck) {
-            ck.pendingByView.get(this.id)?.clear();
-            const kk = ck.sentByView.get(this.id);
-            if (void 0 !== kk && kk.size > 0) {
-              const Gk = mk[Hk];
-              let Qk = this.changes.get(Gk);
-              void 0 === Qk && (Qk = new Map, this.changes.set(Gk, Qk));
-              for (const mk of kk) Qk.set(mk, hk.DELETE);
-              kk.clear()
+          }(EF.parent, this.id, EF.parent[pF], EF.parentIndex, this.changes), this._recursiveDeleteVisibleChangeTree(EF), this;
+        if (EF.isStreamCollection) {
+          this.unmarkVisible(EF), this.iterable && !yF && nE(this.items, this.items.indexOf(FF));
+          const LF = EF.ref,
+            UF = LF._stream;
+          if (void 0 !== UF) {
+            UF.pendingByView.get(this.id)?.clear();
+            const FF = UF.sentByView.get(this.id);
+            if (void 0 !== FF && FF.size > 0) {
+              const yF = LF[pF];
+              let EF = this.changes.get(yF);
+              void 0 === EF && (EF = new Map, this.changes.set(yF, EF));
+              for (const LF of FF) EF.set(LF, VF.DELETE);
+              FF.clear()
             }
           }
           return this
         }
-        this.unmarkVisible(Qk), this.iterable && !Gk && aQ(this.items, this.items.indexOf(kk));
-        const xk = Qk.ref,
-          Jk = xk.constructor[Symbol.metadata],
-          dk = xk[Hk];
-        this._touchAncestorsOf(Qk);
-        let Zk = this.changes.get(dk);
-        if (void 0 === Zk && (Zk = new Map, this.changes.set(dk, Zk)), mk === UQ) {
-          const kk = Qk.parent;
-          if (kk && !Fm.isValidInstance(kk) && Qk.isFiltered) {
-            const mk = ck.isArray ? Qk : Qk.parentIndex,
-              Gk = kk[Hk];
-            let xk = this.changes.get(Gk);
-            void 0 === xk ? (xk = new Map, this.changes.set(Gk, xk)) : xk.get(mk) === hk.ADD && this._dropPendingEntries(Qk), xk.set(mk, hk.DELETE), this._recursiveDeleteVisibleChangeTree(Qk)
-          } else Jk?.[vk]?.forEach((kk => this._removeViewField(Qk, Zk, kk)))
+        this.unmarkVisible(EF), this.iterable && !yF && nE(this.items, this.items.indexOf(FF));
+        const ZF = EF.ref,
+          uF = ZF.constructor[Symbol.metadata],
+          HF = ZF[pF];
+        this._touchAncestorsOf(EF);
+        let NF = this.changes.get(HF);
+        if (void 0 === NF && (NF = new Map, this.changes.set(HF, NF)), LF === JE) {
+          const FF = EF.parent;
+          if (FF && !jL.isValidInstance(FF) && EF.isFiltered) {
+            const LF = UF.isArray ? EF : EF.parentIndex,
+              yF = FF[pF];
+            let ZF = this.changes.get(yF);
+            void 0 === ZF ? (ZF = new Map, this.changes.set(yF, ZF)) : ZF.get(LF) === VF.ADD && this._dropPendingEntries(EF), ZF.set(LF, VF.DELETE), this._recursiveDeleteVisibleChangeTree(EF)
+          } else uF?.[XF]?.forEach((FF => this._removeViewField(EF, NF, FF)))
         } else {
-          const kk = Jk?.[Sk];
-          if (void 0 !== kk)
-            for (let Gk = mk; Gk > 0; Gk &= Gk - 1) kk[Gk & -Gk]?.forEach((kk => this._removeViewField(Qk, Zk, kk)))
+          const FF = uF?.[kF];
+          if (void 0 !== FF)
+            for (let yF = LF; yF > 0; yF &= yF - 1) FF[yF & -yF]?.forEach((FF => this._removeViewField(EF, NF, FF)))
         }
-        return void 0 === mk ? this.removeAllTagsOnTree(Qk) : this.removeTag(Qk, mk), this
+        return void 0 === LF ? this.removeAllTagsOnTree(EF) : this.removeTag(EF, LF), this
       }
-      has(kk) {
-        return this.isVisible(kk[Xk])
+      has(FF) {
+        return this.isVisible(FF[GF])
       }
-      hasTag(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UQ;
-        return this.hasTagOnTree(kk[Xk], mk)
+      hasTag(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : JE;
+        return this.hasTagOnTree(FF[GF], LF)
       }
-      subscribe(kk, mk) {
-        const Gk = kk?.[Xk];
-        if (!Gk) return console.warn(`StateView#subscribe(): expected a Schema collection, received ${YQ(kk)}`), this;
-        if (void 0 === this._root && void 0 !== Gk.root && this._bindRoot(Gk.root), void 0 !== mk)
-          if (Gk.isStreamCollection) {
-            const Gk = Im(kk);
-            null === mk ? Gk.priorityByView?.delete(this.id) : (Gk.priorityByView ??= new Map).set(this.id, mk)
+      subscribe(FF, LF) {
+        const yF = FF?.[GF];
+        if (!yF) return console.warn(`StateView#subscribe(): expected a Schema collection, received ${WE(FF)}`), this;
+        if (void 0 === this._root && void 0 !== yF.root && this._bindRoot(yF.root), void 0 !== LF)
+          if (yF.isStreamCollection) {
+            const yF = fL(FF);
+            null === LF ? yF.priorityByView?.delete(this.id) : (yF.priorityByView ??= new Map).set(this.id, LF)
           } else {
-            const mk = kk?.constructor?.name ?? "collection",
-              Qk = Gk.parent;
-            if (void 0 === Qk) console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 this ${mk} is not attached to a state yet, so it cannot be identified as a stream. Subscribe after assigning it to the state.`);
+            const LF = FF?.constructor?.name ?? "collection",
+              EF = yF.parent;
+            if (void 0 === EF) console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 this ${LF} is not attached to a state yet, so it cannot be identified as a stream. Subscribe after assigning it to the state.`);
             else {
-              const kk = Qk?.constructor?.[Symbol.metadata]?.[Gk.parentIndex]?.name,
-                hk = kk ? `${Qk.constructor.name}#${kk}` : mk;
-              console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 ${hk} is a ${mk}, not a streaming collection. Declare the field with .stream() (e.g. t.map(X).stream()) or use t.stream(X) to enable priority batching.`)
+              const FF = EF?.constructor?.[Symbol.metadata]?.[yF.parentIndex]?.name,
+                VF = FF ? `${EF.constructor.name}#${FF}` : LF;
+              console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 ${VF} is a ${LF}, not a streaming collection. Declare the field with .stream() (e.g. t.map(X).stream()) or use t.stream(X) to enable priority batching.`)
             }
-          } if (this.isSubscribed(Gk)) return this;
-        const Qk = void 0 !== Gk.parent && !this.isVisible(Gk);
-        if (Qk ? (this.addParentOf(Gk, UQ), this._add(kk, UQ, !1, !1)) : this.markVisible(Gk), this._setSubscribed(Gk), Gk.isStreamCollection) {
-          const mk = kk;
-          Gk.forEachChild(((kk, Gk) => {
-            am(mk, this.id, Gk)
+          } if (this.isSubscribed(yF)) return this;
+        const EF = void 0 !== yF.parent && !this.isVisible(yF);
+        if (EF ? (this.addParentOf(yF, JE), this._add(FF, JE, !1, !1)) : this.markVisible(yF), this._setSubscribed(yF), yF.isStreamCollection) {
+          const LF = FF;
+          yF.forEachChild(((FF, yF) => {
+            nL(LF, this.id, yF)
           }))
-        } else Qk || Gk.forEachChild((kk => {
-          this.markVisible(kk)
+        } else EF || yF.forEachChild((FF => {
+          this.markVisible(FF)
         }));
         return this
       }
-      unsubscribe(kk) {
-        const mk = kk?.[Xk];
-        if (!mk) return console.warn(`StateView#unsubscribe(): expected a Schema collection, received ${YQ(kk)}`), this;
-        if (!this.isSubscribed(mk)) return this;
-        this._clearSubscribed(mk);
-        const Gk = mk.ref[Hk];
-        if (mk.isStreamCollection) {
-          const mk = kk._stream;
-          if (void 0 !== mk) {
-            mk.pendingByView.get(this.id)?.clear();
-            const kk = mk.sentByView.get(this.id);
-            if (void 0 !== kk && kk.size > 0) {
-              let mk = this.changes.get(Gk);
-              void 0 === mk && (mk = new Map, this.changes.set(Gk, mk));
-              for (const Gk of kk) mk.set(Gk, hk.DELETE);
-              kk.clear()
+      unsubscribe(FF) {
+        const LF = FF?.[GF];
+        if (!LF) return console.warn(`StateView#unsubscribe(): expected a Schema collection, received ${WE(FF)}`), this;
+        if (!this.isSubscribed(LF)) return this;
+        this._clearSubscribed(LF);
+        const yF = LF.ref[pF];
+        if (LF.isStreamCollection) {
+          const LF = FF._stream;
+          if (void 0 !== LF) {
+            LF.pendingByView.get(this.id)?.clear();
+            const FF = LF.sentByView.get(this.id);
+            if (void 0 !== FF && FF.size > 0) {
+              let LF = this.changes.get(yF);
+              void 0 === LF && (LF = new Map, this.changes.set(yF, LF));
+              for (const yF of FF) LF.set(yF, VF.DELETE);
+              FF.clear()
             }
           }
         } else {
-          const kk = mk.isArray;
-          let Qk = this.changes.get(Gk);
-          mk.forEachChild(((mk, ck) => {
-            void 0 === Qk && (Qk = new Map, this.changes.set(Gk, Qk)), Qk.set(kk ? mk : ck, hk.DELETE), this.unmarkVisible(mk)
+          const FF = LF.isArray;
+          let EF = this.changes.get(yF);
+          LF.forEachChild(((LF, UF) => {
+            void 0 === EF && (EF = new Map, this.changes.set(yF, EF)), EF.set(FF ? LF : UF, VF.DELETE), this.unmarkVisible(LF)
           }))
         }
-        return this.unmarkVisible(mk), this
+        return this.unmarkVisible(LF), this
       }
       clear() {
         if (!this.iterable) throw new Error("StateView#clear() is only available for iterable StateView's. Use StateView(iterable: true) constructor.");
-        for (let kk = 0, mk = this.items.length; kk < mk; kk++) this.remove(this.items[kk], UQ, !0);
+        for (let FF = 0, LF = this.items.length; FF < LF; FF++) this.remove(this.items[FF], JE, !0);
         this.items.length = 0
       }
-      isChangeTreeVisible(kk) {
-        let mk = this.isVisible(kk);
-        if (!mk && kk.isVisibilitySharedWithParent)
-          if (this.isVisible(kk.parent[Xk])) this.markVisible(kk), mk = !0;
+      isChangeTreeVisible(FF) {
+        let LF = this.isVisible(FF);
+        if (!LF && FF.isVisibilitySharedWithParent)
+          if (this.isVisible(FF.parent[GF])) this.markVisible(FF), LF = !0;
           else
-            for (let Gk = kk.extraParents; void 0 !== Gk; Gk = Gk.next) {
-              const Qk = Gk.ref[Xk];
-              if (Qk.isFiltered && this.isVisible(Qk)) {
-                this.markVisible(kk), mk = !0;
+            for (let yF = FF.extraParents; void 0 !== yF; yF = yF.next) {
+              const EF = yF.ref[GF];
+              if (EF.isFiltered && this.isVisible(EF)) {
+                this.markVisible(FF), LF = !0;
                 break
               }
             }
-        return mk
+        return LF
       }
-      _recursiveDeleteVisibleChangeTree(kk) {
-        kk.forEachChild((kk => {
-          this.unmarkVisible(kk), this._recursiveDeleteVisibleChangeTree(kk)
+      _recursiveDeleteVisibleChangeTree(FF) {
+        FF.forEachChild((FF => {
+          this.unmarkVisible(FF), this._recursiveDeleteVisibleChangeTree(FF)
         }))
       }
-      _dropPendingEntries(kk) {
-        this.changes.delete(kk.ref[Hk]), kk.forEachChild((kk => this._dropPendingEntries(kk)))
+      _dropPendingEntries(FF) {
+        this.changes.delete(FF.ref[pF]), FF.forEachChild((FF => this._dropPendingEntries(FF)))
       }
-      _removeViewField(kk, mk, Gk) {
-        const Qk = mk.get(Gk) === hk.ADD;
-        mk.set(Gk, hk.DELETE);
-        const ck = kk.ref[kk.encDescriptor.names[Gk]],
-          xk = ck?.[Xk];
-        xk && (this.unmarkVisible(xk), this._recursiveDeleteVisibleChangeTree(xk), Qk && this._dropPendingEntries(xk))
+      _removeViewField(FF, LF, yF) {
+        const EF = LF.get(yF) === VF.ADD;
+        LF.set(yF, VF.DELETE);
+        const UF = FF.ref[FF.encDescriptor.names[yF]],
+          ZF = UF?.[GF];
+        ZF && (this.unmarkVisible(ZF), this._recursiveDeleteVisibleChangeTree(ZF), EF && this._dropPendingEntries(ZF))
       }
     }
 
-    function KQ(kk) {
-      kk.structSwitchEmitted || (kk.shouldEmitSwitch && (kk.buffer[kk.it.offset++] = 255, Gm.number(kk.buffer, kk.ref[Hk], kk.it)), kk.structSwitchEmitted = !0)
+    function cE(FF) {
+      FF.structSwitchEmitted || (FF.shouldEmitSwitch && (FF.buffer[FF.it.offset++] = 255, LL.number(FF.buffer, FF.ref[pF], FF.it)), FF.structSwitchEmitted = !0)
     }
 
-    function bQ(kk, mk) {
-      NQ(kk, mk, hk.ADD)
+    function mE(FF, LF) {
+      BE(FF, LF, VF.ADD)
     }
 
-    function tQ(kk, mk) {
-      if (mk._fullSyncGen === kk.gen) return;
-      mk._fullSyncGen = kk.gen;
-      if (!kk.hasView || kk.view.isChangeTreeVisible(mk)) {
-        const Gk = mk.encDescriptor;
-        kk.changeTree = mk, kk.ref = mk.ref, kk.encoder = Gk.encoder, kk.filter = Gk.filter, kk.metadata = Gk.metadata, kk.treeIsFiltered = mk.isFiltered, kk.isSchema = Gk.isSchema, kk.filterBitmask = Gk.filterBitmask, kk.tags = Gk.tags, kk.structSwitchEmitted = !1, kk.shouldEmitSwitch = kk.hasView || kk.it.offset > kk.initialOffset || mk !== kk.rootChangeTree, mk.isArray && mk.collDirty.size > 0 && (mk.flags |= 512), xG(mk, kk, bQ)
+    function hE(FF, LF) {
+      if (LF._fullSyncGen === FF.gen) return;
+      LF._fullSyncGen = FF.gen;
+      if (!FF.hasView || FF.view.isChangeTreeVisible(LF)) {
+        const yF = LF.encDescriptor;
+        FF.changeTree = LF, FF.ref = LF.ref, FF.encoder = yF.encoder, FF.filter = yF.filter, FF.metadata = yF.metadata, FF.treeIsFiltered = LF.isFiltered, FF.isSchema = yF.isSchema, FF.filterBitmask = yF.filterBitmask, FF.tags = yF.tags, FF.structSwitchEmitted = !1, FF.shouldEmitSwitch = FF.hasView || FF.it.offset > FF.initialOffset || LF !== FF.rootChangeTree, LF.isArray && LF.collDirty.size > 0 && (LF.flags |= 512), Vy(LF, FF, mE)
       }
-      pG(mk, kk, BQ)
+      by(LF, FF, zE)
     }
 
-    function BQ(kk, mk, Gk) {
-      tQ(kk, mk)
+    function zE(FF, LF, yF) {
+      hE(FF, LF)
     }
 
-    function NQ(kk, mk, Gk) {
-      if (mk < 0) {
-        if (kk.treeIsFiltered !== kk.emitFiltered) return;
-        return KQ(kk), void(kk.buffer[kk.it.offset++] = 255 & Math.abs(mk))
+    function BE(FF, LF, yF) {
+      if (LF < 0) {
+        if (FF.treeIsFiltered !== FF.emitFiltered) return;
+        return cE(FF), void(FF.buffer[FF.it.offset++] = 255 & Math.abs(LF))
       }
-      if ((kk.isSchema ? kk.treeIsFiltered || (mk < 32 ? 0 !== (kk.filterBitmask & 1 << mk) : void 0 !== kk.tags[mk]) : kk.treeIsFiltered) !== kk.emitFiltered) return;
-      const Qk = kk.isEncodeAll ? hk.ADD : Gk;
-      void 0 !== Qk && (void 0 === kk.filter || kk.filter(kk.ref, mk, kk.view)) && (KQ(kk), kk.encoder(kk.self, kk.buffer, kk.changeTree, mk, Qk, kk.it, kk.isEncodeAll, kk.hasView, kk.metadata))
+      if ((FF.isSchema ? FF.treeIsFiltered || (LF < 32 ? 0 !== (FF.filterBitmask & 1 << LF) : void 0 !== FF.tags[LF]) : FF.treeIsFiltered) !== FF.emitFiltered) return;
+      const EF = FF.isEncodeAll ? VF.ADD : yF;
+      void 0 !== EF && (void 0 === FF.filter || FF.filter(FF.ref, LF, FF.view)) && (cE(FF), FF.encoder(FF.self, FF.buffer, FF.changeTree, LF, EF, FF.it, FF.isEncodeAll, FF.hasView, FF.metadata))
     }
 
-    function WQ(kk, mk) {
-      const Gk = new Uint8Array(kk.length + mk.length);
-      return Gk.set(kk, 0), Gk.set(mk, kk.length), Gk
+    function oE(FF, LF) {
+      const yF = new Uint8Array(FF.length + LF.length);
+      return yF.set(FF, 0), yF.set(LF, FF.length), yF
     }
-    class VQ {
+    class sE {
       static BUFFER_SIZE = 16384;
-      sharedBuffer = new Uint8Array(VQ.BUFFER_SIZE);
+      sharedBuffer = new Uint8Array(sE.BUFFER_SIZE);
       context;
       state;
       root;
-      constructor(kk, mk) {
-        this.context = Bm.cache(kk.constructor), this.root = mk ?? new DQ(this.context), this.setState(kk)
+      constructor(FF, LF) {
+        this.context = zL.cache(FF.constructor), this.root = LF ?? new PE(this.context), this.setState(FF)
       }
-      setState(kk) {
-        this.state = kk, this.state[Xk].setRoot(this.root)
+      setState(FF) {
+        this.state = FF, this.state[GF].setRoot(this.root)
       }
       _encodeCtx = {
         self: void 0,
@@ -6306,271 +6306,271 @@ export const modules = {
       };
       _fullSyncGen = 0;
       encode() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          mk = arguments.length > 1 ? arguments[1] : void 0,
-          Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
-          Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : kk.offset;
-        return this._encodeChannel(kk, mk, Gk, Qk, !1)
+          LF = arguments.length > 1 ? arguments[1] : void 0,
+          yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
+          EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : FF.offset;
+        return this._encodeChannel(FF, LF, yF, EF, !1)
       }
       encodeUnreliable() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          mk = arguments.length > 1 ? arguments[1] : void 0,
-          Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
-          Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : kk.offset;
-        return this._encodeChannel(kk, mk, Gk, Qk, !0)
+          LF = arguments.length > 1 ? arguments[1] : void 0,
+          yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
+          EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : FF.offset;
+        return this._encodeChannel(FF, LF, yF, EF, !0)
       }
-      _encodeChannel(kk, mk, Gk, Qk, hk) {
-        this.root.pendingFilterRefresh.length > 0 && JG(this.root);
-        const ck = void 0 !== mk,
-          xk = this.state[Xk],
-          Hk = this._encodeCtx;
-        Hk.self = this, Hk.buffer = Gk, Hk.it = kk, Hk.view = mk, Hk.isEncodeAll = !1, Hk.hasView = ck, Hk.emitFiltered = ck;
-        let Jk = hk ? this.root.unreliableChanges : this.root.changes;
-        for (; Jk = Jk.next;) {
-          const Gk = Jk.changeTree;
-          if (ck && !mk.isChangeTreeVisible(Gk)) continue;
-          const dk = hk ? Gk.unreliableRecorder : Gk;
-          if (!dk || !dk.has()) continue;
-          const Zk = Gk.encDescriptor;
-          Hk.changeTree = Gk, Hk.ref = Gk.ref, Hk.encoder = Zk.encoder, Hk.filter = Zk.filter, Hk.metadata = Zk.metadata, Hk.treeIsFiltered = Gk.isFiltered, Hk.isSchema = Zk.isSchema, Hk.filterBitmask = Zk.filterBitmask, Hk.tags = Zk.tags, Hk.structSwitchEmitted = !1, Hk.isRootTree = Gk === xk, Hk.shouldEmitSwitch = ck || kk.offset > Qk || !Hk.isRootTree, dk.forEachWithCtx(Hk, NQ)
+      _encodeChannel(FF, LF, yF, EF, VF) {
+        this.root.pendingFilterRefresh.length > 0 && Zy(this.root);
+        const UF = void 0 !== LF,
+          ZF = this.state[GF],
+          pF = this._encodeCtx;
+        pF.self = this, pF.buffer = yF, pF.it = FF, pF.view = LF, pF.isEncodeAll = !1, pF.hasView = UF, pF.emitFiltered = UF;
+        let uF = VF ? this.root.unreliableChanges : this.root.changes;
+        for (; uF = uF.next;) {
+          const yF = uF.changeTree;
+          if (UF && !LF.isChangeTreeVisible(yF)) continue;
+          const HF = VF ? yF.unreliableRecorder : yF;
+          if (!HF || !HF.has()) continue;
+          const NF = yF.encDescriptor;
+          pF.changeTree = yF, pF.ref = yF.ref, pF.encoder = NF.encoder, pF.filter = NF.filter, pF.metadata = NF.metadata, pF.treeIsFiltered = yF.isFiltered, pF.isSchema = NF.isSchema, pF.filterBitmask = NF.filterBitmask, pF.tags = NF.tags, pF.structSwitchEmitted = !1, pF.isRootTree = yF === ZF, pF.shouldEmitSwitch = UF || FF.offset > EF || !pF.isRootTree, HF.forEachWithCtx(pF, BE)
         }
-        return hk || ck || !this._isStreamBroadcastMode || this._emitStreamBroadcast(Gk, kk), kk.offset > Gk.byteLength ? (Gk = this._resizeBuffer(Gk, kk.offset), kk.offset = Qk, this._encodeChannel(kk, mk, Gk, Qk, hk)) : Gk.subarray(0, kk.offset)
+        return VF || UF || !this._isStreamBroadcastMode || this._emitStreamBroadcast(yF, FF), FF.offset > yF.byteLength ? (yF = this._resizeBuffer(yF, FF.offset), FF.offset = EF, this._encodeChannel(FF, LF, yF, EF, VF)) : yF.subarray(0, FF.offset)
       }
-      encodeFullSync(kk, mk, Gk, Qk) {
-        let hk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : kk.offset;
-        this.root.pendingFilterRefresh.length > 0 && JG(this.root);
-        const ck = void 0 !== Qk,
-          xk = this.state[Xk],
-          Hk = this._encodeCtx;
-        return Hk.self = this, Hk.buffer = mk, Hk.it = kk, Hk.view = Qk, Hk.isEncodeAll = !0, Hk.hasView = ck, Hk.emitFiltered = Gk, Hk.gen = ++this._fullSyncGen, Hk.initialOffset = hk, Hk.rootChangeTree = xk, tQ(Hk, xk), kk.offset > mk.byteLength ? (mk = this._resizeBuffer(mk, kk.offset), kk.offset = hk, this.encodeFullSync(kk, mk, Gk, Qk, hk)) : mk.subarray(0, kk.offset)
+      encodeFullSync(FF, LF, yF, EF) {
+        let VF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : FF.offset;
+        this.root.pendingFilterRefresh.length > 0 && Zy(this.root);
+        const UF = void 0 !== EF,
+          ZF = this.state[GF],
+          pF = this._encodeCtx;
+        return pF.self = this, pF.buffer = LF, pF.it = FF, pF.view = EF, pF.isEncodeAll = !0, pF.hasView = UF, pF.emitFiltered = yF, pF.gen = ++this._fullSyncGen, pF.initialOffset = VF, pF.rootChangeTree = ZF, hE(pF, ZF), FF.offset > LF.byteLength ? (LF = this._resizeBuffer(LF, FF.offset), FF.offset = VF, this.encodeFullSync(FF, LF, yF, EF, VF)) : LF.subarray(0, FF.offset)
       }
-      _resizeBuffer(kk, mk) {
-        const Gk = Math.ceil(mk / VQ.BUFFER_SIZE) * VQ.BUFFER_SIZE,
-          Qk = new Uint8Array(Gk);
-        return Qk.set(kk), kk === this.sharedBuffer && (this.sharedBuffer = Qk), Qk
+      _resizeBuffer(FF, LF) {
+        const yF = Math.ceil(LF / sE.BUFFER_SIZE) * sE.BUFFER_SIZE,
+          EF = new Uint8Array(yF);
+        return EF.set(FF), FF === this.sharedBuffer && (this.sharedBuffer = EF), EF
       }
       encodeAll() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.sharedBuffer;
-        return this.encodeFullSync(kk, mk, !1)
+          LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.sharedBuffer;
+        return this.encodeFullSync(FF, LF, !1)
       }
-      encodeAllView(kk, mk, Gk) {
-        let Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
-        const hk = Gk.offset;
-        return Qk = this.encodeFullSync(Gk, Qk, !0, kk, hk), WQ(Qk.subarray(0, mk), Qk.subarray(hk, Gk.offset))
+      encodeAllView(FF, LF, yF) {
+        let EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
+        const VF = yF.offset;
+        return EF = this.encodeFullSync(yF, EF, !0, FF, VF), oE(EF.subarray(0, LF), EF.subarray(VF, yF.offset))
       }
-      ensureCapacity(kk, mk) {
-        if (mk + VQ.BUFFER_SIZE <= kk.byteLength) return kk;
-        const Gk = Math.ceil((mk + VQ.BUFFER_SIZE) / VQ.BUFFER_SIZE) * VQ.BUFFER_SIZE,
-          Qk = new Uint8Array(Gk);
-        return Qk.set(kk.subarray(0, mk)), kk === this.sharedBuffer && (this.sharedBuffer = Qk), Qk
+      ensureCapacity(FF, LF) {
+        if (LF + sE.BUFFER_SIZE <= FF.byteLength) return FF;
+        const yF = Math.ceil((LF + sE.BUFFER_SIZE) / sE.BUFFER_SIZE) * sE.BUFFER_SIZE,
+          EF = new Uint8Array(yF);
+        return EF.set(FF.subarray(0, LF)), FF === this.sharedBuffer && (this.sharedBuffer = EF), EF
       }
-      encodeView(kk, mk, Gk) {
-        let Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer,
-          ck = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
-        const xk = Gk.offset;
-        this._emitStreamPriority(kk);
-        for (const Jk of kk.changes.keys()) {
-          const mk = kk.changes.get(Jk),
-            ck = this.root.changeTrees[Jk];
-          if (void 0 === ck) {
-            kk.changes.delete(Jk);
+      encodeView(FF, LF, yF) {
+        let EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer,
+          UF = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+        const ZF = yF.offset;
+        this._emitStreamPriority(FF);
+        for (const uF of FF.changes.keys()) {
+          const LF = FF.changes.get(uF),
+            UF = this.root.changeTrees[uF];
+          if (void 0 === UF) {
+            FF.changes.delete(uF);
             continue
           }
-          if (0 === mk.size) continue;
-          const xk = ck.encDescriptor,
-            dk = xk.encoder,
-            Zk = xk.metadata,
-            jk = ck.ref,
-            nk = ck.refTarget;
-          Qk = this.ensureCapacity(Qk, Gk.offset), Qk[Gk.offset++] = 255, Gm.number(Qk, jk[Hk], Gk);
-          for (const [Jk, ek] of mk) {
-            let mk;
-            if (-1 === Jk) {
-              const kk = nk.tmpItems,
-                mk = nk.deletedIndexes;
-              for (let xk = 0; xk < kk.length; xk++) void 0 !== kk[xk] && !0 !== mk[xk] && dk(this, Qk, ck, xk, hk.ADD, Gk, !1, !0, Zk);
+          if (0 === LF.size) continue;
+          const ZF = UF.encDescriptor,
+            HF = ZF.encoder,
+            NF = ZF.metadata,
+            rF = UF.ref,
+            CF = UF.refTarget;
+          EF = this.ensureCapacity(EF, yF.offset), EF[yF.offset++] = 255, LL.number(EF, rF[pF], yF);
+          for (const [uF, JF] of LF) {
+            let LF;
+            if (-1 === uF) {
+              const FF = CF.tmpItems,
+                LF = CF.deletedIndexes;
+              for (let ZF = 0; ZF < FF.length; ZF++) void 0 !== FF[ZF] && !0 !== LF[ZF] && HF(this, EF, UF, ZF, VF.ADD, yF, !1, !0, NF);
               continue
             }
-            if ("number" === typeof Jk) mk = Jk;
+            if ("number" === typeof uF) LF = uF;
             else {
-              const Gk = Jk.indexInParent(jk);
-              if (void 0 === Gk) continue;
-              if (mk = Gk, ek === hk.ADD && ck.getChange(mk) === hk.DELETE) {
-                kk.changes.delete(Jk.ref[Hk]);
+              const yF = uF.indexInParent(rF);
+              if (void 0 === yF) continue;
+              if (LF = yF, JF === VF.ADD && UF.getChange(LF) === VF.DELETE) {
+                FF.changes.delete(uF.ref[pF]);
                 continue
               }
             }
-            dk(this, Qk, ck, mk, void 0 !== nk[Mk](mk) && ek || hk.DELETE, Gk, !1, !0, Zk)
+            HF(this, EF, UF, LF, void 0 !== CF[AF](LF) && JF || VF.DELETE, yF, !1, !0, NF)
           }
         }
-        return kk.changes.clear(), Qk = this.encode(Gk, kk, Qk), ck ? WQ(Qk.subarray(0, mk), Qk.subarray(xk, Gk.offset)) : Qk.subarray(xk, Gk.offset)
+        return FF.changes.clear(), EF = this.encode(yF, FF, EF), UF ? oE(EF.subarray(0, LF), EF.subarray(ZF, yF.offset)) : EF.subarray(ZF, yF.offset)
       }
-      encodeUnreliableView(kk, mk, Gk) {
-        let Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
-        const hk = Gk.offset;
-        return Qk = this.encodeUnreliable(Gk, kk, Qk, hk), WQ(Qk.subarray(0, mk), Qk.subarray(hk, Gk.offset))
+      encodeUnreliableView(FF, LF, yF) {
+        let EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
+        const VF = yF.offset;
+        return EF = this.encodeUnreliable(yF, FF, EF, VF), oE(EF.subarray(0, LF), EF.subarray(VF, yF.offset))
       }
-      _emitStreamBroadcast(kk, mk) {
-        const Gk = this.root.streamTrees;
-        for (const Qk of Gk) {
-          const Gk = Qk,
-            ck = Gk[Xk],
-            xk = Gk[Hk];
-          if (void 0 === xk) continue;
-          const Jk = Gk._stream,
-            dk = Jk.broadcastDeletes,
-            Zk = Jk.broadcastPending,
-            jk = Jk.sentBroadcast,
-            nk = dk.size > 0,
-            ek = Zk.size > 0,
-            Uk = ck.encDescriptor,
-            gk = Uk.encoder,
-            lk = Uk.metadata;
-          if (nk || ek) {
-            if (kk[mk.offset++] = 255, Gm.number(kk, xk, mk), nk) {
-              for (const Gk of dk) gk(this, kk, ck, Gk, hk.DELETE, mk, !1, !1, lk);
-              dk.clear()
+      _emitStreamBroadcast(FF, LF) {
+        const yF = this.root.streamTrees;
+        for (const EF of yF) {
+          const yF = EF,
+            UF = yF[GF],
+            ZF = yF[pF];
+          if (void 0 === ZF) continue;
+          const uF = yF._stream,
+            HF = uF.broadcastDeletes,
+            NF = uF.broadcastPending,
+            rF = uF.sentBroadcast,
+            CF = HF.size > 0,
+            JF = NF.size > 0,
+            eF = UF.encDescriptor,
+            bF = eF.encoder,
+            vF = eF.metadata;
+          if (CF || JF) {
+            if (FF[LF.offset++] = 255, LL.number(FF, ZF, LF), CF) {
+              for (const yF of HF) bF(this, FF, UF, yF, VF.DELETE, LF, !1, !1, vF);
+              HF.clear()
             }
-            const Qk = Jk.maxPerTick,
-              ek = [];
-            let Uk = 0;
-            const pk = [];
-            for (const xk of Zk) {
-              if (Uk >= Qk) break;
-              const Hk = Gk[Mk](xk);
-              void 0 !== Hk ? (gk(this, kk, ck, xk, hk.ADD, mk, !1, !1, lk), jk.add(xk), ek.push(Hk), pk.push(xk), Uk++) : pk.push(xk)
+            const EF = uF.maxPerTick,
+              JF = [];
+            let eF = 0;
+            const QF = [];
+            for (const ZF of NF) {
+              if (eF >= EF) break;
+              const pF = yF[AF](ZF);
+              void 0 !== pF ? (bF(this, FF, UF, ZF, VF.ADD, LF, !1, !1, vF), rF.add(ZF), JF.push(pF), QF.push(ZF), eF++) : QF.push(ZF)
             }
-            for (const kk of pk) Zk.delete(kk);
-            for (const Gk of ek) {
-              const Qk = Gk[Xk];
-              if (void 0 === Qk) continue;
-              const ck = Gk[Hk];
-              if (void 0 === ck) continue;
-              kk[mk.offset++] = 255, Gm.number(kk, ck, mk);
-              const xk = Qk.encDescriptor,
-                Jk = xk.encoder,
-                dk = xk.metadata;
-              Qk.forEachLive((Gk => {
-                Fm.hasUnreliableAtIndex(dk, Gk) || Jk(this, kk, Qk, Gk, hk.ADD, mk, !1, !1, dk)
+            for (const FF of QF) NF.delete(FF);
+            for (const yF of JF) {
+              const EF = yF[GF];
+              if (void 0 === EF) continue;
+              const UF = yF[pF];
+              if (void 0 === UF) continue;
+              FF[LF.offset++] = 255, LL.number(FF, UF, LF);
+              const ZF = EF.encDescriptor,
+                uF = ZF.encoder,
+                HF = ZF.metadata;
+              EF.forEachLive((yF => {
+                jL.hasUnreliableAtIndex(HF, yF) || uF(this, FF, EF, yF, VF.ADD, LF, !1, !1, HF)
               }))
             }
           }
-          for (const Qk of jk) {
-            const hk = Gk[Mk](Qk);
-            if (void 0 === hk) continue;
-            const ck = hk[Xk];
-            if (void 0 === ck || !ck.has()) continue;
-            const xk = hk[Hk];
-            if (void 0 === xk) continue;
-            kk[mk.offset++] = 255, Gm.number(kk, xk, mk);
-            const Jk = ck.encDescriptor,
-              dk = Jk.encoder,
-              Zk = Jk.metadata;
-            ck.forEach(((Gk, Qk) => {
-              Gk < 0 || Fm.hasUnreliableAtIndex(Zk, Gk) || dk(this, kk, ck, Gk, Qk, mk, !1, !1, Zk)
+          for (const EF of rF) {
+            const VF = yF[AF](EF);
+            if (void 0 === VF) continue;
+            const UF = VF[GF];
+            if (void 0 === UF || !UF.has()) continue;
+            const ZF = VF[pF];
+            if (void 0 === ZF) continue;
+            FF[LF.offset++] = 255, LL.number(FF, ZF, LF);
+            const uF = UF.encDescriptor,
+              HF = uF.encoder,
+              NF = uF.metadata;
+            UF.forEach(((yF, EF) => {
+              yF < 0 || jL.hasUnreliableAtIndex(NF, yF) || HF(this, FF, UF, yF, EF, LF, !1, !1, NF)
             }))
           }
         }
       }
-      _emitStreamPriority(kk) {
-        const mk = this.root.streamTrees;
-        if (0 === mk.size) return;
-        const Gk = kk.id;
-        for (const Qk of mk) {
-          const mk = Qk,
-            ck = mk._stream,
-            xk = ck.pendingByView.get(Gk);
-          if (void 0 === xk || 0 === xk.size) continue;
-          const Jk = ck.priorityByView?.get(Gk),
-            dk = void 0 !== Jk,
-            Zk = ck.priority,
-            jk = ck.maxPerTick,
-            nk = [],
-            ek = [];
-          if (dk || void 0 !== Zk) {
-            const Gk = [],
-              Qk = [];
-            let hk = 0;
-            for (const ck of xk) {
-              const xk = mk[Mk](ck);
-              if (void 0 === xk) {
-                ek.push(ck);
+      _emitStreamPriority(FF) {
+        const LF = this.root.streamTrees;
+        if (0 === LF.size) return;
+        const yF = FF.id;
+        for (const EF of LF) {
+          const LF = EF,
+            UF = LF._stream,
+            ZF = UF.pendingByView.get(yF);
+          if (void 0 === ZF || 0 === ZF.size) continue;
+          const uF = UF.priorityByView?.get(yF),
+            HF = void 0 !== uF,
+            NF = UF.priority,
+            rF = UF.maxPerTick,
+            CF = [],
+            JF = [];
+          if (HF || void 0 !== NF) {
+            const yF = [],
+              EF = [];
+            let VF = 0;
+            for (const UF of ZF) {
+              const ZF = LF[AF](UF);
+              if (void 0 === ZF) {
+                JF.push(UF);
                 continue
               }
-              const Hk = dk ? Jk(xk) : Zk(kk, xk);
-              if (hk < jk) {
-                let kk = hk++;
-                for (; kk > 0 && Qk[kk - 1] < Hk;) Qk[kk] = Qk[kk - 1], Gk[kk] = Gk[kk - 1], kk--;
-                Qk[kk] = Hk, Gk[kk] = ck
-              } else if (Hk > Qk[jk - 1]) {
-                let kk = jk - 1;
-                for (; kk > 0 && Qk[kk - 1] < Hk;) Qk[kk] = Qk[kk - 1], Gk[kk] = Gk[kk - 1], kk--;
-                Qk[kk] = Hk, Gk[kk] = ck
+              const pF = HF ? uF(ZF) : NF(FF, ZF);
+              if (VF < rF) {
+                let FF = VF++;
+                for (; FF > 0 && EF[FF - 1] < pF;) EF[FF] = EF[FF - 1], yF[FF] = yF[FF - 1], FF--;
+                EF[FF] = pF, yF[FF] = UF
+              } else if (pF > EF[rF - 1]) {
+                let FF = rF - 1;
+                for (; FF > 0 && EF[FF - 1] < pF;) EF[FF] = EF[FF - 1], yF[FF] = yF[FF - 1], FF--;
+                EF[FF] = pF, yF[FF] = UF
               }
             }
-            for (let kk = 0; kk < hk; kk++) nk.push(Gk[kk])
+            for (let FF = 0; FF < VF; FF++) CF.push(yF[FF])
           } else
-            for (const kk of xk) {
-              if (nk.length >= jk) break;
-              nk.push(kk)
+            for (const FF of ZF) {
+              if (CF.length >= rF) break;
+              CF.push(FF)
             }
-          for (const kk of ek) xk.delete(kk);
-          const Uk = nk.length;
-          let gk = ck.sentByView.get(Gk);
-          void 0 === gk && (gk = new Set, ck.sentByView.set(Gk, gk));
-          for (let Gk = 0; Gk < Uk; Gk++) {
-            const Qk = nk[Gk],
-              ck = mk[Mk](Qk);
-            if (void 0 === ck) {
-              xk.delete(Qk);
+          for (const FF of JF) ZF.delete(FF);
+          const eF = CF.length;
+          let bF = UF.sentByView.get(yF);
+          void 0 === bF && (bF = new Set, UF.sentByView.set(yF, bF));
+          for (let yF = 0; yF < eF; yF++) {
+            const EF = CF[yF],
+              UF = LF[AF](EF);
+            if (void 0 === UF) {
+              ZF.delete(EF);
               continue
             }
-            kk._addImmediate(ck);
-            const Jk = ck[Xk];
-            if (void 0 !== Jk) {
-              const mk = ck[Hk];
-              let Gk = kk.changes.get(mk);
-              void 0 === Gk && (Gk = new Map, kk.changes.set(mk, Gk));
-              const Qk = Jk.metadata;
-              Jk.forEachLive((kk => {
-                Fm.hasUnreliableAtIndex(Qk, kk) || Gk.set(kk, hk.ADD)
+            FF._addImmediate(UF);
+            const uF = UF[GF];
+            if (void 0 !== uF) {
+              const LF = UF[pF];
+              let yF = FF.changes.get(LF);
+              void 0 === yF && (yF = new Map, FF.changes.set(LF, yF));
+              const EF = uF.metadata;
+              uF.forEachLive((FF => {
+                jL.hasUnreliableAtIndex(EF, FF) || yF.set(FF, VF.ADD)
               }))
             }
-            xk.delete(Qk), gk.add(Qk)
+            ZF.delete(EF), bF.add(EF)
           }
         }
       }
       discardChanges() {
-        const kk = this.root.changes;
-        let mk = kk.next;
-        const Gk = this.root;
-        for (; mk;) {
-          const kk = mk.next;
-          mk.changeTree.endEncode(), Gk.releaseNode(mk), mk = kk
+        const FF = this.root.changes;
+        let LF = FF.next;
+        const yF = this.root;
+        for (; LF;) {
+          const FF = LF.next;
+          LF.changeTree.endEncode(), yF.releaseNode(LF), LF = FF
         }
-        kk.next = void 0, kk.tail = void 0
+        FF.next = void 0, FF.tail = void 0
       }
       discardUnreliableChanges() {
-        const kk = this.root.unreliableChanges;
-        let mk = kk.next;
-        const Gk = this.root;
-        for (; mk;) {
-          const kk = mk.next;
-          mk.changeTree.endEncodeUnreliable(), Gk.releaseNode(mk), mk = kk
+        const FF = this.root.unreliableChanges;
+        let LF = FF.next;
+        const yF = this.root;
+        for (; LF;) {
+          const FF = LF.next;
+          LF.changeTree.endEncodeUnreliable(), yF.releaseNode(LF), LF = FF
         }
-        kk.next = void 0, kk.tail = void 0
+        FF.next = void 0, FF.tail = void 0
       }
-      tryEncodeTypeId(kk, mk, Gk, Qk) {
-        const hk = this.context.getTypeId(mk),
-          ck = this.context.getTypeId(Gk);
-        void 0 !== ck ? hk !== ck && (kk[Qk.offset++] = 213, Gm.number(kk, ck, Qk)) : console.warn(`@colyseus/schema WARNING: Class "${Gk.name}" is not registered on TypeRegistry - Please either tag the class with @entity or define a @type() field.`)
+      tryEncodeTypeId(FF, LF, yF, EF) {
+        const VF = this.context.getTypeId(LF),
+          UF = this.context.getTypeId(yF);
+        void 0 !== UF ? VF !== UF && (FF[EF.offset++] = 213, LL.number(FF, UF, EF)) : console.warn(`@colyseus/schema WARNING: Class "${yF.name}" is not registered on TypeRegistry - Please either tag the class with @entity or define a @type() field.`)
       }
       get hasChanges() {
         return void 0 !== this.root.changes.next || this._hasStreamBacklog()
@@ -6579,28 +6579,28 @@ export const modules = {
         return 0 === this.root.activeViews.size && this.root.streamTrees.size > 0
       }
       _hasStreamBacklog() {
-        const kk = this.root;
-        if (0 === kk.streamTrees.size) return !1;
-        const mk = 0 === kk.activeViews.size;
-        for (const Gk of kk.streamTrees)
-          if (mk ? Dm(Gk) : um(Gk, kk)) return !0;
+        const FF = this.root;
+        if (0 === FF.streamTrees.size) return !1;
+        const LF = 0 === FF.activeViews.size;
+        for (const yF of FF.streamTrees)
+          if (LF ? PL(yF) : kL(yF, FF)) return !0;
         return !1
       }
       get hasUnreliableChanges() {
         return void 0 !== this.root.unreliableChanges.next
       }
     }
-    class zQ extends Error {
-      constructor(kk) {
-        super(kk), this.name = "DecodingWarning"
+    class SE extends Error {
+      constructor(FF) {
+        super(FF), this.name = "DecodingWarning"
       }
     }
-    const AQ = {
+    const lE = {
       value: 0,
       enumerable: !1,
       writable: !0
     };
-    class yQ {
+    class OE {
       refs = new Map;
       refCount = {};
       deletedRefs = new Set;
@@ -6609,1181 +6609,1181 @@ export const modules = {
       getNextUniqueId() {
         return this.nextUniqueId++
       }
-      addRef(kk, mk) {
-        let Gk = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        this.refs.set(kk, mk), void 0 === mk[Hk] ? (AQ.value = kk, Object.defineProperty(mk, Hk, AQ)) : mk[Hk] !== kk && (mk[Hk] = kk), Gk && (this.refCount[kk] = (this.refCount[kk] || 0) + 1), this.deletedRefs.has(kk) && this.deletedRefs.delete(kk)
+      addRef(FF, LF) {
+        let yF = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        this.refs.set(FF, LF), void 0 === LF[pF] ? (lE.value = FF, Object.defineProperty(LF, pF, lE)) : LF[pF] !== FF && (LF[pF] = FF), yF && (this.refCount[FF] = (this.refCount[FF] || 0) + 1), this.deletedRefs.has(FF) && this.deletedRefs.delete(FF)
       }
-      removeRef(kk) {
-        const mk = this.refCount[kk];
-        if (void 0 !== mk)
-          if (0 !== mk)(this.refCount[kk] = mk - 1) <= 0 && this.deletedRefs.add(kk);
+      removeRef(FF) {
+        const LF = this.refCount[FF];
+        if (void 0 !== LF)
+          if (0 !== LF)(this.refCount[FF] = LF - 1) <= 0 && this.deletedRefs.add(FF);
           else try {
-            const mk = this.refs.get(kk);
-            throw new zQ(`trying to remove refId '${kk}' with 0 refCount (${mk.constructor.name}: ${JSON.stringify(mk)})`)
-          } catch (Hh) {
-            console.warn(Hh)
+            const LF = this.refs.get(FF);
+            throw new SE(`trying to remove refId '${FF}' with 0 refCount (${LF.constructor.name}: ${JSON.stringify(LF)})`)
+          } catch (UV) {
+            console.warn(UV)
           } else try {
-            throw new zQ("trying to remove refId that doesn't exist: " + kk)
-          } catch (Hh) {
-            console.warn(Hh)
+            throw new SE("trying to remove refId that doesn't exist: " + FF)
+          } catch (UV) {
+            console.warn(UV)
           }
       }
       clearRefs() {
         this.refs.clear(), this.deletedRefs.clear(), this.callbacks = {}, this.refCount = {}
       }
       garbageCollectDeletedRefs() {
-        this.deletedRefs.forEach((kk => {
-          if (this.refCount[kk] > 0) return;
-          const mk = this.refs.get(kk),
-            Gk = mk.constructor[Symbol.metadata];
-          if (null != Gk)
-            for (const Qk in Gk) {
-              const kk = mk[Gk[Qk].name];
-              if ("object" === typeof kk && kk) {
-                const mk = kk[Hk];
-                void 0 === mk || this.deletedRefs.has(mk) || this.removeRef(mk)
+        this.deletedRefs.forEach((FF => {
+          if (this.refCount[FF] > 0) return;
+          const LF = this.refs.get(FF),
+            yF = LF.constructor[Symbol.metadata];
+          if (null != yF)
+            for (const EF in yF) {
+              const FF = LF[yF[EF].name];
+              if ("object" === typeof FF && FF) {
+                const LF = FF[pF];
+                void 0 === LF || this.deletedRefs.has(LF) || this.removeRef(LF)
               }
-            } else "function" === typeof mk[Uk] && Array.from(mk.values()).forEach((kk => {
-              const mk = kk[Hk];
-              void 0 === mk || this.deletedRefs.has(mk) || this.removeRef(mk)
+            } else "function" === typeof LF[eF] && Array.from(LF.values()).forEach((FF => {
+              const LF = FF[pF];
+              void 0 === LF || this.deletedRefs.has(LF) || this.removeRef(LF)
             }));
-          this.refs.delete(kk), delete this.refCount[kk], delete this.callbacks[kk]
+          this.refs.delete(FF), delete this.refCount[FF], delete this.callbacks[FF]
         })), this.deletedRefs.clear()
       }
-      addCallback(kk, mk, Gk) {
-        if (void 0 === kk) {
-          const kk = "number" === typeof mk ? hk[mk] : mk;
-          throw new Error(`Can't addCallback on '${kk}' (refId is undefined)`)
+      addCallback(FF, LF, yF) {
+        if (void 0 === FF) {
+          const FF = "number" === typeof LF ? VF[LF] : LF;
+          throw new Error(`Can't addCallback on '${FF}' (refId is undefined)`)
         }
-        return this.callbacks[kk] || (this.callbacks[kk] = {}), this.callbacks[kk][mk] || (this.callbacks[kk][mk] = []), this.callbacks[kk][mk].push(Gk), () => this.removeCallback(kk, mk, Gk)
+        return this.callbacks[FF] || (this.callbacks[FF] = {}), this.callbacks[FF][LF] || (this.callbacks[FF][LF] = []), this.callbacks[FF][LF].push(yF), () => this.removeCallback(FF, LF, yF)
       }
-      removeCallback(kk, mk, Gk) {
-        const Qk = this.callbacks?.[kk]?.[mk]?.indexOf(Gk);
-        void 0 !== Qk && -1 !== Qk && aQ(this.callbacks[kk][mk], Qk)
+      removeCallback(FF, LF, yF) {
+        const EF = this.callbacks?.[FF]?.[LF]?.indexOf(yF);
+        void 0 !== EF && -1 !== EF && nE(this.callbacks[FF][LF], EF)
       }
     }
-    class FQ {
+    class jE {
       context;
       state;
       root;
       currentRefId = 0;
-      EY;
+      zK;
       resyncVisited = null;
       resyncDamaged = !1;
-      constructor(kk, mk) {
-        this.setState(kk), this.context = mk || new Bm(kk.constructor)
+      constructor(FF, LF) {
+        this.setState(FF), this.context = LF || new zL(FF.constructor)
       }
-      setState(kk) {
-        this.state = kk, this.root = new yQ, this.root.addRef(0, kk)
+      setState(FF) {
+        this.state = FF, this.root = new OE, this.root.addRef(0, FF)
       }
-      decode(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+      decode(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
             offset: 0
           },
-          Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.state;
-        const hk = void 0 !== this.EY ? [] : null,
-          ck = this.root,
-          xk = kk.byteLength;
-        let Hk = Gk.constructor[Zk];
-        for (this.currentRefId = 0; mk.offset < xk;) {
-          if (kk[mk.offset] == Qk) {
-            mk.offset++, Gk[qk]?.();
-            const Qk = qm.number(kk, mk),
-              hk = ck.refs.get(Qk);
-            hk ? (Gk = hk, Hk = Gk.constructor[Zk], this.currentRefId = Qk) : (console.error(`"refId" not found: ${Qk}`, {
-              previousRef: Gk,
+          yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.state;
+        const VF = void 0 !== this.zK ? [] : null,
+          UF = this.root,
+          ZF = FF.byteLength;
+        let pF = yF.constructor[NF];
+        for (this.currentRefId = 0; LF.offset < ZF;) {
+          if (FF[LF.offset] == EF) {
+            LF.offset++, yF[MF]?.();
+            const EF = QL.number(FF, LF),
+              VF = UF.refs.get(EF);
+            VF ? (yF = VF, pF = yF.constructor[NF], this.currentRefId = EF) : (console.error(`"refId" not found: ${EF}`, {
+              previousRef: yF,
               previousRefId: this.currentRefId
-            }), console.warn("Please report this issue to the developers."), this.skipCurrentStructure(kk, mk, xk));
+            }), console.warn("Please report this issue to the developers."), this.skipCurrentStructure(FF, LF, ZF));
             continue
-          } - 1 !== Hk(this, kk, mk, Gk, hk) || (console.warn("@colyseus/schema: definition mismatch"), this.skipCurrentStructure(kk, mk, xk))
+          } - 1 !== pF(this, FF, LF, yF, VF) || (console.warn("@colyseus/schema: definition mismatch"), this.skipCurrentStructure(FF, LF, ZF))
         }
-        return Gk[qk]?.(), null !== this.resyncVisited && function(kk, mk) {
-          kk.resyncDamaged ? console.warn("@colyseus/schema: resync sweep skipped \u2014 parts of the payload could not be decoded. Stale entries may persist until the next resync.") : BG(kk, kk.state, new Set, mk)
-        }(this, hk), null !== hk && this.EY?.(hk), ck.garbageCollectDeletedRefs(), hk
+        return yF[MF]?.(), null !== this.resyncVisited && function(FF, LF) {
+          FF.resyncDamaged ? console.warn("@colyseus/schema: resync sweep skipped \u2014 parts of the payload could not be decoded. Stale entries may persist until the next resync.") : zy(FF, FF.state, new Set, LF)
+        }(this, VF), null !== VF && this.zK?.(VF), UF.garbageCollectDeletedRefs(), VF
       }
-      decodeResync(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+      decodeResync(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
           offset: 0
         };
         this.resyncVisited = new Map, this.resyncDamaged = !1;
         try {
-          return this.decode(kk, mk)
+          return this.decode(FF, LF)
         } finally {
           this.resyncVisited = null
         }
       }
-      skipCurrentStructure(kk, mk, Gk) {
+      skipCurrentStructure(FF, LF, yF) {
         null !== this.resyncVisited && (this.resyncDamaged = !0);
-        const hk = {
-          offset: mk.offset
+        const VF = {
+          offset: LF.offset
         };
-        for (; mk.offset < Gk && (kk[mk.offset] !== Qk || (hk.offset = mk.offset + 1, !this.root.refs.has(qm.number(kk, hk))));) mk.offset++
+        for (; LF.offset < yF && (FF[LF.offset] !== EF || (VF.offset = LF.offset + 1, !this.root.refs.has(QL.number(FF, VF))));) LF.offset++
       }
-      getInstanceType(kk, mk, Gk) {
-        let Qk;
-        if (213 === kk[mk.offset]) {
-          mk.offset++;
-          const Gk = qm.number(kk, mk);
-          Qk = this.context.get(Gk)
+      getInstanceType(FF, LF, yF) {
+        let EF;
+        if (213 === FF[LF.offset]) {
+          LF.offset++;
+          const yF = QL.number(FF, LF);
+          EF = this.context.get(yF)
         }
-        return Qk || Gk
+        return EF || yF
       }
-      createInstanceOfType(kk) {
-        return kk.initializeForDecoder()
+      createInstanceOfType(FF) {
+        return FF.initializeForDecoder()
       }
-      removeChildRefs(kk, mk) {
-        const Gk = "string" !== typeof kk[Uk],
-          Qk = kk[Hk];
-        kk.forEach(((ck, xk) => {
-          mk?.push({
-            ref: kk,
-            refId: Qk,
-            op: hk.DELETE,
-            field: xk,
+      removeChildRefs(FF, LF) {
+        const yF = "string" !== typeof FF[eF],
+          EF = FF[pF];
+        FF.forEach(((UF, ZF) => {
+          LF?.push({
+            ref: FF,
+            refId: EF,
+            op: VF.DELETE,
+            field: ZF,
             value: void 0,
-            previousValue: ck
-          }), Gk && this.root.removeRef(ck[Hk])
+            previousValue: UF
+          }), yF && this.root.removeRef(UF[pF])
         }))
       }
     }
-    const fQ = TQ({
-        min: XQ.float64(),
-        max: XQ.float64(),
-        bits: XQ.uint8(),
-        mode: XQ.uint8()
+    const YE = fE({
+        min: CE.float64(),
+        max: CE.float64(),
+        bits: CE.uint8(),
+        mode: CE.uint8()
       }, "QuantizedDescriptor"),
-      rQ = TQ({
-        name: XQ.string(),
-        type: XQ.string(),
-        referencedType: XQ.number(),
-        childPrimitive: XQ.string(),
-        quantized: XQ.ref(fQ).optional()
+      xE = fE({
+        name: CE.string(),
+        type: CE.string(),
+        referencedType: CE.number(),
+        childPrimitive: CE.string(),
+        quantized: CE.ref(YE).optional()
       }, "ReflectionField"),
-      sQ = TQ({
-        id: XQ.number(),
-        extendsId: XQ.number(),
-        fields: XQ.array(rQ)
+      TE = fE({
+        id: CE.number(),
+        extendsId: CE.number(),
+        fields: CE.array(xE)
       }, "ReflectionType"),
-      kh = TQ({
-        types: XQ.array(sQ),
-        rootType: XQ.number()
+      iE = fE({
+        types: CE.array(TE),
+        rootType: CE.number()
       }, "Reflection");
 
-    function mh(kk) {
-      const mk = kk.root,
-        Gk = mk.callbacks,
-        Qk = new WeakMap;
-      let ck;
+    function dE(FF) {
+      const LF = FF.root,
+        yF = LF.callbacks,
+        EF = new WeakMap;
+      let UF;
 
-      function xk(kk, Gk) {
-        let dk = Gk.instance?.constructor[Symbol.metadata] || kk,
-          Zk = Gk.instance && "function" === typeof Gk.instance.forEach || kk && !SQ.is(kk);
-        if (dk && !Zk) {
-          const kk = function(kk, hk, xk, Jk) {
-            return Jk && void 0 !== Gk.instance[hk] && !Qk.has(ck) && xk(Gk.instance[hk], void 0), mk.addCallback(kk[Hk], hk, xk)
+      function ZF(FF, yF) {
+        let HF = yF.instance?.constructor[Symbol.metadata] || FF,
+          NF = yF.instance && "function" === typeof yF.instance.forEach || FF && !XE.is(FF);
+        if (HF && !NF) {
+          const FF = function(FF, VF, ZF, uF) {
+            return uF && void 0 !== yF.instance[VF] && !EF.has(UF) && ZF(yF.instance[VF], void 0), LF.addCallback(FF[pF], VF, ZF)
           };
           return new Proxy({
-            listen: function(mk, hk) {
-              let xk = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-              if (Gk.instance) return kk(Gk.instance, mk, hk, xk);
+            listen: function(LF, VF) {
+              let ZF = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+              if (yF.instance) return FF(yF.instance, LF, VF, ZF);
               {
-                let Hk = () => {};
-                return Gk.onInstanceAvailable(((Gk, Jk) => {
-                  Hk = kk(Gk, mk, hk, xk && Jk && !Qk.has(ck))
-                })), () => Hk()
+                let pF = () => {};
+                return yF.onInstanceAvailable(((yF, uF) => {
+                  pF = FF(yF, LF, VF, ZF && uF && !EF.has(UF))
+                })), () => pF()
               }
             },
-            onChange: function(kk) {
-              return mk.addCallback(Gk.instance[Hk], hk.REPLACE, kk)
+            onChange: function(FF) {
+              return LF.addCallback(yF.instance[pF], VF.REPLACE, FF)
             },
-            bindTo: function(kk, Qk) {
-              return Qk || (Qk = Object.keys(dk).map((kk => dk[kk].name))), mk.addCallback(Gk.instance[Hk], hk.REPLACE, (() => {
-                Qk.forEach((mk => kk[mk] = Gk.instance[mk]))
+            bindTo: function(FF, EF) {
+              return EF || (EF = Object.keys(HF).map((FF => HF[FF].name))), LF.addCallback(yF.instance[pF], VF.REPLACE, (() => {
+                EF.forEach((LF => FF[LF] = yF.instance[LF]))
               }))
             }
           }, {
-            get(kk, mk) {
-              const Qk = dk[dk[mk]];
-              if (Qk) {
-                const kk = Gk.instance?.[mk],
-                  hk = Qk => {
-                    const hk = Jk(Gk.instance).listen(mk, ((kk, mk) => {
-                      Qk(kk, !1), hk?.()
+            get(FF, LF) {
+              const EF = HF[HF[LF]];
+              if (EF) {
+                const FF = yF.instance?.[LF],
+                  VF = EF => {
+                    const VF = uF(yF.instance).listen(LF, ((FF, LF) => {
+                      EF(FF, !1), VF?.()
                     }), !1);
-                    void 0 !== kk?.[Hk] && Qk(kk, !0)
+                    void 0 !== FF?.[pF] && EF(FF, !0)
                   };
-                return xk(Qk.type, {
-                  instance: void 0 !== kk?.[Hk] && kk,
-                  parentInstance: Gk.instance,
-                  onInstanceAvailable: hk
+                return ZF(EF.type, {
+                  instance: void 0 !== FF?.[pF] && FF,
+                  parentInstance: yF.instance,
+                  onInstanceAvailable: VF
                 })
               }
-              return kk[mk]
+              return FF[LF]
             },
-            has: (kk, mk) => void 0 !== dk[mk],
-            set(kk, mk, Gk) {
+            has: (FF, LF) => void 0 !== HF[LF],
+            set(FF, LF, yF) {
               throw new Error("not allowed")
             },
-            deleteProperty(kk, mk) {
+            deleteProperty(FF, LF) {
               throw new Error("not allowed")
             }
           })
         } {
-          const kk = function(kk, Gk, xk) {
-              return xk && kk.forEach(((kk, mk) => Gk(kk, mk))), mk.addCallback(kk[Hk], hk.ADD, ((kk, mk) => {
-                Qk.set(Gk, !0), ck = Gk, Gk(kk, mk), Qk.delete(Gk), ck = void 0
+          const FF = function(FF, yF, ZF) {
+              return ZF && FF.forEach(((FF, LF) => yF(FF, LF))), LF.addCallback(FF[pF], VF.ADD, ((FF, LF) => {
+                EF.set(yF, !0), UF = yF, yF(FF, LF), EF.delete(yF), UF = void 0
               }))
             },
-            xk = function(kk, Gk) {
-              return mk.addCallback(kk[Hk], hk.DELETE, Gk)
+            ZF = function(FF, yF) {
+              return LF.addCallback(FF[pF], VF.DELETE, yF)
             },
-            Jk = function(kk, Gk) {
-              return mk.addCallback(kk[Hk], hk.REPLACE, Gk)
+            uF = function(FF, yF) {
+              return LF.addCallback(FF[pF], VF.REPLACE, yF)
             };
           return new Proxy({
-            rD: function(mk) {
-              let hk = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-              if (Gk.instance) return kk(Gk.instance, mk, hk && !Qk.has(ck));
-              if (Gk.onInstanceAvailable) {
-                let xk = () => {};
-                return Gk.onInstanceAvailable(((Gk, Hk) => {
-                  xk = kk(Gk, mk, hk && Hk && !Qk.has(ck))
-                })), () => xk()
+            cD: function(LF) {
+              let VF = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+              if (yF.instance) return FF(yF.instance, LF, VF && !EF.has(UF));
+              if (yF.onInstanceAvailable) {
+                let ZF = () => {};
+                return yF.onInstanceAvailable(((yF, pF) => {
+                  ZF = FF(yF, LF, VF && pF && !EF.has(UF))
+                })), () => ZF()
               }
             },
-            qE: function(kk) {
-              if (Gk.instance) return xk(Gk.instance, kk);
-              if (Gk.onInstanceAvailable) {
-                let mk = () => {};
-                return Gk.onInstanceAvailable((Gk => {
-                  mk = xk(Gk, kk)
-                })), () => mk()
+            cW: function(FF) {
+              if (yF.instance) return ZF(yF.instance, FF);
+              if (yF.onInstanceAvailable) {
+                let LF = () => {};
+                return yF.onInstanceAvailable((yF => {
+                  LF = ZF(yF, FF)
+                })), () => LF()
               }
             },
-            onChange: function(kk) {
-              if (Gk.instance) return Jk(Gk.instance, kk);
-              if (Gk.onInstanceAvailable) {
-                let mk = () => {};
-                return Gk.onInstanceAvailable((Gk => {
-                  mk = Jk(Gk, kk)
-                })), () => mk()
+            onChange: function(FF) {
+              if (yF.instance) return uF(yF.instance, FF);
+              if (yF.onInstanceAvailable) {
+                let LF = () => {};
+                return yF.onInstanceAvailable((yF => {
+                  LF = uF(yF, FF)
+                })), () => LF()
               }
             }
           }, {
-            get(kk, mk) {
-              if (!kk[mk]) throw new Error(`Can't access '${mk}' through callback proxy. access the instance directly.`);
-              return kk[mk]
+            get(FF, LF) {
+              if (!FF[LF]) throw new Error(`Can't access '${LF}' through callback proxy. access the instance directly.`);
+              return FF[LF]
             },
-            has: (kk, mk) => void 0 !== kk[mk],
-            set(kk, mk, Gk) {
+            has: (FF, LF) => void 0 !== FF[LF],
+            set(FF, LF, yF) {
               throw new Error("not allowed")
             },
-            deleteProperty(kk, mk) {
+            deleteProperty(FF, LF) {
               throw new Error("not allowed")
             }
           })
         }
       }
 
-      function Jk(kk) {
-        return xk(void 0, {
-          instance: kk
+      function uF(FF) {
+        return ZF(void 0, {
+          instance: FF
         })
       }
-      return kk.EY = function(kk) {
-        const mk = new Set;
-        for (let Qk = 0, ck = kk.length; Qk < ck; Qk++) {
-          const ck = kk[Qk],
-            xk = ck.refId,
-            Jk = ck.ref,
-            dk = Gk[xk];
-          if (dk) {
-            if ((ck.op & hk.DELETE) === hk.DELETE && SQ.isSchema(ck.previousValue)) {
-              const kk = Gk[ck.previousValue[Hk]]?.[hk.DELETE];
-              for (let mk = kk?.length - 1; mk >= 0; mk--) kk[mk]()
+      return FF.zK = function(FF) {
+        const LF = new Set;
+        for (let EF = 0, UF = FF.length; EF < UF; EF++) {
+          const UF = FF[EF],
+            ZF = UF.refId,
+            uF = UF.ref,
+            HF = yF[ZF];
+          if (HF) {
+            if ((UF.op & VF.DELETE) === VF.DELETE && XE.isSchema(UF.previousValue)) {
+              const FF = yF[UF.previousValue[pF]]?.[VF.DELETE];
+              for (let LF = FF?.length - 1; LF >= 0; LF--) FF[LF]()
             }
-            if (SQ.isSchema(Jk)) {
-              if (!mk.has(xk)) {
-                const kk = dk?.[hk.REPLACE];
-                for (let mk = kk?.length - 1; mk >= 0; mk--) kk[mk]()
+            if (XE.isSchema(uF)) {
+              if (!LF.has(ZF)) {
+                const FF = HF?.[VF.REPLACE];
+                for (let LF = FF?.length - 1; LF >= 0; LF--) FF[LF]()
               }
-              if (dk.hasOwnProperty(ck.field)) {
-                const kk = dk[ck.field];
-                for (let mk = kk?.length - 1; mk >= 0; mk--) kk[mk](ck.value, ck.previousValue)
+              if (HF.hasOwnProperty(UF.field)) {
+                const FF = HF[UF.field];
+                for (let LF = FF?.length - 1; LF >= 0; LF--) FF[LF](UF.value, UF.previousValue)
               }
             } else {
-              if ((ck.op & hk.DELETE) === hk.DELETE) {
-                if (void 0 !== ck.previousValue) {
-                  const kk = dk[hk.DELETE];
-                  for (let mk = kk?.length - 1; mk >= 0; mk--) kk[mk](ck.previousValue, ck.dynamicIndex ?? ck.field)
+              if ((UF.op & VF.DELETE) === VF.DELETE) {
+                if (void 0 !== UF.previousValue) {
+                  const FF = HF[VF.DELETE];
+                  for (let LF = FF?.length - 1; LF >= 0; LF--) FF[LF](UF.previousValue, UF.dynamicIndex ?? UF.field)
                 }
-                if ((ck.op & hk.ADD) === hk.ADD) {
-                  const kk = dk[hk.ADD];
-                  for (let mk = kk?.length - 1; mk >= 0; mk--) kk[mk](ck.value, ck.dynamicIndex ?? ck.field)
+                if ((UF.op & VF.ADD) === VF.ADD) {
+                  const FF = HF[VF.ADD];
+                  for (let LF = FF?.length - 1; LF >= 0; LF--) FF[LF](UF.value, UF.dynamicIndex ?? UF.field)
                 }
-              } else if ((ck.op & hk.ADD) === hk.ADD && ck.previousValue !== ck.value) {
-                const kk = dk[hk.ADD];
-                for (let mk = kk?.length - 1; mk >= 0; mk--) kk[mk](ck.value, ck.dynamicIndex ?? ck.field)
+              } else if ((UF.op & VF.ADD) === VF.ADD && UF.previousValue !== UF.value) {
+                const FF = HF[VF.ADD];
+                for (let LF = FF?.length - 1; LF >= 0; LF--) FF[LF](UF.value, UF.dynamicIndex ?? UF.field)
               }
-              if (ck.value !== ck.previousValue && (void 0 !== ck.value || void 0 !== ck.previousValue)) {
-                const kk = dk[hk.REPLACE];
-                for (let mk = kk?.length - 1; mk >= 0; mk--) kk[mk](ck.value, ck.dynamicIndex ?? ck.field)
+              if (UF.value !== UF.previousValue && (void 0 !== UF.value || void 0 !== UF.previousValue)) {
+                const FF = HF[VF.REPLACE];
+                for (let LF = FF?.length - 1; LF >= 0; LF--) FF[LF](UF.value, UF.dynamicIndex ?? UF.field)
               }
             }
-            mk.add(xk)
+            LF.add(ZF)
           }
         }
-      }, Jk
+      }, uF
     }
 
-    function Gh(kk, mk) {
-      kk.EY = mk
+    function FV(FF, LF) {
+      FF.zK = LF
     }
-    kh.encode = function(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+    iE.encode = function(FF) {
+      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
         offset: 0
       };
-      const Gk = kk.context,
-        Qk = new kh,
-        hk = new VQ(Qk),
-        ck = Gk.schemas.get(kk.state.constructor);
-      ck > 0 && (Qk.rootType = ck);
-      const xk = new Set,
-        Hk = {},
-        Jk = kk => {
-          if (void 0 === kk.extendsId || xk.has(kk.extendsId)) {
-            xk.add(kk.id), Qk.types.push(kk);
-            const mk = Hk[kk.id];
-            void 0 !== mk && (delete Hk[kk.id], mk.forEach((kk => Jk(kk))))
-          } else void 0 === Hk[kk.extendsId] && (Hk[kk.extendsId] = []), Hk[kk.extendsId].push(kk)
+      const yF = FF.context,
+        EF = new iE,
+        VF = new sE(EF),
+        UF = yF.schemas.get(FF.state.constructor);
+      UF > 0 && (EF.rootType = UF);
+      const ZF = new Set,
+        pF = {},
+        uF = FF => {
+          if (void 0 === FF.extendsId || ZF.has(FF.extendsId)) {
+            ZF.add(FF.id), EF.types.push(FF);
+            const LF = pF[FF.id];
+            void 0 !== LF && (delete pF[FF.id], LF.forEach((FF => uF(FF))))
+          } else void 0 === pF[FF.extendsId] && (pF[FF.extendsId] = []), pF[FF.extendsId].push(FF)
         };
-      Gk.schemas.forEach(((kk, mk) => {
-        const Qk = new sQ;
-        Qk.id = Number(kk);
-        const hk = Object.getPrototypeOf(mk);
-        hk !== SQ && (Qk.extendsId = Gk.schemas.get(hk));
-        const ck = mk[Symbol.metadata];
-        if (ck !== hk[Symbol.metadata]) {
-          const kk = ck[Ik] ?? -1;
-          for (let mk = 0; mk <= kk; mk++) {
-            const kk = ck[mk];
-            if (void 0 === kk) continue;
-            const hk = kk.name;
-            if (!Object.prototype.hasOwnProperty.call(ck, hk)) continue;
-            const xk = new rQ;
-            let Hk;
-            if (xk.name = hk, "string" === typeof kk.type) Hk = kk.type;
-            else if (Om(kk.type)) {
-              const mk = kk.type.quantized;
-              Hk = "quantized";
-              const Gk = new fQ;
-              Gk.min = mk.min, Gk.max = mk.max, Gk.bits = mk.bits, Gk.mode = mk.wrap ? 1 : 0, xk.quantized = Gk
+      yF.schemas.forEach(((FF, LF) => {
+        const EF = new TE;
+        EF.id = Number(FF);
+        const VF = Object.getPrototypeOf(LF);
+        VF !== XE && (EF.extendsId = yF.schemas.get(VF));
+        const UF = LF[Symbol.metadata];
+        if (UF !== VF[Symbol.metadata]) {
+          const FF = UF[fF] ?? -1;
+          for (let LF = 0; LF <= FF; LF++) {
+            const FF = UF[LF];
+            if (void 0 === FF) continue;
+            const VF = FF.name;
+            if (!Object.prototype.hasOwnProperty.call(UF, VF)) continue;
+            const ZF = new xE;
+            let pF;
+            if (ZF.name = VF, "string" === typeof FF.type) pF = FF.type;
+            else if (KL(FF.type)) {
+              const LF = FF.type.quantized;
+              pF = "quantized";
+              const yF = new YE;
+              yF.min = LF.min, yF.max = LF.max, yF.bits = LF.bits, yF.mode = LF.wrap ? 1 : 0, ZF.quantized = yF
             } else {
-              let mk;
-              SQ.is(kk.type) ? (Hk = "ref", mk = kk.type) : (Hk = Object.keys(kk.type)[0], "string" === typeof kk.type[Hk] ? xk.childPrimitive = kk.type[Hk] : mk = kk.type[Hk]), xk.referencedType = mk ? Gk.getTypeId(mk) : -1
+              let LF;
+              XE.is(FF.type) ? (pF = "ref", LF = FF.type) : (pF = Object.keys(FF.type)[0], "string" === typeof FF.type[pF] ? ZF.childPrimitive = FF.type[pF] : LF = FF.type[pF]), ZF.referencedType = LF ? yF.getTypeId(LF) : -1
             }
-            xk.type = Hk, Qk.fields.push(xk)
+            ZF.type = pF, EF.fields.push(ZF)
           }
         }
-        Jk(Qk)
+        uF(EF)
       }));
-      for (const dk in Hk) Hk[dk].forEach((kk => Qk.types.push(kk)));
-      return hk.encodeAll(mk).slice(0, mk.offset)
-    }, kh.decode = function(kk, mk) {
-      const Gk = new kh;
-      new FQ(Gk).decode(kk, mk);
-      const Qk = new Bm;
-      Gk.types.forEach((kk => {
-        const mk = Qk.get(kk.extendsId) ?? SQ,
-          Gk = class extends mk {};
-        Bm.register(Gk), Qk.add(Gk, kk.id)
+      for (const HF in pF) pF[HF].forEach((FF => EF.types.push(FF)));
+      return VF.encodeAll(LF).slice(0, LF.offset)
+    }, iE.decode = function(FF, LF) {
+      const yF = new iE;
+      new jE(yF).decode(FF, LF);
+      const EF = new zL;
+      yF.types.forEach((FF => {
+        const LF = EF.get(FF.extendsId) ?? XE,
+          yF = class extends LF {};
+        zL.register(yF), EF.add(yF, FF.id)
       }), {});
-      Gk.types.forEach((kk => {
-        const mk = Qk.get(kk.id),
-          hk = Fm.initialize(mk),
-          ck = [];
-        let xk = kk;
+      yF.types.forEach((FF => {
+        const LF = EF.get(FF.id),
+          VF = jL.initialize(LF),
+          UF = [];
+        let ZF = FF;
         do {
-          ck.push(xk), xk = Gk.types.find((kk => kk.id === xk.extendsId))
-        } while (xk);
-        let Hk = 0;
-        ck.reverse().forEach((kk => {
-          ((kk, mk, Gk) => {
-            mk.fields.forEach(((mk, hk) => {
-              const ck = Gk + hk;
-              if (void 0 !== mk.quantized) {
-                const Gk = mk.quantized;
-                Fm.addField(kk, ck, mk.name, {
-                  quantized: Ym({
-                    min: Gk.min,
-                    max: Gk.max,
-                    bits: Gk.bits,
-                    mode: 1 === Gk.mode ? "wrap" : "clamp"
+          UF.push(ZF), ZF = yF.types.find((FF => FF.id === ZF.extendsId))
+        } while (ZF);
+        let pF = 0;
+        UF.reverse().forEach((FF => {
+          ((FF, LF, yF) => {
+            LF.fields.forEach(((LF, VF) => {
+              const UF = yF + VF;
+              if (void 0 !== LF.quantized) {
+                const yF = LF.quantized;
+                jL.addField(FF, UF, LF.name, {
+                  quantized: WL({
+                    min: yF.min,
+                    max: yF.max,
+                    bits: yF.bits,
+                    mode: 1 === yF.mode ? "wrap" : "clamp"
                   })
                 })
-              } else if (void 0 !== mk.referencedType) {
-                const Gk = mk.type,
-                  hk = Qk.get(mk.referencedType) ?? mk.childPrimitive;
-                "ref" === Gk ? Fm.addField(kk, ck, mk.name, hk) : Fm.addField(kk, ck, mk.name, {
-                  [Gk]: hk
+              } else if (void 0 !== LF.referencedType) {
+                const yF = LF.type,
+                  VF = EF.get(LF.referencedType) ?? LF.childPrimitive;
+                "ref" === yF ? jL.addField(FF, UF, LF.name, VF) : jL.addField(FF, UF, LF.name, {
+                  [yF]: VF
                 })
-              } else Fm.addField(kk, ck, mk.name, mk.type)
+              } else jL.addField(FF, UF, LF.name, LF.type)
             }))
-          })(hk, kk, Hk), Hk += kk.fields.length
+          })(VF, FF, pF), pF += FF.fields.length
         }))
       }));
-      const hk = new(Qk.get(Gk.rootType || 0));
-      return new FQ(hk, Qk)
-    }, kh.makeEncodable = function(kk) {
-      const mk = kk[Symbol.metadata];
-      if (!mk) return kk;
-      const Gk = mk[Ik];
-      if (void 0 === Gk) return kk;
-      for (let Qk = 0; Qk <= Gk; Qk++) {
-        const Gk = mk[Qk];
-        Gk && Fm.defineField(kk, mk, Qk, Gk.name, Gk.type)
+      const VF = new(EF.get(yF.rootType || 0));
+      return new jE(VF, EF)
+    }, iE.makeEncodable = function(FF) {
+      const LF = FF[Symbol.metadata];
+      if (!LF) return FF;
+      const yF = LF[fF];
+      if (void 0 === yF) return FF;
+      for (let EF = 0; EF <= yF; EF++) {
+        const yF = LF[EF];
+        yF && jL.defineField(FF, LF, EF, yF.name, yF.type)
       }
-      return Object.prototype.hasOwnProperty.call(kk, Lk) && delete kk[Lk], kk
+      return Object.prototype.hasOwnProperty.call(FF, qF) && delete FF[qF], FF
     };
-    class Qh {
-      Yj;
+    class LV {
+      vr;
       uniqueRefIds = new Set;
       isTriggering = !1;
-      constructor(kk) {
-        this.Yj = kk, this.Yj.EY = this.EY.bind(this)
+      constructor(FF) {
+        this.vr = FF, this.vr.zK = this.zK.bind(this)
       }
       get callbacks() {
-        return this.Yj.root.callbacks
+        return this.vr.root.callbacks
       }
       get state() {
-        return this.Yj.state
+        return this.vr.state
       }
-      addCallback(kk, mk, Gk) {
-        return this.Yj.root.addCallback(kk, mk, Gk)
+      addCallback(FF, LF, yF) {
+        return this.vr.root.addCallback(FF, LF, yF)
       }
-      addCallbackOrWaitCollectionAvailable(kk, mk, Gk, Qk) {
-        let ck = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          xk = () => {};
-        const Jk = () => xk(),
-          dk = kk[mk];
-        if (dk && void 0 !== dk[Hk]) return ck = ck && !1 === this.isTriggering, Gk === hk.ADD && ck && dk.forEach(((kk, mk) => {
-          Qk(kk, mk)
-        })), this.addCallback(dk[Hk], Gk, Qk);
+      addCallbackOrWaitCollectionAvailable(FF, LF, yF, EF) {
+        let UF = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          ZF = () => {};
+        const uF = () => ZF(),
+          HF = FF[LF];
+        if (HF && void 0 !== HF[pF]) return UF = UF && !1 === this.isTriggering, yF === VF.ADD && UF && HF.forEach(((FF, LF) => {
+          EF(FF, LF)
+        })), this.addCallback(HF[pF], yF, EF);
         {
-          let hk;
-          return hk = this.addCallback(kk[Hk], mk, ((kk, mk) => {
-            null !== kk && void 0 !== kk && (hk(), xk = this.addCallback(kk[Hk], Gk, Qk))
-          })), xk = hk, Jk
+          let VF;
+          return VF = this.addCallback(FF[pF], LF, ((FF, LF) => {
+            null !== FF && void 0 !== FF && (VF(), ZF = this.addCallback(FF[pF], yF, EF))
+          })), ZF = VF, uF
         }
       }
       listen() {
         return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.listenInstance(this.state, arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], arguments.length <= 2 ? void 0 : arguments[2]) : this.listenInstance(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], arguments.length <= 2 ? void 0 : arguments[2], arguments.length <= 3 ? void 0 : arguments[3])
       }
-      listenInstance(kk, mk, Gk) {
-        let Qk = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        Qk = Qk && !1 === this.isTriggering;
-        const hk = kk[mk];
-        return Qk && null !== hk && void 0 !== hk && Gk(hk, void 0), this.addCallback(kk[Hk], mk, Gk)
+      listenInstance(FF, LF, yF) {
+        let EF = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        EF = EF && !1 === this.isTriggering;
+        const VF = FF[LF];
+        return EF && null !== VF && void 0 !== VF && yF(VF, void 0), this.addCallback(FF[pF], LF, yF)
       }
       onChange() {
         if (2 === arguments.length && "string" !== typeof(arguments.length <= 0 ? void 0 : arguments[0])) {
-          const kk = arguments.length <= 0 ? void 0 : arguments[0],
-            mk = arguments.length <= 1 ? void 0 : arguments[1];
-          return this.addCallback(kk[Hk], hk.REPLACE, mk)
+          const FF = arguments.length <= 0 ? void 0 : arguments[0],
+            LF = arguments.length <= 1 ? void 0 : arguments[1];
+          return this.addCallback(FF[pF], VF.REPLACE, LF)
         }
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], hk.REPLACE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], hk.REPLACE, arguments.length <= 2 ? void 0 : arguments[2])
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], VF.REPLACE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], VF.REPLACE, arguments.length <= 2 ? void 0 : arguments[2])
       }
-      rD() {
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], hk.ADD, arguments.length <= 1 ? void 0 : arguments[1], !1 !== (arguments.length <= 2 ? void 0 : arguments[2])) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], hk.ADD, arguments.length <= 2 ? void 0 : arguments[2], !1 !== (arguments.length <= 3 ? void 0 : arguments[3]))
+      cD() {
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], VF.ADD, arguments.length <= 1 ? void 0 : arguments[1], !1 !== (arguments.length <= 2 ? void 0 : arguments[2])) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], VF.ADD, arguments.length <= 2 ? void 0 : arguments[2], !1 !== (arguments.length <= 3 ? void 0 : arguments[3]))
       }
-      qE() {
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], hk.DELETE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], hk.DELETE, arguments.length <= 2 ? void 0 : arguments[2])
+      cW() {
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], VF.DELETE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], VF.DELETE, arguments.length <= 2 ? void 0 : arguments[2])
       }
-      bindTo(kk, mk, Gk) {
-        let Qk = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        const ck = kk.constructor[Symbol.metadata];
-        Gk || (Gk = Object.keys(ck).filter((kk => !isNaN(Number(kk)))).map((kk => ck[kk].name)));
-        const xk = () => {
-          for (const Qk of Gk) {
-            const Gk = kk[Qk];
-            void 0 !== Gk && (mk[Qk] = Gk)
+      bindTo(FF, LF, yF) {
+        let EF = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        const UF = FF.constructor[Symbol.metadata];
+        yF || (yF = Object.keys(UF).filter((FF => !isNaN(Number(FF)))).map((FF => UF[FF].name)));
+        const ZF = () => {
+          for (const EF of yF) {
+            const yF = FF[EF];
+            void 0 !== yF && (LF[EF] = yF)
           }
         };
-        return Qk && xk(), this.addCallback(kk[Hk], hk.REPLACE, xk)
+        return EF && ZF(), this.addCallback(FF[pF], VF.REPLACE, ZF)
       }
-      EY(kk) {
+      zK(FF) {
         this.uniqueRefIds.clear(), this.isTriggering = !0;
-        for (let mk = 0, Gk = kk.length; mk < Gk; mk++) {
-          const Gk = kk[mk],
-            Qk = Gk.refId,
-            ck = Gk.ref,
-            xk = this.callbacks[Qk];
-          if (xk) {
-            if ((Gk.op & hk.DELETE) === hk.DELETE && SQ.isSchema(Gk.previousValue)) {
-              const kk = Gk.previousValue[Hk],
-                mk = this.callbacks[kk]?.[hk.DELETE];
-              if (mk)
-                for (let Gk = mk.length - 1; Gk >= 0; Gk--) try {
-                  mk[Gk]()
-                } catch (Hh) {
-                  console.error(Hh)
+        for (let LF = 0, yF = FF.length; LF < yF; LF++) {
+          const yF = FF[LF],
+            EF = yF.refId,
+            UF = yF.ref,
+            ZF = this.callbacks[EF];
+          if (ZF) {
+            if ((yF.op & VF.DELETE) === VF.DELETE && XE.isSchema(yF.previousValue)) {
+              const FF = yF.previousValue[pF],
+                LF = this.callbacks[FF]?.[VF.DELETE];
+              if (LF)
+                for (let yF = LF.length - 1; yF >= 0; yF--) try {
+                  LF[yF]()
+                } catch (UV) {
+                  console.error(UV)
                 }
             }
-            if (SQ.isSchema(ck)) {
-              if (!this.uniqueRefIds.has(Qk)) {
-                const kk = xk[hk.REPLACE];
-                if (kk)
-                  for (let mk = kk.length - 1; mk >= 0; mk--) try {
-                    kk[mk]()
-                  } catch (Hh) {
-                    console.error(Hh)
+            if (XE.isSchema(UF)) {
+              if (!this.uniqueRefIds.has(EF)) {
+                const FF = ZF[VF.REPLACE];
+                if (FF)
+                  for (let LF = FF.length - 1; LF >= 0; LF--) try {
+                    FF[LF]()
+                  } catch (UV) {
+                    console.error(UV)
                   }
               }
-              const kk = xk[Gk.field];
-              if (kk)
-                for (let mk = kk.length - 1; mk >= 0; mk--) try {
-                  kk[mk](Gk.value, Gk.previousValue)
-                } catch (Hh) {
-                  console.error(Hh)
+              const FF = ZF[yF.field];
+              if (FF)
+                for (let LF = FF.length - 1; LF >= 0; LF--) try {
+                  FF[LF](yF.value, yF.previousValue)
+                } catch (UV) {
+                  console.error(UV)
                 }
             } else {
-              const kk = Gk.dynamicIndex ?? Gk.field;
-              if ((Gk.op & hk.DELETE) === hk.DELETE) {
-                if (void 0 !== Gk.previousValue) {
-                  const mk = xk[hk.DELETE];
-                  if (mk)
-                    for (let Qk = mk.length - 1; Qk >= 0; Qk--) try {
-                      mk[Qk](Gk.previousValue, kk)
-                    } catch (Hh) {
-                      console.error(Hh)
+              const FF = yF.dynamicIndex ?? yF.field;
+              if ((yF.op & VF.DELETE) === VF.DELETE) {
+                if (void 0 !== yF.previousValue) {
+                  const LF = ZF[VF.DELETE];
+                  if (LF)
+                    for (let EF = LF.length - 1; EF >= 0; EF--) try {
+                      LF[EF](yF.previousValue, FF)
+                    } catch (UV) {
+                      console.error(UV)
                     }
                 }
-                if ((Gk.op & hk.ADD) === hk.ADD) {
-                  const mk = xk[hk.ADD];
-                  if (mk)
-                    for (let Qk = mk.length - 1; Qk >= 0; Qk--) try {
-                      mk[Qk](Gk.value, kk)
-                    } catch (Hh) {
-                      console.error(Hh)
+                if ((yF.op & VF.ADD) === VF.ADD) {
+                  const LF = ZF[VF.ADD];
+                  if (LF)
+                    for (let EF = LF.length - 1; EF >= 0; EF--) try {
+                      LF[EF](yF.value, FF)
+                    } catch (UV) {
+                      console.error(UV)
                     }
                 }
-              } else if ((Gk.op & hk.ADD) === hk.ADD && Gk.previousValue !== Gk.value) {
-                const mk = xk[hk.ADD];
-                if (mk)
-                  for (let Qk = mk.length - 1; Qk >= 0; Qk--) try {
-                    mk[Qk](Gk.value, kk)
-                  } catch (Hh) {
-                    console.error(Hh)
+              } else if ((yF.op & VF.ADD) === VF.ADD && yF.previousValue !== yF.value) {
+                const LF = ZF[VF.ADD];
+                if (LF)
+                  for (let EF = LF.length - 1; EF >= 0; EF--) try {
+                    LF[EF](yF.value, FF)
+                  } catch (UV) {
+                    console.error(UV)
                   }
               }
-              if (Gk.value !== Gk.previousValue) {
-                const mk = xk[hk.REPLACE];
-                if (mk)
-                  for (let Qk = mk.length - 1; Qk >= 0; Qk--) try {
-                    mk[Qk](kk, Gk.value)
-                  } catch (Hh) {
-                    console.error(Hh)
+              if (yF.value !== yF.previousValue) {
+                const LF = ZF[VF.REPLACE];
+                if (LF)
+                  for (let EF = LF.length - 1; EF >= 0; EF--) try {
+                    LF[EF](FF, yF.value)
+                  } catch (UV) {
+                    console.error(UV)
                   }
               }
             }
-            this.uniqueRefIds.add(Qk)
+            this.uniqueRefIds.add(EF)
           }
         }
         this.isTriggering = !1
       }
     }
-    const hh = {
-      get(kk) {
-        if (kk instanceof FQ) return new Qh(kk);
-        if ("Yj" in kk.WU) return new Qh(kk.WU.Yj);
+    const yV = {
+      get(FF) {
+        if (FF instanceof jE) return new LV(FF);
+        if ("vr" in FF.xJ) return new LV(FF.xJ.vr);
         throw new Error("Invalid room or decoder")
       },
-      getLegacy(kk) {
-        if (kk instanceof FQ) return mh(kk);
-        if ("Yj" in kk.WU) return mh(kk.WU.Yj);
+      getLegacy(FF) {
+        if (FF instanceof jE) return dE(FF);
+        if ("vr" in FF.xJ) return dE(FF.xJ.vr);
         throw new Error("Invalid room or decoder")
       },
-      getRawChanges: (kk, mk) => Gh(kk, mk)
+      getRawChanges: (FF, LF) => FV(FF, LF)
     };
-    class ch {
+    class EV {
       _free = [];
       _factory;
       _maxSize;
-      constructor(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this._factory = kk, this._maxSize = mk.maxSize ?? 1 / 0;
-        const Gk = mk.preallocate ?? 0;
-        for (let Qk = 0; Qk < Gk; Qk++) this._free.push(kk())
+      constructor(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this._factory = FF, this._maxSize = LF.maxSize ?? 1 / 0;
+        const yF = LF.preallocate ?? 0;
+        for (let EF = 0; EF < yF; EF++) this._free.push(FF())
       }
       acquire() {
         return this._free.length > 0 ? this._free.pop() : this._factory()
       }
-      release(kk) {
-        SQ.reset(kk), this._free.length < this._maxSize && this._free.push(kk)
+      release(FF) {
+        XE.reset(FF), this._free.length < this._maxSize && this._free.push(FF)
       }
       get size() {
         return this._free.length
       }
     }
 
-    function xh(kk) {
-      return new ch((() => new kk), arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
+    function VV(FF) {
+      return new EV((() => new FF), arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
     }
-    Rm("map", {
-      constructor: xQ
-    }), Rm("array", {
-      constructor: hQ
-    }), Rm("set", {
-      constructor: JQ
-    }), Rm("collection", {
-      constructor: HQ
+    aL("map", {
+      constructor: VE
+    }), aL("array", {
+      constructor: yE
+    }), aL("set", {
+      constructor: ZE
+    }), aL("collection", {
+      constructor: UE
     })
   },
-  13351: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      __addDisposableResource: () => Yk,
-      __assign: () => ck,
-      __asyncDelegator: () => ik,
-      __asyncGenerator: () => Lk,
-      __asyncValues: () => Ik,
-      __await: () => Pk,
-      __awaiter: () => ek,
-      __classPrivateFieldGet: () => ak,
-      __classPrivateFieldIn: () => Ek,
-      __classPrivateFieldSet: () => wk,
-      __createBinding: () => Uk,
-      __decorate: () => Hk,
-      __disposeResources: () => Kk,
-      __esDecorate: () => dk,
-      __exportStar: () => gk,
-      __extends: () => hk,
-      __generator: () => Xk,
-      __importDefault: () => Dk,
-      __importStar: () => uk,
-      __makeTemplateObject: () => Tk,
-      __metadata: () => nk,
-      __param: () => Jk,
-      __propKey: () => jk,
-      __read: () => pk,
-      __rest: () => xk,
-      __rewriteRelativeImportExtension: () => bk,
-      __runInitializers: () => Zk,
-      __setFunctionName: () => Mk,
-      __spread: () => qk,
-      __spreadArray: () => Rk,
-      __spreadArrays: () => Ck,
-      __values: () => lk,
-      default: () => tk
+  13319: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      __addDisposableResource: () => KF,
+      __assign: () => UF,
+      __asyncDelegator: () => gF,
+      __asyncGenerator: () => qF,
+      __asyncValues: () => fF,
+      __await: () => RF,
+      __awaiter: () => JF,
+      __classPrivateFieldGet: () => IF,
+      __classPrivateFieldIn: () => WF,
+      __classPrivateFieldSet: () => DF,
+      __createBinding: () => eF,
+      __decorate: () => pF,
+      __disposeResources: () => mF,
+      __esDecorate: () => HF,
+      __exportStar: () => bF,
+      __extends: () => VF,
+      __generator: () => GF,
+      __importDefault: () => nF,
+      __importStar: () => PF,
+      __makeTemplateObject: () => tF,
+      __metadata: () => CF,
+      __param: () => uF,
+      __propKey: () => rF,
+      __read: () => QF,
+      __rest: () => ZF,
+      __rewriteRelativeImportExtension: () => hF,
+      __runInitializers: () => NF,
+      __setFunctionName: () => AF,
+      __spread: () => MF,
+      __spreadArray: () => aF,
+      __spreadArrays: () => wF,
+      __values: () => vF,
+      default: () => zF
     });
-    var Qk = function(kk, mk) {
-      return Qk = Object.setPrototypeOf || {
+    var EF = function(FF, LF) {
+      return EF = Object.setPrototypeOf || {
         __proto__: []
       }
-      instanceof Array && function(kk, mk) {
-        kk.__proto__ = mk
-      } || function(kk, mk) {
-        for (var Gk in mk) Object.prototype.hasOwnProperty.call(mk, Gk) && (kk[Gk] = mk[Gk])
-      }, Qk(kk, mk)
+      instanceof Array && function(FF, LF) {
+        FF.__proto__ = LF
+      } || function(FF, LF) {
+        for (var yF in LF) Object.prototype.hasOwnProperty.call(LF, yF) && (FF[yF] = LF[yF])
+      }, EF(FF, LF)
     };
 
-    function hk(kk, mk) {
-      if ("function" !== typeof mk && null !== mk) throw new TypeError("Class extends value " + String(mk) + " is not a constructor or null");
+    function VF(FF, LF) {
+      if ("function" !== typeof LF && null !== LF) throw new TypeError("Class extends value " + String(LF) + " is not a constructor or null");
 
-      function Gk() {
-        this.constructor = kk
+      function yF() {
+        this.constructor = FF
       }
-      Qk(kk, mk), kk.prototype = null === mk ? Object.create(mk) : (Gk.prototype = mk.prototype, new Gk)
+      EF(FF, LF), FF.prototype = null === LF ? Object.create(LF) : (yF.prototype = LF.prototype, new yF)
     }
-    var ck = function() {
-      return ck = Object.assign || function(kk) {
-        for (var mk, Gk = 1, Qk = arguments.length; Gk < Qk; Gk++)
-          for (var hk in mk = arguments[Gk]) Object.prototype.hasOwnProperty.call(mk, hk) && (kk[hk] = mk[hk]);
-        return kk
-      }, ck.apply(this, arguments)
+    var UF = function() {
+      return UF = Object.assign || function(FF) {
+        for (var LF, yF = 1, EF = arguments.length; yF < EF; yF++)
+          for (var VF in LF = arguments[yF]) Object.prototype.hasOwnProperty.call(LF, VF) && (FF[VF] = LF[VF]);
+        return FF
+      }, UF.apply(this, arguments)
     };
 
-    function xk(kk, mk) {
-      var Gk = {};
-      for (var Qk in kk) Object.prototype.hasOwnProperty.call(kk, Qk) && mk.indexOf(Qk) < 0 && (Gk[Qk] = kk[Qk]);
-      if (null != kk && "function" === typeof Object.getOwnPropertySymbols) {
-        var hk = 0;
-        for (Qk = Object.getOwnPropertySymbols(kk); hk < Qk.length; hk++) mk.indexOf(Qk[hk]) < 0 && Object.prototype.propertyIsEnumerable.call(kk, Qk[hk]) && (Gk[Qk[hk]] = kk[Qk[hk]])
+    function ZF(FF, LF) {
+      var yF = {};
+      for (var EF in FF) Object.prototype.hasOwnProperty.call(FF, EF) && LF.indexOf(EF) < 0 && (yF[EF] = FF[EF]);
+      if (null != FF && "function" === typeof Object.getOwnPropertySymbols) {
+        var VF = 0;
+        for (EF = Object.getOwnPropertySymbols(FF); VF < EF.length; VF++) LF.indexOf(EF[VF]) < 0 && Object.prototype.propertyIsEnumerable.call(FF, EF[VF]) && (yF[EF[VF]] = FF[EF[VF]])
       }
-      return Gk
+      return yF
     }
 
-    function Hk(kk, mk, Gk, Qk) {
-      var hk, ck = arguments.length,
-        xk = ck < 3 ? mk : null === Qk ? Qk = Object.getOwnPropertyDescriptor(mk, Gk) : Qk;
-      if ("object" === typeof Reflect && "function" === typeof Reflect.decorate) xk = Reflect.decorate(kk, mk, Gk, Qk);
+    function pF(FF, LF, yF, EF) {
+      var VF, UF = arguments.length,
+        ZF = UF < 3 ? LF : null === EF ? EF = Object.getOwnPropertyDescriptor(LF, yF) : EF;
+      if ("object" === typeof Reflect && "function" === typeof Reflect.decorate) ZF = Reflect.decorate(FF, LF, yF, EF);
       else
-        for (var Hk = kk.length - 1; Hk >= 0; Hk--)(hk = kk[Hk]) && (xk = (ck < 3 ? hk(xk) : ck > 3 ? hk(mk, Gk, xk) : hk(mk, Gk)) || xk);
-      return ck > 3 && xk && Object.defineProperty(mk, Gk, xk), xk
+        for (var pF = FF.length - 1; pF >= 0; pF--)(VF = FF[pF]) && (ZF = (UF < 3 ? VF(ZF) : UF > 3 ? VF(LF, yF, ZF) : VF(LF, yF)) || ZF);
+      return UF > 3 && ZF && Object.defineProperty(LF, yF, ZF), ZF
     }
 
-    function Jk(kk, mk) {
-      return function(Gk, Qk) {
-        mk(Gk, Qk, kk)
+    function uF(FF, LF) {
+      return function(yF, EF) {
+        LF(yF, EF, FF)
       }
     }
 
-    function dk(kk, mk, Gk, Qk, hk, ck) {
-      function xk(kk) {
-        if (void 0 !== kk && "function" !== typeof kk) throw new TypeError("Function expected");
-        return kk
+    function HF(FF, LF, yF, EF, VF, UF) {
+      function ZF(FF) {
+        if (void 0 !== FF && "function" !== typeof FF) throw new TypeError("Function expected");
+        return FF
       }
-      for (var Hk, Jk = Qk.kind, dk = "getter" === Jk ? "get" : "setter" === Jk ? "set" : "value", Zk = !mk && kk ? Qk.static ? kk : kk.prototype : null, jk = mk || (Zk ? Object.getOwnPropertyDescriptor(Zk, Qk.name) : {}), Mk = !1, nk = Gk.length - 1; nk >= 0; nk--) {
-        var ek = {};
-        for (var Xk in Qk) ek[Xk] = "access" === Xk ? {} : Qk[Xk];
-        for (var Xk in Qk.access) ek.access[Xk] = Qk.access[Xk];
-        ek.addInitializer = function(kk) {
-          if (Mk) throw new TypeError("Cannot add initializers after decoration has completed");
-          ck.push(xk(kk || null))
+      for (var pF, uF = EF.kind, HF = "getter" === uF ? "get" : "setter" === uF ? "set" : "value", NF = !LF && FF ? EF.static ? FF : FF.prototype : null, rF = LF || (NF ? Object.getOwnPropertyDescriptor(NF, EF.name) : {}), AF = !1, CF = yF.length - 1; CF >= 0; CF--) {
+        var JF = {};
+        for (var GF in EF) JF[GF] = "access" === GF ? {} : EF[GF];
+        for (var GF in EF.access) JF.access[GF] = EF.access[GF];
+        JF.addInitializer = function(FF) {
+          if (AF) throw new TypeError("Cannot add initializers after decoration has completed");
+          UF.push(ZF(FF || null))
         };
-        var Uk = (0, Gk[nk])("accessor" === Jk ? {
-          get: jk.get,
-          set: jk.set
-        } : jk[dk], ek);
-        if ("accessor" === Jk) {
-          if (void 0 === Uk) continue;
-          if (null === Uk || "object" !== typeof Uk) throw new TypeError("Object expected");
-          (Hk = xk(Uk.get)) && (jk.get = Hk), (Hk = xk(Uk.set)) && (jk.set = Hk), (Hk = xk(Uk.init)) && hk.unshift(Hk)
-        } else(Hk = xk(Uk)) && ("field" === Jk ? hk.unshift(Hk) : jk[dk] = Hk)
+        var eF = (0, yF[CF])("accessor" === uF ? {
+          get: rF.get,
+          set: rF.set
+        } : rF[HF], JF);
+        if ("accessor" === uF) {
+          if (void 0 === eF) continue;
+          if (null === eF || "object" !== typeof eF) throw new TypeError("Object expected");
+          (pF = ZF(eF.get)) && (rF.get = pF), (pF = ZF(eF.set)) && (rF.set = pF), (pF = ZF(eF.init)) && VF.unshift(pF)
+        } else(pF = ZF(eF)) && ("field" === uF ? VF.unshift(pF) : rF[HF] = pF)
       }
-      Zk && Object.defineProperty(Zk, Qk.name, jk), Mk = !0
+      NF && Object.defineProperty(NF, EF.name, rF), AF = !0
     }
 
-    function Zk(kk, mk, Gk) {
-      for (var Qk = arguments.length > 2, hk = 0; hk < mk.length; hk++) Gk = Qk ? mk[hk].call(kk, Gk) : mk[hk].call(kk);
-      return Qk ? Gk : void 0
+    function NF(FF, LF, yF) {
+      for (var EF = arguments.length > 2, VF = 0; VF < LF.length; VF++) yF = EF ? LF[VF].call(FF, yF) : LF[VF].call(FF);
+      return EF ? yF : void 0
     }
 
-    function jk(kk) {
-      return "symbol" === typeof kk ? kk : "".concat(kk)
+    function rF(FF) {
+      return "symbol" === typeof FF ? FF : "".concat(FF)
     }
 
-    function Mk(kk, mk, Gk) {
-      return "symbol" === typeof mk && (mk = mk.description ? "[".concat(mk.description, "]") : ""), Object.defineProperty(kk, "name", {
+    function AF(FF, LF, yF) {
+      return "symbol" === typeof LF && (LF = LF.description ? "[".concat(LF.description, "]") : ""), Object.defineProperty(FF, "name", {
         configurable: !0,
-        value: Gk ? "".concat(Gk, " ", mk) : mk
+        value: yF ? "".concat(yF, " ", LF) : LF
       })
     }
 
-    function nk(kk, mk) {
-      if ("object" === typeof Reflect && "function" === typeof Reflect.metadata) return Reflect.metadata(kk, mk)
+    function CF(FF, LF) {
+      if ("object" === typeof Reflect && "function" === typeof Reflect.metadata) return Reflect.metadata(FF, LF)
     }
 
-    function ek(kk, mk, Gk, Qk) {
-      return new(Gk || (Gk = Promise))((function(hk, ck) {
-        function xk(kk) {
+    function JF(FF, LF, yF, EF) {
+      return new(yF || (yF = Promise))((function(VF, UF) {
+        function ZF(FF) {
           try {
-            Jk(Qk.next(kk))
-          } catch (mk) {
-            ck(mk)
+            uF(EF.next(FF))
+          } catch (LF) {
+            UF(LF)
           }
         }
 
-        function Hk(kk) {
+        function pF(FF) {
           try {
-            Jk(Qk.throw(kk))
-          } catch (mk) {
-            ck(mk)
+            uF(EF.throw(FF))
+          } catch (LF) {
+            UF(LF)
           }
         }
 
-        function Jk(kk) {
-          var mk;
-          kk.done ? hk(kk.value) : (mk = kk.value, mk instanceof Gk ? mk : new Gk((function(kk) {
-            kk(mk)
-          }))).then(xk, Hk)
+        function uF(FF) {
+          var LF;
+          FF.done ? VF(FF.value) : (LF = FF.value, LF instanceof yF ? LF : new yF((function(FF) {
+            FF(LF)
+          }))).then(ZF, pF)
         }
-        Jk((Qk = Qk.apply(kk, mk || [])).next())
+        uF((EF = EF.apply(FF, LF || [])).next())
       }))
     }
 
-    function Xk(kk, mk) {
-      var Gk, Qk, hk, ck = {
+    function GF(FF, LF) {
+      var yF, EF, VF, UF = {
           label: 0,
           sent: function() {
-            if (1 & hk[0]) throw hk[1];
-            return hk[1]
+            if (1 & VF[0]) throw VF[1];
+            return VF[1]
           },
           trys: [],
           ops: []
         },
-        xk = Object.create(("function" === typeof Iterator ? Iterator : Object).prototype);
-      return xk.next = Hk(0), xk.throw = Hk(1), xk.return = Hk(2), "function" === typeof Symbol && (xk[Symbol.iterator] = function() {
+        ZF = Object.create(("function" === typeof Iterator ? Iterator : Object).prototype);
+      return ZF.next = pF(0), ZF.throw = pF(1), ZF.return = pF(2), "function" === typeof Symbol && (ZF[Symbol.iterator] = function() {
         return this
-      }), xk;
+      }), ZF;
 
-      function Hk(Hk) {
-        return function(Jk) {
-          return function(Hk) {
-            if (Gk) throw new TypeError("Generator is already executing.");
-            for (; xk && (xk = 0, Hk[0] && (ck = 0)), ck;) try {
-              if (Gk = 1, Qk && (hk = 2 & Hk[0] ? Qk.return : Hk[0] ? Qk.throw || ((hk = Qk.return) && hk.call(Qk), 0) : Qk.next) && !(hk = hk.call(Qk, Hk[1])).done) return hk;
-              switch (Qk = 0, hk && (Hk = [2 & Hk[0], hk.value]), Hk[0]) {
+      function pF(pF) {
+        return function(uF) {
+          return function(pF) {
+            if (yF) throw new TypeError("Generator is already executing.");
+            for (; ZF && (ZF = 0, pF[0] && (UF = 0)), UF;) try {
+              if (yF = 1, EF && (VF = 2 & pF[0] ? EF.return : pF[0] ? EF.throw || ((VF = EF.return) && VF.call(EF), 0) : EF.next) && !(VF = VF.call(EF, pF[1])).done) return VF;
+              switch (EF = 0, VF && (pF = [2 & pF[0], VF.value]), pF[0]) {
                 case 0:
                 case 1:
-                  hk = Hk;
+                  VF = pF;
                   break;
                 case 4:
-                  return ck.label++, {
-                    value: Hk[1],
+                  return UF.label++, {
+                    value: pF[1],
                     done: !1
                   };
                 case 5:
-                  ck.label++, Qk = Hk[1], Hk = [0];
+                  UF.label++, EF = pF[1], pF = [0];
                   continue;
                 case 7:
-                  Hk = ck.ops.pop(), ck.trys.pop();
+                  pF = UF.ops.pop(), UF.trys.pop();
                   continue;
                 default:
-                  if (!(hk = (hk = ck.trys).length > 0 && hk[hk.length - 1]) && (6 === Hk[0] || 2 === Hk[0])) {
-                    ck = 0;
+                  if (!(VF = (VF = UF.trys).length > 0 && VF[VF.length - 1]) && (6 === pF[0] || 2 === pF[0])) {
+                    UF = 0;
                     continue
                   }
-                  if (3 === Hk[0] && (!hk || Hk[1] > hk[0] && Hk[1] < hk[3])) {
-                    ck.label = Hk[1];
+                  if (3 === pF[0] && (!VF || pF[1] > VF[0] && pF[1] < VF[3])) {
+                    UF.label = pF[1];
                     break
                   }
-                  if (6 === Hk[0] && ck.label < hk[1]) {
-                    ck.label = hk[1], hk = Hk;
+                  if (6 === pF[0] && UF.label < VF[1]) {
+                    UF.label = VF[1], VF = pF;
                     break
                   }
-                  if (hk && ck.label < hk[2]) {
-                    ck.label = hk[2], ck.ops.push(Hk);
+                  if (VF && UF.label < VF[2]) {
+                    UF.label = VF[2], UF.ops.push(pF);
                     break
                   }
-                  hk[2] && ck.ops.pop(), ck.trys.pop();
+                  VF[2] && UF.ops.pop(), UF.trys.pop();
                   continue
               }
-              Hk = mk.call(kk, ck)
-            } catch (Jk) {
-              Hk = [6, Jk], Qk = 0
+              pF = LF.call(FF, UF)
+            } catch (uF) {
+              pF = [6, uF], EF = 0
             } finally {
-              Gk = hk = 0
+              yF = VF = 0
             }
-            if (5 & Hk[0]) throw Hk[1];
+            if (5 & pF[0]) throw pF[1];
             return {
-              value: Hk[0] ? Hk[1] : void 0,
+              value: pF[0] ? pF[1] : void 0,
               done: !0
             }
-          }([Hk, Jk])
+          }([pF, uF])
         }
       }
     }
-    var Uk = Object.create ? function(kk, mk, Gk, Qk) {
-      void 0 === Qk && (Qk = Gk);
-      var hk = Object.getOwnPropertyDescriptor(mk, Gk);
-      hk && !("get" in hk ? !mk.__esModule : hk.writable || hk.configurable) || (hk = {
+    var eF = Object.create ? function(FF, LF, yF, EF) {
+      void 0 === EF && (EF = yF);
+      var VF = Object.getOwnPropertyDescriptor(LF, yF);
+      VF && !("get" in VF ? !LF.__esModule : VF.writable || VF.configurable) || (VF = {
         enumerable: !0,
         get: function() {
-          return mk[Gk]
+          return LF[yF]
         }
-      }), Object.defineProperty(kk, Qk, hk)
-    } : function(kk, mk, Gk, Qk) {
-      void 0 === Qk && (Qk = Gk), kk[Qk] = mk[Gk]
+      }), Object.defineProperty(FF, EF, VF)
+    } : function(FF, LF, yF, EF) {
+      void 0 === EF && (EF = yF), FF[EF] = LF[yF]
     };
 
-    function gk(kk, mk) {
-      for (var Gk in kk) "default" === Gk || Object.prototype.hasOwnProperty.call(mk, Gk) || Uk(mk, kk, Gk)
+    function bF(FF, LF) {
+      for (var yF in FF) "default" === yF || Object.prototype.hasOwnProperty.call(LF, yF) || eF(LF, FF, yF)
     }
 
-    function lk(kk) {
-      var mk = "function" === typeof Symbol && Symbol.iterator,
-        Gk = mk && kk[mk],
-        Qk = 0;
-      if (Gk) return Gk.call(kk);
-      if (kk && "number" === typeof kk.length) return {
+    function vF(FF) {
+      var LF = "function" === typeof Symbol && Symbol.iterator,
+        yF = LF && FF[LF],
+        EF = 0;
+      if (yF) return yF.call(FF);
+      if (FF && "number" === typeof FF.length) return {
         next: function() {
-          return kk && Qk >= kk.length && (kk = void 0), {
-            value: kk && kk[Qk++],
-            done: !kk
+          return FF && EF >= FF.length && (FF = void 0), {
+            value: FF && FF[EF++],
+            done: !FF
           }
         }
       };
-      throw new TypeError(mk ? "Object is not iterable." : "Symbol.iterator is not defined.")
+      throw new TypeError(LF ? "Object is not iterable." : "Symbol.iterator is not defined.")
     }
 
-    function pk(kk, mk) {
-      var Gk = "function" === typeof Symbol && kk[Symbol.iterator];
-      if (!Gk) return kk;
-      var Qk, hk, ck = Gk.call(kk),
-        xk = [];
+    function QF(FF, LF) {
+      var yF = "function" === typeof Symbol && FF[Symbol.iterator];
+      if (!yF) return FF;
+      var EF, VF, UF = yF.call(FF),
+        ZF = [];
       try {
         for (;
-          (void 0 === mk || mk-- > 0) && !(Qk = ck.next()).done;) xk.push(Qk.value)
-      } catch (Hk) {
-        hk = {
-          error: Hk
+          (void 0 === LF || LF-- > 0) && !(EF = UF.next()).done;) ZF.push(EF.value)
+      } catch (pF) {
+        VF = {
+          error: pF
         }
       } finally {
         try {
-          Qk && !Qk.done && (Gk = ck.return) && Gk.call(ck)
+          EF && !EF.done && (yF = UF.return) && yF.call(UF)
         } finally {
-          if (hk) throw hk.error
+          if (VF) throw VF.error
         }
       }
-      return xk
+      return ZF
     }
 
-    function qk() {
-      for (var kk = [], mk = 0; mk < arguments.length; mk++) kk = kk.concat(pk(arguments[mk]));
-      return kk
+    function MF() {
+      for (var FF = [], LF = 0; LF < arguments.length; LF++) FF = FF.concat(QF(arguments[LF]));
+      return FF
     }
 
-    function Ck() {
-      for (var kk = 0, mk = 0, Gk = arguments.length; mk < Gk; mk++) kk += arguments[mk].length;
-      var Qk = Array(kk),
-        hk = 0;
-      for (mk = 0; mk < Gk; mk++)
-        for (var ck = arguments[mk], xk = 0, Hk = ck.length; xk < Hk; xk++, hk++) Qk[hk] = ck[xk];
-      return Qk
+    function wF() {
+      for (var FF = 0, LF = 0, yF = arguments.length; LF < yF; LF++) FF += arguments[LF].length;
+      var EF = Array(FF),
+        VF = 0;
+      for (LF = 0; LF < yF; LF++)
+        for (var UF = arguments[LF], ZF = 0, pF = UF.length; ZF < pF; ZF++, VF++) EF[VF] = UF[ZF];
+      return EF
     }
 
-    function Rk(kk, mk, Gk) {
-      if (Gk || 2 === arguments.length)
-        for (var Qk, hk = 0, ck = mk.length; hk < ck; hk++) !Qk && hk in mk || (Qk || (Qk = Array.prototype.slice.call(mk, 0, hk)), Qk[hk] = mk[hk]);
-      return kk.concat(Qk || Array.prototype.slice.call(mk))
+    function aF(FF, LF, yF) {
+      if (yF || 2 === arguments.length)
+        for (var EF, VF = 0, UF = LF.length; VF < UF; VF++) !EF && VF in LF || (EF || (EF = Array.prototype.slice.call(LF, 0, VF)), EF[VF] = LF[VF]);
+      return FF.concat(EF || Array.prototype.slice.call(LF))
     }
 
-    function Pk(kk) {
-      return this instanceof Pk ? (this.v = kk, this) : new Pk(kk)
+    function RF(FF) {
+      return this instanceof RF ? (this.v = FF, this) : new RF(FF)
     }
 
-    function Lk(kk, mk, Gk) {
+    function qF(FF, LF, yF) {
       if (!Symbol.asyncIterator) throw new TypeError("Symbol.asyncIterator is not defined.");
-      var Qk, hk = Gk.apply(kk, mk || []),
-        ck = [];
-      return Qk = Object.create(("function" === typeof AsyncIterator ? AsyncIterator : Object).prototype), xk("next"), xk("throw"), xk("return", (function(kk) {
-        return function(mk) {
-          return Promise.resolve(mk).then(kk, dk)
+      var EF, VF = yF.apply(FF, LF || []),
+        UF = [];
+      return EF = Object.create(("function" === typeof AsyncIterator ? AsyncIterator : Object).prototype), ZF("next"), ZF("throw"), ZF("return", (function(FF) {
+        return function(LF) {
+          return Promise.resolve(LF).then(FF, HF)
         }
-      })), Qk[Symbol.asyncIterator] = function() {
+      })), EF[Symbol.asyncIterator] = function() {
         return this
-      }, Qk;
+      }, EF;
 
-      function xk(kk, mk) {
-        hk[kk] && (Qk[kk] = function(mk) {
-          return new Promise((function(Gk, Qk) {
-            ck.push([kk, mk, Gk, Qk]) > 1 || Hk(kk, mk)
+      function ZF(FF, LF) {
+        VF[FF] && (EF[FF] = function(LF) {
+          return new Promise((function(yF, EF) {
+            UF.push([FF, LF, yF, EF]) > 1 || pF(FF, LF)
           }))
-        }, mk && (Qk[kk] = mk(Qk[kk])))
+        }, LF && (EF[FF] = LF(EF[FF])))
       }
 
-      function Hk(kk, mk) {
+      function pF(FF, LF) {
         try {
-          (Gk = hk[kk](mk)).value instanceof Pk ? Promise.resolve(Gk.value.v).then(Jk, dk) : Zk(ck[0][2], Gk)
-        } catch (Qk) {
-          Zk(ck[0][3], Qk)
+          (yF = VF[FF](LF)).value instanceof RF ? Promise.resolve(yF.value.v).then(uF, HF) : NF(UF[0][2], yF)
+        } catch (EF) {
+          NF(UF[0][3], EF)
         }
-        var Gk
+        var yF
       }
 
-      function Jk(kk) {
-        Hk("next", kk)
+      function uF(FF) {
+        pF("next", FF)
       }
 
-      function dk(kk) {
-        Hk("throw", kk)
+      function HF(FF) {
+        pF("throw", FF)
       }
 
-      function Zk(kk, mk) {
-        kk(mk), ck.shift(), ck.length && Hk(ck[0][0], ck[0][1])
+      function NF(FF, LF) {
+        FF(LF), UF.shift(), UF.length && pF(UF[0][0], UF[0][1])
       }
     }
 
-    function ik(kk) {
-      var mk, Gk;
-      return mk = {}, Qk("next"), Qk("throw", (function(kk) {
-        throw kk
-      })), Qk("return"), mk[Symbol.iterator] = function() {
+    function gF(FF) {
+      var LF, yF;
+      return LF = {}, EF("next"), EF("throw", (function(FF) {
+        throw FF
+      })), EF("return"), LF[Symbol.iterator] = function() {
         return this
-      }, mk;
+      }, LF;
 
-      function Qk(Qk, hk) {
-        mk[Qk] = kk[Qk] ? function(mk) {
-          return (Gk = !Gk) ? {
-            value: Pk(kk[Qk](mk)),
+      function EF(EF, VF) {
+        LF[EF] = FF[EF] ? function(LF) {
+          return (yF = !yF) ? {
+            value: RF(FF[EF](LF)),
             done: !1
-          } : hk ? hk(mk) : mk
-        } : hk
+          } : VF ? VF(LF) : LF
+        } : VF
       }
     }
 
-    function Ik(kk) {
+    function fF(FF) {
       if (!Symbol.asyncIterator) throw new TypeError("Symbol.asyncIterator is not defined.");
-      var mk, Gk = kk[Symbol.asyncIterator];
-      return Gk ? Gk.call(kk) : (kk = lk(kk), mk = {}, Qk("next"), Qk("throw"), Qk("return"), mk[Symbol.asyncIterator] = function() {
+      var LF, yF = FF[Symbol.asyncIterator];
+      return yF ? yF.call(FF) : (FF = vF(FF), LF = {}, EF("next"), EF("throw"), EF("return"), LF[Symbol.asyncIterator] = function() {
         return this
-      }, mk);
+      }, LF);
 
-      function Qk(Gk) {
-        mk[Gk] = kk[Gk] && function(mk) {
-          return new Promise((function(Qk, hk) {
-            (function(kk, mk, Gk, Qk) {
-              Promise.resolve(Qk).then((function(mk) {
-                kk({
-                  value: mk,
-                  done: Gk
+      function EF(yF) {
+        LF[yF] = FF[yF] && function(LF) {
+          return new Promise((function(EF, VF) {
+            (function(FF, LF, yF, EF) {
+              Promise.resolve(EF).then((function(LF) {
+                FF({
+                  value: LF,
+                  done: yF
                 })
-              }), mk)
-            })(Qk, hk, (mk = kk[Gk](mk)).done, mk.value)
+              }), LF)
+            })(EF, VF, (LF = FF[yF](LF)).done, LF.value)
           }))
         }
       }
     }
 
-    function Tk(kk, mk) {
-      return Object.defineProperty ? Object.defineProperty(kk, "raw", {
-        value: mk
-      }) : kk.raw = mk, kk
+    function tF(FF, LF) {
+      return Object.defineProperty ? Object.defineProperty(FF, "raw", {
+        value: LF
+      }) : FF.raw = LF, FF
     }
-    var vk = Object.create ? function(kk, mk) {
-        Object.defineProperty(kk, "default", {
+    var XF = Object.create ? function(FF, LF) {
+        Object.defineProperty(FF, "default", {
           enumerable: !0,
-          value: mk
+          value: LF
         })
-      } : function(kk, mk) {
-        kk.default = mk
+      } : function(FF, LF) {
+        FF.default = LF
       },
-      Sk = function(kk) {
-        return Sk = Object.getOwnPropertyNames || function(kk) {
-          var mk = [];
-          for (var Gk in kk) Object.prototype.hasOwnProperty.call(kk, Gk) && (mk[mk.length] = Gk);
-          return mk
-        }, Sk(kk)
+      kF = function(FF) {
+        return kF = Object.getOwnPropertyNames || function(FF) {
+          var LF = [];
+          for (var yF in FF) Object.prototype.hasOwnProperty.call(FF, yF) && (LF[LF.length] = yF);
+          return LF
+        }, kF(FF)
       };
 
-    function uk(kk) {
-      if (kk && kk.__esModule) return kk;
-      var mk = {};
-      if (null != kk)
-        for (var Gk = Sk(kk), Qk = 0; Qk < Gk.length; Qk++) "default" !== Gk[Qk] && Uk(mk, kk, Gk[Qk]);
-      return vk(mk, kk), mk
+    function PF(FF) {
+      if (FF && FF.__esModule) return FF;
+      var LF = {};
+      if (null != FF)
+        for (var yF = kF(FF), EF = 0; EF < yF.length; EF++) "default" !== yF[EF] && eF(LF, FF, yF[EF]);
+      return XF(LF, FF), LF
     }
 
-    function Dk(kk) {
-      return kk && kk.__esModule ? kk : {
-        default: kk
+    function nF(FF) {
+      return FF && FF.__esModule ? FF : {
+        default: FF
       }
     }
 
-    function ak(kk, mk, Gk, Qk) {
-      if ("a" === Gk && !Qk) throw new TypeError("Private accessor was defined without a getter");
-      if ("function" === typeof mk ? kk !== mk || !Qk : !mk.has(kk)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
-      return "m" === Gk ? Qk : "a" === Gk ? Qk.call(kk) : Qk ? Qk.value : mk.get(kk)
+    function IF(FF, LF, yF, EF) {
+      if ("a" === yF && !EF) throw new TypeError("Private accessor was defined without a getter");
+      if ("function" === typeof LF ? FF !== LF || !EF : !LF.has(FF)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
+      return "m" === yF ? EF : "a" === yF ? EF.call(FF) : EF ? EF.value : LF.get(FF)
     }
 
-    function wk(kk, mk, Gk, Qk, hk) {
-      if ("m" === Qk) throw new TypeError("Private method is not writable");
-      if ("a" === Qk && !hk) throw new TypeError("Private accessor was defined without a setter");
-      if ("function" === typeof mk ? kk !== mk || !hk : !mk.has(kk)) throw new TypeError("Cannot write private member to an object whose class did not declare it");
-      return "a" === Qk ? hk.call(kk, Gk) : hk ? hk.value = Gk : mk.set(kk, Gk), Gk
+    function DF(FF, LF, yF, EF, VF) {
+      if ("m" === EF) throw new TypeError("Private method is not writable");
+      if ("a" === EF && !VF) throw new TypeError("Private accessor was defined without a setter");
+      if ("function" === typeof LF ? FF !== LF || !VF : !LF.has(FF)) throw new TypeError("Cannot write private member to an object whose class did not declare it");
+      return "a" === EF ? VF.call(FF, yF) : VF ? VF.value = yF : LF.set(FF, yF), yF
     }
 
-    function Ek(kk, mk) {
-      if (null === mk || "object" !== typeof mk && "function" !== typeof mk) throw new TypeError("Cannot use 'in' operator on non-object");
-      return "function" === typeof kk ? mk === kk : kk.has(mk)
+    function WF(FF, LF) {
+      if (null === LF || "object" !== typeof LF && "function" !== typeof LF) throw new TypeError("Cannot use 'in' operator on non-object");
+      return "function" === typeof FF ? LF === FF : FF.has(LF)
     }
 
-    function Yk(kk, mk, Gk) {
-      if (null !== mk && void 0 !== mk) {
-        if ("object" !== typeof mk && "function" !== typeof mk) throw new TypeError("Object expected.");
-        var Qk, hk;
-        if (Gk) {
+    function KF(FF, LF, yF) {
+      if (null !== LF && void 0 !== LF) {
+        if ("object" !== typeof LF && "function" !== typeof LF) throw new TypeError("Object expected.");
+        var EF, VF;
+        if (yF) {
           if (!Symbol.asyncDispose) throw new TypeError("Symbol.asyncDispose is not defined.");
-          Qk = mk[Symbol.asyncDispose]
+          EF = LF[Symbol.asyncDispose]
         }
-        if (void 0 === Qk) {
+        if (void 0 === EF) {
           if (!Symbol.dispose) throw new TypeError("Symbol.dispose is not defined.");
-          Qk = mk[Symbol.dispose], Gk && (hk = Qk)
+          EF = LF[Symbol.dispose], yF && (VF = EF)
         }
-        if ("function" !== typeof Qk) throw new TypeError("Object not disposable.");
-        hk && (Qk = function() {
+        if ("function" !== typeof EF) throw new TypeError("Object not disposable.");
+        VF && (EF = function() {
           try {
-            hk.call(this)
-          } catch (kk) {
-            return Promise.reject(kk)
+            VF.call(this)
+          } catch (FF) {
+            return Promise.reject(FF)
           }
-        }), kk.stack.push({
-          value: mk,
-          dispose: Qk,
-          async: Gk
+        }), FF.stack.push({
+          value: LF,
+          dispose: EF,
+          async: yF
         })
-      } else Gk && kk.stack.push({
+      } else yF && FF.stack.push({
         async: !0
       });
-      return mk
+      return LF
     }
-    var Ok = "function" === typeof SuppressedError ? SuppressedError : function(kk, mk, Gk) {
-      var Qk = new Error(Gk);
-      return Qk.name = "SuppressedError", Qk.error = kk, Qk.suppressed = mk, Qk
+    var cF = "function" === typeof SuppressedError ? SuppressedError : function(FF, LF, yF) {
+      var EF = new Error(yF);
+      return EF.name = "SuppressedError", EF.error = FF, EF.suppressed = LF, EF
     };
 
-    function Kk(kk) {
-      function mk(mk) {
-        kk.error = kk.hasError ? new Ok(mk, kk.error, "An error was suppressed during disposal.") : mk, kk.hasError = !0
+    function mF(FF) {
+      function LF(LF) {
+        FF.error = FF.hasError ? new cF(LF, FF.error, "An error was suppressed during disposal.") : LF, FF.hasError = !0
       }
-      var Gk, Qk = 0;
-      return function hk() {
-        for (; Gk = kk.stack.pop();) try {
-          if (!Gk.async && 1 === Qk) return Qk = 0, kk.stack.push(Gk), Promise.resolve().then(hk);
-          if (Gk.dispose) {
-            var ck = Gk.dispose.call(Gk.value);
-            if (Gk.async) return Qk |= 2, Promise.resolve(ck).then(hk, (function(kk) {
-              return mk(kk), hk()
+      var yF, EF = 0;
+      return function VF() {
+        for (; yF = FF.stack.pop();) try {
+          if (!yF.async && 1 === EF) return EF = 0, FF.stack.push(yF), Promise.resolve().then(VF);
+          if (yF.dispose) {
+            var UF = yF.dispose.call(yF.value);
+            if (yF.async) return EF |= 2, Promise.resolve(UF).then(VF, (function(FF) {
+              return LF(FF), VF()
             }))
-          } else Qk |= 1
-        } catch (xk) {
-          mk(xk)
+          } else EF |= 1
+        } catch (ZF) {
+          LF(ZF)
         }
-        if (1 === Qk) return kk.hasError ? Promise.reject(kk.error) : Promise.resolve();
-        if (kk.hasError) throw kk.error
+        if (1 === EF) return FF.hasError ? Promise.reject(FF.error) : Promise.resolve();
+        if (FF.hasError) throw FF.error
       }()
     }
 
-    function bk(kk, mk) {
-      return "string" === typeof kk && /^\.\.?\//.test(kk) ? kk.replace(/\.(tsx)$|((?:\.d)?)((?:\.[^./]+?)?)\.([cm]?)ts$/i, (function(kk, Gk, Qk, hk, ck) {
-        return Gk ? mk ? ".jsx" : ".js" : !Qk || hk && ck ? Qk + hk + "." + ck.toLowerCase() + "js" : kk
-      })) : kk
+    function hF(FF, LF) {
+      return "string" === typeof FF && /^\.\.?\//.test(FF) ? FF.replace(/\.(tsx)$|((?:\.d)?)((?:\.[^./]+?)?)\.([cm]?)ts$/i, (function(FF, yF, EF, VF, UF) {
+        return yF ? LF ? ".jsx" : ".js" : !EF || VF && UF ? EF + VF + "." + UF.toLowerCase() + "js" : FF
+      })) : FF
     }
-    const tk = {
-      __extends: hk,
-      __assign: ck,
-      __rest: xk,
-      __decorate: Hk,
-      __param: Jk,
-      __esDecorate: dk,
-      __runInitializers: Zk,
-      __propKey: jk,
-      __setFunctionName: Mk,
-      __metadata: nk,
-      __awaiter: ek,
-      __generator: Xk,
-      __createBinding: Uk,
-      __exportStar: gk,
-      __values: lk,
-      __read: pk,
-      __spread: qk,
-      __spreadArrays: Ck,
-      __spreadArray: Rk,
-      __await: Pk,
-      __asyncGenerator: Lk,
-      __asyncDelegator: ik,
-      __asyncValues: Ik,
-      __makeTemplateObject: Tk,
-      __importStar: uk,
-      __importDefault: Dk,
-      __classPrivateFieldGet: ak,
-      __classPrivateFieldSet: wk,
-      __classPrivateFieldIn: Ek,
-      __addDisposableResource: Yk,
-      __disposeResources: Kk,
-      __rewriteRelativeImportExtension: bk
+    const zF = {
+      __extends: VF,
+      __assign: UF,
+      __rest: ZF,
+      __decorate: pF,
+      __param: uF,
+      __esDecorate: HF,
+      __runInitializers: NF,
+      __propKey: rF,
+      __setFunctionName: AF,
+      __metadata: CF,
+      __awaiter: JF,
+      __generator: GF,
+      __createBinding: eF,
+      __exportStar: bF,
+      __values: vF,
+      __read: QF,
+      __spread: MF,
+      __spreadArrays: wF,
+      __spreadArray: aF,
+      __await: RF,
+      __asyncGenerator: qF,
+      __asyncDelegator: gF,
+      __asyncValues: fF,
+      __makeTemplateObject: tF,
+      __importStar: PF,
+      __importDefault: nF,
+      __classPrivateFieldGet: IF,
+      __classPrivateFieldSet: DF,
+      __classPrivateFieldIn: WF,
+      __addDisposableResource: KF,
+      __disposeResources: mF,
+      __rewriteRelativeImportExtension: hF
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

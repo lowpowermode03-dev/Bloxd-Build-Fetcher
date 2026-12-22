@@ -1,78 +1,78 @@
 export const id = 333;
 export const ids = [333];
 export const modules = {
-  43016: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      playDocsSound: () => Jk
+  43117: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      playDocsSound: () => uF
     });
-    var Qk = Gk(7847),
-      hk = Gk(13480),
-      ck = Gk(1439),
-      xk = Gk(13473);
-    const Hk = new Map;
+    var EF = yF(7838),
+      VF = yF(13462),
+      UF = yF(1484),
+      ZF = yF(13456);
+    const pF = new Map;
 
-    function Jk(kk, mk, Gk, Jk, dk) {
-      let Zk, jk = 0;
-      if (mk) Zk = new Qk.Howl({
-        src: [`${ck.clientSideServerUrls.staticUrl}/sounds/music/${kk}.mp3`],
+    function uF(FF, LF, yF, uF, HF) {
+      let NF, rF = 0;
+      if (LF) NF = new EF.Howl({
+        src: [`${UF.clientSideServerUrls.staticUrl}/sounds/music/${FF}.mp3`],
         html5: !0,
-        volume: Gk
+        volume: yF
       });
       else {
-        const mk = (0, hk.q)(kk);
-        jk = mk.ms / 1e3, Zk = Hk.get(kk), Zk || (Zk = new Qk.Howl({
-          src: [...mk.src],
+        const LF = (0, VF.q)(FF);
+        rF = LF.ms / 1e3, NF = pF.get(FF), NF || (NF = new EF.Howl({
+          src: [...LF.src],
           volume: 1
-        }), Hk.set(kk, Zk))
+        }), pF.set(FF, NF))
       }
-      const Mk = mk ? Zk.play() : Zk.play(xk.c);
-      (0, xk.e)(Zk, Gk, Mk), Jk > 0 && Zk.seek(Jk, Mk);
-      const nk = () => {
-        const kk = Zk.duration();
-        return mk || kk > 0 ? kk : jk
+      const AF = LF ? NF.play() : NF.play(ZF.c);
+      (0, ZF.d)(NF, yF, AF), uF > 0 && NF.seek(uF, AF);
+      const CF = () => {
+        const FF = NF.duration();
+        return LF || FF > 0 ? FF : rF
       };
-      let ek = !1;
-      const Xk = kk => {
-          ek || (ek = !0, Zk.off("play", Uk, Mk), Zk.off("end", gk, Mk), Zk.off("loaderror", pk), Zk.off("playerror", lk, Mk), mk && Zk.unload(), dk.onEnd(kk))
+      let JF = !1;
+      const GF = FF => {
+          JF || (JF = !0, NF.off("play", eF, AF), NF.off("end", bF, AF), NF.off("loaderror", QF), NF.off("playerror", vF, AF), LF && NF.unload(), HF.onEnd(FF))
         },
-        Uk = () => {
-          dk.onPlay(nk())
+        eF = () => {
+          HF.onPlay(CF())
         },
-        gk = () => {
-          Xk(!1)
+        bF = () => {
+          GF(!1)
         },
-        lk = (mk, Gk) => {
-          console.error(`Could not play docs sound ${kk}`, Gk), Xk(!0)
+        vF = (LF, yF) => {
+          console.error(`Could not play docs sound ${FF}`, yF), GF(!0)
         },
-        pk = (Gk, Qk) => {
-          mk || Hk.get(kk) !== Zk || (Hk.delete(kk), Zk.unload()), lk(Gk, Qk)
+        QF = (yF, EF) => {
+          LF || pF.get(FF) !== NF || (pF.delete(FF), NF.unload()), vF(yF, EF)
         };
-      return Zk.on("play", Uk, Mk), Zk.once("end", gk, Mk), Zk.once("loaderror", pk), Zk.once("playerror", lk, Mk), {
+      return NF.on("play", eF, AF), NF.once("end", bF, AF), NF.once("loaderror", QF), NF.once("playerror", vF, AF), {
         pause: () => {
-          Zk.pause(Mk)
+          NF.pause(AF)
         },
         resume: () => {
-          Zk.play(Mk)
+          NF.play(AF)
         },
-        seek: kk => {
-          const mk = nk(),
-            Gk = Math.max(kk, 0);
-          Zk.seek(mk > 0 ? Math.min(Gk, mk) : Gk, Mk)
+        seek: FF => {
+          const LF = CF(),
+            yF = Math.max(FF, 0);
+          NF.seek(LF > 0 ? Math.min(yF, LF) : yF, AF)
         },
-        zC: () => {
-          const kk = Zk.seek(Mk);
-          return "number" === typeof kk ? Math.max(0, kk) : 0
+        YM: () => {
+          const FF = NF.seek(AF);
+          return "number" === typeof FF ? Math.max(0, FF) : 0
         },
-        getDuration: nk,
-        setVolume: kk => {
-          (0, xk.e)(Zk, kk, Mk)
+        getDuration: CF,
+        setVolume: FF => {
+          (0, ZF.d)(NF, FF, AF)
         },
         stop: () => {
-          ek || (Zk.stop(Mk), Xk(!1))
+          JF || (NF.stop(AF), GF(!1))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

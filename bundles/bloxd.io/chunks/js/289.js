@@ -1,283 +1,283 @@
 export const id = 289;
 export const ids = [289];
 export const modules = {
-  41465: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Pk,
-      e: () => Lk,
-      g: () => Ik
+  41602: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => RF,
+      h: () => qF,
+      j: () => fF
     });
-    var Qk = Gk(41450),
-      hk = Gk(6444),
-      ck = Gk(41471),
-      xk = Gk(6449);
-    const Hk = new(Gk(41477).b)(new URL(Gk.p + Gk.u(43), Gk.b), {
+    var EF = yF(41591),
+      VF = yF(6440),
+      UF = yF(41611),
+      ZF = yF(6443);
+    const pF = new(yF(41620).d)(new URL(yF.p + yF.u(43), yF.b), {
       name: "figurePictureWorker",
       type: "module"
     });
-    var Jk = Gk(1104),
-      dk = Gk(110);
-    const Zk = 3e4,
-      jk = 1e4;
-    let Mk = null,
-      nk = !1,
-      ek = 0;
-    const Xk = new Map;
-    const Uk = !1;
+    var uF = yF(1059),
+      HF = yF(104);
+    const NF = 3e4,
+      rF = 1e4;
+    let AF = null,
+      CF = !1,
+      JF = 0;
+    const GF = new Map;
+    const eF = !1;
 
-    function gk() {
-      return !nk && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, dk.isWebKit)()
+    function bF() {
+      return !CF && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, HF.isWebKit)()
     }
 
-    function lk(kk) {
-      var mk;
-      nk || console.warn(`[loading-character] pictures are taken on the page, as their worker ${kk}`), nk = !0, null === (mk = Mk) || void 0 === mk || mk.then((kk => {
-        kk.terminate()
-      }), (() => {})), Mk = null;
-      for (const Gk of Xk.values()) Gk("failed");
-      Xk.clear()
+    function vF(FF) {
+      var LF;
+      CF || console.warn(`[loading-character] pictures are taken on the page, as their worker ${FF}`), CF = !0, null === (LF = AF) || void 0 === LF || LF.then((FF => {
+        FF.terminate()
+      }), (() => {})), AF = null;
+      for (const yF of GF.values()) yF("failed");
+      GF.clear()
     }
 
-    function pk() {
-      return Mk ??= (async () => {
-        const kk = await async function() {
-          return await Hk.ready(), Hk.start()
-        }(), mk = new Promise(((mk, Gk) => {
-          kk.onmessage = Gk => {
-            var Qk;
+    function QF() {
+      return AF ??= (async () => {
+        const FF = await async function() {
+          return await pF.ready(), pF.start()
+        }(), LF = new Promise(((LF, yF) => {
+          FF.onmessage = yF => {
+            var EF;
             let {
-              data: hk
-            } = Gk;
-            "started" !== hk.type ? "failed" !== hk.type ? (null === (Qk = Xk.get(hk.id)) || void 0 === Qk || Qk(hk.url), Xk.delete(hk.id)) : lk(`failed a picture (${hk.message})`) : mk(kk)
-          }, kk.onerror = kk => {
-            kk.preventDefault();
-            const mk = kk.message || "its script did not load or run";
-            lk(`stopped (${mk})`), Gk(new Error(mk))
+              data: VF
+            } = yF;
+            "started" !== VF.type ? "failed" !== VF.type ? (null === (EF = GF.get(VF.id)) || void 0 === EF || EF(VF.url), GF.delete(VF.id)) : vF(`failed a picture (${VF.message})`) : LF(FF)
+          }, FF.onerror = FF => {
+            FF.preventDefault();
+            const LF = FF.message || "its script did not load or run";
+            vF(`stopped (${LF})`), yF(new Error(LF))
           }
         }));
-        return (0, Jk.o)(mk, Zk, `did not start in ${Zk/1e3} s`).catch((mk => {
-          throw kk.terminate(), mk
+        return (0, uF.f)(LF, NF, `did not start in ${NF/1e3} s`).catch((LF => {
+          throw FF.terminate(), LF
         }))
-      })(), Mk
+      })(), AF
     }
-    const qk = 480,
-      Ck = {
+    const MF = 480,
+      wF = {
         page: "bloxd-figure-picture-page",
         snapshot: "bloxd-figure-picture-snapshot",
         worker: "bloxd-figure-picture-worker",
         keep: "bloxd-figure-picture-keep"
       };
 
-    function Rk(kk, mk) {
+    function aF(FF, LF) {
       try {
-        performance.measure(kk, {
-          start: mk,
+        performance.measure(FF, {
+          start: LF,
           end: performance.now()
         })
       } catch {}
     }
 
-    function Pk(kk) {
-      const mk = Math.min(kk.width, Math.round(kk.height * hk.f));
+    function RF(FF) {
+      const LF = Math.min(FF.width, Math.round(FF.height * VF.d));
       return {
-        canvas: kk,
-        x: Math.round((kk.width - mk) / 2),
-        width: mk,
+        canvas: FF,
+        x: Math.round((FF.width - LF) / 2),
+        width: LF,
         y: 0,
-        height: kk.height
+        height: FF.height
       }
     }
 
-    function Lk(kk, mk, Gk, hk) {
-      return new Promise((ck => {
-        let Hk = !1;
-        const Zk = hk => {
-          (0, Qk.d)((() => {
-            if (!mk() || !kk.isConnected) return void ck();
-            const Qk = Pk(kk),
-              Mk = ik(Qk);
-            if (null === Mk) return void ck();
-            if ("Sj" === Gk.wanted(Mk.height)) return Gk.Sj(), void ck();
-            const qk = (0, xk.m)(),
-              Lk = () => {
-                hk > 1 && mk() ? Zk(hk - 1) : ck()
+    function qF(FF, LF, yF, VF) {
+      return new Promise((UF => {
+        let pF = !1;
+        const NF = VF => {
+          (0, EF.b)((() => {
+            if (!LF() || !FF.isConnected) return void UF();
+            const EF = RF(FF),
+              AF = gF(EF);
+            if (null === AF) return void UF();
+            if ("Ar" === yF.wanted(AF.height)) return yF.Ar(), void UF();
+            const MF = (0, ZF.n)(),
+              qF = () => {
+                VF > 1 && LF() ? NF(VF - 1) : UF()
               },
-              Tk = kk => {
-                const mk = performance.now();
-                Gk.taken(kk, Mk.height, qk), Rk(Ck.keep, mk)
+              tF = FF => {
+                const LF = performance.now();
+                yF.taken(FF, AF.height, MF), aF(wF.keep, LF)
               },
-              vk = performance.now(),
-              Sk = !Hk && Uk && gk() ? function(kk, mk) {
+              XF = performance.now(),
+              kF = !pF && eF && bF() ? function(FF, LF) {
                 const {
-                  canvas: Gk,
-                  x: Qk,
-                  width: hk
-                } = kk;
+                  canvas: yF,
+                  x: EF,
+                  width: VF
+                } = FF;
                 try {
-                  if ((0, dk.isBlink)()) {
-                    const kk = {
-                      resizeWidth: mk.width,
-                      resizeHeight: mk.height,
+                  if ((0, HF.isBlink)()) {
+                    const FF = {
+                      resizeWidth: LF.width,
+                      resizeHeight: LF.height,
                       resizeQuality: "low"
                     };
-                    return createImageBitmap(Gk, Qk, 0, hk, Gk.height, kk).then((kk => ({
-                      bitmap: kk,
+                    return createImageBitmap(yF, EF, 0, VF, yF.height, FF).then((FF => ({
+                      bitmap: FF,
                       crop: {
                         x: 0,
-                        width: kk.width
+                        width: FF.width
                       }
                     })))
                   }
-                  return createImageBitmap(Gk).then((kk => ({
-                    bitmap: kk,
+                  return createImageBitmap(yF).then((FF => ({
+                    bitmap: FF,
                     crop: {
-                      x: Qk,
-                      width: hk
+                      x: EF,
+                      width: VF
                     }
                   })))
                 } catch {
                   return null
                 }
-              }(Qk, Mk) : null;
-            if (null === Sk) {
-              const kk = Ik(Qk);
-              return Rk(Ck.page, vk), null === kk ? void Lk() : (Tk(kk), void ck())
+              }(EF, AF) : null;
+            if (null === kF) {
+              const FF = fF(EF);
+              return aF(wF.page, XF), null === FF ? void qF() : (tF(FF), void UF())
             }
-            Rk(Ck.snapshot, vk);
+            aF(wF.snapshot, XF);
             (async () => {
-              let kk;
+              let FF;
               try {
-                kk = await Sk
+                FF = await kF
               } catch {
-                return Hk = !0, void Lk()
+                return pF = !0, void qF()
               }
-              const mk = await async function(kk, mk, Gk, Qk) {
-                let hk = null;
-                if (!nk) try {
-                  hk = await pk()
-                } catch (Zk) {
-                  lk(`did not start (${String(Zk)})`)
+              const LF = await async function(FF, LF, yF, EF) {
+                let VF = null;
+                if (!CF) try {
+                  VF = await QF()
+                } catch (NF) {
+                  vF(`did not start (${String(NF)})`)
                 }
-                if (null === hk || nk) return kk.close(), "failed";
-                const ck = ++ek,
-                  xk = new Promise((kk => {
-                    Xk.set(ck, kk)
+                if (null === VF || CF) return FF.close(), "failed";
+                const UF = ++JF,
+                  ZF = new Promise((FF => {
+                    GF.set(UF, FF)
                   })),
-                  Hk = {
+                  pF = {
                     type: "picture",
-                    id: ck,
-                    bitmap: kk,
-                    crop: mk,
-                    width: Gk,
-                    height: Qk
+                    id: UF,
+                    bitmap: FF,
+                    crop: LF,
+                    width: yF,
+                    height: EF
                   };
                 try {
-                  hk.postMessage(Hk, [kk])
-                } catch (Zk) {
-                  return Xk.delete(ck), kk.close(), lk(`refused a picture (${String(Zk)})`), "failed"
+                  VF.postMessage(pF, [FF])
+                } catch (NF) {
+                  return GF.delete(UF), FF.close(), vF(`refused a picture (${String(NF)})`), "failed"
                 }
-                const dk = `did not answer in ${jk/1e3} s`;
-                return (0, Jk.o)(xk, jk, dk).catch((() => (lk(dk), "failed")))
-              }(kk.bitmap, kk.crop, Mk.width, Mk.height).catch((() => "failed"));
-              Rk(Ck.worker, vk), null !== mk && "failed" !== mk ? (Tk(mk), ck()) : Lk()
+                const HF = `did not answer in ${rF/1e3} s`;
+                return (0, uF.f)(ZF, rF, HF).catch((() => (vF(HF), "failed")))
+              }(FF.bitmap, FF.crop, AF.width, AF.height).catch((() => "failed"));
+              aF(wF.worker, XF), null !== LF && "failed" !== LF ? (tF(LF), UF()) : qF()
             })()
           }))
         };
-        Zk(hk)
+        NF(VF)
       }))
     }
 
-    function ik(kk) {
+    function gF(FF) {
       let {
-        width: mk,
-        height: Gk
-      } = kk;
-      if (mk <= 0 || Gk <= 0) return null;
-      const Qk = Math.min(1, qk / Gk);
+        width: LF,
+        height: yF
+      } = FF;
+      if (LF <= 0 || yF <= 0) return null;
+      const EF = Math.min(1, MF / yF);
       return {
-        width: Math.max(1, Math.round(mk * Qk)),
-        height: Math.max(1, Math.round(Gk * Qk))
+        width: Math.max(1, Math.round(LF * EF)),
+        height: Math.max(1, Math.round(yF * EF))
       }
     }
 
-    function Ik(kk) {
-      const mk = ik(kk);
-      if (null === mk) return null;
+    function fF(FF) {
+      const LF = gF(FF);
+      if (null === LF) return null;
       const {
-        canvas: Gk,
-        x: Qk,
-        width: hk,
-        y: xk,
-        height: Hk
-      } = kk, Jk = document.createElement("canvas");
-      Jk.width = mk.width, Jk.height = mk.height;
-      const dk = Jk.getContext("2d", {
+        canvas: yF,
+        x: EF,
+        width: VF,
+        y: ZF,
+        height: pF
+      } = FF, uF = document.createElement("canvas");
+      uF.width = LF.width, uF.height = LF.height;
+      const HF = uF.getContext("2d", {
         willReadFrequently: !0
       });
-      return dk ? (dk.drawImage(Gk, Qk, xk, hk, Hk, 0, 0, Jk.width, Jk.height), (0, ck.d)(dk.getImageData(0, 0, Jk.width, Jk.height).data) ? Jk.toDataURL("image/webp", .85) : null) : null
+      return HF ? (HF.drawImage(yF, EF, ZF, VF, pF, 0, 0, uF.width, uF.height), (0, UF.c)(HF.getImageData(0, 0, uF.width, uF.height).data) ? uF.toDataURL("image/webp", .85) : null) : null
     }
   },
-  41471: (kk, mk, Gk) => {
-    function Qk(kk) {
-      for (let mk = 3; mk < kk.length; mk += 4)
-        if (0 !== kk[mk]) return !0;
+  41611: (FF, LF, yF) => {
+    function EF(FF) {
+      for (let LF = 3; LF < FF.length; LF += 4)
+        if (0 !== FF[LF]) return !0;
       return !1
     }
-    Gk.d(mk, {
-      d: () => Qk
+    yF.d(LF, {
+      c: () => EF
     })
   },
-  39223: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => ck,
-      d: () => dk
+  39380: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => UF,
+      g: () => HF
     });
-    var Qk = Gk(2024),
-      hk = Gk(4504);
+    var EF = yF(2063),
+      VF = yF(4483);
 
-    function ck(kk) {
-      var mk;
+    function UF(FF) {
+      var LF;
       return {
-        ...hk.e.store,
-        yaw: hk.e.store.yaw + (null !== (mk = Qk.c[kk].previewYaw) && void 0 !== mk ? mk : 0)
+        ...VF.c.store,
+        yaw: VF.c.store.yaw + (null !== (LF = EF.b[FF].previewYaw) && void 0 !== LF ? LF : 0)
       }
     }
 
-    function xk(kk, mk) {
-      kk instanceof Promise ? kk.then(mk).catch((kk => {
-        console.error("Couldn't open the preview", kk)
-      })) : mk(kk)
+    function ZF(FF, LF) {
+      FF instanceof Promise ? FF.then(LF).catch((FF => {
+        console.error("Couldn't open the preview", FF)
+      })) : LF(FF)
     }
-    class Hk {
-      constructor(kk) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, xk(kk, (kk => {
-          this.closed ? kk.close() : (this.opened = kk, null !== this.size && kk.resize(this.size.width, this.size.height), null !== this.view && kk.show(this.view))
+    class pF {
+      constructor(FF) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, ZF(FF, (FF => {
+          this.closed ? FF.close() : (this.opened = FF, null !== this.size && FF.resize(this.size.width, this.size.height), null !== this.view && FF.show(this.view))
         }))
       }
-      show(kk) {
-        var mk;
-        this.view = kk, null === (mk = this.opened) || void 0 === mk || mk.show(kk)
+      show(FF) {
+        var LF;
+        this.view = FF, null === (LF = this.opened) || void 0 === LF || LF.show(FF)
       }
-      resize(kk, mk) {
-        var Gk;
+      resize(FF, LF) {
+        var yF;
         this.size = {
-          width: kk,
-          height: mk
-        }, null === (Gk = this.opened) || void 0 === Gk || Gk.resize(kk, mk)
+          width: FF,
+          height: LF
+        }, null === (yF = this.opened) || void 0 === yF || yF.resize(FF, LF)
       }
       close() {
-        var kk;
-        this.closed = !0, null === (kk = this.opened) || void 0 === kk || kk.close(), this.opened = null
+        var FF;
+        this.closed = !0, null === (FF = this.opened) || void 0 === FF || FF.close(), this.opened = null
       }
     }
-    class Jk {
-      constructor(kk) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(kk).then((kk => kk.ready)), xk(kk, (kk => {
-          if (this.closed) kk.close();
+    class uF {
+      constructor(FF) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(FF).then((FF => FF.ready)), ZF(FF, (FF => {
+          if (this.closed) FF.close();
           else {
-            this.opened = kk, null !== this.size && kk.resize(...this.size);
-            for (const [mk, Gk] of this.cosmetics) kk.setCosmetic(mk, Gk);
-            null !== this.armour && kk.setArmour(this.armour), this.still && kk.setStill(!0), this.sceneShown && kk.showScene(!0), this.parked && kk.setParked(!0)
+            this.opened = FF, null !== this.size && FF.resize(...this.size);
+            for (const [LF, yF] of this.cosmetics) FF.setCosmetic(LF, yF);
+            null !== this.armour && FF.setArmour(this.armour), this.still && FF.setStill(!0), this.sceneShown && FF.showScene(!0), this.parked && FF.setParked(!0)
           }
         }))
       }
@@ -285,85 +285,85 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var kk, mk;
-        return null !== (kk = null === (mk = this.opened) || void 0 === mk ? void 0 : mk.isReady()) && void 0 !== kk && kk
+        var FF, LF;
+        return null !== (FF = null === (LF = this.opened) || void 0 === LF ? void 0 : LF.isReady()) && void 0 !== FF && FF
       }
-      setCosmetic(kk, mk) {
-        var Gk;
-        this.cosmetics.set(kk, mk), null === (Gk = this.opened) || void 0 === Gk || Gk.setCosmetic(kk, mk)
+      setCosmetic(FF, LF) {
+        var yF;
+        this.cosmetics.set(FF, LF), null === (yF = this.opened) || void 0 === yF || yF.setCosmetic(FF, LF)
       }
-      setNametag(kk) {
-        var mk;
-        null === (mk = this.opened) || void 0 === mk || mk.setNametag(kk)
+      setNametag(FF) {
+        var LF;
+        null === (LF = this.opened) || void 0 === LF || LF.setNametag(FF)
       }
-      playEmote(kk) {
-        var mk;
-        null === (mk = this.opened) || void 0 === mk || mk.playEmote(kk)
+      playEmote(FF) {
+        var LF;
+        null === (LF = this.opened) || void 0 === LF || LF.playEmote(FF)
       }
-      setArmour(kk) {
-        var mk;
-        this.armour = kk, null === (mk = this.opened) || void 0 === mk || mk.setArmour(kk)
+      setArmour(FF) {
+        var LF;
+        this.armour = FF, null === (LF = this.opened) || void 0 === LF || LF.setArmour(FF)
       }
-      showScene(kk) {
-        var mk;
-        this.sceneShown = kk, null === (mk = this.opened) || void 0 === mk || mk.showScene(kk)
+      showScene(FF) {
+        var LF;
+        this.sceneShown = FF, null === (LF = this.opened) || void 0 === LF || LF.showScene(FF)
       }
-      setParked(kk) {
-        var mk;
-        this.parked = kk, null === (mk = this.opened) || void 0 === mk || mk.setParked(kk)
+      setParked(FF) {
+        var LF;
+        this.parked = FF, null === (LF = this.opened) || void 0 === LF || LF.setParked(FF)
       }
-      setStill(kk) {
-        var mk;
-        this.still = kk, null === (mk = this.opened) || void 0 === mk || mk.setStill(kk)
+      setStill(FF) {
+        var LF;
+        this.still = FF, null === (LF = this.opened) || void 0 === LF || LF.setStill(FF)
       }
-      setOrbit(kk) {
-        var mk;
-        null === (mk = this.opened) || void 0 === mk || mk.setOrbit(kk)
+      setOrbit(FF) {
+        var LF;
+        null === (LF = this.opened) || void 0 === LF || LF.setOrbit(FF)
       }
       resetCamera() {
-        var kk;
-        null === (kk = this.opened) || void 0 === kk || kk.resetCamera()
+        var FF;
+        null === (FF = this.opened) || void 0 === FF || FF.resetCamera()
       }
-      setZoom(kk) {
-        var mk;
-        null === (mk = this.opened) || void 0 === mk || mk.setZoom(kk)
+      setZoom(FF) {
+        var LF;
+        null === (LF = this.opened) || void 0 === LF || LF.setZoom(FF)
       }
-      async untilDrawn(kk) {
-        var mk;
-        await this.ready, await (null === (mk = this.opened) || void 0 === mk ? void 0 : mk.untilDrawn(kk))
+      async untilDrawn(FF) {
+        var LF;
+        await this.ready, await (null === (LF = this.opened) || void 0 === LF ? void 0 : LF.untilDrawn(FF))
       }
       async untilShown() {
-        var kk, mk;
-        await this.ready, await (null === (kk = this.opened) || void 0 === kk || null === (mk = kk.untilShown) || void 0 === mk ? void 0 : mk.call(kk))
+        var FF, LF;
+        await this.ready, await (null === (FF = this.opened) || void 0 === FF || null === (LF = FF.untilShown) || void 0 === LF ? void 0 : LF.call(FF))
       }
       drawWaitState() {
-        var kk, mk, Gk;
+        var FF, LF, yF;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (kk = null === (mk = (Gk = this.opened).drawWaitState) || void 0 === mk ? void 0 : mk.call(Gk)) && void 0 !== kk ? kk : {}
+        } : null !== (FF = null === (LF = (yF = this.opened).drawWaitState) || void 0 === LF ? void 0 : LF.call(yF)) && void 0 !== FF ? FF : {}
       }
       cantDraw() {
-        var kk, mk, Gk;
-        return null !== (kk = null === (mk = this.opened) || void 0 === mk || null === (Gk = mk.cantDraw) || void 0 === Gk ? void 0 : Gk.call(mk)) && void 0 !== kk && kk
+        var FF, LF, yF;
+        return null !== (FF = null === (LF = this.opened) || void 0 === LF || null === (yF = LF.cantDraw) || void 0 === yF ? void 0 : yF.call(LF)) && void 0 !== FF && FF
       }
       resize() {
-        for (var kk, mk = arguments.length, Gk = new Array(mk), Qk = 0; Qk < mk; Qk++) Gk[Qk] = arguments[Qk];
-        this.size = Gk, null === (kk = this.opened) || void 0 === kk || kk.resize(...Gk)
+        for (var FF, LF = arguments.length, yF = new Array(LF), EF = 0; EF < LF; EF++) yF[EF] = arguments[EF];
+        this.size = yF, null === (FF = this.opened) || void 0 === FF || FF.resize(...yF)
       }
       close() {
-        var kk;
-        this.closed = !0, null === (kk = this.opened) || void 0 === kk || kk.close(), this.opened = null
+        var FF;
+        this.closed = !0, null === (FF = this.opened) || void 0 === FF || FF.close(), this.opened = null
       }
     }
-    const dk = new class {
+    const HF = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(kk) {
-        this.host = kk
+      setHost(FF) {
+        this.host = FF
       }
-      setDefaultHost(kk) {
-        this.makeDefault = kk
+      setDefaultHost(FF) {
+        this.makeDefault = FF
       }
       hostNow() {
         return this.current()
@@ -375,207 +375,207 @@ export const modules = {
         }
         return this.host
       }
-      openMob(kk) {
-        return new Hk(this.current().openMob(kk))
+      openMob(FF) {
+        return new pF(this.current().openMob(FF))
       }
-      openPet(kk) {
-        return new Hk(this.current().openPet(kk))
+      openPet(FF) {
+        return new pF(this.current().openPet(FF))
       }
-      openMobLineup(kk) {
-        return new Hk(this.current().openMobLineup(kk))
+      openMobLineup(FF) {
+        return new pF(this.current().openMobLineup(FF))
       }
       client() {
         return this.current().client
       }
-      openCharacter(kk, mk) {
-        return new Jk(this.current().openCharacter(kk, mk))
+      openCharacter(FF, LF) {
+        return new uF(this.current().openCharacter(FF, LF))
       }
     }
   },
-  39215: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Qk.c,
-      f: () => ck,
-      g: () => Qk.d
+  39377: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => EF.d,
+      f: () => UF,
+      g: () => EF.g
     });
-    var Qk = Gk(39223);
-    class hk {
+    var EF = yF(39380);
+    class VF {
       constructor() {
         this.client = "wasm"
       }
-      open(kk) {
-        return Gk.e(228).then((() => Gk(13108))).then((kk => kk.loadWasmPreviews())).then((() => {
-          const mk = Qk.d.hostNow();
-          if (mk === this) throw new Error("the wasm client's previews set no host");
-          return kk(mk)
+      open(FF) {
+        return yF.e(228).then((() => yF(13093))).then((FF => FF.loadWasmPreviews())).then((() => {
+          const LF = EF.g.hostNow();
+          if (LF === this) throw new Error("the wasm client's previews set no host");
+          return FF(LF)
         }))
       }
-      openMob(kk) {
-        return this.open((mk => mk.openMob(kk)))
+      openMob(FF) {
+        return this.open((LF => LF.openMob(FF)))
       }
-      openPet(kk) {
-        return this.open((mk => mk.openPet(kk)))
+      openPet(FF) {
+        return this.open((LF => LF.openPet(FF)))
       }
-      openMobLineup(kk) {
-        return this.open((mk => mk.openMobLineup(kk)))
+      openMobLineup(FF) {
+        return this.open((LF => LF.openMobLineup(FF)))
       }
-      openCharacter(kk, mk) {
-        return this.open((Gk => Gk.openCharacter(kk, mk)))
+      openCharacter(FF, LF) {
+        return this.open((yF => yF.openCharacter(FF, LF)))
       }
     }
 
-    function ck(kk) {
-      return Qk.d.openMobLineup(kk)
+    function UF(FF) {
+      return EF.g.openMobLineup(FF)
     }
-    Qk.d.setDefaultHost((() => new hk))
+    EF.g.setDefaultHost((() => new VF))
   },
-  41450: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      B: () => Ik,
-      F: () => Tk,
-      G: () => Rk,
-      I: () => Lk,
-      d: () => Dk,
-      h: () => pk,
-      k: () => uk,
-      n: () => ik,
-      q: () => Ck,
-      t: () => Pk,
-      v: () => qk,
-      x: () => ak
+  41591: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => nF,
+      e: () => QF,
+      f: () => PF,
+      g: () => gF,
+      i: () => wF,
+      j: () => RF,
+      k: () => MF,
+      n: () => IF,
+      r: () => fF,
+      u: () => tF,
+      x: () => aF,
+      z: () => qF
     });
-    var Qk = Gk(7163);
-    const hk = 30,
-      ck = 4,
-      xk = 10,
-      Hk = 5,
-      Jk = 3;
-    let dk = 0,
-      Zk = [],
-      jk = !1,
-      Mk = !1,
-      nk = null,
-      ek = !1,
-      Xk = Number.NEGATIVE_INFINITY,
-      Uk = [],
-      gk = [],
-      lk = [];
+    var EF = yF(7153);
+    const VF = 30,
+      UF = 4,
+      ZF = 10,
+      pF = 5,
+      uF = 3;
+    let HF = 0,
+      NF = [],
+      rF = !1,
+      AF = !1,
+      CF = null,
+      JF = !1,
+      GF = Number.NEGATIVE_INFINITY,
+      eF = [],
+      bF = [],
+      vF = [];
 
-    function pk() {
-      0 === dk && (jk = !1, Mk = !1, nk = null, ek = !1), dk++;
-      let kk = !1;
+    function QF() {
+      0 === HF && (rF = !1, AF = !1, CF = null, JF = !1), HF++;
+      let FF = !1;
       return () => {
-        kk || (kk = !0, dk--)
+        FF || (FF = !0, HF--)
       }
     }
 
-    function qk() {
-      var kk;
-      let mk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : hk,
-        Gk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      dk + Zk.length === 0 && (jk = !1);
-      const Qk = {
-        fps: mk,
-        costAware: null !== (kk = Gk.costAware) && void 0 !== kk && kk
+    function MF() {
+      var FF;
+      let LF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : VF,
+        yF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      HF + NF.length === 0 && (rF = !1);
+      const EF = {
+        fps: LF,
+        costAware: null !== (FF = yF.costAware) && void 0 !== FF && FF
       };
-      return Qk.costAware && !Zk.some(vk) && (gk = []), Zk.push(Qk), () => {
-        const kk = Zk.indexOf(Qk);
-        kk >= 0 && Zk.splice(kk, 1)
+      return EF.costAware && !NF.some(XF) && (bF = []), NF.push(EF), () => {
+        const FF = NF.indexOf(EF);
+        FF >= 0 && NF.splice(FF, 1)
       }
     }
 
-    function Ck(kk) {
-      kk && !Mk && (Mk = !0, nk = performance.now())
+    function wF(FF) {
+      FF && !AF && (AF = !0, CF = performance.now())
     }
 
-    function Rk() {
-      return nk
+    function aF() {
+      return CF
     }
 
-    function Pk(kk) {
-      ek = kk
+    function RF(FF) {
+      JF = FF
     }
 
-    function Lk() {
-      return ek
+    function qF() {
+      return JF
     }
 
-    function ik(kk) {
-      jk = kk
+    function gF(FF) {
+      rF = FF
     }
 
-    function Ik() {
-      return dk > 0
+    function fF() {
+      return HF > 0
     }
 
-    function Tk(kk) {
-      if ((0, Qk.b)(kk), dk + Zk.length > 0) {
-        const mk = Sk() ? gk.length < Jk ? 0 : Math.min(...gk) : 0;
-        if (jk || kk - Xk < function(kk, mk) {
-            return Math.max(1e3 / kk, xk * mk)
-          }(Math.min(dk > 0 ? hk : 1 / 0, ...Zk.map((kk => kk.fps))), mk) - ck) return !1
+    function tF(FF) {
+      if ((0, EF.c)(FF), HF + NF.length > 0) {
+        const LF = kF() ? bF.length < uF ? 0 : Math.min(...bF) : 0;
+        if (rF || FF - GF < function(FF, LF) {
+            return Math.max(1e3 / FF, ZF * LF)
+          }(Math.min(HF > 0 ? VF : 1 / 0, ...NF.map((FF => FF.fps))), LF) - UF) return !1
       }
-      return Xk = kk, !0
+      return GF = FF, !0
     }
 
-    function vk(kk) {
-      return kk.costAware
+    function XF(FF) {
+      return FF.costAware
     }
 
-    function Sk() {
-      return 0 === dk && Zk.length > 0 && Zk.every(vk)
+    function kF() {
+      return 0 === HF && NF.length > 0 && NF.every(XF)
     }
 
-    function uk() {
-      const kk = {
+    function PF() {
+      const FF = {
         draws: 0,
         costMs: 0,
         maxMs: 0
       };
-      return lk.push(kk), () => (lk = lk.filter((mk => mk !== kk)), kk)
+      return vF.push(FF), () => (vF = vF.filter((LF => LF !== FF)), FF)
     }
 
-    function Dk(kk) {
-      return Uk.push(kk), () => {
-        Uk = Uk.filter((mk => mk !== kk))
+    function nF(FF) {
+      return eF.push(FF), () => {
+        eF = eF.filter((LF => LF !== FF))
       }
     }
 
-    function ak(kk) {
-      Sk() && (gk.push(kk), gk.length > Hk && gk.shift());
-      for (const Qk of lk) Qk.draws++, Qk.costMs += kk, Qk.maxMs = Math.max(Qk.maxMs, kk);
-      if (0 === Uk.length) return;
-      const mk = Uk;
-      Uk = [];
-      for (const Qk of mk) try {
-        Qk()
-      } catch (Gk) {
-        console.warn("[bloxd-previews] an after-draw callback threw", Gk)
+    function IF(FF) {
+      kF() && (bF.push(FF), bF.length > pF && bF.shift());
+      for (const EF of vF) EF.draws++, EF.costMs += FF, EF.maxMs = Math.max(EF.maxMs, FF);
+      if (0 === eF.length) return;
+      const LF = eF;
+      eF = [];
+      for (const EF of LF) try {
+        EF()
+      } catch (yF) {
+        console.warn("[bloxd-previews] an after-draw callback threw", yF)
       }
     }
   },
-  41477: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => hk
+  41620: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => VF
     });
-    const Qk = {
-      wait: function(kk) {
-        return new Promise((mk => {
-          setTimeout(mk, kk)
+    const EF = {
+      wait: function(FF) {
+        return new Promise((LF => {
+          setTimeout(LF, FF)
         }))
       },
       stallMs: 2e4
     };
-    class hk {
-      constructor(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Qk;
-        this.url = kk, this.options = mk, this.timing = Gk, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = kk
+    class VF {
+      constructor(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : EF;
+        this.url = FF, this.options = LF, this.timing = yF, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = FF
       }
       ready() {
         if (null === this.fetched) {
-          const kk = new AbortController;
-          this.fetchAbort = kk, this.fetched = this.fetchWithRetries(kk.signal).then((mk => (this.fetchAbort === kk && (this.fetchAbort = null), mk)))
+          const FF = new AbortController;
+          this.fetchAbort = FF, this.fetched = this.fetchWithRetries(FF.signal).then((LF => (this.fetchAbort === FF && (this.fetchAbort = null), LF)))
         }
         return this.fetched
       }
@@ -591,51 +591,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(kk) {
-        for (let mk = 0;; mk++) {
-          const Gk = new URL(this.url);
-          if (mk > 0 && Gk.searchParams.set("cache-bust", `${Date.now()}-${mk}`), await this.fetchWhole(Gk, kk)) return this.scriptUrl = Gk, !0;
-          if (mk >= 3 || kk.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** mk), kk.aborted) return !1
+      async fetchWithRetries(FF) {
+        for (let LF = 0;; LF++) {
+          const yF = new URL(this.url);
+          if (LF > 0 && yF.searchParams.set("cache-bust", `${Date.now()}-${LF}`), await this.fetchWhole(yF, FF)) return this.scriptUrl = yF, !0;
+          if (LF >= 3 || FF.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** LF), FF.aborted) return !1
         }
       }
-      async fetchWhole(kk, mk) {
-        const Gk = new AbortController;
-        let Qk;
-        const hk = () => {
-            clearTimeout(Qk), Qk = setTimeout((() => {
-              Gk.abort()
+      async fetchWhole(FF, LF) {
+        const yF = new AbortController;
+        let EF;
+        const VF = () => {
+            clearTimeout(EF), EF = setTimeout((() => {
+              yF.abort()
             }), this.timing.stallMs)
           },
-          ck = () => {
-            Gk.abort()
+          UF = () => {
+            yF.abort()
           };
-        mk.addEventListener("abort", ck, {
+        LF.addEventListener("abort", UF, {
           once: !0
-        }), hk();
+        }), VF();
         try {
-          var xk;
-          const mk = await fetch(kk, {
-            signal: Gk.signal
+          var ZF;
+          const LF = await fetch(FF, {
+            signal: yF.signal
           });
-          if (!mk.ok) return !1;
-          const Qk = null === (xk = mk.body) || void 0 === xk ? void 0 : xk.getReader();
-          if (!Qk) return !1;
+          if (!LF.ok) return !1;
+          const EF = null === (ZF = LF.body) || void 0 === ZF ? void 0 : ZF.getReader();
+          if (!EF) return !1;
           for (;;) {
             const {
-              done: kk
-            } = await Qk.read();
-            if (kk) return !0;
-            hk()
+              done: FF
+            } = await EF.read();
+            if (FF) return !0;
+            VF()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(Qk), mk.removeEventListener("abort", ck)
+          clearTimeout(EF), LF.removeEventListener("abort", UF)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

@@ -1,26 +1,26 @@
 export const id = 18;
 export const ids = [18];
 export const modules = {
-  65734: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      default: () => hk
+  65662: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      default: () => VF
     });
-    const Qk = [
+    const EF = [
         [25, 8, 56],
         [25, 8, 54]
       ],
-      hk = function(kk, mk, Gk) {
-        let hk;
+      VF = function(FF, LF, yF) {
+        let VF;
         return {
-          onCreate: kk => {
-            hk = kk
+          onCreate: FF => {
+            VF = FF
           },
-          onPlayerAltAction: (kk, mk, Gk, ck, xk, Hk) => {
-            Qk.some((kk => kk[0] === mk && kk[2] === ck)) && hk.openShop(kk, !1)
+          onPlayerAltAction: (FF, LF, yF, UF, ZF, pF) => {
+            EF.some((FF => FF[0] === LF && FF[2] === UF)) && VF.openShop(FF, !1)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

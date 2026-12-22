@@ -1,20 +1,20 @@
 export const id = 282;
 export const ids = [281, 282];
 export const modules = {
-  38971: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Qk
+  39111: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => EF
     });
-    const Qk = new Set(["chunkBorders"])
+    const EF = new Set(["chunkBorders"])
   },
-  38964: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      coreDevTools: () => hk,
-      devTools: () => ck
+  39109: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      coreDevTools: () => VF,
+      devTools: () => UF
     });
-    var Qk = Gk(1553);
-    const hk = {
-      tools: Gk(38971).d,
+    var EF = yF(1609);
+    const VF = {
+      tools: yF(39111).b,
       downloadScene: async () => {
         throw new Error("This client can't download the scene")
       },
@@ -28,33 +28,33 @@ export const modules = {
         throw new Error("No game is drawing yet")
       }
     };
-    const ck = new class {
+    const UF = new class {
       constructor() {
-        this.host = hk
+        this.host = VF
       }
-      setHost(kk) {
-        this.host = null !== kk && void 0 !== kk ? kk : hk
+      setHost(FF) {
+        this.host = null !== FF && void 0 !== FF ? FF : VF
       }
-      supports(kk) {
-        return this.host.tools.has(kk)
+      supports(FF) {
+        return this.host.tools.has(FF)
       }
-      downloadScene(kk, mk) {
-        return this.host.downloadScene(kk, mk)
+      downloadScene(FF, LF) {
+        return this.host.downloadScene(FF, LF)
       }
-      setAmbientLightIntensity(kk) {
-        return this.host.setAmbientLightIntensity(kk)
+      setAmbientLightIntensity(FF) {
+        return this.host.setAmbientLightIntensity(FF)
       }
-      capturePhoto(kk, mk, Gk) {
-        return this.host.capturePhoto(kk, mk, Gk)
+      capturePhoto(FF, LF, yF) {
+        return this.host.capturePhoto(FF, LF, yF)
       }
       snapshotNextFrame() {
         return this.host.snapshotNextFrame()
       }
     };
-    (0, Qk.T)((() => {
-      ck.setHost(hk)
+    (0, EF.$)((() => {
+      UF.setHost(VF)
     }))
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

@@ -1,352 +1,352 @@
 export const id = 345;
 export const ids = [345];
 export const modules = {
-  44231: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk,
-      g: () => lk,
-      k: () => gk,
-      l: () => Uk,
-      p: () => Xk,
-      r: () => nk
+  44317: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => VF,
+      g: () => vF,
+      j: () => bF,
+      l: () => eF,
+      m: () => GF,
+      q: () => CF
     });
-    const Qk = 4,
-      hk = 1e4;
-    let ck = 0,
-      xk = 0,
-      Hk = 0,
-      Jk = 0,
-      dk = 0,
-      Zk = 0,
-      jk = !1;
-    const Mk = [];
+    const EF = 4,
+      VF = 1e4;
+    let UF = 0,
+      ZF = 0,
+      pF = 0,
+      uF = 0,
+      HF = 0,
+      NF = 0,
+      rF = !1;
+    const AF = [];
 
-    function nk(kk) {
-      Mk.push(kk), ek()
+    function CF(FF) {
+      AF.push(FF), JF()
     }
 
-    function ek() {
-      if (!jk) {
-        jk = !0;
+    function JF() {
+      if (!rF) {
+        rF = !0;
         try {
-          for (; Zk < Qk && Mk.length > 0;) {
-            const kk = Mk.shift();
-            Zk++;
-            let mk = !1;
-            const Gk = () => {
-                mk || (mk = !0, clearTimeout(Qk), Zk--, ek())
+          for (; NF < EF && AF.length > 0;) {
+            const FF = AF.shift();
+            NF++;
+            let LF = !1;
+            const yF = () => {
+                LF || (LF = !0, clearTimeout(EF), NF--, JF())
               },
-              Qk = setTimeout(Gk, hk);
-            kk(Gk)
+              EF = setTimeout(yF, VF);
+            FF(yF)
           }
         } finally {
-          jk = !1
+          rF = !1
         }
       }
     }
 
-    function Xk(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      ck += Gk, xk += Gk * kk, Hk += Gk * mk
+    function GF(FF, LF) {
+      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      UF += yF, ZF += yF * FF, pF += yF * LF
     }
 
-    function Uk() {
-      Jk++
+    function eF() {
+      uF++
     }
 
-    function gk() {
-      dk++
+    function bF() {
+      HF++
     }
 
-    function lk() {
+    function vF() {
       return {
-        keptImages: ck,
-        keptImageKiB: Math.round(xk / 1024),
-        keptDecodedKiB: Math.round(Hk / 1024),
-        imageRedecodes: Jk,
-        imageRedecodeFailures: dk
+        keptImages: UF,
+        keptImageKiB: Math.round(ZF / 1024),
+        keptDecodedKiB: Math.round(pF / 1024),
+        imageRedecodes: uF,
+        imageRedecodeFailures: HF
       }
     }
   },
-  44155: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Rk,
-      g: () => Mk,
-      h: () => pk,
-      i: () => Ck,
-      j: () => qk,
-      n: () => Pk
+  44230: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => aF,
+      e: () => AF,
+      g: () => QF,
+      i: () => wF,
+      l: () => MF,
+      o: () => RF
     });
-    var Qk = Gk(885),
-      hk = Gk(19),
-      ck = Gk(27),
-      xk = Gk(6029),
-      Hk = Gk(1553),
-      Jk = Gk(39030),
-      dk = Gk(960),
-      Zk = Gk(110),
-      jk = Gk(880);
+    var EF = yF(844),
+      VF = yF(15),
+      UF = yF(22),
+      ZF = yF(6028),
+      pF = yF(1609),
+      uF = yF(39197),
+      HF = yF(930),
+      NF = yF(104),
+      rF = yF(838);
 
-    function Mk() {
-      var kk;
-      const mk = (0, xk.G)(),
-        Gk = function(kk, mk) {
+    function AF() {
+      var FF;
+      const LF = (0, ZF.F)(),
+        yF = function(FF, LF) {
           return {
-            sampleCount: kk.antiAliasing ? 4 : 1,
-            n: (0, xk.A)(kk.pixelScale, mk),
-            pixelated: (0, xk.x)(kk.pixelSmoothing)
+            sampleCount: FF.antiAliasing ? 4 : 1,
+            n: (0, ZF.w)(FF.pixelScale, LF),
+            pixelated: (0, ZF.s)(FF.pixelSmoothing)
           }
-        }(hk.b.get("clientEscMenuOptions"), mk);
-      return Gk.sampleCount > 1 && (0, Jk.e)() && (Gk.sampleCount = 1), Gk.n = null !== (kk = (0, Jk.s)()) && void 0 !== kk ? kk : Gk.n, Qk.k.includes((0, Zk.getSoftwareRenderer)()) && (Gk.sampleCount = 1, Gk.n = Math.max(Gk.n, (0, xk.A)(jk.m.pixelScale, mk))), Gk
+        }(VF.b.get("clientEscMenuOptions"), LF);
+      return yF.sampleCount > 1 && (0, uF.d)() && (yF.sampleCount = 1), yF.n = null !== (FF = (0, uF.m)()) && void 0 !== FF ? FF : yF.n, EF.h.includes((0, NF.getSoftwareRenderer)()) && (yF.sampleCount = 1, yF.n = Math.max(yF.n, (0, ZF.w)(rF.l.pixelScale, LF))), yF
     }
-    let nk = null,
-      ek = null;
-    const Xk = new Set;
-    let Uk = null;
+    let CF = null,
+      JF = null;
+    const GF = new Set;
+    let eF = null;
 
-    function gk() {
-      for (const kk of Xk) kk()
+    function bF() {
+      for (const FF of GF) FF()
     }
 
-    function lk() {
-      if (null === nk) {
-        const kk = document.createElement("div");
-        kk.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", kk.setAttribute("aria-hidden", "true"), document.body.append(kk), ek = kk, nk = new xk.d(kk, gk)
+    function vF() {
+      if (null === CF) {
+        const FF = document.createElement("div");
+        FF.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", FF.setAttribute("aria-hidden", "true"), document.body.append(FF), JF = FF, CF = new ZF.c(FF, bF)
       }
-      return nk
+      return CF
     }
 
-    function pk(kk) {
-      const mk = (0, xk.k)(),
-        [Gk, Qk] = lk().size(mk);
-      return (0, xk.g)(Gk, Qk, mk, kk.n)
+    function QF(FF) {
+      const LF = (0, ZF.k)(),
+        [yF, EF] = vF().size(LF);
+      return (0, ZF.i)(yF, EF, LF, FF.n)
     }
 
-    function qk(kk) {
-      var mk, Gk, Qk, hk;
-      const ck = (0, xk.k)(),
-        [Jk, dk] = lk().size(ck);
-      if (Jk <= 0 || dk <= 0) return null;
-      const Zk = (0, xk.g)(Jk, dk, ck, Mk().n);
-      return (0, xk.e)(kk, Zk), kk.style.left = `${null!==(mk=null===(Gk=Uk)||void 0===Gk?void 0:Gk.rect.left)&&void 0!==mk?mk:0}px`, kk.style.top = `${null!==(Qk=null===(hk=Uk)||void 0===hk?void 0:hk.rect.top)&&void 0!==Qk?Qk:0}px`, (0, Hk.ib)(kk.style, Uk), Zk
+    function MF(FF) {
+      var LF, yF, EF, VF;
+      const UF = (0, ZF.k)(),
+        [uF, HF] = vF().size(UF);
+      if (uF <= 0 || HF <= 0) return null;
+      const NF = (0, ZF.i)(uF, HF, UF, AF().n);
+      return (0, ZF.g)(FF, NF), FF.style.left = `${null!==(LF=null===(yF=eF)||void 0===yF?void 0:yF.rect.left)&&void 0!==LF?LF:0}px`, FF.style.top = `${null!==(EF=null===(VF=eF)||void 0===VF?void 0:VF.rect.top)&&void 0!==EF?EF:0}px`, (0, pF.wb)(FF.style, eF), NF
     }
 
-    function Ck(kk) {
-      Uk = kk, lk(), (0, Hk.ab)(ek.style, kk, ""), gk()
+    function wF(FF) {
+      eF = FF, vF(), (0, pF.nb)(JF.style, FF, ""), bF()
     }
 
-    function Rk(kk, mk) {
-      kk.style.imageRendering = (0, xk.I)(mk.pixelated)
+    function aF(FF, LF) {
+      FF.style.imageRendering = (0, ZF.J)(LF.pixelated)
     }
 
-    function Pk(kk, mk) {
-      const Gk = (0, ck.n)("appManagerUpdated|clientEscMenuOptions", (() => {
-          Rk(kk, Mk()), mk()
+    function RF(FF, LF) {
+      const yF = (0, UF.l)("appManagerUpdated|clientEscMenuOptions", (() => {
+          aF(FF, AF()), LF()
         })),
-        Qk = (0, Jk.H)(mk),
-        hk = (0, dk.q)(mk);
-      return lk(), Xk.add(mk), () => {
-        Gk(), Qk(), hk(), Xk.delete(mk)
+        EF = (0, uF.y)(LF),
+        VF = (0, HF.x)(LF);
+      return vF(), GF.add(LF), () => {
+        yF(), EF(), VF(), GF.delete(LF)
       }
     }
   },
-  44224: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => nk,
-      f: () => Xk,
-      i: () => Sk,
-      k: () => Uk,
-      l: () => Kk,
-      m: () => pk,
-      p: () => Ok,
-      q: () => Yk,
-      u: () => tk,
-      y: () => Bk,
-      z: () => Ek
+  44311: (FF, LF, yF) => {
+    yF.d(LF, {
+      C: () => WF,
+      e: () => CF,
+      g: () => GF,
+      k: () => kF,
+      l: () => eF,
+      p: () => mF,
+      q: () => QF,
+      s: () => cF,
+      u: () => KF,
+      x: () => zF,
+      z: () => BF
     });
-    var Qk = Gk(3363),
-      hk = Gk(5919),
-      ck = Gk(5934),
-      xk = Gk(44231);
-    const Hk = 8388608,
-      Jk = 65536;
-    const dk = 1e3,
-      Zk = 3e4,
-      jk = xk.d,
-      Mk = 2,
-      nk = 6e4,
-      ek = 2;
-    class Xk extends Error {
-      constructor(kk, mk, Gk) {
-        super(`${"fetch"===kk?"fetching":"decoding"} ${mk} failed`, Gk), this.stage = kk, this.source = mk, this.name = "ShellImageError"
+    var EF = yF(3371),
+      VF = yF(5899),
+      UF = yF(5922),
+      ZF = yF(44317);
+    const pF = 8388608,
+      uF = 65536;
+    const HF = 1e3,
+      NF = 3e4,
+      rF = ZF.c,
+      AF = 2,
+      CF = 6e4,
+      JF = 2;
+    class GF extends Error {
+      constructor(FF, LF, yF) {
+        super(`${"fetch"===FF?"fetching":"decoding"} ${LF} failed`, yF), this.stage = FF, this.source = LF, this.name = "ShellImageError"
       }
     }
-    async function Uk(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Qk.H,
-        Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return qk(await gk(kk, mk), "string" === typeof kk ? kk : null, Gk)
+    async function eF(FF) {
+      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EF.A,
+        yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return MF(await bF(FF, LF), "string" === typeof FF ? FF : null, yF)
     }
-    async function gk(kk, mk) {
-      if ("string" !== typeof kk) return kk;
+    async function bF(FF, LF) {
+      if ("string" !== typeof FF) return FF;
       try {
-        return await mk(kk)
-      } catch (Gk) {
-        throw new Xk("fetch", kk, {
-          cause: Gk
+        return await LF(FF)
+      } catch (yF) {
+        throw new GF("fetch", FF, {
+          cause: yF
         })
       }
     }
-    let lk = null;
+    let vF = null;
 
-    function pk(kk) {
-      lk = kk
+    function QF(FF) {
+      vF = FF
     }
-    async function qk(kk, mk, Gk) {
-      const Qk = lk,
-        hk = null === Qk ? 0 : performance.now();
-      let ck, xk = 0;
+    async function MF(FF, LF, yF) {
+      const EF = vF,
+        VF = null === EF ? 0 : performance.now();
+      let UF, ZF = 0;
       try {
-        const mk = new Blob([kk.slice()], {
+        const LF = new Blob([FF.slice()], {
             type: "image/png"
           }),
-          hk = createImageBitmap(mk, {
+          VF = createImageBitmap(LF, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            imageOrientation: Gk
+            imageOrientation: yF
           });
-        xk = null === Qk ? 0 : performance.now(), ck = await hk
-      } catch (Hk) {
-        throw new Xk("decode", null !== mk && void 0 !== mk ? mk : `${kk.byteLength} bytes`, {
-          cause: Hk
+        ZF = null === EF ? 0 : performance.now(), UF = await VF
+      } catch (pF) {
+        throw new GF("decode", null !== LF && void 0 !== LF ? LF : `${FF.byteLength} bytes`, {
+          cause: pF
         })
       }
-      if (null !== Qk) try {
-        Qk({
-          url: mk,
-          bytes: kk.byteLength,
-          width: ck.width,
-          height: ck.height,
-          startMs: hk,
-          returnedMs: xk,
+      if (null !== EF) try {
+        EF({
+          url: LF,
+          bytes: FF.byteLength,
+          width: UF.width,
+          height: UF.height,
+          startMs: VF,
+          returnedMs: ZF,
           resolvedMs: performance.now()
         })
-      } catch (Jk) {
-        console.warn("an image decode listener threw", Jk)
+      } catch (uF) {
+        console.warn("an image decode listener threw", uF)
       }
-      return ck
+      return UF
     }
-    async function Ck(kk, mk, Gk) {
-      const Qk = URL.createObjectURL(new Blob([kk.slice()], {
+    async function wF(FF, LF, yF) {
+      const EF = URL.createObjectURL(new Blob([FF.slice()], {
         type: "image/png"
       }));
       try {
-        const kk = new Image;
-        return kk.src = Qk, await kk.decode(), await createImageBitmap(kk, {
+        const FF = new Image;
+        return FF.src = EF, await FF.decode(), await createImageBitmap(FF, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
-          imageOrientation: Gk
+          imageOrientation: yF
         })
-      } catch (hk) {
-        throw new Xk("decode", null !== mk && void 0 !== mk ? mk : `${kk.byteLength} bytes`, {
-          cause: hk
+      } catch (VF) {
+        throw new GF("decode", null !== LF && void 0 !== LF ? LF : `${FF.byteLength} bytes`, {
+          cause: VF
         })
       } finally {
-        URL.revokeObjectURL(Qk)
+        URL.revokeObjectURL(EF)
       }
     }
-    let Rk = null;
-    const Pk = new Map;
-    let Lk = 1;
-    const ik = new Map;
-    const Ik = new Map,
-      Tk = new Map;
-    let vk = null;
+    let aF = null;
+    const RF = new Map;
+    let qF = 1;
+    const gF = new Map;
+    const fF = new Map,
+      tF = new Map;
+    let XF = null;
 
-    function Sk(kk) {
-      var mk;
-      if (Rk = kk, null !== kk) {
-        null === (mk = kk.cV) || void 0 === mk || mk.call(kk, ak);
-        for (const [mk, Gk] of Pk) uk(kk, mk, Gk);
-        Pk.clear()
+    function kF(FF) {
+      var LF;
+      if (aF = FF, null !== FF) {
+        null === (LF = FF.p_) || void 0 === LF || LF.call(FF, IF);
+        for (const [LF, yF] of RF) PF(FF, LF, yF);
+        RF.clear()
       }
     }
 
-    function uk(kk, mk, Gk) {
-      ik.has(mk) && void 0 !== kk.YV ? kk.YV(mk, Gk) : kk.jV(mk, Gk)
+    function PF(FF, LF, yF) {
+      gF.has(LF) && void 0 !== FF.A_ ? FF.A_(LF, yF) : FF.N_(LF, yF)
     }
 
-    function Dk(kk, mk) {
-      Rk ? uk(Rk, kk, mk) : Pk.set(kk, mk)
+    function nF(FF, LF) {
+      aF ? PF(aF, FF, LF) : RF.set(FF, LF)
     }
 
-    function ak(kk) {
-      const mk = ik.get(kk);
-      void 0 !== mk && (mk.wanted = !0, wk(kk, mk))
+    function IF(FF) {
+      const LF = gF.get(FF);
+      void 0 !== LF && (LF.wanted = !0, DF(FF, LF))
     }
 
-    function wk(kk, mk) {
-      if (mk.trying || !mk.wanted || ik.get(kk) !== mk) return;
-      const Gk = function(kk) {
-        const mk = null === kk.rederive && "function" === typeof Image && "undefined" !== typeof URL && "function" === typeof URL.createObjectURL,
-          Gk = mk && kk.failures >= ek && kk.failures % 2 === 0 ? "image" : "blob";
-        if (kk.unsettled[Gk] < Mk) return Gk;
-        const Qk = "image" === Gk ? "blob" : "image";
-        return ("blob" === Qk || mk) && kk.unsettled[Qk] < Mk ? Qk : null
-      }(mk);
-      null !== Gk ? (mk.trying = !0, (0, xk.r)((Qk => {
-        ik.get(kk) === mk && mk.wanted ? function(kk, mk, Gk, Qk) {
-          mk.unsettled[Gk]++;
-          let hk = !1;
-          const ck = setTimeout((() => {
-              Jk(new Error(`unsettled after ${jk} ms`))
-            }), jk),
-            Hk = () => !hk && (hk = !0, clearTimeout(ck), mk.trying = !1, Qk(), !0),
-            Jk = Gk => {
-              Hk() && ik.get(kk) === mk && mk.wanted && (mk.failures++, (0, xk.k)(), 1 === mk.failures && console.warn(`shellImages: decoding image ${kk} again failed; trying again until it decodes`, Gk), setTimeout((() => {
-                wk(kk, mk)
-              }), Math.min(dk * 2 ** (mk.failures - 1), Zk)))
+    function DF(FF, LF) {
+      if (LF.trying || !LF.wanted || gF.get(FF) !== LF) return;
+      const yF = function(FF) {
+        const LF = null === FF.rederive && "function" === typeof Image && "undefined" !== typeof URL && "function" === typeof URL.createObjectURL,
+          yF = LF && FF.failures >= JF && FF.failures % 2 === 0 ? "image" : "blob";
+        if (FF.unsettled[yF] < AF) return yF;
+        const EF = "image" === yF ? "blob" : "image";
+        return ("blob" === EF || LF) && FF.unsettled[EF] < AF ? EF : null
+      }(LF);
+      null !== yF ? (LF.trying = !0, (0, ZF.q)((EF => {
+        gF.get(FF) === LF && LF.wanted ? function(FF, LF, yF, EF) {
+          LF.unsettled[yF]++;
+          let VF = !1;
+          const UF = setTimeout((() => {
+              uF(new Error(`unsettled after ${rF} ms`))
+            }), rF),
+            pF = () => !VF && (VF = !0, clearTimeout(UF), LF.trying = !1, EF(), !0),
+            uF = yF => {
+              pF() && gF.get(FF) === LF && LF.wanted && (LF.failures++, (0, ZF.j)(), 1 === LF.failures && console.warn(`shellImages: decoding image ${FF} again failed; trying again until it decodes`, yF), setTimeout((() => {
+                DF(FF, LF)
+              }), Math.min(HF * 2 ** (LF.failures - 1), NF)))
             };
-          let Mk = !0;
-          const ek = () => {
-              Mk && (Mk = !1, mk.unsettled[Gk]--, mk.blocked && (mk.blocked = !1, wk(kk, mk)))
+          let AF = !0;
+          const JF = () => {
+              AF && (AF = !1, LF.unsettled[yF]--, LF.blocked && (LF.blocked = !1, DF(FF, LF)))
             },
-            Xk = setTimeout(ek, nk),
-            Uk = () => {
-              clearTimeout(Xk), ek()
+            GF = setTimeout(JF, CF),
+            eF = () => {
+              clearTimeout(GF), JF()
             };
-          (async function(kk, mk) {
-            if (null !== kk.rederive) return kk.rederive();
-            return ("image" === mk ? Ck : qk)(kk.bytes, kk.url, kk.orientation)
-          })(mk, Gk).then((Gk => {
-            Hk(), ik.get(kk) === mk && mk.wanted ? (mk.wanted = !1, mk.failures = 0, (0, xk.l)(), Dk(kk, Gk)) : Gk.close(), Uk()
-          }), (kk => {
-            Jk(kk), Uk()
+          (async function(FF, LF) {
+            if (null !== FF.rederive) return FF.rederive();
+            return ("image" === LF ? wF : MF)(FF.bytes, FF.url, FF.orientation)
+          })(LF, yF).then((yF => {
+            pF(), gF.get(FF) === LF && LF.wanted ? (LF.wanted = !1, LF.failures = 0, (0, ZF.l)(), nF(FF, yF)) : yF.close(), eF()
+          }), (FF => {
+            uF(FF), eF()
           }))
-        }(kk, mk, Gk, Qk) : (mk.trying = !1, Qk())
-      }))) : mk.blocked = !0
+        }(FF, LF, yF, EF) : (LF.trying = !1, EF())
+      }))) : LF.blocked = !0
     }
 
-    function Ek() {
-      var kk;
-      return "function" === typeof(null === (kk = Rk) || void 0 === kk ? void 0 : kk.kmk)
+    function WF() {
+      var FF;
+      return "function" === typeof(null === (FF = aF) || void 0 === FF ? void 0 : FF.XLF)
     }
 
-    function Yk(kk, mk, Gk) {
-      const Qk = Rk;
-      if (void 0 === (null === Qk || void 0 === Qk ? void 0 : Qk.kmk)) return null;
-      const hk = Lk++;
-      return Qk.kmk(hk, mk, Gk, kk), hk
+    function KF(FF, LF, yF) {
+      const EF = aF;
+      if (void 0 === (null === EF || void 0 === EF ? void 0 : EF.XLF)) return null;
+      const VF = qF++;
+      return EF.XLF(VF, LF, yF, FF), VF
     }
 
-    function Ok(kk, mk, Gk, Qk) {
-      const hk = Lk++;
-      if ((0, ck.j)()) {
-        const ck = kk.width * kk.height * 4;
-        ik.set(hk, {
-          bytes: mk,
-          rederive: Gk,
-          decodedBytes: ck,
-          url: Qk,
+    function cF(FF, LF, yF, EF) {
+      const VF = qF++;
+      if ((0, UF.h)()) {
+        const UF = FF.width * FF.height * 4;
+        gF.set(VF, {
+          bytes: LF,
+          rederive: yF,
+          decodedBytes: UF,
+          url: EF,
           orientation: "none",
           wanted: !1,
           trying: !1,
@@ -356,65 +356,65 @@ export const modules = {
           },
           blocked: !1,
           failures: 0
-        }), (0, xk.p)(mk.byteLength, ck)
+        }), (0, ZF.m)(LF.byteLength, UF)
       }
-      return Dk(hk, kk), hk
+      return nF(VF, FF), VF
     }
-    async function Kk(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Qk.H,
-        hk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        ck = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-      if (ck && "string" === typeof mk && function() {
-          if (null === vk) {
+    async function mF(FF, LF) {
+      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : EF.A,
+        VF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        UF = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      if (UF && "string" === typeof LF && function() {
+          if (null === XF) {
             if ("undefined" === typeof window) return !1;
-            let kk = new URLSearchParams(window.location.search).get("labAtlasReuse");
-            if (null === kk) try {
-              kk = window.localStorage.getItem("labAtlasReuse")
+            let FF = new URLSearchParams(window.location.search).get("labAtlasReuse");
+            if (null === FF) try {
+              FF = window.localStorage.getItem("labAtlasReuse")
             } catch {}
-            vk = "off" !== kk
+            XF = "off" !== FF
           }
-          return vk
+          return XF
         }()) {
-        const Qk = function(kk, mk, Gk, Qk) {
-          const hk = `${Gk} ${kk}`,
-            ck = Ik.get(hk);
-          if (void 0 === ck) {
-            const ck = {
-              key: hk,
-              holders: new Set([Qk]),
-              loaded: bk(kk, mk, Gk, !0)
+        const EF = function(FF, LF, yF, EF) {
+          const VF = `${yF} ${FF}`,
+            UF = fF.get(VF);
+          if (void 0 === UF) {
+            const UF = {
+              key: VF,
+              holders: new Set([EF]),
+              loaded: hF(FF, LF, yF, !0)
             };
-            return Ik.set(hk, ck), ck.loaded.then((kk => {
-              Tk.set(kk.id, ck)
+            return fF.set(VF, UF), UF.loaded.then((FF => {
+              tF.set(FF.id, UF)
             }), (() => {
-              Ik.get(hk) === ck && Ik.delete(hk)
-            })), ck.loaded
+              fF.get(VF) === UF && fF.delete(VF)
+            })), UF.loaded
           }
-          if (ck.holders.has(Qk)) return null;
-          return ck.holders.add(Qk), ck.loaded.catch((() => bk(kk, mk, Gk, !0)))
-        }(mk, Gk, hk, kk);
-        if (null !== Qk) return Qk
+          if (UF.holders.has(EF)) return null;
+          return UF.holders.add(EF), UF.loaded.catch((() => hF(FF, LF, yF, !0)))
+        }(LF, yF, VF, FF);
+        if (null !== EF) return EF
       }
-      return bk(mk, Gk, hk, ck)
+      return hF(LF, yF, VF, UF)
     }
-    async function bk(kk, mk, Gk, Qk) {
-      const dk = "string" === typeof kk ? kk : null,
-        Zk = await gk(kk, mk),
-        jk = await qk(Zk, dk, Gk),
+    async function hF(FF, LF, yF, EF) {
+      const HF = "string" === typeof FF ? FF : null,
+        NF = await bF(FF, LF),
+        rF = await MF(NF, HF, yF),
         {
-          width: Mk,
-          height: nk
-        } = jk,
-        ek = Lk++,
-        Xk = Mk * nk * 4;
-      if (Qk && Xk >= ((0, hk.i)() ? Jk : Hk) || (0, ck.j)()) {
-        const kk = 0 === Zk.byteOffset && Zk.byteLength === Zk.buffer.byteLength ? Zk : Zk.slice();
-        ik.set(ek, {
-          bytes: kk,
+          width: AF,
+          height: CF
+        } = rF,
+        JF = qF++,
+        GF = AF * CF * 4;
+      if (EF && GF >= ((0, VF.f)() ? uF : pF) || (0, UF.h)()) {
+        const FF = 0 === NF.byteOffset && NF.byteLength === NF.buffer.byteLength ? NF : NF.slice();
+        gF.set(JF, {
+          bytes: FF,
           rederive: null,
-          decodedBytes: Xk,
-          url: dk,
-          orientation: Gk,
+          decodedBytes: GF,
+          url: HF,
+          orientation: yF,
           wanted: !1,
           trying: !1,
           unsettled: {
@@ -423,38 +423,38 @@ export const modules = {
           },
           blocked: !1,
           failures: 0
-        }), (0, xk.p)(kk.byteLength, Xk)
+        }), (0, ZF.m)(FF.byteLength, GF)
       }
-      return Dk(ek, jk), {
-        id: ek,
-        width: Mk,
-        height: nk
+      return nF(JF, rF), {
+        id: JF,
+        width: AF,
+        height: CF
       }
     }
 
-    function tk(kk, mk) {
-      const Gk = Tk.get(mk);
-      void 0 !== Gk && (!Gk.holders.delete(kk) || Gk.holders.size > 0) || Nk(mk)
+    function zF(FF, LF) {
+      const yF = tF.get(LF);
+      void 0 !== yF && (!yF.holders.delete(FF) || yF.holders.size > 0) || oF(LF)
     }
 
-    function Bk(kk) {
-      const mk = Tk.get(kk);
-      void 0 !== mk && mk.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${kk} is shared: releaseHeldImage releases it once its last holder does`) : Nk(kk)
+    function BF(FF) {
+      const LF = tF.get(FF);
+      void 0 !== LF && LF.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${FF} is shared: releaseHeldImage releases it once its last holder does`) : oF(FF)
     }
 
-    function Nk(kk) {
-      var mk;
-      const Gk = Tk.get(kk);
-      void 0 !== Gk && (Tk.delete(kk), Ik.get(Gk.key) === Gk && Ik.delete(Gk.key)),
-        function(kk) {
-          const mk = ik.get(kk);
-          void 0 !== mk && (ik.delete(kk), (0, xk.p)(mk.bytes.byteLength, mk.decodedBytes, -1))
-        }(kk);
-      const Qk = Pk.get(kk);
-      if (Qk) return Qk.close(), void Pk.delete(kk);
-      null === (mk = Rk) || void 0 === mk || mk.tV(kk)
+    function oF(FF) {
+      var LF;
+      const yF = tF.get(FF);
+      void 0 !== yF && (tF.delete(FF), fF.get(yF.key) === yF && fF.delete(yF.key)),
+        function(FF) {
+          const LF = gF.get(FF);
+          void 0 !== LF && (gF.delete(FF), (0, ZF.m)(LF.bytes.byteLength, LF.decodedBytes, -1))
+        }(FF);
+      const EF = RF.get(FF);
+      if (EF) return EF.close(), void RF.delete(FF);
+      null === (LF = aF) || void 0 === LF || LF.J_(FF)
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

@@ -1,30 +1,30 @@
 export const id = 75;
 export const ids = [75];
 export const modules = {
-  7568: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      D: () => Lk,
-      E: () => lk,
-      G: () => ck,
-      K: () => gk,
-      O: () => pk,
-      c: () => Jk,
-      e: () => dk,
-      f: () => Zk,
-      h: () => Qk,
-      i: () => Xk,
-      j: () => Hk,
-      m: () => jk,
-      p: () => Mk,
-      q: () => hk,
-      s: () => nk,
-      u: () => Uk,
-      w: () => xk,
-      x: () => ek,
-      y: () => qk,
-      z: () => Ck
+  7567: (FF, LF, yF) => {
+    yF.d(LF, {
+      B: () => eF,
+      F: () => ZF,
+      H: () => JF,
+      J: () => MF,
+      N: () => wF,
+      O: () => qF,
+      R: () => vF,
+      S: () => UF,
+      V: () => bF,
+      W: () => QF,
+      c: () => uF,
+      d: () => HF,
+      e: () => NF,
+      h: () => EF,
+      l: () => GF,
+      n: () => pF,
+      p: () => rF,
+      r: () => AF,
+      v: () => VF,
+      x: () => CF
     });
-    const Qk = {
+    const EF = {
         NO_ERROR: 0,
         POINTS: 0,
         ARRAY_BUFFER: 34962,
@@ -104,96 +104,96 @@ export const modules = {
         FLOAT_MAT3: 35675,
         FLOAT_MAT4: 35676
       },
-      hk = "_vs2fs_location0";
+      VF = "_vs2fs_location0";
 
-    function ck(kk) {
-      return kk.replace(`\nvec3 ${hk} = vec3(0);\n`, `\nout vec3 ${hk};\n`)
+    function UF(FF) {
+      return FF.replace(`\nvec3 ${VF} = vec3(0);\n`, `\nout vec3 ${VF};\n`)
     }
-    const xk = 0,
-      Hk = 4,
-      Jk = 6,
-      dk = [0, 1, 2, 0, 2, 3],
-      Zk = 2048,
-      jk = 4,
-      Mk = 256,
-      nk = 64,
-      ek = 268435456,
-      Xk = 65536,
-      Uk = /^#version [^\n]*\/\/ program (\S+)$/m;
+    const ZF = 0,
+      pF = 4,
+      uF = 6,
+      HF = [0, 1, 2, 0, 2, 3],
+      NF = 2048,
+      rF = 4,
+      AF = 256,
+      CF = 64,
+      JF = 268435456,
+      GF = 65536,
+      eF = /^#version [^\n]*\/\/ program (\S+)$/m;
 
-    function gk(kk) {
-      return null === kk.name ? `#${kk.id}` : `#${kk.id} ${kk.name}`
+    function bF(FF) {
+      return null === FF.name ? `#${FF.id}` : `#${FF.id} ${FF.name}`
     }
-    const lk = [],
-      pk = new WeakMap,
-      qk = new WeakMap,
-      Ck = {
+    const vF = [],
+      QF = new WeakMap,
+      MF = new WeakMap,
+      wF = {
         context: null,
         inProbe: !1,
         pendingCheck: null,
         shadowBytes: 0,
         uncopied: 0
       };
-    let Rk = 1;
-    const Pk = new WeakMap;
+    let aF = 1;
+    const RF = new WeakMap;
 
-    function Lk(kk) {
-      if (null === kk) return 0;
-      let mk = Pk.get(kk);
-      return void 0 === mk && (mk = Rk++, Pk.set(kk, mk)), mk
+    function qF(FF) {
+      if (null === FF) return 0;
+      let LF = RF.get(FF);
+      return void 0 === LF && (LF = aF++, RF.set(FF, LF)), LF
     }
   },
-  7571: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => hk,
-      d: () => ck,
-      f: () => xk,
-      h: () => Hk
+  7575: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => VF,
+      h: () => UF,
+      j: () => ZF,
+      l: () => pF
     });
-    var Qk = Gk(7574);
-    const hk = 20,
-      ck = 24,
-      xk = Reflect.apply;
+    var EF = yF(7578);
+    const VF = 20,
+      UF = 24,
+      ZF = Reflect.apply;
 
-    function Hk(kk, mk, Gk) {
-      if (!kk) return;
-      const hk = kk[mk];
-      if ("function" === typeof hk) {
-        const ck = Gk(hk);
-        kk[mk] = ck, (0, Qk.m)(ck, hk)
+    function pF(FF, LF, yF) {
+      if (!FF) return;
+      const VF = FF[LF];
+      if ("function" === typeof VF) {
+        const UF = yF(VF);
+        FF[LF] = UF, (0, EF.m)(UF, VF)
       }
     }
   },
-  55353: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      startStallDebug: () => Rm
+  55380: (FF, LF, yF) => {
+    yF.d(LF, {
+      startStallDebug: () => aL
     });
-    var Qk = Gk(7791),
-      hk = Gk(1612),
-      ck = Gk(6911),
-      xk = Gk(7568),
-      Hk = Gk(7571);
-    const Jk = 5121,
-      dk = 5120,
-      Zk = 5125,
-      jk = 5124,
-      Mk = 5126,
-      nk = 32819,
-      ek = 32820,
-      Xk = 33635,
-      Uk = 33640,
-      gk = 35899,
-      lk = 35902,
-      pk = 34042,
-      qk = 36269,
-      Ck = 33319,
-      Rk = 33320,
-      Pk = 6410,
-      Lk = 6407,
-      ik = 36248,
-      Ik = 6408,
-      Tk = 36249,
-      vk = new Map([
+    var EF = yF(7760),
+      VF = yF(1669),
+      UF = yF(6935),
+      ZF = yF(7567),
+      pF = yF(7575);
+    const uF = 5121,
+      HF = 5120,
+      NF = 5125,
+      rF = 5124,
+      AF = 5126,
+      CF = 32819,
+      JF = 32820,
+      GF = 33635,
+      eF = 33640,
+      bF = 35899,
+      vF = 35902,
+      QF = 34042,
+      MF = 36269,
+      wF = 33319,
+      aF = 33320,
+      RF = 6410,
+      qF = 6407,
+      gF = 36248,
+      fF = 6408,
+      tF = 36249,
+      XF = new Map([
         [33321, 1],
         [33330, 1],
         [33329, 1],
@@ -227,141 +227,141 @@ export const modules = {
         [36168, 1]
       ]);
 
-    function Sk(kk, mk) {
-      switch (mk) {
-        case nk:
-        case ek:
-        case Xk:
+    function kF(FF, LF) {
+      switch (LF) {
+        case CF:
+        case JF:
+        case GF:
           return 2;
-        case Uk:
-        case gk:
-        case lk:
-        case pk:
+        case eF:
+        case bF:
+        case vF:
+        case QF:
           return 4;
-        case qk:
+        case MF:
           return 8
       }
-      return (mk === Jk || mk === dk ? 1 : mk === Mk || mk === Zk || mk === jk ? 4 : 2) * function(kk) {
-        switch (kk) {
-          case Ck:
-          case Rk:
-          case Pk:
+      return (LF === uF || LF === HF ? 1 : LF === AF || LF === NF || LF === rF ? 4 : 2) * function(FF) {
+        switch (FF) {
+          case wF:
+          case aF:
+          case RF:
             return 2;
-          case Lk:
-          case ik:
+          case qF:
+          case gF:
             return 3;
-          case Ik:
-          case Tk:
+          case fF:
+          case tF:
             return 4;
           default:
             return 1
         }
-      }(kk)
+      }(FF)
     }
 
-    function uk(kk) {
-      var mk;
-      return null !== (mk = vk.get(kk)) && void 0 !== mk ? mk : 4
+    function PF(FF) {
+      var LF;
+      return null !== (LF = XF.get(FF)) && void 0 !== LF ? LF : 4
     }
 
-    function Dk(kk, mk, Gk, Qk) {
-      let hk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        ck = 0;
-      for (let xk = 0; xk < Math.max(1, mk); xk++) ck += Math.max(1, Gk >> xk) * Math.max(1, Qk >> xk) * hk;
-      return ck * uk(kk)
+    function nF(FF, LF, yF, EF) {
+      let VF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+        UF = 0;
+      for (let ZF = 0; ZF < Math.max(1, LF); ZF++) UF += Math.max(1, yF >> ZF) * Math.max(1, EF >> ZF) * VF;
+      return UF * PF(FF)
     }
 
-    function ak(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      if (kk instanceof ArrayBuffer) return kk.byteLength;
-      if (!ArrayBuffer.isView(kk)) return 0;
-      const Qk = "BYTES_PER_ELEMENT" in kk ? kk.BYTES_PER_ELEMENT : 1,
-        hk = kk.byteLength / Qk,
-        ck = Gk > 0 ? Gk : hk - mk;
-      return Math.max(0, ck) * Qk
+    function IF(FF) {
+      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      if (FF instanceof ArrayBuffer) return FF.byteLength;
+      if (!ArrayBuffer.isView(FF)) return 0;
+      const EF = "BYTES_PER_ELEMENT" in FF ? FF.BYTES_PER_ELEMENT : 1,
+        VF = FF.byteLength / EF,
+        UF = yF > 0 ? yF : VF - LF;
+      return Math.max(0, UF) * EF
     }
 
-    function wk(kk) {
-      return "number" === typeof kk ? kk : 0
+    function DF(FF) {
+      return "number" === typeof FF ? FF : 0
     }
 
-    function Ek(kk, mk, Gk, Qk, hk) {
-      var ck, xk, Hk;
-      const Jk = function(kk) {
-          var mk, Gk, Qk, hk, ck, xk, Hk, Jk;
-          if ("object" !== typeof kk || null === kk || ArrayBuffer.isView(kk)) return null;
-          const dk = null !== (mk = null === (Gk = kk.constructor) || void 0 === Gk ? void 0 : Gk.name) && void 0 !== mk ? mk : "image",
-            Zk = kk,
-            jk = null !== (Qk = null !== (hk = null !== (ck = Zk.naturalWidth) && void 0 !== ck ? ck : Zk.videoWidth) && void 0 !== hk ? hk : Zk.displayWidth) && void 0 !== Qk ? Qk : Zk.width,
-            Mk = null !== (xk = null !== (Hk = null !== (Jk = Zk.naturalHeight) && void 0 !== Jk ? Jk : Zk.videoHeight) && void 0 !== Hk ? Hk : Zk.displayHeight) && void 0 !== xk ? xk : Zk.height;
-          return "number" !== typeof jk || "number" !== typeof Mk ? null : {
-            kind: dk,
-            width: jk,
-            height: Mk
+    function WF(FF, LF, yF, EF, VF) {
+      var UF, ZF, pF;
+      const uF = function(FF) {
+          var LF, yF, EF, VF, UF, ZF, pF, uF;
+          if ("object" !== typeof FF || null === FF || ArrayBuffer.isView(FF)) return null;
+          const HF = null !== (LF = null === (yF = FF.constructor) || void 0 === yF ? void 0 : yF.name) && void 0 !== LF ? LF : "image",
+            NF = FF,
+            rF = null !== (EF = null !== (VF = null !== (UF = NF.naturalWidth) && void 0 !== UF ? UF : NF.videoWidth) && void 0 !== VF ? VF : NF.displayWidth) && void 0 !== EF ? EF : NF.width,
+            AF = null !== (ZF = null !== (pF = null !== (uF = NF.naturalHeight) && void 0 !== uF ? uF : NF.videoHeight) && void 0 !== pF ? pF : NF.displayHeight) && void 0 !== ZF ? ZF : NF.height;
+          return "number" !== typeof rF || "number" !== typeof AF ? null : {
+            kind: HF,
+            width: rF,
+            height: AF
           }
-        }(kk),
-        dk = "number" === typeof Qk ? Qk : null !== (ck = null === Jk || void 0 === Jk ? void 0 : Jk.width) && void 0 !== ck ? ck : 0,
-        Zk = "number" === typeof hk ? hk : null !== (xk = null === Jk || void 0 === Jk ? void 0 : Jk.height) && void 0 !== xk ? xk : 0;
+        }(FF),
+        HF = "number" === typeof EF ? EF : null !== (UF = null === uF || void 0 === uF ? void 0 : uF.width) && void 0 !== UF ? UF : 0,
+        NF = "number" === typeof VF ? VF : null !== (ZF = null === uF || void 0 === uF ? void 0 : uF.height) && void 0 !== ZF ? ZF : 0;
       return {
-        bytes: dk * Zk * Sk(wk(mk), wk(Gk)),
+        bytes: HF * NF * kF(DF(LF), DF(yF)),
         alloc: 0,
-        w: dk,
-        h: Zk,
-        kind: null !== (Hk = null === Jk || void 0 === Jk ? void 0 : Jk.kind) && void 0 !== Hk ? Hk : "image"
+        w: HF,
+        h: NF,
+        kind: null !== (pF = null === uF || void 0 === uF ? void 0 : uF.kind) && void 0 !== pF ? pF : "image"
       }
     }
 
-    function Yk(kk, mk, Gk, Qk, hk, ck) {
-      const xk = wk(mk),
-        Hk = wk(Gk),
-        Jk = xk * Hk * Math.max(1, wk(Qk)) * Sk(wk(hk), wk(ck));
-      return null === kk || void 0 === kk ? {
+    function KF(FF, LF, yF, EF, VF, UF) {
+      const ZF = DF(LF),
+        pF = DF(yF),
+        uF = ZF * pF * Math.max(1, DF(EF)) * kF(DF(VF), DF(UF));
+      return null === FF || void 0 === FF ? {
         bytes: 0,
-        alloc: Jk,
-        w: xk,
-        h: Hk,
+        alloc: uF,
+        w: ZF,
+        h: pF,
         kind: ""
-      } : "number" === typeof kk ? {
-        bytes: Jk,
+      } : "number" === typeof FF ? {
+        bytes: uF,
         alloc: 0,
-        w: xk,
-        h: Hk,
+        w: ZF,
+        h: pF,
         kind: "unpackBuffer"
-      } : ArrayBuffer.isView(kk) ? {
-        bytes: Jk,
+      } : ArrayBuffer.isView(FF) ? {
+        bytes: uF,
         alloc: 0,
-        w: xk,
-        h: Hk,
+        w: ZF,
+        h: pF,
         kind: ""
-      } : Ek(kk, hk, ck, xk, Hk)
+      } : WF(FF, VF, UF, ZF, pF)
     }
 
-    function Ok(kk, mk, Gk) {
+    function cF(FF, LF, yF) {
       return {
-        bytes: "number" === typeof kk ? kk : ak(kk),
+        bytes: "number" === typeof FF ? FF : IF(FF),
         alloc: 0,
-        w: wk(mk),
-        h: wk(Gk),
+        w: DF(LF),
+        h: DF(yF),
         kind: "compressed"
       }
     }
 
-    function Kk(kk, mk, Gk, Qk) {
+    function mF(FF, LF, yF, EF) {
       return {
-        bytes: ak(kk, wk(Gk), wk(Qk)),
-        alloc: mk,
+        bytes: IF(FF, DF(yF), DF(EF)),
+        alloc: LF,
         w: null,
         h: null,
         kind: ""
       }
     }
-    class bk {
-      constructor(kk, mk) {
-        this.cols = kk, this.max = mk, this.rows = [], this.dropped = 0
+    class hF {
+      constructor(FF, LF) {
+        this.cols = FF, this.max = LF, this.rows = [], this.dropped = 0
       }
-      push(kk) {
-        return this.rows.length >= this.max ? (this.dropped++, !1) : (this.rows.push(kk), !0)
+      push(FF) {
+        return this.rows.length >= this.max ? (this.dropped++, !1) : (this.rows.push(FF), !0)
       }
       toJSON() {
         return {
@@ -372,25 +372,25 @@ export const modules = {
       }
     }
 
-    function tk(kk, mk) {
-      return kk.indexOf(mk)
+    function zF(FF, LF) {
+      return FF.indexOf(LF)
     }
 
-    function Bk(kk) {
-      return Math.round(10 * kk) / 10
+    function BF(FF) {
+      return Math.round(10 * FF) / 10
     }
-    const Nk = 5e3,
-      Wk = ["at", "tag", "wj", "w", "h", "bytes", "callMs"],
-      Vk = ["at", "key", "pipe"],
-      zk = ["row", "key", "issued", "read", "statusMs", "drawnBefore", "firstDrawAt"],
-      Ak = tk(zk, "read"),
-      yk = tk(zk, "statusMs"),
-      Fk = tk(zk, "drawnBefore"),
-      fk = tk(zk, "firstDrawAt");
-    class rk {
+    const oF = 5e3,
+      sF = ["at", "tag", "er", "w", "h", "bytes", "callMs"],
+      SF = ["at", "key", "pipe"],
+      lF = ["row", "key", "issued", "read", "statusMs", "drawnBefore", "firstDrawAt"],
+      OF = zF(lF, "read"),
+      jF = zF(lF, "statusMs"),
+      YF = zF(lF, "drawnBefore"),
+      xF = zF(lF, "firstDrawAt");
+    class TF {
       constructor() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => performance.now();
-        this.now = kk, this.frame = {
+        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => performance.now();
+        this.now = FF, this.frame = {
           draws: 0,
           binds: 0,
           newPipes: 0,
@@ -410,13 +410,13 @@ export const modules = {
           readbacks: 0,
           clears: 0,
           flushes: 0
-        }, this.ups = new bk(Wk, Nk), this.pipes = new bk(Vk, Nk), this.links = new bk(zk, Nk), this.labelled = 0, this.linksPending = 0, this.main = null, this.onTargetSwitch = null, this.onBigUpload = null, this.labels = new WeakMap, this.sources = new WeakMap, this.attached = new WeakMap, this.programs = new WeakMap, this.drawn = new WeakSet, this.nextProgram = 1, this.program = null, this.unit = 0, this.textures = new Map, this.buffers = new Map, this.vao = null, this.elements = new WeakMap, this.defaultElements = null, this.drawTarget = null
+        }, this.ups = new hF(sF, oF), this.pipes = new hF(SF, oF), this.links = new hF(lF, oF), this.labelled = 0, this.linksPending = 0, this.main = null, this.onTargetSwitch = null, this.onBigUpload = null, this.labels = new WeakMap, this.sources = new WeakMap, this.attached = new WeakMap, this.programs = new WeakMap, this.drawn = new WeakSet, this.nextProgram = 1, this.program = null, this.unit = 0, this.textures = new Map, this.buffers = new Map, this.vao = null, this.elements = new WeakMap, this.defaultElements = null, this.drawTarget = null
       }
-      counted(kk) {
-        return null === this.main || kk === this.main
+      counted(FF) {
+        return null === this.main || FF === this.main
       }
       takeFrame() {
-        const kk = this.frame;
+        const FF = this.frame;
         return this.frame = {
           draws: 0,
           binds: 0,
@@ -427,7 +427,7 @@ export const modules = {
           readbacks: 0,
           clears: 0,
           flushes: 0
-        }, kk
+        }, FF
       }
       resetPass() {
         this.pass = {
@@ -442,255 +442,255 @@ export const modules = {
           flushes: 0
         }
       }
-      install(kk) {
-        const mk = (mk, Gk) => {
-          sk(kk, mk, ((kk, mk, Qk) => (this.counted(kk) && Gk(kk, mk), (0, Hk.f)(Qk, kk, mk))))
+      install(FF) {
+        const LF = (LF, yF) => {
+          iF(FF, LF, ((FF, LF, EF) => (this.counted(FF) && yF(FF, LF), (0, pF.j)(EF, FF, LF))))
         };
-        sk(kk, "fenceSync", ((kk, mk, Gk) => (this.main = kk, (0, Hk.f)(Gk, kk, mk))));
-        for (const Gk of ["createTexture", "createBuffer"]) sk(kk, Gk, ((kk, mk, Gk) => {
-          var Qk;
-          const hk = (0, Hk.f)(Gk, kk, mk),
-            ck = null === (Qk = window.bloxdRenderDebug) || void 0 === Qk ? void 0 : Qk.stallLabel;
-          return null !== hk && "object" === typeof hk && ck && (this.labels.set(hk, ck), this.labelled++), hk
+        iF(FF, "fenceSync", ((FF, LF, yF) => (this.main = FF, (0, pF.j)(yF, FF, LF))));
+        for (const yF of ["createTexture", "createBuffer"]) iF(FF, yF, ((FF, LF, yF) => {
+          var EF;
+          const VF = (0, pF.j)(yF, FF, LF),
+            UF = null === (EF = window.bloxdRenderDebug) || void 0 === EF ? void 0 : EF.stallLabel;
+          return null !== VF && "object" === typeof VF && UF && (this.labels.set(VF, UF), this.labelled++), VF
         }));
-        mk("activeTexture", ((kk, mk) => {
-          let [Gk] = mk;
-          this.unit = Gk - xk.h.TEXTURE0
-        })), mk("bindTexture", ((kk, mk) => {
-          let [Gk, Qk] = mk;
-          this.frame.binds++, this.textures.set(65536 * this.unit + Gk, Qk)
+        LF("activeTexture", ((FF, LF) => {
+          let [yF] = LF;
+          this.unit = yF - ZF.h.TEXTURE0
+        })), LF("bindTexture", ((FF, LF) => {
+          let [yF, EF] = LF;
+          this.frame.binds++, this.textures.set(65536 * this.unit + yF, EF)
         }));
-        for (const Gk of ["bindBuffer", "bindBufferBase", "bindBufferRange"]) mk(Gk, ((kk, mk) => {
+        for (const yF of ["bindBuffer", "bindBufferBase", "bindBufferRange"]) LF(yF, ((FF, LF) => {
           this.frame.binds++;
-          const Qk = "bindBuffer" === Gk ? mk[1] : mk[2];
-          mk[0] === xk.h.ELEMENT_ARRAY_BUFFER ? null === this.vao ? this.defaultElements = Qk : this.elements.set(this.vao, Qk) : this.buffers.set(mk[0], Qk)
+          const EF = "bindBuffer" === yF ? LF[1] : LF[2];
+          LF[0] === ZF.h.ELEMENT_ARRAY_BUFFER ? null === this.vao ? this.defaultElements = EF : this.elements.set(this.vao, EF) : this.buffers.set(LF[0], EF)
         }));
-        mk("bindVertexArray", ((kk, mk) => {
-          let [Gk] = mk;
-          this.frame.binds++, this.vao = null !== Gk && void 0 !== Gk ? Gk : null
-        })), mk("bindSampler", (() => {
+        LF("bindVertexArray", ((FF, LF) => {
+          let [yF] = LF;
+          this.frame.binds++, this.vao = null !== yF && void 0 !== yF ? yF : null
+        })), LF("bindSampler", (() => {
           this.frame.binds++
-        })), mk("useProgram", ((kk, mk) => {
-          let [Gk] = mk;
-          this.frame.binds++, this.program = null !== Gk && void 0 !== Gk ? Gk : null
-        })), mk("bindFramebuffer", ((kk, mk) => {
-          let [Gk, Qk] = mk;
-          if (this.frame.binds++, Gk !== xk.h.FRAMEBUFFER && Gk !== xk.h.DRAW_FRAMEBUFFER) return;
-          const hk = null !== Qk && void 0 !== Qk ? Qk : null;
-          var ck;
-          hk !== this.drawTarget && (null === (ck = this.onTargetSwitch) || void 0 === ck || ck.call(this, kk));
-          this.drawTarget = hk
+        })), LF("useProgram", ((FF, LF) => {
+          let [yF] = LF;
+          this.frame.binds++, this.program = null !== yF && void 0 !== yF ? yF : null
+        })), LF("bindFramebuffer", ((FF, LF) => {
+          let [yF, EF] = LF;
+          if (this.frame.binds++, yF !== ZF.h.FRAMEBUFFER && yF !== ZF.h.DRAW_FRAMEBUFFER) return;
+          const VF = null !== EF && void 0 !== EF ? EF : null;
+          var UF;
+          VF !== this.drawTarget && (null === (UF = this.onTargetSwitch) || void 0 === UF || UF.call(this, FF));
+          this.drawTarget = VF
         }));
-        for (const Gk of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced", "drawRangeElements"]) mk(Gk, (() => {
+        for (const yF of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced", "drawRangeElements"]) LF(yF, (() => {
           this.draw()
         }));
-        for (const Gk of ["clear", "clearBufferfv", "clearBufferiv", "clearBufferuiv", "clearBufferfi"]) mk(Gk, (() => {
+        for (const yF of ["clear", "clearBufferfv", "clearBufferiv", "clearBufferuiv", "clearBufferfi"]) LF(yF, (() => {
           this.frame.clears++, this.pass.clears++
         }));
-        mk("flush", (() => {
+        LF("flush", (() => {
           this.frame.flushes++
         }));
-        for (const Gk of ["readPixels", "getBufferSubData"]) mk(Gk, (() => {
+        for (const yF of ["readPixels", "getBufferSubData"]) LF(yF, (() => {
           this.frame.readbacks++
         }));
-        this.installAllocations(mk), this.installUploads(kk), this.installLinks(kk, mk), sk(kk, "getExtension", ((kk, mk, Gk) => {
-          const Qk = (0, Hk.f)(Gk, kk, mk);
-          return "WEBGL_multi_draw" === mk[0] && null !== Qk && "object" === typeof Qk && this.wrapMultiDraw(kk, Qk), Qk
+        this.installAllocations(LF), this.installUploads(FF), this.installLinks(FF, LF), iF(FF, "getExtension", ((FF, LF, yF) => {
+          const EF = (0, pF.j)(yF, FF, LF);
+          return "WEBGL_multi_draw" === LF[0] && null !== EF && "object" === typeof EF && this.wrapMultiDraw(FF, EF), EF
         }))
       }
       draw() {
-        var kk, mk;
+        var FF, LF;
         this.frame.draws++, this.pass.draws++;
-        const Gk = this.program;
-        if (null === Gk || this.drawn.has(Gk)) return;
-        this.drawn.add(Gk), this.frame.newPipes++, this.pass.newPipes++;
-        const Qk = Bk(this.now()),
-          hk = this.programs.get(Gk);
-        null !== hk && void 0 !== hk && hk.link && null === hk.link[fk] && (hk.link[fk] = Qk), this.pipes.push([Qk, null !== (kk = null === hk || void 0 === hk ? void 0 : hk.name) && void 0 !== kk ? kk : "?", null !== (mk = null === hk || void 0 === hk ? void 0 : hk.id) && void 0 !== mk ? mk : 0])
+        const yF = this.program;
+        if (null === yF || this.drawn.has(yF)) return;
+        this.drawn.add(yF), this.frame.newPipes++, this.pass.newPipes++;
+        const EF = BF(this.now()),
+          VF = this.programs.get(yF);
+        null !== VF && void 0 !== VF && VF.link && null === VF.link[xF] && (VF.link[xF] = EF), this.pipes.push([EF, null !== (FF = null === VF || void 0 === VF ? void 0 : VF.name) && void 0 !== FF ? FF : "?", null !== (LF = null === VF || void 0 === VF ? void 0 : VF.id) && void 0 !== LF ? LF : 0])
       }
-      wrapMultiDraw(kk, mk) {
-        var Gk = this;
-        const Qk = mk;
-        if (!Qk.bloxdStall) {
-          Qk.bloxdStall = !0;
-          for (const hk of ["multiDrawArraysWEBGL", "multiDrawElementsWEBGL", "multiDrawArraysInstancedWEBGL", "multiDrawElementsInstancedWEBGL"]) {
-            const ck = Qk[hk];
-            "function" === typeof ck && (Qk[hk] = function() {
-              Gk.counted(kk) && Gk.draw();
-              for (var Qk = arguments.length, hk = new Array(Qk), xk = 0; xk < Qk; xk++) hk[xk] = arguments[xk];
-              return (0, Hk.f)(ck, mk, hk)
+      wrapMultiDraw(FF, LF) {
+        var yF = this;
+        const EF = LF;
+        if (!EF.bloxdStall) {
+          EF.bloxdStall = !0;
+          for (const VF of ["multiDrawArraysWEBGL", "multiDrawElementsWEBGL", "multiDrawArraysInstancedWEBGL", "multiDrawElementsInstancedWEBGL"]) {
+            const UF = EF[VF];
+            "function" === typeof UF && (EF[VF] = function() {
+              yF.counted(FF) && yF.draw();
+              for (var EF = arguments.length, VF = new Array(EF), ZF = 0; ZF < EF; ZF++) VF[ZF] = arguments[ZF];
+              return (0, pF.j)(UF, LF, VF)
             })
           }
         }
       }
-      installAllocations(kk) {
-        kk("texStorage2D", ((kk, mk) => {
-          const [, Gk, Qk, hk, ck] = mk;
-          this.frame.allocBytes += Dk(Qk, Gk, hk, ck)
-        })), kk("texStorage3D", ((kk, mk) => {
-          const [, Gk, Qk, hk, ck, xk] = mk;
-          this.frame.allocBytes += Dk(Qk, Gk, hk, ck, xk)
-        })), kk("renderbufferStorage", ((kk, mk) => {
-          const [, Gk, Qk, hk] = mk;
-          this.frame.allocBytes += Qk * hk * uk(Gk)
-        })), kk("renderbufferStorageMultisample", ((kk, mk) => {
-          const [, Gk, Qk, hk, ck] = mk;
-          this.frame.allocBytes += Math.max(1, Gk) * hk * ck * uk(Qk)
+      installAllocations(FF) {
+        FF("texStorage2D", ((FF, LF) => {
+          const [, yF, EF, VF, UF] = LF;
+          this.frame.allocBytes += nF(EF, yF, VF, UF)
+        })), FF("texStorage3D", ((FF, LF) => {
+          const [, yF, EF, VF, UF, ZF] = LF;
+          this.frame.allocBytes += nF(EF, yF, VF, UF, ZF)
+        })), FF("renderbufferStorage", ((FF, LF) => {
+          const [, yF, EF, VF] = LF;
+          this.frame.allocBytes += EF * VF * PF(yF)
+        })), FF("renderbufferStorageMultisample", ((FF, LF) => {
+          const [, yF, EF, VF, UF] = LF;
+          this.frame.allocBytes += Math.max(1, yF) * VF * UF * PF(EF)
         }))
       }
-      installUploads(kk) {
-        const mk = (mk, Gk) => {
-          sk(kk, mk, ((kk, Qk, hk) => {
-            if (!this.counted(kk)) return (0, Hk.f)(hk, kk, Qk);
-            const ck = this.now(),
-              xk = (0, Hk.f)(hk, kk, Qk);
-            return this.uploaded(mk, Qk, Gk(Qk), ck, this.now() - ck), xk
+      installUploads(FF) {
+        const LF = (LF, yF) => {
+          iF(FF, LF, ((FF, EF, VF) => {
+            if (!this.counted(FF)) return (0, pF.j)(VF, FF, EF);
+            const UF = this.now(),
+              ZF = (0, pF.j)(VF, FF, EF);
+            return this.uploaded(LF, EF, yF(EF), UF, this.now() - UF), ZF
           }))
         };
-        mk("texImage2D", (kk => 6 === kk.length ? Ek(kk[5], kk[3], kk[4]) : Yk(kk[8], kk[3], kk[4], 1, kk[6], kk[7]))), mk("texSubImage2D", (kk => 7 === kk.length ? Ek(kk[6], kk[4], kk[5]) : Yk(kk[8], kk[4], kk[5], 1, kk[6], kk[7]))), mk("texImage3D", (kk => Yk(kk[9], kk[3], kk[4], kk[5], kk[7], kk[8]))), mk("texSubImage3D", (kk => Yk(kk[10], kk[5], kk[6], kk[7], kk[8], kk[9]))), mk("compressedTexImage2D", (kk => Ok(kk[6], kk[3], kk[4]))), mk("compressedTexSubImage2D", (kk => Ok(kk[7], kk[4], kk[5]))), mk("bufferData", (kk => "number" === typeof kk[1] ? Kk(0, kk[1]) : Kk(kk[1], 0, kk[3], kk[4]))), mk("bufferSubData", (kk => Kk(kk[2], 0, kk[3], kk[4])))
+        LF("texImage2D", (FF => 6 === FF.length ? WF(FF[5], FF[3], FF[4]) : KF(FF[8], FF[3], FF[4], 1, FF[6], FF[7]))), LF("texSubImage2D", (FF => 7 === FF.length ? WF(FF[6], FF[4], FF[5]) : KF(FF[8], FF[4], FF[5], 1, FF[6], FF[7]))), LF("texImage3D", (FF => KF(FF[9], FF[3], FF[4], FF[5], FF[7], FF[8]))), LF("texSubImage3D", (FF => KF(FF[10], FF[5], FF[6], FF[7], FF[8], FF[9]))), LF("compressedTexImage2D", (FF => cF(FF[6], FF[3], FF[4]))), LF("compressedTexSubImage2D", (FF => cF(FF[7], FF[4], FF[5]))), LF("bufferData", (FF => "number" === typeof FF[1] ? mF(0, FF[1]) : mF(FF[1], 0, FF[3], FF[4]))), LF("bufferSubData", (FF => mF(FF[2], 0, FF[3], FF[4])))
       }
-      uploaded(kk, mk, Gk, Qk, hk) {
-        if (this.frame.allocBytes += Gk.alloc, 0 !== Gk.bytes) {
-          if (this.frame.upCalls++, this.frame.upBytes += Gk.bytes, this.pass.upBytes += Gk.bytes, Gk.bytes >= 65536 || hk >= 10) {
-            const ck = this.tagOf(kk, mk[0]);
-            this.ups.push([Bk(Qk), ck, Gk.kind ? `${kk}:${Gk.kind}` : kk, Gk.w, Gk.h, Gk.bytes, Bk(hk)])
+      uploaded(FF, LF, yF, EF, VF) {
+        if (this.frame.allocBytes += yF.alloc, 0 !== yF.bytes) {
+          if (this.frame.upCalls++, this.frame.upBytes += yF.bytes, this.pass.upBytes += yF.bytes, yF.bytes >= 65536 || VF >= 10) {
+            const UF = this.tagOf(FF, LF[0]);
+            this.ups.push([BF(EF), UF, yF.kind ? `${FF}:${yF.kind}` : FF, yF.w, yF.h, yF.bytes, BF(VF)])
           }
-          var ck;
-          if (Gk.bytes >= 1048576) null === (ck = this.onBigUpload) || void 0 === ck || ck.call(this)
+          var UF;
+          if (yF.bytes >= 1048576) null === (UF = this.onBigUpload) || void 0 === UF || UF.call(this)
         }
       }
-      tagOf(kk, mk) {
-        let Gk;
-        if (kk.startsWith("buffer")) Gk = mk !== xk.h.ELEMENT_ARRAY_BUFFER ? this.buffers.get(mk) : null === this.vao ? this.defaultElements : this.elements.get(this.vao);
+      tagOf(FF, LF) {
+        let yF;
+        if (FF.startsWith("buffer")) yF = LF !== ZF.h.ELEMENT_ARRAY_BUFFER ? this.buffers.get(LF) : null === this.vao ? this.defaultElements : this.elements.get(this.vao);
         else {
-          const kk = mk > xk.h.TEXTURE_CUBE_MAP && mk <= xk.h.TEXTURE_CUBE_MAP + 7 ? xk.h.TEXTURE_CUBE_MAP : mk;
-          Gk = this.textures.get(65536 * this.unit + kk)
+          const FF = LF > ZF.h.TEXTURE_CUBE_MAP && LF <= ZF.h.TEXTURE_CUBE_MAP + 7 ? ZF.h.TEXTURE_CUBE_MAP : LF;
+          yF = this.textures.get(65536 * this.unit + FF)
         }
-        return Gk && this.labels.get(Gk) || "?"
+        return yF && this.labels.get(yF) || "?"
       }
-      installLinks(kk, mk) {
-        mk("shaderSource", ((kk, mk) => {
-          let [Gk, Qk] = mk;
-          "string" === typeof Qk && this.sources.set(Gk, Qk)
-        })), mk("attachShader", ((kk, mk) => {
-          var Gk;
-          let [Qk, hk] = mk;
-          const ck = null !== (Gk = this.attached.get(Qk)) && void 0 !== Gk ? Gk : [];
-          ck.push(hk), this.attached.set(Qk, ck)
-        })), mk("linkProgram", ((kk, mk) => {
-          var Gk;
-          let [Qk] = mk;
-          const hk = null !== (Gk = this.programs.get(Qk)) && void 0 !== Gk ? Gk : {
+      installLinks(FF, LF) {
+        LF("shaderSource", ((FF, LF) => {
+          let [yF, EF] = LF;
+          "string" === typeof EF && this.sources.set(yF, EF)
+        })), LF("attachShader", ((FF, LF) => {
+          var yF;
+          let [EF, VF] = LF;
+          const UF = null !== (yF = this.attached.get(EF)) && void 0 !== yF ? yF : [];
+          UF.push(VF), this.attached.set(EF, UF)
+        })), LF("linkProgram", ((FF, LF) => {
+          var yF;
+          let [EF] = LF;
+          const VF = null !== (yF = this.programs.get(EF)) && void 0 !== yF ? yF : {
             id: this.nextProgram++,
-            name: this.nameOf(Qk),
+            name: this.nameOf(EF),
             link: null
           };
-          this.programs.set(Qk, hk), hk.link && null === hk.link[Ak] && this.linksPending--, hk.link = [hk.id, hk.name, Bk(this.now()), null, null, 0, null], this.linksPending++, this.links.push(hk.link)
-        })), sk(kk, "getProgramParameter", ((kk, mk, Gk) => {
-          var Qk;
-          const hk = mk[1] === xk.h.LINK_STATUS && this.counted(kk) ? this.programs.get(mk[0]) : void 0;
-          if (null !== (null === hk || void 0 === hk || null === (Qk = hk.link) || void 0 === Qk ? void 0 : Qk[Ak])) return (0, Hk.f)(Gk, kk, mk);
-          const ck = this.now(),
-            Jk = (0, Hk.f)(Gk, kk, mk),
-            dk = this.now(),
-            Zk = hk.link;
-          return Zk[Ak] = Bk(dk), Zk[yk] = Bk(dk - ck), Zk[Fk] = null === Zk[fk] ? 0 : 1, this.linksPending--, Jk
+          this.programs.set(EF, VF), VF.link && null === VF.link[OF] && this.linksPending--, VF.link = [VF.id, VF.name, BF(this.now()), null, null, 0, null], this.linksPending++, this.links.push(VF.link)
+        })), iF(FF, "getProgramParameter", ((FF, LF, yF) => {
+          var EF;
+          const VF = LF[1] === ZF.h.LINK_STATUS && this.counted(FF) ? this.programs.get(LF[0]) : void 0;
+          if (null !== (null === VF || void 0 === VF || null === (EF = VF.link) || void 0 === EF ? void 0 : EF[OF])) return (0, pF.j)(yF, FF, LF);
+          const UF = this.now(),
+            uF = (0, pF.j)(yF, FF, LF),
+            HF = this.now(),
+            NF = VF.link;
+          return NF[OF] = BF(HF), NF[jF] = BF(HF - UF), NF[YF] = null === NF[xF] ? 0 : 1, this.linksPending--, uF
         }))
       }
-      nameOf(kk) {
-        for (const hk of null !== (mk = this.attached.get(kk)) && void 0 !== mk ? mk : []) {
-          var mk, Gk, Qk;
-          const kk = null === (Gk = xk.u.exec(null !== (Qk = this.sources.get(hk)) && void 0 !== Qk ? Qk : "")) || void 0 === Gk ? void 0 : Gk[1];
-          if (kk) return kk
+      nameOf(FF) {
+        for (const VF of null !== (LF = this.attached.get(FF)) && void 0 !== LF ? LF : []) {
+          var LF, yF, EF;
+          const FF = null === (yF = ZF.B.exec(null !== (EF = this.sources.get(VF)) && void 0 !== EF ? EF : "")) || void 0 === yF ? void 0 : yF[1];
+          if (FF) return FF
         }
         return "?"
       }
     }
 
-    function sk(kk, mk, Gk) {
-      (0, Hk.h)(kk, mk, (kk => function() {
-        for (var mk = arguments.length, Qk = new Array(mk), hk = 0; hk < mk; hk++) Qk[hk] = arguments[hk];
-        return Gk(this, Qk, kk)
+    function iF(FF, LF, yF) {
+      (0, pF.l)(FF, LF, (FF => function() {
+        for (var LF = arguments.length, EF = new Array(LF), VF = 0; VF < LF; VF++) EF[VF] = arguments[VF];
+        return yF(this, EF, FF)
       }))
     }
-    const km = 37143;
-    class mm {
-      constructor(kk) {
-        this.fenceSync = kk, this.pending = [], this.polls = 0, this.lateDone = 0, this.skipped = 0
+    const dF = 37143;
+    class FL {
+      constructor(FF) {
+        this.fenceSync = FF, this.pending = [], this.polls = 0, this.lateDone = 0, this.skipped = 0
       }
-      put(kk, mk, Gk) {
+      put(FF, LF, yF) {
         if (this.pending.length >= 256) return this.skipped++, !1;
-        const Qk = this.fenceSync(kk);
-        return null === Qk ? (this.skipped++, !1) : (this.pending.push({
-          gl: kk,
-          sync: Qk,
-          row: mk,
-          doneCol: Gk
+        const EF = this.fenceSync(FF);
+        return null === EF ? (this.skipped++, !1) : (this.pending.push({
+          gl: FF,
+          sync: EF,
+          row: LF,
+          doneCol: yF
         }), !0)
       }
-      poll(kk, mk) {
+      poll(FF, LF) {
         if (0 === this.pending.length) return;
         this.polls++;
-        const Gk = null === mk || kk - mk > 8;
-        let Qk = 0;
-        for (const hk of this.pending) {
-          if (hk.gl.isContextLost()) {
-            Qk++;
+        const yF = null === LF || FF - LF > 8;
+        let EF = 0;
+        for (const VF of this.pending) {
+          if (VF.gl.isContextLost()) {
+            EF++;
             continue
           }
-          const mk = hk.gl.getSyncParameter(hk.sync, 37140);
-          if (37144 === mk) break;
-          37145 === mk ? (hk.row[hk.doneCol] = Bk(kk), hk.row[hk.doneCol + 1] = Gk ? 1 : 0, Gk && this.lateDone++, hk.gl.deleteSync(hk.sync), Qk++) : (hk.row[hk.doneCol + 1] = -1, Qk++)
+          const LF = VF.gl.getSyncParameter(VF.sync, 37140);
+          if (37144 === LF) break;
+          37145 === LF ? (VF.row[VF.doneCol] = BF(FF), VF.row[VF.doneCol + 1] = yF ? 1 : 0, yF && this.lateDone++, VF.gl.deleteSync(VF.sync), EF++) : (VF.row[VF.doneCol + 1] = -1, EF++)
         }
-        this.pending.splice(0, Qk)
+        this.pending.splice(0, EF)
       }
       dropAll() {
-        for (const kk of this.pending) kk.gl.isContextLost() || kk.gl.deleteSync(kk.sync);
+        for (const FF of this.pending) FF.gl.isContextLost() || FF.gl.deleteSync(FF.sync);
         this.pending.length = 0
       }
     }
 
-    function Gm(kk) {
-      return mk => {
-        Reflect.apply(kk, mk, [])
+    function LL(FF) {
+      return LF => {
+        Reflect.apply(FF, LF, [])
       }
     }
-    const Qm = ["due", "ran", "n"];
-    class hm {
-      constructor(kk, mk) {
-        this.clock = kk, this.pC = mk, this.rows = new bk(Qm, 2e4), this.timer = null, this.due = 0, this.stopAtMs = 1 / 0, this.lastRan = null, this.run = null, this.kM = () => {
-          const kk = this.clock.now();
-          this.keep(this.due, kk);
-          const mk = this.lastRan;
-          this.lastRan = kk, this.pC(kk, mk), kk >= this.stopAtMs ? this.timer = null : this.schedule()
+    const yL = ["due", "ran", "n"];
+    class EL {
+      constructor(FF, LF) {
+        this.clock = FF, this.rM = LF, this.rows = new hF(yL, 2e4), this.timer = null, this.due = 0, this.stopAtMs = 1 / 0, this.lastRan = null, this.run = null, this.Kr = () => {
+          const FF = this.clock.now();
+          this.keep(this.due, FF);
+          const LF = this.lastRan;
+          this.lastRan = FF, this.rM(FF, LF), FF >= this.stopAtMs ? this.timer = null : this.schedule()
         }
       }
-      start(kk) {
-        this.stopAtMs = kk, null === this.timer && (this.lastRan = null, this.run = null, this.schedule())
+      start(FF) {
+        this.stopAtMs = FF, null === this.timer && (this.lastRan = null, this.run = null, this.schedule())
       }
-      stopAt(kk) {
-        this.stopAtMs = kk
+      stopAt(FF) {
+        this.stopAtMs = FF
       }
       stop() {
         null !== this.timer && (this.clock.clearTimeout(this.timer), this.timer = null)
       }
       schedule() {
-        this.due = this.clock.now() + 4, this.timer = this.clock.setTimeout(this.kM, 4)
+        this.due = this.clock.now() + 4, this.timer = this.clock.setTimeout(this.Kr, 4)
       }
-      keep(kk, mk) {
-        const Gk = mk - kk <= 2;
-        if (Gk && null !== this.run) return this.run[1] = Bk(mk), void this.run[2]++;
-        const Qk = [Bk(kk), Bk(mk), 1];
-        this.run = this.rows.push(Qk) && Gk ? Qk : null
+      keep(FF, LF) {
+        const yF = LF - FF <= 2;
+        if (yF && null !== this.run) return this.run[1] = BF(LF), void this.run[2]++;
+        const EF = [BF(FF), BF(LF), 1];
+        this.run = this.rows.push(EF) && yF ? EF : null
       }
     }
-    var cm = Gk(1636);
-    const xm = 40,
-      Hm = ["startTime", "duration", "blockingDuration", "renderStart", "styleAndLayoutStart", "scriptsDropped", "scripts"],
-      Jm = ["name", "invoker", "invokerType", "sourceURL", "sourceFunctionName", "sourceCharPosition", "startTime", "executionStart", "duration", "forcedStyleAndLayoutDuration", "pauseDuration"];
-    class dm extends bk {
+    var VL = yF(1697);
+    const UL = 40,
+      ZL = ["startTime", "duration", "blockingDuration", "renderStart", "styleAndLayoutStart", "scriptsDropped", "scripts"],
+      pL = ["name", "invoker", "invokerType", "sourceURL", "sourceFunctionName", "sourceCharPosition", "startTime", "executionStart", "duration", "forcedStyleAndLayoutDuration", "pauseDuration"];
+    class uL extends hF {
       constructor() {
-        super(Hm, 6e3), this.scriptCols = Jm, this.supported = !1
+        super(ZL, 6e3), this.scriptCols = pL, this.supported = !1
       }
       toJSON() {
         return {
@@ -701,152 +701,152 @@ export const modules = {
       }
     }
 
-    function Zm(kk) {
-      const mk = String(null !== kk && void 0 !== kk ? kk : ""),
-        Gk = mk.search(/[?#]/);
-      return (Gk < 0 ? mk : mk.slice(0, Gk)).slice(0, 300)
+    function HL(FF) {
+      const LF = String(null !== FF && void 0 !== FF ? FF : ""),
+        yF = LF.search(/[?#]/);
+      return (yF < 0 ? LF : LF.slice(0, yF)).slice(0, 300)
     }
 
-    function jm(kk) {
-      const mk = String(null !== kk && void 0 !== kk ? kk : "");
-      return (/^[a-z][a-z0-9+.-]*:\/\//i.test(mk) ? Zm(mk) : mk).slice(0, 200)
+    function NL(FF) {
+      const LF = String(null !== FF && void 0 !== FF ? FF : "");
+      return (/^[a-z][a-z0-9+.-]*:\/\//i.test(LF) ? HL(LF) : LF).slice(0, 200)
     }
 
-    function Mm(kk) {
-      return "number" === typeof kk ? Bk(kk) : null
+    function rL(FF) {
+      return "number" === typeof FF ? BF(FF) : null
     }
 
-    function nm() {
-      const kk = new dm;
-      return kk.supported = null !== (0, cm.e)("long-animation-frame", (mk => {
-        kk.push(function(kk) {
-          const mk = Array.from(kk.scripts);
-          return [Mm(kk.startTime), Mm(kk.duration), Mm(kk.blockingDuration), Mm(kk.renderStart), Mm(kk.styleAndLayoutStart), Math.max(0, mk.length - xm), mk.slice(0, xm).map((kk => {
-            var mk, Gk, Qk, hk;
-            return [String(null !== (mk = kk.name) && void 0 !== mk ? mk : "").slice(0, 80), jm(kk.invoker), String(null !== (Gk = kk.invokerType) && void 0 !== Gk ? Gk : ""), Zm(kk.sourceURL), String(null !== (Qk = kk.sourceFunctionName) && void 0 !== Qk ? Qk : "").slice(0, 120), null !== (hk = kk.sourceCharPosition) && void 0 !== hk ? hk : null, Mm(kk.startTime), Mm(kk.executionStart), Mm(kk.duration), Mm(kk.forcedStyleAndLayoutDuration), Mm(kk.pauseDuration)]
+    function AL() {
+      const FF = new uL;
+      return FF.supported = null !== (0, VL.c)("long-animation-frame", (LF => {
+        FF.push(function(FF) {
+          const LF = Array.from(FF.scripts);
+          return [rL(FF.startTime), rL(FF.duration), rL(FF.blockingDuration), rL(FF.renderStart), rL(FF.styleAndLayoutStart), Math.max(0, LF.length - UL), LF.slice(0, UL).map((FF => {
+            var LF, yF, EF, VF;
+            return [String(null !== (LF = FF.name) && void 0 !== LF ? LF : "").slice(0, 80), NL(FF.invoker), String(null !== (yF = FF.invokerType) && void 0 !== yF ? yF : ""), HL(FF.sourceURL), String(null !== (EF = FF.sourceFunctionName) && void 0 !== EF ? EF : "").slice(0, 120), null !== (VF = FF.sourceCharPosition) && void 0 !== VF ? VF : null, rL(FF.startTime), rL(FF.executionStart), rL(FF.duration), rL(FF.forcedStyleAndLayoutDuration), rL(FF.pauseDuration)]
           }))]
-        }(mk))
-      })), kk
+        }(LF))
+      })), FF
     }
-    const em = 12e4,
-      Xm = ["f", "raf", "sub", "done", "doneLate", "draws", "binds", "newPipes", "upCalls", "upBytes", "allocBytes", "readbacks", "linksPending", "ahead"],
-      Um = ["f", "seg", "sub", "done", "doneLate", "draws", "newPipes", "upBytes"],
-      gm = tk(Xm, "sub"),
-      lm = tk(Xm, "done"),
-      pm = tk(Um, "f"),
-      qm = tk(Um, "done");
-    class Cm {
-      constructor(kk, mk, Gk, Qk, hk) {
-        this.gl = kk, this.clock = Gk, this.options = hk, this.record = void 0, this.fences = void 0, this.heartbeat = void 0, this.until = null, this.framesSinceView = null, this.lastFenced = null, this.segsThisFrame = [], this.watchedNow = null, this.uploadOwed = !1, this.kM = (kk, mk) => {
-          this.fences.poll(kk, mk), null !== this.until && kk >= this.until && this.endCapture()
-        }, this.targetSwitch = kk => {
-          if (null === this.until || kk !== this.gl.main || this.segsThisFrame.length >= 32) return;
+    const CL = 12e4,
+      JL = ["f", "raf", "sub", "done", "doneLate", "draws", "binds", "newPipes", "upCalls", "upBytes", "allocBytes", "readbacks", "linksPending", "ahead"],
+      GL = ["f", "seg", "sub", "done", "doneLate", "draws", "newPipes", "upBytes"],
+      eL = zF(JL, "sub"),
+      bL = zF(JL, "done"),
+      vL = zF(GL, "f"),
+      QL = zF(GL, "done");
+    class ML {
+      constructor(FF, LF, yF, EF, VF) {
+        this.gl = FF, this.clock = yF, this.options = VF, this.record = void 0, this.fences = void 0, this.heartbeat = void 0, this.until = null, this.framesSinceView = null, this.lastFenced = null, this.segsThisFrame = [], this.watchedNow = null, this.uploadOwed = !1, this.Kr = (FF, LF) => {
+          this.fences.poll(FF, LF), null !== this.until && FF >= this.until && this.endCapture()
+        }, this.targetSwitch = FF => {
+          if (null === this.until || FF !== this.gl.main || this.segsThisFrame.length >= 32) return;
           if (!this.options.segFences || !this.uploadOwed && !this.watched()) return;
-          const mk = this.gl.pass;
-          if (mk.draws + mk.clears + mk.upBytes === 0 || kk.isContextLost()) return;
-          const Gk = [null, this.segsThisFrame.length, Bk(this.clock.now()), null, null, mk.draws, mk.newPipes, mk.upBytes];
-          this.fences.put(kk, Gk, qm) && (this.gl.resetPass(), this.uploadOwed = !1, this.segsThisFrame.push(Gk), this.record.segs.push(Gk))
+          const LF = this.gl.pass;
+          if (LF.draws + LF.clears + LF.upBytes === 0 || FF.isContextLost()) return;
+          const yF = [null, this.segsThisFrame.length, BF(this.clock.now()), null, null, LF.draws, LF.newPipes, LF.upBytes];
+          this.fences.put(FF, yF, QL) && (this.gl.resetPass(), this.uploadOwed = !1, this.segsThisFrame.push(yF), this.record.segs.push(yF))
         }, this.bigUpload = () => {
           null !== this.until && null !== this.gl.main && (this.uploadOwed = !0)
-        }, this.fences = new mm(mk), this.heartbeat = new hm(Gk, this.kM), kk.onTargetSwitch = this.targetSwitch, kk.onBigUpload = this.bigUpload;
-        const ck = this.fences;
+        }, this.fences = new FL(LF), this.heartbeat = new EL(yF, this.Kr), FF.onTargetSwitch = this.targetSwitch, FF.onBigUpload = this.bigUpload;
+        const UF = this.fences;
         this.record = {
           version: 1,
-          segFences: hk.segFences,
+          segFences: VF.segFences,
           get labelled() {
-            return kk.labelled
+            return FF.labelled
           },
           joined: [],
           view: null,
           until: null,
-          frames: new bk(Xm, 12e3),
-          segs: new bk(Um, 4e4),
-          ups: kk.ups,
-          pipes: kk.pipes,
-          links: kk.links,
+          frames: new hF(JL, 12e3),
+          segs: new hF(GL, 4e4),
+          ups: FF.ups,
+          pipes: FF.pipes,
+          links: FF.links,
           ticks: this.heartbeat.rows,
           poll: {
             everyMs: 4,
             get n() {
-              return ck.polls
+              return UF.polls
             },
             get lateN() {
-              return ck.lateDone
+              return UF.lateDone
             },
             get skipped() {
-              return ck.skipped
+              return UF.skipped
             }
           },
-          loaf: Qk
+          loaf: EF
         }
       }
       joined() {
-        const kk = this.clock.now();
-        this.record.joined.push(Bk(kk)), this.setUntil(kk + em), this.heartbeat.start(kk + em)
+        const FF = this.clock.now();
+        this.record.joined.push(BF(FF)), this.setUntil(FF + CL), this.heartbeat.start(FF + CL)
       }
       view() {
-        const kk = this.clock.now();
-        this.record.view = Bk(kk), this.framesSinceView = 0, null !== this.until && (this.setUntil(kk + 25e3), this.heartbeat.stopAt(kk + 25e3))
+        const FF = this.clock.now();
+        this.record.view = BF(FF), this.framesSinceView = 0, null !== this.until && (this.setUntil(FF + 25e3), this.heartbeat.stopAt(FF + 25e3))
       }
-      frame(kk, mk) {
-        const Gk = this.gl.takeFrame(),
-          hk = this.gl.main,
-          ck = this.segsThisFrame;
+      frame(FF, LF) {
+        const yF = this.gl.takeFrame(),
+          VF = this.gl.main,
+          UF = this.segsThisFrame;
         this.segsThisFrame = [], this.watchedNow = null, null !== this.framesSinceView && this.framesSinceView++;
-        const xk = kk.headerWord(Qk.R.FrameIndex);
-        for (const Qk of ck) Qk[pm] = xk;
+        const ZF = FF.headerWord(EF.M.FrameIndex);
+        for (const EF of UF) EF[vL] = ZF;
         if (null === this.until) return void this.gl.resetPass();
-        const Hk = kk.headerWord(Qk.R.Pacing) & Qk.hb.AheadMask,
-          Jk = [xk, Bk(mk), null, null, null, Gk.draws, Gk.binds, Gk.newPipes, Gk.upCalls];
-        Jk.push(Gk.upBytes, Gk.allocBytes, Gk.readbacks, this.gl.linksPending, Hk);
-        if ((Gk.draws + Gk.clears + Gk.upCalls + Gk.binds > 0 || this.uploadOwed) && null !== hk && !hk.isContextLost()) {
-          const kk = Bk(this.clock.now());
-          this.fences.put(hk, Jk, lm) && (Jk[gm] = kk, this.lastFenced = Jk, Gk.flushes > 0 && this.options.flush(hk))
+        const pF = FF.headerWord(EF.M.Pacing) & EF.cb.AheadMask,
+          uF = [ZF, BF(LF), null, null, null, yF.draws, yF.binds, yF.newPipes, yF.upCalls];
+        uF.push(yF.upBytes, yF.allocBytes, yF.readbacks, this.gl.linksPending, pF);
+        if ((yF.draws + yF.clears + yF.upCalls + yF.binds > 0 || this.uploadOwed) && null !== VF && !VF.isContextLost()) {
+          const FF = BF(this.clock.now());
+          this.fences.put(VF, uF, bL) && (uF[eL] = FF, this.lastFenced = uF, yF.flushes > 0 && this.options.flush(VF))
         }
-        this.gl.resetPass(), this.uploadOwed = !1, this.record.frames.push(Jk)
+        this.gl.resetPass(), this.uploadOwed = !1, this.record.frames.push(uF)
       }
       endCapture() {
         this.until = null, this.heartbeat.stop(), this.fences.dropAll(), this.lastFenced = null, this.uploadOwed = !1
       }
-      setUntil(kk) {
-        this.until = kk, this.record.until = Bk(kk)
+      setUntil(FF) {
+        this.until = FF, this.record.until = BF(FF)
       }
       watched() {
         if (null === this.watchedNow) {
-          const kk = null !== this.framesSinceView && this.framesSinceView < 300,
-            mk = this.lastFenced,
-            Gk = null === mk || void 0 === mk ? void 0 : mk[gm],
-            Qk = null !== mk && null === mk[lm] && "number" === typeof Gk && this.clock.now() - Gk >= 100;
-          this.watchedNow = kk || Qk
+          const FF = null !== this.framesSinceView && this.framesSinceView < 300,
+            LF = this.lastFenced,
+            yF = null === LF || void 0 === LF ? void 0 : LF[eL],
+            EF = null !== LF && null === LF[bL] && "number" === typeof yF && this.clock.now() - yF >= 100;
+          this.watchedNow = FF || EF
         }
         return this.watchedNow
       }
     }
-    let om = null;
+    let wL = null;
 
-    function Rm() {
-      if (null !== om) return om;
+    function aL() {
+      if (null !== wL) return wL;
       if ("undefined" === typeof WebGL2RenderingContext) return null;
-      (0, ck.h)().stallLabels = "1";
-      const kk = WebGL2RenderingContext.prototype,
-        mk = (Gk = kk.fenceSync, kk => Reflect.apply(Gk, kk, [km, 0]));
-      var Gk;
-      const Qk = {
-          flush: Gm(kk.flush),
-          segFences: "0" !== (0, hk.q)("stallSegs")
+      (0, UF.g)().stallLabels = "1";
+      const FF = WebGL2RenderingContext.prototype,
+        LF = (yF = FF.fenceSync, FF => Reflect.apply(yF, FF, [dF, 0]));
+      var yF;
+      const EF = {
+          flush: LL(FF.flush),
+          segFences: "0" !== (0, VF.k)("stallSegs")
         },
-        xk = new rk;
-      xk.install(kk);
-      const Hk = {
+        ZF = new TF;
+      ZF.install(FF);
+      const pF = {
         now: () => performance.now(),
-        setTimeout: (kk, mk) => window.setTimeout(kk, mk),
-        clearTimeout: kk => {
-          window.clearTimeout(kk)
+        setTimeout: (FF, LF) => window.setTimeout(FF, LF),
+        clearTimeout: FF => {
+          window.clearTimeout(FF)
         }
       };
-      return om = new Cm(xk, mk, Hk, nm(), Qk), window.bloxdStall = om.record, om
+      return wL = new ML(ZF, LF, pF, AL(), EF), window.bloxdStall = wL.record, wL
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

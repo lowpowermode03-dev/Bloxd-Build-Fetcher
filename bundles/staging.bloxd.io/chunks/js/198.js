@@ -1,766 +1,766 @@
 export const id = 198;
 export const ids = [198];
 export const modules = {
-  10349: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      loadPageShaderPackCompiler: () => Xm
+  10297: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      loadPageShaderPackCompiler: () => JL
     });
-    var Qk = {};
-    Gk.r(Qk), Gk.d(Qk, {
-      Mkk: () => hk,
-      JN: () => ck,
-      default: () => zk,
-      Vmk: () => xk,
-      zmk: () => Hk,
-      initSync: () => Vk,
-      HQ: () => Jk,
-      lN: () => dk,
-      Amk: () => Zk,
-      ymk: () => jk,
-      WE: () => Mk,
-      Fmk: () => nk,
-      bY: () => ek,
-      fmk: () => Xk
+    var EF = {};
+    yF.r(EF), yF.d(EF, {
+      zFF: () => VF,
+      mY: () => UF,
+      default: () => lF,
+      MyF: () => ZF,
+      wyF: () => pF,
+      initSync: () => SF,
+      HE: () => uF,
+      TY: () => HF,
+      ayF: () => NF,
+      RyF: () => rF,
+      dW: () => AF,
+      qyF: () => CF,
+      YK: () => JF,
+      gyF: () => GF
     });
-    class hk {
-      static __wrap(kk) {
-        const mk = Object.create(hk.prototype);
-        return mk.__wbg_ptr = kk, gk.register(mk, mk.__wbg_ptr, mk), mk
+    class VF {
+      static __wrap(FF) {
+        const LF = Object.create(VF.prototype);
+        return LF.__wbg_ptr = FF, bF.register(LF, LF.__wbg_ptr, LF), LF
       }
       __destroy_into_raw() {
-        const kk = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, gk.unregister(this), kk
+        const FF = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, bF.unregister(this), FF
       }
       free() {
-        const kk = this.__destroy_into_raw();
-        Bk.AmUB(kk, 0)
+        const FF = this.__destroy_into_raw();
+        BF.TlsR(FF, 0)
       }
-      get rmk() {
-        let kk, mk;
+      get fyF() {
+        let FF, LF;
         try {
-          const Gk = Bk.Ek4z(this.__wbg_ptr);
-          return kk = Gk[0], mk = Gk[1], Pk(Gk[0], Gk[1])
+          const yF = BF.eWNo(this.__wbg_ptr);
+          return FF = yF[0], LF = yF[1], RF(yF[0], yF[1])
         } finally {
-          Bk.RHo4(kk, mk, 1)
+          BF.N5oP(FF, LF, 1)
         }
       }
       get features() {
-        const kk = Bk.fbj6(this.__wbg_ptr);
-        var mk = pk(kk[0], kk[1]);
-        return Bk.RHo4(kk[0], 4 * kk[1], 4), mk
+        const FF = BF.rMLy(this.__wbg_ptr);
+        var LF = QF(FF[0], FF[1]);
+        return BF.N5oP(FF[0], 4 * FF[1], 4), LF
       }
       get hooks() {
-        const kk = Bk.nMFy(this.__wbg_ptr);
-        var mk = qk(kk[0], kk[1]).slice();
-        return Bk.RHo4(kk[0], 1 * kk[1], 1), mk
+        const FF = BF.rRfG(this.__wbg_ptr);
+        var LF = MF(FF[0], FF[1]).slice();
+        return BF.N5oP(FF[0], 1 * FF[1], 1), LF
       }
-      mapValidationMessage(kk, mk, Gk, Qk, hk) {
-        let ck, xk;
+      mapValidationMessage(FF, LF, yF, EF, VF) {
+        let UF, ZF;
         try {
-          const dk = Bk.Nczt(this.__wbg_ptr, kk, mk, Gk, lk(Qk), lk(hk));
-          var Hk = dk[0],
-            Jk = dk[1];
-          if (dk[3]) throw Hk = 0, Jk = 0, wk(dk[2]);
-          return ck = Hk, xk = Jk, Pk(Hk, Jk)
+          const HF = BF.TYJz(this.__wbg_ptr, FF, LF, yF, vF(EF), vF(VF));
+          var pF = HF[0],
+            uF = HF[1];
+          if (HF[3]) throw pF = 0, uF = 0, DF(HF[2]);
+          return UF = pF, ZF = uF, RF(pF, uF)
         } finally {
-          Bk.RHo4(ck, xk, 1)
+          BF.N5oP(UF, ZF, 1)
         }
       }
       get moduleCodes() {
-        const kk = Bk.iuCQ(this.__wbg_ptr);
-        var mk = pk(kk[0], kk[1]);
-        return Bk.RHo4(kk[0], 4 * kk[1], 4), mk
+        const FF = BF.xYPr(this.__wbg_ptr);
+        var LF = QF(FF[0], FF[1]);
+        return BF.N5oP(FF[0], 4 * FF[1], 4), LF
       }
-      get smk() {
-        let kk, mk;
+      get tyF() {
+        let FF, LF;
         try {
-          const Gk = Bk.QMNi(this.__wbg_ptr);
-          return kk = Gk[0], mk = Gk[1], Pk(Gk[0], Gk[1])
+          const yF = BF.FsuT(this.__wbg_ptr);
+          return FF = yF[0], LF = yF[1], RF(yF[0], yF[1])
         } finally {
-          Bk.RHo4(kk, mk, 1)
+          BF.N5oP(FF, LF, 1)
         }
       }
       get reads() {
-        const kk = Bk.pjt2(this.__wbg_ptr);
-        var mk = pk(kk[0], kk[1]);
-        return Bk.RHo4(kk[0], 4 * kk[1], 4), mk
+        const FF = BF.gsL5(this.__wbg_ptr);
+        var LF = QF(FF[0], FF[1]);
+        return BF.N5oP(FF[0], 4 * FF[1], 4), LF
       }
       get validationModuleCodes() {
-        const kk = Bk.M0H9(this.__wbg_ptr);
-        var mk = pk(kk[0], kk[1]);
-        return Bk.RHo4(kk[0], 4 * kk[1], 4), mk
+        const FF = BF.C32A(this.__wbg_ptr);
+        var LF = QF(FF[0], FF[1]);
+        return BF.N5oP(FF[0], 4 * FF[1], 4), LF
       }
       get validationModuleKeys() {
-        const kk = Bk.XMuX(this.__wbg_ptr);
-        var mk = qk(kk[0], kk[1]).slice();
-        return Bk.RHo4(kk[0], 1 * kk[1], 1), mk
+        const FF = BF.GXxd(this.__wbg_ptr);
+        var LF = MF(FF[0], FF[1]).slice();
+        return BF.N5oP(FF[0], 1 * FF[1], 1), LF
       }
       get variantFlags() {
-        const kk = Bk.qqfp(this.__wbg_ptr);
-        var mk, Gk, Qk = (mk = kk[0], Gk = kk[1], mk >>>= 0, (null !== Lk && 0 !== Lk.byteLength || (Lk = new Uint16Array(Bk.memory.buffer)), Lk).subarray(mk / 2, mk / 2 + Gk)).slice();
-        return Bk.RHo4(kk[0], 2 * kk[1], 2), Qk
+        const FF = BF.aUcK(this.__wbg_ptr);
+        var LF, yF, EF = (LF = FF[0], yF = FF[1], LF >>>= 0, (null !== qF && 0 !== qF.byteLength || (qF = new Uint16Array(BF.memory.buffer)), qF).subarray(LF / 2, LF / 2 + yF)).slice();
+        return BF.N5oP(FF[0], 2 * FF[1], 2), EF
       }
-      get kGk() {
-        let kk, mk;
+      get XyF() {
+        let FF, LF;
         try {
-          const Gk = Bk.jEHW(this.__wbg_ptr);
-          return kk = Gk[0], mk = Gk[1], Pk(Gk[0], Gk[1])
+          const yF = BF.xuFc(this.__wbg_ptr);
+          return FF = yF[0], LF = yF[1], RF(yF[0], yF[1])
         } finally {
-          Bk.RHo4(kk, mk, 1)
+          BF.N5oP(FF, LF, 1)
         }
       }
     }
 
-    function ck(kk, mk, Gk, Qk, ck, xk, Hk) {
-      const Jk = ak(kk, Bk.WNco),
-        dk = Nk,
-        Zk = ak(mk, Bk.WNco),
-        jk = Nk,
-        Mk = ak(Gk, Bk.WNco),
-        nk = Nk,
-        ek = Dk(Qk, Bk.WNco),
-        Xk = Nk,
-        Uk = ak(ck, Bk.WNco),
-        gk = Nk,
-        lk = ak(xk, Bk.WNco),
-        pk = Nk,
-        qk = ak(Hk, Bk.WNco),
-        Ck = Nk,
-        Rk = Bk.iDhy(Jk, dk, Zk, jk, Mk, nk, ek, Xk, Uk, gk, lk, pk, qk, Ck);
-      if (Rk[2]) throw wk(Rk[1]);
-      return hk.__wrap(Rk[0])
+    function UF(FF, LF, yF, EF, UF, ZF, pF) {
+      const uF = IF(FF, BF.CWV7),
+        HF = oF,
+        NF = IF(LF, BF.CWV7),
+        rF = oF,
+        AF = IF(yF, BF.CWV7),
+        CF = oF,
+        JF = nF(EF, BF.CWV7),
+        GF = oF,
+        eF = IF(UF, BF.CWV7),
+        bF = oF,
+        vF = IF(ZF, BF.CWV7),
+        QF = oF,
+        MF = IF(pF, BF.CWV7),
+        wF = oF,
+        aF = BF.IAF0(uF, HF, NF, rF, AF, CF, JF, GF, eF, bF, vF, QF, MF, wF);
+      if (aF[2]) throw DF(aF[1]);
+      return VF.__wrap(aF[0])
     }
 
-    function xk() {
-      const kk = Bk.WNkB();
-      var mk = pk(kk[0], kk[1]);
-      return Bk.RHo4(kk[0], 4 * kk[1], 4), mk
+    function ZF() {
+      const FF = BF.oT8k();
+      var LF = QF(FF[0], FF[1]);
+      return BF.N5oP(FF[0], 4 * FF[1], 4), LF
     }
 
-    function Hk() {
-      const kk = Bk.jSuA();
-      var mk = pk(kk[0], kk[1]);
-      return Bk.RHo4(kk[0], 4 * kk[1], 4), mk
+    function pF() {
+      const FF = BF.gaQx();
+      var LF = QF(FF[0], FF[1]);
+      return BF.N5oP(FF[0], 4 * FF[1], 4), LF
     }
 
-    function Jk() {
-      Bk.TbVA()
+    function uF() {
+      BF.bPdu()
     }
 
-    function dk(kk, mk, Gk, Qk, hk) {
-      let ck, xk;
+    function HF(FF, LF, yF, EF, VF) {
+      let UF, ZF;
       try {
-        const dk = ak(kk, Bk.WNco),
-          Zk = Nk,
-          jk = Dk(mk, Bk.WNco),
-          Mk = Nk,
-          nk = ak(Gk, Bk.WNco),
-          ek = Nk,
-          Xk = Dk(Qk, Bk.WNco),
-          Uk = Nk,
-          gk = function(kk, mk) {
-            const Gk = mk(1 * kk.length, 1) >>> 0;
-            return Tk().set(kk, Gk / 1), Nk = kk.length, Gk
-          }(hk, Bk.WNco),
-          lk = Nk,
-          pk = Bk.wtDB(dk, Zk, jk, Mk, nk, ek, Xk, Uk, gk, lk);
-        var Hk = pk[0],
-          Jk = pk[1];
-        if (pk[3]) throw Hk = 0, Jk = 0, wk(pk[2]);
-        return ck = Hk, xk = Jk, Pk(Hk, Jk)
+        const HF = IF(FF, BF.CWV7),
+          NF = oF,
+          rF = nF(LF, BF.CWV7),
+          AF = oF,
+          CF = IF(yF, BF.CWV7),
+          JF = oF,
+          GF = nF(EF, BF.CWV7),
+          eF = oF,
+          bF = function(FF, LF) {
+            const yF = LF(1 * FF.length, 1) >>> 0;
+            return tF().set(FF, yF / 1), oF = FF.length, yF
+          }(VF, BF.CWV7),
+          vF = oF,
+          QF = BF.PRIX(HF, NF, rF, AF, CF, JF, GF, eF, bF, vF);
+        var pF = QF[0],
+          uF = QF[1];
+        if (QF[3]) throw pF = 0, uF = 0, DF(QF[2]);
+        return UF = pF, ZF = uF, RF(pF, uF)
       } finally {
-        Bk.RHo4(ck, xk, 1)
+        BF.N5oP(UF, ZF, 1)
       }
     }
 
-    function Zk() {
-      let kk, mk;
+    function NF() {
+      let FF, LF;
       try {
-        const Gk = Bk.GhpG();
-        return kk = Gk[0], mk = Gk[1], Pk(Gk[0], Gk[1])
+        const yF = BF.siyD();
+        return FF = yF[0], LF = yF[1], RF(yF[0], yF[1])
       } finally {
-        Bk.RHo4(kk, mk, 1)
+        BF.N5oP(FF, LF, 1)
       }
     }
 
-    function jk(kk) {
-      let mk, Gk;
+    function rF(FF) {
+      let LF, yF;
       try {
-        const ck = Bk.qFd1(kk);
-        var Qk = ck[0],
-          hk = ck[1];
-        if (ck[3]) throw Qk = 0, hk = 0, wk(ck[2]);
-        return mk = Qk, Gk = hk, Pk(Qk, hk)
+        const UF = BF.q0Za(FF);
+        var EF = UF[0],
+          VF = UF[1];
+        if (UF[3]) throw EF = 0, VF = 0, DF(UF[2]);
+        return LF = EF, yF = VF, RF(EF, VF)
       } finally {
-        Bk.RHo4(mk, Gk, 1)
+        BF.N5oP(LF, yF, 1)
       }
     }
 
-    function Mk() {
-      return Bk.z0ix() >>> 0
+    function AF() {
+      return BF.ifiM() >>> 0
     }
 
-    function nk() {
-      let kk, mk;
+    function CF() {
+      let FF, LF;
       try {
-        const Gk = Bk.e9KF();
-        return kk = Gk[0], mk = Gk[1], Pk(Gk[0], Gk[1])
+        const yF = BF.xoQK();
+        return FF = yF[0], LF = yF[1], RF(yF[0], yF[1])
       } finally {
-        Bk.RHo4(kk, mk, 1)
+        BF.N5oP(FF, LF, 1)
       }
     }
 
-    function ek(kk, mk) {
-      let Gk, Qk;
+    function JF(FF, LF) {
+      let yF, EF;
       try {
-        const xk = ak(kk, Bk.WNco),
-          Hk = Nk,
-          Jk = Dk(mk, Bk.WNco),
-          dk = Nk,
-          Zk = Bk.J6rC(xk, Hk, Jk, dk);
-        var hk = Zk[0],
-          ck = Zk[1];
-        if (Zk[3]) throw hk = 0, ck = 0, wk(Zk[2]);
-        return Gk = hk, Qk = ck, Pk(hk, ck)
+        const ZF = IF(FF, BF.CWV7),
+          pF = oF,
+          uF = nF(LF, BF.CWV7),
+          HF = oF,
+          NF = BF.jAi1(ZF, pF, uF, HF);
+        var VF = NF[0],
+          UF = NF[1];
+        if (NF[3]) throw VF = 0, UF = 0, DF(NF[2]);
+        return yF = VF, EF = UF, RF(VF, UF)
       } finally {
-        Bk.RHo4(Gk, Qk, 1)
+        BF.N5oP(yF, EF, 1)
       }
     }
 
-    function Xk(kk) {
-      let mk, Gk;
+    function GF(FF) {
+      let LF, yF;
       try {
-        const ck = Bk.IzxA(lk(kk));
-        var Qk = ck[0],
-          hk = ck[1];
-        if (ck[3]) throw Qk = 0, hk = 0, wk(ck[2]);
-        return mk = Qk, Gk = hk, Pk(Qk, hk)
+        const UF = BF.jcHd(vF(FF));
+        var EF = UF[0],
+          VF = UF[1];
+        if (UF[3]) throw EF = 0, VF = 0, DF(UF[2]);
+        return LF = EF, yF = VF, RF(EF, VF)
       } finally {
-        Bk.RHo4(mk, Gk, 1)
+        BF.N5oP(LF, yF, 1)
       }
     }
 
-    function Uk() {
+    function eF() {
       return {
         __proto__: null,
-        jcDo: {
+        BzYq: {
           __proto__: null,
-          rW0F: function(kk, mk) {
-            return lk(Error(Pk(kk, mk)))
+          NpSK: function(FF, LF) {
+            return vF(Error(RF(FF, LF)))
           },
-          OL27: function(kk) {
-            return null === vk(kk)
+          kuRI: function(FF) {
+            return null === XF(FF)
           },
-          TQhK: function(kk) {
-            return "string" === typeof vk(kk)
+          czQb: function(FF) {
+            return "string" === typeof XF(FF)
           },
-          eA1M: function(kk, mk) {
-            const Gk = vk(mk),
-              Qk = "string" === typeof Gk ? Gk : void 0;
-            var hk, ck = void 0 === (hk = Qk) || null === hk ? 0 : function(kk, mk, Gk) {
-                if (void 0 === Gk) {
-                  const Gk = Kk.encode(kk),
-                    Qk = mk(Gk.length, 1) >>> 0;
-                  return Tk().subarray(Qk, Qk + Gk.length).set(Gk), Nk = Gk.length, Qk
+          H5ct: function(FF, LF) {
+            const yF = XF(LF),
+              EF = "string" === typeof yF ? yF : void 0;
+            var VF, UF = void 0 === (VF = EF) || null === VF ? 0 : function(FF, LF, yF) {
+                if (void 0 === yF) {
+                  const yF = mF.encode(FF),
+                    EF = LF(yF.length, 1) >>> 0;
+                  return tF().subarray(EF, EF + yF.length).set(yF), oF = yF.length, EF
                 }
-                let Qk = kk.length,
-                  hk = mk(Qk, 1) >>> 0;
-                const ck = Tk();
-                let xk = 0;
-                for (; xk < Qk; xk++) {
-                  const mk = kk.charCodeAt(xk);
-                  if (mk > 127) break;
-                  ck[hk + xk] = mk
+                let EF = FF.length,
+                  VF = LF(EF, 1) >>> 0;
+                const UF = tF();
+                let ZF = 0;
+                for (; ZF < EF; ZF++) {
+                  const LF = FF.charCodeAt(ZF);
+                  if (LF > 127) break;
+                  UF[VF + ZF] = LF
                 }
-                if (xk !== Qk) {
-                  0 !== xk && (kk = kk.slice(xk)), hk = Gk(hk, Qk, Qk = xk + 3 * kk.length, 1) >>> 0;
-                  const mk = Tk().subarray(hk + xk, hk + Qk);
-                  xk += Kk.encodeInto(kk, mk).written, hk = Gk(hk, Qk, xk, 1) >>> 0
+                if (ZF !== EF) {
+                  0 !== ZF && (FF = FF.slice(ZF)), VF = yF(VF, EF, EF = ZF + 3 * FF.length, 1) >>> 0;
+                  const LF = tF().subarray(VF + ZF, VF + EF);
+                  ZF += mF.encodeInto(FF, LF).written, VF = yF(VF, EF, ZF, 1) >>> 0
                 }
-                return Nk = xk, hk
-              }(Qk, Bk.WNco, Bk.VEqq),
-              xk = Nk;
-            Rk().setInt32(kk + 4, xk, !0), Rk().setInt32(kk + 0, ck, !0)
+                return oF = ZF, VF
+              }(EF, BF.CWV7, BF.FtV3),
+              ZF = oF;
+            aF().setInt32(FF + 4, ZF, !0), aF().setInt32(FF + 0, UF, !0)
           },
-          ITSd: function(kk, mk) {
-            throw new Error(Pk(kk, mk))
+          yCon: function(FF, LF) {
+            throw new Error(RF(FF, LF))
           },
-          bMvV: function(kk, mk) {
-            return vk(kk).charCodeAt(mk >>> 0)
+          n2Zl: function(FF, LF) {
+            return XF(FF).charCodeAt(LF >>> 0)
           },
-          Edlj: function(kk, mk) {
-            console.error(Pk(kk, mk))
+          KDCT: function(FF, LF) {
+            console.error(RF(FF, LF))
           },
-          qxw7: function(kk) {
-            return vk(kk).length
+          XSLC: function(FF) {
+            return XF(FF).length
           },
-          ESST: function(kk, mk) {
-            return lk(Pk(kk, mk))
+          A7Zi: function(FF, LF) {
+            return vF(RF(FF, LF))
           },
-          u32A: function(kk) {
-            wk(kk)
+          JY8j: function(FF) {
+            DF(FF)
           }
         }
       }
     }
-    Symbol.dispose && (hk.prototype[Symbol.dispose] = hk.prototype.free);
-    const gk = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (VF.prototype[Symbol.dispose] = VF.prototype.free);
+    const bF = "undefined" === typeof FinalizationRegistry ? {
       register: () => {},
       unregister: () => {}
-    } : new FinalizationRegistry((kk => Bk.AmUB(kk, 1)));
+    } : new FinalizationRegistry((FF => BF.TlsR(FF, 1)));
 
-    function lk(kk) {
-      uk === Sk.length && Sk.push(Sk.length + 1);
-      const mk = uk;
-      return uk = Sk[mk], Sk[mk] = kk, mk
+    function vF(FF) {
+      PF === kF.length && kF.push(kF.length + 1);
+      const LF = PF;
+      return PF = kF[LF], kF[LF] = FF, LF
     }
 
-    function pk(kk, mk) {
-      kk >>>= 0;
-      const Gk = Rk(),
-        Qk = [];
-      for (let hk = kk; hk < kk + 4 * mk; hk += 4) Qk.push(wk(Gk.getUint32(hk, !0)));
-      return Qk
+    function QF(FF, LF) {
+      FF >>>= 0;
+      const yF = aF(),
+        EF = [];
+      for (let VF = FF; VF < FF + 4 * LF; VF += 4) EF.push(DF(yF.getUint32(VF, !0)));
+      return EF
     }
 
-    function qk(kk, mk) {
-      return kk >>>= 0, Tk().subarray(kk / 1, kk / 1 + mk)
+    function MF(FF, LF) {
+      return FF >>>= 0, tF().subarray(FF / 1, FF / 1 + LF)
     }
-    let Ck = null;
+    let wF = null;
 
-    function Rk() {
-      return null !== Ck && Ck.buffer === Bk.memory.buffer || (Ck = new DataView(Bk.memory.buffer)), Ck
+    function aF() {
+      return null !== wF && wF.buffer === BF.memory.buffer || (wF = new DataView(BF.memory.buffer)), wF
     }
 
-    function Pk(kk, mk) {
-      return function(kk, mk) {
-        Ok += mk, Ok >= Yk && (Ek = new TextDecoder("utf-8", {
+    function RF(FF, LF) {
+      return function(FF, LF) {
+        cF += LF, cF >= KF && (WF = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), Ek.decode(), Ok = mk);
-        return Ek.decode(Tk().subarray(kk, kk + mk))
-      }(kk >>> 0, mk)
+        }), WF.decode(), cF = LF);
+        return WF.decode(tF().subarray(FF, FF + LF))
+      }(FF >>> 0, LF)
     }
-    let Lk = null;
-    let ik = null;
-    let Ik = null;
+    let qF = null;
+    let gF = null;
+    let fF = null;
 
-    function Tk() {
-      return null !== Ik && 0 !== Ik.byteLength || (Ik = new Uint8Array(Bk.memory.buffer)), Ik
-    }
-
-    function vk(kk) {
-      return Sk[kk]
-    }
-    let Sk = new Array(1024).fill(void 0);
-    Sk.push(void 0, null, !0, !1);
-    let uk = Sk.length;
-
-    function Dk(kk, mk) {
-      const Gk = mk(4 * kk.length, 4) >>> 0;
-      return (null !== ik && 0 !== ik.byteLength || (ik = new Uint32Array(Bk.memory.buffer)), ik).set(kk, Gk / 4), Nk = kk.length, Gk
+    function tF() {
+      return null !== fF && 0 !== fF.byteLength || (fF = new Uint8Array(BF.memory.buffer)), fF
     }
 
-    function ak(kk, mk) {
-      const Gk = mk(4 * kk.length, 4) >>> 0,
-        Qk = Rk();
-      for (let hk = 0; hk < kk.length; hk++) Qk.setUint32(Gk + 4 * hk, lk(kk[hk]), !0);
-      return Nk = kk.length, Gk
+    function XF(FF) {
+      return kF[FF]
+    }
+    let kF = new Array(1024).fill(void 0);
+    kF.push(void 0, null, !0, !1);
+    let PF = kF.length;
+
+    function nF(FF, LF) {
+      const yF = LF(4 * FF.length, 4) >>> 0;
+      return (null !== gF && 0 !== gF.byteLength || (gF = new Uint32Array(BF.memory.buffer)), gF).set(FF, yF / 4), oF = FF.length, yF
     }
 
-    function wk(kk) {
-      const mk = vk(kk);
-      return function(kk) {
-        kk < 1028 || (Sk[kk] = uk, uk = kk)
-      }(kk), mk
+    function IF(FF, LF) {
+      const yF = LF(4 * FF.length, 4) >>> 0,
+        EF = aF();
+      for (let VF = 0; VF < FF.length; VF++) EF.setUint32(yF + 4 * VF, vF(FF[VF]), !0);
+      return oF = FF.length, yF
     }
-    let Ek = new TextDecoder("utf-8", {
+
+    function DF(FF) {
+      const LF = XF(FF);
+      return function(FF) {
+        FF < 1028 || (kF[FF] = PF, PF = FF)
+      }(FF), LF
+    }
+    let WF = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    Ek.decode();
-    const Yk = 2146435072;
-    let Ok = 0;
-    const Kk = new TextEncoder;
-    "encodeInto" in Kk || (Kk.encodeInto = function(kk, mk) {
-      const Gk = Kk.encode(kk);
-      return mk.set(Gk), {
-        read: kk.length,
-        written: Gk.length
+    WF.decode();
+    const KF = 2146435072;
+    let cF = 0;
+    const mF = new TextEncoder;
+    "encodeInto" in mF || (mF.encodeInto = function(FF, LF) {
+      const yF = mF.encode(FF);
+      return LF.set(yF), {
+        read: FF.length,
+        written: yF.length
       }
     });
-    let bk, tk, Bk, Nk = 0;
+    let hF, zF, BF, oF = 0;
 
-    function Wk(kk, mk) {
-      return tk = kk, Bk = kk.exports, bk = mk, Ck = null, Lk = null, ik = null, Ik = null, Bk.LE7f(), Bk
+    function sF(FF, LF) {
+      return zF = FF, BF = FF.exports, hF = LF, wF = null, qF = null, gF = null, fF = null, BF.oSeP(), BF
     }
 
-    function Vk(kk) {
-      if (void 0 !== Bk) return Bk;
-      void 0 !== kk && (Object.getPrototypeOf(kk) === Object.prototype ? ({
-        module: kk
-      } = kk) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const mk = Uk();
-      kk instanceof WebAssembly.Module || (kk = new WebAssembly.Module(kk));
-      return Wk(new WebAssembly.Instance(kk, mk), kk)
+    function SF(FF) {
+      if (void 0 !== BF) return BF;
+      void 0 !== FF && (Object.getPrototypeOf(FF) === Object.prototype ? ({
+        module: FF
+      } = FF) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const LF = eF();
+      FF instanceof WebAssembly.Module || (FF = new WebAssembly.Module(FF));
+      return sF(new WebAssembly.Instance(FF, LF), FF)
     }
-    async function zk(kk) {
-      if (void 0 !== Bk) return Bk;
-      void 0 !== kk && (Object.getPrototypeOf(kk) === Object.prototype ? ({
-        module_or_path: kk
-      } = kk) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const mk = Uk();
-      ("string" === typeof kk || "function" === typeof Request && kk instanceof Request || "function" === typeof URL && kk instanceof URL) && (kk = fetch(kk));
+    async function lF(FF) {
+      if (void 0 !== BF) return BF;
+      void 0 !== FF && (Object.getPrototypeOf(FF) === Object.prototype ? ({
+        module_or_path: FF
+      } = FF) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const LF = eF();
+      ("string" === typeof FF || "function" === typeof Request && FF instanceof Request || "function" === typeof URL && FF instanceof URL) && (FF = fetch(FF));
       const {
-        instance: Gk,
-        module: Qk
-      } = await async function(kk, mk) {
-        if ("function" === typeof Response && kk instanceof Response) {
-          if (!kk.ok) throw new Error(`failed to fetch Wasm: ${kk.status} ${kk.statusText} fetching '${kk.url}'`);
+        instance: yF,
+        module: EF
+      } = await async function(FF, LF) {
+        if ("function" === typeof Response && FF instanceof Response) {
+          if (!FF.ok) throw new Error(`failed to fetch Wasm: ${FF.status} ${FF.statusText} fetching '${FF.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(kk, mk)
-          } catch (Gk) {
-            if (! function(kk) {
-                switch (kk) {
+            return await WebAssembly.instantiateStreaming(FF, LF)
+          } catch (yF) {
+            if (! function(FF) {
+                switch (FF) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(kk.type) || "application/wasm" === kk.headers.get("Content-Type")) throw Gk;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", Gk)
+              }(FF.type) || "application/wasm" === FF.headers.get("Content-Type")) throw yF;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", yF)
           }
-          const Qk = await kk.arrayBuffer();
-          return await WebAssembly.instantiate(Qk, mk)
+          const EF = await FF.arrayBuffer();
+          return await WebAssembly.instantiate(EF, LF)
         } {
-          const Gk = await WebAssembly.instantiate(kk, mk);
-          return Gk instanceof WebAssembly.Instance ? {
-            instance: Gk,
-            module: kk
-          } : Gk
+          const yF = await WebAssembly.instantiate(FF, LF);
+          return yF instanceof WebAssembly.Instance ? {
+            instance: yF,
+            module: FF
+          } : yF
         }
-      }(await kk, mk);
-      return Wk(Gk, Qk)
+      }(await FF, LF);
+      return sF(yF, EF)
     }
-    var Ak = Gk(3363),
-      yk = Gk(10358);
-    class Fk extends Error {
+    var OF = yF(3371),
+      jF = yF(10305);
+    class YF extends Error {
       stage;
-      constructor(kk, mk) {
-        super((0, Ak.C)(kk, mk), {
-          cause: mk
-        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = kk
+      constructor(FF, LF) {
+        super((0, OF.w)(FF, LF), {
+          cause: LF
+        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = FF
       }
     }
-    let fk = null,
-      rk = null;
+    let xF = null,
+      TF = null;
 
-    function sk() {
-      return fk ? Promise.resolve(fk) : (rk || (rk = async function() {
-        let kk;
+    function iF() {
+      return xF ? Promise.resolve(xF) : (TF || (TF = async function() {
+        let FF;
         try {
-          kk = await (0, Ak.E)(new Gk.U(Gk(10367)), (0, yk.c)("bloxd_wasm_shader_pack", "optional"))
-        } catch (mk) {
-          throw new Fk((0, Ak.I)(mk), mk)
+          FF = await (0, OF.z)(new yF.U(yF(10308)), (0, jF.d)("bloxd_wasm_shader_pack", "optional"))
+        } catch (LF) {
+          throw new YF((0, OF.E)(LF), LF)
         }
         try {
-          await zk({
-            module_or_path: kk
+          await lF({
+            module_or_path: FF
           })
-        } catch (mk) {
-          throw new Fk("instantiate", mk)
+        } catch (LF) {
+          throw new YF("instantiate", LF)
         }
-        return fk = Qk, fk
-      }(), rk.then(void 0, (() => {
-        rk = null
-      }))), rk)
+        return xF = EF, xF
+      }(), TF.then(void 0, (() => {
+        TF = null
+      }))), TF)
     }
-    var km = Gk(10376);
+    var dF = yF(10318);
 
-    function mm(kk) {
-      let [mk, Gk, Qk, hk] = kk;
-      const ck = {
-        file: mk,
-        line: Gk,
-        message: Qk
+    function FL(FF) {
+      let [LF, yF, EF, VF] = FF;
+      const UF = {
+        file: LF,
+        line: yF,
+        message: EF
       };
-      return hk && (ck.variants = hk.map(km.k)), ck
+      return VF && (UF.variants = VF.map(dF.m)), UF
     }
 
-    function Gm(kk) {
-      return JSON.parse(kk).map(mm)
+    function LL(FF) {
+      return JSON.parse(FF).map(FL)
     }
 
-    function Qm(kk, mk) {
-      if (!Number.isInteger(kk) || kk < 0 || kk > 4294967295) throw new Error(`${mk} ${kk} is not a whole number from 0 to 4294967295`);
-      return kk
+    function yL(FF, LF) {
+      if (!Number.isInteger(FF) || FF < 0 || FF > 4294967295) throw new Error(`${LF} ${FF} is not a whole number from 0 to 4294967295`);
+      return FF
     }
 
-    function hm(kk) {
-      return [kk.named.map((kk => kk.name)), Uint32Array.from(kk.named, (kk => Qm(kk.id, "Texture ID")))]
+    function EL(FF) {
+      return [FF.named.map((FF => FF.name)), Uint32Array.from(FF.named, (FF => yL(FF.id, "Texture ID")))]
     }
-    const cm = new WeakMap;
-    const xm = new WeakMap,
-      Hm = new WeakSet;
+    const VL = new WeakMap;
+    const UL = new WeakMap,
+      ZL = new WeakSet;
 
-    function Jm(kk, mk) {
-      if (Hm.has(kk)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
+    function pL(FF, LF) {
+      if (ZL.has(FF)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
       try {
-        return mk()
-      } catch (Gk) {
-        throw Gk instanceof WebAssembly.RuntimeError && Hm.add(kk), Gk
+        return LF()
+      } catch (yF) {
+        throw yF instanceof WebAssembly.RuntimeError && ZL.add(FF), yF
       }
     }
 
-    function dm(kk) {
-      let mk = xm.get(kk);
-      if (!mk) {
-        let Gk, Qk;
-        mk = {
-          JN: (mk, Gk) => Jm(kk, (() => function(kk, mk, Gk) {
-            const Qk = kk.JN(mk.map((kk => kk.path)), mk.map((kk => kk.source)), ...hm(Gk), Gk.aliases.map((kk => kk.name)), Gk.aliases.map((kk => kk.texture)), Gk.aliases.map((kk => kk.kind)));
-            let hk = !1;
+    function uL(FF) {
+      let LF = UL.get(FF);
+      if (!LF) {
+        let yF, EF;
+        LF = {
+          mY: (LF, yF) => pL(FF, (() => function(FF, LF, yF) {
+            const EF = FF.mY(LF.map((FF => FF.path)), LF.map((FF => FF.source)), ...EL(yF), yF.aliases.map((FF => FF.name)), yF.aliases.map((FF => FF.texture)), yF.aliases.map((FF => FF.kind)));
+            let VF = !1;
             try {
-              const kk = Qk.validationModuleCodes,
-                mk = Array.from(Qk.validationModuleKeys, ((mk, Gk) => ({
-                  key: (0, km.k)(mk),
-                  code: kk[Gk]
+              const FF = EF.validationModuleCodes,
+                LF = Array.from(EF.validationModuleKeys, ((LF, yF) => ({
+                  key: (0, dF.m)(LF),
+                  code: FF[yF]
                 }))),
-                Gk = {
-                  errors: Gm(Qk.rmk),
-                  offInStrict: Gm(Qk.smk),
-                  warnings: Gm(Qk.kGk),
-                  variants: (0, km.e)(Qk),
-                  validationModules: mk,
-                  features: Qk.features
+                yF = {
+                  errors: LL(EF.fyF),
+                  offInStrict: LL(EF.tyF),
+                  warnings: LL(EF.XyF),
+                  variants: (0, dF.f)(EF),
+                  validationModules: LF,
+                  features: EF.features
                 };
-              return mk.forEach(((kk, mk) => {
-                cm.set(kk, {
-                  pack: Qk,
-                  index: mk
+              return LF.forEach(((FF, LF) => {
+                VL.set(FF, {
+                  pack: EF,
+                  index: LF
                 })
-              })), hk = mk.length > 0, Gk
+              })), VF = LF.length > 0, yF
             } finally {
-              hk || Qk.free()
+              VF || EF.free()
             }
-          }(kk, mk, Gk))),
-          mapValidationMessage: (mk, Gk) => {
-            const Qk = cm.get(mk);
-            if (!Qk) throw new Error("mapValidationMessage takes a validation module this compiler made");
-            return mm(JSON.parse(Jm(kk, (() => Qk.pack.mapValidationMessage(Qk.index, Gk.lineNum, Gk.linePos, Gk.message, Gk.type)))))
+          }(FF, LF, yF))),
+          mapValidationMessage: (LF, yF) => {
+            const EF = VL.get(LF);
+            if (!EF) throw new Error("mapValidationMessage takes a validation module this compiler made");
+            return FL(JSON.parse(pL(FF, (() => EF.pack.mapValidationMessage(EF.index, yF.lineNum, yF.linePos, yF.message, yF.type)))))
           },
-          lN: mk => Jm(kk, (() => function(kk, mk) {
-            const Gk = new Int32Array(mk.length),
-              Qk = [];
-            return mk.forEach(((kk, mk) => {
-              Gk[mk] = kk.variants ? kk.variants.length : -1;
-              for (const Gk of kk.variants ?? []) Qk.push((0, km.h)(Gk))
-            })), Gm(kk.lN(mk.map((kk => kk.file)), Uint32Array.from(mk, (kk => Qm(kk.line, "Diagnostic line"))), mk.map((kk => kk.message)), Gk, Uint8Array.from(Qk)))
-          }(kk, mk))),
-          bY: mk => Jm(kk, (() => kk.bY(...hm(mk)))),
+          TY: LF => pL(FF, (() => function(FF, LF) {
+            const yF = new Int32Array(LF.length),
+              EF = [];
+            return LF.forEach(((FF, LF) => {
+              yF[LF] = FF.variants ? FF.variants.length : -1;
+              for (const yF of FF.variants ?? []) EF.push((0, dF.j)(yF))
+            })), LL(FF.TY(LF.map((FF => FF.file)), Uint32Array.from(LF, (FF => yL(FF.line, "Diagnostic line"))), LF.map((FF => FF.message)), yF, Uint8Array.from(EF)))
+          }(FF, LF))),
+          YK: LF => pL(FF, (() => FF.YK(...EL(LF)))),
           get SHADER_PACK_HEADER_VERSION() {
-            return Gk ??= Jm(kk, (() => kk.Fmk())), Gk
+            return yF ??= pL(FF, (() => FF.qyF())), yF
           },
           get DEFAULT_SHADER_PACK_FILES() {
-            return Qk ??= Jm(kk, (() => {
-              const mk = kk.zmk();
-              return kk.Vmk().map(((kk, Gk) => ({
-                path: kk,
-                source: mk[Gk]
+            return EF ??= pL(FF, (() => {
+              const LF = FF.wyF();
+              return FF.MyF().map(((FF, yF) => ({
+                path: FF,
+                source: LF[yF]
               })))
-            })), Qk
+            })), EF
           },
-          fmk: mk => Jm(kk, (() => kk.fmk(mk))),
-          resolveHeader: mk => Jm(kk, (() => kk.ymk((0, km.h)(mk)))),
-          Amk: () => Jm(kk, (() => kk.Amk()))
-        }, xm.set(kk, mk)
+          gyF: LF => pL(FF, (() => FF.gyF(LF))),
+          resolveHeader: LF => pL(FF, (() => FF.RyF((0, dF.j)(LF)))),
+          ayF: () => pL(FF, (() => FF.ayF()))
+        }, UL.set(FF, LF)
       }
-      return mk
+      return LF
     }
-    var Zm = Gk(6240),
-      jm = Gk(980),
-      Mm = Gk(10371);
-    const nm = "bloxdShaderPackWasmFailureReported";
-    let em = null;
+    var HL = yF(6244),
+      NL = yF(952),
+      rL = yF(10313);
+    const AL = "bloxdShaderPackWasmFailureReported";
+    let CL = null;
 
-    function Xm() {
-      return em ??= async function() {
-        if ("undefined" === typeof WebAssembly) return Um("unsupported", "This browser has no WebAssembly"), null;
-        const kk = (0, Mm.b)().then((() => !0), (kk => (console.error("Could not load the shader pack textures, so shader packs can't run", kk), !1)));
+    function JL() {
+      return CL ??= async function() {
+        if ("undefined" === typeof WebAssembly) return GL("unsupported", "This browser has no WebAssembly"), null;
+        const FF = (0, rL.c)().then((() => !0), (FF => (console.error("Could not load the shader pack textures, so shader packs can't run", FF), !1)));
         try {
-          await (0, jm.l)();
-          const mk = await async function() {
-            let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : sk;
-            return dm(await kk())
+          await (0, NL.g)();
+          const LF = await async function() {
+            let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : iF;
+            return uL(await FF())
           }();
-          return await kk ? mk : null
-        } catch (mk) {
-          const kk = mk instanceof Error ? mk.message : String(mk);
-          return Um(Zm.b[mk instanceof Fk ? mk.stage : "instantiate"], kk), null
+          return await FF ? LF : null
+        } catch (LF) {
+          const FF = LF instanceof Error ? LF.message : String(LF);
+          return GL(HL.d[LF instanceof YF ? LF.stage : "instantiate"], FF), null
         }
-      }(), em
+      }(), CL
     }
 
-    function Um(kk, mk) {
-      (0, Zm.g)(nm, `Shader pack wasm ${kk}, so shader packs can't run: ${mk}`, mk, `shader_pack_${kk}`)
+    function GL(FF, LF) {
+      (0, HL.j)(AL, `Shader pack wasm ${FF}, so shader packs can't run: ${LF}`, LF, `shader_pack_${FF}`)
     }
   },
-  10367: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/bloxd_wasm_shader_pack_bg.f82818adf523c7ea6b0f.wasm"
+  10308: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/bloxd_wasm_shader_pack_bg.bb19ad0e4548a34bc7ce.wasm"
   },
-  10358: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk
+  10305: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => ZF
     });
-    var Qk = Gk(3363);
-    const hk = {
-      bloxd_wasm: () => "1588cb9bbdee13f0053759b5a58740c0f1fa26c3a2dd67120be4d43ae1b5bbaf",
-      bloxd_wasm_client: () => "76e233cfbf52a556d608282fc9ff8a1d30d2cbcb09e6f2b0ce78f6d33806433b",
-      bloxd_wasm_workers: () => "acb2639dd31e8995720a2bdd32eef36e4e9961076f9378e998a8ff2ea6af3ddd",
-      bloxd_wasm_models: () => "765a12d1f152b7a90d24cbe5ff2fbb41cc99e52b981225f3486e07cd111ca950",
-      bloxd_wasm_webgpu: () => "87b175f232207d5be32030488dde2c6628903d144fdb599f8ef24db4c87267c3",
-      bloxd_wasm_webgl: () => "22913a9318f812e94a363042831d002136b634cc4d8bcf26b0db7047e1290c58",
-      bloxd_wasm_webgl1: () => "3a50a6d447ccace5c7159178f38c261aee252e6f13008c6700de2622a44947d7",
-      bloxd_wasm_replay: () => "f97cd3f32f2d450e49d6c5b2f9667582524c9288e189b5bb24dd404e6b20d517",
-      bloxd_wasm_recorder: () => "e85551c38d36dd885fc71dc82efcfc8501283652f763a4de1f61f61875385c06",
-      bloxd_wasm_anim: () => "769b662ea827ada901daa79597f57f7037362c3ad13b2378edc432042e28b692",
-      bloxd_wasm_textures: () => "bb7e919be9910aaa703af5eecd0c919a54eb1f94bf38e82f3fc3222b84713507",
-      bloxd_wasm_shader_pack: () => "678d91441cee240b68f01589804c9e0dcaaf9369253c7272497c27b03035a76b"
+    var EF = yF(3371);
+    const VF = {
+      bloxd_wasm: () => "3285a8eb0912c0076a6b42ffc998734a03d9b682521224b02e367a1f45824a1f",
+      bloxd_wasm_client: () => "c56eaebf766e69fb08c622498d93dfc0a51d5a4cad10d7f6f375945ddb4e8da9",
+      bloxd_wasm_workers: () => "c3113c3804619866e2b76efaebc42a3c82984faa1767cc3ccdb59a2c06bd87cd",
+      bloxd_wasm_models: () => "4b31569f6dbd2b5943fd5e05124366f0410883f025c46c8162faad0a6fe8a536",
+      bloxd_wasm_webgpu: () => "8963a5ae4256c1f8dd56c2d4d3de6c17fd41ba27d78224149eddda88bf661fcd",
+      bloxd_wasm_webgl: () => "acd870c5ded36570958ed231bdb3a6ca6064b7545cdb3887c44bb15c44aef927",
+      bloxd_wasm_webgl1: () => "a2005c5d2d56906c1ef0563aca9603c399fad972282492ca73293ea4d3edcb94",
+      bloxd_wasm_replay: () => "ec97a06b4c2e50b42f466cfb4069260e106813bd266cdc5541a5b26d5e0c0270",
+      bloxd_wasm_recorder: () => "44e7f0c496bf317caaa447449accdaec783812f89e5e5bccc212a4831cd0849a",
+      bloxd_wasm_anim: () => "fa3f3e3dc0dfab9cf9ee49fc2bdbda1451fed373597c3f276615d2bca7279064",
+      bloxd_wasm_textures: () => "6cee8e6e845176daeb89a8446ec0cf8f225d55bff57c7d50d4a9612da2244cb6",
+      bloxd_wasm_shader_pack: () => "12fdc2a2dfbb1b95c79f2bd3255c979bd287ec8e04cc57a80553f995bf325942"
     };
-    var ck = Gk(7574);
+    var UF = yF(7578);
 
-    function xk(kk, mk) {
-      const Gk = Object.prototype.hasOwnProperty.call(hk, kk) ? hk[kk]() : void 0;
-      if (void 0 !== Gk) return {
-        sha256: Gk,
+    function ZF(FF, LF) {
+      const yF = Object.prototype.hasOwnProperty.call(VF, FF) ? VF[FF]() : void 0;
+      if (void 0 !== yF) return {
+        sha256: yF,
         onMismatch: () => {
-          (0, ck.p)(kk, mk)
+          (0, UF.p)(FF, LF)
         },
         onReloaded: () => {
-          (0, ck.p)(kk, "reload")
+          (0, UF.p)(FF, "reload")
         }
       };
-      throw new Qk.l(`${kk} has no release digest, so this build refuses it`)
+      throw new EF.h(`${FF} has no release digest, so this build refuses it`)
     }
   },
-  10376: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Tk,
-      e: () => vk,
-      h: () => Lk,
-      k: () => Pk
+  10318: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => tF,
+      f: () => XF,
+      j: () => qF,
+      m: () => RF
     });
-    var Qk = Gk(5892);
-    const hk = 8,
-      ck = 3,
-      xk = 1,
-      Hk = 2,
-      Jk = 4,
-      dk = 8,
-      Zk = 16,
-      jk = 32,
-      Mk = 64,
-      nk = 128,
-      ek = 256,
-      Xk = 512,
-      Uk = 1024,
-      gk = 2048,
-      lk = 16384,
-      pk = 32768,
-      qk = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", Qk.m, Qk.i];
+    var EF = yF(5871);
+    const VF = 8,
+      UF = 3,
+      ZF = 1,
+      pF = 2,
+      uF = 4,
+      HF = 8,
+      NF = 16,
+      rF = 32,
+      AF = 64,
+      CF = 128,
+      JF = 256,
+      GF = 512,
+      eF = 1024,
+      bF = 2048,
+      vF = 16384,
+      QF = 32768,
+      MF = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", EF.n, EF.k];
 
-    function Ck(kk) {
-      if (!kk) return 0;
-      const mk = qk.indexOf(kk);
-      if (mk <= 0) throw new Error(`"${kk}" is not a shader pack hook function`);
-      return mk
+    function wF(FF) {
+      if (!FF) return 0;
+      const LF = MF.indexOf(FF);
+      if (LF <= 0) throw new Error(`"${FF}" is not a shader pack hook function`);
+      return LF
     }
 
-    function Rk(kk) {
-      if (0 === kk) return null;
-      const mk = qk[kk];
-      if (void 0 === mk) throw new Error(`${kk} is not a shader pack hook function id`);
-      return mk
+    function aF(FF) {
+      if (0 === FF) return null;
+      const LF = MF[FF];
+      if (void 0 === LF) throw new Error(`${FF} is not a shader pack hook function id`);
+      return LF
     }
 
-    function Pk(kk) {
-      const mk = Qk.c.length;
+    function RF(FF) {
+      const LF = EF.d.length;
       return {
-        strict: kk >= mk,
-        program: Qk.c[kk % mk]
+        strict: FF >= LF,
+        program: EF.d[FF % LF]
       }
     }
 
-    function Lk(kk) {
-      return Number(kk.strict) * Qk.c.length + Qk.c.indexOf(kk.program)
+    function qF(FF) {
+      return Number(FF.strict) * EF.d.length + EF.d.indexOf(FF.program)
     }
 
-    function ik(kk) {
-      return "" === kk ? [] : kk.split(" ")
+    function gF(FF) {
+      return "" === FF ? [] : FF.split(" ")
     }
 
-    function Ik(kk) {
-      if (null === kk) return 0;
-      if (kk === Qk.m) return ek;
-      if (kk === Qk.i) return Xk;
-      throw new Error(`"${kk}" is not what bloxdSky calls`)
+    function fF(FF) {
+      if (null === FF) return 0;
+      if (FF === EF.n) return JF;
+      if (FF === EF.k) return GF;
+      throw new Error(`"${FF}" is not what bloxdSky calls`)
     }
 
-    function Tk(kk) {
-      const mk = {
-        variantFlags: new Uint16Array(hk),
-        hooks: new Uint8Array(hk * ck),
-        moduleCodes: Array(hk).fill(""),
-        reads: Array(2 * hk).fill("")
+    function tF(FF) {
+      const LF = {
+        variantFlags: new Uint16Array(VF),
+        hooks: new Uint8Array(VF * UF),
+        moduleCodes: Array(VF).fill(""),
+        reads: Array(2 * VF).fill("")
       };
-      for (const Gk of kk) {
-        const kk = Lk(Gk.key),
-          Qk = (kk, mk) => null === Gk.hooks.surface || Gk.reads.fragment.includes(kk) ? 0 : mk;
-        mk.variantFlags[kk] = (Gk.sceneDepth ? xk : 0) | (Gk.movesVertices ? Hk : 0) | (Gk.sunShadow ? Jk : 0) | (Gk.airShadow ? dk : 0) | (Gk.discards ? Zk : 0) | Qk("localPosition", jk) | Qk("enchantSpeed", Mk) | Qk("enchantTier", nk) | Ik(Gk.sky) | (Gk.noise ? Uk : 0) | (Gk.stars ? gk : 0) | (Gk.texel ? lk : 0) | (Gk.skyCells ? pk : 0), mk.hooks[kk * ck] = Ck(Gk.hooks.vertex), mk.hooks[kk * ck + 1] = Ck(Gk.hooks.surface), mk.hooks[kk * ck + 2] = Ck(Gk.hooks.light), mk.moduleCodes[kk] = Gk.moduleCode, mk.reads[2 * kk] = Gk.reads.vertex.join(" "), mk.reads[2 * kk + 1] = Gk.reads.fragment.join(" ")
+      for (const yF of FF) {
+        const FF = qF(yF.key),
+          EF = (FF, LF) => null === yF.hooks.surface || yF.reads.fragment.includes(FF) ? 0 : LF;
+        LF.variantFlags[FF] = (yF.sceneDepth ? ZF : 0) | (yF.movesVertices ? pF : 0) | (yF.sunShadow ? uF : 0) | (yF.airShadow ? HF : 0) | (yF.discards ? NF : 0) | EF("localPosition", rF) | EF("enchantSpeed", AF) | EF("enchantTier", CF) | fF(yF.sky) | (yF.noise ? eF : 0) | (yF.stars ? bF : 0) | (yF.texel ? vF : 0) | (yF.skyCells ? QF : 0), LF.hooks[FF * UF] = wF(yF.hooks.vertex), LF.hooks[FF * UF + 1] = wF(yF.hooks.surface), LF.hooks[FF * UF + 2] = wF(yF.hooks.light), LF.moduleCodes[FF] = yF.moduleCode, LF.reads[2 * FF] = yF.reads.vertex.join(" "), LF.reads[2 * FF + 1] = yF.reads.fragment.join(" ")
       }
-      if (kk.some((kk => void 0 !== kk.retryModuleCode))) {
-        const Gk = Array(hk).fill("");
-        for (const mk of kk) Gk[Lk(mk.key)] = mk.retryModuleCode ?? "";
-        mk.moduleCodes.push(...Gk)
+      if (FF.some((FF => void 0 !== FF.retryModuleCode))) {
+        const yF = Array(VF).fill("");
+        for (const LF of FF) yF[qF(LF.key)] = LF.retryModuleCode ?? "";
+        LF.moduleCodes.push(...yF)
       }
-      return mk
+      return LF
     }
 
-    function vk(kk) {
+    function XF(FF) {
       const {
-        hooks: mk,
-        moduleCodes: Gk,
-        reads: jk
-      } = kk;
-      return Array.from(kk.variantFlags, ((kk, Mk) => {
-        const nk = Mk * ck,
-          qk = Gk[hk + Mk];
+        hooks: LF,
+        moduleCodes: yF,
+        reads: rF
+      } = FF;
+      return Array.from(FF.variantFlags, ((FF, AF) => {
+        const CF = AF * UF,
+          MF = yF[VF + AF];
         return {
-          key: Pk(Mk),
+          key: RF(AF),
           hooks: {
-            vertex: Rk(mk[nk]),
-            surface: Rk(mk[nk + 1]),
-            light: Rk(mk[nk + 2])
+            vertex: aF(LF[CF]),
+            surface: aF(LF[CF + 1]),
+            light: aF(LF[CF + 2])
           },
-          moduleCode: Gk[Mk],
-          sceneDepth: 0 !== (kk & xk),
-          sunShadow: 0 !== (kk & Jk),
-          airShadow: 0 !== (kk & dk),
-          movesVertices: 0 !== (kk & Hk),
-          discards: 0 !== (kk & Zk),
-          sky: 0 !== (kk & ek) ? Qk.m : 0 !== (kk & Xk) ? Qk.i : null,
-          noise: 0 !== (kk & Uk),
-          stars: 0 !== (kk & gk),
-          texel: 0 !== (kk & lk),
-          skyCells: 0 !== (kk & pk),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(Gk[Mk]),
+          moduleCode: yF[AF],
+          sceneDepth: 0 !== (FF & ZF),
+          sunShadow: 0 !== (FF & uF),
+          airShadow: 0 !== (FF & HF),
+          movesVertices: 0 !== (FF & pF),
+          discards: 0 !== (FF & NF),
+          sky: 0 !== (FF & JF) ? EF.n : 0 !== (FF & GF) ? EF.k : null,
+          noise: 0 !== (FF & eF),
+          stars: 0 !== (FF & bF),
+          texel: 0 !== (FF & vF),
+          skyCells: 0 !== (FF & QF),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(yF[AF]),
           reads: {
-            vertex: ik(jk[2 * Mk]),
-            fragment: ik(jk[2 * Mk + 1])
+            vertex: gF(rF[2 * AF]),
+            fragment: gF(rF[2 * AF + 1])
           },
-          ...qk ? {
-            retryModuleCode: qk
+          ...MF ? {
+            retryModuleCode: MF
           } : {}
         }
       }))
@@ -768,4 +768,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

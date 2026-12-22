@@ -1,22 +1,22 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  65491: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      default: () => Qk
+  65443: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      default: () => EF
     });
-    const Qk = function(kk, mk, Gk) {
-      let Qk;
+    const EF = function(FF, LF, yF) {
+      let EF;
       return {
-        onCreate: kk => {
-          Qk = kk
+        onCreate: FF => {
+          EF = FF
         },
-        onPlayerAltAction: (kk, mk, Gk, hk, ck, xk) => {
-          xk && "Mesh" === Qk.getEntityType(xk) && ("Permanent Upgrades" === Qk.getEntityName(xk) ? Qk.openShop(kk, !1, "Upgrades") : "Items" === Qk.getEntityName(xk) ? Qk.openShop(kk, !1, "Items") : "Prestige" === Qk.getEntityName(xk) && Qk.openShop(kk, !1, "Prestige"))
+        onPlayerAltAction: (FF, LF, yF, VF, UF, ZF) => {
+          ZF && "Mesh" === EF.getEntityType(ZF) && ("Permanent Upgrades" === EF.getEntityName(ZF) ? EF.openShop(FF, !1, "Upgrades") : "Items" === EF.getEntityName(ZF) ? EF.openShop(FF, !1, "Items") : "Prestige" === EF.getEntityName(ZF) && EF.openShop(FF, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

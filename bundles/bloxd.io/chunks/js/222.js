@@ -1,773 +1,773 @@
 export const id = 222;
 export const ids = [222];
 export const modules = {
-  12859: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => gk,
-      f: () => Xk,
-      i: () => Uk,
-      l: () => ek,
-      m: () => nk,
-      p: () => Mk
+  12847: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => bF,
+      h: () => GF,
+      j: () => eF,
+      m: () => JF,
+      p: () => CF,
+      t: () => AF
     });
-    Gk(68);
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(767),
-      xk = Gk(3307),
-      Hk = Gk(1424),
-      Jk = Gk(4999),
-      dk = Gk(12867),
-      Zk = Gk(1322);
+    yF(70);
+    var EF = yF(1302),
+      VF = yF.n(EF),
+      UF = yF(727),
+      ZF = yF(3305),
+      pF = yF(1469),
+      uF = yF(4963),
+      HF = yF(12853),
+      NF = yF(1343);
 
-    function jk(kk) {
-      return (0, dk.t)(kk, ck.l, dk.f, dk.h, dk.l)
+    function rF(FF) {
+      return (0, HF.v)(FF, UF.j, HF.i, HF.l, HF.m)
     }
 
-    function Mk(kk) {
-      const mk = [];
-      for (let Qk = 0; Qk < ck.l; Qk++) {
-        var Gk;
-        mk.push(null !== (Gk = kk[Qk]) && void 0 !== Gk ? Gk : null)
+    function AF(FF) {
+      const LF = [];
+      for (let EF = 0; EF < UF.j; EF++) {
+        var yF;
+        LF.push(null !== (yF = FF[EF]) && void 0 !== yF ? yF : null)
       }
-      return mk
+      return LF
     }
 
-    function nk(kk) {
-      return kk.findIndex((kk => null !== kk))
+    function CF(FF) {
+      return FF.findIndex((FF => null !== FF))
     }
 
-    function ek(kk) {
+    function JF(FF) {
       let {
-        closed: mk,
-        closedDrawing: Gk,
-        closedHighlight: Qk,
-        pad: ck = !1
-      } = kk;
-      return hk()("EmoteWheelOverlay EmoteWheelOverlayInPlace", {
-        EmoteWheelOverlayPad: ck,
-        EmoteWheelOverlayClosed: mk,
-        EmoteWheelOverlayClosedDrawing: mk && Gk,
-        EmoteWheelOverlayClosedHighlight: mk && Qk
+        closed: LF,
+        closedDrawing: yF,
+        closedHighlight: EF,
+        pad: UF = !1
+      } = FF;
+      return VF()("EmoteWheelOverlay EmoteWheelOverlayInPlace", {
+        EmoteWheelOverlayPad: UF,
+        EmoteWheelOverlayClosed: LF,
+        EmoteWheelOverlayClosedDrawing: LF && yF,
+        EmoteWheelOverlayClosedHighlight: LF && EF
       })
     }
 
-    function Xk(kk) {
-      return kk.flatMap((kk => {
-        const mk = null !== kk ? (0, Jk.d)("emote", kk) : null;
-        return null !== mk ? [mk] : []
+    function GF(FF) {
+      return FF.flatMap((FF => {
+        const LF = null !== FF ? (0, uF.d)("emote", FF) : null;
+        return null !== LF ? [LF] : []
       }))
     }
 
-    function Uk(kk, mk, Gk) {
-      const Qk = null !== mk ? kk[mk] : null;
-      return null !== Qk ? (0, xk.j)(Qk).displayName : Gk("emotes:pickEmote")
+    function eF(FF, LF, yF) {
+      const EF = null !== LF ? FF[LF] : null;
+      return null !== EF ? (0, ZF.i)(EF).displayName : yF("emotes:pickEmote")
     }
 
-    function gk(kk) {
+    function bF(FF) {
       let {
-        slots: mk,
-        highlightedSlotIdx: Gk,
-        centreLabel: Qk,
-        onSelect: Mk
-      } = kk;
+        slots: LF,
+        highlightedSlotIdx: yF,
+        centreLabel: EF,
+        onSelect: AF
+      } = FF;
       const {
-        t: nk
-      } = (0, Hk.F)();
-      return (0, Zk.jsxs)("div", {
+        t: CF
+      } = (0, pF.H)();
+      return (0, NF.jsxs)("div", {
         className: "EmoteWheel",
         style: {
-          width: 2 * dk.s + "rem",
-          height: 2 * dk.s + "rem"
+          width: 2 * HF.r + "rem",
+          height: 2 * HF.r + "rem"
         },
-        children: [(0, Zk.jsxs)("svg", {
+        children: [(0, NF.jsxs)("svg", {
           className: "EmoteWheelSvg",
-          viewBox: `0 0 ${dk.p} ${dk.p}`,
-          children: [mk.map(((kk, mk) => (0, Zk.jsx)("path", {
-            d: jk(mk),
-            className: hk()("EmoteWheelWedge", {
-              EmoteWheelWedgeHighlighted: mk === Gk,
-              EmoteWheelWedgeDisabled: null === kk
+          viewBox: `0 0 ${HF.p} ${HF.p}`,
+          children: [LF.map(((FF, LF) => (0, NF.jsx)("path", {
+            d: rF(LF),
+            className: VF()("EmoteWheelWedge", {
+              EmoteWheelWedgeHighlighted: LF === yF,
+              EmoteWheelWedgeDisabled: null === FF
             }),
-            onClick: mk => {
-              mk.stopPropagation(), null !== kk && (null === Mk || void 0 === Mk || Mk(kk))
+            onClick: LF => {
+              LF.stopPropagation(), null !== FF && (null === AF || void 0 === AF || AF(FF))
             },
-            "aria-label": null !== kk ? (0, xk.j)(kk).displayName : nk("emotes:emptySlot")
-          }, mk))), (0, Zk.jsx)("circle", {
+            "aria-label": null !== FF ? (0, ZF.i)(FF).displayName : CF("emotes:emptySlot")
+          }, LF))), (0, NF.jsx)("circle", {
             className: "EmoteWheelOuterRing",
-            cx: dk.f,
-            cy: dk.f,
-            r: dk.l
-          }), (0, Zk.jsx)("circle", {
+            cx: HF.i,
+            cy: HF.i,
+            r: HF.m
+          }), (0, NF.jsx)("circle", {
             className: "EmoteWheelInnerRing",
-            cx: dk.f,
-            cy: dk.f,
-            r: dk.h
-          }), null !== Gk && (0, Zk.jsx)("path", {
+            cx: HF.i,
+            cy: HF.i,
+            r: HF.l
+          }), null !== yF && (0, NF.jsx)("path", {
             className: "EmoteWheelWedgeOutline",
-            d: jk(Gk)
+            d: rF(yF)
           })]
-        }), mk.map(((kk, mk) => {
-          const Qk = (0, dk.z)(mk, ck.l),
-            xk = dk.c * Math.cos(Qk),
-            Hk = dk.c * Math.sin(Qk);
-          return (0, Zk.jsx)("div", {
-            className: hk()("EmoteWheelSlotIcon", {
-              EmoteWheelSlotIconHighlighted: mk === Gk,
-              EmoteWheelSlotIconDisabled: null === kk
+        }), LF.map(((FF, LF) => {
+          const EF = (0, HF.C)(LF, UF.j),
+            ZF = HF.e * Math.cos(EF),
+            pF = HF.e * Math.sin(EF);
+          return (0, NF.jsx)("div", {
+            className: VF()("EmoteWheelSlotIcon", {
+              EmoteWheelSlotIconHighlighted: LF === yF,
+              EmoteWheelSlotIconDisabled: null === FF
             }),
             style: {
-              left: `calc(50% + ${xk}rem)`,
-              top: `calc(50% + ${Hk}rem)`,
-              backgroundImage: null !== kk ? `url(${(0,Jk.d)("emote",kk)})` : void 0
+              left: `calc(50% + ${ZF}rem)`,
+              top: `calc(50% + ${pF}rem)`,
+              backgroundImage: null !== FF ? `url(${(0,uF.d)("emote",FF)})` : void 0
             },
             "aria-hidden": !0
-          }, mk)
-        })), (0, Zk.jsx)("div", {
+          }, LF)
+        })), (0, NF.jsx)("div", {
           className: "EmoteWheelHint SmallTextBold",
-          children: Qk
+          children: EF
         })]
       })
     }
   },
-  12857: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Sk,
-      f: () => Ik,
-      h: () => Tk
+  12839: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => kF,
+      h: () => fF,
+      k: () => tF
     });
-    var Qk = Gk(68),
-      hk = Gk(6946),
-      ck = Gk(1355),
-      xk = Gk(1905),
-      Hk = Gk(27),
-      Jk = Gk(6413),
-      dk = Gk(3307),
-      Zk = Gk(767),
-      jk = Gk(2579),
-      Mk = Gk(2629),
-      nk = Gk(1424),
-      ek = Gk(19),
-      Xk = Gk(2113),
-      Uk = Gk(12859),
-      gk = Gk(12876),
-      lk = Gk(12867),
-      pk = Gk(12880),
-      qk = Gk(12764),
-      Ck = Gk(12884),
-      Rk = Gk(4576),
-      Pk = Gk(12893),
-      Lk = (Gk(12928), Gk(1322));
-    let ik = null;
+    var EF = yF(70),
+      VF = yF(6981),
+      UF = yF(1374),
+      ZF = yF(1920),
+      pF = yF(22),
+      uF = yF(6397),
+      HF = yF(3305),
+      NF = yF(727),
+      rF = yF(2639),
+      AF = yF(2687),
+      CF = yF(1469),
+      JF = yF(15),
+      GF = yF(2172),
+      eF = yF(12847),
+      bF = yF(12861),
+      vF = yF(12853),
+      QF = yF(12863),
+      MF = yF(12740),
+      wF = yF(12865),
+      aF = yF(4570),
+      RF = yF(12870),
+      qF = (yF(12910), yF(1343));
+    let gF = null;
 
-    function Ik() {
-      return null !== ik
+    function fF() {
+      return null !== gF
     }
 
-    function Tk() {
-      return "pad" === ik
+    function tF() {
+      return "pad" === gF
     }
 
-    function vk() {
-      return "inGame" === ek.b.get("gameState") && !(0, Xk.p)()
+    function XF() {
+      return "inGame" === JF.b.get("gameState") && !(0, GF.p)()
     }
-    const Sk = (0, Qk.memo)((function() {
+    const kF = (0, EF.memo)((function() {
       const {
-        t: kk
-      } = (0, nk.F)(), {
-        userContext: mk
-      } = (0, ck.b)(), [Gk, ek] = (0, Qk.useState)(null), [Tk, Sk] = (0, Qk.useState)(null), uk = (0, Qk.useRef)(null), Dk = (0, Qk.useCallback)((kk => {
-        uk.current = kk, Sk(kk)
-      }), []), ak = (0, Qk.useRef)(0), wk = (0, Qk.useRef)(null), Ek = (0, Qk.useRef)({
+        t: FF
+      } = (0, CF.H)(), {
+        userContext: LF
+      } = (0, UF.e)(), [yF, JF] = (0, EF.useState)(null), [tF, kF] = (0, EF.useState)(null), PF = (0, EF.useRef)(null), nF = (0, EF.useCallback)((FF => {
+        PF.current = FF, kF(FF)
+      }), []), IF = (0, EF.useRef)(0), DF = (0, EF.useRef)(null), WF = (0, EF.useRef)({
         x: 0,
         y: 0
-      }), Yk = (0, Qk.useRef)(null), [Ok, Kk] = (0, Qk.useState)(0), bk = (0, Qk.useMemo)((() => {
-        const kk = (0, Rk.x)(mk);
-        return (0, Uk.p)(kk)
-      }), [mk, Ok, mk.getOwnedCosmeticPacks(), mk.dailyDrop]), {
-        keptInPlace: tk,
-        closedDrawing: Bk,
-        closedHighlightSlotIdx: Nk,
-        faceKey: Wk,
-        noteOpen: Vk,
-        noteClose: zk
-      } = (0, Pk.f)(bk, Ik);
-      (0, Mk.e)("cosmeticsUpdated", (kk => {
-        kk.some((kk => kk.local && "emote" === kk.Vk)) && Kk((kk => kk + 1))
+      }), KF = (0, EF.useRef)(null), [cF, mF] = (0, EF.useState)(0), hF = (0, EF.useMemo)((() => {
+        const FF = (0, aF.y)(LF);
+        return (0, eF.t)(FF)
+      }), [LF, cF, LF.getOwnedCosmeticPacks(), LF.dailyDrop]), {
+        keptInPlace: zF,
+        closedDrawing: BF,
+        closedHighlightSlotIdx: oF,
+        faceKey: sF,
+        noteOpen: SF,
+        noteClose: lF
+      } = (0, RF.g)(hF, fF);
+      (0, AF.c)("cosmeticsUpdated", (FF => {
+        FF.some((FF => FF.local && "emote" === FF.SF)) && mF((FF => FF + 1))
       }));
-      const Ak = (0, Qk.useRef)(!1),
-        yk = (0, Qk.useCallback)((function(kk) {
-          let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          "pad" === kk && (0, pk.g)(), Ak.current = mk, Vk(kk), Ek.current = {
+      const OF = (0, EF.useRef)(!1),
+        jF = (0, EF.useCallback)((function(FF) {
+          let LF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          "pad" === FF && (0, QF.h)(), OF.current = LF, SF(FF), WF.current = {
             x: 0,
             y: 0
-          }, Dk(null), ek(kk)
-        }), [Dk, Vk]),
-        Fk = (0, Qk.useCallback)((() => {
-          zk(), ek(null), Dk(null), Ek.current = {
+          }, nF(null), JF(FF)
+        }), [nF, SF]),
+        YF = (0, EF.useCallback)((() => {
+          lF(), JF(null), nF(null), WF.current = {
             x: 0,
             y: 0
           }
-        }), [Dk, zk]),
-        fk = (0, Qk.useCallback)((kk => {
-          if (Date.now() < ak.current) return;
-          const mk = (0, dk.j)(kk),
-            Gk = !!mk.holdUntilMove,
-            Qk = Gk ? 600 : Math.ceil(1e3 * mk.animation.animation_length / dk.c) + 200;
-          ak.current = Date.now() + Qk, wk.current = kk, jk.gameBridge.send("playEmote", kk), jk.gameBridge.send("applyTemporaryThirdPerson", Gk ? {} : {
-            durationMs: Qk
+        }), [nF, lF]),
+        xF = (0, EF.useCallback)((FF => {
+          if (Date.now() < IF.current) return;
+          const LF = (0, HF.i)(FF),
+            yF = !!LF.holdUntilMove,
+            EF = yF ? 600 : Math.ceil(1e3 * LF.animation.animation_length / HF.b) + 200;
+          IF.current = Date.now() + EF, DF.current = FF, rF.gameBridge.send("playEmote", FF), rF.gameBridge.send("applyTemporaryThirdPerson", yF ? {} : {
+            durationMs: EF
           })
         }), []);
-      (0, xk.h)("requestToggleEmoteWheel", (() => {
-        null === Gk ? vk() && yk("click") : Fk()
-      })), (0, xk.h)("requestEmoteWheelHoldOpen", (() => {
-        null === Gk && vk() && yk((0, gk.d)() ? "hold" : "click")
-      })), (0, xk.h)("requestEmoteWheelPadOpen", (kk => {
-        null !== Gk || !vk() || (0, qk.e)() || (0, Ck.q)() || yk("pad", kk)
-      })), (0, xk.h)("requestEmoteRepeatLast", (() => {
-        if (null !== Gk || !vk() || (0, qk.e)() || (0, Ck.q)()) return;
-        const kk = wk.current;
-        null !== kk && bk.includes(kk) ? fk(kk) : yk("pad", !0)
+      (0, ZF.f)("requestToggleEmoteWheel", (() => {
+        null === yF ? XF() && jF("click") : YF()
+      })), (0, ZF.f)("requestEmoteWheelHoldOpen", (() => {
+        null === yF && XF() && jF((0, bF.d)() ? "hold" : "click")
+      })), (0, ZF.f)("requestEmoteWheelPadOpen", (FF => {
+        null !== yF || !XF() || (0, MF.b)() || (0, wF.t)() || jF("pad", FF)
+      })), (0, ZF.f)("requestEmoteRepeatLast", (() => {
+        if (null !== yF || !XF() || (0, MF.b)() || (0, wF.t)()) return;
+        const FF = DF.current;
+        null !== FF && hF.includes(FF) ? xF(FF) : jF("pad", !0)
       }));
-      const rk = () => {
-        const kk = uk.current,
-          mk = null !== kk ? bk[kk] : null;
-        null !== mk && "pad" === Gk && Date.now() < ak.current || (Fk(), null !== mk && fk(mk))
+      const TF = () => {
+        const FF = PF.current,
+          LF = null !== FF ? hF[FF] : null;
+        null !== LF && "pad" === yF && Date.now() < IF.current || (YF(), null !== LF && xF(LF))
       };
-      (0, xk.h)("emoteWheelPadAim", (kk => {
-        if ("pad" !== Gk) return;
-        const mk = (0, lk.C)(kk, Zk.l, uk.current);
-        Dk(null !== mk && null !== bk[mk] ? mk : null)
-      })), (0, xk.h)("requestEmoteWheelPadCommit", (kk => {
-        "pad" !== Gk || kk && Ak.current || rk()
-      })), (0, xk.h)("appManagerUpdated|activeInputDevice", (kk => {
-        null !== Gk && "pad" === Gk !== ("gamepad" === kk) && Fk()
-      })), (0, Qk.useLayoutEffect)((() => (ik = Gk, (0, Jk.v)("emoteWheel", "pad" === Gk), Hk.l.Ij(Jk.n), () => {
-        ik = null, (0, Jk.v)("emoteWheel", !1), Hk.l.Ij(Jk.n)
-      })), [Gk]), (0, xk.h)("requestEmoteWheelHoldRelease", (() => {
-        "hold" === Gk && rk()
-      })), (0, xk.h)("requestEmoteWheelClose", (() => {
-        null !== Gk && Fk()
-      })), (0, xk.h)("appManagerUpdated|gameState", (kk => {
-        "inGame" !== kk && Fk()
-      })), (0, xk.h)("appManagerUpdated|menuStack", (() => {
-        (0, Xk.p)() && Fk()
-      })), (0, xk.h)("pointerLockUpdate", (kk => {
-        kk || "hold" !== Gk || Fk()
-      })), (0, Qk.useEffect)((() => {
-        if (null === Gk) return;
-        const kk = kk => {
-          "Escape" === kk.key && (kk.stopImmediatePropagation(), kk.preventDefault(), Fk())
+      (0, ZF.f)("emoteWheelPadAim", (FF => {
+        if ("pad" !== yF) return;
+        const LF = (0, vF.E)(FF, NF.j, PF.current);
+        nF(null !== LF && null !== hF[LF] ? LF : null)
+      })), (0, ZF.f)("requestEmoteWheelPadCommit", (FF => {
+        "pad" !== yF || FF && OF.current || TF()
+      })), (0, ZF.f)("appManagerUpdated|activeInputDevice", (FF => {
+        null !== yF && "pad" === yF !== ("gamepad" === FF) && YF()
+      })), (0, EF.useLayoutEffect)((() => (gF = yF, (0, uF.t)("emoteWheel", "pad" === yF), pF.j.Hr(uF.n), () => {
+        gF = null, (0, uF.t)("emoteWheel", !1), pF.j.Hr(uF.n)
+      })), [yF]), (0, ZF.f)("requestEmoteWheelHoldRelease", (() => {
+        "hold" === yF && TF()
+      })), (0, ZF.f)("requestEmoteWheelClose", (() => {
+        null !== yF && YF()
+      })), (0, ZF.f)("appManagerUpdated|gameState", (FF => {
+        "inGame" !== FF && YF()
+      })), (0, ZF.f)("appManagerUpdated|menuStack", (() => {
+        (0, GF.p)() && YF()
+      })), (0, ZF.f)("pointerLockUpdate", (FF => {
+        FF || "hold" !== yF || YF()
+      })), (0, EF.useEffect)((() => {
+        if (null === yF) return;
+        const FF = FF => {
+          "Escape" === FF.key && (FF.stopImmediatePropagation(), FF.preventDefault(), YF())
         };
-        return document.addEventListener("keydown", kk, !0), () => {
-          document.removeEventListener("keydown", kk, !0)
+        return document.addEventListener("keydown", FF, !0), () => {
+          document.removeEventListener("keydown", FF, !0)
         }
-      }), [Gk, Fk]), (0, hk.e)(!0, "click" === Gk, "EmoteWheelOverlay"), (0, Qk.useEffect)((() => {
-        if ("hold" === Gk) return jk.gameBridge.send("holdEmoteWheel", !0), () => {
-          jk.gameBridge.send("holdEmoteWheel", !1)
+      }), [yF, YF]), (0, VF.c)(!0, "click" === yF, "EmoteWheelOverlay"), (0, EF.useEffect)((() => {
+        if ("hold" === yF) return rF.gameBridge.send("holdEmoteWheel", !0), () => {
+          rF.gameBridge.send("holdEmoteWheel", !1)
         }
-      }), [Gk]), (0, Qk.useEffect)((() => {
-        if ("hold" !== Gk) return;
-        const kk = parseFloat(window.getComputedStyle(document.documentElement).fontSize),
-          mk = lk.s * kk,
-          Qk = lk.q * kk,
-          hk = kk => {
-            let Gk = Ek.current.x + kk.movementX,
-              hk = Ek.current.y + kk.movementY;
-            const ck = Math.hypot(Gk, hk);
-            if (ck > mk) {
-              const kk = mk / ck;
-              Gk *= kk, hk *= kk
+      }), [yF]), (0, EF.useEffect)((() => {
+        if ("hold" !== yF) return;
+        const FF = parseFloat(window.getComputedStyle(document.documentElement).fontSize),
+          LF = vF.r * FF,
+          EF = vF.q * FF,
+          VF = FF => {
+            let yF = WF.current.x + FF.movementX,
+              VF = WF.current.y + FF.movementY;
+            const UF = Math.hypot(yF, VF);
+            if (UF > LF) {
+              const FF = LF / UF;
+              yF *= FF, VF *= FF
             }
-            Ek.current = {
-              x: Gk,
-              y: hk
-            }, Dk(function(kk, mk, Gk, Qk) {
-              if (Math.hypot(kk, mk) < Gk) return null;
-              const hk = (0, lk.v)(kk, mk, Zk.l);
-              return null === Qk[hk] ? null : hk
-            }(Gk, hk, Qk, bk))
+            WF.current = {
+              x: yF,
+              y: VF
+            }, nF(function(FF, LF, yF, EF) {
+              if (Math.hypot(FF, LF) < yF) return null;
+              const VF = (0, vF.y)(FF, LF, NF.j);
+              return null === EF[VF] ? null : VF
+            }(yF, VF, EF, hF))
           };
-        return document.addEventListener("mousemove", hk), () => {
-          document.removeEventListener("mousemove", hk)
+        return document.addEventListener("mousemove", VF), () => {
+          document.removeEventListener("mousemove", VF)
         }
-      }), [Gk, bk, Dk]);
-      const sk = null === Gk,
-        km = !sk || tk;
-      if ((0, Qk.useLayoutEffect)((() => {
-          var kk;
-          null === (kk = Yk.current) || void 0 === kk || kk.toggleAttribute("inert", sk)
-        }), [sk, km]), !km) return null;
-      const mm = sk ? Nk : "hold" === Gk || "pad" === Gk ? Tk : null,
-        Gm = (0, Uk.i)(bk, sk ? Nk : Tk, kk);
-      return (0, Lk.jsx)("div", {
-        ref: Yk,
-        className: (0, Uk.l)({
-          closed: sk,
-          closedDrawing: Bk,
-          closedHighlight: null !== Nk,
-          pad: "pad" === Gk
+      }), [yF, hF, nF]);
+      const iF = null === yF,
+        dF = !iF || zF;
+      if ((0, EF.useLayoutEffect)((() => {
+          var FF;
+          null === (FF = KF.current) || void 0 === FF || FF.toggleAttribute("inert", iF)
+        }), [iF, dF]), !dF) return null;
+      const FL = iF ? oF : "hold" === yF || "pad" === yF ? tF : null,
+        LL = (0, eF.j)(hF, iF ? oF : tF, FF);
+      return (0, qF.jsx)("div", {
+        ref: KF,
+        className: (0, eF.m)({
+          closed: iF,
+          closedDrawing: BF,
+          closedHighlight: null !== oF,
+          pad: "pad" === yF
         }),
-        "aria-hidden": !!sk || void 0,
-        onMouseDown: sk ? void 0 : kk => {
-          kk.target === kk.currentTarget && Fk()
+        "aria-hidden": !!iF || void 0,
+        onMouseDown: iF ? void 0 : FF => {
+          FF.target === FF.currentTarget && YF()
         },
-        children: (0, Lk.jsx)(Uk.b, {
-          slots: bk,
-          highlightedSlotIdx: mm,
-          centreLabel: Gm,
-          onSelect: sk ? void 0 : kk => {
-            Fk(), fk(kk)
+        children: (0, qF.jsx)(eF.e, {
+          slots: hF,
+          highlightedSlotIdx: FL,
+          centreLabel: LL,
+          onSelect: iF ? void 0 : FF => {
+            YF(), xF(FF)
           }
-        }, Wk)
+        }, sF)
       })
     }))
   },
-  12807: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => xk,
-      h: () => ck
+  12789: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => ZF,
+      f: () => UF
     });
-    var Qk = Gk(2563);
-    const hk = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      ck = kk => "string" === typeof kk.icon && "" !== kk.icon && "string" === typeof kk.keycode && hk.test(kk.keycode),
-      xk = kk => "Space" === kk ? "_" : Qk.i[kk]
+    var EF = yF(2618);
+    const VF = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      UF = FF => "string" === typeof FF.icon && "" !== FF.icon && "string" === typeof FF.keycode && VF.test(FF.keycode),
+      ZF = FF => "Space" === FF ? "_" : EF.g[FF]
   },
-  12876: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk
+  12861: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => VF
     });
-    var Qk = Gk(19);
+    var EF = yF(15);
 
-    function hk() {
-      return !Qk.b.get("isTouchScreen") && null !== document.pointerLockElement
+    function VF() {
+      return !EF.b.get("isTouchScreen") && null !== document.pointerLockElement
     }
   },
-  12902: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => jk,
-      e: () => Xk,
-      f: () => ek,
-      i: () => pk,
-      k: () => Uk,
-      n: () => lk,
-      p: () => gk
+  12881: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => rF,
+      e: () => GF,
+      h: () => JF,
+      i: () => QF,
+      j: () => eF,
+      k: () => vF,
+      m: () => bF
     });
-    var Qk = Gk(68),
-      hk = Gk(4252),
-      ck = Gk(27),
-      xk = Gk(19),
-      Hk = Gk(12910),
-      Jk = Gk(12899),
-      dk = Gk(932),
-      Zk = Gk(4965);
-    const jk = 2e3,
-      Mk = 2,
-      nk = 8;
+    var EF = yF(70),
+      VF = yF(4231),
+      UF = yF(22),
+      ZF = yF(15),
+      pF = yF(12889),
+      uF = yF(12878),
+      HF = yF(894),
+      NF = yF(4932);
+    const rF = 2e3,
+      AF = 2,
+      CF = 8;
 
-    function ek(kk, mk) {
+    function JF(FF, LF) {
       let {
-        lowPriority: Gk = !1
+        lowPriority: yF = !1
       } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Qk = kk.map((kk => {
-        const mk = new Image;
-        return Gk && (mk.fetchPriority = "low"), mk.src = kk, mk.decode().catch((() => {}))
+      const EF = FF.map((FF => {
+        const LF = new Image;
+        return yF && (LF.fetchPriority = "low"), LF.src = FF, LF.decode().catch((() => {}))
       }));
-      return new Promise((kk => {
-        const Gk = setTimeout((() => {
-          kk("timed out")
-        }), mk);
-        Promise.all(Qk).then((() => {
-          clearTimeout(Gk), kk("decoded")
+      return new Promise((FF => {
+        const yF = setTimeout((() => {
+          FF("timed out")
+        }), LF);
+        Promise.all(EF).then((() => {
+          clearTimeout(yF), FF("decoded")
         }))
       }))
     }
 
-    function Xk(kk) {
-      let mk = 0,
-        Gk = 0;
-      const Qk = () => {
-        mk++, mk > Mk ? kk() : Gk = requestAnimationFrame(Qk)
+    function GF(FF) {
+      let LF = 0,
+        yF = 0;
+      const EF = () => {
+        LF++, LF > AF ? FF() : yF = requestAnimationFrame(EF)
       };
-      return Gk = requestAnimationFrame(Qk), () => {
-        cancelAnimationFrame(Gk)
+      return yF = requestAnimationFrame(EF), () => {
+        cancelAnimationFrame(yF)
       }
     }
 
-    function Uk(kk) {
-      let mk = () => {};
-      const Gk = () => {
-        mk = (0, dk.h)((mk => {
-          mk.timeRemaining() < nk ? Gk() : kk()
+    function eF(FF) {
+      let LF = () => {};
+      const yF = () => {
+        LF = (0, HF.i)((LF => {
+          LF.timeRemaining() < CF ? yF() : FF()
         }))
       };
-      return Gk(), () => {
-        mk()
+      return yF(), () => {
+        LF()
       }
     }
 
-    function gk(kk, mk) {
-      let Gk = () => {},
-        Qk = null;
-      const hk = () => {
-        Gk = kk((() => {
-          const kk = (0, Zk.f)();
-          null !== kk ? (Qk = kk, mk(kk)) : Gk = (0, Zk.r)(hk)
+    function bF(FF, LF) {
+      let yF = () => {},
+        EF = null;
+      const VF = () => {
+        yF = FF((() => {
+          const FF = (0, NF.f)();
+          null !== FF ? (EF = FF, LF(FF)) : yF = (0, NF.t)(VF)
         }))
       };
-      return hk(), () => {
-        var kk;
-        Gk(), null === (kk = Qk) || void 0 === kk || kk()
+      return VF(), () => {
+        var FF;
+        yF(), null === (FF = EF) || void 0 === FF || FF()
       }
     }
 
-    function lk(kk, mk) {
-      return gk((mk => function(kk, mk) {
-        let Gk, Qk = !1,
-          hk = () => {};
-        const ck = () => {
-          if (Qk) return;
-          const xk = kk.pollMsUntilIdle();
-          xk > 0 ? Gk = setTimeout(ck, xk) : hk = (0, dk.h)((Gk => {
-            Qk || (Gk.timeRemaining() < nk || kk.pollMsUntilIdle() > 0 ? ck() : mk())
+    function vF(FF, LF) {
+      return bF((LF => function(FF, LF) {
+        let yF, EF = !1,
+          VF = () => {};
+        const UF = () => {
+          if (EF) return;
+          const ZF = FF.pollMsUntilIdle();
+          ZF > 0 ? yF = setTimeout(UF, ZF) : VF = (0, HF.i)((yF => {
+            EF || (yF.timeRemaining() < CF || FF.pollMsUntilIdle() > 0 ? UF() : LF())
           }))
         };
-        return ck(), () => {
-          Qk = !0, clearTimeout(Gk), hk()
+        return UF(), () => {
+          EF = !0, clearTimeout(yF), VF()
         }
-      }(kk, mk)), mk)
+      }(FF, LF)), LF)
     }
 
-    function pk(kk, mk) {
+    function QF(FF, LF) {
       let {
-        drawsOnShow: Gk = !1,
-        keepsWatching: dk = !1
+        drawsOnShow: yF = !1,
+        keepsWatching: HF = !1
       } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Zk = Gk || dk,
-        jk = (0, hk.j)(),
-        [Mk, nk] = (0, Qk.useState)((() => jk.shown || !Zk && xk.b.get("isAppSkipped"))),
-        [ek, Uk] = (0, Qk.useState)(!1);
-      return (0, Qk.useEffect)((() => {
-        if (Mk) return;
-        let Gk, Qk = !1,
-          hk = () => {},
-          ek = performance.now(),
-          gk = () => {},
-          pk = !Zk,
-          qk = null,
-          Ck = null,
-          Rk = !1,
-          Pk = null,
-          Lk = () => {};
-        const ik = () => {
-            var kk;
-            Lk(), null === (kk = Pk) || void 0 === kk || kk.stop(), Pk = null
+      const NF = yF || HF,
+        rF = (0, VF.l)(),
+        [AF, CF] = (0, EF.useState)((() => rF.shown || !NF && ZF.b.get("isAppSkipped"))),
+        [JF, eF] = (0, EF.useState)(!1);
+      return (0, EF.useEffect)((() => {
+        if (AF) return;
+        let yF, EF = !1,
+          VF = () => {},
+          JF = performance.now(),
+          bF = () => {},
+          QF = !NF,
+          MF = null,
+          wF = null,
+          aF = !1,
+          RF = null,
+          qF = () => {};
+        const gF = () => {
+            var FF;
+            qF(), null === (FF = RF) || void 0 === FF || FF.stop(), RF = null
           },
-          Ik = mk => {
-            Qk || (Qk = !0, ik(), nk(!0), (0, Hk.I)(kk, mk, performance.now() - ek))
+          fF = LF => {
+            EF || (EF = !0, gF(), CF(!0), (0, pF.A)(FF, LF, performance.now() - JF))
           },
-          Tk = Zk ? () => {} : jk.whenShown((() => {
-            Ik("cut short as the in-game UI showed")
+          tF = NF ? () => {} : rF.whenShown((() => {
+            fF("cut short as the in-game UI showed")
           })),
-          vk = ck.l.subscribe("appManagerUpdated|isAppSkipped", (mk => {
-            if (mk && pk && dk && null !== Ck) Gk = Ck, pk = !1, Rk = !0, hk(), hk = () => {}, ik(), Lk = () => {}, Uk(!0), qk = Gk, (0, Hk.I)(kk, "paused by a full-screen prompt", performance.now() - ek);
-            else if (mk && pk) Ik("cut short by a full-screen prompt");
-            else if (!mk && null !== qk) {
-              const kk = qk;
-              qk = null, kk()
+          XF = UF.j.subscribe("appManagerUpdated|isAppSkipped", (LF => {
+            if (LF && QF && HF && null !== wF) yF = wF, QF = !1, aF = !0, VF(), VF = () => {}, gF(), qF = () => {}, eF(!0), MF = yF, (0, pF.A)(FF, "paused by a full-screen prompt", performance.now() - JF);
+            else if (LF && QF) fF("cut short by a full-screen prompt");
+            else if (!LF && null !== MF) {
+              const FF = MF;
+              MF = null, FF()
             }
-            var Gk
+            var yF
           }));
-        return pk && xk.b.get("isAppSkipped") && Ik("cut short by a full-screen prompt"), Qk || mk({
-          over: () => Qk,
-          paused: () => Rk,
-          afterFrames: kk => {
-            Rk || (hk = Xk((() => {
-              Qk || Rk || kk()
+        return QF && ZF.b.get("isAppSkipped") && fF("cut short by a full-screen prompt"), EF || LF({
+          over: () => EF,
+          paused: () => aF,
+          afterFrames: FF => {
+            aF || (VF = GF((() => {
+              EF || aF || FF()
             })))
           },
-          whenShown: kk => {
-            const mk = () => {
-              Qk || (pk = !0, Rk ? (Rk = !1, kk(), Uk(!1)) : (ek = performance.now(), kk()))
+          whenShown: FF => {
+            const LF = () => {
+              EF || (QF = !0, aF ? (aF = !1, FF(), eF(!1)) : (JF = performance.now(), FF()))
             };
-            dk && (Ck = mk), gk = jk.whenShown((() => {
-              xk.b.get("isAppSkipped") ? qk = mk : mk()
+            HF && (wF = LF), bF = rF.whenShown((() => {
+              ZF.b.get("isAppSkipped") ? MF = LF : LF()
             }))
           },
-          whenIdle: kk => {
-            Rk || (Lk = lk(Pk ??= (0, Jk.e)(), (mk => {
-              Qk || Rk ? mk() : kk(mk)
+          whenIdle: FF => {
+            aF || (qF = vF(RF ??= (0, uF.e)(), (LF => {
+              EF || aF ? LF() : FF(LF)
             })))
           },
-          after: (kk, mk) => {
-            Gk = setTimeout((() => {
-              Qk || mk()
-            }), kk)
+          after: (FF, LF) => {
+            yF = setTimeout((() => {
+              EF || LF()
+            }), FF)
           },
-          finish: Ik
+          finish: fF
         }), () => {
-          Qk = !0, clearTimeout(Gk), hk(), ik(), Tk(), gk(), ck.l.unsubscribe(vk)
+          EF = !0, clearTimeout(yF), VF(), gF(), tF(), bF(), UF.j.unsubscribe(XF)
         }
-      }), []), !Mk && !ek
+      }), []), !AF && !JF
     }
   },
-  12867: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      A: () => Mk,
-      C: () => nk,
-      c: () => ck,
-      f: () => Hk,
-      h: () => dk,
-      l: () => Jk,
-      p: () => xk,
-      q: () => hk,
-      s: () => Qk,
-      t: () => ek,
-      v: () => jk,
-      z: () => Zk
+  12853: (FF, LF, yF) => {
+    yF.d(LF, {
+      C: () => NF,
+      D: () => AF,
+      E: () => CF,
+      e: () => UF,
+      i: () => pF,
+      l: () => HF,
+      m: () => uF,
+      p: () => ZF,
+      q: () => VF,
+      r: () => EF,
+      v: () => JF,
+      y: () => rF
     });
-    const Qk = 14,
-      hk = 6,
-      ck = (Qk + hk) / 2,
-      xk = 200,
-      Hk = xk / 2,
-      Jk = xk / 2 - 1,
-      dk = hk / Qk * (xk / 2),
-      Zk = (kk, mk) => -Math.PI / 2 + 2 * kk * Math.PI / mk,
-      jk = (kk, mk, Gk) => {
-        const Qk = 2 * Math.PI / Gk;
-        return (Math.round((Math.atan2(mk, kk) + Math.PI / 2) / Qk) % Gk + Gk) % Gk
+    const EF = 14,
+      VF = 6,
+      UF = (EF + VF) / 2,
+      ZF = 200,
+      pF = ZF / 2,
+      uF = ZF / 2 - 1,
+      HF = VF / EF * (ZF / 2),
+      NF = (FF, LF) => -Math.PI / 2 + 2 * FF * Math.PI / LF,
+      rF = (FF, LF, yF) => {
+        const EF = 2 * Math.PI / yF;
+        return (Math.round((Math.atan2(LF, FF) + Math.PI / 2) / EF) % yF + yF) % yF
       },
-      Mk = .5,
-      nk = (kk, mk, Gk) => Math.hypot(kk.x, kk.y) < Mk ? Gk : jk(kk.x, kk.y, mk),
-      ek = (kk, mk, Gk, Qk, hk) => {
-        const ck = Math.PI / mk,
-          xk = Zk(kk, mk),
-          Hk = xk - ck,
-          Jk = xk + ck,
-          dk = (kk, mk) => `${Gk+kk*Math.cos(mk)} ${Gk+kk*Math.sin(mk)}`;
-        return [`M ${dk(Qk,Hk)}`, `L ${dk(hk,Hk)}`, `A ${hk} ${hk} 0 0 1 ${dk(hk,Jk)}`, `L ${dk(Qk,Jk)}`, `A ${Qk} ${Qk} 0 0 0 ${dk(Qk,Hk)}`, "Z"].join(" ")
+      AF = .5,
+      CF = (FF, LF, yF) => Math.hypot(FF.x, FF.y) < AF ? yF : rF(FF.x, FF.y, LF),
+      JF = (FF, LF, yF, EF, VF) => {
+        const UF = Math.PI / LF,
+          ZF = NF(FF, LF),
+          pF = ZF - UF,
+          uF = ZF + UF,
+          HF = (FF, LF) => `${yF+FF*Math.cos(LF)} ${yF+FF*Math.sin(LF)}`;
+        return [`M ${HF(EF,pF)}`, `L ${HF(VF,pF)}`, `A ${VF} ${VF} 0 0 1 ${HF(VF,uF)}`, `L ${HF(EF,uF)}`, `A ${EF} ${EF} 0 0 0 ${HF(EF,pF)}`, "Z"].join(" ")
       }
   },
-  12893: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => jk,
-      e: () => nk,
-      f: () => ek
+  12870: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => rF,
+      e: () => CF,
+      g: () => JF
     });
-    var Qk = Gk(68),
-      hk = Gk(19),
-      ck = Gk(12899),
-      xk = Gk(12902),
-      Hk = Gk(4965),
-      Jk = Gk(12859),
-      dk = Gk(12910),
-      Zk = Gk(1612);
-    const jk = 150,
-      Mk = 1e3;
+    var EF = yF(70),
+      VF = yF(15),
+      UF = yF(12878),
+      ZF = yF(12881),
+      pF = yF(4932),
+      uF = yF(12847),
+      HF = yF(12889),
+      NF = yF(1669);
+    const rF = 150,
+      AF = 1e3;
 
-    function nk() {
-      const kk = (0, Zk.q)("wheelClosedDraw");
-      return "zero" === kk || "off" === kk ? kk : "nearZero"
+    function CF() {
+      const FF = (0, NF.k)("wheelClosedDraw");
+      return "zero" === FF || "off" === FF ? FF : "nearZero"
     }
 
-    function ek(kk, mk) {
-      const [Gk, Zk] = (0, Qk.useState)(!1), [ek, Xk] = (0, Qk.useState)(!1), [Uk, gk] = (0, Qk.useState)(null), [lk, pk] = (0, Qk.useState)(0), qk = (0, Qk.useRef)(null), Ck = (0, Qk.useRef)(kk);
-      Ck.current = kk;
-      const Rk = (0, Qk.useRef)(mk);
-      Rk.current = mk;
-      const Pk = (0, Qk.useRef)(!1),
-        Lk = (0, Qk.useCallback)((() => {
-          Pk.current && (Pk.current = !1, (0, dk.l)(Ck.current))
+    function JF(FF, LF) {
+      const [yF, NF] = (0, EF.useState)(!1), [JF, GF] = (0, EF.useState)(!1), [eF, bF] = (0, EF.useState)(null), [vF, QF] = (0, EF.useState)(0), MF = (0, EF.useRef)(null), wF = (0, EF.useRef)(FF);
+      wF.current = FF;
+      const aF = (0, EF.useRef)(LF);
+      aF.current = LF;
+      const RF = (0, EF.useRef)(!1),
+        qF = (0, EF.useCallback)((() => {
+          RF.current && (RF.current = !1, (0, HF.k)(wF.current))
         }), []);
-      (0, Qk.useEffect)((() => Lk), [Lk]);
-      const ik = (0, Qk.useCallback)((kk => {
-        const mk = qk.current;
-        Pk.current = !0, (0, dk.v)(kk, Ck.current, null !== mk), null !== mk && (mk(), pk((kk => kk + 1))), Zk(!0)
+      (0, EF.useEffect)((() => qF), [qF]);
+      const gF = (0, EF.useCallback)((FF => {
+        const LF = MF.current;
+        RF.current = !0, (0, HF.q)(FF, wF.current, null !== LF), null !== LF && (LF(), QF((FF => FF + 1))), NF(!0)
       }), []);
-      return (0, Qk.useEffect)((() => {
-        const kk = nk();
-        if ("off" === kk) return void(0, dk.h)();
-        const mk = "nearZero" === kk,
-          Gk = mk ? "closed draw" : "closed raster at opacity 0",
-          Qk = (0, ck.e)(),
-          ek = performance.now();
-        let Uk, lk = !1,
-          pk = () => {},
-          Pk = () => {};
-        const Lk = () => {
-            pk(), Pk(), clearTimeout(Uk)
+      return (0, EF.useEffect)((() => {
+        const FF = CF();
+        if ("off" === FF) return void(0, HF.h)();
+        const LF = "nearZero" === FF,
+          yF = LF ? "closed draw" : "closed raster at opacity 0",
+          EF = (0, UF.e)(),
+          JF = performance.now();
+        let eF, vF = !1,
+          QF = () => {},
+          RF = () => {};
+        const qF = () => {
+            QF(), RF(), clearTimeout(eF)
           },
-          ik = kk => {
-            lk = !0, Qk.stop(), (0, dk.o)(kk, performance.now() - ek, mk ? .004 : 0)
+          gF = FF => {
+            vF = !0, EF.stop(), (0, HF.l)(FF, performance.now() - JF, LF ? .004 : 0)
           },
-          Ik = kk => {
-            pk = (0, xk.n)(Qk, (mk => {
-              if (Rk.current() || hk.b.get("isAppSkipped")) return mk(), void(Uk = setTimeout((() => {
-                Ik(kk)
-              }), Mk));
-              kk(mk)
+          fF = FF => {
+            QF = (0, ZF.k)(EF, (LF => {
+              if (aF.current() || VF.b.get("isAppSkipped")) return LF(), void(eF = setTimeout((() => {
+                fF(FF)
+              }), AF));
+              FF(LF)
             }))
           },
-          Tk = () => {
-            Ik((kk => {
-              if ((0, Hk.l)("emote wheel highlight")) return kk(), void ik("its highlight drawn in the join's waits");
-              const Qk = (0, Jk.m)(Ck.current);
-              if (Qk < 0) return kk(), void ik("with no emote to highlight");
-              const hk = () => {
-                qk.current = null, gk(null), Xk(!1)
+          tF = () => {
+            fF((FF => {
+              if ((0, pF.p)("emote wheel highlight")) return FF(), void gF("its highlight drawn in the join's waits");
+              const EF = (0, uF.p)(wF.current);
+              if (EF < 0) return FF(), void gF("with no emote to highlight");
+              const VF = () => {
+                MF.current = null, bF(null), GF(!1)
               };
-              qk.current = () => {
-                Lk(), hk(), Tk()
-              }, Xk(mk), gk(Qk);
-              const ck = (0, Hk.n)("emote wheel highlight");
-              Pk = (0, xk.e)((() => {
-                Uk = setTimeout((() => {
-                  hk(), (0, dk.r)(Gk, Ck.current), mk && ck(), kk(), ik("with its highlight")
-                }), jk)
+              MF.current = () => {
+                qF(), VF(), tF()
+              }, GF(LF), bF(EF);
+              const UF = (0, pF.r)("emote wheel highlight");
+              RF = (0, ZF.e)((() => {
+                eF = setTimeout((() => {
+                  VF(), (0, HF.m)(yF, wF.current), LF && UF(), FF(), gF("with its highlight")
+                }), rF)
               }))
             }))
           };
-        return Ik((kk => {
-          Zk(!0), Xk(mk);
-          const Qk = (0, Hk.n)("emote wheel closed");
-          Pk = (0, xk.e)((() => {
-            Xk(!1), (0, dk.r)(Gk, Ck.current), mk && Qk(), kk(), (0, Hk.l)("emote wheel highlight") ? ik("its highlight drawn in the join's waits") : (0, xk.f)((0, Jk.f)(Ck.current), xk.d).then((() => {
-              lk || Tk()
+        return fF((FF => {
+          NF(!0), GF(LF);
+          const EF = (0, pF.r)("emote wheel closed");
+          RF = (0, ZF.e)((() => {
+            GF(!1), (0, HF.m)(yF, wF.current), LF && EF(), FF(), (0, pF.p)("emote wheel highlight") ? gF("its highlight drawn in the join's waits") : (0, ZF.h)((0, uF.h)(wF.current), ZF.c).then((() => {
+              vF || tF()
             }))
           }))
         })), () => {
-          lk = !0, Lk(), Qk.stop(), qk.current = null
+          vF = !0, qF(), EF.stop(), MF.current = null
         }
       }), []), {
-        keptInPlace: Gk,
-        closedDrawing: ek,
-        closedHighlightSlotIdx: Uk,
-        faceKey: lk,
-        noteOpen: ik,
-        noteClose: Lk
+        keptInPlace: yF,
+        closedDrawing: JF,
+        closedHighlightSlotIdx: eF,
+        faceKey: vF,
+        noteOpen: gF,
+        noteClose: qF
       }
     }
   },
-  12952: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => xk
+  12925: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => ZF
     });
-    var Qk = Gk(68),
-      hk = Gk(12837),
-      ck = Gk(4249);
+    var EF = yF(70),
+      VF = yF(12810),
+      UF = yF(4224);
 
-    function xk() {
-      const kk = (0, ck.n)("shopInfo"),
-        [, mk] = (0, Qk.useState)((() => (0, hk.b)(kk)));
-      return (0, ck.k)("shopInfo", (kk => {
-        mk((0, hk.b)(kk))
-      })), !(0, hk.b)(kk)
+    function ZF() {
+      const FF = (0, UF.j)("shopInfo"),
+        [, LF] = (0, EF.useState)((() => (0, VF.d)(FF)));
+      return (0, UF.g)("shopInfo", (FF => {
+        LF((0, VF.d)(FF))
+      })), !(0, VF.d)(FF)
     }
   },
-  12805: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => ck,
-      d: () => xk,
-      h: () => Hk,
-      i: () => hk
+  12781: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => UF,
+      d: () => ZF,
+      h: () => pF,
+      l: () => VF
     });
-    var Qk = Gk(12807);
-    const hk = kk => {
-        const mk = [];
-        kk.holdingGun && mk.push({
+    var EF = yF(12789);
+    const VF = FF => {
+        const LF = [];
+        FF.holdingGun && LF.push({
           kind: "reload"
-        }), kk.touchscreenActionButton && mk.push({
+        }), FF.touchscreenActionButton && LF.push({
           kind: "touchButton",
-          label: kk.touchscreenActionButton
+          label: FF.touchscreenActionButton
         });
-        for (const ck of null !== (Gk = null === (hk = kk.customButtons) || void 0 === hk ? void 0 : hk.filter(Qk.h)) && void 0 !== Gk ? Gk : []) {
-          var Gk, hk;
-          mk.push({
+        for (const UF of null !== (yF = null === (VF = FF.customButtons) || void 0 === VF ? void 0 : VF.filter(EF.f)) && void 0 !== yF ? yF : []) {
+          var yF, VF;
+          LF.push({
             kind: "customButton",
-            id: ck.id,
-            icon: ck.icon,
-            description: ck.description
+            id: UF.id,
+            icon: UF.icon,
+            description: UF.description
           })
         }
-        return mk
+        return LF
       },
-      ck = kk => kk.length >= 2,
-      xk = kk => "specialAction" !== kk.kind,
-      Hk = (kk, mk) => {
-        if (null === kk || null === mk) return kk === mk;
-        if (kk.kind !== mk.kind) return !1;
-        switch (kk.kind) {
+      UF = FF => FF.length >= 2,
+      ZF = FF => "specialAction" !== FF.kind,
+      pF = (FF, LF) => {
+        if (null === FF || null === LF) return FF === LF;
+        if (FF.kind !== LF.kind) return !1;
+        switch (FF.kind) {
           case "reload":
             return !0;
           case "specialAction":
-            return kk.action === mk.action;
+            return FF.action === LF.action;
           case "customButton":
-            return kk.id === mk.id && kk.icon === mk.icon;
+            return FF.id === LF.id && FF.icon === LF.icon;
           case "touchButton":
-            return kk.label === mk.label
+            return FF.label === LF.label
         }
       }
   },
-  12798: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Zk,
-      f: () => nk,
-      g: () => jk,
-      i: () => ek
+  12772: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => NF,
+      e: () => CF,
+      f: () => rF,
+      j: () => JF
     });
-    var Qk = Gk(68),
-      hk = Gk(27),
-      ck = Gk(1905),
-      xk = Gk(12805),
-      Hk = Gk(12812);
-    let Jk = null;
-    const dk = () => Jk,
-      Zk = kk => {
-        (0, xk.h)(Jk, kk) || (Jk = kk, hk.l.Ij(Hk.g, Jk))
+    var EF = yF(70),
+      VF = yF(22),
+      UF = yF(1920),
+      ZF = yF(12781),
+      pF = yF(12793);
+    let uF = null;
+    const HF = () => uF,
+      NF = FF => {
+        (0, ZF.h)(uF, FF) || (uF = FF, VF.j.Hr(pF.h, uF))
       },
-      jk = () => {
-        const [kk, mk] = (0, Qk.useState)(dk);
-        return (0, ck.h)(Hk.g, mk), kk
+      rF = () => {
+        const [FF, LF] = (0, EF.useState)(HF);
+        return (0, UF.f)(pF.h, LF), FF
       };
-    let Mk = !1;
-    const nk = kk => {
-        kk !== Mk && (Mk = kk, hk.l.Ij(Hk.i, kk))
+    let AF = !1;
+    const CF = FF => {
+        FF !== AF && (AF = FF, VF.j.Hr(pF.k, FF))
       },
-      ek = () => {
-        const [kk, mk] = (0, Qk.useState)(Mk);
-        return (0, ck.h)(Hk.i, mk), kk
+      JF = () => {
+        const [FF, LF] = (0, EF.useState)(AF);
+        return (0, UF.f)(pF.k, LF), FF
       }
   },
-  12812: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => ck,
-      g: () => Qk,
-      i: () => hk,
-      j: () => Hk,
-      k: () => Jk,
-      n: () => dk,
-      q: () => xk
+  12793: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => UF,
+      h: () => EF,
+      k: () => VF,
+      m: () => pF,
+      p: () => uF,
+      s: () => HF,
+      u: () => ZF
     });
-    const Qk = "controllerActionHintChanged",
-      hk = "controllerActionWheelHintChanged",
-      ck = "controllerOpenChat",
-      xk = "controllerSneakToggledChanged",
-      Hk = "controllerAttackLatchedChanged",
-      Jk = "controllerDropStackHoldChanged",
-      dk = "controllerPickBlockHintChanged"
+    const EF = "controllerActionHintChanged",
+      VF = "controllerActionWheelHintChanged",
+      UF = "controllerOpenChat",
+      ZF = "controllerSneakToggledChanged",
+      pF = "controllerAttackLatchedChanged",
+      uF = "controllerDropStackHoldChanged",
+      HF = "controllerPickBlockHintChanged"
   },
-  12747: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => xk,
-      g: () => ck,
-      k: () => Jk,
-      n: () => Hk
+  12721: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => ZF,
+      e: () => UF,
+      f: () => uF,
+      i: () => pF
     });
-    var Qk = Gk(1905),
-      hk = Gk(1849);
-    const ck = "controllerInventoryCursorChanged",
-      xk = {
+    var EF = yF(1920),
+      VF = yF(1867);
+    const UF = "controllerInventoryCursorChanged",
+      ZF = {
         showing: !1,
         kind: null,
         holding: !1,
@@ -781,569 +781,569 @@ export const modules = {
         dropStackHold: null,
         hotbarPicking: !1
       },
-      Hk = () => {
-        var kk, mk;
-        return (0, Qk.k)(ck, null !== (kk = null === (mk = (0, hk.f)()) || void 0 === mk ? void 0 : mk.getInventoryCursorState()) && void 0 !== kk ? kk : xk)
+      pF = () => {
+        var FF, LF;
+        return (0, EF.g)(UF, null !== (FF = null === (LF = (0, VF.d)()) || void 0 === LF ? void 0 : LF.getInventoryCursorState()) && void 0 !== FF ? FF : ZF)
       },
-      Jk = () => {
-        var kk, mk;
-        return null !== (kk = null === (mk = (0, hk.f)()) || void 0 === mk ? void 0 : mk.isPadSteppingSlots()) && void 0 !== kk && kk
+      uF = () => {
+        var FF, LF;
+        return null !== (FF = null === (LF = (0, VF.d)()) || void 0 === LF ? void 0 : LF.isPadSteppingSlots()) && void 0 !== FF && FF
       }
   },
-  12740: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Mk,
-      g: () => Hk,
-      k: () => Jk,
-      m: () => xk,
-      p: () => ck,
-      r: () => Zk,
-      t: () => jk
+  12717: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => AF,
+      g: () => pF,
+      i: () => uF,
+      l: () => ZF,
+      n: () => UF,
+      q: () => NF,
+      u: () => rF
     });
-    let Qk = null;
-    const hk = new Set,
-      ck = kk => (Qk = kk, () => {
-        if (Qk === kk) {
-          Qk = null;
-          for (const kk of hk) kk()
+    let EF = null;
+    const VF = new Set,
+      UF = FF => (EF = FF, () => {
+        if (EF === FF) {
+          EF = null;
+          for (const FF of VF) FF()
         }
       }),
-      xk = kk => (hk.add(kk), () => {
-        hk.delete(kk)
+      ZF = FF => (VF.add(FF), () => {
+        VF.delete(FF)
       }),
-      Hk = () => Qk,
-      Jk = () => null !== Qk;
-    let dk = null;
-    const Zk = kk => {
-        dk = kk
+      pF = () => EF,
+      uF = () => null !== EF;
+    let HF = null;
+    const NF = FF => {
+        HF = FF
       },
-      jk = () => {
-        const kk = dk;
-        return dk = null, kk
+      rF = () => {
+        const FF = HF;
+        return HF = null, FF
       },
-      Mk = (kk, mk) => {
-        var Gk, Qk;
-        return null !== (Gk = null !== (Qk = kk.find((kk => kk.element === mk))) && void 0 !== Qk ? Qk : kk.find((kk => kk.element.contains(mk)))) && void 0 !== Gk ? Gk : null
+      AF = (FF, LF) => {
+        var yF, EF;
+        return null !== (yF = null !== (EF = FF.find((FF => FF.element === LF))) && void 0 !== EF ? EF : FF.find((FF => FF.element.contains(LF)))) && void 0 !== yF ? yF : null
       }
   },
-  12749: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => ck,
-      f: () => xk
+  12728: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => UF,
+      f: () => ZF
     });
-    var Qk = Gk(68);
-    const hk = new WeakMap,
-      ck = kk => {
-        var mk, Gk;
-        return null !== (mk = null === (Gk = hk.get(kk)) || void 0 === Gk ? void 0 : Gk.current) && void 0 !== mk ? mk : null
+    var EF = yF(70);
+    const VF = new WeakMap,
+      UF = FF => {
+        var LF, yF;
+        return null !== (LF = null === (yF = VF.get(FF)) || void 0 === yF ? void 0 : yF.current) && void 0 !== LF ? LF : null
       },
-      xk = (kk, mk) => {
-        const Gk = (0, Qk.useRef)(mk);
-        Gk.current = mk;
-        const ck = (0, Qk.useRef)(null);
-        (0, Qk.useEffect)((() => {
-          const mk = kk.current,
-            Qk = ck.current;
-          mk !== Qk && (Qk && hk.get(Qk) === Gk && hk.delete(Qk), ck.current = mk, mk && hk.set(mk, Gk))
-        })), (0, Qk.useEffect)((() => () => {
-          const kk = ck.current;
-          kk && hk.get(kk) === Gk && hk.delete(kk), ck.current = null
+      ZF = (FF, LF) => {
+        const yF = (0, EF.useRef)(LF);
+        yF.current = LF;
+        const UF = (0, EF.useRef)(null);
+        (0, EF.useEffect)((() => {
+          const LF = FF.current,
+            EF = UF.current;
+          LF !== EF && (EF && VF.get(EF) === yF && VF.delete(EF), UF.current = LF, LF && VF.set(LF, yF))
+        })), (0, EF.useEffect)((() => () => {
+          const FF = UF.current;
+          FF && VF.get(FF) === yF && VF.delete(FF), UF.current = null
         }), [])
       }
   },
-  12936: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => xk,
-      h: () => Jk,
-      k: () => Hk
+  12916: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => ZF,
+      f: () => uF,
+      i: () => pF
     });
-    Gk(27);
-    var Qk = Gk(2573),
-      hk = Gk(1849),
-      ck = Gk(1830);
-    const xk = kk => {
-        var mk, Gk;
-        return (0, ck.j)() && null !== (mk = null === (Gk = (0, hk.f)()) || void 0 === Gk ? void 0 : Gk.getGlyphForNoaAction(kk)) && void 0 !== mk ? mk : null
+    yF(22);
+    var EF = yF(2633),
+      VF = yF(1867),
+      UF = yF(1842);
+    const ZF = FF => {
+        var LF, yF;
+        return (0, UF.m)() && null !== (LF = null === (yF = (0, VF.d)()) || void 0 === yF ? void 0 : yF.getGlyphForNoaAction(FF)) && void 0 !== LF ? LF : null
       },
-      Hk = "controllerGlyph:",
-      Jk = kk => kk.startsWith(Hk);
-    ck.b, Qk.i, Qk.e
+      pF = "controllerGlyph:",
+      uF = FF => FF.startsWith(pF);
+    UF.e, EF.d, EF.b
   },
-  12206: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk,
-      d: () => Jk,
-      e: () => ck
+  12210: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => ZF,
+      d: () => uF,
+      e: () => UF
     });
-    const Qk = (kk, mk) => {
-        var Gk, Qk;
-        return null !== (Gk = kk && (null === (Qk = Object.getOwnPropertyDescriptor(kk, mk)) || void 0 === Qk ? void 0 : Qk.get)) && void 0 !== Gk ? Gk : null
+    const EF = (FF, LF) => {
+        var yF, EF;
+        return null !== (yF = FF && (null === (EF = Object.getOwnPropertyDescriptor(FF, LF)) || void 0 === EF ? void 0 : EF.get)) && void 0 !== yF ? yF : null
       },
-      hk = kk => {
-        const mk = kk.vendorName;
-        return "string" === typeof mk ? mk : void 0
+      VF = FF => {
+        const LF = FF.vendorName;
+        return "string" === typeof LF ? LF : void 0
       },
-      ck = kk => {
-        const mk = kk;
+      UF = FF => {
+        const LF = FF;
         return {
-          index: mk.index,
-          id: mk.id,
-          connected: mk.connected,
-          mapping: mk.mapping,
-          buttons: Array.from(mk.buttons, (kk => ({
-            pressed: kk.pressed,
-            value: kk.value
+          index: LF.index,
+          id: LF.id,
+          connected: LF.connected,
+          mapping: LF.mapping,
+          buttons: Array.from(LF.buttons, (FF => ({
+            pressed: FF.pressed,
+            value: FF.value
           }))),
-          axes: Array.from(mk.axes),
-          vendorName: hk(kk)
+          axes: Array.from(LF.axes),
+          vendorName: VF(FF)
         }
       },
-      xk = ((kk, mk) => {
-        const Gk = Qk(kk, "index"),
-          ck = Qk(kk, "id"),
-          xk = Qk(kk, "connected"),
-          Hk = Qk(kk, "mapping"),
-          Jk = Qk(kk, "buttons"),
-          dk = Qk(kk, "axes"),
-          Zk = Qk(mk, "pressed"),
-          jk = Qk(mk, "value");
-        return Gk && ck && xk && Hk && Jk && dk && Zk && jk ? kk => {
-          const mk = Jk.call(kk),
-            Qk = dk.call(kk),
-            Mk = {
-              index: Number(Gk.call(kk)),
-              id: String(ck.call(kk)),
-              connected: !0 === xk.call(kk),
-              mapping: String(Hk.call(kk)),
+      ZF = ((FF, LF) => {
+        const yF = EF(FF, "index"),
+          UF = EF(FF, "id"),
+          ZF = EF(FF, "connected"),
+          pF = EF(FF, "mapping"),
+          uF = EF(FF, "buttons"),
+          HF = EF(FF, "axes"),
+          NF = EF(LF, "pressed"),
+          rF = EF(LF, "value");
+        return yF && UF && ZF && pF && uF && HF && NF && rF ? FF => {
+          const LF = uF.call(FF),
+            EF = HF.call(FF),
+            AF = {
+              index: Number(yF.call(FF)),
+              id: String(UF.call(FF)),
+              connected: !0 === ZF.call(FF),
+              mapping: String(pF.call(FF)),
               buttons: [],
               axes: [],
-              vendorName: hk(kk)
+              vendorName: VF(FF)
             };
-          for (let Gk = 0; Gk < mk.length; Gk++) Mk.buttons.push({
-            pressed: !0 === Zk.call(mk[Gk]),
-            value: Number(jk.call(mk[Gk]))
+          for (let yF = 0; yF < LF.length; yF++) AF.buttons.push({
+            pressed: !0 === NF.call(LF[yF]),
+            value: Number(rF.call(LF[yF]))
           });
-          for (let Gk = 0; Gk < Qk.length; Gk++) Mk.axes.push(Number(Qk[Gk]));
-          return Mk
+          for (let yF = 0; yF < EF.length; yF++) AF.axes.push(Number(EF[yF]));
+          return AF
         } : null
       })("undefined" === typeof Gamepad ? null : Gamepad.prototype, "undefined" === typeof GamepadButton ? null : GamepadButton.prototype),
-      Hk = "undefined" === typeof Navigator ? null : Navigator.prototype.getGamepads,
-      Jk = () => Hk ? Hk.call(navigator) : []
+      pF = "undefined" === typeof Navigator ? null : Navigator.prototype.getGamepads,
+      uF = () => pF ? pF.call(navigator) : []
   },
-  12203: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => xk,
-      e: () => Qk,
-      h: () => ck,
-      j: () => hk
+  12208: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => ZF,
+      d: () => EF,
+      g: () => UF,
+      k: () => VF
     });
-    const Qk = {
+    const EF = {
         min: .1,
         max: .3
       },
-      hk = 1e3,
-      ck = 100;
-    class xk {
+      VF = 1e3,
+      UF = 100;
+    class ZF {
       constructor() {
         this.deadzone = 0, this.anchor = null, this.steadyMs = 0, this.lastMs = null, this.returning = !0, this.anchorLearned = !1
       }
-      observe(kk, mk) {
-        const Gk = null === this.lastMs ? 0 : Math.min(Math.max(0, mk - this.lastMs), ck);
-        this.lastMs = mk;
-        const xk = Math.hypot(kk.x, kk.y);
-        if (xk >= Qk.max) return this.anchor = null, void(this.returning = !0);
-        xk >= Qk.min || (this.returning = !1);
-        const Hk = this.anchor;
-        if (!Hk || Math.hypot(kk.x - Hk.x, kk.y - Hk.y) > .03) return this.anchorLearned && (this.returning = !1), this.anchor = {
-          x: kk.x,
-          y: kk.y
+      observe(FF, LF) {
+        const yF = null === this.lastMs ? 0 : Math.min(Math.max(0, LF - this.lastMs), UF);
+        this.lastMs = LF;
+        const ZF = Math.hypot(FF.x, FF.y);
+        if (ZF >= EF.max) return this.anchor = null, void(this.returning = !0);
+        ZF >= EF.min || (this.returning = !1);
+        const pF = this.anchor;
+        if (!pF || Math.hypot(FF.x - pF.x, FF.y - pF.y) > .03) return this.anchorLearned && (this.returning = !1), this.anchor = {
+          x: FF.x,
+          y: FF.y
         }, this.steadyMs = 0, void(this.anchorLearned = !1);
-        if (this.steadyMs += Gk, this.steadyMs < hk) return;
-        const Jk = Math.max(xk, Math.hypot(Hk.x, Hk.y));
-        Jk < Qk.min ? this.deadzone = 0 : this.returning && (this.deadzone = Jk + .05, this.anchorLearned = !0)
+        if (this.steadyMs += yF, this.steadyMs < VF) return;
+        const uF = Math.max(ZF, Math.hypot(pF.x, pF.y));
+        uF < EF.min ? this.deadzone = 0 : this.returning && (this.deadzone = uF + .05, this.anchorLearned = !0)
       }
       getDeadzone() {
         return this.deadzone
       }
-      apply(kk) {
-        return Math.hypot(kk.x, kk.y) < this.deadzone ? {
+      apply(FF) {
+        return Math.hypot(FF.x, FF.y) < this.deadzone ? {
           x: 0,
           y: 0
-        } : kk
+        } : FF
       }
     }
   },
-  12208: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => hk
+  12218: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => VF
     });
-    const Qk = kk => ({
-        pressed: kk,
-        value: kk ? 1 : 0
+    const EF = FF => ({
+        pressed: FF,
+        value: FF ? 1 : 0
       }),
-      hk = kk => {
-        const mk = mk => {
-            var Gk;
-            return null !== (Gk = kk.buttons[mk]) && void 0 !== Gk ? Gk : Qk(!1)
+      VF = FF => {
+        const LF = LF => {
+            var yF;
+            return null !== (yF = FF.buttons[LF]) && void 0 !== yF ? yF : EF(!1)
           },
-          Gk = mk => {
-            var Gk;
-            return null !== (Gk = kk.axes[mk]) && void 0 !== Gk ? Gk : 0
+          yF = LF => {
+            var yF;
+            return null !== (yF = FF.axes[LF]) && void 0 !== yF ? yF : 0
           },
-          hk = kk.axes.length > 9,
-          ck = hk ? (kk => {
-            const mk = 0 !== kk;
+          VF = FF.axes.length > 9,
+          UF = VF ? (FF => {
+            const LF = 0 !== FF;
             return {
-              up: mk && (kk >= -1 && kk < -.7 || kk >= .95 && kk <= 1),
-              right: mk && kk >= -.75 && kk < -.1,
-              down: mk && kk >= -.2 && kk < .45,
-              left: mk && kk >= .4 && kk <= 1
+              up: LF && (FF >= -1 && FF < -.7 || FF >= .95 && FF <= 1),
+              right: LF && FF >= -.75 && FF < -.1,
+              down: LF && FF >= -.2 && FF < .45,
+              left: LF && FF >= .4 && FF <= 1
             }
-          })(Gk(9)) : {
-            up: Gk(5) < -.5,
-            down: Gk(5) > .5,
-            left: Gk(4) < -.5,
-            right: Gk(4) > .5
+          })(yF(9)) : {
+            up: yF(5) < -.5,
+            down: yF(5) > .5,
+            left: yF(4) < -.5,
+            right: yF(4) > .5
           };
         return {
-          ...kk,
+          ...FF,
           mapping: "standard",
-          buttons: [mk(1), mk(2), mk(0), mk(3), mk(4), mk(5), mk(6), mk(7), mk(8), mk(9), mk(10), mk(11), Qk(ck.up), Qk(ck.down), Qk(ck.left), Qk(ck.right), mk(12)],
-          axes: [Gk(0), Gk(1), Gk(2), Gk(hk ? 5 : 3)]
+          buttons: [LF(1), LF(2), LF(0), LF(3), LF(4), LF(5), LF(6), LF(7), LF(8), LF(9), LF(10), LF(11), EF(UF.up), EF(UF.down), EF(UF.left), EF(UF.right), LF(12)],
+          axes: [yF(0), yF(1), yF(2), yF(VF ? 5 : 3)]
         }
       }
   },
-  12884: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk,
-      h: () => xk,
-      k: () => ck,
-      n: () => Qk,
-      p: () => Hk,
-      q: () => dk,
-      u: () => Zk
+  12865: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => VF,
+      i: () => ZF,
+      l: () => UF,
+      n: () => EF,
+      r: () => pF,
+      t: () => HF,
+      v: () => NF
     });
-    const Qk = "controllerActionWheelOpen",
-      hk = "controllerActionWheelAim",
-      ck = "controllerActionWheelCommit",
-      xk = "controllerActionWheelClose",
-      Hk = "controllerActionWheelPick";
-    let Jk = !1;
-    const dk = () => Jk,
-      Zk = kk => {
-        Jk = kk
+    const EF = "controllerActionWheelOpen",
+      VF = "controllerActionWheelAim",
+      UF = "controllerActionWheelCommit",
+      ZF = "controllerActionWheelClose",
+      pF = "controllerActionWheelPick";
+    let uF = !1;
+    const HF = () => uF,
+      NF = FF => {
+        uF = FF
       }
   },
-  12880: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => ck,
-      g: () => hk
+  12863: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => UF,
+      h: () => VF
     });
-    let Qk = 0;
-    const hk = () => {
-        Qk++
+    let EF = 0;
+    const VF = () => {
+        EF++
       },
-      ck = () => Qk
+      UF = () => EF
   },
-  12764: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Jk,
-      h: () => hk,
-      i: () => xk,
-      m: () => ck,
-      n: () => Qk,
-      r: () => dk
+  12740: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => uF,
+      e: () => VF,
+      h: () => ZF,
+      j: () => UF,
+      m: () => EF,
+      o: () => HF
     });
-    const Qk = "controllerQuickChatWheelOpen",
-      hk = "controllerQuickChatWheelAim",
-      ck = "controllerQuickChatWheelCommit",
-      xk = "controllerQuickChatWheelClose";
-    let Hk = !1;
-    const Jk = () => Hk,
-      dk = kk => {
-        Hk = kk
+    const EF = "controllerQuickChatWheelOpen",
+      VF = "controllerQuickChatWheelAim",
+      UF = "controllerQuickChatWheelCommit",
+      ZF = "controllerQuickChatWheelClose";
+    let pF = !1;
+    const uF = () => pF,
+      HF = FF => {
+        pF = FF
       }
   },
-  12923: (kk, mk, Gk) => {
-    function Qk(kk, mk) {
-      return 0 === kk.length ? 0 : kk[Math.min(kk.length - 1, Math.floor(mk * kk.length))]
+  12905: (FF, LF, yF) => {
+    function EF(FF, LF) {
+      return 0 === FF.length ? 0 : FF[Math.min(FF.length - 1, Math.floor(LF * FF.length))]
     }
 
-    function hk(kk) {
-      return kk.toFixed(1)
+    function VF(FF) {
+      return FF.toFixed(1)
     }
-    Gk.d(mk, {
-      c: () => hk,
-      d: () => Qk
+    yF.d(LF, {
+      b: () => VF,
+      f: () => EF
     })
   },
-  12910: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      C: () => lk,
-      F: () => pk,
-      I: () => ek,
-      M: () => Sk,
-      O: () => nk,
-      b: () => Uk,
-      d: () => Xk,
-      h: () => qk,
-      l: () => Ek,
-      o: () => gk,
-      r: () => Dk,
-      v: () => wk,
-      y: () => Lk
+  12889: (FF, LF, yF) => {
+    yF.d(LF, {
+      A: () => JF,
+      D: () => kF,
+      H: () => CF,
+      d: () => eF,
+      e: () => GF,
+      h: () => MF,
+      k: () => WF,
+      l: () => bF,
+      m: () => nF,
+      q: () => DF,
+      s: () => qF,
+      v: () => vF,
+      z: () => QF
     });
-    var Qk = Gk(27),
-      hk = Gk(12919),
-      ck = Gk(12923),
-      xk = Gk(1612);
-    const Hk = 40;
-    let Jk = !1,
-      dk = null,
-      Zk = null,
-      jk = 0;
+    var EF = yF(22),
+      VF = yF(12898),
+      UF = yF(12905),
+      ZF = yF(1669);
+    const pF = 40;
+    let uF = !1,
+      HF = null,
+      NF = null,
+      rF = 0;
 
-    function Mk() {
-      let kk = 0;
-      return mk => {
-        kk >= Hk || (kk++, (0, xk.m)("frame", `${mk} at ${(0,ck.c)(performance.now())} ms${kk===Hk?" (last of these lines)":""}`))
+    function AF() {
+      let FF = 0;
+      return LF => {
+        FF >= pF || (FF++, (0, ZF.i)("frame", `${LF} at ${(0,UF.b)(performance.now())} ms${FF===pF?" (last of these lines)":""}`))
       }
     }
 
-    function nk() {
-      if (jk = 0, Jk) return;
-      Jk = !0, document.hidden && (dk = performance.now()), document.addEventListener("visibilitychange", (() => {
-        document.hidden ? (dk = performance.now(), Zk = null) : Zk = performance.now()
+    function CF() {
+      if (rF = 0, uF) return;
+      uF = !0, document.hidden && (HF = performance.now()), document.addEventListener("visibilitychange", (() => {
+        document.hidden ? (HF = performance.now(), NF = null) : NF = performance.now()
       }));
-      const kk = Mk();
-      Qk.l.subscribe("cameraZoomSet", (mk => {
-        0 === jk && mk > 0 ? kk(`zoom left first person (to ${mk.toFixed(1)})`) : jk > 0 && 0 === mk && kk("zoom back to first person"), jk = mk
+      const FF = AF();
+      EF.j.subscribe("cameraZoomSet", (LF => {
+        0 === rF && LF > 0 ? FF(`zoom left first person (to ${LF.toFixed(1)})`) : rF > 0 && 0 === LF && FF("zoom back to first person"), rF = LF
       }));
-      const mk = Mk(),
-        Gk = {
+      const LF = AF(),
+        yF = {
           requestEmoteWheelHoldOpen: "held key",
           requestToggleEmoteWheel: "toggle",
           requestEmoteWheelPadOpen: "pad",
           requestEmoteRepeatLast: "pad tap, or the last emote"
         };
-      for (const [hk, ck] of Object.entries(Gk)) Qk.l.subscribe(hk, (() => {
-        mk(`emote wheel asked for (${ck})`)
+      for (const [VF, UF] of Object.entries(yF)) EF.j.subscribe(VF, (() => {
+        LF(`emote wheel asked for (${UF})`)
       }))
     }
 
-    function ek(kk, mk, Gk) {
-      (0, xk.u)("frame") && (0, xk.m)("frame", `${kk} prewarm ${mk} after ${Math.round(Gk)} ms, at ${(0,ck.c)(performance.now())} ms`)
+    function JF(FF, LF, yF) {
+      (0, ZF.o)("frame") && (0, ZF.i)("frame", `${FF} prewarm ${LF} after ${Math.round(yF)} ms, at ${(0,UF.b)(performance.now())} ms`)
     }
 
-    function Xk(kk, mk) {
-      (0, xk.u)("frame") && (0, xk.m)("frame", `chat effect prewarm scope ${kk}, worn in the room: [${mk.join(", ")}], at ${(0,ck.c)(performance.now())} ms`)
+    function GF(FF, LF) {
+      (0, ZF.o)("frame") && (0, ZF.i)("frame", `chat effect prewarm scope ${FF}, worn in the room: [${LF.join(", ")}], at ${(0,UF.b)(performance.now())} ms`)
     }
 
-    function Uk(kk, mk, Gk) {
-      if ((0, xk.u)("frame")) {
-        const Qk = "menu" === Gk ? "for the menu's tiles" : "for a player present";
-        (0, xk.m)("frame", `chat effect prewarm drew ${kk} ${Qk} after ${Math.round(mk)} ms, at ${(0,ck.c)(performance.now())} ms`)
+    function eF(FF, LF, yF) {
+      if ((0, ZF.o)("frame")) {
+        const EF = "menu" === yF ? "for the menu's tiles" : "for a player present";
+        (0, ZF.i)("frame", `chat effect prewarm drew ${FF} ${EF} after ${Math.round(LF)} ms, at ${(0,UF.b)(performance.now())} ms`)
       }
     }
 
-    function gk(kk, mk, Gk) {
-      (0, xk.u)("frame") && (0, xk.m)("frame", `emote wheel drawn closed (opacity ${Gk}) ${kk} after ${Math.round(mk)} ms, at ${(0,ck.c)(performance.now())} ms`)
+    function bF(FF, LF, yF) {
+      (0, ZF.o)("frame") && (0, ZF.i)("frame", `emote wheel drawn closed (opacity ${yF}) ${FF} after ${Math.round(LF)} ms, at ${(0,UF.b)(performance.now())} ms`)
     }
 
-    function lk(kk, mk, Gk) {
-      (0, xk.u)("frame") && (0, xk.m)("frame", `join wait prewarm ${kk} ${mk} after ${Math.round(Gk)} ms, at ${(0,ck.c)(performance.now())} ms`)
+    function vF(FF, LF, yF) {
+      (0, ZF.o)("frame") && (0, ZF.i)("frame", `join wait prewarm ${FF} ${LF} after ${Math.round(yF)} ms, at ${(0,UF.b)(performance.now())} ms`)
     }
 
-    function pk(kk) {
-      (0, xk.u)("frame") && (0, xk.m)("frame", `join wait prewarm off (${kk}), at ${(0,ck.c)(performance.now())} ms`)
+    function QF(FF) {
+      (0, ZF.o)("frame") && (0, ZF.i)("frame", `join wait prewarm off (${FF}), at ${(0,UF.b)(performance.now())} ms`)
     }
 
-    function qk() {
-      (0, xk.u)("frame") && (0, xk.m)("frame", `emote wheel closed draw off (wheelClosedDraw=off), at ${(0,ck.c)(performance.now())} ms`)
+    function MF() {
+      (0, ZF.o)("frame") && (0, ZF.i)("frame", `emote wheel closed draw off (wheelClosedDraw=off), at ${(0,UF.b)(performance.now())} ms`)
     }
-    const Ck = 1e3,
-      Rk = 5e3,
-      Pk = {
+    const wF = 1e3,
+      aF = 5e3,
+      RF = {
         watching: !1,
         longestMs: 0,
         frames: 0
       };
 
-    function Lk(kk) {
-      var mk;
-      Pk.watching && (Pk.frames++, Pk.longestMs = Math.max(Pk.longestMs, kk), null !== (mk = Tk) && void 0 !== mk && mk.tailOver && ak())
+    function qF(FF) {
+      var LF;
+      RF.watching && (RF.frames++, RF.longestMs = Math.max(RF.longestMs, FF), null !== (LF = tF) && void 0 !== LF && LF.tailOver && IF())
     }
-    let ik = "unknown",
-      Ik = null,
-      Tk = null,
-      vk = 0;
+    let gF = "unknown",
+      fF = null,
+      tF = null,
+      XF = 0;
 
-    function Sk(kk) {
-      ik = kk
-    }
-
-    function uk(kk) {
-      return kk.join(",")
+    function kF(FF) {
+      gF = FF
     }
 
-    function Dk(kk, mk) {
-      Ik = {
+    function PF(FF) {
+      return FF.join(",")
+    }
+
+    function nF(FF, LF) {
+      fF = {
         atMs: performance.now(),
-        by: kk,
-        slots: uk(mk)
+        by: FF,
+        slots: PF(LF)
       }
     }
 
-    function ak() {
-      var kk;
-      const mk = Tk;
-      if (null === mk) return;
-      Tk = null, null !== mk.timer && clearTimeout(mk.timer);
+    function IF() {
+      var FF;
+      const LF = tF;
+      if (null === LF) return;
+      tF = null, null !== LF.timer && clearTimeout(LF.timer);
       const {
-        longestMs: Gk,
-        frames: Qk
-      } = Pk;
-      Pk.watching = !1;
-      const hk = performance.now(),
-        Jk = null !== (kk = mk.closedMs) && void 0 !== kk ? kk : hk,
-        dk = `to ${Math.round(hk-Jk)} ms after its close ${Math.round(Jk-mk.openedMs)} ms in`,
-        Zk = 0 === Qk ? "no drawn frames counted" : `longest frame ${(0,ck.c)(Gk)} ms of ${Qk}`;
-      vk++, (0, xk.m)("frame", `${mk.text}; ${Zk} ${dk}${vk===Hk?" (last of these lines)":""}`)
+        longestMs: yF,
+        frames: EF
+      } = RF;
+      RF.watching = !1;
+      const VF = performance.now(),
+        uF = null !== (FF = LF.closedMs) && void 0 !== FF ? FF : VF,
+        HF = `to ${Math.round(VF-uF)} ms after its close ${Math.round(uF-LF.openedMs)} ms in`,
+        NF = 0 === EF ? "no drawn frames counted" : `longest frame ${(0,UF.b)(yF)} ms of ${EF}`;
+      XF++, (0, ZF.i)("frame", `${LF.text}; ${NF} ${HF}${XF===pF?" (last of these lines)":""}`)
     }
 
-    function wk(kk, mk, Gk) {
-      if (null !== Tk && null === Tk.closedMs) return;
-      if (ak(), !(0, xk.u)("frame") || vk >= Hk) return;
-      const Qk = performance.now(),
-        Jk = (0, hk.c)(),
-        jk = [`emote wheel opened (${kk}) at ${(0,ck.c)(Qk)} ms`];
-      null === Ik ? jk.push("never drawn before", null === Jk ? "no render loss" : "a render loss before") : jk.push(`last drawn ${Math.round(Qk-Ik.atMs)} ms before (${Ik.by})`, Ik.slots === uk(mk) ? "slots same" : "slots changed", null !== Jk && Jk >= Ik.atMs ? "a render loss since" : "no render loss since"), jk.push(Gk ? "face drawn afresh" : "face same", function(kk) {
-        return null === dk ? "page not hidden since the frame topic started" : null === Zk ? `page hidden ${Math.round(kk-dk)} ms before, not shown since` : `page last hidden ${Math.round(kk-dk)} ms before (for ${Math.round(Zk-dk)} ms)`
-      }(Qk), `backend ${ik}`), Tk = {
-        openedMs: Qk,
+    function DF(FF, LF, yF) {
+      if (null !== tF && null === tF.closedMs) return;
+      if (IF(), !(0, ZF.o)("frame") || XF >= pF) return;
+      const EF = performance.now(),
+        uF = (0, VF.c)(),
+        rF = [`emote wheel opened (${FF}) at ${(0,UF.b)(EF)} ms`];
+      null === fF ? rF.push("never drawn before", null === uF ? "no render loss" : "a render loss before") : rF.push(`last drawn ${Math.round(EF-fF.atMs)} ms before (${fF.by})`, fF.slots === PF(LF) ? "slots same" : "slots changed", null !== uF && uF >= fF.atMs ? "a render loss since" : "no render loss since"), rF.push(yF ? "face drawn afresh" : "face same", function(FF) {
+        return null === HF ? "page not hidden since the frame topic started" : null === NF ? `page hidden ${Math.round(FF-HF)} ms before, not shown since` : `page last hidden ${Math.round(FF-HF)} ms before (for ${Math.round(NF-HF)} ms)`
+      }(EF), `backend ${gF}`), tF = {
+        openedMs: EF,
         closedMs: null,
         tailOver: !1,
-        text: jk.join(", "),
+        text: rF.join(", "),
         timer: null
-      }, Pk.longestMs = 0, Pk.frames = 0, Pk.watching = !0
+      }, RF.longestMs = 0, RF.frames = 0, RF.watching = !0
     }
 
-    function Ek(kk) {
-      Dk("open", kk);
-      const mk = Tk;
-      null !== mk && null === mk.closedMs && (mk.closedMs = performance.now(), mk.timer = setTimeout((() => {
-        mk.tailOver = !0, mk.timer = setTimeout(ak, Rk)
-      }), Ck))
+    function WF(FF) {
+      nF("open", FF);
+      const LF = tF;
+      null !== LF && null === LF.closedMs && (LF.closedMs = performance.now(), LF.timer = setTimeout((() => {
+        LF.tailOver = !0, LF.timer = setTimeout(IF, aF)
+      }), wF))
     }
   },
-  12899: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Uk
+  12878: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => eF
     });
-    var Qk = Gk(1542),
-      hk = Gk(2308),
-      ck = Gk(12206),
-      xk = Gk(1852),
-      Hk = Gk(12203),
-      Jk = Gk(1865),
-      dk = Gk(12208),
-      Zk = Gk(1181);
-    const jk = 2e3,
-      Mk = 300,
-      nk = .25,
-      ek = ["keydown", "keyup", "pointerdown", "pointerup", "pointercancel", "touchstart", "wheel"],
-      Xk = ["pointermove", "touchmove"];
+    var EF = yF(1591),
+      VF = yF(2384),
+      UF = yF(12210),
+      ZF = yF(1874),
+      pF = yF(12208),
+      uF = yF(1882),
+      HF = yF(12218),
+      NF = yF(1167);
+    const rF = 2e3,
+      AF = 300,
+      CF = .25,
+      JF = ["keydown", "keyup", "pointerdown", "pointerup", "pointercancel", "touchstart", "wheel"],
+      GF = ["pointermove", "touchmove"];
 
-    function Uk() {
-      let kk = performance.now();
-      const mk = function(kk) {
-          const mk = new Map,
-            Gk = (Gk, Qk, hk) => {
-              var ck;
-              if ("standard" === Gk.mapping) return Gk.axes.slice(0, 4);
-              if (!(0, xk.c)(Gk, kk)) return [];
-              const Jk = `${Qk}:${Gk.id}`,
-                dk = null !== (ck = mk.get(Jk)) && void 0 !== ck ? ck : {
+    function eF() {
+      let FF = performance.now();
+      const LF = function(FF) {
+          const LF = new Map,
+            yF = (yF, EF, VF) => {
+              var UF;
+              if ("standard" === yF.mapping) return yF.axes.slice(0, 4);
+              if (!(0, ZF.d)(yF, FF)) return [];
+              const uF = `${EF}:${yF.id}`,
+                HF = null !== (UF = LF.get(uF)) && void 0 !== UF ? UF : {
                   sinceMs: [null, null, null, null],
                   counts: [!1, !1, !1, !1]
                 };
-              return mk.set(Jk, dk), Gk.axes.slice(0, 4).map(((kk, mk) => {
-                if (!dk.counts[mk]) {
-                  var Gk;
-                  const Qk = Math.abs(kk) <= nk ? null !== (Gk = dk.sinceMs[mk]) && void 0 !== Gk ? Gk : hk : null;
-                  dk.sinceMs[mk] = Qk, dk.counts[mk] = null !== Qk && hk - Qk >= Hk.j
+              return LF.set(uF, HF), yF.axes.slice(0, 4).map(((FF, LF) => {
+                if (!HF.counts[LF]) {
+                  var yF;
+                  const EF = Math.abs(FF) <= CF ? null !== (yF = HF.sinceMs[LF]) && void 0 !== yF ? yF : VF : null;
+                  HF.sinceMs[LF] = EF, HF.counts[LF] = null !== EF && VF - EF >= pF.k
                 }
-                return dk.counts[mk] ? kk : 0
+                return HF.counts[LF] ? FF : 0
               }))
             };
-          return () => function(kk) {
-            let mk = [];
+          return () => function(FF) {
+            let LF = [];
             try {
-              mk = "function" === typeof navigator.getGamepads ? navigator.getGamepads() : []
+              LF = "function" === typeof navigator.getGamepads ? navigator.getGamepads() : []
             } catch {
               return !1
             }
-            const Gk = performance.now();
-            for (const [Qk, hk] of Array.from(mk).entries()) {
-              if (!hk) continue;
-              const mk = (0, ck.e)(hk),
-                xk = (0, Jk.g)(mk) ? (0, dk.b)(mk) : mk,
-                Hk = kk(xk, Qk, Gk);
-              if (xk.buttons.some((kk => kk.pressed)) || Hk.some((kk => Math.abs(kk) > nk))) return !0
+            const yF = performance.now();
+            for (const [EF, VF] of Array.from(LF).entries()) {
+              if (!VF) continue;
+              const LF = (0, UF.e)(VF),
+                ZF = (0, uF.d)(LF) ? (0, HF.d)(LF) : LF,
+                pF = FF(ZF, EF, yF);
+              if (ZF.buttons.some((FF => FF.pressed)) || pF.some((FF => Math.abs(FF) > CF))) return !0
             }
             return !1
-          }(Gk)
-        }((0, xk.d)()),
-        Gk = new Set,
-        Uk = new Set,
-        gk = mk => {
-          kk = performance.now(), mk instanceof KeyboardEvent ? "keyup" === mk.type ? ("Meta" === mk.key && Gk.clear(), Gk.delete(mk.code)) : mk.metaKey || Gk.add(mk.code) : "pointerdown" === mk.type ? Uk.add(mk.pointerId) : "pointerup" !== mk.type && "pointercancel" !== mk.type || Uk.delete(mk.pointerId)
+          }(yF)
+        }((0, ZF.e)()),
+        yF = new Set,
+        eF = new Set,
+        bF = LF => {
+          FF = performance.now(), LF instanceof KeyboardEvent ? "keyup" === LF.type ? ("Meta" === LF.key && yF.clear(), yF.delete(LF.code)) : LF.metaKey || yF.add(LF.code) : "pointerdown" === LF.type ? eF.add(LF.pointerId) : "pointerup" !== LF.type && "pointercancel" !== LF.type || eF.delete(LF.pointerId)
         },
-        lk = () => {
-          Gk.clear(), Uk.clear()
+        vF = () => {
+          yF.clear(), eF.clear()
         };
-      for (const Qk of ek) window.addEventListener(Qk, gk, {
+      for (const EF of JF) window.addEventListener(EF, bF, {
         capture: !0,
         passive: !0
       });
-      const pk = Xk.map((kk => (0, Zk.d)(kk, gk)));
-      return window.addEventListener("blur", lk), {
+      const QF = GF.map((FF => (0, NF.e)(FF, bF)));
+      return window.addEventListener("blur", vF), {
         pollMsUntilIdle: () => {
-          const ck = performance.now();
-          return (Gk.size > 0 || Uk.size > 0 || "visible" !== document.visibilityState || (0, hk.f)(document.activeElement) || mk()) && (kk = ck), Math.max(0, kk + ((0, Qk.p)() ? Mk : jk) - ck)
+          const UF = performance.now();
+          return (yF.size > 0 || eF.size > 0 || "visible" !== document.visibilityState || (0, VF.g)(document.activeElement) || LF()) && (FF = UF), Math.max(0, FF + ((0, EF.j)() ? AF : rF) - UF)
         },
         stop: () => {
-          for (const kk of ek) window.removeEventListener(kk, gk, {
+          for (const FF of JF) window.removeEventListener(FF, bF, {
             capture: !0
           });
-          for (const kk of pk) kk();
-          window.removeEventListener("blur", lk)
+          for (const FF of QF) FF();
+          window.removeEventListener("blur", vF)
         }
       }
     }
   },
-  12837: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => xk
+  12810: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => ZF
     });
-    var Qk = Gk(12840),
-      hk = Gk(745),
-      ck = Gk(822);
+    var EF = yF(12816),
+      VF = yF(698),
+      UF = yF(784);
 
-    function xk(kk) {
-      var mk, Gk;
-      if ((0, hk.F)(kk)) return !0;
-      const xk = null !== (mk = null === (Gk = ck.siteUsedData[ck.siteUsed]) || void 0 === Gk ? void 0 : Gk.adConfig.showRewardedAds) && void 0 !== mk && mk;
-      for (const hk in kk) {
-        const mk = kk[hk];
-        if (null !== mk && void 0 !== mk && mk.items)
-          for (const kk in mk.items)
-            if ((0, Qk.i)(mk.items[kk], xk)) return !1
+    function ZF(FF) {
+      var LF, yF;
+      if ((0, VF.J)(FF)) return !0;
+      const ZF = null !== (LF = null === (yF = UF.siteUsedData[UF.siteUsed]) || void 0 === yF ? void 0 : yF.adConfig.showRewardedAds) && void 0 !== LF && LF;
+      for (const VF in FF) {
+        const LF = FF[VF];
+        if (null !== LF && void 0 !== LF && LF.items)
+          for (const FF in LF.items)
+            if ((0, EF.j)(LF.items[FF], ZF)) return !1
       }
       return !0
     }
   },
-  12928: () => {}
+  12910: () => {}
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

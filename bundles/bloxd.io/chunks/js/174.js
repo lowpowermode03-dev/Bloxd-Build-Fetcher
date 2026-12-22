@@ -1,20 +1,20 @@
 export const id = 174;
 export const ids = [174];
 export const modules = {
-  43293: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      emptyColumnHeight: () => pk,
-      loadHeatmapSchematic: () => qk,
-      readSchematicBlocks: () => Ck
+  43356: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      emptyColumnHeight: () => QF,
+      loadHeatmapSchematic: () => MF,
+      readSchematicBlocks: () => wF
     });
-    var Qk = Gk(3436),
-      hk = Gk.n(Qk),
-      ck = Gk(3398),
-      xk = Gk(43300),
-      Hk = Gk(906),
-      Jk = Gk(9761),
-      dk = Gk(43317);
-    const Zk = [{
+    var EF = yF(3439),
+      VF = yF.n(EF),
+      UF = yF(3400),
+      ZF = yF(43365),
+      pF = yF(870),
+      uF = yF(9693),
+      HF = yF(43380);
+    const NF = [{
         name: "x",
         type: "int"
       }, {
@@ -24,20 +24,20 @@ export const modules = {
         name: "z",
         type: "int"
       }],
-      jk = [{
+      rF = [{
         name: "name",
         type: "string"
       }, {
         name: "startOffset",
         type: {
           type: "record",
-          fields: Zk
+          fields: NF
         }
       }, {
         name: "dimensions",
         type: {
           type: "record",
-          fields: Zk
+          fields: NF
         }
       }, {
         name: "chunkData",
@@ -45,26 +45,26 @@ export const modules = {
           type: "array",
           items: {
             type: "record",
-            fields: [...Zk, {
+            fields: [...NF, {
               name: "rle",
               type: "bytes"
             }]
           }
         }
       }],
-      Mk = hk().Type.forSchema({
+      AF = VF().Type.forSchema({
         type: "record",
-        fields: jk
+        fields: rF
       }),
-      nk = hk().Type.forSchema({
+      CF = VF().Type.forSchema({
         type: "record",
-        fields: [...jk, {
+        fields: [...rF, {
           name: "blockData",
           type: {
             type: "array",
             items: {
               type: "record",
-              fields: [...Zk, {
+              fields: [...NF, {
                 name: "data",
                 type: "bytes"
               }]
@@ -74,309 +74,309 @@ export const modules = {
           name: "pasteOffset",
           type: {
             type: "record",
-            fields: Zk
+            fields: NF
           }
         }]
       }),
-      ek = 2,
-      Xk = 6,
-      Uk = 16,
-      gk = 4096,
-      lk = Hk.f.Nj,
-      pk = -2147483648;
-    async function qk(kk) {
-      const mk = await (0, dk.b)(),
-        Gk = await Ck(new Uint8Array(await kk.arrayBuffer()), (kk => mk.get(kk)));
+      JF = 2,
+      GF = 6,
+      eF = 16,
+      bF = 4096,
+      vF = pF.g.qr,
+      QF = -2147483648;
+    async function MF(FF) {
+      const LF = await (0, HF.c)(),
+        yF = await wF(new Uint8Array(await FF.arrayBuffer()), (FF => LF.get(FF)));
       return {
-        surface: Gk.surface,
-        topDown: Pk(Gk.columnTops)
+        surface: yF.surface,
+        topDown: RF(yF.columnTops)
       }
     }
-    async function Ck(kk, mk) {
-      var Gk;
-      if (kk.byteLength < 4) throw new Error("The file is too short to be a schematic.");
-      const Qk = new DataView(kk.buffer, kk.byteOffset, kk.byteLength).getUint32(0, !0);
-      if (Qk > Xk) throw new Error("The file isn't a schematic this version of Bloxd can read.");
-      const hk = (Qk >= ek ? nk : Mk).decode(ck.Tj.from(kk.subarray(4)), 0).value;
-      if (!hk) throw new Error("The file isn't a schematic.");
-      if (0 === hk.chunkData.length) throw new Error("The schematic has no blocks in it.");
-      const Hk = null !== (Gk = hk.pasteOffset) && void 0 !== Gk ? Gk : {
+    async function wF(FF, LF) {
+      var yF;
+      if (FF.byteLength < 4) throw new Error("The file is too short to be a schematic.");
+      const EF = new DataView(FF.buffer, FF.byteOffset, FF.byteLength).getUint32(0, !0);
+      if (EF > GF) throw new Error("The file isn't a schematic this version of Bloxd can read.");
+      const VF = (EF >= JF ? CF : AF).decode(UF.Nr.from(FF.subarray(4)), 0).value;
+      if (!VF) throw new Error("The file isn't a schematic.");
+      if (0 === VF.chunkData.length) throw new Error("The schematic has no blocks in it.");
+      const pF = null !== (yF = VF.pasteOffset) && void 0 !== yF ? yF : {
           x: 0,
           y: 0,
           z: 0
         },
-        Jk = [Hk.x, Hk.y, Hk.z].map((kk => Math.floor(kk / lk))),
-        dk = hk.chunkData.map((kk => ({
-          x: kk.x + Jk[0],
-          y: kk.y + Jk[1],
-          z: kk.z + Jk[2],
-          rle: kk.rle
+        uF = [pF.x, pF.y, pF.z].map((FF => Math.floor(FF / vF))),
+        HF = VF.chunkData.map((FF => ({
+          x: FF.x + uF[0],
+          y: FF.y + uF[1],
+          z: FF.z + uF[2],
+          rle: FF.rle
         }))),
-        Zk = new Map;
-      for (const [ck, Mk] of dk.entries()) {
-        const kk = new Uint16Array(lk ** 3);
-        xk.decode(Mk.rle, kk), Zk.set(`${Mk.x},${Mk.y},${Mk.z}`, kk), ck % Uk === Uk - 1 && await Lk()
+        NF = new Map;
+      for (const [UF, AF] of HF.entries()) {
+        const FF = new Uint16Array(vF ** 3);
+        ZF.decode(AF.rle, FF), NF.set(`${AF.x},${AF.y},${AF.z}`, FF), UF % eF === eF - 1 && await qF()
       }
-      const jk = (kk, mk, Gk) => kk * lk * lk + mk * lk + Gk,
-        gk = (kk, mk, Gk) => {
-          var Qk, hk;
-          const ck = Math.floor(kk / lk),
-            xk = Math.floor(mk / lk),
-            Hk = Math.floor(Gk / lk);
-          return null !== (Qk = null === (hk = Zk.get(`${ck},${xk},${Hk}`)) || void 0 === hk ? void 0 : hk[jk(kk - ck * lk, mk - xk * lk, Gk - Hk * lk)]) && void 0 !== Qk ? Qk : 0
+      const rF = (FF, LF, yF) => FF * vF * vF + LF * vF + yF,
+        bF = (FF, LF, yF) => {
+          var EF, VF;
+          const UF = Math.floor(FF / vF),
+            ZF = Math.floor(LF / vF),
+            pF = Math.floor(yF / vF);
+          return null !== (EF = null === (VF = NF.get(`${UF},${ZF},${pF}`)) || void 0 === VF ? void 0 : VF[rF(FF - UF * vF, LF - ZF * vF, yF - pF * vF)]) && void 0 !== EF ? EF : 0
         },
-        qk = new Map,
-        Ck = [],
-        Pk = [];
-      for (const [ck, xk] of dk.entries()) {
-        const kk = Zk.get(`${xk.x},${xk.y},${xk.z}`),
-          Gk = [xk.x * lk, xk.y * lk, xk.z * lk],
-          Qk = (mk, Qk, hk) => mk < 0 || Qk < 0 || hk < 0 || mk >= lk || Qk >= lk || hk >= lk ? gk(Gk[0] + mk, Gk[1] + Qk, Gk[2] + hk) : kk[jk(mk, Qk, hk)],
-          hk = `${xk.x},${xk.z}`;
-        let Hk = qk.get(hk);
-        void 0 === Hk && (Hk = {
-          chunkX: xk.x,
-          chunkZ: xk.z,
-          heights: new Int32Array(lk * lk).fill(pk),
-          colours: new Uint8Array(lk * lk * 3)
-        }, qk.set(hk, Hk));
-        for (let ck = 0; ck < lk; ck++)
-          for (let hk = 0; hk < lk; hk++)
-            for (let xk = 0; xk < lk; xk++) {
-              const Jk = kk[jk(ck, hk, xk)];
-              if (0 === Jk) continue;
-              const dk = Gk[0] + ck,
-                Zk = Gk[1] + hk,
-                Mk = Gk[2] + xk,
-                nk = mk(Jk);
-              if (null === nk) continue;
-              const ek = xk * lk + ck;
-              Zk > Hk.heights[ek] && (Hk.heights[ek] = Zk, Hk.colours.set(nk, 3 * ek));
-              !Rk(Jk) && (Rk(Qk(ck + 1, hk, xk)) || Rk(Qk(ck - 1, hk, xk)) || Rk(Qk(ck, hk + 1, xk)) || Rk(Qk(ck, hk - 1, xk)) || Rk(Qk(ck, hk, xk + 1)) || Rk(Qk(ck, hk, xk - 1))) && (Ck.push(dk, Zk, Mk), Pk.push(nk[0], nk[1], nk[2]))
+        MF = new Map,
+        wF = [],
+        RF = [];
+      for (const [UF, ZF] of HF.entries()) {
+        const FF = NF.get(`${ZF.x},${ZF.y},${ZF.z}`),
+          yF = [ZF.x * vF, ZF.y * vF, ZF.z * vF],
+          EF = (LF, EF, VF) => LF < 0 || EF < 0 || VF < 0 || LF >= vF || EF >= vF || VF >= vF ? bF(yF[0] + LF, yF[1] + EF, yF[2] + VF) : FF[rF(LF, EF, VF)],
+          VF = `${ZF.x},${ZF.z}`;
+        let pF = MF.get(VF);
+        void 0 === pF && (pF = {
+          chunkX: ZF.x,
+          chunkZ: ZF.z,
+          heights: new Int32Array(vF * vF).fill(QF),
+          colours: new Uint8Array(vF * vF * 3)
+        }, MF.set(VF, pF));
+        for (let UF = 0; UF < vF; UF++)
+          for (let VF = 0; VF < vF; VF++)
+            for (let ZF = 0; ZF < vF; ZF++) {
+              const uF = FF[rF(UF, VF, ZF)];
+              if (0 === uF) continue;
+              const HF = yF[0] + UF,
+                NF = yF[1] + VF,
+                AF = yF[2] + ZF,
+                CF = LF(uF);
+              if (null === CF) continue;
+              const JF = ZF * vF + UF;
+              NF > pF.heights[JF] && (pF.heights[JF] = NF, pF.colours.set(CF, 3 * JF));
+              !aF(uF) && (aF(EF(UF + 1, VF, ZF)) || aF(EF(UF - 1, VF, ZF)) || aF(EF(UF, VF + 1, ZF)) || aF(EF(UF, VF - 1, ZF)) || aF(EF(UF, VF, ZF + 1)) || aF(EF(UF, VF, ZF - 1))) && (wF.push(HF, NF, AF), RF.push(CF[0], CF[1], CF[2]))
             }
-        ck % Uk === Uk - 1 && await Lk()
+        UF % eF === eF - 1 && await qF()
       }
-      if (0 === Ck.length) throw new Error("The schematic has no blocks in it.");
+      if (0 === wF.length) throw new Error("The schematic has no blocks in it.");
       return {
-        name: hk.name,
+        name: VF.name,
         surface: {
-          positions: Int32Array.from(Ck),
-          colours: Uint8Array.from(Pk),
-          count: Ck.length / 3
+          positions: Int32Array.from(wF),
+          colours: Uint8Array.from(RF),
+          count: wF.length / 3
         },
-        columnTops: [...qk.values()]
+        columnTops: [...MF.values()]
       }
     }
 
-    function Rk(kk) {
-      if (0 === kk) return !0;
-      const mk = Jk.g[kk];
-      return void 0 === mk || mk.CM || mk.transTex || !1 === mk.solid
+    function aF(FF) {
+      if (0 === FF) return !0;
+      const LF = uF.f[FF];
+      return void 0 === LF || LF.NA || LF.transTex || !1 === LF.solid
     }
 
-    function Pk(kk) {
-      let mk = 1 / 0,
-        Gk = -1 / 0,
-        Qk = 1 / 0,
-        hk = -1 / 0;
+    function RF(FF) {
+      let LF = 1 / 0,
+        yF = -1 / 0,
+        EF = 1 / 0,
+        VF = -1 / 0;
       for (const {
-          chunkX: ek,
-          chunkZ: Xk,
-          heights: Uk
+          chunkX: JF,
+          chunkZ: GF,
+          heights: eF
         }
-        of kk) Uk.forEach(((kk, ck) => {
-        if (kk === pk) return;
-        const xk = ek * lk + ck % lk,
-          Hk = Xk * lk + Math.floor(ck / lk);
-        mk = Math.min(mk, xk), Gk = Math.max(Gk, xk), Qk = Math.min(Qk, Hk), hk = Math.max(hk, Hk)
+        of FF) eF.forEach(((FF, UF) => {
+        if (FF === QF) return;
+        const ZF = JF * vF + UF % vF,
+          pF = GF * vF + Math.floor(UF / vF);
+        LF = Math.min(LF, ZF), yF = Math.max(yF, ZF), EF = Math.min(EF, pF), VF = Math.max(VF, pF)
       }));
-      const ck = Gk - mk + 1,
-        xk = hk - Qk + 1,
-        Hk = Math.max(1, Math.ceil(ck / gk), Math.ceil(xk / gk)),
-        Jk = Math.ceil(ck / Hk),
-        dk = Math.ceil(xk / Hk),
-        Zk = document.createElement("canvas");
-      Zk.width = Jk, Zk.height = dk;
-      const jk = Zk.getContext("2d");
-      if (!jk) throw new Error("Couldn't draw the schematic from above.");
-      const Mk = jk.createImageData(Jk, dk),
-        nk = new Int32Array(Jk * dk).fill(pk);
+      const UF = yF - LF + 1,
+        ZF = VF - EF + 1,
+        pF = Math.max(1, Math.ceil(UF / bF), Math.ceil(ZF / bF)),
+        uF = Math.ceil(UF / pF),
+        HF = Math.ceil(ZF / pF),
+        NF = document.createElement("canvas");
+      NF.width = uF, NF.height = HF;
+      const rF = NF.getContext("2d");
+      if (!rF) throw new Error("Couldn't draw the schematic from above.");
+      const AF = rF.createImageData(uF, HF),
+        CF = new Int32Array(uF * HF).fill(QF);
       for (const {
-          chunkX: ek,
-          chunkZ: Xk,
-          heights: Uk,
-          colours: gk
+          chunkX: JF,
+          chunkZ: GF,
+          heights: eF,
+          colours: bF
         }
-        of kk) Uk.forEach(((kk, mk) => {
-        const hk = ek * lk + mk % lk,
-          ck = Xk * lk + Math.floor(mk / lk),
-          xk = Math.floor((ck - Qk) / Hk) * Jk + Math.floor((Gk - hk) / Hk);
-        kk === pk || kk <= nk[xk] || (nk[xk] = kk, Mk.data.set(gk.subarray(3 * mk, 3 * mk + 3), 4 * xk), Mk.data[4 * xk + 3] = 255)
+        of FF) eF.forEach(((FF, LF) => {
+        const VF = JF * vF + LF % vF,
+          UF = GF * vF + Math.floor(LF / vF),
+          ZF = Math.floor((UF - EF) / pF) * uF + Math.floor((yF - VF) / pF);
+        FF === QF || FF <= CF[ZF] || (CF[ZF] = FF, AF.data.set(bF.subarray(3 * LF, 3 * LF + 3), 4 * ZF), AF.data[4 * ZF + 3] = 255)
       }));
-      return jk.putImageData(Mk, 0, 0), {
-        maxX: Gk,
-        minZ: Qk,
-        width: Jk * Hk,
-        depth: dk * Hk,
-        canvas: Zk
+      return rF.putImageData(AF, 0, 0), {
+        maxX: yF,
+        minZ: EF,
+        width: uF * pF,
+        depth: HF * pF,
+        canvas: NF
       }
     }
 
-    function Lk() {
-      return new Promise((kk => {
-        setTimeout(kk, 0)
+    function qF() {
+      return new Promise((FF => {
+        setTimeout(FF, 0)
       }))
     }
   },
-  43317: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => hk
+  43380: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => VF
     });
-    var Qk = Gk(43323);
-    async function hk() {
+    var EF = yF(43385);
+    async function VF() {
       const {
-        averageColors: kk
-      } = await Gk.e(9).then((() => Gk(39389)));
-      return new Qk.c(kk)
+        averageColors: FF
+      } = await yF.e(9).then((() => yF(39554)));
+      return new EF.c(FF)
     }
   },
-  43323: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Hk,
-      f: () => xk
+  43385: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => pF,
+      f: () => ZF
     });
-    var Qk = Gk(9761);
-    const hk = {
+    var EF = yF(9693);
+    const VF = {
         Water: [63, 118, 228],
         Lava: [232, 110, 30]
       },
-      ck = [150, 150, 150],
-      xk = -2147483648;
-    class Hk {
-      constructor(kk) {
-        this.averages = kk, this.byId = new Map
+      UF = [150, 150, 150],
+      ZF = -2147483648;
+    class pF {
+      constructor(FF) {
+        this.averages = FF, this.byId = new Map
       }
-      get(kk) {
-        var mk, Gk, xk, Hk, Jk;
-        const dk = this.byId.get(kk);
-        if (void 0 !== dk) return dk;
-        const Zk = null !== (mk = null === (Gk = Qk.g[kk]) || void 0 === Gk ? void 0 : Gk.name) && void 0 !== mk ? mk : "",
-          jk = Zk.split("|")[0],
-          Mk = null !== (xk = this.averages[Zk]) && void 0 !== xk ? xk : this.averages[jk],
-          nk = null !== (Hk = null !== (Jk = null === Mk || void 0 === Mk ? void 0 : Mk[0]) && void 0 !== Jk ? Jk : hk[jk]) && void 0 !== Hk ? Hk : 0 === (null === Mk || void 0 === Mk ? void 0 : Mk.length) ? null : ck;
-        return this.byId.set(kk, nk), nk
+      get(FF) {
+        var LF, yF, ZF, pF, uF;
+        const HF = this.byId.get(FF);
+        if (void 0 !== HF) return HF;
+        const NF = null !== (LF = null === (yF = EF.f[FF]) || void 0 === yF ? void 0 : yF.name) && void 0 !== LF ? LF : "",
+          rF = NF.split("|")[0],
+          AF = null !== (ZF = this.averages[NF]) && void 0 !== ZF ? ZF : this.averages[rF],
+          CF = null !== (pF = null !== (uF = null === AF || void 0 === AF ? void 0 : AF[0]) && void 0 !== uF ? uF : VF[rF]) && void 0 !== pF ? pF : 0 === (null === AF || void 0 === AF ? void 0 : AF.length) ? null : UF;
+        return this.byId.set(FF, CF), CF
       }
       getDrawnIds() {
-        const kk = new Uint8Array(65536);
-        for (let mk = 1; mk < 65536; mk++) void 0 !== Qk.g[mk] && null !== this.get(mk) && (kk[mk] = 1);
-        return kk
+        const FF = new Uint8Array(65536);
+        for (let LF = 1; LF < 65536; LF++) void 0 !== EF.f[LF] && null !== this.get(LF) && (FF[LF] = 1);
+        return FF
       }
-      drawPixel(kk, mk, Gk, Qk, hk, ck) {
-        const Hk = function(kk, mk, Gk) {
-            const Qk = kk - mk + (kk - Gk);
-            return Math.max(.65, Math.min(1.2, .97 + .055 * Qk))
-          }(Qk, hk === xk ? Qk : hk, ck === xk ? Qk : ck),
-          Jk = this.get(Gk);
-        kk[mk] = Jk[0] * Hk, kk[mk + 1] = Jk[1] * Hk, kk[mk + 2] = Jk[2] * Hk, kk[mk + 3] = 255
+      drawPixel(FF, LF, yF, EF, VF, UF) {
+        const pF = function(FF, LF, yF) {
+            const EF = FF - LF + (FF - yF);
+            return Math.max(.65, Math.min(1.2, .97 + .055 * EF))
+          }(EF, VF === ZF ? EF : VF, UF === ZF ? EF : UF),
+          uF = this.get(yF);
+        FF[LF] = uF[0] * pF, FF[LF + 1] = uF[1] * pF, FF[LF + 2] = uF[2] * pF, FF[LF + 3] = 255
       }
     }
   },
-  9886: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => hk,
-      d: () => ck
+  9810: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => VF,
+      e: () => UF
     });
-    var Qk = Gk(9799);
-    const hk = "Air",
-      ck = Object.freeze(new Qk.d(hk, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var EF = yF(9733);
+    const VF = "Air",
+      UF = Object.freeze(new EF.e(VF, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  43300: (kk, mk, Gk) => {
-    var Qk = Gk(43308);
+  43365: (FF, LF, yF) => {
+    var EF = yF(43374);
 
-    function hk(kk) {
-      for (var mk, Gk, hk = 0, ck = kk.length, xk = 0; xk < kk.length;) {
-        for (mk = kk[xk], Gk = 0; xk < ck && kk[xk] === mk;) ++xk, ++Gk;
-        hk += Qk.log2(Gk) / 7 | 0, hk += Qk.log2(mk >>> 0) / 7 | 0, hk += 2
+    function VF(FF) {
+      for (var LF, yF, VF = 0, UF = FF.length, ZF = 0; ZF < FF.length;) {
+        for (LF = FF[ZF], yF = 0; ZF < UF && FF[ZF] === LF;) ++ZF, ++yF;
+        VF += EF.log2(yF) / 7 | 0, VF += EF.log2(LF >>> 0) / 7 | 0, VF += 2
       }
-      return hk
+      return VF
     }
-    mk.size = hk, mk.encode = function(kk, mk) {
-      mk || (mk = new Uint8Array(hk(kk)));
-      for (var Gk, Qk, ck = 0, xk = mk.length, Hk = 0; Hk < kk.length;) {
-        for (Gk = kk[Hk], Qk = 0; Hk < kk.length && kk[Hk] === Gk;) ++Hk, ++Qk;
-        for (; ck < xk && Qk >= 128;) mk[ck++] = 128 + (127 & Qk), Qk >>>= 7;
-        if (ck >= xk) throw new Error("RLE buffer overflow");
-        for (mk[ck++] = Qk, Gk >>>= 0; ck < xk && Gk >= 128;) mk[ck++] = 128 + (127 & Gk), Gk >>>= 7;
-        if (ck >= xk) throw new Error("RLE buffer overflow");
-        mk[ck++] = Gk
+    LF.size = VF, LF.encode = function(FF, LF) {
+      LF || (LF = new Uint8Array(VF(FF)));
+      for (var yF, EF, UF = 0, ZF = LF.length, pF = 0; pF < FF.length;) {
+        for (yF = FF[pF], EF = 0; pF < FF.length && FF[pF] === yF;) ++pF, ++EF;
+        for (; UF < ZF && EF >= 128;) LF[UF++] = 128 + (127 & EF), EF >>>= 7;
+        if (UF >= ZF) throw new Error("RLE buffer overflow");
+        for (LF[UF++] = EF, yF >>>= 0; UF < ZF && yF >= 128;) LF[UF++] = 128 + (127 & yF), yF >>>= 7;
+        if (UF >= ZF) throw new Error("RLE buffer overflow");
+        LF[UF++] = yF
       }
-      return mk
-    }, mk.decode = function(kk, mk) {
-      for (var Gk, Qk, hk, ck, xk = mk.length, Hk = kk.length, Jk = 0, dk = 0; dk < Hk;) {
-        for (Gk = 0, Qk = 0; dk < Hk && kk[dk] >= 128;) Gk += (127 & kk[dk++]) << Qk, Qk += 7;
-        if (Gk += kk[dk++] << Qk, dk >= Hk) throw new Error("RLE buffer underrun");
-        if (Jk + Gk > xk) throw new Error("Chunk buffer overflow");
-        for (hk = 0, Qk = 0; dk < Hk && kk[dk] >= 128;) hk += (127 & kk[dk++]) << Qk, Qk += 7;
-        if (dk >= Hk) throw new Error("RLE buffer underrun");
-        for (hk += kk[dk++] << Qk, ck = 0; ck < Gk; ++ck) mk[Jk++] = hk
+      return LF
+    }, LF.decode = function(FF, LF) {
+      for (var yF, EF, VF, UF, ZF = LF.length, pF = FF.length, uF = 0, HF = 0; HF < pF;) {
+        for (yF = 0, EF = 0; HF < pF && FF[HF] >= 128;) yF += (127 & FF[HF++]) << EF, EF += 7;
+        if (yF += FF[HF++] << EF, HF >= pF) throw new Error("RLE buffer underrun");
+        if (uF + yF > ZF) throw new Error("Chunk buffer overflow");
+        for (VF = 0, EF = 0; HF < pF && FF[HF] >= 128;) VF += (127 & FF[HF++]) << EF, EF += 7;
+        if (HF >= pF) throw new Error("RLE buffer underrun");
+        for (VF += FF[HF++] << EF, UF = 0; UF < yF; ++UF) LF[uF++] = VF
       }
-      return mk
+      return LF
     }
   },
-  43308: (kk, mk) => {
-    function Gk(kk) {
-      var mk = 32;
-      return (kk &= -kk) && mk--, 65535 & kk && (mk -= 16), 16711935 & kk && (mk -= 8), 252645135 & kk && (mk -= 4), 858993459 & kk && (mk -= 2), 1431655765 & kk && (mk -= 1), mk
+  43374: (FF, LF) => {
+    function yF(FF) {
+      var LF = 32;
+      return (FF &= -FF) && LF--, 65535 & FF && (LF -= 16), 16711935 & FF && (LF -= 8), 252645135 & FF && (LF -= 4), 858993459 & FF && (LF -= 2), 1431655765 & FF && (LF -= 1), LF
     }
-    mk.INT_BITS = 32, mk.INT_MAX = 2147483647, mk.INT_MIN = -1 << 31, mk.sign = function(kk) {
-      return (kk > 0) - (kk < 0)
-    }, mk.abs = function(kk) {
-      var mk = kk >> 31;
-      return (kk ^ mk) - mk
-    }, mk.min = function(kk, mk) {
-      return mk ^ (kk ^ mk) & -(kk < mk)
-    }, mk.max = function(kk, mk) {
-      return kk ^ (kk ^ mk) & -(kk < mk)
-    }, mk.isPow2 = function(kk) {
-      return !(kk & kk - 1) && !!kk
-    }, mk.log2 = function(kk) {
-      var mk, Gk;
-      return mk = (kk > 65535) << 4, mk |= Gk = ((kk >>>= mk) > 255) << 3, mk |= Gk = ((kk >>>= Gk) > 15) << 2, (mk |= Gk = ((kk >>>= Gk) > 3) << 1) | (kk >>>= Gk) >> 1
-    }, mk.log10 = function(kk) {
-      return kk >= 1e9 ? 9 : kk >= 1e8 ? 8 : kk >= 1e7 ? 7 : kk >= 1e6 ? 6 : kk >= 1e5 ? 5 : kk >= 1e4 ? 4 : kk >= 1e3 ? 3 : kk >= 100 ? 2 : kk >= 10 ? 1 : 0
-    }, mk.popCount = function(kk) {
-      return 16843009 * ((kk = (858993459 & (kk -= kk >>> 1 & 1431655765)) + (kk >>> 2 & 858993459)) + (kk >>> 4) & 252645135) >>> 24
-    }, mk.countTrailingZeros = Gk, mk.nextPow2 = function(kk) {
-      return kk += 0 === kk, --kk, kk |= kk >>> 1, kk |= kk >>> 2, kk |= kk >>> 4, kk |= kk >>> 8, (kk |= kk >>> 16) + 1
-    }, mk.prevPow2 = function(kk) {
-      return kk |= kk >>> 1, kk |= kk >>> 2, kk |= kk >>> 4, kk |= kk >>> 8, (kk |= kk >>> 16) - (kk >>> 1)
-    }, mk.parity = function(kk) {
-      return kk ^= kk >>> 16, kk ^= kk >>> 8, kk ^= kk >>> 4, 27030 >>> (kk &= 15) & 1
+    LF.INT_BITS = 32, LF.INT_MAX = 2147483647, LF.INT_MIN = -1 << 31, LF.sign = function(FF) {
+      return (FF > 0) - (FF < 0)
+    }, LF.abs = function(FF) {
+      var LF = FF >> 31;
+      return (FF ^ LF) - LF
+    }, LF.min = function(FF, LF) {
+      return LF ^ (FF ^ LF) & -(FF < LF)
+    }, LF.max = function(FF, LF) {
+      return FF ^ (FF ^ LF) & -(FF < LF)
+    }, LF.isPow2 = function(FF) {
+      return !(FF & FF - 1) && !!FF
+    }, LF.log2 = function(FF) {
+      var LF, yF;
+      return LF = (FF > 65535) << 4, LF |= yF = ((FF >>>= LF) > 255) << 3, LF |= yF = ((FF >>>= yF) > 15) << 2, (LF |= yF = ((FF >>>= yF) > 3) << 1) | (FF >>>= yF) >> 1
+    }, LF.log10 = function(FF) {
+      return FF >= 1e9 ? 9 : FF >= 1e8 ? 8 : FF >= 1e7 ? 7 : FF >= 1e6 ? 6 : FF >= 1e5 ? 5 : FF >= 1e4 ? 4 : FF >= 1e3 ? 3 : FF >= 100 ? 2 : FF >= 10 ? 1 : 0
+    }, LF.popCount = function(FF) {
+      return 16843009 * ((FF = (858993459 & (FF -= FF >>> 1 & 1431655765)) + (FF >>> 2 & 858993459)) + (FF >>> 4) & 252645135) >>> 24
+    }, LF.countTrailingZeros = yF, LF.nextPow2 = function(FF) {
+      return FF += 0 === FF, --FF, FF |= FF >>> 1, FF |= FF >>> 2, FF |= FF >>> 4, FF |= FF >>> 8, (FF |= FF >>> 16) + 1
+    }, LF.prevPow2 = function(FF) {
+      return FF |= FF >>> 1, FF |= FF >>> 2, FF |= FF >>> 4, FF |= FF >>> 8, (FF |= FF >>> 16) - (FF >>> 1)
+    }, LF.parity = function(FF) {
+      return FF ^= FF >>> 16, FF ^= FF >>> 8, FF ^= FF >>> 4, 27030 >>> (FF &= 15) & 1
     };
-    var Qk = new Array(256);
-    ! function(kk) {
-      for (var mk = 0; mk < 256; ++mk) {
-        var Gk = mk,
-          Qk = mk,
-          hk = 7;
-        for (Gk >>>= 1; Gk; Gk >>>= 1) Qk <<= 1, Qk |= 1 & Gk, --hk;
-        kk[mk] = Qk << hk & 255
+    var EF = new Array(256);
+    ! function(FF) {
+      for (var LF = 0; LF < 256; ++LF) {
+        var yF = LF,
+          EF = LF,
+          VF = 7;
+        for (yF >>>= 1; yF; yF >>>= 1) EF <<= 1, EF |= 1 & yF, --VF;
+        FF[LF] = EF << VF & 255
       }
-    }(Qk), mk.reverse = function(kk) {
-      return Qk[255 & kk] << 24 | Qk[kk >>> 8 & 255] << 16 | Qk[kk >>> 16 & 255] << 8 | Qk[kk >>> 24 & 255]
-    }, mk.interleave2 = function(kk, mk) {
-      return (kk = 1431655765 & ((kk = 858993459 & ((kk = 252645135 & ((kk = 16711935 & ((kk &= 65535) | kk << 8)) | kk << 4)) | kk << 2)) | kk << 1)) | (mk = 1431655765 & ((mk = 858993459 & ((mk = 252645135 & ((mk = 16711935 & ((mk &= 65535) | mk << 8)) | mk << 4)) | mk << 2)) | mk << 1)) << 1
-    }, mk.deinterleave2 = function(kk, mk) {
-      return (kk = 65535 & ((kk = 16711935 & ((kk = 252645135 & ((kk = 858993459 & ((kk = kk >>> mk & 1431655765) | kk >>> 1)) | kk >>> 2)) | kk >>> 4)) | kk >>> 16)) << 16 >> 16
-    }, mk.interleave3 = function(kk, mk, Gk) {
-      return kk = 1227133513 & ((kk = 3272356035 & ((kk = 251719695 & ((kk = 4278190335 & ((kk &= 1023) | kk << 16)) | kk << 8)) | kk << 4)) | kk << 2), (kk |= (mk = 1227133513 & ((mk = 3272356035 & ((mk = 251719695 & ((mk = 4278190335 & ((mk &= 1023) | mk << 16)) | mk << 8)) | mk << 4)) | mk << 2)) << 1) | (Gk = 1227133513 & ((Gk = 3272356035 & ((Gk = 251719695 & ((Gk = 4278190335 & ((Gk &= 1023) | Gk << 16)) | Gk << 8)) | Gk << 4)) | Gk << 2)) << 2
-    }, mk.deinterleave3 = function(kk, mk) {
-      return (kk = 1023 & ((kk = 4278190335 & ((kk = 251719695 & ((kk = 3272356035 & ((kk = kk >>> mk & 1227133513) | kk >>> 2)) | kk >>> 4)) | kk >>> 8)) | kk >>> 16)) << 22 >> 22
-    }, mk.nextCombination = function(kk) {
-      var mk = kk | kk - 1;
-      return mk + 1 | (~mk & -~mk) - 1 >>> Gk(kk) + 1
+    }(EF), LF.reverse = function(FF) {
+      return EF[255 & FF] << 24 | EF[FF >>> 8 & 255] << 16 | EF[FF >>> 16 & 255] << 8 | EF[FF >>> 24 & 255]
+    }, LF.interleave2 = function(FF, LF) {
+      return (FF = 1431655765 & ((FF = 858993459 & ((FF = 252645135 & ((FF = 16711935 & ((FF &= 65535) | FF << 8)) | FF << 4)) | FF << 2)) | FF << 1)) | (LF = 1431655765 & ((LF = 858993459 & ((LF = 252645135 & ((LF = 16711935 & ((LF &= 65535) | LF << 8)) | LF << 4)) | LF << 2)) | LF << 1)) << 1
+    }, LF.deinterleave2 = function(FF, LF) {
+      return (FF = 65535 & ((FF = 16711935 & ((FF = 252645135 & ((FF = 858993459 & ((FF = FF >>> LF & 1431655765) | FF >>> 1)) | FF >>> 2)) | FF >>> 4)) | FF >>> 16)) << 16 >> 16
+    }, LF.interleave3 = function(FF, LF, yF) {
+      return FF = 1227133513 & ((FF = 3272356035 & ((FF = 251719695 & ((FF = 4278190335 & ((FF &= 1023) | FF << 16)) | FF << 8)) | FF << 4)) | FF << 2), (FF |= (LF = 1227133513 & ((LF = 3272356035 & ((LF = 251719695 & ((LF = 4278190335 & ((LF &= 1023) | LF << 16)) | LF << 8)) | LF << 4)) | LF << 2)) << 1) | (yF = 1227133513 & ((yF = 3272356035 & ((yF = 251719695 & ((yF = 4278190335 & ((yF &= 1023) | yF << 16)) | yF << 8)) | yF << 4)) | yF << 2)) << 2
+    }, LF.deinterleave3 = function(FF, LF) {
+      return (FF = 1023 & ((FF = 4278190335 & ((FF = 251719695 & ((FF = 3272356035 & ((FF = FF >>> LF & 1227133513) | FF >>> 2)) | FF >>> 4)) | FF >>> 8)) | FF >>> 16)) << 22 >> 22
+    }, LF.nextCombination = function(FF) {
+      var LF = FF | FF - 1;
+      return LF + 1 | (~LF & -~LF) - 1 >>> yF(FF) + 1
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

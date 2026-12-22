@@ -1,339 +1,339 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var kk = __webpack_require__.u,
-        mk = __webpack_require__.e,
-        Gk = {},
-        Qk = {};
-      __webpack_require__.u = function(mk) {
-        return kk(mk) + (Gk.hasOwnProperty(mk) ? "?" + Gk[mk] : "")
-      }, __webpack_require__.e = function(hk) {
-        return mk(hk).catch((function(mk) {
-          var ck = Qk.hasOwnProperty(hk) ? Qk[hk] : 4;
-          if (ck < 1) {
-            var xk = kk(hk);
-            if (mk.message = "Loading chunk " + hk + " failed after 4 retries.\n(" + xk + ")", mk.request = xk, Gk[hk] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete Qk[hk]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === mk.code) {
-              var Hk = __webpack_require__.miniCssF(hk);
-              mk.message = mk.message.replace("Loading chunk", "Loading CSS chunk").replace(xk, Hk), mk.request = Hk, "function" === typeof reportError ? reportError(mk) : console.error(mk);
-              var Jk = [];
-              return __webpack_require__.f.j(hk, Jk), Promise.all(Jk)
+      var FF = __webpack_require__.u,
+        LF = __webpack_require__.e,
+        yF = {},
+        EF = {};
+      __webpack_require__.u = function(LF) {
+        return FF(LF) + (yF.hasOwnProperty(LF) ? "?" + yF[LF] : "")
+      }, __webpack_require__.e = function(VF) {
+        return LF(VF).catch((function(LF) {
+          var UF = EF.hasOwnProperty(VF) ? EF[VF] : 4;
+          if (UF < 1) {
+            var ZF = FF(VF);
+            if (LF.message = "Loading chunk " + VF + " failed after 4 retries.\n(" + ZF + ")", LF.request = ZF, yF[VF] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete EF[VF]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === LF.code) {
+              var pF = __webpack_require__.miniCssF(VF);
+              LF.message = LF.message.replace("Loading chunk", "Loading CSS chunk").replace(ZF, pF), LF.request = pF, "function" === typeof reportError ? reportError(LF) : console.error(LF);
+              var uF = [];
+              return __webpack_require__.f.j(VF, uF), Promise.all(uF)
             }
-            throw mk
+            throw LF
           }
-          return new Promise((function(kk) {
-            var mk = 4 - ck + 1;
+          return new Promise((function(FF) {
+            var LF = 4 - UF + 1;
             setTimeout((function() {
-              var mk = "cache-bust=" + Date.now();
-              Gk[hk] = mk, Qk[hk] = ck - 1, kk(__webpack_require__.e(hk))
-            }), function(kk) {
-              return 500 * Math.pow(2, kk)
-            }(mk))
+              var LF = "cache-bust=" + Date.now();
+              yF[VF] = LF, EF[VF] = UF - 1, FF(__webpack_require__.e(VF))
+            }), function(FF) {
+              return 500 * Math.pow(2, FF)
+            }(LF))
           }))
         }))
       }
     }
   })();
-  const kk = Math.SQRT1_2,
-    mk = Math.SQRT1_2 / 2,
-    Gk = Math.sqrt(3) / 2,
-    Qk = 2 * kk,
-    hk = 2 * mk + Gk;
+  const FF = Math.SQRT1_2,
+    LF = Math.SQRT1_2 / 2,
+    yF = Math.sqrt(3) / 2,
+    EF = 2 * FF,
+    VF = 2 * LF + yF;
 
-  function ck(mk, Gk) {
-    const Qk = Gk > 0 ? Gk + 1 : 0,
-      ck = .6 * mk - Gk / kk;
-    return Math.max(0, Math.min(ck, (mk - 2 * Qk) / hk))
+  function UF(LF, yF) {
+    const EF = yF > 0 ? yF + 1 : 0,
+      UF = .6 * LF - yF / FF;
+    return Math.max(0, Math.min(UF, (LF - 2 * EF) / VF))
   }
-  const xk = [15, 15, 15],
-    Hk = {
+  const ZF = [15, 15, 15],
+    pF = {
       top: 1,
       left: .85,
       right: .7
     };
 
-  function Jk(kk, mk, Gk, xk) {
+  function uF(FF, LF, yF, ZF) {
     const {
-      vertices: Hk,
-      uvs: Jk,
-      indices: dk,
-      shades: Zk
-    } = kk, Mk = function(kk, mk) {
-      const Gk = ck(kk, mk),
-        xk = Qk * Gk,
-        Hk = hk * Gk;
+      vertices: pF,
+      uvs: uF,
+      indices: HF,
+      shades: NF
+    } = FF, AF = function(FF, LF) {
+      const yF = UF(FF, LF),
+        ZF = EF * yF,
+        pF = VF * yF;
       return {
-        left: (kk - xk) / 2,
-        top: (kk - Hk) / 2,
-        width: xk,
-        height: Hk
+        left: (FF - ZF) / 2,
+        top: (FF - pF) / 2,
+        width: ZF,
+        height: pF
       }
-    }(Gk, xk), nk = new Float32Array(Hk.length);
-    for (let Qk = 0; Qk < Hk.length; Qk += 3) nk[Qk] = Mk.left + Hk[Qk] * Mk.width, nk[Qk + 1] = Mk.top + Hk[Qk + 1] * Mk.height, nk[Qk + 2] = Hk[Qk + 2];
-    const ek = new Float32Array(Gk * Gk).fill(-1 / 0),
-      Xk = new Uint8ClampedArray(Gk * Gk * 4),
-      Uk = 255 * kk.alphaCutoff;
-    for (let Qk = 0; Qk < dk.length; Qk += 3) {
-      const [kk, hk, ck] = [dk[Qk], dk[Qk + 1], dk[Qk + 2]], [xk, Hk, jk] = [3 * kk, 3 * hk, 3 * ck], [Mk, gk, lk, pk, qk, Ck] = [nk[xk], nk[xk + 1], nk[Hk], nk[Hk + 1], nk[jk], nk[jk + 1]], Rk = (lk - Mk) * (Ck - gk) - (qk - Mk) * (pk - gk);
-      if (Math.abs(Rk) < 1e-9) continue;
-      const Pk = Zk[Qk / 3],
-        [Lk, ik, Ik, Tk, vk, Sk] = [Jk[2 * kk], Jk[2 * kk + 1], Jk[2 * hk], Jk[2 * hk + 1], Jk[2 * ck], Jk[2 * ck + 1]],
-        uk = Math.max(0, Math.floor(Math.min(Mk, lk, qk))),
-        Dk = Math.min(Gk - 1, Math.ceil(Math.max(Mk, lk, qk))),
-        ak = Math.max(0, Math.floor(Math.min(gk, pk, Ck))),
-        wk = Math.min(Gk - 1, Math.ceil(Math.max(gk, pk, Ck)));
-      for (let Qk = ak; Qk <= wk; Qk++)
-        for (let kk = uk; kk <= Dk; kk++) {
-          const [hk, ck] = [kk + .5, Qk + .5], Jk = ((hk - Mk) * (Ck - gk) - (qk - Mk) * (ck - gk)) / Rk, dk = ((lk - Mk) * (ck - gk) - (hk - Mk) * (pk - gk)) / Rk, Zk = 1 - Jk - dk;
-          if (Zk < 0 || Jk < 0 || dk < 0) continue;
-          const uk = Zk * nk[xk + 2] + Jk * nk[Hk + 2] + dk * nk[jk + 2],
-            Dk = Qk * Gk + kk;
-          if (uk <= ek[Dk]) continue;
-          const ak = Math.max(0, Math.min(mk.width - 1, Math.floor((Zk * Lk + Jk * Ik + dk * vk) * mk.width))),
-            wk = 4 * (Math.max(0, Math.min(mk.height - 1, Math.floor((Zk * ik + Jk * Tk + dk * Sk) * mk.height))) * mk.width + ak);
-          mk.pixels[wk + 3] < Uk || (ek[Dk] = uk, Xk[4 * Dk] = mk.pixels[wk] * Pk, Xk[4 * Dk + 1] = mk.pixels[wk + 1] * Pk, Xk[4 * Dk + 2] = mk.pixels[wk + 2] * Pk, Xk[4 * Dk + 3] = 255)
+    }(yF, ZF), CF = new Float32Array(pF.length);
+    for (let EF = 0; EF < pF.length; EF += 3) CF[EF] = AF.left + pF[EF] * AF.width, CF[EF + 1] = AF.top + pF[EF + 1] * AF.height, CF[EF + 2] = pF[EF + 2];
+    const JF = new Float32Array(yF * yF).fill(-1 / 0),
+      GF = new Uint8ClampedArray(yF * yF * 4),
+      eF = 255 * FF.alphaCutoff;
+    for (let EF = 0; EF < HF.length; EF += 3) {
+      const [FF, VF, UF] = [HF[EF], HF[EF + 1], HF[EF + 2]], [ZF, pF, rF] = [3 * FF, 3 * VF, 3 * UF], [AF, bF, vF, QF, MF, wF] = [CF[ZF], CF[ZF + 1], CF[pF], CF[pF + 1], CF[rF], CF[rF + 1]], aF = (vF - AF) * (wF - bF) - (MF - AF) * (QF - bF);
+      if (Math.abs(aF) < 1e-9) continue;
+      const RF = NF[EF / 3],
+        [qF, gF, fF, tF, XF, kF] = [uF[2 * FF], uF[2 * FF + 1], uF[2 * VF], uF[2 * VF + 1], uF[2 * UF], uF[2 * UF + 1]],
+        PF = Math.max(0, Math.floor(Math.min(AF, vF, MF))),
+        nF = Math.min(yF - 1, Math.ceil(Math.max(AF, vF, MF))),
+        IF = Math.max(0, Math.floor(Math.min(bF, QF, wF))),
+        DF = Math.min(yF - 1, Math.ceil(Math.max(bF, QF, wF)));
+      for (let EF = IF; EF <= DF; EF++)
+        for (let FF = PF; FF <= nF; FF++) {
+          const [VF, UF] = [FF + .5, EF + .5], uF = ((VF - AF) * (wF - bF) - (MF - AF) * (UF - bF)) / aF, HF = ((vF - AF) * (UF - bF) - (VF - AF) * (QF - bF)) / aF, NF = 1 - uF - HF;
+          if (NF < 0 || uF < 0 || HF < 0) continue;
+          const PF = NF * CF[ZF + 2] + uF * CF[pF + 2] + HF * CF[rF + 2],
+            nF = EF * yF + FF;
+          if (PF <= JF[nF]) continue;
+          const IF = Math.max(0, Math.min(LF.width - 1, Math.floor((NF * qF + uF * fF + HF * XF) * LF.width))),
+            DF = 4 * (Math.max(0, Math.min(LF.height - 1, Math.floor((NF * gF + uF * tF + HF * kF) * LF.height))) * LF.width + IF);
+          LF.pixels[DF + 3] < eF || (JF[nF] = PF, GF[4 * nF] = LF.pixels[DF] * RF, GF[4 * nF + 1] = LF.pixels[DF + 1] * RF, GF[4 * nF + 2] = LF.pixels[DF + 2] * RF, GF[4 * nF + 3] = 255)
         }
     }
-    return jk(Xk, Gk, xk), Xk
+    return rF(GF, yF, ZF), GF
   }
-  let dk = NaN,
-    Zk = new Int32Array(0);
+  let HF = NaN,
+    NF = new Int32Array(0);
 
-  function jk(kk, mk, Gk) {
-    let Qk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : mk => 0 !== kk[4 * mk + 3];
-    const hk = new Uint8Array(mk * mk);
-    for (let xk = 0; xk < mk * mk; xk++) hk[xk] = Qk(xk) ? 1 : 0;
-    const ck = (kk, Gk) => kk >= 0 && Gk >= 0 && kk < mk && Gk < mk && 0 === hk[Gk * mk + kk],
-      Hk = new Float32Array(mk * mk).fill(1 / 0),
-      Jk = function(kk) {
-        if (kk !== dk) {
-          const mk = Math.ceil(kk + 1),
-            Gk = [];
-          for (let Qk = -mk; Qk <= mk; Qk++)
-            for (let hk = -mk; hk <= mk; hk++) {
-              const mk = hk * hk + Qk * Qk;
-              mk > 0 && mk < (kk + 1) ** 2 && Gk.push(hk, Qk, mk)
+  function rF(FF, LF, yF) {
+    let EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : LF => 0 !== FF[4 * LF + 3];
+    const VF = new Uint8Array(LF * LF);
+    for (let ZF = 0; ZF < LF * LF; ZF++) VF[ZF] = EF(ZF) ? 1 : 0;
+    const UF = (FF, yF) => FF >= 0 && yF >= 0 && FF < LF && yF < LF && 0 === VF[yF * LF + FF],
+      pF = new Float32Array(LF * LF).fill(1 / 0),
+      uF = function(FF) {
+        if (FF !== HF) {
+          const LF = Math.ceil(FF + 1),
+            yF = [];
+          for (let EF = -LF; EF <= LF; EF++)
+            for (let VF = -LF; VF <= LF; VF++) {
+              const LF = VF * VF + EF * EF;
+              LF > 0 && LF < (FF + 1) ** 2 && yF.push(VF, EF, LF)
             }
-          dk = kk, Zk = Int32Array.from(Gk)
+          HF = FF, NF = Int32Array.from(yF)
         }
-        return Zk
-      }(Gk);
-    for (let xk = 0; xk < mk; xk++)
-      for (let kk = 0; kk < mk; kk++) {
-        if (1 === hk[xk * mk + kk] && (ck(kk - 1, xk) || ck(kk + 1, xk) || ck(kk, xk - 1) || ck(kk, xk + 1)))
-          for (let Gk = 0; Gk < Jk.length; Gk += 3) {
-            const Qk = kk + Jk[Gk],
-              hk = xk + Jk[Gk + 1];
-            if (Qk >= 0 && hk >= 0 && Qk < mk && hk < mk) {
-              const kk = hk * mk + Qk;
-              Hk[kk] = Math.min(Hk[kk], Jk[Gk + 2])
+        return NF
+      }(yF);
+    for (let ZF = 0; ZF < LF; ZF++)
+      for (let FF = 0; FF < LF; FF++) {
+        if (1 === VF[ZF * LF + FF] && (UF(FF - 1, ZF) || UF(FF + 1, ZF) || UF(FF, ZF - 1) || UF(FF, ZF + 1)))
+          for (let yF = 0; yF < uF.length; yF += 3) {
+            const EF = FF + uF[yF],
+              VF = ZF + uF[yF + 1];
+            if (EF >= 0 && VF >= 0 && EF < LF && VF < LF) {
+              const FF = VF * LF + EF;
+              pF[FF] = Math.min(pF[FF], uF[yF + 2])
             }
           }
       }
-    for (let dk = 0; dk < mk * mk; dk++) 1 !== hk[dk] && Hk[dk] !== 1 / 0 && (kk.set(xk, 4 * dk), kk[4 * dk + 3] = Math.round(255 * Math.min(1, Gk + 1 - Math.sqrt(Hk[dk]))))
+    for (let HF = 0; HF < LF * LF; HF++) 1 !== VF[HF] && pF[HF] !== 1 / 0 && (FF.set(ZF, 4 * HF), FF[4 * HF + 3] = Math.round(255 * Math.min(1, yF + 1 - Math.sqrt(pF[HF]))))
   }
-  const Mk = {
+  const AF = {
       boxes: [
         [0, 0, 0, 1, 1, 1]
       ],
       cropFaces: !1
     },
-    nk = {
+    CF = {
       boxes: [
         [0, 0, 0, 1, .5, 1]
       ],
       cropFaces: !1
     },
-    ek = {
+    JF = {
       boxes: [
         [0, 0, 0, 1, .5, 1],
         [0, .5, 0, .5, 1, 1]
       ],
       cropFaces: !0
     },
-    Xk = {
+    GF = {
       boxes: [
         [0, 0, 7 / 16, 1, 1, 9 / 16]
       ],
       cropFaces: !0,
       frameEdges: !0
     },
-    Uk = 1 / 32;
-  const gk = 1e-6;
+    eF = 1 / 32;
+  const bF = 1e-6;
 
-  function lk(kk, mk, Gk, Qk) {
+  function vF(FF, LF, yF, EF) {
     let {
-      origin: hk,
-      across: ck,
-      down: xk,
-      texture: Hk,
-      rect: [Jk, dk, Zk, jk],
-      shade: Mk
-    } = Qk;
-    const nk = ck.x * xk.y - ck.y * xk.x;
-    if (Math.abs(nk) < 1e-9) return;
-    const ek = [hk.x, hk.x + ck.x, hk.x + xk.x, hk.x + ck.x + xk.x],
-      Xk = [hk.y, hk.y + ck.y, hk.y + xk.y, hk.y + ck.y + xk.y],
-      Uk = Math.max(0, Math.floor(Math.min(...ek))),
-      lk = Math.min(Gk - 1, Math.ceil(Math.max(...ek))),
-      pk = Math.max(0, Math.floor(Math.min(...Xk))),
-      qk = Math.min(Gk - 1, Math.ceil(Math.max(...Xk)));
-    for (let Ck = pk; Ck <= qk; Ck++)
-      for (let Qk = Uk; Qk <= lk; Qk++) {
-        const ek = Qk + .5 - hk.x,
-          Xk = Ck + .5 - hk.y,
-          Uk = (ek * xk.y - Xk * xk.x) / nk,
-          lk = (ck.x * Xk - ck.y * ek) / nk;
-        if (Uk < -gk || Uk > 1 + gk || lk < -gk || lk > 1 + gk) continue;
-        const pk = Ck * Gk + Qk;
-        mk[pk] = 1;
-        const qk = Jk + Math.min(Math.max(Uk, 0), 1) * (Zk - Jk),
-          Rk = dk + Math.min(Math.max(lk, 0), 1) * (jk - dk),
-          Pk = Math.min(Hk.width - 1, Math.floor(qk * Hk.width)),
-          Lk = 4 * (Math.min(Hk.height - 1, Math.floor(Rk * Hk.height)) * Hk.width + Pk),
-          ik = Hk.pixels[Lk + 3] / 255;
-        if (0 === ik) continue;
-        const Ik = 4 * pk,
-          Tk = kk[Ik + 3] / 255 * (1 - ik),
-          vk = ik + Tk;
-        for (let mk = 0; mk < 3; mk++) kk[Ik + mk] = (Hk.pixels[Lk + mk] * Mk * ik + kk[Ik + mk] * Tk) / vk;
-        kk[Ik + 3] = 255 * vk
+      origin: VF,
+      across: UF,
+      down: ZF,
+      texture: pF,
+      rect: [uF, HF, NF, rF],
+      shade: AF
+    } = EF;
+    const CF = UF.x * ZF.y - UF.y * ZF.x;
+    if (Math.abs(CF) < 1e-9) return;
+    const JF = [VF.x, VF.x + UF.x, VF.x + ZF.x, VF.x + UF.x + ZF.x],
+      GF = [VF.y, VF.y + UF.y, VF.y + ZF.y, VF.y + UF.y + ZF.y],
+      eF = Math.max(0, Math.floor(Math.min(...JF))),
+      vF = Math.min(yF - 1, Math.ceil(Math.max(...JF))),
+      QF = Math.max(0, Math.floor(Math.min(...GF))),
+      MF = Math.min(yF - 1, Math.ceil(Math.max(...GF)));
+    for (let wF = QF; wF <= MF; wF++)
+      for (let EF = eF; EF <= vF; EF++) {
+        const JF = EF + .5 - VF.x,
+          GF = wF + .5 - VF.y,
+          eF = (JF * ZF.y - GF * ZF.x) / CF,
+          vF = (UF.x * GF - UF.y * JF) / CF;
+        if (eF < -bF || eF > 1 + bF || vF < -bF || vF > 1 + bF) continue;
+        const QF = wF * yF + EF;
+        LF[QF] = 1;
+        const MF = uF + Math.min(Math.max(eF, 0), 1) * (NF - uF),
+          aF = HF + Math.min(Math.max(vF, 0), 1) * (rF - HF),
+          RF = Math.min(pF.width - 1, Math.floor(MF * pF.width)),
+          qF = 4 * (Math.min(pF.height - 1, Math.floor(aF * pF.height)) * pF.width + RF),
+          gF = pF.pixels[qF + 3] / 255;
+        if (0 === gF) continue;
+        const fF = 4 * QF,
+          tF = FF[fF + 3] / 255 * (1 - gF),
+          XF = gF + tF;
+        for (let LF = 0; LF < 3; LF++) FF[fF + LF] = (pF.pixels[qF + LF] * AF * gF + FF[fF + LF] * tF) / XF;
+        FF[fF + 3] = 255 * XF
       }
   }
 
-  function pk(kk, mk, Gk) {
-    const Qk = kk.get(mk);
-    if (void 0 === Qk) throw new Error(`no ${Gk} was sent for ${mk.slice(0,100)}`);
-    return Qk
+  function QF(FF, LF, yF) {
+    const EF = FF.get(LF);
+    if (void 0 === EF) throw new Error(`no ${yF} was sent for ${LF.slice(0,100)}`);
+    return EF
   }
-  const qk = {
-      pixelsOf(kk) {
-        const mk = new OffscreenCanvas(kk.width, kk.height),
-          Gk = mk.getContext("2d");
-        if (!Gk) throw new Error("no 2D context");
-        return Gk.drawImage(kk, 0, 0), kk.close(), {
-          width: mk.width,
-          height: mk.height,
-          pixels: Gk.getImageData(0, 0, mk.width, mk.height).data
+  const MF = {
+      pixelsOf(FF) {
+        const LF = new OffscreenCanvas(FF.width, FF.height),
+          yF = LF.getContext("2d");
+        if (!yF) throw new Error("no 2D context");
+        return yF.drawImage(FF, 0, 0), FF.close(), {
+          width: LF.width,
+          height: LF.height,
+          pixels: yF.getImageData(0, 0, LF.width, LF.height).data
         }
       },
-      async encode(kk, mk) {
-        const Gk = new OffscreenCanvas(mk, mk),
-          Qk = Gk.getContext("2d");
-        if (!Qk) throw new Error("no 2D context");
-        Qk.putImageData(new ImageData(kk, mk, mk), 0, 0);
-        const hk = await Gk.convertToBlob();
-        return new Promise(((kk, mk) => {
-          const Gk = new FileReader;
-          Gk.onload = () => {
-            kk(Gk.result)
-          }, Gk.onerror = () => {
-            var kk;
-            mk(null !== (kk = Gk.error) && void 0 !== kk ? kk : new Error("the icon did not encode"))
-          }, Gk.readAsDataURL(hk)
+      async encode(FF, LF) {
+        const yF = new OffscreenCanvas(LF, LF),
+          EF = yF.getContext("2d");
+        if (!EF) throw new Error("no 2D context");
+        EF.putImageData(new ImageData(FF, LF, LF), 0, 0);
+        const VF = await yF.convertToBlob();
+        return new Promise(((FF, LF) => {
+          const yF = new FileReader;
+          yF.onload = () => {
+            FF(yF.result)
+          }, yF.onerror = () => {
+            var FF;
+            LF(null !== (FF = yF.error) && void 0 !== FF ? FF : new Error("the icon did not encode"))
+          }, yF.readAsDataURL(VF)
         }))
       }
     },
-    Ck = globalThis.WorkerGlobalScope;
-  void 0 !== Ck && globalThis instanceof Ck && function(Qk, hk) {
-    const xk = new Map,
-      dk = new Map,
-      Zk = (kk, mk, Gk) => {
+    wF = globalThis.WorkerGlobalScope;
+  void 0 !== wF && globalThis instanceof wF && function(EF, VF) {
+    const ZF = new Map,
+      HF = new Map,
+      NF = (FF, LF, yF) => {
         (async () => {
           try {
-            Qk.postMessage({
+            EF.postMessage({
               type: "drawn",
-              id: kk,
-              url: await hk.encode(Gk(), mk)
+              id: FF,
+              url: await VF.encode(yF(), LF)
             })
-          } catch (ck) {
-            Qk.postMessage({
+          } catch (UF) {
+            EF.postMessage({
               type: "failed",
-              message: String(ck)
+              message: String(UF)
             })
           }
         })()
       };
-    Qk.onmessage = Qk => {
+    EF.onmessage = EF => {
       let {
-        data: gk
-      } = Qk;
-      if ("texture" === gk.type) xk.set(gk.url, hk.pixelsOf(gk.bitmap));
-      else if ("model" === gk.type) dk.set(gk.name, {
-        geometry: gk.geometry,
-        texture: hk.pixelsOf(gk.bitmap)
+        data: bF
+      } = EF;
+      if ("texture" === bF.type) ZF.set(bF.url, VF.pixelsOf(bF.bitmap));
+      else if ("model" === bF.type) HF.set(bF.name, {
+        geometry: bF.geometry,
+        texture: VF.pixelsOf(bF.bitmap)
       });
-      else if ("draw" === gk.type) {
+      else if ("draw" === bF.type) {
         const {
-          id: Qk,
-          top: hk,
-          left: Jk,
-          right: dk,
-          itemType: qk,
-          size: Ck,
-          outlineWidth: Rk
-        } = gk;
-        Zk(Qk, Ck, (() => function(Qk, hk, xk, Jk) {
-          const dk = ck(xk, Jk),
-            Zk = dk * kk,
-            Mk = dk * mk,
-            nk = dk * Gk,
-            ek = Math.max(...hk.boxes.map((kk => kk[4]))),
-            Xk = xk / 2,
-            gk = Mk + (xk - Mk - Mk - ek * nk) / 2,
-            pk = (kk, mk, Gk) => ({
-              x: Xk + (kk - Gk) * Zk,
-              y: gk - Mk + (kk + Gk) * Mk + (ek - mk) * nk
+          id: EF,
+          top: VF,
+          left: uF,
+          right: HF,
+          itemType: MF,
+          size: wF,
+          outlineWidth: aF
+        } = bF;
+        NF(EF, wF, (() => function(EF, VF, ZF, uF) {
+          const HF = UF(ZF, uF),
+            NF = HF * FF,
+            AF = HF * LF,
+            CF = HF * yF,
+            JF = Math.max(...VF.boxes.map((FF => FF[4]))),
+            GF = ZF / 2,
+            bF = AF + (ZF - AF - AF - JF * CF) / 2,
+            QF = (FF, LF, yF) => ({
+              x: GF + (FF - yF) * NF,
+              y: bF - AF + (FF + yF) * AF + (JF - LF) * CF
             }),
-            qk = (kk, mk, Gk, Qk, ck, xk) => ({
-              origin: kk,
+            MF = (FF, LF, yF, EF, UF, ZF) => ({
+              origin: FF,
               across: {
-                x: mk.x - kk.x,
-                y: mk.y - kk.y
+                x: LF.x - FF.x,
+                y: LF.y - FF.y
               },
               down: {
-                x: Gk.x - kk.x,
-                y: Gk.y - kk.y
+                x: yF.x - FF.x,
+                y: yF.y - FF.y
               },
-              texture: Qk,
-              rect: hk.cropFaces ? ck : [0, 0, 1, 1],
-              shade: xk
+              texture: EF,
+              rect: VF.cropFaces ? UF : [0, 0, 1, 1],
+              shade: ZF
             }),
-            Ck = new Uint8ClampedArray(xk * xk * 4),
-            Rk = new Uint8Array(xk * xk),
-            Pk = Hk;
-          for (const [kk, mk, Gk, ck, Hk, jk] of hk.boxes) {
-            const Jk = qk(pk(ck, Hk, jk), pk(ck, Hk, Gk), pk(ck, mk, jk), Qk.right, hk.frameEdges ? [0, 1 - Hk, Uk, 1 - mk] : [1 - jk, 1 - Hk, 1 - Gk, 1 - mk], Pk.right),
-              dk = qk(pk(kk, Hk, jk), pk(ck, Hk, jk), pk(kk, mk, jk), Qk.left, [kk, 1 - Hk, ck, 1 - mk], Pk.left),
-              Zk = qk(pk(kk, Hk, Gk), pk(ck, Hk, Gk), pk(kk, Hk, jk), Qk.top, hk.frameEdges ? [kk, .96875, ck, 1] : [kk, Gk, ck, jk], Pk.top);
-            for (const kk of [Jk, dk, Zk]) lk(Ck, Rk, xk, kk)
+            wF = new Uint8ClampedArray(ZF * ZF * 4),
+            aF = new Uint8Array(ZF * ZF),
+            RF = pF;
+          for (const [FF, LF, yF, UF, pF, rF] of VF.boxes) {
+            const uF = MF(QF(UF, pF, rF), QF(UF, pF, yF), QF(UF, LF, rF), EF.right, VF.frameEdges ? [0, 1 - pF, eF, 1 - LF] : [1 - rF, 1 - pF, 1 - yF, 1 - LF], RF.right),
+              HF = MF(QF(FF, pF, rF), QF(UF, pF, rF), QF(FF, LF, rF), EF.left, [FF, 1 - pF, UF, 1 - LF], RF.left),
+              NF = MF(QF(FF, pF, yF), QF(UF, pF, yF), QF(FF, pF, rF), EF.top, VF.frameEdges ? [FF, .96875, UF, 1] : [FF, yF, UF, rF], RF.top);
+            for (const FF of [uF, HF, NF]) vF(wF, aF, ZF, FF)
           }
-          return jk(Ck, xk, Jk, (kk => 1 === Rk[kk])), Ck
+          return rF(wF, ZF, uF, (FF => 1 === aF[FF])), wF
         }({
-          top: pk(xk, hk, "texture"),
-          left: pk(xk, Jk, "texture"),
-          right: pk(xk, dk, "texture")
-        }, function(kk) {
-          return "SlabBlock" === kk ? nk : "PaneBlock" === kk ? Xk : "StairsBlock" === kk ? ek : Mk
-        }(qk), Ck, Rk)))
+          top: QF(ZF, VF, "texture"),
+          left: QF(ZF, uF, "texture"),
+          right: QF(ZF, HF, "texture")
+        }, function(FF) {
+          return "SlabBlock" === FF ? CF : "PaneBlock" === FF ? GF : "StairsBlock" === FF ? JF : AF
+        }(MF), wF, aF)))
       } else {
         const {
-          id: kk,
-          name: mk,
-          size: Gk,
-          outlineWidth: Qk
-        } = gk;
-        Zk(kk, Gk, (() => {
+          id: FF,
+          name: LF,
+          size: yF,
+          outlineWidth: EF
+        } = bF;
+        NF(FF, yF, (() => {
           const {
-            geometry: kk,
-            texture: hk
-          } = pk(dk, mk, "model");
-          return Jk(kk, hk, Gk, Qk)
+            geometry: FF,
+            texture: VF
+          } = QF(HF, LF, "model");
+          return uF(FF, VF, yF, EF)
         }))
       }
-    }, Qk.postMessage({
+    }, EF.postMessage({
       type: "started"
     })
-  }(globalThis, qk)
+  }(globalThis, MF)
 })();

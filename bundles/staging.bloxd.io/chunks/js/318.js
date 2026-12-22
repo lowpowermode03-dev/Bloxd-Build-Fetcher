@@ -1,51 +1,51 @@
 export const id = 318;
 export const ids = [318];
 export const modules = {
-  41986: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      showInterestPopup: () => Jk
+  42114: (FF, LF, yF) => {
+    yF.d(LF, {
+      showInterestPopup: () => uF
     });
-    Gk(7081);
-    var Qk = Gk(68),
-      hk = Gk(1757),
-      ck = Gk(7087),
-      xk = Gk(6706),
-      Hk = Gk(1322);
+    yF(7087);
+    var EF = yF(70),
+      VF = yF(1789),
+      UF = yF(7090),
+      ZF = yF(6680),
+      pF = yF(1343);
 
-    function Jk() {
-      const kk = {
+    function uF() {
+      const FF = {
         saved: !1
       };
-      return hk.NotificationProvider.showCustomPopup({
-        body: mk => (0, Hk.jsx)(dk, {
-          onSave: Gk => {
-            kk.saved = !0, (0, xk.o)(Gk), mk()
+      return VF.NotificationProvider.showCustomPopup({
+        body: LF => (0, pF.jsx)(HF, {
+          onSave: yF => {
+            FF.saved = !0, (0, ZF.k)(yF), LF()
           },
-          onSkip: mk
+          onSkip: LF
         }),
         middleScreenPopupClassName: "InterestPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         onClose: () => {
-          kk.saved || (0, xk.q)("popup")
+          FF.saved || (0, ZF.n)("popup")
         }
       })
     }
 
-    function dk(kk) {
+    function HF(FF) {
       let {
-        onSave: mk,
-        onSkip: Gk
-      } = kk;
-      return (0, Qk.useEffect)((() => {
-        (0, xk.l)()
-      }), []), (0, Hk.jsx)(ck.c, {
-        onSave: mk,
-        onSkip: Gk,
+        onSave: LF,
+        onSkip: yF
+      } = FF;
+      return (0, EF.useEffect)((() => {
+        (0, ZF.j)()
+      }), []), (0, pF.jsx)(UF.c, {
+        onSave: LF,
+        onSkip: yF,
         padDefaultFocus: !0
       })
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

@@ -1,689 +1,689 @@
 export const id = 180;
 export const ids = [180];
 export const modules = {
-  38888: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      MetaInventoryTutorial: () => ak
+  39036: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      MetaInventoryTutorial: () => IF
     });
-    Gk(9968);
-    var Qk = Gk(68),
-      hk = Gk(87),
-      ck = Gk(1991),
-      xk = Gk(19),
-      Hk = Gk(12776),
-      Jk = Gk(1424),
-      dk = Gk(1913),
-      Zk = Gk(1770),
-      jk = Gk(38892),
-      Mk = Gk(1355),
-      nk = Gk(6624),
-      ek = Gk(439),
-      Xk = Gk(1298),
-      Uk = Gk(1307),
-      gk = Gk(1757),
-      lk = Gk(5395);
+    yF(9915);
+    var EF = yF(70),
+      VF = yF(87),
+      UF = yF(2014),
+      ZF = yF(15),
+      pF = yF(12757),
+      uF = yF(1469),
+      HF = yF(1936),
+      NF = yF(1803),
+      rF = yF(39043),
+      AF = yF(1374),
+      CF = yF(6622),
+      JF = yF(430),
+      GF = yF(1309),
+      eF = yF(1325),
+      bF = yF(1789),
+      vF = yF(5350);
 
-    function pk() {
-      const kk = (0, Xk.j)();
+    function QF() {
+      const FF = (0, GF.l)();
       if (function() {
-          const [kk, mk] = (0, Qk.useState)((() => gk.NotificationProvider.hasPopup()));
-          return (0, Qk.useEffect)((() => {
-            const kk = () => {
-              mk(gk.NotificationProvider.hasPopup())
+          const [FF, LF] = (0, EF.useState)((() => bF.NotificationProvider.hasPopup()));
+          return (0, EF.useEffect)((() => {
+            const FF = () => {
+              LF(bF.NotificationProvider.hasPopup())
             };
-            return kk(), gk.NotificationProvider.subscribePopupChanges(kk)
-          }), []), kk
+            return FF(), bF.NotificationProvider.subscribePopupChanges(FF)
+          }), []), FF
         }()) return "other";
-      if (0 === kk.length) return null;
-      if ((0, Uk.l)(kk)) return "hub";
-      const mk = (0, Uk.t)(kk);
-      return mk === ek.p.SETTINGS ? "settings" : mk === ek.p.SEASON_PASS && (0, lk.K)() ? "blockPass" : "other"
+      if (0 === FF.length) return null;
+      if ((0, eF.q)(FF)) return "hub";
+      const LF = (0, eF.A)(FF);
+      return LF === JF.m.SETTINGS ? "settings" : LF === JF.m.SEASON_PASS && (0, vF.G)() ? "blockPass" : "other"
     }
-    var qk = Gk(7542),
-      Ck = Gk(1322);
-    const Rk = {
+    var MF = yF(7545),
+      wF = yF(1343);
+    const aF = {
         giftVoucher: "metaInventory:tutorialVoucher",
         xpBoost: "metaInventory:tutorialBoost",
         gameGold: "metaInventory:tutorialGold"
       },
-      Pk = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
-      Lk = ".PauseMenuHub .PauseMenuSettings",
-      ik = ".EverythingMenuCloseButton",
-      Ik = ".AccountSettingsViewProfile",
-      Tk = '[data-menu-tab="account"]',
-      vk = ".MenuBarTabsDropdown",
-      Sk = "[data-meta-inventory-row]";
-    let uk = !1;
+      RF = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
+      qF = ".PauseMenuHub .PauseMenuSettings",
+      gF = ".EverythingMenuCloseButton",
+      fF = ".AccountSettingsViewProfile",
+      tF = '[data-menu-tab="account"]',
+      XF = ".MenuBarTabsDropdown",
+      kF = "[data-meta-inventory-row]";
+    let PF = !1;
 
-    function Dk(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      for (const Gk of document.querySelectorAll(kk)) {
-        const kk = Gk.getBoundingClientRect(),
-          Qk = kk.width > 0 && kk.height > 0 && (mk || kk.bottom > 0 && kk.right > 0 && kk.top < window.innerHeight && kk.left < window.innerWidth),
-          hk = "function" !== typeof Gk.checkVisibility || Gk.checkVisibility({
+    function nF(FF) {
+      let LF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      for (const yF of document.querySelectorAll(FF)) {
+        const FF = yF.getBoundingClientRect(),
+          EF = FF.width > 0 && FF.height > 0 && (LF || FF.bottom > 0 && FF.right > 0 && FF.top < window.innerHeight && FF.left < window.innerWidth),
+          VF = "function" !== typeof yF.checkVisibility || yF.checkVisibility({
             opacityProperty: !0,
             visibilityProperty: !0
           });
-        if (Qk && hk) return Gk
+        if (EF && VF) return yF
       }
       return null
     }
 
-    function ak() {
-      var kk;
+    function IF() {
+      var FF;
       const {
-        t: mk
-      } = (0, Jk.F)(), {
-        userContext: Gk
-      } = (0, Mk.b)(), ek = (0, lk.G)(Gk), {
-        pathname: Xk
-      } = (0, ck.n)(), {
-        gameState: Uk
-      } = (0, xk.o)(["gameState"]), gk = pk(), [ak, wk] = (0, Qk.useState)(null), [Ek, Yk] = (0, Qk.useState)(!1), Ok = (0, Qk.useRef)(null), [Kk, bk] = (0, Qk.useState)(uk), tk = null !== (kk = null === ek || void 0 === ek ? void 0 : ek.items[ek.items.length - 1]) && void 0 !== kk ? kk : null, Bk = !Kk && null !== ek && !ek.tutorialSeen && null !== tk && "landingPage" === Uk && Xk !== qk.c && "other" !== gk;
-      (0, Qk.useEffect)((() => {
-        if (wk(null), Yk(!1), !Bk) return;
-        let kk = 0;
-        const mk = () => {
-          const mk = function(kk) {
-            if ("blockPass" === kk) {
-              const kk = Dk(ik, !0);
-              return kk && {
-                element: kk,
+        t: LF
+      } = (0, uF.H)(), {
+        userContext: yF
+      } = (0, AF.e)(), JF = (0, vF.D)(yF), {
+        pathname: GF
+      } = (0, UF.l)(), {
+        gameState: eF
+      } = (0, ZF.k)(["gameState"]), bF = QF(), [IF, DF] = (0, EF.useState)(null), [WF, KF] = (0, EF.useState)(!1), cF = (0, EF.useRef)(null), [mF, hF] = (0, EF.useState)(PF), zF = null !== (FF = null === JF || void 0 === JF ? void 0 : JF.items[JF.items.length - 1]) && void 0 !== FF ? FF : null, BF = !mF && null !== JF && !JF.tutorialSeen && null !== zF && "landingPage" === eF && GF !== MF.e && "other" !== bF;
+      (0, EF.useEffect)((() => {
+        if (DF(null), KF(!1), !BF) return;
+        let FF = 0;
+        const LF = () => {
+          const LF = function(FF) {
+            if ("blockPass" === FF) {
+              const FF = nF(gF, !0);
+              return FF && {
+                element: FF,
                 step: "blockPassExit"
               }
             }
-            if ("hub" === kk) {
-              const kk = Dk(Lk, !0);
-              return kk && {
-                element: kk,
+            if ("hub" === FF) {
+              const FF = nF(qF, !0);
+              return FF && {
+                element: FF,
                 step: "hubSettings"
               }
             }
-            if ("settings" === kk) {
-              var mk;
-              const kk = Dk(Ik, !0);
-              if (kk) return {
-                element: kk,
+            if ("settings" === FF) {
+              var LF;
+              const FF = nF(fF, !0);
+              if (FF) return {
+                element: FF,
                 step: "viewProfile"
               };
-              const Gk = null !== (mk = Dk(Tk, !0)) && void 0 !== mk ? mk : Dk(vk, !0);
-              return Gk && {
-                element: Gk,
+              const yF = null !== (LF = nF(tF, !0)) && void 0 !== LF ? LF : nF(XF, !0);
+              return yF && {
+                element: yF,
                 step: "accountTab"
               }
             }
-            const Gk = Dk(Sk, !0);
-            if (Gk) return {
-              element: Gk,
+            const yF = nF(kF, !0);
+            if (yF) return {
+              element: yF,
               step: "row"
             };
-            const Qk = Dk(Pk);
-            return Qk && {
-              element: Qk,
+            const EF = nF(RF);
+            return EF && {
+              element: EF,
               step: "opener"
             }
-          }(gk);
-          wk((kk => null !== kk && null !== mk && kk.element === mk.element && kk.step === mk.step ? kk : mk)), kk++, null === mk && kk >= 6 && Yk(!0)
+          }(bF);
+          DF((FF => null !== FF && null !== LF && FF.element === LF.element && FF.step === LF.step ? FF : LF)), FF++, null === LF && FF >= 6 && KF(!0)
         };
-        mk();
-        const Gk = setInterval(mk, 500);
+        LF();
+        const yF = setInterval(LF, 500);
         return () => {
-          clearInterval(Gk)
+          clearInterval(yF)
         }
-      }), [Bk, gk, Xk]);
-      const Nk = Bk && null !== tk && (null !== ak || null === ak && Ek && null === gk),
-        Wk = null === ak || "row" === ak.step,
-        Vk = Wk ? () => {
-          (0, lk.n)(Gk, !0)
+      }), [BF, bF, GF]);
+      const oF = BF && null !== zF && (null !== IF || null === IF && WF && null === bF),
+        sF = null === IF || "row" === IF.step,
+        SF = sF ? () => {
+          (0, vF.l)(yF, !0)
         } : () => {
-          uk = !0, bk(!0)
+          PF = !0, hF(!0)
         },
-        zk = null !== ak && "blockPassExit" === ak.step;
-      if ((0, Hk.p)("popup", Ok, Vk, Nk && !zk), !Nk) return null;
-      let Ak;
-      Ak = null === ak ? `${mk(Rk[tk.kind])} ${mk("metaInventory:tutorialWhere")}` : "opener" === ak.step ? `${mk(Rk[tk.kind])} ${mk("metaInventory:tutorialOpener")}` : "blockPassExit" === ak.step ? `${mk(Rk.xpBoost)} ${mk("metaInventory:tutorialOpener")}` : "hubSettings" === ak.step ? mk("metaInventory:tutorialOpener") : "accountTab" === ak.step ? mk("metaInventory:tutorialAccount") : "viewProfile" === ak.step ? mk("metaInventory:tutorialViewProfile") : mk("metaInventory:tutorialRow");
-      const yk = (0, Ck.jsxs)(Ck.Fragment, {
-        children: [(0, Ck.jsxs)("div", {
+        lF = null !== IF && "blockPassExit" === IF.step;
+      if ((0, pF.s)("popup", cF, SF, oF && !lF), !oF) return null;
+      let OF;
+      OF = null === IF ? `${LF(aF[zF.kind])} ${LF("metaInventory:tutorialWhere")}` : "opener" === IF.step ? `${LF(aF[zF.kind])} ${LF("metaInventory:tutorialOpener")}` : "blockPassExit" === IF.step ? `${LF(aF.xpBoost)} ${LF("metaInventory:tutorialOpener")}` : "hubSettings" === IF.step ? LF("metaInventory:tutorialOpener") : "accountTab" === IF.step ? LF("metaInventory:tutorialAccount") : "viewProfile" === IF.step ? LF("metaInventory:tutorialViewProfile") : LF("metaInventory:tutorialRow");
+      const jF = (0, wF.jsxs)(wF.Fragment, {
+        children: [(0, wF.jsxs)("div", {
           className: "TutorialStepText MetaInventoryTutorialText",
-          children: [null !== ak && (0, Ck.jsx)(nk.e, {}), (0, Ck.jsx)("span", {
-            children: Ak
+          children: [null !== IF && (0, wF.jsx)(CF.e, {}), (0, wF.jsx)("span", {
+            children: OF
           })]
-        }), (0, Ck.jsx)("div", {
+        }), (0, wF.jsx)("div", {
           className: "TutorialStepButtons",
-          children: (0, Ck.jsx)(dk.f, {
+          children: (0, wF.jsx)(HF.e, {
             className: "TutorialStepButton",
             padDefaultFocus: !0,
-            onClick: Vk,
-            children: mk(Wk ? "tutorial:done" : "metaInventory:later")
+            onClick: SF,
+            children: LF(sF ? "tutorial:done" : "metaInventory:later")
           })
         })]
       });
-      return null === ak ? (0, hk.createPortal)((0, Ck.jsx)("div", {
+      return null === IF ? (0, VF.createPortal)((0, wF.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, Ck.jsxs)("div", {
-          ref: Ok,
+        children: (0, wF.jsxs)("div", {
+          ref: cF,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: [(0, Ck.jsx)(nk.e, {
+          children: [(0, wF.jsx)(CF.e, {
             className: "MetaInventoryTutorialIcon"
-          }), yk]
+          }), jF]
         })
-      }), (0, Zk.o)()) : (0, Ck.jsx)(jk.c, {
-        target: ak.element,
-        placement: "row" === ak.step ? "top" : "accountTab" === ak.step ? "bottom-start" : "bottom",
-        boxRef: Ok,
-        spotlight: !zk,
-        children: yk
+      }), (0, NF.l)()) : (0, wF.jsx)(rF.g, {
+        target: IF.element,
+        placement: "row" === IF.step ? "top" : "accountTab" === IF.step ? "bottom-start" : "bottom",
+        boxRef: cF,
+        spotlight: !lF,
+        children: jF
       })
     }
   },
-  38892: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Lk,
-      c: () => Rk,
-      e: () => Pk,
-      i: () => ek
+  39043: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => qF,
+      g: () => aF,
+      i: () => RF,
+      k: () => JF
     });
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(68),
-      xk = Gk(87),
-      Hk = Gk(1778),
-      Jk = Gk(1913),
-      dk = Gk(1770),
-      Zk = Gk(1513),
-      jk = Gk(1424),
-      Mk = Gk(38899),
-      nk = Gk(1322);
+    var EF = yF(1302),
+      VF = yF.n(EF),
+      UF = yF(70),
+      ZF = yF(87),
+      pF = yF(1808),
+      uF = yF(1936),
+      HF = yF(1803),
+      NF = yF(1563),
+      rF = yF(1469),
+      AF = yF(39047),
+      CF = yF(1343);
 
-    function ek(kk) {
-      const [mk, Gk] = (0, ck.useState)((() => (0, Mk.o)(kk)));
-      return (0, ck.useEffect)((() => (Gk((0, Mk.o)(kk)), (0, Mk.K)((() => {
-        Gk((0, Mk.o)(kk))
-      })))), [kk]), mk
+    function JF(FF) {
+      const [LF, yF] = (0, UF.useState)((() => (0, AF.m)(FF)));
+      return (0, UF.useEffect)((() => (yF((0, AF.m)(FF)), (0, AF.I)((() => {
+        yF((0, AF.m)(FF))
+      })))), [FF]), LF
     }
 
-    function Xk(kk, mk) {
-      "function" === typeof kk ? kk(mk) : kk && (kk.current = mk)
+    function GF(FF, LF) {
+      "function" === typeof FF ? FF(LF) : FF && (FF.current = LF)
     }
 
-    function Uk(kk) {
+    function eF(FF) {
       let {
-        tutorial: mk,
-        step: Gk,
-        enabled: Qk = !0
-      } = kk;
-      const hk = ek(mk);
-      return Qk && hk === Gk
+        tutorial: LF,
+        step: yF,
+        enabled: EF = !0
+      } = FF;
+      const VF = JF(LF);
+      return EF && VF === yF
     }
 
-    function gk(kk, mk) {
-      const Gk = (0, Mk.p)(kk),
-        Qk = Gk.indexOf(mk);
-      return !Gk.slice(Qk + 1).some((mk => (0, Mk.w)(kk, mk)))
+    function bF(FF, LF) {
+      const yF = (0, AF.o)(FF),
+        EF = yF.indexOf(LF);
+      return !yF.slice(EF + 1).some((LF => (0, AF.v)(FF, LF)))
     }
 
-    function lk(kk, mk, Gk, Qk) {
+    function vF(FF, LF, yF, EF) {
       let {
-        tutorial: hk,
-        step: ck,
-        waitForClick: xk = !1,
-        onPrevious: Hk
-      } = kk;
-      const Jk = mk && (0, Mk.u)(hk, ck),
-        dk = mk && !gk(hk, ck),
-        jk = xk ? Qk : Gk;
-      let nk = null;
-      Jk ? nk = () => {
-        null === Hk || void 0 === Hk || Hk(), (0, Mk.s)(hk, ck)
-      } : dk && (nk = () => {
-        (0, Mk.m)(hk)
-      }), (0, Zk.w)("popup", null !== jk && void 0 !== jk ? jk : Gk, nk, mk && null !== jk, null, Jk ? void 0 : "controller:menusSkipTutorial")
+        tutorial: VF,
+        step: UF,
+        waitForClick: ZF = !1,
+        onPrevious: pF
+      } = FF;
+      const uF = LF && (0, AF.s)(VF, UF),
+        HF = LF && !bF(VF, UF),
+        rF = ZF ? EF : yF;
+      let CF = null;
+      uF ? CF = () => {
+        null === pF || void 0 === pF || pF(), (0, AF.q)(VF, UF)
+      } : HF && (CF = () => {
+        (0, AF.k)(VF)
+      }), (0, NF.p)("popup", null !== rF && void 0 !== rF ? rF : yF, CF, LF && null !== rF, null, uF ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function pk(kk) {
+    function QF(FF) {
       let {
-        tutorial: mk,
-        step: Gk,
-        text: Qk,
-        waitForClick: hk = !1,
-        onPrevious: ck
-      } = kk;
+        tutorial: LF,
+        step: yF,
+        text: EF,
+        waitForClick: VF = !1,
+        onPrevious: UF
+      } = FF;
       const {
-        t: xk
-      } = (0, jk.F)(), Hk = gk(mk, Gk);
-      return (0, nk.jsxs)(nk.Fragment, {
-        children: [(0, nk.jsx)("div", {
+        t: ZF
+      } = (0, rF.H)(), pF = bF(LF, yF);
+      return (0, CF.jsxs)(CF.Fragment, {
+        children: [(0, CF.jsx)("div", {
           className: "TutorialStepText",
-          children: Qk
-        }), (0, nk.jsxs)("div", {
+          children: EF
+        }), (0, CF.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, Mk.u)(mk, Gk) && (0, nk.jsx)(Jk.f, {
+          children: [(0, AF.s)(LF, yF) && (0, CF.jsx)(uF.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === ck || void 0 === ck || ck(), (0, Mk.s)(mk, Gk)
+              null === UF || void 0 === UF || UF(), (0, AF.q)(LF, yF)
             },
-            children: xk("tutorial:back")
-          }), !hk && (0, nk.jsx)(Jk.d, {
+            children: ZF("tutorial:back")
+          }), !VF && (0, CF.jsx)(uF.d, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, Mk.e)(Gk)
+              (0, AF.d)(yF)
             },
             padDefaultFocus: !0,
-            children: xk(Hk ? "tutorial:done" : "tutorial:next")
-          }), !Hk && (0, nk.jsx)(Jk.f, {
+            children: ZF(pF ? "tutorial:done" : "tutorial:next")
+          }), !pF && (0, CF.jsx)(uF.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, Mk.m)(mk)
+              (0, AF.k)(LF)
             },
-            children: xk("tutorial:skip")
+            children: ZF("tutorial:skip")
           })]
         })]
       })
     }
-    const qk = 6;
+    const MF = 6;
 
-    function Ck(kk) {
+    function wF(FF) {
       let {
-        rect: mk,
-        margin: Gk
-      } = kk;
-      const Qk = Math.max(0, mk.top - Gk),
-        hk = mk.bottom + Gk,
-        ck = Math.max(0, mk.left - Gk),
-        xk = mk.right + Gk;
-      return (0, nk.jsxs)(nk.Fragment, {
-        children: [(0, nk.jsx)("div", {
+        rect: LF,
+        margin: yF
+      } = FF;
+      const EF = Math.max(0, LF.top - yF),
+        VF = LF.bottom + yF,
+        UF = Math.max(0, LF.left - yF),
+        ZF = LF.right + yF;
+      return (0, CF.jsxs)(CF.Fragment, {
+        children: [(0, CF.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: Qk
+            height: EF
           }
-        }), (0, nk.jsx)("div", {
+        }), (0, CF.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: hk,
+            top: VF,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, nk.jsx)("div", {
+        }), (0, CF.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Qk,
+            top: EF,
             left: 0,
-            width: ck,
-            height: hk - Qk
+            width: UF,
+            height: VF - EF
           }
-        }), (0, nk.jsx)("div", {
+        }), (0, CF.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Qk,
-            left: xk,
+            top: EF,
+            left: ZF,
             right: 0,
-            height: hk - Qk
+            height: VF - EF
           }
         })]
       })
     }
 
-    function Rk(kk) {
+    function aF(FF) {
       let {
-        target: mk,
-        placement: Gk,
-        boxRef: Qk,
-        className: Jk,
-        spotlight: Zk = !0,
-        spotlightMargin: jk = qk,
-        children: Mk
-      } = kk;
+        target: LF,
+        placement: yF,
+        boxRef: EF,
+        className: uF,
+        spotlight: NF = !0,
+        spotlightMargin: rF = MF,
+        children: AF
+      } = FF;
       const {
-        getArrowProps: ek,
-        getTooltipProps: Xk,
-        setTooltipRef: Uk,
-        setTriggerRef: gk,
-        update: lk
-      } = (0, Hk.e)({
-        placement: Gk,
+        getArrowProps: JF,
+        getTooltipProps: GF,
+        setTooltipRef: eF,
+        setTriggerRef: bF,
+        update: vF
+      } = (0, pF.e)({
+        placement: yF,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, jk]
+        offset: [0, rF]
       });
-      (0, ck.useLayoutEffect)((() => {
-        gk(mk)
-      }), [mk, gk]);
-      const pk = function(kk, mk) {
-        const [Gk, Qk] = (0, ck.useState)(null);
-        return (0, ck.useEffect)((() => {
-          if (!mk || !kk) return void Qk(null);
-          let Gk = 0,
-            hk = null;
-          const ck = () => {
-            const mk = kk.getBoundingClientRect();
-            hk && mk.left === hk.left && mk.top === hk.top && mk.width === hk.width && mk.height === hk.height || (hk = mk, Qk(mk)), Gk = requestAnimationFrame(ck)
+      (0, UF.useLayoutEffect)((() => {
+        bF(LF)
+      }), [LF, bF]);
+      const QF = function(FF, LF) {
+        const [yF, EF] = (0, UF.useState)(null);
+        return (0, UF.useEffect)((() => {
+          if (!LF || !FF) return void EF(null);
+          let yF = 0,
+            VF = null;
+          const UF = () => {
+            const LF = FF.getBoundingClientRect();
+            VF && LF.left === VF.left && LF.top === VF.top && LF.width === VF.width && LF.height === VF.height || (VF = LF, EF(LF)), yF = requestAnimationFrame(UF)
           };
-          return ck(), () => {
-            cancelAnimationFrame(Gk)
+          return UF(), () => {
+            cancelAnimationFrame(yF)
           }
-        }), [kk, mk]), Gk
-      }(mk, Zk);
-      (0, ck.useEffect)((() => {
-        null === lk || void 0 === lk || lk()
-      }), [pk, lk]), (0, ck.useEffect)((() => {
-        if (Zk || !mk || !lk) return;
-        const kk = new ResizeObserver((() => {
-          lk()
+        }), [FF, LF]), yF
+      }(LF, NF);
+      (0, UF.useEffect)((() => {
+        null === vF || void 0 === vF || vF()
+      }), [QF, vF]), (0, UF.useEffect)((() => {
+        if (NF || !LF || !vF) return;
+        const FF = new ResizeObserver((() => {
+          vF()
         }));
-        return kk.observe(mk), mk.parentElement && kk.observe(mk.parentElement), () => {
-          kk.disconnect()
+        return FF.observe(LF), LF.parentElement && FF.observe(LF.parentElement), () => {
+          FF.disconnect()
         }
-      }), [mk, Zk, lk]), (0, ck.useEffect)((() => {
-        Zk && (null === mk || void 0 === mk || mk.scrollIntoView({
+      }), [LF, NF, vF]), (0, UF.useEffect)((() => {
+        NF && (null === LF || void 0 === LF || LF.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [mk, Zk]);
-      const Rk = (0, ck.useCallback)((kk => {
-        Uk(kk), Qk && (Qk.current = kk)
-      }), [Uk, Qk]);
-      return (0, xk.createPortal)((0, nk.jsxs)(nk.Fragment, {
-        children: [pk && (0, nk.jsx)(Ck, {
-          rect: pk,
-          margin: jk
-        }), (0, nk.jsxs)("div", {
-          ref: Rk,
-          ...Xk({
-            className: hk()("tooltip-container SmallTextLight TutorialStep", Jk)
+      }), [LF, NF]);
+      const aF = (0, UF.useCallback)((FF => {
+        eF(FF), EF && (EF.current = FF)
+      }), [eF, EF]);
+      return (0, ZF.createPortal)((0, CF.jsxs)(CF.Fragment, {
+        children: [QF && (0, CF.jsx)(wF, {
+          rect: QF,
+          margin: rF
+        }), (0, CF.jsxs)("div", {
+          ref: aF,
+          ...GF({
+            className: VF()("tooltip-container SmallTextLight TutorialStep", uF)
           }),
-          children: [Mk, (0, nk.jsx)("div", {
-            ...ek({
+          children: [AF, (0, CF.jsx)("div", {
+            ...JF({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, dk.o)())
+      }), (0, HF.l)())
     }
-    const Pk = (0, ck.forwardRef)((function(kk, mk) {
+    const RF = (0, UF.forwardRef)((function(FF, LF) {
       let {
-        placement: Gk = "right",
-        children: Qk,
-        ...hk
-      } = kk;
-      const xk = Uk(hk),
-        Hk = (0, ck.useRef)(null),
-        Jk = (0, ck.useRef)(null);
-      lk(hk, xk, Hk, Jk);
-      const [dk, Zk] = (0, ck.useState)(null), jk = Qk.ref, Mk = (0, ck.useCallback)((kk => {
-        Jk.current = kk, Zk(kk), Xk(mk, kk), Xk(jk, kk)
-      }), [mk, jk]);
-      return (0, nk.jsxs)(nk.Fragment, {
-        children: [(0, ck.cloneElement)(Qk, {
-          ref: Mk
-        }), xk && (0, nk.jsx)(Rk, {
-          target: dk,
-          placement: Gk,
-          boxRef: Hk,
-          children: (0, nk.jsx)(pk, {
-            ...hk
+        placement: yF = "right",
+        children: EF,
+        ...VF
+      } = FF;
+      const ZF = eF(VF),
+        pF = (0, UF.useRef)(null),
+        uF = (0, UF.useRef)(null);
+      vF(VF, ZF, pF, uF);
+      const [HF, NF] = (0, UF.useState)(null), rF = EF.ref, AF = (0, UF.useCallback)((FF => {
+        uF.current = FF, NF(FF), GF(LF, FF), GF(rF, FF)
+      }), [LF, rF]);
+      return (0, CF.jsxs)(CF.Fragment, {
+        children: [(0, UF.cloneElement)(EF, {
+          ref: AF
+        }), ZF && (0, CF.jsx)(aF, {
+          target: HF,
+          placement: yF,
+          boxRef: pF,
+          children: (0, CF.jsx)(QF, {
+            ...VF
           })
         })]
       })
     }));
 
-    function Lk(kk) {
-      const mk = Uk(kk),
-        Gk = (0, ck.useRef)(null);
-      return lk(kk, mk, Gk, null), mk ? (0, xk.createPortal)((0, nk.jsx)("div", {
+    function qF(FF) {
+      const LF = eF(FF),
+        yF = (0, UF.useRef)(null);
+      return vF(FF, LF, yF, null), LF ? (0, ZF.createPortal)((0, CF.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, nk.jsx)("div", {
-          ref: Gk,
+        children: (0, CF.jsx)("div", {
+          ref: yF,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, nk.jsx)(pk, {
-            ...kk
+          children: (0, CF.jsx)(QF, {
+            ...FF
           })
         })
-      }), (0, dk.o)()) : null
+      }), (0, HF.l)()) : null
     }
   },
-  12776: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => nk,
-      d: () => Mk,
-      e: () => hk.n,
-      i: () => hk.p,
-      l: () => hk.t,
-      p: () => hk.w
+  12757: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => CF,
+      f: () => AF,
+      j: () => VF.l,
+      l: () => VF.m,
+      p: () => VF.n,
+      s: () => VF.p
     });
-    var Qk = Gk(3167),
-      hk = Gk(1513);
-    const ck = kk => {
-        const mk = [];
-        let Gk = kk;
-        for (; Gk && Gk !== document.body;) {
-          const kk = getComputedStyle(Gk).zIndex;
-          "auto" !== kk && mk.push(Number(kk) || 0), Gk = Gk.parentElement
+    var EF = yF(3175),
+      VF = yF(1563);
+    const UF = FF => {
+        const LF = [];
+        let yF = FF;
+        for (; yF && yF !== document.body;) {
+          const FF = getComputedStyle(yF).zIndex;
+          "auto" !== FF && LF.push(Number(FF) || 0), yF = yF.parentElement
         }
-        return mk.reverse()
+        return LF.reverse()
       },
-      xk = (kk, mk) => {
-        const Gk = ((kk, mk) => {
-          const Gk = Math.max(kk.length, mk.length);
-          for (let ck = 0; ck < Gk; ck++) {
-            var Qk, hk;
-            const Gk = (null !== (Qk = kk[ck]) && void 0 !== Qk ? Qk : 0) - (null !== (hk = mk[ck]) && void 0 !== hk ? hk : 0);
-            if (0 !== Gk) return Gk
+      ZF = (FF, LF) => {
+        const yF = ((FF, LF) => {
+          const yF = Math.max(FF.length, LF.length);
+          for (let UF = 0; UF < yF; UF++) {
+            var EF, VF;
+            const yF = (null !== (EF = FF[UF]) && void 0 !== EF ? EF : 0) - (null !== (VF = LF[UF]) && void 0 !== VF ? VF : 0);
+            if (0 !== yF) return yF
           }
           return 0
-        })(ck(kk), ck(mk));
-        if (0 !== Gk) return Gk > 0;
-        if (kk.contains(mk)) return !1;
-        if (mk.contains(kk)) return !0;
-        const Qk = kk.compareDocumentPosition(mk);
-        return !!(Qk & Node.DOCUMENT_POSITION_PRECEDING) || !(Qk & Node.DOCUMENT_POSITION_FOLLOWING) && null
+        })(UF(FF), UF(LF));
+        if (0 !== yF) return yF > 0;
+        if (FF.contains(LF)) return !1;
+        if (LF.contains(FF)) return !0;
+        const EF = FF.compareDocumentPosition(LF);
+        return !!(EF & Node.DOCUMENT_POSITION_PRECEDING) || !(EF & Node.DOCUMENT_POSITION_FOLLOWING) && null
       },
-      Hk = (kk, mk) => {
-        var Gk;
-        return null !== (Gk = xk(kk.root, mk.root)) && void 0 !== Gk ? Gk : kk.order > mk.order
+      pF = (FF, LF) => {
+        var yF;
+        return null !== (yF = ZF(FF.root, LF.root)) && void 0 !== yF ? yF : FF.order > LF.order
       },
-      Jk = (kk, mk) => mk.some((mk => !mk.contains(kk) && !kk.contains(mk) && !0 === xk(mk, kk)));
-    let dk = null,
-      Zk = null,
-      jk = -1;
-    const Mk = () => {
-        var kk;
-        const mk = null === (kk = document.timeline) || void 0 === kk ? void 0 : kk.currentTime,
-          Gk = "number" === typeof mk ? mk : null;
-        if (null !== Gk && Gk === Zk && jk === (0, hk.e)()) return dk;
-        let ck = null;
-        const xk = [],
-          Mk = [...document.querySelectorAll("[data-pad-covers]")].filter(Qk.o);
-        for (const dk of (0, hk.i)()) {
-          const kk = dk.getRoot(),
-            mk = !!kk && (0, Qk.o)(kk) && !Jk(kk, Mk);
-          if (dk.shown && !mk && xk.push(dk), dk.shown = mk, !kk || !mk) continue;
-          const Gk = {
-            layer: dk,
-            root: kk,
-            order: dk.order
+      uF = (FF, LF) => LF.some((LF => !LF.contains(FF) && !FF.contains(LF) && !0 === ZF(LF, FF)));
+    let HF = null,
+      NF = null,
+      rF = -1;
+    const AF = () => {
+        var FF;
+        const LF = null === (FF = document.timeline) || void 0 === FF ? void 0 : FF.currentTime,
+          yF = "number" === typeof LF ? LF : null;
+        if (null !== yF && yF === NF && rF === (0, VF.d)()) return HF;
+        let UF = null;
+        const ZF = [],
+          AF = [...document.querySelectorAll("[data-pad-covers]")].filter(EF.m);
+        for (const HF of (0, VF.f)()) {
+          const FF = HF.getRoot(),
+            LF = !!FF && (0, EF.m)(FF) && !uF(FF, AF);
+          if (HF.shown && !LF && ZF.push(HF), HF.shown = LF, !FF || !LF) continue;
+          const yF = {
+            layer: HF,
+            root: FF,
+            order: HF.order
           };
-          ck && !Hk(Gk, ck) || (ck = Gk)
+          UF && !pF(yF, UF) || (UF = yF)
         }
-        dk = ck, Zk = Gk, jk = (0, hk.e)();
-        for (const Qk of xk)(0, hk.l)(Qk);
-        return dk
+        HF = UF, NF = yF, rF = (0, VF.d)();
+        for (const EF of ZF)(0, VF.j)(EF);
+        return HF
       },
-      nk = () => {
-        const kk = Mk();
-        return !(null === kk || void 0 === kk || !kk.layer.close) && (kk.layer.close(), Zk = null, !0)
+      CF = () => {
+        const FF = AF();
+        return !(null === FF || void 0 === FF || !FF.layer.close) && (FF.layer.close(), NF = null, !0)
       }
   },
-  38899: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      B: () => Yk,
-      E: () => Ok,
-      G: () => wk,
-      K: () => Kk,
-      c: () => Jk,
-      e: () => vk,
-      i: () => Hk,
-      m: () => ak,
-      o: () => Ik,
-      p: () => Rk,
-      s: () => Dk,
-      u: () => uk,
-      w: () => ik,
-      z: () => Ek
+  39047: (FF, LF, yF) => {
+    yF.d(LF, {
+      A: () => cF,
+      E: () => DF,
+      I: () => mF,
+      c: () => uF,
+      d: () => XF,
+      h: () => pF,
+      k: () => IF,
+      m: () => fF,
+      o: () => aF,
+      q: () => nF,
+      s: () => PF,
+      v: () => gF,
+      w: () => WF,
+      z: () => KF
     });
-    var Qk = Gk(39);
-    const hk = {
+    var EF = yF(36);
+    const VF = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      ck = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      xk = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      Hk = ck.filter((kk => "docsButton" !== kk)),
-      Jk = xk.filter((kk => "aiHelperButton" !== kk)),
-      dk = "codeEditorTutorials",
-      Zk = {
+      UF = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      ZF = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      pF = UF.filter((FF => "docsButton" !== FF)),
+      uF = ZF.filter((FF => "aiHelperButton" !== FF)),
+      HF = "codeEditorTutorials",
+      NF = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      jk = {
+      rF = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let Mk = null,
-      nk = null;
-    const ek = new Set,
-      Xk = new Set;
-    let Uk = null;
-    const gk = new Set,
-      lk = new Set;
+    let AF = null,
+      CF = null;
+    const JF = new Set,
+      GF = new Set;
+    let eF = null;
+    const bF = new Set,
+      vF = new Set;
 
-    function pk() {
-      lk.forEach((kk => {
-        kk()
+    function QF() {
+      vF.forEach((FF => {
+        FF()
       }))
     }
 
-    function qk() {
-      if (!Mk) {
-        const kk = Qk.j.getItem(dk);
-        Mk = {
+    function MF() {
+      if (!AF) {
+        const FF = EF.g.getItem(HF);
+        AF = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof kk && null !== kk ? kk : {}
+          ..."object" === typeof FF && null !== FF ? FF : {}
         }
       }
-      return Mk
+      return AF
     }
 
-    function Ck(kk) {
-      const mk = qk();
-      mk[kk] || (Mk = {
-        ...mk,
-        [kk]: !0
-      }, Qk.j.setItem(dk, Mk))
+    function wF(FF) {
+      const LF = MF();
+      LF[FF] || (AF = {
+        ...LF,
+        [FF]: !0
+      }, EF.g.setItem(HF, AF))
     }
 
-    function Rk(kk) {
-      return "docsOverview" === kk ? ck : "aiHelperOverview" === kk ? xk : nk ? hk[nk] : []
+    function aF(FF) {
+      return "docsOverview" === FF ? UF : "aiHelperOverview" === FF ? ZF : CF ? VF[CF] : []
     }
 
-    function Pk(kk) {
-      return ("worldCodeButton" !== kk || !qk().worldCodeIntroShown) && !gk.has(kk)
+    function RF(FF) {
+      return ("worldCodeButton" !== FF || !MF().worldCodeIntroShown) && !bF.has(FF)
     }
 
-    function Lk(kk) {
-      var mk;
-      return (null === (mk = Uk) || void 0 === mk ? void 0 : mk.name) === kk ? Uk.stepsDone : ek
+    function qF(FF) {
+      var LF;
+      return (null === (LF = eF) || void 0 === LF ? void 0 : LF.name) === FF ? eF.stepsDone : JF
     }
 
-    function ik(kk, mk) {
-      if (! function(kk) {
-          return Uk ? Uk.name === kk : "welcome" === kk
-        }(kk) || !Pk(mk) || Lk(kk).has(mk)) return !1;
-      if (Uk) return !0;
-      const Gk = Zk[mk];
-      return Gk ? !qk()[Gk] || Xk.has(mk) : !qk()[jk[kk]]
+    function gF(FF, LF) {
+      if (! function(FF) {
+          return eF ? eF.name === FF : "welcome" === FF
+        }(FF) || !RF(LF) || qF(FF).has(LF)) return !1;
+      if (eF) return !0;
+      const yF = NF[LF];
+      return yF ? !MF()[yF] || GF.has(LF) : !MF()[rF[FF]]
     }
 
-    function Ik(kk) {
-      var mk;
-      return null !== (mk = Rk(kk).find((mk => ik(kk, mk)))) && void 0 !== mk ? mk : null
+    function fF(FF) {
+      var LF;
+      return null !== (LF = aF(FF).find((LF => gF(FF, LF)))) && void 0 !== LF ? LF : null
     }
 
-    function Tk(kk) {
-      var mk;
-      Ck(jk[kk]), (null === (mk = Uk) || void 0 === mk ? void 0 : mk.name) === kk && (Uk = null)
+    function tF(FF) {
+      var LF;
+      wF(rF[FF]), (null === (LF = eF) || void 0 === LF ? void 0 : LF.name) === FF && (eF = null)
     }
 
-    function vk(kk) {
-      const mk = (Uk ? [Uk.name] : ["welcome", "docsOverview"]).find((mk => Ik(mk) === kk));
-      if (!mk) return;
-      Lk(mk).add(kk);
-      const Gk = Zk[kk];
-      Gk && (Ck(Gk), Uk || Xk.add(kk)), null === Ik(mk) && Tk(mk), pk()
+    function XF(FF) {
+      const LF = (eF ? [eF.name] : ["welcome", "docsOverview"]).find((LF => fF(LF) === FF));
+      if (!LF) return;
+      qF(LF).add(FF);
+      const yF = NF[FF];
+      yF && (wF(yF), eF || GF.add(FF)), null === fF(LF) && tF(LF), QF()
     }
 
-    function Sk(kk, mk) {
-      const Gk = Rk(kk),
-        Qk = Lk(kk);
-      for (let hk = Gk.indexOf(mk) - 1; hk >= 0; hk--)
-        if (Qk.has(Gk[hk]) && Pk(Gk[hk])) return Gk[hk];
+    function kF(FF, LF) {
+      const yF = aF(FF),
+        EF = qF(FF);
+      for (let VF = yF.indexOf(LF) - 1; VF >= 0; VF--)
+        if (EF.has(yF[VF]) && RF(yF[VF])) return yF[VF];
       return null
     }
 
-    function uk(kk, mk) {
-      return null !== Sk(kk, mk)
+    function PF(FF, LF) {
+      return null !== kF(FF, LF)
     }
 
-    function Dk(kk, mk) {
-      const Gk = Sk(kk, mk);
-      Gk && (Lk(kk).delete(Gk), pk())
+    function nF(FF, LF) {
+      const yF = kF(FF, LF);
+      yF && (qF(FF).delete(yF), QF())
     }
 
-    function ak(kk) {
-      Tk(kk), "welcome" === kk && Rk("welcome").forEach((kk => {
-        const mk = Zk[kk];
-        mk && Ck(mk)
-      })), pk()
+    function IF(FF) {
+      tF(FF), "welcome" === FF && aF("welcome").forEach((FF => {
+        const LF = NF[FF];
+        LF && wF(LF)
+      })), QF()
     }
 
-    function wk(kk) {
-      Uk = {
-        name: kk,
+    function DF(FF) {
+      eF = {
+        name: FF,
         stepsDone: new Set
-      }, pk()
+      }, QF()
     }
 
-    function Ek() {
-      (Uk || 0 !== ek.size || 0 !== Xk.size) && (Uk = null, ek.clear(), Xk.clear(), pk())
+    function WF() {
+      (eF || 0 !== JF.size || 0 !== GF.size) && (eF = null, JF.clear(), GF.clear(), QF())
     }
 
-    function Yk(kk, mk) {
-      const Gk = mk ? kk : nk === kk ? null : nk;
-      Gk !== nk && (nk = Gk, pk())
+    function KF(FF, LF) {
+      const yF = LF ? FF : CF === FF ? null : CF;
+      yF !== CF && (CF = yF, QF())
     }
 
-    function Ok(kk, mk) {
-      gk.has(kk) === mk && (mk ? gk.delete(kk) : gk.add(kk), pk())
+    function cF(FF, LF) {
+      bF.has(FF) === LF && (LF ? bF.delete(FF) : bF.add(FF), QF())
     }
 
-    function Kk(kk) {
-      return lk.add(kk), () => {
-        lk.delete(kk)
+    function mF(FF) {
+      return vF.add(FF), () => {
+        vF.delete(FF)
       }
     }
   },
-  9968: () => {}
+  9915: () => {}
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

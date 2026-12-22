@@ -1,291 +1,291 @@
 export const id = 280;
 export const ids = [280];
 export const modules = {
-  38882: function(kk) {
-    var mk;
-    "undefined" !== typeof self && self, mk = function() {
-      return function(kk) {
-        var mk = {};
+  39033: function(FF) {
+    var LF;
+    "undefined" !== typeof self && self, LF = function() {
+      return function(FF) {
+        var LF = {};
 
-        function Gk(Qk) {
-          if (mk[Qk]) return mk[Qk].exports;
-          var hk = mk[Qk] = {
-            i: Qk,
+        function yF(EF) {
+          if (LF[EF]) return LF[EF].exports;
+          var VF = LF[EF] = {
+            i: EF,
             l: !1,
             exports: {}
           };
-          return kk[Qk].call(hk.exports, hk, hk.exports, Gk), hk.l = !0, hk.exports
+          return FF[EF].call(VF.exports, VF, VF.exports, yF), VF.l = !0, VF.exports
         }
-        return Gk.m = kk, Gk.c = mk, Gk.d = function(kk, mk, Qk) {
-          Gk.o(kk, mk) || Object.defineProperty(kk, mk, {
+        return yF.m = FF, yF.c = LF, yF.d = function(FF, LF, EF) {
+          yF.o(FF, LF) || Object.defineProperty(FF, LF, {
             configurable: !1,
             enumerable: !0,
-            get: Qk
+            get: EF
           })
-        }, Gk.n = function(kk) {
-          var mk = kk && kk.__esModule ? function() {
-            return kk.default
+        }, yF.n = function(FF) {
+          var LF = FF && FF.__esModule ? function() {
+            return FF.default
           } : function() {
-            return kk
+            return FF
           };
-          return Gk.d(mk, "a", mk), mk
-        }, Gk.o = function(kk, mk) {
-          return Object.prototype.hasOwnProperty.call(kk, mk)
-        }, Gk.p = "", Gk(Gk.s = 3)
-      }([function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+          return yF.d(LF, "a", LF), LF
+        }, yF.o = function(FF, LF) {
+          return Object.prototype.hasOwnProperty.call(FF, LF)
+        }, yF.p = "", yF(yF.s = 3)
+      }([function(FF, LF, yF) {
+        Object.defineProperty(LF, "__esModule", {
           value: !0
         });
-        var Qk = function() {
-          function kk(kk, mk) {
-            this.width = mk, this.height = kk.length / mk, this.data = kk
+        var EF = function() {
+          function FF(FF, LF) {
+            this.width = LF, this.height = FF.length / LF, this.data = FF
           }
-          return kk.createEmpty = function(mk, Gk) {
-            return new kk(new Uint8ClampedArray(mk * Gk), mk)
-          }, kk.prototype.get = function(kk, mk) {
-            return !(kk < 0 || kk >= this.width || mk < 0 || mk >= this.height) && !!this.data[mk * this.width + kk]
-          }, kk.prototype.set = function(kk, mk, Gk) {
-            this.data[mk * this.width + kk] = Gk ? 1 : 0
-          }, kk.prototype.setRegion = function(kk, mk, Gk, Qk, hk) {
-            for (var ck = mk; ck < mk + Qk; ck++)
-              for (var xk = kk; xk < kk + Gk; xk++) this.set(xk, ck, !!hk)
-          }, kk
+          return FF.createEmpty = function(LF, yF) {
+            return new FF(new Uint8ClampedArray(LF * yF), LF)
+          }, FF.prototype.get = function(FF, LF) {
+            return !(FF < 0 || FF >= this.width || LF < 0 || LF >= this.height) && !!this.data[LF * this.width + FF]
+          }, FF.prototype.set = function(FF, LF, yF) {
+            this.data[LF * this.width + FF] = yF ? 1 : 0
+          }, FF.prototype.setRegion = function(FF, LF, yF, EF, VF) {
+            for (var UF = LF; UF < LF + EF; UF++)
+              for (var ZF = FF; ZF < FF + yF; ZF++) this.set(ZF, UF, !!VF)
+          }, FF
         }();
-        mk.BitMatrix = Qk
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+        LF.BitMatrix = EF
+      }, function(FF, LF, yF) {
+        Object.defineProperty(LF, "__esModule", {
           value: !0
         });
-        var Qk = Gk(2);
-        mk.addOrSubtractGF = function(kk, mk) {
-          return kk ^ mk
+        var EF = yF(2);
+        LF.addOrSubtractGF = function(FF, LF) {
+          return FF ^ LF
         };
-        var hk = function() {
-          function kk(kk, mk, Gk) {
-            this.primitive = kk, this.size = mk, this.generatorBase = Gk, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
-            for (var hk = 1, ck = 0; ck < this.size; ck++) this.expTable[ck] = hk, (hk *= 2) >= this.size && (hk = (hk ^ this.primitive) & this.size - 1);
-            for (ck = 0; ck < this.size - 1; ck++) this.logTable[this.expTable[ck]] = ck;
-            this.zero = new Qk.default(this, Uint8ClampedArray.from([0])), this.one = new Qk.default(this, Uint8ClampedArray.from([1]))
+        var VF = function() {
+          function FF(FF, LF, yF) {
+            this.primitive = FF, this.size = LF, this.generatorBase = yF, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
+            for (var VF = 1, UF = 0; UF < this.size; UF++) this.expTable[UF] = VF, (VF *= 2) >= this.size && (VF = (VF ^ this.primitive) & this.size - 1);
+            for (UF = 0; UF < this.size - 1; UF++) this.logTable[this.expTable[UF]] = UF;
+            this.zero = new EF.default(this, Uint8ClampedArray.from([0])), this.one = new EF.default(this, Uint8ClampedArray.from([1]))
           }
-          return kk.prototype.multiply = function(kk, mk) {
-            return 0 === kk || 0 === mk ? 0 : this.expTable[(this.logTable[kk] + this.logTable[mk]) % (this.size - 1)]
-          }, kk.prototype.inverse = function(kk) {
-            if (0 === kk) throw new Error("Can't invert 0");
-            return this.expTable[this.size - this.logTable[kk] - 1]
-          }, kk.prototype.buildMonomial = function(kk, mk) {
-            if (kk < 0) throw new Error("Invalid monomial degree less than 0");
-            if (0 === mk) return this.zero;
-            var Gk = new Uint8ClampedArray(kk + 1);
-            return Gk[0] = mk, new Qk.default(this, Gk)
-          }, kk.prototype.log = function(kk) {
-            if (0 === kk) throw new Error("Can't take log(0)");
-            return this.logTable[kk]
-          }, kk.prototype.exp = function(kk) {
-            return this.expTable[kk]
-          }, kk
+          return FF.prototype.multiply = function(FF, LF) {
+            return 0 === FF || 0 === LF ? 0 : this.expTable[(this.logTable[FF] + this.logTable[LF]) % (this.size - 1)]
+          }, FF.prototype.inverse = function(FF) {
+            if (0 === FF) throw new Error("Can't invert 0");
+            return this.expTable[this.size - this.logTable[FF] - 1]
+          }, FF.prototype.buildMonomial = function(FF, LF) {
+            if (FF < 0) throw new Error("Invalid monomial degree less than 0");
+            if (0 === LF) return this.zero;
+            var yF = new Uint8ClampedArray(FF + 1);
+            return yF[0] = LF, new EF.default(this, yF)
+          }, FF.prototype.log = function(FF) {
+            if (0 === FF) throw new Error("Can't take log(0)");
+            return this.logTable[FF]
+          }, FF.prototype.exp = function(FF) {
+            return this.expTable[FF]
+          }, FF
         }();
-        mk.default = hk
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+        LF.default = VF
+      }, function(FF, LF, yF) {
+        Object.defineProperty(LF, "__esModule", {
           value: !0
         });
-        var Qk = Gk(1),
-          hk = function() {
-            function kk(kk, mk) {
-              if (0 === mk.length) throw new Error("No coefficients.");
-              this.field = kk;
-              var Gk = mk.length;
-              if (Gk > 1 && 0 === mk[0]) {
-                for (var Qk = 1; Qk < Gk && 0 === mk[Qk];) Qk++;
-                if (Qk === Gk) this.coefficients = kk.zero.coefficients;
+        var EF = yF(1),
+          VF = function() {
+            function FF(FF, LF) {
+              if (0 === LF.length) throw new Error("No coefficients.");
+              this.field = FF;
+              var yF = LF.length;
+              if (yF > 1 && 0 === LF[0]) {
+                for (var EF = 1; EF < yF && 0 === LF[EF];) EF++;
+                if (EF === yF) this.coefficients = FF.zero.coefficients;
                 else {
-                  this.coefficients = new Uint8ClampedArray(Gk - Qk);
-                  for (var hk = 0; hk < this.coefficients.length; hk++) this.coefficients[hk] = mk[Qk + hk]
+                  this.coefficients = new Uint8ClampedArray(yF - EF);
+                  for (var VF = 0; VF < this.coefficients.length; VF++) this.coefficients[VF] = LF[EF + VF]
                 }
-              } else this.coefficients = mk
+              } else this.coefficients = LF
             }
-            return kk.prototype.degree = function() {
+            return FF.prototype.degree = function() {
               return this.coefficients.length - 1
-            }, kk.prototype.isZero = function() {
+            }, FF.prototype.isZero = function() {
               return 0 === this.coefficients[0]
-            }, kk.prototype.getCoefficient = function(kk) {
-              return this.coefficients[this.coefficients.length - 1 - kk]
-            }, kk.prototype.addOrSubtract = function(mk) {
-              var Gk;
-              if (this.isZero()) return mk;
-              if (mk.isZero()) return this;
-              var hk = this.coefficients,
-                ck = mk.coefficients;
-              hk.length > ck.length && (hk = (Gk = [ck, hk])[0], ck = Gk[1]);
-              for (var xk = new Uint8ClampedArray(ck.length), Hk = ck.length - hk.length, Jk = 0; Jk < Hk; Jk++) xk[Jk] = ck[Jk];
-              for (Jk = Hk; Jk < ck.length; Jk++) xk[Jk] = Qk.addOrSubtractGF(hk[Jk - Hk], ck[Jk]);
-              return new kk(this.field, xk)
-            }, kk.prototype.multiply = function(mk) {
-              if (0 === mk) return this.field.zero;
-              if (1 === mk) return this;
-              for (var Gk = this.coefficients.length, Qk = new Uint8ClampedArray(Gk), hk = 0; hk < Gk; hk++) Qk[hk] = this.field.multiply(this.coefficients[hk], mk);
-              return new kk(this.field, Qk)
-            }, kk.prototype.multiplyPoly = function(mk) {
-              if (this.isZero() || mk.isZero()) return this.field.zero;
-              for (var Gk = this.coefficients, hk = Gk.length, ck = mk.coefficients, xk = ck.length, Hk = new Uint8ClampedArray(hk + xk - 1), Jk = 0; Jk < hk; Jk++)
-                for (var dk = Gk[Jk], Zk = 0; Zk < xk; Zk++) Hk[Jk + Zk] = Qk.addOrSubtractGF(Hk[Jk + Zk], this.field.multiply(dk, ck[Zk]));
-              return new kk(this.field, Hk)
-            }, kk.prototype.multiplyByMonomial = function(mk, Gk) {
-              if (mk < 0) throw new Error("Invalid degree less than 0");
-              if (0 === Gk) return this.field.zero;
-              for (var Qk = this.coefficients.length, hk = new Uint8ClampedArray(Qk + mk), ck = 0; ck < Qk; ck++) hk[ck] = this.field.multiply(this.coefficients[ck], Gk);
-              return new kk(this.field, hk)
-            }, kk.prototype.evaluateAt = function(kk) {
-              var mk = 0;
-              if (0 === kk) return this.getCoefficient(0);
-              var Gk = this.coefficients.length;
-              if (1 === kk) return this.coefficients.forEach((function(kk) {
-                mk = Qk.addOrSubtractGF(mk, kk)
-              })), mk;
-              mk = this.coefficients[0];
-              for (var hk = 1; hk < Gk; hk++) mk = Qk.addOrSubtractGF(this.field.multiply(kk, mk), this.coefficients[hk]);
-              return mk
-            }, kk
+            }, FF.prototype.getCoefficient = function(FF) {
+              return this.coefficients[this.coefficients.length - 1 - FF]
+            }, FF.prototype.addOrSubtract = function(LF) {
+              var yF;
+              if (this.isZero()) return LF;
+              if (LF.isZero()) return this;
+              var VF = this.coefficients,
+                UF = LF.coefficients;
+              VF.length > UF.length && (VF = (yF = [UF, VF])[0], UF = yF[1]);
+              for (var ZF = new Uint8ClampedArray(UF.length), pF = UF.length - VF.length, uF = 0; uF < pF; uF++) ZF[uF] = UF[uF];
+              for (uF = pF; uF < UF.length; uF++) ZF[uF] = EF.addOrSubtractGF(VF[uF - pF], UF[uF]);
+              return new FF(this.field, ZF)
+            }, FF.prototype.multiply = function(LF) {
+              if (0 === LF) return this.field.zero;
+              if (1 === LF) return this;
+              for (var yF = this.coefficients.length, EF = new Uint8ClampedArray(yF), VF = 0; VF < yF; VF++) EF[VF] = this.field.multiply(this.coefficients[VF], LF);
+              return new FF(this.field, EF)
+            }, FF.prototype.multiplyPoly = function(LF) {
+              if (this.isZero() || LF.isZero()) return this.field.zero;
+              for (var yF = this.coefficients, VF = yF.length, UF = LF.coefficients, ZF = UF.length, pF = new Uint8ClampedArray(VF + ZF - 1), uF = 0; uF < VF; uF++)
+                for (var HF = yF[uF], NF = 0; NF < ZF; NF++) pF[uF + NF] = EF.addOrSubtractGF(pF[uF + NF], this.field.multiply(HF, UF[NF]));
+              return new FF(this.field, pF)
+            }, FF.prototype.multiplyByMonomial = function(LF, yF) {
+              if (LF < 0) throw new Error("Invalid degree less than 0");
+              if (0 === yF) return this.field.zero;
+              for (var EF = this.coefficients.length, VF = new Uint8ClampedArray(EF + LF), UF = 0; UF < EF; UF++) VF[UF] = this.field.multiply(this.coefficients[UF], yF);
+              return new FF(this.field, VF)
+            }, FF.prototype.evaluateAt = function(FF) {
+              var LF = 0;
+              if (0 === FF) return this.getCoefficient(0);
+              var yF = this.coefficients.length;
+              if (1 === FF) return this.coefficients.forEach((function(FF) {
+                LF = EF.addOrSubtractGF(LF, FF)
+              })), LF;
+              LF = this.coefficients[0];
+              for (var VF = 1; VF < yF; VF++) LF = EF.addOrSubtractGF(this.field.multiply(FF, LF), this.coefficients[VF]);
+              return LF
+            }, FF
           }();
-        mk.default = hk
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+        LF.default = VF
+      }, function(FF, LF, yF) {
+        Object.defineProperty(LF, "__esModule", {
           value: !0
         });
-        var Qk = Gk(4),
-          hk = Gk(5),
-          ck = Gk(11),
-          xk = Gk(12);
+        var EF = yF(4),
+          VF = yF(5),
+          UF = yF(11),
+          ZF = yF(12);
 
-        function Hk(kk) {
-          var mk = xk.locate(kk);
-          if (!mk) return null;
-          for (var Gk = 0, Qk = mk; Gk < Qk.length; Gk++) {
-            var Hk = Qk[Gk],
-              Jk = ck.extract(kk, Hk),
-              dk = hk.decode(Jk.matrix);
-            if (dk) return {
-              binaryData: dk.bytes,
-              data: dk.text,
-              chunks: dk.chunks,
-              version: dk.version,
+        function pF(FF) {
+          var LF = ZF.locate(FF);
+          if (!LF) return null;
+          for (var yF = 0, EF = LF; yF < EF.length; yF++) {
+            var pF = EF[yF],
+              uF = UF.extract(FF, pF),
+              HF = VF.decode(uF.matrix);
+            if (HF) return {
+              binaryData: HF.bytes,
+              data: HF.text,
+              chunks: HF.chunks,
+              version: HF.version,
               location: {
-                topRightCorner: Jk.mappingFunction(Hk.dimension, 0),
-                topLeftCorner: Jk.mappingFunction(0, 0),
-                bottomRightCorner: Jk.mappingFunction(Hk.dimension, Hk.dimension),
-                bottomLeftCorner: Jk.mappingFunction(0, Hk.dimension),
-                topRightFinderPattern: Hk.topRight,
-                topLeftFinderPattern: Hk.topLeft,
-                bottomLeftFinderPattern: Hk.bottomLeft,
-                bottomRightAlignmentPattern: Hk.alignmentPattern
+                topRightCorner: uF.mappingFunction(pF.dimension, 0),
+                topLeftCorner: uF.mappingFunction(0, 0),
+                bottomRightCorner: uF.mappingFunction(pF.dimension, pF.dimension),
+                bottomLeftCorner: uF.mappingFunction(0, pF.dimension),
+                topRightFinderPattern: pF.topRight,
+                topLeftFinderPattern: pF.topLeft,
+                bottomLeftFinderPattern: pF.bottomLeft,
+                bottomRightAlignmentPattern: pF.alignmentPattern
               }
             }
           }
           return null
         }
-        var Jk = {
+        var uF = {
           inversionAttempts: "attemptBoth"
         };
 
-        function dk(kk, mk, Gk, hk) {
-          void 0 === hk && (hk = {});
-          var ck = Jk;
-          Object.keys(ck || {}).forEach((function(kk) {
-            ck[kk] = hk[kk] || ck[kk]
+        function HF(FF, LF, yF, VF) {
+          void 0 === VF && (VF = {});
+          var UF = uF;
+          Object.keys(UF || {}).forEach((function(FF) {
+            UF[FF] = VF[FF] || UF[FF]
           }));
-          var xk = "attemptBoth" === ck.inversionAttempts || "invertFirst" === ck.inversionAttempts,
-            dk = "onlyInvert" === ck.inversionAttempts || "invertFirst" === ck.inversionAttempts,
-            Zk = Qk.binarize(kk, mk, Gk, xk),
-            jk = Zk.binarized,
-            Mk = Zk.inverted,
-            nk = Hk(dk ? Mk : jk);
-          return nk || "attemptBoth" !== ck.inversionAttempts && "invertFirst" !== ck.inversionAttempts || (nk = Hk(dk ? jk : Mk)), nk
+          var ZF = "attemptBoth" === UF.inversionAttempts || "invertFirst" === UF.inversionAttempts,
+            HF = "onlyInvert" === UF.inversionAttempts || "invertFirst" === UF.inversionAttempts,
+            NF = EF.binarize(FF, LF, yF, ZF),
+            rF = NF.binarized,
+            AF = NF.inverted,
+            CF = pF(HF ? AF : rF);
+          return CF || "attemptBoth" !== UF.inversionAttempts && "invertFirst" !== UF.inversionAttempts || (CF = pF(HF ? rF : AF)), CF
         }
-        dk.default = dk, mk.default = dk
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+        HF.default = HF, LF.default = HF
+      }, function(FF, LF, yF) {
+        Object.defineProperty(LF, "__esModule", {
           value: !0
         });
-        var Qk = Gk(0);
+        var EF = yF(0);
 
-        function hk(kk, mk, Gk) {
-          return kk < mk ? mk : kk > Gk ? Gk : kk
+        function VF(FF, LF, yF) {
+          return FF < LF ? LF : FF > yF ? yF : FF
         }
-        var ck = function() {
-          function kk(kk, mk) {
-            this.width = kk, this.data = new Uint8ClampedArray(kk * mk)
+        var UF = function() {
+          function FF(FF, LF) {
+            this.width = FF, this.data = new Uint8ClampedArray(FF * LF)
           }
-          return kk.prototype.get = function(kk, mk) {
-            return this.data[mk * this.width + kk]
-          }, kk.prototype.set = function(kk, mk, Gk) {
-            this.data[mk * this.width + kk] = Gk
-          }, kk
+          return FF.prototype.get = function(FF, LF) {
+            return this.data[LF * this.width + FF]
+          }, FF.prototype.set = function(FF, LF, yF) {
+            this.data[LF * this.width + FF] = yF
+          }, FF
         }();
-        mk.binarize = function(kk, mk, Gk, xk) {
-          if (kk.length !== mk * Gk * 4) throw new Error("Malformed data passed to binarizer.");
-          for (var Hk = new ck(mk, Gk), Jk = 0; Jk < mk; Jk++)
-            for (var dk = 0; dk < Gk; dk++) {
-              var Zk = kk[4 * (dk * mk + Jk) + 0],
-                jk = kk[4 * (dk * mk + Jk) + 1],
-                Mk = kk[4 * (dk * mk + Jk) + 2];
-              Hk.set(Jk, dk, .2126 * Zk + .7152 * jk + .0722 * Mk)
+        LF.binarize = function(FF, LF, yF, ZF) {
+          if (FF.length !== LF * yF * 4) throw new Error("Malformed data passed to binarizer.");
+          for (var pF = new UF(LF, yF), uF = 0; uF < LF; uF++)
+            for (var HF = 0; HF < yF; HF++) {
+              var NF = FF[4 * (HF * LF + uF) + 0],
+                rF = FF[4 * (HF * LF + uF) + 1],
+                AF = FF[4 * (HF * LF + uF) + 2];
+              pF.set(uF, HF, .2126 * NF + .7152 * rF + .0722 * AF)
             }
-          for (var nk = Math.ceil(mk / 8), ek = Math.ceil(Gk / 8), Xk = new ck(nk, ek), Uk = 0; Uk < ek; Uk++)
-            for (var gk = 0; gk < nk; gk++) {
-              var lk = 0,
-                pk = 1 / 0,
-                qk = 0;
-              for (dk = 0; dk < 8; dk++)
-                for (Jk = 0; Jk < 8; Jk++) {
-                  var Ck = Hk.get(8 * gk + Jk, 8 * Uk + dk);
-                  lk += Ck, pk = Math.min(pk, Ck), qk = Math.max(qk, Ck)
+          for (var CF = Math.ceil(LF / 8), JF = Math.ceil(yF / 8), GF = new UF(CF, JF), eF = 0; eF < JF; eF++)
+            for (var bF = 0; bF < CF; bF++) {
+              var vF = 0,
+                QF = 1 / 0,
+                MF = 0;
+              for (HF = 0; HF < 8; HF++)
+                for (uF = 0; uF < 8; uF++) {
+                  var wF = pF.get(8 * bF + uF, 8 * eF + HF);
+                  vF += wF, QF = Math.min(QF, wF), MF = Math.max(MF, wF)
                 }
-              var Rk = lk / Math.pow(8, 2);
-              if (qk - pk <= 24 && (Rk = pk / 2, Uk > 0 && gk > 0)) {
-                var Pk = (Xk.get(gk, Uk - 1) + 2 * Xk.get(gk - 1, Uk) + Xk.get(gk - 1, Uk - 1)) / 4;
-                pk < Pk && (Rk = Pk)
+              var aF = vF / Math.pow(8, 2);
+              if (MF - QF <= 24 && (aF = QF / 2, eF > 0 && bF > 0)) {
+                var RF = (GF.get(bF, eF - 1) + 2 * GF.get(bF - 1, eF) + GF.get(bF - 1, eF - 1)) / 4;
+                QF < RF && (aF = RF)
               }
-              Xk.set(gk, Uk, Rk)
+              GF.set(bF, eF, aF)
             }
-          var Lk = Qk.BitMatrix.createEmpty(mk, Gk),
-            ik = null;
-          for (xk && (ik = Qk.BitMatrix.createEmpty(mk, Gk)), Uk = 0; Uk < ek; Uk++)
-            for (gk = 0; gk < nk; gk++) {
-              for (var Ik = hk(gk, 2, nk - 3), Tk = hk(Uk, 2, ek - 3), vk = (lk = 0, -2); vk <= 2; vk++)
-                for (var Sk = -2; Sk <= 2; Sk++) lk += Xk.get(Ik + vk, Tk + Sk);
-              var uk = lk / 25;
-              for (vk = 0; vk < 8; vk++)
-                for (Sk = 0; Sk < 8; Sk++) {
-                  Jk = 8 * gk + vk, dk = 8 * Uk + Sk;
-                  var Dk = Hk.get(Jk, dk);
-                  Lk.set(Jk, dk, Dk <= uk), xk && ik.set(Jk, dk, !(Dk <= uk))
+          var qF = EF.BitMatrix.createEmpty(LF, yF),
+            gF = null;
+          for (ZF && (gF = EF.BitMatrix.createEmpty(LF, yF)), eF = 0; eF < JF; eF++)
+            for (bF = 0; bF < CF; bF++) {
+              for (var fF = VF(bF, 2, CF - 3), tF = VF(eF, 2, JF - 3), XF = (vF = 0, -2); XF <= 2; XF++)
+                for (var kF = -2; kF <= 2; kF++) vF += GF.get(fF + XF, tF + kF);
+              var PF = vF / 25;
+              for (XF = 0; XF < 8; XF++)
+                for (kF = 0; kF < 8; kF++) {
+                  uF = 8 * bF + XF, HF = 8 * eF + kF;
+                  var nF = pF.get(uF, HF);
+                  qF.set(uF, HF, nF <= PF), ZF && gF.set(uF, HF, !(nF <= PF))
                 }
             }
-          return xk ? {
-            binarized: Lk,
-            inverted: ik
+          return ZF ? {
+            binarized: qF,
+            inverted: gF
           } : {
-            binarized: Lk
+            binarized: qF
           }
         }
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+      }, function(FF, LF, yF) {
+        Object.defineProperty(LF, "__esModule", {
           value: !0
         });
-        var Qk = Gk(0),
-          hk = Gk(6),
-          ck = Gk(9),
-          xk = Gk(10);
+        var EF = yF(0),
+          VF = yF(6),
+          UF = yF(9),
+          ZF = yF(10);
 
-        function Hk(kk, mk) {
-          for (var Gk = kk ^ mk, Qk = 0; Gk;) Qk++, Gk &= Gk - 1;
-          return Qk
+        function pF(FF, LF) {
+          for (var yF = FF ^ LF, EF = 0; yF;) EF++, yF &= yF - 1;
+          return EF
         }
 
-        function Jk(kk, mk) {
-          return mk << 1 | kk
+        function uF(FF, LF) {
+          return LF << 1 | FF
         }
-        var dk = [{
+        var HF = [{
             bits: 21522,
             formatInfo: {
               errorCorrectionLevel: 1,
@@ -478,295 +478,295 @@ export const modules = {
               dataMask: 7
             }
           }],
-          Zk = [function(kk) {
-            return (kk.y + kk.x) % 2 === 0
-          }, function(kk) {
-            return kk.y % 2 === 0
-          }, function(kk) {
-            return kk.x % 3 === 0
-          }, function(kk) {
-            return (kk.y + kk.x) % 3 === 0
-          }, function(kk) {
-            return (Math.floor(kk.y / 2) + Math.floor(kk.x / 3)) % 2 === 0
-          }, function(kk) {
-            return kk.x * kk.y % 2 + kk.x * kk.y % 3 === 0
-          }, function(kk) {
-            return (kk.y * kk.x % 2 + kk.y * kk.x % 3) % 2 === 0
-          }, function(kk) {
-            return ((kk.y + kk.x) % 2 + kk.y * kk.x % 3) % 2 === 0
+          NF = [function(FF) {
+            return (FF.y + FF.x) % 2 === 0
+          }, function(FF) {
+            return FF.y % 2 === 0
+          }, function(FF) {
+            return FF.x % 3 === 0
+          }, function(FF) {
+            return (FF.y + FF.x) % 3 === 0
+          }, function(FF) {
+            return (Math.floor(FF.y / 2) + Math.floor(FF.x / 3)) % 2 === 0
+          }, function(FF) {
+            return FF.x * FF.y % 2 + FF.x * FF.y % 3 === 0
+          }, function(FF) {
+            return (FF.y * FF.x % 2 + FF.y * FF.x % 3) % 2 === 0
+          }, function(FF) {
+            return ((FF.y + FF.x) % 2 + FF.y * FF.x % 3) % 2 === 0
           }];
 
-        function jk(kk, mk, Gk) {
-          for (var hk = Zk[Gk.dataMask], ck = kk.height, xk = function(kk) {
-              var mk = 17 + 4 * kk.versionNumber,
-                Gk = Qk.BitMatrix.createEmpty(mk, mk);
-              Gk.setRegion(0, 0, 9, 9, !0), Gk.setRegion(mk - 8, 0, 8, 9, !0), Gk.setRegion(0, mk - 8, 9, 8, !0);
-              for (var hk = 0, ck = kk.alignmentPatternCenters; hk < ck.length; hk++)
-                for (var xk = ck[hk], Hk = 0, Jk = kk.alignmentPatternCenters; Hk < Jk.length; Hk++) {
-                  var dk = Jk[Hk];
-                  6 === xk && 6 === dk || 6 === xk && dk === mk - 7 || xk === mk - 7 && 6 === dk || Gk.setRegion(xk - 2, dk - 2, 5, 5, !0)
+        function rF(FF, LF, yF) {
+          for (var VF = NF[yF.dataMask], UF = FF.height, ZF = function(FF) {
+              var LF = 17 + 4 * FF.versionNumber,
+                yF = EF.BitMatrix.createEmpty(LF, LF);
+              yF.setRegion(0, 0, 9, 9, !0), yF.setRegion(LF - 8, 0, 8, 9, !0), yF.setRegion(0, LF - 8, 9, 8, !0);
+              for (var VF = 0, UF = FF.alignmentPatternCenters; VF < UF.length; VF++)
+                for (var ZF = UF[VF], pF = 0, uF = FF.alignmentPatternCenters; pF < uF.length; pF++) {
+                  var HF = uF[pF];
+                  6 === ZF && 6 === HF || 6 === ZF && HF === LF - 7 || ZF === LF - 7 && 6 === HF || yF.setRegion(ZF - 2, HF - 2, 5, 5, !0)
                 }
-              return Gk.setRegion(6, 9, 1, mk - 17, !0), Gk.setRegion(9, 6, mk - 17, 1, !0), kk.versionNumber > 6 && (Gk.setRegion(mk - 11, 0, 3, 6, !0), Gk.setRegion(0, mk - 11, 6, 3, !0)), Gk
-            }(mk), Hk = [], dk = 0, jk = 0, Mk = !0, nk = ck - 1; nk > 0; nk -= 2) {
-            6 === nk && nk--;
-            for (var ek = 0; ek < ck; ek++)
-              for (var Xk = Mk ? ck - 1 - ek : ek, Uk = 0; Uk < 2; Uk++) {
-                var gk = nk - Uk;
-                if (!xk.get(gk, Xk)) {
-                  jk++;
-                  var lk = kk.get(gk, Xk);
-                  hk({
-                    y: Xk,
-                    x: gk
-                  }) && (lk = !lk), dk = Jk(lk, dk), 8 === jk && (Hk.push(dk), jk = 0, dk = 0)
+              return yF.setRegion(6, 9, 1, LF - 17, !0), yF.setRegion(9, 6, LF - 17, 1, !0), FF.versionNumber > 6 && (yF.setRegion(LF - 11, 0, 3, 6, !0), yF.setRegion(0, LF - 11, 6, 3, !0)), yF
+            }(LF), pF = [], HF = 0, rF = 0, AF = !0, CF = UF - 1; CF > 0; CF -= 2) {
+            6 === CF && CF--;
+            for (var JF = 0; JF < UF; JF++)
+              for (var GF = AF ? UF - 1 - JF : JF, eF = 0; eF < 2; eF++) {
+                var bF = CF - eF;
+                if (!ZF.get(bF, GF)) {
+                  rF++;
+                  var vF = FF.get(bF, GF);
+                  VF({
+                    y: GF,
+                    x: bF
+                  }) && (vF = !vF), HF = uF(vF, HF), 8 === rF && (pF.push(HF), rF = 0, HF = 0)
                 }
               }
-            Mk = !Mk
+            AF = !AF
           }
-          return Hk
+          return pF
         }
 
-        function Mk(kk) {
-          var mk = function(kk) {
-            var mk = kk.height,
-              Gk = Math.floor((mk - 17) / 4);
-            if (Gk <= 6) return xk.VERSIONS[Gk - 1];
-            for (var Qk = 0, hk = 5; hk >= 0; hk--)
-              for (var ck = mk - 9; ck >= mk - 11; ck--) Qk = Jk(kk.get(ck, hk), Qk);
-            var dk = 0;
-            for (ck = 5; ck >= 0; ck--)
-              for (hk = mk - 9; hk >= mk - 11; hk--) dk = Jk(kk.get(ck, hk), dk);
-            for (var Zk, jk = 1 / 0, Mk = 0, nk = xk.VERSIONS; Mk < nk.length; Mk++) {
-              var ek = nk[Mk];
-              if (ek.infoBits === Qk || ek.infoBits === dk) return ek;
-              var Xk = Hk(Qk, ek.infoBits);
-              Xk < jk && (Zk = ek, jk = Xk), (Xk = Hk(dk, ek.infoBits)) < jk && (Zk = ek, jk = Xk)
+        function AF(FF) {
+          var LF = function(FF) {
+            var LF = FF.height,
+              yF = Math.floor((LF - 17) / 4);
+            if (yF <= 6) return ZF.VERSIONS[yF - 1];
+            for (var EF = 0, VF = 5; VF >= 0; VF--)
+              for (var UF = LF - 9; UF >= LF - 11; UF--) EF = uF(FF.get(UF, VF), EF);
+            var HF = 0;
+            for (UF = 5; UF >= 0; UF--)
+              for (VF = LF - 9; VF >= LF - 11; VF--) HF = uF(FF.get(UF, VF), HF);
+            for (var NF, rF = 1 / 0, AF = 0, CF = ZF.VERSIONS; AF < CF.length; AF++) {
+              var JF = CF[AF];
+              if (JF.infoBits === EF || JF.infoBits === HF) return JF;
+              var GF = pF(EF, JF.infoBits);
+              GF < rF && (NF = JF, rF = GF), (GF = pF(HF, JF.infoBits)) < rF && (NF = JF, rF = GF)
             }
-            return jk <= 3 ? Zk : void 0
-          }(kk);
-          if (!mk) return null;
-          var Gk = function(kk) {
-            for (var mk = 0, Gk = 0; Gk <= 8; Gk++) 6 !== Gk && (mk = Jk(kk.get(Gk, 8), mk));
-            for (var Qk = 7; Qk >= 0; Qk--) 6 !== Qk && (mk = Jk(kk.get(8, Qk), mk));
-            var hk = kk.height,
-              ck = 0;
-            for (Qk = hk - 1; Qk >= hk - 7; Qk--) ck = Jk(kk.get(8, Qk), ck);
-            for (Gk = hk - 8; Gk < hk; Gk++) ck = Jk(kk.get(Gk, 8), ck);
-            for (var xk = 1 / 0, Zk = null, jk = 0, Mk = dk; jk < Mk.length; jk++) {
-              var nk = Mk[jk],
-                ek = nk.bits,
-                Xk = nk.formatInfo;
-              if (ek === mk || ek === ck) return Xk;
-              var Uk = Hk(mk, ek);
-              Uk < xk && (Zk = Xk, xk = Uk), mk !== ck && (Uk = Hk(ck, ek)) < xk && (Zk = Xk, xk = Uk)
+            return rF <= 3 ? NF : void 0
+          }(FF);
+          if (!LF) return null;
+          var yF = function(FF) {
+            for (var LF = 0, yF = 0; yF <= 8; yF++) 6 !== yF && (LF = uF(FF.get(yF, 8), LF));
+            for (var EF = 7; EF >= 0; EF--) 6 !== EF && (LF = uF(FF.get(8, EF), LF));
+            var VF = FF.height,
+              UF = 0;
+            for (EF = VF - 1; EF >= VF - 7; EF--) UF = uF(FF.get(8, EF), UF);
+            for (yF = VF - 8; yF < VF; yF++) UF = uF(FF.get(yF, 8), UF);
+            for (var ZF = 1 / 0, NF = null, rF = 0, AF = HF; rF < AF.length; rF++) {
+              var CF = AF[rF],
+                JF = CF.bits,
+                GF = CF.formatInfo;
+              if (JF === LF || JF === UF) return GF;
+              var eF = pF(LF, JF);
+              eF < ZF && (NF = GF, ZF = eF), LF !== UF && (eF = pF(UF, JF)) < ZF && (NF = GF, ZF = eF)
             }
-            return xk <= 3 ? Zk : null
-          }(kk);
-          if (!Gk) return null;
-          var Qk = function(kk, mk, Gk) {
-            var Qk = mk.errorCorrectionLevels[Gk],
-              hk = [],
-              ck = 0;
-            if (Qk.ecBlocks.forEach((function(kk) {
-                for (var mk = 0; mk < kk.numBlocks; mk++) hk.push({
-                  numDataCodewords: kk.dataCodewordsPerBlock,
+            return ZF <= 3 ? NF : null
+          }(FF);
+          if (!yF) return null;
+          var EF = function(FF, LF, yF) {
+            var EF = LF.errorCorrectionLevels[yF],
+              VF = [],
+              UF = 0;
+            if (EF.ecBlocks.forEach((function(FF) {
+                for (var LF = 0; LF < FF.numBlocks; LF++) VF.push({
+                  numDataCodewords: FF.dataCodewordsPerBlock,
                   codewords: []
-                }), ck += kk.dataCodewordsPerBlock + Qk.ecCodewordsPerBlock
-              })), kk.length < ck) return null;
-            kk = kk.slice(0, ck);
-            for (var xk = Qk.ecBlocks[0].dataCodewordsPerBlock, Hk = 0; Hk < xk; Hk++)
-              for (var Jk = 0, dk = hk; Jk < dk.length; Jk++) dk[Jk].codewords.push(kk.shift());
-            if (Qk.ecBlocks.length > 1) {
-              var Zk = Qk.ecBlocks[0].numBlocks,
-                jk = Qk.ecBlocks[1].numBlocks;
-              for (Hk = 0; Hk < jk; Hk++) hk[Zk + Hk].codewords.push(kk.shift())
+                }), UF += FF.dataCodewordsPerBlock + EF.ecCodewordsPerBlock
+              })), FF.length < UF) return null;
+            FF = FF.slice(0, UF);
+            for (var ZF = EF.ecBlocks[0].dataCodewordsPerBlock, pF = 0; pF < ZF; pF++)
+              for (var uF = 0, HF = VF; uF < HF.length; uF++) HF[uF].codewords.push(FF.shift());
+            if (EF.ecBlocks.length > 1) {
+              var NF = EF.ecBlocks[0].numBlocks,
+                rF = EF.ecBlocks[1].numBlocks;
+              for (pF = 0; pF < rF; pF++) VF[NF + pF].codewords.push(FF.shift())
             }
-            for (; kk.length > 0;)
-              for (var Mk = 0, nk = hk; Mk < nk.length; Mk++) nk[Mk].codewords.push(kk.shift());
-            return hk
-          }(jk(kk, mk, Gk), mk, Gk.errorCorrectionLevel);
-          if (!Qk) return null;
-          for (var Zk = Qk.reduce((function(kk, mk) {
-              return kk + mk.numDataCodewords
-            }), 0), Mk = new Uint8ClampedArray(Zk), nk = 0, ek = 0, Xk = Qk; ek < Xk.length; ek++) {
-            var Uk = Xk[ek],
-              gk = ck.decode(Uk.codewords, Uk.codewords.length - Uk.numDataCodewords);
-            if (!gk) return null;
-            for (var lk = 0; lk < Uk.numDataCodewords; lk++) Mk[nk++] = gk[lk]
+            for (; FF.length > 0;)
+              for (var AF = 0, CF = VF; AF < CF.length; AF++) CF[AF].codewords.push(FF.shift());
+            return VF
+          }(rF(FF, LF, yF), LF, yF.errorCorrectionLevel);
+          if (!EF) return null;
+          for (var NF = EF.reduce((function(FF, LF) {
+              return FF + LF.numDataCodewords
+            }), 0), AF = new Uint8ClampedArray(NF), CF = 0, JF = 0, GF = EF; JF < GF.length; JF++) {
+            var eF = GF[JF],
+              bF = UF.decode(eF.codewords, eF.codewords.length - eF.numDataCodewords);
+            if (!bF) return null;
+            for (var vF = 0; vF < eF.numDataCodewords; vF++) AF[CF++] = bF[vF]
           }
           try {
-            return hk.decode(Mk, mk.versionNumber)
-          } catch (pk) {
+            return VF.decode(AF, LF.versionNumber)
+          } catch (QF) {
             return null
           }
         }
-        mk.decode = function(kk) {
-          if (null == kk) return null;
-          var mk = Mk(kk);
-          if (mk) return mk;
-          for (var Gk = 0; Gk < kk.width; Gk++)
-            for (var Qk = Gk + 1; Qk < kk.height; Qk++) kk.get(Gk, Qk) !== kk.get(Qk, Gk) && (kk.set(Gk, Qk, !kk.get(Gk, Qk)), kk.set(Qk, Gk, !kk.get(Qk, Gk)));
-          return Mk(kk)
+        LF.decode = function(FF) {
+          if (null == FF) return null;
+          var LF = AF(FF);
+          if (LF) return LF;
+          for (var yF = 0; yF < FF.width; yF++)
+            for (var EF = yF + 1; EF < FF.height; EF++) FF.get(yF, EF) !== FF.get(EF, yF) && (FF.set(yF, EF, !FF.get(yF, EF)), FF.set(EF, yF, !FF.get(EF, yF)));
+          return AF(FF)
         }
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+      }, function(FF, LF, yF) {
+        Object.defineProperty(LF, "__esModule", {
           value: !0
         });
-        var Qk, hk, ck = Gk(7),
-          xk = Gk(8);
+        var EF, VF, UF = yF(7),
+          ZF = yF(8);
 
-        function Hk(kk, mk) {
-          for (var Gk = [], Qk = "", hk = [10, 12, 14][mk], ck = kk.readBits(hk); ck >= 3;) {
-            if ((dk = kk.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
-            var xk = Math.floor(dk / 100),
-              Hk = Math.floor(dk / 10) % 10,
-              Jk = dk % 10;
-            Gk.push(48 + xk, 48 + Hk, 48 + Jk), Qk += xk.toString() + Hk.toString() + Jk.toString(), ck -= 3
+        function pF(FF, LF) {
+          for (var yF = [], EF = "", VF = [10, 12, 14][LF], UF = FF.readBits(VF); UF >= 3;) {
+            if ((HF = FF.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
+            var ZF = Math.floor(HF / 100),
+              pF = Math.floor(HF / 10) % 10,
+              uF = HF % 10;
+            yF.push(48 + ZF, 48 + pF, 48 + uF), EF += ZF.toString() + pF.toString() + uF.toString(), UF -= 3
           }
-          if (2 === ck) {
-            if ((dk = kk.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
-            xk = Math.floor(dk / 10), Hk = dk % 10, Gk.push(48 + xk, 48 + Hk), Qk += xk.toString() + Hk.toString()
-          } else if (1 === ck) {
-            var dk;
-            if ((dk = kk.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
-            Gk.push(48 + dk), Qk += dk.toString()
+          if (2 === UF) {
+            if ((HF = FF.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
+            ZF = Math.floor(HF / 10), pF = HF % 10, yF.push(48 + ZF, 48 + pF), EF += ZF.toString() + pF.toString()
+          } else if (1 === UF) {
+            var HF;
+            if ((HF = FF.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
+            yF.push(48 + HF), EF += HF.toString()
           }
           return {
-            bytes: Gk,
-            text: Qk
+            bytes: yF,
+            text: EF
           }
-        }! function(kk) {
-          kk.Numeric = "numeric", kk.Alphanumeric = "alphanumeric", kk.Byte = "byte", kk.Kanji = "kanji", kk.ECI = "eci"
-        }(Qk = mk.Mode || (mk.Mode = {})),
-        function(kk) {
-          kk[kk.Terminator = 0] = "Terminator", kk[kk.Numeric = 1] = "Numeric", kk[kk.Alphanumeric = 2] = "Alphanumeric", kk[kk.Byte = 4] = "Byte", kk[kk.Kanji = 8] = "Kanji", kk[kk.ECI = 7] = "ECI"
-        }(hk || (hk = {}));
-        var Jk = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
+        }! function(FF) {
+          FF.Numeric = "numeric", FF.Alphanumeric = "alphanumeric", FF.Byte = "byte", FF.Kanji = "kanji", FF.ECI = "eci"
+        }(EF = LF.Mode || (LF.Mode = {})),
+        function(FF) {
+          FF[FF.Terminator = 0] = "Terminator", FF[FF.Numeric = 1] = "Numeric", FF[FF.Alphanumeric = 2] = "Alphanumeric", FF[FF.Byte = 4] = "Byte", FF[FF.Kanji = 8] = "Kanji", FF[FF.ECI = 7] = "ECI"
+        }(VF || (VF = {}));
+        var uF = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
 
-        function dk(kk, mk) {
-          for (var Gk = [], Qk = "", hk = [9, 11, 13][mk], ck = kk.readBits(hk); ck >= 2;) {
-            var xk = kk.readBits(11),
-              Hk = Math.floor(xk / 45),
-              dk = xk % 45;
-            Gk.push(Jk[Hk].charCodeAt(0), Jk[dk].charCodeAt(0)), Qk += Jk[Hk] + Jk[dk], ck -= 2
+        function HF(FF, LF) {
+          for (var yF = [], EF = "", VF = [9, 11, 13][LF], UF = FF.readBits(VF); UF >= 2;) {
+            var ZF = FF.readBits(11),
+              pF = Math.floor(ZF / 45),
+              HF = ZF % 45;
+            yF.push(uF[pF].charCodeAt(0), uF[HF].charCodeAt(0)), EF += uF[pF] + uF[HF], UF -= 2
           }
-          return 1 === ck && (Hk = kk.readBits(6), Gk.push(Jk[Hk].charCodeAt(0)), Qk += Jk[Hk]), {
-            bytes: Gk,
-            text: Qk
+          return 1 === UF && (pF = FF.readBits(6), yF.push(uF[pF].charCodeAt(0)), EF += uF[pF]), {
+            bytes: yF,
+            text: EF
           }
         }
 
-        function Zk(kk, mk) {
-          for (var Gk = [], Qk = "", hk = [8, 16, 16][mk], ck = kk.readBits(hk), xk = 0; xk < ck; xk++) {
-            var Hk = kk.readBits(8);
-            Gk.push(Hk)
+        function NF(FF, LF) {
+          for (var yF = [], EF = "", VF = [8, 16, 16][LF], UF = FF.readBits(VF), ZF = 0; ZF < UF; ZF++) {
+            var pF = FF.readBits(8);
+            yF.push(pF)
           }
           try {
-            Qk += decodeURIComponent(Gk.map((function(kk) {
-              return "%" + ("0" + kk.toString(16)).substr(-2)
+            EF += decodeURIComponent(yF.map((function(FF) {
+              return "%" + ("0" + FF.toString(16)).substr(-2)
             })).join(""))
-          } catch (Jk) {}
+          } catch (uF) {}
           return {
-            bytes: Gk,
-            text: Qk
+            bytes: yF,
+            text: EF
           }
         }
 
-        function jk(kk, mk) {
-          for (var Gk = [], Qk = "", hk = [8, 10, 12][mk], ck = kk.readBits(hk), Hk = 0; Hk < ck; Hk++) {
-            var Jk = kk.readBits(13),
-              dk = Math.floor(Jk / 192) << 8 | Jk % 192;
-            dk += dk < 7936 ? 33088 : 49472, Gk.push(dk >> 8, 255 & dk), Qk += String.fromCharCode(xk.shiftJISTable[dk])
+        function rF(FF, LF) {
+          for (var yF = [], EF = "", VF = [8, 10, 12][LF], UF = FF.readBits(VF), pF = 0; pF < UF; pF++) {
+            var uF = FF.readBits(13),
+              HF = Math.floor(uF / 192) << 8 | uF % 192;
+            HF += HF < 7936 ? 33088 : 49472, yF.push(HF >> 8, 255 & HF), EF += String.fromCharCode(ZF.shiftJISTable[HF])
           }
           return {
-            bytes: Gk,
-            text: Qk
+            bytes: yF,
+            text: EF
           }
         }
-        mk.decode = function(kk, mk) {
-          for (var Gk, xk, Jk, Mk, nk = new ck.BitStream(kk), ek = mk <= 9 ? 0 : mk <= 26 ? 1 : 2, Xk = {
+        LF.decode = function(FF, LF) {
+          for (var yF, ZF, uF, AF, CF = new UF.BitStream(FF), JF = LF <= 9 ? 0 : LF <= 26 ? 1 : 2, GF = {
               text: "",
               bytes: [],
               chunks: [],
-              version: mk
-            }; nk.available() >= 4;) {
-            var Uk = nk.readBits(4);
-            if (Uk === hk.Terminator) return Xk;
-            if (Uk === hk.ECI) 0 === nk.readBits(1) ? Xk.chunks.push({
-              type: Qk.ECI,
-              assignmentNumber: nk.readBits(7)
-            }) : 0 === nk.readBits(1) ? Xk.chunks.push({
-              type: Qk.ECI,
-              assignmentNumber: nk.readBits(14)
-            }) : 0 === nk.readBits(1) ? Xk.chunks.push({
-              type: Qk.ECI,
-              assignmentNumber: nk.readBits(21)
-            }) : Xk.chunks.push({
-              type: Qk.ECI,
+              version: LF
+            }; CF.available() >= 4;) {
+            var eF = CF.readBits(4);
+            if (eF === VF.Terminator) return GF;
+            if (eF === VF.ECI) 0 === CF.readBits(1) ? GF.chunks.push({
+              type: EF.ECI,
+              assignmentNumber: CF.readBits(7)
+            }) : 0 === CF.readBits(1) ? GF.chunks.push({
+              type: EF.ECI,
+              assignmentNumber: CF.readBits(14)
+            }) : 0 === CF.readBits(1) ? GF.chunks.push({
+              type: EF.ECI,
+              assignmentNumber: CF.readBits(21)
+            }) : GF.chunks.push({
+              type: EF.ECI,
               assignmentNumber: -1
             });
-            else if (Uk === hk.Numeric) {
-              var gk = Hk(nk, ek);
-              Xk.text += gk.text, (Gk = Xk.bytes).push.apply(Gk, gk.bytes), Xk.chunks.push({
-                type: Qk.Numeric,
-                text: gk.text
+            else if (eF === VF.Numeric) {
+              var bF = pF(CF, JF);
+              GF.text += bF.text, (yF = GF.bytes).push.apply(yF, bF.bytes), GF.chunks.push({
+                type: EF.Numeric,
+                text: bF.text
               })
-            } else if (Uk === hk.Alphanumeric) {
-              var lk = dk(nk, ek);
-              Xk.text += lk.text, (xk = Xk.bytes).push.apply(xk, lk.bytes), Xk.chunks.push({
-                type: Qk.Alphanumeric,
-                text: lk.text
+            } else if (eF === VF.Alphanumeric) {
+              var vF = HF(CF, JF);
+              GF.text += vF.text, (ZF = GF.bytes).push.apply(ZF, vF.bytes), GF.chunks.push({
+                type: EF.Alphanumeric,
+                text: vF.text
               })
-            } else if (Uk === hk.Byte) {
-              var pk = Zk(nk, ek);
-              Xk.text += pk.text, (Jk = Xk.bytes).push.apply(Jk, pk.bytes), Xk.chunks.push({
-                type: Qk.Byte,
-                bytes: pk.bytes,
-                text: pk.text
+            } else if (eF === VF.Byte) {
+              var QF = NF(CF, JF);
+              GF.text += QF.text, (uF = GF.bytes).push.apply(uF, QF.bytes), GF.chunks.push({
+                type: EF.Byte,
+                bytes: QF.bytes,
+                text: QF.text
               })
-            } else if (Uk === hk.Kanji) {
-              var qk = jk(nk, ek);
-              Xk.text += qk.text, (Mk = Xk.bytes).push.apply(Mk, qk.bytes), Xk.chunks.push({
-                type: Qk.Kanji,
-                bytes: qk.bytes,
-                text: qk.text
+            } else if (eF === VF.Kanji) {
+              var MF = rF(CF, JF);
+              GF.text += MF.text, (AF = GF.bytes).push.apply(AF, MF.bytes), GF.chunks.push({
+                type: EF.Kanji,
+                bytes: MF.bytes,
+                text: MF.text
               })
             }
           }
-          if (0 === nk.available() || 0 === nk.readBits(nk.available())) return Xk
+          if (0 === CF.available() || 0 === CF.readBits(CF.available())) return GF
         }
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+      }, function(FF, LF, yF) {
+        Object.defineProperty(LF, "__esModule", {
           value: !0
         });
-        var Qk = function() {
-          function kk(kk) {
-            this.byteOffset = 0, this.bitOffset = 0, this.bytes = kk
+        var EF = function() {
+          function FF(FF) {
+            this.byteOffset = 0, this.bitOffset = 0, this.bytes = FF
           }
-          return kk.prototype.readBits = function(kk) {
-            if (kk < 1 || kk > 32 || kk > this.available()) throw new Error("Cannot read " + kk.toString() + " bits");
-            var mk = 0;
+          return FF.prototype.readBits = function(FF) {
+            if (FF < 1 || FF > 32 || FF > this.available()) throw new Error("Cannot read " + FF.toString() + " bits");
+            var LF = 0;
             if (this.bitOffset > 0) {
-              var Gk = 8 - this.bitOffset,
-                Qk = kk < Gk ? kk : Gk,
-                hk = 255 >> 8 - Qk << (ck = Gk - Qk);
-              mk = (this.bytes[this.byteOffset] & hk) >> ck, kk -= Qk, this.bitOffset += Qk, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
+              var yF = 8 - this.bitOffset,
+                EF = FF < yF ? FF : yF,
+                VF = 255 >> 8 - EF << (UF = yF - EF);
+              LF = (this.bytes[this.byteOffset] & VF) >> UF, FF -= EF, this.bitOffset += EF, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
             }
-            if (kk > 0) {
-              for (; kk >= 8;) mk = mk << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, kk -= 8;
-              var ck;
-              if (kk > 0) hk = 255 >> (ck = 8 - kk) << ck, mk = mk << kk | (this.bytes[this.byteOffset] & hk) >> ck, this.bitOffset += kk
+            if (FF > 0) {
+              for (; FF >= 8;) LF = LF << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, FF -= 8;
+              var UF;
+              if (FF > 0) VF = 255 >> (UF = 8 - FF) << UF, LF = LF << FF | (this.bytes[this.byteOffset] & VF) >> UF, this.bitOffset += FF
             }
-            return mk
-          }, kk.prototype.available = function() {
+            return LF
+          }, FF.prototype.available = function() {
             return 8 * (this.bytes.length - this.byteOffset) - this.bitOffset
-          }, kk
+          }, FF
         }();
-        mk.BitStream = Qk
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+        LF.BitStream = EF
+      }, function(FF, LF, yF) {
+        Object.defineProperty(LF, "__esModule", {
           value: !0
-        }), mk.shiftJISTable = {
+        }), LF.shiftJISTable = {
           32: 32,
           33: 33,
           34: 34,
@@ -7805,66 +7805,66 @@ export const modules = {
           60067: 20956,
           60068: 29081
         }
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+      }, function(FF, LF, yF) {
+        Object.defineProperty(LF, "__esModule", {
           value: !0
         });
-        var Qk = Gk(1),
-          hk = Gk(2);
-        mk.decode = function(kk, mk) {
-          var Gk = new Uint8ClampedArray(kk.length);
-          Gk.set(kk);
-          for (var ck = new Qk.default(285, 256, 0), xk = new hk.default(ck, Gk), Hk = new Uint8ClampedArray(mk), Jk = !1, dk = 0; dk < mk; dk++) {
-            var Zk = xk.evaluateAt(ck.exp(dk + ck.generatorBase));
-            Hk[Hk.length - 1 - dk] = Zk, 0 !== Zk && (Jk = !0)
+        var EF = yF(1),
+          VF = yF(2);
+        LF.decode = function(FF, LF) {
+          var yF = new Uint8ClampedArray(FF.length);
+          yF.set(FF);
+          for (var UF = new EF.default(285, 256, 0), ZF = new VF.default(UF, yF), pF = new Uint8ClampedArray(LF), uF = !1, HF = 0; HF < LF; HF++) {
+            var NF = ZF.evaluateAt(UF.exp(HF + UF.generatorBase));
+            pF[pF.length - 1 - HF] = NF, 0 !== NF && (uF = !0)
           }
-          if (!Jk) return Gk;
-          var jk = new hk.default(ck, Hk),
-            Mk = function(kk, mk, Gk, Qk) {
-              var hk;
-              mk.degree() < Gk.degree() && (mk = (hk = [Gk, mk])[0], Gk = hk[1]);
-              for (var ck = mk, xk = Gk, Hk = kk.zero, Jk = kk.one; xk.degree() >= Qk / 2;) {
-                var dk = ck,
-                  Zk = Hk;
-                if (Hk = Jk, (ck = xk).isZero()) return null;
-                xk = dk;
-                for (var jk = kk.zero, Mk = ck.getCoefficient(ck.degree()), nk = kk.inverse(Mk); xk.degree() >= ck.degree() && !xk.isZero();) {
-                  var ek = xk.degree() - ck.degree(),
-                    Xk = kk.multiply(xk.getCoefficient(xk.degree()), nk);
-                  jk = jk.addOrSubtract(kk.buildMonomial(ek, Xk)), xk = xk.addOrSubtract(ck.multiplyByMonomial(ek, Xk))
+          if (!uF) return yF;
+          var rF = new VF.default(UF, pF),
+            AF = function(FF, LF, yF, EF) {
+              var VF;
+              LF.degree() < yF.degree() && (LF = (VF = [yF, LF])[0], yF = VF[1]);
+              for (var UF = LF, ZF = yF, pF = FF.zero, uF = FF.one; ZF.degree() >= EF / 2;) {
+                var HF = UF,
+                  NF = pF;
+                if (pF = uF, (UF = ZF).isZero()) return null;
+                ZF = HF;
+                for (var rF = FF.zero, AF = UF.getCoefficient(UF.degree()), CF = FF.inverse(AF); ZF.degree() >= UF.degree() && !ZF.isZero();) {
+                  var JF = ZF.degree() - UF.degree(),
+                    GF = FF.multiply(ZF.getCoefficient(ZF.degree()), CF);
+                  rF = rF.addOrSubtract(FF.buildMonomial(JF, GF)), ZF = ZF.addOrSubtract(UF.multiplyByMonomial(JF, GF))
                 }
-                if (Jk = jk.multiplyPoly(Hk).addOrSubtract(Zk), xk.degree() >= ck.degree()) return null
+                if (uF = rF.multiplyPoly(pF).addOrSubtract(NF), ZF.degree() >= UF.degree()) return null
               }
-              var Uk = Jk.getCoefficient(0);
-              if (0 === Uk) return null;
-              var gk = kk.inverse(Uk);
-              return [Jk.multiply(gk), xk.multiply(gk)]
-            }(ck, ck.buildMonomial(mk, 1), jk, mk);
-          if (null === Mk) return null;
-          var nk = function(kk, mk) {
-            var Gk = mk.degree();
-            if (1 === Gk) return [mk.getCoefficient(1)];
-            for (var Qk = new Array(Gk), hk = 0, ck = 1; ck < kk.size && hk < Gk; ck++) 0 === mk.evaluateAt(ck) && (Qk[hk] = kk.inverse(ck), hk++);
-            return hk !== Gk ? null : Qk
-          }(ck, Mk[0]);
-          if (null == nk) return null;
-          for (var ek = function(kk, mk, Gk) {
-              for (var hk = Gk.length, ck = new Array(hk), xk = 0; xk < hk; xk++) {
-                for (var Hk = kk.inverse(Gk[xk]), Jk = 1, dk = 0; dk < hk; dk++) xk !== dk && (Jk = kk.multiply(Jk, Qk.addOrSubtractGF(1, kk.multiply(Gk[dk], Hk))));
-                ck[xk] = kk.multiply(mk.evaluateAt(Hk), kk.inverse(Jk)), 0 !== kk.generatorBase && (ck[xk] = kk.multiply(ck[xk], Hk))
+              var eF = uF.getCoefficient(0);
+              if (0 === eF) return null;
+              var bF = FF.inverse(eF);
+              return [uF.multiply(bF), ZF.multiply(bF)]
+            }(UF, UF.buildMonomial(LF, 1), rF, LF);
+          if (null === AF) return null;
+          var CF = function(FF, LF) {
+            var yF = LF.degree();
+            if (1 === yF) return [LF.getCoefficient(1)];
+            for (var EF = new Array(yF), VF = 0, UF = 1; UF < FF.size && VF < yF; UF++) 0 === LF.evaluateAt(UF) && (EF[VF] = FF.inverse(UF), VF++);
+            return VF !== yF ? null : EF
+          }(UF, AF[0]);
+          if (null == CF) return null;
+          for (var JF = function(FF, LF, yF) {
+              for (var VF = yF.length, UF = new Array(VF), ZF = 0; ZF < VF; ZF++) {
+                for (var pF = FF.inverse(yF[ZF]), uF = 1, HF = 0; HF < VF; HF++) ZF !== HF && (uF = FF.multiply(uF, EF.addOrSubtractGF(1, FF.multiply(yF[HF], pF))));
+                UF[ZF] = FF.multiply(LF.evaluateAt(pF), FF.inverse(uF)), 0 !== FF.generatorBase && (UF[ZF] = FF.multiply(UF[ZF], pF))
               }
-              return ck
-            }(ck, Mk[1], nk), Xk = 0; Xk < nk.length; Xk++) {
-            var Uk = Gk.length - 1 - ck.log(nk[Xk]);
-            if (Uk < 0) return null;
-            Gk[Uk] = Qk.addOrSubtractGF(Gk[Uk], ek[Xk])
+              return UF
+            }(UF, AF[1], CF), GF = 0; GF < CF.length; GF++) {
+            var eF = yF.length - 1 - UF.log(CF[GF]);
+            if (eF < 0) return null;
+            yF[eF] = EF.addOrSubtractGF(yF[eF], JF[GF])
           }
-          return Gk
+          return yF
         }
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+      }, function(FF, LF, yF) {
+        Object.defineProperty(LF, "__esModule", {
           value: !0
-        }), mk.VERSIONS = [{
+        }), LF.VERSIONS = [{
           infoBits: null,
           versionNumber: 1,
           alignmentPatternCenters: [],
@@ -9409,421 +9409,421 @@ export const modules = {
             }]
           }]
         }]
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+      }, function(FF, LF, yF) {
+        Object.defineProperty(LF, "__esModule", {
           value: !0
         });
-        var Qk = Gk(0);
+        var EF = yF(0);
 
-        function hk(kk, mk, Gk, Qk) {
-          var hk = kk.x - mk.x + Gk.x - Qk.x,
-            ck = kk.y - mk.y + Gk.y - Qk.y;
-          if (0 === hk && 0 === ck) return {
-            a11: mk.x - kk.x,
-            a12: mk.y - kk.y,
+        function VF(FF, LF, yF, EF) {
+          var VF = FF.x - LF.x + yF.x - EF.x,
+            UF = FF.y - LF.y + yF.y - EF.y;
+          if (0 === VF && 0 === UF) return {
+            a11: LF.x - FF.x,
+            a12: LF.y - FF.y,
             a13: 0,
-            a21: Gk.x - mk.x,
-            a22: Gk.y - mk.y,
+            a21: yF.x - LF.x,
+            a22: yF.y - LF.y,
             a23: 0,
-            a31: kk.x,
-            a32: kk.y,
+            a31: FF.x,
+            a32: FF.y,
             a33: 1
           };
-          var xk = mk.x - Gk.x,
-            Hk = Qk.x - Gk.x,
-            Jk = mk.y - Gk.y,
-            dk = Qk.y - Gk.y,
-            Zk = xk * dk - Hk * Jk,
-            jk = (hk * dk - Hk * ck) / Zk,
-            Mk = (xk * ck - hk * Jk) / Zk;
+          var ZF = LF.x - yF.x,
+            pF = EF.x - yF.x,
+            uF = LF.y - yF.y,
+            HF = EF.y - yF.y,
+            NF = ZF * HF - pF * uF,
+            rF = (VF * HF - pF * UF) / NF,
+            AF = (ZF * UF - VF * uF) / NF;
           return {
-            a11: mk.x - kk.x + jk * mk.x,
-            a12: mk.y - kk.y + jk * mk.y,
-            a13: jk,
-            a21: Qk.x - kk.x + Mk * Qk.x,
-            a22: Qk.y - kk.y + Mk * Qk.y,
-            a23: Mk,
-            a31: kk.x,
-            a32: kk.y,
+            a11: LF.x - FF.x + rF * LF.x,
+            a12: LF.y - FF.y + rF * LF.y,
+            a13: rF,
+            a21: EF.x - FF.x + AF * EF.x,
+            a22: EF.y - FF.y + AF * EF.y,
+            a23: AF,
+            a31: FF.x,
+            a32: FF.y,
             a33: 1
           }
         }
-        mk.extract = function(kk, mk) {
-          for (var Gk, ck, xk = function(kk, mk, Gk, Qk) {
-              var ck = hk(kk, mk, Gk, Qk);
+        LF.extract = function(FF, LF) {
+          for (var yF, UF, ZF = function(FF, LF, yF, EF) {
+              var UF = VF(FF, LF, yF, EF);
               return {
-                a11: ck.a22 * ck.a33 - ck.a23 * ck.a32,
-                a12: ck.a13 * ck.a32 - ck.a12 * ck.a33,
-                a13: ck.a12 * ck.a23 - ck.a13 * ck.a22,
-                a21: ck.a23 * ck.a31 - ck.a21 * ck.a33,
-                a22: ck.a11 * ck.a33 - ck.a13 * ck.a31,
-                a23: ck.a13 * ck.a21 - ck.a11 * ck.a23,
-                a31: ck.a21 * ck.a32 - ck.a22 * ck.a31,
-                a32: ck.a12 * ck.a31 - ck.a11 * ck.a32,
-                a33: ck.a11 * ck.a22 - ck.a12 * ck.a21
+                a11: UF.a22 * UF.a33 - UF.a23 * UF.a32,
+                a12: UF.a13 * UF.a32 - UF.a12 * UF.a33,
+                a13: UF.a12 * UF.a23 - UF.a13 * UF.a22,
+                a21: UF.a23 * UF.a31 - UF.a21 * UF.a33,
+                a22: UF.a11 * UF.a33 - UF.a13 * UF.a31,
+                a23: UF.a13 * UF.a21 - UF.a11 * UF.a23,
+                a31: UF.a21 * UF.a32 - UF.a22 * UF.a31,
+                a32: UF.a12 * UF.a31 - UF.a11 * UF.a32,
+                a33: UF.a11 * UF.a22 - UF.a12 * UF.a21
               }
             }({
               x: 3.5,
               y: 3.5
             }, {
-              x: mk.dimension - 3.5,
+              x: LF.dimension - 3.5,
               y: 3.5
             }, {
-              x: mk.dimension - 6.5,
-              y: mk.dimension - 6.5
+              x: LF.dimension - 6.5,
+              y: LF.dimension - 6.5
             }, {
               x: 3.5,
-              y: mk.dimension - 3.5
-            }), Hk = hk(mk.topLeft, mk.topRight, mk.alignmentPattern, mk.bottomLeft), Jk = (ck = xk, {
-              a11: (Gk = Hk).a11 * ck.a11 + Gk.a21 * ck.a12 + Gk.a31 * ck.a13,
-              a12: Gk.a12 * ck.a11 + Gk.a22 * ck.a12 + Gk.a32 * ck.a13,
-              a13: Gk.a13 * ck.a11 + Gk.a23 * ck.a12 + Gk.a33 * ck.a13,
-              a21: Gk.a11 * ck.a21 + Gk.a21 * ck.a22 + Gk.a31 * ck.a23,
-              a22: Gk.a12 * ck.a21 + Gk.a22 * ck.a22 + Gk.a32 * ck.a23,
-              a23: Gk.a13 * ck.a21 + Gk.a23 * ck.a22 + Gk.a33 * ck.a23,
-              a31: Gk.a11 * ck.a31 + Gk.a21 * ck.a32 + Gk.a31 * ck.a33,
-              a32: Gk.a12 * ck.a31 + Gk.a22 * ck.a32 + Gk.a32 * ck.a33,
-              a33: Gk.a13 * ck.a31 + Gk.a23 * ck.a32 + Gk.a33 * ck.a33
-            }), dk = Qk.BitMatrix.createEmpty(mk.dimension, mk.dimension), Zk = function(kk, mk) {
-              var Gk = Jk.a13 * kk + Jk.a23 * mk + Jk.a33;
+              y: LF.dimension - 3.5
+            }), pF = VF(LF.topLeft, LF.topRight, LF.alignmentPattern, LF.bottomLeft), uF = (UF = ZF, {
+              a11: (yF = pF).a11 * UF.a11 + yF.a21 * UF.a12 + yF.a31 * UF.a13,
+              a12: yF.a12 * UF.a11 + yF.a22 * UF.a12 + yF.a32 * UF.a13,
+              a13: yF.a13 * UF.a11 + yF.a23 * UF.a12 + yF.a33 * UF.a13,
+              a21: yF.a11 * UF.a21 + yF.a21 * UF.a22 + yF.a31 * UF.a23,
+              a22: yF.a12 * UF.a21 + yF.a22 * UF.a22 + yF.a32 * UF.a23,
+              a23: yF.a13 * UF.a21 + yF.a23 * UF.a22 + yF.a33 * UF.a23,
+              a31: yF.a11 * UF.a31 + yF.a21 * UF.a32 + yF.a31 * UF.a33,
+              a32: yF.a12 * UF.a31 + yF.a22 * UF.a32 + yF.a32 * UF.a33,
+              a33: yF.a13 * UF.a31 + yF.a23 * UF.a32 + yF.a33 * UF.a33
+            }), HF = EF.BitMatrix.createEmpty(LF.dimension, LF.dimension), NF = function(FF, LF) {
+              var yF = uF.a13 * FF + uF.a23 * LF + uF.a33;
               return {
-                x: (Jk.a11 * kk + Jk.a21 * mk + Jk.a31) / Gk,
-                y: (Jk.a12 * kk + Jk.a22 * mk + Jk.a32) / Gk
+                x: (uF.a11 * FF + uF.a21 * LF + uF.a31) / yF,
+                y: (uF.a12 * FF + uF.a22 * LF + uF.a32) / yF
               }
-            }, jk = 0; jk < mk.dimension; jk++)
-            for (var Mk = 0; Mk < mk.dimension; Mk++) {
-              var nk = Zk(Mk + .5, jk + .5);
-              dk.set(Mk, jk, kk.get(Math.floor(nk.x), Math.floor(nk.y)))
+            }, rF = 0; rF < LF.dimension; rF++)
+            for (var AF = 0; AF < LF.dimension; AF++) {
+              var CF = NF(AF + .5, rF + .5);
+              HF.set(AF, rF, FF.get(Math.floor(CF.x), Math.floor(CF.y)))
             }
           return {
-            matrix: dk,
-            mappingFunction: Zk
+            matrix: HF,
+            mappingFunction: NF
           }
         }
-      }, function(kk, mk, Gk) {
-        Object.defineProperty(mk, "__esModule", {
+      }, function(FF, LF, yF) {
+        Object.defineProperty(LF, "__esModule", {
           value: !0
         });
-        var Qk = function(kk, mk) {
-          return Math.sqrt(Math.pow(mk.x - kk.x, 2) + Math.pow(mk.y - kk.y, 2))
+        var EF = function(FF, LF) {
+          return Math.sqrt(Math.pow(LF.x - FF.x, 2) + Math.pow(LF.y - FF.y, 2))
         };
 
-        function hk(kk) {
-          return kk.reduce((function(kk, mk) {
-            return kk + mk
+        function VF(FF) {
+          return FF.reduce((function(FF, LF) {
+            return FF + LF
           }))
         }
 
-        function ck(kk, mk, Gk, hk) {
-          var ck, xk, Hk, Jk, dk = [{
-              x: Math.floor(kk.x),
-              y: Math.floor(kk.y)
+        function UF(FF, LF, yF, VF) {
+          var UF, ZF, pF, uF, HF = [{
+              x: Math.floor(FF.x),
+              y: Math.floor(FF.y)
             }],
-            Zk = Math.abs(mk.y - kk.y) > Math.abs(mk.x - kk.x);
-          Zk ? (ck = Math.floor(kk.y), xk = Math.floor(kk.x), Hk = Math.floor(mk.y), Jk = Math.floor(mk.x)) : (ck = Math.floor(kk.x), xk = Math.floor(kk.y), Hk = Math.floor(mk.x), Jk = Math.floor(mk.y));
-          for (var jk = Math.abs(Hk - ck), Mk = Math.abs(Jk - xk), nk = Math.floor(-jk / 2), ek = ck < Hk ? 1 : -1, Xk = xk < Jk ? 1 : -1, Uk = !0, gk = ck, lk = xk; gk !== Hk + ek; gk += ek) {
-            var pk = Zk ? lk : gk,
-              qk = Zk ? gk : lk;
-            if (Gk.get(pk, qk) !== Uk && (Uk = !Uk, dk.push({
-                x: pk,
-                y: qk
-              }), dk.length === hk + 1)) break;
-            if ((nk += Mk) > 0) {
-              if (lk === Jk) break;
-              lk += Xk, nk -= jk
+            NF = Math.abs(LF.y - FF.y) > Math.abs(LF.x - FF.x);
+          NF ? (UF = Math.floor(FF.y), ZF = Math.floor(FF.x), pF = Math.floor(LF.y), uF = Math.floor(LF.x)) : (UF = Math.floor(FF.x), ZF = Math.floor(FF.y), pF = Math.floor(LF.x), uF = Math.floor(LF.y));
+          for (var rF = Math.abs(pF - UF), AF = Math.abs(uF - ZF), CF = Math.floor(-rF / 2), JF = UF < pF ? 1 : -1, GF = ZF < uF ? 1 : -1, eF = !0, bF = UF, vF = ZF; bF !== pF + JF; bF += JF) {
+            var QF = NF ? vF : bF,
+              MF = NF ? bF : vF;
+            if (yF.get(QF, MF) !== eF && (eF = !eF, HF.push({
+                x: QF,
+                y: MF
+              }), HF.length === VF + 1)) break;
+            if ((CF += AF) > 0) {
+              if (vF === uF) break;
+              vF += GF, CF -= rF
             }
           }
-          for (var Ck = [], Rk = 0; Rk < hk; Rk++) dk[Rk] && dk[Rk + 1] ? Ck.push(Qk(dk[Rk], dk[Rk + 1])) : Ck.push(0);
-          return Ck
+          for (var wF = [], aF = 0; aF < VF; aF++) HF[aF] && HF[aF + 1] ? wF.push(EF(HF[aF], HF[aF + 1])) : wF.push(0);
+          return wF
         }
 
-        function xk(kk, mk, Gk, Qk) {
-          var hk, xk = mk.y - kk.y,
-            Hk = mk.x - kk.x,
-            Jk = ck(kk, mk, Gk, Math.ceil(Qk / 2)),
-            dk = ck(kk, {
-              x: kk.x - Hk,
-              y: kk.y - xk
-            }, Gk, Math.ceil(Qk / 2)),
-            Zk = Jk.shift() + dk.shift() - 1;
-          return (hk = dk.concat(Zk)).concat.apply(hk, Jk)
+        function ZF(FF, LF, yF, EF) {
+          var VF, ZF = LF.y - FF.y,
+            pF = LF.x - FF.x,
+            uF = UF(FF, LF, yF, Math.ceil(EF / 2)),
+            HF = UF(FF, {
+              x: FF.x - pF,
+              y: FF.y - ZF
+            }, yF, Math.ceil(EF / 2)),
+            NF = uF.shift() + HF.shift() - 1;
+          return (VF = HF.concat(NF)).concat.apply(VF, uF)
         }
 
-        function Hk(kk, mk) {
-          var Gk = hk(kk) / hk(mk),
-            Qk = 0;
-          return mk.forEach((function(mk, hk) {
-            Qk += Math.pow(kk[hk] - mk * Gk, 2)
+        function pF(FF, LF) {
+          var yF = VF(FF) / VF(LF),
+            EF = 0;
+          return LF.forEach((function(LF, VF) {
+            EF += Math.pow(FF[VF] - LF * yF, 2)
           })), {
-            averageSize: Gk,
-            error: Qk
+            averageSize: yF,
+            error: EF
           }
         }
 
-        function Jk(kk, mk, Gk) {
+        function uF(FF, LF, yF) {
           try {
-            var Qk = xk(kk, {
+            var EF = ZF(FF, {
                 x: -1,
-                y: kk.y
-              }, Gk, mk.length),
-              hk = xk(kk, {
-                x: kk.x,
+                y: FF.y
+              }, yF, LF.length),
+              VF = ZF(FF, {
+                x: FF.x,
                 y: -1
-              }, Gk, mk.length),
-              ck = xk(kk, {
-                x: Math.max(0, kk.x - kk.y) - 1,
-                y: Math.max(0, kk.y - kk.x) - 1
-              }, Gk, mk.length),
-              Jk = xk(kk, {
-                x: Math.min(Gk.width, kk.x + kk.y) + 1,
-                y: Math.min(Gk.height, kk.y + kk.x) + 1
-              }, Gk, mk.length),
-              dk = Hk(Qk, mk),
-              Zk = Hk(hk, mk),
-              jk = Hk(ck, mk),
-              Mk = Hk(Jk, mk),
-              nk = Math.sqrt(dk.error * dk.error + Zk.error * Zk.error + jk.error * jk.error + Mk.error * Mk.error),
-              ek = (dk.averageSize + Zk.averageSize + jk.averageSize + Mk.averageSize) / 4;
-            return nk + (Math.pow(dk.averageSize - ek, 2) + Math.pow(Zk.averageSize - ek, 2) + Math.pow(jk.averageSize - ek, 2) + Math.pow(Mk.averageSize - ek, 2)) / ek
-          } catch (Xk) {
+              }, yF, LF.length),
+              UF = ZF(FF, {
+                x: Math.max(0, FF.x - FF.y) - 1,
+                y: Math.max(0, FF.y - FF.x) - 1
+              }, yF, LF.length),
+              uF = ZF(FF, {
+                x: Math.min(yF.width, FF.x + FF.y) + 1,
+                y: Math.min(yF.height, FF.y + FF.x) + 1
+              }, yF, LF.length),
+              HF = pF(EF, LF),
+              NF = pF(VF, LF),
+              rF = pF(UF, LF),
+              AF = pF(uF, LF),
+              CF = Math.sqrt(HF.error * HF.error + NF.error * NF.error + rF.error * rF.error + AF.error * AF.error),
+              JF = (HF.averageSize + NF.averageSize + rF.averageSize + AF.averageSize) / 4;
+            return CF + (Math.pow(HF.averageSize - JF, 2) + Math.pow(NF.averageSize - JF, 2) + Math.pow(rF.averageSize - JF, 2) + Math.pow(AF.averageSize - JF, 2)) / JF
+          } catch (GF) {
             return 1 / 0
           }
         }
 
-        function dk(kk, mk) {
-          for (var Gk = Math.round(mk.x); kk.get(Gk, Math.round(mk.y));) Gk--;
-          for (var Qk = Math.round(mk.x); kk.get(Qk, Math.round(mk.y));) Qk++;
-          for (var hk = (Gk + Qk) / 2, ck = Math.round(mk.y); kk.get(Math.round(hk), ck);) ck--;
-          for (var xk = Math.round(mk.y); kk.get(Math.round(hk), xk);) xk++;
+        function HF(FF, LF) {
+          for (var yF = Math.round(LF.x); FF.get(yF, Math.round(LF.y));) yF--;
+          for (var EF = Math.round(LF.x); FF.get(EF, Math.round(LF.y));) EF++;
+          for (var VF = (yF + EF) / 2, UF = Math.round(LF.y); FF.get(Math.round(VF), UF);) UF--;
+          for (var ZF = Math.round(LF.y); FF.get(Math.round(VF), ZF);) ZF++;
           return {
-            x: hk,
-            y: (ck + xk) / 2
+            x: VF,
+            y: (UF + ZF) / 2
           }
         }
 
-        function Zk(kk, mk, Gk, ck, Hk) {
-          var dk, Zk, jk;
+        function NF(FF, LF, yF, UF, pF) {
+          var HF, NF, rF;
           try {
-            dk = function(kk, mk, Gk, ck) {
-              var Hk = (hk(xk(kk, Gk, ck, 5)) / 7 + hk(xk(kk, mk, ck, 5)) / 7 + hk(xk(Gk, kk, ck, 5)) / 7 + hk(xk(mk, kk, ck, 5)) / 7) / 4;
-              if (Hk < 1) throw new Error("Invalid module size");
-              var Jk = Math.round(Qk(kk, mk) / Hk),
-                dk = Math.round(Qk(kk, Gk) / Hk),
-                Zk = Math.floor((Jk + dk) / 2) + 7;
-              switch (Zk % 4) {
+            HF = function(FF, LF, yF, UF) {
+              var pF = (VF(ZF(FF, yF, UF, 5)) / 7 + VF(ZF(FF, LF, UF, 5)) / 7 + VF(ZF(yF, FF, UF, 5)) / 7 + VF(ZF(LF, FF, UF, 5)) / 7) / 4;
+              if (pF < 1) throw new Error("Invalid module size");
+              var uF = Math.round(EF(FF, LF) / pF),
+                HF = Math.round(EF(FF, yF) / pF),
+                NF = Math.floor((uF + HF) / 2) + 7;
+              switch (NF % 4) {
                 case 0:
-                  Zk++;
+                  NF++;
                   break;
                 case 2:
-                  Zk--
+                  NF--
               }
               return {
-                dimension: Zk,
-                moduleSize: Hk
+                dimension: NF,
+                moduleSize: pF
               }
-            }(ck, Gk, Hk, kk), Zk = dk.dimension, jk = dk.moduleSize
-          } catch (lk) {
+            }(UF, yF, pF, FF), NF = HF.dimension, rF = HF.moduleSize
+          } catch (vF) {
             return null
           }
-          var Mk = Gk.x - ck.x + Hk.x,
-            nk = Gk.y - ck.y + Hk.y,
-            ek = (Qk(ck, Hk) + Qk(ck, Gk)) / 2 / jk,
-            Xk = 1 - 3 / ek,
-            Uk = {
-              x: ck.x + Xk * (Mk - ck.x),
-              y: ck.y + Xk * (nk - ck.y)
+          var AF = yF.x - UF.x + pF.x,
+            CF = yF.y - UF.y + pF.y,
+            JF = (EF(UF, pF) + EF(UF, yF)) / 2 / rF,
+            GF = 1 - 3 / JF,
+            eF = {
+              x: UF.x + GF * (AF - UF.x),
+              y: UF.y + GF * (CF - UF.y)
             },
-            gk = mk.map((function(mk) {
-              var Gk = (mk.top.startX + mk.top.endX + mk.bottom.startX + mk.bottom.endX) / 4,
-                ck = (mk.top.y + mk.bottom.y + 1) / 2;
-              if (kk.get(Math.floor(Gk), Math.floor(ck))) {
-                var xk = [mk.top.endX - mk.top.startX, mk.bottom.endX - mk.bottom.startX, mk.bottom.y - mk.top.y + 1];
-                return hk(xk), {
-                  x: Gk,
-                  y: ck,
-                  score: Jk({
-                    x: Math.floor(Gk),
-                    y: Math.floor(ck)
-                  }, [1, 1, 1], kk) + Qk({
-                    x: Gk,
-                    y: ck
-                  }, Uk)
+            bF = LF.map((function(LF) {
+              var yF = (LF.top.startX + LF.top.endX + LF.bottom.startX + LF.bottom.endX) / 4,
+                UF = (LF.top.y + LF.bottom.y + 1) / 2;
+              if (FF.get(Math.floor(yF), Math.floor(UF))) {
+                var ZF = [LF.top.endX - LF.top.startX, LF.bottom.endX - LF.bottom.startX, LF.bottom.y - LF.top.y + 1];
+                return VF(ZF), {
+                  x: yF,
+                  y: UF,
+                  score: uF({
+                    x: Math.floor(yF),
+                    y: Math.floor(UF)
+                  }, [1, 1, 1], FF) + EF({
+                    x: yF,
+                    y: UF
+                  }, eF)
                 }
               }
-            })).filter((function(kk) {
-              return !!kk
-            })).sort((function(kk, mk) {
-              return kk.score - mk.score
+            })).filter((function(FF) {
+              return !!FF
+            })).sort((function(FF, LF) {
+              return FF.score - LF.score
             }));
           return {
-            alignmentPattern: ek >= 15 && gk.length ? gk[0] : Uk,
-            dimension: Zk
+            alignmentPattern: JF >= 15 && bF.length ? bF[0] : eF,
+            dimension: NF
           }
         }
-        mk.locate = function(kk) {
-          for (var mk = [], Gk = [], ck = [], xk = [], Hk = function(Qk) {
-              for (var Hk = 0, Jk = !1, dk = [0, 0, 0, 0, 0], Zk = function(mk) {
-                  var ck = kk.get(mk, Qk);
-                  if (ck === Jk) Hk++;
+        LF.locate = function(FF) {
+          for (var LF = [], yF = [], UF = [], ZF = [], pF = function(EF) {
+              for (var pF = 0, uF = !1, HF = [0, 0, 0, 0, 0], NF = function(LF) {
+                  var UF = FF.get(LF, EF);
+                  if (UF === uF) pF++;
                   else {
-                    dk = [dk[1], dk[2], dk[3], dk[4], Hk], Hk = 1, Jk = ck;
-                    var Zk = hk(dk) / 7,
-                      jk = Math.abs(dk[0] - Zk) < Zk && Math.abs(dk[1] - Zk) < Zk && Math.abs(dk[2] - 3 * Zk) < 3 * Zk && Math.abs(dk[3] - Zk) < Zk && Math.abs(dk[4] - Zk) < Zk && !ck,
-                      Mk = hk(dk.slice(-3)) / 3,
-                      nk = Math.abs(dk[2] - Mk) < Mk && Math.abs(dk[3] - Mk) < Mk && Math.abs(dk[4] - Mk) < Mk && ck;
-                    if (jk) {
-                      var ek = mk - dk[3] - dk[4],
-                        Xk = ek - dk[2],
-                        Uk = {
-                          startX: Xk,
-                          endX: ek,
-                          y: Qk
+                    HF = [HF[1], HF[2], HF[3], HF[4], pF], pF = 1, uF = UF;
+                    var NF = VF(HF) / 7,
+                      rF = Math.abs(HF[0] - NF) < NF && Math.abs(HF[1] - NF) < NF && Math.abs(HF[2] - 3 * NF) < 3 * NF && Math.abs(HF[3] - NF) < NF && Math.abs(HF[4] - NF) < NF && !UF,
+                      AF = VF(HF.slice(-3)) / 3,
+                      CF = Math.abs(HF[2] - AF) < AF && Math.abs(HF[3] - AF) < AF && Math.abs(HF[4] - AF) < AF && UF;
+                    if (rF) {
+                      var JF = LF - HF[3] - HF[4],
+                        GF = JF - HF[2],
+                        eF = {
+                          startX: GF,
+                          endX: JF,
+                          y: EF
                         };
-                      (gk = Gk.filter((function(kk) {
-                        return Xk >= kk.bottom.startX && Xk <= kk.bottom.endX || ek >= kk.bottom.startX && Xk <= kk.bottom.endX || Xk <= kk.bottom.startX && ek >= kk.bottom.endX && dk[2] / (kk.bottom.endX - kk.bottom.startX) < 1.5 && dk[2] / (kk.bottom.endX - kk.bottom.startX) > .5
-                      }))).length > 0 ? gk[0].bottom = Uk : Gk.push({
-                        top: Uk,
-                        bottom: Uk
+                      (bF = yF.filter((function(FF) {
+                        return GF >= FF.bottom.startX && GF <= FF.bottom.endX || JF >= FF.bottom.startX && GF <= FF.bottom.endX || GF <= FF.bottom.startX && JF >= FF.bottom.endX && HF[2] / (FF.bottom.endX - FF.bottom.startX) < 1.5 && HF[2] / (FF.bottom.endX - FF.bottom.startX) > .5
+                      }))).length > 0 ? bF[0].bottom = eF : yF.push({
+                        top: eF,
+                        bottom: eF
                       })
                     }
-                    if (nk) {
-                      var gk, lk = mk - dk[4],
-                        pk = lk - dk[3];
-                      Uk = {
-                        startX: pk,
-                        y: Qk,
-                        endX: lk
-                      }, (gk = xk.filter((function(kk) {
-                        return pk >= kk.bottom.startX && pk <= kk.bottom.endX || lk >= kk.bottom.startX && pk <= kk.bottom.endX || pk <= kk.bottom.startX && lk >= kk.bottom.endX && dk[2] / (kk.bottom.endX - kk.bottom.startX) < 1.5 && dk[2] / (kk.bottom.endX - kk.bottom.startX) > .5
-                      }))).length > 0 ? gk[0].bottom = Uk : xk.push({
-                        top: Uk,
-                        bottom: Uk
+                    if (CF) {
+                      var bF, vF = LF - HF[4],
+                        QF = vF - HF[3];
+                      eF = {
+                        startX: QF,
+                        y: EF,
+                        endX: vF
+                      }, (bF = ZF.filter((function(FF) {
+                        return QF >= FF.bottom.startX && QF <= FF.bottom.endX || vF >= FF.bottom.startX && QF <= FF.bottom.endX || QF <= FF.bottom.startX && vF >= FF.bottom.endX && HF[2] / (FF.bottom.endX - FF.bottom.startX) < 1.5 && HF[2] / (FF.bottom.endX - FF.bottom.startX) > .5
+                      }))).length > 0 ? bF[0].bottom = eF : ZF.push({
+                        top: eF,
+                        bottom: eF
                       })
                     }
                   }
-                }, jk = -1; jk <= kk.width; jk++) Zk(jk);
-              mk.push.apply(mk, Gk.filter((function(kk) {
-                return kk.bottom.y !== Qk && kk.bottom.y - kk.top.y >= 2
-              }))), Gk = Gk.filter((function(kk) {
-                return kk.bottom.y === Qk
-              })), ck.push.apply(ck, xk.filter((function(kk) {
-                return kk.bottom.y !== Qk
-              }))), xk = xk.filter((function(kk) {
-                return kk.bottom.y === Qk
+                }, rF = -1; rF <= FF.width; rF++) NF(rF);
+              LF.push.apply(LF, yF.filter((function(FF) {
+                return FF.bottom.y !== EF && FF.bottom.y - FF.top.y >= 2
+              }))), yF = yF.filter((function(FF) {
+                return FF.bottom.y === EF
+              })), UF.push.apply(UF, ZF.filter((function(FF) {
+                return FF.bottom.y !== EF
+              }))), ZF = ZF.filter((function(FF) {
+                return FF.bottom.y === EF
               }))
-            }, jk = 0; jk <= kk.height; jk++) Hk(jk);
-          mk.push.apply(mk, Gk.filter((function(kk) {
-            return kk.bottom.y - kk.top.y >= 2
-          }))), ck.push.apply(ck, xk);
-          var Mk = mk.filter((function(kk) {
-            return kk.bottom.y - kk.top.y >= 2
-          })).map((function(mk) {
-            var Gk = (mk.top.startX + mk.top.endX + mk.bottom.startX + mk.bottom.endX) / 4,
-              Qk = (mk.top.y + mk.bottom.y + 1) / 2;
-            if (kk.get(Math.round(Gk), Math.round(Qk))) {
-              var ck = [mk.top.endX - mk.top.startX, mk.bottom.endX - mk.bottom.startX, mk.bottom.y - mk.top.y + 1],
-                xk = hk(ck) / ck.length;
+            }, rF = 0; rF <= FF.height; rF++) pF(rF);
+          LF.push.apply(LF, yF.filter((function(FF) {
+            return FF.bottom.y - FF.top.y >= 2
+          }))), UF.push.apply(UF, ZF);
+          var AF = LF.filter((function(FF) {
+            return FF.bottom.y - FF.top.y >= 2
+          })).map((function(LF) {
+            var yF = (LF.top.startX + LF.top.endX + LF.bottom.startX + LF.bottom.endX) / 4,
+              EF = (LF.top.y + LF.bottom.y + 1) / 2;
+            if (FF.get(Math.round(yF), Math.round(EF))) {
+              var UF = [LF.top.endX - LF.top.startX, LF.bottom.endX - LF.bottom.startX, LF.bottom.y - LF.top.y + 1],
+                ZF = VF(UF) / UF.length;
               return {
-                score: Jk({
-                  x: Math.round(Gk),
-                  y: Math.round(Qk)
-                }, [1, 1, 3, 1, 1], kk),
-                x: Gk,
-                y: Qk,
-                size: xk
+                score: uF({
+                  x: Math.round(yF),
+                  y: Math.round(EF)
+                }, [1, 1, 3, 1, 1], FF),
+                x: yF,
+                y: EF,
+                size: ZF
               }
             }
-          })).filter((function(kk) {
-            return !!kk
-          })).sort((function(kk, mk) {
-            return kk.score - mk.score
-          })).map((function(kk, mk, Gk) {
-            if (mk > 4) return null;
-            var Qk = Gk.filter((function(kk, Gk) {
-              return mk !== Gk
-            })).map((function(mk) {
+          })).filter((function(FF) {
+            return !!FF
+          })).sort((function(FF, LF) {
+            return FF.score - LF.score
+          })).map((function(FF, LF, yF) {
+            if (LF > 4) return null;
+            var EF = yF.filter((function(FF, yF) {
+              return LF !== yF
+            })).map((function(LF) {
               return {
-                x: mk.x,
-                y: mk.y,
-                score: mk.score + Math.pow(mk.size - kk.size, 2) / kk.size,
-                size: mk.size
+                x: LF.x,
+                y: LF.y,
+                score: LF.score + Math.pow(LF.size - FF.size, 2) / FF.size,
+                size: LF.size
               }
-            })).sort((function(kk, mk) {
-              return kk.score - mk.score
+            })).sort((function(FF, LF) {
+              return FF.score - LF.score
             }));
-            if (Qk.length < 2) return null;
-            var hk = kk.score + Qk[0].score + Qk[1].score;
+            if (EF.length < 2) return null;
+            var VF = FF.score + EF[0].score + EF[1].score;
             return {
-              points: [kk].concat(Qk.slice(0, 2)),
-              score: hk
+              points: [FF].concat(EF.slice(0, 2)),
+              score: VF
             }
-          })).filter((function(kk) {
-            return !!kk
-          })).sort((function(kk, mk) {
-            return kk.score - mk.score
+          })).filter((function(FF) {
+            return !!FF
+          })).sort((function(FF, LF) {
+            return FF.score - LF.score
           }));
-          if (0 === Mk.length) return null;
-          var nk = function(kk, mk, Gk) {
-              var hk, ck, xk, Hk, Jk, dk, Zk, jk = Qk(kk, mk),
-                Mk = Qk(mk, Gk),
-                nk = Qk(kk, Gk);
-              return Mk >= jk && Mk >= nk ? (Jk = (hk = [mk, kk, Gk])[0], dk = hk[1], Zk = hk[2]) : nk >= Mk && nk >= jk ? (Jk = (ck = [kk, mk, Gk])[0], dk = ck[1], Zk = ck[2]) : (Jk = (xk = [kk, Gk, mk])[0], dk = xk[1], Zk = xk[2]), (Zk.x - dk.x) * (Jk.y - dk.y) - (Zk.y - dk.y) * (Jk.x - dk.x) < 0 && (Jk = (Hk = [Zk, Jk])[0], Zk = Hk[1]), {
-                bottomLeft: Jk,
-                topLeft: dk,
-                topRight: Zk
+          if (0 === AF.length) return null;
+          var CF = function(FF, LF, yF) {
+              var VF, UF, ZF, pF, uF, HF, NF, rF = EF(FF, LF),
+                AF = EF(LF, yF),
+                CF = EF(FF, yF);
+              return AF >= rF && AF >= CF ? (uF = (VF = [LF, FF, yF])[0], HF = VF[1], NF = VF[2]) : CF >= AF && CF >= rF ? (uF = (UF = [FF, LF, yF])[0], HF = UF[1], NF = UF[2]) : (uF = (ZF = [FF, yF, LF])[0], HF = ZF[1], NF = ZF[2]), (NF.x - HF.x) * (uF.y - HF.y) - (NF.y - HF.y) * (uF.x - HF.x) < 0 && (uF = (pF = [NF, uF])[0], NF = pF[1]), {
+                bottomLeft: uF,
+                topLeft: HF,
+                topRight: NF
               }
-            }(Mk[0].points[0], Mk[0].points[1], Mk[0].points[2]),
-            ek = nk.topRight,
-            Xk = nk.topLeft,
-            Uk = nk.bottomLeft,
-            gk = Zk(kk, ck, ek, Xk, Uk),
-            lk = [];
-          gk && lk.push({
+            }(AF[0].points[0], AF[0].points[1], AF[0].points[2]),
+            JF = CF.topRight,
+            GF = CF.topLeft,
+            eF = CF.bottomLeft,
+            bF = NF(FF, UF, JF, GF, eF),
+            vF = [];
+          bF && vF.push({
             alignmentPattern: {
-              x: gk.alignmentPattern.x,
-              y: gk.alignmentPattern.y
+              x: bF.alignmentPattern.x,
+              y: bF.alignmentPattern.y
             },
             bottomLeft: {
-              x: Uk.x,
-              y: Uk.y
+              x: eF.x,
+              y: eF.y
             },
-            dimension: gk.dimension,
+            dimension: bF.dimension,
             topLeft: {
-              x: Xk.x,
-              y: Xk.y
+              x: GF.x,
+              y: GF.y
             },
             topRight: {
-              x: ek.x,
-              y: ek.y
+              x: JF.x,
+              y: JF.y
             }
           });
-          var pk = dk(kk, ek),
-            qk = dk(kk, Xk),
-            Ck = dk(kk, Uk),
-            Rk = Zk(kk, ck, pk, qk, Ck);
-          return Rk && lk.push({
+          var QF = HF(FF, JF),
+            MF = HF(FF, GF),
+            wF = HF(FF, eF),
+            aF = NF(FF, UF, QF, MF, wF);
+          return aF && vF.push({
             alignmentPattern: {
-              x: Rk.alignmentPattern.x,
-              y: Rk.alignmentPattern.y
+              x: aF.alignmentPattern.x,
+              y: aF.alignmentPattern.y
             },
             bottomLeft: {
-              x: Ck.x,
-              y: Ck.y
+              x: wF.x,
+              y: wF.y
             },
             topLeft: {
-              x: qk.x,
-              y: qk.y
+              x: MF.x,
+              y: MF.y
             },
             topRight: {
-              x: pk.x,
-              y: pk.y
+              x: QF.x,
+              y: QF.y
             },
-            dimension: Rk.dimension
-          }), 0 === lk.length ? null : lk
+            dimension: aF.dimension
+          }), 0 === vF.length ? null : vF
         }
       }]).default
-    }, kk.exports = mk()
+    }, FF.exports = LF()
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

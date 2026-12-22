@@ -1,80 +1,80 @@
 export const id = 126;
 export const ids = [126];
 export const modules = {
-  10139: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      A: () => xk,
-      e: () => jk,
-      i: () => Uk,
-      k: () => Mk,
-      n: () => Hk,
-      p: () => dk,
-      q: () => Zk,
-      t: () => nk,
-      u: () => gk,
-      w: () => Xk
+  10098: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => rF,
+      c: () => eF,
+      f: () => AF,
+      j: () => pF,
+      l: () => HF,
+      o: () => NF,
+      r: () => CF,
+      t: () => bF,
+      u: () => GF,
+      w: () => ZF
     });
-    var Qk = Gk(450),
-      hk = Gk(7179);
-    const ck = 4;
+    var EF = yF(439),
+      VF = yF(7174);
+    const UF = 4;
 
-    function xk(kk) {
-      return Math.min(kk.winners.length, ck)
+    function ZF(FF) {
+      return Math.min(FF.winners.length, UF)
     }
 
-    function Hk(kk, mk) {
-      var Gk;
-      let hk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const ck = new Set(kk.winnerIndices),
-        xk = new Set(kk.svpIndices),
-        Hk = kk.players.map(((Gk, Hk) => {
-          var Jk;
+    function pF(FF, LF) {
+      var yF;
+      let VF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const UF = new Set(FF.winnerIndices),
+        ZF = new Set(FF.svpIndices),
+        pF = FF.players.map(((yF, pF) => {
+          var uF;
           return {
-            ...Gk,
-            index: Hk,
-            isLocal: null !== mk && Gk.id === mk,
-            isViewer: null !== hk && hk !== mk && Gk.id === hk,
-            won: ck.has(Hk),
-            isMvp: kk.mvpIndex === Hk,
-            isSvp: xk.has(Hk),
-            colour: kk.teams && null !== Gk.team && null !== (Jk = (0, Qk.fb)(Gk.team)) && void 0 !== Jk ? Jk : null
+            ...yF,
+            index: pF,
+            isLocal: null !== LF && yF.id === LF,
+            isViewer: null !== VF && VF !== LF && yF.id === VF,
+            won: UF.has(pF),
+            isMvp: FF.mvpIndex === pF,
+            isSvp: ZF.has(pF),
+            colour: FF.teams && null !== yF.team && null !== (uF = (0, EF.gb)(yF.team)) && void 0 !== uF ? uF : null
           }
         })),
-        dk = null !== (Gk = Hk.find((kk => kk.isLocal))) && void 0 !== Gk ? Gk : null,
-        Zk = kk.teams ? function(kk) {
-          const mk = new Map;
-          for (const Qk of kk) {
-            var Gk;
-            const kk = null !== (Gk = Qk.team) && void 0 !== Gk ? Gk : "";
-            let hk = mk.get(kk);
-            void 0 === hk && (hk = {
-              team: kk,
-              colour: Qk.colour,
+        HF = null !== (yF = pF.find((FF => FF.isLocal))) && void 0 !== yF ? yF : null,
+        NF = FF.teams ? function(FF) {
+          const LF = new Map;
+          for (const EF of FF) {
+            var yF;
+            const FF = null !== (yF = EF.team) && void 0 !== yF ? yF : "";
+            let VF = LF.get(FF);
+            void 0 === VF && (VF = {
+              team: FF,
+              colour: EF.colour,
               won: !1,
               rows: []
-            }, mk.set(kk, hk)), hk.won ||= Qk.won, hk.rows.push(Qk)
+            }, LF.set(FF, VF)), VF.won ||= EF.won, VF.rows.push(EF)
           }
-          return [...mk.values()]
-        }(Hk) : [{
+          return [...LF.values()]
+        }(pF) : [{
           team: "",
           colour: null,
           won: !1,
-          rows: Hk
+          rows: pF
         }];
       return {
-        Ej: kk,
-        result: Jk(kk, dk),
-        rows: Hk,
-        local: dk,
-        groups: Zk,
-        winners: Hk.filter((kk => kk.won && !0 !== kk.left)),
-        winningGroup: kk.teams ? Zk.find((kk => kk.won)) : void 0,
-        advanced: ek(kk, Hk)
+        br: FF,
+        result: uF(FF, HF),
+        rows: pF,
+        local: HF,
+        groups: NF,
+        winners: pF.filter((FF => FF.won && !0 !== FF.left)),
+        winningGroup: FF.teams ? NF.find((FF => FF.won)) : void 0,
+        advanced: JF(FF, pF)
       }
     }
 
-    function Jk(kk, mk) {
-      switch (kk.outcome) {
+    function uF(FF, LF) {
+      switch (FF.outcome) {
         case "coop":
           return "coop";
         case "draw":
@@ -82,489 +82,489 @@ export const modules = {
         case "noWinner":
           return "over";
         case "teamWin":
-          return null === mk ? "over" : mk.won ? "victory" : "defeat"
+          return null === LF ? "over" : LF.won ? "victory" : "defeat"
       }
     }
 
-    function dk(kk) {
-      return kk.players.some((kk => null !== kk.place))
+    function HF(FF) {
+      return FF.players.some((FF => null !== FF.place))
     }
 
-    function Zk(kk) {
-      var mk;
-      return !0 === kk.left ? kk.index + 1 : null !== (mk = kk.place) && void 0 !== mk ? mk : kk.index + 1
+    function NF(FF) {
+      var LF;
+      return !0 === FF.left ? FF.index + 1 : null !== (LF = FF.place) && void 0 !== LF ? LF : FF.index + 1
     }
-    const jk = {
+    const rF = {
       ids: [],
       byId: {},
       localId: null
     };
 
-    function Mk(kk, mk) {
-      var Gk, Qk;
-      const ck = null === (Gk = mk[kk.id]) || void 0 === Gk ? void 0 : Gk.cosmetics;
-      return ck ? Object.entries((0, hk.p)(ck)) : null !== (Qk = kk.cosmetics) && void 0 !== Qk ? Qk : []
+    function AF(FF, LF) {
+      var yF, EF;
+      const UF = null === (yF = LF[FF.id]) || void 0 === yF ? void 0 : yF.cosmetics;
+      return UF ? Object.entries((0, VF.j)(UF)) : null !== (EF = FF.cosmetics) && void 0 !== EF ? EF : []
     }
 
-    function nk(kk, mk) {
-      var Gk;
-      const Qk = null === (Gk = mk[kk.id]) || void 0 === Gk ? void 0 : Gk.cosmetics;
-      return Qk || (void 0 !== kk.cosmetics ? Object.fromEntries(kk.cosmetics) : void 0)
+    function CF(FF, LF) {
+      var yF;
+      const EF = null === (yF = LF[FF.id]) || void 0 === yF ? void 0 : yF.cosmetics;
+      return EF || (void 0 !== FF.cosmetics ? Object.fromEntries(FF.cosmetics) : void 0)
     }
 
-    function ek(kk, mk) {
-      return kk.advanced.map((kk => ({
-        ...kk,
-        columns: kk.columns.filter((kk => mk.some((mk => {
-          var Gk;
-          return 0 !== (null !== (Gk = mk.stats[kk.key]) && void 0 !== Gk ? Gk : 0)
+    function JF(FF, LF) {
+      return FF.advanced.map((FF => ({
+        ...FF,
+        columns: FF.columns.filter((FF => LF.some((LF => {
+          var yF;
+          return 0 !== (null !== (yF = LF.stats[FF.key]) && void 0 !== yF ? yF : 0)
         }))))
-      }))).filter((kk => kk.columns.length > 0))
+      }))).filter((FF => FF.columns.length > 0))
     }
 
-    function Xk(kk) {
-      var mk;
-      const Gk = null === (mk = kk.winningGroup) || void 0 === mk ? void 0 : mk.rows;
-      return kk.groups.every((kk => 1 === kk.rows.length)) && 1 === (null === Gk || void 0 === Gk ? void 0 : Gk.length) && !0 !== Gk[0].left ? Gk[0] : void 0
+    function GF(FF) {
+      var LF;
+      const yF = null === (LF = FF.winningGroup) || void 0 === LF ? void 0 : LF.rows;
+      return FF.groups.every((FF => 1 === FF.rows.length)) && 1 === (null === yF || void 0 === yF ? void 0 : yF.length) && !0 !== yF[0].left ? yF[0] : void 0
     }
-    const Uk = 3e3;
+    const eF = 3e3;
 
-    function gk(kk) {
-      return "coop" !== kk.outcome
+    function bF(FF) {
+      return "coop" !== FF.outcome
     }
   },
-  10156: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk
+  10116: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => ZF
     });
-    var Qk = Gk(7822);
-    const hk = 3,
-      ck = Jk((0, Qk.d)("#35436e"));
+    var EF = yF(7791);
+    const VF = 3,
+      UF = uF((0, EF.c)("#35436e"));
 
-    function xk(kk) {
-      const mk = (0, Qk.d)(kk);
-      if (Hk(mk)) return kk;
-      for (let Gk = 5; Gk < 100; Gk += 5) {
-        const kk = (0, Qk.d)((0, Qk.h)(mk.map((kk => kk + (255 - kk) * Gk / 100))));
-        if (Hk(kk)) return (0, Qk.h)(kk)
+    function ZF(FF) {
+      const LF = (0, EF.c)(FF);
+      if (pF(LF)) return FF;
+      for (let yF = 5; yF < 100; yF += 5) {
+        const FF = (0, EF.c)((0, EF.g)(LF.map((FF => FF + (255 - FF) * yF / 100))));
+        if (pF(FF)) return (0, EF.g)(FF)
       }
       return "#ffffff"
     }
 
-    function Hk(kk) {
-      return mk = Jk(kk), Gk = ck, (Math.max(mk, Gk) + .05) / (Math.min(mk, Gk) + .05) >= hk;
-      var mk, Gk
+    function pF(FF) {
+      return LF = uF(FF), yF = UF, (Math.max(LF, yF) + .05) / (Math.min(LF, yF) + .05) >= VF;
+      var LF, yF
     }
 
-    function Jk(kk) {
-      const [mk, Gk, Qk] = kk.map((kk => {
-        const mk = kk / 255;
-        return mk <= .03928 ? mk / 12.92 : ((mk + .055) / 1.055) ** 2.4
+    function uF(FF) {
+      const [LF, yF, EF] = FF.map((FF => {
+        const LF = FF / 255;
+        return LF <= .03928 ? LF / 12.92 : ((LF + .055) / 1.055) ** 2.4
       }));
-      return .2126 * mk + .7152 * Gk + .0722 * Qk
+      return .2126 * LF + .7152 * yF + .0722 * EF
     }
   },
-  10241: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      g: () => Jk,
-      e: () => dk
+  10192: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => uF,
+      c: () => HF
     });
-    var Qk = Gk(7534),
-      hk = Gk(1424),
-      ck = Gk(1913),
-      xk = Gk(6983),
-      Hk = Gk(1322);
+    var EF = yF(7540),
+      VF = yF(1469),
+      UF = yF(1936),
+      ZF = yF(7023),
+      pF = yF(1343);
 
-    function Jk(kk) {
+    function uF(FF) {
       let {
-        title: mk,
-        owner: Gk,
-        goBack: Jk,
-        children: dk
-      } = kk;
+        title: LF,
+        owner: yF,
+        goBack: uF,
+        children: HF
+      } = FF;
       const {
-        t: Zk
-      } = (0, hk.F)();
-      return (0, xk.c)(Jk), (0, Hk.jsxs)("div", {
+        t: NF
+      } = (0, VF.H)();
+      return (0, ZF.b)(uF), (0, pF.jsxs)("div", {
         className: "MatchListPage",
-        children: [(0, Hk.jsx)("div", {
+        children: [(0, pF.jsx)("div", {
           className: "MatchListPageBackground",
-          children: (0, Hk.jsx)("div", {
+          children: (0, pF.jsx)("div", {
             className: "MatchListPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${Qk})`
+              backgroundImage: `url(${EF})`
             }
           })
-        }), (0, Hk.jsx)("div", {
+        }), (0, pF.jsx)("div", {
           className: "MatchListPageHeader",
-          children: (0, Hk.jsx)(ck.b, {
-            onClick: Jk,
-            children: Zk("general:back")
+          children: (0, pF.jsx)(UF.c, {
+            onClick: uF,
+            children: NF("general:back")
           })
-        }), (0, Hk.jsxs)("div", {
+        }), (0, pF.jsxs)("div", {
           className: "MatchListPageBody",
-          children: [(0, Hk.jsxs)("h1", {
+          children: [(0, pF.jsxs)("h1", {
             className: "MatchListPageTitle FullyFancyText",
-            children: [mk, null !== Gk && (0, Hk.jsx)("span", {
+            children: [LF, null !== yF && (0, pF.jsx)("span", {
               className: "MatchListPageOwner SmallTextLight",
-              children: Gk
+              children: yF
             })]
-          }), dk]
+          }), HF]
         })]
       })
     }
 
-    function dk(kk) {
+    function HF(FF) {
       let {
-        children: mk
-      } = kk;
-      return (0, Hk.jsx)("div", {
+        children: LF
+      } = FF;
+      return (0, pF.jsx)("div", {
         className: "MatchListPageMessage",
-        children: mk
+        children: LF
       })
     }
   },
-  10256: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => nk,
-      e: () => Xk,
-      h: () => ek
+  10205: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => CF,
+      h: () => GF,
+      l: () => JF
     });
-    Gk(10118);
-    var Qk = Gk(68),
-      hk = Gk(10236),
-      ck = Gk(1424),
-      xk = Gk(1757),
-      Hk = Gk(1935),
-      Jk = Gk(1913),
-      dk = Gk(1807),
-      Zk = Gk(10216),
-      jk = Gk(10211),
-      Mk = Gk(1322);
+    yF(10084);
+    var EF = yF(70),
+      VF = yF(10183),
+      UF = yF(1469),
+      ZF = yF(1789),
+      pF = yF(1965),
+      uF = yF(1936),
+      HF = yF(1824),
+      NF = yF(10172),
+      rF = yF(10166),
+      AF = yF(1343);
 
-    function nk(kk) {
+    function CF(FF) {
       let {
-        clips: mk,
-        saver: Gk,
-        goTo: xk,
-        openFullList: Jk
-      } = kk;
+        clips: LF,
+        saver: yF,
+        goTo: ZF,
+        openFullList: uF
+      } = FF;
       const {
-        t: dk
-      } = (0, ck.F)(), [Zk, jk] = (0, Qk.useState)(!1), nk = ek(mk);
-      if (0 === nk.length) return null;
-      const Uk = nk.length > hk.g && !Zk;
-      return (0, Mk.jsxs)("div", {
+        t: HF
+      } = (0, UF.H)(), [NF, rF] = (0, EF.useState)(!1), CF = JF(LF);
+      if (0 === CF.length) return null;
+      const eF = CF.length > VF.f && !NF;
+      return (0, AF.jsxs)("div", {
         className: "ProfileMatchList PlayerProfileSavedMatches",
-        children: [(0, Mk.jsx)("div", {
+        children: [(0, AF.jsx)("div", {
           className: "ProfileMatchListTitle SmallTextBold",
-          children: dk("matchHistory:savedMatches")
-        }), (0, Mk.jsx)(Xk, {
-          clips: Uk ? nk.slice(0, hk.g) : nk,
-          saver: Gk,
-          goTo: xk
-        }), Uk && (0, Mk.jsx)("button", {
+          children: HF("matchHistory:savedMatches")
+        }), (0, AF.jsx)(GF, {
+          clips: eF ? CF.slice(0, VF.f) : CF,
+          saver: yF,
+          goTo: ZF
+        }), eF && (0, AF.jsx)("button", {
           type: "button",
           className: "ProfileMatchListSeeMore SmallTextBold",
           onClick: () => {
-            null === Jk ? jk(!0) : Jk()
+            null === uF ? rF(!0) : uF()
           },
-          ...(0, Hk.getAnalyticsClickAttributes)({
+          ...(0, pF.getAnalyticsClickAttributes)({
             id: "profile.saved_matches_see_more"
           }),
-          children: dk("matchHistory:seeMore")
+          children: HF("matchHistory:seeMore")
         })]
       })
     }
 
-    function ek(kk) {
+    function JF(FF) {
       const {
-        removed: mk
-      } = (0, Zk.l)();
-      return kk.filter((kk => !mk.has(kk.key)))
+        removed: LF
+      } = (0, NF.i)();
+      return FF.filter((FF => !LF.has(FF.key)))
     }
 
-    function Xk(kk) {
+    function GF(FF) {
       let {
-        clips: mk,
-        saver: Gk,
-        goTo: hk
-      } = kk;
+        clips: LF,
+        saver: yF,
+        goTo: VF
+      } = FF;
       const {
-        t: nk,
-        selectedLanguage: ek
-      } = (0, ck.F)(), [Xk, Uk] = (0, Qk.useState)(new Set), [gk] = (0, Qk.useState)(Date.now), lk = (0, ck.o)(ek.code, "homePage:profileTimeAgo");
-      return (0, Mk.jsx)("div", {
+        t: CF,
+        selectedLanguage: JF
+      } = (0, UF.H)(), [GF, eF] = (0, EF.useState)(new Set), [bF] = (0, EF.useState)(Date.now), vF = (0, UF.q)(JF.code, "homePage:profileTimeAgo");
+      return (0, AF.jsx)("div", {
         className: "MatchHistoryRows",
-        children: mk.map((kk => {
-          const mk = (0, jk.w)(kk.game);
-          return (0, Mk.jsxs)("div", {
+        children: LF.map((FF => {
+          const LF = (0, rF.t)(FF.game);
+          return (0, AF.jsxs)("div", {
             className: "SavedMatchRow",
-            children: [(0, Mk.jsxs)("button", {
+            children: [(0, AF.jsxs)("button", {
               type: "button",
               className: "MatchHistoryRow Result-none",
               onClick: () => {
-                hk((0, jk.B)(kk.key, kk.game))
+                VF((0, rF.B)(FF.key, FF.game))
               },
-              ...(0, Hk.getAnalyticsClickAttributes)({
+              ...(0, pF.getAnalyticsClickAttributes)({
                 id: "profile.watch_saved_match",
-                value: kk.game
+                value: FF.game
               }),
-              children: [(0, Mk.jsx)(dk.c, {
+              children: [(0, AF.jsx)(HF.b, {
                 name: "play",
                 className: "SavedMatchRowPlay"
-              }), (0, Mk.jsxs)("span", {
+              }), (0, AF.jsxs)("span", {
                 className: "MatchHistoryRowMain",
-                children: [(0, Mk.jsx)("span", {
+                children: [(0, AF.jsx)("span", {
                   className: "MatchHistoryRowTop",
-                  children: null === mk ? kk.game : nk(mk)
-                }), (0, Mk.jsx)("span", {
+                  children: null === LF ? FF.game : CF(LF)
+                }), (0, AF.jsx)("span", {
                   className: "MatchHistoryRowInfo SmallTextLight",
-                  children: nk("homePage:profileTimeAgo", {
-                    time: (0, jk.D)(lk, kk.at, gk)
+                  children: CF("homePage:profileTimeAgo", {
+                    time: (0, rF.E)(vF, FF.at, bF)
                   })
                 })]
-              }), (0, Mk.jsx)("span", {
+              }), (0, AF.jsx)("span", {
                 className: "VisuallyHidden",
-                children: nk("matchHistory:watch")
+                children: CF("matchHistory:watch")
               })]
-            }), null !== Gk && (0, Mk.jsx)(Jk.S, {
+            }), null !== yF && (0, AF.jsx)(uF.I, {
               className: "SavedMatchRowRemove",
-              ariaLabel: nk("matchHistory:removeSaved"),
-              title: nk("matchHistory:removeSaved"),
+              ariaLabel: CF("matchHistory:removeSaved"),
+              title: CF("matchHistory:removeSaved"),
               padDestructive: !0,
-              loading: Xk.has(kk.clipId),
+              loading: GF.has(FF.clipId),
               onClick: () => {
-                !async function(kk, mk) {
+                !async function(FF, LF) {
                   const {
-                    clipId: Gk
-                  } = mk;
-                  if (!0 !== await xk.NotificationProvider.showPromptPopup({
+                    clipId: yF
+                  } = LF;
+                  if (!0 !== await ZF.NotificationProvider.showPromptPopup({
                       title: "matchHistory:removeSavedConfirm",
                       confirmText: "matchHistory:removeSaved",
                       cancelText: "general:cancel",
                       tone: "destructive"
                     }).getResult()) return;
-                  Uk((kk => new Set([...kk, Gk])));
-                  const Qk = await kk.remove(Gk);
-                  Uk((kk => {
-                    const mk = new Set(kk);
-                    return mk.delete(Gk), mk
-                  })), Qk ? (0, Zk.g)(mk.key) : xk.NotificationProvider.showAlertPopup({
+                  eF((FF => new Set([...FF, yF])));
+                  const EF = await FF.remove(yF);
+                  eF((FF => {
+                    const LF = new Set(FF);
+                    return LF.delete(yF), LF
+                  })), EF ? (0, NF.d)(LF.key) : ZF.NotificationProvider.showAlertPopup({
                     title: "matchHistory:removeSavedFailed",
                     confirmText: "general:ok"
                   })
-                }(Gk, kk)
+                }(yF, FF)
               },
               analyticsClick: {
                 id: "profile.remove_saved_match",
-                value: kk.game
+                value: FF.game
               },
-              children: (0, Mk.jsx)(dk.c, {
+              children: (0, AF.jsx)(HF.b, {
                 name: "trash-can"
               })
             })]
-          }, kk.clipId)
+          }, FF.clipId)
         }))
       })
     }
   },
-  10250: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      default: () => Ck
+  10201: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      default: () => wF
     });
-    Gk(10118);
-    var Qk = Gk(68),
-      hk = Gk(1991),
-      ck = Gk(10216),
-      xk = Gk(2579),
-      Hk = Gk(1298),
-      Jk = Gk(1424),
-      dk = Gk(1807),
-      Zk = Gk(1922),
-      jk = Gk(1976),
-      Mk = Gk(1913),
-      nk = Gk(1355),
-      ek = Gk(4941),
-      Xk = Gk(10241),
-      Uk = Gk(7555),
-      gk = Gk(10247),
-      lk = Gk(10211),
-      pk = Gk(10256),
-      qk = Gk(1322);
+    yF(10084);
+    var EF = yF(70),
+      VF = yF(2014),
+      UF = yF(10172),
+      ZF = yF(2639),
+      pF = yF(1309),
+      uF = yF(1469),
+      HF = yF(1824),
+      NF = yF(1945),
+      rF = yF(2001),
+      AF = yF(1936),
+      CF = yF(1374),
+      JF = yF(4903),
+      GF = yF(10192),
+      eF = yF(7556),
+      bF = yF(10194),
+      vF = yF(10166),
+      QF = yF(10205),
+      MF = yF(1343);
 
-    function Ck() {
-      var kk;
+    function wF() {
+      var FF;
       const {
-        t: mk
-      } = (0, Jk.F)(), Gk = (0, jk.useNavigatePreserveSearch)(), Ck = (0, hk.n)(), {
-        urlId: Rk = ""
-      } = (0, hk.v)(), {
-        userContext: Pk,
-        isUserContextUpdating: Lk
-      } = (0, nk.b)(), [ik, Ik] = (0, Qk.useState)({
+        t: LF
+      } = (0, uF.H)(), yF = (0, rF.useNavigatePreserveSearch)(), wF = (0, VF.l)(), {
+        urlId: aF = ""
+      } = (0, VF.s)(), {
+        userContext: RF,
+        isUserContextUpdating: qF
+      } = (0, CF.e)(), [gF, fF] = (0, EF.useState)({
         status: "loading"
-      }), [Tk, vk] = (0, Qk.useState)(0), Sk = (0, ck.l)().version, uk = (0, Qk.useRef)(null);
-      (0, Qk.useEffect)((() => {
-        xk.gameBridge.send("leaveGame", {
+      }), [tF, XF] = (0, EF.useState)(0), kF = (0, UF.i)().version, PF = (0, EF.useRef)(null);
+      (0, EF.useEffect)((() => {
+        ZF.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), Hk.f.close({
+        }), pF.e.close({
           gameState: "landingPage"
         })
-      }), [Ck.key]), (0, Qk.useEffect)((() => {
-        if (Lk) return void(uk.current = null);
-        let kk = !1;
-        const mk = uk.current,
-          Gk = null !== mk && mk.urlId === Rk && mk.userContext === Pk && mk.attempt === Tk;
-        return uk.current = {
-          urlId: Rk,
-          userContext: Pk,
-          attempt: Tk
-        }, Ik((kk => Gk && "loaded" === kk.status ? kk : {
+      }), [wF.key]), (0, EF.useEffect)((() => {
+        if (qF) return void(PF.current = null);
+        let FF = !1;
+        const LF = PF.current,
+          yF = null !== LF && LF.urlId === aF && LF.userContext === RF && LF.attempt === tF;
+        return PF.current = {
+          urlId: aF,
+          userContext: RF,
+          attempt: tF
+        }, fF((FF => yF && "loaded" === FF.status ? FF : {
           status: "loading"
-        })), Sk > 0 && ek.d.invalidate({
-          urlId: Rk
-        }), ek.d.get(Pk, {
-          urlId: Rk
-        }).then((mk => {
-          kk || Ik({
+        })), kF > 0 && JF.b.invalidate({
+          urlId: aF
+        }), JF.b.get(RF, {
+          urlId: aF
+        }).then((LF => {
+          FF || fF({
             status: "loaded",
-            profile: mk
+            profile: LF
           })
-        }), (mk => {
-          console.warn("Failed to load the profile of a Saved matches page", mk), kk || Ik((kk => Gk && "loaded" === kk.status ? kk : {
+        }), (LF => {
+          console.warn("Failed to load the profile of a Saved matches page", LF), FF || fF((FF => yF && "loaded" === FF.status ? FF : {
             status: "failed"
           }))
         })), () => {
-          kk = !0
+          FF = !0
         }
-      }), [Rk, Pk, Lk, Tk, Sk]);
-      const Dk = "loaded" !== ik.status || Lk ? null : ik.profile,
-        ak = null !== (kk = null === Dk || void 0 === Dk ? void 0 : Dk.player.name) && void 0 !== kk ? kk : null,
-        wk = null !== ak && Pk.getPlayerName().toLowerCase() === ak.toLowerCase(),
-        Ek = null === Dk ? null : (0, lk.J)(Dk),
-        Yk = (0, pk.h)(null !== Ek && void 0 !== Ek ? Ek : []),
-        Ok = (0, Uk.e)(Ck.pathname);
-      return (0, qk.jsxs)(Xk.g, {
-        title: mk("matchHistory:savedMatches"),
-        owner: null === ak || wk ? null : ak,
+      }), [aF, RF, qF, tF, kF]);
+      const nF = "loaded" !== gF.status || qF ? null : gF.profile,
+        IF = null !== (FF = null === nF || void 0 === nF ? void 0 : nF.player.name) && void 0 !== FF ? FF : null,
+        DF = null !== IF && RF.getPlayerName().toLowerCase() === IF.toLowerCase(),
+        WF = null === nF ? null : (0, vF.N)(nF),
+        KF = (0, QF.l)(null !== WF && void 0 !== WF ? WF : []),
+        cF = (0, eF.h)(wF.pathname);
+      return (0, MF.jsxs)(GF.e, {
+        title: LF("matchHistory:savedMatches"),
+        owner: null === IF || DF ? null : IF,
         goBack: () => {
-          const kk = (0, jk.getPreviousLocation)();
-          Lk ? (0, jk.navigateToHomePage)() : null === kk || kk.startsWith("/play") ? Gk(Ok) : Gk(-1)
+          const FF = (0, rF.getPreviousLocation)();
+          qF ? (0, rF.navigateToHomePage)() : null === FF || FF.startsWith("/play") ? yF(cF) : yF(-1)
         },
-        children: ["failed" === ik.status && (0, qk.jsxs)(Xk.e, {
-          children: [(0, qk.jsx)(dk.c, {
+        children: ["failed" === gF.status && (0, MF.jsxs)(GF.c, {
+          children: [(0, MF.jsx)(HF.b, {
             name: "face-dizzy"
-          }), (0, qk.jsx)("div", {
-            children: mk("matchHistory:loadFailed")
-          }), (0, qk.jsx)(Mk.d, {
+          }), (0, MF.jsx)("div", {
+            children: LF("matchHistory:loadFailed")
+          }), (0, MF.jsx)(AF.d, {
             onClick: () => {
-              vk(Tk + 1)
+              XF(tF + 1)
             },
-            children: mk("general:tryAgain")
+            children: LF("general:tryAgain")
           })]
-        }), "failed" !== ik.status && null === Dk && (0, qk.jsx)(Xk.e, {
-          children: (0, qk.jsx)(Zk.b, {})
-        }), null !== Dk && !0 === Dk.savedMatchesHidden && (0, qk.jsx)("div", {
+        }), "failed" !== gF.status && null === nF && (0, MF.jsx)(GF.c, {
+          children: (0, MF.jsx)(NF.c, {})
+        }), null !== nF && !0 === nF.savedMatchesHidden && (0, MF.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: mk("matchHistory:hidden", {
-            name: Dk.player.name
+          children: LF("matchHistory:hidden", {
+            name: nF.player.name
           })
-        }), null !== Dk && !0 !== Dk.savedMatchesHidden && 0 === Yk.length && (0, qk.jsx)("div", {
+        }), null !== nF && !0 !== nF.savedMatchesHidden && 0 === KF.length && (0, MF.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: mk("matchHistory:savedEmpty")
-        }), Yk.length > 0 && (0, qk.jsx)(pk.e, {
-          clips: Yk,
-          saver: wk ? gk.i : null,
-          goTo: Gk
-        }, `${Rk}:${String(wk)}`)]
+          children: LF("matchHistory:savedEmpty")
+        }), KF.length > 0 && (0, MF.jsx)(QF.h, {
+          clips: KF,
+          saver: DF ? bF.d : null,
+          goTo: yF
+        }, `${aF}:${String(DF)}`)]
       })
     }
   },
-  10163: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => ek,
-      e: () => nk,
-      i: () => Mk,
-      m: () => Zk,
-      n: () => jk
+  10128: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => JF,
+      g: () => CF,
+      k: () => AF,
+      m: () => NF,
+      o: () => rF
     });
-    var Qk = Gk(10177),
-      hk = Gk(730),
-      ck = Gk(1958),
-      xk = Gk(119),
-      Hk = Gk(1362),
-      Jk = Gk(10170);
-    const dk = "~potg";
+    var EF = yF(10135),
+      VF = yF(683),
+      UF = yF(1984),
+      ZF = yF(113),
+      pF = yF(1379),
+      uF = yF(10131);
+    const HF = "~potg";
 
-    function Zk(kk, mk) {
-      return "start" === mk.from ? kk : null !== mk.followEntityId && Qk.b.test(mk.followEntityId) ? `${kk}${dk}~${mk.followEntityId}` : `${kk}${dk}`
+    function NF(FF, LF) {
+      return "start" === LF.from ? FF : null !== LF.followEntityId && EF.e.test(LF.followEntityId) ? `${FF}${HF}~${LF.followEntityId}` : `${FF}${HF}`
     }
 
-    function jk() {
-      const kk = xk.currentUrl.getSearchParam(xk.MATCH_REPLAY_PARAM);
-      return null === kk ? null : (xk.currentUrl.removeSearchParam(xk.MATCH_REPLAY_PARAM), function(kk) {
-        const mk = kk.indexOf(dk),
-          Gk = mk < 0 ? kk : kk.slice(0, mk);
-        if (!(0, Qk.k)(Gk)) return null;
-        if (mk < 0) return {
-          key: Gk,
+    function rF() {
+      const FF = ZF.currentUrl.getSearchParam(ZF.MATCH_REPLAY_PARAM);
+      return null === FF ? null : (ZF.currentUrl.removeSearchParam(ZF.MATCH_REPLAY_PARAM), function(FF) {
+        const LF = FF.indexOf(HF),
+          yF = LF < 0 ? FF : FF.slice(0, LF);
+        if (!(0, EF.l)(yF)) return null;
+        if (LF < 0) return {
+          key: yF,
           start: {
             from: "start"
           }
         };
-        const hk = kk.slice(mk + dk.length);
-        return "" === hk || hk.startsWith("~") ? {
-          key: Gk,
+        const VF = FF.slice(LF + HF.length);
+        return "" === VF || VF.startsWith("~") ? {
+          key: yF,
           start: {
             from: "playOfTheGame",
-            followEntityId: Qk.b.test(hk.slice(1)) ? hk.slice(1) : null
+            followEntityId: EF.e.test(VF.slice(1)) ? VF.slice(1) : null
           }
         } : null
-      }(kk))
+      }(FF))
     }
 
-    function Mk() {
-      return xk.currentUrl.getSearchParam(xk.MATCH_REPLAY_PARAM)
+    function AF() {
+      return ZF.currentUrl.getSearchParam(ZF.MATCH_REPLAY_PARAM)
     }
 
-    function nk(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Mk();
-      if (null === mk) return kk;
-      const Gk = new URL(kk, window.location.origin);
-      return Gk.searchParams.set(xk.MATCH_REPLAY_PARAM, mk), Gk.pathname + Gk.search + Gk.hash
+    function CF(FF) {
+      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AF();
+      if (null === LF) return FF;
+      const yF = new URL(FF, window.location.origin);
+      return yF.searchParams.set(ZF.MATCH_REPLAY_PARAM, LF), yF.pathname + yF.search + yF.hash
     }
-    async function ek(kk) {
-      (0, Jk.k)(Jk.c.matchDownloading);
+    async function JF(FF) {
+      (0, uF.g)(uF.b.matchDownloading);
       try {
         return {
-          bytes: await ck.b.getMatchReplay(await Hk.userContextManager.getCurrentUserContext(), kk),
+          bytes: await UF.b.getMatchReplay(await pF.userContextManager.getCurrentUserContext(), FF),
           source: {
-            fileName: kk.slice(kk.lastIndexOf("/") + 1),
-            matchKey: kk
+            fileName: FF.slice(FF.lastIndexOf("/") + 1),
+            matchKey: FF
           }
         }
-      } catch (mk) {
-        const kk = mk instanceof hk.b && 435 === mk.httpCode && (0, Qk.i)(mk.responseBody) ? Jk.c.matchNotKept : Jk.c.matchDownloadFailed;
-        throw new Error(kk.text, {
-          cause: mk
+      } catch (LF) {
+        const FF = LF instanceof VF.d && 435 === LF.httpCode && (0, EF.k)(LF.responseBody) ? uF.b.matchNotKept : uF.b.matchDownloadFailed;
+        throw new Error(FF.text, {
+          cause: LF
         })
       } finally {
-        (0, Jk.g)(Jk.c.matchDownloading)
+        (0, uF.e)(uF.b.matchDownloading)
       }
     }
   },
-  10170: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk,
-      g: () => dk,
-      k: () => Zk,
-      n: () => Jk
+  10131: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => ZF,
+      e: () => HF,
+      g: () => NF,
+      j: () => uF
     });
-    var Qk = Gk(27);
-    const hk = 1500,
-      ck = 1e3,
-      xk = {
+    var EF = yF(22);
+    const VF = 1500,
+      UF = 1e3,
+      ZF = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -673,71 +673,71 @@ export const modules = {
           type: "Error"
         }
       },
-      Hk = new Set(Object.values(xk).filter((kk => "Error" === kk.type)).map((kk => kk.text)));
+      pF = new Set(Object.values(ZF).filter((FF => "Error" === FF.type)).map((FF => FF.text)));
 
-    function Jk(kk) {
-      return kk instanceof Error && Hk.has(kk.message) ? kk.message : void 0
+    function uF(FF) {
+      return FF instanceof Error && pF.has(FF.message) ? FF.message : void 0
     }
 
-    function dk(kk) {
-      Qk.l.Ij("hideBottomMessage", kk.text)
+    function HF(FF) {
+      EF.j.Hr("hideBottomMessage", FF.text)
     }
 
-    function Zk(kk) {
-      var mk;
-      const Gk = null !== (mk = kk.timeoutMs) && void 0 !== mk ? mk : "Error" === kk.type ? hk : ck;
-      Qk.l.Ij("showBottomMessage", {
-        message: kk.text,
-        timeoutLength: Gk,
-        type: kk.type
+    function NF(FF) {
+      var LF;
+      const yF = null !== (LF = FF.timeoutMs) && void 0 !== LF ? LF : "Error" === FF.type ? VF : UF;
+      EF.j.Hr("showBottomMessage", {
+        message: FF.text,
+        timeoutLength: yF,
+        type: FF.type
       })
     }
   },
-  7822: (kk, mk, Gk) => {
-    function Qk(kk) {
-      return `#${[0,1,2].map((mk=>Math.round(Math.min(255,Math.max(0,kk[mk]))).toString(16).padStart(2,"0"))).join("")}`
+  7791: (FF, LF, yF) => {
+    function EF(FF) {
+      return `#${[0,1,2].map((LF=>Math.round(Math.min(255,Math.max(0,FF[LF]))).toString(16).padStart(2,"0"))).join("")}`
     }
 
-    function hk(kk) {
-      return [parseInt(kk.slice(1, 3), 16), parseInt(kk.slice(3, 5), 16), parseInt(kk.slice(5, 7), 16)]
+    function VF(FF) {
+      return [parseInt(FF.slice(1, 3), 16), parseInt(FF.slice(3, 5), 16), parseInt(FF.slice(5, 7), 16)]
     }
-    Gk.d(mk, {
-      d: () => hk,
-      h: () => Qk
+    yF.d(LF, {
+      c: () => VF,
+      g: () => EF
     })
   },
-  10177: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Zk,
-      f: () => xk,
-      i: () => hk,
-      k: () => Mk
+  10135: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => NF,
+      g: () => ZF,
+      k: () => VF,
+      l: () => AF
     });
-    const Qk = {
+    const EF = {
       reason: "matchNotKept"
     };
 
-    function hk(kk) {
-      return "object" === typeof kk && null !== kk && kk.reason === Qk.reason
+    function VF(FF) {
+      return "object" === typeof FF && null !== FF && FF.reason === EF.reason
     }
-    const ck = "replays/m/",
-      xk = 7776e6,
-      Hk = "A-Za-z0-9_",
-      Jk = new RegExp(`^${ck.replace(/\//g,"\\/")}\\d{8}\\/[${Hk}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    const UF = "replays/m/",
+      ZF = 7776e6,
+      pF = "A-Za-z0-9_",
+      uF = new RegExp(`^${UF.replace(/\//g,"\\/")}\\d{8}\\/[${pF}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
 
-    function dk(kk) {
-      return "string" === typeof kk && Jk.test(kk)
+    function HF(FF) {
+      return "string" === typeof FF && uF.test(FF)
     }
-    const Zk = /^[0-9A-Za-z_-]{1,24}$/;
-    const jk = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
-    new RegExp(`(${Jk.source})|(${jk.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+    const NF = /^[0-9A-Za-z_-]{1,24}$/;
+    const rF = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
+    new RegExp(`(${uF.source})|(${rF.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
 
-    function Mk(kk) {
-      return dk(kk) || function(kk) {
-        return "string" === typeof kk && jk.test(kk)
-      }(kk)
+    function AF(FF) {
+      return HF(FF) || function(FF) {
+        return "string" === typeof FF && rF.test(FF)
+      }(FF)
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

@@ -1,303 +1,303 @@
 export const id = 79;
 export const ids = [79];
 export const modules = {
-  7608: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      startTouchAudit: () => Lk
+  7616: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      startTouchAudit: () => qF
     });
-    var Qk = Gk(19),
-      hk = Gk(1542),
-      ck = Gk(7614);
+    var EF = yF(15),
+      VF = yF(1591),
+      UF = yF(7620);
 
-    function xk(kk, mk) {
+    function ZF(FF, LF) {
       return {
-        x: Math.round(.3 * kk),
-        y: Math.round(.2 * mk),
-        w: Math.round(.4 * kk),
-        h: Math.round(.55 * mk)
+        x: Math.round(.3 * FF),
+        y: Math.round(.2 * LF),
+        w: Math.round(.4 * FF),
+        h: Math.round(.55 * LF)
       }
     }
 
-    function Hk(kk, mk) {
-      const Gk = Math.max(kk.x - (mk.x + mk.w), mk.x - (kk.x + kk.w), 0),
-        Qk = Math.max(kk.y - (mk.y + mk.h), mk.y - (kk.y + kk.h), 0);
-      return Math.hypot(Gk, Qk)
+    function pF(FF, LF) {
+      const yF = Math.max(FF.x - (LF.x + LF.w), LF.x - (FF.x + FF.w), 0),
+        EF = Math.max(FF.y - (LF.y + LF.h), LF.y - (FF.y + FF.h), 0);
+      return Math.hypot(yF, EF)
     }
 
-    function Jk(kk, mk) {
-      const Gk = Math.min(kk.x + kk.w, mk.x + mk.w) - Math.max(kk.x, mk.x),
-        Qk = Math.min(kk.y + kk.h, mk.y + mk.h) - Math.max(kk.y, mk.y);
-      return Gk > 0 && Qk > 0 ? Gk * Qk : 0
+    function uF(FF, LF) {
+      const yF = Math.min(FF.x + FF.w, LF.x + LF.w) - Math.max(FF.x, LF.x),
+        EF = Math.min(FF.y + FF.h, LF.y + LF.h) - Math.max(FF.y, LF.y);
+      return yF > 0 && EF > 0 ? yF * EF : 0
     }
 
-    function dk(kk, mk) {
-      let Gk = "ok";
-      for (const Qk of mk)
-        if (Qk.id === kk) {
-          if ("error" === Qk.severity) return "error";
-          Gk = "warn"
-        } return Gk
+    function HF(FF, LF) {
+      let yF = "ok";
+      for (const EF of LF)
+        if (EF.id === FF) {
+          if ("error" === EF.severity) return "error";
+          yF = "warn"
+        } return yF
     }
-    var Zk = Gk(2770);
-    const jk = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
-      Mk = ".TouchKeyHit.CanvasZone",
-      nk = ".JumpKey, .CrouchKey, .TouchActionKey",
-      ek = "touchAuditLayer",
-      Xk = `#${ek}, .HudPreviewInGameUi`;
+    var NF = yF(2801);
+    const rF = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
+      AF = ".TouchKeyHit.CanvasZone",
+      CF = ".JumpKey, .CrouchKey, .TouchActionKey",
+      JF = "touchAuditLayer",
+      GF = `#${JF}, .HudPreviewInGameUi`;
 
-    function Uk(kk) {
-      var mk, Gk;
-      const Qk = [...kk.classList].slice(0, 2).map((kk => `.${kk}`)).join(""),
-        hk = (null !== (mk = null !== (Gk = kk.getAttribute("aria-label")) && void 0 !== Gk ? Gk : kk.textContent) && void 0 !== mk ? mk : "").trim().replace(/\s+/g, " ").slice(0, 24);
-      return `${kk.tagName.toLowerCase()}${Qk}${hk?` "${hk}"`:""}`
+    function eF(FF) {
+      var LF, yF;
+      const EF = [...FF.classList].slice(0, 2).map((FF => `.${FF}`)).join(""),
+        VF = (null !== (LF = null !== (yF = FF.getAttribute("aria-label")) && void 0 !== yF ? yF : FF.textContent) && void 0 !== LF ? LF : "").trim().replace(/\s+/g, " ").slice(0, 24);
+      return `${FF.tagName.toLowerCase()}${EF}${VF?` "${VF}"`:""}`
     }
 
-    function gk(kk) {
-      const mk = Math.round(kk.left),
-        Gk = Math.round(kk.top);
+    function bF(FF) {
+      const LF = Math.round(FF.left),
+        yF = Math.round(FF.top);
       return {
-        x: mk,
-        y: Gk,
-        w: Math.round(kk.right) - mk,
-        h: Math.round(kk.bottom) - Gk
+        x: LF,
+        y: yF,
+        w: Math.round(FF.right) - LF,
+        h: Math.round(FF.bottom) - yF
       }
     }
 
-    function lk(kk, mk, Gk) {
-      if (!(0, Zk.c)(kk)) return null;
-      const Qk = kk.getBoundingClientRect(),
-        hk = Qk.right <= 0 || Qk.bottom <= 0 || Qk.left >= mk || Qk.top >= Gk;
-      return Qk.width < 1 || Qk.height < 1 || hk ? null : function(kk, mk) {
-        const Gk = {
-          left: mk.left,
-          top: mk.top,
-          right: mk.right,
-          bottom: mk.bottom
+    function vF(FF, LF, yF) {
+      if (!(0, NF.d)(FF)) return null;
+      const EF = FF.getBoundingClientRect(),
+        VF = EF.right <= 0 || EF.bottom <= 0 || EF.left >= LF || EF.top >= yF;
+      return EF.width < 1 || EF.height < 1 || VF ? null : function(FF, LF) {
+        const yF = {
+          left: LF.left,
+          top: LF.top,
+          right: LF.right,
+          bottom: LF.bottom
         };
-        for (let Qk = kk.parentElement; Qk && Qk !== document.body; Qk = Qk.parentElement) {
-          const kk = getComputedStyle(Qk);
-          if ("visible" === kk.overflowX && "visible" === kk.overflowY) continue;
-          const hk = Qk.getBoundingClientRect();
-          if ("auto" !== kk.overflowX && "scroll" !== kk.overflowX && "auto" !== kk.overflowY && "scroll" !== kk.overflowY) {
-            if (Gk.left = Math.max(Gk.left, hk.left), Gk.top = Math.max(Gk.top, hk.top), Gk.right = Math.min(Gk.right, hk.right), Gk.bottom = Math.min(Gk.bottom, hk.bottom), Gk.right - Gk.left < 1 || Gk.bottom - Gk.top < 1) return null
-          } else if (mk.left < hk.left - 1 || mk.top < hk.top - 1 || mk.right > hk.right + 1 || mk.bottom > hk.bottom + 1) return null
+        for (let EF = FF.parentElement; EF && EF !== document.body; EF = EF.parentElement) {
+          const FF = getComputedStyle(EF);
+          if ("visible" === FF.overflowX && "visible" === FF.overflowY) continue;
+          const VF = EF.getBoundingClientRect();
+          if ("auto" !== FF.overflowX && "scroll" !== FF.overflowX && "auto" !== FF.overflowY && "scroll" !== FF.overflowY) {
+            if (yF.left = Math.max(yF.left, VF.left), yF.top = Math.max(yF.top, VF.top), yF.right = Math.min(yF.right, VF.right), yF.bottom = Math.min(yF.bottom, VF.bottom), yF.right - yF.left < 1 || yF.bottom - yF.top < 1) return null
+          } else if (LF.left < VF.left - 1 || LF.top < VF.top - 1 || LF.right > VF.right + 1 || LF.bottom > VF.bottom + 1) return null
         }
-        return Gk
-      }(kk, Qk)
+        return yF
+      }(FF, EF)
     }
 
-    function pk(kk, mk, Gk) {
-      return document.elementFromPoint(Math.min(mk - 1, Math.max(0, kk.x + kk.w / 2)), Math.min(Gk - 1, Math.max(0, kk.y + kk.h / 2)))
+    function QF(FF, LF, yF) {
+      return document.elementFromPoint(Math.min(LF - 1, Math.max(0, FF.x + FF.w / 2)), Math.min(yF - 1, Math.max(0, FF.y + FF.h / 2)))
     }
 
-    function qk(kk, mk, Gk, Qk) {
-      for (let hk = kk; hk && !hk.contains(mk); hk = hk.parentElement) {
-        if ("none" === getComputedStyle(hk).pointerEvents) continue;
-        const kk = hk.getBoundingClientRect();
-        if (kk.width * kk.height > Gk * Qk * .5) return !0
+    function MF(FF, LF, yF, EF) {
+      for (let VF = FF; VF && !VF.contains(LF); VF = VF.parentElement) {
+        if ("none" === getComputedStyle(VF).pointerEvents) continue;
+        const FF = VF.getBoundingClientRect();
+        if (FF.width * FF.height > yF * EF * .5) return !0
       }
       return !1
     }
 
-    function Ck(kk) {
-      const mk = document.createRange(),
-        Gk = [];
-      for (const hk of kk.childNodes) {
-        var Qk;
-        if (hk.nodeType === Node.TEXT_NODE && null !== (Qk = hk.textContent) && void 0 !== Qk && Qk.trim()) {
-          mk.selectNodeContents(hk);
-          for (const kk of mk.getClientRects()) kk.width >= 1 && kk.height >= 1 && Gk.push(gk(kk))
+    function wF(FF) {
+      const LF = document.createRange(),
+        yF = [];
+      for (const VF of FF.childNodes) {
+        var EF;
+        if (VF.nodeType === Node.TEXT_NODE && null !== (EF = VF.textContent) && void 0 !== EF && EF.trim()) {
+          LF.selectNodeContents(VF);
+          for (const FF of LF.getClientRects()) FF.width >= 1 && FF.height >= 1 && yF.push(bF(FF))
         }
       }
-      return Gk
+      return yF
     }
-    var Rk = Gk(1612);
-    const Pk = {
+    var aF = yF(1669);
+    const RF = {
       error: "#ff3b30",
       warn: "#ffcc00",
       ok: "#34c759"
     };
 
-    function Lk() {
-      const kk = document.createElement("div");
-      kk.id = ek, kk.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
-      const mk = document.createElement("div"),
-        Gk = document.createElement("pre");
-      Gk.id = "touchAuditReport", Gk.style.cssText = "position:fixed;left:-10000px;top:0", kk.append(mk, Gk), document.body.append(kk);
-      let Zk = "";
-      (0, Rk.j)("touch", (() => Gk.textContent));
-      const Lk = () => {
-        const kk = !(0, hk.F)(),
-          ek = function(kk) {
-            const mk = window.innerWidth,
-              Gk = window.innerHeight,
-              Qk = new Set(document.querySelectorAll(jk)),
-              hk = [],
-              ck = [];
-            for (const jk of document.body.querySelectorAll("*")) {
-              if (jk.closest(Xk)) continue;
-              if ([...jk.childNodes].some((kk => {
-                  var mk;
-                  return kk.nodeType === Node.TEXT_NODE && (null === (mk = kk.textContent) || void 0 === mk ? void 0 : mk.trim())
-                })) && !jk.closest("input, textarea, select") && ck.push(jk), jk.matches(Mk)) {
-                hk.push(jk);
+    function qF() {
+      const FF = document.createElement("div");
+      FF.id = JF, FF.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
+      const LF = document.createElement("div"),
+        yF = document.createElement("pre");
+      yF.id = "touchAuditReport", yF.style.cssText = "position:fixed;left:-10000px;top:0", FF.append(LF, yF), document.body.append(FF);
+      let NF = "";
+      (0, aF.g)("touch", (() => yF.textContent));
+      const qF = () => {
+        const FF = !(0, VF.B)(),
+          JF = function(FF) {
+            const LF = window.innerWidth,
+              yF = window.innerHeight,
+              EF = new Set(document.querySelectorAll(rF)),
+              VF = [],
+              UF = [];
+            for (const rF of document.body.querySelectorAll("*")) {
+              if (rF.closest(GF)) continue;
+              if ([...rF.childNodes].some((FF => {
+                  var LF;
+                  return FF.nodeType === Node.TEXT_NODE && (null === (LF = FF.textContent) || void 0 === LF ? void 0 : LF.trim())
+                })) && !rF.closest("input, textarea, select") && UF.push(rF), rF.matches(AF)) {
+                VF.push(rF);
                 continue
               }
-              const kk = getComputedStyle(jk);
-              if ("none" === kk.pointerEvents) continue;
-              const mk = "pointer" === kk.cursor && (null === jk.parentElement || "pointer" !== getComputedStyle(jk.parentElement).cursor);
-              (Qk.has(jk) || mk) && hk.push(jk)
+              const FF = getComputedStyle(rF);
+              if ("none" === FF.pointerEvents) continue;
+              const LF = "pointer" === FF.cursor && (null === rF.parentElement || "pointer" !== getComputedStyle(rF.parentElement).cursor);
+              (EF.has(rF) || LF) && VF.push(rF)
             }
-            const xk = [],
-              Hk = [],
-              Jk = new Map,
-              dk = new Map;
-            for (const jk of hk) {
-              const Qk = lk(jk, mk, Gk);
-              if (!Qk) continue;
-              const ck = gk(Qk),
-                Zk = pk(ck, mk, Gk);
-              let ek = null;
-              const Xk = jk.matches(Mk) && Zk instanceof HTMLCanvasElement;
-              if (Zk && !jk.contains(Zk) && !Xk) {
-                const Qk = hk.find((kk => kk !== jk && kk.contains(Zk) && !kk.contains(jk)));
-                if (kk && !Qk || qk(Zk, jk, mk, Gk)) {
-                  Hk.push(`${Uk(jk)} under ${Uk(Zk)}`);
+            const ZF = [],
+              pF = [],
+              uF = new Map,
+              HF = new Map;
+            for (const rF of VF) {
+              const EF = vF(rF, LF, yF);
+              if (!EF) continue;
+              const UF = bF(EF),
+                NF = QF(UF, LF, yF);
+              let JF = null;
+              const GF = rF.matches(AF) && NF instanceof HTMLCanvasElement;
+              if (NF && !rF.contains(NF) && !GF) {
+                const EF = VF.find((FF => FF !== rF && FF.contains(NF) && !FF.contains(rF)));
+                if (FF && !EF || MF(NF, rF, LF, yF)) {
+                  pF.push(`${eF(rF)} under ${eF(NF)}`);
                   continue
                 }
-                ek = Uk(null !== Qk && void 0 !== Qk ? Qk : Zk)
+                JF = eF(null !== EF && void 0 !== EF ? EF : NF)
               }
-              let Ck = dk.get(jk.parentElement);
-              void 0 === Ck && (Ck = dk.size, dk.set(jk.parentElement, Ck)), Jk.set(jk, xk.length), xk.push({
-                id: xk.length,
-                label: Uk(jk),
-                ...ck,
-                frequent: jk.matches(nk),
-                parent: Ck,
+              let wF = HF.get(rF.parentElement);
+              void 0 === wF && (wF = HF.size, HF.set(rF.parentElement, wF)), uF.set(rF, ZF.length), ZF.push({
+                id: ZF.length,
+                label: eF(rF),
+                ...UF,
+                frequent: rF.matches(CF),
+                parent: wF,
                 ancestors: [],
-                coveredBy: ek
+                coveredBy: JF
               })
             }
-            for (const [jk, Mk] of Jk)
-              for (let kk = jk.parentElement; kk; kk = kk.parentElement) {
-                const mk = Jk.get(kk);
-                void 0 !== mk && xk[Mk].ancestors.push(mk)
+            for (const [rF, AF] of uF)
+              for (let FF = rF.parentElement; FF; FF = FF.parentElement) {
+                const LF = uF.get(FF);
+                void 0 !== LF && ZF[AF].ancestors.push(LF)
               }
-            const Zk = [];
-            for (const jk of ck) {
-              if (!lk(jk, mk, Gk)) continue;
-              const kk = Ck(jk);
-              if (0 === kk.length) continue;
-              const Qk = pk(kk[0], mk, Gk);
-              if (Qk && !jk.contains(Qk) && !(Qk instanceof HTMLCanvasElement) && qk(Qk, jk, mk, Gk)) continue;
-              const hk = [];
-              for (let mk = jk; mk; mk = mk.parentElement) {
-                const kk = Jk.get(mk);
-                void 0 !== kk && hk.push(kk)
+            const NF = [];
+            for (const rF of UF) {
+              if (!vF(rF, LF, yF)) continue;
+              const FF = wF(rF);
+              if (0 === FF.length) continue;
+              const EF = QF(FF[0], LF, yF);
+              if (EF && !rF.contains(EF) && !(EF instanceof HTMLCanvasElement) && MF(EF, rF, LF, yF)) continue;
+              const VF = [];
+              for (let LF = rF; LF; LF = LF.parentElement) {
+                const FF = uF.get(LF);
+                void 0 !== FF && VF.push(FF)
               }
-              const ck = "currentCSSZoom" in jk ? jk.currentCSSZoom : 1,
-                xk = Math.round(parseFloat(getComputedStyle(jk).fontSize) * ck * 10) / 10;
-              Zk.push({
-                label: Uk(jk),
-                size: xk,
-                lines: kk,
-                within: hk
+              const UF = "currentCSSZoom" in rF ? rF.currentCSSZoom : 1,
+                ZF = Math.round(parseFloat(getComputedStyle(rF).fontSize) * UF * 10) / 10;
+              NF.push({
+                label: eF(rF),
+                size: ZF,
+                lines: FF,
+                within: VF
               })
             }
             return {
-              vw: mk,
-              vh: Gk,
-              targets: xk,
-              texts: Zk,
-              underOverlay: Hk
+              vw: LF,
+              vh: yF,
+              targets: ZF,
+              texts: NF,
+              underOverlay: pF
             }
-          }(kk),
+          }(FF),
           {
-            vw: Lk,
-            vh: ik,
-            targets: Ik
-          } = ek,
-          Tk = "inGame" === Qk.b.get("gameState") && !kk && Lk > ik,
-          vk = function(kk, mk) {
+            vw: qF,
+            vh: gF,
+            targets: fF
+          } = JF,
+          tF = "inGame" === EF.b.get("gameState") && !FF && qF > gF,
+          XF = function(FF, LF) {
             let {
-              vw: Gk,
-              vh: Qk,
-              targets: hk,
-              texts: dk
-            } = kk;
-            const Zk = [],
-              jk = (kk, mk, Gk, Qk) => {
-                Zk.push({
-                  rule: kk,
-                  severity: mk,
-                  label: Gk.label,
-                  id: Gk.id,
-                  detail: Qk
+              vw: yF,
+              vh: EF,
+              targets: VF,
+              texts: HF
+            } = FF;
+            const NF = [],
+              rF = (FF, LF, yF, EF) => {
+                NF.push({
+                  rule: FF,
+                  severity: LF,
+                  label: yF.label,
+                  id: yF.id,
+                  detail: EF
                 })
               },
-              Mk = xk(Gk, Qk);
-            for (const xk of hk) {
-              const kk = Math.min(xk.w, xk.h);
-              if ((xk.x < -1 || xk.y < -1 || xk.x + xk.w > Gk + 1 || xk.y + xk.h > Qk + 1) && jk("off-screen", "error", xk, `${xk.w}\xd7${xk.h} at ${xk.x},${xk.y} runs off the ${Gk}\xd7${Qk} screen`), null !== xk.coveredBy && jk("covered", "error", xk, `a tap on its centre lands on ${xk.coveredBy}`), kk < ck.c.minTarget ? jk("too-small", xk.ancestors.length > 0 ? "warn" : "error", xk, `${xk.w}\xd7${xk.h}, under ${ck.c.minTarget} px`) : xk.frequent && kk < ck.c.minFrequent && jk("small-frequent", "warn", xk, `pressed constantly but ${xk.w}\xd7${xk.h}, under ${ck.c.minFrequent} px`), mk && xk.frequent) {
-                const kk = xk.x + xk.w / 2,
-                  mk = xk.y + xk.h / 2,
-                  hk = Math.min(Math.hypot(kk, Qk - mk), Math.hypot(Gk - kk, Qk - mk));
-                hk > ck.c.reachPx && jk("out-of-reach", "warn", xk, `centre ${Math.round(hk)} px from the nearer thumb, beyond ${ck.c.reachPx} px`)
+              AF = ZF(yF, EF);
+            for (const ZF of VF) {
+              const FF = Math.min(ZF.w, ZF.h);
+              if ((ZF.x < -1 || ZF.y < -1 || ZF.x + ZF.w > yF + 1 || ZF.y + ZF.h > EF + 1) && rF("off-screen", "error", ZF, `${ZF.w}\xd7${ZF.h} at ${ZF.x},${ZF.y} runs off the ${yF}\xd7${EF} screen`), null !== ZF.coveredBy && rF("covered", "error", ZF, `a tap on its centre lands on ${ZF.coveredBy}`), FF < UF.c.minTarget ? rF("too-small", ZF.ancestors.length > 0 ? "warn" : "error", ZF, `${ZF.w}\xd7${ZF.h}, under ${UF.c.minTarget} px`) : ZF.frequent && FF < UF.c.minFrequent && rF("small-frequent", "warn", ZF, `pressed constantly but ${ZF.w}\xd7${ZF.h}, under ${UF.c.minFrequent} px`), LF && ZF.frequent) {
+                const FF = ZF.x + ZF.w / 2,
+                  LF = ZF.y + ZF.h / 2,
+                  VF = Math.min(Math.hypot(FF, EF - LF), Math.hypot(yF - FF, EF - LF));
+                VF > UF.c.reachPx && rF("out-of-reach", "warn", ZF, `centre ${Math.round(VF)} px from the nearer thumb, beyond ${UF.c.reachPx} px`)
               }
-              mk && Jk(xk, Mk) > 0 && jk("in-play-area", "warn", xk, "in the middle of the screen, where players look and tap to play")
+              LF && uF(ZF, AF) > 0 && rF("in-play-area", "warn", ZF, "in the middle of the screen, where players look and tap to play")
             }
-            for (let xk = 0; xk < hk.length; xk++)
-              for (let kk = xk + 1; kk < hk.length; kk++) {
-                const mk = hk[xk],
-                  Gk = hk[kk];
-                if (mk.ancestors.includes(Gk.id) || Gk.ancestors.includes(mk.id)) continue;
-                const Qk = Math.round(Hk(mk, Gk)),
-                  dk = mk.parent === Gk.parent && (0 === Qk || mk.w === Gk.w && mk.h === Gk.h);
-                Jk(mk, Gk) > 1 ? (jk("overlap", "error", mk, `overlaps ${Gk.label}: a tap there is ambiguous`), jk("overlap", "error", Gk, `overlaps ${mk.label}: a tap there is ambiguous`)) : !dk && Qk < ck.c.minGap && (jk("crowded", "warn", mk, `${Qk} px from ${Gk.label}, under ${ck.c.minGap} px`), jk("crowded", "warn", Gk, `${Qk} px from ${mk.label}, under ${ck.c.minGap} px`))
+            for (let ZF = 0; ZF < VF.length; ZF++)
+              for (let FF = ZF + 1; FF < VF.length; FF++) {
+                const LF = VF[ZF],
+                  yF = VF[FF];
+                if (LF.ancestors.includes(yF.id) || yF.ancestors.includes(LF.id)) continue;
+                const EF = Math.round(pF(LF, yF)),
+                  HF = LF.parent === yF.parent && (0 === EF || LF.w === yF.w && LF.h === yF.h);
+                uF(LF, yF) > 1 ? (rF("overlap", "error", LF, `overlaps ${yF.label}: a tap there is ambiguous`), rF("overlap", "error", yF, `overlaps ${LF.label}: a tap there is ambiguous`)) : !HF && EF < UF.c.minGap && (rF("crowded", "warn", LF, `${EF} px from ${yF.label}, under ${UF.c.minGap} px`), rF("crowded", "warn", yF, `${EF} px from ${LF.label}, under ${UF.c.minGap} px`))
               }
-            for (const xk of dk) {
-              xk.size < ck.c.minText && Zk.push({
+            for (const ZF of HF) {
+              ZF.size < UF.c.minText && NF.push({
                 rule: "small-text",
                 severity: "warn",
-                label: xk.label,
+                label: ZF.label,
                 id: null,
-                detail: `${xk.size} px text, under ${ck.c.minText} px`
+                detail: `${ZF.size} px text, under ${UF.c.minText} px`
               });
-              for (const kk of hk) {
-                const mk = xk.lines.some((mk => Jk(mk, kk) > 1));
-                !xk.within.includes(kk.id) && mk && jk("text-over-target", "warn", kk, `${xk.label} lies over it: a tap there may miss, and the text hides the control`)
+              for (const FF of VF) {
+                const LF = ZF.lines.some((LF => uF(LF, FF) > 1));
+                !ZF.within.includes(FF.id) && LF && rF("text-over-target", "warn", FF, `${ZF.label} lies over it: a tap there may miss, and the text hides the control`)
               }
             }
-            return Zk
-          }(ek, Tk);
-        let Sk = `<svg width="${Lk}" height="${ik}" style="position:absolute;inset:0">`;
-        if (Tk) {
-          for (const mk of [0, Lk]) Sk += `<circle cx="${mk}" cy="${ik}" r="${ck.c.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
-          const kk = xk(Lk, ik);
-          Sk += `<rect x="${kk.x}" y="${kk.y}" width="${kk.w}" height="${kk.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
+            return NF
+          }(JF, tF);
+        let kF = `<svg width="${qF}" height="${gF}" style="position:absolute;inset:0">`;
+        if (tF) {
+          for (const LF of [0, qF]) kF += `<circle cx="${LF}" cy="${gF}" r="${UF.c.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
+          const FF = ZF(qF, gF);
+          kF += `<rect x="${FF.x}" y="${FF.y}" width="${FF.w}" height="${FF.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
         }
-        mk.innerHTML = `${Sk}</svg>`;
-        for (const Gk of Ik) {
-          const kk = Pk[dk(Gk.id, vk)],
-            Qk = document.createElement("div");
-          Qk.style.cssText = `position:absolute;left:${Gk.x}px;top:${Gk.y}px;width:${Gk.w}px;height:${Gk.h}px;box-sizing:border-box;border:2px solid ${kk}`;
-          const hk = document.createElement("span");
-          hk.textContent = `${Gk.w}\xd7${Gk.h}`, hk.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${kk};color:#000`, Qk.append(hk), mk.append(Qk)
+        LF.innerHTML = `${kF}</svg>`;
+        for (const yF of fF) {
+          const FF = RF[HF(yF.id, XF)],
+            EF = document.createElement("div");
+          EF.style.cssText = `position:absolute;left:${yF.x}px;top:${yF.y}px;width:${yF.w}px;height:${yF.h}px;box-sizing:border-box;border:2px solid ${FF}`;
+          const VF = document.createElement("span");
+          VF.textContent = `${yF.w}\xd7${yF.h}`, VF.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${FF};color:#000`, EF.append(VF), LF.append(EF)
         }
-        const uk = vk.filter((kk => "error" === kk.severity)),
-          Dk = vk.filter((kk => "warn" === kk.severity)),
-          ak = Ik.map((kk => Math.min(kk.w, kk.h))),
-          wk = `touch audit ${Lk}\xd7${ik}${Tk?", game HUD":""}: ${Ik.length} targets${ak.length>0?`, smallest ${Math.min(...ak)} px`:""}, ${uk.length} errors, ${Dk.length} warnings`;
-        Gk.textContent = [wk, ...[...uk, ...Dk].map((kk => `${kk.severity} ${kk.rule}: ${kk.label}: ${kk.detail}`)), ...ek.underOverlay.map((kk => `left out: ${kk}`)), "targets:", ...Ik.map((kk => `${kk.label} ${kk.w}\xd7${kk.h} at ${kk.x},${kk.y}${kk.frequent?" (frequent)":""}`))].join("\n"), wk !== Zk && (Zk = wk, (0, Rk.m)("touch", wk))
+        const PF = XF.filter((FF => "error" === FF.severity)),
+          nF = XF.filter((FF => "warn" === FF.severity)),
+          IF = fF.map((FF => Math.min(FF.w, FF.h))),
+          DF = `touch audit ${qF}\xd7${gF}${tF?", game HUD":""}: ${fF.length} targets${IF.length>0?`, smallest ${Math.min(...IF)} px`:""}, ${PF.length} errors, ${nF.length} warnings`;
+        yF.textContent = [DF, ...[...PF, ...nF].map((FF => `${FF.severity} ${FF.rule}: ${FF.label}: ${FF.detail}`)), ...JF.underOverlay.map((FF => `left out: ${FF}`)), "targets:", ...fF.map((FF => `${FF.label} ${FF.w}\xd7${FF.h} at ${FF.x},${FF.y}${FF.frequent?" (frequent)":""}`))].join("\n"), DF !== NF && (NF = DF, (0, aF.i)("touch", DF))
       };
-      Lk(), setInterval(Lk, 2e3)
+      qF(), setInterval(qF, 2e3)
     }
   },
-  7614: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Qk
+  7620: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => EF
     });
-    const Qk = {
+    const EF = {
       minTarget: 44,
       minFrequent: 60,
       minGap: 8,
@@ -307,4 +307,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

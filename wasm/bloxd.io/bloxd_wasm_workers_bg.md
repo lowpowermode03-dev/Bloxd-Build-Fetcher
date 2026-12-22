@@ -1,20 +1,17 @@
 # WASM module: `bloxd_wasm_workers_bg`
 
-> environment **bloxd.io** · build `n07lhx.7a0e17e6` · analyzed 2026-12-23T01:01:56+09:00
-> source: https://bloxd.io/static/media/bloxd_wasm_workers_bg.79d3b6fea9ae78a1e9f4.wasm
-> 506,714 bytes (494.8 KB) · sha256 `acb2639dd31e8995…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **bloxd.io** · build `txy4so.c1788b14` · analyzed 2026-12-23T03:01:33+09:00
+> source: https://bloxd.io/static/media/bloxd_wasm_workers_bg.acfcb69e27b9cc65063d.wasm
+> 506,922 bytes (495.0 KB) · sha256 `c3113c3804619866…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- size 346,014 → 506,714 bytes (+160,700)
-- defined functions 257 → 347
-- code bytes 330,499 → 489,404
-- data bytes 13,456 → 14,784
-- name-section module id `55a23dbde447b769.1310` → `0b75375df011a0ee.1587`
-- export signatures: +1 × `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32)`; +3 × `() -> (i32)`; +1 × `(i32 i32) -> (i32)`; +2 × `(i32 i32 i32 i32) -> (i32)`; +1 × `(i32 f64 f64 f64 f64) -> (i32)`; +1 × `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 f64 f64) -> (i32)`; +1 × `(i32 f64 f64 i32) -> (i32)`; -1 × `(i32 i32 i32 i32 i32) -> (i32)`
+- size 506,714 → 506,922 bytes (+208)
+- data bytes 14,784 → 14,992
+- name-section module id `0b75375df011a0ee.1587` → `c8061d47862a9ae3.1587` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/63 names kept (identifier names are randomly assigned per build; compare signatures instead)
-- new embedded strings: `    queue.len() == mask + 1x`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `Mb`?DistRavPerturbyRavinePerturbRavineGenjitteroasisLaketree`; `Tried to shrink to a larger capacity`; `cannot modify the panic hook from a panicking thread`
-- removed embedded strings: ` columns, not ps^2 = `; ` is below MAT_UNDEFINED`; `) should be < len (is `; `Mb`?DistRavPerturbyRavinePerturbRavineGenptsoasisLake`; `bloxd-wasm 0.1.0mid > len`; `cannot modify the panic hook from a panicking threadw`
+- new embedded strings: `Tried to shrink to a larger capacity:`; `cannot modify the panic hook from a panicking thread]`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`
+- removed embedded strings: `    queue.len() == mask + 1x`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/`; `Tried to shrink to a larger capacity`
 
 ## Overview
 
@@ -25,10 +22,10 @@
 | Code bytes (function bodies) | 489,404 (477.9 KB) |
 | Total local variables | 3,838 |
 | Instructions (scanable bodies) | 236,346 |
-| Data segments / bytes | 37 / 14,784 |
+| Data segments / bytes | 37 / 14,992 |
 | Element segments / entries | 1 / 45 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `0b75375df011a0ee.1587` |
+| name-section module id | `c8061d47862a9ae3.1587` |
 | Sections | 12 |
 
 ## Sections
@@ -45,7 +42,7 @@
 | 9 | element | 96 | 1 |
 | 12 | datacount | 1 | — |
 | 10 | code | 489,999 | 347 |
-| 11 | data | 15,094 | 37 |
+| 11 | data | 15,302 | 37 |
 | 0 | custom:name | 29 | — |
 
 ## Types
@@ -58,12 +55,12 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `RMu9.qUKf` | func | `(i32) -> ()` |
-| 1 | `RMu9.q049` | func | `(i32) -> ()` |
-| 2 | `RMu9.ZQRo` | func | `(i32 i32 f64 f64) -> (f64)` |
-| 3 | `RMu9.gUJH` | func | `(i32 i32) -> ()` |
-| 4 | `RMu9.ijt2` | func | `(i32 i32) -> (i32)` |
-| 5 | `RMu9.Svar` | func | `(i32 i32) -> ()` |
+| 0 | `Tmkg.umoJ` | func | `(i32) -> ()` |
+| 1 | `Tmkg.XDcz` | func | `(i32) -> ()` |
+| 2 | `Tmkg.M1cx` | func | `(i32 i32 f64 f64) -> (f64)` |
+| 3 | `Tmkg.bZCq` | func | `(i32 i32) -> ()` |
+| 4 | `Tmkg.wFQL` | func | `(i32 i32) -> (i32)` |
+| 5 | `Tmkg.qh3G` | func | `(i32 i32) -> ()` |
 
 ## Exports
 
@@ -71,69 +68,69 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `jdrz` | func | 93 | `(i32 f64 f64 f64 f64 i32) -> (i32)` |
-| `YOLd` | func | 348 | `(i32) -> (i32)` |
-| `JYXk` | func | 349 | `(i32) -> ()` |
-| `oeCJ` | func | 230 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32)` |
-| `hqoI` | func | 314 | `() -> (i32)` |
-| `Nanc` | func | 187 | `(i32 i32) -> ()` |
-| `ySkY` | func | 302 | `(i32 i32) -> (i32)` |
-| `L7UF` | func | 306 | `() -> (i32)` |
-| `J4WD` | func | 269 | `() -> (i32)` |
+| `dK09` | global | 2 | `` |
+| `S3CZ` | func | 317 | `(i32 i32 i32) -> (i32 i32)` |
+| `czlc` | func | 272 | `(i32) -> ()` |
+| `rnJO` | func | 314 | `() -> (i32)` |
+| `mt7L` | func | 230 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32)` |
+| `B3tz` | func | 289 | `(i32) -> (i32)` |
+| `uLDM` | func | 269 | `() -> (i32)` |
+| `waZN` | func | 318 | `() -> (i32 i32)` |
+| `ahcu` | func | 276 | `(f64) -> (i32)` |
+| `HyAH` | func | 71 | `(i32 i32 i32 i32) -> (i32)` |
+| `fJsv` | func | 237 | `() -> (i32)` |
+| `mRBb` | func | 160 | `(i32 f64 f64) -> (f64)` |
+| `m67u` | func | 310 | `() -> (i32)` |
+| `XSQ5` | func | 302 | `(i32 i32) -> (i32)` |
+| `zxZn` | func | 300 | `() -> ()` |
+| `E6bb` | func | 348 | `(i32) -> (i32)` |
+| `rdlx` | func | 8 | `(i32 f64 f64 i32) -> (i32)` |
+| `Wbtl` | func | 287 | `(i32) -> (i32)` |
+| `FrvG` | func | 125 | `() -> (i32)` |
+| `MZp8` | func | 11 | `() -> ()` |
+| `GPVm` | func | 309 | `() -> (i32)` |
+| `x1AR` | func | 25 | `(i32 i32 i32) -> ()` |
+| `nNJK` | func | 217 | `(i32 i32) -> ()` |
+| `L4Fj` | func | 313 | `(i32 i32 f64 f64 f64 f64) -> (i32 i32)` |
+| `Izk4` | func | 285 | `(i32) -> (i32)` |
+| `qUXA` | func | 306 | `() -> (i32)` |
+| `rEJo` | func | 286 | `(i32) -> (i32)` |
+| `evq9` | func | 288 | `(i32) -> (i32)` |
+| `mJTY` | func | 349 | `(i32) -> ()` |
+| `gS6L` | func | 351 | `() -> (i32)` |
+| `GE7A` | func | 267 | `() -> (i32)` |
+| `nMMD` | func | 187 | `(i32 i32) -> ()` |
+| `e5zv` | func | 51 | `(i32 f64 f64 i32) -> (i32)` |
+| `DcWG` | func | 93 | `(i32 f64 f64 f64 f64 i32) -> (i32)` |
+| `ZF0G` | func | 290 | `(i32) -> (i32)` |
+| `VPMe` | func | 330 | `(i32 i32 i32) -> ()` |
+| `NU5o` | global | 1 | `` |
+| `jx7Z` | func | 32 | `(i32 i32) -> (i32)` |
+| `nDDi` | func | 268 | `(i32) -> (i32)` |
+| `wT56` | func | 308 | `() -> (i32)` |
+| `mscn` | func | 300 | `() -> ()` |
+| `HOgz` | func | 179 | `(i32 i32 i32 i32 i32 i32 i32 i32) -> (i32)` |
+| `slWm` | func | 227 | `() -> (i32)` |
+| `yTDF` | func | 304 | `(i32 i32 i32 i32) -> (i32)` |
+| `XwNi` | func | 307 | `() -> (i32)` |
+| `ojKp` | func | 14 | `(i32 f64 f64 f64 f64) -> (i32)` |
+| `skps` | func | 152 | `(i32 f64 f64 f64 f64) -> (i32)` |
+| `ycj6` | func | 303 | `(i32 i32 f64 f64 f64 f64 f64 i32) -> (i32 i32)` |
+| `HBiI` | func | 150 | `() -> (i32)` |
+| `qK1K` | func | 141 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 f64 f64) -> (i32)` |
+| `S7kS` | func | 311 | `() -> (i32)` |
+| `mdWh` | func | 37 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 f64 f64) -> (i32)` |
+| `izKF` | func | 6 | `(i32 i32) -> (i32)` |
+| `NgV2` | func | 245 | `(i32 i32) -> (i32)` |
+| `W3dl` | func | 312 | `() -> (i32)` |
+| `CJXW` | func | 168 | `(i32 i32) -> (i32)` |
+| `rewr` | func | 12 | `(i32 i32) -> (i32)` |
+| `JRe5` | func | 239 | `(i32 f64 f64) -> (i32)` |
+| `cwRE` | func | 315 | `() -> (i32)` |
+| `i8n9` | func | 18 | `(i32 i32 i32 i32) -> (i32)` |
+| `XX5N` | func | 316 | `() -> (i32)` |
 | `memory` | memory | 0 | `` |
-| `lUTv` | func | 309 | `() -> (i32)` |
-| `lXen` | func | 276 | `(f64) -> (i32)` |
-| `YTBz` | func | 168 | `(i32 i32) -> (i32)` |
-| `k4Dt` | func | 312 | `() -> (i32)` |
-| `YvdD` | func | 307 | `() -> (i32)` |
-| `UCdd` | func | 179 | `(i32 i32 i32 i32 i32 i32 i32 i32) -> (i32)` |
-| `zCSv` | func | 317 | `(i32 i32 i32) -> (i32 i32)` |
-| `AGpk` | func | 315 | `() -> (i32)` |
-| `dBXv` | func | 300 | `() -> ()` |
-| `nq9Y` | global | 2 | `` |
-| `lxyc` | func | 71 | `(i32 i32 i32 i32) -> (i32)` |
-| `W4V7` | func | 304 | `(i32 i32 i32 i32) -> (i32)` |
-| `klAT` | func | 268 | `(i32) -> (i32)` |
-| `cEBS` | func | 288 | `(i32) -> (i32)` |
-| `g3kb` | func | 239 | `(i32 f64 f64) -> (i32)` |
-| `Ae0C` | func | 351 | `() -> (i32)` |
-| `Cdrq` | func | 272 | `(i32) -> ()` |
-| `BcTj` | func | 237 | `() -> (i32)` |
-| `fei8` | func | 330 | `(i32 i32 i32) -> ()` |
-| `sUUq` | func | 300 | `() -> ()` |
-| `IpmQ` | func | 141 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 f64 f64) -> (i32)` |
-| `qcqm` | func | 152 | `(i32 f64 f64 f64 f64) -> (i32)` |
-| `oxvA` | func | 303 | `(i32 i32 f64 f64 f64 f64 f64 i32) -> (i32 i32)` |
-| `J4KS` | func | 37 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 f64 f64) -> (i32)` |
-| `oyG8` | func | 11 | `() -> ()` |
-| `me4Z` | func | 12 | `(i32 i32) -> (i32)` |
-| `DiYj` | func | 25 | `(i32 i32 i32) -> ()` |
-| `ukfb` | func | 287 | `(i32) -> (i32)` |
-| `quws` | func | 308 | `() -> (i32)` |
-| `J64r` | func | 313 | `(i32 i32 f64 f64 f64 f64) -> (i32 i32)` |
-| `luWf` | func | 150 | `() -> (i32)` |
-| `Yp1x` | func | 32 | `(i32 i32) -> (i32)` |
-| `VDHL` | global | 1 | `` |
-| `mtr0` | func | 14 | `(i32 f64 f64 f64 f64) -> (i32)` |
-| `zwP9` | func | 311 | `() -> (i32)` |
-| `OvBz` | func | 8 | `(i32 f64 f64 i32) -> (i32)` |
-| `AVjE` | func | 324 | `() -> (i32)` |
-| `cnQf` | func | 227 | `() -> (i32)` |
-| `S0Ry` | func | 316 | `() -> (i32)` |
-| `ZWIB` | func | 289 | `(i32) -> (i32)` |
-| `X4Os` | func | 286 | `(i32) -> (i32)` |
-| `nsAT` | func | 51 | `(i32 f64 f64 i32) -> (i32)` |
-| `GozP` | func | 18 | `(i32 i32 i32 i32) -> (i32)` |
-| `LNA3` | func | 318 | `() -> (i32 i32)` |
-| `goex` | func | 290 | `(i32) -> (i32)` |
-| `plFs` | func | 217 | `(i32 i32) -> ()` |
-| `Xpdp` | func | 6 | `(i32 i32) -> (i32)` |
-| `udUg` | func | 310 | `() -> (i32)` |
-| `Qpuu` | func | 245 | `(i32 i32) -> (i32)` |
-| `D1AR` | func | 125 | `() -> (i32)` |
-| `ooLq` | func | 285 | `(i32) -> (i32)` |
-| `U6Eo` | func | 267 | `() -> (i32)` |
-| `Ou0k` | func | 160 | `(i32 f64 f64) -> (f64)` |
+| `BxAo` | func | 324 | `() -> (i32)` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 
@@ -141,7 +138,7 @@
 
 - memory 0: min 17 pages · max ∞ · shared=False
 - table 0: funcref · min 46 · max 46
-- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1064432, `i32` = i32.const 1064816
+- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1064640, `i32` = i32.const 1065024
 
 ## Functions
 
@@ -207,7 +204,12 @@ a reused light without the lightchunk sizeuniform lighthood runs startborder kin
 caveBlocks|heightPitPerturbmid > len|lootChest|lootChestIds,"amount":,"attributes":{"customDisplayName":"customAttributes":{"mobSettings":{"name":"enchantments":{},"enchantmentTier":,"id":
 runs it does not decodeno runs to decodenull pointer passed to rustrecursive use of an object detected which would lead to unsafe aliasing in rustpts
 resumesteerdepenetrationRisechunkHashmeshLightchunkIngestblockEditsmovementTicknetReadnetSendcoreFramereplaySteplightComputebloxd-wasm debug trap
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/raw_vec/mod.rs
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/index.rs
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std/src/thread/local.rs
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter.rs
 0x0123456789ABCDEFRefCell already mutably borrowedRefCell already borrowedHash table capacity overflow
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/string.rs
 attempt to divide by zerouser-provided comparison function does not correctly implement a total order
 assertion failed: r.len() == att.len() && gb.len() == att.len() && queue.len().is_power_of_two()
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/sort/shared/smallsort.rs
@@ -215,13 +217,8 @@ assertion failed: r.len() == att.len() && gb.len() == att.len() && queue.len().i
 a formatting trait implementation returned an error when the underlying stream did not
 light borders not of the chunk's sizeface layout direction or diagonal out of range
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/raw_vec/mod.rs
-/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/index.rs
-/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/thread/local.rs
-/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/iter.rs
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/panicking.rs
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/vec/mod.rs
-assertion failed: sky.len() == att.len() && queue.len().is_power_of_two() &&
-assertion failed: blk.len() == att.len() && queue.len().is_power_of_two() &&
 ```
 
 ## Opcode histogram (aggregated)

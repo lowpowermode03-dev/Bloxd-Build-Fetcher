@@ -1,68 +1,68 @@
 export const id = 390;
 export const ids = [390];
 export const modules = {
-  55297: (kk, mk, Gk) => {
-    function Qk(kk) {
-      return Math.floor(kk / 8)
+  55324: (FF, LF, yF) => {
+    function EF(FF) {
+      return Math.floor(FF / 8)
     }
 
-    function hk(kk) {
-      return 1 << kk % 8
+    function VF(FF) {
+      return 1 << FF % 8
     }
-    Gk.d(mk, {
-      OptimizeIndices: () => xk
+    yF.d(LF, {
+      OptimizeIndices: () => ZF
     });
-    class ck {
-      constructor(kk) {
-        this.size = kk, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+    class UF {
+      constructor(FF) {
+        this.size = FF, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
       }
-      get(kk) {
-        if (kk >= this.size) throw new RangeError("Bit index out of range");
-        const mk = Qk(kk),
-          Gk = hk(kk);
-        return 0 !== (this._byteArray[mk] & Gk)
+      get(FF) {
+        if (FF >= this.size) throw new RangeError("Bit index out of range");
+        const LF = EF(FF),
+          yF = VF(FF);
+        return 0 !== (this._byteArray[LF] & yF)
       }
-      set(kk, mk) {
-        if (kk >= this.size) throw new RangeError("Bit index out of range");
-        const Gk = Qk(kk),
-          ck = hk(kk);
-        mk ? this._byteArray[Gk] |= ck : this._byteArray[Gk] &= ~ck
+      set(FF, LF) {
+        if (FF >= this.size) throw new RangeError("Bit index out of range");
+        const yF = EF(FF),
+          UF = VF(FF);
+        LF ? this._byteArray[yF] |= UF : this._byteArray[yF] &= ~UF
       }
     }
 
-    function xk(kk) {
-      const mk = [],
-        Gk = kk.length / 3;
-      for (let ck = 0; ck < Gk; ck++) mk.push([kk[3 * ck], kk[3 * ck + 1], kk[3 * ck + 2]]);
-      const Qk = new Map;
-      for (let ck = 0; ck < mk.length; ck++) {
-        const kk = mk[ck];
-        for (const mk of kk) {
-          let kk = Qk.get(mk);
-          kk || Qk.set(mk, kk = []), kk.push(ck)
+    function ZF(FF) {
+      const LF = [],
+        yF = FF.length / 3;
+      for (let UF = 0; UF < yF; UF++) LF.push([FF[3 * UF], FF[3 * UF + 1], FF[3 * UF + 2]]);
+      const EF = new Map;
+      for (let UF = 0; UF < LF.length; UF++) {
+        const FF = LF[UF];
+        for (const LF of FF) {
+          let FF = EF.get(LF);
+          FF || EF.set(LF, FF = []), FF.push(UF)
         }
       }
-      const hk = new ck(Gk),
-        xk = [],
-        Hk = kk => {
-          const Gk = [kk];
-          for (; Gk.length > 0;) {
-            const kk = Gk.pop();
-            if (!hk.get(kk)) {
-              hk.set(kk, !0), xk.push(mk[kk]);
-              for (const ck of mk[kk]) {
-                const kk = Qk.get(ck);
-                if (!kk) return;
-                for (const mk of kk) hk.get(mk) || Gk.push(mk)
+      const VF = new UF(yF),
+        ZF = [],
+        pF = FF => {
+          const yF = [FF];
+          for (; yF.length > 0;) {
+            const FF = yF.pop();
+            if (!VF.get(FF)) {
+              VF.set(FF, !0), ZF.push(LF[FF]);
+              for (const UF of LF[FF]) {
+                const FF = EF.get(UF);
+                if (!FF) return;
+                for (const LF of FF) VF.get(LF) || yF.push(LF)
               }
             }
           }
         };
-      for (let ck = 0; ck < Gk; ck++) hk.get(ck) || Hk(ck);
-      let Jk = 0;
-      for (const ck of xk) kk[Jk++] = ck[0], kk[Jk++] = ck[1], kk[Jk++] = ck[2]
+      for (let UF = 0; UF < yF; UF++) VF.get(UF) || pF(UF);
+      let uF = 0;
+      for (const UF of ZF) FF[uF++] = UF[0], FF[uF++] = UF[1], FF[uF++] = UF[2]
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

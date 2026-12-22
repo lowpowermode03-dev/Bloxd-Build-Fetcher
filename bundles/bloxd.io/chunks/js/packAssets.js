@@ -1,293 +1,293 @@
 export const id = 61;
 export const ids = [61, 298];
 export const modules = {
-  39384: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      packDisplayName: () => Xk,
-      packModelMessage: () => Uk,
-      packModelSummary: () => lk,
-      refusedPackModels: () => gk
+  39548: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      packDisplayName: () => GF,
+      packModelMessage: () => eF,
+      packModelSummary: () => vF,
+      refusedPackModels: () => bF
     });
-    var Qk = Gk(6192),
-      hk = Gk(6199);
-    const ck = "DRACO",
-      xk = 0,
-      Hk = 1,
-      Jk = 0,
-      dk = 1,
-      Zk = 32768;
+    var EF = yF(6196),
+      VF = yF(6198);
+    const UF = "DRACO",
+      ZF = 0,
+      pF = 1,
+      uF = 0,
+      HF = 1,
+      NF = 32768;
 
-    function jk(kk) {
-      const mk = new DataView(kk.buffer, kk.byteOffset, kk.byteLength);
-      let Gk = 0;
-      const Qk = () => {
-          if (Gk >= kk.byteLength) throw new RangeError("past the stream");
-          return kk[Gk++]
+    function rF(FF) {
+      const LF = new DataView(FF.buffer, FF.byteOffset, FF.byteLength);
+      let yF = 0;
+      const EF = () => {
+          if (yF >= FF.byteLength) throw new RangeError("past the stream");
+          return FF[yF++]
         },
-        hk = () => {
-          if (Gk + 4 > kk.byteLength) throw new RangeError("past the stream");
-          const Qk = mk.getUint32(Gk, !0);
-          return Gk += 4, Qk
+        VF = () => {
+          if (yF + 4 > FF.byteLength) throw new RangeError("past the stream");
+          const EF = LF.getUint32(yF, !0);
+          return yF += 4, EF
         },
-        jk = () => {
-          let kk = 0;
-          for (let mk = 0; mk < 35; mk += 7) {
-            const Gk = Qk();
-            if (kk += (127 & Gk) * 2 ** mk, 0 === (128 & Gk)) return kk
+        rF = () => {
+          let FF = 0;
+          for (let LF = 0; LF < 35; LF += 7) {
+            const yF = EF();
+            if (FF += (127 & yF) * 2 ** LF, 0 === (128 & yF)) return FF
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let kk = 0; kk < ck.length; kk++)
-          if (Qk() !== ck.charCodeAt(kk)) return null;
-        const mk = Qk(),
-          Mk = Qk(),
-          nk = Qk(),
-          ek = Qk(),
-          Xk = Qk() | Qk() << 8;
-        if (2 !== mk) return null;
-        0 !== (Xk & Zk) && function(kk, mk, Gk) {
-          const Qk = () => {
-              mk(Gk())
+        for (let FF = 0; FF < UF.length; FF++)
+          if (EF() !== UF.charCodeAt(FF)) return null;
+        const LF = EF(),
+          AF = EF(),
+          CF = EF(),
+          JF = EF(),
+          GF = EF() | EF() << 8;
+        if (2 !== LF) return null;
+        0 !== (GF & NF) && function(FF, LF, yF) {
+          const EF = () => {
+              LF(yF())
             },
-            hk = () => {
-              let Gk = 1,
-                hk = !0;
-              for (; Gk > 0;) {
-                Gk--, hk || Qk(), hk = !1;
-                const ck = kk();
-                for (let Gk = 0; Gk < ck; Gk++) Qk(), mk(kk());
-                Gk += kk()
+            VF = () => {
+              let yF = 1,
+                VF = !0;
+              for (; yF > 0;) {
+                yF--, VF || EF(), VF = !1;
+                const UF = FF();
+                for (let yF = 0; yF < UF; yF++) EF(), LF(FF());
+                yF += FF()
               }
             },
-            ck = kk();
-          for (let xk = 0; xk < ck; xk++) kk(), hk();
-          hk()
-        }(jk, (mk => {
-          if (Gk + mk > kk.byteLength) throw new RangeError("past the stream");
-          Gk += mk
-        }), Qk);
-        const Uk = Mk < 2 ? hk : jk;
-        if (nk === xk) return {
+            UF = FF();
+          for (let ZF = 0; ZF < UF; ZF++) FF(), VF();
+          VF()
+        }(rF, (LF => {
+          if (yF + LF > FF.byteLength) throw new RangeError("past the stream");
+          yF += LF
+        }), EF);
+        const eF = AF < 2 ? VF : rF;
+        if (CF === ZF) return {
           faces: 0,
-          vertices: hk(),
-          minor: Mk
+          vertices: VF(),
+          minor: AF
         };
-        if (nk !== Hk) return null;
-        if (ek === Jk) {
+        if (CF !== pF) return null;
+        if (JF === uF) {
           return {
-            faces: Uk(),
-            vertices: Uk(),
-            minor: Mk
+            faces: eF(),
+            vertices: eF(),
+            minor: AF
           }
         }
-        if (ek !== dk) return null;
-        Qk(), Mk < 2 && jk();
-        const gk = jk();
+        if (JF !== HF) return null;
+        EF(), AF < 2 && rF();
+        const bF = rF();
         return {
-          faces: jk(),
-          vertices: gk,
-          minor: Mk
+          faces: rF(),
+          vertices: bF,
+          minor: AF
         }
       } catch {
         return null
       }
     }
 
-    function Mk(kk, mk, Gk) {
-      var Qk, hk;
-      if (null === (Qk = null === (hk = kk.extensionsUsed) || void 0 === hk ? void 0 : hk.includes("KHR_draco_mesh_compression")) || void 0 === Qk || !Qk) return null;
-      for (const Xk of null !== (ck = kk.meshes) && void 0 !== ck ? ck : []) {
-        var ck;
-        for (const Qk of Xk.primitives) {
-          var xk, Hk, Jk, dk, Zk, Mk;
-          const hk = null === (xk = Qk.extensions) || void 0 === xk ? void 0 : xk.KHR_draco_mesh_compression;
-          if ("object" !== typeof hk || null === hk) continue;
-          const ck = null === (Hk = kk.bufferViews) || void 0 === Hk ? void 0 : Hk[hk.bufferView];
-          if (null === mk || void 0 === ck) return nk;
-          const Xk = null !== (Jk = ck.byteOffset) && void 0 !== Jk ? Jk : 0,
-            Uk = jk(mk.subarray(Xk, Xk + ck.byteLength));
-          if (null === Uk && !Gk) continue;
-          const gk = null !== (dk = kk.accessors) && void 0 !== dk ? dk : [],
-            lk = null === (Zk = gk[Qk.attributes.POSITION]) || void 0 === Zk ? void 0 : Zk.count,
-            pk = void 0 === Qk.indices ? 0 : null === (Mk = gk[Qk.indices]) || void 0 === Mk ? void 0 : Mk.count;
-          if (null === Uk || void 0 === lk || void 0 === pk || 3 * Uk.faces !== pk || Uk.vertices > lk) return nk;
-          if (Gk && Uk.minor < 2) return ek
+    function AF(FF, LF, yF) {
+      var EF, VF;
+      if (null === (EF = null === (VF = FF.extensionsUsed) || void 0 === VF ? void 0 : VF.includes("KHR_draco_mesh_compression")) || void 0 === EF || !EF) return null;
+      for (const GF of null !== (UF = FF.meshes) && void 0 !== UF ? UF : []) {
+        var UF;
+        for (const EF of GF.primitives) {
+          var ZF, pF, uF, HF, NF, AF;
+          const VF = null === (ZF = EF.extensions) || void 0 === ZF ? void 0 : ZF.KHR_draco_mesh_compression;
+          if ("object" !== typeof VF || null === VF) continue;
+          const UF = null === (pF = FF.bufferViews) || void 0 === pF ? void 0 : pF[VF.bufferView];
+          if (null === LF || void 0 === UF) return CF;
+          const GF = null !== (uF = UF.byteOffset) && void 0 !== uF ? uF : 0,
+            eF = rF(LF.subarray(GF, GF + UF.byteLength));
+          if (null === eF && !yF) continue;
+          const bF = null !== (HF = FF.accessors) && void 0 !== HF ? HF : [],
+            vF = null === (NF = bF[EF.attributes.POSITION]) || void 0 === NF ? void 0 : NF.count,
+            QF = void 0 === EF.indices ? 0 : null === (AF = bF[EF.indices]) || void 0 === AF ? void 0 : AF.count;
+          if (null === eF || void 0 === vF || void 0 === QF || 3 * eF.faces !== QF || eF.vertices > vF) return CF;
+          if (yF && eF.minor < 2) return JF
         }
       }
       return null
     }
-    const nk = "has a Draco stream whose counts don't match its accessors",
-      ek = "has a Draco stream too old to decode: export it again";
+    const CF = "has a Draco stream whose counts don't match its accessors",
+      JF = "has a Draco stream too old to decode: export it again";
 
-    function Xk(kk) {
-      var mk;
-      return null !== (mk = kk.name) && void 0 !== mk ? mk : kk.fromFolderName || kk.id
+    function GF(FF) {
+      var LF;
+      return null !== (LF = FF.name) && void 0 !== LF ? LF : FF.fromFolderName || FF.id
     }
 
-    function Uk(kk, mk, Gk) {
-      return `Texture pack "${kk}": model "${mk}" was not loaded because it ${Gk}. The default model is used instead.`
+    function eF(FF, LF, yF) {
+      return `Texture pack "${FF}": model "${LF}" was not loaded because it ${yF}. The default model is used instead.`
     }
 
-    function gk(kk, mk, Gk) {
+    function bF(FF, LF, yF) {
       let {
-        strictDraco: ck = !1
+        strictDraco: UF = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const xk = {};
-      for (const [Hk, Jk] of Object.entries(mk)) {
-        let mk;
-        if (Jk.startsWith("data:")) try {
-          const kk = new Uint8Array((0, hk.n)(Jk));
-          if (mk = (0, Qk.b)(kk), null === mk) {
+      const ZF = {};
+      for (const [pF, uF] of Object.entries(LF)) {
+        let LF;
+        if (uF.startsWith("data:")) try {
+          const FF = new Uint8Array((0, VF.o)(uF));
+          if (LF = (0, EF.c)(FF), null === LF) {
             const {
-              json: Gk,
-              bin: Qk
-            } = (0, hk.r)(kk);
-            mk = Mk(Gk, Qk, ck)
+              json: yF,
+              bin: EF
+            } = (0, VF.s)(FF);
+            LF = AF(yF, EF, UF)
           }
         } catch {
-          mk = "is not a binary glTF 2.0 file"
-        } else mk = "loads data from outside the file";
-        mk && (xk[Hk] = mk, Gk && console.warn(Uk(kk, Hk, mk)))
+          LF = "is not a binary glTF 2.0 file"
+        } else LF = "loads data from outside the file";
+        LF && (ZF[pF] = LF, yF && console.warn(eF(FF, pF, LF)))
       }
-      return xk
+      return ZF
     }
 
-    function lk(kk, mk) {
-      const Gk = Object.keys(mk);
-      if (0 === Gk.length) return null;
-      if (1 === Gk.length) return Uk(kk, Gk[0], mk[Gk[0]]);
-      const Qk = Gk.map((kk => `"${kk}" ${mk[kk]}`)).join("; ");
-      return `Texture pack "${kk}": ${Gk.length} models were not loaded (${Qk}). The default models are used instead.`
+    function vF(FF, LF) {
+      const yF = Object.keys(LF);
+      if (0 === yF.length) return null;
+      if (1 === yF.length) return eF(FF, yF[0], LF[yF[0]]);
+      const EF = yF.map((FF => `"${FF}" ${LF[FF]}`)).join("; ");
+      return `Texture pack "${FF}": ${yF.length} models were not loaded (${EF}). The default models are used instead.`
     }
   },
-  66352: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      packAssets: () => lk
+  66324: (FF, LF, yF) => {
+    yF.d(LF, {
+      packAssets: () => vF
     });
-    var Qk = Gk(3021),
-      hk = Gk(3003),
-      ck = Gk(6188),
-      xk = Gk(39384),
-      Hk = Gk(6232),
-      Jk = Gk(6252);
+    var EF = yF(3029),
+      VF = yF(3014),
+      UF = yF(6192),
+      ZF = yF(39548),
+      pF = yF(6227),
+      uF = yF(6256);
 
-    function dk(kk, mk, Gk, Qk) {
-      const hk = `${(0,Hk.b)(kk,mk)}|sheets${Gk}`;
-      return Qk === Jk.c ? hk : `${hk}|layers${Qk}`
+    function HF(FF, LF, yF, EF) {
+      const VF = `${(0,pF.e)(FF,LF)}|sheets${yF}`;
+      return EF === uF.e ? VF : `${VF}|layers${EF}`
     }
-    var Zk = Gk(6258),
-      jk = Gk(6170),
-      Mk = Gk(6159),
-      nk = Gk(6236);
-    var ek = Gk(55380);
-    const Xk = 256;
-    let Uk = null,
-      gk = null;
+    var NF = yF(6258),
+      rF = yF(6178),
+      AF = yF(6165),
+      CF = yF(6236);
+    var JF = yF(55405);
+    const GF = 256;
+    let eF = null,
+      bF = null;
 
-    function lk(kk) {
-      var mk;
-      let Gk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Jk.c;
-      if ((null === (mk = Uk) || void 0 === mk ? void 0 : mk.pack) === kk.pack && Uk.maxLayerWidth === Gk) return Uk.assets;
-      const lk = (0, ek.d)(kk.pack, (0, ek.i)(kk));
-      if (null === lk || !(0, hk.i)(lk)) return Promise.resolve(null);
-      const qk = async function(kk, mk, Gk) {
-        var ek;
-        const Uk = null !== (ek = kk.textureOverrides) && void 0 !== ek ? ek : {},
+    function vF(FF) {
+      var LF;
+      let yF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uF.e;
+      if ((null === (LF = eF) || void 0 === LF ? void 0 : LF.pack) === FF.pack && eF.maxLayerWidth === yF) return eF.assets;
+      const vF = (0, JF.e)(FF.pack, (0, JF.l)(FF));
+      if (null === vF || !(0, VF.h)(vF)) return Promise.resolve(null);
+      const MF = async function(FF, LF, yF) {
+        var JF;
+        const eF = null !== (JF = FF.textureOverrides) && void 0 !== JF ? JF : {},
           {
-            id: lk,
-            version: qk
-          } = kk.metaData,
-          Ck = mk && lk !== Qk.o.CUSTOM,
-          Rk = {};
-        Ck && (gk = Rk);
-        let Pk, Lk, ik = Ck ? await async function(kk, mk, Gk, Qk) {
-          const hk = dk(kk, mk, Gk, Jk.c),
-            ck = dk(kk, mk, Gk, Qk),
-            xk = await (0, Hk.f)((kk => kk === hk || kk === ck));
-          return null !== xk && (Qk === Jk.c || xk.blockAtlasWidth <= Qk) ? xk : null
-        }(lk, qk, Xk, Gk): null;
-        if (null === ik) {
+            id: vF,
+            version: MF
+          } = FF.metaData,
+          wF = LF && vF !== EF.n.CUSTOM,
+          aF = {};
+        wF && (bF = aF);
+        let RF, qF, gF = wF ? await async function(FF, LF, yF, EF) {
+          const VF = HF(FF, LF, yF, uF.e),
+            UF = HF(FF, LF, yF, EF),
+            ZF = await (0, pF.j)((FF => FF === VF || FF === UF));
+          return null !== ZF && (EF === uF.e || ZF.blockAtlasWidth <= EF) ? ZF : null
+        }(vF, MF, GF, yF): null;
+        if (null === gF) {
           const {
-            blockMetadata: kk,
-            getDefaultTexture: mk,
-            textureNameToIndex: ck
-          } = await (0, hk.m)(), xk = (0, jk.c)(kk, ((kk, Gk) => ({
-            url: pk(Uk, mk, kk, "block" === Gk ? Mk.f.BLOCK : Mk.f.ITEM)
-          }))), Jk = await
-          function(kk, mk, Gk, Qk, hk, ck) {
-            return (0, nk.c)((xk => xk.WasmTextureWorker.generateRequired(kk, mk, Gk, Qk, hk, ck)))
-          }(kk, ck, xk, lk === Qk.c, Gk, Xk), Zk = Jk.assets;
-          ik = {
-            ...Zk,
+            blockMetadata: FF,
+            getDefaultTexture: LF,
+            textureNameToIndex: UF
+          } = await (0, VF.m)(), ZF = (0, rF.d)(FF, ((FF, yF) => ({
+            url: QF(eF, LF, FF, "block" === yF ? AF.h.BLOCK : AF.h.ITEM)
+          }))), uF = await
+          function(FF, LF, yF, EF, VF, UF) {
+            return (0, CF.e)((ZF => ZF.WasmTextureWorker.generateRequired(FF, LF, yF, EF, VF, UF)))
+          }(FF, UF, ZF, vF === EF.e, yF, GF), NF = uF.assets;
+          gF = {
+            ...NF,
             averageColors: {}
-          }, Pk = Jk.averageColors(), Ck && (Lk = Pk.then((async kk => {
-            null !== kk && gk === Rk && await
-            function(kk, mk, Gk, Qk, hk) {
-              return (0, Hk.k)(dk(kk, mk, Qk, hk), Gk)
-            }(lk, qk, {
-              ...Zk,
-              averageColors: kk
-            }, Xk, Jk.layerCap)
+          }, RF = uF.averageColors(), wF && (qF = RF.then((async FF => {
+            null !== FF && bF === aF && await
+            function(FF, LF, yF, EF, VF) {
+              return (0, pF.q)(HF(FF, LF, EF, VF), yF)
+            }(vF, MF, {
+              ...NF,
+              averageColors: FF
+            }, GF, uF.layerCap)
           })))
         }
-        return function(kk, mk) {
-          var Gk, Qk;
-          let hk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((Jk = kk.averageColors, 0 === Object.keys(null !== Jk && void 0 !== Jk ? Jk : {}).length ? null : kk.averageColors)),
-            Hk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var Jk;
-          const dk = null !== (Gk = mk.textureOverrides) && void 0 !== Gk ? Gk : {},
-            jk = null !== (Qk = mk.modelOverrides) && void 0 !== Qk ? Qk : {},
-            Mk = 0 === Object.keys(jk).length ? {} : (0, xk.refusedPackModels)((0, xk.packDisplayName)(mk.metaData), jk, !0, {
+        return function(FF, LF) {
+          var yF, EF;
+          let VF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((uF = FF.averageColors, 0 === Object.keys(null !== uF && void 0 !== uF ? uF : {}).length ? null : FF.averageColors)),
+            pF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var uF;
+          const HF = null !== (yF = LF.textureOverrides) && void 0 !== yF ? yF : {},
+            rF = null !== (EF = LF.modelOverrides) && void 0 !== EF ? EF : {},
+            AF = 0 === Object.keys(rF).length ? {} : (0, ZF.refusedPackModels)((0, ZF.packDisplayName)(LF.metaData), rF, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: nk,
-              rotatedBlockTextures: ek
-            } = kk,
-            Xk = (0, ck.c)((kk => void 0 === Mk[kk] && jk[kk] || null)),
-            Uk = kk => {
-              var mk, Gk;
-              return null !== (mk = null !== (Gk = nk[kk]) && void 0 !== Gk ? Gk : ek[kk]) && void 0 !== mk ? mk : null
+              animatedBlockTextures: CF,
+              rotatedBlockTextures: JF
+            } = FF,
+            GF = (0, UF.d)((FF => void 0 === AF[FF] && rF[FF] || null)),
+            eF = FF => {
+              var LF, yF;
+              return null !== (LF = null !== (yF = CF[FF]) && void 0 !== yF ? yF : JF[FF]) && void 0 !== LF ? LF : null
             };
           return {
             terrain: {
-              atlasSheets: kk.blockAtlasArr,
-              texture: Uk
+              atlasSheets: FF.blockAtlasArr,
+              texture: eF
             },
-            sheetPixels: [...kk.blockAtlasPixels],
-            heldUntil: Hk,
-            sheetLayout: kk.imagesPerAtlas,
-            sheetWidth: kk.blockAtlasWidth,
-            armourAtlasUrl: kk.armourAtlas,
-            texture: kk => {
-              var mk, Gk;
-              return null !== (mk = null !== (Gk = Uk(kk)) && void 0 !== Gk ? Gk : (0, Zk.i)(dk, kk)) && void 0 !== mk ? mk : null
+            sheetPixels: [...FF.blockAtlasPixels],
+            heldUntil: pF,
+            sheetLayout: FF.imagesPerAtlas,
+            sheetWidth: FF.blockAtlasWidth,
+            armourAtlasUrl: FF.armourAtlas,
+            texture: FF => {
+              var LF, yF;
+              return null !== (LF = null !== (yF = eF(FF)) && void 0 !== yF ? yF : (0, NF.e)(HF, FF)) && void 0 !== LF ? LF : null
             },
-            model: Xk,
-            averageColours: hk
+            model: GF,
+            averageColours: VF
           }
-        }(ik, kk, Pk, Lk)
-      }(lk, null === kk.gameSource, Gk), Ck = {
-        pack: kk.pack,
-        maxLayerWidth: Gk,
-        assets: qk
+        }(gF, FF, RF, qF)
+      }(vF, null === FF.gameSource, yF), wF = {
+        pack: FF.pack,
+        maxLayerWidth: yF,
+        assets: MF
       };
-      return Uk = Ck, qk.catch((() => {
-        Uk === Ck && (Uk = null)
-      })), qk
+      return eF = wF, MF.catch((() => {
+        eF === wF && (eF = null)
+      })), MF
     }
 
-    function pk(kk, mk, Qk, hk) {
-      const ck = (0, Zk.e)(kk, Qk);
-      if (ck) return ck;
+    function QF(FF, LF, EF, VF) {
+      const UF = (0, NF.d)(FF, EF);
+      if (UF) return UF;
       try {
-        return mk(Qk, hk).url
+        return LF(EF, VF).url
       } catch {
-        return Gk(6305)
+        return yF(6303)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

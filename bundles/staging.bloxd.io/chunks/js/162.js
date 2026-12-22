@@ -1,35 +1,35 @@
 export const id = 162;
 export const ids = [162, 163, 201];
 export const modules = {
-  8050: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Qk.h,
-      f: () => hk,
-      i: () => Qk.o
+  8013: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => EF.j,
+      i: () => VF,
+      m: () => EF.r
     });
-    var Qk = Gk(8058);
-    const hk = [!1, !0].flatMap((kk => ["terrain", "liquid", "model", "sky"].map((mk => ({
-      strict: kk,
-      program: mk
+    var EF = yF(8022);
+    const VF = [!1, !0].flatMap((FF => ["terrain", "liquid", "model", "sky"].map((LF => ({
+      strict: FF,
+      program: LF
     })))))
   },
-  42072: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      ShaderPackPage: () => nk,
-      harnessShaderPackMode: () => gk,
-      setHarnessUrlShaderPack: () => Uk,
-      shaderPackPage: () => Xk
+  42202: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      ShaderPackPage: () => CF,
+      harnessShaderPackMode: () => bF,
+      setHarnessUrlShaderPack: () => eF,
+      shaderPackPage: () => GF
     });
-    var Qk = Gk(110),
-      hk = (Gk(5861), Gk(5878)),
-      ck = Gk(5865),
-      xk = (Gk(8050), Gk(5853)),
-      Hk = Gk(1062),
-      Jk = Gk(10389),
-      dk = Gk(5844),
-      Zk = Gk(5869);
-    Gk(10371);
-    const jk = {
+    var EF = yF(104),
+      VF = (yF(5826), yF(5856)),
+      UF = yF(5835),
+      ZF = (yF(8013), yF(5824)),
+      pF = yF(1017),
+      uF = yF(10338),
+      HF = yF(5813),
+      NF = yF(5848);
+    yF(10313);
+    const rF = {
         status: "active",
         pack: {
           name: "Low Preset",
@@ -38,337 +38,337 @@ export const modules = {
           fromTestArm: !0
         }
       },
-      Mk = {
+      AF = {
         status: "none"
       };
-    class nk {
+    class CF {
       constructor() {
         this.stored = null, this.compiling = null, this.pagePack = null, this.resolved = null, this.taken = !1
       }
       preload() {
         if (null === this.stored) {
-          if ((0, xk.i)(Qk.featureFlags.settings.canUseShaderPacks) && !(0, Zk.shaderPackPresetV2StartsHere)()) return this.stored = Promise.resolve(null), ek().then((kk => {
-            kk && (0, Hk.g)(null)
+          if ((0, ZF.h)(EF.featureFlags.settings.canUseShaderPacks) && !(0, NF.shaderPackPresetV2StartsHere)()) return this.stored = Promise.resolve(null), JF().then((FF => {
+            FF && (0, pF.i)(null)
           })), this.stored;
-          this.prefetchHint() && !(0, Hk.e)() && this.compiler().catch((() => {})), this.stored = this.readStored()
+          this.prefetchHint() && !(0, pF.e)() && this.compiler().catch((() => {})), this.stored = this.readStored()
         }
         return this.stored
       }
       prefetchHint() {
-        return (0, xk.f)(Qk.featureFlags.settings.canUseShaderPacks)
+        return (0, ZF.e)(EF.featureFlags.settings.canUseShaderPacks)
       }
       async loadActive() {
-        const kk = await this.load();
-        return "active" !== kk.status ? null : void 0 === kk.pack.builtIn ? kk.pack : null
+        const FF = await this.load();
+        return "active" !== FF.status ? null : void 0 === FF.pack.builtIn ? FF.pack : null
       }
       async loadActivePreset() {
-        const kk = await this.load();
-        return "active" === kk.status ? kk.pack : null
+        const FF = await this.load();
+        return "active" === FF.status ? FF.pack : null
       }
       loadAhead() {
         return this.loadOnce()
       }
       load() {
-        return !this.taken && (0, ck.b)() && (this.stored = null, this.pagePack = null, this.resolved = null), this.taken = !0, this.loadOnce().then((kk => "active" === kk.status && (0, dk.shaderPackPresetTestDroppedHere)(kk.pack) ? Mk : kk))
+        return !this.taken && (0, UF.d)() && (this.stored = null, this.pagePack = null, this.resolved = null), this.taken = !0, this.loadOnce().then((FF => "active" === FF.status && (0, HF.shaderPackPresetTestDroppedHere)(FF.pack) ? AF : FF))
       }
       hasNone() {
-        var kk;
-        return "none" === (null === (kk = this.resolved) || void 0 === kk ? void 0 : kk.status)
+        var FF;
+        return "none" === (null === (FF = this.resolved) || void 0 === FF ? void 0 : FF.status)
       }
-      presetLabel(kk) {
-        var mk, Gk;
-        return kk && "active" === (null === (mk = this.resolved) || void 0 === mk ? void 0 : mk.status) ? null !== (Gk = this.resolved.pack.preset) && void 0 !== Gk ? Gk : "custom" : "none"
+      presetLabel(FF) {
+        var LF, yF;
+        return FF && "active" === (null === (LF = this.resolved) || void 0 === LF ? void 0 : LF.status) ? null !== (yF = this.resolved.pack.preset) && void 0 !== yF ? yF : "custom" : "none"
       }
-      block(kk) {
+      block(FF) {
         this.resolved = {
           status: "blocked",
-          messageKey: kk,
+          messageKey: FF,
           variants: null
         }, this.pagePack = Promise.resolve(this.resolved)
       }
       loadOnce() {
         if (null === this.pagePack) {
-          const kk = this.read().catch((kk => (console.error("Failed to load the shader pack", kk), Mk))).then((mk => (this.pagePack === kk && (this.resolved = mk), mk)));
-          this.pagePack = kk
+          const FF = this.read().catch((FF => (console.error("Failed to load the shader pack", FF), AF))).then((LF => (this.pagePack === FF && (this.resolved = LF), LF)));
+          this.pagePack = FF
         }
         return this.pagePack
       }
       compiler() {
-        return this.compiling ??= Promise.all([Gk.e(104), Gk.e(197), Gk.e(198), Gk.e(205)]).then((() => Gk(54529))).then((kk => (kk.prefetchCompiler(), kk))), this.compiling
+        return this.compiling ??= Promise.all([yF.e(104), yF.e(197), yF.e(198), yF.e(205)]).then((() => yF(54538))).then((FF => (FF.prefetchCompiler(), FF))), this.compiling
       }
       async readStored() {
-        const kk = await ek();
-        if (!kk) return kk;
-        const mk = null !== (0, hk.k)(kk);
-        void 0 === kk.preset || mk || Gk.e(337).then((() => Gk(43911))).catch((() => {}));
-        return (mk ? Gk.e(206).then((() => Gk(10383))).then((kk => {
+        const FF = await JF();
+        if (!FF) return FF;
+        const LF = null !== (0, VF.m)(FF);
+        void 0 === FF.preset || LF || yF.e(337).then((() => yF(43992))).catch((() => {}));
+        return (LF ? yF.e(206).then((() => yF(10329))).then((FF => {
           let {
-            reconcileStoredShaderPackHint: mk
-          } = kk;
-          return () => mk(null)
-        })) : this.compiler().then((kk => kk.reconcileHint))).then((async kk => (await this.pagePack, kk()))).catch((kk => {
-          console.error("Failed to correct the shader pack hint", kk)
-        })), kk
+            reconcileStoredShaderPackHint: LF
+          } = FF;
+          return () => LF(null)
+        })) : this.compiler().then((FF => FF.reconcileHint))).then((async FF => (await this.pagePack, FF()))).catch((FF => {
+          console.error("Failed to correct the shader pack hint", FF)
+        })), FF
       }
       async read() {
-        const kk = await this.preload();
-        if (!kk) return (0, Zk.shaderPackPresetV2LowHere)() ? jk : null !== null ? null : Mk;
-        const mk = (0, hk.k)(kk);
-        if (null === mk) return (await this.compiler()).compilePagePack(kk);
-        if (!await (0, hk.l)(kk)) return Mk;
+        const FF = await this.preload();
+        if (!FF) return (0, NF.shaderPackPresetV2LowHere)() ? rF : null !== null ? null : AF;
+        const LF = (0, VF.m)(FF);
+        if (null === LF) return (await this.compiler()).compilePagePack(FF);
+        if (!await (0, VF.n)(FF)) return AF;
         const {
-          name: Gk
-        } = kk.manifest;
+          name: yF
+        } = FF.manifest;
         return {
           status: "active",
           pack: {
-            name: Gk,
-            builtIn: mk,
-            ...kk.preset && {
-              preset: kk.preset,
-              presetCopy: kk
+            name: yF,
+            builtIn: LF,
+            ...FF.preset && {
+              preset: FF.preset,
+              presetCopy: FF
             }
           }
         }
       }
     }
-    async function ek() {
-      if (!(0, xk.m)(Qk.featureFlags.settings.canUseShaderPacks)) return null;
+    async function JF() {
+      if (!(0, ZF.k)(EF.featureFlags.settings.canUseShaderPacks)) return null;
       try {
-        const kk = await (0, Jk.g)(!0);
-        return kk || (0, Hk.g)("none"), await (0, Zk.startShaderPackPresetV2)(kk), kk
-      } catch (kk) {
-        return console.error("Failed to read the stored shader pack", kk), (0, Hk.g)(null), null
+        const FF = await (0, uF.h)(!0);
+        return FF || (0, pF.i)("none"), await (0, NF.startShaderPackPresetV2)(FF), FF
+      } catch (FF) {
+        return console.error("Failed to read the stored shader pack", FF), (0, pF.i)(null), null
       }
     }
-    const Xk = new nk;
+    const GF = new CF;
 
-    function Uk(kk, mk) {}
+    function eF(FF, LF) {}
 
-    function gk() {
+    function bF() {
       return null
     }
   },
-  10389: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk,
-      g: () => ck
+  10338: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => VF,
+      h: () => UF
     });
-    var Qk = Gk(39);
-    const hk = "shaderPack";
-    async function ck() {
-      var kk;
-      let mk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (kk = await Qk.f.getItem(hk, mk)) && void 0 !== kk ? kk : null
+    var EF = yF(36);
+    const VF = "shaderPack";
+    async function UF() {
+      var FF;
+      let LF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+      return null !== (FF = await EF.f.getItem(VF, LF)) && void 0 !== FF ? FF : null
     }
   },
-  10371: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => xk,
-      shaderPackTextures: () => Hk
+  10313: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => ZF,
+      shaderPackTextures: () => pF
     });
-    var Qk = Gk(8058);
-    let hk = null,
-      ck = null;
+    var EF = yF(8022);
+    let VF = null,
+      UF = null;
 
-    function xk() {
-      return ck ??= Promise.all([Gk.e(100), Gk.e(175)]).then((() => Gk(43909))).then((kk => {
+    function ZF() {
+      return UF ??= Promise.all([yF.e(100), yF.e(175)]).then((() => yF(43989))).then((FF => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: mk,
-          textureNameToIndex: Gk,
-          textureAnimationData: ck
-        } = kk;
-        return hk ??= (0, Qk.i)(Gk, ck, mk), hk
-      })), ck
+          FORMER_BLOCK_IMAGE_NAMES: LF,
+          textureNameToIndex: yF,
+          textureAnimationData: UF
+        } = FF;
+        return VF ??= (0, EF.m)(yF, UF, LF), VF
+      })), UF
     }
 
-    function Hk() {
-      if (null === hk) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return hk
+    function pF() {
+      if (null === VF) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return VF
     }
   },
-  8058: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Hk,
-      f: () => xk,
-      h: () => Qk,
-      i: () => Xk,
-      m: () => jk,
-      o: () => hk,
-      s: () => ck,
-      v: () => dk,
-      x: () => Zk,
-      z: () => Mk
+  8022: (FF, LF, yF) => {
+    yF.d(LF, {
+      B: () => AF,
+      e: () => pF,
+      f: () => ZF,
+      j: () => EF,
+      m: () => GF,
+      o: () => rF,
+      r: () => VF,
+      u: () => UF,
+      v: () => HF,
+      x: () => NF
     });
-    const Qk = 5;
+    const EF = 5;
 
-    function hk(kk) {
-      return kk === Qk
+    function VF(FF) {
+      return FF === EF
     }
 
-    function ck(kk) {
-      return [...kk.features]
+    function UF(FF) {
+      return [...FF.features]
     }
-    const xk = 262144,
-      Hk = 256,
-      Jk = 256;
+    const ZF = 262144,
+      pF = 256,
+      uF = 256;
 
-    function dk(kk) {
-      if ("object" !== typeof kk || null === kk || Array.isArray(kk)) return "The pack has no files.";
-      const mk = [];
-      for (const [Gk, Qk] of Object.entries(kk)) {
-        if ("string" !== typeof Qk) return `${Gk} isn't text.`;
-        mk.push({
-          path: Gk,
-          source: Qk
+    function HF(FF) {
+      if ("object" !== typeof FF || null === FF || Array.isArray(FF)) return "The pack has no files.";
+      const LF = [];
+      for (const [yF, EF] of Object.entries(FF)) {
+        if ("string" !== typeof EF) return `${yF} isn't text.`;
+        LF.push({
+          path: yF,
+          source: EF
         })
       }
-      return mk.sort(((kk, mk) => jk(kk.path, mk.path))),
-        function(kk) {
-          if (0 === kk.length) return "The pack has no .wgsl files.";
-          if (kk.length > Hk) return `The pack has more than ${Hk} .wgsl files.`;
-          const mk = new Set;
+      return LF.sort(((FF, LF) => rF(FF.path, LF.path))),
+        function(FF) {
+          if (0 === FF.length) return "The pack has no .wgsl files.";
+          if (FF.length > pF) return `The pack has more than ${pF} .wgsl files.`;
+          const LF = new Set;
           for (const {
-              path: Gk
+              path: yF
             }
-            of kk) {
-            const kk = nk(Gk);
-            if (null !== kk) return kk;
-            if (mk.has(Gk)) return `The pack has two files at ${Gk}.`;
-            mk.add(Gk)
+            of FF) {
+            const FF = CF(yF);
+            if (null !== FF) return FF;
+            if (LF.has(yF)) return `The pack has two files at ${yF}.`;
+            LF.add(yF)
           }
-          return Mk(kk) > xk ? `The pack's .wgsl files are over ${xk/1024} KB in total.` : null
-        }(mk) ?? mk
+          return AF(FF) > ZF ? `The pack's .wgsl files are over ${ZF/1024} KB in total.` : null
+        }(LF) ?? LF
     }
 
-    function Zk(kk) {
-      const mk = {};
-      for (const Gk of kk) mk[Gk.path] = Gk.source;
-      return mk
+    function NF(FF) {
+      const LF = {};
+      for (const yF of FF) LF[yF.path] = yF.source;
+      return LF
     }
 
-    function jk(kk, mk) {
-      return kk < mk ? -1 : kk > mk ? 1 : 0
+    function rF(FF, LF) {
+      return FF < LF ? -1 : FF > LF ? 1 : 0
     }
 
-    function Mk(kk) {
-      const mk = new TextEncoder;
-      let Gk = 0;
+    function AF(FF) {
+      const LF = new TextEncoder;
+      let yF = 0;
       for (const {
-          source: Qk
+          source: EF
         }
-        of kk) Gk += mk.encode(Qk).byteLength;
-      return Gk
+        of FF) yF += LF.encode(EF).byteLength;
+      return yF
     }
 
-    function nk(kk) {
-      if (!kk.toLowerCase().endsWith(".wgsl")) return `${kk} isn't a .wgsl file.`;
-      if (kk.length > Jk) return `A file path is over ${Jk} characters.`;
-      if (kk.includes("\\") || /[\u0000-\u001f]/.test(kk)) return `${kk} isn't a valid file path.`;
-      return kk.split("/").some((kk => "" === kk || "." === kk || ".." === kk)) ? `${kk} isn't a valid file path.` : null
+    function CF(FF) {
+      if (!FF.toLowerCase().endsWith(".wgsl")) return `${FF} isn't a .wgsl file.`;
+      if (FF.length > uF) return `A file path is over ${uF} characters.`;
+      if (FF.includes("\\") || /[\u0000-\u001f]/.test(FF)) return `${FF} isn't a valid file path.`;
+      return FF.split("/").some((FF => "" === FF || "." === FF || ".." === FF)) ? `${FF} isn't a valid file path.` : null
     }
-    const ek = /^(.*)\[rot\[([1-4])$/;
+    const JF = /^(.*)\[rot\[([1-4])$/;
 
-    function Xk(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const Qk = new Map;
-      mk.forEach(((kk, mk) => {
+    function GF(FF, LF) {
+      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const EF = new Map;
+      LF.forEach(((FF, LF) => {
         let {
-          numAnimStates: Gk,
-          animStartIdx: hk
-        } = kk;
-        for (let ck = 1; ck < Gk; ck++) Qk.set(hk + ck - 1, mk)
+          numAnimStates: yF,
+          animStartIdx: VF
+        } = FF;
+        for (let UF = 1; UF < yF; UF++) EF.set(VF + UF - 1, LF)
       }));
-      const hk = Object.entries(kk),
-        ck = new Map;
-      for (const [Xk, Uk] of hk) {
-        const kk = ek.exec(Xk);
-        "1" === kk?.[2] && ck.set(kk[1], Uk + 1)
+      const VF = Object.entries(FF),
+        UF = new Map;
+      for (const [GF, eF] of VF) {
+        const FF = JF.exec(GF);
+        "1" === FF?.[2] && UF.set(FF[1], eF + 1)
       }
-      const xk = kk => {
-          const mk = ek.exec(kk);
-          return mk && ck.has(mk[1]) ? {
-            root: mk[1],
-            rotation: Number(mk[2]) - 1
+      const ZF = FF => {
+          const LF = JF.exec(FF);
+          return LF && UF.has(LF[1]) ? {
+            root: LF[1],
+            rotation: Number(LF[2]) - 1
           } : null
         },
-        Hk = new Set(hk.map((kk => {
-          let [mk] = kk;
-          return xk(mk)?.root ?? mk
+        pF = new Set(VF.map((FF => {
+          let [LF] = FF;
+          return ZF(LF)?.root ?? LF
         }))),
-        Jk = (kk, Gk) => {
-          const Qk = kk.replace(/_?0$/, "");
-          return (mk[Gk]?.numAnimStates ?? 0) > 1 && !Hk.has(Qk) ? Qk : kk
+        uF = (FF, yF) => {
+          const EF = FF.replace(/_?0$/, "");
+          return (LF[yF]?.numAnimStates ?? 0) > 1 && !pF.has(EF) ? EF : FF
         },
-        dk = new Map;
-      for (const [ek, Xk] of hk) dk.set(Xk, Jk(xk(ek)?.root ?? ek, Xk));
-      const Zk = hk.reduce(((kk, mk) => {
-          let [, Gk] = mk;
-          return Math.max(kk, Gk + 1)
+        HF = new Map;
+      for (const [JF, GF] of VF) HF.set(GF, uF(ZF(JF)?.root ?? JF, GF));
+      const NF = VF.reduce(((FF, LF) => {
+          let [, yF] = LF;
+          return Math.max(FF, yF + 1)
         }), 0),
-        jk = Array.from({
-          length: Zk
-        }, ((kk, mk) => ({
-          id: mk + 1,
+        rF = Array.from({
+          length: NF
+        }, ((FF, LF) => ({
+          id: LF + 1,
           rotation: 0
         }))),
-        Mk = new Map,
-        nk = new Map;
-      for (const [ek, Xk] of hk) {
-        const kk = xk(ek),
-          mk = Qk.get(Xk);
-        if (void 0 !== mk) {
-          const Gk = dk.get(mk);
-          nk.set(ek, {
-            name: ek,
-            texture: Gk,
+        AF = new Map,
+        CF = new Map;
+      for (const [JF, GF] of VF) {
+        const FF = ZF(JF),
+          LF = EF.get(GF);
+        if (void 0 !== LF) {
+          const yF = HF.get(LF);
+          CF.set(JF, {
+            name: JF,
+            texture: yF,
             kind: "frame"
-          }), kk && !nk.has(kk.root) && nk.set(kk.root, {
-            name: kk.root,
-            texture: Gk,
+          }), FF && !CF.has(FF.root) && CF.set(FF.root, {
+            name: FF.root,
+            texture: yF,
             kind: "frame"
           });
           continue
         }
-        const Gk = dk.get(Xk),
-          hk = kk?.root ?? ek;
-        if (Gk !== hk && nk.set(hk, {
-            name: hk,
-            texture: Gk,
+        const yF = HF.get(GF),
+          VF = FF?.root ?? JF;
+        if (yF !== VF && CF.set(VF, {
+            name: VF,
+            texture: yF,
             kind: "frame"
-          }), kk) {
-          const mk = ck.get(kk.root);
-          jk[Xk] = {
-            id: mk,
-            rotation: kk.rotation
-          }, Mk.set(Gk, mk), nk.set(ek, {
-            name: ek,
-            texture: Gk,
+          }), FF) {
+          const LF = UF.get(FF.root);
+          rF[GF] = {
+            id: LF,
+            rotation: FF.rotation
+          }, AF.set(yF, LF), CF.set(JF, {
+            name: JF,
+            texture: yF,
             kind: "rotation"
           })
-        } else Mk.set(Gk, Xk + 1)
+        } else AF.set(yF, GF + 1)
       }
-      for (const ek of Mk.keys()) nk.delete(ek);
-      for (const [ek, Xk] of Gk) {
-        const kk = Mk.get(Xk);
-        void 0 === kk || Mk.has(ek) || (Mk.set(ek, kk), nk.delete(ek))
+      for (const JF of AF.keys()) CF.delete(JF);
+      for (const [JF, GF] of yF) {
+        const FF = AF.get(GF);
+        void 0 === FF || AF.has(JF) || (AF.set(JF, FF), CF.delete(JF))
       }
       return {
-        named: [...Mk].sort(((kk, mk) => {
-          let [Gk] = kk, [Qk] = mk;
-          return Gk < Qk ? -1 : Gk > Qk ? 1 : 0
-        })).map((kk => {
-          let [mk, Gk] = kk;
+        named: [...AF].sort(((FF, LF) => {
+          let [yF] = FF, [EF] = LF;
+          return yF < EF ? -1 : yF > EF ? 1 : 0
+        })).map((FF => {
+          let [LF, yF] = FF;
           return {
-            name: mk,
-            id: Gk
+            name: LF,
+            id: yF
           }
         })),
-        aliases: [...nk.values()],
-        layers: jk
+        aliases: [...CF.values()],
+        layers: rF
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

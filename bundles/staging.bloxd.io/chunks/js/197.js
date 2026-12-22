@@ -1,396 +1,396 @@
 export const id = 197;
 export const ids = [197, 206];
 export const modules = {
-  10381: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      SHADER_PACK_PRESETS: () => Jk,
-      isShaderPackPreset: () => dk,
-      loadShaderPackPreset: () => jk,
-      shippedPresetOf: () => Zk,
-      toStoredPreset: () => Mk,
-      turnOffFailedPreset: () => ek,
-      withCurrentPreset: () => nk
+  10326: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      SHADER_PACK_PRESETS: () => uF,
+      isShaderPackPreset: () => HF,
+      loadShaderPackPreset: () => rF,
+      shippedPresetOf: () => NF,
+      toStoredPreset: () => AF,
+      turnOffFailedPreset: () => JF,
+      withCurrentPreset: () => CF
     });
-    var Qk = Gk(10343),
-      hk = Gk(10383),
-      ck = Gk(10389),
-      xk = Gk(1183),
-      Hk = Gk(5878);
-    const Jk = ["low", "high", "ultra"];
+    var EF = yF(10293),
+      VF = yF(10329),
+      UF = yF(10338),
+      ZF = yF(1175),
+      pF = yF(5856);
+    const uF = ["low", "high", "ultra"];
 
-    function dk(kk) {
-      return Jk.includes(kk)
+    function HF(FF) {
+      return uF.includes(FF)
     }
 
-    function Zk(kk) {
-      return dk(kk.preset) ? kk.preset : void 0
+    function NF(FF) {
+      return HF(FF.preset) ? FF.preset : void 0
     }
-    async function jk(kk) {
+    async function rF(FF) {
       const {
-        PRESET_SOURCES: mk
-      } = await Gk.e(337).then((() => Gk(43911)));
-      return (0, Qk.f)(mk[kk])
+        PRESET_SOURCES: LF
+      } = await yF.e(337).then((() => yF(43992)));
+      return (0, EF.i)(LF[FF])
     }
 
-    function Mk(kk, mk, Gk) {
+    function AF(FF, LF, yF) {
       return {
-        ...(0, hk.toStoredShaderPack)(kk, mk),
-        preset: Gk
+        ...(0, VF.toStoredShaderPack)(FF, LF),
+        preset: yF
       }
     }
-    async function nk(kk, mk) {
-      if (!dk(kk.preset)) return kk;
-      const Gk = await Xk(kk.preset);
-      return null === Gk || Uk(kk, Gk) && !(0, Hk.n)(kk.validation) ? kk : await (0, hk.replaceShaderPack)(kk, Gk, mk) ? Gk : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), kk)
+    async function CF(FF, LF) {
+      if (!HF(FF.preset)) return FF;
+      const yF = await GF(FF.preset);
+      return null === yF || eF(FF, yF) && !(0, pF.q)(FF.validation) ? FF : await (0, VF.replaceShaderPack)(FF, yF, LF) ? yF : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), FF)
     }
-    async function ek(kk) {
-      var mk, Gk;
-      if (!dk(kk.preset)) return;
-      const Qk = null !== (0, Hk.k)(kk),
-        Jk = Qk ? await Xk(kk.preset) : null,
-        Zk = await (0, ck.g)(!0);
-      if ((null === Zk || void 0 === Zk ? void 0 : Zk.preset) !== kk.preset) return;
-      if (!Qk && (!0 !== (null === (mk = Zk.validation) || void 0 === mk ? void 0 : mk.ok) || !Uk(Zk, kk))) return;
-      const jk = null !== Jk && void 0 !== Jk ? Jk : Zk,
-        Mk = {
-          clientBuild: (0, xk.e)()
+    async function JF(FF) {
+      var LF, yF;
+      if (!HF(FF.preset)) return;
+      const EF = null !== (0, pF.m)(FF),
+        uF = EF ? await GF(FF.preset) : null,
+        NF = await (0, UF.h)(!0);
+      if ((null === NF || void 0 === NF ? void 0 : NF.preset) !== FF.preset) return;
+      if (!EF && (!0 !== (null === (LF = NF.validation) || void 0 === LF ? void 0 : LF.ok) || !eF(NF, FF))) return;
+      const rF = null !== uF && void 0 !== uF ? uF : NF,
+        AF = {
+          clientBuild: (0, ZF.c)()
         };
-      await (0, hk.replaceShaderPack)(Zk, {
-        ...jk,
+      await (0, VF.replaceShaderPack)(NF, {
+        ...rF,
         validation: {
-          ...null !== (Gk = Zk.validation) && void 0 !== Gk ? Gk : Hk.d,
+          ...null !== (yF = NF.validation) && void 0 !== yF ? yF : pF.d,
           ok: !1,
-          failedInGame: Mk
+          failedInGame: AF
         }
       }, null)
     }
-    async function Xk(kk) {
+    async function GF(FF) {
       try {
-        return Mk(await jk(kk), null, kk)
-      } catch (mk) {
-        return console.error(`Failed to load shader pack preset ${kk}`, mk), null
+        return AF(await rF(FF), null, FF)
+      } catch (LF) {
+        return console.error(`Failed to load shader pack preset ${FF}`, LF), null
       }
     }
 
-    function Uk(kk, mk) {
-      const Gk = Object.keys(kk.files);
-      return JSON.stringify(kk.manifest) === JSON.stringify(mk.manifest) && Gk.length === Object.keys(mk.files).length && Gk.every((Gk => Object.hasOwn(mk.files, Gk) && kk.files[Gk] === mk.files[Gk]))
+    function eF(FF, LF) {
+      const yF = Object.keys(FF.files);
+      return JSON.stringify(FF.manifest) === JSON.stringify(LF.manifest) && yF.length === Object.keys(LF.files).length && yF.every((yF => Object.hasOwn(LF.files, yF) && FF.files[yF] === LF.files[yF]))
     }
   },
-  10343: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => dk,
-      f: () => Zk
+  10293: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => HF,
+      i: () => NF
     });
-    var Qk = Gk(8058),
-      hk = Gk(8050),
-      ck = Gk(6154);
-    const xk = 33554432,
-      Hk = 1024,
-      Jk = 65536;
-    async function dk(kk) {
-      const mk = (0, ck.p)(kk);
-      if (mk) {
-        if (mk.size > xk) throw new ck.d("shaderPack:loadZipTooBig", {
-          megabytes: String(xk / 1048576)
+    var EF = yF(8022),
+      VF = yF(8013),
+      UF = yF(6156);
+    const ZF = 33554432,
+      pF = 1024,
+      uF = 65536;
+    async function HF(FF) {
+      const LF = (0, UF.p)(FF);
+      if (LF) {
+        if (LF.size > ZF) throw new UF.c("shaderPack:loadZipTooBig", {
+          megabytes: String(ZF / 1048576)
         });
-        return async function(kk) {
-          return jk((0, ck.i)(kk, Hk).map((mk => ({
-            path: mk.path,
-            read: Gk => (0, ck.m)(kk, mk, Gk)
+        return async function(FF) {
+          return rF((0, UF.i)(FF, pF).map((LF => ({
+            path: LF.path,
+            read: yF => (0, UF.n)(FF, LF, yF)
           }))))
-        }(new Uint8Array(await mk.arrayBuffer()))
+        }(new Uint8Array(await LF.arrayBuffer()))
       }
-      return jk(kk.map((kk => ({
-        path: (0, ck.j)(kk),
-        read: mk => async function(kk, mk) {
-          return kk.size > mk ? null : new Uint8Array(await kk.arrayBuffer())
-        }(kk, mk)
+      return rF(FF.map((FF => ({
+        path: (0, UF.k)(FF),
+        read: LF => async function(FF, LF) {
+          return FF.size > LF ? null : new Uint8Array(await FF.arrayBuffer())
+        }(FF, LF)
       }))))
     }
-    async function Zk(kk) {
-      return jk(Object.keys(kk).map((mk => {
-        const Gk = (new TextEncoder).encode(kk[mk]);
+    async function NF(FF) {
+      return rF(Object.keys(FF).map((LF => {
+        const yF = (new TextEncoder).encode(FF[LF]);
         return {
-          path: mk,
-          read: async kk => Gk.byteLength > kk ? null : Gk
+          path: LF,
+          read: async FF => yF.byteLength > FF ? null : yF
         }
       })))
     }
-    async function jk(kk) {
-      const mk = function(kk) {
-          const mk = kk.length > 0 ? kk[0].path.indexOf("/") : -1;
-          if (-1 === mk) return kk;
-          const Gk = kk[0].path.slice(0, mk + 1);
-          if (!kk.every((kk => kk.path.startsWith(Gk)))) return kk;
-          return kk.map((kk => ({
-            ...kk,
-            path: kk.path.slice(Gk.length)
+    async function rF(FF) {
+      const LF = function(FF) {
+          const LF = FF.length > 0 ? FF[0].path.indexOf("/") : -1;
+          if (-1 === LF) return FF;
+          const yF = FF[0].path.slice(0, LF + 1);
+          if (!FF.every((FF => FF.path.startsWith(yF)))) return FF;
+          return FF.map((FF => ({
+            ...FF,
+            path: FF.path.slice(yF.length)
           })))
-        }(kk.filter((kk => !(0, ck.e)(kk.path)))),
-        Gk = mk.filter((kk => "pack.json" === kk.path.toLowerCase()));
-      if (0 === Gk.length) throw new ck.d("shaderPack:loadNoManifest");
-      if (Gk.length > 1) throw new ck.d("shaderPack:loadDuplicateManifest");
-      const xk = Gk[0],
-        Hk = await xk.read(Jk);
-      if (null === Hk) throw new ck.d("shaderPack:loadManifestTooBig", {
-        kilobytes: String(Jk / 1024)
+        }(FF.filter((FF => !(0, UF.e)(FF.path)))),
+        yF = LF.filter((FF => "pack.json" === FF.path.toLowerCase()));
+      if (0 === yF.length) throw new UF.c("shaderPack:loadNoManifest");
+      if (yF.length > 1) throw new UF.c("shaderPack:loadDuplicateManifest");
+      const ZF = yF[0],
+        pF = await ZF.read(uF);
+      if (null === pF) throw new UF.c("shaderPack:loadManifestTooBig", {
+        kilobytes: String(uF / 1024)
       });
-      const dk = function(kk) {
-          let mk;
+      const HF = function(FF) {
+          let LF;
           try {
-            mk = JSON.parse(kk)
-          } catch (dk) {
-            throw new ck.d("shaderPack:loadManifestNotJson", {
-              error: dk.message
+            LF = JSON.parse(FF)
+          } catch (HF) {
+            throw new UF.c("shaderPack:loadManifestNotJson", {
+              error: HF.message
             }, {
-              cause: dk
+              cause: HF
             })
           }
-          if ("object" !== typeof mk || null === mk || Array.isArray(mk)) throw new ck.d("shaderPack:loadManifestNotObject");
+          if ("object" !== typeof LF || null === LF || Array.isArray(LF)) throw new UF.c("shaderPack:loadManifestNotObject");
           const {
-            apiVersion: Gk,
-            name: Qk,
-            author: xk,
-            description: Hk,
-            keepCircleShadows: Jk
-          } = mk;
-          if (void 0 === Gk) throw new ck.d("shaderPack:loadNoApiVersion", {
-            version: String(hk.c)
+            apiVersion: yF,
+            name: EF,
+            author: ZF,
+            description: pF,
+            keepCircleShadows: uF
+          } = LF;
+          if (void 0 === yF) throw new UF.c("shaderPack:loadNoApiVersion", {
+            version: String(VF.e)
           });
-          if (!(0, hk.i)(Gk)) throw new ck.d("shaderPack:loadWrongApiVersion", {
-            packVersion: JSON.stringify(Gk),
-            version: String(hk.c)
+          if (!(0, VF.m)(yF)) throw new UF.c("shaderPack:loadWrongApiVersion", {
+            packVersion: JSON.stringify(yF),
+            version: String(VF.e)
           });
-          if ("string" !== typeof Qk || "" === Qk.trim()) throw new ck.d("shaderPack:loadNoName");
-          if (void 0 !== xk && null !== xk && "string" !== typeof xk) throw new ck.d("shaderPack:loadAuthorNotString");
-          if (void 0 !== Hk && null !== Hk && "string" !== typeof Hk) throw new ck.d("shaderPack:loadDescriptionNotString");
-          if (void 0 !== Jk && "boolean" !== typeof Jk) throw new ck.d("shaderPack:loadKeepCircleShadowsNotBoolean");
+          if ("string" !== typeof EF || "" === EF.trim()) throw new UF.c("shaderPack:loadNoName");
+          if (void 0 !== ZF && null !== ZF && "string" !== typeof ZF) throw new UF.c("shaderPack:loadAuthorNotString");
+          if (void 0 !== pF && null !== pF && "string" !== typeof pF) throw new UF.c("shaderPack:loadDescriptionNotString");
+          if (void 0 !== uF && "boolean" !== typeof uF) throw new UF.c("shaderPack:loadKeepCircleShadowsNotBoolean");
           return {
-            apiVersion: Gk,
-            name: Qk,
-            author: "string" === typeof xk ? xk : null,
-            description: "string" === typeof Hk && "" !== Hk.trim() ? Hk : null,
-            keepCircleShadows: !0 === Jk
+            apiVersion: yF,
+            name: EF,
+            author: "string" === typeof ZF ? ZF : null,
+            description: "string" === typeof pF && "" !== pF.trim() ? pF : null,
+            keepCircleShadows: !0 === uF
           }
-        }(Mk(Hk, xk.path)),
-        Zk = mk.filter((kk => kk.path.toLowerCase().endsWith(".wgsl"))).sort(((kk, mk) => (0, Qk.m)(kk.path, mk.path)));
-      if (0 === Zk.length) throw new ck.d("shaderPack:loadNoWgsl");
-      if (Zk.length > Qk.b) throw new ck.d("shaderPack:loadTooManyWgsl", {
-        count: String(Qk.b)
+        }(AF(pF, ZF.path)),
+        NF = LF.filter((FF => FF.path.toLowerCase().endsWith(".wgsl"))).sort(((FF, LF) => (0, EF.o)(FF.path, LF.path)));
+      if (0 === NF.length) throw new UF.c("shaderPack:loadNoWgsl");
+      if (NF.length > EF.e) throw new UF.c("shaderPack:loadTooManyWgsl", {
+        count: String(EF.e)
       });
-      const jk = Zk.find(((kk, mk) => mk > 0 && kk.path === Zk[mk - 1].path));
-      if (jk) throw new ck.d("shaderPack:loadDuplicatePath", {
-        path: jk.path
+      const rF = NF.find(((FF, LF) => LF > 0 && FF.path === NF[LF - 1].path));
+      if (rF) throw new UF.c("shaderPack:loadDuplicatePath", {
+        path: rF.path
       });
-      const nk = [];
-      let ek = Qk.f;
-      for (const hk of Zk) {
-        const kk = await hk.read(ek);
-        if (null === kk) throw new ck.d("shaderPack:loadSourceTooBig", {
-          kilobytes: String(Qk.f / 1024)
+      const CF = [];
+      let JF = EF.f;
+      for (const VF of NF) {
+        const FF = await VF.read(JF);
+        if (null === FF) throw new UF.c("shaderPack:loadSourceTooBig", {
+          kilobytes: String(EF.f / 1024)
         });
-        ek -= kk.byteLength, nk.push({
-          path: hk.path,
-          source: Mk(kk, hk.path)
+        JF -= FF.byteLength, CF.push({
+          path: VF.path,
+          source: AF(FF, VF.path)
         })
       }
       return {
-        manifest: dk,
-        files: nk
+        manifest: HF,
+        files: CF
       }
     }
 
-    function Mk(kk, mk) {
+    function AF(FF, LF) {
       try {
         return new TextDecoder("utf-8", {
           fatal: !0
-        }).decode(kk)
-      } catch (Gk) {
-        throw new ck.d("shaderPack:loadNotUtf8", {
-          path: mk
+        }).decode(FF)
+      } catch (yF) {
+        throw new UF.c("shaderPack:loadNotUtf8", {
+          path: LF
         }, {
-          cause: Gk
+          cause: yF
         })
       }
     }
   },
-  10383: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      forgetOwnShaderPack: () => Ck,
-      forgetShaderPackActiveHint: () => wk,
-      isOtherApiVersion: () => Sk,
-      isShaderPackActive: () => Tk,
-      loadOwnShaderPack: () => qk,
-      pageShaderPackValidationVersion: () => uk,
-      reconcileStoredShaderPackHint: () => ak,
-      removeShaderPack: () => ik,
-      removeShaderPackIf: () => Ik,
-      replaceShaderPack: () => Rk,
-      restoreOwnShaderPack: () => pk,
-      saveShaderPack: () => gk,
-      shaderPackNeedsCheck: () => Dk,
-      storedPackOutcome: () => vk,
-      storedShaderPackFiles: () => ek,
-      switchShaderPack: () => lk,
-      toStoredShaderPack: () => nk
+  10329: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      forgetOwnShaderPack: () => wF,
+      forgetShaderPackActiveHint: () => DF,
+      isOtherApiVersion: () => kF,
+      isShaderPackActive: () => tF,
+      loadOwnShaderPack: () => MF,
+      pageShaderPackValidationVersion: () => PF,
+      reconcileStoredShaderPackHint: () => IF,
+      removeShaderPack: () => gF,
+      removeShaderPackIf: () => fF,
+      replaceShaderPack: () => aF,
+      restoreOwnShaderPack: () => QF,
+      saveShaderPack: () => bF,
+      shaderPackNeedsCheck: () => nF,
+      storedPackOutcome: () => XF,
+      storedShaderPackFiles: () => JF,
+      switchShaderPack: () => vF,
+      toStoredShaderPack: () => CF
     });
-    var Qk = Gk(8058),
-      hk = Gk(8050),
-      ck = Gk(39),
-      xk = Gk(5878),
-      Hk = Gk(1062),
-      Jk = Gk(5844),
-      dk = Gk(10389),
-      Zk = Gk(10371);
-    const jk = "shaderPackOwn";
-    let Mk = null;
+    var EF = yF(8022),
+      VF = yF(8013),
+      UF = yF(36),
+      ZF = yF(5856),
+      pF = yF(1017),
+      uF = yF(5813),
+      HF = yF(10338),
+      NF = yF(10313);
+    const rF = "shaderPackOwn";
+    let AF = null;
 
-    function nk(kk, mk, Gk) {
+    function CF(FF, LF, yF) {
       return {
-        manifest: kk.manifest,
-        files: (0, Qk.x)(kk.files),
-        validation: mk,
-        ...Gk && {
-          listing: Gk
+        manifest: FF.manifest,
+        files: (0, EF.x)(FF.files),
+        validation: LF,
+        ...yF && {
+          listing: yF
         }
       }
     }
 
-    function ek(kk) {
-      return Object.keys(kk.files).map((mk => ({
-        path: mk,
-        source: kk.files[mk]
+    function JF(FF) {
+      return Object.keys(FF.files).map((LF => ({
+        path: LF,
+        source: FF.files[LF]
       })))
     }
-    let Xk = Promise.resolve();
+    let GF = Promise.resolve();
 
-    function Uk(kk) {
-      const mk = Xk.then(kk);
-      return Xk = mk.catch((() => {})), mk
+    function eF(FF) {
+      const LF = GF.then(FF);
+      return GF = LF.catch((() => {})), LF
     }
 
-    function gk(kk, mk) {
-      return Uk((async () => {
-        const Gk = await Pk(kk, mk);
-        return Gk && void 0 === kk.preset && await ck.f.removeItem(jk), Gk
+    function bF(FF, LF) {
+      return eF((async () => {
+        const yF = await RF(FF, LF);
+        return yF && void 0 === FF.preset && await UF.f.removeItem(rF), yF
       }))
     }
 
-    function lk(kk, mk) {
-      return Uk((async () => {
-        const Gk = await (0, dk.g)(!0);
-        return !(null !== Gk && void 0 === Gk.preset && !await ck.f.setItem(jk, Gk)) && (null === kk ? (await Lk(), !0) : Pk(kk, mk))
+    function vF(FF, LF) {
+      return eF((async () => {
+        const yF = await (0, HF.h)(!0);
+        return !(null !== yF && void 0 === yF.preset && !await UF.f.setItem(rF, yF)) && (null === FF ? (await qF(), !0) : RF(FF, LF))
       }))
     }
 
-    function pk(kk) {
-      return Uk((async () => {
-        var mk;
-        const Gk = null !== (mk = await ck.f.getItem(jk)) && void 0 !== mk ? mk : null;
-        return null !== Gk && await Pk(Gk, kk) ? (await ck.f.removeItem(jk), Gk) : null
+    function QF(FF) {
+      return eF((async () => {
+        var LF;
+        const yF = null !== (LF = await UF.f.getItem(rF)) && void 0 !== LF ? LF : null;
+        return null !== yF && await RF(yF, FF) ? (await UF.f.removeItem(rF), yF) : null
       }))
     }
-    async function qk() {
-      var kk;
-      return null !== (kk = await ck.f.getItem(jk)) && void 0 !== kk ? kk : null
+    async function MF() {
+      var FF;
+      return null !== (FF = await UF.f.getItem(rF)) && void 0 !== FF ? FF : null
     }
 
-    function Ck() {
-      return Uk((async () => {
-        await ck.f.removeItem(jk)
-      }))
-    }
-
-    function Rk(kk, mk, Gk) {
-      return Uk((async () => JSON.stringify(await (0, dk.g)()) === JSON.stringify(kk) && (null === mk ? (await Lk(), !0) : Pk(mk, Gk))))
-    }
-    async function Pk(kk, mk) {
-      const Gk = await ck.f.setItem(dk.d, kk);
-      return Gk && Ek(kk, mk), Gk
-    }
-    async function Lk() {
-      await ck.f.removeItem(dk.d), (0, Hk.g)(null)
-    }
-
-    function ik() {
-      return Uk(Lk)
-    }
-
-    function Ik(kk) {
-      return Uk((async () => {
-        const mk = await (0, dk.g)(!0);
-        return !(null === mk || !kk(mk)) && (await Lk(), !0)
+    function wF() {
+      return eF((async () => {
+        await UF.f.removeItem(rF)
       }))
     }
 
-    function Tk(kk, mk) {
-      return "active" === vk(kk, mk).kind
+    function aF(FF, LF, yF) {
+      return eF((async () => JSON.stringify(await (0, HF.h)()) === JSON.stringify(FF) && (null === LF ? (await qF(), !0) : RF(LF, yF))))
+    }
+    async function RF(FF, LF) {
+      const yF = await UF.f.setItem(HF.e, FF);
+      return yF && WF(FF, LF), yF
+    }
+    async function qF() {
+      await UF.f.removeItem(HF.e), (0, pF.i)(null)
     }
 
-    function vk(kk, mk) {
-      var Gk;
-      if (null === kk) return {
+    function gF() {
+      return eF(qF)
+    }
+
+    function fF(FF) {
+      return eF((async () => {
+        const LF = await (0, HF.h)(!0);
+        return !(null === LF || !FF(LF)) && (await qF(), !0)
+      }))
+    }
+
+    function tF(FF, LF) {
+      return "active" === XF(FF, LF).kind
+    }
+
+    function XF(FF, LF) {
+      var yF;
+      if (null === FF) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if ((0, xk.i)(kk)) return {
+      if ((0, ZF.l)(FF)) return {
         kind: "active"
       };
-      if (Sk(kk)) return {
+      if (kF(FF)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (Gk = kk.validation) || void 0 === Gk ? void 0 : Gk.ok) && (kk.validation.failedInGame || !kk.validation.fromRecheck)) return {
+      if (!1 === (null === (yF = FF.validation) || void 0 === yF ? void 0 : yF.ok) && (FF.validation.failedInGame || !FF.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === mk) return {
+      if (null === LF) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const Qk = Dk(kk, mk);
-      return !Qk && kk.validation.ok ? {
+      const EF = nF(FF, LF);
+      return !EF && FF.validation.ok ? {
         kind: "active"
-      } : void 0 !== kk.preset ? {
+      } : void 0 !== FF.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: Qk ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: EF ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function Sk(kk) {
-      return !(0, hk.i)(kk.manifest.apiVersion)
+    function kF(FF) {
+      return !(0, VF.m)(FF.manifest.apiVersion)
     }
 
-    function uk(kk) {
-      return Mk ??= kk.bY((0, Zk.shaderPackTextures)()), Mk
+    function PF(FF) {
+      return AF ??= FF.YK((0, NF.shaderPackTextures)()), AF
     }
 
-    function Dk(kk, mk) {
-      var Gk;
-      return (null === (Gk = kk.validation) || void 0 === Gk ? void 0 : Gk.headerVersion) !== uk(mk)
+    function nF(FF, LF) {
+      var yF;
+      return (null === (yF = FF.validation) || void 0 === yF ? void 0 : yF.headerVersion) !== PF(LF)
     }
 
-    function ak(kk) {
-      return Uk((async () => {
-        const mk = await (0, dk.g)(!0);
-        (null !== kk || null !== mk && null !== (0, xk.k)(mk)) && Ek(mk, kk)
+    function IF(FF) {
+      return eF((async () => {
+        const LF = await (0, HF.h)(!0);
+        (null !== FF || null !== LF && null !== (0, ZF.m)(LF)) && WF(LF, FF)
       }))
     }
 
-    function wk() {
-      return Uk((async () => {
-        (0, Hk.g)(null)
+    function DF() {
+      return eF((async () => {
+        (0, pF.i)(null)
       }))
     }
 
-    function Ek(kk, mk) {
-      null !== kk && Tk(kk, mk) && !(0, Jk.shaderPackPresetTestStopsForcing)(kk) ? (0, Hk.g)(null !== (0, xk.k)(kk) ? "builtIn" : "active") : (0, Hk.g)(null)
+    function WF(FF, LF) {
+      null !== FF && tF(FF, LF) && !(0, uF.shaderPackPresetTestStopsForcing)(FF) ? (0, pF.i)(null !== (0, ZF.m)(FF) ? "builtIn" : "active") : (0, pF.i)(null)
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

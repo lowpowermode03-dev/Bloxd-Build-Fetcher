@@ -1,155 +1,155 @@
 export const id = 320;
 export const ids = [320];
 export const modules = {
-  54570: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      PostMatchWinners: () => nk
+  54577: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      PostMatchWinners: () => CF
     });
-    var Qk = Gk(68),
-      hk = Gk(1291),
-      ck = Gk.n(hk),
-      xk = Gk(39215),
-      Hk = Gk(42033),
-      Jk = Gk(42047),
-      dk = Gk(2629),
-      Zk = Gk(10139),
-      jk = Gk(10131),
-      Mk = Gk(1322);
-    const nk = (0, Qk.memo)((function(kk) {
-      var mk, Gk;
+    var EF = yF(70),
+      VF = yF(1302),
+      UF = yF.n(VF),
+      ZF = yF(39377),
+      pF = yF(42160),
+      uF = yF(42179),
+      HF = yF(2687),
+      NF = yF(10098),
+      rF = yF(10093),
+      AF = yF(1343);
+    const CF = (0, EF.memo)((function(FF) {
+      var LF, yF;
       let {
-        view: hk
-      } = kk;
-      const nk = (0, dk.l)("players"),
-        ek = (0, Qk.useRef)(null),
-        Xk = hk.winners.slice(0, (0, Zk.A)(hk)),
-        Uk = hk.winners.length - Xk.length,
-        gk = (0, Qk.useMemo)((() => Xk.map((kk => ({
-          cosmetics: (0, Zk.k)(kk, nk.byId),
+        view: VF
+      } = FF;
+      const CF = (0, HF.i)("players"),
+        JF = (0, EF.useRef)(null),
+        GF = VF.winners.slice(0, (0, NF.w)(VF)),
+        eF = VF.winners.length - GF.length,
+        bF = (0, EF.useMemo)((() => GF.map((FF => ({
+          cosmetics: (0, NF.f)(FF, CF.byId),
           size: 1.15,
-          eD: null,
-          animation: Hk.j
-        })))), [hk.Ej]),
-        lk = (0, Qk.useMemo)((() => ({
-          figures: gk,
-          shown: gk.map((() => !0))
-        })), [gk]);
-      return (0, Jk.b)(ek, xk.f, lk), (0, Mk.jsxs)("div", {
+          xI: null,
+          animation: pF.l
+        })))), [VF.br]),
+        vF = (0, EF.useMemo)((() => ({
+          figures: bF,
+          shown: bF.map((() => !0))
+        })), [bF]);
+      return (0, uF.b)(JF, ZF.f, vF), (0, AF.jsxs)("div", {
         className: "PostMatchWinners",
         style: {
-          "--figures": Xk.length,
-          "--teamColour": null !== (mk = null === (Gk = Xk[0]) || void 0 === Gk ? void 0 : Gk.colour) && void 0 !== mk ? mk : void 0
+          "--figures": GF.length,
+          "--teamColour": null !== (LF = null === (yF = GF[0]) || void 0 === yF ? void 0 : yF.colour) && void 0 !== LF ? LF : void 0
         },
-        children: [(0, Mk.jsx)("div", {
+        children: [(0, AF.jsx)("div", {
           className: "PostMatchWinnersStage",
-          children: (0, Mk.jsx)("div", {
+          children: (0, AF.jsx)("div", {
             className: "PostMatchWinnersFigures MobPreview",
-            ref: ek
+            ref: JF
           })
-        }), (0, Mk.jsx)("div", {
+        }), (0, AF.jsx)("div", {
           className: "PostMatchWinnersNames",
-          children: Xk.map((kk => (0, Mk.jsxs)("div", {
-            className: ck()("PostMatchWinnersName", {
-              IsLocal: kk.isLocal
+          children: GF.map((FF => (0, AF.jsxs)("div", {
+            className: UF()("PostMatchWinnersName", {
+              IsLocal: FF.isLocal
             }),
-            children: [(0, Mk.jsx)("span", {
+            children: [(0, AF.jsx)("span", {
               className: "PostMatchWinnersNameText SmallTextBold",
-              children: kk.name
-            }), (0, Mk.jsx)(jk.b, {
-              row: kk
+              children: FF.name
+            }), (0, AF.jsx)(rF.c, {
+              row: FF
             })]
-          }, kk.index)))
-        }), Uk > 0 && (0, Mk.jsxs)("div", {
+          }, FF.index)))
+        }), eF > 0 && (0, AF.jsxs)("div", {
           className: "PostMatchWinnersMore SmallTextBold",
-          children: ["+", Uk]
+          children: ["+", eF]
         })]
       })
     }))
   },
-  42047: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => ck
+  42179: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => UF
     });
-    var Qk = Gk(68),
-      hk = Gk(5760);
+    var EF = yF(70),
+      VF = yF(5726);
 
-    function ck(kk, mk, Gk) {
-      const ck = (0, Qk.useRef)(null),
+    function UF(FF, LF, yF) {
+      const UF = (0, EF.useRef)(null),
         {
-          width: xk,
-          height: Hk
-        } = (0, hk.b)(kk);
-      (0, Qk.useEffect)((() => {
-        const Gk = mk(kk.current);
-        return ck.current = Gk, () => {
-          Gk.close(), ck.current = null
+          width: ZF,
+          height: pF
+        } = (0, VF.b)(FF);
+      (0, EF.useEffect)((() => {
+        const yF = LF(FF.current);
+        return UF.current = yF, () => {
+          yF.close(), UF.current = null
         }
-      }), [kk, mk]), (0, Qk.useEffect)((() => {
-        xk <= 0 || Hk <= 0 || ck.current.resize(xk, Hk)
-      }), [xk, Hk]), (0, Qk.useEffect)((() => {
-        ck.current.show(Gk)
-      }), [Gk])
+      }), [FF, LF]), (0, EF.useEffect)((() => {
+        ZF <= 0 || pF <= 0 || UF.current.resize(ZF, pF)
+      }), [ZF, pF]), (0, EF.useEffect)((() => {
+        UF.current.show(yF)
+      }), [yF])
     }
   },
-  42033: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Mk,
-      g: () => jk,
-      j: () => Jk
+  42160: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => AF,
+      i: () => rF,
+      l: () => uF
     });
-    var Qk = Gk(42040),
-      hk = Gk(42037);
+    var EF = yF(42172),
+      VF = yF(42168);
 
-    function ck(kk, mk) {
-      let [Gk, Qk, hk] = kk;
-      return [0, .5, 1].map((kk => ({
-        timeFraction: kk,
+    function UF(FF, LF) {
+      let [yF, EF, VF] = FF;
+      return [0, .5, 1].map((FF => ({
+        timeFraction: FF,
         rotation: {
-          Nc: "catmull-rom-spline",
-          point: [Gk, Qk, hk + (.5 === kk ? mk : 0)]
+          DU: "catmull-rom-spline",
+          point: [yF, EF, VF + (.5 === FF ? LF : 0)]
         }
       })))
     }
 
-    function xk(kk, mk, Gk) {
+    function ZF(FF, LF, yF) {
       return {
-        Oc: 3200,
+        XU: 3200,
         loop: !0,
-        bc: {
+        PU: {
           Root: {
-            timeline: [0, .5, 1].map((kk => ({
-              timeFraction: kk,
+            timeline: [0, .5, 1].map((FF => ({
+              timeFraction: FF,
               position: {
-                Nc: "catmull-rom-spline",
-                point: [0, .5 === kk ? .18 : 0, 0]
+                DU: "catmull-rom-spline",
+                point: [0, .5 === FF ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((kk => ({
-              timeFraction: kk,
+            timeline: [0, .25, .75, 1].map((FF => ({
+              timeFraction: FF,
               rotation: {
-                Nc: "catmull-rom-spline",
-                point: [0, .25 === kk ? .12 : .75 === kk ? -.12 : 0, 0]
+                DU: "catmull-rom-spline",
+                point: [0, .25 === FF ? .12 : .75 === FF ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: ck(kk, Gk)
+            timeline: UF(FF, yF)
           },
           ArmRightMesh: {
-            timeline: ck(mk, -Gk)
+            timeline: UF(LF, -yF)
           }
         }
       }
     }
-    const Hk = xk([0, 0, 0], [0, 0, 0], .07),
-      Jk = (0, hk.b)((0, Qk.b)(Hk), "mobIdle"),
-      dk = xk([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      Zk = xk([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      jk = (0, hk.b)((0, Qk.b)(dk), "gunReady"),
-      Mk = (0, hk.b)((0, Qk.b)(Zk), "gunAimed")
+    const pF = ZF([0, 0, 0], [0, 0, 0], .07),
+      uF = (0, VF.c)((0, EF.b)(pF), "mobIdle"),
+      HF = ZF([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      NF = ZF([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      rF = (0, VF.c)((0, EF.b)(HF), "gunReady"),
+      AF = (0, VF.c)((0, EF.b)(NF), "gunAimed")
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

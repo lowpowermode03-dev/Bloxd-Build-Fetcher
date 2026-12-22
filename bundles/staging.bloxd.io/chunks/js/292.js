@@ -1,695 +1,695 @@
 export const id = 292;
 export const ids = [292];
 export const modules = {
-  41992: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      default: () => Hm
+  42123: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      default: () => ZL
     });
-    var Qk = Gk(68),
-      hk = Gk(1991);
-    const ck = "newPlayerDeal",
-      xk = 36e5,
-      Hk = [4, 12, 20, 20, 30];
-    const Jk = 12 * xk;
+    var EF = yF(70),
+      VF = yF(2014);
+    const UF = "newPlayerDeal",
+      ZF = 36e5,
+      pF = [4, 12, 20, 20, 30];
+    const uF = 12 * ZF;
 
-    function dk(kk) {
-      return kk - Jk
+    function HF(FF) {
+      return FF - uF
     }
 
-    function Zk(kk, mk, Gk) {
-      const Qk = dk(Gk);
-      return mk >= Qk && mk < Gk && (null === kk.lastShownAt || kk.lastShownAt < Qk)
+    function NF(FF, LF, yF) {
+      const EF = HF(yF);
+      return LF >= EF && LF < yF && (null === FF.lastShownAt || FF.lastShownAt < EF)
     }
 
-    function jk(kk, mk) {
+    function rF(FF, LF) {
       const {
-        arrival: Gk,
-        now: Qk,
-        endsAt: hk,
-        playedOnDevice: ck
-      } = mk;
-      return !(Qk >= hk || !ck) && (!(!Zk(kk, Qk, hk) && 0 !== kk.shownCount && null !== kk.lastShownAt) || "open" === Gk && Qk - kk.lastShownAt >= (Jk = kk.shownCount, Hk[Math.min(Math.max(Jk, 1), Hk.length) - 1] * xk));
-      var Jk
+        arrival: yF,
+        now: EF,
+        endsAt: VF,
+        playedOnDevice: UF
+      } = LF;
+      return !(EF >= VF || !UF) && (!(!NF(FF, EF, VF) && 0 !== FF.shownCount && null !== FF.lastShownAt) || "open" === yF && EF - FF.lastShownAt >= (uF = FF.shownCount, pF[Math.min(Math.max(uF, 1), pF.length) - 1] * ZF));
+      var uF
     }
-    var Mk = Gk(439),
-      nk = Gk(1935),
-      ek = Gk(19),
-      Xk = Gk(2113),
-      Uk = Gk(2672),
-      gk = Gk(4738),
-      lk = Gk(4747),
-      pk = Gk(2598),
-      qk = Gk(1439),
-      Ck = Gk(1362);
-    var Rk = Gk(1757),
-      Pk = Gk(39),
-      Lk = Gk(1164),
-      ik = Gk(3176),
-      Ik = Gk(4557),
-      Tk = Gk(1762),
-      vk = Gk(4565),
-      Sk = Gk(3231),
-      uk = Gk(1355),
-      Dk = Gk(6729),
-      ak = Gk(4623),
-      wk = Gk(4626),
-      Ek = Gk(1424),
-      Yk = Gk(1913),
-      Ok = Gk(1533),
-      Kk = Gk(5044),
-      bk = Gk(39269),
-      tk = Gk(4633),
-      Bk = Gk(39279),
-      Nk = Gk(1322);
+    var AF = yF(430),
+      CF = yF(1965),
+      JF = yF(15),
+      GF = yF(2172),
+      eF = yF(2718),
+      bF = yF(4718),
+      vF = yF(4720),
+      QF = yF(2660),
+      MF = yF(1484),
+      wF = yF(1379);
+    var aF = yF(1789),
+      RF = yF(36),
+      qF = yF(1153),
+      gF = yF(3178),
+      fF = yF(4545),
+      tF = yF(1798),
+      XF = yF(4554),
+      kF = yF(3234),
+      PF = yF(1374),
+      nF = yF(6697),
+      IF = yF(4616),
+      DF = yF(4619),
+      WF = yF(1469),
+      KF = yF(1936),
+      cF = yF(1583),
+      mF = yF(4999),
+      hF = yF(39424),
+      zF = yF(4622),
+      BF = yF(39435),
+      oF = yF(1343);
 
-    function Wk(kk) {
+    function sF(FF) {
       let {
-        shownView: mk,
-        close: Gk,
-        shownAt: hk
-      } = kk;
+        shownView: LF,
+        close: yF,
+        shownAt: VF
+      } = FF;
       const {
-        t: ck
-      } = (0, Ek.F)(), xk = (0, ak.P)(), {
-        purchaseUnderWay: Hk,
-        notice: Jk,
-        needsLogin: dk,
-        buyPack: Zk
-      } = (0, Bk.h)("popup", (() => {
-        Gk(!1)
-      })), jk = null === xk;
-      (0, Qk.useEffect)((() => {
-        jk && Gk(!1)
-      }), [jk, Gk]);
-      const Mk = null !== xk && void 0 !== xk ? xk : mk;
-      (0, Bk.i)(Mk, dk), (0, Qk.useLayoutEffect)((() => {
-        hk.current = performance.now()
-      }), [hk]);
-      const nk = kk => {
-        (0, tk.e)(hk.current, performance.now()) || kk()
+        t: UF
+      } = (0, WF.H)(), ZF = (0, IF.Q)(), {
+        purchaseUnderWay: pF,
+        notice: uF,
+        needsLogin: HF,
+        buyPack: NF
+      } = (0, BF.g)("popup", (() => {
+        yF(!1)
+      })), rF = null === ZF;
+      (0, EF.useEffect)((() => {
+        rF && yF(!1)
+      }), [rF, yF]);
+      const AF = null !== ZF && void 0 !== ZF ? ZF : LF;
+      (0, BF.k)(AF, HF), (0, EF.useLayoutEffect)((() => {
+        VF.current = performance.now()
+      }), [VF]);
+      const CF = FF => {
+        (0, zF.k)(VF.current, performance.now()) || FF()
       };
-      return (0, Nk.jsxs)("div", {
+      return (0, oF.jsxs)("div", {
         className: "NewPlayerDealPopup",
-        children: [(0, Nk.jsx)(Ok.d, {
-          children: ck("newPlayerDeal:title")
-        }), (0, Nk.jsx)("div", {
+        children: [(0, oF.jsx)(cF.e, {
+          children: UF("newPlayerDeal:title")
+        }), (0, oF.jsx)("div", {
           className: "NewPlayerDealPopupSub",
-          children: ck("newPlayerDeal:samePrice")
-        }), (0, Nk.jsx)(bk.c, {
+          children: UF("newPlayerDeal:samePrice")
+        }), (0, oF.jsx)(hF.c, {
           className: "NewPlayerDealClockBig",
-          endsAt: Mk.endsAt,
-          children: (0, Nk.jsx)("span", {
+          endsAt: AF.endsAt,
+          children: (0, oF.jsx)("span", {
             className: "NewPlayerDealClockLimit",
-            children: ck("newPlayerDeal:limit")
+            children: UF("newPlayerDeal:limit")
           })
-        }), (0, Nk.jsx)(bk.f, {
-          view: Mk,
-          needsLogin: dk,
-          busy: Hk,
+        }), (0, oF.jsx)(hF.e, {
+          view: AF,
+          needsLogin: HF,
+          busy: pF,
           highlight: null,
           lit: !0,
           limitBelow: !1,
-          onBuy: kk => {
-            nk((() => {
-              Zk(Mk, kk)
+          onBuy: FF => {
+            CF((() => {
+              NF(AF, FF)
             }))
           }
-        }), (0, Nk.jsx)(Kk.c, {
-          notice: Jk,
+        }), (0, oF.jsx)(mF.e, {
+          notice: uF,
           className: "SmallTextBold NewPlayerDealNotice",
           boxed: !0
-        }), (0, Nk.jsx)(Yk.f, {
+        }), (0, oF.jsx)(KF.e, {
           className: "NewPlayerDealNoThanks",
           padDestructive: !0,
           onClick: () => {
-            nk((() => {
-              Gk(!0)
+            CF((() => {
+              yF(!0)
             }))
           },
-          children: ck("newPlayerDeal:noThanks")
+          children: UF("newPlayerDeal:noThanks")
         })]
       })
     }
 
-    function Vk(kk) {
+    function SF(FF) {
       let {
-        arm: mk,
-        children: Gk
-      } = kk;
-      return (0, Qk.useEffect)((() => {
-        (0, ak.F)(!0)
-      }), []), (0, ak.S)(mk, "popup"), Gk
+        arm: LF,
+        children: yF
+      } = FF;
+      return (0, EF.useEffect)((() => {
+        (0, IF.J)(!0)
+      }), []), (0, IF.U)(LF, "popup"), yF
     }
 
-    function zk(kk) {
-      let mk = null;
-      const Gk = {
+    function lF(FF) {
+      let LF = null;
+      const yF = {
         current: 1 / 0
       };
-      let Qk = () => {};
-      Rk.NotificationProvider.showCustomPopup({
-        body: hk => (Qk = hk, (0, Nk.jsx)(Vk, {
-          arm: kk.arm,
-          children: (0, Nk.jsx)(Wk, {
-            shownView: kk,
-            close: kk => {
-              mk ??= kk, hk()
+      let EF = () => {};
+      aF.NotificationProvider.showCustomPopup({
+        body: VF => (EF = VF, (0, oF.jsx)(SF, {
+          arm: FF.arm,
+          children: (0, oF.jsx)(sF, {
+            shownView: FF,
+            close: FF => {
+              LF ??= FF, VF()
             },
-            shownAt: Gk
+            shownAt: yF
           })
         })),
         middleScreenPopupContainerClassName: "NewPlayerDealPopupContainer",
         middleScreenPopupClassName: "NewPlayerDealPopupPanel",
         dismiss: () => {
-          (0, tk.e)(Gk.current, performance.now()) || Qk()
+          (0, zF.k)(yF.current, performance.now()) || EF()
         },
         unlockPointerKey: "NewPlayerDealPopup"
-      }).getResult().then((Gk => {
-        (0, ak.F)(!1), !1 !== mk && "notificationTornDown" !== Gk && (0, ak.A)("new_player_deal.close", (0, tk.b)(kk.arm, "popup"))
+      }).getResult().then((yF => {
+        (0, IF.J)(!1), !1 !== LF && "notificationTornDown" !== yF && (0, IF.C)("new_player_deal.close", (0, zF.d)(FF.arm, "popup"))
       }))
     }
-    const Ak = 2500,
-      yk = 6e4;
-    const Fk = 500,
-      fk = 6e4;
+    const OF = 2500,
+      jF = 6e4;
+    const YF = 500,
+      xF = 6e4;
 
-    function rk(kk) {
-      const mk = Date.now() + fk;
-      return new Promise((Gk => {
-        const Qk = () => {
-          kk() ? (0, vk.f)() || Rk.NotificationProvider.hasPopup() || (0, Tk.o)() || (0, ak.q)() || (0, Xk.s)() ? Date.now() > mk ? Gk(!1) : setTimeout(Qk, Fk) : Gk(!0) : Gk(!1)
+    function TF(FF) {
+      const LF = Date.now() + xF;
+      return new Promise((yF => {
+        const EF = () => {
+          FF() ? (0, XF.f)() || aF.NotificationProvider.hasPopup() || (0, tF.o)() || (0, IF.s)() || (0, GF.q)() ? Date.now() > LF ? yF(!1) : setTimeout(EF, YF) : yF(!0) : yF(!1)
         };
-        Qk()
+        EF()
       }))
     }
-    const sk = "newPlayerDealPointerDeferred_";
-    let km = !1,
-      mm = null;
+    const iF = "newPlayerDealPointerDeferred_";
+    let dF = !1,
+      FL = null;
 
-    function Gm(kk, mk) {
-      var Gk;
-      return (null === (Gk = mm) || void 0 === Gk ? void 0 : Gk.accountId) === mk && mm.shownCount === kk.shownCount
+    function LL(FF, LF) {
+      var yF;
+      return (null === (yF = FL) || void 0 === yF ? void 0 : yF.accountId) === LF && FL.shownCount === FF.shownCount
     }
 
-    function Qm(kk, mk, Gk) {
-      return !!Gm(mk, Gk) && (mm = null, (0, ak.u)(Gk), zk(kk), !0)
+    function yL(FF, LF, yF) {
+      return !!LL(LF, yF) && (FL = null, (0, IF.x)(yF), lF(FF), !0)
     }
-    async function hm(kk, mk, Gk, Qk) {
-      if (km) return !1;
-      let hk;
-      km = !0;
+    async function EL(FF, LF, yF, EF) {
+      if (dF) return !1;
+      let VF;
+      dF = !0;
       try {
-        hk = await async function(kk) {
+        VF = await async function(FF) {
           const {
-            newPlayerDeal: mk,
-            counted: Gk
-          } = await (0, Ck.postJsonWithMetricsCookiesAndJsonResponse)(`${qk.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
-            shownCount: kk
+            newPlayerDeal: LF,
+            counted: yF
+          } = await (0, wF.postJsonWithMetricsCookiesAndJsonResponse)(`${MF.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
+            shownCount: FF
           }, {
             retries: 1
           });
           return {
-            newPlayerDeal: mk,
-            counted: !0 === Gk
+            newPlayerDeal: LF,
+            counted: !0 === yF
           }
-        }(mk.shownCount)
-      } catch (ck) {
-        return console.error("New player deal: counting a showing of its popup failed", ck), !1
+        }(LF.shownCount)
+      } catch (UF) {
+        return console.error("New player deal: counting a showing of its popup failed", UF), !1
       } finally {
-        km = !1
+        dF = !1
       }
-      return (0, ak.J)(Gk, hk.newPlayerDeal), hk.counted && null !== hk.newPlayerDeal && (mm = {
-        accountId: Qk,
-        shownCount: hk.newPlayerDeal.shownCount
-      }, (0, ik.e)() && Qm(kk, hk.newPlayerDeal, Qk)), !0
+      return (0, IF.K)(yF, VF.newPlayerDeal), VF.counted && null !== VF.newPlayerDeal && (FL = {
+        accountId: EF,
+        shownCount: VF.newPlayerDeal.shownCount
+      }, (0, gF.g)() && yL(FF, VF.newPlayerDeal, EF)), !0
     }
-    let cm = null;
+    let VL = null;
 
-    function xm(kk, mk, Gk, ck, xk) {
-      var Hk;
+    function UL(FF, LF, yF, UF, ZF) {
+      var pF;
       const {
-        gameState: Jk
-      } = (0, ek.o)(["gameState"]), nk = (0, ik.b)(Jk, (0, hk.n)().pathname), {
-        pointing: Xk
-      } = (0, Ik.h)(), Uk = (0, Qk.useRef)(Xk);
-      Uk.current = Xk;
-      const gk = (0, Qk.useRef)(kk);
-      gk.current = kk;
-      const lk = (0, Qk.useRef)(mk);
-      lk.current = mk;
-      const qk = (0, Qk.useRef)(Gk);
-      qk.current = Gk;
-      const [Ck, Rk] = (0, Qk.useState)(null), Tk = (0, Qk.useRef)(0), vk = (0, Qk.useRef)(0), Sk = (0, Qk.useRef)(!1), uk = (0, Qk.useCallback)((kk => {
-        "open" === function(kk) {
-          const mk = kk ? (0, Lk.getVisitSessionId)() : (0, Lk.peekVisitSessionId)(),
-            Gk = null !== mk && mk === cm ? "return" : "open";
-          return cm = mk, Gk
-        }(kk) && (Sk.current = !0), Tk.current++, Rk({
-          seq: Tk.current,
-          kind: Sk.current ? "open" : "return"
+        gameState: uF
+      } = (0, JF.k)(["gameState"]), CF = (0, gF.b)(uF, (0, VF.l)().pathname), {
+        pointing: GF
+      } = (0, fF.h)(), eF = (0, EF.useRef)(GF);
+      eF.current = GF;
+      const bF = (0, EF.useRef)(FF);
+      bF.current = FF;
+      const vF = (0, EF.useRef)(LF);
+      vF.current = LF;
+      const MF = (0, EF.useRef)(yF);
+      MF.current = yF;
+      const [wF, aF] = (0, EF.useState)(null), tF = (0, EF.useRef)(0), XF = (0, EF.useRef)(0), kF = (0, EF.useRef)(!1), PF = (0, EF.useCallback)((FF => {
+        "open" === function(FF) {
+          const LF = FF ? (0, qF.getVisitSessionId)() : (0, qF.peekVisitSessionId)(),
+            yF = null !== LF && LF === VL ? "return" : "open";
+          return VL = LF, yF
+        }(FF) && (kF.current = !0), tF.current++, aF({
+          seq: tF.current,
+          kind: kF.current ? "open" : "return"
         })
       }), []);
-      (0, Qk.useEffect)((() => {
-        if (!nk) return void Rk(null);
-        uk(!0);
-        const kk = () => {
-          "visible" === document.visibilityState && uk(!0)
+      (0, EF.useEffect)((() => {
+        if (!CF) return void aF(null);
+        PF(!0);
+        const FF = () => {
+          "visible" === document.visibilityState && PF(!0)
         };
-        return document.addEventListener("visibilitychange", kk), () => {
-          document.removeEventListener("visibilitychange", kk)
+        return document.addEventListener("visibilitychange", FF), () => {
+          document.removeEventListener("visibilitychange", FF)
         }
-      }), [nk, uk]);
-      const Dk = null !== (Hk = null === kk || void 0 === kk ? void 0 : kk.endsAt) && void 0 !== Hk ? Hk : null;
-      (0, Qk.useEffect)((() => {
-        if (!nk || null === Dk) return;
-        const kk = dk(Dk) - Date.now();
-        if (kk <= 0 || kk > pk.c) return;
-        const mk = setTimeout((() => {
-          uk(!1)
-        }), kk);
+      }), [CF, PF]);
+      const nF = null !== (pF = null === FF || void 0 === FF ? void 0 : FF.endsAt) && void 0 !== pF ? pF : null;
+      (0, EF.useEffect)((() => {
+        if (!CF || null === nF) return;
+        const FF = HF(nF) - Date.now();
+        if (FF <= 0 || FF > QF.c) return;
+        const LF = setTimeout((() => {
+          PF(!1)
+        }), FF);
         return () => {
-          clearTimeout(mk)
+          clearTimeout(LF)
         }
-      }), [nk, Dk, uk]);
-      const ak = null !== kk && null !== ck && null === xk;
-      (0, Qk.useEffect)((() => {
-        if (null === Ck || !ak || vk.current >= Ck.seq) return;
-        const kk = () => Tk.current === Ck.seq && (0, ik.e)(),
-          mk = setTimeout((() => {
-            const mk = gk.current,
-              Gk = lk.current;
-            if (null === mk || null === Gk || !kk()) return;
-            vk.current = Ck.seq;
-            const Qk = Date.now(),
-              hk = Gm(Gk, ck);
-            if (!(hk || jk(Gk, {
-                arrival: Ck.kind,
-                now: Qk,
-                endsAt: mk.endsAt,
-                playedOnDevice: Pk.j.getItem(Mk.fc) > 0
-              }))) return void(Sk.current = !1);
-            const xk = Zk(Gk, Qk, mk.endsAt);
-            rk(kk).then((async kk => {
-              const mk = gk.current;
-              kk && null !== mk && lk.current === Gk && (!Uk.current || xk || function(kk, mk) {
-                return Pk.j.getItem(sk + kk) === mk
-              }(ck, Gk.shownCount) ? hk ? Qm(mk, Gk, ck) && (Sk.current = !1) : await hm(mk, Gk, qk.current, ck) && (Sk.current = !1) : function(kk, mk) {
-                Pk.j.setItem(sk + kk, mk)
-              }(ck, Gk.shownCount))
+      }), [CF, nF, PF]);
+      const IF = null !== FF && null !== UF && null === ZF;
+      (0, EF.useEffect)((() => {
+        if (null === wF || !IF || XF.current >= wF.seq) return;
+        const FF = () => tF.current === wF.seq && (0, gF.g)(),
+          LF = setTimeout((() => {
+            const LF = bF.current,
+              yF = vF.current;
+            if (null === LF || null === yF || !FF()) return;
+            XF.current = wF.seq;
+            const EF = Date.now(),
+              VF = LL(yF, UF);
+            if (!(VF || rF(yF, {
+                arrival: wF.kind,
+                now: EF,
+                endsAt: LF.endsAt,
+                playedOnDevice: RF.g.getItem(AF.Zb) > 0
+              }))) return void(kF.current = !1);
+            const ZF = NF(yF, EF, LF.endsAt);
+            TF(FF).then((async FF => {
+              const LF = bF.current;
+              FF && null !== LF && vF.current === yF && (!eF.current || ZF || function(FF, LF) {
+                return RF.g.getItem(iF + FF) === LF
+              }(UF, yF.shownCount) ? VF ? yL(LF, yF, UF) && (kF.current = !1) : await EL(LF, yF, MF.current, UF) && (kF.current = !1) : function(FF, LF) {
+                RF.g.setItem(iF + FF, LF)
+              }(UF, yF.shownCount))
             }))
-          }), Ak);
+          }), OF);
         return () => {
-          clearTimeout(mk)
+          clearTimeout(LF)
         }
-      }), [Ck, ak, ck])
+      }), [wF, IF, UF])
     }
 
-    function Hm() {
+    function ZL() {
       const {
-        userContext: kk
-      } = (0, uk.b)(), mk = (0, Uk.usePurchasesAllowed)(), [Gk, hk] = (0, Qk.useState)(wk.p);
-      (0, Qk.useEffect)((() => (hk((0, wk.p)()), (0, wk.r)(hk))), []);
-      const xk = (0, ak.e)(kk);
-      ! function(kk, mk, Gk) {
-        const [hk, xk] = (0, Qk.useState)(0);
-        (0, Qk.useEffect)((() => {
-          if (!mk || null === kk) return;
-          if (null !== Gk) return void(0, ak.D)(kk, (0, wk.h)());
-          if (null !== (0, ak.k)(kk)) return;
-          let Qk, hk = !1;
-          return (0, lk.getBillingClient)().getOfferings(ck).then((mk => {
+        userContext: FF
+      } = (0, PF.e)(), LF = (0, eF.usePurchasesAllowed)(), [yF, VF] = (0, EF.useState)(DF.k);
+      (0, EF.useEffect)((() => (VF((0, DF.k)()), (0, DF.l)(VF))), []);
+      const ZF = (0, IF.c)(FF);
+      ! function(FF, LF, yF) {
+        const [VF, ZF] = (0, EF.useState)(0);
+        (0, EF.useEffect)((() => {
+          if (!LF || null === FF) return;
+          if (null !== yF) return void(0, IF.G)(FF, (0, DF.f)());
+          if (null !== (0, IF.h)(FF)) return;
+          let EF, VF = !1;
+          return (0, vF.getBillingClient)().getOfferings(UF).then((LF => {
             let {
-              offering: Gk
-            } = mk;
-            (0, ak.D)(kk, null === Gk ? [] : Gk.packages.filter(gk.f))
-          }), (kk => {
-            console.error("New player deal: loading its prices failed", kk), hk || (Qk = setTimeout((() => {
-              xk((kk => kk + 1))
-            }), yk))
+              offering: yF
+            } = LF;
+            (0, IF.G)(FF, null === yF ? [] : yF.packages.filter(bF.e))
+          }), (FF => {
+            console.error("New player deal: loading its prices failed", FF), VF || (EF = setTimeout((() => {
+              ZF((FF => FF + 1))
+            }), jF))
           })), () => {
-            hk = !0, clearTimeout(Qk)
+            VF = !0, clearTimeout(EF)
           }
-        }), [kk, mk, Gk, hk])
-      }(xk, null !== (0, ak.m)(kk) && (mk || null !== Gk), Gk);
-      const Hk = (0, ak.P)();
-      return xm(Hk, (0, ak.m)(kk), kk, xk, Gk),
+        }), [FF, LF, yF, VF])
+      }(ZF, null !== (0, IF.l)(FF) && (LF || null !== yF), yF);
+      const pF = (0, IF.Q)();
+      return UL(pF, (0, IF.l)(FF), FF, ZF, yF),
         function() {
           const {
-            userContext: kk
-          } = (0, uk.b)(), {
-            gameState: mk
-          } = (0, ek.o)(["gameState"]);
-          (0, Qk.useEffect)((() => {
-            if ("landingPage" !== mk || !kk.isLoggedIn()) return;
-            const Gk = (0, ak.h)(kk),
-              Qk = (0, Sk.A)((kk => Gk.includes(kk.item)));
-            null !== Qk && ((0, nk.reportAnalyticsClick)({
+            userContext: FF
+          } = (0, PF.e)(), {
+            gameState: LF
+          } = (0, JF.k)(["gameState"]);
+          (0, EF.useEffect)((() => {
+            if ("landingPage" !== LF || !FF.isLoggedIn()) return;
+            const yF = (0, IF.g)(FF),
+              EF = (0, kF.G)((FF => yF.includes(FF.item)));
+            null !== EF && ((0, CF.reportAnalyticsClick)({
               id: "store.login_resume",
-              value: Qk.item
-            }), (0, Sk.p)({
+              value: EF.item
+            }), (0, kF.p)({
               mode: "self",
               source: "loginResume",
-              highlight: Qk.item
+              highlight: EF.item
             }))
-          }), [kk, mk])
+          }), [FF, LF])
         }(),
-        function(kk, mk, Gk) {
-          const hk = (0, Qk.useRef)(null);
-          (0, Qk.useEffect)((() => {
-            if (null === Gk || null === kk || null === mk || hk.current === Gk) return;
-            hk.current = Gk;
-            const Qk = kk.packs[0].pack;
-            switch (Gk.show) {
+        function(FF, LF, yF) {
+          const VF = (0, EF.useRef)(null);
+          (0, EF.useEffect)((() => {
+            if (null === yF || null === FF || null === LF || VF.current === yF) return;
+            VF.current = yF;
+            const EF = FF.packs[0].pack;
+            switch (yF.show) {
               case "popup":
-                (0, ak.u)(mk), zk(kk);
+                (0, IF.x)(LF), lF(FF);
                 break;
               case "store":
-                (0, Sk.p)({
+                (0, kF.p)({
                   mode: "self",
                   source: "newPlayerDeal"
                 });
                 break;
               case "resume":
-                (0, Sk.p)({
+                (0, kF.p)({
                   mode: "self",
                   source: "loginResume",
-                  highlight: Qk.packageId
+                  highlight: EF.packageId
                 });
                 break;
               case "bought":
-                (0, Sk.p)({
+                (0, kF.p)({
                   mode: "self",
                   source: "newPlayerDeal"
-                }), (0, ak.r)(mk), (0, Bk.d)(Qk.gems);
+                }), (0, IF.u)(LF), (0, BF.d)(EF.gems);
                 break;
               case "gift":
-                (0, Sk.p)({
+                (0, kF.p)({
                   mode: "gift",
                   source: "newPlayerDeal",
                   giftRecipientName: "Friend"
                 });
                 break;
               case "notNew":
-                (0, Dk.h)()
+                (0, nF.h)()
             }
-          }), [Gk, kk, mk])
-        }(Hk, xk, Gk), null
+          }), [yF, FF, LF])
+        }(pF, ZF, yF), null
     }
   },
-  39269: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Xk,
-      f: () => gk
+  39424: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => GF,
+      e: () => bF
     });
-    Gk(39274);
-    var Qk = Gk(68),
-      hk = Gk(1291),
-      ck = Gk.n(hk),
-      xk = Gk(1424),
-      Hk = Gk(1500),
-      Jk = Gk(1913),
-      dk = Gk(4639),
-      Zk = Gk(1807),
-      jk = Gk(4204),
-      Mk = Gk(5012),
-      nk = Gk(3240),
-      ek = Gk(1322);
+    yF(39429);
+    var EF = yF(70),
+      VF = yF(1302),
+      UF = yF.n(VF),
+      ZF = yF(1469),
+      pF = yF(1546),
+      uF = yF(1936),
+      HF = yF(4633),
+      NF = yF(1824),
+      rF = yF(4183),
+      AF = yF(4978),
+      CF = yF(3239),
+      JF = yF(1343);
 
-    function Xk(kk) {
+    function GF(FF) {
       let {
-        endsAt: mk,
-        className: Gk,
-        children: Qk
-      } = kk;
-      return (0, ek.jsxs)(Hk.c, {
+        endsAt: LF,
+        className: yF,
+        children: EF
+      } = FF;
+      return (0, JF.jsxs)(pF.d, {
         level: 2,
         as: "span",
-        className: ck()("NewPlayerDealClock", Gk),
-        children: [(0, ek.jsx)(Zk.c, {
+        className: UF()("NewPlayerDealClock", yF),
+        children: [(0, JF.jsx)(NF.b, {
           name: "hourglass"
-        }), (0, ek.jsx)(dk.d, {
-          toTime: mk
-        }), Qk]
+        }), (0, JF.jsx)(HF.h, {
+          toTime: LF
+        }), EF]
       })
     }
 
-    function Uk(kk) {
+    function eF(FF) {
       let {
-        offered: mk,
-        needsLogin: Gk,
-        busy: Qk,
-        highlight: hk,
-        lit: dk,
-        onBuy: Zk
-      } = kk;
+        offered: LF,
+        needsLogin: yF,
+        busy: EF,
+        highlight: VF,
+        lit: HF,
+        onBuy: NF
+      } = FF;
       const {
-        t: Xk
-      } = (0, xk.F)(), {
-        pack: Uk
-      } = mk, gk = (0, Mk.i)(mk.package), lk = Xk("newPlayerDeal:split", {
-        usual: Uk.usualGems.toLocaleString(),
-        bonus: (Uk.gems - Uk.usualGems).toLocaleString()
+        t: GF
+      } = (0, ZF.H)(), {
+        pack: eF
+      } = LF, bF = (0, AF.g)(LF.package), vF = GF("newPlayerDeal:split", {
+        usual: eF.usualGems.toLocaleString(),
+        bonus: (eF.gems - eF.usualGems).toLocaleString()
       });
-      return (0, ek.jsxs)(Hk.c, {
+      return (0, JF.jsxs)(pF.d, {
         level: 2,
-        className: ck()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: hk
+        className: UF()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: VF
         }),
-        children: [(0, ek.jsxs)("div", {
+        children: [(0, JF.jsxs)("div", {
           className: "NewPlayerDealPackArt",
-          children: [dk && (0, ek.jsxs)("span", {
+          children: [HF && (0, JF.jsxs)("span", {
             className: "NewPlayerDealPackLight",
             "aria-hidden": !0,
-            children: [(0, ek.jsx)("span", {
+            children: [(0, JF.jsx)("span", {
               className: "NewPlayerDealPackRays"
-            }), (0, ek.jsx)("i", {
+            }), (0, JF.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, ek.jsx)("i", {
+            }), (0, JF.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, ek.jsx)("i", {
+            }), (0, JF.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
             })]
-          }), (0, ek.jsx)("img", {
-            src: nk.c[mk.tier],
+          }), (0, JF.jsx)("img", {
+            src: CF.d[LF.tier],
             alt: "",
             draggable: !1
-          }), (0, ek.jsx)(Hk.c, {
+          }), (0, JF.jsx)(pF.d, {
             level: 3,
             as: "span",
             className: "NewPlayerDealTag",
-            children: Xk("newPlayerDeal:tag")
+            children: GF("newPlayerDeal:tag")
           })]
-        }), (0, ek.jsxs)("div", {
+        }), (0, JF.jsxs)("div", {
           className: "NewPlayerDealPackText",
-          children: [(0, ek.jsx)(jk.f, {
+          children: [(0, JF.jsx)(rF.j, {
             className: "NewPlayerDealPackAmount",
-            amount: Uk.gems
-          }), dk && (0, ek.jsx)(Hk.c, {
+            amount: eF.gems
+          }), HF && (0, JF.jsx)(pF.d, {
             level: 2,
             as: "span",
             className: "NewPlayerDealSplit",
-            children: lk
-          }), !dk && (0, ek.jsx)("span", {
+            children: vF
+          }), !HF && (0, JF.jsx)("span", {
             className: "NewPlayerDealSplit",
-            children: lk
+            children: vF
           })]
-        }), (0, ek.jsx)(Jk.k, {
+        }), (0, JF.jsx)(uF.i, {
           className: "NewPlayerDealBuy",
-          loading: Qk,
-          onClick: Zk,
-          ariaLabel: Xk("newPlayerDeal:buyLabel", {
-            amount: Uk.gems.toLocaleString(),
-            price: gk
+          loading: EF,
+          onClick: NF,
+          ariaLabel: GF("newPlayerDeal:buyLabel", {
+            amount: eF.gems.toLocaleString(),
+            price: bF
           }),
-          children: Xk(Gk ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: gk
+          children: GF(yF ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: bF
           })
         })]
       })
     }
 
-    function gk(kk) {
+    function bF(FF) {
       let {
-        view: mk,
-        needsLogin: Gk,
-        busy: hk,
-        highlight: Jk,
-        lit: dk = !1,
-        limitBelow: Zk = !0,
-        onBuy: jk
-      } = kk;
+        view: LF,
+        needsLogin: yF,
+        busy: VF,
+        highlight: uF,
+        lit: HF = !1,
+        limitBelow: NF = !0,
+        onBuy: rF
+      } = FF;
       const {
-        t: Mk
-      } = (0, xk.F)();
-      return (0, ek.jsxs)("div", {
-        className: ck()("NewPlayerDealPacks", mk.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [mk.packs.map(((kk, mk) => (0, ek.jsxs)(Qk.Fragment, {
-          children: [mk > 0 && (0, ek.jsx)("div", {
+        t: AF
+      } = (0, ZF.H)();
+      return (0, JF.jsxs)("div", {
+        className: UF()("NewPlayerDealPacks", LF.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [LF.packs.map(((FF, LF) => (0, JF.jsxs)(EF.Fragment, {
+          children: [LF > 0 && (0, JF.jsx)("div", {
             className: "NewPlayerDealDivider",
             "aria-hidden": !0,
-            children: (0, ek.jsx)("i", {})
-          }), (0, ek.jsx)(Uk, {
-            offered: kk,
-            needsLogin: Gk,
-            busy: hk,
-            highlight: Jk === kk.pack.packageId,
-            lit: dk,
+            children: (0, JF.jsx)("i", {})
+          }), (0, JF.jsx)(eF, {
+            offered: FF,
+            needsLogin: yF,
+            busy: VF,
+            highlight: uF === FF.pack.packageId,
+            lit: HF,
             onBuy: () => {
-              jk(kk)
+              rF(FF)
             }
           })]
-        }, kk.pack.packageId))), Zk && (0, ek.jsx)("div", {
+        }, FF.pack.packageId))), NF && (0, JF.jsx)("div", {
           className: "NewPlayerDealUnder",
-          children: (0, ek.jsx)(Hk.c, {
+          children: (0, JF.jsx)(pF.d, {
             level: 2,
             as: "span",
             className: "NewPlayerDealLimit",
-            children: Mk("newPlayerDeal:limit")
+            children: AF("newPlayerDeal:limit")
           })
         })]
       })
     }
   },
-  39279: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Tk,
-      h: () => Sk,
-      i: () => Ik
+  39435: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => tF,
+      g: () => kF,
+      k: () => fF
     });
-    Gk(39274);
-    var Qk = Gk(4719),
-      hk = Gk(1935),
-      ck = Gk(4704),
-      xk = Gk(4770),
-      Hk = Gk(4845),
-      Jk = Gk(4829),
-      dk = Gk(4747),
-      Zk = Gk(1424),
-      jk = Gk(1757),
-      Mk = Gk(1355),
-      nk = Gk(1913),
-      ek = Gk(1807),
-      Xk = Gk(4204),
-      Uk = Gk(4650),
-      gk = Gk(4784),
-      lk = Gk(4623),
-      pk = Gk(4626),
-      qk = Gk(4633),
-      Ck = Gk(1322);
-    const Rk = new Hk.c(dk.getBillingClient, dk.addPurchaseRecordListener);
+    yF(39429);
+    var EF = yF(4699),
+      VF = yF(1965),
+      UF = yF(4693),
+      ZF = yF(4744),
+      pF = yF(4813),
+      uF = yF(4799),
+      HF = yF(4720),
+      NF = yF(1469),
+      rF = yF(1789),
+      AF = yF(1374),
+      CF = yF(1936),
+      JF = yF(1824),
+      GF = yF(4183),
+      eF = yF(4648),
+      bF = yF(4753),
+      vF = yF(4616),
+      QF = yF(4619),
+      MF = yF(4622),
+      wF = yF(1343);
+    const aF = new pF.b(HF.getBillingClient, HF.addPurchaseRecordListener);
 
-    function Pk(kk, mk) {
-      return (null === kk || !(0, lk.p)(kk)) && ((0, hk.reportAnalyticsClick)({
+    function RF(FF, LF) {
+      return (null === FF || !(0, vF.q)(FF)) && ((0, VF.reportAnalyticsClick)({
         id: "store.purchase_done",
-        value: `self:${mk.pack.packageId}`
-      }), null !== kk && (0, lk.r)(kk), (0, gk.q)() || Tk(mk.pack.gems), !0)
+        value: `self:${LF.pack.packageId}`
+      }), null !== FF && (0, vF.u)(FF), (0, bF.o)() || tF(LF.pack.gems), !0)
     }
-    const Lk = "newPlayerDeal";
+    const qF = "newPlayerDeal";
 
-    function ik(kk, mk) {
-      const Gk = kk.packs[mk];
-      return void 0 === Gk ? null : {
-        pkg: Gk.package,
-        hostInput: (0, Jk.e)(Lk, null)
+    function gF(FF, LF) {
+      const yF = FF.packs[LF];
+      return void 0 === yF ? null : {
+        pkg: yF.package,
+        hostInput: (0, uF.b)(qF, null)
       }
     }
 
-    function Ik(kk, mk) {
-      const Gk = null === (0, pk.p)() && !mk;
-      (0, Jk.k)(Gk ? ik(kk, 0) : null), (0, Jk.k)(Gk ? ik(kk, 1) : null)
+    function fF(FF, LF) {
+      const yF = null === (0, QF.k)() && !LF;
+      (0, uF.h)(yF ? gF(FF, 0) : null), (0, uF.h)(yF ? gF(FF, 1) : null)
     }
 
-    function Tk(kk) {
-      jk.NotificationProvider.showCustomPopup({
-        body: mk => (0, Ck.jsx)(vk, {
-          gems: kk,
-          close: mk
+    function tF(FF) {
+      rF.NotificationProvider.showCustomPopup({
+        body: LF => (0, wF.jsx)(XF, {
+          gems: FF,
+          close: LF
         }),
         middleScreenPopupClassName: "NewPlayerDealAddedPopup",
         disableExitButton: !0
       })
     }
 
-    function vk(kk) {
+    function XF(FF) {
       let {
-        gems: mk,
-        close: Gk
-      } = kk;
+        gems: LF,
+        close: yF
+      } = FF;
       const {
-        t: Qk
-      } = (0, Zk.F)();
-      return (0, Ck.jsxs)("div", {
+        t: EF
+      } = (0, NF.H)();
+      return (0, wF.jsxs)("div", {
         className: "NewPlayerDealAdded",
-        children: [(0, Ck.jsxs)("div", {
+        children: [(0, wF.jsxs)("div", {
           className: "NewPlayerDealAddedHead",
-          children: [(0, Ck.jsx)(ek.c, {
+          children: [(0, wF.jsx)(JF.b, {
             name: "circle-check"
-          }), (0, Ck.jsx)(Xk.f, {
-            amount: mk
-          }), (0, Ck.jsx)("span", {
-            children: Qk("newPlayerDeal:added")
+          }), (0, wF.jsx)(GF.j, {
+            amount: LF
+          }), (0, wF.jsx)("span", {
+            children: EF("newPlayerDeal:added")
           })]
-        }), (0, Ck.jsx)(nk.k, {
+        }), (0, wF.jsx)(CF.i, {
           className: "NewPlayerDealAddedOk",
-          onClick: Gk,
-          children: Qk("general:ok")
+          onClick: yF,
+          children: EF("general:ok")
         })]
       })
     }
 
-    function Sk(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
+    function kF(FF) {
+      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
       const {
-        userContext: Gk
-      } = (0, Mk.b)(), hk = (kk, Gk) => {
-        mk(), (0, ck.c)(kk, Gk, {
+        userContext: yF
+      } = (0, AF.e)(), VF = (FF, yF) => {
+        LF(), (0, UF.b)(FF, yF, {
           newPlayerDeal: !0
         })
       }, {
-        purchaseUnderWay: Hk,
-        notice: Jk,
-        buy: Zk
-      } = (0, xk.d)(hk), jk = (0, dk.usePageBillingEligible)(Gk), nk = (0, pk.p)(), ek = null === nk ? !jk : nk.guest && !Gk.isLoggedIn();
+        purchaseUnderWay: pF,
+        notice: uF,
+        buy: NF
+      } = (0, ZF.b)(VF), rF = (0, HF.usePageBillingEligible)(yF), CF = (0, QF.k)(), JF = null === CF ? !rF : CF.guest && !yF.isLoggedIn();
       return {
-        purchaseUnderWay: Hk,
-        notice: Jk,
-        needsLogin: ek,
-        buyPack: function(mk, ck) {
-          (0, lk.A)("new_player_deal.buy", (0, qk.b)(mk.arm, kk, ck.pack.packageId)), null === nk ? Zk(function(kk) {
+        purchaseUnderWay: pF,
+        notice: uF,
+        needsLogin: JF,
+        buyPack: function(LF, UF) {
+          (0, vF.C)("new_player_deal.buy", (0, MF.d)(LF.arm, FF, UF.pack.packageId)), null === CF ? NF(function(FF) {
             return {
-              sku: kk.pack.packageId,
-              tier: kk.tier,
-              amount: kk.pack.gems,
+              sku: FF.pack.packageId,
+              tier: FF.tier,
+              amount: FF.pack.gems,
               bonusPercent: 0,
-              package: kk.package
+              package: FF.package
             }
-          }(ck), null, Lk, {
+          }(UF), null, qF, {
             followPending: !1
-          }).then((kk => {
-            ! function(kk, mk, Gk) {
-              const hk = (0, lk.e)(mk);
-              switch (kk.kind) {
+          }).then((FF => {
+            ! function(FF, LF, yF) {
+              const VF = (0, vF.c)(LF);
+              switch (FF.kind) {
                 case "completed":
-                  Pk(hk, Gk);
+                  RF(VF, yF);
                   break;
                 case "pending":
                 case "blocked":
-                  Rk.followForPage(kk.intentId, (() => {
-                    Uk.premiumCurrencyWalletStore.refresh(), Pk(hk, Gk)
+                  aF.followForPage(FF.intentId, (() => {
+                    eF.premiumCurrencyWalletStore.refresh(), RF(VF, yF)
                   }));
                   break;
                 case "unknownPackage":
-                  (0, lk.J)(mk, null);
+                  (0, vF.K)(LF, null);
                   break;
                 case "failed":
-                  kk.errorKey === Qk.g.newPlayerDealUnavailable && (0, lk.J)(mk, null)
+                  FF.errorKey === EF.i.newPlayerDealUnavailable && (0, vF.K)(LF, null)
               }
-            }(kk, Gk, ck)
-          })) : ek ? hk(ck.pack.packageId, null) : Pk((0, lk.e)(Gk), ck) && (0, gk.q)() && (0, gk.w)({
-            amount: ck.pack.gems,
+            }(FF, yF, UF)
+          })) : JF ? VF(UF.pack.packageId, null) : RF((0, vF.c)(yF), UF) && (0, bF.o)() && (0, bF.x)({
+            amount: UF.pack.gems,
             bonus: 0,
             bonusTrack: null,
-            tier: ck.tier,
+            tier: UF.tier,
             key: null,
             heldInWallet: 0
           })
@@ -697,7 +697,7 @@ export const modules = {
       }
     }
   },
-  39274: () => {}
+  39429: () => {}
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

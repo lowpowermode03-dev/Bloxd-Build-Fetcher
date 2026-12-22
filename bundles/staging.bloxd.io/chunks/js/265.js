@@ -1,558 +1,558 @@
 export const id = 265;
 export const ids = [265];
 export const modules = {
-  42146: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => vk
+  42276: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => XF
     });
-    var Qk = Gk(68),
-      hk = Gk(1291),
-      ck = Gk.n(hk),
-      xk = Gk(5656),
-      Hk = Gk(27),
-      Jk = Gk(3149),
-      dk = Gk(5442),
-      Zk = Gk(2620),
-      jk = Gk(19),
-      Mk = Gk(2548),
-      nk = Gk(42152),
-      ek = Gk(4002),
-      Xk = Gk(5566),
-      Uk = Gk(4950),
-      gk = Gk(4937),
-      lk = Gk(4931),
-      pk = Gk(6561),
-      qk = Gk(42159),
-      Ck = Gk(3117),
-      Rk = Gk(2629),
-      Pk = Gk(42183);
-    const Lk = 15e3,
-      ik = 6e4;
-    Gk(42191);
-    var Ik = Gk(1322);
+    var EF = yF(70),
+      VF = yF(1302),
+      UF = yF.n(VF),
+      ZF = yF(5628),
+      pF = yF(22),
+      uF = yF(3155),
+      HF = yF(5411),
+      NF = yF(2683),
+      rF = yF(15),
+      AF = yF(2597),
+      CF = yF(42280),
+      JF = yF(3966),
+      GF = yF(5555),
+      eF = yF(4911),
+      bF = yF(4897),
+      vF = yF(4892),
+      QF = yF(6549),
+      MF = yF(42282),
+      wF = yF(3127),
+      aF = yF(2687),
+      RF = yF(42293);
+    const qF = 15e3,
+      gF = 6e4;
+    yF(42301);
+    var fF = yF(1343);
 
-    function Tk(kk) {
-      for (let Gk = kk.length - 1; Gk >= 0; Gk--) {
-        const Qk = "string" === typeof(mk = kk[Gk]) ? mk : "str" in mk && "string" === typeof mk.str ? mk.str : "";
-        if ("" !== Qk.trim()) return Qk
+    function tF(FF) {
+      for (let yF = FF.length - 1; yF >= 0; yF--) {
+        const EF = "string" === typeof(LF = FF[yF]) ? LF : "str" in LF && "string" === typeof LF.str ? LF.str : "";
+        if ("" !== EF.trim()) return EF
       }
-      var mk;
+      var LF;
       return ""
     }
 
-    function vk(kk) {
+    function XF(FF) {
       let {
-        messages: mk,
-        reportedPlayers: Gk,
-        linesLimited: hk = !1
-      } = kk;
-      const ck = function(kk, mk) {
-        const [Gk, hk] = (0, Qk.useState)(null), [ck, xk] = (0, Qk.useState)(0);
-        (0, Qk.useEffect)((() => {
-          if (mk) return (0, Pk.i)((() => {
-            hk(performance.now())
+        messages: LF,
+        reportedPlayers: yF,
+        linesLimited: VF = !1
+      } = FF;
+      const UF = function(FF, LF) {
+        const [yF, VF] = (0, EF.useState)(null), [UF, ZF] = (0, EF.useState)(0);
+        (0, EF.useEffect)((() => {
+          if (LF) return (0, RF.o)((() => {
+            VF(performance.now())
           }))
-        }), [mk]);
-        const Hk = performance.now(),
-          Jk = null !== Gk && Hk - Gk < ik,
-          dk = Math.min(Jk ? 6 : 3, kk.length);
-        let Zk = 0;
-        for (; Zk < dk && Hk - kk[Zk].receivedAt < Lk;) Zk++;
-        const jk = Zk > 0 ? kk[Zk - 1].receivedAt + Lk : 1 / 0,
-          Mk = Math.min(jk, Jk ? Gk + ik : 1 / 0);
-        return (0, Qk.useEffect)((() => {
-          if (!mk || Mk === 1 / 0) return;
-          const kk = setTimeout((() => {
-            xk((kk => kk + 1))
-          }), Math.max(0, Math.ceil(Mk - performance.now())));
+        }), [LF]);
+        const pF = performance.now(),
+          uF = null !== yF && pF - yF < gF,
+          HF = Math.min(uF ? 6 : 3, FF.length);
+        let NF = 0;
+        for (; NF < HF && pF - FF[NF].receivedAt < qF;) NF++;
+        const rF = NF > 0 ? FF[NF - 1].receivedAt + qF : 1 / 0,
+          AF = Math.min(rF, uF ? yF + gF : 1 / 0);
+        return (0, EF.useEffect)((() => {
+          if (!LF || AF === 1 / 0) return;
+          const FF = setTimeout((() => {
+            ZF((FF => FF + 1))
+          }), Math.max(0, Math.ceil(AF - performance.now())));
           return () => {
-            clearTimeout(kk)
+            clearTimeout(FF)
           }
-        }), [mk, Mk, ck]), mk ? Zk : void 0
-      }(mk, hk);
-      return (0, Ik.jsx)(Ik.Fragment, {
-        children: mk.map(((kk, mk) => (0, Ik.jsx)(Sk, {
-          message: kk,
-          reportedPlayers: Gk,
-          hidden: void 0 !== ck && mk >= ck
-        }, kk.clientChatMsgId)))
+        }), [LF, AF, UF]), LF ? NF : void 0
+      }(LF, VF);
+      return (0, fF.jsx)(fF.Fragment, {
+        children: LF.map(((FF, LF) => (0, fF.jsx)(kF, {
+          message: FF,
+          reportedPlayers: yF,
+          hidden: void 0 !== UF && LF >= UF
+        }, FF.clientChatMsgId)))
       })
     }
-    const Sk = (0, Qk.memo)((function(kk) {
-      var mk;
+    const kF = (0, EF.memo)((function(FF) {
+      var LF;
       let {
-        message: Gk,
-        reportedPlayers: hk,
-        hidden: Pk
-      } = kk;
-      const Lk = (0, Qk.useRef)(null),
-        [ik] = (0, Qk.useState)(Ck.l),
-        vk = (0, Qk.useRef)(!1);
-      vk.current ||= Pk;
+        message: yF,
+        reportedPlayers: VF,
+        hidden: RF
+      } = FF;
+      const qF = (0, EF.useRef)(null),
+        [gF] = (0, EF.useState)(wF.j),
+        XF = (0, EF.useRef)(!1);
+      XF.current ||= RF;
       const {
-        author: Sk
-      } = Gk, uk = null === Sk || void 0 === Sk ? void 0 : Sk.id, Dk = null !== (mk = null === Sk || void 0 === Sk ? void 0 : Sk.name) && void 0 !== mk ? mk : void 0, ak = (0, Zk.e)(Dk), wk = null !== Sk && void 0 !== Sk && Sk.profileEffect ? ek.g[Sk.profileEffect] : void 0, Ek = null !== Sk && !Sk.local, {
-        worldCodeLineId: Yk
-      } = Gk, Ok = (0, Rk.j)("hiddenPlayerNames", (kk => (0, Xk.p)(Ek, Dk, kk))), Kk = null === Gk.serverChatMsgId || null === Sk ? null : {
-        text: Tk(Gk.content),
-        hiddenFromReplay: Gk.hiddenFromReplay,
-        serverChatMsgId: Gk.serverChatMsgId,
-        authorId: Sk.id
-      }, bk = (0, dk.f)(Ek && null !== Dk && void 0 !== Dk ? Dk : null), tk = (0, lk.h)(Lk);
-      (0, Qk.useEffect)((() => () => {
-        lk.b.closeIfOwner(Lk)
+        author: kF
+      } = yF, PF = null === kF || void 0 === kF ? void 0 : kF.id, nF = null !== (LF = null === kF || void 0 === kF ? void 0 : kF.name) && void 0 !== LF ? LF : void 0, IF = (0, NF.e)(nF), DF = null !== kF && void 0 !== kF && kF.profileEffect ? JF.g[kF.profileEffect] : void 0, WF = null !== kF && !kF.local, {
+        worldCodeLineId: KF
+      } = yF, cF = (0, aF.f)("hiddenPlayerNames", (FF => (0, GF.m)(WF, nF, FF))), mF = null === yF.serverChatMsgId || null === kF ? null : {
+        text: tF(yF.content),
+        hiddenFromReplay: yF.hiddenFromReplay,
+        serverChatMsgId: yF.serverChatMsgId,
+        authorId: kF.id
+      }, hF = (0, HF.i)(WF && null !== nF && void 0 !== nF ? nF : null), zF = (0, vF.i)(qF);
+      (0, EF.useEffect)((() => () => {
+        vF.e.closeIfOwner(qF)
       }), []);
-      const Bk = null !== Sk && null !== Yk,
-        Nk = [];
-      Ek && null !== Kk && !hk.includes(uk) && Nk.push({
+      const BF = null !== kF && null !== KF,
+        oF = [];
+      WF && null !== mF && !VF.includes(PF) && oF.push({
         icon: "flag",
-        text: Bk ? "general:reportPlayer" : "general:report",
+        text: BF ? "general:reportPlayer" : "general:report",
         onClick: () => {
-          Hk.l.Ij("OpenReportMenu", {
-            playerEId: uk,
-            playerName: Dk,
-            ej: Kk,
-            serverChatMsgId: Kk.serverChatMsgId
+          pF.j.Hr("OpenReportMenu", {
+            playerEId: PF,
+            playerName: nF,
+            xN: mF,
+            serverChatMsgId: mF.serverChatMsgId
           })
         }
-      }), null !== Yk && Nk.push({
+      }), null !== KF && oF.push({
         icon: "flag",
-        text: Bk ? "general:reportGameMessage" : "general:report",
+        text: BF ? "general:reportGameMessage" : "general:report",
         onClick: () => {
-          Hk.l.Ij("OpenReportMenu", {
+          pF.j.Hr("OpenReportMenu", {
             playerEId: null,
             playerName: void 0,
-            ej: {
-              text: (0, xk.g)(Gk.content),
-              hiddenFromReplay: Gk.hiddenFromReplay
+            xN: {
+              text: (0, ZF.e)(yF.content),
+              hiddenFromReplay: yF.hiddenFromReplay
             },
-            serverChatMsgId: Yk
+            serverChatMsgId: KF
           })
         }
       });
-      const Wk = Ek && void 0 !== Dk ? (0, pk.c)(bk, Dk, Kk) : [];
-      return (0, Ik.jsxs)("div", {
-        ref: Lk,
-        className: ck()("MessageWrapper", {
-          ChatMsgSelectWrapper: uk,
-          Still: ik || vk.current,
-          HiddenLine: Pk
+      const sF = WF && void 0 !== nF ? (0, QF.e)(hF, nF, mF) : [];
+      return (0, fF.jsxs)("div", {
+        ref: qF,
+        className: UF()("MessageWrapper", {
+          ChatMsgSelectWrapper: PF,
+          Still: gF || XF.current,
+          HiddenLine: RF
         }),
-        "data-replay-hidden": Gk.hiddenFromReplay ? "" : void 0,
-        onContextMenu: Ok ? kk => {
-          (0, Uk.f)(Lk, kk, {
-            ...(0, Xk.m)(uk, Dk),
+        "data-replay-hidden": yF.hiddenFromReplay ? "" : void 0,
+        onContextMenu: cF ? FF => {
+          (0, eF.f)(qF, FF, {
+            ...(0, GF.i)(PF, nF),
             showLocation: !1,
             status: null,
-            extraActions: Nk,
-            moderationActions: (0, qk.b)(Dk),
+            extraActions: oF,
+            moderationActions: (0, MF.b)(nF),
             friendRequestSource: "chat"
-          }, jk.b.get("isTouchScreen"))
+          }, rF.b.get("isTouchScreen"))
         } : void 0,
-        onPointerDown: Ok ? kk => {
-          (0, gk.d)(kk, (() => (0, Xk.m)(uk, Dk).playerSocialPreview))
+        onPointerDown: cF ? FF => {
+          (0, bF.b)(FF, (() => (0, GF.i)(PF, nF).playerSocialPreview))
         } : void 0,
-        children: [wk && (0, Ik.jsx)(wk, {
+        children: [DF && (0, fF.jsx)(DF, {
           className: "ChatMessageBackground",
           simple: !0
-        }), (Ek || null !== Yk) && !tk && (0, Ik.jsx)(nk.e, {
+        }), (WF || null !== KF) && !zF && (0, fF.jsx)(CF.c, {
           className: "ChatFloatingActions",
-          triggerElementRef: Lk,
-          options: [...Nk.map((kk => {
+          triggerElementRef: qF,
+          options: [...oF.map((FF => {
             let {
-              icon: mk,
-              text: Gk,
-              onClick: Qk
-            } = kk;
+              icon: LF,
+              text: yF,
+              onClick: EF
+            } = FF;
             return {
-              icon: mk,
-              text: Gk,
-              onPointerDown: Qk
+              icon: LF,
+              text: yF,
+              onPointerDown: EF
             }
-          })), ...Wk, {
+          })), ...sF, {
             icon: "user-plus",
             text: "socialBar:sendFriendRequest",
-            onPointerDown: kk => {
-              (0, Jk.n)(Dk, "chat")
+            onPointerDown: FF => {
+              (0, uF.j)(nF, "chat")
             },
             analyticsClick: {
               id: "social.add_friend",
               value: "chat"
             },
-            show: Ok && "blocked" !== bk
+            show: cF && "blocked" !== hF
           }]
-        }), (0, Ik.jsx)(Mk.d, {
-          text: Gk.content,
-          friendBadgeFor: ak ? Dk : void 0
-        }, Gk.clientChatMsgId)]
-      }, Gk.clientChatMsgId)
+        }), (0, fF.jsx)(AF.b, {
+          text: yF.content,
+          friendBadgeFor: IF ? nF : void 0
+        }, yF.clientChatMsgId)]
+      }, yF.clientChatMsgId)
     }))
   },
-  42487: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      CodeEditor: () => Jh
+  42580: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      CodeEditor: () => ZV
     });
-    var Qk = Gk(68),
-      hk = Gk(27),
-      ck = Gk(1905),
-      xk = Gk(439),
-      Hk = Gk(2579),
-      Jk = Gk(42489),
-      dk = Gk(42519),
-      Zk = Gk(2629),
-      jk = Gk(3433),
-      Mk = Gk(1362),
-      nk = Gk(1500),
-      ek = Gk(6948),
-      Xk = Gk(4249),
-      Uk = Gk(1913),
-      gk = Gk(110),
-      lk = Gk(2560),
-      pk = Gk(1922),
-      qk = Gk(1291),
-      Ck = Gk.n(qk),
-      Rk = Gk(1424),
-      Pk = Gk(434),
-      Lk = Gk(767),
-      ik = Gk(4243),
-      Ik = Gk(42535),
-      Tk = Gk(757),
-      vk = Gk(41571),
-      Sk = Gk(450),
-      uk = Gk(1807),
-      Dk = Gk(1762),
-      ak = Gk(1757),
-      wk = Gk(4191),
-      Ek = Gk(1322);
+    var EF = yF(70),
+      VF = yF(22),
+      UF = yF(1920),
+      ZF = yF(430),
+      pF = yF(2639),
+      uF = yF(42586),
+      HF = yF(42603),
+      NF = yF(2687),
+      rF = yF(3431),
+      AF = yF(1379),
+      CF = yF(1546),
+      JF = yF(6983),
+      GF = yF(4224),
+      eF = yF(1936),
+      bF = yF(104),
+      vF = yF(2611),
+      QF = yF(1945),
+      MF = yF(1302),
+      wF = yF.n(MF),
+      aF = yF(1469),
+      RF = yF(419),
+      qF = yF(727),
+      gF = yF(4220),
+      fF = yF(42617),
+      tF = yF(713),
+      XF = yF(41697),
+      kF = yF(439),
+      PF = yF(1824),
+      nF = yF(1798),
+      IF = yF(1789),
+      DF = yF(4166),
+      WF = yF(1343);
 
-    function Yk(kk) {
+    function KF(FF) {
       let {
-        peers: mk
-      } = kk;
-      const [Gk, hk] = (0, Qk.useState)(null), ck = (0, Zk.l)("players"), xk = (0, Qk.useRef)(mk);
-      mk.length > 0 && (xk.current = mk);
-      const Hk = xk.current;
-      return 0 === Hk.length ? null : (0, Ek.jsx)("div", {
+        peers: LF
+      } = FF;
+      const [yF, VF] = (0, EF.useState)(null), UF = (0, NF.i)("players"), ZF = (0, EF.useRef)(LF);
+      LF.length > 0 && (ZF.current = LF);
+      const pF = ZF.current;
+      return 0 === pF.length ? null : (0, WF.jsx)("div", {
         className: "CodeEditorPresence",
-        children: Hk.map((kk => {
-          var mk, Qk;
-          const xk = null !== (mk = null === (Qk = ck.byId[kk.playerId]) || void 0 === Qk ? void 0 : Qk.cosmetics) && void 0 !== mk ? mk : {};
-          return (0, Ek.jsxs)("div", {
-            className: Ck()("PresenceIcon", {
-              Viewer: !kk.isEditor
+        children: pF.map((FF => {
+          var LF, EF;
+          const ZF = null !== (LF = null === (EF = UF.byId[FF.playerId]) || void 0 === EF ? void 0 : EF.cosmetics) && void 0 !== LF ? LF : {};
+          return (0, WF.jsxs)("div", {
+            className: wF()("PresenceIcon", {
+              Viewer: !FF.isEditor
             }),
             style: {
-              backgroundColor: kk.colour
+              backgroundColor: FF.colour
             },
             onMouseEnter: () => {
-              hk(kk.playerId)
+              VF(FF.playerId)
             },
             onMouseLeave: () => {
-              hk(null)
+              VF(null)
             },
-            children: [(0, Ek.jsx)(wk.c, {
-              cosmetics: xk
-            }), Gk === kk.playerId && (0, Ek.jsx)("div", {
+            children: [(0, WF.jsx)(DF.b, {
+              cosmetics: ZF
+            }), yF === FF.playerId && (0, WF.jsx)("div", {
               className: "PresenceTooltip",
               style: {
-                backgroundColor: kk.colour
+                backgroundColor: FF.colour
               },
-              children: kk.playerName
+              children: FF.playerName
             })]
-          }, kk.playerId)
+          }, FF.playerId)
         }))
       })
     }
-    var Ok = Gk(1098),
-      Kk = Gk(42524),
-      bk = Gk(42152),
-      tk = Gk(42541);
+    var cF = yF(1056),
+      mF = yF(42608),
+      hF = yF(42280),
+      zF = yF(42624);
 
-    function Bk(kk) {
-      const mk = kk.split("/"),
-        Gk = [];
-      for (let Qk = 1; Qk < mk.length; Qk++) Gk.push(mk.slice(0, Qk).join("/"));
-      return Gk
+    function BF(FF) {
+      const LF = FF.split("/"),
+        yF = [];
+      for (let EF = 1; EF < LF.length; EF++) yF.push(LF.slice(0, EF).join("/"));
+      return yF
     }
 
-    function Nk(kk) {
-      return kk.slice(kk.lastIndexOf("/") + 1)
+    function oF(FF) {
+      return FF.slice(FF.lastIndexOf("/") + 1)
     }
-    var Wk = Gk(42533);
-    const Vk = (0, Qk.memo)((function(kk) {
-      var mk;
+    var sF = yF(42610);
+    const SF = (0, EF.memo)((function(FF) {
+      var LF;
       let {
-        files: Gk,
-        activePath: hk,
-        canEdit: ck,
-        directoryLinked: xk,
-        pluginNames: Hk,
-        activePluginName: Jk,
-        activePluginFile: dk,
-        onSelect: Zk,
-        onSelectPlugin: jk,
-        onCreate: Mk,
-        onRename: nk,
-        onRenameFolder: ek,
-        onDelete: Xk,
-        onToggleDirectorySync: gk,
-        schematics: lk,
-        onManageSchematic: pk
-      } = kk;
+        files: yF,
+        activePath: VF,
+        canEdit: UF,
+        directoryLinked: ZF,
+        pluginNames: pF,
+        activePluginName: uF,
+        activePluginFile: HF,
+        onSelect: NF,
+        onSelectPlugin: rF,
+        onCreate: AF,
+        onRename: CF,
+        onRenameFolder: JF,
+        onDelete: GF,
+        onToggleDirectorySync: bF,
+        schematics: vF,
+        onManageSchematic: QF
+      } = FF;
       const {
-        t: qk
-      } = (0, Rk.F)(), Ck = null !== (mk = (0, Ik.c)(Gk)) && void 0 !== mk ? mk : Lk.h, Pk = Object.keys(Gk), [Tk, Sk] = (0, Qk.useState)((() => new Set)), Dk = function(kk, mk, Gk) {
-        const Qk = {
+        t: MF
+      } = (0, aF.H)(), wF = null !== (LF = (0, fF.d)(yF)) && void 0 !== LF ? LF : qF.f, RF = Object.keys(yF), [tF, kF] = (0, EF.useState)((() => new Set)), nF = function(FF, LF, yF) {
+        const EF = {
           folders: new Map,
           files: []
         };
-        for (const xk of kk) {
-          if (xk === mk) continue;
-          let kk = Qk;
-          for (const mk of Bk(xk)) {
-            let Gk = kk.folders.get(mk);
-            Gk || (Gk = {
+        for (const ZF of FF) {
+          if (ZF === LF) continue;
+          let FF = EF;
+          for (const LF of BF(ZF)) {
+            let yF = FF.folders.get(LF);
+            yF || (yF = {
               folders: new Map,
               files: []
-            }, kk.folders.set(mk, Gk)), kk = Gk
+            }, FF.folders.set(LF, yF)), FF = yF
           }
-          kk.files.push(xk)
+          FF.files.push(ZF)
         }
-        const hk = [];
-        kk.includes(mk) && hk.push({
+        const VF = [];
+        FF.includes(LF) && VF.push({
           kind: "file",
-          path: mk,
-          name: Nk(mk),
+          path: LF,
+          name: oF(LF),
           depth: 0
         });
-        const ck = (kk, mk) => {
-          const Qk = [...kk.folders.entries()].sort(((kk, mk) => {
-            let [Gk] = kk, [Qk] = mk;
-            return Gk.localeCompare(Qk)
+        const UF = (FF, LF) => {
+          const EF = [...FF.folders.entries()].sort(((FF, LF) => {
+            let [yF] = FF, [EF] = LF;
+            return yF.localeCompare(EF)
           }));
-          for (const [xk, Hk] of Qk) {
-            const kk = Gk.has(xk);
-            hk.push({
+          for (const [ZF, pF] of EF) {
+            const FF = yF.has(ZF);
+            VF.push({
               kind: "folder",
-              path: xk,
-              name: Nk(xk),
-              depth: mk,
-              collapsed: kk
-            }), kk || ck(Hk, mk + 1)
+              path: ZF,
+              name: oF(ZF),
+              depth: LF,
+              collapsed: FF
+            }), FF || UF(pF, LF + 1)
           }
-          kk.files.sort(((kk, mk) => kk.localeCompare(mk)));
-          for (const Gk of kk.files) hk.push({
+          FF.files.sort(((FF, LF) => FF.localeCompare(LF)));
+          for (const yF of FF.files) VF.push({
             kind: "file",
-            path: Gk,
-            name: Nk(Gk),
-            depth: mk
+            path: yF,
+            name: oF(yF),
+            depth: LF
           })
         };
-        return ck(Qk, 0), hk
-      }(Pk, Ck, Tk);
-      (0, Qk.useEffect)((() => {
-        Sk((kk => {
-          const mk = new Set(kk);
-          let Gk = !1;
-          for (const Qk of Bk(hk)) Gk = mk.delete(Qk) || Gk;
-          return Gk ? mk : kk
+        return UF(EF, 0), VF
+      }(RF, wF, tF);
+      (0, EF.useEffect)((() => {
+        kF((FF => {
+          const LF = new Set(FF);
+          let yF = !1;
+          for (const EF of BF(VF)) yF = LF.delete(EF) || yF;
+          return yF ? LF : FF
         }))
-      }), [hk]);
-      const wk = Pk.length >= vk.H,
-        Yk = (kk, mk) => {
-          if (kk.length > ik.p) return `Path must be at most ${ik.p} characters`;
-          if (!(0, ik.n)(kk)) return "Use a relative .js, .ts, or .d.ts path, e.g. lib/util.js";
-          if ("index.d.ts" === kk) return "index.d.ts cannot be the world-code entry";
-          const Qk = !!mk && (0, Ik.d)(mk, kk);
-          if (mk && (0, Ik.h)(mk) && !Qk) return `Cannot rename ${mk} (only swapping ${Lk.h} and ${Lk.i} is allowed)`;
-          if (kk in Gk) return "A file with that path already exists";
-          if ((0, Ik.h)(kk) && !Qk) {
-            if ((kk === Lk.h ? Lk.i : Lk.h) in Gk) return `World code cannot have both ${Lk.h} and ${Lk.i}`
+      }), [VF]);
+      const DF = RF.length >= XF.E,
+        KF = (FF, LF) => {
+          if (FF.length > gF.z) return `Path must be at most ${gF.z} characters`;
+          if (!(0, gF.v)(FF)) return "Use a relative .js, .ts, or .d.ts path, e.g. lib/util.js";
+          if ("index.d.ts" === FF) return "index.d.ts cannot be the world-code entry";
+          const EF = !!LF && (0, fF.g)(LF, FF);
+          if (LF && (0, fF.i)(LF) && !EF) return `Cannot rename ${LF} (only swapping ${qF.f} and ${qF.h} is allowed)`;
+          if (FF in yF) return "A file with that path already exists";
+          if ((0, fF.i)(FF) && !EF) {
+            if ((FF === qF.f ? qF.h : qF.f) in yF) return `World code cannot have both ${qF.f} and ${qF.h}`
           }
           return null
         },
-        Ok = kk => {
-          ak.NotificationProvider.showInputPopup({
+        cF = FF => {
+          IF.NotificationProvider.showInputPopup({
             title: "codeEditor:newFile",
             subtitle: "codeEditor:newFilePathHint",
             placeholderText: "lib/util.js",
-            initialValue: void 0 === kk ? void 0 : `${kk}/`,
+            initialValue: void 0 === FF ? void 0 : `${FF}/`,
             submitText: "general:create",
             secondaryButtonText: "general:cancel",
-            middleScreenPopupContainerClassName: `FileTreePathPopup ${Wk.d}`,
-            validate: kk => Yk(kk)
-          }).getResult().then((kk => {
-            "notificationTornDown" !== kk && null !== kk && "submit" === kk.type && Mk(kk.value)
+            middleScreenPopupContainerClassName: `FileTreePathPopup ${sF.d}`,
+            validate: FF => KF(FF)
+          }).getResult().then((FF => {
+            "notificationTornDown" !== FF && null !== FF && "submit" === FF.type && AF(FF.value)
           }))
         },
-        bk = kk => {
-          ak.NotificationProvider.showInputPopup({
+        hF = FF => {
+          IF.NotificationProvider.showInputPopup({
             title: "codeEditor:renameFile",
             subtitle: "codeEditor:newFilePathHint",
-            initialValue: kk,
+            initialValue: FF,
             submitText: "codeEditor:rename",
             secondaryButtonText: "general:cancel",
-            middleScreenPopupContainerClassName: `FileTreePathPopup ${Wk.d}`,
-            validate: mk => mk === kk ? "That is already the file's path" : Yk(mk, kk)
-          }).getResult().then((mk => {
-            "notificationTornDown" !== mk && null !== mk && "submit" === mk.type && nk(kk, mk.value)
+            middleScreenPopupContainerClassName: `FileTreePathPopup ${sF.d}`,
+            validate: LF => LF === FF ? "That is already the file's path" : KF(LF, FF)
+          }).getResult().then((LF => {
+            "notificationTornDown" !== LF && null !== LF && "submit" === LF.type && CF(FF, LF.value)
           }))
         },
-        Vk = kk => {
-          const mk = kk => kk.replace(/\/+$/, "");
-          ak.NotificationProvider.showInputPopup({
+        SF = FF => {
+          const LF = FF => FF.replace(/\/+$/, "");
+          IF.NotificationProvider.showInputPopup({
             title: "codeEditor:renameFolder",
             subtitle: "codeEditor:renameFolderHint",
-            initialValue: kk,
+            initialValue: FF,
             submitText: "codeEditor:rename",
             secondaryButtonText: "general:cancel",
-            middleScreenPopupContainerClassName: `FileTreePathPopup ${Wk.d}`,
-            validate: Gk => {
-              const Qk = mk(Gk);
-              if (Qk === kk) return "That is already the folder's path";
-              for (const [mk, hk] of(0, Ik.j)(Pk, kk, Qk)) {
-                const kk = Yk(hk, mk);
-                if (null !== kk) return kk
+            middleScreenPopupContainerClassName: `FileTreePathPopup ${sF.d}`,
+            validate: yF => {
+              const EF = LF(yF);
+              if (EF === FF) return "That is already the folder's path";
+              for (const [LF, VF] of(0, fF.n)(RF, FF, EF)) {
+                const FF = KF(VF, LF);
+                if (null !== FF) return FF
               }
               return null
             }
-          }).getResult().then((Gk => {
-            "notificationTornDown" !== Gk && null !== Gk && "submit" === Gk.type && ek(kk, mk(Gk.value))
+          }).getResult().then((yF => {
+            "notificationTornDown" !== yF && null !== yF && "submit" === yF.type && JF(FF, LF(yF.value))
           }))
         },
-        zk = kk => {
-          ak.NotificationProvider.showPromptPopup({
+        lF = FF => {
+          IF.NotificationProvider.showPromptPopup({
             title: "codeEditor:deleteFile",
             subtitle: "codeEditor:deleteFileConfirm",
             textOpts: {
               subtitle: {
-                path: kk
+                path: FF
               }
             },
             confirmText: "general:delete",
             tone: "destructive",
             cancelText: "general:cancel",
-            middleScreenPopupContainerClassName: Wk.d
-          }).getResult().then((mk => {
-            !0 === mk && Xk(kk)
+            middleScreenPopupContainerClassName: sF.d
+          }).getResult().then((LF => {
+            !0 === LF && GF(FF)
           }))
         };
-      return (0, Ek.jsxs)("div", {
+      return (0, WF.jsxs)("div", {
         className: "CodeEditorFileTree",
-        children: [(0, Ek.jsxs)("div", {
+        children: [(0, WF.jsxs)("div", {
           className: "FileTreeHeader",
-          children: [(0, Ek.jsx)("span", {
+          children: [(0, WF.jsx)("span", {
             children: "Files"
-          }), ck && !wk && (0, Ek.jsx)(Uk.p, {
+          }), UF && !DF && (0, WF.jsx)(eF.l, {
             className: "FileTreeHeaderButton",
             onClick: () => {
-              Ok()
+              cF()
             },
-            children: (0, Ek.jsx)(uk.c, {
+            children: (0, WF.jsx)(PF.b, {
               name: "plus"
             })
           })]
-        }), (0, Ek.jsxs)("div", {
+        }), (0, WF.jsxs)("div", {
           className: "FileTreeList",
-          children: [Dk.map((kk => {
-            const mk = kk.path;
-            if ("folder" === kk.kind) return (0, Ek.jsx)(yk, {
-              path: mk,
-              name: kk.name,
-              depth: kk.depth,
-              collapsed: kk.collapsed,
+          children: [nF.map((FF => {
+            const LF = FF.path;
+            if ("folder" === FF.kind) return (0, WF.jsx)(jF, {
+              path: LF,
+              name: FF.name,
+              depth: FF.depth,
+              collapsed: FF.collapsed,
               onToggle: () => {
-                var kk;
-                kk = mk, Sk((mk => {
-                  const Gk = new Set(mk);
-                  return Gk.delete(kk) || Gk.add(kk), Gk
+                var FF;
+                FF = LF, kF((LF => {
+                  const yF = new Set(LF);
+                  return yF.delete(FF) || yF.add(FF), yF
                 }))
               },
-              canCreate: ck && !wk,
-              canRename: ck,
-              onCreate: Ok,
-              onRename: Vk
-            }, `folder:${mk}`);
-            const Qk = (0, Ik.h)(mk),
-              xk = Lk.h in Gk && Lk.i in Gk,
-              Hk = !Qk || xk,
-              dk = null === Jk && mk === hk;
-            return (0, Ek.jsx)(fk, {
-              path: mk,
-              label: kk.name,
-              depth: kk.depth,
-              isActive: dk,
-              canRename: ck,
-              onSelect: Zk,
-              onRename: bk,
-              onDelete: zk,
-              canDelete: Hk && ck
-            }, mk)
-          })), (0, Ek.jsxs)("div", {
+              canCreate: UF && !DF,
+              canRename: UF,
+              onCreate: cF,
+              onRename: SF
+            }, `folder:${LF}`);
+            const EF = (0, fF.i)(LF),
+              ZF = qF.f in yF && qF.h in yF,
+              pF = !EF || ZF,
+              HF = null === uF && LF === VF;
+            return (0, WF.jsx)(xF, {
+              path: LF,
+              label: FF.name,
+              depth: FF.depth,
+              isActive: HF,
+              canRename: UF,
+              onSelect: NF,
+              onRename: hF,
+              onDelete: lF,
+              canDelete: pF && UF
+            }, LF)
+          })), (0, WF.jsxs)("div", {
             className: "FileTreeHeader Secondary",
-            children: [(0, Ek.jsxs)("span", {
-              children: ["Schematics (", Object.keys(lk).length, "/", tk.h, ")"]
-            }), ck && (0, Ek.jsx)(Uk.p, {
+            children: [(0, WF.jsxs)("span", {
+              children: ["Schematics (", Object.keys(vF).length, "/", zF.f, ")"]
+            }), UF && (0, WF.jsx)(eF.l, {
               className: "FileTreeHeaderButton",
-              disabled: Object.keys(lk).length >= tk.h,
+              disabled: Object.keys(vF).length >= zF.f,
               onClick: () => {
-                pk("")
+                QF("")
               },
-              children: (0, Ek.jsx)(uk.c, {
+              children: (0, WF.jsx)(PF.b, {
                 name: "plus"
               })
             })]
-          }), Object.keys(lk).sort().map((kk => (0, Ek.jsx)(fk, {
-            path: kk,
+          }), Object.keys(vF).sort().map((FF => (0, WF.jsx)(xF, {
+            path: FF,
             isActive: !1,
             canRename: !1,
             canDelete: !1,
-            onSelect: pk
-          }, kk))), Hk.length > 0 && (0, Ek.jsxs)(Ek.Fragment, {
-            children: [(0, Ek.jsx)("div", {
+            onSelect: QF
+          }, FF))), pF.length > 0 && (0, WF.jsxs)(WF.Fragment, {
+            children: [(0, WF.jsx)("div", {
               className: "FileTreeHeader Secondary",
-              children: (0, Ek.jsx)("span", {
+              children: (0, WF.jsx)("span", {
                 children: "Plugins"
               })
-            }), Hk.map((kk => {
-              var mk;
-              const Gk = Kk.f[kk],
-                Qk = Object.keys(null !== (mk = null === Gk || void 0 === Gk ? void 0 : Gk.files) && void 0 !== mk ? mk : {
+            }), pF.map((FF => {
+              var LF;
+              const yF = mF.e[FF],
+                EF = Object.keys(null !== (LF = null === yF || void 0 === yF ? void 0 : yF.files) && void 0 !== LF ? LF : {
                   "index.ts": ""
-                }).sort(((kk, mk) => "index.ts" === kk ? -1 : "index.ts" === mk ? 1 : kk.localeCompare(mk)));
-              return (0, Ek.jsxs)("div", {
-                children: [(0, Ek.jsx)("div", {
+                }).sort(((FF, LF) => "index.ts" === FF ? -1 : "index.ts" === LF ? 1 : FF.localeCompare(LF)));
+              return (0, WF.jsxs)("div", {
+                children: [(0, WF.jsx)("div", {
                   className: "FileTreePluginName",
-                  children: (0, Ik.u)(kk)
-                }), Qk.map((mk => (0, Ek.jsx)(fk, {
-                  path: mk,
+                  children: (0, fF.x)(FF)
+                }), EF.map((LF => (0, WF.jsx)(xF, {
+                  path: LF,
                   nested: !0,
-                  isActive: Jk === kk && dk === mk,
+                  isActive: uF === FF && HF === LF,
                   canRename: !1,
                   onSelect: () => {
-                    jk(kk, mk)
+                    rF(FF, LF)
                   },
                   canDelete: !1
-                }, mk)))]
-              }, kk)
+                }, LF)))]
+              }, FF)
             }))]
           })]
-        }), (0, Ek.jsx)("div", {
+        }), (0, WF.jsx)("div", {
           className: "FileTreeFooter",
-          children: (0, Ek.jsx)(Uk.d, {
+          children: (0, WF.jsx)(eF.d, {
             className: "FileTreeFooterButton",
-            onClick: gk,
-            children: qk(xk ? "codeEditor:directorySyncUnlink" : "codeEditor:directorySyncLink")
+            onClick: bF,
+            children: MF(ZF ? "codeEditor:directorySyncUnlink" : "codeEditor:directorySyncLink")
           })
         })]
       })
     }));
 
-    function zk(kk) {
-      return kk > 0 ? {
+    function lF(FF) {
+      return FF > 0 ? {
         className: "Indented",
         style: {
-          "--tree-depth": kk
+          "--tree-depth": FF
         }
       } : {
         className: void 0,
@@ -560,283 +560,283 @@ export const modules = {
       }
     }
 
-    function Ak(kk) {
+    function OF(FF) {
       let {
-        depth: mk
-      } = kk;
-      return (0, Ek.jsx)(Ek.Fragment, {
+        depth: LF
+      } = FF;
+      return (0, WF.jsx)(WF.Fragment, {
         children: Array.from({
-          length: mk
-        }, ((kk, mk) => (0, Ek.jsx)("span", {
+          length: LF
+        }, ((FF, LF) => (0, WF.jsx)("span", {
           className: "FileTreeIndentGuide",
           style: {
-            "--guide-level": mk
+            "--guide-level": LF
           }
-        }, mk)))
+        }, LF)))
       })
     }
 
-    function yk(kk) {
+    function jF(FF) {
       let {
-        path: mk,
-        name: Gk,
-        depth: Qk,
-        collapsed: hk,
-        onToggle: ck,
-        canCreate: xk,
-        canRename: Hk,
-        onCreate: Jk,
-        onRename: dk
-      } = kk;
-      const Zk = [];
-      xk && Zk.push({
+        path: LF,
+        name: yF,
+        depth: EF,
+        collapsed: VF,
+        onToggle: UF,
+        canCreate: ZF,
+        canRename: pF,
+        onCreate: uF,
+        onRename: HF
+      } = FF;
+      const NF = [];
+      ZF && NF.push({
         icon: "plus",
         text: "codeEditor:newFile",
         onPointerDown: () => {
-          Jk(mk)
+          uF(LF)
         }
-      }), Hk && Zk.push({
+      }), pF && NF.push({
         icon: "pen",
         text: "codeEditor:renameFolder",
         onPointerDown: () => {
-          dk(mk)
+          HF(LF)
         }
       });
-      const jk = zk(Qk);
-      return (0, Ek.jsxs)("div", {
-        className: Ck()("FileTreeItem FileTreeFolder", jk.className),
-        style: jk.style,
-        children: [(0, Ek.jsx)(Ak, {
-          depth: Qk
-        }), (0, Ek.jsxs)("button", {
+      const rF = lF(EF);
+      return (0, WF.jsxs)("div", {
+        className: wF()("FileTreeItem FileTreeFolder", rF.className),
+        style: rF.style,
+        children: [(0, WF.jsx)(OF, {
+          depth: EF
+        }), (0, WF.jsxs)("button", {
           type: "button",
           className: "FileTreeItemName",
-          "aria-expanded": !hk,
-          onClick: ck,
-          children: [(0, Ek.jsx)(uk.c, {
+          "aria-expanded": !VF,
+          onClick: UF,
+          children: [(0, WF.jsx)(PF.b, {
             className: "FileTreeFolderCaret",
-            name: hk ? "caret-right" : "caret-down"
-          }), (0, Ek.jsx)(uk.c, {
+            name: VF ? "caret-right" : "caret-down"
+          }), (0, WF.jsx)(PF.b, {
             className: "FileTreeFolderIcon",
-            name: hk ? "folder" : "folder-open"
-          }), Gk]
-        }), (0, Ek.jsx)(Fk, {
-          path: mk,
-          actions: Zk
+            name: VF ? "folder" : "folder-open"
+          }), yF]
+        }), (0, WF.jsx)(YF, {
+          path: LF,
+          actions: NF
         })]
       })
     }
 
-    function Fk(kk) {
+    function YF(FF) {
       let {
-        path: mk,
-        actions: Gk
-      } = kk;
-      const hk = (0, Qk.useRef)(null);
-      return 0 === Gk.length ? null : (0, Ek.jsxs)("div", {
-        ref: hk,
+        path: LF,
+        actions: yF
+      } = FF;
+      const VF = (0, EF.useRef)(null);
+      return 0 === yF.length ? null : (0, WF.jsxs)("div", {
+        ref: VF,
         className: "FileTreeItemActions",
-        children: [(0, Ek.jsx)("button", {
+        children: [(0, WF.jsx)("button", {
           type: "button",
           className: "FileTreeActionMenuButton",
-          "aria-label": `Actions for ${mk}`,
-          children: (0, Ek.jsx)(uk.c, {
+          "aria-label": `Actions for ${LF}`,
+          children: (0, WF.jsx)(PF.b, {
             name: "ellipsis"
           })
-        }), (0, Ek.jsx)(bk.e, {
-          triggerElementRef: hk,
-          options: Gk
+        }), (0, WF.jsx)(hF.c, {
+          triggerElementRef: VF,
+          options: yF
         })]
       })
     }
 
-    function fk(kk) {
+    function xF(FF) {
       let {
-        path: mk,
-        label: Gk = mk,
-        depth: Qk = 0,
-        isActive: hk,
-        canRename: ck,
-        onSelect: xk,
-        onRename: Hk,
-        onDelete: Jk,
-        canDelete: dk,
-        nested: Zk
-      } = kk;
-      const jk = [];
-      ck && Hk && jk.push({
+        path: LF,
+        label: yF = LF,
+        depth: EF = 0,
+        isActive: VF,
+        canRename: UF,
+        onSelect: ZF,
+        onRename: pF,
+        onDelete: uF,
+        canDelete: HF,
+        nested: NF
+      } = FF;
+      const rF = [];
+      UF && pF && rF.push({
         icon: "pen",
         text: "codeEditor:rename",
         onPointerDown: () => {
-          Hk(mk)
+          pF(LF)
         }
-      }), dk && Jk && jk.push({
+      }), HF && uF && rF.push({
         icon: "xmark",
         text: "general:delete",
         onPointerDown: () => {
-          Jk(mk)
+          uF(LF)
         }
       });
-      const Mk = zk(Qk);
-      return (0, Ek.jsxs)("div", {
-        className: Ck()("FileTreeItem", Mk.className, {
-          Active: hk,
-          Nested: Zk
+      const AF = lF(EF);
+      return (0, WF.jsxs)("div", {
+        className: wF()("FileTreeItem", AF.className, {
+          Active: VF,
+          Nested: NF
         }),
-        style: Mk.style,
-        children: [(0, Ek.jsx)(Ak, {
-          depth: Qk
-        }), (0, Ek.jsx)("button", {
+        style: AF.style,
+        children: [(0, WF.jsx)(OF, {
+          depth: EF
+        }), (0, WF.jsx)("button", {
           type: "button",
           className: "FileTreeItemName",
-          title: Gk === mk ? void 0 : mk,
+          title: yF === LF ? void 0 : LF,
           onClick: () => {
-            xk(mk)
+            ZF(LF)
           },
-          children: Gk
-        }), (0, Ek.jsx)(Fk, {
-          path: mk,
-          actions: jk
+          children: yF
+        }), (0, WF.jsx)(YF, {
+          path: LF,
+          actions: rF
         })]
       })
     }
-    async function rk(kk) {
-      const mk = (0, Ik.c)(kk);
-      if (!mk || "" === kk[mk].trim()) return [];
+    async function TF(FF) {
+      const LF = (0, fF.d)(FF);
+      if (!LF || "" === FF[LF].trim()) return [];
       const {
-        collectImportedWorldCodePluginNames: Qk
-      } = await Promise.all([Gk.e(362), Gk.e(363)]).then((() => Gk(54954)));
-      return (0, Kk.e)(Qk(kk))
+        collectImportedWorldCodePluginNames: EF
+      } = await Promise.all([yF.e(362), yF.e(363)]).then((() => yF(54976)));
+      return (0, mF.c)(EF(FF))
     }
-    var sk = Gk(42550),
-      km = Gk(745),
-      mm = Gk(1533);
+    var iF = yF(42633),
+      dF = yF(698),
+      FL = yF(1583);
 
-    function Gm(kk, mk) {
-      const Gk = Object.keys(kk),
-        Qk = Object.keys(mk);
-      if (Gk.length !== Qk.length) return !1;
-      for (const hk of Gk)
-        if (!(hk in mk) || kk[hk] !== mk[hk]) return !1;
+    function LL(FF, LF) {
+      const yF = Object.keys(FF),
+        EF = Object.keys(LF);
+      if (yF.length !== EF.length) return !1;
+      for (const VF of yF)
+        if (!(VF in LF) || FF[VF] !== LF[VF]) return !1;
       return !0
     }
 
-    function Qm(kk, mk) {
-      const Gk = [],
-        Qk = [],
-        hk = [];
-      for (const ck of Object.keys(mk)) ck in kk ? kk[ck] !== mk[ck] && hk.push(ck) : Gk.push(ck);
-      for (const ck of Object.keys(kk)) ck in mk || Qk.push(ck);
-      return Gk.sort(), Qk.sort(), hk.sort(), {
-        creates: Gk,
-        deletes: Qk,
-        updates: hk
+    function yL(FF, LF) {
+      const yF = [],
+        EF = [],
+        VF = [];
+      for (const UF of Object.keys(LF)) UF in FF ? FF[UF] !== LF[UF] && VF.push(UF) : yF.push(UF);
+      for (const UF of Object.keys(FF)) UF in LF || EF.push(UF);
+      return yF.sort(), EF.sort(), VF.sort(), {
+        creates: yF,
+        deletes: EF,
+        updates: VF
       }
     }
 
-    function hm(kk, mk) {
-      var Gk;
-      const Qk = {
-          ...kk
+    function EL(FF, LF) {
+      var yF;
+      const EF = {
+          ...FF
         },
-        hk = (0, Ik.c)(mk),
-        ck = (0, Ik.c)(Qk);
-      if (Lk.h in Qk && Lk.i in Qk) {
-        const kk = null !== hk && void 0 !== hk ? hk : Lk.i,
-          Gk = kk === Lk.h ? Lk.i : Lk.h;
-        var xk;
-        if (!(kk in Qk)) Qk[kk] = null !== (xk = mk[kk]) && void 0 !== xk ? xk : "";
-        return delete Qk[Gk], Qk
+        VF = (0, fF.d)(LF),
+        UF = (0, fF.d)(EF);
+      if (qF.f in EF && qF.h in EF) {
+        const FF = null !== VF && void 0 !== VF ? VF : qF.h,
+          yF = FF === qF.f ? qF.h : qF.f;
+        var ZF;
+        if (!(FF in EF)) EF[FF] = null !== (ZF = LF[FF]) && void 0 !== ZF ? ZF : "";
+        return delete EF[yF], EF
       }
-      var Hk;
-      return hk && !(hk in Qk) ? (ck || (Qk[hk] = null !== (Hk = mk[hk]) && void 0 !== Hk ? Hk : ""), Qk) : (ck || hk || (Qk[Lk.h] = null !== (Gk = Qk[Lk.h]) && void 0 !== Gk ? Gk : "", delete Qk[Lk.i]), Qk)
+      var pF;
+      return VF && !(VF in EF) ? (UF || (EF[VF] = null !== (pF = LF[VF]) && void 0 !== pF ? pF : ""), EF) : (UF || VF || (EF[qF.f] = null !== (yF = EF[qF.f]) && void 0 !== yF ? yF : "", delete EF[qF.h]), EF)
     }
 
-    function cm(kk, mk) {
-      const Gk = (0, Ik.c)(mk),
-        Qk = Lk.h in mk && Lk.i in mk;
-      return kk.filter((kk => !(0, Ik.h)(kk) || (!!Qk || Gk !== kk)))
+    function VL(FF, LF) {
+      const yF = (0, fF.d)(LF),
+        EF = qF.f in LF && qF.h in LF;
+      return FF.filter((FF => !(0, fF.i)(FF) || (!!EF || yF !== FF)))
     }
-    async function xm(kk, mk, Qk) {
-      const hk = kk.getLobbyFiles(),
-        ck = (0, vk.l)(Qk, (0, Ik.m)(hk, mk)),
-        xk = await kk.ensureJoined(mk),
-        Jk = (0, ik.t)(xk.docKey);
-      if (xk.doc === ck) return;
-      for (let Gk = 0; Gk < 100; Gk++) {
-        const Gk = kk.getCollabSnapshot();
-        if (Gk && (0, ik.t)(Gk.docKey) === Jk && kk.getActivePath() === mk) {
-          if (kk.replaceActiveDoc(Jk, ck)) return;
-          await (0, km.L)(40)
-        } else await (0, km.L)(40)
+    async function UL(FF, LF, EF) {
+      const VF = FF.getLobbyFiles(),
+        UF = (0, XF.o)(EF, (0, fF.q)(VF, LF)),
+        ZF = await FF.ensureJoined(LF),
+        uF = (0, gF.B)(ZF.docKey);
+      if (ZF.doc === UF) return;
+      for (let yF = 0; yF < 100; yF++) {
+        const yF = FF.getCollabSnapshot();
+        if (yF && (0, gF.B)(yF.docKey) === uF && FF.getActivePath() === LF) {
+          if (FF.replaceActiveDoc(uF, UF)) return;
+          await (0, dF.M)(40)
+        } else await (0, dF.M)(40)
       }
       const {
-        ChangeSet: dk
-      } = await Gk.e(359).then((() => Gk(54586))), Zk = kk.getCollabSnapshot(), nk = Zk && (0, ik.t)(Zk.docKey) === Jk ? Zk : xk;
-      await async function(kk, mk, Gk, Qk) {
-        const hk = kk.of({
+        ChangeSet: HF
+      } = await yF.e(359).then((() => yF(54596))), NF = FF.getCollabSnapshot(), CF = NF && (0, gF.B)(NF.docKey) === uF ? NF : ZF;
+      await async function(FF, LF, yF, EF) {
+        const VF = FF.of({
             from: 0,
-            to: Gk.length,
-            insert: Qk
-          }, Gk.length),
-          ck = JSON.stringify([{
-            clientID: mk.clientID,
-            changes: hk.toJSON()
+            to: yF.length,
+            insert: EF
+          }, yF.length),
+          UF = JSON.stringify([{
+            clientID: LF.clientID,
+            changes: VF.toJSON()
           }]),
-          xk = (0, ik.t)(mk.docKey);
-        ck.length <= ik.f ? Hk.gameBridge.send("sendCodeCollab", {
-          Am: ik.c.Push,
-          ym: xk,
-          Fm: mk.version,
-          sm: ck
-        }) : await (0, Mk.postJsonWithMetricsCookiesAndJsonResponse)(`${mk.httpConfig.gsUrl}/code/collab-push`, jk.j["collab-push"].toBuffer({
-          gameNameWithVariation: mk.httpConfig.gameNameWithVariation,
-          lobbyName: mk.httpConfig.lobbyName,
-          docKey: xk,
-          version: mk.version,
-          updates: ck
+          ZF = (0, gF.B)(LF.docKey);
+        UF.length <= gF.j ? pF.gameBridge.send("sendCodeCollab", {
+          sL: gF.e.Push,
+          lL: ZF,
+          OL: LF.version,
+          xL: UF
+        }) : await (0, AF.postJsonWithMetricsCookiesAndJsonResponse)(`${LF.httpConfig.gsUrl}/code/collab-push`, rF.j["collab-push"].toBuffer({
+          gameNameWithVariation: LF.httpConfig.gameNameWithVariation,
+          lobbyName: LF.httpConfig.lobbyName,
+          docKey: ZF,
+          version: LF.version,
+          updates: UF
         }), {
           retries: 0
         })
-      }(dk, nk, nk.doc, ck)
+      }(HF, CF, CF.doc, UF)
     }
-    class Hm {
-      constructor(kk) {
-        this.handle = null, this.lastSynced = {}, this.lastLobbySeen = null, this.pendingDocText = new Map, this.flushingDocText = !1, this.recheckingDisk = !1, this.stopWatch = null, this.lobbyPollTimer = null, this.running = !1, this.applying = !1, this.reconcileSettled = !1, this.reconcileInFlight = !1, this.linked = !1, this.scaffoldedPluginNamesKey = null, this.scaffoldingLocalTypes = Promise.resolve(), this.bridge = void 0, this.bridge = kk
+    class ZL {
+      constructor(FF) {
+        this.handle = null, this.lastSynced = {}, this.lastLobbySeen = null, this.pendingDocText = new Map, this.flushingDocText = !1, this.recheckingDisk = !1, this.stopWatch = null, this.lobbyPollTimer = null, this.running = !1, this.applying = !1, this.reconcileSettled = !1, this.reconcileInFlight = !1, this.linked = !1, this.scaffoldedPluginNamesKey = null, this.scaffoldingLocalTypes = Promise.resolve(), this.bridge = void 0, this.bridge = FF
       }
-      async writeLobbyFiles(kk) {
-        const mk = {
+      async writeLobbyFiles(FF) {
+        const LF = {
             ...this.bridge.getLobbyFiles()
           },
-          Gk = {
-            ...mk
+          yF = {
+            ...LF
           };
         for (const {
-            path: ck,
-            text: xk
+            path: UF,
+            text: ZF
           }
-          of kk) Gk[ck] = xk;
-        if (!kk.every((kk => {
+          of FF) yF[UF] = ZF;
+        if (!FF.every((FF => {
             let {
-              path: mk,
-              text: Qk
-            } = kk;
-            return (0, vk.l)(Qk, (0, Ik.m)(Gk, mk)) === Qk
+              path: LF,
+              text: EF
+            } = FF;
+            return (0, XF.o)(EF, (0, fF.q)(yF, LF)) === EF
           }))) return !1;
-        const Qk = [];
+        const EF = [];
         try {
           for (const {
-              path: mk,
-              text: Gk
+              path: LF,
+              text: yF
             }
-            of kk) Qk.push(mk), mk in this.bridge.getLobbyFiles() || (this.bridge.createFile(mk, {
+            of FF) EF.push(LF), LF in this.bridge.getLobbyFiles() || (this.bridge.createFile(LF, {
             focus: !1
-          }), await this.bridge.waitForLobbyPath(mk, !0)), await xm(this.bridge, mk, Gk)
-        } catch (hk) {
-          for (const kk of Qk) kk in mk ? await xm(this.bridge, kk, mk[kk]).catch((mk => {
-            console.error("World Code AI: couldn't put back", kk, mk)
-          })) : this.bridge.deleteFile(kk);
-          throw hk
+          }), await this.bridge.waitForLobbyPath(LF, !0)), await UL(this.bridge, LF, yF)
+        } catch (VF) {
+          for (const FF of EF) FF in LF ? await UL(this.bridge, FF, LF[FF]).catch((LF => {
+            console.error("World Code AI: couldn't put back", FF, LF)
+          })) : this.bridge.deleteFile(FF);
+          throw VF
         }
         return !0
       }
@@ -845,34 +845,34 @@ export const modules = {
       }
       async linkFolder() {
         if (!this.bridge.canEditCode()) return this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncNeedEdit"), "warning"), !1;
-        const kk = await (0, sk.u)(this.bridge.getStorageKey());
-        return !!kk && (this.handle = kk, this.linked = !0, this.reconcileSettled = !1, await this.scaffoldLocalTypes(kk), !0)
+        const FF = await (0, iF.t)(this.bridge.getStorageKey());
+        return !!FF && (this.handle = FF, this.linked = !0, this.reconcileSettled = !1, await this.scaffoldLocalTypes(FF), !0)
       }
       async unlinkFolder() {
-        const kk = this.bridge.getStorageKey();
-        this.pendingDocText.clear(), this.stopContinuousSync(), this.handle = null, this.linked = !1, this.reconcileSettled = !1, this.lastSynced = {}, this.lastLobbySeen = null, this.scaffoldedPluginNamesKey = null, await (0, sk.b)(kk), this.bridge.onUnlinked()
+        const FF = this.bridge.getStorageKey();
+        this.pendingDocText.clear(), this.stopContinuousSync(), this.handle = null, this.linked = !1, this.reconcileSettled = !1, this.lastSynced = {}, this.lastLobbySeen = null, this.scaffoldedPluginNamesKey = null, await (0, iF.d)(FF), this.bridge.onUnlinked()
       }
       async tryRestoreHandle() {
-        const kk = this.bridge.getStorageKey(),
-          mk = await (0, sk.q)(kk);
-        return !!mk && (!!await (0, sk.e)(mk, "readwrite") && (this.handle = mk, this.linked = !0, await (0, sk.D)(kk, mk), await this.scaffoldLocalTypes(mk), !0))
+        const FF = this.bridge.getStorageKey(),
+          LF = await (0, iF.q)(FF);
+        return !!LF && (!!await (0, iF.h)(LF, "readwrite") && (this.handle = LF, this.linked = !0, await (0, iF.H)(FF, LF), await this.scaffoldLocalTypes(LF), !0))
       }
-      scaffoldLocalTypes(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.bridge.getLobbyFiles();
+      scaffoldLocalTypes(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.bridge.getLobbyFiles();
         return this.scaffoldingLocalTypes = this.scaffoldingLocalTypes.then((async () => {
           try {
-            const Qk = (await rk(mk)).map((kk => Kk.f[kk])),
-              hk = Qk.map((kk => {
-                var mk;
-                return `${kk.name}:${Object.keys(null!==(mk=null===kk||void 0===kk?void 0:kk.files)&&void 0!==mk?mk:{}).sort().join(",")}`
+            const EF = (await TF(LF)).map((FF => mF.e[FF])),
+              VF = EF.map((FF => {
+                var LF;
+                return `${FF.name}:${Object.keys(null!==(LF=null===FF||void 0===FF?void 0:FF.files)&&void 0!==LF?LF:{}).sort().join(",")}`
               })).join("\0");
-            if (this.scaffoldedPluginNamesKey === hk) return;
+            if (this.scaffoldedPluginNamesKey === VF) return;
             const {
-              ensureLocalBloxdTypes: ck
-            } = await Promise.all([Gk.e(117), Gk.e(360), Gk.e(367)]).then((() => Gk(54960)));
-            await ck(kk, Qk), this.scaffoldedPluginNamesKey = hk
-          } catch (Qk) {
-            console.error("[WorldCodeDirectorySync] Failed to scaffold local @bloxd types", Qk)
+              ensureLocalBloxdTypes: UF
+            } = await Promise.all([yF.e(117), yF.e(360), yF.e(367)]).then((() => yF(54983)));
+            await UF(FF, EF), this.scaffoldedPluginNamesKey = VF
+          } catch (EF) {
+            console.error("[WorldCodeDirectorySync] Failed to scaffold local @bloxd types", EF)
           }
         })), this.scaffoldingLocalTypes
       }
@@ -882,32 +882,32 @@ export const modules = {
       stopContinuousSync() {
         this.flushDocTextToDisk(), this.running = !1, this.stopWatch && (this.stopWatch(), this.stopWatch = null), this.lobbyPollTimer && (clearInterval(this.lobbyPollTimer), this.lobbyPollTimer = null)
       }
-      async onLobbyFilesChanged(kk) {
-        this.handle && await this.scaffoldLocalTypes(this.handle, kk), this.running && this.handle && !this.applying && await this.applyRemoteTreeToDisk(kk)
+      async onLobbyFilesChanged(FF) {
+        this.handle && await this.scaffoldLocalTypes(this.handle, FF), this.running && this.handle && !this.applying && await this.applyRemoteTreeToDisk(FF)
       }
-      async onDocTextChanged(kk, mk) {
+      async onDocTextChanged(FF, LF) {
         if (!this.handle) return;
-        const Gk = [this.scaffoldLocalTypes(this.handle, {
+        const yF = [this.scaffoldLocalTypes(this.handle, {
           ...this.bridge.getLobbyFiles(),
-          [kk]: mk
+          [FF]: LF
         })];
-        this.running && (this.pendingDocText.set(kk, mk), Gk.push(this.flushDocTextToDisk())), await Promise.all(Gk)
+        this.running && (this.pendingDocText.set(FF, LF), yF.push(this.flushDocTextToDisk())), await Promise.all(yF)
       }
       async flushDocTextToDisk() {
         if (this.flushingDocText || this.applying || !this.handle || 0 === this.pendingDocText.size) return;
-        const kk = this.handle;
+        const FF = this.handle;
         this.flushingDocText = !0, this.applying = !0;
         try {
           for (; this.pendingDocText.size > 0;) {
-            const mk = [...this.pendingDocText];
+            const LF = [...this.pendingDocText];
             this.pendingDocText.clear();
-            for (const [Gk, Qk] of mk) this.lastSynced[Gk] !== Qk && (await (0, sk.M)(kk, Gk, Qk), this.lastSynced = {
+            for (const [yF, EF] of LF) this.lastSynced[yF] !== EF && (await (0, iF.P)(FF, yF, EF), this.lastSynced = {
               ...this.lastSynced,
-              [Gk]: Qk
+              [yF]: EF
             })
           }
-        } catch (mk) {
-          console.error("[WorldCodeDirectorySync] Failed to write remote doc to disk", mk), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
+        } catch (LF) {
+          console.error("[WorldCodeDirectorySync] Failed to write remote doc to disk", LF), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
         } finally {
           this.flushingDocText = !1, this.applying = !1, this.settleAfterApplying()
         }
@@ -919,9 +919,9 @@ export const modules = {
         if (this.running && this.handle && !this.applying && !this.recheckingDisk) {
           this.recheckingDisk = !0;
           try {
-            await this.onDiskFilesChanged(await (0, sk.w)(this.handle))
-          } catch (kk) {
-            console.error("[WorldCodeDirectorySync] Failed to re-check disk after sync", kk)
+            await this.onDiskFilesChanged(await (0, iF.x)(this.handle))
+          } catch (FF) {
+            console.error("[WorldCodeDirectorySync] Failed to re-check disk after sync", FF)
           } finally {
             this.recheckingDisk = !1
           }
@@ -931,39 +931,39 @@ export const modules = {
         if (this.handle && !this.reconcileInFlight) {
           this.reconcileInFlight = !0;
           try {
-            if (!await (0, sk.e)(this.handle, "readwrite")) return this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncPermissionDenied"), "warning"), void(this.reconcileSettled = !0);
+            if (!await (0, iF.h)(this.handle, "readwrite")) return this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncPermissionDenied"), "warning"), void(this.reconcileSettled = !0);
             await this.bridge.pullLobbyFiles();
-            const mk = this.bridge.getLobbyFiles(),
-              Gk = await (0, sk.w)(this.handle);
-            for (const kk of Object.keys(mk).filter(tk.e)) {
-              if (Gk[kk] === sk.k) return void this.bridge.setMessage(`Move ${kk} outside the linked folder before syncing its placeholder.`, "warning");
-              Gk[kk] = tk.n
+            const LF = this.bridge.getLobbyFiles(),
+              yF = await (0, iF.x)(this.handle);
+            for (const FF of Object.keys(LF).filter(zF.b)) {
+              if (yF[FF] === iF.n) return void this.bridge.setMessage(`Move ${FF} outside the linked folder before syncing its placeholder.`, "warning");
+              yF[FF] = zF.o
             }
-            if (Gm(Gk, mk)) {
-              for (const kk of Object.keys(mk).filter(tk.e)) await (0, sk.M)(this.handle, kk, tk.n);
+            if (LL(yF, LF)) {
+              for (const FF of Object.keys(LF).filter(zF.b)) await (0, iF.P)(this.handle, FF, zF.o);
               return this.lastSynced = {
-                ...Gk
+                ...yF
               }, void this.beginWatch()
             }
-            const Qk = await this.promptReconcile(function(kk) {
-              return null !== (0, Ik.c)(kk)
-            }(Gk));
-            if ("unlink" === Qk) return void await this.unlinkFolder();
-            if ("dismissed" === Qk) return void(this.reconcileSettled = !0);
+            const EF = await this.promptReconcile(function(FF) {
+              return null !== (0, fF.d)(FF)
+            }(yF));
+            if ("unlink" === EF) return void await this.unlinkFolder();
+            if ("dismissed" === EF) return void(this.reconcileSettled = !0);
             this.applying = !0;
             try {
-              if ("local" === Qk) {
+              if ("local" === EF) {
                 if (!this.bridge.canEditCode()) return this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncNeedEdit"), "warning"), void(this.reconcileSettled = !0);
-                await this.applyLocalTreeToLobby(Gk);
-                for (const kk of Object.keys(mk).filter(tk.e)) await (0, sk.M)(this.handle, kk, tk.n);
+                await this.applyLocalTreeToLobby(yF);
+                for (const FF of Object.keys(LF).filter(zF.b)) await (0, iF.P)(this.handle, FF, zF.o);
                 this.lastSynced = {
-                  ...await (0, sk.w)(this.handle)
+                  ...await (0, iF.x)(this.handle)
                 }
-              } else await (0, sk.N)(this.handle, mk), this.lastSynced = {
-                ...mk
+              } else await (0, iF.R)(this.handle, LF), this.lastSynced = {
+                ...LF
               }
-            } catch (kk) {
-              return console.error("[WorldCodeDirectorySync] Reconcile failed", kk), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning"), void(this.reconcileSettled = !0)
+            } catch (FF) {
+              return console.error("[WorldCodeDirectorySync] Reconcile failed", FF), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning"), void(this.reconcileSettled = !0)
             } finally {
               this.applying = !1, this.settleAfterApplying()
             }
@@ -973,73 +973,73 @@ export const modules = {
           }
         }
       }
-      async promptReconcile(kk) {
-        return await new Promise((mk => {
-          const Gk = [{
+      async promptReconcile(FF) {
+        return await new Promise((LF => {
+          const yF = [{
               choice: "local",
-              Button: Uk.d,
+              Button: eF.d,
               labelKey: "directorySyncUseLocal",
               descriptionKey: "directorySyncUseLocalDescription"
             }, {
               choice: "live",
-              Button: Uk.d,
+              Button: eF.d,
               labelKey: "directorySyncUseLive",
               descriptionKey: "directorySyncUseLiveDescription"
             }, {
               choice: "unlink",
-              Button: Uk.d,
+              Button: eF.d,
               labelKey: "directorySyncUseUnlink",
               descriptionKey: "directorySyncUseUnlinkDescription"
             }],
-            Qk = (0, Ek.jsxs)("div", {
+            EF = (0, WF.jsxs)("div", {
               className: "CodeEditorDirectorySyncPrompt",
-              children: [(0, Ek.jsx)(mm.d, {
+              children: [(0, WF.jsx)(FL.e, {
                 children: this.bridge.t("codeEditor:directorySyncDifferTitle")
-              }), (0, Ek.jsx)("div", {
+              }), (0, WF.jsx)("div", {
                 className: "CodeEditorDirectorySyncPromptBody",
-                children: kk ? this.bridge.t("codeEditor:directorySyncDifferBody") : this.bridge.t("codeEditor:directorySyncLocalInvalidEntry")
-              }), (0, Ek.jsx)("div", {
+                children: FF ? this.bridge.t("codeEditor:directorySyncDifferBody") : this.bridge.t("codeEditor:directorySyncLocalInvalidEntry")
+              }), (0, WF.jsx)("div", {
                 className: "CodeEditorDirectorySyncOptions",
-                children: Gk.filter((mk => "local" !== mk.choice || kk)).map((kk => {
+                children: yF.filter((LF => "local" !== LF.choice || FF)).map((FF => {
                   let {
-                    choice: Gk,
-                    Button: Qk,
-                    labelKey: ck,
-                    descriptionKey: xk
-                  } = kk;
-                  return (0, Ek.jsxs)("div", {
+                    choice: yF,
+                    Button: EF,
+                    labelKey: UF,
+                    descriptionKey: ZF
+                  } = FF;
+                  return (0, WF.jsxs)("div", {
                     className: "CodeEditorDirectorySyncOption",
-                    children: [(0, Ek.jsx)(Qk, {
+                    children: [(0, WF.jsx)(EF, {
                       className: "CodeEditorButton",
                       onClick: () => {
-                        (kk => {
-                          hk.tearDownNotification(), mk(kk)
-                        })(Gk)
+                        (FF => {
+                          VF.tearDownNotification(), LF(FF)
+                        })(yF)
                       },
-                      children: this.bridge.t(`codeEditor:${ck}`)
-                    }), (0, Ek.jsx)("div", {
+                      children: this.bridge.t(`codeEditor:${UF}`)
+                    }), (0, WF.jsx)("div", {
                       className: "CodeEditorDirectorySyncOptionDescription",
-                      children: this.bridge.t(`codeEditor:${xk}`)
+                      children: this.bridge.t(`codeEditor:${ZF}`)
                     })]
-                  }, Gk)
+                  }, yF)
                 }))
               })]
             }),
-            hk = ak.NotificationProvider.showCustomPopup({
-              body: Qk,
+            VF = IF.NotificationProvider.showCustomPopup({
+              body: EF,
               disableExitButton: !0,
               disablePressBackgroundToClose: !0,
               unlockPointerKey: "worldCodeDirectorySync",
-              middleScreenPopupContainerClassName: Wk.d
+              middleScreenPopupContainerClassName: sF.d
             });
-          hk.getResult().then((kk => {
-            "notificationTornDown" === kk && mk("dismissed")
+          VF.getResult().then((FF => {
+            "notificationTornDown" === FF && LF("dismissed")
           }))
         }))
       }
       beginWatch() {
-        this.handle && (this.stopContinuousSync(), this.reconcileSettled = !0, this.running = !0, this.stopWatch = (0, sk.F)(this.handle, (kk => {
-          this.onDiskFilesChanged(kk)
+        this.handle && (this.stopContinuousSync(), this.reconcileSettled = !0, this.running = !0, this.stopWatch = (0, iF.L)(this.handle, (FF => {
+          this.onDiskFilesChanged(FF)
         })), this.lobbyPollTimer = setInterval((() => {
           this.pollRemoteLobbyFiles()
         }), 2e3))
@@ -1047,440 +1047,440 @@ export const modules = {
       async pollRemoteLobbyFiles() {
         if (this.running && !this.applying) try {
           await this.bridge.pullLobbyFiles()
-        } catch (kk) {
-          console.error("[WorldCodeDirectorySync] Lobby poll failed", kk)
+        } catch (FF) {
+          console.error("[WorldCodeDirectorySync] Lobby poll failed", FF)
         }
       }
-      async onDiskFilesChanged(kk) {
+      async onDiskFilesChanged(FF) {
         if (!this.running || !this.handle || this.applying) return;
         if (!this.bridge.canEditCode()) return;
-        const mk = this.bridge.getLobbyFiles();
-        let Gk = hm(kk, this.lastSynced);
-        for (const ck in mk)
-          if ((0, tk.e)(ck) && Gk[ck] === sk.k) return void this.bridge.setMessage("Move binary schematic files outside the linked folder. Add them through the Code Editor.", "warning");
-        const Qk = Object.keys(Gk).filter((kk => (0, tk.e)(kk) && !(kk in mk)));
-        Qk.length > 0 && this.bridge.setMessage("Add or rename schematics in the Code Editor. Unknown local schematic files are not uploaded.", "warning");
-        for (const ck of Object.keys(mk).filter(tk.e))(ck in Gk || Qk.length > 0 || !(ck in this.lastSynced)) && (Gk[ck] = tk.n);
-        if (!Gm(Gk, kk)) {
+        const LF = this.bridge.getLobbyFiles();
+        let yF = EL(FF, this.lastSynced);
+        for (const UF in LF)
+          if ((0, zF.b)(UF) && yF[UF] === iF.n) return void this.bridge.setMessage("Move binary schematic files outside the linked folder. Add them through the Code Editor.", "warning");
+        const EF = Object.keys(yF).filter((FF => (0, zF.b)(FF) && !(FF in LF)));
+        EF.length > 0 && this.bridge.setMessage("Add or rename schematics in the Code Editor. Unknown local schematic files are not uploaded.", "warning");
+        for (const UF of Object.keys(LF).filter(zF.b))(UF in yF || EF.length > 0 || !(UF in this.lastSynced)) && (yF[UF] = zF.o);
+        if (!LL(yF, FF)) {
           this.applying = !0;
           try {
-            await this.persistEntryRepair(kk, Gk), Gk = hm(await (0, sk.w)(this.handle), this.lastSynced)
+            await this.persistEntryRepair(FF, yF), yF = EL(await (0, iF.x)(this.handle), this.lastSynced)
           } finally {
             this.applying = !1
           }
         }
-        if (!Gm(Gk, this.lastSynced)) {
+        if (!LL(yF, this.lastSynced)) {
           this.applying = !0;
           try {
-            const kk = Qm(this.lastSynced, Gk);
-            if (await this.pushDiskDeltaToLobby(Gk, mk), null !== this.lastLobbySeen)
-              for (const Gk of [...kk.creates, ...kk.updates, ...kk.deletes])(0, tk.e)(Gk) || (Gk in mk ? this.lastLobbySeen[Gk] = mk[Gk] : delete this.lastLobbySeen[Gk]);
+            const FF = yL(this.lastSynced, yF);
+            if (await this.pushDiskDeltaToLobby(yF, LF), null !== this.lastLobbySeen)
+              for (const yF of [...FF.creates, ...FF.updates, ...FF.deletes])(0, zF.b)(yF) || (yF in LF ? this.lastLobbySeen[yF] = LF[yF] : delete this.lastLobbySeen[yF]);
             this.lastSynced = {
-              ...Gk
+              ...yF
             }
-          } catch (hk) {
-            console.error("[WorldCodeDirectorySync] Disk\u2192lobby sync failed", hk), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
+          } catch (VF) {
+            console.error("[WorldCodeDirectorySync] Disk\u2192lobby sync failed", VF), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
           } finally {
             this.applying = !1, this.settleAfterApplying()
           }
         }
       }
-      async persistEntryRepair(kk, mk) {
+      async persistEntryRepair(FF, LF) {
         if (this.handle) {
-          for (const Gk of Object.keys(kk)) Gk in mk || await (0, sk.z)(this.handle, Gk);
-          for (const [Gk, Qk] of Object.entries(mk)) kk[Gk] !== Qk && await (0, sk.M)(this.handle, Gk, Qk)
+          for (const yF of Object.keys(FF)) yF in LF || await (0, iF.z)(this.handle, yF);
+          for (const [yF, EF] of Object.entries(LF)) FF[yF] !== EF && await (0, iF.P)(this.handle, yF, EF)
         }
       }
-      async applyRemoteTreeToDisk(kk) {
+      async applyRemoteTreeToDisk(FF) {
         if (!this.handle) return;
-        const mk = this.lastLobbySeen;
-        if (null === mk) return void(this.lastLobbySeen = {
-          ...kk
+        const LF = this.lastLobbySeen;
+        if (null === LF) return void(this.lastLobbySeen = {
+          ...FF
         });
-        const Gk = Object.keys(kk).filter((Gk => mk[Gk] !== kk[Gk])),
-          Qk = Object.keys(mk).filter((mk => !(mk in kk)));
-        if (0 !== Gk.length || 0 !== Qk.length) {
+        const yF = Object.keys(FF).filter((yF => LF[yF] !== FF[yF])),
+          EF = Object.keys(LF).filter((LF => !(LF in FF)));
+        if (0 !== yF.length || 0 !== EF.length) {
           this.applying = !0;
           try {
-            for (const mk of [...Qk, ...Gk]) try {
-              if (mk in kk) await (0, sk.M)(this.handle, mk, kk[mk]), this.lastSynced = {
+            for (const LF of [...EF, ...yF]) try {
+              if (LF in FF) await (0, iF.P)(this.handle, LF, FF[LF]), this.lastSynced = {
                 ...this.lastSynced,
-                [mk]: kk[mk]
+                [LF]: FF[LF]
               }, this.lastLobbySeen = {
                 ...this.lastLobbySeen,
-                [mk]: kk[mk]
+                [LF]: FF[LF]
               };
               else {
-                await (0, sk.z)(this.handle, mk);
-                const kk = {
+                await (0, iF.z)(this.handle, LF);
+                const FF = {
                   ...this.lastSynced
                 };
-                delete kk[mk], this.lastSynced = kk;
-                const Gk = {
+                delete FF[LF], this.lastSynced = FF;
+                const yF = {
                   ...this.lastLobbySeen
                 };
-                delete Gk[mk], this.lastLobbySeen = Gk
+                delete yF[LF], this.lastLobbySeen = yF
               }
-            } catch (hk) {
-              console.error("[WorldCodeDirectorySync] Lobby\u2192disk sync failed", hk), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
+            } catch (VF) {
+              console.error("[WorldCodeDirectorySync] Lobby\u2192disk sync failed", VF), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
             }
           } finally {
             this.applying = !1, this.settleAfterApplying()
           }
         }
       }
-      async renameLobbyEntryIfSwitched(kk, mk) {
-        const Gk = function(kk, mk) {
-          const Gk = (0, Ik.c)(kk),
-            Qk = (0, Ik.c)(mk);
-          return Gk && Qk && Gk !== Qk ? {
-            from: Gk,
-            to: Qk
+      async renameLobbyEntryIfSwitched(FF, LF) {
+        const yF = function(FF, LF) {
+          const yF = (0, fF.d)(FF),
+            EF = (0, fF.d)(LF);
+          return yF && EF && yF !== EF ? {
+            from: yF,
+            to: EF
           } : null
-        }(kk, mk);
-        return !!Gk && (this.bridge.renameFile(Gk.from, Gk.to), await this.bridge.waitForLobbyPath(Gk.to, !0), !0)
+        }(FF, LF);
+        return !!yF && (this.bridge.renameFile(yF.from, yF.to), await this.bridge.waitForLobbyPath(yF.to, !0), !0)
       }
-      async applyLocalTreeToLobby(kk) {
-        var mk;
-        const Gk = this.bridge.getActivePath();
-        await this.renameLobbyEntryIfSwitched(this.bridge.getLobbyFiles(), kk);
-        const Qk = this.bridge.getLobbyFiles(),
-          hk = Qm(Qk, kk),
-          ck = cm(hk.deletes, Qk);
-        for (const dk of hk.creates)(0, tk.e)(dk) || (this.bridge.createFile(dk, {
+      async applyLocalTreeToLobby(FF) {
+        var LF;
+        const yF = this.bridge.getActivePath();
+        await this.renameLobbyEntryIfSwitched(this.bridge.getLobbyFiles(), FF);
+        const EF = this.bridge.getLobbyFiles(),
+          VF = yL(EF, FF),
+          UF = VL(VF.deletes, EF);
+        for (const HF of VF.creates)(0, zF.b)(HF) || (this.bridge.createFile(HF, {
           focus: !1
-        }), await this.bridge.waitForLobbyPath(dk, !0));
-        for (const dk of ck)(0, tk.e)(dk) || (this.bridge.deleteFile(dk), await this.bridge.waitForLobbyPath(dk, !1));
-        if (!(0, Ik.c)(this.bridge.getLobbyFiles()) && !(0, Ik.c)(kk)) {
-          if (this.bridge.createFile(Lk.h, {
+        }), await this.bridge.waitForLobbyPath(HF, !0));
+        for (const HF of UF)(0, zF.b)(HF) || (this.bridge.deleteFile(HF), await this.bridge.waitForLobbyPath(HF, !1));
+        if (!(0, fF.d)(this.bridge.getLobbyFiles()) && !(0, fF.d)(FF)) {
+          if (this.bridge.createFile(qF.f, {
               focus: !1
-            }), await this.bridge.waitForLobbyPath(Lk.h, !0), !this.handle) return;
-          await (0, sk.M)(this.handle, Lk.h, ""), kk = {
-            ...kk,
-            [Lk.h]: ""
+            }), await this.bridge.waitForLobbyPath(qF.f, !0), !this.handle) return;
+          await (0, iF.P)(this.handle, qF.f, ""), FF = {
+            ...FF,
+            [qF.f]: ""
           }
         }
-        const xk = this.bridge.getLobbyFiles();
-        for (const dk of Object.keys(kk))(0, tk.e)(dk) || xk[dk] !== kk[dk] && await xm(this.bridge, dk, kk[dk]);
-        const Hk = this.bridge.getLobbyFiles(),
-          Jk = Gk in Hk ? Gk : null !== (mk = (0, Ik.c)(Hk)) && void 0 !== mk ? mk : Lk.h;
-        await this.bridge.ensureJoined(Jk)
+        const ZF = this.bridge.getLobbyFiles();
+        for (const HF of Object.keys(FF))(0, zF.b)(HF) || ZF[HF] !== FF[HF] && await UL(this.bridge, HF, FF[HF]);
+        const pF = this.bridge.getLobbyFiles(),
+          uF = yF in pF ? yF : null !== (LF = (0, fF.d)(pF)) && void 0 !== LF ? LF : qF.f;
+        await this.bridge.ensureJoined(uF)
       }
-      async pushDiskDeltaToLobby(kk, mk) {
-        const Gk = this.bridge.getActivePath(),
-          Qk = await this.renameLobbyEntryIfSwitched(mk, kk) ? this.bridge.getLobbyFiles() : mk,
-          hk = Qm(this.lastSynced, kk),
-          ck = cm(hk.deletes, Qk).filter((kk => kk in Qk));
-        for (const xk of hk.creates)(0, tk.e)(xk) || (xk in this.bridge.getLobbyFiles() || (this.bridge.createFile(xk, {
+      async pushDiskDeltaToLobby(FF, LF) {
+        const yF = this.bridge.getActivePath(),
+          EF = await this.renameLobbyEntryIfSwitched(LF, FF) ? this.bridge.getLobbyFiles() : LF,
+          VF = yL(this.lastSynced, FF),
+          UF = VL(VF.deletes, EF).filter((FF => FF in EF));
+        for (const ZF of VF.creates)(0, zF.b)(ZF) || (ZF in this.bridge.getLobbyFiles() || (this.bridge.createFile(ZF, {
           focus: !1
-        }), await this.bridge.waitForLobbyPath(xk, !0)), await xm(this.bridge, xk, kk[xk]));
-        for (const xk of ck)(0, tk.e)(xk) ? await this.bridge.deleteSchematic(xk) : (this.bridge.deleteFile(xk), await this.bridge.waitForLobbyPath(xk, !1));
-        for (const xk of hk.updates)(0, tk.e)(xk) || await xm(this.bridge, xk, kk[xk]);
-        Gk in this.bridge.getLobbyFiles() && this.bridge.getActivePath() !== Gk && await this.bridge.ensureJoined(Gk)
+        }), await this.bridge.waitForLobbyPath(ZF, !0)), await UL(this.bridge, ZF, FF[ZF]));
+        for (const ZF of UF)(0, zF.b)(ZF) ? await this.bridge.deleteSchematic(ZF) : (this.bridge.deleteFile(ZF), await this.bridge.waitForLobbyPath(ZF, !1));
+        for (const ZF of VF.updates)(0, zF.b)(ZF) || await UL(this.bridge, ZF, FF[ZF]);
+        yF in this.bridge.getLobbyFiles() && this.bridge.getActivePath() !== yF && await this.bridge.ensureJoined(yF)
       }
     }
-    var Jm = Gk(1439);
+    var pL = yF(1484);
 
-    function dm() {
+    function uL() {
       const {
-        websocketUrl: kk,
-        gameNameWithVariation: mk,
-        lobbyName: Gk
-      } = Hk.gameBridge.latest("connectedGame");
+        websocketUrl: FF,
+        gameNameWithVariation: LF,
+        lobbyName: yF
+      } = pF.gameBridge.latest("connectedGame");
       return {
-        gsUrl: Jm.clientSideServerUrls.getHttpUrlFromWebSocketUrl(kk),
-        gameNameWithVariation: mk,
-        lobbyName: Gk
+        gsUrl: pL.clientSideServerUrls.getHttpUrlFromWebSocketUrl(FF),
+        gameNameWithVariation: LF,
+        lobbyName: yF
       }
     }
-    async function Zm(kk) {
+    async function HL(FF) {
       const {
-        gsUrl: mk,
-        gameNameWithVariation: Gk,
-        lobbyName: Qk
-      } = dm();
-      return await (0, Mk.postBinaryWithMetricsCookiesAndCustomResponse)(`${mk}/code/schematics`, jk.Bb.schematics.toBuffer({
-        gameNameWithVariation: Gk,
-        lobbyName: Qk,
-        request: JSON.stringify(kk)
+        gsUrl: LF,
+        gameNameWithVariation: yF,
+        lobbyName: EF
+      } = uL();
+      return await (0, AF.postBinaryWithMetricsCookiesAndCustomResponse)(`${LF}/code/schematics`, rF.Mb.schematics.toBuffer({
+        gameNameWithVariation: yF,
+        lobbyName: EF,
+        request: JSON.stringify(FF)
       }), {
         retries: 0
-      }, Mk.HttpPayloadType.json)
+      }, AF.HttpPayloadType.json)
     }
-    var jm = Gk(730),
-      Mm = Gk(2214),
-      nm = Gk(38753);
+    var NL = yF(683),
+      rL = yF(2289),
+      AL = yF(38878);
 
-    function em(kk) {
+    function CL(FF) {
       let {
-        path: mk,
-        revision: Gk
-      } = kk;
-      const [hk, ck] = (0, Qk.useState)(""), [xk, Hk] = (0, Qk.useState)(!1), [Jk, dk] = (0, Qk.useState)(0);
-      return (0, Qk.useEffect)((() => {
-        let kk = !1;
-        return ck(""), Hk(!1), Zm({
+        path: LF,
+        revision: yF
+      } = FF;
+      const [VF, UF] = (0, EF.useState)(""), [ZF, pF] = (0, EF.useState)(!1), [uF, HF] = (0, EF.useState)(0);
+      return (0, EF.useEffect)((() => {
+        let FF = !1;
+        return UF(""), pF(!1), HL({
           action: "preview",
-          path: mk
-        }).then((mk => {
-          kk || ck(`data:image/webp;base64,${mk.previewBase64}`)
-        })).catch((mk => {
-          console.error("Could not load schematic preview", mk), kk || Hk(!0)
+          path: LF
+        }).then((LF => {
+          FF || UF(`data:image/webp;base64,${LF.previewBase64}`)
+        })).catch((LF => {
+          console.error("Could not load schematic preview", LF), FF || pF(!0)
         })), () => {
-          kk = !0
+          FF = !0
         }
-      }), [mk, Gk, Jk]), (0, Ek.jsxs)("div", {
+      }), [LF, yF, uF]), (0, WF.jsxs)("div", {
         className: "SchematicPreview",
-        children: [hk && (0, Ek.jsx)("img", {
-          src: hk,
-          alt: `Preview of ${mk}`
-        }), !hk && !xk && (0, Ek.jsx)(pk.b, {
+        children: [VF && (0, WF.jsx)("img", {
+          src: VF,
+          alt: `Preview of ${LF}`
+        }), !VF && !ZF && (0, WF.jsx)(QF.c, {
           loaderType: "Secondary"
-        }), xk && (0, Ek.jsxs)(Ek.Fragment, {
-          children: [(0, Ek.jsx)("div", {
+        }), ZF && (0, WF.jsxs)(WF.Fragment, {
+          children: [(0, WF.jsx)("div", {
             className: "SmallTextLight",
             role: "status",
             children: "Preview unavailable."
-          }), (0, Ek.jsx)(Uk.d, {
+          }), (0, WF.jsx)(eF.d, {
             onClick: () => {
-              dk(Jk + 1)
+              HF(uF + 1)
             },
             children: "Retry preview"
           })]
         })]
       })
     }
-    var Xm = Gk(6081);
+    var JL = yF(6084);
 
-    function Um(kk) {
-      var mk;
+    function GL(FF) {
+      var LF;
       let {
-        initialPath: Gk,
-        onChanged: hk,
-        onClose: ck
-      } = kk;
-      const xk = "" === Gk,
-        [Hk, Jk] = (0, Qk.useState)(null),
-        [dk, Zk] = (0, Qk.useState)(Gk),
-        [jk, nk] = (0, Qk.useState)(!1),
-        [ek, Xk] = (0, Qk.useState)(!1),
-        [gk, lk] = (0, Qk.useState)(null),
-        [pk, qk] = (0, Qk.useState)(!1),
-        [Ck, Rk] = (0, Qk.useState)(""),
-        Pk = (0, Qk.useRef)(null),
-        Lk = (0, Qk.useRef)(!1),
-        ik = (0, Qk.useRef)(!0);
-      (0, Qk.useEffect)((() => (ik.current = !0, Zm({
+        initialPath: yF,
+        onChanged: VF,
+        onClose: UF
+      } = FF;
+      const ZF = "" === yF,
+        [pF, uF] = (0, EF.useState)(null),
+        [HF, NF] = (0, EF.useState)(yF),
+        [rF, CF] = (0, EF.useState)(!1),
+        [JF, GF] = (0, EF.useState)(!1),
+        [bF, vF] = (0, EF.useState)(null),
+        [QF, MF] = (0, EF.useState)(!1),
+        [wF, aF] = (0, EF.useState)(""),
+        RF = (0, EF.useRef)(null),
+        qF = (0, EF.useRef)(!1),
+        gF = (0, EF.useRef)(!0);
+      (0, EF.useEffect)((() => (gF.current = !0, HL({
         action: "state"
-      }).then((kk => {
-        ik.current && Jk(kk)
-      })).catch((kk => {
-        console.error("Could not load schematic assets", kk), ik.current && Rk("Could not load schematics. Reopen this panel to retry.")
+      }).then((FF => {
+        gF.current && uF(FF)
+      })).catch((FF => {
+        console.error("Could not load schematic assets", FF), gF.current && aF("Could not load schematics. Reopen this panel to retry.")
       })), () => {
-        ik.current = !1
+        gF.current = !1
       })), []);
-      const Ik = null === Hk || void 0 === Hk ? void 0 : Hk.assets[Gk],
-        Tk = Object.keys(null !== (mk = null === Hk || void 0 === Hk ? void 0 : Hk.assets) && void 0 !== mk ? mk : {}).length,
-        vk = dk.trim(),
-        Sk = vk ? (0, tk.e)(vk) ? null !== Hk && void 0 !== Hk && Hk.assets[vk] && (xk || vk !== Gk) ? "A schematic already uses that path." : "" : "Use a relative path ending in .bloxdschem." : "",
-        uk = !!vk && !Sk && (xk ? Tk < tk.h : vk !== Gk),
-        Dk = pk || !Hk;
-      async function ak(kk) {
-        if (!Lk.current && ik.current) {
-          Lk.current = !0, qk(!0), Rk("");
+      const fF = null === pF || void 0 === pF ? void 0 : pF.assets[yF],
+        tF = Object.keys(null !== (LF = null === pF || void 0 === pF ? void 0 : pF.assets) && void 0 !== LF ? LF : {}).length,
+        XF = HF.trim(),
+        kF = XF ? (0, zF.b)(XF) ? null !== pF && void 0 !== pF && pF.assets[XF] && (ZF || XF !== yF) ? "A schematic already uses that path." : "" : "Use a relative path ending in .bloxdschem." : "",
+        PF = !!XF && !kF && (ZF ? tF < zF.f : XF !== yF),
+        nF = QF || !pF;
+      async function IF(FF) {
+        if (!qF.current && gF.current) {
+          qF.current = !0, MF(!0), aF("");
           try {
-            const mk = await Zm({
-              ...kk,
-              expectedRevision: Hk.revision
+            const LF = await HL({
+              ...FF,
+              expectedRevision: pF.revision
             });
-            hk(mk), ik.current && ck()
-          } catch (Gk) {
-            var mk;
-            if (console.error("Schematic asset operation failed", Gk), ik.current) Rk(Gk instanceof jm.b ? null !== (mk = Gk.errorMessageForUser) && void 0 !== mk ? mk : Gk.message : String(Gk));
+            VF(LF), gF.current && UF()
+          } catch (yF) {
+            var LF;
+            if (console.error("Schematic asset operation failed", yF), gF.current) aF(yF instanceof NL.d ? null !== (LF = yF.errorMessageForUser) && void 0 !== LF ? LF : yF.message : String(yF));
             try {
-              const kk = await Zm({
+              const FF = await HL({
                 action: "state"
               });
-              hk(kk), ik.current && Jk(kk)
-            } catch (Qk) {
-              console.error("Could not refresh schematic assets", Qk)
+              VF(FF), gF.current && uF(FF)
+            } catch (EF) {
+              console.error("Could not refresh schematic assets", EF)
             }
           } finally {
-            Lk.current = !1, ik.current && qk(!1)
+            qF.current = !1, gF.current && MF(!1)
           }
         }
       }
-      return (0, Ek.jsxs)("div", {
+      return (0, WF.jsxs)("div", {
         className: "WorldCodeSchematicPanel InputGenericPopup PromptGenericPopup FileTreePathPopup",
-        children: [(0, Ek.jsx)(mm.d, {
-          children: xk ? "New schematic" : jk ? "Rename schematic" : "Schematic"
-        }), Ck && (0, Ek.jsx)("div", {
+        children: [(0, WF.jsx)(FL.e, {
+          children: ZF ? "New schematic" : rF ? "Rename schematic" : "Schematic"
+        }), wF && (0, WF.jsx)("div", {
           className: "InputGenericPopupError SmallTextLight",
           role: "alert",
-          children: Ck
-        }), !Hk && !Ck && (0, Ek.jsx)("div", {
+          children: wF
+        }), !pF && !wF && (0, WF.jsx)("div", {
           className: "SmallTextLight",
           children: "Loading schematic\u2026"
-        }), (0, Ek.jsxs)("fieldset", {
-          disabled: Dk,
-          children: [xk || jk ? (0, Ek.jsxs)("label", {
+        }), (0, WF.jsxs)("fieldset", {
+          disabled: nF,
+          children: [ZF || rF ? (0, WF.jsxs)("label", {
             className: "SchematicField",
-            children: [(0, Ek.jsx)("span", {
+            children: [(0, WF.jsx)("span", {
               className: "SmallTextBold",
               children: "Project path"
-            }), (0, Ek.jsx)("div", {
+            }), (0, WF.jsx)("div", {
               className: "InputGenericPopupInputRow",
-              children: (0, Ek.jsx)(Mm.d, {
+              children: (0, WF.jsx)(rL.e, {
                 className: "InputGenericPopupInput",
-                defaultValue: Gk,
+                defaultValue: yF,
                 placeholderText: "maps/arena.bloxdschem",
                 maxLength: 64,
-                onValueChange: Zk
-              }, jk ? "rename" : "create")
+                onValueChange: NF
+              }, rF ? "rename" : "create")
             })]
-          }) : (0, Ek.jsx)("div", {
+          }) : (0, WF.jsx)("div", {
             className: "SchematicPath SmallTextBold",
-            children: Gk
-          }), (xk || jk) && Sk && (0, Ek.jsx)("div", {
+            children: yF
+          }), (ZF || rF) && kF && (0, WF.jsx)("div", {
             className: "InputGenericPopupError SmallTextLight",
             role: "alert",
-            children: Sk
-          }), xk ? (0, Ek.jsxs)(Ek.Fragment, {
-            children: [Tk >= tk.h && (0, Ek.jsxs)("div", {
+            children: kF
+          }), ZF ? (0, WF.jsxs)(WF.Fragment, {
+            children: [tF >= zF.f && (0, WF.jsxs)("div", {
               className: "SmallTextLight",
-              children: ["Delete a schematic before adding another (", tk.h, " maximum)."]
-            }), ek ? (0, Ek.jsxs)(Ek.Fragment, {
-              children: [(0, Ek.jsx)("div", {
+              children: ["Delete a schematic before adding another (", zF.f, " maximum)."]
+            }), JF ? (0, WF.jsxs)(WF.Fragment, {
+              children: [(0, WF.jsx)("div", {
                 className: "SmallTextBold",
                 children: "Choose from profile"
-              }), (0, Ek.jsx)("div", {
+              }), (0, WF.jsx)("div", {
                 className: "SchematicProfilePicker",
-                "aria-disabled": Dk || !uk,
-                children: (0, Ek.jsx)(nm.c, {
-                  loading: null === gk,
-                  schematics: null !== gk && void 0 !== gk ? gk : [],
+                "aria-disabled": nF || !PF,
+                children: (0, WF.jsx)(AL.d, {
+                  loading: null === bF,
+                  schematics: null !== bF && void 0 !== bF ? bF : [],
                   disableAutoExport: !0,
-                  onSchematicPicked: kk => {
-                    !Dk && uk && ak({
+                  onSchematicPicked: FF => {
+                    !nF && PF && IF({
                       action: "profile",
-                      path: vk,
-                      schematicId: kk.schematicId
+                      path: XF,
+                      schematicId: FF.schematicId
                     })
                   }
                 })
-              }), (0, Ek.jsx)("div", {
+              }), (0, WF.jsx)("div", {
                 className: "InputGenericPopupButtons",
-                children: (0, Ek.jsx)(Uk.d, {
+                children: (0, WF.jsx)(eF.d, {
                   className: "InputGenericPopupButton",
-                  disabled: Dk,
+                  disabled: nF,
                   onClick: () => {
-                    Xk(!1)
+                    GF(!1)
                   },
                   children: "Back"
                 })
               })]
-            }) : (0, Ek.jsxs)("div", {
+            }) : (0, WF.jsxs)("div", {
               className: "InputGenericPopupButtons",
-              children: [(0, Ek.jsx)(Uk.d, {
+              children: [(0, WF.jsx)(eF.d, {
                 className: "InputGenericPopupButton",
-                disabled: Dk || !uk,
+                disabled: nF || !PF,
                 onClick: () => {
-                  (0, Xm.f)(Pk.current)
+                  (0, JL.h)(RF.current)
                 },
                 children: "Upload Schematic"
-              }), (0, Ek.jsx)(Uk.d, {
+              }), (0, WF.jsx)(eF.d, {
                 className: "InputGenericPopupButton",
-                disabled: Dk || !uk,
+                disabled: nF || !PF,
                 onClick: () => {
                   !async function() {
-                    if (Xk(!0), Rk(""), !gk) try {
-                      const kk = await (0, Mk.postJsonWithMetricsCookiesAndJsonResponse)(`${Jm.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
+                    if (GF(!0), aF(""), !bF) try {
+                      const FF = await (0, AF.postJsonWithMetricsCookiesAndJsonResponse)(`${pL.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
                         retries: 0,
                         minTimeout: 3e3
                       });
-                      ik.current && lk(kk)
-                    } catch (kk) {
-                      console.error("Could not load profile schematics", kk), ik.current && (Xk(!1), Rk("Could not load your schematics. Try again."))
+                      gF.current && vF(FF)
+                    } catch (FF) {
+                      console.error("Could not load profile schematics", FF), gF.current && (GF(!1), aF("Could not load your schematics. Try again."))
                     }
                   }()
                 },
                 children: "Choose from profile"
               })]
-            }), (0, Ek.jsx)("input", {
-              ref: Pk,
+            }), (0, WF.jsx)("input", {
+              ref: RF,
               type: "file",
               accept: ".bloxdschem",
               hidden: !0,
-              onChange: kk => {
-                var mk;
-                const Gk = null === (mk = kk.target.files) || void 0 === mk ? void 0 : mk[0];
-                if (kk.target.value = "", !Gk) return;
-                if (Gk.size > tk.k) return void Rk("The schematic file is too large.");
-                const Qk = vk;
-                qk(!0);
-                const hk = new FileReader;
-                hk.onload = () => {
-                  ak({
+              onChange: FF => {
+                var LF;
+                const yF = null === (LF = FF.target.files) || void 0 === LF ? void 0 : LF[0];
+                if (FF.target.value = "", !yF) return;
+                if (yF.size > zF.i) return void aF("The schematic file is too large.");
+                const EF = XF;
+                MF(!0);
+                const VF = new FileReader;
+                VF.onload = () => {
+                  IF({
                     action: "upload",
-                    path: Qk,
-                    base64: String(hk.result).split(",")[1]
+                    path: EF,
+                    base64: String(VF.result).split(",")[1]
                   })
-                }, hk.onerror = () => {
-                  console.error("Could not read schematic file", hk.error), ik.current && (qk(!1), Rk("Could not read the selected file."))
-                }, hk.readAsDataURL(Gk)
+                }, VF.onerror = () => {
+                  console.error("Could not read schematic file", VF.error), gF.current && (MF(!1), aF("Could not read the selected file."))
+                }, VF.readAsDataURL(yF)
               }
             })]
-          }) : Ik ? (0, Ek.jsxs)(Ek.Fragment, {
-            children: [!jk && (0, Ek.jsx)(em, {
-              path: Gk,
-              revision: Hk.revision
-            }), !jk && (0, Ek.jsxs)("p", {
+          }) : fF ? (0, WF.jsxs)(WF.Fragment, {
+            children: [!rF && (0, WF.jsx)(CL, {
+              path: yF,
+              revision: pF.revision
+            }), !rF && (0, WF.jsxs)("p", {
               className: "SchematicDetails SmallTextLight",
-              children: [Math.ceil(Ik.byteSize / 1024), " KB \xb7 ", Ik.dimensions.join(" \xd7 "), " blocks"]
-            }), (0, Ek.jsx)("div", {
+              children: [Math.ceil(fF.byteSize / 1024), " KB \xb7 ", fF.dimensions.join(" \xd7 "), " blocks"]
+            }), (0, WF.jsx)("div", {
               className: "InputGenericPopupButtons",
-              children: jk ? (0, Ek.jsxs)(Ek.Fragment, {
-                children: [(0, Ek.jsx)(Uk.d, {
+              children: rF ? (0, WF.jsxs)(WF.Fragment, {
+                children: [(0, WF.jsx)(eF.d, {
                   className: "InputGenericPopupButton",
-                  disabled: Dk || !uk,
+                  disabled: nF || !PF,
                   onClick: () => {
-                    ak({
+                    IF({
                       action: "rename",
-                      path: Gk,
-                      newPath: vk
+                      path: yF,
+                      newPath: XF
                     })
                   },
                   children: "Rename"
-                }), (0, Ek.jsx)(Uk.d, {
+                }), (0, WF.jsx)(eF.d, {
                   className: "InputGenericPopupButton",
-                  disabled: Dk,
+                  disabled: nF,
                   onClick: () => {
-                    nk(!1), Zk(Gk)
+                    CF(!1), NF(yF)
                   },
                   children: "Cancel"
                 })]
-              }) : (0, Ek.jsxs)(Ek.Fragment, {
-                children: [(0, Ek.jsx)(Uk.d, {
+              }) : (0, WF.jsxs)(WF.Fragment, {
+                children: [(0, WF.jsx)(eF.d, {
                   className: "InputGenericPopupButton",
-                  disabled: Dk,
+                  disabled: nF,
                   onClick: () => {
-                    nk(!0)
+                    CF(!0)
                   },
                   children: "Rename"
-                }), (0, Ek.jsx)(Uk.S, {
+                }), (0, WF.jsx)(eF.I, {
                   className: "InputGenericPopupButton",
-                  disabled: Dk,
+                  disabled: nF,
                   onClick: () => {
-                    ak({
+                    IF({
                       action: "remove",
-                      path: Gk
+                      path: yF
                     })
                   },
                   children: "Delete"
                 })]
               })
             })]
-          }) : Hk && (0, Ek.jsx)("div", {
+          }) : pF && (0, WF.jsx)("div", {
             className: "SmallTextLight",
             children: "This schematic is no longer in the project."
           })]
@@ -1488,567 +1488,567 @@ export const modules = {
       })
     }
 
-    function gm(kk) {
-      if ("string" !== typeof kk) return null;
+    function eL(FF) {
+      if ("string" !== typeof FF) return null;
       try {
-        const mk = JSON.parse(kk);
-        return (0, Ik.i)(null === mk || void 0 === mk ? void 0 : mk.worldCodeEngine) && "boolean" === typeof mk.engineLocked && function(kk) {
-          if (null === kk) return !0;
-          const mk = null === kk || void 0 === kk ? void 0 : kk.location;
-          return "string" === typeof(null === kk || void 0 === kk ? void 0 : kk.reason) && (null === mk || "string" === typeof(null === mk || void 0 === mk ? void 0 : mk.path) && Number.isInteger(mk.line))
-        }(mk.fallback) ? mk : (console.error("[CodeCollab] Malformed engine settings", kk), null)
-      } catch (mk) {
-        return console.error("[CodeCollab] Failed to parse engine settings", mk), null
+        const LF = JSON.parse(FF);
+        return (0, fF.k)(null === LF || void 0 === LF ? void 0 : LF.worldCodeEngine) && "boolean" === typeof LF.engineLocked && function(FF) {
+          if (null === FF) return !0;
+          const LF = null === FF || void 0 === FF ? void 0 : FF.location;
+          return "string" === typeof(null === FF || void 0 === FF ? void 0 : FF.reason) && (null === LF || "string" === typeof(null === LF || void 0 === LF ? void 0 : LF.path) && Number.isInteger(LF.line))
+        }(LF.fallback) ? LF : (console.error("[CodeCollab] Malformed engine settings", FF), null)
+      } catch (LF) {
+        return console.error("[CodeCollab] Failed to parse engine settings", LF), null
       }
     }
 
-    function lm(kk) {
+    function bL(FF) {
       let {
-        length: mk,
-        worldCodeOtherFilesLength: Gk
-      } = kk;
+        length: LF,
+        worldCodeOtherFilesLength: yF
+      } = FF;
       const {
-        t: Qk,
-        selectedLanguage: hk
-      } = (0, Rk.F)(), ck = void 0 !== Gk, xk = ck ? (Jk = Gk, (Hk = mk) >= (0, vk.D)(Jk) ? "full" : Hk + Jk >= 48e4 ? "counter" : "none") : function(kk) {
-        return kk >= vk.g ? "full" : kk >= 3e4 ? "counter" : "none"
-      }(mk);
-      var Hk, Jk;
-      const dk = "full" === xk ? ck ? "codeEditor:worldCodeFull" : "codeEditor:codeBlockFull" : "codeEditor:codeBlockLength",
-        Zk = (0, Rk.o)(hk.code, dk),
-        jk = (ck ? vk.L : vk.g).toLocaleString(Zk),
-        Mk = ck ? mk + Gk : mk;
-      return (0, Ek.jsxs)(Ek.Fragment, {
-        children: ["counter" === xk && (0, Ek.jsx)("div", {
+        t: EF,
+        selectedLanguage: VF
+      } = (0, aF.H)(), UF = void 0 !== yF, ZF = UF ? (uF = yF, (pF = LF) >= (0, XF.C)(uF) ? "full" : pF + uF >= 48e4 ? "counter" : "none") : function(FF) {
+        return FF >= XF.e ? "full" : FF >= 3e4 ? "counter" : "none"
+      }(LF);
+      var pF, uF;
+      const HF = "full" === ZF ? UF ? "codeEditor:worldCodeFull" : "codeEditor:codeBlockFull" : "codeEditor:codeBlockLength",
+        NF = (0, aF.q)(VF.code, HF),
+        rF = (UF ? XF.H : XF.e).toLocaleString(NF),
+        AF = UF ? LF + yF : LF;
+      return (0, WF.jsxs)(WF.Fragment, {
+        children: ["counter" === ZF && (0, WF.jsx)("div", {
           className: "CodeEditorLengthNotice CodeEditorLengthCounter",
-          children: Qk(dk, {
-            length: Mk.toLocaleString(Zk),
-            max: jk
+          children: EF(HF, {
+            length: AF.toLocaleString(NF),
+            max: rF
           })
-        }), (0, Ek.jsx)("div", {
-          className: "full" === xk ? "CodeEditorLengthNotice" : void 0,
+        }), (0, WF.jsx)("div", {
+          className: "full" === ZF ? "CodeEditorLengthNotice" : void 0,
           role: "status",
-          children: "full" === xk && Qk(dk, {
-            max: jk
+          children: "full" === ZF && EF(HF, {
+            max: rF
           })
         })]
       })
     }
 
-    function pm(kk) {
+    function vL(FF) {
       let {
-        fallback: mk,
-        onGoToLine: Gk
-      } = kk;
+        fallback: LF,
+        onGoToLine: yF
+      } = FF;
       const {
-        t: Qk
-      } = (0, Rk.F)(), {
-        location: hk
-      } = mk;
-      return (0, Ek.jsxs)("div", {
+        t: EF
+      } = (0, aF.H)(), {
+        location: VF
+      } = LF;
+      return (0, WF.jsxs)("div", {
         className: "CodeEditorEngineNotice",
-        children: [Qk("codeEditorEngine:notice", {
-          reason: mk.reason
-        }), hk && (0, Ek.jsxs)(Ek.Fragment, {
-          children: [" ", (0, Ek.jsx)("button", {
+        children: [EF("codeEditorEngine:notice", {
+          reason: LF.reason
+        }), VF && (0, WF.jsxs)(WF.Fragment, {
+          children: [" ", (0, WF.jsx)("button", {
             type: "button",
             className: "CodeEditorEngineNoticeLink",
             onClick: () => {
-              Gk(hk.path, hk.line)
+              yF(VF.path, VF.line)
             },
-            children: Qk("codeEditorEngine:goToLine", {
-              line: String(hk.line)
+            children: EF("codeEditorEngine:goToLine", {
+              line: String(VF.line)
             })
           })]
         })]
       })
     }
-    var qm = Gk(42496),
-      Cm = Gk(7941),
-      om = Gk(42559),
-      Rm = Gk(6769),
-      Pm = Gk(42568),
-      Lm = Gk(42570),
-      im = Gk(42581),
-      Im = Gk(42590),
-      Tm = Gk(87),
-      Sm = Gk(1111),
-      um = Gk(42596);
-    const Dm = ["chat", "console", "worldView", "docs", "ai"],
-      am = {
+    var QL = yF(42588),
+      ML = yF(7924),
+      wL = yF(42638),
+      aL = yF(6751),
+      RL = yF(42645),
+      qL = yF(42653),
+      gL = yF(42671),
+      fL = yF(42676),
+      tL = yF(87),
+      XL = yF(1078),
+      kL = yF(42683);
+    const PL = ["chat", "console", "worldView", "docs", "ai"],
+      nL = {
         chat: "codeEditorChat:title",
         console: "codeEditorConsole:title",
         worldView: "codeEditorWorld:title",
         docs: "general:docs",
         ai: "codeEditorWorld:aiPane"
       },
-      wm = {
+      IL = {
         chat: "comment-dots",
         console: "terminal",
         worldView: "globe",
         docs: "file-lines",
         ai: "sparkle"
       },
-      Em = ["left", "right", "top", "bottom"];
+      DL = ["left", "right", "top", "bottom"];
 
-    function Ym(kk) {
+    function WL(FF) {
       return {
-        ids: [kk],
-        active: kk
+        ids: [FF],
+        active: FF
       }
     }
-    const Om = {
-      left: [Ym("chat")],
-      right: [Ym("worldView"), Ym("docs"), Ym("ai")],
+    const KL = {
+      left: [WL("chat")],
+      right: [WL("worldView"), WL("docs"), WL("ai")],
       top: [],
-      bottom: [Ym("console")]
+      bottom: [WL("console")]
     };
 
-    function Km(kk) {
-      return "left" === kk || "right" === kk
+    function cL(FF) {
+      return "left" === FF || "right" === FF
     }
 
-    function bm(kk, mk) {
-      return Em.find((Gk => kk[Gk].some((kk => kk.ids.includes(mk)))))
+    function mL(FF, LF) {
+      return DL.find((yF => FF[yF].some((FF => FF.ids.includes(LF)))))
     }
 
-    function tm(kk, mk) {
-      return kk[bm(kk, mk)].find((kk => kk.ids.includes(mk)))
+    function hL(FF, LF) {
+      return FF[mL(FF, LF)].find((FF => FF.ids.includes(LF)))
     }
 
-    function Bm(kk, mk) {
-      return Object.fromEntries(Em.map((Gk => [Gk, kk[Gk].map(mk).filter((kk => kk.ids.length > 0))])))
+    function zL(FF, LF) {
+      return Object.fromEntries(DL.map((yF => [yF, FF[yF].map(LF).filter((FF => FF.ids.length > 0))])))
     }
 
-    function Nm(kk, mk) {
-      const Gk = kk.ids.indexOf(mk);
-      if (-1 === Gk) return kk;
-      const Qk = kk.ids.filter((kk => kk !== mk));
+    function BL(FF, LF) {
+      const yF = FF.ids.indexOf(LF);
+      if (-1 === yF) return FF;
+      const EF = FF.ids.filter((FF => FF !== LF));
       return {
-        ids: Qk,
-        active: kk.active === mk ? Qk[Math.min(Gk, Qk.length - 1)] : kk.active
+        ids: EF,
+        active: FF.active === LF ? EF[Math.min(yF, EF.length - 1)] : FF.active
       }
     }
 
-    function Wm(kk, mk, Gk) {
-      if ("join" in Gk) return Gk.join === mk ? kk : Bm(kk, (kk => {
-        const Qk = Nm(kk, mk);
-        return Qk.ids.includes(Gk.join) ? {
-          ids: [...Qk.ids, mk],
-          active: mk
-        } : Qk
+    function oL(FF, LF, yF) {
+      if ("join" in yF) return yF.join === LF ? FF : zL(FF, (FF => {
+        const EF = BL(FF, LF);
+        return EF.ids.includes(yF.join) ? {
+          ids: [...EF.ids, LF],
+          active: LF
+        } : EF
       }));
-      const Qk = Bm(kk, (kk => Nm(kk, mk)));
-      return Qk[Gk.dock].push(Ym(mk)), Qk
+      const EF = zL(FF, (FF => BL(FF, LF)));
+      return EF[yF.dock].push(WL(LF)), EF
     }
 
-    function Vm(kk, mk) {
-      return tm(kk, mk).active === mk ? kk : Bm(kk, (kk => kk.ids.includes(mk) ? {
-        ...kk,
-        active: mk
-      } : kk))
+    function sL(FF, LF) {
+      return hL(FF, LF).active === LF ? FF : zL(FF, (FF => FF.ids.includes(LF) ? {
+        ...FF,
+        active: LF
+      } : FF))
     }
 
-    function zm(kk, mk) {
-      return Bm(kk, (kk => {
-        const Gk = kk.ids.filter((kk => mk.includes(kk)));
+    function SL(FF, LF) {
+      return zL(FF, (FF => {
+        const yF = FF.ids.filter((FF => LF.includes(FF)));
         return {
-          ids: Gk,
-          active: Gk.includes(kk.active) ? kk.active : Gk[0]
+          ids: yF,
+          active: yF.includes(FF.active) ? FF.active : yF[0]
         }
       }))
     }
 
-    function Am(kk, mk) {
-      return Em.every((Gk => kk[Gk].length === mk[Gk].length && kk[Gk].every(((kk, Qk) => {
-        const hk = mk[Gk][Qk];
-        return kk.active === hk.active && kk.ids.length === hk.ids.length && kk.ids.every(((kk, mk) => hk.ids[mk] === kk))
+    function lL(FF, LF) {
+      return DL.every((yF => FF[yF].length === LF[yF].length && FF[yF].every(((FF, EF) => {
+        const VF = LF[yF][EF];
+        return FF.active === VF.active && FF.ids.length === VF.ids.length && FF.ids.every(((FF, LF) => VF.ids[LF] === FF))
       }))))
     }
-    const ym = new im.e("codeEditorPanelDocks", Om, (function(kk) {
-      if ("object" !== typeof kk || null === kk) return null;
-      const mk = new Set,
-        Gk = Object.fromEntries(Em.map((Gk => {
-          const Qk = kk[Gk],
-            hk = (Array.isArray(Qk) ? Qk : []).flatMap((kk => {
-              if ("object" !== typeof kk || null === kk) return [];
+    const OL = new gL.c("codeEditorPanelDocks", KL, (function(FF) {
+      if ("object" !== typeof FF || null === FF) return null;
+      const LF = new Set,
+        yF = Object.fromEntries(DL.map((yF => {
+          const EF = FF[yF],
+            VF = (Array.isArray(EF) ? EF : []).flatMap((FF => {
+              if ("object" !== typeof FF || null === FF) return [];
               const {
-                ids: Gk,
-                active: Qk
-              } = kk, hk = (Array.isArray(Gk) ? Gk : []).filter((kk => !(!Dm.includes(kk) || mk.has(kk)) && (mk.add(kk), !0)));
-              return 0 === hk.length ? [] : [{
-                ids: hk,
-                active: hk.includes(Qk) ? Qk : hk[0]
+                ids: yF,
+                active: EF
+              } = FF, VF = (Array.isArray(yF) ? yF : []).filter((FF => !(!PL.includes(FF) || LF.has(FF)) && (LF.add(FF), !0)));
+              return 0 === VF.length ? [] : [{
+                ids: VF,
+                active: VF.includes(EF) ? EF : VF[0]
               }]
             }));
-          return [Gk, hk]
+          return [yF, VF]
         })));
-      for (const Qk of Dm) mk.has(Qk) || Gk[bm(Om, Qk)].push(Ym(Qk));
-      return Gk
+      for (const EF of PL) LF.has(EF) || yF[mL(KL, EF)].push(WL(EF));
+      return yF
     }));
 
-    function Fm(kk) {
-      ym.set(Vm(ym.get(), kk))
+    function jL(FF) {
+      OL.set(sL(OL.get(), FF))
     }
 
-    function fm(kk) {
+    function YL(FF) {
       let {
-        ids: mk,
-        front: Gk,
-        closers: Qk,
-        activate: hk,
-        onPress: ck,
-        consumeClick: xk
-      } = kk;
+        ids: LF,
+        front: yF,
+        closers: EF,
+        activate: VF,
+        onPress: UF,
+        consumeClick: ZF
+      } = FF;
       const {
-        t: Hk
-      } = (0, Rk.F)();
-      return (0, Ek.jsx)("div", {
+        t: pF
+      } = (0, aF.H)();
+      return (0, WF.jsx)("div", {
         className: "PanelTabStrip",
         role: "tablist",
         "data-pad-tabs": "2",
-        children: mk.map((kk => {
-          const mk = Hk(am[kk]),
-            Jk = Qk[kk],
-            dk = "worldView" === kk && kk !== Gk;
-          return (0, Ek.jsxs)("div", {
-            className: Ck()("PanelTab", {
-              Front: kk === Gk,
-              Closable: !!Jk,
-              Paused: dk
+        children: LF.map((FF => {
+          const LF = pF(nL[FF]),
+            uF = EF[FF],
+            HF = "worldView" === FF && FF !== yF;
+          return (0, WF.jsxs)("div", {
+            className: wF()("PanelTab", {
+              Front: FF === yF,
+              Closable: !!uF,
+              Paused: HF
             }),
-            children: [(0, Ek.jsxs)("button", {
+            children: [(0, WF.jsxs)("button", {
               type: "button",
               className: "PanelTabButton",
               role: "tab",
-              "aria-selected": kk === Gk,
+              "aria-selected": FF === yF,
               "data-pad-tab": !0,
-              "data-pad-selected": kk === Gk ? "true" : "false",
-              "data-pad-key": `panelTab-${kk}`,
-              onPointerDown: ck && (mk => {
-                ck(kk, mk)
+              "data-pad-selected": FF === yF ? "true" : "false",
+              "data-pad-key": `panelTab-${FF}`,
+              onPointerDown: UF && (LF => {
+                UF(FF, LF)
               }),
               onClick: () => {
-                xk() || hk(kk)
+                ZF() || VF(FF)
               },
-              children: [ck && (0, Ek.jsx)(uk.c, {
+              children: [UF && (0, WF.jsx)(PF.b, {
                 name: "grip-dots-vertical",
                 className: "PanelTabGrip"
-              }), (0, Ek.jsx)(uk.c, {
-                name: dk ? "pause" : wm[kk]
-              }), (0, Ek.jsx)("span", {
+              }), (0, WF.jsx)(PF.b, {
+                name: HF ? "pause" : IL[FF]
+              }), (0, WF.jsx)("span", {
                 className: "PanelTabTitle",
-                children: dk ? Hk("codeEditorPanels:worldPaused") : mk
+                children: HF ? pF("codeEditorPanels:worldPaused") : LF
               })]
-            }), Jk && (0, Ek.jsx)("button", {
+            }), uF && (0, WF.jsx)("button", {
               type: "button",
               className: "PanelTabClose",
-              "aria-label": Hk("codeEditorPanels:closeTab", {
-                panel: mk
+              "aria-label": pF("codeEditorPanels:closeTab", {
+                panel: LF
               }),
-              onClick: Jk,
-              children: (0, Ek.jsx)(uk.c, {
+              onClick: uF,
+              children: (0, WF.jsx)(PF.b, {
                 name: "xmark"
               })
             })]
-          }, kk)
+          }, FF)
         }))
       })
     }
-    const rm = [
+    const xL = [
         ["worldView", "max(18rem, 40%)"],
         ["docs", "40%"],
         ["ai", "max(18rem, 36%)"],
         ["console", "max(18rem, 28%)"],
         ["chat", "max(16rem, 24%)"]
       ],
-      sm = ["ai", "docs"];
+      TL = ["ai", "docs"];
 
-    function kG(kk) {
-      return kk.includes("console") ? "max(10rem, 45%)" : kk.some((kk => sm.includes(kk))) ? "max(18rem, 38%)" : "max(12rem, 30%)"
+    function iL(FF) {
+      return FF.includes("console") ? "max(10rem, 45%)" : FF.some((FF => TL.includes(FF))) ? "max(18rem, 38%)" : "max(12rem, 30%)"
     }
 
-    function mG(kk) {
+    function dL(FF) {
       let {
-        id: mk,
-        host: Gk,
-        front: hk
-      } = kk;
-      const ck = (0, Qk.useRef)(null);
-      return (0, Qk.useLayoutEffect)((() => {
-        const kk = ck.current;
-        return kk.appendChild(Gk), () => {
-          kk.removeChild(Gk)
+        id: LF,
+        host: yF,
+        front: VF
+      } = FF;
+      const UF = (0, EF.useRef)(null);
+      return (0, EF.useLayoutEffect)((() => {
+        const FF = UF.current;
+        return FF.appendChild(yF), () => {
+          FF.removeChild(yF)
         }
-      }), [Gk]), (0, Ek.jsx)("div", {
-        ref: ck,
-        className: Ck()("CodeEditorPanelSlot", {
-          Behind: !hk
+      }), [yF]), (0, WF.jsx)("div", {
+        ref: UF,
+        className: wF()("CodeEditorPanelSlot", {
+          Behind: !VF
         }),
-        "data-panel-id": mk
+        "data-panel-id": LF
       })
     }
 
-    function GG(kk) {
+    function Fy(FF) {
       let {
-        dock: mk,
-        groups: Gk,
-        groupKey: Qk,
-        size: hk,
-        hostFor: ck,
-        closers: xk,
-        worldExpanded: Hk,
-        movable: Jk,
-        onPress: dk,
-        consumeClick: Zk,
-        activate: jk,
-        hint: Mk
-      } = kk;
-      const ek = Km(mk),
-        Xk = Gk.some((kk => "worldView" === kk.active)),
-        Uk = Xk && Hk,
-        gk = kk => Gk.some((mk => mk.ids.includes(kk)));
-      return (0, Ek.jsx)(um.b, {
-        side: mk,
-        defaultSize: hk,
-        covers: Uk ? "always" : gk("worldView") || gk("ai") ? "narrow" : void 0,
-        className: Ck()({
-          HoldsWorld: gk("worldView")
+        dock: LF,
+        groups: yF,
+        groupKey: EF,
+        size: VF,
+        hostFor: UF,
+        closers: ZF,
+        worldExpanded: pF,
+        movable: uF,
+        onPress: HF,
+        consumeClick: NF,
+        activate: rF,
+        hint: AF
+      } = FF;
+      const JF = cL(LF),
+        GF = yF.some((FF => "worldView" === FF.active)),
+        eF = GF && pF,
+        bF = FF => yF.some((LF => LF.ids.includes(FF)));
+      return (0, WF.jsx)(kL.b, {
+        side: LF,
+        defaultSize: VF,
+        covers: eF ? "always" : bF("worldView") || bF("ai") ? "narrow" : void 0,
+        className: wF()({
+          HoldsWorld: bF("worldView")
         }),
-        children: (0, Ek.jsx)("div", {
-          className: Ck()("CodeEditorDock", ek ? "Vertical" : "Horizontal", {
-            WorldInFront: Xk,
-            WorldExpanded: Uk,
-            Movable: Jk
+        children: (0, WF.jsx)("div", {
+          className: wF()("CodeEditorDock", JF ? "Vertical" : "Horizontal", {
+            WorldInFront: GF,
+            WorldExpanded: eF,
+            Movable: uF
           }),
-          "data-dock": mk,
-          children: Gk.map(((kk, mk) => {
-            const hk = mk === Gk.length - 1,
-              Hk = kk.active,
-              Xk = kk.ids.length > 1,
-              Uk = "worldView" === Hk && !Xk && ek ? void 0 : 100 / Gk.length + "%";
-            return (0, Ek.jsx)(um.b, {
-              side: hk ? void 0 : ek ? "top" : "left",
-              defaultSize: hk ? void 0 : Uk,
-              onClose: Xk ? void 0 : xk[Hk],
-              className: Ck()("CodeEditorDockedPanel", {
-                DockedWorld: "worldView" === Hk,
-                Tabbed: Xk
+          "data-dock": LF,
+          children: yF.map(((FF, LF) => {
+            const VF = LF === yF.length - 1,
+              pF = FF.active,
+              GF = FF.ids.length > 1,
+              eF = "worldView" === pF && !GF && JF ? void 0 : 100 / yF.length + "%";
+            return (0, WF.jsx)(kL.b, {
+              side: VF ? void 0 : JF ? "top" : "left",
+              defaultSize: VF ? void 0 : eF,
+              onClose: GF ? void 0 : ZF[pF],
+              className: wF()("CodeEditorDockedPanel", {
+                DockedWorld: "worldView" === pF,
+                Tabbed: GF
               }),
-              children: (0, Ek.jsxs)("div", {
+              children: (0, WF.jsxs)("div", {
                 className: "CodeEditorPanelGroup",
-                "data-group-front": Hk,
-                children: [Xk && (0, Ek.jsx)(fm, {
-                  ids: kk.ids,
-                  front: Hk,
-                  closers: xk,
-                  activate: jk,
-                  onPress: Jk ? dk : void 0,
-                  consumeClick: Zk
-                }), (0, Ek.jsx)("div", {
+                "data-group-front": pF,
+                children: [GF && (0, WF.jsx)(YL, {
+                  ids: FF.ids,
+                  front: pF,
+                  closers: ZF,
+                  activate: rF,
+                  onPress: uF ? HF : void 0,
+                  consumeClick: NF
+                }), (0, WF.jsx)("div", {
                   className: "CodeEditorPanelGroupBody",
                   "data-pad-tab-panel": !0,
-                  children: kk.ids.map((kk => (0, Ek.jsx)(mG, {
-                    id: kk,
-                    host: ck(kk),
-                    front: kk === Hk
-                  }, kk)))
-                }), (null === Mk || void 0 === Mk ? void 0 : Mk.front) === Hk && (0, Ek.jsx)(nk.c, {
+                  children: FF.ids.map((FF => (0, WF.jsx)(dL, {
+                    id: FF,
+                    host: UF(FF),
+                    front: FF === pF
+                  }, FF)))
+                }), (null === AF || void 0 === AF ? void 0 : AF.front) === pF && (0, WF.jsx)(CF.d, {
                   level: 2,
                   className: "CodeEditorPanelGroupHint",
-                  children: Mk.content
+                  children: AF.content
                 })]
               })
-            }, Qk(kk))
+            }, EF(FF))
           }))
         })
       })
     }
-    const QG = 40,
-      hG = {
+    const Ly = 40,
+      yy = {
         left: [-1, 0],
         right: [1, 0],
         top: [0, -1],
         bottom: [0, 1]
       };
 
-    function cG(kk) {
-      return [kk.left + kk.width / 2, kk.top + kk.height / 2]
+    function Ey(FF) {
+      return [FF.left + FF.width / 2, FF.top + FF.height / 2]
     }
 
-    function xG(kk) {
-      const [mk, Gk] = cG(kk);
+    function Vy(FF) {
+      const [LF, yF] = Ey(FF);
       return {
-        left: mk - 70,
-        top: Gk - 70,
+        left: LF - 70,
+        top: yF - 70,
         width: 140,
         height: 140
       }
     }
 
-    function HG(kk, mk) {
+    function Uy(FF, LF) {
       const {
-        left: Gk,
-        top: Qk,
-        width: hk,
-        height: ck
-      } = kk;
-      return mk ? {
-        left: Gk,
-        top: Qk + ck / 2,
-        width: hk,
-        height: ck / 2
+        left: yF,
+        top: EF,
+        width: VF,
+        height: UF
+      } = FF;
+      return LF ? {
+        left: yF,
+        top: EF + UF / 2,
+        width: VF,
+        height: UF / 2
       } : {
-        left: Gk + hk / 2,
-        top: Qk,
-        width: hk / 2,
-        height: ck
+        left: yF + VF / 2,
+        top: EF,
+        width: VF / 2,
+        height: UF
       }
     }
 
-    function JG(kk, mk) {
+    function Zy(FF, LF) {
       let {
-        main: Gk,
-        centre: Qk
-      } = mk;
-      if (Km(kk)) {
-        const mk = .3 * Qk.width;
+        main: yF,
+        centre: EF
+      } = LF;
+      if (cL(FF)) {
+        const LF = .3 * EF.width;
         return {
-          left: "left" === kk ? Qk.left : Qk.left + Qk.width - mk,
-          top: Gk.top,
-          width: mk,
-          height: Gk.height
+          left: "left" === FF ? EF.left : EF.left + EF.width - LF,
+          top: yF.top,
+          width: LF,
+          height: yF.height
         }
       }
-      const hk = .3 * Qk.height;
+      const VF = .3 * EF.height;
       return {
-        left: Qk.left,
-        top: "top" === kk ? Qk.top : Qk.top + Qk.height - hk,
-        width: Qk.width,
-        height: hk
+        left: EF.left,
+        top: "top" === FF ? EF.top : EF.top + EF.height - VF,
+        width: EF.width,
+        height: VF
       }
     }
 
-    function dG(kk, mk, Gk, Qk) {
-      return Km(kk) ? Gk.codeWidth + Qk - mk.width < 280 : Gk.code.height + Qk - mk.height < 160
+    function py(FF, LF, yF, EF) {
+      return cL(FF) ? yF.codeWidth + EF - LF.width < 280 : yF.code.height + EF - LF.height < 160
     }
 
-    function ZG(kk, mk, Gk) {
-      const [Qk, hk] = cG(mk), ck = kk.filter((kk => "worldView" !== kk));
-      let xk = null,
-        Hk = 1 / 0;
-      for (const Jk of ck.length > 0 ? ck : kk) {
-        const kk = Gk.groups[Jk];
-        if (kk) {
-          const [mk, Gk] = cG(kk), ck = Math.hypot(mk - Qk, Gk - hk);
-          ck < Hk && (xk = Jk, Hk = ck)
+    function uy(FF, LF, yF) {
+      const [EF, VF] = Ey(LF), UF = FF.filter((FF => "worldView" !== FF));
+      let ZF = null,
+        pF = 1 / 0;
+      for (const uF of UF.length > 0 ? UF : FF) {
+        const FF = yF.groups[uF];
+        if (FF) {
+          const [LF, yF] = Ey(FF), UF = Math.hypot(LF - EF, yF - VF);
+          UF < pF && (ZF = uF, pF = UF)
         }
       }
-      return xk
+      return ZF
     }
 
-    function jG(kk, mk, Gk, Qk) {
-      const hk = zm(kk, mk),
-        ck = Em.flatMap((kk => hk[kk].filter((kk => !kk.ids.includes(Gk))).map((kk => kk.active)))),
-        xk = kk => hk[kk].filter((kk => kk.ids.some((kk => kk !== Gk)))).length + 1,
-        Hk = bm(kk, Gk),
-        Jk = 1 === hk[Hk].length && 1 === hk[Hk][0].ids.length && !!Qk.docks[Hk],
-        dk = kk => Jk && Km(kk) === Km(Hk) ? Km(kk) ? Qk.docks[Hk].width : Qk.docks[Hk].height : 0,
-        Zk = hk[Hk].some((kk => 1 === kk.ids.length && kk.ids[0] === Gk)),
-        jk = kk => {
-          const mk = Qk.docks[kk];
-          if (!mk || kk === Hk && Zk) return !1;
-          const ck = ((kk, mk) => {
-            const ck = hk[kk].findIndex((kk => kk.ids.includes("worldView"))),
-              xk = hk[kk][ck],
-              Hk = null === xk || void 0 === xk ? void 0 : xk.ids.filter((kk => kk !== Gk));
-            return Km(kk) && "worldView" !== Gk && "worldView" === (null === Hk || void 0 === Hk ? void 0 : Hk.join()) ? 1 === xk.ids.length && ck < hk[kk].length - 1 ? Qk.groups.worldView.height : Math.min(9 * mk.width / 16, mk.height / 2) : 0
-          })(kk, mk);
-          return ((Km(kk) ? mk.height : mk.width) - ck) / (xk(kk) - (ck > 0 ? 1 : 0)) < 160
+    function Hy(FF, LF, yF, EF) {
+      const VF = SL(FF, LF),
+        UF = DL.flatMap((FF => VF[FF].filter((FF => !FF.ids.includes(yF))).map((FF => FF.active)))),
+        ZF = FF => VF[FF].filter((FF => FF.ids.some((FF => FF !== yF)))).length + 1,
+        pF = mL(FF, yF),
+        uF = 1 === VF[pF].length && 1 === VF[pF][0].ids.length && !!EF.docks[pF],
+        HF = FF => uF && cL(FF) === cL(pF) ? cL(FF) ? EF.docks[pF].width : EF.docks[pF].height : 0,
+        NF = VF[pF].some((FF => 1 === FF.ids.length && FF.ids[0] === yF)),
+        rF = FF => {
+          const LF = EF.docks[FF];
+          if (!LF || FF === pF && NF) return !1;
+          const UF = ((FF, LF) => {
+            const UF = VF[FF].findIndex((FF => FF.ids.includes("worldView"))),
+              ZF = VF[FF][UF],
+              pF = null === ZF || void 0 === ZF ? void 0 : ZF.ids.filter((FF => FF !== yF));
+            return cL(FF) && "worldView" !== yF && "worldView" === (null === pF || void 0 === pF ? void 0 : pF.join()) ? 1 === ZF.ids.length && UF < VF[FF].length - 1 ? EF.groups.worldView.height : Math.min(9 * LF.width / 16, LF.height / 2) : 0
+          })(FF, LF);
+          return ((cL(FF) ? LF.height : LF.width) - UF) / (ZF(FF) - (UF > 0 ? 1 : 0)) < 160
         },
-        Mk = [],
-        nk = (ck, xk) => {
-          var Hk;
-          xk ? Mk.push({
-            ...ck,
+        AF = [],
+        CF = (UF, ZF) => {
+          var pF;
+          ZF ? AF.push({
+            ...UF,
             place: {
-              join: xk
+              join: ZF
             },
-            preview: Qk.groups[xk],
+            preview: EF.groups[ZF],
             keepsCodeRoom: !0
-          }) : (Hk = ck.place, Am(zm(Wm(kk, Gk, Hk), mk), hk) || Mk.push({
-            ...ck,
+          }) : (pF = UF.place, lL(SL(oL(FF, yF, pF), LF), VF) || AF.push({
+            ...UF,
             keepsCodeRoom: !1
           }))
         },
-        [ek, Xk] = cG(Qk.main),
-        [Uk, gk] = cG(Qk.code),
-        lk = {
-          left: [Qk.main.left + 10 + 20, Xk],
-          right: [Qk.main.left + Qk.main.width - 10 - 20, Xk],
-          top: [ek, Qk.main.top + 10 + 20],
-          bottom: [ek, Qk.main.top + Qk.main.height - 10 - 20]
+        [JF, GF] = Ey(EF.main),
+        [eF, bF] = Ey(EF.code),
+        vF = {
+          left: [EF.main.left + 10 + 20, GF],
+          right: [EF.main.left + EF.main.width - 10 - 20, GF],
+          top: [JF, EF.main.top + 10 + 20],
+          bottom: [JF, EF.main.top + EF.main.height - 10 - 20]
         };
-      for (const pk of Em) {
-        const kk = {
-            dock: pk
+      for (const QF of DL) {
+        const FF = {
+            dock: QF
           },
-          mk = Qk.docks[pk],
-          Gk = xk(pk) > 1 && mk ? HG(mk, Km(pk)) : JG(pk, Qk),
-          Hk = (0 === hk[pk].length ? dG(pk, Gk, Qk, dk(pk)) : jk(pk)) ? ZG(ck, Gk, Qk) : null,
-          [Jk, Zk] = hG[pk];
-        nk({
-          key: `edge-${pk}`,
+          LF = EF.docks[QF],
+          yF = ZF(QF) > 1 && LF ? Uy(LF, cL(QF)) : Zy(QF, EF),
+          pF = (0 === VF[QF].length ? py(QF, yF, EF, HF(QF)) : rF(QF)) ? uy(UF, yF, EF) : null,
+          [uF, NF] = yy[QF];
+        CF({
+          key: `edge-${QF}`,
           kind: "edge",
-          arrow: pk,
-          x: lk[pk][0],
-          y: lk[pk][1],
-          place: kk,
-          preview: Gk
-        }, Hk), nk({
-          key: `compass-${pk}`,
+          arrow: QF,
+          x: vF[QF][0],
+          y: vF[QF][1],
+          place: FF,
+          preview: yF
+        }, pF), CF({
+          key: `compass-${QF}`,
           kind: "compass",
-          arrow: pk,
-          x: Uk + 44 * Jk,
-          y: gk + 44 * Zk,
-          place: kk,
-          preview: Gk
-        }, Hk)
+          arrow: QF,
+          x: eF + 44 * uF,
+          y: bF + 44 * NF,
+          place: FF,
+          preview: yF
+        }, pF)
       }
-      for (const pk of ck) {
-        const kk = Qk.groups[pk];
-        if (kk) {
-          const [mk, Gk] = cG(kk);
-          Mk.push({
-            key: `tab-${pk}`,
+      for (const QF of UF) {
+        const FF = EF.groups[QF];
+        if (FF) {
+          const [LF, yF] = Ey(FF);
+          AF.push({
+            key: `tab-${QF}`,
             kind: "tab",
             arrow: null,
-            x: mk,
-            y: Gk,
+            x: LF,
+            y: yF,
             place: {
-              join: pk
+              join: QF
             },
-            preview: kk,
+            preview: FF,
             keepsCodeRoom: !1
           })
         }
       }
-      return Mk
+      return AF
     }
 
-    function MG(kk, mk, Gk) {
-      var Qk, hk;
-      return null !== (Qk = null !== (hk = kk.find((kk => Math.abs(mk - kk.x) <= 20 && Math.abs(Gk - kk.y) <= 20))) && void 0 !== hk ? hk : kk.find((kk => "tab" === kk.kind && (kk => {
+    function Ny(FF, LF, yF) {
+      var EF, VF;
+      return null !== (EF = null !== (VF = FF.find((FF => Math.abs(LF - FF.x) <= 20 && Math.abs(yF - FF.y) <= 20))) && void 0 !== VF ? VF : FF.find((FF => "tab" === FF.kind && (FF => {
         let {
-          left: Qk,
-          top: hk,
-          width: ck,
-          height: xk
-        } = kk;
-        return mk >= Qk && mk <= Qk + ck && Gk >= hk && Gk <= hk + xk
-      })(kk.preview)))) && void 0 !== Qk ? Qk : null
+          left: EF,
+          top: VF,
+          width: UF,
+          height: ZF
+        } = FF;
+        return LF >= EF && LF <= EF + UF && yF >= VF && yF <= VF + ZF
+      })(FF.preview)))) && void 0 !== EF ? EF : null
     }
-    const nG = {
+    const ry = {
       left: {
         name: "arrow-left"
       },
@@ -2065,3365 +2065,3365 @@ export const modules = {
       }
     };
 
-    function eG(kk) {
+    function Ay(FF) {
       let {
-        drag: mk
-      } = kk;
+        drag: LF
+      } = FF;
       const {
-        t: Gk
-      } = (0, Rk.F)(), {
-        main: Qk,
-        guides: hk,
-        target: ck
-      } = mk, xk = kk => ({
-        left: kk.left - Qk.left,
-        top: kk.top - Qk.top,
-        width: kk.width,
-        height: kk.height
-      }), Hk = hk.some((kk => "compass" === kk.kind)), Jk = mk.x - Qk.left > Qk.width - 200;
-      return (0, Ek.jsxs)("div", {
+        t: yF
+      } = (0, aF.H)(), {
+        main: EF,
+        guides: VF,
+        target: UF
+      } = LF, ZF = FF => ({
+        left: FF.left - EF.left,
+        top: FF.top - EF.top,
+        width: FF.width,
+        height: FF.height
+      }), pF = VF.some((FF => "compass" === FF.kind)), uF = LF.x - EF.left > EF.width - 200;
+      return (0, WF.jsxs)("div", {
         className: "PanelDockGuides",
-        children: [ck && (0, Ek.jsx)("div", {
+        children: [UF && (0, WF.jsx)("div", {
           className: "PanelDockPreview",
-          style: xk(ck.preview)
-        }), Hk && (0, Ek.jsx)(nk.c, {
+          style: ZF(UF.preview)
+        }), pF && (0, WF.jsx)(CF.d, {
           level: 2,
           className: "PanelDockCompassPlate",
-          style: xk(xG(mk.code))
-        }), hk.map((kk => {
-          const mk = kk.arrow && nG[kk.arrow];
-          return (0, Ek.jsxs)("div", {
-            className: Ck()("PanelDockGuide", `PanelDockGuide-${kk.kind}`, {
-              Targeted: kk === ck
+          style: ZF(Vy(LF.code))
+        }), VF.map((FF => {
+          const LF = FF.arrow && ry[FF.arrow];
+          return (0, WF.jsxs)("div", {
+            className: wF()("PanelDockGuide", `PanelDockGuide-${FF.kind}`, {
+              Targeted: FF === UF
             }),
-            style: xk({
-              left: kk.x - 20,
-              top: kk.y - 20,
-              width: QG,
-              height: QG
+            style: ZF({
+              left: FF.x - 20,
+              top: FF.y - 20,
+              width: Ly,
+              height: Ly
             }),
-            children: [mk && (0, Ek.jsx)(uk.c, {
-              name: mk.name,
-              flip: mk.flip
-            }), !mk && (0, Ek.jsx)(uk.c, {
+            children: [LF && (0, WF.jsx)(PF.b, {
+              name: LF.name,
+              flip: LF.flip
+            }), !LF && (0, WF.jsx)(PF.b, {
               name: "layer-group"
             })]
-          }, kk.key)
-        })), (0, Ek.jsxs)(nk.c, {
+          }, FF.key)
+        })), (0, WF.jsxs)(CF.d, {
           level: 2,
-          className: Ck()("PanelDockDragLabel", {
-            Left: Jk
+          className: wF()("PanelDockDragLabel", {
+            Left: uF
           }),
           style: {
-            left: mk.x - Qk.left,
-            top: mk.y - Qk.top
+            left: LF.x - EF.left,
+            top: LF.y - EF.top
           },
-          children: [Gk(am[mk.id]), ck && "join" in ck.place && (0, Ek.jsx)("div", {
+          children: [yF(nL[LF.id]), UF && "join" in UF.place && (0, WF.jsx)("div", {
             className: "PanelDockDragNote",
-            children: Gk(ck.keepsCodeRoom ? "codeEditorPanels:joinsForCode" : "codeEditorPanels:joins", {
-              group: Gk(am[ck.place.join])
+            children: yF(UF.keepsCodeRoom ? "codeEditorPanels:joinsForCode" : "codeEditorPanels:joins", {
+              group: yF(nL[UF.place.join])
             })
           })]
         })]
       })
     }
-    var XG = Gk(60),
-      UG = Gk(2113),
-      gG = Gk(2300);
+    var Cy = yF(59),
+      Jy = yF(2172),
+      Gy = yF(2378);
 
-    function lG(kk, mk) {
-      (0, Qk.useEffect)((() => {
-        if (!kk) return;
-        const Gk = kk => {
-          if ("Escape" === kk.key) {
-            if (!(0, UG.t)(mk)) return;
-            kk.stopPropagation(), kk.preventDefault(), mk()
-          } else Gk = kk.code, Object.entries(lk.A).some((kk => {
-            let [mk, Qk] = kk;
-            const hk = XG.f[mk];
-            return hk.includes("ui") && !hk.includes("core") && Qk.includes(Gk)
-          })) && !(0, gG.isTextEntry)(kk.target) && kk.preventDefault();
-          var Gk
+    function ey(FF, LF) {
+      (0, EF.useEffect)((() => {
+        if (!FF) return;
+        const yF = FF => {
+          if ("Escape" === FF.key) {
+            if (!(0, Jy.r)(LF)) return;
+            FF.stopPropagation(), FF.preventDefault(), LF()
+          } else yF = FF.code, Object.entries(vF.x).some((FF => {
+            let [LF, EF] = FF;
+            const VF = Cy.g[LF];
+            return VF.includes("ui") && !VF.includes("core") && EF.includes(yF)
+          })) && !(0, Gy.isTextEntry)(FF.target) && FF.preventDefault();
+          var yF
         };
-        window.addEventListener("keydown", Gk, !0);
-        const Qk = (0, UG.o)(mk);
+        window.addEventListener("keydown", yF, !0);
+        const EF = (0, Jy.l)(LF);
         return () => {
-          window.removeEventListener("keydown", Gk, !0), Qk()
+          window.removeEventListener("keydown", yF, !0), EF()
         }
-      }), [kk, mk])
+      }), [FF, LF])
     }
 
-    function pG(kk) {
+    function by(FF) {
       const {
-        left: mk,
-        top: Gk,
-        width: Qk,
-        height: hk
-      } = kk.getBoundingClientRect();
+        left: LF,
+        top: yF,
+        width: EF,
+        height: VF
+      } = FF.getBoundingClientRect();
       return {
-        left: mk,
-        top: Gk,
-        width: Qk,
-        height: hk
+        left: LF,
+        top: yF,
+        width: EF,
+        height: VF
       }
     }
 
-    function qG(kk) {
-      var mk, Gk;
-      const Qk = pG(kk.querySelector(".CodeEditorCentreRow")),
-        hk = {
-          main: pG(kk),
-          centre: pG(kk.querySelector(".CodeEditorCentre")),
-          code: Qk,
-          codeWidth: Qk.width - (null !== (mk = null === (Gk = kk.querySelector(".CodeEditorCentreRow > .CodeEditorFileTree")) || void 0 === Gk ? void 0 : Gk.getBoundingClientRect().width) && void 0 !== mk ? mk : 0),
+    function vy(FF) {
+      var LF, yF;
+      const EF = by(FF.querySelector(".CodeEditorCentreRow")),
+        VF = {
+          main: by(FF),
+          centre: by(FF.querySelector(".CodeEditorCentre")),
+          code: EF,
+          codeWidth: EF.width - (null !== (LF = null === (yF = FF.querySelector(".CodeEditorCentreRow > .CodeEditorFileTree")) || void 0 === yF ? void 0 : yF.getBoundingClientRect().width) && void 0 !== LF ? LF : 0),
           docks: {},
           groups: {}
         };
-      for (const ck of kk.querySelectorAll("[data-dock]")) hk.docks[ck.dataset.dock] = pG(ck);
-      for (const ck of kk.querySelectorAll("[data-group-front]")) hk.groups[ck.dataset.groupFront] = pG(ck);
-      return hk
+      for (const UF of FF.querySelectorAll("[data-dock]")) VF.docks[UF.dataset.dock] = by(UF);
+      for (const UF of FF.querySelectorAll("[data-group-front]")) VF.groups[UF.dataset.groupFront] = by(UF);
+      return VF
     }
 
-    function CG(kk, mk, Gk) {
-      const [hk, ck] = (0, Qk.useState)(null), xk = (0, Qk.useRef)({
-        layout: kk,
-        shown: mk,
-        onDrop: Gk
+    function Qy(FF, LF, yF) {
+      const [VF, UF] = (0, EF.useState)(null), ZF = (0, EF.useRef)({
+        layout: FF,
+        shown: LF,
+        onDrop: yF
       });
-      xk.current = {
-        layout: kk,
-        shown: mk,
-        onDrop: Gk
+      ZF.current = {
+        layout: FF,
+        shown: LF,
+        onDrop: yF
       };
-      const Hk = (0, Qk.useRef)(null),
-        Jk = (0, Qk.useRef)(!1);
-      lG(null !== hk, (0, Qk.useCallback)((() => {
-        var kk;
-        null === (kk = Hk.current) || void 0 === kk || kk.call(Hk)
+      const pF = (0, EF.useRef)(null),
+        uF = (0, EF.useRef)(!1);
+      ey(null !== VF, (0, EF.useCallback)((() => {
+        var FF;
+        null === (FF = pF.current) || void 0 === FF || FF.call(pF)
       }), []));
-      const dk = (0, Qk.useCallback)(((kk, mk) => {
-        if (0 !== mk.button || Hk.current) return;
-        mk.preventDefault();
-        const Gk = mk.currentTarget,
-          Qk = Gk.closest(".CodeEditorMainArea"),
+      const HF = (0, EF.useCallback)(((FF, LF) => {
+        if (0 !== LF.button || pF.current) return;
+        LF.preventDefault();
+        const yF = LF.currentTarget,
+          EF = yF.closest(".CodeEditorMainArea"),
           {
-            pointerId: hk,
-            clientX: dk,
-            clientY: Zk
-          } = mk;
-        let jk = null;
-        Jk.current = !1;
-        const Mk = mk => {
-            if (mk.pointerId === hk) {
-              if (!jk) {
-                if (Math.hypot(mk.clientX - dk, mk.clientY - Zk) < 6) return;
+            pointerId: VF,
+            clientX: HF,
+            clientY: NF
+          } = LF;
+        let rF = null;
+        uF.current = !1;
+        const AF = LF => {
+            if (LF.pointerId === VF) {
+              if (!rF) {
+                if (Math.hypot(LF.clientX - HF, LF.clientY - NF) < 6) return;
                 const {
-                  layout: Gk,
-                  shown: hk
-                } = xk.current, ck = qG(Qk);
-                jk = {
-                  id: kk,
+                  layout: yF,
+                  shown: VF
+                } = ZF.current, UF = vy(EF);
+                rF = {
+                  id: FF,
                   x: 0,
                   y: 0,
-                  main: ck.main,
-                  code: ck.code,
-                  guides: jG(Gk, hk, kk, ck),
+                  main: UF.main,
+                  code: UF.code,
+                  guides: Hy(yF, VF, FF, UF),
                   target: null
-                }, Jk.current = !0
+                }, uF.current = !0
               }
-              mk.preventDefault(), jk = {
-                ...jk,
-                x: mk.clientX,
-                y: mk.clientY,
-                target: MG(jk.guides, mk.clientX, mk.clientY)
-              }, ck(jk)
+              LF.preventDefault(), rF = {
+                ...rF,
+                x: LF.clientX,
+                y: LF.clientY,
+                target: Ny(rF.guides, LF.clientX, LF.clientY)
+              }, UF(rF)
             }
           },
-          nk = mk => {
-            if (mk.pointerId !== hk) return;
-            const Gk = jk && MG(jk.guides, mk.clientX, mk.clientY);
-            Uk(), Xk(), Gk && xk.current.onDrop(kk, Gk.place, Gk.keepsCodeRoom)
+          CF = LF => {
+            if (LF.pointerId !== VF) return;
+            const yF = rF && Ny(rF.guides, LF.clientX, LF.clientY);
+            eF(), GF(), yF && ZF.current.onDrop(FF, yF.place, yF.keepsCodeRoom)
           },
-          ek = kk => {
-            kk.pointerId === hk && gk()
+          JF = FF => {
+            FF.pointerId === VF && bF()
           },
-          Xk = () => {
+          GF = () => {
             setTimeout((() => {
-              Jk.current = !1
+              uF.current = !1
             }))
           },
-          Uk = () => {
-            Hk.current = null, window.removeEventListener("pointermove", Mk), window.removeEventListener("pointerup", nk), window.removeEventListener("lostpointercapture", ek), Gk.isConnected && Gk.hasPointerCapture(hk) && Gk.releasePointerCapture(hk), ck(null)
+          eF = () => {
+            pF.current = null, window.removeEventListener("pointermove", AF), window.removeEventListener("pointerup", CF), window.removeEventListener("lostpointercapture", JF), yF.isConnected && yF.hasPointerCapture(VF) && yF.releasePointerCapture(VF), UF(null)
           },
-          gk = () => {
-            Uk(), Jk.current && window.addEventListener("pointerup", Xk, {
+          bF = () => {
+            eF(), uF.current && window.addEventListener("pointerup", GF, {
               once: !0
             })
           };
-        Hk.current = gk, Gk.setPointerCapture(hk), window.addEventListener("pointermove", Mk), window.addEventListener("pointerup", nk), window.addEventListener("lostpointercapture", ek)
+        pF.current = bF, yF.setPointerCapture(VF), window.addEventListener("pointermove", AF), window.addEventListener("pointerup", CF), window.addEventListener("lostpointercapture", JF)
       }), []);
       return {
-        drag: hk,
-        press: dk,
-        consumeClick: (0, Qk.useCallback)((() => Jk.current), [])
+        drag: VF,
+        press: HF,
+        consumeClick: (0, EF.useCallback)((() => uF.current), [])
       }
     }
 
-    function oG() {
-      const kk = (0, Sm.i)(um.e),
-        [mk, Gk] = (0, im.y)(ym),
-        Qk = kk ? Om : mk,
-        hk = Am(Qk, Om) ? null : () => {
-          Gk(Om)
+    function My() {
+      const FF = (0, XL.l)(kL.d),
+        [LF, yF] = (0, gL.z)(OL),
+        EF = FF ? KL : LF,
+        VF = lL(EF, KL) ? null : () => {
+          yF(KL)
         };
       return {
-        narrow: kk,
-        layout: Qk,
-        setLayout: Gk,
-        reset: hk
+        narrow: FF,
+        layout: EF,
+        setLayout: yF,
+        reset: VF
       }
     }
 
-    function RG(kk) {
+    function wy(FF) {
       const {
-        layout: mk
-      } = oG();
-      return function(kk, mk) {
-        const Gk = zm(kk, mk);
-        return Em.flatMap((kk => Gk[kk].map((kk => kk.active))))
-      }(mk, kk)
+        layout: LF
+      } = My();
+      return function(FF, LF) {
+        const yF = SL(FF, LF);
+        return DL.flatMap((FF => yF[FF].map((FF => FF.active))))
+      }(LF, FF)
     }
 
-    function PG(kk) {
+    function ay(FF) {
       let {
-        panels: mk,
-        worldExpanded: Gk,
-        children: hk
-      } = kk;
+        panels: LF,
+        worldExpanded: yF,
+        children: VF
+      } = FF;
       const {
-        t: ck
-      } = (0, Rk.F)(), {
-        narrow: xk,
-        layout: Hk,
-        setLayout: Jk
-      } = oG(), dk = !xk && !Gk, Zk = Dm.filter((kk => !1 !== mk[kk])), jk = kk => mk[kk], [Mk] = (0, Qk.useState)((() => new Map)), nk = (0, Qk.useRef)(Hk), ek = (0, Qk.useRef)(null);
-      Am(nk.current, Hk) || (ek.current ??= function(kk) {
-        const mk = [],
-          Gk = document.activeElement;
-        let Qk = null;
-        for (const hk of kk) {
-          for (const kk of hk.querySelectorAll("*")) 0 === kk.scrollTop && 0 === kk.scrollLeft || mk.push([kk, kk.scrollTop, kk.scrollLeft]);
-          Gk instanceof HTMLElement && hk.contains(Gk) && (Qk = () => Gk)
+        t: UF
+      } = (0, aF.H)(), {
+        narrow: ZF,
+        layout: pF,
+        setLayout: uF
+      } = My(), HF = !ZF && !yF, NF = PL.filter((FF => !1 !== LF[FF])), rF = FF => LF[FF], [AF] = (0, EF.useState)((() => new Map)), CF = (0, EF.useRef)(pF), JF = (0, EF.useRef)(null);
+      lL(CF.current, pF) || (JF.current ??= function(FF) {
+        const LF = [],
+          yF = document.activeElement;
+        let EF = null;
+        for (const VF of FF) {
+          for (const FF of VF.querySelectorAll("*")) 0 === FF.scrollTop && 0 === FF.scrollLeft || LF.push([FF, FF.scrollTop, FF.scrollLeft]);
+          yF instanceof HTMLElement && VF.contains(yF) && (EF = () => yF)
         }
         return () => {
-          var kk, Gk;
-          for (const [Qk, hk, ck] of mk) Qk.scrollTop = hk, Qk.scrollLeft = ck;
-          null === (kk = Qk) || void 0 === kk || null === (Gk = kk()) || void 0 === Gk || Gk.focus({
+          var FF, yF;
+          for (const [EF, VF, UF] of LF) EF.scrollTop = VF, EF.scrollLeft = UF;
+          null === (FF = EF) || void 0 === FF || null === (yF = FF()) || void 0 === yF || yF.focus({
             preventScroll: !0
           })
         }
-      }(Mk.values())), (0, Qk.useLayoutEffect)((() => {
-        var kk;
-        nk.current = Hk, null === (kk = ek.current) || void 0 === kk || kk.call(ek), ek.current = null
-      }), [Hk]);
-      const [Xk, Uk] = (0, Qk.useState)(null);
-      (0, Qk.useEffect)((() => {
-        if (!Xk) return;
-        const kk = setTimeout((() => {
-          Uk(null)
+      }(AF.values())), (0, EF.useLayoutEffect)((() => {
+        var FF;
+        CF.current = pF, null === (FF = JF.current) || void 0 === FF || FF.call(JF), JF.current = null
+      }), [pF]);
+      const [GF, eF] = (0, EF.useState)(null);
+      (0, EF.useEffect)((() => {
+        if (!GF) return;
+        const FF = setTimeout((() => {
+          eF(null)
         }), 5e3);
         return () => {
-          clearTimeout(kk)
+          clearTimeout(FF)
         }
-      }), [Xk]);
-      const gk = (0, Qk.useCallback)(((kk, mk) => {
-          Uk({
-            front: kk,
-            content: ck("codeEditorPanels:joinedForCode", {
-              panel: ck(am[kk]),
-              group: ck(am[mk])
+      }), [GF]);
+      const bF = (0, EF.useCallback)(((FF, LF) => {
+          eF({
+            front: FF,
+            content: UF("codeEditorPanels:joinedForCode", {
+              panel: UF(nL[FF]),
+              group: UF(nL[LF])
             })
           })
-        }), [ck]),
-        lk = (0, Qk.useCallback)(((kk, mk, Gk) => {
-          Jk(Wm(ym.get(), kk, mk)), Gk && "join" in mk && gk(kk, mk.join)
-        }), [Jk, gk]),
+        }), [UF]),
+        vF = (0, EF.useCallback)(((FF, LF, yF) => {
+          uF(oL(OL.get(), FF, LF)), yF && "join" in LF && bF(FF, LF.join)
+        }), [uF, bF]),
         {
-          drag: pk,
-          press: qk,
-          consumeClick: Pk
-        } = CG(Hk, Zk, lk),
-        Lk = (0, Qk.useRef)(null);
-      Lk.current = (kk, mk) => {
-        const Gk = mk.target;
-        dk && Gk.closest("[data-panel-drag]") && !Gk.closest("button, a, input, textarea, select, label, [role='button'], [data-pad-focusable]") && qk(kk, mk)
+          drag: QF,
+          press: MF,
+          consumeClick: RF
+        } = Qy(pF, NF, vF),
+        qF = (0, EF.useRef)(null);
+      qF.current = (FF, LF) => {
+        const yF = LF.target;
+        HF && yF.closest("[data-panel-drag]") && !yF.closest("button, a, input, textarea, select, label, [role='button'], [data-pad-focusable]") && MF(FF, LF)
       };
-      const ik = kk => {
-          let mk = Mk.get(kk);
-          return mk || (mk = document.createElement("div"), mk.className = "CodeEditorPanelHost", mk.addEventListener("pointerdown", (mk => {
-            Lk.current(kk, mk)
-          })), Mk.set(kk, mk)), mk
+      const gF = FF => {
+          let LF = AF.get(FF);
+          return LF || (LF = document.createElement("div"), LF.className = "CodeEditorPanelHost", LF.addEventListener("pointerdown", (LF => {
+            qF.current(FF, LF)
+          })), AF.set(FF, LF)), LF
         },
-        Ik = (kk, mk) => {
-          const Gk = function(kk, mk, Gk, Qk) {
-            const hk = bm(kk, Gk),
-              ck = zm(kk, mk)[hk],
-              xk = Qk.groups[Gk];
-            if (!ck.some((kk => 1 === kk.ids.length && kk.ids[0] === Gk)) || !xk) return null;
-            const Hk = Km(hk);
-            return (ck.length > 1 ? (Hk ? xk.height : xk.width) < 160 : Hk ? Qk.codeWidth < 280 : Qk.code.height < 160) ? ZG(Object.keys(Qk.groups).filter((kk => kk !== Gk)), xk, Qk) : null
-          }(mk, Zk, kk, qG(ik(kk).closest(".CodeEditorMainArea")));
-          return Gk ? (gk(kk, Gk), Wm(mk, kk, {
-            join: Gk
-          })) : mk
+        fF = (FF, LF) => {
+          const yF = function(FF, LF, yF, EF) {
+            const VF = mL(FF, yF),
+              UF = SL(FF, LF)[VF],
+              ZF = EF.groups[yF];
+            if (!UF.some((FF => 1 === FF.ids.length && FF.ids[0] === yF)) || !ZF) return null;
+            const pF = cL(VF);
+            return (UF.length > 1 ? (pF ? ZF.height : ZF.width) < 160 : pF ? EF.codeWidth < 280 : EF.code.height < 160) ? uy(Object.keys(EF.groups).filter((FF => FF !== yF)), ZF, EF) : null
+          }(LF, NF, FF, vy(gF(FF).closest(".CodeEditorMainArea")));
+          return yF ? (bF(FF, yF), oL(LF, FF, {
+            join: yF
+          })) : LF
         },
-        Tk = (0, Qk.useRef)(null),
-        vk = Zk.join();
-      (0, Qk.useLayoutEffect)((() => {
-        const kk = Tk.current;
-        Tk.current = Zk;
-        const mk = Zk.filter((mk => kk && !kk.includes(mk)));
-        if (xk || 0 === mk.length) return;
-        const Gk = ym.get(),
-          Qk = mk.reduce(Vm, Gk),
-          hk = 1 === mk.length ? Ik(mk[0], Qk) : Qk;
-        Am(hk, Gk) || Jk(hk)
-      }), [vk, xk]);
-      const Sk = Object.fromEntries(Zk.map((kk => [kk, jk(kk).close]))),
-        uk = zm(Hk, Zk),
-        Dk = kk => tm(Hk, kk.ids[0]).ids[0],
-        ak = function(kk) {
-          const mk = mk => kk[mk].flatMap((kk => kk.ids)),
-            Gk = kk => {
-              const Gk = mk(kk);
-              return Gk.length > 0 ? rm.find((kk => {
-                let [mk] = kk;
-                return Gk.includes(mk)
+        tF = (0, EF.useRef)(null),
+        XF = NF.join();
+      (0, EF.useLayoutEffect)((() => {
+        const FF = tF.current;
+        tF.current = NF;
+        const LF = NF.filter((LF => FF && !FF.includes(LF)));
+        if (ZF || 0 === LF.length) return;
+        const yF = OL.get(),
+          EF = LF.reduce(sL, yF),
+          VF = 1 === LF.length ? fF(LF[0], EF) : EF;
+        lL(VF, yF) || uF(VF)
+      }), [XF, ZF]);
+      const kF = Object.fromEntries(NF.map((FF => [FF, rF(FF).close]))),
+        PF = SL(pF, NF),
+        nF = FF => hL(pF, FF.ids[0]).ids[0],
+        IF = function(FF) {
+          const LF = LF => FF[LF].flatMap((FF => FF.ids)),
+            yF = FF => {
+              const yF = LF(FF);
+              return yF.length > 0 ? xL.find((FF => {
+                let [LF] = FF;
+                return yF.includes(LF)
               }))[1] : "0px"
             },
-            Qk = mk("left").some((kk => "chat" !== kk));
+            EF = LF("left").some((FF => "chat" !== FF));
           return {
-            left: Gk("left"),
-            right: Qk ? `min(${Gk("right")}, calc(70% - ${Gk("left")}))` : Gk("right"),
-            top: kG(mk("top")),
-            bottom: kG(mk("bottom"))
+            left: yF("left"),
+            right: EF ? `min(${yF("right")}, calc(70% - ${yF("left")}))` : yF("right"),
+            top: iL(LF("top")),
+            bottom: iL(LF("bottom"))
           }
-        }(uk),
-        wk = kk => uk[kk].length > 0 && (0, Ek.jsx)(GG, {
-          dock: kk,
-          groups: uk[kk],
-          groupKey: Dk,
-          size: ak[kk],
-          hostFor: ik,
-          closers: Sk,
-          worldExpanded: Gk,
-          movable: dk,
-          onPress: qk,
-          consumeClick: Pk,
-          activate: Fm,
-          hint: Xk
+        }(PF),
+        DF = FF => PF[FF].length > 0 && (0, WF.jsx)(Fy, {
+          dock: FF,
+          groups: PF[FF],
+          groupKey: nF,
+          size: IF[FF],
+          hostFor: gF,
+          closers: kF,
+          worldExpanded: yF,
+          movable: HF,
+          onPress: MF,
+          consumeClick: RF,
+          activate: jL,
+          hint: GF
         });
-      return (0, Ek.jsxs)(Ek.Fragment, {
-        children: [wk("left"), (0, Ek.jsxs)("div", {
-          className: Ck()("CodeEditorCentre", {
-            HoldsWorld: [...uk.top, ...uk.bottom].some((kk => kk.ids.includes("worldView")))
+      return (0, WF.jsxs)(WF.Fragment, {
+        children: [DF("left"), (0, WF.jsxs)("div", {
+          className: wF()("CodeEditorCentre", {
+            HoldsWorld: [...PF.top, ...PF.bottom].some((FF => FF.ids.includes("worldView")))
           }),
-          children: [wk("top"), (0, Ek.jsx)("div", {
+          children: [DF("top"), (0, WF.jsx)("div", {
             className: "CodeEditorCentreRow",
-            children: hk
-          }), wk("bottom")]
-        }), wk("right"), pk && (0, Ek.jsx)(eG, {
-          drag: pk
-        }), Zk.map((kk => (0, Tm.createPortal)(jk(kk).content, ik(kk), kk)))]
+            children: VF
+          }), DF("bottom")]
+        }), DF("right"), QF && (0, WF.jsx)(Ay, {
+          drag: QF
+        }), NF.map((FF => (0, tL.createPortal)(rF(FF).content, gF(FF), FF)))]
       })
     }
 
-    function LG(kk) {
+    function Ry(FF) {
       let {
-        label: mk,
-        hint: Gk
-      } = kk;
-      return (0, Ek.jsxs)("span", {
+        label: LF,
+        hint: yF
+      } = FF;
+      return (0, WF.jsxs)("span", {
         className: "CodeEditorOptionText",
-        children: [(0, Ek.jsx)("span", {
-          children: mk
-        }), (0, Ek.jsx)("span", {
+        children: [(0, WF.jsx)("span", {
+          children: LF
+        }), (0, WF.jsx)("span", {
           className: "CodeEditorOptionHint",
-          children: Gk
+          children: yF
         })]
       })
     }
 
-    function iG(kk) {
+    function qy(FF) {
       let {
-        label: mk,
-        hint: Gk,
-        checked: Qk,
-        onChange: hk
-      } = kk;
-      return (0, Ek.jsxs)("label", {
+        label: LF,
+        hint: yF,
+        checked: EF,
+        onChange: VF
+      } = FF;
+      return (0, WF.jsxs)("label", {
         className: "CodeEditorMoreOptionsRow CodeEditorOptionSwitch",
-        children: [(0, Ek.jsx)(LG, {
-          label: mk,
-          hint: Gk
-        }), (0, Ek.jsx)(Rm.d, {
-          checked: Qk,
-          onChange: kk => {
-            hk(kk.target.checked)
+        children: [(0, WF.jsx)(Ry, {
+          label: LF,
+          hint: yF
+        }), (0, WF.jsx)(aL.e, {
+          checked: EF,
+          onChange: FF => {
+            VF(FF.target.checked)
           }
         })]
       })
     }
 
-    function IG(kk) {
+    function gy(FF) {
       let {
-        setting: mk,
-        label: Gk,
-        hint: Qk
-      } = kk;
-      const [hk, ck] = (0, im.y)(mk);
-      return (0, Ek.jsx)(iG, {
-        label: Gk,
-        hint: Qk,
-        checked: hk,
-        onChange: ck
+        setting: LF,
+        label: yF,
+        hint: EF
+      } = FF;
+      const [VF, UF] = (0, gL.z)(LF);
+      return (0, WF.jsx)(qy, {
+        label: yF,
+        hint: EF,
+        checked: VF,
+        onChange: UF
       })
     }
 
-    function TG() {
+    function fy() {
       const {
-        t: kk
-      } = (0, Rk.F)(), mk = (0, om.b)(), Gk = (0, om.e)();
-      return mk ? (0, Ek.jsx)(Ek.Fragment, {
-        children: ["logs", "errors"].map((Qk => {
-          var hk;
-          const ck = qm.n[Qk],
-            xk = mk.state.rules.find((kk => kk.key === ck));
-          return xk ? (0, Ek.jsx)(iG, {
-            label: kk("logs" === Qk ? "codeEditorConsole:logsInChat" : "codeEditorConsole:errorsInChat"),
-            hint: kk("codeEditorConsole:inChatHint"),
-            checked: null !== (hk = Gk.get(ck)) && void 0 !== hk ? hk : !0 === xk.value,
-            onChange: kk => {
-              Gk.hold(ck, kk, mk.send({
+        t: FF
+      } = (0, aF.H)(), LF = (0, wL.b)(), yF = (0, wL.e)();
+      return LF ? (0, WF.jsx)(WF.Fragment, {
+        children: ["logs", "errors"].map((EF => {
+          var VF;
+          const UF = QL.r[EF],
+            ZF = LF.state.rules.find((FF => FF.key === UF));
+          return ZF ? (0, WF.jsx)(qy, {
+            label: FF("logs" === EF ? "codeEditorConsole:logsInChat" : "codeEditorConsole:errorsInChat"),
+            hint: FF("codeEditorConsole:inChatHint"),
+            checked: null !== (VF = yF.get(UF)) && void 0 !== VF ? VF : !0 === ZF.value,
+            onChange: FF => {
+              yF.hold(UF, FF, LF.send({
                 type: "setRule",
-                key: ck,
-                value: kk
-              }, `rule:${ck}`))
+                key: UF,
+                value: FF
+              }, `rule:${UF}`))
             }
-          }, ck) : null
+          }, UF) : null
         }))
       }) : null
     }
 
-    function vG() {
+    function ty() {
       const {
-        t: kk
-      } = (0, Rk.F)(), {
-        reset: mk
-      } = oG();
-      return mk ? (0, Ek.jsxs)("div", {
+        t: FF
+      } = (0, aF.H)(), {
+        reset: LF
+      } = My();
+      return LF ? (0, WF.jsxs)("div", {
         className: "CodeEditorMoreOptionsRow",
-        children: [(0, Ek.jsx)(LG, {
-          label: kk("codeEditorPanels:panelLayout"),
-          hint: kk("codeEditorPanels:panelLayoutHint")
-        }), (0, Ek.jsx)(Uk.f, {
+        children: [(0, WF.jsx)(Ry, {
+          label: FF("codeEditorPanels:panelLayout"),
+          hint: FF("codeEditorPanels:panelLayoutHint")
+        }), (0, WF.jsx)(eF.e, {
           className: "CodeEditorButton",
-          onClick: mk,
-          children: kk("codeEditorPanels:resetLayout")
+          onClick: LF,
+          children: FF("codeEditorPanels:resetLayout")
         })]
       }) : null
     }
 
-    function SG(kk) {
+    function Xy(FF) {
       let {
-        engine: mk,
-        onSetEngine: Gk,
-        aiHints: Qk,
-        isWorldCode: hk,
-        variation: ck
-      } = kk;
+        engine: LF,
+        onSetEngine: yF,
+        aiHints: EF,
+        isWorldCode: VF,
+        variation: UF
+      } = FF;
       const {
-        t: xk
-      } = (0, Rk.F)(), [Hk] = (0, im.y)(im.k), {
-        answer: Jk,
-        hasPlayer: dk
-      } = (0, Lm.i)(Pm.f);
-      return (0, Ek.jsxs)("div", {
+        t: ZF
+      } = (0, aF.H)(), [pF] = (0, gL.z)(gL.h), {
+        answer: uF,
+        hasPlayer: HF
+      } = (0, qL.e)(RL.g);
+      return (0, WF.jsxs)("div", {
         className: "CodeEditorMoreOptions",
-        children: [(0, Ek.jsx)(mm.d, {
-          children: xk("codeEditor:moreOptions")
-        }), mk && (0, Ek.jsx)(iG, {
-          label: xk("codeEditorEngine:toggle"),
-          hint: xk("codeEditorEngine:toggleHint"),
-          checked: "ses" === mk,
-          onChange: kk => {
-            Gk(kk ? "ses" : "quickjs")
+        children: [(0, WF.jsx)(FL.e, {
+          children: ZF("codeEditor:moreOptions")
+        }), LF && (0, WF.jsx)(qy, {
+          label: ZF("codeEditorEngine:toggle"),
+          hint: ZF("codeEditorEngine:toggleHint"),
+          checked: "ses" === LF,
+          onChange: FF => {
+            yF(FF ? "ses" : "quickjs")
           }
-        }), Qk && (0, Ek.jsx)(iG, {
-          label: xk("codeEditorAiHints:toggle"),
-          hint: xk("codeEditorAiHints:toggleHint"),
-          checked: Qk.shown,
-          onChange: Qk.setShown
-        }), Qk && dk && (0, Ek.jsx)(iG, {
-          label: xk("aiHelperSafetyCheck:toggle"),
-          hint: xk("aiHelperSafetyCheck:toggleHint"),
-          checked: !0 === Jk,
-          onChange: Im.f
-        }), Qk && im.k.canChange && (0, Ek.jsx)(iG, {
-          label: xk("codeEditorAiKeySafetyCheck:toggle"),
-          hint: xk("codeEditorAiKeySafetyCheck:toggleHint"),
-          checked: Hk,
-          onChange: Im.d
-        }), (0, Ek.jsx)(IG, {
-          setting: im.p,
-          label: xk("codeEditorConsole:errorNotes"),
-          hint: xk("codeEditorConsole:errorNotesHint")
-        }), (0, Ek.jsx)(IG, {
-          setting: im.v,
-          label: xk("codeEditorConsole:logNotes"),
-          hint: xk("codeEditorConsole:logNotesHint")
-        }), hk && (0, Ek.jsx)(IG, {
-          setting: im.w,
-          label: xk("codeEditorWhatRan:toggle"),
-          hint: xk("codeEditorWhatRan:toggleHint")
-        }), (0, Ek.jsx)(TG, {}), (0, Ek.jsx)(vG, {}), ck && (0, Ek.jsxs)("div", {
+        }), EF && (0, WF.jsx)(qy, {
+          label: ZF("codeEditorAiHints:toggle"),
+          hint: ZF("codeEditorAiHints:toggleHint"),
+          checked: EF.shown,
+          onChange: EF.setShown
+        }), EF && HF && (0, WF.jsx)(qy, {
+          label: ZF("aiHelperSafetyCheck:toggle"),
+          hint: ZF("aiHelperSafetyCheck:toggleHint"),
+          checked: !0 === uF,
+          onChange: fL.i
+        }), EF && gL.h.canChange && (0, WF.jsx)(qy, {
+          label: ZF("codeEditorAiKeySafetyCheck:toggle"),
+          hint: ZF("codeEditorAiKeySafetyCheck:toggleHint"),
+          checked: pF,
+          onChange: fL.e
+        }), (0, WF.jsx)(gy, {
+          setting: gL.p,
+          label: ZF("codeEditorConsole:errorNotes"),
+          hint: ZF("codeEditorConsole:errorNotesHint")
+        }), (0, WF.jsx)(gy, {
+          setting: gL.t,
+          label: ZF("codeEditorConsole:logNotes"),
+          hint: ZF("codeEditorConsole:logNotesHint")
+        }), VF && (0, WF.jsx)(gy, {
+          setting: gL.x,
+          label: ZF("codeEditorWhatRan:toggle"),
+          hint: ZF("codeEditorWhatRan:toggleHint")
+        }), (0, WF.jsx)(fy, {}), (0, WF.jsx)(ty, {}), UF && (0, WF.jsxs)("div", {
           className: "CodeEditorMoreOptionsRow",
-          children: [(0, Ek.jsx)(Cm.g, {
+          children: [(0, WF.jsx)(ML.g, {
             label: "codeEditor:variationLabel",
-            children: (0, Ek.jsx)(Mm.d, {
+            children: (0, WF.jsx)(rL.e, {
               className: "CodeEditorVariationInput",
               maxLength: 32,
-              defaultValue: ck.name,
-              onValueChange: ck.setName,
-              onEnter: ck.reload
+              defaultValue: UF.name,
+              onValueChange: UF.setName,
+              onEnter: UF.reload
             })
-          }), (0, Ek.jsx)(Uk.B, {
+          }), (0, WF.jsx)(eF.v, {
             className: "CodeEditorButton",
-            onClick: ck.reload,
-            children: xk("codeEditor:reloadAsVariation")
+            onClick: UF.reload,
+            children: ZF("codeEditor:reloadAsVariation")
           })]
         })]
       })
     }
-    var uG = Gk(1770),
-      DG = Gk(38892),
-      aG = Gk(38899);
+    var ky = yF(1803),
+      Py = yF(39043),
+      ny = yF(39047);
 
-    function wG(kk) {
+    function Iy(FF) {
       let {
-        close: mk
-      } = kk;
+        close: LF
+      } = FF;
       const {
-        t: Gk
-      } = (0, Rk.F)(), Qk = [{
-        name: Gk("codeEditor:welcomeTutorial"),
+        t: yF
+      } = (0, aF.H)(), EF = [{
+        name: yF("codeEditor:welcomeTutorial"),
         tutorial: "welcome"
       }, {
-        name: Gk("codeEditor:docsOverviewTutorial"),
+        name: yF("codeEditor:docsOverviewTutorial"),
         tutorial: "docsOverview"
       }, {
-        name: Gk("codeEditorAiTutorial:tutorialName"),
+        name: yF("codeEditorAiTutorial:tutorialName"),
         tutorial: "aiHelperOverview"
       }];
-      return (0, Ek.jsxs)("div", {
+      return (0, WF.jsxs)("div", {
         className: "PromptGenericPopup CodeEditorTutorialsPopup",
-        children: [(0, Ek.jsx)(mm.d, {
-          children: Gk("codeEditor:tutorialsTitle")
-        }), (0, Ek.jsx)("div", {
+        children: [(0, WF.jsx)(FL.e, {
+          children: yF("codeEditor:tutorialsTitle")
+        }), (0, WF.jsx)("div", {
           className: "CodeEditorTutorialsList",
-          children: Qk.map((kk => (0, Ek.jsx)(Uk.d, {
+          children: EF.map((FF => (0, WF.jsx)(eF.d, {
             className: "CodeEditorTutorialsListButton",
             onClick: () => {
-              mk(), (0, aG.G)(kk.tutorial)
+              LF(), (0, ny.E)(FF.tutorial)
             },
-            children: kk.name
-          }, kk.tutorial)))
+            children: FF.name
+          }, FF.tutorial)))
         })]
       })
     }
-    var EG = Gk(39);
+    var Dy = yF(36);
 
-    function YG() {
+    function Wy() {
       const {
-        t: kk
-      } = (0, Rk.F)();
-      return (0, Ek.jsxs)("div", {
+        t: FF
+      } = (0, aF.H)();
+      return (0, WF.jsxs)("div", {
         className: "WinterGameJamDescription",
-        children: [(0, Ek.jsx)("p", {
-          children: kk("winterGameJam:enter")
-        }), (0, Ek.jsx)("p", {
-          children: kk("winterGameJam:prize")
+        children: [(0, WF.jsx)("p", {
+          children: FF("winterGameJam:enter")
+        }), (0, WF.jsx)("p", {
+          children: FF("winterGameJam:prize")
         })]
       })
     }
-    const OG = "winterGameJamPopupShown",
-      KG = ["welcome", "docsOverview", "aiHelperOverview"];
+    const Ky = "winterGameJamPopupShown",
+      cy = ["welcome", "docsOverview", "aiHelperOverview"];
 
-    function bG(kk) {
+    function my(FF) {
       let {
-        onExport: mk
-      } = kk;
+        onExport: LF
+      } = FF;
       const {
-        t: Gk
-      } = (0, Rk.F)(), hk = (0, Qk.useRef)(null), ck = (0, Qk.useRef)(mk);
-      ck.current = mk;
-      const xk = () => {
-        EG.j.setItem(OG, !0), hk.current = function(kk) {
+        t: yF
+      } = (0, aF.H)(), VF = (0, EF.useRef)(null), UF = (0, EF.useRef)(LF);
+      UF.current = LF;
+      const ZF = () => {
+        Dy.g.setItem(Ky, !0), VF.current = function(FF) {
           let {
-            onPublish: mk
-          } = kk;
-          return ak.NotificationProvider.showCustomPopup({
-            body: kk => (0, Ek.jsx)(Dk.k, {
+            onPublish: LF
+          } = FF;
+          return IF.NotificationProvider.showCustomPopup({
+            body: FF => (0, WF.jsx)(nF.l, {
               className: "WinterGameJamPopup",
               title: "winterGameJam:title",
-              subtitle: (0, Ek.jsx)(YG, {}),
+              subtitle: (0, WF.jsx)(Wy, {}),
               confirm: {
                 text: "winterGameJam:publish",
                 onClick: () => {
-                  kk(), mk()
+                  FF(), LF()
                 }
               }
             }),
             unlockPointerKey: "winterGameJam",
-            middleScreenPopupContainerClassName: Wk.d
+            middleScreenPopupContainerClassName: sF.d
           })
         }({
           onPublish: () => {
-            ck.current("Holiday")
+            UF.current("Holiday")
           }
         })
       };
-      return (0, Qk.useEffect)((() => {
-        const kk = () => {
-          !0 === EG.j.getItem(OG) || KG.some((kk => null !== (0, aG.o)(kk))) || ak.NotificationProvider.hasPopup() || xk()
+      return (0, EF.useEffect)((() => {
+        const FF = () => {
+          !0 === Dy.g.getItem(Ky) || cy.some((FF => null !== (0, ny.m)(FF))) || IF.NotificationProvider.hasPopup() || ZF()
         };
-        let mk = setTimeout(kk, 0);
-        const Gk = () => {
-            clearTimeout(mk), mk = setTimeout(kk, 0)
+        let LF = setTimeout(FF, 0);
+        const yF = () => {
+            clearTimeout(LF), LF = setTimeout(FF, 0)
           },
-          Qk = (0, aG.K)(Gk),
-          ck = ak.NotificationProvider.subscribePopupChanges(Gk);
+          EF = (0, ny.I)(yF),
+          UF = IF.NotificationProvider.subscribePopupChanges(yF);
         return () => {
-          var kk;
-          clearTimeout(mk), Qk(), ck(), null === (kk = hk.current) || void 0 === kk || kk.tearDownNotification()
+          var FF;
+          clearTimeout(LF), EF(), UF(), null === (FF = VF.current) || void 0 === FF || FF.tearDownNotification()
         }
-      }), []), (0, Ek.jsxs)(Uk.d, {
+      }), []), (0, WF.jsxs)(eF.d, {
         className: "CodeEditorButton WinterGameJamButton",
-        ariaLabel: Gk("winterGameJam:button"),
-        onClick: xk,
-        children: [(0, Ek.jsx)(uk.c, {
+        ariaLabel: yF("winterGameJam:button"),
+        onClick: ZF,
+        children: [(0, WF.jsx)(PF.b, {
           name: "snowflake"
-        }), (0, Ek.jsx)("span", {
+        }), (0, WF.jsx)("span", {
           className: "WinterGameJamButtonLabel",
-          children: Gk("winterGameJam:button")
+          children: yF("winterGameJam:button")
         })]
       })
     }
-    var tG = Gk(780),
-      BG = Gk(2548),
-      NG = Gk(42146),
-      WG = Gk(5647);
-    const VG = (0, Qk.forwardRef)((function(kk, mk) {
+    var hy = yF(736),
+      zy = yF(2597),
+      By = yF(42276),
+      oy = yF(5620);
+    const sy = (0, EF.forwardRef)((function(FF, LF) {
       let {
-        value: Gk,
-        onChange: Qk,
-        onSubmit: hk,
-        placeholder: ck,
-        maxLength: xk,
-        rows: Hk = 2,
-        allowNewLines: Jk = !1,
-        onKeyDown: dk,
-        before: Zk
-      } = kk;
+        value: yF,
+        onChange: EF,
+        onSubmit: VF,
+        placeholder: UF,
+        maxLength: ZF,
+        rows: pF = 2,
+        allowNewLines: uF = !1,
+        onKeyDown: HF,
+        before: NF
+      } = FF;
       const {
-        t: jk
-      } = (0, Rk.F)(), Mk = "" !== Gk.trim(), nk = () => {
-        Mk && hk()
+        t: rF
+      } = (0, aF.H)(), AF = "" !== yF.trim(), CF = () => {
+        AF && VF()
       };
-      return (0, Ek.jsxs)("div", {
+      return (0, WF.jsxs)("div", {
         className: "PanelPromptInputRow",
-        children: [Zk, (0, Ek.jsx)("textarea", {
-          ref: mk,
+        children: [NF, (0, WF.jsx)("textarea", {
+          ref: LF,
           className: "PanelPromptInput",
-          value: Gk,
-          maxLength: xk,
-          rows: Hk,
-          placeholder: ck,
+          value: yF,
+          maxLength: ZF,
+          rows: pF,
+          placeholder: UF,
           spellCheck: !1,
           autoComplete: "off",
-          onChange: kk => {
-            Qk(Jk ? kk.target.value : kk.target.value.replace(/\r?\n/g, " "))
+          onChange: FF => {
+            EF(uF ? FF.target.value : FF.target.value.replace(/\r?\n/g, " "))
           },
-          onKeyDown: kk => {
-            kk.nativeEvent.isComposing || 229 === kk.nativeEvent.keyCode ? kk.stopPropagation() : "Escape" !== kk.key && (kk.stopPropagation(), null === dk || void 0 === dk || dk(kk), kk.defaultPrevented || "Enter" !== kk.key || Jk && kk.shiftKey || (kk.preventDefault(), nk()))
+          onKeyDown: FF => {
+            FF.nativeEvent.isComposing || 229 === FF.nativeEvent.keyCode ? FF.stopPropagation() : "Escape" !== FF.key && (FF.stopPropagation(), null === HF || void 0 === HF || HF(FF), FF.defaultPrevented || "Enter" !== FF.key || uF && FF.shiftKey || (FF.preventDefault(), CF()))
           }
-        }), (0, Ek.jsx)(Uk.d, {
+        }), (0, WF.jsx)(eF.d, {
           className: "PanelPromptSend",
-          disabled: !Mk,
-          onClick: nk,
-          ariaLabel: jk("codeEditorPanels:send"),
-          children: (0, Ek.jsx)(uk.c, {
+          disabled: !AF,
+          onClick: CF,
+          ariaLabel: rF("codeEditorPanels:send"),
+          children: (0, WF.jsx)(PF.b, {
             name: "arrow-up"
           })
         })]
       })
     }));
 
-    function zG(kk) {
+    function Sy(FF) {
       let {
-        inputRef: mk
-      } = kk;
+        inputRef: LF
+      } = FF;
       const {
-        t: Gk
-      } = (0, Rk.F)(), {
-        messages: hk,
-        reportedPlayers: ck,
-        channel: xk
-      } = (0, WG.p)(), [Hk, Jk] = (0, Qk.useState)(""), dk = (0, Qk.useRef)({
+        t: yF
+      } = (0, aF.H)(), {
+        messages: VF,
+        reportedPlayers: UF,
+        channel: ZF
+      } = (0, oy.n)(), [pF, uF] = (0, EF.useState)(""), HF = (0, EF.useRef)({
         stepsBack: 0,
         text: ""
       });
-      return (0, Ek.jsxs)("div", {
+      return (0, WF.jsxs)("div", {
         className: "CodeEditorChatPanel",
         "data-replay-redact": !0,
-        children: [(0, Ek.jsx)("div", {
+        children: [(0, WF.jsx)("div", {
           className: "CodeEditorChatHeader",
           "data-panel-drag": !0,
-          children: (0, Ek.jsx)("span", {
+          children: (0, WF.jsx)("span", {
             className: "CodeEditorChatTitle",
-            children: Gk("codeEditorChat:title")
+            children: yF("codeEditorChat:title")
           })
-        }), 0 === hk.length ? (0, Ek.jsx)("div", {
+        }), 0 === VF.length ? (0, WF.jsx)("div", {
           className: "CodeEditorChatEmpty",
-          children: Gk("codeEditorChat:empty")
-        }) : (0, Ek.jsx)("div", {
+          children: yF("codeEditorChat:empty")
+        }) : (0, WF.jsx)("div", {
           className: "ChatMessages CodeEditorChatMessages",
-          children: (0, Ek.jsx)(NG.d, {
-            messages: hk,
-            reportedPlayers: ck
+          children: (0, WF.jsx)(By.c, {
+            messages: VF,
+            reportedPlayers: UF
           })
-        }), (0, Ek.jsx)(VG, {
-          ref: mk,
-          value: Hk,
-          onChange: Jk,
+        }), (0, WF.jsx)(sy, {
+          ref: LF,
+          value: pF,
+          onChange: uF,
           onSubmit: () => {
-            (0, WG.l)(Hk), Jk(""), dk.current = {
+            (0, oy.l)(pF), uF(""), HF.current = {
               stepsBack: 0,
               text: ""
             }
           },
-          maxLength: Sk.Bc,
+          maxLength: kF.Fc,
           rows: 1,
-          placeholder: xk ? Gk("touchOnly" === (0, tG.b)() ? "codeEditorChat:channelPlaceholderTouch" : "codeEditorChat:channelPlaceholder", {
-            channel: xk.channelName
-          }) : Gk("codeEditorChat:placeholder"),
-          before: xk && (0, Ek.jsx)("button", {
+          placeholder: ZF ? yF("touchOnly" === (0, hy.c)() ? "codeEditorChat:channelPlaceholderTouch" : "codeEditorChat:channelPlaceholder", {
+            channel: ZF.channelName
+          }) : yF("codeEditorChat:placeholder"),
+          before: ZF && (0, WF.jsx)("button", {
             type: "button",
             className: "CodeEditorChatChannel",
             style: {
-              backgroundColor: xk.elementBgColor
+              backgroundColor: ZF.elementBgColor
             },
             onClick: () => {
-              WG.d.selectNextChannel(), mk.current.focus()
+              oy.d.selectNextChannel(), LF.current.focus()
             },
-            children: (0, Ek.jsx)(BG.d, {
-              text: xk.elementContent
+            children: (0, WF.jsx)(zy.b, {
+              text: ZF.elementContent
             })
           }),
-          onKeyDown: kk => {
-            const mk = Hk === dk.current.text;
-            if ("ArrowUp" !== kk.key && "ArrowDown" !== kk.key || !mk && "" !== Hk) "Tab" === kk.key && !kk.shiftKey && xk && (kk.preventDefault(), WG.d.selectNextChannel());
+          onKeyDown: FF => {
+            const LF = pF === HF.current.text;
+            if ("ArrowUp" !== FF.key && "ArrowDown" !== FF.key || !LF && "" !== pF) "Tab" === FF.key && !FF.shiftKey && ZF && (FF.preventDefault(), oy.d.selectNextChannel());
             else {
-              kk.preventDefault();
-              const Gk = mk ? dk.current.stepsBack : 0;
-              dk.current = (0, WG.i)(Gk + ("ArrowUp" === kk.key ? 1 : -1)), Jk(dk.current.text)
+              FF.preventDefault();
+              const yF = LF ? HF.current.stepsBack : 0;
+              HF.current = (0, oy.k)(yF + ("ArrowUp" === FF.key ? 1 : -1)), uF(HF.current.text)
             }
           }
         })]
       })
     }
-    var AG = Gk(19),
-      yG = Gk(2556),
-      FG = Gk(1553);
-    class fG {
-      constructor(kk, mk, Gk) {
-        this.measure = kk, this.apply = mk, this.now = Gk, this.last = null, this.resizedAt = -1 / 0, this.resizing = !1, this.stretchedAt = null
+    var ly = yF(15),
+      Oy = yF(2605),
+      jy = yF(1609);
+    class Yy {
+      constructor(FF, LF, yF) {
+        this.measure = FF, this.apply = LF, this.now = yF, this.last = null, this.resizedAt = -1 / 0, this.resizing = !1, this.stretchedAt = null
       }
       get rect() {
-        var kk, mk;
-        return null !== (kk = null === (mk = this.last) || void 0 === mk ? void 0 : mk.rect) && void 0 !== kk ? kk : null
+        var FF, LF;
+        return null !== (FF = null === (LF = this.last) || void 0 === LF ? void 0 : LF.rect) && void 0 !== FF ? FF : null
       }
       sync() {
-        const kk = function(kk) {
-          const mk = Math.round(kk.left),
-            Gk = Math.round(kk.top);
+        const FF = function(FF) {
+          const LF = Math.round(FF.left),
+            yF = Math.round(FF.top);
           return {
-            left: mk,
-            top: Gk,
-            width: Math.round(kk.right) - mk,
-            height: Math.round(kk.bottom) - Gk
+            left: LF,
+            top: yF,
+            width: Math.round(FF.right) - LF,
+            height: Math.round(FF.bottom) - yF
           }
         }(this.measure());
-        if (kk.width <= 0 || kk.height <= 0) return;
-        const mk = this.now(),
-          Gk = this.last;
-        let Qk = {
-          width: kk.width,
-          height: kk.height
+        if (FF.width <= 0 || FF.height <= 0) return;
+        const LF = this.now(),
+          yF = this.last;
+        let EF = {
+          width: FF.width,
+          height: FF.height
         };
-        null === Gk || kk.width === Gk.rect.width && kk.height === Gk.rect.height || (this.resizing = mk - this.resizedAt < 100, this.resizedAt = mk);
-        const hk = null !== Gk && this.resizing && mk - this.resizedAt < 100 && (kk.width !== Gk.bufferSize.width || kk.height !== Gk.bufferSize.height);
-        hk && (this.stretchedAt ??= mk), hk && mk - this.stretchedAt < 250 ? Qk = Gk.bufferSize : this.stretchedAt = null;
-        const ck = {
-          rect: kk,
-          bufferSize: Qk
+        null === yF || FF.width === yF.rect.width && FF.height === yF.rect.height || (this.resizing = LF - this.resizedAt < 100, this.resizedAt = LF);
+        const VF = null !== yF && this.resizing && LF - this.resizedAt < 100 && (FF.width !== yF.bufferSize.width || FF.height !== yF.bufferSize.height);
+        VF && (this.stretchedAt ??= LF), VF && LF - this.stretchedAt < 250 ? EF = yF.bufferSize : this.stretchedAt = null;
+        const UF = {
+          rect: FF,
+          bufferSize: EF
         };
-        var xk, Hk;
-        null !== Gk && (Hk = ck, (xk = Gk).rect.left === Hk.rect.left && xk.rect.top === Hk.rect.top && xk.rect.width === Hk.rect.width && xk.rect.height === Hk.rect.height && xk.bufferSize.width === Hk.bufferSize.width && xk.bufferSize.height === Hk.bufferSize.height) || (this.last = ck, this.apply(ck))
+        var ZF, pF;
+        null !== yF && (pF = UF, (ZF = yF).rect.left === pF.rect.left && ZF.rect.top === pF.rect.top && ZF.rect.width === pF.rect.width && ZF.rect.height === pF.rect.height && ZF.bufferSize.width === pF.bufferSize.width && ZF.bufferSize.height === pF.bufferSize.height) || (this.last = UF, this.apply(UF))
       }
       stop() {
         null !== this.last && (this.last = null, this.apply(null))
       }
     }
 
-    function rG(kk) {
+    function xy(FF) {
       const {
-        style: mk
+        style: LF
       } = document.documentElement;
-      for (const [Gk, Qk] of [
-          ["--worldViewLeft", null === kk || void 0 === kk ? void 0 : kk.left],
-          ["--worldViewTop", null === kk || void 0 === kk ? void 0 : kk.top],
-          ["--worldViewWidth", null === kk || void 0 === kk ? void 0 : kk.width],
-          ["--worldViewHeight", null === kk || void 0 === kk ? void 0 : kk.height]
-        ]) void 0 === Qk ? mk.removeProperty(Gk) : mk.setProperty(Gk, `${Qk}px`)
+      for (const [yF, EF] of [
+          ["--worldViewLeft", null === FF || void 0 === FF ? void 0 : FF.left],
+          ["--worldViewTop", null === FF || void 0 === FF ? void 0 : FF.top],
+          ["--worldViewWidth", null === FF || void 0 === FF ? void 0 : FF.width],
+          ["--worldViewHeight", null === FF || void 0 === FF ? void 0 : FF.height]
+        ]) void 0 === EF ? LF.removeProperty(yF) : LF.setProperty(yF, `${EF}px`)
     }
-    var sG = Gk(1542);
+    var Ty = yF(1591);
 
-    function kQ(kk) {
-      return (0, sG.v)().some((mk => mk !== kk))
-    }
-
-    function mQ(kk, mk) {
-      return kk.map((kk => mk ? String(kk) : kk.toFixed(1))).join(", ")
+    function iy(FF) {
+      return (0, Ty.r)().some((LF => LF !== FF))
     }
 
-    function GQ(kk) {
+    function dy(FF, LF) {
+      return FF.map((FF => LF ? String(FF) : FF.toFixed(1))).join(", ")
+    }
+
+    function FE(FF) {
       let {
-        freeCamera: mk,
-        picking: Gk,
-        hovered: hk
-      } = kk;
+        freeCamera: LF,
+        picking: yF,
+        hovered: VF
+      } = FF;
       const {
-        t: ck
-      } = (0, Rk.F)(), xk = (0, Qk.useRef)(null), Jk = (0, Qk.useRef)(null);
-      return (0, Qk.useEffect)((() => {
-        const kk = (kk, mk) => {
-            kk.textContent !== mk && (kk.textContent = mk)
+        t: UF
+      } = (0, aF.H)(), ZF = (0, EF.useRef)(null), uF = (0, EF.useRef)(null);
+      return (0, EF.useEffect)((() => {
+        const FF = (FF, LF) => {
+            FF.textContent !== LF && (FF.textContent = LF)
           },
-          Gk = () => {
-            const Gk = mk ? Hk.gameBridge.lookup("freeCameraPos", null) : null;
-            kk(xk.current, mQ(null !== Gk && void 0 !== Gk ? Gk : Hk.gameBridge.lookup("localPos", null), !1));
-            const Qk = Hk.gameBridge.lookup("targetedBlockPos", null);
-            kk(Jk.current, Qk ? mQ(Qk, !0) : "-")
+          yF = () => {
+            const yF = LF ? pF.gameBridge.lookup("freeCameraPos", null) : null;
+            FF(ZF.current, dy(null !== yF && void 0 !== yF ? yF : pF.gameBridge.lookup("localPos", null), !1));
+            const EF = pF.gameBridge.lookup("targetedBlockPos", null);
+            FF(uF.current, EF ? dy(EF, !0) : "-")
           };
-        return Gk(), (0, FG.U)(Gk)
-      }), [mk]), (0, Ek.jsxs)("div", {
+        return yF(), (0, jy.db)(yF)
+      }), [LF]), (0, WF.jsxs)("div", {
         className: "WorldPanelCoordinates",
-        children: [(0, Ek.jsx)("span", {
+        children: [(0, WF.jsx)("span", {
           className: "WorldPanelCoordsLabel",
-          children: ck(mk ? "codeEditorWorld:camera" : "codeEditorWorld:position")
-        }), (0, Ek.jsx)("span", {
-          ref: xk
-        }), (0, Ek.jsx)("span", {
+          children: UF(LF ? "codeEditorWorld:camera" : "codeEditorWorld:position")
+        }), (0, WF.jsx)("span", {
+          ref: ZF
+        }), (0, WF.jsx)("span", {
           className: "WorldPanelCoordsLabel",
-          children: ck("codeEditorWorld:lookingAt")
-        }), (0, Ek.jsx)("span", {
-          ref: Jk,
-          hidden: Gk
-        }), Gk && (0, Ek.jsxs)(Ek.Fragment, {
-          children: [(0, Ek.jsx)("span", {
-            children: hk ? mQ(hk.pos, !0) : "-"
-          }), hk && (0, Ek.jsx)("span", {
+          children: UF("codeEditorWorld:lookingAt")
+        }), (0, WF.jsx)("span", {
+          ref: uF,
+          hidden: yF
+        }), yF && (0, WF.jsxs)(WF.Fragment, {
+          children: [(0, WF.jsx)("span", {
+            children: VF ? dy(VF.pos, !0) : "-"
+          }), VF && (0, WF.jsx)("span", {
             className: "WorldPanelCoordsName",
-            children: hk.name
+            children: VF.name
           })]
         })]
       })
     }
-    var QQ = Gk(42598),
-      hQ = Gk(1931);
+    var LE = yF(42690),
+      yE = yF(1958);
 
-    function cQ(kk) {
-      const mk = kk.currentTarget.getBoundingClientRect();
+    function EE(FF) {
+      const LF = FF.currentTarget.getBoundingClientRect();
       return {
-        x: (kk.clientX - mk.left) / mk.width,
-        y: (kk.clientY - mk.top) / mk.height
+        x: (FF.clientX - LF.left) / LF.width,
+        y: (FF.clientY - LF.top) / LF.height
       }
     }
 
-    function xQ(kk) {
-      const [mk, Gk] = (0, Qk.useState)(!1), [hk, ck] = (0, Qk.useState)(null), xk = (0, Qk.useRef)(null);
-      (0, Qk.useEffect)((() => {
-        if (!mk) return;
-        let kk = null,
-          Gk = null,
-          Qk = 1 / 0;
-        const hk = (0, FG.S)((mk => {
-          Qk += mk;
-          const hk = xk.current;
-          if (hk === Gk && Qk < 100) return;
-          Gk = hk, Qk = 0;
-          const Jk = hk && Hk.gameBridge.lookup("blockAtViewPoint", hk);
-          var dk, Zk;
-          (dk = Jk) === (Zk = kk) || null !== dk && null !== Zk && dk.name === Zk.name && (0, QQ.h)(dk.pos, Zk.pos) && (0, QQ.h)(dk.normal, Zk.normal) || (kk = Jk, ck(Jk), Hk.gameBridge.send("setBlockHighlight", Jk))
+    function VE(FF) {
+      const [LF, yF] = (0, EF.useState)(!1), [VF, UF] = (0, EF.useState)(null), ZF = (0, EF.useRef)(null);
+      (0, EF.useEffect)((() => {
+        if (!LF) return;
+        let FF = null,
+          yF = null,
+          EF = 1 / 0;
+        const VF = (0, jy.Y)((LF => {
+          EF += LF;
+          const VF = ZF.current;
+          if (VF === yF && EF < 100) return;
+          yF = VF, EF = 0;
+          const uF = VF && pF.gameBridge.lookup("blockAtViewPoint", VF);
+          var HF, NF;
+          (HF = uF) === (NF = FF) || null !== HF && null !== NF && HF.name === NF.name && (0, LE.d)(HF.pos, NF.pos) && (0, LE.d)(HF.normal, NF.normal) || (FF = uF, UF(uF), pF.gameBridge.send("setBlockHighlight", uF))
         }));
         return () => {
-          hk(), null !== kk && Hk.gameBridge.send("setBlockHighlight", null), ck(null)
+          VF(), null !== FF && pF.gameBridge.send("setBlockHighlight", null), UF(null)
         }
-      }), [mk]);
-      const Jk = (0, Qk.useCallback)((() => {
-        Gk(!1)
+      }), [LF]);
+      const uF = (0, EF.useCallback)((() => {
+        yF(!1)
       }), []);
-      lG(mk, Jk);
-      const dk = Qk => {
-          if (!mk) return;
-          const hk = Hk.gameBridge.lookup("blockAtViewPoint", cQ(Qk));
-          null !== hk && (Gk(!1), kk(hk.pos))
+      ey(LF, uF);
+      const HF = EF => {
+          if (!LF) return;
+          const VF = pF.gameBridge.lookup("blockAtViewPoint", EE(EF));
+          null !== VF && (yF(!1), FF(VF.pos))
         },
-        Zk = mk ? (0, hQ.f)(dk, "pointerup") : null,
-        jk = {
-          onPointerDown: kk => {
-            null === Zk || void 0 === Zk || Zk.onPointerDown(kk)
+        NF = LF ? (0, yE.f)(HF, "pointerup") : null,
+        rF = {
+          onPointerDown: FF => {
+            null === NF || void 0 === NF || NF.onPointerDown(FF)
           },
-          onPointerMove: kk => {
-            xk.current = cQ(kk)
+          onPointerMove: FF => {
+            ZF.current = EE(FF)
           },
           onPointerLeave: () => {
-            xk.current = null
+            ZF.current = null
           },
-          onPointerUp: null === Zk || void 0 === Zk ? void 0 : Zk.onPointerUp,
-          onClick: kk => {
-            "pointerType" in kk.nativeEvent && "touch" === kk.nativeEvent.pointerType || dk(kk)
+          onPointerUp: null === NF || void 0 === NF ? void 0 : NF.onPointerUp,
+          onClick: FF => {
+            "pointerType" in FF.nativeEvent && "touch" === FF.nativeEvent.pointerType || HF(FF)
           }
         };
       return {
-        picking: mk,
-        setPicking: Gk,
-        hovered: hk,
-        slotHandlers: jk
+        picking: LF,
+        setPicking: yF,
+        hovered: VF,
+        slotHandlers: rF
       }
     }
 
-    function HQ(kk) {
-      Hk.gameBridge.send("setFreeCameraMovesFly", kk)
+    function UE(FF) {
+      pF.gameBridge.send("setFreeCameraMovesFly", FF)
     }
 
-    function JQ(kk) {
+    function ZE(FF) {
       let {
-        shown: mk,
-        inView: Gk,
-        setShown: xk,
-        canInsertCode: Hk,
-        unlock: Jk
-      } = kk;
+        shown: LF,
+        inView: yF,
+        setShown: ZF,
+        canInsertCode: pF,
+        unlock: uF
+      } = FF;
       const {
-        t: dk
-      } = (0, Rk.F)(), {
-        isTouchScreen: jk
-      } = (0, AG.o)(["isTouchScreen"]), Mk = (0, Qk.useRef)(null), nk = (0, Qk.useCallback)((() => {
-        var kk;
-        null === (kk = Mk.current.closest(".CodeEditorBg").querySelector(".cm-content")) || void 0 === kk || kk.focus()
+        t: HF
+      } = (0, aF.H)(), {
+        isTouchScreen: rF
+      } = (0, ly.k)(["isTouchScreen"]), AF = (0, EF.useRef)(null), CF = (0, EF.useCallback)((() => {
+        var FF;
+        null === (FF = AF.current.closest(".CodeEditorBg").querySelector(".cm-content")) || void 0 === FF || FF.focus()
       }), []), {
-        control: ek,
-        take: gk,
-        release: lk,
-        blocked: pk
-      } = function(kk, mk) {
-        const [Gk, hk] = (0, Qk.useState)("none"), xk = (0, Qk.useRef)("none"), [Hk, Jk] = (0, Qk.useState)(!1), dk = kk => {
-          xk.current = kk, hk(kk)
-        }, Zk = (0, Qk.useCallback)((() => {
-          const Gk = xk.current;
-          "none" !== Gk && (dk("none"), (0, sG.C)(mk.request), "mouse" === Gk && kk())
-        }), [kk, mk]), jk = (0, Qk.useCallback)((kk => {
-          kQ(mk.request) ? Jk(!0) : (dk("mouse" === kk && "touchOnly" !== (0, tG.b)() ? "mouse" : "touch"), (0, sG.y)(mk.request))
-        }), [mk]);
-        return (0, ck.h)("pointerLockUpdate", (kk => {
-          kk && "touch" === xk.current && "touchOnly" !== (0, tG.b)() ? dk("mouse") : kk || "mouse" !== xk.current || Zk()
-        })), (0, Qk.useEffect)((() => {
-          if (!Hk) return;
-          const kk = () => {
-            kQ(mk.request) || Jk(!1)
+        control: JF,
+        take: bF,
+        release: vF,
+        blocked: QF
+      } = function(FF, LF) {
+        const [yF, VF] = (0, EF.useState)("none"), ZF = (0, EF.useRef)("none"), [pF, uF] = (0, EF.useState)(!1), HF = FF => {
+          ZF.current = FF, VF(FF)
+        }, NF = (0, EF.useCallback)((() => {
+          const yF = ZF.current;
+          "none" !== yF && (HF("none"), (0, Ty.x)(LF.request), "mouse" === yF && FF())
+        }), [FF, LF]), rF = (0, EF.useCallback)((FF => {
+          iy(LF.request) ? uF(!0) : (HF("mouse" === FF && "touchOnly" !== (0, hy.c)() ? "mouse" : "touch"), (0, Ty.v)(LF.request))
+        }), [LF]);
+        return (0, UF.f)("pointerLockUpdate", (FF => {
+          FF && "touch" === ZF.current && "touchOnly" !== (0, hy.c)() ? HF("mouse") : FF || "mouse" !== ZF.current || NF()
+        })), (0, EF.useEffect)((() => {
+          if (!pF) return;
+          const FF = () => {
+            iy(LF.request) || uF(!1)
           };
-          return kk(), (0, sG.s)(kk)
-        }), [Hk, mk]), lG("none" !== Gk, Zk), (0, Qk.useEffect)((() => {
-          if ("none" === Gk) return;
-          const kk = kk => {
-            (0, gG.isTextEntry)(kk.target) && Zk()
+          return FF(), (0, Ty.m)(FF)
+        }), [pF, LF]), ey("none" !== yF, NF), (0, EF.useEffect)((() => {
+          if ("none" === yF) return;
+          const FF = FF => {
+            (0, Gy.isTextEntry)(FF.target) && NF()
           };
-          return document.addEventListener("focusin", kk), () => {
-            document.removeEventListener("focusin", kk)
+          return document.addEventListener("focusin", FF), () => {
+            document.removeEventListener("focusin", FF)
           }
-        }), [Gk, Zk]), (0, Qk.useEffect)((() => (document.addEventListener("pointerlockerror", Zk), () => {
-          document.removeEventListener("pointerlockerror", Zk)
-        })), [Zk]), (0, Qk.useEffect)((() => () => {
-          "none" !== xk.current && mk.wanted() && (0, sG.C)(mk.request)
-        }), [mk]), {
-          control: Gk,
-          take: jk,
-          release: Zk,
-          blocked: Hk
+        }), [yF, NF]), (0, EF.useEffect)((() => (document.addEventListener("pointerlockerror", NF), () => {
+          document.removeEventListener("pointerlockerror", NF)
+        })), [NF]), (0, EF.useEffect)((() => () => {
+          "none" !== ZF.current && LF.wanted() && (0, Ty.x)(LF.request)
+        }), [LF]), {
+          control: yF,
+          take: rF,
+          release: NF,
+          blocked: pF
         }
-      }(nk, Jk), qk = (0, Sm.i)(um.e);
-      (0, Qk.useEffect)((() => {
-        "touch" !== ek || "shown" !== mk || qk ? "none" === ek && "expanded" === mk && xk("shown") : xk("expanded")
-      }), [ek, qk]),
-      function(kk, mk, Gk) {
-        const hk = (0, Qk.useRef)(mk);
-        hk.current = mk;
-        const ck = (0, Qk.useRef)(null);
-        (0, Qk.useLayoutEffect)((() => {
-          if (!Gk) return;
-          const mk = new fG((() => kk.current.getBoundingClientRect()), (kk => {
-            var mk;
-            "none" !== hk.current && rG(null !== (mk = null === kk || void 0 === kk ? void 0 : kk.rect) && void 0 !== mk ? mk : null), (0, FG.Z)().setGameView(kk)
+      }(CF, uF), MF = (0, XL.l)(kL.d);
+      (0, EF.useEffect)((() => {
+        "touch" !== JF || "shown" !== LF || MF ? "none" === JF && "expanded" === LF && ZF("shown") : ZF("expanded")
+      }), [JF, MF]),
+      function(FF, LF, yF) {
+        const VF = (0, EF.useRef)(LF);
+        VF.current = LF;
+        const UF = (0, EF.useRef)(null);
+        (0, EF.useLayoutEffect)((() => {
+          if (!yF) return;
+          const LF = new Yy((() => FF.current.getBoundingClientRect()), (FF => {
+            var LF;
+            "none" !== VF.current && xy(null !== (LF = null === FF || void 0 === FF ? void 0 : FF.rect) && void 0 !== LF ? LF : null), (0, jy.kb)().setGameView(FF)
           }), (() => performance.now()));
-          ck.current = mk, mk.sync();
-          const Qk = (0, FG.Q)((() => {
-            mk.sync()
+          UF.current = LF, LF.sync();
+          const EF = (0, jy.U)((() => {
+            LF.sync()
           }));
           return () => {
-            Qk(), AG.b.set({
+            EF(), ly.b.set({
               worldPanelHud: null
-            }), mk.stop(), ck.current = null
+            }), LF.stop(), UF.current = null
           }
-        }), [kk, Gk]), (0, Qk.useLayoutEffect)((() => {
-          const kk = ck.current;
-          kk && (kk.sync(), rG("none" === mk ? null : kk.rect), AG.b.set({
-            worldPanelHud: mk
+        }), [FF, yF]), (0, EF.useLayoutEffect)((() => {
+          const FF = UF.current;
+          FF && (FF.sync(), xy("none" === LF ? null : FF.rect), ly.b.set({
+            worldPanelHud: LF
           }))
-        }), [mk, Gk])
-      }(Mk, "touch" === ek ? "touchControls" : "none", Gk), (0, Qk.useEffect)((() => {
-        Gk || lk()
-      }), [Gk, lk]);
+        }), [LF, yF])
+      }(AF, "touch" === JF ? "touchControls" : "none", yF), (0, EF.useEffect)((() => {
+        yF || vF()
+      }), [yF, vF]);
       const {
-        picking: Pk,
-        setPicking: Lk,
-        hovered: ik,
+        picking: RF,
+        setPicking: qF,
+        hovered: gF,
         slotHandlers: {
-          onPointerDown: Ik,
-          ...Tk
+          onPointerDown: fF,
+          ...tF
         }
-      } = xQ((kk => {
-        hk.l.Ij("CodeEditorInsertText", {
-          text: `[${kk.join(", ")}]`,
-          focus: !jk
-        }), (0, um.e)() && xk("hidden")
-      })), vk = function() {
+      } = VE((FF => {
+        VF.j.Hr("CodeEditorInsertText", {
+          text: `[${FF.join(", ")}]`,
+          focus: !rF
+        }), (0, kL.d)() && ZF("hidden")
+      })), XF = function() {
         const {
-          allowed: kk,
-          movesFly: mk
-        } = (0, Zk.l)("freeCamera"), Gk = (0, Qk.useRef)(mk), hk = (0, Qk.useRef)(mk);
-        return hk.current !== mk && (hk.current = mk, Gk.current = mk), (0, Qk.useEffect)((() => () => {
-          Gk.current && HQ(!1)
+          allowed: FF,
+          movesFly: LF
+        } = (0, NF.i)("freeCamera"), yF = (0, EF.useRef)(LF), VF = (0, EF.useRef)(LF);
+        return VF.current !== LF && (VF.current = LF, yF.current = LF), (0, EF.useEffect)((() => () => {
+          yF.current && UE(!1)
         }), []), {
-          allowed: kk,
-          on: mk,
+          allowed: FF,
+          on: LF,
           toggle: () => {
-            Gk.current = !mk, HQ(!mk)
+            yF.current = !LF, UE(!LF)
           }
         }
-      }(), Sk = (0, Xk.n)("hideCoordinates"), Dk = (0, Zk.l)("localPlayerAlive"), ak = !Dk || pk;
-      (0, Qk.useEffect)((() => {
-        Dk || lk()
-      }), [Dk, lk]), (0, Qk.useEffect)((() => {
-        !ak && Hk && Gk || Lk(!1)
-      }), [ak, Hk, Gk, Lk]);
-      const wk = vk.on ? Uk.k : Uk.d,
-        Yk = Pk ? Uk.k : Uk.d;
-      return (0, Ek.jsxs)("div", {
+      }(), kF = (0, GF.j)("hideCoordinates"), nF = (0, NF.i)("localPlayerAlive"), IF = !nF || QF;
+      (0, EF.useEffect)((() => {
+        nF || vF()
+      }), [nF, vF]), (0, EF.useEffect)((() => {
+        !IF && pF && yF || qF(!1)
+      }), [IF, pF, yF, qF]);
+      const DF = XF.on ? eF.i : eF.d,
+        KF = RF ? eF.i : eF.d;
+      return (0, WF.jsxs)("div", {
         className: "WorldPanel",
-        children: [(0, Ek.jsxs)("div", {
+        children: [(0, WF.jsxs)("div", {
           className: "WorldPanelHeader",
           "data-panel-drag": !0,
-          children: [(0, Ek.jsx)("span", {
+          children: [(0, WF.jsx)("span", {
             className: "WorldPanelTitle",
-            children: dk("codeEditorWorld:title")
-          }), "touch" === ek && !qk && (0, Ek.jsx)(Uk.d, {
+            children: HF("codeEditorWorld:title")
+          }), "touch" === JF && !MF && (0, WF.jsx)(eF.d, {
             className: "WorldPanelButton",
-            onClick: lk,
-            children: dk("codeEditorWorld:backToCode")
-          }), !ak && vk.allowed && !jk && (0, Ek.jsx)(uG.h, {
-            tooltipInner: dk("codeEditorWorld:freeCameraTooltip"),
+            onClick: vF,
+            children: HF("codeEditorWorld:backToCode")
+          }), !IF && XF.allowed && !rF && (0, WF.jsx)(ky.e, {
+            tooltipInner: HF("codeEditorWorld:freeCameraTooltip"),
             hoverOnly: !0,
-            children: (0, Ek.jsx)(wk, {
+            children: (0, WF.jsx)(DF, {
               className: "WorldPanelButton",
-              ariaPressed: vk.on,
-              ariaLabel: dk("codeEditorWorld:freeCamera"),
-              onClick: vk.toggle,
-              children: (0, Ek.jsx)(uk.c, {
+              ariaPressed: XF.on,
+              ariaLabel: HF("codeEditorWorld:freeCamera"),
+              onClick: XF.toggle,
+              children: (0, WF.jsx)(PF.b, {
                 name: "video"
               })
             })
-          }), !ak && Hk && (0, Ek.jsx)(uG.h, {
-            tooltipInner: dk("codeEditorWorld:pickTooltip"),
+          }), !IF && pF && (0, WF.jsx)(ky.e, {
+            tooltipInner: HF("codeEditorWorld:pickTooltip"),
             hoverOnly: !0,
-            children: (0, Ek.jsxs)(Yk, {
+            children: (0, WF.jsxs)(KF, {
               className: "WorldPanelButton",
-              ariaPressed: Pk,
+              ariaPressed: RF,
               onClick: () => {
-                lk(), Lk(!Pk)
+                vF(), qF(!RF)
               },
-              children: [(0, Ek.jsx)(uk.c, {
+              children: [(0, WF.jsx)(PF.b, {
                 name: "crosshairs"
-              }), dk("codeEditorWorld:pick")]
+              }), HF("codeEditorWorld:pick")]
             })
           })]
-        }), !Sk && (0, Ek.jsx)(GQ, {
-          freeCamera: vk.on,
-          picking: Pk,
-          hovered: ik
-        }), (0, Ek.jsxs)("div", {
-          ref: Mk,
-          className: Ck()("WorldPanelSlot", {
-            TouchControl: "touch" === ek,
-            Picking: Pk
+        }), !kF && (0, WF.jsx)(FE, {
+          freeCamera: XF.on,
+          picking: RF,
+          hovered: gF
+        }), (0, WF.jsxs)("div", {
+          ref: AF,
+          className: wF()("WorldPanelSlot", {
+            TouchControl: "touch" === JF,
+            Picking: RF
           }),
-          onPointerDown: kk => {
-            0 !== kk.button || ak || Pk || gk(kk.pointerType), Ik(kk)
+          onPointerDown: FF => {
+            0 !== FF.button || IF || RF || bF(FF.pointerType), fF(FF)
           },
-          ...Tk,
-          children: [!ak && !Pk && (0, Ek.jsx)("div", {
+          ...tF,
+          children: [!IF && !RF && (0, WF.jsx)("div", {
             className: "WorldPanelCrosshair",
             children: "+"
-          }), !ak && "touch" !== ek && (0, Ek.jsxs)("div", {
+          }), !IF && "touch" !== JF && (0, WF.jsxs)("div", {
             className: "WorldPanelHint",
-            children: [Pk && dk(jk ? "codeEditorWorld:tapToPick" : "codeEditorWorld:clickToPick"), !Pk && "none" === ek && !vk.on && dk(jk ? "codeEditorWorld:tapToPlay" : "codeEditorWorld:clickToPlay"), !Pk && "none" === ek && vk.on && dk("codeEditorWorld:clickToFly"), "mouse" === ek && (0, Ek.jsxs)(Ek.Fragment, {
-              children: [(0, Ek.jsx)(yG.c, {
+            children: [RF && HF(rF ? "codeEditorWorld:tapToPick" : "codeEditorWorld:clickToPick"), !RF && "none" === JF && !XF.on && HF(rF ? "codeEditorWorld:tapToPlay" : "codeEditorWorld:clickToPlay"), !RF && "none" === JF && XF.on && HF("codeEditorWorld:clickToFly"), "mouse" === JF && (0, WF.jsxs)(WF.Fragment, {
+              children: [(0, WF.jsx)(Oy.c, {
                 noaAction: "OpenLobbyLeaderboard"
-              }), dk("codeEditorWorld:backToCode")]
+              }), HF("codeEditorWorld:backToCode")]
             })]
-          }), ak && (0, Ek.jsxs)("div", {
+          }), IF && (0, WF.jsxs)("div", {
             className: "WorldPanelWaiting",
-            children: [(0, Ek.jsx)("span", {
-              children: dk(Dk ? "codeEditorWorld:gameWaiting" : "codeEditorWorld:died")
-            }), (0, Ek.jsx)(Uk.d, {
-              onClick: UG.h,
-              children: dk("codeEditorWorld:toGame")
+            children: [(0, WF.jsx)("span", {
+              children: HF(nF ? "codeEditorWorld:gameWaiting" : "codeEditorWorld:died")
+            }), (0, WF.jsx)(eF.d, {
+              onClick: Jy.f,
+              children: HF("codeEditorWorld:toGame")
             })]
           })]
         })]
       })
     }
-    var dQ = Gk(5066),
-      ZQ = Gk(4786),
-      jQ = Gk(42605),
-      MQ = Gk(42611);
+    var pE = yF(5022),
+      uE = yF(4756),
+      HE = yF(42693),
+      NE = yF(42700);
 
-    function nQ(kk) {
-      return "notStarted" === kk.verdict || "failed" === kk.verdict || "notRun" === kk.verdict
+    function rE(FF) {
+      return "notStarted" === FF.verdict || "failed" === FF.verdict || "notRun" === FF.verdict
     }
 
-    function eQ(kk, mk) {
-      return "pending" === mk.verdict ? kk("codeEditorConsole:blockRunPending", {
-        n: mk.id
-      }) : "failed" === mk.verdict ? kk("codeEditorConsole:blockRunFailed", {
-        n: mk.id
-      }) : "notRun" === mk.verdict ? void 0 === mk.reason ? kk("codeEditorConsole:blockRunNotRun", {
-        n: mk.id
-      }) : kk("codeEditorConsole:blockRunNotRunBecause", {
-        n: mk.id,
-        reason: mk.reason
-      }) : kk("codeEditorConsole:blockRunRan", {
-        n: mk.id
+    function AE(FF, LF) {
+      return "pending" === LF.verdict ? FF("codeEditorConsole:blockRunPending", {
+        n: LF.id
+      }) : "failed" === LF.verdict ? FF("codeEditorConsole:blockRunFailed", {
+        n: LF.id
+      }) : "notRun" === LF.verdict ? void 0 === LF.reason ? FF("codeEditorConsole:blockRunNotRun", {
+        n: LF.id
+      }) : FF("codeEditorConsole:blockRunNotRunBecause", {
+        n: LF.id,
+        reason: LF.reason
+      }) : FF("codeEditorConsole:blockRunRan", {
+        n: LF.id
       })
     }
 
-    function XQ(kk, mk) {
-      return "pending" === mk.verdict ? kk("codeEditorConsole:runPending", {
-        n: mk.id
-      }) : nQ(mk) ? kk("failed" === mk.verdict ? "codeEditorConsole:runFailed" : "codeEditorConsole:runNotStarted", {
-        n: mk.id
-      }) : "unchanged" === mk.verdict ? kk("codeEditorConsole:runUnchanged", {
-        n: mk.id
-      }) : mk.callbacks.length > 0 ? kk("codeEditorConsole:runRunning", {
-        n: mk.id,
-        callbacks: mk.callbacks.join(", ")
-      }) : kk("codeEditorConsole:runRunningNoCallbacks", {
-        n: mk.id
+    function CE(FF, LF) {
+      return "pending" === LF.verdict ? FF("codeEditorConsole:runPending", {
+        n: LF.id
+      }) : rE(LF) ? FF("failed" === LF.verdict ? "codeEditorConsole:runFailed" : "codeEditorConsole:runNotStarted", {
+        n: LF.id
+      }) : "unchanged" === LF.verdict ? FF("codeEditorConsole:runUnchanged", {
+        n: LF.id
+      }) : LF.callbacks.length > 0 ? FF("codeEditorConsole:runRunning", {
+        n: LF.id,
+        callbacks: LF.callbacks.join(", ")
+      }) : FF("codeEditorConsole:runRunningNoCallbacks", {
+        n: LF.id
       })
     }
-    const UQ = (0, Qk.memo)((function(kk) {
+    const JE = (0, EF.memo)((function(FF) {
       let {
-        entry: mk,
-        goToLine: Gk
-      } = kk;
+        entry: LF,
+        goToLine: yF
+      } = FF;
       const {
-        t: hk
-      } = (0, Rk.F)(), [ck, xk] = (0, Qk.useState)(!1), Hk = (0, qm.l)(mk.kind), {
-        location: Jk
-      } = mk;
-      return (0, Ek.jsxs)("div", {
-        className: Ck()("ConsoleRow", {
-          ConsoleRowError: Hk,
-          ConsoleRowNotice: "notice" === mk.kind,
-          ConsoleRowResult: "result" === mk.kind
+        t: VF
+      } = (0, aF.H)(), [UF, ZF] = (0, EF.useState)(!1), pF = (0, QL.n)(LF.kind), {
+        location: uF
+      } = LF;
+      return (0, WF.jsxs)("div", {
+        className: wF()("ConsoleRow", {
+          ConsoleRowError: pF,
+          ConsoleRowNotice: "notice" === LF.kind,
+          ConsoleRowResult: "result" === LF.kind
         }),
-        children: [(0, Ek.jsxs)("div", {
+        children: [(0, WF.jsxs)("div", {
           className: "ConsoleRowMain",
-          children: [void 0 !== mk.callback && (0, Ek.jsx)("span", {
+          children: [void 0 !== LF.callback && (0, WF.jsx)("span", {
             className: "ConsoleRowCallback",
-            children: mk.callback
-          }), (0, Ek.jsx)("span", {
+            children: LF.callback
+          }), (0, WF.jsx)("span", {
             className: "ConsoleRowText",
-            children: Hk ? (0, jQ.c)(mk.text, void 0, void 0 === mk.callback).text : mk.text
-          }), mk.count > 1 && (0, Ek.jsxs)("span", {
+            children: pF ? (0, HE.b)(LF.text, void 0, void 0 === LF.callback).text : LF.text
+          }), LF.count > 1 && (0, WF.jsxs)("span", {
             className: "ConsoleRowCount",
-            "aria-label": hk("codeEditorConsole:repeats", {
-              count: mk.count
+            "aria-label": VF("codeEditorConsole:repeats", {
+              count: LF.count
             }),
-            children: ["\xd7", mk.count]
-          }), Jk && (0, Ek.jsx)("button", {
+            children: ["\xd7", LF.count]
+          }), uF && (0, WF.jsx)("button", {
             type: "button",
             className: "ConsoleRowLine",
-            "aria-label": mk.codeBlock ? hk("codeEditorConsole:goToBlockLine", {
-              line: Jk.line
-            }) : hk("codeEditorConsole:goToLine", {
-              path: Jk.path,
-              line: Jk.line
+            "aria-label": LF.codeBlock ? VF("codeEditorConsole:goToBlockLine", {
+              line: uF.line
+            }) : VF("codeEditorConsole:goToLine", {
+              path: uF.path,
+              line: uF.line
             }),
             onClick: () => {
-              Gk(Jk)
+              yF(uF)
             },
-            children: mk.codeBlock ? hk("codeEditorConsole:blockLine", {
-              line: Jk.line
-            }) : `${Jk.path}:${Jk.line}`
-          }), Hk && (0, Ek.jsx)("button", {
+            children: LF.codeBlock ? VF("codeEditorConsole:blockLine", {
+              line: uF.line
+            }) : `${uF.path}:${uF.line}`
+          }), pF && (0, WF.jsx)("button", {
             type: "button",
             className: "ConsoleRowDetails",
-            "aria-expanded": ck,
+            "aria-expanded": UF,
             onClick: () => {
-              xk(!ck)
+              ZF(!UF)
             },
-            children: hk(ck ? "codeEditorConsole:hideDetails" : "codeEditorConsole:showDetails")
+            children: VF(UF ? "codeEditorConsole:hideDetails" : "codeEditorConsole:showDetails")
           })]
-        }), ck && (0, Ek.jsx)("pre", {
+        }), UF && (0, WF.jsx)("pre", {
           className: "ConsoleRowRaw",
-          children: mk.text
+          children: LF.text
         })]
       })
     }));
 
-    function gQ(kk) {
-      var mk;
+    function GE(FF) {
+      var LF;
       let {
-        state: Gk,
-        filter: hk,
-        codeBlock: ck,
-        goToLine: xk
-      } = kk;
+        state: yF,
+        filter: VF,
+        codeBlock: UF,
+        goToLine: ZF
+      } = FF;
       const {
-        t: Hk
-      } = (0, Rk.F)(), Jk = (0, Qk.useRef)(null), dk = (0, Qk.useRef)(!0), Zk = (0, Qk.useRef)(0);
-      (0, Qk.useLayoutEffect)((() => {
-        const kk = Jk.current;
-        dk.current && (kk.scrollTop = kk.scrollHeight)
-      }), [Gk.entries, Gk.runs, hk]), (0, Qk.useEffect)((() => {
-        const kk = Jk.current,
-          mk = new ResizeObserver((() => {
-            dk.current && (kk.scrollTop = kk.scrollHeight)
+        t: pF
+      } = (0, aF.H)(), uF = (0, EF.useRef)(null), HF = (0, EF.useRef)(!0), NF = (0, EF.useRef)(0);
+      (0, EF.useLayoutEffect)((() => {
+        const FF = uF.current;
+        HF.current && (FF.scrollTop = FF.scrollHeight)
+      }), [yF.entries, yF.runs, VF]), (0, EF.useEffect)((() => {
+        const FF = uF.current,
+          LF = new ResizeObserver((() => {
+            HF.current && (FF.scrollTop = FF.scrollHeight)
           }));
-        return mk.observe(kk), () => {
-          mk.disconnect()
+        return LF.observe(FF), () => {
+          LF.disconnect()
         }
       }), []);
-      const jk = new Map;
-      for (const Qk of Gk.entries) {
-        if (!(0, MQ.e)(Qk, hk)) continue;
-        const kk = jk.get(Qk.runId);
-        kk ? kk.push(Qk) : jk.set(Qk.runId, [Qk])
+      const rF = new Map;
+      for (const EF of yF.entries) {
+        if (!(0, NE.c)(EF, VF)) continue;
+        const FF = rF.get(EF.runId);
+        FF ? FF.push(EF) : rF.set(EF.runId, [EF])
       }
-      const Mk = kk => (0, Ek.jsx)(UQ, {
-        entry: kk,
-        goToLine: xk
-      }, kk.id);
-      return (0, Ek.jsx)("div", {
+      const AF = FF => (0, WF.jsx)(JE, {
+        entry: FF,
+        goToLine: ZF
+      }, FF.id);
+      return (0, WF.jsx)("div", {
         className: "ConsoleListView",
-        children: (0, Ek.jsxs)("div", {
-          ref: Jk,
+        children: (0, WF.jsxs)("div", {
+          ref: uF,
           className: "ConsoleList",
-          onScroll: kk => {
-            const mk = kk.currentTarget,
-              Gk = mk.scrollTop < Zk.current;
-            Zk.current = mk.scrollTop, dk.current = mk.scrollHeight - mk.scrollTop - mk.clientHeight < 8 || dk.current && !Gk
+          onScroll: FF => {
+            const LF = FF.currentTarget,
+              yF = LF.scrollTop < NF.current;
+            NF.current = LF.scrollTop, HF.current = LF.scrollHeight - LF.scrollTop - LF.clientHeight < 8 || HF.current && !yF
           },
-          children: [(null !== (mk = jk.get(0)) && void 0 !== mk ? mk : []).map(Mk), Gk.runs.map((kk => {
-            var mk;
-            return (0, Ek.jsxs)(Qk.Fragment, {
-              children: [(0, Ek.jsx)("div", {
-                className: Ck()("ConsoleRunDivider", {
-                  ConsoleRunFailed: nQ(kk)
+          children: [(null !== (LF = rF.get(0)) && void 0 !== LF ? LF : []).map(AF), yF.runs.map((FF => {
+            var LF;
+            return (0, WF.jsxs)(EF.Fragment, {
+              children: [(0, WF.jsx)("div", {
+                className: wF()("ConsoleRunDivider", {
+                  ConsoleRunFailed: rE(FF)
                 }),
-                children: ck ? eQ(Hk, kk) : XQ(Hk, kk)
-              }), (null !== (mk = jk.get(kk.id)) && void 0 !== mk ? mk : []).map(Mk)]
-            }, kk.id)
+                children: UF ? AE(pF, FF) : CE(pF, FF)
+              }), (null !== (LF = rF.get(FF.id)) && void 0 !== LF ? LF : []).map(AF)]
+            }, FF.id)
           }))]
         })
       })
     }
 
-    function lQ(kk) {
+    function eE(FF) {
       let {
-        store: mk,
-        codeBlock: Gk,
-        run: hk,
-        goToLine: ck
-      } = kk;
+        store: LF,
+        codeBlock: yF,
+        run: VF,
+        goToLine: UF
+      } = FF;
       const {
-        t: xk
-      } = (0, Rk.F)(), Hk = (0, ZQ.e)(mk), [Jk, dk] = (0, Qk.useState)("all"), Zk = 0 === Hk.entries.length && 0 === Hk.runs.length;
-      return (0, Ek.jsxs)("div", {
+        t: ZF
+      } = (0, aF.H)(), pF = (0, uE.e)(LF), [uF, HF] = (0, EF.useState)("all"), NF = 0 === pF.entries.length && 0 === pF.runs.length;
+      return (0, WF.jsxs)("div", {
         className: "CodeEditorConsolePanel",
         "data-replay-redact": !0,
-        children: [(0, Ek.jsxs)("div", {
+        children: [(0, WF.jsxs)("div", {
           className: "CodeEditorConsoleHeader",
           "data-panel-drag": !0,
-          children: [(0, Ek.jsx)("span", {
+          children: [(0, WF.jsx)("span", {
             className: "CodeEditorConsoleTitle",
-            children: xk("codeEditorConsole:title")
-          }), hk && (0, Ek.jsx)(uG.h, {
-            tooltipInner: xk(Gk ? "codeEditorConsole:blockRunTooltip" : "codeEditorConsole:runTooltip"),
+            children: ZF("codeEditorConsole:title")
+          }), VF && (0, WF.jsx)(ky.e, {
+            tooltipInner: ZF(yF ? "codeEditorConsole:blockRunTooltip" : "codeEditorConsole:runTooltip"),
             hoverOnly: !0,
-            children: (0, Ek.jsxs)(Uk.k, {
+            children: (0, WF.jsxs)(eF.i, {
               className: "CodeEditorConsoleButton",
-              onClick: hk,
-              children: [(0, Ek.jsx)(uk.c, {
+              onClick: VF,
+              children: [(0, WF.jsx)(PF.b, {
                 name: "play"
-              }), xk("codeEditorConsole:run")]
+              }), ZF("codeEditorConsole:run")]
             })
-          }), (0, Ek.jsx)(uG.h, {
-            tooltipInner: xk("codeEditorConsole:clearTooltip"),
+          }), (0, WF.jsx)(ky.e, {
+            tooltipInner: ZF("codeEditorConsole:clearTooltip"),
             hoverOnly: !0,
-            children: (0, Ek.jsx)(Uk.d, {
+            children: (0, WF.jsx)(eF.d, {
               className: "CodeEditorConsoleButton",
-              ariaLabel: xk("codeEditorConsole:clear"),
+              ariaLabel: ZF("codeEditorConsole:clear"),
               onClick: () => {
-                mk.clear()
+                LF.clear()
               },
-              children: (0, Ek.jsx)(uk.c, {
+              children: (0, WF.jsx)(PF.b, {
                 name: "trash-can"
               })
             })
           })]
-        }), (0, Ek.jsx)("div", {
+        }), (0, WF.jsx)("div", {
           className: "CodeEditorConsoleFilters",
-          children: (0, Ek.jsx)(dQ.d, {
+          children: (0, WF.jsx)(pE.b, {
             options: [{
               value: "all",
-              label: xk("codeEditorConsole:filterAll")
+              label: ZF("codeEditorConsole:filterAll")
             }, {
               value: "errors",
-              label: xk("codeEditorConsole:filterErrors")
+              label: ZF("codeEditorConsole:filterErrors")
             }, {
               value: "logs",
-              label: xk("codeEditorConsole:filterLogs")
+              label: ZF("codeEditorConsole:filterLogs")
             }],
-            value: Jk,
-            onChange: dk,
-            ariaLabel: xk("codeEditorConsole:filterLabel"),
+            value: uF,
+            onChange: HF,
+            ariaLabel: ZF("codeEditorConsole:filterLabel"),
             keepsFocus: !0
           })
-        }), Zk && (0, Ek.jsx)("div", {
+        }), NF && (0, WF.jsx)("div", {
           className: "CodeEditorConsoleEmpty",
-          children: xk(hk ? Gk ? "codeEditorConsole:blockEmpty" : "codeEditorConsole:empty" : "codeEditorConsole:emptyViewOnly")
-        }), !Zk && (0, Ek.jsx)(gQ, {
-          state: Hk,
-          filter: Jk,
-          codeBlock: Gk,
-          goToLine: ck
+          children: ZF(VF ? yF ? "codeEditorConsole:blockEmpty" : "codeEditorConsole:empty" : "codeEditorConsole:emptyViewOnly")
+        }), !NF && (0, WF.jsx)(GE, {
+          state: pF,
+          filter: uF,
+          codeBlock: yF,
+          goToLine: UF
         })]
       })
     }
-    var pQ = Gk(42613);
+    var bE = yF(42708);
 
-    function qQ(kk) {
+    function vE(FF) {
       let {
-        store: mk,
-        codeBlock: Gk,
-        run: hk,
-        goToLine: ck
-      } = kk;
-      const [xk, Hk] = (0, im.y)(im.l), Jk = null !== mk && xk, dk = (0, Qk.useCallback)((() => {
-        Hk(!0), Fm("console")
-      }), [Hk]), Zk = (0, Qk.useCallback)((() => {
-        Hk(!1)
-      }), [Hk]), jk = (0, Qk.useCallback)((() => {
-        xk ? Zk() : dk()
-      }), [xk, Zk, dk]);
-      (0, Qk.useEffect)((() => {
-        if (null !== mk) return function(kk, mk, Gk) {
-          var Qk, hk;
-          if (!mk) {
-            let kk = 0;
-            return pQ.d.subscribeErrors((mk => {
+        store: LF,
+        codeBlock: yF,
+        run: VF,
+        goToLine: UF
+      } = FF;
+      const [ZF, pF] = (0, gL.z)(gL.l), uF = null !== LF && ZF, HF = (0, EF.useCallback)((() => {
+        pF(!0), jL("console")
+      }), [pF]), NF = (0, EF.useCallback)((() => {
+        pF(!1)
+      }), [pF]), rF = (0, EF.useCallback)((() => {
+        ZF ? NF() : HF()
+      }), [ZF, NF, HF]);
+      (0, EF.useEffect)((() => {
+        if (null !== LF) return function(FF, LF, yF) {
+          var EF, VF;
+          if (!LF) {
+            let FF = 0;
+            return bE.h.subscribeErrors((LF => {
               let {
-                mine: Qk,
-                runId: hk
-              } = mk;
-              Qk && hk !== kk && !(0, um.e)() && (kk = hk, Gk())
+                mine: EF,
+                runId: VF
+              } = LF;
+              EF && VF !== FF && !(0, kL.d)() && (FF = VF, yF())
             }))
           }
-          let ck = null !== (Qk = null === (hk = kk.getState().runs.at(-1)) || void 0 === hk ? void 0 : hk.id) && void 0 !== Qk ? Qk : 0;
-          return kk.subscribe((() => {
-            const mk = kk.getState().runs.at(-1);
-            "failed" !== (null === mk || void 0 === mk ? void 0 : mk.verdict) || mk.id === ck || (0, um.e)() || (ck = mk.id, Gk())
+          let UF = null !== (EF = null === (VF = FF.getState().runs.at(-1)) || void 0 === VF ? void 0 : VF.id) && void 0 !== EF ? EF : 0;
+          return FF.subscribe((() => {
+            const LF = FF.getState().runs.at(-1);
+            "failed" !== (null === LF || void 0 === LF ? void 0 : LF.verdict) || LF.id === UF || (0, kL.d)() || (UF = LF.id, yF())
           }))
-        }(mk, Gk, dk)
-      }), [mk, Gk, dk]);
-      const Mk = (0, Qk.useCallback)((kk => {
+        }(LF, yF, HF)
+      }), [LF, yF, HF]);
+      const AF = (0, EF.useCallback)((FF => {
         let {
-          path: mk,
-          line: Gk,
-          column: Qk
-        } = kk;
-        ck(mk, Gk, void 0 === Qk ? void 0 : Qk - 1)
-      }), [ck]);
+          path: LF,
+          line: yF,
+          column: EF
+        } = FF;
+        UF(LF, yF, void 0 === EF ? void 0 : EF - 1)
+      }), [UF]);
       return {
-        shown: Jk,
-        toggle: jk,
-        close: Zk,
-        render: () => mk && (0, Ek.jsx)(lQ, {
-          store: mk,
-          codeBlock: Gk,
-          run: hk,
-          goToLine: Mk
+        shown: uF,
+        toggle: rF,
+        close: NF,
+        render: () => LF && (0, WF.jsx)(eE, {
+          store: LF,
+          codeBlock: yF,
+          run: VF,
+          goToLine: AF
         })
       }
     }
-    var CQ = Gk(5656),
-      oQ = Gk(42122),
-      RQ = Gk(42632),
-      PQ = Gk(42622),
-      LQ = Gk(42629);
+    var QE = yF(5628),
+      ME = yF(42255),
+      wE = yF(42723),
+      aE = yF(42712),
+      RE = yF(42717);
 
-    function iQ(kk) {
-      return kk.join(",")
+    function qE(FF) {
+      return FF.join(",")
     }
-    const IQ = {
+    const gE = {
       entries: [],
       runs: [],
       activity: null
     };
-    class TQ {
+    class fE {
       constructor() {
-        this.state = IQ, this.nextRunId = 1, this.merger = new PQ.d, this.listeners = new Set, this.getState = () => this.state, this.subscribe = kk => (this.listeners.add(kk), () => {
-          this.listeners.delete(kk)
+        this.state = gE, this.nextRunId = 1, this.merger = new aE.c, this.listeners = new Set, this.getState = () => this.state, this.subscribe = FF => (this.listeners.add(FF), () => {
+          this.listeners.delete(FF)
         }), this.clear = () => {
           this.merger.forgetRepeats();
-          const kk = this.state.runs.at(-1);
+          const FF = this.state.runs.at(-1);
           this.setState({
             ...this.state,
             entries: [],
-            runs: this.state.runs.filter((mk => mk === kk || (0, MQ.g)(mk)))
+            runs: this.state.runs.filter((LF => LF === FF || (0, NE.f)(LF)))
           })
         }
       }
-      startRun(kk) {
+      startRun(FF) {
         this.merger.forgetRepeats();
-        const mk = {
+        const LF = {
             id: this.nextRunId++,
-            startedAt: kk,
+            startedAt: FF,
             verdict: "pending",
             callbacks: [],
             mine: !0
           },
-          Gk = [...this.state.runs, mk],
-          Qk = Gk.length > 50 ? Gk[0].id : null;
+          yF = [...this.state.runs, LF],
+          EF = yF.length > 50 ? yF[0].id : null;
         return this.setState({
           ...this.state,
-          runs: null === Qk ? Gk : Gk.slice(1),
-          entries: null === Qk ? this.state.entries : this.state.entries.filter((kk => kk.runId > Qk))
-        }), mk
+          runs: null === EF ? yF : yF.slice(1),
+          entries: null === EF ? this.state.entries : this.state.entries.filter((FF => FF.runId > EF))
+        }), LF
       }
-      settle(kk, mk) {
-        const Gk = this.state.runs.find((mk => {
+      settle(FF, LF) {
+        const yF = this.state.runs.find((LF => {
           let {
-            id: Gk
-          } = mk;
-          return Gk === kk
+            id: yF
+          } = LF;
+          return yF === FF
         }));
-        Gk && (0, MQ.g)(Gk) && this.setState({
+        yF && (0, NE.f)(yF) && this.setState({
           ...this.state,
-          runs: this.state.runs.map((kk => kk === Gk ? {
-            ...kk,
-            ...mk
-          } : kk))
+          runs: this.state.runs.map((FF => FF === yF ? {
+            ...FF,
+            ...LF
+          } : FF))
         })
       }
-      addLine(kk, mk, Gk) {
-        var Qk, hk, ck;
-        const xk = null === (Qk = mk.codeBlock) || void 0 === Qk ? void 0 : Qk.line,
-          Hk = void 0 === xk ? mk : {
-            ...mk,
+      addLine(FF, LF, yF) {
+        var EF, VF, UF;
+        const ZF = null === (EF = LF.codeBlock) || void 0 === EF ? void 0 : EF.line,
+          pF = void 0 === ZF ? LF : {
+            ...LF,
             location: {
-              path: RQ.c,
-              line: xk
+              path: wE.e,
+              line: ZF
             }
           },
-          Jk = null !== (hk = null === (ck = this.state.runs.at(-1)) || void 0 === ck ? void 0 : ck.id) && void 0 !== hk ? hk : 0,
+          uF = null !== (VF = null === (UF = this.state.runs.at(-1)) || void 0 === UF ? void 0 : UF.id) && void 0 !== VF ? VF : 0,
           {
-            entries: dk,
-            runs: Zk
-          } = this.merger.add(this.state.entries, this.state.runs, Hk, kk, Jk, Gk);
+            entries: HF,
+            runs: NF
+          } = this.merger.add(this.state.entries, this.state.runs, pF, FF, uF, yF);
         this.setState({
           ...this.state,
-          entries: dk,
-          runs: Zk
+          entries: HF,
+          runs: NF
         })
       }
-      setState(kk) {
-        this.state = kk;
-        for (const mk of this.listeners) mk()
+      setState(FF) {
+        this.state = FF;
+        for (const LF of this.listeners) LF()
       }
     }
-    const vQ = new class {
-      constructor(kk) {
-        this.deps = kk, this.blocks = new Map, this.leaveArmed = !1, kk.source.subscribeChat((kk => {
-          this.addLine(kk)
-        })), kk.source.subscribeRuns((kk => {
-          this.settleRun(kk)
+    const tE = new class {
+      constructor(FF) {
+        this.deps = FF, this.blocks = new Map, this.leaveArmed = !1, FF.source.subscribeChat((FF => {
+          this.addLine(FF)
+        })), FF.source.subscribeRuns((FF => {
+          this.settleRun(FF)
         }))
       }
-      forBlock(kk) {
-        return this.blockAt(kk)
+      forBlock(FF) {
+        return this.blockAt(FF)
       }
-      startRun(kk) {
-        const mk = this.blockAt(kk),
-          Gk = mk.startRun(this.deps.now());
+      startRun(FF) {
+        const LF = this.blockAt(FF),
+          yF = LF.startRun(this.deps.now());
         return this.deps.setTimeout((() => {
-          mk.settle(Gk.id, {
+          LF.settle(yF.id, {
             verdict: "notRun"
           })
-        }), pQ.c), Gk.id
+        }), bE.e), yF.id
       }
-      blockAt(kk) {
+      blockAt(FF) {
         this.armLeave();
-        const mk = iQ(kk);
-        let Gk = this.blocks.get(mk);
-        return Gk || (Gk = new TQ, this.blocks.set(mk, Gk)), Gk
+        const LF = qE(FF);
+        let yF = this.blocks.get(LF);
+        return yF || (yF = new fE, this.blocks.set(LF, yF)), yF
       }
       armLeave() {
         this.leaveArmed || (this.leaveArmed = !0, this.deps.onNextLeave((() => {
           this.leaveArmed = !1, this.blocks.clear()
         })))
       }
-      settleRun(kk) {
-        var mk;
-        null === (mk = this.blocks.get(iQ(kk.pos))) || void 0 === mk || mk.settle(kk.runId, {
-          verdict: kk.verdict,
-          ..."notRun" === kk.verdict && null !== kk.reason ? {
-            reason: kk.reason
+      settleRun(FF) {
+        var LF;
+        null === (LF = this.blocks.get(qE(FF.pos))) || void 0 === LF || LF.settle(FF.runId, {
+          verdict: FF.verdict,
+          ..."notRun" === FF.verdict && null !== FF.reason ? {
+            reason: FF.reason
           } : {}
         })
       }
-      addLine(kk) {
+      addLine(FF) {
         let {
-          content: mk,
-          worldCodeOutput: Gk
-        } = kk;
-        var Qk;
-        null !== Gk && void 0 !== Gk && Gk.codeBlock && (null === (Qk = this.blocks.get(iQ(Gk.codeBlock.pos))) || void 0 === Qk || Qk.addLine((0, CQ.g)(mk), Gk, this.deps.now()))
+          content: LF,
+          worldCodeOutput: yF
+        } = FF;
+        var EF;
+        null !== yF && void 0 !== yF && yF.codeBlock && (null === (EF = this.blocks.get(qE(yF.codeBlock.pos))) || void 0 === EF || EF.addLine((0, QE.e)(LF), yF, this.deps.now()))
       }
     }({
-      source: new LQ.b,
-      onNextLeave: oQ.d,
+      source: new RE.c,
+      onNextLeave: ME.b,
       now: Date.now,
-      setTimeout: (kk, mk) => {
-        window.setTimeout(kk, mk)
+      setTimeout: (FF, LF) => {
+        window.setTimeout(FF, LF)
       }
     });
 
-    function SQ(kk) {
+    function XE(FF) {
       let {
-        hM: mk,
-        setWorld: Gk,
-        toggleWorld: Qk,
-        aiShown: hk,
-        closeAi: ck
-      } = kk;
+        zr: LF,
+        setWorld: yF,
+        toggleWorld: EF,
+        aiShown: VF,
+        closeAi: UF
+      } = FF;
       const {
-        t: xk
-      } = (0, Rk.F)(), Hk = hk ? "ai" : "hidden" !== mk ? "world" : "code", Jk = [{
+        t: ZF
+      } = (0, aF.H)(), pF = VF ? "ai" : "hidden" !== LF ? "world" : "code", uF = [{
         value: "code",
-        label: xk("codeEditorWorld:codePane")
+        label: ZF("codeEditorWorld:codePane")
       }, {
         value: "world",
-        label: xk("codeEditorWorld:title")
+        label: ZF("codeEditorWorld:title")
       }];
-      hk && Jk.push({
+      VF && uF.push({
         value: "ai",
-        label: xk("codeEditorWorld:aiPane")
+        label: ZF("codeEditorWorld:aiPane")
       });
-      return (0, Ek.jsx)("div", {
+      return (0, WF.jsx)("div", {
         className: "CodeEditorPaneSwitch",
-        children: (0, Ek.jsx)(dQ.d, {
-          options: Jk,
-          value: Hk,
-          onChange: kk => {
-            "world" !== kk ? (hk && ck(), Gk("hidden")) : "hidden" === mk ? Qk() : ck()
+        children: (0, WF.jsx)(pE.b, {
+          options: uF,
+          value: pF,
+          onChange: FF => {
+            "world" !== FF ? (VF && UF(), yF("hidden")) : "hidden" === LF ? EF() : UF()
           },
-          ariaLabel: xk("codeEditorWorld:panes"),
+          ariaLabel: ZF("codeEditorWorld:panes"),
           keepsFocus: !0
         })
       })
     }
-    var uQ = Gk(1513),
-      DQ = Gk(2902);
+    var kE = yF(1563),
+      PE = yF(2920);
 
-    function aQ(kk) {
+    function nE(FF) {
       let {
-        forceOpen: mk,
-        children: Gk
-      } = kk;
+        forceOpen: LF,
+        children: yF
+      } = FF;
       const {
-        t: hk
-      } = (0, Rk.F)(), [ck, xk] = (0, Qk.useState)(!1), Hk = ck || mk, Jk = (0, Qk.useRef)(null), dk = (0, Qk.useRef)(null), Zk = (0, Qk.useCallback)((() => {
-        xk(!1)
+        t: VF
+      } = (0, aF.H)(), [UF, ZF] = (0, EF.useState)(!1), pF = UF || LF, uF = (0, EF.useRef)(null), HF = (0, EF.useRef)(null), NF = (0, EF.useCallback)((() => {
+        ZF(!1)
       }), []);
-      return (0, DQ.d)(Jk, Zk), lG(ck, Zk), (0, uQ.w)("popup", dk, Zk, Hk), (0, Ek.jsxs)("div", {
-        ref: Jk,
+      return (0, PE.e)(uF, NF), ey(UF, NF), (0, kE.p)("popup", HF, NF, pF), (0, WF.jsxs)("div", {
+        ref: uF,
         className: "CodeEditorWindowsMenu",
-        children: [(0, Ek.jsx)(uG.h, {
-          tooltipInner: hk("codeEditorPanels:windowsTooltip"),
+        children: [(0, WF.jsx)(ky.e, {
+          tooltipInner: VF("codeEditorPanels:windowsTooltip"),
           placement: "top",
-          hideTooltip: Hk,
-          children: (0, Ek.jsxs)(Uk.B, {
+          hideTooltip: pF,
+          children: (0, WF.jsxs)(eF.v, {
             className: "CodeEditorButton",
-            ariaExpanded: Hk,
+            ariaExpanded: pF,
             onClick: () => {
-              xk(!ck)
+              ZF(!UF)
             },
-            children: [hk("codeEditorPanels:windows"), (0, Ek.jsx)(uk.c, {
+            children: [VF("codeEditorPanels:windows"), (0, WF.jsx)(PF.b, {
               name: "caret-up",
               className: "CodeEditorWindowsCaret"
             })]
           })
-        }), Hk && (0, Ek.jsx)(nk.c, {
+        }), pF && (0, WF.jsx)(CF.d, {
           level: 3,
           surface: "raised",
-          ref: dk,
+          ref: HF,
           className: "CodeEditorWindowsList",
-          children: Gk
+          children: yF
         })]
       })
     }
-    const wQ = (0, Qk.forwardRef)((function(kk, mk) {
+    const IE = (0, EF.forwardRef)((function(FF, LF) {
       let {
-        id: Gk,
-        shown: Qk,
-        toggle: hk,
-        className: ck
-      } = kk;
+        id: yF,
+        shown: EF,
+        toggle: VF,
+        className: UF
+      } = FF;
       const {
-        t: xk
-      } = (0, Rk.F)();
-      return (0, Ek.jsxs)("label", {
-        ref: mk,
-        className: Ck()("CodeEditorWindowEntry", ck),
+        t: ZF
+      } = (0, aF.H)();
+      return (0, WF.jsxs)("label", {
+        ref: LF,
+        className: wF()("CodeEditorWindowEntry", UF),
         "data-pad-focusable": !0,
-        children: [(0, Ek.jsx)(uk.c, {
-          name: wm[Gk]
-        }), (0, Ek.jsx)("span", {
+        children: [(0, WF.jsx)(PF.b, {
+          name: IL[yF]
+        }), (0, WF.jsx)("span", {
           className: "CodeEditorWindowName",
-          children: xk(am[Gk])
-        }), (0, Ek.jsx)(Rm.d, {
-          checked: Qk,
-          onChange: hk
+          children: ZF(nL[yF])
+        }), (0, WF.jsx)(aL.e, {
+          checked: EF,
+          onChange: VF
         })]
       })
     }));
-    var EQ = Gk(39012),
-      YQ = Gk(6469),
-      OQ = Gk(1298),
-      KQ = Gk(1307),
-      bQ = Gk(38941),
-      tQ = Gk(38935);
-    const BQ = {
-        request: sG.d,
-        wanted: () => (0, KQ.e)(OQ.f.stack())
+    var DE = yF(39167),
+      WE = yF(6461),
+      KE = yF(1309),
+      cE = yF(1325),
+      mE = yF(39073),
+      hE = yF(39066);
+    const zE = {
+        request: Ty.d,
+        wanted: () => (0, cE.f)(KE.e.stack())
       },
-      NQ = {
-        request: sG.h,
-        wanted: () => null !== OQ.f.topDialog()
+      BE = {
+        request: Ty.e,
+        wanted: () => null !== KE.e.topDialog()
       };
-    var WQ = Gk(1892),
-      VQ = Gk(2308);
+    var oE = yF(1904),
+      sE = yF(2384);
 
-    function zQ() {
-      return (0, WQ.o)({
+    function SE() {
+      return (0, oE.i)({
         byPlayer: !0
       }), !0
     }
 
-    function AQ(kk, mk) {
-      const Gk = (0, Qk.useRef)(mk);
-      Gk.current = mk, (0, Qk.useEffect)((() => {
-        if (!kk) return;
-        const mk = kk => {
-          (0, gG.isTextEntry)(kk.target) && !(0, VQ.d)(kk) && (0, lk.w)(kk.code) && (kk.stopPropagation(), kk.preventDefault(), function(kk) {
-            const mk = Gk => {
-              Gk.code === kk && ("keyup" === Gk.type ? (window.removeEventListener("keydown", mk, !0), window.removeEventListener("keyup", mk, !0)) : Gk.repeat && Gk.stopPropagation())
+    function lE(FF, LF) {
+      const yF = (0, EF.useRef)(LF);
+      yF.current = LF, (0, EF.useEffect)((() => {
+        if (!FF) return;
+        const LF = FF => {
+          (0, Gy.isTextEntry)(FF.target) && !(0, sE.e)(FF) && (0, vF.u)(FF.code) && (FF.stopPropagation(), FF.preventDefault(), function(FF) {
+            const LF = yF => {
+              yF.code === FF && ("keyup" === yF.type ? (window.removeEventListener("keydown", LF, !0), window.removeEventListener("keyup", LF, !0)) : yF.repeat && yF.stopPropagation())
             };
-            window.addEventListener("keydown", mk, !0), window.addEventListener("keyup", mk, !0)
-          }(kk.code), Gk.current())
+            window.addEventListener("keydown", LF, !0), window.addEventListener("keyup", LF, !0)
+          }(FF.code), yF.current())
         };
-        window.addEventListener("keydown", mk, !0);
-        const Qk = (0, UG.e)(zQ);
+        window.addEventListener("keydown", LF, !0);
+        const EF = (0, Jy.b)(SE);
         return () => {
-          window.removeEventListener("keydown", mk, !0), Qk()
+          window.removeEventListener("keydown", LF, !0), EF()
         }
-      }), [kk])
+      }), [FF])
     }
-    var yQ = Gk(42636),
-      FQ = Gk(1935),
-      fQ = Gk(4236);
-    const rQ = (0, Qk.lazy)((() => Promise.all([Gk.e(362), Gk.e(359), Gk.e(361), Gk.e(358), Gk.e(117), Gk.e(360), Gk.e(135), Gk.e(165), Gk.e(357)]).then((() => Gk(54573))))),
-      sQ = (0, Qk.lazy)((() => Promise.all([Gk.e(112), Gk.e(114), Gk.e(115), Gk.e(113), Gk.e(364)]).then((() => Gk(54727))))),
-      kh = (0, Qk.lazy)((() => Promise.all([Gk.e(362), Gk.e(361), Gk.e(117), Gk.e(114), Gk.e(115), Gk.e(113), Gk.e(360), Gk.e(135), Gk.e(124)]).then((() => Gk(54729)))));
+    var OE = yF(42728),
+      jE = yF(1965),
+      YE = yF(4213);
+    const xE = (0, EF.lazy)((() => Promise.all([yF.e(362), yF.e(359), yF.e(361), yF.e(358), yF.e(117), yF.e(360), yF.e(135), yF.e(165), yF.e(357)]).then((() => yF(54581))))),
+      TE = (0, EF.lazy)((() => Promise.all([yF.e(112), yF.e(114), yF.e(115), yF.e(113), yF.e(364)]).then((() => yF(54764))))),
+      iE = (0, EF.lazy)((() => Promise.all([yF.e(362), yF.e(361), yF.e(117), yF.e(114), yF.e(115), yF.e(113), yF.e(360), yF.e(135), yF.e(124)]).then((() => yF(54769)))));
 
-    function mh(kk) {
-      return Hk.gameBridge.query("worldCodeAiChunk", kk)
-    }
-
-    function Gh() {
-      return Hk.gameBridge.query("worldCodeAiGameState", null)
+    function dE(FF) {
+      return pF.gameBridge.query("worldCodeAiChunk", FF)
     }
 
-    function Qh(kk) {
+    function FV() {
+      return pF.gameBridge.query("worldCodeAiGameState", null)
+    }
+
+    function LV(FF) {
       const {
-        gsUrl: mk,
-        gameNameWithVariation: Gk,
-        lobbyName: Qk
-      } = dm();
-      return (0, Mk.postJsonWithMetricsCookiesAndJsonResponse)(`${mk}/code/get-lobby-code`, jk.Bb["get-lobby-code"].toBuffer({
-        gameNameWithVariation: Gk,
-        lobbyName: Qk,
-        path: kk
+        gsUrl: LF,
+        gameNameWithVariation: yF,
+        lobbyName: EF
+      } = uL();
+      return (0, AF.postJsonWithMetricsCookiesAndJsonResponse)(`${LF}/code/get-lobby-code`, rF.Mb["get-lobby-code"].toBuffer({
+        gameNameWithVariation: yF,
+        lobbyName: EF,
+        path: FF
       }), {
         retries: 1
       })
     }
 
-    function hh(kk) {
-      void 0 !== kk && (0, FQ.reportAnalyticsClick)({
+    function yV(FF) {
+      void 0 !== FF && (0, jE.reportAnalyticsClick)({
         id: "code_editor.open",
-        value: kk
+        value: FF
       })
     }
-    let ch = !1;
-    const xh = [],
-      Hh = {
+    let EV = !1;
+    const VV = [],
+      UV = {
         message: "You do not have permission to view the code.",
         type: "warning"
       },
-      Jh = (0, Qk.memo)((function(kk) {
-        var mk, Gk, qk, wk;
+      ZV = (0, EF.memo)((function(FF) {
+        var LF, yF, MF, DF;
         let {
-          show: bk,
-          onOpen: Bk,
-          onClose: Nk,
-          isLobbyCode: zk
-        } = kk;
-        const Ak = (0, Qk.useRef)(""),
-          [yk, Fk] = (0, Qk.useState)(null),
-          fk = (0, Qk.useRef)(zk),
-          [mm, Gm] = (0, Qk.useState)({
+          show: hF,
+          onOpen: BF,
+          onClose: oF,
+          isLobbyCode: lF
+        } = FF;
+        const OF = (0, EF.useRef)(""),
+          [jF, YF] = (0, EF.useState)(null),
+          xF = (0, EF.useRef)(lF),
+          [FL, LL] = (0, EF.useState)({
             message: null,
             type: null
           }),
-          [Qm, hm] = (0, Qk.useState)(""),
-          cm = mm.message ? mm : {
-            message: Qm,
+          [yL, EL] = (0, EF.useState)(""),
+          VL = FL.message ? FL : {
+            message: yL,
             type: "warning"
           },
-          [xm, Jm] = (0, Qk.useState)(!0),
-          [jm, Mm] = (0, im.y)(im.r),
-          [nm, em] = (0, im.y)(im.i),
-          [Xm, qm] = (0, Qk.useState)(!1),
-          [Cm, om] = (0, Qk.useState)(!1),
-          Rm = (0, Qk.useRef)(null),
-          Pm = (0, Qk.useRef)(!1);
-        (0, Qk.useEffect)((() => {
-          var kk;
-          Cm && Pm.current && (Pm.current = !1, null === (kk = Rm.current) || void 0 === kk || kk.focus())
-        }), [Cm]);
-        const Lm = (0, EQ.f)(),
-          Im = (0, Qk.useRef)(null),
-          Tm = (0, Qk.useRef)(null);
-        (0, Qk.useEffect)((() => {
-          bk && (Im.current = null)
-        }), [bk]);
+          [UL, pL] = (0, EF.useState)(!0),
+          [NL, rL] = (0, gL.z)(gL.q),
+          [AL, CL] = (0, gL.z)(gL.g),
+          [JL, QL] = (0, EF.useState)(!1),
+          [ML, wL] = (0, EF.useState)(!1),
+          aL = (0, EF.useRef)(null),
+          RL = (0, EF.useRef)(!1);
+        (0, EF.useEffect)((() => {
+          var FF;
+          ML && RL.current && (RL.current = !1, null === (FF = aL.current) || void 0 === FF || FF.focus())
+        }), [ML]);
+        const qL = (0, DE.h)(),
+          fL = (0, EF.useRef)(null),
+          tL = (0, EF.useRef)(null);
+        (0, EF.useEffect)((() => {
+          hF && (fL.current = null)
+        }), [hF]);
         const {
-          worldPanelHud: Sm
-        } = (0, AG.o)(["worldPanelHud"]), am = (0, OQ.j)(), wm = kk => {
-          !bk || "Ej" === kk && zk || (zk || (Im.current = kk), jG.current = !0)
+          worldPanelHud: XL
+        } = (0, ly.k)(["worldPanelHud"]), nL = (0, KE.l)(), IL = FF => {
+          !hF || "br" === FF && lF || (lF || (fL.current = FF), Hy.current = !0)
         };
-        (0, ck.h)("OpenReportMenu", (() => {
-          wm("Ej")
-        })), (0, ck.h)("OpenStoreFromCodeEditor", (() => {
-          wm("store")
-        })), (0, Qk.useEffect)((() => {
-          const kk = Im.current,
-            mk = (0, KQ.p)(am);
-          null === kk || "Ej" === kk && ("makeReport" === mk || "makeDiscordReport" === mk) || "store" === kk && am.some((kk => "page" === kk.kind)) || (Im.current = null, am.every((kk => "pause" === kk.kind)) ? hk.l.Ij("EditCodeBlock", {
-            pos: yk,
-            canChangePos: fk.current
-          }) : (0, aG.z)())
-        }), [am, yk]);
-        const Em = (0, Qk.useRef)(!1);
-        (0, Qk.useEffect)((() => {
-          zk && ((0, KQ.g)(am, xk.p.WORLD_CODE) ? bk ? Em.current && (Em.current = !1, Tm.current = kQ.current, hk.l.Ij("EditLobbyCode", {
-            pos: yk
-          })) : Em.current = !0 : Em.current && (Em.current = !1, (0, aG.z)()))
-        }), [am, bk, zk, yk]), (0, Qk.useEffect)((() => {
-          if (bk) return () => {
-            Tm.current = null
+        (0, UF.f)("OpenReportMenu", (() => {
+          IL("br")
+        })), (0, UF.f)("OpenStoreFromCodeEditor", (() => {
+          IL("store")
+        })), (0, EF.useEffect)((() => {
+          const FF = fL.current,
+            LF = (0, cE.w)(nL);
+          null === FF || "br" === FF && ("makeReport" === LF || "makeDiscordReport" === LF) || "store" === FF && nL.some((FF => "page" === FF.kind)) || (fL.current = null, nL.every((FF => "pause" === FF.kind)) ? VF.j.Hr("EditCodeBlock", {
+            pos: jF,
+            canChangePos: xF.current
+          }) : (0, ny.w)())
+        }), [nL, jF]);
+        const DL = (0, EF.useRef)(!1);
+        (0, EF.useEffect)((() => {
+          lF && ((0, cE.j)(nL, ZF.m.WORLD_CODE) ? hF ? DL.current && (DL.current = !1, tL.current = iy.current, VF.j.Hr("EditLobbyCode", {
+            pos: jF
+          })) : DL.current = !0 : DL.current && (DL.current = !1, (0, ny.w)()))
+        }), [nL, hF, lF, jF]), (0, EF.useEffect)((() => {
+          if (hF) return () => {
+            tL.current = null
           }
-        }), [bk]);
-        const [Ym, Om] = function() {
-          const [kk, mk] = (0, Qk.useState)(ch);
-          return (0, ck.h)("CodeEditorAiHelperShown", (kk => {
-            mk(kk)
-          })), [kk, (0, Qk.useCallback)((kk => {
-            ch = kk, hk.l.Ij("CodeEditorAiHelperShown", kk)
+        }), [hF]);
+        const [WL, KL] = function() {
+          const [FF, LF] = (0, EF.useState)(EV);
+          return (0, UF.f)("CodeEditorAiHelperShown", (FF => {
+            LF(FF)
+          })), [FF, (0, EF.useCallback)((FF => {
+            EV = FF, VF.j.Hr("CodeEditorAiHelperShown", FF)
           }), [])]
-        }(), [Km, bm] = (0, Qk.useState)(null), [tm, Bm] = (0, Qk.useState)([]), [Nm, Wm] = (0, Qk.useState)(0), [Vm, zm] = (0, Qk.useState)(0), [Am, ym] = (0, Qk.useState)(""), fm = (0, Qk.useRef)(null), [rm, sm] = (0, Qk.useState)(zk ? yQ.e : null), kG = zk || null !== yk, mG = (0, Xk.n)("canEditCode"), GG = (0, Xk.n)("canUseDevCreativeItems"), QG = (0, DG.i)("welcome"), hG = (0, DG.i)("docsOverview"), cG = hG ? "docsOverview" : "welcome", xG = null !== hG && void 0 !== hG ? hG : QG, HG = !!mG && ("docsButton" === xG || "hideDocsButton" === xG), JG = (0, DG.i)("aiHelperOverview"), dG = JG ? "aiHelperOverview" : "welcome", ZG = null !== JG && void 0 !== JG ? JG : QG, jG = (0, Qk.useRef)(!1), MG = (0, Qk.useRef)(!1), nG = (0, Qk.useRef)(null), [eG, XG] = (0, Qk.useState)(""), [gG, lG] = (0, Qk.useState)(!1), [pG, qG] = (0, Qk.useState)(null), CG = (0, Zk.l)("connectedGame"), oG = zk && mG && "classic" === CG.gameNameWithVariation && !(0, Pk.t)(CG.lobbyName), [LG, iG] = (0, Qk.useState)(null), [IG, TG] = (0, Qk.useState)({
-          [Lk.h]: ""
-        }), [vG, EG] = (0, Qk.useState)(void 0), YG = `${CG.gameNameWithVariation}/${CG.lobbyName}`;
-        (0, Qk.useEffect)((() => {
-          EG(void 0)
-        }), [YG]);
-        const [OG, KG] = (0, Qk.useState)({
+        }(), [cL, mL] = (0, EF.useState)(null), [hL, zL] = (0, EF.useState)([]), [BL, oL] = (0, EF.useState)(0), [sL, SL] = (0, EF.useState)(0), [lL, OL] = (0, EF.useState)(""), YL = (0, EF.useRef)(null), [xL, TL] = (0, EF.useState)(lF ? OE.e : null), iL = lF || null !== jF, dL = (0, GF.j)("canEditCode"), Fy = (0, GF.j)("canUseDevCreativeItems"), Ly = (0, Py.k)("welcome"), yy = (0, Py.k)("docsOverview"), Ey = yy ? "docsOverview" : "welcome", Vy = null !== yy && void 0 !== yy ? yy : Ly, Uy = !!dL && ("docsButton" === Vy || "hideDocsButton" === Vy), Zy = (0, Py.k)("aiHelperOverview"), py = Zy ? "aiHelperOverview" : "welcome", uy = null !== Zy && void 0 !== Zy ? Zy : Ly, Hy = (0, EF.useRef)(!1), Ny = (0, EF.useRef)(!1), ry = (0, EF.useRef)(null), [Ay, Cy] = (0, EF.useState)(""), [Gy, ey] = (0, EF.useState)(!1), [by, vy] = (0, EF.useState)(null), Qy = (0, NF.i)("connectedGame"), My = lF && dL && "classic" === Qy.gameNameWithVariation && !(0, RF.v)(Qy.lobbyName), [Ry, qy] = (0, EF.useState)(null), [gy, fy] = (0, EF.useState)({
+          [qF.f]: ""
+        }), [ty, Dy] = (0, EF.useState)(void 0), Wy = `${Qy.gameNameWithVariation}/${Qy.lobbyName}`;
+        (0, EF.useEffect)((() => {
+          Dy(void 0)
+        }), [Wy]);
+        const [Ky, cy] = (0, EF.useState)({
           assets: {},
           revision: 0
-        }), tG = (0, Qk.useRef)(OG), BG = (0, Qk.useCallback)((kk => {
-          var mk;
-          kk.revision < tG.current.revision || (tG.current = kk, KG(kk), hm(kk.startupError ? `Schematics could not load: ${kk.startupError}` : ""), null === (mk = nQ.current) || void 0 === mk || mk.onLobbyFilesChanged({
-            ...cQ.current,
-            ...(0, tk.l)(kk.assets)
+        }), hy = (0, EF.useRef)(Ky), zy = (0, EF.useCallback)((FF => {
+          var LF;
+          FF.revision < hy.current.revision || (hy.current = FF, cy(FF), EL(FF.startupError ? `Schematics could not load: ${FF.startupError}` : ""), null === (LF = rE.current) || void 0 === LF || LF.onLobbyFilesChanged({
+            ...EE.current,
+            ...(0, zF.m)(FF.assets)
           }))
-        }), []), [NG, WG] = (0, Qk.useState)(Lk.h), [VG, yG] = (0, Qk.useState)(null), [FG, fG] = (0, Qk.useState)(null), rG = (0, Qk.useRef)(!1), sG = (0, Qk.useRef)(null), kQ = (0, Qk.useRef)(NG);
-        kQ.current = NG;
-        const mQ = (0, Qk.useRef)(VG);
-        mQ.current = VG;
-        const GQ = VG ? null : pG,
-          QQ = GQ && !GQ.engineLocked ? GQ.worldCodeEngine : null,
-          hQ = (0, Qk.useRef)(FG);
-        hQ.current = FG;
-        const cQ = (0, Qk.useRef)(IG);
-        cQ.current = IG;
-        const xQ = (0, Qk.useRef)(null),
-          HQ = (0, Qk.useRef)(null),
-          [dQ, ZQ] = (0, Qk.useState)(!1),
-          jQ = (0, sk.o)(),
-          MQ = (0, Qk.useRef)([]),
-          nQ = (0, Qk.useRef)(null),
-          eQ = (0, Qk.useRef)(null),
-          XQ = (0, Qk.useRef)(null);
+        }), []), [By, oy] = (0, EF.useState)(qF.f), [sy, Oy] = (0, EF.useState)(null), [jy, Yy] = (0, EF.useState)(null), xy = (0, EF.useRef)(!1), Ty = (0, EF.useRef)(null), iy = (0, EF.useRef)(By);
+        iy.current = By;
+        const dy = (0, EF.useRef)(sy);
+        dy.current = sy;
+        const FE = sy ? null : by,
+          LE = FE && !FE.engineLocked ? FE.worldCodeEngine : null,
+          yE = (0, EF.useRef)(jy);
+        yE.current = jy;
+        const EE = (0, EF.useRef)(gy);
+        EE.current = gy;
+        const VE = (0, EF.useRef)(null),
+          UE = (0, EF.useRef)(null),
+          [pE, uE] = (0, EF.useState)(!1),
+          HE = (0, iF.p)(),
+          NE = (0, EF.useRef)([]),
+          rE = (0, EF.useRef)(null),
+          AE = (0, EF.useRef)(null),
+          CE = (0, EF.useRef)(null);
 
-        function UQ(kk) {
-          Gm(kk), clearTimeout(nG.current), nG.current = setTimeout((() => {
-            Gm({
+        function JE(FF) {
+          LL(FF), clearTimeout(ry.current), ry.current = setTimeout((() => {
+            LL({
               message: null,
               type: null
             })
           }), 3e3)
         }
-        const gQ = (0, Qk.useCallback)((function() {
-            let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-            rG.current && sG.current && (Hk.gameBridge.send("sendCodeCollab", {
-              Am: ik.c.Leave,
-              ym: (0, ik.t)(sG.current),
-              lj: !!kk || null
-            }), rG.current = !1, sG.current = null), iG(null)
+        const GE = (0, EF.useCallback)((function() {
+            let FF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            xy.current && Ty.current && (pF.gameBridge.send("sendCodeCollab", {
+              sL: gF.e.Leave,
+              lL: (0, gF.B)(Ty.current),
+              Fr: !!FF || null
+            }), xy.current = !1, Ty.current = null), qy(null)
           }), []),
-          lQ = (0, Qk.useCallback)((kk => {
-            const mk = {
+          eE = (0, EF.useCallback)((FF => {
+            const LF = {
               kind: "lobby",
-              path: kk
+              path: FF
             };
-            sG.current = mk, WG(kk), Ak.current = "", Hk.gameBridge.send("sendCodeCollab", {
-              Am: ik.c.Join,
-              ym: (0, ik.t)(mk)
-            }), rG.current = !0
+            Ty.current = LF, oy(FF), OF.current = "", pF.gameBridge.send("sendCodeCollab", {
+              sL: gF.e.Join,
+              lL: (0, gF.B)(LF)
+            }), xy.current = !0
           }), []),
-          CQ = (0, Qk.useCallback)((kk => {
-            var mk;
-            const Gk = null === (mk = eQ.current) || void 0 === mk ? void 0 : mk.collabState;
-            return Gk && "lobby" === Gk.docKey.kind && Gk.docKey.path === kk && kQ.current === kk ? Promise.resolve({
-              doc: Gk.doc,
-              version: Gk.version,
-              clientID: Gk.clientID,
-              docKey: Gk.docKey,
-              httpConfig: Gk.httpConfig
-            }) : new Promise(((mk, Gk) => {
-              const Qk = setTimeout((() => {
-                  MQ.current = MQ.current.filter((kk => kk !== hk)), Gk(new Error(`Timed out joining ${kk}`))
+          QE = (0, EF.useCallback)((FF => {
+            var LF;
+            const yF = null === (LF = AE.current) || void 0 === LF ? void 0 : LF.collabState;
+            return yF && "lobby" === yF.docKey.kind && yF.docKey.path === FF && iy.current === FF ? Promise.resolve({
+              doc: yF.doc,
+              version: yF.version,
+              clientID: yF.clientID,
+              docKey: yF.docKey,
+              httpConfig: yF.httpConfig
+            }) : new Promise(((LF, yF) => {
+              const EF = setTimeout((() => {
+                  NE.current = NE.current.filter((FF => FF !== VF)), yF(new Error(`Timed out joining ${FF}`))
                 }), 15e3),
-                hk = Gk => {
-                  "lobby" === Gk.docKey.kind && Gk.docKey.path === kk && (clearTimeout(Qk), MQ.current = MQ.current.filter((kk => kk !== hk)), mk(Gk))
+                VF = yF => {
+                  "lobby" === yF.docKey.kind && yF.docKey.path === FF && (clearTimeout(EF), NE.current = NE.current.filter((FF => FF !== VF)), LF(yF))
                 };
-              MQ.current.push(hk), kQ.current !== kk ? (gQ(!0), lQ(kk)) : rG.current || lQ(kk)
+              NE.current.push(VF), iy.current !== FF ? (GE(!0), eE(FF)) : xy.current || eE(FF)
             }))
-          }), [lQ, gQ]),
-          oQ = (0, Qk.useCallback)((async function(kk, mk) {
-            let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1e4;
-            const Qk = Date.now();
-            let hk = kk in cQ.current;
-            for (; hk !== mk;) {
-              if (Date.now() - Qk > Gk) throw new Error(`Timed out waiting for lobby path ${kk} present=${mk}`);
-              await (0, km.L)(50), hk = kk in cQ.current
+          }), [eE, GE]),
+          ME = (0, EF.useCallback)((async function(FF, LF) {
+            let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1e4;
+            const EF = Date.now();
+            let VF = FF in EE.current;
+            for (; VF !== LF;) {
+              if (Date.now() - EF > yF) throw new Error(`Timed out waiting for lobby path ${FF} present=${LF}`);
+              await (0, dF.M)(50), VF = FF in EE.current
             }
           }), []),
-          PQ = (0, Qk.useCallback)((kk => {
-            const mk = cQ.current,
-              Gk = Lk.h in mk && Lk.i in mk;
-            if (!(0, Ik.h)(kk) || Gk) {
-              if (kQ.current === kk) {
-                var Qk;
-                const hk = Gk && (0, Ik.h)(kk) ? kk === Lk.h ? Lk.i : Lk.h : null !== (Qk = (0, Ik.c)(mk)) && void 0 !== Qk ? Qk : Lk.h;
-                HQ.current = {
-                  fromPath: kk,
-                  toPath: hk
-                }, WG(hk)
+          aE = (0, EF.useCallback)((FF => {
+            const LF = EE.current,
+              yF = qF.f in LF && qF.h in LF;
+            if (!(0, fF.i)(FF) || yF) {
+              if (iy.current === FF) {
+                var EF;
+                const VF = yF && (0, fF.i)(FF) ? FF === qF.f ? qF.h : qF.f : null !== (EF = (0, fF.d)(LF)) && void 0 !== EF ? EF : qF.f;
+                UE.current = {
+                  fromPath: FF,
+                  toPath: VF
+                }, oy(VF)
               }
-              Hk.gameBridge.send("sendCodeCollab", {
-                Am: ik.c.DeleteFile,
-                ym: (0, ik.t)({
+              pF.gameBridge.send("sendCodeCollab", {
+                sL: gF.e.DeleteFile,
+                lL: (0, gF.B)({
                   kind: "lobby",
-                  path: kQ.current
+                  path: iy.current
                 }),
-                pj: kk
+                Lr: FF
               })
             }
           }), []),
-          LQ = (0, Qk.useCallback)((kk => {
-            Tm.current = null, yG(null), fG(null), !zk || kk === kQ.current && rG.current || (gQ(!0), lQ(kk))
-          }), [zk, gQ, lQ]),
-          iQ = (0, Qk.useCallback)(((kk, mk) => {
-            const Gk = Kk.f[kk],
-              Qk = Gk && mk in Gk.files ? mk : "index.ts";
-            if (kk !== mQ.current || Qk !== hQ.current) {
-              var hk;
-              if (kk !== mQ.current) null === (hk = nQ.current) || void 0 === hk || hk.stopContinuousSync(), gQ(!0);
-              yG(kk), fG(Qk)
+          RE = (0, EF.useCallback)((FF => {
+            tL.current = null, Oy(null), Yy(null), !lF || FF === iy.current && xy.current || (GE(!0), eE(FF))
+          }), [lF, GE, eE]),
+          qE = (0, EF.useCallback)(((FF, LF) => {
+            const yF = mF.e[FF],
+              EF = yF && LF in yF.files ? LF : "index.ts";
+            if (FF !== dy.current || EF !== yE.current) {
+              var VF;
+              if (FF !== dy.current) null === (VF = rE.current) || void 0 === VF || VF.stopContinuousSync(), GE(!0);
+              Oy(FF), Yy(EF)
             }
-          }), [gQ]),
-          IQ = (0, Qk.useCallback)((kk => {
-            var mk;
-            const Gk = kQ.current,
-              Qk = cQ.current[Gk],
-              hk = rG.current && !mQ.current && Gk in kk && void 0 !== Qk ? {
-                ...kk,
-                [Gk]: Qk
-              } : kk;
-            TG(hk);
-            const ck = xQ.current;
-            if (ck && ck in kk) xQ.current = null, ck !== kQ.current && LQ(ck);
-            else if (!(kQ.current in kk) && rG.current && !mQ.current) {
-              var xk;
-              LQ(null !== (xk = (0, Ik.c)(kk)) && void 0 !== xk ? xk : Lk.h)
+          }), [GE]),
+          gE = (0, EF.useCallback)((FF => {
+            var LF;
+            const yF = iy.current,
+              EF = EE.current[yF],
+              VF = xy.current && !dy.current && yF in FF && void 0 !== EF ? {
+                ...FF,
+                [yF]: EF
+              } : FF;
+            fy(VF);
+            const UF = VE.current;
+            if (UF && UF in FF) VE.current = null, UF !== iy.current && RE(UF);
+            else if (!(iy.current in FF) && xy.current && !dy.current) {
+              var ZF;
+              RE(null !== (ZF = (0, fF.d)(FF)) && void 0 !== ZF ? ZF : qF.f)
             }
-            null === (mk = nQ.current) || void 0 === mk || mk.onLobbyFilesChanged({
-              ...hk,
-              ...(0, tk.l)(tG.current.assets)
+            null === (LF = rE.current) || void 0 === LF || LF.onLobbyFilesChanged({
+              ...VF,
+              ...(0, zF.m)(hy.current.assets)
             })
-          }), [LQ]),
-          TQ = (0, Qk.useCallback)((() => Qh(kQ.current).then((async kk => {
-            if (!rG.current || !kk.files) return null;
-            IQ(kk.files);
-            const mk = await Zm({
+          }), [RE]),
+          fE = (0, EF.useCallback)((() => LV(iy.current).then((async FF => {
+            if (!xy.current || !FF.files) return null;
+            gE(FF.files);
+            const LF = await HL({
               action: "state"
             });
-            return BG(mk), {
-              ...kk.files,
-              ...(0, tk.l)(mk.assets)
+            return zy(LF), {
+              ...FF.files,
+              ...(0, zF.m)(LF.assets)
             }
-          })).catch((kk => (console.error("[CodeCollab] Failed to fetch lobby files via HTTP", kk), UQ({
+          })).catch((FF => (console.error("[CodeCollab] Failed to fetch lobby files via HTTP", FF), JE({
             message: "Could not refresh the file list",
             type: "warning"
-          }), null)))), [IQ, BG]),
-          uQ = () => {
-            Nk()
+          }), null)))), [gE, zy]),
+          kE = () => {
+            oF()
           },
-          DQ = bk && (0, fQ.f)(am);
-        AQ(DQ, uQ), (0, Qk.useEffect)((() => {
-          if (hm(""), !bk || !zk) return;
-          let kk = !1;
-          return tG.current = {
+          PE = hF && (0, YE.l)(nL);
+        lE(PE, kE), (0, EF.useEffect)((() => {
+          if (EL(""), !hF || !lF) return;
+          let FF = !1;
+          return hy.current = {
             assets: {},
             revision: 0
-          }, KG(tG.current), Zm({
+          }, cy(hy.current), HL({
             action: "state"
-          }).then((mk => {
-            kk || BG(mk)
-          })).catch((mk => {
-            console.error("Could not load project schematics", mk), kk || hm("Could not load schematics. Reopen the Code Editor to retry.")
+          }).then((LF => {
+            FF || zy(LF)
+          })).catch((LF => {
+            console.error("Could not load project schematics", LF), FF || EL("Could not load schematics. Reopen the Code Editor to retry.")
           })), () => {
-            kk = !0
+            FF = !0
           }
-        }), [bk, zk, BG]);
-        const WQ = (0, Qk.useCallback)((function() {
-            let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-            sG.current && ("lobby" === sG.current.kind && pQ.d.startRun(), Hk.gameBridge.send("sendCodeCollab", {
-              Am: ik.c.Submit,
-              ym: (0, ik.t)(sG.current),
-              ...kk ? {
-                sm: "keepOpen"
+        }), [hF, lF, zy]);
+        const oE = (0, EF.useCallback)((function() {
+            let FF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            Ty.current && ("lobby" === Ty.current.kind && bE.h.startRun(), pF.gameBridge.send("sendCodeCollab", {
+              sL: gF.e.Submit,
+              lL: (0, gF.B)(Ty.current),
+              ...FF ? {
+                xL: "keepOpen"
               } : {}
             }))
           }), []),
-          VQ = function() {
-            let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-            "exportButton" === QG && ((0, aG.e)("exportButton"), jG.current = !0), (0, Jk.i)(kk), MG.current = !0, uQ()
+          sE = function() {
+            let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+            "exportButton" === Ly && ((0, ny.d)("exportButton"), Hy.current = !0), (0, uF.j)(FF), Ny.current = !0, kE()
           },
-          FQ = (0, Qk.useCallback)((() => {
-            if (!sG.current || "lobby" !== sG.current.kind) return;
-            const kk = eG.trim();
-            (0, Tk.w)(kk) ? (Hk.gameBridge.send("sendCodeCollab", {
-              Am: ik.c.ReloadAsVariation,
-              ym: (0, ik.t)(sG.current),
-              sm: kk
-            }), lG(!1)) : UQ({
+          jE = (0, EF.useCallback)((() => {
+            if (!Ty.current || "lobby" !== Ty.current.kind) return;
+            const FF = Ay.trim();
+            (0, tF.o)(FF) ? (pF.gameBridge.send("sendCodeCollab", {
+              sL: gF.e.ReloadAsVariation,
+              lL: (0, gF.B)(Ty.current),
+              xL: FF
+            }), ey(!1)) : JE({
               message: "Variation must be 1-32 characters: A-Z, a-z, 0-9, _, -",
               type: "warning"
             })
-          }), [eG]),
-          Jh = (0, Qk.useCallback)((kk => {
-            Hk.gameBridge.send("sendCodeCollab", {
-              Am: ik.c.SetEngine,
-              ym: (0, ik.t)({
+          }), [Ay]),
+          ZV = (0, EF.useCallback)((FF => {
+            pF.gameBridge.send("sendCodeCollab", {
+              sL: gF.e.SetEngine,
+              lL: (0, gF.B)({
                 kind: "lobby",
-                path: kQ.current
+                path: iy.current
               }),
-              sm: kk
+              xL: FF
             })
           }), []),
-          dh = (0, Qk.useCallback)((kk => {
-            if (!mQ.current && mG && (fk.current || zk)) {
-              if (zk) {
-                var mk;
-                const Gk = (0, Ik.m)(cQ.current, kQ.current),
-                  Qk = (0, vk.l)(kk, Gk);
-                return Ak.current = Qk, TG((kk => ({
-                  ...kk,
-                  [kQ.current]: Qk
-                }))), void(null === (mk = nQ.current) || void 0 === mk || mk.onDocTextChanged(kQ.current, Qk))
+          pV = (0, EF.useCallback)((FF => {
+            if (!dy.current && dL && (xF.current || lF)) {
+              if (lF) {
+                var LF;
+                const yF = (0, fF.q)(EE.current, iy.current),
+                  EF = (0, XF.o)(FF, yF);
+                return OF.current = EF, fy((FF => ({
+                  ...FF,
+                  [iy.current]: EF
+                }))), void(null === (LF = rE.current) || void 0 === LF || LF.onDocTextChanged(iy.current, EF))
               }
-              Ak.current = kk, ym(kk)
+              OF.current = FF, OL(FF)
             }
-          }), [mG, zk]);
-        (0, ck.h)("EditLobbyCode", (kk => {
-          var mk;
+          }), [dL, lF]);
+        (0, UF.f)("EditLobbyCode", (FF => {
+          var LF;
           let {
-            pos: Gk,
-            source: Qk
-          } = kk;
-          gk.featureFlags.canSeePlayerWrittenText && zk && (gQ(), Fk(Gk), Ak.current = "", TG({
-            [Lk.h]: ""
-          }), qG(null), WG(Lk.h), yG(null), fG(null), xQ.current = null, HQ.current = null, null === (mk = nQ.current) || void 0 === mk || mk.stopContinuousSync(), (0, KQ.g)(OQ.f.stack(), xk.p.WORLD_CODE) || Bk(), hh(Qk), lQ(Lk.h))
-        })), (0, ck.h)("EditCodeBlock", (kk => {
+            pos: yF,
+            source: EF
+          } = FF;
+          bF.featureFlags.canSeePlayerWrittenText && lF && (GE(), YF(yF), OF.current = "", fy({
+            [qF.f]: ""
+          }), vy(null), oy(qF.f), Oy(null), Yy(null), VE.current = null, UE.current = null, null === (LF = rE.current) || void 0 === LF || LF.stopContinuousSync(), (0, cE.j)(KE.e.stack(), ZF.m.WORLD_CODE) || BF(), yV(EF), eE(qF.f))
+        })), (0, UF.f)("EditCodeBlock", (FF => {
           let {
-            pos: mk,
-            canChangePos: Gk,
-            source: Qk
-          } = kk;
-          if (gk.featureFlags.canSeePlayerWrittenText && !zk)
-            if (gQ(), null !== mk && (mk = [...mk]), Fk(mk), fk.current = Gk, null !== mk) {
-              var hk;
-              Ak.current = "", ym(""), Bk(), "codeEditor" === (null === (hk = OQ.f.topDialog()) || void 0 === hk ? void 0 : hk.menu) && hh(Qk);
-              const kk = {
+            pos: LF,
+            canChangePos: yF,
+            source: EF
+          } = FF;
+          if (bF.featureFlags.canSeePlayerWrittenText && !lF)
+            if (GE(), null !== LF && (LF = [...LF]), YF(LF), xF.current = yF, null !== LF) {
+              var VF;
+              OF.current = "", OL(""), BF(), "codeEditor" === (null === (VF = KE.e.topDialog()) || void 0 === VF ? void 0 : VF.menu) && yV(EF);
+              const FF = {
                   kind: "codeBlock",
-                  pos: mk
+                  pos: LF
                 },
-                ck = (0, ik.t)(kk);
-              fm.current !== ck && (fm.current = ck, Bm([]), zm(Nm)), sm((0, yQ.b)(ck, [mk[0], mk[1], mk[2]], !!Gk)), sG.current = kk, Hk.gameBridge.send("sendCodeCollab", {
-                Am: ik.c.Join,
-                ym: (0, ik.t)(kk)
-              }), rG.current = !0
-            } else bk && Nk()
-        })), (0, ck.h)("codeCollabRejoin", (kk => {
-          const mk = sG.current ? (0, ik.t)(sG.current) : null;
-          mk && kk.docKey === mk && (Ak.current = kk.doc, zk || ym(kk.doc), iG((mk => mk ? {
-            ...mk,
-            doc: kk.doc,
-            version: kk.version,
-            clientID: (0, Ok.h)()
-          } : mk)))
-        })), (0, ck.h)("codeCollab", (kk => {
-          var mk;
-          const Gk = sG.current ? (0, ik.t)(sG.current) : null;
-          if (kk.type === ik.e.LobbyFilesChanged && zk) {
-            if ("string" !== typeof kk.files) return void TQ();
+                UF = (0, gF.B)(FF);
+              YL.current !== UF && (YL.current = UF, zL([]), SL(BL)), TL((0, OE.c)(UF, [LF[0], LF[1], LF[2]], !!yF)), Ty.current = FF, pF.gameBridge.send("sendCodeCollab", {
+                sL: gF.e.Join,
+                lL: (0, gF.B)(FF)
+              }), xy.current = !0
+            } else hF && oF()
+        })), (0, UF.f)("codeCollabRejoin", (FF => {
+          const LF = Ty.current ? (0, gF.B)(Ty.current) : null;
+          LF && FF.docKey === LF && (OF.current = FF.doc, lF || OL(FF.doc), qy((LF => LF ? {
+            ...LF,
+            doc: FF.doc,
+            version: FF.version,
+            clientID: (0, cF.f)()
+          } : LF)))
+        })), (0, UF.f)("codeCollab", (FF => {
+          var LF;
+          const yF = Ty.current ? (0, gF.B)(Ty.current) : null;
+          if (FF.type === gF.g.LobbyFilesChanged && lF) {
+            if ("string" !== typeof FF.files) return void fE();
             try {
-              IQ(JSON.parse(kk.files))
-            } catch (Jk) {
-              console.error("[CodeCollab] Failed to parse lobby files", Jk), TQ()
+              gE(JSON.parse(FF.files))
+            } catch (uF) {
+              console.error("[CodeCollab] Failed to parse lobby files", uF), fE()
             }
             return
           }
-          if (kk.type === ik.e.EngineSettings && zk) return void qG(gm(kk.engineSettings));
-          const Qk = kk.type === ik.e.Joined ? (0, ik.g)(kk.docKey) : null,
-            ck = zk && "lobby" === (null === (mk = sG.current) || void 0 === mk ? void 0 : mk.kind) && (0, Ik.h)(sG.current.path) && "lobby" === (null === Qk || void 0 === Qk ? void 0 : Qk.kind) && (0, Ik.h)(Qk.path);
-          if (!Gk || kk.docKey === Gk || ck)
-            if (kk.type !== ik.e.ForceClose) {
-              if (bk)
-                if (kk.type === ik.e.Joined) {
-                  var xk;
-                  const dk = JSON.parse(kk.peers),
-                    Zk = kk.existingCursors ? JSON.parse(kk.existingCursors) : [],
-                    nk = (0, Ok.h)(),
-                    ek = dm(),
+          if (FF.type === gF.g.EngineSettings && lF) return void vy(eL(FF.engineSettings));
+          const EF = FF.type === gF.g.Joined ? (0, gF.m)(FF.docKey) : null,
+            UF = lF && "lobby" === (null === (LF = Ty.current) || void 0 === LF ? void 0 : LF.kind) && (0, fF.i)(Ty.current.path) && "lobby" === (null === EF || void 0 === EF ? void 0 : EF.kind) && (0, fF.i)(EF.path);
+          if (!yF || FF.docKey === yF || UF)
+            if (FF.type !== gF.g.ForceClose) {
+              if (hF)
+                if (FF.type === gF.g.Joined) {
+                  var ZF;
+                  const HF = JSON.parse(FF.peers),
+                    NF = FF.existingCursors ? JSON.parse(FF.existingCursors) : [],
+                    CF = (0, cF.f)(),
+                    JF = uL(),
                     {
-                      gsUrl: Xk,
-                      gameNameWithVariation: Uk,
-                      lobbyName: gk
-                    } = ek,
-                    lk = null !== (xk = (0, ik.g)(kk.docKey)) && void 0 !== xk ? xk : sG.current;
-                  lk && (sG.current = lk, "lobby" === lk.kind && (WG(lk.path), kQ.current = lk.path));
-                  const pk = lk || (zk ? {
+                      gsUrl: GF,
+                      gameNameWithVariation: eF,
+                      lobbyName: bF
+                    } = JF,
+                    vF = null !== (ZF = (0, gF.m)(FF.docKey)) && void 0 !== ZF ? ZF : Ty.current;
+                  vF && (Ty.current = vF, "lobby" === vF.kind && (oy(vF.path), iy.current = vF.path));
+                  const QF = vF || (lF ? {
                     kind: "lobby",
-                    path: kQ.current
+                    path: iy.current
                   } : {
                     kind: "codeBlock",
-                    pos: yk
+                    pos: jF
                   });
 
-                  function qk(mk) {
-                    var Gk, Qk;
-                    if (mk.schematicId && EG(mk.schematicId), !rG.current) return;
-                    const hk = null !== (Gk = mk.code) && void 0 !== Gk ? Gk : "",
-                      ck = null !== (Qk = mk.collabVersion) && void 0 !== Qk ? Qk : 0;
-                    Ak.current = hk, zk || ym(hk), zk && mk.files ? TG(mk.files) : zk && TG((kk => ({
-                      ...kk,
-                      [kQ.current]: hk
+                  function MF(LF) {
+                    var yF, EF;
+                    if (LF.schematicId && Dy(LF.schematicId), !xy.current) return;
+                    const VF = null !== (yF = LF.code) && void 0 !== yF ? yF : "",
+                      UF = null !== (EF = LF.collabVersion) && void 0 !== EF ? EF : 0;
+                    OF.current = VF, lF || OL(VF), lF && LF.files ? fy(LF.files) : lF && fy((FF => ({
+                      ...FF,
+                      [iy.current]: VF
                     })));
-                    const xk = {
-                      doc: hk,
-                      version: ck,
-                      clientID: nk,
-                      docKey: pk,
-                      peers: dk,
-                      editorCount: kk.editorCount,
-                      existingCursors: Zk,
-                      httpConfig: ek
+                    const ZF = {
+                      doc: VF,
+                      version: UF,
+                      clientID: CF,
+                      docKey: QF,
+                      peers: HF,
+                      editorCount: FF.editorCount,
+                      existingCursors: NF,
+                      httpConfig: JF
                     };
-                    if (iG(xk), "lobby" === pk.kind) {
-                      var Hk;
-                      const kk = {
-                        doc: hk,
-                        version: ck,
-                        clientID: nk,
-                        docKey: pk,
-                        httpConfig: ek
+                    if (qy(ZF), "lobby" === QF.kind) {
+                      var pF;
+                      const FF = {
+                        doc: VF,
+                        version: UF,
+                        clientID: CF,
+                        docKey: QF,
+                        httpConfig: JF
                       };
-                      for (const mk of [...MQ.current]) mk(kk);
-                      null === (Hk = nQ.current) || void 0 === Hk || Hk.startWhenReady()
+                      for (const LF of [...NE.current]) LF(FF);
+                      null === (pF = rE.current) || void 0 === pF || pF.startWhenReady()
                     }
-                    mk.canSeeCode ? (clearTimeout(nG.current), Gm({
+                    LF.canSeeCode ? (clearTimeout(ry.current), LL({
                       message: null,
                       type: null
-                    })) : function(kk) {
-                      clearTimeout(nG.current), Gm(kk)
-                    }(Hh);
-                    const Jk = Tm.current;
-                    Tm.current = null, zk && Jk && mk.files && Jk in mk.files && Jk !== kQ.current && LQ(Jk)
+                    })) : function(FF) {
+                      clearTimeout(ry.current), LL(FF)
+                    }(UV);
+                    const uF = tL.current;
+                    tL.current = null, lF && uF && LF.files && uF in LF.files && uF !== iy.current && RE(uF)
                   }
-                  zk ? Qh(kQ.current).then(qk).catch((kk => {
-                    console.error("[CodeCollab] Failed to fetch lobby code via HTTP", kk), gQ()
-                  })) : (0, Mk.postJsonWithMetricsCookiesAndJsonResponse)(`${Xk}/code/get-code-block`, jk.Bb["get-code-block"].toBuffer({
-                    gameNameWithVariation: Uk,
-                    lobbyName: gk,
-                    pos: yk
+                  lF ? LV(iy.current).then(MF).catch((FF => {
+                    console.error("[CodeCollab] Failed to fetch lobby code via HTTP", FF), GE()
+                  })) : (0, AF.postJsonWithMetricsCookiesAndJsonResponse)(`${GF}/code/get-code-block`, rF.Mb["get-code-block"].toBuffer({
+                    gameNameWithVariation: eF,
+                    lobbyName: bF,
+                    pos: jF
                   }), {
                     retries: 1
-                  }).then(qk).catch((kk => {
-                    console.error("[CodeCollab] Failed to fetch code block via HTTP", kk), gQ()
+                  }).then(MF).catch((FF => {
+                    console.error("[CodeCollab] Failed to fetch code block via HTTP", FF), GE()
                   }))
-                } else if (kk.type === ik.e.Presence) {
-                if (!Gk) return;
-                const Ck = JSON.parse(kk.peers);
-                iG((mk => mk ? {
-                  ...mk,
-                  peers: Ck,
-                  editorCount: kk.editorCount
-                } : mk))
+                } else if (FF.type === gF.g.Presence) {
+                if (!yF) return;
+                const wF = JSON.parse(FF.peers);
+                qy((LF => LF ? {
+                  ...LF,
+                  peers: wF,
+                  editorCount: FF.editorCount
+                } : LF))
               }
             } else {
-              var Hk;
-              if (!Gk) return;
-              bk && zk && "keptOpen" === kk.updates && hk.l.Ij("CodeEditorKeepEdits");
-              const Rk = sG.current;
-              rG.current = !1, sG.current = null, iG(null);
-              if (!zk || "close" === kk.updates) return (0, YQ.i)(), void(bk && Nk());
-              if (!bk) return;
-              const Pk = cQ.current,
-                Tk = HQ.current;
-              HQ.current = null;
-              const vk = "lobby" === (null === Rk || void 0 === Rk ? void 0 : Rk.kind) && Rk.path === (null === Tk || void 0 === Tk ? void 0 : Tk.fromPath),
-                Sk = Tk && (vk || Tk.toPath in Pk || (0, Ik.h)(Tk.toPath)) ? Tk.toPath : kQ.current in Pk ? kQ.current : null !== (Hk = (0, Ik.c)(Pk)) && void 0 !== Hk ? Hk : Lk.h;
-              lQ(Sk)
+              var pF;
+              if (!yF) return;
+              hF && lF && "keptOpen" === FF.updates && VF.j.Hr("CodeEditorKeepEdits");
+              const aF = Ty.current;
+              xy.current = !1, Ty.current = null, qy(null);
+              if (!lF || "close" === FF.updates) return (0, WE.g)(), void(hF && oF());
+              if (!hF) return;
+              const RF = EE.current,
+                tF = UE.current;
+              UE.current = null;
+              const XF = "lobby" === (null === aF || void 0 === aF ? void 0 : aF.kind) && aF.path === (null === tF || void 0 === tF ? void 0 : tF.fromPath),
+                kF = tF && (XF || tF.toPath in RF || (0, fF.i)(tF.toPath)) ? tF.toPath : iy.current in RF ? iy.current : null !== (pF = (0, fF.d)(RF)) && void 0 !== pF ? pF : qF.f;
+              eE(kF)
             }
-        })), (0, ck.h)("WorldLinkedSchematic", (kk => {
-          EG(kk)
-        })), (0, ck.h)("refetchCode", (() => {
-          gk.featureFlags.canSeePlayerWrittenText && bk && rG.current && (mG || (gQ(), zk ? hk.l.Ij("EditLobbyCode", {
-            pos: yk
-          }) : hk.l.Ij("EditCodeBlock", {
-            pos: yk,
-            canChangePos: fk.current
+        })), (0, UF.f)("WorldLinkedSchematic", (FF => {
+          Dy(FF)
+        })), (0, UF.f)("refetchCode", (() => {
+          bF.featureFlags.canSeePlayerWrittenText && hF && xy.current && (dL || (GE(), lF ? VF.j.Hr("EditLobbyCode", {
+            pos: jF
+          }) : VF.j.Hr("EditCodeBlock", {
+            pos: jF,
+            canChangePos: xF.current
           })))
         }));
-        const Zh = (0, Qk.useCallback)((() => {
-            bk && (qm(!1), window.open("/docs", "_blank", "popup=yes,width=1200,height=800"))
-          }), [bk]),
-          jh = (0, Qk.useCallback)((() => {
-            qm(!1)
+        const uV = (0, EF.useCallback)((() => {
+            hF && (QL(!1), window.open("/docs", "_blank", "popup=yes,width=1200,height=800"))
+          }), [hF]),
+          HV = (0, EF.useCallback)((() => {
+            QL(!1)
           }), []);
-        (0, Qk.useEffect)((() => {
-          bk && mG && ("docsButton" === xG && Xm ? (0, aG.e)("docsButton") : xG && aG.i.includes(xG) && !Xm && (qm(!0), Om(!1)))
-        }), [bk, mG, xG, Xm, Om]);
-        const Mh = (0, Qk.useCallback)((() => {
-          Om(!1)
-        }), [Om]);
-        (0, Qk.useEffect)((() => {
-          bk && mG && kG && ("aiHelperButton" === ZG && Ym ? (0, aG.e)("aiHelperButton") : ZG && aG.c.includes(ZG) && !Ym && (Om(!0), qm(!1)))
-        }), [bk, mG, kG, ZG, Ym, Om]), (0, Qk.useEffect)((() => {
-          if (!DQ || !mG) return;
-          const kk = zk ? "worldCode" : "codeBlock";
-          return (0, aG.B)(kk, !0), () => {
-            (0, aG.B)(kk, !1)
+        (0, EF.useEffect)((() => {
+          hF && dL && ("docsButton" === Vy && JL ? (0, ny.d)("docsButton") : Vy && ny.h.includes(Vy) && !JL && (QL(!0), KL(!1)))
+        }), [hF, dL, Vy, JL, KL]);
+        const NV = (0, EF.useCallback)((() => {
+          KL(!1)
+        }), [KL]);
+        (0, EF.useEffect)((() => {
+          hF && dL && iL && ("aiHelperButton" === uy && WL ? (0, ny.d)("aiHelperButton") : uy && ny.c.includes(uy) && !WL && (KL(!0), QL(!1)))
+        }), [hF, dL, iL, uy, WL, KL]), (0, EF.useEffect)((() => {
+          if (!PE || !dL) return;
+          const FF = lF ? "worldCode" : "codeBlock";
+          return (0, ny.z)(FF, !0), () => {
+            (0, ny.z)(FF, !1)
           }
-        }), [DQ, mG, zk]), (0, Qk.useEffect)((() => {
-          if (bk) return () => {
-            jG.current ? jG.current = !1 : (0, aG.z)()
+        }), [PE, dL, lF]), (0, EF.useEffect)((() => {
+          if (hF) return () => {
+            Hy.current ? Hy.current = !1 : (0, ny.w)()
           }
-        }), [bk]), (0, Qk.useEffect)((() => {
-          (0, aG.E)("exportButton", !!GG)
-        }), [GG]);
+        }), [hF]), (0, EF.useEffect)((() => {
+          (0, ny.A)("exportButton", !!Fy)
+        }), [Fy]);
         const {
-          t: nh
-        } = (0, Rk.F)(), eh = !Ym && Nm > Vm, Xh = eh ? Uk.S : Uk.B, Uh = (0, Qk.useCallback)(((kk, mk, Gk) => {
-          hk.l.Ij("CodeEditorGoToLine", {
-            path: kk,
-            line: mk,
-            column: Gk
-          }), zk && LQ(kk)
-        }), [zk, LQ]), gh = (0, Qk.useMemo)((() => zk ? pQ.d : yk && vQ.forBlock(yk)), [zk, yk]), lh = (0, Qk.useCallback)((() => {
-          const kk = sG.current;
-          "codeBlock" === (null === kk || void 0 === kk ? void 0 : kk.kind) ? hk.l.Ij("codeCollabRun", {
-            docKey: (0, ik.t)(kk),
-            runId: vQ.startRun(kk.pos)
-          }): WQ(!0)
-        }), [WQ]), ph = !!mG && (zk || !!fk.current), qh = qQ({
-          store: gh,
-          codeBlock: !zk,
-          run: ph ? lh : null,
-          goToLine: Uh
-        }), Ch = (0, Qk.useCallback)((kk => {
-          XQ.current = kk
-        }), []), oh = function(kk, mk) {
-          const [Gk, hk] = (0, Qk.useState)(null);
-          return (0, Qk.useEffect)((() => {
-            if (!mk) return void hk(null);
-            let Gk = !1;
-            return rk(kk).then((kk => {
-              Gk || hk(kk)
-            }), (kk => {
-              console.error("[CodeEditor] could not collect the imported plugins", kk), Gk || hk(null)
+          t: rV
+        } = (0, aF.H)(), AV = !WL && BL > sL, CV = AV ? eF.I : eF.v, JV = (0, EF.useCallback)(((FF, LF, yF) => {
+          VF.j.Hr("CodeEditorGoToLine", {
+            path: FF,
+            line: LF,
+            column: yF
+          }), lF && RE(FF)
+        }), [lF, RE]), GV = (0, EF.useMemo)((() => lF ? bE.h : jF && tE.forBlock(jF)), [lF, jF]), eV = (0, EF.useCallback)((() => {
+          const FF = Ty.current;
+          "codeBlock" === (null === FF || void 0 === FF ? void 0 : FF.kind) ? VF.j.Hr("codeCollabRun", {
+            docKey: (0, gF.B)(FF),
+            runId: tE.startRun(FF.pos)
+          }): oE(!0)
+        }), [oE]), bV = !!dL && (lF || !!xF.current), vV = vE({
+          store: GV,
+          codeBlock: !lF,
+          run: bV ? eV : null,
+          goToLine: JV
+        }), QV = (0, EF.useCallback)((FF => {
+          CE.current = FF
+        }), []), MV = function(FF, LF) {
+          const [yF, VF] = (0, EF.useState)(null);
+          return (0, EF.useEffect)((() => {
+            if (!LF) return void VF(null);
+            let yF = !1;
+            return TF(FF).then((FF => {
+              yF || VF(FF)
+            }), (FF => {
+              console.error("[CodeEditor] could not collect the imported plugins", FF), yF || VF(null)
             })), () => {
-              Gk = !0
+              yF = !0
             }
-          }), [kk, mk]), Gk
-        }(IG, bk);
-        (0, Qk.useEffect)((() => {
-          oh && VG && !oh.includes(VG) && (yG(null), fG(null), zk && !rG.current && lQ(kQ.current))
-        }), [VG, oh, zk, lQ]), eQ.current = {
-          collabState: LG,
-          ensureJoinedPath: CQ,
-          waitForLobbyPath: oQ,
-          pullLobbyFiles: TQ,
-          t: nh,
-          canEditCode: !!mG
-        }, nQ.current || (nQ.current = new Hm({
+          }), [FF, LF]), yF
+        }(gy, hF);
+        (0, EF.useEffect)((() => {
+          MV && sy && !MV.includes(sy) && (Oy(null), Yy(null), lF && !xy.current && eE(iy.current))
+        }), [sy, MV, lF, eE]), AE.current = {
+          collabState: Ry,
+          ensureJoinedPath: QE,
+          waitForLobbyPath: ME,
+          pullLobbyFiles: fE,
+          t: rV,
+          canEditCode: !!dL
+        }, rE.current || (rE.current = new ZL({
           getLobbyFiles: () => ({
-            ...cQ.current,
-            ...(0, tk.l)(tG.current.assets)
+            ...EE.current,
+            ...(0, zF.m)(hy.current.assets)
           }),
-          deleteSchematic: async kk => {
-            const mk = await Zm({
+          deleteSchematic: async FF => {
+            const LF = await HL({
               action: "remove",
-              path: kk,
-              expectedRevision: tG.current.revision
+              path: FF,
+              expectedRevision: hy.current.revision
             });
-            BG(mk)
+            zy(LF)
           },
-          getActivePath: () => kQ.current,
+          getActivePath: () => iy.current,
           getCollabSnapshot: () => {
-            var kk;
-            if (mQ.current) return null;
-            const mk = null === (kk = eQ.current) || void 0 === kk ? void 0 : kk.collabState;
-            return mk ? {
-              doc: mk.doc,
-              version: mk.version,
-              clientID: mk.clientID,
-              docKey: mk.docKey,
-              httpConfig: mk.httpConfig
+            var FF;
+            if (dy.current) return null;
+            const LF = null === (FF = AE.current) || void 0 === FF ? void 0 : FF.collabState;
+            return LF ? {
+              doc: LF.doc,
+              version: LF.version,
+              clientID: LF.clientID,
+              docKey: LF.docKey,
+              httpConfig: LF.httpConfig
             } : null
           },
-          replaceActiveDoc: (kk, mk) => {
-            var Gk, Qk;
-            return null !== (Gk = null === (Qk = XQ.current) || void 0 === Qk ? void 0 : Qk.call(XQ, kk, mk)) && void 0 !== Gk && Gk
+          replaceActiveDoc: (FF, LF) => {
+            var yF, EF;
+            return null !== (yF = null === (EF = CE.current) || void 0 === EF ? void 0 : EF.call(CE, FF, LF)) && void 0 !== yF && yF
           },
-          ensureJoined: kk => eQ.current.ensureJoinedPath(kk),
-          createFile: (kk, mk) => {
-            !1 !== (null === mk || void 0 === mk ? void 0 : mk.focus) && (xQ.current = kk), Hk.gameBridge.send("sendCodeCollab", {
-              Am: ik.c.CreateFile,
-              ym: (0, ik.t)({
+          ensureJoined: FF => AE.current.ensureJoinedPath(FF),
+          createFile: (FF, LF) => {
+            !1 !== (null === LF || void 0 === LF ? void 0 : LF.focus) && (VE.current = FF), pF.gameBridge.send("sendCodeCollab", {
+              sL: gF.e.CreateFile,
+              lL: (0, gF.B)({
                 kind: "lobby",
-                path: kQ.current
+                path: iy.current
               }),
-              pj: kk
+              Lr: FF
             })
           },
-          renameFile: (kk, mk) => {
-            const Gk = (0, ik.t)({
+          renameFile: (FF, LF) => {
+            const yF = (0, gF.B)({
               kind: "lobby",
-              path: kQ.current
+              path: iy.current
             });
-            kQ.current === kk && (HQ.current = {
-              fromPath: kk,
-              toPath: mk
-            }, WG(mk)), Hk.gameBridge.send("sendCodeCollab", {
-              Am: ik.c.RenameFile,
-              ym: Gk,
-              pj: kk,
-              qj: mk
+            iy.current === FF && (UE.current = {
+              fromPath: FF,
+              toPath: LF
+            }, oy(LF)), pF.gameBridge.send("sendCodeCollab", {
+              sL: gF.e.RenameFile,
+              lL: yF,
+              Lr: FF,
+              yr: LF
             })
           },
-          deleteFile: kk => {
-            PQ(kk)
+          deleteFile: FF => {
+            aE(FF)
           },
-          waitForLobbyPath: (kk, mk, Gk) => eQ.current.waitForLobbyPath(kk, mk, Gk),
-          pullLobbyFiles: () => eQ.current.pullLobbyFiles(),
-          setMessage: (kk, mk) => {
-            UQ({
-              message: kk,
-              type: mk
+          waitForLobbyPath: (FF, LF, yF) => AE.current.waitForLobbyPath(FF, LF, yF),
+          pullLobbyFiles: () => AE.current.pullLobbyFiles(),
+          setMessage: (FF, LF) => {
+            JE({
+              message: FF,
+              type: LF
             })
           },
           onUnlinked: () => {
-            ZQ(!1)
+            uE(!1)
           },
-          t: kk => eQ.current.t(kk),
-          canEditCode: () => eQ.current.canEditCode,
+          t: FF => AE.current.t(FF),
+          canEditCode: () => AE.current.canEditCode,
           getStorageKey: () => {
             const {
-              gameNameWithVariation: kk,
-              lobbyName: mk
-            } = Hk.gameBridge.latest("connectedGame");
-            return (0, sk.c)(kk, mk)
+              gameNameWithVariation: FF,
+              lobbyName: LF
+            } = pF.gameBridge.latest("connectedGame");
+            return (0, iF.g)(FF, LF)
           }
         }));
-        const Rh = (0, Qk.useCallback)((async kk => {
-            const mk = nQ.current;
-            if (!mk) return !1;
+        const wV = (0, EF.useCallback)((async FF => {
+            const LF = rE.current;
+            if (!LF) return !1;
             try {
-              return await mk.writeLobbyFiles(kk)
-            } catch (Gk) {
-              return console.error("World Code AI: couldn't write the change", Gk), !1
+              return await LF.writeLobbyFiles(FF)
+            } catch (yF) {
+              return console.error("World Code AI: couldn't write the change", yF), !1
             }
           }), []),
-          Ph = (0, Qk.useCallback)((async kk => {
-            var mk, Gk;
-            const Qk = null === (mk = kk.find((kk => kk.path === RQ.c))) || void 0 === mk ? void 0 : mk.text,
-              hk = sG.current;
-            return void 0 !== Qk && "codeBlock" === (null === hk || void 0 === hk ? void 0 : hk.kind) && (!(null === (Gk = XQ.current) || void 0 === Gk || !Gk.call(XQ, (0, ik.t)(hk), Qk)) && (Ak.current = Qk, ym(Qk), !0))
+          aV = (0, EF.useCallback)((async FF => {
+            var LF, yF;
+            const EF = null === (LF = FF.find((FF => FF.path === wE.e))) || void 0 === LF ? void 0 : LF.text,
+              VF = Ty.current;
+            return void 0 !== EF && "codeBlock" === (null === VF || void 0 === VF ? void 0 : VF.kind) && (!(null === (yF = CE.current) || void 0 === yF || !yF.call(CE, (0, gF.B)(VF), EF)) && (OF.current = EF, OL(EF), !0))
           }), []),
-          Lh = (0, Qk.useCallback)((async () => {
+          RV = (0, EF.useCallback)((async () => {
             try {
-              var kk, mk;
-              const Gk = await Qh(Lk.h);
-              return !1 === Gk.canSeeCode ? null : null !== (kk = Gk.files) && void 0 !== kk ? kk : {
-                [Lk.h]: null !== (mk = Gk.code) && void 0 !== mk ? mk : ""
+              var FF, LF;
+              const yF = await LV(qF.f);
+              return !1 === yF.canSeeCode ? null : null !== (FF = yF.files) && void 0 !== FF ? FF : {
+                [qF.f]: null !== (LF = yF.code) && void 0 !== LF ? LF : ""
               }
-            } catch (Gk) {
-              return console.error("World Code AI: couldn't read World Code for a code block", Gk), null
+            } catch (yF) {
+              return console.error("World Code AI: couldn't read World Code for a code block", yF), null
             }
           }), []),
-          ih = (0, Qk.useMemo)((() => ({
-            [RQ.c]: Am
-          })), [Am]),
-          Ih = (0, Qk.useCallback)(((kk, mk) => {
-            hk.l.Ij("CodeEditorGoToLine", {
-              path: RQ.c,
-              line: mk
+          qV = (0, EF.useMemo)((() => ({
+            [wE.e]: lL
+          })), [lL]),
+          gV = (0, EF.useCallback)(((FF, LF) => {
+            VF.j.Hr("CodeEditorGoToLine", {
+              path: wE.e,
+              line: LF
             })
           }), []);
-        (0, Qk.useEffect)((() => {
-          Ym && bk && zm(Nm)
-        }), [Ym, bk, Nm]);
-        const Th = (0, Qk.useCallback)((() => {
-            var kk, mk;
-            WQ();
-            const Gk = (0, gk.isTouchscreen)() ? "open World Code again" : `press ${null!==(kk=null===(mk=lk.A.OpenCodeEditor)||void 0===mk?void 0:mk[0])&&void 0!==kk?kk:"F8"}`,
-              Qk = zk ? `\ud83e\udd16 Try out your change, then ${Gk} to tell the AI Helper how it went.` : "\ud83e\udd16 Click the code block to try your change, then open it again to tell the AI Helper how it went.";
-            hk.l.Ij("chat", {
+        (0, EF.useEffect)((() => {
+          WL && hF && SL(BL)
+        }), [WL, hF, BL]);
+        const fV = (0, EF.useCallback)((() => {
+            var FF, LF;
+            oE();
+            const yF = (0, bF.isTouchscreen)() ? "open World Code again" : `press ${null!==(FF=null===(LF=vF.x.OpenCodeEditor)||void 0===LF?void 0:LF[0])&&void 0!==FF?FF:"F8"}`,
+              EF = lF ? `\ud83e\udd16 Try out your change, then ${yF} to tell the AI Helper how it went.` : "\ud83e\udd16 Click the code block to try your change, then open it again to tell the AI Helper how it went.";
+            VF.j.Hr("chat", {
               content: [{
-                str: Qk,
+                str: EF,
                 style: {
-                  color: Sk.t.cyanUiText
+                  color: kF.u.cyanUiText
                 }
               }]
             })
-          }), [WQ, zk]),
-          vh = (0, Qk.useCallback)((kk => {
-            const mk = yk,
-              Gk = fk.current;
-            zk || !mk || Hk.gameBridge.lookup("codeBlockClickable", mk) ? (0, YQ.j)(kk, {
+          }), [oE, lF]),
+          tV = (0, EF.useCallback)((FF => {
+            const LF = jF,
+              yF = xF.current;
+            lF || !LF || pF.gameBridge.lookup("codeBlockClickable", LF) ? (0, WE.j)(FF, {
               submit: () => {
-                WQ(), hk.l.Ij("chat", {
+                oE(), VF.j.Hr("chat", {
                   content: [{
                     str: "\ud83e\udd16 Testing your change. The AI Helper comes back in a moment.",
                     style: {
-                      color: Sk.t.cyanUiText
+                      color: kF.u.cyanUiText
                     }
                   }]
-                }), !zk && mk && setTimeout((() => {
-                  Hk.gameBridge.send("clickCodeBlock", mk)
+                }), !lF && LF && setTimeout((() => {
+                  pF.gameBridge.send("clickCodeBlock", LF)
                 }), 1e3)
               },
               reopen: () => {
-                (0, UG.p)() || (zk ? hk.l.Ij("EditLobbyCode", {
-                  pos: mk
-                }) : hk.l.Ij("EditCodeBlock", {
-                  pos: mk,
-                  canChangePos: Gk
+                (0, Jy.p)() || (lF ? VF.j.Hr("EditLobbyCode", {
+                  pos: LF
+                }) : VF.j.Hr("EditCodeBlock", {
+                  pos: LF,
+                  canChangePos: yF
                 }))
               }
-            }) : Th()
-          }), [WQ, zk, yk, Th]),
-          Sh = (0, Qk.useCallback)((() => {
-            Om(!1)
-          }), [Om]),
-          uh = (0, Qk.useRef)(uQ);
-        uh.current = uQ;
-        const Dh = (0, Qk.useCallback)((function(kk) {
-            let mk = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            hk.l.Ij("WorldCodeAiDraft", {
-              text: kk,
-              send: mk
-            }), hk.l.Ij("EditLobbyCode", {
-              pos: yk
+            }) : fV()
+          }), [oE, lF, jF, fV]),
+          XV = (0, EF.useCallback)((() => {
+            KL(!1)
+          }), [KL]),
+          kV = (0, EF.useRef)(kE);
+        kV.current = kE;
+        const PV = (0, EF.useCallback)((function(FF) {
+            let LF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            VF.j.Hr("WorldCodeAiDraft", {
+              text: FF,
+              send: LF
+            }), VF.j.Hr("EditLobbyCode", {
+              pos: jF
             })
-          }), [yk]),
-          ah = (0, Qk.useCallback)((kk => {
-            kk.codeBlock && !zk && uh.current(), kk.codeBlock ? hk.l.Ij("EditCodeBlock", {
-              pos: [...kk.pos],
-              canChangePos: kk.canChangePos
-            }) : hk.l.Ij("EditLobbyCode", {
-              pos: yk
+          }), [jF]),
+          nV = (0, EF.useCallback)((FF => {
+            FF.codeBlock && !lF && kV.current(), FF.codeBlock ? VF.j.Hr("EditCodeBlock", {
+              pos: [...FF.pos],
+              canChangePos: FF.canChangePos
+            }) : VF.j.Hr("EditLobbyCode", {
+              pos: jF
             })
-          }), [yk, zk]);
-        (0, ck.h)("WorldCodeAiDraft", (kk => {
-          zk && (bm(kk), Om(!0))
+          }), [jF, lF]);
+        (0, UF.f)("WorldCodeAiDraft", (FF => {
+          lF && (mL(FF), KL(!0))
         }));
-        const wh = !!mG && !!xG && aG.i.includes(xG),
-          Eh = !!mG && !!ZG && aG.c.includes(ZG);
-        (0, Qk.useEffect)((() => {
-          bk && Ym && kG && !wh && qm(!1)
-        }), [bk, Ym, kG, wh]);
-        const Yh = (0, Qk.useCallback)((() => {
-            Om(!1), qm(!1)
-          }), [Om]),
+        const IV = !!dL && !!Vy && ny.h.includes(Vy),
+          DV = !!dL && !!uy && ny.c.includes(uy);
+        (0, EF.useEffect)((() => {
+          hF && WL && iL && !IV && QL(!1)
+        }), [hF, WL, iL, IV]);
+        const WV = (0, EF.useCallback)((() => {
+            KL(!1), QL(!1)
+          }), [KL]),
           {
-            hM: Oh,
-            setWorld: Kh,
-            toggleWorld: bh
-          } = function(kk) {
+            zr: KV,
+            setWorld: cV,
+            toggleWorld: mV
+          } = function(FF) {
             let {
-              showAi: mk,
-              showDocs: Gk,
-              showChat: hk,
-              showConsole: ck,
-              hideOtherRightPanels: xk
-            } = kk;
-            const [Hk, Jk] = (0, Qk.useState)("hidden"), dk = (0, Qk.useRef)(null), Zk = (0, Qk.useCallback)((() => {
-              dk.current = null, Jk((kk => "hidden" === kk ? kk : (0, um.e)() ? "hidden" : "shown"))
+              showAi: LF,
+              showDocs: yF,
+              showChat: VF,
+              showConsole: UF,
+              hideOtherRightPanels: ZF
+            } = FF;
+            const [pF, uF] = (0, EF.useState)("hidden"), HF = (0, EF.useRef)(null), NF = (0, EF.useCallback)((() => {
+              HF.current = null, uF((FF => "hidden" === FF ? FF : (0, kL.d)() ? "hidden" : "shown"))
             }), []);
-            (0, Qk.useEffect)((() => {
-              (mk || Gk) && Zk()
-            }), [mk, Gk, Zk]), (0, Qk.useEffect)((() => {
-              hk && Zk()
-            }), [hk, Zk]), (0, Qk.useEffect)((() => {
-              ck && Zk()
-            }), [ck, Zk]);
-            const jk = "hidden" !== Hk && (0, um.e)();
-            (0, Qk.useLayoutEffect)((() => {
-              if (jk) {
-                const kk = document.activeElement;
-                kk instanceof HTMLElement && kk.closest(".cm-content") && (dk.current = kk, kk.blur())
+            (0, EF.useEffect)((() => {
+              (LF || yF) && NF()
+            }), [LF, yF, NF]), (0, EF.useEffect)((() => {
+              VF && NF()
+            }), [VF, NF]), (0, EF.useEffect)((() => {
+              UF && NF()
+            }), [UF, NF]);
+            const rF = "hidden" !== pF && (0, kL.d)();
+            (0, EF.useLayoutEffect)((() => {
+              if (rF) {
+                const FF = document.activeElement;
+                FF instanceof HTMLElement && FF.closest(".cm-content") && (HF.current = FF, FF.blur())
               } else {
-                var kk;
-                null === (kk = dk.current) || void 0 === kk || kk.focus(), dk.current = null
+                var FF;
+                null === (FF = HF.current) || void 0 === FF || FF.focus(), HF.current = null
               }
-            }), [jk]);
-            const Mk = (0, Qk.useCallback)((() => {
-              "hidden" === Hk ? (Jk("shown"), (0, um.e)() && xk()) : Jk("hidden")
-            }), [Hk, xk]);
+            }), [rF]);
+            const AF = (0, EF.useCallback)((() => {
+              "hidden" === pF ? (uF("shown"), (0, kL.d)() && ZF()) : uF("hidden")
+            }), [pF, ZF]);
             return {
-              hM: Hk,
-              setWorld: Jk,
-              toggleWorld: Mk
+              zr: pF,
+              setWorld: uF,
+              toggleWorld: AF
             }
           }({
-            showAi: Ym,
-            showDocs: Xm,
-            showChat: Cm,
-            showConsole: qh.shown,
-            hideOtherRightPanels: Yh
+            showAi: WL,
+            showDocs: JL,
+            showChat: ML,
+            showConsole: vV.shown,
+            hideOtherRightPanels: WV
           }),
-          th = (0, Qk.useCallback)((() => {
-            Kh("hidden")
-          }), [Kh]),
-          Bh = (0, Qk.useCallback)((() => {
-            om(!1)
+          hV = (0, EF.useCallback)((() => {
+            cV("hidden")
+          }), [cV]),
+          zV = (0, EF.useCallback)((() => {
+            wL(!1)
           }), []),
-          Nh = Ym && null !== rm && kG,
-          Wh = (0, Qk.useCallback)((() => {
-            bm(null)
+          BV = WL && null !== xL && iL,
+          oV = (0, EF.useCallback)((() => {
+            mL(null)
           }), []),
-          [Vh, zh] = (0, Qk.useState)(null);
-        (0, ck.h)("WorldCodeAiSelection", (kk => {
-          bk && (zh(kk), Om(!0), qm(!1))
+          [sV, SV] = (0, EF.useState)(null);
+        (0, UF.f)("WorldCodeAiSelection", (FF => {
+          hF && (SV(FF), KL(!0), QL(!1))
         }));
-        const Ah = (0, Qk.useCallback)((() => {
-          zh(null)
+        const lV = (0, EF.useCallback)((() => {
+          SV(null)
         }), []);
-        (0, Qk.useEffect)((() => pQ.d.subscribeErrors((kk => {
+        (0, EF.useEffect)((() => bE.h.subscribeErrors((FF => {
           let {
-            text: mk
-          } = kk;
-          (zk || null !== fm.current) && (Bm((kk => [...kk, mk].slice(-10))), Wm((kk => kk + 1)), (0, YQ.f)(mk))
-        }))), [zk]), (0, Qk.useEffect)((() => {
-          if (!bk || !zk || !jQ) return;
-          let kk = !1;
-          return (async (mk, Gk) => {
-            const Qk = await (null === (mk = nQ.current) || void 0 === mk ? void 0 : mk.tryRestoreHandle());
-            !kk && Qk && (ZQ(!0), null === (Gk = nQ.current) || void 0 === Gk || Gk.startWhenReady())
+            text: LF
+          } = FF;
+          (lF || null !== YL.current) && (zL((FF => [...FF, LF].slice(-10))), oL((FF => FF + 1)), (0, WE.f)(LF))
+        }))), [lF]), (0, EF.useEffect)((() => {
+          if (!hF || !lF || !HE) return;
+          let FF = !1;
+          return (async (LF, yF) => {
+            const EF = await (null === (LF = rE.current) || void 0 === LF ? void 0 : LF.tryRestoreHandle());
+            !FF && EF && (uE(!0), null === (yF = rE.current) || void 0 === yF || yF.startWhenReady())
           })(), () => {
-            kk = !0
+            FF = !0
           }
-        }), [bk, zk, jQ]), (0, Qk.useEffect)((() => {
-          var kk;
-          bk || (null === (kk = nQ.current) || void 0 === kk || kk.stopContinuousSync(), gQ(!1), MG.current && (MG.current = !1, (0, dk.c)()))
-        }), [bk, gQ]);
-        const yh = (0, Qk.useCallback)((async () => {
-            if (jQ && nQ.current) try {
-              if (!await nQ.current.linkFolder()) return;
-              ZQ(!0), await nQ.current.startWhenReady()
-            } catch (kk) {
-              console.error("[WorldCodeDirectorySync] Link failed", kk), UQ({
-                message: nh("codeEditor:directorySyncError"),
+        }), [hF, lF, HE]), (0, EF.useEffect)((() => {
+          var FF;
+          hF || (null === (FF = rE.current) || void 0 === FF || FF.stopContinuousSync(), GE(!1), Ny.current && (Ny.current = !1, (0, HF.d)()))
+        }), [hF, GE]);
+        const OV = (0, EF.useCallback)((async () => {
+            if (HE && rE.current) try {
+              if (!await rE.current.linkFolder()) return;
+              uE(!0), await rE.current.startWhenReady()
+            } catch (FF) {
+              console.error("[WorldCodeDirectorySync] Link failed", FF), JE({
+                message: rV("codeEditor:directorySyncError"),
                 type: "warning"
               })
             }
-          }), [jQ, nh]),
-          Fh = (0, Qk.useCallback)((async () => {
-            nQ.current && await nQ.current.unlinkFolder()
+          }), [HE, rV]),
+          jV = (0, EF.useCallback)((async () => {
+            rE.current && await rE.current.unlinkFolder()
           }), []),
-          fh = (0, Qk.useCallback)((() => {
-            jQ ? dQ ? Fh() : yh() : ak.NotificationProvider.showAlertPopup({
+          YV = (0, EF.useCallback)((() => {
+            HE ? pE ? jV() : OV() : IF.NotificationProvider.showAlertPopup({
               title: "codeEditor:directorySyncUnsupported",
               subtitle: "codeEditor:directorySyncUnsupportedBody",
               confirmText: "general:ok",
-              middleScreenPopupContainerClassName: Wk.d
+              middleScreenPopupContainerClassName: sF.d
             })
-          }), [jQ, dQ, yh, Fh]),
-          rh = {
-            chat: Cm && Lm,
-            console: qh.shown,
-            worldView: "hidden" !== Oh,
-            docs: Xm,
-            ai: Nh
+          }), [HE, pE, OV, jV]),
+          xV = {
+            chat: ML && qL,
+            console: vV.shown,
+            worldView: "hidden" !== KV,
+            docs: JL,
+            ai: BV
           },
-          sh = RG(Dm.filter((kk => rh[kk]))),
-          kc = kk => sh.includes(kk),
-          mc = kc("worldView") && !(zk && null !== (0, KQ.D)(am)),
-          Gc = kk => rh[kk] && !kc(kk),
-          Qc = (kk, mk) => () => {
-            Gc(kk) ? Fm(kk) : mk()
+          TV = wy(PL.filter((FF => xV[FF]))),
+          iV = FF => TV.includes(FF),
+          dV = iV("worldView") && !(lF && null !== (0, cE.M)(nL)),
+          FU = FF => xV[FF] && !iV(FF),
+          LU = (FF, LF) => () => {
+            FU(FF) ? jL(FF) : LF()
           },
-          hc = wh && Gc("docs") ? "docs" : Eh && Gc("ai") && "ai";
-        (0, Qk.useEffect)((() => {
-          hc && Fm(hc)
-        }), [hc]);
-        const cc = (0, Ek.jsx)(JQ, {
-            shown: Oh,
-            inView: mc,
-            setShown: Kh,
-            canInsertCode: !!mG && !VG,
-            unlock: zk ? BQ : NQ
+          yU = IV && FU("docs") ? "docs" : DV && FU("ai") && "ai";
+        (0, EF.useEffect)((() => {
+          yU && jL(yU)
+        }), [yU]);
+        const EU = (0, WF.jsx)(ZE, {
+            shown: KV,
+            inView: dV,
+            setShown: cV,
+            canInsertCode: !!dL && !sy,
+            unlock: lF ? zE : BE
           }),
-          xc = (0, Ek.jsx)(Qk.Suspense, {
-            fallback: (0, Ek.jsx)("div", {
+          VU = (0, WF.jsx)(EF.Suspense, {
+            fallback: (0, WF.jsx)("div", {
               className: "DocsPanel",
-              children: (0, Ek.jsx)(pk.b, {})
+              children: (0, WF.jsx)(QF.c, {})
             }),
-            children: (0, Ek.jsx)(sQ, {
-              popOutDocs: Zh,
-              hideDocs: jh,
-              tutorialEnabled: !!mG
+            children: (0, WF.jsx)(TE, {
+              popOutDocs: uV,
+              hideDocs: HV,
+              tutorialEnabled: !!dL
             })
           }),
-          Hc = Nh && (0, Ek.jsx)(Qk.Suspense, {
-            fallback: (0, Ek.jsx)("div", {
+          UU = BV && (0, WF.jsx)(EF.Suspense, {
+            fallback: (0, WF.jsx)("div", {
               className: "CodeEditorPanelLoading",
-              children: (0, Ek.jsx)(pk.b, {})
+              children: (0, WF.jsx)(QF.c, {})
             }),
-            children: (0, Ek.jsx)(kh, {
-              target: rm,
-              chatKey: `${CG.gameNameWithVariation}/${CG.lobbyName}/aiHelper`,
-              historyKey: `${CG.gameNameWithVariation}/${CG.lobbyName}/${rm.key}`,
-              schematicId: vG,
-              files: rm.codeBlock ? ih : IG,
-              activePath: rm.codeBlock ? RQ.c : NG,
-              canEdit: !!mG && (rm.codeBlock ? !!fk.current : !VG),
-              isLoaded: null !== LG,
-              errors: tm,
-              errorCount: Nm,
-              applyFiles: rm.codeBlock ? Ph : Rh,
-              submit: Th,
-              testRun: vh,
-              close: Sh,
-              goToLine: rm.codeBlock ? Ih : Uh,
-              openWorldCode: rm.codeBlock ? Dh : void 0,
-              readWorldCode: rm.codeBlock ? Lh : void 0,
-              viewChunk: mh,
-              viewGameState: Gh,
-              openTarget: mG ? ah : void 0,
-              draft: Km,
-              onDraftUsed: Wh,
-              selection: Vh,
-              onSelectionUsed: Ah
-            }, rm.key)
+            children: (0, WF.jsx)(iE, {
+              target: xL,
+              chatKey: `${Qy.gameNameWithVariation}/${Qy.lobbyName}/aiHelper`,
+              historyKey: `${Qy.gameNameWithVariation}/${Qy.lobbyName}/${xL.key}`,
+              schematicId: ty,
+              files: xL.codeBlock ? qV : gy,
+              activePath: xL.codeBlock ? wE.e : By,
+              canEdit: !!dL && (xL.codeBlock ? !!xF.current : !sy),
+              isLoaded: null !== Ry,
+              errors: hL,
+              errorCount: BL,
+              applyFiles: xL.codeBlock ? aV : wV,
+              submit: fV,
+              testRun: tV,
+              close: XV,
+              goToLine: xL.codeBlock ? gV : JV,
+              openWorldCode: xL.codeBlock ? PV : void 0,
+              readWorldCode: xL.codeBlock ? RV : void 0,
+              viewChunk: dE,
+              viewGameState: FV,
+              openTarget: dL ? nV : void 0,
+              draft: cL,
+              onDraftUsed: oV,
+              selection: sV,
+              onSelectionUsed: lV
+            }, xL.key)
           }),
-          Jc = zk && "hidden" !== Oh,
-          dc = {
-            CodeEditorLight: jm,
-            WorldShown: mc,
-            WorldTouchControl: "touchControls" === Sm
+          ZU = lF && "hidden" !== KV,
+          pU = {
+            CodeEditorLight: NL,
+            WorldShown: dV,
+            WorldTouchControl: "touchControls" === XL
           },
-          Zc = (0, Ek.jsxs)(Ek.Fragment, {
-            children: [(0, Ek.jsx)(uG.h, {
-              tooltipInner: nh(GG ? "codeEditor:exportTooltip" : "codeEditor:exportOwnerOnly"),
-              delayShow: GG ? void 0 : 0,
-              hideTooltip: "exportButton" === QG,
-              children: (0, Ek.jsx)(DG.e, {
+          uU = (0, WF.jsxs)(WF.Fragment, {
+            children: [(0, WF.jsx)(ky.e, {
+              tooltipInner: rV(Fy ? "codeEditor:exportTooltip" : "codeEditor:exportOwnerOnly"),
+              delayShow: Fy ? void 0 : 0,
+              hideTooltip: "exportButton" === Ly,
+              children: (0, WF.jsx)(Py.i, {
                 tutorial: "welcome",
                 step: "exportButton",
-                text: nh("codeEditor:tutorialExport"),
-                enabled: !!mG,
-                children: (0, Ek.jsx)(Uk.k, {
+                text: rV("codeEditor:tutorialExport"),
+                enabled: !!dL,
+                children: (0, WF.jsx)(eF.i, {
                   className: "CodeEditorButton",
-                  disabled: !GG,
+                  disabled: !Fy,
                   onClick: () => {
-                    VQ()
+                    sE()
                   },
                   padDestructive: !0,
-                  children: nh("codeEditor:exportWorld")
+                  children: rV("codeEditor:exportWorld")
                 })
               })
-            }), GG && Date.now() < Date.UTC(2027, 0, 1) && (0, Ek.jsx)(bG, {
-              onExport: VQ
-            }), (0, Ek.jsx)(SQ, {
-              hM: Oh,
-              setWorld: Kh,
-              toggleWorld: bh,
-              aiShown: Nh,
-              closeAi: Sh
+            }), Fy && Date.now() < Date.UTC(2027, 0, 1) && (0, WF.jsx)(my, {
+              onExport: sE
+            }), (0, WF.jsx)(XE, {
+              zr: KV,
+              setWorld: cV,
+              toggleWorld: mV,
+              aiShown: BV,
+              closeAi: XV
             })]
           }),
-          jc = mG && (0, Ek.jsx)(uG.h, {
-            tooltipInner: nh("codeEditor:helpTooltip"),
-            hideTooltip: "helpButton" === QG,
-            children: (0, Ek.jsx)(DG.e, {
+          HU = dL && (0, WF.jsx)(ky.e, {
+            tooltipInner: rV("codeEditor:helpTooltip"),
+            hideTooltip: "helpButton" === Ly,
+            children: (0, WF.jsx)(Py.i, {
               tutorial: "welcome",
               step: "helpButton",
-              text: nh("codeEditor:tutorialHelpButton"),
+              text: rV("codeEditor:tutorialHelpButton"),
               placement: "bottom",
-              children: (0, Ek.jsx)(Uk.d, {
+              children: (0, WF.jsx)(eF.d, {
                 className: "CodeEditorHelpButton",
-                ariaLabel: nh("codeEditor:helpTooltip"),
+                ariaLabel: rV("codeEditor:helpTooltip"),
                 onClick: () => {
-                  (0, aG.e)("helpButton"), ak.NotificationProvider.showCustomPopup({
-                    body: kk => (0, Ek.jsx)(wG, {
-                      close: kk
+                  (0, ny.d)("helpButton"), IF.NotificationProvider.showCustomPopup({
+                    body: FF => (0, WF.jsx)(Iy, {
+                      close: FF
                     }),
                     unlockPointerKey: "codeEditorTutorials",
-                    middleScreenPopupContainerClassName: Wk.d
+                    middleScreenPopupContainerClassName: sF.d
                   })
                 },
-                children: (0, Ek.jsx)("div", {
+                children: (0, WF.jsx)("div", {
                   className: "CodeEditorHelpButtonInner",
-                  children: (0, Ek.jsx)(uk.c, {
+                  children: (0, WF.jsx)(PF.b, {
                     name: "circle-question"
                   })
                 })
               })
             })
           }),
-          Mc = (0, Ek.jsxs)(Ek.Fragment, {
-            children: [(0, Ek.jsx)(DG.b, {
+          NU = (0, WF.jsxs)(WF.Fragment, {
+            children: [(0, WF.jsx)(Py.c, {
               tutorial: "welcome",
               step: "codeBlockIntro",
-              text: nh("codeEditor:tutorialCodeBlockIntro"),
-              enabled: !!mG && !zk
-            }), (0, Ek.jsx)(DG.b, {
+              text: rV("codeEditor:tutorialCodeBlockIntro"),
+              enabled: !!dL && !lF
+            }), (0, WF.jsx)(Py.c, {
               tutorial: "welcome",
               step: "worldCodeIntro",
-              text: (0, Ek.jsxs)(Ek.Fragment, {
-                children: [(0, Ek.jsx)("p", {
-                  children: nh("codeEditor:tutorialWorldCodeWelcome")
-                }), (0, Ek.jsxs)("ul", {
+              text: (0, WF.jsxs)(WF.Fragment, {
+                children: [(0, WF.jsx)("p", {
+                  children: rV("codeEditor:tutorialWorldCodeWelcome")
+                }), (0, WF.jsxs)("ul", {
                   className: "TutorialStepList",
-                  children: [(0, Ek.jsx)("li", {
-                    children: nh("codeEditor:tutorialWorldCodeUseSetUp")
-                  }), (0, Ek.jsx)("li", {
-                    children: nh("codeEditor:tutorialWorldCodeUseReact")
-                  }), (0, Ek.jsx)("li", {
-                    children: nh("codeEditor:tutorialWorldCodeUseRun")
+                  children: [(0, WF.jsx)("li", {
+                    children: rV("codeEditor:tutorialWorldCodeUseSetUp")
+                  }), (0, WF.jsx)("li", {
+                    children: rV("codeEditor:tutorialWorldCodeUseReact")
+                  }), (0, WF.jsx)("li", {
+                    children: rV("codeEditor:tutorialWorldCodeUseRun")
                   })]
                 })]
               }),
-              enabled: !!mG && zk
-            }), (0, Ek.jsx)(Yk, {
-              peers: null !== (mk = null === LG || void 0 === LG ? void 0 : LG.peers) && void 0 !== mk ? mk : []
-            }), (0, Ek.jsxs)("div", {
-              className: Ck()("CodeEditorMainArea", {
-                WorldCovers: mc && "expanded" === Oh,
-                WorldCoversWhenNarrow: mc && "shown" === Oh
+              enabled: !!dL && lF
+            }), (0, WF.jsx)(KF, {
+              peers: null !== (LF = null === Ry || void 0 === Ry ? void 0 : Ry.peers) && void 0 !== LF ? LF : []
+            }), (0, WF.jsxs)("div", {
+              className: wF()("CodeEditorMainArea", {
+                WorldCovers: dV && "expanded" === KV,
+                WorldCoversWhenNarrow: dV && "shown" === KV
               }),
-              children: [(0, Ek.jsxs)(PG, {
+              children: [(0, WF.jsxs)(ay, {
                 panels: {
-                  chat: rh.chat && {
-                    content: (0, Ek.jsx)(zG, {
-                      inputRef: Rm
+                  chat: xV.chat && {
+                    content: (0, WF.jsx)(Sy, {
+                      inputRef: aL
                     }),
-                    close: Bh
+                    close: zV
                   },
-                  console: rh.console && {
-                    content: qh.render(),
-                    close: qh.close
+                  console: xV.console && {
+                    content: vV.render(),
+                    close: vV.close
                   },
-                  worldView: rh.worldView && {
-                    content: cc,
-                    close: th
+                  worldView: xV.worldView && {
+                    content: EU,
+                    close: hV
                   },
-                  docs: rh.docs && {
-                    content: xc,
-                    close: wh ? void 0 : jh
+                  docs: xV.docs && {
+                    content: VU,
+                    close: IV ? void 0 : HV
                   },
-                  ai: rh.ai && {
-                    content: Hc,
-                    close: Eh ? void 0 : Sh
+                  ai: xV.ai && {
+                    content: UU,
+                    close: DV ? void 0 : XV
                   }
                 },
-                worldExpanded: "expanded" === Oh,
-                children: [zk && (0, Ek.jsx)(Vk, {
-                  schematics: OG.assets,
-                  onManageSchematic: kk => {
-                    mG && ak.NotificationProvider.showCustomPopup({
-                      body: mk => (0, Ek.jsx)(Um, {
-                        initialPath: kk,
-                        onChanged: BG,
-                        onClose: mk
+                worldExpanded: "expanded" === KV,
+                children: [lF && (0, WF.jsx)(SF, {
+                  schematics: Ky.assets,
+                  onManageSchematic: FF => {
+                    dL && IF.NotificationProvider.showCustomPopup({
+                      body: LF => (0, WF.jsx)(GL, {
+                        initialPath: FF,
+                        onChanged: zy,
+                        onClose: LF
                       }),
                       unlockPointerKey: "worldCodeSchematics",
-                      middleScreenPopupContainerClassName: Wk.d
+                      middleScreenPopupContainerClassName: sF.d
                     })
                   },
-                  files: IG,
-                  activePath: NG,
-                  canEdit: !!mG,
-                  directoryLinked: dQ,
-                  pluginNames: null !== oh && void 0 !== oh ? oh : xh,
-                  activePluginName: VG,
-                  activePluginFile: FG,
-                  onSelect: LQ,
-                  onSelectPlugin: iQ,
-                  onToggleDirectorySync: fh,
-                  onCreate: kk => {
-                    xQ.current = kk, Hk.gameBridge.send("sendCodeCollab", {
-                      Am: ik.c.CreateFile,
-                      ym: (0, ik.t)({
+                  files: gy,
+                  activePath: By,
+                  canEdit: !!dL,
+                  directoryLinked: pE,
+                  pluginNames: null !== MV && void 0 !== MV ? MV : VV,
+                  activePluginName: sy,
+                  activePluginFile: jy,
+                  onSelect: RE,
+                  onSelectPlugin: qE,
+                  onToggleDirectorySync: YV,
+                  onCreate: FF => {
+                    VE.current = FF, pF.gameBridge.send("sendCodeCollab", {
+                      sL: gF.e.CreateFile,
+                      lL: (0, gF.B)({
                         kind: "lobby",
-                        path: kQ.current
+                        path: iy.current
                       }),
-                      pj: kk
+                      Lr: FF
                     })
                   },
-                  onRename: (kk, mk) => {
-                    kQ.current === kk && (HQ.current = {
-                      fromPath: kk,
-                      toPath: mk
-                    }, WG(mk)), Hk.gameBridge.send("sendCodeCollab", {
-                      Am: ik.c.RenameFile,
-                      ym: (0, ik.t)({
+                  onRename: (FF, LF) => {
+                    iy.current === FF && (UE.current = {
+                      fromPath: FF,
+                      toPath: LF
+                    }, oy(LF)), pF.gameBridge.send("sendCodeCollab", {
+                      sL: gF.e.RenameFile,
+                      lL: (0, gF.B)({
                         kind: "lobby",
-                        path: kQ.current
+                        path: iy.current
                       }),
-                      pj: kk,
-                      qj: mk
+                      Lr: FF,
+                      yr: LF
                     })
                   },
-                  onRenameFolder: (kk, mk) => {
-                    const [Gk] = (0, Ik.j)([kQ.current], kk, mk);
-                    Gk && (HQ.current = {
-                      fromPath: Gk[0],
-                      toPath: Gk[1]
-                    }, WG(Gk[1])), Hk.gameBridge.send("sendCodeCollab", {
-                      Am: ik.c.RenameFolder,
-                      ym: (0, ik.t)({
+                  onRenameFolder: (FF, LF) => {
+                    const [yF] = (0, fF.n)([iy.current], FF, LF);
+                    yF && (UE.current = {
+                      fromPath: yF[0],
+                      toPath: yF[1]
+                    }, oy(yF[1])), pF.gameBridge.send("sendCodeCollab", {
+                      sL: gF.e.RenameFolder,
+                      lL: (0, gF.B)({
                         kind: "lobby",
-                        path: kQ.current
+                        path: iy.current
                       }),
-                      pj: kk,
-                      qj: mk
+                      Lr: FF,
+                      yr: LF
                     })
                   },
-                  onDelete: PQ
-                }), (0, Ek.jsx)(Qk.Suspense, {
-                  fallback: (0, Ek.jsx)("div", {
+                  onDelete: aE
+                }), (0, WF.jsx)(EF.Suspense, {
+                  fallback: (0, WF.jsx)("div", {
                     className: "CodeEditorContent",
-                    children: (0, Ek.jsx)(pk.b, {})
+                    children: (0, WF.jsx)(QF.c, {})
                   }),
-                  children: (0, Ek.jsx)(rQ, {
-                    isLobbyCode: zk,
-                    code: LG ? LG.doc : Ak.current,
-                    files: zk ? IG : void 0,
-                    activePath: zk ? NG : void 0,
-                    pluginName: VG,
-                    pluginFile: FG,
-                    pluginSource: VG && FG ? null === (Gk = Kk.f[VG]) || void 0 === Gk ? void 0 : Gk.files[FG] : void 0,
-                    onChange: dh,
-                    canEditCode: mG,
-                    setTemporaryMessage: UQ,
-                    onEscape: zQ,
-                    showTooltips: xm,
-                    lightMode: jm,
-                    collabState: LG,
-                    setActiveDocReplacer: Ch,
-                    showAiHints: kG && nm,
-                    canAiChangeCode: ph,
-                    consoleStore: gh,
-                    onRemoteDocChange: kk => {
-                      var mk;
-                      (Ak.current = kk, zk) ? (TG((mk => ({
-                        ...mk,
-                        [kQ.current]: kk
-                      }))), null === (mk = nQ.current) || void 0 === mk || mk.onDocTextChanged(kQ.current, kk)) : ym(kk)
+                  children: (0, WF.jsx)(xE, {
+                    isLobbyCode: lF,
+                    code: Ry ? Ry.doc : OF.current,
+                    files: lF ? gy : void 0,
+                    activePath: lF ? By : void 0,
+                    pluginName: sy,
+                    pluginFile: jy,
+                    pluginSource: sy && jy ? null === (yF = mF.e[sy]) || void 0 === yF ? void 0 : yF.files[jy] : void 0,
+                    onChange: pV,
+                    canEditCode: dL,
+                    setTemporaryMessage: JE,
+                    onEscape: SE,
+                    showTooltips: UL,
+                    lightMode: NL,
+                    collabState: Ry,
+                    setActiveDocReplacer: QV,
+                    showAiHints: iL && AL,
+                    canAiChangeCode: bV,
+                    consoleStore: GV,
+                    onRemoteDocChange: FF => {
+                      var LF;
+                      (OF.current = FF, lF) ? (fy((LF => ({
+                        ...LF,
+                        [iy.current]: FF
+                      }))), null === (LF = rE.current) || void 0 === LF || LF.onDocTextChanged(iy.current, FF)) : OL(FF)
                     }
                   })
                 })]
-              }), (0, Ek.jsx)("div", {
-                className: Ck()("CodeEditorMessage", {
-                  CodeEditorMessageHidden: !cm.message,
-                  CodeEditorMessageSuccess: "success" === cm.type
+              }), (0, WF.jsx)("div", {
+                className: wF()("CodeEditorMessage", {
+                  CodeEditorMessageHidden: !VL.message,
+                  CodeEditorMessageSuccess: "success" === VL.type
                 }),
-                children: cm.message && (0, Ek.jsx)(nk.c, {
+                children: VL.message && (0, WF.jsx)(CF.d, {
                   level: 2,
                   className: "CodeEditorMessageText",
-                  children: cm.message
+                  children: VL.message
                 })
               })]
-            }), !zk && mG && fk.current && (0, Ek.jsx)(lm, {
-              length: Am.length
-            }), zk && mG && !VG && (0, Ek.jsx)(lm, {
-              length: null !== (qk = null === (wk = IG[NG]) || void 0 === wk ? void 0 : wk.length) && void 0 !== qk ? qk : 0,
-              worldCodeOtherFilesLength: (0, Ik.m)(IG, NG)
-            }), (null === GQ || void 0 === GQ ? void 0 : GQ.fallback) && (0, Ek.jsx)(pm, {
-              fallback: GQ.fallback,
-              onGoToLine: Uh
-            }), (0, Ek.jsxs)("div", {
+            }), !lF && dL && xF.current && (0, WF.jsx)(bL, {
+              length: lL.length
+            }), lF && dL && !sy && (0, WF.jsx)(bL, {
+              length: null !== (MF = null === (DF = gy[By]) || void 0 === DF ? void 0 : DF.length) && void 0 !== MF ? MF : 0,
+              worldCodeOtherFilesLength: (0, fF.q)(gy, By)
+            }), (null === FE || void 0 === FE ? void 0 : FE.fallback) && (0, WF.jsx)(vL, {
+              fallback: FE.fallback,
+              onGoToLine: JV
+            }), (0, WF.jsxs)("div", {
               className: "CodeEditorButtons",
               "data-pad-hint-bar-avoid": !0,
-              children: [(0, Ek.jsx)(uG.h, {
-                tooltipInner: nh(jm ? "codeEditor:switchToDarkMode" : "codeEditor:switchToLightMode"),
+              children: [(0, WF.jsx)(ky.e, {
+                tooltipInner: rV(NL ? "codeEditor:switchToDarkMode" : "codeEditor:switchToLightMode"),
                 placement: "top",
-                children: (0, Ek.jsx)(Uk.d, {
+                children: (0, WF.jsx)(eF.d, {
                   className: "CodeEditorButton CodeEditorThemeButton",
-                  ariaLabel: nh(jm ? "codeEditor:switchToDarkMode" : "codeEditor:switchToLightMode"),
+                  ariaLabel: rV(NL ? "codeEditor:switchToDarkMode" : "codeEditor:switchToLightMode"),
                   onClick: () => {
-                    Mm(!jm)
+                    rL(!NL)
                   },
-                  children: (0, Ek.jsx)(uk.c, {
-                    name: jm ? "moon" : "sun-bright"
+                  children: (0, WF.jsx)(PF.b, {
+                    name: NL ? "moon" : "sun-bright"
                   })
                 })
-              }), (0, Ek.jsx)(uG.h, {
-                tooltipInner: nh(Jc ? "codeEditorWorld:submitCodeTooltip" : "codeEditor:submitCodeTooltip"),
+              }), (0, WF.jsx)(ky.e, {
+                tooltipInner: rV(ZU ? "codeEditorWorld:submitCodeTooltip" : "codeEditor:submitCodeTooltip"),
                 placement: "top",
-                children: (0, Ek.jsx)(Uk.k, {
+                children: (0, WF.jsx)(eF.i, {
                   className: "CodeEditorButton",
                   onClick: () => {
-                    WQ(Jc), Jc && Fm("worldView")
+                    oE(ZU), ZU && jL("worldView")
                   },
                   padDefaultFocus: !0,
-                  children: nh("codeEditor:submitCode")
+                  children: rV("codeEditor:submitCode")
                 })
-              }), (0, Ek.jsxs)(aQ, {
-                forceOpen: HG,
-                children: [(0, Ek.jsx)(DG.e, {
-                  tutorial: cG,
-                  step: Xm ? "hideDocsButton" : "docsButton",
-                  text: nh(Xm ? "codeEditor:tutorialHideDocs" : "codeEditor:tutorialDocs"),
-                  enabled: !!mG,
+              }), (0, WF.jsxs)(nE, {
+                forceOpen: Uy,
+                children: [(0, WF.jsx)(Py.i, {
+                  tutorial: Ey,
+                  step: JL ? "hideDocsButton" : "docsButton",
+                  text: rV(JL ? "codeEditor:tutorialHideDocs" : "codeEditor:tutorialDocs"),
+                  enabled: !!dL,
                   placement: "top",
                   waitForClick: !0,
-                  onPrevious: Xm && "welcome" === cG ? jh : void 0,
-                  children: (0, Ek.jsx)(wQ, {
+                  onPrevious: JL && "welcome" === Ey ? HV : void 0,
+                  children: (0, WF.jsx)(IE, {
                     id: "docs",
-                    shown: kc("docs"),
-                    toggle: Qc("docs", (() => {
-                      (0, aG.e)(Xm ? "hideDocsButton" : "docsButton"), qm(!Xm), Om(!1)
+                    shown: iV("docs"),
+                    toggle: LU("docs", (() => {
+                      (0, ny.d)(JL ? "hideDocsButton" : "docsButton"), QL(!JL), KL(!1)
                     }))
                   })
-                }), Lm && (0, Ek.jsx)(wQ, {
+                }), qL && (0, WF.jsx)(IE, {
                   id: "chat",
-                  shown: kc("chat"),
-                  toggle: Qc("chat", (() => {
-                    Pm.current = !Cm, om(!Cm)
+                  shown: iV("chat"),
+                  toggle: LU("chat", (() => {
+                    RL.current = !ML, wL(!ML)
                   }))
-                }), gh && (0, Ek.jsx)(wQ, {
+                }), GV && (0, WF.jsx)(IE, {
                   id: "console",
-                  shown: kc("console"),
-                  toggle: Qc("console", qh.toggle)
-                }), (0, Ek.jsx)(wQ, {
+                  shown: iV("console"),
+                  toggle: LU("console", vV.toggle)
+                }), (0, WF.jsx)(IE, {
                   id: "worldView",
                   className: "CodeEditorWorldEntry",
-                  shown: mc,
-                  toggle: Qc("worldView", bh)
+                  shown: dV,
+                  toggle: LU("worldView", mV)
                 })]
-              }), kG && (0, Ek.jsx)(DG.e, {
-                tutorial: dG,
-                step: Ym ? "hideAiHelperButton" : "aiHelperButton",
-                text: nh(Ym ? "codeEditorAiTutorial:hideAiHelperButton" : "welcome" === dG ? "codeEditorAiTutorial:welcomeAiHelperButton" : "codeEditorAiTutorial:aiHelperButton"),
-                enabled: !!mG,
+              }), iL && (0, WF.jsx)(Py.i, {
+                tutorial: py,
+                step: WL ? "hideAiHelperButton" : "aiHelperButton",
+                text: rV(WL ? "codeEditorAiTutorial:hideAiHelperButton" : "welcome" === py ? "codeEditorAiTutorial:welcomeAiHelperButton" : "codeEditorAiTutorial:aiHelperButton"),
+                enabled: !!dL,
                 placement: "top",
                 waitForClick: !0,
-                onPrevious: Ym && "welcome" === dG ? Mh : void 0,
-                children: (0, Ek.jsx)(Xh, {
+                onPrevious: WL && "welcome" === py ? NV : void 0,
+                children: (0, WF.jsx)(CV, {
                   className: "CodeEditorButton",
-                  onClick: Qc("ai", (() => {
-                    (0, aG.e)(Ym ? "hideAiHelperButton" : "aiHelperButton"), Om(!Ym), qm(!1)
+                  onClick: LU("ai", (() => {
+                    (0, ny.d)(WL ? "hideAiHelperButton" : "aiHelperButton"), KL(!WL), QL(!1)
                   })),
-                  children: Ym && !Gc("ai") ? "Hide AI Helper" : eh ? "Fix error with AI" : "AI Helper"
+                  children: WL && !FU("ai") ? "Hide AI Helper" : AV ? "Fix error with AI" : "AI Helper"
                 })
-              }), (0, Ek.jsx)(uG.h, {
-                tooltipInner: nh("codeEditor:formatCodeTooltip"),
+              }), (0, WF.jsx)(ky.e, {
+                tooltipInner: rV("codeEditor:formatCodeTooltip"),
                 placement: "top",
-                children: (0, Ek.jsx)(Uk.d, {
+                children: (0, WF.jsx)(eF.d, {
                   className: "CodeEditorButton",
                   onClick: () => {
-                    hk.l.Ij("FormatCode")
+                    VF.j.Hr("FormatCode")
                   },
-                  children: nh("codeEditor:formatCode")
+                  children: rV("codeEditor:formatCode")
                 })
-              }), (0, Ek.jsx)(uG.h, {
-                tooltipInner: nh("codeEditor:copyCodeTooltip"),
+              }), (0, WF.jsx)(ky.e, {
+                tooltipInner: rV("codeEditor:copyCodeTooltip"),
                 placement: "top",
-                children: (0, Ek.jsx)(Uk.d, {
+                children: (0, WF.jsx)(eF.d, {
                   className: "CodeEditorButton",
                   onClick: () => {
-                    navigator.clipboard.writeText(Ak.current).then((() => {
-                      UQ({
+                    navigator.clipboard.writeText(OF.current).then((() => {
+                      JE({
                         message: "Successfully copied code to clipboard",
                         type: "success"
                       })
                     })).catch((() => {
-                      UQ({
+                      JE({
                         message: "Failed to copy code to clipboard",
                         type: "warning"
                       })
                     }))
                   },
-                  children: nh("codeEditor:copyCode")
+                  children: rV("codeEditor:copyCode")
                 })
-              }), (0, Ek.jsx)(uG.h, {
-                tooltipInner: nh(xm ? "codeEditor:hideTooltipsTooltip" : "codeEditor:showTooltipsTooltip"),
+              }), (0, WF.jsx)(ky.e, {
+                tooltipInner: rV(UL ? "codeEditor:hideTooltipsTooltip" : "codeEditor:showTooltipsTooltip"),
                 placement: "top",
-                children: (0, Ek.jsx)(Uk.d, {
+                children: (0, WF.jsx)(eF.d, {
                   className: "CodeEditorButton",
                   onClick: () => {
-                    Jm(!xm)
+                    pL(!UL)
                   },
-                  children: nh(xm ? "codeEditor:hideTooltips" : "codeEditor:showTooltips")
+                  children: rV(UL ? "codeEditor:hideTooltips" : "codeEditor:showTooltips")
                 })
-              }), !zk && (0, Ek.jsx)(uG.h, {
-                tooltipInner: nh("codeEditor:worldCodeTooltip"),
+              }), !lF && (0, WF.jsx)(ky.e, {
+                tooltipInner: rV("codeEditor:worldCodeTooltip"),
                 placement: "top",
-                hideTooltip: "worldCodeButton" === QG,
-                children: (0, Ek.jsx)(DG.e, {
+                hideTooltip: "worldCodeButton" === Ly,
+                children: (0, WF.jsx)(Py.i, {
                   tutorial: "welcome",
                   step: "worldCodeButton",
-                  text: nh("codeEditor:tutorialWorldCodeButton"),
-                  enabled: !!mG,
+                  text: rV("codeEditor:tutorialWorldCodeButton"),
+                  enabled: !!dL,
                   placement: "top",
                   waitForClick: !0,
-                  children: (0, Ek.jsx)(Uk.B, {
+                  children: (0, WF.jsx)(eF.v, {
                     className: "CodeEditorButton",
                     onClick: () => {
-                      "worldCodeButton" === QG && ((0, aG.e)("worldCodeButton"), jG.current = !0), hk.l.Ij("EditLobbyCode", {
-                        pos: yk
+                      "worldCodeButton" === Ly && ((0, ny.d)("worldCodeButton"), Hy.current = !0), VF.j.Hr("EditLobbyCode", {
+                        pos: jF
                       })
                     },
-                    children: nh("codeEditor:worldCode")
+                    children: rV("codeEditor:worldCode")
                   })
                 })
-              }), (zk || QQ || kG) && (0, Ek.jsx)(uG.h, {
-                tooltipInner: nh("codeEditor:moreOptionsTooltip"),
+              }), (lF || LE || iL) && (0, WF.jsx)(ky.e, {
+                tooltipInner: rV("codeEditor:moreOptionsTooltip"),
                 placement: "top",
-                children: (0, Ek.jsx)(Uk.d, {
+                children: (0, WF.jsx)(eF.d, {
                   className: "CodeEditorButton CodeEditorMoreButton",
                   onClick: () => {
-                    lG(!0)
+                    ey(!0)
                   },
-                  children: (0, Ek.jsx)(uk.c, {
+                  children: (0, WF.jsx)(PF.b, {
                     name: "ellipsis"
                   })
                 })
               })]
-            }), gG && (0, Ek.jsx)(Dk.e, {
+            }), Gy && (0, WF.jsx)(nF.e, {
               middleScreenPopupContainerClassName: "CodeEditorMoreOptionsPopup",
               close: () => {
-                lG(!1)
+                ey(!1)
               },
-              body: (0, Ek.jsx)(SG, {
-                engine: QQ,
-                onSetEngine: Jh,
-                aiHints: kG ? {
-                  shown: nm,
-                  setShown: em
+              body: (0, WF.jsx)(Xy, {
+                engine: LE,
+                onSetEngine: ZV,
+                aiHints: iL ? {
+                  shown: AL,
+                  setShown: CL
                 } : null,
-                isWorldCode: zk,
-                variation: oG ? {
-                  name: eG,
-                  setName: XG,
-                  reload: FQ
+                isWorldCode: lF,
+                variation: My ? {
+                  name: Ay,
+                  setName: Cy,
+                  reload: jE
                 } : null
               })
             })]
           });
-        return zk ? bk && (0, Ek.jsxs)(bQ.d, {
-          className: Ck()("CodeEditorBg", dc),
+        return lF ? hF && (0, WF.jsxs)(mE.c, {
+          className: wF()("CodeEditorBg", pU),
           bleed: !0,
           "data-taps-while-playing": "",
-          children: [(0, Ek.jsx)(tQ.g, {
-            children: (0, Ek.jsxs)("div", {
+          children: [(0, WF.jsx)(hE.e, {
+            children: (0, WF.jsxs)("div", {
               className: "CodeEditorBarControls",
-              children: [Zc, jc]
+              children: [uU, HU]
             })
-          }), Mc]
-        }) : (0, Ek.jsxs)(ek.b, {
-          className: Ck()("CodeEditorBg", dc),
-          close: uQ,
+          }), NU]
+        }) : (0, WF.jsxs)(JF.c, {
+          className: wF()("CodeEditorBg", pU),
+          close: kE,
           escDoesExit: !1,
-          show: bk,
+          show: hF,
           togglePointerLock: !1,
           tapsWhilePlaying: !0,
           globallyUniqueKey: "CodeBlockEditor",
-          children: [(0, Ek.jsx)("div", {
+          children: [(0, WF.jsx)("div", {
             className: "CodeEditorTitle",
             children: "Code Block"
-          }), (0, Ek.jsxs)("div", {
+          }), (0, WF.jsxs)("div", {
             className: "CodeEditorTopBar",
-            children: [(0, Ek.jsx)("div", {
+            children: [(0, WF.jsx)("div", {
               className: "CodeEditorTopLeft",
-              children: Zc
-            }), (0, Ek.jsxs)("div", {
+              children: uU
+            }), (0, WF.jsxs)("div", {
               className: "CodeEditorTopRight",
-              children: [jc, (0, Ek.jsx)(uG.h, {
-                tooltipInner: nh("codeEditor:closeTooltip"),
-                children: (0, Ek.jsx)("div", {
+              children: [HU, (0, WF.jsx)(ky.e, {
+                tooltipInner: rV("codeEditor:closeTooltip"),
+                children: (0, WF.jsx)("div", {
                   className: "CodeEditorCloseButtonClickZone",
                   onClick: () => {
-                    uQ()
+                    kE()
                   },
-                  children: (0, Ek.jsx)(Uk.g, {
+                  children: (0, WF.jsx)(eF.h, {
                     className: "CodeEditorCloseButton"
                   })
                 })
               })]
             })]
-          }), Mc]
+          }), NU]
         })
       }))
   },
-  42596: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => jk,
-      e: () => Zk
+  42683: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => rF,
+      d: () => NF
     });
-    var Qk = Gk(68),
-      hk = Gk(1291),
-      ck = Gk.n(hk),
-      xk = Gk(1913),
-      Hk = Gk(1322);
-    const Jk = 200,
-      dk = 160;
+    var EF = yF(70),
+      VF = yF(1302),
+      UF = yF.n(VF),
+      ZF = yF(1936),
+      pF = yF(1343);
+    const uF = 200,
+      HF = 160;
 
-    function Zk() {
+    function NF() {
       return window.matchMedia("(max-width: 900px)").matches
     }
 
-    function jk(kk) {
+    function rF(FF) {
       let {
-        side: mk,
-        defaultSize: Gk,
-        covers: hk,
-        onClose: Zk,
-        className: jk,
-        children: Mk
-      } = kk;
-      const nk = (0, Qk.useRef)(null),
-        [ek, Xk] = (0, Qk.useState)(null),
-        [Uk, gk] = (0, Qk.useState)(Gk);
-      Uk !== Gk && (gk(Gk), Xk(null));
-      const lk = (0, Qk.useRef)(null),
-        pk = "top" === mk || "bottom" === mk,
-        qk = kk => pk ? kk.clientY : kk.clientX,
-        Ck = () => {
-          lk.current = null
+        side: LF,
+        defaultSize: yF,
+        covers: VF,
+        onClose: NF,
+        className: rF,
+        children: AF
+      } = FF;
+      const CF = (0, EF.useRef)(null),
+        [JF, GF] = (0, EF.useState)(null),
+        [eF, bF] = (0, EF.useState)(yF);
+      eF !== yF && (bF(yF), GF(null));
+      const vF = (0, EF.useRef)(null),
+        QF = "top" === LF || "bottom" === LF,
+        MF = FF => QF ? FF.clientY : FF.clientX,
+        wF = () => {
+          vF.current = null
         };
-      return (0, Hk.jsxs)("div", {
-        ref: nk,
-        className: ck()("ResizableSidePanel", mk && `ResizableSidePanel-${mk}`, jk, {
-          Covers: "always" === hk,
-          CoversWhenNarrow: "narrow" === hk,
-          Dragged: null !== ek
+      return (0, pF.jsxs)("div", {
+        ref: CF,
+        className: UF()("ResizableSidePanel", LF && `ResizableSidePanel-${LF}`, rF, {
+          Covers: "always" === VF,
+          CoversWhenNarrow: "narrow" === VF,
+          Dragged: null !== JF
         }),
         style: {
-          [pk ? "height" : "width"]: null !== ek && void 0 !== ek ? ek : Gk
+          [QF ? "height" : "width"]: null !== JF && void 0 !== JF ? JF : yF
         },
-        children: [Mk, mk && (0, Hk.jsx)("div", {
+        children: [AF, LF && (0, pF.jsx)("div", {
           className: "ResizableSidePanelHandle",
           role: "separator",
-          "aria-orientation": pk ? "horizontal" : "vertical",
-          onPointerDown: kk => {
-            if (0 !== kk.button) return;
-            kk.preventDefault();
-            const mk = nk.current,
-              Gk = Array.from(mk.parentElement.children).reduce(((kk, Gk) => {
-                const Qk = getComputedStyle(Gk);
-                if (Gk === mk || "0" === Qk.flexGrow) return kk;
-                const hk = pk ? Qk.minHeight : Qk.minWidth,
-                  ck = parseFloat(hk);
-                "auto" === hk || hk.endsWith("px") || console.warn(`ResizableSidePanel: a neighbour's minimum ${hk} isn't a length, so it may be squeezed`);
-                const xk = Math.max(dk, ck || 0);
-                return kk + Math.max(0, (kk => pk ? kk.clientHeight : kk.clientWidth)(Gk) - xk)
+          "aria-orientation": QF ? "horizontal" : "vertical",
+          onPointerDown: FF => {
+            if (0 !== FF.button) return;
+            FF.preventDefault();
+            const LF = CF.current,
+              yF = Array.from(LF.parentElement.children).reduce(((FF, yF) => {
+                const EF = getComputedStyle(yF);
+                if (yF === LF || "0" === EF.flexGrow) return FF;
+                const VF = QF ? EF.minHeight : EF.minWidth,
+                  UF = parseFloat(VF);
+                "auto" === VF || VF.endsWith("px") || console.warn(`ResizableSidePanel: a neighbour's minimum ${VF} isn't a length, so it may be squeezed`);
+                const ZF = Math.max(HF, UF || 0);
+                return FF + Math.max(0, (FF => QF ? FF.clientHeight : FF.clientWidth)(yF) - ZF)
               }), 0),
-              Qk = pk ? mk.offsetHeight : mk.offsetWidth,
-              hk = Math.min(Jk, Qk),
-              ck = Math.max(hk, Qk + Gk);
-            lk.current = {
-              start: qk(kk),
-              startSize: Qk,
-              minSize: hk,
-              maxSize: ck
-            }, kk.currentTarget.setPointerCapture(kk.pointerId)
+              EF = QF ? LF.offsetHeight : LF.offsetWidth,
+              VF = Math.min(uF, EF),
+              UF = Math.max(VF, EF + yF);
+            vF.current = {
+              start: MF(FF),
+              startSize: EF,
+              minSize: VF,
+              maxSize: UF
+            }, FF.currentTarget.setPointerCapture(FF.pointerId)
           },
-          onPointerMove: kk => {
-            const Gk = lk.current;
-            if (!Gk) return;
-            const Qk = "right" === mk || "bottom" === mk ? Gk.start - qk(kk) : qk(kk) - Gk.start;
-            Xk(Math.min(Gk.maxSize, Math.max(Gk.minSize, Gk.startSize + Qk)))
+          onPointerMove: FF => {
+            const yF = vF.current;
+            if (!yF) return;
+            const EF = "right" === LF || "bottom" === LF ? yF.start - MF(FF) : MF(FF) - yF.start;
+            GF(Math.min(yF.maxSize, Math.max(yF.minSize, yF.startSize + EF)))
           },
-          onPointerUp: Ck,
-          onPointerCancel: Ck,
-          onLostPointerCapture: Ck
-        }), Zk && (0, Hk.jsx)(xk.g, {
+          onPointerUp: wF,
+          onPointerCancel: wF,
+          onLostPointerCapture: wF
+        }), NF && (0, pF.jsx)(ZF.h, {
           className: "ResizableSidePanelClose",
-          onClick: Zk
+          onClick: NF
         })]
       })
     }
   },
-  42605: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => hk
+  42693: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => VF
     });
-    var Qk = Gk(42496);
+    var EF = yF(42588);
 
-    function hk(kk, mk) {
-      var Gk;
-      const Qk = ck(kk, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]),
-        hk = null === (Gk = /^([\w$.]+) (?:needs|couldn't|didn't|isn't a function)/.exec(Qk)) || void 0 === Gk ? void 0 : Gk[1],
-        xk = hk && void 0 !== mk ? function(kk, mk) {
-          const Gk = mk.replace(/[$.]/g, "\\$&"),
-            Qk = new RegExp(`(^|[^\\w$.])${Gk}\\s*\\(`),
-            hk = kk.split("\n").flatMap(((kk, mk) => Qk.test(kk) ? [mk + 1] : []));
-          return 1 === hk.length ? hk[0] : void 0
-        }(mk, hk) : void 0;
-      return xk ? {
-        text: ck(kk, !1),
-        line: xk
+    function VF(FF, LF) {
+      var yF;
+      const EF = UF(FF, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]),
+        VF = null === (yF = /^([\w$.]+) (?:needs|couldn't|didn't|isn't a function)/.exec(EF)) || void 0 === yF ? void 0 : yF[1],
+        ZF = VF && void 0 !== LF ? function(FF, LF) {
+          const yF = LF.replace(/[$.]/g, "\\$&"),
+            EF = new RegExp(`(^|[^\\w$.])${yF}\\s*\\(`),
+            VF = FF.split("\n").flatMap(((FF, LF) => EF.test(FF) ? [LF + 1] : []));
+          return 1 === VF.length ? VF[0] : void 0
+        }(LF, VF) : void 0;
+      return ZF ? {
+        text: UF(FF, !1),
+        line: ZF
       } : {
-        text: Qk
+        text: EF
       }
     }
 
-    function ck(kk, mk) {
-      const Gk = kk.replace(Qk.k, ""),
-        [hk, ...ck] = Gk.split("\n"),
+    function UF(FF, LF) {
+      const yF = FF.replace(EF.l, ""),
+        [VF, ...UF] = yF.split("\n"),
         {
-          when: xk,
-          rest: Hk
-        } = function(kk) {
-          const mk = /^Error in world code init:\s*/.exec(kk);
-          if (mk) return {
+          when: ZF,
+          rest: pF
+        } = function(FF) {
+          const LF = /^Error in world code init:\s*/.exec(FF);
+          if (LF) return {
             when: "when your world started",
-            rest: kk.slice(mk[0].length)
+            rest: FF.slice(LF[0].length)
           };
-          const Gk = /^World code (?:error|could not start):\s*/.exec(kk);
-          if (Gk) return {
+          const yF = /^World code (?:error|could not start):\s*/.exec(FF);
+          if (yF) return {
             when: "",
-            rest: kk.slice(Gk[0].length)
+            rest: FF.slice(yF[0].length)
           };
-          const Qk = /^World code (\w+):\s*/.exec(kk);
-          return Qk ? {
-            when: `in ${Qk[1]}`,
-            rest: kk.slice(Qk[0].length)
+          const EF = /^World code (\w+):\s*/.exec(FF);
+          return EF ? {
+            when: `in ${EF[1]}`,
+            rest: FF.slice(EF[0].length)
           } : {
             when: "",
-            rest: kk
+            rest: FF
           }
-        }(hk.trim()),
-        Jk = xk && mk ? ` ${xk}` : "",
-        dk = /(?:ApiError:\s*)?(\w+) didn't work/.exec(Hk);
-      if (dk) {
-        var Zk, jk, Mk, nk, ek;
-        const kk = /^Invalid argument #(\d+)(?:\s*\(([^)]*)\))?:?\s*(.*)$/.exec(null !== (Zk = null === (jk = ck[0]) || void 0 === jk ? void 0 : jk.trim()) && void 0 !== Zk ? Zk : ""),
-          mk = null === (Mk = /^Expected(?: type)?:?\s*(.*)$/.exec(null !== (nk = null === (ek = ck[1]) || void 0 === ek ? void 0 : ek.trim()) && void 0 !== nk ? nk : "")) || void 0 === Mk ? void 0 : Mk[1],
-          Gk = mk ? function(kk) {
-            const mk = kk.split(/\s+or\s+/)[0].trim();
-            return /^(a|an|the)\s/i.test(mk) || !/^[a-z]/i.test(mk) ? mk : `${/^[aeiou]/i.test(mk)?"an":"a"} ${mk}`
-          }(mk) : void 0;
-        return Gk && null !== kk && void 0 !== kk && kk[3] ? `api.${dk[1]} needs ${Gk}, but it got ${kk[3]}${Jk}.` : kk ? `api.${dk[1]} couldn't use its ${Xk=Number(kk[1]),1===Xk?"first":2===Xk?"second":3===Xk?"third":4===Xk?"fourth":`#${Xk}`} argument${Jk}.${Gk?` It needs ${Gk}.`:""}` : `api.${dk[1]} didn't work${Jk}.`
+        }(VF.trim()),
+        uF = ZF && LF ? ` ${ZF}` : "",
+        HF = /(?:ApiError:\s*)?(\w+) didn't work/.exec(pF);
+      if (HF) {
+        var NF, rF, AF, CF, JF;
+        const FF = /^Invalid argument #(\d+)(?:\s*\(([^)]*)\))?:?\s*(.*)$/.exec(null !== (NF = null === (rF = UF[0]) || void 0 === rF ? void 0 : rF.trim()) && void 0 !== NF ? NF : ""),
+          LF = null === (AF = /^Expected(?: type)?:?\s*(.*)$/.exec(null !== (CF = null === (JF = UF[1]) || void 0 === JF ? void 0 : JF.trim()) && void 0 !== CF ? CF : "")) || void 0 === AF ? void 0 : AF[1],
+          yF = LF ? function(FF) {
+            const LF = FF.split(/\s+or\s+/)[0].trim();
+            return /^(a|an|the)\s/i.test(LF) || !/^[a-z]/i.test(LF) ? LF : `${/^[aeiou]/i.test(LF)?"an":"a"} ${LF}`
+          }(LF) : void 0;
+        return yF && null !== FF && void 0 !== FF && FF[3] ? `api.${HF[1]} needs ${yF}, but it got ${FF[3]}${uF}.` : FF ? `api.${HF[1]} couldn't use its ${GF=Number(FF[1]),1===GF?"first":2===GF?"second":3===GF?"third":4===GF?"fourth":`#${GF}`} argument${uF}.${yF?` It needs ${yF}.`:""}` : `api.${HF[1]} didn't work${uF}.`
       }
-      var Xk;
-      const Uk = /TypeError:\s*(?:(.+?) is )?not a function/.exec(Hk);
-      if (Uk) return Uk[1] ? `${Uk[1]} isn't a function${Jk}. Check its name is spelt exactly right.` : `Your code called something that isn't a function${Jk}. Check each name it calls is spelt exactly right.`;
-      const gk = /ReferenceError:\s*'?([^'\s]+)'? is not defined/.exec(Hk);
-      if (gk) return `${gk[1]} isn't defined${Jk}. Check the spelling, or create it before using it.`;
-      const lk = /TypeError:\s*[Cc]annot read propert(?:y|ies) (?:'([^']+)' )?of (undefined|null)(?: \(reading '([^']+)'\))?/.exec(Hk);
-      if (lk) {
-        var pk;
-        const kk = null !== (pk = lk[1]) && void 0 !== pk ? pk : lk[3];
-        return `Your code tried to read${kk?` .${kk}`:" something"} from ${lk[2]}${Jk}: a value it expected wasn't there.`
+      var GF;
+      const eF = /TypeError:\s*(?:(.+?) is )?not a function/.exec(pF);
+      if (eF) return eF[1] ? `${eF[1]} isn't a function${uF}. Check its name is spelt exactly right.` : `Your code called something that isn't a function${uF}. Check each name it calls is spelt exactly right.`;
+      const bF = /ReferenceError:\s*'?([^'\s]+)'? is not defined/.exec(pF);
+      if (bF) return `${bF[1]} isn't defined${uF}. Check the spelling, or create it before using it.`;
+      const vF = /TypeError:\s*[Cc]annot read propert(?:y|ies) (?:'([^']+)' )?of (undefined|null)(?: \(reading '([^']+)'\))?/.exec(pF);
+      if (vF) {
+        var QF;
+        const FF = null !== (QF = vF[1]) && void 0 !== QF ? QF : vF[3];
+        return `Your code tried to read${FF?` .${FF}`:" something"} from ${vF[2]}${uF}: a value it expected wasn't there.`
       }
-      const qk = /TypeError:\s*[Cc]annot set propert(?:y|ies) (?:'([^']+)' )?of (undefined|null)(?: \(setting '([^']+)'\))?/.exec(Hk);
-      if (qk) {
-        var Ck;
-        const kk = null !== (Ck = qk[1]) && void 0 !== Ck ? Ck : qk[3];
-        return `Your code tried to set ${kk?`.${kk}`:"something"} on ${qk[2]}${Jk}: a value it expected wasn't there.`
+      const MF = /TypeError:\s*[Cc]annot set propert(?:y|ies) (?:'([^']+)' )?of (undefined|null)(?: \(setting '([^']+)'\))?/.exec(pF);
+      if (MF) {
+        var wF;
+        const FF = null !== (wF = MF[1]) && void 0 !== wF ? wF : MF[3];
+        return `Your code tried to set ${FF?`.${FF}`:"something"} on ${MF[2]}${uF}: a value it expected wasn't there.`
       }
-      const Rk = /TypeError:\s*[Cc]annot create property '([^']+)' on (number|string|boolean|bigint) '(.*)'/.exec(Hk);
-      if (Rk) {
-        const [, kk, mk, Gk] = Rk, {
-          thing: Qk,
-          kind: hk
-        } = function(kk, mk) {
-          return "string" === kk ? {
-            thing: `the text "${mk}"`,
+      const aF = /TypeError:\s*[Cc]annot create property '([^']+)' on (number|string|boolean|bigint) '(.*)'/.exec(pF);
+      if (aF) {
+        const [, FF, LF, yF] = aF, {
+          thing: EF,
+          kind: VF
+        } = function(FF, LF) {
+          return "string" === FF ? {
+            thing: `the text "${LF}"`,
             kind: "text"
-          } : "boolean" === kk ? {
-            thing: `the value ${mk}`,
+          } : "boolean" === FF ? {
+            thing: `the value ${LF}`,
             kind: "true or false"
           } : {
-            thing: `the number ${mk}`,
+            thing: `the number ${LF}`,
             kind: "a number"
           }
-        }(mk, Gk);
-        return `Your code tried to give ${Qk} a .${kk}${Jk}, but ${hk} can't hold anything.`
+        }(LF, yF);
+        return `Your code tried to give ${EF} a .${FF}${uF}, but ${VF} can't hold anything.`
       }
-      return /RangeError:\s*Maximum call stack size exceeded|InternalError:\s*stack overflow/.test(Hk) ? `A function kept calling itself and never stopped${Jk}.` : `Your code hit an error${Jk}: ${Hk.replace(/^\w*Error:\s*/,"")}`
+      return /RangeError:\s*Maximum call stack size exceeded|InternalError:\s*stack overflow/.test(pF) ? `A function kept calling itself and never stopped${uF}.` : `Your code hit an error${uF}: ${pF.replace(/^\w*Error:\s*/,"")}`
     }
   },
-  42568: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Jk,
-      e: () => Hk,
-      f: () => xk
+  42645: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => uF,
+      f: () => pF,
+      g: () => ZF
     });
-    var Qk = Gk(42570),
-      hk = Gk(42576),
-      ck = Gk(1322);
-    const xk = new Qk.e("aiHelperMistralSafetyCheck"),
-      Hk = new hk.b((() => {
-        xk.set(!0)
+    var EF = yF(42653),
+      VF = yF(42662),
+      UF = yF(1343);
+    const ZF = new EF.c("aiHelperMistralSafetyCheck"),
+      pF = new VF.e((() => {
+        ZF.set(!0)
       }), {
         title: "aiHelperSafetyCheck:title",
         confirmText: "aiHelperSafetyCheck:turnOn",
         notice: async () => {
           const {
-            WorldCodeAiMistralNotice: kk
-          } = await Gk.e(192).then((() => Gk(10268)));
-          return (0, ck.jsx)(kk, {})
+            WorldCodeAiMistralNotice: FF
+          } = await yF.e(192).then((() => yF(10215)));
+          return (0, UF.jsx)(FF, {})
         },
         optOut: {
           cancelText: "aiHelperSafetyCheck:noThanks",
           decline: () => {
-            xk.set(!1)
+            ZF.set(!1)
           }
         }
       });
-    async function Jk() {
-      return null !== await xk.refresh() ? xk.get() : null === xk.getPlayer() ? (console.warn("AI Helper: the safety check was asked about while no login was settled"), null) : (await Hk.ask(), xk.get())
+    async function uF() {
+      return null !== await ZF.refresh() ? ZF.get() : null === ZF.getPlayer() ? (console.warn("AI Helper: the safety check was asked about while no login was settled"), null) : (await pF.ask(), ZF.get())
     }
   },
-  42576: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => hk
+  42662: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => VF
     });
-    var Qk = Gk(42533);
-    class hk {
-      constructor(kk, mk) {
-        this.accept = kk, this.popup = mk, this.isAsking = !1, this.closePopup = null
+    var EF = yF(42610);
+    class VF {
+      constructor(FF, LF) {
+        this.accept = FF, this.popup = LF, this.isAsking = !1, this.closePopup = null
       }
       async ask() {
         if (this.isAsking) return !1;
         this.isAsking = !0;
         try {
-          var kk, mk;
+          var FF, LF;
           const [{
-            NotificationProvider: ck
-          }, xk] = await Promise.all([Promise.resolve().then((() => Gk(1757))), this.popup.notice()]), Hk = ck.showPromptPopup({
+            NotificationProvider: UF
+          }, ZF] = await Promise.all([Promise.resolve().then((() => yF(1789))), this.popup.notice()]), pF = UF.showPromptPopup({
             title: this.popup.title,
-            subtitle: xk,
+            subtitle: ZF,
             confirmText: this.popup.confirmText,
-            cancelText: null !== (kk = null === (mk = this.popup.optOut) || void 0 === mk ? void 0 : mk.cancelText) && void 0 !== kk ? kk : "general:cancel",
+            cancelText: null !== (FF = null === (LF = this.popup.optOut) || void 0 === LF ? void 0 : LF.cancelText) && void 0 !== FF ? FF : "general:cancel",
             tone: void 0 === this.popup.optOut ? "default" : "neutral",
             disablePressBackgroundToClose: void 0 !== this.popup.optOut,
-            middleScreenPopupContainerClassName: Qk.d
+            middleScreenPopupContainerClassName: EF.d
           });
-          this.closePopup = Hk.tearDownNotification;
-          const Jk = await Hk.getResult();
-          if (!0 === Jk) this.accept();
-          else if (!1 === Jk) {
-            var hk;
-            null === (hk = this.popup.optOut) || void 0 === hk || hk.decline()
+          this.closePopup = pF.tearDownNotification;
+          const uF = await pF.getResult();
+          if (!0 === uF) this.accept();
+          else if (!1 === uF) {
+            var VF;
+            null === (VF = this.popup.optOut) || void 0 === VF || VF.decline()
           }
-          return !0 === Jk
+          return !0 === uF
         } finally {
           this.isAsking = !1, this.closePopup = null
         }
@@ -5433,368 +5433,368 @@ export const modules = {
       }
     }
   },
-  42636: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => hk,
-      e: () => Qk
+  42728: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => VF,
+      e: () => EF
     });
-    const Qk = {
+    const EF = {
       key: "worldCode",
       label: "World Code",
       codeBlock: !1
     };
 
-    function hk(kk, mk, Gk) {
+    function VF(FF, LF, yF) {
       return {
-        key: kk,
-        label: `Code block at ${mk.join(", ")}`,
+        key: FF,
+        label: `Code block at ${LF.join(", ")}`,
         codeBlock: !0,
-        pos: mk,
-        canChangePos: Gk
+        pos: LF,
+        canChangePos: yF
       }
     }
   },
-  42632: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Qk,
-      f: () => ck,
-      i: () => xk,
-      k: () => hk
+  42723: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => EF,
+      i: () => UF,
+      m: () => ZF,
+      o: () => VF
     });
-    const Qk = "code block",
-      hk = "World Code/";
+    const EF = "code block",
+      VF = "World Code/";
 
-    function ck(kk) {
-      return kk.trim().toLowerCase().startsWith(hk.toLowerCase())
+    function UF(FF) {
+      return FF.trim().toLowerCase().startsWith(VF.toLowerCase())
     }
 
-    function xk(kk) {
-      return kk.trim().slice(hk.length).replace(/^\.?\//, "")
+    function ZF(FF) {
+      return FF.trim().slice(VF.length).replace(/^\.?\//, "")
     }
   },
-  42570: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Jk,
-      i: () => Zk
+  42653: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => uF,
+      e: () => NF
     });
-    var Qk = Gk(68),
-      hk = Gk(27),
-      ck = Gk(39);
-    let xk = null;
-    async function Hk() {
-      var kk, mk;
-      return xk ??= Promise.resolve().then((() => Gk(1362))).then((kk => kk.userContextManager)), null !== (kk = null === (mk = (await xk).peekCurrentUserContextOwner()) || void 0 === mk ? void 0 : mk.whamm) && void 0 !== kk ? kk : null
+    var EF = yF(70),
+      VF = yF(22),
+      UF = yF(36);
+    let ZF = null;
+    async function pF() {
+      var FF, LF;
+      return ZF ??= Promise.resolve().then((() => yF(1379))).then((FF => FF.userContextManager)), null !== (FF = null === (LF = (await ZF).peekCurrentUserContextOwner()) || void 0 === LF ? void 0 : LF.whamm) && void 0 !== FF ? FF : null
     }
-    class Jk {
-      constructor(kk) {
-        this.storageKey = kk, this.player = null, this.accountChanges = 0, this.unsaved = new Map, this.listeners = new Set, this.listening = !1, this.subscribe = kk => (this.listen(), this.listeners.add(kk), () => {
-          this.listeners.delete(kk)
+    class uF {
+      constructor(FF) {
+        this.storageKey = FF, this.player = null, this.accountChanges = 0, this.unsaved = new Map, this.listeners = new Set, this.listening = !1, this.subscribe = FF => (this.listen(), this.listeners.add(FF), () => {
+          this.listeners.delete(FF)
         })
       }
       get() {
-        var kk, mk;
-        return null === this.player ? null : null !== (kk = null !== (mk = this.unsaved.get(this.player)) && void 0 !== mk ? mk : this.readAnswers()[this.player]) && void 0 !== kk ? kk : null
+        var FF, LF;
+        return null === this.player ? null : null !== (FF = null !== (LF = this.unsaved.get(this.player)) && void 0 !== LF ? LF : this.readAnswers()[this.player]) && void 0 !== FF ? FF : null
       }
       getPlayer() {
         return this.player
       }
       async refresh() {
         this.listen();
-        const kk = this.accountChanges,
-          mk = await Hk().catch((kk => (console.error(`AI Helper: couldn't look up the player for ${this.storageKey}`, kk), null)));
-        return null !== mk && mk !== this.player && kk === this.accountChanges && (this.player = mk, this.notify()), this.get()
+        const FF = this.accountChanges,
+          LF = await pF().catch((FF => (console.error(`AI Helper: couldn't look up the player for ${this.storageKey}`, FF), null)));
+        return null !== LF && LF !== this.player && FF === this.accountChanges && (this.player = LF, this.notify()), this.get()
       }
-      set(kk) {
-        null !== this.player ? (ck.j.setItem(this.storageKey, {
+      set(FF) {
+        null !== this.player ? (UF.g.setItem(this.storageKey, {
           ...this.readAnswers(),
-          [this.player]: kk
-        }) ? this.unsaved.delete(this.player) : this.unsaved.set(this.player, kk), this.notify()) : console.warn(`AI Helper: ${this.storageKey} answered before the player was known`)
+          [this.player]: FF
+        }) ? this.unsaved.delete(this.player) : this.unsaved.set(this.player, FF), this.notify()) : console.warn(`AI Helper: ${this.storageKey} answered before the player was known`)
       }
       readAnswers() {
-        const kk = ck.j.getItem(this.storageKey);
-        return null !== kk && "object" === typeof kk ? kk : {}
+        const FF = UF.g.getItem(this.storageKey);
+        return null !== FF && "object" === typeof FF ? FF : {}
       }
       listen() {
         this.listening || (this.listening = !0, window.addEventListener("storage", (() => {
           this.notify()
-        })), hk.l.subscribe("userContextUpdated", (() => {
+        })), VF.j.subscribe("userContextUpdated", (() => {
           this.accountChanges++, null !== this.player && (this.player = null, this.notify()), this.refresh()
         })))
       }
       notify() {
-        for (const kk of this.listeners) kk()
+        for (const FF of this.listeners) FF()
       }
     }
 
-    function dk(kk) {
+    function HF(FF) {
       return {
-        answer: kk.get(),
-        hasPlayer: null !== kk.getPlayer()
+        answer: FF.get(),
+        hasPlayer: null !== FF.getPlayer()
       }
     }
 
-    function Zk(kk) {
-      const [mk, Gk] = (0, Qk.useState)((() => dk(kk)));
-      return (0, Qk.useEffect)((() => {
-        const mk = kk.subscribe((() => {
-          Gk(dk(kk))
+    function NF(FF) {
+      const [LF, yF] = (0, EF.useState)((() => HF(FF)));
+      return (0, EF.useEffect)((() => {
+        const LF = FF.subscribe((() => {
+          yF(HF(FF))
         }));
-        return kk.refresh(), mk
-      }), [kk]), mk
+        return FF.refresh(), LF
+      }), [FF]), LF
     }
   },
-  42581: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => xk,
-      i: () => dk,
-      k: () => Zk,
-      l: () => ek,
-      p: () => jk,
-      r: () => Jk,
-      v: () => Mk,
-      w: () => nk,
-      y: () => Xk
+  42671: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => ZF,
+      g: () => HF,
+      h: () => NF,
+      l: () => JF,
+      p: () => rF,
+      q: () => uF,
+      t: () => AF,
+      x: () => CF,
+      z: () => GF
     });
-    var Qk = Gk(68),
-      hk = Gk(39),
-      ck = Gk(110);
-    class xk {
-      constructor(kk, mk, Gk) {
-        let Qk = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        this.storageKey = kk, this.defaultValue = mk, this.parse = Gk, this.canChange = Qk, this.value = null, this.listeners = new Set, this.get = () => {
+    var EF = yF(70),
+      VF = yF(36),
+      UF = yF(104);
+    class ZF {
+      constructor(FF, LF, yF) {
+        let EF = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        this.storageKey = FF, this.defaultValue = LF, this.parse = yF, this.canChange = EF, this.value = null, this.listeners = new Set, this.get = () => {
           if (!this.canChange) return this.defaultValue;
-          var kk;
-          null === this.value && (this.value = null !== (kk = this.parse(hk.j.getItem(this.storageKey))) && void 0 !== kk ? kk : this.defaultValue);
+          var FF;
+          null === this.value && (this.value = null !== (FF = this.parse(VF.g.getItem(this.storageKey))) && void 0 !== FF ? FF : this.defaultValue);
           return this.value
-        }, this.set = kk => {
-          this.value = kk, hk.j.setItem(this.storageKey, kk);
-          for (const mk of this.listeners) mk(kk)
+        }, this.set = FF => {
+          this.value = FF, VF.g.setItem(this.storageKey, FF);
+          for (const LF of this.listeners) LF(FF)
         }
       }
-      subscribe(kk) {
-        return this.listeners.add(kk), () => {
-          this.listeners.delete(kk)
+      subscribe(FF) {
+        return this.listeners.add(FF), () => {
+          this.listeners.delete(FF)
         }
       }
     }
 
-    function Hk(kk) {
-      return "boolean" === typeof kk ? kk : null
+    function pF(FF) {
+      return "boolean" === typeof FF ? FF : null
     }
-    const Jk = new xk("codeEditorLightMode", !1, Hk),
-      dk = new xk("codeEditorAiHints", !0, Hk),
-      Zk = new xk("codeEditorAiKeySafetyCheck", !0, Hk, ck.featureFlags.isOwnTopLevelSite),
-      jk = new xk("codeEditorErrorNotes", !0, Hk),
-      Mk = new xk("codeEditorLogNotes", !1, Hk),
-      nk = new xk("codeEditorWhatRan", !1, Hk),
-      ek = new xk("codeEditorConsoleShown", !0, Hk);
+    const uF = new ZF("codeEditorLightMode", !1, pF),
+      HF = new ZF("codeEditorAiHints", !0, pF),
+      NF = new ZF("codeEditorAiKeySafetyCheck", !0, pF, UF.featureFlags.isOwnTopLevelSite),
+      rF = new ZF("codeEditorErrorNotes", !0, pF),
+      AF = new ZF("codeEditorLogNotes", !1, pF),
+      CF = new ZF("codeEditorWhatRan", !1, pF),
+      JF = new ZF("codeEditorConsoleShown", !0, pF);
 
-    function Xk(kk) {
-      const [mk, Gk] = (0, Qk.useState)(kk.get);
-      return (0, Qk.useEffect)((() => {
-        const mk = kk.subscribe(Gk);
-        return Gk(kk.get()), mk
-      }), [kk]), [mk, kk.set]
+    function GF(FF) {
+      const [LF, yF] = (0, EF.useState)(FF.get);
+      return (0, EF.useEffect)((() => {
+        const LF = FF.subscribe(yF);
+        return yF(FF.get()), LF
+      }), [FF]), [LF, FF.set]
     }
   },
-  42533: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Qk
+  42610: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => EF
     });
-    const Qk = "CodeEditorPopup"
+    const EF = "CodeEditorPopup"
   },
-  42590: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => dk,
-      f: () => Jk
+  42676: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => HF,
+      i: () => uF
     });
-    var Qk = Gk(1757),
-      hk = Gk(42568),
-      ck = Gk(42581),
-      xk = Gk(42533);
+    var EF = yF(1789),
+      VF = yF(42645),
+      UF = yF(42671),
+      ZF = yF(42610);
 
-    function Hk(kk, mk, Gk) {
-      kk ? Gk(!0) : Qk.NotificationProvider.showPromptPopup({
-        title: mk,
+    function pF(FF, LF, yF) {
+      FF ? yF(!0) : EF.NotificationProvider.showPromptPopup({
+        title: LF,
         confirmText: "general:yes",
         tone: "destructive",
         cancelText: "general:no",
-        middleScreenPopupContainerClassName: xk.d
-      }).getResult().then((kk => {
-        !0 === kk && Gk(!1)
+        middleScreenPopupContainerClassName: ZF.d
+      }).getResult().then((FF => {
+        !0 === FF && yF(!1)
       }))
     }
 
-    function Jk(kk) {
-      Hk(kk, "aiHelperSafetyCheck:offWarning", (kk => {
-        hk.f.set(kk)
+    function uF(FF) {
+      pF(FF, "aiHelperSafetyCheck:offWarning", (FF => {
+        VF.g.set(FF)
       }))
     }
 
-    function dk(kk) {
-      Hk(kk, "codeEditorAiKeySafetyCheck:offWarning", ck.k.set)
+    function HF(FF) {
+      pF(FF, "codeEditorAiKeySafetyCheck:offWarning", UF.h.set)
     }
   },
-  42611: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => hk,
-      g: () => ck,
-      k: () => xk
+  42700: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => VF,
+      f: () => UF,
+      h: () => ZF
     });
-    var Qk = Gk(42496);
+    var EF = yF(42588);
 
-    function hk(kk, mk) {
-      return "errors" === mk ? (0, Qk.l)(kk.kind) : "logs" !== mk || ("log" === kk.kind || "result" === kk.kind)
+    function VF(FF, LF) {
+      return "errors" === LF ? (0, EF.n)(FF.kind) : "logs" !== LF || ("log" === FF.kind || "result" === FF.kind)
     }
 
-    function ck(kk) {
-      return "pending" === kk.verdict
+    function UF(FF) {
+      return "pending" === FF.verdict
     }
 
-    function xk(kk) {
-      return kk.findLast((kk => !ck(kk)))
+    function ZF(FF) {
+      return FF.findLast((FF => !UF(FF)))
     }
   },
-  42622: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => ck
+  42712: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => UF
     });
-    var Qk = Gk(42496);
+    var EF = yF(42588);
 
-    function hk(kk) {
-      var mk;
+    function VF(FF) {
+      var LF;
       let {
-        kind: Gk,
-        text: Qk,
-        callback: hk,
-        codeBlock: ck,
-        location: xk
-      } = kk;
-      return JSON.stringify([Gk, null !== hk && void 0 !== hk ? hk : null, null !== ck && void 0 !== ck ? ck : null, xk ? [xk.path, xk.line, null !== (mk = xk.column) && void 0 !== mk ? mk : null] : null, Qk])
+        kind: yF,
+        text: EF,
+        callback: VF,
+        codeBlock: UF,
+        location: ZF
+      } = FF;
+      return JSON.stringify([yF, null !== VF && void 0 !== VF ? VF : null, null !== UF && void 0 !== UF ? UF : null, ZF ? [ZF.path, ZF.line, null !== (LF = ZF.column) && void 0 !== LF ? LF : null] : null, EF])
     }
-    class ck {
+    class UF {
       constructor() {
         this.nextEntryId = 1, this.outputRunEntryIds = new Map
       }
       forgetRepeats() {
         this.outputRunEntryIds.clear()
       }
-      add(kk, mk, Gk, ck, xk, Hk) {
-        var Jk, dk;
-        const Zk = function(kk, mk) {
-            return "log" === kk ? mk.replace(/^Log: /, "") : "error" === kk ? mk.replace(Qk.k, "") : mk
-          }(Gk.kind, ck),
-          jk = null !== (Jk = Gk.repeats) && void 0 !== Jk ? Jk : 1,
-          Mk = null === (dk = Gk.codeBlock) || void 0 === dk ? void 0 : dk.pos,
-          nk = hk({
-            kind: Gk.kind,
-            text: Zk,
-            callback: Gk.callback,
-            codeBlock: Mk,
-            location: Gk.location
+      add(FF, LF, yF, UF, ZF, pF) {
+        var uF, HF;
+        const NF = function(FF, LF) {
+            return "log" === FF ? LF.replace(/^Log: /, "") : "error" === FF ? LF.replace(EF.l, "") : LF
+          }(yF.kind, UF),
+          rF = null !== (uF = yF.repeats) && void 0 !== uF ? uF : 1,
+          AF = null === (HF = yF.codeBlock) || void 0 === HF ? void 0 : HF.pos,
+          CF = VF({
+            kind: yF.kind,
+            text: NF,
+            callback: yF.callback,
+            codeBlock: AF,
+            location: yF.location
           }),
-          ek = this.outputRunEntryIds.get(nk),
-          Xk = void 0 === ek ? -1 : kk.findIndex((kk => kk.id === ek));
-        if (-1 !== Xk) {
-          const Gk = {
-            ...kk[Xk],
-            count: kk[Xk].count + jk,
-            lastAt: Hk
+          JF = this.outputRunEntryIds.get(CF),
+          GF = void 0 === JF ? -1 : FF.findIndex((FF => FF.id === JF));
+        if (-1 !== GF) {
+          const yF = {
+            ...FF[GF],
+            count: FF[GF].count + rF,
+            lastAt: pF
           };
           return {
-            entries: [...kk.slice(0, Xk), Gk, ...kk.slice(Xk + 1)],
-            runs: mk
+            entries: [...FF.slice(0, GF), yF, ...FF.slice(GF + 1)],
+            runs: LF
           }
         }
-        const Uk = {
+        const eF = {
           id: this.nextEntryId++,
-          kind: Gk.kind,
-          text: Zk,
-          ...void 0 !== Gk.callback ? {
-            callback: Gk.callback
+          kind: yF.kind,
+          text: NF,
+          ...void 0 !== yF.callback ? {
+            callback: yF.callback
           } : {},
-          ...Mk ? {
-            codeBlock: Mk
+          ...AF ? {
+            codeBlock: AF
           } : {},
-          ...Gk.location ? {
-            location: Gk.location
+          ...yF.location ? {
+            location: yF.location
           } : {},
-          count: jk,
-          lastAt: Hk,
-          runId: xk
+          count: rF,
+          lastAt: pF,
+          runId: ZF
         };
-        if (this.outputRunEntryIds.set(nk, Uk.id), kk.length < 500) return {
-          entries: [...kk, Uk],
-          runs: mk
+        if (this.outputRunEntryIds.set(CF, eF.id), FF.length < 500) return {
+          entries: [...FF, eF],
+          runs: LF
         };
-        const gk = [...kk, Uk],
-          lk = gk.findIndex((kk => {
+        const bF = [...FF, eF],
+          vF = bF.findIndex((FF => {
             let {
-              kind: mk
-            } = kk;
-            return !(0, Qk.l)(mk)
+              kind: LF
+            } = FF;
+            return !(0, EF.n)(LF)
           })),
-          pk = -1 === lk ? 0 : lk,
-          qk = gk[pk],
-          Ck = [...gk.slice(0, pk), ...gk.slice(pk + 1)],
-          Rk = hk(qk);
-        return this.outputRunEntryIds.get(Rk) === qk.id && this.outputRunEntryIds.delete(Rk), {
-          entries: Ck,
-          runs: mk.filter((kk => kk.id >= Ck[0].runId))
+          QF = -1 === vF ? 0 : vF,
+          MF = bF[QF],
+          wF = [...bF.slice(0, QF), ...bF.slice(QF + 1)],
+          aF = VF(MF);
+        return this.outputRunEntryIds.get(aF) === MF.id && this.outputRunEntryIds.delete(aF), {
+          entries: wF,
+          runs: LF.filter((FF => FF.id >= wF[0].runId))
         }
       }
     }
   },
-  42613: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => dk,
-      d: () => Zk
+  42708: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => HF,
+      h: () => NF
     });
-    var Qk = Gk(42496),
-      hk = Gk(5656),
-      ck = Gk(42122),
-      xk = Gk(42622),
-      Hk = Gk(42611),
-      Jk = Gk(42629);
-    const dk = 2e4;
-    const Zk = new class {
-      constructor(kk) {
-        this.deps = kk, this.state = {
+    var EF = yF(42588),
+      VF = yF(5628),
+      UF = yF(42255),
+      ZF = yF(42712),
+      pF = yF(42700),
+      uF = yF(42717);
+    const HF = 2e4;
+    const NF = new class {
+      constructor(FF) {
+        this.deps = FF, this.state = {
           entries: [],
           runs: [],
           activity: null
-        }, this.listeners = new Set, this.errorListeners = new Set, this.stopListening = [], this.nextRunId = 1, this.entryMerger = new xk.d, this.outputLoad = null, this.lateRunId = null, this.leaveArmed = !1, this.getState = () => this.state, this.subscribe = kk => (this.listeners.add(kk), this.listen(), () => {
-          this.listeners.delete(kk), this.stopIfUnheard()
-        }), this.subscribeErrors = kk => (this.errorListeners.add(kk), this.listen(), () => {
-          this.errorListeners.delete(kk), this.stopIfUnheard()
+        }, this.listeners = new Set, this.errorListeners = new Set, this.stopListening = [], this.nextRunId = 1, this.entryMerger = new ZF.c, this.outputLoad = null, this.lateRunId = null, this.leaveArmed = !1, this.getState = () => this.state, this.subscribe = FF => (this.listeners.add(FF), this.listen(), () => {
+          this.listeners.delete(FF), this.stopIfUnheard()
+        }), this.subscribeErrors = FF => (this.errorListeners.add(FF), this.listen(), () => {
+          this.errorListeners.delete(FF), this.stopIfUnheard()
         })
       }
       startRun() {
         this.addRun("pending", !0), this.deps.setTimeout((() => {
           this.settleUnansweredRuns()
-        }), dk)
+        }), HF)
       }
       clear() {
-        var kk, mk;
+        var FF, LF;
         this.entryMerger.forgetRepeats();
-        const Gk = null !== (kk = null === (mk = (0, Hk.k)(this.state.runs)) || void 0 === mk ? void 0 : mk.id) && void 0 !== kk ? kk : 0,
-          Qk = this.state.runs.filter((kk => kk.id >= Gk));
+        const yF = null !== (FF = null === (LF = (0, pF.h)(this.state.runs)) || void 0 === LF ? void 0 : LF.id) && void 0 !== FF ? FF : 0,
+          EF = this.state.runs.filter((FF => FF.id >= yF));
         this.setState({
           ...this.state,
           entries: [],
-          runs: Qk
+          runs: EF
         })
       }
       listen() {
-        this.stopListening.length > 0 || (this.stopListening = [this.deps.source.subscribeChat((kk => {
-          this.addLine(kk)
-        })), this.deps.source.subscribeActivity((kk => {
-          this.addActivity(kk)
+        this.stopListening.length > 0 || (this.stopListening = [this.deps.source.subscribeChat((FF => {
+          this.addLine(FF)
+        })), this.deps.source.subscribeActivity((FF => {
+          this.addActivity(FF)
         }))])
       }
       stopIfUnheard() {
         if (!(this.listeners.size > 0 || this.errorListeners.size > 0)) {
-          for (const kk of this.stopListening) kk();
+          for (const FF of this.stopListening) FF();
           this.stopListening = []
         }
       }
@@ -5810,657 +5810,657 @@ export const modules = {
           activity: null
         })
       }
-      withoutEmptyRuns(kk) {
-        const mk = (0, Hk.k)(this.state.runs),
-          Gk = new Set(this.state.entries.map((kk => kk.runId)));
-        return kk.filter((kk => (0, Hk.g)(kk) || kk === mk || Gk.has(kk.id)))
+      withoutEmptyRuns(FF) {
+        const LF = (0, pF.h)(this.state.runs),
+          yF = new Set(this.state.entries.map((FF => FF.runId)));
+        return FF.filter((FF => (0, pF.f)(FF) || FF === LF || yF.has(FF.id)))
       }
-      addRun(kk, mk) {
+      addRun(FF, LF) {
         this.armLeave();
-        const Gk = "pending" === kk,
-          Qk = this.withoutEmptyRuns(this.state.runs),
-          hk = Qk.findIndex(Hk.g),
-          ck = Gk || -1 === hk ? Qk.length : hk,
-          xk = ck === Qk.length ? this.nextRunId : Qk[ck].id;
+        const yF = "pending" === FF,
+          EF = this.withoutEmptyRuns(this.state.runs),
+          VF = EF.findIndex(pF.f),
+          UF = yF || -1 === VF ? EF.length : VF,
+          ZF = UF === EF.length ? this.nextRunId : EF[UF].id;
         this.nextRunId++;
-        const Jk = {
-            id: xk,
+        const uF = {
+            id: ZF,
             startedAt: this.deps.now(),
-            verdict: kk,
+            verdict: FF,
             callbacks: [],
-            mine: mk
+            mine: LF
           },
-          dk = Qk.slice(ck).map((kk => ({
-            ...kk,
-            id: kk.id + 1
+          HF = EF.slice(UF).map((FF => ({
+            ...FF,
+            id: FF.id + 1
           }))),
-          Zk = [...Qk.slice(0, ck), Jk, ...dk];
-        return Gk ? this.setState({
+          NF = [...EF.slice(0, UF), uF, ...HF];
+        return yF ? this.setState({
           ...this.state,
-          runs: Zk
-        }) : this.beginOutputRun(Zk, kk), xk
+          runs: NF
+        }) : this.beginOutputRun(NF, FF), ZF
       }
-      beginOutputRun(kk, mk) {
+      beginOutputRun(FF, LF) {
         this.entryMerger.forgetRepeats(), this.setState({
           ...this.state,
-          runs: kk,
-          activity: "notStarted" === mk ? this.state.activity : null
+          runs: FF,
+          activity: "notStarted" === LF ? this.state.activity : null
         })
       }
-      updateRun(kk, mk) {
-        const Gk = this.state.runs.map((Gk => Gk.id === kk ? {
-          ...Gk,
-          ...mk
-        } : Gk));
+      updateRun(FF, LF) {
+        const yF = this.state.runs.map((yF => yF.id === FF ? {
+          ...yF,
+          ...LF
+        } : yF));
         this.setState({
           ...this.state,
-          runs: Gk
+          runs: yF
         })
       }
-      answerRun(kk) {
-        var mk, Gk, Qk;
-        const hk = this.state.runs.at(-1),
-          ck = (null === hk || void 0 === hk ? void 0 : hk.id) === this.lateRunId && "unchanged" === hk.verdict && this.deps.now() - hk.startedAt < 6e4,
-          xk = null !== (mk = this.state.runs.findLast(Hk.g)) && void 0 !== mk ? mk : ck ? hk : void 0;
-        if (!xk) return null;
+      answerRun(FF) {
+        var LF, yF, EF;
+        const VF = this.state.runs.at(-1),
+          UF = (null === VF || void 0 === VF ? void 0 : VF.id) === this.lateRunId && "unchanged" === VF.verdict && this.deps.now() - VF.startedAt < 6e4,
+          ZF = null !== (LF = this.state.runs.findLast(pF.f)) && void 0 !== LF ? LF : UF ? VF : void 0;
+        if (!ZF) return null;
         this.lateRunId = null;
-        const Jk = null !== (Gk = null === (Qk = (0, Hk.k)(this.state.runs)) || void 0 === Qk ? void 0 : Qk.callbacks) && void 0 !== Gk ? Gk : [];
-        return this.beginOutputRun(this.state.runs.map((mk => mk === xk ? {
-          ...mk,
-          verdict: kk,
+        const uF = null !== (yF = null === (EF = (0, pF.h)(this.state.runs)) || void 0 === EF ? void 0 : EF.callbacks) && void 0 !== yF ? yF : [];
+        return this.beginOutputRun(this.state.runs.map((LF => LF === ZF ? {
+          ...LF,
+          verdict: FF,
           callbacks: []
-        } : (0, Hk.g)(mk) ? {
-          ...mk,
+        } : (0, pF.f)(LF) ? {
+          ...LF,
           verdict: "unchanged",
-          callbacks: Jk
-        } : mk)), kk), xk.id
+          callbacks: uF
+        } : LF)), FF), ZF.id
       }
       settleUnansweredRuns() {
-        var kk, mk;
-        const Gk = this.deps.now(),
-          Qk = this.state.runs.filter((kk => (0, Hk.g)(kk) && Gk - kk.startedAt >= dk));
-        if (0 === Qk.length) {
-          const kk = this.state.runs.find(Hk.g);
-          return void(kk && this.deps.setTimeout((() => {
+        var FF, LF;
+        const yF = this.deps.now(),
+          EF = this.state.runs.filter((FF => (0, pF.f)(FF) && yF - FF.startedAt >= HF));
+        if (0 === EF.length) {
+          const FF = this.state.runs.find(pF.f);
+          return void(FF && this.deps.setTimeout((() => {
             this.settleUnansweredRuns()
-          }), kk.startedAt + dk - Gk))
+          }), FF.startedAt + HF - yF))
         }
-        const hk = null !== (kk = null === (mk = (0, Hk.k)(this.state.runs)) || void 0 === mk ? void 0 : mk.callbacks) && void 0 !== kk ? kk : [];
-        this.entryMerger.forgetRepeats(), this.lateRunId = Qk[Qk.length - 1].id;
-        const ck = this.state.runs.map((kk => Qk.includes(kk) ? {
-          ...kk,
+        const VF = null !== (FF = null === (LF = (0, pF.h)(this.state.runs)) || void 0 === LF ? void 0 : LF.callbacks) && void 0 !== FF ? FF : [];
+        this.entryMerger.forgetRepeats(), this.lateRunId = EF[EF.length - 1].id;
+        const UF = this.state.runs.map((FF => EF.includes(FF) ? {
+          ...FF,
           verdict: "unchanged",
-          callbacks: hk
-        } : kk));
+          callbacks: VF
+        } : FF));
         this.setState({
           ...this.state,
-          runs: ck
+          runs: UF
         })
       }
-      followLoad(kk, mk) {
-        var Gk;
-        const Qk = this.outputLoad;
-        if (null !== Qk && kk <= Qk.load && (null !== Qk.runId || !mk)) return this.outputLoad = {
-          ...Qk,
-          started: Qk.started || mk
+      followLoad(FF, LF) {
+        var yF;
+        const EF = this.outputLoad;
+        if (null !== EF && FF <= EF.load && (null !== EF.runId || !LF)) return this.outputLoad = {
+          ...EF,
+          started: EF.started || LF
         }, this.outputLoad;
-        const hk = null === Qk && !mk && !this.state.runs.some(Hk.g) ? null : null !== (Gk = this.answerRun("running")) && void 0 !== Gk ? Gk : this.addRun("running", !1);
+        const VF = null === EF && !LF && !this.state.runs.some(pF.f) ? null : null !== (yF = this.answerRun("running")) && void 0 !== yF ? yF : this.addRun("running", !1);
         return this.outputLoad = {
-          load: kk,
-          runId: hk,
-          started: mk
+          load: FF,
+          runId: VF,
+          started: LF
         }, this.outputLoad
       }
-      addLine(kk) {
-        var mk;
+      addLine(FF) {
+        var LF;
         let {
-          content: Gk,
-          worldCodeOutput: ck
-        } = kk;
-        if (!ck) return;
+          content: yF,
+          worldCodeOutput: UF
+        } = FF;
+        if (!UF) return;
         this.armLeave();
-        const xk = void 0 === ck.load ? null : this.followLoad(ck.load, "started" === ck.kind);
-        if ("started" === ck.kind) {
-          var Jk;
-          if (xk && null !== xk.runId) this.updateRun(xk.runId, {
+        const ZF = void 0 === UF.load ? null : this.followLoad(UF.load, "started" === UF.kind);
+        if ("started" === UF.kind) {
+          var uF;
+          if (ZF && null !== ZF.runId) this.updateRun(ZF.runId, {
             verdict: "running",
-            callbacks: null !== (Jk = ck.callbacks) && void 0 !== Jk ? Jk : [],
-            mine: !0 === ck.submittedByYou
+            callbacks: null !== (uF = UF.callbacks) && void 0 !== uF ? uF : [],
+            mine: !0 === UF.submittedByYou
           });
           return
         }
-        const dk = "notStarted" === ck.kind || "error" === ck.kind && ck.callback === Qk.i;
-        xk && null !== xk.runId && dk && !xk.started ? this.updateRun(xk.runId, {
+        const HF = "notStarted" === UF.kind || "error" === UF.kind && UF.callback === EF.i;
+        ZF && null !== ZF.runId && HF && !ZF.started ? this.updateRun(ZF.runId, {
           verdict: "failed",
           callbacks: []
-        }) : "notStarted" !== ck.kind || null !== (null === xk || void 0 === xk ? void 0 : xk.runId) && (xk || null !== this.answerRun("notStarted")) || this.addRun("notStarted", !1);
-        const Zk = (0, hk.g)(Gk),
-          jk = (0, Hk.k)(this.state.runs),
-          Mk = null !== (mk = null === jk || void 0 === jk ? void 0 : jk.id) && void 0 !== mk ? mk : 0,
-          nk = (0, Qk.l)(ck.kind),
+        }) : "notStarted" !== UF.kind || null !== (null === ZF || void 0 === ZF ? void 0 : ZF.runId) && (ZF || null !== this.answerRun("notStarted")) || this.addRun("notStarted", !1);
+        const NF = (0, VF.e)(yF),
+          rF = (0, pF.h)(this.state.runs),
+          AF = null !== (LF = null === rF || void 0 === rF ? void 0 : rF.id) && void 0 !== LF ? LF : 0,
+          CF = (0, EF.n)(UF.kind),
           {
-            entries: ek,
-            runs: Xk
-          } = this.entryMerger.add(this.state.entries, this.state.runs, ck, Zk, Mk, this.deps.now());
+            entries: JF,
+            runs: GF
+          } = this.entryMerger.add(this.state.entries, this.state.runs, UF, NF, AF, this.deps.now());
         if (this.setState({
             ...this.state,
-            entries: ek,
-            runs: Xk
-          }), nk) {
-          var Uk;
-          const kk = {
-            text: Zk,
-            runId: Mk,
-            mine: null !== (Uk = null === jk || void 0 === jk ? void 0 : jk.mine) && void 0 !== Uk && Uk
+            entries: JF,
+            runs: GF
+          }), CF) {
+          var eF;
+          const FF = {
+            text: NF,
+            runId: AF,
+            mine: null !== (eF = null === rF || void 0 === rF ? void 0 : rF.mine) && void 0 !== eF && eF
           };
-          for (const mk of this.errorListeners) mk(kk)
+          for (const LF of this.errorListeners) LF(FF)
         }
       }
-      addActivity(kk) {
+      addActivity(FF) {
         let {
-          load: mk,
-          windowMs: Gk,
-          callbacks: Qk
-        } = kk;
-        if (this.armLeave(), this.followLoad(mk, !1).load !== mk) return;
-        const hk = this.deps.now(),
-          ck = {
-            windowMs: Gk,
-            callbacks: Qk.map((kk => {
+          load: LF,
+          windowMs: yF,
+          callbacks: EF
+        } = FF;
+        if (this.armLeave(), this.followLoad(LF, !1).load !== LF) return;
+        const VF = this.deps.now(),
+          UF = {
+            windowMs: yF,
+            callbacks: EF.map((FF => {
               let {
-                callback: mk,
-                runs: Gk,
-                recentRuns: Qk,
-                errors: ck,
-                ms: xk,
-                lastRanMsAgo: Hk
-              } = kk;
+                callback: LF,
+                runs: yF,
+                recentRuns: EF,
+                errors: UF,
+                ms: ZF,
+                lastRanMsAgo: pF
+              } = FF;
               return {
-                callback: mk,
-                runs: Gk,
-                recentRuns: Qk,
-                errors: ck,
-                ms: xk,
-                lastRanAt: null === Hk ? null : hk - Hk
+                callback: LF,
+                runs: yF,
+                recentRuns: EF,
+                errors: UF,
+                ms: ZF,
+                lastRanAt: null === pF ? null : VF - pF
               }
-            })).sort(((kk, mk) => kk.callback.localeCompare(mk.callback)))
+            })).sort(((FF, LF) => FF.callback.localeCompare(LF.callback)))
           };
         this.setState({
           ...this.state,
-          activity: ck
+          activity: UF
         })
       }
-      setState(kk) {
-        this.state = kk;
-        for (const mk of this.listeners) mk()
+      setState(FF) {
+        this.state = FF;
+        for (const LF of this.listeners) LF()
       }
     }({
-      source: new Jk.b,
-      onNextLeave: ck.d,
+      source: new uF.c,
+      onNextLeave: UF.b,
       now: Date.now,
-      setTimeout: (kk, mk) => {
-        window.setTimeout(kk, mk)
+      setTimeout: (FF, LF) => {
+        window.setTimeout(FF, LF)
       }
     })
   },
-  42629: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => hk
+  42717: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => VF
     });
-    var Qk = Gk(27);
-    class hk {
-      subscribeChat(kk) {
-        return (0, Qk.n)("chat", kk)
+    var EF = yF(22);
+    class VF {
+      subscribeChat(FF) {
+        return (0, EF.l)("chat", FF)
       }
-      subscribeActivity(kk) {
-        return (0, Qk.n)("worldCodeCallbackActivity", kk)
+      subscribeActivity(FF) {
+        return (0, EF.l)("worldCodeCallbackActivity", FF)
       }
-      subscribeRuns(kk) {
-        return (0, Qk.n)("codeBlockRun", kk)
+      subscribeRuns(FF) {
+        return (0, EF.l)("codeBlockRun", FF)
       }
     }
   },
-  42550: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      A: () => Ik,
-      D: () => Mk,
-      F: () => ak,
-      I: () => Lk,
-      M: () => ik,
-      N: () => Dk,
-      b: () => ek,
-      c: () => Jk,
-      e: () => Xk,
-      g: () => Tk,
-      k: () => Hk,
-      o: () => Zk,
-      q: () => nk,
-      u: () => Uk,
-      w: () => qk,
-      z: () => vk
+  42633: (FF, LF, yF) => {
+    yF.d(LF, {
+      D: () => fF,
+      H: () => AF,
+      L: () => IF,
+      O: () => qF,
+      P: () => gF,
+      R: () => nF,
+      d: () => JF,
+      g: () => uF,
+      h: () => GF,
+      l: () => tF,
+      n: () => pF,
+      p: () => NF,
+      q: () => CF,
+      t: () => eF,
+      x: () => MF,
+      z: () => XF
     });
-    var Qk = Gk(4243),
-      hk = Gk(42541);
-    const ck = "bloxd-world-code-directory-sync",
-      xk = "handles",
-      Hk = "[INVALID SCHEMATIC PLACEHOLDER]";
+    var EF = yF(4220),
+      VF = yF(42624);
+    const UF = "bloxd-world-code-directory-sync",
+      ZF = "handles",
+      pF = "[INVALID SCHEMATIC PLACEHOLDER]";
 
-    function Jk(kk, mk) {
-      return `${kk}::${mk}`
+    function uF(FF, LF) {
+      return `${FF}::${LF}`
     }
-    const dk = new Set(["node_modules", ".git"]);
+    const HF = new Set(["node_modules", ".git"]);
 
-    function Zk() {
+    function NF() {
       return "undefined" !== typeof window && "function" === typeof window.showDirectoryPicker
     }
 
-    function jk() {
-      return new Promise(((kk, mk) => {
-        const Gk = indexedDB.open(ck, 1);
-        Gk.onupgradeneeded = () => {
-          const kk = Gk.result;
-          kk.objectStoreNames.contains(xk) || kk.createObjectStore(xk)
-        }, Gk.onsuccess = () => {
-          kk(Gk.result)
-        }, Gk.onerror = () => {
-          var kk;
-          mk(null !== (kk = Gk.error) && void 0 !== kk ? kk : new Error("Failed to open directory sync IndexedDB"))
+    function rF() {
+      return new Promise(((FF, LF) => {
+        const yF = indexedDB.open(UF, 1);
+        yF.onupgradeneeded = () => {
+          const FF = yF.result;
+          FF.objectStoreNames.contains(ZF) || FF.createObjectStore(ZF)
+        }, yF.onsuccess = () => {
+          FF(yF.result)
+        }, yF.onerror = () => {
+          var FF;
+          LF(null !== (FF = yF.error) && void 0 !== FF ? FF : new Error("Failed to open directory sync IndexedDB"))
         }
       }))
     }
-    async function Mk(kk, mk) {
-      const Gk = await jk();
+    async function AF(FF, LF) {
+      const yF = await rF();
       try {
-        await new Promise(((Qk, hk) => {
-          const ck = Gk.transaction(xk, "readwrite");
-          ck.objectStore(xk).put(mk, kk), ck.oncomplete = () => {
-            Qk()
-          }, ck.onerror = () => {
-            var kk;
-            hk(null !== (kk = ck.error) && void 0 !== kk ? kk : new Error("Failed to store directory handle"))
+        await new Promise(((EF, VF) => {
+          const UF = yF.transaction(ZF, "readwrite");
+          UF.objectStore(ZF).put(LF, FF), UF.oncomplete = () => {
+            EF()
+          }, UF.onerror = () => {
+            var FF;
+            VF(null !== (FF = UF.error) && void 0 !== FF ? FF : new Error("Failed to store directory handle"))
           }
         }))
       } finally {
-        Gk.close()
+        yF.close()
       }
     }
-    async function nk(kk) {
-      const mk = await jk();
+    async function CF(FF) {
+      const LF = await rF();
       try {
-        return await new Promise(((Gk, Qk) => {
-          const hk = mk.transaction(xk, "readonly").objectStore(xk).get(kk);
-          hk.onsuccess = () => {
-            var kk;
-            Gk(null !== (kk = hk.result) && void 0 !== kk ? kk : null)
-          }, hk.onerror = () => {
-            var kk;
-            Qk(null !== (kk = hk.error) && void 0 !== kk ? kk : new Error("Failed to load directory handle"))
+        return await new Promise(((yF, EF) => {
+          const VF = LF.transaction(ZF, "readonly").objectStore(ZF).get(FF);
+          VF.onsuccess = () => {
+            var FF;
+            yF(null !== (FF = VF.result) && void 0 !== FF ? FF : null)
+          }, VF.onerror = () => {
+            var FF;
+            EF(null !== (FF = VF.error) && void 0 !== FF ? FF : new Error("Failed to load directory handle"))
           }
         }))
       } finally {
-        mk.close()
+        LF.close()
       }
     }
-    async function ek(kk) {
-      const mk = await jk();
+    async function JF(FF) {
+      const LF = await rF();
       try {
-        await new Promise(((Gk, Qk) => {
-          const hk = mk.transaction(xk, "readwrite");
-          hk.objectStore(xk).delete(kk), hk.oncomplete = () => {
-            Gk()
-          }, hk.onerror = () => {
-            var kk;
-            Qk(null !== (kk = hk.error) && void 0 !== kk ? kk : new Error("Failed to clear directory handle"))
+        await new Promise(((yF, EF) => {
+          const VF = LF.transaction(ZF, "readwrite");
+          VF.objectStore(ZF).delete(FF), VF.oncomplete = () => {
+            yF()
+          }, VF.onerror = () => {
+            var FF;
+            EF(null !== (FF = VF.error) && void 0 !== FF ? FF : new Error("Failed to clear directory handle"))
           }
         }))
       } finally {
-        mk.close()
+        LF.close()
       }
     }
-    async function Xk(kk) {
-      const mk = {
+    async function GF(FF) {
+      const LF = {
         mode: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "readwrite"
       };
-      return "granted" === await kk.queryPermission(mk) || "granted" === await kk.requestPermission(mk)
+      return "granted" === await FF.queryPermission(LF) || "granted" === await FF.requestPermission(LF)
     }
-    async function Uk(kk) {
-      if (!Zk()) return null;
+    async function eF(FF) {
+      if (!NF()) return null;
       try {
-        const mk = await window.showDirectoryPicker({
+        const LF = await window.showDirectoryPicker({
           mode: "readwrite"
         });
-        return await Mk(kk, mk), mk
-      } catch (mk) {
-        if (function(kk) {
-            return kk instanceof DOMException && "AbortError" === kk.name
-          }(mk)) return null;
-        throw mk
+        return await AF(FF, LF), LF
+      } catch (LF) {
+        if (function(FF) {
+            return FF instanceof DOMException && "AbortError" === FF.name
+          }(LF)) return null;
+        throw LF
       }
     }
 
-    function gk(kk) {
-      return kk.startsWith(".") || dk.has(kk)
+    function bF(FF) {
+      return FF.startsWith(".") || HF.has(FF)
     }
 
-    function lk(kk) {
-      if (!kk) return !0;
-      const mk = kk.split("/");
-      for (const Gk of mk)
-        if ("" === Gk || "." === Gk || ".." === Gk) return !1;
+    function vF(FF) {
+      if (!FF) return !0;
+      const LF = FF.split("/");
+      for (const yF of LF)
+        if ("" === yF || "." === yF || ".." === yF) return !1;
       return !0
     }
-    async function pk(kk, mk, Gk) {
-      for await (const [ck, xk] of kk.entries()) {
-        if ("directory" === xk.kind) {
-          if (gk(ck)) continue;
-          const kk = mk ? `${mk}/${ck}` : ck;
-          if (!lk(kk)) continue;
-          await pk(xk, kk, Gk);
+    async function QF(FF, LF, yF) {
+      for await (const [UF, ZF] of FF.entries()) {
+        if ("directory" === ZF.kind) {
+          if (bF(UF)) continue;
+          const FF = LF ? `${LF}/${UF}` : UF;
+          if (!vF(FF)) continue;
+          await QF(ZF, FF, yF);
           continue
         }
-        const kk = mk ? `${mk}/${ck}` : ck;
-        if (!(0, Qk.n)(kk) && !(0, hk.e)(kk)) continue;
-        const Hk = await xk.getFile();
-        Gk[kk] = (0, hk.e)(kk) ? await Sk(Hk) : await Hk.text()
+        const FF = LF ? `${LF}/${UF}` : UF;
+        if (!(0, EF.v)(FF) && !(0, VF.b)(FF)) continue;
+        const pF = await ZF.getFile();
+        yF[FF] = (0, VF.b)(FF) ? await kF(pF) : await pF.text()
       }
     }
-    async function qk(kk) {
-      const mk = {};
-      return await pk(kk, "", mk), mk
+    async function MF(FF) {
+      const LF = {};
+      return await QF(FF, "", LF), LF
     }
 
-    function Ck(kk) {
-      return !(!kk || kk !== kk.trim() || kk.startsWith("/") || kk.includes("\\") || kk.includes("\0")) && lk(kk)
+    function wF(FF) {
+      return !(!FF || FF !== FF.trim() || FF.startsWith("/") || FF.includes("\\") || FF.includes("\0")) && vF(FF)
     }
-    async function Rk(kk, mk, Gk) {
-      const Qk = mk.split("/"),
-        hk = Qk[Qk.length - 1];
-      let ck = kk;
-      for (let xk = 0; xk < Qk.length - 1; xk++) ck = await ck.getDirectoryHandle(Qk[xk], {
-        create: Gk
+    async function aF(FF, LF, yF) {
+      const EF = LF.split("/"),
+        VF = EF[EF.length - 1];
+      let UF = FF;
+      for (let ZF = 0; ZF < EF.length - 1; ZF++) UF = await UF.getDirectoryHandle(EF[ZF], {
+        create: yF
       });
       return {
-        dir: ck,
-        fileName: hk
+        dir: UF,
+        fileName: VF
       }
     }
-    async function Pk(kk, mk, Gk) {
-      if (!Ck(mk)) throw new Error(`Refusing to write unsafe path: ${mk}`);
+    async function RF(FF, LF, yF) {
+      if (!wF(LF)) throw new Error(`Refusing to write unsafe path: ${LF}`);
       const {
-        dir: Qk,
-        fileName: hk
-      } = await Rk(kk, mk, !0), ck = await Qk.getFileHandle(hk, {
+        dir: EF,
+        fileName: VF
+      } = await aF(FF, LF, !0), UF = await EF.getFileHandle(VF, {
         create: !0
-      }), xk = await ck.createWritable();
-      await xk.write(Gk), await xk.close()
+      }), ZF = await UF.createWritable();
+      await ZF.write(yF), await ZF.close()
     }
-    async function Lk(kk, mk, Gk) {
-      const Qk = await async function(kk, mk) {
-        if (!Ck(mk)) return null;
+    async function qF(FF, LF, yF) {
+      const EF = await async function(FF, LF) {
+        if (!wF(LF)) return null;
         try {
           const {
-            dir: Gk,
-            fileName: Qk
-          } = await Rk(kk, mk, !1), hk = await Gk.getFileHandle(Qk), ck = await hk.getFile();
-          return await ck.text()
-        } catch (Gk) {
-          if (Gk instanceof DOMException && ("NotFoundError" === Gk.name || "NotAllowedError" === Gk.name)) return null;
-          throw Gk
+            dir: yF,
+            fileName: EF
+          } = await aF(FF, LF, !1), VF = await yF.getFileHandle(EF), UF = await VF.getFile();
+          return await UF.text()
+        } catch (yF) {
+          if (yF instanceof DOMException && ("NotFoundError" === yF.name || "NotAllowedError" === yF.name)) return null;
+          throw yF
         }
-      }(kk, mk);
-      Qk !== Gk && await Pk(kk, mk, Gk)
+      }(FF, LF);
+      EF !== yF && await RF(FF, LF, yF)
     }
-    async function ik(kk, mk, Gk) {
-      if (!(0, Qk.n)(mk) && !(0, hk.e)(mk)) throw new Error(`Refusing to write non-allowlisted path: ${mk}`);
-      if ((0, hk.e)(mk)) {
-        if (await uk(kk, mk) === Hk) throw new Error(`Move the binary schematic ${mk} outside the linked folder before syncing its placeholder`)
+    async function gF(FF, LF, yF) {
+      if (!(0, EF.v)(LF) && !(0, VF.b)(LF)) throw new Error(`Refusing to write non-allowlisted path: ${LF}`);
+      if ((0, VF.b)(LF)) {
+        if (await PF(FF, LF) === pF) throw new Error(`Move the binary schematic ${LF} outside the linked folder before syncing its placeholder`)
       }
-      await Pk(kk, mk, Gk)
+      await RF(FF, LF, yF)
     }
-    async function Ik(kk, mk) {
-      if (!Ck(mk)) throw new Error(`Refusing to remove unsafe path: ${mk}`);
+    async function fF(FF, LF) {
+      if (!wF(LF)) throw new Error(`Refusing to remove unsafe path: ${LF}`);
       try {
         const {
-          dir: Gk,
-          fileName: Qk
-        } = await Rk(kk, mk, !1);
-        await Gk.removeEntry(Qk)
-      } catch (Gk) {
-        if (Gk instanceof DOMException && ("NotFoundError" === Gk.name || "NotAllowedError" === Gk.name)) return;
-        throw Gk
+          dir: yF,
+          fileName: EF
+        } = await aF(FF, LF, !1);
+        await yF.removeEntry(EF)
+      } catch (yF) {
+        if (yF instanceof DOMException && ("NotFoundError" === yF.name || "NotAllowedError" === yF.name)) return;
+        throw yF
       }
     }
-    async function Tk(kk, mk) {
-      if (!Ck(mk)) return null;
+    async function tF(FF, LF) {
+      if (!wF(LF)) return null;
       try {
-        const Gk = mk.split("/");
-        let Qk = kk;
-        for (const kk of Gk) Qk = await Qk.getDirectoryHandle(kk);
-        return Qk
-      } catch (Gk) {
-        if (Gk instanceof DOMException && ("NotFoundError" === Gk.name || "NotAllowedError" === Gk.name)) return null;
-        throw Gk
+        const yF = LF.split("/");
+        let EF = FF;
+        for (const FF of yF) EF = await EF.getDirectoryHandle(FF);
+        return EF
+      } catch (yF) {
+        if (yF instanceof DOMException && ("NotFoundError" === yF.name || "NotAllowedError" === yF.name)) return null;
+        throw yF
       }
     }
-    async function vk(kk, mk) {
-      if ((0, Qk.n)(mk) || (0, hk.e)(mk)) {
-        if ((0, hk.e)(mk)) {
-          if (await uk(kk, mk) === Hk) throw new Error(`Refusing to remove a binary schematic: ${mk}`)
+    async function XF(FF, LF) {
+      if ((0, EF.v)(LF) || (0, VF.b)(LF)) {
+        if ((0, VF.b)(LF)) {
+          if (await PF(FF, LF) === pF) throw new Error(`Refusing to remove a binary schematic: ${LF}`)
         }
-        await Ik(kk, mk)
+        await fF(FF, LF)
       }
     }
-    async function Sk(kk) {
-      if (kk.size > 64) return Hk;
-      const mk = await kk.text();
-      return Array.from(mk).some((kk => {
-        const mk = kk.charCodeAt(0);
-        return mk < 9 || mk > 13 && mk < 32 || 65533 === mk
-      })) ? Hk : mk
+    async function kF(FF) {
+      if (FF.size > 64) return pF;
+      const LF = await FF.text();
+      return Array.from(LF).some((FF => {
+        const LF = FF.charCodeAt(0);
+        return LF < 9 || LF > 13 && LF < 32 || 65533 === LF
+      })) ? pF : LF
     }
-    async function uk(kk, mk) {
+    async function PF(FF, LF) {
       try {
         const {
-          dir: Gk,
-          fileName: Qk
-        } = await Rk(kk, mk, !1);
-        return await Sk(await (await Gk.getFileHandle(Qk)).getFile())
-      } catch (Gk) {
-        if (Gk instanceof DOMException && "NotFoundError" === Gk.name) return null;
-        throw Gk
+          dir: yF,
+          fileName: EF
+        } = await aF(FF, LF, !1);
+        return await kF(await (await yF.getFileHandle(EF)).getFile())
+      } catch (yF) {
+        if (yF instanceof DOMException && "NotFoundError" === yF.name) return null;
+        throw yF
       }
     }
-    async function Dk(kk, mk) {
-      const Gk = await qk(kk);
-      for (const Qk of Object.keys(Gk)) Qk in mk || (0, hk.e)(Qk) || await vk(kk, Qk);
-      for (const [ck, xk] of Object.entries(mk))((0, Qk.n)(ck) || (0, hk.e)(ck)) && await ik(kk, ck, xk)
+    async function nF(FF, LF) {
+      const yF = await MF(FF);
+      for (const EF of Object.keys(yF)) EF in LF || (0, VF.b)(EF) || await XF(FF, EF);
+      for (const [UF, ZF] of Object.entries(LF))((0, EF.v)(UF) || (0, VF.b)(UF)) && await gF(FF, UF, ZF)
     }
 
-    function ak(kk, mk) {
-      var Gk, Qk;
-      let hk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const ck = null !== (Gk = hk.debounceMs) && void 0 !== Gk ? Gk : 300,
-        xk = null !== (Qk = hk.pollMs) && void 0 !== Qk ? Qk : 1e3;
-      let Hk = !1,
-        Jk = null,
-        dk = null,
-        Zk = null;
-      const jk = () => {
-          Hk || (Jk && clearTimeout(Jk), Jk = setTimeout((() => {
-            Jk = null, Mk()
-          }), ck))
+    function IF(FF, LF) {
+      var yF, EF;
+      let VF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const UF = null !== (yF = VF.debounceMs) && void 0 !== yF ? yF : 300,
+        ZF = null !== (EF = VF.pollMs) && void 0 !== EF ? EF : 1e3;
+      let pF = !1,
+        uF = null,
+        HF = null,
+        NF = null;
+      const rF = () => {
+          pF || (uF && clearTimeout(uF), uF = setTimeout((() => {
+            uF = null, AF()
+          }), UF))
         },
-        Mk = async () => {
-          if (!Hk) try {
-            if (!await Xk(kk, "readwrite")) return;
-            const Gk = await qk(kk);
-            Hk || mk(Gk)
-          } catch (Gk) {
-            console.error("[WorldCodeDirectorySync] Failed to read watched directory", Gk)
+        AF = async () => {
+          if (!pF) try {
+            if (!await GF(FF, "readwrite")) return;
+            const yF = await MF(FF);
+            pF || LF(yF)
+          } catch (yF) {
+            console.error("[WorldCodeDirectorySync] Failed to read watched directory", yF)
           }
         };
-      Mk();
-      const nk = window.FileSystemObserver;
-      if (nk) try {
-        Zk = new nk((() => {
-          jk()
-        })), Zk.observe(kk, {
+      AF();
+      const CF = window.FileSystemObserver;
+      if (CF) try {
+        NF = new CF((() => {
+          rF()
+        })), NF.observe(FF, {
           recursive: !0
         })
-      } catch (ek) {
-        console.warn("[WorldCodeDirectorySync] FileSystemObserver unavailable, falling back to polling", ek), Zk = null
+      } catch (JF) {
+        console.warn("[WorldCodeDirectorySync] FileSystemObserver unavailable, falling back to polling", JF), NF = null
       }
-      return Zk || (dk = setInterval((() => {
-        jk()
-      }), xk)), () => {
-        Hk = !0, Jk && clearTimeout(Jk), dk && clearInterval(dk), Zk && Zk.disconnect()
+      return NF || (HF = setInterval((() => {
+        rF()
+      }), ZF)), () => {
+        pF = !0, uF && clearTimeout(uF), HF && clearInterval(HF), NF && NF.disconnect()
       }
     }
   },
-  42152: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => lk
+  42280: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => vF
     });
-    var Qk = Gk(1500),
-      hk = Gk(68),
-      ck = Gk(87),
-      xk = Gk(1424),
-      Hk = Gk(1291),
-      Jk = Gk.n(Hk),
-      dk = Gk(2300),
-      Zk = Gk(1807),
-      jk = Gk(1513),
-      Mk = Gk(1935),
-      nk = Gk(2202),
-      ek = Gk(1931),
-      Xk = Gk(1909),
-      Uk = Gk(1322);
-    const gk = 14;
+    var EF = yF(1546),
+      VF = yF(70),
+      UF = yF(87),
+      ZF = yF(1469),
+      pF = yF(1302),
+      uF = yF.n(pF),
+      HF = yF(2378),
+      NF = yF(1824),
+      rF = yF(1563),
+      AF = yF(1965),
+      CF = yF(2269),
+      JF = yF(1958),
+      GF = yF(1928),
+      eF = yF(1343);
+    const bF = 14;
 
-    function lk(kk) {
+    function vF(FF) {
       let {
-        className: mk,
-        triggerElementRef: Gk,
-        options: Hk
-      } = kk;
+        className: LF,
+        triggerElementRef: yF,
+        options: pF
+      } = FF;
       const {
-        t: lk
-      } = (0, xk.F)(), [pk, qk] = (0, hk.useState)(!1), [Ck, Rk] = (0, hk.useState)({
+        t: vF
+      } = (0, ZF.H)(), [QF, MF] = (0, VF.useState)(!1), [wF, aF] = (0, VF.useState)({
         x: 0,
         y: 0
-      }), Pk = (0, hk.useRef)(null);
-      (0, hk.useEffect)((() => {
-        let kk = null;
-        const mk = mk => {
-            kk = {
-              x: mk.clientX,
-              y: mk.clientY
+      }), RF = (0, VF.useRef)(null);
+      (0, VF.useEffect)((() => {
+        let FF = null;
+        const LF = LF => {
+            FF = {
+              x: LF.clientX,
+              y: LF.clientY
             }
           },
-          Qk = mk => {
-            if (null === kk || !(0, ek.d)(kk, mk)) return;
-            kk = null;
-            const Gk = gk * (0, dk.getRemInPx)();
-            Rk({
-              x: Math.min(mk.clientX, window.innerWidth - Gk - 5),
-              y: mk.clientY
-            }), qk((kk => !kk))
+          EF = LF => {
+            if (null === FF || !(0, JF.b)(FF, LF)) return;
+            FF = null;
+            const yF = bF * (0, HF.getRemInPx)();
+            aF({
+              x: Math.min(LF.clientX, window.innerWidth - yF - 5),
+              y: LF.clientY
+            }), MF((FF => !FF))
           },
-          hk = kk => {
-            var mk;
-            null !== (mk = Pk.current) && void 0 !== mk && mk.contains(kk.relatedTarget) || qk(!1)
+          VF = FF => {
+            var LF;
+            null !== (LF = RF.current) && void 0 !== LF && LF.contains(FF.relatedTarget) || MF(!1)
           },
-          ck = Gk.current;
-        return ck.addEventListener("pointerdown", mk), ck.addEventListener("pointerup", Qk), ck.addEventListener("mouseleave", hk), () => {
-          ck.removeEventListener("pointerdown", mk), ck.removeEventListener("pointerup", Qk), ck.removeEventListener("mouseleave", hk)
+          UF = yF.current;
+        return UF.addEventListener("pointerdown", LF), UF.addEventListener("pointerup", EF), UF.addEventListener("mouseleave", VF), () => {
+          UF.removeEventListener("pointerdown", LF), UF.removeEventListener("pointerup", EF), UF.removeEventListener("mouseleave", VF)
         }
-      }), [Gk]), (0, hk.useEffect)((() => {
-        if (pk) return (0, nk.b)("pointerdown", (kk => {
-          !Pk.current || Pk.current.contains(kk.target) || Gk.current.contains(kk.target) || qk(!1)
+      }), [yF]), (0, VF.useEffect)((() => {
+        if (QF) return (0, CF.d)("pointerdown", (FF => {
+          !RF.current || RF.current.contains(FF.target) || yF.current.contains(FF.target) || MF(!1)
         }))
-      }), [pk, Gk]), (0, hk.useLayoutEffect)((() => {
-        if (!pk || !Pk.current) return;
-        const kk = Pk.current.getBoundingClientRect().height,
-          mk = Math.max(5, window.innerHeight - kk - 5);
-        Ck.y > mk && Rk({
-          x: Ck.x,
-          y: mk
+      }), [QF, yF]), (0, VF.useLayoutEffect)((() => {
+        if (!QF || !RF.current) return;
+        const FF = RF.current.getBoundingClientRect().height,
+          LF = Math.max(5, window.innerHeight - FF - 5);
+        wF.y > LF && aF({
+          x: wF.x,
+          y: LF
         })
-      }), [pk, Ck]), (0, jk.w)("popup", Pk, (() => {
-        qk(!1)
-      }), pk);
-      const Lk = Hk.filter((kk => !1 !== kk.show));
-      return pk && 0 !== Lk.length ? (0, ck.createPortal)((0, Uk.jsx)(Qk.c, {
+      }), [QF, wF]), (0, rF.p)("popup", RF, (() => {
+        MF(!1)
+      }), QF);
+      const qF = pF.filter((FF => !1 !== FF.show));
+      return QF && 0 !== qF.length ? (0, UF.createPortal)((0, eF.jsx)(EF.d, {
         level: 3,
         surface: "raised",
-        ref: Pk,
-        className: Jk()("FloatingActions", {
-          [mk]: mk
+        ref: RF,
+        className: uF()("FloatingActions", {
+          [LF]: LF
         }),
         style: {
-          width: `${gk}rem`,
-          top: Ck.y,
-          left: Ck.x
+          width: `${bF}rem`,
+          top: wF.y,
+          left: wF.x
         },
-        children: Lk.map((kk => {
+        children: qF.map((FF => {
           let {
-            icon: mk,
-            text: Gk,
-            onPointerDown: Qk,
-            analyticsClick: hk
-          } = kk;
-          return (0, Uk.jsxs)("div", {
+            icon: LF,
+            text: yF,
+            onPointerDown: EF,
+            analyticsClick: VF
+          } = FF;
+          return (0, eF.jsxs)("div", {
             className: "FloatingAction",
             "data-pad-focusable": !0,
-            onPointerUp: kk => {
-              void 0 !== hk && (0, Mk.reportAnalyticsClick)(hk), Qk(kk), qk(!1), kk.stopPropagation()
+            onPointerUp: FF => {
+              void 0 !== VF && (0, AF.reportAnalyticsClick)(VF), EF(FF), MF(!1), FF.stopPropagation()
             },
-            children: [(0, Uk.jsx)(Zk.c, {
-              name: mk
-            }), (0, Uk.jsx)("div", {
-              children: lk(Gk)
+            children: [(0, eF.jsx)(NF.b, {
+              name: LF
+            }), (0, eF.jsx)("div", {
+              children: vF(yF)
             })]
-          }, Gk)
+          }, yF)
         }))
-      }), (0, Xk.c)()) : null
+      }), (0, GF.d)()) : null
     }
   },
-  42159: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => jk
+  42282: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => rF
     });
-    var Qk = Gk(2600),
-      hk = Gk(4275),
-      ck = Gk(42168),
-      xk = Gk(42175);
-    const Hk = {
+    var EF = yF(2669),
+      VF = yF(4253),
+      UF = yF(42287),
+      ZF = yF(42289);
+    const pF = {
       kick: "lobbyManageEntry:kicked",
       ban: "lobbyManageEntry:banned",
       unban: "lobbyManageEntry:unbanned"
     };
 
-    function Jk(kk, mk) {
-      return async () => function(kk, mk, Gk) {
-        return null === mk ? {
+    function uF(FF, LF) {
+      return async () => function(FF, LF, yF) {
+        return null === LF ? {
           message: {
             key: "lobbyManageEntry:noAnswer"
           },
           next: null
-        } : mk.ok ? {
+        } : LF.ok ? {
           message: {
-            key: Hk[kk.type]
+            key: pF[FF.type]
           },
-          next: Gk
+          next: yF
         } : {
           message: {
-            fromServer: mk.message
+            fromServer: LF.message
           },
           next: null
         }
-      }(kk, await (0, ck.f)(kk), mk())
+      }(FF, await (0, UF.h)(FF), LF())
     }
 
-    function dk(kk) {
+    function HF(FF) {
       return {
         kind: "act",
         icon: "gavel",
@@ -6471,10 +6471,10 @@ export const modules = {
           id: "lobby_manage.ban",
           value: "profile_card"
         },
-        run: Jk({
+        run: uF({
           type: "ban",
-          name: kk
-        }, (() => function(kk) {
+          name: FF
+        }, (() => function(FF) {
           return {
             kind: "act",
             icon: "user-unlock",
@@ -6485,24 +6485,24 @@ export const modules = {
               id: "lobby_manage.unban",
               value: "profile_card"
             },
-            run: Jk({
+            run: uF({
               type: "unban",
-              name: kk
+              name: FF
             }, (() => null))
           }
-        }(kk)))
+        }(FF)))
       }
     }
 
-    function Zk(kk, mk) {
-      if (null === kk) return [];
-      const Gk = [],
-        Qk = function(kk, mk) {
-          var Gk, Qk;
-          return null !== (Gk = null !== (Qk = kk.here.find((kk => kk.name === mk))) && void 0 !== Qk ? Qk : kk.away.find((kk => kk.name === mk))) && void 0 !== Gk ? Gk : null
-        }(kk, mk);
-      var ck, Hk;
-      null !== Qk && void 0 !== Qk && Qk.can.kick && Gk.push((ck = mk, Hk = Qk.can.ban, {
+    function NF(FF, LF) {
+      if (null === FF) return [];
+      const yF = [],
+        EF = function(FF, LF) {
+          var yF, EF;
+          return null !== (yF = null !== (EF = FF.here.find((FF => FF.name === LF))) && void 0 !== EF ? EF : FF.away.find((FF => FF.name === LF))) && void 0 !== yF ? yF : null
+        }(FF, LF);
+      var UF, pF;
+      null !== EF && void 0 !== EF && EF.can.kick && yF.push((UF = LF, pF = EF.can.ban, {
         kind: "act",
         icon: "person-falling-burst",
         text: "lobbyManageEntry:kick",
@@ -6512,189 +6512,189 @@ export const modules = {
           id: "lobby_manage.kick",
           value: "profile_card"
         },
-        run: Jk({
+        run: uF({
           type: "kick",
-          name: ck
-        }, (() => Hk ? dk(ck) : null))
-      })), null !== Qk && void 0 !== Qk && Qk.can.ban && Gk.push(dk(mk));
-      const Zk = null !== Qk && (0, xk.h)(Qk).length > 0;
-      let jk = "lobbyManageEntry:manageLobby";
-      return Zk && (jk = "none" === Qk.role ? "lobbyManageEntry:giveRole" : "lobbyManageEntry:changeRole"), Gk.push({
+          name: UF
+        }, (() => pF ? HF(UF) : null))
+      })), null !== EF && void 0 !== EF && EF.can.ban && yF.push(HF(LF));
+      const NF = null !== EF && (0, ZF.i)(EF).length > 0;
+      let rF = "lobbyManageEntry:manageLobby";
+      return NF && (rF = "none" === EF.role ? "lobbyManageEntry:giveRole" : "lobbyManageEntry:changeRole"), yF.push({
         kind: "leave",
         icon: "users-gear",
-        text: jk,
+        text: rF,
         destructive: !1,
         onClick: () => {
-          (0, hk.c)({
+          (0, VF.e)({
             page: "players",
-            focusName: mk,
-            source: Zk ? "profile_card_role" : "profile_card"
+            focusName: LF,
+            source: NF ? "profile_card_role" : "profile_card"
           })
         }
-      }), Gk
+      }), yF
     }
 
-    function jk(kk) {
-      var mk;
-      return Zk(null !== (mk = Qk.c.get("lobbyManage")) && void 0 !== mk ? mk : null, kk)
+    function rF(FF) {
+      var LF;
+      return NF(null !== (LF = EF.c.get("lobbyManage")) && void 0 !== LF ? LF : null, FF)
     }
   },
-  42168: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Zk,
-      f: () => Jk
+  42287: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => NF,
+      h: () => uF
     });
-    var Qk = Gk(1935),
-      hk = Gk(2600),
-      ck = Gk(2579);
-    const xk = 1e4;
-    let Hk = 0;
+    var EF = yF(1965),
+      VF = yF(2669),
+      UF = yF(2639);
+    const ZF = 1e4;
+    let pF = 0;
 
-    function Jk(kk) {
-      const mk = ++Hk;
-      return new Promise((Gk => {
-        const Hk = mk => {
-            Jk(), clearTimeout(dk), !1 === (null === mk || void 0 === mk ? void 0 : mk.ok) && (0, Qk.reportAnalyticsClick)({
+    function uF(FF) {
+      const LF = ++pF;
+      return new Promise((yF => {
+        const pF = LF => {
+            uF(), clearTimeout(HF), !1 === (null === LF || void 0 === LF ? void 0 : LF.ok) && (0, EF.reportAnalyticsClick)({
               id: "lobby_manage.refused",
-              value: kk.type
-            }), Gk(mk)
+              value: FF.type
+            }), yF(LF)
           },
-          Jk = hk.c.subscribe("lobbyManage", (kk => {
-            const Gk = function(kk, mk) {
-              var Gk;
-              return null !== (Gk = null === kk || void 0 === kk ? void 0 : kk.results.find((kk => kk.requestId === mk))) && void 0 !== Gk ? Gk : null
-            }(kk, mk);
-            null !== Gk && Hk(Gk)
+          uF = VF.c.subscribe("lobbyManage", (FF => {
+            const yF = function(FF, LF) {
+              var yF;
+              return null !== (yF = null === FF || void 0 === FF ? void 0 : FF.results.find((FF => FF.requestId === LF))) && void 0 !== yF ? yF : null
+            }(FF, LF);
+            null !== yF && pF(yF)
           })),
-          dk = setTimeout((() => {
-            Hk(null)
-          }), xk);
-        ck.gameBridge.send("lobbyManage", {
-          ...kk,
-          requestId: mk
+          HF = setTimeout((() => {
+            pF(null)
+          }), ZF);
+        UF.gameBridge.send("lobbyManage", {
+          ...FF,
+          requestId: LF
         })
       }))
     }
-    const dk = [{
+    const HF = [{
       translationKey: "lobbyManageEntry:noAnswer"
     }];
-    class Zk {
-      constructor(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Jk;
-        this.onChange = kk, this.sendAction = mk, this.pending = new Map, this.statuses = new Map
+    class NF {
+      constructor(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uF;
+        this.onChange = FF, this.sendAction = LF, this.pending = new Map, this.statuses = new Map
       }
-      send(kk, mk, Gk) {
-        var Qk;
-        return this.statuses.delete(mk), this.pending.set(mk, (null !== (Qk = this.pending.get(mk)) && void 0 !== Qk ? Qk : 0) + 1), this.sendAction(kk).then((kk => {
-          var Qk;
-          const hk = null !== kk && void 0 !== kk ? kk : {
+      send(FF, LF, yF) {
+        var EF;
+        return this.statuses.delete(LF), this.pending.set(LF, (null !== (EF = this.pending.get(LF)) && void 0 !== EF ? EF : 0) + 1), this.sendAction(FF).then((FF => {
+          var EF;
+          const VF = null !== FF && void 0 !== FF ? FF : {
               requestId: -1,
               ok: !1,
-              message: dk
+              message: HF
             },
-            ck = (null !== (Qk = this.pending.get(mk)) && void 0 !== Qk ? Qk : 1) - 1;
-          ck > 0 ? this.pending.set(mk, ck) : this.pending.delete(mk);
-          const xk = !hk.ok || hk.message.length > 0 ? hk.message : null === Gk ? null : [Gk];
-          return null !== xk && this.statuses.set(mk, {
-            ok: hk.ok,
-            text: xk,
+            UF = (null !== (EF = this.pending.get(LF)) && void 0 !== EF ? EF : 1) - 1;
+          UF > 0 ? this.pending.set(LF, UF) : this.pending.delete(LF);
+          const ZF = !VF.ok || VF.message.length > 0 ? VF.message : null === yF ? null : [yF];
+          return null !== ZF && this.statuses.set(LF, {
+            ok: VF.ok,
+            text: ZF,
             until: Date.now() + 4e3
-          }), this.onChange(), hk
+          }), this.onChange(), VF
         }))
       }
-      show(kk, mk) {
-        this.statuses.set(kk, {
-          ...mk,
+      show(FF, LF) {
+        this.statuses.set(FF, {
+          ...LF,
           until: Date.now() + 4e3
         }), this.onChange()
       }
-      expire(kk) {
-        for (const [mk, Gk] of this.statuses) Gk.until <= kk && this.statuses.delete(mk)
+      expire(FF) {
+        for (const [LF, yF] of this.statuses) yF.until <= FF && this.statuses.delete(LF)
       }
       nextDeadline() {
-        let kk = null;
-        for (const Gk of this.statuses.values()) {
-          var mk;
-          kk = Math.min(null !== (mk = kk) && void 0 !== mk ? mk : 1 / 0, Gk.until)
+        let FF = null;
+        for (const yF of this.statuses.values()) {
+          var LF;
+          FF = Math.min(null !== (LF = FF) && void 0 !== LF ? LF : 1 / 0, yF.until)
         }
-        return kk
+        return FF
       }
-      statusOf(kk, mk) {
-        const Gk = this.statuses.get(kk);
-        return !Gk || Gk.until <= mk ? null : {
-          ok: Gk.ok,
-          text: Gk.text
+      statusOf(FF, LF) {
+        const yF = this.statuses.get(FF);
+        return !yF || yF.until <= LF ? null : {
+          ok: yF.ok,
+          text: yF.text
         }
       }
-      isPending(kk) {
-        return this.pending.has(kk)
+      isPending(FF) {
+        return this.pending.has(FF)
       }
     }
   },
-  42175: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Hk,
-      f: () => jk,
-      g: () => Zk,
-      h: () => dk,
-      i: () => xk,
-      j: () => Qk,
-      n: () => ck
+  42289: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => pF,
+      g: () => rF,
+      h: () => NF,
+      i: () => HF,
+      k: () => ZF,
+      n: () => EF,
+      o: () => UF
     });
-    const Qk = 2;
+    const EF = 2;
 
-    function hk(kk, mk, Gk) {
-      const Qk = kk.filter((kk => kk.name !== mk)),
-        hk = Qk.filter((kk => "none" === kk.role)).sort(((kk, mk) => mk.at - kk.at)),
-        ck = Qk.filter((kk => "none" !== kk.role)).sort(((kk, mk) => Gk.indexOf(kk.role) - Gk.indexOf(mk.role) || mk.at - kk.at));
-      return [...kk.some((kk => kk.name === mk)) && null !== mk ? [mk] : [], ...[...hk, ...ck].map((kk => kk.name))]
+    function VF(FF, LF, yF) {
+      const EF = FF.filter((FF => FF.name !== LF)),
+        VF = EF.filter((FF => "none" === FF.role)).sort(((FF, LF) => LF.at - FF.at)),
+        UF = EF.filter((FF => "none" !== FF.role)).sort(((FF, LF) => yF.indexOf(FF.role) - yF.indexOf(LF.role) || LF.at - FF.at));
+      return [...FF.some((FF => FF.name === LF)) && null !== LF ? [LF] : [], ...[...VF, ...UF].map((FF => FF.name))]
     }
 
-    function ck(kk, mk) {
-      const Gk = kk.banned.map((kk => kk.name)),
-        Qk = new Set(Gk);
+    function UF(FF, LF) {
+      const yF = FF.banned.map((FF => FF.name)),
+        EF = new Set(yF);
       return {
-        here: hk(kk.here, mk, kk.roles.map((kk => kk.role))),
-        away: kk.away.filter((kk => !Qk.has(kk.name))).map((kk => kk.name)),
-        banned: Gk
+        here: VF(FF.here, LF, FF.roles.map((FF => FF.role))),
+        away: FF.away.filter((FF => !EF.has(FF.name))).map((FF => FF.name)),
+        banned: yF
       }
     }
 
-    function xk(kk, mk, Gk) {
-      const Qk = new Set([...kk.here, ...kk.away, ...kk.banned]),
-        hk = ck(mk, Gk),
-        xk = mk => {
-          const Gk = hk[mk].filter((kk => !Qk.has(kk)));
-          for (const kk of Gk) Qk.add(kk);
-          return [...kk[mk], ...Gk]
+    function ZF(FF, LF, yF) {
+      const EF = new Set([...FF.here, ...FF.away, ...FF.banned]),
+        VF = UF(LF, yF),
+        ZF = LF => {
+          const yF = VF[LF].filter((FF => !EF.has(FF)));
+          for (const FF of yF) EF.add(FF);
+          return [...FF[LF], ...yF]
         };
       return {
-        here: xk("here"),
-        away: xk("away"),
-        banned: xk("banned")
+        here: ZF("here"),
+        away: ZF("away"),
+        banned: ZF("banned")
       }
     }
 
-    function Hk(kk, mk) {
-      const Gk = kk.here.find((kk => kk.name === mk));
-      if (Gk) return {
+    function pF(FF, LF) {
+      const yF = FF.here.find((FF => FF.name === LF));
+      if (yF) return {
         section: "here",
-        player: Gk
+        player: yF
       };
-      const Qk = kk.banned.find((kk => kk.name === mk));
-      if (Qk) return {
+      const EF = FF.banned.find((FF => FF.name === LF));
+      if (EF) return {
         section: "banned",
-        bannedAt: Qk.at
+        bannedAt: EF.at
       };
-      const hk = kk.away.find((kk => kk.name === mk));
-      return hk ? {
+      const VF = FF.away.find((FF => FF.name === LF));
+      return VF ? {
         section: "away",
-        player: hk
+        player: VF
       } : {
         section: "gone"
       }
     }
-    const Jk = {
+    const uF = {
       gamemode: !1,
       roles: [],
       fixedRole: null,
@@ -6703,732 +6703,732 @@ export const modules = {
       unban: !1
     };
 
-    function dk(kk) {
-      const mk = kk.can.roles.filter((mk => "none" !== mk || "none" !== kk.role));
-      return mk.some((mk => mk !== kk.role)) ? mk : []
+    function HF(FF) {
+      const LF = FF.can.roles.filter((LF => "none" !== LF || "none" !== FF.role));
+      return LF.some((LF => LF !== FF.role)) ? LF : []
     }
 
-    function Zk(kk, mk) {
-      if ("banned" === kk.section) return {
-        ...Jk,
+    function NF(FF, LF) {
+      if ("banned" === FF.section) return {
+        ...uF,
         unban: !0
       };
-      if ("gone" === kk.section) return Jk;
+      if ("gone" === FF.section) return uF;
       const {
-        player: Gk
-      } = kk, Qk = "here" === kk.section, hk = dk(Gk), ck = Qk && mk && null !== Gk.gamemode && Gk.can.gamemode;
+        player: yF
+      } = FF, EF = "here" === FF.section, VF = HF(yF), UF = EF && LF && null !== yF.gamemode && yF.can.gamemode;
       return {
-        gamemode: ck,
-        roles: hk,
-        fixedRole: 0 !== hk.length || "none" === Gk.role && !ck ? null : Gk.role,
-        kick: Qk && Gk.can.kick,
-        ban: Gk.can.ban,
+        gamemode: UF,
+        roles: VF,
+        fixedRole: 0 !== VF.length || "none" === yF.role && !UF ? null : yF.role,
+        kick: EF && yF.can.kick,
+        ban: yF.can.ban,
         unban: !1
       }
     }
 
-    function jk(kk, mk) {
-      return kk.here.filter((kk => kk.name !== mk && "none" === kk.role && kk.can.kick)).length
+    function rF(FF, LF) {
+      return FF.here.filter((FF => FF.name !== LF && "none" === FF.role && FF.can.kick)).length
     }
   },
-  42559: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => xk,
-      e: () => Hk
+  42638: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => ZF,
+      e: () => pF
     });
-    var Qk = Gk(68),
-      hk = Gk(4249),
-      ck = Gk(42168);
+    var EF = yF(70),
+      VF = yF(4224),
+      UF = yF(42287);
 
-    function xk() {
-      const kk = (0, hk.n)("lobbyManage"),
-        [mk, Gk] = (0, Qk.useReducer)((kk => kk + 1), 0),
-        [xk] = (0, Qk.useState)((() => new ck.d(Gk)));
-      return (0, Qk.useEffect)((() => {
-        const kk = xk.nextDeadline();
-        if (null === kk) return;
-        const mk = setTimeout((() => {
-          xk.expire(Date.now()), Gk()
-        }), Math.max(0, kk - Date.now()));
+    function ZF() {
+      const FF = (0, VF.j)("lobbyManage"),
+        [LF, yF] = (0, EF.useReducer)((FF => FF + 1), 0),
+        [ZF] = (0, EF.useState)((() => new UF.e(yF)));
+      return (0, EF.useEffect)((() => {
+        const FF = ZF.nextDeadline();
+        if (null === FF) return;
+        const LF = setTimeout((() => {
+          ZF.expire(Date.now()), yF()
+        }), Math.max(0, FF - Date.now()));
         return () => {
-          clearTimeout(mk)
+          clearTimeout(LF)
         }
-      })), (0, Qk.useMemo)((() => null === kk ? null : {
-        state: kk,
-        send: (kk, mk, Qk) => {
-          const hk = xk.send(kk, mk, null !== Qk && void 0 !== Qk ? Qk : null);
-          return Gk(), hk
+      })), (0, EF.useMemo)((() => null === FF ? null : {
+        state: FF,
+        send: (FF, LF, EF) => {
+          const VF = ZF.send(FF, LF, null !== EF && void 0 !== EF ? EF : null);
+          return yF(), VF
         },
-        statusOf: kk => xk.statusOf(kk, Date.now()),
-        showStatus: (kk, mk) => {
-          xk.show(kk, mk)
+        statusOf: FF => ZF.statusOf(FF, Date.now()),
+        showStatus: (FF, LF) => {
+          ZF.show(FF, LF)
         },
-        isPending: kk => xk.isPending(kk)
-      }), [kk, mk, xk])
+        isPending: FF => ZF.isPending(FF)
+      }), [FF, LF, ZF])
     }
 
-    function Hk() {
-      const [kk, mk] = (0, Qk.useState)(new Map);
+    function pF() {
+      const [FF, LF] = (0, EF.useState)(new Map);
       return {
-        get: mk => kk.get(mk),
-        hold: (0, Qk.useCallback)(((kk, Gk, Qk) => {
-          mk((mk => new Map(mk).set(kk, Gk))), Qk.then((() => {
-            mk((mk => {
-              const Gk = new Map(mk);
-              return Gk.delete(kk), Gk
+        get: LF => FF.get(LF),
+        hold: (0, EF.useCallback)(((FF, yF, EF) => {
+          LF((LF => new Map(LF).set(FF, yF))), EF.then((() => {
+            LF((LF => {
+              const yF = new Map(LF);
+              return yF.delete(FF), yF
             }))
           }))
         }), [])
       }
     }
   },
-  38753: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Mk,
-      e: () => ek
+  38878: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => AF,
+      g: () => JF
     });
-    var Qk = Gk(68),
-      hk = Gk(1757),
-      ck = Gk(1424),
-      xk = Gk(1922),
-      Hk = Gk(6471),
-      Jk = Gk(7932),
-      dk = Gk(1500),
-      Zk = Gk(1533),
-      jk = Gk(1322);
+    var EF = yF(70),
+      VF = yF(1789),
+      UF = yF(1469),
+      ZF = yF(1945),
+      pF = yF(6469),
+      uF = yF(7908),
+      HF = yF(1546),
+      NF = yF(1583),
+      rF = yF(1343);
 
-    function Mk(kk) {
+    function AF(FF) {
       let {
-        loading: mk,
-        schematics: Gk,
-        onSchematicPicked: Qk,
-        selectedSchematicIdList: hk = [],
-        disableAutoExport: Jk
-      } = kk;
+        loading: LF,
+        schematics: yF,
+        onSchematicPicked: EF,
+        selectedSchematicIdList: VF = [],
+        disableAutoExport: uF
+      } = FF;
       const {
-        t: dk
-      } = (0, ck.F)();
-      return (0, jk.jsxs)("div", {
+        t: HF
+      } = (0, UF.H)();
+      return (0, rF.jsxs)("div", {
         className: "SchematicList",
-        children: [mk && (0, jk.jsx)(xk.b, {}), !mk && 0 === Gk.length && (0, jk.jsx)("div", {
+        children: [LF && (0, rF.jsx)(ZF.c, {}), !LF && 0 === yF.length && (0, rF.jsx)("div", {
           className: "NoSchematicsText",
-          children: dk("worldBuilder:noSavedSchematic")
-        }), !mk && Gk.map((kk => (0, jk.jsx)(Hk.c, {
+          children: HF("worldBuilder:noSavedSchematic")
+        }), !LF && yF.map((FF => (0, rF.jsx)(pF.g, {
           source: {
             type: "schematic",
-            schematic: kk
+            schematic: FF
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            Qk(kk)
+            EF(FF)
           },
-          isSelected: hk.includes(kk.schematicId),
+          isSelected: VF.includes(FF.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: kk.isAutoExported && Jk,
+          disabled: FF.isAutoExported && uF,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, kk.schematicId)))]
+        }, FF.schematicId)))]
       })
     }
 
-    function nk(kk) {
+    function CF(FF) {
       let {
-        ownedSchematics: mk,
-        currentWorldSchematicId: Gk,
-        onClose: hk
-      } = kk;
+        ownedSchematics: LF,
+        currentWorldSchematicId: yF,
+        onClose: VF
+      } = FF;
       const {
-        t: xk
-      } = (0, ck.F)(), [Hk, nk] = (0, Qk.useState)(null);
-      return (0, jk.jsxs)("div", {
+        t: ZF
+      } = (0, UF.H)(), [pF, CF] = (0, EF.useState)(null);
+      return (0, rF.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === Hk && (0, jk.jsxs)(jk.Fragment, {
-          children: [(0, jk.jsx)(Zk.d, {
+        children: [null === pF && (0, rF.jsxs)(rF.Fragment, {
+          children: [(0, rF.jsx)(NF.e, {
             role: "heading",
             "aria-level": 1,
-            children: xk("worldBuilder:schematicList")
-          }), (0, jk.jsxs)("div", {
+            children: ZF("worldBuilder:schematicList")
+          }), (0, rF.jsxs)("div", {
             className: "SchematicPopupBody",
-            children: [(0, jk.jsx)("h2", {
+            children: [(0, rF.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: xk("worldBuilder:clickSchematicForOptions")
-            }), (0, jk.jsx)(dk.c, {
+              children: ZF("worldBuilder:clickSchematicForOptions")
+            }), (0, rF.jsx)(HF.d, {
               level: 2,
               className: "SchematicPopupSchematicListContainer",
-              children: (0, jk.jsx)(Mk, {
+              children: (0, rF.jsx)(AF, {
                 loading: !1,
-                schematics: mk,
-                onSchematicPicked: kk => {
-                  nk(kk)
+                schematics: LF,
+                onSchematicPicked: FF => {
+                  CF(FF)
                 },
                 disableAutoExport: !1
               })
             })]
           })]
-        }), null !== Hk && (0, jk.jsx)(Jk.j, {
-          schematic: Hk,
-          inSourceWorld: Hk.schematicId === Gk,
-          onSchematicUpdate: kk => {
-            nk(kk)
+        }), null !== pF && (0, rF.jsx)(uF.h, {
+          schematic: pF,
+          inSourceWorld: pF.schematicId === yF,
+          onSchematicUpdate: FF => {
+            CF(FF)
           },
           onClose: () => {
-            nk(null), hk()
+            CF(null), VF()
           }
         })]
       })
     }
 
-    function ek(kk) {
+    function JF(FF) {
       let {
-        ownedSchematics: mk,
-        currentWorldSchematicId: Gk,
-        onClose: Qk
-      } = kk;
-      hk.NotificationProvider.showCustomPopup({
-        body: kk => (0, jk.jsx)(nk, {
-          ownedSchematics: mk,
-          currentWorldSchematicId: Gk,
-          onClose: kk
+        ownedSchematics: LF,
+        currentWorldSchematicId: yF,
+        onClose: EF
+      } = FF;
+      VF.NotificationProvider.showCustomPopup({
+        body: FF => (0, rF.jsx)(CF, {
+          ownedSchematics: LF,
+          currentWorldSchematicId: yF,
+          onClose: FF
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: Qk,
+        onClose: EF,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  38892: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Lk,
-      c: () => Rk,
-      e: () => Pk,
-      i: () => ek
+  39043: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => qF,
+      g: () => aF,
+      i: () => RF,
+      k: () => JF
     });
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(68),
-      xk = Gk(87),
-      Hk = Gk(1778),
-      Jk = Gk(1913),
-      dk = Gk(1770),
-      Zk = Gk(1513),
-      jk = Gk(1424),
-      Mk = Gk(38899),
-      nk = Gk(1322);
+    var EF = yF(1302),
+      VF = yF.n(EF),
+      UF = yF(70),
+      ZF = yF(87),
+      pF = yF(1808),
+      uF = yF(1936),
+      HF = yF(1803),
+      NF = yF(1563),
+      rF = yF(1469),
+      AF = yF(39047),
+      CF = yF(1343);
 
-    function ek(kk) {
-      const [mk, Gk] = (0, ck.useState)((() => (0, Mk.o)(kk)));
-      return (0, ck.useEffect)((() => (Gk((0, Mk.o)(kk)), (0, Mk.K)((() => {
-        Gk((0, Mk.o)(kk))
-      })))), [kk]), mk
+    function JF(FF) {
+      const [LF, yF] = (0, UF.useState)((() => (0, AF.m)(FF)));
+      return (0, UF.useEffect)((() => (yF((0, AF.m)(FF)), (0, AF.I)((() => {
+        yF((0, AF.m)(FF))
+      })))), [FF]), LF
     }
 
-    function Xk(kk, mk) {
-      "function" === typeof kk ? kk(mk) : kk && (kk.current = mk)
+    function GF(FF, LF) {
+      "function" === typeof FF ? FF(LF) : FF && (FF.current = LF)
     }
 
-    function Uk(kk) {
+    function eF(FF) {
       let {
-        tutorial: mk,
-        step: Gk,
-        enabled: Qk = !0
-      } = kk;
-      const hk = ek(mk);
-      return Qk && hk === Gk
+        tutorial: LF,
+        step: yF,
+        enabled: EF = !0
+      } = FF;
+      const VF = JF(LF);
+      return EF && VF === yF
     }
 
-    function gk(kk, mk) {
-      const Gk = (0, Mk.p)(kk),
-        Qk = Gk.indexOf(mk);
-      return !Gk.slice(Qk + 1).some((mk => (0, Mk.w)(kk, mk)))
+    function bF(FF, LF) {
+      const yF = (0, AF.o)(FF),
+        EF = yF.indexOf(LF);
+      return !yF.slice(EF + 1).some((LF => (0, AF.v)(FF, LF)))
     }
 
-    function lk(kk, mk, Gk, Qk) {
+    function vF(FF, LF, yF, EF) {
       let {
-        tutorial: hk,
-        step: ck,
-        waitForClick: xk = !1,
-        onPrevious: Hk
-      } = kk;
-      const Jk = mk && (0, Mk.u)(hk, ck),
-        dk = mk && !gk(hk, ck),
-        jk = xk ? Qk : Gk;
-      let nk = null;
-      Jk ? nk = () => {
-        null === Hk || void 0 === Hk || Hk(), (0, Mk.s)(hk, ck)
-      } : dk && (nk = () => {
-        (0, Mk.m)(hk)
-      }), (0, Zk.w)("popup", null !== jk && void 0 !== jk ? jk : Gk, nk, mk && null !== jk, null, Jk ? void 0 : "controller:menusSkipTutorial")
+        tutorial: VF,
+        step: UF,
+        waitForClick: ZF = !1,
+        onPrevious: pF
+      } = FF;
+      const uF = LF && (0, AF.s)(VF, UF),
+        HF = LF && !bF(VF, UF),
+        rF = ZF ? EF : yF;
+      let CF = null;
+      uF ? CF = () => {
+        null === pF || void 0 === pF || pF(), (0, AF.q)(VF, UF)
+      } : HF && (CF = () => {
+        (0, AF.k)(VF)
+      }), (0, NF.p)("popup", null !== rF && void 0 !== rF ? rF : yF, CF, LF && null !== rF, null, uF ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function pk(kk) {
+    function QF(FF) {
       let {
-        tutorial: mk,
-        step: Gk,
-        text: Qk,
-        waitForClick: hk = !1,
-        onPrevious: ck
-      } = kk;
+        tutorial: LF,
+        step: yF,
+        text: EF,
+        waitForClick: VF = !1,
+        onPrevious: UF
+      } = FF;
       const {
-        t: xk
-      } = (0, jk.F)(), Hk = gk(mk, Gk);
-      return (0, nk.jsxs)(nk.Fragment, {
-        children: [(0, nk.jsx)("div", {
+        t: ZF
+      } = (0, rF.H)(), pF = bF(LF, yF);
+      return (0, CF.jsxs)(CF.Fragment, {
+        children: [(0, CF.jsx)("div", {
           className: "TutorialStepText",
-          children: Qk
-        }), (0, nk.jsxs)("div", {
+          children: EF
+        }), (0, CF.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, Mk.u)(mk, Gk) && (0, nk.jsx)(Jk.f, {
+          children: [(0, AF.s)(LF, yF) && (0, CF.jsx)(uF.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === ck || void 0 === ck || ck(), (0, Mk.s)(mk, Gk)
+              null === UF || void 0 === UF || UF(), (0, AF.q)(LF, yF)
             },
-            children: xk("tutorial:back")
-          }), !hk && (0, nk.jsx)(Jk.d, {
+            children: ZF("tutorial:back")
+          }), !VF && (0, CF.jsx)(uF.d, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, Mk.e)(Gk)
+              (0, AF.d)(yF)
             },
             padDefaultFocus: !0,
-            children: xk(Hk ? "tutorial:done" : "tutorial:next")
-          }), !Hk && (0, nk.jsx)(Jk.f, {
+            children: ZF(pF ? "tutorial:done" : "tutorial:next")
+          }), !pF && (0, CF.jsx)(uF.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, Mk.m)(mk)
+              (0, AF.k)(LF)
             },
-            children: xk("tutorial:skip")
+            children: ZF("tutorial:skip")
           })]
         })]
       })
     }
-    const qk = 6;
+    const MF = 6;
 
-    function Ck(kk) {
+    function wF(FF) {
       let {
-        rect: mk,
-        margin: Gk
-      } = kk;
-      const Qk = Math.max(0, mk.top - Gk),
-        hk = mk.bottom + Gk,
-        ck = Math.max(0, mk.left - Gk),
-        xk = mk.right + Gk;
-      return (0, nk.jsxs)(nk.Fragment, {
-        children: [(0, nk.jsx)("div", {
+        rect: LF,
+        margin: yF
+      } = FF;
+      const EF = Math.max(0, LF.top - yF),
+        VF = LF.bottom + yF,
+        UF = Math.max(0, LF.left - yF),
+        ZF = LF.right + yF;
+      return (0, CF.jsxs)(CF.Fragment, {
+        children: [(0, CF.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: Qk
+            height: EF
           }
-        }), (0, nk.jsx)("div", {
+        }), (0, CF.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: hk,
+            top: VF,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, nk.jsx)("div", {
+        }), (0, CF.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Qk,
+            top: EF,
             left: 0,
-            width: ck,
-            height: hk - Qk
+            width: UF,
+            height: VF - EF
           }
-        }), (0, nk.jsx)("div", {
+        }), (0, CF.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Qk,
-            left: xk,
+            top: EF,
+            left: ZF,
             right: 0,
-            height: hk - Qk
+            height: VF - EF
           }
         })]
       })
     }
 
-    function Rk(kk) {
+    function aF(FF) {
       let {
-        target: mk,
-        placement: Gk,
-        boxRef: Qk,
-        className: Jk,
-        spotlight: Zk = !0,
-        spotlightMargin: jk = qk,
-        children: Mk
-      } = kk;
+        target: LF,
+        placement: yF,
+        boxRef: EF,
+        className: uF,
+        spotlight: NF = !0,
+        spotlightMargin: rF = MF,
+        children: AF
+      } = FF;
       const {
-        getArrowProps: ek,
-        getTooltipProps: Xk,
-        setTooltipRef: Uk,
-        setTriggerRef: gk,
-        update: lk
-      } = (0, Hk.e)({
-        placement: Gk,
+        getArrowProps: JF,
+        getTooltipProps: GF,
+        setTooltipRef: eF,
+        setTriggerRef: bF,
+        update: vF
+      } = (0, pF.e)({
+        placement: yF,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, jk]
+        offset: [0, rF]
       });
-      (0, ck.useLayoutEffect)((() => {
-        gk(mk)
-      }), [mk, gk]);
-      const pk = function(kk, mk) {
-        const [Gk, Qk] = (0, ck.useState)(null);
-        return (0, ck.useEffect)((() => {
-          if (!mk || !kk) return void Qk(null);
-          let Gk = 0,
-            hk = null;
-          const ck = () => {
-            const mk = kk.getBoundingClientRect();
-            hk && mk.left === hk.left && mk.top === hk.top && mk.width === hk.width && mk.height === hk.height || (hk = mk, Qk(mk)), Gk = requestAnimationFrame(ck)
+      (0, UF.useLayoutEffect)((() => {
+        bF(LF)
+      }), [LF, bF]);
+      const QF = function(FF, LF) {
+        const [yF, EF] = (0, UF.useState)(null);
+        return (0, UF.useEffect)((() => {
+          if (!LF || !FF) return void EF(null);
+          let yF = 0,
+            VF = null;
+          const UF = () => {
+            const LF = FF.getBoundingClientRect();
+            VF && LF.left === VF.left && LF.top === VF.top && LF.width === VF.width && LF.height === VF.height || (VF = LF, EF(LF)), yF = requestAnimationFrame(UF)
           };
-          return ck(), () => {
-            cancelAnimationFrame(Gk)
+          return UF(), () => {
+            cancelAnimationFrame(yF)
           }
-        }), [kk, mk]), Gk
-      }(mk, Zk);
-      (0, ck.useEffect)((() => {
-        null === lk || void 0 === lk || lk()
-      }), [pk, lk]), (0, ck.useEffect)((() => {
-        if (Zk || !mk || !lk) return;
-        const kk = new ResizeObserver((() => {
-          lk()
+        }), [FF, LF]), yF
+      }(LF, NF);
+      (0, UF.useEffect)((() => {
+        null === vF || void 0 === vF || vF()
+      }), [QF, vF]), (0, UF.useEffect)((() => {
+        if (NF || !LF || !vF) return;
+        const FF = new ResizeObserver((() => {
+          vF()
         }));
-        return kk.observe(mk), mk.parentElement && kk.observe(mk.parentElement), () => {
-          kk.disconnect()
+        return FF.observe(LF), LF.parentElement && FF.observe(LF.parentElement), () => {
+          FF.disconnect()
         }
-      }), [mk, Zk, lk]), (0, ck.useEffect)((() => {
-        Zk && (null === mk || void 0 === mk || mk.scrollIntoView({
+      }), [LF, NF, vF]), (0, UF.useEffect)((() => {
+        NF && (null === LF || void 0 === LF || LF.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [mk, Zk]);
-      const Rk = (0, ck.useCallback)((kk => {
-        Uk(kk), Qk && (Qk.current = kk)
-      }), [Uk, Qk]);
-      return (0, xk.createPortal)((0, nk.jsxs)(nk.Fragment, {
-        children: [pk && (0, nk.jsx)(Ck, {
-          rect: pk,
-          margin: jk
-        }), (0, nk.jsxs)("div", {
-          ref: Rk,
-          ...Xk({
-            className: hk()("tooltip-container SmallTextLight TutorialStep", Jk)
+      }), [LF, NF]);
+      const aF = (0, UF.useCallback)((FF => {
+        eF(FF), EF && (EF.current = FF)
+      }), [eF, EF]);
+      return (0, ZF.createPortal)((0, CF.jsxs)(CF.Fragment, {
+        children: [QF && (0, CF.jsx)(wF, {
+          rect: QF,
+          margin: rF
+        }), (0, CF.jsxs)("div", {
+          ref: aF,
+          ...GF({
+            className: VF()("tooltip-container SmallTextLight TutorialStep", uF)
           }),
-          children: [Mk, (0, nk.jsx)("div", {
-            ...ek({
+          children: [AF, (0, CF.jsx)("div", {
+            ...JF({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, dk.o)())
+      }), (0, HF.l)())
     }
-    const Pk = (0, ck.forwardRef)((function(kk, mk) {
+    const RF = (0, UF.forwardRef)((function(FF, LF) {
       let {
-        placement: Gk = "right",
-        children: Qk,
-        ...hk
-      } = kk;
-      const xk = Uk(hk),
-        Hk = (0, ck.useRef)(null),
-        Jk = (0, ck.useRef)(null);
-      lk(hk, xk, Hk, Jk);
-      const [dk, Zk] = (0, ck.useState)(null), jk = Qk.ref, Mk = (0, ck.useCallback)((kk => {
-        Jk.current = kk, Zk(kk), Xk(mk, kk), Xk(jk, kk)
-      }), [mk, jk]);
-      return (0, nk.jsxs)(nk.Fragment, {
-        children: [(0, ck.cloneElement)(Qk, {
-          ref: Mk
-        }), xk && (0, nk.jsx)(Rk, {
-          target: dk,
-          placement: Gk,
-          boxRef: Hk,
-          children: (0, nk.jsx)(pk, {
-            ...hk
+        placement: yF = "right",
+        children: EF,
+        ...VF
+      } = FF;
+      const ZF = eF(VF),
+        pF = (0, UF.useRef)(null),
+        uF = (0, UF.useRef)(null);
+      vF(VF, ZF, pF, uF);
+      const [HF, NF] = (0, UF.useState)(null), rF = EF.ref, AF = (0, UF.useCallback)((FF => {
+        uF.current = FF, NF(FF), GF(LF, FF), GF(rF, FF)
+      }), [LF, rF]);
+      return (0, CF.jsxs)(CF.Fragment, {
+        children: [(0, UF.cloneElement)(EF, {
+          ref: AF
+        }), ZF && (0, CF.jsx)(aF, {
+          target: HF,
+          placement: yF,
+          boxRef: pF,
+          children: (0, CF.jsx)(QF, {
+            ...VF
           })
         })]
       })
     }));
 
-    function Lk(kk) {
-      const mk = Uk(kk),
-        Gk = (0, ck.useRef)(null);
-      return lk(kk, mk, Gk, null), mk ? (0, xk.createPortal)((0, nk.jsx)("div", {
+    function qF(FF) {
+      const LF = eF(FF),
+        yF = (0, UF.useRef)(null);
+      return vF(FF, LF, yF, null), LF ? (0, ZF.createPortal)((0, CF.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, nk.jsx)("div", {
-          ref: Gk,
+        children: (0, CF.jsx)("div", {
+          ref: yF,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, nk.jsx)(pk, {
-            ...kk
+          children: (0, CF.jsx)(QF, {
+            ...FF
           })
         })
-      }), (0, dk.o)()) : null
+      }), (0, HF.l)()) : null
     }
   },
-  42183: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Jk,
-      f: () => Xk,
-      g: () => Zk,
-      h: () => Hk,
-      i: () => jk,
-      m: () => ek,
-      o: () => xk,
-      p: () => nk
+  42293: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => uF,
+      g: () => GF,
+      i: () => NF,
+      k: () => pF,
+      o: () => rF,
+      q: () => JF,
+      s: () => ZF,
+      v: () => CF
     });
-    var Qk = Gk(2300);
-    let hk = !1;
-    const ck = [];
+    var EF = yF(2378);
+    let VF = !1;
+    const UF = [];
 
-    function xk(kk) {
-      if (kk !== hk) {
-        hk = kk;
-        for (const kk of ck) kk()
+    function ZF(FF) {
+      if (FF !== VF) {
+        VF = FF;
+        for (const FF of UF) FF()
       }
     }
 
-    function Hk(kk) {
-      ck.push(kk)
+    function pF(FF) {
+      UF.push(FF)
     }
 
-    function Jk() {
-      return hk
+    function uF() {
+      return VF
     }
-    const dk = new Set;
+    const HF = new Set;
 
-    function Zk() {
-      for (const kk of dk) kk()
+    function NF() {
+      for (const FF of HF) FF()
     }
 
-    function jk(kk) {
-      return dk.add(kk), () => {
-        dk.delete(kk)
+    function rF(FF) {
+      return HF.add(FF), () => {
+        HF.delete(FF)
       }
     }
-    let Mk = null;
+    let AF = null;
 
-    function nk(kk) {
-      Mk = kk
+    function CF(FF) {
+      AF = FF
     }
 
-    function ek() {
-      null !== Mk ? Mk() : console.warn("Chat button tapped with no chat box mounted")
+    function JF() {
+      null !== AF ? AF() : console.warn("Chat button tapped with no chat box mounted")
     }
 
-    function Xk() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
-      return hk || (0, Qk.isTextEntry)(kk)
+    function GF() {
+      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
+      return VF || (0, EF.isTextEntry)(FF)
     }
   },
-  42519: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk
+  42603: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => ZF
     });
-    var Qk = Gk(2609),
-      hk = Gk(2600),
-      ck = Gk(2579);
+    var EF = yF(2674),
+      VF = yF(2669),
+      UF = yF(2639);
 
-    function xk() {
-      var kk, mk;
-      const Gk = null === (kk = hk.c.get("shopInfo")) || void 0 === kk || null === (mk = kk[Qk.n]) || void 0 === mk ? void 0 : mk.items[Qk.p];
-      !Gk || Gk.hidden ? ck.gameBridge.send("sendChatMessage", {
-        ej: "//export",
+    function ZF() {
+      var FF, LF;
+      const yF = null === (FF = VF.c.get("shopInfo")) || void 0 === FF || null === (LF = FF[EF.l]) || void 0 === LF ? void 0 : LF.items[EF.n];
+      !yF || yF.hidden ? UF.gameBridge.send("sendChatMessage", {
+        xN: "//export",
         channelName: null
-      }) : ck.gameBridge.send("buyShopItem", {
-        categoryKey: Qk.n,
-        itemKey: Qk.p,
+      }) : UF.gameBridge.send("buyShopItem", {
+        categoryKey: EF.l,
+        itemKey: EF.n,
         userInput: ""
       })
     }
   },
-  38899: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      B: () => Yk,
-      E: () => Ok,
-      G: () => wk,
-      K: () => Kk,
-      c: () => Jk,
-      e: () => vk,
-      i: () => Hk,
-      m: () => ak,
-      o: () => Ik,
-      p: () => Rk,
-      s: () => Dk,
-      u: () => uk,
-      w: () => ik,
-      z: () => Ek
+  39047: (FF, LF, yF) => {
+    yF.d(LF, {
+      A: () => cF,
+      E: () => DF,
+      I: () => mF,
+      c: () => uF,
+      d: () => XF,
+      h: () => pF,
+      k: () => IF,
+      m: () => fF,
+      o: () => aF,
+      q: () => nF,
+      s: () => PF,
+      v: () => gF,
+      w: () => WF,
+      z: () => KF
     });
-    var Qk = Gk(39);
-    const hk = {
+    var EF = yF(36);
+    const VF = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      ck = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      xk = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      Hk = ck.filter((kk => "docsButton" !== kk)),
-      Jk = xk.filter((kk => "aiHelperButton" !== kk)),
-      dk = "codeEditorTutorials",
-      Zk = {
+      UF = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      ZF = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      pF = UF.filter((FF => "docsButton" !== FF)),
+      uF = ZF.filter((FF => "aiHelperButton" !== FF)),
+      HF = "codeEditorTutorials",
+      NF = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      jk = {
+      rF = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let Mk = null,
-      nk = null;
-    const ek = new Set,
-      Xk = new Set;
-    let Uk = null;
-    const gk = new Set,
-      lk = new Set;
+    let AF = null,
+      CF = null;
+    const JF = new Set,
+      GF = new Set;
+    let eF = null;
+    const bF = new Set,
+      vF = new Set;
 
-    function pk() {
-      lk.forEach((kk => {
-        kk()
+    function QF() {
+      vF.forEach((FF => {
+        FF()
       }))
     }
 
-    function qk() {
-      if (!Mk) {
-        const kk = Qk.j.getItem(dk);
-        Mk = {
+    function MF() {
+      if (!AF) {
+        const FF = EF.g.getItem(HF);
+        AF = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof kk && null !== kk ? kk : {}
+          ..."object" === typeof FF && null !== FF ? FF : {}
         }
       }
-      return Mk
+      return AF
     }
 
-    function Ck(kk) {
-      const mk = qk();
-      mk[kk] || (Mk = {
-        ...mk,
-        [kk]: !0
-      }, Qk.j.setItem(dk, Mk))
+    function wF(FF) {
+      const LF = MF();
+      LF[FF] || (AF = {
+        ...LF,
+        [FF]: !0
+      }, EF.g.setItem(HF, AF))
     }
 
-    function Rk(kk) {
-      return "docsOverview" === kk ? ck : "aiHelperOverview" === kk ? xk : nk ? hk[nk] : []
+    function aF(FF) {
+      return "docsOverview" === FF ? UF : "aiHelperOverview" === FF ? ZF : CF ? VF[CF] : []
     }
 
-    function Pk(kk) {
-      return ("worldCodeButton" !== kk || !qk().worldCodeIntroShown) && !gk.has(kk)
+    function RF(FF) {
+      return ("worldCodeButton" !== FF || !MF().worldCodeIntroShown) && !bF.has(FF)
     }
 
-    function Lk(kk) {
-      var mk;
-      return (null === (mk = Uk) || void 0 === mk ? void 0 : mk.name) === kk ? Uk.stepsDone : ek
+    function qF(FF) {
+      var LF;
+      return (null === (LF = eF) || void 0 === LF ? void 0 : LF.name) === FF ? eF.stepsDone : JF
     }
 
-    function ik(kk, mk) {
-      if (! function(kk) {
-          return Uk ? Uk.name === kk : "welcome" === kk
-        }(kk) || !Pk(mk) || Lk(kk).has(mk)) return !1;
-      if (Uk) return !0;
-      const Gk = Zk[mk];
-      return Gk ? !qk()[Gk] || Xk.has(mk) : !qk()[jk[kk]]
+    function gF(FF, LF) {
+      if (! function(FF) {
+          return eF ? eF.name === FF : "welcome" === FF
+        }(FF) || !RF(LF) || qF(FF).has(LF)) return !1;
+      if (eF) return !0;
+      const yF = NF[LF];
+      return yF ? !MF()[yF] || GF.has(LF) : !MF()[rF[FF]]
     }
 
-    function Ik(kk) {
-      var mk;
-      return null !== (mk = Rk(kk).find((mk => ik(kk, mk)))) && void 0 !== mk ? mk : null
+    function fF(FF) {
+      var LF;
+      return null !== (LF = aF(FF).find((LF => gF(FF, LF)))) && void 0 !== LF ? LF : null
     }
 
-    function Tk(kk) {
-      var mk;
-      Ck(jk[kk]), (null === (mk = Uk) || void 0 === mk ? void 0 : mk.name) === kk && (Uk = null)
+    function tF(FF) {
+      var LF;
+      wF(rF[FF]), (null === (LF = eF) || void 0 === LF ? void 0 : LF.name) === FF && (eF = null)
     }
 
-    function vk(kk) {
-      const mk = (Uk ? [Uk.name] : ["welcome", "docsOverview"]).find((mk => Ik(mk) === kk));
-      if (!mk) return;
-      Lk(mk).add(kk);
-      const Gk = Zk[kk];
-      Gk && (Ck(Gk), Uk || Xk.add(kk)), null === Ik(mk) && Tk(mk), pk()
+    function XF(FF) {
+      const LF = (eF ? [eF.name] : ["welcome", "docsOverview"]).find((LF => fF(LF) === FF));
+      if (!LF) return;
+      qF(LF).add(FF);
+      const yF = NF[FF];
+      yF && (wF(yF), eF || GF.add(FF)), null === fF(LF) && tF(LF), QF()
     }
 
-    function Sk(kk, mk) {
-      const Gk = Rk(kk),
-        Qk = Lk(kk);
-      for (let hk = Gk.indexOf(mk) - 1; hk >= 0; hk--)
-        if (Qk.has(Gk[hk]) && Pk(Gk[hk])) return Gk[hk];
+    function kF(FF, LF) {
+      const yF = aF(FF),
+        EF = qF(FF);
+      for (let VF = yF.indexOf(LF) - 1; VF >= 0; VF--)
+        if (EF.has(yF[VF]) && RF(yF[VF])) return yF[VF];
       return null
     }
 
-    function uk(kk, mk) {
-      return null !== Sk(kk, mk)
+    function PF(FF, LF) {
+      return null !== kF(FF, LF)
     }
 
-    function Dk(kk, mk) {
-      const Gk = Sk(kk, mk);
-      Gk && (Lk(kk).delete(Gk), pk())
+    function nF(FF, LF) {
+      const yF = kF(FF, LF);
+      yF && (qF(FF).delete(yF), QF())
     }
 
-    function ak(kk) {
-      Tk(kk), "welcome" === kk && Rk("welcome").forEach((kk => {
-        const mk = Zk[kk];
-        mk && Ck(mk)
-      })), pk()
+    function IF(FF) {
+      tF(FF), "welcome" === FF && aF("welcome").forEach((FF => {
+        const LF = NF[FF];
+        LF && wF(LF)
+      })), QF()
     }
 
-    function wk(kk) {
-      Uk = {
-        name: kk,
+    function DF(FF) {
+      eF = {
+        name: FF,
         stepsDone: new Set
-      }, pk()
+      }, QF()
     }
 
-    function Ek() {
-      (Uk || 0 !== ek.size || 0 !== Xk.size) && (Uk = null, ek.clear(), Xk.clear(), pk())
+    function WF() {
+      (eF || 0 !== JF.size || 0 !== GF.size) && (eF = null, JF.clear(), GF.clear(), QF())
     }
 
-    function Yk(kk, mk) {
-      const Gk = mk ? kk : nk === kk ? null : nk;
-      Gk !== nk && (nk = Gk, pk())
+    function KF(FF, LF) {
+      const yF = LF ? FF : CF === FF ? null : CF;
+      yF !== CF && (CF = yF, QF())
     }
 
-    function Ok(kk, mk) {
-      gk.has(kk) === mk && (mk ? gk.delete(kk) : gk.add(kk), pk())
+    function cF(FF, LF) {
+      bF.has(FF) === LF && (LF ? bF.delete(FF) : bF.add(FF), QF())
     }
 
-    function Kk(kk) {
-      return lk.add(kk), () => {
-        lk.delete(kk)
+    function mF(FF) {
+      return vF.add(FF), () => {
+        vF.delete(FF)
       }
     }
   },
-  41571: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      A: () => jk,
-      D: () => pk,
-      H: () => gk,
-      L: () => lk,
-      P: () => Ck,
-      c: () => hk,
-      g: () => ek,
-      h: () => xk,
-      i: () => Xk,
-      l: () => qk,
-      n: () => Mk,
-      q: () => Rk,
-      u: () => ck,
-      y: () => Zk
+  41697: (FF, LF, yF) => {
+    yF.d(LF, {
+      C: () => QF,
+      E: () => bF,
+      H: () => vF,
+      I: () => wF,
+      c: () => VF,
+      e: () => JF,
+      i: () => ZF,
+      m: () => GF,
+      o: () => MF,
+      q: () => AF,
+      r: () => aF,
+      v: () => UF,
+      w: () => NF,
+      y: () => rF
     });
-    var Qk = Gk(2542);
-    const hk = [{
+    var EF = yF(2589);
+    const VF = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -7445,78 +7445,78 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function ck(kk) {
-      return (0, Qk.o)(kk.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function UF(FF) {
+      return (0, EF.m)(FF.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function xk(kk, mk) {
+    function ZF(FF, LF) {
       const {
-        numLines: Gk,
-        charsPerLine: Qk
-      } = hk[mk];
-      return Pk(kk, Gk, Qk, !1)
+        numLines: yF,
+        charsPerLine: EF
+      } = VF[LF];
+      return RF(FF, yF, EF, !1)
     }
-    const Hk = 7 / 8,
-      Jk = .25,
-      dk = 8;
+    const pF = 7 / 8,
+      uF = .25,
+      HF = 8;
 
-    function Zk(kk, mk) {
+    function NF(FF, LF) {
       return {
-        width: Math.min(kk, dk) - 2 * Jk,
-        height: Math.min(mk, dk) - 2 * Jk
+        width: Math.min(FF, HF) - 2 * uF,
+        height: Math.min(LF, HF) - 2 * uF
       }
     }
 
-    function jk(kk, mk, Gk) {
-      const Qk = Zk(kk, mk),
+    function rF(FF, LF, yF) {
+      const EF = NF(FF, LF),
         {
-          numLines: ck,
-          charsPerLine: xk
-        } = hk[Gk];
+          numLines: UF,
+          charsPerLine: ZF
+        } = VF[yF];
       return {
-        numLines: Math.max(1, Math.floor(ck / Hk * Qk.height)),
-        charsPerLine: Math.max(1, Math.floor(xk * Qk.width))
+        numLines: Math.max(1, Math.floor(UF / pF * EF.height)),
+        charsPerLine: Math.max(1, Math.floor(ZF * EF.width))
       }
     }
 
-    function Mk(kk, mk, Gk, Qk) {
+    function AF(FF, LF, yF, EF) {
       const {
-        numLines: hk,
-        charsPerLine: ck
-      } = jk(Gk, Qk, mk);
-      return Pk(kk, hk, ck, !1)
+        numLines: VF,
+        charsPerLine: UF
+      } = rF(yF, EF, LF);
+      return RF(FF, VF, UF, !1)
     }
-    const nk = Math.max(...hk.map(((kk, mk) => {
+    const CF = Math.max(...VF.map(((FF, LF) => {
         const {
-          numLines: Gk,
-          charsPerLine: Qk
-        } = jk(dk, dk, mk);
-        return Gk * (3 * Qk + 1)
+          numLines: yF,
+          charsPerLine: EF
+        } = rF(HF, HF, LF);
+        return yF * (3 * EF + 1)
       }))),
-      ek = (Math.max(17e3, nk + 1e3), 32e3);
+      JF = (Math.max(17e3, CF + 1e3), 32e3);
 
-    function Xk(kk) {
-      return kk.slice(0, ek)
+    function GF(FF) {
+      return FF.slice(0, JF)
     }
-    const Uk = 512e3,
-      gk = 64,
-      lk = Uk;
+    const eF = 512e3,
+      bF = 64,
+      vF = eF;
 
-    function pk(kk) {
-      const mk = Math.max(0, lk - kk);
-      return Math.min(Uk, mk)
+    function QF(FF) {
+      const LF = Math.max(0, vF - FF);
+      return Math.min(eF, LF)
     }
 
-    function qk(kk, mk) {
-      return kk.slice(0, pk(mk))
+    function MF(FF, LF) {
+      return FF.slice(0, QF(LF))
     }
-    const Ck = {
+    const wF = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      jj: {
+      ON: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -7528,44 +7528,44 @@ export const modules = {
       }
     };
 
-    function Rk(kk, mk) {
+    function aF(FF, LF) {
       const {
-        numLines: Gk,
-        charsPerLine: Qk
-      } = Ck[mk];
-      return Pk(kk, Gk, Qk, !1)
+        numLines: yF,
+        charsPerLine: EF
+      } = wF[LF];
+      return RF(FF, yF, EF, !1)
     }
 
-    function Pk(kk, mk, Gk, Qk, hk) {
-      (hk || Qk) && (kk = kk.slice(0, null !== hk && void 0 !== hk ? hk : mk * Gk));
-      const ck = kk.split("\n");
-      if (ck.length > mk && ck.splice(mk, ck.length - mk), !Qk)
-        for (let xk = 0; xk < ck.length; xk++) {
-          const kk = ck[xk];
-          kk.length > Gk && (ck[xk] = kk.substring(0, Gk), ck.length < mk && ck.splice(xk + 1, 0, kk.substring(Gk)))
+    function RF(FF, LF, yF, EF, VF) {
+      (VF || EF) && (FF = FF.slice(0, null !== VF && void 0 !== VF ? VF : LF * yF));
+      const UF = FF.split("\n");
+      if (UF.length > LF && UF.splice(LF, UF.length - LF), !EF)
+        for (let ZF = 0; ZF < UF.length; ZF++) {
+          const FF = UF[ZF];
+          FF.length > yF && (UF[ZF] = FF.substring(0, yF), UF.length < LF && UF.splice(ZF + 1, 0, FF.substring(yF)))
         }
-      return ck.join("\n")
+      return UF.join("\n")
     }
   },
-  42598: (kk, mk, Gk) => {
-    function Qk(kk, mk) {
-      return null === kk || null === mk ? kk === mk : kk[0] === mk[0] && kk[1] === mk[1] && kk[2] === mk[2]
+  42690: (FF, LF, yF) => {
+    function EF(FF, LF) {
+      return null === FF || null === LF ? FF === LF : FF[0] === LF[0] && FF[1] === LF[1] && FF[2] === LF[2]
     }
 
-    function hk(kk) {
-      return [kk[0] + .5, kk[1] + .5, kk[2] + .5]
+    function VF(FF) {
+      return [FF[0] + .5, FF[1] + .5, FF[2] + .5]
     }
-    Gk.d(mk, {
-      d: () => hk,
-      h: () => Qk
+    yF.d(LF, {
+      c: () => VF,
+      d: () => EF
     })
   },
-  42524: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Jk,
-      f: () => Hk
+  42608: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => uF,
+      e: () => pF
     });
-    const Qk = {
+    const EF = {
         files: {
           "debugLog.ts": "export function debugLog(message: string): void {\n\tconsole.log(`[debug] ${message}`)\n}\n",
           "index.ts": 'import type { PlayerId } from "@bloxd"\nimport { debugLog } from "./debugLog"\n\nonPlayerJoin = (player: PlayerId) => {\n\tapi.log(`Player ${player} joined - Love from Debug Plugin!`)\n}\n\nexport { debugLog }\n'
@@ -7574,7 +7574,7 @@ export const modules = {
         bundledSource: 'var __defProp = Object.defineProperty;\nvar __getOwnPropDesc = Object.getOwnPropertyDescriptor;\nvar __getOwnPropNames = Object.getOwnPropertyNames;\nvar __hasOwnProp = Object.prototype.hasOwnProperty;\nvar __export = (target, all) => {\n  for (var name in all)\n    __defProp(target, name, { get: all[name], enumerable: true });\n};\nvar __copyProps = (to, from, except, desc) => {\n  if (from && typeof from === "object" || typeof from === "function") {\n    for (let key of __getOwnPropNames(from))\n      if (!__hasOwnProp.call(to, key) && key !== except)\n        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });\n  }\n  return to;\n};\nvar __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);\n\n// world-code-plugin:index.ts\nvar index_exports = {};\n__export(index_exports, {\n  debugLog: () => debugLog\n});\nmodule.exports = __toCommonJS(index_exports);\n\n// world-code-plugin:debugLog.ts\nfunction debugLog(message) {\n  console.log(`[debug] ${message}`);\n}\n\n// world-code-plugin:index.ts\nonPlayerJoin = (player) => {\n  api.log(`Player ${player} joined - Love from Debug Plugin!`);\n};\n',
         types: "declare function debugLog(message: string): void;\n\nexport { debugLog };\n"
       },
-      hk = {
+      VF = {
         files: {
           "index.ts": 'import type { CustomTextStyling, DialogueText, PlayerId, SpeechVoice } from "@bloxd"\nimport { clearTimeout, setTimeout, TimeoutId } from "@plugins/helpers"\n\n/** Long enough to read most lines once they have appeared. */\nconst DEFAULT_DURATION_MS = 6000\n\nexport type DialogueOpts = {\n\t/** Shown above the line, such as a name. */\n\tspeakerName?: string | CustomTextStyling\n\t/** A preset such as "regular" or "gruff", or every synth parameter. Omit for a silent line. */\n\tvoice?: SpeechVoice\n\t/** How long the line stays up, counted from when it starts to appear. Defaults to 6 seconds. */\n\tdurationMs?: number\n}\n\nconst hideTimeouts: Record<PlayerId, TimeoutId> = {}\n\n/**\n * Shows a player a line of dialogue below the crosshair for a while. A new line replaces the one already up.\n * @param playerId - The player to show the line to\n * @param text - The line. `[[Item Name]]` shows the item\'s icon inline\n * @param opts - The speaker\'s name, the voice that reads it out, and how long it stays up\n */\nexport function sayDialogue(playerId: PlayerId, text: DialogueText, opts: DialogueOpts = {}) {\n\tif (hideTimeouts[playerId] !== undefined) {\n\t\tclearTimeout(hideTimeouts[playerId])\n\t\t// Cleared first, so a line said again replays rather than matching the value already set\n\t\tapi.setClientOption(playerId, "dialogue", null)\n\t}\n\tapi.setClientOption(playerId, "dialogue", { line: text, speakerName: opts.speakerName, voice: opts.voice })\n\thideTimeouts[playerId] = setTimeout(\n\t\t() => {\n\t\t\tclearDialogue(playerId)\n\t\t},\n\t\topts.durationMs ?? DEFAULT_DURATION_MS,\n\t\tplayerId,\n\t)\n}\n\n/**\n * Hides the line of dialogue a player is shown.\n * @param playerId - The player shown the line\n */\nexport function clearDialogue(playerId: PlayerId) {\n\tif (hideTimeouts[playerId] === undefined) {\n\t\treturn\n\t}\n\tclearTimeout(hideTimeouts[playerId])\n\tdelete hideTimeouts[playerId]\n\tapi.setClientOption(playerId, "dialogue", null)\n}\n\nonPlayerLeave = (playerId: PlayerId) => {\n\tdelete hideTimeouts[playerId]\n}\n'
         },
@@ -7582,7 +7582,7 @@ export const modules = {
         bundledSource: 'var __defProp = Object.defineProperty;\nvar __getOwnPropDesc = Object.getOwnPropertyDescriptor;\nvar __getOwnPropNames = Object.getOwnPropertyNames;\nvar __hasOwnProp = Object.prototype.hasOwnProperty;\nvar __export = (target, all) => {\n  for (var name in all)\n    __defProp(target, name, { get: all[name], enumerable: true });\n};\nvar __copyProps = (to, from, except, desc) => {\n  if (from && typeof from === "object" || typeof from === "function") {\n    for (let key of __getOwnPropNames(from))\n      if (!__hasOwnProp.call(to, key) && key !== except)\n        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });\n  }\n  return to;\n};\nvar __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);\n\n// world-code-plugin:index.ts\nvar index_exports = {};\n__export(index_exports, {\n  clearDialogue: () => clearDialogue,\n  sayDialogue: () => sayDialogue\n});\nmodule.exports = __toCommonJS(index_exports);\nvar import_helpers = require("@plugins/helpers");\nvar DEFAULT_DURATION_MS = 6e3;\nvar hideTimeouts = {};\nfunction sayDialogue(playerId, text, opts = {}) {\n  if (hideTimeouts[playerId] !== void 0) {\n    (0, import_helpers.clearTimeout)(hideTimeouts[playerId]);\n    api.setClientOption(playerId, "dialogue", null);\n  }\n  api.setClientOption(playerId, "dialogue", { line: text, speakerName: opts.speakerName, voice: opts.voice });\n  hideTimeouts[playerId] = (0, import_helpers.setTimeout)(\n    () => {\n      clearDialogue(playerId);\n    },\n    opts.durationMs ?? DEFAULT_DURATION_MS,\n    playerId\n  );\n}\nfunction clearDialogue(playerId) {\n  if (hideTimeouts[playerId] === void 0) {\n    return;\n  }\n  (0, import_helpers.clearTimeout)(hideTimeouts[playerId]);\n  delete hideTimeouts[playerId];\n  api.setClientOption(playerId, "dialogue", null);\n}\nonPlayerLeave = (playerId) => {\n  delete hideTimeouts[playerId];\n};\n',
         types: "import { CustomTextStyling, SpeechVoice, PlayerId, DialogueText } from '@bloxd';\n\ntype DialogueOpts = {\n    /** Shown above the line, such as a name. */\n    speakerName?: string | CustomTextStyling;\n    /** A preset such as \"regular\" or \"gruff\", or every synth parameter. Omit for a silent line. */\n    voice?: SpeechVoice;\n    /** How long the line stays up, counted from when it starts to appear. Defaults to 6 seconds. */\n    durationMs?: number;\n};\n/**\n * Shows a player a line of dialogue below the crosshair for a while. A new line replaces the one already up.\n * @param playerId - The player to show the line to\n * @param text - The line. `[[Item Name]]` shows the item's icon inline\n * @param opts - The speaker's name, the voice that reads it out, and how long it stays up\n */\ndeclare function sayDialogue(playerId: PlayerId, text: DialogueText, opts?: DialogueOpts): void;\n/**\n * Hides the line of dialogue a player is shown.\n * @param playerId - The player shown the line\n */\ndeclare function clearDialogue(playerId: PlayerId): void;\n\nexport { clearDialogue, sayDialogue };\nexport type { DialogueOpts };\n"
       },
-      ck = {
+      UF = {
         files: {
           "chunk.ts": 'import { setTimeout } from "./timers"\n\n/**\n * Forces a chunk to be loaded.\n * @param x - The x coordinate of the chunk\n * @param y - The y coordinate of the chunk\n * @param z - The z coordinate of the chunk\n * @param onLoaded - The function to call when the chunk is loaded\n */\nexport function forceLoadChunk(x: number, y: number, z: number, onLoaded: () => void) {\n\tconst block = api.getBlock(x, y, z)\n\tif (block !== "Unloaded") {\n\t\tonLoaded()\n\t\treturn\n\t}\n\n\tsetTimeout(() => {\n\t\tforceLoadChunk(x, y, z, onLoaded)\n\t}, 100)\n}\n',
           "index.ts": 'import { handleTimers } from "./timers"\n\ntick = () => {\n\thandleTimers()\n}\n\nexport { setTimeout, setInterval, clearTimeout, clearInterval } from "./timers"\nexport type { TimeoutId, IntervalId } from "./timers"\nexport { forceLoadChunk } from "./chunk"\nexport { randomInt, shuffleArray, getRandomItem } from "./random"\n',
@@ -7593,7 +7593,7 @@ export const modules = {
         bundledSource: 'var __defProp = Object.defineProperty;\nvar __getOwnPropDesc = Object.getOwnPropertyDescriptor;\nvar __getOwnPropNames = Object.getOwnPropertyNames;\nvar __hasOwnProp = Object.prototype.hasOwnProperty;\nvar __export = (target, all) => {\n  for (var name in all)\n    __defProp(target, name, { get: all[name], enumerable: true });\n};\nvar __copyProps = (to, from, except, desc) => {\n  if (from && typeof from === "object" || typeof from === "function") {\n    for (let key of __getOwnPropNames(from))\n      if (!__hasOwnProp.call(to, key) && key !== except)\n        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });\n  }\n  return to;\n};\nvar __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);\n\n// world-code-plugin:index.ts\nvar index_exports = {};\n__export(index_exports, {\n  clearInterval: () => clearInterval,\n  clearTimeout: () => clearTimeout,\n  forceLoadChunk: () => forceLoadChunk,\n  getRandomItem: () => getRandomItem,\n  randomInt: () => randomInt,\n  setInterval: () => setInterval,\n  setTimeout: () => setTimeout,\n  shuffleArray: () => shuffleArray\n});\nmodule.exports = __toCommonJS(index_exports);\n\n// world-code-plugin:timers.ts\nvar nextTimeoutId = 1;\nvar nextIntervalId = 1;\nvar timeouts = {};\nvar intervals = {};\nfunction setTimeout(callback, delay, playerId) {\n  const id = nextTimeoutId++;\n  timeouts[id] = { callback, callAt: api.now() + delay, playerId };\n  return id;\n}\nfunction setInterval(callback, interval, playerId) {\n  const id = nextIntervalId++;\n  intervals[id] = { callback, callAt: api.now() + interval, interval, playerId };\n  return id;\n}\nfunction clearTimeout(id) {\n  delete timeouts[id];\n}\nfunction clearInterval(id) {\n  delete intervals[id];\n}\nfunction handleTimers() {\n  const now = api.now();\n  for (const timeoutId in timeouts) {\n    const callback = timeouts[timeoutId];\n    if (callback.callAt <= now) {\n      if (!callback.playerId || api.checkValid(callback.playerId)) {\n        try {\n          callback.callback();\n        } catch (e) {\n          api.log(`Error in timeout callback ${timeoutId}: ${e}`);\n        }\n      }\n      delete timeouts[timeoutId];\n    }\n  }\n  for (const intervalId in intervals) {\n    const callback = intervals[intervalId];\n    if (callback.callAt <= now) {\n      if (callback.playerId && !api.checkValid(callback.playerId)) {\n        delete intervals[intervalId];\n        continue;\n      }\n      try {\n        callback.callback();\n      } catch (e) {\n        api.log(`Error in interval callback ${intervalId}: ${e}`);\n      }\n      callback.callAt += callback.interval;\n    }\n  }\n}\n\n// world-code-plugin:chunk.ts\nfunction forceLoadChunk(x, y, z, onLoaded) {\n  const block = api.getBlock(x, y, z);\n  if (block !== "Unloaded") {\n    onLoaded();\n    return;\n  }\n  setTimeout(() => {\n    forceLoadChunk(x, y, z, onLoaded);\n  }, 100);\n}\n\n// world-code-plugin:random.ts\nfunction randomInt(min, max, includeMax = false) {\n  return Math.floor(Math.random() * (max - min + (includeMax ? 1 : 0))) + min;\n}\nfunction shuffleArray(array) {\n  for (let i = 0; i < array.length; i++) {\n    const j = randomInt(i, array.length);\n    [array[i], array[j]] = [array[j], array[i]];\n  }\n  return array;\n}\nfunction getRandomItem(array) {\n  return array[randomInt(0, array.length)];\n}\n\n// world-code-plugin:index.ts\ntick = () => {\n  handleTimers();\n};\n',
         types: 'import { PlayerId } from \'@bloxd\';\n\ndeclare const __brand: unique symbol;\ntype Branded<T, B> = T & {\n    [__brand]: B;\n};\ntype TimeoutId = Branded<number, "TimeoutId">;\ntype IntervalId = Branded<number, "IntervalId">;\n/**\n * Registers a function to be called after a delay.\n * @param callback - The callback to call when the timeout expires\n * @param delay - The delay in milliseconds before the callback is called\n * @param playerId - Optional playerId to tie the timeout to. If the player leaves, this timeout will be cleared\n * @returns The timeout id\n */\ndeclare function setTimeout(callback: () => void, delay: number, playerId?: PlayerId): TimeoutId;\n/**\n * Registers a function to be called repeatedly every interval.\n * @param callback - The callback to call when the interval expires\n * @param interval - The interval in milliseconds before the callback is called\n * @param playerId - Optional playerId to tie the interval to. If the player leaves, this interval will be stopped\n * @returns The interval id\n */\ndeclare function setInterval(callback: () => void, interval: number, playerId?: PlayerId): IntervalId;\n/**\n * Clears a timeout.\n * @param id - The id of the timeout to clear\n */\ndeclare function clearTimeout(id: TimeoutId): void;\n/**\n * Clears an interval.\n * @param id - The id of the interval to clear\n */\ndeclare function clearInterval(id: IntervalId): void;\n\n/**\n * Forces a chunk to be loaded.\n * @param x - The x coordinate of the chunk\n * @param y - The y coordinate of the chunk\n * @param z - The z coordinate of the chunk\n * @param onLoaded - The function to call when the chunk is loaded\n */\ndeclare function forceLoadChunk(x: number, y: number, z: number, onLoaded: () => void): void;\n\n/**\n * Generates a random integer between min and max, inclusive.\n * @param min - The minimum value.\n * @param max - The maximum value.\n * @param includeMax - Whether to include the max value in the range. Defaults to false.\n * @returns A random integer between min and max, inclusive.\n */\ndeclare function randomInt(min: number, max: number, includeMax?: boolean): number;\n/**\n * Shuffles an array in place.\n * @param array - The array to shuffle.\n * @returns The shuffled array.\n */\ndeclare function shuffleArray<T>(array: T[]): T[];\n/**\n * Gets a random item from an array.\n * @param array - The array to get a random item from.\n * @returns A random item from the array.\n */\ndeclare function getRandomItem<T extends readonly any[]>(array: T): T[number];\n\nexport { clearInterval, clearTimeout, forceLoadChunk, getRandomItem, randomInt, setInterval, setTimeout, shuffleArray };\nexport type { IntervalId, TimeoutId };\n'
       },
-      xk = {
+      ZF = {
         files: {
           "MapVoter.ts": 'import { PlayerId } from "@bloxd"\nimport { BaseMapInfo, BaseTeamInfo } from "./types"\nimport { SessionBasedPlayer } from "./SessionBasedPlayer"\nimport { shuffleArray, getRandomItem, setTimeout } from "@plugins/helpers"\n\nconst MAP_VOTING_CATEGORY = "__SBG_MAP_VOTING__"\nconst MAP_VOTING_ITEM_PREFIX = "__SBG_MAP_"\n\nconst MAP_OPTION_COUNT = 4\n\nexport class MapVoter<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>> {\n\tprivate possibleMapOptions: MapInfo[] = []\n\tprivate mapVotes: Record<PlayerId, MapInfo["name"]> = {}\n\tprivate mapVotingActive: boolean = false\n\n\tconstructor(\n\t\treadonly maps: readonly MapInfo[],\n\t\treadonly players: Record<PlayerId, SessionBasedPlayer<TeamInfo, MapInfo>>,\n\t) {}\n\n\tcreateMapVoting(): void {\n\t\tif (this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tthis.mapVotingActive = true\n\t\tapi.configureShopCategory(MAP_VOTING_CATEGORY, {\n\t\t\tcustomTitle: "Map Voting",\n\t\t\tsortPriority: 0.5,\n\t\t})\n\n\t\t// Delete previous map options\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tapi.deleteShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`)\n\t\t}\n\n\t\tconst possibleOptions = this.maps.slice()\n\t\tshuffleArray(possibleOptions)\n\t\tthis.possibleMapOptions = possibleOptions.slice(0, MAP_OPTION_COUNT)\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tapi.createShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n\t\t\t\timage: map.icon,\n\t\t\t\tcustomTitle: map.name,\n\t\t\t\tcanBuy: true,\n\t\t\t\tbuyButtonText: "Votes: 0",\n\t\t\t})\n\t\t}\n\n\t\tsetTimeout(() => {\n\t\t\tfor (const playerId in this.players) {\n\t\t\t\tapi.openShop(playerId, false, MAP_VOTING_CATEGORY)\n\t\t\t}\n\t\t}, 100)\n\t}\n\n\tonMapVote(playerId: PlayerId, categoryKey: string, shopItemKey: string) {\n\t\tif (categoryKey !== MAP_VOTING_CATEGORY) {\n\t\t\treturn\n\t\t}\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tif (!shopItemKey.startsWith(MAP_VOTING_ITEM_PREFIX)) {\n\t\t\treturn\n\t\t}\n\t\tconst mapName = shopItemKey.replace(MAP_VOTING_ITEM_PREFIX, "")\n\t\tif (\n\t\t\t!this.possibleMapOptions.some((map) => {\n\t\t\t\treturn map.name === mapName\n\t\t\t})\n\t\t) {\n\t\t\treturn\n\t\t}\n\t\tconst hadVotedBefore = !!this.mapVotes[playerId]\n\t\tthis.mapVotes[playerId] = mapName\n\t\tthis.updateMapVotingForPlayer(playerId)\n\t\tthis.updateMapCountsForEveryone()\n\t\tif (!hadVotedBefore) {\n\t\t\tapi.openShop(playerId, true)\n\t\t}\n\t}\n\n\tonPlayerJoin(playerId: PlayerId) {\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tthis.updateMapVotingForPlayer(playerId)\n\t\tsetTimeout(\n\t\t\t() => {\n\t\t\t\tapi.openShop(playerId, false, MAP_VOTING_CATEGORY)\n\t\t\t},\n\t\t\t100,\n\t\t\tplayerId,\n\t\t)\n\t}\n\n\tonPlayerLeave(playerId: PlayerId) {\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tdelete this.mapVotes[playerId]\n\t\tthis.updateMapCountsForEveryone()\n\t}\n\n\tprivate updateMapCountsForEveryone() {\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tconst votes = Object.values(this.mapVotes).filter((v) => {\n\t\t\t\treturn v === map.name\n\t\t\t}).length\n\t\t\tapi.updateShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n\t\t\t\tbuyButtonText: `Votes: ${votes}`,\n\t\t\t})\n\t\t}\n\t}\n\tprivate updateMapVotingForPlayer(playerId: PlayerId) {\n\t\tapi.configureShopCategoryForPlayer(playerId, MAP_VOTING_CATEGORY, {\n\t\t\tredDot: !this.mapVotes[playerId],\n\t\t})\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tapi.updateShopItemForPlayer(playerId, MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n\t\t\t\tcanBuy: this.mapVotes[playerId] !== map.name,\n\t\t\t\tisSelected: this.mapVotes[playerId] === map.name,\n\t\t\t})\n\t\t}\n\t}\n\n\tendMapVoting() {\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tthis.mapVotingActive = false\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tapi.deleteShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`)\n\t\t}\n\t\tthis.possibleMapOptions = []\n\t\tthis.mapVotes = {}\n\t}\n\n\tchooseMap(): MapInfo {\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn null\n\t\t}\n\t\tconst votedPlayers = Object.keys(this.mapVotes)\n\t\tif (votedPlayers.length === 0) {\n\t\t\treturn getRandomItem(this.possibleMapOptions)\n\t\t}\n\n\t\tconst randomPlayer = getRandomItem(votedPlayers)\n\t\tconst choice = this.mapVotes[randomPlayer]\n\t\treturn this.maps.find((map) => {\n\t\t\treturn map.name === choice\n\t\t})\n\t}\n}\n',
           "SessionBasedGame.ts": 'import { BaseTeamInfo, BaseMapInfo, SessionBasedGameSetupOptions, MapSource } from "./types"\nimport { SessionBasedPlayer } from "./SessionBasedPlayer"\nimport { BlockName, CustomTextStyling, PlayerId, Pos } from "@bloxd"\nimport { style, getDimensions, getLowHigh, displayMs, getSourceRect } from "./helpers"\nimport { forceLoadChunk, setInterval, setTimeout, shuffleArray, getRandomItem } from "@plugins/helpers"\nimport { MapVoter } from "./MapVoter"\n\nexport class SessionBasedGame<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>, Player extends SessionBasedPlayer<TeamInfo, MapInfo>> {\n\tgamePhase: "beforeGame" | "inGame" | "gameFinished" = "beforeGame"\n\tprivate startingRound = false\n\tprivate players: Record<PlayerId, Player> = {}\n\tmap: MapInfo | null = null\n\tprivate gameStartTime: number = 0\n\tprivate startGameAt: number = Infinity\n\tprivate endGameAt: number = Infinity\n\tprivate mapVoter: MapVoter<TeamInfo, MapInfo>\n\t/** Bumped by each loadMap, so a paste or clear still waiting on a chunk to load can\'t overwrite the next map */\n\tprivate mapLoadGeneration = 0\n\n\tmessageColours = {\n\t\terror: "#ff0000",\n\t\tsuccess: "#00ff00",\n\t\tinfo: "#ffffff",\n\t}\n\n\tprivate get playersForFullLobby() {\n\t\treturn this.gameOptions.teams.reduce((a, b) => {\n\t\t\treturn a + b.maxPlayers\n\t\t}, 0)\n\t}\n\n\tprivate get playerCount() {\n\t\treturn Object.keys(this.players).length\n\t}\n\n\tconstructor(readonly gameOptions: Required<SessionBasedGameSetupOptions<TeamInfo, MapInfo, Player>>) {\n\t\tthis.mapVoter = new MapVoter(this.gameOptions.maps, this.players)\n\t\tthis.resetGame(false)\n\t\tsetInterval(() => {\n\t\t\tthis.sendRightInfoText()\n\t\t}, 1000)\n\t}\n\n\t/**\n\t * Gets the player object for a given player ID.\n\t * @param playerId The player ID to get the player for\n\t */\n\tgetPlayer(playerId: PlayerId) {\n\t\treturn this.players[playerId]\n\t}\n\n\t/**\n\t * Gets all the players in the game, including spectators.\n\t * @returns An iterator of all the players in the game.\n\t */\n\t*getPlayers(): Generator<Player> {\n\t\tfor (const playerId in this.players) {\n\t\t\tyield this.players[playerId]\n\t\t}\n\t}\n\n\tgetStartingInText(): string | CustomTextStyling {\n\t\tif (this.gamePhase !== "beforeGame") {\n\t\t\treturn []\n\t\t}\n\t\tconst timeLeft = this.startGameAt - api.now()\n\t\tif (timeLeft < 0) {\n\t\t\treturn []\n\t\t}\n\t\treturn [\n\t\t\t...style({ translationKey: "sessionBasedGame:startingIn" }, this.messageColours.info),\n\t\t\t" ",\n\t\t\t...style(`${displayMs(timeLeft)}`, timeLeft < 10_000 ? this.messageColours.success : this.messageColours.info),\n\t\t]\n\t}\n\t/**\n\t * Gives all players coloured armour based on their team name. Spectators will get black armour.\n\t * If their team name is not a valid colour, they will be skipped.\n\t */\n\tgiveColouredArmourToEveryone() {\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tconst prefix = player.team ? player.team.name : "Black"\n\t\t\ttry {\n\t\t\t\tapi.setItemSlot(playerId, 46, `${prefix} Wood Helmet`)\n\t\t\t\tapi.setItemSlot(playerId, 47, `${prefix} Wood Chestplate`)\n\t\t\t\tapi.setItemSlot(playerId, 48, `${prefix} Wood Gauntlets`)\n\t\t\t\tapi.setItemSlot(playerId, 49, `${prefix} Wood Leggings`)\n\t\t\t\tapi.setItemSlot(playerId, 50, `${prefix} Wood Boots`)\n\t\t\t} catch (e) {\n\t\t\t\tapi.log(`Error giving coloured armour to player ${playerId}: ${e}`)\n\t\t\t}\n\t\t}\n\t}\n\n\tonPlayerJoin(playerId: PlayerId) {\n\t\tthis.players[playerId] = new this.gameOptions.playerConstructor(playerId, this)\n\t\tthis.mapVoter.onPlayerJoin(playerId)\n\t\tthis.updateTimeTillStart()\n\t}\n\n\tonPlayerLeave(playerId: PlayerId) {\n\t\tif (!this.players[playerId]) {\n\t\t\treturn\n\t\t}\n\t\tif (this.gamePhase === "beforeGame") {\n\t\t\tconst requestedTeam = this.players[playerId].requestedTeam\n\t\t\tif (requestedTeam) {\n\t\t\t\tthis.placeTeamPad(requestedTeam.name, false)\n\t\t\t}\n\t\t}\n\t\tdelete this.players[playerId]\n\t\tthis.checkWin()\n\t\tthis.mapVoter.onPlayerLeave(playerId)\n\t}\n\n\tonPlayerDie(playerId: PlayerId) {\n\t\tthis.checkWin()\n\t}\n\n\tcheckWin() {\n\t\tif (this.gamePhase !== "inGame") {\n\t\t\treturn\n\t\t}\n\t\tconst teamsAlive = this.getTeamsAlive()\n\t\tif (teamsAlive.length === 1) {\n\t\t\tthis.makeTeamWin(teamsAlive[0])\n\t\t}\n\t}\n\n\tonPlayerChat(playerId: PlayerId, message: string) {\n\t\treturn this.players[playerId].onMessage()\n\t}\n\n\tonPlayerBoughtShopItem(playerId: PlayerId, categoryKey: string, itemKey: string) {\n\t\tthis.mapVoter.onMapVote(playerId, categoryKey, itemKey)\n\t}\n\n\t/**\n\t * A match\'s spectators may not hit mobs: each new mob turns every player\'s canAttack on for it, so the spectator\'s own\n\t * canAttack settings can\'t stop them. Lobby players, who also carry isSpectating, still may.\n\t */\n\tonPlayerDamagingMob(playerId: PlayerId): "preventDamage" | undefined {\n\t\tif (this.gamePhase !== "beforeGame" && this.players[playerId]?.isSpectating) {\n\t\t\treturn "preventDamage"\n\t\t}\n\t\treturn undefined\n\t}\n\n\ttick() {\n\t\tthis.checkGameTransition()\n\t}\n\n\tprivate getTeamsAlive() {\n\t\tconst teamsAlive: TeamInfo[] = []\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tif (player.team && !teamsAlive.includes(player.team)) {\n\t\t\t\tteamsAlive.push(player.team)\n\t\t\t}\n\t\t}\n\t\treturn teamsAlive\n\t}\n\n\tprivate updateTimeTillStart() {\n\t\tif (this.gamePhase === "beforeGame" && this.playerCount >= this.playersForFullLobby) {\n\t\t\tthis.setStartGame(this.gameOptions.fullLobbyStartInSecs)\n\t\t}\n\t}\n\n\tprivate setStartGame(startInSecs: number) {\n\t\tconst newStartAt = api.now() + startInSecs * 1000\n\t\tthis.startGameAt = Math.min(this.startGameAt, newStartAt)\n\t\tapi.broadcastMessage(style(`Starting in ${startInSecs}s...`, this.messageColours.info))\n\t}\n\n\tprivate checkGameTransition() {\n\t\tif (this.gamePhase === "beforeGame") {\n\t\t\tconst timeLeft = this.startGameAt - api.now()\n\t\t\tif (timeLeft < 0) {\n\t\t\t\tif (this.playerCount < 2) {\n\t\t\t\t\tapi.broadcastMessage(style("Not enough players to start game", this.messageColours.error))\n\t\t\t\t\tthis.startGameAt = Infinity\n\t\t\t\t\tthis.setStartGame(this.gameOptions.emptyLobbyStartInSecs)\n\t\t\t\t} else {\n\t\t\t\t\tthis.startGame()\n\t\t\t\t}\n\t\t\t\treturn\n\t\t\t} else if (timeLeft < 5_000) {\n\t\t\t\tconst secsLeft = Math.ceil(timeLeft / 1000)\n\t\t\t\tfor (const playerId in this.players) {\n\t\t\t\t\tapi.setClientOption(playerId, "middleTextUpper", style(`Game starts in ${secsLeft} seconds`, this.messageColours.info))\n\t\t\t\t}\n\t\t\t} else {\n\t\t\t\tfor (const playerId in this.players) {\n\t\t\t\t\tapi.setClientOption(playerId, "middleTextUpper", [])\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\tif (this.gamePhase === "gameFinished") {\n\t\t\tconst timeLeft = this.endGameAt - api.now()\n\t\t\tif (timeLeft < 0) {\n\t\t\t\tthis.resetGame(true)\n\t\t\t} else if (timeLeft < 5_000) {\n\t\t\t\tconst secsLeft = Math.ceil(timeLeft / 1000)\n\t\t\t\tfor (const playerId in this.players) {\n\t\t\t\t\tapi.setClientOption(playerId, "middleTextUpper", style(`Game ends in ${secsLeft} seconds`, this.messageColours.info))\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n\n\tprivate sendRightInfoText() {\n\t\tfor (const playerId in this.players) {\n\t\t\tconst rightInfoText = this.gameOptions.getRightInfoText(this.players[playerId])\n\t\t\tif (rightInfoText) {\n\t\t\t\tapi.setClientOption(playerId, "RightInfoText", rightInfoText)\n\t\t\t}\n\t\t}\n\t}\n\n\tprivate loadMap(source: MapSource) {\n\t\tconst rect = getSourceRect(source)\n\t\tconst mapDimensions = getDimensions(rect)\n\t\tconst { low: mapLow } = getLowHigh(rect)\n\n\t\tconst { low: playAreaLow, high: playAreaHigh } = getLowHigh(this.gameOptions.playAreaRect)\n\t\tconst generation = ++this.mapLoadGeneration\n\t\tconst isCurrent = () => {\n\t\t\treturn generation === this.mapLoadGeneration\n\t\t}\n\n\t\tfor (let x = 0; x < mapDimensions.l; x += 32) {\n\t\t\tfor (let y = 0; y < mapDimensions.w; y += 32) {\n\t\t\t\tfor (let z = 0; z < mapDimensions.h; z += 32) {\n\t\t\t\t\tconst mapChunkPos: Pos = [mapLow[0] + x, mapLow[1] + y, mapLow[2] + z]\n\t\t\t\t\tconst playAreaChunkPos: Pos = [playAreaLow[0] + x, playAreaLow[1] + y, playAreaLow[2] + z]\n\n\t\t\t\t\tif (source.schematic !== undefined) {\n\t\t\t\t\t\tapi.setChunkAsSchematic(source.schematic, mapChunkPos, playAreaChunkPos)\n\t\t\t\t\t} else {\n\t\t\t\t\t\tforceLoadChunk(mapChunkPos[0], mapChunkPos[1], mapChunkPos[2], () => {\n\t\t\t\t\t\t\tif (isCurrent()) {\n\t\t\t\t\t\t\t\tapi.copyChunk(mapChunkPos, playAreaChunkPos)\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t})\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\n\t\t// Replace the rest of the play area with air\n\t\tconst mapEnd: Pos = [playAreaLow[0] + mapDimensions.l, playAreaLow[1] + mapDimensions.w, playAreaLow[2] + mapDimensions.h]\n\t\tclearPlayAreaOutsideSource(playAreaLow, playAreaHigh, mapEnd, isCurrent)\n\t}\n\n\tprivate startGame() {\n\t\tapi.setMaxPlayers(1, this.playersForFullLobby + this.gameOptions.maxSpectators)\n\n\t\tthis.assignTeams()\n\n\t\tthis.map = null\n\t\tif (this.gameOptions.mapVotingEnabled) {\n\t\t\tthis.map = this.mapVoter.chooseMap()\n\t\t\tthis.mapVoter.endMapVoting()\n\t\t}\n\n\t\tif (!this.map) {\n\t\t\tthis.map = getRandomItem(this.gameOptions.maps)\n\t\t}\n\n\t\t// finally: a throw here leaves the game in beforeGame, and a startingRound stuck true\n\t\t// would fade every player in the lobby it resets to\n\t\tthis.startingRound = true\n\t\ttry {\n\t\t\tfor (const playerId in this.players) {\n\t\t\t\tapi.setClientOption(playerId, "middleTextUpper", [])\n\t\t\t\tif (this.players[playerId].team) {\n\t\t\t\t\tthis.players[playerId].startPlaying()\n\t\t\t\t} else {\n\t\t\t\t\tthis.players[playerId].startSpectating()\n\t\t\t\t}\n\t\t\t}\n\n\t\t\tthis.loadMap(this.map.source)\n\n\t\t\tthis.gameStartTime = api.now()\n\t\t\tthis.gamePhase = "inGame"\n\t\t} finally {\n\t\t\tthis.startingRound = false\n\t\t}\n\t\tthis.gameOptions.onStart()\n\t}\n\n\t/**\n\t * Whether spectators should render faded. gamePhase can\'t be read directly: it only flips to\n\t * "inGame" once startGame() has started every player, and the sit-out spectators it makes\n\t * along the way need fading too.\n\t */\n\tspectatorsAreFaded(): boolean {\n\t\treturn this.startingRound || this.gamePhase === "inGame"\n\t}\n\n\tprivate assignTeams() {\n\t\tconst teamCounts = Object.fromEntries(\n\t\t\tthis.gameOptions.teams.map((team) => {\n\t\t\t\treturn [team.name, 0]\n\t\t\t}),\n\t\t) as Record<string, number>\n\t\tconst requestedPlayers: PlayerId[] = []\n\t\tconst unrequestedPlayers: PlayerId[] = []\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tif (player.requestedTeam) {\n\t\t\t\trequestedPlayers.push(playerId)\n\t\t\t} else {\n\t\t\t\tunrequestedPlayers.push(playerId)\n\t\t\t}\n\t\t}\n\t\tshuffleArray(unrequestedPlayers)\n\t\tconst playerIds = [...requestedPlayers, ...unrequestedPlayers]\n\t\tfor (const playerId of playerIds) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tif (player.requestedTeam) {\n\t\t\t\tplayer.team = player.requestedTeam\n\t\t\t\tteamCounts[player.requestedTeam.name]++\n\t\t\t\tcontinue\n\t\t\t}\n\t\t\tlet smallestTeamPlayers = Infinity\n\t\t\tlet smallestTeam: TeamInfo | null = null\n\t\t\tfor (const team of this.gameOptions.teams) {\n\t\t\t\tconst numOnTeam = teamCounts[team.name]\n\t\t\t\tif (numOnTeam < smallestTeamPlayers && numOnTeam < team.maxPlayers) {\n\t\t\t\t\tsmallestTeamPlayers = numOnTeam\n\t\t\t\t\tsmallestTeam = team\n\t\t\t\t}\n\t\t\t}\n\t\t\tif (smallestTeam === null) {\n\t\t\t\tcontinue\n\t\t\t}\n\t\t\tthis.players[playerId].team = smallestTeam\n\t\t\tteamCounts[smallestTeam.name]++\n\t\t}\n\t}\n\n\t/**\n\t * Manually sets a team to win the game. Will begin the game reset timer to restart the game.#\n\t * Automatically called when there is only one team left.\n\t * @param winningTeam - The team object that won the game.\n\t */\n\tmakeTeamWin(winningTeam: TeamInfo | null) {\n\t\tif (this.gamePhase !== "inGame") {\n\t\t\treturn\n\t\t}\n\t\tthis.gamePhase = "gameFinished"\n\t\tthis.gameOptions.onFinish(winningTeam)\n\t\tthis.endGameAt = api.now() + this.gameOptions.gameResetInSecs * 1000\n\t}\n\n\tprivate resetGame(restart: boolean) {\n\t\tthis.gamePhase = "beforeGame"\n\t\tthis.startGameAt = Infinity\n\t\tthis.endGameAt = Infinity\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tplayer.startSpectating()\n\t\t\tplayer.requestedTeam = null\n\t\t\tif (restart) {\n\t\t\t\tapi.killLifeform(playerId)\n\t\t\t}\n\t\t}\n\t\tapi.setMaxPlayers(this.playersForFullLobby, this.playersForFullLobby + this.gameOptions.maxSpectators)\n\t\tthis.loadMap(this.gameOptions.lobby.source)\n\t\tif (this.gameOptions.lobby.teamPads) {\n\t\t\tthis.placeTeamPads()\n\t\t}\n\t\tthis.setStartGame(this.gameOptions.emptyLobbyStartInSecs)\n\t\tif (this.gameOptions.mapVotingEnabled) {\n\t\t\tthis.mapVoter.createMapVoting()\n\t\t}\n\t}\n\n\tonBlockStandStart(playerId: PlayerId, x: number, y: number, z: number, blockName: BlockName) {\n\t\tif (!this.gameOptions.lobby.teamPads) {\n\t\t\treturn\n\t\t}\n\t\tif (this.gamePhase !== "beforeGame") {\n\t\t\treturn\n\t\t}\n\t\tconst player = this.players[playerId]\n\t\tlet team: TeamInfo | null = null\n\t\tconst { low: playAreaLow, high: playAreaHigh } = getLowHigh(this.gameOptions.playAreaRect)\n\t\tfor (const teamPadName in this.gameOptions.lobby.teamPads) {\n\t\t\tconst teamPadInfo = this.gameOptions.lobby.teamPads[teamPadName]\n\t\t\tconst { low: rectLow, high: rectHigh } = getLowHigh(teamPadInfo.rect)\n\t\t\trectLow[0] += playAreaLow[0]\n\t\t\trectLow[1] += playAreaLow[1]\n\t\t\trectLow[2] += playAreaLow[2]\n\t\t\trectHigh[0] += playAreaLow[0]\n\t\t\trectHigh[1] += playAreaLow[1]\n\t\t\trectHigh[2] += playAreaLow[2]\n\t\t\tif (api.isInsideRect([x, y, z], rectLow, rectHigh)) {\n\t\t\t\tteam = this.gameOptions.teams.find((team) => {\n\t\t\t\t\treturn team.name === teamPadName\n\t\t\t\t})\n\t\t\t\tbreak\n\t\t\t}\n\t\t}\n\t\tif (!team) {\n\t\t\treturn\n\t\t}\n\n\t\tconst oldTeam = player.requestedTeam\n\t\tif (oldTeam === team) {\n\t\t\treturn\n\t\t}\n\n\t\tlet requestCount = 0\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tif (player.requestedTeam === team) {\n\t\t\t\trequestCount++\n\t\t\t}\n\t\t}\n\n\t\tif (player.qTextId) {\n\t\t\tapi.removeFromQueue(player.qTextId)\n\t\t}\n\t\tif (requestCount >= team.maxPlayers) {\n\t\t\tif (player.requestedTeam !== team) {\n\t\t\t\tplayer.qTextId = api.queueMiddleTextLower(playerId, style(`${team.name} team is full`, this.messageColours.error), 1000)\n\t\t\t}\n\t\t\t// Unneeded, but nice sanity check\n\t\t\tthis.placeTeamPad(team.name, true)\n\t\t\treturn\n\t\t}\n\n\t\tplayer.requestedTeam = team\n\n\t\tplayer.qTextId = api.queueMiddleTextLower(playerId, style(`${team.name} team selected`, this.messageColours.success), 1000)\n\t\tif (oldTeam !== team) {\n\t\t\tif (oldTeam) {\n\t\t\t\tthis.placeTeamPad(oldTeam.name, false)\n\t\t\t}\n\t\t\tconst isFull = requestCount + 1 >= team.maxPlayers\n\t\t\tthis.placeTeamPad(team.name, isFull)\n\t\t}\n\t}\n\n\tprivate placeTeamPad(teamName: string, full: boolean) {\n\t\tconst { low: playAreaLow } = getLowHigh(this.gameOptions.playAreaRect)\n\t\tconst { rect, emptyBlock, fullBlock } = this.gameOptions.lobby.teamPads[teamName]\n\t\t// Only force load the first chunk - assumes the rest of the chunk is already loaded\n\t\tconst { low: rectLow, high: rectHigh } = getLowHigh(rect)\n\t\tfor (let x = rectLow[0] + playAreaLow[0]; x <= rectHigh[0] + playAreaLow[0]; x += 32) {\n\t\t\tfor (let y = rectLow[1] + playAreaLow[1]; y <= rectHigh[1] + playAreaLow[1]; y += 32) {\n\t\t\t\tfor (let z = rectLow[2] + playAreaLow[2]; z <= rectHigh[2] + playAreaLow[2]; z += 32) {\n\t\t\t\t\tforceLoadChunk(x, y, z, () => {\n\t\t\t\t\t\tconst endX = Math.min(x + 31, rectHigh[0] + playAreaLow[0])\n\t\t\t\t\t\tconst endY = Math.min(y + 31, rectHigh[1] + playAreaLow[1])\n\t\t\t\t\t\tconst endZ = Math.min(z + 31, rectHigh[2] + playAreaLow[2])\n\t\t\t\t\t\tfillBox([x, y, z], [endX, endY, endZ], full ? fullBlock : emptyBlock)\n\t\t\t\t\t})\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n\n\tprivate placeTeamPads() {\n\t\tfor (const teamName in this.gameOptions.lobby.teamPads) {\n\t\t\tthis.placeTeamPad(teamName, false)\n\t\t}\n\t}\n}\n\n/**\n * Empties the play area outside the pasted source\'s [low, sourceHigh): every chunk of the chunk-aligned [low, high), and the\n * far faces at high, which players may build on too (setCanChangeBlockRect is inclusive). Clears one such chunk block by\n * block and copies it over the rest, as filling every leftover chunk that way could pass World Code\'s init time limit.\n */\nfunction clearPlayAreaOutsideSource(low: Pos, high: Pos, sourceHigh: Pos, isCurrent: () => boolean) {\n\tif (!(low[0] < high[0] && low[1] < high[1] && low[2] < high[2])) {\n\t\treturn\n\t}\n\tfillBox([high[0], low[1], low[2]], [high[0], high[1], high[2]], "Air")\n\tfillBox([low[0], high[1], low[2]], [high[0] - 1, high[1], high[2]], "Air")\n\tfillBox([low[0], low[1], high[2]], [high[0] - 1, high[1] - 1, high[2]], "Air")\n\n\tconst chunks: Pos[] = []\n\tfor (let x = low[0]; x < high[0]; x += 32) {\n\t\tfor (let y = low[1]; y < high[1]; y += 32) {\n\t\t\tfor (let z = low[2]; z < high[2]; z += 32) {\n\t\t\t\tif (x < sourceHigh[0] && y < sourceHigh[1] && z < sourceHigh[2]) {\n\t\t\t\t\tcontinue\n\t\t\t\t}\n\t\t\t\tchunks.push([x, y, z])\n\t\t\t}\n\t\t}\n\t}\n\tif (chunks.length === 0) {\n\t\treturn\n\t}\n\tconst clear = () => {\n\t\tif (!isCurrent()) {\n\t\t\treturn\n\t\t}\n\t\t// copyChunk skips an unloaded source: clear a loaded chunk, or wait for one (copying into an unloaded chunk works)\n\t\tconst emptyChunk = chunks.find((chunk) => {\n\t\t\treturn api.getBlock(chunk[0], chunk[1], chunk[2]) !== "Unloaded"\n\t\t})\n\t\tif (!emptyChunk) {\n\t\t\tsetTimeout(clear, 100)\n\t\t\treturn\n\t\t}\n\t\tfillBox(emptyChunk, [emptyChunk[0] + 31, emptyChunk[1] + 31, emptyChunk[2] + 31], "Air")\n\t\tfor (const chunk of chunks) {\n\t\t\tif (chunk !== emptyChunk) {\n\t\t\t\tapi.copyChunk(emptyChunk, chunk)\n\t\t\t}\n\t\t}\n\t}\n\tclear()\n}\n\nfunction fillBox(pos1: Pos, pos2: Pos, block: BlockName) {\n\t// api.setBlockRect caps at 360 blocks; slice along Z, then Y, then X so each call stays under the cap.\n\tconst maxRectVol = 360\n\tconst {\n\t\tlow: [x1, y1, z1],\n\t\thigh: [x2, y2, z2],\n\t} = getLowHigh([pos1, pos2])\n\tconst zSizeFull = z2 - z1 + 1\n\tconst zStep = Math.min(zSizeFull, maxRectVol)\n\tfor (let z = z1; z <= z2; z += zStep) {\n\t\tconst zEnd = Math.min(z2, z + zStep - 1)\n\t\tconst zSize = zEnd - z + 1\n\t\tconst yStep = Math.max(1, Math.floor(maxRectVol / zSize))\n\t\tfor (let y = y1; y <= y2; y += yStep) {\n\t\t\tconst yEnd = Math.min(y2, y + yStep - 1)\n\t\t\tconst yz = (yEnd - y + 1) * zSize\n\t\t\tconst xStep = Math.max(1, Math.floor(maxRectVol / yz))\n\t\t\tfor (let x = x1; x <= x2; x += xStep) {\n\t\t\t\tconst xEnd = Math.min(x2, x + xStep - 1)\n\t\t\t\tapi.setBlockRect([x, y, z], [xEnd, yEnd, zEnd], block)\n\t\t\t}\n\t\t}\n\t}\n}\n',
@@ -7606,148 +7606,148 @@ export const modules = {
         bundledSource: 'var __defProp = Object.defineProperty;\nvar __getOwnPropDesc = Object.getOwnPropertyDescriptor;\nvar __getOwnPropNames = Object.getOwnPropertyNames;\nvar __hasOwnProp = Object.prototype.hasOwnProperty;\nvar __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;\nvar __export = (target, all) => {\n  for (var name in all)\n    __defProp(target, name, { get: all[name], enumerable: true });\n};\nvar __copyProps = (to, from, except, desc) => {\n  if (from && typeof from === "object" || typeof from === "function") {\n    for (let key of __getOwnPropNames(from))\n      if (!__hasOwnProp.call(to, key) && key !== except)\n        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });\n  }\n  return to;\n};\nvar __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);\nvar __publicField = (obj, key, value) => __defNormalProp(obj, typeof key !== "symbol" ? key + "" : key, value);\n\n// world-code-plugin:index.ts\nvar index_exports = {};\n__export(index_exports, {\n  SessionBasedGame: () => SessionBasedGame2,\n  SessionBasedPlayer: () => SessionBasedPlayer,\n  createGame: () => createGame\n});\nmodule.exports = __toCommonJS(index_exports);\n\n// world-code-plugin:helpers.ts\nfunction style(msg, colour) {\n  return [{ str: msg, style: { colour } }];\n}\nfunction roundOutwardsToChunkBoundary(rect) {\n  const { low, high } = getLowHigh(rect);\n  return [\n    [Math.floor(low[0] / 32) * 32, Math.floor(low[1] / 32) * 32, Math.floor(low[2] / 32) * 32],\n    [Math.ceil(high[0] / 32) * 32, Math.ceil(high[1] / 32) * 32, Math.ceil(high[2] / 32) * 32]\n  ];\n}\nfunction getDimensions(rect) {\n  const [pos1, pos2] = rect;\n  return {\n    l: Math.abs(pos1[0] - pos2[0]),\n    w: Math.abs(pos1[1] - pos2[1]),\n    h: Math.abs(pos1[2] - pos2[2])\n  };\n}\nfunction getLowHigh(rect) {\n  const [pos1, pos2] = rect;\n  return {\n    low: [Math.min(pos1[0], pos2[0]), Math.min(pos1[1], pos2[1]), Math.min(pos1[2], pos2[2])],\n    high: [Math.max(pos1[0], pos2[0]), Math.max(pos1[1], pos2[1]), Math.max(pos1[2], pos2[2])]\n  };\n}\nfunction getSourceRect(source) {\n  if (source.schematic !== void 0) {\n    return roundOutwardsToChunkBoundary([[0, 0, 0], api.getSchematicDimensions(source.schematic)]);\n  }\n  return roundOutwardsToChunkBoundary(source.rect);\n}\nfunction preloadRect(rect) {\n  const { low: mapLow, high: mapHigh } = getLowHigh(rect);\n  for (let x = mapLow[0]; x < mapHigh[0]; x += 32) {\n    for (let y = mapLow[1]; y < mapHigh[1]; y += 32) {\n      for (let z = mapLow[2]; z < mapHigh[2]; z += 32) {\n        api.getBlock(x, y, z);\n      }\n    }\n  }\n}\nfunction numToTwoDigStr(n) {\n  return (n < 10 ? "0" : "") + n;\n}\nfunction displayMs(ms) {\n  const totalS = Math.ceil(ms / 1e3);\n  const hours = Math.floor(totalS / 3600);\n  const min = Math.floor(totalS % 3600 / 60);\n  const sec = Math.floor(totalS % 60);\n  if (hours > 0) {\n    return `${hours}:${numToTwoDigStr(min)}:${numToTwoDigStr(sec)}`;\n  }\n  return `${min}:${numToTwoDigStr(sec)}`;\n}\n\n// world-code-plugin:SessionBasedPlayer.ts\nvar SPECTATOR_OPACITY = 0.5;\nvar SessionBasedPlayer = class {\n  constructor(playerId, game2) {\n    __publicField(this, "playerId", playerId);\n    __publicField(this, "game", game2);\n    __publicField(this, "isSpectating", true);\n    __publicField(this, "team", null);\n    __publicField(this, "requestedTeam", null);\n    __publicField(this, "qTextId", null);\n    api.setPlayerGamemode(this.playerId, "survival");\n    this.startSpectating();\n    this.spawn();\n  }\n  spawn() {\n    const spawnPosition = this.onRespawnRequest();\n    if (spawnPosition) {\n      api.setPosition(this.playerId, spawnPosition);\n    }\n  }\n  /**\n   * Sets the player as playing the game, setting their health, shields, and other settings.\n   * Automatically called at the start of a game for players assigned to a team.\n   */\n  startPlaying() {\n    this.isSpectating = false;\n    const maxHealth = api.getClientOption(this.playerId, "maxHealth");\n    api.setHealth(this.playerId, maxHealth);\n    if (api.getHealth(this.playerId) !== null) {\n      api.setShieldAmount(this.playerId, api.getClientOption(this.playerId, "initialShield"));\n    }\n    api.setClientOptions(this.playerId, {\n      initialHealth: maxHealth,\n      creative: false,\n      canAltAction: true,\n      canChange: false,\n      useFullInventory: true,\n      cantBreakError: "",\n      cantBuildError: [{ str: { translationKey: "general:cantBuildHere" } }],\n      canPickUpItems: true,\n      autoRespawn: true,\n      secsToRespawn: 5,\n      respawnButtonText: "sessionBasedGame:spectate",\n      usePlayAgainButton: true\n    });\n    this.updateOtherEntitySettings(false);\n    api.setCanChangeBlockRect(this.playerId, ...this.game.gameOptions.playAreaRect);\n    if (this.team) {\n      api.setTargetedPlayerSettingForEveryone(this.playerId, "killfeedColour", this.team.colour, true);\n      api.setTargetedPlayerSettingForEveryone(this.playerId, "colorInLobbyLeaderboard", this.team.colour, true);\n    }\n    this.spawn();\n  }\n  /**\n   * Sets the player as spectating the game, resetting their health, shields, and other settings.\n   * Automatically called at the start of a game for players not assigned to a team.\n   * Call this function to turn a player into a spectator (for example, once they die).\n   */\n  startSpectating() {\n    this.isSpectating = true;\n    this.team = null;\n    const isBeforeGame = this.game.gamePhase === "beforeGame";\n    api.setClientOptions(this.playerId, {\n      creative: !isBeforeGame,\n      useFullInventory: false,\n      canAltAction: isBeforeGame,\n      canChange: false,\n      cantBreakError: [\n        { str: { translationKey: "sessionBasedGame:cantChangeBlocksWhileSpectating" }, style: { colour: this.game.messageColours.error } }\n      ],\n      cantBuildError: [\n        { str: { translationKey: "sessionBasedGame:cantChangeBlocksWhileSpectating" }, style: { colour: this.game.messageColours.error } }\n      ],\n      canPickUpItems: true,\n      autoRespawn: false,\n      secsToRespawn: 3,\n      respawnButtonText: isBeforeGame ? "general:respawn" : "sessionBasedGame:spectate",\n      usePlayAgainButton: true\n    });\n    api.setEveryoneSettingForPlayer(this.playerId, "canSee", true);\n    this.updateOtherEntitySettings(true);\n    api.resetCanChangeBlockRect(this.playerId, ...this.game.gameOptions.playAreaRect);\n    for (const effect of api.getEffects(this.playerId)) {\n      api.removeEffect(this.playerId, effect);\n    }\n    api.clearInventory(this.playerId);\n    this.game.checkWin();\n  }\n  updateOtherEntitySettings(isSpectating) {\n    const fadeSpectators = this.game.spectatorsAreFaded();\n    for (const player of this.game.getPlayers()) {\n      const canAttack = !isSpectating && !player.isSpectating && (this.playerId === player.playerId || this.team !== player.team);\n      api.setOtherEntitySetting(this.playerId, player.playerId, "canAttack", canAttack);\n      api.setOtherEntitySetting(player.playerId, this.playerId, "canAttack", canAttack);\n      api.setOtherEntitySetting(this.playerId, player.playerId, "canSee", isSpectating || !player.isSpectating);\n      api.setOtherEntitySetting(player.playerId, this.playerId, "canSee", player.isSpectating || !isSpectating);\n      api.setOtherEntitySetting(player.playerId, this.playerId, "opacity", fadeSpectators && isSpectating ? SPECTATOR_OPACITY : 1);\n      if (player.playerId !== this.playerId && fadeSpectators && player.isSpectating) {\n        api.setOtherEntitySetting(this.playerId, player.playerId, "opacity", SPECTATOR_OPACITY);\n      }\n    }\n  }\n  onMessage() {\n    if (this.game.gamePhase === "beforeGame") {\n      return void 0;\n    }\n    const team = this.team;\n    if (!team) {\n      return [\n        style("[", this.game.messageColours.info),\n        style({ translationKey: "sessionBasedGame:spectator" }, this.game.messageColours.info),\n        style("]", this.game.messageColours.info)\n      ];\n    }\n    return [style("[", team.colour), style(team.name, team.colour), style("]", team.colour)];\n  }\n  onRespawnRequest() {\n    let spawnArea;\n    if (this.team && this.game.map?.teams[this.team.name]) {\n      spawnArea = this.game.map.teams[this.team.name];\n    } else if (this.game.gameOptions.lobby) {\n      spawnArea = this.game.gameOptions.lobby;\n    } else {\n      return void 0;\n    }\n    const { spawn, spawnFacing } = spawnArea;\n    const { low: playAreaLow } = getLowHigh(this.game.gameOptions.playAreaRect);\n    const playAreaSpawn = [playAreaLow[0] + spawn[0] + 0.5, playAreaLow[1] + spawn[1] + 0.5, playAreaLow[2] + spawn[2] + 0.5];\n    api.setVelocity(this.playerId, 0, 0, 0);\n    api.setCameraDirection(this.playerId, spawnFacing);\n    return playAreaSpawn;\n  }\n  /**\n   * Gets the position of the player relative to the play area.\n   * @returns The position of the player relative to the play area.\n   */\n  getPositionInPlayArea() {\n    const { low: playAreaLow } = getLowHigh(this.game.gameOptions.playAreaRect);\n    const position = api.getPosition(this.playerId);\n    return [position[0] - playAreaLow[0], position[1] - playAreaLow[1], position[2] - playAreaLow[2]];\n  }\n};\n\n// world-code-plugin:MapVoter.ts\nvar import_helpers2 = require("@plugins/helpers");\nvar MAP_VOTING_CATEGORY = "__SBG_MAP_VOTING__";\nvar MAP_VOTING_ITEM_PREFIX = "__SBG_MAP_";\nvar MAP_OPTION_COUNT = 4;\nvar MapVoter = class {\n  constructor(maps, players) {\n    __publicField(this, "maps", maps);\n    __publicField(this, "players", players);\n    __publicField(this, "possibleMapOptions", []);\n    __publicField(this, "mapVotes", {});\n    __publicField(this, "mapVotingActive", false);\n  }\n  createMapVoting() {\n    if (this.mapVotingActive) {\n      return;\n    }\n    this.mapVotingActive = true;\n    api.configureShopCategory(MAP_VOTING_CATEGORY, {\n      customTitle: "Map Voting",\n      sortPriority: 0.5\n    });\n    for (const map of this.possibleMapOptions) {\n      api.deleteShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`);\n    }\n    const possibleOptions = this.maps.slice();\n    (0, import_helpers2.shuffleArray)(possibleOptions);\n    this.possibleMapOptions = possibleOptions.slice(0, MAP_OPTION_COUNT);\n    for (const map of this.possibleMapOptions) {\n      api.createShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n        image: map.icon,\n        customTitle: map.name,\n        canBuy: true,\n        buyButtonText: "Votes: 0"\n      });\n    }\n    (0, import_helpers2.setTimeout)(() => {\n      for (const playerId in this.players) {\n        api.openShop(playerId, false, MAP_VOTING_CATEGORY);\n      }\n    }, 100);\n  }\n  onMapVote(playerId, categoryKey, shopItemKey) {\n    if (categoryKey !== MAP_VOTING_CATEGORY) {\n      return;\n    }\n    if (!this.mapVotingActive) {\n      return;\n    }\n    if (!shopItemKey.startsWith(MAP_VOTING_ITEM_PREFIX)) {\n      return;\n    }\n    const mapName = shopItemKey.replace(MAP_VOTING_ITEM_PREFIX, "");\n    if (!this.possibleMapOptions.some((map) => {\n      return map.name === mapName;\n    })) {\n      return;\n    }\n    const hadVotedBefore = !!this.mapVotes[playerId];\n    this.mapVotes[playerId] = mapName;\n    this.updateMapVotingForPlayer(playerId);\n    this.updateMapCountsForEveryone();\n    if (!hadVotedBefore) {\n      api.openShop(playerId, true);\n    }\n  }\n  onPlayerJoin(playerId) {\n    if (!this.mapVotingActive) {\n      return;\n    }\n    this.updateMapVotingForPlayer(playerId);\n    (0, import_helpers2.setTimeout)(\n      () => {\n        api.openShop(playerId, false, MAP_VOTING_CATEGORY);\n      },\n      100,\n      playerId\n    );\n  }\n  onPlayerLeave(playerId) {\n    if (!this.mapVotingActive) {\n      return;\n    }\n    delete this.mapVotes[playerId];\n    this.updateMapCountsForEveryone();\n  }\n  updateMapCountsForEveryone() {\n    for (const map of this.possibleMapOptions) {\n      const votes = Object.values(this.mapVotes).filter((v) => {\n        return v === map.name;\n      }).length;\n      api.updateShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n        buyButtonText: `Votes: ${votes}`\n      });\n    }\n  }\n  updateMapVotingForPlayer(playerId) {\n    api.configureShopCategoryForPlayer(playerId, MAP_VOTING_CATEGORY, {\n      redDot: !this.mapVotes[playerId]\n    });\n    for (const map of this.possibleMapOptions) {\n      api.updateShopItemForPlayer(playerId, MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n        canBuy: this.mapVotes[playerId] !== map.name,\n        isSelected: this.mapVotes[playerId] === map.name\n      });\n    }\n  }\n  endMapVoting() {\n    if (!this.mapVotingActive) {\n      return;\n    }\n    this.mapVotingActive = false;\n    for (const map of this.possibleMapOptions) {\n      api.deleteShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`);\n    }\n    this.possibleMapOptions = [];\n    this.mapVotes = {};\n  }\n  chooseMap() {\n    if (!this.mapVotingActive) {\n      return null;\n    }\n    const votedPlayers = Object.keys(this.mapVotes);\n    if (votedPlayers.length === 0) {\n      return (0, import_helpers2.getRandomItem)(this.possibleMapOptions);\n    }\n    const randomPlayer = (0, import_helpers2.getRandomItem)(votedPlayers);\n    const choice = this.mapVotes[randomPlayer];\n    return this.maps.find((map) => {\n      return map.name === choice;\n    });\n  }\n};\n\n// world-code-plugin:SessionBasedGame.ts\nvar import_helpers4 = require("@plugins/helpers");\nvar SessionBasedGame2 = class {\n  constructor(gameOptions) {\n    __publicField(this, "gameOptions", gameOptions);\n    __publicField(this, "gamePhase", "beforeGame");\n    __publicField(this, "startingRound", false);\n    __publicField(this, "players", {});\n    __publicField(this, "map", null);\n    __publicField(this, "gameStartTime", 0);\n    __publicField(this, "startGameAt", Infinity);\n    __publicField(this, "endGameAt", Infinity);\n    __publicField(this, "mapVoter");\n    /** Bumped by each loadMap, so a paste or clear still waiting on a chunk to load can\'t overwrite the next map */\n    __publicField(this, "mapLoadGeneration", 0);\n    __publicField(this, "messageColours", {\n      error: "#ff0000",\n      success: "#00ff00",\n      info: "#ffffff"\n    });\n    this.mapVoter = new MapVoter(this.gameOptions.maps, this.players);\n    this.resetGame(false);\n    (0, import_helpers4.setInterval)(() => {\n      this.sendRightInfoText();\n    }, 1e3);\n  }\n  get playersForFullLobby() {\n    return this.gameOptions.teams.reduce((a, b) => {\n      return a + b.maxPlayers;\n    }, 0);\n  }\n  get playerCount() {\n    return Object.keys(this.players).length;\n  }\n  /**\n   * Gets the player object for a given player ID.\n   * @param playerId The player ID to get the player for\n   */\n  getPlayer(playerId) {\n    return this.players[playerId];\n  }\n  /**\n   * Gets all the players in the game, including spectators.\n   * @returns An iterator of all the players in the game.\n   */\n  *getPlayers() {\n    for (const playerId in this.players) {\n      yield this.players[playerId];\n    }\n  }\n  getStartingInText() {\n    if (this.gamePhase !== "beforeGame") {\n      return [];\n    }\n    const timeLeft = this.startGameAt - api.now();\n    if (timeLeft < 0) {\n      return [];\n    }\n    return [\n      ...style({ translationKey: "sessionBasedGame:startingIn" }, this.messageColours.info),\n      " ",\n      ...style(`${displayMs(timeLeft)}`, timeLeft < 1e4 ? this.messageColours.success : this.messageColours.info)\n    ];\n  }\n  /**\n   * Gives all players coloured armour based on their team name. Spectators will get black armour.\n   * If their team name is not a valid colour, they will be skipped.\n   */\n  giveColouredArmourToEveryone() {\n    for (const playerId in this.players) {\n      const player = this.players[playerId];\n      const prefix = player.team ? player.team.name : "Black";\n      try {\n        api.setItemSlot(playerId, 46, `${prefix} Wood Helmet`);\n        api.setItemSlot(playerId, 47, `${prefix} Wood Chestplate`);\n        api.setItemSlot(playerId, 48, `${prefix} Wood Gauntlets`);\n        api.setItemSlot(playerId, 49, `${prefix} Wood Leggings`);\n        api.setItemSlot(playerId, 50, `${prefix} Wood Boots`);\n      } catch (e) {\n        api.log(`Error giving coloured armour to player ${playerId}: ${e}`);\n      }\n    }\n  }\n  onPlayerJoin(playerId) {\n    this.players[playerId] = new this.gameOptions.playerConstructor(playerId, this);\n    this.mapVoter.onPlayerJoin(playerId);\n    this.updateTimeTillStart();\n  }\n  onPlayerLeave(playerId) {\n    if (!this.players[playerId]) {\n      return;\n    }\n    if (this.gamePhase === "beforeGame") {\n      const requestedTeam = this.players[playerId].requestedTeam;\n      if (requestedTeam) {\n        this.placeTeamPad(requestedTeam.name, false);\n      }\n    }\n    delete this.players[playerId];\n    this.checkWin();\n    this.mapVoter.onPlayerLeave(playerId);\n  }\n  onPlayerDie(playerId) {\n    this.checkWin();\n  }\n  checkWin() {\n    if (this.gamePhase !== "inGame") {\n      return;\n    }\n    const teamsAlive = this.getTeamsAlive();\n    if (teamsAlive.length === 1) {\n      this.makeTeamWin(teamsAlive[0]);\n    }\n  }\n  onPlayerChat(playerId, message) {\n    return this.players[playerId].onMessage();\n  }\n  onPlayerBoughtShopItem(playerId, categoryKey, itemKey) {\n    this.mapVoter.onMapVote(playerId, categoryKey, itemKey);\n  }\n  /**\n   * A match\'s spectators may not hit mobs: each new mob turns every player\'s canAttack on for it, so the spectator\'s own\n   * canAttack settings can\'t stop them. Lobby players, who also carry isSpectating, still may.\n   */\n  onPlayerDamagingMob(playerId) {\n    if (this.gamePhase !== "beforeGame" && this.players[playerId]?.isSpectating) {\n      return "preventDamage";\n    }\n    return void 0;\n  }\n  tick() {\n    this.checkGameTransition();\n  }\n  getTeamsAlive() {\n    const teamsAlive = [];\n    for (const playerId in this.players) {\n      const player = this.players[playerId];\n      if (player.team && !teamsAlive.includes(player.team)) {\n        teamsAlive.push(player.team);\n      }\n    }\n    return teamsAlive;\n  }\n  updateTimeTillStart() {\n    if (this.gamePhase === "beforeGame" && this.playerCount >= this.playersForFullLobby) {\n      this.setStartGame(this.gameOptions.fullLobbyStartInSecs);\n    }\n  }\n  setStartGame(startInSecs) {\n    const newStartAt = api.now() + startInSecs * 1e3;\n    this.startGameAt = Math.min(this.startGameAt, newStartAt);\n    api.broadcastMessage(style(`Starting in ${startInSecs}s...`, this.messageColours.info));\n  }\n  checkGameTransition() {\n    if (this.gamePhase === "beforeGame") {\n      const timeLeft = this.startGameAt - api.now();\n      if (timeLeft < 0) {\n        if (this.playerCount < 2) {\n          api.broadcastMessage(style("Not enough players to start game", this.messageColours.error));\n          this.startGameAt = Infinity;\n          this.setStartGame(this.gameOptions.emptyLobbyStartInSecs);\n        } else {\n          this.startGame();\n        }\n        return;\n      } else if (timeLeft < 5e3) {\n        const secsLeft = Math.ceil(timeLeft / 1e3);\n        for (const playerId in this.players) {\n          api.setClientOption(playerId, "middleTextUpper", style(`Game starts in ${secsLeft} seconds`, this.messageColours.info));\n        }\n      } else {\n        for (const playerId in this.players) {\n          api.setClientOption(playerId, "middleTextUpper", []);\n        }\n      }\n    }\n    if (this.gamePhase === "gameFinished") {\n      const timeLeft = this.endGameAt - api.now();\n      if (timeLeft < 0) {\n        this.resetGame(true);\n      } else if (timeLeft < 5e3) {\n        const secsLeft = Math.ceil(timeLeft / 1e3);\n        for (const playerId in this.players) {\n          api.setClientOption(playerId, "middleTextUpper", style(`Game ends in ${secsLeft} seconds`, this.messageColours.info));\n        }\n      }\n    }\n  }\n  sendRightInfoText() {\n    for (const playerId in this.players) {\n      const rightInfoText = this.gameOptions.getRightInfoText(this.players[playerId]);\n      if (rightInfoText) {\n        api.setClientOption(playerId, "RightInfoText", rightInfoText);\n      }\n    }\n  }\n  loadMap(source) {\n    const rect = getSourceRect(source);\n    const mapDimensions = getDimensions(rect);\n    const { low: mapLow } = getLowHigh(rect);\n    const { low: playAreaLow, high: playAreaHigh } = getLowHigh(this.gameOptions.playAreaRect);\n    const generation = ++this.mapLoadGeneration;\n    const isCurrent = () => {\n      return generation === this.mapLoadGeneration;\n    };\n    for (let x = 0; x < mapDimensions.l; x += 32) {\n      for (let y = 0; y < mapDimensions.w; y += 32) {\n        for (let z = 0; z < mapDimensions.h; z += 32) {\n          const mapChunkPos = [mapLow[0] + x, mapLow[1] + y, mapLow[2] + z];\n          const playAreaChunkPos = [playAreaLow[0] + x, playAreaLow[1] + y, playAreaLow[2] + z];\n          if (source.schematic !== void 0) {\n            api.setChunkAsSchematic(source.schematic, mapChunkPos, playAreaChunkPos);\n          } else {\n            (0, import_helpers4.forceLoadChunk)(mapChunkPos[0], mapChunkPos[1], mapChunkPos[2], () => {\n              if (isCurrent()) {\n                api.copyChunk(mapChunkPos, playAreaChunkPos);\n              }\n            });\n          }\n        }\n      }\n    }\n    const mapEnd = [playAreaLow[0] + mapDimensions.l, playAreaLow[1] + mapDimensions.w, playAreaLow[2] + mapDimensions.h];\n    clearPlayAreaOutsideSource(playAreaLow, playAreaHigh, mapEnd, isCurrent);\n  }\n  startGame() {\n    api.setMaxPlayers(1, this.playersForFullLobby + this.gameOptions.maxSpectators);\n    this.assignTeams();\n    this.map = null;\n    if (this.gameOptions.mapVotingEnabled) {\n      this.map = this.mapVoter.chooseMap();\n      this.mapVoter.endMapVoting();\n    }\n    if (!this.map) {\n      this.map = (0, import_helpers4.getRandomItem)(this.gameOptions.maps);\n    }\n    this.startingRound = true;\n    try {\n      for (const playerId in this.players) {\n        api.setClientOption(playerId, "middleTextUpper", []);\n        if (this.players[playerId].team) {\n          this.players[playerId].startPlaying();\n        } else {\n          this.players[playerId].startSpectating();\n        }\n      }\n      this.loadMap(this.map.source);\n      this.gameStartTime = api.now();\n      this.gamePhase = "inGame";\n    } finally {\n      this.startingRound = false;\n    }\n    this.gameOptions.onStart();\n  }\n  /**\n   * Whether spectators should render faded. gamePhase can\'t be read directly: it only flips to\n   * "inGame" once startGame() has started every player, and the sit-out spectators it makes\n   * along the way need fading too.\n   */\n  spectatorsAreFaded() {\n    return this.startingRound || this.gamePhase === "inGame";\n  }\n  assignTeams() {\n    const teamCounts = Object.fromEntries(\n      this.gameOptions.teams.map((team) => {\n        return [team.name, 0];\n      })\n    );\n    const requestedPlayers = [];\n    const unrequestedPlayers = [];\n    for (const playerId in this.players) {\n      const player = this.players[playerId];\n      if (player.requestedTeam) {\n        requestedPlayers.push(playerId);\n      } else {\n        unrequestedPlayers.push(playerId);\n      }\n    }\n    (0, import_helpers4.shuffleArray)(unrequestedPlayers);\n    const playerIds = [...requestedPlayers, ...unrequestedPlayers];\n    for (const playerId of playerIds) {\n      const player = this.players[playerId];\n      if (player.requestedTeam) {\n        player.team = player.requestedTeam;\n        teamCounts[player.requestedTeam.name]++;\n        continue;\n      }\n      let smallestTeamPlayers = Infinity;\n      let smallestTeam = null;\n      for (const team of this.gameOptions.teams) {\n        const numOnTeam = teamCounts[team.name];\n        if (numOnTeam < smallestTeamPlayers && numOnTeam < team.maxPlayers) {\n          smallestTeamPlayers = numOnTeam;\n          smallestTeam = team;\n        }\n      }\n      if (smallestTeam === null) {\n        continue;\n      }\n      this.players[playerId].team = smallestTeam;\n      teamCounts[smallestTeam.name]++;\n    }\n  }\n  /**\n   * Manually sets a team to win the game. Will begin the game reset timer to restart the game.#\n   * Automatically called when there is only one team left.\n   * @param winningTeam - The team object that won the game.\n   */\n  makeTeamWin(winningTeam) {\n    if (this.gamePhase !== "inGame") {\n      return;\n    }\n    this.gamePhase = "gameFinished";\n    this.gameOptions.onFinish(winningTeam);\n    this.endGameAt = api.now() + this.gameOptions.gameResetInSecs * 1e3;\n  }\n  resetGame(restart) {\n    this.gamePhase = "beforeGame";\n    this.startGameAt = Infinity;\n    this.endGameAt = Infinity;\n    for (const playerId in this.players) {\n      const player = this.players[playerId];\n      player.startSpectating();\n      player.requestedTeam = null;\n      if (restart) {\n        api.killLifeform(playerId);\n      }\n    }\n    api.setMaxPlayers(this.playersForFullLobby, this.playersForFullLobby + this.gameOptions.maxSpectators);\n    this.loadMap(this.gameOptions.lobby.source);\n    if (this.gameOptions.lobby.teamPads) {\n      this.placeTeamPads();\n    }\n    this.setStartGame(this.gameOptions.emptyLobbyStartInSecs);\n    if (this.gameOptions.mapVotingEnabled) {\n      this.mapVoter.createMapVoting();\n    }\n  }\n  onBlockStandStart(playerId, x, y, z, blockName) {\n    if (!this.gameOptions.lobby.teamPads) {\n      return;\n    }\n    if (this.gamePhase !== "beforeGame") {\n      return;\n    }\n    const player = this.players[playerId];\n    let team = null;\n    const { low: playAreaLow, high: playAreaHigh } = getLowHigh(this.gameOptions.playAreaRect);\n    for (const teamPadName in this.gameOptions.lobby.teamPads) {\n      const teamPadInfo = this.gameOptions.lobby.teamPads[teamPadName];\n      const { low: rectLow, high: rectHigh } = getLowHigh(teamPadInfo.rect);\n      rectLow[0] += playAreaLow[0];\n      rectLow[1] += playAreaLow[1];\n      rectLow[2] += playAreaLow[2];\n      rectHigh[0] += playAreaLow[0];\n      rectHigh[1] += playAreaLow[1];\n      rectHigh[2] += playAreaLow[2];\n      if (api.isInsideRect([x, y, z], rectLow, rectHigh)) {\n        team = this.gameOptions.teams.find((team2) => {\n          return team2.name === teamPadName;\n        });\n        break;\n      }\n    }\n    if (!team) {\n      return;\n    }\n    const oldTeam = player.requestedTeam;\n    if (oldTeam === team) {\n      return;\n    }\n    let requestCount = 0;\n    for (const playerId2 in this.players) {\n      const player2 = this.players[playerId2];\n      if (player2.requestedTeam === team) {\n        requestCount++;\n      }\n    }\n    if (player.qTextId) {\n      api.removeFromQueue(player.qTextId);\n    }\n    if (requestCount >= team.maxPlayers) {\n      if (player.requestedTeam !== team) {\n        player.qTextId = api.queueMiddleTextLower(playerId, style(`${team.name} team is full`, this.messageColours.error), 1e3);\n      }\n      this.placeTeamPad(team.name, true);\n      return;\n    }\n    player.requestedTeam = team;\n    player.qTextId = api.queueMiddleTextLower(playerId, style(`${team.name} team selected`, this.messageColours.success), 1e3);\n    if (oldTeam !== team) {\n      if (oldTeam) {\n        this.placeTeamPad(oldTeam.name, false);\n      }\n      const isFull = requestCount + 1 >= team.maxPlayers;\n      this.placeTeamPad(team.name, isFull);\n    }\n  }\n  placeTeamPad(teamName, full) {\n    const { low: playAreaLow } = getLowHigh(this.gameOptions.playAreaRect);\n    const { rect, emptyBlock, fullBlock } = this.gameOptions.lobby.teamPads[teamName];\n    const { low: rectLow, high: rectHigh } = getLowHigh(rect);\n    for (let x = rectLow[0] + playAreaLow[0]; x <= rectHigh[0] + playAreaLow[0]; x += 32) {\n      for (let y = rectLow[1] + playAreaLow[1]; y <= rectHigh[1] + playAreaLow[1]; y += 32) {\n        for (let z = rectLow[2] + playAreaLow[2]; z <= rectHigh[2] + playAreaLow[2]; z += 32) {\n          (0, import_helpers4.forceLoadChunk)(x, y, z, () => {\n            const endX = Math.min(x + 31, rectHigh[0] + playAreaLow[0]);\n            const endY = Math.min(y + 31, rectHigh[1] + playAreaLow[1]);\n            const endZ = Math.min(z + 31, rectHigh[2] + playAreaLow[2]);\n            fillBox([x, y, z], [endX, endY, endZ], full ? fullBlock : emptyBlock);\n          });\n        }\n      }\n    }\n  }\n  placeTeamPads() {\n    for (const teamName in this.gameOptions.lobby.teamPads) {\n      this.placeTeamPad(teamName, false);\n    }\n  }\n};\nfunction clearPlayAreaOutsideSource(low, high, sourceHigh, isCurrent) {\n  if (!(low[0] < high[0] && low[1] < high[1] && low[2] < high[2])) {\n    return;\n  }\n  fillBox([high[0], low[1], low[2]], [high[0], high[1], high[2]], "Air");\n  fillBox([low[0], high[1], low[2]], [high[0] - 1, high[1], high[2]], "Air");\n  fillBox([low[0], low[1], high[2]], [high[0] - 1, high[1] - 1, high[2]], "Air");\n  const chunks = [];\n  for (let x = low[0]; x < high[0]; x += 32) {\n    for (let y = low[1]; y < high[1]; y += 32) {\n      for (let z = low[2]; z < high[2]; z += 32) {\n        if (x < sourceHigh[0] && y < sourceHigh[1] && z < sourceHigh[2]) {\n          continue;\n        }\n        chunks.push([x, y, z]);\n      }\n    }\n  }\n  if (chunks.length === 0) {\n    return;\n  }\n  const clear = () => {\n    if (!isCurrent()) {\n      return;\n    }\n    const emptyChunk = chunks.find((chunk) => {\n      return api.getBlock(chunk[0], chunk[1], chunk[2]) !== "Unloaded";\n    });\n    if (!emptyChunk) {\n      (0, import_helpers4.setTimeout)(clear, 100);\n      return;\n    }\n    fillBox(emptyChunk, [emptyChunk[0] + 31, emptyChunk[1] + 31, emptyChunk[2] + 31], "Air");\n    for (const chunk of chunks) {\n      if (chunk !== emptyChunk) {\n        api.copyChunk(emptyChunk, chunk);\n      }\n    }\n  };\n  clear();\n}\nfunction fillBox(pos1, pos2, block) {\n  const maxRectVol = 360;\n  const {\n    low: [x1, y1, z1],\n    high: [x2, y2, z2]\n  } = getLowHigh([pos1, pos2]);\n  const zSizeFull = z2 - z1 + 1;\n  const zStep = Math.min(zSizeFull, maxRectVol);\n  for (let z = z1; z <= z2; z += zStep) {\n    const zEnd = Math.min(z2, z + zStep - 1);\n    const zSize = zEnd - z + 1;\n    const yStep = Math.max(1, Math.floor(maxRectVol / zSize));\n    for (let y = y1; y <= y2; y += yStep) {\n      const yEnd = Math.min(y2, y + yStep - 1);\n      const yz = (yEnd - y + 1) * zSize;\n      const xStep = Math.max(1, Math.floor(maxRectVol / yz));\n      for (let x = x1; x <= x2; x += xStep) {\n        const xEnd = Math.min(x2, x + xStep - 1);\n        api.setBlockRect([x, y, z], [xEnd, yEnd, zEnd], block);\n      }\n    }\n  }\n}\n\n// world-code-plugin:index.ts\nvar game = null;\nonPlayerJoin = (playerId) => {\n  game?.onPlayerJoin(playerId);\n};\nonPlayerLeave = (playerId) => {\n  game?.onPlayerLeave(playerId);\n};\ntick = () => {\n  game?.tick();\n};\nonPlayerChat = (playerId, message) => {\n  return game?.onPlayerChat(playerId, message);\n};\nonMobKilledPlayer = (mobId, playerId) => {\n  game?.onPlayerDie(playerId);\n};\nonPlayerKilledOtherPlayer = (killerId, victimId) => {\n  game?.onPlayerDie(victimId);\n};\nonRespawnRequest = (playerId) => {\n  return game?.getPlayer(playerId)?.onRespawnRequest();\n};\nonPlayerDamagingMob = (playerId) => {\n  return game?.onPlayerDamagingMob(playerId);\n};\nonPlayerBoughtShopItem = (playerId, categoryKey, itemKey) => {\n  game?.onPlayerBoughtShopItem(playerId, categoryKey, itemKey);\n};\nonBlockStandStart = (playerId, x, y, z, blockName) => {\n  game?.onBlockStandStart(playerId, x, y, z, blockName);\n};\nfunction createGame(opts) {\n  if (game) {\n    throw new Error("Game already setup");\n  }\n  if (opts.maps.length === 0) {\n    throw new Error("No maps provided");\n  }\n  if (opts.teams.length < 2) {\n    throw new Error(`At least 2 teams are required (got ${opts.teams.length})`);\n  }\n  for (const team of opts.teams) {\n    if (team.maxPlayers < 1) {\n      throw new Error(`Team ${team.name} max players must be at least 1`);\n    }\n  }\n  opts.playAreaRect = roundOutwardsToChunkBoundary(opts.playAreaRect);\n  const playAreaDimensions = getDimensions(opts.playAreaRect);\n  preloadRect(opts.playAreaRect);\n  const newMaps = [];\n  for (const map of opts.maps) {\n    const newMap = {\n      ...map,\n      source: map.source.schematic !== void 0 ? map.source : { ...map.source, rect: roundOutwardsToChunkBoundary(map.source.rect) }\n    };\n    const mapDimensions = getDimensions(getSourceRect(newMap.source));\n    if (mapDimensions.l > playAreaDimensions.l || mapDimensions.w > playAreaDimensions.w || mapDimensions.h > playAreaDimensions.h) {\n      throw new Error(`Map ${map.name} is too large for play area`);\n    }\n    if (newMap.source.schematic === void 0) {\n      preloadRect(newMap.source.rect);\n    }\n    newMaps.push(newMap);\n  }\n  opts.maps = newMaps;\n  opts.lobby = {\n    ...opts.lobby,\n    source: opts.lobby.source.schematic !== void 0 ? opts.lobby.source : { ...opts.lobby.source, rect: roundOutwardsToChunkBoundary(opts.lobby.source.rect) }\n  };\n  const lobbyDimensions = getDimensions(getSourceRect(opts.lobby.source));\n  if (lobbyDimensions.l > playAreaDimensions.l || lobbyDimensions.w > playAreaDimensions.w || lobbyDimensions.h > playAreaDimensions.h) {\n    throw new Error(`Lobby is too large for play area`);\n  }\n  if (opts.lobby.source.schematic === void 0) {\n    preloadRect(opts.lobby.source.rect);\n  }\n  const newGame = new SessionBasedGame2({\n    ...defaultSessionBasedGameSetupOptions,\n    ...opts\n  });\n  game = newGame;\n  return newGame;\n}\nvar defaultSessionBasedGameSetupOptions = {\n  maxSpectators: 10,\n  emptyLobbyStartInSecs: 60,\n  fullLobbyStartInSecs: 10,\n  gameResetInSecs: 10,\n  mapVotingEnabled: false,\n  onStart: () => {\n    api.broadcastMessage(style("Game started", game?.messageColours.success));\n  },\n  onFinish: (winningTeam) => {\n    api.broadcastMessage(style(`${winningTeam.name} won the game`, winningTeam.colour));\n  },\n  getRightInfoText: (player) => {\n    return game?.getStartingInText();\n  },\n  playerConstructor: SessionBasedPlayer\n};\n',
         types: 'import * as _bloxd from \'@bloxd\';\nimport { PlayerId, CustomTextStyling, BlockName, ChatTags, Pos, RecursiveReadonly } from \'@bloxd\';\n\ndeclare class SessionBasedGame<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>, Player extends SessionBasedPlayer<TeamInfo, MapInfo>> {\n    readonly gameOptions: Required<SessionBasedGameSetupOptions<TeamInfo, MapInfo, Player>>;\n    gamePhase: "beforeGame" | "inGame" | "gameFinished";\n    private startingRound;\n    private players;\n    map: MapInfo | null;\n    private gameStartTime;\n    private startGameAt;\n    private endGameAt;\n    private mapVoter;\n    /** Bumped by each loadMap, so a paste or clear still waiting on a chunk to load can\'t overwrite the next map */\n    private mapLoadGeneration;\n    messageColours: {\n        error: string;\n        success: string;\n        info: string;\n    };\n    private get playersForFullLobby();\n    private get playerCount();\n    constructor(gameOptions: Required<SessionBasedGameSetupOptions<TeamInfo, MapInfo, Player>>);\n    /**\n     * Gets the player object for a given player ID.\n     * @param playerId The player ID to get the player for\n     */\n    getPlayer(playerId: PlayerId): Player;\n    /**\n     * Gets all the players in the game, including spectators.\n     * @returns An iterator of all the players in the game.\n     */\n    getPlayers(): Generator<Player>;\n    getStartingInText(): string | CustomTextStyling;\n    /**\n     * Gives all players coloured armour based on their team name. Spectators will get black armour.\n     * If their team name is not a valid colour, they will be skipped.\n     */\n    giveColouredArmourToEveryone(): void;\n    onPlayerJoin(playerId: PlayerId): void;\n    onPlayerLeave(playerId: PlayerId): void;\n    onPlayerDie(playerId: PlayerId): void;\n    checkWin(): void;\n    onPlayerChat(playerId: PlayerId, message: string): _bloxd.ChatTags;\n    onPlayerBoughtShopItem(playerId: PlayerId, categoryKey: string, itemKey: string): void;\n    /**\n     * A match\'s spectators may not hit mobs: each new mob turns every player\'s canAttack on for it, so the spectator\'s own\n     * canAttack settings can\'t stop them. Lobby players, who also carry isSpectating, still may.\n     */\n    onPlayerDamagingMob(playerId: PlayerId): "preventDamage" | undefined;\n    tick(): void;\n    private getTeamsAlive;\n    private updateTimeTillStart;\n    private setStartGame;\n    private checkGameTransition;\n    private sendRightInfoText;\n    private loadMap;\n    private startGame;\n    /**\n     * Whether spectators should render faded. gamePhase can\'t be read directly: it only flips to\n     * "inGame" once startGame() has started every player, and the sit-out spectators it makes\n     * along the way need fading too.\n     */\n    spectatorsAreFaded(): boolean;\n    private assignTeams;\n    /**\n     * Manually sets a team to win the game. Will begin the game reset timer to restart the game.#\n     * Automatically called when there is only one team left.\n     * @param winningTeam - The team object that won the game.\n     */\n    makeTeamWin(winningTeam: TeamInfo | null): void;\n    private resetGame;\n    onBlockStandStart(playerId: PlayerId, x: number, y: number, z: number, blockName: BlockName): void;\n    private placeTeamPad;\n    private placeTeamPads;\n}\n\ndeclare class SessionBasedPlayer<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>> {\n    readonly playerId: PlayerId;\n    readonly game: SessionBasedGame<TeamInfo, MapInfo, SessionBasedPlayer<TeamInfo, MapInfo>>;\n    isSpectating: boolean;\n    team: TeamInfo | null;\n    requestedTeam: TeamInfo | null;\n    qTextId: string | null;\n    constructor(playerId: PlayerId, game: SessionBasedGame<TeamInfo, MapInfo, SessionBasedPlayer<TeamInfo, MapInfo>>);\n    private spawn;\n    /**\n     * Sets the player as playing the game, setting their health, shields, and other settings.\n     * Automatically called at the start of a game for players assigned to a team.\n     */\n    startPlaying(): void;\n    /**\n     * Sets the player as spectating the game, resetting their health, shields, and other settings.\n     * Automatically called at the start of a game for players not assigned to a team.\n     * Call this function to turn a player into a spectator (for example, once they die).\n     */\n    startSpectating(): void;\n    private updateOtherEntitySettings;\n    onMessage(): ChatTags;\n    onRespawnRequest(): Pos | undefined;\n    /**\n     * Gets the position of the player relative to the play area.\n     * @returns The position of the player relative to the play area.\n     */\n    getPositionInPlayArea(): Pos;\n}\n\ntype BaseTeamInfo = RecursiveReadonly<{\n    name: string;\n    maxPlayers: number;\n    colour: string;\n}>;\n/** A world rectangle (rounded outwards to chunk boundaries), or a project schematic path. */\ntype MapSource = RecursiveReadonly<{\n    rect: [Pos, Pos];\n    schematic?: never;\n} | {\n    schematic: string;\n    rect?: never;\n}>;\ntype BaseMapInfo<TeamInfo extends BaseTeamInfo> = RecursiveReadonly<{\n    /** The name of the map */\n    name: string;\n    /** The icon of the map - used in the Map Voting Shop UI */\n    icon: string;\n    source: MapSource;\n}> & {\n    readonly teams: Record<TeamInfo["name"], RecursiveReadonly<{\n        spawn: Pos;\n        spawnFacing: Pos;\n    }>>;\n};\ntype Constructor<T> = new (...args: any[]) => T;\ntype TeamPadInfo = RecursiveReadonly<{\n    rect: [Pos, Pos];\n    emptyBlock: BlockName;\n    fullBlock: BlockName;\n}>;\ntype SessionBasedGameSetupOptions<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>, Player extends SessionBasedPlayer<TeamInfo, MapInfo>> = {\n    teams: readonly TeamInfo[];\n    maps: readonly MapInfo[];\n    /** Lobby area information */\n    lobby: RecursiveReadonly<{\n        source: MapSource;\n        spawn: Pos;\n        spawnFacing: Pos;\n    }> & {\n        /** Block coordinates representing the start and the end of the team pads. Offset from the lowest corner of the map (after rounding outwards). If not provided, team choosing will be disabled. */\n        teamPads?: Record<TeamInfo["name"], TeamPadInfo>;\n    };\n    /** Block coordinates representing the start and the end of the play area. These will be rounded outwards to the nearest chunk boundary */\n    playAreaRect: readonly [Pos, Pos];\n    /** Maximum number of spectators allowed in the game */\n    maxSpectators?: number;\n    /** The number of seconds to wait before resetting the game after the game finishes */\n    emptyLobbyStartInSecs?: number;\n    /** The number of seconds to wait before starting the game when the lobby is full */\n    fullLobbyStartInSecs?: number;\n    /** The number of seconds to wait before resetting the game after the game finishes */\n    gameResetInSecs?: number;\n    /** Enable Map Voting - If enabled, players will be able to vote for the next map to play. */\n    mapVotingEnabled?: boolean;\n    /** Function to call when the game starts */\n    onStart?: () => void;\n    /** Function to call when the game finishes */\n    onFinish?: (winningTeam: TeamInfo) => void;\n    /** Function to get the RightInfoText for a player */\n    getRightInfoText?: (player: SessionBasedPlayer<TeamInfo, MapInfo>) => string | CustomTextStyling | null;\n    /** The constructor for the player class. This should be a class that extends SessionBasedPlayer */\n    playerConstructor?: Constructor<Player>;\n};\n\n/**\n * Create a new SessionBasedGame.\n * @param opts - The options for the game.\n * @param opts.teams - The teams for the game. This should include the team name, max players for this team, and hex colour.\n * @param opts.maps - The maps for the game. This should include the map name, source rectangle or schematic path, and the spawn positions for each team.\n * @param opts.lobby - The lobby area. This should include the source rectangle or schematic path, spawn info, and team pads for team choosing.\n * @param opts.playAreaRect - The play area rectangle. These will be rounded outwards to the nearest chunk boundary\n * @param opts.maxSpectators - The maximum number of spectators allowed in the game.\n * @param opts.emptyLobbyStartInSecs - The number of seconds to wait for the game to start when the lobby isn\'t full yet.\n * @param opts.fullLobbyStartInSecs - The number of seconds to wait for the game to start when the lobby is full.\n * @param opts.gameResetInSecs - The number of seconds to wait before resetting the game after the game finishes.\n * @param opts.mapVotingEnabled - Whether to enable map voting.\n * @param opts.onStart - The function to call when the game starts.\n * @param opts.onFinish - The function to call when the game finishes.\n * @param opts.getRightInfoText - The function to call to get the RightInfoText for the game.\n * @param opts.playerConstructor - The constructor for the player class. This should be a class that extends SessionBasedPlayer\n * @returns The game instance\n */\ndeclare function createGame<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>, Player extends SessionBasedPlayer<TeamInfo, MapInfo>>(opts: SessionBasedGameSetupOptions<TeamInfo, MapInfo, Player>): SessionBasedGame<TeamInfo, MapInfo, Player>;\n\nexport { SessionBasedGame, SessionBasedPlayer, createGame };\nexport type { BaseMapInfo, BaseTeamInfo, MapSource, SessionBasedGameSetupOptions };\n'
       },
-      Hk = {
+      pF = {
         debug: {
           name: "debug",
           specifier: "@plugins/debug",
           sourceVfsPath: "/node_modules/@plugins/debug/index.ts",
           typesVfsPath: "/node_modules/@plugins/debug/index.d.ts",
-          files: Qk.files,
-          dependencies: Qk.dependencies,
-          bundledSource: Qk.bundledSource,
-          types: Qk.types
+          files: EF.files,
+          dependencies: EF.dependencies,
+          bundledSource: EF.bundledSource,
+          types: EF.types
         },
         dialogue: {
           name: "dialogue",
           specifier: "@plugins/dialogue",
           sourceVfsPath: "/node_modules/@plugins/dialogue/index.ts",
           typesVfsPath: "/node_modules/@plugins/dialogue/index.d.ts",
-          files: hk.files,
-          dependencies: hk.dependencies,
-          bundledSource: hk.bundledSource,
-          types: hk.types
+          files: VF.files,
+          dependencies: VF.dependencies,
+          bundledSource: VF.bundledSource,
+          types: VF.types
         },
         helpers: {
           name: "helpers",
           specifier: "@plugins/helpers",
           sourceVfsPath: "/node_modules/@plugins/helpers/index.ts",
           typesVfsPath: "/node_modules/@plugins/helpers/index.d.ts",
-          files: ck.files,
-          dependencies: ck.dependencies,
-          bundledSource: ck.bundledSource,
-          types: ck.types
+          files: UF.files,
+          dependencies: UF.dependencies,
+          bundledSource: UF.bundledSource,
+          types: UF.types
         },
         sessionBasedGame: {
           name: "sessionBasedGame",
           specifier: "@plugins/sessionBasedGame",
           sourceVfsPath: "/node_modules/@plugins/sessionBasedGame/index.ts",
           typesVfsPath: "/node_modules/@plugins/sessionBasedGame/index.d.ts",
-          files: xk.files,
-          dependencies: xk.dependencies,
-          bundledSource: xk.bundledSource,
-          types: xk.types
+          files: ZF.files,
+          dependencies: ZF.dependencies,
+          bundledSource: ZF.bundledSource,
+          types: ZF.types
         }
       };
 
-    function Jk(kk) {
-      const mk = [],
-        Gk = new Set,
-        Qk = kk => {
-          if (Gk.has(kk)) return;
-          const hk = Hk[kk];
-          if (hk) {
-            Gk.add(kk);
-            for (const kk of hk.dependencies) Qk(kk);
-            mk.push(kk)
+    function uF(FF) {
+      const LF = [],
+        yF = new Set,
+        EF = FF => {
+          if (yF.has(FF)) return;
+          const VF = pF[FF];
+          if (VF) {
+            yF.add(FF);
+            for (const FF of VF.dependencies) EF(FF);
+            LF.push(FF)
           }
         };
-      for (const hk of kk) Qk(hk);
-      return mk
+      for (const VF of FF) EF(VF);
+      return LF
     }
   },
-  42535: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Jk,
-      d: () => Hk,
-      h: () => xk,
-      i: () => ck,
-      j: () => dk,
-      m: () => Zk,
-      n: () => ek,
-      r: () => nk,
-      u: () => Mk
+  42617: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => uF,
+      g: () => pF,
+      i: () => ZF,
+      k: () => UF,
+      n: () => HF,
+      q: () => NF,
+      r: () => JF,
+      t: () => CF,
+      x: () => AF
     });
-    var Qk = Gk(767);
-    const hk = ["quickjs", "ses"];
+    var EF = yF(727);
+    const VF = ["quickjs", "ses"];
 
-    function ck(kk) {
-      return hk.includes(kk)
+    function UF(FF) {
+      return VF.includes(FF)
     }
 
-    function xk(kk) {
-      return kk === Qk.h || kk === Qk.i
+    function ZF(FF) {
+      return FF === EF.f || FF === EF.h
     }
 
-    function Hk(kk, mk) {
-      return kk === Qk.h && mk === Qk.i || kk === Qk.i && mk === Qk.h
+    function pF(FF, LF) {
+      return FF === EF.f && LF === EF.h || FF === EF.h && LF === EF.f
     }
 
-    function Jk(kk) {
-      const mk = Qk.i in kk,
-        Gk = Qk.h in kk;
-      return mk && Gk ? null : mk ? Qk.i : Gk ? Qk.h : null
+    function uF(FF) {
+      const LF = EF.h in FF,
+        yF = EF.f in FF;
+      return LF && yF ? null : LF ? EF.h : yF ? EF.f : null
     }
 
-    function dk(kk, mk, Gk) {
-      const Qk = `${mk}/`;
-      return kk.filter((kk => kk.startsWith(Qk))).map((kk => [kk, `${Gk}/${kk.slice(Qk.length)}`]))
+    function HF(FF, LF, yF) {
+      const EF = `${LF}/`;
+      return FF.filter((FF => FF.startsWith(EF))).map((FF => [FF, `${yF}/${FF.slice(EF.length)}`]))
     }
 
-    function Zk(kk, mk) {
-      let Gk = 0;
-      for (const [Qk, hk] of Object.entries(kk)) Qk !== mk && (Gk += hk.length);
-      return Gk
+    function NF(FF, LF) {
+      let yF = 0;
+      for (const [EF, VF] of Object.entries(FF)) EF !== LF && (yF += VF.length);
+      return yF
     }
-    const jk = "@plugins/";
+    const rF = "@plugins/";
 
-    function Mk(kk) {
-      return `${jk}${kk}`
-    }
-
-    function nk(kk, mk) {
-      return `/node_modules/@plugins/${kk}/${mk}`
+    function AF(FF) {
+      return `${rF}${FF}`
     }
 
-    function ek(kk) {
-      if (!kk.startsWith(jk)) return null;
-      const mk = kk.slice(jk.length);
-      return function(kk) {
-        return /^[a-zA-Z][a-zA-Z0-9_-]*$/.test(kk)
-      }(mk) ? mk : null
+    function CF(FF, LF) {
+      return `/node_modules/@plugins/${FF}/${LF}`
+    }
+
+    function JF(FF) {
+      if (!FF.startsWith(rF)) return null;
+      const LF = FF.slice(rF.length);
+      return function(FF) {
+        return /^[a-zA-Z][a-zA-Z0-9_-]*$/.test(FF)
+      }(LF) ? LF : null
     }
   },
-  42541: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Hk,
-      h: () => hk,
-      k: () => xk,
-      l: () => Jk,
-      n: () => ck
+  42624: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => pF,
+      f: () => VF,
+      i: () => ZF,
+      m: () => uF,
+      o: () => UF
     });
-    var Qk = Gk(4243);
-    const hk = 5,
-      ck = "[SCHEMATIC]",
-      xk = 1024e4;
+    var EF = yF(4220);
+    const VF = 5,
+      UF = "[SCHEMATIC]",
+      ZF = 1024e4;
 
-    function Hk(kk) {
-      return kk.endsWith(".bloxdschem") && (0, Qk.n)(kk.slice(0, -11) + ".ts") && kk.length <= 64
+    function pF(FF) {
+      return FF.endsWith(".bloxdschem") && (0, EF.v)(FF.slice(0, -11) + ".ts") && FF.length <= 64
     }
 
-    function Jk(kk) {
-      return Object.fromEntries(Object.keys(kk).map((kk => [kk, ck])))
+    function uF(FF) {
+      return Object.fromEntries(Object.keys(FF).map((FF => [FF, UF])))
     }
   },
-  42191: () => {}
+  42301: () => {}
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

@@ -1,582 +1,582 @@
 export const id = 377;
 export const ids = [377];
 export const modules = {
-  55041: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      ReadExrDataAsync: () => Mm,
-      _ExrTextureLoader: () => jm
+  55073: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      ReadExrDataAsync: () => rL,
+      _ExrTextureLoader: () => NL
     });
-    var Qk = Gk(43376),
-      hk = Gk(43515),
-      ck = Gk(43612);
-    const xk = 4,
-      Hk = 4,
-      Jk = 1,
-      dk = 2,
-      Zk = 8,
-      jk = 65536,
-      Mk = jk >> 3,
-      nk = 14,
-      ek = 65537,
-      Xk = 1 << nk,
-      Uk = Xk - 1,
-      gk = 59,
-      lk = 63,
-      pk = 2 + lk - gk;
-    var qk, Ck;
+    var EF = yF(43426),
+      VF = yF(43583),
+      UF = yF(43665);
+    const ZF = 4,
+      pF = 4,
+      uF = 1,
+      HF = 2,
+      NF = 8,
+      rF = 65536,
+      AF = rF >> 3,
+      CF = 14,
+      JF = 65537,
+      GF = 1 << CF,
+      eF = GF - 1,
+      bF = 59,
+      vF = 63,
+      QF = 2 + vF - bF;
+    var MF, wF;
 
-    function Rk(kk, mk) {
-      const Gk = new Uint8Array(kk);
-      let Qk = 0;
-      for (; 0 != Gk[mk.value + Qk];) Qk += 1;
-      const hk = (new TextDecoder).decode(Gk.slice(mk.value, mk.value + Qk));
-      return mk.value = mk.value + Qk + 1, hk
+    function aF(FF, LF) {
+      const yF = new Uint8Array(FF);
+      let EF = 0;
+      for (; 0 != yF[LF.value + EF];) EF += 1;
+      const VF = (new TextDecoder).decode(yF.slice(LF.value, LF.value + EF));
+      return LF.value = LF.value + EF + 1, VF
     }
 
-    function Pk(kk, mk) {
-      const Gk = kk.getInt32(mk.value, !0);
-      return mk.value += xk, Gk
+    function RF(FF, LF) {
+      const yF = FF.getInt32(LF.value, !0);
+      return LF.value += ZF, yF
     }
 
-    function Lk(kk, mk) {
-      const Gk = kk.getUint32(mk.value, !0);
-      return mk.value += xk, Gk
+    function qF(FF, LF) {
+      const yF = FF.getUint32(LF.value, !0);
+      return LF.value += ZF, yF
     }
 
-    function ik(kk, mk) {
-      const Gk = kk.getUint8(mk.value);
-      return mk.value += Jk, Gk
+    function gF(FF, LF) {
+      const yF = FF.getUint8(LF.value);
+      return LF.value += uF, yF
     }
 
-    function Ik(kk, mk) {
-      const Gk = kk.getUint16(mk.value, !0);
-      return mk.value += dk, Gk
+    function fF(FF, LF) {
+      const yF = FF.getUint16(LF.value, !0);
+      return LF.value += HF, yF
     }
 
-    function Tk(kk, mk) {
-      const Gk = kk[mk.value];
-      return mk.value += Jk, Gk
+    function tF(FF, LF) {
+      const yF = FF[LF.value];
+      return LF.value += uF, yF
     }
 
-    function vk(kk, mk) {
-      let Gk;
-      return Gk = "getBigInt64" in DataView.prototype ? Number(kk.getBigInt64(mk.value, !0)) : kk.getUint32(mk.value + 4, !0) + Number(kk.getUint32(mk.value, !0) << 32), mk.value += Zk, Gk
+    function XF(FF, LF) {
+      let yF;
+      return yF = "getBigInt64" in DataView.prototype ? Number(FF.getBigInt64(LF.value, !0)) : FF.getUint32(LF.value + 4, !0) + Number(FF.getUint32(LF.value, !0) << 32), LF.value += NF, yF
     }
 
-    function Sk(kk, mk) {
-      const Gk = kk.getFloat32(mk.value, !0);
-      return mk.value += Hk, Gk
+    function kF(FF, LF) {
+      const yF = FF.getFloat32(LF.value, !0);
+      return LF.value += pF, yF
     }
 
-    function uk(kk, mk) {
-      return (0, ck.c)(Ik(kk, mk))
+    function PF(FF, LF) {
+      return (0, UF.c)(fF(FF, LF))
     }
 
-    function Dk(kk, mk) {
-      return (0, ck.j)((0, hk.d)(Sk(kk, mk), -ck.g, ck.g))
+    function nF(FF, LF) {
+      return (0, UF.h)((0, VF.c)(kF(FF, LF), -UF.f, UF.f))
     }
 
-    function ak(kk, mk, Gk, Qk) {
-      switch (Gk) {
+    function IF(FF, LF, yF, EF) {
+      switch (yF) {
         case "string":
         case "stringvector":
         case "iccProfile":
-          return function(kk, mk, Gk) {
-            const Qk = (new TextDecoder).decode(new Uint8Array(kk).slice(mk.value, mk.value + Gk));
-            return mk.value = mk.value + Gk, Qk
-          }(kk.buffer, mk, Qk);
+          return function(FF, LF, yF) {
+            const EF = (new TextDecoder).decode(new Uint8Array(FF).slice(LF.value, LF.value + yF));
+            return LF.value = LF.value + yF, EF
+          }(FF.buffer, LF, EF);
         case "chlist":
-          return function(kk, mk, Gk) {
-            const Qk = mk.value,
-              hk = [];
-            for (; mk.value < Qk + Gk - 1;) {
-              const Gk = Rk(kk.buffer, mk),
-                Qk = Pk(kk, mk),
-                ck = ik(kk, mk);
-              mk.value += 3;
-              const xk = Pk(kk, mk),
-                Hk = Pk(kk, mk);
-              hk.push({
-                name: Gk,
-                pixelType: Qk,
-                pLinear: ck,
-                xSampling: xk,
-                ySampling: Hk
+          return function(FF, LF, yF) {
+            const EF = LF.value,
+              VF = [];
+            for (; LF.value < EF + yF - 1;) {
+              const yF = aF(FF.buffer, LF),
+                EF = RF(FF, LF),
+                UF = gF(FF, LF);
+              LF.value += 3;
+              const ZF = RF(FF, LF),
+                pF = RF(FF, LF);
+              VF.push({
+                name: yF,
+                pixelType: EF,
+                pLinear: UF,
+                xSampling: ZF,
+                ySampling: pF
               })
             }
-            return mk.value += 1, hk
-          }(kk, mk, Qk);
+            return LF.value += 1, VF
+          }(FF, LF, EF);
         case "chromaticities":
-          return function(kk, mk) {
+          return function(FF, LF) {
             return {
-              redX: Sk(kk, mk),
-              redY: Sk(kk, mk),
-              greenX: Sk(kk, mk),
-              greenY: Sk(kk, mk),
-              blueX: Sk(kk, mk),
-              blueY: Sk(kk, mk),
-              whiteX: Sk(kk, mk),
-              whiteY: Sk(kk, mk)
+              redX: kF(FF, LF),
+              redY: kF(FF, LF),
+              greenX: kF(FF, LF),
+              greenY: kF(FF, LF),
+              blueX: kF(FF, LF),
+              blueY: kF(FF, LF),
+              whiteX: kF(FF, LF),
+              whiteY: kF(FF, LF)
             }
-          }(kk, mk);
+          }(FF, LF);
         case "compression":
-          return function(kk, mk) {
-            return ik(kk, mk)
-          }(kk, mk);
+          return function(FF, LF) {
+            return gF(FF, LF)
+          }(FF, LF);
         case "box2i":
-          return function(kk, mk) {
+          return function(FF, LF) {
             return {
-              xMin: Pk(kk, mk),
-              yMin: Pk(kk, mk),
-              xMax: Pk(kk, mk),
-              yMax: Pk(kk, mk)
+              xMin: RF(FF, LF),
+              yMin: RF(FF, LF),
+              xMax: RF(FF, LF),
+              yMax: RF(FF, LF)
             }
-          }(kk, mk);
+          }(FF, LF);
         case "lineOrder":
-          return function(kk, mk) {
-            const Gk = ik(kk, mk);
-            return Ck[Gk]
-          }(kk, mk);
+          return function(FF, LF) {
+            const yF = gF(FF, LF);
+            return wF[yF]
+          }(FF, LF);
         case "float":
-          return Sk(kk, mk);
+          return kF(FF, LF);
         case "v2f":
-          return function(kk, mk) {
-            return [Sk(kk, mk), Sk(kk, mk)]
-          }(kk, mk);
+          return function(FF, LF) {
+            return [kF(FF, LF), kF(FF, LF)]
+          }(FF, LF);
         case "v3f":
-          return function(kk, mk) {
-            return [Sk(kk, mk), Sk(kk, mk), Sk(kk, mk)]
-          }(kk, mk);
+          return function(FF, LF) {
+            return [kF(FF, LF), kF(FF, LF), kF(FF, LF)]
+          }(FF, LF);
         case "int":
-          return Pk(kk, mk);
+          return RF(FF, LF);
         case "rational":
-          return function(kk, mk) {
-            return [Pk(kk, mk), Lk(kk, mk)]
-          }(kk, mk);
+          return function(FF, LF) {
+            return [RF(FF, LF), qF(FF, LF)]
+          }(FF, LF);
         case "timecode":
-          return function(kk, mk) {
-            return [Lk(kk, mk), Lk(kk, mk)]
-          }(kk, mk);
+          return function(FF, LF) {
+            return [qF(FF, LF), qF(FF, LF)]
+          }(FF, LF);
         case "preview":
-          return mk.value += Qk, "skipped";
+          return LF.value += EF, "skipped";
         default:
-          return void(mk.value += Qk)
+          return void(LF.value += EF)
       }
     }
 
-    function wk(kk) {
-      for (let mk = 1; mk < kk.length; mk++) {
-        const Gk = kk[mk - 1] + kk[mk] - 128;
-        kk[mk] = Gk
+    function DF(FF) {
+      for (let LF = 1; LF < FF.length; LF++) {
+        const yF = FF[LF - 1] + FF[LF] - 128;
+        FF[LF] = yF
       }
     }
 
-    function Ek(kk, mk) {
-      let Gk = 0,
-        Qk = Math.floor((kk.length + 1) / 2),
-        hk = 0;
-      const ck = kk.length - 1;
-      for (; !(hk > ck) && (mk[hk++] = kk[Gk++], !(hk > ck));) mk[hk++] = kk[Qk++]
-    }! function(kk) {
-      kk[kk.NO_COMPRESSION = 0] = "NO_COMPRESSION", kk[kk.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", kk[kk.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", kk[kk.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", kk[kk.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", kk[kk.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
-    }(qk || (qk = {})),
-    function(kk) {
-      kk[kk.INCREASING_Y = 0] = "INCREASING_Y", kk[kk.DECREASING_Y = 1] = "DECREASING_Y"
-    }(Ck || (Ck = {}));
-    const Yk = 20000630;
+    function WF(FF, LF) {
+      let yF = 0,
+        EF = Math.floor((FF.length + 1) / 2),
+        VF = 0;
+      const UF = FF.length - 1;
+      for (; !(VF > UF) && (LF[VF++] = FF[yF++], !(VF > UF));) LF[VF++] = FF[EF++]
+    }! function(FF) {
+      FF[FF.NO_COMPRESSION = 0] = "NO_COMPRESSION", FF[FF.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", FF[FF.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", FF[FF.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", FF[FF.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", FF[FF.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
+    }(MF || (MF = {})),
+    function(FF) {
+      FF[FF.INCREASING_Y = 0] = "INCREASING_Y", FF[FF.DECREASING_Y = 1] = "DECREASING_Y"
+    }(wF || (wF = {}));
+    const KF = 20000630;
 
-    function Ok(kk, mk) {
-      if (kk.getUint32(0, !0) != Yk) throw new Error("Incorrect OpenEXR format");
-      const Gk = kk.getUint8(4),
-        hk = kk.getUint8(5),
-        ck = {
-          singleTile: !!(2 & hk),
-          longName: !!(4 & hk),
-          deepFormat: !!(8 & hk),
-          multiPart: !!(16 & hk)
+    function cF(FF, LF) {
+      if (FF.getUint32(0, !0) != KF) throw new Error("Incorrect OpenEXR format");
+      const yF = FF.getUint8(4),
+        VF = FF.getUint8(5),
+        UF = {
+          singleTile: !!(2 & VF),
+          longName: !!(4 & VF),
+          deepFormat: !!(8 & VF),
+          multiPart: !!(16 & VF)
         };
-      mk.value = 8;
-      const xk = {};
-      let Hk = !0;
-      for (; Hk;) {
-        const Gk = Rk(kk.buffer, mk);
-        if (Gk) {
-          const hk = Rk(kk.buffer, mk),
-            ck = ak(kk, mk, hk, Lk(kk, mk));
-          void 0 === ck ? Qk.c.Warn(`Unknown header attribute type ${hk}'.`) : xk[Gk] = ck
-        } else Hk = !1
+      LF.value = 8;
+      const ZF = {};
+      let pF = !0;
+      for (; pF;) {
+        const yF = aF(FF.buffer, LF);
+        if (yF) {
+          const VF = aF(FF.buffer, LF),
+            UF = IF(FF, LF, VF, qF(FF, LF));
+          void 0 === UF ? EF.b.Warn(`Unknown header attribute type ${VF}'.`) : ZF[yF] = UF
+        } else pF = !1
       }
-      if (0 != (-5 & hk)) throw new Error("Unsupported file format");
+      if (0 != (-5 & VF)) throw new Error("Unsupported file format");
       return {
-        version: Gk,
-        spec: ck,
-        ...xk
-      }
-    }
-    const Kk = 32768,
-      bk = 65535;
-
-    function tk(kk, mk, Gk, Qk, hk) {
-      for (; Gk < kk;) mk = mk << 8 | Tk(Qk, hk), Gk += 8;
-      return {
-        l: mk >> (Gk -= kk) & (1 << kk) - 1,
-        c: mk,
-        lc: Gk
+        version: yF,
+        spec: UF,
+        ...ZF
       }
     }
+    const mF = 32768,
+      hF = 65535;
 
-    function Bk(kk, mk, Gk, Qk) {
+    function zF(FF, LF, yF, EF, VF) {
+      for (; yF < FF;) LF = LF << 8 | tF(EF, VF), yF += 8;
       return {
-        c: kk = kk << 8 | Tk(Gk, Qk),
-        lc: mk += 8
+        l: LF >> (yF -= FF) & (1 << FF) - 1,
+        c: LF,
+        lc: yF
       }
     }
 
-    function Nk(kk, mk, Gk, Qk, hk, ck, xk, Hk, Jk) {
-      if (kk == mk) {
-        if (Qk < 8) {
-          const kk = Bk(Gk, Qk, hk, ck);
-          Gk = kk.c, Qk = kk.lc
+    function BF(FF, LF, yF, EF) {
+      return {
+        c: FF = FF << 8 | tF(yF, EF),
+        lc: LF += 8
+      }
+    }
+
+    function oF(FF, LF, yF, EF, VF, UF, ZF, pF, uF) {
+      if (FF == LF) {
+        if (EF < 8) {
+          const FF = BF(yF, EF, VF, UF);
+          yF = FF.c, EF = FF.lc
         }
-        let kk = Gk >> (Qk -= 8);
-        if (kk = new Uint8Array([kk])[0], Hk.value + kk > Jk) return null;
-        const mk = xk[Hk.value - 1];
-        for (; kk-- > 0;) xk[Hk.value++] = mk
+        let FF = yF >> (EF -= 8);
+        if (FF = new Uint8Array([FF])[0], pF.value + FF > uF) return null;
+        const LF = ZF[pF.value - 1];
+        for (; FF-- > 0;) ZF[pF.value++] = LF
       } else {
-        if (!(Hk.value < Jk)) return null;
-        xk[Hk.value++] = kk
+        if (!(pF.value < uF)) return null;
+        ZF[pF.value++] = FF
       }
       return {
-        c: Gk,
-        lc: Qk
+        c: yF,
+        lc: EF
       }
     }
-    const Wk = new Array(59);
+    const sF = new Array(59);
 
-    function Vk(kk, mk, Gk, Qk, hk, ck) {
-      const xk = mk;
-      let Hk = 0,
-        Jk = 0;
-      for (; Qk <= hk; Qk++) {
-        if (xk.value - mk.value > Gk) return;
-        let dk = tk(6, Hk, Jk, kk, xk);
-        const Zk = dk.l;
-        if (Hk = dk.c, Jk = dk.lc, ck[Qk] = Zk, Zk == lk) {
-          if (xk.value - mk.value > Gk) throw new Error("Error in HufUnpackEncTable");
-          dk = tk(8, Hk, Jk, kk, xk);
-          let Zk = dk.l + pk;
-          if (Hk = dk.c, Jk = dk.lc, Qk + Zk > hk + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; Zk--;) ck[Qk++] = 0;
-          Qk--
-        } else if (Zk >= gk) {
-          let kk = Zk - gk + 2;
-          if (Qk + kk > hk + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; kk--;) ck[Qk++] = 0;
-          Qk--
+    function SF(FF, LF, yF, EF, VF, UF) {
+      const ZF = LF;
+      let pF = 0,
+        uF = 0;
+      for (; EF <= VF; EF++) {
+        if (ZF.value - LF.value > yF) return;
+        let HF = zF(6, pF, uF, FF, ZF);
+        const NF = HF.l;
+        if (pF = HF.c, uF = HF.lc, UF[EF] = NF, NF == vF) {
+          if (ZF.value - LF.value > yF) throw new Error("Error in HufUnpackEncTable");
+          HF = zF(8, pF, uF, FF, ZF);
+          let NF = HF.l + QF;
+          if (pF = HF.c, uF = HF.lc, EF + NF > VF + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; NF--;) UF[EF++] = 0;
+          EF--
+        } else if (NF >= bF) {
+          let FF = NF - bF + 2;
+          if (EF + FF > VF + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; FF--;) UF[EF++] = 0;
+          EF--
         }
-      }! function(kk) {
-        for (let Gk = 0; Gk <= 58; ++Gk) Wk[Gk] = 0;
-        for (let Gk = 0; Gk < ek; ++Gk) Wk[kk[Gk]] += 1;
-        let mk = 0;
-        for (let Gk = 58; Gk > 0; --Gk) {
-          const kk = mk + Wk[Gk] >> 1;
-          Wk[Gk] = mk, mk = kk
+      }! function(FF) {
+        for (let yF = 0; yF <= 58; ++yF) sF[yF] = 0;
+        for (let yF = 0; yF < JF; ++yF) sF[FF[yF]] += 1;
+        let LF = 0;
+        for (let yF = 58; yF > 0; --yF) {
+          const FF = LF + sF[yF] >> 1;
+          sF[yF] = LF, LF = FF
         }
-        for (let Gk = 0; Gk < ek; ++Gk) {
-          const mk = kk[Gk];
-          mk > 0 && (kk[Gk] = mk | Wk[mk]++ << 6)
+        for (let yF = 0; yF < JF; ++yF) {
+          const LF = FF[yF];
+          LF > 0 && (FF[yF] = LF | sF[LF]++ << 6)
         }
-      }(ck)
+      }(UF)
     }
 
-    function zk(kk) {
-      return 63 & kk
+    function lF(FF) {
+      return 63 & FF
     }
 
-    function Ak(kk) {
-      return kk >> 6
+    function OF(FF) {
+      return FF >> 6
     }
 
-    function yk(kk, mk, Gk, Qk, hk, ck) {
-      const xk = Gk.value,
-        Hk = Lk(mk, Gk),
-        Jk = Lk(mk, Gk);
-      Gk.value += 4;
-      const dk = Lk(mk, Gk);
-      if (Gk.value += 4, Hk < 0 || Hk >= ek || Jk < 0 || Jk >= ek) throw new Error("Wrong HUF_ENCSIZE");
-      const Zk = new Array(ek),
-        jk = new Array(Xk);
-      ! function(kk) {
-        for (let mk = 0; mk < Xk; mk++) kk[mk] = {}, kk[mk].len = 0, kk[mk].lit = 0, kk[mk].p = null
-      }(jk);
-      if (Vk(kk, Gk, Qk - (Gk.value - xk), Hk, Jk, Zk), dk > 8 * (Qk - (Gk.value - xk))) throw new Error("Wrong hufUncompress");
-      ! function(kk, mk, Gk, Qk) {
-        for (; mk <= Gk; mk++) {
-          const Gk = Ak(kk[mk]),
-            hk = zk(kk[mk]);
-          if (Gk >> hk) throw new Error("Invalid table entry");
-          if (hk > nk) {
-            const kk = Qk[Gk >> hk - nk];
-            if (kk.len) throw new Error("Invalid table entry");
-            if (kk.lit++, kk.p) {
-              const mk = kk.p;
-              kk.p = new Array(kk.lit);
-              for (let Gk = 0; Gk < kk.lit - 1; ++Gk) kk.p[Gk] = mk[Gk]
-            } else kk.p = new Array(1);
-            kk.p[kk.lit - 1] = mk
-          } else if (hk) {
-            let kk = 0;
-            for (let ck = 1 << nk - hk; ck > 0; ck--) {
-              const ck = Qk[(Gk << nk - hk) + kk];
-              if (ck.len || ck.p) throw new Error("Invalid table entry");
-              ck.len = hk, ck.lit = mk, kk++
+    function jF(FF, LF, yF, EF, VF, UF) {
+      const ZF = yF.value,
+        pF = qF(LF, yF),
+        uF = qF(LF, yF);
+      yF.value += 4;
+      const HF = qF(LF, yF);
+      if (yF.value += 4, pF < 0 || pF >= JF || uF < 0 || uF >= JF) throw new Error("Wrong HUF_ENCSIZE");
+      const NF = new Array(JF),
+        rF = new Array(GF);
+      ! function(FF) {
+        for (let LF = 0; LF < GF; LF++) FF[LF] = {}, FF[LF].len = 0, FF[LF].lit = 0, FF[LF].p = null
+      }(rF);
+      if (SF(FF, yF, EF - (yF.value - ZF), pF, uF, NF), HF > 8 * (EF - (yF.value - ZF))) throw new Error("Wrong hufUncompress");
+      ! function(FF, LF, yF, EF) {
+        for (; LF <= yF; LF++) {
+          const yF = OF(FF[LF]),
+            VF = lF(FF[LF]);
+          if (yF >> VF) throw new Error("Invalid table entry");
+          if (VF > CF) {
+            const FF = EF[yF >> VF - CF];
+            if (FF.len) throw new Error("Invalid table entry");
+            if (FF.lit++, FF.p) {
+              const LF = FF.p;
+              FF.p = new Array(FF.lit);
+              for (let yF = 0; yF < FF.lit - 1; ++yF) FF.p[yF] = LF[yF]
+            } else FF.p = new Array(1);
+            FF.p[FF.lit - 1] = LF
+          } else if (VF) {
+            let FF = 0;
+            for (let UF = 1 << CF - VF; UF > 0; UF--) {
+              const UF = EF[(yF << CF - VF) + FF];
+              if (UF.len || UF.p) throw new Error("Invalid table entry");
+              UF.len = VF, UF.lit = LF, FF++
             }
           }
         }
-      }(Zk, Hk, Jk, jk),
-      function(kk, mk, Gk, Qk, hk, ck, xk, Hk, Jk) {
-        let dk = 0,
-          Zk = 0;
-        const jk = xk,
-          Mk = Math.trunc(Qk.value + (hk + 7) / 8);
-        for (; Qk.value < Mk;) {
-          let hk = Bk(dk, Zk, Gk, Qk);
-          for (dk = hk.c, Zk = hk.lc; Zk >= nk;) {
-            const xk = mk[dk >> Zk - nk & Uk];
-            if (xk.len) {
-              Zk -= xk.len;
-              const kk = Nk(xk.lit, ck, dk, Zk, Gk, Qk, Hk, Jk, jk);
-              kk && (dk = kk.c, Zk = kk.lc)
+      }(NF, pF, uF, rF),
+      function(FF, LF, yF, EF, VF, UF, ZF, pF, uF) {
+        let HF = 0,
+          NF = 0;
+        const rF = ZF,
+          AF = Math.trunc(EF.value + (VF + 7) / 8);
+        for (; EF.value < AF;) {
+          let VF = BF(HF, NF, yF, EF);
+          for (HF = VF.c, NF = VF.lc; NF >= CF;) {
+            const ZF = LF[HF >> NF - CF & eF];
+            if (ZF.len) {
+              NF -= ZF.len;
+              const FF = oF(ZF.lit, UF, HF, NF, yF, EF, pF, uF, rF);
+              FF && (HF = FF.c, NF = FF.lc)
             } else {
-              if (!xk.p) throw new Error("hufDecode issues");
-              let mk;
-              for (mk = 0; mk < xk.lit; mk++) {
-                const nk = zk(kk[xk.p[mk]]);
-                for (; Zk < nk && Qk.value < Mk;) hk = Bk(dk, Zk, Gk, Qk), dk = hk.c, Zk = hk.lc;
-                if (Zk >= nk && Ak(kk[xk.p[mk]]) == (dk >> Zk - nk & (1 << nk) - 1)) {
-                  Zk -= nk;
-                  const kk = Nk(xk.p[mk], ck, dk, Zk, Gk, Qk, Hk, Jk, jk);
-                  kk && (dk = kk.c, Zk = kk.lc);
+              if (!ZF.p) throw new Error("hufDecode issues");
+              let LF;
+              for (LF = 0; LF < ZF.lit; LF++) {
+                const CF = lF(FF[ZF.p[LF]]);
+                for (; NF < CF && EF.value < AF;) VF = BF(HF, NF, yF, EF), HF = VF.c, NF = VF.lc;
+                if (NF >= CF && OF(FF[ZF.p[LF]]) == (HF >> NF - CF & (1 << CF) - 1)) {
+                  NF -= CF;
+                  const FF = oF(ZF.p[LF], UF, HF, NF, yF, EF, pF, uF, rF);
+                  FF && (HF = FF.c, NF = FF.lc);
                   break
                 }
               }
-              if (mk == xk.lit) throw new Error("HufDecode issues")
+              if (LF == ZF.lit) throw new Error("HufDecode issues")
             }
           }
         }
-        const ek = 8 - hk & 7;
-        for (dk >>= ek, Zk -= ek; Zk > 0;) {
-          const kk = mk[dk << nk - Zk & Uk];
-          if (!kk.len) throw new Error("HufDecode issues");
+        const JF = 8 - VF & 7;
+        for (HF >>= JF, NF -= JF; NF > 0;) {
+          const FF = LF[HF << CF - NF & eF];
+          if (!FF.len) throw new Error("HufDecode issues");
           {
-            Zk -= kk.len;
-            const mk = Nk(kk.lit, ck, dk, Zk, Gk, Qk, Hk, Jk, jk);
-            mk && (dk = mk.c, Zk = mk.lc)
+            NF -= FF.len;
+            const LF = oF(FF.lit, UF, HF, NF, yF, EF, pF, uF, rF);
+            LF && (HF = LF.c, NF = LF.lc)
           }
         }
-      }(Zk, jk, kk, Gk, dk, Jk, ck, hk, {
+      }(NF, rF, FF, yF, HF, uF, UF, VF, {
         value: 0
       })
     }
 
-    function Fk(kk) {
-      return 65535 & kk
+    function YF(FF) {
+      return 65535 & FF
     }
 
-    function fk(kk) {
-      const mk = Fk(kk);
-      return mk > 32767 ? mk - 65536 : mk
+    function xF(FF) {
+      const LF = YF(FF);
+      return LF > 32767 ? LF - 65536 : LF
     }
 
-    function rk(kk, mk) {
-      const Gk = fk(kk),
-        Qk = fk(mk),
-        hk = Gk + (1 & Qk) + (Qk >> 1);
+    function TF(FF, LF) {
+      const yF = xF(FF),
+        EF = xF(LF),
+        VF = yF + (1 & EF) + (EF >> 1);
       return {
-        a: hk,
-        b: hk - Qk
+        a: VF,
+        b: VF - EF
       }
     }
 
-    function sk(kk, mk) {
-      const Gk = Fk(kk),
-        Qk = Fk(mk),
-        hk = Gk - (Qk >> 1) & bk;
+    function iF(FF, LF) {
+      const yF = YF(FF),
+        EF = YF(LF),
+        VF = yF - (EF >> 1) & hF;
       return {
-        a: Qk + hk - Kk & bk,
-        b: hk
+        a: EF + VF - mF & hF,
+        b: VF
       }
     }
 
-    function km(kk, mk, Gk, Qk, hk, ck, xk) {
-      const Hk = xk < 16384,
-        Jk = Gk > hk ? hk : Gk;
-      let dk, Zk, jk = 1;
-      for (; jk <= Jk;) jk <<= 1;
-      for (jk >>= 1, dk = jk, jk >>= 1; jk >= 1;) {
-        Zk = 0;
-        const xk = Zk + ck * (hk - dk),
-          Jk = ck * jk,
-          Mk = ck * dk,
-          nk = Qk * jk,
-          ek = Qk * dk;
-        let Xk, Uk, gk, lk;
-        for (; Zk <= xk; Zk += Mk) {
-          let hk = Zk;
-          const ck = Zk + Qk * (Gk - dk);
-          for (; hk <= ck; hk += ek) {
-            const Gk = hk + nk,
-              Qk = hk + Jk,
-              ck = Qk + nk;
-            if (Hk) {
-              let xk = rk(kk[hk + mk], kk[Qk + mk]);
-              Xk = xk.a, gk = xk.b, xk = rk(kk[Gk + mk], kk[ck + mk]), Uk = xk.a, lk = xk.b, xk = rk(Xk, Uk), kk[hk + mk] = xk.a, kk[Gk + mk] = xk.b, xk = rk(gk, lk), kk[Qk + mk] = xk.a, kk[ck + mk] = xk.b
+    function dF(FF, LF, yF, EF, VF, UF, ZF) {
+      const pF = ZF < 16384,
+        uF = yF > VF ? VF : yF;
+      let HF, NF, rF = 1;
+      for (; rF <= uF;) rF <<= 1;
+      for (rF >>= 1, HF = rF, rF >>= 1; rF >= 1;) {
+        NF = 0;
+        const ZF = NF + UF * (VF - HF),
+          uF = UF * rF,
+          AF = UF * HF,
+          CF = EF * rF,
+          JF = EF * HF;
+        let GF, eF, bF, vF;
+        for (; NF <= ZF; NF += AF) {
+          let VF = NF;
+          const UF = NF + EF * (yF - HF);
+          for (; VF <= UF; VF += JF) {
+            const yF = VF + CF,
+              EF = VF + uF,
+              UF = EF + CF;
+            if (pF) {
+              let ZF = TF(FF[VF + LF], FF[EF + LF]);
+              GF = ZF.a, bF = ZF.b, ZF = TF(FF[yF + LF], FF[UF + LF]), eF = ZF.a, vF = ZF.b, ZF = TF(GF, eF), FF[VF + LF] = ZF.a, FF[yF + LF] = ZF.b, ZF = TF(bF, vF), FF[EF + LF] = ZF.a, FF[UF + LF] = ZF.b
             } else {
-              let xk = sk(kk[hk + mk], kk[Qk + mk]);
-              Xk = xk.a, gk = xk.b, xk = sk(kk[Gk + mk], kk[ck + mk]), Uk = xk.a, lk = xk.b, xk = sk(Xk, Uk), kk[hk + mk] = xk.a, kk[Gk + mk] = xk.b, xk = sk(gk, lk), kk[Qk + mk] = xk.a, kk[ck + mk] = xk.b
+              let ZF = iF(FF[VF + LF], FF[EF + LF]);
+              GF = ZF.a, bF = ZF.b, ZF = iF(FF[yF + LF], FF[UF + LF]), eF = ZF.a, vF = ZF.b, ZF = iF(GF, eF), FF[VF + LF] = ZF.a, FF[yF + LF] = ZF.b, ZF = iF(bF, vF), FF[EF + LF] = ZF.a, FF[UF + LF] = ZF.b
             }
           }
-          if (Gk & jk) {
-            const Gk = hk + Jk;
-            let Qk;
-            Qk = Hk ? rk(kk[hk + mk], kk[Gk + mk]) : sk(kk[hk + mk], kk[Gk + mk]), Xk = Qk.a, kk[Gk + mk] = Qk.b, kk[hk + mk] = Xk
+          if (yF & rF) {
+            const yF = VF + uF;
+            let EF;
+            EF = pF ? TF(FF[VF + LF], FF[yF + LF]) : iF(FF[VF + LF], FF[yF + LF]), GF = EF.a, FF[yF + LF] = EF.b, FF[VF + LF] = GF
           }
         }
-        if (hk & jk) {
-          let hk = Zk;
-          const ck = Zk + Qk * (Gk - dk);
-          for (; hk <= ck; hk += ek) {
-            const Gk = hk + nk;
-            let Qk;
-            Qk = Hk ? rk(kk[hk + mk], kk[Gk + mk]) : sk(kk[hk + mk], kk[Gk + mk]), Xk = Qk.a, kk[Gk + mk] = Qk.b, kk[hk + mk] = Xk
+        if (VF & rF) {
+          let VF = NF;
+          const UF = NF + EF * (yF - HF);
+          for (; VF <= UF; VF += JF) {
+            const yF = VF + CF;
+            let EF;
+            EF = pF ? TF(FF[VF + LF], FF[yF + LF]) : iF(FF[VF + LF], FF[yF + LF]), GF = EF.a, FF[yF + LF] = EF.b, FF[VF + LF] = GF
           }
         }
-        dk = jk, jk >>= 1
+        HF = rF, rF >>= 1
       }
-      return Zk
+      return NF
     }
 
-    function mm(kk) {
-      return new DataView(kk.array.buffer, kk.offset.value, kk.size)
+    function FL(FF) {
+      return new DataView(FF.array.buffer, FF.offset.value, FF.size)
     }
 
-    function Gm(kk) {
-      const mk = kk.viewer.buffer.slice(kk.offset.value, kk.offset.value + kk.size),
-        Gk = new Uint8Array(function(kk) {
-          let mk = kk.byteLength;
-          const Gk = [];
-          let Qk = 0;
-          const hk = new DataView(kk);
-          for (; mk > 0;) {
-            const kk = hk.getInt8(Qk++);
-            if (kk < 0) {
-              const ck = -kk;
-              mk -= ck + 1;
-              for (let kk = 0; kk < ck; kk++) Gk.push(hk.getUint8(Qk++))
+    function LL(FF) {
+      const LF = FF.viewer.buffer.slice(FF.offset.value, FF.offset.value + FF.size),
+        yF = new Uint8Array(function(FF) {
+          let LF = FF.byteLength;
+          const yF = [];
+          let EF = 0;
+          const VF = new DataView(FF);
+          for (; LF > 0;) {
+            const FF = VF.getInt8(EF++);
+            if (FF < 0) {
+              const UF = -FF;
+              LF -= UF + 1;
+              for (let FF = 0; FF < UF; FF++) yF.push(VF.getUint8(EF++))
             } else {
-              const ck = kk;
-              mk -= 2;
-              const xk = hk.getUint8(Qk++);
-              for (let kk = 0; kk < ck + 1; kk++) Gk.push(xk)
+              const UF = FF;
+              LF -= 2;
+              const ZF = VF.getUint8(EF++);
+              for (let FF = 0; FF < UF + 1; FF++) yF.push(ZF)
             }
           }
-          return Gk
-        }(mk)),
-        Qk = new Uint8Array(Gk.length);
-      return wk(Gk), Ek(Gk, Qk), new DataView(Qk.buffer)
+          return yF
+        }(LF)),
+        EF = new Uint8Array(yF.length);
+      return DF(yF), WF(yF, EF), new DataView(EF.buffer)
     }
 
-    function Qm(kk) {
-      const mk = kk.array.slice(kk.offset.value, kk.offset.value + kk.size),
-        Gk = fflate.unzlibSync(mk),
-        Qk = new Uint8Array(Gk.length);
-      return wk(Gk), Ek(Gk, Qk), new DataView(Qk.buffer)
+    function yL(FF) {
+      const LF = FF.array.slice(FF.offset.value, FF.offset.value + FF.size),
+        yF = fflate.unzlibSync(LF),
+        EF = new Uint8Array(yF.length);
+      return DF(yF), WF(yF, EF), new DataView(EF.buffer)
     }
 
-    function hm(kk) {
-      const mk = kk.array.slice(kk.offset.value, kk.offset.value + kk.size),
-        Gk = fflate.unzlibSync(mk),
-        Qk = kk.lines * kk.channels * kk.width,
-        hk = 1 == kk.type ? new Uint16Array(Qk) : new Uint32Array(Qk);
-      let ck = 0,
-        xk = 0;
-      const Hk = new Array(4);
-      for (let Jk = 0; Jk < kk.lines; Jk++)
-        for (let mk = 0; mk < kk.channels; mk++) {
-          let mk = 0;
-          switch (kk.type) {
+    function EL(FF) {
+      const LF = FF.array.slice(FF.offset.value, FF.offset.value + FF.size),
+        yF = fflate.unzlibSync(LF),
+        EF = FF.lines * FF.channels * FF.width,
+        VF = 1 == FF.type ? new Uint16Array(EF) : new Uint32Array(EF);
+      let UF = 0,
+        ZF = 0;
+      const pF = new Array(4);
+      for (let uF = 0; uF < FF.lines; uF++)
+        for (let LF = 0; LF < FF.channels; LF++) {
+          let LF = 0;
+          switch (FF.type) {
             case 1:
-              Hk[0] = ck, Hk[1] = Hk[0] + kk.width, ck = Hk[1] + kk.width;
-              for (let Qk = 0; Qk < kk.width; ++Qk) {
-                mk += Gk[Hk[0]++] << 8 | Gk[Hk[1]++], hk[xk] = mk, xk++
+              pF[0] = UF, pF[1] = pF[0] + FF.width, UF = pF[1] + FF.width;
+              for (let EF = 0; EF < FF.width; ++EF) {
+                LF += yF[pF[0]++] << 8 | yF[pF[1]++], VF[ZF] = LF, ZF++
               }
               break;
             case 2:
-              Hk[0] = ck, Hk[1] = Hk[0] + kk.width, Hk[2] = Hk[1] + kk.width, ck = Hk[2] + kk.width;
-              for (let Qk = 0; Qk < kk.width; ++Qk) {
-                mk += Gk[Hk[0]++] << 24 | Gk[Hk[1]++] << 16 | Gk[Hk[2]++] << 8, hk[xk] = mk, xk++
+              pF[0] = UF, pF[1] = pF[0] + FF.width, pF[2] = pF[1] + FF.width, UF = pF[2] + FF.width;
+              for (let EF = 0; EF < FF.width; ++EF) {
+                LF += yF[pF[0]++] << 24 | yF[pF[1]++] << 16 | yF[pF[2]++] << 8, VF[ZF] = LF, ZF++
               }
           }
         }
-      return new DataView(hk.buffer)
+      return new DataView(VF.buffer)
     }
 
-    function cm(kk) {
-      const mk = kk.viewer,
-        Gk = {
-          value: kk.offset.value
+    function VL(FF) {
+      const LF = FF.viewer,
+        yF = {
+          value: FF.offset.value
         },
-        Qk = new Uint16Array(kk.width * kk.scanlineBlockSize * (kk.channels * kk.type)),
-        hk = new Uint8Array(Mk);
-      let ck = 0;
-      const xk = new Array(kk.channels);
-      for (let dk = 0; dk < kk.channels; dk++) xk[dk] = {}, xk[dk].start = ck, xk[dk].end = xk[dk].start, xk[dk].nx = kk.width, xk[dk].ny = kk.lines, xk[dk].size = kk.type, ck += xk[dk].nx * xk[dk].ny * xk[dk].size;
-      const Hk = Ik(mk, Gk),
-        Jk = Ik(mk, Gk);
-      if (Jk >= Mk) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
-      if (Hk <= Jk)
-        for (let dk = 0; dk < Jk - Hk + 1; dk++) hk[dk + Hk] = ik(mk, Gk);
-      const Zk = new Uint16Array(jk),
-        nk = function(kk, mk) {
-          let Gk = 0;
-          for (let hk = 0; hk < jk; ++hk)(0 == hk || kk[hk >> 3] & 1 << (7 & hk)) && (mk[Gk++] = hk);
-          const Qk = Gk - 1;
-          for (; Gk < jk;) mk[Gk++] = 0;
-          return Qk
-        }(hk, Zk),
-        ek = Lk(mk, Gk);
-      yk(kk.array, mk, Gk, ek, Qk, ck);
-      for (let dk = 0; dk < kk.channels; ++dk) {
-        const kk = xk[dk];
-        for (let mk = 0; mk < xk[dk].size; ++mk) km(Qk, kk.start + mk, kk.nx, kk.size, kk.ny, kk.nx * kk.size, nk)
-      }! function(kk, mk, Gk) {
-        for (let Qk = 0; Qk < Gk; ++Qk) mk[Qk] = kk[mk[Qk]]
-      }(Zk, Qk, ck);
-      let Xk = 0;
-      const Uk = new Uint8Array(Qk.buffer.byteLength);
-      for (let jk = 0; jk < kk.lines; jk++)
-        for (let mk = 0; mk < kk.channels; mk++) {
-          const kk = xk[mk],
-            Gk = kk.nx * kk.size,
-            hk = new Uint8Array(Qk.buffer, kk.end * dk, Gk * dk);
-          Uk.set(hk, Xk), Xk += Gk * dk, kk.end += Gk
+        EF = new Uint16Array(FF.width * FF.scanlineBlockSize * (FF.channels * FF.type)),
+        VF = new Uint8Array(AF);
+      let UF = 0;
+      const ZF = new Array(FF.channels);
+      for (let HF = 0; HF < FF.channels; HF++) ZF[HF] = {}, ZF[HF].start = UF, ZF[HF].end = ZF[HF].start, ZF[HF].nx = FF.width, ZF[HF].ny = FF.lines, ZF[HF].size = FF.type, UF += ZF[HF].nx * ZF[HF].ny * ZF[HF].size;
+      const pF = fF(LF, yF),
+        uF = fF(LF, yF);
+      if (uF >= AF) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
+      if (pF <= uF)
+        for (let HF = 0; HF < uF - pF + 1; HF++) VF[HF + pF] = gF(LF, yF);
+      const NF = new Uint16Array(rF),
+        CF = function(FF, LF) {
+          let yF = 0;
+          for (let VF = 0; VF < rF; ++VF)(0 == VF || FF[VF >> 3] & 1 << (7 & VF)) && (LF[yF++] = VF);
+          const EF = yF - 1;
+          for (; yF < rF;) LF[yF++] = 0;
+          return EF
+        }(VF, NF),
+        JF = qF(LF, yF);
+      jF(FF.array, LF, yF, JF, EF, UF);
+      for (let HF = 0; HF < FF.channels; ++HF) {
+        const FF = ZF[HF];
+        for (let LF = 0; LF < ZF[HF].size; ++LF) dF(EF, FF.start + LF, FF.nx, FF.size, FF.ny, FF.nx * FF.size, CF)
+      }! function(FF, LF, yF) {
+        for (let EF = 0; EF < yF; ++EF) LF[EF] = FF[LF[EF]]
+      }(NF, EF, UF);
+      let GF = 0;
+      const eF = new Uint8Array(EF.buffer.byteLength);
+      for (let rF = 0; rF < FF.lines; rF++)
+        for (let LF = 0; LF < FF.channels; LF++) {
+          const FF = ZF[LF],
+            yF = FF.nx * FF.size,
+            VF = new Uint8Array(EF.buffer, FF.end * HF, yF * HF);
+          eF.set(VF, GF), GF += yF * HF, FF.end += yF
         }
-      return new DataView(Uk.buffer)
+      return new DataView(eF.buffer)
     }
-    var xm, Hm = Gk(43628);
-    ! function(kk) {
-      kk[kk.Float = 0] = "Float", kk[kk.HalfFloat = 1] = "HalfFloat"
-    }(xm || (xm = {}));
-    class Jm {}
-    async function dm(kk, mk, Gk, Qk) {
-      const hk = {
+    var UL, ZL = yF(43680);
+    ! function(FF) {
+      FF[FF.Float = 0] = "Float", FF[FF.HalfFloat = 1] = "HalfFloat"
+    }(UL || (UL = {}));
+    class pL {}
+    async function uL(FF, LF, yF, EF) {
+      const VF = {
         size: 0,
-        viewer: mk,
-        array: new Uint8Array(mk.buffer),
-        offset: Gk,
-        width: kk.dataWindow.xMax - kk.dataWindow.xMin + 1,
-        height: kk.dataWindow.yMax - kk.dataWindow.yMin + 1,
-        channels: kk.channels.length,
+        viewer: LF,
+        array: new Uint8Array(LF.buffer),
+        offset: yF,
+        width: FF.dataWindow.xMax - FF.dataWindow.xMin + 1,
+        height: FF.dataWindow.yMax - FF.dataWindow.yMin + 1,
+        channels: FF.channels.length,
         channelLineOffsets: {},
         scanOrder: () => 0,
         bytesPerLine: 0,
@@ -595,174 +595,174 @@ export const modules = {
         linearSpace: !1,
         textureType: 0
       };
-      switch (kk.compression) {
-        case qk.NO_COMPRESSION:
-          hk.lines = 1, hk.uncompress = mm;
+      switch (FF.compression) {
+        case MF.NO_COMPRESSION:
+          VF.lines = 1, VF.uncompress = FL;
           break;
-        case qk.RLE_COMPRESSION:
-          hk.lines = 1, hk.uncompress = Gm;
+        case MF.RLE_COMPRESSION:
+          VF.lines = 1, VF.uncompress = LL;
           break;
-        case qk.ZIPS_COMPRESSION:
-          hk.lines = 1, hk.uncompress = Qm, await Hm.f.LoadScriptAsync(Jm.FFLATEUrl);
+        case MF.ZIPS_COMPRESSION:
+          VF.lines = 1, VF.uncompress = yL, await ZL.f.LoadScriptAsync(pL.FFLATEUrl);
           break;
-        case qk.ZIP_COMPRESSION:
-          hk.lines = 16, hk.uncompress = Qm, await Hm.f.LoadScriptAsync(Jm.FFLATEUrl);
+        case MF.ZIP_COMPRESSION:
+          VF.lines = 16, VF.uncompress = yL, await ZL.f.LoadScriptAsync(pL.FFLATEUrl);
           break;
-        case qk.PIZ_COMPRESSION:
-          hk.lines = 32, hk.uncompress = cm;
+        case MF.PIZ_COMPRESSION:
+          VF.lines = 32, VF.uncompress = VL;
           break;
-        case qk.PXR24_COMPRESSION:
-          hk.lines = 16, hk.uncompress = hm, await Hm.f.LoadScriptAsync(Jm.FFLATEUrl);
+        case MF.PXR24_COMPRESSION:
+          VF.lines = 16, VF.uncompress = EL, await ZL.f.LoadScriptAsync(pL.FFLATEUrl);
           break;
         default:
-          throw new Error(qk[kk.compression] + " is unsupported")
+          throw new Error(MF[FF.compression] + " is unsupported")
       }
-      hk.scanlineBlockSize = hk.lines;
-      const ck = {};
-      for (const Hk of kk.channels) switch (Hk.name) {
+      VF.scanlineBlockSize = VF.lines;
+      const UF = {};
+      for (const pF of FF.channels) switch (pF.name) {
         case "R":
         case "G":
         case "B":
         case "A":
         case "Y":
-          ck[Hk.name] = !0, hk.type = Hk.pixelType
+          UF[pF.name] = !0, VF.type = pF.pixelType
       }
-      let xk = !1;
-      if (ck.R && ck.G && ck.B && ck.A) hk.outputChannels = 4, hk.decodeChannels = {
+      let ZF = !1;
+      if (UF.R && UF.G && UF.B && UF.A) VF.outputChannels = 4, VF.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (ck.R && ck.G && ck.B) xk = !0, hk.outputChannels = 4, hk.decodeChannels = {
+      else if (UF.R && UF.G && UF.B) ZF = !0, VF.outputChannels = 4, VF.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (ck.R && ck.G) hk.outputChannels = 2, hk.decodeChannels = {
+      else if (UF.R && UF.G) VF.outputChannels = 2, VF.decodeChannels = {
         R: 0,
         G: 1
       };
-      else if (ck.R) hk.outputChannels = 1, hk.decodeChannels = {
+      else if (UF.R) VF.outputChannels = 1, VF.decodeChannels = {
         R: 0
       };
       else {
-        if (!ck.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
-        hk.outputChannels = 1, hk.decodeChannels = {
+        if (!UF.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
+        VF.outputChannels = 1, VF.decodeChannels = {
           Y: 0
         }
       }
-      if (1 === hk.type) switch (Qk) {
-        case xm.Float:
-          hk.getter = uk, hk.inputSize = dk;
+      if (1 === VF.type) switch (EF) {
+        case UL.Float:
+          VF.getter = PF, VF.inputSize = HF;
           break;
-        case xm.HalfFloat:
-          hk.getter = Ik, hk.inputSize = dk
+        case UL.HalfFloat:
+          VF.getter = fF, VF.inputSize = HF
       } else {
-        if (2 !== hk.type) throw new Error("Unsupported pixelType " + hk.type + " for " + kk.compression);
-        switch (Qk) {
-          case xm.Float:
-            hk.getter = Sk, hk.inputSize = Hk;
+        if (2 !== VF.type) throw new Error("Unsupported pixelType " + VF.type + " for " + FF.compression);
+        switch (EF) {
+          case UL.Float:
+            VF.getter = kF, VF.inputSize = pF;
             break;
-          case xm.HalfFloat:
-            hk.getter = Dk, hk.inputSize = Hk
+          case UL.HalfFloat:
+            VF.getter = nF, VF.inputSize = pF
         }
       }
-      hk.blockCount = hk.height / hk.scanlineBlockSize;
-      for (let Hk = 0; Hk < hk.blockCount; Hk++) vk(mk, Gk);
-      const Jk = hk.width * hk.height * hk.outputChannels;
-      switch (Qk) {
-        case xm.Float:
-          hk.byteArray = new Float32Array(Jk), hk.textureType = 1, xk && hk.byteArray.fill(1, 0, Jk);
+      VF.blockCount = VF.height / VF.scanlineBlockSize;
+      for (let pF = 0; pF < VF.blockCount; pF++) XF(LF, yF);
+      const uF = VF.width * VF.height * VF.outputChannels;
+      switch (EF) {
+        case UL.Float:
+          VF.byteArray = new Float32Array(uF), VF.textureType = 1, ZF && VF.byteArray.fill(1, 0, uF);
           break;
-        case xm.HalfFloat:
-          hk.byteArray = new Uint16Array(Jk), hk.textureType = 2, xk && hk.byteArray.fill(15360, 0, Jk);
+        case UL.HalfFloat:
+          VF.byteArray = new Uint16Array(uF), VF.textureType = 2, ZF && VF.byteArray.fill(15360, 0, uF);
           break;
         default:
-          throw new Error("Unsupported type: " + Qk)
+          throw new Error("Unsupported type: " + EF)
       }
-      let Zk = 0;
-      for (const Hk of kk.channels) void 0 !== hk.decodeChannels[Hk.name] && (hk.channelLineOffsets[Hk.name] = Zk * hk.width), Zk += 2 * Hk.pixelType;
-      return hk.bytesPerLine = hk.width * Zk, hk.outLineWidth = hk.width * hk.outputChannels, "INCREASING_Y" === kk.lineOrder ? hk.scanOrder = kk => kk : hk.scanOrder = kk => hk.height - 1 - kk, 4 == hk.outputChannels ? (hk.format = 5, hk.linearSpace = !0) : (hk.format = 6, hk.linearSpace = !1), hk
+      let NF = 0;
+      for (const pF of FF.channels) void 0 !== VF.decodeChannels[pF.name] && (VF.channelLineOffsets[pF.name] = NF * VF.width), NF += 2 * pF.pixelType;
+      return VF.bytesPerLine = VF.width * NF, VF.outLineWidth = VF.width * VF.outputChannels, "INCREASING_Y" === FF.lineOrder ? VF.scanOrder = FF => FF : VF.scanOrder = FF => VF.height - 1 - FF, 4 == VF.outputChannels ? (VF.format = 5, VF.linearSpace = !0) : (VF.format = 6, VF.linearSpace = !1), VF
     }
 
-    function Zm(kk, mk, Gk, Qk) {
-      const hk = {
+    function HL(FF, LF, yF, EF) {
+      const VF = {
         value: 0
       };
-      for (let ck = 0; ck < kk.height / kk.scanlineBlockSize; ck++) {
-        const xk = Pk(Gk, Qk) - mk.dataWindow.yMin;
-        kk.size = Lk(Gk, Qk), kk.lines = xk + kk.scanlineBlockSize > kk.height ? kk.height - xk : kk.scanlineBlockSize;
-        const Hk = kk.size < kk.lines * kk.bytesPerLine && kk.uncompress ? kk.uncompress(kk) : mm(kk);
-        Qk.value += kk.size;
-        for (let Gk = 0; Gk < kk.scanlineBlockSize; Gk++) {
-          const Qk = ck * kk.scanlineBlockSize,
-            xk = Gk + kk.scanOrder(Qk);
-          if (xk >= kk.height) continue;
-          const Jk = Gk * kk.bytesPerLine,
-            dk = (kk.height - 1 - xk) * kk.outLineWidth;
-          for (let Gk = 0; Gk < kk.channels; Gk++) {
-            const Qk = mk.channels[Gk].name,
-              ck = kk.channelLineOffsets[Qk],
-              xk = kk.decodeChannels[Qk];
-            if (void 0 !== xk) {
-              hk.value = Jk + ck;
-              for (let mk = 0; mk < kk.width; mk++) {
-                const Gk = dk + mk * kk.outputChannels + xk;
-                kk.byteArray && (kk.byteArray[Gk] = kk.getter(Hk, hk))
+      for (let UF = 0; UF < FF.height / FF.scanlineBlockSize; UF++) {
+        const ZF = RF(yF, EF) - LF.dataWindow.yMin;
+        FF.size = qF(yF, EF), FF.lines = ZF + FF.scanlineBlockSize > FF.height ? FF.height - ZF : FF.scanlineBlockSize;
+        const pF = FF.size < FF.lines * FF.bytesPerLine && FF.uncompress ? FF.uncompress(FF) : FL(FF);
+        EF.value += FF.size;
+        for (let yF = 0; yF < FF.scanlineBlockSize; yF++) {
+          const EF = UF * FF.scanlineBlockSize,
+            ZF = yF + FF.scanOrder(EF);
+          if (ZF >= FF.height) continue;
+          const uF = yF * FF.bytesPerLine,
+            HF = (FF.height - 1 - ZF) * FF.outLineWidth;
+          for (let yF = 0; yF < FF.channels; yF++) {
+            const EF = LF.channels[yF].name,
+              UF = FF.channelLineOffsets[EF],
+              ZF = FF.decodeChannels[EF];
+            if (void 0 !== ZF) {
+              VF.value = uF + UF;
+              for (let LF = 0; LF < FF.width; LF++) {
+                const yF = HF + LF * FF.outputChannels + ZF;
+                FF.byteArray && (FF.byteArray[yF] = FF.getter(pF, VF))
               }
             }
           }
         }
       }
     }
-    Jm.DefaultOutputType = xm.HalfFloat, Jm.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
-    class jm {
+    pL.DefaultOutputType = UL.HalfFloat, pL.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
+    class NL {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(kk, mk, Gk, Qk, hk) {
+      loadCubeData(FF, LF, yF, EF, VF) {
         throw ".exr not supported in Cube."
       }
-      loadData(kk, mk, Gk) {
-        const hk = new DataView(kk.buffer),
-          ck = {
+      loadData(FF, LF, yF) {
+        const VF = new DataView(FF.buffer),
+          UF = {
             value: 0
           },
-          xk = Ok(hk, ck);
-        dm(xk, hk, ck, Jm.DefaultOutputType).then((kk => {
-          Zm(kk, xk, hk, ck);
-          const Qk = xk.dataWindow.xMax - xk.dataWindow.xMin + 1,
-            Hk = xk.dataWindow.yMax - xk.dataWindow.yMin + 1;
-          Gk(Qk, Hk, mk.generateMipMaps, !1, (() => {
-            const Gk = mk.rU();
-            mk.format = xk.format, mk.type = kk.textureType, mk.invertY = !1, mk._gammaSpace = !xk.linearSpace, kk.byteArray && Gk._uploadDataToTextureDirectly(mk, kk.byteArray, 0, 0, void 0, !0)
+          ZF = cF(VF, UF);
+        uL(ZF, VF, UF, pL.DefaultOutputType).then((FF => {
+          HL(FF, ZF, VF, UF);
+          const EF = ZF.dataWindow.xMax - ZF.dataWindow.xMin + 1,
+            pF = ZF.dataWindow.yMax - ZF.dataWindow.yMin + 1;
+          yF(EF, pF, LF.generateMipMaps, !1, (() => {
+            const yF = LF.pG();
+            LF.format = ZF.format, LF.type = FF.textureType, LF.invertY = !1, LF._gammaSpace = !ZF.linearSpace, FF.byteArray && yF._uploadDataToTextureDirectly(LF, FF.byteArray, 0, 0, void 0, !0)
           }))
-        })).catch((kk => {
-          Qk.c.Error("Failed to load EXR texture: ", kk)
+        })).catch((FF => {
+          EF.b.Error("Failed to load EXR texture: ", FF)
         }))
       }
     }
-    async function Mm(kk) {
-      const mk = new DataView(kk),
-        Gk = {
+    async function rL(FF) {
+      const LF = new DataView(FF),
+        yF = {
           value: 0
         },
-        hk = Ok(mk, Gk);
+        VF = cF(LF, yF);
       try {
-        const kk = await dm(hk, mk, Gk, xm.Float);
-        return Zm(kk, hk, mk, Gk), kk.byteArray ? {
-          width: hk.dataWindow.xMax - hk.dataWindow.xMin + 1,
-          height: hk.dataWindow.yMax - hk.dataWindow.yMin + 1,
-          data: new Float32Array(kk.byteArray)
-        } : (Qk.c.Error("Failed to decode EXR data: No byte array available."), {
+        const FF = await uL(VF, LF, yF, UL.Float);
+        return HL(FF, VF, LF, yF), FF.byteArray ? {
+          width: VF.dataWindow.xMax - VF.dataWindow.xMin + 1,
+          height: VF.dataWindow.yMax - VF.dataWindow.yMin + 1,
+          data: new Float32Array(FF.byteArray)
+        } : (EF.b.Error("Failed to decode EXR data: No byte array available."), {
           width: 0,
           height: 0,
           data: null
         })
-      } catch (ck) {
-        Qk.c.Error("Failed to load EXR data: ", ck)
+      } catch (UF) {
+        EF.b.Error("Failed to load EXR data: ", UF)
       }
       return {
         width: 0,
@@ -773,4 +773,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

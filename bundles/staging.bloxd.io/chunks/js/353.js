@@ -1,29 +1,29 @@
 export const id = 353;
 export const ids = [353];
 export const modules = {
-  45180: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      RESET_AFTER_PICK_MS: () => Rk,
-      WEBGPU_OFF_RESET_SKIP_VALUES: () => Xk,
-      chromiumMajorOf: () => lk,
-      pageGpuClass: () => pk,
-      resetStaleWebGpuOff: () => Ck,
-      scheduleWebGpuOffReset: () => Lk,
-      webGpuOffResetSkip: () => gk
+  45324: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      RESET_AFTER_PICK_MS: () => aF,
+      WEBGPU_OFF_RESET_SKIP_VALUES: () => GF,
+      chromiumMajorOf: () => vF,
+      pageGpuClass: () => QF,
+      resetStaleWebGpuOff: () => wF,
+      scheduleWebGpuOffReset: () => qF,
+      webGpuOffResetSkip: () => bF
     });
-    var Qk = Gk(439),
-      hk = Gk(2194),
-      ck = Gk(939),
-      xk = Gk(110),
-      Hk = Gk(822),
-      Jk = Gk(799),
-      dk = Gk(802),
-      Zk = Gk(39),
-      jk = Gk(787),
-      Mk = Gk(1024),
-      nk = Gk(1015),
-      ek = Gk(41625);
-    const Xk = {
+    var EF = yF(430),
+      VF = yF(2266),
+      UF = yF(905),
+      ZF = yF(104),
+      pF = yF(784),
+      uF = yF(747),
+      HF = yF(752),
+      NF = yF(36),
+      rF = yF(740),
+      AF = yF(986),
+      CF = yF(979),
+      JF = yF(41748);
+    const GF = {
         override: "skip:override",
         webgl_holdback: "skip:webgl_holdback",
         ios: "skip:ios",
@@ -32,128 +32,128 @@ export const modules = {
         old_intel: "skip:old_intel",
         gpu_class_verdict: "skip:gpu_class_verdict",
         webgl_family: "skip:webgl_family",
-        CZ: "skip:gpu_class",
+        LN: "skip:gpu_class",
         windows_intel_unprobed: "skip:windows_intel_unprobed",
         windows_qualcomm: "skip:windows_qualcomm",
         vega_igpu: "skip:vega_igpu",
         unread: "skip:unread"
       },
-      Uk = 134;
+      eF = 134;
 
-    function gk(kk) {
-      if (kk.override()) return "override";
-      if (kk.heldBack()) return "webgl_holdback";
-      const mk = kk.os();
-      if ("ios" === mk) return "ios";
-      if ("windows" === mk) {
-        const mk = kk.chromiumMajor();
-        if (null !== mk && mk <= Uk) return "win_old_chromium"
+    function bF(FF) {
+      if (FF.override()) return "override";
+      if (FF.heldBack()) return "webgl_holdback";
+      const LF = FF.os();
+      if ("ios" === LF) return "ios";
+      if ("windows" === LF) {
+        const LF = FF.chromiumMajor();
+        if (null !== LF && LF <= eF) return "win_old_chromium"
       }
-      if (!0 === kk.stored(jk.J)) return "intel_gen9";
-      const Gk = kk.stored(jk.L);
-      if (!0 === Gk || kk.oldIntelSeen()) return "old_intel";
-      const Qk = kk.stored(jk.F);
-      if ("string" === typeof Qk || !0 === Qk) return "gpu_class_verdict";
-      if (!0 === kk.stored(jk.P)) return "webgl_family";
-      const hk = kk.gpuClass();
-      if (null === hk) return "unknown";
-      if (ek.j.has(hk) || "android_qualcomm" === hk && kk.androidApp()) return "CZ";
-      if ("windows_intel_unknown" === hk && !1 !== Gk) return "windows_intel_unprobed";
-      if ("windows" === mk && ("other" === hk || "windows_amd" === hk)) {
-        const mk = kk.gpuNames();
-        if (null === mk) return "unknown";
-        if ("other" === hk && "qualcomm" === (0, xk.normaliseGpuVendor)(mk.vendor)) return "windows_qualcomm";
-        const Gk = (0, ck.m)(mk.renderer);
-        if ("windows_amd" === hk && void 0 !== Gk && ek.h.has(Gk)) return "vega_igpu"
+      if (!0 === FF.stored(rF.G)) return "intel_gen9";
+      const yF = FF.stored(rF.H);
+      if (!0 === yF || FF.oldIntelSeen()) return "old_intel";
+      const EF = FF.stored(rF.F);
+      if ("string" === typeof EF || !0 === EF) return "gpu_class_verdict";
+      if (!0 === FF.stored(rF.N)) return "webgl_family";
+      const VF = FF.gpuClass();
+      if (null === VF) return "unknown";
+      if (JF.g.has(VF) || "android_qualcomm" === VF && FF.androidApp()) return "LN";
+      if ("windows_intel_unknown" === VF && !1 !== yF) return "windows_intel_unprobed";
+      if ("windows" === LF && ("other" === VF || "windows_amd" === VF)) {
+        const LF = FF.gpuNames();
+        if (null === LF) return "unknown";
+        if ("other" === VF && "qualcomm" === (0, ZF.normaliseGpuVendor)(LF.vendor)) return "windows_qualcomm";
+        const yF = (0, UF.j)(LF.renderer);
+        if ("windows_amd" === VF && void 0 !== yF && JF.c.has(yF)) return "vega_igpu"
       }
       return null
     }
 
-    function lk(kk, mk) {
-      const Gk = null === mk || void 0 === mk ? void 0 : mk.find((kk => {
+    function vF(FF, LF) {
+      const yF = null === LF || void 0 === LF ? void 0 : LF.find((FF => {
         let {
-          brand: mk
-        } = kk;
-        return "Chromium" === mk
+          brand: LF
+        } = FF;
+        return "Chromium" === LF
       }));
-      if (void 0 !== Gk) {
-        const kk = Number.parseInt(Gk.version, 10);
-        return Number.isFinite(kk) ? kk : null
+      if (void 0 !== yF) {
+        const FF = Number.parseInt(yF.version, 10);
+        return Number.isFinite(FF) ? FF : null
       }
-      if (/\b(Firefox|FxiOS|Edge)\//.test(kk)) return null;
-      const Qk = /\bChrome\/(\d+)/.exec(kk);
-      return null === Qk ? null : Number.parseInt(Qk[1], 10)
+      if (/\b(Firefox|FxiOS|Edge)\//.test(FF)) return null;
+      const EF = /\bChrome\/(\d+)/.exec(FF);
+      return null === EF ? null : Number.parseInt(EF[1], 10)
     }
 
-    function pk() {
-      var kk;
-      const mk = (0, Jk.r)();
-      return "windows" === (0, xk.getOperatingSystem)() ? null === mk ? null : (0, ck.u)(mk) : (0, ck.q)(null !== (kk = null === mk || void 0 === mk ? void 0 : mk.vendor) && void 0 !== kk ? kk : "")
+    function QF() {
+      var FF;
+      const LF = (0, uF.h)();
+      return "windows" === (0, ZF.getOperatingSystem)() ? null === LF ? null : (0, UF.q)(LF) : (0, UF.n)(null !== (FF = null === LF || void 0 === LF ? void 0 : LF.vendor) && void 0 !== FF ? FF : "")
     }
-    const qk = 2592e6;
+    const MF = 2592e6;
 
-    function Ck() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
-          override: () => null !== (0, ek.Y)(),
-          heldBack: () => Mk.d,
-          os: xk.getOperatingSystem,
+    function wF() {
+      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+          override: () => null !== (0, JF.Z)(),
+          heldBack: () => AF.e,
+          os: ZF.getOperatingSystem,
           chromiumMajor: () => {
-            var kk;
-            const mk = null === (kk = navigator.userAgentData) || void 0 === kk ? void 0 : kk.brands;
-            return lk(navigator.userAgent, mk)
+            var FF;
+            const LF = null === (FF = navigator.userAgentData) || void 0 === FF ? void 0 : FF.brands;
+            return vF(navigator.userAgent, LF)
           },
-          stored: kk => Zk.j.getItem(kk),
-          oldIntelSeen: dk.q,
-          gpuClass: pk,
-          androidApp: () => "mobileAndroid" === Hk.siteUsed,
-          gpuNames: Jk.r
+          stored: FF => NF.g.getItem(FF),
+          oldIntelSeen: HF.p,
+          gpuClass: QF,
+          androidApp: () => "mobileAndroid" === pF.siteUsed,
+          gpuNames: uF.h
         },
-        mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const Gk = Zk.j.getItem(Qk.Jc);
-      if (null !== Gk) return function(kk, mk) {
-        if ("object" !== typeof kk || null === kk) return null;
+        LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      const yF = NF.g.getItem(EF.Pc);
+      if (null !== yF) return function(FF, LF) {
+        if ("object" !== typeof FF || null === FF) return null;
         const {
-          at: Gk,
-          reset: Qk
-        } = kk;
-        if (!0 !== Qk || "number" !== typeof Gk || !Number.isFinite(Gk) || mk - Gk >= qk) return null;
-        return `after:${(0,nk.h)(mk-Gk)}`
-      }(Gk, mk);
-      const hk = !1 === Zk.j.getItem(Qk.Gc) && "nostamp" === (0, nk.j)(!1, mk);
-      if (hk) {
-        let mk;
+          at: yF,
+          reset: EF
+        } = FF;
+        if (!0 !== EF || "number" !== typeof yF || !Number.isFinite(yF) || LF - yF >= MF) return null;
+        return `after:${(0,CF.g)(LF-yF)}`
+      }(yF, LF);
+      const VF = !1 === NF.g.getItem(EF.Lc) && "nostamp" === (0, CF.k)(!1, LF);
+      if (VF) {
+        let LF;
         try {
-          mk = gk(kk)
+          LF = bF(FF)
         } catch {
-          mk = "unread"
+          LF = "unread"
         }
-        if ("unknown" === mk) return mk;
-        if (null !== mk) return Xk[mk];
-        Zk.j.removeItem(Qk.Gc), (0, nk.d)()
+        if ("unknown" === LF) return LF;
+        if (null !== LF) return GF[LF];
+        NF.g.removeItem(EF.Lc), (0, CF.e)()
       }
-      const ck = {
-        at: mk,
-        reset: hk
+      const UF = {
+        at: LF,
+        reset: VF
       };
-      return Zk.j.setItem(Qk.Jc, ck), hk ? "reset" : null
+      return NF.g.setItem(EF.Pc, UF), VF ? "reset" : null
     }
-    const Rk = 2e4;
-    let Pk = !1;
+    const aF = 2e4;
+    let RF = !1;
 
-    function Lk() {
-      Pk || (Pk = !0, setTimeout((() => {
+    function qF() {
+      RF || (RF = !0, setTimeout((() => {
         try {
-          const kk = Ck();
-          null !== kk && (0, hk.h)({
+          const FF = wF();
+          null !== FF && (0, VF.d)({
             id: "device.webgpu_off_reset",
-            value: kk
+            value: FF
           })
-        } catch (kk) {
-          console.error("The WebGPU setting's off reset failed", kk)
+        } catch (FF) {
+          console.error("The WebGPU setting's off reset failed", FF)
         }
-      }), Rk))
+      }), aF))
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

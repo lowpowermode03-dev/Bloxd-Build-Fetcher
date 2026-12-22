@@ -1,668 +1,668 @@
 export const id = 316;
 export const ids = [315, 316];
 export const modules = {
-  44447: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Jk,
-      c: () => Hk
+  44543: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => uF,
+      d: () => pF
     });
-    var Qk = Gk(4458),
-      hk = Gk(1424),
-      ck = Gk(41939),
-      xk = Gk(1322);
+    var EF = yF(4427),
+      VF = yF(1469),
+      UF = yF(42075),
+      ZF = yF(1343);
 
-    function Hk(kk) {
-      return `AchievementDifficulty-${kk}`
+    function pF(FF) {
+      return `AchievementDifficulty-${FF}`
     }
 
-    function Jk(kk) {
+    function uF(FF) {
       let {
-        difficulty: mk,
-        labelShown: Gk = !0
-      } = kk;
+        difficulty: LF,
+        labelShown: yF = !0
+      } = FF;
       const {
-        t: Jk
-      } = (0, hk.F)(), dk = Qk.c.indexOf(mk) + 1;
-      return (0, xk.jsxs)("span", {
-        className: `AchievementDifficultyPips ${Hk(mk)}`,
-        children: [(0, xk.jsx)("span", {
+        t: uF
+      } = (0, VF.H)(), HF = EF.e.indexOf(LF) + 1;
+      return (0, ZF.jsxs)("span", {
+        className: `AchievementDifficultyPips ${pF(LF)}`,
+        children: [(0, ZF.jsx)("span", {
           className: "AchievementDifficultyPipRow",
           "aria-hidden": !0,
-          children: Qk.c.map(((kk, mk) => (0, xk.jsx)("span", {
-            className: mk < dk ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
-          }, kk)))
-        }), (0, xk.jsx)("span", {
-          className: Gk ? "AchievementDifficultyLabel" : "VisuallyHidden",
-          children: (0, ck.m)(Jk, mk)
+          children: EF.e.map(((FF, LF) => (0, ZF.jsx)("span", {
+            className: LF < HF ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
+          }, FF)))
+        }), (0, ZF.jsx)("span", {
+          className: yF ? "AchievementDifficultyLabel" : "VisuallyHidden",
+          children: (0, UF.m)(uF, LF)
         })]
       })
     }
   },
-  44436: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Hk
+  44533: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => pF
     });
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(1424),
-      xk = Gk(1322);
+    var EF = yF(1302),
+      VF = yF.n(EF),
+      UF = yF(1469),
+      ZF = yF(1343);
 
-    function Hk(kk) {
+    function pF(FF) {
       let {
-        value: mk,
-        target: Gk,
-        compact: Qk = !1
-      } = kk;
+        value: LF,
+        target: yF,
+        compact: EF = !1
+      } = FF;
       const {
-        t: Hk,
-        selectedLanguage: Jk
-      } = (0, ck.F)(), dk = Hk("achievements:progress", {
-        value: mk.toLocaleString(Jk.code),
-        target: Gk.toLocaleString(Jk.code)
+        t: pF,
+        selectedLanguage: uF
+      } = (0, UF.H)(), HF = pF("achievements:progress", {
+        value: LF.toLocaleString(uF.code),
+        target: yF.toLocaleString(uF.code)
       });
-      return (0, xk.jsxs)("div", {
-        className: hk()("AchievementProgress", {
-          Compact: Qk
+      return (0, ZF.jsxs)("div", {
+        className: VF()("AchievementProgress", {
+          Compact: EF
         }),
-        children: [(0, xk.jsx)("div", {
+        children: [(0, ZF.jsx)("div", {
           className: "AchievementProgressBar",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": Gk,
-          "aria-valuenow": mk,
-          "aria-valuetext": dk,
-          children: (0, xk.jsx)("div", {
+          "aria-valuemax": yF,
+          "aria-valuenow": LF,
+          "aria-valuetext": HF,
+          children: (0, ZF.jsx)("div", {
             className: "AchievementProgressBarFill",
             style: {
-              width: `${Math.min(100,100*mk/Gk)}%`
+              width: `${Math.min(100,100*LF/yF)}%`
             }
           })
-        }), (0, xk.jsx)("span", {
+        }), (0, ZF.jsx)("span", {
           className: "AchievementProgressLabel",
-          children: dk
+          children: HF
         })]
       })
     }
   },
-  44470: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => dk
+  44568: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => HF
     });
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(1424),
-      xk = Gk(1807),
-      Hk = Gk(41939),
-      Jk = Gk(1322);
+    var EF = yF(1302),
+      VF = yF.n(EF),
+      UF = yF(1469),
+      ZF = yF(1824),
+      pF = yF(42075),
+      uF = yF(1343);
 
-    function dk(kk) {
+    function HF(FF) {
       let {
-        rarity: mk,
-        className: Gk
-      } = kk;
+        rarity: LF,
+        className: yF
+      } = FF;
       const {
-        t: Qk,
-        selectedLanguage: dk
-      } = (0, ck.F)();
-      return (0, Jk.jsxs)("span", {
-        className: hk()("AchievementRarityLabel", `AchievementRarity-${mk.tier}`, Gk),
-        children: [(0, Jk.jsx)(xk.c, {
+        t: EF,
+        selectedLanguage: HF
+      } = (0, UF.H)();
+      return (0, uF.jsxs)("span", {
+        className: VF()("AchievementRarityLabel", `AchievementRarity-${LF.tier}`, yF),
+        children: [(0, uF.jsx)(ZF.b, {
           name: "gem"
-        }), (0, Hk.q)(Qk, dk.code, mk)]
+        }), (0, pF.x)(EF, HF.code, LF)]
       })
     }
   },
-  44460: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      D: () => ek,
-      F: () => Zk,
-      e: () => nk,
-      f: () => jk,
-      h: () => Uk,
-      i: () => Hk,
-      m: () => Mk,
-      p: () => gk,
-      t: () => lk,
-      x: () => Xk,
-      z: () => dk
+  44553: (FF, LF, yF) => {
+    yF.d(LF, {
+      A: () => NF,
+      c: () => CF,
+      d: () => rF,
+      f: () => eF,
+      i: () => pF,
+      l: () => AF,
+      p: () => bF,
+      q: () => vF,
+      t: () => GF,
+      w: () => HF,
+      x: () => JF
     });
-    var Qk = Gk(4458),
-      hk = Gk(44426),
-      ck = Gk(44465);
+    var EF = yF(4427),
+      VF = yF(44517),
+      UF = yF(44561);
 
-    function xk(kk) {
-      var mk, Gk;
-      const Qk = kk.filter((kk => null !== kk.unlockedAt)),
-        hk = null !== (mk = Qk.at(-1)) && void 0 !== mk ? mk : kk[0],
-        ck = null !== (Gk = kk.slice(null === hk.unlockedAt ? 0 : kk.indexOf(hk) + 1).find((kk => null === kk.unlockedAt))) && void 0 !== Gk ? Gk : null,
-        xk = Qk.filter((kk => kk.toClaim));
+    function ZF(FF) {
+      var LF, yF;
+      const EF = FF.filter((FF => null !== FF.unlockedAt)),
+        VF = null !== (LF = EF.at(-1)) && void 0 !== LF ? LF : FF[0],
+        UF = null !== (yF = FF.slice(null === VF.unlockedAt ? 0 : FF.indexOf(VF) + 1).find((FF => null === FF.unlockedAt))) && void 0 !== yF ? yF : null,
+        ZF = EF.filter((FF => FF.toClaim));
       return {
-        key: kk[0].key,
-        tiers: kk,
-        face: hk,
-        next: ck,
-        toClaim: xk
+        key: FF[0].key,
+        tiers: FF,
+        face: VF,
+        next: UF,
+        toClaim: ZF
       }
     }
 
-    function Hk(kk) {
-      if (0 === kk.toClaim.length) return null;
-      const mk = kk.toClaim.filter((kk => kk.claimableHere)),
-        Gk = mk.length > 0 ? mk : kk.toClaim;
-      let Qk = 0;
-      for (const hk of Gk) Qk += hk.xp;
+    function pF(FF) {
+      if (0 === FF.toClaim.length) return null;
+      const LF = FF.toClaim.filter((FF => FF.claimableHere)),
+        yF = LF.length > 0 ? LF : FF.toClaim;
+      let EF = 0;
+      for (const VF of yF) EF += VF.xp;
       return {
-        keys: mk.map((kk => kk.key)),
-        xp: Qk,
-        rewards: (0, hk.h)(Gk.map((kk => kk.reward))),
-        here: mk.length > 0
+        keys: LF.map((FF => FF.key)),
+        xp: EF,
+        rewards: (0, VF.j)(yF.map((FF => FF.reward))),
+        here: LF.length > 0
       }
     }
 
-    function Jk(kk) {
-      let mk = null;
-      for (const Gk of kk.toClaim) Gk.claimableHere && (null === mk || Gk.unlockedAt > mk) && (mk = Gk.unlockedAt);
-      return mk
+    function uF(FF) {
+      let LF = null;
+      for (const yF of FF.toClaim) yF.claimableHere && (null === LF || yF.unlockedAt > LF) && (LF = yF.unlockedAt);
+      return LF
     }
 
-    function dk(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return jk((0, ck.o)(kk, mk, Gk).filter((kk => !(0, Qk.fb)(kk.definition, Gk))), (0, Qk.W)(mk))
+    function HF(FF, LF) {
+      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return rF((0, UF.o)(FF, LF, yF).filter((FF => !(0, EF.sb)(FF.definition, yF))), (0, EF.jb)(LF))
     }
 
-    function Zk(kk, mk) {
-      return (0, Qk.$)(kk, mk).length > 0
+    function NF(FF, LF) {
+      return (0, EF.ob)(FF, LF).length > 0
     }
 
-    function jk(kk, mk) {
-      const Gk = new Map(kk.map((kk => [kk.id, kk]))),
-        Qk = new Map;
-      for (const ck of mk) {
-        const kk = ck.ids.flatMap((kk => {
-          var mk;
-          return null !== (mk = Gk.get(kk)) && void 0 !== mk ? mk : []
+    function rF(FF, LF) {
+      const yF = new Map(FF.map((FF => [FF.id, FF]))),
+        EF = new Map;
+      for (const UF of LF) {
+        const FF = UF.ids.flatMap((FF => {
+          var LF;
+          return null !== (LF = yF.get(FF)) && void 0 !== LF ? LF : []
         }));
-        for (const mk of ck.ids) Qk.set(mk, kk)
+        for (const LF of UF.ids) EF.set(LF, FF)
       }
-      const hk = [];
-      for (const ck of kk) {
-        const kk = Qk.get(ck.id);
-        kk ? kk[0] === ck && hk.push(xk(kk)) : hk.push(xk([ck]))
+      const VF = [];
+      for (const UF of FF) {
+        const FF = EF.get(UF.id);
+        FF ? FF[0] === UF && VF.push(ZF(FF)) : VF.push(ZF([UF]))
       }
-      return hk
+      return VF
     }
 
-    function Mk(kk) {
-      let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const Gk = kk.scopes.filter((kk => kk !== Qk.cb)),
-        hk = kk => {
-          if (kk.scope === Qk.cb) return Gk.length;
-          const mk = Gk.indexOf(kk.scope);
-          return -1 === mk ? Gk.length + 1 : mk
+    function AF(FF) {
+      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      const yF = FF.scopes.filter((FF => FF !== EF.pb)),
+        VF = FF => {
+          if (FF.scope === EF.pb) return yF.length;
+          const LF = yF.indexOf(FF.scope);
+          return -1 === LF ? yF.length + 1 : LF
         };
-      return kk.shown.sets.filter((kk => Zk(kk, mk))).sort(((kk, mk) => hk(kk) - hk(mk)))
+      return FF.shown.sets.filter((FF => NF(FF, LF))).sort(((FF, LF) => VF(FF) - VF(LF)))
     }
 
-    function nk(kk, mk) {
-      return kk.tiers.some((kk => kk.key === mk))
+    function CF(FF, LF) {
+      return FF.tiers.some((FF => FF.key === LF))
     }
 
-    function ek(kk, mk) {
-      var Gk;
-      return null !== (Gk = kk.tiers.find((kk => kk.key === mk))) && void 0 !== Gk ? Gk : kk.face
+    function JF(FF, LF) {
+      var yF;
+      return null !== (yF = FF.tiers.find((FF => FF.key === LF))) && void 0 !== yF ? yF : FF.face
     }
 
-    function Xk(kk, mk) {
-      return kk.tiers.filter((kk => kk !== mk))
+    function GF(FF, LF) {
+      return FF.tiers.filter((FF => FF !== LF))
     }
 
-    function Uk(kk, mk) {
-      var Gk;
-      return null !== (Gk = kk.find((kk => nk(kk, mk)))) && void 0 !== Gk ? Gk : null
+    function eF(FF, LF) {
+      var yF;
+      return null !== (yF = FF.find((FF => CF(FF, LF)))) && void 0 !== yF ? yF : null
     }
 
-    function gk(kk) {
-      var mk, Gk;
-      let Qk = null;
-      for (const xk of kk) {
-        var hk;
+    function bF(FF) {
+      var LF, yF;
+      let EF = null;
+      for (const ZF of FF) {
+        var VF;
         const {
-          next: kk
-        } = xk;
-        if (!kk || !(0, ck.r)(kk)) continue;
-        const mk = null === (hk = Qk) || void 0 === hk ? void 0 : hk.next;
-        (!mk || (0, ck.f)(kk, mk) < 0) && (Qk = xk)
+          next: FF
+        } = ZF;
+        if (!FF || !(0, UF.u)(FF)) continue;
+        const LF = null === (VF = EF) || void 0 === VF ? void 0 : VF.next;
+        (!LF || (0, UF.f)(FF, LF) < 0) && (EF = ZF)
       }
-      return null !== (mk = null === (Gk = Qk) || void 0 === Gk ? void 0 : Gk.key) && void 0 !== mk ? mk : null
+      return null !== (LF = null === (yF = EF) || void 0 === yF ? void 0 : yF.key) && void 0 !== LF ? LF : null
     }
 
-    function lk(kk, mk) {
-      var Gk, Qk, hk, xk, Hk;
-      let dk = null;
-      for (const ck of mk) {
-        const kk = Jk(ck);
-        null !== kk && (null === dk || kk > dk.at) && (dk = {
-          key: ck.key,
-          at: kk
+    function vF(FF, LF) {
+      var yF, EF, VF, ZF, pF;
+      let HF = null;
+      for (const UF of LF) {
+        const FF = uF(UF);
+        null !== FF && (null === HF || FF > HF.at) && (HF = {
+          key: UF.key,
+          at: FF
         })
       }
-      if (dk) return dk.key;
-      const Zk = null === (Gk = mk[0]) || void 0 === Gk ? void 0 : Gk.face.scope,
-        jk = void 0 !== Zk && kk.scopes.includes(Zk) ? gk(mk) : null;
-      if (null !== jk) return jk;
-      const Mk = null !== (Qk = null !== (hk = null !== (xk = mk.find((kk => {
+      if (HF) return HF.key;
+      const NF = null === (yF = LF[0]) || void 0 === yF ? void 0 : yF.face.scope,
+        rF = void 0 !== NF && FF.scopes.includes(NF) ? bF(LF) : null;
+      if (null !== rF) return rF;
+      const AF = null !== (EF = null !== (VF = null !== (ZF = LF.find((FF => {
         let {
-          next: mk
-        } = kk;
-        return null !== mk && (0, ck.r)(mk)
-      }))) && void 0 !== xk ? xk : mk.find((kk => {
+          next: LF
+        } = FF;
+        return null !== LF && (0, UF.u)(LF)
+      }))) && void 0 !== ZF ? ZF : LF.find((FF => {
         let {
-          next: mk
-        } = kk;
-        return null !== mk && !mk.hidden
-      }))) && void 0 !== hk ? hk : mk.find((kk => {
+          next: LF
+        } = FF;
+        return null !== LF && !LF.hidden
+      }))) && void 0 !== VF ? VF : LF.find((FF => {
         let {
-          next: mk
-        } = kk;
-        return null !== mk
-      }))) && void 0 !== Qk ? Qk : mk[0];
-      return null !== (Hk = null === Mk || void 0 === Mk ? void 0 : Mk.key) && void 0 !== Hk ? Hk : null
+          next: LF
+        } = FF;
+        return null !== LF
+      }))) && void 0 !== EF ? EF : LF[0];
+      return null !== (pF = null === AF || void 0 === AF ? void 0 : AF.key) && void 0 !== pF ? pF : null
     }
   },
-  44413: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => jk,
-      d: () => dk,
-      e: () => nk
+  44509: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => rF,
+      c: () => HF,
+      g: () => CF
     });
-    var Qk = Gk(68),
-      hk = Gk(44422);
+    var EF = yF(70),
+      VF = yF(44512);
 
-    function ck(kk) {
+    function UF(FF) {
       let {
-        achRarities: mk
-      } = kk;
-      return new Map(Object.entries(mk).map((kk => {
-        let [mk, {
-          achPercent: Gk,
-          achTier: Qk
-        }] = kk;
-        return [mk, {
-          percent: Gk,
-          tier: Qk
+        achRarities: LF
+      } = FF;
+      return new Map(Object.entries(LF).map((FF => {
+        let [LF, {
+          achPercent: yF,
+          achTier: EF
+        }] = FF;
+        return [LF, {
+          percent: yF,
+          tier: EF
         }]
       })))
     }
-    var xk = Gk(1958),
-      Hk = Gk(1362),
-      Jk = Gk(19);
+    var ZF = yF(1984),
+      pF = yF(1379),
+      uF = yF(15);
 
-    function dk() {
-      const [kk, mk] = (0, Qk.useState)((() => hk.achievementClientState.getSnapshot()));
-      return (0, Qk.useEffect)((() => (mk(hk.achievementClientState.getSnapshot()), hk.achievementClientState.subscribe((() => {
-        mk(hk.achievementClientState.getSnapshot())
-      })))), []), kk
+    function HF() {
+      const [FF, LF] = (0, EF.useState)((() => VF.achievementClientState.getSnapshot()));
+      return (0, EF.useEffect)((() => (LF(VF.achievementClientState.getSnapshot()), VF.achievementClientState.subscribe((() => {
+        LF(VF.achievementClientState.getSnapshot())
+      })))), []), FF
     }
-    const Zk = new class {
-      constructor(kk) {
-        let mk = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.fetchRarities = kk, this.now = mk, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
+    const NF = new class {
+      constructor(FF) {
+        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.fetchRarities = FF, this.now = LF, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
       }
       get() {
         return this.rarities
       }
-      subscribe(kk) {
-        return this.listeners.add(kk), () => {
-          this.listeners.delete(kk)
+      subscribe(FF) {
+        return this.listeners.add(FF), () => {
+          this.listeners.delete(FF)
         }
       }
       load() {
-        const kk = this.now();
-        this.mocked || this.fetching || null !== this.fetchedAtMs && kk - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = kk, this.fetchRarities().then((kk => {
-          this.mocked || this.set(ck(kk))
-        }), (kk => {
-          console.error("Failed to load achievement rarities", kk)
+        const FF = this.now();
+        this.mocked || this.fetching || null !== this.fetchedAtMs && FF - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = FF, this.fetchRarities().then((FF => {
+          this.mocked || this.set(UF(FF))
+        }), (FF => {
+          console.error("Failed to load achievement rarities", FF)
         })).finally((() => {
           this.fetching = !1
         })))
       }
-      setMock(kk) {
-        this.mocked = !0, this.set(ck(kk))
+      setMock(FF) {
+        this.mocked = !0, this.set(UF(FF))
       }
-      set(kk) {
-        this.rarities = kk;
-        for (const mk of this.listeners) mk()
+      set(FF) {
+        this.rarities = FF;
+        for (const LF of this.listeners) LF()
       }
-    }((async () => xk.b.makeSocialApiRequest("/social/get-achievement-rarity", await Hk.userContextManager.getCurrentUserContext())));
+    }((async () => ZF.b.makeSocialApiRequest("/social/get-achievement-rarity", await pF.userContextManager.getCurrentUserContext())));
 
-    function jk() {
-      const [kk, mk] = (0, Qk.useState)((() => Zk.get()));
-      return (0, Qk.useEffect)((() => (Zk.load(), mk(Zk.get()), Zk.subscribe((() => {
-        mk(Zk.get())
-      })))), []), kk
+    function rF() {
+      const [FF, LF] = (0, EF.useState)((() => NF.get()));
+      return (0, EF.useEffect)((() => (NF.load(), LF(NF.get()), NF.subscribe((() => {
+        LF(NF.get())
+      })))), []), FF
     }
-    const Mk = (0, Qk.createContext)(null);
+    const AF = (0, EF.createContext)(null);
 
-    function nk() {
-      const kk = (0, Qk.useContext)(Mk),
+    function CF() {
+      const FF = (0, EF.useContext)(AF),
         {
-          gameState: mk
-        } = (0, Jk.o)(["gameState"]),
+          gameState: LF
+        } = (0, uF.k)(["gameState"]),
         {
-          hasRecord: Gk
-        } = dk();
-      return null !== kk && void 0 !== kk ? kk : "inGame" === mk && Gk
+          hasRecord: yF
+        } = HF();
+      return null !== FF && void 0 !== FF ? FF : "inGame" === LF && yF
     }
   },
-  44451: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => jk,
-      e: () => Xk,
-      i: () => qk,
-      l: () => lk,
-      p: () => gk,
-      q: () => Uk,
-      s: () => Ck
+  44548: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => rF,
+      h: () => GF,
+      l: () => MF,
+      n: () => vF,
+      q: () => bF,
+      u: () => eF,
+      x: () => wF
     });
-    var Qk = Gk(68),
-      hk = Gk(4458),
-      ck = Gk(44460),
-      xk = Gk(41939),
-      Hk = Gk(44465);
-    const Jk = 6e4,
-      dk = 60 * Jk,
-      Zk = 24 * dk;
+    var EF = yF(70),
+      VF = yF(4427),
+      UF = yF(44553),
+      ZF = yF(42075),
+      pF = yF(44561);
+    const uF = 6e4,
+      HF = 60 * uF,
+      NF = 24 * HF;
 
-    function jk(kk, mk) {
-      const Gk = kk - mk;
-      return Gk <= 0 ? null : Gk >= Zk ? {
+    function rF(FF, LF) {
+      const yF = FF - LF;
+      return yF <= 0 ? null : yF >= NF ? {
         unit: "days",
-        count: Math.floor(Gk / Zk)
-      } : Gk >= dk ? {
+        count: Math.floor(yF / NF)
+      } : yF >= HF ? {
         unit: "hours",
-        count: Math.floor(Gk / dk)
+        count: Math.floor(yF / HF)
       } : {
         unit: "minutes",
-        count: Math.max(1, Math.floor(Gk / Jk))
+        count: Math.max(1, Math.floor(yF / uF))
       }
     }
 
-    function Mk(kk) {
+    function AF(FF) {
       let {
-        retiresAt: mk
-      } = kk;
-      return void 0 === mk ? null : Date.parse(mk)
+        retiresAt: LF
+      } = FF;
+      return void 0 === LF ? null : Date.parse(LF)
     }
 
-    function nk(kk) {
-      return kk.hidesCountdown ? null : Mk(kk)
+    function CF(FF) {
+      return FF.hidesCountdown ? null : AF(FF)
     }
 
-    function ek(kk, mk) {
-      return (0, hk.fb)(kk, mk) ? null : nk(kk)
+    function JF(FF, LF) {
+      return (0, VF.sb)(FF, LF) ? null : CF(FF)
     }
 
-    function Xk(kk, mk) {
-      let Gk = null;
-      for (const Qk of kk.tiers) {
-        const kk = null === Qk.unlockedAt ? ek(Qk.definition, mk) : null;
-        null !== kk && (null === Gk || kk < Gk) && (Gk = kk)
+    function GF(FF, LF) {
+      let yF = null;
+      for (const EF of FF.tiers) {
+        const FF = null === EF.unlockedAt ? JF(EF.definition, LF) : null;
+        null !== FF && (null === yF || FF < yF) && (yF = FF)
       }
-      return Gk
+      return yF
     }
 
-    function Uk(kk) {
-      const mk = Object.values(kk.achievements).map((kk => {
-        var mk;
-        return null !== (mk = nk(kk)) && void 0 !== mk ? mk : Number.NaN
+    function eF(FF) {
+      const LF = Object.values(FF.achievements).map((FF => {
+        var LF;
+        return null !== (LF = CF(FF)) && void 0 !== LF ? LF : Number.NaN
       }));
-      return mk.length > 0 && !Number.isNaN(mk[0]) && mk.every((kk => kk === mk[0])) ? mk[0] : null
+      return LF.length > 0 && !Number.isNaN(LF[0]) && LF.every((FF => FF === LF[0])) ? LF[0] : null
     }
 
-    function gk(kk) {
-      if (void 0 === kk.retiresAt) return null;
-      const mk = void 0 === kk.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(kk.addedAt);
-      return Math.max(mk, Date.parse(kk.retiresAt) - Zk)
+    function bF(FF) {
+      if (void 0 === FF.retiresAt) return null;
+      const LF = void 0 === FF.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(FF.addedAt);
+      return Math.max(LF, Date.parse(FF.retiresAt) - NF)
     }
 
-    function lk(kk, mk, Gk, Qk) {
+    function vF(FF, LF, yF, EF) {
       let {
-        definition: ck,
-        unlockedAt: Hk
-      } = Gk;
-      const Jk = null === Hk ? ek(ck, Qk) : null,
-        dk = null === Jk ? null : jk(Jk, Qk);
-      if (null !== dk) return (0, xk.o)(kk, mk, dk);
-      if (!(0, hk.fb)(ck, Qk)) return null;
-      const Zk = gk(ck);
-      return null === Zk ? kk("achievements:limitedTime") : kk("achievements:limitedTimeOn", {
-        date: (0, xk.f)(mk, Zk)
+        definition: UF,
+        unlockedAt: pF
+      } = yF;
+      const uF = null === pF ? JF(UF, EF) : null,
+        HF = null === uF ? null : rF(uF, EF);
+      if (null !== HF) return (0, ZF.p)(FF, LF, HF);
+      if (!(0, VF.sb)(UF, EF)) return null;
+      const NF = bF(UF);
+      return null === NF ? FF("achievements:limitedTime") : FF("achievements:limitedTimeOn", {
+        date: (0, ZF.e)(LF, NF)
       })
     }
 
-    function pk(kk, mk, Gk) {
-      const Qk = Object.keys(mk.achievements).filter((kk => (0, hk.fb)(mk.achievements[kk], Gk))).map((Gk => (0, Hk.l)(kk, mk, Gk))).filter((kk => null !== kk.unlockedAt)),
-        xk = Object.keys(mk.counters).map((kk => ({
-          counter: kk,
-          ids: (0, hk.J)(mk, kk)
+    function QF(FF, LF, yF) {
+      const EF = Object.keys(LF.achievements).filter((FF => (0, VF.sb)(LF.achievements[FF], yF))).map((yF => (0, pF.i)(FF, LF, yF))).filter((FF => null !== FF.unlockedAt)),
+        ZF = Object.keys(LF.counters).map((FF => ({
+          counter: FF,
+          ids: (0, VF.W)(LF, FF)
         })));
-      return (0, ck.f)(Qk, xk)
+      return (0, UF.d)(EF, ZF)
     }
 
-    function qk(kk, mk) {
-      const Gk = [],
-        Qk = [];
-      for (const hk of kk.shown.sets) {
-        const xk = pk(kk, hk, mk);
-        0 !== xk.length && ((0, ck.F)(hk, mk) ? Gk.push(...xk) : Qk.push({
-          set: hk,
-          badges: xk
+    function MF(FF, LF) {
+      const yF = [],
+        EF = [];
+      for (const VF of FF.shown.sets) {
+        const ZF = QF(FF, VF, LF);
+        0 !== ZF.length && ((0, UF.A)(VF, LF) ? yF.push(...ZF) : EF.push({
+          set: VF,
+          badges: ZF
         }))
       }
-      return Gk.length > 0 ? [{
+      return yF.length > 0 ? [{
         set: null,
-        badges: Gk
-      }, ...Qk] : Qk
+        badges: yF
+      }, ...EF] : EF
     }
 
-    function Ck(kk) {
-      const [mk, Gk] = (0, Qk.useState)(Date.now);
-      let ck = Number.POSITIVE_INFINITY;
-      for (const Qk of kk)
-        for (const kk of Object.values(Qk.achievements)) {
-          const Gk = (0, hk.fb)(kk, mk) ? null : Mk(kk);
-          ck = Math.min(ck, null !== Gk && void 0 !== Gk ? Gk : Number.POSITIVE_INFINITY)
+    function wF(FF) {
+      const [LF, yF] = (0, EF.useState)(Date.now);
+      let UF = Number.POSITIVE_INFINITY;
+      for (const EF of FF)
+        for (const FF of Object.values(EF.achievements)) {
+          const yF = (0, VF.sb)(FF, LF) ? null : AF(FF);
+          UF = Math.min(UF, null !== yF && void 0 !== yF ? yF : Number.POSITIVE_INFINITY)
         }
-      return (0, Qk.useEffect)((() => {
-        if (ck === Number.POSITIVE_INFINITY) return;
-        const kk = setTimeout((() => {
-          Gk(Date.now())
-        }), Math.min(Jk, ck - mk));
+      return (0, EF.useEffect)((() => {
+        if (UF === Number.POSITIVE_INFINITY) return;
+        const FF = setTimeout((() => {
+          yF(Date.now())
+        }), Math.min(uF, UF - LF));
         return () => {
-          clearTimeout(kk)
+          clearTimeout(FF)
         }
-      }), [mk, ck]), mk
+      }), [LF, UF]), LF
     }
   },
-  44465: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => ek,
-      f: () => Pk,
-      h: () => gk,
-      l: () => nk,
-      m: () => Uk,
-      o: () => pk,
-      q: () => Xk,
-      r: () => Rk,
-      s: () => qk,
-      v: () => ik
+  44561: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => JF,
+      f: () => RF,
+      h: () => bF,
+      i: () => CF,
+      k: () => eF,
+      o: () => QF,
+      s: () => GF,
+      u: () => aF,
+      v: () => MF,
+      w: () => gF
     });
-    var Qk = Gk(151),
-      hk = Gk(4458),
-      ck = Gk(4454),
-      xk = Gk(41925),
-      Hk = Gk(44395),
-      Jk = Gk(41512),
-      dk = Gk(4447);
-    const Zk = new Map;
+    var EF = yF(144),
+      VF = yF(4427),
+      UF = yF(4422),
+      ZF = yF(42056),
+      pF = yF(44493),
+      uF = yF(41653),
+      HF = yF(4413);
+    const NF = new Map;
 
-    function jk(kk) {
-      let mk = Zk.get(kk);
-      if (!mk) {
-        mk = new Map;
-        for (const Gk of (0, hk.W)(kk)) Gk.ids.forEach(((kk, Qk) => {
-          mk.set(kk, {
-            index: Qk + 1,
-            count: Gk.ids.length
+    function rF(FF) {
+      let LF = NF.get(FF);
+      if (!LF) {
+        LF = new Map;
+        for (const yF of (0, VF.jb)(FF)) yF.ids.forEach(((FF, EF) => {
+          LF.set(FF, {
+            index: EF + 1,
+            count: yF.ids.length
           })
         }));
-        Zk.set(kk, mk)
+        NF.set(FF, LF)
       }
-      return mk
+      return LF
     }
 
-    function Mk(kk, mk) {
-      var Gk;
-      const Qk = null === (Gk = mk.progress) || void 0 === Gk ? void 0 : Gk.counter;
-      return kk.scope === hk.cb && void 0 !== Qk && hk.x.includes(Qk)
+    function AF(FF, LF) {
+      var yF;
+      const EF = null === (yF = LF.progress) || void 0 === yF ? void 0 : yF.counter;
+      return FF.scope === VF.pb && void 0 !== EF && VF.I.includes(EF)
     }
 
-    function nk(kk, mk, Gk) {
-      var Hk, Jk, dk, Zk;
-      const nk = mk.achievements[Gk],
-        ek = (0, ck.g)(mk.scope, Gk),
-        Xk = Object.hasOwn(kk.unlocks, ek) ? kk.unlocks[ek] : null,
-        Uk = kk.unclaimed.includes(ek),
-        gk = null !== (Hk = null === (Jk = nk.progress) || void 0 === Jk ? void 0 : Jk.target) && void 0 !== Hk ? Hk : 0,
-        lk = nk.progress && (0, ck.g)(mk.scope, nk.progress.counter),
-        pk = lk && Object.hasOwn(kk.counters, lk) ? kk.counters[lk] : 0,
-        qk = void 0 !== kk.otherPlayer,
-        Ck = !qk && null === Xk && void 0 !== nk.progress && gk > 1;
+    function CF(FF, LF, yF) {
+      var pF, uF, HF, NF;
+      const CF = LF.achievements[yF],
+        JF = (0, UF.d)(LF.scope, yF),
+        GF = Object.hasOwn(FF.unlocks, JF) ? FF.unlocks[JF] : null,
+        eF = FF.unclaimed.includes(JF),
+        bF = null !== (pF = null === (uF = CF.progress) || void 0 === uF ? void 0 : uF.target) && void 0 !== pF ? pF : 0,
+        vF = CF.progress && (0, UF.d)(LF.scope, CF.progress.counter),
+        QF = vF && Object.hasOwn(FF.counters, vF) ? FF.counters[vF] : 0,
+        MF = void 0 !== FF.otherPlayer,
+        wF = !MF && null === GF && void 0 !== CF.progress && bF > 1;
       return {
-        key: ek,
-        scope: mk.scope,
-        id: Gk,
-        definition: nk,
-        difficulty: (0, hk.I)(nk),
-        xp: (0, hk.Y)(nk),
-        unlockedAt: Xk,
-        undated: qk && null !== Xk,
-        toClaim: Uk,
-        claimableHere: Uk && xk.d.isClaimableIn(ek, kk.rewardScopes),
-        reward: xk.d.getReward(ek),
-        progress: Ck ? {
-          value: Math.min(pk, gk),
-          target: gk
+        key: JF,
+        scope: LF.scope,
+        id: yF,
+        definition: CF,
+        difficulty: (0, VF.U)(CF),
+        xp: (0, VF.nb)(CF),
+        unlockedAt: GF,
+        undated: MF && null !== GF,
+        toClaim: eF,
+        claimableHere: eF && ZF.d.isClaimableIn(JF, FF.rewardScopes),
+        reward: ZF.d.getReward(JF),
+        progress: wF ? {
+          value: Math.min(QF, bF),
+          target: bF
         } : null,
-        tier: null !== (dk = jk(mk).get(Gk)) && void 0 !== dk ? dk : null,
-        hidden: null === Xk && !0 === nk.secret,
-        meta: Mk(mk, nk),
-        progressLimit: (0, hk.M)(mk, nk),
-        companion: null === Xk ? null : null !== (Zk = (0, Qk.e)(kk.companions, ek)) && void 0 !== Zk ? Zk : null,
-        countsIn: (0, hk.F)(mk, Gk),
-        countsInMaxPerMinute: (0, hk.O)(mk, nk)
+        tier: null !== (HF = rF(LF).get(yF)) && void 0 !== HF ? HF : null,
+        hidden: null === GF && !0 === CF.secret,
+        meta: AF(LF, CF),
+        progressLimit: (0, VF.X)(LF, CF),
+        companion: null === GF ? null : null !== (NF = (0, EF.b)(FF.companions, JF)) && void 0 !== NF ? NF : null,
+        countsIn: (0, VF.R)(LF, yF),
+        countsInMaxPerMinute: (0, VF._)(LF, CF)
       }
     }
 
-    function ek(kk, mk, Gk) {
-      var hk, ck;
-      const dk = (0, Qk.l)();
-      for (const Qk of mk.achUnlocked) dk[Qk] = 0;
+    function JF(FF, LF, yF) {
+      var VF, UF;
+      const HF = (0, EF.e)();
+      for (const EF of LF.achUnlocked) HF[EF] = 0;
       return {
         hasRecord: !0,
-        releasedScopes: Gk,
-        shown: (0, Hk.e)(xk.d, Gk).shown,
+        releasedScopes: yF,
+        shown: (0, pF.c)(ZF.d, yF).shown,
         scopes: [],
         rewardScopes: [],
-        unlocks: dk,
-        claims: dk,
-        counters: (0, Qk.l)(),
-        xp: null !== (hk = kk.achXp) && void 0 !== hk ? hk : 0,
-        level: (0, Jk.g)(null !== (ck = kk.achXp) && void 0 !== ck ? ck : 0),
+        unlocks: HF,
+        claims: HF,
+        counters: (0, EF.e)(),
+        xp: null !== (VF = FF.achXp) && void 0 !== VF ? VF : 0,
+        level: (0, uF.j)(null !== (UF = FF.achXp) && void 0 !== UF ? UF : 0),
         unclaimed: [],
         claimable: [],
-        showcase: kk.achShowcase,
+        showcase: FF.achShowcase,
         creatorGames: [],
         creatorSet: null,
-        companions: (0, Qk.l)(),
+        companions: (0, EF.e)(),
         otherPlayer: {
-          secrets: mk.achSecrets
+          secrets: LF.achSecrets
         }
       }
     }
 
-    function Xk(kk, mk) {
-      var Gk, hk, ck;
-      return null !== (Gk = (0, Qk.e)(null !== (hk = null === (ck = kk.otherPlayer) || void 0 === ck ? void 0 : ck.secrets) && void 0 !== hk ? hk : {}, mk)) && void 0 !== Gk ? Gk : 0
+    function GF(FF, LF) {
+      var yF, VF, UF;
+      return null !== (yF = (0, EF.b)(null !== (VF = null === (UF = FF.otherPlayer) || void 0 === UF ? void 0 : UF.secrets) && void 0 !== VF ? VF : {}, LF)) && void 0 !== yF ? yF : 0
     }
 
-    function Uk(kk) {
-      const mk = new Map;
+    function eF(FF) {
+      const LF = new Map;
       for (const {
-          definition: Qk
+          definition: EF
         }
-        of kk) {
-        var Gk;
-        if (Qk.hint) mk.set(Qk.hint, (null !== (Gk = mk.get(Qk.hint)) && void 0 !== Gk ? Gk : 0) + 1)
+        of FF) {
+        var yF;
+        if (EF.hint) LF.set(EF.hint, (null !== (yF = LF.get(EF.hint)) && void 0 !== yF ? yF : 0) + 1)
       }
-      return [...mk]
+      return [...LF]
     }
 
-    function gk(kk, mk) {
-      const Gk = (0, ck.j)(mk),
-        Qk = Gk && kk.shown.getAchievementSet(Gk.scope);
-      return Qk && Object.hasOwn(Qk.achievements, Gk.name) ? nk(kk, Qk, Gk.name) : null
+    function bF(FF, LF) {
+      const yF = (0, UF.h)(LF),
+        EF = yF && FF.shown.getAchievementSet(yF.scope);
+      return EF && Object.hasOwn(EF.achievements, yF.name) ? CF(FF, EF, yF.name) : null
     }
 
-    function lk(kk, mk) {
-      return (0, dk.f)(mk) || Object.hasOwn(kk.unlocks, mk)
+    function vF(FF, LF) {
+      return (0, HF.e)(LF) || Object.hasOwn(FF.unlocks, LF)
     }
 
-    function pk(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return Object.keys(mk.achievements).map((Gk => nk(kk, mk, Gk))).filter((mk => lk(kk, mk.key) && (!(0, hk.fb)(mk.definition, Gk) || null !== mk.unlockedAt)))
+    function QF(FF, LF) {
+      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return Object.keys(LF.achievements).map((yF => CF(FF, LF, yF))).filter((LF => vF(FF, LF.key) && (!(0, VF.sb)(LF.definition, yF) || null !== LF.unlockedAt)))
     }
 
-    function qk(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
-        Qk = 0,
-        xk = 0,
-        Hk = 0;
-      const Jk = [];
-      for (const dk of (0, hk.$)(mk, Gk)) {
-        const Gk = (0, ck.g)(mk.scope, dk);
-        if (!lk(kk, Gk)) continue;
-        Jk.push(dk);
-        const Zk = (0, hk.Y)(mk.achievements[dk]);
-        Hk += Zk, Object.hasOwn(kk.unlocks, Gk) && (Qk++, xk += Object.hasOwn(kk.claims, Gk) ? Zk : 0)
+    function MF(FF, LF) {
+      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
+        EF = 0,
+        ZF = 0,
+        pF = 0;
+      const uF = [];
+      for (const HF of (0, VF.ob)(LF, yF)) {
+        const yF = (0, UF.d)(LF.scope, HF);
+        if (!vF(FF, yF)) continue;
+        uF.push(HF);
+        const NF = (0, VF.nb)(LF.achievements[HF]);
+        pF += NF, Object.hasOwn(FF.unlocks, yF) && (EF++, ZF += Object.hasOwn(FF.claims, yF) ? NF : 0)
       }
-      return Qk = Math.min(Jk.length, Qk + Xk(kk, mk.scope)), {
-        scope: mk.scope,
-        unlocked: Qk,
-        total: Jk.length,
-        toClaim: kk.unclaimed.filter((kk => {
-          const Gk = (0, ck.j)(kk);
-          return (null === Gk || void 0 === Gk ? void 0 : Gk.scope) === mk.scope && Jk.includes(Gk.name)
+      return EF = Math.min(uF.length, EF + GF(FF, LF.scope)), {
+        scope: LF.scope,
+        unlocked: EF,
+        total: uF.length,
+        toClaim: FF.unclaimed.filter((FF => {
+          const yF = (0, UF.h)(FF);
+          return (null === yF || void 0 === yF ? void 0 : yF.scope) === LF.scope && uF.includes(yF.name)
         })).length,
-        earnedXp: xk,
-        totalXp: Hk,
-        fraction: 0 === Jk.length ? 0 : Qk / Jk.length,
-        mastered: Jk.length > 0 && Qk === Jk.length
+        earnedXp: ZF,
+        totalXp: pF,
+        fraction: 0 === uF.length ? 0 : EF / uF.length,
+        mastered: uF.length > 0 && EF === uF.length
       }
     }
 
-    function Ck(kk) {
-      return null === kk.progress ? 0 : kk.progress.value / kk.progress.target
+    function wF(FF) {
+      return null === FF.progress ? 0 : FF.progress.value / FF.progress.target
     }
 
-    function Rk(kk) {
-      return null === kk.unlockedAt && !kk.hidden && !(0, hk.fb)(kk.definition) && null !== kk.progress && kk.progress.value > 0
+    function aF(FF) {
+      return null === FF.unlockedAt && !FF.hidden && !(0, VF.sb)(FF.definition) && null !== FF.progress && FF.progress.value > 0
     }
 
-    function Pk(kk, mk) {
-      return Ck(mk) - Ck(kk) || kk.xp - mk.xp
+    function RF(FF, LF) {
+      return wF(LF) - wF(FF) || FF.xp - LF.xp
     }
-    const Lk = [
+    const qF = [
       [10, "X"],
       [9, "IX"],
       [5, "V"],
@@ -670,173 +670,173 @@ export const modules = {
       [1, "I"]
     ];
 
-    function ik(kk) {
-      let mk = kk,
-        Gk = "";
-      for (const [Qk, hk] of Lk)
-        for (; mk >= Qk;) Gk += hk, mk -= Qk;
-      return Gk
+    function gF(FF) {
+      let LF = FF,
+        yF = "";
+      for (const [EF, VF] of qF)
+        for (; LF >= EF;) yF += VF, LF -= EF;
+      return yF
     }
   },
-  41951: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      getPlayerAchievementsRequest: () => Ck,
-      invalidatePlayerAchievements: () => Xk,
-      prefetchPlayerAchievements: () => Rk,
-      usePlayerAchievements: () => Pk
+  42083: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      getPlayerAchievementsRequest: () => wF,
+      invalidatePlayerAchievements: () => GF,
+      prefetchPlayerAchievements: () => aF,
+      usePlayerAchievements: () => RF
     });
-    var Qk = Gk(68),
-      hk = Gk(2161),
-      ck = Gk.n(hk),
-      xk = Gk(730),
-      Hk = Gk(745),
-      Jk = Gk(2349),
-      dk = Gk(1958),
-      Zk = Gk(2174),
-      jk = Gk(2168),
-      Mk = Gk(1355);
-    const nk = new(ck())({
+    var EF = yF(70),
+      VF = yF(2218),
+      UF = yF.n(VF),
+      ZF = yF(683),
+      pF = yF(698),
+      uF = yF(2426),
+      HF = yF(1984),
+      NF = yF(2235),
+      rF = yF(2232),
+      AF = yF(1374);
+    const CF = new(UF())({
         ttl: 6e4,
         max: 100
       }),
-      ek = new Set;
+      JF = new Set;
 
-    function Xk() {
-      nk.clear();
-      for (const kk of ek) kk()
+    function GF() {
+      CF.clear();
+      for (const FF of JF) FF()
     }
 
-    function Uk(kk) {
-      var mk, Gk, Qk;
-      return `${null!==(mk=kk.playerUrlId)&&void 0!==mk?mk:""}|${null!==(Gk=kk.playerLowerCaseName)&&void 0!==Gk?Gk:""}|${null!==(Qk=kk.achScope)&&void 0!==Qk?Qk:""}|${!0===kk.achAll}`
+    function eF(FF) {
+      var LF, yF, EF;
+      return `${null!==(LF=FF.playerUrlId)&&void 0!==LF?LF:""}|${null!==(yF=FF.playerLowerCaseName)&&void 0!==yF?yF:""}|${null!==(EF=FF.achScope)&&void 0!==EF?EF:""}|${!0===FF.achAll}`
     }
-    const gk = new Set([420, 435]),
-      lk = new WeakSet;
-    const pk = 1500;
+    const bF = new Set([420, 435]),
+      vF = new WeakSet;
+    const QF = 1500;
 
-    function qk(kk, mk) {
-      const Gk = Uk(mk),
-        Qk = nk.get(Gk);
-      if ((null === Qk || void 0 === Qk ? void 0 : Qk.userContext) === kk) return Qk.response;
-      const hk = async function(kk, mk) {
+    function MF(FF, LF) {
+      const yF = eF(LF),
+        EF = CF.get(yF);
+      if ((null === EF || void 0 === EF ? void 0 : EF.userContext) === FF) return EF.response;
+      const VF = async function(FF, LF) {
         try {
-          return await kk()
-        } catch (Qk) {
-          var Gk;
-          if (!(Qk instanceof xk.b) || 429 !== Qk.httpCode) throw Qk;
-          if (await (0, Hk.L)((0, Zk.f)(Math.max(pk, null !== (Gk = Qk.retryAfterMs) && void 0 !== Gk ? Gk : 0))), !mk()) throw lk.add(Qk), Qk;
-          return kk()
+          return await FF()
+        } catch (EF) {
+          var yF;
+          if (!(EF instanceof ZF.d) || 429 !== EF.httpCode) throw EF;
+          if (await (0, pF.M)((0, NF.g)(Math.max(QF, null !== (yF = EF.retryAfterMs) && void 0 !== yF ? yF : 0))), !LF()) throw vF.add(EF), EF;
+          return FF()
         }
-      }((() => dk.b.makeSocialApiRequest("/social/get-player-achievements", kk, mk)), (() => {
-        var kk;
-        return (null === (kk = nk.get(Gk)) || void 0 === kk ? void 0 : kk.response) === hk
-      })).then((kk => function(kk) {
-        var mk, Gk;
-        return null === kk.achView ? kk : {
-          ...kk,
-          achReleasedScopes: null !== (mk = kk.achReleasedScopes) && void 0 !== mk ? mk : [],
-          achOwnAll: null !== (Gk = kk.achOwnAll) && void 0 !== Gk ? Gk : null
+      }((() => HF.b.makeSocialApiRequest("/social/get-player-achievements", FF, LF)), (() => {
+        var FF;
+        return (null === (FF = CF.get(yF)) || void 0 === FF ? void 0 : FF.response) === VF
+      })).then((FF => function(FF) {
+        var LF, yF;
+        return null === FF.achView ? FF : {
+          ...FF,
+          achReleasedScopes: null !== (LF = FF.achReleasedScopes) && void 0 !== LF ? LF : [],
+          achOwnAll: null !== (yF = FF.achOwnAll) && void 0 !== yF ? yF : null
         }
-      }(kk)));
-      return nk.set(Gk, {
-        userContext: kk,
-        response: hk
-      }), hk.catch((kk => {
-        var mk;
-        ! function(kk) {
-          kk instanceof xk.b && gk.has(kk.httpCode) || kk instanceof Error && lk.has(kk) || (0, Jk.reportClientError)("uncaught", kk, `achievements_${(0,jk.h)(kk)}`)
-        }(kk), (null === (mk = nk.get(Gk)) || void 0 === mk ? void 0 : mk.response) === hk && nk.delete(Gk)
-      })), hk
+      }(FF)));
+      return CF.set(yF, {
+        userContext: FF,
+        response: VF
+      }), VF.catch((FF => {
+        var LF;
+        ! function(FF) {
+          FF instanceof ZF.d && bF.has(FF.httpCode) || FF instanceof Error && vF.has(FF) || (0, uF.reportClientError)("uncaught", FF, `achievements_${(0,rF.h)(FF)}`)
+        }(FF), (null === (LF = CF.get(yF)) || void 0 === LF ? void 0 : LF.response) === VF && CF.delete(yF)
+      })), VF
     }
 
-    function Ck(kk) {
-      return kk.urlId ? {
-        playerUrlId: kk.urlId
+    function wF(FF) {
+      return FF.urlId ? {
+        playerUrlId: FF.urlId
       } : {
-        playerLowerCaseName: kk.name.toLowerCase()
+        playerLowerCaseName: FF.name.toLowerCase()
       }
     }
 
-    function Rk(kk, mk) {
-      qk(kk, Ck(mk))
+    function aF(FF, LF) {
+      MF(FF, wF(LF))
     }
 
-    function Pk(kk) {
+    function RF(FF) {
       const {
-        userContext: mk,
-        isUserContextUpdating: Gk
-      } = (0, Mk.b)(), hk = null === kk || void 0 === kk ? void 0 : kk.playerUrlId, ck = null === kk || void 0 === kk ? void 0 : kk.playerLowerCaseName, xk = null === kk || void 0 === kk ? void 0 : kk.achScope, Hk = null === kk || void 0 === kk ? void 0 : kk.achAll, Jk = kk && Uk(kk), [dk, Zk] = (0, Qk.useState)({
+        userContext: LF,
+        isUserContextUpdating: yF
+      } = (0, AF.e)(), VF = null === FF || void 0 === FF ? void 0 : FF.playerUrlId, UF = null === FF || void 0 === FF ? void 0 : FF.playerLowerCaseName, ZF = null === FF || void 0 === FF ? void 0 : FF.achScope, pF = null === FF || void 0 === FF ? void 0 : FF.achAll, uF = FF && eF(FF), [HF, NF] = (0, EF.useState)({
         key: null,
         userContext: null,
         state: {
           status: "loading"
         }
-      }), [jk, nk] = (0, Qk.useState)(0);
-      return (0, Qk.useEffect)((() => {
-        const kk = () => {
-          nk((kk => kk + 1))
+      }), [rF, CF] = (0, EF.useState)(0);
+      return (0, EF.useEffect)((() => {
+        const FF = () => {
+          CF((FF => FF + 1))
         };
-        return ek.add(kk), () => {
-          ek.delete(kk)
+        return JF.add(FF), () => {
+          JF.delete(FF)
         }
-      }), []), (0, Qk.useEffect)((() => {
-        if (null === Jk || Gk) return;
-        let kk = !0;
-        return Zk((kk => kk.key === Jk && kk.userContext === mk && "loaded" === kk.state.status ? kk : {
-          key: Jk,
-          userContext: mk,
+      }), []), (0, EF.useEffect)((() => {
+        if (null === uF || yF) return;
+        let FF = !0;
+        return NF((FF => FF.key === uF && FF.userContext === LF && "loaded" === FF.state.status ? FF : {
+          key: uF,
+          userContext: LF,
           state: {
             status: "loading"
           }
-        })), qk(mk, {
-          playerUrlId: hk,
-          playerLowerCaseName: ck,
-          achScope: xk,
-          achAll: Hk
-        }).then((Gk => {
-          kk && Zk({
-            key: Jk,
-            userContext: mk,
+        })), MF(LF, {
+          playerUrlId: VF,
+          playerLowerCaseName: UF,
+          achScope: ZF,
+          achAll: pF
+        }).then((yF => {
+          FF && NF({
+            key: uF,
+            userContext: LF,
             state: {
               status: "loaded",
-              response: Gk
+              response: yF
             }
           })
-        })).catch((Gk => {
-          console.error("Failed to load player achievements", Gk), kk && Zk({
-            key: Jk,
-            userContext: mk,
+        })).catch((yF => {
+          console.error("Failed to load player achievements", yF), FF && NF({
+            key: uF,
+            userContext: LF,
             state: {
               status: "failed"
             }
           })
         })), () => {
-          kk = !1
+          FF = !1
         }
-      }), [Jk, Gk, mk, jk]), dk.key === Jk ? dk.state : {
+      }), [uF, yF, LF, rF]), HF.key === uF ? HF.state : {
         status: "loading"
       }
     }
   },
-  42511: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => hk,
-      h: () => Qk,
-      i: () => Hk
+  42600: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => VF,
+      f: () => EF,
+      j: () => pF
     });
-    const Qk = "Plugin|Achievements",
-      hk = 8,
-      ck = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    const EF = "Plugin|Achievements",
+      VF = 8,
+      UF = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
 
-    function xk(kk) {
-      return "object" === typeof kk && null !== kk && !Array.isArray(kk)
+    function ZF(FF) {
+      return "object" === typeof FF && null !== FF && !Array.isArray(FF)
     }
 
-    function Hk(kk) {
-      return xk(kk) && ck.includes(kk.achKind) ? kk : (console.warn("Ignored a malformed achievements message"), null)
+    function pF(FF) {
+      return ZF(FF) && UF.includes(FF.achKind) ? FF : (console.warn("Ignored a malformed achievements message"), null)
     }
   },
-  44441: () => {}
+  44541: () => {}
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

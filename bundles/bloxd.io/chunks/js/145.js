@@ -1,391 +1,391 @@
 export const id = 145;
 export const ids = [145];
 export const modules = {
-  38753: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Mk,
-      e: () => ek
+  38878: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => AF,
+      g: () => JF
     });
-    var Qk = Gk(68),
-      hk = Gk(1757),
-      ck = Gk(1424),
-      xk = Gk(1922),
-      Hk = Gk(6471),
-      Jk = Gk(7932),
-      dk = Gk(1500),
-      Zk = Gk(1533),
-      jk = Gk(1322);
+    var EF = yF(70),
+      VF = yF(1789),
+      UF = yF(1469),
+      ZF = yF(1945),
+      pF = yF(6469),
+      uF = yF(7908),
+      HF = yF(1546),
+      NF = yF(1583),
+      rF = yF(1343);
 
-    function Mk(kk) {
+    function AF(FF) {
       let {
-        loading: mk,
-        schematics: Gk,
-        onSchematicPicked: Qk,
-        selectedSchematicIdList: hk = [],
-        disableAutoExport: Jk
-      } = kk;
+        loading: LF,
+        schematics: yF,
+        onSchematicPicked: EF,
+        selectedSchematicIdList: VF = [],
+        disableAutoExport: uF
+      } = FF;
       const {
-        t: dk
-      } = (0, ck.F)();
-      return (0, jk.jsxs)("div", {
+        t: HF
+      } = (0, UF.H)();
+      return (0, rF.jsxs)("div", {
         className: "SchematicList",
-        children: [mk && (0, jk.jsx)(xk.b, {}), !mk && 0 === Gk.length && (0, jk.jsx)("div", {
+        children: [LF && (0, rF.jsx)(ZF.c, {}), !LF && 0 === yF.length && (0, rF.jsx)("div", {
           className: "NoSchematicsText",
-          children: dk("worldBuilder:noSavedSchematic")
-        }), !mk && Gk.map((kk => (0, jk.jsx)(Hk.c, {
+          children: HF("worldBuilder:noSavedSchematic")
+        }), !LF && yF.map((FF => (0, rF.jsx)(pF.g, {
           source: {
             type: "schematic",
-            schematic: kk
+            schematic: FF
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            Qk(kk)
+            EF(FF)
           },
-          isSelected: hk.includes(kk.schematicId),
+          isSelected: VF.includes(FF.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: kk.isAutoExported && Jk,
+          disabled: FF.isAutoExported && uF,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, kk.schematicId)))]
+        }, FF.schematicId)))]
       })
     }
 
-    function nk(kk) {
+    function CF(FF) {
       let {
-        ownedSchematics: mk,
-        currentWorldSchematicId: Gk,
-        onClose: hk
-      } = kk;
+        ownedSchematics: LF,
+        currentWorldSchematicId: yF,
+        onClose: VF
+      } = FF;
       const {
-        t: xk
-      } = (0, ck.F)(), [Hk, nk] = (0, Qk.useState)(null);
-      return (0, jk.jsxs)("div", {
+        t: ZF
+      } = (0, UF.H)(), [pF, CF] = (0, EF.useState)(null);
+      return (0, rF.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === Hk && (0, jk.jsxs)(jk.Fragment, {
-          children: [(0, jk.jsx)(Zk.d, {
+        children: [null === pF && (0, rF.jsxs)(rF.Fragment, {
+          children: [(0, rF.jsx)(NF.e, {
             role: "heading",
             "aria-level": 1,
-            children: xk("worldBuilder:schematicList")
-          }), (0, jk.jsxs)("div", {
+            children: ZF("worldBuilder:schematicList")
+          }), (0, rF.jsxs)("div", {
             className: "SchematicPopupBody",
-            children: [(0, jk.jsx)("h2", {
+            children: [(0, rF.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: xk("worldBuilder:clickSchematicForOptions")
-            }), (0, jk.jsx)(dk.c, {
+              children: ZF("worldBuilder:clickSchematicForOptions")
+            }), (0, rF.jsx)(HF.d, {
               level: 2,
               className: "SchematicPopupSchematicListContainer",
-              children: (0, jk.jsx)(Mk, {
+              children: (0, rF.jsx)(AF, {
                 loading: !1,
-                schematics: mk,
-                onSchematicPicked: kk => {
-                  nk(kk)
+                schematics: LF,
+                onSchematicPicked: FF => {
+                  CF(FF)
                 },
                 disableAutoExport: !1
               })
             })]
           })]
-        }), null !== Hk && (0, jk.jsx)(Jk.j, {
-          schematic: Hk,
-          inSourceWorld: Hk.schematicId === Gk,
-          onSchematicUpdate: kk => {
-            nk(kk)
+        }), null !== pF && (0, rF.jsx)(uF.h, {
+          schematic: pF,
+          inSourceWorld: pF.schematicId === yF,
+          onSchematicUpdate: FF => {
+            CF(FF)
           },
           onClose: () => {
-            nk(null), hk()
+            CF(null), VF()
           }
         })]
       })
     }
 
-    function ek(kk) {
+    function JF(FF) {
       let {
-        ownedSchematics: mk,
-        currentWorldSchematicId: Gk,
-        onClose: Qk
-      } = kk;
-      hk.NotificationProvider.showCustomPopup({
-        body: kk => (0, jk.jsx)(nk, {
-          ownedSchematics: mk,
-          currentWorldSchematicId: Gk,
-          onClose: kk
+        ownedSchematics: LF,
+        currentWorldSchematicId: yF,
+        onClose: EF
+      } = FF;
+      VF.NotificationProvider.showCustomPopup({
+        body: FF => (0, rF.jsx)(CF, {
+          ownedSchematics: LF,
+          currentWorldSchematicId: yF,
+          onClose: FF
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: Qk,
+        onClose: EF,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  7909: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Mk
+  7892: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => AF
     });
-    var Qk = Gk(1291),
-      hk = Gk.n(Qk),
-      ck = Gk(1807),
-      xk = Gk(1922),
-      Hk = Gk(5240),
-      Jk = Gk(822),
-      dk = Gk(5189),
-      Zk = Gk(6507),
-      jk = Gk(1322);
+    var EF = yF(1302),
+      VF = yF.n(EF),
+      UF = yF(1824),
+      ZF = yF(1945),
+      pF = yF(5181),
+      uF = yF(784),
+      HF = yF(5126),
+      NF = yF(6500),
+      rF = yF(1343);
 
-    function Mk(kk) {
+    function AF(FF) {
       let {
-        game: mk
-      } = kk;
-      const Gk = (0, Jk.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Qk = (0, dk.c)(mk, Gk),
-        Mk = (0, Hk.e)(Qk),
-        nk = void 0 !== Mk.blurhash;
-      return (0, jk.jsxs)("div", {
+        game: LF
+      } = FF;
+      const yF = (0, uF.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        EF = (0, HF.e)(LF, yF),
+        AF = (0, pF.e)(EF),
+        CF = void 0 !== AF.blurhash;
+      return (0, rF.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Mk.isLoading && !nk && (0, jk.jsx)(xk.b, {
+        children: [AF.isLoading && !CF && (0, rF.jsx)(ZF.c, {
           loaderType: "Secondary"
-        }), !Mk.failed && (null !== Mk.src || nk) && (0, jk.jsx)("div", {
-          className: hk()("SchematicImage", Zk.f, {
-            SchematicImageFadeIn: Mk.fadeIn && !nk
+        }), !AF.failed && (null !== AF.src || CF) && (0, rF.jsx)("div", {
+          className: VF()("SchematicImage", NF.g, {
+            SchematicImageFadeIn: AF.fadeIn && !CF
           }),
-          style: (0, Zk.d)(Mk),
-          children: (0, jk.jsx)(Zk.b, {
-            image: Mk
+          style: (0, NF.e)(AF),
+          children: (0, rF.jsx)(NF.d, {
+            image: AF
           })
-        }), Mk.failed && (0, jk.jsx)("div", {
+        }), AF.failed && (0, rF.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, jk.jsx)(ck.c, {
+          children: (0, rF.jsx)(UF.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  8039: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Uk
+  7997: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => eF
     });
-    var Qk = Gk(68),
-      hk = Gk(1291),
-      ck = Gk.n(hk),
-      xk = Gk(7991),
-      Hk = Gk(1922),
-      Jk = Gk(1424),
-      dk = Gk(6147),
-      Zk = Gk(6296),
-      jk = Gk(1807),
-      Mk = Gk(6154),
-      nk = Gk(8048),
-      ek = Gk(8064),
-      Xk = Gk(1322);
+    var EF = yF(70),
+      VF = yF(1302),
+      UF = yF.n(VF),
+      ZF = yF(7965),
+      pF = yF(1945),
+      uF = yF(1469),
+      HF = yF(6153),
+      NF = yF(6296),
+      rF = yF(1824),
+      AF = yF(6156),
+      CF = yF(8006),
+      JF = yF(8028),
+      GF = yF(1343);
 
-    function Uk(kk) {
+    function eF(FF) {
       let {
-        folderName: mk,
-        onTexturePackUpdated: hk,
-        disabled: Uk = !1,
-        maxFileSizeMb: gk,
-        packOwner: lk
-      } = kk;
+        folderName: LF,
+        onTexturePackUpdated: VF,
+        disabled: eF = !1,
+        maxFileSizeMb: bF,
+        packOwner: vF
+      } = FF;
       const {
-        t: pk
-      } = (0, Jk.F)(), [qk, Ck] = (0, Qk.useState)(!1), [Rk, Pk] = (0, Qk.useState)(null), [Lk, ik] = (0, Qk.useState)(null), Ik = (0, Qk.useRef)(null);
-      async function Tk(kk) {
-        Ck(!0);
+        t: QF
+      } = (0, uF.H)(), [MF, wF] = (0, EF.useState)(!1), [aF, RF] = (0, EF.useState)(null), [qF, gF] = (0, EF.useState)(null), fF = (0, EF.useRef)(null);
+      async function tF(FF) {
+        wF(!0);
         try {
-          const mk = await (0, dk.o)(kk);
-          if ("customGame" === lk && (0, Zk.h)(mk)) return void Pk(pk(Zk.b));
-          if (void 0 !== gk) {
-            const kk = JSON.stringify(mk).length / 1048576;
-            if (kk > gk) return void Pk(pk("customTexturePack:packTooBig", {
-              size: kk.toFixed(1),
-              max: gk
+          const LF = await (0, HF.q)(FF);
+          if ("customGame" === vF && (0, NF.o)(LF)) return void RF(QF(NF.e));
+          if (void 0 !== bF) {
+            const FF = JSON.stringify(LF).length / 1048576;
+            if (FF > bF) return void RF(QF("customTexturePack:packTooBig", {
+              size: FF.toFixed(1),
+              max: bF
             }))
           }
-          Pk(null), ik(null), hk(mk), Ik.current = mk,
-            function(kk, mk) {
-              const Qk = kk.modelOverrides;
-              Qk && Gk.e(298).then((() => Gk(39384))).then((Gk => {
+          RF(null), gF(null), VF(LF), fF.current = LF,
+            function(FF, LF) {
+              const EF = FF.modelOverrides;
+              EF && yF.e(298).then((() => yF(39548))).then((yF => {
                 let {
-                  packDisplayName: hk,
-                  refusedPackModels: ck,
-                  packModelSummary: xk
-                } = Gk;
-                const Hk = hk(kk.metaData);
-                mk(xk(Hk, ck(Hk, Qk, !1)))
-              })).catch((kk => {
-                console.error("Checking the texture pack's models failed:", kk)
+                  packDisplayName: VF,
+                  refusedPackModels: UF,
+                  packModelSummary: ZF
+                } = yF;
+                const pF = VF(FF.metaData);
+                LF(ZF(pF, UF(pF, EF, !1)))
+              })).catch((FF => {
+                console.error("Checking the texture pack's models failed:", FF)
               }))
-            }(mk, (kk => {
-              Ik.current === mk && ik(kk)
+            }(LF, (FF => {
+              fF.current === LF && gF(FF)
             }))
-        } catch (mk) {
-          if (mk instanceof Mk.d) {
-            const kk = "customTexturePack:invalidPack" !== mk.translationKey || (0, ek.d)() ? mk.translationKey : "customTexturePack:invalidPackZip";
-            Pk((0, nk.i)(pk, kk, mk.params))
-          } else console.error("Couldn't read the texture pack", mk), Pk(pk("customTexturePack:errorTitle"))
+        } catch (LF) {
+          if (LF instanceof AF.c) {
+            const FF = "customTexturePack:invalidPack" !== LF.translationKey || (0, JF.c)() ? LF.translationKey : "customTexturePack:invalidPackZip";
+            RF((0, CF.j)(QF, FF, LF.params))
+          } else console.error("Couldn't read the texture pack", LF), RF(QF("customTexturePack:errorTitle"))
         } finally {
-          Ck(!1)
+          wF(!1)
         }
       }
       const {
-        getRootProps: vk,
-        getInputProps: Sk,
-        isDragActive: uk,
-        open: Dk
-      } = (0, xk.d)({
-        onDrop: Tk,
+        getRootProps: XF,
+        getInputProps: kF,
+        isDragActive: PF,
+        open: nF
+      } = (0, ZF.d)({
+        onDrop: tF,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: Uk
+        disabled: eF
       });
-      return (0, Xk.jsxs)("div", {
+      return (0, GF.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, Xk.jsxs)("div", {
+        children: [(0, GF.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [pk("settingsMenu:customTextureWarning"), ".", (0, Xk.jsx)("br", {}), pk("settingsMenu:viewDocumentation"), ":", " ", (0, Xk.jsx)("a", {
+          children: [QF("settingsMenu:customTextureWarning"), ".", (0, GF.jsx)("br", {}), QF("settingsMenu:viewDocumentation"), ":", " ", (0, GF.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), Rk && (0, Xk.jsxs)("div", {
+        }), aF && (0, GF.jsxs)("div", {
           className: "CustomTextureError",
-          children: [pk("general:error"), ": ", Rk]
-        }), Lk && (0, Xk.jsx)("div", {
+          children: [QF("general:error"), ": ", aF]
+        }), qF && (0, GF.jsx)("div", {
           className: "CustomTextureError",
-          children: Lk
-        }), (0, Xk.jsxs)("div", {
-          ...vk({
-            className: ck()("CustomTextureFolderUpload", {
-              ActiveDrag: uk,
-              Disabled: Uk
+          children: qF
+        }), (0, GF.jsxs)("div", {
+          ...XF({
+            className: UF()("CustomTextureFolderUpload", {
+              ActiveDrag: PF,
+              Disabled: eF
             })
           }),
-          children: [(0, Xk.jsx)("input", {
-            ...Sk({
+          children: [(0, GF.jsx)("input", {
+            ...kF({
               webkitdirectory: "true"
             })
-          }), qk && (0, Xk.jsx)("div", {
+          }), MF && (0, GF.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, Xk.jsx)(Hk.b, {})
-          }), !qk && !uk && mk && (0, Xk.jsxs)(Xk.Fragment, {
-            children: [(0, Xk.jsx)("div", {
+            children: (0, GF.jsx)(pF.c, {})
+          }), !MF && !PF && LF && (0, GF.jsxs)(GF.Fragment, {
+            children: [(0, GF.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, Xk.jsx)(jk.c, {
+              children: (0, GF.jsx)(rF.b, {
                 name: "folder-image"
               })
-            }), (0, Xk.jsx)("div", {
+            }), (0, GF.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: mk
+              children: LF
             })]
-          }), !qk && (uk || !mk) && (0, Xk.jsxs)(Xk.Fragment, {
-            children: [(0, Xk.jsx)("div", {
+          }), !MF && (PF || !LF) && (0, GF.jsxs)(GF.Fragment, {
+            children: [(0, GF.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, Xk.jsx)(jk.c, {
+              children: (0, GF.jsx)(rF.b, {
                 name: "up-from-bracket"
               })
-            }), (0, Xk.jsx)("div", {
+            }), (0, GF.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: pk((0, ek.d)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: QF((0, JF.c)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !qk && (0, Xk.jsx)(ek.b, {
-            disabled: Uk,
-            openFolderPicker: Dk,
-            onFiles: kk => {
-              Tk(kk)
+          }), !MF && (0, GF.jsx)(JF.b, {
+            disabled: eF,
+            openFolderPicker: nF,
+            onFiles: FF => {
+              tF(FF)
             }
           })]
         })]
       })
     }
   },
-  8064: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Zk,
-      d: () => dk
+  8028: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => NF,
+      c: () => HF
     });
-    var Qk = Gk(68),
-      hk = Gk(1913),
-      ck = Gk(1424),
-      xk = Gk(110),
-      Hk = Gk(6081),
-      Jk = Gk(1322);
+    var EF = yF(70),
+      VF = yF(1936),
+      UF = yF(1469),
+      ZF = yF(104),
+      pF = yF(6084),
+      uF = yF(1343);
 
-    function dk() {
-      return !(0, xk.isMobile)()
+    function HF() {
+      return !(0, ZF.isMobile)()
     }
 
-    function Zk(kk) {
+    function NF(FF) {
       let {
-        disabled: mk,
-        openFolderPicker: Gk,
-        onFiles: xk
-      } = kk;
+        disabled: LF,
+        openFolderPicker: yF,
+        onFiles: ZF
+      } = FF;
       const {
-        t: Zk
-      } = (0, ck.F)(), jk = (0, Qk.useRef)(null);
-      return (0, Jk.jsxs)("div", {
+        t: NF
+      } = (0, UF.H)(), rF = (0, EF.useRef)(null);
+      return (0, uF.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, Jk.jsx)("input", {
-          ref: jk,
+        children: [(0, uF.jsx)("input", {
+          ref: rF,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(kk) {
-            const mk = Array.from(kk.target.files);
-            kk.target.value = "", xk(mk)
+          onChange: function(FF) {
+            const LF = Array.from(FF.target.files);
+            FF.target.value = "", ZF(LF)
           }
-        }), dk() && (0, Jk.jsx)(hk.d, {
-          disabled: mk,
-          onClick: Gk,
-          children: Zk("general:chooseFolder")
-        }), (0, Jk.jsx)(hk.d, {
-          disabled: mk,
+        }), HF() && (0, uF.jsx)(VF.d, {
+          disabled: LF,
+          onClick: yF,
+          children: NF("general:chooseFolder")
+        }), (0, uF.jsx)(VF.d, {
+          disabled: LF,
           onClick: () => {
-            (0, Hk.f)(jk.current)
+            (0, pF.h)(rF.current)
           },
-          children: Zk("general:chooseZip")
+          children: NF("general:chooseZip")
         })]
       })
     }
   },
-  8032: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Xk,
-      g: () => Uk
+  7995: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => GF,
+      i: () => eF
     });
-    var Qk = Gk(6147),
-      hk = Gk(3021),
-      ck = Gk(68),
-      xk = Gk(1291),
-      Hk = Gk.n(xk),
-      Jk = Gk(1500),
-      dk = Gk(1922),
-      Zk = Gk(6143),
-      jk = Gk(1757),
-      Mk = Gk(8039),
-      nk = Gk(8072),
-      ek = Gk(1322);
+    var EF = yF(6153),
+      VF = yF(3029),
+      UF = yF(70),
+      ZF = yF(1302),
+      pF = yF.n(ZF),
+      uF = yF(1546),
+      HF = yF(1945),
+      NF = yF(6148),
+      rF = yF(1789),
+      AF = yF(7997),
+      CF = yF(8032),
+      JF = yF(1343);
 
-    function Xk() {
-      var kk;
-      const [, mk] = (0, ck.useReducer)((kk => kk + 1), 0);
+    function GF() {
+      var FF;
+      const [, LF] = (0, UF.useReducer)((FF => FF + 1), 0);
 
-      function Gk(kk) {
-        Zk.b.setFromJson(kk, "player");
-        const Gk = Zk.b.saveTexturePack(),
-          Qk = Zk.b.toJson();
-        Gk.then((kk => {
-          kk && (0, nk.d)(Qk)
-        })), mk()
+      function yF(FF) {
+        NF.d.setFromJson(FF, "player");
+        const yF = NF.d.saveTexturePack(),
+          EF = NF.d.toJson();
+        yF.then((FF => {
+          FF && (0, CF.d)(EF)
+        })), LF()
       }
-      async function xk(kk) {
-        if (Zk.b.getId() !== kk.metaData.id) {
-          if (Zk.b.getId() === hk.o.CUSTOM && Zk.b.getFromFolderName()) {
-            const kk = jk.NotificationProvider.showPromptPopup({
+      async function ZF(FF) {
+        if (NF.d.getId() !== FF.metaData.id) {
+          if (NF.d.getId() === VF.n.CUSTOM && NF.d.getFromFolderName()) {
+            const FF = rF.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -394,27 +394,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await kk.getResult()) return
+            if (!0 !== await FF.getResult()) return
           }
-          Gk(kk)
+          yF(FF)
         }
       }
-      const Hk = Qk.e,
-        Jk = [Hk, ...Object.values(hk.o).filter((kk => kk !== Hk))];
-      return (0, ek.jsx)(ek.Fragment, {
-        children: (0, ek.jsxs)("div", {
+      const pF = EF.d,
+        uF = [pF, ...Object.values(VF.n).filter((FF => FF !== pF))];
+      return (0, JF.jsx)(JF.Fragment, {
+        children: (0, JF.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, ek.jsx)("div", {
+          children: [(0, JF.jsx)("div", {
             className: "TexturePackList",
-            children: Jk.map((kk => (0, ek.jsx)(Uk, {
-              id: kk,
-              isSelected: kk === Zk.b.getId(),
-              setSelected: xk
-            }, kk)))
-          }), Zk.b.getId() === hk.o.CUSTOM && (0, ek.jsx)(Mk.d, {
-            folderName: null !== (kk = Zk.b.getFromFolderName()) && void 0 !== kk ? kk : null,
-            onTexturePackUpdated: function(kk) {
-              Gk(kk)
+            children: uF.map((FF => (0, JF.jsx)(eF, {
+              id: FF,
+              isSelected: FF === NF.d.getId(),
+              setSelected: ZF
+            }, FF)))
+          }), NF.d.getId() === VF.n.CUSTOM && (0, JF.jsx)(AF.d, {
+            folderName: null !== (FF = NF.d.getFromFolderName()) && void 0 !== FF ? FF : null,
+            onTexturePackUpdated: function(FF) {
+              yF(FF)
             },
             packOwner: "player"
           })]
@@ -422,427 +422,427 @@ export const modules = {
       })
     }
 
-    function Uk(kk) {
+    function eF(FF) {
       let {
-        id: mk,
-        isSelected: Gk,
-        setSelected: xk,
-        disabled: Zk = !1
-      } = kk;
-      const [jk, Mk] = (0, ck.useState)(!0), [nk, Xk] = (0, ck.useState)(""), [Uk, gk] = (0, ck.useState)(""), [lk, pk] = (0, ck.useState)(""), qk = (0, ck.useRef)({});
-      return (0, ck.useEffect)((() => {
-        (0, Qk.l)(mk).then((kk => {
-          var mk;
-          kk && (qk.current = kk, Mk(!1), Xk(qk.current.metaData.name), gk(qk.current.metaData.author), pk(null !== (mk = qk.current.metaData.previewImage) && void 0 !== mk ? mk : ""))
-        })).catch((kk => {
-          console.warn(`Failed to fetch texture pack ${mk}`, kk)
+        id: LF,
+        isSelected: yF,
+        setSelected: ZF,
+        disabled: NF = !1
+      } = FF;
+      const [rF, AF] = (0, UF.useState)(!0), [CF, GF] = (0, UF.useState)(""), [eF, bF] = (0, UF.useState)(""), [vF, QF] = (0, UF.useState)(""), MF = (0, UF.useRef)({});
+      return (0, UF.useEffect)((() => {
+        (0, EF.p)(LF).then((FF => {
+          var LF;
+          FF && (MF.current = FF, AF(!1), GF(MF.current.metaData.name), bF(MF.current.metaData.author), QF(null !== (LF = MF.current.metaData.previewImage) && void 0 !== LF ? LF : ""))
+        })).catch((FF => {
+          console.warn(`Failed to fetch texture pack ${LF}`, FF)
         }))
-      }), [mk]), (0, ek.jsxs)(Jk.c, {
+      }), [LF]), (0, JF.jsxs)(uF.d, {
         level: 3,
         "data-pad-focusable": !0,
-        "aria-disabled": Zk || void 0,
-        className: Hk()("TexturePack", {
-          Selected: Gk,
-          Custom: mk === hk.o.CUSTOM,
-          Disabled: Zk
+        "aria-disabled": NF || void 0,
+        className: pF()("TexturePack", {
+          Selected: yF,
+          Custom: LF === VF.n.CUSTOM,
+          Disabled: NF
         }),
         onClick: () => {
-          jk || Zk || xk(qk.current)
+          rF || NF || ZF(MF.current)
         },
-        children: [(0, ek.jsx)("div", {
+        children: [(0, JF.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: lk ? `url(${lk})` : void 0
+            backgroundImage: vF ? `url(${vF})` : void 0
           }
-        }), jk && (0, ek.jsx)("div", {
+        }), rF && (0, JF.jsx)("div", {
           className: "TexturePackName",
-          children: (0, ek.jsx)(dk.b, {})
-        }), !jk && nk && (0, ek.jsx)("div", {
+          children: (0, JF.jsx)(HF.c, {})
+        }), !rF && CF && (0, JF.jsx)("div", {
           className: "TexturePackName",
-          children: nk
-        }), !jk && Uk && (0, ek.jsx)("div", {
+          children: CF
+        }), !rF && eF && (0, JF.jsx)("div", {
           className: "TexturePackAuthor",
-          children: Uk
+          children: eF
         })]
       })
     }
   },
-  8048: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => Hk,
-      e: () => xk,
-      i: () => ck
+  8006: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => pF,
+      g: () => ZF,
+      j: () => UF
     });
-    var Qk = Gk(8050);
-    const hk = [kk => kk.strict ? "strict" : "nonStrict", kk => kk.program];
+    var EF = yF(8013);
+    const VF = [FF => FF.strict ? "strict" : "nonStrict", FF => FF.program];
 
-    function ck(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Qk = {};
-      for (const hk in Gk) Qk[hk] = `\0${hk}\0`;
-      return kk(mk, Qk).replace(/\0(\w+)\0/g, ((kk, mk) => Gk[mk]))
+    function UF(FF, LF) {
+      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const EF = {};
+      for (const VF in yF) EF[VF] = `\0${VF}\0`;
+      return FF(LF, EF).replace(/\0(\w+)\0/g, ((FF, LF) => yF[LF]))
     }
 
-    function xk(kk) {
-      return null === kk.file ? null : kk.line > 0 ? `${kk.file}:${kk.line}` : kk.file
+    function ZF(FF) {
+      return null === FF.file ? null : FF.line > 0 ? `${FF.file}:${FF.line}` : FF.file
     }
 
-    function Hk(kk) {
-      const mk = new Map(kk.map((kk => [Jk(kk).join("."), kk])));
-      if (0 === mk.size) return [];
-      const Gk = Zk([...mk.values()]);
-      return 0 === Gk[0].length ? [] : Gk
+    function pF(FF) {
+      const LF = new Map(FF.map((FF => [uF(FF).join("."), FF])));
+      if (0 === LF.size) return [];
+      const yF = NF([...LF.values()]);
+      return 0 === yF[0].length ? [] : yF
     }
 
-    function Jk(kk) {
-      return hk.map((mk => mk(kk)))
+    function uF(FF) {
+      return VF.map((LF => LF(FF)))
     }
-    const dk = hk.map((kk => new Set(Qk.f.map(kk)).size));
+    const HF = VF.map((FF => new Set(EF.i.map(FF)).size));
 
-    function Zk(kk) {
-      const mk = hk.map((mk => new Set(kk.map(mk)))),
-        Gk = mk.reduce(((kk, mk) => kk * mk.size), 1),
-        Qk = mk.every(((kk, mk) => 1 === kk.size || kk.size === dk[mk]));
-      if (Gk === kk.length && Qk) return [hk.filter(((kk, Gk) => 1 === mk[Gk].size)).map((mk => mk(kk[0])))];
-      let ck = null;
-      for (let xk = 0; xk < hk.length; xk++) {
-        if (1 === mk[xk].size) continue;
-        const Gk = jk(kk, hk[xk]).flatMap(Zk);
-        (null === ck || Gk.length < ck.length) && (ck = Gk)
+    function NF(FF) {
+      const LF = VF.map((LF => new Set(FF.map(LF)))),
+        yF = LF.reduce(((FF, LF) => FF * LF.size), 1),
+        EF = LF.every(((FF, LF) => 1 === FF.size || FF.size === HF[LF]));
+      if (yF === FF.length && EF) return [VF.filter(((FF, yF) => 1 === LF[yF].size)).map((LF => LF(FF[0])))];
+      let UF = null;
+      for (let ZF = 0; ZF < VF.length; ZF++) {
+        if (1 === LF[ZF].size) continue;
+        const yF = rF(FF, VF[ZF]).flatMap(NF);
+        (null === UF || yF.length < UF.length) && (UF = yF)
       }
-      return ck
+      return UF
     }
 
-    function jk(kk, mk) {
-      const Gk = new Map;
-      for (const hk of kk) {
-        var Qk;
-        const kk = mk(hk);
-        Gk.set(kk, [...null !== (Qk = Gk.get(kk)) && void 0 !== Qk ? Qk : [], hk])
+    function rF(FF, LF) {
+      const yF = new Map;
+      for (const VF of FF) {
+        var EF;
+        const FF = LF(VF);
+        yF.set(FF, [...null !== (EF = yF.get(FF)) && void 0 !== EF ? EF : [], VF])
       }
-      return [...Gk.values()]
+      return [...yF.values()]
     }
   },
-  54950: (kk, mk, Gk) => {
-    Gk.r(mk), Gk.d(mk, {
-      runClientGameMessage: () => bk
+  54967: (FF, LF, yF) => {
+    yF.r(LF), yF.d(LF, {
+      runClientGameMessage: () => hF
     });
-    var Qk = Gk(3398),
-      hk = Gk(757),
-      ck = Gk(3433),
-      xk = Gk(1724),
-      Hk = Gk(38753),
-      Jk = Gk(7991),
-      dk = Gk(1291),
-      Zk = Gk.n(dk),
-      jk = Gk(68),
-      Mk = Gk(1757),
-      nk = Gk(1913),
-      ek = Gk(450),
-      Xk = Gk(1424),
-      Uk = Gk(1807),
-      gk = Gk(1500),
-      lk = Gk(1533),
-      pk = Gk(1322);
+    var EF = yF(3400),
+      VF = yF(713),
+      UF = yF(3431),
+      ZF = yF(1765),
+      pF = yF(38878),
+      uF = yF(7965),
+      HF = yF(1302),
+      NF = yF.n(HF),
+      rF = yF(70),
+      AF = yF(1789),
+      CF = yF(1936),
+      JF = yF(439),
+      GF = yF(1469),
+      eF = yF(1824),
+      bF = yF(1546),
+      vF = yF(1583),
+      QF = yF(1343);
 
-    function qk(kk) {
+    function MF(FF) {
       let {
-        onFilePicked: mk
-      } = kk;
+        onFilePicked: LF
+      } = FF;
       const {
-        t: Gk
-      } = (0, Xk.F)(), [Qk, hk] = (0, jk.useState)(null), {
-        getRootProps: ck,
-        getInputProps: xk,
-        isDragActive: Hk
-      } = (0, Jk.d)({
-        onDrop: kk => {
-          kk.length > 0 && hk(kk[0])
+        t: yF
+      } = (0, GF.H)(), [EF, VF] = (0, rF.useState)(null), {
+        getRootProps: UF,
+        getInputProps: ZF,
+        isDragActive: pF
+      } = (0, uF.d)({
+        onDrop: FF => {
+          FF.length > 0 && VF(FF[0])
         },
         useFsAccessApi: !1
-      }), dk = Qk && Qk.size > 1024 * ek.Ec;
-      return (0, pk.jsxs)("div", {
+      }), HF = EF && EF.size > 1024 * JF.Jc;
+      return (0, QF.jsxs)("div", {
         className: "SchematicUploadContainer",
-        children: [(0, pk.jsxs)("div", {
-          ...ck({
-            className: Zk()("SchematicUpload", {
-              ActiveDrag: Hk
+        children: [(0, QF.jsxs)("div", {
+          ...UF({
+            className: NF()("SchematicUpload", {
+              ActiveDrag: pF
             })
           }),
-          children: [(0, pk.jsx)("input", {
-            ...xk({
+          children: [(0, QF.jsx)("input", {
+            ...ZF({
               accept: ".bloxdschem"
             })
-          }), !Hk && Qk ? (0, pk.jsxs)(pk.Fragment, {
-            children: [(0, pk.jsx)("div", {
-              className: Zk()("SchematicUploadIcon", "Active", {
-                TooBig: dk
+          }), !pF && EF ? (0, QF.jsxs)(QF.Fragment, {
+            children: [(0, QF.jsx)("div", {
+              className: NF()("SchematicUploadIcon", "Active", {
+                TooBig: HF
               }),
-              children: (0, pk.jsx)(Uk.c, {
+              children: (0, QF.jsx)(eF.b, {
                 name: "file-lines"
               })
-            }), (0, pk.jsx)("div", {
+            }), (0, QF.jsx)("div", {
               className: "SchematicUploadInstructions Active",
-              children: Qk.name
+              children: EF.name
             })]
-          }) : (0, pk.jsxs)(pk.Fragment, {
-            children: [(0, pk.jsx)("div", {
+          }) : (0, QF.jsxs)(QF.Fragment, {
+            children: [(0, QF.jsx)("div", {
               className: "SchematicUploadIcon",
-              children: (0, pk.jsx)(Uk.c, {
+              children: (0, QF.jsx)(eF.b, {
                 name: "up-from-bracket"
               })
-            }), (0, pk.jsx)("div", {
+            }), (0, QF.jsx)("div", {
               className: "SchematicUploadInstructions",
-              children: Gk("worldBuilder:dragAFileHere")
+              children: yF("worldBuilder:dragAFileHere")
             })]
           })]
-        }), (0, pk.jsx)(nk.k, {
-          disabled: dk || !Qk,
+        }), (0, QF.jsx)(CF.i, {
+          disabled: HF || !EF,
           className: "SchematicUploadButton",
           onClick: () => {
-            !dk && Qk && mk(Qk)
+            !HF && EF && LF(EF)
           },
-          children: dk ? Gk("worldBuilder:fileTooBig", {
-            maxSizeKb: ek.Ec
-          }) : Gk("worldBuilder:upload")
+          children: HF ? yF("worldBuilder:fileTooBig", {
+            maxSizeKb: JF.Jc
+          }) : yF("worldBuilder:upload")
         })]
       })
     }
 
-    function Ck(kk) {
+    function wF(FF) {
       let {
-        ownedSchematics: mk,
-        onClose: Gk,
-        onChosenPreset: Qk,
-        onChosenFile: hk
-      } = kk;
+        ownedSchematics: LF,
+        onClose: yF,
+        onChosenPreset: EF,
+        onChosenFile: VF
+      } = FF;
       const {
-        t: ck
-      } = (0, Xk.F)();
-      return (0, pk.jsxs)(pk.Fragment, {
-        children: [(0, pk.jsx)(lk.d, {
+        t: UF
+      } = (0, GF.H)();
+      return (0, QF.jsxs)(QF.Fragment, {
+        children: [(0, QF.jsx)(vF.e, {
           role: "heading",
           "aria-level": 1,
-          children: ck("worldBuilder:loadSchematic")
-        }), (0, pk.jsxs)("div", {
+          children: UF("worldBuilder:loadSchematic")
+        }), (0, QF.jsxs)("div", {
           className: "SchematicPopupBody",
-          children: [(0, pk.jsx)("h2", {
+          children: [(0, QF.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: ck("worldBuilder:chooseOneOfYourSchematics")
-          }), (0, pk.jsx)(gk.c, {
+            children: UF("worldBuilder:chooseOneOfYourSchematics")
+          }), (0, QF.jsx)(bF.d, {
             level: 2,
             className: "SchematicPopupSchematicListContainer",
-            children: (0, pk.jsx)(Hk.c, {
-              schematics: mk,
-              onSchematicPicked: kk => {
-                Qk(kk.schematicId), Gk()
+            children: (0, QF.jsx)(pF.d, {
+              schematics: LF,
+              onSchematicPicked: FF => {
+                EF(FF.schematicId), yF()
               },
               loading: !1,
               disableAutoExport: !0
             })
-          }), (0, pk.jsx)("h2", {
+          }), (0, QF.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: ck("worldBuilder:uploadNewSchematic")
-          }), (0, pk.jsx)(qk, {
-            onFilePicked: async kk => {
+            children: UF("worldBuilder:uploadNewSchematic")
+          }), (0, QF.jsx)(MF, {
+            onFilePicked: async FF => {
               try {
-                await hk(kk)
-              } catch (mk) {
-                console.warn("Schematic upload failed", mk)
+                await VF(FF)
+              } catch (LF) {
+                console.warn("Schematic upload failed", LF)
               } finally {
-                Gk()
+                yF()
               }
             }
           })]
         })]
       })
     }
-    var Rk = Gk(7932),
-      Pk = Gk(2214),
-      Lk = Gk(6769),
-      ik = Gk(434);
+    var aF = yF(7908),
+      RF = yF(2289),
+      qF = yF(6751),
+      gF = yF(419);
 
-    function Ik(kk) {
-      var mk;
+    function fF(FF) {
+      var LF;
       let {
-        ownedSchematics: Gk,
-        onClose: Qk,
-        onChosenEdit: hk,
-        onChosenNew: ck,
-        onChosenDownload: xk
-      } = kk;
+        ownedSchematics: yF,
+        onClose: EF,
+        onChosenEdit: VF,
+        onChosenNew: UF,
+        onChosenDownload: ZF
+      } = FF;
       const {
-        t: Jk
-      } = (0, Xk.F)(), [dk, Zk] = (0, jk.useState)("choose"), [Mk, ek] = (0, jk.useState)(null), [Uk, qk] = (0, jk.useState)(null);
-      return (0, pk.jsxs)(pk.Fragment, {
-        children: [(0, pk.jsx)(lk.d, {
+        t: uF
+      } = (0, GF.H)(), [HF, NF] = (0, rF.useState)("choose"), [AF, JF] = (0, rF.useState)(null), [eF, MF] = (0, rF.useState)(null);
+      return (0, QF.jsxs)(QF.Fragment, {
+        children: [(0, QF.jsx)(vF.e, {
           role: "heading",
           "aria-level": 1,
-          children: Jk("worldBuilder:saveSchematic")
-        }), (0, pk.jsxs)("div", {
+          children: uF("worldBuilder:saveSchematic")
+        }), (0, QF.jsxs)("div", {
           className: "SchematicPopupBody",
-          children: ["choose" === dk && (0, pk.jsxs)(pk.Fragment, {
-            children: [(0, pk.jsx)("h2", {
+          children: ["choose" === HF && (0, QF.jsxs)(QF.Fragment, {
+            children: [(0, QF.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: Jk("worldBuilder:overwriteOneOfYourSchematics")
-            }), (0, pk.jsx)(gk.c, {
+              children: uF("worldBuilder:overwriteOneOfYourSchematics")
+            }), (0, QF.jsx)(bF.d, {
               level: 2,
               className: "SchematicPopupSchematicListContainer",
-              children: (0, pk.jsx)(Hk.c, {
-                schematics: Gk,
-                onSchematicPicked: kk => {
-                  ek(kk.schematicId), qk("existing"), Zk("save")
+              children: (0, QF.jsx)(pF.d, {
+                schematics: yF,
+                onSchematicPicked: FF => {
+                  JF(FF.schematicId), MF("existing"), NF("save")
                 },
                 loading: !1,
                 disableAutoExport: !1
               })
-            }), (0, pk.jsx)("h2", {
+            }), (0, QF.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: Jk("general:otherOptions")
-            }), (0, pk.jsxs)("div", {
+              children: uF("general:otherOptions")
+            }), (0, QF.jsxs)("div", {
               className: "OtherOptions",
-              children: [(0, pk.jsx)(nk.k, {
+              children: [(0, QF.jsx)(CF.i, {
                 className: "ChooseUploadSchematicButton",
                 onClick: () => {
-                  qk("new"), Zk("save")
+                  MF("new"), NF("save")
                 },
-                children: Jk("worldBuilder:saveAsNewSchematic")
-              }), (0, pk.jsx)(nk.d, {
+                children: uF("worldBuilder:saveAsNewSchematic")
+              }), (0, QF.jsx)(CF.d, {
                 className: "ChooseUploadSchematicButton",
                 onClick: () => {
-                  qk("file"), Zk("save")
+                  MF("file"), NF("save")
                 },
-                children: Jk("worldBuilder:downloadSchematic")
+                children: uF("worldBuilder:downloadSchematic")
               })]
             })]
-          }), "choose" !== dk && (0, pk.jsx)(Tk, {
-            type: Uk,
-            ownedSchematics: Gk,
-            onSubmit: (kk, mk, Gk) => {
-              "file" === Uk ? xk(mk, kk) : "new" === Uk ? ck(mk, Gk, kk) : hk(Mk, mk, Gk, kk), Qk()
+          }), "choose" !== HF && (0, QF.jsx)(tF, {
+            type: eF,
+            ownedSchematics: yF,
+            onSubmit: (FF, LF, yF) => {
+              "file" === eF ? ZF(LF, FF) : "new" === eF ? UF(LF, yF, FF) : VF(AF, LF, yF, FF), EF()
             },
             onBack: () => {
-              Zk("choose")
+              NF("choose")
             },
-            prepopName: "existing" === Uk ? null === (mk = Gk.find((kk => kk.schematicId === Mk))) || void 0 === mk ? void 0 : mk.name : null
+            prepopName: "existing" === eF ? null === (LF = yF.find((FF => FF.schematicId === AF))) || void 0 === LF ? void 0 : LF.name : null
           })]
         })]
       })
     }
 
-    function Tk(kk) {
+    function tF(FF) {
       let {
-        type: mk,
-        prepopName: Gk,
-        ownedSchematics: Qk,
-        onSubmit: hk,
-        onBack: ck
-      } = kk;
+        type: LF,
+        prepopName: yF,
+        ownedSchematics: EF,
+        onSubmit: VF,
+        onBack: UF
+      } = FF;
       const {
-        t: xk
-      } = (0, Xk.F)(), [Hk, Jk] = (0, jk.useState)(""), [dk, Mk] = (0, jk.useState)(""), [ek, Uk] = (0, jk.useState)(null), [gk, lk] = (0, jk.useState)(!0), qk = kk => {
-        var hk;
-        kk = null !== (hk = kk) && void 0 !== hk ? hk : Hk;
-        const ck = (0, ik.$)(kk, "new" === mk || "existing" === mk && kk !== Gk);
-        return ck ? (Uk(xk(ck.translationKey, ck.params)), !1) : "new" === mk && Qk.find((mk => mk.name === kk)) ? (Uk(xk("worldBuilder:schematicAlreadyExists")), !1) : (Uk(null), !0)
+        t: ZF
+      } = (0, GF.H)(), [pF, uF] = (0, rF.useState)(""), [HF, AF] = (0, rF.useState)(""), [JF, eF] = (0, rF.useState)(null), [bF, vF] = (0, rF.useState)(!0), MF = FF => {
+        var VF;
+        FF = null !== (VF = FF) && void 0 !== VF ? VF : pF;
+        const UF = (0, gF.bb)(FF, "new" === LF || "existing" === LF && FF !== yF);
+        return UF ? (eF(ZF(UF.translationKey, UF.params)), !1) : "new" === LF && EF.find((LF => LF.name === FF)) ? (eF(ZF("worldBuilder:schematicAlreadyExists")), !1) : (eF(null), !0)
       };
-      return (0, pk.jsxs)("div", {
+      return (0, QF.jsxs)("div", {
         className: "SaveSchematicWindow",
-        children: [(0, pk.jsx)("h2", {
+        children: [(0, QF.jsx)("h2", {
           className: "SchematicPopupSubtitle",
-          children: xk("general:name")
-        }), (0, pk.jsx)(Pk.d, {
-          className: Zk()("SaveSchematicName", {
-            Error: ek
+          children: ZF("general:name")
+        }), (0, QF.jsx)(RF.e, {
+          className: NF()("SaveSchematicName", {
+            Error: JF
           }),
-          forcedText: Gk,
-          onValueChange: kk => {
-            Jk(kk), qk(kk)
+          forcedText: yF,
+          onValueChange: FF => {
+            uF(FF), MF(FF)
           },
-          placeholderText: xk("worldBuilder:schematicNamePlaceholder"),
-          maxLength: ik.U
-        }), (0, pk.jsx)("h2", {
-          className: Zk()("SaveSchematicError", {
-            Hidden: !ek
+          placeholderText: ZF("worldBuilder:schematicNamePlaceholder"),
+          maxLength: gF.W
+        }), (0, QF.jsx)("h2", {
+          className: NF()("SaveSchematicError", {
+            Hidden: !JF
           }),
-          children: ek
-        }), (0, pk.jsx)("h2", {
-          className: Zk()("SchematicPopupSubtitle", {
-            Hidden: "file" === mk
+          children: JF
+        }), (0, QF.jsx)("h2", {
+          className: NF()("SchematicPopupSubtitle", {
+            Hidden: "file" === LF
           }),
-          children: xk("general:description")
-        }), (0, pk.jsx)(Pk.d, {
-          className: Zk()("SaveSchematicDescription", {
-            Hidden: "file" === mk
+          children: ZF("general:description")
+        }), (0, QF.jsx)(RF.e, {
+          className: NF()("SaveSchematicDescription", {
+            Hidden: "file" === LF
           }),
-          onValueChange: Mk,
-          placeholderText: xk("worldBuilder:schematicDescriptionPlaceholder"),
-          maxLength: ik.Q,
+          onValueChange: AF,
+          placeholderText: ZF("worldBuilder:schematicDescriptionPlaceholder"),
+          maxLength: gF.T,
           useTextarea: !0
-        }), (0, pk.jsxs)("div", {
-          className: Zk()("SaveSchematicCheckboxContainer", {
-            WarningBorder: "existing" === mk
+        }), (0, QF.jsxs)("div", {
+          className: NF()("SaveSchematicCheckboxContainer", {
+            WarningBorder: "existing" === LF
           }),
-          children: [(0, pk.jsx)(Lk.d, {
-            checked: gk,
-            onChange: kk => {
-              lk(kk.target.checked)
+          children: [(0, QF.jsx)(qF.e, {
+            checked: bF,
+            onChange: FF => {
+              vF(FF.target.checked)
             },
             disabled: !1,
             className: "SaveSchematicCheckbox"
-          }), (0, pk.jsx)("h1", {
+          }), (0, QF.jsx)("h1", {
             className: "SchematicPopupSubtitle",
-            children: xk("existing" === mk ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
+            children: ZF("existing" === LF ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
           })]
-        }), "existing" === mk && (0, pk.jsx)("div", {
+        }), "existing" === LF && (0, QF.jsx)("div", {
           className: "SaveSchematicLobbyCodeWarning",
-          children: xk("worldBuilder:lobbyCodeWarning")
-        }), (0, pk.jsxs)("div", {
+          children: ZF("worldBuilder:lobbyCodeWarning")
+        }), (0, QF.jsxs)("div", {
           className: "SaveSchematicButtons",
-          children: [(0, pk.jsx)(nk.k, {
+          children: [(0, QF.jsx)(CF.i, {
             className: "SaveSchematicButton",
             onClick: () => {
-              qk() && hk(gk, Hk, dk)
+              MF() && VF(bF, pF, HF)
             },
-            children: xk("file" === mk ? "general:download" : "general:save")
-          }), (0, pk.jsx)(nk.S, {
+            children: ZF("file" === LF ? "general:download" : "general:save")
+          }), (0, QF.jsx)(CF.I, {
             className: "SaveSchematicButton",
-            onClick: ck,
-            children: xk("general:cancel")
+            onClick: UF,
+            children: ZF("general:cancel")
           })]
         })]
       })
     }
-    var vk = Gk(1958),
-      Sk = Gk(1480),
-      uk = Gk(1362);
-    async function Dk(kk) {
-      var mk;
-      let Gk;
+    var XF = yF(1984),
+      kF = yF(1516),
+      PF = yF(1379);
+    async function nF(FF) {
+      var LF;
+      let yF;
       try {
-        const mk = await uk.userContextManager.getCurrentUserContext();
-        Gk = await vk.b.makeSocialApiRequest("/social/get-custom-game-live-counts", mk, {
-          schematicId: kk
+        const LF = await PF.userContextManager.getCurrentUserContext();
+        yF = await XF.b.makeSocialApiRequest("/social/get-custom-game-live-counts", LF, {
+          schematicId: FF
         })
-      } catch (ck) {
-        return console.warn("Couldn't count a custom game's players before saving over it", ck), !0
+      } catch (UF) {
+        return console.warn("Couldn't count a custom game's players before saving over it", UF), !0
       }
-      if (!((null === (mk = Gk) || void 0 === mk ? void 0 : mk.players) >= 1)) return !0;
-      const Qk = function(kk) {
+      if (!((null === (LF = yF) || void 0 === LF ? void 0 : LF.players) >= 1)) return !0;
+      const EF = function(FF) {
           let {
-            lobbies: mk,
-            players: Gk
-          } = kk;
-          return mk > 1 ? "worldBuilder:gameUpdateRestartsLobbies" : Gk > 1 ? "worldBuilder:gameUpdateRestartsOneLobby" : "worldBuilder:gameUpdateRestartsOneLobbyOnePlayer"
-        }(Gk),
-        hk = (0, Xk.o)(Sk.e.get().getCurrentLanguageCode(), Qk);
-      return !0 === await Mk.NotificationProvider.showPromptPopup({
+            lobbies: LF,
+            players: yF
+          } = FF;
+          return LF > 1 ? "worldBuilder:gameUpdateRestartsLobbies" : yF > 1 ? "worldBuilder:gameUpdateRestartsOneLobby" : "worldBuilder:gameUpdateRestartsOneLobbyOnePlayer"
+        }(yF),
+        VF = (0, GF.q)(kF.f.get().getCurrentLanguageCode(), EF);
+      return !0 === await AF.NotificationProvider.showPromptPopup({
         icon: "rocket-launch",
-        title: Qk,
+        title: EF,
         textOpts: {
           title: {
-            lobbies: Gk.lobbies.toLocaleString(hk),
-            players: Gk.players.toLocaleString(hk)
+            lobbies: yF.lobbies.toLocaleString(VF),
+            players: yF.players.toLocaleString(VF)
           }
         },
         confirmText: "general:save",
@@ -852,295 +852,295 @@ export const modules = {
         middleScreenPopupContainerClassName: "GameUpdatePrompt"
       }).getResult()
     }
-    var ak = Gk(2579),
-      wk = Gk(1439),
-      Ek = Gk(2300),
-      Yk = Gk(42489);
-    let Ok = null;
+    var IF = yF(2639),
+      DF = yF(1484),
+      WF = yF(2378),
+      KF = yF(42586);
+    let cF = null;
 
-    function Kk(kk) {
-      ak.gameBridge.send("sendChatMessage", {
-        ej: `//export ${kk}`,
+    function mF(FF) {
+      IF.gameBridge.send("sendChatMessage", {
+        xN: `//export ${FF}`,
         channelName: null
       })
     }
 
-    function bk(kk, mk) {
-      if ("devDownloadJson" !== kk) ! function(kk, mk) {
-        const Gk = wk.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, xk.c)().websocketUrl);
-        let Jk = !1;
-        const dk = async (kk, mk) => {
-          if (Jk) return;
-          Jk = !0;
+    function hF(FF, LF) {
+      if ("devDownloadJson" !== FF) ! function(FF, LF) {
+        const yF = DF.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, ZF.b)().websocketUrl);
+        let uF = !1;
+        const HF = async (FF, LF) => {
+          if (uF) return;
+          uF = !0;
           const {
-            gameNameWithVariation: Qk,
-            lobbyName: hk
-          } = (0, xk.c)(), Hk = {
-            gameNameWithVariation: Qk,
-            lobbyName: hk
+            gameNameWithVariation: EF,
+            lobbyName: VF
+          } = (0, ZF.b)(), pF = {
+            gameNameWithVariation: EF,
+            lobbyName: VF
           };
-          return await (0, uk.postJsonWithMetricsCookiesAndJsonResponse)(`${Gk}/schematic/${kk}`, ck.l[kk].toBuffer({
-            ...Hk,
-            ...mk
+          return await (0, PF.postJsonWithMetricsCookiesAndJsonResponse)(`${yF}/schematic/${FF}`, UF.n[FF].toBuffer({
+            ...pF,
+            ...LF
           }), {
             retries: 1
           })
         };
-        if ("Plugin|WorldBuilder|SaveSchematic" === kk) {
-          let kk = !1;
-          ! function(kk) {
+        if ("Plugin|WorldBuilder|SaveSchematic" === FF) {
+          let FF = !1;
+          ! function(FF) {
             let {
-              ownedSchematics: mk,
-              onChosenDownload: Gk,
-              onChosenEdit: Qk,
-              onChosenNew: hk,
-              onClose: ck
-            } = kk;
-            Mk.NotificationProvider.showCustomPopup({
-              body: kk => (0, pk.jsx)(Ik, {
-                ownedSchematics: mk,
-                onChosenDownload: Gk,
-                onChosenEdit: Qk,
-                onChosenNew: hk,
-                onClose: kk
+              ownedSchematics: LF,
+              onChosenDownload: yF,
+              onChosenEdit: EF,
+              onChosenNew: VF,
+              onClose: UF
+            } = FF;
+            AF.NotificationProvider.showCustomPopup({
+              body: FF => (0, QF.jsx)(fF, {
+                ownedSchematics: LF,
+                onChosenDownload: yF,
+                onChosenEdit: EF,
+                onChosenNew: VF,
+                onClose: FF
               }),
               middleScreenPopupClassName: "SchematicPopup",
-              onClose: ck,
+              onClose: UF,
               unlockPointerKey: "schematicSaverPopup"
             })
           }({
-            ownedSchematics: mk,
-            onChosenDownload: (kk, mk) => {
-              dk("download-schematic", {
-                name: kk,
-                includeLobbyCode: mk
-              }).then((mk => {
+            ownedSchematics: LF,
+            onChosenDownload: (FF, LF) => {
+              HF("download-schematic", {
+                name: FF,
+                includeLobbyCode: LF
+              }).then((LF => {
                 let {
                   buffer: {
-                    data: Gk
+                    data: yF
                   }
-                } = mk;
-                const hk = Qk.Tj.from(Gk);
-                (0, Ek.downloadBlob)(new Blob([hk], {
+                } = LF;
+                const VF = EF.Nr.from(yF);
+                (0, WF.downloadBlob)(new Blob([VF], {
                   type: "application/octet-stream"
-                }), `${kk}.bloxdschem`)
+                }), `${FF}.bloxdschem`)
               }))
             },
             onClose: () => {
-              if (kk) return;
-              dk("cancel", {})
+              if (FF) return;
+              HF("cancel", {})
             },
-            onChosenEdit: (mk, Gk, Qk, hk) => {
-              const ck = {
-                schematicId: mk,
-                name: Gk,
-                description: Qk,
-                includeLobbyCode: hk
+            onChosenEdit: (LF, yF, EF, VF) => {
+              const UF = {
+                schematicId: LF,
+                name: yF,
+                description: EF,
+                includeLobbyCode: VF
               };
-              kk = !0, Dk(mk).then((kk => {
-                if (kk) dk("save-to-profile", ck);
+              FF = !0, nF(LF).then((FF => {
+                if (FF) HF("save-to-profile", UF);
                 else {
-                  dk("cancel", {})
+                  HF("cancel", {})
                 }
               }))
             },
-            onChosenNew: (kk, mk, Gk) => {
-              dk("save-to-profile", {
+            onChosenNew: (FF, LF, yF) => {
+              HF("save-to-profile", {
                 schematicId: null,
-                name: kk,
-                description: mk,
-                includeLobbyCode: Gk
+                name: FF,
+                description: LF,
+                includeLobbyCode: yF
               })
             }
           })
-        } else if ("Plugin|WorldBuilder|LoadSchematic" === kk) ! function(kk) {
+        } else if ("Plugin|WorldBuilder|LoadSchematic" === FF) ! function(FF) {
           let {
-            ownedSchematics: mk,
-            onChosenFile: Gk,
-            onChosenPreset: Qk,
-            onClose: hk
-          } = kk;
-          Mk.NotificationProvider.showCustomPopup({
-            body: kk => (0, pk.jsx)(Ck, {
-              ownedSchematics: mk,
-              onChosenFile: Gk,
-              onChosenPreset: Qk,
-              onClose: kk
+            ownedSchematics: LF,
+            onChosenFile: yF,
+            onChosenPreset: EF,
+            onClose: VF
+          } = FF;
+          AF.NotificationProvider.showCustomPopup({
+            body: FF => (0, QF.jsx)(wF, {
+              ownedSchematics: LF,
+              onChosenFile: yF,
+              onChosenPreset: EF,
+              onClose: FF
             }),
             middleScreenPopupClassName: "SchematicPopup",
-            onClose: hk,
+            onClose: VF,
             unlockPointerKey: "schematicLoaderPopup"
           })
         }({
-          ownedSchematics: mk,
-          onChosenFile: async kk => {
-            const mk = Qk.Tj.from(await kk.arrayBuffer()),
+          ownedSchematics: LF,
+          onChosenFile: async FF => {
+            const LF = EF.Nr.from(await FF.arrayBuffer()),
               {
-                gameNameWithVariation: hk,
-                lobbyName: Hk
-              } = (0, xk.c)();
-            await (0, uk.postBinaryWithMetricsCookiesAndCustomResponse)(`${Gk}/schematic/upload-schematic`, ck.l["upload-schematic"].toBuffer({
-              gameNameWithVariation: hk,
-              lobbyName: Hk,
-              schematic: mk
+                gameNameWithVariation: VF,
+                lobbyName: pF
+              } = (0, ZF.b)();
+            await (0, PF.postBinaryWithMetricsCookiesAndCustomResponse)(`${yF}/schematic/upload-schematic`, UF.n["upload-schematic"].toBuffer({
+              gameNameWithVariation: VF,
+              lobbyName: pF,
+              schematic: LF
             }), {
               retries: 1
-            }, uk.HttpPayloadType.json)
+            }, PF.HttpPayloadType.json)
           },
-          onChosenPreset: kk => {
-            dk("load-from-profile", {
-              schematicId: kk
+          onChosenPreset: FF => {
+            HF("load-from-profile", {
+              schematicId: FF
             })
           },
           onClose: () => {
-            dk("cancel", {})
+            HF("cancel", {})
           }
         });
-        else if ("Plugin|WorldBuilder|ListSchematics" === kk)(0, Hk.e)({
-          ownedSchematics: Array.isArray(mk) ? mk : mk.schematics,
-          currentWorldSchematicId: Array.isArray(mk) ? null : mk.currentWorldSchematicId,
+        else if ("Plugin|WorldBuilder|ListSchematics" === FF)(0, pF.g)({
+          ownedSchematics: Array.isArray(LF) ? LF : LF.schematics,
+          currentWorldSchematicId: Array.isArray(LF) ? null : LF.currentWorldSchematicId,
           onClose: () => {
-            dk("cancel", {})
+            HF("cancel", {})
           }
         });
-        else if ("Plugin|WorldBuilder|ExportWorld" === kk) {
-          var Zk;
-          const kk = null !== (Zk = mk.schematic) && void 0 !== Zk ? Zk : mk;
-          (0, Rk.n)({
-            schematic: kk,
-            inSourceWorld: kk.schematicId === mk.currentWorldSchematicId,
-            presetGameCategory: (0, Yk.k)(),
+        else if ("Plugin|WorldBuilder|ExportWorld" === FF) {
+          var NF;
+          const FF = null !== (NF = LF.schematic) && void 0 !== NF ? NF : LF;
+          (0, aF.j)({
+            schematic: FF,
+            inSourceWorld: FF.schematicId === LF.currentWorldSchematicId,
+            presetGameCategory: (0, KF.n)(),
             onClose: () => {
-              dk("cancel", {})
+              HF("cancel", {})
             }
           })
-        } else if ("Plugin|WorldBuilder|ConfirmGameUpdate" === kk) {
-          var jk;
-          if (!Array.isArray(mk) || "string" !== typeof mk[0] || "string" !== typeof mk[1]) return;
-          const [kk, Gk] = mk;
-          if ((null === (jk = Ok) || void 0 === jk ? void 0 : jk.token) === Gk) return void(null !== Ok.answer && Kk(Ok.answer));
-          const Qk = {
-            token: Gk,
+        } else if ("Plugin|WorldBuilder|ConfirmGameUpdate" === FF) {
+          var rF;
+          if (!Array.isArray(LF) || "string" !== typeof LF[0] || "string" !== typeof LF[1]) return;
+          const [FF, yF] = LF;
+          if ((null === (rF = cF) || void 0 === rF ? void 0 : rF.token) === yF) return void(null !== cF.answer && mF(cF.answer));
+          const EF = {
+            token: yF,
             answer: null
           };
-          Ok = Qk, Dk(kk).then((kk => {
-            Qk.answer = `${kk?hk.q:hk.m}${Gk}`, Kk(Qk.answer)
+          cF = EF, nF(FF).then((FF => {
+            EF.answer = `${FF?VF.g:VF.f}${yF}`, mF(EF.answer)
           }))
-        } else console.error(`Unknown plugin message type ${kk}`)
-      }(kk, mk);
+        } else console.error(`Unknown plugin message type ${FF}`)
+      }(FF, LF);
       else {
-        const kk = JSON.stringify(mk.data, null, 2);
-        (0, Ek.downloadBlob)(new Blob([kk], {
+        const FF = JSON.stringify(LF.data, null, 2);
+        (0, WF.downloadBlob)(new Blob([FF], {
           type: "application/json"
-        }), mk.filename)
+        }), LF.filename)
       }
     }
   },
-  8079: (kk, mk, Gk) => {
-    function Qk(kk, mk) {
-      return xk(kk, mk)
+  8041: (FF, LF, yF) => {
+    function EF(FF, LF) {
+      return ZF(FF, LF)
     }
 
-    function hk(kk, mk) {
-      return xk(ck(kk), ck(mk))
+    function VF(FF, LF) {
+      return ZF(UF(FF), UF(LF))
     }
 
-    function ck(kk) {
-      var mk, Gk, Qk, hk, ck;
+    function UF(FF) {
+      var LF, yF, EF, VF, UF;
       return {
-        textureOverrides: null !== (mk = kk.textureOverrides) && void 0 !== mk ? mk : {},
-        modelOverrides: null !== (Gk = kk.modelOverrides) && void 0 !== Gk ? Gk : {},
-        skyBoxes: null !== (Qk = kk.skyBoxes) && void 0 !== Qk ? Qk : {},
-        customCss: null !== (hk = kk.customCss) && void 0 !== hk ? hk : {
+        textureOverrides: null !== (LF = FF.textureOverrides) && void 0 !== LF ? LF : {},
+        modelOverrides: null !== (yF = FF.modelOverrides) && void 0 !== yF ? yF : {},
+        skyBoxes: null !== (EF = FF.skyBoxes) && void 0 !== EF ? EF : {},
+        customCss: null !== (VF = FF.customCss) && void 0 !== VF ? VF : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (ck = kk.animations) && void 0 !== ck ? ck : {}
+        animations: null !== (UF = FF.animations) && void 0 !== UF ? UF : {}
       }
     }
 
-    function xk(kk, mk) {
-      if (kk === mk) return !0;
-      if ("object" !== typeof kk || "object" !== typeof mk || null === kk || null === mk || Array.isArray(kk) !== Array.isArray(mk)) return !1;
-      const Gk = kk,
-        Qk = mk,
-        hk = Object.keys(Gk);
-      return hk.length === Object.keys(Qk).length && hk.every((kk => Object.prototype.hasOwnProperty.call(Qk, kk) && xk(Gk[kk], Qk[kk])))
+    function ZF(FF, LF) {
+      if (FF === LF) return !0;
+      if ("object" !== typeof FF || "object" !== typeof LF || null === FF || null === LF || Array.isArray(FF) !== Array.isArray(LF)) return !1;
+      const yF = FF,
+        EF = LF,
+        VF = Object.keys(yF);
+      return VF.length === Object.keys(EF).length && VF.every((FF => Object.prototype.hasOwnProperty.call(EF, FF) && ZF(yF[FF], EF[FF])))
     }
-    Gk.d(mk, {
-      e: () => hk,
-      f: () => Qk
+    yF.d(LF, {
+      b: () => VF,
+      d: () => EF
     })
   },
-  8072: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => xk,
-      h: () => Hk
+  8032: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => ZF,
+      f: () => pF
     });
-    var Qk = Gk(3021),
-      hk = Gk(8079);
-    let ck = null;
+    var EF = yF(3029),
+      VF = yF(8041);
+    let UF = null;
 
-    function xk(kk) {
-      ck = {
-        pack: kk.metaData.id === Qk.c ? null : kk
+    function ZF(FF) {
+      UF = {
+        pack: FF.metaData.id === EF.e ? null : FF
       }
     }
 
-    function Hk(kk) {
-      return !(null === ck || !(0, hk.f)(ck.pack, kk)) && (ck = null, !0)
+    function pF(FF) {
+      return !(null === UF || !(0, VF.d)(UF.pack, FF)) && (UF = null, !0)
     }
   },
-  8002: (kk, mk, Gk) => {
-    var Qk = Gk(8008);
+  7977: (FF, LF, yF) => {
+    var EF = yF(7985);
 
-    function hk() {}
+    function VF() {}
 
-    function ck() {}
-    ck.resetWarningCache = hk, kk.exports = function() {
-      function kk(kk, mk, Gk, hk, ck, xk) {
-        if (xk !== Qk) {
-          var Hk = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw Hk.name = "Invariant Violation", Hk
+    function UF() {}
+    UF.resetWarningCache = VF, FF.exports = function() {
+      function FF(FF, LF, yF, VF, UF, ZF) {
+        if (ZF !== EF) {
+          var pF = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw pF.name = "Invariant Violation", pF
         }
       }
 
-      function mk() {
-        return kk
+      function LF() {
+        return FF
       }
-      kk.isRequired = kk;
-      var Gk = {
-        array: kk,
-        bigint: kk,
-        bool: kk,
-        func: kk,
-        number: kk,
-        object: kk,
-        string: kk,
-        symbol: kk,
-        any: kk,
-        arrayOf: mk,
-        element: kk,
-        elementType: kk,
-        instanceOf: mk,
-        node: kk,
-        objectOf: mk,
-        oneOf: mk,
-        oneOfType: mk,
-        shape: mk,
-        exact: mk,
-        checkPropTypes: ck,
-        resetWarningCache: hk
+      FF.isRequired = FF;
+      var yF = {
+        array: FF,
+        bigint: FF,
+        bool: FF,
+        func: FF,
+        number: FF,
+        object: FF,
+        string: FF,
+        symbol: FF,
+        any: FF,
+        arrayOf: LF,
+        element: FF,
+        elementType: FF,
+        instanceOf: LF,
+        node: FF,
+        objectOf: LF,
+        oneOf: LF,
+        oneOfType: LF,
+        shape: LF,
+        exact: LF,
+        checkPropTypes: UF,
+        resetWarningCache: VF
       };
-      return Gk.PropTypes = Gk, Gk
+      return yF.PropTypes = yF, yF
     }
   },
-  7997: (kk, mk, Gk) => {
-    kk.exports = Gk(8002)()
+  7971: (FF, LF, yF) => {
+    FF.exports = yF(7977)()
   },
-  8008: kk => {
-    kk.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  7985: FF => {
+    FF.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

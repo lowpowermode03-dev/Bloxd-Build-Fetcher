@@ -1,213 +1,213 @@
 export const id = 163;
 export const ids = [163, 201];
 export const modules = {
-  10371: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => xk,
-      shaderPackTextures: () => Hk
+  10313: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => ZF,
+      shaderPackTextures: () => pF
     });
-    var Qk = Gk(8058);
-    let hk = null,
-      ck = null;
+    var EF = yF(8022);
+    let VF = null,
+      UF = null;
 
-    function xk() {
-      return ck ??= Promise.all([Gk.e(100), Gk.e(175)]).then((() => Gk(43909))).then((kk => {
+    function ZF() {
+      return UF ??= Promise.all([yF.e(100), yF.e(175)]).then((() => yF(43989))).then((FF => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: mk,
-          textureNameToIndex: Gk,
-          textureAnimationData: ck
-        } = kk;
-        return hk ??= (0, Qk.i)(Gk, ck, mk), hk
-      })), ck
+          FORMER_BLOCK_IMAGE_NAMES: LF,
+          textureNameToIndex: yF,
+          textureAnimationData: UF
+        } = FF;
+        return VF ??= (0, EF.m)(yF, UF, LF), VF
+      })), UF
     }
 
-    function Hk() {
-      if (null === hk) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return hk
+    function pF() {
+      if (null === VF) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return VF
     }
   },
-  8058: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Hk,
-      f: () => xk,
-      h: () => Qk,
-      i: () => Xk,
-      m: () => jk,
-      o: () => hk,
-      s: () => ck,
-      v: () => dk,
-      x: () => Zk,
-      z: () => Mk
+  8022: (FF, LF, yF) => {
+    yF.d(LF, {
+      B: () => AF,
+      e: () => pF,
+      f: () => ZF,
+      j: () => EF,
+      m: () => GF,
+      o: () => rF,
+      r: () => VF,
+      u: () => UF,
+      v: () => HF,
+      x: () => NF
     });
-    const Qk = 5;
+    const EF = 5;
 
-    function hk(kk) {
-      return kk === Qk
+    function VF(FF) {
+      return FF === EF
     }
 
-    function ck(kk) {
-      return [...kk.features]
+    function UF(FF) {
+      return [...FF.features]
     }
-    const xk = 262144,
-      Hk = 256,
-      Jk = 256;
+    const ZF = 262144,
+      pF = 256,
+      uF = 256;
 
-    function dk(kk) {
-      if ("object" !== typeof kk || null === kk || Array.isArray(kk)) return "The pack has no files.";
-      const mk = [];
-      for (const [Gk, Qk] of Object.entries(kk)) {
-        if ("string" !== typeof Qk) return `${Gk} isn't text.`;
-        mk.push({
-          path: Gk,
-          source: Qk
+    function HF(FF) {
+      if ("object" !== typeof FF || null === FF || Array.isArray(FF)) return "The pack has no files.";
+      const LF = [];
+      for (const [yF, EF] of Object.entries(FF)) {
+        if ("string" !== typeof EF) return `${yF} isn't text.`;
+        LF.push({
+          path: yF,
+          source: EF
         })
       }
-      return mk.sort(((kk, mk) => jk(kk.path, mk.path))),
-        function(kk) {
-          if (0 === kk.length) return "The pack has no .wgsl files.";
-          if (kk.length > Hk) return `The pack has more than ${Hk} .wgsl files.`;
-          const mk = new Set;
+      return LF.sort(((FF, LF) => rF(FF.path, LF.path))),
+        function(FF) {
+          if (0 === FF.length) return "The pack has no .wgsl files.";
+          if (FF.length > pF) return `The pack has more than ${pF} .wgsl files.`;
+          const LF = new Set;
           for (const {
-              path: Gk
+              path: yF
             }
-            of kk) {
-            const kk = nk(Gk);
-            if (null !== kk) return kk;
-            if (mk.has(Gk)) return `The pack has two files at ${Gk}.`;
-            mk.add(Gk)
+            of FF) {
+            const FF = CF(yF);
+            if (null !== FF) return FF;
+            if (LF.has(yF)) return `The pack has two files at ${yF}.`;
+            LF.add(yF)
           }
-          return Mk(kk) > xk ? `The pack's .wgsl files are over ${xk/1024} KB in total.` : null
-        }(mk) ?? mk
+          return AF(FF) > ZF ? `The pack's .wgsl files are over ${ZF/1024} KB in total.` : null
+        }(LF) ?? LF
     }
 
-    function Zk(kk) {
-      const mk = {};
-      for (const Gk of kk) mk[Gk.path] = Gk.source;
-      return mk
+    function NF(FF) {
+      const LF = {};
+      for (const yF of FF) LF[yF.path] = yF.source;
+      return LF
     }
 
-    function jk(kk, mk) {
-      return kk < mk ? -1 : kk > mk ? 1 : 0
+    function rF(FF, LF) {
+      return FF < LF ? -1 : FF > LF ? 1 : 0
     }
 
-    function Mk(kk) {
-      const mk = new TextEncoder;
-      let Gk = 0;
+    function AF(FF) {
+      const LF = new TextEncoder;
+      let yF = 0;
       for (const {
-          source: Qk
+          source: EF
         }
-        of kk) Gk += mk.encode(Qk).byteLength;
-      return Gk
+        of FF) yF += LF.encode(EF).byteLength;
+      return yF
     }
 
-    function nk(kk) {
-      if (!kk.toLowerCase().endsWith(".wgsl")) return `${kk} isn't a .wgsl file.`;
-      if (kk.length > Jk) return `A file path is over ${Jk} characters.`;
-      if (kk.includes("\\") || /[\u0000-\u001f]/.test(kk)) return `${kk} isn't a valid file path.`;
-      return kk.split("/").some((kk => "" === kk || "." === kk || ".." === kk)) ? `${kk} isn't a valid file path.` : null
+    function CF(FF) {
+      if (!FF.toLowerCase().endsWith(".wgsl")) return `${FF} isn't a .wgsl file.`;
+      if (FF.length > uF) return `A file path is over ${uF} characters.`;
+      if (FF.includes("\\") || /[\u0000-\u001f]/.test(FF)) return `${FF} isn't a valid file path.`;
+      return FF.split("/").some((FF => "" === FF || "." === FF || ".." === FF)) ? `${FF} isn't a valid file path.` : null
     }
-    const ek = /^(.*)\[rot\[([1-4])$/;
+    const JF = /^(.*)\[rot\[([1-4])$/;
 
-    function Xk(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const Qk = new Map;
-      mk.forEach(((kk, mk) => {
+    function GF(FF, LF) {
+      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const EF = new Map;
+      LF.forEach(((FF, LF) => {
         let {
-          numAnimStates: Gk,
-          animStartIdx: hk
-        } = kk;
-        for (let ck = 1; ck < Gk; ck++) Qk.set(hk + ck - 1, mk)
+          numAnimStates: yF,
+          animStartIdx: VF
+        } = FF;
+        for (let UF = 1; UF < yF; UF++) EF.set(VF + UF - 1, LF)
       }));
-      const hk = Object.entries(kk),
-        ck = new Map;
-      for (const [Xk, Uk] of hk) {
-        const kk = ek.exec(Xk);
-        "1" === kk?.[2] && ck.set(kk[1], Uk + 1)
+      const VF = Object.entries(FF),
+        UF = new Map;
+      for (const [GF, eF] of VF) {
+        const FF = JF.exec(GF);
+        "1" === FF?.[2] && UF.set(FF[1], eF + 1)
       }
-      const xk = kk => {
-          const mk = ek.exec(kk);
-          return mk && ck.has(mk[1]) ? {
-            root: mk[1],
-            rotation: Number(mk[2]) - 1
+      const ZF = FF => {
+          const LF = JF.exec(FF);
+          return LF && UF.has(LF[1]) ? {
+            root: LF[1],
+            rotation: Number(LF[2]) - 1
           } : null
         },
-        Hk = new Set(hk.map((kk => {
-          let [mk] = kk;
-          return xk(mk)?.root ?? mk
+        pF = new Set(VF.map((FF => {
+          let [LF] = FF;
+          return ZF(LF)?.root ?? LF
         }))),
-        Jk = (kk, Gk) => {
-          const Qk = kk.replace(/_?0$/, "");
-          return (mk[Gk]?.numAnimStates ?? 0) > 1 && !Hk.has(Qk) ? Qk : kk
+        uF = (FF, yF) => {
+          const EF = FF.replace(/_?0$/, "");
+          return (LF[yF]?.numAnimStates ?? 0) > 1 && !pF.has(EF) ? EF : FF
         },
-        dk = new Map;
-      for (const [ek, Xk] of hk) dk.set(Xk, Jk(xk(ek)?.root ?? ek, Xk));
-      const Zk = hk.reduce(((kk, mk) => {
-          let [, Gk] = mk;
-          return Math.max(kk, Gk + 1)
+        HF = new Map;
+      for (const [JF, GF] of VF) HF.set(GF, uF(ZF(JF)?.root ?? JF, GF));
+      const NF = VF.reduce(((FF, LF) => {
+          let [, yF] = LF;
+          return Math.max(FF, yF + 1)
         }), 0),
-        jk = Array.from({
-          length: Zk
-        }, ((kk, mk) => ({
-          id: mk + 1,
+        rF = Array.from({
+          length: NF
+        }, ((FF, LF) => ({
+          id: LF + 1,
           rotation: 0
         }))),
-        Mk = new Map,
-        nk = new Map;
-      for (const [ek, Xk] of hk) {
-        const kk = xk(ek),
-          mk = Qk.get(Xk);
-        if (void 0 !== mk) {
-          const Gk = dk.get(mk);
-          nk.set(ek, {
-            name: ek,
-            texture: Gk,
+        AF = new Map,
+        CF = new Map;
+      for (const [JF, GF] of VF) {
+        const FF = ZF(JF),
+          LF = EF.get(GF);
+        if (void 0 !== LF) {
+          const yF = HF.get(LF);
+          CF.set(JF, {
+            name: JF,
+            texture: yF,
             kind: "frame"
-          }), kk && !nk.has(kk.root) && nk.set(kk.root, {
-            name: kk.root,
-            texture: Gk,
+          }), FF && !CF.has(FF.root) && CF.set(FF.root, {
+            name: FF.root,
+            texture: yF,
             kind: "frame"
           });
           continue
         }
-        const Gk = dk.get(Xk),
-          hk = kk?.root ?? ek;
-        if (Gk !== hk && nk.set(hk, {
-            name: hk,
-            texture: Gk,
+        const yF = HF.get(GF),
+          VF = FF?.root ?? JF;
+        if (yF !== VF && CF.set(VF, {
+            name: VF,
+            texture: yF,
             kind: "frame"
-          }), kk) {
-          const mk = ck.get(kk.root);
-          jk[Xk] = {
-            id: mk,
-            rotation: kk.rotation
-          }, Mk.set(Gk, mk), nk.set(ek, {
-            name: ek,
-            texture: Gk,
+          }), FF) {
+          const LF = UF.get(FF.root);
+          rF[GF] = {
+            id: LF,
+            rotation: FF.rotation
+          }, AF.set(yF, LF), CF.set(JF, {
+            name: JF,
+            texture: yF,
             kind: "rotation"
           })
-        } else Mk.set(Gk, Xk + 1)
+        } else AF.set(yF, GF + 1)
       }
-      for (const ek of Mk.keys()) nk.delete(ek);
-      for (const [ek, Xk] of Gk) {
-        const kk = Mk.get(Xk);
-        void 0 === kk || Mk.has(ek) || (Mk.set(ek, kk), nk.delete(ek))
+      for (const JF of AF.keys()) CF.delete(JF);
+      for (const [JF, GF] of yF) {
+        const FF = AF.get(GF);
+        void 0 === FF || AF.has(JF) || (AF.set(JF, FF), CF.delete(JF))
       }
       return {
-        named: [...Mk].sort(((kk, mk) => {
-          let [Gk] = kk, [Qk] = mk;
-          return Gk < Qk ? -1 : Gk > Qk ? 1 : 0
-        })).map((kk => {
-          let [mk, Gk] = kk;
+        named: [...AF].sort(((FF, LF) => {
+          let [yF] = FF, [EF] = LF;
+          return yF < EF ? -1 : yF > EF ? 1 : 0
+        })).map((FF => {
+          let [LF, yF] = FF;
           return {
-            name: mk,
-            id: Gk
+            name: LF,
+            id: yF
           }
         })),
-        aliases: [...nk.values()],
-        layers: jk
+        aliases: [...CF.values()],
+        layers: rF
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

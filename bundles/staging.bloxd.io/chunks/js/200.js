@@ -1,567 +1,567 @@
 export const id = 200;
 export const ids = [200];
 export const modules = {
-  44075: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => Hk,
-      e: () => Jk
+  44157: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => pF,
+      g: () => uF
     });
-    var Qk = Gk(41424),
-      hk = Gk(44082),
-      ck = Gk(5963),
-      xk = Gk(3121);
+    var EF = yF(41568),
+      VF = yF(44165),
+      UF = yF(5945),
+      ZF = yF(3133);
 
-    function Hk() {
-      (0, xk.g)() && (0, Qk.n)()
+    function pF() {
+      (0, ZF.g)() && (0, EF.m)()
     }
 
-    function Jk() {
-      (0, ck.j)() && (0, hk.o)()
+    function uF() {
+      (0, UF.e)() && (0, VF.k)()
     }
   },
-  44096: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => dk,
-      f: () => Zk
+  44175: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => HF,
+      d: () => NF
     });
-    var Qk = Gk(44099),
-      hk = Gk(44061),
-      ck = Gk(6829),
-      xk = Gk(980),
-      Hk = Gk(41680),
-      Jk = Gk(44075);
-    async function dk(kk, mk) {
-      return await Promise.all([(0, ck.e)(void 0, !0), (0, xk.l)()]), (0, Jk.d)(), (0, Jk.e)(), (0, Qk.r)(kk, hk.g, {
-        ...mk,
-        memoryMaximumBytes: (0, Hk.l)()
+    var EF = yF(44183),
+      VF = yF(44138),
+      UF = yF(6834),
+      ZF = yF(952),
+      pF = yF(41806),
+      uF = yF(44157);
+    async function HF(FF, LF) {
+      return await Promise.all([(0, UF.g)(void 0, !0), (0, ZF.g)()]), (0, uF.c)(), (0, uF.g)(), (0, EF.o)(FF, VF.e, {
+        ...LF,
+        memoryMaximumBytes: (0, pF.k)()
       })
     }
-    async function Zk() {
-      return await (0, ck.e)(void 0, !0), (0, Qk.w)((0, Hk.l)())
+    async function NF() {
+      return await (0, UF.g)(void 0, !0), (0, EF.t)((0, pF.k)())
     }
   },
-  44070: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/bloxd_wasm_models_bg.ed78821669c1afda21e6.wasm"
+  44149: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/bloxd_wasm_models_bg.c1b6e4b8b21b74fc3a64.wasm"
   },
-  44065: (kk, mk, Gk) => {
-    kk.exports = Gk.p + "static/media/bloxd_wasm_workers_bg.79d3b6fea9ae78a1e9f4.wasm"
+  44141: (FF, LF, yF) => {
+    FF.exports = yF.p + "static/media/bloxd_wasm_workers_bg.acfcb69e27b9cc65063d.wasm"
   },
-  44099: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => gk,
-      f: () => Ck,
-      j: () => ik,
-      m: () => Xk,
-      n: () => Pk,
-      r: () => Uk,
-      s: () => lk,
-      w: () => qk
+  44183: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => bF,
+      f: () => wF,
+      g: () => gF,
+      j: () => GF,
+      l: () => RF,
+      o: () => eF,
+      s: () => vF,
+      t: () => MF
     });
-    var Qk = Gk(3358),
-      hk = Gk(3378),
-      ck = Gk(41424),
-      xk = Gk(10358),
-      Hk = Gk(7574),
-      Jk = Gk(44082);
-    let dk = null,
-      Zk = !1;
-    const jk = new Map,
-      Mk = new Map;
-    let nk = null;
+    var EF = yF(3363),
+      VF = yF(3380),
+      UF = yF(41568),
+      ZF = yF(10305),
+      pF = yF(7578),
+      uF = yF(44165);
+    let HF = null,
+      NF = !1;
+    const rF = new Map,
+      AF = new Map;
+    let CF = null;
 
-    function ek(kk) {
-      const mk = mk => kk.filter((kk => jk.get(kk)?.state === mk)).length,
-        Gk = mk("compiled");
-      return Gk > 0 && Gk === kk.length ? "compiled" : Gk + mk("compiling") > 0 ? "compiling" : "none"
+    function JF(FF) {
+      const LF = LF => FF.filter((FF => rF.get(FF)?.state === LF)).length,
+        yF = LF("compiled");
+      return yF > 0 && yF === FF.length ? "compiled" : yF + LF("compiling") > 0 ? "compiling" : "none"
     }
 
-    function Xk() {
-      return nk ?? ek([...jk.keys()])
+    function GF() {
+      return CF ?? JF([...rF.keys()])
     }
 
-    function Uk(kk, mk, Gk) {
-      if (null === dk) dk = Rk(kk, mk, Gk?.memoryMaximumBytes);
-      else if (function(kk, mk, Gk) {
-          mk !== kk.build ? console.warn(`Bloxd wasm: ${mk.name} was asked for after ${kk.build.name} started loading, which this thread keeps`) : Gk.name !== kk.workers.name && console.warn(`Bloxd wasm: ${Gk.name} was asked for workers after ${kk.workers.name}, which this thread keeps`)
-        }(dk, kk, mk), dk.recycled && null !== dk.Sj.compiled) return dk = pk(dk.build, dk.workers, dk.Sj.compiled, Gk?.memoryMaximumBytes ?? dk.memoryMaximumBytes), dk.loaded;
-      return Gk?.reloadFailedDownload && !Zk && (0, Qk.X)() && (Zk = !0, dk = Rk(dk.build, dk.workers, dk.memoryMaximumBytes)), dk.loaded
+    function eF(FF, LF, yF) {
+      if (null === HF) HF = aF(FF, LF, yF?.memoryMaximumBytes);
+      else if (function(FF, LF, yF) {
+          LF !== FF.build ? console.warn(`Bloxd wasm: ${LF.name} was asked for after ${FF.build.name} started loading, which this thread keeps`) : yF.name !== FF.workers.name && console.warn(`Bloxd wasm: ${yF.name} was asked for workers after ${FF.workers.name}, which this thread keeps`)
+        }(HF, FF, LF), HF.recycled && null !== HF.Ar.compiled) return HF = QF(HF.build, HF.workers, HF.Ar.compiled, yF?.memoryMaximumBytes ?? HF.memoryMaximumBytes), HF.loaded;
+      return yF?.reloadFailedDownload && !NF && (0, EF.Y)() && (NF = !0, HF = aF(HF.build, HF.workers, HF.memoryMaximumBytes)), HF.loaded
     }
 
-    function gk() {
-      return null !== dk && !dk.recycled && null !== dk.Sj.compiled && "ready" === (0, Qk.t)() && (0, Qk.h)() === dk.build && "function" === typeof dk.build.bindings.Dn
+    function bF() {
+      return null !== HF && !HF.recycled && null !== HF.Ar.compiled && "ready" === (0, EF.x)() && (0, EF.h)() === HF.build && "function" === typeof HF.build.bindings.wC
     }
 
-    function lk() {
-      return !(null === dk || !gk()) && (dk.build.bindings.Dn(), (0, Qk._)(), Mk.clear(), dk = {
-        ...dk,
-        loaded: (0, hk.h)((kk => {
-          kk(!1)
+    function vF() {
+      return !(null === HF || !bF()) && (HF.build.bindings.wC(), (0, EF.$)(), AF.clear(), HF = {
+        ...HF,
+        loaded: (0, VF.j)((FF => {
+          FF(!1)
         })),
         recycled: !0
       }, !0)
     }
 
-    function pk(kk, mk, Gk, hk) {
-      const ck = (0, Qk.z)((() => ((0, Hk.s)(), Mk.clear(), Mk.set(kk.name, {
-        path: "Sj",
+    function QF(FF, LF, yF, VF) {
+      const UF = (0, EF.C)((() => ((0, pF.q)(), AF.clear(), AF.set(FF.name, {
+        path: "Ar",
         ms: 0
-      }), Mk.set(mk.name, {
-        path: "Sj",
+      }), AF.set(LF.name, {
+        path: "Ar",
         ms: 0
-      }), Promise.resolve(Gk))), kk, hk);
+      }), Promise.resolve(yF))), FF, VF);
       return {
-        build: kk,
-        workers: mk,
-        memoryMaximumBytes: hk,
-        loaded: ck,
-        Sj: {
-          compiled: Gk
+        build: FF,
+        workers: LF,
+        memoryMaximumBytes: VF,
+        loaded: UF,
+        Ar: {
+          compiled: yF
         },
         recycled: !1
       }
     }
 
-    function qk(kk) {
-      if (null === dk) return (0, hk.h)((kk => {
-        kk(!1)
+    function MF(FF) {
+      if (null === HF) return (0, VF.j)((FF => {
+        FF(!1)
       }));
-      if (!dk.recycled && (0, Qk.V)()) {
+      if (!HF.recycled && (0, EF.V)()) {
         const {
-          build: mk,
-          workers: Gk,
-          Sj: Qk
-        } = dk, hk = kk ?? dk.memoryMaximumBytes;
-        dk = null === Qk.compiled ? Rk(mk, Gk, hk) : pk(mk, Gk, Qk.compiled, hk)
+          build: LF,
+          workers: yF,
+          Ar: EF
+        } = HF, VF = FF ?? HF.memoryMaximumBytes;
+        HF = null === EF.compiled ? aF(LF, yF, VF) : QF(LF, yF, EF.compiled, VF)
       }
-      return dk.loaded
+      return HF.loaded
     }
 
-    function Ck(kk, mk, Gk) {
-      if (null !== dk) return (0, hk.g)([]);
-      const Qk = kk.filter((kk => !jk.has(kk.name))).map((kk => {
-        const Qk = new AbortController,
-          Hk = () => {
-            Zk.downloaded = !1, null !== dk && Qk.abort()
+    function wF(FF, LF, yF) {
+      if (null !== HF) return (0, VF.f)([]);
+      const EF = FF.filter((FF => !rF.has(FF.name))).map((FF => {
+        const EF = new AbortController,
+          pF = () => {
+            NF.downloaded = !1, null !== HF && EF.abort()
           },
-          Zk = {
-            compiled: (0, ck.e)((() => (0, Jk.d)(kk, (0, xk.c)(kk.name, "ahead"), {
-              priority: mk,
-              Nm: Qk.signal,
-              onProgress: Gk,
+          NF = {
+            compiled: (0, UF.b)((() => (0, uF.b)(FF, (0, ZF.d)(FF.name, "ahead"), {
+              priority: LF,
+              hL: EF.signal,
+              onProgress: yF,
               onDownloaded: () => {
-                Zk.downloaded = !0
+                NF.downloaded = !0
               },
-              onRefetch: Hk,
+              onRefetch: pF,
               retries: {
-                onRetry: Hk
+                onRetry: pF
               }
             }))),
-            cancel: Qk,
+            cancel: EF,
             downloaded: !1,
             state: "compiling"
           };
-        return jk.set(kk.name, Zk), (0, hk.h)((mk => {
-          (0, hk.s)(Zk.compiled, (() => {
-            Zk.downloaded = !0, Zk.state = "compiled", mk()
-          }), (Gk => {
-            Zk.state = "failed", Qk.signal.aborted || console.warn(`Bloxd wasm: ${kk.name}'s compile ahead of the load failed: the load compiles it afresh`, Gk), mk()
+        return rF.set(FF.name, NF), (0, VF.j)((LF => {
+          (0, VF.t)(NF.compiled, (() => {
+            NF.downloaded = !0, NF.state = "compiled", LF()
+          }), (yF => {
+            NF.state = "failed", EF.signal.aborted || console.warn(`Bloxd wasm: ${FF.name}'s compile ahead of the load failed: the load compiles it afresh`, yF), LF()
           }))
         }))
       }));
-      return (0, hk.g)(Qk)
+      return (0, VF.f)(EF)
     }
 
-    function Rk(kk, mk, Gk) {
-      nk ??= ek(mk.name === kk.name ? [kk.name] : [kk.name, mk.name]);
-      const ck = {
+    function aF(FF, LF, yF) {
+      CF ??= JF(LF.name === FF.name ? [FF.name] : [FF.name, LF.name]);
+      const UF = {
           compiled: null
         },
-        xk = (0, Qk.z)((async () => {
-          (0, Hk.s)(), Mk.clear();
-          const Gk = Lk(kk),
-            Qk = mk.name === kk.name ? Gk : Lk(mk);
+        ZF = (0, EF.C)((async () => {
+          (0, pF.q)(), AF.clear();
+          const yF = qF(FF),
+            EF = LF.name === FF.name ? yF : qF(LF);
           for (const {
-              cancel: kk
+              cancel: FF
             }
-            of jk.values()) kk.abort();
-          jk.clear(), await (0, hk.g)([Gk, Qk]);
-          const xk = await Gk,
-            Jk = await Qk;
-          return (0, Hk.s)(), ck.compiled = {
-            module: xk,
-            workerModule: Jk
-          }, ck.compiled
-        }), kk, Gk);
+            of rF.values()) FF.abort();
+          rF.clear(), await (0, VF.f)([yF, EF]);
+          const ZF = await yF,
+            uF = await EF;
+          return (0, pF.q)(), UF.compiled = {
+            module: ZF,
+            workerModule: uF
+          }, UF.compiled
+        }), FF, yF);
       return {
-        build: kk,
-        workers: mk,
-        memoryMaximumBytes: Gk,
-        loaded: xk,
-        Sj: ck,
+        build: FF,
+        workers: LF,
+        memoryMaximumBytes: yF,
+        loaded: ZF,
+        Ar: UF,
         recycled: !1
       }
     }
 
-    function Pk(kk) {
-      return Mk.get(kk)
+    function RF(FF) {
+      return AF.get(FF)
     }
 
-    function Lk(kk) {
-      let mk = performance.now();
-      const Gk = jk.get(kk.name);
-      jk.delete(kk.name);
-      const Qk = !0 === Gk?.downloaded ? Gk : void 0;
-      return void 0 !== Gk && void 0 === Qk && Gk.cancel.abort(), (0, hk.h)(((Gk, xk) => {
-        const Hk = (Qk, hk) => {
-            Mk.set(kk.name, {
-              path: hk,
-              ms: performance.now() - mk
-            }), Gk(Qk)
+    function qF(FF) {
+      let LF = performance.now();
+      const yF = rF.get(FF.name);
+      rF.delete(FF.name);
+      const EF = !0 === yF?.downloaded ? yF : void 0;
+      return void 0 !== yF && void 0 === EF && yF.cancel.abort(), (0, VF.j)(((yF, ZF) => {
+        const pF = (EF, VF) => {
+            AF.set(FF.name, {
+              path: VF,
+              ms: performance.now() - LF
+            }), yF(EF)
           },
-          Jk = () => {
-            (0, hk.s)(Ik(kk, "load", {}, (() => {
-              (0, ck.k)() && (mk = performance.now())
-            })), (kk => {
+          uF = () => {
+            (0, VF.t)(fF(FF, "load", {}, (() => {
+              (0, UF.j)() && (LF = performance.now())
+            })), (FF => {
               let {
-                module: mk,
-                path: Gk
-              } = kk;
-              Hk(mk, Gk)
-            }), xk)
+                module: LF,
+                path: yF
+              } = FF;
+              pF(LF, yF)
+            }), ZF)
           };
-        void 0 === Qk ? Jk() : (0, hk.s)(Qk.compiled, (kk => {
-          Hk(kk, "ahead")
-        }), Jk)
+        void 0 === EF ? uF() : (0, VF.t)(EF.compiled, (FF => {
+          pF(FF, "ahead")
+        }), uF)
       }))
     }
-    async function ik(kk, mk) {
+    async function gF(FF, LF) {
       const {
-        module: Gk
-      } = await Ik(kk, "optional", {
-        retries: mk
+        module: yF
+      } = await fF(FF, "optional", {
+        retries: LF
       });
-      return Gk
+      return yF
     }
-    async function Ik(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        Qk = arguments.length > 3 ? arguments[3] : void 0;
-      const hk = () => (Qk?.(), (0, Jk.h)(kk, (0, xk.c)(kk.name, mk), Gk));
-      return await ("optional" === mk ? (0, ck.h)(hk) : (0, ck.e)(hk))
+    async function fF(FF, LF) {
+      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        EF = arguments.length > 3 ? arguments[3] : void 0;
+      const VF = () => (EF?.(), (0, uF.d)(FF, (0, ZF.d)(FF.name, LF), yF));
+      return await ("optional" === LF ? (0, UF.f)(VF) : (0, UF.b)(VF))
     }
   },
-  44061: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => hk,
-      g: () => Qk
+  44138: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => VF,
+      e: () => EF
     });
-    const Qk = {
+    const EF = {
       name: "bloxd_wasm_workers",
       url: function() {
-        return new Gk.U(Gk(44065))
+        return new yF.U(yF(44141))
       }
     };
-    const hk = {
+    const VF = {
       name: "bloxd_wasm_models",
       url: function() {
-        return new Gk.U(Gk(44070))
+        return new yF.U(yF(44149))
       }
     }
   },
-  41424: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Jk,
-      h: () => dk,
-      k: () => Zk,
-      n: () => ck
+  41568: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => uF,
+      f: () => HF,
+      j: () => NF,
+      m: () => UF
     });
-    var Qk = Gk(3378);
-    let hk = null;
+    var EF = yF(3380);
+    let VF = null;
 
-    function ck() {
-      if (null === hk) {
-        const kk = (0, Qk.h)((kk => {
-          kk()
+    function UF() {
+      if (null === VF) {
+        const FF = (0, EF.j)((FF => {
+          FF()
         }));
-        hk = {
-          core: kk,
-          optional: kk
+        VF = {
+          core: FF,
+          optional: FF
         }
       }
     }
 
-    function xk(kk) {
-      return (0, Qk.h)((mk => {
-        const Gk = () => {
-          mk()
+    function ZF(FF) {
+      return (0, EF.j)((LF => {
+        const yF = () => {
+          LF()
         };
-        (0, Qk.s)(kk, Gk, Gk)
+        (0, EF.t)(FF, yF, yF)
       }))
     }
 
-    function Hk(kk, mk) {
-      return (0, Qk.h)(((Gk, hk) => {
-        const ck = () => {
-          let kk;
+    function pF(FF, LF) {
+      return (0, EF.j)(((yF, VF) => {
+        const UF = () => {
+          let FF;
           try {
-            kk = mk()
-          } catch (ck) {
-            return void hk(ck)
-          }(0, Qk.s)(kk, Gk, hk)
+            FF = LF()
+          } catch (UF) {
+            return void VF(UF)
+          }(0, EF.t)(FF, yF, VF)
         };
-        (0, Qk.s)(kk, ck, ck)
+        (0, EF.t)(FF, UF, UF)
       }))
     }
 
-    function Jk(kk) {
-      if (null === hk) return kk();
-      const mk = Hk(hk.core, kk);
-      return hk.core = xk(mk), mk
+    function uF(FF) {
+      if (null === VF) return FF();
+      const LF = pF(VF.core, FF);
+      return VF.core = ZF(LF), LF
     }
 
-    function dk(kk) {
-      if (null === hk) return kk();
-      const mk = hk.optional,
-        Gk = Hk((0, Qk.h)((kk => {
-          const Gk = () => {
-              kk()
+    function HF(FF) {
+      if (null === VF) return FF();
+      const LF = VF.optional,
+        yF = pF((0, EF.j)((FF => {
+          const yF = () => {
+              FF()
             },
-            ck = () => {
-              (0, Qk.s)((0, Qk.h)((kk => {
-                const mk = () => {
-                  const Gk = hk?.core;
-                  if (void 0 === Gk) return void kk();
-                  const ck = () => {
-                    hk?.core === Gk ? kk() : mk()
+            UF = () => {
+              (0, EF.t)((0, EF.j)((FF => {
+                const LF = () => {
+                  const yF = VF?.core;
+                  if (void 0 === yF) return void FF();
+                  const UF = () => {
+                    VF?.core === yF ? FF() : LF()
                   };
-                  (0, Qk.s)(Gk, ck, ck)
+                  (0, EF.t)(yF, UF, UF)
                 };
-                mk()
-              })), Gk, Gk)
+                LF()
+              })), yF, yF)
             };
-          (0, Qk.s)(mk, ck, ck)
-        })), kk);
-      return hk.optional = xk(Gk), Gk
+          (0, EF.t)(LF, UF, UF)
+        })), FF);
+      return VF.optional = ZF(yF), yF
     }
 
-    function Zk() {
-      return null !== hk
+    function NF() {
+      return null !== VF
     }
   },
-  10358: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk
+  10305: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => ZF
     });
-    var Qk = Gk(3363);
-    const hk = {
-      bloxd_wasm: () => "1588cb9bbdee13f0053759b5a58740c0f1fa26c3a2dd67120be4d43ae1b5bbaf",
-      bloxd_wasm_client: () => "76e233cfbf52a556d608282fc9ff8a1d30d2cbcb09e6f2b0ce78f6d33806433b",
-      bloxd_wasm_workers: () => "acb2639dd31e8995720a2bdd32eef36e4e9961076f9378e998a8ff2ea6af3ddd",
-      bloxd_wasm_models: () => "765a12d1f152b7a90d24cbe5ff2fbb41cc99e52b981225f3486e07cd111ca950",
-      bloxd_wasm_webgpu: () => "87b175f232207d5be32030488dde2c6628903d144fdb599f8ef24db4c87267c3",
-      bloxd_wasm_webgl: () => "22913a9318f812e94a363042831d002136b634cc4d8bcf26b0db7047e1290c58",
-      bloxd_wasm_webgl1: () => "3a50a6d447ccace5c7159178f38c261aee252e6f13008c6700de2622a44947d7",
-      bloxd_wasm_replay: () => "f97cd3f32f2d450e49d6c5b2f9667582524c9288e189b5bb24dd404e6b20d517",
-      bloxd_wasm_recorder: () => "e85551c38d36dd885fc71dc82efcfc8501283652f763a4de1f61f61875385c06",
-      bloxd_wasm_anim: () => "769b662ea827ada901daa79597f57f7037362c3ad13b2378edc432042e28b692",
-      bloxd_wasm_textures: () => "bb7e919be9910aaa703af5eecd0c919a54eb1f94bf38e82f3fc3222b84713507",
-      bloxd_wasm_shader_pack: () => "678d91441cee240b68f01589804c9e0dcaaf9369253c7272497c27b03035a76b"
+    var EF = yF(3371);
+    const VF = {
+      bloxd_wasm: () => "3285a8eb0912c0076a6b42ffc998734a03d9b682521224b02e367a1f45824a1f",
+      bloxd_wasm_client: () => "c56eaebf766e69fb08c622498d93dfc0a51d5a4cad10d7f6f375945ddb4e8da9",
+      bloxd_wasm_workers: () => "c3113c3804619866e2b76efaebc42a3c82984faa1767cc3ccdb59a2c06bd87cd",
+      bloxd_wasm_models: () => "4b31569f6dbd2b5943fd5e05124366f0410883f025c46c8162faad0a6fe8a536",
+      bloxd_wasm_webgpu: () => "8963a5ae4256c1f8dd56c2d4d3de6c17fd41ba27d78224149eddda88bf661fcd",
+      bloxd_wasm_webgl: () => "acd870c5ded36570958ed231bdb3a6ca6064b7545cdb3887c44bb15c44aef927",
+      bloxd_wasm_webgl1: () => "a2005c5d2d56906c1ef0563aca9603c399fad972282492ca73293ea4d3edcb94",
+      bloxd_wasm_replay: () => "ec97a06b4c2e50b42f466cfb4069260e106813bd266cdc5541a5b26d5e0c0270",
+      bloxd_wasm_recorder: () => "44e7f0c496bf317caaa447449accdaec783812f89e5e5bccc212a4831cd0849a",
+      bloxd_wasm_anim: () => "fa3f3e3dc0dfab9cf9ee49fc2bdbda1451fed373597c3f276615d2bca7279064",
+      bloxd_wasm_textures: () => "6cee8e6e845176daeb89a8446ec0cf8f225d55bff57c7d50d4a9612da2244cb6",
+      bloxd_wasm_shader_pack: () => "12fdc2a2dfbb1b95c79f2bd3255c979bd287ec8e04cc57a80553f995bf325942"
     };
-    var ck = Gk(7574);
+    var UF = yF(7578);
 
-    function xk(kk, mk) {
-      const Gk = Object.prototype.hasOwnProperty.call(hk, kk) ? hk[kk]() : void 0;
-      if (void 0 !== Gk) return {
-        sha256: Gk,
+    function ZF(FF, LF) {
+      const yF = Object.prototype.hasOwnProperty.call(VF, FF) ? VF[FF]() : void 0;
+      if (void 0 !== yF) return {
+        sha256: yF,
         onMismatch: () => {
-          (0, ck.p)(kk, mk)
+          (0, UF.p)(FF, LF)
         },
         onReloaded: () => {
-          (0, ck.p)(kk, "reload")
+          (0, UF.p)(FF, "reload")
         }
       };
-      throw new Qk.l(`${kk} has no release digest, so this build refuses it`)
+      throw new EF.h(`${FF} has no release digest, so this build refuses it`)
     }
   },
-  44088: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => Zk,
-      e: () => jk,
-      h: () => dk,
-      j: () => Jk
+  44168: (FF, LF, yF) => {
+    yF.d(LF, {
+      e: () => NF,
+      f: () => rF,
+      i: () => HF,
+      k: () => uF
     });
-    var Qk = Gk(3371),
-      hk = Gk(3363),
-      ck = Gk(44090);
-    const xk = new Map;
-    let Hk = null;
+    var EF = yF(3377),
+      VF = yF(3371),
+      UF = yF(44170);
+    const ZF = new Map;
+    let pF = null;
 
-    function Jk(kk) {
-      const mk = kk.url();
-      xk.set(mk.href, {
-        url: mk,
-        replace: !0 === xk.get(mk.href)?.replace
+    function uF(FF) {
+      const LF = FF.url();
+      ZF.set(LF.href, {
+        url: LF,
+        replace: !0 === ZF.get(LF.href)?.replace
       })
     }
 
-    function dk(kk) {
-      const mk = kk.url();
-      (0, ck.j)(mk), xk.set(mk.href, {
-        url: mk,
+    function HF(FF) {
+      const LF = FF.url();
+      (0, UF.f)(LF), ZF.set(LF.href, {
+        url: LF,
         replace: !0
       })
     }
 
-    function Zk() {
-      let kk = 0;
+    function NF() {
+      let FF = 0;
       for (const {
-          url: mk,
-          replace: Gk
+          url: LF,
+          replace: yF
         }
-        of xk.values())(0, ck.f)(mk, Gk) && kk++;
+        of ZF.values())(0, UF.d)(LF, yF) && FF++;
       return {
-        due: xk.size - kk,
-        filledBefore: kk
+        due: ZF.size - FF,
+        filledBefore: FF
       }
     }
 
-    function jk() {
-      return Hk ??= async function() {
-        const kk = {
+    function rF() {
+      return pF ??= async function() {
+        const FF = {
           downloaded: 0,
           failed: 0
         };
-        for (const [Gk, {
-            url: Hk,
-            replace: Jk
-          }] of [...xk])
-          if ((0, ck.f)(Hk, Jk)) xk.delete(Gk);
+        for (const [yF, {
+            url: pF,
+            replace: uF
+          }] of [...ZF])
+          if ((0, UF.d)(pF, uF)) ZF.delete(yF);
           else {
             try {
-              await (0, hk.H)(Hk, {
+              await (0, VF.A)(pF, {
                 priority: "low",
-                cache: Jk ? "reload" : "default",
+                cache: uF ? "reload" : "default",
                 keep: !1
               })
-            } catch (mk) {
-              console.warn(`Bloxd wasm: ${Gk} didn't download for the HTTP cache: its next load takes its copy again: ${(0,Qk.g)(mk)}`), kk.failed++;
+            } catch (LF) {
+              console.warn(`Bloxd wasm: ${yF} didn't download for the HTTP cache: its next load takes its copy again: ${(0,EF.h)(LF)}`), FF.failed++;
               continue
             }
-            xk.delete(Gk), (0, ck.o)(Hk, Jk), kk.downloaded++
-          } return kk
+            ZF.delete(yF), (0, UF.l)(pF, uF), FF.downloaded++
+          } return FF
       }().finally((() => {
-        Hk = null
-      })), Hk
+        pF = null
+      })), pF
     }
   },
-  44090: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => jk,
-      f: () => Xk,
-      j: () => nk,
-      m: () => Mk,
-      o: () => Uk
+  44170: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => rF,
+      d: () => GF,
+      f: () => CF,
+      h: () => AF,
+      l: () => eF
     });
-    const Qk = "bloxd-wasmDownloaded",
-      hk = "bloxd-wasmFilled",
-      ck = 12;
+    const EF = "bloxd-wasmDownloaded",
+      VF = "bloxd-wasmFilled",
+      UF = 12;
 
-    function xk(kk) {
-      return kk.pathname.slice(kk.pathname.lastIndexOf("/") + 1)
+    function ZF(FF) {
+      return FF.pathname.slice(FF.pathname.lastIndexOf("/") + 1)
     }
 
-    function Hk(kk) {
+    function pF(FF) {
       try {
         if ("undefined" === typeof localStorage) return null;
-        const mk = JSON.parse(localStorage.getItem(kk) ?? "[]");
-        return Array.isArray(mk) ? mk.filter((kk => "string" === typeof kk)) : []
-      } catch (mk) {
-        return console.warn(`Bloxd wasm: the record ${kk} could not be read: taking it as empty`, mk), null
+        const LF = JSON.parse(localStorage.getItem(FF) ?? "[]");
+        return Array.isArray(LF) ? LF.filter((FF => "string" === typeof FF)) : []
+      } catch (LF) {
+        return console.warn(`Bloxd wasm: the record ${FF} could not be read: taking it as empty`, LF), null
       }
     }
 
-    function Jk(kk, mk, Gk) {
+    function uF(FF, LF, yF) {
       try {
-        localStorage.setItem(kk, JSON.stringify(mk.slice(-ck)))
-      } catch (Qk) {
-        console.warn(`Bloxd wasm: ${Gk}`, Qk)
+        localStorage.setItem(FF, JSON.stringify(LF.slice(-UF)))
+      } catch (EF) {
+        console.warn(`Bloxd wasm: ${yF}`, EF)
       }
     }
 
-    function dk(kk, mk) {
-      return kk.filter((kk => kk !== mk))
+    function HF(FF, LF) {
+      return FF.filter((FF => FF !== LF))
     }
 
-    function Zk(kk, mk, Gk) {
-      const Qk = Hk(kk);
-      null !== Qk && Jk(kk, [...dk(Qk, mk), mk], Gk)
+    function NF(FF, LF, yF) {
+      const EF = pF(FF);
+      null !== EF && uF(FF, [...HF(EF, LF), LF], yF)
     }
 
-    function jk(kk) {
-      return function(kk, mk) {
-        return Hk(kk)?.includes(xk(mk)) ?? !1
-      }(Qk, kk)
+    function rF(FF) {
+      return function(FF, LF) {
+        return pF(FF)?.includes(ZF(LF)) ?? !1
+      }(EF, FF)
     }
 
-    function Mk(kk) {
-      Zk(Qk, xk(kk), `${xk(kk)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
+    function AF(FF) {
+      NF(EF, ZF(FF), `${ZF(FF)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
     }
 
-    function nk(kk) {
-      const mk = Hk(Qk),
-        Gk = xk(kk);
-      !0 === mk?.includes(Gk) && Jk(Qk, dk(mk, Gk), `${Gk} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
+    function CF(FF) {
+      const LF = pF(EF),
+        yF = ZF(FF);
+      !0 === LF?.includes(yF) && uF(EF, HF(LF, yF), `${yF} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
     }
 
-    function ek(kk, mk) {
-      return mk ? `${xk(kk)}#replace` : xk(kk)
+    function JF(FF, LF) {
+      return LF ? `${ZF(FF)}#replace` : ZF(FF)
     }
 
-    function Xk(kk, mk) {
-      return Hk(hk)?.includes(ek(kk, mk)) ?? !1
+    function GF(FF, LF) {
+      return pF(VF)?.includes(JF(FF, LF)) ?? !1
     }
 
-    function Uk(kk, mk) {
-      Zk(hk, ek(kk, mk), `${xk(kk)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), Mk(kk)
+    function eF(FF, LF) {
+      NF(VF, JF(FF, LF), `${ZF(FF)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), AF(FF)
     }
   },
-  44082: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      h: () => Ok,
-      d: () => Bk,
-      k: () => Kk,
-      o: () => wk
+  44165: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => cF,
+      b: () => BF,
+      g: () => mF,
+      k: () => DF
     });
-    var Qk = Gk(3371),
-      hk = Gk(3363),
-      ck = Gk(3378),
-      xk = Gk(44088),
-      Hk = Gk(44090),
-      Jk = Gk(7574);
-    const dk = Reflect.apply,
-      Zk = "undefined" === typeof Worker ? void 0 : Worker,
-      jk = Zk?.prototype.postMessage,
-      Mk = Zk?.prototype.terminate,
-      nk = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
-      ek = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
-      Xk = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
-      Uk = function() {
+    var EF = yF(3377),
+      VF = yF(3371),
+      UF = yF(3380),
+      ZF = yF(44168),
+      pF = yF(44170),
+      uF = yF(7578);
+    const HF = Reflect.apply,
+      NF = "undefined" === typeof Worker ? void 0 : Worker,
+      rF = NF?.prototype.postMessage,
+      AF = NF?.prototype.terminate,
+      CF = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
+      JF = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
+      GF = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
+      eF = function() {
         try {
-          return (0, Jk.f)(Zk, "Worker", !0) && (0, Jk.f)(jk, "postMessage") && (0, Jk.f)(Mk, "terminate") && (0, Jk.f)(Xk, "buffer") && void 0 !== nk && void 0 !== ek
+          return (0, uF.h)(NF, "Worker", !0) && (0, uF.h)(rF, "postMessage") && (0, uF.h)(AF, "terminate") && (0, uF.h)(GF, "buffer") && void 0 !== CF && void 0 !== JF
         } catch {
           return !1
         }
       }();
-    let gk = !1;
+    let bF = !1;
 
-    function lk() {
-      return Uk && !gk
+    function vF() {
+      return eF && !bF
     }
-    class pk {
+    class QF {
       worker = null;
       failed = !1;
       constructor() {
-        if (lk()) try {
-          this.worker = Ck(), dk(nk, this.worker, ["error", () => {
+        if (vF()) try {
+          this.worker = wF(), HF(CF, this.worker, ["error", () => {
             this.failed = !0
           }])
         } catch {
@@ -569,125 +569,125 @@ export const modules = {
         }
       }
       take() {
-        const kk = this.worker;
-        if (this.worker = null, null !== kk && this.failed) throw dk(Mk, kk, []), new Error("it did not run");
-        return kk
+        const FF = this.worker;
+        if (this.worker = null, null !== FF && this.failed) throw HF(AF, FF, []), new Error("it did not run");
+        return FF
       }
       stop() {
-        const kk = this.worker;
-        this.worker = null, null !== kk && dk(Mk, kk, [])
+        const FF = this.worker;
+        this.worker = null, null !== FF && HF(AF, FF, [])
       }
     }
-    class qk {
+    class MF {
       decoded;
       worker;
       reject;
-      constructor(kk, mk, Gk, xk, Hk) {
+      constructor(FF, LF, yF, ZF, pF) {
         try {
-          this.worker = Hk?.take() ?? Ck()
-        } catch (Zk) {
-          throw gk = !0, new Error(`The zstd decoder's worker did not start: ${(0,Qk.g)(Zk)}`)
+          this.worker = pF?.take() ?? wF()
+        } catch (NF) {
+          throw bF = !0, new Error(`The zstd decoder's worker did not start: ${(0,EF.h)(NF)}`)
         }
-        const Jk = this.worker;
-        this.decoded = (0, ck.h)(((mk, ck) => {
-          this.reject = ck;
-          const Hk = (kk, mk) => {
-            dk(nk, Jk, [kk, mk])
+        const uF = this.worker;
+        this.decoded = (0, UF.j)(((LF, UF) => {
+          this.reject = UF;
+          const pF = (FF, LF) => {
+            HF(CF, uF, [FF, LF])
           };
-          Hk("message", (kk => {
-            xk();
+          pF("message", (FF => {
+            ZF();
             try {
-              const ck = dk(ek, kk, []);
-              if (!0 === ck) mk();
+              const UF = HF(JF, FF, []);
+              if (!0 === UF) LF();
               else {
-                if ("string" === typeof ck) throw ck.startsWith(Qk.c) && (gk = !0), new Error(ck);
-                Gk(ck, dk(hk.r, ck, []))
+                if ("string" === typeof UF) throw UF.startsWith(EF.e) && (bF = !0), new Error(UF);
+                yF(UF, HF(VF.o, UF, []))
               }
-            } catch (Zk) {
-              ck(Zk)
+            } catch (NF) {
+              UF(NF)
             }
-          })), Hk("error", (() => {
-            gk = !0, ck(new Error("The zstd decoder's worker did not run"))
-          })), Hk("messageerror", (() => {
-            ck(new Error(`${kk}'s decoder sent a piece that could not be read`))
+          })), pF("error", (() => {
+            bF = !0, UF(new Error("The zstd decoder's worker did not run"))
+          })), pF("messageerror", (() => {
+            UF(new Error(`${FF}'s decoder sent a piece that could not be read`))
           }))
-        })), (0, hk.R)(this.decoded), dk(jk, Jk, [
-          [kk, mk]
+        })), (0, VF.N)(this.decoded), HF(rF, uF, [
+          [FF, LF]
         ])
       }
-      push(kk) {
-        dk(jk, this.worker, [kk, [dk(Xk, kk, [])]])
+      push(FF) {
+        HF(rF, this.worker, [FF, [HF(GF, FF, [])]])
       }
       end() {
-        dk(jk, this.worker, [null])
+        HF(rF, this.worker, [null])
       }
       markWorkerFailed() {
-        gk = !0
+        bF = !0
       }
-      fail(kk) {
-        this.reject(kk), this.terminate()
+      fail(FF) {
+        this.reject(FF), this.terminate()
       }
       terminate() {
-        dk(Mk, this.worker, [])
+        HF(AF, this.worker, [])
       }
     }
 
-    function Ck() {
-      if (globalThis.Worker !== Zk) throw new Error("Worker is not the one the page loaded with");
-      return new Worker(new URL(Gk.p + Gk.u(93), Gk.b), {
+    function wF() {
+      if (globalThis.Worker !== NF) throw new Error("Worker is not the one the page loaded with");
+      return new Worker(new URL(yF.p + yF.u(93), yF.b), {
         name: "wasmZstdDecoder",
         type: "module"
       })
     }
-    const Rk = Reflect.apply,
-      Pk = ArrayBuffer,
-      Lk = "undefined" === typeof Response ? void 0 : Response,
-      ik = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
-      Ik = function() {
-        let kk;
-        void 0 !== ik && new ik({
+    const aF = Reflect.apply,
+      RF = ArrayBuffer,
+      qF = "undefined" === typeof Response ? void 0 : Response,
+      gF = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
+      fF = function() {
+        let FF;
+        void 0 !== gF && new gF({
           __proto__: null,
-          start(mk) {
+          start(LF) {
             const {
-              enqueue: Gk,
-              close: Qk,
-              error: hk
-            } = Object.getPrototypeOf(mk);
-            kk = {
-              enqueue: Gk,
-              close: Qk,
-              error: hk
+              enqueue: yF,
+              close: EF,
+              error: VF
+            } = Object.getPrototypeOf(LF);
+            FF = {
+              enqueue: yF,
+              close: EF,
+              error: VF
             }
           }
         }, {
           __proto__: null
         });
-        return kk
+        return FF
       }(),
-      Tk = function() {
+      tF = function() {
         try {
-          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== Ik && (0, Jk.f)(Lk, "Response", !0) && (0, Jk.f)(ik, "ReadableStream", !0) && (0, Jk.f)(Ik.enqueue, "enqueue") && (0, Jk.f)(Ik.close, "close") && (0, Jk.f)(Ik.error, "error") && (0, Jk.f)(hk.Z, "body") && (0, Jk.f)(hk.L, "getReader") && (0, Jk.f)(hk.V, "read")
+          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== fF && (0, uF.h)(qF, "Response", !0) && (0, uF.h)(gF, "ReadableStream", !0) && (0, uF.h)(fF.enqueue, "enqueue") && (0, uF.h)(fF.close, "close") && (0, uF.h)(fF.error, "error") && (0, uF.h)(VF.T, "body") && (0, uF.h)(VF.I, "getReader") && (0, uF.h)(VF.P, "read")
         } catch {
           return !1
         }
       }();
-    async function vk(kk, mk, Gk, xk, Hk, Jk, dk) {
-      const Zk = new Pk(mk),
+    async function XF(FF, LF, yF, ZF, pF, uF, HF) {
+      const NF = new RF(LF),
         {
-          controller: jk,
-          compiled: Mk
-        } = function(kk) {
+          controller: rF,
+          compiled: AF
+        } = function(FF) {
           try {
-            let kk;
-            const mk = new ik({
+            let FF;
+            const LF = new gF({
                 __proto__: null,
-                start(mk) {
-                  kk = mk
+                start(LF) {
+                  FF = LF
                 }
               }, {
                 __proto__: null
               }),
-              Gk = new Lk(mk, {
+              yF = new qF(LF, {
                 __proto__: null,
                 headers: {
                   __proto__: null,
@@ -695,233 +695,233 @@ export const modules = {
                 }
               });
             return {
-              controller: kk,
-              compiled: (0, hk.R)((0, hk.y)((0, hk.gb)(Gk)))
+              controller: FF,
+              compiled: (0, VF.N)((0, VF.u)((0, VF.Z)(yF)))
             }
-          } catch (mk) {
-            throw new Error(`${kk} could not be streamed into a compile: ${(0,Qk.g)(mk)}`)
+          } catch (LF) {
+            throw new Error(`${FF} could not be streamed into a compile: ${(0,EF.h)(LF)}`)
           }
-        }(kk),
+        }(FF),
         {
-          enqueue: nk,
-          close: ek,
-          error: Xk
-        } = Ik,
-        Uk = kk => {
+          enqueue: CF,
+          close: JF,
+          error: GF
+        } = fF,
+        eF = FF => {
           try {
-            Rk(Xk, jk, [kk])
+            aF(GF, rF, [FF])
           } catch {}
         };
-      let gk = 0;
-      const lk = (Gk, Qk) => {
-        if (gk + Qk > mk) throw new Error(`${kk} decoded past its module's ${mk} bytes`);
-        Rk(hk.bb, new hk.o(Zk), [new hk.o(Gk), gk]);
+      let bF = 0;
+      const vF = (yF, EF) => {
+        if (bF + EF > LF) throw new Error(`${FF} decoded past its module's ${LF} bytes`);
+        aF(VF.U, new VF.k(NF), [new VF.k(yF), bF]);
         try {
-          Rk(nk, jk, [new hk.o(Zk, gk, Qk)])
+          aF(CF, rF, [new VF.k(NF, bF, EF)])
         } catch {}
-        gk += Qk
+        bF += EF
       };
-      let pk, Ck;
+      let QF, wF;
       try {
-        pk = new qk(kk, mk, lk, xk, dk)
-      } catch (Dk) {
-        throw Uk(Dk), Dk
+        QF = new MF(FF, LF, vF, ZF, HF)
+      } catch (nF) {
+        throw eF(nF), nF
       }
-      const Tk = kk => {
-        pk.fail(kk), void 0 !== Ck && Sk(Ck)
+      const tF = FF => {
+        QF.fail(FF), void 0 !== wF && kF(wF)
       };
-      let vk = !1;
-      Gk.addEventListener("abort", (() => {
-        vk && pk.markWorkerFailed(), Tk(new Error(`${kk} stalled`))
+      let XF = !1;
+      yF.addEventListener("abort", (() => {
+        XF && QF.markWorkerFailed(), tF(new Error(`${FF} stalled`))
       }), {
         once: !0
-      }), (0, ck.s)(Mk, (() => {}), Tk);
+      }), (0, UF.t)(AF, (() => {}), tF);
       try {
-        let Jk;
+        let uF;
         try {
-          Jk = await fetch(kk, {
-            signal: Gk
+          uF = await fetch(FF, {
+            signal: yF
           })
-        } catch (Dk) {
-          throw new Error(`Fetching ${kk} failed: ${(0,Qk.g)(Dk)}`)
+        } catch (nF) {
+          throw new Error(`Fetching ${FF} failed: ${(0,EF.h)(nF)}`)
         }
         const {
-          ok: dk,
-          status: Zk,
-          body: jk
-        } = function(kk, mk) {
+          ok: HF,
+          status: NF,
+          body: rF
+        } = function(FF, LF) {
           try {
             const {
-              ok: kk,
-              status: Gk
-            } = mk;
+              ok: FF,
+              status: yF
+            } = LF;
             return {
-              ok: kk,
-              status: Gk,
-              body: Rk(hk.Z, mk, [])
+              ok: FF,
+              status: yF,
+              body: aF(VF.T, LF, [])
             }
           } catch {
-            throw new Error(`${kk} came in a response a page script made`)
+            throw new Error(`${FF} came in a response a page script made`)
           }
-        }(kk, Jk);
-        if (!dk) throw new Error(`Fetching ${kk} failed: HTTP ${Zk}`);
-        xk();
-        const Mk = Rk(hk.L, jk, []);
-        Ck = Mk;
-        const nk = () => {
-          Sk(Mk)
+        }(FF, uF);
+        if (!HF) throw new Error(`Fetching ${FF} failed: HTTP ${NF}`);
+        ZF();
+        const AF = aF(VF.I, rF, []);
+        wF = AF;
+        const CF = () => {
+          kF(AF)
         };
-        for ((0, ck.s)(pk.decoded, nk, nk);;) {
-          let mk;
+        for ((0, UF.t)(QF.decoded, CF, CF);;) {
+          let LF;
           try {
-            mk = await Rk(hk.V, Mk, [])
-          } catch (Dk) {
-            throw new Error(`Downloading ${kk} failed: ${(0,Qk.g)(Dk)}`)
+            LF = await aF(VF.P, AF, [])
+          } catch (nF) {
+            throw new Error(`Downloading ${FF} failed: ${(0,EF.h)(nF)}`)
           }
-          if (mk.done) break;
-          xk(), pk.push(mk.value)
+          if (LF.done) break;
+          ZF(), QF.push(LF.value)
         }
-        if (vk = !0, pk.end(), await pk.decoded, Hk(), gk !== mk) throw new Error(`${kk} ended before its module did`)
-      } catch (Dk) {
-        throw Uk(Dk), Tk(Dk), Dk
+        if (XF = !0, QF.end(), await QF.decoded, pF(), bF !== LF) throw new Error(`${FF} ended before its module did`)
+      } catch (nF) {
+        throw eF(nF), tF(nF), nF
       }
-      pk.terminate();
+      QF.terminate();
       try {
-        Rk(ek, jk, [])
+        aF(JF, rF, [])
       } catch {}
-      const uk = await Mk;
-      return void 0 !== Jk && await (0, hk.v)(kk, new hk.o(Zk), {
-        sha256: Jk.sha256,
+      const PF = await AF;
+      return void 0 !== uF && await (0, VF.s)(FF, new VF.k(NF), {
+        sha256: uF.sha256,
         onMismatch: () => {}
-      }), uk
+      }), PF
     }
 
-    function Sk(kk) {
+    function kF(FF) {
       try {
-        (0, hk.R)(kk.cancel())
+        (0, VF.N)(FF.cancel())
       } catch {}
     }
-    const uk = ".zst.bin",
-      Dk = 1e3;
-    let ak = !1;
+    const PF = ".zst.bin",
+      nF = 1e3;
+    let IF = !1;
 
-    function wk() {
-      ak = !0
+    function DF() {
+      IF = !0
     }
-    let Ek = null;
+    let WF = null;
 
-    function Yk(kk) {
-      return Ek ??= function() {
-        const kk = new Map,
-          mk = "bloxd_wasm_webgpu:6311038,bloxd_wasm_webgl:6834225,bloxd_wasm_webgl1:5509950,bloxd_wasm_workers:506714,bloxd_wasm_models:479637,bloxd_wasm_client:4032079";
-        for (const Gk of mk?.split(",") ?? []) {
-          const [mk = "", Qk] = Gk.split(":"), hk = Number(Qk);
-          Number.isInteger(hk) && hk > 0 && kk.set(mk, hk)
+    function KF(FF) {
+      return WF ??= function() {
+        const FF = new Map,
+          LF = "bloxd_wasm_webgpu:6311978,bloxd_wasm_webgl:6835000,bloxd_wasm_webgl1:5510730,bloxd_wasm_workers:506922,bloxd_wasm_models:479877,bloxd_wasm_client:4032678";
+        for (const yF of LF?.split(",") ?? []) {
+          const [LF = "", EF] = yF.split(":"), VF = Number(EF);
+          Number.isInteger(VF) && VF > 0 && FF.set(LF, VF)
         }
-        return kk
-      }(), Ek.get(kk)
+        return FF
+      }(), WF.get(FF)
     }
-    async function Ok(kk, mk) {
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Jk = Yk(kk.name);
-      if (void 0 === Jk) return tk(await Bk(kk, mk, Gk), "cold-wasm");
-      const dk = Tk && !ak ? new pk : null;
-      let Zk;
+    async function cF(FF, LF) {
+      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const uF = KF(FF.name);
+      if (void 0 === uF) return zF(await BF(FF, LF, yF), "cold-wasm");
+      const HF = tF && !IF ? new QF : null;
+      let NF;
       try {
-        if ((0, Hk.c)(kk.url()) && await async function(kk) {
-            const mk = new AbortController;
-            let Gk;
-            const Qk = (0, ck.h)((kk => {
-              Gk = setTimeout((() => {
-                mk.abort(), kk(null)
-              }), Dk)
+        if ((0, pF.b)(FF.url()) && await async function(FF) {
+            const LF = new AbortController;
+            let yF;
+            const EF = (0, UF.j)((FF => {
+              yF = setTimeout((() => {
+                LF.abort(), FF(null)
+              }), nF)
             }));
             try {
-              const Gk = fetch(kk.href, {
+              const yF = fetch(FF.href, {
                   cache: "only-if-cached",
                   mode: "same-origin",
-                  signal: mk.signal
+                  signal: LF.signal
                 }),
-                xk = await (0, ck.p)([Gk, Qk]);
-              return !!xk?.ok && ((0, hk.R)(xk.body.cancel()), !0)
+                ZF = await (0, UF.r)([yF, EF]);
+              return !!ZF?.ok && ((0, VF.N)(ZF.body.cancel()), !0)
             } catch {
               return !1
             } finally {
-              clearTimeout(Gk)
+              clearTimeout(yF)
             }
-          }(kk.url())) return dk?.stop(), await async function(kk, mk, Gk, hk) {
-          let ck = !1;
-          const Hk = Gk && {
-            sha256: Gk.sha256,
+          }(FF.url())) return HF?.stop(), await async function(FF, LF, yF, VF) {
+          let UF = !1;
+          const pF = yF && {
+            sha256: yF.sha256,
             onMismatch: () => {
-              ck = !0
+              UF = !0
             }
           };
           try {
-            return tk(await Bk(kk, Hk, {
-              ...hk,
+            return zF(await BF(FF, pF, {
+              ...VF,
               reloadOnMismatch: !1
             }), "warm")
-          } catch (Jk) {
-            const Hk = await Nk(kk, mk, Gk, null);
-            if (null === Hk) {
-              if (!ck) throw Jk;
-              console.warn(`${(0,Qk.g)(Jk)}: downloading it again past the HTTP cache`);
-              const mk = await Bk(kk, Gk, {
-                ...hk,
+          } catch (uF) {
+            const pF = await oF(FF, LF, yF, null);
+            if (null === pF) {
+              if (!UF) throw uF;
+              console.warn(`${(0,EF.h)(uF)}: downloading it again past the HTTP cache`);
+              const LF = await BF(FF, yF, {
+                ...VF,
                 reload: !0
               });
-              return Gk?.onReloaded?.(), tk(mk, "warm-reloaded")
+              return yF?.onReloaded?.(), zF(LF, "warm-reloaded")
             }
-            return console.warn(`${kk.url().href} from the HTTP cache failed: ${(0,Qk.g)(Jk)}: loaded its copy instead`), (0, xk.h)(kk), tk(Hk, ck ? "warm-refused" : "warm-broken")
+            return console.warn(`${FF.url().href} from the HTTP cache failed: ${(0,EF.h)(uF)}: loaded its copy instead`), (0, ZF.i)(FF), zF(pF, UF ? "warm-refused" : "warm-broken")
           }
-        }(kk, Jk, mk, Gk);
-        Zk = await Nk(kk, Jk, mk, dk)
+        }(FF, uF, LF, yF);
+        NF = await oF(FF, uF, LF, HF)
       } finally {
-        dk?.stop()
+        HF?.stop()
       }
-      return null !== Zk ? ((0, xk.j)(kk), tk(Zk, "cold-worker")) : tk(await Bk(kk, mk, Gk), "cold-wasm")
+      return null !== NF ? ((0, ZF.k)(FF), zF(NF, "cold-worker")) : zF(await BF(FF, LF, yF), "cold-wasm")
     }
-    async function Kk(kk) {
-      const mk = kk.url(),
-        Gk = void 0 !== Yk(kk.name);
-      Gk && (0, Hk.c)(mk) || await (0, hk.H)((Gk ? bk(kk) : null) ?? mk, {
+    async function mF(FF) {
+      const LF = FF.url(),
+        yF = void 0 !== KF(FF.name);
+      yF && (0, pF.b)(LF) || await (0, VF.A)((yF ? hF(FF) : null) ?? LF, {
         priority: "low",
         keep: !1
       })
     }
 
-    function bk(kk) {
-      return !ak && Tk && lk() ? `${kk.url().href}${uk}` : null
+    function hF(FF) {
+      return !IF && tF && vF() ? `${FF.url().href}${PF}` : null
     }
 
-    function tk(kk, mk) {
+    function zF(FF, LF) {
       return {
         __proto__: null,
-        module: kk,
-        path: mk
+        module: FF,
+        path: LF
       }
     }
 
-    function Bk(kk, mk, Gk) {
-      return void 0 === Yk(kk.name) ? (0, hk.E)(kk.url(), mk, Gk) : (0, hk.E)(kk.url(), mk, {
-        ...Gk,
+    function BF(FF, LF, yF) {
+      return void 0 === KF(FF.name) ? (0, VF.z)(FF.url(), LF, yF) : (0, VF.z)(FF.url(), LF, {
+        ...yF,
         hideThen: !0,
         onDownloaded: () => {
-          (0, Hk.m)(kk.url()), Gk.onDownloaded?.()
+          (0, pF.h)(FF.url()), yF.onDownloaded?.()
         }
       })
     }
-    async function Nk(kk, mk, Gk, ck) {
-      const xk = bk(kk);
-      if (null === xk) return null;
+    async function oF(FF, LF, yF, UF) {
+      const ZF = hF(FF);
+      if (null === ZF) return null;
       try {
-        return await (0, hk.db)(xk, ((kk, Qk, hk) => vk(xk, mk, kk, Qk, hk, Gk, ck)))
-      } catch (Hk) {
-        return console.warn(`${(0,Qk.g)(Hk)}: loading ${kk.url().href} instead`), null
+        return await (0, VF.V)(ZF, ((FF, EF, VF) => XF(ZF, LF, FF, EF, VF, yF, UF)))
+      } catch (pF) {
+        return console.warn(`${(0,EF.h)(pF)}: loading ${FF.url().href} instead`), null
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);

@@ -1,102 +1,102 @@
 export const id = 134;
 export const ids = [134];
 export const modules = {
-  7884: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      b: () => lk,
-      e: () => ek,
-      h: () => Xk,
-      j: () => Zk,
-      k: () => gk,
-      n: () => nk,
-      o: () => Uk,
-      r: () => jk,
-      v: () => Mk
+  7869: (FF, LF, yF) => {
+    yF.d(LF, {
+      A: () => rF,
+      B: () => AF,
+      e: () => vF,
+      g: () => JF,
+      k: () => GF,
+      o: () => NF,
+      r: () => bF,
+      u: () => CF,
+      x: () => eF
     });
-    var Qk = Gk(68),
-      hk = Gk(7888),
-      ck = Gk(1958),
-      xk = Gk(4786),
-      Hk = Gk(1355);
-    const Jk = {
+    var EF = yF(70),
+      VF = yF(7875),
+      UF = yF(1984),
+      ZF = yF(4756),
+      pF = yF(1374);
+    const uF = {
         kind: "loading"
       },
-      dk = "own";
-    const Zk = new class {
+      HF = "own";
+    const NF = new class {
       constructor() {
         this.states = new Map, this.listeners = new Set, this.fetching = new Set, this.generations = new Map, this.userContext = null
       }
       getState() {
         return this.states
       }
-      subscribe(kk) {
-        return this.listeners.add(kk), () => {
-          this.listeners.delete(kk)
+      subscribe(FF) {
+        return this.listeners.add(FF), () => {
+          this.listeners.delete(FF)
         }
       }
-      load(kk, mk, Gk) {
-        kk !== this.userContext && (this.userContext = kk, this.states = new Map, this.fetching.clear(), this.generations.clear());
-        const Qk = this.states.get(mk);
-        if (this.fetching.has(mk) || "loaded" === (null === Qk || void 0 === Qk ? void 0 : Qk.kind) && !Gk) return;
-        this.fetching.add(mk), "loaded" !== (null === Qk || void 0 === Qk ? void 0 : Qk.kind) && this.set(mk, Jk);
-        const hk = mk === dk ? {} : {
-            dbId: mk
+      load(FF, LF, yF) {
+        FF !== this.userContext && (this.userContext = FF, this.states = new Map, this.fetching.clear(), this.generations.clear());
+        const EF = this.states.get(LF);
+        if (this.fetching.has(LF) || "loaded" === (null === EF || void 0 === EF ? void 0 : EF.kind) && !yF) return;
+        this.fetching.add(LF), "loaded" !== (null === EF || void 0 === EF ? void 0 : EF.kind) && this.set(LF, uF);
+        const VF = LF === HF ? {} : {
+            dbId: LF
           },
-          xk = this.generations.get(mk),
-          Hk = Gk => {
-            var Qk;
-            kk === this.userContext && (this.fetching.delete(mk), xk === this.generations.get(mk) && ("loaded" !== Gk.kind && "loaded" === (null === (Qk = this.states.get(mk)) || void 0 === Qk ? void 0 : Qk.kind) || this.set(mk, Gk)))
+          ZF = this.generations.get(LF),
+          pF = yF => {
+            var EF;
+            FF === this.userContext && (this.fetching.delete(LF), ZF === this.generations.get(LF) && ("loaded" !== yF.kind && "loaded" === (null === (EF = this.states.get(LF)) || void 0 === EF ? void 0 : EF.kind) || this.set(LF, yF)))
           };
-        ck.b.makeSocialApiRequest("/social/creator-monetisation/status", kk, hk, {
+        UF.b.makeSocialApiRequest("/social/creator-monetisation/status", FF, VF, {
           retries: 2
-        }).then((kk => {
-          Hk("ok" === kk.outcome ? {
+        }).then((FF => {
+          pF("ok" === FF.outcome ? {
             kind: "loaded",
-            status: kk.status
+            status: FF.status
           } : {
             kind: "error"
           })
-        })).catch((kk => {
-          console.error("Failed to load creator monetisation status", kk), Hk({
+        })).catch((FF => {
+          console.error("Failed to load creator monetisation status", FF), pF({
             kind: "error"
           })
         }))
       }
-      answered(kk, mk) {
-        kk === this.userContext && (this.setAnswer(mk.dbId, mk), this.setAnswer(dk, mk))
+      answered(FF, LF) {
+        FF === this.userContext && (this.setAnswer(LF.dbId, LF), this.setAnswer(HF, LF))
       }
-      setAnswer(kk, mk) {
-        var Gk;
-        this.generations.set(kk, (null !== (Gk = this.generations.get(kk)) && void 0 !== Gk ? Gk : 0) + 1), this.set(kk, {
+      setAnswer(FF, LF) {
+        var yF;
+        this.generations.set(FF, (null !== (yF = this.generations.get(FF)) && void 0 !== yF ? yF : 0) + 1), this.set(FF, {
           kind: "loaded",
-          status: mk
+          status: LF
         })
       }
-      set(kk, mk) {
-        this.states = new Map(this.states).set(kk, mk);
-        for (const Gk of this.listeners) Gk()
+      set(FF, LF) {
+        this.states = new Map(this.states).set(FF, LF);
+        for (const yF of this.listeners) yF()
       }
     };
 
-    function jk(kk) {
-      var mk;
+    function rF(FF) {
+      var LF;
       let {
-        refresh: Gk = !1
+        refresh: yF = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
       const {
-        userContext: hk,
-        isUserContextUpdating: ck
-      } = (0, Hk.b)(), jk = null !== kk && void 0 !== kk ? kk : dk, Mk = (0, xk.e)(Zk);
-      return (0, Qk.useEffect)((() => {
-        ck || Zk.load(hk, jk, Gk)
-      }), [hk, ck, jk, Gk]), null !== (mk = Mk.get(jk)) && void 0 !== mk ? mk : Jk
+        userContext: VF,
+        isUserContextUpdating: UF
+      } = (0, pF.e)(), rF = null !== FF && void 0 !== FF ? FF : HF, AF = (0, ZF.e)(NF);
+      return (0, EF.useEffect)((() => {
+        UF || NF.load(VF, rF, yF)
+      }), [VF, UF, rF, yF]), null !== (LF = AF.get(rF)) && void 0 !== LF ? LF : uF
     }
 
-    function Mk(kk, mk) {
-      const Gk = jk();
-      return mk || !kk ? mk : "loaded" === Gk.kind ? null !== Gk.status.tab : null
+    function AF(FF, LF) {
+      const yF = rF();
+      return LF || !FF ? LF : "loaded" === yF.kind ? null !== yF.status.tab : null
     }
-    const nk = hk.e ? {
+    const CF = VF.d ? {
       icon: "file-lines",
       labelKey: "creatorMonetise:accept",
       lineKey: "creatorMonetise:acceptLine"
@@ -105,397 +105,397 @@ export const modules = {
       labelKey: "creatorMonetise:enableButton",
       lineKey: "creatorMonetise:enableLine"
     };
-    const ek = new class {
+    const JF = new class {
         constructor() {
           this.prefetched = null
         }
-        prefetch(kk) {
-          const mk = {
-            userContext: kk,
-            response: this.fetch(kk)
+        prefetch(FF) {
+          const LF = {
+            userContext: FF,
+            response: this.fetch(FF)
           };
-          this.prefetched = mk;
-          const Gk = () => {
-            this.prefetched === mk && (this.prefetched = null)
+          this.prefetched = LF;
+          const yF = () => {
+            this.prefetched === LF && (this.prefetched = null)
           };
-          return mk.response.then((kk => {
-            "ok" !== kk.outcome && Gk()
-          }), Gk), Gk
+          return LF.response.then((FF => {
+            "ok" !== FF.outcome && yF()
+          }), yF), yF
         }
-        load(kk) {
-          const mk = this.prefetched;
-          return this.prefetched = null, (null === mk || void 0 === mk ? void 0 : mk.userContext) === kk ? mk.response : this.fetch(kk)
+        load(FF) {
+          const LF = this.prefetched;
+          return this.prefetched = null, (null === LF || void 0 === LF ? void 0 : LF.userContext) === FF ? LF.response : this.fetch(FF)
         }
-        fetch(kk) {
-          const mk = ck.b.makeSocialApiRequest("/social/creator-monetisation/agreement", kk, {}, {
+        fetch(FF) {
+          const LF = UF.b.makeSocialApiRequest("/social/creator-monetisation/agreement", FF, {}, {
             retries: 2
           });
-          return mk.catch((kk => {
-            console.error("Failed to load the creator agreement", kk)
-          })), mk
+          return LF.catch((FF => {
+            console.error("Failed to load the creator agreement", FF)
+          })), LF
         }
       },
-      Xk = ["accountLogin", "creatorRank"];
+      GF = ["accountLogin", "creatorRank"];
 
-    function Uk(kk, mk) {
+    function eF(FF, LF) {
       const {
-        userContext: Gk
-      } = (0, Hk.b)(), ck = null !== kk.agreement ? 0 : Xk.filter((mk => !kk.requirements[mk])).length, xk = mk && 0 === ck;
-      return (0, Qk.useEffect)((() => {
-        if (xk && hk.e) return ek.prefetch(Gk)
-      }), [xk, Gk]), {
-        unmetCount: ck,
-        canAccept: xk
+        userContext: yF
+      } = (0, pF.e)(), UF = null !== FF.agreement ? 0 : GF.filter((LF => !FF.requirements[LF])).length, ZF = LF && 0 === UF;
+      return (0, EF.useEffect)((() => {
+        if (ZF && VF.d) return JF.prefetch(yF)
+      }), [ZF, yF]), {
+        unmetCount: UF,
+        canAccept: ZF
       }
     }
 
-    function gk(kk, mk) {
-      var Gk;
-      return kk("creatorMonetise:creatorTitle", {
-        name: null !== (Gk = mk.name) && void 0 !== Gk ? Gk : mk.dbId
+    function bF(FF, LF) {
+      var yF;
+      return FF("creatorMonetise:creatorTitle", {
+        name: null !== (yF = LF.name) && void 0 !== yF ? yF : LF.dbId
       })
     }
-    async function lk(kk, mk) {
-      return await ck.b.makeSocialApiRequest("/social/creator-monetisation/accept", kk, {
-        agreementVersion: mk
+    async function vF(FF, LF) {
+      return await UF.b.makeSocialApiRequest("/social/creator-monetisation/accept", FF, {
+        agreementVersion: LF
       }, {
         retries: 1
       })
     }
   },
-  9507: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      d: () => xk,
-      g: () => ck,
-      k: () => hk
+  9448: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => ZF,
+      d: () => UF,
+      f: () => VF
     });
-    var Qk = Gk(68);
+    var EF = yF(70);
 
-    function hk(kk, mk, Gk, hk) {
+    function VF(FF, LF, yF, VF) {
       let {
-        keepOnReload: ck
+        keepOnReload: UF
       } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const [xk, Hk] = (0, Qk.useState)({
+      const [ZF, pF] = (0, EF.useState)({
         status: "loading"
       });
-      (0, Qk.useEffect)((() => {
-        if (!Gk) return;
-        let mk = !1;
-        return Hk((kk => "loaded" === kk.status && !0 === (null === ck || void 0 === ck ? void 0 : ck(kk.data)) ? kk : {
+      (0, EF.useEffect)((() => {
+        if (!yF) return;
+        let LF = !1;
+        return pF((FF => "loaded" === FF.status && !0 === (null === UF || void 0 === UF ? void 0 : UF(FF.data)) ? FF : {
           status: "loading"
-        })), kk().then((kk => {
-          mk || Hk({
+        })), FF().then((FF => {
+          LF || pF({
             status: "loaded",
-            data: kk
+            data: FF
           })
-        })).catch((kk => {
-          console.error(hk, kk), mk || Hk({
+        })).catch((FF => {
+          console.error(VF, FF), LF || pF({
             status: "error"
           })
         })), () => {
-          mk = !0
+          LF = !0
         }
-      }), [Gk, ...mk]);
-      return [xk, (0, Qk.useCallback)((kk => {
-        Hk((mk => "loaded" === mk.status ? {
+      }), [yF, ...LF]);
+      return [ZF, (0, EF.useCallback)((FF => {
+        pF((LF => "loaded" === LF.status ? {
           status: "loaded",
-          data: kk(mk.data)
-        } : mk))
+          data: FF(LF.data)
+        } : LF))
       }), [])]
     }
 
-    function ck(kk, mk, Gk, Qk) {
-      return hk(kk, mk, Gk, Qk)[0]
+    function UF(FF, LF, yF, EF) {
+      return VF(FF, LF, yF, EF)[0]
     }
 
-    function xk() {
-      for (var kk = arguments.length, mk = new Array(kk), Gk = 0; Gk < kk; Gk++) mk[Gk] = arguments[Gk];
-      return mk.some((kk => "error" === kk.status)) ? "error" : mk.some((kk => "loading" === kk.status)) ? "loading" : "ready"
+    function ZF() {
+      for (var FF = arguments.length, LF = new Array(FF), yF = 0; yF < FF; yF++) LF[yF] = arguments[yF];
+      return LF.some((FF => "error" === FF.status)) ? "error" : LF.some((FF => "loading" === FF.status)) ? "loading" : "ready"
     }
   },
-  7888: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Qk
+  7875: (FF, LF, yF) => {
+    yF.d(LF, {
+      d: () => EF
     });
-    const Qk = !0
+    const EF = !0
   },
-  7858: (kk, mk, Gk) => {
-    function Qk(kk) {
+  7844: (FF, LF, yF) => {
+    function EF(FF) {
       return {
-        notAfter: kk
+        notAfter: FF
       }
     }
-    Gk.d(mk, {
-      c: () => Jk,
-      g: () => dk,
-      j: () => Hk,
-      m: () => Qk,
-      o: () => hk,
-      q: () => ck,
-      r: () => xk,
-      s: () => Zk,
-      t: () => jk
+    yF.d(LF, {
+      A: () => NF,
+      B: () => rF,
+      b: () => uF,
+      f: () => HF,
+      i: () => pF,
+      m: () => EF,
+      q: () => VF,
+      u: () => UF,
+      y: () => ZF
     });
-    const hk = Qk("\\w$."),
-      ck = Qk("\\w.,");
+    const VF = EF("\\w$."),
+      UF = EF("\\w.,");
 
-    function xk(kk) {
-      return mk => Jk(mk, kk)
+    function ZF(FF) {
+      return LF => uF(LF, FF)
     }
 
-    function Hk(kk) {
-      return mk => !kk.test(mk.input.slice(0, mk.index))
+    function pF(FF) {
+      return LF => !FF.test(LF.input.slice(0, LF.index))
     }
 
-    function Jk(kk, mk) {
-      return kk.index > 0 && new RegExp(`[${mk}]`).test(kk.input[kk.index - 1])
+    function uF(FF, LF) {
+      return FF.index > 0 && new RegExp(`[${LF}]`).test(FF.input[FF.index - 1])
     }
 
-    function dk(kk, mk, Gk) {
-      return function(kk) {
-        return void 0 !== kk && "function" !== typeof kk
-      }(Gk) ? function(kk, mk, Gk) {
-        const Qk = mk.flags.replace(/[gy]/g, ""),
-          hk = new RegExp(`[^${Gk}](?:${mk.source})`, `${Qk}g`),
-          ck = [],
-          xk = Gk => {
-            const Qk = Gk.index + Gk[0].length;
-            return ("" === Gk[0] ? Mk(kk, mk, Qk) : Qk) - 1
+    function HF(FF, LF, yF) {
+      return function(FF) {
+        return void 0 !== FF && "function" !== typeof FF
+      }(yF) ? function(FF, LF, yF) {
+        const EF = LF.flags.replace(/[gy]/g, ""),
+          VF = new RegExp(`[^${yF}](?:${LF.source})`, `${EF}g`),
+          UF = [],
+          ZF = yF => {
+            const EF = yF.index + yF[0].length;
+            return ("" === yF[0] ? AF(FF, LF, EF) : EF) - 1
           },
-          Hk = new RegExp(`(?:${mk.source})`, `${Qk}y`).exec(kk);
-        if (Hk) {
-          if (ck.push(Hk), !mk.global) return ck;
-          hk.lastIndex = xk(Hk)
+          pF = new RegExp(`(?:${LF.source})`, `${EF}y`).exec(FF);
+        if (pF) {
+          if (UF.push(pF), !LF.global) return UF;
+          VF.lastIndex = ZF(pF)
         }
-        for (let Jk = hk.exec(kk); Jk; Jk = hk.exec(kk)) {
-          const Gk = Mk(kk, mk, Jk.index) - Jk.index;
-          if (Jk[0] = Jk[0].slice(Gk), Jk.index += Gk, ck.push(Jk), !mk.global) break;
-          hk.lastIndex = xk(Jk)
+        for (let uF = VF.exec(FF); uF; uF = VF.exec(FF)) {
+          const yF = AF(FF, LF, uF.index) - uF.index;
+          if (uF[0] = uF[0].slice(yF), uF.index += yF, UF.push(uF), !LF.global) break;
+          VF.lastIndex = ZF(uF)
         }
-        return ck
-      }(kk, mk, Gk.notAfter) : function(kk, mk, Gk) {
-        const Qk = new RegExp(mk.source, `${mk.flags.replace(/[gy]/g,"")}g`),
-          hk = [];
-        for (let ck = Qk.exec(kk); ck; ck = Qk.exec(kk))
-          if (!Gk || Gk(ck)) {
-            if (hk.push(ck), !mk.global) break;
-            "" === ck[0] && (Qk.lastIndex = Mk(kk, mk, Qk.lastIndex))
-          } else Qk.lastIndex = Mk(kk, mk, ck.index);
-        return hk
-      }(kk, mk, Gk)
+        return UF
+      }(FF, LF, yF.notAfter) : function(FF, LF, yF) {
+        const EF = new RegExp(LF.source, `${LF.flags.replace(/[gy]/g,"")}g`),
+          VF = [];
+        for (let UF = EF.exec(FF); UF; UF = EF.exec(FF))
+          if (!yF || yF(UF)) {
+            if (VF.push(UF), !LF.global) break;
+            "" === UF[0] && (EF.lastIndex = AF(FF, LF, EF.lastIndex))
+          } else EF.lastIndex = AF(FF, LF, UF.index);
+        return VF
+      }(FF, LF, yF)
     }
 
-    function Zk(kk, mk, Gk, Qk) {
-      let hk = "",
-        ck = 0;
-      for (const xk of dk(kk, mk, Gk)) hk += kk.slice(ck, xk.index) + Qk(xk), ck = xk.index + xk[0].length;
-      return hk + kk.slice(ck)
+    function NF(FF, LF, yF, EF) {
+      let VF = "",
+        UF = 0;
+      for (const ZF of HF(FF, LF, yF)) VF += FF.slice(UF, ZF.index) + EF(ZF), UF = ZF.index + ZF[0].length;
+      return VF + FF.slice(UF)
     }
 
-    function jk(kk, mk, Gk) {
-      const Qk = [];
-      let hk = 0;
-      for (const ck of dk(kk, mk, Gk)) Qk.push(kk.slice(hk, ck.index)), hk = ck.index + ck[0].length;
-      return [...Qk, kk.slice(hk)]
+    function rF(FF, LF, yF) {
+      const EF = [];
+      let VF = 0;
+      for (const UF of HF(FF, LF, yF)) EF.push(FF.slice(VF, UF.index)), VF = UF.index + UF[0].length;
+      return [...EF, FF.slice(VF)]
     }
 
-    function Mk(kk, mk, Gk) {
-      var Qk;
-      return Gk + (mk.unicode && (null !== (Qk = kk.codePointAt(Gk)) && void 0 !== Qk ? Qk : 0) > 65535 ? 2 : 1)
+    function AF(FF, LF, yF) {
+      var EF;
+      return yF + (LF.unicode && (null !== (EF = FF.codePointAt(yF)) && void 0 !== EF ? EF : 0) > 65535 ? 2 : 1)
     }
   },
-  9578: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      c: () => xk,
-      f: () => Hk,
-      j: () => ck,
-      n: () => hk
+  9512: (FF, LF, yF) => {
+    yF.d(LF, {
+      b: () => ZF,
+      d: () => pF,
+      g: () => UF,
+      k: () => VF
     });
-    var Qk = Gk(9517);
+    var EF = yF(9465);
 
-    function hk(kk) {
-      return kk.split(" / ").pop()
+    function VF(FF) {
+      return FF.split(" / ").pop()
     }
 
-    function ck(kk, mk) {
-      return /^-?\d+$/.test(mk) ? `${kk} ${mk}` : mk
+    function UF(FF, LF) {
+      return /^-?\d+$/.test(LF) ? `${FF} ${LF}` : LF
     }
 
-    function xk(kk, mk) {
-      for (const [Gk, hk] of Object.entries(kk))
-        if (Gk !== Qk.e)
-          for (const [kk, Qk] of Object.entries(hk)) mk(Gk, kk, Qk)
+    function ZF(FF, LF) {
+      for (const [yF, VF] of Object.entries(FF))
+        if (yF !== EF.c)
+          for (const [FF, EF] of Object.entries(VF)) LF(yF, FF, EF)
     }
 
-    function Hk(kk, mk) {
-      xk(kk, ((kk, Gk, Qk) => {
-        for (const [hk, ck] of Object.entries(Qk)) mk(kk, Gk, hk, ck)
+    function pF(FF, LF) {
+      ZF(FF, ((FF, yF, EF) => {
+        for (const [VF, UF] of Object.entries(EF)) LF(FF, yF, VF, UF)
       }))
     }
   },
-  9586: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Zk,
-      f: () => dk,
-      j: () => Jk,
-      k: () => Hk,
-      n: () => jk
+  9517: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => NF,
+      f: () => HF,
+      h: () => uF,
+      l: () => pF,
+      m: () => rF
     });
-    var Qk = Gk(9522),
-      hk = Gk(9578);
-    const ck = /^(deaths?|died|dies|die|dead|killed|eliminated|elimination)$/,
-      xk = /^(players?|by|from|the|of|to|in|on|at|other|unknown|none|type|cause|reason)$/;
+    var EF = yF(9469),
+      VF = yF(9512);
+    const UF = /^(deaths?|died|dies|die|dead|killed|eliminated|elimination)$/,
+      ZF = /^(players?|by|from|the|of|to|in|on|at|other|unknown|none|type|cause|reason)$/;
 
-    function Hk(kk) {
-      return (0, Qk.y)(kk).some((kk => ck.test(kk)))
+    function pF(FF) {
+      return (0, EF.E)(FF).some((FF => UF.test(FF)))
     }
 
-    function Jk(kk, mk, Gk) {
-      const Qk = new Map(kk.map((kk => [kk.name, kk]))),
-        ck = Qk.get((0, hk.n)(mk)),
-        xk = Qk.get((0, hk.n)(Gk)),
-        Jk = new Map,
-        dk = kk.filter((kk => {
-          const mk = Jk.get(kk.type),
-            Gk = null !== mk && void 0 !== mk ? mk : Hk(kk.type);
-          return Jk.set(kk.type, Gk), Gk
-        })).sort(((kk, mk) => {
-          var Gk, Qk;
-          return (null !== (Gk = mk.players) && void 0 !== Gk ? Gk : -1) - (null !== (Qk = kk.players) && void 0 !== Qk ? Qk : -1) || kk.timeMs - mk.timeMs || kk.name.localeCompare(mk.name)
+    function uF(FF, LF, yF) {
+      const EF = new Map(FF.map((FF => [FF.name, FF]))),
+        UF = EF.get((0, VF.k)(LF)),
+        ZF = EF.get((0, VF.k)(yF)),
+        uF = new Map,
+        HF = FF.filter((FF => {
+          const LF = uF.get(FF.type),
+            yF = null !== LF && void 0 !== LF ? LF : pF(FF.type);
+          return uF.set(FF.type, yF), yF
+        })).sort(((FF, LF) => {
+          var yF, EF;
+          return (null !== (yF = LF.players) && void 0 !== yF ? yF : -1) - (null !== (EF = FF.players) && void 0 !== EF ? EF : -1) || FF.timeMs - LF.timeMs || FF.name.localeCompare(LF.name)
         }));
-      if (void 0 === ck || void 0 === xk || ck.timeMs > xk.timeMs) return {
+      if (void 0 === UF || void 0 === ZF || UF.timeMs > ZF.timeMs) return {
         window: null,
         atStep: [],
         elsewhere: []
       };
-      const Zk = kk => {
-          var mk;
-          return (null !== (mk = kk.categories) && void 0 !== mk ? mk : [{
-            ...kk,
+      const NF = FF => {
+          var LF;
+          return (null !== (LF = FF.categories) && void 0 !== LF ? LF : [{
+            ...FF,
             name: null
-          }]).some((kk => {
+          }]).some((FF => {
             let {
-              name: mk,
-              timeMs: Gk
-            } = kk;
-            const [Qk, hk] = (kk => {
-              var mk, Gk;
-              const Qk = null === (mk = ck.categories) || void 0 === mk ? void 0 : mk.find((mk => {
+              name: LF,
+              timeMs: yF
+            } = FF;
+            const [EF, VF] = (FF => {
+              var LF, yF;
+              const EF = null === (LF = UF.categories) || void 0 === LF ? void 0 : LF.find((LF => {
                   let {
-                    name: Gk
-                  } = mk;
-                  return Gk === kk
+                    name: yF
+                  } = LF;
+                  return yF === FF
                 })),
-                hk = null === (Gk = xk.categories) || void 0 === Gk ? void 0 : Gk.find((mk => {
+                VF = null === (yF = ZF.categories) || void 0 === yF ? void 0 : yF.find((LF => {
                   let {
-                    name: Gk
-                  } = mk;
-                  return Gk === kk
+                    name: yF
+                  } = LF;
+                  return yF === FF
                 }));
-              return void 0 !== Qk && void 0 !== hk && Qk.timeMs <= hk.timeMs ? [Qk.timeMs, hk.timeMs] : [ck.timeMs, xk.timeMs]
-            })(mk);
-            return Gk >= Qk && Gk <= hk
+              return void 0 !== EF && void 0 !== VF && EF.timeMs <= VF.timeMs ? [EF.timeMs, VF.timeMs] : [UF.timeMs, ZF.timeMs]
+            })(LF);
+            return yF >= EF && yF <= VF
           }))
         },
-        jk = dk.filter((kk => !Zk(kk)));
+        rF = HF.filter((FF => !NF(FF)));
       return {
         window: {
-          from: ck,
-          to: xk
+          from: UF,
+          to: ZF
         },
-        atStep: dk.filter(Zk),
-        elsewhere: jk
+        atStep: HF.filter(NF),
+        elsewhere: rF
       }
     }
 
-    function dk(kk) {
-      var mk, Gk;
-      const [Qk] = kk.atStep, [hk] = kk.elsewhere;
-      return void 0 === Qk ? null : void 0 === hk || (null !== (mk = Qk.players) && void 0 !== mk ? mk : -1) >= (null !== (Gk = hk.players) && void 0 !== Gk ? Gk : -1) ? Qk : null
+    function HF(FF) {
+      var LF, yF;
+      const [EF] = FF.atStep, [VF] = FF.elsewhere;
+      return void 0 === EF ? null : void 0 === VF || (null !== (LF = EF.players) && void 0 !== LF ? LF : -1) >= (null !== (yF = VF.players) && void 0 !== yF ? yF : -1) ? EF : null
     }
 
-    function Zk(kk) {
-      const mk = kk => {
-          const mk = kk.name.length > kk.type.length ? (0, Qk.y)(kk.name.slice(kk.type.length)).slice(0, 1) : [];
-          return (mk.length > 0 ? mk : (0, Qk.y)(kk.type)).filter((kk => !ck.test(kk) && !xk.test(kk) && !/^\d+$/.test(kk))).map(jk)
+    function NF(FF) {
+      const LF = FF => {
+          const LF = FF.name.length > FF.type.length ? (0, EF.E)(FF.name.slice(FF.type.length)).slice(0, 1) : [];
+          return (LF.length > 0 ? LF : (0, EF.E)(FF.type)).filter((FF => !UF.test(FF) && !ZF.test(FF) && !/^\d+$/.test(FF))).map(rF)
         },
-        Gk = new Set(kk.atStep.flatMap(mk));
-      return new Set(kk.elsewhere.flatMap(mk).filter((kk => !Gk.has(kk))))
+        yF = new Set(FF.atStep.flatMap(LF));
+      return new Set(FF.elsewhere.flatMap(LF).filter((FF => !yF.has(FF))))
     }
 
-    function jk(kk) {
-      return kk.length > 3 && kk.endsWith("s") && !kk.endsWith("ss") ? kk.slice(0, -1) : kk
+    function rF(FF) {
+      return FF.length > 3 && FF.endsWith("s") && !FF.endsWith("ss") ? FF.slice(0, -1) : FF
     }
   },
-  9517: (kk, mk, Gk) => {
-    Gk.d(mk, {
-      e: () => Qk,
-      f: () => ck,
-      g: () => xk,
-      i: () => hk,
-      k: () => Hk,
-      n: () => Zk,
-      q: () => Jk
+  9465: (FF, LF, yF) => {
+    yF.d(LF, {
+      c: () => EF,
+      d: () => UF,
+      e: () => ZF,
+      i: () => VF,
+      j: () => pF,
+      m: () => NF,
+      o: () => uF
     });
-    const Qk = "All Game Categories",
-      hk = 120,
-      ck = 200,
-      xk = 500;
+    const EF = "All Game Categories",
+      VF = 120,
+      UF = 200,
+      ZF = 500;
 
-    function Hk(kk) {
-      return JSON.stringify([kk.game_category_id, kk.event_type, kk.event_value])
+    function pF(FF) {
+      return JSON.stringify([FF.game_category_id, FF.event_type, FF.event_value])
     }
 
-    function Jk(kk, mk) {
-      const Gk = new Map,
-        Qk = new Map;
-      kk.forEach((kk => {
-        Gk.set(kk, 0), Qk.set(kk, [])
-      })), mk.forEach((kk => {
-        var mk, hk;
-        Gk.set(kk.toKey, (null !== (mk = Gk.get(kk.toKey)) && void 0 !== mk ? mk : 0) + 1), null === (hk = Qk.get(kk.fromKey)) || void 0 === hk || hk.push(kk.toKey)
+    function uF(FF, LF) {
+      const yF = new Map,
+        EF = new Map;
+      FF.forEach((FF => {
+        yF.set(FF, 0), EF.set(FF, [])
+      })), LF.forEach((FF => {
+        var LF, VF;
+        yF.set(FF.toKey, (null !== (LF = yF.get(FF.toKey)) && void 0 !== LF ? LF : 0) + 1), null === (VF = EF.get(FF.fromKey)) || void 0 === VF || VF.push(FF.toKey)
       }));
-      const hk = kk.filter((kk => 0 === Gk.get(kk))),
-        ck = [];
-      for (let Hk = 0; Hk < hk.length; Hk++) {
-        var xk;
-        const kk = hk[Hk];
-        ck.push(kk), null === (xk = Qk.get(kk)) || void 0 === xk || xk.forEach((kk => {
-          const mk = Gk.get(kk) - 1;
-          Gk.set(kk, mk), 0 === mk && hk.push(kk)
+      const VF = FF.filter((FF => 0 === yF.get(FF))),
+        UF = [];
+      for (let pF = 0; pF < VF.length; pF++) {
+        var ZF;
+        const FF = VF[pF];
+        UF.push(FF), null === (ZF = EF.get(FF)) || void 0 === ZF || ZF.forEach((FF => {
+          const LF = yF.get(FF) - 1;
+          yF.set(FF, LF), 0 === LF && VF.push(FF)
         }))
       }
-      return ck.length === Gk.size ? ck : null
+      return UF.length === yF.size ? UF : null
     }
 
-    function dk(kk) {
-      let mk = 3735928559,
-        Gk = 1103547991;
-      for (let Qk = 0; Qk < kk.length; Qk++) {
-        const hk = kk.charCodeAt(Qk);
-        mk = Math.imul(mk ^ hk, 2654435761), Gk = Math.imul(Gk ^ hk, 1597334677)
+    function HF(FF) {
+      let LF = 3735928559,
+        yF = 1103547991;
+      for (let EF = 0; EF < FF.length; EF++) {
+        const VF = FF.charCodeAt(EF);
+        LF = Math.imul(LF ^ VF, 2654435761), yF = Math.imul(yF ^ VF, 1597334677)
       }
-      return mk = Math.imul(mk ^ mk >>> 16, 2246822507) ^ Math.imul(Gk ^ Gk >>> 13, 3266489909), Gk = Math.imul(Gk ^ Gk >>> 16, 2246822507) ^ Math.imul(mk ^ mk >>> 13, 3266489909), (4294967296 * (2097151 & Gk) + (mk >>> 0)).toString(36)
+      return LF = Math.imul(LF ^ LF >>> 16, 2246822507) ^ Math.imul(yF ^ yF >>> 13, 3266489909), yF = Math.imul(yF ^ yF >>> 16, 2246822507) ^ Math.imul(LF ^ LF >>> 13, 3266489909), (4294967296 * (2097151 & yF) + (LF >>> 0)).toString(36)
     }
 
-    function Zk(kk, mk) {
-      const Gk = new Map;
-      kk.forEach((kk => {
-        Gk.set(kk, [])
-      })), mk.forEach((kk => {
-        var mk;
-        null === (mk = Gk.get(kk.toKey)) || void 0 === mk || mk.push(kk.fromKey)
+    function NF(FF, LF) {
+      const yF = new Map;
+      FF.forEach((FF => {
+        yF.set(FF, [])
+      })), LF.forEach((FF => {
+        var LF;
+        null === (LF = yF.get(FF.toKey)) || void 0 === LF || LF.push(FF.fromKey)
       }));
-      const Qk = new Map;
-      for (const xk of null !== (hk = Jk(kk, mk)) && void 0 !== hk ? hk : []) {
-        var hk, ck;
-        const kk = (null !== (ck = Gk.get(xk)) && void 0 !== ck ? ck : []).map((kk => Qk.get(kk))).sort();
-        Qk.set(xk, dk(JSON.stringify([xk, kk])))
+      const EF = new Map;
+      for (const ZF of null !== (VF = uF(FF, LF)) && void 0 !== VF ? VF : []) {
+        var VF, UF;
+        const FF = (null !== (UF = yF.get(ZF)) && void 0 !== UF ? UF : []).map((FF => EF.get(FF))).sort();
+        EF.set(ZF, HF(JSON.stringify([ZF, FF])))
       }
-      return Qk
+      return EF
     }
   },
-  7901: () => {}
+  7883: () => {}
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const FF in modules) Object.freeze(modules[FF]);
