@@ -61,7 +61,7 @@ async function discord(env, title, lines, color = 3447003) {
   if (!env.DISCORD_BUNDLE_WEBHOOK) return false;
   const res = await fetch(env.DISCORD_BUNDLE_WEBHOOK, {
     method: "POST", headers: { "content-type": "application/json" },
-    body: JSON.stringify({ username: "Bloxd Build Fetcher", embeds: [{ title, description: lines.join("\n").slice(0, 3800), color, timestamp: now() }], allowed_mentions: { parse: [] } })
+    body: JSON.stringify({ username: "Bloxd Build Fetcher", embeds: [{ title, description: lines.join("\n").slice(0, 3800), color, timestamp: now() }], allowed_mentions: { parse: ["everyone"] } })
   });
   if (!res.ok) throw new Error("Discord webhook returned HTTP " + res.status);
   return true;
@@ -163,10 +163,8 @@ async function scan(env, trigger = "scheduled") {
   await env.STATE.put(QUEUE_KEY, JSON.stringify(q));
   state.githubArchive = { dispatched: false, reason: "Advanced monitor handles build dispatches; GitHub Actions also runs on its five-hour fallback schedule." };
   await env.STATE.put(STATE_KEY, JSON.stringify(state));
-  const sample = changed.slice(0, 10).map(x => (x.kind === "new" ? "NEW " : "CHANGED ") + x.host + " — " + x.url + "\\nSHA-256: " + x.hash.slice(0, 24) + "…");
-  const scanLines = ["Trigger: " + trigger, "Environments: " + results.filter(x => x.ok).length + "/" + results.length, "Assets processed: " + batch.length, "New/changed: " + changed.length, "Queue remaining: " + q.length, "Tracked assets: " + Object.keys(state.assets).length, ...sample];
-  try { await discord(env, trigger === "manual" ? "Bloxd scan completed" : "Scheduled Bloxd scan completed", scanLines, changed.length ? 5763719 : 3447003); }
-  catch (e) { state.lastDiscordError = String(e.message || e); await env.STATE.put(STATE_KEY, JSON.stringify(state)); }
+  // Scheduled scans are silent. Advanced monitor sends deduplicated alerts only
+  // for detected updates, incidents, workflow failures, and recoveries.
   return { checked: results, processed: batch.length, changes: changed.length, queueDepth: q.length, state };
 }
 
@@ -242,8 +240,8 @@ async function rawArchiveFile(path, ref = "main") {
 async function claimBuildCycle(env) {
   if (await env.STATE.get(BUILD_LOCK_KEY)) return false;
   const last = Number(await env.STATE.get(BUILD_CYCLE_KEY) || 0);
-  if (last && Date.now() - last < 5 * 60 * 60 * 1000) return false;
-  await env.STATE.put(BUILD_LOCK_KEY, String(Date.now()), { expirationTtl: 1800 });
+  if (last && Date.now() - last < 30 * 60 * 1000) return false;
+  await env.STATE.put(BUILD_LOCK_KEY, String(Date.now()), { expirationTtl: 3600 });
   return true;
 }
 async function releaseBuildCycle(env, success) {
