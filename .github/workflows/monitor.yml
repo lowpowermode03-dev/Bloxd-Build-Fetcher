@@ -5,7 +5,7 @@ on:
     types: [bloxd-build-changed]
   workflow_dispatch:
   schedule:
-    - cron: "0 */5 * * *"
+    - cron: "*/30 * * * *"
   push:
     paths:
       - scripts/**
