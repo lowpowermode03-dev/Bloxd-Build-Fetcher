@@ -35,18 +35,26 @@ jobs:
           python-version: "3.12"
       - name: Install analysis dependencies
         run: python -m pip install -r requirements.txt
-      - name: Validate Worker and dashboard JavaScript
+      - name: Validate Worker and modular Observatory JavaScript
         run: |
           node --check src/index.js
           node --check src/advanced-monitor.js
+          for file in site/js/*.js; do
+            node --input-type=module --check < "$file"
+          done
           python - <<'PY'
           from pathlib import Path
           import re
-          source = Path("site/index.html").read_text(encoding="utf-8")
-          script = re.search(r"<script>([\s\S]*?)</script>", source).group(1)
-          Path("/tmp/bloxd-site.js").write_text(script, encoding="utf-8")
+          html = Path("site/index.html").read_text(encoding="utf-8")
+          for path in re.findall(r'(?:src|href)="(/(?:js|styles)/[^"]+)"', html):
+              local = Path("site") / path.lstrip("/")
+              if not local.is_file():
+                  raise SystemExit(f"Missing frontend asset: {local}")
+          if '<script type="module" src="/js/app.js"></script>' not in html:
+              raise SystemExit("Modular app entry point is missing")
+          if "<style>" in html or "<script>" in html:
+              raise SystemExit("Inline CSS/JS is not allowed in the Observatory shell")
           PY
-          node --check /tmp/bloxd-site.js
       - name: Run monitor tests
         run: python -m unittest discover -s tests -v
       - name: Fetch, compare and archive current builds
