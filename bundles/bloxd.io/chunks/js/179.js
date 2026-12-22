@@ -1,513 +1,513 @@
 export const id = 179;
 export const ids = [179];
 export const modules = {
-  9936: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => pF,
-      g: () => uF
+  9750: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => SI,
+      d: () => fI
     });
-    var EF = yF(4963),
-      VF = yF(3960),
-      UF = yF(5170),
-      ZF = yF(1343);
+    var AI = eI(4895),
+      XI = eI(3917),
+      aI = eI(5076),
+      KI = eI(1336);
 
-    function pF(FF) {
+    function SI(II) {
       let {
-        item: LF
-      } = FF;
-      if ("giftVoucher" === LF.kind) {
-        const FF = (0, EF.c)(LF.pack);
-        return null === FF ? null : (0, ZF.jsx)("img", {
+        item: LI
+      } = II;
+      if ("giftVoucher" === LI.kind) {
+        const II = (0, AI.d)(LI.pack);
+        return null === II ? null : (0, KI.jsx)("img", {
           className: "MetaInventoryItemArtPicture",
-          src: FF,
+          src: II,
           alt: "",
           draggable: !1
         })
       }
-      const yF = function(FF) {
-        switch (FF.kind) {
+      const eI = function(II) {
+        switch (II.kind) {
           case "xpBoost":
             return {
-              kind: "xpBoost", multiplier: FF.multiplier
+              kind: "xpBoost", multiplier: II.multiplier
             };
           case "gameGold":
             return {
-              kind: "gameCurrency", currency: FF.currency, amount: FF.amount
+              kind: "gameCurrency", currency: II.currency, amount: II.amount
             };
           default:
             return null
         }
-      }(LF);
-      return null === yF ? null : (0, ZF.jsx)(UF.c, {
-        reward: yF
+      }(LI);
+      return null === eI ? null : (0, KI.jsx)(aI.d, {
+        reward: eI
       })
     }
 
-    function uF(FF, LF) {
-      switch (FF.kind) {
+    function fI(II, LI) {
+      switch (II.kind) {
         case "giftVoucher":
           return {
-            title: (0, VF.i)(FF.pack), detail: LF("metaInventory:voucherDetail")
+            title: (0, XI.g)(II.pack), detail: LI("metaInventory:voucherDetail")
           };
         case "xpBoost":
           return {
-            title: LF("metaInventory:xpBoostTitle", {
-              multiplier: FF.multiplier
-            }), detail: LF("metaInventory:xpBoostDetail", {
-              minutes: FF.minutes
+            title: LI("metaInventory:xpBoostTitle", {
+              multiplier: II.multiplier
+            }), detail: LI("metaInventory:xpBoostDetail", {
+              minutes: II.minutes
             })
           };
         case "gameGold":
           return {
-            title: LF(`metaInventory:goldTitle_${FF.currency}`, {
-              amount: FF.amount
-            }), detail: LF(`metaInventory:goldArrives_${FF.currency}`)
+            title: LI(`metaInventory:goldTitle_${II.currency}`, {
+              amount: II.amount
+            }), detail: LI(`metaInventory:goldArrives_${II.currency}`)
           }
       }
     }
   },
-  9939: (FF, LF, yF) => {
-    function EF(FF) {
-      switch (FF.kind) {
+  9758: (II, LI, eI) => {
+    function AI(II) {
+      switch (II.kind) {
         case "giftVoucher":
-          return `voucher:${FF.pack}`;
+          return `voucher:${II.pack}`;
         case "xpBoost":
-          return `boost:${FF.multiplier}:${FF.minutes}`;
+          return `boost:${II.multiplier}:${II.minutes}`;
         case "gameGold":
-          return `gold:${FF.currency}:${FF.amount}`
+          return `gold:${II.currency}:${II.amount}`
       }
     }
 
-    function VF(FF) {
-      const LF = new Map;
-      for (const VF of FF) {
-        var yF;
-        const FF = EF(VF);
-        LF.set(FF, [...null !== (yF = LF.get(FF)) && void 0 !== yF ? yF : [], VF])
+    function XI(II) {
+      const LI = new Map;
+      for (const XI of II) {
+        var eI;
+        const II = AI(XI);
+        LI.set(II, [...null !== (eI = LI.get(II)) && void 0 !== eI ? eI : [], XI])
       }
-      return [...LF.entries()].map((FF => {
-        let [LF, yF] = FF;
+      return [...LI.entries()].map((II => {
+        let [LI, eI] = II;
         return {
-          key: LF,
-          items: [...yF].sort(((FF, LF) => {
-            var yF, EF;
-            return (null !== (yF = FF.expiresAt) && void 0 !== yF ? yF : 1 / 0) - (null !== (EF = LF.expiresAt) && void 0 !== EF ? EF : 1 / 0) || FF.createdAt - LF.createdAt
+          key: LI,
+          items: [...eI].sort(((II, LI) => {
+            var eI, AI;
+            return (null !== (eI = II.expiresAt) && void 0 !== eI ? eI : 1 / 0) - (null !== (AI = LI.expiresAt) && void 0 !== AI ? AI : 1 / 0) || II.createdAt - LI.createdAt
           }))
         }
       }))
     }
-    yF.d(LF, {
-      c: () => VF
+    eI.d(LI, {
+      b: () => XI
     })
   },
-  38934: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => CF
+  38849: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => HI
     });
-    var EF = yF(70),
-      VF = yF(1533),
-      UF = yF(1469),
-      ZF = yF(104),
-      pF = yF(38940),
-      uF = yF(1374),
-      HF = yF(1936),
-      NF = yF(2289),
-      rF = yF(1824),
-      AF = yF(1343);
+    var AI = eI(73),
+      XI = eI(1518),
+      aI = eI(1438),
+      KI = eI(121),
+      SI = eI(38855),
+      fI = eI(1367),
+      GI = eI(1853),
+      uI = eI(2203),
+      yI = eI(1771),
+      TI = eI(1336);
 
-    function CF(FF) {
-      var LF;
+    function HI(II) {
+      var LI;
       let {
-        onRenamed: yF,
-        passEscape: CF = !1,
-        autoFocus: JF = !1
-      } = FF;
+        onRenamed: eI,
+        passEscape: HI = !1,
+        autoFocus: vI = !1
+      } = II;
       const {
-        t: GF
-      } = (0, UF.H)(), {
-        userContext: eF
-      } = (0, uF.e)(), [bF, vF] = (0, EF.useState)(null !== (LF = eF.getPlayerName()) && void 0 !== LF ? LF : ""), [QF, MF] = (0, EF.useState)(null), [wF, aF] = (0, EF.useState)(!1), RF = (0, EF.useRef)(null), qF = (0, EF.useRef)(yF);
-      qF.current = yF;
-      const gF = (0, EF.useRef)(!0);
+        t: cI
+      } = (0, aI.C)(), {
+        userContext: JI
+      } = (0, fI.d)(), [BI, hI] = (0, AI.useState)(null !== (LI = JI.getPlayerName()) && void 0 !== LI ? LI : ""), [pI, zI] = (0, AI.useState)(null), [dI, CI] = (0, AI.useState)(!1), wI = (0, AI.useRef)(null), mI = (0, AI.useRef)(eI);
+      mI.current = eI;
+      const UI = (0, AI.useRef)(!0);
 
-      function fF(FF) {
-        FF !== bF && ((0, VF.r)(FF) ? (FF = (0, VF.v)(FF), MF(GF("homePage:nameCharacters"))) : MF(null), RF.current && (RF.current.value = FF), vF(FF))
+      function sI(II) {
+        II !== BI && ((0, XI.n)(II) ? (II = (0, XI.r)(II), zI(cI("homePage:nameCharacters"))) : zI(null), wI.current && (wI.current.value = II), hI(II))
       }
-      return (0, EF.useEffect)((() => (gF.current = !0, () => {
-        gF.current = !1
-      })), []), (0, EF.useEffect)((() => {
-        var FF;
-        vF(null !== (FF = eF.getPlayerName()) && void 0 !== FF ? FF : "")
-      }), [eF]), (0, EF.useEffect)((() => {
-        const FF = RF.current;
-        JF && FF && (FF.focus(), FF.setSelectionRange(FF.value.length, FF.value.length))
-      }), []), (0, AF.jsxs)(AF.Fragment, {
-        children: [(0, AF.jsxs)("div", {
+      return (0, AI.useEffect)((() => (UI.current = !0, () => {
+        UI.current = !1
+      })), []), (0, AI.useEffect)((() => {
+        var II;
+        hI(null !== (II = JI.getPlayerName()) && void 0 !== II ? II : "")
+      }), [JI]), (0, AI.useEffect)((() => {
+        const II = wI.current;
+        vI && II && (II.focus(), II.setSelectionRange(II.value.length, II.value.length))
+      }), []), (0, TI.jsxs)(TI.Fragment, {
+        children: [(0, TI.jsxs)("div", {
           className: "EnterAccNameDivWrapper",
           "data-pad-initial-area": !0,
-          children: [(0, AF.jsxs)("div", {
+          children: [(0, TI.jsxs)("div", {
             className: "EnterAccNameInputRow",
-            children: [ZF.featureFlags.canChangeName && (0, AF.jsx)(NF.e, {
+            children: [KI.featureFlags.canChangeName && (0, TI.jsx)(uI.c, {
               className: "EnterName",
-              placeholderText: GF("homePage:enterName"),
-              maxLength: VF.j,
-              defaultValue: bF,
-              onValueChange: FF => {
-                fF(FF)
+              placeholderText: cI("homePage:enterName"),
+              maxLength: XI.g,
+              defaultValue: BI,
+              onValueChange: II => {
+                sI(II)
               },
-              forcedText: wF || !ZF.featureFlags.canChangeName ? bF : null,
+              forcedText: dI || !KI.featureFlags.canChangeName ? BI : null,
               blurOnEnter: !0,
-              passEscape: CF,
-              domRef: RF
-            }), (0, AF.jsx)(HF.d, {
+              passEscape: HI,
+              domRef: wI
+            }), (0, TI.jsx)(GI.f, {
               className: "ChooseRandomNameButton",
               onClick: () => {
-                fF((0, VF.i)())
+                sI((0, XI.f)())
               },
-              children: (0, AF.jsx)(rF.b, {
+              children: (0, TI.jsx)(yI.d, {
                 name: "dice",
                 className: "ChooseRandomNameIcon"
               })
-            }), !ZF.featureFlags.canChangeName && (0, AF.jsx)("div", {
+            }), !KI.featureFlags.canChangeName && (0, TI.jsx)("div", {
               className: "EnterName NoInput",
-              children: (0, VF.e)(bF, !ZF.featureFlags.canSeeRealPlayerNames)
+              children: (0, XI.d)(BI, !KI.featureFlags.canSeeRealPlayerNames)
             })]
-          }), (0, AF.jsx)(HF.d, {
+          }), (0, TI.jsx)(GI.f, {
             className: "ChooseNameButton",
-            disabled: wF || bF === eF.getPlayerName(),
+            disabled: dI || BI === JI.getPlayerName(),
             onClick: () => {
-              bF.length < VF.n ? MF(GF("homePage:changeNameMinLengthError", {
-                length: VF.n
-              })) : bF.length > VF.j ? MF(GF("homePage:changeNameMaxLengthError", {
-                length: VF.j
-              })) : (aF(!0), MF(null), (0, pF.i)(eF, bF).then((FF => {
-                var LF;
-                "changed" === FF.outcome && (null === (LF = qF.current) || void 0 === LF || LF.call(qF, FF.name));
-                gF.current && (aF(!1), "taken" === FF.outcome ? MF(GF("homePage:nameTaken")) : "refused" === FF.outcome ? MF(FF.message) : "failed" === FF.outcome && MF(GF((0, pF.f)(FF.failure))))
+              BI.length < XI.j ? zI(cI("homePage:changeNameMinLengthError", {
+                length: XI.j
+              })) : BI.length > XI.g ? zI(cI("homePage:changeNameMaxLengthError", {
+                length: XI.g
+              })) : (CI(!0), zI(null), (0, SI.h)(JI, BI).then((II => {
+                var LI;
+                "changed" === II.outcome && (null === (LI = mI.current) || void 0 === LI || LI.call(mI, II.name));
+                UI.current && (CI(!1), "taken" === II.outcome ? zI(cI("homePage:nameTaken")) : "refused" === II.outcome ? zI(II.message) : "failed" === II.outcome && zI(cI((0, SI.f)(II.failure))))
               })))
             },
-            children: GF("general:choose")
+            children: cI("general:choose")
           })]
-        }), QF && (0, AF.jsx)("div", {
+        }), pI && (0, TI.jsx)("div", {
           className: "ChooseAccNameError",
-          children: QF
+          children: pI
         })]
       })
     }
   },
-  38956: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => rF,
-      f: () => NF
+  38866: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => yI,
+      e: () => uI
     });
-    var EF = yF(1469),
-      VF = yF(104),
-      UF = yF(7210),
-      ZF = yF(1374),
-      pF = yF(1936),
-      uF = yF(1824),
-      HF = yF(1343);
+    var AI = eI(1438),
+      XI = eI(121),
+      aI = eI(7074),
+      KI = eI(1367),
+      SI = eI(1853),
+      fI = eI(1771),
+      GI = eI(1336);
 
-    function NF(FF) {
-      return VF.featureFlags.useLogin && (null !== FF.loggedInInfo || FF.isLoggedIn())
+    function uI(II) {
+      return XI.featureFlags.useLogin && (null !== II.loggedInInfo || II.isLoggedIn())
     }
 
-    function rF(FF) {
+    function yI(II) {
       let {
-        className: LF
-      } = FF;
+        className: LI
+      } = II;
       const {
-        t: yF
-      } = (0, EF.H)(), {
-        userContext: VF
-      } = (0, ZF.e)();
-      return NF(VF) ? (0, HF.jsxs)(pF.I, {
+        t: eI
+      } = (0, AI.C)(), {
+        userContext: XI
+      } = (0, KI.d)();
+      return uI(XI) ? (0, GI.jsxs)(SI.N, {
         onClick: () => {
-          (0, UF.h)(VF.whamm)
+          (0, aI.f)(XI.whamm)
         },
         analyticsClick: {
           id: "auth.sign_out",
-          value: VF.type
+          value: XI.type
         },
-        className: LF,
-        children: [(0, HF.jsx)(uF.b, {
+        className: LI,
+        children: [(0, GI.jsx)(fI.d, {
           name: "right-from-bracket"
-        }), yF("auth:signOut")]
+        }), eI("auth:signOut")]
       }) : null
     }
   },
-  38925: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      default: () => Ny
+  38840: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      default: () => ue
     });
-    var EF = yF(70),
-      VF = yF(2014),
-      UF = yF(725),
-      ZF = yF(2134),
-      pF = yF(4520),
-      uF = yF(4466),
-      HF = yF(1368),
-      NF = yF(2129),
-      rF = yF(4535),
-      AF = yF(9932),
-      CF = yF(1374),
-      JF = yF(2597),
-      GF = yF(419),
-      eF = yF(1945),
-      bF = yF(4469),
-      vF = yF(4903),
-      QF = yF(7531),
-      MF = yF(3966),
-      wF = yF(1302),
-      aF = yF.n(wF),
-      RF = yF(1469),
-      qF = yF(1824),
-      gF = yF(1936),
-      fF = yF(1343);
+    var AI = eI(73),
+      XI = eI(1929),
+      aI = eI(748),
+      KI = eI(2047),
+      SI = eI(4434),
+      fI = eI(4371),
+      GI = eI(1360),
+      uI = eI(2043),
+      yI = eI(4448),
+      TI = eI(9747),
+      HI = eI(1367),
+      vI = eI(2492),
+      cI = eI(424),
+      JI = eI(1864),
+      BI = eI(4380),
+      hI = eI(4826),
+      pI = eI(7416),
+      zI = eI(3921),
+      dI = eI(1309),
+      CI = eI.n(dI),
+      wI = eI(1438),
+      mI = eI(1771),
+      UI = eI(1853),
+      sI = eI(1336);
 
-    function tF(FF) {
+    function WI(II) {
       let {
-        status: LF,
-        shownName: yF,
-        onRetry: EF
-      } = FF;
+        status: LI,
+        shownName: eI,
+        onRetry: AI
+      } = II;
       const {
-        t: VF
-      } = (0, RF.H)();
-      return (0, fF.jsxs)("div", {
+        t: XI
+      } = (0, wI.C)();
+      return (0, sI.jsxs)("div", {
         className: "PlayerProfileCentredMessage PlayerProfileError",
-        children: [(0, fF.jsx)(qF.b, {
+        children: [(0, sI.jsx)(mI.d, {
           name: "face-dizzy"
-        }), (0, fF.jsx)("div", {
+        }), (0, sI.jsx)("div", {
           className: "PlayerProfileErrorText",
-          children: "notFound" === LF ? VF("socialBar:playerNotFound", {
-            playerName: yF
-          }) : VF("playerProfile:loadFailed")
-        }), "failed" === LF && (0, fF.jsx)(gF.d, {
-          onClick: EF,
-          children: VF("general:tryAgain")
+          children: "notFound" === LI ? XI("socialBar:playerNotFound", {
+            playerName: eI
+          }) : XI("playerProfile:loadFailed")
+        }), "failed" === LI && (0, sI.jsx)(UI.f, {
+          onClick: AI,
+          children: XI("general:tryAgain")
         })]
       })
     }
-    var XF = yF(10172),
-      kF = yF(7002),
-      PF = yF(1984),
-      nF = yF(10063);
+    var FI = eI(9979),
+      lI = eI(6844),
+      nI = eI(1905),
+      DI = eI(9884);
 
-    function IF(FF, LF, yF) {
-      return PF.b.setProfileVisibility(FF, LF, yF)
+    function OI(II, LI, eI) {
+      return nI.b.setProfileVisibility(II, LI, eI)
     }
-    var DF = yF(10058),
-      WF = yF(2683),
-      KF = yF(6543),
-      cF = yF(104),
-      mF = yF(7023),
-      hF = yF(38934);
+    var MI = eI(9880),
+      NI = eI(2584),
+      ZI = eI(6406),
+      jI = eI(121),
+      QI = eI(6855),
+      iI = eI(38849);
 
-    function zF(FF) {
+    function VI(II) {
       let {
-        player: LF,
-        isEditing: yF,
-        onEdit: EF,
-        onClose: VF,
-        onRenamed: UF
-      } = FF;
+        player: LI,
+        isEditing: eI,
+        onEdit: AI,
+        onClose: XI,
+        onRenamed: aI
+      } = II;
       const {
-        t: ZF
-      } = (0, RF.H)();
-      if (yF) return (0, fF.jsxs)("div", {
+        t: KI
+      } = (0, wI.C)();
+      if (eI) return (0, sI.jsxs)("div", {
         className: "PlayerProfileNameEditor",
-        children: [(0, fF.jsx)(hF.b, {
-          onRenamed: UF,
+        children: [(0, sI.jsx)(iI.e, {
+          onRenamed: aI,
           passEscape: !0,
           autoFocus: !0
-        }), (0, fF.jsx)(gF.R, {
+        }), (0, sI.jsx)(UI.W, {
           className: "PlayerProfileNameEditorCancel",
-          onClick: VF,
-          children: ZF("general:cancel")
+          onClick: XI,
+          children: KI("general:cancel")
         })]
       });
-      const pF = (0, fF.jsx)(JF.b, {
-        text: (0, GF.l)(LF.ranks, LF.name, LF.nameColour)
+      const SI = (0, sI.jsx)(vI.b, {
+        text: (0, cI.l)(LI.ranks, LI.name, LI.nameColour)
       });
-      return EF ? (0, fF.jsxs)("button", {
+      return AI ? (0, sI.jsxs)("button", {
         type: "button",
         className: "PlayerProfileName PlayerProfileOwnName FullyFancyText",
-        title: ZF("playerProfile:changeName"),
-        onClick: EF,
-        children: [pF, (0, fF.jsx)(qF.b, {
+        title: KI("playerProfile:changeName"),
+        onClick: AI,
+        children: [SI, (0, sI.jsx)(mI.d, {
           name: "pen",
           className: "PlayerProfileOwnNamePen"
         })]
-      }) : (0, fF.jsx)("div", {
+      }) : (0, sI.jsx)("div", {
         className: "PlayerProfileName FullyFancyText",
-        children: pF
+        children: SI
       })
     }
-    var BF = yF(1309),
-      oF = yF(4070),
-      sF = yF(38949),
-      SF = yF(2194);
+    var EI = eI(1315),
+      xI = eI(4014),
+      YI = eI(38864),
+      rI = eI(2120);
 
-    function lF(FF) {
+    function RI(II) {
       let {
-        previewRef: LF,
-        onClosed: yF
-      } = FF;
+        previewRef: LI,
+        onClosed: eI
+      } = II;
       const {
-        t: VF
-      } = (0, RF.H)(), {
-        userContext: UF
-      } = (0, CF.e)(), ZF = (0, BF.i)(), pF = (0, EF.useRef)(null);
-      return (0, EF.useEffect)((() => {
-        var FF;
-        const EF = pF.current;
-        !ZF && EF && (pF.current = null, null !== (FF = LF.current) && void 0 !== FF && FF.isReady() && LF.current.setAllCosmetics(UF.getPlayerCosmetics()), EF.whenSaved().then((FF => {
-          "saved" === FF ? yF() : "failed" === FF && SF.g.showMessage({
+        t: XI
+      } = (0, wI.C)(), {
+        userContext: aI
+      } = (0, HI.d)(), KI = (0, EI.k)(), SI = (0, AI.useRef)(null);
+      return (0, AI.useEffect)((() => {
+        var II;
+        const AI = SI.current;
+        !KI && AI && (SI.current = null, null !== (II = LI.current) && void 0 !== II && II.isReady() && LI.current.setAllCosmetics(aI.getPlayerCosmetics()), AI.whenSaved().then((II => {
+          "saved" === II ? eI() : "failed" === II && rI.i.showMessage({
             translationKey: "homePage:saveOutfitFailed"
           })
         })))
-      }), [ZF]), (0, fF.jsxs)(gF.d, {
+      }), [KI]), (0, sI.jsxs)(UI.f, {
         className: "PlayerProfileCustomise",
         onClick: () => {
-          pF.current = (0, sF.d)(), (0, oF.c)("profile")
+          SI.current = (0, YI.i)(), (0, xI.c)("profile")
         },
-        children: [(0, fF.jsx)(qF.b, {
+        children: [(0, sI.jsx)(mI.d, {
           name: "shirt"
-        }), VF("general:customize")]
+        }), XI("general:customize")]
       })
     }
-    var OF = yF(2832),
-      jF = yF(2946),
-      YF = yF(38956),
-      xF = yF(1546);
+    var qI = eI(2767),
+      tI = eI(2894),
+      gI = eI(38866),
+      PI = eI(1533);
 
-    function TF(FF) {
+    function bI(II) {
       let {
-        mode: LF
-      } = FF;
+        mode: LI
+      } = II;
       const {
-        t: yF
-      } = (0, RF.H)(), [VF, UF] = (0, EF.useState)(!1);
-      return "prominent" === LF ? (0, fF.jsxs)(xF.d, {
+        t: eI
+      } = (0, wI.C)(), [XI, aI] = (0, AI.useState)(!1);
+      return "prominent" === LI ? (0, sI.jsxs)(PI.b, {
         level: 3,
         size: "medium",
         surface: "panel",
         className: "PlayerProfileLogin PlayerProfileLoginProminent",
-        children: [(0, fF.jsxs)("div", {
+        children: [(0, sI.jsxs)("div", {
           className: "PlayerProfileLoginHeadline",
-          children: [(0, fF.jsx)(qF.b, {
+          children: [(0, sI.jsx)(mI.d, {
             name: "triangle-exclamation",
             className: "PlayerProfileLoginHeadlineIcon"
-          }), yF("socialBar:logInToSaveProgress")]
-        }), (0, fF.jsx)("div", {
+          }), eI("socialBar:logInToSaveProgress")]
+        }), (0, sI.jsx)("div", {
           className: "PlayerProfileLoginBody SmallTextLight",
-          children: yF("savePrompt:popupBodyNoMinutes")
-        }), (0, fF.jsx)(jF.e, {
+          children: eI("savePrompt:popupBodyNoMinutes")
+        }), (0, sI.jsx)(tI.b, {
           showProgressUpdateMessage: !0
-        }), (0, fF.jsx)(YF.c, {
+        }), (0, sI.jsx)(gI.c, {
           className: "PlayerProfileLoginSignOut"
         })]
-      }) : (0, fF.jsxs)("div", {
+      }) : (0, sI.jsxs)("div", {
         className: "PlayerProfileLogin PlayerProfileLoginQuiet",
-        children: [(0, fF.jsxs)(xF.d, {
+        children: [(0, sI.jsxs)(PI.b, {
           as: "button",
           level: 3,
           surface: "control",
           type: "button",
           className: "PlayerProfileLoginRow",
-          "aria-expanded": VF,
+          "aria-expanded": XI,
           onClick: () => {
-            UF(!VF)
+            aI(!XI)
           },
-          children: [(0, fF.jsx)("span", {
+          children: [(0, sI.jsx)("span", {
             className: "PlayerProfileLoginRowIcon",
-            children: (0, fF.jsx)(qF.b, {
+            children: (0, sI.jsx)(mI.d, {
               name: "user"
             })
-          }), (0, fF.jsxs)("span", {
+          }), (0, sI.jsxs)("span", {
             className: "PlayerProfileLoginRowText",
-            children: [(0, fF.jsx)("span", {
+            children: [(0, sI.jsx)("span", {
               className: "PlayerProfileLoginRowTitle SmallTextBold",
-              children: yF("homePage:account")
-            }), (0, fF.jsx)("span", {
+              children: eI("homePage:account")
+            }), (0, sI.jsx)("span", {
               className: "PlayerProfileLoginRowSubtitle SmallTextLight",
-              children: yF("quietSignOutOnly" === LF ? "auth:signOut" : cF.featureFlags.useLogin ? "playerProfile:accountRowSubtitle" : "playerProfile:accountRowSubtitleNoSignOut")
+              children: eI("quietSignOutOnly" === LI ? "auth:signOut" : jI.featureFlags.useLogin ? "playerProfile:accountRowSubtitle" : "playerProfile:accountRowSubtitleNoSignOut")
             })]
-          }), (0, fF.jsx)(qF.b, {
+          }), (0, sI.jsx)(mI.d, {
             name: "angle-down",
             className: "PlayerProfileLoginRowArrow"
           })]
-        }), VF && (0, fF.jsxs)("div", {
+        }), XI && (0, sI.jsxs)("div", {
           className: "PlayerProfileLoginOptions",
-          children: ["quietSignOutOnly" !== LF && (0, fF.jsx)(jF.e, {
+          children: ["quietSignOutOnly" !== LI && (0, sI.jsx)(tI.b, {
             showProgressUpdateMessage: !0
-          }), (0, fF.jsx)(YF.c, {
+          }), (0, sI.jsx)(gI.c, {
             className: "PlayerProfileLoginSignOut"
           })]
         })]
       })
     }
-    var iF = yF(681),
-      dF = yF(439);
-    const FL = (0, yF(4430).b)() ? {
-      Loader: (0, EF.lazy)((() => Promise.all([yF.e(314), yF.e(308), yF.e(312), yF.e(316), yF.e(349), yF.e(208)]).then((() => yF(44571))))),
-      prefetch: (FF, LF) => {
-        yF.e(315).then((() => yF(42083))).then((yF => {
-          yF.prefetchPlayerAchievements(FF, LF)
-        })).catch((FF => {
-          console.warn("Failed to prefetch a profile's achievements", FF)
+    var kI = eI(703),
+      oI = eI(441);
+    const IL = (0, eI(4340).d)() ? {
+      Loader: (0, AI.lazy)((() => Promise.all([eI.e(314), eI.e(308), eI.e(312), eI.e(316), eI.e(349), eI.e(208)]).then((() => eI(44433))))),
+      prefetch: (II, LI) => {
+        eI.e(315).then((() => eI(41975))).then((eI => {
+          eI.prefetchPlayerAchievements(II, LI)
+        })).catch((II => {
+          console.warn("Failed to prefetch a profile's achievements", II)
         }))
       }
     } : null;
-    var LL = yF(6891);
-    yF(9915);
-    var yL = yF(2001),
-      EL = yF(6622),
-      VL = yF(9936),
-      UL = yF(9939),
-      ZL = yF(7545),
-      pL = yF(5350);
-    const uL = 6;
+    var LL = eI(6755);
+    eI(9736);
+    var eL = eI(1921),
+      AL = eI(6493),
+      XL = eI(9750),
+      aL = eI(9758),
+      KL = eI(7429),
+      SL = eI(5231);
+    const fL = 6;
 
-    function HL() {
+    function GL() {
       const {
-        t: FF
-      } = (0, RF.H)(), {
-        userContext: LF
-      } = (0, CF.e)(), yF = (0, pL.D)(LF);
-      if (null === yF || 0 === yF.items.length) return null;
-      const EF = (0, UL.c)(yF.items),
-        VF = function(FF) {
-          return FF.items.filter((FF => FF.isNew)).length
-        }(yF) > 0;
-      return (0, fF.jsxs)("section", {
+        t: II
+      } = (0, wI.C)(), {
+        userContext: LI
+      } = (0, HI.d)(), eI = (0, SL.y)(LI);
+      if (null === eI || 0 === eI.items.length) return null;
+      const AI = (0, aL.b)(eI.items),
+        XI = function(II) {
+          return II.items.filter((II => II.isNew)).length
+        }(eI) > 0;
+      return (0, sI.jsxs)("section", {
         className: "MetaInventoryProfileRow",
-        children: [(0, fF.jsxs)("h2", {
+        children: [(0, sI.jsxs)("h2", {
           className: "MetaInventoryProfileRowTitle SmallTextBold",
-          children: [(0, fF.jsx)(EL.e, {}), FF("metaInventory:title")]
-        }), (0, fF.jsxs)(yL.LinkPreserveSearch, {
+          children: [(0, sI.jsx)(AL.d, {}), II("metaInventory:title")]
+        }), (0, sI.jsxs)(eL.LinkPreserveSearch, {
           className: "MetaInventoryProfileRowLink",
-          to: ZL.e,
+          to: KL.c,
           "data-meta-inventory-row": !0,
           showPress: !0,
-          children: [(0, fF.jsx)("span", {
+          children: [(0, sI.jsx)("span", {
             className: "MetaInventoryProfileRowItems",
-            children: EF.slice(0, uL).map((FF => (0, fF.jsxs)("span", {
+            children: AI.slice(0, fL).map((II => (0, sI.jsxs)("span", {
               className: "MetaInventoryItemArt",
-              children: [(0, fF.jsx)(VL.d, {
-                item: FF.items[0]
-              }), FF.items.length > 1 && (0, fF.jsxs)("span", {
+              children: [(0, sI.jsx)(XL.c, {
+                item: II.items[0]
+              }), II.items.length > 1 && (0, sI.jsxs)("span", {
                 className: "MetaInventoryItemCount SmallTextBold",
-                children: ["\xd7", FF.items.length]
+                children: ["\xd7", II.items.length]
               })]
-            }, FF.key)))
-          }), (0, fF.jsxs)("span", {
+            }, II.key)))
+          }), (0, sI.jsxs)("span", {
             className: "MetaInventoryProfileRowMore SmallTextBold",
-            children: [VF && (0, fF.jsx)("span", {
+            children: [XI && (0, sI.jsx)("span", {
               className: "MetaInventoryProfileRowNew",
-              children: FF("metaInventory:new")
-            }), FF("metaInventory:seeAll"), (0, fF.jsx)(qF.b, {
+              children: II("metaInventory:new")
+            }), II("metaInventory:seeAll"), (0, sI.jsx)(mI.d, {
               name: "arrow-right"
             })]
           })]
@@ -515,374 +515,374 @@ export const modules = {
       })
     }
 
-    function NL(FF) {
+    function uL(II) {
       let {
-        icon: LF,
-        label: yF,
-        value: EF,
-        tone: VF
-      } = FF;
-      return (0, fF.jsxs)(xF.d, {
+        icon: LI,
+        label: eI,
+        value: AI,
+        tone: XI
+      } = II;
+      return (0, sI.jsxs)(PI.b, {
         level: 3,
-        className: `PlayerProfileStat PlayerProfileStat--${VF}`,
-        children: [(0, fF.jsx)(qF.b, {
-          name: LF,
+        className: `PlayerProfileStat PlayerProfileStat--${XI}`,
+        children: [(0, sI.jsx)(mI.d, {
+          name: LI,
           className: "PlayerProfileStatIcon"
-        }), (0, fF.jsxs)("div", {
+        }), (0, sI.jsxs)("div", {
           className: "PlayerProfileStatText",
-          children: [(0, fF.jsx)("div", {
+          children: [(0, sI.jsx)("div", {
             className: "PlayerProfileStatLabel SmallTextLight",
-            children: yF
-          }), (0, fF.jsx)("div", {
+            children: eI
+          }), (0, sI.jsx)("div", {
             className: "PlayerProfileStatValue",
-            children: EF
+            children: AI
           })]
         })]
       })
     }
-    var rL = yF(5124);
+    var yL = eI(5036);
 
-    function AL(FF) {
-      var LF;
+    function TL(II) {
+      var LI;
       let {
-        profile: yF
-      } = FF;
+        profile: eI
+      } = II;
       const {
-        t: EF,
-        selectedLanguage: VF
-      } = (0, RF.H)();
-      let UF = EF("homePage:profileUnknown");
-      if (yF.lastOnline) {
-        const FF = (0, RF.q)(VF.code, "homePage:profileTimeAgo");
-        UF = EF("homePage:profileTimeAgo", {
-          time: (0, dF.T)(FF, yF.lastOnline, Date.now())
+        t: AI,
+        selectedLanguage: XI
+      } = (0, wI.C)();
+      let aI = AI("homePage:profileUnknown");
+      if (eI.lastOnline) {
+        const II = (0, wI.o)(XI.code, "homePage:profileTimeAgo");
+        aI = AI("homePage:profileTimeAgo", {
+          time: (0, oI.Y)(II, eI.lastOnline, Date.now())
         })
       }
-      let ZF = EF("homePage:profileUnknown");
-      yF.accountCreatedAt && (ZF = new Date(yF.accountCreatedAt).toLocaleDateString(void 0, {
+      let KI = AI("homePage:profileUnknown");
+      eI.accountCreatedAt && (KI = new Date(eI.accountCreatedAt).toLocaleDateString(void 0, {
         year: "numeric",
         month: "short",
         day: "numeric"
       }));
-      const pF = null !== (LF = yF.matchesPlayed) && void 0 !== LF ? LF : 0;
-      return (0, fF.jsxs)("div", {
+      const SI = null !== (LI = eI.matchesPlayed) && void 0 !== LI ? LI : 0;
+      return (0, sI.jsxs)("div", {
         className: "PlayerProfileStats",
-        children: [!0 !== yF.timePlayedHidden && (0, fF.jsx)(NL, {
+        children: [!0 !== eI.timePlayedHidden && (0, sI.jsx)(uL, {
           tone: "indigo",
           icon: "hourglass",
-          label: EF("homePage:profileTimePlayed"),
-          value: (0, rL.d)(yF.totalPlayMinutes)
-        }), (0, fF.jsx)(NL, {
+          label: AI("homePage:profileTimePlayed"),
+          value: (0, yL.d)(eI.totalPlayMinutes)
+        }), (0, sI.jsx)(uL, {
           tone: "teal",
           icon: "wifi",
-          label: EF("homePage:profileLastOnline"),
-          value: UF
-        }), (0, fF.jsx)(NL, {
+          label: AI("homePage:profileLastOnline"),
+          value: aI
+        }), (0, sI.jsx)(uL, {
           tone: "pink",
           icon: "calendar",
-          label: EF("homePage:profileJoined"),
-          value: ZF
-        }), pF > 0 && (0, fF.jsx)(NL, {
+          label: AI("homePage:profileJoined"),
+          value: KI
+        }), SI > 0 && (0, sI.jsx)(uL, {
           tone: "orange",
           icon: "swords",
-          label: EF("homePage:profileMatchesPlayed"),
-          value: pF.toLocaleString()
+          label: AI("homePage:profileMatchesPlayed"),
+          value: SI.toLocaleString()
         })]
       })
     }
-    var CL = yF(6469);
+    var HL = eI(6332);
 
-    function JL(FF) {
+    function vL(II) {
       let {
-        releasedGames: LF
-      } = FF;
+        releasedGames: LI
+      } = II;
       const {
-        t: yF
-      } = (0, RF.H)();
-      return (0, fF.jsxs)("div", {
+        t: eI
+      } = (0, wI.C)();
+      return (0, sI.jsxs)("div", {
         className: "PlayerProfileGames",
-        children: [(0, fF.jsx)("div", {
+        children: [(0, sI.jsx)("div", {
           className: "PlayerProfileSectionTitle SmallTextBold",
-          children: yF("homePage:profileReleasedGames")
-        }), 0 === LF.length && (0, fF.jsx)("div", {
+          children: eI("homePage:profileReleasedGames")
+        }), 0 === LI.length && (0, sI.jsx)("div", {
           className: "PlayerProfileNoGames",
-          children: yF("homePage:profileNoReleasedGames")
-        }), LF.length > 0 && (0, fF.jsx)("div", {
+          children: eI("homePage:profileNoReleasedGames")
+        }), LI.length > 0 && (0, sI.jsx)("div", {
           className: "PlayerProfileGamesGrid",
-          children: LF.map((FF => (0, fF.jsx)(CL.g, {
+          children: LI.map((II => (0, sI.jsx)(HL.e, {
             source: {
               type: "preview",
-              preview: FF
+              preview: II
             },
             gameWidth: "100%",
             useLongRatio: !0,
             hideFavourites: !0,
             entrySource: "other"
-          }, FF.schematicId)))
+          }, II.schematicId)))
         })]
       })
     }
-    var GL = yF(38960),
-      eL = yF(6899);
-    var bL = yF(5245),
-      vL = yF(1803),
-      QL = yF(7009),
-      ML = yF(7015);
+    var cL = eI(38871),
+      JL = eI(6762);
+    var BL = eI(5136),
+      hL = eI(1745),
+      pL = eI(6847),
+      zL = eI(6849);
 
-    function wL(FF, LF, yF) {
-      const EF = [];
-      for (let VF = yF - (0, eL.r)(yF); VF + eL.e > LF; VF -= eL.e) {
-        const UF = [];
-        for (let EF = VF; EF < VF + eL.e; EF++) UF.push(EF < LF || EF > yF ? null : {
-          day: EF,
-          played: FF.has(EF)
+    function dL(II, LI, eI) {
+      const AI = [];
+      for (let XI = eI - (0, JL.p)(eI); XI + JL.c > LI; XI -= JL.c) {
+        const aI = [];
+        for (let AI = XI; AI < XI + JL.c; AI++) aI.push(AI < LI || AI > eI ? null : {
+          day: AI,
+          played: II.has(AI)
         });
-        EF.push({
-          start: VF,
-          days: UF
+        AI.push({
+          start: XI,
+          days: aI
         })
       }
-      return EF
+      return AI
     }
-    const aL = {
+    const CL = {
       anyone: "homePage:profileVisibilityAnyone",
       friends: "homePage:profileVisibilityFriends",
       self: "homePage:profileVisibilitySelf"
     };
 
-    function RL(FF) {
-      return FF instanceof HTMLElement && void 0 !== FF.dataset.day ? {
-        element: FF,
-        day: Number(FF.dataset.day)
+    function wL(II) {
+      return II instanceof HTMLElement && void 0 !== II.dataset.day ? {
+        element: II,
+        day: Number(II.dataset.day)
       } : null
     }
-    const qL = (0, EF.memo)((function(FF) {
-        var LF, yF, VF, UF;
+    const mL = (0, AI.memo)((function(II) {
+        var LI, eI, XI, aI;
         let {
-          playDays: ZF,
-          hidden: pF,
-          extraPlayedDay: uF,
-          visibility: HF,
-          onVisibilityChange: NF,
-          userContext: rF,
-          ownStreak: AF,
-          streakSaveWaitMs: CF,
-          lastInGameDays: JF,
-          onStreakSaved: GF
-        } = FF;
+          playDays: KI,
+          hidden: SI,
+          extraPlayedDay: fI,
+          visibility: GI,
+          onVisibilityChange: uI,
+          userContext: yI,
+          ownStreak: TI,
+          streakSaveWaitMs: HI,
+          lastInGameDays: vI,
+          onStreakSaved: cI
+        } = II;
         const {
-          t: eF,
-          selectedLanguage: bF
-        } = (0, RF.H)(), [vF, QF] = (0, EF.useState)("last12Months"), [MF, wF] = (0, EF.useState)(null), [qF, gF] = (0, EF.useState)(null), {
-          played: tF,
-          lastDay: XF
-        } = (0, EF.useMemo)((() => {
-          const FF = new Set((0, eL.q)(ZF));
-          return null !== uF && FF.add(uF), {
-            played: FF,
-            lastDay: Math.max((0, eL.o)(), ...FF)
+          t: JI,
+          selectedLanguage: BI
+        } = (0, wI.C)(), [hI, pI] = (0, AI.useState)("last12Months"), [zI, dI] = (0, AI.useState)(null), [mI, UI] = (0, AI.useState)(null), {
+          played: WI,
+          lastDay: FI
+        } = (0, AI.useMemo)((() => {
+          const II = new Set((0, JL.l)(KI));
+          return null !== fI && II.add(fI), {
+            played: II,
+            lastDay: Math.max((0, JL.k)(), ...II)
           }
-        }), [ZF, uF]), PF = (0, EF.useMemo)((() => new Set(null === AF || void 0 === AF ? void 0 : AF.savedPlayDays)), [null === AF || void 0 === AF ? void 0 : AF.savedPlayDays]), nF = (0, EF.useMemo)((() => new Set(null === AF || void 0 === AF ? void 0 : AF.frozenPlayDays)), [null === AF || void 0 === AF ? void 0 : AF.frozenPlayDays]), IF = null !== (LF = null === AF || void 0 === AF ? void 0 : AF.streakSavePrice) && void 0 !== LF ? LF : null, DF = null !== (yF = null === AF || void 0 === AF ? void 0 : AF.streakFreezePrice) && void 0 !== yF ? yF : null, WF = null !== IF, KF = (0, EF.useMemo)((() => {
-          if (!WF) return null;
-          const FF = function(FF, LF) {
-            let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-            for (let EF = LF - 1; EF >= LF - yF; EF--)
-              if (!FF.has(EF)) return FF.has(EF - 1) ? EF : null;
+        }), [KI, fI]), nI = (0, AI.useMemo)((() => new Set(null === TI || void 0 === TI ? void 0 : TI.savedPlayDays)), [null === TI || void 0 === TI ? void 0 : TI.savedPlayDays]), DI = (0, AI.useMemo)((() => new Set(null === TI || void 0 === TI ? void 0 : TI.frozenPlayDays)), [null === TI || void 0 === TI ? void 0 : TI.frozenPlayDays]), OI = null !== (LI = null === TI || void 0 === TI ? void 0 : TI.streakSavePrice) && void 0 !== LI ? LI : null, MI = null !== (eI = null === TI || void 0 === TI ? void 0 : TI.streakFreezePrice) && void 0 !== eI ? eI : null, NI = null !== OI, ZI = (0, AI.useMemo)((() => {
+          if (!NI) return null;
+          const II = function(II, LI) {
+            let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+            for (let AI = LI - 1; AI >= LI - eI; AI--)
+              if (!II.has(AI)) return II.has(AI - 1) ? AI : null;
             return null
-          }(new Set((0, eL.q)(ZF)), XF);
-          return null !== FF && null !== JF && FF >= JF.first && FF <= JF.last ? null : FF
-        }), [WF, ZF, XF, JF]), cF = null !== KF || null !== DF, [mF, hF] = (0, EF.useState)(0), zF = (0, EF.useMemo)((() => {
-          var FF;
-          const LF = null === JF ? null : null !== (FF = JF.endedAt) && void 0 !== FF ? FF : Date.now(),
-            yF = Math.max(Date.now() + CF, null === LF ? 0 : LF + 3e5);
-          return yF > Date.now() ? yF : null
-        }), [CF, JF, ZF, mF]);
-        (0, EF.useEffect)((() => {
-          if (null === zF || !cF) return;
-          const FF = setTimeout((() => {
-            GF().finally((() => {
-              hF((FF => FF + 1))
+          }(new Set((0, JL.l)(KI)), FI);
+          return null !== II && null !== vI && II >= vI.first && II <= vI.last ? null : II
+        }), [NI, KI, FI, vI]), jI = null !== ZI || null !== MI, [QI, iI] = (0, AI.useState)(0), VI = (0, AI.useMemo)((() => {
+          var II;
+          const LI = null === vI ? null : null !== (II = vI.endedAt) && void 0 !== II ? II : Date.now(),
+            eI = Math.max(Date.now() + HI, null === LI ? 0 : LI + 3e5);
+          return eI > Date.now() ? eI : null
+        }), [HI, vI, KI, QI]);
+        (0, AI.useEffect)((() => {
+          if (null === VI || !jI) return;
+          const II = setTimeout((() => {
+            cI().finally((() => {
+              iI((II => II + 1))
             }))
-          }), zF - Date.now());
+          }), VI - Date.now());
           return () => {
-            clearTimeout(FF)
+            clearTimeout(II)
           }
-        }), [zF, cF, GF]);
-        const BF = (0, EF.useCallback)(((FF, LF) => {
-            gF(null === FF ? null : {
-              refusal: FF,
-              day: LF
+        }), [VI, jI, cI]);
+        const EI = (0, AI.useCallback)(((II, LI) => {
+            UI(null === II ? null : {
+              refusal: II,
+              day: LI
             })
           }), []),
-          [oF, sF] = (0, EF.useState)(null),
-          SF = null === qF || null === KF || qF.day !== KF && "dayChanged" !== qF.refusal || "inGame" === qF.refusal && null === zF ? null : qF.refusal,
-          lF = (0, eL.v)(XF),
+          [xI, YI] = (0, AI.useState)(null),
+          rI = null === mI || null === ZI || mI.day !== ZI && "dayChanged" !== mI.refusal || "inGame" === mI.refusal && null === VI ? null : mI.refusal,
+          RI = (0, JL.r)(FI),
           {
-            weeks: OF,
-            daysPlayed: jF,
-            streak: YF
-          } = (0, EF.useMemo)((() => {
+            weeks: qI,
+            daysPlayed: tI,
+            streak: gI
+          } = (0, AI.useMemo)((() => {
             const {
-              first: FF,
-              last: LF
-            } = (0, eL.m)(vF, XF);
-            let yF = 0;
-            for (const EF of tF) EF >= FF && EF <= LF && !nF.has(EF) && yF++;
+              first: II,
+              last: LI
+            } = (0, JL.j)(hI, FI);
+            let eI = 0;
+            for (const AI of WI) AI >= II && AI <= LI && !DI.has(AI) && eI++;
             return {
-              weeks: wL(tF, FF, LF),
-              daysPlayed: yF,
-              streak: (0, eL.i)(tF, XF)
+              weeks: dL(WI, II, LI),
+              daysPlayed: eI,
+              streak: (0, JL.f)(WI, FI)
             }
-          }), [tF, XF, vF, nF]),
-          TF = (0, EF.useMemo)((() => {
-            const FF = [{
+          }), [WI, FI, hI, DI]),
+          bI = (0, AI.useMemo)((() => {
+            const II = [{
               value: "last12Months",
-              label: eF("homePage:profileDaysPlayedLast12Months")
+              label: JI("homePage:profileDaysPlayedLast12Months")
             }];
-            for (let LF = lF; LF >= eL.g; LF--) FF.push({
-              value: String(LF),
-              label: String(LF)
+            for (let LI = RI; LI >= JL.e; LI--) II.push({
+              value: String(LI),
+              label: String(LI)
             });
-            return FF
-          }), [lF, eF]),
-          iF = (0, EF.useMemo)((() => new Intl.DateTimeFormat(bF.code, {
+            return II
+          }), [RI, JI]),
+          kI = (0, AI.useMemo)((() => new Intl.DateTimeFormat(BI.code, {
             month: "short",
             timeZone: "UTC"
-          })), [bF.code]),
-          FL = (0, EF.useMemo)((() => eL.x.map((FF => ({
-            value: FF,
-            label: eF(aL[FF])
-          })))), [eF]),
-          LL = (0, EF.useCallback)((FF => {
-            if ("mouse" !== FF.pointerType) return;
-            const LF = RL(FF.target),
-              yF = FF.target === FF.currentTarget || FF.target instanceof HTMLElement && FF.target.classList.contains("PlayerProfilePlayGraphWeek");
-            null === LF && yF || wF(LF)
+          })), [BI.code]),
+          IL = (0, AI.useMemo)((() => JL.v.map((II => ({
+            value: II,
+            label: JI(CL[II])
+          })))), [JI]),
+          LL = (0, AI.useCallback)((II => {
+            if ("mouse" !== II.pointerType) return;
+            const LI = wL(II.target),
+              eI = II.target === II.currentTarget || II.target instanceof HTMLElement && II.target.classList.contains("PlayerProfilePlayGraphWeek");
+            null === LI && eI || dI(LI)
           }), []),
-          yL = (0, EF.useCallback)((FF => {
-            "mouse" === FF.pointerType && wF(null)
+          eL = (0, AI.useCallback)((II => {
+            "mouse" === II.pointerType && dI(null)
           }), []),
-          EL = (0, EF.useCallback)((FF => {
-            wF(RL(FF.target))
+          AL = (0, AI.useCallback)((II => {
+            dI(wL(II.target))
           }), []),
-          VL = (0, EF.useCallback)((() => {
-            wF(null)
+          XL = (0, AI.useCallback)((() => {
+            dI(null)
           }), []);
-        return (0, fF.jsxs)(xF.d, {
+        return (0, sI.jsxs)(PI.b, {
           level: 3,
           className: "PlayerProfilePlayGraph",
-          children: [pF && (0, fF.jsxs)(fF.Fragment, {
-            children: [(0, fF.jsx)("div", {
+          children: [SI && (0, sI.jsxs)(sI.Fragment, {
+            children: [(0, sI.jsx)("div", {
               className: "PlayerProfilePlayGraphTitle SmallTextBold",
-              children: eF("homePage:profileDaysPlayed")
-            }), (0, fF.jsx)("div", {
+              children: JI("homePage:profileDaysPlayed")
+            }), (0, sI.jsx)("div", {
               className: "PlayerProfilePlayGraphHidden",
-              children: eF("homePage:profileDaysPlayedHidden")
+              children: JI("homePage:profileDaysPlayedHidden")
             })]
-          }), !pF && (0, fF.jsxs)(fF.Fragment, {
-            children: [(0, fF.jsxs)("div", {
+          }), !SI && (0, sI.jsxs)(sI.Fragment, {
+            children: [(0, sI.jsxs)("div", {
               className: "PlayerProfilePlayGraphHeader",
-              children: [(0, fF.jsx)("div", {
+              children: [(0, sI.jsx)("div", {
                 className: "PlayerProfilePlayGraphTitle SmallTextBold",
-                children: 1 === jF ? eF("homePage:profileDaysPlayedCountOne") : eF("homePage:profileDaysPlayedCount", {
-                  count: jF.toLocaleString(bF.code)
+                children: 1 === tI ? JI("homePage:profileDaysPlayedCountOne") : JI("homePage:profileDaysPlayedCount", {
+                  count: tI.toLocaleString(BI.code)
                 })
-              }), YF > 0 && (0, fF.jsx)("div", {
+              }), gI > 0 && (0, sI.jsx)("div", {
                 className: "PlayerProfilePlayGraphStreak SmallTextLight",
-                children: eF("homePage:profileDaysPlayedStreak", {
-                  count: YF.toLocaleString(bF.code)
+                children: JI("homePage:profileDaysPlayedStreak", {
+                  count: gI.toLocaleString(BI.code)
                 })
-              }), (null !== IF || null !== DF) && (0, fF.jsxs)("div", {
+              }), (null !== OI || null !== MI) && (0, sI.jsxs)("div", {
                 className: "PlayerProfilePlayGraphStreakActions",
-                children: [null !== KF && null !== IF && (0, fF.jsx)(ML.b, {
-                  day: KF,
-                  today: XF,
-                  played: tF,
-                  price: IF,
-                  disabled: null !== zF,
-                  userContext: rF,
-                  onSaved: GF,
-                  onError: BF
-                }), null !== DF && (0, fF.jsx)(kF.c, {
-                  held: null !== (VF = null === AF || void 0 === AF ? void 0 : AF.streakFreezes) && void 0 !== VF ? VF : 0,
-                  price: DF,
-                  disabled: null !== zF,
-                  userContext: rF,
-                  onBought: GF,
-                  onError: sF
+                children: [null !== ZI && null !== OI && (0, sI.jsx)(zL.d, {
+                  day: ZI,
+                  today: FI,
+                  played: WI,
+                  price: OI,
+                  disabled: null !== VI,
+                  userContext: yI,
+                  onSaved: cI,
+                  onError: EI
+                }), null !== MI && (0, sI.jsx)(lI.e, {
+                  held: null !== (XI = null === TI || void 0 === TI ? void 0 : TI.streakFreezes) && void 0 !== XI ? XI : 0,
+                  price: MI,
+                  disabled: null !== VI,
+                  userContext: yI,
+                  onBought: cI,
+                  onError: YI
                 })]
-              }), (0, fF.jsxs)("div", {
+              }), (0, sI.jsxs)("div", {
                 className: "PlayerProfilePlayGraphControls",
-                children: [(0, fF.jsx)(bL.b, {
-                  options: TF,
-                  value: null !== (UF = TF.find((FF => FF.value === String(vF)))) && void 0 !== UF ? UF : TF[0],
-                  onChange: FF => {
-                    wF(null), QF("last12Months" === FF.value ? "last12Months" : Number(FF.value))
+                children: [(0, sI.jsx)(BL.c, {
+                  options: bI,
+                  value: null !== (aI = bI.find((II => II.value === String(hI)))) && void 0 !== aI ? aI : bI[0],
+                  onChange: II => {
+                    dI(null), pI("last12Months" === II.value ? "last12Months" : Number(II.value))
                   },
                   compact: !0,
                   keyboard: !0
-                }), null !== HF && (0, fF.jsx)(bL.b, {
-                  options: FL,
-                  value: HF,
-                  label: eF("homePage:profileVisibility"),
-                  onChange: FF => {
-                    FF.value !== HF && NF(FF.value)
+                }), null !== GI && (0, sI.jsx)(BL.c, {
+                  options: IL,
+                  value: GI,
+                  label: JI("homePage:profileVisibility"),
+                  onChange: II => {
+                    II.value !== GI && uI(II.value)
                   },
                   compact: !0,
                   keyboard: !0
                 })]
               })]
-            }), (0, fF.jsx)("div", {
+            }), (0, sI.jsx)("div", {
               className: "PlayerProfilePlayGraphWeeks",
               onPointerOver: LL,
-              onPointerLeave: yL,
-              onClick: EL,
-              children: OF.map((FF => {
+              onPointerLeave: eL,
+              onClick: AL,
+              children: qI.map((II => {
                 let {
-                  start: LF,
-                  days: yF
-                } = FF;
-                const EF = function(FF) {
-                  for (const LF of FF)
-                    if (null !== LF && 1 === new Date(LF.day * dF.e).getUTCDate()) return LF.day;
+                  start: LI,
+                  days: eI
+                } = II;
+                const AI = function(II) {
+                  for (const LI of II)
+                    if (null !== LI && 1 === new Date(LI.day * oI.f).getUTCDate()) return LI.day;
                   return null
-                }(yF);
-                return (0, fF.jsxs)("div", {
+                }(eI);
+                return (0, sI.jsxs)("div", {
                   className: "PlayerProfilePlayGraphWeek",
-                  children: [(0, fF.jsx)("div", {
+                  children: [(0, sI.jsx)("div", {
                     className: "PlayerProfilePlayGraphMonth",
-                    children: null === EF ? null : iF.format(EF * dF.e)
-                  }), yF.map(((FF, LF) => (0, fF.jsx)("div", {
-                    className: aF()("PlayerProfilePlayGraphDay", {
-                      PlayerProfilePlayGraphPlayed: null === FF || void 0 === FF ? void 0 : FF.played,
-                      PlayerProfilePlayGraphSaved: null !== FF && PF.has(FF.day),
-                      PlayerProfilePlayGraphFrozen: null !== FF && nF.has(FF.day),
-                      PlayerProfilePlayGraphOutside: null === FF,
-                      PlayerProfilePlayGraphShown: null !== FF && FF.day === (null === MF || void 0 === MF ? void 0 : MF.day)
+                    children: null === AI ? null : kI.format(AI * oI.f)
+                  }), eI.map(((II, LI) => (0, sI.jsx)("div", {
+                    className: CI()("PlayerProfilePlayGraphDay", {
+                      PlayerProfilePlayGraphPlayed: null === II || void 0 === II ? void 0 : II.played,
+                      PlayerProfilePlayGraphSaved: null !== II && nI.has(II.day),
+                      PlayerProfilePlayGraphFrozen: null !== II && DI.has(II.day),
+                      PlayerProfilePlayGraphOutside: null === II,
+                      PlayerProfilePlayGraphShown: null !== II && II.day === (null === zI || void 0 === zI ? void 0 : zI.day)
                     }),
-                    "data-day": null === FF ? void 0 : FF.day
-                  }, LF)))]
-                }, LF)
+                    "data-day": null === II ? void 0 : II.day
+                  }, LI)))]
+                }, LI)
               }))
-            }), null !== MF && (0, fF.jsx)(vL.i, {
-              reference: MF.element,
+            }), null !== zI && (0, sI.jsx)(hL.g, {
+              reference: zI.element,
               placement: "top",
               className: "",
-              onPressOutside: VL,
-              children: nF.has(MF.day) ? eF("streakSave:frozenDay", {
-                day: (0, QL.c)(bF.code, MF.day)
-              }) : PF.has(MF.day) ? eF("streakSave:savedDay", {
-                day: (0, QL.c)(bF.code, MF.day)
-              }) : (0, QL.c)(bF.code, MF.day)
-            }), null !== SF && (0, fF.jsx)(ML.d, {
-              refusal: SF
-            }), null === SF && null !== oF && (0, fF.jsx)(ML.d, {
-              refusal: oF
-            }), null === SF && null === oF && cF && null !== zF && (0, fF.jsx)(ML.h, {})]
+              onPressOutside: XL,
+              children: DI.has(zI.day) ? JI("streakSave:frozenDay", {
+                day: (0, pL.c)(BI.code, zI.day)
+              }) : nI.has(zI.day) ? JI("streakSave:savedDay", {
+                day: (0, pL.c)(BI.code, zI.day)
+              }) : (0, pL.c)(BI.code, zI.day)
+            }), null !== rI && (0, sI.jsx)(zL.e, {
+              refusal: rI
+            }), null === rI && null !== xI && (0, sI.jsx)(zL.e, {
+              refusal: xI
+            }), null === rI && null === xI && jI && null !== VI && (0, sI.jsx)(zL.f, {})]
           })]
         })
       })),
-      gL = {
+      UL = {
         teamRaceChampion: {
           nameKey: "homePage:profileTagTeamRaceChampion",
           descriptionKey: "homePage:profileTagTeamRaceChampionDescription",
@@ -918,100 +918,100 @@ export const modules = {
           onePerAccount: !0
         }
       },
-      fL = (Object.keys(gL), /^(20[2-9]\d)-(0[1-9]|1[0-2])$/);
+      sL = (Object.keys(UL), /^(20[2-9]\d)-(0[1-9]|1[0-2])$/);
 
-    function tL(FF) {
-      if ("string" !== typeof FF) return null;
-      const LF = FF.indexOf(":"),
-        yF = FF.slice(0, LF),
-        EF = FF.slice(LF + 1);
-      return LF <= 0 || ! function(FF) {
-        return "string" === typeof FF && Object.prototype.hasOwnProperty.call(gL, FF)
-      }(yF) || ! function(FF) {
-        return "string" === typeof FF && fL.test(FF)
-      }(EF) ? null : {
-        family: yF,
-        month: EF
+    function WL(II) {
+      if ("string" !== typeof II) return null;
+      const LI = II.indexOf(":"),
+        eI = II.slice(0, LI),
+        AI = II.slice(LI + 1);
+      return LI <= 0 || ! function(II) {
+        return "string" === typeof II && Object.prototype.hasOwnProperty.call(UL, II)
+      }(eI) || ! function(II) {
+        return "string" === typeof II && sL.test(II)
+      }(AI) ? null : {
+        family: eI,
+        month: AI
       }
     }
 
-    function XL(FF) {
-      return null !== tL(FF)
+    function FL(II) {
+      return null !== WL(II)
     }
 
-    function kL(FF) {
-      return gL[tL(FF).family]
+    function lL(II) {
+      return UL[WL(II).family]
     }
 
-    function PL(FF) {
-      const [LF, yF] = FF.split("-").map(Number);
-      return Date.UTC(LF, yF - 1, 1)
+    function nL(II) {
+      const [LI, eI] = II.split("-").map(Number);
+      return Date.UTC(LI, eI - 1, 1)
     }
-    var nL = yF(1789),
-      IL = yF(4942);
-    const DL = {
+    var DL = eI(1736),
+      OL = eI(4871);
+    const ML = {
       rare: "PlayerProfileTagRare",
       epic: "PlayerProfileTagEpic",
       legendary: "PlayerProfileTagLegendary"
     };
 
-    function WL() {
+    function NL() {
       const {
-        t: FF,
-        selectedLanguage: LF
-      } = (0, RF.H)(), yF = (0, EF.useMemo)((() => new Intl.DateTimeFormat(LF.code, {
+        t: II,
+        selectedLanguage: LI
+      } = (0, wI.C)(), eI = (0, AI.useMemo)((() => new Intl.DateTimeFormat(LI.code, {
         month: "short",
         year: "numeric",
         timeZone: "UTC"
-      })), [LF.code]);
-      return LF => {
+      })), [LI.code]);
+      return LI => {
         const {
-          month: EF
-        } = tL(LF);
-        return FF(kL(LF).nameKey, {
-          month: yF.format(PL(EF))
+          month: AI
+        } = WL(LI);
+        return II(lL(LI).nameKey, {
+          month: eI.format(nL(AI))
         })
       }
     }
 
-    function KL(FF) {
-      var LF;
+    function ZL(II) {
+      var LI;
       let {
-        profileTags: yF
-      } = FF;
+        profileTags: eI
+      } = II;
       const {
-        t: EF
-      } = (0, RF.H)(), VF = WL(), UF = null !== (LF = null === yF || void 0 === yF ? void 0 : yF.tags.filter(XL)) && void 0 !== LF ? LF : [];
-      return yF && 0 !== UF.length ? (0, fF.jsxs)("div", {
+        t: AI
+      } = (0, wI.C)(), XI = NL(), aI = null !== (LI = null === eI || void 0 === eI ? void 0 : eI.tags.filter(FL)) && void 0 !== LI ? LI : [];
+      return eI && 0 !== aI.length ? (0, sI.jsxs)("div", {
         className: "PlayerProfileTags",
-        children: [(0, fF.jsx)("div", {
+        children: [(0, sI.jsx)("div", {
           className: "PlayerProfileTagsTitle SmallTextBold",
-          children: EF("homePage:profileTagsTitle")
-        }), (0, fF.jsx)("div", {
+          children: AI("homePage:profileTagsTitle")
+        }), (0, sI.jsx)("div", {
           className: "PlayerProfileTagsList",
-          children: UF.map((FF => {
-            const LF = VF(FF);
-            return (0, fF.jsx)("button", {
+          children: aI.map((II => {
+            const LI = XI(II);
+            return (0, sI.jsx)("button", {
               type: "button",
-              className: aF()("PlayerProfileTag", DL[kL(FF).rarity]),
+              className: CI()("PlayerProfileTag", ML[lL(II).rarity]),
               onClick: () => {
-                var LF;
-                nL.NotificationProvider.showCustomPopup({
-                  body: (0, fF.jsx)(mL, {
-                    tag: FF,
-                    holders: yF.holders[FF],
-                    detail: null === (LF = yF.details) || void 0 === LF ? void 0 : LF[FF]
+                var LI;
+                DL.NotificationProvider.showCustomPopup({
+                  body: (0, sI.jsx)(QL, {
+                    tag: II,
+                    holders: eI.holders[II],
+                    detail: null === (LI = eI.details) || void 0 === LI ? void 0 : LI[II]
                   }),
                   middleScreenPopupClassName: "PlayerProfileTagPopup"
                 })
               },
-              children: LF
-            }, FF)
+              children: LI
+            }, II)
           }))
         })]
       }) : null
     }
-    const cL = {
+    const jL = {
       sun: {
         team: "homePage:profileTagDetailTeamSun",
         won: "homePage:profileTagDetailTeamSunWon",
@@ -1024,885 +1024,885 @@ export const modules = {
       }
     };
 
-    function mL(FF) {
+    function QL(II) {
       let {
-        tag: LF,
-        holders: yF,
-        detail: EF
-      } = FF;
+        tag: LI,
+        holders: eI,
+        detail: AI
+      } = II;
       const {
-        t: VF
-      } = (0, RF.H)(), UF = WL(), {
-        rarity: ZF,
-        descriptionKey: pF
-      } = kL(LF), uF = function(FF) {
+        t: XI
+      } = (0, wI.C)(), aI = NL(), {
+        rarity: KI,
+        descriptionKey: SI
+      } = lL(LI), fI = function(II) {
         const {
-          t: LF
-        } = (0, RF.H)();
-        if (!FF) return null;
-        const yF = [];
-        void 0 !== FF.place && yF.push(LF("homePage:profileTagDetailPlace", {
-          place: FF.place
+          t: LI
+        } = (0, wI.C)();
+        if (!II) return null;
+        const eI = [];
+        void 0 !== II.place && eI.push(LI("homePage:profileTagDetailPlace", {
+          place: II.place
         }));
-        const EF = void 0 !== FF.team ? cL[FF.team] : void 0;
-        return EF && (yF.push(LF(EF.team)), void 0 !== FF.teamWon && yF.push(LF(FF.teamWon ? EF.won : EF.lost))), yF.length > 0 ? yF.join(" \xb7 ") : null
-      }(EF);
-      let HF = null;
-      return 1 === yF ? HF = VF("homePage:profileTagOnlyHolder") : void 0 !== yF && (HF = VF("homePage:profileTagHolders", {
-        count: yF
-      })), (0, fF.jsxs)("div", {
-        className: aF()("PlayerProfileTagDetail", DL[ZF]),
-        children: [(0, fF.jsx)(IL.b, {
-          tier: ZF,
+        const AI = void 0 !== II.team ? jL[II.team] : void 0;
+        return AI && (eI.push(LI(AI.team)), void 0 !== II.teamWon && eI.push(LI(II.teamWon ? AI.won : AI.lost))), eI.length > 0 ? eI.join(" \xb7 ") : null
+      }(AI);
+      let GI = null;
+      return 1 === eI ? GI = XI("homePage:profileTagOnlyHolder") : void 0 !== eI && (GI = XI("homePage:profileTagHolders", {
+        count: eI
+      })), (0, sI.jsxs)("div", {
+        className: CI()("PlayerProfileTagDetail", ML[KI]),
+        children: [(0, sI.jsx)(OL.e, {
+          tier: KI,
           className: "PlayerProfileTagDetailRarity"
-        }), (0, fF.jsx)("div", {
+        }), (0, sI.jsx)("div", {
           className: "PlayerProfileTagDetailName",
-          children: UF(LF)
-        }), (0, fF.jsx)("div", {
+          children: aI(LI)
+        }), (0, sI.jsx)("div", {
           className: "PlayerProfileTagDetailDescription",
-          children: VF(pF)
-        }), null !== uF && (0, fF.jsx)("div", {
+          children: XI(SI)
+        }), null !== fI && (0, sI.jsx)("div", {
           className: "PlayerProfileTagDetailHolder",
-          children: uF
-        }), null !== HF && (0, fF.jsx)("div", {
+          children: fI
+        }), null !== GI && (0, sI.jsx)("div", {
           className: "PlayerProfileTagDetailHolders",
-          children: HF
+          children: GI
         })]
       })
     }
-    var hL = yF(10077),
-      zL = yF(10180);
+    var iL = eI(9892),
+      VL = eI(9994);
 
-    function BL(FF) {
+    function EL(II) {
       let {
-        name: LF,
-        isOwnProfile: yF,
-        source: EF,
-        goTo: VF,
-        openFullList: UF,
-        openOverlay: ZF = hL.h
-      } = FF;
+        name: LI,
+        isOwnProfile: eI,
+        source: AI,
+        goTo: XI,
+        openFullList: aI,
+        openOverlay: KI = iL.d
+      } = II;
       const {
-        t: pF
-      } = (0, RF.H)();
-      return (0, fF.jsx)(zL.f, {
+        t: SI
+      } = (0, wI.C)();
+      return (0, sI.jsx)(VL.g, {
         className: "PlayerProfileMatchHistory",
-        title: pF("matchHistory:title"),
-        texts: (0, hL.d)(pF, LF, yF),
-        source: EF,
-        onOpen: FF => {
-          ZF({
-            name: LF,
-            isOwnProfile: yF,
-            source: EF,
+        title: SI("matchHistory:title"),
+        texts: (0, iL.c)(SI, LI, eI),
+        source: AI,
+        onOpen: II => {
+          KI({
+            name: LI,
+            isOwnProfile: eI,
+            source: AI,
             start: {
               kind: "match",
-              entry: FF
+              entry: II
             },
-            goTo: VF
+            goTo: XI
           })
         },
-        onSeeMore: UF,
+        onSeeMore: aI,
         seeMoreAnalytics: {
           id: "profile.match_history_see_more"
         }
       })
     }
-    var oL = yF(7556),
-      sL = yF(10194),
-      SL = yF(10205),
-      lL = yF(10166),
-      OL = yF(10051);
-    const jL = ["playDays", "timePlayed", "matchesPlayed", "matchHistory"],
-      YL = eL.x;
-    var xL = yF(6615),
-      TL = yF(5022),
-      iL = yF(1583);
-    const dL = {
+    var xL = eI(7446),
+      YL = eI(10009),
+      rL = eI(10020),
+      RL = eI(9974),
+      qL = eI(9876);
+    const tL = ["playDays", "timePlayed", "matchesPlayed", "matchHistory"],
+      gL = JL.v;
+    var PL = eI(6488),
+      bL = eI(4953),
+      kL = eI(1559);
+    const oL = {
         playDays: "homePage:profileDaysPlayed",
         timePlayed: "homePage:profileTimePlayed",
         matchesPlayed: "homePage:profileMatchesPlayed",
         matchHistory: "playerProfile:privacyMatchHistory"
       },
-      Fy = {
+      Ie = {
         matchHistory: "playerProfile:privacyMatchHistoryNote"
       },
-      Ly = {
+      Le = {
         gameAndTime: "friendsFeed:playsGameAndTime",
         gameOnly: "friendsFeed:playsGameOnly",
         hidden: "friendsFeed:hidden"
       },
-      yy = {
+      ee = {
         shown: "friendsFeed:shown",
         hidden: "friendsFeed:hidden"
       };
 
-    function Ey(FF) {
+    function Ae(II) {
       let {
-        labelKey: LF,
-        noteKey: yF,
-        values: EF,
-        valueLabelKeys: VF,
-        value: UF,
-        onChange: ZF,
-        className: pF
-      } = FF;
+        labelKey: LI,
+        noteKey: eI,
+        values: AI,
+        valueLabelKeys: XI,
+        value: aI,
+        onChange: KI,
+        className: SI
+      } = II;
       const {
-        t: uF
-      } = (0, RF.H)();
-      return (0, fF.jsxs)("div", {
-        className: void 0 === pF ? "PlayerProfilePrivacySection" : `PlayerProfilePrivacySection ${pF}`,
-        children: [(0, fF.jsx)("div", {
+        t: fI
+      } = (0, wI.C)();
+      return (0, sI.jsxs)("div", {
+        className: void 0 === SI ? "PlayerProfilePrivacySection" : `PlayerProfilePrivacySection ${SI}`,
+        children: [(0, sI.jsx)("div", {
           className: "PlayerProfilePrivacySectionLabel SmallTextBold",
-          children: uF(LF)
-        }), void 0 !== yF && (0, fF.jsx)("div", {
+          children: fI(LI)
+        }), void 0 !== eI && (0, sI.jsx)("div", {
           className: "PlayerProfilePrivacySectionNote SmallTextLight",
-          children: uF(yF)
-        }), (0, fF.jsx)(TL.b, {
-          options: EF.map((FF => ({
-            value: FF,
-            label: uF(VF[FF])
+          children: fI(eI)
+        }), (0, sI.jsx)(bL.b, {
+          options: AI.map((II => ({
+            value: II,
+            label: fI(XI[II])
           }))),
-          value: UF,
-          onChange: ZF,
-          ariaLabel: uF(LF)
+          value: aI,
+          onChange: KI,
+          ariaLabel: fI(LI)
         })]
       })
     }
 
-    function Vy(FF) {
+    function Xe(II) {
       let {
-        privacy: LF,
-        setPrivacy: yF
-      } = FF;
+        privacy: LI,
+        setPrivacy: eI
+      } = II;
       const {
-        t: EF
-      } = (0, RF.H)();
-      return (0, fF.jsxs)(fF.Fragment, {
-        children: [(0, fF.jsxs)("div", {
+        t: AI
+      } = (0, wI.C)();
+      return (0, sI.jsxs)(sI.Fragment, {
+        children: [(0, sI.jsxs)("div", {
           className: "PlayerProfilePrivacyHeading",
-          children: [(0, fF.jsx)("div", {
+          children: [(0, sI.jsx)("div", {
             className: "PlayerProfilePrivacySectionLabel SmallTextBold",
-            children: EF("friendsFeed:privacyTitle")
-          }), (0, fF.jsx)("div", {
+            children: AI("friendsFeed:privacyTitle")
+          }), (0, sI.jsx)("div", {
             className: "PlayerProfilePrivacyHeadingSubtitle SmallTextLight",
-            children: EF("friendsFeed:privacySubtitle")
+            children: AI("friendsFeed:privacySubtitle")
           })]
-        }), (0, fF.jsx)(Ey, {
+        }), (0, sI.jsx)(Ae, {
           labelKey: "friendsFeed:privacyPlays",
           className: "PlayerProfilePrivacySectionLongOptions",
-          values: OL.e,
-          valueLabelKeys: Ly,
-          value: LF.ffPlays,
-          onChange: FF => {
-            yF("ffPlays", FF)
+          values: qL.f,
+          valueLabelKeys: Le,
+          value: LI.ffPlays,
+          onChange: II => {
+            eI("ffPlays", II)
           }
-        }), (0, fF.jsx)(Ey, {
+        }), (0, sI.jsx)(Ae, {
           labelKey: "friendsFeed:privacyStreaks",
-          values: OL.h,
-          valueLabelKeys: yy,
-          value: LF.ffStreaks,
-          onChange: FF => {
-            yF("ffStreaks", FF)
+          values: qL.i,
+          valueLabelKeys: ee,
+          value: LI.ffStreaks,
+          onChange: II => {
+            eI("ffStreaks", II)
           }
         })]
       })
     }
 
-    function Uy(FF) {
-      var LF;
+    function ae(II) {
+      var LI;
       let {
-        privacy: yF,
-        setVisibility: EF,
-        setFeedPrivacy: VF
-      } = FF;
+        privacy: eI,
+        setVisibility: AI,
+        setFeedPrivacy: XI
+      } = II;
       const {
-        t: UF
-      } = (0, RF.H)(), ZF = (0, xL.e)(yF), pF = null === ZF || void 0 === ZF ? void 0 : ZF.profile, uF = null !== (LF = null === ZF || void 0 === ZF ? void 0 : ZF.feed) && void 0 !== LF ? LF : null;
-      return (0, fF.jsxs)("div", {
+        t: aI
+      } = (0, wI.C)(), KI = (0, PL.e)(eI), SI = null === KI || void 0 === KI ? void 0 : KI.profile, fI = null !== (LI = null === KI || void 0 === KI ? void 0 : KI.feed) && void 0 !== LI ? LI : null;
+      return (0, sI.jsxs)("div", {
         className: "PromptGenericPopup PlayerProfilePrivacyPopup",
-        children: [(0, fF.jsx)(iL.e, {
-          children: UF("homePage:profilePrivacy")
-        }), (0, fF.jsxs)("div", {
+        children: [(0, sI.jsx)(kL.c, {
+          children: aI("homePage:profilePrivacy")
+        }), (0, sI.jsxs)("div", {
           className: "PlayerProfilePrivacySections",
-          children: [jL.map((FF => {
-            var LF;
-            return (0, fF.jsx)(Ey, {
-              labelKey: dL[FF],
-              noteKey: Fy[FF],
-              values: YL,
-              valueLabelKeys: aL,
-              value: null !== (LF = null === pF || void 0 === pF ? void 0 : pF[FF]) && void 0 !== LF ? LF : null,
-              onChange: LF => {
-                EF(FF, LF)
+          children: [tL.map((II => {
+            var LI;
+            return (0, sI.jsx)(Ae, {
+              labelKey: oL[II],
+              noteKey: Ie[II],
+              values: gL,
+              valueLabelKeys: CL,
+              value: null !== (LI = null === SI || void 0 === SI ? void 0 : SI[II]) && void 0 !== LI ? LI : null,
+              onChange: LI => {
+                AI(II, LI)
               }
-            }, FF)
-          })), uF && (0, fF.jsx)(Vy, {
-            privacy: uF,
-            setPrivacy: VF
+            }, II)
+          })), fI && (0, sI.jsx)(Xe, {
+            privacy: fI,
+            setPrivacy: XI
           })]
         })]
       })
     }
 
-    function Zy(FF) {
+    function Ke(II) {
       let {
-        privacy: LF,
-        setVisibility: yF,
-        feedPrivacy: VF,
-        setFeedPrivacy: UF
-      } = FF;
+        privacy: LI,
+        setVisibility: eI,
+        feedPrivacy: XI,
+        setFeedPrivacy: aI
+      } = II;
       const {
-        t: ZF
-      } = (0, RF.H)(), pF = (0, EF.useMemo)((() => new xL.c), []);
-      (0, EF.useEffect)((() => {
-        pF.set({
-          profile: LF,
-          feed: VF
+        t: KI
+      } = (0, wI.C)(), SI = (0, AI.useMemo)((() => new PL.b), []);
+      (0, AI.useEffect)((() => {
+        SI.set({
+          profile: LI,
+          feed: XI
         })
-      }), [pF, LF, VF]);
-      const uF = (0, EF.useRef)(yF);
-      uF.current = yF;
-      const HF = (0, EF.useRef)(UF);
-      HF.current = UF;
-      const NF = (0, EF.useRef)(null);
-      return (0, EF.useEffect)((() => () => {
-        var FF;
-        null === (FF = NF.current) || void 0 === FF || FF.tearDownNotification()
-      }), []), (0, fF.jsxs)(xF.d, {
+      }), [SI, LI, XI]);
+      const fI = (0, AI.useRef)(eI);
+      fI.current = eI;
+      const GI = (0, AI.useRef)(aI);
+      GI.current = aI;
+      const uI = (0, AI.useRef)(null);
+      return (0, AI.useEffect)((() => () => {
+        var II;
+        null === (II = uI.current) || void 0 === II || II.tearDownNotification()
+      }), []), (0, sI.jsxs)(PI.b, {
         as: "button",
         level: 3,
         surface: "control",
         type: "button",
         className: "PlayerProfilePrivacyRow",
         onClick: () => {
-          var FF;
-          null === (FF = NF.current) || void 0 === FF || FF.tearDownNotification(), NF.current = nL.NotificationProvider.showCustomPopup({
-            body: (0, fF.jsx)(Uy, {
-              privacy: pF,
-              setVisibility: (FF, LF) => {
-                uF.current(FF, LF)
+          var II;
+          null === (II = uI.current) || void 0 === II || II.tearDownNotification(), uI.current = DL.NotificationProvider.showCustomPopup({
+            body: (0, sI.jsx)(ae, {
+              privacy: SI,
+              setVisibility: (II, LI) => {
+                fI.current(II, LI)
               },
-              setFeedPrivacy: (FF, LF) => {
-                HF.current(FF, LF)
+              setFeedPrivacy: (II, LI) => {
+                GI.current(II, LI)
               }
             })
           })
         },
-        children: [(0, fF.jsx)("span", {
+        children: [(0, sI.jsx)("span", {
           className: "PlayerProfilePrivacyRowIcon",
-          children: (0, fF.jsx)(qF.b, {
+          children: (0, sI.jsx)(mI.d, {
             name: "lock"
           })
-        }), (0, fF.jsxs)("span", {
+        }), (0, sI.jsxs)("span", {
           className: "PlayerProfilePrivacyRowText",
-          children: [(0, fF.jsx)("span", {
+          children: [(0, sI.jsx)("span", {
             className: "PlayerProfilePrivacyRowTitle SmallTextBold",
-            children: ZF("homePage:profilePrivacy")
-          }), (0, fF.jsx)("span", {
+            children: KI("homePage:profilePrivacy")
+          }), (0, sI.jsx)("span", {
             className: "PlayerProfilePrivacyRowSubtitle SmallTextLight",
-            children: ZF("homePage:profilePrivacyRowSubtitle")
+            children: KI("homePage:profilePrivacyRowSubtitle")
           })]
-        }), (0, fF.jsx)(qF.b, {
+        }), (0, sI.jsx)(mI.d, {
           name: "caret-right",
           className: "PlayerProfilePrivacyRowArrow"
         })]
       })
     }
-    const py = (0, EF.lazy)(DF.e);
+    const Se = (0, AI.lazy)(MI.d);
 
-    function uy(FF) {
-      var LF, yF;
+    function fe(II) {
+      var LI, eI;
       let {
-        profile: VF,
-        isOwnProfile: UF,
-        userContext: ZF,
-        loginMode: pF,
+        profile: XI,
+        isOwnProfile: aI,
+        userContext: KI,
+        loginMode: SI,
         ownPrivacy: {
-          privacy: uF,
-          setVisibility: HF
+          privacy: fI,
+          setVisibility: GI
         },
-        friendsFeed: NF,
-        ownAchievementsPlayer: rF,
-        refetchProfile: AF,
-        matchHistorySource: CF
-      } = FF;
-      const JF = (0, yL.useNavigatePreserveSearch)(),
-        GF = (0, EF.useCallback)((FF => {
-          HF("playDays", FF)
-        }), [HF]);
-      if (!VF) return (0, fF.jsx)("div", {
+        friendsFeed: uI,
+        ownAchievementsPlayer: yI,
+        refetchProfile: TI,
+        matchHistorySource: HI
+      } = II;
+      const vI = (0, eL.useNavigatePreserveSearch)(),
+        cI = (0, AI.useCallback)((II => {
+          GI("playDays", II)
+        }), [GI]);
+      if (!XI) return (0, sI.jsx)("div", {
         className: "PlayerProfileRight",
-        children: (0, fF.jsx)("div", {
+        children: (0, sI.jsx)("div", {
           className: "PlayerProfileCentredMessage",
-          children: (0, fF.jsx)(eF.c, {})
+          children: (0, sI.jsx)(JI.e, {})
         })
       });
-      const bF = UF && ZF.playerHasRank("youtuber"),
-        vF = null === FL || void 0 === FL ? void 0 : FL.Loader,
-        QF = (0, lL.N)(VF),
-        MF = (0, oL.k)({
-          urlId: VF.urlId,
-          name: VF.player.name
+      const BI = aI && KI.playerHasRank("youtuber"),
+        hI = null === IL || void 0 === IL ? void 0 : IL.Loader,
+        pI = (0, RL.D)(XI),
+        zI = (0, xL.g)({
+          urlId: XI.urlId,
+          name: XI.player.name
         });
-      return (0, fF.jsxs)("div", {
+      return (0, sI.jsxs)("div", {
         className: "PlayerProfileRight",
-        children: ["prominent" === pF && (0, fF.jsx)(TF, {
+        children: ["prominent" === SI && (0, sI.jsx)(bI, {
           mode: "prominent"
-        }), (0, fF.jsx)(AL, {
-          profile: VF
-        }), (0, fF.jsx)(KL, {
-          profileTags: VF.profileTags
-        }), UF && (0, fF.jsx)(HL, {}), void 0 !== VF.playDays && (0, fF.jsx)(qL, {
-          playDays: VF.playDays,
-          hidden: !0 === VF.playDaysHidden,
-          extraPlayedDay: UF && void 0 !== VF.playDaysVisibility ? (0, LL.e)(VF.player.name) : null,
-          visibility: null !== (LF = null === uF || void 0 === uF ? void 0 : uF.playDays) && void 0 !== LF ? LF : null,
-          onVisibilityChange: GF,
-          userContext: ZF,
-          ownStreak: UF ? VF : null,
-          streakSaveWaitMs: UF && null !== (yF = VF.streakSaveWaitMs) && void 0 !== yF ? yF : 0,
-          lastInGameDays: UF ? (0, LL.c)(VF.player.name) : null,
-          onStreakSaved: AF
-        }, VF.player.name), null !== CF && (0, fF.jsx)(BL, {
-          name: VF.player.name,
-          isOwnProfile: UF,
-          source: CF,
-          goTo: JF,
+        }), (0, sI.jsx)(TL, {
+          profile: XI
+        }), (0, sI.jsx)(ZL, {
+          profileTags: XI.profileTags
+        }), aI && (0, sI.jsx)(GL, {}), void 0 !== XI.playDays && (0, sI.jsx)(mL, {
+          playDays: XI.playDays,
+          hidden: !0 === XI.playDaysHidden,
+          extraPlayedDay: aI && void 0 !== XI.playDaysVisibility ? (0, LL.c)(XI.player.name) : null,
+          visibility: null !== (LI = null === fI || void 0 === fI ? void 0 : fI.playDays) && void 0 !== LI ? LI : null,
+          onVisibilityChange: cI,
+          userContext: KI,
+          ownStreak: aI ? XI : null,
+          streakSaveWaitMs: aI && null !== (eI = XI.streakSaveWaitMs) && void 0 !== eI ? eI : 0,
+          lastInGameDays: aI ? (0, LL.b)(XI.player.name) : null,
+          onStreakSaved: TI
+        }, XI.player.name), null !== HI && (0, sI.jsx)(EL, {
+          name: XI.player.name,
+          isOwnProfile: aI,
+          source: HI,
+          goTo: vI,
           openFullList: () => {
-            const FF = (0, oL.c)({
-              urlId: VF.urlId,
-              name: VF.player.name
+            const II = (0, xL.b)({
+              urlId: XI.urlId,
+              name: XI.player.name
             });
-            null === FF ? (0, hL.h)({
-              name: VF.player.name,
-              isOwnProfile: UF,
-              source: CF,
+            null === II ? (0, iL.d)({
+              name: XI.player.name,
+              isOwnProfile: aI,
+              source: HI,
               start: {
                 kind: "list"
               },
-              goTo: JF
-            }) : JF(FF)
+              goTo: vI
+            }) : vI(II)
           }
-        }, `matchHistory:${VF.player.name}`), null !== QF && (0, fF.jsx)(SL.d, {
-          clips: QF,
-          saver: UF ? sL.d : null,
-          goTo: JF,
-          openFullList: null === MF ? null : () => {
-            JF(MF)
+        }, `matchHistory:${XI.player.name}`), null !== pI && (0, sI.jsx)(rL.b, {
+          clips: pI,
+          saver: aI ? YL.h : null,
+          goTo: vI,
+          openFullList: null === zI ? null : () => {
+            vI(zI)
           }
-        }, `savedMatches:${VF.player.name}`), vF && (0, fF.jsx)(EF.Suspense, {
+        }, `savedMatches:${XI.player.name}`), hI && (0, sI.jsx)(AI.Suspense, {
           fallback: null,
-          children: (0, fF.jsx)(vF, {
-            player: UF ? rF : VF.player,
-            isOwnProfile: UF
+          children: (0, sI.jsx)(hI, {
+            player: aI ? yI : XI.player,
+            isOwnProfile: aI
           })
-        }), (VF.socialLinks.length > 0 || bF) && (0, fF.jsx)(GL.b, {
-          socialLinks: VF.socialLinks,
-          editable: bF,
-          userContext: ZF,
-          onLinksUpdated: AF
-        }), (0, fF.jsx)(JL, {
-          releasedGames: VF.releasedGames
-        }), NF.feed && (0, fF.jsx)(EF.Suspense, {
+        }), (XI.socialLinks.length > 0 || BI) && (0, sI.jsx)(cL.c, {
+          socialLinks: XI.socialLinks,
+          editable: BI,
+          userContext: KI,
+          onLinksUpdated: TI
+        }), (0, sI.jsx)(vL, {
+          releasedGames: XI.releasedGames
+        }), uI.feed && (0, sI.jsx)(AI.Suspense, {
           fallback: null,
-          children: (0, fF.jsx)(py, {
-            feed: NF.feed
+          children: (0, sI.jsx)(Se, {
+            feed: uI.feed
           })
-        }), ("quiet" === pF || "quietSignOutOnly" === pF) && (0, fF.jsx)(TF, {
-          mode: pF
-        }), UF && void 0 !== VF.privacy && null !== uF && (0, fF.jsx)(Zy, {
-          privacy: uF,
-          setVisibility: HF,
-          feedPrivacy: NF.privacy,
-          setFeedPrivacy: NF.setPrivacy
+        }), ("quiet" === SI || "quietSignOutOnly" === SI) && (0, sI.jsx)(bI, {
+          mode: SI
+        }), aI && void 0 !== XI.privacy && null !== fI && (0, sI.jsx)(Ke, {
+          privacy: fI,
+          setVisibility: GI,
+          feedPrivacy: uI.privacy,
+          setFeedPrivacy: uI.setPrivacy
         })]
       })
     }
-    var Hy = yF(87);
+    var Ge = eI(97);
 
-    function Ny() {
-      var FF, LF, yF, wF;
-      const RF = (0, HF.w)(),
+    function ue() {
+      var II, LI, eI, dI;
+      const wI = (0, GI.u)(),
         {
-          playerName: qF,
-          playerUrlName: gF
-        } = (0, VF.s)(),
-        PF = (0, VF.l)(),
-        hF = (0, UF.e)(PF.pathname),
-        BF = hF && ("urlId" in hF ? `urlId:${hF.urlId}` : `name:${hF.lowerCaseName}`),
-        oF = (0, EF.useRef)(BF);
-      oF.current = BF;
+          playerName: mI,
+          playerUrlName: UI
+        } = (0, XI.z)(),
+        nI = (0, XI.r)(),
+        iI = (0, aI.d)(nI.pathname),
+        EI = iI && ("urlId" in iI ? `urlId:${iI.urlId}` : `name:${iI.lowerCaseName}`),
+        xI = (0, AI.useRef)(EI);
+      xI.current = EI;
       const {
-        userContext: sF,
-        isUserContextUpdating: SF
-      } = (0, CF.e)(), jF = (0, EF.useRef)(null), YF = (0, EF.useRef)(null), xF = (0, EF.useRef)(null), TF = (0, EF.useRef)(!1), LL = (0, EF.useRef)(null), [EL, VL] = (0, EF.useState)((() => {
-        const FF = hF && vF.b.peek(sF, hF);
-        return FF ? {
+        userContext: YI,
+        isUserContextUpdating: rI
+      } = (0, HI.d)(), tI = (0, AI.useRef)(null), gI = (0, AI.useRef)(null), PI = (0, AI.useRef)(null), bI = (0, AI.useRef)(!1), LL = (0, AI.useRef)(null), [AL, XL] = (0, AI.useState)((() => {
+        const II = iI && hI.c.peek(YI, iI);
+        return II ? {
           status: "loaded",
-          profile: FF,
-          playerKey: BF
+          profile: II,
+          playerKey: EI
         } : {
           status: "loading"
         }
-      })), [UL, ZL] = (0, EF.useState)(0);
-      (0, EF.useEffect)(bF.d, []), (0, AF.d)();
-      const [pL] = (0, EF.useState)(QF.i), {
-        isOwnPath: uL,
-        ownNamePlayer: HL,
-        ownAchievementsPlayer: NL
-      } = function(FF, LF, yF) {
-        var VF;
-        const UF = LF.getPlayerName(),
-          ZF = !yF && null !== FF && "lowerCaseName" in FF && "" !== UF && FF.lowerCaseName === UF.toLowerCase(),
-          pF = (0, EF.useMemo)((() => ({
-            name: UF
-          })), [UF]);
-        (0, EF.useEffect)((() => {
-          ZF && (null === FL || void 0 === FL || FL.prefetch(LF, pF))
-        }), [ZF, LF]);
-        const uF = null !== (VF = LF.getPlayerCosmetics().nameColour) && void 0 !== VF ? VF : iF.b,
-          HF = (0, EF.useMemo)((() => {
-            const FF = LF.getPlayerRanks();
+      })), [aL, KL] = (0, AI.useState)(0);
+      (0, AI.useEffect)(BI.g, []), (0, TI.e)();
+      const [SL] = (0, AI.useState)(pI.n), {
+        isOwnPath: fL,
+        ownNamePlayer: GL,
+        ownAchievementsPlayer: uL
+      } = function(II, LI, eI) {
+        var XI;
+        const aI = LI.getPlayerName(),
+          KI = !eI && null !== II && "lowerCaseName" in II && "" !== aI && II.lowerCaseName === aI.toLowerCase(),
+          SI = (0, AI.useMemo)((() => ({
+            name: aI
+          })), [aI]);
+        (0, AI.useEffect)((() => {
+          KI && (null === IL || void 0 === IL || IL.prefetch(LI, SI))
+        }), [KI, LI]);
+        const fI = null !== (XI = LI.getPlayerCosmetics().nameColour) && void 0 !== XI ? XI : kI.c,
+          GI = (0, AI.useMemo)((() => {
+            const II = LI.getPlayerRanks();
             return {
-              name: UF,
-              ranks: FF,
-              nameColour: (0, dF.Yb)(FF, uF)
+              name: aI,
+              ranks: II,
+              nameColour: (0, oI.ec)(II, fI)
             }
-          }), [LF, UF, uF]);
+          }), [LI, aI, fI]);
         return {
-          isOwnPath: ZF,
-          ownNamePlayer: HF,
-          ownAchievementsPlayer: pF
+          isOwnPath: KI,
+          ownNamePlayer: GI,
+          ownAchievementsPlayer: SI
         }
-      }(hF, sF, SF);
-      (0, EF.useEffect)((() => {
-        var FF, LF;
-        if (SF) return;
-        if (!hF) return void VL({
+      }(iI, YI, rI);
+      (0, AI.useEffect)((() => {
+        var II, LI;
+        if (rI) return;
+        if (!iI) return void XL({
           status: "notFound",
-          playerKey: BF
+          playerKey: EI
         });
-        const yF = "urlId" in hF && (null === (FF = YF.current) || void 0 === FF ? void 0 : FF.urlId) === hF.urlId && xF.current === sF;
-        if (yF && TF.current) return;
-        const EF = yF ? null : vF.b.peek(sF, hF);
-        let VF = !1;
-        const UF = FF => "loaded" === FF.status && (FF.playerKey === BF || "urlId" in hF && FF.profile.urlId === hF.urlId);
-        EF ? (xF.current = sF, TF.current = !1, VL({
+        const eI = "urlId" in iI && (null === (II = gI.current) || void 0 === II ? void 0 : II.urlId) === iI.urlId && PI.current === YI;
+        if (eI && bI.current) return;
+        const AI = eI ? null : hI.c.peek(YI, iI);
+        let XI = !1;
+        const aI = II => "loaded" === II.status && (II.playerKey === EI || "urlId" in iI && II.profile.urlId === iI.urlId);
+        AI ? (PI.current = YI, bI.current = !1, XL({
           status: "loaded",
-          profile: EF,
-          playerKey: BF
-        }), vF.b.invalidate(hF)) : VL((FF => UF(FF) ? FF : {
+          profile: AI,
+          playerKey: EI
+        }), hI.c.invalidate(iI)) : XL((II => aI(II) ? II : {
           status: "loading"
         }));
-        return (null !== (LF = (0, uF.d)(sF, hF)) && void 0 !== LF ? LF : (0, pF.d)(sF, hF)).then((FF => {
-          VF || ("loaded" === FF.status && (xF.current = sF, TF.current = !0), VL((LF => "failed" === FF.status && UF(LF) ? LF : {
-            ...FF,
-            playerKey: BF
+        return (null !== (LI = (0, fI.g)(YI, iI)) && void 0 !== LI ? LI : (0, SI.g)(YI, iI)).then((II => {
+          XI || ("loaded" === II.status && (PI.current = YI, bI.current = !0), XL((LI => "failed" === II.status && aI(LI) ? LI : {
+            ...II,
+            playerKey: EI
           })))
         })), () => {
-          VF = !0
+          XI = !0
         }
-      }), [SF, BF, sF, UL]);
-      const rL = "loading" === EL.status || EL.playerKey === BF || "loaded" === EL.status && !!hF && "urlId" in hF && EL.profile.urlId === hF.urlId ? EL : {
+      }), [rI, EI, YI, aL]);
+      const yL = "loading" === AL.status || AL.playerKey === EI || "loaded" === AL.status && !!iI && "urlId" in iI && AL.profile.urlId === iI.urlId ? AL : {
           status: "loading"
         },
-        AL = "loaded" === rL.status ? rL.profile : null,
-        CL = "loading" === rL.status ? null : (0, pF.c)(rL),
-        JL = null !== AL && void 0 !== AL && AL.urlId ? (0, UF.g)({
-          urlId: AL.urlId,
-          name: AL.player.name
+        TL = "loaded" === yL.status ? yL.profile : null,
+        HL = "loading" === yL.status ? null : (0, SI.d)(yL),
+        vL = null !== TL && void 0 !== TL && TL.urlId ? (0, aI.h)({
+          urlId: TL.urlId,
+          name: TL.player.name
         }) : null;
-      (0, NF.h)(JL);
-      const GL = null !== AL && void 0 !== AL && AL.player.cosmetics.profileEffect ? MF.g[AL.player.cosmetics.profileEffect] : void 0,
-        eL = null !== AL && !SF && sF.getPlayerName().toLowerCase() === AL.player.name.toLowerCase(),
-        bL = (0, WF.e)(null === AL || void 0 === AL ? void 0 : AL.player.name),
-        vL = eL || uL;
-      YF.current = AL;
-      const QL = (0, EF.useCallback)((() => {
-          if (!hF) return Promise.resolve(!1);
-          vF.b.invalidate(hF);
-          const FF = vF.b.get(sF, hF).then((LF => {
-            const yF = LL.current;
-            return yF && yF !== FF ? yF : oF.current === BF && (TF.current = !0, VL({
+      (0, uI.e)(vL);
+      const cL = null !== TL && void 0 !== TL && TL.player.cosmetics.profileEffect ? zI.c[TL.player.cosmetics.profileEffect] : void 0,
+        JL = null !== TL && !rI && YI.getPlayerName().toLowerCase() === TL.player.name.toLowerCase(),
+        BL = (0, NI.d)(null === TL || void 0 === TL ? void 0 : TL.player.name),
+        hL = JL || fL;
+      gI.current = TL;
+      const pL = (0, AI.useCallback)((() => {
+          if (!iI) return Promise.resolve(!1);
+          hI.c.invalidate(iI);
+          const II = hI.c.get(YI, iI).then((LI => {
+            const eI = LL.current;
+            return eI && eI !== II ? eI : xI.current === EI && (bI.current = !0, XL({
               status: "loaded",
-              profile: LF,
-              playerKey: BF
+              profile: LI,
+              playerKey: EI
             }), !0)
-          })).catch((LF => {
-            console.error("Failed to refresh user profile", LF);
-            const yF = LL.current;
-            return !(!yF || yF === FF) && yF
+          })).catch((LI => {
+            console.error("Failed to refresh user profile", LI);
+            const eI = LL.current;
+            return !(!eI || eI === II) && eI
           }));
-          return LL.current = FF, FF
-        }), [BF, sF]),
-        ML = (0, EF.useMemo)((() => function(FF) {
-          return null !== FF && void 0 !== FF && FF.privacy ? FF.privacy : void 0 === (null === FF || void 0 === FF ? void 0 : FF.playDaysVisibility) ? null : {
-            playDays: FF.playDaysVisibility
+          return LL.current = II, II
+        }), [EI, YI]),
+        zL = (0, AI.useMemo)((() => function(II) {
+          return null !== II && void 0 !== II && II.privacy ? II.privacy : void 0 === (null === II || void 0 === II ? void 0 : II.playDaysVisibility) ? null : {
+            playDays: II.playDaysVisibility
           }
-        }(AL)), [AL]),
-        wL = (0, DF.k)(sF, vL ? DF.i : bL && null !== (FF = null === AL || void 0 === AL ? void 0 : AL.urlId) && void 0 !== FF ? FF : null),
-        aL = wL.refetch,
-        RL = (0, EF.useCallback)((FF => ("playDays" !== FF && "timePlayed" !== FF || aL(), QL())), [QL, aL]),
-        qL = function(FF, LF, yF, VF) {
+        }(TL)), [TL]),
+        dL = (0, MI.h)(YI, hL ? MI.f : BL && null !== (II = null === TL || void 0 === TL ? void 0 : TL.urlId) && void 0 !== II ? II : null),
+        CL = dL.refetch,
+        wL = (0, AI.useCallback)((II => ("playDays" !== II && "timePlayed" !== II || CL(), pL())), [pL, CL]),
+        mL = function(II, LI, eI, XI) {
           const {
-            picks: UF,
-            setPick: ZF
-          } = (0, nF.c)(FF, LF, IF, VF, "Failed to set profile visibility");
+            picks: aI,
+            setPick: KI
+          } = (0, DI.d)(II, LI, OI, XI, "Failed to set profile visibility");
           return {
-            privacy: (0, EF.useMemo)((() => null === yF ? null : {
-              ...yF,
-              ...UF
-            }), [yF, UF]),
-            setVisibility: ZF
+            privacy: (0, AI.useMemo)((() => null === eI ? null : {
+              ...eI,
+              ...aI
+            }), [eI, aI]),
+            setVisibility: KI
           }
-        }(sF, null !== (LF = null === AL || void 0 === AL ? void 0 : AL.player.name) && void 0 !== LF ? LF : null, ML, RL),
-        gL = function(FF) {
+        }(YI, null !== (LI = null === TL || void 0 === TL ? void 0 : TL.player.name) && void 0 !== LI ? LI : null, zL, wL),
+        UL = function(II) {
           const {
-            userContext: LF,
-            isUserContextUpdating: yF
-          } = (0, CF.e)(), EF = (0, OF.g)({
-            enabled: FF && !yF
+            userContext: LI,
+            isUserContextUpdating: eI
+          } = (0, HI.d)(), AI = (0, qI.e)({
+            enabled: II && !eI
           });
-          return FF && null !== EF ? LF.isLoggedIn() ? EF.length > 0 ? "quiet" : cF.featureFlags.useLogin ? "quietSignOutOnly" : null : EF.length > 0 ? "prominent" : null : null
-        }(vL),
+          return II && null !== AI ? LI.isLoggedIn() ? AI.length > 0 ? "quiet" : jI.featureFlags.useLogin ? "quietSignOutOnly" : null : AI.length > 0 ? "prominent" : null : null
+        }(hL),
         {
-          isEditingName: fL,
-          startEditingName: tL,
-          stopEditingName: XL,
-          onOwnNameChanged: kL
-        } = function(FF, LF, yF, VF) {
-          const ZF = (0, yL.useNavigatePreserveSearch)(),
-            [pF, uF] = (0, EF.useState)(!1),
-            HF = (0, EF.useRef)(null);
-          return (0, EF.useEffect)((() => {
-            uF(!1)
-          }), [FF]), {
-            isEditingName: pF,
-            startEditingName: (0, EF.useCallback)((FF => {
-              HF.current = FF, uF(!0)
+          isEditingName: sL,
+          startEditingName: WL,
+          stopEditingName: FL,
+          onOwnNameChanged: lL
+        } = function(II, LI, eI, XI) {
+          const KI = (0, eL.useNavigatePreserveSearch)(),
+            [SI, fI] = (0, AI.useState)(!1),
+            GI = (0, AI.useRef)(null);
+          return (0, AI.useEffect)((() => {
+            fI(!1)
+          }), [II]), {
+            isEditingName: SI,
+            startEditingName: (0, AI.useCallback)((II => {
+              GI.current = II, fI(!0)
             }), []),
-            stopEditingName: (0, EF.useCallback)((() => {
-              uF(!1)
+            stopEditingName: (0, AI.useCallback)((() => {
+              fI(!1)
             }), []),
-            onOwnNameChanged: (0, EF.useCallback)((FF => {
-              var EF;
-              const pF = HF.current;
-              HF.current = null;
-              const NF = null !== pF && (null === (EF = LF.current) || void 0 === EF ? void 0 : EF.player.name) === pF.player.name && LF.current.urlId === pF.urlId;
-              (0, Hy.unstable_batchedUpdates)((() => {
-                uF(!1), NF && pF.urlId && yF((LF => "loaded" !== LF.status || LF.profile.urlId !== pF.urlId ? LF : {
-                  ...LF,
+            onOwnNameChanged: (0, AI.useCallback)((II => {
+              var AI;
+              const SI = GI.current;
+              GI.current = null;
+              const uI = null !== SI && (null === (AI = LI.current) || void 0 === AI ? void 0 : AI.player.name) === SI.player.name && LI.current.urlId === SI.urlId;
+              (0, Ge.unstable_batchedUpdates)((() => {
+                fI(!1), uI && SI.urlId && eI((LI => "loaded" !== LI.status || LI.profile.urlId !== SI.urlId ? LI : {
+                  ...LI,
                   profile: {
-                    ...LF.profile,
+                    ...LI.profile,
                     player: {
-                      ...LF.profile.player,
-                      name: FF
+                      ...LI.profile.player,
+                      name: II
                     }
                   }
                 }))
-              })), NF && (pF.urlId ? VF() : ZF((0, UF.g)({
-                name: FF
+              })), uI && (SI.urlId ? XI() : KI((0, aI.h)({
+                name: II
               }), {
                 replace: !0
               }))
-            }), [VF, LF, yF])
+            }), [XI, LI, eI])
           }
-        }(BF, YF, VL, QL);
-      ! function(FF, LF, yF, VF, ZF) {
-        const pF = (0, yL.useNavigatePreserveSearch)(),
-          uF = (0, EF.useRef)(null);
-        (0, EF.useEffect)((() => {
-          if (ZF || !FF) return;
-          if (LF) return void(uF.current = {
-            playerKey: yF,
-            userContext: VF
+        }(EI, gI, XL, pL);
+      ! function(II, LI, eI, XI, KI) {
+        const SI = (0, eL.useNavigatePreserveSearch)(),
+          fI = (0, AI.useRef)(null);
+        (0, AI.useEffect)((() => {
+          if (KI || !II) return;
+          if (LI) return void(fI.current = {
+            playerKey: eI,
+            userContext: XI
           });
-          const EF = uF.current;
-          if (uF.current = null, (null === EF || void 0 === EF ? void 0 : EF.playerKey) !== yF || EF.userContext === VF) return;
-          const HF = VF.getPlayerName();
-          HF ? pF((0, UF.g)({
-            name: HF
+          const AI = fI.current;
+          if (fI.current = null, (null === AI || void 0 === AI ? void 0 : AI.playerKey) !== eI || AI.userContext === XI) return;
+          const GI = XI.getPlayerName();
+          GI ? SI((0, aI.h)({
+            name: GI
           }), {
             replace: !0
-          }) : (0, yL.navigateToHomePage)()
-        }), [ZF, FF, LF, yF, VF])
-      }(AL, eL, BF, sF, SF), (0, mF.b)((() => {
-        fL ? XL() : (0, QF.h)()
+          }) : (0, eL.navigateToHomePage)()
+        }), [KI, II, LI, eI, XI])
+      }(TL, JL, EI, YI, rI), (0, QI.e)((() => {
+        sL ? FL() : (0, pI.j)()
       }));
-      const PL = (0, EF.useRef)(!1);
-      (0, EF.useEffect)((() => {
-        PL.current = (0, rF.g)(PF.state) || PL.current && (0, NF.d)(PF.state)
-      }), [PF.key]);
-      const nL = !(0, NF.c)(JL, PF.pathname);
-      (0, EF.useEffect)((() => {
-        PL.current && AL && eL && nL && (PL.current = !1, tL(AL))
-      }), [AL, eL, nL, BF, tL]), (0, kF.g)(eL ? AL : null, sF, QL);
-      const IL = (0, XF.i)().version;
-      (0, EF.useEffect)((() => {
-        IL > 0 && eL && QL()
-      }), [IL]);
-      const DL = "loading" === rL.status && uL,
-        WL = sF.getPlayerCosmetics(),
-        KL = (0, EF.useRef)(null);
-      KL.current = DL ? WL : null;
-      const cL = AL ? AL.player.cosmetics : WL,
-        mL = function(FF, LF, yF, VF) {
-          const UF = (0, EF.useCallback)((() => {
-            var FF, EF, UF;
-            const ZF = null !== (FF = null === (EF = LF.current) || void 0 === EF ? void 0 : EF.player.cosmetics) && void 0 !== FF ? FF : null === VF || void 0 === VF ? void 0 : VF.current;
-            return !(!ZF || null === (UF = yF.current) || void 0 === UF || !UF.isReady()) && (yF.current.setAllCosmetics(ZF), !0)
-          }), [LF, yF, VF]);
-          return (0, EF.useEffect)((() => {
-            if (!FF) return;
-            let LF, yF = !1;
-            const EF = () => {
-              yF || UF() || (LF = setTimeout(EF, 100))
+      const nL = (0, AI.useRef)(!1);
+      (0, AI.useEffect)((() => {
+        nL.current = (0, yI.g)(nI.state) || nL.current && (0, uI.c)(nI.state)
+      }), [nI.key]);
+      const DL = !(0, uI.b)(vL, nI.pathname);
+      (0, AI.useEffect)((() => {
+        nL.current && TL && JL && DL && (nL.current = !1, WL(TL))
+      }), [TL, JL, DL, EI, WL]), (0, lI.h)(JL ? TL : null, YI, pL);
+      const OL = (0, FI.p)().version;
+      (0, AI.useEffect)((() => {
+        OL > 0 && JL && pL()
+      }), [OL]);
+      const ML = "loading" === yL.status && fL,
+        NL = YI.getPlayerCosmetics(),
+        ZL = (0, AI.useRef)(null);
+      ZL.current = ML ? NL : null;
+      const jL = TL ? TL.player.cosmetics : NL,
+        QL = function(II, LI, eI, XI) {
+          const aI = (0, AI.useCallback)((() => {
+            var II, AI, aI;
+            const KI = null !== (II = null === (AI = LI.current) || void 0 === AI ? void 0 : AI.player.cosmetics) && void 0 !== II ? II : null === XI || void 0 === XI ? void 0 : XI.current;
+            return !(!KI || null === (aI = eI.current) || void 0 === aI || !aI.isReady()) && (eI.current.setAllCosmetics(KI), !0)
+          }), [LI, eI, XI]);
+          return (0, AI.useEffect)((() => {
+            if (!II) return;
+            let LI, eI = !1;
+            const AI = () => {
+              eI || aI() || (LI = setTimeout(AI, 100))
             };
-            return EF(), () => {
-              yF = !0, clearTimeout(LF)
+            return AI(), () => {
+              eI = !0, clearTimeout(LI)
             }
-          }), [FF, UF]), UF
-        }(AL, YF, jF, KL),
-        hL = (0, EF.useMemo)((() => hF && !SF ? (0, sL.c)(sF, hF, eL) : null), [BF, sF, SF, eL]);
-      return (0, fF.jsxs)("div", {
-        className: aF()("PlayerProfile", {
-          PlayerProfilePortrait: RF,
-          PlayerProfileContinued: pL
+          }), [II, aI]), aI
+        }(TL, gI, tI, ZL),
+        iL = (0, AI.useMemo)((() => iI && !rI ? (0, YL.d)(YI, iI, JL) : null), [EI, YI, rI, JL]);
+      return (0, sI.jsxs)("div", {
+        className: CI()("PlayerProfile", {
+          PlayerProfilePortrait: wI,
+          PlayerProfileContinued: SL
         }),
-        children: [CL && (0, fF.jsx)(ZF.c, {
-          meta: CL
-        }), (0, fF.jsx)(QF.c, {
-          effect: GL && (0, fF.jsx)(GL, {}),
-          children: AL && !SF && !eL && cF.featureFlags.useSocialFeatures && (0, fF.jsx)("div", {
+        children: [HL && (0, sI.jsx)(KI.b, {
+          meta: HL
+        }), (0, sI.jsx)(pI.c, {
+          effect: cL && (0, sI.jsx)(cL, {}),
+          children: TL && !rI && !JL && jI.featureFlags.useSocialFeatures && (0, sI.jsx)("div", {
             className: "PlayerProfileExclusionActions",
-            children: (0, fF.jsx)(KF.d, {
-              playerName: AL.player.name,
+            children: (0, sI.jsx)(ZI.d, {
+              playerName: TL.player.name,
               className: "SmallTextLight"
             })
           })
-        }), "loading" === rL.status && !DL && (0, fF.jsx)("div", {
+        }), "loading" === yL.status && !ML && (0, sI.jsx)("div", {
           className: "PlayerProfileCentredMessage",
-          children: (0, fF.jsx)(eF.c, {})
-        }), ("notFound" === rL.status || "failed" === rL.status) && (0, fF.jsx)(tF, {
-          status: rL.status,
-          shownName: null !== gF && void 0 !== gF ? gF : qF,
+          children: (0, sI.jsx)(JI.e, {})
+        }), ("notFound" === yL.status || "failed" === yL.status) && (0, sI.jsx)(WI, {
+          status: yL.status,
+          shownName: null !== UI && void 0 !== UI ? UI : mI,
           onRetry: () => {
-            ZL((FF => FF + 1))
+            KL((II => II + 1))
           }
-        }), (AL || DL) && (0, fF.jsxs)("div", {
-          className: aF()("PlayerProfileContent", {
-            PlayerProfileContentTopAligned: null !== FL
+        }), (TL || ML) && (0, sI.jsxs)("div", {
+          className: CI()("PlayerProfileContent", {
+            PlayerProfileContentTopAligned: null !== IL
           }),
-          children: [(0, fF.jsxs)("div", {
+          children: [(0, sI.jsxs)("div", {
             className: "PlayerProfileLeft",
-            children: [(eL || !AL) && (0, fF.jsx)(zF, {
-              player: null !== (yF = null === AL || void 0 === AL ? void 0 : AL.player) && void 0 !== yF ? yF : HL,
-              isEditing: null !== AL && fL,
-              onEdit: AL ? () => {
-                tL(AL)
+            children: [(JL || !TL) && (0, sI.jsx)(VI, {
+              player: null !== (eI = null === TL || void 0 === TL ? void 0 : TL.player) && void 0 !== eI ? eI : GL,
+              isEditing: null !== TL && sL,
+              onEdit: TL ? () => {
+                WL(TL)
               } : void 0,
-              onClose: XL,
-              onRenamed: kL
-            }), AL && !eL && (0, fF.jsx)("div", {
+              onClose: FL,
+              onRenamed: lL
+            }), TL && !JL && (0, sI.jsx)("div", {
               className: "PlayerProfileName FullyFancyText",
-              children: (0, fF.jsx)(JF.b, {
-                text: (0, GF.l)(AL.player.ranks, AL.player.name, AL.player.nameColour),
-                friendBadgeFor: bL ? AL.player.name : void 0
+              children: (0, sI.jsx)(vI.b, {
+                text: (0, cI.l)(TL.player.ranks, TL.player.name, TL.player.nameColour),
+                friendBadgeFor: BL ? TL.player.name : void 0
               })
-            }), (0, fF.jsx)("div", {
-              className: aF()("PlayerProfileModel", {
-                PlayerProfileModelWide: "back_none" !== (null !== (wF = cL.back) && void 0 !== wF ? wF : "back_none")
+            }), (0, sI.jsx)("div", {
+              className: CI()("PlayerProfileModel", {
+                PlayerProfileModelWide: "back_none" !== (null !== (dI = jL.back) && void 0 !== dI ? dI : "back_none")
               }),
-              children: (0, fF.jsx)(bF.b, {
-                ref: jF,
-                loadingOutfit: cL,
+              children: (0, sI.jsx)(BI.c, {
+                ref: tI,
+                loadingOutfit: jL,
                 onReady: () => {
-                  mL()
+                  QL()
                 }
               })
-            }), eL && (0, fF.jsx)(lF, {
-              previewRef: jF,
+            }), JL && (0, sI.jsx)(RI, {
+              previewRef: tI,
               onClosed: () => {
-                QL()
+                pL()
               }
             })]
-          }), (0, fF.jsx)(uy, {
-            profile: AL,
-            isOwnProfile: eL,
-            userContext: sF,
-            loginMode: gL,
-            ownPrivacy: qL,
-            friendsFeed: wL,
-            ownAchievementsPlayer: NL,
-            refetchProfile: QL,
-            matchHistorySource: hL
+          }), (0, sI.jsx)(fe, {
+            profile: TL,
+            isOwnProfile: JL,
+            userContext: YI,
+            loginMode: UL,
+            ownPrivacy: mL,
+            friendsFeed: dL,
+            ownAchievementsPlayer: uL,
+            refetchProfile: pL,
+            matchHistorySource: iL
           })]
         })]
       })
     }
   },
-  10205: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => CF,
-      h: () => GF,
-      l: () => JF
+  10020: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => HI,
+      e: () => cI,
+      g: () => vI
     });
-    yF(10084);
-    var EF = yF(70),
-      VF = yF(10183),
-      UF = yF(1469),
-      ZF = yF(1789),
-      pF = yF(1965),
-      uF = yF(1936),
-      HF = yF(1824),
-      NF = yF(10172),
-      rF = yF(10166),
-      AF = yF(1343);
+    eI(9900);
+    var AI = eI(73),
+      XI = eI(9996),
+      aI = eI(1438),
+      KI = eI(1736),
+      SI = eI(1887),
+      fI = eI(1853),
+      GI = eI(1771),
+      uI = eI(9979),
+      yI = eI(9974),
+      TI = eI(1336);
 
-    function CF(FF) {
+    function HI(II) {
       let {
-        clips: LF,
-        saver: yF,
-        goTo: ZF,
-        openFullList: uF
-      } = FF;
+        clips: LI,
+        saver: eI,
+        goTo: KI,
+        openFullList: fI
+      } = II;
       const {
-        t: HF
-      } = (0, UF.H)(), [NF, rF] = (0, EF.useState)(!1), CF = JF(LF);
-      if (0 === CF.length) return null;
-      const eF = CF.length > VF.f && !NF;
-      return (0, AF.jsxs)("div", {
+        t: GI
+      } = (0, aI.C)(), [uI, yI] = (0, AI.useState)(!1), HI = vI(LI);
+      if (0 === HI.length) return null;
+      const JI = HI.length > XI.c && !uI;
+      return (0, TI.jsxs)("div", {
         className: "ProfileMatchList PlayerProfileSavedMatches",
-        children: [(0, AF.jsx)("div", {
+        children: [(0, TI.jsx)("div", {
           className: "ProfileMatchListTitle SmallTextBold",
-          children: HF("matchHistory:savedMatches")
-        }), (0, AF.jsx)(GF, {
-          clips: eF ? CF.slice(0, VF.f) : CF,
-          saver: yF,
-          goTo: ZF
-        }), eF && (0, AF.jsx)("button", {
+          children: GI("matchHistory:savedMatches")
+        }), (0, TI.jsx)(cI, {
+          clips: JI ? HI.slice(0, XI.c) : HI,
+          saver: eI,
+          goTo: KI
+        }), JI && (0, TI.jsx)("button", {
           type: "button",
           className: "ProfileMatchListSeeMore SmallTextBold",
           onClick: () => {
-            null === uF ? rF(!0) : uF()
+            null === fI ? yI(!0) : fI()
           },
-          ...(0, pF.getAnalyticsClickAttributes)({
+          ...(0, SI.getAnalyticsClickAttributes)({
             id: "profile.saved_matches_see_more"
           }),
-          children: HF("matchHistory:seeMore")
+          children: GI("matchHistory:seeMore")
         })]
       })
     }
 
-    function JF(FF) {
+    function vI(II) {
       const {
-        removed: LF
-      } = (0, NF.i)();
-      return FF.filter((FF => !LF.has(FF.key)))
+        removed: LI
+      } = (0, uI.p)();
+      return II.filter((II => !LI.has(II.key)))
     }
 
-    function GF(FF) {
+    function cI(II) {
       let {
-        clips: LF,
-        saver: yF,
-        goTo: VF
-      } = FF;
+        clips: LI,
+        saver: eI,
+        goTo: XI
+      } = II;
       const {
-        t: CF,
-        selectedLanguage: JF
-      } = (0, UF.H)(), [GF, eF] = (0, EF.useState)(new Set), [bF] = (0, EF.useState)(Date.now), vF = (0, UF.q)(JF.code, "homePage:profileTimeAgo");
-      return (0, AF.jsx)("div", {
+        t: HI,
+        selectedLanguage: vI
+      } = (0, aI.C)(), [cI, JI] = (0, AI.useState)(new Set), [BI] = (0, AI.useState)(Date.now), hI = (0, aI.o)(vI.code, "homePage:profileTimeAgo");
+      return (0, TI.jsx)("div", {
         className: "MatchHistoryRows",
-        children: LF.map((FF => {
-          const LF = (0, rF.t)(FF.game);
-          return (0, AF.jsxs)("div", {
+        children: LI.map((II => {
+          const LI = (0, yI.t)(II.game);
+          return (0, TI.jsxs)("div", {
             className: "SavedMatchRow",
-            children: [(0, AF.jsxs)("button", {
+            children: [(0, TI.jsxs)("button", {
               type: "button",
               className: "MatchHistoryRow Result-none",
               onClick: () => {
-                VF((0, rF.B)(FF.key, FF.game))
+                XI((0, yI.x)(II.key, II.game))
               },
-              ...(0, pF.getAnalyticsClickAttributes)({
+              ...(0, SI.getAnalyticsClickAttributes)({
                 id: "profile.watch_saved_match",
-                value: FF.game
+                value: II.game
               }),
-              children: [(0, AF.jsx)(HF.b, {
+              children: [(0, TI.jsx)(GI.d, {
                 name: "play",
                 className: "SavedMatchRowPlay"
-              }), (0, AF.jsxs)("span", {
+              }), (0, TI.jsxs)("span", {
                 className: "MatchHistoryRowMain",
-                children: [(0, AF.jsx)("span", {
+                children: [(0, TI.jsx)("span", {
                   className: "MatchHistoryRowTop",
-                  children: null === LF ? FF.game : CF(LF)
-                }), (0, AF.jsx)("span", {
+                  children: null === LI ? II.game : HI(LI)
+                }), (0, TI.jsx)("span", {
                   className: "MatchHistoryRowInfo SmallTextLight",
-                  children: CF("homePage:profileTimeAgo", {
-                    time: (0, rF.E)(vF, FF.at, bF)
+                  children: HI("homePage:profileTimeAgo", {
+                    time: (0, yI.y)(hI, II.at, BI)
                   })
                 })]
-              }), (0, AF.jsx)("span", {
+              }), (0, TI.jsx)("span", {
                 className: "VisuallyHidden",
-                children: CF("matchHistory:watch")
+                children: HI("matchHistory:watch")
               })]
-            }), null !== yF && (0, AF.jsx)(uF.I, {
+            }), null !== eI && (0, TI.jsx)(fI.N, {
               className: "SavedMatchRowRemove",
-              ariaLabel: CF("matchHistory:removeSaved"),
-              title: CF("matchHistory:removeSaved"),
+              ariaLabel: HI("matchHistory:removeSaved"),
+              title: HI("matchHistory:removeSaved"),
               padDestructive: !0,
-              loading: GF.has(FF.clipId),
+              loading: cI.has(II.clipId),
               onClick: () => {
-                !async function(FF, LF) {
+                !async function(II, LI) {
                   const {
-                    clipId: yF
-                  } = LF;
-                  if (!0 !== await ZF.NotificationProvider.showPromptPopup({
+                    clipId: eI
+                  } = LI;
+                  if (!0 !== await KI.NotificationProvider.showPromptPopup({
                       title: "matchHistory:removeSavedConfirm",
                       confirmText: "matchHistory:removeSaved",
                       cancelText: "general:cancel",
                       tone: "destructive"
                     }).getResult()) return;
-                  eF((FF => new Set([...FF, yF])));
-                  const EF = await FF.remove(yF);
-                  eF((FF => {
-                    const LF = new Set(FF);
-                    return LF.delete(yF), LF
-                  })), EF ? (0, NF.d)(LF.key) : ZF.NotificationProvider.showAlertPopup({
+                  JI((II => new Set([...II, eI])));
+                  const AI = await II.remove(eI);
+                  JI((II => {
+                    const LI = new Set(II);
+                    return LI.delete(eI), LI
+                  })), AI ? (0, uI.f)(LI.key) : KI.NotificationProvider.showAlertPopup({
                     title: "matchHistory:removeSavedFailed",
                     confirmText: "general:ok"
                   })
-                }(yF, FF)
+                }(eI, II)
               },
               analyticsClick: {
                 id: "profile.remove_saved_match",
-                value: FF.game
+                value: II.game
               },
-              children: (0, AF.jsx)(HF.b, {
+              children: (0, TI.jsx)(GI.d, {
                 name: "trash-can"
               })
             })]
-          }, FF.clipId)
+          }, II.clipId)
         }))
       })
     }
   },
-  38960: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => bF
+  38871: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => BI
     });
-    var EF = yF(1302),
-      VF = yF.n(EF),
-      UF = yF(7082),
-      ZF = yF(1469),
-      pF = yF(1824),
-      uF = yF(1936),
-      HF = yF(1984),
-      NF = yF(1789),
-      rF = yF(4400),
-      AF = yF(1546),
-      CF = yF(1343);
-    const JF = {
+    var AI = eI(1309),
+      XI = eI.n(AI),
+      aI = eI(6928),
+      KI = eI(1438),
+      SI = eI(1771),
+      fI = eI(1853),
+      GI = eI(1905),
+      uI = eI(1736),
+      yI = eI(4307),
+      TI = eI(1533),
+      HI = eI(1336);
+    const vI = {
       youtube: {
         icon: "youtube",
         color: "#FF0033",
@@ -1930,534 +1930,534 @@ export const modules = {
       }
     };
 
-    function GF(FF) {
+    function cI(II) {
       let {
-        platform: LF
-      } = FF;
-      const yF = "youtube" === LF;
-      return (0, CF.jsxs)("span", {
-        className: VF()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: yF
+        platform: LI
+      } = II;
+      const eI = "youtube" === LI;
+      return (0, HI.jsxs)("span", {
+        className: XI()("PlayerProfileSocialLinkIcon", {
+          PlayerProfileSocialLinkIconYoutube: eI
         }),
-        children: [yF && (0, CF.jsx)(rF.e, {
+        children: [eI && (0, HI.jsx)(yI.b, {
           variant: "white"
-        }), !yF && (0, CF.jsx)(pF.b, {
-          name: JF[LF].icon,
+        }), !eI && (0, HI.jsx)(SI.d, {
+          name: vI[LI].icon,
           kit: "brands"
         })]
       })
     }
 
-    function eF(FF) {
+    function JI(II) {
       let {
-        platform: LF,
-        link: yF,
-        editable: EF,
-        userContext: VF,
-        onLinksUpdated: rF
-      } = FF;
+        platform: LI,
+        link: eI,
+        editable: AI,
+        userContext: XI,
+        onLinksUpdated: yI
+      } = II;
       const {
-        t: eF
-      } = (0, ZF.H)(), bF = JF[LF];
-      if (!yF && !EF) return null;
+        t: JI
+      } = (0, KI.C)(), BI = vI[LI];
+      if (!eI && !AI) return null;
 
-      function vF() {
-        var FF;
-        if (!VF || !rF) return;
-        NF.NotificationProvider.showInputPopup({
+      function hI() {
+        var II;
+        if (!XI || !yI) return;
+        uI.NotificationProvider.showInputPopup({
           title: "homePage:profileSocialLinkEditTitle",
           textOpts: {
             title: {
-              platform: bF.name
+              platform: BI.name
             }
           },
-          prefixText: UF.w[LF],
+          prefixText: aI.t[LI],
           placeholderText: "playBloxd",
-          initialValue: null !== (FF = null === yF || void 0 === yF ? void 0 : yF.handle) && void 0 !== FF ? FF : "",
+          initialValue: null !== (II = null === eI || void 0 === eI ? void 0 : eI.handle) && void 0 !== II ? II : "",
           maxLength: 30,
           submitText: "general:save",
-          secondaryButtonText: yF ? "general:remove" : void 0
-        }).getResult().then((async FF => {
-          if ("notificationTornDown" !== FF && null !== FF) try {
-            "submit" === FF.type ? await HF.b.setSocialLink(VF, LF, FF.value) : await HF.b.clearSocialLink(VF, LF), rF()
-          } catch (yF) {
-            console.error("Failed to update social link", yF), NF.NotificationProvider.showAlertPopup({
-              title: yF.errorMessageForUser,
+          secondaryButtonText: eI ? "general:remove" : void 0
+        }).getResult().then((async II => {
+          if ("notificationTornDown" !== II && null !== II) try {
+            "submit" === II.type ? await GI.b.setSocialLink(XI, LI, II.value) : await GI.b.clearSocialLink(XI, LI), yI()
+          } catch (eI) {
+            console.error("Failed to update social link", eI), uI.NotificationProvider.showAlertPopup({
+              title: eI.errorMessageForUser,
               confirmText: "general:ok"
             })
           }
         }))
       }
-      if (yF) {
-        const FF = `@${yF.handle}`;
-        return (0, CF.jsxs)(AF.d, {
+      if (eI) {
+        const II = `@${eI.handle}`;
+        return (0, HI.jsxs)(TI.b, {
           as: "a",
           level: 3,
           interactive: !0,
           className: "PlayerProfileSocialLink",
           style: {
-            "--boxBackground": bF.color
+            "--boxBackground": BI.color
           },
-          href: yF.profileUrl,
+          href: eI.profileUrl,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: [(0, CF.jsxs)("div", {
+          children: [(0, HI.jsxs)("div", {
             className: "PlayerProfileSocialLinkMain",
-            children: [(0, CF.jsx)(GF, {
-              platform: LF
-            }), (0, CF.jsx)("span", {
+            children: [(0, HI.jsx)(cI, {
+              platform: LI
+            }), (0, HI.jsx)("span", {
               className: "PlayerProfileSocialLinkText",
-              children: (0, CF.jsx)("span", {
+              children: (0, HI.jsx)("span", {
                 className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: FF
+                children: II
               })
             })]
-          }), EF && (0, CF.jsx)(AF.d, {
+          }), AI && (0, HI.jsx)(TI.b, {
             as: "button",
             level: 3,
             type: "button",
             className: "PlayerProfileSocialLinkEditButton",
-            ...(0, uF.cb)({
+            ...(0, fI.fb)({
               stopPropagation: !0
             }),
-            onClick: FF => {
-              FF.stopPropagation(), FF.preventDefault(), vF()
+            onClick: II => {
+              II.stopPropagation(), II.preventDefault(), hI()
             },
-            children: (0, CF.jsx)(pF.b, {
+            children: (0, HI.jsx)(SI.d, {
               name: "pen-to-square"
             })
-          }), !EF && (0, CF.jsx)("span", {
+          }), !AI && (0, HI.jsx)("span", {
             className: "PlayerProfileSocialLinkArrow",
-            children: (0, CF.jsx)(pF.b, {
+            children: (0, HI.jsx)(SI.d, {
               name: "arrow-up-right-from-square"
             })
           })]
         })
       }
-      return (0, CF.jsxs)(AF.d, {
+      return (0, HI.jsxs)(TI.b, {
         as: "button",
         level: 3,
         interactive: !0,
         type: "button",
         className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
         style: {
-          "--boxBackground": bF.color
+          "--boxBackground": BI.color
         },
-        ...(0, uF.cb)(),
+        ...(0, fI.fb)(),
         onClick: () => {
-          vF()
+          hI()
         },
-        children: [(0, CF.jsx)(GF, {
-          platform: LF
-        }), (0, CF.jsxs)("span", {
+        children: [(0, HI.jsx)(cI, {
+          platform: LI
+        }), (0, HI.jsxs)("span", {
           className: "PlayerProfileSocialLinkText",
-          children: [(0, CF.jsx)("span", {
+          children: [(0, HI.jsx)("span", {
             className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: bF.name
-          }), (0, CF.jsx)("span", {
+            children: BI.name
+          }), (0, HI.jsx)("span", {
             className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: eF("homePage:profileSocialLinkAdd")
+            children: JI("homePage:profileSocialLinkAdd")
           })]
-        }), (0, CF.jsx)(AF.d, {
+        }), (0, HI.jsx)(TI.b, {
           as: "span",
           level: 3,
           className: "PlayerProfileSocialLinkEditButton",
-          children: (0, CF.jsx)(pF.b, {
+          children: (0, HI.jsx)(SI.d, {
             name: "pen-to-square"
           })
         })]
       })
     }
 
-    function bF(FF) {
+    function BI(II) {
       let {
-        socialLinks: LF,
-        editable: yF = !1,
-        userContext: EF,
-        onLinksUpdated: VF
-      } = FF;
-      if (!yF && 0 === LF.length) return null;
-      const ZF = new Map(LF.map((FF => [FF.platform, FF]))),
-        pF = yF ? UF.t : LF.map((FF => FF.platform));
-      return (0, CF.jsx)("div", {
+        socialLinks: LI,
+        editable: eI = !1,
+        userContext: AI,
+        onLinksUpdated: XI
+      } = II;
+      if (!eI && 0 === LI.length) return null;
+      const KI = new Map(LI.map((II => [II.platform, II]))),
+        SI = eI ? aI.r : LI.map((II => II.platform));
+      return (0, HI.jsx)("div", {
         className: "PlayerProfileSocialLinks",
-        children: (0, CF.jsx)("div", {
+        children: (0, HI.jsx)("div", {
           className: "PlayerProfileSocialLinksList",
-          children: pF.map((FF => (0, CF.jsx)(eF, {
-            platform: FF,
-            link: ZF.get(FF),
-            editable: yF,
-            userContext: EF,
-            onLinksUpdated: VF
-          }, FF)))
+          children: SI.map((II => (0, HI.jsx)(JI, {
+            platform: II,
+            link: KI.get(II),
+            editable: eI,
+            userContext: AI,
+            onLinksUpdated: XI
+          }, II)))
         })
       })
     }
   },
-  10058: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => ZF,
-      i: () => pF,
-      k: () => HF
+  9880: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI,
+      f: () => SI,
+      h: () => GI
     });
-    var EF = yF(70),
-      VF = yF(1984),
-      UF = yF(10063);
+    var AI = eI(73),
+      XI = eI(1905),
+      aI = eI(9884);
 
-    function ZF() {
-      return yF.e(184).then((() => yF(43979)))
+    function KI() {
+      return eI.e(184).then((() => eI(43807)))
     }
-    const pF = "own";
+    const SI = "own";
 
-    function uF(FF, LF, yF) {
-      return VF.b.setFriendsFeedPrivacy(FF, LF, yF)
+    function fI(II, LI, eI) {
+      return XI.b.setFriendsFeedPrivacy(II, LI, eI)
     }
 
-    function HF(FF, LF) {
-      var yF;
-      const [HF, NF] = (0, EF.useState)(null), [rF, AF] = (0, EF.useState)(null), CF = (0, EF.useRef)({
-        userContext: FF,
-        target: LF
+    function GI(II, LI) {
+      var eI;
+      const [GI, uI] = (0, AI.useState)(null), [yI, TI] = (0, AI.useState)(null), HI = (0, AI.useRef)({
+        userContext: II,
+        target: LI
       });
-      CF.current = {
-        userContext: FF,
-        target: LF
+      HI.current = {
+        userContext: II,
+        target: LI
       };
-      const JF = (0, EF.useRef)(0),
-        GF = (0, EF.useCallback)(((FF, LF) => {
-          const yF = () => CF.current.userContext === FF && CF.current.target === LF;
-          if (!yF()) return Promise.resolve(!1);
-          const EF = ++JF.current;
-          return AF(null), VF.b.getFriendsFeed(FF, LF === pF ? null : LF).then((VF => {
-            if (EF !== JF.current || !yF()) return !1;
-            const UF = null === VF.ffEntries ? null : {
-              entries: VF.ffEntries,
-              players: VF.ffPlayers,
-              isOwn: LF === pF,
-              viewerName: FF.getPlayerName(),
+      const vI = (0, AI.useRef)(0),
+        cI = (0, AI.useCallback)(((II, LI) => {
+          const eI = () => HI.current.userContext === II && HI.current.target === LI;
+          if (!eI()) return Promise.resolve(!1);
+          const AI = ++vI.current;
+          return TI(null), XI.b.getFriendsFeed(II, LI === SI ? null : LI).then((XI => {
+            if (AI !== vI.current || !eI()) return !1;
+            const aI = null === XI.ffEntries ? null : {
+              entries: XI.ffEntries,
+              players: XI.ffPlayers,
+              isOwn: LI === SI,
+              viewerName: II.getPlayerName(),
               fetchedAt: Date.now()
             };
-            return NF({
-              userContext: FF,
-              target: LF,
-              feed: UF,
-              privacy: VF.ffPrivacy
-            }), AF(null), !0
-          }), (VF => (console.error("Failed to get the friends feed", VF), EF === JF.current && yF() && AF({
-            userContext: FF,
-            target: LF
+            return uI({
+              userContext: II,
+              target: LI,
+              feed: aI,
+              privacy: XI.ffPrivacy
+            }), TI(null), !0
+          }), (XI => (console.error("Failed to get the friends feed", XI), AI === vI.current && eI() && TI({
+            userContext: II,
+            target: LI
           }), !1)))
         }), []),
-        eF = (0, EF.useCallback)((() => {
-          JF.current++
+        JI = (0, AI.useCallback)((() => {
+          vI.current++
         }), []),
-        bF = (0, EF.useCallback)((() => null === LF ? Promise.resolve(!1) : GF(FF, LF)), [FF, LF, GF]),
+        BI = (0, AI.useCallback)((() => null === LI ? Promise.resolve(!1) : cI(II, LI)), [II, LI, cI]),
         {
-          picks: vF,
-          setPick: QF
-        } = (0, UF.c)(FF, LF, uF, bF, "Failed to set friends feed privacy");
-      (0, EF.useEffect)((() => {
-        if (null !== LF) return ZF(), GF(FF, LF), eF
-      }), [FF, LF, GF, eF]);
-      const MF = (null === HF || void 0 === HF ? void 0 : HF.target) === LF && HF.userContext === FF ? HF : null,
-        wF = (0, EF.useMemo)((() => null !== MF && void 0 !== MF && MF.privacy ? {
-          ...MF.privacy,
-          ...vF
-        } : null), [MF, vF]);
-      let aF = "waiting";
-      return MF ? aF = "answered" : (null === rF || void 0 === rF ? void 0 : rF.target) === LF && rF.userContext === FF && (aF = "failed"), {
-        feed: null !== (yF = null === MF || void 0 === MF ? void 0 : MF.feed) && void 0 !== yF ? yF : null,
-        privacy: wF,
-        answer: aF,
-        setPrivacy: QF,
-        refetch: bF
+          picks: hI,
+          setPick: pI
+        } = (0, aI.d)(II, LI, fI, BI, "Failed to set friends feed privacy");
+      (0, AI.useEffect)((() => {
+        if (null !== LI) return KI(), cI(II, LI), JI
+      }), [II, LI, cI, JI]);
+      const zI = (null === GI || void 0 === GI ? void 0 : GI.target) === LI && GI.userContext === II ? GI : null,
+        dI = (0, AI.useMemo)((() => null !== zI && void 0 !== zI && zI.privacy ? {
+          ...zI.privacy,
+          ...hI
+        } : null), [zI, hI]);
+      let CI = "waiting";
+      return zI ? CI = "answered" : (null === yI || void 0 === yI ? void 0 : yI.target) === LI && yI.userContext === II && (CI = "failed"), {
+        feed: null !== (eI = null === zI || void 0 === zI ? void 0 : zI.feed) && void 0 !== eI ? eI : null,
+        privacy: dI,
+        answer: CI,
+        setPrivacy: pI,
+        refetch: BI
       }
     }
   },
-  10063: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => ZF
+  9884: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI
     });
-    var EF = yF(70),
-      VF = yF(1789);
+    var AI = eI(73),
+      XI = eI(1736);
 
-    function UF(FF, LF, yF) {
-      const EF = {
-        ...FF
+    function aI(II, LI, eI) {
+      const AI = {
+        ...II
       };
-      return EF[LF] = yF, EF
+      return AI[LI] = eI, AI
     }
 
-    function ZF(FF, LF, yF, ZF, pF) {
-      const [uF, HF] = (0, EF.useState)(null), [NF, rF] = (0, EF.useState)(LF);
-      NF !== LF && (rF(LF), HF(null));
-      const AF = (0, EF.useRef)({}),
-        CF = (0, EF.useRef)(0),
-        JF = (0, EF.useRef)(null),
-        GF = (0, EF.useRef)({}),
-        eF = (0, EF.useRef)(!0);
-      (0, EF.useEffect)((() => (eF.current = !0, () => {
-        eF.current = !1
+    function KI(II, LI, eI, KI, SI) {
+      const [fI, GI] = (0, AI.useState)(null), [uI, yI] = (0, AI.useState)(LI);
+      uI !== LI && (yI(LI), GI(null));
+      const TI = (0, AI.useRef)({}),
+        HI = (0, AI.useRef)(0),
+        vI = (0, AI.useRef)(null),
+        cI = (0, AI.useRef)({}),
+        JI = (0, AI.useRef)(!0);
+      (0, AI.useEffect)((() => (JI.current = !0, () => {
+        JI.current = !1
       })), []);
-      const bF = (0, EF.useCallback)(((FF, LF, yF) => {
-          HF((EF => {
-            const VF = (null === EF || void 0 === EF ? void 0 : EF.userContext) === FF ? EF.bySection : {};
+      const BI = (0, AI.useCallback)(((II, LI, eI) => {
+          GI((AI => {
+            const XI = (null === AI || void 0 === AI ? void 0 : AI.userContext) === II ? AI.bySection : {};
             return {
-              userContext: FF,
-              bySection: UF(VF, LF, yF)
+              userContext: II,
+              bySection: aI(XI, LI, eI)
             }
           }))
         }), []),
-        vF = (0, EF.useCallback)(((LF, EF) => {
-          var uF;
-          const HF = ++CF.current;
-          AF.current[LF] = HF, bF(FF, LF, EF);
-          const NF = () => AF.current[LF] === HF;
-          GF.current[LF] = (null !== (uF = GF.current[LF]) && void 0 !== uF ? uF : Promise.resolve()).then((() => yF(FF, LF, EF))).then((() => {
-            var yF;
-            const VF = (null === (yF = JF.current) || void 0 === yF ? void 0 : yF.userContext) === FF ? JF.current.bySection : {};
-            JF.current = {
-              userContext: FF,
-              bySection: UF(VF, LF, EF)
-            }, NF() && ZF(LF)
-          }), (yF => {
-            if (console.error(pF, LF, yF), NF()) {
-              if (eF.current) {
-                bF(FF, LF, (() => {
-                  var yF;
-                  return (null === (yF = JF.current) || void 0 === yF ? void 0 : yF.userContext) === FF ? JF.current.bySection[LF] : void 0
+        hI = (0, AI.useCallback)(((LI, AI) => {
+          var fI;
+          const GI = ++HI.current;
+          TI.current[LI] = GI, BI(II, LI, AI);
+          const uI = () => TI.current[LI] === GI;
+          cI.current[LI] = (null !== (fI = cI.current[LI]) && void 0 !== fI ? fI : Promise.resolve()).then((() => eI(II, LI, AI))).then((() => {
+            var eI;
+            const XI = (null === (eI = vI.current) || void 0 === eI ? void 0 : eI.userContext) === II ? vI.current.bySection : {};
+            vI.current = {
+              userContext: II,
+              bySection: aI(XI, LI, AI)
+            }, uI() && KI(LI)
+          }), (eI => {
+            if (console.error(SI, LI, eI), uI()) {
+              if (JI.current) {
+                BI(II, LI, (() => {
+                  var eI;
+                  return (null === (eI = vI.current) || void 0 === eI ? void 0 : eI.userContext) === II ? vI.current.bySection[LI] : void 0
                 })());
-                const EF = null === yF || void 0 === yF ? void 0 : yF.errorMessageForUser;
-                VF.NotificationProvider.showAlertPopup({
-                  title: null !== EF && void 0 !== EF ? EF : "general:error",
+                const AI = null === eI || void 0 === eI ? void 0 : eI.errorMessageForUser;
+                XI.NotificationProvider.showAlertPopup({
+                  title: null !== AI && void 0 !== AI ? AI : "general:error",
                   confirmText: "general:ok"
                 })
               }
-              ZF(LF).then((yF => {
-                yF && eF.current && NF() && bF(FF, LF, void 0)
+              KI(LI).then((eI => {
+                eI && JI.current && uI() && BI(II, LI, void 0)
               }))
             }
           }))
-        }), [FF, yF, ZF, pF, bF]);
+        }), [II, eI, KI, SI, BI]);
       return {
-        picks: (0, EF.useMemo)((() => {
-          const LF = {},
-            yF = (null === uF || void 0 === uF ? void 0 : uF.userContext) === FF ? uF.bySection : {};
-          for (const FF of Object.keys(yF)) {
-            const EF = yF[FF];
-            void 0 !== EF && (LF[FF] = EF)
+        picks: (0, AI.useMemo)((() => {
+          const LI = {},
+            eI = (null === fI || void 0 === fI ? void 0 : fI.userContext) === II ? fI.bySection : {};
+          for (const II of Object.keys(eI)) {
+            const AI = eI[II];
+            void 0 !== AI && (LI[II] = AI)
           }
-          return LF
-        }), [uF, FF]),
-        setPick: vF
+          return LI
+        }), [fI, II]),
+        setPick: hI
       }
     }
   },
-  9932: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => pF
+  9747: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => SI
     });
-    var EF = yF(70),
-      VF = yF(2014),
-      UF = yF(2639),
-      ZF = yF(1309);
+    var AI = eI(73),
+      XI = eI(1929),
+      aI = eI(2532),
+      KI = eI(1315);
 
-    function pF() {
-      const FF = (0, VF.l)();
-      (0, EF.useEffect)((() => {
-        UF.gameBridge.send("leaveGame", {
+    function SI() {
+      const II = (0, XI.r)();
+      (0, AI.useEffect)((() => {
+        aI.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), ZF.e.close({
+        }), KI.h.close({
           gameState: "landingPage"
         })
-      }), [FF.key])
+      }), [II.key])
     }
   },
-  38949: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => pF,
-      d: () => ZF
+  38864: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => SI,
+      i: () => KI
     });
-    var EF = yF(2639),
-      VF = yF(1984);
-    const UF = new class {
+    var AI = eI(2532),
+      XI = eI(1905);
+    const aI = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = [], this.sends = 0, this.latestSend = new Map, this.unsaved = new Map
       }
-      save(FF, LF) {
-        FF !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = FF;
-        for (const [EF, VF] of LF) this.pending.set(EF, VF);
+      save(II, LI) {
+        II !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = II;
+        for (const [AI, XI] of LI) this.pending.set(AI, XI);
         if (null !== this.timer) return;
-        const yF = this.lastSentAt + 1100 - Date.now();
-        yF <= 0 ? this.send(FF) : (this.timer = setTimeout((() => {
+        const eI = this.lastSentAt + 1100 - Date.now();
+        eI <= 0 ? this.send(II) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), yF), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), eI), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(FF) {
-        const LF = Array.from(this.pending, (FF => {
-          let [LF, yF] = FF;
+      send(II) {
+        const LI = Array.from(this.pending, (II => {
+          let [LI, eI] = II;
           return {
-            SF: LF,
-            lF: yF
+            rI: LI,
+            RI: eI
           }
         }));
         this.pending.clear(), this.lastSentAt = Date.now();
-        const yF = ++this.sends;
+        const eI = ++this.sends;
         for (const {
-            SF: VF
+            rI: XI
           }
-          of LF) this.latestSend.set(VF, yF);
-        const EF = FF => {
+          of LI) this.latestSend.set(XI, eI);
+        const AI = II => {
             for (const {
-                SF: EF
+                rI: AI
               }
-              of LF) this.latestSend.get(EF) === yF && (FF ? this.unsaved.delete(EF) : this.unsaved.set(EF, yF))
+              of LI) this.latestSend.get(AI) === eI && (II ? this.unsaved.delete(AI) : this.unsaved.set(AI, eI))
           },
-          UF = this.heldWaiters;
+          aI = this.heldWaiters;
         this.heldWaiters = [];
-        const ZF = VF.b.updateCosmetics(FF, LF).then((() => (EF(!0), !0)), (FF => (console.error("Failed to update cosmetics", FF), EF(!1), !1))),
-          pF = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([pF, ZF]).then((FF => {
-          let [LF, yF] = FF;
-          return this.sendsInFlight--, LF && yF
-        })), this.inFlight.then((FF => {
-          for (const LF of UF) LF(FF)
+        const KI = XI.b.updateCosmetics(II, LI).then((() => (AI(!0), !0)), (II => (console.error("Failed to update cosmetics", II), AI(!1), !1))),
+          SI = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
+        this.sendsInFlight++, this.inFlight = Promise.all([SI, KI]).then((II => {
+          let [LI, eI] = II;
+          return this.sendsInFlight--, LI && eI
+        })), this.inFlight.then((II => {
+          for (const LI of aI) LI(II)
         }))
       }
       get sendCount() {
         return this.sends
       }
-      failedSince(FF) {
-        return [...this.unsaved.values()].some((LF => LF > FF))
+      failedSince(II) {
+        return [...this.unsaved.values()].some((LI => LI > II))
       }
       whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((FF => {
-          this.heldWaiters.push(FF)
+        return null === this.timer ? this.inFlight : new Promise((II => {
+          this.heldWaiters.push(II)
         }))
       }
     };
 
-    function ZF() {
-      const FF = UF.sendCount;
+    function KI() {
+      const II = aI.sendCount;
       return {
         whenSaved: async () => {
-          const LF = await UF.whenSaved();
-          return UF.failedSince(FF) ? "failed" : LF ? "saved" : "unsaved"
+          const LI = await aI.whenSaved();
+          return aI.failedSince(II) ? "failed" : LI ? "saved" : "unsaved"
         }
       }
     }
 
-    function pF(FF, LF) {
-      for (const [yF, EF] of LF) FF.setPlayerCosmetics(yF, EF);
-      if (null === EF.gameBridge.latest("connectedGame").websocketUrl) UF.save(FF, LF);
+    function SI(II, LI) {
+      for (const [eI, AI] of LI) II.setPlayerCosmetics(eI, AI);
+      if (null === AI.gameBridge.latest("connectedGame").websocketUrl) aI.save(II, LI);
       else
-        for (const [yF, VF] of LF) EF.gameBridge.send("updateMyCosmetic", {
-          SF: yF,
-          lF: VF
+        for (const [eI, XI] of LI) AI.gameBridge.send("updateMyCosmetic", {
+          rI: eI,
+          RI: XI
         })
     }
   },
-  38940: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => vF,
-      f: () => HF,
-      i: () => GF,
-      k: () => JF
+  38855: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => hI,
+      f: () => GI,
+      h: () => cI,
+      k: () => vI
     });
-    var EF = yF(683),
-      VF = yF(1533),
-      UF = yF(1484),
-      ZF = yF(1379),
-      pF = yF(2376);
-    const uF = {
+    var AI = eI(707),
+      XI = eI(1518),
+      aI = eI(1451),
+      KI = eI(1374),
+      SI = eI(2290);
+    const fI = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function HF(FF) {
-      return uF[FF]
+    function GI(II) {
+      return fI[II]
     }
 
-    function NF(FF) {
-      return (0, pF.b)(FF) ? "outdated" : FF instanceof EF.d ? 429 === FF.httpCode ? "busy" : "server" : "offline"
+    function uI(II) {
+      return (0, SI.d)(II) ? "outdated" : II instanceof AI.d ? 429 === II.httpCode ? "busy" : "server" : "offline"
     }
 
-    function rF(FF, LF, yF) {
-      return (0, ZF.postJsonWithMetricsCookiesAndJsonResponse)(`${UF.clientSideServerUrls.indexUrl}${LF}`, yF, {
+    function yI(II, LI, eI) {
+      return (0, KI.postJsonWithMetricsCookiesAndJsonResponse)(`${aI.clientSideServerUrls.indexUrl}${LI}`, eI, {
         retries: 3
-      }, FF.getMetricsCookies()).catch((FF => (console.error("Bad response from the server when trying to change name:", LF, FF), {
+      }, II.getMetricsCookies()).catch((II => (console.error("Bad response from the server when trying to change name:", LI, II), {
         outcome: "failed",
-        failure: NF(FF)
+        failure: uI(II)
       })))
     }
 
-    function AF(FF) {
-      return "outcome" in FF && "failed" === FF.outcome
+    function TI(II) {
+      return "outcome" in II && "failed" === II.outcome
     }
 
-    function CF(FF) {
-      return console.error("Error when trying to get with new name from DB", FF), {
+    function HI(II) {
+      return console.error("Error when trying to get with new name from DB", II), {
         outcome: "refused",
-        message: FF
+        message: II
       }
     }
-    async function JF(FF) {
-      const LF = await rF(FF, "/index/name/random", {});
-      return AF(LF) ? LF : "err" in LF ? CF(LF.err) : (FF.setPlayerName(LF.name), {
+    async function vI(II) {
+      const LI = await yI(II, "/index/name/random", {});
+      return TI(LI) ? LI : "err" in LI ? HI(LI.err) : (II.setPlayerName(LI.name), {
         outcome: "changed",
-        name: LF.name
+        name: LI.name
       })
     }
-    async function GF(FF, LF) {
-      const yF = await rF(FF, "/index/name/update", {
-        name: LF
+    async function cI(II, LI) {
+      const eI = await yI(II, "/index/name/update", {
+        name: LI
       });
-      return AF(yF) ? yF : "err" in yF ? CF(yF.err) : yF.nameExists ? {
+      return TI(eI) ? eI : "err" in eI ? HI(eI.err) : eI.nameExists ? {
         outcome: "taken"
-      } : (FF.setPlayerName(LF), {
+      } : (II.setPlayerName(LI), {
         outcome: "changed",
-        name: LF
+        name: LI
       })
     }
 
-    function eF(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const EF = 1 === LF ? 1 : 10 ** (LF - 1),
-        UF = String(EF + Math.floor(yF() * (10 ** LF - EF)));
-      return `${FF.slice(0,VF.j-LF)}${UF}`
+    function JI(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const AI = 1 === LI ? 1 : 10 ** (LI - 1),
+        aI = String(AI + Math.floor(eI() * (10 ** LI - AI)));
+      return `${II.slice(0,XI.g-LI)}${aI}`
     }
-    const bF = [1, 2, 3, 4];
-    async function vF(FF, LF) {
-      const yF = await GF(FF, LF);
-      if ("taken" !== yF.outcome) return yF;
-      for (const EF of bF) {
-        const yF = eF(LF, EF),
-          VF = await GF(FF, yF);
-        if ("taken" !== VF.outcome) return VF
+    const BI = [1, 2, 3, 4];
+    async function hI(II, LI) {
+      const eI = await cI(II, LI);
+      if ("taken" !== eI.outcome) return eI;
+      for (const AI of BI) {
+        const eI = JI(LI, AI),
+          XI = await cI(II, eI);
+        if ("taken" !== XI.outcome) return XI
       }
       return {
         outcome: "taken"
       }
     }
   },
-  10051: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => EF,
-      e: () => VF,
-      h: () => UF
+  9876: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => AI,
+      f: () => XI,
+      i: () => aI
     });
-    const EF = 50,
-      VF = ["gameAndTime", "gameOnly", "hidden"],
-      UF = ["shown", "hidden"]
+    const AI = 50,
+      XI = ["gameAndTime", "gameOnly", "hidden"],
+      aI = ["shown", "hidden"]
   },
-  9915: () => {}
+  9736: () => {}
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

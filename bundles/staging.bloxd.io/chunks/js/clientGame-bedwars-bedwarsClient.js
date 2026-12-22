@@ -1,44 +1,44 @@
 export const id = 10;
 export const ids = [10];
 export const modules = {
-  65322: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      default: () => UF
+  65415: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      default: () => aI
     });
-    var EF = yF(65324),
-      VF = yF(65333);
-    const UF = function(FF, LF, yF) {
-      let UF;
-      const ZF = new VF.b({
+    var AI = eI(65422),
+      XI = eI(65427);
+    const aI = function(II, LI, eI) {
+      let aI;
+      const KI = new XI.b({
         wallet: !0,
         mapImageDir: "bedwars",
-        boardTitleKey: `mode_${null!==yF&&void 0!==yF?yF:"4v4v4v4"}`,
+        boardTitleKey: `mode_${null!==eI&&void 0!==eI?eI:"4v4v4v4"}`,
         noTierLossKey: "nothingLost",
         matchEvents: !1
       });
       return {
         plugins: {
-          placeAgainstBeds: (0, EF.d)()
+          placeAgainstBeds: (0, AI.e)()
         },
-        onCreate: FF => {
-          UF = FF, ZF.open(UF)
+        onCreate: II => {
+          aI = II, KI.open(aI)
         },
         onClose: () => {
-          ZF.close()
+          KI.close()
         },
-        onReceivedMessageFromServer: (FF, LF) => {
-          ZF.Ir(FF, LF)
+        onReceivedMessageFromServer: (II, LI) => {
+          KI.Ry(II, LI)
         },
-        onPlayerAltAction: (FF, LF, yF, EF, VF, ZF) => {
-          ((FF, LF) => {
-            if (!LF || "Mesh" !== UF.getEntityType(LF)) return;
-            const yF = UF.getEntityName(LF);
-            "Upgrades" === yF ? UF.openShop(FF, !1, "Upgrades") : "Items" === yF && UF.openShop(FF, !1, "Recommended")
-          })(FF, ZF)
+        onPlayerAltAction: (II, LI, eI, AI, XI, KI) => {
+          ((II, LI) => {
+            if (!LI || "Mesh" !== aI.getEntityType(LI)) return;
+            const eI = aI.getEntityName(LI);
+            "Upgrades" === eI ? aI.openShop(II, !1, "Upgrades") : "Items" === eI && aI.openShop(II, !1, "Recommended")
+          })(II, KI)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

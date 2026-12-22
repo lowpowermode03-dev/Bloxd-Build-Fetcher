@@ -1,177 +1,177 @@
 export const id = 274;
 export const ids = [274, 275];
 export const modules = {
-  38967: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      GemsBought: () => SF
+  38878: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      GemsBought: () => rI
     });
-    var EF = yF(70),
-      VF = yF(1302),
-      UF = yF.n(VF),
-      ZF = yF(1469),
-      pF = yF(4492),
-      uF = yF(38972),
-      HF = yF(6983),
-      NF = yF(4183),
-      rF = yF(4997),
-      AF = yF(3239),
-      CF = yF(6086),
-      JF = yF(4753),
-      GF = yF(4656),
-      eF = yF(4648),
-      bF = yF(4658),
-      vF = yF(1343);
-    const QF = (0, EF.forwardRef)((function(FF, LF) {
-        var yF, EF;
+    var AI = eI(73),
+      XI = eI(1309),
+      aI = eI.n(XI),
+      KI = eI(1438),
+      SI = eI(4409),
+      fI = eI(38881),
+      GI = eI(6828),
+      uI = eI(4089),
+      yI = eI(4935),
+      TI = eI(3143),
+      HI = eI(5932),
+      vI = eI(4680),
+      cI = eI(4563),
+      JI = eI(4558),
+      BI = eI(4566),
+      hI = eI(1336);
+    const pI = (0, AI.forwardRef)((function(II, LI) {
+        var eI, AI;
         let {
-          counting: VF
-        } = FF;
-        const UF = null !== (yF = null === (EF = (0, GF.h)(eF.premiumCurrencyWalletStore, !1).data) || void 0 === EF ? void 0 : EF.balance) && void 0 !== yF ? yF : null,
-          ZF = (0, bF.h)(bF.b, null !== UF && void 0 !== UF ? UF : 0, VF);
-        return (0, vF.jsx)("div", {
-          ref: LF,
+          counting: XI
+        } = II;
+        const aI = null !== (eI = null === (AI = (0, cI.i)(JI.premiumCurrencyWalletStore, !1).data) || void 0 === AI ? void 0 : AI.balance) && void 0 !== eI ? eI : null,
+          KI = (0, BI.n)(BI.d, null !== aI && void 0 !== aI ? aI : 0, XI);
+        return (0, hI.jsx)("div", {
+          ref: LI,
           className: "GemsBoughtWallet",
-          children: (0, vF.jsx)(NF.j, {
+          children: (0, hI.jsx)(uI.k, {
             className: "PremiumCurrencyAmountBalance",
-            amount: null === UF ? null : ZF
+            amount: null === aI ? null : KI
           })
         })
       })),
-      MF = 520,
-      wF = 220,
-      aF = 100;
+      zI = 520,
+      dI = 220,
+      CI = 100;
 
-    function RF(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+    function wI(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
       try {
-        const EF = uF.soundManager.play(FF, LF);
-        1 !== yF && EF.rate(yF)
-      } catch (EF) {
-        console.warn("[gems-bought] a sound failed to play", EF)
+        const AI = fI.soundManager.play(II, LI);
+        1 !== eI && AI.rate(eI)
+      } catch (AI) {
+        console.warn("[gems-bought] a sound failed to play", AI)
       }
     }
 
-    function qF(FF) {
-      const LF = FF.getBoundingClientRect();
-      if (0 === LF.width || 0 === LF.height) return !1;
-      for (const yF of document.elementsFromPoint(LF.left + LF.width / 2, LF.top + LF.height / 2))
-        if (null === yF.closest(".GemsBoughtScreen")) {
-          if (FF.contains(yF)) return !0;
-          if (!fF(yF)) return !1
+    function mI(II) {
+      const LI = II.getBoundingClientRect();
+      if (0 === LI.width || 0 === LI.height) return !1;
+      for (const eI of document.elementsFromPoint(LI.left + LI.width / 2, LI.top + LI.height / 2))
+        if (null === eI.closest(".GemsBoughtScreen")) {
+          if (II.contains(eI)) return !0;
+          if (!sI(eI)) return !1
         } return !1
     }
-    const gF = .9;
+    const UI = .9;
 
-    function fF(FF) {
-      return !(FF instanceof HTMLImageElement || FF instanceof HTMLCanvasElement || FF instanceof HTMLVideoElement || FF instanceof HTMLIFrameElement || FF instanceof SVGElement) && [null, "::before", "::after"].every((LF => function(FF) {
-        var LF;
-        if ("none" !== FF.backgroundImage) return !1;
-        const yF = null === (LF = /rgba?\(([^)]*)\)/.exec(FF.backgroundColor)) || void 0 === LF ? void 0 : LF[1].split(/[\s,/]+/).filter(Boolean)[3];
-        return "transparent" === FF.backgroundColor || void 0 !== yF && Number(yF) < gF
-      }(getComputedStyle(FF, LF))))
+    function sI(II) {
+      return !(II instanceof HTMLImageElement || II instanceof HTMLCanvasElement || II instanceof HTMLVideoElement || II instanceof HTMLIFrameElement || II instanceof SVGElement) && [null, "::before", "::after"].every((LI => function(II) {
+        var LI;
+        if ("none" !== II.backgroundImage) return !1;
+        const eI = null === (LI = /rgba?\(([^)]*)\)/.exec(II.backgroundColor)) || void 0 === LI ? void 0 : LI[1].split(/[\s,/]+/).filter(Boolean)[3];
+        return "transparent" === II.backgroundColor || void 0 !== eI && Number(eI) < UI
+      }(getComputedStyle(II, LI))))
     }
 
-    function tF(FF) {
+    function WI(II) {
       let {
-        flight: LF,
-        count: yF,
-        total: VF,
-        endAfterMs: UF = aF,
-        takeHeld: ZF,
-        onDone: pF
-      } = FF;
-      const uF = (0, EF.useRef)([]),
-        HF = (0, EF.useRef)(pF);
-      HF.current = pF;
-      const rF = (0, EF.useRef)(ZF);
-      rF.current = ZF;
-      const AF = (0, EF.useRef)(null);
-      return (0, EF.useEffect)((() => {
-        if (null === LF) return;
+        flight: LI,
+        count: eI,
+        total: XI,
+        endAfterMs: aI = CI,
+        takeHeld: KI,
+        onDone: SI
+      } = II;
+      const fI = (0, AI.useRef)([]),
+        GI = (0, AI.useRef)(SI);
+      GI.current = SI;
+      const yI = (0, AI.useRef)(KI);
+      yI.current = KI;
+      const TI = (0, AI.useRef)(null);
+      return (0, AI.useEffect)((() => {
+        if (null === LI) return;
         const {
-          landing: FF,
-          fromX: EF,
-          fromY: ZF
-        } = LF, pF = FF.getBoundingClientRect(), NF = pF.left + pF.width / 2, CF = pF.top + pF.height / 2, JF = null === AF.current;
-        AF.current ??= rF.current();
-        const GF = AF.current > 0 ? AF.current : VF,
-          eF = Math.floor(GF / yF);
-        let vF, QF = GF;
-        bF.d.addInFlight(bF.b, JF ? GF - AF.current : GF);
-        const aF = uF.current.slice(0, yF).map(((LF, VF) => {
-          const pF = (120 * VF / Math.max(1, yF - 1) - 150) * Math.PI / 180,
-            uF = 70 + 37 * VF % 41,
-            rF = EF + Math.cos(pF) * uF,
-            AF = ZF + Math.sin(pF) * uF,
-            JF = VF === yF - 1,
-            GF = LF.animate([{
-              transform: `translate(${EF}px, ${ZF}px) scale(0.6)`,
+          landing: II,
+          fromX: AI,
+          fromY: KI
+        } = LI, SI = II.getBoundingClientRect(), uI = SI.left + SI.width / 2, HI = SI.top + SI.height / 2, vI = null === TI.current;
+        TI.current ??= yI.current();
+        const cI = TI.current > 0 ? TI.current : XI,
+          JI = Math.floor(cI / eI);
+        let hI, pI = cI;
+        BI.f.addInFlight(BI.d, vI ? cI - TI.current : cI);
+        const CI = fI.current.slice(0, eI).map(((LI, XI) => {
+          const SI = (120 * XI / Math.max(1, eI - 1) - 150) * Math.PI / 180,
+            fI = 70 + 37 * XI % 41,
+            yI = AI + Math.cos(SI) * fI,
+            TI = KI + Math.sin(SI) * fI,
+            vI = XI === eI - 1,
+            cI = LI.animate([{
+              transform: `translate(${AI}px, ${KI}px) scale(0.6)`,
               opacity: 0,
               easing: "ease-out"
             }, {
-              transform: `translate(${rF}px, ${AF}px) scale(1.15)`,
+              transform: `translate(${yI}px, ${TI}px) scale(1.15)`,
               opacity: 1,
               offset: .18,
               easing: "ease-out"
             }, {
-              transform: `translate(${rF}px, ${AF+4}px) scale(1)`,
+              transform: `translate(${yI}px, ${TI+4}px) scale(1)`,
               opacity: 1,
               offset: .4,
               easing: "cubic-bezier(0.55, 0, 1, 0.45)"
             }, {
-              transform: `translate(${NF}px, ${CF}px) scale(0.55)`,
+              transform: `translate(${uI}px, ${HI}px) scale(0.55)`,
               opacity: 1
             }], {
-              duration: MF,
-              delay: yF > 1 ? wF * VF / (yF - 1) : 0,
+              duration: zI,
+              delay: eI > 1 ? dI * XI / (eI - 1) : 0,
               fill: "both"
             });
-          return GF.onfinish = () => {
-            LF.style.visibility = "hidden";
-            const EF = JF ? QF : eF;
-            QF -= EF, bF.d.addInFlight(bF.b, -EF), FF.animate([{
-              scale: JF ? "1.22" : "1.12"
+          return cI.onfinish = () => {
+            LI.style.visibility = "hidden";
+            const AI = vI ? pI : JI;
+            pI -= AI, BI.f.addInFlight(BI.d, -AI), II.animate([{
+              scale: vI ? "1.22" : "1.12"
             }, {
               scale: "1"
             }], {
-              duration: JF ? 380 : 140,
+              duration: vI ? 380 : 140,
               easing: "ease-out"
-            }), RF(JF ? "rpgHandleCoins1" : "pickUp", JF ? .45 : .3, JF ? 1 : 1 + .5 * VF / Math.max(1, yF - 1)), JF && (vF = setTimeout((() => {
-              HF.current()
-            }), UF))
-          }, GF
+            }), wI(vI ? "rpgHandleCoins1" : "pickUp", vI ? .45 : .3, vI ? 1 : 1 + .5 * XI / Math.max(1, eI - 1)), vI && (hI = setTimeout((() => {
+              GI.current()
+            }), aI))
+          }, cI
         }));
         return () => {
-          clearTimeout(vF);
-          for (const FF of aF) FF.onfinish = null, FF.cancel();
-          bF.d.addInFlight(bF.b, -QF)
+          clearTimeout(hI);
+          for (const II of CI) II.onfinish = null, II.cancel();
+          BI.f.addInFlight(BI.d, -pI)
         }
-      }), [LF, yF, VF, UF]), (0, vF.jsx)(vF.Fragment, {
+      }), [LI, eI, XI, aI]), (0, hI.jsx)(hI.Fragment, {
         children: Array.from({
-          length: yF
-        }, ((FF, LF) => (0, vF.jsx)("div", {
-          ref: FF => {
-            uF.current[LF] = FF
+          length: eI
+        }, ((II, LI) => (0, hI.jsx)("div", {
+          ref: II => {
+            fI.current[LI] = II
           },
           className: "GemsBoughtFlyingGem",
-          children: (0, vF.jsx)(NF.n, {})
-        }, LF)))
+          children: (0, hI.jsx)(uI.l, {})
+        }, LI)))
       })
     }
-    var XF = yF(4748);
-    const kF = 2600,
-      PF = 1900,
-      nF = 260,
-      IF = 600,
-      DF = 600,
-      WF = 600,
-      KF = new Set(["Escape", "Enter", " "]),
-      cF = 240,
-      mF = 250,
-      hF = 580,
-      zF = 920,
-      BF = 1200,
-      oF = [
+    var FI = eI(4672);
+    const lI = 2600,
+      nI = 1900,
+      DI = 260,
+      OI = 600,
+      MI = 600,
+      NI = 600,
+      ZI = new Set(["Escape", "Enter", " "]),
+      jI = 240,
+      QI = 250,
+      iI = 580,
+      VI = 920,
+      EI = 1200,
+      xI = [
         [-90, 1],
         [-150, .9],
         [-30, .9],
@@ -189,7 +189,7 @@ export const modules = {
         [15, .8],
         [-90, .5]
       ],
-      sF = [{
+      YI = [{
         shards: 6,
         reach: .8,
         stampFrom: 1.4,
@@ -233,285 +233,285 @@ export const modules = {
         walletGems: 10
       }];
 
-    function SF(FF) {
-      var LF;
+    function rI(II) {
+      var LI;
       let {
-        bought: yF
-      } = FF;
+        bought: eI
+      } = II;
       const {
-        t: VF
-      } = (0, ZF.H)(), [GF, eF] = (0, EF.useState)("load"), [MF, wF] = (0, EF.useState)(null), [aF, gF] = (0, EF.useState)(!1), [fF] = (0, EF.useState)(pF.b), SF = (0, EF.useRef)(null), lF = (0, EF.useRef)(null), OF = (0, EF.useRef)(GF);
-      OF.current = GF;
-      const jF = null !== (LF = sF[yF.tier]) && void 0 !== LF ? LF : sF[0],
-        YF = AF.d[yF.tier],
-        xF = yF.bonus > 0 && null !== yF.bonusTrack,
-        [TF, iF] = (0, EF.useState)(fF);
-      (0, CF.d)(TF ? "unseen" : null), (0, EF.useEffect)((() => {
-        const FF = setTimeout((() => {
-          iF(!0)
-        }), mF + 100);
+        t: XI
+      } = (0, KI.C)(), [cI, JI] = (0, AI.useState)("load"), [zI, dI] = (0, AI.useState)(null), [CI, UI] = (0, AI.useState)(!1), [sI] = (0, AI.useState)(SI.e), rI = (0, AI.useRef)(null), RI = (0, AI.useRef)(null), qI = (0, AI.useRef)(cI);
+      qI.current = cI;
+      const tI = null !== (LI = YI[eI.tier]) && void 0 !== LI ? LI : YI[0],
+        gI = TI.c[eI.tier],
+        PI = eI.bonus > 0 && null !== eI.bonusTrack,
+        [bI, kI] = (0, AI.useState)(sI);
+      (0, HI.f)(bI ? "unseen" : null), (0, AI.useEffect)((() => {
+        const II = setTimeout((() => {
+          kI(!0)
+        }), QI + 100);
         return () => {
-          clearTimeout(FF)
+          clearTimeout(II)
         }
       }), []);
-      const dF = !fF && void 0 !== yF.heldInWallet,
-        FL = (0, EF.useRef)(null),
-        [LL, yL] = (0, EF.useState)(!1);
+      const oI = !sI && void 0 !== eI.heldInWallet,
+        IL = (0, AI.useRef)(null),
+        [LL, eL] = (0, AI.useState)(!1);
 
-      function EL() {
-        var FF;
-        let LF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if ("show" !== OF.current) return;
-        const yF = dF ? function() {
-          for (const FF of bF.d.getLandings(bF.b))
-            if (qF(FF)) return FF;
+      function AL() {
+        var II;
+        let LI = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if ("show" !== qI.current) return;
+        const eI = oI ? function() {
+          for (const II of BI.f.getLandings(BI.d))
+            if (mI(II)) return II;
           return null
         }() : null;
-        if (dF && null === yF && null === FL.current && !LF) return gF(!0), void setTimeout((() => {
-          ZL.current(!0)
+        if (oI && null === eI && null === IL.current && !LI) return UI(!0), void setTimeout((() => {
+          KL.current(!0)
         }));
-        const EF = null !== yF && void 0 !== yF ? yF : dF ? FL.current : null,
-          VF = null === (FF = SF.current) || void 0 === FF ? void 0 : FF.getBoundingClientRect();
-        null !== EF && void 0 !== VF ? (yL(null === yF), wF({
-          landing: EF,
-          fromX: VF.left + VF.width / 2,
-          fromY: VF.top + VF.height / 2
-        }), eF("fly")) : eF("exit")
+        const AI = null !== eI && void 0 !== eI ? eI : oI ? IL.current : null,
+          XI = null === (II = rI.current) || void 0 === II ? void 0 : II.getBoundingClientRect();
+        null !== AI && void 0 !== XI ? (eL(null === eI), dI({
+          landing: AI,
+          fromX: XI.left + XI.width / 2,
+          fromY: XI.top + XI.height / 2
+        }), JI("fly")) : JI("exit")
       }
 
-      function VL() {
-        const FF = lF.current;
-        "fly" === OF.current ? (0, JF.g)(yF) : "show" === OF.current && null !== FF && performance.now() - FF >= WF && EL()
+      function XL() {
+        const II = RI.current;
+        "fly" === qI.current ? (0, vI.k)(eI) : "show" === qI.current && null !== II && performance.now() - II >= NI && AL()
       }
-      const UL = (0, EF.useRef)(VL);
-      UL.current = VL;
-      const ZL = (0, EF.useRef)(EL);
-      ZL.current = EL, (0, EF.useEffect)((() => {
-        const FF = document.activeElement;
-        FF instanceof HTMLElement && !FF.matches("input, textarea, [contenteditable]") && FF.blur();
-        const LF = FF => {
-          (KF.has(FF.key) || "Tab" === FF.key) && (FF.preventDefault(), FF.stopImmediatePropagation(), KF.has(FF.key) && !FF.repeat && UL.current())
+      const aL = (0, AI.useRef)(XL);
+      aL.current = XL;
+      const KL = (0, AI.useRef)(AL);
+      KL.current = AL, (0, AI.useEffect)((() => {
+        const II = document.activeElement;
+        II instanceof HTMLElement && !II.matches("input, textarea, [contenteditable]") && II.blur();
+        const LI = II => {
+          (ZI.has(II.key) || "Tab" === II.key) && (II.preventDefault(), II.stopImmediatePropagation(), ZI.has(II.key) && !II.repeat && aL.current())
         };
-        return window.addEventListener("keydown", LF, {
+        return window.addEventListener("keydown", LI, {
           capture: !0
         }), () => {
-          window.removeEventListener("keydown", LF, {
+          window.removeEventListener("keydown", LI, {
             capture: !0
           })
         }
       }), []);
-      const [pL, uL] = (0, EF.useState)(!1);
-      (0, EF.useEffect)((() => {
-        let FF = !0;
-        const LF = () => {
-            FF && uL(!0)
+      const [SL, fL] = (0, AI.useState)(!1);
+      (0, AI.useEffect)((() => {
+        let II = !0;
+        const LI = () => {
+            II && fL(!0)
           },
-          yF = setTimeout(LF, DF),
-          EF = SF.current;
-        EF && EF.decode().then(LF, LF);
-        for (const VF of XF.b) uF.soundManager.preload(VF);
+          eI = setTimeout(LI, MI),
+          AI = rI.current;
+        AI && AI.decode().then(LI, LI);
+        for (const XI of FI.c) fI.soundManager.preload(XI);
         return () => {
-          FF = !1, clearTimeout(yF)
+          II = !1, clearTimeout(eI)
         }
-      }), []), (0, EF.useEffect)((() => {
-        pL && TF && eF((FF => "load" === FF ? "show" : FF))
-      }), [pL, TF]), (0, EF.useEffect)((() => {
-        if ("show" === GF) {
-          lF.current = performance.now();
-          const FF = [setTimeout((() => {
-            RF(jF.sting, .7)
-          }), cF), setTimeout((() => {
-            RF("exp_collect", .4)
-          }), hF), setTimeout((() => {
-            gF(!0)
-          }), BF), setTimeout((() => {
-            xF && RF("harp_pling", .35)
-          }), zF), setTimeout((() => {
-            dF && ZL.current()
-          }), PF), setTimeout((() => {
-            eF("exit")
-          }), kF)];
+      }), []), (0, AI.useEffect)((() => {
+        SL && bI && JI((II => "load" === II ? "show" : II))
+      }), [SL, bI]), (0, AI.useEffect)((() => {
+        if ("show" === cI) {
+          RI.current = performance.now();
+          const II = [setTimeout((() => {
+            wI(tI.sting, .7)
+          }), jI), setTimeout((() => {
+            wI("exp_collect", .4)
+          }), iI), setTimeout((() => {
+            UI(!0)
+          }), EI), setTimeout((() => {
+            PI && wI("harp_pling", .35)
+          }), VI), setTimeout((() => {
+            oI && KL.current()
+          }), nI), setTimeout((() => {
+            JI("exit")
+          }), lI)];
           return () => {
-            for (const LF of FF) clearTimeout(LF)
+            for (const LI of II) clearTimeout(LI)
           }
         }
-        if ("exit" === GF) {
-          const FF = setTimeout((() => {
-            (0, JF.g)(yF)
-          }), fF ? 0 : nF);
+        if ("exit" === cI) {
+          const II = setTimeout((() => {
+            (0, vI.k)(eI)
+          }), sI ? 0 : DI);
           return () => {
-            clearTimeout(FF)
+            clearTimeout(II)
           }
         }
-      }), [GF, jF, xF, yF, fF, dF]);
-      const HL = yF.amount + yF.bonus;
-      return (0, vF.jsx)(HF.c, {
+      }), [cI, tI, PI, eI, sI, oI]);
+      const GL = eI.amount + eI.bonus;
+      return (0, hI.jsx)(GI.b, {
         className: "GemsBoughtScreen",
-        close: VL,
+        close: XL,
         togglePointerLock: !0,
         forcePointerUnlock: !0,
         globallyUniqueKey: "gemsBought",
         closeOnPressBackground: !1,
         escDoesExit: !1,
-        children: (0, vF.jsxs)("div", {
-          className: UF()("GemsBought", `GemsBought_${GF}`, `GemsBought_tier${yF.tier}`, {
-            GemsBoughtBig: jF.big,
+        children: (0, hI.jsxs)("div", {
+          className: aI()("GemsBought", `GemsBought_${cI}`, `GemsBought_tier${eI.tier}`, {
+            GemsBoughtBig: tI.big,
             GemsBoughtOwnWallet: LL
           }),
           style: {
-            "--reachScale": jF.reach,
-            "--stampFrom": jF.stampFrom
+            "--reachScale": tI.reach,
+            "--stampFrom": tI.stampFrom
           },
           role: "dialog",
           "aria-modal": "true",
-          "aria-label": VF("gemsBought:label", {
-            amount: HL.toLocaleString()
+          "aria-label": XI("gemsBought:label", {
+            amount: GL.toLocaleString()
           }),
-          children: [(0, vF.jsx)("div", {
+          children: [(0, hI.jsx)("div", {
             className: "GemsBoughtBackdrop",
-            onAnimationEnd: FF => {
-              FF.target === FF.currentTarget && iF(!0)
+            onAnimationEnd: II => {
+              II.target === II.currentTarget && kI(!0)
             }
-          }), (0, vF.jsxs)("div", {
+          }), (0, hI.jsxs)("div", {
             className: "GemsBoughtStage",
-            children: [(0, vF.jsx)("div", {
+            children: [(0, hI.jsx)("div", {
               className: "GemsBoughtRays"
-            }), (0, vF.jsx)("div", {
+            }), (0, hI.jsx)("div", {
               className: "GemsBoughtGlow"
-            }), (0, vF.jsx)("div", {
+            }), (0, hI.jsx)("div", {
               className: "GemsBoughtRing"
-            }), jF.big && (0, vF.jsx)("div", {
+            }), tI.big && (0, hI.jsx)("div", {
               className: "GemsBoughtRing GemsBoughtRingSecond"
-            }), (0, vF.jsx)("div", {
+            }), (0, hI.jsx)("div", {
               className: "GemsBoughtShards",
-              children: oF.slice(0, jF.shards).map(((FF, LF) => {
-                let [yF, EF] = FF;
-                return (0, vF.jsx)("div", {
+              children: xI.slice(0, tI.shards).map(((II, LI) => {
+                let [eI, AI] = II;
+                return (0, hI.jsx)("div", {
                   className: "GemsBoughtShard",
                   style: {
-                    "--angle": `${yF}deg`,
-                    "--reach": EF,
-                    "--delay": LF % 4 * 25 + "ms"
+                    "--angle": `${eI}deg`,
+                    "--reach": AI,
+                    "--delay": LI % 4 * 25 + "ms"
                   },
-                  children: (0, vF.jsx)(NF.n, {})
-                }, LF)
+                  children: (0, hI.jsx)(uI.l, {})
+                }, LI)
               }))
-            }), (0, vF.jsx)("div", {
+            }), (0, hI.jsx)("div", {
               className: "GemsBoughtPileDrop",
-              children: (0, vF.jsx)("img", {
-                ref: SF,
+              children: (0, hI.jsx)("img", {
+                ref: rI,
                 className: "GemsBoughtPile",
-                src: YF,
+                src: gI,
                 alt: "",
                 draggable: !1
               })
             })]
-          }), (0, vF.jsxs)("div", {
+          }), (0, hI.jsxs)("div", {
             className: "GemsBoughtText",
-            children: [(0, vF.jsx)("div", {
+            children: [(0, hI.jsx)("div", {
               className: "GemsBoughtTitle SmallTextBold",
-              children: VF("gemsBought:title")
-            }), (0, vF.jsxs)("div", {
+              children: XI("gemsBought:title")
+            }), (0, hI.jsxs)("div", {
               className: "GemsBoughtAmount",
-              children: [(0, vF.jsx)("div", {
+              children: [(0, hI.jsx)("div", {
                 className: "GemsBoughtAmountFlash"
-              }), (0, vF.jsx)(NF.n, {}), (0, vF.jsx)("span", {
-                children: yF.amount.toLocaleString()
+              }), (0, hI.jsx)(uI.l, {}), (0, hI.jsx)("span", {
+                children: eI.amount.toLocaleString()
               })]
-            }), (0, vF.jsx)("div", {
+            }), (0, hI.jsx)("div", {
               className: "GemsBoughtName SmallTextBold",
-              children: VF("gemsBought:superGems")
-            }), xF && (0, vF.jsx)("div", {
+              children: XI("gemsBought:superGems")
+            }), PI && (0, hI.jsx)("div", {
               className: "GemsBoughtBonus",
-              children: (0, vF.jsx)(rF.b, {
-                track: yF.bonusTrack,
+              children: (0, hI.jsx)(yI.c, {
+                track: eI.bonusTrack,
                 compact: !0,
-                kicker: VF("seasonPass:title"),
-                name: VF("superGemBonuses:bonus", {
-                  bonus: yF.bonus.toLocaleString()
+                kicker: XI("seasonPass:title"),
+                name: XI("superGemBonuses:bonus", {
+                  bonus: eI.bonus.toLocaleString()
                 })
               })
             })]
-          }), dF && (aF || null !== MF) && (0, vF.jsxs)(vF.Fragment, {
-            children: [(0, vF.jsx)(QF, {
-              ref: FL,
+          }), oI && (CI || null !== zI) && (0, hI.jsxs)(hI.Fragment, {
+            children: [(0, hI.jsx)(pI, {
+              ref: IL,
               counting: LL
-            }), (0, vF.jsx)(tF, {
-              flight: MF,
-              count: jF.walletGems,
-              total: HL,
-              endAfterMs: LL ? IF : void 0,
-              takeHeld: () => (0, JF.y)(yF),
+            }), (0, hI.jsx)(WI, {
+              flight: zI,
+              count: tI.walletGems,
+              total: GL,
+              endAfterMs: LL ? OI : void 0,
+              takeHeld: () => (0, vI.N)(eI),
               onDone: () => {
-                LL ? eF("exit") : (0, JF.g)(yF)
+                LL ? JI("exit") : (0, vI.k)(eI)
               }
             })]
-          }), (0, vF.jsx)("button", {
+          }), (0, hI.jsx)("button", {
             type: "button",
             className: "GemsBoughtTap",
             "data-pad-default-focus": !0,
-            "aria-label": VF("gemsBought:tapToContinue"),
-            onClick: VL
+            "aria-label": XI("gemsBought:tapToContinue"),
+            onClick: XL
           })]
         })
       })
     }
   },
-  38972: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      soundManager: () => bF,
-      soundVolumes: () => GF
+  38881: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      soundManager: () => BI,
+      soundVolumes: () => cI
     });
-    var EF = yF(13462),
-      VF = yF(7838),
-      UF = yF(13456),
-      ZF = yF(38974),
-      pF = yF(39019),
-      uF = yF(22),
-      HF = yF(15),
-      NF = yF(38979),
-      rF = yF(38987),
-      AF = yF(38995),
-      CF = yF(39002),
-      JF = yF(39011);
-    const GF = {
+    var AI = eI(13280),
+      XI = eI(7735),
+      aI = eI(13274),
+      KI = eI(38887),
+      SI = eI(38941),
+      fI = eI(29),
+      GI = eI(26),
+      uI = eI(38895),
+      yI = eI(38901),
+      TI = eI(38909),
+      HI = eI(38925),
+      vI = eI(38933);
+    const cI = {
       gunHeadshot: .96,
       bulletShellBounce: .18,
       firstPersonReload: .24,
       thirdPersonReload: .08,
       gunShot: .4
     };
-    class eF {
-      constructor(FF, LF) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new pF.e, this._volumeMultiplier.setMultiplierType("globalVolume", LF), this._howl = (0, ZF.countDecodesAs)(new VF.Howl({
-          src: [...(0, EF.q)(FF).src],
+    class JI {
+      constructor(II, LI) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new SI.g, this._volumeMultiplier.setMultiplierType("globalVolume", LI), this._howl = (0, KI.countDecodesAs)(new XI.Howl({
+          src: [...(0, AI.u)(II).src],
           pool: 15
         }), "sound")
       }
       play() {
-        const FF = this._howl.play(UF.c);
-        (0, UF.d)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), FF);
-        const LF = {
+        const II = this._howl.play(aI.c);
+        (0, aI.d)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), II);
+        const LI = {
           stop: () => {
-            var yF;
-            return null === (yF = this.liveHowl()) || void 0 === yF || yF.stop(FF), LF
+            var eI;
+            return null === (eI = this.liveHowl()) || void 0 === eI || eI.stop(II), LI
           },
-          fade: (yF, EF, VF) => {
-            var UF;
-            return null === (UF = this.liveHowl()) || void 0 === UF || UF.fade(yF, EF, VF, FF), LF
+          fade: (eI, AI, XI) => {
+            var aI;
+            return null === (aI = this.liveHowl()) || void 0 === aI || aI.fade(eI, AI, XI, II), LI
           },
-          rate: yF => {
-            var EF;
-            return null === (EF = this.liveHowl()) || void 0 === EF || EF.rate(yF, FF), LF
+          rate: eI => {
+            var AI;
+            return null === (AI = this.liveHowl()) || void 0 === AI || AI.rate(eI, II), LI
           },
-          setRelativeVolume: yF => {
-            if (yF > 1) throw new Error("Volume should be <= 1");
-            const EF = HF.b.get("soundOnFromAd") ? yF : 0,
-              VF = this.liveHowl();
-            return VF && (0, UF.d)(VF, Math.min(1, EF * this._volumeMultiplier.getTotalMultipliedVal()), FF), LF
+          setRelativeVolume: eI => {
+            if (eI > 1) throw new Error("Volume should be <= 1");
+            const AI = GI.e.get("soundOnFromAd") ? eI : 0,
+              XI = this.liveHowl();
+            return XI && (0, aI.d)(XI, Math.min(1, AI * this._volumeMultiplier.getTotalMultipliedVal()), II), LI
           }
         };
-        return LF
+        return LI
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -520,70 +520,70 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, UF.h)(this._howl, (() => {
+        (0, aI.f)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(FF) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", FF), this._howl.volume(FF)
+      setGlobalVolume(II) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", II), this._howl.volume(II)
       }
     }
-    const bF = new class {
+    const BI = new class {
       constructor() {
-        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, uF.j.subscribe("appManagerUpdated|soundVolume", (FF => {
-          for (const LF of Object.values(this.stereoSounds)) LF.setGlobalVolume(FF)
+        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, fI.i.subscribe("appManagerUpdated|soundVolume", (II => {
+          for (const LI of Object.values(this.stereoSounds)) LI.setGlobalVolume(II)
         }))
       }
-      play(FF, LF) {
-        const yF = this.loadSound(this.stereoSounds, FF).play();
-        return yF.setRelativeVolume(LF), yF
+      play(II, LI) {
+        const eI = this.loadSound(this.stereoSounds, II).play();
+        return eI.setRelativeVolume(LI), eI
       }
-      preload(FF) {
-        const LF = (0, EF.j)(FF) ? [FF] : (0, EF.u)(FF);
-        if (0 === LF.length) throw new Error(`Invalid sound name ${FF} (no sound has it or starts with it)`);
-        for (const yF of LF) this.loadSound(this.stereoSounds, yF)
+      preload(II) {
+        const LI = (0, AI.o)(II) ? [II] : (0, AI.v)(II);
+        if (0 === LI.length) throw new Error(`Invalid sound name ${II} (no sound has it or starts with it)`);
+        for (const eI of LI) this.loadSound(this.stereoSounds, eI)
       }
-      preloadAtIdle(FF) {
-        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AF.g;
-        const yF = FF.filter((FF => !this.idlePreloads.has(FF)));
-        for (const VF of yF) this.idlePreloads.add(VF);
-        const EF = this.idlePreloadGeneration;
-        (0, rF.d)(yF, {
-          ...LF,
-          hL: () => EF !== this.idlePreloadGeneration,
-          fetchFile: FF => {
-            this.idlePreloads.delete(FF);
+      preloadAtIdle(II) {
+        let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : TI.g;
+        const eI = II.filter((II => !this.idlePreloads.has(II)));
+        for (const XI of eI) this.idlePreloads.add(XI);
+        const AI = this.idlePreloadGeneration;
+        (0, yI.b)(eI, {
+          ...LI,
+          VL: () => AI !== this.idlePreloadGeneration,
+          fetchFile: II => {
+            this.idlePreloads.delete(II);
             try {
-              return this.preload(FF), Promise.resolve()
-            } catch (LF) {
-              return Promise.reject(LF)
+              return this.preload(II), Promise.resolve()
+            } catch (LI) {
+              return Promise.reject(LI)
             }
           }
         })
       }
-      loadSound(FF, LF) {
-        const yF = FF[LF];
-        if (yF) return yF;
-        const VF = this.makeSound(FF, LF);
-        for (const ZF of null !== (UF = (0, EF.m)(LF)) && void 0 !== UF ? UF : []) {
-          var UF;
-          FF[ZF] || this.makeSound(FF, ZF)
+      loadSound(II, LI) {
+        const eI = II[LI];
+        if (eI) return eI;
+        const XI = this.makeSound(II, LI);
+        for (const KI of null !== (aI = (0, AI.r)(LI)) && void 0 !== aI ? aI : []) {
+          var aI;
+          II[KI] || this.makeSound(II, KI)
         }
-        return VF
+        return XI
       }
-      makeSound(FF, LF) {
-        (0, CF.e)(LF);
-        const yF = new eF(LF, HF.b.get("soundVolume"));
-        return FF[LF] = yF, yF
+      makeSound(II, LI) {
+        (0, HI.e)(LI);
+        const eI = new JI(LI, GI.e.get("soundVolume"));
+        return II[LI] = eI, eI
       }
       freeSoundsAfterGame() {
-        (0, JF.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, vI.e)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const [FF, LF] of Object.entries(this.stereoSounds)) !NF.d.has((0, EF.g)(FF)) && LF.loaded() && (LF.unloadOnceIdle(), delete this.stereoSounds[FF])
+        for (const [II, LI] of Object.entries(this.stereoSounds)) !uI.d.has((0, AI.i)(II)) && LI.loaded() && (LI.unloadOnceIdle(), delete this.stereoSounds[II])
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

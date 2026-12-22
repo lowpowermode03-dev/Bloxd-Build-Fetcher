@@ -1,68 +1,68 @@
 export const id = 319;
 export const ids = [319];
 export const modules = {
-  42156: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      PartyStripFigures: () => MF
+  42035: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      PartyStripFigures: () => zI
     });
-    var EF = yF(70),
-      VF = yF(7174),
-      UF = yF(39377),
-      ZF = yF(42160),
-      pF = yF(42179),
-      uF = yF(7157),
-      HF = yF(41591),
-      NF = yF(41602),
-      rF = yF(7166);
+    var AI = eI(73),
+      XI = eI(7023),
+      aI = eI(39272),
+      KI = eI(42041),
+      SI = eI(42058),
+      fI = eI(7013),
+      GI = eI(41471),
+      uI = eI(41480),
+      yI = eI(7019);
 
-    function AF(FF) {
-      return (0, HF.b)(FF)
+    function TI(II) {
+      return (0, GI.c)(II)
     }
-    class CF {
-      constructor(FF, LF, yF) {
-        this.container = FF, this.onDone = yF, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.Kr = () => {
+    class HI {
+      constructor(II, LI, eI) {
+        this.container = II, this.onDone = eI, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.gy = () => {
           this.frame++;
-          let FF = !1,
-            LF = 0;
-          if (this.keys.forEach(((yF, EF) => {
-              var VF;
-              if (void 0 !== rF.g.current().still(yF)) return;
-              LF++;
-              const UF = function(FF, LF, yF) {
-                const EF = FF.getBoundingClientRect(),
-                  VF = EF.left + LF * EF.width / yF,
-                  UF = EF.left + (LF + 1) * EF.width / yF,
-                  ZF = (VF + UF) / 2;
-                let pF = null;
-                for (const GF of FF.querySelectorAll("canvas")) {
-                  const FF = GF.getBoundingClientRect();
-                  "hidden" === GF.style.visibility || 0 === FF.width || ZF < FF.left || ZF >= FF.right || (null === pF || Math.abs(FF.left + FF.width / 2 - ZF) < Math.abs(pF.rect.left + pF.rect.width / 2 - ZF)) && (pF = {
-                    canvas: GF,
-                    rect: FF
+          let II = !1,
+            LI = 0;
+          if (this.keys.forEach(((eI, AI) => {
+              var XI;
+              if (void 0 !== yI.h.current().still(eI)) return;
+              LI++;
+              const aI = function(II, LI, eI) {
+                const AI = II.getBoundingClientRect(),
+                  XI = AI.left + LI * AI.width / eI,
+                  aI = AI.left + (LI + 1) * AI.width / eI,
+                  KI = (XI + aI) / 2;
+                let SI = null;
+                for (const cI of II.querySelectorAll("canvas")) {
+                  const II = cI.getBoundingClientRect();
+                  "hidden" === cI.style.visibility || 0 === II.width || KI < II.left || KI >= II.right || (null === SI || Math.abs(II.left + II.width / 2 - KI) < Math.abs(SI.rect.left + SI.rect.width / 2 - KI)) && (SI = {
+                    canvas: cI,
+                    rect: II
                   })
                 }
-                if (null === pF) return null;
+                if (null === SI) return null;
                 const {
-                  canvas: uF,
-                  rect: HF
-                } = pF, NF = uF.width / HF.width, rF = Math.max(HF.top, EF.top), AF = Math.min(HF.bottom, EF.bottom), CF = Math.round((Math.max(HF.left, VF) - HF.left) * NF), JF = Math.round((rF - HF.top) * NF);
+                  canvas: fI,
+                  rect: GI
+                } = SI, uI = fI.width / GI.width, yI = Math.max(GI.top, AI.top), TI = Math.min(GI.bottom, AI.bottom), HI = Math.round((Math.max(GI.left, XI) - GI.left) * uI), vI = Math.round((yI - GI.top) * uI);
                 return {
-                  canvas: uF,
-                  x: CF,
-                  y: JF,
-                  width: Math.round((Math.min(HF.right, UF) - HF.left) * NF) - CF,
-                  height: Math.round((AF - HF.top) * NF) - JF
+                  canvas: fI,
+                  x: HI,
+                  y: vI,
+                  width: Math.round((Math.min(GI.right, aI) - GI.left) * uI) - HI,
+                  height: Math.round((TI - GI.top) * uI) - vI
                 }
-              }(this.container, EF, this.keys.length);
-              if (null === UF) return void this.shownSince.delete(EF);
-              const ZF = null !== (VF = this.shownSince.get(EF)) && void 0 !== VF ? VF : this.frame;
-              if (this.shownSince.set(EF, ZF), FF || this.frame - ZF < 20) return;
-              FF = !0;
-              const pF = (0, NF.j)(UF);
-              null !== pF ? (rF.g.keep(yF, pF), LF--) : this.shownSince.set(EF, this.frame)
-            })), 0 === LF) return this.stop(), void this.onDone();
-          this.cancelFrame = AF(this.Kr)
-        }, this.keys = (0, rF.d)(LF), this.endAfter(6e4), this.cancelFrame = AF(this.Kr)
+              }(this.container, AI, this.keys.length);
+              if (null === aI) return void this.shownSince.delete(AI);
+              const KI = null !== (XI = this.shownSince.get(AI)) && void 0 !== XI ? XI : this.frame;
+              if (this.shownSince.set(AI, KI), II || this.frame - KI < 20) return;
+              II = !0;
+              const SI = (0, uI.j)(aI);
+              null !== SI ? (yI.h.keep(eI, SI), LI--) : this.shownSince.set(AI, this.frame)
+            })), 0 === LI) return this.stop(), void this.onDone();
+          this.cancelFrame = TI(this.gy)
+        }, this.keys = (0, yI.d)(LI), this.endAfter(6e4), this.cancelFrame = TI(this.gy)
       }
       drawn() {
         this.drawnSeen || this.stopped || (this.drawnSeen = !0, this.endAfter(1e4))
@@ -70,196 +70,196 @@ export const modules = {
       stop() {
         this.stopped = !0, this.timeoutIds.forEach(clearTimeout), this.cancelFrame()
       }
-      endAfter(FF) {
+      endAfter(II) {
         this.timeoutIds.push(setTimeout((() => {
           this.stop(), this.onDone()
-        }), FF))
+        }), II))
       }
     }
-    var JF = yF(4598),
-      GF = yF(3305),
-      eF = yF(439),
-      bF = yF(4937);
+    var vI = eI(4503),
+      cI = eI(3202),
+      JI = eI(441),
+      BI = eI(4856);
 
-    function vF(FF, LF) {
-      const [yF, VF] = (0, EF.useState)(new Map), UF = (0, EF.useRef)(FF);
-      UF.current = FF;
-      const ZF = JSON.stringify(FF.map((FF => FF.name)));
-      return (0, EF.useEffect)((() => {
-        const FF = UF.current.map((FF => FF.name)).filter((FF => "" !== FF));
-        if (!LF || 0 === FF.length) return;
-        const yF = new Set,
-          EF = (FF, LF) => {
-            const EF = setTimeout((() => {
-              yF.delete(EF), LF()
-            }), FF);
-            yF.add(EF)
+    function hI(II, LI) {
+      const [eI, XI] = (0, AI.useState)(new Map), aI = (0, AI.useRef)(II);
+      aI.current = II;
+      const KI = JSON.stringify(II.map((II => II.name)));
+      return (0, AI.useEffect)((() => {
+        const II = aI.current.map((II => II.name)).filter((II => "" !== II));
+        if (!LI || 0 === II.length) return;
+        const eI = new Set,
+          AI = (II, LI) => {
+            const AI = setTimeout((() => {
+              eI.delete(AI), LI()
+            }), II);
+            eI.add(AI)
           },
-          ZF = FF => {
-            EF(2e4 + 2e4 * Math.random(), (() => {
-              const LF = UF.current.find((LF => LF.name === FF));
-              if (void 0 === LF) return;
-              if (document.hidden) return void ZF(FF);
-              const yF = (0, eF.Tb)(function(FF) {
-                const LF = (0, JF.e)(FF.cosmetics.emote);
-                return LF.length > 0 ? LF : GF.e
-              }(LF));
-              VF((LF => new Map(LF).set(FF, yF))), EF((0, bF.e)(yF) + 250, (() => {
-                VF((LF => {
-                  const yF = new Map(LF);
-                  return yF.delete(FF), yF
-                })), ZF(FF)
+          KI = II => {
+            AI(2e4 + 2e4 * Math.random(), (() => {
+              const LI = aI.current.find((LI => LI.name === II));
+              if (void 0 === LI) return;
+              if (document.hidden) return void KI(II);
+              const eI = (0, JI.$b)(function(II) {
+                const LI = (0, vI.i)(II.cosmetics.emote);
+                return LI.length > 0 ? LI : cI.g
+              }(LI));
+              XI((LI => new Map(LI).set(II, eI))), AI((0, BI.d)(eI) + 250, (() => {
+                XI((LI => {
+                  const eI = new Map(LI);
+                  return eI.delete(II), eI
+                })), KI(II)
               }))
             }))
           };
-        for (const LF of FF) ZF(LF);
+        for (const LI of II) KI(LI);
         return () => {
-          for (const FF of yF) clearTimeout(FF);
-          VF(new Map)
+          for (const II of eI) clearTimeout(II);
+          XI(new Map)
         }
-      }), [LF, ZF]), (0, EF.useMemo)((() => {
-        if (0 !== yF.size) return FF.map((FF => {
-          var LF;
-          return null !== (LF = yF.get(FF.name)) && void 0 !== LF ? LF : null
+      }), [LI, KI]), (0, AI.useMemo)((() => {
+        if (0 !== eI.size) return II.map((II => {
+          var LI;
+          return null !== (LI = eI.get(II.name)) && void 0 !== LI ? LI : null
         }))
-      }), [FF, yF])
+      }), [II, eI])
     }
-    var QF = yF(1343);
-    const MF = (0, EF.memo)((function(FF) {
+    var pI = eI(1336);
+    const zI = (0, AI.memo)((function(II) {
       let {
-        people: LF,
-        onShown: yF,
-        onStills: HF
-      } = FF;
-      const NF = (0, EF.useRef)(null),
-        rF = (0, EF.useRef)(yF);
-      rF.current = yF;
-      const AF = (0, EF.useRef)(!1),
-        JF = (0, EF.useRef)(null),
-        GF = LF.map((FF => Object.entries((0, VF.j)(FF.cosmetics)))),
-        eF = JSON.stringify(GF),
-        bF = (0, EF.useMemo)((() => {
-          const FF = GF.map(((FF, LF) => ({
-            cosmetics: FF,
-            size: 0 === LF ? uF.g : uF.i,
-            xI: null,
-            animation: ZF.l,
-            lift: uF.e
+        people: LI,
+        onShown: eI,
+        onStills: GI
+      } = II;
+      const uI = (0, AI.useRef)(null),
+        yI = (0, AI.useRef)(eI);
+      yI.current = eI;
+      const TI = (0, AI.useRef)(!1),
+        vI = (0, AI.useRef)(null),
+        cI = LI.map((II => Object.entries((0, XI.q)(II.cosmetics)))),
+        JI = JSON.stringify(cI),
+        BI = (0, AI.useMemo)((() => {
+          const II = cI.map(((II, LI) => ({
+            cosmetics: II,
+            size: 0 === LI ? fI.f : fI.j,
+            vF: null,
+            animation: KI.j,
+            lift: fI.e
           })));
           return {
-            figures: FF,
-            shown: FF.map((() => !0)),
+            figures: II,
+            shown: II.map((() => !0)),
             onDrawn: () => {
-              var FF, LF;
-              AF.current = !0, null === (FF = JF.current) || void 0 === FF || FF.drawn(), null === (LF = rF.current) || void 0 === LF || LF.call(rF, !0)
+              var II, LI;
+              TI.current = !0, null === (II = vI.current) || void 0 === II || II.drawn(), null === (LI = yI.current) || void 0 === LI || LI.call(yI, !0)
             }
           }
-        }), [eF]),
-        MF = void 0 !== HF,
-        wF = vF(LF, !MF),
-        aF = (0, EF.useMemo)((() => void 0 === wF ? bF : {
-          ...bF,
-          emotes: wF
-        }), [bF, wF]);
-      return (0, pF.b)(NF, UF.f, aF), (0, EF.useEffect)((() => {
-        var FF;
-        AF.current = !1, null === (FF = rF.current) || void 0 === FF || FF.call(rF, !1)
-      }), [bF]), (0, EF.useEffect)((() => {
-        if (!MF) return;
-        const FF = new CF(NF.current, LF, HF);
-        return AF.current && FF.drawn(), JF.current = FF, () => {
-          FF.stop(), JF.current = null
+        }), [JI]),
+        zI = void 0 !== GI,
+        dI = hI(LI, !zI),
+        CI = (0, AI.useMemo)((() => void 0 === dI ? BI : {
+          ...BI,
+          emotes: dI
+        }), [BI, dI]);
+      return (0, SI.e)(uI, aI.e, CI), (0, AI.useEffect)((() => {
+        var II;
+        TI.current = !1, null === (II = yI.current) || void 0 === II || II.call(yI, !1)
+      }), [BI]), (0, AI.useEffect)((() => {
+        if (!zI) return;
+        const II = new HI(uI.current, LI, GI);
+        return TI.current && II.drawn(), vI.current = II, () => {
+          II.stop(), vI.current = null
         }
-      }), [MF, eF]), (0, QF.jsx)("div", {
+      }), [zI, JI]), (0, pI.jsx)("div", {
         className: "PartyStripFigures",
-        ref: NF
+        ref: uI
       })
     }))
   },
-  42179: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => UF
+  42058: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => aI
     });
-    var EF = yF(70),
-      VF = yF(5726);
+    var AI = eI(73),
+      XI = eI(5594);
 
-    function UF(FF, LF, yF) {
-      const UF = (0, EF.useRef)(null),
+    function aI(II, LI, eI) {
+      const aI = (0, AI.useRef)(null),
         {
-          width: ZF,
-          height: pF
-        } = (0, VF.b)(FF);
-      (0, EF.useEffect)((() => {
-        const yF = LF(FF.current);
-        return UF.current = yF, () => {
-          yF.close(), UF.current = null
+          width: KI,
+          height: SI
+        } = (0, XI.c)(II);
+      (0, AI.useEffect)((() => {
+        const eI = LI(II.current);
+        return aI.current = eI, () => {
+          eI.close(), aI.current = null
         }
-      }), [FF, LF]), (0, EF.useEffect)((() => {
-        ZF <= 0 || pF <= 0 || UF.current.resize(ZF, pF)
-      }), [ZF, pF]), (0, EF.useEffect)((() => {
-        UF.current.show(yF)
-      }), [yF])
+      }), [II, LI]), (0, AI.useEffect)((() => {
+        KI <= 0 || SI <= 0 || aI.current.resize(KI, SI)
+      }), [KI, SI]), (0, AI.useEffect)((() => {
+        aI.current.show(eI)
+      }), [eI])
     }
   },
-  42160: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => AF,
-      i: () => rF,
-      l: () => uF
+  42041: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => TI,
+      g: () => yI,
+      j: () => fI
     });
-    var EF = yF(42172),
-      VF = yF(42168);
+    var AI = eI(42056),
+      XI = eI(42047);
 
-    function UF(FF, LF) {
-      let [yF, EF, VF] = FF;
-      return [0, .5, 1].map((FF => ({
-        timeFraction: FF,
+    function aI(II, LI) {
+      let [eI, AI, XI] = II;
+      return [0, .5, 1].map((II => ({
+        timeFraction: II,
         rotation: {
-          DU: "catmull-rom-spline",
-          point: [yF, EF, VF + (.5 === FF ? LF : 0)]
+          Da: "catmull-rom-spline",
+          point: [eI, AI, XI + (.5 === II ? LI : 0)]
         }
       })))
     }
 
-    function ZF(FF, LF, yF) {
+    function KI(II, LI, eI) {
       return {
-        XU: 3200,
+        sa: 3200,
         loop: !0,
-        PU: {
+        Fa: {
           Root: {
-            timeline: [0, .5, 1].map((FF => ({
-              timeFraction: FF,
+            timeline: [0, .5, 1].map((II => ({
+              timeFraction: II,
               position: {
-                DU: "catmull-rom-spline",
-                point: [0, .5 === FF ? .18 : 0, 0]
+                Da: "catmull-rom-spline",
+                point: [0, .5 === II ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((FF => ({
-              timeFraction: FF,
+            timeline: [0, .25, .75, 1].map((II => ({
+              timeFraction: II,
               rotation: {
-                DU: "catmull-rom-spline",
-                point: [0, .25 === FF ? .12 : .75 === FF ? -.12 : 0, 0]
+                Da: "catmull-rom-spline",
+                point: [0, .25 === II ? .12 : .75 === II ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: UF(FF, yF)
+            timeline: aI(II, eI)
           },
           ArmRightMesh: {
-            timeline: UF(LF, -yF)
+            timeline: aI(LI, -eI)
           }
         }
       }
     }
-    const pF = ZF([0, 0, 0], [0, 0, 0], .07),
-      uF = (0, VF.c)((0, EF.b)(pF), "mobIdle"),
-      HF = ZF([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      NF = ZF([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      rF = (0, VF.c)((0, EF.b)(HF), "gunReady"),
-      AF = (0, VF.c)((0, EF.b)(NF), "gunAimed")
+    const SI = KI([0, 0, 0], [0, 0, 0], .07),
+      fI = (0, XI.d)((0, AI.e)(SI), "mobIdle"),
+      GI = KI([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      uI = KI([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      yI = (0, XI.d)((0, AI.e)(GI), "gunReady"),
+      TI = (0, XI.d)((0, AI.e)(uI), "gunAimed")
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

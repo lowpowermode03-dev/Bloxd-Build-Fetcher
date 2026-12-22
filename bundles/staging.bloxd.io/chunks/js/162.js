@@ -1,35 +1,35 @@
 export const id = 162;
 export const ids = [162, 163, 201];
 export const modules = {
-  8013: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => EF.j,
-      i: () => VF,
-      m: () => EF.r
+  7926: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => AI.g,
+      f: () => XI,
+      i: () => AI.k
     });
-    var EF = yF(8022);
-    const VF = [!1, !0].flatMap((FF => ["terrain", "liquid", "model", "sky"].map((LF => ({
-      strict: FF,
-      program: LF
+    var AI = eI(7931);
+    const XI = [!1, !0].flatMap((II => ["terrain", "liquid", "model", "sky"].map((LI => ({
+      strict: II,
+      program: LI
     })))))
   },
-  42202: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      ShaderPackPage: () => CF,
-      harnessShaderPackMode: () => bF,
-      setHarnessUrlShaderPack: () => eF,
-      shaderPackPage: () => GF
+  42080: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      ShaderPackPage: () => HI,
+      harnessShaderPackMode: () => BI,
+      setHarnessUrlShaderPack: () => JI,
+      shaderPackPage: () => cI
     });
-    var EF = yF(104),
-      VF = (yF(5826), yF(5856)),
-      UF = yF(5835),
-      ZF = (yF(8013), yF(5824)),
-      pF = yF(1017),
-      uF = yF(10338),
-      HF = yF(5813),
-      NF = yF(5848);
-    yF(10313);
-    const rF = {
+    var AI = eI(121),
+      XI = (eI(5700), eI(5717)),
+      aI = eI(5704),
+      KI = (eI(7926), eI(5691)),
+      SI = eI(1059),
+      fI = eI(10150),
+      GI = eI(5681),
+      uI = eI(5715);
+    eI(10120);
+    const yI = {
         status: "active",
         pack: {
           name: "Low Preset",
@@ -38,337 +38,337 @@ export const modules = {
           fromTestArm: !0
         }
       },
-      AF = {
+      TI = {
         status: "none"
       };
-    class CF {
+    class HI {
       constructor() {
         this.stored = null, this.compiling = null, this.pagePack = null, this.resolved = null, this.taken = !1
       }
       preload() {
         if (null === this.stored) {
-          if ((0, ZF.h)(EF.featureFlags.settings.canUseShaderPacks) && !(0, NF.shaderPackPresetV2StartsHere)()) return this.stored = Promise.resolve(null), JF().then((FF => {
-            FF && (0, pF.i)(null)
+          if ((0, KI.i)(AI.featureFlags.settings.canUseShaderPacks) && !(0, uI.shaderPackPresetV2StartsHere)()) return this.stored = Promise.resolve(null), vI().then((II => {
+            II && (0, SI.h)(null)
           })), this.stored;
-          this.prefetchHint() && !(0, pF.e)() && this.compiler().catch((() => {})), this.stored = this.readStored()
+          this.prefetchHint() && !(0, SI.e)() && this.compiler().catch((() => {})), this.stored = this.readStored()
         }
         return this.stored
       }
       prefetchHint() {
-        return (0, ZF.e)(EF.featureFlags.settings.canUseShaderPacks)
+        return (0, KI.g)(AI.featureFlags.settings.canUseShaderPacks)
       }
       async loadActive() {
-        const FF = await this.load();
-        return "active" !== FF.status ? null : void 0 === FF.pack.builtIn ? FF.pack : null
+        const II = await this.load();
+        return "active" !== II.status ? null : void 0 === II.pack.builtIn ? II.pack : null
       }
       async loadActivePreset() {
-        const FF = await this.load();
-        return "active" === FF.status ? FF.pack : null
+        const II = await this.load();
+        return "active" === II.status ? II.pack : null
       }
       loadAhead() {
         return this.loadOnce()
       }
       load() {
-        return !this.taken && (0, UF.d)() && (this.stored = null, this.pagePack = null, this.resolved = null), this.taken = !0, this.loadOnce().then((FF => "active" === FF.status && (0, HF.shaderPackPresetTestDroppedHere)(FF.pack) ? AF : FF))
+        return !this.taken && (0, aI.b)() && (this.stored = null, this.pagePack = null, this.resolved = null), this.taken = !0, this.loadOnce().then((II => "active" === II.status && (0, GI.shaderPackPresetTestDroppedHere)(II.pack) ? TI : II))
       }
       hasNone() {
-        var FF;
-        return "none" === (null === (FF = this.resolved) || void 0 === FF ? void 0 : FF.status)
+        var II;
+        return "none" === (null === (II = this.resolved) || void 0 === II ? void 0 : II.status)
       }
-      presetLabel(FF) {
-        var LF, yF;
-        return FF && "active" === (null === (LF = this.resolved) || void 0 === LF ? void 0 : LF.status) ? null !== (yF = this.resolved.pack.preset) && void 0 !== yF ? yF : "custom" : "none"
+      presetLabel(II) {
+        var LI, eI;
+        return II && "active" === (null === (LI = this.resolved) || void 0 === LI ? void 0 : LI.status) ? null !== (eI = this.resolved.pack.preset) && void 0 !== eI ? eI : "custom" : "none"
       }
-      block(FF) {
+      block(II) {
         this.resolved = {
           status: "blocked",
-          messageKey: FF,
+          messageKey: II,
           variants: null
         }, this.pagePack = Promise.resolve(this.resolved)
       }
       loadOnce() {
         if (null === this.pagePack) {
-          const FF = this.read().catch((FF => (console.error("Failed to load the shader pack", FF), AF))).then((LF => (this.pagePack === FF && (this.resolved = LF), LF)));
-          this.pagePack = FF
+          const II = this.read().catch((II => (console.error("Failed to load the shader pack", II), TI))).then((LI => (this.pagePack === II && (this.resolved = LI), LI)));
+          this.pagePack = II
         }
         return this.pagePack
       }
       compiler() {
-        return this.compiling ??= Promise.all([yF.e(104), yF.e(197), yF.e(198), yF.e(205)]).then((() => yF(54538))).then((FF => (FF.prefetchCompiler(), FF))), this.compiling
+        return this.compiling ??= Promise.all([eI.e(104), eI.e(197), eI.e(198), eI.e(205)]).then((() => eI(54610))).then((II => (II.prefetchCompiler(), II))), this.compiling
       }
       async readStored() {
-        const FF = await JF();
-        if (!FF) return FF;
-        const LF = null !== (0, VF.m)(FF);
-        void 0 === FF.preset || LF || yF.e(337).then((() => yF(43992))).catch((() => {}));
-        return (LF ? yF.e(206).then((() => yF(10329))).then((FF => {
+        const II = await vI();
+        if (!II) return II;
+        const LI = null !== (0, XI.q)(II);
+        void 0 === II.preset || LI || eI.e(337).then((() => eI(43830))).catch((() => {}));
+        return (LI ? eI.e(206).then((() => eI(10144))).then((II => {
           let {
-            reconcileStoredShaderPackHint: LF
-          } = FF;
-          return () => LF(null)
-        })) : this.compiler().then((FF => FF.reconcileHint))).then((async FF => (await this.pagePack, FF()))).catch((FF => {
-          console.error("Failed to correct the shader pack hint", FF)
-        })), FF
+            reconcileStoredShaderPackHint: LI
+          } = II;
+          return () => LI(null)
+        })) : this.compiler().then((II => II.reconcileHint))).then((async II => (await this.pagePack, II()))).catch((II => {
+          console.error("Failed to correct the shader pack hint", II)
+        })), II
       }
       async read() {
-        const FF = await this.preload();
-        if (!FF) return (0, NF.shaderPackPresetV2LowHere)() ? rF : null !== null ? null : AF;
-        const LF = (0, VF.m)(FF);
-        if (null === LF) return (await this.compiler()).compilePagePack(FF);
-        if (!await (0, VF.n)(FF)) return AF;
+        const II = await this.preload();
+        if (!II) return (0, uI.shaderPackPresetV2LowHere)() ? yI : null !== null ? null : TI;
+        const LI = (0, XI.q)(II);
+        if (null === LI) return (await this.compiler()).compilePagePack(II);
+        if (!await (0, XI.r)(II)) return TI;
         const {
-          name: yF
-        } = FF.manifest;
+          name: eI
+        } = II.manifest;
         return {
           status: "active",
           pack: {
-            name: yF,
-            builtIn: LF,
-            ...FF.preset && {
-              preset: FF.preset,
-              presetCopy: FF
+            name: eI,
+            builtIn: LI,
+            ...II.preset && {
+              preset: II.preset,
+              presetCopy: II
             }
           }
         }
       }
     }
-    async function JF() {
-      if (!(0, ZF.k)(EF.featureFlags.settings.canUseShaderPacks)) return null;
+    async function vI() {
+      if (!(0, KI.k)(AI.featureFlags.settings.canUseShaderPacks)) return null;
       try {
-        const FF = await (0, uF.h)(!0);
-        return FF || (0, pF.i)("none"), await (0, NF.startShaderPackPresetV2)(FF), FF
-      } catch (FF) {
-        return console.error("Failed to read the stored shader pack", FF), (0, pF.i)(null), null
+        const II = await (0, fI.g)(!0);
+        return II || (0, SI.h)("none"), await (0, uI.startShaderPackPresetV2)(II), II
+      } catch (II) {
+        return console.error("Failed to read the stored shader pack", II), (0, SI.h)(null), null
       }
     }
-    const GF = new CF;
+    const cI = new HI;
 
-    function eF(FF, LF) {}
+    function JI(II, LI) {}
 
-    function bF() {
+    function BI() {
       return null
     }
   },
-  10338: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => VF,
-      h: () => UF
+  10150: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => XI,
+      g: () => aI
     });
-    var EF = yF(36);
-    const VF = "shaderPack";
-    async function UF() {
-      var FF;
-      let LF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (FF = await EF.f.getItem(VF, LF)) && void 0 !== FF ? FF : null
+    var AI = eI(42);
+    const XI = "shaderPack";
+    async function aI() {
+      var II;
+      let LI = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+      return null !== (II = await AI.d.getItem(XI, LI)) && void 0 !== II ? II : null
     }
   },
-  10313: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => ZF,
-      shaderPackTextures: () => pF
+  10120: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI,
+      shaderPackTextures: () => SI
     });
-    var EF = yF(8022);
-    let VF = null,
-      UF = null;
+    var AI = eI(7931);
+    let XI = null,
+      aI = null;
 
-    function ZF() {
-      return UF ??= Promise.all([yF.e(100), yF.e(175)]).then((() => yF(43989))).then((FF => {
+    function KI() {
+      return aI ??= Promise.all([eI.e(100), eI.e(175)]).then((() => eI(43825))).then((II => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: LF,
-          textureNameToIndex: yF,
-          textureAnimationData: UF
-        } = FF;
-        return VF ??= (0, EF.m)(yF, UF, LF), VF
-      })), UF
+          FORMER_BLOCK_IMAGE_NAMES: LI,
+          textureNameToIndex: eI,
+          textureAnimationData: aI
+        } = II;
+        return XI ??= (0, AI.h)(eI, aI, LI), XI
+      })), aI
     }
 
-    function pF() {
-      if (null === VF) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return VF
+    function SI() {
+      if (null === XI) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return XI
     }
   },
-  8022: (FF, LF, yF) => {
-    yF.d(LF, {
-      B: () => AF,
-      e: () => pF,
-      f: () => ZF,
-      j: () => EF,
-      m: () => GF,
-      o: () => rF,
-      r: () => VF,
-      u: () => UF,
-      v: () => HF,
-      x: () => NF
+  7931: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => SI,
+      f: () => KI,
+      g: () => AI,
+      h: () => cI,
+      i: () => yI,
+      k: () => XI,
+      l: () => aI,
+      m: () => GI,
+      p: () => uI,
+      r: () => TI
     });
-    const EF = 5;
+    const AI = 5;
 
-    function VF(FF) {
-      return FF === EF
+    function XI(II) {
+      return II === AI
     }
 
-    function UF(FF) {
-      return [...FF.features]
+    function aI(II) {
+      return [...II.features]
     }
-    const ZF = 262144,
-      pF = 256,
-      uF = 256;
+    const KI = 262144,
+      SI = 256,
+      fI = 256;
 
-    function HF(FF) {
-      if ("object" !== typeof FF || null === FF || Array.isArray(FF)) return "The pack has no files.";
-      const LF = [];
-      for (const [yF, EF] of Object.entries(FF)) {
-        if ("string" !== typeof EF) return `${yF} isn't text.`;
-        LF.push({
-          path: yF,
-          source: EF
+    function GI(II) {
+      if ("object" !== typeof II || null === II || Array.isArray(II)) return "The pack has no files.";
+      const LI = [];
+      for (const [eI, AI] of Object.entries(II)) {
+        if ("string" !== typeof AI) return `${eI} isn't text.`;
+        LI.push({
+          path: eI,
+          source: AI
         })
       }
-      return LF.sort(((FF, LF) => rF(FF.path, LF.path))),
-        function(FF) {
-          if (0 === FF.length) return "The pack has no .wgsl files.";
-          if (FF.length > pF) return `The pack has more than ${pF} .wgsl files.`;
-          const LF = new Set;
+      return LI.sort(((II, LI) => yI(II.path, LI.path))),
+        function(II) {
+          if (0 === II.length) return "The pack has no .wgsl files.";
+          if (II.length > SI) return `The pack has more than ${SI} .wgsl files.`;
+          const LI = new Set;
           for (const {
-              path: yF
+              path: eI
             }
-            of FF) {
-            const FF = CF(yF);
-            if (null !== FF) return FF;
-            if (LF.has(yF)) return `The pack has two files at ${yF}.`;
-            LF.add(yF)
+            of II) {
+            const II = HI(eI);
+            if (null !== II) return II;
+            if (LI.has(eI)) return `The pack has two files at ${eI}.`;
+            LI.add(eI)
           }
-          return AF(FF) > ZF ? `The pack's .wgsl files are over ${ZF/1024} KB in total.` : null
-        }(LF) ?? LF
+          return TI(II) > KI ? `The pack's .wgsl files are over ${KI/1024} KB in total.` : null
+        }(LI) ?? LI
     }
 
-    function NF(FF) {
-      const LF = {};
-      for (const yF of FF) LF[yF.path] = yF.source;
-      return LF
+    function uI(II) {
+      const LI = {};
+      for (const eI of II) LI[eI.path] = eI.source;
+      return LI
     }
 
-    function rF(FF, LF) {
-      return FF < LF ? -1 : FF > LF ? 1 : 0
+    function yI(II, LI) {
+      return II < LI ? -1 : II > LI ? 1 : 0
     }
 
-    function AF(FF) {
-      const LF = new TextEncoder;
-      let yF = 0;
+    function TI(II) {
+      const LI = new TextEncoder;
+      let eI = 0;
       for (const {
-          source: EF
+          source: AI
         }
-        of FF) yF += LF.encode(EF).byteLength;
-      return yF
+        of II) eI += LI.encode(AI).byteLength;
+      return eI
     }
 
-    function CF(FF) {
-      if (!FF.toLowerCase().endsWith(".wgsl")) return `${FF} isn't a .wgsl file.`;
-      if (FF.length > uF) return `A file path is over ${uF} characters.`;
-      if (FF.includes("\\") || /[\u0000-\u001f]/.test(FF)) return `${FF} isn't a valid file path.`;
-      return FF.split("/").some((FF => "" === FF || "." === FF || ".." === FF)) ? `${FF} isn't a valid file path.` : null
+    function HI(II) {
+      if (!II.toLowerCase().endsWith(".wgsl")) return `${II} isn't a .wgsl file.`;
+      if (II.length > fI) return `A file path is over ${fI} characters.`;
+      if (II.includes("\\") || /[\u0000-\u001f]/.test(II)) return `${II} isn't a valid file path.`;
+      return II.split("/").some((II => "" === II || "." === II || ".." === II)) ? `${II} isn't a valid file path.` : null
     }
-    const JF = /^(.*)\[rot\[([1-4])$/;
+    const vI = /^(.*)\[rot\[([1-4])$/;
 
-    function GF(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const EF = new Map;
-      LF.forEach(((FF, LF) => {
+    function cI(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const AI = new Map;
+      LI.forEach(((II, LI) => {
         let {
-          numAnimStates: yF,
-          animStartIdx: VF
-        } = FF;
-        for (let UF = 1; UF < yF; UF++) EF.set(VF + UF - 1, LF)
+          numAnimStates: eI,
+          animStartIdx: XI
+        } = II;
+        for (let aI = 1; aI < eI; aI++) AI.set(XI + aI - 1, LI)
       }));
-      const VF = Object.entries(FF),
-        UF = new Map;
-      for (const [GF, eF] of VF) {
-        const FF = JF.exec(GF);
-        "1" === FF?.[2] && UF.set(FF[1], eF + 1)
+      const XI = Object.entries(II),
+        aI = new Map;
+      for (const [cI, JI] of XI) {
+        const II = vI.exec(cI);
+        "1" === II?.[2] && aI.set(II[1], JI + 1)
       }
-      const ZF = FF => {
-          const LF = JF.exec(FF);
-          return LF && UF.has(LF[1]) ? {
-            root: LF[1],
-            rotation: Number(LF[2]) - 1
+      const KI = II => {
+          const LI = vI.exec(II);
+          return LI && aI.has(LI[1]) ? {
+            root: LI[1],
+            rotation: Number(LI[2]) - 1
           } : null
         },
-        pF = new Set(VF.map((FF => {
-          let [LF] = FF;
-          return ZF(LF)?.root ?? LF
+        SI = new Set(XI.map((II => {
+          let [LI] = II;
+          return KI(LI)?.root ?? LI
         }))),
-        uF = (FF, yF) => {
-          const EF = FF.replace(/_?0$/, "");
-          return (LF[yF]?.numAnimStates ?? 0) > 1 && !pF.has(EF) ? EF : FF
+        fI = (II, eI) => {
+          const AI = II.replace(/_?0$/, "");
+          return (LI[eI]?.numAnimStates ?? 0) > 1 && !SI.has(AI) ? AI : II
         },
-        HF = new Map;
-      for (const [JF, GF] of VF) HF.set(GF, uF(ZF(JF)?.root ?? JF, GF));
-      const NF = VF.reduce(((FF, LF) => {
-          let [, yF] = LF;
-          return Math.max(FF, yF + 1)
+        GI = new Map;
+      for (const [vI, cI] of XI) GI.set(cI, fI(KI(vI)?.root ?? vI, cI));
+      const uI = XI.reduce(((II, LI) => {
+          let [, eI] = LI;
+          return Math.max(II, eI + 1)
         }), 0),
-        rF = Array.from({
-          length: NF
-        }, ((FF, LF) => ({
-          id: LF + 1,
+        yI = Array.from({
+          length: uI
+        }, ((II, LI) => ({
+          id: LI + 1,
           rotation: 0
         }))),
-        AF = new Map,
-        CF = new Map;
-      for (const [JF, GF] of VF) {
-        const FF = ZF(JF),
-          LF = EF.get(GF);
-        if (void 0 !== LF) {
-          const yF = HF.get(LF);
-          CF.set(JF, {
-            name: JF,
-            texture: yF,
+        TI = new Map,
+        HI = new Map;
+      for (const [vI, cI] of XI) {
+        const II = KI(vI),
+          LI = AI.get(cI);
+        if (void 0 !== LI) {
+          const eI = GI.get(LI);
+          HI.set(vI, {
+            name: vI,
+            texture: eI,
             kind: "frame"
-          }), FF && !CF.has(FF.root) && CF.set(FF.root, {
-            name: FF.root,
-            texture: yF,
+          }), II && !HI.has(II.root) && HI.set(II.root, {
+            name: II.root,
+            texture: eI,
             kind: "frame"
           });
           continue
         }
-        const yF = HF.get(GF),
-          VF = FF?.root ?? JF;
-        if (yF !== VF && CF.set(VF, {
-            name: VF,
-            texture: yF,
+        const eI = GI.get(cI),
+          XI = II?.root ?? vI;
+        if (eI !== XI && HI.set(XI, {
+            name: XI,
+            texture: eI,
             kind: "frame"
-          }), FF) {
-          const LF = UF.get(FF.root);
-          rF[GF] = {
-            id: LF,
-            rotation: FF.rotation
-          }, AF.set(yF, LF), CF.set(JF, {
-            name: JF,
-            texture: yF,
+          }), II) {
+          const LI = aI.get(II.root);
+          yI[cI] = {
+            id: LI,
+            rotation: II.rotation
+          }, TI.set(eI, LI), HI.set(vI, {
+            name: vI,
+            texture: eI,
             kind: "rotation"
           })
-        } else AF.set(yF, GF + 1)
+        } else TI.set(eI, cI + 1)
       }
-      for (const JF of AF.keys()) CF.delete(JF);
-      for (const [JF, GF] of yF) {
-        const FF = AF.get(GF);
-        void 0 === FF || AF.has(JF) || (AF.set(JF, FF), CF.delete(JF))
+      for (const vI of TI.keys()) HI.delete(vI);
+      for (const [vI, cI] of eI) {
+        const II = TI.get(cI);
+        void 0 === II || TI.has(vI) || (TI.set(vI, II), HI.delete(vI))
       }
       return {
-        named: [...AF].sort(((FF, LF) => {
-          let [yF] = FF, [EF] = LF;
-          return yF < EF ? -1 : yF > EF ? 1 : 0
-        })).map((FF => {
-          let [LF, yF] = FF;
+        named: [...TI].sort(((II, LI) => {
+          let [eI] = II, [AI] = LI;
+          return eI < AI ? -1 : eI > AI ? 1 : 0
+        })).map((II => {
+          let [LI, eI] = II;
           return {
-            name: LF,
-            id: yF
+            name: LI,
+            id: eI
           }
         })),
-        aliases: [...CF.values()],
-        layers: rF
+        aliases: [...HI.values()],
+        layers: yI
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

@@ -1,46 +1,46 @@
 export const id = 365;
 export const ids = [365];
 export const modules = {
-  54952: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      handleLobbyPromoMessage: () => NF
+  55046: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      handleLobbyPromoMessage: () => uI
     });
-    var EF = yF(1745),
-      VF = yF(42592),
-      UF = yF(2639),
-      ZF = yF(1715);
-    const pF = 6e5;
+    var AI = eI(1698),
+      XI = eI(42521),
+      aI = eI(2532),
+      KI = eI(1665);
+    const SI = 6e5;
 
-    function uF(FF) {
-      null !== (0, VF.n)(FF) && (0, ZF.x)(EF.P, {
-        maxAgeMs: pF
-      }).catch((() => null)).then((FF => {
-        null !== FF && UF.gameBridge.send("setLobbyPromoShown", FF)
+    function fI(II) {
+      null !== (0, XI.o)(II) && (0, KI.u)(AI.G, {
+        maxAgeMs: SI
+      }).catch((() => null)).then((II => {
+        null !== II && aI.gameBridge.send("setLobbyPromoShown", II)
       }))
     }
-    let HF = !1;
+    let GI = !1;
 
-    function NF(FF, LF) {
-      FF === VF.d ? uF(LF) : FF === VF.h ? function(FF) {
-        const LF = (0, VF.n)(FF);
-        null !== LF && (HF = !0, yF.e(262).then((() => yF(66062))).then((FF => {
+    function uI(II, LI) {
+      II === XI.g ? fI(LI) : II === XI.j ? function(II) {
+        const LI = (0, XI.o)(II);
+        null !== LI && (GI = !0, eI.e(262).then((() => eI(66189))).then((II => {
           let {
-            openLobbyPromoPopup: yF
-          } = FF;
-          yF(LF.pack)
-        })).catch((FF => {
-          console.error("Lobby promo popup failed to load", FF)
+            openLobbyPromoPopup: eI
+          } = II;
+          eI(LI.pack)
+        })).catch((II => {
+          console.error("Lobby promo popup failed to load", II)
         })))
-      }(LF) : FF === VF.c && HF && yF.e(262).then((() => yF(66062))).then((FF => {
+      }(LI) : II === XI.c && GI && eI.e(262).then((() => eI(66189))).then((II => {
         let {
-          closeLobbyPromoPopup: LF
-        } = FF;
-        LF()
-      })).catch((FF => {
-        console.error("Lobby promo popup failed to load", FF)
+          closeLobbyPromoPopup: LI
+        } = II;
+        LI()
+      })).catch((II => {
+        console.error("Lobby promo popup failed to load", II)
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

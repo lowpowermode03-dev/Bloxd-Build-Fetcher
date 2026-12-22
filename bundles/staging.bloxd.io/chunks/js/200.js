@@ -1,567 +1,567 @@
 export const id = 200;
 export const ids = [200];
 export const modules = {
-  44157: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => pF,
-      g: () => uF
+  44017: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => SI,
+      c: () => fI
     });
-    var EF = yF(41568),
-      VF = yF(44165),
-      UF = yF(5945),
-      ZF = yF(3133);
+    var AI = eI(41455),
+      XI = eI(44019),
+      aI = eI(5801),
+      KI = eI(3058);
 
-    function pF() {
-      (0, ZF.g)() && (0, EF.m)()
+    function SI() {
+      (0, KI.k)() && (0, AI.l)()
     }
 
-    function uF() {
-      (0, UF.e)() && (0, VF.k)()
+    function fI() {
+      (0, aI.i)() && (0, XI.h)()
     }
   },
-  44175: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => HF,
-      d: () => NF
+  44033: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => GI,
+      f: () => uI
     });
-    var EF = yF(44183),
-      VF = yF(44138),
-      UF = yF(6834),
-      ZF = yF(952),
-      pF = yF(41806),
-      uF = yF(44157);
-    async function HF(FF, LF) {
-      return await Promise.all([(0, UF.g)(void 0, !0), (0, ZF.g)()]), (0, uF.c)(), (0, uF.g)(), (0, EF.o)(FF, VF.e, {
-        ...LF,
-        memoryMaximumBytes: (0, pF.k)()
+    var AI = eI(44036),
+      XI = eI(43999),
+      aI = eI(6699),
+      KI = eI(977),
+      SI = eI(41708),
+      fI = eI(44017);
+    async function GI(II, LI) {
+      return await Promise.all([(0, aI.i)(void 0, !0), (0, KI.i)()]), (0, fI.b)(), (0, fI.c)(), (0, AI.l)(II, XI.h, {
+        ...LI,
+        memoryMaximumBytes: (0, SI.q)()
       })
     }
-    async function NF() {
-      return await (0, UF.g)(void 0, !0), (0, EF.t)((0, pF.k)())
+    async function uI() {
+      return await (0, aI.i)(void 0, !0), (0, AI.s)((0, SI.q)())
     }
   },
-  44149: (FF, LF, yF) => {
-    FF.exports = yF.p + "static/media/bloxd_wasm_models_bg.c1b6e4b8b21b74fc3a64.wasm"
+  44008: (II, LI, eI) => {
+    II.exports = eI.p + "static/media/bloxd_wasm_models_bg.36951db0017d361d559a.wasm"
   },
-  44141: (FF, LF, yF) => {
-    FF.exports = yF.p + "static/media/bloxd_wasm_workers_bg.acfcb69e27b9cc65063d.wasm"
+  44005: (II, LI, eI) => {
+    II.exports = eI.p + "static/media/bloxd_wasm_workers_bg.6aba240116b2e491598a.wasm"
   },
-  44183: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => bF,
-      f: () => wF,
-      g: () => gF,
-      j: () => GF,
-      l: () => RF,
-      o: () => eF,
-      s: () => vF,
-      t: () => MF
+  44036: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => BI,
+      g: () => dI,
+      h: () => UI,
+      i: () => cI,
+      j: () => wI,
+      l: () => JI,
+      o: () => hI,
+      s: () => zI
     });
-    var EF = yF(3363),
-      VF = yF(3380),
-      UF = yF(41568),
-      ZF = yF(10305),
-      pF = yF(7578),
-      uF = yF(44165);
-    let HF = null,
-      NF = !1;
-    const rF = new Map,
-      AF = new Map;
-    let CF = null;
+    var AI = eI(3261),
+      XI = eI(3275),
+      aI = eI(41455),
+      KI = eI(10110),
+      SI = eI(7475),
+      fI = eI(44019);
+    let GI = null,
+      uI = !1;
+    const yI = new Map,
+      TI = new Map;
+    let HI = null;
 
-    function JF(FF) {
-      const LF = LF => FF.filter((FF => rF.get(FF)?.state === LF)).length,
-        yF = LF("compiled");
-      return yF > 0 && yF === FF.length ? "compiled" : yF + LF("compiling") > 0 ? "compiling" : "none"
+    function vI(II) {
+      const LI = LI => II.filter((II => yI.get(II)?.state === LI)).length,
+        eI = LI("compiled");
+      return eI > 0 && eI === II.length ? "compiled" : eI + LI("compiling") > 0 ? "compiling" : "none"
     }
 
-    function GF() {
-      return CF ?? JF([...rF.keys()])
+    function cI() {
+      return HI ?? vI([...yI.keys()])
     }
 
-    function eF(FF, LF, yF) {
-      if (null === HF) HF = aF(FF, LF, yF?.memoryMaximumBytes);
-      else if (function(FF, LF, yF) {
-          LF !== FF.build ? console.warn(`Bloxd wasm: ${LF.name} was asked for after ${FF.build.name} started loading, which this thread keeps`) : yF.name !== FF.workers.name && console.warn(`Bloxd wasm: ${yF.name} was asked for workers after ${FF.workers.name}, which this thread keeps`)
-        }(HF, FF, LF), HF.recycled && null !== HF.Ar.compiled) return HF = QF(HF.build, HF.workers, HF.Ar.compiled, yF?.memoryMaximumBytes ?? HF.memoryMaximumBytes), HF.loaded;
-      return yF?.reloadFailedDownload && !NF && (0, EF.Y)() && (NF = !0, HF = aF(HF.build, HF.workers, HF.memoryMaximumBytes)), HF.loaded
+    function JI(II, LI, eI) {
+      if (null === GI) GI = CI(II, LI, eI?.memoryMaximumBytes);
+      else if (function(II, LI, eI) {
+          LI !== II.build ? console.warn(`Bloxd wasm: ${LI.name} was asked for after ${II.build.name} started loading, which this thread keeps`) : eI.name !== II.workers.name && console.warn(`Bloxd wasm: ${eI.name} was asked for workers after ${II.workers.name}, which this thread keeps`)
+        }(GI, II, LI), GI.recycled && null !== GI.my.compiled) return GI = pI(GI.build, GI.workers, GI.my.compiled, eI?.memoryMaximumBytes ?? GI.memoryMaximumBytes), GI.loaded;
+      return eI?.reloadFailedDownload && !uI && (0, AI.M)() && (uI = !0, GI = CI(GI.build, GI.workers, GI.memoryMaximumBytes)), GI.loaded
     }
 
-    function bF() {
-      return null !== HF && !HF.recycled && null !== HF.Ar.compiled && "ready" === (0, EF.x)() && (0, EF.h)() === HF.build && "function" === typeof HF.build.bindings.wC
+    function BI() {
+      return null !== GI && !GI.recycled && null !== GI.my.compiled && "ready" === (0, AI.t)() && (0, AI.g)() === GI.build && "function" === typeof GI.build.bindings.dH
     }
 
-    function vF() {
-      return !(null === HF || !bF()) && (HF.build.bindings.wC(), (0, EF.$)(), AF.clear(), HF = {
-        ...HF,
-        loaded: (0, VF.j)((FF => {
-          FF(!1)
+    function hI() {
+      return !(null === GI || !BI()) && (GI.build.bindings.dH(), (0, AI.Q)(), TI.clear(), GI = {
+        ...GI,
+        loaded: (0, XI.e)((II => {
+          II(!1)
         })),
         recycled: !0
       }, !0)
     }
 
-    function QF(FF, LF, yF, VF) {
-      const UF = (0, EF.C)((() => ((0, pF.q)(), AF.clear(), AF.set(FF.name, {
-        path: "Ar",
+    function pI(II, LI, eI, XI) {
+      const aI = (0, AI.x)((() => ((0, SI.s)(), TI.clear(), TI.set(II.name, {
+        path: "my",
         ms: 0
-      }), AF.set(LF.name, {
-        path: "Ar",
+      }), TI.set(LI.name, {
+        path: "my",
         ms: 0
-      }), Promise.resolve(yF))), FF, VF);
+      }), Promise.resolve(eI))), II, XI);
       return {
-        build: FF,
-        workers: LF,
-        memoryMaximumBytes: VF,
-        loaded: UF,
-        Ar: {
-          compiled: yF
+        build: II,
+        workers: LI,
+        memoryMaximumBytes: XI,
+        loaded: aI,
+        my: {
+          compiled: eI
         },
         recycled: !1
       }
     }
 
-    function MF(FF) {
-      if (null === HF) return (0, VF.j)((FF => {
-        FF(!1)
+    function zI(II) {
+      if (null === GI) return (0, XI.e)((II => {
+        II(!1)
       }));
-      if (!HF.recycled && (0, EF.V)()) {
+      if (!GI.recycled && (0, AI.L)()) {
         const {
-          build: LF,
-          workers: yF,
-          Ar: EF
-        } = HF, VF = FF ?? HF.memoryMaximumBytes;
-        HF = null === EF.compiled ? aF(LF, yF, VF) : QF(LF, yF, EF.compiled, VF)
+          build: LI,
+          workers: eI,
+          my: AI
+        } = GI, XI = II ?? GI.memoryMaximumBytes;
+        GI = null === AI.compiled ? CI(LI, eI, XI) : pI(LI, eI, AI.compiled, XI)
       }
-      return HF.loaded
+      return GI.loaded
     }
 
-    function wF(FF, LF, yF) {
-      if (null !== HF) return (0, VF.f)([]);
-      const EF = FF.filter((FF => !rF.has(FF.name))).map((FF => {
-        const EF = new AbortController,
-          pF = () => {
-            NF.downloaded = !1, null !== HF && EF.abort()
+    function dI(II, LI, eI) {
+      if (null !== GI) return (0, XI.d)([]);
+      const AI = II.filter((II => !yI.has(II.name))).map((II => {
+        const AI = new AbortController,
+          SI = () => {
+            uI.downloaded = !1, null !== GI && AI.abort()
           },
-          NF = {
-            compiled: (0, UF.b)((() => (0, uF.b)(FF, (0, ZF.d)(FF.name, "ahead"), {
-              priority: LF,
-              hL: EF.signal,
-              onProgress: yF,
+          uI = {
+            compiled: (0, aI.e)((() => (0, fI.d)(II, (0, KI.b)(II.name, "ahead"), {
+              priority: LI,
+              VL: AI.signal,
+              onProgress: eI,
               onDownloaded: () => {
-                NF.downloaded = !0
+                uI.downloaded = !0
               },
-              onRefetch: pF,
+              onRefetch: SI,
               retries: {
-                onRetry: pF
+                onRetry: SI
               }
             }))),
-            cancel: EF,
+            cancel: AI,
             downloaded: !1,
             state: "compiling"
           };
-        return rF.set(FF.name, NF), (0, VF.j)((LF => {
-          (0, VF.t)(NF.compiled, (() => {
-            NF.downloaded = !0, NF.state = "compiled", LF()
-          }), (yF => {
-            NF.state = "failed", EF.signal.aborted || console.warn(`Bloxd wasm: ${FF.name}'s compile ahead of the load failed: the load compiles it afresh`, yF), LF()
+        return yI.set(II.name, uI), (0, XI.e)((LI => {
+          (0, XI.n)(uI.compiled, (() => {
+            uI.downloaded = !0, uI.state = "compiled", LI()
+          }), (eI => {
+            uI.state = "failed", AI.signal.aborted || console.warn(`Bloxd wasm: ${II.name}'s compile ahead of the load failed: the load compiles it afresh`, eI), LI()
           }))
         }))
       }));
-      return (0, VF.f)(EF)
+      return (0, XI.d)(AI)
     }
 
-    function aF(FF, LF, yF) {
-      CF ??= JF(LF.name === FF.name ? [FF.name] : [FF.name, LF.name]);
-      const UF = {
+    function CI(II, LI, eI) {
+      HI ??= vI(LI.name === II.name ? [II.name] : [II.name, LI.name]);
+      const aI = {
           compiled: null
         },
-        ZF = (0, EF.C)((async () => {
-          (0, pF.q)(), AF.clear();
-          const yF = qF(FF),
-            EF = LF.name === FF.name ? yF : qF(LF);
+        KI = (0, AI.x)((async () => {
+          (0, SI.s)(), TI.clear();
+          const eI = mI(II),
+            AI = LI.name === II.name ? eI : mI(LI);
           for (const {
-              cancel: FF
+              cancel: II
             }
-            of rF.values()) FF.abort();
-          rF.clear(), await (0, VF.f)([yF, EF]);
-          const ZF = await yF,
-            uF = await EF;
-          return (0, pF.q)(), UF.compiled = {
-            module: ZF,
-            workerModule: uF
-          }, UF.compiled
-        }), FF, yF);
+            of yI.values()) II.abort();
+          yI.clear(), await (0, XI.d)([eI, AI]);
+          const KI = await eI,
+            fI = await AI;
+          return (0, SI.s)(), aI.compiled = {
+            module: KI,
+            workerModule: fI
+          }, aI.compiled
+        }), II, eI);
       return {
-        build: FF,
-        workers: LF,
-        memoryMaximumBytes: yF,
-        loaded: ZF,
-        Ar: UF,
+        build: II,
+        workers: LI,
+        memoryMaximumBytes: eI,
+        loaded: KI,
+        my: aI,
         recycled: !1
       }
     }
 
-    function RF(FF) {
-      return AF.get(FF)
+    function wI(II) {
+      return TI.get(II)
     }
 
-    function qF(FF) {
-      let LF = performance.now();
-      const yF = rF.get(FF.name);
-      rF.delete(FF.name);
-      const EF = !0 === yF?.downloaded ? yF : void 0;
-      return void 0 !== yF && void 0 === EF && yF.cancel.abort(), (0, VF.j)(((yF, ZF) => {
-        const pF = (EF, VF) => {
-            AF.set(FF.name, {
-              path: VF,
-              ms: performance.now() - LF
-            }), yF(EF)
+    function mI(II) {
+      let LI = performance.now();
+      const eI = yI.get(II.name);
+      yI.delete(II.name);
+      const AI = !0 === eI?.downloaded ? eI : void 0;
+      return void 0 !== eI && void 0 === AI && eI.cancel.abort(), (0, XI.e)(((eI, KI) => {
+        const SI = (AI, XI) => {
+            TI.set(II.name, {
+              path: XI,
+              ms: performance.now() - LI
+            }), eI(AI)
           },
-          uF = () => {
-            (0, VF.t)(fF(FF, "load", {}, (() => {
-              (0, UF.j)() && (LF = performance.now())
-            })), (FF => {
+          fI = () => {
+            (0, XI.n)(sI(II, "load", {}, (() => {
+              (0, aI.j)() && (LI = performance.now())
+            })), (II => {
               let {
-                module: LF,
-                path: yF
-              } = FF;
-              pF(LF, yF)
-            }), ZF)
+                module: LI,
+                path: eI
+              } = II;
+              SI(LI, eI)
+            }), KI)
           };
-        void 0 === EF ? uF() : (0, VF.t)(EF.compiled, (FF => {
-          pF(FF, "ahead")
-        }), uF)
+        void 0 === AI ? fI() : (0, XI.n)(AI.compiled, (II => {
+          SI(II, "ahead")
+        }), fI)
       }))
     }
-    async function gF(FF, LF) {
+    async function UI(II, LI) {
       const {
-        module: yF
-      } = await fF(FF, "optional", {
-        retries: LF
+        module: eI
+      } = await sI(II, "optional", {
+        retries: LI
       });
-      return yF
+      return eI
     }
-    async function fF(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        EF = arguments.length > 3 ? arguments[3] : void 0;
-      const VF = () => (EF?.(), (0, uF.d)(FF, (0, ZF.d)(FF.name, LF), yF));
-      return await ("optional" === LF ? (0, UF.f)(VF) : (0, UF.b)(VF))
+    async function sI(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        AI = arguments.length > 3 ? arguments[3] : void 0;
+      const XI = () => (AI?.(), (0, fI.e)(II, (0, KI.b)(II.name, LI), eI));
+      return await ("optional" === LI ? (0, aI.h)(XI) : (0, aI.e)(XI))
     }
   },
-  44138: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => VF,
-      e: () => EF
+  43999: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => XI,
+      h: () => AI
     });
-    const EF = {
+    const AI = {
       name: "bloxd_wasm_workers",
       url: function() {
-        return new yF.U(yF(44141))
+        return new eI.U(eI(44005))
       }
     };
-    const VF = {
+    const XI = {
       name: "bloxd_wasm_models",
       url: function() {
-        return new yF.U(yF(44149))
+        return new eI.U(eI(44008))
       }
     }
   },
-  41568: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => uF,
-      f: () => HF,
-      j: () => NF,
-      m: () => UF
+  41455: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => fI,
+      h: () => GI,
+      j: () => uI,
+      l: () => aI
     });
-    var EF = yF(3380);
-    let VF = null;
+    var AI = eI(3275);
+    let XI = null;
 
-    function UF() {
-      if (null === VF) {
-        const FF = (0, EF.j)((FF => {
-          FF()
+    function aI() {
+      if (null === XI) {
+        const II = (0, AI.e)((II => {
+          II()
         }));
-        VF = {
-          core: FF,
-          optional: FF
+        XI = {
+          core: II,
+          optional: II
         }
       }
     }
 
-    function ZF(FF) {
-      return (0, EF.j)((LF => {
-        const yF = () => {
-          LF()
+    function KI(II) {
+      return (0, AI.e)((LI => {
+        const eI = () => {
+          LI()
         };
-        (0, EF.t)(FF, yF, yF)
+        (0, AI.n)(II, eI, eI)
       }))
     }
 
-    function pF(FF, LF) {
-      return (0, EF.j)(((yF, VF) => {
-        const UF = () => {
-          let FF;
+    function SI(II, LI) {
+      return (0, AI.e)(((eI, XI) => {
+        const aI = () => {
+          let II;
           try {
-            FF = LF()
-          } catch (UF) {
-            return void VF(UF)
-          }(0, EF.t)(FF, yF, VF)
+            II = LI()
+          } catch (aI) {
+            return void XI(aI)
+          }(0, AI.n)(II, eI, XI)
         };
-        (0, EF.t)(FF, UF, UF)
+        (0, AI.n)(II, aI, aI)
       }))
     }
 
-    function uF(FF) {
-      if (null === VF) return FF();
-      const LF = pF(VF.core, FF);
-      return VF.core = ZF(LF), LF
+    function fI(II) {
+      if (null === XI) return II();
+      const LI = SI(XI.core, II);
+      return XI.core = KI(LI), LI
     }
 
-    function HF(FF) {
-      if (null === VF) return FF();
-      const LF = VF.optional,
-        yF = pF((0, EF.j)((FF => {
-          const yF = () => {
-              FF()
+    function GI(II) {
+      if (null === XI) return II();
+      const LI = XI.optional,
+        eI = SI((0, AI.e)((II => {
+          const eI = () => {
+              II()
             },
-            UF = () => {
-              (0, EF.t)((0, EF.j)((FF => {
-                const LF = () => {
-                  const yF = VF?.core;
-                  if (void 0 === yF) return void FF();
-                  const UF = () => {
-                    VF?.core === yF ? FF() : LF()
+            aI = () => {
+              (0, AI.n)((0, AI.e)((II => {
+                const LI = () => {
+                  const eI = XI?.core;
+                  if (void 0 === eI) return void II();
+                  const aI = () => {
+                    XI?.core === eI ? II() : LI()
                   };
-                  (0, EF.t)(yF, UF, UF)
+                  (0, AI.n)(eI, aI, aI)
                 };
-                LF()
-              })), yF, yF)
+                LI()
+              })), eI, eI)
             };
-          (0, EF.t)(LF, UF, UF)
-        })), FF);
-      return VF.optional = ZF(yF), yF
+          (0, AI.n)(LI, aI, aI)
+        })), II);
+      return XI.optional = KI(eI), eI
     }
 
-    function NF() {
-      return null !== VF
+    function uI() {
+      return null !== XI
     }
   },
-  10305: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => ZF
+  10110: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => KI
     });
-    var EF = yF(3371);
-    const VF = {
-      bloxd_wasm: () => "3285a8eb0912c0076a6b42ffc998734a03d9b682521224b02e367a1f45824a1f",
-      bloxd_wasm_client: () => "c56eaebf766e69fb08c622498d93dfc0a51d5a4cad10d7f6f375945ddb4e8da9",
-      bloxd_wasm_workers: () => "c3113c3804619866e2b76efaebc42a3c82984faa1767cc3ccdb59a2c06bd87cd",
-      bloxd_wasm_models: () => "4b31569f6dbd2b5943fd5e05124366f0410883f025c46c8162faad0a6fe8a536",
-      bloxd_wasm_webgpu: () => "8963a5ae4256c1f8dd56c2d4d3de6c17fd41ba27d78224149eddda88bf661fcd",
-      bloxd_wasm_webgl: () => "acd870c5ded36570958ed231bdb3a6ca6064b7545cdb3887c44bb15c44aef927",
-      bloxd_wasm_webgl1: () => "a2005c5d2d56906c1ef0563aca9603c399fad972282492ca73293ea4d3edcb94",
-      bloxd_wasm_replay: () => "ec97a06b4c2e50b42f466cfb4069260e106813bd266cdc5541a5b26d5e0c0270",
-      bloxd_wasm_recorder: () => "44e7f0c496bf317caaa447449accdaec783812f89e5e5bccc212a4831cd0849a",
-      bloxd_wasm_anim: () => "fa3f3e3dc0dfab9cf9ee49fc2bdbda1451fed373597c3f276615d2bca7279064",
-      bloxd_wasm_textures: () => "6cee8e6e845176daeb89a8446ec0cf8f225d55bff57c7d50d4a9612da2244cb6",
-      bloxd_wasm_shader_pack: () => "12fdc2a2dfbb1b95c79f2bd3255c979bd287ec8e04cc57a80553f995bf325942"
+    var AI = eI(3263);
+    const XI = {
+      bloxd_wasm: () => "41ae748d997eb95d68b16644fe095d771e5af79406b90bcfbe0c7739217aadea",
+      bloxd_wasm_client: () => "4f05507a3163c9064c5390a99f1eed9c8e3ed6cad54e97c8366cbe58ef8eefc7",
+      bloxd_wasm_workers: () => "216cb6ea49d65edf1573b2acb70e83ac98f4893ec6d868f83766d49b97b514bc",
+      bloxd_wasm_models: () => "ce3f20827477061bd38e91919f31f69ddf5f63954c1bb5a71862be113d24ca48",
+      bloxd_wasm_webgpu: () => "215b9fce81f96f024a3e02e474d85a82191dc3d53b0a04c05587d30973d69c5e",
+      bloxd_wasm_webgl: () => "aa9b1155bcfef1821d46a4c5ed09c54531e8ce0f35fa697681ac06e0069e9498",
+      bloxd_wasm_webgl1: () => "1d97cb9a46c78d80f3988de9e33db874bbd2f7cd537f2b9410e45296355854e4",
+      bloxd_wasm_replay: () => "d5a85dd719e2785bcaba0f10922dd299af9daf6a6b09b2f1bb256d398ae4063b",
+      bloxd_wasm_recorder: () => "9d99761186d18cc043e759de6804b6dc855cb707add0965578ad185706893632",
+      bloxd_wasm_anim: () => "6f849d9c182c0faa0be396880417f5e7c4a2bfce458771d023d8e2f35abddcd6",
+      bloxd_wasm_textures: () => "b6a16d90710ed98f0b18fdc4649b0217140e4edf8c7ece8b5e55185a590f7024",
+      bloxd_wasm_shader_pack: () => "80947b7b0efa3c4d5c4968979c77c82288f6c3c1804f29e66d000b365e44bb13"
     };
-    var UF = yF(7578);
+    var aI = eI(7475);
 
-    function ZF(FF, LF) {
-      const yF = Object.prototype.hasOwnProperty.call(VF, FF) ? VF[FF]() : void 0;
-      if (void 0 !== yF) return {
-        sha256: yF,
+    function KI(II, LI) {
+      const eI = Object.prototype.hasOwnProperty.call(XI, II) ? XI[II]() : void 0;
+      if (void 0 !== eI) return {
+        sha256: eI,
         onMismatch: () => {
-          (0, UF.p)(FF, LF)
+          (0, aI.o)(II, LI)
         },
         onReloaded: () => {
-          (0, UF.p)(FF, "reload")
+          (0, aI.o)(II, "reload")
         }
       };
-      throw new EF.h(`${FF} has no release digest, so this build refuses it`)
+      throw new AI.j(`${II} has no release digest, so this build refuses it`)
     }
   },
-  44168: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => NF,
-      f: () => rF,
-      i: () => HF,
-      k: () => uF
+  44028: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => uI,
+      d: () => yI,
+      f: () => GI,
+      g: () => fI
     });
-    var EF = yF(3377),
-      VF = yF(3371),
-      UF = yF(44170);
-    const ZF = new Map;
-    let pF = null;
+    var AI = eI(3272),
+      XI = eI(3263),
+      aI = eI(44030);
+    const KI = new Map;
+    let SI = null;
 
-    function uF(FF) {
-      const LF = FF.url();
-      ZF.set(LF.href, {
-        url: LF,
-        replace: !0 === ZF.get(LF.href)?.replace
+    function fI(II) {
+      const LI = II.url();
+      KI.set(LI.href, {
+        url: LI,
+        replace: !0 === KI.get(LI.href)?.replace
       })
     }
 
-    function HF(FF) {
-      const LF = FF.url();
-      (0, UF.f)(LF), ZF.set(LF.href, {
-        url: LF,
+    function GI(II) {
+      const LI = II.url();
+      (0, aI.h)(LI), KI.set(LI.href, {
+        url: LI,
         replace: !0
       })
     }
 
-    function NF() {
-      let FF = 0;
+    function uI() {
+      let II = 0;
       for (const {
-          url: LF,
-          replace: yF
+          url: LI,
+          replace: eI
         }
-        of ZF.values())(0, UF.d)(LF, yF) && FF++;
+        of KI.values())(0, aI.f)(LI, eI) && II++;
       return {
-        due: ZF.size - FF,
-        filledBefore: FF
+        due: KI.size - II,
+        filledBefore: II
       }
     }
 
-    function rF() {
-      return pF ??= async function() {
-        const FF = {
+    function yI() {
+      return SI ??= async function() {
+        const II = {
           downloaded: 0,
           failed: 0
         };
-        for (const [yF, {
-            url: pF,
-            replace: uF
-          }] of [...ZF])
-          if ((0, UF.d)(pF, uF)) ZF.delete(yF);
+        for (const [eI, {
+            url: SI,
+            replace: fI
+          }] of [...KI])
+          if ((0, aI.f)(SI, fI)) KI.delete(eI);
           else {
             try {
-              await (0, VF.A)(pF, {
+              await (0, XI.A)(SI, {
                 priority: "low",
-                cache: uF ? "reload" : "default",
+                cache: fI ? "reload" : "default",
                 keep: !1
               })
-            } catch (LF) {
-              console.warn(`Bloxd wasm: ${yF} didn't download for the HTTP cache: its next load takes its copy again: ${(0,EF.h)(LF)}`), FF.failed++;
+            } catch (LI) {
+              console.warn(`Bloxd wasm: ${eI} didn't download for the HTTP cache: its next load takes its copy again: ${(0,AI.h)(LI)}`), II.failed++;
               continue
             }
-            ZF.delete(yF), (0, UF.l)(pF, uF), FF.downloaded++
-          } return FF
+            KI.delete(eI), (0, aI.l)(SI, fI), II.downloaded++
+          } return II
       }().finally((() => {
-        pF = null
-      })), pF
+        SI = null
+      })), SI
     }
   },
-  44170: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => rF,
-      d: () => GF,
-      f: () => CF,
-      h: () => AF,
-      l: () => eF
+  44030: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => yI,
+      f: () => cI,
+      h: () => HI,
+      k: () => TI,
+      l: () => JI
     });
-    const EF = "bloxd-wasmDownloaded",
-      VF = "bloxd-wasmFilled",
-      UF = 12;
+    const AI = "bloxd-wasmDownloaded",
+      XI = "bloxd-wasmFilled",
+      aI = 12;
 
-    function ZF(FF) {
-      return FF.pathname.slice(FF.pathname.lastIndexOf("/") + 1)
+    function KI(II) {
+      return II.pathname.slice(II.pathname.lastIndexOf("/") + 1)
     }
 
-    function pF(FF) {
+    function SI(II) {
       try {
         if ("undefined" === typeof localStorage) return null;
-        const LF = JSON.parse(localStorage.getItem(FF) ?? "[]");
-        return Array.isArray(LF) ? LF.filter((FF => "string" === typeof FF)) : []
-      } catch (LF) {
-        return console.warn(`Bloxd wasm: the record ${FF} could not be read: taking it as empty`, LF), null
+        const LI = JSON.parse(localStorage.getItem(II) ?? "[]");
+        return Array.isArray(LI) ? LI.filter((II => "string" === typeof II)) : []
+      } catch (LI) {
+        return console.warn(`Bloxd wasm: the record ${II} could not be read: taking it as empty`, LI), null
       }
     }
 
-    function uF(FF, LF, yF) {
+    function fI(II, LI, eI) {
       try {
-        localStorage.setItem(FF, JSON.stringify(LF.slice(-UF)))
-      } catch (EF) {
-        console.warn(`Bloxd wasm: ${yF}`, EF)
+        localStorage.setItem(II, JSON.stringify(LI.slice(-aI)))
+      } catch (AI) {
+        console.warn(`Bloxd wasm: ${eI}`, AI)
       }
     }
 
-    function HF(FF, LF) {
-      return FF.filter((FF => FF !== LF))
+    function GI(II, LI) {
+      return II.filter((II => II !== LI))
     }
 
-    function NF(FF, LF, yF) {
-      const EF = pF(FF);
-      null !== EF && uF(FF, [...HF(EF, LF), LF], yF)
+    function uI(II, LI, eI) {
+      const AI = SI(II);
+      null !== AI && fI(II, [...GI(AI, LI), LI], eI)
     }
 
-    function rF(FF) {
-      return function(FF, LF) {
-        return pF(FF)?.includes(ZF(LF)) ?? !1
-      }(EF, FF)
+    function yI(II) {
+      return function(II, LI) {
+        return SI(II)?.includes(KI(LI)) ?? !1
+      }(AI, II)
     }
 
-    function AF(FF) {
-      NF(EF, ZF(FF), `${ZF(FF)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
+    function TI(II) {
+      uI(AI, KI(II), `${KI(II)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
     }
 
-    function CF(FF) {
-      const LF = pF(EF),
-        yF = ZF(FF);
-      !0 === LF?.includes(yF) && uF(EF, HF(LF, yF), `${yF} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
+    function HI(II) {
+      const LI = SI(AI),
+        eI = KI(II);
+      !0 === LI?.includes(eI) && fI(AI, GI(LI, eI), `${eI} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
     }
 
-    function JF(FF, LF) {
-      return LF ? `${ZF(FF)}#replace` : ZF(FF)
+    function vI(II, LI) {
+      return LI ? `${KI(II)}#replace` : KI(II)
     }
 
-    function GF(FF, LF) {
-      return pF(VF)?.includes(JF(FF, LF)) ?? !1
+    function cI(II, LI) {
+      return SI(XI)?.includes(vI(II, LI)) ?? !1
     }
 
-    function eF(FF, LF) {
-      NF(VF, JF(FF, LF), `${ZF(FF)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), AF(FF)
+    function JI(II, LI) {
+      uI(XI, vI(II, LI), `${KI(II)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), TI(II)
     }
   },
-  44165: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => cF,
-      b: () => BF,
-      g: () => mF,
-      k: () => DF
+  44019: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => jI,
+      d: () => EI,
+      g: () => QI,
+      h: () => MI
     });
-    var EF = yF(3377),
-      VF = yF(3371),
-      UF = yF(3380),
-      ZF = yF(44168),
-      pF = yF(44170),
-      uF = yF(7578);
-    const HF = Reflect.apply,
-      NF = "undefined" === typeof Worker ? void 0 : Worker,
-      rF = NF?.prototype.postMessage,
-      AF = NF?.prototype.terminate,
-      CF = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
-      JF = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
-      GF = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
-      eF = function() {
+    var AI = eI(3272),
+      XI = eI(3263),
+      aI = eI(3275),
+      KI = eI(44028),
+      SI = eI(44030),
+      fI = eI(7475);
+    const GI = Reflect.apply,
+      uI = "undefined" === typeof Worker ? void 0 : Worker,
+      yI = uI?.prototype.postMessage,
+      TI = uI?.prototype.terminate,
+      HI = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
+      vI = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
+      cI = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
+      JI = function() {
         try {
-          return (0, uF.h)(NF, "Worker", !0) && (0, uF.h)(rF, "postMessage") && (0, uF.h)(AF, "terminate") && (0, uF.h)(GF, "buffer") && void 0 !== CF && void 0 !== JF
+          return (0, fI.f)(uI, "Worker", !0) && (0, fI.f)(yI, "postMessage") && (0, fI.f)(TI, "terminate") && (0, fI.f)(cI, "buffer") && void 0 !== HI && void 0 !== vI
         } catch {
           return !1
         }
       }();
-    let bF = !1;
+    let BI = !1;
 
-    function vF() {
-      return eF && !bF
+    function hI() {
+      return JI && !BI
     }
-    class QF {
+    class pI {
       worker = null;
       failed = !1;
       constructor() {
-        if (vF()) try {
-          this.worker = wF(), HF(CF, this.worker, ["error", () => {
+        if (hI()) try {
+          this.worker = dI(), GI(HI, this.worker, ["error", () => {
             this.failed = !0
           }])
         } catch {
@@ -569,125 +569,125 @@ export const modules = {
         }
       }
       take() {
-        const FF = this.worker;
-        if (this.worker = null, null !== FF && this.failed) throw HF(AF, FF, []), new Error("it did not run");
-        return FF
+        const II = this.worker;
+        if (this.worker = null, null !== II && this.failed) throw GI(TI, II, []), new Error("it did not run");
+        return II
       }
       stop() {
-        const FF = this.worker;
-        this.worker = null, null !== FF && HF(AF, FF, [])
+        const II = this.worker;
+        this.worker = null, null !== II && GI(TI, II, [])
       }
     }
-    class MF {
+    class zI {
       decoded;
       worker;
       reject;
-      constructor(FF, LF, yF, ZF, pF) {
+      constructor(II, LI, eI, KI, SI) {
         try {
-          this.worker = pF?.take() ?? wF()
-        } catch (NF) {
-          throw bF = !0, new Error(`The zstd decoder's worker did not start: ${(0,EF.h)(NF)}`)
+          this.worker = SI?.take() ?? dI()
+        } catch (uI) {
+          throw BI = !0, new Error(`The zstd decoder's worker did not start: ${(0,AI.h)(uI)}`)
         }
-        const uF = this.worker;
-        this.decoded = (0, UF.j)(((LF, UF) => {
-          this.reject = UF;
-          const pF = (FF, LF) => {
-            HF(CF, uF, [FF, LF])
+        const fI = this.worker;
+        this.decoded = (0, aI.e)(((LI, aI) => {
+          this.reject = aI;
+          const SI = (II, LI) => {
+            GI(HI, fI, [II, LI])
           };
-          pF("message", (FF => {
-            ZF();
+          SI("message", (II => {
+            KI();
             try {
-              const UF = HF(JF, FF, []);
-              if (!0 === UF) LF();
+              const aI = GI(vI, II, []);
+              if (!0 === aI) LI();
               else {
-                if ("string" === typeof UF) throw UF.startsWith(EF.e) && (bF = !0), new Error(UF);
-                yF(UF, HF(VF.o, UF, []))
+                if ("string" === typeof aI) throw aI.startsWith(AI.e) && (BI = !0), new Error(aI);
+                eI(aI, GI(XI.r, aI, []))
               }
-            } catch (NF) {
-              UF(NF)
+            } catch (uI) {
+              aI(uI)
             }
-          })), pF("error", (() => {
-            bF = !0, UF(new Error("The zstd decoder's worker did not run"))
-          })), pF("messageerror", (() => {
-            UF(new Error(`${FF}'s decoder sent a piece that could not be read`))
+          })), SI("error", (() => {
+            BI = !0, aI(new Error("The zstd decoder's worker did not run"))
+          })), SI("messageerror", (() => {
+            aI(new Error(`${II}'s decoder sent a piece that could not be read`))
           }))
-        })), (0, VF.N)(this.decoded), HF(rF, uF, [
-          [FF, LF]
+        })), (0, XI.M)(this.decoded), GI(yI, fI, [
+          [II, LI]
         ])
       }
-      push(FF) {
-        HF(rF, this.worker, [FF, [HF(GF, FF, [])]])
+      push(II) {
+        GI(yI, this.worker, [II, [GI(cI, II, [])]])
       }
       end() {
-        HF(rF, this.worker, [null])
+        GI(yI, this.worker, [null])
       }
       markWorkerFailed() {
-        bF = !0
+        BI = !0
       }
-      fail(FF) {
-        this.reject(FF), this.terminate()
+      fail(II) {
+        this.reject(II), this.terminate()
       }
       terminate() {
-        HF(AF, this.worker, [])
+        GI(TI, this.worker, [])
       }
     }
 
-    function wF() {
-      if (globalThis.Worker !== NF) throw new Error("Worker is not the one the page loaded with");
-      return new Worker(new URL(yF.p + yF.u(93), yF.b), {
+    function dI() {
+      if (globalThis.Worker !== uI) throw new Error("Worker is not the one the page loaded with");
+      return new Worker(new URL(eI.p + eI.u(93), eI.b), {
         name: "wasmZstdDecoder",
         type: "module"
       })
     }
-    const aF = Reflect.apply,
-      RF = ArrayBuffer,
-      qF = "undefined" === typeof Response ? void 0 : Response,
-      gF = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
-      fF = function() {
-        let FF;
-        void 0 !== gF && new gF({
+    const CI = Reflect.apply,
+      wI = ArrayBuffer,
+      mI = "undefined" === typeof Response ? void 0 : Response,
+      UI = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
+      sI = function() {
+        let II;
+        void 0 !== UI && new UI({
           __proto__: null,
-          start(LF) {
+          start(LI) {
             const {
-              enqueue: yF,
-              close: EF,
-              error: VF
-            } = Object.getPrototypeOf(LF);
-            FF = {
-              enqueue: yF,
-              close: EF,
-              error: VF
+              enqueue: eI,
+              close: AI,
+              error: XI
+            } = Object.getPrototypeOf(LI);
+            II = {
+              enqueue: eI,
+              close: AI,
+              error: XI
             }
           }
         }, {
           __proto__: null
         });
-        return FF
+        return II
       }(),
-      tF = function() {
+      WI = function() {
         try {
-          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== fF && (0, uF.h)(qF, "Response", !0) && (0, uF.h)(gF, "ReadableStream", !0) && (0, uF.h)(fF.enqueue, "enqueue") && (0, uF.h)(fF.close, "close") && (0, uF.h)(fF.error, "error") && (0, uF.h)(VF.T, "body") && (0, uF.h)(VF.I, "getReader") && (0, uF.h)(VF.P, "read")
+          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== sI && (0, fI.f)(mI, "Response", !0) && (0, fI.f)(UI, "ReadableStream", !0) && (0, fI.f)(sI.enqueue, "enqueue") && (0, fI.f)(sI.close, "close") && (0, fI.f)(sI.error, "error") && (0, fI.f)(XI.P, "body") && (0, fI.f)(XI.E, "getReader") && (0, fI.f)(XI.O, "read")
         } catch {
           return !1
         }
       }();
-    async function XF(FF, LF, yF, ZF, pF, uF, HF) {
-      const NF = new RF(LF),
+    async function FI(II, LI, eI, KI, SI, fI, GI) {
+      const uI = new wI(LI),
         {
-          controller: rF,
-          compiled: AF
-        } = function(FF) {
+          controller: yI,
+          compiled: TI
+        } = function(II) {
           try {
-            let FF;
-            const LF = new gF({
+            let II;
+            const LI = new UI({
                 __proto__: null,
-                start(LF) {
-                  FF = LF
+                start(LI) {
+                  II = LI
                 }
               }, {
                 __proto__: null
               }),
-              yF = new qF(LF, {
+              eI = new mI(LI, {
                 __proto__: null,
                 headers: {
                   __proto__: null,
@@ -695,233 +695,233 @@ export const modules = {
                 }
               });
             return {
-              controller: FF,
-              compiled: (0, VF.N)((0, VF.u)((0, VF.Z)(yF)))
+              controller: II,
+              compiled: (0, XI.M)((0, XI.v)((0, XI.X)(eI)))
             }
-          } catch (LF) {
-            throw new Error(`${FF} could not be streamed into a compile: ${(0,EF.h)(LF)}`)
+          } catch (LI) {
+            throw new Error(`${II} could not be streamed into a compile: ${(0,AI.h)(LI)}`)
           }
-        }(FF),
+        }(II),
         {
-          enqueue: CF,
-          close: JF,
-          error: GF
-        } = fF,
-        eF = FF => {
+          enqueue: HI,
+          close: vI,
+          error: cI
+        } = sI,
+        JI = II => {
           try {
-            aF(GF, rF, [FF])
+            CI(cI, yI, [II])
           } catch {}
         };
-      let bF = 0;
-      const vF = (yF, EF) => {
-        if (bF + EF > LF) throw new Error(`${FF} decoded past its module's ${LF} bytes`);
-        aF(VF.U, new VF.k(NF), [new VF.k(yF), bF]);
+      let BI = 0;
+      const hI = (eI, AI) => {
+        if (BI + AI > LI) throw new Error(`${II} decoded past its module's ${LI} bytes`);
+        CI(XI.S, new XI.n(uI), [new XI.n(eI), BI]);
         try {
-          aF(CF, rF, [new VF.k(NF, bF, EF)])
+          CI(HI, yI, [new XI.n(uI, BI, AI)])
         } catch {}
-        bF += EF
+        BI += AI
       };
-      let QF, wF;
+      let pI, dI;
       try {
-        QF = new MF(FF, LF, vF, ZF, HF)
-      } catch (nF) {
-        throw eF(nF), nF
+        pI = new zI(II, LI, hI, KI, GI)
+      } catch (DI) {
+        throw JI(DI), DI
       }
-      const tF = FF => {
-        QF.fail(FF), void 0 !== wF && kF(wF)
+      const WI = II => {
+        pI.fail(II), void 0 !== dI && lI(dI)
       };
-      let XF = !1;
-      yF.addEventListener("abort", (() => {
-        XF && QF.markWorkerFailed(), tF(new Error(`${FF} stalled`))
+      let FI = !1;
+      eI.addEventListener("abort", (() => {
+        FI && pI.markWorkerFailed(), WI(new Error(`${II} stalled`))
       }), {
         once: !0
-      }), (0, UF.t)(AF, (() => {}), tF);
+      }), (0, aI.n)(TI, (() => {}), WI);
       try {
-        let uF;
+        let fI;
         try {
-          uF = await fetch(FF, {
-            signal: yF
+          fI = await fetch(II, {
+            signal: eI
           })
-        } catch (nF) {
-          throw new Error(`Fetching ${FF} failed: ${(0,EF.h)(nF)}`)
+        } catch (DI) {
+          throw new Error(`Fetching ${II} failed: ${(0,AI.h)(DI)}`)
         }
         const {
-          ok: HF,
-          status: NF,
-          body: rF
-        } = function(FF, LF) {
+          ok: GI,
+          status: uI,
+          body: yI
+        } = function(II, LI) {
           try {
             const {
-              ok: FF,
-              status: yF
-            } = LF;
+              ok: II,
+              status: eI
+            } = LI;
             return {
-              ok: FF,
-              status: yF,
-              body: aF(VF.T, LF, [])
+              ok: II,
+              status: eI,
+              body: CI(XI.P, LI, [])
             }
           } catch {
-            throw new Error(`${FF} came in a response a page script made`)
+            throw new Error(`${II} came in a response a page script made`)
           }
-        }(FF, uF);
-        if (!HF) throw new Error(`Fetching ${FF} failed: HTTP ${NF}`);
-        ZF();
-        const AF = aF(VF.I, rF, []);
-        wF = AF;
-        const CF = () => {
-          kF(AF)
+        }(II, fI);
+        if (!GI) throw new Error(`Fetching ${II} failed: HTTP ${uI}`);
+        KI();
+        const TI = CI(XI.E, yI, []);
+        dI = TI;
+        const HI = () => {
+          lI(TI)
         };
-        for ((0, UF.t)(QF.decoded, CF, CF);;) {
-          let LF;
+        for ((0, aI.n)(pI.decoded, HI, HI);;) {
+          let LI;
           try {
-            LF = await aF(VF.P, AF, [])
-          } catch (nF) {
-            throw new Error(`Downloading ${FF} failed: ${(0,EF.h)(nF)}`)
+            LI = await CI(XI.O, TI, [])
+          } catch (DI) {
+            throw new Error(`Downloading ${II} failed: ${(0,AI.h)(DI)}`)
           }
-          if (LF.done) break;
-          ZF(), QF.push(LF.value)
+          if (LI.done) break;
+          KI(), pI.push(LI.value)
         }
-        if (XF = !0, QF.end(), await QF.decoded, pF(), bF !== LF) throw new Error(`${FF} ended before its module did`)
-      } catch (nF) {
-        throw eF(nF), tF(nF), nF
+        if (FI = !0, pI.end(), await pI.decoded, SI(), BI !== LI) throw new Error(`${II} ended before its module did`)
+      } catch (DI) {
+        throw JI(DI), WI(DI), DI
       }
-      QF.terminate();
+      pI.terminate();
       try {
-        aF(JF, rF, [])
+        CI(vI, yI, [])
       } catch {}
-      const PF = await AF;
-      return void 0 !== uF && await (0, VF.s)(FF, new VF.k(NF), {
-        sha256: uF.sha256,
+      const nI = await TI;
+      return void 0 !== fI && await (0, XI.u)(II, new XI.n(uI), {
+        sha256: fI.sha256,
         onMismatch: () => {}
-      }), PF
+      }), nI
     }
 
-    function kF(FF) {
+    function lI(II) {
       try {
-        (0, VF.N)(FF.cancel())
+        (0, XI.M)(II.cancel())
       } catch {}
     }
-    const PF = ".zst.bin",
-      nF = 1e3;
-    let IF = !1;
+    const nI = ".zst.bin",
+      DI = 1e3;
+    let OI = !1;
 
-    function DF() {
-      IF = !0
+    function MI() {
+      OI = !0
     }
-    let WF = null;
+    let NI = null;
 
-    function KF(FF) {
-      return WF ??= function() {
-        const FF = new Map,
-          LF = "bloxd_wasm_webgpu:6311978,bloxd_wasm_webgl:6835000,bloxd_wasm_webgl1:5510730,bloxd_wasm_workers:506922,bloxd_wasm_models:479877,bloxd_wasm_client:4032678";
-        for (const yF of LF?.split(",") ?? []) {
-          const [LF = "", EF] = yF.split(":"), VF = Number(EF);
-          Number.isInteger(VF) && VF > 0 && FF.set(LF, VF)
+    function ZI(II) {
+      return NI ??= function() {
+        const II = new Map,
+          LI = "bloxd_wasm_webgpu:6311978,bloxd_wasm_webgl:6835000,bloxd_wasm_webgl1:5510730,bloxd_wasm_workers:506922,bloxd_wasm_models:479877,bloxd_wasm_client:4032678";
+        for (const eI of LI?.split(",") ?? []) {
+          const [LI = "", AI] = eI.split(":"), XI = Number(AI);
+          Number.isInteger(XI) && XI > 0 && II.set(LI, XI)
         }
-        return FF
-      }(), WF.get(FF)
+        return II
+      }(), NI.get(II)
     }
-    async function cF(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const uF = KF(FF.name);
-      if (void 0 === uF) return zF(await BF(FF, LF, yF), "cold-wasm");
-      const HF = tF && !IF ? new QF : null;
-      let NF;
+    async function jI(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const fI = ZI(II.name);
+      if (void 0 === fI) return VI(await EI(II, LI, eI), "cold-wasm");
+      const GI = WI && !OI ? new pI : null;
+      let uI;
       try {
-        if ((0, pF.b)(FF.url()) && await async function(FF) {
-            const LF = new AbortController;
-            let yF;
-            const EF = (0, UF.j)((FF => {
-              yF = setTimeout((() => {
-                LF.abort(), FF(null)
-              }), nF)
+        if ((0, SI.e)(II.url()) && await async function(II) {
+            const LI = new AbortController;
+            let eI;
+            const AI = (0, aI.e)((II => {
+              eI = setTimeout((() => {
+                LI.abort(), II(null)
+              }), DI)
             }));
             try {
-              const yF = fetch(FF.href, {
+              const eI = fetch(II.href, {
                   cache: "only-if-cached",
                   mode: "same-origin",
-                  signal: LF.signal
+                  signal: LI.signal
                 }),
-                ZF = await (0, UF.r)([yF, EF]);
-              return !!ZF?.ok && ((0, VF.N)(ZF.body.cancel()), !0)
+                KI = await (0, aI.l)([eI, AI]);
+              return !!KI?.ok && ((0, XI.M)(KI.body.cancel()), !0)
             } catch {
               return !1
             } finally {
-              clearTimeout(yF)
+              clearTimeout(eI)
             }
-          }(FF.url())) return HF?.stop(), await async function(FF, LF, yF, VF) {
-          let UF = !1;
-          const pF = yF && {
-            sha256: yF.sha256,
+          }(II.url())) return GI?.stop(), await async function(II, LI, eI, XI) {
+          let aI = !1;
+          const SI = eI && {
+            sha256: eI.sha256,
             onMismatch: () => {
-              UF = !0
+              aI = !0
             }
           };
           try {
-            return zF(await BF(FF, pF, {
-              ...VF,
+            return VI(await EI(II, SI, {
+              ...XI,
               reloadOnMismatch: !1
             }), "warm")
-          } catch (uF) {
-            const pF = await oF(FF, LF, yF, null);
-            if (null === pF) {
-              if (!UF) throw uF;
-              console.warn(`${(0,EF.h)(uF)}: downloading it again past the HTTP cache`);
-              const LF = await BF(FF, yF, {
-                ...VF,
+          } catch (fI) {
+            const SI = await xI(II, LI, eI, null);
+            if (null === SI) {
+              if (!aI) throw fI;
+              console.warn(`${(0,AI.h)(fI)}: downloading it again past the HTTP cache`);
+              const LI = await EI(II, eI, {
+                ...XI,
                 reload: !0
               });
-              return yF?.onReloaded?.(), zF(LF, "warm-reloaded")
+              return eI?.onReloaded?.(), VI(LI, "warm-reloaded")
             }
-            return console.warn(`${FF.url().href} from the HTTP cache failed: ${(0,EF.h)(uF)}: loaded its copy instead`), (0, ZF.i)(FF), zF(pF, UF ? "warm-refused" : "warm-broken")
+            return console.warn(`${II.url().href} from the HTTP cache failed: ${(0,AI.h)(fI)}: loaded its copy instead`), (0, KI.f)(II), VI(SI, aI ? "warm-refused" : "warm-broken")
           }
-        }(FF, uF, LF, yF);
-        NF = await oF(FF, uF, LF, HF)
+        }(II, fI, LI, eI);
+        uI = await xI(II, fI, LI, GI)
       } finally {
-        HF?.stop()
+        GI?.stop()
       }
-      return null !== NF ? ((0, ZF.k)(FF), zF(NF, "cold-worker")) : zF(await BF(FF, LF, yF), "cold-wasm")
+      return null !== uI ? ((0, KI.g)(II), VI(uI, "cold-worker")) : VI(await EI(II, LI, eI), "cold-wasm")
     }
-    async function mF(FF) {
-      const LF = FF.url(),
-        yF = void 0 !== KF(FF.name);
-      yF && (0, pF.b)(LF) || await (0, VF.A)((yF ? hF(FF) : null) ?? LF, {
+    async function QI(II) {
+      const LI = II.url(),
+        eI = void 0 !== ZI(II.name);
+      eI && (0, SI.e)(LI) || await (0, XI.A)((eI ? iI(II) : null) ?? LI, {
         priority: "low",
         keep: !1
       })
     }
 
-    function hF(FF) {
-      return !IF && tF && vF() ? `${FF.url().href}${PF}` : null
+    function iI(II) {
+      return !OI && WI && hI() ? `${II.url().href}${nI}` : null
     }
 
-    function zF(FF, LF) {
+    function VI(II, LI) {
       return {
         __proto__: null,
-        module: FF,
-        path: LF
+        module: II,
+        path: LI
       }
     }
 
-    function BF(FF, LF, yF) {
-      return void 0 === KF(FF.name) ? (0, VF.z)(FF.url(), LF, yF) : (0, VF.z)(FF.url(), LF, {
-        ...yF,
+    function EI(II, LI, eI) {
+      return void 0 === ZI(II.name) ? (0, XI.z)(II.url(), LI, eI) : (0, XI.z)(II.url(), LI, {
+        ...eI,
         hideThen: !0,
         onDownloaded: () => {
-          (0, pF.h)(FF.url()), yF.onDownloaded?.()
+          (0, SI.k)(II.url()), eI.onDownloaded?.()
         }
       })
     }
-    async function oF(FF, LF, yF, UF) {
-      const ZF = hF(FF);
-      if (null === ZF) return null;
+    async function xI(II, LI, eI, aI) {
+      const KI = iI(II);
+      if (null === KI) return null;
       try {
-        return await (0, VF.V)(ZF, ((FF, EF, VF) => XF(ZF, LF, FF, EF, VF, yF, UF)))
-      } catch (pF) {
-        return console.warn(`${(0,EF.h)(pF)}: loading ${FF.url().href} instead`), null
+        return await (0, XI.V)(KI, ((II, AI, XI) => FI(KI, LI, II, AI, XI, eI, aI)))
+      } catch (SI) {
+        return console.warn(`${(0,AI.h)(SI)}: loading ${II.url().href} instead`), null
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

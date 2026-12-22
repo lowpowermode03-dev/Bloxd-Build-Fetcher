@@ -1,104 +1,104 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var FF = __webpack_require__.u,
-        LF = __webpack_require__.e,
-        yF = {},
-        EF = {};
-      __webpack_require__.u = function(LF) {
-        return FF(LF) + (yF.hasOwnProperty(LF) ? "?" + yF[LF] : "")
-      }, __webpack_require__.e = function(VF) {
-        return LF(VF).catch((function(LF) {
-          var UF = EF.hasOwnProperty(VF) ? EF[VF] : 4;
-          if (UF < 1) {
-            var ZF = FF(VF);
-            if (LF.message = "Loading chunk " + VF + " failed after 4 retries.\n(" + ZF + ")", LF.request = ZF, yF[VF] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete EF[VF]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === LF.code) {
-              var pF = __webpack_require__.miniCssF(VF);
-              LF.message = LF.message.replace("Loading chunk", "Loading CSS chunk").replace(ZF, pF), LF.request = pF, "function" === typeof reportError ? reportError(LF) : console.error(LF);
-              var uF = [];
-              return __webpack_require__.f.j(VF, uF), Promise.all(uF)
+      var II = __webpack_require__.u,
+        LI = __webpack_require__.e,
+        eI = {},
+        AI = {};
+      __webpack_require__.u = function(LI) {
+        return II(LI) + (eI.hasOwnProperty(LI) ? "?" + eI[LI] : "")
+      }, __webpack_require__.e = function(XI) {
+        return LI(XI).catch((function(LI) {
+          var aI = AI.hasOwnProperty(XI) ? AI[XI] : 4;
+          if (aI < 1) {
+            var KI = II(XI);
+            if (LI.message = "Loading chunk " + XI + " failed after 4 retries.\n(" + KI + ")", LI.request = KI, eI[XI] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete AI[XI]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === LI.code) {
+              var SI = __webpack_require__.miniCssF(XI);
+              LI.message = LI.message.replace("Loading chunk", "Loading CSS chunk").replace(KI, SI), LI.request = SI, "function" === typeof reportError ? reportError(LI) : console.error(LI);
+              var fI = [];
+              return __webpack_require__.f.j(XI, fI), Promise.all(fI)
             }
-            throw LF
+            throw LI
           }
-          return new Promise((function(FF) {
-            var LF = 4 - UF + 1;
+          return new Promise((function(II) {
+            var LI = 4 - aI + 1;
             setTimeout((function() {
-              var LF = "cache-bust=" + Date.now();
-              yF[VF] = LF, EF[VF] = UF - 1, FF(__webpack_require__.e(VF))
-            }), function(FF) {
-              return 500 * Math.pow(2, FF)
-            }(LF))
+              var LI = "cache-bust=" + Date.now();
+              eI[XI] = LI, AI[XI] = aI - 1, II(__webpack_require__.e(XI))
+            }), function(II) {
+              return 500 * Math.pow(2, II)
+            }(LI))
           }))
         }))
       }
     }
   })();
-  const FF = {
-      draw(FF, LF, yF, EF) {
-        const VF = new OffscreenCanvas(yF, EF),
-          UF = VF.getContext("2d", {
+  const II = {
+      draw(II, LI, eI, AI) {
+        const XI = new OffscreenCanvas(eI, AI),
+          aI = XI.getContext("2d", {
             willReadFrequently: !0
           });
-        return UF ? (UF.drawImage(FF, LF.x, 0, LF.width, FF.height, 0, 0, yF, EF), {
-          pixels: UF.getImageData(0, 0, yF, EF).data,
+        return aI ? (aI.drawImage(II, LI.x, 0, LI.width, II.height, 0, 0, eI, AI), {
+          pixels: aI.getImageData(0, 0, eI, AI).data,
           encode: async () => {
-            const FF = await VF.convertToBlob({
+            const II = await XI.convertToBlob({
               type: "image/webp",
               quality: .85
             });
-            return new Promise(((LF, yF) => {
-              const EF = new FileReader;
-              EF.onload = () => {
-                LF(EF.result)
-              }, EF.onerror = () => {
-                var FF;
-                yF(null !== (FF = EF.error) && void 0 !== FF ? FF : new Error("the picture did not encode"))
-              }, EF.readAsDataURL(FF)
+            return new Promise(((LI, eI) => {
+              const AI = new FileReader;
+              AI.onload = () => {
+                LI(AI.result)
+              }, AI.onerror = () => {
+                var II;
+                eI(null !== (II = AI.error) && void 0 !== II ? II : new Error("the picture did not encode"))
+              }, AI.readAsDataURL(II)
             }))
           }
         }) : null
       }
     },
-    LF = globalThis.WorkerGlobalScope;
-  void 0 !== LF && globalThis instanceof LF && function(FF, LF) {
-    let yF = Promise.resolve();
-    FF.onmessage = EF => {
+    LI = globalThis.WorkerGlobalScope;
+  void 0 !== LI && globalThis instanceof LI && function(II, LI) {
+    let eI = Promise.resolve();
+    II.onmessage = AI => {
       let {
-        data: VF
-      } = EF;
-      yF = yF.then((async () => {
+        data: XI
+      } = AI;
+      eI = eI.then((async () => {
         const {
-          id: yF,
-          bitmap: EF,
-          crop: UF,
-          width: ZF,
-          height: pF
-        } = VF;
+          id: eI,
+          bitmap: AI,
+          crop: aI,
+          width: KI,
+          height: SI
+        } = XI;
         try {
-          const VF = LF.draw(EF, UF, ZF, pF),
-            uF = null !== VF && function(FF) {
-              for (let LF = 3; LF < FF.length; LF += 4)
-                if (0 !== FF[LF]) return !0;
+          const XI = LI.draw(AI, aI, KI, SI),
+            fI = null !== XI && function(II) {
+              for (let LI = 3; LI < II.length; LI += 4)
+                if (0 !== II[LI]) return !0;
               return !1
-            }(VF.pixels) ? await VF.encode() : null;
-          FF.postMessage({
+            }(XI.pixels) ? await XI.encode() : null;
+          II.postMessage({
             type: "pictured",
-            id: yF,
-            url: uF
+            id: eI,
+            url: fI
           })
-        } catch (uF) {
-          FF.postMessage({
+        } catch (fI) {
+          II.postMessage({
             type: "failed",
-            message: String(uF)
+            message: String(fI)
           })
         } finally {
-          EF.close()
+          AI.close()
         }
       }))
-    }, FF.postMessage({
+    }, II.postMessage({
       type: "started"
     })
-  }(globalThis, FF)
+  }(globalThis, II)
 })();

@@ -1,469 +1,469 @@
 export const id = 143;
 export const ids = [143];
 export const modules = {
-  42453: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => eF,
-      f: () => vF,
-      g: () => CF,
-      j: () => MF,
-      n: () => AF,
-      q: () => QF,
-      u: () => bF
+  42380: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => JI,
+      h: () => hI,
+      k: () => HI,
+      n: () => zI,
+      o: () => TI,
+      r: () => pI,
+      v: () => BI
     });
-    var EF = yF(39270),
-      VF = yF(4263),
-      UF = yF(4271),
-      ZF = yF(12743),
-      pF = yF(1920),
-      uF = yF(6615),
-      HF = yF(70),
-      NF = yF(87),
-      rF = yF(1343);
+    var AI = eI(39175),
+      XI = eI(4155),
+      aI = eI(4162),
+      KI = eI(12583),
+      SI = eI(1840),
+      fI = eI(6488),
+      GI = eI(73),
+      uI = eI(97),
+      yI = eI(1336);
 
-    function AF() {
-      var FF;
-      return (0, pF.g)(VF.c, (0, VF.z)()), (0, rF.jsx)(rF.Fragment, {
-        children: null === (FF = (0, VF.z)()) || void 0 === FF ? void 0 : FF.content
+    function TI() {
+      var II;
+      return (0, SI.m)(XI.g, (0, XI.w)()), (0, yI.jsx)(yI.Fragment, {
+        children: null === (II = (0, XI.w)()) || void 0 === II ? void 0 : II.content
       })
     }
 
-    function CF(FF) {
-      var LF;
+    function HI(II) {
+      var LI;
       let {
-        show: yF
-      } = FF;
-      (0, pF.g)(VF.c, (0, VF.z)());
-      const uF = null === (LF = (0, VF.z)()) || void 0 === LF ? void 0 : LF.menu;
-      return (0, HF.useEffect)((() => {
-        var FF;
-        yF || (null === uF || void 0 === uF || null === (FF = uF.onClose) || void 0 === FF || FF.call(uF), (0, UF.k)())
-      }), [yF, uF]), (0, HF.useEffect)((() => yF ? (0, ZF.e)(UF.r, UF.f) : void 0), [yF]), (0, rF.jsx)(EF.b, {
-        showing: yF,
+        show: eI
+      } = II;
+      (0, SI.m)(XI.g, (0, XI.w)());
+      const fI = null === (LI = (0, XI.w)()) || void 0 === LI ? void 0 : LI.menu;
+      return (0, GI.useEffect)((() => {
+        var II;
+        eI || (null === fI || void 0 === fI || null === (II = fI.onClose) || void 0 === II || II.call(fI), (0, aI.p)())
+      }), [eI, fI]), (0, GI.useEffect)((() => eI ? (0, KI.f)(aI.v, aI.e) : void 0), [eI]), (0, yI.jsx)(AI.e, {
+        showing: eI,
         globallyUniqueKey: "clientGameMenu",
-        children: null === uF || void 0 === uF ? void 0 : uF.content
+        children: null === fI || void 0 === fI ? void 0 : fI.content
       })
     }
-    const JF = new Map;
+    const vI = new Map;
 
-    function GF(FF) {
-      let LF = JF.get(FF);
-      return LF || (LF = new uF.c, JF.set(FF, LF)), LF
+    function cI(II) {
+      let LI = vI.get(II);
+      return LI || (LI = new fI.b, vI.set(II, LI)), LI
     }
 
-    function eF(FF) {
+    function JI(II) {
       let {
-        placement: LF = "bottom"
-      } = FF;
-      const yF = (0, HF.useRef)(null);
-      return (0, HF.useLayoutEffect)((() => GF(LF).claim(yF.current)), [LF]), (0, rF.jsx)("div", {
-        ref: yF,
-        id: `clientGameHud-${LF}`,
+        placement: LI = "bottom"
+      } = II;
+      const eI = (0, GI.useRef)(null);
+      return (0, GI.useLayoutEffect)((() => cI(LI).claim(eI.current)), [LI]), (0, yI.jsx)("div", {
+        ref: eI,
+        id: `clientGameHud-${LI}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function bF(FF) {
-      return (0, uF.e)(GF(FF))
+    function BI(II) {
+      return (0, fI.e)(cI(II))
     }
 
-    function vF(FF) {
+    function hI(II) {
       let {
-        children: LF,
-        placement: yF = "bottom"
-      } = FF;
-      const EF = bF(yF);
-      return EF ? (0, NF.createPortal)(LF, EF) : null
+        children: LI,
+        placement: eI = "bottom"
+      } = II;
+      const AI = BI(eI);
+      return AI ? (0, uI.createPortal)(LI, AI) : null
     }
-    const QF = new uF.c;
+    const pI = new fI.b;
 
-    function MF() {
-      const FF = (0, uF.e)(QF);
-      return (0, rF.jsx)("div", {
+    function zI() {
+      const II = (0, fI.e)(pI);
+      return (0, yI.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === FF ? void 0 : {
-          "--top-hud-floor": `${FF}px`
+        style: null === II ? void 0 : {
+          "--top-hud-floor": `${II}px`
         },
-        children: (0, rF.jsx)(eF, {
+        children: (0, yI.jsx)(JI, {
           placement: "topCentre"
         })
       })
     }
   },
-  7892: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => AF
+  7784: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => TI
     });
-    var EF = yF(1302),
-      VF = yF.n(EF),
-      UF = yF(1824),
-      ZF = yF(1945),
-      pF = yF(5181),
-      uF = yF(784),
-      HF = yF(5126),
-      NF = yF(6500),
-      rF = yF(1343);
+    var AI = eI(1309),
+      XI = eI.n(AI),
+      aI = eI(1771),
+      KI = eI(1864),
+      SI = eI(5083),
+      fI = eI(813),
+      GI = eI(5043),
+      uI = eI(6367),
+      yI = eI(1336);
 
-    function AF(FF) {
+    function TI(II) {
       let {
-        game: LF
-      } = FF;
-      const yF = (0, uF.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        EF = (0, HF.e)(LF, yF),
-        AF = (0, pF.e)(EF),
-        CF = void 0 !== AF.blurhash;
-      return (0, rF.jsxs)("div", {
+        game: LI
+      } = II;
+      const eI = (0, fI.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        AI = (0, GI.e)(LI, eI),
+        TI = (0, SI.c)(AI),
+        HI = void 0 !== TI.blurhash;
+      return (0, yI.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [AF.isLoading && !CF && (0, rF.jsx)(ZF.c, {
+        children: [TI.isLoading && !HI && (0, yI.jsx)(KI.e, {
           loaderType: "Secondary"
-        }), !AF.failed && (null !== AF.src || CF) && (0, rF.jsx)("div", {
-          className: VF()("SchematicImage", NF.g, {
-            SchematicImageFadeIn: AF.fadeIn && !CF
+        }), !TI.failed && (null !== TI.src || HI) && (0, yI.jsx)("div", {
+          className: XI()("SchematicImage", uI.j, {
+            SchematicImageFadeIn: TI.fadeIn && !HI
           }),
-          style: (0, NF.e)(AF),
-          children: (0, rF.jsx)(NF.d, {
-            image: AF
+          style: (0, uI.h)(TI),
+          children: (0, yI.jsx)(uI.d, {
+            image: TI
           })
-        }), AF.failed && (0, rF.jsx)("div", {
+        }), TI.failed && (0, yI.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, rF.jsx)(UF.b, {
+          children: (0, yI.jsx)(aI.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  39270: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => UF
+  39175: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => aI
     });
-    var EF = yF(6991),
-      VF = yF(6981);
+    var AI = eI(6834),
+      XI = eI(6826);
 
-    function UF(FF) {
+    function aI(II) {
       let {
-        children: LF,
-        showing: yF,
-        globallyUniqueKey: UF,
-        alwaysMountChildren: ZF = !1,
-        doGameplayStartStopOnShow: pF = !0,
-        keepsMovement: uF = !1
-      } = FF;
-      return (0, VF.c)(!0, yF, UF, uF), (0, EF.e)(pF, yF), yF || ZF ? LF : null
+        children: LI,
+        showing: eI,
+        globallyUniqueKey: aI,
+        alwaysMountChildren: KI = !1,
+        doGameplayStartStopOnShow: SI = !0,
+        keepsMovement: fI = !1
+      } = II;
+      return (0, XI.d)(!0, eI, aI, fI), (0, AI.c)(SI, eI), eI || KI ? LI : null
     }
   },
-  7897: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => pF
+  7793: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => SI
     });
-    var EF = yF(70),
-      VF = yF(1302),
-      UF = yF.n(VF),
-      ZF = yF(1343);
+    var AI = eI(73),
+      XI = eI(1309),
+      aI = eI.n(XI),
+      KI = eI(1336);
 
-    function pF(FF) {
+    function SI(II) {
       let {
-        columns: LF,
-        rows: yF,
-        getRowKey: VF,
-        renderRow: pF,
-        className: uF,
-        style: HF
-      } = FF;
-      return (0, ZF.jsxs)("table", {
-        className: UF()("Table", uF),
-        style: HF,
-        children: [(0, ZF.jsx)("thead", {
-          children: (0, ZF.jsx)("tr", {
-            children: LF.map((FF => (0, ZF.jsx)("th", {
-              children: FF.header
-            }, FF.key)))
+        columns: LI,
+        rows: eI,
+        getRowKey: XI,
+        renderRow: SI,
+        className: fI,
+        style: GI
+      } = II;
+      return (0, KI.jsxs)("table", {
+        className: aI()("Table", fI),
+        style: GI,
+        children: [(0, KI.jsx)("thead", {
+          children: (0, KI.jsx)("tr", {
+            children: LI.map((II => (0, KI.jsx)("th", {
+              children: II.header
+            }, II.key)))
           })
-        }), (0, ZF.jsx)("tbody", {
-          children: yF.map(((FF, LF) => (0, ZF.jsx)(EF.Fragment, {
-            children: pF(FF, LF)
-          }, VF(FF))))
+        }), (0, KI.jsx)("tbody", {
+          children: eI.map(((II, LI) => (0, KI.jsx)(AI.Fragment, {
+            children: SI(II, LI)
+          }, XI(II))))
         })]
       })
     }
   },
-  13025: (FF, LF, yF) => {
-    yF.d(LF, {
-      A: () => AF,
-      C: () => GF,
-      G: () => RF,
-      J: () => qF,
-      K: () => gF,
-      L: () => eF,
-      O: () => kF,
-      S: () => JF,
-      d: () => aF,
-      g: () => wF,
-      h: () => CF,
-      j: () => QF,
-      k: () => MF,
-      o: () => NF,
-      s: () => uF,
-      u: () => HF,
-      w: () => rF
+  12858: (II, LI, eI) => {
+    eI.d(LI, {
+      B: () => UI,
+      C: () => JI,
+      G: () => lI,
+      I: () => vI,
+      b: () => CI,
+      c: () => dI,
+      d: () => HI,
+      f: () => pI,
+      g: () => zI,
+      i: () => uI,
+      j: () => fI,
+      n: () => GI,
+      r: () => yI,
+      s: () => TI,
+      u: () => cI,
+      y: () => wI,
+      z: () => mI
     });
-    var EF = yF(70),
-      VF = yF(4973),
-      UF = yF(4380),
-      ZF = yF(22),
-      pF = yF(6592);
-    const uF = 8,
-      HF = "InGameHeaderContainer",
-      NF = "TopLeftStack",
-      rF = `.${HF}, .${NF}`,
-      AF = "TopRightElements",
-      CF = "--InGameHeaderRowsHeight";
+    var AI = eI(73),
+      XI = eI(4910),
+      aI = eI(4284),
+      KI = eI(29),
+      SI = eI(6466);
+    const fI = 8,
+      GI = "InGameHeaderContainer",
+      uI = "TopLeftStack",
+      yI = `.${GI}, .${uI}`,
+      TI = "TopRightElements",
+      HI = "--InGameHeaderRowsHeight";
 
-    function JF(FF, LF, yF) {
-      const EF = new ResizeObserver((() => {
-        const EF = `${FF.offsetHeight}px`;
-        LF.style.getPropertyValue(yF) !== EF && LF.style.setProperty(yF, EF)
+    function vI(II, LI, eI) {
+      const AI = new ResizeObserver((() => {
+        const AI = `${II.offsetHeight}px`;
+        LI.style.getPropertyValue(eI) !== AI && LI.style.setProperty(eI, AI)
       }));
-      return EF.observe(FF), () => {
-        EF.disconnect(), LF.style.removeProperty(yF)
+      return AI.observe(II), () => {
+        AI.disconnect(), LI.style.removeProperty(eI)
       }
     }
-    const GF = "TopRightAlerts";
+    const cI = "TopRightAlerts";
 
-    function eF(FF) {
-      const [LF] = (0, VF.b)(), [yF, UF] = (0, EF.useState)(!1);
-      return (0, EF.useLayoutEffect)((() => {
-        if (!FF) return;
-        const LF = document.querySelector(rF),
-          yF = document.querySelector(`.${AF}`),
-          EF = () => {
-            const EF = FF.getBoundingClientRect(),
-              VF = LF ? LF.getBoundingClientRect().right : 0,
-              ZF = yF ? yF.getBoundingClientRect().left : window.innerWidth,
-              pF = EF.left < VF + uF,
-              HF = EF.right > ZF - uF;
-            UF(pF || HF)
+    function JI(II) {
+      const [LI] = (0, XI.e)(), [eI, aI] = (0, AI.useState)(!1);
+      return (0, AI.useLayoutEffect)((() => {
+        if (!II) return;
+        const LI = document.querySelector(yI),
+          eI = document.querySelector(`.${TI}`),
+          AI = () => {
+            const AI = II.getBoundingClientRect(),
+              XI = LI ? LI.getBoundingClientRect().right : 0,
+              KI = eI ? eI.getBoundingClientRect().left : window.innerWidth,
+              SI = AI.left < XI + fI,
+              GI = AI.right > KI - fI;
+            aI(SI || GI)
           };
-        EF();
-        const VF = new ResizeObserver(EF);
-        return VF.observe(FF), LF && VF.observe(LF), yF && VF.observe(yF), () => {
-          VF.disconnect()
+        AI();
+        const XI = new ResizeObserver(AI);
+        return XI.observe(II), LI && XI.observe(LI), eI && XI.observe(eI), () => {
+          XI.disconnect()
         }
-      }), [FF, LF]), yF
+      }), [II, LI]), eI
     }
-    const bF = `.InGameUi .${HF}, .InGameUi .${NF}`,
-      vF = [bF, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      QF = `.InGameUi .${AF}`,
-      MF = `${QF} .${pF.b}`,
-      wF = "cornerPushed",
-      aF = 1e3;
+    const BI = `.InGameUi .${GI}, .InGameUi .${uI}`,
+      hI = [BI, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      pI = `.InGameUi .${TI}`,
+      zI = `${pI} .${SI.d}`,
+      dI = "cornerPushed",
+      CI = 1e3;
 
-    function RF(FF, LF, yF) {
-      for (const EF of yF) LF.includes(EF) || FF.observe(EF);
-      for (const EF of LF) yF.includes(EF) || FF.unobserve(EF);
-      return yF
-    }
-
-    function qF(FF, LF) {
-      return fF(FF).some((FF => tF(FF, LF)))
+    function wI(II, LI, eI) {
+      for (const AI of eI) LI.includes(AI) || II.observe(AI);
+      for (const AI of LI) eI.includes(AI) || II.unobserve(AI);
+      return eI
     }
 
-    function gF(FF, LF) {
-      return fF(FF).some((FF => {
-        var yF;
-        return FF.getBoundingClientRect().bottom > LF.top && 0 !== (null === (yF = FF.closest(`.${pF.g}-exit`)) || void 0 === yF ? void 0 : yF.getBoundingClientRect().height) && tF(FF, LF)
+    function mI(II, LI) {
+      return sI(II).some((II => WI(II, LI)))
+    }
+
+    function UI(II, LI) {
+      return sI(II).some((II => {
+        var eI;
+        return II.getBoundingClientRect().bottom > LI.top && 0 !== (null === (eI = II.closest(`.${SI.j}-exit`)) || void 0 === eI ? void 0 : eI.getBoundingClientRect().height) && WI(II, LI)
       }))
     }
 
-    function fF(FF) {
-      return Array.from(FF.querySelectorAll(`:scope > .${pF.g} .NotificationToast`))
+    function sI(II) {
+      return Array.from(II.querySelectorAll(`:scope > .${SI.j} .NotificationToast`))
     }
 
-    function tF(FF, LF) {
-      const yF = FF.getBoundingClientRect(),
-        EF = new DOMMatrixReadOnly(getComputedStyle(FF).transform).m41;
-      return yF.width > 0 && LF.left < yF.right - EF + uF && LF.right > yF.left - EF - uF
+    function WI(II, LI) {
+      const eI = II.getBoundingClientRect(),
+        AI = new DOMMatrixReadOnly(getComputedStyle(II).transform).m41;
+      return eI.width > 0 && LI.left < eI.right - AI + fI && LI.right > eI.left - AI - fI
     }
-    const XF = {
+    const FI = {
       top: null,
       bottom: null,
       belowToasts: null
     };
 
-    function kF(FF) {
-      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FF,
-        yF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        VF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [pF, HF] = (0, EF.useState)(XF), NF = (0, EF.useRef)(null);
-      return (0, EF.useLayoutEffect)((() => {
-        if (!FF) return;
-        const EF = new ResizeObserver((() => {
-          JF()
+    function lI(II) {
+      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : II,
+        eI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        XI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [SI, GI] = (0, AI.useState)(FI), uI = (0, AI.useRef)(null);
+      return (0, AI.useLayoutEffect)((() => {
+        if (!II) return;
+        const AI = new ResizeObserver((() => {
+          vI()
         }));
-        EF.observe(FF), LF && LF !== FF && EF.observe(LF);
-        let pF = [],
-          rF = null;
+        AI.observe(II), LI && LI !== II && AI.observe(LI);
+        let SI = [],
+          yI = null;
 
-        function AF(FF, LF, yF) {
-          HF((EF => EF.top === FF && EF.bottom === LF && EF.belowToasts === yF ? EF : {
-            top: FF,
-            bottom: LF,
-            belowToasts: yF
+        function TI(II, LI, eI) {
+          GI((AI => AI.top === II && AI.bottom === LI && AI.belowToasts === eI ? AI : {
+            top: II,
+            bottom: LI,
+            belowToasts: eI
           }))
         }
 
-        function CF(FF) {
-          var yF, EF;
-          const VF = null !== (yF = null === LF || void 0 === LF || null === (EF = LF.offsetParent) || void 0 === EF ? void 0 : EF.getBoundingClientRect().top) && void 0 !== yF ? yF : 0;
-          return Math.ceil(FF + uF / 2) - Math.round(VF)
+        function HI(II) {
+          var eI, AI;
+          const XI = null !== (eI = null === LI || void 0 === LI || null === (AI = LI.offsetParent) || void 0 === AI ? void 0 : AI.getBoundingClientRect().top) && void 0 !== eI ? eI : 0;
+          return Math.ceil(II + fI / 2) - Math.round(XI)
         }
 
-        function JF() {
-          var LF;
-          const UF = FF.getBoundingClientRect(),
-            ZF = Math.ceil(UF.bottom),
-            HF = function() {
-              var FF, LF;
-              const yF = vF.map((FF => document.querySelector(FF))).filter((FF => null !== FF));
-              rF = VF ? document.querySelector(MF) : null;
-              const UF = null === (FF = rF) || void 0 === FF ? void 0 : FF.closest(QF),
-                ZF = null === (LF = rF) || void 0 === LF ? void 0 : LF.closest(`.${GF}`);
-              return pF = RF(EF, pF, rF && UF && ZF ? [...yF, rF, UF, ZF] : yF), yF
+        function vI() {
+          var LI;
+          const aI = II.getBoundingClientRect(),
+            KI = Math.ceil(aI.bottom),
+            GI = function() {
+              var II, LI;
+              const eI = hI.map((II => document.querySelector(II))).filter((II => null !== II));
+              yI = XI ? document.querySelector(zI) : null;
+              const aI = null === (II = yI) || void 0 === II ? void 0 : II.closest(pI),
+                KI = null === (LI = yI) || void 0 === LI ? void 0 : LI.closest(`.${cI}`);
+              return SI = wI(AI, SI, yI && aI && KI ? [...eI, yI, aI, KI] : eI), eI
             }(),
-            NF = function(FF) {
-              if (!rF) return null;
-              const LF = rF.getBoundingClientRect();
-              return LF.height <= 0 ? null : qF(rF, FF) ? CF(LF.bottom) : null
-            }(UF),
-            JF = HF.filter((FF => {
-              const LF = FF.getBoundingClientRect();
-              return LF.width > 0 && LF.height > 0 && UF.left < LF.right + uF && UF.right > LF.left - uF
+            uI = function(II) {
+              if (!yI) return null;
+              const LI = yI.getBoundingClientRect();
+              return LI.height <= 0 ? null : mI(yI, II) ? HI(LI.bottom) : null
+            }(aI),
+            vI = GI.filter((II => {
+              const LI = II.getBoundingClientRect();
+              return LI.width > 0 && LI.height > 0 && aI.left < LI.right + fI && aI.right > LI.left - fI
             }));
-          if (0 === JF.length && !yF) return void AF(null, ZF, NF);
-          const eF = HF.find((FF => FF.matches(bF)));
-          AF(CF(Math.max(null !== (LF = null === eF || void 0 === eF ? void 0 : eF.getBoundingClientRect().bottom) && void 0 !== LF ? LF : 0, ...JF.map((FF => FF.getBoundingClientRect().bottom)))), ZF, NF)
+          if (0 === vI.length && !eI) return void TI(null, KI, uI);
+          const JI = GI.find((II => II.matches(BI)));
+          TI(HI(Math.max(null !== (LI = null === JI || void 0 === JI ? void 0 : JI.getBoundingClientRect().bottom) && void 0 !== LI ? LI : 0, ...vI.map((II => II.getBoundingClientRect().bottom)))), KI, uI)
         }
-        NF.current = JF;
-        const eF = setInterval(JF, aF);
-        JF(), window.addEventListener("resize", JF);
-        const wF = (0, ZF.l)(UF.f, JF);
+        uI.current = vI;
+        const JI = setInterval(vI, CI);
+        vI(), window.addEventListener("resize", vI);
+        const dI = (0, KI.j)(aI.i, vI);
         return () => {
-          NF.current = null, EF.disconnect(), clearInterval(eF), window.removeEventListener("resize", JF), wF()
+          uI.current = null, AI.disconnect(), clearInterval(JI), window.removeEventListener("resize", vI), dI()
         }
-      }), [FF, LF, yF, VF]), (0, EF.useLayoutEffect)((() => {
-        var FF;
-        null === (FF = NF.current) || void 0 === FF || FF.call(NF)
-      }), [pF.top, pF.belowToasts]), pF
+      }), [II, LI, eI, XI]), (0, AI.useLayoutEffect)((() => {
+        var II;
+        null === (II = uI.current) || void 0 === II || II.call(uI)
+      }), [SI.top, SI.belowToasts]), SI
     }
   },
-  42466: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => ZF,
-      d: () => VF,
-      e: () => UF
+  42394: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => KI,
+      e: () => XI,
+      i: () => aI
     });
-    var EF = yF(70);
+    var AI = eI(73);
 
-    function VF(FF) {
-      return pF(FF, uF)
+    function XI(II) {
+      return SI(II, fI)
     }
 
-    function UF(FF) {
-      return pF(FF, HF)
+    function aI(II) {
+      return SI(II, GI)
     }
 
-    function ZF(FF) {
-      return `${Math.floor(FF/60)}:${String(FF%60).padStart(2,"0")}`
+    function KI(II) {
+      return `${Math.floor(II/60)}:${String(II%60).padStart(2,"0")}`
     }
 
-    function pF(FF, LF) {
-      const [, yF] = (0, EF.useState)(null);
-      return (0, EF.useEffect)((() => {
-        if (0 === FF) return;
-        const EF = window.setInterval((() => {
-          const EF = LF(FF);
-          yF((LF => (null === LF || void 0 === LF ? void 0 : LF.endsAt) === FF && LF.value === EF ? LF : {
-            endsAt: FF,
-            value: EF
+    function SI(II, LI) {
+      const [, eI] = (0, AI.useState)(null);
+      return (0, AI.useEffect)((() => {
+        if (0 === II) return;
+        const AI = window.setInterval((() => {
+          const AI = LI(II);
+          eI((LI => (null === LI || void 0 === LI ? void 0 : LI.endsAt) === II && LI.value === AI ? LI : {
+            endsAt: II,
+            value: AI
           }))
         }), 250);
         return () => {
-          window.clearInterval(EF)
+          window.clearInterval(AI)
         }
-      }), [FF, LF]), LF(FF)
+      }), [II, LI]), LI(II)
     }
 
-    function uF(FF) {
-      return (FF - performance.now()) / 1e3
+    function fI(II) {
+      return (II - performance.now()) / 1e3
     }
 
-    function HF(FF) {
-      return Math.max(0, Math.ceil(uF(FF)))
+    function GI(II) {
+      return Math.max(0, Math.ceil(fI(II)))
     }
   },
-  12743: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => UF,
-      e: () => VF
+  12583: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => aI,
+      f: () => XI
     });
-    let EF = null;
-    const VF = function(FF) {
-        const LF = {
-          cycle: FF,
+    let AI = null;
+    const XI = function(II) {
+        const LI = {
+          cycle: II,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return EF = LF, () => {
-          EF === LF && (EF = null)
+        return AI = LI, () => {
+          AI === LI && (AI = null)
         }
       },
-      UF = () => {
-        var FF;
-        return null !== (FF = EF) && void 0 !== FF && FF.canCycle() ? EF.cycle : null
+      aI = () => {
+        var II;
+        return null !== (II = AI) && void 0 !== II && II.canCycle() ? AI.cycle : null
       }
   },
-  42267: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => NF,
-      c: () => UF,
-      e: () => AF,
-      i: () => pF,
-      k: () => uF,
-      n: () => CF,
-      r: () => HF
+  42157: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => uI,
+      g: () => aI,
+      h: () => TI,
+      l: () => SI,
+      p: () => fI,
+      s: () => HI,
+      w: () => GI
     });
-    var EF = yF(22),
-      VF = yF(1765);
-    const UF = "clientGameKillfeedChanged";
-    let ZF = null;
+    var AI = eI(29),
+      XI = eI(1713);
+    const aI = "clientGameKillfeedChanged";
+    let KI = null;
 
-    function pF() {
-      return (0, VF.f)() ? null : ZF
+    function SI() {
+      return (0, XI.g)() ? null : KI
     }
 
-    function uF() {
-      EF.j.Hr(UF)
+    function fI() {
+      AI.i.zy(aI)
     }
 
-    function HF(FF) {
-      return ZF = FF, uF(), () => {
-        ZF === FF && (ZF = null, uF())
+    function GI(II) {
+      return KI = II, fI(), () => {
+        KI === II && (KI = null, fI())
       }
     }
-    const NF = "clientGameHeldItemLabelChanged";
-    let rF = null;
+    const uI = "clientGameHeldItemLabelChanged";
+    let yI = null;
 
-    function AF() {
-      return (0, VF.f)() ? null : rF
+    function TI() {
+      return (0, XI.g)() ? null : yI
     }
 
-    function CF(FF) {
-      return rF = FF, EF.j.Hr(NF), () => {
-        rF === FF && (rF = null, EF.j.Hr(NF))
+    function HI(II) {
+      return yI = II, AI.i.zy(uI), () => {
+        yI === II && (yI = null, AI.i.zy(uI))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

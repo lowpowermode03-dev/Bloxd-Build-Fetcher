@@ -1,642 +1,642 @@
 export const id = 170;
 export const ids = [170];
 export const modules = {
-  13281: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => MF
+  13114: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => zI
     });
-    var EF = yF(1546),
-      VF = yF(1295),
-      UF = yF(1302),
-      ZF = yF.n(UF),
-      pF = yF(70),
-      uF = yF(1984),
-      HF = yF(4963),
-      NF = yF(1469),
-      rF = yF(3966),
-      AF = yF(1945),
-      CF = yF(4887),
-      JF = yF(4633),
-      GF = yF(5022),
-      eF = yF(1374),
-      bF = yF(1343);
-    const vF = 15e3,
-      QF = 2500;
+    var AI = eI(1533),
+      XI = eI(1304),
+      aI = eI(1309),
+      KI = eI.n(aI),
+      SI = eI(73),
+      fI = eI(1905),
+      GI = eI(4895),
+      uI = eI(1438),
+      yI = eI(3921),
+      TI = eI(1864),
+      HI = eI(4810),
+      vI = eI(4546),
+      cI = eI(4953),
+      JI = eI(1367),
+      BI = eI(1336);
+    const hI = 15e3,
+      pI = 2500;
 
-    function MF(FF) {
-      var LF;
+    function zI(II) {
+      var LI;
       let {
-        eventName: yF,
-        inPlace: UF = !1,
-        children: MF
-      } = FF;
+        eventName: eI,
+        inPlace: aI = !1,
+        children: zI
+      } = II;
       const {
-        t: aF
-      } = (0, NF.H)(), RF = VF.f[yF], [qF, gF] = (0, pF.useState)((() => Date.now() >= RF.endsAt.getTime())), [fF, tF] = (0, pF.useState)("overall"), XF = function(FF, LF) {
+        t: CI
+      } = (0, uI.C)(), wI = XI.f[eI], [mI, UI] = (0, SI.useState)((() => Date.now() >= wI.endsAt.getTime())), [sI, WI] = (0, SI.useState)("overall"), FI = function(II, LI) {
         const {
-          userContext: yF,
-          isUserContextUpdating: EF
-        } = (0, eF.e)(), VF = `${FF}:${LF}`, [UF, ZF] = (0, pF.useState)({
-          requestKey: VF,
+          userContext: eI,
+          isUserContextUpdating: AI
+        } = (0, JI.d)(), XI = `${II}:${LI}`, [aI, KI] = (0, SI.useState)({
+          requestKey: XI,
           leaderboard: {
             status: "loading"
           }
         });
-        return (0, pF.useEffect)((() => {
-          if (EF) return;
-          let UF, pF = !1;
-          const HF = async () => {
+        return (0, SI.useEffect)((() => {
+          if (AI) return;
+          let aI, SI = !1;
+          const GI = async () => {
             if ("visible" === document.visibilityState) try {
-              const EF = await uF.b.getGameEventLeaderboard(yF, {
-                event: FF,
-                scope: LF
+              const AI = await fI.b.getGameEventLeaderboard(eI, {
+                event: II,
+                scope: LI
               });
-              pF || ZF({
-                requestKey: VF,
+              SI || KI({
+                requestKey: XI,
                 leaderboard: {
                   status: "loaded",
-                  leaderboard: EF
+                  leaderboard: AI
                 }
               })
             } catch {
-              pF || ZF((FF => FF.requestKey === VF && "loaded" === FF.leaderboard.status ? FF : {
-                requestKey: VF,
+              SI || KI((II => II.requestKey === XI && "loaded" === II.leaderboard.status ? II : {
+                requestKey: XI,
                 leaderboard: {
                   status: "unavailable"
                 }
               }))
             }
-            pF || (UF = setTimeout(HF, vF))
+            SI || (aI = setTimeout(GI, hI))
           };
-          return HF(), () => {
-            pF = !0, clearTimeout(UF)
+          return GI(), () => {
+            SI = !0, clearTimeout(aI)
           }
-        }), [FF, LF, VF, yF, EF]), UF.requestKey === VF ? UF.leaderboard : {
+        }), [II, LI, XI, eI, AI]), aI.requestKey === XI ? aI.leaderboard : {
           status: "loading"
         }
-      }(yF, fF), kF = function(FF) {
-        const LF = (0, pF.useRef)(null),
-          yF = (0, pF.useRef)(0),
-          EF = (0, pF.useRef)(),
-          [VF, UF] = (0, pF.useState)({});
-        return (0, pF.useEffect)((() => {
-          const VF = null === FF || void 0 === FF ? void 0 : FF.entries;
-          if (!VF) return;
-          const ZF = new Map(VF.map((FF => [FF.player.name, FF.value]))),
-            pF = LF.current;
-          if (LF.current = ZF, null === pF) return;
-          const uF = {};
-          for (const [FF, LF] of ZF) {
-            const EF = pF.get(FF);
-            void 0 !== EF && LF > EF && (uF[FF] = {
-              amount: LF - EF,
-              key: yF.current++
+      }(eI, sI), lI = function(II) {
+        const LI = (0, SI.useRef)(null),
+          eI = (0, SI.useRef)(0),
+          AI = (0, SI.useRef)(),
+          [XI, aI] = (0, SI.useState)({});
+        return (0, SI.useEffect)((() => {
+          const XI = null === II || void 0 === II ? void 0 : II.entries;
+          if (!XI) return;
+          const KI = new Map(XI.map((II => [II.player.name, II.value]))),
+            SI = LI.current;
+          if (LI.current = KI, null === SI) return;
+          const fI = {};
+          for (const [II, LI] of KI) {
+            const AI = SI.get(II);
+            void 0 !== AI && LI > AI && (fI[II] = {
+              amount: LI - AI,
+              key: eI.current++
             })
           }
-          0 !== Object.keys(uF).length && (UF(uF), clearTimeout(EF.current), EF.current = setTimeout((() => {
-            UF({})
-          }), QF))
-        }), [FF]), (0, pF.useEffect)((() => () => {
-          clearTimeout(EF.current)
-        }), []), VF
-      }("loaded" === XF.status ? XF.leaderboard : null), PF = function(FF) {
-        const [LF, yF] = (0, pF.useState)(null), EF = "loaded" === FF.status ? FF.leaderboard.goalProgress : void 0;
-        return (0, pF.useEffect)((() => {
-          EF && yF(EF)
-        }), [EF]), LF
-      }(XF), nF = rF.g[`profileEffect_${RF.prizePack}`], IF = nF ? null : (0, HF.c)(RF.prizePack);
-      if (qF) return null;
-      const DF = "loaded" === XF.status ? XF.leaderboard : null,
-        WF = null !== (LF = null === DF || void 0 === DF ? void 0 : DF.entries) && void 0 !== LF ? LF : null,
-        KF = null !== DF && void 0 !== DF && DF.own && null !== WF && !WF.some((FF => FF.isOwn)) ? DF.own : null;
-      return (0, bF.jsx)("section", {
-        className: ZF()("GameEventPanel", "AnimFadeIn", {
-          GameEventPanelInPlace: UF
+          0 !== Object.keys(fI).length && (aI(fI), clearTimeout(AI.current), AI.current = setTimeout((() => {
+            aI({})
+          }), pI))
+        }), [II]), (0, SI.useEffect)((() => () => {
+          clearTimeout(AI.current)
+        }), []), XI
+      }("loaded" === FI.status ? FI.leaderboard : null), nI = function(II) {
+        const [LI, eI] = (0, SI.useState)(null), AI = "loaded" === II.status ? II.leaderboard.goalProgress : void 0;
+        return (0, SI.useEffect)((() => {
+          AI && eI(AI)
+        }), [AI]), LI
+      }(FI), DI = yI.c[`profileEffect_${wI.prizePack}`], OI = DI ? null : (0, GI.d)(wI.prizePack);
+      if (mI) return null;
+      const MI = "loaded" === FI.status ? FI.leaderboard : null,
+        NI = null !== (LI = null === MI || void 0 === MI ? void 0 : MI.entries) && void 0 !== LI ? LI : null,
+        ZI = null !== MI && void 0 !== MI && MI.own && null !== NI && !NI.some((II => II.isOwn)) ? MI.own : null;
+      return (0, BI.jsx)("section", {
+        className: KI()("GameEventPanel", "AnimFadeIn", {
+          GameEventPanelInPlace: aI
         }),
-        children: (0, bF.jsxs)(EF.d, {
+        children: (0, BI.jsxs)(AI.b, {
           level: 3,
           size: "medium",
           className: "GameEventPanelCard",
-          children: [(0, bF.jsxs)("div", {
+          children: [(0, BI.jsxs)("div", {
             className: "GameEventPanelInfo",
-            children: [(0, bF.jsxs)("div", {
+            children: [(0, BI.jsxs)("div", {
               className: "GameEventPanelStatus",
-              children: [(0, bF.jsxs)("span", {
+              children: [(0, BI.jsxs)("span", {
                 className: "GameEventPanelLive",
-                children: [(0, bF.jsx)("span", {
+                children: [(0, BI.jsx)("span", {
                   className: "GameEventPanelLiveDot"
-                }), aF("gameEvents:live")]
-              }), (0, bF.jsxs)("span", {
+                }), CI("gameEvents:live")]
+              }), (0, BI.jsxs)("span", {
                 className: "GameEventPanelEndsIn",
-                children: [aF("gameEvents:endsIn"), (0, bF.jsx)(JF.d, {
-                  toTime: RF.endsAt,
+                children: [CI("gameEvents:endsIn"), (0, BI.jsx)(vI.b, {
+                  toTime: wI.endsAt,
                   onReachEndOfCountdown: () => {
-                    gF(!0)
+                    UI(!0)
                   }
                 })]
               })]
-            }), (0, bF.jsx)("h2", {
+            }), (0, BI.jsx)("h2", {
               className: "GameEventPanelTitle",
-              children: aF(RF.titleKey)
-            }), RF.descriptionKey && (0, bF.jsx)("p", {
+              children: CI(wI.titleKey)
+            }), wI.descriptionKey && (0, BI.jsx)("p", {
               className: "GameEventPanelDescription",
-              children: aF(RF.descriptionKey)
-            }), (0, bF.jsxs)("div", {
+              children: CI(wI.descriptionKey)
+            }), (0, BI.jsxs)("div", {
               className: "GameEventPanelPrize",
-              children: [(0, bF.jsxs)("div", {
+              children: [(0, BI.jsxs)("div", {
                 className: "GameEventPanelPrizeSummary",
-                children: [(nF || IF) && (0, bF.jsxs)("div", {
+                children: [(DI || OI) && (0, BI.jsxs)("div", {
                   className: "GameEventPanelPrizePreview",
-                  children: [nF && (0, bF.jsx)(nF, {}), IF && (0, bF.jsx)("img", {
+                  children: [DI && (0, BI.jsx)(DI, {}), OI && (0, BI.jsx)("img", {
                     className: "GameEventPanelPrizeImage",
-                    src: IF,
+                    src: OI,
                     alt: ""
                   })]
-                }), (0, bF.jsxs)("div", {
+                }), (0, BI.jsxs)("div", {
                   className: "GameEventPanelPrizeText",
-                  children: [(0, bF.jsx)("div", {
+                  children: [(0, BI.jsx)("div", {
                     className: "GameEventPanelPrizeLabel",
-                    children: aF("gameEvents:prize")
-                  }), (0, bF.jsx)("div", {
+                    children: CI("gameEvents:prize")
+                  }), (0, BI.jsx)("div", {
                     className: "GameEventPanelPrizeName",
-                    children: aF(RF.prizeNameKey)
+                    children: CI(wI.prizeNameKey)
                   })]
                 })]
-              }), (0, bF.jsx)(wF, {
-                event: RF,
-                progress: PF
+              }), (0, BI.jsx)(dI, {
+                event: wI,
+                progress: nI
               })]
             })]
-          }), (0, bF.jsxs)("div", {
+          }), (0, BI.jsxs)("div", {
             className: "GameEventPanelLeaderboard",
-            children: [(0, bF.jsxs)("div", {
+            children: [(0, BI.jsxs)("div", {
               className: "GameEventPanelLeaderboardHeader",
-              children: [(0, bF.jsx)("h3", {
+              children: [(0, BI.jsx)("h3", {
                 className: "GameEventPanelLeaderboardTitle",
-                children: aF(RF.leaderboard.titleKey)
-              }), (0, bF.jsx)(GF.b, {
-                ariaLabel: aF("gameEvents:leaderboardScope"),
-                options: VF.d.map((FF => ({
-                  value: FF,
-                  label: aF(`gameEvents:${FF}Scope`)
+                children: CI(wI.leaderboard.titleKey)
+              }), (0, BI.jsx)(cI.b, {
+                ariaLabel: CI("gameEvents:leaderboardScope"),
+                options: XI.c.map((II => ({
+                  value: II,
+                  label: CI(`gameEvents:${II}Scope`)
                 }))),
-                value: fF,
-                onChange: tF
+                value: sI,
+                onChange: WI
               })]
-            }), "loading" === XF.status && (0, bF.jsx)("div", {
+            }), "loading" === FI.status && (0, BI.jsx)("div", {
               className: "GameEventPanelLeaderboardLoader AnimFadeIn",
-              children: (0, bF.jsx)(AF.c, {})
-            }), ("unavailable" === XF.status || "loaded" === XF.status && null === WF) && (0, bF.jsx)("div", {
+              children: (0, BI.jsx)(TI.e, {})
+            }), ("unavailable" === FI.status || "loaded" === FI.status && null === NI) && (0, BI.jsx)("div", {
               className: "GameEventPanelLeaderboardMessage",
-              children: aF("gameEvents:leaderboardUnavailable")
-            }), null !== WF && 0 === WF.length && (0, bF.jsx)("div", {
+              children: CI("gameEvents:leaderboardUnavailable")
+            }), null !== NI && 0 === NI.length && (0, BI.jsx)("div", {
               className: "GameEventPanelLeaderboardMessage",
-              children: aF("friends" === fF ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
-            }), null !== WF && WF.length > 0 && (0, bF.jsx)("ol", {
+              children: CI("friends" === sI ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
+            }), null !== NI && NI.length > 0 && (0, BI.jsx)("ol", {
               className: "GameEventPanelRows",
-              children: WF.map((FF => {
-                const LF = kF[FF.player.name];
-                return (0, bF.jsxs)("li", {
-                  className: ZF()("GameEventPanelRow", {
-                    GameEventPanelRowOwn: FF.isOwn,
-                    GameEventPanelRowTop: FF.rank <= 3
+              children: NI.map((II => {
+                const LI = lI[II.player.name];
+                return (0, BI.jsxs)("li", {
+                  className: KI()("GameEventPanelRow", {
+                    GameEventPanelRowOwn: II.isOwn,
+                    GameEventPanelRowTop: II.rank <= 3
                   }),
-                  children: [(0, bF.jsxs)("span", {
+                  children: [(0, BI.jsxs)("span", {
                     className: "GameEventPanelRank",
-                    children: ["#", FF.rank]
-                  }), (0, bF.jsx)("div", {
+                    children: ["#", II.rank]
+                  }), (0, BI.jsx)("div", {
                     className: "GameEventPanelPlayer",
-                    children: (0, bF.jsx)(CF.i, {
+                    children: (0, BI.jsx)(HI.h, {
                       playerSocialPreview: {
-                        ...FF.player,
+                        ...II.player,
                         location: {
                           status: "offline"
                         }
                       },
                       showLocation: !1
                     })
-                  }), void 0 !== LF && (0, bF.jsxs)("span", {
+                  }), void 0 !== LI && (0, BI.jsxs)("span", {
                     className: "GameEventPanelGain",
-                    children: ["+", LF.amount.toLocaleString()]
-                  }, LF.key), (0, bF.jsx)("span", {
+                    children: ["+", LI.amount.toLocaleString()]
+                  }, LI.key), (0, BI.jsx)("span", {
                     className: "GameEventPanelScore",
-                    children: FF.value.toLocaleString()
+                    children: II.value.toLocaleString()
                   })]
-                }, FF.player.name)
+                }, II.player.name)
               }))
-            }), KF && (0, bF.jsxs)("div", {
+            }), ZI && (0, BI.jsxs)("div", {
               className: "GameEventPanelRow GameEventPanelRowOwn GameEventPanelOwnRow",
-              children: [(0, bF.jsxs)("span", {
+              children: [(0, BI.jsxs)("span", {
                 className: "GameEventPanelRank",
-                children: ["#", KF.rank.toLocaleString()]
-              }), (0, bF.jsx)("span", {
+                children: ["#", ZI.rank.toLocaleString()]
+              }), (0, BI.jsx)("span", {
                 className: "GameEventPanelPlayer",
-                children: aF("gameEvents:yourPlace")
-              }), (0, bF.jsx)("span", {
+                children: CI("gameEvents:yourPlace")
+              }), (0, BI.jsx)("span", {
                 className: "GameEventPanelScore",
-                children: KF.value.toLocaleString()
+                children: ZI.value.toLocaleString()
               })]
             })]
-          }), MF]
+          }), zI]
         })
       })
     }
 
-    function wF(FF) {
+    function dI(II) {
       let {
-        event: LF,
-        progress: yF
-      } = FF;
+        event: LI,
+        progress: eI
+      } = II;
       const {
-        t: EF
-      } = (0, NF.H)(), VF = null !== yF && LF.prizeGoals.some(((FF, LF) => yF[LF] >= FF.target));
-      let UF = 1 === LF.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
-      return VF && (UF = "gameEvents:prizeEarned"), (0, bF.jsxs)("div", {
+        t: AI
+      } = (0, uI.C)(), XI = null !== eI && LI.prizeGoals.some(((II, LI) => eI[LI] >= II.target));
+      let aI = 1 === LI.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
+      return XI && (aI = "gameEvents:prizeEarned"), (0, BI.jsxs)("div", {
         className: "GameEventPanelGoals",
-        children: [(0, bF.jsx)("div", {
+        children: [(0, BI.jsx)("div", {
           className: "GameEventPanelGoalsHeading",
-          children: EF(UF)
-        }), (0, bF.jsx)("div", {
+          children: AI(aI)
+        }), (0, BI.jsx)("div", {
           className: "GameEventPanelGoalRow",
-          children: LF.prizeGoals.map(((FF, LF) => {
-            const VF = null === yF ? null : Math.min(yF[LF], FF.target);
-            return (0, bF.jsxs)(pF.Fragment, {
-              children: [LF > 0 && (0, bF.jsx)("div", {
+          children: LI.prizeGoals.map(((II, LI) => {
+            const XI = null === eI ? null : Math.min(eI[LI], II.target);
+            return (0, BI.jsxs)(SI.Fragment, {
+              children: [LI > 0 && (0, BI.jsx)("div", {
                 className: "GameEventPanelGoalsOr",
-                children: EF("gameEvents:goalsOr")
-              }), (0, bF.jsxs)("div", {
-                className: ZF()("GameEventPanelGoal", {
-                  GameEventPanelGoalDone: VF === FF.target
+                children: AI("gameEvents:goalsOr")
+              }), (0, BI.jsxs)("div", {
+                className: KI()("GameEventPanelGoal", {
+                  GameEventPanelGoalDone: XI === II.target
                 }),
-                children: [(0, bF.jsx)("span", {
+                children: [(0, BI.jsx)("span", {
                   className: "GameEventPanelGoalLabel",
-                  children: EF(FF.labelKey)
-                }), (0, bF.jsxs)("div", {
+                  children: AI(II.labelKey)
+                }), (0, BI.jsxs)("div", {
                   className: "GameEventPanelGoalBar",
-                  children: [(0, bF.jsx)("div", {
+                  children: [(0, BI.jsx)("div", {
                     className: "GameEventPanelGoalBarFill",
                     style: {
-                      width: (null !== VF && void 0 !== VF ? VF : 0) / FF.target * 100 + "%"
+                      width: (null !== XI && void 0 !== XI ? XI : 0) / II.target * 100 + "%"
                     }
-                  }), null !== VF && (0, bF.jsxs)("span", {
+                  }), null !== XI && (0, BI.jsxs)("span", {
                     className: "GameEventPanelGoalCount",
-                    children: [VF.toLocaleString(), " / ", FF.target.toLocaleString()]
+                    children: [XI.toLocaleString(), " / ", II.target.toLocaleString()]
                   })]
                 })]
               })]
-            }, FF.board)
+            }, II.board)
           }))
         })]
       })
     }
   },
-  13275: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      default: () => hL
+  13105: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      default: () => iL
     });
-    var EF = yF(1546),
-      VF = yF(430),
-      UF = yF(5181),
-      ZF = yF(5126),
-      pF = yF(5199),
-      uF = yF(6500),
-      HF = yF(1469),
-      NF = yF(36),
-      rF = yF(2378),
-      AF = yF(1803),
-      CF = yF(1936),
-      JF = yF(1302),
-      GF = yF.n(JF),
-      eF = yF(2289),
-      bF = yF(70),
-      vF = yF(87),
-      QF = yF(3104),
-      MF = yF(120),
-      wF = yF(2134),
-      aF = yF(1374),
-      RF = yF(6114),
-      qF = yF(7023),
-      gF = yF(4633),
-      fF = yF(2597),
-      tF = yF(6477),
-      XF = yF(13281),
-      kF = yF(2045),
-      PF = yF(2105),
-      nF = yF(1290),
-      IF = yF(1084),
-      DF = yF(1182),
-      WF = yF(6469),
-      KF = yF(1343);
+    var AI = eI(1533),
+      XI = eI(435),
+      aI = eI(5083),
+      KI = eI(5043),
+      SI = eI(5099),
+      fI = eI(6367),
+      GI = eI(1438),
+      uI = eI(42),
+      yI = eI(2294),
+      TI = eI(1745),
+      HI = eI(1853),
+      vI = eI(1309),
+      cI = eI.n(vI),
+      JI = eI(2203),
+      BI = eI(73),
+      hI = eI(97),
+      pI = eI(3030),
+      zI = eI(139),
+      dI = eI(2047),
+      CI = eI(1367),
+      wI = eI(5952),
+      mI = eI(6855),
+      UI = eI(4546),
+      sI = eI(2492),
+      WI = eI(6345),
+      FI = eI(13114),
+      lI = eI(1957),
+      nI = eI(2024),
+      DI = eI(1295),
+      OI = eI(1119),
+      MI = eI(1211),
+      NI = eI(6332),
+      ZI = eI(1336);
 
-    function cF(FF) {
+    function jI(II) {
       let {
-        gameNameWithVariation: LF
-      } = FF;
-      const yF = (0, kF.E)(LF),
-        [EF, VF] = (0, bF.useState)(null);
-      if ((0, bF.useEffect)((() => {
-          if (!yF) return;
-          let FF = !0;
-          return Promise.all([(0, PF.h)(yF), (0, IF.f)()]).then((LF => {
-            let [yF] = LF;
-            FF && VF(yF)
-          })).catch((FF => {
-            console.error(`Failed to load the page copy for ${yF.name}`, FF)
+        gameNameWithVariation: LI
+      } = II;
+      const eI = (0, lI.z)(LI),
+        [AI, XI] = (0, BI.useState)(null);
+      if ((0, BI.useEffect)((() => {
+          if (!eI) return;
+          let II = !0;
+          return Promise.all([(0, nI.h)(eI), (0, OI.h)()]).then((LI => {
+            let [eI] = LI;
+            II && XI(eI)
+          })).catch((II => {
+            console.error(`Failed to load the page copy for ${eI.name}`, II)
           })), () => {
-            FF = !1
+            II = !1
           }
-        }), [yF]), !yF || !EF || EF.name !== yF.name) return null;
-      const UF = (0, PF.f)(EF),
-        ZF = new Set((0, nF.d)((0, DF.o)()).map((FF => (0, kF.u)(FF)))),
-        pF = EF.similarGames.filter((FF => ZF.has((0, kF.u)(FF))));
-      return (0, KF.jsx)("div", {
+        }), [eI]), !eI || !AI || AI.name !== eI.name) return null;
+      const aI = (0, nI.f)(AI),
+        KI = new Set((0, DI.d)((0, MI.o)()).map((II => (0, lI.t)(II)))),
+        SI = AI.similarGames.filter((II => KI.has((0, lI.t)(II))));
+      return (0, ZI.jsx)("div", {
         className: "GamePageContent",
-        children: (0, KF.jsxs)("div", {
+        children: (0, ZI.jsxs)("div", {
           className: "GamePageContentColumns",
-          children: [(0, KF.jsxs)("section", {
+          children: [(0, ZI.jsxs)("section", {
             className: "GamePageContentSection",
-            children: [(0, KF.jsx)("h2", {
-              children: UF.whatIs
-            }), EF.whatIs.map((FF => (0, KF.jsx)("p", {
-              children: FF
-            }, FF)))]
-          }), (0, KF.jsxs)("section", {
+            children: [(0, ZI.jsx)("h2", {
+              children: aI.whatIs
+            }), AI.whatIs.map((II => (0, ZI.jsx)("p", {
+              children: II
+            }, II)))]
+          }), (0, ZI.jsxs)("section", {
             className: "GamePageContentSection",
-            children: [(0, KF.jsx)("h2", {
-              children: UF.howToPlay
-            }), EF.howToPlay.map((FF => (0, KF.jsx)("p", {
-              children: FF
-            }, FF)))]
-          }), (0, KF.jsxs)("section", {
+            children: [(0, ZI.jsx)("h2", {
+              children: aI.howToPlay
+            }), AI.howToPlay.map((II => (0, ZI.jsx)("p", {
+              children: II
+            }, II)))]
+          }), (0, ZI.jsxs)("section", {
             className: "GamePageContentSection",
-            children: [(0, KF.jsx)("h2", {
-              children: UF.features
-            }), (0, KF.jsx)("ul", {
-              children: EF.features.map((FF => (0, KF.jsx)("li", {
-                children: FF
-              }, FF)))
+            children: [(0, ZI.jsx)("h2", {
+              children: aI.features
+            }), (0, ZI.jsx)("ul", {
+              children: AI.features.map((II => (0, ZI.jsx)("li", {
+                children: II
+              }, II)))
             })]
-          }), (0, KF.jsxs)("aside", {
+          }), (0, ZI.jsxs)("aside", {
             className: "GamePageContentSection",
-            children: [(0, KF.jsx)("h2", {
-              children: UF.tips
-            }), (0, KF.jsx)("ul", {
-              children: EF.tips.map((FF => (0, KF.jsx)("li", {
-                children: FF
-              }, FF)))
+            children: [(0, ZI.jsx)("h2", {
+              children: aI.tips
+            }), (0, ZI.jsx)("ul", {
+              children: AI.tips.map((II => (0, ZI.jsx)("li", {
+                children: II
+              }, II)))
             })]
-          }), (0, KF.jsxs)("section", {
+          }), (0, ZI.jsxs)("section", {
             className: "GamePageContentSection GamePageContentFaq",
-            children: [(0, KF.jsx)("h2", {
-              children: UF.faq
-            }), EF.faq.map((FF => {
+            children: [(0, ZI.jsx)("h2", {
+              children: aI.faq
+            }), AI.faq.map((II => {
               let {
-                question: LF,
-                answer: yF
-              } = FF;
-              return (0, KF.jsxs)("div", {
+                question: LI,
+                answer: eI
+              } = II;
+              return (0, ZI.jsxs)("div", {
                 className: "GamePageContentFaqItem",
-                children: [(0, KF.jsx)("h3", {
-                  children: LF
-                }), (0, KF.jsx)("p", {
-                  children: yF
+                children: [(0, ZI.jsx)("h3", {
+                  children: LI
+                }), (0, ZI.jsx)("p", {
+                  children: eI
                 })]
-              }, LF)
+              }, LI)
             }))]
-          }), pF.length > 0 && (0, KF.jsxs)("nav", {
+          }), SI.length > 0 && (0, ZI.jsxs)("nav", {
             className: "GamePageContentSection GamePageContentSimilarGamesSection",
-            children: [(0, KF.jsx)("h2", {
-              children: UF.similarGames
-            }), (0, KF.jsx)("ul", {
+            children: [(0, ZI.jsx)("h2", {
+              children: aI.similarGames
+            }), (0, ZI.jsx)("ul", {
               className: "GamePageContentSimilarGames",
-              children: pF.map((FF => (0, KF.jsx)("li", {
-                children: (0, KF.jsx)(WF.g, {
+              children: SI.map((II => (0, ZI.jsx)("li", {
+                children: (0, ZI.jsx)(NI.e, {
                   source: {
                     type: "game",
-                    gameNameWithVariation: FF
+                    gameNameWithVariation: II
                   },
                   entrySource: "other",
                   gameWidth: "100%",
                   useLongRatio: !0
                 })
-              }, FF)))
+              }, II)))
             })]
           })]
         })
       })
     }
-    var mF = yF(1945),
-      hF = yF(1824),
-      zF = yF(104),
-      BF = yF(1984),
-      oF = yF(1379),
-      sF = yF(7178),
-      SF = yF(2224),
-      lF = yF(2014),
-      OF = yF(2001),
-      jF = yF(2129),
-      YF = yF(1317),
-      xF = yF(1789),
-      TF = yF(3070),
-      iF = yF(4887),
-      dF = yF(725),
-      FL = yF(713),
-      LL = yF(439),
-      yL = yF(1275),
-      EL = yF(2038),
-      VL = yF(1136),
-      UL = yF(1130),
-      ZL = yF(15),
-      pL = yF(4442),
-      uL = yF(1272),
-      HL = yF(126),
-      NL = yF(4430),
-      rL = yF(419),
-      AL = yF(9562),
-      CL = yF(2992),
-      JL = yF(1583);
+    var QI = eI(1864),
+      iI = eI(1771),
+      VI = eI(121),
+      EI = eI(1905),
+      xI = eI(1374),
+      YI = eI(7032),
+      rI = eI(2149),
+      RI = eI(1929),
+      qI = eI(1921),
+      tI = eI(2043),
+      gI = eI(1320),
+      PI = eI(1736),
+      bI = eI(3010),
+      kI = eI(4810),
+      oI = eI(748),
+      IL = eI(733),
+      LL = eI(441),
+      eL = eI(1285),
+      AL = eI(1950),
+      XL = eI(1167),
+      aL = eI(1162),
+      KL = eI(26),
+      SL = eI(4348),
+      fL = eI(1276),
+      GL = eI(146),
+      uL = eI(4340),
+      yL = eI(424),
+      TL = eI(9430),
+      HL = eI(2940),
+      vL = eI(1559);
 
-    function GL(FF) {
+    function cL(II) {
       let {
-        preview: LF,
-        isBroken: yF
-      } = FF;
-      const EF = null === LF ? null : (0, ZF.e)(LF, "small"),
-        VF = (0, UF.e)(null !== EF && void 0 !== EF ? EF : ZF.q);
-      return null === LF ? (0, KF.jsx)("div", {
-        className: GF()("FeaturedGamesPopupSlotThumbnail FeaturedGamesPopupSlotThumbnailEmpty", {
-          FeaturedGamesPopupSlotThumbnailBroken: yF
+        preview: LI,
+        isBroken: eI
+      } = II;
+      const AI = null === LI ? null : (0, KI.e)(LI, "small"),
+        XI = (0, aI.c)(null !== AI && void 0 !== AI ? AI : KI.p);
+      return null === LI ? (0, ZI.jsx)("div", {
+        className: cI()("FeaturedGamesPopupSlotThumbnail FeaturedGamesPopupSlotThumbnailEmpty", {
+          FeaturedGamesPopupSlotThumbnailBroken: eI
         }),
-        children: (0, KF.jsx)(hF.b, {
-          name: yF ? "triangle-exclamation" : "star"
+        children: (0, ZI.jsx)(iI.d, {
+          name: eI ? "triangle-exclamation" : "star"
         })
-      }) : (0, KF.jsx)("div", {
-        className: GF()("FeaturedGamesPopupSlotThumbnail", uF.g),
-        style: (0, uF.e)(VF),
+      }) : (0, ZI.jsx)("div", {
+        className: cI()("FeaturedGamesPopupSlotThumbnail", fI.j),
+        style: (0, fI.h)(XI),
         role: "img",
-        "aria-label": LF.name,
-        children: (0, KF.jsx)(uF.d, {
-          image: VF
+        "aria-label": LI.name,
+        children: (0, ZI.jsx)(fI.d, {
+          image: XI
         })
       })
     }
 
-    function eL(FF) {
+    function JL(II) {
       let {
-        schematicId: LF,
-        gameName: yF
-      } = FF;
+        schematicId: LI,
+        gameName: eI
+      } = II;
       const {
-        userContext: EF
-      } = (0, aF.e)(), UF = (0, CL.c)(), [ZF, pF] = (0, bF.useState)(null), [uF, HF] = (0, bF.useState)(null), [NF, rF] = (0, bF.useState)(!1), AF = (0, bF.useCallback)((() => {
-        HF(null), BF.b.getFeaturedGames(EF).then((FF => {
-          UF.current && pF(FF.slots)
-        })).catch((FF => {
-          console.error("Failed to get featured games", FF), UF.current && HF("Failed to load featured games")
+        userContext: AI
+      } = (0, CI.d)(), aI = (0, HL.c)(), [KI, SI] = (0, BI.useState)(null), [fI, GI] = (0, BI.useState)(null), [uI, yI] = (0, BI.useState)(!1), TI = (0, BI.useCallback)((() => {
+        GI(null), EI.b.getFeaturedGames(AI).then((II => {
+          aI.current && SI(II.slots)
+        })).catch((II => {
+          console.error("Failed to get featured games", II), aI.current && GI("Failed to load featured games")
         }))
-      }), [EF, UF]);
-      (0, bF.useEffect)((() => {
-        AF()
-      }), [AF]);
-      const JF = (FF, LF) => {
-        NF || (rF(!0), BF.b.setFeaturedGame(EF, FF, LF).then((() => {
-          UF.current && AF()
-        })).catch((FF => {
-          console.error("Failed to set featured game", FF), UF.current && HF("Failed to update the featured slot")
+      }), [AI, aI]);
+      (0, BI.useEffect)((() => {
+        TI()
+      }), [TI]);
+      const vI = (II, LI) => {
+        uI || (yI(!0), EI.b.setFeaturedGame(AI, II, LI).then((() => {
+          aI.current && TI()
+        })).catch((II => {
+          console.error("Failed to set featured game", II), aI.current && GI("Failed to update the featured slot")
         })).finally((() => {
-          UF.current && rF(!1)
+          aI.current && yI(!1)
         })))
       };
-      return (0, KF.jsxs)("div", {
+      return (0, ZI.jsxs)("div", {
         className: "FeaturedGamesPopupBody",
-        children: [(0, KF.jsx)(JL.e, {
+        children: [(0, ZI.jsx)(vL.c, {
           role: "heading",
           "aria-level": 1,
           children: "Featured Games"
-        }), !ZF && !uF && (0, KF.jsx)("div", {
+        }), !KI && !fI && (0, ZI.jsx)("div", {
           className: "FeaturedGamesPopupLoader",
-          children: (0, KF.jsx)(mF.c, {})
-        }), uF && (0, KF.jsx)("div", {
+          children: (0, ZI.jsx)(QI.e, {})
+        }), fI && (0, ZI.jsx)("div", {
           className: "FeaturedGamesPopupError",
-          children: uF
-        }), ZF && (0, KF.jsxs)(KF.Fragment, {
-          children: [(0, KF.jsx)("div", {
+          children: fI
+        }), KI && (0, ZI.jsxs)(ZI.Fragment, {
+          children: [(0, ZI.jsx)("div", {
             className: "FeaturedGamesPopupSlots",
-            children: ZF.map((FF => {
-              const yF = FF.schematicId === LF,
-                EF = null === FF.schematicId,
+            children: KI.map((II => {
+              const eI = II.schematicId === LI,
+                AI = null === II.schematicId,
                 {
-                  categoryGroup: UF
-                } = VF.T[FF.slotId];
-              return (0, KF.jsxs)("div", {
+                  categoryGroup: aI
+                } = XI.Y[II.slotId];
+              return (0, ZI.jsxs)("div", {
                 className: "FeaturedGamesPopupSlot",
-                children: [(0, KF.jsx)(GL, {
-                  preview: FF.preview,
-                  isBroken: !EF
-                }), (0, KF.jsxs)("div", {
+                children: [(0, ZI.jsx)(cL, {
+                  preview: II.preview,
+                  isBroken: !AI
+                }), (0, ZI.jsxs)("div", {
                   className: "FeaturedGamesPopupSlotText",
-                  children: [(0, KF.jsxs)("div", {
+                  children: [(0, ZI.jsxs)("div", {
                     className: "FeaturedGamesPopupSlotLabel",
-                    children: [(0, VF.Ab)(UF), " \xb7 position", " ", (0, VF.V)(FF.slotId, VF.ec) + 1, " of", " ", (0, VF.ac)(UF, VF.ec)]
-                  }), EF && (0, KF.jsx)("div", {
+                    children: [(0, XI.Db)(aI), " \xb7 position", " ", (0, XI._)(II.slotId, XI.qc) + 1, " of", " ", (0, XI.pc)(aI, XI.qc)]
+                  }), AI && (0, ZI.jsx)("div", {
                     className: "FeaturedGamesPopupSlotEmpty",
                     children: "Empty"
-                  }), !EF && null !== FF.preview && (0, KF.jsx)("div", {
+                  }), !AI && null !== II.preview && (0, ZI.jsx)("div", {
                     className: "FeaturedGamesPopupSlotGame",
-                    children: FF.preview.name
-                  }), !EF && null === FF.preview && (0, KF.jsxs)("div", {
+                    children: II.preview.name
+                  }), !AI && null === II.preview && (0, ZI.jsxs)("div", {
                     className: "FeaturedGamesPopupSlotMissing",
-                    children: [(0, KF.jsx)(hF.b, {
+                    children: [(0, ZI.jsx)(iI.d, {
                       name: "triangle-exclamation"
                     }), " Pinned game is no longer published"]
                   })]
-                }), (0, KF.jsxs)("div", {
+                }), (0, ZI.jsxs)("div", {
                   className: "FeaturedGamesPopupSlotActions",
-                  children: [EF && (0, KF.jsxs)(CF.l, {
+                  children: [AI && (0, ZI.jsxs)(HI.n, {
                     className: "FeaturedGamesPopupSlotButton",
                     onClick: () => {
-                      JF(FF.slotId, LF)
+                      vI(II.slotId, LI)
                     },
-                    disabled: NF,
-                    children: [(0, KF.jsx)(hF.b, {
+                    disabled: uI,
+                    children: [(0, ZI.jsx)(iI.d, {
                       name: "star"
                     }), " Feature here"]
-                  }), !EF && !yF && (0, KF.jsxs)(CF.R, {
+                  }), !AI && !eI && (0, ZI.jsxs)(HI.W, {
                     className: "FeaturedGamesPopupSlotButton",
                     onClick: () => {
-                      JF(FF.slotId, LF)
+                      vI(II.slotId, LI)
                     },
-                    disabled: NF,
-                    children: [(0, KF.jsx)(hF.b, {
+                    disabled: uI,
+                    children: [(0, ZI.jsx)(iI.d, {
                       name: "star"
                     }), " Replace"]
-                  }), !EF && (0, KF.jsxs)(CF.I, {
+                  }), !AI && (0, ZI.jsxs)(HI.N, {
                     className: "FeaturedGamesPopupSlotButton",
                     onClick: () => {
-                      JF(FF.slotId, null)
+                      vI(II.slotId, null)
                     },
-                    disabled: NF,
-                    children: [(0, KF.jsx)(hF.b, {
+                    disabled: uI,
+                    children: [(0, ZI.jsx)(iI.d, {
                       name: "xmark"
                     }), " Clear"]
                   })]
                 })]
-              }, FF.slotId)
+              }, II.slotId)
             }))
-          }), (0, KF.jsx)("p", {
+          }), (0, ZI.jsx)("p", {
             className: "FeaturedGamesPopupHint",
             children: "A game leaves its slot once it ranks higher on its own."
           })]
         })]
       })
     }
-    var bL = yF(7284),
-      vL = yF(7058);
-    const QL = 8,
-      ML = 12;
+    var BL = eI(7153),
+      hL = eI(6888);
+    const pL = 8,
+      zL = 12;
 
-    function wL(FF) {
+    function dL(II) {
       let {
-        customLobbies: LF,
-        favouriteLobbies: yF,
-        toggleLikeLobby: EF,
-        showReport: VF
-      } = FF;
-      const [UF, ZF] = (0, bF.useState)(QL);
-      return (0, bF.useEffect)((() => {
-        if (UF >= LF.length) return;
-        let FF = !0;
-        return (0, IF.f)().then((() => {
-          FF && ZF(UF + ML)
+        customLobbies: LI,
+        favouriteLobbies: eI,
+        toggleLikeLobby: AI,
+        showReport: XI
+      } = II;
+      const [aI, KI] = (0, BI.useState)(pL);
+      return (0, BI.useEffect)((() => {
+        if (aI >= LI.length) return;
+        let II = !0;
+        return (0, OI.h)().then((() => {
+          II && KI(aI + zL)
         })), () => {
-          FF = !1
+          II = !1
         }
-      }), [UF, LF.length]), (0, KF.jsx)(KF.Fragment, {
-        children: LF.slice(0, UF).map((FF => (0, KF.jsx)(vL.f, {
-          customLobby: FF,
-          favouriteLobbies: yF,
-          toggleLikeLobby: EF,
-          showReport: VF
-        }, FF.name)))
+      }), [aI, LI.length]), (0, ZI.jsx)(ZI.Fragment, {
+        children: LI.slice(0, aI).map((II => (0, ZI.jsx)(hL.c, {
+          customLobby: II,
+          favouriteLobbies: eI,
+          toggleLikeLobby: AI,
+          showReport: XI
+        }, II.name)))
       })
     }
-    var aL = yF(7063),
-      RL = yF(7071),
-      qL = yF(7038),
-      gL = yF(2160),
-      fL = yF(7217),
-      tL = yF(3096),
-      XL = yF(1255),
-      kL = yF(2184);
-    var PL = yF(13084);
-    var nL = yF(130);
-    const IL = {
-      skyblock: [yF(13290).e]
+    var CL = eI(6896),
+      wL = eI(6915),
+      mL = eI(6871),
+      UL = eI(2073),
+      sL = eI(7080),
+      WL = eI(3028),
+      FL = eI(1267),
+      lL = eI(2102);
+    var nL = eI(12915);
+    var DL = eI(151);
+    const OL = {
+      skyblock: [eI(13120).c]
     };
-    var DL = yF(698);
-    const WL = {
+    var ML = eI(725);
+    const NL = {
       listedVariations: null,
-      backgroundImage: ZF.q,
+      backgroundImage: KI.p,
       badges: [],
       category: null,
       title: null,
@@ -652,423 +652,423 @@ export const modules = {
       countdownInformation: null
     };
 
-    function KL(FF, LF) {
-      const yF = HL.j[FF.schematicId];
+    function ZL(II, LI) {
+      const eI = GL.j[II.schematicId];
       return {
         listedVariations: [],
-        backgroundImage: (0, ZF.e)(FF, "large"),
+        backgroundImage: (0, KI.e)(II, "large"),
         badges: [],
-        category: FF.gameCategory,
-        title: void 0 !== (null === yF || void 0 === yF ? void 0 : yF.title) ? LF(yF.title) : FF.name,
+        category: II.gameCategory,
+        title: void 0 !== (null === eI || void 0 === eI ? void 0 : eI.title) ? LI(eI.title) : II.name,
         variationTitle: null,
-        description: void 0 !== (null === yF || void 0 === yF ? void 0 : yF.description) ? LF(yF.description) : FF.description,
-        ownerSocialPreviewWithoutLocation: "owner" in FF ? FF.owner : null,
-        ccu: FF.ccu,
-        favourites: FF.favourites,
+        description: void 0 !== (null === eI || void 0 === eI ? void 0 : eI.description) ? LI(eI.description) : II.description,
+        ownerSocialPreviewWithoutLocation: "owner" in II ? II.owner : null,
+        ccu: II.ccu,
+        favourites: II.favourites,
         isFavourite: null,
-        useRejoinLastLobbyButton: "persistWorld" in FF ? FF.persistWorld : null,
+        useRejoinLastLobbyButton: "persistWorld" in II ? II.persistWorld : null,
         showWorldsInsteadOfCustomLobbies: !1,
         canCreateCustomLobbies: !0,
         countdownInformation: null
       }
     }
 
-    function cL(FF) {
-      var LF, yF, EF;
-      return null !== (LF = null !== (yF = (0, nL.j)() ? function(FF) {
-        for (const [LF, yF] of Object.entries(IL)) {
-          const EF = [LF, ...yF.map((FF => (0, LL.zb)(LF, FF)))];
-          if (EF.includes(FF)) return EF
+    function jL(II) {
+      var LI, eI, AI;
+      return null !== (LI = null !== (eI = (0, DL.h)() ? function(II) {
+        for (const [LI, eI] of Object.entries(OL)) {
+          const AI = [LI, ...eI.map((II => (0, LL.Hb)(LI, II)))];
+          if (AI.includes(II)) return AI
         }
         return null
-      }(FF) : null) && void 0 !== yF ? yF : null === (EF = HL.b[FF]) || void 0 === EF ? void 0 : EF.listedVariations) && void 0 !== LF ? LF : null
+      }(II) : null) && void 0 !== eI ? eI : null === (AI = GL.d[II]) || void 0 === AI ? void 0 : AI.listedVariations) && void 0 !== LI ? LI : null
     }
-    const mL = (0, NL.b)() ? (0, bF.lazy)((() => Promise.all([yF.e(314), yF.e(308), yF.e(312), yF.e(316), yF.e(295)]).then((() => yF(44481))))) : null;
+    const QL = (0, uL.d)() ? (0, BI.lazy)((() => Promise.all([eI.e(314), eI.e(308), eI.e(312), eI.e(316), eI.e(295)]).then((() => eI(44339))))) : null;
 
-    function hL() {
+    function iL() {
       const {
-        gameNameWithVariation: FF
-      } = (0, lF.s)();
-      if ((0, bF.useEffect)(gL.t, []), FF && (0, dF.n)(FF)) return (0, KF.jsx)(zL, {
-        urlId: FF
-      }, FF);
-      const LF = FF && (0, FL.e)(FF) ? FF : "firstParty";
-      return (0, KF.jsx)(oL, {}, LF)
+        gameNameWithVariation: II
+      } = (0, RI.z)();
+      if ((0, BI.useEffect)(UL.y, []), II && (0, oI.r)(II)) return (0, ZI.jsx)(VL, {
+        urlId: II
+      }, II);
+      const LI = II && (0, IL.l)(II) ? II : "firstParty";
+      return (0, ZI.jsx)(xL, {}, LI)
     }
 
-    function zL(FF) {
+    function VL(II) {
       let {
-        urlId: LF
-      } = FF;
+        urlId: LI
+      } = II;
       const {
-        t: yF
-      } = (0, HF.H)(), {
-        userContext: EF,
-        isUserContextUpdating: VF
-      } = (0, aF.e)(), UF = (0, bF.useMemo)((() => (0, SF.h)(LF)), [LF]);
-      (0, bF.useMemo)((() => {
-        if (null === UF) return;
-        const FF = oF.userContextManager.peekCurrentUserContext();
-        (null !== FF ? BF.b.getGame(FF, UF.schematicId) : oF.userContextManager.getCurrentUserContext().then((FF => BF.b.getGame(FF, UF.schematicId)))).catch((FF => {
-          null === (0, BF.e)(FF) && console.error(`Failed to get the custom game ${UF.schematicId}`, FF), (0, SF.g)(LF)
+        t: eI
+      } = (0, GI.C)(), {
+        userContext: AI,
+        isUserContextUpdating: XI
+      } = (0, CI.d)(), aI = (0, BI.useMemo)((() => (0, rI.d)(LI)), [LI]);
+      (0, BI.useMemo)((() => {
+        if (null === aI) return;
+        const II = xI.userContextManager.peekCurrentUserContext();
+        (null !== II ? EI.b.getGame(II, aI.schematicId) : xI.userContextManager.getCurrentUserContext().then((II => EI.b.getGame(II, aI.schematicId)))).catch((II => {
+          null === (0, EI.f)(II) && console.error(`Failed to get the custom game ${aI.schematicId}`, II), (0, rI.c)(LI)
         }))
-      }), [UF, LF]);
-      const [ZF, pF] = (0, bF.useState)(null), uF = (0, sF.b)();
-      (0, bF.useEffect)((() => {
-        if (null !== UF || VF) return;
-        let FF = !0;
-        return BF.b.getGameByUrlId(EF, LF).then((EF => {
-          FF && (EF.takenDown ? BL(yF, EF) : pF({
-            urlId: LF,
-            game: EF
+      }), [aI, LI]);
+      const [KI, SI] = (0, BI.useState)(null), fI = (0, YI.c)();
+      (0, BI.useEffect)((() => {
+        if (null !== aI || XI) return;
+        let II = !0;
+        return EI.b.getGameByUrlId(AI, LI).then((AI => {
+          II && (AI.takenDown ? EL(eI, AI) : SI({
+            urlId: LI,
+            game: AI
           }))
-        })).catch((EF => {
-          const VF = null !== (0, BF.e)(EF);
-          VF || console.error(`Failed to find the custom game with urlId ${LF}`, EF), FF && (VF ? BL(yF, null) : (0, OF.navigateToHomePage)())
+        })).catch((AI => {
+          const XI = null !== (0, EI.f)(AI);
+          XI || console.error(`Failed to find the custom game with urlId ${LI}`, AI), II && (XI ? EL(eI, null) : (0, qI.navigateToHomePage)())
         })), () => {
-          FF = !1
+          II = !1
         }
-      }), [LF, UF, VF, EF, yF]);
-      const NF = null !== UF && void 0 !== UF ? UF : (null === ZF || void 0 === ZF ? void 0 : ZF.urlId) === LF ? ZF.game : null;
-      return null === NF ? (0, KF.jsx)(mF.c, {}) : uF ? (0, KF.jsx)(oL, {
-        gameNameWithVariation: (0, FL.s)(NF.schematicId),
-        knownCustomGame: NF
-      }, NF.schematicId) : null
+      }), [LI, aI, XI, AI, eI]);
+      const uI = null !== aI && void 0 !== aI ? aI : (null === KI || void 0 === KI ? void 0 : KI.urlId) === LI ? KI.game : null;
+      return null === uI ? (0, ZI.jsx)(QI.e, {}) : fI ? (0, ZI.jsx)(xL, {
+        gameNameWithVariation: (0, IL.D)(uI.schematicId),
+        knownCustomGame: uI
+      }, uI.schematicId) : null
     }
 
-    function BL(FF, LF) {
-      (0, OF.navigateToHomePage)(), (0, PL.g)(FF, LF)
+    function EL(II, LI) {
+      (0, qI.navigateToHomePage)(), (0, nL.e)(II, LI)
     }
 
-    function oL(FF) {
-      var LF, yF, pF, JF, PF, nF, IF, DF;
+    function xL(II) {
+      var LI, eI, SI, vI, nI, DI, OI, MI;
       let {
-        gameNameWithVariation: WF,
-        knownCustomGame: mF = null
-      } = FF;
+        gameNameWithVariation: NI,
+        knownCustomGame: QI = null
+      } = II;
       const {
-        t: oF
-      } = (0, HF.H)();
-      (0, pL.i)();
-      const sF = (0, pL.n)(),
+        t: xI
+      } = (0, GI.C)();
+      (0, SL.h)();
+      const YI = (0, SL.p)(),
         {
-          userContext: SF,
-          isUserContextUpdating: YF
-        } = (0, aF.e)(),
-        dF = (0, qL.f)(),
-        NL = (0, OF.useNavigatePreserveSearch)(),
-        CL = (0, lF.s)(),
-        JL = (0, bF.useMemo)((() => WF ? {
-          gameNameWithVariation: WF
-        } : CL), [WF, CL]),
-        GL = (0, VL.m)(JL),
-        QL = (0, bF.useMemo)((() => {
-          const FF = function(FF) {
-            var LF, yF;
-            const EF = cL(FF);
-            if (!EF || 0 === EF.length || EF.includes(FF)) return FF;
-            const VF = NF.g.getItem((0, QF.k)(FF));
-            return VF && EF.includes(VF) ? VF : null !== (LF = null === (yF = HL.b[FF]) || void 0 === yF ? void 0 : yF.defaultListedVariation) && void 0 !== LF ? LF : EF[0]
-          }(GL.gameNameWithVariation);
-          return FF === GL.gameNameWithVariation ? GL : {
-            ...GL,
-            gameNameWithVariation: FF
+          userContext: rI,
+          isUserContextUpdating: gI
+        } = (0, CI.d)(),
+        oI = (0, mL.e)(),
+        uL = (0, qI.useNavigatePreserveSearch)(),
+        HL = (0, RI.z)(),
+        vL = (0, BI.useMemo)((() => NI ? {
+          gameNameWithVariation: NI
+        } : HL), [NI, HL]),
+        cL = (0, XL.n)(vL),
+        pL = (0, BI.useMemo)((() => {
+          const II = function(II) {
+            var LI, eI;
+            const AI = jL(II);
+            if (!AI || 0 === AI.length || AI.includes(II)) return II;
+            const XI = uI.g.getItem((0, pI.k)(II));
+            return XI && AI.includes(XI) ? XI : null !== (LI = null === (eI = GL.d[II]) || void 0 === eI ? void 0 : eI.defaultListedVariation) && void 0 !== LI ? LI : AI[0]
+          }(cL.gameNameWithVariation);
+          return II === cL.gameNameWithVariation ? cL : {
+            ...cL,
+            gameNameWithVariation: II
           }
-        }), [GL]);
-      (0, bF.useEffect)((() => {
-        const FF = GL.gameNameWithVariation;
-        QL.gameNameWithVariation !== FF && FF !== (0, LL.Cb)(FF) && NL((0, kF.y)(QL.gameNameWithVariation), {
+        }), [cL]);
+      (0, BI.useEffect)((() => {
+        const II = cL.gameNameWithVariation;
+        pL.gameNameWithVariation !== II && II !== (0, LL.Ib)(II) && uL((0, lI.u)(pL.gameNameWithVariation), {
           replace: !0
         })
-      }), [QL.gameNameWithVariation, GL.gameNameWithVariation, NL]);
-      const ML = (0, tL.q)({
+      }), [pL.gameNameWithVariation, cL.gameNameWithVariation, uL]);
+      const zL = (0, WL.m)({
         kind: "play",
-        gameNameWithVariation: QL.gameNameWithVariation,
+        gameNameWithVariation: pL.gameNameWithVariation,
         lobbyName: null
       });
-      var gL;
-      gL = GL.gameNameWithVariation, (0, bF.useEffect)((() => {
-        if (!XL.c.has(gL)) return kL.e.setViewingGame(gL), () => {
-          kL.e.setViewingGame(null)
+      var UL;
+      UL = cL.gameNameWithVariation, (0, BI.useEffect)((() => {
+        if (!FL.c.has(UL)) return lL.d.setViewingGame(UL), () => {
+          lL.d.setViewingGame(null)
         }
-      }), [gL]);
-      const [PL, nL] = (0, bF.useState)(""), IL = bF.useRef(null), [hL, zL] = (0, bF.useState)(), oL = (0, FL.e)(QL.gameNameWithVariation), SL = (0, bF.useMemo)((() => oL ? null : function(FF, LF, yF) {
-        var EF, VF;
-        const UF = HL.b[FF];
-        return (0, DL.J)(UF) ? null : {
-          listedVariations: cL(FF),
-          backgroundImage: (0, ZF.l)(FF, (0, ZF.d)(UF)),
-          badges: (0, rF.filterBadges)(UF.badges),
-          category: UF.type,
-          title: yF(UF.title),
-          variationTitle: UF.variationTitle ? yF(UF.variationTitle) : null,
-          description: yF(UF.description),
+      }), [UL]);
+      const [nL, DL] = (0, BI.useState)(""), OL = BI.useRef(null), [iL, VL] = (0, BI.useState)(), xL = (0, IL.l)(pL.gameNameWithVariation), rL = (0, BI.useMemo)((() => xL ? null : function(II, LI, eI) {
+        var AI, XI;
+        const aI = GL.d[II];
+        return (0, ML.G)(aI) ? null : {
+          listedVariations: jL(II),
+          backgroundImage: (0, KI.k)(II, (0, KI.b)(aI)),
+          badges: (0, yI.filterBadges)(aI.badges),
+          category: aI.type,
+          title: eI(aI.title),
+          variationTitle: aI.variationTitle ? eI(aI.variationTitle) : null,
+          description: eI(aI.description),
           ownerSocialPreviewWithoutLocation: null,
-          ccu: null !== LF ? null !== (EF = LF[FF]) && void 0 !== EF ? EF : 0 : null,
+          ccu: null !== LI ? null !== (AI = LI[II]) && void 0 !== AI ? AI : 0 : null,
           favourites: null,
           isFavourite: null,
-          useRejoinLastLobbyButton: UF.useRejoinLastLobbyButton,
-          showWorldsInsteadOfCustomLobbies: UF.showWorldsInsteadOfCustomLobbies,
-          canCreateCustomLobbies: null === (VF = UF.canCreateCustomLobbies) || void 0 === VF || VF,
-          countdownInformation: (0, QF.j)(FF)
+          useRejoinLastLobbyButton: aI.useRejoinLastLobbyButton,
+          showWorldsInsteadOfCustomLobbies: aI.showWorldsInsteadOfCustomLobbies,
+          canCreateCustomLobbies: null === (XI = aI.canCreateCustomLobbies) || void 0 === XI || XI,
+          countdownInformation: (0, pI.i)(II)
         }
-      }(QL.gameNameWithVariation, sF, oF)), [oL, QL.gameNameWithVariation, sF, oF]), [lL, OL] = (0, bF.useState)(!1), [jL, YL] = (0, bF.useState)(null), [xL, TL] = (0, bF.useState)((() => mF ? KL(mF, oF) : WL)), iL = null !== SL && void 0 !== SL ? SL : xL, [dL] = (0, bF.useState)(iL === WL), Fy = (0, UF.e)(iL.backgroundImage, {
+      }(pL.gameNameWithVariation, YI, xI)), [xL, pL.gameNameWithVariation, YI, xI]), [RL, qL] = (0, BI.useState)(!1), [tL, gL] = (0, BI.useState)(null), [PL, bL] = (0, BI.useState)((() => QI ? ZL(QI, xI) : NL)), kL = null !== rL && void 0 !== rL ? rL : PL, [oL] = (0, BI.useState)(kL === NL), Ie = (0, aI.c)(kL.backgroundImage, {
         keepPrevious: !0,
         decode: !0
       }), {
-        recentlyPlayedPublicLobbies: Ly,
-        recentlyPlayedCustomLobbies: yy
-      } = (0, bF.useMemo)((() => function(FF, LF, yF, EF) {
-        var VF;
-        const UF = FF => {
-            const yF = (0, FL.k)(FF),
-              EF = LF.find((LF => "custom" === LF.type ? LF.schematicId === yF : LF.gameNameWithVariation === FF));
-            return EF ? [...EF.recentLobbies] : []
+        recentlyPlayedPublicLobbies: Le,
+        recentlyPlayedCustomLobbies: ee
+      } = (0, BI.useMemo)((() => function(II, LI, eI, AI) {
+        var XI;
+        const aI = II => {
+            const eI = (0, IL.y)(II),
+              AI = LI.find((LI => "custom" === LI.type ? LI.schematicId === eI : LI.gameNameWithVariation === II));
+            return AI ? [...AI.recentLobbies] : []
           },
-          ZF = (0, rF.getRecentGameNameWithVariationLobbiesKey)(FF),
-          pF = null !== (VF = NF.g.getItem(ZF)) && void 0 !== VF ? VF : [],
-          uF = [...UF(FF), ...pF],
-          HF = [];
-        for (const NF of uF)(0, rL.v)(NF) && !HF.includes(NF) && HF.push(NF);
-        let AF = uF;
-        if (yF) {
-          const FF = UF("classic_worlds"),
-            LF = uF.filter((LF => !FF.includes(LF)));
-          AF = [...FF, ...LF]
+          KI = (0, yI.getRecentGameNameWithVariationLobbiesKey)(II),
+          SI = null !== (XI = uI.g.getItem(KI)) && void 0 !== XI ? XI : [],
+          fI = [...aI(II), ...SI],
+          GI = [];
+        for (const uI of fI)(0, yL.v)(uI) && !GI.includes(uI) && GI.push(uI);
+        let TI = fI;
+        if (eI) {
+          const II = aI("classic_worlds"),
+            LI = fI.filter((LI => !II.includes(LI)));
+          TI = [...II, ...LI]
         }
-        const CF = [],
-          JF = !1 === EF ? [] : AF;
-        for (const NF of JF)(0, rL.v)(NF) || CF.includes(NF) || CF.push(NF);
+        const HI = [],
+          vI = !1 === AI ? [] : TI;
+        for (const uI of vI)(0, yL.v)(uI) || HI.includes(uI) || HI.push(uI);
         return {
-          recentlyPlayedPublicLobbies: HF,
-          recentlyPlayedCustomLobbies: CF
+          recentlyPlayedPublicLobbies: GI,
+          recentlyPlayedCustomLobbies: HI
         }
-      }(QL.gameNameWithVariation, dF, iL.showWorldsInsteadOfCustomLobbies, iL.canCreateCustomLobbies)), [QL.gameNameWithVariation, dF, iL.showWorldsInsteadOfCustomLobbies, iL.canCreateCustomLobbies]), [Ey, Vy] = (0, bF.useState)(!0), [Uy, Zy] = (0, bF.useState)([]), [py, uy] = (0, bF.useState)(null), [Hy, Ny] = (0, bF.useState)("explore"), ry = (0, bF.useRef)(!1), Ay = (0, bF.useCallback)((FF => {
-        (0, vF.unstable_batchedUpdates)((() => {
-          zL(FF), TL((LF => ({
-            ...KL(FF, oF),
-            isFavourite: LF.isFavourite
+      }(pL.gameNameWithVariation, oI, kL.showWorldsInsteadOfCustomLobbies, kL.canCreateCustomLobbies)), [pL.gameNameWithVariation, oI, kL.showWorldsInsteadOfCustomLobbies, kL.canCreateCustomLobbies]), [Ae, Xe] = (0, BI.useState)(!0), [ae, Ke] = (0, BI.useState)([]), [Se, fe] = (0, BI.useState)(null), [Ge, ue] = (0, BI.useState)("explore"), ye = (0, BI.useRef)(!1), Te = (0, BI.useCallback)((II => {
+        (0, hI.unstable_batchedUpdates)((() => {
+          VL(II), bL((LI => ({
+            ...ZL(II, xI),
+            isFavourite: LI.isFavourite
           })))
         }))
-      }), [oF]);
-      (0, bF.useEffect)((() => {
-        null === ZL.b.get("gameEntrySource") && (0, ZL.h)("gameInformationPageDirect")
+      }), [xI]);
+      (0, BI.useEffect)((() => {
+        null === KL.e.get("gameEntrySource") && (0, KL.m)("gameInformationPageDirect")
       }), []);
-      const Cy = (0, bF.useRef)(null);
-      (0, bF.useEffect)((() => {
-        const FF = FF => {
-            Cy.current = FF.target instanceof Element ? FF.target.closest("a, button") : null
+      const He = (0, BI.useRef)(null);
+      (0, BI.useEffect)((() => {
+        const II = II => {
+            He.current = II.target instanceof Element ? II.target.closest("a, button") : null
           },
-          LF = FF => {
-            "Tab" === FF.key && (Cy.current = null)
+          LI = II => {
+            "Tab" === II.key && (He.current = null)
           };
-        return document.addEventListener("pointerdown", FF, !0), document.addEventListener("keydown", LF, !0), () => {
-          document.removeEventListener("pointerdown", FF, !0), document.removeEventListener("keydown", LF, !0)
+        return document.addEventListener("pointerdown", II, !0), document.addEventListener("keydown", LI, !0), () => {
+          document.removeEventListener("pointerdown", II, !0), document.removeEventListener("keydown", LI, !0)
         }
-      }), []), (0, RF.c)("Enter", (FF => {
-        const LF = FF.target instanceof Element ? FF.target : null;
-        if (FF.defaultPrevented || null !== LF && void 0 !== LF && LF.closest("input, textarea, select")) return;
-        const yF = null === LF || void 0 === LF ? void 0 : LF.closest("a, button");
-        yF && yF !== Cy.current || (FF.preventDefault(), gy())
-      })), (0, qF.b)(OF.navigateToHomePage);
-      const Jy = Ly.length > 0 || yy.length > 0,
-        Gy = Ly[0],
-        ey = ML.asksLeader || !iL.useRejoinLastLobbyButton || 0 === Ly.length,
-        by = oL && null === iL.ownerSocialPreviewWithoutLocation,
-        vy = SF.getPlayerName() === (null === hL || void 0 === hL || null === (LF = hL.owner) || void 0 === LF ? void 0 : LF.name),
-        Qy = SF.playerHasRank("developer") || SF.playerHasRank("admin") && vy ? (0, yL.i)(QL.gameNameWithVariation, !0) : null,
-        My = null !== (yF = null === (pF = iL.badges.find((FF => "event" === FF.type))) || void 0 === pF ? void 0 : pF.event) && void 0 !== yF ? yF : null,
-        wy = ey ? CF.i : CF.d,
-        ay = function(FF, LF, yF, EF) {
-          const VF = void 0 === LF || yF ? null : EF("homePage:rejoinLobbyNumber", {
-            number: LF
+      }), []), (0, wI.c)("Enter", (II => {
+        const LI = II.target instanceof Element ? II.target : null;
+        if (II.defaultPrevented || null !== LI && void 0 !== LI && LI.closest("input, textarea, select")) return;
+        const eI = null === LI || void 0 === LI ? void 0 : LI.closest("a, button");
+        eI && eI !== He.current || (II.preventDefault(), Ue())
+      })), (0, mI.e)(qI.navigateToHomePage);
+      const ve = Le.length > 0 || ee.length > 0,
+        ce = Le[0],
+        Je = zL.asksLeader || !kL.useRejoinLastLobbyButton || 0 === Le.length,
+        Be = xL && null === kL.ownerSocialPreviewWithoutLocation,
+        he = rI.getPlayerName() === (null === iL || void 0 === iL || null === (LI = iL.owner) || void 0 === LI ? void 0 : LI.name),
+        pe = rI.playerHasRank("developer") || rI.playerHasRank("admin") && he ? (0, eL.f)(pL.gameNameWithVariation, !0) : null,
+        ze = null !== (eI = null === (SI = kL.badges.find((II => "event" === II.type))) || void 0 === SI ? void 0 : SI.event) && void 0 !== eI ? eI : null,
+        de = Je ? HI.k : HI.f,
+        Ce = function(II, LI, eI, AI) {
+          const XI = void 0 === LI || eI ? null : AI("homePage:rejoinLobbyNumber", {
+            number: LI
           });
-          return FF.length > 0 ? {
-            target: FF,
-            label: EF("general:join"),
-            reserveLabel: VF
+          return II.length > 0 ? {
+            target: II,
+            label: AI("general:join"),
+            reserveLabel: XI
           } : {
-            target: LF,
-            label: null !== VF && void 0 !== VF ? VF : EF("general:join"),
+            target: LI,
+            label: null !== XI && void 0 !== XI ? XI : AI("general:join"),
             reserveLabel: null
           }
-        }(PL, Gy, !ey, oF),
-        Ry = (0, KF.jsx)(AF.e, {
-          tooltipInner: (0, KF.jsx)("div", {
-            children: oF("homePage:quickPlayInfo")
+        }(nL, ce, !Je, xI),
+        we = (0, ZI.jsx)(TI.c, {
+          tooltipInner: (0, ZI.jsx)("div", {
+            children: xI("homePage:quickPlayInfo")
           }),
           hoverOnly: !0,
-          children: (0, KF.jsx)(wy, {
+          children: (0, ZI.jsx)(de, {
             className: "GameInformationButton",
-            padDefaultFocus: ey,
-            disabled: ML.requested,
+            padDefaultFocus: Je,
+            disabled: zL.requested,
             onClick: () => {
-              gy()
+              Ue()
             },
-            children: (0, KF.jsxs)("div", {
+            children: (0, ZI.jsxs)("div", {
               className: "GameInformationButtonInner",
-              children: [ey && !ML.requested && (0, KF.jsxs)(KF.Fragment, {
-                children: [(0, KF.jsx)(hF.b, {
+              children: [Je && !zL.requested && (0, ZI.jsxs)(ZI.Fragment, {
+                children: [(0, ZI.jsx)(iI.d, {
                   name: "play"
                 }), " "]
-              }), (0, tL.d)(oF, ML, "homePage:quickPlay")]
+              }), (0, WL.b)(xI, zL, "homePage:quickPlay")]
             })
           })
         });
-      (0, bF.useEffect)((() => {
-        if (!oL || YF) return;
-        let FF = !0;
-        const LF = (0, FL.k)(QL.gameNameWithVariation);
-        return BF.b.getGame(SF, LF).then((LF => {
-          FF && (LF.takenDown ? YL({
-            ownGame: LF
-          }) : Ay(LF))
-        })).catch((LF => {
-          const yF = null !== (0, BF.e)(LF);
-          yF || console.error("Failed to get Custom Game information", LF), FF && (yF ? YL({
+      (0, BI.useEffect)((() => {
+        if (!xL || gI) return;
+        let II = !0;
+        const LI = (0, IL.y)(pL.gameNameWithVariation);
+        return EI.b.getGame(rI, LI).then((LI => {
+          II && (LI.takenDown ? gL({
+            ownGame: LI
+          }) : Te(LI))
+        })).catch((LI => {
+          const eI = null !== (0, EI.f)(LI);
+          eI || console.error("Failed to get Custom Game information", LI), II && (eI ? gL({
             ownGame: null
-          }) : (0, OF.navigateToHomePage)())
-        })), BF.b.getFavouriteGames(SF).then((yF => {
-          FF && TL((FF => ({
-            ...FF,
-            isFavourite: yF.includes(LF)
+          }) : (0, qI.navigateToHomePage)())
+        })), EI.b.getFavouriteGames(rI).then((eI => {
+          II && bL((II => ({
+            ...II,
+            isFavourite: eI.includes(LI)
           })))
-        })).catch((LF => {
-          console.error("Failed to get favourite games", LF), FF && OL(!0)
+        })).catch((LI => {
+          console.error("Failed to get favourite games", LI), II && qL(!0)
         })), () => {
-          FF = !1
+          II = !1
         }
-      }), [oL, YF, QL.gameNameWithVariation, Ay, SF]), (0, bF.useEffect)((() => {
-        null !== jL && BL(oF, jL.ownGame)
-      }), [jL, oF]);
-      const qy = !oL && null === SL;
+      }), [xL, gI, pL.gameNameWithVariation, Te, rI]), (0, BI.useEffect)((() => {
+        null !== tL && EL(xI, tL.ownGame)
+      }), [tL, xI]);
+      const me = !xL && null === rL;
 
-      function gy(FF) {
-        (0, tL.m)(QL.gameNameWithVariation, null !== FF && void 0 !== FF ? FF : null, "game_page", void 0 !== FF) || function(FF) {
-          (0, fL.e)();
-          const LF = void 0 === FF ? (0, UL.i)() : null;
-          NL(null !== LF && void 0 !== LF ? LF : (0, MF.e)(QL.gameNameWithVariation, FF))
-        }(FF)
-      }(0, bF.useEffect)((() => {
-        qy && (0, OF.navigateToHomePage)()
-      }), [qy]), (0, bF.useEffect)((() => {
-        if (!1 === iL.canCreateCustomLobbies) return;
-        let FF = !0;
-        return null !== iL.showWorldsInsteadOfCustomLobbies && !1 === YF && (Vy(!0), BF.b.getFavouriteLobbies(SF).then((FF => {
-          uy(FF)
-        })), BF.b.getOpenCustomLobbies(SF, {
-          gameNameWithVariation: iL.showWorldsInsteadOfCustomLobbies ? "classic" : QL.gameNameWithVariation,
-          onlyOwnedLobbies: "owned" === Hy,
-          onlyFavouriteLobbies: "favourite" === Hy
-        }).then((LF => {
-          FF && (0, vF.unstable_batchedUpdates)((() => {
-            Zy(LF), Vy(!1)
+      function Ue(II) {
+        (0, WL.j)(pL.gameNameWithVariation, null !== II && void 0 !== II ? II : null, "game_page", void 0 !== II) || function(II) {
+          (0, sL.c)();
+          const LI = void 0 === II ? (0, aL.f)() : null;
+          uL(null !== LI && void 0 !== LI ? LI : (0, zI.d)(pL.gameNameWithVariation, II))
+        }(II)
+      }(0, BI.useEffect)((() => {
+        me && (0, qI.navigateToHomePage)()
+      }), [me]), (0, BI.useEffect)((() => {
+        if (!1 === kL.canCreateCustomLobbies) return;
+        let II = !0;
+        return null !== kL.showWorldsInsteadOfCustomLobbies && !1 === gI && (Xe(!0), EI.b.getFavouriteLobbies(rI).then((II => {
+          fe(II)
+        })), EI.b.getOpenCustomLobbies(rI, {
+          gameNameWithVariation: kL.showWorldsInsteadOfCustomLobbies ? "classic" : pL.gameNameWithVariation,
+          onlyOwnedLobbies: "owned" === Ge,
+          onlyFavouriteLobbies: "favourite" === Ge
+        }).then((LI => {
+          II && (0, hI.unstable_batchedUpdates)((() => {
+            Ke(LI), Xe(!1)
           }))
-        })).catch((LF => {
-          console.error("Failed to get open custom lobbies", LF), FF && Vy(!1)
+        })).catch((LI => {
+          console.error("Failed to get open custom lobbies", LI), II && Xe(!1)
         }))), () => {
-          FF = !1
+          II = !1
         }
-      }), [YF, QL, Hy, iL.showWorldsInsteadOfCustomLobbies, iL.canCreateCustomLobbies, SF]);
-      const fy = (0, bF.useCallback)((async FF => {
+      }), [gI, pL, Ge, kL.showWorldsInsteadOfCustomLobbies, kL.canCreateCustomLobbies, rI]);
+      const se = (0, BI.useCallback)((async II => {
           try {
-            if (!py) return;
-            py.includes(FF) ? (BF.b.unfavouriteLobby(SF, FF), uy(py.filter((LF => LF !== FF)))) : (BF.b.favouriteLobby(SF, FF).catch((FF => {
-              console.error("Failed to favourite lobby", FF)
-            })), uy([...py, FF]))
-          } catch (LF) {
-            console.error("Failed to like lobby", LF)
+            if (!Se) return;
+            Se.includes(II) ? (EI.b.unfavouriteLobby(rI, II), fe(Se.filter((LI => LI !== II)))) : (EI.b.favouriteLobby(rI, II).catch((II => {
+              console.error("Failed to favourite lobby", II)
+            })), fe([...Se, II]))
+          } catch (LI) {
+            console.error("Failed to like lobby", LI)
           }
-        }), [SF, py]),
-        ty = (null === hL || void 0 === hL ? void 0 : hL.schematicId) === (0, FL.k)(GL.gameNameWithVariation) ? hL : null,
-        Xy = ty && (0, kF.I)(GL.gameNameWithVariation, (FF => oF(FF)), ty);
-      (0, jF.h)(ty && (0, kF.y)(GL.gameNameWithVariation, ty));
-      const ky = zF.featureFlags.canUseCustomLobbies && !0 === iL.canCreateCustomLobbies;
-      (0, bF.useEffect)((() => {
-        ky && (0, TF.k)()
-      }), [ky]);
-      const Py = (0, KF.jsx)("div", {
+        }), [rI, Se]),
+        We = (null === iL || void 0 === iL ? void 0 : iL.schematicId) === (0, IL.y)(cL.gameNameWithVariation) ? iL : null,
+        Fe = We && (0, lI.A)(cL.gameNameWithVariation, (II => xI(II)), We);
+      (0, tI.e)(We && (0, lI.u)(cL.gameNameWithVariation, We));
+      const le = VI.featureFlags.canUseCustomLobbies && !0 === kL.canCreateCustomLobbies;
+      (0, BI.useEffect)((() => {
+        le && (0, bI.i)()
+      }), [le]);
+      const ne = (0, ZI.jsx)("div", {
         className: "GameInformationPageContentAnchor",
-        children: (0, KF.jsx)(cF, {
-          gameNameWithVariation: QL.gameNameWithVariation
+        children: (0, ZI.jsx)(jI, {
+          gameNameWithVariation: pL.gameNameWithVariation
         })
       });
-      return (0, KF.jsx)(KF.Fragment, {
-        children: (0, KF.jsxs)("article", {
-          className: GF()("GameInformation", {
-            GameInformationFadeIn: dL,
-            GameInformationReleaseCountdown: "releaseCountdown" === (null === (JF = iL.countdownInformation) || void 0 === JF ? void 0 : JF.type)
+      return (0, ZI.jsx)(ZI.Fragment, {
+        children: (0, ZI.jsxs)("article", {
+          className: cI()("GameInformation", {
+            GameInformationFadeIn: oL,
+            GameInformationReleaseCountdown: "releaseCountdown" === (null === (vI = kL.countdownInformation) || void 0 === vI ? void 0 : vI.type)
           }),
-          children: [Xy && (0, KF.jsx)(wF.c, {
-            meta: Xy
-          }), (0, KF.jsxs)("div", {
+          children: [Fe && (0, ZI.jsx)(dI.b, {
+            meta: Fe
+          }), (0, ZI.jsxs)("div", {
             className: "GameInformationInner",
-            children: [(0, KF.jsxs)("div", {
+            children: [(0, ZI.jsxs)("div", {
               className: "GameInformationTop",
-              children: [(0, KF.jsxs)("div", {
+              children: [(0, ZI.jsxs)("div", {
                 className: "GameInformationTopBackgroundContainer",
-                children: [(0, KF.jsx)("div", {
+                children: [(0, ZI.jsx)("div", {
                   className: "GameInformationTopBackgroundColor"
-                }), (0, KF.jsx)("div", {
-                  className: GF()("GameInformationTopBackgroundImage", uF.g),
-                  style: (0, uF.e)(Fy),
-                  children: (0, KF.jsx)(uF.d, {
-                    image: Fy
+                }), (0, ZI.jsx)("div", {
+                  className: cI()("GameInformationTopBackgroundImage", fI.j),
+                  style: (0, fI.h)(Ie),
+                  children: (0, ZI.jsx)(fI.d, {
+                    image: Ie
                   })
                 })]
-              }), (0, KF.jsxs)("div", {
+              }), (0, ZI.jsxs)("div", {
                 className: "GameInformationTopLeft",
-                children: [(0, KF.jsx)(bL.d, {
+                children: [(0, ZI.jsx)(BL.c, {
                   gamePage: !0
-                }), (0, KF.jsxs)("div", {
+                }), (0, ZI.jsxs)("div", {
                   className: "GameInformationTopLeftBody",
-                  children: [(0, KF.jsxs)("div", {
+                  children: [(0, ZI.jsxs)("div", {
                     className: "GameInformationHeader",
-                    children: [(0, KF.jsxs)("div", {
-                      className: GF()("GameInformationHeaderTagList", {
-                        GameInformationHeaderTagListPending: by
+                    children: [(0, ZI.jsxs)("div", {
+                      className: cI()("GameInformationHeaderTagList", {
+                        GameInformationHeaderTagListPending: Be
                       }),
-                      children: [iL.badges.map((FF => (0, KF.jsx)(EF.d, {
+                      children: [kL.badges.map((II => (0, ZI.jsx)(AI.b, {
                         level: 3,
                         surface: "page",
-                        className: `GameInformationHeaderTag AnimFadeInScaleUp ${FF.type}`,
-                        children: (0, KF.jsx)(tF.e, {
-                          badge: FF
+                        className: `GameInformationHeaderTag AnimFadeInScaleUp ${II.type}`,
+                        children: (0, ZI.jsx)(WI.e, {
+                          badge: II
                         })
-                      }, FF.type))), oL && (0, KF.jsx)(EF.d, {
+                      }, II.type))), xL && (0, ZI.jsx)(AI.b, {
                         level: 3,
                         surface: "page",
                         className: "GameInformationHeaderTag playerCrafted AnimFadeInScaleUp",
-                        children: (0, KF.jsx)(fF.b, {
-                          text: (0, VF.sb)({
+                        children: (0, ZI.jsx)(sI.b, {
+                          text: (0, XI.vb)({
                             type: "playerCrafted"
                           })
                         })
-                      }), iL.category && (0, KF.jsx)(EF.d, {
+                      }), kL.category && (0, ZI.jsx)(AI.b, {
                         level: 3,
                         surface: "page",
                         className: "GameInformationHeaderTag CustomGameCategory AnimFadeInScaleUp",
-                        children: (0, KF.jsx)(fF.b, {
+                        children: (0, ZI.jsx)(sI.b, {
                           text: [{
-                            str: (0, VF.tb)(iL.category).toUpperCase()
+                            str: (0, XI.yb)(kL.category).toUpperCase()
                           }]
                         })
-                      }), null !== iL.ccu && (0, KF.jsxs)(EF.d, {
+                      }), null !== kL.ccu && (0, ZI.jsxs)(AI.b, {
                         level: 3,
                         surface: "raised",
                         className: "CustomGameChip CustomGameChipCcu AnimFadeIn",
-                        children: [(0, KF.jsx)(hF.b, {
+                        children: [(0, ZI.jsx)(iI.d, {
                           name: "user"
-                        }), (0, rL.C)(iL.ccu), " online"]
-                      }), null !== iL.ownerSocialPreviewWithoutLocation && (0, KF.jsxs)(EF.d, {
+                        }), (0, yL.D)(kL.ccu), " online"]
+                      }), null !== kL.ownerSocialPreviewWithoutLocation && (0, ZI.jsxs)(AI.b, {
                         level: 3,
                         surface: "raised",
                         className: "CustomGameChip CustomGameChipOwner AnimFadeIn",
-                        children: [(0, KF.jsx)("span", {
+                        children: [(0, ZI.jsx)("span", {
                           children: "Made by"
-                        }), (0, KF.jsx)(iF.i, {
+                        }), (0, ZI.jsx)(kI.h, {
                           playerSocialPreview: {
-                            ...iL.ownerSocialPreviewWithoutLocation,
+                            ...kL.ownerSocialPreviewWithoutLocation,
                             location: {
                               status: "offline"
                             }
@@ -1076,429 +1076,429 @@ export const modules = {
                           showLocation: !1,
                           linkToProfile: !0
                         })]
-                      }), by && (0, KF.jsxs)(EF.d, {
+                      }), Be && (0, ZI.jsxs)(AI.b, {
                         level: 3,
                         surface: "raised",
                         className: "CustomGameChip CustomGameChipOwner",
-                        children: [(0, KF.jsx)("span", {
+                        children: [(0, ZI.jsx)("span", {
                           children: "Made by"
-                        }), (0, KF.jsx)("div", {
+                        }), (0, ZI.jsx)("div", {
                           className: "CustomGameChipOwnerPlaceholder"
                         })]
-                      }), null !== iL.favourites && (null !== iL.isFavourite || oL && !lL) && (0, KF.jsx)(CF.q, {
+                      }), null !== kL.favourites && (null !== kL.isFavourite || xL && !RL) && (0, ZI.jsx)(HI.w, {
                         onClick: () => {
                           ! function() {
-                            if (!0 !== ry.current && (ry.current = !0, null !== iL.isFavourite)) {
-                              const FF = (0, FL.k)(QL.gameNameWithVariation);
-                              let LF;
-                              iL.isFavourite ? (LF = -1, BF.b.unfavouriteGame(SF, FF).catch((FF => {
-                                console.error("Failed to get unfavourite game", FF)
+                            if (!0 !== ye.current && (ye.current = !0, null !== kL.isFavourite)) {
+                              const II = (0, IL.y)(pL.gameNameWithVariation);
+                              let LI;
+                              kL.isFavourite ? (LI = -1, EI.b.unfavouriteGame(rI, II).catch((II => {
+                                console.error("Failed to get unfavourite game", II)
                               })).finally((() => {
-                                ry.current = !1
-                              }))) : (LF = 1, BF.b.favouriteGame(SF, FF).catch((FF => {
-                                console.error("Failed to get favourite game", FF)
+                                ye.current = !1
+                              }))) : (LI = 1, EI.b.favouriteGame(rI, II).catch((II => {
+                                console.error("Failed to get favourite game", II)
                               })).finally((() => {
-                                ry.current = !1
-                              }))), TL((FF => ({
-                                ...FF,
-                                isFavourite: !FF.isFavourite
-                              }))), TL((FF => ({
-                                ...FF,
-                                favourites: FF.favourites + LF
+                                ye.current = !1
+                              }))), bL((II => ({
+                                ...II,
+                                isFavourite: !II.isFavourite
+                              }))), bL((II => ({
+                                ...II,
+                                favourites: II.favourites + LI
                               })))
                             }
                           }()
                         },
-                        isLiked: null !== (PF = iL.isFavourite) && void 0 !== PF && PF,
-                        disabled: null === iL.isFavourite,
-                        className: GF()("CustomGameChip AnimFadeIn", {
-                          CustomGameChipPending: null === iL.isFavourite
+                        isLiked: null !== (nI = kL.isFavourite) && void 0 !== nI && nI,
+                        disabled: null === kL.isFavourite,
+                        className: cI()("CustomGameChip AnimFadeIn", {
+                          CustomGameChipPending: null === kL.isFavourite
                         })
-                      }, null === iL.isFavourite ? "pending" : "known"), oL && !by && zF.featureFlags.useSocialFeatures && !vy && (0, KF.jsx)(aL.e, {
+                      }, null === kL.isFavourite ? "pending" : "known"), xL && !Be && VI.featureFlags.useSocialFeatures && !he && (0, ZI.jsx)(CL.e, {
                         targetType: "customGame",
-                        targetId: (0, FL.k)(QL.gameNameWithVariation),
+                        targetId: (0, IL.y)(pL.gameNameWithVariation),
                         className: "CustomGameChip AnimFadeIn"
-                      }), Qy && (oL || (0, uL.g)(Qy)) && (0, KF.jsxs)(CF.i, {
+                      }), pe && (xL || (0, fL.h)(pe)) && (0, ZI.jsxs)(HI.k, {
                         className: "CustomGameChip AnimFadeIn",
                         onClick: () => {
-                          NL((0, EL.p)(Qy))
+                          uL((0, AL.u)(pe))
                         },
-                        children: [(0, KF.jsx)(hF.b, {
+                        children: [(0, ZI.jsx)(iI.d, {
                           name: "star-christmas"
-                        }), " ", oF("studio:viewInStudio")]
-                      }), oL && SF.playerHasRank("developer") && (0, KF.jsxs)(CF.d, {
+                        }), " ", xI("studio:viewInStudio")]
+                      }), xL && rI.playerHasRank("developer") && (0, ZI.jsxs)(HI.f, {
                         className: "CustomGameChip AnimFadeIn",
                         onClick: () => {
-                          (0, AL.b)({
-                            schematicId: (0, FL.k)(QL.gameNameWithVariation),
+                          (0, TL.c)({
+                            schematicId: (0, IL.y)(pL.gameNameWithVariation),
                             canOverride: !0
                           })
                         },
-                        children: [(0, KF.jsx)(hF.b, {
+                        children: [(0, ZI.jsx)(iI.d, {
                           name: "circle-info"
                         }), " Approval Info"]
-                      }), oL && SF.playerHasRank("developer") && (0, KF.jsxs)(CF.d, {
+                      }), xL && rI.playerHasRank("developer") && (0, ZI.jsxs)(HI.f, {
                         className: "CustomGameChip AnimFadeIn",
                         onClick: () => {
-                          xF.NotificationProvider.showCustomPopup({
-                            body: () => (0, KF.jsx)(eL, {
-                              schematicId: (0, FL.k)(QL.gameNameWithVariation),
-                              gameName: iL.title
+                          PI.NotificationProvider.showCustomPopup({
+                            body: () => (0, ZI.jsx)(JL, {
+                              schematicId: (0, IL.y)(pL.gameNameWithVariation),
+                              gameName: kL.title
                             }),
                             middleScreenPopupClassName: "FeaturedGamesPopup",
                             onClose: () => {},
                             unlockPointerKey: "featuredGamesPopup"
                           })
                         },
-                        children: [(0, KF.jsx)(hF.b, {
+                        children: [(0, ZI.jsx)(iI.d, {
                           name: "star"
                         }), " Featured Games"]
-                      }), "updateCountdown" === (null === (nF = iL.countdownInformation) || void 0 === nF ? void 0 : nF.type) && (0, KF.jsxs)(EF.d, {
+                      }), "updateCountdown" === (null === (DI = kL.countdownInformation) || void 0 === DI ? void 0 : DI.type) && (0, ZI.jsxs)(AI.b, {
                         level: 3,
                         className: "CustomGameChip GameChipUpdateCountdown AnimFadeIn",
-                        children: [(0, KF.jsxs)("div", {
+                        children: [(0, ZI.jsxs)("div", {
                           className: "GameChipUpdateCountdownTop",
-                          children: ["Update in ", (0, KF.jsx)(gF.d, {
-                            toTime: iL.countdownInformation.countdownToTime
+                          children: ["Update in ", (0, ZI.jsx)(UI.b, {
+                            toTime: kL.countdownInformation.countdownToTime
                           })]
-                        }), (0, KF.jsx)("div", {
+                        }), (0, ZI.jsx)("div", {
                           className: "GameChipUpdateCountdownBottom",
-                          children: iL.countdownInformation.previewText
+                          children: kL.countdownInformation.previewText
                         })]
                       })]
-                    }, by ? "pending" : "shown"), (0, KF.jsxs)("header", {
+                    }, Be ? "pending" : "shown"), (0, ZI.jsxs)("header", {
                       className: "GameInformationTitle",
-                      children: [(0, KF.jsx)("div", {
+                      children: [(0, ZI.jsx)("div", {
                         className: "GameInformationTitleAndChips",
-                        children: (0, KF.jsxs)("h1", {
+                        children: (0, ZI.jsxs)("h1", {
                           className: "GameInformationTitleText FullyFancyText",
-                          children: [iL.title, " ", iL.variationTitle && (null === (IF = HL.b[QL.gameNameWithVariation]) || void 0 === IF ? void 0 : IF.variationThumbnailUseBigRatio) && (0, KF.jsx)("span", {
+                          children: [kL.title, " ", kL.variationTitle && (null === (OI = GL.d[pL.gameNameWithVariation]) || void 0 === OI ? void 0 : OI.variationThumbnailUseBigRatio) && (0, ZI.jsx)("span", {
                             className: "GameInformationTitleVariation",
-                            children: iL.variationTitle
+                            children: kL.variationTitle
                           })]
                         })
-                      }), iL.listedVariations && iL.listedVariations.length > 1 && (0, KF.jsx)("div", {
-                        className: GF()("GameInformationVariationList", {
-                          GameInformationVariationListBig: null === (DF = HL.b[QL.gameNameWithVariation]) || void 0 === DF ? void 0 : DF.variationThumbnailUseBigRatio
+                      }), kL.listedVariations && kL.listedVariations.length > 1 && (0, ZI.jsx)("div", {
+                        className: cI()("GameInformationVariationList", {
+                          GameInformationVariationListBig: null === (MI = GL.d[pL.gameNameWithVariation]) || void 0 === MI ? void 0 : MI.variationThumbnailUseBigRatio
                         }),
-                        children: iL.listedVariations.map((FF => {
-                          var LF, yF;
-                          return (0, KF.jsxs)(sL, {
-                            variation: FF,
-                            isSelected: QL.gameNameWithVariation === FF,
-                            children: [null !== sF && (0, KF.jsx)("div", {
+                        children: kL.listedVariations.map((II => {
+                          var LI, eI;
+                          return (0, ZI.jsxs)(YL, {
+                            variation: II,
+                            isSelected: pL.gameNameWithVariation === II,
+                            children: [null !== YI && (0, ZI.jsx)("div", {
                               className: "GameInformationVariationCCU AnimFadeIn",
-                              children: (0, KF.jsxs)("div", {
+                              children: (0, ZI.jsxs)("div", {
                                 className: "GameInformationVariationCCUInner",
-                                children: [(0, KF.jsx)(hF.b, {
+                                children: [(0, ZI.jsx)(iI.d, {
                                   name: "user"
-                                }), " ", (0, rL.C)(null !== (LF = sF[FF]) && void 0 !== LF ? LF : 0)]
+                                }), " ", (0, yL.D)(null !== (LI = YI[II]) && void 0 !== LI ? LI : 0)]
                               })
-                            }), (0, KF.jsx)("div", {
+                            }), (0, ZI.jsx)("div", {
                               className: "GameInformationVariationTitle SmallTextBold",
-                              children: oF(null !== (yF = HL.b[FF].variationTitle) && void 0 !== yF ? yF : HL.b[FF].title)
-                            }), (0, KF.jsx)("div", {
+                              children: xI(null !== (eI = GL.d[II].variationTitle) && void 0 !== eI ? eI : GL.d[II].title)
+                            }), (0, ZI.jsx)("div", {
                               className: "ThumbnailBadgesContainer",
-                              children: (0, rF.filterBadges)(HL.b[FF].badges).map((FF => (0, KF.jsx)("div", {
-                                className: "ThumbnailBadgeContainer " + FF.type,
-                                children: (0, KF.jsx)("div", {
+                              children: (0, yI.filterBadges)(GL.d[II].badges).map((II => (0, ZI.jsx)("div", {
+                                className: "ThumbnailBadgeContainer " + II.type,
+                                children: (0, ZI.jsx)("div", {
                                   className: "ThumbnailBadgeMain",
-                                  children: (0, KF.jsx)(tF.e, {
-                                    badge: FF
+                                  children: (0, ZI.jsx)(WI.e, {
+                                    badge: II
                                   })
                                 })
-                              }, FF.type)))
+                              }, II.type)))
                             })]
-                          }, FF)
+                          }, II)
                         }))
                       })]
-                    }), iL.description && (0, KF.jsx)("p", {
+                    }), kL.description && (0, ZI.jsx)("p", {
                       className: "GameInformationDescription",
-                      children: iL.description
+                      children: kL.description
                     })]
-                  }), (0, KF.jsxs)("div", {
+                  }), (0, ZI.jsxs)("div", {
                     className: "GameInformationButtonRows",
-                    children: [(0, KF.jsxs)("div", {
+                    children: [(0, ZI.jsxs)("div", {
                       className: "GameInformationButtonRow GameInformationButtonRowPrimary",
-                      children: [!ey && (0, KF.jsx)(AF.e, {
-                        tooltipInner: (0, KF.jsx)("div", {
-                          children: oF("homePage:rejoinLobbyNumberInfo")
+                      children: [!Je && (0, ZI.jsx)(TI.c, {
+                        tooltipInner: (0, ZI.jsx)("div", {
+                          children: xI("homePage:rejoinLobbyNumberInfo")
                         }),
                         hoverOnly: !0,
-                        children: (0, KF.jsx)(CF.i, {
+                        children: (0, ZI.jsx)(HI.k, {
                           className: "GameInformationButton",
                           padDefaultFocus: !0,
                           onClick: () => {
-                            gy(Gy)
+                            Ue(ce)
                           },
-                          children: (0, KF.jsxs)("div", {
+                          children: (0, ZI.jsxs)("div", {
                             className: "GameInformationButtonInner",
-                            children: [(0, KF.jsx)(hF.b, {
+                            children: [(0, ZI.jsx)(iI.d, {
                               name: "play"
-                            }), " ", oF("homePage:rejoinLobbyNumber", {
-                              number: Gy
+                            }), " ", xI("homePage:rejoinLobbyNumber", {
+                              number: ce
                             })]
                           })
                         })
-                      }), ey && Ry]
-                    }), (0, KF.jsxs)("div", {
+                      }), Je && we]
+                    }), (0, ZI.jsxs)("div", {
                       className: "GameInformationButtonRow GameInformationButtonRowSecondary",
-                      children: [!ey && Ry, (0, KF.jsxs)("div", {
+                      children: [!Je && we, (0, ZI.jsxs)("div", {
                         className: "JoinLobbyContainer",
-                        children: [(0, KF.jsx)(hF.b, {
+                        children: [(0, ZI.jsx)(iI.d, {
                           name: "magnifying-glass",
                           className: "JoinLobbyInputIcon"
-                        }), (0, KF.jsx)(eF.e, {
+                        }), (0, ZI.jsx)(JI.c, {
                           className: "JoinLobbyInput",
-                          placeholderText: oF("homePage:lobbyName"),
-                          maxLength: rL.A,
-                          domRef: IL,
-                          onValueChange: FF => {
-                            FF = (0, rL.X)(FF), nL(FF)
+                          placeholderText: xI("homePage:lobbyName"),
+                          maxLength: yL.z,
+                          domRef: OL,
+                          onValueChange: II => {
+                            II = (0, yL.cb)(II), DL(II)
                           },
                           onEnter: () => {
-                            gy(ay.target)
+                            Ue(Ce.target)
                           }
-                        }), (0, KF.jsx)(CF.d, {
+                        }), (0, ZI.jsx)(HI.f, {
                           className: "JoinLobbyButton",
                           onClick: () => {
-                            gy(ay.target)
+                            Ue(Ce.target)
                           },
-                          children: (0, KF.jsxs)("span", {
+                          children: (0, ZI.jsxs)("span", {
                             className: "JoinLobbyButtonLabels",
-                            children: [(0, KF.jsx)("span", {
-                              children: ay.label
-                            }), null !== ay.reserveLabel && (0, KF.jsx)("span", {
+                            children: [(0, ZI.jsx)("span", {
+                              children: Ce.label
+                            }), null !== Ce.reserveLabel && (0, ZI.jsx)("span", {
                               className: "JoinLobbyButtonLabelReserve",
                               "aria-hidden": "true",
-                              children: ay.reserveLabel
+                              children: Ce.reserveLabel
                             })]
                           })
                         })]
                       })]
-                    }), (0, KF.jsxs)("section", {
-                      className: GF()("LobbyCollection RecentLobbyCollection", {
-                        LobbyCollectionHidden: !Jy
+                    }), (0, ZI.jsxs)("section", {
+                      className: cI()("LobbyCollection RecentLobbyCollection", {
+                        LobbyCollectionHidden: !ve
                       }),
-                      children: [(0, KF.jsx)("div", {
+                      children: [(0, ZI.jsx)("div", {
                         className: "LobbyCollectionHeader RecentLobbyCollectionHeader",
-                        children: (0, KF.jsxs)("div", {
+                        children: (0, ZI.jsxs)("div", {
                           className: "LobbyCollectionTitle",
-                          children: [(0, KF.jsx)(hF.b, {
+                          children: [(0, ZI.jsx)(iI.d, {
                             name: "clock-rotate-left"
-                          }), Jy && (0, KF.jsx)("h2", {
+                          }), ve && (0, ZI.jsx)("h2", {
                             className: "VisuallyHidden",
-                            children: oF("homePage:recentlyPlayedLobbies")
+                            children: xI("homePage:recentlyPlayedLobbies")
                           })]
                         })
-                      }), (0, KF.jsx)(RL.d, {
-                        lobbyGroups: [Ly, yy],
-                        onLobbyClick: FF => {
-                          gy(FF)
+                      }), (0, ZI.jsx)(wL.d, {
+                        lobbyGroups: [Le, ee],
+                        onLobbyClick: II => {
+                          Ue(II)
                         },
-                        keyPrefix: QL.gameNameWithVariation
+                        keyPrefix: pL.gameNameWithVariation
                       })]
                     })]
                   })]
                 })]
-              }), null !== My && (0, KF.jsx)(XF.c, {
-                eventName: My,
-                children: mL && !oL && (0, KF.jsx)(bF.Suspense, {
+              }), null !== ze && (0, ZI.jsx)(FI.b, {
+                eventName: ze,
+                children: QL && !xL && (0, ZI.jsx)(BI.Suspense, {
                   fallback: null,
-                  children: (0, KF.jsx)(mL, {
-                    gameNameWithVariation: QL.gameNameWithVariation,
+                  children: (0, ZI.jsx)(QL, {
+                    gameNameWithVariation: pL.gameNameWithVariation,
                     inEventPanel: !0
                   })
                 })
-              }), iL.description && (0, KF.jsx)("p", {
+              }), kL.description && (0, ZI.jsx)("p", {
                 className: "GameInformationDescription GameInformationDescriptionBelow",
-                children: iL.description
-              }), mL && null === My && !oL && (0, KF.jsx)(bF.Suspense, {
+                children: kL.description
+              }), QL && null === ze && !xL && (0, ZI.jsx)(BI.Suspense, {
                 fallback: null,
-                children: (0, KF.jsx)(mL, {
-                  gameNameWithVariation: QL.gameNameWithVariation,
+                children: (0, ZI.jsx)(QL, {
+                  gameNameWithVariation: pL.gameNameWithVariation,
                   inEventPanel: !1
                 })
               })]
-            }), ky && (0, KF.jsx)("div", {
+            }), le && (0, ZI.jsx)("div", {
               className: "GameInformationBottom",
-              children: (0, KF.jsxs)("section", {
+              children: (0, ZI.jsxs)("section", {
                 className: "LobbyCollection",
-                children: [(0, KF.jsxs)("div", {
-                  className: GF()("LobbyCollectionHeader", {
-                    SandboxWorldsLobbyCollectionHeader: !0 === iL.showWorldsInsteadOfCustomLobbies
+                children: [(0, ZI.jsxs)("div", {
+                  className: cI()("LobbyCollectionHeader", {
+                    SandboxWorldsLobbyCollectionHeader: !0 === kL.showWorldsInsteadOfCustomLobbies
                   }),
-                  children: [!0 === iL.showWorldsInsteadOfCustomLobbies && (0, KF.jsxs)("h2", {
+                  children: [!0 === kL.showWorldsInsteadOfCustomLobbies && (0, ZI.jsxs)("h2", {
                     className: "LobbyCollectionTitle",
-                    children: [(0, KF.jsx)(hF.b, {
+                    children: [(0, ZI.jsx)(iI.d, {
                       name: "planet-ringed",
                       kit: "duotone"
-                    }), (0, KF.jsxs)("div", {
+                    }), (0, ZI.jsxs)("div", {
                       className: "LobbyCollectionTitleText",
-                      children: [(0, KF.jsx)("div", {
+                      children: [(0, ZI.jsx)("div", {
                         className: "LobbyCollectionTitleTextBackground"
-                      }), oF("game:worlds")]
+                      }), xI("game:worlds")]
                     })]
-                  }), !1 === iL.showWorldsInsteadOfCustomLobbies && (0, KF.jsxs)("h2", {
+                  }), !1 === kL.showWorldsInsteadOfCustomLobbies && (0, ZI.jsxs)("h2", {
                     className: "LobbyCollectionTitle",
-                    children: [(0, KF.jsx)(hF.b, {
+                    children: [(0, ZI.jsx)(iI.d, {
                       name: "joystick"
-                    }), (0, KF.jsxs)("div", {
+                    }), (0, ZI.jsxs)("div", {
                       className: "LobbyCollectionTitleText",
-                      children: [(0, KF.jsx)("div", {
+                      children: [(0, ZI.jsx)("div", {
                         className: "LobbyCollectionTitleTextBackground"
-                      }), oF("homePage:customLobbies")]
+                      }), xI("homePage:customLobbies")]
                     })]
-                  }), (0, KF.jsx)(CF.R, {
+                  }), (0, ZI.jsx)(HI.W, {
                     onClick: () => {
-                      Ny("explore")
+                      ue("explore")
                     },
-                    active: "explore" === Hy,
-                    children: oF("general:explore")
-                  }), (0, KF.jsx)(CF.R, {
+                    active: "explore" === Ge,
+                    children: xI("general:explore")
+                  }), (0, ZI.jsx)(HI.W, {
                     onClick: () => {
-                      Ny("favourite")
+                      ue("favourite")
                     },
-                    active: "favourite" === Hy,
-                    children: oF("homePage:favouriteLobbies")
-                  }), (0, KF.jsx)(CF.R, {
+                    active: "favourite" === Ge,
+                    children: xI("homePage:favouriteLobbies")
+                  }), (0, ZI.jsx)(HI.W, {
                     onClick: () => {
-                      Ny("owned")
+                      ue("owned")
                     },
-                    active: "owned" === Hy,
-                    children: oF("homePage:ownedLobbies")
+                    active: "owned" === Ge,
+                    children: xI("homePage:ownedLobbies")
                   })]
-                }), (0, KF.jsxs)("div", {
+                }), (0, ZI.jsxs)("div", {
                   className: "CustomLobbyList",
-                  children: [(0, KF.jsxs)("div", {
+                  children: [(0, ZI.jsxs)("div", {
                     className: "CustomLobbyListInner",
-                    children: [(0, KF.jsx)(vL.c, {
+                    children: [(0, ZI.jsx)(hL.b, {
                       label: "Create",
-                      gameNameWithVariation: QL.gameNameWithVariation,
+                      gameNameWithVariation: pL.gameNameWithVariation,
                       onClick: () => {
-                        (0, TF.i)(QL.gameNameWithVariation)
+                        (0, bI.h)(pL.gameNameWithVariation)
                       }
-                    }), !0 === Ey && (0, KF.jsx)(vL.j, {}), !1 === Ey && (0, KF.jsx)(wL, {
-                      customLobbies: Uy,
-                      favouriteLobbies: py,
-                      toggleLikeLobby: fy,
-                      showReport: zF.featureFlags.useSocialFeatures && "owned" !== Hy
+                    }), !0 === Ae && (0, ZI.jsx)(hL.f, {}), !1 === Ae && (0, ZI.jsx)(dL, {
+                      customLobbies: ae,
+                      favouriteLobbies: Se,
+                      toggleLikeLobby: se,
+                      showReport: VI.featureFlags.useSocialFeatures && "owned" !== Ge
                     })]
-                  }), Py]
+                  }), ne]
                 })]
               })
             })]
-          }), !ky && Py]
+          }), !le && ne]
         })
       })
     }
 
-    function sL(FF) {
+    function YL(II) {
       let {
-        variation: LF,
-        isSelected: yF,
-        children: VF
-      } = FF;
-      const HF = HL.b[LF],
-        rF = (0, ZF.l)(LF, (0, ZF.n)(HF)),
-        AF = (0, UF.e)(rF),
-        CF = (0, pF.d)([(0, ZF.h)(LF, (0, ZF.d)(HF))]);
-      return (0, KF.jsxs)(EF.d, {
-        as: OF.LinkPreserveSearch,
+        variation: LI,
+        isSelected: eI,
+        children: XI
+      } = II;
+      const GI = GL.d[LI],
+        yI = (0, KI.k)(LI, (0, KI.n)(GI)),
+        TI = (0, aI.c)(yI),
+        HI = (0, SI.e)([(0, KI.g)(LI, (0, KI.b)(GI))]);
+      return (0, ZI.jsxs)(AI.b, {
+        as: qI.LinkPreserveSearch,
         level: 3,
         surface: "raised",
-        to: (0, kF.y)(LF),
+        to: (0, lI.u)(LI),
         replace: !0,
-        className: GF()("GameInformationVariation", uF.g, {
-          SelectedGameInformationVariation: yF
+        className: cI()("GameInformationVariation", fI.j, {
+          SelectedGameInformationVariation: eI
         }),
-        onClick: FF => {
-          if (!(0, YF.c)(FF)) return;
-          const yF = (0, QF.k)(LF);
-          NF.g.setItem(yF, LF)
+        onClick: II => {
+          if (!(0, gI.b)(II)) return;
+          const eI = (0, pI.k)(LI);
+          uI.g.setItem(eI, LI)
         },
-        onMouseEnter: CF.start,
-        onMouseLeave: CF.cancel,
-        onFocus: CF.start,
-        onBlur: CF.cancel,
-        style: null !== AF.src ? {
-          "--variation-art": `url(${AF.src})`
+        onMouseEnter: HI.start,
+        onMouseLeave: HI.cancel,
+        onFocus: HI.start,
+        onBlur: HI.cancel,
+        style: null !== TI.src ? {
+          "--variation-art": `url(${TI.src})`
         } : void 0,
-        children: [(0, KF.jsx)(uF.d, {
-          image: AF
-        }), VF]
+        children: [(0, ZI.jsx)(fI.d, {
+          image: TI
+        }), XI]
       })
     }
   },
-  9562: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => QF
+  9430: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => pI
     });
-    var EF = yF(70),
-      VF = yF(1936),
-      UF = yF(1984),
-      ZF = yF(2992),
-      pF = yF(1374),
-      uF = yF(1945),
-      HF = yF(1803),
-      NF = yF(1824),
-      rF = yF(1302),
-      AF = yF.n(rF),
-      CF = yF(9556),
-      JF = yF(1343);
+    var AI = eI(73),
+      XI = eI(1853),
+      aI = eI(1905),
+      KI = eI(2940),
+      SI = eI(1367),
+      fI = eI(1864),
+      GI = eI(1745),
+      uI = eI(1771),
+      yI = eI(1309),
+      TI = eI.n(yI),
+      HI = eI(9424),
+      vI = eI(1336);
 
-    function GF(FF) {
+    function cI(II) {
       let {
-        info: LF,
-        className: yF
-      } = FF;
+        info: LI,
+        className: eI
+      } = II;
       const {
-        statusText: EF,
-        rowText: VF
-      } = (0, CF.e)();
-      return (0, JF.jsxs)("div", {
-        className: AF()("GameApprovalInfoDetails", yF),
-        children: [(0, JF.jsxs)("div", {
-          className: AF()("GameApprovalInfoSummary", LF.overallPassed ? "Passed" : "Failed"),
-          children: [(0, JF.jsx)(NF.b, {
-            name: LF.overallPassed ? "circle-check" : "circle-xmark"
-          }), (0, JF.jsx)("span", {
-            children: EF(LF.status)
+        statusText: AI,
+        rowText: XI
+      } = (0, HI.f)();
+      return (0, vI.jsxs)("div", {
+        className: TI()("GameApprovalInfoDetails", eI),
+        children: [(0, vI.jsxs)("div", {
+          className: TI()("GameApprovalInfoSummary", LI.overallPassed ? "Passed" : "Failed"),
+          children: [(0, vI.jsx)(uI.d, {
+            name: LI.overallPassed ? "circle-check" : "circle-xmark"
+          }), (0, vI.jsx)("span", {
+            children: AI(LI.status)
           })]
-        }), LF.rows.length > 0 && (0, JF.jsx)("div", {
+        }), LI.rows.length > 0 && (0, vI.jsx)("div", {
           className: "GameApprovalInfoRows",
-          children: LF.rows.map((FF => {
+          children: LI.rows.map((II => {
             const {
-              label: LF,
-              value: yF
-            } = VF(FF);
-            return (0, JF.jsxs)("div", {
-              className: AF()("GameApprovalInfoRow", FF.passed ? "Passed" : "Failed"),
-              children: [(0, JF.jsx)(NF.b, {
-                name: FF.passed ? "check" : "xmark"
-              }), (0, JF.jsxs)("div", {
+              label: LI,
+              value: eI
+            } = XI(II);
+            return (0, vI.jsxs)("div", {
+              className: TI()("GameApprovalInfoRow", II.passed ? "Passed" : "Failed"),
+              children: [(0, vI.jsx)(uI.d, {
+                name: II.passed ? "check" : "xmark"
+              }), (0, vI.jsxs)("div", {
                 className: "GameApprovalInfoRowText",
-                children: [(0, JF.jsx)("div", {
+                children: [(0, vI.jsx)("div", {
                   className: "GameApprovalInfoRowLabel",
-                  children: LF
-                }), null !== yF && (0, JF.jsx)("div", {
+                  children: LI
+                }), null !== eI && (0, vI.jsx)("div", {
                   className: "GameApprovalInfoRowValue",
-                  children: yF
+                  children: eI
                 })]
               })]
-            }, FF.kind)
+            }, II.kind)
           }))
         })]
       })
     }
-    var eF = yF(1469),
-      bF = yF(1789),
-      vF = yF(1583);
+    var JI = eI(1438),
+      BI = eI(1736),
+      hI = eI(1559);
 
-    function QF(FF) {
-      bF.NotificationProvider.showCustomPopup({
-        body: () => (0, JF.jsx)(MF, {
-          ...FF
+    function pI(II) {
+      BI.NotificationProvider.showCustomPopup({
+        body: () => (0, vI.jsx)(zI, {
+          ...II
         }),
         middleScreenPopupClassName: "ApprovalInfoPopup",
         onClose: () => {},
@@ -1506,93 +1506,93 @@ export const modules = {
       })
     }
 
-    function MF(FF) {
+    function zI(II) {
       let {
-        schematicId: LF,
-        canOverride: yF,
-        onApprovalChanged: rF
-      } = FF;
+        schematicId: LI,
+        canOverride: eI,
+        onApprovalChanged: yI
+      } = II;
       const {
-        t: AF
-      } = (0, eF.H)(), {
-        userContext: CF
-      } = (0, pF.e)(), bF = (0, ZF.c)(), [QF, MF] = (0, EF.useState)(null), [wF, aF] = (0, EF.useState)(null), [RF, qF] = (0, EF.useState)(!1), gF = (0, EF.useCallback)((() => {
-        aF(null), UF.b.getGameApprovalInfo(CF, LF).then((FF => {
-          bF.current && MF(FF)
-        })).catch((FF => {
-          console.error("Failed to get game approval info", FF), bF.current && aF(AF("studio:approvalLoadFailed"))
+        t: TI
+      } = (0, JI.C)(), {
+        userContext: HI
+      } = (0, SI.d)(), BI = (0, KI.c)(), [pI, zI] = (0, AI.useState)(null), [dI, CI] = (0, AI.useState)(null), [wI, mI] = (0, AI.useState)(!1), UI = (0, AI.useCallback)((() => {
+        CI(null), aI.b.getGameApprovalInfo(HI, LI).then((II => {
+          BI.current && zI(II)
+        })).catch((II => {
+          console.error("Failed to get game approval info", II), BI.current && CI(TI("studio:approvalLoadFailed"))
         }))
-      }), [CF, LF, bF, AF]);
-      (0, EF.useEffect)((() => {
-        gF()
-      }), [gF]);
-      const fF = FF => {
-        RF || (qF(!0), UF.b.setGameApproval(CF, LF, FF).then((() => {
-          null === rF || void 0 === rF || rF(), bF.current && gF()
-        })).catch((FF => {
-          console.error("Failed to set game approval", FF)
+      }), [HI, LI, BI, TI]);
+      (0, AI.useEffect)((() => {
+        UI()
+      }), [UI]);
+      const sI = II => {
+        wI || (mI(!0), aI.b.setGameApproval(HI, LI, II).then((() => {
+          null === yI || void 0 === yI || yI(), BI.current && UI()
+        })).catch((II => {
+          console.error("Failed to set game approval", II)
         })).finally((() => {
-          bF.current && qF(!1)
+          BI.current && mI(!1)
         })))
       };
-      return (0, JF.jsxs)("div", {
+      return (0, vI.jsxs)("div", {
         className: "ApprovalInfoPopupBody",
-        children: [(0, JF.jsx)(vF.e, {
+        children: [(0, vI.jsx)(hI.c, {
           role: "heading",
           "aria-level": 1,
-          children: AF("studio:approvalTitle")
-        }), !QF && !wF && (0, JF.jsx)("div", {
+          children: TI("studio:approvalTitle")
+        }), !pI && !dI && (0, vI.jsx)("div", {
           className: "ApprovalInfoPopupLoader",
-          children: (0, JF.jsx)(uF.c, {})
-        }), wF && (0, JF.jsx)("div", {
+          children: (0, vI.jsx)(fI.e, {})
+        }), dI && (0, vI.jsx)("div", {
           className: "ApprovalInfoPopupError",
-          children: wF
-        }), QF && (0, JF.jsxs)(JF.Fragment, {
-          children: [(0, JF.jsx)(GF, {
-            info: QF
-          }), yF && (0, JF.jsxs)("div", {
+          children: dI
+        }), pI && (0, vI.jsxs)(vI.Fragment, {
+          children: [(0, vI.jsx)(cI, {
+            info: pI
+          }), eI && (0, vI.jsxs)("div", {
             className: "ApprovalInfoPopupActions",
-            children: [!0 !== QF.manualOverride && (0, JF.jsx)(HF.e, {
-              tooltipInner: (0, JF.jsx)("div", {
-                children: AF("studio:approvalApproveTooltip")
+            children: [!0 !== pI.manualOverride && (0, vI.jsx)(GI.c, {
+              tooltipInner: (0, vI.jsx)("div", {
+                children: TI("studio:approvalApproveTooltip")
               }),
-              children: (0, JF.jsxs)(VF.i, {
+              children: (0, vI.jsxs)(XI.k, {
                 className: "ApprovalInfoPopupActionButton",
                 onClick: () => {
-                  fF(!0)
+                  sI(!0)
                 },
-                disabled: RF,
-                children: [(0, JF.jsx)(NF.b, {
+                disabled: wI,
+                children: [(0, vI.jsx)(uI.d, {
                   name: "check"
-                }), " ", AF("studio:approvalApprove")]
+                }), " ", TI("studio:approvalApprove")]
               })
-            }), !1 !== QF.manualOverride && (0, JF.jsx)(HF.e, {
-              tooltipInner: (0, JF.jsx)("div", {
-                children: AF("studio:approvalDenyTooltip")
+            }), !1 !== pI.manualOverride && (0, vI.jsx)(GI.c, {
+              tooltipInner: (0, vI.jsx)("div", {
+                children: TI("studio:approvalDenyTooltip")
               }),
-              children: (0, JF.jsxs)(VF.I, {
+              children: (0, vI.jsxs)(XI.N, {
                 className: "ApprovalInfoPopupActionButton",
                 onClick: () => {
-                  fF(!1)
+                  sI(!1)
                 },
-                disabled: RF,
-                children: [(0, JF.jsx)(NF.b, {
+                disabled: wI,
+                children: [(0, vI.jsx)(uI.d, {
                   name: "xmark"
-                }), " ", AF("studio:approvalDeny")]
+                }), " ", TI("studio:approvalDeny")]
               })
-            }), null !== QF.manualOverride && (0, JF.jsx)(HF.e, {
-              tooltipInner: (0, JF.jsx)("div", {
-                children: AF("studio:approvalClearOverrideTooltip")
+            }), null !== pI.manualOverride && (0, vI.jsx)(GI.c, {
+              tooltipInner: (0, vI.jsx)("div", {
+                children: TI("studio:approvalClearOverrideTooltip")
               }),
-              children: (0, JF.jsxs)(VF.d, {
+              children: (0, vI.jsxs)(XI.f, {
                 className: "ApprovalInfoPopupActionButton",
                 onClick: () => {
-                  fF(null)
+                  sI(null)
                 },
-                disabled: RF,
-                children: [(0, JF.jsx)(NF.b, {
+                disabled: wI,
+                children: [(0, vI.jsx)(uI.d, {
                   name: "arrows-rotate"
-                }), " ", AF("studio:approvalClearOverride")]
+                }), " ", TI("studio:approvalClearOverride")]
               })
             })]
           })]
@@ -1600,14 +1600,14 @@ export const modules = {
       })
     }
   },
-  9556: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => pF,
-      e: () => ZF
+  9424: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => SI,
+      f: () => KI
     });
-    var EF = yF(439),
-      VF = yF(1469);
-    const UF = {
+    var AI = eI(441),
+      XI = eI(1438);
+    const aI = {
       manuallyApproved: "studio:approvalStatusManuallyApproved",
       manuallyAndAutoApproved: "studio:approvalStatusManuallyAndAutoApproved",
       manuallyDenied: "studio:approvalStatusManuallyDenied",
@@ -1616,60 +1616,60 @@ export const modules = {
       notIndexed: "studio:approvalStatusNotIndexed"
     };
 
-    function ZF() {
+    function KI() {
       const {
-        t: FF,
-        selectedLanguage: LF
-      } = (0, VF.H)();
+        t: II,
+        selectedLanguage: LI
+      } = (0, XI.C)();
       return {
-        statusText: LF => FF(UF[LF]),
-        rowText: yF => {
-          const UF = (FF, yF) => (0, EF.T)((0, VF.q)(LF.code, FF), 0, yF),
-            ZF = (LF, yF) => null === yF ? LF : FF("studio:approvalWithMinDays", {
-              value: LF,
-              days: yF
+        statusText: LI => II(aI[LI]),
+        rowText: eI => {
+          const aI = (II, eI) => (0, AI.Y)((0, XI.o)(LI.code, II), 0, eI),
+            KI = (LI, eI) => null === eI ? LI : II("studio:approvalWithMinDays", {
+              value: LI,
+              days: eI
             });
-          switch (yF.kind) {
+          switch (eI.kind) {
             case "ownerAccountAge": {
-              const LF = yF.ownerIsLoggedIn ? "studio:approvalAccountAgeLoggedIn" : "studio:approvalAccountAgeNotLoggedIn";
+              const LI = eI.ownerIsLoggedIn ? "studio:approvalAccountAgeLoggedIn" : "studio:approvalAccountAgeNotLoggedIn";
               return {
-                label: FF("studio:approvalAccountAgeLabel"),
-                value: ZF(FF(LF, {
-                  age: UF(LF, yF.accountAgeMs)
-                }), yF.minAccountAgeDays)
+                label: II("studio:approvalAccountAgeLabel"),
+                value: KI(II(LI, {
+                  age: aI(LI, eI.accountAgeMs)
+                }), eI.minAccountAgeDays)
               }
             }
             case "sinceUnbannedOrUnmuted":
               return {
-                label: FF("studio:approvalSinceUnbannedLabel"), value: ZF(UF("studio:approvalSinceUnbannedLabel", yF.sinceMs), yF.minDays)
+                label: II("studio:approvalSinceUnbannedLabel"), value: KI(aI("studio:approvalSinceUnbannedLabel", eI.sinceMs), eI.minDays)
               };
             case "reportHold": {
               const {
-                detail: LF
-              } = yF;
-              if (null === LF) return {
-                label: FF("studio:approvalUnderInvestigation"),
+                detail: LI
+              } = eI;
+              if (null === LI) return {
+                label: II("studio:approvalUnderInvestigation"),
                 value: null
               };
-              const EF = LF.weightedReporters.toFixed(1),
-                VF = LF.threshold.toFixed(1),
-                ZF = FF("studio:approvalReportHoldLabel", {
-                  hours: LF.windowHours
+              const AI = LI.weightedReporters.toFixed(1),
+                XI = LI.threshold.toFixed(1),
+                KI = II("studio:approvalReportHoldLabel", {
+                  hours: LI.windowHours
                 });
-              if (null === LF.heldUntil) return {
-                label: ZF,
-                value: FF("studio:approvalReportHoldValue", {
-                  weightedReporters: EF,
-                  threshold: VF
+              if (null === LI.heldUntil) return {
+                label: KI,
+                value: II("studio:approvalReportHoldValue", {
+                  weightedReporters: AI,
+                  threshold: XI
                 })
               };
-              const pF = "studio:approvalReportHoldValueHeld";
+              const SI = "studio:approvalReportHoldValueHeld";
               return {
-                label: ZF,
-                value: FF(pF, {
-                  weightedReporters: EF,
-                  threshold: VF,
-                  time: UF(pF, LF.heldUntil - Date.now())
+                label: KI,
+                value: II(SI, {
+                  weightedReporters: AI,
+                  threshold: XI,
+                  time: aI(SI, LI.heldUntil - Date.now())
                 })
               }
             }
@@ -1678,152 +1678,152 @@ export const modules = {
       }
     }
 
-    function pF(FF) {
-      return null === FF.manualOverride && FF.rows.some((FF => "reportHold" === FF.kind && !FF.passed))
+    function SI(II) {
+      return null === II.manualOverride && II.rows.some((II => "reportHold" === II.kind && !II.passed))
     }
   },
-  13084: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => eF,
-      g: () => bF
+  12915: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => JI,
+      e: () => BI
     });
-    var EF = yF(683),
-      VF = yF(870),
-      UF = yF(713),
-      ZF = yF(1275),
-      pF = yF(419),
-      uF = yF(2639),
-      HF = yF(3104),
-      NF = yF(1984),
-      rF = yF(1789),
-      AF = yF(1379),
-      CF = yF(13076),
-      JF = yF(2001),
-      GF = yF(2038);
+    var AI = eI(707),
+      XI = eI(896),
+      aI = eI(733),
+      KI = eI(1285),
+      SI = eI(424),
+      fI = eI(2532),
+      GI = eI(3030),
+      uI = eI(1905),
+      yI = eI(1736),
+      TI = eI(1374),
+      HI = eI(12913),
+      vI = eI(1921),
+      cI = eI(1950);
 
-    function eF(FF, LF) {
-      const yF = !0 === LF.debugResult.gameRefused,
-        UF = yF || LF.code === EF.q.REQUEST_TO_MATCHMAKING ? (0, CF.p)(LF.message) : null;
-      if (null !== UF) return wF(FF, FF((0, CF.v)(UF)), FF(CF.t[UF])), !0;
-      if (yF) return async function(FF) {
+    function JI(II, LI) {
+      const eI = !0 === LI.debugResult.gameRefused,
+        aI = eI || LI.code === AI.o.REQUEST_TO_MATCHMAKING ? (0, HI.h)(LI.message) : null;
+      if (null !== aI) return dI(II, II((0, HI.k)(aI)), II(HI.i[aI])), !0;
+      if (eI) return async function(II) {
         const {
-          gameNameWithVariation: LF,
-          lobbyName: yF,
-          shownLobbyName: EF
-        } = uF.gameBridge.latest("connectedGame"), VF = "classic" === LF && (0, pF.q)(yF) ? EF : await (0, HF.i)(FF, LF, yF);
-        return "" !== VF ? FF("general:cantJoinGame", {
-          game: VF
-        }) : FF("general:cantJoinThisGame")
-      }(FF).then((yF => {
-        wF(FF, yF, LF.message)
+          gameNameWithVariation: LI,
+          lobbyName: eI,
+          shownLobbyName: AI
+        } = fI.gameBridge.latest("connectedGame"), XI = "classic" === LI && (0, SI.q)(eI) ? AI : await (0, GI.f)(II, LI, eI);
+        return "" !== XI ? II("general:cantJoinGame", {
+          game: XI
+        }) : II("general:cantJoinThisGame")
+      }(II).then((eI => {
+        dI(II, eI, LI.message)
       })), !0;
       const {
-        joinFailure: ZF
-      } = LF.debugResult, NF = "refused" === (null === ZF || void 0 === ZF ? void 0 : ZF.at) ? ZF.code : null;
-      return NF === VF.e.reviewLobbyEmpty.code ? (wF(FF, FF("general:cantJoinThisGame"), VF.e.reviewLobbyEmpty.text), !0) : NF === VF.e.schematicNotPublished.code ? (async function(FF, LF) {
-        const yF = vF(),
-          EF = await MF(yF);
-        if (null === EF || EF.gamePublished || !await async function(FF) {
-            const LF = await AF.userContextManager.getCurrentUserContext();
-            return !LF.playerHasRank("developer") || LF.getPlayerName() === FF.owner.name
-          }(EF)) return void wF(FF, FF("general:cantJoinThisGame"), LF);
-        await QF(FF, "rocket-launch", FF("studio:gameNotPublishedTitle", {
-          game: EF.name
-        }), FF("studio:publishInStudio"), yF)
-      }(FF, LF.message), !0) : (NF === VF.e.schematicBanned.code || NF === VF.e.customGameTakenDown.code) && (MF(vF()).then((LF => {
-        bF(FF, LF)
+        joinFailure: KI
+      } = LI.debugResult, uI = "refused" === (null === KI || void 0 === KI ? void 0 : KI.at) ? KI.code : null;
+      return uI === XI.e.reviewLobbyEmpty.code ? (dI(II, II("general:cantJoinThisGame"), XI.e.reviewLobbyEmpty.text), !0) : uI === XI.e.schematicNotPublished.code ? (async function(II, LI) {
+        const eI = hI(),
+          AI = await zI(eI);
+        if (null === AI || AI.gamePublished || !await async function(II) {
+            const LI = await TI.userContextManager.getCurrentUserContext();
+            return !LI.playerHasRank("developer") || LI.getPlayerName() === II.owner.name
+          }(AI)) return void dI(II, II("general:cantJoinThisGame"), LI);
+        await pI(II, "rocket-launch", II("studio:gameNotPublishedTitle", {
+          game: AI.name
+        }), II("studio:publishInStudio"), eI)
+      }(II, LI.message), !0) : (uI === XI.e.schematicBanned.code || uI === XI.e.customGameTakenDown.code) && (zI(hI()).then((LI => {
+        BI(II, LI)
       })), !0)
     }
 
-    function bF(FF, LF) {
-      !0 !== (null === LF || void 0 === LF ? void 0 : LF.takenDown) ? wF(FF, FF("general:cantJoinThisGame"), VF.e.customGameTakenDown.text) : QF(FF, "lock", FF("studio:gameTakenDownTitle", {
-        game: LF.name
-      }), FF("studio:viewInStudio"), LF.schematicId)
+    function BI(II, LI) {
+      !0 !== (null === LI || void 0 === LI ? void 0 : LI.takenDown) ? dI(II, II("general:cantJoinThisGame"), XI.e.customGameTakenDown.text) : pI(II, "lock", II("studio:gameTakenDownTitle", {
+        game: LI.name
+      }), II("studio:viewInStudio"), LI.schematicId)
     }
 
-    function vF() {
-      return (0, UF.k)(uF.gameBridge.latest("connectedGame").gameNameWithVariation)
+    function hI() {
+      return (0, aI.y)(fI.gameBridge.latest("connectedGame").gameNameWithVariation)
     }
-    async function QF(FF, LF, yF, EF, VF) {
-      !0 === await rF.NotificationProvider.showPromptPopup({
-        icon: LF,
-        title: yF,
-        confirmText: EF,
-        cancelText: FF("general:cancel")
-      }).getResult() && (0, JF.navigatePreserveSearch)((0, GF.p)((0, ZF.e)(VF), "manage"))
+    async function pI(II, LI, eI, AI, XI) {
+      !0 === await yI.NotificationProvider.showPromptPopup({
+        icon: LI,
+        title: eI,
+        confirmText: AI,
+        cancelText: II("general:cancel")
+      }).getResult() && (0, vI.navigatePreserveSearch)((0, cI.u)((0, KI.e)(XI), "manage"))
     }
-    async function MF(FF) {
+    async function zI(II) {
       try {
-        return await NF.b.getGame(await AF.userContextManager.getCurrentUserContext(), FF, !0)
-      } catch (LF) {
-        return (0, NF.c)(LF) || console.error(`Failed to get game ${FF}`, LF), null
+        return await uI.b.getGame(await TI.userContextManager.getCurrentUserContext(), II, !0)
+      } catch (LI) {
+        return (0, uI.c)(LI) || console.error(`Failed to get game ${II}`, LI), null
       }
     }
 
-    function wF(FF, LF, yF) {
-      rF.NotificationProvider.showPromptPopup({
+    function dI(II, LI, eI) {
+      yI.NotificationProvider.showPromptPopup({
         icon: "lock",
-        title: LF,
-        subtitle: yF,
-        confirmText: FF("general:ok"),
+        title: LI,
+        subtitle: eI,
+        confirmText: II("general:ok"),
         cancelText: ""
       })
     }
   },
-  13076: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => UF,
-      e: () => uF,
-      i: () => ZF,
-      m: () => NF,
-      p: () => rF,
-      t: () => CF,
-      v: () => AF
+  12913: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => aI,
+      d: () => fI,
+      e: () => KI,
+      g: () => uI,
+      h: () => yI,
+      i: () => HI,
+      k: () => TI
     });
-    var EF = yF(870),
-      VF = yF(7080);
+    var AI = eI(896),
+      XI = eI(6925);
 
-    function UF(FF) {
-      return ZF(FF) === EF.e.gameOrPluginOnPlayerAuthRejected.code
+    function aI(II) {
+      return KI(II) === AI.e.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function ZF(FF) {
-      return "object" === typeof FF && null !== FF ? FF.code : void 0
+    function KI(II) {
+      return "object" === typeof II && null !== II ? II.code : void 0
     }
-    const pF = new Set([EF.e.failedConnectionArgs.code, EF.e.failedConnectionArgs2.code, EF.e.failedConnectionArgs4.code, EF.e.failedConnectionArgs5.code]);
+    const SI = new Set([AI.e.failedConnectionArgs.code, AI.e.failedConnectionArgs2.code, AI.e.failedConnectionArgs4.code, AI.e.failedConnectionArgs5.code]);
 
-    function uF(FF) {
-      return "refused" === (null === FF || void 0 === FF ? void 0 : FF.at) && pF.has(FF.code)
+    function fI(II) {
+      return "refused" === (null === II || void 0 === II ? void 0 : II.at) && SI.has(II.code)
     }
-    let HF = 0;
+    let GI = 0;
 
-    function NF() {
-      return HF++, 1 === HF ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function rF(FF) {
-      var LF;
-      return null !== (LF = Object.keys(VF.b).find((LF => VF.b[LF] === FF))) && void 0 !== LF ? LF : null
+    function uI() {
+      return GI++, 1 === GI ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function AF(FF) {
-      return "notWhitelisted" === FF ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function yI(II) {
+      var LI;
+      return null !== (LI = Object.keys(XI.b).find((LI => XI.b[LI] === II))) && void 0 !== LI ? LI : null
     }
-    const CF = {
+
+    function TI(II) {
+      return "notWhitelisted" === II ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const HI = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  13290: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => VF,
-      f: () => EF
+  13120: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => XI,
+      d: () => AI
     });
-    const EF = "skyblockSkills",
-      VF = "skills_test_gym"
+    const AI = "skyblockSkills",
+      XI = "skills_test_gym"
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

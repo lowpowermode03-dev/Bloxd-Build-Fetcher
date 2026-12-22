@@ -1,99 +1,99 @@
 export const id = 286;
 export const ids = [286];
 export const modules = {
-  41752: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => EF,
-      d: () => VF
+  41655: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => AI,
+      c: () => XI
     });
-    const EF = "renderer",
-      VF = "bloxdRenderer"
+    const AI = "renderer",
+      XI = "bloxdRenderer"
   },
-  41748: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => Jy,
-      c: () => eL,
-      g: () => pL,
-      k: () => vy,
-      o: () => qL,
-      s: () => KL,
-      v: () => WL,
-      w: () => uy,
-      A: () => wL,
-      D: () => ML,
-      H: () => Ay,
-      L: () => Vy,
-      P: () => Uy,
-      S: () => ry,
-      T: () => Ny,
-      U: () => by,
-      V: () => hL,
-      Y: () => IL,
-      Z: () => tL,
-      bb: () => gL,
-      db: () => jL,
-      gb: () => lL,
-      ib: () => SL,
-      kb: () => oL,
-      ob: () => xL,
-      rb: () => TL,
-      sb: () => Cy,
-      tb: () => iL,
-      vb: () => dL,
-      zb: () => YL,
-      Ab: () => sL,
-      Eb: () => Fy,
-      Hb: () => Ly,
-      Kb: () => VL,
-      Lb: () => Zy,
-      Pb: () => GL,
-      Tb: () => QL,
-      Vb: () => Hy,
-      Xb: () => cL,
-      $b: () => ZL,
-      Yb: () => UL
+  41652: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => ve,
+      f: () => JL,
+      h: () => SL,
+      l: () => he,
+      n: () => mL,
+      o: () => ZL,
+      r: () => NL,
+      t: () => fe,
+      u: () => dL,
+      w: () => zL,
+      z: () => Te,
+      D: () => Xe,
+      G: () => ae,
+      J: () => ye,
+      L: () => ue,
+      N: () => Be,
+      O: () => iL,
+      P: () => OL,
+      Q: () => WL,
+      R: () => UL,
+      V: () => tL,
+      Z: () => RL,
+      _: () => rL,
+      cb: () => xL,
+      gb: () => PL,
+      ib: () => bL,
+      mb: () => He,
+      nb: () => kL,
+      pb: () => oL,
+      tb: () => gL,
+      wb: () => YL,
+      yb: () => Ie,
+      Ab: () => Le,
+      Cb: () => XL,
+      Eb: () => Ke,
+      Ib: () => cL,
+      Kb: () => pL,
+      Nb: () => Ge,
+      Ob: () => jL,
+      Sb: () => KL,
+      Qb: () => aL
     });
-    var EF = yF(771),
-      VF = yF(430),
-      UF = yF(905),
-      ZF = yF(909),
-      pF = yF(15),
-      uF = yF(1669),
-      HF = yF(1620),
-      NF = yF(6944),
-      rF = yF(41752),
-      AF = yF(5824),
-      CF = yF(104),
-      JF = yF(761),
-      GF = yF(784),
-      eF = yF(967),
-      bF = yF(36),
-      vF = yF(965),
-      QF = yF(740),
-      MF = yF(5816),
-      wF = yF(986),
-      aF = yF(1e3),
-      RF = yF(939),
-      qF = yF(952),
-      gF = yF(752),
-      fF = yF(747),
-      tF = yF(742),
-      XF = yF(7760),
-      kF = yF(41755),
-      PF = yF(1059),
-      nF = yF(41762),
-      IF = yF(41771),
-      DF = yF(41780),
-      WF = yF(41783),
-      KF = yF(39215),
-      cF = yF(41789);
-    const mF = 64,
-      hF = 5e3,
-      zF = 8,
-      BF = 4,
-      oF = mF * BF,
-      sF = [0, 0, 0, 255],
-      SF = [{
+    var AI = eI(803),
+      XI = eI(435),
+      aI = eI(929),
+      KI = eI(936),
+      SI = eI(26),
+      fI = eI(1615),
+      GI = eI(1592),
+      uI = eI(6799),
+      yI = eI(41655),
+      TI = eI(5691),
+      HI = eI(121),
+      vI = eI(791),
+      cI = eI(813),
+      JI = eI(988),
+      BI = eI(42),
+      hI = eI(986),
+      pI = eI(769),
+      zI = eI(5683),
+      dI = eI(1018),
+      CI = eI(1035),
+      wI = eI(965),
+      mI = eI(977),
+      UI = eI(787),
+      sI = eI(784),
+      WI = eI(775),
+      FI = eI(7679),
+      lI = eI(41662),
+      nI = eI(1097),
+      DI = eI(41666),
+      OI = eI(41675),
+      MI = eI(41682),
+      NI = eI(41688),
+      ZI = eI(39129),
+      jI = eI(41692);
+    const QI = 64,
+      iI = 5e3,
+      VI = 8,
+      EI = 4,
+      xI = QI * EI,
+      YI = [0, 0, 0, 255],
+      rI = [{
         rect: [-.9, .1, .8, .8],
         color: [255, 0, 0, 255]
       }, {
@@ -109,67 +109,67 @@ export const modules = {
         rect: [-.25, -.25, .5, .5],
         color: [255, 0, 255, 255]
       }],
-      lF = 4,
-      OF = [{
+      RI = 4,
+      qI = [{
         x: 16,
         y: 16,
-        color: SF[0].color
+        color: rI[0].color
       }, {
         x: 48,
         y: 16,
-        color: SF[1].color
+        color: rI[1].color
       }, {
         x: 16,
         y: 48,
-        color: SF[2].color
+        color: rI[2].color
       }, {
         x: 48,
         y: 48,
-        color: SF[3].color
+        color: rI[3].color
       }, {
         x: 28,
         y: 28,
-        color: SF[4].color
+        color: rI[4].color
       }, {
         x: 35,
         y: 35,
-        color: SF[4].color
+        color: rI[4].color
       }, {
         x: 0,
         y: 0,
-        color: sF
+        color: YI
       }, {
         x: 63,
         y: 63,
-        color: sF
+        color: YI
       }, {
         x: 1,
         y: 32,
-        color: sF
+        color: YI
       }, {
         x: 32,
         y: 1,
-        color: sF
+        color: YI
       }, {
         x: 32,
         y: 62,
-        color: sF
+        color: YI
       }, {
         x: 62,
         y: 32,
-        color: sF
+        color: YI
       }],
-      jF = "\n@group(0) @binding(0) var<storage, read> rects: array<vec4f>;\n\nstruct Out {\n\t@builtin(position) position: vec4f,\n\t@location(0) color: vec4f,\n}\n\n@vertex\nfn vs(@location(0) corner: vec2f, @location(1) color: vec4f, @builtin(instance_index) instance: u32) -> Out {\n\tlet rect = rects[instance];\n\tvar out: Out;\n\tout.position = vec4f(rect.xy + corner * rect.zw, 0.0, 1.0);\n\tout.color = color;\n\treturn out;\n}\n\n@fragment\nfn fs(@location(0) color: vec4f) -> @location(0) vec4f {\n\treturn color;\n}\n";
-    async function YF(FF, LF) {
-      const yF = "rgba8unorm";
-      FF.pushErrorScope("validation");
-      const EF = FF.createShaderModule({
-          code: jF
+      tI = "\n@group(0) @binding(0) var<storage, read> rects: array<vec4f>;\n\nstruct Out {\n\t@builtin(position) position: vec4f,\n\t@location(0) color: vec4f,\n}\n\n@vertex\nfn vs(@location(0) corner: vec2f, @location(1) color: vec4f, @builtin(instance_index) instance: u32) -> Out {\n\tlet rect = rects[instance];\n\tvar out: Out;\n\tout.position = vec4f(rect.xy + corner * rect.zw, 0.0, 1.0);\n\tout.color = color;\n\treturn out;\n}\n\n@fragment\nfn fs(@location(0) color: vec4f) -> @location(0) vec4f {\n\treturn color;\n}\n";
+    async function gI(II, LI) {
+      const eI = "rgba8unorm";
+      II.pushErrorScope("validation");
+      const AI = II.createShaderModule({
+          code: tI
         }),
-        VF = FF.createRenderPipeline({
+        XI = II.createRenderPipeline({
           layout: "auto",
           vertex: {
-            module: EF,
+            module: AI,
             entryPoint: "vs",
             buffers: [{
               arrayStride: 8,
@@ -190,10 +190,10 @@ export const modules = {
             }]
           },
           fragment: {
-            module: EF,
+            module: AI,
             entryPoint: "fs",
             targets: [{
-              format: yF
+              format: eI
             }]
           },
           primitive: {
@@ -203,68 +203,68 @@ export const modules = {
             count: 4
           }
         }),
-        UF = (LF, yF) => {
-          const EF = FF.createBuffer({
-            size: yF.byteLength,
-            usage: LF | GPUBufferUsage.COPY_DST
+        aI = (LI, eI) => {
+          const AI = II.createBuffer({
+            size: eI.byteLength,
+            usage: LI | GPUBufferUsage.COPY_DST
           });
-          return FF.queue.writeBuffer(EF, 0, yF), EF
+          return II.queue.writeBuffer(AI, 0, eI), AI
         },
-        ZF = UF(GPUBufferUsage.VERTEX, new Float32Array([0, 0, 1, 0, 0, 1, 1, 1])),
-        pF = UF(GPUBufferUsage.INDEX, new Uint16Array([0, 1, 2, 2, 1, 3])),
-        uF = UF(GPUBufferUsage.VERTEX, new Uint8Array(SF.flatMap((FF => {
+        KI = aI(GPUBufferUsage.VERTEX, new Float32Array([0, 0, 1, 0, 0, 1, 1, 1])),
+        SI = aI(GPUBufferUsage.INDEX, new Uint16Array([0, 1, 2, 2, 1, 3])),
+        fI = aI(GPUBufferUsage.VERTEX, new Uint8Array(rI.flatMap((II => {
           let {
-            color: LF
-          } = FF;
-          return [...LF]
+            color: LI
+          } = II;
+          return [...LI]
         })))),
-        HF = UF(GPUBufferUsage.STORAGE, new Float32Array(SF.flatMap((FF => {
+        GI = aI(GPUBufferUsage.STORAGE, new Float32Array(rI.flatMap((II => {
           let {
-            rect: LF
-          } = FF;
-          return [...LF]
+            rect: LI
+          } = II;
+          return [...LI]
         })))),
-        NF = FF.createBindGroup({
-          layout: VF.getBindGroupLayout(0),
+        uI = II.createBindGroup({
+          layout: XI.getBindGroupLayout(0),
           entries: [{
             binding: 0,
             resource: {
-              buffer: HF
+              buffer: GI
             }
           }]
         }),
-        rF = FF => {
-          FF.setPipeline(VF), FF.setBindGroup(0, NF), FF.setVertexBuffer(0, ZF), FF.setVertexBuffer(1, uF), FF.setIndexBuffer(pF, "uint16")
+        yI = II => {
+          II.setPipeline(XI), II.setBindGroup(0, uI), II.setVertexBuffer(0, KI), II.setVertexBuffer(1, fI), II.setIndexBuffer(SI, "uint16")
         };
-      let AF = null;
-      if (LF) {
-        const LF = FF.createRenderBundleEncoder({
-          colorFormats: [yF],
+      let TI = null;
+      if (LI) {
+        const LI = II.createRenderBundleEncoder({
+          colorFormats: [eI],
           sampleCount: 4
         });
-        rF(LF), LF.drawIndexedIndirect(UF(GPUBufferUsage.INDIRECT, new Uint32Array([6, lF, 0, 0, 0])), 0), AF = LF.finish()
+        yI(LI), LI.drawIndexedIndirect(aI(GPUBufferUsage.INDIRECT, new Uint32Array([6, RI, 0, 0, 0])), 0), TI = LI.finish()
       }
-      const CF = [mF, mF],
-        JF = FF.createTexture({
-          size: CF,
-          format: yF,
+      const HI = [QI, QI],
+        vI = II.createTexture({
+          size: HI,
+          format: eI,
           sampleCount: 4,
           usage: GPUTextureUsage.RENDER_ATTACHMENT
         }),
-        GF = FF.createTexture({
-          size: CF,
-          format: yF,
+        cI = II.createTexture({
+          size: HI,
+          format: eI,
           usage: GPUTextureUsage.RENDER_ATTACHMENT | GPUTextureUsage.COPY_SRC
         }),
-        eF = FF.createBuffer({
-          size: oF * mF,
+        JI = II.createBuffer({
+          size: xI * QI,
           usage: GPUBufferUsage.COPY_DST | GPUBufferUsage.MAP_READ
         }),
-        bF = FF.createCommandEncoder(),
-        vF = bF.beginRenderPass({
+        BI = II.createCommandEncoder(),
+        hI = BI.beginRenderPass({
           colorAttachments: [{
-            view: JF.createView(),
-            resolveTarget: GF.createView(),
+            view: vI.createView(),
+            resolveTarget: cI.createView(),
             clearValue: {
               r: 0,
               g: 0,
@@ -275,740 +275,740 @@ export const modules = {
             storeOp: "discard"
           }]
         });
-      return rF(vF), null === AF ? vF.drawIndexed(6, lF) : (vF.executeBundles([AF]), rF(vF)), vF.drawIndexed(6, 1, 0, 0, lF), vF.end(), bF.copyTextureToBuffer({
-        texture: GF
+      return yI(hI), null === TI ? hI.drawIndexed(6, RI) : (hI.executeBundles([TI]), yI(hI)), hI.drawIndexed(6, 1, 0, 0, RI), hI.end(), BI.copyTextureToBuffer({
+        texture: cI
       }, {
-        buffer: eF,
-        bytesPerRow: oF
-      }, CF), FF.queue.submit([bF.finish()]), null !== await FF.popErrorScope() ? "error" : (await eF.mapAsync(GPUMapMode.READ), new Uint8Array(eF.getMappedRange().slice(0)))
+        buffer: JI,
+        bytesPerRow: xI
+      }, HI), II.queue.submit([BI.finish()]), null !== await II.popErrorScope() ? "error" : (await JI.mapAsync(GPUMapMode.READ), new Uint8Array(JI.getMappedRange().slice(0)))
     }
-    async function xF(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : hF,
-        EF = null,
-        VF = !1;
-      const UF = async () => {
-        const yF = await FF.requestAdapter({
-          powerPreference: fF.b
+    async function PI(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : iI,
+        AI = null,
+        XI = !1;
+      const aI = async () => {
+        const eI = await II.requestAdapter({
+          powerPreference: sI.d
         });
-        if (null === yF) return "error";
-        const UF = await yF.requestDevice();
-        if (VF) return UF.destroy(), "timeout";
-        EF = UF;
-        const ZF = EF.lost.then((() => "error")),
-          pF = await Promise.race([YF(EF, LF), ZF]);
-        return "error" === pF ? "error" : function(FF) {
-          return !(FF.length < oF * mF) && OF.every((LF => {
+        if (null === eI) return "error";
+        const aI = await eI.requestDevice();
+        if (XI) return aI.destroy(), "timeout";
+        AI = aI;
+        const KI = AI.lost.then((() => "error")),
+          SI = await Promise.race([gI(AI, LI), KI]);
+        return "error" === SI ? "error" : function(II) {
+          return !(II.length < xI * QI) && qI.every((LI => {
             let {
-              x: yF,
-              y: EF,
-              color: VF
-            } = LF;
-            const UF = EF * oF + yF * BF;
-            return VF.every(((LF, yF) => Math.abs(FF[UF + yF] - LF) <= zF))
+              x: eI,
+              y: AI,
+              color: XI
+            } = LI;
+            const aI = AI * xI + eI * EI;
+            return XI.every(((LI, eI) => Math.abs(II[aI + eI] - LI) <= VI))
           }))
-        }(pF) ? "pass" : "misdraw"
+        }(SI) ? "pass" : "misdraw"
       };
       try {
-        return await (0, PF.f)(UF(), yF, `the old Intel draw check didn't settle in ${yF/1e3} s`)
-      } catch (pF) {
-        return pF instanceof PF.d ? (VF = !0, "timeout") : (console.warn("The old Intel draw check failed.", pF), "error")
+        return await (0, nI.i)(aI(), eI, `the old Intel draw check didn't settle in ${eI/1e3} s`)
+      } catch (SI) {
+        return SI instanceof nI.d ? (XI = !0, "timeout") : (console.warn("The old Intel draw check failed.", SI), "error")
       } finally {
-        var ZF;
-        null === (ZF = EF) || void 0 === ZF || ZF.destroy()
+        var KI;
+        null === (KI = AI) || void 0 === KI || KI.destroy()
       }
     }
-    const TF = "oldIntelDrawCheck";
+    const bI = "oldIntelDrawCheck";
 
-    function iF() {
+    function kI() {
       try {
-        return new URLSearchParams(window.location.search).has(TF)
+        return new URLSearchParams(window.location.search).has(bI)
       } catch {
         return !1
       }
     }
-    async function dF(FF, LF) {
-      const yF = navigator.gpu,
-        EF = void 0 === yF ? "error" : await xF(yF, LF);
-      return FF && (0, gF.A)(EF, LF), (0, gF.e)(EF), console.info(`Old Intel draw check: ${EF}.`), EF
+    async function oI(II, LI) {
+      const eI = navigator.gpu,
+        AI = void 0 === eI ? "error" : await PI(eI, LI);
+      return II && (0, UI.E)(AI, LI), (0, UI.e)(AI), console.info(`Old Intel draw check: ${AI}.`), AI
     }
-    var FL = yF(41795);
+    var IL = eI(41700);
     const LL = "bloxd-webgpuOffAfterLoss",
-      yL = "context:webgl",
-      EL = "probe:threw";
+      eL = "context:webgl",
+      AL = "probe:threw";
 
-    function VL(FF) {
-      return FF.includes("Web page caused context loss and was blocked")
+    function XL(II) {
+      return II.includes("Web page caused context loss and was blocked")
     }
 
-    function UL() {
-      const FF = document.createElement("canvas");
-      let LF = "";
-      FF.addEventListener("webglcontextcreationerror", (FF => {
-        LF = FF.statusMessage
+    function aL() {
+      const II = document.createElement("canvas");
+      let LI = "";
+      II.addEventListener("webglcontextcreationerror", (II => {
+        LI = II.statusMessage
       }));
       try {
-        var yF, EF;
-        null === (yF = FF.getContext("webgl")) || void 0 === yF || null === (EF = yF.getExtension("WEBGL_lose_context")) || void 0 === EF || EF.loseContext()
-      } catch (VF) {
-        return String(VF)
+        var eI, AI;
+        null === (eI = II.getContext("webgl")) || void 0 === eI || null === (AI = eI.getExtension("WEBGL_lose_context")) || void 0 === AI || AI.loseContext()
+      } catch (XI) {
+        return String(XI)
       }
-      return LF
+      return LI
     }
 
-    function ZL(FF) {
-      let LF;
+    function KL(II) {
+      let LI;
       try {
-        LF = FF.getContext("webgl", {
-          powerPreference: fF.b
+        LI = II.getContext("webgl", {
+          powerPreference: sI.d
         })
       } catch {
-        LF = null
+        LI = null
       }
-      if (null === LF) return null;
-      let yF = null;
+      if (null === LI) return null;
+      let eI = null;
       try {
-        const FF = LF.getParameter(LF.MAX_TEXTURE_SIZE);
-        yF = "number" === typeof FF && FF > 0 ? FF : null
+        const II = LI.getParameter(LI.MAX_TEXTURE_SIZE);
+        eI = "number" === typeof II && II > 0 ? II : null
       } catch {
-        yF = null
+        eI = null
       }
       try {
-        var EF;
-        null === (EF = LF.getExtension("WEBGL_lose_context")) || void 0 === EF || EF.loseContext()
+        var AI;
+        null === (AI = LI.getExtension("WEBGL_lose_context")) || void 0 === AI || AI.loseContext()
       } catch {}
-      return yF
+      return eI
     }
-    const pL = new Set(["android_arm", "chromeos_other", "chromeos_intel", "windows_intel_low", "ios"]),
-      uL = "mali_valhall",
-      HL = "mali_bifrost",
-      NL = "adreno_6",
-      rL = new Map([
+    const SL = new Set(["android_arm", "chromeos_other", "chromeos_intel", "windows_intel_low", "ios"]),
+      fL = "mali_valhall",
+      GL = "mali_bifrost",
+      uL = "adreno_6",
+      yL = new Map([
         ["intel_gen11", "gen11_low_webgl2"],
         ["intel_xe_lp", "n100_webgl2"]
       ]);
-    const AL = new Set(["nvidia_pre_turing"]),
-      CL = new Set(["intel_gen7_8"]),
-      JL = new Set(["intel_gen11"]);
+    const TL = new Set(["nvidia_pre_turing"]),
+      HL = new Set(["intel_gen7_8"]),
+      vL = new Set(["intel_gen11"]);
 
-    function GL(FF, LF) {
-      return CL.has(LF) || "chrome_os" === FF && JL.has(LF)
+    function cL(II, LI) {
+      return HL.has(LI) || "chrome_os" === II && vL.has(LI)
     }
-    const eL = new Map([
+    const JL = new Map([
       ["1636", ["gcn-5"]],
       ["1638", ["gcn-5"]],
       ["164c", ["rdna-2", "gcn-5"]],
       ["15e7", ["rdna-2", "gcn-5"]]
     ]);
-    const bL = 2,
-      vL = new Set(["powervr_rogue"]);
+    const BL = 2,
+      hL = new Set(["powervr_rogue"]);
 
-    function QL(FF, LF) {
-      if ("chrome_os" !== FF) return !1;
-      const yF = LF();
-      return null !== yF && vL.has((0, ZF.o)(yF.vendor, yF.renderer))
+    function pL(II, LI) {
+      if ("chrome_os" !== II) return !1;
+      const eI = LI();
+      return null !== eI && hL.has((0, KI.l)(eI.vendor, eI.renderer))
     }
 
-    function ML(FF) {
-      return AL.has(FF)
+    function zL(II) {
+      return TL.has(II)
     }
 
-    function wL(FF, LF, yF) {
-      if ("android_qualcomm" === FF && LF === NL && "mobileAndroid" === yF) return "adreno6_webgl2";
-      if (!pL.has(FF)) return null;
-      if ("android_arm" === FF && LF === HL) return "bifrost_webgl2";
-      if ("chromeos_intel" === FF) return "cros_intel_webgl2";
-      const EF = "windows_intel_low" === FF ? rL.get(LF) : void 0;
-      return void 0 !== EF ? EF : "android_arm" === FF && LF === uL && "mobileAndroid" !== yF ? "webgpu_default" : "webgl_default"
+    function dL(II, LI, eI) {
+      if ("android_qualcomm" === II && LI === uL && "mobileAndroid" === eI) return "adreno6_webgl2";
+      if (!SL.has(II)) return null;
+      if ("android_arm" === II && LI === GL) return "bifrost_webgl2";
+      if ("chromeos_intel" === II) return "cros_intel_webgl2";
+      const AI = "windows_intel_low" === II ? yL.get(LI) : void 0;
+      return void 0 !== AI ? AI : "android_arm" === II && LI === fL && "mobileAndroid" !== eI ? "webgpu_default" : "webgl_default"
     }
 
-    function aL(FF) {
-      let LF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      return kL((() => {
-        var yF, EF, VF, pF;
-        const uF = null !== (yF = null === (EF = FF.info) || void 0 === EF ? void 0 : EF.vendor) && void 0 !== yF ? yF : "";
-        return "windows" === (0, CF.getOperatingSystem)() && "" !== uF && "intel" !== (0, CF.normaliseGpuVendor)(uF) ? null : ((0, CF.seedGpuVendor)(uF), (0, aF.l)() ? "webgl_default" : wL((0, UF.h)(), function(FF, LF, yF) {
-          let EF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-          return yF !== HL || "" !== FF && !(0, ZF.u)(FF, HL) ? EF && null !== yF && (0, ZF.u)(FF, yF) ? yF : (0, ZF.k)(FF, LF) : HL
-        }(uF, null !== (VF = null === (pF = FF.info) || void 0 === pF ? void 0 : pF.architecture) && void 0 !== VF ? VF : "", (0, ZF.w)(), LF), GF.siteUsed))
+    function CL(II) {
+      let LI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      return lL((() => {
+        var eI, AI, XI, SI;
+        const fI = null !== (eI = null === (AI = II.info) || void 0 === AI ? void 0 : AI.vendor) && void 0 !== eI ? eI : "";
+        return "windows" === (0, HI.getOperatingSystem)() && "" !== fI && "intel" !== (0, HI.normaliseGpuVendor)(fI) ? null : ((0, HI.seedGpuVendor)(fI), (0, CI.p)() ? "webgl_default" : dL((0, aI.g)(), function(II, LI, eI) {
+          let AI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+          return eI !== GL || "" !== II && !(0, KI.r)(II, GL) ? AI && null !== eI && (0, KI.r)(II, eI) ? eI : (0, KI.k)(II, LI) : GL
+        }(fI, null !== (XI = null === (SI = II.info) || void 0 === SI ? void 0 : SI.architecture) && void 0 !== XI ? XI : "", (0, KI.t)(), LI), cI.siteUsed))
       }))
     }
 
-    function RL(FF) {
-      return kL((() => {
-        var LF;
-        const yF = function(FF, LF, yF) {
-          const EF = LF.architecture.toLowerCase(),
-            VF = FF => "" === EF || FF.includes(EF);
-          if ("windows" !== FF || "amd" !== (0, CF.normaliseGpuVendor)(LF.vendor) || ![...eL.values()].some(VF)) return !1;
-          const ZF = yF(),
-            pF = null === ZF ? void 0 : (0, UF.j)(ZF.renderer),
-            uF = void 0 === pF ? void 0 : eL.get(pF);
-          return void 0 !== uF && VF(uF)
-        }(null !== (LF = (0, CF.pageOperatingSystem)()) && void 0 !== LF ? LF : "other", FF, (() => {
-          var FF;
-          return null !== (FF = (0, fF.h)()) && void 0 !== FF ? FF : (0, fF.u)()
+    function wL(II) {
+      return lL((() => {
+        var LI;
+        const eI = function(II, LI, eI) {
+          const AI = LI.architecture.toLowerCase(),
+            XI = II => "" === AI || II.includes(AI);
+          if ("windows" !== II || "amd" !== (0, HI.normaliseGpuVendor)(LI.vendor) || ![...JL.values()].some(XI)) return !1;
+          const KI = eI(),
+            SI = null === KI ? void 0 : (0, aI.n)(KI.renderer),
+            fI = void 0 === SI ? void 0 : JL.get(SI);
+          return void 0 !== fI && XI(fI)
+        }(null !== (LI = (0, HI.pageOperatingSystem)()) && void 0 !== LI ? LI : "other", II, (() => {
+          var II;
+          return null !== (II = (0, sI.o)()) && void 0 !== II ? II : (0, sI.B)()
         }));
-        if (!yF) return null;
-        const VF = JF.e.vega_igpu_webgpu_v1;
-        return "vega_webgl2" !== VF && EF.Qb.has(VF) ? "vega_webgl2" : VF
+        if (!eI) return null;
+        const XI = vI.b.vega_igpu_webgpu_v1;
+        return "vega_webgl2" !== XI && AI.Hb.has(XI) ? "vega_webgl2" : XI
       }))
     }
 
-    function qL() {
-      var FF;
+    function mL() {
+      var II;
       return {
-        gpu: null !== (FF = navigator.gpu) && void 0 !== FF ? FF : null,
-        webgl2: cF.d,
-        webgl1: () => function(FF) {
-          let LF, yF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kF.e;
+        gpu: null !== (II = navigator.gpu) && void 0 !== II ? II : null,
+        webgl2: jI.e,
+        webgl1: () => function(II) {
+          let LI, eI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : lI.b;
           try {
-            LF = FF.getContext("webgl")
+            LI = II.getContext("webgl")
           } catch {
-            LF = null
+            LI = null
           }
-          if (null === LF) return [yL];
-          const EF = [];
+          if (null === LI) return [eL];
+          const AI = [];
           try {
-            for (const VF of yF.extensions) null === LF.getExtension(VF) && EF.push(VF);
-            for (const [VF, UF] of Object.entries(yF.limits)) {
-              const FF = LF[VF],
-                yF = "number" === typeof FF ? LF.getParameter(FF) : null;
-              ("number" !== typeof yF || yF < UF) && EF.push(`limit:${VF}`)
+            for (const XI of eI.extensions) null === LI.getExtension(XI) && AI.push(XI);
+            for (const [XI, aI] of Object.entries(eI.limits)) {
+              const II = LI[XI],
+                eI = "number" === typeof II ? LI.getParameter(II) : null;
+              ("number" !== typeof eI || eI < aI) && AI.push(`limit:${XI}`)
             }
-            const FF = LF.getShaderPrecisionFormat(LF.VERTEX_SHADER, LF.HIGH_FLOAT);
-            (null === FF || FF.precision < yF.vertexHighFloatBits) && EF.push("precision:vertex_high_float")
+            const II = LI.getShaderPrecisionFormat(LI.VERTEX_SHADER, LI.HIGH_FLOAT);
+            (null === II || II.precision < eI.vertexHighFloatBits) && AI.push("precision:vertex_high_float")
           } catch {
-            EF.push(EL)
+            AI.push(AL)
           }
           try {
-            var VF;
-            null === (VF = LF.getExtension("WEBGL_lose_context")) || void 0 === VF || VF.loseContext()
+            var XI;
+            null === (XI = LI.getExtension("WEBGL_lose_context")) || void 0 === XI || XI.loseContext()
           } catch {}
-          return EF
+          return AI
         }(document.createElement("canvas")),
-        webgl1First: () => PL((() => QL((0, CF.getOperatingSystem)(), fF.u))),
-        offAfterLoss: FF => PL((() => FF ? (0, vF.G)() : pF.b.isWebGpuOffAfterLoss())),
-        fewWasmMemories: qF.c,
-        firefox148: RF.c,
-        winOldChromium: () => wF.l,
-        oldIntelDriver: FF => PL((() => (0, QF.f)(FF))),
-        intelGen9: FF => PL((() => (0, QF.s)(FF))),
-        storeIntelGen9Verdict: FF => {
-          bF.g.setItem(QF.G, FF)
+        webgl1First: () => nL((() => pL((0, HI.getOperatingSystem)(), sI.B))),
+        offAfterLoss: II => nL((() => II ? (0, hI.I)() : SI.e.isWebGpuOffAfterLoss())),
+        fewWasmMemories: mI.b,
+        firefox148: wI.d,
+        winOldChromium: () => dI.n,
+        oldIntelDriver: II => nL((() => (0, pI.f)(II))),
+        intelGen9: II => nL((() => (0, pI.q)(II))),
+        storeIntelGen9Verdict: II => {
+          BI.g.setItem(pI.F, II)
         },
-        gpuClassWebGlArm: aL,
-        storeGpuClassVerdict: FF => {
-          bF.g.setItem(QF.F, FF)
+        gpuClassWebGlArm: CL,
+        storeGpuClassVerdict: II => {
+          BI.g.setItem(pI.C, II)
         },
-        gpuClassOnWebGl: FF => (0, wF.c)(FF),
-        webGlDefaultFamily: FF => {
-          var LF;
-          const yF = (0, ZF.k)(FF.vendor, FF.architecture);
-          return GL(null !== (LF = (0, CF.pageOperatingSystem)()) && void 0 !== LF ? LF : "other", yF) || "vega_webgl2" === RL(FF)
+        gpuClassOnWebGl: II => (0, dI.d)(II),
+        webGlDefaultFamily: II => {
+          var LI;
+          const eI = (0, KI.k)(II.vendor, II.architecture);
+          return cL(null !== (LI = (0, HI.pageOperatingSystem)()) && void 0 !== LI ? LI : "other", eI) || "vega_webgl2" === wL(II)
         },
-        storeWebGlDefaultFamilyVerdict: FF => {
-          bF.g.setItem(QF.N, FF);
-          const LF = PL((() => {
-            const LF = (0, CF.pageOperatingSystem)();
-            if ("chrome_os" !== LF && "windows" !== LF) return !1;
-            const yF = bF.g.getItem(QF.F);
-            if ("windows" === LF && !MF.e.has(yF)) return !1;
-            const EF = (0, fF.g)();
-            return (0, MF.k)({
-              gpuClass: (0, UF.h)(),
-              webGpuSettingOn: !0 === bF.g.getItem(VF.Lc),
-              classVerdict: yF,
-              classVerdictOnWebGl: (0, wF.c)(yF),
-              familyVerdictOnWebGl: FF,
-              adapterFamily: null === EF ? null : (0, ZF.k)(EF.vendor, EF.architecture)
+        storeWebGlDefaultFamilyVerdict: II => {
+          BI.g.setItem(pI.Q, II);
+          const LI = nL((() => {
+            const LI = (0, HI.pageOperatingSystem)();
+            if ("chrome_os" !== LI && "windows" !== LI) return !1;
+            const eI = BI.g.getItem(pI.C);
+            if ("windows" === LI && !zI.b.has(eI)) return !1;
+            const AI = (0, sI.m)();
+            return (0, zI.i)({
+              gpuClass: (0, aI.g)(),
+              webGpuSettingOn: !0 === BI.g.getItem(XI.Yc),
+              classVerdict: eI,
+              classVerdictOnWebGl: (0, dI.d)(eI),
+              familyVerdictOnWebGl: II,
+              adapterFamily: null === AI ? null : (0, KI.k)(AI.vendor, AI.architecture)
             })
           }));
-          (0, MF.m)(LF)
+          (0, zI.k)(LI)
         },
-        vegaWebGpuArm: RL,
-        storeOldIntelSeen: gF.b,
-        oldIntelDefault: gF.w,
-        oldIntelDrawCheck: dF,
-        drawsIndirect: (FF, LF) => !0 !== kL((() => LF ? BL(FF) : zL(FF, window.location.search))),
-        oldIntelPassDirect: gF.i,
-        drawCheckAsked: iF,
+        vegaWebGpuArm: wL,
+        storeOldIntelSeen: UI.b,
+        oldIntelDefault: UI.z,
+        oldIntelDrawCheck: oI,
+        drawsIndirect: (II, LI) => !0 !== lL((() => LI ? EL(II) : VL(II, window.location.search))),
+        oldIntelPassDirect: UI.j,
+        drawCheckAsked: kI,
         override: () => {
-          var FF, LF;
-          const yF = XL();
-          return fL ??= null !== (FF = null === yF || void 0 === yF ? void 0 : yF.from) && void 0 !== FF ? FF : null, null !== (LF = null === yF || void 0 === yF ? void 0 : yF.asked) && void 0 !== LF ? LF : null
+          var II, LI;
+          const eI = FL();
+          return sL ??= null !== (II = null === eI || void 0 === eI ? void 0 : eI.from) && void 0 !== II ? II : null, null !== (LI = null === eI || void 0 === eI ? void 0 : eI.asked) && void 0 !== LI ? LI : null
         },
         claimed: () => {
-          const FF = nL((0, HF.h)());
-          return "webgpu" === FF && (0, aF.l)() ? null : FF
+          const II = DL((0, GI.k)());
+          return "webgpu" === II && (0, CI.p)() ? null : II
         },
         webGpuSetting: () => {
-          if ((0, aF.l)()) return null;
-          const FF = bF.g.getItem(VF.Lc);
-          return "boolean" === typeof FF ? FF : null
+          if ((0, CI.p)()) return null;
+          const II = BI.g.getItem(XI.Yc);
+          return "boolean" === typeof II ? II : null
         },
-        heldBack: () => wF.e,
-        storeHoldbackSpared: FF => {
-          bF.g.setItem(QF.C, FF)
+        heldBack: () => dI.e,
+        storeHoldbackSpared: II => {
+          BI.g.setItem(pI.y, II)
         },
-        intelGen9OnWebGl: () => wF.i,
-        QC: () => PL((() => (0, AF.e)(CF.featureFlags.settings.canUseShaderPacks))),
-        windows: () => PL((() => "windows" === (0, CF.getOperatingSystem)())),
-        defaultCompatibility: KF.e
+        intelGen9OnWebGl: () => dI.f,
+        zH: () => nL((() => (0, TI.g)(HI.featureFlags.settings.canUseShaderPacks))),
+        windows: () => nL((() => "windows" === (0, HI.getOperatingSystem)())),
+        defaultCompatibility: ZI.b
       }
     }
 
-    function gL() {
-      var FF, LF;
-      return null !== (FF = null === (LF = XL(!(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0])) || void 0 === LF ? void 0 : LF.asked) && void 0 !== FF ? FF : null
+    function UL() {
+      var II, LI;
+      return null !== (II = null === (LI = FL(!(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0])) || void 0 === LI ? void 0 : LI.asked) && void 0 !== II ? II : null
     }
-    let fL = null;
+    let sL = null;
 
-    function tL() {
-      return fL
+    function WL() {
+      return sL
     }
 
-    function XL() {
-      let FF = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      if ((0, uF.o)("render") && "webgl1" === (0, uF.k)("renderer")) return {
+    function FL() {
+      let II = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      if ((0, fI.q)("render") && "webgl1" === (0, fI.o)("renderer")) return {
         asked: "webgl1",
         from: "debug"
       };
-      const LF = [
-        ["url", () => new URLSearchParams(window.location.search).get(rF.b)],
-        ["key", () => bF.g.getItem(rF.d)],
+      const LI = [
+        ["url", () => new URLSearchParams(window.location.search).get(yI.b)],
+        ["key", () => BI.g.getItem(yI.c)],
         ["legacy", () => {
-          const LF = localStorage.getItem(LL);
-          return null !== LF && FF && localStorage.removeItem(LL), "1" === LF ? "webgl2" : null
+          const LI = localStorage.getItem(LL);
+          return null !== LI && II && localStorage.removeItem(LL), "1" === LI ? "webgl2" : null
         }]
       ];
-      for (const [yF, EF] of LF) {
-        let FF = null;
+      for (const [eI, AI] of LI) {
+        let II = null;
         try {
-          FF = nL(EF())
+          II = DL(AI())
         } catch {}
-        if (null !== FF) return {
-          asked: FF,
-          from: yF
+        if (null !== II) return {
+          asked: II,
+          from: eI
         }
       }
       return null
     }
 
-    function kL(FF) {
+    function lL(II) {
       try {
-        return FF()
+        return II()
       } catch {
         return null
       }
     }
 
-    function PL(FF) {
+    function nL(II) {
       try {
-        return FF()
+        return II()
       } catch {
         return !1
       }
     }
 
-    function nL(FF) {
-      return "lite" === FF ? "webgpu" : "webgl2" === FF || "babylon" === FF ? "webgl" : null
+    function DL(II) {
+      return "lite" === II ? "webgpu" : "webgl2" === II || "babylon" === II ? "webgl" : null
     }
 
-    function IL(FF) {
-      return "none" === FF || "compatibility_mode" === FF
+    function OL(II) {
+      return "none" === II || "compatibility_mode" === II
     }
-    async function DL() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qL();
-      const LF = await async function(FF) {
-        var LF, yF, EF, VF, UF, pF, uF, HF, NF, rF;
-        const AF = cL(FF),
+    async function ML() {
+      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : mL();
+      const LI = await async function(II) {
+        var LI, eI, AI, XI, aI, SI, fI, GI, uI, yI;
+        const TI = jL(II),
           {
-            source: CF
-          } = AF,
-          JF = !AF.asked,
-          GF = "gpu" in AF && AF.heldBack;
-        let eF = {};
-        const bF = function(FF) {
-          let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          return GF && !IL(FF) ? {
+            source: HI
+          } = TI,
+          vI = !TI.asked,
+          cI = "gpu" in TI && TI.heldBack;
+        let JI = {};
+        const BI = function(II) {
+          let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          return cI && !OL(II) ? {
             reason: "webgl_holdback",
             adapter: null,
-            source: CF
+            source: HI
           } : {
-            reason: FF,
-            adapter: LF,
-            source: CF,
-            ...eF
+            reason: II,
+            adapter: LI,
+            source: HI,
+            ...JI
           }
         };
-        if (!("gpu" in AF)) return bF(AF.refused);
-        let vF;
+        if (!("gpu" in TI)) return BI(TI.refused);
+        let hI;
         try {
-          vF = await (0, PF.f)((0, tF.n)(AF.gpu, {
-            compatibility: KL(FF, AF)
-          }), Gy, `requestAdapter didn't settle in ${Gy/1e3} s`)
+          hI = await (0, nI.i)((0, WI.n)(TI.gpu, {
+            compatibility: ZL(II, TI)
+          }), ce, `requestAdapter didn't settle in ${ce/1e3} s`)
         } catch {
-          return bF("adapter_error")
+          return BI("adapter_error")
         }
-        if ("string" === typeof vF) return bF(vF);
+        if ("string" === typeof hI) return BI(hI);
         const {
-          adapter: QF,
-          compatibility: MF
-        } = vF;
-        MF && (eF = {
+          adapter: pI,
+          compatibility: zI
+        } = hI;
+        zI && (JI = {
           featureLevel: "compatibility"
         });
-        const wF = (0, tF.e)(QF);
-        if ((0, tF.i)(QF)) return bF("software_adapter", wF);
-        const aF = FF.windows() && ML((0, ZF.k)(wF.vendor, wF.architecture));
-        if (FF.storeHoldbackSpared(aF), GF && !aF) return bF("webgl_holdback");
-        const RF = FF.intelGen9(QF);
-        FF.storeIntelGen9Verdict(RF);
-        const qF = RF ? null : FF.gpuClassWebGlArm(QF, MF);
-        FF.storeGpuClassVerdict(null !== qF && void 0 !== qF && qF);
-        const fF = FF.webGlDefaultFamily(wF);
-        FF.storeWebGlDefaultFamilyVerdict(fF);
-        const XF = FF.oldIntelDriver(QF);
-        null === (LF = FF.storeOldIntelSeen) || void 0 === LF || LF.call(FF, XF);
-        const kF = JF && XF ? null !== (yF = null === (EF = FF.oldIntelDefault) || void 0 === EF ? void 0 : EF.call(FF)) && void 0 !== yF ? yF : "webgl2" : null,
-          nF = null === kF ? null : (0, gF.m)(kF);
-        if (null !== nF) return bF(nF, wF);
-        const IF = bF(null !== (VF = WL(CF, {
-            intelGen9: RF,
-            webGlArm: qF,
-            webGlDefaultFamily: fF
-          }, FF)) && void 0 !== VF ? VF : MF ? "compatibility_mode" : "none", wF),
-          DF = IL(IF.reason),
-          WF = DF && null !== (UF = null === (pF = FF.vegaWebGpuArm) || void 0 === pF ? void 0 : pF.call(FF, wF)) && void 0 !== UF ? UF : null,
-          KF = null === WF || "vega_webgl2" === WF ? IF : {
-            ...IF,
-            vegaArm: WF
+        const dI = (0, WI.b)(pI);
+        if ((0, WI.i)(pI)) return BI("software_adapter", dI);
+        const CI = II.windows() && zL((0, KI.k)(dI.vendor, dI.architecture));
+        if (II.storeHoldbackSpared(CI), cI && !CI) return BI("webgl_holdback");
+        const wI = II.intelGen9(pI);
+        II.storeIntelGen9Verdict(wI);
+        const mI = wI ? null : II.gpuClassWebGlArm(pI, zI);
+        II.storeGpuClassVerdict(null !== mI && void 0 !== mI && mI);
+        const sI = II.webGlDefaultFamily(dI);
+        II.storeWebGlDefaultFamilyVerdict(sI);
+        const FI = II.oldIntelDriver(pI);
+        null === (LI = II.storeOldIntelSeen) || void 0 === LI || LI.call(II, FI);
+        const lI = vI && FI ? null !== (eI = null === (AI = II.oldIntelDefault) || void 0 === AI ? void 0 : AI.call(II)) && void 0 !== eI ? eI : "webgl2" : null,
+          DI = null === lI ? null : (0, UI.p)(lI);
+        if (null !== DI) return BI(DI, dI);
+        const OI = BI(null !== (XI = NL(HI, {
+            intelGen9: wI,
+            webGlArm: mI,
+            webGlDefaultFamily: sI
+          }, II)) && void 0 !== XI ? XI : zI ? "compatibility_mode" : "none", dI),
+          MI = OL(OI.reason),
+          NI = MI && null !== (aI = null === (SI = II.vegaWebGpuArm) || void 0 === SI ? void 0 : SI.call(II, dI)) && void 0 !== aI ? aI : null,
+          ZI = null === NI || "vega_webgl2" === NI ? OI : {
+            ...OI,
+            vegaArm: NI
           },
-          cF = {
+          jI = {
             backend: "webgpu",
-            ...KF
+            ...ZI
           },
-          mF = !DF || "check" !== kF && "passed" !== kF ? null : null === (uF = null === (HF = FF.drawsIndirect) || void 0 === HF ? void 0 : HF.call(FF, cF, !0)) || void 0 === uF || uF,
-          hF = "passed" === kF && !0 === mF && !0 === (null === (NF = FF.oldIntelPassDirect) || void 0 === NF ? void 0 : NF.call(FF)),
-          zF = DF && ("check" === kF || hF);
-        if (DF && (zF || !0 === (null === (rF = FF.drawCheckAsked) || void 0 === rF ? void 0 : rF.call(FF)))) {
-          var BF, oF, sF, SF;
-          const LF = null === (BF = zF ? mF : null === (oF = FF.drawsIndirect) || void 0 === oF ? void 0 : oF.call(FF, cF, !1)) || void 0 === BF || BF;
-          if ("pass" !== (null !== (sF = await (null === (SF = FF.oldIntelDrawCheck) || void 0 === SF ? void 0 : SF.call(FF, zF, LF))) && void 0 !== sF ? sF : "error")) return bF("old_intel_selftest", wF)
+          QI = !MI || "check" !== lI && "passed" !== lI ? null : null === (fI = null === (GI = II.drawsIndirect) || void 0 === GI ? void 0 : GI.call(II, jI, !0)) || void 0 === fI || fI,
+          iI = "passed" === lI && !0 === QI && !0 === (null === (uI = II.oldIntelPassDirect) || void 0 === uI ? void 0 : uI.call(II)),
+          VI = MI && ("check" === lI || iI);
+        if (MI && (VI || !0 === (null === (yI = II.drawCheckAsked) || void 0 === yI ? void 0 : yI.call(II)))) {
+          var EI, xI, YI, rI;
+          const LI = null === (EI = VI ? QI : null === (xI = II.drawsIndirect) || void 0 === xI ? void 0 : xI.call(II, jI, !1)) || void 0 === EI || EI;
+          if ("pass" !== (null !== (YI = await (null === (rI = II.oldIntelDrawCheck) || void 0 === rI ? void 0 : rI.call(II, VI, LI))) && void 0 !== YI ? YI : "error")) return BI("old_intel_selftest", dI)
         }
-        return KF
-      }(FF).finally(gF.x);
-      if (IL(LF.reason)) return {
+        return ZI
+      }(II).finally(UI.C);
+      if (OL(LI.reason)) return {
         backend: "webgpu",
-        ...LF
+        ...LI
       };
-      const yF = "webgl1" === FF.override(),
-        EF = "not_requested" === LF.reason && ("override" === LF.source || "claim" === LF.source),
-        VF = !yF && !EF && FF.webgl1First();
-      if (!yF && !VF && FF.webgl2()) return {
+      const eI = "webgl1" === II.override(),
+        AI = "not_requested" === LI.reason && ("override" === LI.source || "claim" === LI.source),
+        XI = !eI && !AI && II.webgl1First();
+      if (!eI && !XI && II.webgl2()) return {
         backend: "webgl",
-        ...LF
+        ...LI
       };
-      const UF = FF.webgl1();
-      return 0 === UF.length ? {
+      const aI = II.webgl1();
+      return 0 === aI.length ? {
         backend: "webgl1",
-        ...LF
-      } : VF && FF.webgl2() ? {
+        ...LI
+      } : XI && II.webgl2() ? {
         backend: "webgl",
-        ...LF
+        ...LI
       } : {
-        missing: UF
+        missing: aI
       }
     }
 
-    function WL(FF, LF, yF) {
+    function NL(II, LI, eI) {
       let {
-        intelGen9: EF,
-        webGlArm: VF,
-        webGlDefaultFamily: UF
-      } = LF;
-      return "default" !== FF ? null : EF && yF.intelGen9OnWebGl() ? "intel_gen9" : null !== VF && yF.gpuClassOnWebGl(VF) ? "gpu_class_webgl" : UF ? "gpu_wasm_arm" : null
+        intelGen9: AI,
+        webGlArm: XI,
+        webGlDefaultFamily: aI
+      } = LI;
+      return "default" !== II ? null : AI && eI.intelGen9OnWebGl() ? "intel_gen9" : null !== XI && eI.gpuClassOnWebGl(XI) ? "gpu_class_webgl" : aI ? "gpu_wasm_arm" : null
     }
 
-    function KL(FF, LF) {
+    function ZL(II, LI) {
       let {
-        source: yF
-      } = LF;
-      return "pack" === yF || "claim" === yF ? void 0 : (0, KF.i)(yF, FF.defaultCompatibility)
+        source: eI
+      } = LI;
+      return "pack" === eI || "claim" === eI ? void 0 : (0, ZI.h)(eI, II.defaultCompatibility)
     }
 
-    function cL(FF) {
-      const LF = FF.override(),
-        yF = FF.webGpuSetting(),
-        EF = null === LF && !0 !== yF && FF.QC(),
-        VF = null !== LF || null !== yF || EF ? null : FF.claimed(),
-        UF = null !== LF ? "override" : !0 === yF ? "setting" : EF ? "pack" : !1 === yF ? "setting" : null !== VF ? "claim" : "default",
-        ZF = function(FF) {
-          return "override" === FF || "setting" === FF
-        }(UF);
-      if ("webgl" === LF || "webgl1" === LF || "webgl" === VF || "setting" === UF && !1 === yF) return {
-        source: UF,
-        asked: ZF,
+    function jL(II) {
+      const LI = II.override(),
+        eI = II.webGpuSetting(),
+        AI = null === LI && !0 !== eI && II.zH(),
+        XI = null !== LI || null !== eI || AI ? null : II.claimed(),
+        aI = null !== LI ? "override" : !0 === eI ? "setting" : AI ? "pack" : !1 === eI ? "setting" : null !== XI ? "claim" : "default",
+        KI = function(II) {
+          return "override" === II || "setting" === II
+        }(aI);
+      if ("webgl" === LI || "webgl1" === LI || "webgl" === XI || "setting" === aI && !1 === eI) return {
+        source: aI,
+        asked: KI,
         refused: "not_requested"
       };
-      if (!FF.gpu) return {
-        source: UF,
-        asked: ZF,
+      if (!II.gpu) return {
+        source: aI,
+        asked: KI,
         refused: "no_webgpu_api"
       };
-      const pF = "default" === UF && FF.heldBack();
-      if (pF && !FF.windows()) return {
-        source: UF,
-        asked: ZF,
+      const SI = "default" === aI && II.heldBack();
+      if (SI && !II.windows()) return {
+        source: aI,
+        asked: KI,
         refused: "webgl_holdback"
       };
-      const uF = ZF ? null : function(FF, LF) {
-        if (FF.offAfterLoss("pack" === LF)) return "off_after_loss";
-        if (FF.fewWasmMemories()) return "few_wasm_memories";
-        if (FF.firefox148()) return "firefox_148";
-        return "default" === LF && FF.winOldChromium() ? "win_old_chromium" : null
-      }(FF, UF);
-      return null !== uF ? {
-        source: UF,
-        asked: ZF,
-        refused: pF ? "webgl_holdback" : uF
+      const fI = KI ? null : function(II, LI) {
+        if (II.offAfterLoss("pack" === LI)) return "off_after_loss";
+        if (II.fewWasmMemories()) return "few_wasm_memories";
+        if (II.firefox148()) return "firefox_148";
+        return "default" === LI && II.winOldChromium() ? "win_old_chromium" : null
+      }(II, aI);
+      return null !== fI ? {
+        source: aI,
+        asked: KI,
+        refused: SI ? "webgl_holdback" : fI
       } : {
-        source: UF,
-        asked: ZF,
-        heldBack: pF,
-        gpu: FF.gpu
+        source: aI,
+        asked: KI,
+        heldBack: SI,
+        gpu: II.gpu
       }
     }
-    let mL = !1;
-    async function hL(FF) {
-      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qL();
-      if (null === FF) return null;
-      const yF = await DL(LF);
-      return mL = !("missing" in yF) && "webgpu" === yF.backend && "claim" === yF.source, "missing" in yF ? yF : {
-        ...yF,
-        load: FF[yF.backend]
+    let QL = !1;
+    async function iL(II) {
+      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mL();
+      if (null === II) return null;
+      const eI = await ML(LI);
+      return QL = !("missing" in eI) && "webgpu" === eI.backend && "claim" === eI.source, "missing" in eI ? eI : {
+        ...eI,
+        load: II[eI.backend]
       }
     }
 
-    function zL(FF, LF, yF) {
-      var EF;
-      return "webgpu" === FF.backend && (null !== (EF = Ey(FF, LF, "indirectDraws", "off", "on")) && void 0 !== EF ? EF : BL(FF, yF))
+    function VL(II, LI, eI) {
+      var AI;
+      return "webgpu" === II.backend && (null !== (AI = Ae(II, LI, "indirectDraws", "off", "on")) && void 0 !== AI ? AI : EL(II, eI))
     }
 
-    function BL(FF, LF) {
-      return "vega_webgpu_no_indirect" === FF.vegaArm || (!(null === FF.adapter || !(0, QF.x)(FF.adapter, LF) || "gen9_no_indirect" !== JF.e.intel_gen9_indirect_v1) || (!(null === FF.adapter || !(0, QF.u)(FF.adapter, LF)) || null))
+    function EL(II, LI) {
+      return "vega_webgpu_no_indirect" === II.vegaArm || (!(null === II.adapter || !(0, pI.t)(II.adapter, LI) || "gen9_no_indirect" !== vI.b.intel_gen9_indirect_v1) || (!(null === II.adapter || !(0, pI.r)(II.adapter, LI)) || null))
     }
-    async function oL(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : qL().gpu,
-        EF = arguments.length > 3 ? arguments[3] : void 0;
-      const VF = zL(FF, LF, EF);
-      if (null !== VF) return VF;
-      if (null === yF) return !1;
+    async function xL(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : mL().gpu,
+        AI = arguments.length > 3 ? arguments[3] : void 0;
+      const XI = VL(II, LI, AI);
+      if (null !== XI) return XI;
+      if (null === eI) return !1;
       try {
-        var UF;
-        const FF = await (0, PF.f)(yF.requestAdapter({
+        var aI;
+        const II = await (0, nI.i)(eI.requestAdapter({
           powerPreference: "low-power"
-        }).then((async FF => (null !== FF && await (0, tF.h)(FF), FF))), Gy, `the low-power requestAdapter didn't settle in ${Gy/1e3} s`);
-        return (0, QF.u)(null !== (UF = null === FF || void 0 === FF ? void 0 : FF.info) && void 0 !== UF ? UF : {}, EF)
-      } catch (ZF) {
-        return ZF instanceof PF.d
+        }).then((async II => (null !== II && await (0, WI.f)(II), II))), ce, `the low-power requestAdapter didn't settle in ${ce/1e3} s`);
+        return (0, pI.r)(null !== (aI = null === II || void 0 === II ? void 0 : II.info) && void 0 !== aI ? aI : {}, AI)
+      } catch (KI) {
+        return KI instanceof nI.d
       }
     }
 
-    function sL(FF, LF, yF) {
-      let EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, CF.pageOperatingSystem)();
-      if ("webgpu" !== FF.backend) return !1;
-      const VF = Ey(FF, LF, "terrainFetch", "texture", "storage");
-      return null !== VF ? VF : null !== FF.adapter && ((0, QF.n)(FF.adapter, yF) || (0, QF.m)(FF.adapter, EF))
+    function YL(II, LI, eI) {
+      let AI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, HI.pageOperatingSystem)();
+      if ("webgpu" !== II.backend) return !1;
+      const XI = Ae(II, LI, "terrainFetch", "texture", "storage");
+      return null !== XI ? XI : null !== II.adapter && ((0, pI.l)(II.adapter, eI) || (0, pI.h)(II.adapter, AI))
     }
 
-    function SL(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, CF.pageOperatingSystem)();
-      if ("webgpu" !== FF.backend) return !1;
-      const EF = Ey(FF, LF, "terrainSlots", "offset", "instance");
-      return null !== EF ? EF : null !== FF.adapter && null !== yF && (0, QF.j)(FF.adapter, yF)
+    function rL(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, HI.pageOperatingSystem)();
+      if ("webgpu" !== II.backend) return !1;
+      const AI = Ae(II, LI, "terrainSlots", "offset", "instance");
+      return null !== AI ? AI : null !== II.adapter && null !== eI && (0, pI.g)(II.adapter, eI)
     }
 
-    function lL(FF, LF) {
-      if ("webgpu" !== FF.backend) return !1;
-      const yF = Ey(FF, LF, "skyOrder", "early", "last");
-      return null !== yF ? yF : null !== FF.adapter && (0, ZF.k)(FF.adapter.vendor, FF.adapter.architecture) === uL
+    function RL(II, LI) {
+      if ("webgpu" !== II.backend) return !1;
+      const eI = Ae(II, LI, "skyOrder", "early", "last");
+      return null !== eI ? eI : null !== II.adapter && (0, KI.k)(II.adapter.vendor, II.adapter.architecture) === fL
     }
-    const OL = new Set(["android", "chrome_os", "linux"]);
+    const qL = new Set(["android", "chrome_os", "linux"]);
 
-    function jL(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, CF.pageOperatingSystem)();
-      if ("webgpu" !== FF.backend) return !1;
-      const EF = Ey(FF, LF, "uploadCopies", "off", "on");
-      return null !== EF ? EF : !("compatibility_mode" !== FF.reason || null === yF || !OL.has(yF)) || null !== FF.adapter && "powervr_rogue" === (0, ZF.k)(FF.adapter.vendor, FF.adapter.architecture)
-    }
-
-    function YL(FF, LF, yF) {
-      if ("webgpu" !== FF.backend) return !1;
-      const EF = Ey(FF, LF, "sceneDepth", "off", "on");
-      return null !== EF ? EF : null !== FF.adapter && (0, QF.o)(FF.adapter, yF)
+    function tL(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, HI.pageOperatingSystem)();
+      if ("webgpu" !== II.backend) return !1;
+      const AI = Ae(II, LI, "uploadCopies", "off", "on");
+      return null !== AI ? AI : !("compatibility_mode" !== II.reason || null === eI || !qL.has(eI)) || null !== II.adapter && "powervr_rogue" === (0, KI.k)(II.adapter.vendor, II.adapter.architecture)
     }
 
-    function xL(FF, LF) {
-      return "webgl" === FF.backend || "webgl1" === FF.backend ? Ey(FF, LF, "instancedTerrain", "1", "0") : null
+    function gL(II, LI, eI) {
+      if ("webgpu" !== II.backend) return !1;
+      const AI = Ae(II, LI, "sceneDepth", "off", "on");
+      return null !== AI ? AI : null !== II.adapter && (0, pI.n)(II.adapter, eI)
     }
 
-    function TL(FF, LF, yF) {
-      var EF;
-      return "webgl" !== FF.backend ? null : null !== (EF = Ey(FF, LF, "lifeformFold", "1", "0")) && void 0 !== EF ? EF : !yF && null
+    function PL(II, LI) {
+      return "webgl" === II.backend || "webgl1" === II.backend ? Ae(II, LI, "instancedTerrain", "1", "0") : null
     }
 
-    function iL(FF, LF) {
-      if ("webgl" === FF.backend) {
-        var yF;
-        const EF = !0 === Ey(FF, LF, "glFenceTrim", "on", "off"),
-          VF = !0 === Ey(FF, LF, "constantArrays", "on", "off"),
-          UF = null !== (yF = Ey(FF, LF, "particleRecords", "inst", "tex")) && void 0 !== yF ? yF : "inst" === JF.e.infernal_records_inst_v1;
-        return (EF ? WF.f : 0) | (VF ? WF.e : 0) | (UF ? WF.k : 0)
+    function bL(II, LI, eI) {
+      var AI;
+      return "webgl" !== II.backend ? null : null !== (AI = Ae(II, LI, "lifeformFold", "1", "0")) && void 0 !== AI ? AI : !eI && null
+    }
+
+    function kL(II, LI) {
+      if ("webgl" === II.backend) {
+        var eI;
+        const AI = !0 === Ae(II, LI, "glFenceTrim", "on", "off"),
+          XI = !0 === Ae(II, LI, "constantArrays", "on", "off"),
+          aI = null !== (eI = Ae(II, LI, "particleRecords", "inst", "tex")) && void 0 !== eI ? eI : "inst" === vI.b.infernal_records_inst_v1;
+        return (AI ? NI.c : 0) | (XI ? NI.b : 0) | (aI ? NI.h : 0)
       }
-      if ("webgpu" === FF.backend) {
-        return (!0 === Ey(FF, LF, "gpuWorkDoneTrim", "on", "off") ? WF.g : 0) | ("vega_webgpu_pacing" === FF.vegaArm ? WF.o : 0)
+      if ("webgpu" === II.backend) {
+        return (!0 === Ae(II, LI, "gpuWorkDoneTrim", "on", "off") ? NI.e : 0) | ("vega_webgpu_pacing" === II.vegaArm ? NI.i : 0)
       }
       return 0
     }
 
-    function dL(FF, LF) {
-      if ("webgl1" !== FF.backend) return 0;
-      const yF = Ey(FF, LF, "slowLinks", "on", "off");
-      return null === yF ? 0 : yF ? WF.s : WF.p
+    function oL(II, LI) {
+      if ("webgl1" !== II.backend) return 0;
+      const eI = Ae(II, LI, "slowLinks", "on", "off");
+      return null === eI ? 0 : eI ? NI.l : NI.k
     }
 
-    function Fy(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, CF.pageOperatingSystem)();
-      if ("webgl" !== FF.backend) return 0;
-      const EF = Ey(FF, LF, "vaoPool", "1", "0");
-      if (!(null !== EF && void 0 !== EF ? EF : "ios" === yF)) return 0;
-      const VF = !0 === Ey(FF, LF, "vaoPoolSize", "256", "64");
-      return WF.A | (VF ? WF.w : 0)
+    function Ie(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, HI.pageOperatingSystem)();
+      if ("webgl" !== II.backend) return 0;
+      const AI = Ae(II, LI, "vaoPool", "1", "0");
+      if (!(null !== AI && void 0 !== AI ? AI : "ios" === eI)) return 0;
+      const XI = !0 === Ae(II, LI, "vaoPoolSize", "256", "64");
+      return NI.s | (XI ? NI.o : 0)
     }
 
-    function Ly(FF, LF) {
-      return "webgpu" !== FF.backend || LF && (null === FF.adapter || !(0, vF.J)(FF.adapter))
+    function Le(II, LI) {
+      return "webgpu" !== II.backend || LI && (null === II.adapter || !(0, hI.J)(II.adapter))
     }
 
-    function yy(FF, LF, yF, EF) {
-      const VF = new URLSearchParams(LF).get(yF),
-        UF = null !== VF && void 0 !== VF ? VF : null === FF ? null : (0, HF.e)(yF);
-      return null !== UF && EF(UF) ? (mL ||= null === VF && "webgpu" === (null === FF || void 0 === FF ? void 0 : FF.backend), UF) : null
+    function ee(II, LI, eI, AI) {
+      const XI = new URLSearchParams(LI).get(eI),
+        aI = null !== XI && void 0 !== XI ? XI : null === II ? null : (0, GI.g)(eI);
+      return null !== aI && AI(aI) ? (QL ||= null === XI && "webgpu" === (null === II || void 0 === II ? void 0 : II.backend), aI) : null
     }
 
-    function Ey(FF, LF, yF, EF, VF) {
-      const UF = yy(FF, LF, yF, (FF => FF === EF || FF === VF));
-      return null === UF ? null : UF === EF
+    function Ae(II, LI, eI, AI, XI) {
+      const aI = ee(II, LI, eI, (II => II === AI || II === XI));
+      return null === aI ? null : aI === AI
     }
 
-    function Vy(FF) {
-      return null !== FF && "missing" in FF
+    function Xe(II) {
+      return null !== II && "missing" in II
     }
 
-    function Uy(FF) {
-      return 1 === FF.missing.length && FF.missing[0] === yL
+    function ae(II) {
+      return 1 === II.missing.length && II.missing[0] === eL
     }
 
-    function Zy(FF) {
-      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : !Hy(),
-        yF = arguments.length > 2 ? arguments[2] : void 0;
-      return LF ? function(FF) {
-        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pF.b,
-          yF = arguments.length > 2 ? arguments[2] : void 0;
+    function Ke(II) {
+      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : !Ge(),
+        eI = arguments.length > 2 ? arguments[2] : void 0;
+      return LI ? function(II) {
+        let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SI.e,
+          eI = arguments.length > 2 ? arguments[2] : void 0;
         try {
-          const EF = "start_failed" === FF || "pipeline_failed" === FF,
-            VF = (0, FL.h)(FF, yF),
-            UF = LF.turnOffWebGpuAfterDeviceLoss(EF ? "visible" : (0, vF.m)((0, eF.g)()), EF, VF);
-          return mL && (0, HF.t)("webgpuLoss"), LF.isWebGpuOffAfterLoss() && "webgpu" === nL(bF.g.getItem(rF.d)) && bF.g.removeItem(rF.d), (0, uF.o)("webgpuloss") && (0, NF.c)((LF => {
-            var yF;
-            LF.noteWebGpuLoss("wasm", UF ? FF : `${FF}, which storage didn't keep`, null !== (yF = VF.message) && void 0 !== yF ? yF : null)
-          })), UF
+          const AI = "start_failed" === II || "pipeline_failed" === II,
+            XI = (0, IL.h)(II, eI),
+            aI = LI.turnOffWebGpuAfterDeviceLoss(AI ? "visible" : (0, hI.j)((0, JI.l)()), AI, XI);
+          return QL && (0, GI.u)("webgpuLoss"), LI.isWebGpuOffAfterLoss() && "webgpu" === DL(BI.g.getItem(yI.c)) && BI.g.removeItem(yI.c), (0, fI.q)("webgpuloss") && (0, uI.b)((LI => {
+            var eI;
+            LI.noteWebGpuLoss("wasm", aI ? II : `${II}, which storage didn't keep`, null !== (eI = XI.message) && void 0 !== eI ? eI : null)
+          })), aI
         } catch {
           return !1
         }
-      }(FF, pF.b, yF) ? null : "storage won't keep WebGPU off" : "the URL asks for WebGPU"
+      }(II, SI.e, eI) ? null : "storage won't keep WebGPU off" : "the URL asks for WebGPU"
     }
-    const py = "framePacing";
+    const Se = "framePacing";
 
-    function uy(FF, LF) {
-      const yF = yy("webgpu" === (null === LF || void 0 === LF ? void 0 : LF.backend) ? LF : null, FF, py, (FF => /^\d{1,9}$/.test(FF)));
-      return null !== yF ? Number(yF) : "webgpu" === (null === LF || void 0 === LF ? void 0 : LF.backend) && "vega_webgpu_pacing" === LF.vegaArm ? bL : void 0
+    function fe(II, LI) {
+      const eI = ee("webgpu" === (null === LI || void 0 === LI ? void 0 : LI.backend) ? LI : null, II, Se, (II => /^\d{1,9}$/.test(II)));
+      return null !== eI ? Number(eI) : "webgpu" === (null === LI || void 0 === LI ? void 0 : LI.backend) && "vega_webgpu_pacing" === LI.vegaArm ? BL : void 0
     }
 
-    function Hy() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.location.search;
+    function Ge() {
+      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.location.search;
       try {
-        return "webgpu" === nL(new URLSearchParams(FF).get(rF.b))
+        return "webgpu" === DL(new URLSearchParams(II).get(yI.b))
       } catch {
         return !1
       }
     }
 
-    function Ny(FF) {
-      return !!ry(FF) || FF instanceof Error && !(FF instanceof WebAssembly.RuntimeError) && FF.message.startsWith(`${XF.w.RenderSurfaceUnusable}:`)
+    function ue(II) {
+      return !!ye(II) || II instanceof Error && !(II instanceof WebAssembly.RuntimeError) && II.message.startsWith(`${FI.v.RenderSurfaceUnusable}:`)
     }
 
-    function ry(FF) {
+    function ye(II) {
       const {
-        name: LF,
-        message: yF
-      } = null !== FF && void 0 !== FF ? FF : {};
-      return "InvalidStateError" === LF && "string" === typeof yF && yF.startsWith("GPUDevice.")
+        name: LI,
+        message: eI
+      } = null !== II && void 0 !== II ? II : {};
+      return "InvalidStateError" === LI && "string" === typeof eI && eI.startsWith("GPUDevice.")
     }
 
-    function Ay(FF) {
-      const LF = FF;
-      return "function" === typeof LF.N_ && "function" === typeof LF.J_ ? LF : null
+    function Te(II) {
+      const LI = II;
+      return "function" === typeof LI.gR && "function" === typeof LI.oR ? LI : null
     }
 
-    function Cy(FF) {
-      return "function" === typeof FF.lC ? FF : null
+    function He(II) {
+      return "function" === typeof II.tH ? II : null
     }
-    const Jy = "openRenderer";
-    const Gy = 5e3,
-      ey = 15e3;
-    async function by(FF, LF, yF, EF, VF, UF) {
-      const ZF = () => (0, PF.f)(function(FF, LF, yF, EF, VF, UF) {
-          const ZF = (0, nF.g)(FF, LF, (() => FF.lC(yF, EF, VF, UF.indirectHangs, UF.storagePullBreaks, UF.splitPassBreaks, UF.earlySky, UF.instancedTerrain, UF.cellLight, UF.framesAhead, UF.webGpuRestores, UF.bufferCopiesCrash, UF.khrWarmLinks, UF.heldFrames, UF.lifeformFold, UF.underwaterTwins, UF.khrWarmGate, UF.iosWebKit15, UF.firstInstanceBreaks, UF.ios15SerialLinks))),
+    const ve = "openRenderer";
+    const ce = 5e3,
+      Je = 15e3;
+    async function Be(II, LI, eI, AI, XI, aI) {
+      const KI = () => (0, nI.i)(function(II, LI, eI, AI, XI, aI) {
+          const KI = (0, DI.f)(II, LI, (() => II.tH(eI, AI, XI, aI.indirectHangs, aI.storagePullBreaks, aI.splitPassBreaks, aI.earlySky, aI.instancedTerrain, aI.cellLight, aI.framesAhead, aI.webGpuRestores, aI.bufferCopiesCrash, aI.khrWarmLinks, aI.heldFrames, aI.lifeformFold, aI.underwaterTwins, aI.khrWarmGate, aI.iosWebKit15, aI.firstInstanceBreaks, aI.ios15SerialLinks))),
             {
-              firstVertex: pF
-            } = UF;
-          return void 0 === pF ? ZF : ZF.then((FF => ((0, DF.e)(yF, pF), FF)))
-        }(FF, LF, yF, EF, VF, UF), ey, `${XF.w.RenderSurfaceUnusable}: the renderer didn't open in ${ey/1e3} s`, Qy),
-        pF = new IF.e(yF);
+              firstVertex: SI
+            } = aI;
+          return void 0 === SI ? KI : KI.then((II => ((0, MI.e)(eI, SI), II)))
+        }(II, LI, eI, AI, XI, aI), Je, `${FI.v.RenderSurfaceUnusable}: the renderer didn't open in ${Je/1e3} s`, pe),
+        SI = new OI.e(eI);
       try {
-        return await ZF()
-      } catch (uF) {
-        if (!(0, IF.f)(uF)) throw uF;
-        const FF = await pF.waitForRestore();
-        if ("restored" !== FF) throw uF.message += "not_restored" === FF ? `; not restored in ${IF.d/1e3} s` : "; no loss event", uF;
-        return console.info("[bloxd-wasm-client] the WebGL context was handed over lost and the browser restored it: opening again"), await ZF()
+        return await KI()
+      } catch (fI) {
+        if (!(0, OI.f)(fI)) throw fI;
+        const II = await SI.waitForRestore();
+        if ("restored" !== II) throw fI.message += "not_restored" === II ? `; not restored in ${OI.d/1e3} s` : "; no loss event", fI;
+        return console.info("[bloxd-wasm-client] the WebGL context was handed over lost and the browser restored it: opening again"), await KI()
       } finally {
-        pF.stop()
+        SI.stop()
       }
     }
-    async function vy(FF, LF, yF, EF, VF, UF) {
-      if ("function" !== typeof FF.hFF) throw new Error("this core has no set_renderer");
-      const ZF = await by(LF, Jy, yF, VF, EF, UF);
+    async function he(II, LI, eI, AI, XI, aI) {
+      if ("function" !== typeof II.SII) throw new Error("this core has no set_renderer");
+      const KI = await Be(LI, ve, eI, XI, AI, aI);
       try {
-        FF.hFF(ZF)
-      } catch (pF) {
-        throw Qy(ZF), pF
+        II.SII(KI)
+      } catch (SI) {
+        throw pe(KI), SI
       }
     }
 
-    function Qy(FF) {
+    function pe(II) {
       try {
-        FF.free()
+        II.free()
       } catch {}
     }
   },
-  41755: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => EF
+  41662: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => AI
     });
-    const EF = {
+    const AI = {
       extensions: ["ANGLE_instanced_arrays", "OES_vertex_array_object", "OES_element_index_uint", "OES_standard_derivatives"],
       limits: {
         MAX_VERTEX_ATTRIBS: 16,
@@ -1021,735 +1021,735 @@ export const modules = {
       vertexHighFloatBits: 23
     }
   },
-  41797: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => GF,
-      h: () => bF,
-      k: () => pF
+  41703: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => cI,
+      e: () => BI,
+      i: () => SI
     });
-    var EF = yF(7578),
-      VF = yF(5826),
-      UF = yF(1017),
-      ZF = yF(5848);
+    var AI = eI(7475),
+      XI = eI(5700),
+      aI = eI(1059),
+      KI = eI(5715);
 
-    function pF() {
-      return (0, VF.j)() || (0, ZF.shaderPackPresetV2ArmLowAppliesOnGl)() || (0, UF.e)() ? "low" : "classic"
+    function SI() {
+      return (0, XI.f)() || (0, KI.shaderPackPresetV2ArmLowAppliesOnGl)() || (0, aI.e)() ? "low" : "classic"
     }
-    const uF = {
+    const fI = {
         classic: 0,
         low: 1
       },
-      HF = 0,
-      NF = 1,
-      rF = 2,
-      AF = 3,
-      CF = {
-        [NF]: "another build's",
-        [rF]: "altered",
-        [AF]: "not a look's file"
+      GI = 0,
+      uI = 1,
+      yI = 2,
+      TI = 3,
+      HI = {
+        [uI]: "another build's",
+        [yI]: "altered",
+        [TI]: "not a look's file"
       },
-      JF = {};
+      vI = {};
 
-    function GF(FF) {
-      const LF = JF[FF] ??= ("low" === FF ? yF.e(46).then((() => yF.t(45333, 17))) : yF.e(45).then((() => yF.t(45342, 17)))).then((FF => {
+    function cI(II) {
+      const LI = vI[II] ??= ("low" === II ? eI.e(46).then((() => eI.t(45152, 17))) : eI.e(45).then((() => eI.t(45156, 17)))).then((II => {
         let {
-          default: LF
-        } = FF;
-        return LF
+          default: LI
+        } = II;
+        return LI
       }));
-      return LF.catch((() => {
-        JF[FF] === LF && delete JF[FF]
-      })), LF
+      return LI.catch((() => {
+        vI[II] === LI && delete vI[II]
+      })), LI
     }
-    class eF {
-      constructor(FF) {
-        this.module = FF, this.loading = {}
+    class JI {
+      constructor(II) {
+        this.module = II, this.loading = {}
       }
-      lG() {
-        return this.module.lG()
+      Ip() {
+        return this.module.Ip()
       }
-      loaded(FF) {
-        return this.module.fLF(uF[FF])
+      loaded(II) {
+        return this.module.qII(fI[II])
       }
-      ensure(FF) {
-        if (this.loaded(FF)) return Promise.resolve();
-        const LF = this.loading[FF] ??= GF(FF).then((LF => {
-          var yF;
-          const VF = this.module.tLF(uF[FF], LF);
-          if (VF !== HF) throw VF === rF && (0, EF.p)("bloxd_wasm_webgl", "optional"), new Error(`WebGL2's ${FF} look's file was refused (${null!==(yF=CF[VF])&&void 0!==yF?yF:VF})`)
+      ensure(II) {
+        if (this.loaded(II)) return Promise.resolve();
+        const LI = this.loading[II] ??= cI(II).then((LI => {
+          var eI;
+          const XI = this.module.tII(fI[II], LI);
+          if (XI !== GI) throw XI === yI && (0, AI.o)("bloxd_wasm_webgl", "optional"), new Error(`WebGL2's ${II} look's file was refused (${null!==(eI=HI[XI])&&void 0!==eI?eI:XI})`)
         }));
-        return LF.catch((() => {
-          this.loading[FF] === LF && delete this.loading[FF]
-        })), LF
+        return LI.catch((() => {
+          this.loading[II] === LI && delete this.loading[II]
+        })), LI
       }
     }
 
-    function bF(FF) {
-      const LF = FF;
-      return "function" !== typeof LF.tLF || "function" !== typeof LF.fLF ? null : new eF(LF)
+    function BI(II) {
+      const LI = II;
+      return "function" !== typeof LI.tII || "function" !== typeof LI.qII ? null : new JI(LI)
     }
   },
-  41771: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => EF,
-      e: () => ZF,
-      f: () => VF,
-      i: () => UF
+  41675: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => AI,
+      e: () => KI,
+      f: () => XI,
+      h: () => aI
     });
-    const EF = 1e4;
+    const AI = 1e4;
 
-    function VF(FF) {
-      return FF instanceof Error && /GPU device creation failed: the WebGL[12]? context is lost/.test(FF.message)
+    function XI(II) {
+      return II instanceof Error && /GPU device creation failed: the WebGL[12]? context is lost/.test(II.message)
     }
 
-    function UF(FF) {
-      return FF instanceof Error && /^\d+: (GPU device creation failed: the WebGL[12]? context is lost|no GPU adapter: the browser has no WebGL[12]? \(a new canvas has one\))/.test(FF.message)
+    function aI(II) {
+      return II instanceof Error && /^\d+: (GPU device creation failed: the WebGL[12]? context is lost|no GPU adapter: the browser has no WebGL[12]? \(a new canvas has one\))/.test(II.message)
     }
-    class ZF {
-      constructor(FF) {
-        var LF, yF;
-        this.lossSeen = !1, this.restoredSeen = !1, this.wake = null, this.target = void 0, this.onLost = FF => {
-          var LF;
-          FF.preventDefault(), this.lossSeen = !0, this.restoredSeen = !1, null === (LF = this.wake) || void 0 === LF || LF.call(this)
+    class KI {
+      constructor(II) {
+        var LI, eI;
+        this.lossSeen = !1, this.restoredSeen = !1, this.wake = null, this.target = void 0, this.onLost = II => {
+          var LI;
+          II.preventDefault(), this.lossSeen = !0, this.restoredSeen = !1, null === (LI = this.wake) || void 0 === LI || LI.call(this)
         }, this.onRestored = () => {
-          var FF;
-          this.restoredSeen = !0, null === (FF = this.wake) || void 0 === FF || FF.call(this)
+          var II;
+          this.restoredSeen = !0, null === (II = this.wake) || void 0 === II || II.call(this)
         };
-        const EF = FF;
-        this.target = "function" === typeof(null === EF || void 0 === EF ? void 0 : EF.addEventListener) && "function" === typeof EF.removeEventListener ? EF : null, null === (LF = this.target) || void 0 === LF || LF.addEventListener("webglcontextlost", this.onLost), null === (yF = this.target) || void 0 === yF || yF.addEventListener("webglcontextrestored", this.onRestored)
+        const AI = II;
+        this.target = "function" === typeof(null === AI || void 0 === AI ? void 0 : AI.addEventListener) && "function" === typeof AI.removeEventListener ? AI : null, null === (LI = this.target) || void 0 === LI || LI.addEventListener("webglcontextlost", this.onLost), null === (eI = this.target) || void 0 === eI || eI.addEventListener("webglcontextrestored", this.onRestored)
       }
       waitForRestore() {
         if (null === this.target) return Promise.resolve("no_loss_event");
-        const FF = Date.now();
-        return new Promise((LF => {
-          let yF = null;
-          const VF = FF => {
-              this.wake = null, null !== yF && clearTimeout(yF), LF(FF)
+        const II = Date.now();
+        return new Promise((LI => {
+          let eI = null;
+          const XI = II => {
+              this.wake = null, null !== eI && clearTimeout(eI), LI(II)
             },
-            UF = () => {
-              if (this.restoredSeen) return void VF("restored");
-              null !== yF && clearTimeout(yF);
-              const LF = Date.now() - FF,
-                ZF = this.lossSeen ? EF : 1e3;
-              LF >= ZF ? VF(this.lossSeen ? "not_restored" : "no_loss_event") : yF = setTimeout(UF, ZF - LF)
+            aI = () => {
+              if (this.restoredSeen) return void XI("restored");
+              null !== eI && clearTimeout(eI);
+              const LI = Date.now() - II,
+                KI = this.lossSeen ? AI : 1e3;
+              LI >= KI ? XI(this.lossSeen ? "not_restored" : "no_loss_event") : eI = setTimeout(aI, KI - LI)
             };
-          this.wake = UF, UF()
+          this.wake = aI, aI()
         }))
       }
       stop() {
-        var FF, LF;
-        this.wake = null, null === (FF = this.target) || void 0 === FF || FF.removeEventListener("webglcontextlost", this.onLost), null === (LF = this.target) || void 0 === LF || LF.removeEventListener("webglcontextrestored", this.onRestored)
+        var II, LI;
+        this.wake = null, null === (II = this.target) || void 0 === II || II.removeEventListener("webglcontextlost", this.onLost), null === (LI = this.target) || void 0 === LI || LI.removeEventListener("webglcontextrestored", this.onRestored)
       }
     }
   },
-  41783: (FF, LF, yF) => {
-    yF.d(LF, {
-      A: () => rF,
-      E: () => vF,
-      G: () => bF,
-      e: () => NF,
-      f: () => uF,
-      g: () => HF,
-      k: () => JF,
-      o: () => CF,
-      p: () => eF,
-      s: () => GF,
-      w: () => AF
+  41688: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => uI,
+      c: () => fI,
+      e: () => GI,
+      h: () => vI,
+      i: () => HI,
+      k: () => JI,
+      l: () => cI,
+      o: () => TI,
+      s: () => yI,
+      w: () => hI,
+      y: () => BI
     });
-    var EF = yF(761),
-      VF = yF(104);
-    const UF = 1,
-      ZF = 2,
-      pF = 3,
-      uF = 4,
-      HF = 8,
-      NF = 16,
-      rF = 32,
-      AF = 64,
-      CF = 128,
-      JF = 512,
-      GF = 256,
-      eF = 1024;
+    var AI = eI(791),
+      XI = eI(121);
+    const aI = 1,
+      KI = 2,
+      SI = 3,
+      fI = 4,
+      GI = 8,
+      uI = 16,
+      yI = 32,
+      TI = 64,
+      HI = 128,
+      vI = 512,
+      cI = 256,
+      JI = 1024;
 
-    function bF(FF, LF) {
-      return 0 === LF ? FF : (null !== FF && void 0 !== FF ? FF : 0) | LF
+    function BI(II, LI) {
+      return 0 === LI ? II : (null !== II && void 0 !== II ? II : 0) | LI
     }
 
-    function vF(FF) {
-      var LF;
-      const yF = (0, VF.pageOperatingSystem)();
-      return null !== (LF = function(FF, LF, yF, EF) {
-        if ("android" === LF && !yF) return "flush" === EF ? "webgl" === FF ? UF : void 0 : "pause_compiles" !== EF || "webgl" !== FF && "webgpu" !== FF ? void 0 : ZF
-      }(FF, yF, (0, VF.isMobileApp)(), EF.e.android_held_frames_v1)) && void 0 !== LF ? LF : function(FF, LF, yF) {
-        return "windows" !== LF || "webgl" !== FF && "webgpu" !== FF || "capped" !== yF ? void 0 : pF
-      }(FF, yF, EF.e.cpu_warm_links_v1)
+    function hI(II) {
+      var LI;
+      const eI = (0, XI.pageOperatingSystem)();
+      return null !== (LI = function(II, LI, eI, AI) {
+        if ("android" === LI && !eI) return "flush" === AI ? "webgl" === II ? aI : void 0 : "pause_compiles" !== AI || "webgl" !== II && "webgpu" !== II ? void 0 : KI
+      }(II, eI, (0, XI.isMobileApp)(), AI.b.android_held_frames_v1)) && void 0 !== LI ? LI : function(II, LI, eI) {
+        return "windows" !== LI || "webgl" !== II && "webgpu" !== II || "capped" !== eI ? void 0 : SI
+      }(II, eI, AI.b.cpu_warm_links_v1)
     }
   },
-  41740: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => pL,
-      c: () => FL,
-      f: () => CL,
-      j: () => TF,
-      m: () => GL,
-      q: () => rL,
-      t: () => xF,
-      w: () => dF,
-      x: () => jF,
-      A: () => EL,
-      D: () => UL,
-      H: () => aL,
-      J: () => wL,
-      N: () => NL,
-      P: () => LL,
-      T: () => uL,
-      X: () => qL,
-      Y: () => RL,
-      Z: () => HL,
-      $: () => eL,
-      ab: () => AL,
-      db: () => ZL,
-      hb: () => gL
+  41643: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => SL,
+      h: () => IL,
+      k: () => HL,
+      m: () => bI,
+      n: () => cL,
+      p: () => yL,
+      q: () => PI,
+      t: () => oI,
+      u: () => tI,
+      v: () => AL,
+      z: () => aL,
+      D: () => CL,
+      E: () => dL,
+      I: () => uL,
+      K: () => LL,
+      M: () => fL,
+      N: () => mL,
+      R: () => wL,
+      U: () => GL,
+      Y: () => JL,
+      ab: () => TL,
+      eb: () => KL,
+      ib: () => UL
     });
-    var EF = yF(144),
-      VF = yF(15),
-      UF = yF(6538),
-      ZF = yF(104),
-      pF = yF(747),
-      uF = yF(5905),
-      HF = yF(2491),
-      NF = yF(967),
-      rF = yF(965),
-      AF = yF(36),
-      CF = yF(2486),
-      JF = yF(952),
-      GF = yF(41748),
-      eF = yF(41797),
-      bF = yF(41780),
-      vF = yF(41806),
-      QF = yF(41783),
-      MF = yF(761),
-      wF = yF(41831);
-    const aF = 1,
-      RF = new Set(["intel_gen7_8", "intel_gen9"]),
-      qF = new Set(["intel_gen11", "intel_xe_lp", "other_intel"]),
-      gF = RF;
+    var AI = eI(162),
+      XI = eI(26),
+      aI = eI(6397),
+      KI = eI(121),
+      SI = eI(784),
+      fI = eI(5769),
+      GI = eI(2401),
+      uI = eI(988),
+      yI = eI(986),
+      TI = eI(42),
+      HI = eI(2392),
+      vI = eI(977),
+      cI = eI(41652),
+      JI = eI(41703),
+      BI = eI(41682),
+      hI = eI(41708),
+      pI = eI(41688),
+      zI = eI(791),
+      dI = eI(41731);
+    const CI = 1,
+      wI = new Set(["intel_gen7_8", "intel_gen9"]),
+      mI = new Set(["intel_gen11", "intel_xe_lp", "other_intel"]),
+      UI = wI;
 
-    function fF(FF) {
-      return function(FF, LF, yF, EF) {
-        if ("webgl" !== FF || "windows" !== LF) return;
-        const VF = EF();
-        return null !== VF && (RF.has(VF) || qF.has(VF) && "capped" === yF) ? aF : void 0
-      }(FF.backend, (0, ZF.pageOperatingSystem)(), MF.e.khr_warm_links_v1, (() => (0, wF.c)(FF)))
+    function sI(II) {
+      return function(II, LI, eI, AI) {
+        if ("webgl" !== II || "windows" !== LI) return;
+        const XI = AI();
+        return null !== XI && (wI.has(XI) || mI.has(XI) && "capped" === eI) ? CI : void 0
+      }(II.backend, (0, KI.pageOperatingSystem)(), zI.b.khr_warm_links_v1, (() => (0, dI.c)(II)))
     }
 
-    function tF(FF) {
-      return function(FF, LF, yF) {
-        if ("android" === LF) return !1;
-        if ("webgl" !== FF || "windows" !== LF) return;
-        const EF = yF();
-        return (null === EF || !gF.has(EF)) && void 0
-      }(FF.backend, (0, ZF.pageOperatingSystem)(), (() => (0, wF.c)(FF)))
+    function WI(II) {
+      return function(II, LI, eI) {
+        if ("android" === LI) return !1;
+        if ("webgl" !== II || "windows" !== LI) return;
+        const AI = eI();
+        return (null === AI || !UI.has(AI)) && void 0
+      }(II.backend, (0, KI.pageOperatingSystem)(), (() => (0, dI.c)(II)))
     }
-    var XF = yF(41837),
-      kF = (yF(41885), yF(42013)),
-      PF = yF(905),
-      nF = yF(909),
-      IF = yF(784),
-      DF = yF(838);
-    const WF = new Set(["windows", "macos", "chrome_os"]);
+    var FI = eI(41737),
+      lI = (eI(41779), eI(41908)),
+      nI = eI(929),
+      DI = eI(936),
+      OI = eI(813),
+      MI = eI(870);
+    const NI = new Set(["windows", "macos", "chrome_os"]);
 
-    function KF() {
-      const FF = (0, ZF.getOperatingSystem)();
-      if ((0, ZF.isWebKit)()) return {
+    function ZI() {
+      const II = (0, KI.getOperatingSystem)();
+      if ((0, KI.isWebKit)()) return {
         vendor: "apple",
         family: "apple",
-        gpuClass: "ios" === FF ? "ios" : "other",
-        os: FF
+        gpuClass: "ios" === II ? "ios" : "other",
+        os: II
       };
-      if (!(0, ZF.isBlink)() || !WF.has(FF)) return null;
-      const LF = (0, pF.p)();
-      if (!LF || "none" !== (0, DF.c)(LF)) return null;
-      const yF = (0, nF.o)(LF.vendor, LF.renderer),
-        EF = (0, PF.n)("");
-      return "unknown" === yF || "other" === yF || null === EF ? null : {
-        vendor: (0, ZF.normaliseGpuVendor)(LF.vendor),
-        family: yF,
-        gpuClass: EF,
-        os: FF
+      if (!(0, KI.isBlink)() || !NI.has(II)) return null;
+      const LI = (0, SI.w)();
+      if (!LI || "none" !== (0, MI.d)(LI)) return null;
+      const eI = (0, DI.l)(LI.vendor, LI.renderer),
+        AI = (0, nI.p)("");
+      return "unknown" === eI || "other" === eI || null === AI ? null : {
+        vendor: (0, KI.normaliseGpuVendor)(LI.vendor),
+        family: eI,
+        gpuClass: AI,
+        os: II
       }
     }
 
-    function cF() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
-          ...(0, GF.o)(),
-          override: () => (0, GF.bb)(!1)
+    function jI() {
+      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+          ...(0, cI.n)(),
+          override: () => (0, cI.R)(!1)
         },
-        LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KF;
+        LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ZI;
       try {
-        const yF = LF();
-        if (null === yF) return !1;
-        const EF = (0, GF.Xb)(FF);
-        if (!("gpu" in EF) || EF.heldBack && (!FF.windows() || !(0, GF.D)(yF.family))) return !1;
-        if ("windows" === yF.os && "qualcomm" === yF.vendor && void 0 === (0, GF.s)(FF, EF)) return !1;
-        const VF = "windows" === yF.os && "intel_gen9" === yF.family,
-          UF = {
-            intelGen9: VF,
-            webGlArm: VF ? null : (0, GF.A)(yF.gpuClass, yF.family, IF.siteUsed),
-            webGlDefaultFamily: (0, GF.Pb)(yF.os, yF.family)
+        const eI = LI();
+        if (null === eI) return !1;
+        const AI = (0, cI.Ob)(II);
+        if (!("gpu" in AI) || AI.heldBack && (!II.windows() || !(0, cI.w)(eI.family))) return !1;
+        if ("windows" === eI.os && "qualcomm" === eI.vendor && void 0 === (0, cI.o)(II, AI)) return !1;
+        const XI = "windows" === eI.os && "intel_gen9" === eI.family,
+          aI = {
+            intelGen9: XI,
+            webGlArm: XI ? null : (0, cI.u)(eI.gpuClass, eI.family, OI.siteUsed),
+            webGlDefaultFamily: (0, cI.Ib)(eI.os, eI.family)
           };
-        return null === (0, GF.v)(EF.source, UF, FF)
-      } catch (yF) {
-        return console.warn("[bloxd-wasm-client] the WebGPU guess failed: guessing WebGL2", yF), !1
+        return null === (0, cI.r)(AI.source, aI, II)
+      } catch (eI) {
+        return console.warn("[bloxd-wasm-client] the WebGPU guess failed: guessing WebGL2", eI), !1
       }
     }
-    var mF = yF(41865),
-      hF = yF(2266),
-      zF = yF(979);
+    var QI = eI(41763),
+      iI = eI(2183),
+      VI = eI(1010);
 
-    function BF(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      switch (FF) {
+    function EI(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      switch (II) {
         case "override":
-          return `override:${null!==LF&&void 0!==LF?LF:"unknown"}`;
+          return `override:${null!==LI&&void 0!==LI?LI:"unknown"}`;
         case "setting":
-          return `setting:${(0,zF.k)(!1,yF)}`;
+          return `setting:${(0,VI.m)(!1,eI)}`;
         case "claim":
           return "claim:diag";
         case "pack":
         case "default":
-          return FF;
+          return II;
         default:
-          return FF
+          return II
       }
     }
-    var oF = yF(41789);
-    const sF = "wasmJoinBuild";
-    let SF = null,
-      lF = null,
-      OF = null;
+    var xI = eI(41692);
+    const YI = "wasmJoinBuild";
+    let rI = null,
+      RI = null,
+      qI = null;
 
-    function jF(FF) {
-      OF = FF
+    function tI(II) {
+      qI = II
     }
-    let YF = !1;
+    let gI = !1;
 
-    function xF() {
-      YF = !0
-    }
-
-    function TF() {
-      return YF
-    }
-    let iF = !1;
-
-    function dF() {
-      iF = !0
+    function PI() {
+      gI = !0
     }
 
-    function FL() {
-      return iF
+    function bI() {
+      return gI
+    }
+    let kI = !1;
+
+    function oI() {
+      kI = !0
+    }
+
+    function IL() {
+      return kI
     }
 
     function LL() {
-      return OF
+      return qI
     }
-    let yL = null;
+    let eL = null;
 
-    function EL(FF) {
-      yL = FF, (0, NF.e)(FF), CF.d.noteOpened()
+    function AL(II) {
+      eL = II, (0, uI.e)(II), HI.b.noteOpened()
     }
-    const VL = "wasmClientRenderLost";
+    const XL = "wasmClientRenderLost";
 
-    function UL() {
-      AF.j.setItem(VL, !0)
-    }
-
-    function ZL() {
-      return !0 === AF.j.getItem(VL)
+    function aL() {
+      TI.j.setItem(XL, !0)
     }
 
-    function pL() {
-      yL = null
+    function KL() {
+      return !0 === TI.j.getItem(XL)
+    }
+
+    function SL() {
+      eL = null
+    }
+
+    function fL() {
+      return eL
+    }
+
+    function GL() {
+      if (null === rI) {
+        TI.g.removeItem("wasmLastPick"), TI.g.removeItem("wasmGuessVerdict");
+        try {
+          localStorage.removeItem("wasmClientMisdrawnGpu"), localStorage.removeItem("wasmClientGameGpu")
+        } catch {}(0, uI.o)(), rI = (0, vI.i)().then((() => (0, cI.O)(FI.g))).then((II => (HI.b.notePick(II, (0, KI.pageOperatingSystem)()), function(II) {
+          if (null !== II && !("missing" in II) && "not_requested" === II.reason) try {
+            (0, iI.f)({
+              id: "device.webgpu_not_requested",
+              value: EI(II.source, (0, cI.Q)())
+            })
+          } catch (LI) {
+            console.error("Failed to report device.webgpu_not_requested", LI)
+          }
+        }(II), eI.e(353).then((() => eI(45149))).then((II => {
+          let {
+            scheduleWebGpuOffReset: LI
+          } = II;
+          LI()
+        }), (II => {
+          console.warn("The WebGPU setting's off reset didn't load", II)
+        })), null === II || (0, cI.D)(II) || (RI = lI.b[II.backend], XI.e.followGameGpu("webgpu" === II.backend ? II.adapter : null), "webgpu" === II.backend && (0, QI.d)()), II)))
+      }
+      return rI
     }
 
     function uL() {
-      return yL
+      return RI
+    }
+
+    function yL(II) {
+      return II ? II.load() : Promise.resolve().then((function() {
+        var II = new Error("Cannot find module '@bloxd/wasm/client'");
+        throw II.code = "MODULE_NOT_FOUND", II
+      })).then((II => II.bloxdWasmClient))
+    }
+
+    function TL(II) {
+      TI.g.setItem(YI, II)
     }
 
     function HL() {
-      if (null === SF) {
-        AF.g.removeItem("wasmLastPick"), AF.g.removeItem("wasmGuessVerdict");
-        try {
-          localStorage.removeItem("wasmClientMisdrawnGpu"), localStorage.removeItem("wasmClientGameGpu")
-        } catch {}(0, NF.h)(), SF = (0, JF.g)().then((() => (0, GF.V)(XF.f))).then((FF => (CF.d.notePick(FF, (0, ZF.pageOperatingSystem)()), function(FF) {
-          if (null !== FF && !("missing" in FF) && "not_requested" === FF.reason) try {
-            (0, hF.d)({
-              id: "device.webgpu_not_requested",
-              value: BF(FF.source, (0, GF.Z)())
-            })
-          } catch (LF) {
-            console.error("Failed to report device.webgpu_not_requested", LF)
+      return null !== TI.g.getItem(YI)
+    }
+
+    function vL(II, LI) {
+      const eI = TI.g.getItem(YI);
+      return null === eI ? function(II) {
+        if (!1 === (0, SI.t)()) return "webgl1";
+        if (void 0 !== (0, AI.b)(II, "webgpu") && jI()) return "webgpu";
+        return function() {
+          try {
+            return (0, cI.Kb)((0, KI.getOperatingSystem)(), SI.o)
+          } catch (II) {
+            return console.warn("[bloxd-wasm-client] the WebGL1 guess failed: guessing WebGL2", II), !1
           }
-        }(FF), yF.e(353).then((() => yF(45324))).then((FF => {
-          let {
-            scheduleWebGpuOffReset: LF
-          } = FF;
-          LF()
-        }), (FF => {
-          console.warn("The WebGPU setting's off reset didn't load", FF)
-        })), null === FF || (0, GF.L)(FF) || (lF = kF.b[FF.backend], VF.b.followGameGpu("webgpu" === FF.backend ? FF.adapter : null), "webgpu" === FF.backend && (0, mF.e)()), FF)))
-      }
-      return SF
+        }() ? "webgl1" : "webgl"
+      }(II) : "none" === eI ? null : "string" === typeof eI && void 0 !== (0, AI.b)(II, eI) ? eI : (LI && console.warn(`[bloxd-wasm-client] the last join's build, ${JSON.stringify(eI)}, is none of this client's: guessing WebGL2's`), "webgl")
+    }
+    async function cL() {
+      if (null === FI.g) return yL(null);
+      const II = vL(FI.g, !0);
+      return "webgl" === II && (0, JI.d)((0, JI.i)()).catch((() => {})), null === II ? null : FI.g[II]()
     }
 
-    function NL() {
-      return lF
+    function JL() {
+      if (null !== rI || null === FI.g) return;
+      const II = vL(FI.g, !1);
+      ("webgl" === II || "webgpu" === II && (0, SI.r)()) && (0, xI.b)()
     }
+    let BL = null,
+      hL = null,
+      pL = null,
+      zL = null;
 
-    function rL(FF) {
-      return FF ? FF.load() : Promise.resolve().then((function() {
-        var FF = new Error("Cannot find module '@bloxd/wasm/client'");
-        throw FF.code = "MODULE_NOT_FOUND", FF
-      })).then((FF => FF.bloxdWasmClient))
-    }
-
-    function AL(FF) {
-      AF.g.setItem(sF, FF)
+    function dL() {
+      return BL ??= GL().then((async II => {
+        const LI = null !== II && !(0, cI.D)(II),
+          eI = LI ? sI(II) : void 0,
+          AI = LI && (0, GI.d)(),
+          XI = {
+            indirectHangs: LI && await (0, cI.cb)(II, window.location.search),
+            storagePullBreaks: LI && (0, cI.wb)(II, window.location.search),
+            firstInstanceBreaks: LI && (0, cI._)(II, window.location.search),
+            splitPassBreaks: LI && (0, cI.tb)(II, window.location.search),
+            earlySky: LI && (0, cI.Z)(II, window.location.search),
+            instancedTerrain: LI ? (0, cI.gb)(II, window.location.search) : null,
+            cellLight: LI && await (0, aI.j)("cellLight"),
+            framesAhead: (0, cI.t)(window.location.search, LI ? II : null),
+            webGpuRestores: !LI || (0, cI.Ab)(II, (0, hI.e)()),
+            bufferCopiesCrash: LI && (0, cI.V)(II, window.location.search),
+            firstVertex: LI ? (0, BI.f)(II.backend, window.location.search) : void 0,
+            khrWarmLinks: eI,
+            khrWarmGate: (KI = eI, function(II, LI) {
+              return (void 0 === II || "gate_off" !== LI) && void 0
+            }(KI, zI.b.khr_warm_gate_v1)),
+            underwaterTwins: LI ? WI(II) : void 0,
+            heldFrames: LI ? (0, pI.y)((0, pI.w)(II.backend), (0, cI.nb)(II, window.location.search) | (0, cI.yb)(II, window.location.search) | (0, cI.pb)(II, window.location.search)) : void 0,
+            lifeformFold: LI ? (0, cI.ib)(II, window.location.search, AI) : null,
+            iosWebKit15: LI ? AI : void 0,
+            ios15SerialLinks: AI ? (0, fI.f)() : void 0
+          };
+        var KI;
+        return hL = XI.indirectHangs, pL = !XI.webGpuRestores, zL = LI && "webgpu" === II.backend && null !== II.adapter && (0, yI.J)(II.adapter), XI
+      })), BL
     }
 
     function CL() {
-      return null !== AF.g.getItem(sF)
+      return hL
     }
-
-    function JL(FF, LF) {
-      const yF = AF.g.getItem(sF);
-      return null === yF ? function(FF) {
-        if (!1 === (0, pF.o)()) return "webgl1";
-        if (void 0 !== (0, EF.b)(FF, "webgpu") && cF()) return "webgpu";
-        return function() {
-          try {
-            return (0, GF.Tb)((0, ZF.getOperatingSystem)(), pF.h)
-          } catch (FF) {
-            return console.warn("[bloxd-wasm-client] the WebGL1 guess failed: guessing WebGL2", FF), !1
-          }
-        }() ? "webgl1" : "webgl"
-      }(FF) : "none" === yF ? null : "string" === typeof yF && void 0 !== (0, EF.b)(FF, yF) ? yF : (LF && console.warn(`[bloxd-wasm-client] the last join's build, ${JSON.stringify(yF)}, is none of this client's: guessing WebGL2's`), "webgl")
-    }
-    async function GL() {
-      if (null === XF.f) return rL(null);
-      const FF = JL(XF.f, !0);
-      return "webgl" === FF && (0, eF.d)((0, eF.k)()).catch((() => {})), null === FF ? null : XF.f[FF]()
-    }
-
-    function eL() {
-      if (null !== SF || null === XF.f) return;
-      const FF = JL(XF.f, !1);
-      ("webgl" === FF || "webgpu" === FF && (0, pF.l)()) && (0, oF.b)()
-    }
-    let bL = null,
-      vL = null,
-      QL = null,
-      ML = null;
 
     function wL() {
-      return bL ??= HL().then((async FF => {
-        const LF = null !== FF && !(0, GF.L)(FF),
-          yF = LF ? fF(FF) : void 0,
-          EF = LF && (0, HF.d)(),
-          VF = {
-            indirectHangs: LF && await (0, GF.kb)(FF, window.location.search),
-            storagePullBreaks: LF && (0, GF.Ab)(FF, window.location.search),
-            firstInstanceBreaks: LF && (0, GF.ib)(FF, window.location.search),
-            splitPassBreaks: LF && (0, GF.zb)(FF, window.location.search),
-            earlySky: LF && (0, GF.gb)(FF, window.location.search),
-            instancedTerrain: LF ? (0, GF.ob)(FF, window.location.search) : null,
-            cellLight: LF && await (0, UF.h)("cellLight"),
-            framesAhead: (0, GF.w)(window.location.search, LF ? FF : null),
-            webGpuRestores: !LF || (0, GF.Hb)(FF, (0, vF.c)()),
-            bufferCopiesCrash: LF && (0, GF.db)(FF, window.location.search),
-            firstVertex: LF ? (0, bF.h)(FF.backend, window.location.search) : void 0,
-            khrWarmLinks: yF,
-            khrWarmGate: (ZF = yF, function(FF, LF) {
-              return (void 0 === FF || "gate_off" !== LF) && void 0
-            }(ZF, MF.e.khr_warm_gate_v1)),
-            underwaterTwins: LF ? tF(FF) : void 0,
-            heldFrames: LF ? (0, QF.G)((0, QF.E)(FF.backend), (0, GF.tb)(FF, window.location.search) | (0, GF.Eb)(FF, window.location.search) | (0, GF.vb)(FF, window.location.search)) : void 0,
-            lifeformFold: LF ? (0, GF.rb)(FF, window.location.search, EF) : null,
-            iosWebKit15: LF ? EF : void 0,
-            ios15SerialLinks: EF ? (0, uF.f)() : void 0
-          };
-        var ZF;
-        return vL = VF.indirectHangs, QL = !VF.webGpuRestores, ML = LF && "webgpu" === FF.backend && null !== FF.adapter && (0, rF.J)(FF.adapter), VF
-      })), bL
+      return pL
     }
 
-    function aL() {
-      return vL
+    function mL() {
+      return zL
     }
-
-    function RL() {
-      return QL
-    }
-
-    function qL() {
-      return ML
-    }
-    async function gL() {
-      const FF = null === SF ? null : await SF;
-      return null !== FF && (0, GF.L)(FF) && (SF = null, bL = null, vL = null, QL = null), HL()
+    async function UL() {
+      const II = null === rI ? null : await rI;
+      return null !== II && (0, cI.D)(II) && (rI = null, BL = null, hL = null, pL = null), GL()
     }
   },
-  41780: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => pF,
-      h: () => UF
+  41682: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => SI,
+      f: () => aI
     });
-    var EF = yF(909);
-    const VF = "provokingVertex";
+    var AI = eI(936);
+    const XI = "provokingVertex";
 
-    function UF(FF, LF) {
-      if ("webgl" !== FF) return;
-      const yF = new URLSearchParams(LF).get(VF);
-      return "first" === yF || "last" !== yF && null
+    function aI(II, LI) {
+      if ("webgl" !== II) return;
+      const eI = new URLSearchParams(LI).get(XI);
+      return "first" === eI || "last" !== eI && null
     }
-    const ZF = new WeakSet;
+    const KI = new WeakSet;
 
-    function pF(FF, LF) {
-      var yF, VF;
-      let UF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (yF = null === (VF = globalThis.navigator) || void 0 === VF ? void 0 : VF.userAgent) && void 0 !== yF ? yF : "";
+    function SI(II, LI) {
+      var eI, XI;
+      let aI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (eI = null === (XI = globalThis.navigator) || void 0 === XI ? void 0 : XI.userAgent) && void 0 !== eI ? eI : "";
       try {
-        !1 === LF || ZF.has(FF) || (ZF.add(FF), FF.addEventListener("webglcontextrestored", (() => {
-          pF(FF, LF, UF)
+        !1 === LI || KI.has(II) || (KI.add(II), II.addEventListener("webglcontextrestored", (() => {
+          SI(II, LI, aI)
         })));
-        const yF = FF.getContext("webgl2");
-        if (null === yF || yF.isContextLost()) return !1;
-        if (!(null !== LF && void 0 !== LF ? LF : function(FF, LF) {
-            var yF, VF;
-            const UF = FF.getExtension("WEBGL_debug_renderer_info");
-            if (null === UF) return !1;
-            return function(FF, LF, yF) {
-              return yF.includes("Windows") && "adreno_6" === (0, EF.o)(FF, LF)
-            }(String(null !== (yF = FF.getParameter(UF.UNMASKED_VENDOR_WEBGL)) && void 0 !== yF ? yF : ""), String(null !== (VF = FF.getParameter(UF.UNMASKED_RENDERER_WEBGL)) && void 0 !== VF ? VF : ""), LF)
-          }(yF, UF))) return !1;
-        const VF = yF.getExtension("WEBGL_provoking_vertex");
-        return null !== VF && (VF.provokingVertexWEBGL(VF.FIRST_VERTEX_CONVENTION_WEBGL), console.info("WebGL2 draws flat varyings from the first vertex (WEBGL_provoking_vertex)"), !0)
-      } catch (uF) {
-        return console.warn("WebGL2's provoking vertex couldn't be set: flat varyings draw from the last vertex", uF), !1
+        const eI = II.getContext("webgl2");
+        if (null === eI || eI.isContextLost()) return !1;
+        if (!(null !== LI && void 0 !== LI ? LI : function(II, LI) {
+            var eI, XI;
+            const aI = II.getExtension("WEBGL_debug_renderer_info");
+            if (null === aI) return !1;
+            return function(II, LI, eI) {
+              return eI.includes("Windows") && "adreno_6" === (0, AI.l)(II, LI)
+            }(String(null !== (eI = II.getParameter(aI.UNMASKED_VENDOR_WEBGL)) && void 0 !== eI ? eI : ""), String(null !== (XI = II.getParameter(aI.UNMASKED_RENDERER_WEBGL)) && void 0 !== XI ? XI : ""), LI)
+          }(eI, aI))) return !1;
+        const XI = eI.getExtension("WEBGL_provoking_vertex");
+        return null !== XI && (XI.provokingVertexWEBGL(XI.FIRST_VERTEX_CONVENTION_WEBGL), console.info("WebGL2 draws flat varyings from the first vertex (WEBGL_provoking_vertex)"), !0)
+      } catch (fI) {
+        return console.warn("WebGL2's provoking vertex couldn't be set: flat varyings draw from the last vertex", fI), !1
       }
     }
   },
-  41795: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => HF,
-      f: () => pF,
-      h: () => NF,
-      i: () => ZF
+  41700: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => GI,
+      g: () => SI,
+      h: () => uI,
+      i: () => KI
     });
-    var EF = yF(970),
-      VF = yF(976);
-    let UF;
+    var AI = eI(996),
+      XI = eI(1008);
+    let aI;
 
-    function ZF(FF) {
-      var LF;
-      const yF = UF;
-      return UF = void 0, null !== (LF = uF(FF)) && void 0 !== LF ? LF : yF
+    function KI(II) {
+      var LI;
+      const eI = aI;
+      return aI = void 0, null !== (LI = fI(II)) && void 0 !== LI ? LI : eI
     }
 
-    function pF(FF) {
-      let LF;
+    function SI(II) {
+      let LI;
       try {
-        LF = uF(FF), void 0 !== LF && (UF = LF, (0, VF.g)((0, EF.s)(LF.reason, LF.message)))
-      } catch (yF) {
-        console.warn("Couldn't keep the WebGPU loss's cause", yF)
+        LI = fI(II), void 0 !== LI && (aI = LI, (0, XI.e)((0, AI.q)(LI.reason, LI.message)))
+      } catch (eI) {
+        console.warn("Couldn't keep the WebGPU loss's cause", eI)
       }
-      return LF
+      return LI
     }
 
-    function uF(FF) {
-      var LF;
-      const yF = null === FF || void 0 === FF || null === (LF = FF.m_) || void 0 === LF ? void 0 : LF.call(FF),
-        EF = null === FF || void 0 === FF ? void 0 : FF.P_();
-      if (void 0 === EF) return;
-      const VF = new Error(EF);
-      return void 0 !== yF && (VF.reason = yF), VF
+    function fI(II) {
+      var LI;
+      const eI = null === II || void 0 === II || null === (LI = II.oq) || void 0 === LI ? void 0 : LI.call(II),
+        AI = null === II || void 0 === II ? void 0 : II.bq();
+      if (void 0 === AI) return;
+      const XI = new Error(AI);
+      return void 0 !== eI && (XI.reason = eI), XI
     }
 
-    function HF(FF) {
-      return FF instanceof Error ? FF : void 0
+    function GI(II) {
+      return II instanceof Error ? II : void 0
     }
 
-    function NF(FF, LF) {
-      return "lost" !== FF && "frames_refused" !== FF ? {} : (0, EF.s)("frames_refused" === FF ? FF : null === LF || void 0 === LF ? void 0 : LF.reason, null === LF || void 0 === LF ? void 0 : LF.message)
+    function uI(II, LI) {
+      return "lost" !== II && "frames_refused" !== II ? {} : (0, AI.q)("frames_refused" === II ? II : null === LI || void 0 === LI ? void 0 : LI.reason, null === LI || void 0 === LI ? void 0 : LI.message)
     }
   },
-  41837: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => ZF,
-      f: () => UF
+  41737: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI,
+      g: () => aI
     });
-    var EF = yF(41842);
-    const VF = new WeakSet;
-    const UF = {
+    var AI = eI(41746);
+    const XI = new WeakSet;
+    const aI = {
         webgpu: async () => (function() {
-          let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : globalThis.GPUAdapter;
-          if (void 0 === FF || VF.has(FF.prototype)) return;
-          VF.add(FF.prototype);
-          const LF = FF.prototype.requestDevice;
-          FF.prototype.requestDevice = function(FF) {
-            var yF;
-            const VF = null !== (yF = null === FF || void 0 === FF ? void 0 : FF.requiredLimits) && void 0 !== yF ? yF : {},
-              UF = Object.keys(VF).filter((FF => !(FF in this.limits)));
-            if (0 === UF.length) return LF.call(this, FF);
-            const ZF = Object.fromEntries(Object.entries(VF).filter((FF => {
-              let [LF] = FF;
-              return LF in this.limits
+          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : globalThis.GPUAdapter;
+          if (void 0 === II || XI.has(II.prototype)) return;
+          XI.add(II.prototype);
+          const LI = II.prototype.requestDevice;
+          II.prototype.requestDevice = function(II) {
+            var eI;
+            const XI = null !== (eI = null === II || void 0 === II ? void 0 : II.requiredLimits) && void 0 !== eI ? eI : {},
+              aI = Object.keys(XI).filter((II => !(II in this.limits)));
+            if (0 === aI.length) return LI.call(this, II);
+            const KI = Object.fromEntries(Object.entries(XI).filter((II => {
+              let [LI] = II;
+              return LI in this.limits
             })));
-            return console.warn(`WebGPU: dropped required limits this browser doesn't name: ${UF.join(", ")}`), (0, EF.reportDroppedRequiredLimits)(UF), LF.call(this, {
-              ...FF,
-              requiredLimits: ZF
+            return console.warn(`WebGPU: dropped required limits this browser doesn't name: ${aI.join(", ")}`), (0, AI.reportDroppedRequiredLimits)(aI), LI.call(this, {
+              ...II,
+              requiredLimits: KI
             })
           }
-        }(), (await yF.e(7).then((() => yF(45349)))).bloxdWasmWebgpu),
-        webgl: async () => (await yF.e(5).then((() => yF(45359)))).bloxdWasmWebgl,
-        webgl1: async () => (await yF.e(6).then((() => yF(45366)))).bloxdWasmWebgl1
+        }(), (await eI.e(7).then((() => eI(45162)))).bloxdWasmWebgpu),
+        webgl: async () => (await eI.e(5).then((() => eI(45175)))).bloxdWasmWebgl,
+        webgl1: async () => (await eI.e(6).then((() => eI(45183)))).bloxdWasmWebgl1
       },
-      ZF = async () => (await yF.e(4).then((() => yF(45374)))).compileAnimationPackInWasm
+      KI = async () => (await eI.e(4).then((() => eI(45195)))).compileAnimationPackInWasm
   },
-  41831: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => HF
+  41731: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => GI
     });
-    var EF = yF(909),
-      VF = yF(104),
-      UF = yF(747);
-    const ZF = new Set(["android", "ios"]);
-    let pF = null;
+    var AI = eI(936),
+      XI = eI(121),
+      aI = eI(784);
+    const KI = new Set(["android", "ios"]);
+    let SI = null;
 
-    function uF() {
-      return pF ??= function() {
-        let FF = null;
+    function fI() {
+      return SI ??= function() {
+        let II = null;
         try {
-          var LF, yF, VF;
-          const ZF = document.createElement("canvas"),
-            pF = {
-              powerPreference: UF.b
+          var LI, eI, XI;
+          const KI = document.createElement("canvas"),
+            SI = {
+              powerPreference: aI.d
             };
-          if (FF = null !== (LF = ZF.getContext("webgl2", pF)) && void 0 !== LF ? LF : ZF.getContext("webgl", pF), !FF) return null;
-          const uF = FF.getExtension("WEBGL_debug_renderer_info");
-          if (!uF) return "unknown";
-          const HF = String(null !== (yF = FF.getParameter(uF.UNMASKED_RENDERER_WEBGL)) && void 0 !== yF ? yF : "");
-          return "" === HF ? "unknown" : (0, EF.o)(String(null !== (VF = FF.getParameter(uF.UNMASKED_VENDOR_WEBGL)) && void 0 !== VF ? VF : ""), HF)
+          if (II = null !== (LI = KI.getContext("webgl2", SI)) && void 0 !== LI ? LI : KI.getContext("webgl", SI), !II) return null;
+          const fI = II.getExtension("WEBGL_debug_renderer_info");
+          if (!fI) return "unknown";
+          const GI = String(null !== (eI = II.getParameter(fI.UNMASKED_RENDERER_WEBGL)) && void 0 !== eI ? eI : "");
+          return "" === GI ? "unknown" : (0, AI.l)(String(null !== (XI = II.getParameter(fI.UNMASKED_VENDOR_WEBGL)) && void 0 !== XI ? XI : ""), GI)
         } catch {
           return null
         } finally {
           try {
-            var ZF, pF;
-            null === (ZF = FF) || void 0 === ZF || null === (pF = ZF.getExtension("WEBGL_lose_context")) || void 0 === pF || pF.loseContext()
+            var KI, SI;
+            null === (KI = II) || void 0 === KI || null === (SI = KI.getExtension("WEBGL_lose_context")) || void 0 === SI || SI.loseContext()
           } catch {}
         }
-      }(), pF
+      }(), SI
     }
 
-    function HF(FF) {
-      const LF = (0, VF.pageOperatingSystem)();
-      return null === LF ? null : function(FF, LF, yF) {
-        const VF = "software_adapter" === FF.reason ? null : FF.adapter,
-          UF = null === VF || "" === VF.vendor ? null : (0, EF.k)(VF.vendor, VF.architecture);
-        return null !== UF && "other_intel" !== UF ? UF : ZF.has(LF) ? null : yF()
-      }(FF, LF, uF)
+    function GI(II) {
+      const LI = (0, XI.pageOperatingSystem)();
+      return null === LI ? null : function(II, LI, eI) {
+        const XI = "software_adapter" === II.reason ? null : II.adapter,
+          aI = null === XI || "" === XI.vendor ? null : (0, AI.k)(XI.vendor, XI.architecture);
+        return null !== aI && "other_intel" !== aI ? aI : KI.has(LI) ? null : eI()
+      }(II, LI, fI)
     }
   },
-  39215: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => HF,
-      g: () => AF,
-      i: () => rF
+  39129: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => GI,
+      f: () => TI,
+      h: () => yI
     });
-    var EF = yF(909),
-      VF = yF(5924),
-      UF = yF(104),
-      ZF = yF(742),
-      pF = yF(986);
-    const uF = new Set;
+    var AI = eI(936),
+      XI = eI(5786),
+      aI = eI(121),
+      KI = eI(775),
+      SI = eI(1018);
+    const fI = new Set;
 
-    function HF() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uF;
-      if (pF.e) return;
-      const LF = (0, UF.pageOperatingSystem)();
-      if ("android" !== LF && "windows" !== LF) return;
-      if ("windows" === LF) {
-        if ((0, pF.c)("webgl_default")) return;
-        return FF => "qualcomm" === (0, UF.normaliseGpuVendor)((0, ZF.e)(FF).vendor)
+    function GI() {
+      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : fI;
+      if (SI.e) return;
+      const LI = (0, aI.pageOperatingSystem)();
+      if ("android" !== LI && "windows" !== LI) return;
+      if ("windows" === LI) {
+        if ((0, SI.d)("webgl_default")) return;
+        return II => "qualcomm" === (0, aI.normaliseGpuVendor)((0, KI.b)(II).vendor)
       }
-      const yF = (0, EF.w)();
-      return null !== yF && FF.has(yF) ? FF => (0, EF.u)((0, ZF.e)(FF).vendor, yF) : "compat" === (0, VF.c)() ? function(FF) {
-        if (null !== FF && VF.b.has(FF)) return;
-        return LF => {
+      const eI = (0, AI.t)();
+      return null !== eI && II.has(eI) ? II => (0, AI.r)((0, KI.b)(II).vendor, eI) : "compat" === (0, XI.g)() ? function(II) {
+        if (null !== II && XI.d.has(II)) return;
+        return LI => {
           const {
-            vendor: yF,
-            architecture: pF
-          } = (0, ZF.e)(LF);
-          return null !== FF ? function(FF, LF) {
-            return (0, EF.u)(FF, LF) || (0, EF.k)(FF, "") === LF
-          }(yF, FF) : !NF.has((0, UF.normaliseGpuVendor)(yF)) && !VF.b.has((0, EF.k)(yF, pF))
+            vendor: eI,
+            architecture: SI
+          } = (0, KI.b)(LI);
+          return null !== II ? function(II, LI) {
+            return (0, AI.r)(II, LI) || (0, AI.k)(II, "") === LI
+          }(eI, II) : !uI.has((0, aI.normaliseGpuVendor)(eI)) && !XI.d.has((0, AI.k)(eI, SI))
         }
-      }(yF) : void 0
+      }(eI) : void 0
     }
-    const NF = new Set(["arm", "powervr"]);
+    const uI = new Set(["arm", "powervr"]);
 
-    function rF(FF, LF) {
-      return "override" === FF ? () => !0 : LF()
+    function yI(II, LI) {
+      return "override" === II ? () => !0 : LI()
     }
-    async function AF() {
+    async function TI() {
       try {
-        const FF = HF(),
-          LF = navigator.gpu;
-        if (void 0 === FF || void 0 === LF) return !1;
-        const yF = await (0, ZF.n)(LF, {
+        const II = GI(),
+          LI = navigator.gpu;
+        if (void 0 === II || void 0 === LI) return !1;
+        const eI = await (0, KI.n)(LI, {
           seed: !1,
-          compatibility: FF
+          compatibility: II
         });
-        return "string" !== typeof yF && yF.compatibility && !(0, ZF.i)(yF.adapter)
-      } catch (FF) {
-        return console.error("WebGPU compatibility-mode adapter request failed.", FF), !1
+        return "string" !== typeof eI && eI.compatibility && !(0, KI.i)(eI.adapter)
+      } catch (II) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", II), !1
       }
     }
   },
-  41789: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => pF,
-      d: () => uF
+  41692: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => SI,
+      e: () => fI
     });
-    var EF = yF(747);
-    let VF = !1;
+    var AI = eI(784);
+    let XI = !1;
 
-    function UF() {
-      let FF = null;
+    function aI() {
+      let II = null;
       try {
-        return FF = document.createElement("canvas").getContext("webgl2"), null !== FF
+        return II = document.createElement("canvas").getContext("webgl2"), null !== II
       } catch {
         return !1
       } finally {
         try {
-          var LF, yF;
-          null === (LF = FF) || void 0 === LF || null === (yF = LF.getExtension("WEBGL_lose_context")) || void 0 === yF || yF.loseContext()
+          var LI, eI;
+          null === (LI = II) || void 0 === LI || null === (eI = LI.getExtension("WEBGL_lose_context")) || void 0 === eI || eI.loseContext()
         } catch {}
       }
     }
 
-    function ZF() {
-      "hidden" === document.visibilityState && (VF = !1, document.removeEventListener("visibilitychange", ZF))
+    function KI() {
+      "hidden" === document.visibilityState && (XI = !1, document.removeEventListener("visibilitychange", KI))
     }
 
-    function pF() {
-      VF || "visible" !== document.visibilityState || !(0, EF.l)() && !UF() || (VF = !0, document.addEventListener("visibilitychange", ZF))
+    function SI() {
+      XI || "visible" !== document.visibilityState || !(0, AI.r)() && !aI() || (XI = !0, document.addEventListener("visibilitychange", KI))
     }
 
-    function uF() {
-      return VF || UF()
+    function fI() {
+      return XI || aI()
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

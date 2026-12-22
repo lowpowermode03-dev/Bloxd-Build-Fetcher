@@ -1,59 +1,71 @@
 export const id = 187;
 export const ids = [187];
 export const modules = {
-  10194: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => pF,
-      d: () => ZF
+  10009: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => fI,
+      h: () => SI
     });
-    var EF = yF(1984),
-      VF = yF(10176),
-      UF = yF(10172);
-    const ZF = {
-      save: UF.h,
-      remove: UF.f
+    var AI = eI(1905),
+      XI = eI(9974),
+      aI = eI(9985),
+      KI = eI(9979);
+    const SI = {
+      save: KI.m,
+      remove: KI.j
     };
 
-    function pF(FF, LF, yF) {
+    function fI(II, LI, eI) {
       return {
-        getPage: (yF, VF) => EF.b.getMatchHistory(FF, LF, yF, VF),
-        getReport: VF => EF.b.getMatchReport(FF, VF, yF ? null : LF),
-        saver: yF && (0, VF.c)(FF.type) ? ZF : null
+        async getPage(eI, aI) {
+          const KI = await AI.b.getMatchHistory(II, LI, eI, aI);
+          if (!(0, XI.k)(KI)) throw new Error("Social answered with no match history page");
+          return KI
+        },
+        async getReport(aI) {
+          const KI = await AI.b.getMatchReport(II, aI, eI ? null : LI);
+          if (!(0, XI.r)(KI)) throw new Error("Social answered with no match report");
+          return KI
+        },
+        saver: eI && (0, aI.c)(II.type) ? SI : null
       }
     }
   },
-  10166: (FF, LF, yF) => {
-    yF.d(LF, {
-      B: () => fF,
-      E: () => bF,
-      I: () => MF,
-      K: () => wF,
-      N: () => tF,
-      O: () => aF,
-      e: () => eF,
-      f: () => JF,
-      i: () => RF,
-      k: () => QF,
-      o: () => GF,
-      r: () => qF,
-      t: () => vF,
-      x: () => gF
+  9974: (II, LI, eI) => {
+    eI.d(LI, {
+      C: () => wI,
+      D: () => nI,
+      H: () => mI,
+      c: () => hI,
+      g: () => vI,
+      j: () => UI,
+      k: () => cI,
+      n: () => dI,
+      p: () => BI,
+      r: () => JI,
+      s: () => sI,
+      t: () => zI,
+      u: () => FI,
+      v: () => WI,
+      x: () => lI,
+      y: () => pI,
+      z: () => CI
     });
-    var EF = yF(439),
-      VF = yF(144),
-      UF = yF(683),
-      ZF = yF(10135),
-      pF = yF(120),
-      uF = yF(126),
-      HF = yF(10128),
-      NF = yF(10098),
-      rF = yF(10116);
-    const AF = {
+    var AI = eI(441),
+      XI = eI(162),
+      aI = eI(707),
+      KI = eI(9947),
+      SI = eI(139),
+      fI = eI(146),
+      GI = eI(9930),
+      uI = eI(9911),
+      yI = eI(9924);
+    const TI = {
         win: "matchHistory:win",
         loss: "matchHistory:loss",
         draw: "matchHistory:draw"
       },
-      CF = {
+      HI = {
         finalKills: {
           icon: "skull",
           labelKey: "postMatch:finalKills",
@@ -66,128 +78,143 @@ export const modules = {
         }
       };
 
-    function JF(FF) {
-      const LF = null === FF.team ? void 0 : (0, EF.gb)(FF.team),
-        yF = void 0 === LF ? null : (0, rF.d)(LF);
+    function vI(II) {
+      const LI = null === II.team ? void 0 : (0, AI.jb)(II.team),
+        eI = void 0 === LI ? null : (0, yI.c)(LI);
       return {
-        result: FF.result,
-        resultKey: null === FF.result ? null : AF[FF.result],
-        teamColour: yF,
-        teamName: null === yF ? null : FF.team,
-        place: FF.left ? null : FF.place,
-        kd: (UF = FF.kills, ZF = FF.deaths, null === UF || null === ZF ? null : {
-          kills: UF,
-          deaths: ZF,
-          ratio: 0 === ZF ? 0 === UF ? "0.00" : null : (UF / ZF).toFixed(2)
+        result: II.result,
+        resultKey: null === II.result ? null : TI[II.result],
+        teamColour: eI,
+        teamName: null === eI ? null : II.team,
+        place: II.left ? null : II.place,
+        kd: (aI = II.kills, KI = II.deaths, null === aI || null === KI ? null : {
+          kills: aI,
+          deaths: KI,
+          ratio: 0 === KI ? 0 === aI ? "0.00" : null : (aI / KI).toFixed(2)
         }),
-        stats: FF.stats.flatMap((FF => {
-          const LF = (0, VF.b)(CF, FF.key);
-          return void 0 === LF ? [] : [{
-            key: FF.key,
-            value: FF.value,
-            ...LF
+        stats: II.stats.flatMap((II => {
+          const LI = (0, XI.b)(HI, II.key);
+          return void 0 === LI ? [] : [{
+            key: II.key,
+            value: II.value,
+            ...LI
           }]
         })),
-        award: FF.award,
-        potg: null !== FF.potgEntityId,
-        saved: FF.saved,
-        left: FF.left
+        award: II.award,
+        potg: null !== II.potgEntityId,
+        saved: II.saved,
+        left: II.left
       };
-      var UF, ZF
+      var aI, KI
     }
 
-    function GF(FF) {
-      return FF instanceof UF.d && 435 === FF.httpCode && (0, ZF.k)(FF.responseBody)
+    function cI(II) {
+      return Array.isArray(null === II || void 0 === II ? void 0 : II.entries)
     }
 
-    function eF(FF) {
-      const LF = Math.max(0, Math.round(FF / 1e3)),
-        yF = Math.floor(LF / 3600),
-        EF = Math.floor(LF % 3600 / 60),
-        VF = String(LF % 60).padStart(2, "0");
-      return yF > 0 ? `${yF}:${String(EF).padStart(2,"0")}:${VF}` : `${EF}:${VF}`
+    function JI(II) {
+      const LI = II,
+        eI = null === LI || void 0 === LI ? void 0 : LI.report;
+      return void 0 !== (null === LI || void 0 === LI ? void 0 : LI.potg) && [null === eI || void 0 === eI ? void 0 : eI.players, null === eI || void 0 === eI ? void 0 : eI.winnerIndices, null === eI || void 0 === eI ? void 0 : eI.svpIndices, null === eI || void 0 === eI ? void 0 : eI.columns, null === eI || void 0 === eI ? void 0 : eI.advanced].every((II => Array.isArray(II)))
     }
 
-    function bF(FF, LF, yF) {
-      return (0, EF.T)(FF, LF, yF)
+    function BI(II) {
+      return II instanceof aI.d && 435 === II.httpCode && (0, KI.i)(II.responseBody)
     }
 
-    function vF(FF) {
-      var LF, yF;
-      const EF = uF.b,
-        UF = null !== (LF = (0, VF.b)(EF, FF)) && void 0 !== LF ? LF : (0, VF.b)(EF, FF.split("_")[0]);
-      return null !== (yF = null === UF || void 0 === UF ? void 0 : UF.title) && void 0 !== yF ? yF : null
+    function hI(II) {
+      const LI = Math.max(0, Math.round(II / 1e3)),
+        eI = Math.floor(LI / 3600),
+        AI = Math.floor(LI % 3600 / 60),
+        XI = String(LI % 60).padStart(2, "0");
+      return eI > 0 ? `${eI}:${String(AI).padStart(2,"0")}:${XI}` : `${AI}:${XI}`
     }
 
-    function QF(FF, LF, yF) {
-      return !LF && FF + ZF.g < yF
+    function pI(II, LI, eI) {
+      return (0, AI.Y)(II, LI, eI)
     }
 
-    function MF(FF, LF) {
-      return null !== LF && void 0 !== LF ? LF : FF
+    function zI(II) {
+      var LI, eI;
+      const AI = fI.d,
+        aI = null !== (LI = (0, XI.b)(AI, II)) && void 0 !== LI ? LI : (0, XI.b)(AI, II.split("_")[0]);
+      return null !== (eI = null === aI || void 0 === aI ? void 0 : aI.title) && void 0 !== eI ? eI : null
     }
 
-    function wF(FF, LF, yF) {
-      var EF;
-      const VF = null !== (EF = yF.saved.get(FF)) && void 0 !== EF ? EF : LF;
-      return null !== VF && yF.removed.has(VF) ? null : VF
+    function dI(II, LI, eI) {
+      return !LI && II + KI.e < eI
     }
 
-    function aF(FF, LF) {
-      const yF = wF(FF.key, FF.savedKey, LF),
-        EF = null !== yF;
-      return EF === FF.saved && yF === FF.savedKey ? FF : {
-        ...FF,
-        saved: EF,
-        savedKey: yF
+    function CI(II, LI) {
+      return null !== LI && void 0 !== LI ? LI : II
+    }
+
+    function wI(II, LI, eI) {
+      var AI;
+      const XI = null !== (AI = eI.saved.get(II)) && void 0 !== AI ? AI : LI;
+      return null !== XI && eI.removed.has(XI) ? null : XI
+    }
+
+    function mI(II, LI) {
+      const eI = wI(II.key, II.savedKey, LI),
+        AI = null !== eI;
+      return AI === II.saved && eI === II.savedKey ? II : {
+        ...II,
+        saved: AI,
+        savedKey: eI
       }
     }
 
-    function RF(FF) {
-      var LF, yF;
-      const EF = null === FF.ownerIndex ? void 0 : FF.br.players[FF.ownerIndex],
-        VF = null === FF.viewerIndex || FF.viewerIndex === FF.ownerIndex ? void 0 : FF.br.players[FF.viewerIndex];
-      return (0, NF.j)(FF.br, null !== (LF = null === EF || void 0 === EF ? void 0 : EF.id) && void 0 !== LF ? LF : null, null !== (yF = null === VF || void 0 === VF ? void 0 : VF.id) && void 0 !== yF ? yF : null)
+    function UI(II) {
+      var LI, eI;
+      const AI = null === II.ownerIndex ? void 0 : II.report.players[II.ownerIndex],
+        XI = null === II.viewerIndex || II.viewerIndex === II.ownerIndex ? void 0 : II.report.players[II.viewerIndex];
+      return (0, uI.l)(II.report, null !== (LI = null === AI || void 0 === AI ? void 0 : AI.id) && void 0 !== LI ? LI : null, null !== (eI = null === XI || void 0 === XI ? void 0 : XI.id) && void 0 !== eI ? eI : null)
     }
 
-    function qF(FF) {
-      return null !== FF.potg && null !== FF.potg.playerIndex && FF.potg.playerIndex === FF.viewerIndex
+    function sI(II) {
+      return null !== II.potg && null !== II.potg.playerIndex && II.potg.playerIndex === II.viewerIndex
     }
 
-    function gF(FF) {
-      var LF, yF, EF, VF;
-      const UF = null !== (LF = null === (yF = FF.potg) || void 0 === yF ? void 0 : yF.playerIndex) && void 0 !== LF ? LF : null;
-      return null === UF ? null : null !== (EF = null === (VF = FF.br.players[UF]) || void 0 === VF ? void 0 : VF.name) && void 0 !== EF ? EF : null
+    function WI(II) {
+      var LI, eI, AI, XI;
+      const aI = null !== (LI = null === (eI = II.potg) || void 0 === eI ? void 0 : eI.playerIndex) && void 0 !== LI ? LI : null;
+      return null === aI ? null : null !== (AI = null === (XI = II.report.players[aI]) || void 0 === XI ? void 0 : XI.name) && void 0 !== AI ? AI : null
     }
 
-    function fF(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const EF = (0, pF.e)(LF);
-      return (0, HF.g)(EF, (0, HF.m)(FF, null === yF ? {
+    function FI(II) {
+      var LI;
+      return null === II.potg ? null : null !== (LI = Reflect.get(II.potg, "entityId")) && void 0 !== LI ? LI : null
+    }
+
+    function lI(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const AI = (0, SI.d)(LI);
+      return (0, GI.f)(AI, (0, GI.h)(II, null === eI ? {
         from: "start"
       } : {
         from: "playOfTheGame",
-        followEntityId: yF
+        followEntityId: eI
       }))
     }
 
-    function tF(FF) {
-      return void 0 === FF.highlights || !0 === FF.savedMatchesHidden ? null : FF.highlights
+    function nI(II) {
+      return void 0 === II.highlights || !0 === II.savedMatchesHidden ? null : II.highlights
     }
   },
-  10176: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => VF,
-      d: () => UF
+  9985: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => XI,
+      d: () => aI
     });
-    var EF = yF(1121);
+    var AI = eI(1160);
 
-    function VF(FF) {
-      return null !== FF && FF !== EF.d.ANONYMOUS
+    function XI(II) {
+      return null !== II && II !== AI.b.ANONYMOUS
     }
 
-    function UF(FF) {
-      switch (FF) {
+    function aI(II) {
+      switch (II) {
         case "saved":
           return {
             saved: !0, disabled: !0, loading: !1, note: null
@@ -227,48 +254,48 @@ export const modules = {
       }
     }
   },
-  10172: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => NF,
-      d: () => rF,
-      f: () => uF,
-      h: () => pF,
-      i: () => AF
+  9979: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => uI,
+      f: () => yI,
+      j: () => fI,
+      m: () => SI,
+      p: () => TI
     });
-    var EF = yF(1984),
-      VF = yF(1379),
-      UF = yF(70),
-      ZF = yF(1600);
-    async function pF(FF) {
+    var AI = eI(1905),
+      XI = eI(1374),
+      aI = eI(73),
+      KI = eI(1570);
+    async function SI(II) {
       try {
-        return await EF.b.saveMatchHighlight(await VF.userContextManager.getCurrentUserContext(), FF)
-      } catch (LF) {
-        return console.warn("Couldn't save the match", LF), {
+        return await AI.b.saveMatchHighlight(await XI.userContextManager.getCurrentUserContext(), II)
+      } catch (LI) {
+        return console.warn("Couldn't save the match", LI), {
           error: "failed"
         }
       }
     }
-    async function uF(FF) {
+    async function fI(II) {
       try {
-        return await EF.b.removeMatchHighlight(await VF.userContextManager.getCurrentUserContext(), FF), !0
-      } catch (LF) {
-        return console.warn("Couldn't remove the saved match", LF), !1
+        return await AI.b.removeMatchHighlight(await XI.userContextManager.getCurrentUserContext(), II), !0
+      } catch (LI) {
+        return console.warn("Couldn't remove the saved match", LI), !1
       }
     }
-    const HF = new class {
-      constructor(FF) {
-        this.value = FF, this.listeners = new ZF.d
+    const GI = new class {
+      constructor(II) {
+        this.value = II, this.listeners = new KI.d
       }
       get() {
         return this.value
       }
-      set(FF) {
-        this.value = FF, this.listeners.forEach((FF => {
-          FF()
+      set(II) {
+        this.value = II, this.listeners.forEach((II => {
+          II()
         }))
       }
-      subscribe(FF) {
-        return this.listeners.add(FF)
+      subscribe(II) {
+        return this.listeners.add(II)
       }
     }({
       saved: new Map,
@@ -276,53 +303,53 @@ export const modules = {
       version: 0
     });
 
-    function NF(FF, LF) {
+    function uI(II, LI) {
       const {
-        saved: yF,
-        removed: EF,
-        version: VF
-      } = HF.get(), UF = new Set(EF);
-      UF.delete(LF), HF.set({
-        saved: new Map(yF).set(FF, LF),
-        removed: UF,
-        version: VF + 1
+        saved: eI,
+        removed: AI,
+        version: XI
+      } = GI.get(), aI = new Set(AI);
+      aI.delete(LI), GI.set({
+        saved: new Map(eI).set(II, LI),
+        removed: aI,
+        version: XI + 1
       })
     }
 
-    function rF(FF) {
+    function yI(II) {
       const {
-        saved: LF,
-        removed: yF,
-        version: EF
-      } = HF.get();
-      HF.set({
-        saved: LF,
-        removed: new Set(yF).add(FF),
-        version: EF + 1
+        saved: LI,
+        removed: eI,
+        version: AI
+      } = GI.get();
+      GI.set({
+        saved: LI,
+        removed: new Set(eI).add(II),
+        version: AI + 1
       })
     }
 
-    function AF() {
-      return function(FF) {
-        const [LF, yF] = (0, UF.useState)((() => FF.get()));
-        return (0, UF.useEffect)((() => {
-          const LF = () => {
-            yF((() => FF.get()))
+    function TI() {
+      return function(II) {
+        const [LI, eI] = (0, aI.useState)((() => II.get()));
+        return (0, aI.useEffect)((() => {
+          const LI = () => {
+            eI((() => II.get()))
           };
-          return LF(), FF.subscribe(LF)
-        }), [FF]), LF
-      }(HF)
+          return LI(), II.subscribe(LI)
+        }), [II]), LI
+      }(GI)
     }
   },
-  10183: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => VF,
-      f: () => EF
+  9996: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => XI,
+      c: () => AI
     });
-    const EF = 3,
-      VF = 20
+    const AI = 3,
+      XI = 20
   },
-  10084: () => {}
+  9900: () => {}
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

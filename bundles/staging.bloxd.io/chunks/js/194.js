@@ -1,42 +1,42 @@
 export const id = 194;
 export const ids = [194];
 export const modules = {
-  10227: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      default: () => JF
+  10044: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      default: () => vI
     });
-    var EF = yF(1945),
-      VF = yF(70),
-      UF = yF(113),
-      ZF = yF(2014),
-      pF = yF(427),
-      uF = yF(430),
-      HF = yF(2484);
-    const NF = new URL(pF.j[uF.d.PRODUCTION]),
-      rF = NF.origin,
-      AF = [HF.c, ...[NF.hostname, ...uF.E].flatMap((FF => "bloxd.dev" === FF ? [FF] : [FF, `www.${FF}`]))].map((FF => `https://${FF}`));
-    var CF = yF(1343);
+    var AI = eI(1864),
+      XI = eI(73),
+      aI = eI(131),
+      KI = eI(1929),
+      SI = eI(426),
+      fI = eI(435),
+      GI = eI(2383);
+    const uI = new URL(SI.n[fI.b.PRODUCTION]),
+      yI = uI.origin,
+      TI = [GI.c, ...[uI.hostname, ...fI.H].flatMap((II => "bloxd.dev" === II ? [II] : [II, `www.${II}`]))].map((II => `https://${II}`));
+    var HI = eI(1336);
 
-    function JF() {
-      const FF = (0, ZF.s)();
-      return (0, VF.useEffect)((() => {
-        const LF = UF.currentUrl.getSearchParam("code");
-        UF.currentUrl.removeSearchParam("code"), null === LF && (console.error("No authorization code found in the URL"), window.close());
-        const yF = {
-          type: `oauth_authentication_${FF.providerName}`,
-          code: LF
+    function vI() {
+      const II = (0, KI.z)();
+      return (0, XI.useEffect)((() => {
+        const LI = aI.currentUrl.getSearchParam("code");
+        aI.currentUrl.removeSearchParam("code"), null === LI && (console.error("No authorization code found in the URL"), window.close());
+        const eI = {
+          type: `oauth_authentication_${II.providerName}`,
+          code: LI
         };
-        for (const FF of (VF = window.location.origin) === rF ? AF : [VF]) {
-          var EF;
-          null === (EF = window.opener) || void 0 === EF || EF.postMessage(yF, FF)
+        for (const II of (XI = window.location.origin) === yI ? TI : [XI]) {
+          var AI;
+          null === (AI = window.opener) || void 0 === AI || AI.postMessage(eI, II)
         }
-        var VF;
+        var XI;
         setTimeout((() => {
           window.close()
         }), 1e3)
-      })), (0, CF.jsx)("div", {
+      })), (0, HI.jsx)("div", {
         className: "AuthCallback",
-        children: (0, CF.jsx)(EF.c, {
+        children: (0, HI.jsx)(AI.e, {
           showFace: !0,
           loading: !0
         })
@@ -45,4 +45,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

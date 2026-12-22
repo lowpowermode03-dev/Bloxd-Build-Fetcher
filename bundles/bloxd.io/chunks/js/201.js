@@ -1,31 +1,31 @@
 export const id = 201;
 export const ids = [201];
 export const modules = {
-  10313: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => ZF,
-      shaderPackTextures: () => pF
+  10120: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI,
+      shaderPackTextures: () => SI
     });
-    var EF = yF(8022);
-    let VF = null,
-      UF = null;
+    var AI = eI(7931);
+    let XI = null,
+      aI = null;
 
-    function ZF() {
-      return UF ??= Promise.all([yF.e(100), yF.e(175)]).then((() => yF(43989))).then((FF => {
+    function KI() {
+      return aI ??= Promise.all([eI.e(100), eI.e(175)]).then((() => eI(43825))).then((II => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: LF,
-          textureNameToIndex: yF,
-          textureAnimationData: UF
-        } = FF;
-        return VF ??= (0, EF.m)(yF, UF, LF), VF
-      })), UF
+          FORMER_BLOCK_IMAGE_NAMES: LI,
+          textureNameToIndex: eI,
+          textureAnimationData: aI
+        } = II;
+        return XI ??= (0, AI.h)(eI, aI, LI), XI
+      })), aI
     }
 
-    function pF() {
-      if (null === VF) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return VF
+    function SI() {
+      if (null === XI) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return XI
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

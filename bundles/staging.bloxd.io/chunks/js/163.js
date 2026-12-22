@@ -1,213 +1,213 @@
 export const id = 163;
 export const ids = [163, 201];
 export const modules = {
-  10313: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => ZF,
-      shaderPackTextures: () => pF
+  10120: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI,
+      shaderPackTextures: () => SI
     });
-    var EF = yF(8022);
-    let VF = null,
-      UF = null;
+    var AI = eI(7931);
+    let XI = null,
+      aI = null;
 
-    function ZF() {
-      return UF ??= Promise.all([yF.e(100), yF.e(175)]).then((() => yF(43989))).then((FF => {
+    function KI() {
+      return aI ??= Promise.all([eI.e(100), eI.e(175)]).then((() => eI(43825))).then((II => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: LF,
-          textureNameToIndex: yF,
-          textureAnimationData: UF
-        } = FF;
-        return VF ??= (0, EF.m)(yF, UF, LF), VF
-      })), UF
+          FORMER_BLOCK_IMAGE_NAMES: LI,
+          textureNameToIndex: eI,
+          textureAnimationData: aI
+        } = II;
+        return XI ??= (0, AI.h)(eI, aI, LI), XI
+      })), aI
     }
 
-    function pF() {
-      if (null === VF) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return VF
+    function SI() {
+      if (null === XI) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return XI
     }
   },
-  8022: (FF, LF, yF) => {
-    yF.d(LF, {
-      B: () => AF,
-      e: () => pF,
-      f: () => ZF,
-      j: () => EF,
-      m: () => GF,
-      o: () => rF,
-      r: () => VF,
-      u: () => UF,
-      v: () => HF,
-      x: () => NF
+  7931: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => SI,
+      f: () => KI,
+      g: () => AI,
+      h: () => cI,
+      i: () => yI,
+      k: () => XI,
+      l: () => aI,
+      m: () => GI,
+      p: () => uI,
+      r: () => TI
     });
-    const EF = 5;
+    const AI = 5;
 
-    function VF(FF) {
-      return FF === EF
+    function XI(II) {
+      return II === AI
     }
 
-    function UF(FF) {
-      return [...FF.features]
+    function aI(II) {
+      return [...II.features]
     }
-    const ZF = 262144,
-      pF = 256,
-      uF = 256;
+    const KI = 262144,
+      SI = 256,
+      fI = 256;
 
-    function HF(FF) {
-      if ("object" !== typeof FF || null === FF || Array.isArray(FF)) return "The pack has no files.";
-      const LF = [];
-      for (const [yF, EF] of Object.entries(FF)) {
-        if ("string" !== typeof EF) return `${yF} isn't text.`;
-        LF.push({
-          path: yF,
-          source: EF
+    function GI(II) {
+      if ("object" !== typeof II || null === II || Array.isArray(II)) return "The pack has no files.";
+      const LI = [];
+      for (const [eI, AI] of Object.entries(II)) {
+        if ("string" !== typeof AI) return `${eI} isn't text.`;
+        LI.push({
+          path: eI,
+          source: AI
         })
       }
-      return LF.sort(((FF, LF) => rF(FF.path, LF.path))),
-        function(FF) {
-          if (0 === FF.length) return "The pack has no .wgsl files.";
-          if (FF.length > pF) return `The pack has more than ${pF} .wgsl files.`;
-          const LF = new Set;
+      return LI.sort(((II, LI) => yI(II.path, LI.path))),
+        function(II) {
+          if (0 === II.length) return "The pack has no .wgsl files.";
+          if (II.length > SI) return `The pack has more than ${SI} .wgsl files.`;
+          const LI = new Set;
           for (const {
-              path: yF
+              path: eI
             }
-            of FF) {
-            const FF = CF(yF);
-            if (null !== FF) return FF;
-            if (LF.has(yF)) return `The pack has two files at ${yF}.`;
-            LF.add(yF)
+            of II) {
+            const II = HI(eI);
+            if (null !== II) return II;
+            if (LI.has(eI)) return `The pack has two files at ${eI}.`;
+            LI.add(eI)
           }
-          return AF(FF) > ZF ? `The pack's .wgsl files are over ${ZF/1024} KB in total.` : null
-        }(LF) ?? LF
+          return TI(II) > KI ? `The pack's .wgsl files are over ${KI/1024} KB in total.` : null
+        }(LI) ?? LI
     }
 
-    function NF(FF) {
-      const LF = {};
-      for (const yF of FF) LF[yF.path] = yF.source;
-      return LF
+    function uI(II) {
+      const LI = {};
+      for (const eI of II) LI[eI.path] = eI.source;
+      return LI
     }
 
-    function rF(FF, LF) {
-      return FF < LF ? -1 : FF > LF ? 1 : 0
+    function yI(II, LI) {
+      return II < LI ? -1 : II > LI ? 1 : 0
     }
 
-    function AF(FF) {
-      const LF = new TextEncoder;
-      let yF = 0;
+    function TI(II) {
+      const LI = new TextEncoder;
+      let eI = 0;
       for (const {
-          source: EF
+          source: AI
         }
-        of FF) yF += LF.encode(EF).byteLength;
-      return yF
+        of II) eI += LI.encode(AI).byteLength;
+      return eI
     }
 
-    function CF(FF) {
-      if (!FF.toLowerCase().endsWith(".wgsl")) return `${FF} isn't a .wgsl file.`;
-      if (FF.length > uF) return `A file path is over ${uF} characters.`;
-      if (FF.includes("\\") || /[\u0000-\u001f]/.test(FF)) return `${FF} isn't a valid file path.`;
-      return FF.split("/").some((FF => "" === FF || "." === FF || ".." === FF)) ? `${FF} isn't a valid file path.` : null
+    function HI(II) {
+      if (!II.toLowerCase().endsWith(".wgsl")) return `${II} isn't a .wgsl file.`;
+      if (II.length > fI) return `A file path is over ${fI} characters.`;
+      if (II.includes("\\") || /[\u0000-\u001f]/.test(II)) return `${II} isn't a valid file path.`;
+      return II.split("/").some((II => "" === II || "." === II || ".." === II)) ? `${II} isn't a valid file path.` : null
     }
-    const JF = /^(.*)\[rot\[([1-4])$/;
+    const vI = /^(.*)\[rot\[([1-4])$/;
 
-    function GF(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const EF = new Map;
-      LF.forEach(((FF, LF) => {
+    function cI(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const AI = new Map;
+      LI.forEach(((II, LI) => {
         let {
-          numAnimStates: yF,
-          animStartIdx: VF
-        } = FF;
-        for (let UF = 1; UF < yF; UF++) EF.set(VF + UF - 1, LF)
+          numAnimStates: eI,
+          animStartIdx: XI
+        } = II;
+        for (let aI = 1; aI < eI; aI++) AI.set(XI + aI - 1, LI)
       }));
-      const VF = Object.entries(FF),
-        UF = new Map;
-      for (const [GF, eF] of VF) {
-        const FF = JF.exec(GF);
-        "1" === FF?.[2] && UF.set(FF[1], eF + 1)
+      const XI = Object.entries(II),
+        aI = new Map;
+      for (const [cI, JI] of XI) {
+        const II = vI.exec(cI);
+        "1" === II?.[2] && aI.set(II[1], JI + 1)
       }
-      const ZF = FF => {
-          const LF = JF.exec(FF);
-          return LF && UF.has(LF[1]) ? {
-            root: LF[1],
-            rotation: Number(LF[2]) - 1
+      const KI = II => {
+          const LI = vI.exec(II);
+          return LI && aI.has(LI[1]) ? {
+            root: LI[1],
+            rotation: Number(LI[2]) - 1
           } : null
         },
-        pF = new Set(VF.map((FF => {
-          let [LF] = FF;
-          return ZF(LF)?.root ?? LF
+        SI = new Set(XI.map((II => {
+          let [LI] = II;
+          return KI(LI)?.root ?? LI
         }))),
-        uF = (FF, yF) => {
-          const EF = FF.replace(/_?0$/, "");
-          return (LF[yF]?.numAnimStates ?? 0) > 1 && !pF.has(EF) ? EF : FF
+        fI = (II, eI) => {
+          const AI = II.replace(/_?0$/, "");
+          return (LI[eI]?.numAnimStates ?? 0) > 1 && !SI.has(AI) ? AI : II
         },
-        HF = new Map;
-      for (const [JF, GF] of VF) HF.set(GF, uF(ZF(JF)?.root ?? JF, GF));
-      const NF = VF.reduce(((FF, LF) => {
-          let [, yF] = LF;
-          return Math.max(FF, yF + 1)
+        GI = new Map;
+      for (const [vI, cI] of XI) GI.set(cI, fI(KI(vI)?.root ?? vI, cI));
+      const uI = XI.reduce(((II, LI) => {
+          let [, eI] = LI;
+          return Math.max(II, eI + 1)
         }), 0),
-        rF = Array.from({
-          length: NF
-        }, ((FF, LF) => ({
-          id: LF + 1,
+        yI = Array.from({
+          length: uI
+        }, ((II, LI) => ({
+          id: LI + 1,
           rotation: 0
         }))),
-        AF = new Map,
-        CF = new Map;
-      for (const [JF, GF] of VF) {
-        const FF = ZF(JF),
-          LF = EF.get(GF);
-        if (void 0 !== LF) {
-          const yF = HF.get(LF);
-          CF.set(JF, {
-            name: JF,
-            texture: yF,
+        TI = new Map,
+        HI = new Map;
+      for (const [vI, cI] of XI) {
+        const II = KI(vI),
+          LI = AI.get(cI);
+        if (void 0 !== LI) {
+          const eI = GI.get(LI);
+          HI.set(vI, {
+            name: vI,
+            texture: eI,
             kind: "frame"
-          }), FF && !CF.has(FF.root) && CF.set(FF.root, {
-            name: FF.root,
-            texture: yF,
+          }), II && !HI.has(II.root) && HI.set(II.root, {
+            name: II.root,
+            texture: eI,
             kind: "frame"
           });
           continue
         }
-        const yF = HF.get(GF),
-          VF = FF?.root ?? JF;
-        if (yF !== VF && CF.set(VF, {
-            name: VF,
-            texture: yF,
+        const eI = GI.get(cI),
+          XI = II?.root ?? vI;
+        if (eI !== XI && HI.set(XI, {
+            name: XI,
+            texture: eI,
             kind: "frame"
-          }), FF) {
-          const LF = UF.get(FF.root);
-          rF[GF] = {
-            id: LF,
-            rotation: FF.rotation
-          }, AF.set(yF, LF), CF.set(JF, {
-            name: JF,
-            texture: yF,
+          }), II) {
+          const LI = aI.get(II.root);
+          yI[cI] = {
+            id: LI,
+            rotation: II.rotation
+          }, TI.set(eI, LI), HI.set(vI, {
+            name: vI,
+            texture: eI,
             kind: "rotation"
           })
-        } else AF.set(yF, GF + 1)
+        } else TI.set(eI, cI + 1)
       }
-      for (const JF of AF.keys()) CF.delete(JF);
-      for (const [JF, GF] of yF) {
-        const FF = AF.get(GF);
-        void 0 === FF || AF.has(JF) || (AF.set(JF, FF), CF.delete(JF))
+      for (const vI of TI.keys()) HI.delete(vI);
+      for (const [vI, cI] of eI) {
+        const II = TI.get(cI);
+        void 0 === II || TI.has(vI) || (TI.set(vI, II), HI.delete(vI))
       }
       return {
-        named: [...AF].sort(((FF, LF) => {
-          let [yF] = FF, [EF] = LF;
-          return yF < EF ? -1 : yF > EF ? 1 : 0
-        })).map((FF => {
-          let [LF, yF] = FF;
+        named: [...TI].sort(((II, LI) => {
+          let [eI] = II, [AI] = LI;
+          return eI < AI ? -1 : eI > AI ? 1 : 0
+        })).map((II => {
+          let [LI, eI] = II;
           return {
-            name: LF,
-            id: yF
+            name: LI,
+            id: eI
           }
         })),
-        aliases: [...CF.values()],
-        layers: rF
+        aliases: [...HI.values()],
+        layers: yI
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

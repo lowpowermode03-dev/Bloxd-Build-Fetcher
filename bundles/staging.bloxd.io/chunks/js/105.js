@@ -1,230 +1,230 @@
 export const id = 105;
 export const ids = [105, 281, 282];
 export const modules = {
-  39276: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => uF,
-      d: () => ZF,
-      f: () => pF,
-      j: () => UF
+  39178: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => fI,
+      h: () => KI,
+      l: () => SI,
+      m: () => aI
     });
-    var EF = yF(439),
-      VF = yF(39278);
+    var AI = eI(441),
+      XI = eI(39186);
 
-    function UF(FF) {
-      return Object.entries(FF).sort(((FF, LF) => LF[1] - FF[1]))
+    function aI(II) {
+      return Object.entries(II).sort(((II, LI) => LI[1] - II[1]))
     }
 
-    function ZF(FF, LF) {
-      var yF, EF;
-      return null !== (yF = null === LF || void 0 === LF || null === (EF = LF[FF]) || void 0 === EF ? void 0 : EF.icon) && void 0 !== yF ? yF : `${FF} Enchantment`
+    function KI(II, LI) {
+      var eI, AI;
+      return null !== (eI = null === LI || void 0 === LI || null === (AI = LI[II]) || void 0 === AI ? void 0 : AI.icon) && void 0 !== eI ? eI : `${II} Enchantment`
     }
 
-    function pF(FF, LF) {
-      var yF;
-      return `${FF}\xa0${null!==(yF=(0,EF.B)(LF))&&void 0!==yF?yF:LF}`
+    function SI(II, LI) {
+      var eI;
+      return `${II}\xa0${null!==(eI=(0,AI.G)(LI))&&void 0!==eI?eI:LI}`
     }
 
-    function uF(FF, LF, yF) {
-      const uF = UF(LF),
-        HF = (0, EF.kb)(FF);
-      HF.push(FF ? "\n\n" : "\n");
-      for (const [EF, VF] of uF) HF.push({
-        icon: ZF(EF, yF),
+    function fI(II, LI, eI) {
+      const fI = aI(LI),
+        GI = (0, AI.ob)(II);
+      GI.push(II ? "\n\n" : "\n");
+      for (const [AI, XI] of fI) GI.push({
+        icon: KI(AI, eI),
         style: {
           fontSize: "1.5rem"
         }
-      }), HF.push({
-        str: `${pF(EF,VF)}\n`
+      }), GI.push({
+        str: `${SI(AI,XI)}\n`
       });
-      HF.push({
+      GI.push({
         str: "\n"
       });
-      for (const [EF, UF] of uF) {
-        var NF, rF;
-        const FF = ZF(EF, yF),
-          LF = null !== (NF = null === yF || void 0 === yF || null === (rF = yF[EF]) || void 0 === rF ? void 0 : rF.description) && void 0 !== NF ? NF : (0, VF.h)(EF);
-        HF.push({
-          icon: FF,
+      for (const [AI, aI] of fI) {
+        var uI, yI;
+        const II = KI(AI, eI),
+          LI = null !== (uI = null === eI || void 0 === eI || null === (yI = eI[AI]) || void 0 === yI ? void 0 : yI.description) && void 0 !== uI ? uI : (0, XI.d)(AI);
+        GI.push({
+          icon: II,
           style: {
             fontSize: "1.25rem",
             opacity: .75
           }
-        }), HF.push({
-          str: LF,
+        }), GI.push({
+          str: LI,
           style: {
             fontSize: "0.8em",
             fontWeight: "normal",
             opacity: .75
           }
-        }), HF.push({
+        }), GI.push({
           str: "\n"
         })
       }
-      return HF
+      return GI
     }
   },
-  39350: (FF, LF, yF) => {
-    yF.d(LF, {
-      B: () => vF,
-      b: () => GF,
-      e: () => rF,
-      i: () => AF,
-      l: () => NF,
-      o: () => bF,
-      r: () => JF,
-      v: () => CF,
-      x: () => eF
+  39241: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => cI,
+      f: () => yI,
+      j: () => TI,
+      n: () => uI,
+      o: () => BI,
+      r: () => vI,
+      s: () => HI,
+      u: () => JI,
+      v: () => hI
     });
-    var EF = yF(691),
-      VF = yF(727),
-      UF = yF(3302),
-      ZF = yF(4955),
-      pF = yF(39353),
-      uF = yF(6440);
-    const HF = 420,
-      NF = 200,
-      rF = .146,
-      AF = 16;
+    var AI = eI(716),
+      XI = eI(757),
+      aI = eI(3200),
+      KI = eI(4887),
+      SI = eI(39243),
+      fI = eI(6305);
+    const GI = 420,
+      uI = 200,
+      yI = .146,
+      TI = 16;
 
-    function CF(FF, LF) {
-      const yF = (FF - 2 * AF) / uF.b,
-        EF = Math.floor(Math.min(LF, HF, yF));
-      return EF >= NF ? EF : 0
+    function HI(II, LI) {
+      const eI = (II - 2 * TI) / fI.c,
+        AI = Math.floor(Math.min(LI, GI, eI));
+      return AI >= uI ? AI : 0
     }
 
-    function JF(FF, LF) {
-      const yF = FF.slice(-EF.b.length),
-        VF = new Uint32Array(EF.b.length);
-      for (let ZF = 0; ZF < EF.b.length; ZF++) {
-        var UF;
-        const FF = null !== (UF = yF[ZF]) && void 0 !== UF ? UF : null,
-          EF = null === FF ? void 0 : LF(FF.name);
-        void 0 !== EF && (VF[ZF] = EF | QF(FF) << 16)
+    function vI(II, LI) {
+      const eI = II.slice(-AI.c.length),
+        XI = new Uint32Array(AI.c.length);
+      for (let KI = 0; KI < AI.c.length; KI++) {
+        var aI;
+        const II = null !== (aI = eI[KI]) && void 0 !== aI ? aI : null,
+          AI = null === II ? void 0 : LI(II.name);
+        void 0 !== AI && (XI[KI] = AI | pI(II) << 16)
       }
-      return VF
+      return XI
     }
-    const GF = 15;
+    const cI = 15;
 
-    function eF(FF, LF, yF) {
-      return yF || !FF && !LF ? "still" : FF && LF ? "glint_animated" : FF ? "glint" : "animated"
-    }
-
-    function bF(FF) {
-      return FF.some((FF => FF >>> 16 > 0))
+    function JI(II, LI, eI) {
+      return eI || !II && !LI ? "still" : II && LI ? "glint_animated" : II ? "glint" : "animated"
     }
 
-    function vF(FF) {
-      const LF = void 0 !== FF.pet && null !== (0, pF.i)(FF.pet),
-        yF = void 0 !== FF.aura && null !== (0, pF.f)(FF.aura);
-      return !(!LF && !yF) || VF.r.some((LF => {
-        var yF, EF;
-        const VF = FF[LF],
-          pF = void 0 === VF || null === (yF = (0, UF.g)(LF, VF)) || void 0 === yF ? void 0 : yF.attachments;
-        return null !== (EF = null === pF || void 0 === pF ? void 0 : pF.some((FF => {
-          var LF;
-          return void 0 !== FF.animation || void 0 !== (0, ZF.b)(null !== (LF = FF.texture) && void 0 !== LF ? LF : FF.modelGlb)
-        }))) && void 0 !== EF && EF
+    function BI(II) {
+      return II.some((II => II >>> 16 > 0))
+    }
+
+    function hI(II) {
+      const LI = void 0 !== II.pet && null !== (0, SI.h)(II.pet),
+        eI = void 0 !== II.aura && null !== (0, SI.f)(II.aura);
+      return !(!LI && !eI) || XI.r.some((LI => {
+        var eI, AI;
+        const XI = II[LI],
+          SI = void 0 === XI || null === (eI = (0, aI.j)(LI, XI)) || void 0 === eI ? void 0 : eI.attachments;
+        return null !== (AI = null === SI || void 0 === SI ? void 0 : SI.some((II => {
+          var LI;
+          return void 0 !== II.animation || void 0 !== (0, KI.c)(null !== (LI = II.texture) && void 0 !== LI ? LI : II.modelGlb)
+        }))) && void 0 !== AI && AI
       }))
     }
 
-    function QF(FF) {
-      var LF, yF;
-      const EF = null === FF || void 0 === FF || null === (LF = FF.attributes) || void 0 === LF || null === (yF = LF.customAttributes) || void 0 === yF ? void 0 : yF.enchantmentTier,
-        VF = "string" === typeof EF ? /^Tier ([1-5])$/.exec(EF) : null;
-      return null === VF ? 0 : Number(VF[1])
+    function pI(II) {
+      var LI, eI;
+      const AI = null === II || void 0 === II || null === (LI = II.attributes) || void 0 === LI || null === (eI = LI.customAttributes) || void 0 === eI ? void 0 : eI.enchantmentTier,
+        XI = "string" === typeof AI ? /^Tier ([1-5])$/.exec(AI) : null;
+      return null === XI ? 0 : Number(XI[1])
     }
   },
-  39287: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => AF,
-      e: () => wF,
-      f: () => QF,
-      j: () => NF,
-      k: () => MF,
-      n: () => CF,
-      q: () => GF,
-      u: () => vF,
-      v: () => rF,
-      y: () => JF
+  39190: (II, LI, eI) => {
+    eI.d(LI, {
+      A: () => vI,
+      e: () => TI,
+      h: () => dI,
+      i: () => pI,
+      j: () => uI,
+      n: () => zI,
+      r: () => HI,
+      t: () => cI,
+      u: () => hI,
+      y: () => yI
     });
-    var EF = yF(691),
-      VF = yF(430),
-      UF = yF(698),
-      ZF = yF(439),
-      pF = yF(3877),
-      uF = yF(39290),
-      HF = yF(39276);
+    var AI = eI(716),
+      XI = eI(435),
+      aI = eI(725),
+      KI = eI(441),
+      SI = eI(3823),
+      fI = eI(39195),
+      GI = eI(39178);
 
-    function NF(FF, LF) {
-      var yF;
+    function uI(II, LI) {
+      var eI;
       let {
-        player: EF,
-        chestOrCreative: VF
-      } = FF;
-      var UF;
-      return LF < EF.length ? null !== (UF = EF[LF]) && void 0 !== UF ? UF : null : null !== (yF = VF[LF - EF.length]) && void 0 !== yF ? yF : null
+        player: AI,
+        chestOrCreative: XI
+      } = II;
+      var aI;
+      return LI < AI.length ? null !== (aI = AI[LI]) && void 0 !== aI ? aI : null : null !== (eI = XI[LI - AI.length]) && void 0 !== eI ? eI : null
     }
 
-    function rF(FF, LF) {
-      var yF, VF;
-      const UF = FF.player.length;
-      if (LF >= UF || !FF.chest) return [0, UF - EF.b.length];
-      const [ZF, pF] = null !== (yF = null === (VF = (0, uF.d)(FF.chest.type)) || void 0 === VF ? void 0 : VF.quickMoveRange) && void 0 !== yF ? yF : [0, FF.chest.numSlots];
-      return [UF + ZF, UF + pF]
+    function yI(II, LI) {
+      var eI, XI;
+      const aI = II.player.length;
+      if (LI >= aI || !II.chest) return [0, aI - AI.c.length];
+      const [KI, SI] = null !== (eI = null === (XI = (0, fI.c)(II.chest.type)) || void 0 === XI ? void 0 : XI.quickMoveRange) && void 0 !== eI ? eI : [0, II.chest.numSlots];
+      return [aI + KI, aI + SI]
     }
 
-    function AF(FF) {
-      var LF;
-      return null !== (LF = FF.amount) && void 0 !== LF ? LF : 0
+    function TI(II) {
+      var LI;
+      return null !== (LI = II.amount) && void 0 !== LI ? LI : 0
     }
 
-    function CF(FF) {
-      return 0 === FF.button || void 0 === FF.button
+    function HI(II) {
+      return 0 === II.button || void 0 === II.button
     }
 
-    function JF(FF) {
-      return !!FF.shiftKey
+    function vI(II) {
+      return !!II.shiftKey
     }
 
-    function GF(FF) {
-      return "touches" in FF || "touch" === FF.pointerType || "pen" === FF.pointerType
+    function cI(II) {
+      return "touches" in II || "touch" === II.pointerType || "pen" === II.pointerType
     }
-    const eF = new Set,
-      bF = 50;
+    const JI = new Set,
+      BI = 50;
 
-    function vF(FF, LF) {
-      var yF;
-      const EF = null === (yF = FF[LF]) || void 0 === yF ? void 0 : yF.displayName;
-      return (0, UF.J)(EF) ? "string" !== typeof LF ? "" : (!eF.has(LF) && eF.size < bF && (eF.add(LF), console.warn(`No item called "${LF}", so its hover shows the name as given`)), LF) : EF
+    function hI(II, LI) {
+      var eI;
+      const AI = null === (eI = II[LI]) || void 0 === eI ? void 0 : eI.displayName;
+      return (0, aI.G)(AI) ? "string" !== typeof LI ? "" : (!JI.has(LI) && JI.size < BI && (JI.add(LI), console.warn(`No item called "${LI}", so its hover shows the name as given`)), LI) : AI
     }
 
-    function QF(FF, LF, yF) {
-      var EF, uF, NF, rF, AF, CF, JF, GF, eF, bF, QF, MF, wF, aF;
-      const RF = FF.attributes,
-        qF = null !== (EF = null === (uF = LF[FF.name]) || void 0 === uF ? void 0 : uF.rootName) && void 0 !== EF ? EF : FF.name,
-        gF = null !== (NF = null !== (rF = RF.customDisplayName) && void 0 !== rF ? rF : null === (AF = LF[FF.name]) || void 0 === AF ? void 0 : AF.displayName) && void 0 !== NF ? NF : vF(LF, qF);
-      let fF = gF;
-      const tF = null === (CF = RF.customAttributes) || void 0 === CF ? void 0 : CF.enchantmentTier;
-      tF && (fF = (0, ZF.kb)(gF, {
-        colour: ZF.fb[tF]
+    function pI(II, LI, eI) {
+      var AI, fI, uI, yI, TI, HI, vI, cI, JI, BI, pI, zI, dI, CI;
+      const wI = II.attributes,
+        mI = null !== (AI = null === (fI = LI[II.name]) || void 0 === fI ? void 0 : fI.rootName) && void 0 !== AI ? AI : II.name,
+        UI = null !== (uI = null !== (yI = wI.customDisplayName) && void 0 !== yI ? yI : null === (TI = LI[II.name]) || void 0 === TI ? void 0 : TI.displayName) && void 0 !== uI ? uI : hI(LI, mI);
+      let sI = UI;
+      const WI = null === (HI = wI.customAttributes) || void 0 === HI ? void 0 : HI.enchantmentTier;
+      WI && (sI = (0, KI.ob)(UI, {
+        colour: KI.gb[WI]
       }));
-      const XF = null !== (JF = null !== (GF = null !== (eF = function(FF, LF) {
-        var yF;
-        if (void 0 === FF || null !== (yF = LF.customAttributes) && void 0 !== yF && yF.author) return FF;
-        const EF = (0, VF.Bc)(FF);
-        return EF.every((FF => "string" === typeof FF)) ? FF : EF.map((FF => "string" === typeof FF ? FF : {
-          icon: FF.icon,
+      const FI = null !== (vI = null !== (cI = null !== (JI = function(II, LI) {
+        var eI;
+        if (void 0 === II || null !== (eI = LI.customAttributes) && void 0 !== eI && eI.author) return II;
+        const AI = (0, XI.Oc)(II);
+        return AI.every((II => "string" === typeof II)) ? II : AI.map((II => "string" === typeof II ? II : {
+          icon: II.icon,
           style: {
             fontSize: "1.5em"
           }
         }))
-      }(RF.customDescription, RF)) && void 0 !== eF ? eF : null === (bF = LF[FF.name]) || void 0 === bF ? void 0 : bF.description) && void 0 !== GF ? GF : null === (QF = LF[qF]) || void 0 === QF ? void 0 : QF.description) && void 0 !== JF ? JF : "";
-      let kF = XF;
-      if (null !== (MF = RF.customAttributes) && void 0 !== MF && MF.enchantments) kF = (0, HF.b)(XF, RF.customAttributes.enchantments, RF.customAttributes.enchantmentData);
-      else if (yF[qF]) kF = (0, ZF.kb)(XF), kF.push({
+      }(wI.customDescription, wI)) && void 0 !== JI ? JI : null === (BI = LI[II.name]) || void 0 === BI ? void 0 : BI.description) && void 0 !== cI ? cI : null === (pI = LI[mI]) || void 0 === pI ? void 0 : pI.description) && void 0 !== vI ? vI : "";
+      let lI = FI;
+      if (null !== (zI = wI.customAttributes) && void 0 !== zI && zI.enchantments) lI = (0, GI.e)(FI, wI.customAttributes.enchantments, wI.customAttributes.enchantmentData);
+      else if (eI[mI]) lI = (0, KI.ob)(FI), lI.push({
         str: "\n"
-      }), kF.push({
+      }), lI.push({
         str: "Enchantable",
         style: {
           fontSize: "0.8em",
@@ -232,1022 +232,1022 @@ export const modules = {
           opacity: .75
         }
       });
-      else if (null !== (wF = RF.customAttributes) && void 0 !== wF && wF.mobSettings) {
-        var PF, nF;
-        const FF = RF.customAttributes.mobSettings;
-        var IF, DF;
-        if (kF = [], (0, UF.J)(RF.customAttributes.health) || (kF.push({
+      else if (null !== (dI = wI.customAttributes) && void 0 !== dI && dI.mobSettings) {
+        var nI, DI;
+        const II = wI.customAttributes.mobSettings;
+        var OI, MI;
+        if (lI = [], (0, aI.G)(wI.customAttributes.health) || (lI.push({
             str: "\n"
-          }), kF.push({
+          }), lI.push({
             icon: "Health",
             style: {
               fontSize: "1.5em"
             }
-          }), kF.push({
+          }), lI.push({
             str: " "
-          }), kF.push({
-            str: RF.customAttributes.health.toString()
-          }), (0, UF.J)(FF.maxHealth) || (kF.push({
+          }), lI.push({
+            str: wI.customAttributes.health.toString()
+          }), (0, aI.G)(II.maxHealth) || (lI.push({
             str: "/"
-          }), kF.push({
-            str: FF.maxHealth.toString()
-          }))), !(0, UF.J)(FF.attackDamage) && FF.attackDamage > 0 && (kF.push({
+          }), lI.push({
+            str: II.maxHealth.toString()
+          }))), !(0, aI.G)(II.attackDamage) && II.attackDamage > 0 && (lI.push({
             str: "\n"
-          }), kF.push({
+          }), lI.push({
             icon: "Iron Sword",
             style: {
               fontSize: "1.5em"
             }
-          }), kF.push({
+          }), lI.push({
             str: " "
-          }), kF.push({
-            str: FF.attackDamage.toString()
-          })), !(0, UF.J)(FF.secondaryAttackDamage) && FF.secondaryAttackDamage > 0 && (kF.push({
+          }), lI.push({
+            str: II.attackDamage.toString()
+          })), !(0, aI.G)(II.secondaryAttackDamage) && II.secondaryAttackDamage > 0 && (lI.push({
             str: "\n"
-          }), kF.push({
+          }), lI.push({
             icon: "Stone Crossbow",
             style: {
               fontSize: "1.5em"
             }
-          }), kF.push({
+          }), lI.push({
             str: " "
-          }), kF.push({
-            str: FF.secondaryAttackDamage.toString()
-          })), (0, UF.J)(FF.baseRunningSpeed) || (kF.push({
+          }), lI.push({
+            str: II.secondaryAttackDamage.toString()
+          })), (0, aI.G)(II.baseRunningSpeed) || (lI.push({
             str: "\n"
-          }), kF.push({
+          }), lI.push({
             icon: "Speed",
             style: {
               fontSize: "1.5em"
             }
-          }), kF.push({
+          }), lI.push({
             str: " "
-          }), kF.push({
-            str: FF.baseRunningSpeed.toFixed(2)
-          })), "Saddled" === FF.metaInfo) kF.push({
+          }), lI.push({
+            str: II.baseRunningSpeed.toFixed(2)
+          })), "Saddled" === II.metaInfo) lI.push({
           str: "\n"
-        }), kF.push({
+        }), lI.push({
           str: {
             translationKey: "general:has"
           }
-        }), kF.push({
+        }), lI.push({
           str: " "
-        }), kF.push({
-          icon: null !== (IF = null === (DF = FF.tameInfo) || void 0 === DF ? void 0 : DF.saddleItemName) && void 0 !== IF ? IF : "Saddle",
+        }), lI.push({
+          icon: null !== (OI = null === (MI = II.tameInfo) || void 0 === MI ? void 0 : MI.saddleItemName) && void 0 !== OI ? OI : "Saddle",
           style: {
             fontSize: "1.5em"
           }
         });
-        if (kF.push({
+        if (lI.push({
             str: "\n"
-          }), kF.push({
+          }), lI.push({
             str: "\n"
-          }), FF.petInfo && null !== (PF = FF.tameInfo) && void 0 !== PF && PF.supportsFriendship) {
-          const LF = pF.b.getIconsFromFriendshipPoints(FF.petInfo.friendshipPoints);
-          for (const FF of LF) kF.push({
-            icon: FF,
+          }), II.petInfo && null !== (nI = II.tameInfo) && void 0 !== nI && nI.supportsFriendship) {
+          const LI = SI.e.getIconsFromFriendshipPoints(II.petInfo.friendshipPoints);
+          for (const II of LI) lI.push({
+            icon: II,
             style: {
               fontSize: "1.5em"
             }
           });
-          kF.push({
+          lI.push({
             str: "\n"
           });
-          const yF = pF.b.getMobHungerLevel(FF.petInfo.lastFedAt);
-          for (const FF of pF.b.hungerLevelIcons[yF]) kF.push({
-            icon: FF,
+          const eI = SI.e.getMobHungerLevel(II.petInfo.lastFedAt);
+          for (const II of SI.e.hungerLevelIcons[eI]) lI.push({
+            icon: II,
             style: {
               fontSize: "1.5em"
             }
           });
-          kF.push({
+          lI.push({
             str: " "
-          }), kF.push({
-            str: pF.b.hungerLevelTranslations[yF],
+          }), lI.push({
+            str: SI.e.hungerLevelTranslations[eI],
             style: {
               fontWeight: "bolder"
             }
           })
         }
-        if (FF.tameInfo && null !== (nF = FF.tameInfo) && void 0 !== nF && nF.supportsFriendship) {
-          var WF, KF;
-          let LF = null !== (WF = FF.tameInfo.likedFoods) && void 0 !== WF ? WF : [];
-          kF.push({
+        if (II.tameInfo && null !== (DI = II.tameInfo) && void 0 !== DI && DI.supportsFriendship) {
+          var NI, ZI;
+          let LI = null !== (NI = II.tameInfo.likedFoods) && void 0 !== NI ? NI : [];
+          lI.push({
             str: "\n"
-          }), kF.push({
+          }), lI.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: pF.b.feedTextColours[pF.b.MobFoodType.Superliked]
+              color: SI.e.feedTextColours[SI.e.MobFoodType.Superliked]
             }
-          }), kF.push({
+          }), lI.push({
             str: " "
-          }), null !== (KF = FF.petInfo) && void 0 !== KF && KF.superlikedFoodKnown ? (kF.push({
-            icon: FF.petInfo.superlikedFood,
+          }), null !== (ZI = II.petInfo) && void 0 !== ZI && ZI.superlikedFoodKnown ? (lI.push({
+            icon: II.petInfo.superlikedFood,
             style: {
               fontSize: "1.5em"
             }
-          }), LF = LF.filter((LF => LF !== FF.petInfo.superlikedFood))) : kF.push({
+          }), LI = LI.filter((LI => LI !== II.petInfo.superlikedFood))) : lI.push({
             icon: "Question Mark",
             style: {
               fontSize: "1.5em"
             }
-          }), kF.push({
+          }), lI.push({
             str: "\n"
-          }), kF.push({
+          }), lI.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: pF.b.feedTextColours[pF.b.MobFoodType.Liked]
+              color: SI.e.feedTextColours[SI.e.MobFoodType.Liked]
             }
-          }), kF.push({
+          }), lI.push({
             str: " "
           });
-          for (const FF of LF) kF.push({
-            icon: FF,
+          for (const II of LI) lI.push({
+            icon: II,
             style: {
               fontSize: "1.5em"
             }
           });
-          kF.push({
+          lI.push({
             str: "\n"
-          }), kF.push({
+          }), lI.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: pF.b.feedTextColours[pF.b.MobFoodType.Neutral]
+              color: SI.e.feedTextColours[SI.e.MobFoodType.Neutral]
             }
-          }), kF.push({
+          }), lI.push({
             str: " "
           });
-          for (const yF of null !== (cF = FF.tameInfo.neutralFoods) && void 0 !== cF ? cF : []) {
-            var cF;
-            kF.push({
-              icon: yF,
+          for (const eI of null !== (jI = II.tameInfo.neutralFoods) && void 0 !== jI ? jI : []) {
+            var jI;
+            lI.push({
+              icon: eI,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
-          kF.push({
+          lI.push({
             str: "\n"
-          }), kF.push({
+          }), lI.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: pF.b.feedTextColours[pF.b.MobFoodType.Disliked]
+              color: SI.e.feedTextColours[SI.e.MobFoodType.Disliked]
             }
-          }), kF.push({
+          }), lI.push({
             str: " "
           });
-          for (const yF of null !== (mF = FF.tameInfo.dislikedFoods) && void 0 !== mF ? mF : []) {
-            var mF;
-            kF.push({
-              icon: yF,
+          for (const eI of null !== (QI = II.tameInfo.dislikedFoods) && void 0 !== QI ? QI : []) {
+            var QI;
+            lI.push({
+              icon: eI,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
         }
-        kF.length > 0 ? (kF.shift(), kF.unshift(...(0, ZF.kb)(XF))) : kF = (0, ZF.kb)(XF)
+        lI.length > 0 ? (lI.shift(), lI.unshift(...(0, KI.ob)(FI))) : lI = (0, KI.ob)(FI)
       }
       return {
-        name: fF,
-        desc: kF,
-        fontStyle: null !== (aF = RF.customAttributes) && void 0 !== aF && aF.author ? "italic" : "normal"
+        name: sI,
+        desc: lI,
+        fontStyle: null !== (CI = wI.customAttributes) && void 0 !== CI && CI.author ? "italic" : "normal"
       }
     }
 
-    function MF(FF, LF, yF, EF) {
-      const VF = NF(FF, yF),
-        UF = NF(FF, EF);
-      if (!VF) return !1;
-      const ZF = LF[VF.name].armourReduction,
-        pF = LF[UF.name].armourReduction;
-      if (pF === ZF) {
-        var uF, HF, rF, AF;
-        const FF = null !== (uF = null === (HF = VF.attributes.customAttributes) || void 0 === HF ? void 0 : HF.enchantmentTier) && void 0 !== uF ? uF : "Tier 0",
-          LF = null !== (rF = null === (AF = UF.attributes.customAttributes) || void 0 === AF ? void 0 : AF.enchantmentTier) && void 0 !== rF ? rF : "Tier 0";
-        return parseInt(FF.replace("Tier ", "")) >= parseInt(LF.replace("Tier ", ""))
+    function zI(II, LI, eI, AI) {
+      const XI = uI(II, eI),
+        aI = uI(II, AI);
+      if (!XI) return !1;
+      const KI = LI[XI.name].armourReduction,
+        SI = LI[aI.name].armourReduction;
+      if (SI === KI) {
+        var fI, GI, yI, TI;
+        const II = null !== (fI = null === (GI = XI.attributes.customAttributes) || void 0 === GI ? void 0 : GI.enchantmentTier) && void 0 !== fI ? fI : "Tier 0",
+          LI = null !== (yI = null === (TI = aI.attributes.customAttributes) || void 0 === TI ? void 0 : TI.enchantmentTier) && void 0 !== yI ? yI : "Tier 0";
+        return parseInt(II.replace("Tier ", "")) >= parseInt(LI.replace("Tier ", ""))
       }
-      return ZF > pF
+      return KI > SI
     }
 
-    function wF(FF) {
-      let LF;
-      if ("number" === typeof FF) {
-        const yF = document.querySelector(`[data-inven-idx="${FF}"]`);
-        if (!yF) return null;
-        LF = yF.getBoundingClientRect()
-      } else LF = FF.getBoundingClientRect();
+    function dI(II) {
+      let LI;
+      if ("number" === typeof II) {
+        const eI = document.querySelector(`[data-inven-idx="${II}"]`);
+        if (!eI) return null;
+        LI = eI.getBoundingClientRect()
+      } else LI = II.getBoundingClientRect();
       return {
-        x: LF.left + LF.width / 2,
-        y: LF.top + LF.height / 2
+        x: LI.left + LI.width / 2,
+        y: LI.top + LI.height / 2
       }
     }
   },
-  39152: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => CF,
-      f: () => JF,
-      g: () => GF
+  39065: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => HI,
+      e: () => vI,
+      i: () => cI
     });
-    var EF = yF(1546),
-      VF = yF(70),
-      UF = yF(39160),
-      ZF = yF(1750),
-      pF = yF(6983),
-      uF = yF(4158),
-      HF = yF(104),
-      NF = yF(2687),
-      rF = yF(1945),
-      AF = yF(1343);
+    var AI = eI(1533),
+      XI = eI(73),
+      aI = eI(39069),
+      KI = eI(1702),
+      SI = eI(6828),
+      fI = eI(4075),
+      GI = eI(121),
+      uI = eI(2593),
+      yI = eI(1864),
+      TI = eI(1336);
 
-    function CF(FF) {
+    function HI(II) {
       let {
-        show: LF,
-        onClose: yF
-      } = FF;
+        show: LI,
+        onClose: eI
+      } = II;
       const {
-        requestedGameNameWithVariation: VF,
-        lobbyName: UF,
-        shownLobbyName: ZF
-      } = (0, NF.i)("connectedGame"), CF = (0, uF.b)(VF, UF, !1);
-      return HF.featureFlags.canUseInviteLinks && (0, AF.jsx)(pF.c, {
+        requestedGameNameWithVariation: XI,
+        lobbyName: aI,
+        shownLobbyName: KI
+      } = (0, uI.m)("connectedGame"), HI = (0, fI.e)(XI, aI, !1);
+      return GI.featureFlags.canUseInviteLinks && (0, TI.jsx)(SI.b, {
         className: "InviteLinkBoxBackgroundScreen",
-        show: LF,
-        close: yF,
+        show: LI,
+        close: eI,
         padShowsHud: !0,
         togglePointerLock: !1,
         globallyUniqueKey: "InviteLinkBox",
         doGameplayStartStopOnShow: !0,
-        children: (0, AF.jsxs)(EF.d, {
+        children: (0, TI.jsxs)(AI.b, {
           level: 3,
           surface: "page",
           className: "InviteLinkBox AnimFadeInScaleUp",
-          children: [(0, AF.jsx)("div", {
+          children: [(0, TI.jsx)("div", {
             className: "InviteLinkBoxHeader SmallTextBold",
             children: "Invite Friends"
-          }), (0, AF.jsxs)("div", {
+          }), (0, TI.jsxs)("div", {
             className: "InviteLinkBoxDescription SmallTextLight",
-            children: [(0, AF.jsx)("div", {
+            children: [(0, TI.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: '"Join Lobby Name" Button Info'
-            }), "Game: ", null === CF ? (0, AF.jsx)(rF.c, {}) : CF, (0, AF.jsx)("br", {}), "Lobby Name: ", ZF, (0, AF.jsx)("br", {}), (0, AF.jsx)("br", {}), (0, AF.jsx)("br", {}), (0, AF.jsx)("div", {
+            }), "Game: ", null === HI ? (0, TI.jsx)(yI.e, {}) : HI, (0, TI.jsx)("br", {}), "Lobby Name: ", KI, (0, TI.jsx)("br", {}), (0, TI.jsx)("br", {}), (0, TI.jsx)("br", {}), (0, TI.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: "Link"
             })]
-          }), (0, AF.jsx)(JF, {})]
+          }), (0, TI.jsx)(vI, {})]
         })
       })
     }
 
-    function JF() {
-      var FF;
-      const LF = null !== (FF = GF(HF.featureFlags.canUseInviteLinks)) && void 0 !== FF ? FF : "Loading Link...";
-      return HF.featureFlags.canUseInviteLinks && (0, AF.jsx)(UF.c, {
-        text: LF
+    function vI() {
+      var II;
+      const LI = null !== (II = cI(GI.featureFlags.canUseInviteLinks)) && void 0 !== II ? II : "Loading Link...";
+      return GI.featureFlags.canUseInviteLinks && (0, TI.jsx)(aI.c, {
+        text: LI
       })
     }
 
-    function GF(FF) {
-      const [LF, yF] = (0, VF.useState)(null);
-      return (0, VF.useEffect)((() => {
-        if (!FF) return;
-        let LF = !0;
-        return (0, ZF.C)().then((FF => {
-          LF && yF(FF)
-        })).catch((FF => {
-          console.error("Failed to get invite link:", FF)
+    function cI(II) {
+      const [LI, eI] = (0, XI.useState)(null);
+      return (0, XI.useEffect)((() => {
+        if (!II) return;
+        let LI = !0;
+        return (0, KI.C)().then((II => {
+          LI && eI(II)
+        })).catch((II => {
+          console.error("Failed to get invite link:", II)
         })), () => {
-          LF = !1
+          LI = !1
         }
-      }), [FF]), LF
+      }), [II]), LI
     }
   },
-  39078: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => bF
+  39005: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => BI
     });
-    var EF = yF(1302),
-      VF = yF.n(EF),
-      UF = yF(70),
-      ZF = yF(87),
-      pF = yF(39083),
-      uF = yF(39066),
-      HF = yF(10395),
-      NF = yF(5245),
-      rF = yF(5022),
-      AF = yF(1368),
-      CF = yF(39091),
-      JF = yF(1078),
-      GF = yF(5255),
-      eF = yF(1343);
+    var AI = eI(1309),
+      XI = eI.n(AI),
+      aI = eI(73),
+      KI = eI(97),
+      SI = eI(39010),
+      fI = eI(38995),
+      GI = eI(10203),
+      uI = eI(5136),
+      yI = eI(4953),
+      TI = eI(1360),
+      HI = eI(39018),
+      vI = eI(1114),
+      cI = eI(5144),
+      JI = eI(1336);
 
-    function bF(FF) {
+    function BI(II) {
       let {
-        tabs: LF,
-        value: yF,
-        onChange: EF,
-        ariaLabel: bF,
-        reselectable: vF,
-        rowRef: QF,
-        swipeable: MF = !1,
-        dropdown: wF = !1
-      } = FF;
-      const aF = (0, UF.useRef)(null),
-        RF = null !== QF && void 0 !== QF ? QF : aF,
+        tabs: LI,
+        value: eI,
+        onChange: AI,
+        ariaLabel: BI,
+        reselectable: hI,
+        rowRef: pI,
+        swipeable: zI = !1,
+        dropdown: dI = !1
+      } = II;
+      const CI = (0, aI.useRef)(null),
+        wI = null !== pI && void 0 !== pI ? pI : CI,
         {
-          tabs: qF,
-          body: gF,
-          pageTabs: fF
-        } = (0, UF.useContext)(uF.g);
-      (0, HF.f)(gF, MF && null !== qF, (FF => {
-        const VF = LF.findIndex((FF => FF.value === yF)),
-          UF = LF[VF + FF];
-        void 0 !== UF && EF(UF.value)
+          tabs: mI,
+          body: UI,
+          pageTabs: sI
+        } = (0, aI.useContext)(fI.h);
+      (0, GI.d)(UI, zI && null !== mI, (II => {
+        const XI = LI.findIndex((II => II.value === eI)),
+          aI = LI[XI + II];
+        void 0 !== aI && AI(aI.value)
       }));
-      const tF = (0, JF.l)(AF.u),
-        XF = LF.length > 1 && (tF || wF || fF),
-        kF = fF && LF.length < 2;
-      if ((0, CF.d)(RF, {
-          attached: null !== qF && !kF
-        }), (0, UF.useLayoutEffect)((() => {
-          const FF = RF.current,
-            LF = null === FF || void 0 === FF ? void 0 : FF.querySelector(".SegmentedToggleOptionSelected");
-          FF && LF && (0, GF.d)(FF, LF, "x")
-        }), [yF, qF, RF, XF]), null === qF || kF) return null;
-      const PF = LF.map((FF => ({
-        value: FF.value,
-        label: (0, eF.jsxs)("span", {
+      const WI = (0, vI.m)(TI.q),
+        FI = LI.length > 1 && (WI || dI || sI),
+        lI = sI && LI.length < 2;
+      if ((0, HI.d)(wI, {
+          attached: null !== mI && !lI
+        }), (0, aI.useLayoutEffect)((() => {
+          const II = wI.current,
+            LI = null === II || void 0 === II ? void 0 : II.querySelector(".SegmentedToggleOptionSelected");
+          II && LI && (0, cI.e)(II, LI, "x")
+        }), [eI, mI, wI, FI]), null === mI || lI) return null;
+      const nI = LI.map((II => ({
+        value: II.value,
+        label: (0, JI.jsxs)("span", {
           className: "MenuBarTab",
-          "data-menu-tab": FF.value,
-          children: [(0, eF.jsx)("span", {
+          "data-menu-tab": II.value,
+          children: [(0, JI.jsx)("span", {
             className: "MenuBarTabIcon",
-            children: (0, eF.jsx)(pF.c, {
-              icon: FF.icon
+            children: (0, JI.jsx)(SI.e, {
+              icon: II.icon
             })
-          }), (0, eF.jsx)("span", {
+          }), (0, JI.jsx)("span", {
             className: "MenuBarTabLabel",
-            children: FF.label
+            children: II.label
           })]
         }),
-        ariaLabel: FF.label
+        ariaLabel: II.label
       })));
-      return (0, ZF.createPortal)((0, eF.jsxs)("div", {
-        ref: RF,
-        className: VF()({
-          MenuBarTabsDropdown: XF,
-          MenuBarTabs: !XF
+      return (0, KI.createPortal)((0, JI.jsxs)("div", {
+        ref: wI,
+        className: XI()({
+          MenuBarTabsDropdown: FI,
+          MenuBarTabs: !FI
         }),
-        children: [XF && (0, eF.jsx)(NF.b, {
-          options: PF,
-          value: yF,
+        children: [FI && (0, JI.jsx)(uI.c, {
+          options: nI,
+          value: eI,
           menuClassName: "MenuBarTabsDropdownMenu",
           keyboard: !0,
-          onChange: FF => {
-            EF(FF.value)
+          onChange: II => {
+            AI(II.value)
           }
-        }), !XF && (0, eF.jsx)(rF.b, {
-          options: PF,
-          value: yF,
+        }), !FI && (0, JI.jsx)(yI.b, {
+          options: nI,
+          value: eI,
           padTabs: "2",
-          ariaLabel: bF,
-          reselectable: vF,
-          onChange: EF
+          ariaLabel: BI,
+          reselectable: hI,
+          onChange: AI
         })]
-      }), qF)
+      }), mI)
     }
   },
-  39073: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => JF,
-      g: () => GF
+  39001: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => vI,
+      c: () => cI
     });
-    var EF = yF(1302),
-      VF = yF.n(EF),
-      UF = yF(70),
-      ZF = yF(39066),
-      pF = yF(39078),
-      uF = yF(39100),
-      HF = yF(39102),
-      NF = yF(1368),
-      rF = yF(1078),
-      AF = yF(5255),
-      CF = yF(1343);
-    const JF = (0, UF.forwardRef)((function(FF, LF) {
+    var AI = eI(1309),
+      XI = eI.n(AI),
+      aI = eI(73),
+      KI = eI(38995),
+      SI = eI(39005),
+      fI = eI(39024),
+      GI = eI(39026),
+      uI = eI(1360),
+      yI = eI(1114),
+      TI = eI(5144),
+      HI = eI(1336);
+    const vI = (0, aI.forwardRef)((function(II, LI) {
       let {
-        className: yF,
-        bleed: EF = !1,
-        clearFoot: UF = !1,
-        ...ZF
-      } = FF;
-      return (0, CF.jsx)("div", {
-        ref: LF,
-        className: VF()("FullScreenMenu", {
-          FullScreenMenuBleed: EF,
-          FullScreenMenuClearFoot: UF
-        }, yF),
-        ...ZF
+        className: eI,
+        bleed: AI = !1,
+        clearFoot: aI = !1,
+        ...KI
+      } = II;
+      return (0, HI.jsx)("div", {
+        ref: LI,
+        className: XI()("FullScreenMenu", {
+          FullScreenMenuBleed: AI,
+          FullScreenMenuClearFoot: aI
+        }, eI),
+        ...KI
       })
     }));
 
-    function GF(FF) {
+    function cI(II) {
       let {
-        tabs: LF,
-        value: yF,
-        onChange: EF,
-        ariaLabel: JF,
-        reselectable: GF = !1,
-        swipeable: eF = !1,
-        tabsRef: bF,
-        tallTabs: vF = !1,
-        children: QF
-      } = FF;
-      const MF = (0, rF.l)(NF.k),
+        tabs: LI,
+        value: eI,
+        onChange: AI,
+        ariaLabel: vI,
+        reselectable: cI = !1,
+        swipeable: JI = !1,
+        tabsRef: BI,
+        tallTabs: hI = !1,
+        children: pI
+      } = II;
+      const zI = (0, yI.m)(uI.g),
         {
-          pageTabs: wF
-        } = (0, UF.useContext)(ZF.g);
-      (0, ZF.i)(!MF && !wF);
-      const aF = (0, UF.useRef)(null),
-        RF = (0, UF.useCallback)((FF => {
-          aF.current = FF, null === bF || void 0 === bF || bF(FF)
-        }), [bF]);
-      return (0, UF.useLayoutEffect)((() => {
-        const FF = aF.current,
-          LF = null === FF || void 0 === FF ? void 0 : FF.querySelector(".ActiveMenuSideBarBodyTab");
-        FF && LF && (0, AF.d)(FF, LF, "y")
-      }), [yF, MF]), (0, CF.jsxs)("div", {
-        className: VF()("TabbedMenu", {
-          TabbedMenuTabsInBar: MF,
-          TabbedMenuUnderBar: wF && !MF
+          pageTabs: dI
+        } = (0, aI.useContext)(KI.h);
+      (0, KI.k)(!zI && !dI);
+      const CI = (0, aI.useRef)(null),
+        wI = (0, aI.useCallback)((II => {
+          CI.current = II, null === BI || void 0 === BI || BI(II)
+        }), [BI]);
+      return (0, aI.useLayoutEffect)((() => {
+        const II = CI.current,
+          LI = null === II || void 0 === II ? void 0 : II.querySelector(".ActiveMenuSideBarBodyTab");
+        II && LI && (0, TI.e)(II, LI, "y")
+      }), [eI, zI]), (0, HI.jsxs)("div", {
+        className: XI()("TabbedMenu", {
+          TabbedMenuTabsInBar: zI,
+          TabbedMenuUnderBar: dI && !zI
         }),
-        children: [MF && (0, CF.jsx)(pF.b, {
-          tabs: LF,
-          value: yF,
-          onChange: EF,
-          ariaLabel: JF,
-          reselectable: GF,
-          swipeable: eF,
+        children: [zI && (0, HI.jsx)(SI.e, {
+          tabs: LI,
+          value: eI,
+          onChange: AI,
+          ariaLabel: vI,
+          reselectable: cI,
+          swipeable: JI,
           dropdown: !0
-        }), !MF && (0, CF.jsxs)("div", {
+        }), !zI && (0, HI.jsxs)("div", {
           className: "TabbedMenuSide",
-          children: [!wF && (0, CF.jsx)(uF.d, {
+          children: [!dI && (0, HI.jsx)(fI.e, {
             place: "tabs"
-          }), (0, CF.jsx)("div", {
-            ref: RF,
+          }), (0, HI.jsx)("div", {
+            ref: wI,
             className: "TabbedMenuTabs",
-            children: (0, CF.jsx)(HF.d, {
-              items: LF.map((FF => ({
-                id: FF.value,
-                title: FF.label,
-                icon: FF.icon,
+            children: (0, HI.jsx)(GI.d, {
+              items: LI.map((II => ({
+                id: II.value,
+                title: II.label,
+                icon: II.icon,
                 redDot: !1
               }))),
-              selectedItemId: yF,
-              ariaLabel: JF,
-              onClick: FF => {
-                (FF !== yF || GF) && EF(FF)
+              selectedItemId: eI,
+              ariaLabel: vI,
+              onClick: II => {
+                (II !== eI || cI) && AI(II)
               },
-              tall: vF
+              tall: hI
             })
           })]
-        }), (0, CF.jsx)("div", {
+        }), (0, HI.jsx)("div", {
           className: "TabbedMenuContent",
           "data-pad-tab-panel": !0,
-          children: QF
+          children: pI
         })]
       })
     }
   },
-  39100: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => GF,
-      d: () => eF
+  39024: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => cI,
+      e: () => JI
     });
-    var EF = yF(70),
-      VF = yF(1302),
-      UF = yF.n(VF),
-      ZF = yF(15),
-      pF = yF(12928),
-      uF = yF(1309),
-      HF = yF(1327),
-      NF = yF(1325),
-      rF = yF(1469),
-      AF = yF(1824),
-      CF = yF(1936),
-      JF = yF(1343);
+    var AI = eI(73),
+      XI = eI(1309),
+      aI = eI.n(XI),
+      KI = eI(26),
+      SI = eI(12776),
+      fI = eI(1315),
+      GI = eI(1332),
+      uI = eI(1326),
+      yI = eI(1438),
+      TI = eI(1771),
+      HI = eI(1853),
+      vI = eI(1336);
 
-    function GF(FF) {
+    function cI(II) {
       let {
-        className: LF,
-        labelClassName: yF,
-        quiet: EF,
-        titled: VF,
-        analyticsClick: UF
-      } = FF;
+        className: LI,
+        labelClassName: eI,
+        quiet: AI,
+        titled: XI,
+        analyticsClick: aI
+      } = II;
       const {
-        t: ZF
-      } = (0, rF.H)(), uF = ZF("settingsMenu:exitGame");
-      return (0, JF.jsx)(CF.I, {
-        quiet: EF,
-        className: LF,
-        analyticsClick: UF,
-        title: VF ? uF : void 0,
+        t: KI
+      } = (0, yI.C)(), fI = KI("settingsMenu:exitGame");
+      return (0, vI.jsx)(HI.N, {
+        quiet: AI,
+        className: LI,
+        analyticsClick: aI,
+        title: XI ? fI : void 0,
         touchPressOn: "pointerup",
         onClick: () => {
-          (0, pF.d)()
+          (0, SI.d)()
         },
-        children: (0, JF.jsxs)("span", {
-          className: yF,
-          children: [(0, JF.jsx)(AF.b, {
+        children: (0, vI.jsxs)("span", {
+          className: eI,
+          children: [(0, vI.jsx)(TI.d, {
             name: "right-from-bracket"
-          }), (0, JF.jsx)("span", {
+          }), (0, vI.jsx)("span", {
             className: "LeaveLobbyText",
-            children: uF
+            children: fI
           })]
         })
       })
     }
-    const eF = (0, EF.memo)((function(FF) {
+    const JI = (0, AI.memo)((function(II) {
       let {
-        place: LF
-      } = FF;
+        place: LI
+      } = II;
       const {
-        gameState: yF
-      } = (0, ZF.k)(["gameState"]), EF = (0, NF.Q)((0, HF.d)((0, uF.l)()));
-      return "inGame" !== yF || "page" !== (null === EF || void 0 === EF ? void 0 : EF.kind) ? null : (0, JF.jsx)(GF, {
+        gameState: eI
+      } = (0, KI.n)(["gameState"]), AI = (0, uI.D)((0, GI.d)((0, fI.l)()));
+      return "inGame" !== eI || "page" !== (null === AI || void 0 === AI ? void 0 : AI.kind) ? null : (0, vI.jsx)(cI, {
         quiet: !0,
-        className: UF()("MenuPageLeave", {
-          MenuPageLeaveInBar: "bar" === LF,
-          MenuPageLeaveOnTabs: "tabs" === LF
+        className: aI()("MenuPageLeave", {
+          MenuPageLeaveInBar: "bar" === LI,
+          MenuPageLeaveOnTabs: "tabs" === LI
         }),
         labelClassName: "MenuPageLeaveLabel",
-        titled: "bar" === LF,
+        titled: "bar" === LI,
         analyticsClick: {
           id: "menu.leave_lobby",
-          value: (0, NF.t)(EF)
+          value: (0, uI.q)(AI)
         }
       })
     }))
   },
-  39525: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => eF,
-      e: () => bF,
-      g: () => uF,
-      i: () => NF,
-      l: () => AF,
-      n: () => GF
+  39397: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => JI,
+      h: () => BI,
+      l: () => fI,
+      m: () => uI,
+      n: () => TI,
+      o: () => cI
     });
-    var EF = yF(70),
-      VF = yF(1600),
-      UF = yF(15);
-    let ZF = !1;
-    const pF = new VF.d;
+    var AI = eI(73),
+      XI = eI(1570),
+      aI = eI(26);
+    let KI = !1;
+    const SI = new XI.d;
 
-    function uF() {
-      const [FF, LF] = (0, EF.useState)(ZF);
-      return (0, EF.useEffect)((() => (LF(ZF), pF.add(LF))), []), FF
+    function fI() {
+      const [II, LI] = (0, AI.useState)(KI);
+      return (0, AI.useEffect)((() => (LI(KI), SI.add(LI))), []), II
     }
-    const HF = 800;
+    const GI = 800;
 
-    function NF(FF) {
-      return QF(FF + HF)
+    function uI(II) {
+      return pI(II + GI)
     }
-    const rF = 600;
+    const yI = 600;
 
-    function AF(FF) {
-      return QF(FF + rF)
+    function TI(II) {
+      return pI(II + yI)
     }
-    let CF = 0,
-      JF = 0;
+    let HI = 0,
+      vI = 0;
 
-    function GF(FF) {
-      (0, EF.useEffect)((() => {
-        if (FF) return vF(CF + 1, JF), () => {
-          vF(CF - 1, JF)
+    function cI(II) {
+      (0, AI.useEffect)((() => {
+        if (II) return hI(HI + 1, vI), () => {
+          hI(HI - 1, vI)
         }
-      }), [FF])
+      }), [II])
     }
 
-    function eF(FF) {
-      (0, EF.useEffect)((() => {
-        if (FF) return UF.b.set({
+    function JI(II) {
+      (0, AI.useEffect)((() => {
+        if (II) return aI.e.set({
           isChatFoldedByPostMatch: !0
         }), () => {
-          UF.b.set({
+          aI.e.set({
             isChatFoldedByPostMatch: !1
           })
         }
-      }), [FF])
+      }), [II])
     }
 
-    function bF(FF) {
-      (0, EF.useEffect)((() => {
-        if (FF) return vF(CF, JF + 1), () => {
-          vF(CF, JF - 1)
+    function BI(II) {
+      (0, AI.useEffect)((() => {
+        if (II) return hI(HI, vI + 1), () => {
+          hI(HI, vI - 1)
         }
-      }), [FF])
+      }), [II])
     }
 
-    function vF(FF, LF) {
-      CF = FF, JF = LF, UF.b.set({
-        isUiHiddenByPostMatch: FF > 0
+    function hI(II, LI) {
+      HI = II, vI = LI, aI.e.set({
+        isUiHiddenByPostMatch: II > 0
       });
-      const yF = FF + LF > 0;
-      yF !== ZF && (ZF = yF, pF.forEach((FF => {
-        FF(yF)
+      const eI = II + LI > 0;
+      eI !== KI && (KI = eI, SI.forEach((II => {
+        II(eI)
       })))
     }
 
-    function QF(FF) {
-      const [LF, yF] = (0, EF.useState)(null);
-      return (0, EF.useEffect)((() => {
-        const LF = FF - performance.now();
-        if (LF <= 0) return void yF(FF);
-        const EF = window.setTimeout((() => {
-          yF(FF)
-        }), LF);
+    function pI(II) {
+      const [LI, eI] = (0, AI.useState)(null);
+      return (0, AI.useEffect)((() => {
+        const LI = II - performance.now();
+        if (LI <= 0) return void eI(II);
+        const AI = window.setTimeout((() => {
+          eI(II)
+        }), LI);
         return () => {
-          window.clearTimeout(EF)
+          window.clearTimeout(AI)
         }
-      }), [FF]), LF === FF || performance.now() >= FF
+      }), [II]), LI === II || performance.now() >= II
     }
   },
-  39249: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => HF
+  39158: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => GI
     });
-    var EF = yF(70),
-      VF = yF(1302),
-      UF = yF.n(VF),
-      ZF = yF(2687),
-      pF = yF(1343);
+    var AI = eI(73),
+      XI = eI(1309),
+      aI = eI.n(XI),
+      KI = eI(2593),
+      SI = eI(1336);
 
-    function uF(FF) {
-      const LF = Math.floor(FF / 3600),
-        yF = Math.floor(FF % 3600 / 60),
-        EF = Math.floor(FF % 60),
-        VF = `${yF.toString().padStart(2,"0")}:${EF.toString().padStart(2,"0")}`;
-      return LF > 0 ? `${LF}:${VF}` : VF
+    function fI(II) {
+      const LI = Math.floor(II / 3600),
+        eI = Math.floor(II % 3600 / 60),
+        AI = Math.floor(II % 60),
+        XI = `${eI.toString().padStart(2,"0")}:${AI.toString().padStart(2,"0")}`;
+      return LI > 0 ? `${LI}:${XI}` : XI
     }
-    const HF = (0, EF.memo)((function(FF) {
+    const GI = (0, AI.memo)((function(II) {
       let {
-        className: LF
-      } = FF;
+        className: LI
+      } = II;
       const {
-        recording: yF,
-        seconds: EF
-      } = (0, ZF.i)("replayRecorder");
-      return yF ? (0, pF.jsxs)("div", {
-        className: UF()("RecordingIndicator", LF),
+        recording: eI,
+        seconds: AI
+      } = (0, KI.m)("replayRecorder");
+      return eI ? (0, SI.jsxs)("div", {
+        className: aI()("RecordingIndicator", LI),
         "data-camera-keeper": "",
-        children: [(0, pF.jsx)("span", {
+        children: [(0, SI.jsx)("span", {
           className: "RecordingIndicatorDot"
-        }), (0, pF.jsx)("span", {
+        }), (0, SI.jsx)("span", {
           className: "RecordingIndicatorLabel",
           children: "REC"
-        }), (0, pF.jsx)("span", {
+        }), (0, SI.jsx)("span", {
           className: "RecordingIndicatorTime",
-          children: uF(EF)
+          children: fI(AI)
         })]
       }) : null
     }))
   },
-  39521: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => UF,
-      e: () => pF,
-      h: () => ZF
+  39389: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => aI,
+      c: () => SI,
+      f: () => KI
     });
-    var EF = yF(1789),
-      VF = yF(10131);
-    const UF = "Failed to load recording";
+    var AI = eI(1736),
+      XI = eI(9938);
+    const aI = "Failed to load recording";
 
-    function ZF(FF, LF, yF) {
-      var UF;
-      console.error(LF), EF.NotificationProvider.showAlertPopup({
-        title: FF,
-        subtitle: null !== (UF = (0, VF.j)(LF)) && void 0 !== UF ? UF : yF,
+    function KI(II, LI, eI) {
+      var aI;
+      console.error(LI), AI.NotificationProvider.showAlertPopup({
+        title: II,
+        subtitle: null !== (aI = (0, XI.h)(LI)) && void 0 !== aI ? aI : eI,
         confirmText: "OK"
       })
     }
 
-    function pF(FF) {
-      ZF(UF, FF, VF.b.cantOpen.text)
+    function SI(II) {
+      KI(aI, II, XI.b.cantOpen.text)
     }
   },
-  39519: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => UF
+  39386: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => aI
     });
-    var EF = yF(2687),
-      VF = yF(6571);
+    var AI = eI(2593),
+      XI = eI(6448);
 
-    function UF() {
-      const FF = (0, VF.j)(),
-        LF = (0, EF.f)("replay", (FF => null !== FF));
-      return FF || LF
+    function aI() {
+      const II = (0, XI.j)(),
+        LI = (0, AI.i)("replay", (II => null !== II));
+      return II || LI
     }
   },
-  39470: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => uF
+  39362: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => fI
     });
-    var EF = yF(1302),
-      VF = yF.n(EF),
-      UF = yF(1343);
-    const ZF = 21,
-      pF = 2 * Math.PI * ZF;
+    var AI = eI(1309),
+      XI = eI.n(AI),
+      aI = eI(1336);
+    const KI = 21,
+      SI = 2 * Math.PI * KI;
 
-    function uF(FF) {
+    function fI(II) {
       let {
-        tier: LF,
-        state: yF,
-        progress: EF,
-        size: uF = "large"
-      } = FF;
-      const HF = VF()("SeasonPassTierNode", {
-        SeasonPassTierNodeSmall: "small" === uF,
-        SeasonPassTierNodeLarge: "large" === uF,
-        SeasonPassTierNodeReached: "reached" === yF,
-        SeasonPassTierNodeEarning: "earning" === yF
+        tier: LI,
+        state: eI,
+        progress: AI,
+        size: fI = "large"
+      } = II;
+      const GI = XI()("SeasonPassTierNode", {
+        SeasonPassTierNodeSmall: "small" === fI,
+        SeasonPassTierNodeLarge: "large" === fI,
+        SeasonPassTierNodeReached: "reached" === eI,
+        SeasonPassTierNodeEarning: "earning" === eI
       });
-      if ("earning" !== yF || "large" === uF) return (0, UF.jsx)("span", {
-        className: HF,
-        children: (0, UF.jsx)("span", {
+      if ("earning" !== eI || "large" === fI) return (0, aI.jsx)("span", {
+        className: GI,
+        children: (0, aI.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: LF
+          children: LI
         })
       });
-      const NF = Math.max(0, Math.min(1, EF));
-      return (0, UF.jsxs)("span", {
-        className: HF,
+      const uI = Math.max(0, Math.min(1, AI));
+      return (0, aI.jsxs)("span", {
+        className: GI,
         role: "progressbar",
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(100 * NF),
-        children: [(0, UF.jsxs)("svg", {
+        "aria-valuenow": Math.round(100 * uI),
+        children: [(0, aI.jsxs)("svg", {
           className: "SeasonPassTierNodeRing",
           viewBox: "0 0 56 56",
           "aria-hidden": "true",
-          children: [(0, UF.jsx)("circle", {
+          children: [(0, aI.jsx)("circle", {
             className: "SeasonPassTierNodeRingEdge",
             cx: "28",
             cy: "28",
             r: "26"
-          }), (0, UF.jsx)("circle", {
+          }), (0, aI.jsx)("circle", {
             className: "SeasonPassTierNodeRingTrack",
             cx: "28",
             cy: "28",
-            r: ZF
-          }), (0, UF.jsx)("circle", {
+            r: KI
+          }), (0, aI.jsx)("circle", {
             className: "SeasonPassTierNodeRingFill",
             cx: "28",
             cy: "28",
-            r: ZF,
-            strokeDasharray: `${NF*pF} ${pF}`,
+            r: KI,
+            strokeDasharray: `${uI*SI} ${SI}`,
             transform: "rotate(-90 28 28)"
-          }), (0, UF.jsx)("circle", {
+          }), (0, aI.jsx)("circle", {
             className: "SeasonPassTierNodeRingCore",
             cx: "28",
             cy: "28",
             r: "16"
           })]
-        }), (0, UF.jsx)("span", {
+        }), (0, aI.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: LF
+          children: LI
         })]
       })
     }
   },
-  7997: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => eF
+  7911: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => JI
     });
-    var EF = yF(70),
-      VF = yF(1302),
-      UF = yF.n(VF),
-      ZF = yF(7965),
-      pF = yF(1945),
-      uF = yF(1469),
-      HF = yF(6153),
-      NF = yF(6296),
-      rF = yF(1824),
-      AF = yF(6156),
-      CF = yF(8006),
-      JF = yF(8028),
-      GF = yF(1343);
+    var AI = eI(73),
+      XI = eI(1309),
+      aI = eI.n(XI),
+      KI = eI(7862),
+      SI = eI(1864),
+      fI = eI(1438),
+      GI = eI(5989),
+      uI = eI(6135),
+      yI = eI(1771),
+      TI = eI(5993),
+      HI = eI(7917),
+      vI = eI(7936),
+      cI = eI(1336);
 
-    function eF(FF) {
+    function JI(II) {
       let {
-        folderName: LF,
-        onTexturePackUpdated: VF,
-        disabled: eF = !1,
-        maxFileSizeMb: bF,
-        packOwner: vF
-      } = FF;
+        folderName: LI,
+        onTexturePackUpdated: XI,
+        disabled: JI = !1,
+        maxFileSizeMb: BI,
+        packOwner: hI
+      } = II;
       const {
-        t: QF
-      } = (0, uF.H)(), [MF, wF] = (0, EF.useState)(!1), [aF, RF] = (0, EF.useState)(null), [qF, gF] = (0, EF.useState)(null), fF = (0, EF.useRef)(null);
-      async function tF(FF) {
-        wF(!0);
+        t: pI
+      } = (0, fI.C)(), [zI, dI] = (0, AI.useState)(!1), [CI, wI] = (0, AI.useState)(null), [mI, UI] = (0, AI.useState)(null), sI = (0, AI.useRef)(null);
+      async function WI(II) {
+        dI(!0);
         try {
-          const LF = await (0, HF.q)(FF);
-          if ("customGame" === vF && (0, NF.o)(LF)) return void RF(QF(NF.e));
-          if (void 0 !== bF) {
-            const FF = JSON.stringify(LF).length / 1048576;
-            if (FF > bF) return void RF(QF("customTexturePack:packTooBig", {
-              size: FF.toFixed(1),
-              max: bF
+          const LI = await (0, GI.j)(II);
+          if ("customGame" === hI && (0, uI.i)(LI)) return void wI(pI(uI.c));
+          if (void 0 !== BI) {
+            const II = JSON.stringify(LI).length / 1048576;
+            if (II > BI) return void wI(pI("customTexturePack:packTooBig", {
+              size: II.toFixed(1),
+              max: BI
             }))
           }
-          RF(null), gF(null), VF(LF), fF.current = LF,
-            function(FF, LF) {
-              const EF = FF.modelOverrides;
-              EF && yF.e(298).then((() => yF(39548))).then((yF => {
+          wI(null), UI(null), XI(LI), sI.current = LI,
+            function(II, LI) {
+              const AI = II.modelOverrides;
+              AI && eI.e(298).then((() => eI(39426))).then((eI => {
                 let {
-                  packDisplayName: VF,
-                  refusedPackModels: UF,
-                  packModelSummary: ZF
-                } = yF;
-                const pF = VF(FF.metaData);
-                LF(ZF(pF, UF(pF, EF, !1)))
-              })).catch((FF => {
-                console.error("Checking the texture pack's models failed:", FF)
+                  packDisplayName: XI,
+                  refusedPackModels: aI,
+                  packModelSummary: KI
+                } = eI;
+                const SI = XI(II.metaData);
+                LI(KI(SI, aI(SI, AI, !1)))
+              })).catch((II => {
+                console.error("Checking the texture pack's models failed:", II)
               }))
-            }(LF, (FF => {
-              fF.current === LF && gF(FF)
+            }(LI, (II => {
+              sI.current === LI && UI(II)
             }))
-        } catch (LF) {
-          if (LF instanceof AF.c) {
-            const FF = "customTexturePack:invalidPack" !== LF.translationKey || (0, JF.c)() ? LF.translationKey : "customTexturePack:invalidPackZip";
-            RF((0, CF.j)(QF, FF, LF.params))
-          } else console.error("Couldn't read the texture pack", LF), RF(QF("customTexturePack:errorTitle"))
+        } catch (LI) {
+          if (LI instanceof TI.d) {
+            const II = "customTexturePack:invalidPack" !== LI.translationKey || (0, vI.h)() ? LI.translationKey : "customTexturePack:invalidPackZip";
+            wI((0, HI.h)(pI, II, LI.params))
+          } else console.error("Couldn't read the texture pack", LI), wI(pI("customTexturePack:errorTitle"))
         } finally {
-          wF(!1)
+          dI(!1)
         }
       }
       const {
-        getRootProps: XF,
-        getInputProps: kF,
-        isDragActive: PF,
-        open: nF
-      } = (0, ZF.d)({
-        onDrop: tF,
+        getRootProps: FI,
+        getInputProps: lI,
+        isDragActive: nI,
+        open: DI
+      } = (0, KI.e)({
+        onDrop: WI,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: eF
+        disabled: JI
       });
-      return (0, GF.jsxs)("div", {
+      return (0, cI.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, GF.jsxs)("div", {
+        children: [(0, cI.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [QF("settingsMenu:customTextureWarning"), ".", (0, GF.jsx)("br", {}), QF("settingsMenu:viewDocumentation"), ":", " ", (0, GF.jsx)("a", {
+          children: [pI("settingsMenu:customTextureWarning"), ".", (0, cI.jsx)("br", {}), pI("settingsMenu:viewDocumentation"), ":", " ", (0, cI.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), aF && (0, GF.jsxs)("div", {
+        }), CI && (0, cI.jsxs)("div", {
           className: "CustomTextureError",
-          children: [QF("general:error"), ": ", aF]
-        }), qF && (0, GF.jsx)("div", {
+          children: [pI("general:error"), ": ", CI]
+        }), mI && (0, cI.jsx)("div", {
           className: "CustomTextureError",
-          children: qF
-        }), (0, GF.jsxs)("div", {
-          ...XF({
-            className: UF()("CustomTextureFolderUpload", {
-              ActiveDrag: PF,
-              Disabled: eF
+          children: mI
+        }), (0, cI.jsxs)("div", {
+          ...FI({
+            className: aI()("CustomTextureFolderUpload", {
+              ActiveDrag: nI,
+              Disabled: JI
             })
           }),
-          children: [(0, GF.jsx)("input", {
-            ...kF({
+          children: [(0, cI.jsx)("input", {
+            ...lI({
               webkitdirectory: "true"
             })
-          }), MF && (0, GF.jsx)("div", {
+          }), zI && (0, cI.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, GF.jsx)(pF.c, {})
-          }), !MF && !PF && LF && (0, GF.jsxs)(GF.Fragment, {
-            children: [(0, GF.jsx)("div", {
+            children: (0, cI.jsx)(SI.e, {})
+          }), !zI && !nI && LI && (0, cI.jsxs)(cI.Fragment, {
+            children: [(0, cI.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, GF.jsx)(rF.b, {
+              children: (0, cI.jsx)(yI.d, {
                 name: "folder-image"
               })
-            }), (0, GF.jsx)("div", {
+            }), (0, cI.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: LF
+              children: LI
             })]
-          }), !MF && (PF || !LF) && (0, GF.jsxs)(GF.Fragment, {
-            children: [(0, GF.jsx)("div", {
+          }), !zI && (nI || !LI) && (0, cI.jsxs)(cI.Fragment, {
+            children: [(0, cI.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, GF.jsx)(rF.b, {
+              children: (0, cI.jsx)(yI.d, {
                 name: "up-from-bracket"
               })
-            }), (0, GF.jsx)("div", {
+            }), (0, cI.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: QF((0, JF.c)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: pI((0, vI.h)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !MF && (0, GF.jsx)(JF.b, {
-            disabled: eF,
-            openFolderPicker: nF,
-            onFiles: FF => {
-              tF(FF)
+          }), !zI && (0, cI.jsx)(vI.e, {
+            disabled: JI,
+            openFolderPicker: DI,
+            onFiles: II => {
+              WI(II)
             }
           })]
         })]
       })
     }
   },
-  8028: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => NF,
-      c: () => HF
+  7936: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => uI,
+      h: () => GI
     });
-    var EF = yF(70),
-      VF = yF(1936),
-      UF = yF(1469),
-      ZF = yF(104),
-      pF = yF(6084),
-      uF = yF(1343);
+    var AI = eI(73),
+      XI = eI(1853),
+      aI = eI(1438),
+      KI = eI(121),
+      SI = eI(5923),
+      fI = eI(1336);
 
-    function HF() {
-      return !(0, ZF.isMobile)()
+    function GI() {
+      return !(0, KI.isMobile)()
     }
 
-    function NF(FF) {
+    function uI(II) {
       let {
-        disabled: LF,
-        openFolderPicker: yF,
-        onFiles: ZF
-      } = FF;
+        disabled: LI,
+        openFolderPicker: eI,
+        onFiles: KI
+      } = II;
       const {
-        t: NF
-      } = (0, UF.H)(), rF = (0, EF.useRef)(null);
-      return (0, uF.jsxs)("div", {
+        t: uI
+      } = (0, aI.C)(), yI = (0, AI.useRef)(null);
+      return (0, fI.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, uF.jsx)("input", {
-          ref: rF,
+        children: [(0, fI.jsx)("input", {
+          ref: yI,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(FF) {
-            const LF = Array.from(FF.target.files);
-            FF.target.value = "", ZF(LF)
+          onChange: function(II) {
+            const LI = Array.from(II.target.files);
+            II.target.value = "", KI(LI)
           }
-        }), HF() && (0, uF.jsx)(VF.d, {
-          disabled: LF,
-          onClick: yF,
-          children: NF("general:chooseFolder")
-        }), (0, uF.jsx)(VF.d, {
-          disabled: LF,
+        }), GI() && (0, fI.jsx)(XI.f, {
+          disabled: LI,
+          onClick: eI,
+          children: uI("general:chooseFolder")
+        }), (0, fI.jsx)(XI.f, {
+          disabled: LI,
           onClick: () => {
-            (0, pF.h)(rF.current)
+            (0, SI.c)(yI.current)
           },
-          children: NF("general:chooseZip")
+          children: uI("general:chooseZip")
         })]
       })
     }
   },
-  7995: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => GF,
-      i: () => eF
+  7903: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => cI,
+      d: () => JI
     });
-    var EF = yF(6153),
-      VF = yF(3029),
-      UF = yF(70),
-      ZF = yF(1302),
-      pF = yF.n(ZF),
-      uF = yF(1546),
-      HF = yF(1945),
-      NF = yF(6148),
-      rF = yF(1789),
-      AF = yF(7997),
-      CF = yF(8032),
-      JF = yF(1343);
+    var AI = eI(5989),
+      XI = eI(2973),
+      aI = eI(73),
+      KI = eI(1309),
+      SI = eI.n(KI),
+      fI = eI(1533),
+      GI = eI(1864),
+      uI = eI(5982),
+      yI = eI(1736),
+      TI = eI(7911),
+      HI = eI(7940),
+      vI = eI(1336);
 
-    function GF() {
-      var FF;
-      const [, LF] = (0, UF.useReducer)((FF => FF + 1), 0);
+    function cI() {
+      var II;
+      const [, LI] = (0, aI.useReducer)((II => II + 1), 0);
 
-      function yF(FF) {
-        NF.d.setFromJson(FF, "player");
-        const yF = NF.d.saveTexturePack(),
-          EF = NF.d.toJson();
-        yF.then((FF => {
-          FF && (0, CF.d)(EF)
-        })), LF()
+      function eI(II) {
+        uI.b.setFromJson(II, "player");
+        const eI = uI.b.saveTexturePack(),
+          AI = uI.b.toJson();
+        eI.then((II => {
+          II && (0, HI.d)(AI)
+        })), LI()
       }
-      async function ZF(FF) {
-        if (NF.d.getId() !== FF.metaData.id) {
-          if (NF.d.getId() === VF.n.CUSTOM && NF.d.getFromFolderName()) {
-            const FF = rF.NotificationProvider.showPromptPopup({
+      async function KI(II) {
+        if (uI.b.getId() !== II.metaData.id) {
+          if (uI.b.getId() === XI.n.CUSTOM && uI.b.getFromFolderName()) {
+            const II = yI.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -1256,27 +1256,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await FF.getResult()) return
+            if (!0 !== await II.getResult()) return
           }
-          yF(FF)
+          eI(II)
         }
       }
-      const pF = EF.d,
-        uF = [pF, ...Object.values(VF.n).filter((FF => FF !== pF))];
-      return (0, JF.jsx)(JF.Fragment, {
-        children: (0, JF.jsxs)("div", {
+      const SI = AI.b,
+        fI = [SI, ...Object.values(XI.n).filter((II => II !== SI))];
+      return (0, vI.jsx)(vI.Fragment, {
+        children: (0, vI.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, JF.jsx)("div", {
+          children: [(0, vI.jsx)("div", {
             className: "TexturePackList",
-            children: uF.map((FF => (0, JF.jsx)(eF, {
-              id: FF,
-              isSelected: FF === NF.d.getId(),
-              setSelected: ZF
-            }, FF)))
-          }), NF.d.getId() === VF.n.CUSTOM && (0, JF.jsx)(AF.d, {
-            folderName: null !== (FF = NF.d.getFromFolderName()) && void 0 !== FF ? FF : null,
-            onTexturePackUpdated: function(FF) {
-              yF(FF)
+            children: fI.map((II => (0, vI.jsx)(JI, {
+              id: II,
+              isSelected: II === uI.b.getId(),
+              setSelected: KI
+            }, II)))
+          }), uI.b.getId() === XI.n.CUSTOM && (0, vI.jsx)(TI.d, {
+            folderName: null !== (II = uI.b.getFromFolderName()) && void 0 !== II ? II : null,
+            onTexturePackUpdated: function(II) {
+              eI(II)
             },
             packOwner: "player"
           })]
@@ -1284,219 +1284,219 @@ export const modules = {
       })
     }
 
-    function eF(FF) {
+    function JI(II) {
       let {
-        id: LF,
-        isSelected: yF,
-        setSelected: ZF,
-        disabled: NF = !1
-      } = FF;
-      const [rF, AF] = (0, UF.useState)(!0), [CF, GF] = (0, UF.useState)(""), [eF, bF] = (0, UF.useState)(""), [vF, QF] = (0, UF.useState)(""), MF = (0, UF.useRef)({});
-      return (0, UF.useEffect)((() => {
-        (0, EF.p)(LF).then((FF => {
-          var LF;
-          FF && (MF.current = FF, AF(!1), GF(MF.current.metaData.name), bF(MF.current.metaData.author), QF(null !== (LF = MF.current.metaData.previewImage) && void 0 !== LF ? LF : ""))
-        })).catch((FF => {
-          console.warn(`Failed to fetch texture pack ${LF}`, FF)
+        id: LI,
+        isSelected: eI,
+        setSelected: KI,
+        disabled: uI = !1
+      } = II;
+      const [yI, TI] = (0, aI.useState)(!0), [HI, cI] = (0, aI.useState)(""), [JI, BI] = (0, aI.useState)(""), [hI, pI] = (0, aI.useState)(""), zI = (0, aI.useRef)({});
+      return (0, aI.useEffect)((() => {
+        (0, AI.f)(LI).then((II => {
+          var LI;
+          II && (zI.current = II, TI(!1), cI(zI.current.metaData.name), BI(zI.current.metaData.author), pI(null !== (LI = zI.current.metaData.previewImage) && void 0 !== LI ? LI : ""))
+        })).catch((II => {
+          console.warn(`Failed to fetch texture pack ${LI}`, II)
         }))
-      }), [LF]), (0, JF.jsxs)(uF.d, {
+      }), [LI]), (0, vI.jsxs)(fI.b, {
         level: 3,
         "data-pad-focusable": !0,
-        "aria-disabled": NF || void 0,
-        className: pF()("TexturePack", {
-          Selected: yF,
-          Custom: LF === VF.n.CUSTOM,
-          Disabled: NF
+        "aria-disabled": uI || void 0,
+        className: SI()("TexturePack", {
+          Selected: eI,
+          Custom: LI === XI.n.CUSTOM,
+          Disabled: uI
         }),
         onClick: () => {
-          rF || NF || ZF(MF.current)
+          yI || uI || KI(zI.current)
         },
-        children: [(0, JF.jsx)("div", {
+        children: [(0, vI.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: vF ? `url(${vF})` : void 0
+            backgroundImage: hI ? `url(${hI})` : void 0
           }
-        }), rF && (0, JF.jsx)("div", {
+        }), yI && (0, vI.jsx)("div", {
           className: "TexturePackName",
-          children: (0, JF.jsx)(HF.c, {})
-        }), !rF && CF && (0, JF.jsx)("div", {
+          children: (0, vI.jsx)(GI.e, {})
+        }), !yI && HI && (0, vI.jsx)("div", {
           className: "TexturePackName",
-          children: CF
-        }), !rF && eF && (0, JF.jsx)("div", {
+          children: HI
+        }), !yI && JI && (0, vI.jsx)("div", {
           className: "TexturePackAuthor",
-          children: eF
+          children: JI
         })]
       })
     }
   },
-  8006: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => pF,
-      g: () => ZF,
-      j: () => UF
+  7917: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => SI,
+      e: () => KI,
+      h: () => aI
     });
-    var EF = yF(8013);
-    const VF = [FF => FF.strict ? "strict" : "nonStrict", FF => FF.program];
+    var AI = eI(7926);
+    const XI = [II => II.strict ? "strict" : "nonStrict", II => II.program];
 
-    function UF(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const EF = {};
-      for (const VF in yF) EF[VF] = `\0${VF}\0`;
-      return FF(LF, EF).replace(/\0(\w+)\0/g, ((FF, LF) => yF[LF]))
+    function aI(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const AI = {};
+      for (const XI in eI) AI[XI] = `\0${XI}\0`;
+      return II(LI, AI).replace(/\0(\w+)\0/g, ((II, LI) => eI[LI]))
     }
 
-    function ZF(FF) {
-      return null === FF.file ? null : FF.line > 0 ? `${FF.file}:${FF.line}` : FF.file
+    function KI(II) {
+      return null === II.file ? null : II.line > 0 ? `${II.file}:${II.line}` : II.file
     }
 
-    function pF(FF) {
-      const LF = new Map(FF.map((FF => [uF(FF).join("."), FF])));
-      if (0 === LF.size) return [];
-      const yF = NF([...LF.values()]);
-      return 0 === yF[0].length ? [] : yF
+    function SI(II) {
+      const LI = new Map(II.map((II => [fI(II).join("."), II])));
+      if (0 === LI.size) return [];
+      const eI = uI([...LI.values()]);
+      return 0 === eI[0].length ? [] : eI
     }
 
-    function uF(FF) {
-      return VF.map((LF => LF(FF)))
+    function fI(II) {
+      return XI.map((LI => LI(II)))
     }
-    const HF = VF.map((FF => new Set(EF.i.map(FF)).size));
+    const GI = XI.map((II => new Set(AI.f.map(II)).size));
 
-    function NF(FF) {
-      const LF = VF.map((LF => new Set(FF.map(LF)))),
-        yF = LF.reduce(((FF, LF) => FF * LF.size), 1),
-        EF = LF.every(((FF, LF) => 1 === FF.size || FF.size === HF[LF]));
-      if (yF === FF.length && EF) return [VF.filter(((FF, yF) => 1 === LF[yF].size)).map((LF => LF(FF[0])))];
-      let UF = null;
-      for (let ZF = 0; ZF < VF.length; ZF++) {
-        if (1 === LF[ZF].size) continue;
-        const yF = rF(FF, VF[ZF]).flatMap(NF);
-        (null === UF || yF.length < UF.length) && (UF = yF)
+    function uI(II) {
+      const LI = XI.map((LI => new Set(II.map(LI)))),
+        eI = LI.reduce(((II, LI) => II * LI.size), 1),
+        AI = LI.every(((II, LI) => 1 === II.size || II.size === GI[LI]));
+      if (eI === II.length && AI) return [XI.filter(((II, eI) => 1 === LI[eI].size)).map((LI => LI(II[0])))];
+      let aI = null;
+      for (let KI = 0; KI < XI.length; KI++) {
+        if (1 === LI[KI].size) continue;
+        const eI = yI(II, XI[KI]).flatMap(uI);
+        (null === aI || eI.length < aI.length) && (aI = eI)
       }
-      return UF
+      return aI
     }
 
-    function rF(FF, LF) {
-      const yF = new Map;
-      for (const VF of FF) {
-        var EF;
-        const FF = LF(VF);
-        yF.set(FF, [...null !== (EF = yF.get(FF)) && void 0 !== EF ? EF : [], VF])
+    function yI(II, LI) {
+      const eI = new Map;
+      for (const XI of II) {
+        var AI;
+        const II = LI(XI);
+        eI.set(II, [...null !== (AI = eI.get(II)) && void 0 !== AI ? AI : [], XI])
       }
-      return [...yF.values()]
+      return [...eI.values()]
     }
   },
-  39160: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => uF
+  39069: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => fI
     });
-    var EF = yF(5405),
-      VF = yF(1469),
-      UF = yF(5446),
-      ZF = yF(1936),
-      pF = yF(1343);
+    var AI = eI(5282),
+      XI = eI(1438),
+      aI = eI(5322),
+      KI = eI(1853),
+      SI = eI(1336);
 
-    function uF(FF) {
+    function fI(II) {
       let {
-        text: LF,
-        shareLabel: yF
-      } = FF;
+        text: LI,
+        shareLabel: eI
+      } = II;
       const {
-        t: uF
-      } = (0, VF.H)(), [HF, NF] = (0, UF.n)(), rF = void 0 !== yF && (0, UF.f)();
-      return (0, pF.jsxs)("div", {
+        t: fI
+      } = (0, XI.C)(), [GI, uI] = (0, aI.i)(), yI = void 0 !== eI && (0, aI.e)();
+      return (0, SI.jsxs)("div", {
         className: "CopyTextRow",
-        children: [(0, pF.jsx)("div", {
+        children: [(0, SI.jsx)("div", {
           className: "CopyTextRowText",
-          children: LF
-        }), (0, pF.jsx)(ZF.d, {
+          children: LI
+        }), (0, SI.jsx)(KI.f, {
           className: "CopyTextRowButton",
           onClick: () => {
-            rF ? (0, UF.j)(LF, {
+            yI ? (0, aI.g)(LI, {
               useShareSheet: !0,
-              onOutcome: FF => {
-                "copied" === FF && NF()
+              onOutcome: II => {
+                "copied" === II && uI()
               }
-            }) : ((0, EF.f)(LF).catch((FF => {
-              console.error("Failed to copy text:", FF)
-            })), NF())
+            }) : ((0, AI.f)(LI).catch((II => {
+              console.error("Failed to copy text:", II)
+            })), uI())
           },
-          disabled: HF,
-          children: HF ? uF("general:copied") : rF ? yF : uF("general:copy")
+          disabled: GI,
+          children: GI ? fI("general:copied") : yI ? eI : fI("general:copy")
         })]
       })
     }
   },
-  39102: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => NF
+  39026: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => uI
     });
-    var EF = yF(1302),
-      VF = yF.n(EF),
-      UF = yF(1824),
-      ZF = yF(2878),
-      pF = yF(1936),
-      uF = yF(39083),
-      HF = yF(1343);
+    var AI = eI(1309),
+      XI = eI.n(AI),
+      aI = eI(1771),
+      KI = eI(2798),
+      SI = eI(1853),
+      fI = eI(39010),
+      GI = eI(1336);
 
-    function NF(FF) {
+    function uI(II) {
       let {
-        items: LF,
-        link: yF,
-        onClick: EF,
-        selectedItemId: NF,
-        padStartsOnTab: rF = !0,
-        ariaLabel: AF,
-        tall: CF = !1
-      } = FF;
-      return (0, HF.jsxs)("div", {
-        className: VF()("MenuSideBarBody", {
-          MenuSideBarBodyTall: CF
+        items: LI,
+        link: eI,
+        onClick: AI,
+        selectedItemId: uI,
+        padStartsOnTab: yI = !0,
+        ariaLabel: TI,
+        tall: HI = !1
+      } = II;
+      return (0, GI.jsxs)("div", {
+        className: XI()("MenuSideBarBody", {
+          MenuSideBarBodyTall: HI
         }),
         "data-pad-tabs": "2",
-        children: [(0, HF.jsx)("div", {
+        children: [(0, GI.jsx)("div", {
           className: "MenuSideBarTabs",
           role: "group",
-          "aria-label": AF,
-          children: LF.map((FF => (0, HF.jsxs)("button", {
+          "aria-label": TI,
+          children: LI.map((II => (0, GI.jsxs)("button", {
             type: "button",
             "data-pad-tab": !0,
-            "data-menu-tab": FF.id,
-            "data-pad-selected": NF === FF.id ? "true" : void 0,
-            "data-pad-default-focus": rF && NF === FF.id || void 0,
-            "aria-pressed": NF === FF.id,
-            className: VF()("MenuSideBarBodyTab", {
-              ActiveMenuSideBarBodyTab: NF === FF.id
+            "data-menu-tab": II.id,
+            "data-pad-selected": uI === II.id ? "true" : void 0,
+            "data-pad-default-focus": yI && uI === II.id || void 0,
+            "aria-pressed": uI === II.id,
+            className: XI()("MenuSideBarBodyTab", {
+              ActiveMenuSideBarBodyTab: uI === II.id
             }),
-            onMouseDown: pF._,
+            onMouseDown: SI.bb,
             onClick: () => {
-              EF(FF.id)
+              AI(II.id)
             },
-            children: [void 0 !== FF.icon && (0, HF.jsx)("div", {
+            children: [void 0 !== II.icon && (0, GI.jsx)("div", {
               className: "MenuSideBarBodyTabIcon",
-              children: (0, HF.jsx)(uF.c, {
-                icon: FF.icon
+              children: (0, GI.jsx)(fI.e, {
+                icon: II.icon
               })
-            }), (0, HF.jsx)("div", {
+            }), (0, GI.jsx)("div", {
               className: "MenuSideBarBodyTabTitle",
-              children: FF.title
-            }), FF.redDot && (0, HF.jsx)(ZF.d, {
+              children: II.title
+            }), II.redDot && (0, GI.jsx)(KI.e, {
               top: "-0.2rem",
               right: "-1rem"
             })]
-          }, FF.id)))
-        }), yF && (0, HF.jsxs)("div", {
-          ...(0, pF.cb)(),
+          }, II.id)))
+        }), eI && (0, GI.jsxs)("div", {
+          ...(0, SI.fb)(),
           "data-pad-destructive": !0,
           className: "MenuSideBarBodyTab MenuSideBarLink",
-          onClick: yF.onClick,
-          children: [(0, HF.jsx)("div", {
+          onClick: eI.onClick,
+          children: [(0, GI.jsx)("div", {
             className: "MenuSideBarBodyTabIcon",
-            children: (0, HF.jsx)(UF.b, {
-              name: yF.faIcon
+            children: (0, GI.jsx)(aI.d, {
+              name: eI.faIcon
             })
-          }), (0, HF.jsx)("div", {
-            children: yF.title
-          }), (0, HF.jsx)(UF.b, {
+          }), (0, GI.jsx)("div", {
+            children: eI.title
+          }), (0, GI.jsx)(aI.d, {
             name: "arrow-right",
             className: "MenuSideBarLinkArrow"
           })]
@@ -1504,633 +1504,633 @@ export const modules = {
       })
     }
   },
-  39355: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => pF
+  39252: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => SI
     });
-    var EF = yF(713),
-      VF = yF(2687),
-      UF = yF(4224),
-      ZF = yF(4158);
+    var AI = eI(733),
+      XI = eI(2593),
+      aI = eI(4126),
+      KI = eI(4075);
 
-    function pF() {
+    function SI() {
       const {
-        requestedGameNameWithVariation: FF,
-        gameNameWithVariation: LF,
-        lobbyName: yF
-      } = (0, VF.i)("connectedGame"), pF = (0, ZF.b)(FF, yF, !1), uF = (0, UF.j)("customVariationTitle") || (0, EF.h)(LF || FF || "");
-      return null !== pF && uF ? `${pF} ${uF}` : pF
+        requestedGameNameWithVariation: II,
+        gameNameWithVariation: LI,
+        lobbyName: eI
+      } = (0, XI.m)("connectedGame"), SI = (0, KI.e)(II, eI, !1), fI = (0, aI.j)("customVariationTitle") || (0, AI.v)(LI || II || "");
+      return null !== SI && fI ? `${SI} ${fI}` : SI
     }
   },
-  39492: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => ZF
+  39373: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI
     });
-    var EF = yF(70),
-      VF = yF(15),
-      UF = yF(1920);
+    var AI = eI(73),
+      XI = eI(26),
+      aI = eI(1840);
 
-    function ZF(FF) {
-      const [LF, yF] = (0, EF.useState)((() => VF.b.get("clientEscMenuOptions")[FF]));
-      return (0, UF.f)("appManagerUpdated|clientEscMenuOptions", (LF => {
-        yF(LF[FF])
-      })), LF
+    function KI(II) {
+      const [LI, eI] = (0, AI.useState)((() => XI.e.get("clientEscMenuOptions")[II]));
+      return (0, aI.i)("appManagerUpdated|clientEscMenuOptions", (LI => {
+        eI(LI[II])
+      })), LI
     }
   },
-  10250: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => UF
+  10065: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => aI
     });
-    var EF = yF(70),
-      VF = yF(36);
+    var AI = eI(73),
+      XI = eI(42);
 
-    function UF(FF, LF) {
-      var yF;
-      const [UF, ZF] = (0, EF.useState)(null !== (yF = VF.g.getItem(FF)) && void 0 !== yF ? yF : LF);
-      return [UF, LF => {
-        VF.g.setItem(FF, LF), ZF(LF)
+    function aI(II, LI) {
+      var eI;
+      const [aI, KI] = (0, AI.useState)(null !== (eI = XI.g.getItem(II)) && void 0 !== eI ? eI : LI);
+      return [aI, LI => {
+        XI.g.setItem(II, LI), KI(LI)
       }]
     }
   },
-  39362: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => pF
+  39258: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => SI
     });
-    var EF = yF(70),
-      VF = yF(894);
-    const UF = 2e3,
-      ZF = 1e3;
+    var AI = eI(73),
+      XI = eI(915);
+    const aI = 2e3,
+      KI = 1e3;
 
-    function pF(FF) {
+    function SI(II) {
       let {
-        idleOnly: LF = !1
+        idleOnly: LI = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const [yF, pF] = (0, EF.useState)(FF);
-      return FF && !yF && pF(!0), (0, EF.useEffect)((() => {
-        if (yF) return;
-        if (LF) return (0, VF.e)() ? (0, VF.i)((() => {
-          pF(!0)
+      const [eI, SI] = (0, AI.useState)(II);
+      return II && !eI && SI(!0), (0, AI.useEffect)((() => {
+        if (eI) return;
+        if (LI) return (0, XI.c)() ? (0, XI.f)((() => {
+          SI(!0)
         })) : void 0;
-        let FF = !0;
-        const EF = () => {
-            FF && (FF = !1, pF(!0))
+        let II = !0;
+        const AI = () => {
+            II && (II = !1, SI(!0))
           },
-          uF = "function" === typeof window.requestIdleCallback,
-          HF = uF ? window.requestIdleCallback(EF, {
-            timeout: UF
+          fI = "function" === typeof window.requestIdleCallback,
+          GI = fI ? window.requestIdleCallback(AI, {
+            timeout: aI
           }) : void 0,
-          NF = setTimeout(EF, uF ? UF : ZF);
+          uI = setTimeout(AI, fI ? aI : KI);
         return () => {
-          FF = !1, clearTimeout(NF), void 0 !== HF && window.cancelIdleCallback(HF)
+          II = !1, clearTimeout(uI), void 0 !== GI && window.cancelIdleCallback(GI)
         }
-      }), [yF, LF]), yF
+      }), [eI, LI]), eI
     }
   },
-  39506: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => VF
+  39380: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => XI
     });
-    var EF = yF(70);
+    var AI = eI(73);
 
-    function VF(FF, LF) {
-      (0, EF.useLayoutEffect)((() => {
-        if (!LF) return;
-        const yF = document.documentElement.classList;
-        return yF.add(FF), () => {
-          yF.remove(FF)
+    function XI(II, LI) {
+      (0, AI.useLayoutEffect)((() => {
+        if (!LI) return;
+        const eI = document.documentElement.classList;
+        return eI.add(II), () => {
+          eI.remove(II)
         }
-      }), [FF, LF])
+      }), [II, LI])
     }
   },
-  39091: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => VF
+  39018: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => XI
     });
-    var EF = yF(70);
+    var AI = eI(73);
 
-    function VF(FF) {
+    function XI(II) {
       let {
-        attached: LF = !0,
-        onWheel: yF
+        attached: LI = !0,
+        onWheel: eI
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const VF = (0, EF.useRef)(yF);
-      VF.current = yF, (0, EF.useEffect)((() => {
-        if (!LF) return;
-        const yF = FF.current;
+      const XI = (0, AI.useRef)(eI);
+      XI.current = eI, (0, AI.useEffect)((() => {
+        if (!LI) return;
+        const eI = II.current;
 
-        function EF(FF) {
-          var LF;
-          null === (LF = VF.current) || void 0 === LF || LF.call(VF), Math.abs(FF.deltaY) <= Math.abs(FF.deltaX) || yF.scrollWidth <= yF.clientWidth || (FF.preventDefault(), yF.scrollLeft += FF.deltaY)
+        function AI(II) {
+          var LI;
+          null === (LI = XI.current) || void 0 === LI || LI.call(XI), Math.abs(II.deltaY) <= Math.abs(II.deltaX) || eI.scrollWidth <= eI.clientWidth || (II.preventDefault(), eI.scrollLeft += II.deltaY)
         }
-        return yF.addEventListener("wheel", EF, {
+        return eI.addEventListener("wheel", AI, {
           passive: !1
         }), () => {
-          yF.removeEventListener("wheel", EF)
+          eI.removeEventListener("wheel", AI)
         }
-      }), [FF, LF])
+      }), [II, LI])
     }
   },
-  39327: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => NF,
-      d: () => rF
+  39224: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => uI,
+      e: () => yI
     });
-    var EF = yF(12816),
-      VF = yF(22),
-      UF = yF(1920),
-      ZF = yF(39304),
-      pF = yF(39321);
-    const uF = "bedwarsShopKey";
-    let HF = null;
+    var AI = eI(12660),
+      XI = eI(29),
+      aI = eI(1840),
+      KI = eI(39208),
+      SI = eI(39213);
+    const fI = "bedwarsShopKey";
+    let GI = null;
 
-    function NF(FF, LF) {
-      const yF = (0, pF.D)(FF, (FF => (0, ZF.g)(LF, FF, (0, EF.e)(FF, null))));
-      JSON.stringify(yF) !== JSON.stringify(HF) && (HF = yF, VF.j.Hr(uF, yF, !0))
+    function uI(II, LI) {
+      const eI = (0, SI.L)(II, (II => (0, KI.i)(LI, II, (0, AI.d)(II, null))));
+      JSON.stringify(eI) !== JSON.stringify(GI) && (GI = eI, XI.i.zy(fI, eI, !0))
     }
 
-    function rF() {
-      return (0, UF.g)(uF, HF)
+    function yI() {
+      return (0, aI.m)(fI, GI)
     }
   },
-  39321: (FF, LF, yF) => {
-    yF.d(LF, {
-      B: () => bF,
-      D: () => PF,
-      E: () => qF,
-      G: () => RF,
-      J: () => wF,
-      N: () => QF,
-      e: () => eF,
-      g: () => uF,
-      h: () => AF,
-      l: () => gF,
-      o: () => CF,
-      r: () => aF,
-      u: () => rF,
-      v: () => HF,
-      x: () => NF,
-      z: () => tF
+  39213: (II, LI, eI) => {
+    eI.d(LI, {
+      $: () => pI,
+      A: () => GI,
+      E: () => uI,
+      H: () => WI,
+      I: () => BI,
+      L: () => nI,
+      P: () => mI,
+      T: () => wI,
+      X: () => dI,
+      d: () => JI,
+      g: () => fI,
+      k: () => TI,
+      o: () => UI,
+      p: () => HI,
+      t: () => CI,
+      w: () => yI
     });
-    var EF = yF(39324),
-      VF = yF(39304),
-      UF = yF(1368);
-    const ZF = {
+    var AI = eI(39216),
+      XI = eI(39208),
+      aI = eI(1360);
+    const KI = {
         columns: 6,
         maxRows: 3,
         minTileWidth: 64,
         fullTiles: !1
       },
-      pF = {
+      SI = {
         columns: 4,
         maxRows: 4,
         minTileWidth: 64,
         fullTiles: !1
       };
 
-    function uF(FF, LF) {
-      return (0, UF.u)(FF, LF) ? "upright" : (0, UF.l)(FF, LF) ? "phone" : "wide"
+    function fI(II, LI) {
+      return (0, aI.q)(II, LI) ? "upright" : (0, aI.i)(II, LI) ? "phone" : "wide"
     }
 
-    function HF(FF) {
-      return null === FF || "recycle" === FF
+    function GI(II) {
+      return null === II || "recycle" === II
     }
 
-    function NF(FF) {
-      return "done" === FF || "lost" === FF
+    function uI(II) {
+      return "done" === II || "lost" === II
     }
 
-    function rF(FF) {
-      return Object.keys(FF).some((LF => !!FF[LF].bedwars))
+    function yI(II) {
+      return Object.keys(II).some((LI => !!II[LI].bedwars))
     }
 
-    function AF(FF) {
-      const LF = [],
-        yF = [];
-      for (const EF of (0, VF.m)(FF)) {
-        const VF = FF[EF].bedwars;
-        VF ? LF.push({
-          categoryKey: EF,
-          tab: VF.tab
-        }) : yF.push({
-          categoryKey: EF,
+    function TI(II) {
+      const LI = [],
+        eI = [];
+      for (const AI of (0, XI.r)(II)) {
+        const XI = II[AI].bedwars;
+        XI ? LI.push({
+          categoryKey: AI,
+          tab: XI.tab
+        }) : eI.push({
+          categoryKey: AI,
           tab: null
         })
       }
-      return [...LF, ...yF]
+      return [...LI, ...eI]
     }
 
-    function CF(FF) {
-      return AF(FF).map((FF => {
+    function HI(II) {
+      return TI(II).map((II => {
         let {
-          categoryKey: LF
-        } = FF;
-        return LF
+          categoryKey: LI
+        } = II;
+        return LI
       }))
     }
 
-    function JF(FF, LF) {
-      var yF, EF;
-      return null !== (yF = null === (EF = AF(FF).find((FF => {
+    function vI(II, LI) {
+      var eI, AI;
+      return null !== (eI = null === (AI = TI(II).find((II => {
         let {
-          tab: yF
-        } = FF;
-        return LF(yF)
-      }))) || void 0 === EF ? void 0 : EF.categoryKey) && void 0 !== yF ? yF : null
+          tab: eI
+        } = II;
+        return LI(eI)
+      }))) || void 0 === AI ? void 0 : AI.categoryKey) && void 0 !== eI ? eI : null
     }
 
-    function GF(FF) {
-      for (const yF in FF) {
-        var LF;
-        const EF = null === (LF = FF[yF].bedwars) || void 0 === LF ? void 0 : LF.grid;
-        if (EF) return EF
+    function cI(II) {
+      for (const eI in II) {
+        var LI;
+        const AI = null === (LI = II[eI].bedwars) || void 0 === LI ? void 0 : LI.grid;
+        if (AI) return AI
       }
       return null
     }
 
-    function eF(FF, LF) {
-      const yF = GF(FF);
-      return yF ? "upright" === LF ? {
-        ...pF,
-        columns: yF.uprightColumns,
+    function JI(II, LI) {
+      const eI = cI(II);
+      return eI ? "upright" === LI ? {
+        ...SI,
+        columns: eI.uprightColumns,
         fullTiles: !0
-      } : "phone" === LF ? {
-        columns: yF.columns,
+      } : "phone" === LI ? {
+        columns: eI.columns,
         maxRows: 2,
         minTileWidth: 60,
         fullTiles: !0
       } : {
-        ...ZF,
-        columns: yF.columns
-      } : "upright" === LF ? pF : ZF
+        ...KI,
+        columns: eI.columns
+      } : "upright" === LI ? SI : KI
     }
 
-    function bF(FF, LF) {
-      return GF(FF) ? LF.maxRows : Math.min(LF.maxRows, function(FF, LF) {
+    function BI(II, LI) {
+      return cI(II) ? LI.maxRows : Math.min(LI.maxRows, function(II, LI) {
         let {
-          columns: yF
-        } = LF, EF = 1;
+          columns: eI
+        } = LI, AI = 1;
         for (const {
-            categoryKey: VF,
-            tab: UF
+            categoryKey: XI,
+            tab: aI
           }
-          of AF(FF)) HF(UF) || (EF = Math.max(EF, MF(FF[VF].items, yF)));
-        return EF
-      }(FF, LF))
+          of TI(II)) GI(aI) || (AI = Math.max(AI, zI(II[XI].items, eI)));
+        return AI
+      }(II, LI))
     }
 
-    function vF(FF, LF, yF) {
-      const EF = new Map;
+    function hI(II, LI, eI) {
+      const AI = new Map;
       for (const {
-          categoryKey: VF,
-          tab: UF
+          categoryKey: XI,
+          tab: aI
         }
-        of AF(FF)) {
-        if (HF(UF)) continue;
-        const ZF = FF[VF].items,
-          pF = Math.max(1, MF(ZF, LF.columns, wF(FF, VF, yF))),
-          uF = aF(ZF) ? pF : 0;
-        EF.set(`${pF}:${uF}`, {
-          rows: pF,
-          chipRows: uF
+        of TI(II)) {
+        if (GI(aI)) continue;
+        const KI = II[XI].items,
+          SI = Math.max(1, zI(KI, LI.columns, dI(II, XI, eI))),
+          fI = CI(KI) ? SI : 0;
+        AI.set(`${SI}:${fI}`, {
+          rows: SI,
+          chipRows: fI
         })
       }
-      return [...EF.values()]
+      return [...AI.values()]
     }
 
-    function QF(FF, LF, yF) {
-      return `max(${[{rows:bF(FF,LF),chipRows:0},...vF(FF,LF,yF)].map((FF=>{let{rows:LF,chipRows:yF}=FF;return`
+    function pI(II, LI, eI) {
+      return `max(${[{rows:BI(II,LI),chipRows:0},...hI(II,LI,eI)].map((II=>{let{rows:LI,chipRows:eI}=II;return`
       $ {
-        LF
+        LI
       }*
       var (--bwTileH) + $ {
-        yF
+        eI
       }*
       var (--bwChipH) + $ {
-        LF - 1
+        LI - 1
       }*
       var (--bwGap)`})).join(", ")})`
     }
 
-    function MF(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const EF = null !== yF && void 0 !== yF ? yF : Math.ceil(qF(FF).length / LF);
-      return gF(FF).length > 0 ? EF + 1 : EF
+    function zI(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const AI = null !== eI && void 0 !== eI ? eI : Math.ceil(mI(II).length / LI);
+      return UI(II).length > 0 ? AI + 1 : AI
     }
 
-    function wF(FF, LF, yF) {
-      var EF;
-      const VF = GF(FF);
-      return "upright" === yF && VF && null !== (EF = FF[LF].bedwars) && void 0 !== EF && EF.transposeUpright ? VF.columns : null
+    function dI(II, LI, eI) {
+      var AI;
+      const XI = cI(II);
+      return "upright" === eI && XI && null !== (AI = II[LI].bedwars) && void 0 !== AI && AI.transposeUpright ? XI.columns : null
     }
 
-    function aF(FF) {
-      return Object.values(FF).some((FF => {
-        var LF;
-        return void 0 !== (null === (LF = FF.bedwars) || void 0 === LF ? void 0 : LF.chipIn)
+    function CI(II) {
+      return Object.values(II).some((II => {
+        var LI;
+        return void 0 !== (null === (LI = II.bedwars) || void 0 === LI ? void 0 : LI.chipIn)
       }))
     }
 
-    function RF(FF, LF) {
-      const yF = FF.bedwars;
-      return null !== yF && void 0 !== yF && yF.lost ? "lost" : !1 === FF.canBuy || null !== yF && void 0 !== yF && yF.tiers && yF.tiers.owned >= yF.tiers.total ? "done" : LF ? "buy" : "short"
+    function wI(II, LI) {
+      const eI = II.bedwars;
+      return null !== eI && void 0 !== eI && eI.lost ? "lost" : !1 === II.canBuy || null !== eI && void 0 !== eI && eI.tiers && eI.tiers.owned >= eI.tiers.total ? "done" : LI ? "buy" : "short"
     }
 
-    function qF(FF) {
-      return (0, VF.m)(FF).filter((LF => {
-        var yF;
-        return !(null !== (yF = FF[LF].bedwars) && void 0 !== yF && yF.board)
+    function mI(II) {
+      return (0, XI.r)(II).filter((LI => {
+        var eI;
+        return !(null !== (eI = II[LI].bedwars) && void 0 !== eI && eI.board)
       }))
     }
 
-    function gF(FF) {
-      const LF = [];
-      for (const VF of EF.e)
-        for (const EF in FF) {
-          var yF;
-          (null === (yF = FF[EF].bedwars) || void 0 === yF ? void 0 : yF.board) === VF && LF.push({
-            stat: VF,
-            itemKey: EF
+    function UI(II) {
+      const LI = [];
+      for (const XI of AI.d)
+        for (const AI in II) {
+          var eI;
+          (null === (eI = II[AI].bedwars) || void 0 === eI ? void 0 : eI.board) === XI && LI.push({
+            stat: XI,
+            itemKey: AI
           })
         }
-      return LF
+      return LI
     }
-    const fF = ["quickBuy", "luckyBlocks"];
+    const sI = ["quickBuy", "luckyBlocks"];
 
-    function tF(FF) {
-      return null !== FF && fF.includes(FF)
-    }
-
-    function XF(FF) {
-      var LF;
-      return null !== (LF = JF(FF, tF)) && void 0 !== LF ? LF : JF(FF, (FF => "upgrades" === FF))
+    function WI(II) {
+      return null !== II && sI.includes(II)
     }
 
-    function kF(FF, LF) {
-      const yF = JF(FF, tF);
-      return null !== yF && Object.values(FF[yF].items).some(LF)
+    function FI(II) {
+      var LI;
+      return null !== (LI = vI(II, WI)) && void 0 !== LI ? LI : vI(II, (II => "upgrades" === II))
     }
 
-    function PF(FF, LF) {
-      return rF(FF) ? {
-        opens: XF(FF),
-        goldDot: kF(FF, LF)
+    function lI(II, LI) {
+      const eI = vI(II, WI);
+      return null !== eI && Object.values(II[eI].items).some(LI)
+    }
+
+    function nI(II, LI) {
+      return yI(II) ? {
+        opens: FI(II),
+        goldDot: lI(II, LI)
       } : null
     }
   },
-  39230: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => bF
+  39145: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => BI
     });
-    yF(39238);
-    var EF = yF(1302),
-      VF = yF.n(EF),
-      UF = yF(70),
-      ZF = yF(39226);
+    eI(39147);
+    var AI = eI(1309),
+      XI = eI.n(AI),
+      aI = eI(73),
+      KI = eI(39136);
 
-    function pF(FF, LF) {
-      return Math.max(1, Math.round(FF * LF))
+    function SI(II, LI) {
+      return Math.max(1, Math.round(II * LI))
     }
 
-    function uF(FF, LF) {
-      const yF = LF * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        EF = function(FF, LF) {
-          if (FF.lines) return pF(FF.lineThickness, LF) % 2;
-          if (FF.dot) return pF(FF.dotSize, LF) % 2;
-          return HF(FF, LF) % 2
-        }(FF, LF),
-        VF = NF(FF.lineThickness * yF, EF),
-        UF = pF(FF.lineLength, yF),
-        ZF = Math.round(FF.gap * yF),
-        uF = FF.outline > 0 ? pF(FF.outline, yF) : 0,
-        AF = [];
-      if (FF.lines && (AF.push({
-          x: VF + ZF,
+    function fI(II, LI) {
+      const eI = LI * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        AI = function(II, LI) {
+          if (II.lines) return SI(II.lineThickness, LI) % 2;
+          if (II.dot) return SI(II.dotSize, LI) % 2;
+          return GI(II, LI) % 2
+        }(II, LI),
+        XI = uI(II.lineThickness * eI, AI),
+        aI = SI(II.lineLength, eI),
+        KI = Math.round(II.gap * eI),
+        fI = II.outline > 0 ? SI(II.outline, eI) : 0,
+        TI = [];
+      if (II.lines && (TI.push({
+          x: XI + KI,
           y: 0,
-          w: UF,
-          h: VF,
+          w: aI,
+          h: XI,
           arm: "right"
-        }), AF.push({
-          x: -ZF - UF,
+        }), TI.push({
+          x: -KI - aI,
           y: 0,
-          w: UF,
-          h: VF,
+          w: aI,
+          h: XI,
           arm: "left"
-        }), AF.push({
+        }), TI.push({
           x: 0,
-          y: VF + ZF,
-          w: VF,
-          h: UF,
+          y: XI + KI,
+          w: XI,
+          h: aI,
           arm: "down"
-        }), FF.tStyle || AF.push({
+        }), II.tStyle || TI.push({
           x: 0,
-          y: -ZF - UF,
-          w: VF,
-          h: UF,
+          y: -KI - aI,
+          w: XI,
+          h: aI,
           arm: "up"
-        }), 0 === ZF && AF.push({
+        }), 0 === KI && TI.push({
           x: 0,
           y: 0,
-          w: VF,
-          h: VF
-        })), FF.dot) {
-        const LF = NF(FF.dotSize * yF, EF),
-          UF = FF.lines && 0 === ZF && FF.dotSize > FF.lineThickness ? Math.max(LF, VF + 2) : LF,
-          pF = (VF - UF) / 2;
-        AF.push({
-          x: pF,
-          y: pF,
-          w: UF,
-          h: UF
+          w: XI,
+          h: XI
+        })), II.dot) {
+        const LI = uI(II.dotSize * eI, AI),
+          aI = II.lines && 0 === KI && II.dotSize > II.lineThickness ? Math.max(LI, XI + 2) : LI,
+          SI = (XI - aI) / 2;
+        TI.push({
+          x: SI,
+          y: SI,
+          w: aI,
+          h: aI
         })
       }
-      const CF = AF.map((FF => ({
-        ...FF,
-        x: FF.x - uF,
-        y: FF.y - uF,
-        w: FF.w + 2 * uF,
-        h: FF.h + 2 * uF
+      const HI = TI.map((II => ({
+        ...II,
+        x: II.x - fI,
+        y: II.y - fI,
+        w: II.w + 2 * fI,
+        h: II.h + 2 * fI
       })));
-      let JF = null,
-        GF = null;
-      if (FF.circle) {
-        const LF = pF(FF.circleThickness, yF),
-          UF = function(FF, LF) {
-            return FF + (FF % 2 === LF ? 0 : 1)
-          }(HF(FF, yF), EF),
-          ZF = (VF - UF) / 2;
-        JF = rF(ZF, UF, LF), uF > 0 && (GF = rF(ZF - uF, UF + 2 * uF, LF + 2 * uF))
+      let vI = null,
+        cI = null;
+      if (II.circle) {
+        const LI = SI(II.circleThickness, eI),
+          aI = function(II, LI) {
+            return II + (II % 2 === LI ? 0 : 1)
+          }(GI(II, eI), AI),
+          KI = (XI - aI) / 2;
+        vI = yI(KI, aI, LI), fI > 0 && (cI = yI(KI - fI, aI + 2 * fI, LI + 2 * fI))
       }
       return {
-        cell: VF,
-        fills: AF,
-        outlines: uF > 0 ? CF : [],
-        ring: JF,
-        ringOutline: GF
+        cell: XI,
+        fills: TI,
+        outlines: fI > 0 ? HI : [],
+        ring: vI,
+        ringOutline: cI
       }
     }
 
-    function HF(FF, LF) {
-      return Math.round(FF.circleRadius * LF * 2 + pF(FF.circleThickness, LF))
+    function GI(II, LI) {
+      return Math.round(II.circleRadius * LI * 2 + SI(II.circleThickness, LI))
     }
 
-    function NF(FF, LF) {
-      return Math.max(2 - LF, 2 * Math.round((FF - LF) / 2) + LF)
+    function uI(II, LI) {
+      return Math.max(2 - LI, 2 * Math.round((II - LI) / 2) + LI)
     }
 
-    function rF(FF, LF, yF) {
-      const EF = 2 * yF >= LF - 1;
+    function yI(II, LI, eI) {
+      const AI = 2 * eI >= LI - 1;
       return {
-        x: FF,
-        y: FF,
-        size: LF,
-        border: Math.min(yF, Math.floor(LF / 2)),
-        filled: EF
+        x: II,
+        y: II,
+        size: LI,
+        border: Math.min(eI, Math.floor(LI / 2)),
+        filled: AI
       }
     }
-    var AF = yF(1343);
-    const CF = 1.4,
-      JF = .999,
-      GF = .001;
+    var TI = eI(1336);
+    const HI = 1.4,
+      vI = .999,
+      cI = .001;
 
-    function eF(FF) {
-      return String(FF ? JF : GF)
+    function JI(II) {
+      return String(II ? vI : cI)
     }
 
-    function bF(FF) {
-      return "classic" === FF.settings.style ? (0, AF.jsx)(MF, {
-        ...FF
-      }) : (0, AF.jsx)(tF, {
-        ...FF
+    function BI(II) {
+      return "classic" === II.settings.style ? (0, TI.jsx)(zI, {
+        ...II
+      }) : (0, TI.jsx)(WI, {
+        ...II
       })
     }
-    const vF = .125;
+    const hI = .125;
 
-    function QF(FF, LF) {
-      const yF = {};
-      if (FF.color !== ZF.e.color && (yF.color = (0, ZF.j)(FF.color)), FF.opacity !== ZF.e.opacity && (yF.opacity = FF.opacity / 100), FF.outline !== ZF.e.outline || FF.outlineColor !== ZF.e.outlineColor) {
-        const LF = FF.outline,
-          EF = (0, ZF.j)(FF.outlineColor);
-        yF.textShadow = LF > 0 ? `-${LF}px 0 ${EF}, 0 ${LF}px ${EF}, ${LF}px 0 ${EF}, 0 -${LF}px ${EF}` : "none"
+    function pI(II, LI) {
+      const eI = {};
+      if (II.color !== KI.i.color && (eI.color = (0, KI.o)(II.color)), II.opacity !== KI.i.opacity && (eI.opacity = II.opacity / 100), II.outline !== KI.i.outline || II.outlineColor !== KI.i.outlineColor) {
+        const LI = II.outline,
+          AI = (0, KI.o)(II.outlineColor);
+        eI.textShadow = LI > 0 ? `-${LI}px 0 ${AI}, 0 ${LI}px ${AI}, ${LI}px 0 ${AI}, 0 -${LI}px ${AI}` : "none"
       }
-      if (FF.size !== ZF.e.size) {
-        const EF = FF.size / 100;
-        yF.fontSize = LF ? `calc(max(1.3rem, 18px) * ${EF})` : `calc(1.3rem * ${EF})`, yF.marginTop = `-${vF}em`, yF.transformOrigin = `50% calc(50% + ${vF}em)`
+      if (II.size !== KI.i.size) {
+        const AI = II.size / 100;
+        eI.fontSize = LI ? `calc(max(1.3rem, 18px) * ${AI})` : `calc(1.3rem * ${AI})`, eI.marginTop = `-${hI}em`, eI.transformOrigin = `50% calc(50% + ${hI}em)`
       }
-      return yF
+      return eI
     }
 
-    function MF(FF) {
+    function zI(II) {
       let {
-        settings: LF,
-        touch: yF,
-        inPreview: EF,
-        inEditor: ZF,
-        pressed: pF = !1,
-        pressRef: uF
-      } = FF;
-      const HF = (0, UF.useRef)(null),
-        NF = (0, UF.useRef)(null),
-        rF = void 0 !== uF && LF.growOnClick;
-      (0, UF.useLayoutEffect)((() => {
-        if (uF && rF) return uF.current = FF => {
-          HF.current && NF.current && (HF.current.style.opacity = eF(!FF), NF.current.style.opacity = eF(FF))
+        settings: LI,
+        touch: eI,
+        inPreview: AI,
+        inEditor: KI,
+        pressed: SI = !1,
+        pressRef: fI
+      } = II;
+      const GI = (0, aI.useRef)(null),
+        uI = (0, aI.useRef)(null),
+        yI = void 0 !== fI && LI.growOnClick;
+      (0, aI.useLayoutEffect)((() => {
+        if (fI && yI) return fI.current = II => {
+          GI.current && uI.current && (GI.current.style.opacity = JI(!II), uI.current.style.opacity = JI(II))
         }, () => {
-          uF.current = null
+          fI.current = null
         }
-      }), [uF, rF]);
-      const JF = FF => (0, AF.jsx)("div", {
-        className: VF()("Crosshair", {
-          Touch: yF,
-          CrosshairInPreview: EF,
-          CrosshairInEditor: ZF || EF
+      }), [fI, yI]);
+      const vI = II => (0, TI.jsx)("div", {
+        className: XI()("Crosshair", {
+          Touch: eI,
+          CrosshairInPreview: AI,
+          CrosshairInEditor: KI || AI
         }),
         style: {
-          transform: FF ? `scale(${CF})` : "scale(1)",
-          ...QF(LF, yF)
+          transform: II ? `scale(${HI})` : "scale(1)",
+          ...pI(LI, eI)
         },
         children: "+"
       });
-      return rF ? (0, AF.jsxs)(AF.Fragment, {
-        children: [(0, AF.jsx)("div", {
+      return yI ? (0, TI.jsxs)(TI.Fragment, {
+        children: [(0, TI.jsx)("div", {
           className: "CrosshairPressSwap",
-          ref: HF,
+          ref: GI,
           style: {
-            opacity: eF(!pF)
+            opacity: JI(!SI)
           },
-          children: JF(!1)
-        }), (0, AF.jsx)("div", {
+          children: vI(!1)
+        }), (0, TI.jsx)("div", {
           className: "CrosshairPressSwap",
-          ref: NF,
+          ref: uI,
           style: {
-            opacity: eF(pF)
+            opacity: JI(SI)
           },
-          children: JF(!0)
+          children: vI(!0)
         })]
-      }) : JF(pF && LF.growOnClick)
+      }) : vI(SI && LI.growOnClick)
     }
 
-    function wF(FF, LF) {
-      return FF / LF + "px"
+    function dI(II, LI) {
+      return II / LI + "px"
     }
 
-    function aF(FF, LF, yF, EF) {
+    function CI(II, LI, eI, AI) {
       return {
-        ...gF(FF, LF, yF),
-        width: wF(FF.w, yF),
-        height: wF(FF.h, yF),
-        background: EF
+        ...UI(II, LI, eI),
+        width: dI(II.w, eI),
+        height: dI(II.h, eI),
+        background: AI
       }
     }
 
-    function RF(FF, LF, yF) {
+    function wI(II, LI, eI) {
       return {
-        left: wF(FF.x, LF),
-        top: wF(FF.y, LF),
-        width: wF(FF.size, LF),
-        height: wF(FF.size, LF),
-        borderWidth: wF(FF.border, LF),
-        borderColor: yF,
-        background: FF.filled ? yF : void 0
+        left: dI(II.x, LI),
+        top: dI(II.y, LI),
+        width: dI(II.size, LI),
+        height: dI(II.size, LI),
+        borderWidth: dI(II.border, LI),
+        borderColor: eI,
+        background: II.filled ? eI : void 0
       }
     }
-    const qF = {
+    const mI = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function gF(FF, LF, yF) {
-      const [EF, VF] = FF.arm ? qF[FF.arm] : [0, 0], UF = Math.round(LF * yF);
+    function UI(II, LI, eI) {
+      const [AI, XI] = II.arm ? mI[II.arm] : [0, 0], aI = Math.round(LI * eI);
       return {
-        left: wF(FF.x + EF * UF, yF),
-        top: wF(FF.y + VF * UF, yF)
+        left: dI(II.x + AI * aI, eI),
+        top: dI(II.y + XI * aI, eI)
       }
     }
 
-    function fF(FF) {
-      return FF.arm ? {
-        "data-arm": FF.arm,
-        "data-x": FF.x,
-        "data-y": FF.y
+    function sI(II) {
+      return II.arm ? {
+        "data-arm": II.arm,
+        "data-x": II.x,
+        "data-y": II.y
       } : {}
     }
 
-    function tF(FF) {
+    function WI(II) {
       let {
-        settings: LF,
-        inPreview: yF,
-        inEditor: EF,
-        pressed: pF = !1,
-        spread: HF,
-        spreadRef: NF
-      } = FF;
-      const rF = (0, UF.useRef)(null),
+        settings: LI,
+        inPreview: eI,
+        inEditor: AI,
+        pressed: SI = !1,
+        spread: GI,
+        spreadRef: uI
+      } = II;
+      const yI = (0, aI.useRef)(null),
         {
-          box: JF,
-          dpr: GF
-        } = function(FF) {
-          const [LF, yF] = (0, UF.useState)({
+          box: vI,
+          dpr: cI
+        } = function(II) {
+          const [LI, eI] = (0, aI.useState)({
             box: {
               left: 0,
               top: 0,
@@ -2139,200 +2139,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, UF.useLayoutEffect)((() => {
-            const LF = FF.current;
-            if (!LF) return;
-            const EF = () => {
-              const FF = LF.getBoundingClientRect(),
-                EF = window.devicePixelRatio || 1;
-              yF((LF => LF.dpr === EF && LF.box.left === FF.left && LF.box.top === FF.top && LF.box.width === FF.width && LF.box.height === FF.height ? LF : {
+          return (0, aI.useLayoutEffect)((() => {
+            const LI = II.current;
+            if (!LI) return;
+            const AI = () => {
+              const II = LI.getBoundingClientRect(),
+                AI = window.devicePixelRatio || 1;
+              eI((LI => LI.dpr === AI && LI.box.left === II.left && LI.box.top === II.top && LI.box.width === II.width && LI.box.height === II.height ? LI : {
                 box: {
-                  left: FF.left,
-                  top: FF.top,
-                  width: FF.width,
-                  height: FF.height
+                  left: II.left,
+                  top: II.top,
+                  width: II.width,
+                  height: II.height
                 },
-                dpr: EF
+                dpr: AI
               }))
             };
-            EF();
-            const VF = new ResizeObserver(EF);
-            return VF.observe(LF), window.addEventListener("resize", EF), window.addEventListener("scroll", EF, !0), () => {
-              VF.disconnect(), window.removeEventListener("resize", EF), window.removeEventListener("scroll", EF, !0)
+            AI();
+            const XI = new ResizeObserver(AI);
+            return XI.observe(LI), window.addEventListener("resize", AI), window.addEventListener("scroll", AI, !0), () => {
+              XI.disconnect(), window.removeEventListener("resize", AI), window.removeEventListener("scroll", AI, !0)
             }
-          }), [FF]), LF
-        }(rF),
-        eF = (0, UF.useRef)(GF);
-      eF.current = GF;
-      const bF = uF(LF, GF, pF && LF.growOnClick ? CF : 1),
-        vF = function(FF, LF, yF) {
-          const EF = Math.round((FF.left + FF.width / 2) * yF - LF / 2),
-            VF = Math.round((FF.top + FF.height / 2) * yF - LF / 2);
+          }), [II]), LI
+        }(yI),
+        JI = (0, aI.useRef)(cI);
+      JI.current = cI;
+      const BI = fI(LI, cI, SI && LI.growOnClick ? HI : 1),
+        hI = function(II, LI, eI) {
+          const AI = Math.round((II.left + II.width / 2) * eI - LI / 2),
+            XI = Math.round((II.top + II.height / 2) * eI - LI / 2);
           return {
-            x: EF / yF - FF.left,
-            y: VF / yF - FF.top
+            x: AI / eI - II.left,
+            y: XI / eI - II.top
           }
-        }(JF, bF.cell, GF),
-        QF = (0, ZF.j)(LF.color),
-        MF = (0, ZF.j)(LF.outlineColor),
-        wF = (0, UF.useRef)(0);
-      (0, UF.useLayoutEffect)((() => {
-        if (NF) return NF.current = FF => {
-          var LF;
-          wF.current = FF, null === (LF = rF.current) || void 0 === LF || LF.querySelectorAll("[data-arm]").forEach((LF => {
-            Object.assign(LF.style, gF(function(FF) {
+        }(vI, BI.cell, cI),
+        pI = (0, KI.o)(LI.color),
+        zI = (0, KI.o)(LI.outlineColor),
+        dI = (0, aI.useRef)(0);
+      (0, aI.useLayoutEffect)((() => {
+        if (uI) return uI.current = II => {
+          var LI;
+          dI.current = II, null === (LI = yI.current) || void 0 === LI || LI.querySelectorAll("[data-arm]").forEach((LI => {
+            Object.assign(LI.style, UI(function(II) {
               return {
-                x: Number(FF.dataset.x),
-                y: Number(FF.dataset.y),
-                arm: FF.dataset.arm
+                x: Number(II.dataset.x),
+                y: Number(II.dataset.y),
+                arm: II.dataset.arm
               }
-            }(LF), FF, eF.current))
+            }(LI), II, JI.current))
           }))
         }, () => {
-          NF.current = null
+          uI.current = null
         }
-      }), [NF]);
-      const qF = null !== HF && void 0 !== HF ? HF : wF.current;
-      return (0, AF.jsx)("div", {
-        ref: rF,
-        className: VF()("CrosshairShapes", {
-          CrosshairInPreview: yF,
-          CrosshairInEditor: EF || yF,
-          CrosshairSpreads: void 0 !== NF
+      }), [uI]);
+      const mI = null !== GI && void 0 !== GI ? GI : dI.current;
+      return (0, TI.jsx)("div", {
+        ref: yI,
+        className: XI()("CrosshairShapes", {
+          CrosshairInPreview: eI,
+          CrosshairInEditor: AI || eI,
+          CrosshairSpreads: void 0 !== uI
         }),
-        children: (0, AF.jsx)("div", {
+        children: (0, TI.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: vF.x,
-            top: vF.y,
-            opacity: LF.opacity / 100
+            left: hI.x,
+            top: hI.y,
+            opacity: LI.opacity / 100
           },
-          children: (0, AF.jsxs)("div", {
+          children: (0, TI.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [bF.ringOutline && (0, AF.jsx)("div", {
+            children: [BI.ringOutline && (0, TI.jsx)("div", {
               className: "CrosshairRing",
-              style: RF(bF.ringOutline, GF, MF)
-            }), bF.outlines.map(((FF, LF) => (0, AF.jsx)("div", {
+              style: wI(BI.ringOutline, cI, zI)
+            }), BI.outlines.map(((II, LI) => (0, TI.jsx)("div", {
               className: "CrosshairPart",
-              ...fF(FF),
-              style: aF(FF, qF, GF, MF)
-            }, `o${LF}`))), bF.ring && (0, AF.jsx)("div", {
+              ...sI(II),
+              style: CI(II, mI, cI, zI)
+            }, `o${LI}`))), BI.ring && (0, TI.jsx)("div", {
               className: "CrosshairRing",
-              style: RF(bF.ring, GF, QF)
-            }), bF.fills.map(((FF, LF) => (0, AF.jsx)("div", {
+              style: wI(BI.ring, cI, pI)
+            }), BI.fills.map(((II, LI) => (0, TI.jsx)("div", {
               className: "CrosshairPart",
-              ...fF(FF),
-              style: aF(FF, qF, GF, QF)
-            }, `f${LF}`)))]
+              ...sI(II),
+              style: CI(II, mI, cI, pI)
+            }, `f${LI}`)))]
           })
         })
       })
     }
   },
-  39240: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => NF,
-      d: () => eF,
-      h: () => GF
+  39151: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => uI,
+      i: () => JI,
+      m: () => cI
     });
-    var EF = yF(39226);
-    const VF = "XH1-",
-      UF = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      ZF = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      pF = ["color", "outlineColor"],
-      uF = 1 + 3 * pF.length + ZF.length + 1,
-      HF = Math.ceil(8 * uF / Math.log2(62)),
-      NF = VF.length + HF;
+    var AI = eI(39136);
+    const XI = "XH1-",
+      aI = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      KI = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      SI = ["color", "outlineColor"],
+      fI = 1 + 3 * SI.length + KI.length + 1,
+      GI = Math.ceil(8 * fI / Math.log2(62)),
+      uI = XI.length + GI;
 
-    function rF(FF) {
-      let LF = 90;
-      for (const yF of FF) LF = 31 * LF + yF & 255;
-      return LF
+    function yI(II) {
+      let LI = 90;
+      for (const eI of II) LI = 31 * LI + eI & 255;
+      return LI
     }
-    const AF = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      CF = BigInt(AF.length);
+    const TI = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      HI = BigInt(TI.length);
 
-    function JF(FF, LF) {
-      let yF = 0n;
-      for (const VF of FF) {
-        const FF = AF.indexOf(VF);
-        if (FF < 0) return null;
-        yF = yF * CF + BigInt(FF)
+    function vI(II, LI) {
+      let eI = 0n;
+      for (const XI of II) {
+        const II = TI.indexOf(XI);
+        if (II < 0) return null;
+        eI = eI * HI + BigInt(II)
       }
-      if (yF >> BigInt(8 * LF) !== 0n) return null;
-      const EF = [];
-      for (let VF = 0; VF < LF; VF++) EF.unshift(Number(0xffn & yF)), yF >>= 8n;
-      return EF
+      if (eI >> BigInt(8 * LI) !== 0n) return null;
+      const AI = [];
+      for (let XI = 0; XI < LI; XI++) AI.unshift(Number(0xffn & eI)), eI >>= 8n;
+      return AI
     }
 
-    function GF(FF) {
-      let LF = "shapes" === FF.style ? 1 : 0;
-      UF.forEach(((yF, EF) => {
-        FF[yF] && (LF |= 1 << EF + 1)
+    function cI(II) {
+      let LI = "shapes" === II.style ? 1 : 0;
+      aI.forEach(((eI, AI) => {
+        II[eI] && (LI |= 1 << AI + 1)
       }));
-      const yF = [LF];
-      for (const VF of pF) {
-        const LF = (0, EF.g)(VF, FF[VF]);
-        yF.push(LF >> 16 & 255, LF >> 8 & 255, 255 & LF)
+      const eI = [LI];
+      for (const XI of SI) {
+        const LI = (0, AI.k)(XI, II[XI]);
+        eI.push(LI >> 16 & 255, LI >> 8 & 255, 255 & LI)
       }
-      for (const VF of ZF) {
+      for (const XI of KI) {
         const {
-          min: LF,
-          step: UF
-        } = EF.b[VF];
-        yF.push(Math.round(((0, EF.g)(VF, FF[VF]) - LF) / UF))
+          min: LI,
+          step: aI
+        } = AI.e[XI];
+        eI.push(Math.round(((0, AI.k)(XI, II[XI]) - LI) / aI))
       }
-      return yF.push(rF(yF)), VF + function(FF, LF) {
-        let yF = 0n;
-        for (const VF of FF) yF = yF << 8n | BigInt(VF);
-        let EF = "";
-        for (let VF = 0; VF < LF; VF++) EF = AF[Number(yF % CF)] + EF, yF /= CF;
-        return EF
-      }(yF, HF)
+      return eI.push(yI(eI)), XI + function(II, LI) {
+        let eI = 0n;
+        for (const XI of II) eI = eI << 8n | BigInt(XI);
+        let AI = "";
+        for (let XI = 0; XI < LI; XI++) AI = TI[Number(eI % HI)] + AI, eI /= HI;
+        return AI
+      }(eI, GI)
     }
 
-    function eF(FF) {
-      for (const LF of FF.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${HF}})`, "gi"))) {
-        const FF = bF(JF(LF[1], uF));
-        if (FF) return FF
+    function JI(II) {
+      for (const LI of II.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${GI}})`, "gi"))) {
+        const II = BI(vI(LI[1], fI));
+        if (II) return II
       }
       return null
     }
 
-    function bF(FF) {
-      if (!FF || FF.length !== uF || rF(FF.slice(0, -1)) !== FF[FF.length - 1]) return null;
-      const LF = FF[0],
-        yF = {
-          ...EF.e,
-          style: 1 & LF ? "shapes" : "classic"
+    function BI(II) {
+      if (!II || II.length !== fI || yI(II.slice(0, -1)) !== II[II.length - 1]) return null;
+      const LI = II[0],
+        eI = {
+          ...AI.i,
+          style: 1 & LI ? "shapes" : "classic"
         };
-      UF.forEach(((FF, EF) => {
-        yF[FF] = 0 !== (LF & 1 << EF + 1)
+      aI.forEach(((II, AI) => {
+        eI[II] = 0 !== (LI & 1 << AI + 1)
       }));
-      let VF = 1;
-      for (const EF of pF) yF[EF] = FF[VF] << 16 | FF[VF + 1] << 8 | FF[VF + 2], VF += 3;
-      for (const UF of ZF) {
+      let XI = 1;
+      for (const AI of SI) eI[AI] = II[XI] << 16 | II[XI + 1] << 8 | II[XI + 2], XI += 3;
+      for (const aI of KI) {
         const {
-          min: LF,
-          step: ZF
-        } = EF.b[UF];
-        yF[UF] = (0, EF.g)(UF, LF + FF[VF] * ZF), VF++
+          min: LI,
+          step: KI
+        } = AI.e[aI];
+        eI[aI] = (0, AI.k)(aI, LI + II[XI] * KI), XI++
       }
-      return yF
+      return eI
     }
   },
-  39226: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => EF,
-      e: () => VF,
-      g: () => UF,
-      j: () => HF,
-      m: () => uF,
-      o: () => NF,
-      q: () => pF,
-      s: () => ZF
+  39136: (II, LI, eI) => {
+    eI.d(LI, {
+      C: () => KI,
+      e: () => AI,
+      i: () => XI,
+      k: () => aI,
+      o: () => GI,
+      r: () => fI,
+      u: () => uI,
+      y: () => SI
     });
-    const EF = {
+    const AI = {
         opacity: {
           min: 5,
           max: 100,
@@ -2389,7 +2389,7 @@ export const modules = {
           step: 1
         }
       },
-      VF = Object.freeze({
+      XI = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -2410,114 +2410,114 @@ export const modules = {
         forGuns: !1
       });
 
-    function UF(FF, LF) {
-      var yF;
+    function aI(II, LI) {
+      var eI;
       const {
-        min: UF,
-        max: ZF,
-        step: pF
-      } = EF[FF];
-      if (!Number.isFinite(LF)) return VF[FF];
-      const uF = (null !== (yF = String(pF).split(".")[1]) && void 0 !== yF ? yF : "").length,
-        HF = Number((Math.round(LF / pF) * pF).toFixed(uF));
-      return Math.min(ZF, Math.max(UF, HF))
+        min: aI,
+        max: KI,
+        step: SI
+      } = AI[II];
+      if (!Number.isFinite(LI)) return XI[II];
+      const fI = (null !== (eI = String(SI).split(".")[1]) && void 0 !== eI ? eI : "").length,
+        GI = Number((Math.round(LI / SI) * SI).toFixed(fI));
+      return Math.min(KI, Math.max(aI, GI))
     }
 
-    function ZF(FF, LF, yF) {
-      const EF = "number" === typeof yF ? UF(LF, yF) : yF;
+    function KI(II, LI, eI) {
+      const AI = "number" === typeof eI ? aI(LI, eI) : eI;
       return {
-        ...FF,
-        [LF]: EF
+        ...II,
+        [LI]: AI
       }
     }
 
-    function pF(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(VF).every((EF => yF.includes(EF) || FF[EF] === LF[EF]))
+    function SI(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(XI).every((AI => eI.includes(AI) || II[AI] === LI[AI]))
     }
 
-    function uF(FF) {
-      return pF(FF, VF)
+    function fI(II) {
+      return SI(II, XI)
     }
 
-    function HF(FF) {
-      return `#${FF.toString(16).padStart(6,"0")}`
+    function GI(II) {
+      return `#${II.toString(16).padStart(6,"0")}`
     }
 
-    function NF(FF) {
-      const LF = /^#?([0-9a-f]{6})$/i.exec(FF.trim());
-      return LF ? parseInt(LF[1], 16) : null
+    function uI(II) {
+      const LI = /^#?([0-9a-f]{6})$/i.exec(II.trim());
+      return LI ? parseInt(LI[1], 16) : null
     }
   },
-  39246: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => NF,
-      d: () => rF,
-      f: () => AF,
-      j: () => CF
+  39153: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => uI,
+      h: () => yI,
+      i: () => TI,
+      j: () => HI
     });
-    var EF = yF(70),
-      VF = yF(36),
-      UF = yF(39240),
-      ZF = yF(39226);
-    const pF = "crosshairCode";
-    let uF = null;
-    const HF = new Set;
+    var AI = eI(73),
+      XI = eI(42),
+      aI = eI(39151),
+      KI = eI(39136);
+    const SI = "crosshairCode";
+    let fI = null;
+    const GI = new Set;
 
-    function NF() {
-      if (null === uF) {
-        var FF;
-        const LF = VF.g.getItem(pF);
-        uF = null !== (FF = "string" === typeof LF ? (0, UF.d)(LF) : null) && void 0 !== FF ? FF : ZF.e
+    function uI() {
+      if (null === fI) {
+        var II;
+        const LI = XI.g.getItem(SI);
+        fI = null !== (II = "string" === typeof LI ? (0, aI.i)(LI) : null) && void 0 !== II ? II : KI.i
       }
-      return uF
+      return fI
     }
 
-    function rF(FF) {
-      uF = FF, (0, ZF.m)(FF) ? VF.g.removeItem(pF) : VF.g.setItem(pF, (0, UF.h)(FF));
-      for (const LF of HF) LF()
+    function yI(II) {
+      fI = II, (0, KI.r)(II) ? XI.g.removeItem(SI) : XI.g.setItem(SI, (0, aI.m)(II));
+      for (const LI of GI) LI()
     }
 
-    function AF(FF) {
-      return HF.add(FF), () => {
-        HF.delete(FF)
+    function TI(II) {
+      return GI.add(II), () => {
+        GI.delete(II)
       }
     }
 
-    function CF() {
-      const [FF, LF] = (0, EF.useState)(NF);
-      return (0, EF.useEffect)((() => {
-        const FF = () => {
-          LF(NF())
+    function HI() {
+      const [II, LI] = (0, AI.useState)(uI);
+      return (0, AI.useEffect)((() => {
+        const II = () => {
+          LI(uI())
         };
-        return FF(), AF(FF)
-      }), []), FF
+        return II(), TI(II)
+      }), []), II
     }
   },
-  39191: (FF, LF, yF) => {
-    function EF(FF, LF) {
-      return LF || "hotbar" !== FF
+  39091: (II, LI, eI) => {
+    function AI(II, LI) {
+      return LI || "hotbar" !== II
     }
 
-    function VF(FF, LF) {
-      const yF = FF.hudInfoPosition;
-      return null !== yF && EF(yF, LF) ? yF : LF ? "bottomLeft" : "topLeft"
+    function XI(II, LI) {
+      const eI = II.hudInfoPosition;
+      return null !== eI && AI(eI, LI) ? eI : LI ? "bottomLeft" : "topLeft"
     }
-    yF.d(LF, {
-      c: () => EF,
-      d: () => VF
+    eI.d(LI, {
+      e: () => AI,
+      f: () => XI
     })
   },
-  39066: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => ZF,
-      e: () => pF,
-      g: () => UF,
-      i: () => uF
+  38995: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => KI,
+      f: () => SI,
+      h: () => aI,
+      k: () => fI
     });
-    var EF = yF(70),
-      VF = yF(87);
-    const UF = (0, EF.createContext)({
+    var AI = eI(73),
+      XI = eI(97);
+    const aI = (0, AI.createContext)({
         page: null,
         tabs: null,
         body: {
@@ -2525,361 +2525,361 @@ export const modules = {
         },
         pageTabs: !1
       }),
-      ZF = (0, EF.createContext)((() => {
+      KI = (0, AI.createContext)((() => {
         console.warn("useMenuBarHidden outside EverythingMenu")
       }));
 
-    function pF(FF) {
+    function SI(II) {
       let {
-        children: LF
-      } = FF;
-      const yF = (0, EF.useContext)(UF).page;
-      return null === yF ? null : (0, VF.createPortal)(LF, yF)
+        children: LI
+      } = II;
+      const eI = (0, AI.useContext)(aI).page;
+      return null === eI ? null : (0, XI.createPortal)(LI, eI)
     }
 
-    function uF(FF) {
-      const LF = (0, EF.useContext)(ZF);
-      (0, EF.useLayoutEffect)((() => {
-        if (FF) return LF((FF => FF + 1)), () => {
-          LF((FF => FF - 1))
+    function fI(II) {
+      const LI = (0, AI.useContext)(KI);
+      (0, AI.useLayoutEffect)((() => {
+        if (II) return LI((II => II + 1)), () => {
+          LI((II => II - 1))
         }
-      }), [FF, LF])
+      }), [II, LI])
     }
   },
-  39083: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => UF
+  39010: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => aI
     });
-    var EF = yF(1824),
-      VF = yF(1343);
+    var AI = eI(1771),
+      XI = eI(1336);
 
-    function UF(FF) {
+    function aI(II) {
       let {
-        icon: LF
-      } = FF;
-      return "string" === typeof LF ? (0, VF.jsx)(EF.b, {
-        name: LF
-      }) : (0, VF.jsx)(LF, {})
+        icon: LI
+      } = II;
+      return "string" === typeof LI ? (0, XI.jsx)(AI.d, {
+        name: LI
+      }) : (0, XI.jsx)(LI, {})
     }
   },
-  39176: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => VF,
-      h: () => EF
+  39084: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => XI,
+      g: () => AI
     });
-    const EF = "image/jpeg",
-      VF = "jpg"
+    const AI = "image/jpeg",
+      XI = "jpg"
   },
-  39184: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => uF,
-      h: () => HF,
-      k: () => NF
+  39088: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => fI,
+      d: () => GI,
+      g: () => uI
     });
-    var EF = yF(2309),
-      VF = yF(6214),
-      UF = yF(104),
-      ZF = yF(2389),
-      pF = yF(39176);
+    var AI = eI(2225),
+      XI = eI(6043),
+      aI = eI(121),
+      KI = eI(2303),
+      SI = eI(39084);
 
-    function uF() {
-      return !(0, UF.isMobileApp)() || EF.appBridge.supports("photos")
+    function fI() {
+      return !(0, aI.isMobileApp)() || AI.appBridge.supports("photos")
     }
-    async function HF(FF) {
-      var LF, yF;
-      if ((0, UF.isMobileApp)()) {
+    async function GI(II) {
+      var LI, eI;
+      if ((0, aI.isMobileApp)()) {
         const {
-          saved: LF
-        } = await EF.appBridge.request("photos.save", {
-          data: await (0, VF.e)(FF),
-          mimeType: pF.h
+          saved: LI
+        } = await AI.appBridge.request("photos.save", {
+          data: await (0, XI.e)(II),
+          mimeType: SI.g
         });
-        return LF ? "saved" : "denied"
+        return LI ? "saved" : "denied"
       }
-      return (0, UF.isIOS)() && null !== (LF = (yF = navigator).canShare) && void 0 !== LF && LF.call(yF, {
-        files: [FF]
-      }) ? NF(FF) : ((0, ZF.b)(FF, FF.name), "saved")
+      return (0, aI.isIOS)() && null !== (LI = (eI = navigator).canShare) && void 0 !== LI && LI.call(eI, {
+        files: [II]
+      }) ? uI(II) : ((0, KI.e)(II, II.name), "saved")
     }
-    async function NF(FF) {
+    async function uI(II) {
       try {
         return await navigator.share({
-          files: [FF]
+          files: [II]
         }), "shared"
-      } catch (LF) {
-        if (LF instanceof DOMException && "AbortError" === LF.name) return "hL";
-        if (LF instanceof DOMException && "NotAllowedError" === LF.name) return "needsTap";
-        throw LF
+      } catch (LI) {
+        if (LI instanceof DOMException && "AbortError" === LI.name) return "VL";
+        if (LI instanceof DOMException && "NotAllowedError" === LI.name) return "needsTap";
+        throw LI
       }
     }
   },
-  39174: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => JF,
-      h: () => GF,
-      j: () => eF,
-      k: () => bF
+  39081: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => vI,
+      h: () => cI,
+      l: () => JI,
+      m: () => BI
     });
-    var EF = yF(15),
-      VF = yF(39109),
-      UF = yF(2172),
-      ZF = yF(12898);
-    const pF = 64,
-      uF = 8;
-    async function HF(FF) {
+    var AI = eI(26),
+      XI = eI(39029),
+      aI = eI(2089),
+      KI = eI(12736);
+    const SI = 64,
+      fI = 8;
+    async function GI(II) {
       try {
-        const LF = await createImageBitmap(FF, {
-          resizeWidth: pF,
-          resizeHeight: pF,
+        const LI = await createImageBitmap(II, {
+          resizeWidth: SI,
+          resizeHeight: SI,
           resizeQuality: "high"
         });
         try {
-          const FF = document.createElement("canvas");
-          FF.width = pF, FF.height = pF;
-          const yF = FF.getContext("2d", {
+          const II = document.createElement("canvas");
+          II.width = SI, II.height = SI;
+          const eI = II.getContext("2d", {
             willReadFrequently: !0
           });
-          return yF.drawImage(LF, 0, 0, pF, pF),
-            function(FF) {
-              for (let LF = 0; LF < FF.length; LF += 4)
-                if (FF[LF] > uF || FF[LF + 1] > uF || FF[LF + 2] > uF) return !1;
+          return eI.drawImage(LI, 0, 0, SI, SI),
+            function(II) {
+              for (let LI = 0; LI < II.length; LI += 4)
+                if (II[LI] > fI || II[LI + 1] > fI || II[LI + 2] > fI) return !1;
               return !0
-            }(yF.getImageData(0, 0, pF, pF).data)
+            }(eI.getImageData(0, 0, SI, SI).data)
         } finally {
-          LF.close()
+          LI.close()
         }
-      } catch (LF) {
-        return console.warn("Screenshot mode: couldn't check whether a photo is blank", LF), !1
+      } catch (LI) {
+        return console.warn("Screenshot mode: couldn't check whether a photo is blank", LI), !1
       }
     }
-    var NF = yF(39176);
-    const rF = 8294400,
-      AF = .92,
-      CF = 3;
-    class JF extends Error {
-      constructor(FF) {
-        super(`The photo came out blank ${FF} times`), this.name = "BlankPhotoError"
+    var uI = eI(39084);
+    const yI = 8294400,
+      TI = .92,
+      HI = 3;
+    class vI extends Error {
+      constructor(II) {
+        super(`The photo came out blank ${II} times`), this.name = "BlankPhotoError"
       }
     }
 
-    function GF() {
-      (0, UF.f)(), EF.b.set({
+    function cI() {
+      (0, aI.l)(), AI.e.set({
         screenshotMode: !0
       })
     }
 
-    function eF() {
-      EF.b.set({
+    function JI() {
+      AI.e.set({
         screenshotMode: !1
       })
     }
-    async function bF() {
-      const FF = performance.now(),
-        LF = await async function(FF, LF) {
-          let yF = 0;
-          for (; yF < CF;) {
-            let VF;
+    async function BI() {
+      const II = performance.now(),
+        LI = await async function(II, LI) {
+          let eI = 0;
+          for (; eI < HI;) {
+            let XI;
             try {
-              VF = await FF()
-            } catch (EF) {
-              if (0 === yF) throw EF;
+              XI = await II()
+            } catch (AI) {
+              if (0 === eI) throw AI;
               return {
                 outcome: "failed",
-                error: EF,
-                blanks: yF
+                error: AI,
+                blanks: eI
               }
             }
-            if (!await LF(VF)) return {
+            if (!await LI(XI)) return {
               outcome: "saved",
-              blob: VF,
-              blanks: yF
+              blob: XI,
+              blanks: eI
             };
-            yF++
+            eI++
           }
           return {
             outcome: "refused",
-            blanks: yF
+            blanks: eI
           }
         }((async () => {
           const {
-            width: FF,
-            height: LF,
-            scale: yF
-          } = function(FF, LF, yF) {
-            const EF = Math.max(1, FF),
-              VF = Math.max(1, LF),
-              UF = Math.min(Math.max(1, yF), Math.sqrt(rF / (EF * VF)));
+            width: II,
+            height: LI,
+            scale: eI
+          } = function(II, LI, eI) {
+            const AI = Math.max(1, II),
+              XI = Math.max(1, LI),
+              aI = Math.min(Math.max(1, eI), Math.sqrt(yI / (AI * XI)));
             return {
-              width: Math.round(EF * UF),
-              height: Math.round(VF * UF),
-              scale: UF
+              width: Math.round(AI * aI),
+              height: Math.round(XI * aI),
+              scale: aI
             }
           }(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-          return (await VF.devTools.capturePhoto(FF, LF, {
-            scale: yF,
-            type: NF.h,
-            quality: AF
+          return (await XI.devTools.capturePhoto(II, LI, {
+            scale: eI,
+            type: uI.g,
+            quality: TI
           })).blob
-        }), HF);
-      if (LF.blanks > 0) {
-        const EF = (0, ZF.c)();
-        yF.e(352).then((() => yF(44655))).then((yF => {
+        }), GI);
+      if (LI.blanks > 0) {
+        const AI = (0, KI.d)();
+        eI.e(352).then((() => eI(44502))).then((eI => {
           let {
-            reportBlankPhoto: VF
-          } = yF;
-          VF(LF.blanks, LF.outcome, FF, EF)
-        })).catch((FF => {
-          console.warn("Screenshot mode: couldn't report a blank photo", FF)
+            reportBlankPhoto: XI
+          } = eI;
+          XI(LI.blanks, LI.outcome, II, AI)
+        })).catch((II => {
+          console.warn("Screenshot mode: couldn't report a blank photo", II)
         }))
       }
-      switch (LF.outcome) {
+      switch (LI.outcome) {
         case "saved":
-          return new File([LF.blob], function(FF) {
-            const LF = FF => String(FF).padStart(2, "0"),
-              yF = `${FF.getFullYear()}${LF(FF.getMonth()+1)}${LF(FF.getDate())}`,
-              EF = `${LF(FF.getHours())}${LF(FF.getMinutes())}${LF(FF.getSeconds())}`;
-            return `bloxd-${yF}-${EF}.${NF.e}`
+          return new File([LI.blob], function(II) {
+            const LI = II => String(II).padStart(2, "0"),
+              eI = `${II.getFullYear()}${LI(II.getMonth()+1)}${LI(II.getDate())}`,
+              AI = `${LI(II.getHours())}${LI(II.getMinutes())}${LI(II.getSeconds())}`;
+            return `bloxd-${eI}-${AI}.${uI.c}`
           }(new Date), {
-            type: NF.h
+            type: uI.g
           });
         case "refused":
-          throw new JF(LF.blanks);
+          throw new vI(LI.blanks);
         case "failed":
-          throw LF.error
+          throw LI.error
       }
     }
   },
-  39304: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => pF,
-      g: () => UF,
-      i: () => VF,
-      l: () => uF,
-      m: () => ZF
+  39208: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => SI,
+      i: () => aI,
+      k: () => XI,
+      o: () => fI,
+      r: () => KI
     });
-    var EF = yF(698);
+    var AI = eI(725);
 
-    function VF(FF, LF) {
-      return !(0, EF.J)(LF) && !(0, EF.J)(FF) && LF in FF
+    function XI(II, LI) {
+      return !(0, AI.G)(LI) && !(0, AI.G)(II) && LI in II
     }
 
-    function UF(FF, LF, yF) {
-      var VF, UF;
-      return (isNaN(yF) || (0, EF.J)(LF.currency) || !(0, EF.J)(FF) && LF.currency in FF && yF <= FF[LF.currency].amount) && (null === (VF = LF.canBuy) || void 0 === VF || VF) && !(null !== (UF = LF.hidden) && void 0 !== UF && UF)
+    function aI(II, LI, eI) {
+      var XI, aI;
+      return (isNaN(eI) || (0, AI.G)(LI.currency) || !(0, AI.G)(II) && LI.currency in II && eI <= II[LI.currency].amount) && (null === (XI = LI.canBuy) || void 0 === XI || XI) && !(null !== (aI = LI.hidden) && void 0 !== aI && aI)
     }
 
-    function ZF(FF) {
-      return FF ? Object.keys(FF).sort(((LF, yF) => {
-        var EF, VF, UF, ZF;
-        const pF = (null !== (EF = null === (VF = FF[yF]) || void 0 === VF ? void 0 : VF.sortPriority) && void 0 !== EF ? EF : 0) - (null !== (UF = null === (ZF = FF[LF]) || void 0 === ZF ? void 0 : ZF.sortPriority) && void 0 !== UF ? UF : 0);
-        return 0 !== pF ? pF : LF.localeCompare(yF)
+    function KI(II) {
+      return II ? Object.keys(II).sort(((LI, eI) => {
+        var AI, XI, aI, KI;
+        const SI = (null !== (AI = null === (XI = II[eI]) || void 0 === XI ? void 0 : XI.sortPriority) && void 0 !== AI ? AI : 0) - (null !== (aI = null === (KI = II[LI]) || void 0 === KI ? void 0 : KI.sortPriority) && void 0 !== aI ? aI : 0);
+        return 0 !== SI ? SI : LI.localeCompare(eI)
       })) : []
     }
-    const pF = 3e3,
-      uF = "openShopOnCategory"
+    const SI = 3e3,
+      fI = "openShopOnCategory"
   },
-  39167: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => rF,
-      h: () => AF,
-      k: () => NF,
-      o: () => JF
+  39076: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => yI,
+      g: () => TI,
+      i: () => uI,
+      j: () => vI
     });
-    var EF = yF(70),
-      VF = yF(5628),
-      UF = yF(15),
-      ZF = yF(2639),
-      pF = yF(1750),
-      uF = yF(1780),
-      HF = yF(1920);
+    var AI = eI(73),
+      XI = eI(5506),
+      aI = eI(26),
+      KI = eI(2532),
+      SI = eI(1702),
+      fI = eI(1733),
+      GI = eI(1840);
 
-    function NF() {
-      const [FF, LF] = (0, EF.useState)(pF.A);
-      return (0, EF.useEffect)((() => {
-        const FF = () => {
-          LF((0, pF.A)())
+    function uI() {
+      const [II, LI] = (0, AI.useState)(SI.y);
+      return (0, AI.useEffect)((() => {
+        const II = () => {
+          LI((0, SI.y)())
         };
-        return FF(), (0, uF.h)(FF)
-      }), []), FF
+        return II(), (0, fI.g)(II)
+      }), []), II
     }
 
-    function rF() {
-      return null === (0, pF.A)() && UF.b.get("clientEscMenuOptions").showChat
+    function yI() {
+      return null === (0, SI.y)() && aI.e.get("clientEscMenuOptions").showChat
     }
 
-    function AF() {
-      return (0, UF.k)(["clientEscMenuOptions"]), NF(), rF()
+    function TI() {
+      return (0, aI.n)(["clientEscMenuOptions"]), uI(), yI()
     }
 
-    function CF(FF) {
-      ZF.gameBridge.send("setServerCookie", {
-        key: VF.d,
-        value: String(FF)
+    function HI(II) {
+      KI.gameBridge.send("setServerCookie", {
+        key: XI.e,
+        value: String(II)
       })
     }
 
-    function JF() {
-      const FF = !AF();
-      (0, EF.useEffect)((() => {
-        CF(FF)
-      }), [FF]), (0, HF.f)("gameConnectionResumed", (() => {
-        CF(FF)
+    function vI() {
+      const II = !TI();
+      (0, AI.useEffect)((() => {
+        HI(II)
+      }), [II]), (0, GI.i)("gameConnectionResumed", (() => {
+        HI(II)
       }))
     }
   },
-  39499: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => uF,
-      d: () => pF
+  39378: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => fI,
+      i: () => SI
     });
-    var EF = yF(70),
-      VF = yF(7601),
-      UF = yF(104),
-      ZF = yF(2687);
+    var AI = eI(73),
+      XI = eI(7500),
+      aI = eI(121),
+      KI = eI(2593);
 
-    function pF(FF, LF, yF, ZF) {
-      (0, EF.useEffect)((() => {
-        var EF;
-        const pF = (0, VF.e)();
-        if (!LF || null === pF || (0, UF.isMobileApp)()) return;
-        const uF = null === (EF = FF.current) || void 0 === EF ? void 0 : EF.querySelector(yF);
-        return uF ? pF(uF, ZF) : void 0
-      }), [FF, LF, yF, ZF])
+    function SI(II, LI, eI, KI) {
+      (0, AI.useEffect)((() => {
+        var AI;
+        const SI = (0, XI.d)();
+        if (!LI || null === SI || (0, aI.isMobileApp)()) return;
+        const fI = null === (AI = II.current) || void 0 === AI ? void 0 : AI.querySelector(eI);
+        return fI ? SI(fI, KI) : void 0
+      }), [II, LI, eI, KI])
     }
 
-    function uF(FF) {
-      const LF = (0, EF.useRef)(null);
-      return pF(LF, FF, ".InvenBody", (0, ZF.f)("inventory", (FF => null !== FF.chest)) ? "chest" : "inventory"), LF
-    }
-  },
-  7601: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => UF,
-      g: () => VF
-    });
-    let EF = null;
-
-    function VF(FF) {
-      EF = FF
-    }
-
-    function UF() {
-      return EF
+    function fI(II) {
+      const LI = (0, AI.useRef)(null);
+      return SI(LI, II, ".InvenBody", (0, KI.i)("inventory", (II => null !== II.chest)) ? "chest" : "inventory"), LI
     }
   },
-  39111: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => EF
+  7500: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => aI,
+      e: () => XI
     });
-    const EF = new Set(["chunkBorders"])
+    let AI = null;
+
+    function XI(II) {
+      AI = II
+    }
+
+    function aI() {
+      return AI
+    }
   },
-  39109: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      coreDevTools: () => VF,
-      devTools: () => UF
+  39034: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => AI
     });
-    var EF = yF(1609);
-    const VF = {
-      tools: yF(39111).b,
+    const AI = new Set(["chunkBorders"])
+  },
+  39029: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      coreDevTools: () => XI,
+      devTools: () => aI
+    });
+    var AI = eI(1576);
+    const XI = {
+      tools: eI(39034).d,
       downloadScene: async () => {
         throw new Error("This client can't download the scene")
       },
@@ -2893,84 +2893,84 @@ export const modules = {
         throw new Error("No game is drawing yet")
       }
     };
-    const UF = new class {
+    const aI = new class {
       constructor() {
-        this.host = VF
+        this.host = XI
       }
-      setHost(FF) {
-        this.host = null !== FF && void 0 !== FF ? FF : VF
+      setHost(II) {
+        this.host = null !== II && void 0 !== II ? II : XI
       }
-      supports(FF) {
-        return this.host.tools.has(FF)
+      supports(II) {
+        return this.host.tools.has(II)
       }
-      downloadScene(FF, LF) {
-        return this.host.downloadScene(FF, LF)
+      downloadScene(II, LI) {
+        return this.host.downloadScene(II, LI)
       }
-      setAmbientLightIntensity(FF) {
-        return this.host.setAmbientLightIntensity(FF)
+      setAmbientLightIntensity(II) {
+        return this.host.setAmbientLightIntensity(II)
       }
-      capturePhoto(FF, LF, yF) {
-        return this.host.capturePhoto(FF, LF, yF)
+      capturePhoto(II, LI, eI) {
+        return this.host.capturePhoto(II, LI, eI)
       }
       snapshotNextFrame() {
         return this.host.snapshotNextFrame()
       }
     };
-    (0, EF.$)((() => {
-      UF.setHost(VF)
+    (0, AI.db)((() => {
+      aI.setHost(XI)
     }))
   },
-  39380: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => UF,
-      g: () => HF
+  39276: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => aI,
+      g: () => GI
     });
-    var EF = yF(2063),
-      VF = yF(4483);
+    var AI = eI(1977),
+      XI = eI(4388);
 
-    function UF(FF) {
-      var LF;
+    function aI(II) {
+      var LI;
       return {
-        ...VF.c.store,
-        yaw: VF.c.store.yaw + (null !== (LF = EF.b[FF].previewYaw) && void 0 !== LF ? LF : 0)
+        ...XI.b.store,
+        yaw: XI.b.store.yaw + (null !== (LI = AI.c[II].previewYaw) && void 0 !== LI ? LI : 0)
       }
     }
 
-    function ZF(FF, LF) {
-      FF instanceof Promise ? FF.then(LF).catch((FF => {
-        console.error("Couldn't open the preview", FF)
-      })) : LF(FF)
+    function KI(II, LI) {
+      II instanceof Promise ? II.then(LI).catch((II => {
+        console.error("Couldn't open the preview", II)
+      })) : LI(II)
     }
-    class pF {
-      constructor(FF) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, ZF(FF, (FF => {
-          this.closed ? FF.close() : (this.opened = FF, null !== this.size && FF.resize(this.size.width, this.size.height), null !== this.view && FF.show(this.view))
+    class SI {
+      constructor(II) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, KI(II, (II => {
+          this.closed ? II.close() : (this.opened = II, null !== this.size && II.resize(this.size.width, this.size.height), null !== this.view && II.show(this.view))
         }))
       }
-      show(FF) {
-        var LF;
-        this.view = FF, null === (LF = this.opened) || void 0 === LF || LF.show(FF)
+      show(II) {
+        var LI;
+        this.view = II, null === (LI = this.opened) || void 0 === LI || LI.show(II)
       }
-      resize(FF, LF) {
-        var yF;
+      resize(II, LI) {
+        var eI;
         this.size = {
-          width: FF,
-          height: LF
-        }, null === (yF = this.opened) || void 0 === yF || yF.resize(FF, LF)
+          width: II,
+          height: LI
+        }, null === (eI = this.opened) || void 0 === eI || eI.resize(II, LI)
       }
       close() {
-        var FF;
-        this.closed = !0, null === (FF = this.opened) || void 0 === FF || FF.close(), this.opened = null
+        var II;
+        this.closed = !0, null === (II = this.opened) || void 0 === II || II.close(), this.opened = null
       }
     }
-    class uF {
-      constructor(FF) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(FF).then((FF => FF.ready)), ZF(FF, (FF => {
-          if (this.closed) FF.close();
+    class fI {
+      constructor(II) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(II).then((II => II.ready)), KI(II, (II => {
+          if (this.closed) II.close();
           else {
-            this.opened = FF, null !== this.size && FF.resize(...this.size);
-            for (const [LF, yF] of this.cosmetics) FF.setCosmetic(LF, yF);
-            null !== this.armour && FF.setArmour(this.armour), this.still && FF.setStill(!0), this.sceneShown && FF.showScene(!0), this.parked && FF.setParked(!0)
+            this.opened = II, null !== this.size && II.resize(...this.size);
+            for (const [LI, eI] of this.cosmetics) II.setCosmetic(LI, eI);
+            null !== this.armour && II.setArmour(this.armour), this.still && II.setStill(!0), this.sceneShown && II.showScene(!0), this.parked && II.setParked(!0)
           }
         }))
       }
@@ -2978,85 +2978,85 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var FF, LF;
-        return null !== (FF = null === (LF = this.opened) || void 0 === LF ? void 0 : LF.isReady()) && void 0 !== FF && FF
+        var II, LI;
+        return null !== (II = null === (LI = this.opened) || void 0 === LI ? void 0 : LI.isReady()) && void 0 !== II && II
       }
-      setCosmetic(FF, LF) {
-        var yF;
-        this.cosmetics.set(FF, LF), null === (yF = this.opened) || void 0 === yF || yF.setCosmetic(FF, LF)
+      setCosmetic(II, LI) {
+        var eI;
+        this.cosmetics.set(II, LI), null === (eI = this.opened) || void 0 === eI || eI.setCosmetic(II, LI)
       }
-      setNametag(FF) {
-        var LF;
-        null === (LF = this.opened) || void 0 === LF || LF.setNametag(FF)
+      setNametag(II) {
+        var LI;
+        null === (LI = this.opened) || void 0 === LI || LI.setNametag(II)
       }
-      playEmote(FF) {
-        var LF;
-        null === (LF = this.opened) || void 0 === LF || LF.playEmote(FF)
+      playEmote(II) {
+        var LI;
+        null === (LI = this.opened) || void 0 === LI || LI.playEmote(II)
       }
-      setArmour(FF) {
-        var LF;
-        this.armour = FF, null === (LF = this.opened) || void 0 === LF || LF.setArmour(FF)
+      setArmour(II) {
+        var LI;
+        this.armour = II, null === (LI = this.opened) || void 0 === LI || LI.setArmour(II)
       }
-      showScene(FF) {
-        var LF;
-        this.sceneShown = FF, null === (LF = this.opened) || void 0 === LF || LF.showScene(FF)
+      showScene(II) {
+        var LI;
+        this.sceneShown = II, null === (LI = this.opened) || void 0 === LI || LI.showScene(II)
       }
-      setParked(FF) {
-        var LF;
-        this.parked = FF, null === (LF = this.opened) || void 0 === LF || LF.setParked(FF)
+      setParked(II) {
+        var LI;
+        this.parked = II, null === (LI = this.opened) || void 0 === LI || LI.setParked(II)
       }
-      setStill(FF) {
-        var LF;
-        this.still = FF, null === (LF = this.opened) || void 0 === LF || LF.setStill(FF)
+      setStill(II) {
+        var LI;
+        this.still = II, null === (LI = this.opened) || void 0 === LI || LI.setStill(II)
       }
-      setOrbit(FF) {
-        var LF;
-        null === (LF = this.opened) || void 0 === LF || LF.setOrbit(FF)
+      setOrbit(II) {
+        var LI;
+        null === (LI = this.opened) || void 0 === LI || LI.setOrbit(II)
       }
       resetCamera() {
-        var FF;
-        null === (FF = this.opened) || void 0 === FF || FF.resetCamera()
+        var II;
+        null === (II = this.opened) || void 0 === II || II.resetCamera()
       }
-      setZoom(FF) {
-        var LF;
-        null === (LF = this.opened) || void 0 === LF || LF.setZoom(FF)
+      setZoom(II) {
+        var LI;
+        null === (LI = this.opened) || void 0 === LI || LI.setZoom(II)
       }
-      async untilDrawn(FF) {
-        var LF;
-        await this.ready, await (null === (LF = this.opened) || void 0 === LF ? void 0 : LF.untilDrawn(FF))
+      async untilDrawn(II) {
+        var LI;
+        await this.ready, await (null === (LI = this.opened) || void 0 === LI ? void 0 : LI.untilDrawn(II))
       }
       async untilShown() {
-        var FF, LF;
-        await this.ready, await (null === (FF = this.opened) || void 0 === FF || null === (LF = FF.untilShown) || void 0 === LF ? void 0 : LF.call(FF))
+        var II, LI;
+        await this.ready, await (null === (II = this.opened) || void 0 === II || null === (LI = II.untilShown) || void 0 === LI ? void 0 : LI.call(II))
       }
       drawWaitState() {
-        var FF, LF, yF;
+        var II, LI, eI;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (FF = null === (LF = (yF = this.opened).drawWaitState) || void 0 === LF ? void 0 : LF.call(yF)) && void 0 !== FF ? FF : {}
+        } : null !== (II = null === (LI = (eI = this.opened).drawWaitState) || void 0 === LI ? void 0 : LI.call(eI)) && void 0 !== II ? II : {}
       }
       cantDraw() {
-        var FF, LF, yF;
-        return null !== (FF = null === (LF = this.opened) || void 0 === LF || null === (yF = LF.cantDraw) || void 0 === yF ? void 0 : yF.call(LF)) && void 0 !== FF && FF
+        var II, LI, eI;
+        return null !== (II = null === (LI = this.opened) || void 0 === LI || null === (eI = LI.cantDraw) || void 0 === eI ? void 0 : eI.call(LI)) && void 0 !== II && II
       }
       resize() {
-        for (var FF, LF = arguments.length, yF = new Array(LF), EF = 0; EF < LF; EF++) yF[EF] = arguments[EF];
-        this.size = yF, null === (FF = this.opened) || void 0 === FF || FF.resize(...yF)
+        for (var II, LI = arguments.length, eI = new Array(LI), AI = 0; AI < LI; AI++) eI[AI] = arguments[AI];
+        this.size = eI, null === (II = this.opened) || void 0 === II || II.resize(...eI)
       }
       close() {
-        var FF;
-        this.closed = !0, null === (FF = this.opened) || void 0 === FF || FF.close(), this.opened = null
+        var II;
+        this.closed = !0, null === (II = this.opened) || void 0 === II || II.close(), this.opened = null
       }
     }
-    const HF = new class {
+    const GI = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(FF) {
-        this.host = FF
+      setHost(II) {
+        this.host = II
       }
-      setDefaultHost(FF) {
-        this.makeDefault = FF
+      setDefaultHost(II) {
+        this.makeDefault = II
       }
       hostNow() {
         return this.current()
@@ -3068,142 +3068,142 @@ export const modules = {
         }
         return this.host
       }
-      openMob(FF) {
-        return new pF(this.current().openMob(FF))
+      openMob(II) {
+        return new SI(this.current().openMob(II))
       }
-      openPet(FF) {
-        return new pF(this.current().openPet(FF))
+      openPet(II) {
+        return new SI(this.current().openPet(II))
       }
-      openMobLineup(FF) {
-        return new pF(this.current().openMobLineup(FF))
+      openMobLineup(II) {
+        return new SI(this.current().openMobLineup(II))
       }
       client() {
         return this.current().client
       }
-      openCharacter(FF, LF) {
-        return new uF(this.current().openCharacter(FF, LF))
+      openCharacter(II, LI) {
+        return new fI(this.current().openCharacter(II, LI))
       }
     }
   },
-  39377: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => EF.d,
-      f: () => UF,
-      g: () => EF.g
+  39272: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => AI.c,
+      e: () => aI,
+      h: () => AI.g
     });
-    var EF = yF(39380);
-    class VF {
+    var AI = eI(39276);
+    class XI {
       constructor() {
         this.client = "wasm"
       }
-      open(FF) {
-        return yF.e(228).then((() => yF(13093))).then((FF => FF.loadWasmPreviews())).then((() => {
-          const LF = EF.g.hostNow();
-          if (LF === this) throw new Error("the wasm client's previews set no host");
-          return FF(LF)
+      open(II) {
+        return eI.e(228).then((() => eI(12922))).then((II => II.loadWasmPreviews())).then((() => {
+          const LI = AI.g.hostNow();
+          if (LI === this) throw new Error("the wasm client's previews set no host");
+          return II(LI)
         }))
       }
-      openMob(FF) {
-        return this.open((LF => LF.openMob(FF)))
+      openMob(II) {
+        return this.open((LI => LI.openMob(II)))
       }
-      openPet(FF) {
-        return this.open((LF => LF.openPet(FF)))
+      openPet(II) {
+        return this.open((LI => LI.openPet(II)))
       }
-      openMobLineup(FF) {
-        return this.open((LF => LF.openMobLineup(FF)))
+      openMobLineup(II) {
+        return this.open((LI => LI.openMobLineup(II)))
       }
-      openCharacter(FF, LF) {
-        return this.open((yF => yF.openCharacter(FF, LF)))
+      openCharacter(II, LI) {
+        return this.open((eI => eI.openCharacter(II, LI)))
       }
     }
 
-    function UF(FF) {
-      return EF.g.openMobLineup(FF)
+    function aI(II) {
+      return AI.g.openMobLineup(II)
     }
-    EF.g.setDefaultHost((() => new VF))
+    AI.g.setDefaultHost((() => new XI))
   },
-  39290: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => VF,
-      e: () => UF
+  39195: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => XI,
+      e: () => aI
     });
-    const EF = new Map;
+    const AI = new Map;
 
-    function VF(FF) {
-      var LF;
-      return null === FF ? null : null !== (LF = EF.get(FF)) && void 0 !== LF ? LF : null
+    function XI(II) {
+      var LI;
+      return null === II ? null : null !== (LI = AI.get(II)) && void 0 !== LI ? LI : null
     }
 
-    function UF(FF, LF) {
-      return EF.set(FF, LF), () => {
-        EF.get(FF) === LF && EF.delete(FF)
+    function aI(II, LI) {
+      return AI.set(II, LI), () => {
+        AI.get(II) === LI && AI.delete(II)
       }
     }
   },
-  8041: (FF, LF, yF) => {
-    function EF(FF, LF) {
-      return ZF(FF, LF)
+  7944: (II, LI, eI) => {
+    function AI(II, LI) {
+      return KI(II, LI)
     }
 
-    function VF(FF, LF) {
-      return ZF(UF(FF), UF(LF))
+    function XI(II, LI) {
+      return KI(aI(II), aI(LI))
     }
 
-    function UF(FF) {
-      var LF, yF, EF, VF, UF;
+    function aI(II) {
+      var LI, eI, AI, XI, aI;
       return {
-        textureOverrides: null !== (LF = FF.textureOverrides) && void 0 !== LF ? LF : {},
-        modelOverrides: null !== (yF = FF.modelOverrides) && void 0 !== yF ? yF : {},
-        skyBoxes: null !== (EF = FF.skyBoxes) && void 0 !== EF ? EF : {},
-        customCss: null !== (VF = FF.customCss) && void 0 !== VF ? VF : {
+        textureOverrides: null !== (LI = II.textureOverrides) && void 0 !== LI ? LI : {},
+        modelOverrides: null !== (eI = II.modelOverrides) && void 0 !== eI ? eI : {},
+        skyBoxes: null !== (AI = II.skyBoxes) && void 0 !== AI ? AI : {},
+        customCss: null !== (XI = II.customCss) && void 0 !== XI ? XI : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (UF = FF.animations) && void 0 !== UF ? UF : {}
+        animations: null !== (aI = II.animations) && void 0 !== aI ? aI : {}
       }
     }
 
-    function ZF(FF, LF) {
-      if (FF === LF) return !0;
-      if ("object" !== typeof FF || "object" !== typeof LF || null === FF || null === LF || Array.isArray(FF) !== Array.isArray(LF)) return !1;
-      const yF = FF,
-        EF = LF,
-        VF = Object.keys(yF);
-      return VF.length === Object.keys(EF).length && VF.every((FF => Object.prototype.hasOwnProperty.call(EF, FF) && ZF(yF[FF], EF[FF])))
+    function KI(II, LI) {
+      if (II === LI) return !0;
+      if ("object" !== typeof II || "object" !== typeof LI || null === II || null === LI || Array.isArray(II) !== Array.isArray(LI)) return !1;
+      const eI = II,
+        AI = LI,
+        XI = Object.keys(eI);
+      return XI.length === Object.keys(AI).length && XI.every((II => Object.prototype.hasOwnProperty.call(AI, II) && KI(eI[II], AI[II])))
     }
-    yF.d(LF, {
-      b: () => VF,
-      d: () => EF
+    eI.d(LI, {
+      c: () => XI,
+      f: () => AI
     })
   },
-  8032: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => ZF,
-      f: () => pF
+  7940: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI,
+      e: () => SI
     });
-    var EF = yF(3029),
-      VF = yF(8041);
-    let UF = null;
+    var AI = eI(2973),
+      XI = eI(7944);
+    let aI = null;
 
-    function ZF(FF) {
-      UF = {
-        pack: FF.metaData.id === EF.e ? null : FF
+    function KI(II) {
+      aI = {
+        pack: II.metaData.id === AI.d ? null : II
       }
     }
 
-    function pF(FF) {
-      return !(null === UF || !(0, VF.d)(UF.pack, FF)) && (UF = null, !0)
+    function SI(II) {
+      return !(null === aI || !(0, XI.f)(aI.pack, II)) && (aI = null, !0)
     }
   },
-  39324: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => EF,
-      e: () => VF
+  39216: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => AI,
+      d: () => XI
     });
-    const EF = "bedwarsQuickBuy",
-      VF = ["damage", "protection", "generator"]
+    const AI = "bedwarsQuickBuy",
+      XI = ["damage", "protection", "generator"]
   },
-  39238: () => {}
+  39147: () => {}
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

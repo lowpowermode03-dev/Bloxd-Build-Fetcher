@@ -1,54 +1,54 @@
 export const id = 307;
 export const ids = [307];
 export const modules = {
-  41627: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      rasterNametag: () => ZF
+  41494: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      rasterNametag: () => KI
     });
-    var EF = yF(41634),
-      VF = yF(41636),
-      UF = yF(41704);
-    async function ZF(FF) {
-      var LF;
-      await UF.m.load();
-      const yF = {
-          name: FF.name,
+    var AI = eI(41503),
+      XI = eI(41510),
+      aI = eI(41598);
+    async function KI(II) {
+      var LI;
+      await aI.j.load();
+      const eI = {
+          name: II.name,
           info: null,
-          colour: null !== (LF = FF.nameColour) && void 0 !== LF ? LF : "default",
-          ranks: FF.ranks,
+          colour: null !== (LI = II.nameColour) && void 0 !== LI ? LI : "default",
+          ranks: II.ranks,
           effects: [],
           health: null,
-          sN: null,
+          ku: null,
           hideNameSeed: null,
-          player: !FF.isYou && void 0 === FF.relation
+          player: !II.isYou && void 0 === II.relation
         },
-        ZF = document.createElement("canvas");
-      ZF.getContext("2d", {
+        KI = document.createElement("canvas");
+      KI.getContext("2d", {
         willReadFrequently: !0
       });
-      const [pF, uF] = (0, VF.c)((0, VF.g)(EF.b.Nametag, yF), ZF, !0);
-      return 0 === pF || 0 === uF ? null : {
-        src: ZF.toDataURL("image/png"),
-        width: pF,
-        height: uF
+      const [SI, fI] = (0, XI.e)((0, XI.i)(AI.e.Nametag, eI), KI, !0);
+      return 0 === SI || 0 === fI ? null : {
+        src: KI.toDataURL("image/png"),
+        width: SI,
+        height: fI
       }
     }
   },
-  41643: (FF, LF, yF) => {
-    function EF(FF, LF, yF) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(FF, LF).getContext("2d", yF);
-      const EF = document.createElement("canvas");
-      return EF.width = FF, EF.height = LF, EF.getContext("2d", yF)
+  41517: (II, LI, eI) => {
+    function AI(II, LI, eI) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(II, LI).getContext("2d", eI);
+      const AI = document.createElement("canvas");
+      return AI.width = II, AI.height = LI, AI.getContext("2d", eI)
     }
 
-    function VF(FF, LF) {
-      return FF.getContext("2d", LF)
+    function XI(II, LI) {
+      return II.getContext("2d", LI)
     }
-    yF.d(LF, {
-      b: () => VF,
-      e: () => EF
+    eI.d(LI, {
+      e: () => XI,
+      f: () => AI
     })
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

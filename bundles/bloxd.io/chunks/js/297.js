@@ -1,192 +1,192 @@
 export const id = 297;
 export const ids = [297];
 export const modules = {
-  39545: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => VF,
-      e: () => UF
+  39417: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => XI,
+      d: () => aI
     });
-    var EF = yF(6263);
+    var AI = eI(6093);
 
-    function VF() {
+    function XI() {
       if ("undefined" === typeof BroadcastChannel) return null;
-      const FF = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      const II = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
       try {
-        const LF = new BroadcastChannel(EF.n);
-        LF.postMessage({
-          stored: FF
-        }), LF.close()
+        const LI = new BroadcastChannel(AI.k);
+        LI.postMessage({
+          stored: II
+        }), LI.close()
       } catch {
         return null
       }
-      return FF
+      return II
     }
 
-    function UF(FF) {
-      const LF = "object" === typeof FF && null !== FF ? FF.stored : null;
-      return "string" === typeof LF ? LF : null
+    function aI(II) {
+      const LI = "object" === typeof II && null !== II ? II.stored : null;
+      return "string" === typeof LI ? LI : null
     }
   },
-  39541: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => ZF,
-      g: () => VF,
-      j: () => UF
+  39408: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => KI,
+      d: () => XI,
+      h: () => aI
     });
-    var EF = yF(6263);
-    async function VF(FF, LF, yF) {
-      let VF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const UF = ZF(await FF.getItem(EF.h, LF));
-      if (null === UF || VF()) return null;
-      const pF = await FF.getItem(EF.l, LF);
-      return VF() ? null : (await async function(FF) {
-        await Promise.all([FF.removeItem(EF.h), FF.removeItem(EF.l)])
-      }(FF).catch(yF), {
-        pack: UF,
-        source: "string" === typeof pF ? pF : null
+    var AI = eI(6093);
+    async function XI(II, LI, eI) {
+      let XI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+      const aI = KI(await II.getItem(AI.e, LI));
+      if (null === aI || XI()) return null;
+      const SI = await II.getItem(AI.g, LI);
+      return XI() ? null : (await async function(II) {
+        await Promise.all([II.removeItem(AI.e), II.removeItem(AI.g)])
+      }(II).catch(eI), {
+        pack: aI,
+        source: "string" === typeof SI ? SI : null
       })
     }
 
-    function UF(FF) {
-      return (0, EF.y)() ? Promise.resolve(null) : VF(FF, !1, (FF => {
-        console.error("Error removing temporary texture pack: ", FF)
-      }), EF.y)
+    function aI(II) {
+      return (0, AI.r)() ? Promise.resolve(null) : XI(II, !1, (II => {
+        console.error("Error removing temporary texture pack: ", II)
+      }), AI.r)
     }
 
-    function ZF(FF) {
-      if ("object" !== typeof FF || null === FF) return null;
-      const LF = FF.metaData;
-      return "object" !== typeof LF || null === LF || "string" !== typeof LF.id ? null : FF
+    function KI(II) {
+      if ("object" !== typeof II || null === II) return null;
+      const LI = II.metaData;
+      return "object" !== typeof LI || null === LI || "string" !== typeof LI.id ? null : II
     }
   },
-  55405: (FF, LF, yF) => {
-    function EF(FF) {
-      return null === FF.gameSource ? "player" : "customGame"
+  55509: (II, LI, eI) => {
+    function AI(II) {
+      return null === II.gameSource ? "player" : "customGame"
     }
-    yF.d(LF, {
-      b: () => UF,
-      e: () => GF,
-      h: () => JF,
-      l: () => EF
+    eI.d(LI, {
+      e: () => aI,
+      f: () => cI,
+      j: () => vI,
+      n: () => AI
     });
-    const VF = /^data:[\w.+/-]*;base64,[A-Za-z0-9+/]*={0,2}$/;
+    const XI = /^data:[\w.+/-]*;base64,[A-Za-z0-9+/]*={0,2}$/;
 
-    function UF(FF) {
-      return "" === FF || "string" === typeof FF && VF.test(FF)
+    function aI(II) {
+      return "" === II || "string" === typeof II && XI.test(II)
     }
 
-    function ZF(FF) {
-      return "object" === typeof FF && null !== FF && ("earth" === FF.type || Object.entries(FF).every((FF => {
-        let [LF, yF] = FF;
-        return "type" === LF || UF(yF)
+    function KI(II) {
+      return "object" === typeof II && null !== II && ("earth" === II.type || Object.entries(II).every((II => {
+        let [LI, eI] = II;
+        return "type" === LI || aI(eI)
       })))
     }
-    const pF = /(?:src|image|image-set|cross-fade)\(/i,
-      uF = /url\(\s*(?:"(?<doubleQuoted>[^"]*)"|'(?<singleQuoted>[^']*)'|(?<unquoted>[^"'()\s]*))\s*\)/gi,
-      HF = /url\(/gi,
-      NF = ["https://bloxd.invalid/", "http://bloxd.invalid/"],
-      rF = new Set([...NF.map((FF => new URL(FF).origin)), "https://fonts.gstatic.com"]),
-      AF = new Set(["https://i.imgur.com/MEcjBFQ.png"]);
+    const SI = /(?:src|image|image-set|cross-fade)\(/i,
+      fI = /url\(\s*(?:"(?<doubleQuoted>[^"]*)"|'(?<singleQuoted>[^']*)'|(?<unquoted>[^"'()\s]*))\s*\)/gi,
+      GI = /url\(/gi,
+      uI = ["https://bloxd.invalid/", "http://bloxd.invalid/"],
+      yI = new Set([...uI.map((II => new URL(II).origin)), "https://fonts.gstatic.com"]),
+      TI = new Set(["https://i.imgur.com/MEcjBFQ.png"]);
 
-    function CF(FF) {
-      var LF, yF;
-      if (FF.includes("\\") || pF.test(FF)) return !0;
-      const EF = [...FF.matchAll(uF)];
-      return EF.length !== (null !== (LF = null === (yF = FF.match(HF)) || void 0 === yF ? void 0 : yF.length) && void 0 !== LF ? LF : 0) || !EF.every((FF => {
-        var LF, yF, EF;
+    function HI(II) {
+      var LI, eI;
+      if (II.includes("\\") || SI.test(II)) return !0;
+      const AI = [...II.matchAll(fI)];
+      return AI.length !== (null !== (LI = null === (eI = II.match(GI)) || void 0 === eI ? void 0 : eI.length) && void 0 !== LI ? LI : 0) || !AI.every((II => {
+        var LI, eI, AI;
         let {
-          groups: VF
-        } = FF;
-        return function(FF) {
+          groups: XI
+        } = II;
+        return function(II) {
           try {
-            return NF.every((LF => {
-              const yF = new URL(FF, LF);
-              return "data:" === yF.protocol || rF.has(yF.origin) || AF.has(yF.href)
+            return uI.every((LI => {
+              const eI = new URL(II, LI);
+              return "data:" === eI.protocol || yI.has(eI.origin) || TI.has(eI.href)
             }))
           } catch {
             return !1
           }
-        }(null !== (LF = null !== (yF = null !== (EF = null === VF || void 0 === VF ? void 0 : VF.doubleQuoted) && void 0 !== EF ? EF : null === VF || void 0 === VF ? void 0 : VF.singleQuoted) && void 0 !== yF ? yF : null === VF || void 0 === VF ? void 0 : VF.unquoted) && void 0 !== LF ? LF : "")
+        }(null !== (LI = null !== (eI = null !== (AI = null === XI || void 0 === XI ? void 0 : XI.doubleQuoted) && void 0 !== AI ? AI : null === XI || void 0 === XI ? void 0 : XI.singleQuoted) && void 0 !== eI ? eI : null === XI || void 0 === XI ? void 0 : XI.unquoted) && void 0 !== LI ? LI : "")
       }))
     }
 
-    function JF(FF) {
-      var LF, yF, EF, VF, pF, uF, HF;
-      const NF = [...Object.values(null !== (LF = FF.textureOverrides) && void 0 !== LF ? LF : {}), ...Object.values(null !== (yF = FF.modelOverrides) && void 0 !== yF ? yF : {})],
-        rF = [...Object.values(null !== (EF = null === (VF = FF.customCss) || void 0 === VF ? void 0 : VF.fontFaces) && void 0 !== EF ? EF : {}), ...Object.values(null !== (pF = null === (uF = FF.customCss) || void 0 === uF ? void 0 : uF.classStyles) && void 0 !== pF ? pF : {})].flatMap((FF => Object.values(null !== FF && void 0 !== FF ? FF : {})));
-      return !NF.every(UF) || !Object.values(null !== (HF = FF.skyBoxes) && void 0 !== HF ? HF : {}).every(ZF) || rF.some((FF => "string" === typeof FF && CF(FF)))
+    function vI(II) {
+      var LI, eI, AI, XI, SI, fI, GI;
+      const uI = [...Object.values(null !== (LI = II.textureOverrides) && void 0 !== LI ? LI : {}), ...Object.values(null !== (eI = II.modelOverrides) && void 0 !== eI ? eI : {})],
+        yI = [...Object.values(null !== (AI = null === (XI = II.customCss) || void 0 === XI ? void 0 : XI.fontFaces) && void 0 !== AI ? AI : {}), ...Object.values(null !== (SI = null === (fI = II.customCss) || void 0 === fI ? void 0 : fI.classStyles) && void 0 !== SI ? SI : {})].flatMap((II => Object.values(null !== II && void 0 !== II ? II : {})));
+      return !uI.every(aI) || !Object.values(null !== (GI = II.skyBoxes) && void 0 !== GI ? GI : {}).every(KI) || yI.some((II => "string" === typeof II && HI(II)))
     }
 
-    function GF(FF, LF) {
-      if (null === FF || "player" === LF || !JF(FF)) return FF;
-      const yF = {
-        ...FF
+    function cI(II, LI) {
+      if (null === II || "player" === LI || !vI(II)) return II;
+      const eI = {
+        ...II
       };
-      return FF.textureOverrides && (yF.textureOverrides = bF(FF.textureOverrides, UF, "texture")), FF.modelOverrides && (yF.modelOverrides = bF(FF.modelOverrides, UF, "model")), FF.skyBoxes && (yF.skyBoxes = bF(FF.skyBoxes, ZF, "sky")), FF.customCss && (yF.customCss = function(FF) {
-        const LF = FF => bF(FF, (FF => "string" === typeof FF && !CF(FF)), "CSS"),
+      return II.textureOverrides && (eI.textureOverrides = BI(II.textureOverrides, aI, "texture")), II.modelOverrides && (eI.modelOverrides = BI(II.modelOverrides, aI, "model")), II.skyBoxes && (eI.skyBoxes = BI(II.skyBoxes, KI, "sky")), II.customCss && (eI.customCss = function(II) {
+        const LI = II => BI(II, (II => "string" === typeof II && !HI(II)), "CSS"),
           {
-            fontFaces: yF,
-            classStyles: EF
-          } = eF(FF) ? FF : {},
-          VF = {};
-        for (const [UF, ZF] of Object.entries(eF(EF) ? EF : {})) VF[UF] = LF(ZF);
+            fontFaces: eI,
+            classStyles: AI
+          } = JI(II) ? II : {},
+          XI = {};
+        for (const [aI, KI] of Object.entries(JI(AI) ? AI : {})) XI[aI] = LI(KI);
         return {
-          fontFaces: (Array.isArray(yF) ? yF : []).map(LF),
-          classStyles: VF
+          fontFaces: (Array.isArray(eI) ? eI : []).map(LI),
+          classStyles: XI
         }
-      }(FF.customCss)), yF
+      }(II.customCss)), eI
     }
 
-    function eF(FF) {
-      return "object" === typeof FF && null !== FF && !Array.isArray(FF)
+    function JI(II) {
+      return "object" === typeof II && null !== II && !Array.isArray(II)
     }
 
-    function bF(FF, LF, yF) {
-      const EF = Object.entries(eF(FF) ? FF : {}),
-        VF = EF.filter((FF => {
-          let [, yF] = FF;
-          return !LF(yF)
+    function BI(II, LI, eI) {
+      const AI = Object.entries(JI(II) ? II : {}),
+        XI = AI.filter((II => {
+          let [, eI] = II;
+          return !LI(eI)
         }));
-      if (VF.length > 0) {
-        const FF = VF.map((FF => {
-          let [LF] = FF;
-          return LF
+      if (XI.length > 0) {
+        const II = XI.map((II => {
+          let [LI] = II;
+          return LI
         }));
-        console.warn(`Ignoring a custom game texture pack's ${yF} files that name another site: ${FF.join(", ")}`)
+        console.warn(`Ignoring a custom game texture pack's ${eI} files that name another site: ${II.join(", ")}`)
       }
-      return Object.fromEntries(EF.filter((FF => {
-        let [, yF] = FF;
-        return LF(yF)
+      return Object.fromEntries(AI.filter((II => {
+        let [, eI] = II;
+        return LI(eI)
       })))
     }
   },
-  55408: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => JF,
-      f: () => QF,
-      j: () => vF
+  55518: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => vI,
+      f: () => pI,
+      j: () => hI
     });
-    var EF = yF(713),
-      VF = yF(3029),
-      UF = yF(6256),
-      ZF = yF(6263),
-      pF = yF(39545),
-      uF = yF(39541),
-      HF = yF(55405),
-      NF = yF(44386),
-      rF = yF(44368),
-      AF = yF(8041);
-    const CF = {
+    var AI = eI(733),
+      XI = eI(2973),
+      aI = eI(6086),
+      KI = eI(6093),
+      SI = eI(39417),
+      fI = eI(39408),
+      GI = eI(55509),
+      uI = eI(44256),
+      yI = eI(44225),
+      TI = eI(7944);
+    const HI = {
       pack: null,
       gameSource: null
     };
-    class JF {
-      constructor(FF) {
-        this.host = FF, this.ready = void 0, this.state = CF, this.playerPack = null, this.onGamePack = !1, this.confirmGamePack = null, this.skippedKey = null, this.ownAnnouncements = new Set, this.listeners = new Map, this.ownListeners = new Set, this.changes = 0, this.picks = 0, this.playerPicked = !1, this.ownChanges = 0, this.yJ = !1, (0, ZF.r)(), this.ready = this.readStored()
+    class vI {
+      constructor(II) {
+        this.host = II, this.ready = void 0, this.state = HI, this.playerPack = null, this.onGamePack = !1, this.confirmGamePack = null, this.skippedKey = null, this.ownAnnouncements = new Set, this.listeners = new Map, this.ownListeners = new Set, this.changes = 0, this.picks = 0, this.playerPicked = !1, this.ownChanges = 0, this.Av = !1, (0, KI.l)(), this.ready = this.readStored()
       }
-      readyWithin(FF) {
-        return Promise.race([this.ready, new Promise((LF => {
-          setTimeout(LF, FF)
+      readyWithin(II) {
+        return Promise.race([this.ready, new Promise((LI => {
+          setTimeout(LI, II)
         }))])
       }
       current() {
@@ -198,122 +198,122 @@ export const modules = {
           gameSource: null
         }
       }
-      onPlayerPackChange(FF) {
-        return this.ownListeners.add(FF), () => {
-          this.ownListeners.delete(FF)
+      onPlayerPackChange(II) {
+        return this.ownListeners.add(II), () => {
+          this.ownListeners.delete(II)
         }
       }
-      isUsingCustomGameTexturePack(FF) {
-        return (0, rF.f)(this.state, FF)
+      isUsingCustomGameTexturePack(II) {
+        return (0, yI.g)(this.state, II)
       }
-      setGamePackConfirm(FF) {
-        this.confirmGamePack = FF
+      setGamePackConfirm(II) {
+        this.confirmGamePack = II
       }
-      subscribe(FF) {
-        return this.listeners.set(FF, null), this.ready.then((() => {
-          this.deliver(FF)
+      subscribe(II) {
+        return this.listeners.set(II, null), this.ready.then((() => {
+          this.deliver(II)
         })), () => {
-          this.listeners.delete(FF)
+          this.listeners.delete(II)
         }
       }
-      async setPlayerPack(FF) {
-        const LF = eF(FF) ? null : FF;
-        this.picks++, this.playerPicked = !0, this.ownChanges++, this.setOwn(LF), this.change({
-          pack: LF,
+      async setPlayerPack(II) {
+        const LI = JI(II) ? null : II;
+        this.picks++, this.playerPicked = !0, this.ownChanges++, this.setOwn(LI), this.change({
+          pack: LI,
           gameSource: null
         }, !1);
-        const yF = await this.storePlayerPack(LF);
-        return yF && this.announce(), yF
+        const eI = await this.storePlayerPack(LI);
+        return eI && this.announce(), eI
       }
-      async packForGame(FF, LF, yF) {
-        let VF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !0;
-        await this.readyWithin(Math.max(0, (null !== yF && void 0 !== yF ? yF : performance.now() + NF.e) - performance.now()));
-        const UF = ++this.picks,
-          ZF = () => this.yJ || this.picks !== UF || !VF(),
-          pF = () => {
-            this.yJ || this.picks !== UF || VF() || this.usePlayerPack()
+      async packForGame(II, LI, eI) {
+        let XI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !0;
+        await this.readyWithin(Math.max(0, (null !== eI && void 0 !== eI ? eI : performance.now() + uI.d) - performance.now()));
+        const aI = ++this.picks,
+          KI = () => this.Av || this.picks !== aI || !XI(),
+          SI = () => {
+            this.Av || this.picks !== aI || XI() || this.usePlayerPack()
           },
-          uF = (0, EF.e)(FF) ? (0, EF.k)(FF) : null;
-        if (null === uF) return void this.usePlayerPack();
-        let rF = null,
-          CF = null;
-        const JF = function(FF) {
-          let LF;
-          const yF = new Promise(((yF, EF) => {
-            LF = setTimeout((() => {
-              EF(new Error(`no answer in ${FF} ms`))
-            }), FF)
+          fI = (0, AI.l)(II) ? (0, AI.y)(II) : null;
+        if (null === fI) return void this.usePlayerPack();
+        let yI = null,
+          HI = null;
+        const vI = function(II) {
+          let LI;
+          const eI = new Promise(((eI, AI) => {
+            LI = setTimeout((() => {
+              AI(new Error(`no answer in ${II} ms`))
+            }), II)
           }));
-          return yF.catch((() => {})), {
-            passed: yF,
+          return eI.catch((() => {})), {
+            passed: eI,
             clear: () => {
-              clearTimeout(LF)
+              clearTimeout(LI)
             }
           }
         }(2e4);
         try {
-          const FF = await Promise.race([LF.packKey(uF), JF.passed]);
-          if (null !== FF && this.onGamePack && this.state.gameSource === FF) return void pF();
-          if (null !== FF && FF === this.skippedKey) return void(this.yJ || this.picks !== UF || this.usePlayerPack());
-          rF = null === FF ? null : await Promise.race([GF(uF, FF, LF), JF.passed])
-        } catch (vF) {
-          const FF = !this.yJ && this.picks === UF && this.holdsOtherGamePack(uF);
-          this.host.warn(`the texture pack of ${uF} didn't load: ${FF?"the player's own shows":"the pack in play stays"}`, vF), FF && this.usePlayerPack(), pF(), CF = {
-            error: vF
+          const II = await Promise.race([LI.packKey(fI), vI.passed]);
+          if (null !== II && this.onGamePack && this.state.gameSource === II) return void SI();
+          if (null !== II && II === this.skippedKey) return void(this.Av || this.picks !== aI || this.usePlayerPack());
+          yI = null === II ? null : await Promise.race([cI(fI, II, LI), vI.passed])
+        } catch (hI) {
+          const II = !this.Av && this.picks === aI && this.holdsOtherGamePack(fI);
+          this.host.warn(`the texture pack of ${fI} didn't load: ${II?"the player's own shows":"the pack in play stays"}`, hI), II && this.usePlayerPack(), SI(), HI = {
+            error: hI
           }
         } finally {
-          JF.clear()
+          vI.clear()
         }
-        if (null !== CF) return void(ZF() || this.isUsingCustomGameTexturePack(uF) || !await this.retryAfterFailure(uF, CF.error) || ZF() || await this.packForGame(FF, LF, void 0, VF));
-        if (ZF()) return void pF();
-        null !== rF && (0, HF.h)(rF.pack) && (this.host.warn(`the texture pack of ${uF} names files on other sites: the player's own shows`, null), rF = null);
-        const eF = null !== rF && null !== this.playerPack && (0, AF.b)(rF.pack, this.playerPack),
-          bF = null === rF || eF || await this.confirmed(rF.pack, uF) ? null : rF.key;
-        ZF() ? pF() : (null !== bF && (this.skippedKey = bF, rF = null), null === rF ? this.usePlayerPack() : (this.onGamePack = !0, this.change({
-          pack: rF.pack,
-          gameSource: rF.key
+        if (null !== HI) return void(KI() || this.isUsingCustomGameTexturePack(fI) || !await this.retryAfterFailure(fI, HI.error) || KI() || await this.packForGame(II, LI, void 0, XI));
+        if (KI()) return void SI();
+        null !== yI && (0, GI.j)(yI.pack) && (this.host.warn(`the texture pack of ${fI} names files on other sites: the player's own shows`, null), yI = null);
+        const JI = null !== yI && null !== this.playerPack && (0, TI.c)(yI.pack, this.playerPack),
+          BI = null === yI || JI || await this.confirmed(yI.pack, fI) ? null : yI.key;
+        KI() ? SI() : (null !== BI && (this.skippedKey = BI, yI = null), null === yI ? this.usePlayerPack() : (this.onGamePack = !0, this.change({
+          pack: yI.pack,
+          gameSource: yI.key
         }, !0)))
       }
       endGamePack() {
         this.picks++, this.usePlayerPack()
       }
-      holdsOtherGamePack(FF) {
-        return this.onGamePack && "" !== this.state.gameSource && !this.isUsingCustomGameTexturePack(FF)
+      holdsOtherGamePack(II) {
+        return this.onGamePack && "" !== this.state.gameSource && !this.isUsingCustomGameTexturePack(II)
       }
-      async confirmed(FF, LF) {
-        const yF = this.confirmGamePack;
-        if (null === yF) return !0;
+      async confirmed(II, LI) {
+        const eI = this.confirmGamePack;
+        if (null === eI) return !0;
         try {
-          return await yF(FF, LF)
-        } catch (EF) {
-          return this.host.warn(`the texture pack prompt of ${LF} failed: the pack is skipped`, EF), !1
+          return await eI(II, LI)
+        } catch (AI) {
+          return this.host.warn(`the texture pack prompt of ${LI} failed: the pack is skipped`, AI), !1
         }
       }
-      async retryAfterFailure(FF, LF) {
-        var yF;
-        const EF = null === (yF = this.confirmGamePack) || void 0 === yF ? void 0 : yF.failed;
-        if (void 0 === EF) return !1;
+      async retryAfterFailure(II, LI) {
+        var eI;
+        const AI = null === (eI = this.confirmGamePack) || void 0 === eI ? void 0 : eI.failed;
+        if (void 0 === AI) return !1;
         try {
-          return await EF(FF, LF)
-        } catch (LF) {
-          return this.host.warn(`the texture pack failure prompt of ${FF} failed: the pack is skipped`, LF), !1
+          return await AI(II, LI)
+        } catch (LI) {
+          return this.host.warn(`the texture pack failure prompt of ${II} failed: the pack is skipped`, LI), !1
         }
       }
       async readPlayerPack() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        if (null !== FF && this.ownAnnouncements.delete(FF)) return;
+        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        if (null !== II && this.ownAnnouncements.delete(II)) return;
         await this.ready;
-        const LF = this.ownChanges;
-        let yF;
+        const LI = this.ownChanges;
+        let eI;
         try {
-          yF = await this.host.store.getItem(ZF.e, !0)
-        } catch (VF) {
-          return void this.host.warn("the stored texture pack didn't read again: the pack in play stays", VF)
+          eI = await this.host.store.getItem(KI.b, !0)
+        } catch (XI) {
+          return void this.host.warn("the stored texture pack didn't read again: the pack in play stays", XI)
         }
-        if (this.yJ || this.ownChanges !== LF) return;
-        const EF = bF(yF);
-        (0, AF.d)(EF, this.playerPack) || (this.ownChanges++, this.setOwn(EF), this.onGamePack || this.change({
-          pack: EF,
+        if (this.Av || this.ownChanges !== LI) return;
+        const AI = BI(eI);
+        (0, TI.f)(AI, this.playerPack) || (this.ownChanges++, this.setOwn(AI), this.onGamePack || this.change({
+          pack: AI,
           gameSource: null
         }, !1))
       }
@@ -321,68 +321,68 @@ export const modules = {
         this.picks++
       }
       dispose() {
-        this.yJ = !0, this.listeners.clear()
+        this.Av = !0, this.listeners.clear()
       }
       async readStored() {
         const {
-          store: FF,
-          warn: LF
+          store: II,
+          warn: LI
         } = this.host;
-        await Promise.all([!1 === this.host.oneShot ? void 0 : (0, uF.g)(FF, !0, (FF => {
-          LF("the custom game's texture pack wasn't removed from storage", FF)
-        })).then((FF => {
-          this.takeOneShot(FF)
-        }), (FF => {
-          LF("the custom game's texture pack didn't read: the player's own shows", FF)
-        })), FF.getItem(ZF.e, !0).then((FF => {
-          this.takeStoredOwn(FF)
-        }), (FF => {
-          LF("the stored texture pack didn't read: the default pack shows", FF), this.takeStoredOwn(null)
+        await Promise.all([!1 === this.host.oneShot ? void 0 : (0, fI.d)(II, !0, (II => {
+          LI("the custom game's texture pack wasn't removed from storage", II)
+        })).then((II => {
+          this.takeOneShot(II)
+        }), (II => {
+          LI("the custom game's texture pack didn't read: the player's own shows", II)
+        })), II.getItem(KI.b, !0).then((II => {
+          this.takeStoredOwn(II)
+        }), (II => {
+          LI("the stored texture pack didn't read: the default pack shows", II), this.takeStoredOwn(null)
         }))]), this.update()
       }
-      takeOneShot(FF) {
-        var LF;
-        null === FF || this.yJ || this.changes > 0 || this.picks > 0 || ((0, HF.h)(FF.pack) ? this.host.warn("the custom game's texture pack names files on other sites: the player's own shows", null) : (this.onGamePack = !0, this.state = {
-          pack: FF.pack,
-          gameSource: null !== (LF = FF.source) && void 0 !== LF ? LF : ""
+      takeOneShot(II) {
+        var LI;
+        null === II || this.Av || this.changes > 0 || this.picks > 0 || ((0, GI.j)(II.pack) ? this.host.warn("the custom game's texture pack names files on other sites: the player's own shows", null) : (this.onGamePack = !0, this.state = {
+          pack: II.pack,
+          gameSource: null !== (LI = II.source) && void 0 !== LI ? LI : ""
         }))
       }
-      takeStoredOwn(FF) {
-        if (this.playerPicked || this.yJ) return;
-        if (this.ownChanges++, this.setOwn(bF(FF)), this.onGamePack) return;
-        const LF = {
+      takeStoredOwn(II) {
+        if (this.playerPicked || this.Av) return;
+        if (this.ownChanges++, this.setOwn(BI(II)), this.onGamePack) return;
+        const LI = {
           pack: this.playerPack,
           gameSource: null
         };
-        0 === this.changes ? this.state = LF : this.change(LF, !1)
+        0 === this.changes ? this.state = LI : this.change(LI, !1)
       }
       async update() {
-        const FF = this.playerPack,
-          LF = null === FF || void 0 === FF ? void 0 : FF.metaData.id;
-        if (!FF || !LF || !this.host.fetchLatest || LF === VF.e || LF === VF.n.CUSTOM) return;
-        const yF = VF.r[LF];
-        if (void 0 === yF || FF.metaData.version >= yF) return;
-        let EF;
+        const II = this.playerPack,
+          LI = null === II || void 0 === II ? void 0 : II.metaData.id;
+        if (!II || !LI || !this.host.fetchLatest || LI === XI.d || LI === XI.n.CUSTOM) return;
+        const eI = XI.q[LI];
+        if (void 0 === eI || II.metaData.version >= eI) return;
+        let AI;
         try {
-          EF = bF(await this.host.fetchLatest(LF))
-        } catch (UF) {
-          return void this.host.warn(`texture pack ${LF} didn't update to version ${yF}`, UF)
+          AI = BI(await this.host.fetchLatest(LI))
+        } catch (aI) {
+          return void this.host.warn(`texture pack ${LI} didn't update to version ${eI}`, aI)
         }
-        null === EF || this.yJ || this.playerPack !== FF || (this.ownChanges++, this.setOwn(EF), this.onGamePack || this.change({
-          pack: EF,
+        null === AI || this.Av || this.playerPack !== II || (this.ownChanges++, this.setOwn(AI), this.onGamePack || this.change({
+          pack: AI,
           gameSource: null
-        }, !1), await this.storePlayerPack(EF) && this.announce())
+        }, !1), await this.storePlayerPack(AI) && this.announce())
       }
       announce() {
-        const FF = (0, pF.c)();
-        null !== FF && this.ownAnnouncements.add(FF)
+        const II = (0, SI.c)();
+        null !== II && this.ownAnnouncements.add(II)
       }
-      setOwn(FF) {
-        this.playerPack = FF;
-        for (const yF of [...this.ownListeners]) try {
-          yF()
-        } catch (LF) {
-          this.host.warn("a texture pack listener threw", LF)
+      setOwn(II) {
+        this.playerPack = II;
+        for (const eI of [...this.ownListeners]) try {
+          eI()
+        } catch (LI) {
+          this.host.warn("a texture pack listener threw", LI)
         }
       }
       usePlayerPack() {
@@ -391,72 +391,72 @@ export const modules = {
           gameSource: null
         }, !1)
       }
-      async storePlayerPack(FF) {
+      async storePlayerPack(II) {
         try {
-          return null === FF ? (await this.host.store.removeItem(ZF.e), !0) : await this.host.store.setItem(ZF.e, FF)
-        } catch (LF) {
-          return this.host.warn("the texture pack wasn't stored: it shows until the page reloads", LF), !1
+          return null === II ? (await this.host.store.removeItem(KI.b), !0) : await this.host.store.setItem(KI.b, II)
+        } catch (LI) {
+          return this.host.warn("the texture pack wasn't stored: it shows until the page reloads", LI), !1
         }
       }
-      change(FF, LF) {
-        if (!this.yJ) {
-          this.changes++, this.onGamePack = LF, this.state = FF;
-          for (const FF of [...this.listeners.keys()]) this.deliver(FF)
+      change(II, LI) {
+        if (!this.Av) {
+          this.changes++, this.onGamePack = LI, this.state = II;
+          for (const II of [...this.listeners.keys()]) this.deliver(II)
         }
       }
-      deliver(FF) {
-        if (!this.yJ && this.listeners.has(FF) && this.listeners.get(FF) !== this.state) {
-          this.listeners.set(FF, this.state);
+      deliver(II) {
+        if (!this.Av && this.listeners.has(II) && this.listeners.get(II) !== this.state) {
+          this.listeners.set(II, this.state);
           try {
-            FF(this.state)
-          } catch (LF) {
-            this.host.warn("a texture pack listener threw", LF)
+            II(this.state)
+          } catch (LI) {
+            this.host.warn("a texture pack listener threw", LI)
           }
         }
       }
     }
-    async function GF(FF, LF, yF) {
-      const EF = (0, uF.d)(await yF.fetchPack(LF));
-      if (null !== EF) return {
-        pack: EF,
-        key: LF
+    async function cI(II, LI, eI) {
+      const AI = (0, fI.b)(await eI.fetchPack(LI));
+      if (null !== AI) return {
+        pack: AI,
+        key: LI
       };
-      const VF = await yF.packKey(FF);
-      if (null === VF) return null;
-      const UF = (0, uF.d)(await yF.fetchPack(VF));
-      if (null === UF) throw new Error(`no texture pack at ${VF}`);
+      const XI = await eI.packKey(II);
+      if (null === XI) return null;
+      const aI = (0, fI.b)(await eI.fetchPack(XI));
+      if (null === aI) throw new Error(`no texture pack at ${XI}`);
       return {
-        pack: UF,
-        key: VF
+        pack: aI,
+        key: XI
       }
     }
 
-    function eF(FF) {
-      return null === FF || FF.metaData.id === VF.e
+    function JI(II) {
+      return null === II || II.metaData.id === XI.d
     }
 
-    function bF(FF) {
-      const LF = (0, uF.d)(FF);
-      return eF(LF) ? null : LF
+    function BI(II) {
+      const LI = (0, fI.b)(II);
+      return JI(LI) ? null : LI
     }
-    async function vF(FF) {
-      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UF.e;
-      if (null === FF.pack) return null;
+    async function hI(II) {
+      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aI.d;
+      if (null === II.pack) return null;
       const {
-        packAssets: EF
-      } = await yF.e(61).then((() => yF(66324)));
-      return EF(FF, LF)
+        packAssets: AI
+      } = await eI.e(61).then((() => eI(66441)));
+      return AI(II, LI)
     }
 
-    function QF(FF) {
-      const LF = (0, ZF.B)();
-      return null === LF ? () => {} : (LF.onmessage = LF => {
-        FF.readPlayerPack((0, pF.e)(LF.data))
+    function pI(II) {
+      const LI = (0, KI.u)();
+      return null === LI ? () => {} : (LI.onmessage = LI => {
+        II.readPlayerPack((0, SI.d)(LI.data))
       }, () => {
-        LF.close()
+        LI.close()
       })
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

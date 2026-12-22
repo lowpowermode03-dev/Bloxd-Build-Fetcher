@@ -1,130 +1,130 @@
 export const id = 228;
 export const ids = [228];
 export const modules = {
-  13101: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => UF,
-      g: () => pF
+  12928: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => aI,
+      f: () => SI
     });
-    var EF = yF(865),
-      VF = yF(2248);
-    class UF {
+    var AI = eI(894),
+      XI = eI(2166);
+    class aI {
       constructor() {
         this.marks = new Map, this.asks = new Map, this.fromTap = !1
       }
-      mark(FF) {
-        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(FF) || this.marks.set(FF, LF)
+      mark(II) {
+        let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(II) || this.marks.set(II, LI)
       }
-      markAnswer(FF, LF) {
-        this.mark("ahead" === FF ? "phase_ahead_answered" : "phase_own_answered", LF.at);
-        const yF = "ahead" === FF ? "phase_ahead_arrived" : "phase_own_arrived";
-        void 0 === LF.askedAt || this.asks.has(yF) || this.asks.set(yF, {
-          sentAtMs: LF.askedAt,
-          readAtMs: LF.at
+      markAnswer(II, LI) {
+        this.mark("ahead" === II ? "phase_ahead_answered" : "phase_own_answered", LI.at);
+        const eI = "ahead" === II ? "phase_ahead_arrived" : "phase_own_arrived";
+        void 0 === LI.askedAt || this.asks.has(eI) || this.asks.set(eI, {
+          sentAtMs: LI.askedAt,
+          readAtMs: LI.at
         })
       }
       arrivals() {
-        return EF.Y.flatMap((FF => {
-          const LF = this.asks.get(FF),
-            yF = void 0 === LF ? void 0 : (0, VF.f)(LF.sentAtMs, LF.readAtMs);
-          return void 0 === yF ? [] : [
-            [FF, yF]
+        return AI.X.flatMap((II => {
+          const LI = this.asks.get(II),
+            eI = void 0 === LI ? void 0 : (0, XI.i)(LI.sentAtMs, LI.readAtMs);
+          return void 0 === eI ? [] : [
+            [II, eI]
           ]
         }))
       }
       marked() {
-        return EF.Y.flatMap((FF => {
-          var LF;
-          const yF = null !== (LF = this.marks.get(FF)) && void 0 !== LF ? LF : ZF.marks.get(FF);
-          return void 0 === yF ? [] : [
-            [FF, yF]
+        return AI.X.flatMap((II => {
+          var LI;
+          const eI = null !== (LI = this.marks.get(II)) && void 0 !== LI ? LI : KI.marks.get(II);
+          return void 0 === eI ? [] : [
+            [II, eI]
           ]
         }))
       }
     }
-    const ZF = new UF;
+    const KI = new aI;
 
-    function pF(FF) {
-      ZF.mark(FF)
+    function SI(II) {
+      KI.mark(II)
     }
   },
-  13093: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      importClientLoad: () => CF,
-      loadWasmPlay: () => QF,
-      loadWasmPlayAhead: () => MF,
-      loadWasmPreviews: () => wF
+  12922: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      importClientLoad: () => HI,
+      loadWasmPlay: () => pI,
+      loadWasmPlayAhead: () => zI,
+      loadWasmPreviews: () => dI
     });
-    var EF = yF(6148),
-      VF = yF(3245),
-      UF = yF(3014),
-      ZF = yF(7180),
-      pF = yF(5181),
-      uF = yF(7217),
-      HF = yF(13101),
-      NF = yF(5953),
-      rF = yF(22);
-    let AF = null;
+    var AI = eI(5982),
+      XI = eI(3152),
+      aI = eI(2958),
+      KI = eI(7041),
+      SI = eI(5083),
+      fI = eI(7080),
+      GI = eI(12928),
+      uI = eI(5806),
+      yI = eI(29);
+    let TI = null;
 
-    function CF() {
-      return Promise.all([yF.e(104), yF.e(119), yF.e(303), yF.e(203), yF.e(168), yF.e(286), yF.e(310), yF.e(200), yF.e(309), yF.e(82)]).then((() => yF(44129)))
+    function HI() {
+      return Promise.all([eI.e(104), eI.e(119), eI.e(303), eI.e(203), eI.e(168), eI.e(286), eI.e(310), eI.e(200), eI.e(309), eI.e(82)]).then((() => eI(43991)))
     }
 
-    function JF() {
-      return Promise.all([yF.e(101), yF.e(104), yF.e(119), yF.e(162), yF.e(303), yF.e(203), yF.e(168), yF.e(286), yF.e(310), yF.e(285), yF.e(200), yF.e(345), yF.e(331), yF.e(306), yF.e(317), yF.e(309), yF.e(346), yF.e(121), yF.e(89)]).then((() => yF(44186)))
+    function vI() {
+      return Promise.all([eI.e(101), eI.e(104), eI.e(119), eI.e(162), eI.e(303), eI.e(203), eI.e(168), eI.e(286), eI.e(310), eI.e(285), eI.e(200), eI.e(345), eI.e(331), eI.e(306), eI.e(317), eI.e(309), eI.e(346), eI.e(121), eI.e(89)]).then((() => eI(44041)))
     }
 
-    function GF() {
-      Promise.all([yF.e(100), yF.e(102), yF.e(101), yF.e(103), yF.e(99), yF.e(119), yF.e(343), yF.e(344), yF.e(109), yF.e(331), yF.e(311), yF.e(302), yF.e(121), yF.e(63)]).then((() => yF(44397))).catch((() => {}))
+    function cI() {
+      Promise.all([eI.e(100), eI.e(102), eI.e(101), eI.e(103), eI.e(99), eI.e(119), eI.e(343), eI.e(344), eI.e(109), eI.e(331), eI.e(311), eI.e(302), eI.e(121), eI.e(63)]).then((() => eI(44269))).catch((() => {}))
     }
-    let eF = null,
-      bF = !1;
+    let JI = null,
+      BI = !1;
 
-    function vF() {
-      yF.e(348).then((() => yF(44461))).then((FF => {
-        FF.loadIconPack()
-      }), (FF => {
-        console.warn("[bloxd-wasm-client] the packed icon files did not load", FF)
+    function hI() {
+      eI.e(348).then((() => eI(44315))).then((II => {
+        II.loadIconPack()
+      }), (II => {
+        console.warn("[bloxd-wasm-client] the packed icon files did not load", II)
       }))
     }
 
-    function QF() {
-      return ZF.e.cancelDownloadForJoin(), (0, pF.c)(), (0, VF.d)(), (0, uF.e)(), (0, UF.l)(), eF = null, (0, NF.m)() && (0, UF.v)(vF), (0, NF.j)() && (bF || (bF = !0, rF.j.subscribe("gameJoined", (() => {
-        eF = null
-      })), rF.j.subscribe("gamePlayable", (() => {
-        eF = performance.now()
-      }))), yF.e(52).then((() => yF(44469))).then((FF => {
+    function pI() {
+      return KI.d.cancelDownloadForJoin(), (0, SI.b)(), (0, XI.e)(), (0, fI.c)(), (0, aI.g)(), JI = null, (0, uI.k)() && (0, aI.u)(hI), (0, uI.g)() && (BI || (BI = !0, yI.i.subscribe("gameJoined", (() => {
+        JI = null
+      })), yI.i.subscribe("gamePlayable", (() => {
+        JI = performance.now()
+      }))), eI.e(52).then((() => eI(44324))).then((II => {
         let {
-          startJsHeapCutReport: LF
-        } = FF;
-        LF(eF)
-      })).catch((FF => {
-        console.warn("[bloxd-wasm-client] ios_jsheap_cut_v1's MiB did not start", FF)
-      }))), GF(), CF().then((FF => {
+          startJsHeapCutReport: LI
+        } = II;
+        LI(JI)
+      })).catch((II => {
+        console.warn("[bloxd-wasm-client] ios_jsheap_cut_v1's MiB did not start", II)
+      }))), cI(), HI().then((II => {
         let {
-          startJoinLoad: LF
-        } = FF;
-        LF()
-      }), (() => {})), AF ??= JF().then((FF => ((0, HF.g)("phase_chunk"), FF.startWasmPlay(), (0, HF.g)("phase_start"), FF.followPageUiPack((FF => {
-        EF.d.showGamePack(FF)
-      })), FF)), (FF => {
-        throw AF = null, FF
-      })), AF
+          startJoinLoad: LI
+        } = II;
+        LI()
+      }), (() => {})), TI ??= vI().then((II => ((0, GI.f)("phase_chunk"), II.startWasmPlay(), (0, GI.f)("phase_start"), II.followPageUiPack((II => {
+        AI.b.showGamePack(II)
+      })), II)), (II => {
+        throw TI = null, II
+      })), TI
     }
 
-    function MF() {
-      return GF(), yF.e(157).then((() => yF(44473))).catch((() => {})), JF().then((() => {
-        (0, HF.g)("phase_chunk")
+    function zI() {
+      return cI(), eI.e(157).then((() => eI(44331))).catch((() => {})), vI().then((() => {
+        (0, GI.f)("phase_chunk")
       }))
     }
 
-    function wF() {
-      return JF().then((FF => {
-        FF.startWasmPreviews(), FF.prefetchWasmPreviews()
+    function dI() {
+      return vI().then((II => {
+        II.startWasmPreviews(), II.prefetchWasmPreviews()
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

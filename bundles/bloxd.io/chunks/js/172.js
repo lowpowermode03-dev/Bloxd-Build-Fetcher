@@ -1,173 +1,173 @@
 export const id = 172;
 export const ids = [172];
 export const modules = {
-  43971: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      default: () => eL
+  43805: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      default: () => JL
     });
-    yF(7883), yF(9635), yF(9593);
-    var EF = yF(70),
-      VF = yF(7875),
-      UF = yF(1469),
-      ZF = yF(7780),
-      pF = yF(1824),
-      uF = yF(1945),
-      HF = yF(2001),
-      NF = yF(1936),
-      rF = yF(2038),
-      AF = yF(9623),
-      CF = yF(9628),
-      JF = yF(7869),
-      GF = yF(9652),
-      eF = yF(1546),
-      bF = yF(1798),
-      vF = yF(1374),
-      QF = yF(894),
-      MF = yF(1302),
-      wF = yF.n(MF),
-      aF = yF(9670),
-      RF = yF(5022),
-      qF = yF(2289),
-      gF = yF(7178),
-      fF = yF(9892),
-      tF = yF(9666),
-      XF = yF(1343);
-    const kF = 40,
-      PF = (0, EF.memo)((function(FF) {
+    eI(7778), eI(9485), eI(9449);
+    var AI = eI(73),
+      XI = eI(7766),
+      aI = eI(1438),
+      KI = eI(7695),
+      SI = eI(1771),
+      fI = eI(1864),
+      GI = eI(1921),
+      uI = eI(1853),
+      yI = eI(1950),
+      TI = eI(9473),
+      HI = eI(9478),
+      vI = eI(7758),
+      cI = eI(9505),
+      JI = eI(1533),
+      BI = eI(1743),
+      hI = eI(1367),
+      pI = eI(915),
+      zI = eI(1309),
+      dI = eI.n(zI),
+      CI = eI(9522),
+      wI = eI(4953),
+      mI = eI(2203),
+      UI = eI(7032),
+      sI = eI(9720),
+      WI = eI(9514),
+      FI = eI(1336);
+    const lI = 40,
+      nI = (0, AI.memo)((function(II) {
         let {
-          name: LF,
-          assets: yF,
-          picked: EF,
-          onPick: VF
-        } = FF;
-        const UF = (0, aF.m)(LF) ? (0, tF.j)(LF) : LF;
-        return (0, XF.jsx)("button", {
+          name: LI,
+          assets: eI,
+          picked: AI,
+          onPick: XI
+        } = II;
+        const aI = (0, CI.o)(LI) ? (0, WI.h)(LI) : LI;
+        return (0, FI.jsx)("button", {
           type: "button",
-          className: wF()("CreatorProductIconTile", {
-            CreatorProductIconTilePicked: EF
+          className: dI()("CreatorProductIconTile", {
+            CreatorProductIconTilePicked: AI
           }),
-          title: UF,
-          "aria-label": UF,
-          "aria-pressed": EF,
+          title: aI,
+          "aria-label": aI,
+          "aria-pressed": AI,
           onClick: () => {
-            VF(LF)
+            XI(LI)
           },
-          children: (0, XF.jsx)(fF.e, {
-            name: LF,
-            assets: yF
+          children: (0, FI.jsx)(sI.c, {
+            name: LI,
+            assets: eI
           })
         })
       }));
 
-    function nF(FF) {
+    function DI(II) {
       let {
-        names: LF,
-        assets: yF,
-        picked: EF,
-        onPick: VF
-      } = FF;
-      const UF = (0, gF.b)();
-      return (0, XF.jsx)("div", {
+        names: LI,
+        assets: eI,
+        picked: AI,
+        onPick: XI
+      } = II;
+      const aI = (0, UI.c)();
+      return (0, FI.jsx)("div", {
         className: "CreatorProductIconGrid",
-        children: (UF ? LF : LF.slice(0, kF)).map((FF => (0, XF.jsx)(PF, {
-          name: FF,
-          assets: yF,
-          picked: FF === EF,
-          onPick: VF
-        }, FF)))
+        children: (aI ? LI : LI.slice(0, lI)).map((II => (0, FI.jsx)(nI, {
+          name: II,
+          assets: eI,
+          picked: II === AI,
+          onPick: XI
+        }, II)))
       })
     }
 
-    function IF(FF) {
+    function OI(II) {
       let {
-        picked: LF,
-        assets: yF,
-        onPick: VF
-      } = FF;
+        picked: LI,
+        assets: eI,
+        onPick: XI
+      } = II;
       const {
-        t: ZF
-      } = (0, UF.H)(), [pF, uF] = (0, EF.useState)((() => (0, aF.m)(LF) ? "symbols" : "items")), [HF, NF] = (0, EF.useState)(""), rF = (0, tF.k)(HF), AF = "" !== rF, {
-        shown: CF,
-        total: JF
-      } = (0, EF.useMemo)((() => (0, tF.e)(pF, rF)), [pF, rF]), GF = (0, EF.useMemo)((() => [{
+        t: KI
+      } = (0, aI.C)(), [SI, fI] = (0, AI.useState)((() => (0, CI.o)(LI) ? "symbols" : "items")), [GI, uI] = (0, AI.useState)(""), yI = (0, WI.l)(GI), TI = "" !== yI, {
+        shown: HI,
+        total: vI
+      } = (0, AI.useMemo)((() => (0, WI.d)(SI, yI)), [SI, yI]), cI = (0, AI.useMemo)((() => [{
         value: "items",
-        label: ZF("creatorMonetise:iconKind_items")
+        label: KI("creatorMonetise:iconKind_items")
       }, {
         value: "symbols",
-        label: ZF("creatorMonetise:iconKind_symbols")
-      }]), [ZF]);
-      return (0, XF.jsxs)("div", {
+        label: KI("creatorMonetise:iconKind_symbols")
+      }]), [KI]);
+      return (0, FI.jsxs)("div", {
         className: "CreatorProductIconPicker",
-        children: [(0, XF.jsx)(qF.e, {
+        children: [(0, FI.jsx)(mI.c, {
           className: "CreatorProductIconSearch",
-          placeholderText: ZF("creatorMonetise:iconSearch"),
-          ariaLabel: ZF("creatorMonetise:iconSearch"),
-          onValueChange: NF,
+          placeholderText: KI("creatorMonetise:iconSearch"),
+          ariaLabel: KI("creatorMonetise:iconSearch"),
+          onValueChange: uI,
           enterKeyHint: "search",
           passEscape: !0
-        }), !AF && (0, XF.jsx)(RF.b, {
+        }), !TI && (0, FI.jsx)(wI.b, {
           className: "CreatorProductIconKind",
-          options: GF,
-          value: pF,
-          onChange: uF,
-          ariaLabel: ZF("creatorMonetise:iconKindLabel")
-        }), 0 === JF && (0, XF.jsx)("div", {
+          options: cI,
+          value: SI,
+          onChange: fI,
+          ariaLabel: KI("creatorMonetise:iconKindLabel")
+        }), 0 === vI && (0, FI.jsx)("div", {
           className: "CreatorProductIconNote",
-          children: ZF("creatorMonetise:iconNone")
-        }), (0, XF.jsx)(nF, {
-          names: CF,
-          assets: yF,
-          picked: LF,
-          onPick: VF
-        }, AF ? `search:${rF}` : pF), CF.length < JF && (0, XF.jsx)("div", {
+          children: KI("creatorMonetise:iconNone")
+        }), (0, FI.jsx)(DI, {
+          names: HI,
+          assets: eI,
+          picked: LI,
+          onPick: XI
+        }, TI ? `search:${yI}` : SI), HI.length < vI && (0, FI.jsx)("div", {
           className: "CreatorProductIconNote",
-          children: ZF(AF ? "creatorMonetise:iconMoreSearching" : "creatorMonetise:iconMore", {
-            shown: CF.length,
-            total: JF.toLocaleString()
+          children: KI(TI ? "creatorMonetise:iconMoreSearching" : "creatorMonetise:iconMore", {
+            shown: HI.length,
+            total: vI.toLocaleString()
           })
         })]
       })
     }
-    var DF = yF(9657),
-      WF = yF(7916),
-      KF = yF(731),
-      cF = yF(4129),
-      mF = yF(5405),
-      hF = yF(5446);
+    var MI = eI(9510),
+      NI = eI(7818),
+      ZI = eI(763),
+      jI = eI(4046),
+      QI = eI(5282),
+      iI = eI(5322);
 
-    function zF(FF) {
+    function VI(II) {
       let {
-        code: LF
-      } = FF;
+        code: LI
+      } = II;
       const {
-        t: yF
-      } = (0, UF.H)(), [VF, ZF] = (0, hF.n)(), uF = (0, EF.useRef)(null), HF = yF(VF ? "general:copied" : "general:copy");
-      return (0, XF.jsxs)("div", {
+        t: eI
+      } = (0, aI.C)(), [XI, KI] = (0, iI.i)(), fI = (0, AI.useRef)(null), GI = eI(XI ? "general:copied" : "general:copy");
+      return (0, FI.jsxs)("div", {
         className: "CodeSnippet",
-        children: [(0, XF.jsx)("pre", {
-          ref: uF,
+        children: [(0, FI.jsx)("pre", {
+          ref: fI,
           className: "CodeSnippetText",
-          children: LF
-        }), (0, XF.jsx)("button", {
+          children: LI
+        }), (0, FI.jsx)("button", {
           type: "button",
-          className: wF()("CodeSnippetCopy", {
-            CodeSnippetCopied: VF
+          className: dI()("CodeSnippetCopy", {
+            CodeSnippetCopied: XI
           }),
-          title: HF,
-          "aria-label": HF,
+          title: GI,
+          "aria-label": GI,
           onClick: () => {
-            (0, mF.f)(LF).then(ZF, (FF => {
-              console.error("Failed to copy a code snippet", FF), document.getSelection().selectAllChildren(uF.current)
+            (0, QI.f)(LI).then(KI, (II => {
+              console.error("Failed to copy a code snippet", II), document.getSelection().selectAllChildren(fI.current)
             }))
           },
-          children: (0, XF.jsx)(pF.b, {
-            name: VF ? "check" : "file-clipboard"
+          children: (0, FI.jsx)(SI.d, {
+            name: XI ? "check" : "file-clipboard"
           })
         })]
       })
     }
-    var BF = yF(9854);
-    const oF = {
+    var EI = eI(9694);
+    const xI = {
       product: {
         promptMethod: "api.promptProductPurchase",
         callback: "onPlayerProductPurchased = (playerId, productId, promptId, isTest) => {",
@@ -180,636 +180,636 @@ export const modules = {
       }
     };
 
-    function sF(FF, LF, yF) {
-      const EF = JSON.stringify(LF),
+    function YI(II, LI, eI) {
+      const AI = JSON.stringify(LI),
         {
-          promptMethod: VF,
-          callback: UF,
-          idParam: ZF
-        } = oF[FF];
-      return [`// ${yF.prompt}`, `// ${VF}(playerId, ${EF})`, "", UF, `\tif (${ZF} === ${EF}) {`, `\t\t// ${yF.grant}`, "\t}", "}"].join("\n")
+          promptMethod: XI,
+          callback: aI,
+          idParam: KI
+        } = xI[II];
+      return [`// ${eI.prompt}`, `// ${XI}(playerId, ${AI})`, "", aI, `\tif (${KI} === ${AI}) {`, `\t\t// ${eI.grant}`, "\t}", "}"].join("\n")
     }
 
-    function SF(FF) {
+    function rI(II) {
       let {
-        kind: LF,
-        sku: yF
-      } = FF;
+        kind: LI,
+        sku: eI
+      } = II;
       const {
-        t: EF
-      } = (0, UF.H)();
-      return (0, XF.jsxs)(XF.Fragment, {
-        children: [(0, XF.jsx)(zF, {
-          code: sF(LF, yF, {
-            prompt: EF(`creatorMonetise:codePrompt_${LF}`),
-            grant: EF(`creatorMonetise:codeGrant_${LF}`)
+        t: AI
+      } = (0, aI.C)();
+      return (0, FI.jsxs)(FI.Fragment, {
+        children: [(0, FI.jsx)(VI, {
+          code: YI(LI, eI, {
+            prompt: AI(`creatorMonetise:codePrompt_${LI}`),
+            grant: AI(`creatorMonetise:codeGrant_${LI}`)
           })
-        }), (0, XF.jsxs)("a", {
+        }), (0, FI.jsxs)("a", {
           className: "StudioMonetiseLink StudioMonetiseArrowLink",
-          href: BF.i,
+          href: EI.i,
           target: "_blank",
           rel: "noopener noreferrer",
-          onClick: FF => {
-            (0, cF.f)(FF, `${KF.c}${BF.i}`)
+          onClick: II => {
+            (0, jI.e)(II, `${ZI.e}${EI.i}`)
           },
-          children: [EF("creatorMonetise:codeExample"), (0, XF.jsx)(pF.b, {
+          children: [AI("creatorMonetise:codeExample"), (0, FI.jsx)(SI.d, {
             name: "arrow-up-right-from-square"
           })]
         })]
       })
     }
-    var lF = yF(9903),
-      OF = yF(9901);
+    var RI = eI(9725),
+      qI = eI(9723);
 
-    function jF(FF) {
+    function tI(II) {
       let {
-        kind: LF,
-        product: yF,
-        statusAction: VF,
-        form: ZF,
-        assets: uF,
-        skuFollowsName: HF,
-        iconFollowsName: rF,
-        showCode: AF,
-        problemOf: CF,
-        update: JF,
-        showProblem: eF,
-        onSkuTyped: bF,
-        onPickIcon: vF
-      } = FF;
+        kind: LI,
+        product: eI,
+        statusAction: XI,
+        form: KI,
+        assets: fI,
+        skuFollowsName: GI,
+        iconFollowsName: yI,
+        showCode: TI,
+        problemOf: HI,
+        update: vI,
+        showProblem: JI,
+        onSkuTyped: BI,
+        onPickIcon: hI
+      } = II;
       const {
-        t: QF
-      } = (0, UF.H)(), MF = (0, EF.useRef)(null), wF = null === yF, aF = "membership" === LF && null != (null === yF || void 0 === yF ? void 0 : yF.live), RF = CF("icon");
-      return (0, XF.jsxs)("div", {
+        t: pI
+      } = (0, aI.C)(), zI = (0, AI.useRef)(null), dI = null === eI, CI = "membership" === LI && null != (null === eI || void 0 === eI ? void 0 : eI.live), wI = HI("icon");
+      return (0, FI.jsxs)("div", {
         className: "CreatorProductEditorForm",
-        children: [null !== yF && (0, XF.jsx)(lF.h, {
-          product: yF,
-          action: VF
-        }), (0, XF.jsxs)("div", {
+        children: [null !== eI && (0, FI.jsx)(RI.k, {
+          product: eI,
+          action: XI
+        }), (0, FI.jsxs)("div", {
           className: "CreatorProductEditorTop",
           "data-pad-initial-area": !0,
-          children: [(0, XF.jsxs)(NF.R, {
+          children: [(0, FI.jsxs)(uI.W, {
             className: "CreatorProductEditorIcon",
-            ariaLabel: QF("creatorMonetise:iconChange"),
-            onClick: vF,
-            children: [(0, XF.jsx)(fF.e, {
-              name: ZF.icon,
-              assets: uF
-            }), (0, XF.jsx)("span", {
+            ariaLabel: pI("creatorMonetise:iconChange"),
+            onClick: hI,
+            children: [(0, FI.jsx)(sI.c, {
+              name: KI.icon,
+              assets: fI
+            }), (0, FI.jsx)("span", {
               className: "CreatorProductEditorIconLabel",
-              children: (0, XF.jsx)(pF.b, {
+              children: (0, FI.jsx)(SI.d, {
                 name: "pen"
               })
             })]
-          }), (0, XF.jsx)(WF.e, {
-            label: QF("creatorMonetise:nameLabel"),
-            problem: CF("name"),
-            children: (0, XF.jsx)(qF.e, {
+          }), (0, FI.jsx)(NI.g, {
+            label: pI("creatorMonetise:nameLabel"),
+            problem: HI("name"),
+            children: (0, FI.jsx)(mI.c, {
               className: "CreatorProductEditorInput",
-              defaultValue: ZF.name,
-              maxLength: GF.v,
-              placeholderText: QF(`creatorMonetise:namePlaceholder_${LF}`),
-              onValueChange: FF => {
-                const yF = rF ? {
-                  icon: (0, DF.m)(LF, FF)
+              defaultValue: KI.name,
+              maxLength: cI.r,
+              placeholderText: pI(`creatorMonetise:namePlaceholder_${LI}`),
+              onValueChange: II => {
+                const eI = yI ? {
+                  icon: (0, MI.p)(LI, II)
                 } : {};
-                if (!HF) return void JF({
-                  name: FF,
-                  ...yF
+                if (!GI) return void vI({
+                  name: II,
+                  ...eI
                 });
-                const EF = (0, DF.p)(FF);
-                MF.current && (MF.current.value = EF), JF({
-                  name: FF,
-                  ...yF,
-                  sku: EF
+                const AI = (0, MI.q)(II);
+                zI.current && (zI.current.value = AI), vI({
+                  name: II,
+                  ...eI,
+                  sku: AI
                 })
               },
               onBlur: () => {
-                eF("name")
+                JI("name")
               }
             })
           })]
-        }), null !== RF && (0, XF.jsx)(WF.e, {
-          problem: RF
-        }), (0, XF.jsx)(WF.e, {
-          label: QF(`creatorMonetise:descriptionLabel_${LF}`),
-          caption: ZF.description.length >= .75 * GF.k ? `${ZF.description.length} / ${GF.k}` : void 0,
-          problem: CF("description"),
-          children: (0, XF.jsx)(qF.e, {
+        }), null !== wI && (0, FI.jsx)(NI.g, {
+          problem: wI
+        }), (0, FI.jsx)(NI.g, {
+          label: pI(`creatorMonetise:descriptionLabel_${LI}`),
+          caption: KI.description.length >= .75 * cI.g ? `${KI.description.length} / ${cI.g}` : void 0,
+          problem: HI("description"),
+          children: (0, FI.jsx)(mI.c, {
             className: "CreatorProductEditorInput CreatorProductEditorDescription",
             useTextarea: !0,
-            defaultValue: ZF.description,
-            maxLength: GF.k,
-            placeholderText: QF(`creatorMonetise:descriptionPlaceholder_${LF}`),
-            onValueChange: FF => {
-              JF({
-                description: FF
+            defaultValue: KI.description,
+            maxLength: cI.g,
+            placeholderText: pI(`creatorMonetise:descriptionPlaceholder_${LI}`),
+            onValueChange: II => {
+              vI({
+                description: II
               })
             },
             onBlur: () => {
-              eF("description")
+              JI("description")
             }
           })
-        }), (0, XF.jsx)(YF, {
-          kind: LF,
-          price: ZF.price,
-          locked: aF,
-          problem: CF("price"),
-          onChange: FF => {
-            JF({
-              price: FF
+        }), (0, FI.jsx)(gI, {
+          kind: LI,
+          price: KI.price,
+          locked: CI,
+          problem: HI("price"),
+          onChange: II => {
+            vI({
+              price: II
             })
           },
           onBlur: () => {
-            eF("price")
+            JI("price")
           }
-        }), (0, XF.jsxs)(WF.e, {
-          label: QF("creatorMonetise:skuLabel"),
-          caption: wF ? QF("creatorMonetise:skuHint") : void 0,
-          problem: CF("sku"),
-          children: [wF && (0, XF.jsx)(qF.e, {
+        }), (0, FI.jsxs)(NI.g, {
+          label: pI("creatorMonetise:skuLabel"),
+          caption: dI ? pI("creatorMonetise:skuHint") : void 0,
+          problem: HI("sku"),
+          children: [dI && (0, FI.jsx)(mI.c, {
             className: "CreatorProductEditorInput CreatorProductEditorSku",
-            domRef: MF,
-            defaultValue: ZF.sku,
-            maxLength: GF.A,
-            placeholderText: "membership" === LF ? "vip" : "speed_boost",
+            domRef: zI,
+            defaultValue: KI.sku,
+            maxLength: cI.x,
+            placeholderText: "membership" === LI ? "vip" : "speed_boost",
             autoCapitalize: "none",
             autoCorrect: "off",
-            onValueChange: FF => {
-              bF(), JF({
-                sku: FF
+            onValueChange: II => {
+              BI(), vI({
+                sku: II
               })
             },
             onBlur: () => {
-              eF("sku")
+              JI("sku")
             }
-          }), !wF && (0, XF.jsx)("div", {
+          }), !dI && (0, FI.jsx)("div", {
             className: "CreatorProductEditorSkuText",
-            children: ZF.sku
+            children: KI.sku
           })]
-        }), AF && (0, XF.jsx)(WF.e, {
-          label: QF("creatorMonetise:codeLabel"),
-          children: (0, XF.jsx)(SF, {
-            kind: LF,
-            sku: ZF.sku
+        }), TI && (0, FI.jsx)(NI.g, {
+          label: pI("creatorMonetise:codeLabel"),
+          children: (0, FI.jsx)(rI, {
+            kind: LI,
+            sku: KI.sku
           })
         })]
       })
     }
 
-    function YF(FF) {
+    function gI(II) {
       let {
-        kind: LF,
-        price: yF,
-        locked: EF,
-        problem: VF,
-        onChange: ZF,
-        onBlur: pF
-      } = FF;
+        kind: LI,
+        price: eI,
+        locked: AI,
+        problem: XI,
+        onChange: KI,
+        onBlur: SI
+      } = II;
       const {
-        t: uF
-      } = (0, UF.H)();
-      return (0, XF.jsx)(WF.e, {
-        label: uF(`creatorMonetise:priceLabel_${LF}`),
-        caption: uF(EF ? "creatorMonetise:membershipPriceLocked" : `creatorMonetise:priceHint_${LF}`, DF.e),
-        problem: VF,
-        children: (0, XF.jsxs)("div", {
+        t: fI
+      } = (0, aI.C)();
+      return (0, FI.jsx)(NI.g, {
+        label: fI(`creatorMonetise:priceLabel_${LI}`),
+        caption: fI(AI ? "creatorMonetise:membershipPriceLocked" : `creatorMonetise:priceHint_${LI}`, MI.g),
+        problem: XI,
+        children: (0, FI.jsxs)("div", {
           className: "CreatorProductEditorPrice",
-          children: [(0, XF.jsx)(OF.e, {
-            kind: LF
-          }), EF && (0, XF.jsx)("div", {
+          children: [(0, FI.jsx)(qI.c, {
+            kind: LI
+          }), AI && (0, FI.jsx)("div", {
             className: "CreatorProductEditorPriceLocked",
-            children: yF
-          }), !EF && (0, XF.jsx)(qF.e, {
+            children: eI
+          }), !AI && (0, FI.jsx)(mI.c, {
             className: "CreatorProductEditorInput",
-            defaultValue: yF,
+            defaultValue: eI,
             inputMode: "numeric",
-            maxLength: GF.x[LF].max.toLocaleString("en").length + 1,
-            ariaLabel: uF(`creatorMonetise:priceLabel_${LF}`),
-            onValueChange: ZF,
-            onBlur: pF
+            maxLength: cI.t[LI].max.toLocaleString("en").length + 1,
+            ariaLabel: fI(`creatorMonetise:priceLabel_${LI}`),
+            onValueChange: KI,
+            onBlur: SI
           })]
         })
       })
     }
-    var xF = yF(9875),
-      TF = yF(9851),
-      iF = yF(9648);
+    var PI = eI(9709),
+      bI = eI(9687),
+      kI = eI(9494);
 
-    function dF(FF) {
+    function oI(II) {
       let {
-        kind: LF,
-        game: yF,
-        product: VF,
-        assets: ZF,
-        onSaved: pF,
-        close: uF
-      } = FF;
+        kind: LI,
+        game: eI,
+        product: XI,
+        assets: KI,
+        onSaved: SI,
+        close: fI
+      } = II;
       const {
-        t: HF
-      } = (0, UF.H)(), {
-        userContext: rF
-      } = (0, vF.e)(), AF = null === VF, [CF, JF] = (0, EF.useState)((() => null === VF ? (0, DF.y)(LF) : (0, DF.c)(VF))), [GF, eF] = (0, EF.useState)(new Set), [MF, wF] = (0, EF.useState)(!1), [aF, RF] = (0, EF.useState)(!1), [qF, gF] = (0, EF.useState)(!1), [fF, kF] = (0, EF.useState)(!1), [PF, nF] = (0, EF.useState)(!1), [WF, KF] = (0, EF.useState)(null);
-      (0, EF.useEffect)((() => {
-        if (AF) return (0, QF.i)((() => {
-          (0, tF.h)()
+        t: GI
+      } = (0, aI.C)(), {
+        userContext: yI
+      } = (0, hI.d)(), TI = null === XI, [HI, vI] = (0, AI.useState)((() => null === XI ? (0, MI.B)(LI) : (0, MI.d)(XI))), [cI, JI] = (0, AI.useState)(new Set), [zI, dI] = (0, AI.useState)(!1), [CI, wI] = (0, AI.useState)(!1), [mI, UI] = (0, AI.useState)(!1), [sI, lI] = (0, AI.useState)(!1), [nI, DI] = (0, AI.useState)(!1), [NI, ZI] = (0, AI.useState)(null);
+      (0, AI.useEffect)((() => {
+        if (TI) return (0, pI.f)((() => {
+          (0, WI.f)()
         }))
-      }), [AF]);
-      const cF = (0, DF.f)(LF, CF, AF ? yF.products : null),
-        mF = Object.keys(cF).length > 0,
-        hF = (0, DF.t)(VF, CF),
-        zF = FF => {
-          KF(null), JF((LF => ({
-            ...LF,
-            ...FF
+      }), [TI]);
+      const jI = (0, MI.h)(LI, HI, TI ? eI.products : null),
+        QI = Object.keys(jI).length > 0,
+        iI = (0, MI.w)(XI, HI),
+        VI = II => {
+          ZI(null), vI((LI => ({
+            ...LI,
+            ...II
           })))
         },
-        BF = FF => {
-          pF(FF), uF()
+        EI = II => {
+          SI(II), fI()
         },
-        oF = FF => {
-          nF(!0), KF(null), (0, iF.n)(rF, {
-            schematicId: yF.schematicId,
-            sku: CF.sku,
-            kind: LF,
-            listing: FF,
-            ...null === VF ? {} : {
-              expectedVersion: VF.version
+        xI = II => {
+          DI(!0), ZI(null), (0, kI.o)(yI, {
+            schematicId: eI.schematicId,
+            sku: HI.sku,
+            kind: LI,
+            listing: II,
+            ...null === XI ? {} : {
+              expectedVersion: XI.version
             }
-          }).then((yF => {
-            if ("saved" !== yF.outcome) {
-              if ("conflict" === yF.outcome && null !== yF.product) {
-                if (yF.product.kind === LF && (0, DF.w)(yF.product, FF) && null === yF.product.rejectionReason) return void BF(yF.product);
-                pF(yF.product)
+          }).then((eI => {
+            if ("saved" !== eI.outcome) {
+              if ("conflict" === eI.outcome && null !== eI.product) {
+                if (eI.product.kind === LI && (0, MI.z)(eI.product, II) && null === eI.product.rejectionReason) return void EI(eI.product);
+                SI(eI.product)
               }
-              KF((0, DF.q)(yF, AF)), nF(!1)
-            } else BF(yF.product)
-          })).catch((FF => {
-            console.error("Failed to save a creator product", FF), KF({
+              ZI((0, MI.s)(eI, TI)), DI(!1)
+            } else EI(eI.product)
+          })).catch((II => {
+            console.error("Failed to save a creator product", II), ZI({
               field: null,
               key: "creatorMonetise:saveFailed"
-            }), nF(!1)
+            }), DI(!1)
           }))
         },
-        sF = null === VF ? null : VF.live,
-        SF = null !== VF && null !== sF && (null !== VF.draft || (0, TF.l)(VF)) && (0, XF.jsx)(NF.R, {
+        YI = null === XI ? null : XI.live,
+        rI = null !== XI && null !== YI && (null !== XI.draft || (0, bI.m)(XI)) && (0, FI.jsx)(uI.W, {
           className: "CreatorProductEditorBackToLive",
-          disabled: PF,
+          disabled: nI,
           onClick: () => {
-            oF(sF)
+            xI(YI)
           },
-          children: HF(null === VF.draft ? "creatorMonetise:dismissRejection" : "creatorMonetise:withdrawChange")
+          children: GI(null === XI.draft ? "creatorMonetise:dismissRejection" : "creatorMonetise:withdrawChange")
         }),
-        lF = FF => {
-          nF(!0), KF(null), FF.then((FF => {
+        RI = II => {
+          DI(!0), ZI(null), II.then((II => {
             const {
-              product: LF,
-              problemKey: yF
-            } = "deleted" in FF ? {
+              product: LI,
+              problemKey: eI
+            } = "deleted" in II ? {
               product: null,
               problemKey: "creatorMonetise:saveConflict"
-            } : FF;
-            null !== yF || null === LF ? (null !== LF && pF(LF), kF(!1), KF({
+            } : II;
+            null !== eI || null === LI ? (null !== LI && SI(LI), lI(!1), ZI({
               field: null,
-              key: null !== yF && void 0 !== yF ? yF : "creatorMonetise:saveFailed"
-            }), nF(!1)) : BF(LF)
+              key: null !== eI && void 0 !== eI ? eI : "creatorMonetise:saveFailed"
+            }), DI(!1)) : EI(LI)
           }))
         },
-        OF = null !== WF && null === WF.field && (0, XF.jsx)("div", {
+        qI = null !== NI && null === NI.field && (0, FI.jsx)("div", {
           className: "CreatorProductEditorAnswer",
-          children: HF(WF.key, DF.e)
+          children: GI(NI.key, MI.g)
         }),
-        YF = null !== VF && (0, XF.jsxs)(XF.Fragment, {
-          children: [SF, (0, XF.jsx)(xF.e, {
-            product: VF,
-            disabled: PF,
+        gI = null !== XI && (0, FI.jsxs)(FI.Fragment, {
+          children: [rI, (0, FI.jsx)(PI.d, {
+            product: XI,
+            disabled: nI,
             asDeveloper: !1,
             askStop: () => {
-              KF(null), kF(!0)
+              ZI(null), lI(!0)
             },
-            act: lF
+            act: RI
           })]
         }),
-        dF = `creatorMonetise:${AF?"add":"edit"}Title_${LF}`;
-      return fF && null !== VF ? (0, XF.jsx)(xF.g, {
-        product: VF,
-        saving: PF,
-        answer: OF,
-        act: lF,
+        oI = `creatorMonetise:${TI?"add":"edit"}Title_${LI}`;
+      return sI && null !== XI ? (0, FI.jsx)(PI.f, {
+        product: XI,
+        saving: nI,
+        answer: qI,
+        act: RI,
         onKeep: () => {
-          kF(!1)
+          lI(!1)
         }
-      }) : (0, XF.jsxs)(bF.h, {
-        close: uF,
+      }) : (0, FI.jsxs)(BI.j, {
+        close: fI,
         className: "CreatorProductEditor",
-        title: aF ? "creatorMonetise:iconTitle" : dF,
+        title: CI ? "creatorMonetise:iconTitle" : oI,
         padStartsOn: "content",
-        confirm: aF ? void 0 : {
+        confirm: CI ? void 0 : {
           text: "creatorMonetise:sendForReview",
-          disabled: hF || PF,
-          loading: PF,
+          disabled: iI || nI,
+          loading: nI,
           onClick: () => {
-            mF ? eF(new Set(Object.keys(cF))) : oF((0, DF.h)(CF))
+            QI ? JI(new Set(Object.keys(jI))) : xI((0, MI.l)(HI))
           }
         },
-        cancel: aF ? {
+        cancel: CI ? {
           text: "general:back",
           onClick: () => {
-            RF(!1)
+            wI(!1)
           }
         } : {
           text: "general:cancel",
-          onClick: uF
+          onClick: fI
         },
-        footer: OF,
-        children: [aF && (0, XF.jsx)(IF, {
-          picked: CF.icon,
-          assets: ZF,
-          onPick: FF => {
-            zF({
-              icon: FF
-            }), gF(!0), RF(!1)
+        footer: qI,
+        children: [CI && (0, FI.jsx)(OI, {
+          picked: HI.icon,
+          assets: KI,
+          onPick: II => {
+            VI({
+              icon: II
+            }), UI(!0), wI(!1)
           }
-        }), !aF && (0, XF.jsx)(jF, {
-          kind: LF,
-          product: VF,
-          statusAction: YF,
-          form: CF,
-          assets: ZF,
-          skuFollowsName: AF && !MF,
-          iconFollowsName: AF && !qF,
-          showCode: void 0 === cF.sku,
-          problemOf: FF => {
-            if ((null === WF || void 0 === WF ? void 0 : WF.field) === FF) return HF(WF.key, DF.e);
-            const LF = GF.has(FF) ? cF[FF] : void 0;
-            return void 0 === LF ? null : HF(LF, DF.e)
+        }), !CI && (0, FI.jsx)(tI, {
+          kind: LI,
+          product: XI,
+          statusAction: gI,
+          form: HI,
+          assets: KI,
+          skuFollowsName: TI && !zI,
+          iconFollowsName: TI && !mI,
+          showCode: void 0 === jI.sku,
+          problemOf: II => {
+            if ((null === NI || void 0 === NI ? void 0 : NI.field) === II) return GI(NI.key, MI.g);
+            const LI = cI.has(II) ? jI[II] : void 0;
+            return void 0 === LI ? null : GI(LI, MI.g)
           },
-          update: zF,
-          showProblem: FF => {
-            eF((LF => new Set([...LF, FF])))
+          update: VI,
+          showProblem: II => {
+            JI((LI => new Set([...LI, II])))
           },
           onSkuTyped: () => {
-            wF(!0)
+            dI(!0)
           },
           onPickIcon: () => {
-            RF(!0)
+            wI(!0)
           }
         })]
       })
     }
-    var FL = yF(9866);
+    var IL = eI(9705);
     const LL = ["emptyStepAdd_product", "emptyStepSell_product", "emptyStepReview_product"];
 
-    function yL(FF) {
+    function eL(II) {
       let {
-        cD: LF
-      } = FF;
+        fn: LI
+      } = II;
       const {
-        t: yF
-      } = (0, UF.H)();
-      return (0, XF.jsxs)(eF.d, {
+        t: eI
+      } = (0, aI.C)();
+      return (0, FI.jsxs)(JI.b, {
         level: 2,
         surface: "card",
         className: "CreatorProductEmpty",
-        children: [(0, XF.jsx)("ol", {
+        children: [(0, FI.jsx)("ol", {
           className: "CreatorProductEmptySteps",
-          children: LL.map(((FF, LF) => (0, XF.jsxs)("li", {
-            children: [(0, XF.jsx)("span", {
+          children: LL.map(((II, LI) => (0, FI.jsxs)("li", {
+            children: [(0, FI.jsx)("span", {
               className: "CreatorProductEmptyStepNumber",
-              children: LF + 1
-            }), yF(`creatorMonetise:${FF}`)]
-          }, FF)))
-        }), (0, XF.jsxs)(NF.i, {
+              children: LI + 1
+            }), eI(`creatorMonetise:${II}`)]
+          }, II)))
+        }), (0, FI.jsxs)(uI.k, {
           className: "CreatorProductEmptyAdd",
-          onClick: LF,
-          children: [(0, XF.jsx)(pF.b, {
+          onClick: LI,
+          children: [(0, FI.jsx)(SI.d, {
             name: "plus"
-          }), yF("creatorMonetise:add_product")]
+          }), eI("creatorMonetise:add_product")]
         })]
       })
     }
 
-    function EL(FF) {
-      var LF;
+    function AL(II) {
+      var LI;
       let {
-        kind: yF,
-        game: VF,
-        countBySku: ZF,
-        assets: uF,
-        canEdit: HF,
-        isDeveloper: rF,
-        onProduct: AF,
-        onDeleted: CF
-      } = FF;
+        kind: eI,
+        game: XI,
+        countBySku: KI,
+        assets: fI,
+        canEdit: GI,
+        isDeveloper: yI,
+        onProduct: TI,
+        onDeleted: HI
+      } = II;
       const {
-        t: JF
-      } = (0, UF.H)(), [eF, bF] = (0, EF.useState)(void 0), vF = (0, EF.useMemo)((() => (0, TF.y)(VF.products.filter((FF => FF.kind === yF)))), [VF.products, yF]), QF = vF.filter((FF => "approved" === FF.status || "pendingReview" === FF.status)).length >= GF.p[yF], MF = HF && "product" === yF && 0 === vF.length, wF = (0, EF.useCallback)((FF => {
-        bF(FF)
-      }), []), aF = (0, EF.useCallback)((() => {
-        bF(null)
-      }), []), RF = (0, EF.useCallback)((() => {
-        bF(void 0)
-      }), []), qF = void 0 === eF || null === eF ? null : null !== (LF = vF.find((FF => FF.sku === eF))) && void 0 !== LF ? LF : null;
-      return (0, XF.jsxs)("section", {
+        t: vI
+      } = (0, aI.C)(), [JI, BI] = (0, AI.useState)(void 0), hI = (0, AI.useMemo)((() => (0, bI.B)(XI.products.filter((II => II.kind === eI)))), [XI.products, eI]), pI = hI.filter((II => "approved" === II.status || "pendingReview" === II.status)).length >= cI.l[eI], zI = GI && "product" === eI && 0 === hI.length, dI = (0, AI.useCallback)((II => {
+        BI(II)
+      }), []), CI = (0, AI.useCallback)((() => {
+        BI(null)
+      }), []), wI = (0, AI.useCallback)((() => {
+        BI(void 0)
+      }), []), mI = void 0 === JI || null === JI ? null : null !== (LI = hI.find((II => II.sku === JI))) && void 0 !== LI ? LI : null;
+      return (0, FI.jsxs)("section", {
         className: "StudioMonetiseSection",
-        children: [(0, XF.jsxs)("div", {
+        children: [(0, FI.jsxs)("div", {
           className: "CreatorProductListHead",
-          children: [(0, XF.jsxs)("div", {
+          children: [(0, FI.jsxs)("div", {
             className: "CreatorProductListTitle",
-            children: [(0, XF.jsxs)("h2", {
+            children: [(0, FI.jsxs)("h2", {
               className: "StudioMonetiseSectionTitle",
-              children: [(0, XF.jsx)(OF.e, {
-                kind: yF
-              }), JF(`creatorMonetise:${yF}sTitle`)]
-            }), 0 === vF.length && (0, XF.jsx)("p", {
+              children: [(0, FI.jsx)(qI.c, {
+                kind: eI
+              }), vI(`creatorMonetise:${eI}sTitle`)]
+            }), 0 === hI.length && (0, FI.jsx)("p", {
               className: "StudioMonetiseSectionIntro",
-              children: JF(`creatorMonetise:${yF}sBody`)
-            }), "membership" === yF && HF && (0, XF.jsx)("p", {
+              children: vI(`creatorMonetise:${eI}sBody`)
+            }), "membership" === eI && GI && (0, FI.jsx)("p", {
               className: "StudioMonetiseSectionIntro",
-              children: JF("creatorMonetise:membershipsBarSoon")
+              children: vI("creatorMonetise:membershipsBarSoon")
             })]
-          }), HF && !MF && (0, XF.jsxs)(NF.d, {
+          }), GI && !zI && (0, FI.jsxs)(uI.f, {
             className: "CreatorProductListAdd",
-            disabled: QF,
-            onClick: aF,
-            children: [(0, XF.jsx)(pF.b, {
+            disabled: pI,
+            onClick: CI,
+            children: [(0, FI.jsx)(SI.d, {
               name: "plus"
-            }), JF(`creatorMonetise:add_${yF}`)]
+            }), vI(`creatorMonetise:add_${eI}`)]
           })]
-        }), HF && QF && (0, XF.jsx)("div", {
+        }), GI && pI && (0, FI.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: JF(`creatorMonetise:full_${yF}`, {
-            count: GF.p[yF]
+          children: vI(`creatorMonetise:full_${eI}`, {
+            count: cI.l[eI]
           })
-        }), 0 === vF.length && !HF && (0, XF.jsx)("div", {
+        }), 0 === hI.length && !GI && (0, FI.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: JF(`creatorMonetise:none_${yF}`)
-        }), MF && (0, XF.jsx)(yL, {
-          cD: aF
-        }), vF.length > 0 && (0, XF.jsx)("ul", {
+          children: vI(`creatorMonetise:none_${eI}`)
+        }), zI && (0, FI.jsx)(eL, {
+          fn: CI
+        }), hI.length > 0 && (0, FI.jsx)("ul", {
           className: "CreatorProductRows",
-          children: vF.map((FF => {
-            var LF;
-            return (0, XF.jsx)(FL.e, {
-              product: FF,
-              count: null === ZF ? null : null !== (LF = ZF.get(FF.sku)) && void 0 !== LF ? LF : 0,
-              assets: uF,
-              isDeveloper: rF,
-              onEdit: HF ? wF : void 0,
-              onProduct: AF,
-              onDeleted: CF
-            }, FF.sku)
+          children: hI.map((II => {
+            var LI;
+            return (0, FI.jsx)(IL.c, {
+              product: II,
+              count: null === KI ? null : null !== (LI = KI.get(II.sku)) && void 0 !== LI ? LI : 0,
+              assets: fI,
+              isDeveloper: yI,
+              onEdit: GI ? dI : void 0,
+              onProduct: TI,
+              onDeleted: HI
+            }, II.sku)
           }))
-        }), void 0 !== eF && (null === eF || null !== qF) && (0, XF.jsx)(dF, {
-          kind: yF,
-          game: VF,
-          product: qF,
-          assets: uF,
-          onSaved: AF,
-          close: RF
+        }), void 0 !== JI && (null === JI || null !== mI) && (0, FI.jsx)(oI, {
+          kind: eI,
+          game: XI,
+          product: mI,
+          assets: fI,
+          onSaved: TI,
+          close: wI
         })]
       })
     }
-    var VL = yF(430),
-      UL = yF(4183),
-      ZL = yF(9609);
-    const pL = [{
+    var XL = eI(435),
+      aL = eI(4089),
+      KL = eI(9464);
+    const SL = [{
         id: "superGems",
-        icon: (0, XF.jsx)(UL.n, {}),
+        icon: (0, FI.jsx)(aL.l, {}),
         lead: !0
       }, {
         id: "members",
-        icon: (0, XF.jsx)(pF.b, {
+        icon: (0, FI.jsx)(SI.d, {
           name: "user-group"
         })
       }, {
         id: "coresDelegated",
-        icon: (0, XF.jsx)(UL.h, {})
+        icon: (0, FI.jsx)(aL.g, {})
       }],
-      uL = [{
+      fL = [{
         id: "total",
-        icon: (0, XF.jsx)(pF.b, {
+        icon: (0, FI.jsx)(SI.d, {
           name: "coins"
         }),
         lead: !0
-      }, ...ZL.g];
+      }, ...KL.f];
 
-    function HL(FF) {
+    function GL(II) {
       let {
-        label: LF,
-        icon: yF,
-        value: EF,
-        lead: VF
-      } = FF;
-      return (0, XF.jsxs)(eF.d, {
+        label: LI,
+        icon: eI,
+        value: AI,
+        lead: XI
+      } = II;
+      return (0, FI.jsxs)(JI.b, {
         level: 2,
         surface: "card",
         as: "li",
-        className: wF()("StudioMonetiseSalesStat", {
-          StudioMonetiseSalesStatLead: VF
+        className: dI()("StudioMonetiseSalesStat", {
+          StudioMonetiseSalesStatLead: XI
         }),
-        children: [(0, XF.jsxs)("span", {
+        children: [(0, FI.jsxs)("span", {
           className: "StudioMonetiseSalesStatLabel",
-          children: [yF, LF]
-        }), (0, XF.jsx)("span", {
+          children: [eI, LI]
+        }), (0, FI.jsx)("span", {
           className: "StudioMonetiseSalesStatValue",
-          children: EF
+          children: AI
         })]
       })
     }
 
-    function NL(FF) {
+    function uL(II) {
       let {
-        state: LF,
-        hasApproved: yF,
-        earnings: EF
-      } = FF;
+        state: LI,
+        hasApproved: eI,
+        earnings: AI
+      } = II;
       const {
-        t: VF
-      } = (0, UF.H)(), ZF = "loaded" === LF.status && (LF.data.superGems > 0 || LF.data.bySku.length > 0);
-      return yF || ZF || "error" === LF.status ? (0, XF.jsxs)("section", {
+        t: XI
+      } = (0, aI.C)(), KI = "loaded" === LI.status && (LI.data.superGems > 0 || LI.data.bySku.length > 0);
+      return eI || KI || "error" === LI.status ? (0, FI.jsxs)("section", {
         className: "StudioMonetiseSection StudioMonetiseSales",
-        children: [(0, XF.jsxs)("h2", {
+        children: [(0, FI.jsxs)("h2", {
           className: "StudioMonetiseSectionTitle",
-          children: [(0, XF.jsx)(pF.b, {
+          children: [(0, FI.jsx)(SI.d, {
             name: "coins"
-          }), VF("creatorMonetise:salesTitle")]
-        }), (0, XF.jsx)("ul", {
+          }), XI("creatorMonetise:salesTitle")]
+        }), (0, FI.jsx)("ul", {
           className: "StudioMonetiseSalesStats",
-          children: pL.map((FF => {
+          children: SL.map((II => {
             let {
-              id: yF,
-              icon: EF,
-              lead: UF
-            } = FF;
-            return (0, XF.jsx)(HL, {
-              label: VF(`creatorMonetise:sales_${yF}`),
-              icon: EF,
-              value: "loaded" === LF.status ? LF.data[yF].toLocaleString() : "\u2026",
-              lead: UF
-            }, yF)
+              id: eI,
+              icon: AI,
+              lead: aI
+            } = II;
+            return (0, FI.jsx)(GL, {
+              label: XI(`creatorMonetise:sales_${eI}`),
+              icon: AI,
+              value: "loaded" === LI.status ? LI.data[eI].toLocaleString() : "\u2026",
+              lead: aI
+            }, eI)
           }))
-        }), "error" === LF.status && (0, XF.jsx)("p", {
+        }), "error" === LI.status && (0, FI.jsx)("p", {
           className: "StudioMonetiseSalesNote",
-          children: VF("creatorMonetise:salesFailed")
-        }), null !== EF && (0, XF.jsxs)(XF.Fragment, {
-          children: [(0, XF.jsx)("ul", {
+          children: XI("creatorMonetise:salesFailed")
+        }), null !== AI && (0, FI.jsxs)(FI.Fragment, {
+          children: [(0, FI.jsx)("ul", {
             className: "StudioMonetiseSalesStats",
-            children: uL.map((FF => {
+            children: fL.map((II => {
               let {
-                id: LF,
-                icon: yF,
-                lead: UF
-              } = FF;
-              return (0, XF.jsx)(HL, {
-                label: VF(`creatorMonetise:earningsPerPlayer_${LF}`),
-                icon: yF,
-                value: (0, ZL.j)(EF[LF]),
-                lead: UF
-              }, LF)
+                id: LI,
+                icon: eI,
+                lead: aI
+              } = II;
+              return (0, FI.jsx)(GL, {
+                label: XI(`creatorMonetise:earningsPerPlayer_${LI}`),
+                icon: eI,
+                value: (0, KL.i)(AI[LI]),
+                lead: aI
+              }, LI)
             }))
-          }), (0, XF.jsx)("p", {
+          }), (0, FI.jsx)("p", {
             className: "StudioMonetiseSalesNote",
-            children: VF("creatorMonetise:earningsPerPlayerNote", {
-              days: VL.jb
+            children: XI("creatorMonetise:earningsPerPlayerNote", {
+              days: XL.nb
             })
           })]
-        }), null === EF && (0, XF.jsx)("p", {
+        }), null === AI && (0, FI.jsx)("p", {
           className: "StudioMonetiseSalesNote",
-          children: VF("creatorMonetise:earningsPerPlayerNone", {
-            days: VL.jb
+          children: XI("creatorMonetise:earningsPerPlayerNone", {
+            days: XL.nb
           })
         })]
       }) : null
     }
-    const rL = [];
+    const yL = [];
 
-    function AL(FF) {
+    function TL(II) {
       let {
-        status: LF
-      } = FF;
+        status: LI
+      } = II;
       const {
-        t: yF
-      } = (0, UF.H)(), [ZF, uF] = (0, EF.useState)(!1), HF = (0, JF.x)(LF, !0).canAccept && VF.d, CF = (0, XF.jsxs)(XF.Fragment, {
-        children: [(0, XF.jsx)(pF.b, {
-          name: JF.u.icon
-        }), yF(JF.u.labelKey)]
+        t: eI
+      } = (0, aI.C)(), [KI, fI] = (0, AI.useState)(!1), GI = (0, vI.w)(LI, !0).canAccept && XI.b, HI = (0, FI.jsxs)(FI.Fragment, {
+        children: [(0, FI.jsx)(SI.d, {
+          name: vI.s.icon
+        }), eI(vI.s.labelKey)]
       });
-      return (0, XF.jsxs)("div", {
+      return (0, FI.jsxs)("div", {
         className: "StudioGameMonetiseEnable",
-        children: [(0, XF.jsx)("p", {
-          children: yF(null !== LF.agreement ? "creatorMonetise:reacceptLine" : JF.u.lineKey)
-        }), HF && (0, XF.jsx)(NF.i, {
+        children: [(0, FI.jsx)("p", {
+          children: eI(null !== LI.agreement ? "creatorMonetise:reacceptLine" : vI.s.lineKey)
+        }), GI && (0, FI.jsx)(uI.k, {
           onClick: () => {
-            uF(!0)
+            fI(!0)
           },
-          children: CF
-        }), !HF && (0, XF.jsx)(NF.i, {
-          to: rF.r.monetise,
-          children: CF
-        }), ZF && (0, XF.jsx)(AF.b, {
+          children: HI
+        }), !GI && (0, FI.jsx)(uI.k, {
+          to: yI.x.monetise,
+          children: HI
+        }), KI && (0, FI.jsx)(TI.d, {
           close: () => {
-            uF(!1)
+            fI(!1)
           },
           mode: {
             kind: "accept"
@@ -818,213 +818,213 @@ export const modules = {
       })
     }
 
-    function CL(FF) {
+    function HL(II) {
       let {
-        schematicId: LF,
-        gameName: yF,
-        published: VF,
-        earnings: HF,
-        isOwner: NF,
-        isDeveloper: rF
-      } = FF;
+        schematicId: LI,
+        gameName: eI,
+        published: XI,
+        earnings: GI,
+        isOwner: uI,
+        isDeveloper: yI
+      } = II;
       const {
-        t: AF
-      } = (0, UF.H)(), {
-        state: CF,
-        onProduct: JF,
-        onDeleted: GF
-      } = (0, iF.q)(LF), eF = (0, iF.w)(LF), bF = (0, EF.useMemo)((() => "loaded" === eF.status ? new Map(eF.data.bySku.map((FF => {
+        t: TI
+      } = (0, aI.C)(), {
+        state: HI,
+        onProduct: vI,
+        onDeleted: cI
+      } = (0, kI.p)(LI), JI = (0, kI.y)(LI), BI = (0, AI.useMemo)((() => "loaded" === JI.status ? new Map(JI.data.bySku.map((II => {
         let {
-          sku: LF,
-          count: yF
-        } = FF;
-        return [LF, yF]
-      }))) : null), [eF]), vF = (0, ZF.d)(), QF = "loaded" === CF.status ? CF.data.products : rL, MF = (0, EF.useMemo)((() => ({
-        schematicId: LF,
-        name: yF,
-        published: VF,
-        products: QF
-      })), [LF, yF, VF, QF]);
-      if ("loading" === CF.status) return (0, XF.jsx)("div", {
+          sku: LI,
+          count: eI
+        } = II;
+        return [LI, eI]
+      }))) : null), [JI]), hI = (0, KI.b)(), pI = "loaded" === HI.status ? HI.data.products : yL, zI = (0, AI.useMemo)((() => ({
+        schematicId: LI,
+        name: eI,
+        published: XI,
+        products: pI
+      })), [LI, eI, XI, pI]);
+      if ("loading" === HI.status) return (0, FI.jsx)("div", {
         className: "StudioPageLoader",
-        children: (0, XF.jsx)(uF.c, {})
+        children: (0, FI.jsx)(fI.e, {})
       });
-      if ("error" === CF.status) return (0, XF.jsx)("div", {
+      if ("error" === HI.status) return (0, FI.jsx)("div", {
         className: "StudioPageMessage",
-        children: AF("creatorMonetise:productsFailed")
+        children: TI("creatorMonetise:productsFailed")
       });
-      const wF = QF.some((FF => "approved" === FF.status)),
-        aF = rF && !NF && QF.some((FF => (0, TF.j)(FF)));
-      return (0, XF.jsxs)(XF.Fragment, {
-        children: [aF && (0, XF.jsx)("div", {
+      const dI = pI.some((II => "approved" === II.status)),
+        CI = yI && !uI && pI.some((II => (0, bI.i)(II)));
+      return (0, FI.jsxs)(FI.Fragment, {
+        children: [CI && (0, FI.jsx)("div", {
           className: "StudioMonetiseDevNote SmallTextLight",
-          children: AF("creatorMonetise:devOnly")
-        }), wF && !VF && (0, XF.jsxs)("div", {
+          children: TI("creatorMonetise:devOnly")
+        }), dI && !XI && (0, FI.jsxs)("div", {
           className: "StudioMonetiseNotice",
-          children: [(0, XF.jsx)(pF.b, {
+          children: [(0, FI.jsx)(SI.d, {
             name: "lock"
-          }), AF("creatorMonetise:gameUnpublished")]
-        }), (0, XF.jsx)(NL, {
-          state: eF,
-          hasApproved: wF,
-          earnings: HF
-        }), (0, XF.jsx)(EL, {
+          }), TI("creatorMonetise:gameUnpublished")]
+        }), (0, FI.jsx)(uL, {
+          state: JI,
+          hasApproved: dI,
+          earnings: GI
+        }), (0, FI.jsx)(AL, {
           kind: "product",
-          game: MF,
-          countBySku: bF,
-          assets: vF,
-          canEdit: NF,
-          isDeveloper: rF,
-          onProduct: JF,
-          onDeleted: GF
-        }), (0, XF.jsx)(EL, {
+          game: zI,
+          countBySku: BI,
+          assets: hI,
+          canEdit: uI,
+          isDeveloper: yI,
+          onProduct: vI,
+          onDeleted: cI
+        }), (0, FI.jsx)(AL, {
           kind: "membership",
-          game: MF,
-          countBySku: bF,
-          assets: vF,
-          canEdit: NF,
-          isDeveloper: rF,
-          onProduct: JF,
-          onDeleted: GF
-        }), rF && !NF && (0, XF.jsx)(JL, {
-          ownerDbId: CF.data.ownerDbId
+          game: zI,
+          countBySku: BI,
+          assets: hI,
+          canEdit: uI,
+          isDeveloper: yI,
+          onProduct: vI,
+          onDeleted: cI
+        }), yI && !uI && (0, FI.jsx)(vL, {
+          ownerDbId: HI.data.ownerDbId
         })]
       })
     }
 
-    function JL(FF) {
+    function vL(II) {
       let {
-        ownerDbId: LF
-      } = FF;
+        ownerDbId: LI
+      } = II;
       const {
-        t: yF
-      } = (0, UF.H)();
-      return (0, XF.jsxs)(HF.LinkPreserveSearch, {
+        t: eI
+      } = (0, aI.C)();
+      return (0, FI.jsxs)(GI.LinkPreserveSearch, {
         className: "StudioMonetiseLink StudioMonetiseArrowLink",
-        to: (0, BF.b)(LF),
-        children: [yF("creatorMonetise:creatorDashboard"), (0, XF.jsx)(pF.b, {
+        to: (0, EI.e)(LI),
+        children: [eI("creatorMonetise:creatorDashboard"), (0, FI.jsx)(SI.d, {
           name: "arrow-right"
         })]
       })
     }
 
-    function GL(FF) {
+    function cL(II) {
       let {
-        isDeveloper: LF,
-        ...yF
-      } = FF;
+        isDeveloper: LI,
+        ...eI
+      } = II;
       const {
-        t: EF
-      } = (0, UF.H)(), VF = (0, JF.A)(void 0, {
+        t: AI
+      } = (0, aI.C)(), XI = (0, vI.x)(void 0, {
         refresh: !0
       });
-      if ("loading" === VF.kind) return (0, XF.jsx)("div", {
+      if ("loading" === XI.kind) return (0, FI.jsx)("div", {
         className: "StudioPageLoader",
-        children: (0, XF.jsx)(uF.c, {})
+        children: (0, FI.jsx)(fI.e, {})
       });
-      if ("error" === VF.kind) return (0, XF.jsx)("div", {
+      if ("error" === XI.kind) return (0, FI.jsx)("div", {
         className: "StudioPageMessage",
-        children: EF("creatorMonetise:failedToLoad")
+        children: AI("creatorMonetise:failedToLoad")
       });
       const {
-        tab: ZF
-      } = VF.status;
-      return (0, XF.jsxs)(XF.Fragment, {
-        children: ["monetiseManage" === ZF && (0, XF.jsx)(CL, {
-          ...yF,
+        tab: KI
+      } = XI.status;
+      return (0, FI.jsxs)(FI.Fragment, {
+        children: ["monetiseManage" === KI && (0, FI.jsx)(HL, {
+          ...eI,
           isOwner: !0,
-          isDeveloper: LF
-        }), "monetiseRevoked" === ZF && (0, XF.jsx)(CF.b, {
-          status: VF.status
-        }), "monetiseOnboarding" === ZF && (0, XF.jsx)(AL, {
-          status: VF.status
-        }), null === ZF && (0, XF.jsx)("div", {
+          isDeveloper: LI
+        }), "monetiseRevoked" === KI && (0, FI.jsx)(HI.c, {
+          status: XI.status
+        }), "monetiseOnboarding" === KI && (0, FI.jsx)(TL, {
+          status: XI.status
+        }), null === KI && (0, FI.jsx)("div", {
           className: "StudioPageMessage",
-          children: EF("creatorMonetise:notOpenYet")
+          children: AI("creatorMonetise:notOpenYet")
         })]
       })
     }
 
-    function eL(FF) {
+    function JL(II) {
       let {
-        isOwner: LF,
-        isDeveloper: yF,
-        ...EF
-      } = FF;
-      return (0, XF.jsxs)("div", {
+        isOwner: LI,
+        isDeveloper: eI,
+        ...AI
+      } = II;
+      return (0, FI.jsxs)("div", {
         className: "StudioMonetise StudioGameMonetise",
-        children: [LF && (0, XF.jsx)(GL, {
-          ...EF,
-          isDeveloper: yF
-        }), !LF && (0, XF.jsx)(CL, {
-          ...EF,
+        children: [LI && (0, FI.jsx)(cL, {
+          ...AI,
+          isDeveloper: eI
+        }), !LI && (0, FI.jsx)(HL, {
+          ...AI,
           isOwner: !1,
-          isDeveloper: yF
+          isDeveloper: eI
         })]
       })
     }
   },
-  9609: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => rF,
-      g: () => NF,
-      j: () => HF
+  9464: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => yI,
+      f: () => uI,
+      i: () => GI
     });
-    var EF = yF(9597),
-      VF = yF(419),
-      UF = yF(1469),
-      ZF = yF(4183),
-      pF = yF(1803),
-      uF = yF(1343);
+    var AI = eI(9451),
+      XI = eI(424),
+      aI = eI(1438),
+      KI = eI(4089),
+      SI = eI(1745),
+      fI = eI(1336);
 
-    function HF(FF) {
-      const LF = (0, EF.d)(FF);
-      return 0 === LF ? (0, VF.C)(Math.round(FF)) : FF.toLocaleString(void 0, {
-        minimumFractionDigits: LF,
-        maximumFractionDigits: LF
+    function GI(II) {
+      const LI = (0, AI.c)(II);
+      return 0 === LI ? (0, XI.D)(Math.round(II)) : II.toLocaleString(void 0, {
+        minimumFractionDigits: LI,
+        maximumFractionDigits: LI
       })
     }
-    const NF = [{
+    const uI = [{
       id: "superGems",
-      icon: (0, uF.jsx)(ZF.n, {})
+      icon: (0, fI.jsx)(KI.l, {})
     }, {
       id: "memberCores",
-      icon: (0, uF.jsx)(ZF.h, {})
+      icon: (0, fI.jsx)(KI.g, {})
     }];
 
-    function rF(FF) {
+    function yI(II) {
       let {
-        earnings: LF
-      } = FF;
+        earnings: LI
+      } = II;
       const {
-        t: yF
-      } = (0, UF.H)();
-      return null === LF ? (0, uF.jsx)("td", {
+        t: eI
+      } = (0, aI.C)();
+      return null === LI ? (0, fI.jsx)("td", {
         children: "-"
-      }) : (0, uF.jsxs)("td", {
+      }) : (0, fI.jsxs)("td", {
         className: "StudioLeaderboardEarnings",
-        children: [(0, uF.jsx)("div", {
+        children: [(0, fI.jsx)("div", {
           className: "StudioLeaderboardEarningsTotal",
-          children: HF(LF.total)
-        }), (0, uF.jsx)("div", {
+          children: GI(LI.total)
+        }), (0, fI.jsx)("div", {
           className: "StudioLeaderboardEarningsParts",
-          children: NF.map((FF => {
+          children: uI.map((II => {
             let {
-              id: EF,
-              icon: VF
-            } = FF;
-            const UF = yF(`creatorMonetise:earningsPerPlayer_${EF}`),
-              ZF = HF(LF[EF]);
-            return (0, uF.jsx)(pF.e, {
-              tooltipInner: UF,
+              id: AI,
+              icon: XI
+            } = II;
+            const aI = eI(`creatorMonetise:earningsPerPlayer_${AI}`),
+              KI = GI(LI[AI]);
+            return (0, fI.jsx)(SI.c, {
+              tooltipInner: aI,
               hoverOnly: !0,
-              children: (0, uF.jsxs)("span", {
+              children: (0, fI.jsxs)("span", {
                 className: "StudioLeaderboardEarningsPart",
                 role: "img",
-                "aria-label": `${UF}: ${ZF}`,
-                children: [VF, ZF]
+                "aria-label": `${aI}: ${KI}`,
+                children: [XI, KI]
               })
-            }, EF)
+            }, AI)
           }))
         })]
       })
@@ -1032,4 +1032,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

@@ -1,220 +1,220 @@
 export const id = 189;
 export const ids = [189];
 export const modules = {
-  13063: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      default: () => KL
+  12903: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      default: () => ZL
     });
-    var EF = yF(2014),
-      VF = yF(15),
-      UF = yF(7212),
-      ZF = yF(70),
-      pF = yF(1920);
-    var uF = yF(2639),
-      HF = yF(2001),
-      NF = yF(1789),
-      rF = yF(1469),
-      AF = yF(13071),
-      CF = yF(13076),
-      JF = yF(13084),
-      GF = yF(3086),
-      eF = yF(683),
-      bF = yF(1379),
-      vF = yF(1461),
-      QF = yF(22),
-      MF = yF(1512),
-      wF = yF(2378),
-      aF = yF(104),
-      RF = yF(784),
-      qF = yF(2939),
-      gF = yF(1750),
-      fF = yF(1904),
-      tF = yF(6108);
+    var AI = eI(1929),
+      XI = eI(26),
+      aI = eI(7078),
+      KI = eI(73),
+      SI = eI(1840);
+    var fI = eI(2532),
+      GI = eI(1921),
+      uI = eI(1736),
+      yI = eI(1438),
+      TI = eI(12907),
+      HI = eI(12913),
+      vI = eI(12915),
+      cI = eI(3015),
+      JI = eI(707),
+      BI = eI(1374),
+      hI = eI(1433),
+      pI = eI(29),
+      zI = eI(1490),
+      dI = eI(2294),
+      CI = eI(121),
+      wI = eI(813),
+      mI = eI(2882),
+      UI = eI(1702),
+      sI = eI(1828),
+      WI = eI(5943);
 
-    function XF() {
-      (0, fF.f)();
-      const FF = () => {
-          setTimeout(fF.r, 0)
+    function FI() {
+      (0, sI.f)();
+      const II = () => {
+          setTimeout(sI.w, 0)
         },
-        LF = LF => {
-          (function(FF) {
-            return !/^F\d+$/.test(FF.key) && (0, tF.d)(FF)
-          })(LF) && FF()
+        LI = LI => {
+          (function(II) {
+            return !/^F\d+$/.test(II.key) && (0, WI.d)(II)
+          })(LI) && II()
         };
-      return window.addEventListener("click", FF), window.addEventListener("keydown", LF), () => {
-        window.removeEventListener("click", FF), window.removeEventListener("keydown", LF)
+      return window.addEventListener("click", II), window.addEventListener("keydown", LI), () => {
+        window.removeEventListener("click", II), window.removeEventListener("keydown", LI)
       }
     }
-    var kF = yF(6416),
-      PF = yF(6972),
-      nF = yF(6747),
-      IF = yF(6659),
-      DF = yF(6256),
-      WF = yF(3104),
-      KF = yF(120),
-      cF = yF(10128),
-      mF = yF(126),
-      hF = yF(427),
-      zF = yF(713),
-      BF = yF(6680),
-      oF = yF(419),
-      sF = yF(1984),
-      SF = yF(1798),
-      lF = yF(13093),
-      OF = yF(6048),
-      jF = yF(1343);
+    var lI = eI(6287),
+      nI = eI(6823),
+      DI = eI(6629),
+      OI = eI(6531),
+      MI = eI(6086),
+      NI = eI(3030),
+      ZI = eI(139),
+      jI = eI(9930),
+      QI = eI(146),
+      iI = eI(426),
+      VI = eI(733),
+      EI = eI(6562),
+      xI = eI(424),
+      YI = eI(1905),
+      rI = eI(1743),
+      RI = eI(12922),
+      qI = eI(5891),
+      tI = eI(1336);
 
-    function YF() {
-      (0, ZF.useEffect)((() => {
-        OF.d.skipPlayWait()
+    function gI() {
+      (0, KI.useEffect)((() => {
+        qI.d.skipPlayWait()
       }), [])
     }
 
-    function xF(FF) {
+    function PI(II) {
       let {
-        onApply: LF,
-        onSkip: yF
-      } = FF;
+        onApply: LI,
+        onSkip: eI
+      } = II;
       const {
-        t: EF
-      } = (0, rF.H)();
-      return YF(), (0, jF.jsx)(SF.l, {
+        t: AI
+      } = (0, yI.C)();
+      return gI(), (0, tI.jsx)(rI.m, {
         icon: "download",
         title: "customTexturePack:downloadTitle",
-        subtitle: (0, jF.jsxs)("div", {
+        subtitle: (0, tI.jsxs)("div", {
           className: "CustomTexturePackDownloaderSubtitleText",
-          children: [EF("customTexturePack:downloadPrompt"), (0, jF.jsx)("div", {
+          children: [AI("customTexturePack:downloadPrompt"), (0, tI.jsx)("div", {
             className: "CustomTexturePackDownloaderWarningText",
-            children: EF("customTexturePack:authorWarning")
-          }), (0, jF.jsx)("div", {
+            children: AI("customTexturePack:authorWarning")
+          }), (0, tI.jsx)("div", {
             className: "CustomTexturePackDownloaderSecondaryText",
-            children: EF("customTexturePack:existingPackSaved")
+            children: AI("customTexturePack:existingPackSaved")
           })]
         }),
         confirm: {
           text: "general:apply",
-          onClick: LF
+          onClick: LI
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: yF
+          onClick: eI
         }
       })
     }
 
-    function TF(FF) {
+    function bI(II) {
       let {
-        onRetry: LF,
-        onSkip: yF
-      } = FF;
-      return YF(), (0, jF.jsx)(SF.l, {
+        onRetry: LI,
+        onSkip: eI
+      } = II;
+      return gI(), (0, tI.jsx)(rI.m, {
         icon: "face-worried",
         title: "customTexturePack:errorTitle",
         subtitle: "customTexturePack:checkFailed",
         confirm: {
           text: "general:tryAgain",
-          onClick: LF
+          onClick: LI
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: yF
+          onClick: eI
         }
       })
     }
-    async function iF(FF, LF) {
-      let yF = !1;
-      const EF = NF.NotificationProvider.showCustomPopup({
-          body: LF => FF((() => {
-            yF = !0, LF()
-          }), LF),
+    async function kI(II, LI) {
+      let eI = !1;
+      const AI = uI.NotificationProvider.showCustomPopup({
+          body: LI => II((() => {
+            eI = !0, LI()
+          }), LI),
           disableExitButton: !0,
           disablePressBackgroundToClose: !0
         }),
-        VF = () => {
-          EF.tearDownNotification()
+        XI = () => {
+          AI.tearDownNotification()
         };
-      return null === LF || void 0 === LF || LF.addEventListener("abort", VF, {
+      return null === LI || void 0 === LI || LI.addEventListener("abort", XI, {
         once: !0
-      }), await EF.getResult(), null === LF || void 0 === LF || LF.removeEventListener("abort", VF), yF && !(null !== LF && void 0 !== LF && LF.aborted)
+      }), await AI.getResult(), null === LI || void 0 === LI || LI.removeEventListener("abort", XI), eI && !(null !== LI && void 0 !== LI && LI.aborted)
     }
 
-    function dF() {
-      return iF(((FF, LF) => (0, jF.jsx)(xF, {
-        onApply: FF,
-        onSkip: LF
+    function oI() {
+      return kI(((II, LI) => (0, tI.jsx)(PI, {
+        onApply: II,
+        onSkip: LI
       })))
     }
-    dF.failed = (FF, LF) => {
-      return (0, sF.c)(LF) ? Promise.resolve(!1) : iF(((FF, LF) => (0, jF.jsx)(TF, {
-        onRetry: FF,
-        onSkip: LF
-      })), yF);
-      var yF
+    oI.failed = (II, LI) => {
+      return (0, YI.c)(LI) ? Promise.resolve(!1) : kI(((II, LI) => (0, tI.jsx)(bI, {
+        onRetry: II,
+        onSkip: LI
+      })), eI);
+      var eI
     };
-    let FL = {
+    let IL = {
       wanted: !1
     };
     let LL = null;
 
-    function yL(FF) {
-      FF.setGamePackConfirm(dF), LL = FF
+    function eL(II) {
+      II.setGamePackConfirm(oI), LL = II
     }
-    var EL = yF(1136),
-      VL = yF(6669),
-      UL = yF(6650),
-      ZL = yF(2455),
-      pL = yF(13101),
-      uL = yF(2426),
-      HL = yF(13106),
-      NL = yF(3005),
-      rL = yF(13113),
-      AL = yF(6448);
-    class CL extends Error {
+    var AL = eI(1167),
+      XL = eI(6548),
+      aL = eI(6518),
+      KL = eI(2360),
+      SL = eI(12928),
+      fL = eI(2337),
+      GL = eI(12935),
+      uL = eI(2951),
+      yL = eI(12939),
+      TL = eI(6316);
+    class HL extends Error {
       constructor() {
         super("A later join started before matchmaking ahead could")
       }
     }
-    var JL = yF(7286),
-      GL = yF(13116),
-      eL = yF(1609),
-      bL = yF(2376),
-      vL = yF(13125),
-      QL = yF(1070),
-      ML = yF(13127),
-      wL = yF(1980),
-      aL = yF(1095),
-      RL = yF(3323),
-      qL = yF(761);
+    var vL = eI(7159),
+      cL = eI(12943),
+      JL = eI(1576),
+      BL = eI(2290),
+      hL = eI(12949),
+      pL = eI(1110),
+      zL = eI(12952),
+      dL = eI(1897),
+      CL = eI(1135),
+      wL = eI(3220),
+      mL = eI(791);
 
-    function gL() {
-      !(0, qL.i)("portrait_fov_v1") && (0, aL.j)() && ((0, qL.o)("portrait_fov_v1"), (0, RL.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, wL.flushClientAnalyticsEvents)())
+    function UL() {
+      !(0, mL.f)("portrait_fov_v1") && (0, CL.h)() && ((0, mL.l)("portrait_fov_v1"), (0, wL.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, dL.flushClientAnalyticsEvents)())
     }
-    var fL = yF(1059);
+    var sL = eI(1097);
 
-    function tL(FF, LF, yF) {
-      let EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, cF.k)();
-      const VF = (0, cF.g)((0, KF.e)(FF, LF), EF);
-      return void 0 === yF ? VF : (0, KF.q)(VF, yF)
+    function WL(II, LI, eI) {
+      let AI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, jI.g)();
+      const XI = (0, jI.f)((0, ZI.d)(II, LI), AI);
+      return void 0 === eI ? XI : (0, ZI.p)(XI, eI)
     }
 
-    function XL() {
-      uF.gameBridge.send("setLookSensitivity", (0, ML.e)())
+    function FL() {
+      fI.gameBridge.send("setLookSensitivity", (0, zL.d)())
     }
-    const kL = 45e3;
+    const lL = 45e3;
 
-    function PL(FF) {
-      return GF.e.setupDiscordLobby(FF, "classic").then((() => ({
+    function nL(II) {
+      return cI.e.setupDiscordLobby(II, "classic").then((() => ({
         next: "matchmake",
-        discordContext: FF
-      }))).catch((FF => (console.error("Failed to setup discord lobby", FF), {
+        discordContext: II
+      }))).catch((II => (console.error("Failed to setup discord lobby", II), {
         next: "back"
       })))
     }
 
-    function nL(FF) {
-      switch (FF.next) {
+    function DL(II) {
+      switch (II.next) {
         case "joinWithContext":
-          return PL(FF.discordContext);
+          return nL(II.discordContext);
         case "discordLogin":
           return {
             next: "discordLogin"
@@ -226,564 +226,564 @@ export const modules = {
       }
     }
 
-    function IL(FF) {
-      if (null === FF || void 0 === FF || !FF.isError()) return !1;
-      const LF = FF.asError();
-      return LF.code === eF.q.REQUEST_TO_MATCHMAKING && !(0, bL.b)(LF.debugResult.error)
+    function OL(II) {
+      if (null === II || void 0 === II || !II.isError()) return !1;
+      const LI = II.asError();
+      return LI.code === JI.o.REQUEST_TO_MATCHMAKING && !(0, BL.d)(LI.debugResult.error)
     }
 
-    function DL(FF) {
-      return !0 === (null === FF || void 0 === FF ? void 0 : FF.isError()) && !0 === FF.asError().debugResult.serverWaitEnded
+    function ML(II) {
+      return !0 === (null === II || void 0 === II ? void 0 : II.isError()) && !0 === II.asError().debugResult.serverWaitEnded
     }
-    async function WL(FF, LF, yF, EF) {
-      const ZF = (0, JL.I)(LF);
-      async function pF(FF, LF, yF, pF) {
-        if (pF.aborted) return null;
-        null === VF.b.get("gameEntrySource") && (0, VF.h)("directPlayUrl"), (0, lF.loadWasmPlay)().catch((() => {})), VF.b.set({
+    async function NL(II, LI, eI, AI) {
+      const KI = (0, vL.J)(LI);
+      async function SI(II, LI, eI, SI) {
+        if (SI.aborted) return null;
+        null === XI.e.get("gameEntrySource") && (0, XI.m)("directPlayUrl"), (0, RI.loadWasmPlay)().catch((() => {})), XI.e.set({
           gameState: "findingLobby"
-        }), QF.j.Hr("loadingScreenState", "loadingPage:findingLobby");
-        const HF = await bF.userContextManager.getCurrentUserContext();
-        HF.markTrafficCodeWanted(), HF.playerHasRank("admin") || uF.gameBridge.send("setRequestedReview", null), uF.gameBridge.send("setRequestedGame", {
-          gameNameWithVariation: LF,
-          discordContext: FF instanceof hF.d ? FF.getSerialisableParams() : null
+        }), pI.i.zy("loadingScreenState", "loadingPage:findingLobby");
+        const GI = await BI.userContextManager.getCurrentUserContext();
+        GI.markTrafficCodeWanted(), GI.playerHasRank("admin") || fI.gameBridge.send("setRequestedReview", null), fI.gameBridge.send("setRequestedGame", {
+          gameNameWithVariation: LI,
+          discordContext: II instanceof iI.g ? II.getSerialisableParams() : null
         });
-        const NF = OF.d.playInputAt();
-        (0, ZL.g)(null !== NF && void 0 !== NF ? NF : performance.now()), EF.fromTap = null !== NF, EF.mark("phase_join_started");
-        const rF = await async function(FF, LF, yF, EF, VF, ZF, pF) {
+        const uI = qI.d.playInputAt();
+        (0, KL.h)(null !== uI && void 0 !== uI ? uI : performance.now()), AI.fromTap = null !== uI, AI.mark("phase_join_started");
+        const yI = await async function(II, LI, eI, AI, XI, KI, SI) {
           try {
-            await (0, fL.f)(UF.reqLibsLoadedPromise, kL, "Required libraries timed out")
-          } catch (uF) {
-            const FF = uF instanceof fL.d ? `Required libraries still loading after ${kL/1e3} s: ${(0,UF.requiredLibsPending)().join(", ")}` : uF.toString();
-            return MF.d.errorWithCode(FF, eF.q.LOAD_REQUIRED_LIBS, {
-              error: uF,
+            await (0, sL.i)(aI.reqLibsLoadedPromise, lL, "Required libraries timed out")
+          } catch (fI) {
+            const II = fI instanceof sL.d ? `Required libraries still loading after ${lL/1e3} s: ${(0,aI.requiredLibsPending)().join(", ")}` : fI.toString();
+            return zI.c.errorWithCode(II, JI.o.LOAD_REQUIRED_LIBS, {
+              error: fI,
               severity: "medium"
             })
           }
-          return QF.j.Hr("matchmakeAndPlayStepCompleted", {
-            step: eF.q.LOAD_REQUIRED_LIBS,
+          return pI.i.zy("matchmakeAndPlayStepCompleted", {
+            step: JI.o.LOAD_REQUIRED_LIBS,
             totalSubSteps: 1
-          }), pF.mark("phase_libs"), (0, UF.matchmakeAndPlayMaybeUnloaded)(FF, LF, yF, EF, VF, ZF, pF)
-        }(FF, LF, yF, HF, pF, ZF, EF), AF = rF.isError() ? rF.asError() : null;
-        if (pF.aborted) return AF && (0, HL.f)(rF), uF.gameBridge.send("leaveGame", {
+          }), SI.mark("phase_libs"), (0, aI.matchmakeAndPlayMaybeUnloaded)(II, LI, eI, AI, XI, KI, SI)
+        }(II, LI, eI, GI, SI, KI, AI), TI = yI.isError() ? yI.asError() : null;
+        if (SI.aborted) return TI && (0, GL.h)(yI), fI.gameBridge.send("leaveGame", {
           reloadPath: null
         }), null;
-        if (null !== AF && void 0 !== AF && AF.debugResult.hL) return console.log("Join cancelled:", AF.message), null;
-        if (AF) return rF;
+        if (null !== TI && void 0 !== TI && TI.debugResult.VL) return console.log("Join cancelled:", TI.message), null;
+        if (TI) return yI;
         const {
-          gameNameWithVariation: CF,
-          lobbyName: JF
-        } = rF.getValue();
-        return XL(), (0, eL.kb)().setGameViewShown(!0), HF.recordJoin(CF, JF), (0, BF.g)(CF), (0, gF.U)(), rF
+          gameNameWithVariation: HI,
+          lobbyName: vI
+        } = yI.getValue();
+        return FL(), (0, JL.lb)().setGameViewShown(!0), GI.recordJoin(HI, vI), (0, EI.e)(HI), (0, UI.ab)(), yI
       }
-      return ZF && (0, VF.h)("updateRejoin"), (0, NL.l)((async VF => {
-        EF.mark("phase_prepared");
-        const UF = vF.m.waitOnCheckFromPlay();
+      return KI && (0, XI.m)("updateRejoin"), (0, uL.l)((async XI => {
+        AI.mark("phase_prepared");
+        const aI = hI.k.waitOnCheckFromPlay();
         try {
-          var HF;
-          let EF = FF,
-            UF = await pF(EF, LF, yF, VF);
-          for (let FF = 0; ZF && FF < JL.g; FF++) {
-            if (DL(UF)) {
-              if ("string" !== typeof EF || !(0, oF.v)(EF)) break;
-              FF = JL.g - 1, (0, GL.n)(VF)
+          var GI;
+          let AI = II,
+            aI = await SI(AI, LI, eI, XI);
+          for (let II = 0; KI && II < vL.p; II++) {
+            if (ML(aI)) {
+              if ("string" !== typeof AI || !(0, xI.v)(AI)) break;
+              II = vL.p - 1, (0, cL.j)(XI)
             }
-            if (!IL(UF) || !await (0, JL.K)((0, JL.q)(FF), VF)) break;
-            EF = (0, JL.s)(EF, FF + 1, "string" === typeof EF && (0, oF.v)(EF)), UF = await pF(EF, LF, yF, VF)
+            if (!OL(aI) || !await (0, vL.L)((0, vL.v)(II), XI)) break;
+            AI = (0, vL.z)(AI, II + 1, "string" === typeof AI && (0, xI.v)(AI)), aI = await SI(AI, LI, eI, XI)
           }
-          return null !== (HF = UF) && void 0 !== HF && HF.isError() && (0, HL.f)(UF), UF
-        } catch (NF) {
-          if ((0, uL.reportClientError)("matchmake_failed", NF, "unexpected"), uF.gameBridge.send("leaveGame", {
-              reloadPath: VF.aborted ? null : "/"
-            }), VF.aborted) return null;
-          throw NF
+          return null !== (GI = aI) && void 0 !== GI && GI.isError() && (0, GL.h)(aI), aI
+        } catch (uI) {
+          if ((0, fL.reportClientError)("matchmake_failed", uI, "unexpected"), fI.gameBridge.send("leaveGame", {
+              reloadPath: XI.aborted ? null : "/"
+            }), XI.aborted) return null;
+          throw uI
         } finally {
-          UF()
+          aI()
         }
-      }), (async FF => {
-        var yF;
-        if (ZF) return;
-        const EF = (0, gF.I)();
-        null !== EF && (await EF, FF.aborted) || (null !== (yF = mF.b[LF]) && void 0 !== yF && yF.playAdBeforeMatchmaking ? (OF.d.skipPlayWait(), await new Promise((FF => {
-          (0, gF.lb)((() => {
-            FF(!0)
+      }), (async II => {
+        var eI;
+        if (KI) return;
+        const AI = (0, UI.J)();
+        null !== AI && (await AI, II.aborted) || (null !== (eI = QI.d[LI]) && void 0 !== eI && eI.playAdBeforeMatchmaking ? (qI.d.skipPlayWait(), await new Promise((II => {
+          (0, UI.qb)((() => {
+            II(!0)
           }), "video_start")
-        }))) : (0, gF.lb)((() => {}), "video_start"))
+        }))) : (0, UI.qb)((() => {}), "video_start"))
       }))
     }
 
-    function KL() {
+    function ZL() {
       const {
-        t: FF
-      } = (0, rF.H)(), LF = (0, HF.useNavigatePreserveSearch)(), yF = (0, EF.l)(), GF = (0, EF.s)(), vF = (0, ZF.useRef)({
-        t: FF,
-        navigate: LF
+        t: II
+      } = (0, yI.C)(), LI = (0, GI.useNavigatePreserveSearch)(), eI = (0, AI.r)(), cI = (0, AI.z)(), hI = (0, KI.useRef)({
+        t: II,
+        navigate: LI
       });
-      vF.current = {
-        t: FF,
-        navigate: LF
+      hI.current = {
+        t: II,
+        navigate: LI
       };
-      const tF = (0, ZF.useRef)("");
-      tF.current = yF.pathname + yF.search;
+      const WI = (0, KI.useRef)("");
+      WI.current = eI.pathname + eI.search;
       const {
-        gameState: KF,
-        clientEscMenuOptions: hF
-      } = (0, VF.k)(["gameState", "clientEscMenuOptions"]), BF = (0, ZF.useRef)(null), sF = (0, ZF.useRef)(!1), SF = (0, ZF.useRef)(!1), [YF, xF] = (0, ZF.useState)(0);
-      (0, pF.f)(eL.d, (() => {
-        SF.current = !0, xF((FF => FF + 1))
-      })), (0, ZF.useEffect)((() => () => {
-        QF.j.Hr("leftPlayPage")
-      }), []), (0, NL.n)(), (0, NL.p)(), (0, ZF.useEffect)((() => {
-        let FF = !0;
-        return (0, lF.loadWasmPlay)().then((LF => {
-          FF && yL(LF)
+        gameState: ZI,
+        clientEscMenuOptions: iI
+      } = (0, XI.n)(["gameState", "clientEscMenuOptions"]), EI = (0, KI.useRef)(null), YI = (0, KI.useRef)(!1), rI = (0, KI.useRef)(!1), [gI, PI] = (0, KI.useState)(0);
+      (0, SI.i)(JL.c, (() => {
+        rI.current = !0, PI((II => II + 1))
+      })), (0, KI.useEffect)((() => () => {
+        pI.i.zy("leftPlayPage")
+      }), []), (0, uL.o)(), (0, uL.s)(), (0, KI.useEffect)((() => {
+        let II = !0;
+        return (0, RI.loadWasmPlay)().then((LI => {
+          II && eL(LI)
         })).catch((() => {})), () => {
-          var LF;
-          FF = !1, FL.wanted = !1, null === (LF = LL) || void 0 === LF || LF.setGamePackConfirm(null), LL = null
+          var LI;
+          II = !1, IL.wanted = !1, null === (LI = LL) || void 0 === LI || LI.setGamePackConfirm(null), LL = null
         }
-      }), []), (0, ZF.useEffect)((() => {
-        var FF, LF, EF, ZF;
-        const pF = SF.current;
-        SF.current = !1;
+      }), []), (0, KI.useEffect)((() => {
+        var II, LI, AI, KI;
+        const SI = rI.current;
+        rI.current = !1;
         const {
-          t: rF,
-          navigate: fF
-        } = vF.current, XF = (0, EL.m)(GF, yF.search);
-        if (GF.lobbyName && !new URLSearchParams(yF.search).has("lobby")) return void fF(tL(XF.gameNameWithVariation, XF.lobbyName, XF.review), {
+          t: yI,
+          navigate: sI
+        } = hI.current, FI = (0, AL.n)(cI, eI.search);
+        if (cI.lobbyName && !new URLSearchParams(eI.search).has("lobby")) return void sI(WL(FI.gameNameWithVariation, FI.lobbyName, FI.review), {
           replace: !0
         });
-        let kF = Promise.resolve({
+        let lI = Promise.resolve({
           next: "matchmake"
         });
-        const KF = (0, EL.d)(yF.pathname, XF.lobbyName, VF.b.get("discordContext"));
-        if (yF.pathname === EL.c) {
-          if (null === KF) return void fF("/")
-        } else if (!XF.gameNameWithVariation || !(0, oF.u)(XF.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${XF.gameNameWithVariation}`), void fF(-1);
-        const hF = BF.current;
-        if (!pF && null !== hF && XF.gameNameWithVariation === hF.gameNameWithVariation && XF.lobbyName === hF.lobbyName) return;
-        if (uF.gameBridge.latest("connectedGame").replay) return void(0, NL.j)(null);
-        if ("releaseCountdown" === (null === (FF = (0, WF.j)(XF.gameNameWithVariation)) || void 0 === FF ? void 0 : FF.type)) return console.error(`Game hasn't been released yet: ${XF.gameNameWithVariation}`), void fF(-1);
-        null !== KF ? kF = PL(KF) : (0, RF.isDiscordClient)() && (0, EL.h)(XF.lobbyName) && (kF = (0, EL.i)(XF.lobbyName, {
-          getActivitySdk: () => gF.bloxdSdkManager.discordActivity(),
-          getUserContext: () => bF.userContextManager.getCurrentUserContext(),
-          activityDiscordContextWithin: VL.e
-        }).then(nL, (() => ({
+        const ZI = (0, AL.h)(eI.pathname, FI.lobbyName, XI.e.get("discordContext"));
+        if (eI.pathname === AL.e) {
+          if (null === ZI) return void sI("/")
+        } else if (!FI.gameNameWithVariation || !(0, xI.s)(FI.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${FI.gameNameWithVariation}`), void sI(-1);
+        const iI = EI.current;
+        if (!SI && null !== iI && FI.gameNameWithVariation === iI.gameNameWithVariation && FI.lobbyName === iI.lobbyName) return;
+        if (fI.gameBridge.latest("connectedGame").replay) return void(0, uL.j)(null);
+        if ("releaseCountdown" === (null === (II = (0, NI.i)(FI.gameNameWithVariation)) || void 0 === II ? void 0 : II.type)) return console.error(`Game hasn't been released yet: ${FI.gameNameWithVariation}`), void sI(-1);
+        null !== ZI ? lI = nL(ZI) : (0, wI.isDiscordClient)() && (0, AL.k)(FI.lobbyName) && (lI = (0, AL.l)(FI.lobbyName, {
+          getActivitySdk: () => UI.bloxdSdkManager.discordActivity(),
+          getUserContext: () => BI.userContextManager.getCurrentUserContext(),
+          activityDiscordContextWithin: XL.e
+        }).then(DL, (() => ({
           next: "matchmake"
         }))));
-        const YF = sF.current;
-        sF.current = !1, (0, gF.P)(), uF.gameBridge.send("setRequestedReview", null !== (LF = XF.review) && void 0 !== LF ? LF : null), VF.b.set({
+        const gI = YI.current;
+        YI.current = !1, (0, UI.V)(), fI.gameBridge.send("setRequestedReview", null !== (LI = FI.review) && void 0 !== LI ? LI : null), XI.e.set({
           gameState: "loadingScreen"
         });
-        const xF = function() {
-            FL.wanted = !1;
-            const FF = {
+        const PI = function() {
+            IL.wanted = !1;
+            const II = {
               wanted: !0
             };
-            return FL = FF, () => FF.wanted
+            return IL = II, () => II.wanted
           }(),
-          TF = new pL.d,
-          iF = XF.gameNameWithVariation,
-          dF = void 0 !== iF && (0, zF.e)(iF);
+          bI = new SL.e,
+          kI = FI.gameNameWithVariation,
+          oI = void 0 !== kI && (0, VI.l)(kI);
         let LL = Promise.resolve();
-        if (iF) {
-          const FF = Promise.all([(0, lF.loadWasmPlay)(), bF.userContextManager.getCurrentUserContext()]).then((FF => {
-            let [LF, yF] = FF;
-            if (TF.mark("phase_pack_begin"), xF()) return (0, vL.h)(), yL(LF), LF.packForGame(iF, yF, xF)
-          })).catch((FF => {
-            console.error("Failed to check for custom texture pack", FF)
+        if (kI) {
+          const II = Promise.all([(0, RI.loadWasmPlay)(), BI.userContextManager.getCurrentUserContext()]).then((II => {
+            let [LI, eI] = II;
+            if (bI.mark("phase_pack_begin"), PI()) return (0, hL.j)(), eL(LI), LI.packForGame(kI, eI, PI)
+          })).catch((II => {
+            console.error("Failed to check for custom texture pack", II)
           })).then((() => {
-            TF.mark("phase_pack")
+            bI.mark("phase_pack")
           }));
-          LL = FF;
-          const LF = dF ? FF : (0, lF.loadWasmPlay)().catch((() => {})),
-            yF = kF;
-          kF = LF.then((() => yF))
-        }(0, vL.j)(LL);
-        const uL = {
-          game: XF.gameNameWithVariation,
-          custom: dF,
-          lobbyName: null !== (EF = XF.lobbyName) && void 0 !== EF ? EF : null,
-          direct: null !== XF.directJoinVmUrl && void 0 !== XF.directJoinVmUrl,
-          discord: null !== KF || (0, EL.h)(XF.lobbyName),
-          adBeforeMatchmaking: void 0 !== iF && !0 === (null === (ZF = mF.b[iF]) || void 0 === ZF ? void 0 : ZF.playAdBeforeMatchmaking),
-          afterAnother: null !== BF.current || (0, NL.e)()
+          LL = II;
+          const LI = oI ? II : (0, RI.loadWasmPlay)().catch((() => {})),
+            eI = lI;
+          lI = LI.then((() => eI))
+        }(0, hL.l)(LL);
+        const fL = {
+          game: FI.gameNameWithVariation,
+          custom: oI,
+          lobbyName: null !== (AI = FI.lobbyName) && void 0 !== AI ? AI : null,
+          direct: null !== FI.directJoinVmUrl && void 0 !== FI.directJoinVmUrl,
+          discord: null !== ZI || (0, AL.k)(FI.lobbyName),
+          adBeforeMatchmaking: void 0 !== kI && !0 === (null === (KI = QI.d[kI]) || void 0 === KI ? void 0 : KI.playAdBeforeMatchmaking),
+          afterAnother: null !== EI.current || (0, uL.b)()
         };
-        (0, rL.i)(null), (0, AL.e)();
-        const HL = void 0 === (JL = uL).game || JL.custom || JL.direct || JL.discord || JL.adBeforeMatchmaking || JL.afterAnother ? null : () => {
-          (0, ZL.c)(function() {
-            var FF;
-            return null !== (FF = OF.d.playInputAt()) && void 0 !== FF ? FF : performance.now()
+        (0, yL.k)(null), (0, TL.d)();
+        const GL = void 0 === (vL = fL).game || vL.custom || vL.direct || vL.discord || vL.adBeforeMatchmaking || vL.afterAnother ? null : () => {
+          (0, KL.f)(function() {
+            var II;
+            return null !== (II = qI.d.playInputAt()) && void 0 !== II ? II : performance.now()
           }()),
-          function(FF, LF, yF, EF) {
-            const VF = (0, rL.e)();
-            UF.matchmakingLibrariesPromise.then((FF => {
-              FF.loadGameAheadOfCode(LF, EF)
-            })).catch((() => {})), (0, rL.i)({
-              key: (0, rL.d)(FF, LF),
-              settled: Promise.all([UF.matchmakingLibrariesPromise, bF.userContextManager.getCurrentUserContext()]).then((EF => {
-                let [UF, ZF] = EF;
-                if ((0, rL.e)() !== VF) throw new CL;
-                return yF.mark("phase_ahead_sent"), UF.matchmakeForAhead(FF, LF, ZF).then((FF => (yF.markAnswer("ahead", FF), FF)))
-              })).catch((FF => ({
-                result: FF instanceof CL ? MF.d.errorWithCode(FF.message, eF.q.REQUEST_TO_MATCHMAKING, {
+          function(II, LI, eI, AI) {
+            const XI = (0, yL.i)();
+            aI.matchmakingLibrariesPromise.then((II => {
+              II.loadGameAheadOfCode(LI, AI)
+            })).catch((() => {})), (0, yL.k)({
+              key: (0, yL.f)(II, LI),
+              settled: Promise.all([aI.matchmakingLibrariesPromise, BI.userContextManager.getCurrentUserContext()]).then((AI => {
+                let [aI, KI] = AI;
+                if ((0, yL.i)() !== XI) throw new HL;
+                return eI.mark("phase_ahead_sent"), aI.matchmakeForAhead(II, LI, KI).then((II => (eI.markAnswer("ahead", II), II)))
+              })).catch((II => ({
+                result: II instanceof HL ? zI.c.errorWithCode(II.message, JI.o.REQUEST_TO_MATCHMAKING, {
                   severity: "low",
-                  hL: !0
-                }) : MF.d.errorWithCode(String(FF), eF.q.REQUEST_TO_MATCHMAKING, {
-                  error: FF,
+                  VL: !0
+                }) : zI.c.errorWithCode(String(II), JI.o.REQUEST_TO_MATCHMAKING, {
+                  error: II,
                   severity: "medium"
                 }),
                 at: performance.now()
               })))
             })
-          }(uL.lobbyName, uL.game, TF, wL)
+          }(fL.lobbyName, fL.game, bI, dL)
         };
-        var JL;
-        const GL = null !== BF.current;
-        BF.current = null, (0, NL.j)(null);
-        const eL = () => {
-          YF || uF.gameBridge.latest("connectedGame").review ? (0, HF.navigateToHomePage)() : (sF.current = GL, fF(-1))
+        var vL;
+        const cL = null !== EI.current;
+        EI.current = null, (0, uL.j)(null);
+        const JL = () => {
+          gI || fI.gameBridge.latest("connectedGame").review ? (0, GI.navigateToHomePage)() : (YI.current = cL, sI(-1))
         };
-        let QL = !1;
-        const ML = yF.pathname + yF.search,
-          wL = () => !QL && tF.current === ML;
-        return (0, rL.b)(kF, HL, (FF => {
+        let pL = !1;
+        const zL = eI.pathname + eI.search,
+          dL = () => !pL && WI.current === zL;
+        return (0, yL.d)(lI, GL, (II => {
           let {
-            next: LF,
-            discordContext: yF
-          } = FF;
-          wL() && (TF.mark("phase_gate"), "matchmake" === LF ? WL(null !== yF && void 0 !== yF ? yF : XF.lobbyName, yF ? "classic" : XF.gameNameWithVariation, XF.directJoinVmUrl, TF).then((FF => {
-            if (null !== FF && wL())
-              if (FF.isError()) {
-                var LF, yF;
-                const EF = FF.asError(),
-                  UF = null !== (LF = EF.debugResult.severity) && void 0 !== LF ? LF : "high";
-                if (QF.j.Hr("joinFailed", {
-                    step: null !== (yF = EF.code) && void 0 !== yF ? yF : null,
-                    severity: UF
-                  }), (0, bL.b)(EF.debugResult.error)) return void bL.f.reload();
-                if (EF.code === eF.q.SHADER_PACK) return void(0, UL.b)(EF.message, fF);
-                const ZF = VF.b.get("gameEntrySource"),
-                  pF = (0, cF.k)(),
-                  HF = EF.code === eF.q.INITIALISE_WEBGL ? (0, nF.e)() : null,
+            next: LI,
+            discordContext: eI
+          } = II;
+          dL() && (bI.mark("phase_gate"), "matchmake" === LI ? NL(null !== eI && void 0 !== eI ? eI : FI.lobbyName, eI ? "classic" : FI.gameNameWithVariation, FI.directJoinVmUrl, bI).then((II => {
+            if (null !== II && dL())
+              if (II.isError()) {
+                var LI, eI;
+                const AI = II.asError(),
+                  aI = null !== (LI = AI.debugResult.severity) && void 0 !== LI ? LI : "high";
+                if (pI.i.zy("joinFailed", {
+                    step: null !== (eI = AI.code) && void 0 !== eI ? eI : null,
+                    severity: aI
+                  }), (0, BL.d)(AI.debugResult.error)) return void BL.e.reload();
+                if (AI.code === JI.o.SHADER_PACK) return void(0, aL.c)(AI.message, sI);
+                const KI = XI.e.get("gameEntrySource"),
+                  SI = (0, jI.g)(),
+                  GI = AI.code === JI.o.INITIALISE_WEBGL ? (0, DI.b)() : null,
                   {
-                    error: GF
-                  } = EF.debugResult;
-                let bF;
-                if ((0, JF.d)(rF, EF)) bF = Promise.resolve(!1);
-                else if (null !== HF) bF = (0, nF.g)(HF);
-                else if (GF instanceof DF.q) bF = (0, IF.i)(GF);
+                    error: cI
+                  } = AI.debugResult;
+                let BI;
+                if ((0, vI.d)(yI, AI)) BI = Promise.resolve(!1);
+                else if (null !== GI) BI = (0, DI.h)(GI);
+                else if (cI instanceof MI.n) BI = (0, OI.e)(cI);
                 else {
-                  let FF;
-                  switch (UF) {
+                  let II;
+                  switch (aI) {
                     case "low":
-                      FF = "face-diagonal-mouth";
+                      II = "face-diagonal-mouth";
                       break;
                     case "medium":
-                      FF = "face-worried";
+                      II = "face-worried";
                       break;
                     case "high":
-                      FF = "face-dizzy"
+                      II = "face-dizzy"
                   }
-                  const LF = GF instanceof fL.d;
-                  let yF = (0, AF.f)(EF.message);
-                  LF ? yF = rF("general:gameFilesStalled") : EF.debugResult.gameServerUnreachable ? yF = rF((0, aF.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable") : (0, CF.e)(EF.debugResult.joinFailure) && (yF = rF((0, CF.m)()));
-                  bF = NF.NotificationProvider.showPromptPopup({
-                    icon: FF,
-                    title: eF.H[EF.code],
-                    subtitle: (0, jF.jsxs)(jF.Fragment, {
-                      children: [yF, GF instanceof Error && !LF && (0, jF.jsx)("div", {
+                  const LI = cI instanceof sL.d;
+                  let eI = (0, TI.f)(AI.message);
+                  LI ? eI = yI("general:gameFilesStalled") : AI.debugResult.gameServerUnreachable ? eI = yI((0, CI.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable") : (0, HI.d)(AI.debugResult.joinFailure) && (eI = yI((0, HI.g)()));
+                  BI = uI.NotificationProvider.showPromptPopup({
+                    icon: II,
+                    title: JI.I[AI.code],
+                    subtitle: (0, tI.jsxs)(tI.Fragment, {
+                      children: [eI, cI instanceof Error && !LI && (0, tI.jsx)("div", {
                         style: {
                           fontSize: "0.9rem",
                           paddingTop: "1rem"
                         },
-                        children: (0, jF.jsx)(PF.e, {
-                          errorString: GF.stack
+                        children: (0, tI.jsx)(nI.d, {
+                          errorString: cI.stack
                         })
                       })]
                     }),
-                    confirmText: rF("general:tryAgain"),
-                    cancelText: rF("general:cancel")
-                  }).getResult().then((FF => !0 === FF))
+                    confirmText: yI("general:tryAgain"),
+                    cancelText: yI("general:cancel")
+                  }).getResult().then((II => !0 === II))
                 }
-                bF.then((FF => {
-                  if (FF) {
-                    (0, VF.h)(ZF);
-                    const FF = tL(XF.gameNameWithVariation, XF.lobbyName, XF.review, pF);
-                    "low" === UF ? fF(FF) : (0, wF.reloadBloxd)(FF)
+                BI.then((II => {
+                  if (II) {
+                    (0, XI.m)(KI);
+                    const II = WL(FI.gameNameWithVariation, FI.lobbyName, FI.review, SI);
+                    "low" === aI ? sI(II) : (0, dI.reloadBloxd)(II)
                   }
-                })), uF.gameBridge.send("leaveGame", {
+                })), fI.gameBridge.send("leaveGame", {
                   reloadPath: "/"
-                }), eL()
+                }), JL()
               } else {
                 const {
-                  gameNameWithVariation: LF,
-                  lobbyName: yF
-                } = FF.getValue();
-                BF.current = {
-                  gameNameWithVariation: LF,
-                  lobbyName: yF
+                  gameNameWithVariation: LI,
+                  lobbyName: eI
+                } = II.getValue();
+                EI.current = {
+                  gameNameWithVariation: LI,
+                  lobbyName: eI
                 };
-                const EF = tL(LF, yF, XF.review);
-                fF(EF, {
+                const AI = WL(LI, eI, FI.review);
+                sI(AI, {
                   replace: !0
                 })
               }
-          })).catch((FF => {
-            if (!wL()) return;
-            QF.j.Hr("joinFailed", {
+          })).catch((II => {
+            if (!dL()) return;
+            pI.i.zy("joinFailed", {
               step: null,
               severity: "unexpected"
             });
-            const LF = (0, cF.k)();
-            NF.NotificationProvider.showPromptPopup({
+            const LI = (0, jI.g)();
+            uI.NotificationProvider.showPromptPopup({
               icon: "face-dizzy",
               title: "Unexpected Error",
-              subtitle: (0, jF.jsxs)(jF.Fragment, {
-                children: [rF("homePage:pleaseCopyError"), (0, jF.jsx)("div", {
+              subtitle: (0, tI.jsxs)(tI.Fragment, {
+                children: [yI("homePage:pleaseCopyError"), (0, tI.jsx)("div", {
                   style: {
                     fontSize: "0.9rem",
                     paddingTop: "1rem"
                   },
-                  children: (0, jF.jsx)(PF.e, {
-                    errorString: FF.stack
+                  children: (0, tI.jsx)(nI.d, {
+                    errorString: II.stack
                   })
                 })]
               }),
-              confirmText: rF("general:tryAgain"),
-              cancelText: rF("general:cancel")
-            }).getResult().then((FF => {
-              !0 === FF && (0, wF.reloadBloxd)(tL(XF.gameNameWithVariation, XF.lobbyName, XF.review, LF))
-            })), eL()
-          })) : "discordLogin" === LF ? ((0, qF.b)(), (0, HF.navigateToHomePage)()) : fF(-1))
-        }), wL), () => {
-          QL = !0
+              confirmText: yI("general:tryAgain"),
+              cancelText: yI("general:cancel")
+            }).getResult().then((II => {
+              !0 === II && (0, dI.reloadBloxd)(WL(FI.gameNameWithVariation, FI.lobbyName, FI.review, LI))
+            })), JL()
+          })) : "discordLogin" === LI ? ((0, mI.e)(), (0, GI.navigateToHomePage)()) : sI(-1))
+        }), dL), () => {
+          pL = !0
         }
-      }), [GF, yF.search, yF.pathname, YF]), (0, ZF.useEffect)((() => {
-        const FF = "inGame" === KF && (0, kF.g)();
-        hF.disableFullscreen && (0, fF.g)() ? (0, fF.i)() : hF.disableFullscreen || !(0, fF.h)() || FF || (0, fF.v)({
+      }), [cI, eI.search, eI.pathname, gI]), (0, KI.useEffect)((() => {
+        const II = "inGame" === ZI && (0, lI.j)();
+        iI.disableFullscreen && (0, sI.j)() ? (0, sI.m)() : iI.disableFullscreen || !(0, sI.l)() || II || (0, sI.x)({
           automatic: !0
         })
-      }), [KF, hF]), (0, ZF.useEffect)((() => {
-        if ("inGame" === KF && !hF.disableFullscreen && !(0, aF.isMobile)()) return XF()
-      }), [KF, hF.disableFullscreen]), (0, ZF.useEffect)((() => {
-        "inGame" === KF && XL()
-      }), [KF, hF]), (0, ZF.useEffect)((() => {
-        if ("inGame" !== KF) return;
-        const FF = (0, QL.x)(XL),
-          LF = (0, QF.l)("appManagerUpdated|isTouchScreen", XL),
-          yF = ((0, QL.t)() && gL(), (0, QL.x)((FF => {
-            FF && gL()
+      }), [ZI, iI]), (0, KI.useEffect)((() => {
+        if ("inGame" === ZI && !iI.disableFullscreen && !(0, CI.isMobile)()) return FI()
+      }), [ZI, iI.disableFullscreen]), (0, KI.useEffect)((() => {
+        "inGame" === ZI && FL()
+      }), [ZI, iI]), (0, KI.useEffect)((() => {
+        if ("inGame" !== ZI) return;
+        const II = (0, pL.s)(FL),
+          LI = (0, pI.j)("appManagerUpdated|isTouchScreen", FL),
+          eI = ((0, pL.o)() && UL(), (0, pL.s)((II => {
+            II && UL()
           })));
         return () => {
-          FF(), LF(), yF()
+          II(), LI(), eI()
         }
-      }), [KF]);
-      const TF = function(FF) {
-          const LF = (0, VF.g)(FF),
-            [yF, EF] = (0, ZF.useState)(0),
-            [UF, uF] = (0, ZF.useState)(!1);
-          (0, pF.f)("gameJoined", (() => {
-            (0, VF.g)(VF.b.get("gameState")) && (EF((FF => FF + 1)), uF(!0))
-          })), (0, ZF.useEffect)((() => {
-            LF || uF(!1)
-          }), [LF]);
-          const HF = "inGame" === FF;
+      }), [ZI]);
+      const bI = function(II) {
+          const LI = (0, XI.j)(II),
+            [eI, AI] = (0, KI.useState)(0),
+            [aI, fI] = (0, KI.useState)(!1);
+          (0, SI.i)("gameJoined", (() => {
+            (0, XI.j)(XI.e.get("gameState")) && (AI((II => II + 1)), fI(!0))
+          })), (0, KI.useEffect)((() => {
+            LI || fI(!1)
+          }), [LI]);
+          const GI = "inGame" === II;
           return {
-            mounted: HF || LF && UF,
-            shown: HF,
-            key: yF
+            mounted: GI || LI && aI,
+            shown: GI,
+            key: eI
           }
-        }(KF),
-        iF = function() {
-          const [, FF] = (0, ZF.useState)(0);
-          return (0, ZF.useEffect)((() => {
-            if (void 0 !== UF.JoinWaitPrewarm) return;
-            let LF = !0;
-            return UF.inGameUiLibrariesPromise.then((() => {
-              LF && FF((FF => FF + 1))
+        }(ZI),
+        kI = function() {
+          const [, II] = (0, KI.useState)(0);
+          return (0, KI.useEffect)((() => {
+            if (void 0 !== aI.JoinWaitPrewarm) return;
+            let LI = !0;
+            return aI.inGameUiLibrariesPromise.then((() => {
+              LI && II((II => II + 1))
             }), (() => {})), () => {
-              LF = !1
+              LI = !1
             }
-          }), []), UF.JoinWaitPrewarm
+          }), []), aI.JoinWaitPrewarm
         }();
-      return (0, jF.jsxs)(jF.Fragment, {
-        children: [(0, VF.g)(KF) && void 0 !== iF && (0, jF.jsx)(iF, {}), TF.mounted && (0, jF.jsx)(UF.InGameUi, {
-          shown: TF.shown
-        }, TF.key)]
+      return (0, tI.jsxs)(tI.Fragment, {
+        children: [(0, XI.j)(ZI) && void 0 !== kI && (0, tI.jsx)(kI, {}), bI.mounted && (0, tI.jsx)(aI.InGameUi, {
+          shown: bI.shown
+        }, bI.key)]
       })
     }
   },
-  13084: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => eF,
-      g: () => bF
+  12915: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => JI,
+      e: () => BI
     });
-    var EF = yF(683),
-      VF = yF(870),
-      UF = yF(713),
-      ZF = yF(1275),
-      pF = yF(419),
-      uF = yF(2639),
-      HF = yF(3104),
-      NF = yF(1984),
-      rF = yF(1789),
-      AF = yF(1379),
-      CF = yF(13076),
-      JF = yF(2001),
-      GF = yF(2038);
+    var AI = eI(707),
+      XI = eI(896),
+      aI = eI(733),
+      KI = eI(1285),
+      SI = eI(424),
+      fI = eI(2532),
+      GI = eI(3030),
+      uI = eI(1905),
+      yI = eI(1736),
+      TI = eI(1374),
+      HI = eI(12913),
+      vI = eI(1921),
+      cI = eI(1950);
 
-    function eF(FF, LF) {
-      const yF = !0 === LF.debugResult.gameRefused,
-        UF = yF || LF.code === EF.q.REQUEST_TO_MATCHMAKING ? (0, CF.p)(LF.message) : null;
-      if (null !== UF) return wF(FF, FF((0, CF.v)(UF)), FF(CF.t[UF])), !0;
-      if (yF) return async function(FF) {
+    function JI(II, LI) {
+      const eI = !0 === LI.debugResult.gameRefused,
+        aI = eI || LI.code === AI.o.REQUEST_TO_MATCHMAKING ? (0, HI.h)(LI.message) : null;
+      if (null !== aI) return dI(II, II((0, HI.k)(aI)), II(HI.i[aI])), !0;
+      if (eI) return async function(II) {
         const {
-          gameNameWithVariation: LF,
-          lobbyName: yF,
-          shownLobbyName: EF
-        } = uF.gameBridge.latest("connectedGame"), VF = "classic" === LF && (0, pF.q)(yF) ? EF : await (0, HF.i)(FF, LF, yF);
-        return "" !== VF ? FF("general:cantJoinGame", {
-          game: VF
-        }) : FF("general:cantJoinThisGame")
-      }(FF).then((yF => {
-        wF(FF, yF, LF.message)
+          gameNameWithVariation: LI,
+          lobbyName: eI,
+          shownLobbyName: AI
+        } = fI.gameBridge.latest("connectedGame"), XI = "classic" === LI && (0, SI.q)(eI) ? AI : await (0, GI.f)(II, LI, eI);
+        return "" !== XI ? II("general:cantJoinGame", {
+          game: XI
+        }) : II("general:cantJoinThisGame")
+      }(II).then((eI => {
+        dI(II, eI, LI.message)
       })), !0;
       const {
-        joinFailure: ZF
-      } = LF.debugResult, NF = "refused" === (null === ZF || void 0 === ZF ? void 0 : ZF.at) ? ZF.code : null;
-      return NF === VF.e.reviewLobbyEmpty.code ? (wF(FF, FF("general:cantJoinThisGame"), VF.e.reviewLobbyEmpty.text), !0) : NF === VF.e.schematicNotPublished.code ? (async function(FF, LF) {
-        const yF = vF(),
-          EF = await MF(yF);
-        if (null === EF || EF.gamePublished || !await async function(FF) {
-            const LF = await AF.userContextManager.getCurrentUserContext();
-            return !LF.playerHasRank("developer") || LF.getPlayerName() === FF.owner.name
-          }(EF)) return void wF(FF, FF("general:cantJoinThisGame"), LF);
-        await QF(FF, "rocket-launch", FF("studio:gameNotPublishedTitle", {
-          game: EF.name
-        }), FF("studio:publishInStudio"), yF)
-      }(FF, LF.message), !0) : (NF === VF.e.schematicBanned.code || NF === VF.e.customGameTakenDown.code) && (MF(vF()).then((LF => {
-        bF(FF, LF)
+        joinFailure: KI
+      } = LI.debugResult, uI = "refused" === (null === KI || void 0 === KI ? void 0 : KI.at) ? KI.code : null;
+      return uI === XI.e.reviewLobbyEmpty.code ? (dI(II, II("general:cantJoinThisGame"), XI.e.reviewLobbyEmpty.text), !0) : uI === XI.e.schematicNotPublished.code ? (async function(II, LI) {
+        const eI = hI(),
+          AI = await zI(eI);
+        if (null === AI || AI.gamePublished || !await async function(II) {
+            const LI = await TI.userContextManager.getCurrentUserContext();
+            return !LI.playerHasRank("developer") || LI.getPlayerName() === II.owner.name
+          }(AI)) return void dI(II, II("general:cantJoinThisGame"), LI);
+        await pI(II, "rocket-launch", II("studio:gameNotPublishedTitle", {
+          game: AI.name
+        }), II("studio:publishInStudio"), eI)
+      }(II, LI.message), !0) : (uI === XI.e.schematicBanned.code || uI === XI.e.customGameTakenDown.code) && (zI(hI()).then((LI => {
+        BI(II, LI)
       })), !0)
     }
 
-    function bF(FF, LF) {
-      !0 !== (null === LF || void 0 === LF ? void 0 : LF.takenDown) ? wF(FF, FF("general:cantJoinThisGame"), VF.e.customGameTakenDown.text) : QF(FF, "lock", FF("studio:gameTakenDownTitle", {
-        game: LF.name
-      }), FF("studio:viewInStudio"), LF.schematicId)
+    function BI(II, LI) {
+      !0 !== (null === LI || void 0 === LI ? void 0 : LI.takenDown) ? dI(II, II("general:cantJoinThisGame"), XI.e.customGameTakenDown.text) : pI(II, "lock", II("studio:gameTakenDownTitle", {
+        game: LI.name
+      }), II("studio:viewInStudio"), LI.schematicId)
     }
 
-    function vF() {
-      return (0, UF.k)(uF.gameBridge.latest("connectedGame").gameNameWithVariation)
+    function hI() {
+      return (0, aI.y)(fI.gameBridge.latest("connectedGame").gameNameWithVariation)
     }
-    async function QF(FF, LF, yF, EF, VF) {
-      !0 === await rF.NotificationProvider.showPromptPopup({
-        icon: LF,
-        title: yF,
-        confirmText: EF,
-        cancelText: FF("general:cancel")
-      }).getResult() && (0, JF.navigatePreserveSearch)((0, GF.p)((0, ZF.e)(VF), "manage"))
+    async function pI(II, LI, eI, AI, XI) {
+      !0 === await yI.NotificationProvider.showPromptPopup({
+        icon: LI,
+        title: eI,
+        confirmText: AI,
+        cancelText: II("general:cancel")
+      }).getResult() && (0, vI.navigatePreserveSearch)((0, cI.u)((0, KI.e)(XI), "manage"))
     }
-    async function MF(FF) {
+    async function zI(II) {
       try {
-        return await NF.b.getGame(await AF.userContextManager.getCurrentUserContext(), FF, !0)
-      } catch (LF) {
-        return (0, NF.c)(LF) || console.error(`Failed to get game ${FF}`, LF), null
+        return await uI.b.getGame(await TI.userContextManager.getCurrentUserContext(), II, !0)
+      } catch (LI) {
+        return (0, uI.c)(LI) || console.error(`Failed to get game ${II}`, LI), null
       }
     }
 
-    function wF(FF, LF, yF) {
-      rF.NotificationProvider.showPromptPopup({
+    function dI(II, LI, eI) {
+      yI.NotificationProvider.showPromptPopup({
         icon: "lock",
-        title: LF,
-        subtitle: yF,
-        confirmText: FF("general:ok"),
+        title: LI,
+        subtitle: eI,
+        confirmText: II("general:ok"),
         cancelText: ""
       })
     }
   },
-  10128: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => JF,
-      g: () => CF,
-      k: () => AF,
-      m: () => NF,
-      o: () => rF
+  9930: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => vI,
+      f: () => HI,
+      g: () => TI,
+      h: () => uI,
+      i: () => yI
     });
-    var EF = yF(10135),
-      VF = yF(683),
-      UF = yF(1984),
-      ZF = yF(113),
-      pF = yF(1379),
-      uF = yF(10131);
-    const HF = "~potg";
+    var AI = eI(9947),
+      XI = eI(707),
+      aI = eI(1905),
+      KI = eI(131),
+      SI = eI(1374),
+      fI = eI(9938);
+    const GI = "~potg";
 
-    function NF(FF, LF) {
-      return "start" === LF.from ? FF : null !== LF.followEntityId && EF.e.test(LF.followEntityId) ? `${FF}${HF}~${LF.followEntityId}` : `${FF}${HF}`
+    function uI(II, LI) {
+      return "start" === LI.from ? II : null !== LI.followEntityId && AI.c.test(LI.followEntityId) ? `${II}${GI}~${LI.followEntityId}` : `${II}${GI}`
     }
 
-    function rF() {
-      const FF = ZF.currentUrl.getSearchParam(ZF.MATCH_REPLAY_PARAM);
-      return null === FF ? null : (ZF.currentUrl.removeSearchParam(ZF.MATCH_REPLAY_PARAM), function(FF) {
-        const LF = FF.indexOf(HF),
-          yF = LF < 0 ? FF : FF.slice(0, LF);
-        if (!(0, EF.l)(yF)) return null;
-        if (LF < 0) return {
-          key: yF,
+    function yI() {
+      const II = KI.currentUrl.getSearchParam(KI.MATCH_REPLAY_PARAM);
+      return null === II ? null : (KI.currentUrl.removeSearchParam(KI.MATCH_REPLAY_PARAM), function(II) {
+        const LI = II.indexOf(GI),
+          eI = LI < 0 ? II : II.slice(0, LI);
+        if (!(0, AI.k)(eI)) return null;
+        if (LI < 0) return {
+          key: eI,
           start: {
             from: "start"
           }
         };
-        const VF = FF.slice(LF + HF.length);
-        return "" === VF || VF.startsWith("~") ? {
-          key: yF,
+        const XI = II.slice(LI + GI.length);
+        return "" === XI || XI.startsWith("~") ? {
+          key: eI,
           start: {
             from: "playOfTheGame",
-            followEntityId: EF.e.test(VF.slice(1)) ? VF.slice(1) : null
+            followEntityId: AI.c.test(XI.slice(1)) ? XI.slice(1) : null
           }
         } : null
-      }(FF))
+      }(II))
     }
 
-    function AF() {
-      return ZF.currentUrl.getSearchParam(ZF.MATCH_REPLAY_PARAM)
+    function TI() {
+      return KI.currentUrl.getSearchParam(KI.MATCH_REPLAY_PARAM)
     }
 
-    function CF(FF) {
-      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AF();
-      if (null === LF) return FF;
-      const yF = new URL(FF, window.location.origin);
-      return yF.searchParams.set(ZF.MATCH_REPLAY_PARAM, LF), yF.pathname + yF.search + yF.hash
+    function HI(II) {
+      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : TI();
+      if (null === LI) return II;
+      const eI = new URL(II, window.location.origin);
+      return eI.searchParams.set(KI.MATCH_REPLAY_PARAM, LI), eI.pathname + eI.search + eI.hash
     }
-    async function JF(FF) {
-      (0, uF.g)(uF.b.matchDownloading);
+    async function vI(II) {
+      (0, fI.f)(fI.b.matchDownloading);
       try {
         return {
-          bytes: await UF.b.getMatchReplay(await pF.userContextManager.getCurrentUserContext(), FF),
+          bytes: await aI.b.getMatchReplay(await SI.userContextManager.getCurrentUserContext(), II),
           source: {
-            fileName: FF.slice(FF.lastIndexOf("/") + 1),
-            matchKey: FF
+            fileName: II.slice(II.lastIndexOf("/") + 1),
+            matchKey: II
           }
         }
-      } catch (LF) {
-        const FF = LF instanceof VF.d && 435 === LF.httpCode && (0, EF.k)(LF.responseBody) ? uF.b.matchNotKept : uF.b.matchDownloadFailed;
-        throw new Error(FF.text, {
-          cause: LF
+      } catch (LI) {
+        const II = LI instanceof XI.d && 435 === LI.httpCode && (0, AI.i)(LI.responseBody) ? fI.b.matchNotKept : fI.b.matchDownloadFailed;
+        throw new Error(II.text, {
+          cause: LI
         })
       } finally {
-        (0, uF.e)(uF.b.matchDownloading)
+        (0, fI.e)(fI.b.matchDownloading)
       }
     }
   },
-  10131: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => ZF,
-      e: () => HF,
-      g: () => NF,
-      j: () => uF
+  9938: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => KI,
+      e: () => GI,
+      f: () => uI,
+      h: () => fI
     });
-    var EF = yF(22);
-    const VF = 1500,
-      UF = 1e3,
-      ZF = {
+    var AI = eI(29);
+    const XI = 1500,
+      aI = 1e3,
+      KI = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -892,192 +892,192 @@ export const modules = {
           type: "Error"
         }
       },
-      pF = new Set(Object.values(ZF).filter((FF => "Error" === FF.type)).map((FF => FF.text)));
+      SI = new Set(Object.values(KI).filter((II => "Error" === II.type)).map((II => II.text)));
 
-    function uF(FF) {
-      return FF instanceof Error && pF.has(FF.message) ? FF.message : void 0
+    function fI(II) {
+      return II instanceof Error && SI.has(II.message) ? II.message : void 0
     }
 
-    function HF(FF) {
-      EF.j.Hr("hideBottomMessage", FF.text)
+    function GI(II) {
+      AI.i.zy("hideBottomMessage", II.text)
     }
 
-    function NF(FF) {
-      var LF;
-      const yF = null !== (LF = FF.timeoutMs) && void 0 !== LF ? LF : "Error" === FF.type ? VF : UF;
-      EF.j.Hr("showBottomMessage", {
-        message: FF.text,
-        timeoutLength: yF,
-        type: FF.type
+    function uI(II) {
+      var LI;
+      const eI = null !== (LI = II.timeoutMs) && void 0 !== LI ? LI : "Error" === II.type ? XI : aI;
+      AI.i.zy("showBottomMessage", {
+        message: II.text,
+        timeoutLength: eI,
+        type: II.type
       })
     }
   },
-  13125: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => uF,
-      e: () => ZF,
-      h: () => pF,
-      j: () => UF
+  12949: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => fI,
+      g: () => KI,
+      j: () => SI,
+      l: () => aI
     });
-    let EF = Promise.resolve(),
-      VF = !1;
+    let AI = Promise.resolve(),
+      XI = !1;
 
-    function UF(FF) {
-      EF = FF, VF = !1;
-      const LF = () => {
-        EF === FF && (VF = !1)
+    function aI(II) {
+      AI = II, XI = !1;
+      const LI = () => {
+        AI === II && (XI = !1)
       };
-      FF.then(LF, LF)
+      II.then(LI, LI)
     }
 
-    function ZF() {
-      return EF
+    function KI() {
+      return AI
     }
 
-    function pF() {
-      VF = !0
+    function SI() {
+      XI = !0
     }
 
-    function uF() {
-      return VF
+    function fI() {
+      return XI
     }
   },
-  13076: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => UF,
-      e: () => uF,
-      i: () => ZF,
-      m: () => NF,
-      p: () => rF,
-      t: () => CF,
-      v: () => AF
+  12913: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => aI,
+      d: () => fI,
+      e: () => KI,
+      g: () => uI,
+      h: () => yI,
+      i: () => HI,
+      k: () => TI
     });
-    var EF = yF(870),
-      VF = yF(7080);
+    var AI = eI(896),
+      XI = eI(6925);
 
-    function UF(FF) {
-      return ZF(FF) === EF.e.gameOrPluginOnPlayerAuthRejected.code
+    function aI(II) {
+      return KI(II) === AI.e.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function ZF(FF) {
-      return "object" === typeof FF && null !== FF ? FF.code : void 0
+    function KI(II) {
+      return "object" === typeof II && null !== II ? II.code : void 0
     }
-    const pF = new Set([EF.e.failedConnectionArgs.code, EF.e.failedConnectionArgs2.code, EF.e.failedConnectionArgs4.code, EF.e.failedConnectionArgs5.code]);
+    const SI = new Set([AI.e.failedConnectionArgs.code, AI.e.failedConnectionArgs2.code, AI.e.failedConnectionArgs4.code, AI.e.failedConnectionArgs5.code]);
 
-    function uF(FF) {
-      return "refused" === (null === FF || void 0 === FF ? void 0 : FF.at) && pF.has(FF.code)
+    function fI(II) {
+      return "refused" === (null === II || void 0 === II ? void 0 : II.at) && SI.has(II.code)
     }
-    let HF = 0;
+    let GI = 0;
 
-    function NF() {
-      return HF++, 1 === HF ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function rF(FF) {
-      var LF;
-      return null !== (LF = Object.keys(VF.b).find((LF => VF.b[LF] === FF))) && void 0 !== LF ? LF : null
+    function uI() {
+      return GI++, 1 === GI ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function AF(FF) {
-      return "notWhitelisted" === FF ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function yI(II) {
+      var LI;
+      return null !== (LI = Object.keys(XI.b).find((LI => XI.b[LI] === II))) && void 0 !== LI ? LI : null
     }
-    const CF = {
+
+    function TI(II) {
+      return "notWhitelisted" === II ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const HI = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  13127: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => ZF
+  12952: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI
     });
-    var EF = yF(15),
-      VF = yF(1070),
-      UF = yF(104);
+    var AI = eI(26),
+      XI = eI(1110),
+      aI = eI(121);
 
-    function ZF() {
-      const FF = EF.b.get("clientEscMenuOptions");
-      return EF.b.get("isTouchScreen") || (0, UF.isMobile)() ? (0, VF.w)(FF) : FF.mouseSensitivity
+    function KI() {
+      const II = AI.e.get("clientEscMenuOptions");
+      return AI.e.get("isTouchScreen") || (0, aI.isMobile)() ? (0, XI.p)(II) : II.mouseSensitivity
     }
   },
-  13071: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => HF,
-      f: () => uF
+  12907: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => GI,
+      f: () => fI
     });
-    var EF = yF(439);
+    var AI = eI(441);
 
-    function VF(FF) {
-      if (!FF.startsWith("{")) return FF;
-      let LF;
+    function XI(II) {
+      if (!II.startsWith("{")) return II;
+      let LI;
       try {
-        LF = JSON.parse(FF)
+        LI = JSON.parse(II)
       } catch {
-        return FF
+        return II
       }
-      return function(FF) {
-        if (null === (0, EF.ud)(FF)) return !1;
+      return function(II) {
+        if (null === (0, AI.zd)(II)) return !1;
         const {
-          params: LF
-        } = FF;
-        return void 0 === LF || "object" === typeof LF && null !== LF && Object.values(LF).every((FF => "string" === typeof FF))
-      }(LF) ? LF : FF
+          params: LI
+        } = II;
+        return void 0 === LI || "object" === typeof LI && null !== LI && Object.values(LI).every((II => "string" === typeof II))
+      }(LI) ? LI : II
     }
-    var UF = yF(1469),
-      ZF = yF(1516);
+    var aI = eI(1438),
+      KI = eI(1493);
 
-    function pF(FF) {
-      return (0, UF.A)(ZF.f.get().getCurrentLanguageCode(), FF.translationKey, FF.params)
-    }
-
-    function uF(FF) {
-      const LF = VF(FF);
-      return "string" === typeof LF ? LF : pF(LF)
+    function SI(II) {
+      return (0, aI.y)(KI.i.get().getCurrentLanguageCode(), II.translationKey, II.params)
     }
 
-    function HF(FF) {
-      const LF = VF(FF);
-      return "string" === typeof LF ? LF : pF({
+    function fI(II) {
+      const LI = XI(II);
+      return "string" === typeof LI ? LI : SI(LI)
+    }
+
+    function GI(II) {
+      const LI = XI(II);
+      return "string" === typeof LI ? LI : SI({
         translationKey: "moderation:kicked",
         params: {
-          reason: pF(LF)
+          reason: SI(LI)
         }
       })
     }
   },
-  10135: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => NF,
-      g: () => ZF,
-      k: () => VF,
-      l: () => AF
+  9947: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => uI,
+      e: () => KI,
+      i: () => XI,
+      k: () => TI
     });
-    const EF = {
+    const AI = {
       reason: "matchNotKept"
     };
 
-    function VF(FF) {
-      return "object" === typeof FF && null !== FF && FF.reason === EF.reason
+    function XI(II) {
+      return "object" === typeof II && null !== II && II.reason === AI.reason
     }
-    const UF = "replays/m/",
-      ZF = 7776e6,
-      pF = "A-Za-z0-9_",
-      uF = new RegExp(`^${UF.replace(/\//g,"\\/")}\\d{8}\\/[${pF}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    const aI = "replays/m/",
+      KI = 7776e6,
+      SI = "A-Za-z0-9_",
+      fI = new RegExp(`^${aI.replace(/\//g,"\\/")}\\d{8}\\/[${SI}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
 
-    function HF(FF) {
-      return "string" === typeof FF && uF.test(FF)
+    function GI(II) {
+      return "string" === typeof II && fI.test(II)
     }
-    const NF = /^[0-9A-Za-z_-]{1,24}$/;
-    const rF = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
-    new RegExp(`(${uF.source})|(${rF.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+    const uI = /^[0-9A-Za-z_-]{1,24}$/;
+    const yI = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
+    new RegExp(`(${fI.source})|(${yI.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
 
-    function AF(FF) {
-      return HF(FF) || function(FF) {
-        return "string" === typeof FF && rF.test(FF)
-      }(FF)
+    function TI(II) {
+      return GI(II) || function(II) {
+        return "string" === typeof II && yI.test(II)
+      }(II)
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

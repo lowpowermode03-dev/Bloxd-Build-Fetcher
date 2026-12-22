@@ -1,34 +1,34 @@
 export const id = 366;
 export const ids = [366];
 export const modules = {
-  54959: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      openSeasonPassRewardsCreditedPopup: () => ZF
+  55049: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      openSeasonPassRewardsCreditedPopup: () => KI
     });
-    var EF = yF(1789),
-      VF = yF(1798),
-      UF = yF(1343);
+    var AI = eI(1736),
+      XI = eI(1743),
+      aI = eI(1336);
 
-    function ZF(FF) {
-      EF.NotificationProvider.showCustomPopup({
-        body: LF => (0, UF.jsx)(VF.l, {
+    function KI(II) {
+      AI.NotificationProvider.showCustomPopup({
+        body: LI => (0, aI.jsx)(XI.m, {
           className: "SeasonPassRewardsCreditedPopup",
           title: "seasonPass:rewardsCreditedTitle",
           subtitle: "seasonPass:rewardsCreditedText",
           confirm: {
             text: "general:ok",
-            onClick: LF
+            onClick: LI
           },
-          children: (0, UF.jsx)("ul", {
+          children: (0, aI.jsx)("ul", {
             className: "SeasonPassRewardsCreditedList",
-            children: FF.map((FF => {
+            children: II.map((II => {
               let {
-                name: LF,
-                amount: yF
-              } = FF;
-              return (0, UF.jsx)("li", {
-                children: `+${yF.toLocaleString()} ${LF}`
-              }, LF)
+                name: LI,
+                amount: eI
+              } = II;
+              return (0, aI.jsx)("li", {
+                children: `+${eI.toLocaleString()} ${LI}`
+              }, LI)
             }))
           })
         }),
@@ -38,4 +38,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

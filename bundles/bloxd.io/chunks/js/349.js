@@ -1,1710 +1,1710 @@
 export const id = 349;
 export const ids = [349];
 export const modules = {
-  44604: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => hL
+  44465: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => iL
     });
-    var EF = yF(70),
-      VF = yF(87),
-      UF = yF(1302),
-      ZF = yF.n(UF),
-      pF = yF(4427),
-      uF = yF(42081),
-      HF = yF(1469),
-      NF = yF(39078),
-      rF = yF(7046),
-      AF = yF(44607),
-      CF = yF(44553),
-      JF = yF(1936),
-      GF = yF(1803),
-      eF = yF(1824),
-      bF = yF(44611),
-      vF = yF(44543),
-      QF = yF(681),
-      MF = yF(144);
-    const wF = 5;
+    var AI = eI(73),
+      XI = eI(97),
+      aI = eI(1309),
+      KI = eI.n(aI),
+      SI = eI(4335),
+      fI = eI(41970),
+      GI = eI(1438),
+      uI = eI(39005),
+      yI = eI(6877),
+      TI = eI(44467),
+      HI = eI(44418),
+      vI = eI(1853),
+      cI = eI(1745),
+      JI = eI(1771),
+      BI = eI(44469),
+      hI = eI(44401),
+      pI = eI(703),
+      zI = eI(162);
+    const dI = 5;
 
-    function aF(FF, LF) {
-      return null !== LF && FF.achName.toLowerCase() === LF.toLowerCase()
+    function CI(II, LI) {
+      return null !== LI && II.achName.toLowerCase() === LI.toLowerCase()
     }
-    var RF = yF(5555),
-      qF = yF(4892),
-      gF = yF(1374),
-      fF = yF(2194),
-      tF = yF(44617),
-      XF = yF(1343);
+    var wI = eI(5423),
+      mI = eI(4812),
+      UI = eI(1367),
+      sI = eI(2120),
+      WI = eI(44471),
+      FI = eI(1336);
 
-    function kF(FF) {
+    function lI(II) {
       let {
-        friends: LF,
-        achievementKey: yF,
-        companion: VF
-      } = FF;
+        friends: LI,
+        achievementKey: eI,
+        companion: XI
+      } = II;
       const {
-        t: UF,
-        selectedLanguage: pF
-      } = (0, HF.H)(), {
-        userContext: uF
-      } = (0, gF.e)(), [NF, rF] = (0, EF.useState)(null), [AF, CF] = (0, EF.useState)(null), JF = (0, EF.useRef)(!0);
-      (0, EF.useEffect)((() => (JF.current = !0, () => {
-        JF.current = !1
+        t: aI,
+        selectedLanguage: SI
+      } = (0, GI.C)(), {
+        userContext: fI
+      } = (0, UI.d)(), [uI, yI] = (0, AI.useState)(null), [TI, HI] = (0, AI.useState)(null), vI = (0, AI.useRef)(!0);
+      (0, AI.useEffect)((() => (vI.current = !0, () => {
+        vI.current = !1
       })), []);
-      const GF = function(FF, LF, yF) {
-        const EF = (0, MF.b)(FF.achHeld, LF);
-        if (!EF) return null;
-        const VF = EF.achNamed.map((LF => FF.achFriends[LF]));
-        null !== EF.achWith && (VF.push(FF.achFriends[EF.achWith]), VF.sort(((FF, LF) => FF.achName.localeCompare(LF.achName))));
-        const UF = FF => aF(FF, yF),
-          ZF = VF.some(UF),
-          pF = ZF ? EF.achCount - 1 : EF.achCount;
-        return 0 === pF ? null : {
-          count: pF,
-          named: VF.filter((FF => !UF(FF))).slice(0, wF),
-          others: ZF
+      const cI = function(II, LI, eI) {
+        const AI = (0, zI.b)(II.achHeld, LI);
+        if (!AI) return null;
+        const XI = AI.achNamed.map((LI => II.achFriends[LI]));
+        null !== AI.achWith && (XI.push(II.achFriends[AI.achWith]), XI.sort(((II, LI) => II.achName.localeCompare(LI.achName))));
+        const aI = II => CI(II, eI),
+          KI = XI.some(aI),
+          SI = KI ? AI.achCount - 1 : AI.achCount;
+        return 0 === SI ? null : {
+          count: SI,
+          named: XI.filter((II => !aI(II))).slice(0, dI),
+          others: KI
         }
-      }(LF, yF, VF);
-      if (!GF) return null;
-      const bF = (null === NF || void 0 === NF ? void 0 : NF.key) === yF ? function(FF, LF) {
-          return FF.filter((FF => !aF(FF, LF)))
-        }(NF.friends, VF) : null,
-        vF = bF && bF.length > 0 ? bF : null,
-        QF = null !== vF && void 0 !== vF ? vF : GF.named,
-        RF = vF ? 0 : GF.count - GF.named.length,
-        qF = vF ? vF.length : GF.count;
-      return (0, XF.jsxs)("div", {
+      }(LI, eI, XI);
+      if (!cI) return null;
+      const BI = (null === uI || void 0 === uI ? void 0 : uI.key) === eI ? function(II, LI) {
+          return II.filter((II => !CI(II, LI)))
+        }(uI.friends, XI) : null,
+        hI = BI && BI.length > 0 ? BI : null,
+        pI = null !== hI && void 0 !== hI ? hI : cI.named,
+        wI = hI ? 0 : cI.count - cI.named.length,
+        mI = hI ? hI.length : cI.count;
+      return (0, FI.jsxs)("div", {
         className: "AchievementFriendsLine",
-        children: [(0, XF.jsxs)("span", {
+        children: [(0, FI.jsxs)("span", {
           className: "AchievementFriendsLineCount",
-          children: [(0, XF.jsx)(eF.b, {
+          children: [(0, FI.jsx)(JI.d, {
             name: "user-group"
-          }), PF(UF, qF.toLocaleString(pF.code), 1 === qF, GF.others)]
-        }), QF.length > 0 && (0, XF.jsxs)("span", {
-          className: ZF()("AchievementFriendsLineNames", {
-            AchievementFriendsLineEveryone: null !== vF
+          }), nI(aI, mI.toLocaleString(SI.code), 1 === mI, cI.others)]
+        }), pI.length > 0 && (0, FI.jsxs)("span", {
+          className: KI()("AchievementFriendsLineNames", {
+            AchievementFriendsLineEveryone: null !== hI
           }),
-          children: [QF.map((FF => (0, XF.jsx)(nF, {
-            friend: FF
-          }, FF.achName))), RF > 0 && (0, XF.jsx)("button", {
+          children: [pI.map((II => (0, FI.jsx)(DI, {
+            friend: II
+          }, II.achName))), wI > 0 && (0, FI.jsx)("button", {
             type: "button",
             className: "AchievementFriendsLineMore",
-            disabled: AF === yF,
+            disabled: TI === eI,
             onClick: () => {
-              if (AF === yF) return;
-              const FF = yF;
-              CF(FF), (0, tF.b)(uF, FF).then((LF => {
-                JF.current && LF && LF.length > 0 && rF({
-                  key: FF,
-                  friends: LF
+              if (TI === eI) return;
+              const II = eI;
+              HI(II), (0, WI.e)(fI, II).then((LI => {
+                vI.current && LI && LI.length > 0 && yI({
+                  key: II,
+                  friends: LI
                 })
-              })).catch((FF => {
-                console.error("Failed to load an achievement's friends", FF), JF.current && fF.g.showMessage({
+              })).catch((II => {
+                console.error("Failed to load an achievement's friends", II), vI.current && sI.i.showMessage({
                   translationKey: "achievements:friendsMoreFailed"
                 })
               })).finally((() => {
-                JF.current && CF((LF => LF === FF ? null : LF))
+                vI.current && HI((LI => LI === II ? null : LI))
               }))
             },
-            children: UF("achievements:friendsMore", {
-              count: RF.toLocaleString(pF.code)
+            children: aI("achievements:friendsMore", {
+              count: wI.toLocaleString(SI.code)
             })
           })]
         })]
       })
     }
 
-    function PF(FF, LF, yF, EF) {
-      return EF ? yF ? FF("achievements:otherFriendsHaveOne") : FF("achievements:otherFriendsHaveMany", {
-        count: LF
-      }) : yF ? FF("achievements:friendsHaveOne") : FF("achievements:friendsHaveMany", {
-        count: LF
+    function nI(II, LI, eI, AI) {
+      return AI ? eI ? II("achievements:otherFriendsHaveOne") : II("achievements:otherFriendsHaveMany", {
+        count: LI
+      }) : eI ? II("achievements:friendsHaveOne") : II("achievements:friendsHaveMany", {
+        count: LI
       })
     }
 
-    function nF(FF) {
+    function DI(II) {
       let {
-        friend: LF
-      } = FF;
-      const yF = (0, EF.useRef)(null);
-      return (0, EF.useEffect)((() => () => {
-        qF.e.release(yF)
-      }), []), (0, XF.jsx)("button", {
-        ref: yF,
+        friend: LI
+      } = II;
+      const eI = (0, AI.useRef)(null);
+      return (0, AI.useEffect)((() => () => {
+        mI.c.release(eI)
+      }), []), (0, FI.jsx)("button", {
+        ref: eI,
         type: "button",
         className: "AchievementFriendName",
-        [qF.f]: !0,
+        [mI.e]: !0,
         onClick: () => {
-          const FF = (0, RF.d)(LF.achName);
-          qF.e.toggle(yF, {
-            playerSocialPreview: null !== FF && void 0 !== FF ? FF : IF(LF),
+          const II = (0, wI.e)(LI.achName);
+          mI.c.toggle(eI, {
+            playerSocialPreview: null !== II && void 0 !== II ? II : OI(LI),
             isFriend: !0,
-            showLocation: void 0 !== FF,
-            anchor: yF.current
+            showLocation: void 0 !== II,
+            anchor: eI.current
           })
         },
-        children: LF.achName
+        children: LI.achName
       })
     }
 
-    function IF(FF) {
+    function OI(II) {
       return {
         isError: !1,
-        name: FF.achName,
-        urlId: FF.achUrlId,
+        name: II.achName,
+        urlId: II.achUrlId,
         ranks: [],
         cosmetics: {},
-        nameColour: QF.b,
+        nameColour: pI.c,
         location: {
           status: "offline"
         }
       }
     }
-    var DF = yF(42043),
-      WF = yF(44548),
-      KF = yF(44593),
-      cF = yF(44533),
-      mF = yF(44568),
-      hF = yF(42075),
-      zF = yF(1546);
+    var MI = eI(41934),
+      NI = eI(44410),
+      ZI = eI(44453),
+      jI = eI(44387),
+      QI = eI(44429),
+      iI = eI(41964),
+      VI = eI(1533);
 
-    function BF(FF) {
+    function EI(II) {
       let {
-        badge: LF,
-        snapshot: yF,
-        context: VF,
-        shownKey: UF,
-        onShowTier: pF,
-        onClose: uF,
-        nowMs: NF
-      } = FF;
+        badge: LI,
+        snapshot: eI,
+        context: XI,
+        shownKey: aI,
+        onShowTier: SI,
+        onClose: fI,
+        nowMs: uI
+      } = II;
       const {
-        t: AF,
-        selectedLanguage: GF
-      } = (0, HF.H)(), QF = (0, CF.x)(LF, UF), MF = (0, CF.t)(LF, QF), wF = null === QF.unlockedAt, aF = (0, hF.l)(AF, QF), RF = wF ? QF : LF.next, qF = null === RF || null === RF.countsIn || RF.hidden ? null : (0, hF.i)(AF, RF.countsIn, RF.scope, RF.countsInMaxPerMinute), gF = VF.rarities.get(QF.key), fF = wF || QF.toClaim ? (0, hF.R)(AF, GF.code, QF.xp) : null, tF = (0, WF.n)(AF, GF.code, QF, NF), PF = (0, EF.useRef)(null), nF = (0, EF.useRef)(null), {
-        after: IF
-      } = (0, rF.d)(PF, "y", QF.key), KF = (0, EF.useRef)(!0);
-      return (0, EF.useEffect)((() => {
-        var FF;
-        null === UF || KF.current || (null === (FF = nF.current) || void 0 === FF || FF.focus());
-        KF.current = !1
-      }), [UF]), (0, XF.jsxs)(zF.d, {
+        t: TI,
+        selectedLanguage: cI
+      } = (0, GI.C)(), pI = (0, HI.C)(LI, aI), zI = (0, HI.x)(LI, pI), dI = null === pI.unlockedAt, CI = (0, iI.k)(TI, pI), wI = dI ? pI : LI.next, mI = null === wI || null === wI.countsIn || wI.hidden ? null : (0, iI.h)(TI, wI.countsIn, wI.scope, wI.countsInMaxPerMinute), UI = XI.rarities.get(pI.key), sI = dI || pI.toClaim ? (0, iI.N)(TI, cI.code, pI.xp) : null, WI = (0, NI.l)(TI, cI.code, pI, uI), nI = (0, AI.useRef)(null), DI = (0, AI.useRef)(null), {
+        after: OI
+      } = (0, yI.g)(nI, "y", pI.key), ZI = (0, AI.useRef)(!0);
+      return (0, AI.useEffect)((() => {
+        var II;
+        null === aI || ZI.current || (null === (II = DI.current) || void 0 === II || II.focus());
+        ZI.current = !1
+      }), [aI]), (0, FI.jsxs)(VI.b, {
         level: 3,
         size: "medium",
         surface: "panel",
-        ref: PF,
-        className: ZF()("AchievementCabinetDetail", (0, vF.d)(QF.difficulty), {
-          MoreBelow: IF
+        ref: nI,
+        className: KI()("AchievementCabinetDetail", (0, hI.e)(pI.difficulty), {
+          MoreBelow: OI
         }),
-        children: [(0, XF.jsx)(JF.I, {
+        children: [(0, FI.jsx)(vI.N, {
           className: "AchievementCabinetDetailClose",
-          ariaLabel: AF("notifications:close"),
-          onClick: uF,
-          children: (0, XF.jsx)(eF.b, {
+          ariaLabel: TI("notifications:close"),
+          onClick: fI,
+          children: (0, FI.jsx)(JI.d, {
             name: "xmark"
           })
-        }), (0, XF.jsxs)("div", {
-          ref: nF,
+        }), (0, FI.jsxs)("div", {
+          ref: DI,
           className: "AchievementCabinetDetailHead",
           tabIndex: -1,
-          children: [(0, XF.jsx)(DF.c, {
+          children: [(0, FI.jsx)(MI.d, {
             className: "AchievementCabinetDetailIcon",
-            scope: QF.scope,
-            id: QF.id,
-            locked: wF,
-            hidden: QF.hidden
-          }), (0, XF.jsxs)("div", {
+            scope: pI.scope,
+            id: pI.id,
+            locked: dI,
+            hidden: pI.hidden
+          }), (0, FI.jsxs)("div", {
             className: "AchievementCabinetDetailHeading",
-            children: [(0, XF.jsx)("span", {
+            children: [(0, FI.jsx)("span", {
               className: "AchievementCabinetDetailTitle",
-              children: (0, hF.J)(AF, QF)
-            }), (0, XF.jsxs)("span", {
+              children: (0, iI.C)(TI, pI)
+            }), (0, FI.jsxs)("span", {
               className: "AchievementCabinetDetailSub",
-              children: [(0, XF.jsx)("span", {
-                children: (0, hF.B)(AF, QF.scope)
-              }), QF.tier && (0, XF.jsx)("span", {
-                children: (0, hF.D)(AF, QF.tier)
-              }), (0, XF.jsx)(vF.b, {
-                difficulty: QF.difficulty
-              }), null !== fF && (0, XF.jsx)("span", {
-                children: fF
-              }), QF.toClaim && (0, XF.jsx)("span", {
+              children: [(0, FI.jsx)("span", {
+                children: (0, iI.x)(TI, pI.scope)
+              }), pI.tier && (0, FI.jsx)("span", {
+                children: (0, iI.z)(TI, pI.tier)
+              }), (0, FI.jsx)(hI.d, {
+                difficulty: pI.difficulty
+              }), null !== sI && (0, FI.jsx)("span", {
+                children: sI
+              }), pI.toClaim && (0, FI.jsx)("span", {
                 className: "AchievementCabinetDetailClaimTag",
-                children: AF("achievements:toClaimTag")
-              }), null !== tF && (0, XF.jsx)("span", {
-                children: tF
+                children: TI("achievements:toClaimTag")
+              }), null !== WI && (0, FI.jsx)("span", {
+                children: WI
               })]
             })]
           })]
-        }), (aF || null !== qF) && (0, XF.jsxs)("p", {
+        }), (CI || null !== mI) && (0, FI.jsxs)("p", {
           className: "AchievementCabinetDetailDescription",
-          children: [aF, null !== qF && (0, XF.jsx)(SF, {
-            text: qF
+          children: [CI, null !== mI && (0, FI.jsx)(rI, {
+            text: mI
           })]
-        }), (0, XF.jsx)(oF, {
-          view: QF
-        }), gF && (0, XF.jsx)(mF.d, {
-          rarity: gF
-        }), null !== QF.companion && (0, XF.jsxs)("span", {
+        }), (0, FI.jsx)(xI, {
+          view: pI
+        }), UI && (0, FI.jsx)(QI.c, {
+          rarity: UI
+        }), null !== pI.companion && (0, FI.jsxs)("span", {
           className: "AchievementCabinetDetailCompanion",
-          children: [(0, XF.jsx)(eF.b, {
+          children: [(0, FI.jsx)(JI.d, {
             name: "user-group"
-          }), AF("achievements:earnedWith", {
-            name: QF.companion
+          }), TI("achievements:earnedWith", {
+            name: pI.companion
           })]
-        }), VF.friends && (0, XF.jsx)(kF, {
-          friends: VF.friends,
-          achievementKey: QF.key,
-          companion: QF.companion
-        }), (VF.claims || VF.saveShowcase) && (0, XF.jsxs)("div", {
-          className: ZF()("AchievementCabinetDetailActions", {
-            Hidden: wF
+        }), XI.friends && (0, FI.jsx)(lI, {
+          friends: XI.friends,
+          achievementKey: pI.key,
+          companion: pI.companion
+        }), (XI.claims || XI.saveShowcase) && (0, FI.jsxs)("div", {
+          className: KI()("AchievementCabinetDetailActions", {
+            Hidden: dI
           }),
-          children: [VF.claims && (0, XF.jsx)(bF.h, {
-            badge: LF,
-            claims: VF.claims,
+          children: [XI.claims && (0, FI.jsx)(BI.e, {
+            badge: LI,
+            claims: XI.claims,
             className: "AchievementCabinetDetailAction",
             failedClassName: "AchievementCabinetDetailActionFailed"
-          }), null !== LF.face.unlockedAt && VF.saveShowcase && (0, XF.jsx)(lF, {
-            badge: LF,
-            snapshot: yF,
-            save: VF.saveShowcase
+          }), null !== LI.face.unlockedAt && XI.saveShowcase && (0, FI.jsx)(RI, {
+            badge: LI,
+            snapshot: eI,
+            save: XI.saveShowcase
           })]
-        }), MF.length > 0 && (0, XF.jsx)("ol", {
+        }), zI.length > 0 && (0, FI.jsx)("ol", {
           className: "AchievementCabinetTiers",
-          children: MF.map((FF => (0, XF.jsx)("li", {
-            children: (0, XF.jsx)(sF, {
-              view: FF,
-              next: FF === LF.next,
+          children: zI.map((II => (0, FI.jsx)("li", {
+            children: (0, FI.jsx)(YI, {
+              view: II,
+              next: II === LI.next,
               onPick: () => {
-                pF(FF.key)
+                SI(II.key)
               }
             })
-          }, FF.key)))
+          }, II.key)))
         })]
       })
     }
 
-    function oF(FF) {
+    function xI(II) {
       let {
-        view: LF
-      } = FF;
+        view: LI
+      } = II;
       const {
-        t: yF,
-        selectedLanguage: EF
-      } = (0, HF.H)();
-      return null !== LF.unlockedAt ? (0, XF.jsx)("span", {
+        t: eI,
+        selectedLanguage: AI
+      } = (0, GI.C)();
+      return null !== LI.unlockedAt ? (0, FI.jsx)("span", {
         className: "AchievementCabinetDetailDate",
-        children: LF.undated ? yF("achievements:earned") : yF("achievements:unlockedOn", {
-          date: (0, hF.c)(EF.code, LF.unlockedAt)
+        children: LI.undated ? eI("achievements:earned") : eI("achievements:unlockedOn", {
+          date: (0, iI.c)(AI.code, LI.unlockedAt)
         })
-      }) : LF.hidden ? (0, XF.jsx)("span", {
+      }) : LI.hidden ? (0, FI.jsx)("span", {
         className: "AchievementCabinetDetailSecret",
-        children: yF("achievements:secretProgress")
-      }) : LF.progress && (0, XF.jsx)(cF.b, {
-        value: LF.progress.value,
-        target: LF.progress.target
+        children: eI("achievements:secretProgress")
+      }) : LI.progress && (0, FI.jsx)(jI.b, {
+        value: LI.progress.value,
+        target: LI.progress.target
       })
     }
 
-    function sF(FF) {
+    function YI(II) {
       let {
-        view: LF,
-        next: yF,
-        onPick: EF
-      } = FF;
+        view: LI,
+        next: eI,
+        onPick: AI
+      } = II;
       const {
-        t: VF,
-        selectedLanguage: UF
-      } = (0, HF.H)(), pF = null === LF.unlockedAt, uF = pF ? (0, hF.R)(VF, UF.code, LF.xp) : LF.undated ? VF("achievements:earned") : (0, hF.c)(UF.code, LF.unlockedAt);
-      return (0, XF.jsxs)("button", {
+        t: XI,
+        selectedLanguage: aI
+      } = (0, GI.C)(), SI = null === LI.unlockedAt, fI = SI ? (0, iI.N)(XI, aI.code, LI.xp) : LI.undated ? XI("achievements:earned") : (0, iI.c)(aI.code, LI.unlockedAt);
+      return (0, FI.jsxs)("button", {
         type: "button",
-        className: ZF()("AchievementCabinetTier", (0, vF.d)(LF.difficulty), {
-          Locked: pF,
-          Next: yF
+        className: KI()("AchievementCabinetTier", (0, hI.e)(LI.difficulty), {
+          Locked: SI,
+          Next: eI
         }),
-        onClick: EF,
-        children: [(0, XF.jsx)(DF.c, {
-          scope: LF.scope,
-          id: LF.id,
-          locked: pF,
-          hidden: LF.hidden,
+        onClick: AI,
+        children: [(0, FI.jsx)(MI.d, {
+          scope: LI.scope,
+          id: LI.id,
+          locked: SI,
+          hidden: LI.hidden,
           lockBadge: !1
-        }), (0, XF.jsxs)("span", {
+        }), (0, FI.jsxs)("span", {
           className: "AchievementCabinetTierBody",
-          children: [(0, XF.jsxs)("span", {
+          children: [(0, FI.jsxs)("span", {
             className: "AchievementCabinetTierTitle",
-            children: [(0, XF.jsx)("span", {
-              children: (0, hF.J)(VF, LF)
-            }), (0, XF.jsxs)("span", {
+            children: [(0, FI.jsx)("span", {
+              children: (0, iI.C)(XI, LI)
+            }), (0, FI.jsxs)("span", {
               className: "AchievementCabinetTierMeta",
-              children: [(0, XF.jsx)(vF.b, {
-                difficulty: LF.difficulty
-              }), null !== uF && (0, XF.jsxs)("span", {
-                children: [uF, LF.toClaim && (0, XF.jsxs)(XF.Fragment, {
-                  children: [" \xb7 ", (0, XF.jsx)("span", {
+              children: [(0, FI.jsx)(hI.d, {
+                difficulty: LI.difficulty
+              }), null !== fI && (0, FI.jsxs)("span", {
+                children: [fI, LI.toClaim && (0, FI.jsxs)(FI.Fragment, {
+                  children: [" \xb7 ", (0, FI.jsx)("span", {
                     className: "AchievementCabinetTierClaim",
-                    children: VF("achievements:toClaimTag")
+                    children: XI("achievements:toClaimTag")
                   })]
                 })]
               })]
             })]
-          }), (0, XF.jsx)("span", {
+          }), (0, FI.jsx)("span", {
             className: "AchievementCabinetTierDescription",
-            children: (0, hF.l)(VF, LF)
-          }), yF && (0, XF.jsx)(oF, {
-            view: LF
+            children: (0, iI.k)(XI, LI)
+          }), eI && (0, FI.jsx)(xI, {
+            view: LI
           })]
         })]
       })
     }
 
-    function SF(FF) {
+    function rI(II) {
       let {
-        text: LF
-      } = FF;
-      return (0, XF.jsx)(GF.e, {
+        text: LI
+      } = II;
+      return (0, FI.jsx)(cI.c, {
         delayShow: 0,
         tapToggles: !0,
         edgeGap: 8,
-        tooltipInner: (0, XF.jsx)("div", {
+        tooltipInner: (0, FI.jsx)("div", {
           className: "CircleInfoTooltip",
-          children: LF
+          children: LI
         }),
-        children: (0, XF.jsx)("button", {
+        children: (0, FI.jsx)("button", {
           type: "button",
           className: "AchievementCabinetDetailCountsIn",
-          "aria-label": LF,
-          children: (0, XF.jsx)(eF.b, {
+          "aria-label": LI,
+          children: (0, FI.jsx)(JI.d, {
             name: "circle-question"
           })
         })
       })
     }
 
-    function lF(FF) {
+    function RI(II) {
       let {
-        badge: LF,
-        snapshot: yF,
-        save: VF
-      } = FF;
+        badge: LI,
+        snapshot: eI,
+        save: XI
+      } = II;
       const {
-        t: UF
-      } = (0, HF.H)(), [ZF, pF] = (0, EF.useState)(!1), NF = (0, KF.d)(), [rF, AF] = (0, EF.useState)(null), bF = FF => (0, CF.c)(LF, FF), vF = yF.showcase.some(bF), QF = !vF && yF.showcase.length >= uF.g;
-      return (0, XF.jsxs)(XF.Fragment, {
-        children: [(0, XF.jsx)(GF.e, {
-          tooltipInner: UF("achievements:showcaseFull"),
-          hideTooltip: !QF,
-          children: (0, XF.jsxs)(JF.R, {
+        t: aI
+      } = (0, GI.C)(), [KI, SI] = (0, AI.useState)(!1), uI = (0, ZI.e)(), [yI, TI] = (0, AI.useState)(null), BI = II => (0, HI.c)(LI, II), hI = eI.showcase.some(BI), pI = !hI && eI.showcase.length >= fI.i;
+      return (0, FI.jsxs)(FI.Fragment, {
+        children: [(0, FI.jsx)(cI.c, {
+          tooltipInner: aI("achievements:showcaseFull"),
+          hideTooltip: !pI,
+          children: (0, FI.jsxs)(vI.W, {
             className: "AchievementCabinetDetailAction",
-            active: vF,
-            disabled: QF || ZF || NF,
+            active: hI,
+            disabled: pI || KI || uI,
             onClick: () => {
-              const FF = LF.face.key;
-              pF(!0), AF(null), VF(vF ? yF.showcase.filter((FF => !bF(FF))) : [...yF.showcase, FF]).catch((LF => {
-                console.warn("Couldn't save the achievement showcase", LF), AF(FF)
+              const II = LI.face.key;
+              SI(!0), TI(null), XI(hI ? eI.showcase.filter((II => !BI(II))) : [...eI.showcase, II]).catch((LI => {
+                console.warn("Couldn't save the achievement showcase", LI), TI(II)
               })).finally((() => {
-                pF(!1)
+                SI(!1)
               }))
             },
-            children: [(0, XF.jsx)(eF.b, {
+            children: [(0, FI.jsx)(JI.d, {
               name: "star"
-            }), UF(vF ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
+            }), aI(hI ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
           })
-        }), rF === LF.face.key && (0, XF.jsx)("span", {
+        }), yI === LI.face.key && (0, FI.jsx)("span", {
           className: "AchievementCabinetDetailActionFailed",
-          children: UF("achievements:showcaseFailed")
+          children: aI("achievements:showcaseFailed")
         })]
       })
     }
-    var OF = yF(439);
-    const jF = (0, EF.memo)((function(FF) {
+    var qI = eI(441);
+    const tI = (0, AI.memo)((function(II) {
       let {
-        badge: LF,
-        rarities: yF,
-        picked: EF,
-        onPick: VF,
-        dragProps: UF,
-        endsIn: pF = null,
-        caption: uF = null
-      } = FF;
+        badge: LI,
+        rarities: eI,
+        picked: AI,
+        onPick: XI,
+        dragProps: aI,
+        endsIn: SI = null,
+        caption: fI = null
+      } = II;
       const {
-        t: NF,
-        selectedLanguage: rF
-      } = (0, HF.H)(), {
-        face: AF
-      } = LF, JF = LF.tiers.length > 1, GF = yF.get(AF.key), eF = (0, CF.i)(LF), bF = null !== eF, vF = [(0, hF.J)(NF, AF), ...GF ? [(0, hF.x)(NF, rF.code, GF)] : [], ...bF ? [NF("achievements:toClaimTag")] : [], ...pF ? [(0, hF.p)(NF, rF.code, pF)] : [], ...null !== uF ? [uF] : []].join(" \xb7 ");
-      return (0, XF.jsxs)("button", {
-        ...UF,
+        t: uI,
+        selectedLanguage: yI
+      } = (0, GI.C)(), {
+        face: TI
+      } = LI, vI = LI.tiers.length > 1, cI = eI.get(TI.key), JI = (0, HI.j)(LI), BI = null !== JI, hI = [(0, iI.C)(uI, TI), ...cI ? [(0, iI.t)(uI, yI.code, cI)] : [], ...BI ? [uI("achievements:toClaimTag")] : [], ...SI ? [(0, iI.o)(uI, yI.code, SI)] : [], ...null !== fI ? [fI] : []].join(" \xb7 ");
+      return (0, FI.jsxs)("button", {
+        ...aI,
         type: "button",
-        className: ZF()("AchievementCabinetBadge", {
-          Picked: EF,
-          ToClaim: bF
+        className: KI()("AchievementCabinetBadge", {
+          Picked: AI,
+          ToClaim: BI
         }),
-        "aria-pressed": EF,
-        title: vF,
-        onClick: FF => {
-          VF(LF.key, FF.currentTarget)
+        "aria-pressed": AI,
+        title: hI,
+        onClick: II => {
+          XI(LI.key, II.currentTarget)
         },
-        children: [(0, XF.jsxs)("span", {
+        children: [(0, FI.jsxs)("span", {
           className: "AchievementCabinetBadgeTile",
-          children: [(0, XF.jsx)(DF.c, {
-            scope: AF.scope,
-            id: AF.id,
-            locked: null === AF.unlockedAt,
-            hidden: AF.hidden,
+          children: [(0, FI.jsx)(MI.d, {
+            scope: TI.scope,
+            id: TI.id,
+            locked: null === TI.unlockedAt,
+            hidden: TI.hidden,
             lockBadge: !1
-          }), eF && (0, XF.jsx)("span", {
-            className: ZF()("AchievementCabinetBadgeClaim", {
-              Here: eF.here
+          }), JI && (0, FI.jsx)("span", {
+            className: KI()("AchievementCabinetBadgeClaim", {
+              Here: JI.here
             })
-          }), pF && (0, XF.jsx)("span", {
+          }), SI && (0, FI.jsx)("span", {
             className: "AchievementCabinetBadgeEndsIn",
-            children: (0, hF.G)(NF, rF.code, pF)
-          }), JF && (0, XF.jsx)("span", {
+            children: (0, iI.A)(uI, yI.code, SI)
+          }), vI && (0, FI.jsx)("span", {
             className: "AchievementCabinetBadgeTiers",
-            children: LF.tiers.map((FF => (0, XF.jsx)("span", {
-              className: ZF()("AchievementCabinetBadgeTier", {
-                Earned: null !== FF.unlockedAt,
-                ToClaim: FF.toClaim
+            children: LI.tiers.map((II => (0, FI.jsx)("span", {
+              className: KI()("AchievementCabinetBadgeTier", {
+                Earned: null !== II.unlockedAt,
+                ToClaim: II.toClaim
               })
-            }, FF.key)))
+            }, II.key)))
           })]
-        }), null !== uF && (0, XF.jsx)("span", {
+        }), null !== fI && (0, FI.jsx)("span", {
           className: "AchievementCabinetBadgeCaption",
-          children: uF
+          children: fI
         })]
       })
-    }), YF);
+    }), gI);
 
-    function YF(FF, LF) {
+    function gI(II, LI) {
       let {
-        endsIn: yF = null,
-        ...EF
-      } = FF, {
-        endsIn: VF = null,
-        ...UF
-      } = LF;
-      return (0, OF.dd)(EF, UF) && (0, OF.dd)(yF, VF)
+        endsIn: eI = null,
+        ...AI
+      } = II, {
+        endsIn: XI = null,
+        ...aI
+      } = LI;
+      return (0, qI.id)(AI, aI) && (0, qI.id)(eI, XI)
     }
-    var xF = yF(44561);
+    var PI = eI(44423);
 
-    function TF(FF) {
+    function bI(II) {
       let {
-        snapshot: LF,
-        set: yF,
-        badges: EF,
-        summary: VF,
-        retiresAtMs: UF,
-        nowMs: pF,
-        rarities: uF,
-        picked: NF,
-        onPick: rF,
-        dragProps: AF,
-        sectionRef: CF
-      } = FF;
+        snapshot: LI,
+        set: eI,
+        badges: AI,
+        summary: XI,
+        retiresAtMs: aI,
+        nowMs: SI,
+        rarities: fI,
+        picked: uI,
+        onPick: yI,
+        dragProps: TI,
+        sectionRef: HI
+      } = II;
       const {
-        t: JF,
-        selectedLanguage: GF
-      } = (0, HF.H)(), bF = GF.code, vF = (0, xF.s)(LF, yF.scope), QF = null === UF || VF.mastered ? null : (0, WF.d)(UF, pF), MF = JF("achievements:toClaim", {
-        count: VF.toClaim.toLocaleString(bF)
+        t: vI,
+        selectedLanguage: cI
+      } = (0, GI.C)(), BI = cI.code, hI = (0, PI.n)(LI, eI.scope), pI = null === aI || XI.mastered ? null : (0, NI.b)(aI, SI), zI = vI("achievements:toClaim", {
+        count: XI.toClaim.toLocaleString(BI)
       });
-      return (0, XF.jsxs)("section", {
-        ref: CF,
+      return (0, FI.jsxs)("section", {
+        ref: HI,
         className: "AchievementCabinetShelf",
-        children: [(0, XF.jsxs)("div", {
+        children: [(0, FI.jsxs)("div", {
           className: "AchievementCabinetShelfLabel",
-          children: [VF.mastered && (0, XF.jsx)(eF.b, {
+          children: [XI.mastered && (0, FI.jsx)(JI.d, {
             name: "crown"
-          }), (0, XF.jsx)("span", {
-            children: (0, hF.B)(JF, yF.scope)
-          }), vF > 0 && (0, XF.jsx)("span", {
+          }), (0, FI.jsx)("span", {
+            children: (0, iI.x)(vI, eI.scope)
+          }), hI > 0 && (0, FI.jsx)("span", {
             className: "AchievementCabinetShelfSecrets",
-            children: 1 === vF ? JF("achievements:secretsEarnedOne") : JF("achievements:secretsEarnedMany", {
-              count: vF.toLocaleString(bF)
+            children: 1 === hI ? vI("achievements:secretsEarnedOne") : vI("achievements:secretsEarnedMany", {
+              count: hI.toLocaleString(BI)
             })
-          }), QF && (0, XF.jsx)("span", {
+          }), pI && (0, FI.jsx)("span", {
             className: "AchievementCabinetShelfEndsIn",
-            children: (0, hF.p)(JF, bF, QF)
-          }), (0, XF.jsx)("span", {
-            className: ZF()("AchievementCabinetShelfCount", {
-              Mastered: VF.mastered
+            children: (0, iI.o)(vI, BI, pI)
+          }), (0, FI.jsx)("span", {
+            className: KI()("AchievementCabinetShelfCount", {
+              Mastered: XI.mastered
             }),
-            children: JF("achievements:unlockedCount", {
-              unlocked: VF.unlocked,
-              total: VF.total
+            children: vI("achievements:unlockedCount", {
+              unlocked: XI.unlocked,
+              total: XI.total
             })
-          }), VF.toClaim > 0 && (0, XF.jsx)("span", {
+          }), XI.toClaim > 0 && (0, FI.jsx)("span", {
             className: "AchievementCabinetShelfClaim",
-            title: MF,
-            "aria-label": MF,
-            children: VF.toClaim.toLocaleString(bF)
+            title: zI,
+            "aria-label": zI,
+            children: XI.toClaim.toLocaleString(BI)
           })]
-        }), (0, XF.jsx)(zF.d, {
+        }), (0, FI.jsx)(VI.b, {
           level: 3,
           surface: "panel",
           className: "AchievementCabinetShelfItems",
-          children: EF.map((FF => {
-            const LF = (0, WF.h)(FF, pF);
-            return (0, XF.jsx)(jF, {
-              badge: FF,
-              rarities: uF,
-              picked: FF === NF,
-              onPick: rF,
-              dragProps: AF(FF),
-              endsIn: null === LF || LF === UF ? null : (0, WF.d)(LF, pF)
-            }, FF.key)
+          children: AI.map((II => {
+            const LI = (0, NI.e)(II, SI);
+            return (0, FI.jsx)(tI, {
+              badge: II,
+              rarities: fI,
+              picked: II === uI,
+              onPick: yI,
+              dragProps: TI(II),
+              endsIn: null === LI || LI === aI ? null : (0, NI.b)(LI, SI)
+            }, II.key)
           }))
         })]
       })
     }
 
-    function iF(FF) {
+    function kI(II) {
       let {
-        groups: LF,
-        rarities: yF,
-        picked: EF,
-        onPick: VF,
-        dragProps: UF
-      } = FF;
+        groups: LI,
+        rarities: eI,
+        picked: AI,
+        onPick: XI,
+        dragProps: aI
+      } = II;
       const {
-        t: ZF,
-        selectedLanguage: pF
-      } = (0, HF.H)();
-      return (0, XF.jsxs)("section", {
+        t: KI,
+        selectedLanguage: SI
+      } = (0, GI.C)();
+      return (0, FI.jsxs)("section", {
         className: "AchievementCabinetShelf AchievementCabinetLimitedTime",
-        children: [(0, XF.jsx)("div", {
+        children: [(0, FI.jsx)("div", {
           className: "AchievementCabinetShelfLabel",
-          children: (0, XF.jsx)("span", {
-            children: ZF("achievements:limitedTime")
+          children: (0, FI.jsx)("span", {
+            children: KI("achievements:limitedTime")
           })
-        }), LF.map((FF => {
-          var LF;
+        }), LI.map((II => {
+          var LI;
           let {
-            set: uF,
-            badges: HF
-          } = FF;
-          return (0, XF.jsxs)("div", {
+            set: fI,
+            badges: GI
+          } = II;
+          return (0, FI.jsxs)("div", {
             className: "AchievementCabinetLimitedTimeGroup",
-            children: [uF && (0, XF.jsx)("span", {
+            children: [fI && (0, FI.jsx)("span", {
               className: "AchievementCabinetLimitedTimeGame",
-              children: (0, hF.B)(ZF, uF.scope)
-            }), (0, XF.jsx)(zF.d, {
+              children: (0, iI.x)(KI, fI.scope)
+            }), (0, FI.jsx)(VI.b, {
               level: 3,
               surface: "panel",
               className: "AchievementCabinetShelfItems",
-              children: HF.map((FF => {
-                const LF = (0, WF.q)(FF.face.definition);
-                return (0, XF.jsx)(jF, {
-                  badge: FF,
-                  rarities: yF,
-                  picked: FF === EF,
-                  onPick: VF,
-                  dragProps: UF(FF),
-                  caption: null === LF ? null : (0, hF.e)(pF.code, LF)
-                }, FF.key)
+              children: GI.map((II => {
+                const LI = (0, NI.m)(II.face.definition);
+                return (0, FI.jsx)(tI, {
+                  badge: II,
+                  rarities: eI,
+                  picked: II === AI,
+                  onPick: XI,
+                  dragProps: aI(II),
+                  caption: null === LI ? null : (0, iI.e)(SI.code, LI)
+                }, II.key)
               }))
             })]
-          }, null !== (LF = null === uF || void 0 === uF ? void 0 : uF.scope) && void 0 !== LF ? LF : "")
+          }, null !== (LI = null === fI || void 0 === fI ? void 0 : fI.scope) && void 0 !== LI ? LI : "")
         }))]
       })
     }
-    var dF = yF(44623),
-      FL = yF(39083);
+    var oI = eI(44475),
+      IL = eI(39010);
 
-    function LL(FF) {
+    function LL(II) {
       let {
-        tabs: LF,
-        onPick: yF
-      } = FF;
-      const VF = (0, EF.useRef)(null),
-        UF = LF.map((FF => FF.value)).join(),
+        tabs: LI,
+        onPick: eI
+      } = II;
+      const XI = (0, AI.useRef)(null),
+        aI = LI.map((II => II.value)).join(),
         {
-          before: pF,
-          after: uF
-        } = (0, rF.d)(VF, "x", UF),
-        HF = (FF, LF) => {
-          const yF = VF.current,
-            EF = FF * yF.clientWidth * .75,
-            UF = (0, rF.b)(yF, "x", yF.scrollLeft + EF),
-            ZF = FF < 0 ? yF.firstElementChild : yF.lastElementChild;
-          (FF < 0 ? !UF.before : !UF.after) && ZF instanceof HTMLElement && document.activeElement === LF && LF.matches(":focus-visible") && ZF.focus({
+          before: SI,
+          after: fI
+        } = (0, yI.g)(XI, "x", aI),
+        GI = (II, LI) => {
+          const eI = XI.current,
+            AI = II * eI.clientWidth * .75,
+            aI = (0, yI.e)(eI, "x", eI.scrollLeft + AI),
+            KI = II < 0 ? eI.firstElementChild : eI.lastElementChild;
+          (II < 0 ? !aI.before : !aI.after) && KI instanceof HTMLElement && document.activeElement === LI && LI.matches(":focus-visible") && KI.focus({
             preventScroll: !0
-          }), yF.scrollBy({
-            left: EF,
+          }), eI.scrollBy({
+            left: AI,
             behavior: "smooth"
           })
         };
-      return (0, XF.jsxs)("div", {
+      return (0, FI.jsxs)("div", {
         className: "AchievementSetPickerFrame",
-        children: [pF && (0, XF.jsx)(yL, {
+        children: [SI && (0, FI.jsx)(eL, {
           direction: -1,
-          onClick: HF
-        }), (0, XF.jsx)("div", {
-          ref: VF,
-          className: ZF()("AchievementSetPicker", {
-            FadeBefore: pF,
-            FadeAfter: uF
+          onClick: GI
+        }), (0, FI.jsx)("div", {
+          ref: XI,
+          className: KI()("AchievementSetPicker", {
+            FadeBefore: SI,
+            FadeAfter: fI
           }),
-          children: LF.map((FF => (0, XF.jsxs)("button", {
+          children: LI.map((II => (0, FI.jsxs)("button", {
             type: "button",
             className: "AchievementSetPickerChip",
-            onMouseDown: JF._,
+            onMouseDown: vI.bb,
             onClick: () => {
-              yF(FF.value)
+              eI(II.value)
             },
-            children: [(0, XF.jsx)(FL.c, {
-              icon: FF.icon
-            }), FF.label]
-          }, FF.value)))
-        }), uF && (0, XF.jsx)(yL, {
+            children: [(0, FI.jsx)(IL.e, {
+              icon: II.icon
+            }), II.label]
+          }, II.value)))
+        }), fI && (0, FI.jsx)(eL, {
           direction: 1,
-          onClick: HF
+          onClick: GI
         })]
       })
     }
 
-    function yL(FF) {
+    function eL(II) {
       let {
-        direction: LF,
-        onClick: yF
-      } = FF;
+        direction: LI,
+        onClick: eI
+      } = II;
       const {
-        t: EF
-      } = (0, HF.H)();
-      return (0, XF.jsx)("button", {
+        t: AI
+      } = (0, GI.C)();
+      return (0, FI.jsx)("button", {
         type: "button",
-        className: ZF()("AchievementSetPickerArrow", LF < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
-        "aria-label": EF(LF < 0 ? "achievements:setsBack" : "achievements:setsMore"),
+        className: KI()("AchievementSetPickerArrow", LI < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
+        "aria-label": AI(LI < 0 ? "achievements:setsBack" : "achievements:setsMore"),
         "data-pad-ignore": !0,
-        onClick: FF => {
-          yF(LF, FF.currentTarget)
+        onClick: II => {
+          eI(LI, II.currentTarget)
         },
-        children: (0, XF.jsx)(eF.b, {
-          name: LF < 0 ? "caret-left" : "caret-right"
+        children: (0, FI.jsx)(JI.d, {
+          name: LI < 0 ? "caret-left" : "caret-right"
         })
       })
     }
-    var EL = yF(44630);
-    const VL = "Held";
+    var AL = eI(44477);
+    const XL = "Held";
 
-    function UL(FF) {
-      return FF.classList.contains(VL)
+    function aL(II) {
+      return II.classList.contains(XL)
     }
 
-    function ZL(FF) {
-      FF.classList.remove(VL), FF.style.flexBasis = ""
+    function KL(II) {
+      II.classList.remove(XL), II.style.flexBasis = ""
     }
 
-    function pL(FF, LF, yF) {
-      const EF = function(FF, LF, yF) {
-        const EF = FF.scrollHeight - LF.offsetHeight - yF;
-        return FF.scrollTop + FF.clientHeight - EF
-      }(FF, LF, yF);
-      return EF <= 0 ? null : Math.max(0, Math.ceil(EF - yF))
+    function SL(II, LI, eI) {
+      const AI = function(II, LI, eI) {
+        const AI = II.scrollHeight - LI.offsetHeight - eI;
+        return II.scrollTop + II.clientHeight - AI
+      }(II, LI, eI);
+      return AI <= 0 ? null : Math.max(0, Math.ceil(AI - eI))
     }
 
-    function uL(FF, LF) {
-      null !== LF ? (FF.classList.add(VL), FF.style.flexBasis = `${LF}px`) : ZL(FF)
+    function fL(II, LI) {
+      null !== LI ? (II.classList.add(XL), II.style.flexBasis = `${LI}px`) : KL(II)
     }
 
-    function HL(FF, LF, yF) {
-      if (!UL(LF)) return;
-      const EF = pL(FF, LF, yF);
-      (null === EF || EF < LF.offsetHeight) && uL(LF, EF)
+    function GL(II, LI, eI) {
+      if (!aL(LI)) return;
+      const AI = SL(II, LI, eI);
+      (null === AI || AI < LI.offsetHeight) && fL(LI, AI)
     }
 
-    function NL(FF, LF, yF) {
-      const VF = (0, EF.useRef)(null),
-        UF = (0, EF.useCallback)((() => parseFloat(getComputedStyle(LF.current).rowGap) || 0), [LF]),
-        ZF = (0, EF.useCallback)((() => {
-          var LF, yF, EF;
-          LF = FF.current, yF = VF.current, EF = UF(), yF.offsetHeight > 0 && uL(yF, pL(LF, yF, EF))
-        }), [FF, UF]),
-        pF = (0, EF.useCallback)((() => {
-          ZL(VF.current)
+    function uL(II, LI, eI) {
+      const XI = (0, AI.useRef)(null),
+        aI = (0, AI.useCallback)((() => parseFloat(getComputedStyle(LI.current).rowGap) || 0), [LI]),
+        KI = (0, AI.useCallback)((() => {
+          var LI, eI, AI;
+          LI = II.current, eI = XI.current, AI = aI(), eI.offsetHeight > 0 && fL(eI, SL(LI, eI, AI))
+        }), [II, aI]),
+        SI = (0, AI.useCallback)((() => {
+          KL(XI.current)
         }), []),
-        uF = (0, EF.useCallback)((() => {
-          UL(VF.current) && HL(FF.current, VF.current, UF())
-        }), [FF, UF]);
-      return (0, EF.useEffect)((() => {
-        const EF = FF.current,
-          ZF = LF.current;
-        if (null === EF || null === ZF) return;
-        let pF = 0;
-        const uF = new ResizeObserver((() => {
-          cancelAnimationFrame(pF), pF = requestAnimationFrame((() => {
-            const FF = VF.current;
-            null !== FF && UL(FF) && (window.matchMedia(yF).matches ? HL(EF, FF, UF()) : ZL(FF))
+        fI = (0, AI.useCallback)((() => {
+          aL(XI.current) && GL(II.current, XI.current, aI())
+        }), [II, aI]);
+      return (0, AI.useEffect)((() => {
+        const AI = II.current,
+          KI = LI.current;
+        if (null === AI || null === KI) return;
+        let SI = 0;
+        const fI = new ResizeObserver((() => {
+          cancelAnimationFrame(SI), SI = requestAnimationFrame((() => {
+            const II = XI.current;
+            null !== II && aL(II) && (window.matchMedia(eI).matches ? GL(AI, II, aI()) : KL(II))
           }))
         }));
-        return uF.observe(EF), uF.observe(ZF), () => {
-          uF.disconnect(), cancelAnimationFrame(pF)
+        return fI.observe(AI), fI.observe(KI), () => {
+          fI.disconnect(), cancelAnimationFrame(SI)
         }
-      }), [FF, LF, yF, UF]), {
-        spaceRef: VF,
-        closing: ZF,
-        release: pF,
-        onShelvesScroll: uF
+      }), [II, LI, eI, aI]), {
+        spaceRef: XI,
+        closing: KI,
+        release: SI,
+        onShelvesScroll: fI
       }
     }
 
-    function rL(FF, LF, yF) {
-      const EF = [...FF];
-      return yF < EF.length ? [EF[LF], EF[yF]] = [EF[yF], EF[LF]] : EF.push(...EF.splice(LF, 1)), EF
+    function yL(II, LI, eI) {
+      const AI = [...II];
+      return eI < AI.length ? [AI[LI], AI[eI]] = [AI[eI], AI[LI]] : AI.push(...AI.splice(LI, 1)), AI
     }
 
-    function AL(FF, LF, yF) {
-      let EF;
-      if ("shelf" === LF.from) {
-        if (null === LF.badge.face.unlockedAt || "off" === yF) return null;
-        EF = function(FF, LF, yF) {
-          const EF = FF.findIndex((FF => (0, CF.c)(LF, FF))),
-            VF = [...FF];
-          return -1 !== EF ? (VF[EF] = LF.face.key, rL(VF, EF, yF)) : (yF < VF.length ? VF[yF] = LF.face.key : VF.push(LF.face.key), VF)
-        }(FF, LF.badge, yF)
+    function TL(II, LI, eI) {
+      let AI;
+      if ("shelf" === LI.from) {
+        if (null === LI.badge.face.unlockedAt || "off" === eI) return null;
+        AI = function(II, LI, eI) {
+          const AI = II.findIndex((II => (0, HI.c)(LI, II))),
+            XI = [...II];
+          return -1 !== AI ? (XI[AI] = LI.face.key, yL(XI, AI, eI)) : (eI < XI.length ? XI[eI] = LI.face.key : XI.push(LI.face.key), XI)
+        }(II, LI.badge, eI)
       } else {
-        if (LF.index < 0 || LF.index >= FF.length) return null;
+        if (LI.index < 0 || LI.index >= II.length) return null;
         const {
-          index: VF
-        } = LF;
-        EF = "off" === yF ? FF.filter(((FF, LF) => LF !== VF)) : rL(FF, VF, yF)
+          index: XI
+        } = LI;
+        AI = "off" === eI ? II.filter(((II, LI) => LI !== XI)) : yL(II, XI, eI)
       }
-      return EF.length === FF.length && EF.every(((LF, yF) => LF === FF[yF])) || EF.length > uF.g ? null : EF
+      return AI.length === II.length && AI.every(((LI, eI) => LI === II[eI])) || AI.length > fI.i ? null : AI
     }
-    const CL = 400,
-      JL = 8,
-      GL = 24,
-      eL = 48,
-      bL = .84,
-      vL = 50,
-      QL = "data-achievement-drop",
-      ML = {
+    const HL = 400,
+      vL = 8,
+      cL = 24,
+      JL = 48,
+      BL = .84,
+      hL = 50,
+      pL = "data-achievement-drop",
+      zL = {
         phase: "idle"
       },
-      wL = {
+      dL = {
         type: "none"
       };
 
-    function aL(FF, LF) {
+    function CL(II, LI) {
       return {
-        state: FF,
-        effect: LF
+        state: II,
+        effect: LI
       }
     }
 
-    function RL(FF) {
-      return aL(ML, "dragging" === FF.phase ? {
+    function wL(II) {
+      return CL(zL, "dragging" === II.phase ? {
         type: "cancel"
-      } : "pending" === FF.phase ? {
+      } : "pending" === II.phase ? {
         type: "release"
-      } : wL)
+      } : dL)
     }
 
-    function qL(FF, LF, yF) {
-      return Math.hypot(LF - FF.startX, yF - FF.startY) > JL
+    function mL(II, LI, eI) {
+      return Math.hypot(LI - II.startX, eI - II.startY) > vL
     }
 
-    function gL(FF) {
-      return String(FF)
+    function UL(II) {
+      return String(II)
     }
-    var fL = yF(12980);
-    const tL = 600,
-      XL = 150;
+    var sL = eI(12827);
+    const WL = 600,
+      FL = 150;
 
-    function kL(FF, LF) {
-      var yF, EF, VF;
-      return "off" === (VF = null === (yF = document.elementFromPoint(FF, LF)) || void 0 === yF || null === (EF = yF.closest(`[${QL}]`)) || void 0 === EF ? void 0 : EF.getAttribute(QL)) || "row" === VF ? VF : null !== VF && void 0 !== VF && /^\d+$/.test(VF) ? Number(VF) : null
+    function lL(II, LI) {
+      var eI, AI, XI;
+      return "off" === (XI = null === (eI = document.elementFromPoint(II, LI)) || void 0 === eI || null === (AI = eI.closest(`[${pL}]`)) || void 0 === AI ? void 0 : AI.getAttribute(pL)) || "row" === XI ? XI : null !== XI && void 0 !== XI && /^\d+$/.test(XI) ? Number(XI) : null
     }
 
-    function PL(FF) {
-      const LF = new AbortController;
-      window.addEventListener("click", (yF => {
-        yF.target instanceof Node && FF.contains(yF.target) && (yF.preventDefault(), yF.stopPropagation()), LF.abort()
+    function nL(II) {
+      const LI = new AbortController;
+      window.addEventListener("click", (eI => {
+        eI.target instanceof Node && II.contains(eI.target) && (eI.preventDefault(), eI.stopPropagation()), LI.abort()
       }), {
         capture: !0,
-        signal: LF.signal
+        signal: LI.signal
       }), setTimeout((() => {
-        LF.abort()
-      }), tL)
+        LI.abort()
+      }), WL)
     }
 
-    function nL(FF, LF, yF, EF, VF, UF, ZF) {
-      let pF, uF = ML,
-        HF = 0,
-        NF = 0,
-        rF = null,
-        AF = {
-          x: FF.clientX,
-          y: FF.clientY
+    function DL(II, LI, eI, AI, XI, aI, KI) {
+      let SI, fI = zL,
+        GI = 0,
+        uI = 0,
+        yI = null,
+        TI = {
+          x: II.clientX,
+          y: II.clientY
         },
-        CF = !1,
-        JF = !1;
-      const GF = new AbortController,
-        eF = FF.target instanceof Node && FF.target !== LF ? FF.target : null;
-      null === eF || void 0 === eF || eF.addEventListener("touchmove", VF, {
+        HI = !1,
+        vI = !1;
+      const cI = new AbortController,
+        JI = II.target instanceof Node && II.target !== LI ? II.target : null;
+      null === JI || void 0 === JI || JI.addEventListener("touchmove", XI, {
         passive: !1,
-        signal: GF.signal
+        signal: cI.signal
       });
-      const bF = () => {
-          if (null === rF) return null;
-          const FF = (LF = AF.x, yF = AF.y, EF = rF.height, {
-            x: LF,
-            y: yF - GL - EF / 2
+      const BI = () => {
+          if (null === yI) return null;
+          const II = (LI = TI.x, eI = TI.y, AI = yI.height, {
+            x: LI,
+            y: eI - cL - AI / 2
           });
-          var LF, yF, EF;
-          rF.moveTo(FF.x, FF.y);
-          const VF = kL(FF.x, FF.y);
-          return JF = "number" === typeof VF || "row" === VF, "row" === VF ? null : VF
+          var LI, eI, AI;
+          yI.moveTo(II.x, II.y);
+          const XI = lL(II.x, II.y);
+          return vI = "number" === typeof XI || "row" === XI, "row" === XI ? null : XI
         },
-        vF = (FF, LF) => {
-          AF = {
-            x: FF,
-            y: LF
-          }, UF().over(yF, bF())
+        hI = (II, LI) => {
+          TI = {
+            x: II,
+            y: LI
+          }, aI().over(eI, BI())
         },
-        QF = FF => {
-          const LF = FF - NF;
-          if (NF = FF, HF = requestAnimationFrame(QF), null === EF || !CF || JF) return;
-          const yF = EF.getBoundingClientRect(),
-            VF = EF.scrollTop;
-          EF.scrollTop += function(FF, LF, yF, EF) {
-            const VF = Math.min(eL, (yF - LF) / 3);
-            if (VF <= 0) return 0;
-            const UF = FF < LF + VF ? -(LF + VF - FF) : FF > yF - VF ? FF - (yF - VF) : 0;
-            if (0 === UF) return 0;
-            const ZF = Math.ceil(bL * Math.min(EF, vL) * Math.min(1, Math.abs(UF) / VF));
-            return Math.sign(UF) * ZF
-          }(AF.y, yF.top, yF.bottom, LF), EF.scrollTop !== VF && vF(AF.x, AF.y)
+        pI = II => {
+          const LI = II - uI;
+          if (uI = II, GI = requestAnimationFrame(pI), null === AI || !HI || vI) return;
+          const eI = AI.getBoundingClientRect(),
+            XI = AI.scrollTop;
+          AI.scrollTop += function(II, LI, eI, AI) {
+            const XI = Math.min(JL, (eI - LI) / 3);
+            if (XI <= 0) return 0;
+            const aI = II < LI + XI ? -(LI + XI - II) : II > eI - XI ? II - (eI - XI) : 0;
+            if (0 === aI) return 0;
+            const KI = Math.ceil(BL * Math.min(AI, hL) * Math.min(1, Math.abs(aI) / XI));
+            return Math.sign(aI) * KI
+          }(TI.y, eI.top, eI.bottom, LI), AI.scrollTop !== XI && hI(TI.x, TI.y)
         },
-        MF = FF => {
-          var yF;
-          clearTimeout(pF), cancelAnimationFrame(HF), GF.abort(), null === (yF = rF) || void 0 === yF || yF.remove(), rF = null, FF && PL(LF), ZF()
+        zI = II => {
+          var eI;
+          clearTimeout(SI), cancelAnimationFrame(GI), cI.abort(), null === (eI = yI) || void 0 === eI || eI.remove(), yI = null, II && nL(LI), KI()
         },
-        wF = FF => {
-          switch (FF.type) {
+        dI = II => {
+          switch (II.type) {
             case "none":
               return;
             case "wait":
-              return void(pF = setTimeout((() => {
-                aF({
+              return void(SI = setTimeout((() => {
+                CI({
                   type: "hold"
                 })
-              }), CL));
+              }), HL));
             case "release":
-              return void MF(!1);
+              return void zI(!1);
             case "pickUp":
-              return fL.g.play("badgePickedUp"), rF = function(FF) {
-                var LF, yF;
-                const EF = null !== (LF = FF.querySelector(".AchievementIcon")) && void 0 !== LF ? LF : FF,
-                  VF = document.createElement("div");
-                VF.className = "AchievementShowcaseTouchDragBadge", VF.style.fontSize = getComputedStyle(FF).fontSize, VF.append(EF.cloneNode(!0)), (null !== (yF = FF.closest(".AchievementCabinetView")) && void 0 !== yF ? yF : document.body).append(VF);
-                const UF = VF.getBoundingClientRect();
+              return sL.h.play("badgePickedUp"), yI = function(II) {
+                var LI, eI;
+                const AI = null !== (LI = II.querySelector(".AchievementIcon")) && void 0 !== LI ? LI : II,
+                  XI = document.createElement("div");
+                XI.className = "AchievementShowcaseTouchDragBadge", XI.style.fontSize = getComputedStyle(II).fontSize, XI.append(AI.cloneNode(!0)), (null !== (eI = II.closest(".AchievementCabinetView")) && void 0 !== eI ? eI : document.body).append(XI);
+                const aI = XI.getBoundingClientRect();
                 return {
-                  height: UF.height,
-                  moveTo: (FF, LF) => {
-                    VF.style.transform = `translate(${FF-UF.left-UF.width/2}px, ${LF-UF.top-UF.height/2}px)`
+                  height: aI.height,
+                  moveTo: (II, LI) => {
+                    XI.style.transform = `translate(${II-aI.left-aI.width/2}px, ${LI-aI.top-aI.height/2}px)`
                   },
                   remove: () => {
-                    VF.remove()
+                    XI.remove()
                   }
                 }
-              }(LF), UF().pickUp(yF), vF(FF.x, FF.y), void(HF = requestAnimationFrame((FF => {
-                NF = FF, QF(FF)
+              }(LI), aI().pickUp(eI), hI(II.x, II.y), void(GI = requestAnimationFrame((II => {
+                uI = II, pI(II)
               })));
             case "drag":
-              return CF = FF.moved, void vF(FF.x, FF.y);
+              return HI = II.moved, void hI(II.x, II.y);
             case "drop": {
-              AF = {
-                x: FF.x,
-                y: FF.y
+              TI = {
+                x: II.x,
+                y: II.y
               };
-              const LF = bF();
-              return MF(!0), void UF().drop(yF, LF)
+              const LI = BI();
+              return zI(!0), void aI().drop(eI, LI)
             }
             case "cancel":
-              return MF(!0), void UF().cancel();
+              return zI(!0), void aI().cancel();
             case "tap":
-              return MF(!1), UF().cancel(), LF.click(), void PL(LF)
+              return zI(!1), aI().cancel(), LI.click(), void nL(LI)
           }
         },
-        aF = FF => {
-          const LF = function(FF, LF) {
-            switch (LF.type) {
+        CI = II => {
+          const LI = function(II, LI) {
+            switch (LI.type) {
               case "press": {
-                if ("idle" !== FF.phase) return aL(FF, wL);
+                if ("idle" !== II.phase) return CL(II, dL);
                 const {
-                  pointerId: yF,
-                  x: EF,
-                  y: VF
-                } = LF;
-                return aL({
+                  pointerId: eI,
+                  x: AI,
+                  y: XI
+                } = LI;
+                return CL({
                   phase: "pending",
-                  pointerId: yF,
-                  startX: EF,
-                  startY: VF,
-                  x: EF,
-                  y: VF
+                  pointerId: eI,
+                  startX: AI,
+                  startY: XI,
+                  x: AI,
+                  y: XI
                 }, {
                   type: "wait"
                 })
               }
               case "pointerDown":
-                return "idle" === FF.phase || LF.pointerId === FF.pointerId ? aL(FF, wL) : RL(FF);
+                return "idle" === II.phase || LI.pointerId === II.pointerId ? CL(II, dL) : wL(II);
               case "move": {
-                if ("idle" === FF.phase || LF.pointerId !== FF.pointerId) return aL(FF, wL);
+                if ("idle" === II.phase || LI.pointerId !== II.pointerId) return CL(II, dL);
                 const {
-                  x: yF,
-                  y: EF
-                } = LF;
-                if ("pending" === FF.phase) return qL(FF, yF, EF) ? RL(FF) : aL({
-                  ...FF,
-                  x: yF,
-                  y: EF
-                }, wL);
-                const VF = FF.moved || qL(FF, yF, EF);
-                return aL({
-                  ...FF,
-                  moved: VF
+                  x: eI,
+                  y: AI
+                } = LI;
+                if ("pending" === II.phase) return mL(II, eI, AI) ? wL(II) : CL({
+                  ...II,
+                  x: eI,
+                  y: AI
+                }, dL);
+                const XI = II.moved || mL(II, eI, AI);
+                return CL({
+                  ...II,
+                  moved: XI
                 }, {
                   type: "drag",
-                  x: yF,
-                  y: EF,
-                  moved: VF
+                  x: eI,
+                  y: AI,
+                  moved: XI
                 })
               }
               case "hold":
-                return "pending" !== FF.phase ? aL(FF, wL) : aL({
+                return "pending" !== II.phase ? CL(II, dL) : CL({
                   phase: "dragging",
-                  pointerId: FF.pointerId,
-                  startX: FF.startX,
-                  startY: FF.startY,
+                  pointerId: II.pointerId,
+                  startX: II.startX,
+                  startY: II.startY,
                   moved: !1
                 }, {
                   type: "pickUp",
-                  x: FF.x,
-                  y: FF.y
+                  x: II.x,
+                  y: II.y
                 });
               case "up":
-                return "idle" === FF.phase || LF.pointerId !== FF.pointerId ? aL(FF, wL) : "pending" === FF.phase ? aL(ML, {
+                return "idle" === II.phase || LI.pointerId !== II.pointerId ? CL(II, dL) : "pending" === II.phase ? CL(zL, {
                   type: "release"
-                }) : aL(ML, FF.moved || qL(FF, LF.x, LF.y) ? {
+                }) : CL(zL, II.moved || mL(II, LI.x, LI.y) ? {
                   type: "drop",
-                  x: LF.x,
-                  y: LF.y
+                  x: LI.x,
+                  y: LI.y
                 } : {
                   type: "tap"
                 });
               case "cancel":
-                return "idle" === FF.phase || void 0 !== LF.pointerId && LF.pointerId !== FF.pointerId ? aL(FF, wL) : RL(FF)
+                return "idle" === II.phase || void 0 !== LI.pointerId && LI.pointerId !== II.pointerId ? CL(II, dL) : wL(II)
             }
-          }(uF, FF);
-          uF = LF.state, wF(LF.effect)
+          }(fI, II);
+          fI = LI.state, dI(LI.effect)
         },
         {
-          signal: RF
-        } = GF;
-      return window.addEventListener("pointerdown", (FF => {
-        aF({
+          signal: wI
+        } = cI;
+      return window.addEventListener("pointerdown", (II => {
+        CI({
           type: "pointerDown",
-          pointerId: FF.pointerId
+          pointerId: II.pointerId
         })
       }), {
         capture: !0,
-        signal: RF
-      }), window.addEventListener("pointermove", (FF => {
-        aF({
+        signal: wI
+      }), window.addEventListener("pointermove", (II => {
+        CI({
           type: "move",
-          pointerId: FF.pointerId,
-          x: FF.clientX,
-          y: FF.clientY
+          pointerId: II.pointerId,
+          x: II.clientX,
+          y: II.clientY
         })
       }), {
-        signal: RF
-      }), window.addEventListener("pointerup", (FF => {
-        aF({
+        signal: wI
+      }), window.addEventListener("pointerup", (II => {
+        CI({
           type: "up",
-          pointerId: FF.pointerId,
-          x: FF.clientX,
-          y: FF.clientY
+          pointerId: II.pointerId,
+          x: II.clientX,
+          y: II.clientY
         })
       }), {
-        signal: RF
-      }), window.addEventListener("pointercancel", (FF => {
-        aF({
+        signal: wI
+      }), window.addEventListener("pointercancel", (II => {
+        CI({
           type: "cancel",
-          pointerId: FF.pointerId
+          pointerId: II.pointerId
         })
       }), {
-        signal: RF
-      }), window.addEventListener("contextmenu", (FF => {
-        FF.preventDefault()
+        signal: wI
+      }), window.addEventListener("contextmenu", (II => {
+        II.preventDefault()
       }), {
         capture: !0,
-        signal: RF
+        signal: wI
       }), window.addEventListener("visibilitychange", (() => {
-        document.hidden && aF({
+        document.hidden && CI({
           type: "cancel"
         })
       }), {
-        signal: RF
+        signal: wI
       }), window.addEventListener("blur", (() => {
-        aF({
+        CI({
           type: "cancel"
         })
       }), {
-        signal: RF
-      }), aF({
+        signal: wI
+      }), CI({
         type: "press",
-        pointerId: FF.pointerId,
-        x: FF.clientX,
-        y: FF.clientY
+        pointerId: II.pointerId,
+        x: II.clientX,
+        y: II.clientY
       }), {
-        dispatch: aF,
-        dragging: () => "dragging" === uF.phase
+        dispatch: CI,
+        dragging: () => "dragging" === fI.phase
       }
     }
 
-    function IL(FF, LF, yF) {
-      const [VF, UF] = (0, EF.useState)(null), [ZF, pF] = (0, EF.useState)(null), [uF, HF] = (0, EF.useState)((() => window.matchMedia("(pointer: fine)").matches)), NF = (0, EF.useRef)(void 0), rF = (0, EF.useCallback)((() => {
-        clearTimeout(NF.current), UF(null), pF(null)
-      }), []), AF = function(FF, LF) {
-        const yF = (0, EF.useRef)(LF);
-        yF.current = LF;
-        const VF = (0, EF.useRef)(null),
-          UF = (0, EF.useCallback)((() => {
-            var FF;
-            null === (FF = VF.current) || void 0 === FF || FF.dispatch({
+    function OL(II, LI, eI) {
+      const [XI, aI] = (0, AI.useState)(null), [KI, SI] = (0, AI.useState)(null), [fI, GI] = (0, AI.useState)((() => window.matchMedia("(pointer: fine)").matches)), uI = (0, AI.useRef)(void 0), yI = (0, AI.useCallback)((() => {
+        clearTimeout(uI.current), aI(null), SI(null)
+      }), []), TI = function(II, LI) {
+        const eI = (0, AI.useRef)(LI);
+        eI.current = LI;
+        const XI = (0, AI.useRef)(null),
+          aI = (0, AI.useCallback)((() => {
+            var II;
+            null === (II = XI.current) || void 0 === II || II.dispatch({
               type: "cancel"
             })
           }), []);
-        (0, EF.useEffect)((() => UF), [UF]);
-        const ZF = (0, EF.useRef)({
+        (0, AI.useEffect)((() => aI), [aI]);
+        const KI = (0, AI.useRef)({
           swiped: !1,
           lastScrollAt: -1 / 0
         });
-        (0, EF.useEffect)((() => {
-          const LF = FF.current;
-          if (null === LF) return;
-          const yF = new AbortController,
+        (0, AI.useEffect)((() => {
+          const LI = II.current;
+          if (null === LI) return;
+          const eI = new AbortController,
             {
-              signal: EF
-            } = yF;
-          return LF.addEventListener("scroll", (() => {
-            ZF.current.lastScrollAt = performance.now()
+              signal: AI
+            } = eI;
+          return LI.addEventListener("scroll", (() => {
+            KI.current.lastScrollAt = performance.now()
           }), {
             passive: !0,
-            signal: EF
-          }), LF.addEventListener("pointercancel", (() => {
-            ZF.current.swiped = !0
+            signal: AI
+          }), LI.addEventListener("pointercancel", (() => {
+            KI.current.swiped = !0
           }), {
-            signal: EF
+            signal: AI
           }), window.addEventListener("pointerup", (() => {
-            ZF.current.swiped = !1
+            KI.current.swiped = !1
           }), {
-            signal: EF
+            signal: AI
           }), () => {
-            yF.abort()
+            eI.abort()
           }
-        }), [FF]);
-        const pF = (0, EF.useCallback)((FF => {
-            var LF;
-            null !== (LF = VF.current) && void 0 !== LF && LF.dragging() && FF.cancelable && FF.preventDefault()
+        }), [II]);
+        const SI = (0, AI.useCallback)((II => {
+            var LI;
+            null !== (LI = XI.current) && void 0 !== LI && LI.dragging() && II.cancelable && II.preventDefault()
           }), []),
-          uF = (0, EF.useCallback)((FF => {
-            null === FF || void 0 === FF || FF.addEventListener("touchmove", pF, {
+          fI = (0, AI.useCallback)((II => {
+            null === II || void 0 === II || II.addEventListener("touchmove", SI, {
               passive: !1
             })
-          }), [pF]);
+          }), [SI]);
         return {
-          press: (0, EF.useCallback)(((LF, EF, UF) => {
-            if (!LF.isPrimary || null !== VF.current) return;
-            if (ZF.current.swiped && performance.now() - ZF.current.lastScrollAt < XL) return;
-            const uF = nL(LF, EF, UF, FF.current, pF, (() => yF.current), (() => {
-              VF.current === uF && (VF.current = null)
+          press: (0, AI.useCallback)(((LI, AI, aI) => {
+            if (!LI.isPrimary || null !== XI.current) return;
+            if (KI.current.swiped && performance.now() - KI.current.lastScrollAt < FL) return;
+            const fI = DL(LI, AI, aI, II.current, SI, (() => eI.current), (() => {
+              XI.current === fI && (XI.current = null)
             }));
-            VF.current = uF
-          }), [FF, pF]),
-          cancel: UF,
-          scrollBlocker: uF
+            XI.current = fI
+          }), [II, SI]),
+          cancel: aI,
+          scrollBlocker: fI
         }
-      }(yF, {
-        pickUp: UF,
-        over: (LF, yF) => {
-          pF(null !== yF && null !== AL(FF, LF, yF) ? yF : null)
+      }(eI, {
+        pickUp: aI,
+        over: (LI, eI) => {
+          SI(null !== eI && null !== TL(II, LI, eI) ? eI : null)
         },
-        drop: (yF, EF) => {
-          const VF = null === EF ? null : AL(FF, yF, EF);
-          rF(), null !== VF && (null === LF || void 0 === LF || LF(VF))
+        drop: (eI, AI) => {
+          const XI = null === AI ? null : TL(II, eI, AI);
+          yI(), null !== XI && (null === LI || void 0 === LI || LI(XI))
         },
-        cancel: rF
-      }), CF = FF.join("\n"), {
-        cancel: JF
-      } = AF;
-      (0, EF.useEffect)((() => {
-        JF(), clearTimeout(NF.current), UF(null), pF(null)
-      }), [CF, JF]);
-      const GF = LF => null === VF ? null : AL(FF, VF, LF),
-        eF = FF => ({
-          [QL]: gL(FF),
-          onDragOver: LF => {
-            LF.currentTarget.contains(LF.target) && (LF.stopPropagation(), null !== GF(FF) ? (LF.preventDefault(), LF.dataTransfer.dropEffect = "move", pF(FF)) : pF(null))
+        cancel: yI
+      }), HI = II.join("\n"), {
+        cancel: vI
+      } = TI;
+      (0, AI.useEffect)((() => {
+        vI(), clearTimeout(uI.current), aI(null), SI(null)
+      }), [HI, vI]);
+      const cI = LI => null === XI ? null : TL(II, XI, LI),
+        JI = II => ({
+          [pL]: UL(II),
+          onDragOver: LI => {
+            LI.currentTarget.contains(LI.target) && (LI.stopPropagation(), null !== cI(II) ? (LI.preventDefault(), LI.dataTransfer.dropEffect = "move", SI(II)) : SI(null))
           },
-          onDragLeave: LF => {
-            (function(FF) {
+          onDragLeave: LI => {
+            (function(II) {
               const {
-                relatedTarget: LF,
-                currentTarget: yF,
-                clientX: EF,
-                clientY: VF
-              } = FF;
-              if (LF instanceof Node) return !yF.contains(LF);
-              const UF = yF.getBoundingClientRect();
-              return EF < UF.left || EF >= UF.right || VF < UF.top || VF >= UF.bottom
-            })(LF) && pF((LF => LF === FF ? null : LF))
+                relatedTarget: LI,
+                currentTarget: eI,
+                clientX: AI,
+                clientY: XI
+              } = II;
+              if (LI instanceof Node) return !eI.contains(LI);
+              const aI = eI.getBoundingClientRect();
+              return AI < aI.left || AI >= aI.right || XI < aI.top || XI >= aI.bottom
+            })(LI) && SI((LI => LI === II ? null : LI))
           },
-          onDrop: yF => {
-            yF.preventDefault(), yF.stopPropagation();
-            const EF = GF(FF);
-            rF(), null !== EF && (null === LF || void 0 === LF || LF(EF))
+          onDrop: eI => {
+            eI.preventDefault(), eI.stopPropagation();
+            const AI = cI(II);
+            yI(), null !== AI && (null === LI || void 0 === LI || LI(AI))
           }
         }),
         {
-          press: bF,
-          scrollBlocker: vF
-        } = AF,
-        QF = (0, EF.useCallback)((FF => ({
-          ref: vF,
-          draggable: uF,
-          onPointerDown: LF => {
-            HF("mouse" === LF.pointerType), "mouse" !== LF.pointerType && bF(LF.nativeEvent, LF.currentTarget, FF)
+          press: BI,
+          scrollBlocker: hI
+        } = TI,
+        pI = (0, AI.useCallback)((II => ({
+          ref: hI,
+          draggable: fI,
+          onPointerDown: LI => {
+            GI("mouse" === LI.pointerType), "mouse" !== LI.pointerType && BI(LI.nativeEvent, LI.currentTarget, II)
           },
-          onDragStart: LF => {
-            ! function(FF) {
-              FF.dataTransfer.effectAllowed = "move", FF.dataTransfer.setData("text/plain", "")
-            }(LF), clearTimeout(NF.current), NF.current = setTimeout((() => {
-              UF(FF)
+          onDragStart: LI => {
+            ! function(II) {
+              II.dataTransfer.effectAllowed = "move", II.dataTransfer.setData("text/plain", "")
+            }(LI), clearTimeout(uI.current), uI.current = setTimeout((() => {
+              aI(II)
             }))
           },
-          onDragEnd: rF
-        })), [vF, uF, bF, rF]),
-        MF = (0, EF.useMemo)((() => {
-          const FF = new WeakMap;
-          return LF => {
-            let yF = FF.get(LF);
-            return void 0 === yF && (yF = QF({
+          onDragEnd: yI
+        })), [hI, fI, BI, yI]),
+        zI = (0, AI.useMemo)((() => {
+          const II = new WeakMap;
+          return LI => {
+            let eI = II.get(LI);
+            return void 0 === eI && (eI = pI({
               from: "shelf",
-              badge: LF
-            }), FF.set(LF, yF)), yF
+              badge: LI
+            }), II.set(LI, eI)), eI
           }
-        }), [QF]);
+        }), [pI]);
       return {
-        shelfBadge: FF => null !== LF && null !== FF.face.unlockedAt ? MF(FF) : void 0,
-        slot: (FF, yF) => ({
-          props: null === LF ? {} : {
-            ...yF ? QF({
+        shelfBadge: II => null !== LI && null !== II.face.unlockedAt ? zI(II) : void 0,
+        slot: (II, eI) => ({
+          props: null === LI ? {} : {
+            ...eI ? pI({
               from: "showcase",
-              index: FF
+              index: II
             }) : {},
-            ...eF(FF)
+            ...JI(II)
           },
-          dragged: "showcase" === (null === VF || void 0 === VF ? void 0 : VF.from) && VF.index === FF,
-          target: null !== GF(FF),
-          over: ZF === FF
+          dragged: "showcase" === (null === XI || void 0 === XI ? void 0 : XI.from) && XI.index === II,
+          target: null !== cI(II),
+          over: KI === II
         }),
-        row: () => null === LF ? {} : {
-          [QL]: gL("row"),
-          onDragOver: FF => {
-            FF.stopPropagation(), pF(null)
+        row: () => null === LI ? {} : {
+          [pL]: UL("row"),
+          onDragOver: II => {
+            II.stopPropagation(), SI(null)
           },
-          onDrop: FF => {
-            FF.stopPropagation()
+          onDrop: II => {
+            II.stopPropagation()
           }
         },
-        off: () => null === LF ? {} : eF("off")
+        off: () => null === LI ? {} : JI("off")
       }
     }
-    const DL = "(max-width: 600px), (orientation: portrait) and (max-width: 700px)",
-      WL = .6,
-      KL = 120,
-      cL = "creatorGames";
+    const ML = "(max-width: 600px), (orientation: portrait) and (max-width: 700px)",
+      NL = .6,
+      ZL = 120,
+      jL = "creatorGames";
 
-    function mL(FF, LF) {
-      return LF.offsetHeight + (parseFloat(getComputedStyle(FF).rowGap) || 0)
+    function QL(II, LI) {
+      return LI.offsetHeight + (parseFloat(getComputedStyle(II).rowGap) || 0)
     }
 
-    function hL(FF) {
+    function iL(II) {
       let {
-        snapshot: LF,
-        context: yF,
-        openOnKey: UF = null,
-        tabsInMenuBar: JF
-      } = FF;
+        snapshot: LI,
+        context: eI,
+        openOnKey: aI = null,
+        tabsInMenuBar: vI
+      } = II;
       const {
-        t: GF
-      } = (0, HF.H)(), [eF, bF] = (0, EF.useState)(null), vF = (0, EF.useRef)(null), QF = (0, EF.useRef)(null), MF = (0, EF.useRef)(null), wF = (0, EF.useRef)(null), aF = (0, EF.useRef)(null), RF = (0, EF.useRef)(null), qF = (0, WF.x)(LF.shown.sets), gF = (0, EF.useMemo)((() => (0, CF.l)(LF, qF)), [LF, qF]), fF = gF.map((FF => FF.scope)).join(), tF = void 0 === LF.otherPlayer || null !== yF.saveShowcase, kF = function(FF, LF) {
-        const [yF, VF] = (0, EF.useState)(null), UF = LF && !1 !== yF, {
-          cabinet: ZF,
-          column: pF,
-          showcase: uF,
-          shelves: HF
-        } = FF;
-        (0, EF.useLayoutEffect)((() => {
-          const FF = ZF.current,
-            LF = pF.current,
-            yF = uF.current;
-          if (null === FF || null === LF || null === yF) return;
-          const EF = () => {
-            const EF = window.matchMedia(DL).matches ? FF.clientHeight * WL : 0;
-            VF(LF.clientHeight - EF - mL(LF, yF) >= KL)
+        t: cI
+      } = (0, GI.C)(), [JI, BI] = (0, AI.useState)(null), hI = (0, AI.useRef)(null), pI = (0, AI.useRef)(null), zI = (0, AI.useRef)(null), dI = (0, AI.useRef)(null), CI = (0, AI.useRef)(null), wI = (0, AI.useRef)(null), mI = (0, NI.r)(LI.shown.sets), UI = (0, AI.useMemo)((() => (0, HI.n)(LI, mI)), [LI, mI]), sI = UI.map((II => II.scope)).join(), WI = void 0 === LI.otherPlayer || null !== eI.saveShowcase, lI = function(II, LI) {
+        const [eI, XI] = (0, AI.useState)(null), aI = LI && !1 !== eI, {
+          cabinet: KI,
+          column: SI,
+          showcase: fI,
+          shelves: GI
+        } = II;
+        (0, AI.useLayoutEffect)((() => {
+          const II = KI.current,
+            LI = SI.current,
+            eI = fI.current;
+          if (null === II || null === LI || null === eI) return;
+          const AI = () => {
+            const AI = window.matchMedia(ML).matches ? II.clientHeight * NL : 0;
+            XI(LI.clientHeight - AI - QL(LI, eI) >= ZL)
           };
-          EF();
-          const UF = new ResizeObserver(EF);
-          return UF.observe(LF), UF.observe(yF), () => {
-            UF.disconnect()
+          AI();
+          const aI = new ResizeObserver(AI);
+          return aI.observe(LI), aI.observe(eI), () => {
+            aI.disconnect()
           }
-        }), [ZF, pF, uF, UF]);
-        const NF = (0, EF.useRef)(null);
-        return (0, EF.useLayoutEffect)((() => {
-          if (null === yF) return;
-          const FF = NF.current;
-          if (NF.current = UF, !1 !== FF || !UF) return;
-          const LF = pF.current,
-            EF = uF.current,
-            VF = HF.current,
-            ZF = null === VF || void 0 === VF ? void 0 : VF.querySelector(".AchievementCabinetBadge.Picked");
-          if (LF && EF && VF && ZF) {
-            const FF = ZF.getBoundingClientRect(),
-              yF = VF.getBoundingClientRect().top - FF.top;
-            yF > 0 && yF < mL(LF, EF) + FF.height && (VF.scrollTop -= yF)
+        }), [KI, SI, fI, aI]);
+        const uI = (0, AI.useRef)(null);
+        return (0, AI.useLayoutEffect)((() => {
+          if (null === eI) return;
+          const II = uI.current;
+          if (uI.current = aI, !1 !== II || !aI) return;
+          const LI = SI.current,
+            AI = fI.current,
+            XI = GI.current,
+            KI = null === XI || void 0 === XI ? void 0 : XI.querySelector(".AchievementCabinetBadge.Picked");
+          if (LI && AI && XI && KI) {
+            const II = KI.getBoundingClientRect(),
+              eI = XI.getBoundingClientRect().top - II.top;
+            eI > 0 && eI < QL(LI, AI) + II.height && (XI.scrollTop -= eI)
           }
-        }), [pF, uF, HF, UF, yF]), UF
+        }), [SI, fI, GI, aI, eI]), aI
       }({
-        cabinet: aF,
-        column: MF,
-        showcase: wF,
-        shelves: vF
-      }, tF && LF.showcase.length > 0), PF = (0, EF.useMemo)((() => (0, WF.l)(LF, qF)), [LF, qF]), {
-        after: nF
-      } = (0, rF.d)(vF, "y", `${fF}|${kF}|${PF.length>0}`), {
-        saveShowcase: IF
-      } = yF, cF = (0, KF.d)(), mF = IL(LF.showcase, IF && !cF ? FF => {
-        IF(FF).catch((FF => {
-          console.warn("Couldn't save the achievement showcase", FF)
+        cabinet: CI,
+        column: zI,
+        showcase: dI,
+        shelves: hI
+      }, WI && LI.showcase.length > 0), nI = (0, AI.useMemo)((() => (0, NI.h)(LI, mI)), [LI, mI]), {
+        after: DI
+      } = (0, yI.g)(hI, "y", `${sI}|${lI}|${nI.length>0}`), {
+        saveShowcase: OI
+      } = eI, jI = (0, ZI.e)(), QI = OL(LI.showcase, OI && !jI ? II => {
+        OI(II).catch((II => {
+          console.warn("Couldn't save the achievement showcase", II)
         }))
-      } : null, vF), zF = (0, EF.useMemo)((() => gF.map((FF => ({
-        set: FF,
-        badges: (0, CF.w)(LF, FF, qF),
-        summary: (0, xF.v)(LF, FF, qF),
-        retiresAtMs: (0, WF.u)(FF)
-      })))), [LF, gF, qF]), oF = (0, EF.useMemo)((() => [...zF, ...PF].flatMap((FF => FF.badges))), [zF, PF]), [sF] = (0, EF.useState)((() => null !== UF && (0, CF.f)(oF, UF) ? UF : null)), [SF, lF] = (0, EF.useState)((() => {
-        const FF = null === sF ? null : (0, CF.f)(oF, sF);
-        return null === sF || null === FF || FF.face.key === sF ? null : {
-          badgeKey: FF.key,
-          tierKey: sF
+      } : null, hI), VI = (0, AI.useMemo)((() => UI.map((II => ({
+        set: II,
+        badges: (0, HI.y)(LI, II, mI),
+        summary: (0, PI.r)(LI, II, mI),
+        retiresAtMs: (0, NI.n)(II)
+      })))), [LI, UI, mI]), xI = (0, AI.useMemo)((() => [...VI, ...nI].flatMap((II => II.badges))), [VI, nI]), [YI] = (0, AI.useState)((() => null !== aI && (0, HI.f)(xI, aI) ? aI : null)), [rI, RI] = (0, AI.useState)((() => {
+        const II = null === YI ? null : (0, HI.f)(xI, YI);
+        return null === YI || null === II || II.face.key === YI ? null : {
+          badgeKey: II.key,
+          tierKey: YI
         }
-      })), [OF, jF] = (0, EF.useState)(null !== sF), [YF, FL] = (0, EF.useState)((() => ({
-        withRecord: LF.hasRecord,
-        key: null !== sF && void 0 !== sF ? sF : (0, CF.q)(LF, zF[0].badges)
+      })), [qI, tI] = (0, AI.useState)(null !== YI), [gI, IL] = (0, AI.useState)((() => ({
+        withRecord: LI.hasRecord,
+        key: null !== YI && void 0 !== YI ? YI : (0, HI.u)(LI, VI[0].badges)
       })));
-      !YF.withRecord && LF.hasRecord && FL({
+      !gI.withRecord && LI.hasRecord && IL({
         withRecord: !0,
-        key: null !== sF && void 0 !== sF ? sF : (0, CF.q)(LF, zF[0].badges)
-      }), (0, EF.useEffect)((() => {
-        if (null === sF) return;
-        const FF = requestAnimationFrame((() => {
-          var FF;
-          const LF = null === (FF = vF.current) || void 0 === FF ? void 0 : FF.querySelector(".AchievementCabinetBadge.Picked");
-          null === LF || void 0 === LF || LF.scrollIntoView({
-            block: window.matchMedia(DL).matches ? "start" : "nearest"
+        key: null !== YI && void 0 !== YI ? YI : (0, HI.u)(LI, VI[0].badges)
+      }), (0, AI.useEffect)((() => {
+        if (null === YI) return;
+        const II = requestAnimationFrame((() => {
+          var II;
+          const LI = null === (II = hI.current) || void 0 === II ? void 0 : II.querySelector(".AchievementCabinetBadge.Picked");
+          null === LI || void 0 === LI || LI.scrollIntoView({
+            block: window.matchMedia(ML).matches ? "start" : "nearest"
           })
         }));
         return () => {
-          cancelAnimationFrame(FF)
+          cancelAnimationFrame(II)
         }
       }), []);
-      const yL = NL(vF, QF, DL),
-        VL = yL.release,
-        UL = null !== eF && void 0 !== eF ? eF : YF.key,
-        ZL = null === UL ? null : (0, CF.f)(oF, UL),
-        pL = (0, EF.useCallback)(((FF, LF) => {
-          VL(), bF(FF), lF(null), jF(!0), null !== LF && window.matchMedia(DL).matches && requestAnimationFrame((() => {
-            LF.scrollIntoView({
+      const eL = uL(hI, pI, ML),
+        XL = eL.release,
+        aL = null !== JI && void 0 !== JI ? JI : gI.key,
+        KL = null === aL ? null : (0, HI.f)(xI, aL),
+        SL = (0, AI.useCallback)(((II, LI) => {
+          XL(), BI(II), RI(null), tI(!0), null !== LI && window.matchMedia(ML).matches && requestAnimationFrame((() => {
+            LI.scrollIntoView({
               block: "start",
               behavior: "smooth"
             })
           }))
-        }), [VL]),
-        uL = zF.map((FF => {
+        }), [XL]),
+        fL = VI.map((II => {
           let {
-            set: LF,
-            summary: yF
-          } = FF;
+            set: LI,
+            summary: eI
+          } = II;
           return {
-            value: LF.scope,
-            icon: yF.mastered ? "crown" : LF.scope === pF.pb ? "user" : "gamepad",
-            label: (0, hF.B)(GF, LF.scope)
+            value: LI.scope,
+            icon: eI.mastered ? "crown" : LI.scope === SI.eb ? "user" : "gamepad",
+            label: (0, iI.x)(cI, LI.scope)
           }
         }));
-      (0, EL.h)(LF).length > 0 && uL.push({
-        value: cL,
+      (0, AL.g)(LI).length > 0 && fL.push({
+        value: jL,
         icon: "hammer",
-        label: GF("achievements:creatorGames")
+        label: cI("achievements:creatorGames")
       });
-      const HL = (0, AF.b)({
-          pages: uL.map((FF => FF.value)),
-          bodyRef: vF,
-          innerRef: QF,
-          tabsRef: RF,
-          mountedCount: uL.length,
+      const GL = (0, TI.e)({
+          pages: fL.map((II => II.value)),
+          bodyRef: hI,
+          innerRef: pI,
+          tabsRef: wI,
+          mountedCount: fL.length,
           lastMounted: null
         }),
-        rL = FF => {
-          if (FF !== cL) {
-            var LF, yF;
-            const EF = zF.find((LF => LF.set.scope === FF)).badges,
-              VF = null !== (LF = (0, CF.p)(EF)) && void 0 !== LF ? LF : null === (yF = EF[0]) || void 0 === yF ? void 0 : yF.key;
-            VF && (bF(VF), lF(null))
+        yL = II => {
+          if (II !== jL) {
+            var LI, eI;
+            const AI = VI.find((LI => LI.set.scope === II)).badges,
+              XI = null !== (LI = (0, HI.r)(AI)) && void 0 !== LI ? LI : null === (eI = AI[0]) || void 0 === eI ? void 0 : eI.key;
+            XI && (BI(XI), RI(null))
           }
-          VL(), (0, VF.flushSync)((() => {
-            jF(!1)
-          })), HL.jumpTo(FF)
+          XL(), (0, XI.flushSync)((() => {
+            tI(!1)
+          })), GL.jumpTo(II)
         },
-        AL = tF && (0, XF.jsxs)("div", {
-          ...mF.row(),
-          ref: wF,
+        TL = WI && (0, FI.jsxs)("div", {
+          ...QI.row(),
+          ref: dI,
           className: "AchievementCabinetShowcase",
           children: [Array.from({
-            length: uF.g
-          }, ((FF, yF) => {
-            const EF = yF < LF.showcase.length ? (0, xF.h)(LF, LF.showcase[yF]) : null,
-              VF = mF.slot(yF, null !== EF),
-              UF = {
-                ...VF.props,
-                className: ZF()("AchievementCabinetShowcaseSlot", {
-                  Dragged: VF.dragged,
-                  DropTarget: VF.target,
-                  DropOver: VF.over
+            length: fI.i
+          }, ((II, eI) => {
+            const AI = eI < LI.showcase.length ? (0, PI.i)(LI, LI.showcase[eI]) : null,
+              XI = QI.slot(eI, null !== AI),
+              aI = {
+                ...XI.props,
+                className: KI()("AchievementCabinetShowcaseSlot", {
+                  Dragged: XI.dragged,
+                  DropTarget: XI.target,
+                  DropOver: XI.over
                 })
               };
-            return EF ? (0, XF.jsx)("button", {
-              ...UF,
+            return AI ? (0, FI.jsx)("button", {
+              ...aI,
               type: "button",
-              onClick: FF => {
-                pL(EF.key, kF ? null : FF.currentTarget)
+              onClick: II => {
+                SL(AI.key, lI ? null : II.currentTarget)
               },
-              children: (0, XF.jsx)(DF.c, {
-                scope: EF.scope,
-                id: EF.id,
+              children: (0, FI.jsx)(MI.d, {
+                scope: AI.scope,
+                id: AI.id,
                 locked: !1
               })
-            }, yF) : (0, XF.jsx)("span", {
-              ...UF
-            }, yF)
-          })), (0, XF.jsx)("span", {
+            }, eI) : (0, FI.jsx)("span", {
+              ...aI
+            }, eI)
+          })), (0, FI.jsx)("span", {
             className: "AchievementCabinetShowcaseLabel",
-            children: GF("achievements:showcaseLabel")
+            children: cI("achievements:showcaseLabel")
           })]
         });
-      return (0, XF.jsxs)("div", {
-        ref: aF,
-        className: ZF()("AchievementCabinetView", {
-          SheetOpen: OF && null !== ZL
+      return (0, FI.jsxs)("div", {
+        ref: CI,
+        className: KI()("AchievementCabinetView", {
+          SheetOpen: qI && null !== KL
         }),
-        children: [!JF && (0, XF.jsx)(LL, {
-          tabs: uL,
-          onPick: rL
-        }), (0, XF.jsxs)("div", {
+        children: [!vI && (0, FI.jsx)(LL, {
+          tabs: fL,
+          onPick: yL
+        }), (0, FI.jsxs)("div", {
           className: "AchievementCabinetPanes",
-          children: [(0, XF.jsxs)("div", {
-            ...mF.off(),
-            ref: MF,
+          children: [(0, FI.jsxs)("div", {
+            ...QI.off(),
+            ref: zI,
             className: "AchievementCabinetShelvesColumn",
-            children: [kF && AL, (0, XF.jsx)("div", {
-              ...HL.scrollerProps,
+            children: [lI && TL, (0, FI.jsx)("div", {
+              ...GL.scrollerProps,
               onScroll: () => {
-                yL.onShelvesScroll(), HL.scrollerProps.onScroll()
+                eL.onShelvesScroll(), GL.scrollerProps.onScroll()
               },
-              ref: vF,
-              className: ZF()("AchievementCabinetShelves", {
-                MoreBelow: nF
+              ref: hI,
+              className: KI()("AchievementCabinetShelves", {
+                MoreBelow: DI
               }),
-              children: (0, XF.jsxs)("div", {
-                ref: QF,
+              children: (0, FI.jsxs)("div", {
+                ref: pI,
                 className: "AchievementCabinetShelvesInner",
-                children: [JF && (0, XF.jsx)(NF.b, {
-                  tabs: uL,
-                  value: HL.lit,
-                  ariaLabel: GF("achievements:tab"),
+                children: [vI && (0, FI.jsx)(uI.e, {
+                  tabs: fL,
+                  value: GL.lit,
+                  ariaLabel: cI("achievements:tab"),
                   reselectable: !0,
-                  onChange: rL,
-                  rowRef: RF
-                }), !kF && AL, zF.map((FF => {
+                  onChange: yL,
+                  rowRef: wI
+                }), !lI && TL, VI.map((II => {
                   let {
-                    set: EF,
-                    badges: VF,
-                    summary: UF,
-                    retiresAtMs: ZF
-                  } = FF;
-                  return (0, XF.jsx)(TF, {
-                    snapshot: LF,
-                    set: EF,
-                    badges: VF,
-                    summary: UF,
-                    retiresAtMs: ZF,
-                    nowMs: qF,
-                    rarities: yF.rarities,
-                    picked: ZL,
-                    onPick: pL,
-                    dragProps: mF.shelfBadge,
-                    sectionRef: HL.sectionRef(EF.scope)
-                  }, EF.scope)
-                })), PF.length > 0 && (0, XF.jsx)(iF, {
-                  groups: PF,
-                  rarities: yF.rarities,
-                  picked: ZL,
-                  onPick: pL,
-                  dragProps: mF.shelfBadge
-                }), (0, XF.jsx)("div", {
-                  ref: HL.sectionRef(cL),
-                  children: (0, XF.jsx)(dF.e, {
-                    snapshot: LF
+                    set: AI,
+                    badges: XI,
+                    summary: aI,
+                    retiresAtMs: KI
+                  } = II;
+                  return (0, FI.jsx)(bI, {
+                    snapshot: LI,
+                    set: AI,
+                    badges: XI,
+                    summary: aI,
+                    retiresAtMs: KI,
+                    nowMs: mI,
+                    rarities: eI.rarities,
+                    picked: KL,
+                    onPick: SL,
+                    dragProps: QI.shelfBadge,
+                    sectionRef: GL.sectionRef(AI.scope)
+                  }, AI.scope)
+                })), nI.length > 0 && (0, FI.jsx)(kI, {
+                  groups: nI,
+                  rarities: eI.rarities,
+                  picked: KL,
+                  onPick: SL,
+                  dragProps: QI.shelfBadge
+                }), (0, FI.jsx)("div", {
+                  ref: GL.sectionRef(jL),
+                  children: (0, FI.jsx)(oI.c, {
+                    snapshot: LI
                   })
-                }), (0, XF.jsx)("div", {
-                  ref: yL.spaceRef,
+                }), (0, FI.jsx)("div", {
+                  ref: eL.spaceRef,
                   className: "AchievementCabinetSheetSpace"
                 })]
               })
             })]
-          }), ZL && (0, XF.jsx)(BF, {
-            badge: ZL,
-            snapshot: LF,
-            context: yF,
-            shownKey: (null === SF || void 0 === SF ? void 0 : SF.badgeKey) === ZL.key ? SF.tierKey : null,
-            onShowTier: FF => {
-              lF({
-                badgeKey: ZL.key,
-                tierKey: FF
+          }), KL && (0, FI.jsx)(EI, {
+            badge: KL,
+            snapshot: LI,
+            context: eI,
+            shownKey: (null === rI || void 0 === rI ? void 0 : rI.badgeKey) === KL.key ? rI.tierKey : null,
+            onShowTier: II => {
+              RI({
+                badgeKey: KL.key,
+                tierKey: II
               })
             },
             onClose: () => {
-              yL.closing(), jF(!1)
+              eL.closing(), tI(!1)
             },
-            nowMs: qF
-          }, ZL.key)]
+            nowMs: mI
+          }, KL.key)]
         })]
       })
     }
   },
-  44611: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => rF,
-      h: () => NF,
-      k: () => HF
+  44469: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => yI,
+      e: () => uI,
+      h: () => GI
     });
-    var EF = yF(70),
-      VF = yF(1469),
-      UF = yF(1936),
-      ZF = yF(44553),
-      pF = yF(42075),
-      uF = yF(1343);
+    var AI = eI(73),
+      XI = eI(1438),
+      aI = eI(1853),
+      KI = eI(44418),
+      SI = eI(41964),
+      fI = eI(1336);
 
-    function HF(FF) {
-      const [LF, yF] = (0, EF.useState)(null), [VF, UF] = (0, EF.useState)(null);
+    function GI(II) {
+      const [LI, eI] = (0, AI.useState)(null), [XI, aI] = (0, AI.useState)(null);
       return {
-        claiming: LF === FF,
-        failed: VF === FF,
-        send: LF => {
-          yF(FF), UF(null), LF().catch((LF => {
-            console.warn("Couldn't claim achievements", LF), UF(FF)
+        claiming: LI === II,
+        failed: XI === II,
+        send: LI => {
+          eI(II), aI(null), LI().catch((LI => {
+            console.warn("Couldn't claim achievements", LI), aI(II)
           })).finally((() => {
-            yF((LF => LF === FF ? null : LF))
+            eI((LI => LI === II ? null : LI))
           }))
         }
       }
     }
 
-    function NF(FF) {
+    function uI(II) {
       let {
-        badge: LF,
-        claims: yF,
-        className: EF,
-        failedClassName: NF
-      } = FF;
+        badge: LI,
+        claims: eI,
+        className: AI,
+        failedClassName: uI
+      } = II;
       const {
-        t: rF,
-        selectedLanguage: AF
-      } = (0, VF.H)(), CF = HF(LF.key), JF = (0, ZF.i)(LF);
-      return JF ? JF.here ? (0, uF.jsxs)(uF.Fragment, {
-        children: [(0, uF.jsx)(UF.i, {
-          className: EF,
-          disabled: CF.claiming,
+        t: yI,
+        selectedLanguage: TI
+      } = (0, XI.C)(), HI = GI(LI.key), vI = (0, KI.j)(LI);
+      return vI ? vI.here ? (0, fI.jsxs)(fI.Fragment, {
+        children: [(0, fI.jsx)(aI.k, {
+          className: AI,
+          disabled: HI.claiming,
           onClick: () => {
-            CF.send((() => yF.claim(JF.keys)))
+            HI.send((() => eI.claim(vI.keys)))
           },
-          children: [rF("achievements:claim"), ...(0, pF.N)(rF, AF.code, JF.xp, JF.rewards)].join(" \xb7 ")
-        }), CF.failed && (0, uF.jsx)("span", {
-          className: NF,
-          children: rF("achievements:claimFailed")
+          children: [yI("achievements:claim"), ...(0, SI.H)(yI, TI.code, vI.xp, vI.rewards)].join(" \xb7 ")
+        }), HI.failed && (0, fI.jsx)("span", {
+          className: uI,
+          children: yI("achievements:claimFailed")
         })]
-      }) : (0, uF.jsx)(UF.i, {
-        className: EF,
+      }) : (0, fI.jsx)(aI.k, {
+        className: AI,
         disabled: !0,
-        children: rF("achievements:claimIn", {
-          game: (0, pF.B)(rF, LF.face.scope)
+        children: yI("achievements:claimIn", {
+          game: (0, SI.x)(yI, LI.face.scope)
         })
       }) : null
     }
 
-    function rF(FF) {
+    function yI(II) {
       let {
-        snapshot: LF,
-        claims: yF,
-        className: EF,
-        failedClassName: ZF
-      } = FF;
+        snapshot: LI,
+        claims: eI,
+        className: AI,
+        failedClassName: KI
+      } = II;
       const {
-        t: pF,
-        selectedLanguage: NF
-      } = (0, VF.H)(), rF = HF("all"), AF = LF.claimable.length;
-      return 0 === AF ? null : (0, uF.jsxs)(uF.Fragment, {
-        children: [(0, uF.jsx)(UF.i, {
-          className: EF,
-          disabled: rF.claiming,
+        t: SI,
+        selectedLanguage: uI
+      } = (0, XI.C)(), yI = GI("all"), TI = LI.claimable.length;
+      return 0 === TI ? null : (0, fI.jsxs)(fI.Fragment, {
+        children: [(0, fI.jsx)(aI.k, {
+          className: AI,
+          disabled: yI.claiming,
           analyticsClick: {
             id: "achievements.claim_all",
-            value: String(AF)
+            value: String(TI)
           },
           onClick: () => {
-            rF.send(yF.claimAll)
+            yI.send(eI.claimAll)
           },
-          children: pF("achievements:claimAll", {
-            count: AF.toLocaleString(NF.code)
+          children: SI("achievements:claimAll", {
+            count: TI.toLocaleString(uI.code)
           })
-        }), rF.failed && (0, uF.jsx)("span", {
-          className: ZF,
-          children: pF("achievements:claimFailed")
+        }), yI.failed && (0, fI.jsx)("span", {
+          className: KI,
+          children: SI("achievements:claimFailed")
         })]
       })
     }
   },
-  44623: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => GF,
-      f: () => CF
+  44475: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => cI,
+      d: () => HI
     });
-    yF(44541);
-    var EF = yF(70),
-      VF = yF(1302),
-      UF = yF.n(VF),
-      ZF = yF(1469),
-      pF = yF(1546),
-      uF = yF(42043),
-      HF = yF(44533),
-      NF = yF(42075),
-      rF = yF(44630),
-      AF = yF(1343);
+    eI(44396);
+    var AI = eI(73),
+      XI = eI(1309),
+      aI = eI.n(XI),
+      KI = eI(1438),
+      SI = eI(1533),
+      fI = eI(41934),
+      GI = eI(44387),
+      uI = eI(41964),
+      yI = eI(44477),
+      TI = eI(1336);
 
-    function CF() {
+    function HI() {
       const {
-        t: FF
-      } = (0, ZF.H)();
-      return (0, AF.jsx)("span", {
+        t: II
+      } = (0, KI.C)();
+      return (0, TI.jsx)("span", {
         className: "AchievementUnverifiedBadge",
-        title: FF("achievements:unverifiedHint"),
-        children: FF("achievements:unverified")
+        title: II("achievements:unverifiedHint"),
+        children: II("achievements:unverified")
       })
     }
 
-    function JF(FF) {
+    function vI(II) {
       let {
-        snapshot: LF
-      } = FF;
+        snapshot: LI
+      } = II;
       const {
-        t: yF,
-        selectedLanguage: EF
-      } = (0, ZF.H)(), VF = EF.code, pF = (0, rF.h)(LF);
-      return (0, AF.jsxs)("div", {
+        t: eI,
+        selectedLanguage: AI
+      } = (0, KI.C)(), XI = AI.code, SI = (0, yI.g)(LI);
+      return (0, TI.jsxs)("div", {
         className: "AchievementCreatorGames",
-        children: [(0, AF.jsx)("p", {
+        children: [(0, TI.jsx)("p", {
           className: "AchievementCreatorGamesNotice",
-          children: 0 === pF.length ? yF("achievements:creatorGamesEmpty") : yF((0, NF._)() ? "achievements:creatorGamesNotice" : "achievements:creatorGamesNoticeNoXp")
-        }), pF.map((FF => (0, AF.jsxs)("section", {
-          className: UF()("AchievementCreatorGame", {
-            Current: FF.current
+          children: 0 === SI.length ? eI("achievements:creatorGamesEmpty") : eI((0, uI.W)() ? "achievements:creatorGamesNotice" : "achievements:creatorGamesNoticeNoXp")
+        }), SI.map((II => (0, TI.jsxs)("section", {
+          className: aI()("AchievementCreatorGame", {
+            Current: II.current
           }),
-          children: [(0, AF.jsxs)("div", {
+          children: [(0, TI.jsxs)("div", {
             className: "AchievementCreatorGameHeading",
-            children: [(0, AF.jsx)("span", {
+            children: [(0, TI.jsx)("span", {
               className: "AchievementCreatorGameName",
-              children: FF.name
-            }), (0, AF.jsx)(CF, {}), (0, AF.jsx)("span", {
+              children: II.name
+            }), (0, TI.jsx)(HI, {}), (0, TI.jsx)("span", {
               className: "AchievementCreatorGameCount",
-              children: null === FF.total ? yF("achievements:creatorUnlockedCount", {
-                count: FF.unlocked.toLocaleString(VF)
-              }) : yF("achievements:unlockedCount", {
-                unlocked: FF.unlocked.toLocaleString(VF),
-                total: FF.total.toLocaleString(VF)
+              children: null === II.total ? eI("achievements:creatorUnlockedCount", {
+                count: II.unlocked.toLocaleString(XI)
+              }) : eI("achievements:unlockedCount", {
+                unlocked: II.unlocked.toLocaleString(XI),
+                total: II.total.toLocaleString(XI)
               })
             })]
-          }), FF.achievements.map((FF => (0, AF.jsx)(eF, {
-            view: FF
-          }, FF.key)))]
-        }, FF.scope)))]
+          }), II.achievements.map((II => (0, TI.jsx)(JI, {
+            view: II
+          }, II.key)))]
+        }, II.scope)))]
       })
     }
-    const GF = (0, EF.memo)((function(FF) {
+    const cI = (0, AI.memo)((function(II) {
       let {
-        snapshot: LF
-      } = FF;
+        snapshot: LI
+      } = II;
       const {
-        t: yF
-      } = (0, ZF.H)();
-      return 0 === (0, rF.h)(LF).length ? null : (0, AF.jsxs)("section", {
+        t: eI
+      } = (0, KI.C)();
+      return 0 === (0, yI.g)(LI).length ? null : (0, TI.jsxs)("section", {
         className: "AchievementCreatorGamesSection",
-        children: [(0, AF.jsx)("h3", {
+        children: [(0, TI.jsx)("h3", {
           className: "AchievementCreatorGamesSectionTitle",
-          children: yF("achievements:creatorGames")
-        }), (0, AF.jsx)(JF, {
-          snapshot: LF
+          children: eI("achievements:creatorGames")
+        }), (0, TI.jsx)(vI, {
+          snapshot: LI
         })]
       })
     }));
 
-    function eF(FF) {
+    function JI(II) {
       let {
-        view: LF
-      } = FF;
+        view: LI
+      } = II;
       const {
-        t: yF,
-        selectedLanguage: EF
-      } = (0, ZF.H)(), VF = null === LF.unlockedAt;
-      return (0, AF.jsxs)(pF.d, {
+        t: eI,
+        selectedLanguage: AI
+      } = (0, KI.C)(), XI = null === LI.unlockedAt;
+      return (0, TI.jsxs)(SI.b, {
         level: 2,
-        surface: VF ? "panel" : "card",
-        className: UF()("AchievementRow", {
-          Locked: VF
+        surface: XI ? "panel" : "card",
+        className: aI()("AchievementRow", {
+          Locked: XI
         }),
-        children: [(0, AF.jsx)(uF.c, {
+        children: [(0, TI.jsx)(fI.d, {
           className: "AchievementRowIcon",
-          scope: LF.scope,
-          id: LF.id,
-          locked: VF
-        }), (0, AF.jsxs)("div", {
+          scope: LI.scope,
+          id: LI.id,
+          locked: XI
+        }), (0, TI.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, AF.jsx)("span", {
+          children: [(0, TI.jsx)("span", {
             className: "AchievementRowTitle",
-            children: LF.title
-          }), (0, AF.jsx)("span", {
+            children: LI.title
+          }), (0, TI.jsx)("span", {
             className: "AchievementRowDescription",
-            children: LF.description
-          }), (0, AF.jsxs)("div", {
+            children: LI.description
+          }), (0, TI.jsxs)("div", {
             className: "AchievementRowMeta",
-            children: [LF.progress && (0, AF.jsx)(HF.b, {
-              value: LF.progress.value,
-              target: LF.progress.target
-            }), null !== LF.unlockedAt && (0, AF.jsx)("span", {
-              children: yF("achievements:unlockedOn", {
-                date: (0, NF.c)(EF.code, LF.unlockedAt)
+            children: [LI.progress && (0, TI.jsx)(GI.b, {
+              value: LI.progress.value,
+              target: LI.progress.target
+            }), null !== LI.unlockedAt && (0, TI.jsx)("span", {
+              children: eI("achievements:unlockedOn", {
+                date: (0, uI.c)(AI.code, LI.unlockedAt)
               })
             })]
           })]
@@ -1712,491 +1712,491 @@ export const modules = {
       })
     }
   },
-  44580: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => NF
+  44438: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => uI
     });
-    var EF = yF(1302),
-      VF = yF.n(EF),
-      UF = yF(41653),
-      ZF = yF(1469),
-      pF = yF(1824),
-      uF = yF(42075),
-      HF = yF(1343);
+    var AI = eI(1309),
+      XI = eI.n(AI),
+      aI = eI(41534),
+      KI = eI(1438),
+      SI = eI(1771),
+      fI = eI(41964),
+      GI = eI(1336);
 
-    function NF(FF) {
+    function uI(II) {
       let {
-        level: LF,
-        totalXp: yF,
-        wide: EF = !1
-      } = FF;
+        level: LI,
+        totalXp: eI,
+        wide: AI = !1
+      } = II;
       const {
-        t: NF,
-        selectedLanguage: rF
-      } = (0, ZF.H)();
-      if (!UF.c) return null;
-      const AF = rF.code,
-        CF = (0, uF.Y)(NF, AF, LF);
-      let JF;
-      return EF ? JF = CF : void 0 !== yF && (JF = NF("achievements:xp", {
-        xp: yF.toLocaleString(AF)
-      })), (0, HF.jsxs)("div", {
-        className: VF()("AchievementLevelChip", {
-          Wide: EF
+        t: uI,
+        selectedLanguage: yI
+      } = (0, KI.C)();
+      if (!aI.b) return null;
+      const TI = yI.code,
+        HI = (0, fI.U)(uI, TI, LI);
+      let vI;
+      return AI ? vI = HI : void 0 !== eI && (vI = uI("achievements:xp", {
+        xp: eI.toLocaleString(TI)
+      })), (0, GI.jsxs)("div", {
+        className: XI()("AchievementLevelChip", {
+          Wide: AI
         }),
-        title: CF,
-        children: [(0, HF.jsxs)("span", {
+        title: HI,
+        children: [(0, GI.jsxs)("span", {
           className: "AchievementLevelChipBadge",
           style: {
-            color: (0, UF.f)(LF.level)
+            color: (0, aI.d)(LI.level)
           },
-          children: [(0, HF.jsx)(pF.b, {
+          children: [(0, GI.jsx)(SI.d, {
             name: "trophy"
-          }), NF("achievements:accountLevel", {
-            level: LF.level.toLocaleString(AF)
+          }), uI("achievements:accountLevel", {
+            level: LI.level.toLocaleString(TI)
           })]
-        }), (EF || void 0 !== JF) && (0, HF.jsxs)("span", {
+        }), (AI || void 0 !== vI) && (0, GI.jsxs)("span", {
           className: "AchievementLevelChipBody",
-          children: [EF && (0, HF.jsx)("span", {
+          children: [AI && (0, GI.jsx)("span", {
             className: "AchievementLevelChipBar",
-            children: (0, HF.jsx)("span", {
+            children: (0, GI.jsx)("span", {
               className: "AchievementLevelChipFill",
               style: {
-                width: 100 * LF.xpIntoLevel / LF.xpForNextLevel + "%"
+                width: 100 * LI.xpIntoLevel / LI.xpForNextLevel + "%"
               }
             })
-          }), void 0 !== JF && (0, HF.jsx)("span", {
+          }), void 0 !== vI && (0, GI.jsx)("span", {
             className: "AchievementLevelChipText",
-            children: JF
+            children: vI
           })]
         })]
       })
     }
   },
-  44583: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => uF
+  44444: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => fI
     });
-    const EF = 64;
-    var VF = yF(1984),
-      UF = yF(1379),
-      ZF = yF(5356),
-      pF = yF(42083);
-    async function uF(FF) {
-      const LF = await UF.userContextManager.getCurrentUserContext(),
-        yF = [];
+    const AI = 64;
+    var XI = eI(1905),
+      aI = eI(1374),
+      KI = eI(5236),
+      SI = eI(41975);
+    async function fI(II) {
+      const LI = await aI.userContextManager.getCurrentUserContext(),
+        eI = [];
       try {
-        for (let UF = 0; UF < FF.length; UF += EF) {
-          const pF = {
-              achKeys: FF.slice(UF, UF + EF)
+        for (let aI = 0; aI < II.length; aI += AI) {
+          const SI = {
+              achKeys: II.slice(aI, aI + AI)
             },
-            uF = await VF.b.makeSocialApiRequest("/social/claim-achievements", LF, pF, {
+            fI = await XI.b.makeSocialApiRequest("/social/claim-achievements", LI, SI, {
               retries: 0
             });
-          if (yF.push(...uF.achClaimed), uF.achPass) {
+          if (eI.push(...fI.achClaimed), fI.achPass) {
             const {
-              achPassSeasonId: FF,
-              achPassXp: yF,
-              achPassGainedXp: EF
-            } = uF.achPass;
-            ZF.d.noteClaimedXp(LF, FF, yF, EF)
+              achPassSeasonId: II,
+              achPassXp: eI,
+              achPassGainedXp: AI
+            } = fI.achPass;
+            KI.c.noteClaimedXp(LI, II, eI, AI)
           }
         }
       } finally {
-        (0, pF.invalidatePlayerAchievements)()
+        (0, SI.invalidatePlayerAchievements)()
       }
-      return yF
+      return eI
     }
   },
-  44593: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => rF,
-      d: () => NF
+  44453: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => yI,
+      e: () => uI
     });
-    var EF = yF(70),
-      VF = yF(1984),
-      UF = yF(1379),
-      ZF = yF(42083);
-    let pF = 0;
-    const uF = new Set;
+    var AI = eI(73),
+      XI = eI(1905),
+      aI = eI(1374),
+      KI = eI(41975);
+    let SI = 0;
+    const fI = new Set;
 
-    function HF(FF) {
-      pF = FF;
-      for (const LF of uF) LF()
+    function GI(II) {
+      SI = II;
+      for (const LI of fI) LI()
     }
 
-    function NF() {
-      const [FF, LF] = (0, EF.useState)(pF > 0);
-      return (0, EF.useEffect)((() => {
-        const FF = () => {
-          LF(pF > 0)
+    function uI() {
+      const [II, LI] = (0, AI.useState)(SI > 0);
+      return (0, AI.useEffect)((() => {
+        const II = () => {
+          LI(SI > 0)
         };
-        return FF(), uF.add(FF), () => {
-          uF.delete(FF)
+        return II(), fI.add(II), () => {
+          fI.delete(II)
         }
-      }), []), FF
+      }), []), II
     }
-    async function rF(FF) {
-      HF(pF + 1);
+    async function yI(II) {
+      GI(SI + 1);
       try {
-        const LF = {
-            achKeys: [...FF]
+        const LI = {
+            achKeys: [...II]
           },
-          yF = await VF.b.makeSocialApiRequest("/social/set-achievement-showcase", await UF.userContextManager.getCurrentUserContext(), LF, {
+          eI = await XI.b.makeSocialApiRequest("/social/set-achievement-showcase", await aI.userContextManager.getCurrentUserContext(), LI, {
             retries: 0
           });
-        return (0, ZF.invalidatePlayerAchievements)(), yF.achShowcase
+        return (0, KI.invalidatePlayerAchievements)(), eI.achShowcase
       } finally {
-        HF(pF - 1)
+        GI(SI - 1)
       }
     }
   },
-  44630: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => ZF,
-      h: () => UF
+  44477: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI,
+      g: () => aI
     });
-    var EF = yF(4422);
+    var AI = eI(4328);
 
-    function VF(FF, LF) {
-      let yF = 0;
-      for (const UF in FF.unlocks) {
-        var VF;
-        (null === (VF = (0, EF.h)(UF)) || void 0 === VF ? void 0 : VF.scope) === LF && yF++
+    function XI(II, LI) {
+      let eI = 0;
+      for (const aI in II.unlocks) {
+        var XI;
+        (null === (XI = (0, AI.l)(aI)) || void 0 === XI ? void 0 : XI.scope) === LI && eI++
       }
-      return yF
+      return eI
     }
 
-    function UF(FF) {
+    function aI(II) {
       const {
-        creatorSet: LF
-      } = FF, yF = [];
-      if (LF) {
+        creatorSet: LI
+      } = II, eI = [];
+      if (LI) {
         const {
-          scope: UF,
-          name: ZF
-        } = LF.game, pF = LF.achievements.map((LF => {
-          const yF = (0, EF.d)(UF, LF.id),
-            VF = Object.hasOwn(FF.unlocks, yF) ? FF.unlocks[yF] : null,
-            ZF = Object.hasOwn(FF.counters, yF) ? FF.counters[yF] : 0;
+          scope: aI,
+          name: KI
+        } = LI.game, SI = LI.achievements.map((LI => {
+          const eI = (0, AI.g)(aI, LI.id),
+            XI = Object.hasOwn(II.unlocks, eI) ? II.unlocks[eI] : null,
+            KI = Object.hasOwn(II.counters, eI) ? II.counters[eI] : 0;
           return {
-            key: yF,
-            scope: UF,
-            id: LF.id,
-            title: LF.title,
-            description: LF.description,
-            unlockedAt: VF,
-            progress: null === VF && void 0 !== LF.target ? {
-              value: Math.min(ZF, LF.target),
-              target: LF.target
+            key: eI,
+            scope: aI,
+            id: LI.id,
+            title: LI.title,
+            description: LI.description,
+            unlockedAt: XI,
+            progress: null === XI && void 0 !== LI.target ? {
+              value: Math.min(KI, LI.target),
+              target: LI.target
             } : null
           }
         }));
-        yF.push({
-          scope: UF,
-          name: ZF,
+        eI.push({
+          scope: aI,
+          name: KI,
           current: !0,
-          unlocked: VF(FF, UF),
-          total: pF.length,
-          achievements: [...pF.filter((FF => null !== FF.unlockedAt)), ...pF.filter((FF => null === FF.unlockedAt))]
+          unlocked: XI(II, aI),
+          total: SI.length,
+          achievements: [...SI.filter((II => null !== II.unlockedAt)), ...SI.filter((II => null === II.unlockedAt))]
         })
       }
-      for (const EF of FF.creatorGames) EF.scope !== (null === LF || void 0 === LF ? void 0 : LF.game.scope) && yF.push({
-        scope: EF.scope,
-        name: EF.name,
+      for (const AI of II.creatorGames) AI.scope !== (null === LI || void 0 === LI ? void 0 : LI.game.scope) && eI.push({
+        scope: AI.scope,
+        name: AI.name,
         current: !1,
-        unlocked: VF(FF, EF.scope),
+        unlocked: XI(II, AI.scope),
         total: null,
         achievements: []
       });
-      return yF
+      return eI
     }
 
-    function ZF(FF, LF) {
-      const yF = (0, EF.h)(LF);
-      if (!yF || !(0, EF.e)(yF.scope)) return null;
-      const [VF] = UF(FF), ZF = null !== VF && void 0 !== VF && VF.current && VF.scope === yF.scope ? VF.achievements.find((FF => FF.key === LF)) : void 0;
-      return ZF ? {
-        ...ZF,
-        gameName: VF.name
+    function KI(II, LI) {
+      const eI = (0, AI.l)(LI);
+      if (!eI || !(0, AI.k)(eI.scope)) return null;
+      const [XI] = aI(II), KI = null !== XI && void 0 !== XI && XI.current && XI.scope === eI.scope ? XI.achievements.find((II => II.key === LI)) : void 0;
+      return KI ? {
+        ...KI,
+        gameName: XI.name
       } : null
     }
   },
-  44617: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => NF,
-      e: () => uF
+  44471: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => uI,
+      f: () => fI
     });
-    var EF = yF(70),
-      VF = yF(1984),
-      UF = yF(1374);
-    const ZF = 6e4;
-    let pF = null;
+    var AI = eI(73),
+      XI = eI(1905),
+      aI = eI(1367);
+    const KI = 6e4;
+    let SI = null;
 
-    function uF() {
+    function fI() {
       const {
-        userContext: FF,
-        isUserContextUpdating: LF
-      } = (0, UF.e)(), [yF, uF] = (0, EF.useState)(null);
-      return (0, EF.useEffect)((() => {
-        if (LF) return;
-        let yF = !0;
-        return uF(null),
-          function(FF, LF) {
-            var yF;
-            if ((null === (yF = pF) || void 0 === yF ? void 0 : yF.userContext) === FF && LF - pF.requestedAtMs < ZF) return pF.response;
-            const EF = VF.b.makeSocialApiRequest("/social/get-friends-achievements", FF, {}),
-              UF = {
-                userContext: FF,
-                response: EF,
-                requestedAtMs: LF
+        userContext: II,
+        isUserContextUpdating: LI
+      } = (0, aI.d)(), [eI, fI] = (0, AI.useState)(null);
+      return (0, AI.useEffect)((() => {
+        if (LI) return;
+        let eI = !0;
+        return fI(null),
+          function(II, LI) {
+            var eI;
+            if ((null === (eI = SI) || void 0 === eI ? void 0 : eI.userContext) === II && LI - SI.requestedAtMs < KI) return SI.response;
+            const AI = XI.b.makeSocialApiRequest("/social/get-friends-achievements", II, {}),
+              aI = {
+                userContext: II,
+                response: AI,
+                requestedAtMs: LI
               };
-            return pF = UF, EF.catch((() => {
-              pF === UF && (pF = null)
-            })), EF
-          }(FF, Date.now()).then((FF => {
-            yF && null !== FF.achHeld && uF(FF)
-          })).catch((FF => {
-            console.error("Failed to load friends' achievements", FF)
+            return SI = aI, AI.catch((() => {
+              SI === aI && (SI = null)
+            })), AI
+          }(II, Date.now()).then((II => {
+            eI && null !== II.achHeld && fI(II)
+          })).catch((II => {
+            console.error("Failed to load friends' achievements", II)
           })), () => {
-            yF = !1
+            eI = !1
           }
-      }), [LF, FF]), yF
+      }), [LI, II]), eI
     }
-    let HF = null;
+    let GI = null;
 
-    function NF(FF, LF) {
-      if (HF) return HF(LF);
-      const yF = {
-        achKey: LF
+    function uI(II, LI) {
+      if (GI) return GI(LI);
+      const eI = {
+        achKey: LI
       };
-      return VF.b.makeSocialApiRequest("/social/get-achievement-friends", FF, yF).then((FF => FF.achFriends))
+      return XI.b.makeSocialApiRequest("/social/get-achievement-friends", II, eI).then((II => II.achFriends))
     }
   },
-  44585: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => NF,
-      h: () => rF,
-      j: () => AF
+  44448: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => uI,
+      g: () => yI,
+      h: () => TI
     });
-    var EF = yF(70),
-      VF = yF(42056),
-      UF = yF(44490),
-      ZF = yF(44583),
-      pF = yF(44593),
-      uF = yF(44561),
-      HF = yF(44595);
-    const NF = {
-        saveShowcase: pF.b,
-        claim: ZF.c
+    var AI = eI(73),
+      XI = eI(41942),
+      aI = eI(44344),
+      KI = eI(44444),
+      SI = eI(44453),
+      fI = eI(44423),
+      GI = eI(44460);
+    const uI = {
+        saveShowcase: SI.c,
+        claim: KI.e
       },
-      rF = {
+      yI = {
         achAll: !0
       };
 
-    function AF(FF, LF) {
-      const [yF, ZF] = (0, EF.useState)(null), pF = (0, EF.useRef)(FF);
-      (0, EF.useEffect)((() => {
-        pF.current = FF
-      }), [FF]);
-      const NF = (0, HF.b)(),
-        rF = (0, EF.useMemo)((() => {
-          var LF;
-          if (null === FF || void 0 === FF || !FF.achView || !FF.achAll) return null;
-          const EF = (null === yF || void 0 === yF ? void 0 : yF.over) === FF ? yF : null,
-            ZF = null === (LF = FF.achOwnClaimable) || void 0 === LF ? void 0 : LF.filter((FF => !(null !== EF && void 0 !== EF && EF.claimed.includes(FF))));
-          let pF;
-          if (ZF && FF.achOwnAll) pF = function(FF, LF, yF, EF) {
-            var ZF;
-            const pF = {
-              ...LF.achClaims
+    function TI(II, LI) {
+      const [eI, KI] = (0, AI.useState)(null), SI = (0, AI.useRef)(II);
+      (0, AI.useEffect)((() => {
+        SI.current = II
+      }), [II]);
+      const uI = (0, GI.b)(),
+        yI = (0, AI.useMemo)((() => {
+          var LI;
+          if (null === II || void 0 === II || !II.achView || !II.achAll) return null;
+          const AI = (null === eI || void 0 === eI ? void 0 : eI.over) === II ? eI : null,
+            KI = null === (LI = II.achOwnClaimable) || void 0 === LI ? void 0 : LI.filter((II => !(null !== AI && void 0 !== AI && AI.claimed.includes(II))));
+          let SI;
+          if (KI && II.achOwnAll) SI = function(II, LI, eI, AI) {
+            var KI;
+            const SI = {
+              ...LI.achClaims
             };
-            for (const VF of Object.keys(LF.achUnlocks)) Object.hasOwn(pF, VF) || yF.includes(VF) || (pF[VF] = 0);
-            return (0, UF.e)({
-              hasRecord: (null !== (ZF = FF.achView.achXp) && void 0 !== ZF ? ZF : 0) > 0 || Object.keys(LF.achUnlocks).length > 0,
-              releasedScopes: FF.achReleasedScopes,
+            for (const XI of Object.keys(LI.achUnlocks)) Object.hasOwn(SI, XI) || eI.includes(XI) || (SI[XI] = 0);
+            return (0, aI.e)({
+              hasRecord: (null !== (KI = II.achView.achXp) && void 0 !== KI ? KI : 0) > 0 || Object.keys(LI.achUnlocks).length > 0,
+              releasedScopes: II.achReleasedScopes,
               scopes: [],
               rewardScopes: [],
-              unlocks: LF.achUnlocks,
-              claims: pF,
-              counters: LF.achCounters,
-              showcase: FF.achView.achShowcase,
+              unlocks: LI.achUnlocks,
+              claims: SI,
+              counters: LI.achCounters,
+              showcase: II.achView.achShowcase,
               creatorGames: [],
               creatorSet: null,
               companions: {}
-            }, VF.d, EF)
-          }(FF, FF.achOwnAll, ZF, NF);
+            }, XI.d, AI)
+          }(II, II.achOwnAll, KI, uI);
           else {
-            const LF = (0, uF.b)(FF.achView, FF.achAll, FF.achReleasedScopes);
-            pF = ZF ? function(FF, LF, yF) {
-              const EF = {
-                ...FF.claims
+            const LI = (0, fI.b)(II.achView, II.achAll, II.achReleasedScopes);
+            SI = KI ? function(II, LI, eI) {
+              const AI = {
+                ...II.claims
               };
-              for (const VF of LF) delete EF[VF];
-              const UF = LF.filter((FF => VF.d.givesClaimAt(FF, yF))),
-                ZF = UF.filter((FF => VF.d.isClaimableIn(FF, [])));
+              for (const XI of LI) delete AI[XI];
+              const aI = LI.filter((II => XI.d.givesClaimAt(II, eI))),
+                KI = aI.filter((II => XI.d.isClaimableIn(II, [])));
               return {
-                ...FF,
-                hasRecord: FF.xp > 0 || Object.keys(FF.unlocks).length > 0,
-                claims: EF,
-                unclaimed: UF,
-                claimable: ZF
+                ...II,
+                hasRecord: II.xp > 0 || Object.keys(II.unlocks).length > 0,
+                claims: AI,
+                unclaimed: aI,
+                claimable: KI
               }
-            }(LF, ZF, NF) : LF
+            }(LI, KI, uI) : LI
           }
-          return null !== EF && void 0 !== EF && EF.showcase ? {
-            ...pF,
-            showcase: EF.showcase
-          } : pF
-        }), [FF, yF, NF]);
-      if (!LF) return {
-        snapshot: rF,
+          return null !== AI && void 0 !== AI && AI.showcase ? {
+            ...SI,
+            showcase: AI.showcase
+          } : SI
+        }), [II, eI, uI]);
+      if (!LI) return {
+        snapshot: yI,
         saveShowcase: null,
         claims: null
       };
-      const AF = FF => {
-          const LF = pF.current;
-          LF && ZF((yF => FF((null === yF || void 0 === yF ? void 0 : yF.over) === LF ? yF : {
-            over: LF,
+      const TI = II => {
+          const LI = SI.current;
+          LI && KI((eI => II((null === eI || void 0 === eI ? void 0 : eI.over) === LI ? eI : {
+            over: LI,
             showcase: null,
             claimed: []
           })))
         },
-        CF = async FF => {
-          if (FF.length > 0) {
-            const yF = await LF.claim(FF);
-            AF((FF => ({
-              ...FF,
-              claimed: [...FF.claimed, ...yF]
+        HI = async II => {
+          if (II.length > 0) {
+            const eI = await LI.claim(II);
+            TI((II => ({
+              ...II,
+              claimed: [...II.claimed, ...eI]
             })))
           }
         };
       return {
-        snapshot: rF,
-        saveShowcase: async FF => {
-          const yF = await LF.saveShowcase(FF);
-          AF((FF => ({
-            ...FF,
-            showcase: yF
+        snapshot: yI,
+        saveShowcase: async II => {
+          const eI = await LI.saveShowcase(II);
+          TI((II => ({
+            ...II,
+            showcase: eI
           })))
         },
         claims: {
-          claim: CF,
+          claim: HI,
           claimAll: () => {
-            var FF;
-            return CF(null !== (FF = null === rF || void 0 === rF ? void 0 : rF.claimable) && void 0 !== FF ? FF : [])
+            var II;
+            return HI(null !== (II = null === yI || void 0 === yI ? void 0 : yI.claimable) && void 0 !== II ? II : [])
           }
         }
       }
     }
   },
-  44595: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => ZF
+  44460: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => KI
     });
-    var EF = yF(70),
-      VF = yF(44524),
-      UF = yF(5131);
+    var AI = eI(73),
+      XI = eI(44382),
+      aI = eI(5054);
 
-    function ZF() {
-      const [FF, LF] = (0, EF.useState)(UF.C);
-      return (0, EF.useEffect)((() => (0, VF.e)((() => {
-        LF((0, UF.C)())
-      }))), []), FF
+    function KI() {
+      const [II, LI] = (0, AI.useState)(aI.r);
+      return (0, AI.useEffect)((() => (0, XI.d)((() => {
+        LI((0, aI.r)())
+      }))), []), II
     }
   },
-  44607: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => VF
+  44467: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => XI
     });
-    var EF = yF(70);
+    var AI = eI(73);
 
-    function VF(FF) {
+    function XI(II) {
       let {
-        pages: LF,
-        bodyRef: yF,
-        innerRef: VF,
-        tabsRef: UF,
-        mountedCount: ZF,
-        lastMounted: pF,
-        placeFocused: uF
-      } = FF;
-      const HF = (0, EF.useRef)(new Map),
-        [NF, rF] = (0, EF.useState)(null),
-        AF = (0, EF.useRef)(NF),
-        CF = (0, EF.useRef)(0),
-        [JF, GF] = (0, EF.useState)(LF[0]),
-        eF = null !== NF && void 0 !== NF ? NF : LF.includes(JF) ? JF : LF[0],
-        bF = (0, EF.useRef)(uF);
-      bF.current = uF;
-      const vF = FF => {
-          AF.current = FF, rF(FF)
+        pages: LI,
+        bodyRef: eI,
+        innerRef: XI,
+        tabsRef: aI,
+        mountedCount: KI,
+        lastMounted: SI,
+        placeFocused: fI
+      } = II;
+      const GI = (0, AI.useRef)(new Map),
+        [uI, yI] = (0, AI.useState)(null),
+        TI = (0, AI.useRef)(uI),
+        HI = (0, AI.useRef)(0),
+        [vI, cI] = (0, AI.useState)(LI[0]),
+        JI = null !== uI && void 0 !== uI ? uI : LI.includes(vI) ? vI : LI[0],
+        BI = (0, AI.useRef)(fI);
+      BI.current = fI;
+      const hI = II => {
+          TI.current = II, yI(II)
         },
-        QF = FF => {
-          var LF;
-          const EF = yF.current,
-            VF = HF.current.get(FF);
-          void 0 !== VF && (!0 !== (null === (LF = bF.current) || void 0 === LF ? void 0 : LF.call(bF, VF)) && (null === VF.previousElementSibling ? EF.scrollTop = 0 : VF.scrollIntoView({
+        pI = II => {
+          var LI;
+          const AI = eI.current,
+            XI = GI.current.get(II);
+          void 0 !== XI && (!0 !== (null === (LI = BI.current) || void 0 === LI ? void 0 : LI.call(BI, XI)) && (null === XI.previousElementSibling ? AI.scrollTop = 0 : XI.scrollIntoView({
             block: "start"
-          })), CF.current = EF.scrollTop)
+          })), HI.current = AI.scrollTop)
         },
-        MF = () => {
-          null !== AF.current && QF(AF.current)
+        zI = () => {
+          null !== TI.current && pI(TI.current)
         },
-        wF = () => {
-          const FF = yF.current,
-            EF = FF.getBoundingClientRect().top,
-            VF = LF.map((FF => {
-              var LF, yF;
-              return (null !== (LF = null === (yF = HF.current.get(FF)) || void 0 === yF ? void 0 : yF.getBoundingClientRect().top) && void 0 !== LF ? LF : 1 / 0) - EF
+        dI = () => {
+          const II = eI.current,
+            AI = II.getBoundingClientRect().top,
+            XI = LI.map((II => {
+              var LI, eI;
+              return (null !== (LI = null === (eI = GI.current.get(II)) || void 0 === eI ? void 0 : eI.getBoundingClientRect().top) && void 0 !== LI ? LI : 1 / 0) - AI
             })),
-            UF = null === pF && FF.scrollTop + FF.clientHeight >= FF.scrollHeight - 1;
-          GF(LF[function(FF, LF) {
-            if (LF) return FF.length - 1;
-            const yF = FF.findLastIndex((FF => FF <= 1));
-            return Math.max(0, yF)
-          }(VF, UF)])
+            aI = null === SI && II.scrollTop + II.clientHeight >= II.scrollHeight - 1;
+          cI(LI[function(II, LI) {
+            if (LI) return II.length - 1;
+            const eI = II.findLastIndex((II => II <= 1));
+            return Math.max(0, eI)
+          }(XI, aI)])
         },
-        aF = () => {
-          null !== AF.current && (vF(null), wF())
+        CI = () => {
+          null !== TI.current && (hI(null), dI())
         };
-      (0, EF.useLayoutEffect)((() => {
-        null === AF.current || LF.includes(AF.current) || aF()
-      })), (0, EF.useLayoutEffect)((() => {
-        const FF = AF.current;
-        null !== FF && (null === pF || LF.indexOf(pF) < LF.indexOf(FF)) && QF(FF)
-      }), [ZF]), (0, EF.useEffect)((() => {
-        const FF = new ResizeObserver(MF);
-        return FF.observe(yF.current), FF.observe(VF.current), () => {
-          FF.disconnect()
+      (0, AI.useLayoutEffect)((() => {
+        null === TI.current || LI.includes(TI.current) || CI()
+      })), (0, AI.useLayoutEffect)((() => {
+        const II = TI.current;
+        null !== II && (null === SI || LI.indexOf(SI) < LI.indexOf(II)) && pI(II)
+      }), [KI]), (0, AI.useEffect)((() => {
+        const II = new ResizeObserver(zI);
+        return II.observe(eI.current), II.observe(XI.current), () => {
+          II.disconnect()
         }
       }), []);
-      const RF = (0, EF.useRef)(new Map);
+      const wI = (0, AI.useRef)(new Map);
       return {
-        lit: eF,
-        held: NF,
-        jumpTo: FF => {
-          vF(FF), QF(FF)
+        lit: JI,
+        held: uI,
+        jumpTo: II => {
+          hI(II), pI(II)
         },
-        placeHeld: MF,
-        sectionRef: FF => {
-          let LF = RF.current.get(FF);
-          return void 0 === LF && (LF = LF => {
-            LF ? HF.current.set(FF, LF) : HF.current.delete(FF)
-          }, RF.current.set(FF, LF)), LF
+        placeHeld: zI,
+        sectionRef: II => {
+          let LI = wI.current.get(II);
+          return void 0 === LI && (LI = LI => {
+            LI ? GI.current.set(II, LI) : GI.current.delete(II)
+          }, wI.current.set(II, LI)), LI
         },
         scrollerProps: {
           onScroll: () => {
-            null === AF.current ? wF() : Math.abs(yF.current.scrollTop - CF.current) > 1 && aF()
+            null === TI.current ? dI() : Math.abs(eI.current.scrollTop - HI.current) > 1 && CI()
           },
-          onClick: FF => {
-            var LF;
-            null !== (LF = UF.current) && void 0 !== LF && LF.contains(FF.target) || aF()
+          onClick: II => {
+            var LI;
+            null !== (LI = aI.current) && void 0 !== LI && LI.contains(II.target) || CI()
           },
-          onFocus: FF => {
-            var LF;
-            const yF = null === AF.current ? null : HF.current.get(AF.current);
-            !yF || yF.contains(FF.target) || null !== (LF = UF.current) && void 0 !== LF && LF.contains(FF.target) || aF()
+          onFocus: II => {
+            var LI;
+            const eI = null === TI.current ? null : GI.current.get(TI.current);
+            !eI || eI.contains(II.target) || null !== (LI = aI.current) && void 0 !== LI && LI.contains(II.target) || CI()
           }
         }
       }
@@ -2204,4 +2204,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

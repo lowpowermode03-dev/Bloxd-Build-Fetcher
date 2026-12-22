@@ -1,90 +1,90 @@
 export const id = 34;
 export const ids = [34];
 export const modules = {
-  39506: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => VF
+  39380: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => XI
     });
-    var EF = yF(70);
+    var AI = eI(73);
 
-    function VF(FF, LF) {
-      (0, EF.useLayoutEffect)((() => {
-        if (!LF) return;
-        const yF = document.documentElement.classList;
-        return yF.add(FF), () => {
-          yF.remove(FF)
+    function XI(II, LI) {
+      (0, AI.useLayoutEffect)((() => {
+        if (!LI) return;
+        const eI = document.documentElement.classList;
+        return eI.add(II), () => {
+          eI.remove(II)
         }
-      }), [FF, LF])
+      }), [II, LI])
     }
   },
-  65696: (FF, LF, yF) => {
-    function EF(FF, LF, yF) {
-      var EF;
+  65836: (II, LI, eI) => {
+    function AI(II, LI, eI) {
+      var AI;
       const {
-        width: VF,
-        height: UF
-      } = yF, ZF = null !== (EF = FF.text) && void 0 !== EF ? EF : FF, pF = (ZF.x / 100 - .5) * VF, uF = (ZF.y / 100 - .5) * UF, HF = VF / 2 - LF.x;
-      if (null !== FF.text && Math.abs(pF) <= HF && uF >= LF.top - UF / 2 && uF <= UF / 2 - LF.bottom) return {
-        x: ZF.x,
-        y: ZF.y
+        width: XI,
+        height: aI
+      } = eI, KI = null !== (AI = II.text) && void 0 !== AI ? AI : II, SI = (KI.x / 100 - .5) * XI, fI = (KI.y / 100 - .5) * aI, GI = XI / 2 - LI.x;
+      if (null !== II.text && Math.abs(SI) <= GI && fI >= LI.top - aI / 2 && fI <= aI / 2 - LI.bottom) return {
+        x: KI.x,
+        y: KI.y
       };
-      const NF = Math.min(0 === pF ? 1 / 0 : HF / Math.abs(pF), uF > 0 ? (UF / 2 - LF.bottom) / uF : uF < 0 ? (LF.top - UF / 2) / uF : 1 / 0);
-      return !Number.isFinite(NF) || NF < 0 ? {
+      const uI = Math.min(0 === SI ? 1 / 0 : GI / Math.abs(SI), fI > 0 ? (aI / 2 - LI.bottom) / fI : fI < 0 ? (LI.top - aI / 2) / fI : 1 / 0);
+      return !Number.isFinite(uI) || uI < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + pF * NF / VF * 100,
-        y: 50 + uF * NF / UF * 100
+        x: 50 + SI * uI / XI * 100,
+        y: 50 + fI * uI / aI * 100
       }
     }
-    yF.d(LF, {
-      d: () => EF
+    eI.d(LI, {
+      c: () => AI
     })
   },
-  65373: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => VF
+  65460: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => XI
     });
-    const EF = 1e3;
+    const AI = 1e3;
 
-    function VF(FF, LF) {
-      const yF = performance.now() + FF;
-      return 0 !== LF && Math.abs(yF - LF) < EF ? LF : yF
+    function XI(II, LI) {
+      const eI = performance.now() + II;
+      return 0 !== LI && Math.abs(eI - LI) < AI ? LI : eI
     }
   },
-  66039: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      default: () => OL
+  66154: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      default: () => qL
     });
-    let EF = function(FF) {
-      return FF[FF.Info = 0] = "Info", FF[FF.Own = 1] = "Own", FF[FF.Present = 2] = "Present", FF[FF.Urgent = 3] = "Urgent", FF
+    let AI = function(II) {
+      return II[II.Info = 0] = "Info", II[II.Own = 1] = "Own", II[II.Present = 2] = "Present", II[II.Urgent = 3] = "Urgent", II
     }({});
-    const VF = ["buildHint", "hutThrow", "cantCross", "buildOnYourSide", "friendFrozen", "warmGot"],
-      UF = 2.5,
-      ZF = 1500,
-      pF = {
+    const XI = ["buildHint", "hutThrow", "cantCross", "buildOnYourSide", "friendFrozen", "warmGot"],
+      aI = 2.5,
+      KI = 1500,
+      SI = {
         jingle: 3,
         scatter: 2,
         reindeer: 0,
         mistletoe: 0
       };
-    var uF = yF(70),
-      HF = yF(4263),
-      NF = yF(65801),
-      rF = yF(65808),
-      AF = yF(1302),
-      CF = yF.n(AF),
-      JF = yF(42453),
-      GF = yF(1469),
-      eF = yF(13025),
-      bF = yF(1920),
-      vF = yF(39506),
-      QF = yF(42466),
-      MF = yF(22),
-      wF = yF(36),
-      aF = yF(65373);
-    const RF = 180,
-      qF = {
+    var fI = eI(73),
+      GI = eI(4155),
+      uI = eI(65925),
+      yI = eI(65933),
+      TI = eI(1309),
+      HI = eI.n(TI),
+      vI = eI(42380),
+      cI = eI(1438),
+      JI = eI(12858),
+      BI = eI(1840),
+      hI = eI(39380),
+      pI = eI(42394),
+      zI = eI(29),
+      dI = eI(42),
+      CI = eI(65460);
+    const wI = 180,
+      mI = {
         big: null,
         lastBigAt: -1 / 0,
         plate: null,
@@ -92,80 +92,80 @@ export const modules = {
         waiting: []
       };
 
-    function gF(FF, LF, yF) {
-      const [, , ...EF] = FF;
-      return [LF, yF, ...EF]
+    function UI(II, LI, eI) {
+      const [, , ...AI] = II;
+      return [LI, eI, ...AI]
     }
 
-    function fF(FF, LF, yF) {
-      const EF = JSON.stringify(LF.wire[1]),
-        VF = FF.waiting.filter((FF => JSON.stringify(FF.wire[1]) !== EF)),
-        UF = LF.wire[5],
-        ZF = VF.findIndex((FF => FF.wire[5] < UF)),
-        pF = -1 === ZF ? [...VF, LF] : [...VF.slice(0, ZF), LF, ...VF.slice(ZF)];
-      if (pF.length > 4) {
-        const FF = pF[pF.length - 1].wire[5];
-        pF.splice(pF.findIndex((LF => LF.wire[5] === FF)), 1)
+    function sI(II, LI, eI) {
+      const AI = JSON.stringify(LI.wire[1]),
+        XI = II.waiting.filter((II => JSON.stringify(II.wire[1]) !== AI)),
+        aI = LI.wire[5],
+        KI = XI.findIndex((II => II.wire[5] < aI)),
+        SI = -1 === KI ? [...XI, LI] : [...XI.slice(0, KI), LI, ...XI.slice(KI)];
+      if (SI.length > 4) {
+        const II = SI[SI.length - 1].wire[5];
+        SI.splice(SI.findIndex((LI => LI.wire[5] === II)), 1)
       }
       const {
-        plate: uF
-      } = FF, HF = null !== uF && uF.until > yF ? {
-        ...uF,
-        until: Math.max(yF, Math.min(uF.until, FF.plateShownAt + 1800))
-      } : uF;
+        plate: fI
+      } = II, GI = null !== fI && fI.until > eI ? {
+        ...fI,
+        until: Math.max(eI, Math.min(fI.until, II.plateShownAt + 1800))
+      } : fI;
       return {
-        ...FF,
-        plate: HF,
-        waiting: pF
+        ...II,
+        plate: GI,
+        waiting: SI
       }
     }
 
-    function tF(FF, LF) {
-      let yF = FF;
-      if (yF.big && LF >= yF.big.until + RF && (yF = {
-          ...yF,
+    function WI(II, LI) {
+      let eI = II;
+      if (eI.big && LI >= eI.big.until + wI && (eI = {
+          ...eI,
           big: null
-        }), yF.plate && LF < yF.plate.until + RF) return yF;
-      const EF = yF.waiting.filter((FF => LF - FF.at < 8e3));
-      if (0 === EF.length) return null === yF.plate && 0 === yF.waiting.length ? yF : {
-        ...yF,
+        }), eI.plate && LI < eI.plate.until + wI) return eI;
+      const AI = eI.waiting.filter((II => LI - II.at < 8e3));
+      if (0 === AI.length) return null === eI.plate && 0 === eI.waiting.length ? eI : {
+        ...eI,
         plate: null,
         waiting: []
       };
-      const [VF, ...UF] = EF, ZF = UF.length > 0 ? Math.min(VF.wire[3], 1800) : VF.wire[3];
+      const [XI, ...aI] = AI, KI = aI.length > 0 ? Math.min(XI.wire[3], 1800) : XI.wire[3];
       return {
-        ...yF,
+        ...eI,
         plate: {
-          ...VF,
-          until: LF + ZF
+          ...XI,
+          until: LI + KI
         },
-        plateShownAt: LF,
-        waiting: UF
+        plateShownAt: LI,
+        waiting: aI
       }
     }
-    const XF = "fortsRoundChanged",
-      kF = "fortsSelfChanged",
-      PF = "fortsToastChanged",
-      nF = "fortsMarkersChanged",
-      IF = "fortsRoundEndChanged",
-      DF = "fortsFrozenByChanged",
-      WF = "fortsItemChanged",
-      KF = "fortsBoardChanged",
-      cF = "fortsIntroChanged",
-      mF = ["", !1, 0, 0, [], null],
-      hF = "snowballFortsHintsSeen";
+    const FI = "fortsRoundChanged",
+      lI = "fortsSelfChanged",
+      nI = "fortsToastChanged",
+      DI = "fortsMarkersChanged",
+      OI = "fortsRoundEndChanged",
+      MI = "fortsFrozenByChanged",
+      NI = "fortsItemChanged",
+      ZI = "fortsBoardChanged",
+      jI = "fortsIntroChanged",
+      QI = ["", !1, 0, 0, [], null],
+      iI = "snowballFortsHintsSeen";
 
-    function zF() {
-      var FF;
-      return null !== (FF = wF.g.getItem(hF)) && void 0 !== FF ? FF : []
+    function VI() {
+      var II;
+      return null !== (II = dI.g.getItem(iI)) && void 0 !== II ? II : []
     }
 
-    function BF(FF) {
-      var LF;
-      const yF = FF[1][0];
-      return null !== (LF = VF.find((FF => FF === yF))) && void 0 !== LF ? LF : null
+    function EI(II) {
+      var LI;
+      const eI = II[1][0];
+      return null !== (LI = XI.find((II => II === eI))) && void 0 !== LI ? LI : null
     }
-    class oF {
+    class xI {
       constructor() {
         this.round = {
           wire: ["none"],
@@ -176,7 +176,7 @@ export const modules = {
           frozenMs: 1,
           thawing: !1,
           protectedEndsAt: 0
-        }, this.toasts = qF, this.intro = {
+        }, this.toasts = mI, this.intro = {
           map: "",
           isNew: !1,
           modifier: "",
@@ -192,154 +192,154 @@ export const modules = {
           endsAt: 0,
           ms: 1
         }, this.board = {
-          wire: mF,
+          wire: QI,
           startsAt: 0
         }, this.toastKey = 0, this.moveKey = 0, this.moveAt = 0, this.toastTimer = 0
       }
-      receiveRound(FF) {
-        const LF = "round" === FF[0] && "starting" !== FF[5] ? (0, aF.d)(FF[4], this.round.endsAt) : 0;
+      receiveRound(II) {
+        const LI = "round" === II[0] && "starting" !== II[5] ? (0, CI.d)(II[4], this.round.endsAt) : 0;
         this.round = {
-          wire: FF,
-          endsAt: LF,
-          move: this.lineMove(FF)
-        }, "round" === FF[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), "none" === FF[0] && this.receiveBoard(mF), MF.j.Hr(XF, this.round, !0)
+          wire: II,
+          endsAt: LI,
+          move: this.lineMove(II)
+        }, "round" === II[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), "none" === II[0] && this.receiveBoard(QI), zI.i.zy(FI, this.round, !0)
       }
-      lineMove(FF) {
-        const LF = this.round.wire;
-        if ("round" !== FF[0] || "starting" === FF[5]) return null;
-        if ("round" !== LF[0] || "starting" === LF[5] || LF[2] === FF[2]) return this.round.move;
-        const yF = FF[2] - LF[2],
-          EF = yF > 0 ? "Ice" : "Snow",
-          VF = Math.abs(yF),
-          UF = performance.now(),
-          ZF = this.round.move,
-          pF = (null === ZF || void 0 === ZF ? void 0 : ZF.gainer) === EF && UF - this.moveAt < 100;
-        return this.moveAt = UF, {
-          gainer: EF,
-          rows: pF ? ZF.rows + VF : VF,
+      lineMove(II) {
+        const LI = this.round.wire;
+        if ("round" !== II[0] || "starting" === II[5]) return null;
+        if ("round" !== LI[0] || "starting" === LI[5] || LI[2] === II[2]) return this.round.move;
+        const eI = II[2] - LI[2],
+          AI = eI > 0 ? "Ice" : "Snow",
+          XI = Math.abs(eI),
+          aI = performance.now(),
+          KI = this.round.move,
+          SI = (null === KI || void 0 === KI ? void 0 : KI.gainer) === AI && aI - this.moveAt < 100;
+        return this.moveAt = aI, {
+          gainer: AI,
+          rows: SI ? KI.rows + XI : XI,
           key: ++this.moveKey
         }
       }
-      receiveSelf(FF) {
-        let [, , LF, yF, EF] = FF;
-        const VF = performance.now(),
-          UF = this.self.frozenEndsAt > VF;
+      receiveSelf(II) {
+        let [, , LI, eI, AI] = II;
+        const XI = performance.now(),
+          aI = this.self.frozenEndsAt > XI;
         this.self = {
-          frozenEndsAt: LF > 0 ? VF + LF : 0,
-          frozenMs: LF > 0 ? UF ? this.self.frozenMs : LF : 1,
-          thawing: yF,
-          protectedEndsAt: EF > 0 ? VF + EF : 0
-        }, MF.j.Hr(kF, this.self, !0)
+          frozenEndsAt: LI > 0 ? XI + LI : 0,
+          frozenMs: LI > 0 ? aI ? this.self.frozenMs : LI : 1,
+          thawing: eI,
+          protectedEndsAt: AI > 0 ? XI + AI : 0
+        }, zI.i.zy(lI, this.self, !0)
       }
-      receiveToast(FF) {
-        const LF = this.unseenOnly(FF);
-        LF && this.setToasts(function(FF, LF, yF, VF) {
-          const UF = {
-            wire: LF,
-            key: yF,
-            at: VF,
-            until: VF + LF[3]
+      receiveToast(II) {
+        const LI = this.unseenOnly(II);
+        LI && this.setToasts(function(II, LI, eI, XI) {
+          const aI = {
+            wire: LI,
+            key: eI,
+            at: XI,
+            until: XI + LI[3]
           };
-          if ("big" === LF[0]) {
-            if (LF[5] === EF.Urgent || VF - FF.lastBigAt >= 15e3) {
+          if ("big" === LI[0]) {
+            if (LI[5] === AI.Urgent || XI - II.lastBigAt >= 15e3) {
               const {
-                big: LF
-              } = FF;
-              return tF({
-                ...null !== LF && LF.until - VF > LF.wire[3] / 2 && LF.wire[5] !== EF.Urgent ? fF(FF, {
-                  ...LF,
-                  at: VF,
-                  wire: gF(LF.wire, "plate", LF.wire[1])
-                }, VF) : FF,
-                big: UF,
-                lastBigAt: VF
-              }, VF)
+                big: LI
+              } = II;
+              return WI({
+                ...null !== LI && LI.until - XI > LI.wire[3] / 2 && LI.wire[5] !== AI.Urgent ? sI(II, {
+                  ...LI,
+                  at: XI,
+                  wire: UI(LI.wire, "plate", LI.wire[1])
+                }, XI) : II,
+                big: aI,
+                lastBigAt: XI
+              }, XI)
             }
-            return tF(fF(FF, {
-              ...UF,
-              wire: gF(LF, "plate", LF[1])
-            }, VF), VF)
+            return WI(sI(II, {
+              ...aI,
+              wire: UI(LI, "plate", LI[1])
+            }, XI), XI)
           }
-          return tF(fF(FF, UF, VF), VF)
-        }(this.toasts, LF, ++this.toastKey, performance.now()))
+          return WI(sI(II, aI, XI), XI)
+        }(this.toasts, LI, ++this.toastKey, performance.now()))
       }
-      receiveIntro(FF) {
-        let [LF, yF, EF, VF] = FF;
+      receiveIntro(II) {
+        let [LI, eI, AI, XI] = II;
         this.intro = {
-          map: LF,
-          isNew: yF,
-          modifier: EF,
+          map: LI,
+          isNew: eI,
+          modifier: AI,
           key: this.intro.key + 1,
-          until: performance.now() + VF
-        }, MF.j.Hr(cF, this.intro, !0)
+          until: performance.now() + XI
+        }, zI.i.zy(jI, this.intro, !0)
       }
-      receiveMarkers(FF) {
-        this.markers = FF, this.markersAt = performance.now(), MF.j.Hr(nF, this.markers, !0)
+      receiveMarkers(II) {
+        this.markers = II, this.markersAt = performance.now(), zI.i.zy(DI, this.markers, !0)
       }
-      receiveRoundEnd(FF) {
-        const LF = "roundEnd" === FF[0] ? performance.now() + FF[6] : 0;
+      receiveRoundEnd(II) {
+        const LI = "roundEnd" === II[0] ? performance.now() + II[6] : 0;
         this.roundEnd = {
-          wire: FF,
+          wire: II,
           key: this.roundEnd.key + 1,
-          closesAt: LF
-        }, MF.j.Hr(IF, this.roundEnd, !0)
+          closesAt: LI
+        }, zI.i.zy(OI, this.roundEnd, !0)
       }
-      receiveItem(FF) {
-        let [LF, yF, EF, VF] = FF;
+      receiveItem(II) {
+        let [LI, eI, AI, XI] = II;
         this.item = {
-          item: LF,
-          charges: yF,
-          endsAt: performance.now() + EF,
-          ms: Math.max(1, VF)
-        }, MF.j.Hr(WF, this.item, !0)
+          item: LI,
+          charges: eI,
+          endsAt: performance.now() + AI,
+          ms: Math.max(1, XI)
+        }, zI.i.zy(NI, this.item, !0)
       }
-      receiveBoard(FF) {
+      receiveBoard(II) {
         this.board = {
-          wire: FF,
-          startsAt: (0, aF.d)(FF[2], this.board.startsAt)
-        }, MF.j.Hr(KF, this.board, !0)
+          wire: II,
+          startsAt: (0, CI.d)(II[2], this.board.startsAt)
+        }, zI.i.zy(ZI, this.board, !0)
       }
-      receiveFrozenBy(FF) {
-        this.frozenBy = FF, MF.j.Hr(DF, this.frozenBy, !0)
+      receiveFrozenBy(II) {
+        this.frozenBy = II, zI.i.zy(MI, this.frozenBy, !0)
       }
-      unseenOnly(FF) {
-        const LF = BF(FF);
-        return LF && zF().includes(LF) ? "warmGot" === LF ? gF(FF, FF[0], ["warmReady"]) : null : FF
+      unseenOnly(II) {
+        const LI = EI(II);
+        return LI && VI().includes(LI) ? "warmGot" === LI ? UI(II, II[0], ["warmReady"]) : null : II
       }
       dispose() {
         window.clearTimeout(this.toastTimer)
       }
-      setToasts(FF) {
-        var LF;
+      setToasts(II) {
+        var LI;
         window.clearTimeout(this.toastTimer);
         const {
-          plate: yF
-        } = FF;
-        yF && yF.key !== (null === (LF = this.toasts.plate) || void 0 === LF ? void 0 : LF.key) && function(FF) {
-          const LF = BF(FF),
-            yF = zF();
-          LF && !yF.includes(LF) && wF.g.setItem(hF, [...yF, LF])
-        }(yF.wire), FF !== this.toasts && (this.toasts = FF, MF.j.Hr(PF, this.toasts, !0));
-        const EF = function(FF) {
-          const LF = [FF.big, FF.plate].filter((FF => null !== FF)).map((FF => FF.until + RF));
-          return LF.length > 0 ? Math.min(...LF) : null
-        }(FF);
-        null !== EF && (this.toastTimer = window.setTimeout((() => {
-          this.setToasts(tF(this.toasts, performance.now()))
-        }), Math.max(0, EF - performance.now())))
+          plate: eI
+        } = II;
+        eI && eI.key !== (null === (LI = this.toasts.plate) || void 0 === LI ? void 0 : LI.key) && function(II) {
+          const LI = EI(II),
+            eI = VI();
+          LI && !eI.includes(LI) && dI.g.setItem(iI, [...eI, LI])
+        }(eI.wire), II !== this.toasts && (this.toasts = II, zI.i.zy(nI, this.toasts, !0));
+        const AI = function(II) {
+          const LI = [II.big, II.plate].filter((II => null !== II)).map((II => II.until + wI));
+          return LI.length > 0 ? Math.min(...LI) : null
+        }(II);
+        null !== AI && (this.toastTimer = window.setTimeout((() => {
+          this.setToasts(WI(this.toasts, performance.now()))
+        }), Math.max(0, AI - performance.now())))
       }
     }
-    const sF = {
+    const YI = {
         Ice: "snowballFortsHud:teamIce",
         Snow: "snowballFortsHud:teamSnow"
       },
-      SF = {
+      rI = {
         jingle: "snowballFortsHud:itemJingle",
         reindeer: "snowballFortsHud:itemReindeer",
         mistletoe: "snowballFortsHud:itemMistletoe",
         scatter: "snowballFortsHud:itemScatter"
       },
-      lF = {
+      RI = {
         elfSpeed: {
           name: "snowballFortsHud:modifierElfSpeed",
           detail: "snowballFortsHud:modifierElfSpeedDetail"
@@ -353,7 +353,7 @@ export const modules = {
           detail: "snowballFortsHud:modifierCratePartyDetail"
         }
       },
-      OF = {
+      qI = {
         snowdrift: {
           title: "snowballFortsHud:momentSnowdrift",
           detail: "snowballFortsHud:momentSnowdriftDetail"
@@ -423,7 +423,7 @@ export const modules = {
           detail: "snowballFortsHud:momentIcebergDetail"
         }
       },
-      jF = {
+      tI = {
         throw: ["snowballFortsHud:toastThrow", ""],
         blizzard: ["snowballFortsHud:toastBlizzard", "snowballFortsHud:toastBlizzardDetail"],
         suddenDeath: ["snowballFortsHud:toastSuddenDeath", "snowballFortsHud:toastSuddenDeathDetail"],
@@ -441,12 +441,12 @@ export const modules = {
         warmWhere: ["snowballFortsHud:toastWarmWhere", "snowballFortsHud:toastWarmWhereDetail"],
         nextRoundSoon: ["snowballFortsHud:toastNextRoundSoon", "snowballFortsHud:toastNextRoundSoonDetail"]
       },
-      YF = {
+      gI = {
         itemRanOut: "snowballFortsHud:toastItemRanOut",
         itemLost: "snowballFortsHud:toastItemLost",
         itemEmpty: "snowballFortsHud:toastItemEmpty"
       },
-      xF = {
+      PI = {
         thawedYou: ["snowballFortsHud:toastThawedYou", "snowballFortsHud:toastBackInFight"],
         warmThawedYou: ["snowballFortsHud:toastWarmThawedYou", "snowballFortsHud:toastBackInFight"],
         mistletoeThawedYou: ["snowballFortsHud:toastMistletoeThawedYou", "snowballFortsHud:toastBackInFight"],
@@ -454,79 +454,79 @@ export const modules = {
         yourWarmThawed: ["snowballFortsHud:toastYourWarmThawed", "snowballFortsHud:toastTeamwork"]
       };
 
-    function TF(FF) {
-      return FF.length > 12 ? `${FF.slice(0,12)}\u2026` : FF
+    function bI(II) {
+      return II.length > 12 ? `${II.slice(0,12)}\u2026` : II
     }
-    var iF = yF(1343);
+    var kI = eI(1336);
 
-    function dF(FF) {
+    function oI(II) {
       let {
-        className: LF
-      } = FF;
-      return (0, iF.jsx)("svg", {
-        className: LF,
+        className: LI
+      } = II;
+      return (0, kI.jsx)("svg", {
+        className: LI,
         viewBox: "-12 -12 24 24",
         "aria-hidden": !0,
-        children: (0, iF.jsx)("g", {
+        children: (0, kI.jsx)("g", {
           stroke: "currentColor",
           strokeWidth: "2.2",
           strokeLinecap: "round",
           fill: "none",
-          children: [0, 60, 120].map((FF => (0, iF.jsxs)("g", {
-            transform: `rotate(${FF})`,
-            children: [(0, iF.jsx)("line", {
+          children: [0, 60, 120].map((II => (0, kI.jsxs)("g", {
+            transform: `rotate(${II})`,
+            children: [(0, kI.jsx)("line", {
               x1: "0",
               y1: "-10",
               x2: "0",
               y2: "10"
-            }), (0, iF.jsx)("polyline", {
+            }), (0, kI.jsx)("polyline", {
               points: "-3,-8 0,-5 3,-8"
-            }), (0, iF.jsx)("polyline", {
+            }), (0, kI.jsx)("polyline", {
               points: "-3,8 0,5 3,8"
             })]
-          }, FF)))
+          }, II)))
         })
       })
     }
 
-    function FL(FF) {
+    function IL(II) {
       let {
-        className: LF
-      } = FF;
-      return (0, iF.jsxs)("svg", {
-        className: LF,
+        className: LI
+      } = II;
+      return (0, kI.jsxs)("svg", {
+        className: LI,
         viewBox: "0 0 24 28",
         "aria-hidden": !0,
-        children: [(0, iF.jsx)("circle", {
+        children: [(0, kI.jsx)("circle", {
           cx: "12",
           cy: "19",
           r: "7.5",
           fill: "currentColor"
-        }), (0, iF.jsx)("circle", {
+        }), (0, kI.jsx)("circle", {
           cx: "12",
           cy: "8.5",
           r: "5",
           fill: "currentColor"
-        }), (0, iF.jsx)("rect", {
+        }), (0, kI.jsx)("rect", {
           x: "7",
           y: "1",
           width: "10",
           height: "3",
           fill: "#2b2f3a"
-        }), (0, iF.jsx)("circle", {
+        }), (0, kI.jsx)("circle", {
           cx: "10.2",
           cy: "8",
           r: "0.9",
           fill: "#2b2f3a"
-        }), (0, iF.jsx)("circle", {
+        }), (0, kI.jsx)("circle", {
           cx: "13.8",
           cy: "8",
           r: "0.9",
           fill: "#2b2f3a"
-        }), (0, iF.jsx)("path", {
+        }), (0, kI.jsx)("path", {
           d: "M12 9.5 L16.5 10.6 L12 11.1 Z",
           fill: "#f08a24"
-        }), (0, iF.jsx)("rect", {
+        }), (0, kI.jsx)("rect", {
           x: "6.5",
           y: "12.6",
           width: "11",
@@ -536,48 +536,48 @@ export const modules = {
       })
     }
 
-    function LL(FF) {
+    function LL(II) {
       let {
-        className: LF
-      } = FF;
-      return (0, iF.jsxs)("svg", {
-        className: LF,
+        className: LI
+      } = II;
+      return (0, kI.jsxs)("svg", {
+        className: LI,
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: [(0, iF.jsx)("rect", {
+        children: [(0, kI.jsx)("rect", {
           x: "3",
           y: "9",
           width: "18",
           height: "13",
           fill: "#d7263d"
-        }), (0, iF.jsx)("rect", {
+        }), (0, kI.jsx)("rect", {
           x: "2",
           y: "6",
           width: "20",
           height: "4.5",
           fill: "#e63b50"
-        }), (0, iF.jsx)("rect", {
+        }), (0, kI.jsx)("rect", {
           x: "10.5",
           y: "6",
           width: "3",
           height: "16",
           fill: "#ffd34d"
-        }), (0, iF.jsx)("path", {
+        }), (0, kI.jsx)("path", {
           d: "M12 6 C9 1 4.5 3 7 6 Z M12 6 C15 1 19.5 3 17 6 Z",
           fill: "#ffd34d"
         })]
       })
     }
 
-    function yL(FF) {
+    function eL(II) {
       let {
-        className: LF
-      } = FF;
-      return (0, iF.jsx)("svg", {
-        className: LF,
+        className: LI
+      } = II;
+      return (0, kI.jsx)("svg", {
+        className: LI,
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: (0, iF.jsx)("path", {
+        children: (0, kI.jsx)("path", {
           d: "M12 2 L14.9 8.6 L22 9.3 L16.6 14 L18.2 21 L12 17.3 L5.8 21 L7.4 14 L2 9.3 L9.1 8.6 Z",
           fill: "#ffd23f",
           stroke: "#12202e",
@@ -586,12 +586,12 @@ export const modules = {
         })
       })
     }
-    const EL = {
+    const AL = {
         victory: "snowballFortsHud:victory",
         defeat: "snowballFortsHud:defeat",
         draw: "snowballFortsHud:draw"
       },
-      VL = {
+      XL = {
         freezer: {
           title: "snowballFortsHud:topFreezer",
           count: "snowballFortsHud:freezes"
@@ -601,141 +601,141 @@ export const modules = {
           count: "snowballFortsHud:thaws"
         }
       },
-      UL = (0, uF.memo)((function(FF) {
+      aL = (0, fI.memo)((function(II) {
         let {
-          store: LF
-        } = FF;
+          store: LI
+        } = II;
         const {
-          t: yF
-        } = (0, GF.H)(), EF = (0, bF.g)(IF, LF.roundEnd), VF = Math.max(0, Math.ceil((0, QF.d)(EF.closesAt))), {
-          wire: UF
-        } = EF, ZF = "roundEnd" === UF[0];
-        if ((0, vF.b)("FortsStateRoundOver", ZF), !ZF) return null;
-        const [, pF, uF, HF, NF, rF, , AF, JF, eF] = UF, MF = function(FF, LF) {
-          let [, , yF, EF, VF, , , , , , UF] = LF;
-          if (!yF) return "suddenDeathTime" === UF ? FF("snowballFortsHud:decidedLevel") : "";
-          const ZF = FF(sF[yF]),
-            pF = FF(sF["Ice" === yF ? "Snow" : "Ice"]),
-            uF = "Ice" === yF ? EF : VF - EF;
-          switch (UF) {
+          t: eI
+        } = (0, cI.C)(), AI = (0, BI.m)(OI, LI.roundEnd), XI = Math.max(0, Math.ceil((0, pI.e)(AI.closesAt))), {
+          wire: aI
+        } = AI, KI = "roundEnd" === aI[0];
+        if ((0, hI.b)("FortsStateRoundOver", KI), !KI) return null;
+        const [, SI, fI, GI, uI, yI, , TI, vI, JI] = aI, zI = function(II, LI) {
+          let [, , eI, AI, XI, , , , , , aI] = LI;
+          if (!eI) return "suddenDeathTime" === aI ? II("snowballFortsHud:decidedLevel") : "";
+          const KI = II(YI[eI]),
+            SI = II(YI["Ice" === eI ? "Snow" : "Ice"]),
+            fI = "Ice" === eI ? AI : XI - AI;
+          switch (aI) {
             case "fort":
-              return FF("snowballFortsHud:decidedFort", {
-                team: ZF,
-                loser: pF
+              return II("snowballFortsHud:decidedFort", {
+                team: KI,
+                loser: SI
               });
             case "ground":
-              return FF("snowballFortsHud:decidedGround", {
-                team: ZF,
-                won: uF,
-                lost: VF - uF
+              return II("snowballFortsHud:decidedGround", {
+                team: KI,
+                won: fI,
+                lost: XI - fI
               });
             case "suddenDeath":
-              return FF("snowballFortsHud:decidedSuddenDeath", {
-                team: ZF
+              return II("snowballFortsHud:decidedSuddenDeath", {
+                team: KI
               });
             case "suddenDeathTime":
-              return FF("snowballFortsHud:decidedSuddenDeathTime", {
-                team: ZF
+              return II("snowballFortsHud:decidedSuddenDeathTime", {
+                team: KI
               });
             case "teamLeft":
-              return FF("snowballFortsHud:decidedTeamLeft", {
-                team: ZF,
-                loser: pF
+              return II("snowballFortsHud:decidedTeamLeft", {
+                team: KI,
+                loser: SI
               });
             default:
-              return FF("snowballFortsHud:teamWins", {
-                team: ZF
+              return II("snowballFortsHud:teamWins", {
+                team: KI
               })
           }
-        }(yF, UF);
-        return (0, iF.jsxs)("div", {
-          className: CF()("FortsRoundEnd", `Result-${pF}`, uF && `Winner-${uF}`),
-          children: [(0, iF.jsx)("div", {
+        }(eI, aI);
+        return (0, kI.jsxs)("div", {
+          className: HI()("FortsRoundEnd", `Result-${SI}`, fI && `Winner-${fI}`),
+          children: [(0, kI.jsx)("div", {
             className: "FortsRibbonWrap",
-            children: (0, iF.jsx)("div", {
+            children: (0, kI.jsx)("div", {
               className: "FortsRibbon",
-              children: (0, iF.jsx)("span", {
-                children: yF(EL[pF])
+              children: (0, kI.jsx)("span", {
+                children: eI(AL[SI])
               })
             })
-          }), MF && (0, iF.jsx)("div", {
+          }), zI && (0, kI.jsx)("div", {
             className: "FortsRoundEndSub",
-            children: MF
-          }), (0, iF.jsxs)("div", {
+            children: zI
+          }), (0, kI.jsxs)("div", {
             className: "FortsRoundEndLine",
-            children: [(0, iF.jsx)(dF, {
+            children: [(0, kI.jsx)(oI, {
               className: "FortsRoundEndCrest Ice"
-            }), (0, iF.jsxs)("div", {
+            }), (0, kI.jsxs)("div", {
               className: "FortsRoundEndTrack",
-              children: [(0, iF.jsx)("i", {
+              children: [(0, kI.jsx)("i", {
                 style: {
-                  width: HF / NF * 100 + "%"
+                  width: GI / uI * 100 + "%"
                 }
-              }), (0, iF.jsx)("b", {
+              }), (0, kI.jsx)("b", {
                 style: {
-                  left: HF / NF * 100 + "%"
+                  left: GI / uI * 100 + "%"
                 }
               })]
-            }), (0, iF.jsx)(FL, {
+            }), (0, kI.jsx)(IL, {
               className: "FortsRoundEndCrest Snow"
             })]
-          }), (0, iF.jsx)("div", {
+          }), (0, kI.jsx)("div", {
             className: "FortsRoundEndYou",
-            children: yF("snowballFortsHud:youStats", {
-              freezes: JF,
-              thaws: eF
+            children: eI("snowballFortsHud:youStats", {
+              freezes: vI,
+              thaws: JI
             })
-          }), rF.length > 0 && (0, iF.jsx)("div", {
+          }), yI.length > 0 && (0, kI.jsx)("div", {
             className: "FortsAwards",
-            children: rF.map((FF => {
-              let [LF, EF, VF, UF] = FF;
-              return (0, iF.jsxs)("div", {
-                className: CF()("FortsAward", `Team-${UF}`),
-                children: [(0, iF.jsx)("div", {
+            children: yI.map((II => {
+              let [LI, AI, XI, aI] = II;
+              return (0, kI.jsxs)("div", {
+                className: HI()("FortsAward", `Team-${aI}`),
+                children: [(0, kI.jsx)("div", {
                   className: "FortsAwardTitle",
-                  children: yF(VL[LF].title)
-                }), (0, iF.jsx)("div", {
-                  className: CF()("FortsAwardName", {
-                    Long: EF.length > 14
+                  children: eI(XL[LI].title)
+                }), (0, kI.jsx)("div", {
+                  className: HI()("FortsAwardName", {
+                    Long: AI.length > 14
                   }),
-                  children: EF
-                }), (0, iF.jsx)("div", {
+                  children: AI
+                }), (0, kI.jsx)("div", {
                   className: "FortsAwardValue",
-                  children: yF(VL[LF].count, {
-                    count: VF
+                  children: eI(XL[LI].count, {
+                    count: XI
                   })
                 })]
-              }, LF)
+              }, LI)
             }))
-          }), (0, iF.jsxs)("div", {
+          }), (0, kI.jsxs)("div", {
             className: "FortsNextRound",
-            children: [yF("snowballFortsHud:toLobby", {
-              seconds: VF
-            }), AF && (0, iF.jsx)("b", {
-              children: yF("snowballFortsHud:nextMap", {
-                map: AF
+            children: [eI("snowballFortsHud:toLobby", {
+              seconds: XI
+            }), TI && (0, kI.jsx)("b", {
+              children: eI("snowballFortsHud:nextMap", {
+                map: TI
               })
             })]
           })]
-        }, EF.key)
+        }, AI.key)
       }));
-    var ZL = yF(15),
-      pL = yF(1842);
-    const uL = {
+    var KL = eI(26),
+      SL = eI(1784);
+    const fL = {
       gift: {
         Icon: LL,
         fill: "Gold"
       },
       crate: {
-        Icon: function(FF) {
+        Icon: function(II) {
           let {
-            className: LF
-          } = FF;
-          return (0, iF.jsxs)("svg", {
-            className: LF,
+            className: LI
+          } = II;
+          return (0, kI.jsxs)("svg", {
+            className: LI,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, iF.jsx)("rect", {
+            children: [(0, kI.jsx)("rect", {
               x: "3",
               y: "4",
               width: "18",
@@ -743,11 +743,11 @@ export const modules = {
               fill: "#c98a4b",
               stroke: "#12202e",
               strokeWidth: "1.4"
-            }), (0, iF.jsx)("path", {
+            }), (0, kI.jsx)("path", {
               d: "M3 4 L21 20 M21 4 L3 20",
               stroke: "#8a5428",
               strokeWidth: "2"
-            }), (0, iF.jsx)("rect", {
+            }), (0, kI.jsx)("rect", {
               x: "3",
               y: "4",
               width: "18",
@@ -756,7 +756,7 @@ export const modules = {
               stroke: "#8a5428",
               strokeWidth: "2.6",
               transform: "scale(0.86) translate(1.95 1.95)"
-            }), (0, iF.jsx)("rect", {
+            }), (0, kI.jsx)("rect", {
               x: "10.5",
               y: "4",
               width: "3",
@@ -768,34 +768,34 @@ export const modules = {
         fill: "Gold"
       },
       jingle: {
-        Icon: function(FF) {
+        Icon: function(II) {
           let {
-            className: LF
-          } = FF;
-          return (0, iF.jsxs)("svg", {
-            className: LF,
+            className: LI
+          } = II;
+          return (0, kI.jsxs)("svg", {
+            className: LI,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, iF.jsx)("path", {
+            children: [(0, kI.jsx)("path", {
               d: "M12 3 C7.5 3 6.5 7 6.5 11 L6 15.5 L4 18 L20 18 L18 15.5 L17.5 11 C17.5 7 16.5 3 12 3 Z",
               fill: "#ffcc4d",
               stroke: "#12202e",
               strokeWidth: "1.4",
               strokeLinejoin: "round"
-            }), (0, iF.jsx)("path", {
+            }), (0, kI.jsx)("path", {
               d: "M9 6.5 C8.4 8 8.3 10 8.3 12",
               stroke: "#fff3c4",
               strokeWidth: "1.4",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, iF.jsx)("circle", {
+            }), (0, kI.jsx)("circle", {
               cx: "12",
               cy: "20",
               r: "2",
               fill: "#c8102e",
               stroke: "#12202e",
               strokeWidth: "1.2"
-            }), (0, iF.jsx)("path", {
+            }), (0, kI.jsx)("path", {
               d: "M8.5 3.5 L12 1.5 L15.5 3.5",
               stroke: "#c8102e",
               strokeWidth: "2",
@@ -807,27 +807,27 @@ export const modules = {
         fill: "Berry"
       },
       scatter: {
-        Icon: function(FF) {
+        Icon: function(II) {
           let {
-            className: LF
-          } = FF;
-          return (0, iF.jsxs)("svg", {
-            className: LF,
+            className: LI
+          } = II;
+          return (0, kI.jsxs)("svg", {
+            className: LI,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, iF.jsx)("path", {
+            children: [(0, kI.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#12202e",
               strokeWidth: "5.6",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, iF.jsx)("path", {
+            }), (0, kI.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#ffffff",
               strokeWidth: "3.4",
               strokeLinecap: "round",
               fill: "none"
-            }), (0, iF.jsx)("path", {
+            }), (0, kI.jsx)("path", {
               d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
               stroke: "#c8102e",
               strokeWidth: "3.4",
@@ -839,25 +839,25 @@ export const modules = {
         fill: "Candy"
       },
       reindeer: {
-        Icon: function(FF) {
+        Icon: function(II) {
           let {
-            className: LF
-          } = FF;
-          return (0, iF.jsxs)("svg", {
-            className: LF,
+            className: LI
+          } = II;
+          return (0, kI.jsxs)("svg", {
+            className: LI,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, iF.jsxs)("g", {
+            children: [(0, kI.jsxs)("g", {
               stroke: "#b9773e",
               strokeWidth: "2.2",
               strokeLinecap: "round",
               fill: "none",
-              children: [(0, iF.jsx)("path", {
+              children: [(0, kI.jsx)("path", {
                 d: "M9 13 C7 10 5 8 4 3 M6.2 8.5 L2.5 7.5 M7.8 10.8 L4.5 11.5"
-              }), (0, iF.jsx)("path", {
+              }), (0, kI.jsx)("path", {
                 d: "M15 13 C17 10 19 8 20 3 M17.8 8.5 L21.5 7.5 M16.2 10.8 L19.5 11.5"
               })]
-            }), (0, iF.jsx)("ellipse", {
+            }), (0, kI.jsx)("ellipse", {
               cx: "12",
               cy: "16",
               rx: "4.2",
@@ -865,19 +865,19 @@ export const modules = {
               fill: "#9b5f2e",
               stroke: "#12202e",
               strokeWidth: "1.2"
-            }), (0, iF.jsx)("circle", {
+            }), (0, kI.jsx)("circle", {
               cx: "12",
               cy: "19.6",
               r: "2.1",
               fill: "#e0334d",
               stroke: "#12202e",
               strokeWidth: "1"
-            }), (0, iF.jsx)("circle", {
+            }), (0, kI.jsx)("circle", {
               cx: "10.3",
               cy: "14.8",
               r: "0.9",
               fill: "#12202e"
-            }), (0, iF.jsx)("circle", {
+            }), (0, kI.jsx)("circle", {
               cx: "13.7",
               cy: "14.8",
               r: "0.9",
@@ -888,45 +888,45 @@ export const modules = {
         fill: "Brown"
       },
       mistletoe: {
-        Icon: function(FF) {
+        Icon: function(II) {
           let {
-            className: LF
-          } = FF;
-          return (0, iF.jsxs)("svg", {
-            className: LF,
+            className: LI
+          } = II;
+          return (0, kI.jsxs)("svg", {
+            className: LI,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, iF.jsx)("path", {
+            children: [(0, kI.jsx)("path", {
               d: "M12 2 L12 8",
               stroke: "#c8102e",
               strokeWidth: "2",
               strokeLinecap: "round"
-            }), (0, iF.jsx)("path", {
+            }), (0, kI.jsx)("path", {
               d: "M12 9 C7 6 3 8 2.5 12 C6.5 13 10 12 12 9 Z",
               fill: "#3fae5a",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, iF.jsx)("path", {
+            }), (0, kI.jsx)("path", {
               d: "M12 9 C17 6 21 8 21.5 12 C17.5 13 14 12 12 9 Z",
               fill: "#2c8a4f",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, iF.jsx)("path", {
+            }), (0, kI.jsx)("path", {
               d: "M12 10 C9 13 9 17 11 20 C13.5 17 14 13 12 10 Z",
               fill: "#3fae5a",
               stroke: "#12202e",
               strokeWidth: "1.2",
               strokeLinejoin: "round"
-            }), (0, iF.jsx)("circle", {
+            }), (0, kI.jsx)("circle", {
               cx: "9.5",
               cy: "12.8",
               r: "1.7",
               fill: "#ffffff",
               stroke: "#12202e",
               strokeWidth: "1"
-            }), (0, iF.jsx)("circle", {
+            }), (0, kI.jsx)("circle", {
               cx: "14.5",
               cy: "12.8",
               r: "1.7",
@@ -939,21 +939,21 @@ export const modules = {
         fill: "Pine"
       },
       warm: {
-        Icon: function(FF) {
+        Icon: function(II) {
           let {
-            className: LF
-          } = FF;
-          return (0, iF.jsxs)("svg", {
-            className: LF,
+            className: LI
+          } = II;
+          return (0, kI.jsxs)("svg", {
+            className: LI,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, iF.jsx)("path", {
+            children: [(0, kI.jsx)("path", {
               d: "M12 2 C13 6 18 8 18 14 C18 18.5 15.3 22 12 22 C8.7 22 6 18.5 6 14 C6 11 7.5 9.5 8.5 8.5 C8.7 10.5 9.5 11.5 10.5 12 C10.5 8 11 5 12 2 Z",
               fill: "#ff7a1a",
               stroke: "#12202e",
               strokeWidth: "1.4",
               strokeLinejoin: "round"
-            }), (0, iF.jsx)("path", {
+            }), (0, kI.jsx)("path", {
               d: "M12 11 C13 13 15 14.5 15 17 C15 19 13.7 20.5 12 20.5 C10.3 20.5 9 19 9 17 C9 15 11 13.5 12 11 Z",
               fill: "#ffd23f"
             })]
@@ -962,27 +962,27 @@ export const modules = {
         fill: "Berry"
       },
       snowflake: {
-        Icon: dF,
+        Icon: oI,
         fill: "Ice"
       },
       snowman: {
-        Icon: FL,
+        Icon: IL,
         fill: "Ice"
       },
       star: {
-        Icon: yL,
+        Icon: eL,
         fill: "Pine"
       },
       wall: {
-        Icon: function(FF) {
+        Icon: function(II) {
           let {
-            className: LF
-          } = FF;
-          return (0, iF.jsxs)("svg", {
-            className: LF,
+            className: LI
+          } = II;
+          return (0, kI.jsxs)("svg", {
+            className: LI,
             viewBox: "0 0 24 24",
             "aria-hidden": !0,
-            children: [(0, iF.jsx)("rect", {
+            children: [(0, kI.jsx)("rect", {
               x: "2",
               y: "5",
               width: "20",
@@ -990,7 +990,7 @@ export const modules = {
               fill: "#ffffff",
               stroke: "#12202e",
               strokeWidth: "1.4"
-            }), (0, iF.jsx)("path", {
+            }), (0, kI.jsx)("path", {
               d: "M2 10 H22 M2 15 H22 M9 5 V10 M16 5 V10 M5.5 10 V15 M12.5 10 V15 M19 10 V15 M9 15 V20 M16 15 V20",
               stroke: "#8fb4d6",
               strokeWidth: "1.4"
@@ -1001,709 +1001,709 @@ export const modules = {
       }
     };
 
-    function HL(FF) {
+    function GL(II) {
       let {
-        icon: LF,
-        className: yF
-      } = FF;
-      if (!LF || !(LF in uL)) return null;
+        icon: LI,
+        className: eI
+      } = II;
+      if (!LI || !(LI in fL)) return null;
       const {
-        Icon: EF,
-        fill: VF
-      } = uL[LF];
-      return (0, iF.jsx)("div", {
-        className: `FortsBadge Fill-${VF}${yF?` ${yF}`:""}`,
-        children: (0, iF.jsx)(EF, {})
+        Icon: AI,
+        fill: XI
+      } = fL[LI];
+      return (0, kI.jsx)("div", {
+        className: `FortsBadge Fill-${XI}${eI?` ${eI}`:""}`,
+        children: (0, kI.jsx)(AI, {})
       })
     }
-    const NL = "snowballFortsIntroShown";
+    const uL = "snowballFortsIntroShown";
 
-    function rL(FF) {
-      var LF;
-      const yF = (0, bF.g)(cF, FF.intro),
-        [EF, VF] = (0, uF.useState)(null);
-      (0, uF.useEffect)((() => {
-        var FF;
-        const LF = performance.now();
-        if (yF.until <= LF) return;
-        const EF = null !== (FF = wF.g.getItem(NL)) && void 0 !== FF ? FF : 0;
-        wF.g.setItem(NL, EF + 1);
-        const UF = EF < 3;
-        VF({
-          view: yF,
-          card: UF,
-          until: UF ? LF + 11e3 : yF.until,
-          closableAt: LF + 1e3
+    function yL(II) {
+      var LI;
+      const eI = (0, BI.m)(jI, II.intro),
+        [AI, XI] = (0, fI.useState)(null);
+      (0, fI.useEffect)((() => {
+        var II;
+        const LI = performance.now();
+        if (eI.until <= LI) return;
+        const AI = null !== (II = dI.g.getItem(uL)) && void 0 !== II ? II : 0;
+        dI.g.setItem(uL, AI + 1);
+        const aI = AI < 3;
+        XI({
+          view: eI,
+          card: aI,
+          until: aI ? LI + 11e3 : eI.until,
+          closableAt: LI + 1e3
         })
-      }), [yF]);
+      }), [eI]);
       return {
-        shown: function(FF) {
-          const [, LF] = (0, uF.useState)(0);
-          return (0, uF.useEffect)((() => {
-            const yF = FF - performance.now();
-            if (yF <= 0) return;
-            const EF = window.setTimeout((() => {
-              LF((FF => FF + 1))
-            }), yF);
+        shown: function(II) {
+          const [, LI] = (0, fI.useState)(0);
+          return (0, fI.useEffect)((() => {
+            const eI = II - performance.now();
+            if (eI <= 0) return;
+            const AI = window.setTimeout((() => {
+              LI((II => II + 1))
+            }), eI);
             return () => {
-              window.clearTimeout(EF)
+              window.clearTimeout(AI)
             }
-          }), [FF]), FF > performance.now()
-        }(null !== (LF = null === EF || void 0 === EF ? void 0 : EF.until) && void 0 !== LF ? LF : 0) ? EF : null,
-        close: (0, uF.useCallback)((() => {
-          VF(null)
+          }), [II]), II > performance.now()
+        }(null !== (LI = null === AI || void 0 === AI ? void 0 : AI.until) && void 0 !== LI ? LI : 0) ? AI : null,
+        close: (0, fI.useCallback)((() => {
+          XI(null)
         }), [])
       }
     }
 
-    function AL(FF) {
+    function TL(II) {
       let {
-        view: LF
-      } = FF;
+        view: LI
+      } = II;
       const {
-        t: yF
-      } = (0, GF.H)();
-      return (0, iF.jsxs)(iF.Fragment, {
-        children: [LF.map, LF.isNew && (0, iF.jsx)("span", {
+        t: eI
+      } = (0, cI.C)();
+      return (0, kI.jsxs)(kI.Fragment, {
+        children: [LI.map, LI.isNew && (0, kI.jsx)("span", {
           className: "FortsNewMap",
-          children: yF("clientGameLobby:new")
-        }), LF.modifier && `${LF.map?" \xb7 ":""}${yF(lF[LF.modifier].name)}`]
+          children: eI("clientGameLobby:new")
+        }), LI.modifier && `${LI.map?" \xb7 ":""}${eI(RI[LI.modifier].name)}`]
       })
     }
 
-    function CL(FF) {
-      var LF, yF;
+    function HL(II) {
+      var LI, eI;
       let {
-        shown: EF,
-        team: VF,
-        close: UF
-      } = FF;
+        shown: AI,
+        team: XI,
+        close: aI
+      } = II;
       const {
-        t: ZF
-      } = (0, GF.H)(), {
-        isTouchScreen: pF
-      } = (0, ZL.k)(["isTouchScreen"]), HF = (0, pL.D)(), [NF, rF] = (0, uF.useState)(null), {
-        top: AF
-      } = (0, eF.O)(NF), JF = null !== (LF = null === EF || void 0 === EF ? void 0 : EF.card) && void 0 !== LF && LF;
-      (0, vF.b)("FortsStateIntro", JF);
-      const bF = null !== (yF = null === EF || void 0 === EF ? void 0 : EF.closableAt) && void 0 !== yF ? yF : 0;
-      if ((0, uF.useEffect)((() => {
-          if (!JF) return;
-          const FF = () => {
-            performance.now() >= bF && UF()
+        t: KI
+      } = (0, cI.C)(), {
+        isTouchScreen: SI
+      } = (0, KL.n)(["isTouchScreen"]), GI = (0, SL.w)(), [uI, yI] = (0, fI.useState)(null), {
+        top: TI
+      } = (0, JI.G)(uI), vI = null !== (LI = null === AI || void 0 === AI ? void 0 : AI.card) && void 0 !== LI && LI;
+      (0, hI.b)("FortsStateIntro", vI);
+      const BI = null !== (eI = null === AI || void 0 === AI ? void 0 : AI.closableAt) && void 0 !== eI ? eI : 0;
+      if ((0, fI.useEffect)((() => {
+          if (!vI) return;
+          const II = () => {
+            performance.now() >= BI && aI()
           };
-          return window.addEventListener("pointerdown", FF, !0), () => {
-            window.removeEventListener("pointerdown", FF, !0)
+          return window.addEventListener("pointerdown", II, !0), () => {
+            window.removeEventListener("pointerdown", II, !0)
           }
-        }), [JF, bF, UF]), !JF || !EF) return null;
-      const QF = Boolean(EF.view.map || EF.view.modifier);
-      return (0, iF.jsxs)("div", {
-        ref: rF,
-        className: CF()("FortsIntro", `Team-${VF}`),
-        style: null === AF ? void 0 : {
-          top: `max(${AF}px, calc(var(--fortsTopBarBottom, 0px) + 0.75rem))`
+        }), [vI, BI, aI]), !vI || !AI) return null;
+      const pI = Boolean(AI.view.map || AI.view.modifier);
+      return (0, kI.jsxs)("div", {
+        ref: yI,
+        className: HI()("FortsIntro", `Team-${XI}`),
+        style: null === TI ? void 0 : {
+          top: `max(${TI}px, calc(var(--fortsTopBarBottom, 0px) + 0.75rem))`
         },
-        children: [QF && (0, iF.jsx)("div", {
+        children: [pI && (0, kI.jsx)("div", {
           className: "FortsIntroMap",
-          children: (0, iF.jsx)(AL, {
-            view: EF.view
+          children: (0, kI.jsx)(TL, {
+            view: AI.view
           })
-        }), (0, iF.jsx)("div", {
+        }), (0, kI.jsx)("div", {
           className: "FortsIntroLead",
-          children: ZF("snowballFortsHud:youreOn")
-        }), (0, iF.jsxs)("div", {
+          children: KI("snowballFortsHud:youreOn")
+        }), (0, kI.jsxs)("div", {
           className: "FortsIntroTeam",
-          children: ["Ice" === VF ? (0, iF.jsx)(dF, {
+          children: ["Ice" === XI ? (0, kI.jsx)(oI, {
             className: "FortsIntroCrest"
-          }) : (0, iF.jsx)(FL, {
+          }) : (0, kI.jsx)(IL, {
             className: "FortsIntroCrest"
-          }), ZF(sF[VF])]
-        }), (0, iF.jsx)("div", {
+          }), KI(YI[XI])]
+        }), (0, kI.jsx)("div", {
           className: "FortsIntroGoal",
-          children: ZF("snowballFortsHud:introGoal")
-        }), (0, iF.jsxs)("div", {
+          children: KI("snowballFortsHud:introGoal")
+        }), (0, kI.jsxs)("div", {
           className: "FortsIntroSteps",
-          children: [(0, iF.jsx)(GL, {
+          children: [(0, kI.jsx)(cL, {
             icon: "snowflake",
-            text: ZF("snowballFortsHud:stepThrow")
-          }), (0, iF.jsx)(GL, {
+            text: KI("snowballFortsHud:stepThrow")
+          }), (0, kI.jsx)(cL, {
             icon: "wall",
-            text: ZF("snowballFortsHud:stepBuild")
-          }), (0, iF.jsx)(GL, {
+            text: KI("snowballFortsHud:stepBuild")
+          }), (0, kI.jsx)(cL, {
             icon: "snowman",
-            text: ZF("snowballFortsHud:stepThaw")
+            text: KI("snowballFortsHud:stepThaw")
           })]
-        }), !HF && (0, iF.jsx)("div", {
+        }), !GI && (0, kI.jsx)("div", {
           className: "FortsIntroClose",
-          children: ZF(pF ? "snowballFortsHud:tapToClose" : "snowballFortsHud:clickToClose")
+          children: KI(SI ? "snowballFortsHud:tapToClose" : "snowballFortsHud:clickToClose")
         })]
-      }, EF.view.key)
+      }, AI.view.key)
     }
 
-    function JL(FF) {
+    function vL(II) {
       let {
-        shown: LF,
-        team: yF
-      } = FF;
+        shown: LI,
+        team: eI
+      } = II;
       const {
-        t: EF
-      } = (0, GF.H)();
-      if (!LF || LF.card) return null;
-      const VF = Boolean(LF.view.map || LF.view.modifier);
-      return (0, iF.jsxs)("div", {
-        className: CF()("FortsTeamChip", `Team-${yF}`),
-        children: ["Ice" === yF ? (0, iF.jsx)(dF, {
+        t: AI
+      } = (0, cI.C)();
+      if (!LI || LI.card) return null;
+      const XI = Boolean(LI.view.map || LI.view.modifier);
+      return (0, kI.jsxs)("div", {
+        className: HI()("FortsTeamChip", `Team-${eI}`),
+        children: ["Ice" === eI ? (0, kI.jsx)(oI, {
           className: "FortsTeamChipCrest"
-        }) : (0, iF.jsx)(FL, {
+        }) : (0, kI.jsx)(IL, {
           className: "FortsTeamChipCrest"
-        }), (0, iF.jsx)("b", {
-          children: EF(sF[yF])
-        }), VF && (0, iF.jsx)("span", {
-          children: (0, iF.jsx)(AL, {
-            view: LF.view
+        }), (0, kI.jsx)("b", {
+          children: AI(YI[eI])
+        }), XI && (0, kI.jsx)("span", {
+          children: (0, kI.jsx)(TL, {
+            view: LI.view
           })
         })]
-      }, LF.view.key)
+      }, LI.view.key)
     }
 
-    function GL(FF) {
+    function cL(II) {
       let {
-        icon: LF,
-        text: yF
-      } = FF;
-      return (0, iF.jsxs)("div", {
+        icon: LI,
+        text: eI
+      } = II;
+      return (0, kI.jsxs)("div", {
         className: "FortsStep",
-        children: [(0, iF.jsx)(HL, {
-          icon: LF,
+        children: [(0, kI.jsx)(GL, {
+          icon: LI,
           className: "FortsStepBadge"
-        }), (0, iF.jsx)("span", {
-          children: yF
+        }), (0, kI.jsx)("span", {
+          children: eI
         })]
       })
     }
-    var eL = yF(65381),
-      bL = yF(65383);
+    var JL = eI(65467),
+      BL = eI(65474);
 
-    function vL(FF) {
+    function hL(II) {
       let {
-        store: LF,
-        roundOver: yF
-      } = FF;
+        store: LI,
+        roundOver: eI
+      } = II;
       const {
-        t: EF
-      } = (0, GF.H)(), {
-        wire: VF,
-        startsAt: UF
-      } = (0, bF.g)(KF, LF.board), [ZF, pF, , uF, , HF] = VF, NF = uF > 0;
-      return !ZF || yF && !NF ? null : (0, iF.jsx)(eL.c, {
-        status: (0, iF.jsx)(bL.h, {
-          waiting: NF,
-          waitingFor: uF,
-          startsAt: UF,
-          lead: (0, iF.jsxs)(iF.Fragment, {
-            children: [ZF, pF && (0, iF.jsx)("span", {
+        t: AI
+      } = (0, cI.C)(), {
+        wire: XI,
+        startsAt: aI
+      } = (0, BI.m)(ZI, LI.board), [KI, SI, , fI, , GI] = XI, uI = fI > 0;
+      return !KI || eI && !uI ? null : (0, kI.jsx)(JL.d, {
+        status: (0, kI.jsx)(BL.g, {
+          waiting: uI,
+          waitingFor: fI,
+          startsAt: aI,
+          lead: (0, kI.jsxs)(kI.Fragment, {
+            children: [KI, SI && (0, kI.jsx)("span", {
               className: "FortsNewMap",
-              children: EF("clientGameLobby:new")
+              children: AI("clientGameLobby:new")
             })]
           }),
-          children: HF ? (0, iF.jsx)(ML, {
-            prize: HF
+          children: GI ? (0, kI.jsx)(zL, {
+            prize: GI
           }) : void 0
         }),
         cards: null
       })
     }
 
-    function QL(FF) {
+    function pL(II) {
       let {
-        store: LF
-      } = FF;
+        store: LI
+      } = II;
       const {
-        t: yF
-      } = (0, GF.H)(), EF = (0, bF.g)(KF, LF.board).wire[4];
-      return 0 === EF.length ? null : (0, iF.jsxs)("div", {
+        t: eI
+      } = (0, cI.C)(), AI = (0, BI.m)(ZI, LI.board).wire[4];
+      return 0 === AI.length ? null : (0, kI.jsxs)("div", {
         className: "FortsStarBoard",
-        children: [(0, iF.jsxs)("div", {
+        children: [(0, kI.jsxs)("div", {
           className: "FortsStarBoardTitle",
-          children: [(0, iF.jsx)(yL, {
+          children: [(0, kI.jsx)(eL, {
             className: "FortsStarBoardIcon"
-          }), yF("snowballFortsHud:starBoard")]
-        }), EF.map(((FF, LF) => {
-          let [yF, EF] = FF;
-          return (0, iF.jsxs)("div", {
+          }), eI("snowballFortsHud:starBoard")]
+        }), AI.map(((II, LI) => {
+          let [eI, AI] = II;
+          return (0, kI.jsxs)("div", {
             className: "FortsStarBoardRow",
-            children: [(0, iF.jsx)("b", {
-              children: LF + 1
-            }), (0, iF.jsx)("span", {
-              children: yF
-            }), (0, iF.jsxs)("em", {
-              children: ["\u2b50 ", EF]
+            children: [(0, kI.jsx)("b", {
+              children: LI + 1
+            }), (0, kI.jsx)("span", {
+              children: eI
+            }), (0, kI.jsxs)("em", {
+              children: ["\u2b50 ", AI]
             })]
-          }, yF)
-        })), (0, iF.jsx)("div", {
+          }, eI)
+        })), (0, kI.jsx)("div", {
           className: "FortsStarBoardHint",
-          children: yF("snowballFortsHud:starBoardHint")
+          children: eI("snowballFortsHud:starBoardHint")
         })]
       })
     }
 
-    function ML(FF) {
+    function zL(II) {
       let {
-        prize: [LF, yF]
-      } = FF;
+        prize: [LI, eI]
+      } = II;
       const {
-        t: EF
-      } = (0, GF.H)();
-      return LF >= yF ? (0, iF.jsxs)("span", {
+        t: AI
+      } = (0, cI.C)();
+      return LI >= eI ? (0, kI.jsxs)("span", {
         className: "FortsPrize FortsPrizeEarned",
-        children: [(0, iF.jsx)(LL, {
+        children: [(0, kI.jsx)(LL, {
           className: "FortsPrizeIcon"
-        }), EF("snowballFortsHud:prizeEarned")]
-      }) : (0, iF.jsxs)("span", {
+        }), AI("snowballFortsHud:prizeEarned")]
+      }) : (0, kI.jsxs)("span", {
         className: "FortsPrize",
-        children: [(0, iF.jsx)(LL, {
+        children: [(0, kI.jsx)(LL, {
           className: "FortsPrizeIcon"
-        }), (0, iF.jsx)("span", {
-          children: EF("snowballFortsHud:prizeGoal", {
-            target: yF
+        }), (0, kI.jsx)("span", {
+          children: AI("snowballFortsHud:prizeGoal", {
+            target: eI
           })
-        }), (0, iF.jsxs)("span", {
+        }), (0, kI.jsxs)("span", {
           className: "FortsPrizeProgress",
-          children: [(0, iF.jsx)("span", {
+          children: [(0, kI.jsx)("span", {
             className: "FortsPrizeBar",
-            children: (0, iF.jsx)("span", {
+            children: (0, kI.jsx)("span", {
               className: "FortsPrizeFill",
               style: {
-                width: LF / yF * 100 + "%"
+                width: LI / eI * 100 + "%"
               }
             })
-          }), (0, iF.jsxs)("span", {
+          }), (0, kI.jsxs)("span", {
             className: "FortsPrizeCount",
-            children: [LF, "/", yF]
+            children: [LI, "/", eI]
           })]
         })]
       })
     }
-    const wL = {
+    const dL = {
       jingle: "snowballFortsHud:itemJingleHint",
       reindeer: "snowballFortsHud:itemReindeerHint",
       mistletoe: "snowballFortsHud:itemMistletoeHint",
       scatter: "snowballFortsHud:itemScatterHint"
     };
 
-    function aL(FF) {
+    function CL(II) {
       let {
-        store: LF
-      } = FF;
+        store: LI
+      } = II;
       const {
-        t: yF
-      } = (0, GF.H)(), EF = (0, bF.g)(WF, LF.item), VF = (0, QF.d)(EF.endsAt);
-      if (!EF.item || VF <= 0) return null;
-      const UF = pF[EF.item];
-      return (0, iF.jsxs)("div", {
-        className: CF()("FortsItemChip", `Item-${EF.item}`),
-        children: [(0, iF.jsx)(HL, {
-          icon: EF.item,
+        t: eI
+      } = (0, cI.C)(), AI = (0, BI.m)(NI, LI.item), XI = (0, pI.e)(AI.endsAt);
+      if (!AI.item || XI <= 0) return null;
+      const aI = SI[AI.item];
+      return (0, kI.jsxs)("div", {
+        className: HI()("FortsItemChip", `Item-${AI.item}`),
+        children: [(0, kI.jsx)(GL, {
+          icon: AI.item,
           className: "FortsItemBadge"
-        }), (0, iF.jsxs)("div", {
+        }), (0, kI.jsxs)("div", {
           className: "FortsItemBody",
-          children: [(0, iF.jsxs)("div", {
+          children: [(0, kI.jsxs)("div", {
             className: "FortsItemName",
-            children: [yF(SF[EF.item]), UF > 0 && (0, iF.jsx)("span", {
+            children: [eI(rI[AI.item]), aI > 0 && (0, kI.jsx)("span", {
               className: "FortsItemPips",
               children: Array.from({
-                length: UF
-              }, ((FF, LF) => (0, iF.jsx)("i", {
-                className: CF()({
-                  Spent: LF >= EF.charges
+                length: aI
+              }, ((II, LI) => (0, kI.jsx)("i", {
+                className: HI()({
+                  Spent: LI >= AI.charges
                 })
-              }, LF)))
+              }, LI)))
             })]
-          }), (0, iF.jsx)("div", {
+          }), (0, kI.jsx)("div", {
             className: "FortsItemHint",
-            children: yF(wL[EF.item])
-          }), (0, iF.jsx)("div", {
+            children: eI(dL[AI.item])
+          }), (0, kI.jsx)("div", {
             className: "FortsItemTimer",
-            children: (0, iF.jsx)("i", {
+            children: (0, kI.jsx)("i", {
               style: {
-                animationDuration: `${EF.ms}ms`,
-                animationDelay: `${Math.round(1e3*VF-EF.ms)}ms`
+                animationDuration: `${AI.ms}ms`,
+                animationDelay: `${Math.round(1e3*XI-AI.ms)}ms`
               }
             })
           })]
         })]
-      }, `${EF.item}${EF.endsAt}`)
+      }, `${AI.item}${AI.endsAt}`)
     }
-    const RL = (0, uF.forwardRef)((function(FF, LF) {
+    const wL = (0, fI.forwardRef)((function(II, LI) {
         let {
-          item: yF
-        } = FF;
+          item: eI
+        } = II;
         const {
-          t: EF
-        } = (0, GF.H)(), {
-          Icon: VF,
-          fill: UF
-        } = uL[yF && yF in uL ? yF : "crate"];
-        return (0, iF.jsxs)("div", {
-          ref: LF,
+          t: AI
+        } = (0, cI.C)(), {
+          Icon: XI,
+          fill: aI
+        } = fL[eI && eI in fL ? eI : "crate"];
+        return (0, kI.jsxs)("div", {
+          ref: LI,
           className: "FortsMarker Kind-crate",
-          children: [(0, iF.jsx)("div", {
-            className: `FortsCrateBadge Fill-${UF}`,
-            children: (0, iF.jsx)(VF, {
+          children: [(0, kI.jsx)("div", {
+            className: `FortsCrateBadge Fill-${aI}`,
+            children: (0, kI.jsx)(XI, {
               className: "FortsMarkerIcon"
             })
-          }), (0, iF.jsx)("span", {
-            children: EF(yF && yF in SF ? SF[yF] : "snowballFortsHud:grab")
+          }), (0, kI.jsx)("span", {
+            children: AI(eI && eI in rI ? rI[eI] : "snowballFortsHud:grab")
           })]
         })
       })),
-      qL = "--fortsTopBarBottom",
-      gL = 2 * Math.PI * 15;
+      mL = "--fortsTopBarBottom",
+      UL = 2 * Math.PI * 15;
 
-    function fL(FF) {
+    function sL(II) {
       let {
-        store: LF,
-        reticle: yF,
-        markers: EF
-      } = FF;
-      const VF = (0, bF.g)(XF, LF.round),
-        UF = (0, bF.g)(kF, LF.self),
-        ZF = (0, bF.g)(PF, LF.toasts),
-        pF = (0, bF.g)(nF, LF.markers),
-        uF = (0, bF.g)(DF, LF.frozenBy),
-        HF = "roundEnd" === (0, bF.g)(IF, LF.roundEnd).wire[0],
-        NF = "round" === VF.wire[0] ? VF.wire[1] : null,
-        rF = rL(LF);
-      return (0, iF.jsxs)(iF.Fragment, {
-        children: [(0, iF.jsx)(IL, {
-          wire: pF,
-          markers: EF
-        }), (0, iF.jsx)(nL, {
-          self: UF,
-          frozenByName: uF[0],
-          markers: EF
-        }), (0, iF.jsx)(PL, {
-          reticle: yF
-        }), NF && (0, iF.jsx)(CL, {
-          shown: rF.shown,
-          team: NF,
-          close: rF.close
-        }), (0, iF.jsx)(UL, {
-          store: LF
-        }), (0, iF.jsx)(DL, {
-          toast: ZF.big,
+        store: LI,
+        reticle: eI,
+        markers: AI
+      } = II;
+      const XI = (0, BI.m)(FI, LI.round),
+        aI = (0, BI.m)(lI, LI.self),
+        KI = (0, BI.m)(nI, LI.toasts),
+        SI = (0, BI.m)(DI, LI.markers),
+        fI = (0, BI.m)(MI, LI.frozenBy),
+        GI = "roundEnd" === (0, BI.m)(OI, LI.roundEnd).wire[0],
+        uI = "round" === XI.wire[0] ? XI.wire[1] : null,
+        yI = yL(LI);
+      return (0, kI.jsxs)(kI.Fragment, {
+        children: [(0, kI.jsx)(OL, {
+          wire: SI,
+          markers: AI
+        }), (0, kI.jsx)(DL, {
+          self: aI,
+          frozenByName: fI[0],
+          markers: AI
+        }), (0, kI.jsx)(nL, {
+          reticle: eI
+        }), uI && (0, kI.jsx)(HL, {
+          shown: yI.shown,
+          team: uI,
+          close: yI.close
+        }), (0, kI.jsx)(aL, {
+          store: LI
+        }), (0, kI.jsx)(ML, {
+          toast: KI.big,
           className: "FortsBig"
-        }), !HF && (0, iF.jsx)(tL, {
-          round: VF,
-          markers: EF,
-          intro: rF.shown
-        }), !NF && (0, iF.jsx)(vL, {
-          store: LF,
-          roundOver: HF
-        }), !NF && !HF && (0, iF.jsx)(QL, {
-          store: LF
-        }), (0, iF.jsxs)(JF.f, {
-          children: [(0, iF.jsx)(aL, {
-            store: LF
-          }), (0, iF.jsx)(DL, {
-            toast: ZF.plate,
+        }), !GI && (0, kI.jsx)(WL, {
+          round: XI,
+          markers: AI,
+          intro: yI.shown
+        }), !uI && (0, kI.jsx)(hL, {
+          store: LI,
+          roundOver: GI
+        }), !uI && !GI && (0, kI.jsx)(pL, {
+          store: LI
+        }), (0, kI.jsxs)(vI.h, {
+          children: [(0, kI.jsx)(CL, {
+            store: LI
+          }), (0, kI.jsx)(ML, {
+            toast: KI.plate,
             className: "FortsPlate"
           })]
         })]
       })
     }
-    const tL = (0, uF.memo)((function(FF) {
+    const WL = (0, fI.memo)((function(II) {
       let {
-        round: LF,
-        markers: yF,
-        intro: EF
-      } = FF;
+        round: LI,
+        markers: eI,
+        intro: AI
+      } = II;
       const {
-        t: VF
-      } = (0, GF.H)(), [UF, ZF] = (0, uF.useState)(null), {
-        top: pF
-      } = (0, eF.O)(UF), HF = "round" === LF.wire[0] ? LF.wire[5] : null;
-      if ((0, uF.useLayoutEffect)((() => {
-          if (!UF) return;
-          const FF = UF.querySelector(".FortsClock"),
-            LF = () => {
-              var LF, EF;
-              const VF = (null !== FF && void 0 !== FF ? FF : UF).getBoundingClientRect().bottom;
-              yF.setTopBarBottom(VF), yF.refreshRootFont();
-              const ZF = null !== (LF = null === (EF = UF.offsetParent) || void 0 === EF ? void 0 : EF.getBoundingClientRect().top) && void 0 !== LF ? LF : 0;
-              document.documentElement.style.setProperty(qL, `${Math.ceil(VF-ZF)}px`)
+        t: XI
+      } = (0, cI.C)(), [aI, KI] = (0, fI.useState)(null), {
+        top: SI
+      } = (0, JI.G)(aI), GI = "round" === LI.wire[0] ? LI.wire[5] : null;
+      if ((0, fI.useLayoutEffect)((() => {
+          if (!aI) return;
+          const II = aI.querySelector(".FortsClock"),
+            LI = () => {
+              var LI, AI;
+              const XI = (null !== II && void 0 !== II ? II : aI).getBoundingClientRect().bottom;
+              eI.setTopBarBottom(XI), eI.refreshRootFont();
+              const KI = null !== (LI = null === (AI = aI.offsetParent) || void 0 === AI ? void 0 : AI.getBoundingClientRect().top) && void 0 !== LI ? LI : 0;
+              document.documentElement.style.setProperty(mL, `${Math.ceil(XI-KI)}px`)
             };
-          LF();
-          const EF = new ResizeObserver(LF);
-          return EF.observe(UF), null === FF || void 0 === FF || FF.addEventListener("transitionend", LF), FF && EF.observe(FF), () => {
-            EF.disconnect(), null === FF || void 0 === FF || FF.removeEventListener("transitionend", LF), yF.setTopBarBottom(0), document.documentElement.style.removeProperty(qL)
+          LI();
+          const AI = new ResizeObserver(LI);
+          return AI.observe(aI), null === II || void 0 === II || II.addEventListener("transitionend", LI), II && AI.observe(II), () => {
+            AI.disconnect(), null === II || void 0 === II || II.removeEventListener("transitionend", LI), eI.setTopBarBottom(0), document.documentElement.style.removeProperty(mL)
           }
-        }), [UF, pF, HF, yF]), "round" !== LF.wire[0]) return null;
-      const [, NF, rF, AF, , JF] = LF.wire, bF = rF / AF * 100;
-      return (0, iF.jsxs)("div", {
-        ref: ZF,
-        className: CF()("FortsTopBar", `You-${NF}`, `Phase-${JF}`),
-        style: null === pF ? void 0 : {
-          top: pF
+        }), [aI, SI, GI, eI]), "round" !== LI.wire[0]) return null;
+      const [, uI, yI, TI, , vI] = LI.wire, BI = yI / TI * 100;
+      return (0, kI.jsxs)("div", {
+        ref: KI,
+        className: HI()("FortsTopBar", `You-${uI}`, `Phase-${vI}`),
+        style: null === SI ? void 0 : {
+          top: SI
         },
-        children: [(0, iF.jsxs)("div", {
+        children: [(0, kI.jsxs)("div", {
           className: "FortsCrest Ice",
-          children: [(0, iF.jsx)(dF, {
+          children: [(0, kI.jsx)(oI, {
             className: "FortsCrestIcon"
-          }), (0, iF.jsx)("span", {
-            children: VF("snowballFortsHud:ice")
-          }), "Ice" === NF && (0, iF.jsx)("em", {
-            children: VF("snowballFortsHud:you")
+          }), (0, kI.jsx)("span", {
+            children: XI("snowballFortsHud:ice")
+          }), "Ice" === uI && (0, kI.jsx)("em", {
+            children: XI("snowballFortsHud:you")
           })]
-        }), (0, iF.jsx)(XL, {
+        }), (0, kI.jsx)(FL, {
           team: "Ice",
-          rows: rF,
-          leading: 2 * rF > AF,
-          move: LF.move
-        }), (0, iF.jsxs)("div", {
+          rows: yI,
+          leading: 2 * yI > TI,
+          move: LI.move
+        }), (0, kI.jsxs)("div", {
           className: "FortsTrack",
-          children: [(0, iF.jsx)("div", {
+          children: [(0, kI.jsx)("div", {
             className: "FortsTrackIce",
             style: {
-              width: `${bF}%`
+              width: `${BI}%`
             }
-          }), (0, iF.jsx)("div", {
+          }), (0, kI.jsx)("div", {
             className: "FortsTrackLine",
             style: {
-              left: `${bF}%`
+              left: `${BI}%`
             }
-          }, rF)]
-        }), (0, iF.jsx)(XL, {
+          }, yI)]
+        }), (0, kI.jsx)(FL, {
           team: "Snow",
-          rows: AF - rF,
-          leading: 2 * rF < AF,
-          move: LF.move
-        }), (0, iF.jsxs)("div", {
+          rows: TI - yI,
+          leading: 2 * yI < TI,
+          move: LI.move
+        }), (0, kI.jsxs)("div", {
           className: "FortsCrest Snow",
-          children: [(0, iF.jsx)(FL, {
+          children: [(0, kI.jsx)(IL, {
             className: "FortsCrestIcon"
-          }), (0, iF.jsx)("span", {
-            children: VF("snowballFortsHud:snow")
-          }), "Snow" === NF && (0, iF.jsx)("em", {
-            children: VF("snowballFortsHud:you")
+          }), (0, kI.jsx)("span", {
+            children: XI("snowballFortsHud:snow")
+          }), "Snow" === uI && (0, kI.jsx)("em", {
+            children: XI("snowballFortsHud:you")
           })]
-        }), (0, iF.jsx)(kL, {
-          round: LF
-        }), (0, iF.jsx)(JL, {
-          shown: EF,
-          team: NF
+        }), (0, kI.jsx)(lL, {
+          round: LI
+        }), (0, kI.jsx)(vL, {
+          shown: AI,
+          team: uI
         })]
       })
     }));
 
-    function XL(FF) {
-      var LF, yF;
+    function FL(II) {
+      var LI, eI;
       let {
-        team: EF,
-        rows: VF,
-        leading: UF,
-        move: ZF
-      } = FF;
-      const pF = (null === ZF || void 0 === ZF ? void 0 : ZF.gainer) === EF ? ZF : null,
-        [HF, NF] = (0, uF.useState)(null !== (LF = null === pF || void 0 === pF ? void 0 : pF.key) && void 0 !== LF ? LF : 0),
-        rF = null !== pF && pF.key !== HF;
-      return (0, iF.jsxs)("div", {
-        className: CF()("FortsRowsHeld", EF, {
-          Leading: UF
+        team: AI,
+        rows: XI,
+        leading: aI,
+        move: KI
+      } = II;
+      const SI = (null === KI || void 0 === KI ? void 0 : KI.gainer) === AI ? KI : null,
+        [GI, uI] = (0, fI.useState)(null !== (LI = null === SI || void 0 === SI ? void 0 : SI.key) && void 0 !== LI ? LI : 0),
+        yI = null !== SI && SI.key !== GI;
+      return (0, kI.jsxs)("div", {
+        className: HI()("FortsRowsHeld", AI, {
+          Leading: aI
         }),
-        children: [(0, iF.jsx)("b", {
-          className: CF()({
-            Gained: rF
+        children: [(0, kI.jsx)("b", {
+          className: HI()({
+            Gained: yI
           }),
-          children: VF
-        }, `rows${null!==(yF=null===pF||void 0===pF?void 0:pF.key)&&void 0!==yF?yF:0}`), rF && (0, iF.jsxs)("span", {
+          children: XI
+        }, `rows${null!==(eI=null===SI||void 0===SI?void 0:SI.key)&&void 0!==eI?eI:0}`), yI && (0, kI.jsxs)("span", {
           className: "FortsRowsGain",
           onAnimationEnd: () => {
-            NF(pF.key)
+            uI(SI.key)
           },
-          children: ["+", pF.rows]
-        }, `gain${pF.key}`)]
+          children: ["+", SI.rows]
+        }, `gain${SI.key}`)]
       })
     }
 
-    function kL(FF) {
+    function lL(II) {
       let {
-        round: LF
-      } = FF;
+        round: LI
+      } = II;
       const {
-        t: yF
-      } = (0, GF.H)(), EF = Math.max(0, Math.ceil((0, QF.d)(LF.endsAt)));
-      if ("round" !== LF.wire[0]) return null;
-      const VF = LF.wire[5],
-        UF = "starting" === VF ? Math.ceil(LF.wire[4] / 1e3) : EF,
-        ZF = "starting" !== VF && EF <= 10;
-      return (0, iF.jsxs)("div", {
-        className: CF()("FortsClock", {
-          Urgent: ZF
+        t: eI
+      } = (0, cI.C)(), AI = Math.max(0, Math.ceil((0, pI.e)(LI.endsAt)));
+      if ("round" !== LI.wire[0]) return null;
+      const XI = LI.wire[5],
+        aI = "starting" === XI ? Math.ceil(LI.wire[4] / 1e3) : AI,
+        KI = "starting" !== XI && AI <= 10;
+      return (0, kI.jsxs)("div", {
+        className: HI()("FortsClock", {
+          Urgent: KI
         }),
-        children: ["blizzard" === VF && (0, iF.jsx)("span", {
+        children: ["blizzard" === XI && (0, kI.jsx)("span", {
           className: "FortsClockTag",
-          children: yF("snowballFortsHud:blizzard")
-        }), "suddenDeath" === VF && (0, iF.jsx)("span", {
+          children: eI("snowballFortsHud:blizzard")
+        }), "suddenDeath" === XI && (0, kI.jsx)("span", {
           className: "FortsClockTag",
-          children: yF("snowballFortsHud:suddenDeath")
-        }), (0, iF.jsxs)("span", {
+          children: eI("snowballFortsHud:suddenDeath")
+        }), (0, kI.jsxs)("span", {
           className: "FortsClockTime",
-          children: [Math.floor(UF / 60), ":", String(UF % 60).padStart(2, "0")]
-        }, ZF ? UF : "time")]
+          children: [Math.floor(aI / 60), ":", String(aI % 60).padStart(2, "0")]
+        }, KI ? aI : "time")]
       })
     }
-    const PL = (0, uF.memo)((function(FF) {
+    const nL = (0, fI.memo)((function(II) {
       let {
-        reticle: LF
-      } = FF;
-      return (0, iF.jsxs)("div", {
+        reticle: LI
+      } = II;
+      return (0, kI.jsxs)("div", {
         className: "FortsReticle",
-        ref: LF.bindElement,
-        children: [(0, iF.jsxs)("svg", {
+        ref: LI.bindElement,
+        children: [(0, kI.jsxs)("svg", {
           viewBox: "-20 -20 40 40",
-          children: [(0, iF.jsx)("circle", {
+          children: [(0, kI.jsx)("circle", {
             className: "FortsReticleTrack",
             r: 15
-          }), (0, iF.jsx)("circle", {
+          }), (0, kI.jsx)("circle", {
             className: "FortsReticleFill",
             r: 15,
             style: {
-              strokeDasharray: gL
+              strokeDasharray: UL
             }
-          }), (0, iF.jsx)("circle", {
+          }), (0, kI.jsx)("circle", {
             className: "FortsReticleDot",
             r: "2.6"
-          }), (0, iF.jsx)("path", {
+          }), (0, kI.jsx)("path", {
             className: "FortsReticleTicks",
             d: "M13 13 L20 20 M-13 13 L-20 20 M13 -13 L20 -20 M-13 -13 L-20 -20"
           })]
-        }), (0, iF.jsx)(dF, {
+        }), (0, kI.jsx)(oI, {
           className: "FortsReticleHit"
         })]
       })
     }));
 
-    function nL(FF) {
+    function DL(II) {
       let {
-        self: LF,
-        frozenByName: yF,
-        markers: EF
-      } = FF;
+        self: LI,
+        frozenByName: eI,
+        markers: AI
+      } = II;
       const {
-        t: VF
-      } = (0, GF.H)(), UF = (0, QF.d)(LF.frozenEndsAt), ZF = 0 !== LF.frozenEndsAt && UF > 0, pF = (0, QF.d)(LF.protectedEndsAt) > 0 && 0 !== LF.protectedEndsAt;
-      return (0, vF.b)("FortsStateFrozen", ZF), ZF ? (0, iF.jsxs)("div", {
-        className: CF()("FortsFrozen", {
-          Thawing: LF.thawing
+        t: XI
+      } = (0, cI.C)(), aI = (0, pI.e)(LI.frozenEndsAt), KI = 0 !== LI.frozenEndsAt && aI > 0, SI = (0, pI.e)(LI.protectedEndsAt) > 0 && 0 !== LI.protectedEndsAt;
+      return (0, hI.b)("FortsStateFrozen", KI), KI ? (0, kI.jsxs)("div", {
+        className: HI()("FortsFrozen", {
+          Thawing: LI.thawing
         }),
-        children: [(0, iF.jsx)("div", {
+        children: [(0, kI.jsx)("div", {
           className: "FortsFrost"
-        }), (0, iF.jsxs)("div", {
+        }), (0, kI.jsxs)("div", {
           className: "FortsFrozenCard",
-          children: [(0, iF.jsxs)("div", {
+          children: [(0, kI.jsxs)("div", {
             className: "FortsFrozenTitle",
-            children: [(0, iF.jsx)(dF, {
+            children: [(0, kI.jsx)(oI, {
               className: "FortsFrozenIcon"
-            }), VF("snowballFortsHud:frozen")]
-          }), yF && (0, iF.jsxs)("div", {
+            }), XI("snowballFortsHud:frozen")]
+          }), eI && (0, kI.jsxs)("div", {
             className: "FortsFrozenBy",
-            children: [(0, iF.jsx)("span", {
+            children: [(0, kI.jsx)("span", {
               className: "FortsFrozenArrow",
-              ref: EF.bindArrow,
+              ref: AI.bindArrow,
               children: "\u25b2"
-            }), VF("snowballFortsHud:frozenBy", {
-              name: TF(yF)
+            }), XI("snowballFortsHud:frozenBy", {
+              name: bI(eI)
             })]
-          }), (0, iF.jsxs)("div", {
+          }), (0, kI.jsxs)("div", {
             className: "FortsFrozenMeterRow",
-            children: [(0, iF.jsx)("div", {
+            children: [(0, kI.jsx)("div", {
               className: "FortsFrozenMeter",
-              children: (0, iF.jsx)("i", {
+              children: (0, kI.jsx)("i", {
                 style: {
-                  animationDuration: `${LF.frozenMs}ms`,
-                  animationDelay: `${Math.round(1e3*UF-LF.frozenMs)}ms`
+                  animationDuration: `${LI.frozenMs}ms`,
+                  animationDelay: `${Math.round(1e3*aI-LI.frozenMs)}ms`
                 }
-              }, LF.frozenEndsAt)
-            }), (0, iF.jsx)("b", {
+              }, LI.frozenEndsAt)
+            }), (0, kI.jsx)("b", {
               className: "FortsFrozenSeconds",
-              children: Math.ceil(UF)
+              children: Math.ceil(aI)
             })]
-          }), (0, iF.jsx)("div", {
+          }), (0, kI.jsx)("div", {
             className: "FortsFrozenHint",
-            children: LF.thawing ? VF("snowballFortsHud:thawing") : VF("snowballFortsHud:friendCanThawFaster")
+            children: LI.thawing ? XI("snowballFortsHud:thawing") : XI("snowballFortsHud:friendCanThawFaster")
           })]
         })]
-      }) : pF ? (0, iF.jsx)("div", {
+      }) : SI ? (0, kI.jsx)("div", {
         className: "FortsSafe",
-        children: VF("snowballFortsHud:safe")
+        children: XI("snowballFortsHud:safe")
       }) : null
     }
-    const IL = (0, uF.memo)((function(FF) {
+    const OL = (0, fI.memo)((function(II) {
       let {
-        wire: LF,
-        markers: yF
-      } = FF;
+        wire: LI,
+        markers: eI
+      } = II;
       const {
-        t: EF
-      } = (0, GF.H)();
-      return (0, iF.jsxs)("div", {
-        ref: yF.bindRoot,
+        t: AI
+      } = (0, cI.C)();
+      return (0, kI.jsxs)("div", {
+        ref: eI.bindRoot,
         className: "FortsMarkers",
-        children: [(0, iF.jsxs)("div", {
-          ref: yF.bindThawBar,
+        children: [(0, kI.jsxs)("div", {
+          ref: eI.bindThawBar,
           className: "FortsThawBar",
-          children: [(0, iF.jsx)("span", {
-            children: EF("snowballFortsHud:thawingFriend")
-          }), (0, iF.jsx)("div", {
+          children: [(0, kI.jsx)("span", {
+            children: AI("snowballFortsHud:thawingFriend")
+          }), (0, kI.jsx)("div", {
             className: "FortsThawBarTrack",
-            children: (0, iF.jsx)("div", {
+            children: (0, kI.jsx)("div", {
               className: "FortsThawBarFill"
             })
-          }), (0, iF.jsx)("b", {
+          }), (0, kI.jsx)("b", {
             className: "FortsThawBarSeconds"
           })]
-        }), (0, iF.jsx)("svg", {
+        }), (0, kI.jsx)("svg", {
           className: "FortsThawRings",
           viewBox: "0 0 100 100",
           preserveAspectRatio: "none",
-          children: LF.map(((FF, LF) => {
-            let [EF] = FF;
-            return "frozenFriend" === EF ? (0, iF.jsxs)("g", {
-              ref: yF.bindRing(LF),
-              children: [(0, iF.jsx)("path", {
+          children: LI.map(((II, LI) => {
+            let [AI] = II;
+            return "frozenFriend" === AI ? (0, kI.jsxs)("g", {
+              ref: eI.bindRing(LI),
+              children: [(0, kI.jsx)("path", {
                 className: "FortsRingShade",
                 vectorEffect: "non-scaling-stroke"
-              }), (0, iF.jsx)("path", {
+              }), (0, kI.jsx)("path", {
                 className: "FortsRingLine",
                 vectorEffect: "non-scaling-stroke"
               })]
-            }, `${EF}${LF}`) : null
+            }, `${AI}${LI}`) : null
           }))
-        }), LF.map(((FF, LF) => {
-          let [VF, , , , , , UF] = FF;
-          return "crate" === VF ? (0, iF.jsx)(RL, {
-            ref: yF.bindMarker(LF),
-            item: null !== UF && void 0 !== UF ? UF : ""
-          }, `${VF}${LF}`) : "present" === VF ? (0, iF.jsxs)("div", {
-            ref: yF.bindMarker(LF),
+        }), LI.map(((II, LI) => {
+          let [XI, , , , , , aI] = II;
+          return "crate" === XI ? (0, kI.jsx)(wL, {
+            ref: eI.bindMarker(LI),
+            item: null !== aI && void 0 !== aI ? aI : ""
+          }, `${XI}${LI}`) : "present" === XI ? (0, kI.jsxs)("div", {
+            ref: eI.bindMarker(LI),
             className: "FortsMarker Kind-present",
-            children: [(0, iF.jsx)(LL, {
+            children: [(0, kI.jsx)(LL, {
               className: "FortsMarkerIcon"
-            }), (0, iF.jsx)("span", {
-              children: EF("snowballFortsHud:grab")
+            }), (0, kI.jsx)("span", {
+              children: AI("snowballFortsHud:grab")
             })]
-          }, `${VF}${LF}`) : (0, iF.jsxs)("div", {
-            ref: yF.bindMarker(LF),
+          }, `${XI}${LI}`) : (0, kI.jsxs)("div", {
+            ref: eI.bindMarker(LI),
             className: "FortsMarker Kind-frozenFriend",
-            children: [(0, iF.jsxs)("div", {
+            children: [(0, kI.jsxs)("div", {
               className: "FortsThawIcon",
-              children: [(0, iF.jsx)(dF, {
+              children: [(0, kI.jsx)(oI, {
                 className: "FortsMarkerIcon"
-              }), (0, iF.jsx)("svg", {
+              }), (0, kI.jsx)("svg", {
                 className: "FortsThawMeter",
                 viewBox: "0 0 40 40",
-                children: (0, iF.jsx)("circle", {
+                children: (0, kI.jsx)("circle", {
                   className: "FortsThawMeterFill",
                   cx: "20",
                   cy: "20",
@@ -1711,144 +1711,144 @@ export const modules = {
                   pathLength: 100
                 })
               })]
-            }), (0, iF.jsx)("span", {
+            }), (0, kI.jsx)("span", {
               className: "FortsThawOut",
-              children: EF("snowballFortsHud:thaw")
-            }), (0, iF.jsx)("span", {
+              children: AI("snowballFortsHud:thaw")
+            }), (0, kI.jsx)("span", {
               className: "FortsThawBlocked",
-              children: EF("snowballFortsHud:thawBlocked")
-            }), (0, iF.jsxs)("span", {
+              children: AI("snowballFortsHud:thawBlocked")
+            }), (0, kI.jsxs)("span", {
               className: "FortsThawIn",
-              children: [EF("snowballFortsHud:thawStay"), " ", (0, iF.jsx)("b", {
+              children: [AI("snowballFortsHud:thawStay"), " ", (0, kI.jsx)("b", {
                 className: "FortsThawSeconds"
               })]
             })]
-          }, `${VF}${LF}`)
+          }, `${XI}${LI}`)
         }))]
       })
     }));
 
-    function DL(FF) {
+    function ML(II) {
       let {
-        toast: LF,
-        className: yF
-      } = FF;
+        toast: LI,
+        className: eI
+      } = II;
       const {
-        t: EF
-      } = (0, GF.H)(), VF = function(FF) {
-        const [, LF] = (0, uF.useState)(0);
-        (0, uF.useEffect)((() => {
-          if (!FF) return;
-          const yF = [FF.until, FF.until + RF].map((FF => window.setTimeout((() => {
-            LF((FF => FF + 1))
-          }), Math.max(0, FF - performance.now()))));
+        t: AI
+      } = (0, cI.C)(), XI = function(II) {
+        const [, LI] = (0, fI.useState)(0);
+        (0, fI.useEffect)((() => {
+          if (!II) return;
+          const eI = [II.until, II.until + wI].map((II => window.setTimeout((() => {
+            LI((II => II + 1))
+          }), Math.max(0, II - performance.now()))));
           return () => {
-            for (const FF of yF) window.clearTimeout(FF)
+            for (const II of eI) window.clearTimeout(II)
           }
-        }), [FF]);
-        const yF = performance.now();
-        if (!FF || yF >= FF.until + RF) return "hidden";
-        return yF >= FF.until ? "leaving" : "shown"
-      }(LF);
-      if ("hidden" === VF || !LF) return null;
-      const [, UF, ZF, , pF] = LF.wire, {
-        title: HF,
-        detail: NF
-      } = function(FF, LF) {
-        switch (LF[0]) {
+        }), [II]);
+        const eI = performance.now();
+        if (!II || eI >= II.until + wI) return "hidden";
+        return eI >= II.until ? "leaving" : "shown"
+      }(LI);
+      if ("hidden" === XI || !LI) return null;
+      const [, aI, KI, , SI] = LI.wire, {
+        title: GI,
+        detail: uI
+      } = function(II, LI) {
+        switch (LI[0]) {
           case "countdown":
             return {
-              title: String(LF[1]), detail: ""
+              title: String(LI[1]), detail: ""
             };
           case "momentSoon":
             return {
-              title: FF(OF[LF[1]].title), detail: FF("snowballFortsHud:toastMomentSoon", {
-                seconds: LF[2]
+              title: II(qI[LI[1]].title), detail: II("snowballFortsHud:toastMomentSoon", {
+                seconds: LI[2]
               })
             };
           case "moment":
             return {
-              title: FF(OF[LF[1]].title), detail: FF(OF[LF[1]].detail)
+              title: II(qI[LI[1]].title), detail: II(qI[LI[1]].detail)
             };
           case "modifier": {
-            const yF = lF[LF[1]];
+            const eI = RI[LI[1]];
             return {
-              title: FF("snowballFortsHud:toastModifier", {
-                name: FF(yF.name)
+              title: II("snowballFortsHud:toastModifier", {
+                name: II(eI.name)
               }),
-              detail: FF(yF.detail)
+              detail: II(eI.detail)
             }
           }
           case "streakLost":
           case "streakStopped":
             return {
-              title: FF("streakLost" === LF[0] ? "snowballFortsHud:toastStreakLost" : "snowballFortsHud:toastStreakStopped"), detail: FF("snowballFortsHud:toastStreakEnded", {
-                by: TF(LF[1]),
-                name: TF(LF[2]),
-                rows: LF[3]
+              title: II("streakLost" === LI[0] ? "snowballFortsHud:toastStreakLost" : "snowballFortsHud:toastStreakStopped"), detail: II("snowballFortsHud:toastStreakEnded", {
+                by: bI(LI[1]),
+                name: bI(LI[2]),
+                rows: LI[3]
               })
             };
           case "streakYou":
             return {
-              title: FF("snowballFortsHud:toastStreakYou", {
-                count: LF[1]
-              }), detail: FF("snowballFortsHud:toastStreakYouDetail")
+              title: II("snowballFortsHud:toastStreakYou", {
+                count: LI[1]
+              }), detail: II("snowballFortsHud:toastStreakYouDetail")
             };
           case "crateDrop":
             return {
-              title: LF[1] ? FF("snowballFortsHud:toastCrateFor", {
-                team: FF(sF[LF[1]])
-              }) : FF("snowballFortsHud:toastCrateDrop"), detail: FF(LF[2] ? "snowballFortsHud:toastCrateFollow" : "snowballFortsHud:toastCrateCatchUp")
+              title: LI[1] ? II("snowballFortsHud:toastCrateFor", {
+                team: II(YI[LI[1]])
+              }) : II("snowballFortsHud:toastCrateDrop"), detail: II(LI[2] ? "snowballFortsHud:toastCrateFollow" : "snowballFortsHud:toastCrateCatchUp")
             };
           case "alreadyHaveItem":
             return {
-              title: FF("snowballFortsHud:toastAlreadyHaveItem", {
-                item: FF(SF[LF[1]])
-              }), detail: FF("snowballFortsHud:toastLeaveForTeammate")
+              title: II("snowballFortsHud:toastAlreadyHaveItem", {
+                item: II(rI[LI[1]])
+              }), detail: II("snowballFortsHud:toastLeaveForTeammate")
             };
           case "itemRanOut":
           case "itemLost":
           case "itemEmpty":
             return {
-              title: FF(YF[LF[0]], {
-                item: FF(SF[LF[1]])
+              title: II(gI[LI[0]], {
+                item: II(rI[LI[1]])
               }), detail: ""
             };
           case "enemyHasItem":
             return {
-              title: FF("snowballFortsHud:toastEnemyHasItem", {
-                name: TF(LF[1]),
-                item: FF(SF[LF[2]])
-              }), detail: FF("snowballFortsHud:toastFreezeBeforeUse")
+              title: II("snowballFortsHud:toastEnemyHasItem", {
+                name: bI(LI[1]),
+                item: II(rI[LI[2]])
+              }), detail: II("snowballFortsHud:toastFreezeBeforeUse")
             };
           case "mistletoeThawed":
             return {
-              title: 1 === LF[1] ? FF("snowballFortsHud:toastMistletoeThawedOne") : FF("snowballFortsHud:toastMistletoeThawedMany", {
-                count: LF[1]
-              }), detail: FF("snowballFortsHud:toastTeamwork")
+              title: 1 === LI[1] ? II("snowballFortsHud:toastMistletoeThawedOne") : II("snowballFortsHud:toastMistletoeThawedMany", {
+                count: LI[1]
+              }), detail: II("snowballFortsHud:toastTeamwork")
             };
           case "presentFor":
-            return LF[2] ? {
-              title: FF("snowballFortsHud:toastPresentForYou"),
-              detail: FF("snowballFortsHud:toastPresentGrab", {
-                rows: LF[3]
+            return LI[2] ? {
+              title: II("snowballFortsHud:toastPresentForYou"),
+              detail: II("snowballFortsHud:toastPresentGrab", {
+                rows: LI[3]
               })
             } : {
-              title: FF("snowballFortsHud:toastPresentFor", {
-                team: FF(sF[LF[1]])
+              title: II("snowballFortsHud:toastPresentFor", {
+                team: II(YI[LI[1]])
               }),
-              detail: FF("snowballFortsHud:toastPresentHeadStart")
+              detail: II("snowballFortsHud:toastPresentHeadStart")
             };
           case "gotPresent":
             return {
-              title: FF("snowballFortsHud:toastGotPresent"), detail: FF("snowballFortsHud:toastPresentMoves", {
-                rows: LF[1]
+              title: II("snowballFortsHud:toastGotPresent"), detail: II("snowballFortsHud:toastPresentMoves", {
+                rows: LI[1]
               })
             };
           case "almostThere":
             return {
-              title: FF("snowballFortsHud:toastAlmostThere"), detail: FF("snowballFortsHud:toastPushInto", {
-                team: FF(sF[LF[1]])
+              title: II("snowballFortsHud:toastAlmostThere"), detail: II("snowballFortsHud:toastPushInto", {
+                team: II(YI[LI[1]])
               })
             };
           case "thawedYou":
@@ -1856,361 +1856,361 @@ export const modules = {
           case "mistletoeThawedYou":
           case "youThawed":
           case "yourWarmThawed": {
-            const [yF, EF] = xF[LF[0]];
+            const [eI, AI] = PI[LI[0]];
             return {
-              title: FF(yF, {
-                name: TF(LF[1])
+              title: II(eI, {
+                name: bI(LI[1])
               }),
-              detail: FF(EF)
+              detail: II(AI)
             }
           }
           default: {
-            const [yF, EF] = jF[LF[0]];
+            const [eI, AI] = tI[LI[0]];
             return {
-              title: FF(yF),
-              detail: EF ? FF(EF) : ""
+              title: II(eI),
+              detail: AI ? II(AI) : ""
             }
           }
         }
-      }(EF, UF), rF = (0, iF.jsxs)("div", {
-        className: CF()(yF, `Tone-${ZF}`, {
-          Leaving: "leaving" === VF,
-          HasIcon: !!pF
+      }(AI, aI), yI = (0, kI.jsxs)("div", {
+        className: HI()(eI, `Tone-${KI}`, {
+          Leaving: "leaving" === XI,
+          HasIcon: !!SI
         }),
-        children: [(0, iF.jsx)(HL, {
-          icon: pF,
-          className: `${yF}Badge`
-        }), (0, iF.jsxs)("div", {
-          className: `${yF}Text`,
-          children: [(0, iF.jsx)("div", {
-            className: `${yF}Title`,
-            children: HF
-          }), NF && (0, iF.jsx)("div", {
-            className: `${yF}Detail`,
-            children: NF
+        children: [(0, kI.jsx)(GL, {
+          icon: SI,
+          className: `${eI}Badge`
+        }), (0, kI.jsxs)("div", {
+          className: `${eI}Text`,
+          children: [(0, kI.jsx)("div", {
+            className: `${eI}Title`,
+            children: GI
+          }), uI && (0, kI.jsx)("div", {
+            className: `${eI}Detail`,
+            children: uI
           })]
         })]
-      }, LF.key);
-      return "FortsPlate" === yF ? (0, iF.jsx)("div", {
-        className: CF()("FortsPlateWrap", {
-          Leaving: "leaving" === VF
+      }, LI.key);
+      return "FortsPlate" === eI ? (0, kI.jsx)("div", {
+        className: HI()("FortsPlateWrap", {
+          Leaving: "leaving" === XI
         }),
-        children: rF
-      }, LF.key) : rF
+        children: yI
+      }, LI.key) : yI
     }
-    var WL = yF(65466),
-      KL = yF(65696);
-    const cL = {
+    var NL = eI(65578),
+      ZL = eI(65836);
+    const jL = {
       frozenFriend: 0,
       crate: 1,
       present: 2
     };
-    class mL {
-      constructor(FF, LF, yF) {
-        this.api = FF, this.localPlayerId = LF, this.store = yF, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
+    class QL {
+      constructor(II, LI, eI) {
+        this.api = II, this.localPlayerId = LI, this.store = eI, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
           width: window.innerWidth,
           height: window.innerHeight
-        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = hL(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = FF => {
-          this.bar = FF ? {
-            root: FF,
-            fill: FF.querySelector(".FortsThawBarFill"),
-            seconds: FF.querySelector(".FortsThawBarSeconds")
+        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = iL(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = II => {
+          this.bar = II ? {
+            root: II,
+            fill: II.querySelector(".FortsThawBarFill"),
+            seconds: II.querySelector(".FortsThawBarSeconds")
           } : null, this.barShownPct = -1
-        }, this.bindRoot = FF => {
-          this.root = FF, this.shownSelfFrozen = !1
-        }, this.bindArrow = FF => {
-          this.arrow = FF, this.shownArrowDeg = NaN
-        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.YG = () => {
+        }, this.bindRoot = II => {
+          this.root = II, this.shownSelfFrozen = !1
+        }, this.bindArrow = II => {
+          this.arrow = II, this.shownArrowDeg = NaN
+        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.Xp = () => {
           this.viewport = {
             width: window.innerWidth,
             height: window.innerHeight
-          }, this.rootFontPx = hL()
-        }, window.addEventListener("resize", this.YG)
+          }, this.rootFontPx = iL()
+        }, window.addEventListener("resize", this.Xp)
       }
-      bindMarker(FF) {
-        let LF = this.refs.get(FF);
-        return LF || (LF = LF => {
-          this.shownFlags.delete(FF), this.shownEdgeDeg.delete(FF), LF ? this.markers.set(FF, {
-            marker: LF,
-            meter: LF.querySelector(".FortsThawMeterFill"),
-            seconds: LF.querySelector(".FortsThawSeconds")
-          }) : this.markers.delete(FF)
-        }, this.refs.set(FF, LF)), LF
+      bindMarker(II) {
+        let LI = this.refs.get(II);
+        return LI || (LI = LI => {
+          this.shownFlags.delete(II), this.shownEdgeDeg.delete(II), LI ? this.markers.set(II, {
+            marker: LI,
+            meter: LI.querySelector(".FortsThawMeterFill"),
+            seconds: LI.querySelector(".FortsThawSeconds")
+          }) : this.markers.delete(II)
+        }, this.refs.set(II, LI)), LI
       }
-      bindRing(FF) {
-        let LF = this.ringRefs.get(FF);
-        return LF || (LF = LF => {
-          LF ? this.rings.set(FF, {
-            group: LF,
-            paths: [...LF.querySelectorAll("path")]
-          }) : this.rings.delete(FF)
-        }, this.ringRefs.set(FF, LF)), LF
+      bindRing(II) {
+        let LI = this.ringRefs.get(II);
+        return LI || (LI = LI => {
+          LI ? this.rings.set(II, {
+            group: LI,
+            paths: [...LI.querySelectorAll("path")]
+          }) : this.rings.delete(II)
+        }, this.ringRefs.set(II, LI)), LI
       }
-      setTopBarBottom(FF) {
-        this.topBarBottom = FF
+      setTopBarBottom(II) {
+        this.topBarBottom = II
       }
       refreshRootFont() {
-        this.rootFontPx = hL()
+        this.rootFontPx = iL()
       }
-      frame(FF) {
-        const LF = (50 - FF.screenBandPct.y) / 100 * this.viewport.height,
-          yF = {
+      frame(II) {
+        const LI = (50 - II.screenBandPct.y) / 100 * this.viewport.height,
+          eI = {
             x: 30,
             top: Math.max(30, this.topBarBottom + 22),
-            bottom: 22 + LF
+            bottom: 22 + LI
           },
-          EF = this.api.checkValid(this.localPlayerId) ? this.api.YM(this.localPlayerId) : null,
-          VF = performance.now(),
-          ZF = this.store.self.frozenEndsAt > VF;
-        this.root && ZF !== this.shownSelfFrozen && (this.shownSelfFrozen = ZF, this.root.classList.toggle("SelfFrozen", ZF)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((FF => {
-          let [LF] = FF;
-          return "frozenFriend" === LF
+          AI = this.api.checkValid(this.localPlayerId) ? this.api.uC(this.localPlayerId) : null,
+          XI = performance.now(),
+          KI = this.store.self.frozenEndsAt > XI;
+        this.root && KI !== this.shownSelfFrozen && (this.shownSelfFrozen = KI, this.root.classList.toggle("SelfFrozen", KI)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((II => {
+          let [LI] = II;
+          return "frozenFriend" === LI
         })).length));
-        let pF = -1;
+        let SI = -1;
         this.edgePlaced.length = 0, this.screenPlaced.length = 0;
-        const uF = (this.touch ? 3 : 2.5) * this.rootFontPx,
-          HF = this.store.markers.map(((FF, LF) => LF)).sort(((FF, LF) => {
-            var yF, EF;
-            return (null !== (yF = cL[this.store.markers[FF][0]]) && void 0 !== yF ? yF : 9) - (null !== (EF = cL[this.store.markers[LF][0]]) && void 0 !== EF ? EF : 9)
+        const fI = (this.touch ? 3 : 2.5) * this.rootFontPx,
+          GI = this.store.markers.map(((II, LI) => LI)).sort(((II, LI) => {
+            var eI, AI;
+            return (null !== (eI = jL[this.store.markers[II][0]]) && void 0 !== eI ? eI : 9) - (null !== (AI = jL[this.store.markers[LI][0]]) && void 0 !== AI ? AI : 9)
           }));
-        for (const NF of HF) {
-          const [LF, HF, rF, AF, CF, JF] = this.store.markers[NF], GF = this.markers.get(NF);
-          if (!GF) continue;
-          this.target[0] = HF, this.target[1] = rF + 3.3, this.target[2] = AF;
-          const eF = FF.projectWorldPosToViewport(this.target),
-            bF = null !== eF && void 0 !== eF ? eF : FF.projectWorldPosToScreenPos(this.target),
-            vF = (0, KL.d)({
-              x: bF.x,
-              y: bF.y,
-              text: eF
-            }, yF, this.viewport),
-            QF = !eF || vF.x !== bF.x || vF.y !== bF.y;
-          if (QF && this.touch && vF.y > 55 && (vF.x = Math.min(vF.x, 78)), QF) {
-            this.spreadOnEdge(vF);
-            const FF = Math.round(180 * Math.atan2((vF.y - 50) / 100 * this.viewport.height, (vF.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
-            this.shownEdgeDeg.get(NF) !== FF && (this.shownEdgeDeg.set(NF, FF), GF.marker.style.setProperty("--edgeDeg", 5 * FF + "deg"))
+        for (const uI of GI) {
+          const [LI, GI, yI, TI, HI, vI] = this.store.markers[uI], cI = this.markers.get(uI);
+          if (!cI) continue;
+          this.target[0] = GI, this.target[1] = yI + 3.3, this.target[2] = TI;
+          const JI = II.projectWorldPosToViewport(this.target),
+            BI = null !== JI && void 0 !== JI ? JI : II.projectWorldPosToScreenPos(this.target),
+            hI = (0, ZL.c)({
+              x: BI.x,
+              y: BI.y,
+              text: JI
+            }, eI, this.viewport),
+            pI = !JI || hI.x !== BI.x || hI.y !== BI.y;
+          if (pI && this.touch && hI.y > 55 && (hI.x = Math.min(hI.x, 78)), pI) {
+            this.spreadOnEdge(hI);
+            const II = Math.round(180 * Math.atan2((hI.y - 50) / 100 * this.viewport.height, (hI.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
+            this.shownEdgeDeg.get(uI) !== II && (this.shownEdgeDeg.set(uI, II), cI.marker.style.setProperty("--edgeDeg", 5 * II + "deg"))
           }
-          QF || this.spreadOnScreen(vF);
-          const MF = !QF && Math.hypot((vF.x - 50) / 100 * this.viewport.width, (vF.y - 50) / 100 * this.viewport.height) < uF;
-          if (this.showFlags(NF, GF.marker, QF, MF), (0, WL.b)(GF.marker, Math.round(100 * vF.x) / 100, Math.round(100 * vF.y) / 100), "frozenFriend" === LF) {
-            const LF = EF && !ZF ? Math.hypot(EF[0] - HF, EF[2] - AF) : 1 / 0,
-              yF = this.runThaw(NF, GF, LF <= UF, CF, JF, VF);
-            LF <= UF && (pF = Math.max(pF, yF)), this.drawRing(NF, FF, HF, rF, AF, LF)
+          pI || this.spreadOnScreen(hI);
+          const zI = !pI && Math.hypot((hI.x - 50) / 100 * this.viewport.width, (hI.y - 50) / 100 * this.viewport.height) < fI;
+          if (this.showFlags(uI, cI.marker, pI, zI), (0, NL.b)(cI.marker, Math.round(100 * hI.x) / 100, Math.round(100 * hI.y) / 100), "frozenFriend" === LI) {
+            const LI = AI && !KI ? Math.hypot(AI[0] - GI, AI[2] - TI) : 1 / 0,
+              eI = this.runThaw(uI, cI, LI <= aI, HI, vI, XI);
+            LI <= aI && (SI = Math.max(SI, eI)), this.drawRing(uI, II, GI, yI, TI, LI)
           }
         }
-        this.showBar(pF), this.turnArrow(FF.cameraHeading)
+        this.showBar(SI), this.turnArrow(II.cameraHeading)
       }
       dispose() {
-        window.removeEventListener("resize", this.YG), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
+        window.removeEventListener("resize", this.Xp), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
       }
-      runThaw(FF, LF, yF, EF, VF, UF) {
-        let pF = this.thaw.get(FF);
-        pF || (pF = {
+      runThaw(II, LI, eI, AI, XI, aI) {
+        let SI = this.thaw.get(II);
+        SI || (SI = {
           shownPct: 0,
           enteredAt: 0,
           inRange: !1,
           seconds: ""
-        }, this.thaw.set(FF, pF)), yF && !pF.inRange && (pF.enteredAt = UF);
-        let uF = 0;
-        var HF;
-        (VF && (uF = EF + (UF - this.store.markersAt) / ZF * 100), yF && (uF = Math.max(uF, (UF - pF.enteredAt) / ZF * 100)), uF = yF || VF ? Math.min(100, Math.max(uF, pF.shownPct)) : 0, yF !== pF.inRange && (pF.inRange = yF, LF.marker.classList.toggle("InRange", yF)), Math.round(uF) !== Math.round(pF.shownPct)) && (null === (HF = LF.meter) || void 0 === HF || HF.style.setProperty("stroke-dashoffset", String(100 - Math.round(uF))));
-        pF.shownPct = uF;
-        const NF = zL(uF);
-        return LF.seconds && NF !== pF.seconds && (pF.seconds = NF, LF.seconds.textContent = NF), uF
+        }, this.thaw.set(II, SI)), eI && !SI.inRange && (SI.enteredAt = aI);
+        let fI = 0;
+        var GI;
+        (XI && (fI = AI + (aI - this.store.markersAt) / KI * 100), eI && (fI = Math.max(fI, (aI - SI.enteredAt) / KI * 100)), fI = eI || XI ? Math.min(100, Math.max(fI, SI.shownPct)) : 0, eI !== SI.inRange && (SI.inRange = eI, LI.marker.classList.toggle("InRange", eI)), Math.round(fI) !== Math.round(SI.shownPct)) && (null === (GI = LI.meter) || void 0 === GI || GI.style.setProperty("stroke-dashoffset", String(100 - Math.round(fI))));
+        SI.shownPct = fI;
+        const uI = VL(fI);
+        return LI.seconds && uI !== SI.seconds && (SI.seconds = uI, LI.seconds.textContent = uI), fI
       }
-      showFlags(FF, LF, yF, EF) {
-        const VF = (yF ? 1 : 0) | (EF ? 2 : 0);
-        this.shownFlags.get(FF) === VF && this.shownMarkerEls.get(FF) === LF || (this.shownFlags.set(FF, VF), this.shownMarkerEls.set(FF, LF), LF.classList.toggle("AtEdge", yF), LF.classList.toggle("NearCentre", EF))
+      showFlags(II, LI, eI, AI) {
+        const XI = (eI ? 1 : 0) | (AI ? 2 : 0);
+        this.shownFlags.get(II) === XI && this.shownMarkerEls.get(II) === LI || (this.shownFlags.set(II, XI), this.shownMarkerEls.set(II, LI), LI.classList.toggle("AtEdge", eI), LI.classList.toggle("NearCentre", AI))
       }
-      spreadOnScreen(FF) {
+      spreadOnScreen(II) {
         const {
-          width: LF,
-          height: yF
+          width: LI,
+          height: eI
         } = this.viewport;
-        for (let EF = 0; EF < 4; EF++) {
-          const EF = this.screenPlaced.find((EF => Math.hypot((EF.x - FF.x) / 100 * LF, (EF.y - FF.y) / 100 * yF) < 52));
-          if (!EF) break;
-          const VF = FF.x >= EF.x ? 1 : -1;
-          FF.x = Math.max(2, Math.min(98, EF.x + VF * (60 / LF) * 100))
+        for (let AI = 0; AI < 4; AI++) {
+          const AI = this.screenPlaced.find((AI => Math.hypot((AI.x - II.x) / 100 * LI, (AI.y - II.y) / 100 * eI) < 52));
+          if (!AI) break;
+          const XI = II.x >= AI.x ? 1 : -1;
+          II.x = Math.max(2, Math.min(98, AI.x + XI * (60 / LI) * 100))
         }
         this.screenPlaced.push({
-          x: FF.x,
-          y: FF.y
+          x: II.x,
+          y: II.y
         })
       }
-      spreadOnEdge(FF) {
+      spreadOnEdge(II) {
         const {
-          width: LF,
-          height: yF
-        } = this.viewport, EF = Math.abs(FF.x - 50) / 100 >= Math.abs(FF.y - 50) / 100 - .001 && (FF.x < 10 || FF.x > 90);
-        for (let VF = 0; VF < 6; VF++) {
-          if (!this.edgePlaced.some((EF => Math.hypot((EF.x - FF.x) / 100 * LF, (EF.y - FF.y) / 100 * yF) < 48))) break;
-          EF ? FF.y = Math.min(90, FF.y + 48 / yF * 100) : FF.x = Math.min(90, FF.x + 48 / LF * 100)
+          width: LI,
+          height: eI
+        } = this.viewport, AI = Math.abs(II.x - 50) / 100 >= Math.abs(II.y - 50) / 100 - .001 && (II.x < 10 || II.x > 90);
+        for (let XI = 0; XI < 6; XI++) {
+          if (!this.edgePlaced.some((AI => Math.hypot((AI.x - II.x) / 100 * LI, (AI.y - II.y) / 100 * eI) < 48))) break;
+          AI ? II.y = Math.min(90, II.y + 48 / eI * 100) : II.x = Math.min(90, II.x + 48 / LI * 100)
         }
         this.edgePlaced.push({
-          x: FF.x,
-          y: FF.y
+          x: II.x,
+          y: II.y
         })
       }
-      showBar(FF) {
-        var LF;
+      showBar(II) {
+        var LI;
         if (!this.bar) return;
-        const yF = Math.round(FF);
-        if (yF === this.barShownPct) return;
-        const EF = yF >= 0;
-        if (EF !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", EF), this.barShownPct = yF, yF < 0) return;
-        null === (LF = this.bar.fill) || void 0 === LF || LF.style.setProperty("transform", `scaleX(${yF/100})`);
-        const VF = zL(FF);
-        this.bar.seconds && VF !== this.barSeconds && (this.barSeconds = VF, this.bar.seconds.textContent = VF)
+        const eI = Math.round(II);
+        if (eI === this.barShownPct) return;
+        const AI = eI >= 0;
+        if (AI !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", AI), this.barShownPct = eI, eI < 0) return;
+        null === (LI = this.bar.fill) || void 0 === LI || LI.style.setProperty("transform", `scaleX(${eI/100})`);
+        const XI = VL(II);
+        this.bar.seconds && XI !== this.barSeconds && (this.barSeconds = XI, this.bar.seconds.textContent = XI)
       }
-      keepThawFor(FF) {
-        FF !== this.shownCount && (this.shownCount = FF, this.thaw.clear())
+      keepThawFor(II) {
+        II !== this.shownCount && (this.shownCount = II, this.thaw.clear())
       }
-      drawRing(FF, LF, yF, EF, VF, ZF) {
-        var pF;
-        const uF = this.rings.get(FF);
-        if (!uF) return;
-        const HF = ZF <= UF;
-        uF.group.classList.contains("InRange") !== HF && uF.group.classList.toggle("InRange", HF);
-        let NF = "";
-        if (ZF <= 24) {
-          let FF = !1;
-          for (let ZF = 0; ZF <= 40; ZF++) {
-            const pF = ZF / 40 * Math.PI * 2;
-            this.target[0] = yF + Math.cos(pF) * UF, this.target[1] = EF + .06, this.target[2] = VF + Math.sin(pF) * UF;
-            const uF = LF.projectWorldPosToViewport(this.target);
-            uF ? (NF += `${FF?"L":"M"}${uF.x.toFixed(2)} ${uF.y.toFixed(2)}`, FF = !0) : FF = !1
+      drawRing(II, LI, eI, AI, XI, KI) {
+        var SI;
+        const fI = this.rings.get(II);
+        if (!fI) return;
+        const GI = KI <= aI;
+        fI.group.classList.contains("InRange") !== GI && fI.group.classList.toggle("InRange", GI);
+        let uI = "";
+        if (KI <= 24) {
+          let II = !1;
+          for (let KI = 0; KI <= 40; KI++) {
+            const SI = KI / 40 * Math.PI * 2;
+            this.target[0] = eI + Math.cos(SI) * aI, this.target[1] = AI + .06, this.target[2] = XI + Math.sin(SI) * aI;
+            const fI = LI.projectWorldPosToViewport(this.target);
+            fI ? (uI += `${II?"L":"M"}${fI.x.toFixed(2)} ${fI.y.toFixed(2)}`, II = !0) : II = !1
           }
         }
-        if ((null === (pF = uF.paths[0]) || void 0 === pF ? void 0 : pF.getAttribute("d")) !== NF)
-          for (const UF of uF.paths) UF.setAttribute("d", NF)
+        if ((null === (SI = fI.paths[0]) || void 0 === SI ? void 0 : SI.getAttribute("d")) !== uI)
+          for (const aI of fI.paths) aI.setAttribute("d", uI)
       }
-      turnArrow(FF) {
-        const [LF, yF, EF] = this.store.frozenBy;
-        if (!this.arrow || !LF || !this.api.checkValid(this.localPlayerId)) return;
-        const VF = this.api.YM(this.localPlayerId),
-          UF = Math.round(180 * (Math.atan2(yF - VF[0], EF - VF[2]) - FF) / Math.PI);
-        UF !== this.shownArrowDeg && (this.shownArrowDeg = UF, this.arrow.style.transform = `rotate(${UF}deg)`)
+      turnArrow(II) {
+        const [LI, eI, AI] = this.store.frozenBy;
+        if (!this.arrow || !LI || !this.api.checkValid(this.localPlayerId)) return;
+        const XI = this.api.uC(this.localPlayerId),
+          aI = Math.round(180 * (Math.atan2(eI - XI[0], AI - XI[2]) - II) / Math.PI);
+        aI !== this.shownArrowDeg && (this.shownArrowDeg = aI, this.arrow.style.transform = `rotate(${aI}deg)`)
       }
     }
-    const hL = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
-      zL = FF => `${Math.max(0,(100-FF)/100*1.5).toFixed(1)}s`;
-    yF(870).g.clientTicksPerSecond;
-    var BL = yF(39218);
-    const oL = "FortsHudActive";
-    class sL {
-      constructor(FF, LF, yF) {
-        this.api = FF, this.localPlayerId = LF, this.store = yF, this.element = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null, this.timers = new Map, this.firedAt = Number.NEGATIVE_INFINITY, this.readyAt = 0, this.fireMs = 1, this.tap = {
+    const iL = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
+      VL = II => `${Math.max(0,(100-II)/100*1.5).toFixed(1)}s`;
+    eI(896).i.clientTicksPerSecond;
+    var EL = eI(39131);
+    const xL = "FortsHudActive";
+    class YL {
+      constructor(II, LI, eI) {
+        this.api = II, this.localPlayerId = LI, this.store = eI, this.element = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null, this.timers = new Map, this.firedAt = Number.NEGATIVE_INFINITY, this.readyAt = 0, this.fireMs = 1, this.tap = {
           x: 0,
           y: 0,
           at: Number.NEGATIVE_INFINITY
-        }, this.tapPlaced = !1, this.tapShownUntil = 0, this.barToken = void 0, this.bindElement = FF => {
-          this.element = FF, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null
-        }, this.onBar = FF => {
+        }, this.tapPlaced = !1, this.tapShownUntil = 0, this.barToken = void 0, this.bindElement = II => {
+          this.element = II, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.shownTapAim = null, this.shownTapVisible = null
+        }, this.onBar = II => {
           let {
-            duration: LF
-          } = FF;
-          if (!(LF >= 300) || !this.holdsLauncher()) return;
-          const yF = performance.now();
-          this.firedAt = yF, this.readyAt = yF + LF, this.fireMs = LF
-        }, this.onTouchEnd = FF => {
-          const LF = FF.changedTouches[0];
-          LF && FF.target instanceof HTMLCanvasElement && (this.tap = {
-            x: LF.clientX,
-            y: LF.clientY,
+            duration: LI
+          } = II;
+          if (!(LI >= 300) || !this.holdsLauncher()) return;
+          const eI = performance.now();
+          this.firedAt = eI, this.readyAt = eI + LI, this.fireMs = LI
+        }, this.onTouchEnd = II => {
+          const LI = II.changedTouches[0];
+          LI && II.target instanceof HTMLCanvasElement && (this.tap = {
+            x: LI.clientX,
+            y: LI.clientY,
             at: performance.now()
           })
-        }, document.body.classList.add(oL), this.barToken = MF.j.subscribe("middleScreenBarInitiate", this.onBar), document.addEventListener("touchend", this.onTouchEnd, {
+        }, document.body.classList.add(xL), this.barToken = zI.i.subscribe("middleScreenBarInitiate", this.onBar), document.addEventListener("touchend", this.onTouchEnd, {
           capture: !0,
           passive: !0
         })
       }
       frame() {
-        const FF = this.element;
-        if (!FF) return;
-        const LF = performance.now(),
-          yF = this.store.self.frozenEndsAt > LF,
-          EF = Math.max(0, this.readyAt - LF),
-          VF = Math.round(48 * (1 - Math.min(1, EF / this.fireMs))) / 48;
-        VF !== this.shownFill && (this.shownFill = VF, FF.style.setProperty("--fortsReload", String(VF)));
-        const UF = 0 === EF;
-        UF !== this.shownReady && (UF && !1 === this.shownReady && !yF && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = UF, FF.classList.toggle("Ready", UF)), yF !== this.shownFrozen && (this.shownFrozen = yF, FF.classList.toggle("Frozen", yF));
-        const ZF = (0, BL.e)();
-        ZF !== this.shownTapAim && (this.shownTapAim = ZF, FF.classList.toggle("TapAim", ZF)), UF || (this.tapShownUntil = Math.max(this.tapShownUntil, this.readyAt + 400));
-        const pF = ZF && this.tapPlaced && LF < this.tapShownUntil;
-        pF !== this.shownTapVisible && (this.shownTapVisible = pF, FF.classList.toggle("TapShown", pF))
+        const II = this.element;
+        if (!II) return;
+        const LI = performance.now(),
+          eI = this.store.self.frozenEndsAt > LI,
+          AI = Math.max(0, this.readyAt - LI),
+          XI = Math.round(48 * (1 - Math.min(1, AI / this.fireMs))) / 48;
+        XI !== this.shownFill && (this.shownFill = XI, II.style.setProperty("--fortsReload", String(XI)));
+        const aI = 0 === AI;
+        aI !== this.shownReady && (aI && !1 === this.shownReady && !eI && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = aI, II.classList.toggle("Ready", aI)), eI !== this.shownFrozen && (this.shownFrozen = eI, II.classList.toggle("Frozen", eI));
+        const KI = (0, EL.d)();
+        KI !== this.shownTapAim && (this.shownTapAim = KI, II.classList.toggle("TapAim", KI)), aI || (this.tapShownUntil = Math.max(this.tapShownUntil, this.readyAt + 400));
+        const SI = KI && this.tapPlaced && LI < this.tapShownUntil;
+        SI !== this.shownTapVisible && (this.shownTapVisible = SI, II.classList.toggle("TapShown", SI))
       }
       hit() {
         this.flash("Chip", 250), this.flash("Hit", 450)
       }
       clicked() {
-        const FF = performance.now();
-        if (!(this.store.self.frozenEndsAt > FF) && this.holdsLauncher()) {
-          if ((0, BL.e)()) {
-            if (FF - this.tap.at > 150) return;
+        const II = performance.now();
+        if (!(this.store.self.frozenEndsAt > II) && this.holdsLauncher()) {
+          if ((0, EL.d)()) {
+            if (II - this.tap.at > 150) return;
             this.placeAtTap()
           }
-          FF >= this.readyAt - 50 || FF - this.firedAt < 100 || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
+          II >= this.readyAt - 50 || II - this.firedAt < 100 || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
         }
       }
       dispose() {
-        for (const FF of this.timers.values()) window.clearTimeout(FF);
-        MF.j.unsubscribe(this.barToken), document.removeEventListener("touchend", this.onTouchEnd, {
+        for (const II of this.timers.values()) window.clearTimeout(II);
+        zI.i.unsubscribe(this.barToken), document.removeEventListener("touchend", this.onTouchEnd, {
           capture: !0
-        }), document.body.classList.remove(oL), this.element = null
+        }), document.body.classList.remove(xL), this.element = null
       }
       holdsLauncher() {
-        var FF;
-        return "Snowball Launcher" === (null === (FF = this.api.LO(this.localPlayerId)) || void 0 === FF ? void 0 : FF.name)
+        var II;
+        return "Snowball Launcher" === (null === (II = this.api.tV(this.localPlayerId)) || void 0 === II ? void 0 : II.name)
       }
       placeAtTap() {
-        const FF = this.element;
-        FF && (this.tapPlaced = !0, FF.style.setProperty("--fortsTapX", `${this.tap.x}px`), FF.style.setProperty("--fortsTapY", `${this.tap.y}px`))
+        const II = this.element;
+        II && (this.tapPlaced = !0, II.style.setProperty("--fortsTapX", `${this.tap.x}px`), II.style.setProperty("--fortsTapY", `${this.tap.y}px`))
       }
-      flash(FF, LF) {
-        const yF = this.element;
-        yF && (this.tapShownUntil = Math.max(this.tapShownUntil, performance.now() + LF), yF.classList.remove(FF), yF.offsetWidth, yF.classList.add(FF), window.clearTimeout(this.timers.get(FF)), this.timers.set(FF, window.setTimeout((() => {
-          yF.classList.remove(FF)
-        }), LF)))
+      flash(II, LI) {
+        const eI = this.element;
+        eI && (this.tapShownUntil = Math.max(this.tapShownUntil, performance.now() + LI), eI.classList.remove(II), eI.offsetWidth, eI.classList.add(II), window.clearTimeout(this.timers.get(II)), this.timers.set(II, window.setTimeout((() => {
+          eI.classList.remove(II)
+        }), LI)))
       }
     }
-    class SL {
-      constructor(FF) {
-        this.api = FF, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
+    class rL {
+      constructor(II) {
+        this.api = II, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
       }
-      add(FF, LF) {
-        const yF = document.createElement("div");
-        yF.className = "FortsSplat Froze", yF.hidden = !0;
-        for (let VF = 0; VF < 8; VF++) {
-          const FF = document.createElement("i");
-          FF.style.rotate = 45 * VF + "deg", yF.append(FF)
+      add(II, LI) {
+        const eI = document.createElement("div");
+        eI.className = "FortsSplat Froze", eI.hidden = !0;
+        for (let XI = 0; XI < 8; XI++) {
+          const II = document.createElement("i");
+          II.style.rotate = 45 * XI + "deg", eI.append(II)
         }
-        const EF = document.createElement("b");
-        EF.textContent = "FROZEN!", yF.append(EF), this.root.append(yF), this.splats.push({
-          element: yF,
-          victimId: FF,
-          feet: LF,
+        const AI = document.createElement("b");
+        AI.textContent = "FROZEN!", eI.append(AI), this.root.append(eI), this.splats.push({
+          element: eI,
+          victimId: II,
+          feet: LI,
           until: performance.now() + 800
         })
       }
-      frame(FF) {
+      frame(II) {
         if (0 === this.splats.length) return;
-        const LF = performance.now();
-        this.splats = this.splats.filter((yF => {
-          var EF;
-          if (LF >= yF.until) return yF.element.remove(), !1;
-          const VF = null !== (EF = this.api.getPositionView(yF.victimId)) && void 0 !== EF ? EF : yF.feet;
-          this.target[0] = VF[0], this.target[1] = VF[1] + 1.1, this.target[2] = VF[2];
-          const UF = FF.projectWorldPosToViewport(this.target);
-          return (0, WL.d)(yF.element, !UF), UF && (0, WL.b)(yF.element, UF.x, UF.y), !0
+        const LI = performance.now();
+        this.splats = this.splats.filter((eI => {
+          var AI;
+          if (LI >= eI.until) return eI.element.remove(), !1;
+          const XI = null !== (AI = this.api.getPositionView(eI.victimId)) && void 0 !== AI ? AI : eI.feet;
+          this.target[0] = XI[0], this.target[1] = XI[1] + 1.1, this.target[2] = XI[2];
+          const aI = II.projectWorldPosToViewport(this.target);
+          return (0, NL.d)(eI.element, !aI), aI && (0, NL.b)(eI.element, aI.x, aI.y), !0
         }))
       }
       dispose() {
         this.root.remove(), this.splats = []
       }
     }
-    const lL = {
-      ...rF.i,
+    const RL = {
+      ...yI.h,
       desktop: {
         capacity: 1400,
         perS: 120
@@ -2221,499 +2221,499 @@ export const modules = {
       },
       roofThickness: 1
     };
-    const OL = function(FF, LF, yF, EF) {
+    const qL = function(II, LI, eI, AI) {
       let {
-        localPlayerId: VF
-      } = EF;
-      const UF = new oF;
-      let ZF = null,
-        pF = null,
-        rF = null,
-        AF = null,
-        CF = null;
+        localPlayerId: XI
+      } = AI;
+      const aI = new xI;
+      let KI = null,
+        SI = null,
+        yI = null,
+        TI = null,
+        HI = null;
       return {
-        onCreate: FF => {
-          ZF = new sL(FF, VF, UF), pF = new mL(FF, VF, UF), rF = new SL(FF), AF = new NF.c(FF, lL), CF = (0, HF.N)((0, uF.createElement)(fL, {
-            store: UF,
-            reticle: ZF,
-            markers: pF
+        onCreate: II => {
+          KI = new YL(II, XI, aI), SI = new QL(II, XI, aI), yI = new rL(II), TI = new uI.e(II, RL), HI = (0, GI.I)((0, fI.createElement)(sL, {
+            store: aI,
+            reticle: KI,
+            markers: SI
           }))
         },
         onClose: () => {
-          var FF, LF, yF, EF, VF;
-          null === (FF = CF) || void 0 === FF || FF(), null === (LF = ZF) || void 0 === LF || LF.dispose(), ZF = null, null === (yF = pF) || void 0 === yF || yF.dispose(), pF = null, null === (EF = rF) || void 0 === EF || EF.dispose(), rF = null, null === (VF = AF) || void 0 === VF || VF.dispose(), AF = null, UF.dispose()
+          var II, LI, eI, AI, XI;
+          null === (II = HI) || void 0 === II || II(), null === (LI = KI) || void 0 === LI || LI.dispose(), KI = null, null === (eI = SI) || void 0 === eI || eI.dispose(), SI = null, null === (AI = yI) || void 0 === AI || AI.dispose(), yI = null, null === (XI = TI) || void 0 === XI || XI.dispose(), TI = null, aI.dispose()
         },
-        onAfterRender: (FF, LF) => {
-          var yF, EF, VF, uF;
-          null === (yF = ZF) || void 0 === yF || yF.frame(), null === (EF = pF) || void 0 === EF || EF.frame(LF), null === (VF = rF) || void 0 === VF || VF.frame(LF), null === (uF = AF) || void 0 === uF || uF.onAfterRender(LF.cameraPosition, function(FF) {
-            const LF = FF.round.wire;
-            return "round" !== LF[0] ? 0 : "blizzard" === LF[5] || "suddenDeath" === LF[5] ? 1 : .25
-          }(UF))
+        onAfterRender: (II, LI) => {
+          var eI, AI, XI, fI;
+          null === (eI = KI) || void 0 === eI || eI.frame(), null === (AI = SI) || void 0 === AI || AI.frame(LI), null === (XI = yI) || void 0 === XI || XI.frame(LI), null === (fI = TI) || void 0 === fI || fI.onAfterRender(LI.cameraPosition, function(II) {
+            const LI = II.round.wire;
+            return "round" !== LI[0] ? 0 : "blizzard" === LI[5] || "suddenDeath" === LI[5] ? 1 : .25
+          }(aI))
         },
-        onPlayerClick: FF => {
-          var LF;
-          FF === VF && (null === (LF = ZF) || void 0 === LF || LF.clicked())
+        onPlayerClick: II => {
+          var LI;
+          II === XI && (null === (LI = KI) || void 0 === LI || LI.clicked())
         },
-        onReceivedMessageFromServer: (FF, LF) => {
-          switch (FF) {
+        onReceivedMessageFromServer: (II, LI) => {
+          switch (II) {
             case "fortsRound":
-              UF.receiveRound(LF);
+              aI.receiveRound(LI);
               break;
             case "fortsSelf":
-              UF.receiveSelf(LF);
+              aI.receiveSelf(LI);
               break;
             case "fortsToast":
-              UF.receiveToast(LF);
+              aI.receiveToast(LI);
               break;
             case "fortsIntro":
-              UF.receiveIntro(LF);
+              aI.receiveIntro(LI);
               break;
             case "fortsHit": {
-              var yF, EF;
-              const [FF, VF, UF, pF] = LF;
-              null === (yF = ZF) || void 0 === yF || yF.hit(), null === (EF = rF) || void 0 === EF || EF.add(FF, [VF, UF, pF]);
+              var eI, AI;
+              const [II, XI, aI, SI] = LI;
+              null === (eI = KI) || void 0 === eI || eI.hit(), null === (AI = yI) || void 0 === AI || AI.add(II, [XI, aI, SI]);
               break
             }
             case "fortsFrozenBy":
-              UF.receiveFrozenBy(LF);
+              aI.receiveFrozenBy(LI);
               break;
             case "fortsMarkers":
-              UF.receiveMarkers(LF);
+              aI.receiveMarkers(LI);
               break;
             case "fortsBoard":
-              UF.receiveBoard(LF);
+              aI.receiveBoard(LI);
               break;
             case "fortsItem":
-              UF.receiveItem(LF);
+              aI.receiveItem(LI);
               break;
             case "fortsRoundEnd":
-              UF.receiveRoundEnd(LF)
+              aI.receiveRoundEnd(LI)
           }
         }
       }
     }
   },
-  65381: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => ZF
+  65467: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI
     });
-    var EF = yF(2687),
-      VF = yF(65356),
-      UF = yF(1343);
+    var AI = eI(2593),
+      XI = eI(65453),
+      aI = eI(1336);
 
-    function ZF(FF) {
+    function KI(II) {
       let {
-        status: LF,
-        cards: yF
-      } = FF;
-      const ZF = (0, EF.i)("localPlayerAlive");
-      return (0, VF.p)() ? null : (0, UF.jsxs)(UF.Fragment, {
-        children: [LF, ZF && yF]
+        status: LI,
+        cards: eI
+      } = II;
+      const KI = (0, AI.m)("localPlayerAlive");
+      return (0, XI.p)() ? null : (0, aI.jsxs)(aI.Fragment, {
+        children: [LI, KI && eI]
       })
     }
   },
-  65383: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => wF,
-      f: () => RF,
-      h: () => QF,
-      i: () => aF
+  65474: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => dI,
+      f: () => wI,
+      g: () => pI,
+      h: () => CI
     });
-    var EF = yF(70),
-      VF = yF(1302),
-      UF = yF.n(VF),
-      ZF = yF(1824),
-      pF = yF(1546),
-      uF = yF(13025),
-      HF = yF(1368),
-      NF = yF(42466),
-      rF = yF(1078),
-      AF = yF(15),
-      CF = yF(1469),
-      JF = yF(22),
-      GF = yF(65388),
-      eF = yF(65399),
-      bF = yF(1343);
-    const vF = 10;
+    var AI = eI(73),
+      XI = eI(1309),
+      aI = eI.n(XI),
+      KI = eI(1771),
+      SI = eI(1533),
+      fI = eI(12858),
+      GI = eI(1360),
+      uI = eI(42394),
+      yI = eI(1114),
+      TI = eI(26),
+      HI = eI(1438),
+      vI = eI(29),
+      cI = eI(65479),
+      JI = eI(65491),
+      BI = eI(1336);
+    const hI = 10;
 
-    function QF(FF) {
+    function pI(II) {
       let {
-        waiting: LF,
-        waitingFor: yF,
-        startsAt: VF,
-        lead: UF,
-        children: ZF
-      } = FF;
-      const [NF, CF] = (0, EF.useState)(null), [vF, QF] = (0, EF.useState)(null), {
-        isTouchScreen: wF
-      } = (0, AF.k)(["isTouchScreen"]), aF = (0, rF.l)(HF.u) && wF, {
-        top: RF,
-        belowToasts: qF
-      } = (0, uF.O)(NF, vF, !1, aF);
-      (0, GF.d)(aF ? null : NF, RF);
-      const gF = null === qF ? RF : Math.max(null !== RF && void 0 !== RF ? RF : 0, qF);
-      return (0, EF.useLayoutEffect)((() => {
-        JF.j.Hr(eF.b)
-      }), [gF]), (0, bF.jsx)("div", {
-        ref: QF,
+        waiting: LI,
+        waitingFor: eI,
+        startsAt: XI,
+        lead: aI,
+        children: KI
+      } = II;
+      const [uI, HI] = (0, AI.useState)(null), [hI, pI] = (0, AI.useState)(null), {
+        isTouchScreen: dI
+      } = (0, TI.n)(["isTouchScreen"]), CI = (0, yI.m)(GI.q) && dI, {
+        top: wI,
+        belowToasts: mI
+      } = (0, fI.G)(uI, hI, !1, CI);
+      (0, cI.b)(CI ? null : uI, wI);
+      const UI = null === mI ? wI : Math.max(null !== wI && void 0 !== wI ? wI : 0, mI);
+      return (0, AI.useLayoutEffect)((() => {
+        vI.i.zy(JI.b)
+      }), [UI]), (0, BI.jsx)("div", {
+        ref: pI,
         className: "LobbyStatusContainer",
-        style: null === gF ? void 0 : {
-          top: gF
+        style: null === UI ? void 0 : {
+          top: UI
         },
-        children: (0, bF.jsxs)("div", {
-          ref: CF,
+        children: (0, BI.jsxs)("div", {
+          ref: HI,
           className: "LobbyStatus",
-          children: [(0, bF.jsx)(MF, {
-            waiting: LF,
-            waitingFor: yF,
-            startsAt: VF,
-            lead: UF
-          }), void 0 !== ZF && (0, bF.jsx)(pF.d, {
+          children: [(0, BI.jsx)(zI, {
+            waiting: LI,
+            waitingFor: eI,
+            startsAt: XI,
+            lead: aI
+          }), void 0 !== KI && (0, BI.jsx)(SI.b, {
             level: 3,
             surface: "hud",
             className: "LobbyStatusRow",
-            children: ZF
+            children: KI
           })]
         })
       })
     }
 
-    function MF(FF) {
+    function zI(II) {
       let {
-        waiting: LF,
-        waitingFor: yF,
-        startsAt: EF,
-        lead: VF
-      } = FF;
+        waiting: LI,
+        waitingFor: eI,
+        startsAt: AI,
+        lead: XI
+      } = II;
       const {
-        t: ZF
-      } = (0, CF.H)(), uF = (0, NF.e)(LF ? 0 : EF);
-      return (0, bF.jsxs)(pF.d, {
+        t: KI
+      } = (0, HI.C)(), fI = (0, uI.i)(LI ? 0 : AI);
+      return (0, BI.jsxs)(SI.b, {
         level: 3,
         surface: "hud",
         className: "LobbyCountdown",
-        children: [void 0 !== VF && (0, bF.jsx)("span", {
+        children: [void 0 !== XI && (0, BI.jsx)("span", {
           className: "LobbyCountdownLead",
-          children: VF
-        }), LF && (0, bF.jsx)("span", {
+          children: XI
+        }), LI && (0, BI.jsx)("span", {
           className: "LobbyCountdownLabel",
-          children: void 0 === yF ? ZF("clientGameLobby:waiting") : ZF(1 === yF ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
-            count: yF
+          children: void 0 === eI ? KI("clientGameLobby:waiting") : KI(1 === eI ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
+            count: eI
           })
-        }), !LF && (0, bF.jsxs)(bF.Fragment, {
-          children: [(0, bF.jsx)("span", {
+        }), !LI && (0, BI.jsxs)(BI.Fragment, {
+          children: [(0, BI.jsx)("span", {
             className: "LobbyCountdownLabel",
-            children: ZF("clientGameLobby:startingIn")
-          }), (0, bF.jsx)("span", {
-            className: UF()("LobbyCountdownTime", {
-              Soon: uF < vF
+            children: KI("clientGameLobby:startingIn")
+          }), (0, BI.jsx)("span", {
+            className: aI()("LobbyCountdownTime", {
+              Soon: fI < hI
             }),
-            children: (0, NF.b)(uF)
+            children: (0, uI.c)(fI)
           })]
         })]
       })
     }
 
-    function wF(FF) {
+    function dI(II) {
       let {
-        count: LF,
-        cap: yF,
-        mine: EF,
-        style: VF,
-        label: ZF,
-        className: pF,
-        title: uF
-      } = FF;
+        count: LI,
+        cap: eI,
+        mine: AI,
+        style: XI,
+        label: KI,
+        className: SI,
+        title: fI
+      } = II;
       const {
-        t: HF
-      } = (0, CF.H)();
-      return (0, bF.jsxs)("span", {
-        className: UF()("LobbyPad", pF, {
-          Mine: EF,
-          Full: LF >= yF
+        t: GI
+      } = (0, HI.C)();
+      return (0, BI.jsxs)("span", {
+        className: aI()("LobbyPad", SI, {
+          Mine: AI,
+          Full: LI >= eI
         }),
-        style: VF,
-        title: uF,
-        children: [ZF, (0, bF.jsx)("span", {
+        style: XI,
+        title: fI,
+        children: [KI, (0, BI.jsx)("span", {
           className: "LobbyPadCount",
-          children: HF("clientGameLobby:teamCount", {
-            count: LF,
-            cap: yF
+          children: GI("clientGameLobby:teamCount", {
+            count: LI,
+            cap: eI
           })
         })]
       })
     }
 
-    function aF(FF) {
+    function CI(II) {
       let {
-        onPad: LF
-      } = FF;
+        onPad: LI
+      } = II;
       const {
-        t: yF
-      } = (0, CF.H)(), {
-        isTouchScreen: EF
-      } = (0, AF.k)(["isTouchScreen"]);
-      return (0, bF.jsx)("span", {
+        t: eI
+      } = (0, HI.C)(), {
+        isTouchScreen: AI
+      } = (0, TI.n)(["isTouchScreen"]);
+      return (0, BI.jsx)("span", {
         className: "LobbyTeamHint",
-        children: yF(EF ? "clientGameLobby:teamHintTouch" : LF ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
+        children: eI(AI ? "clientGameLobby:teamHintTouch" : LI ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
       })
     }
 
-    function RF(FF) {
+    function wI(II) {
       let {
-        count: LF,
-        max: yF
-      } = FF;
+        count: LI,
+        max: eI
+      } = II;
       const {
-        t: EF
-      } = (0, CF.H)();
-      return (0, bF.jsxs)("span", {
+        t: AI
+      } = (0, HI.C)();
+      return (0, BI.jsxs)("span", {
         className: "LobbyPlayers",
-        children: [(0, bF.jsx)(ZF.b, {
+        children: [(0, BI.jsx)(KI.d, {
           name: "user-group"
-        }), EF("clientGameLobby:players", {
-          count: LF,
-          max: yF
+        }), AI("clientGameLobby:players", {
+          count: LI,
+          max: eI
         })]
       })
     }
   },
-  65399: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => HF,
-      d: () => bF
+  65491: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => GI,
+      f: () => BI
     });
-    var EF = yF(70),
-      VF = yF(4380),
-      UF = yF(2801),
-      ZF = yF(6391),
-      pF = yF(1368),
-      uF = yF(22);
-    const HF = "lobbyStatusMoved",
-      NF = 4,
-      rF = 1e3,
-      AF = [".LobbyStatus"],
-      CF = [...AF, ".ChatIconWrapper", ".ChatInputWrapper"],
-      JF = [...CF, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      GF = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
-      eF = [...GF, ".HotBarContainer.Touch .TouchInventoryKey"];
+    var AI = eI(73),
+      XI = eI(4284),
+      aI = eI(2726),
+      KI = eI(6254),
+      SI = eI(1360),
+      fI = eI(29);
+    const GI = "lobbyStatusMoved",
+      uI = 4,
+      yI = 1e3,
+      TI = [".LobbyStatus"],
+      HI = [...TI, ".ChatIconWrapper", ".ChatInputWrapper"],
+      vI = [...HI, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      cI = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
+      JI = [...cI, ".HotBarContainer.Touch .TouchInventoryKey"];
 
-    function bF(FF, LF) {
-      const [yF, bF] = (0, EF.useState)(null);
-      return (0, EF.useLayoutEffect)((() => {
-        if (!FF) return;
-        const yF = () => {
-          const yF = FF.getBoundingClientRect(),
-            EF = FF => [...document.querySelectorAll(FF.join(","))].flatMap((FF => {
-              const LF = FF.getBoundingClientRect(),
-                EF = (LF.left + LF.right) / 2,
-                VF = (0, UF.d)(FF) && !FF.closest(".HudPreviewStage");
-              return LF.width > 0 && LF.height > 0 && EF > yF.left && EF < yF.right && VF ? [LF] : []
+    function BI(II, LI) {
+      const [eI, BI] = (0, AI.useState)(null);
+      return (0, AI.useLayoutEffect)((() => {
+        if (!II) return;
+        const eI = () => {
+          const eI = II.getBoundingClientRect(),
+            AI = II => [...document.querySelectorAll(II.join(","))].flatMap((II => {
+              const LI = II.getBoundingClientRect(),
+                AI = (LI.left + LI.right) / 2,
+                XI = (0, aI.c)(II) && !II.closest(".HudPreviewStage");
+              return LI.width > 0 && LI.height > 0 && AI > eI.left && AI < eI.right && XI ? [LI] : []
             })),
-            VF = LF && matchMedia("(orientation: portrait)").matches,
-            ZF = LF && ((0, pF.u)(window.innerWidth, window.innerHeight) || matchMedia(pF.e).matches);
-          let uF = VF ? CF : AF;
-          ZF && (uF = JF);
-          let HF = 0;
-          for (const FF of EF(uF)) HF = Math.max(HF, FF.bottom);
-          let rF = VF && !ZF ? window.innerHeight / 2 : window.innerHeight;
-          for (const FF of EF(ZF ? GF : eF)) rF = Math.min(rF, FF.top);
-          const vF = {
-            top: HF + NF,
-            bottom: Math.max(HF + NF, rF - NF)
+            XI = LI && matchMedia("(orientation: portrait)").matches,
+            KI = LI && ((0, SI.q)(window.innerWidth, window.innerHeight) || matchMedia(SI.d).matches);
+          let fI = XI ? HI : TI;
+          KI && (fI = vI);
+          let GI = 0;
+          for (const II of AI(fI)) GI = Math.max(GI, II.bottom);
+          let yI = XI && !KI ? window.innerHeight / 2 : window.innerHeight;
+          for (const II of AI(KI ? cI : JI)) yI = Math.min(yI, II.top);
+          const hI = {
+            top: GI + uI,
+            bottom: Math.max(GI + uI, yI - uI)
           };
-          bF((FF => (null === FF || void 0 === FF ? void 0 : FF.top) === vF.top && FF.bottom === vF.bottom ? FF : vF))
+          BI((II => (null === II || void 0 === II ? void 0 : II.top) === hI.top && II.bottom === hI.bottom ? II : hI))
         };
-        let EF = 0;
-        const vF = () => {
-          cancelAnimationFrame(EF), EF = requestAnimationFrame(yF)
+        let AI = 0;
+        const hI = () => {
+          cancelAnimationFrame(AI), AI = requestAnimationFrame(eI)
         };
-        yF();
-        const QF = setInterval(yF, rF);
-        window.addEventListener("resize", vF);
-        const MF = [(0, uF.l)(VF.f, vF), (0, uF.l)(ZF.c, vF), (0, uF.l)(HF, vF)];
+        eI();
+        const pI = setInterval(eI, yI);
+        window.addEventListener("resize", hI);
+        const zI = [(0, fI.j)(XI.i, hI), (0, fI.j)(KI.b, hI), (0, fI.j)(GI, hI)];
         return () => {
-          clearInterval(QF), cancelAnimationFrame(EF), window.removeEventListener("resize", vF);
-          for (const FF of MF) FF()
+          clearInterval(pI), cancelAnimationFrame(AI), window.removeEventListener("resize", hI);
+          for (const II of zI) II()
         }
-      }), [FF, LF]), yF
+      }), [II, LI]), eI
     }
   },
-  65356: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => AF,
-      g: () => eF,
-      i: () => GF,
-      l: () => CF,
-      p: () => JF,
-      q: () => rF
+  65453: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => TI,
+      e: () => JI,
+      i: () => cI,
+      l: () => HI,
+      p: () => vI,
+      q: () => yI
     });
-    var EF = yF(70),
-      VF = yF(1302),
-      UF = yF.n(VF),
-      ZF = yF(2687),
-      pF = yF(4166),
-      uF = yF(1546),
-      HF = yF(1527),
-      NF = yF(1343);
+    var AI = eI(73),
+      XI = eI(1309),
+      aI = eI.n(XI),
+      KI = eI(2593),
+      SI = eI(4081),
+      fI = eI(1533),
+      GI = eI(1509),
+      uI = eI(1336);
 
-    function rF() {
-      const FF = (0, ZF.i)("hiddenPlayerNames");
-      return (0, EF.useCallback)((LF => "" === LF ? "" : (0, HF.g)(LF, FF)), [FF])
+    function yI() {
+      const II = (0, KI.m)("hiddenPlayerNames");
+      return (0, AI.useCallback)((LI => "" === LI ? "" : (0, GI.e)(LI, II)), [II])
     }
 
-    function AF(FF) {
-      var LF;
+    function TI(II) {
+      var LI;
       let {
-        playerId: yF
-      } = FF;
-      const EF = null === (LF = (0, ZF.i)("players").byId[yF]) || void 0 === LF ? void 0 : LF.cosmetics;
-      return (0, NF.jsx)(pF.b, {
-        cosmetics: null !== EF && void 0 !== EF ? EF : {}
+        playerId: eI
+      } = II;
+      const AI = null === (LI = (0, KI.m)("players").byId[eI]) || void 0 === LI ? void 0 : LI.cosmetics;
+      return (0, uI.jsx)(SI.c, {
+        cosmetics: null !== AI && void 0 !== AI ? AI : {}
       })
     }
 
-    function CF() {
-      return (0, ZF.f)("players", (FF => FF.localId))
+    function HI() {
+      return (0, KI.i)("players", (II => II.localId))
     }
 
-    function JF() {
-      return (0, ZF.f)("connectedGame", (FF => FF.replay))
+    function vI() {
+      return (0, KI.i)("connectedGame", (II => II.replay))
     }
 
-    function GF(FF) {
+    function cI(II) {
       let {
-        icon: LF,
-        value: yF,
-        label: EF,
-        gold: VF = !1,
-        surface: ZF
-      } = FF;
-      return (0, NF.jsxs)(uF.d, {
+        icon: LI,
+        value: eI,
+        label: AI,
+        gold: XI = !1,
+        surface: KI
+      } = II;
+      return (0, uI.jsxs)(fI.b, {
         level: 2,
-        surface: ZF,
+        surface: KI,
         className: "MatchStat",
-        children: [(0, NF.jsxs)("b", {
-          className: UF()("FullyFancyText", {
-            Gold: VF
+        children: [(0, uI.jsxs)("b", {
+          className: aI()("FullyFancyText", {
+            Gold: XI
           }),
-          children: [LF, yF]
-        }), (0, NF.jsx)("span", {
+          children: [LI, eI]
+        }), (0, uI.jsx)("span", {
           className: "SmallTextBold",
-          children: EF
+          children: AI
         })]
       })
     }
 
-    function eF(FF) {
+    function JI(II) {
       let {
-        children: LF
-      } = FF;
-      return (0, NF.jsx)("div", {
+        children: LI
+      } = II;
+      return (0, uI.jsx)("div", {
         className: "MatchResultsTitle FullyFancyText",
-        children: LF
+        children: LI
       })
     }
   },
-  65390: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => pF
+  65482: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => SI
     });
-    var EF = yF(70),
-      VF = yF(13025),
-      UF = yF(22),
-      ZF = yF(2378);
+    var AI = eI(73),
+      XI = eI(12858),
+      aI = eI(29),
+      KI = eI(2294);
 
-    function pF(FF, LF, yF, pF) {
-      const uF = (0, EF.useRef)(pF);
-      uF.current = pF, (0, EF.useLayoutEffect)((() => {
-        if (!FF) return;
+    function SI(II, LI, eI, SI) {
+      const fI = (0, AI.useRef)(SI);
+      fI.current = SI, (0, AI.useLayoutEffect)((() => {
+        if (!II) return;
         const {
-          offsetVar: LF,
-          gapRem: EF,
-          find: pF,
-          watch: HF
-        } = yF, NF = FF => {
-          const yF = null === FF ? "" : `${FF}px`;
-          document.body.style.getPropertyValue(LF) !== yF && (document.body.style.setProperty(LF, yF), UF.j.Hr(VF.g))
-        }, rF = new ResizeObserver((() => {
-          CF()
+          offsetVar: LI,
+          gapRem: AI,
+          find: SI,
+          watch: GI
+        } = eI, uI = II => {
+          const eI = null === II ? "" : `${II}px`;
+          document.body.style.getPropertyValue(LI) !== eI && (document.body.style.setProperty(LI, eI), aI.i.zy(XI.c))
+        }, yI = new ResizeObserver((() => {
+          HI()
         }));
-        rF.observe(FF);
-        let AF = [];
-        const CF = () => {
-          var LF;
+        yI.observe(II);
+        let TI = [];
+        const HI = () => {
+          var LI;
           (() => {
-            const FF = [VF.j, ...void 0 === HF ? [] : [HF]].map((FF => document.querySelector(FF))).filter((FF => null !== FF));
-            AF = (0, VF.G)(rF, AF, FF)
+            const II = [XI.f, ...void 0 === GI ? [] : [GI]].map((II => document.querySelector(II))).filter((II => null !== II));
+            TI = (0, XI.y)(yI, TI, II)
           })();
-          const yF = FF.getBoundingClientRect(),
-            UF = pF(yF);
-          if (null === (LF = uF.current) || void 0 === LF || LF.call(uF, UF ? {
-              part: UF,
-              rect: yF
-            } : null), !UF) return void NF(null);
-          const CF = EF * (0, ZF.getRemInPx)(),
-            JF = UF.getBoundingClientRect().top - parseFloat(getComputedStyle(UF).marginTop);
-          NF(Math.max(Math.ceil(CF), Math.ceil(yF.bottom + VF.s - JF)))
+          const eI = II.getBoundingClientRect(),
+            aI = SI(eI);
+          if (null === (LI = fI.current) || void 0 === LI || LI.call(fI, aI ? {
+              part: aI,
+              rect: eI
+            } : null), !aI) return void uI(null);
+          const HI = AI * (0, KI.getRemInPx)(),
+            vI = aI.getBoundingClientRect().top - parseFloat(getComputedStyle(aI).marginTop);
+          uI(Math.max(Math.ceil(HI), Math.ceil(eI.bottom + XI.j - vI)))
         };
-        CF(), window.addEventListener("resize", CF);
-        const JF = setInterval(CF, VF.d);
+        HI(), window.addEventListener("resize", HI);
+        const vI = setInterval(HI, XI.b);
         return () => {
-          var FF;
-          clearInterval(JF), rF.disconnect(), window.removeEventListener("resize", CF), NF(null), null === (FF = uF.current) || void 0 === FF || FF.call(uF, null)
+          var II;
+          clearInterval(vI), yI.disconnect(), window.removeEventListener("resize", HI), uI(null), null === (II = fI.current) || void 0 === II || II.call(fI, null)
         }
-      }), [FF, LF, yF])
+      }), [II, LI, eI])
     }
   },
-  65388: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => ZF
+  65479: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => KI
     });
-    var EF = yF(13025),
-      VF = yF(65390);
-    const UF = {
+    var AI = eI(12858),
+      XI = eI(65482);
+    const aI = {
       offsetVar: "--clientGameToastsOffset",
       gapRem: .6,
-      find: FF => {
-        const LF = document.querySelector(EF.k);
-        return LF && (0, EF.J)(LF, FF) ? LF : null
+      find: II => {
+        const LI = document.querySelector(AI.g);
+        return LI && (0, AI.z)(LI, II) ? LI : null
       },
-      watch: EF.k
+      watch: AI.g
     };
 
-    function ZF(FF, LF, yF) {
-      (0, VF.d)(FF, LF, UF, yF && (FF => {
-        yF(null !== FF && (0, EF.K)(FF.part, FF.rect))
+    function KI(II, LI, eI) {
+      (0, XI.b)(II, LI, aI, eI && (II => {
+        eI(null !== II && (0, AI.B)(II.part, II.rect))
       }))
     }
   },
-  65466: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => ZF,
-      d: () => UF
+  65578: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => KI,
+      d: () => aI
     });
-    const EF = new WeakMap;
+    const AI = new WeakMap;
 
-    function VF(FF) {
-      let LF = EF.get(FF);
-      return LF || (LF = {
-        hidden: FF.hidden,
+    function XI(II) {
+      let LI = AI.get(II);
+      return LI || (LI = {
+        hidden: II.hidden,
         x: NaN,
         y: NaN
-      }, EF.set(FF, LF)), LF
+      }, AI.set(II, LI)), LI
     }
 
-    function UF(FF, LF) {
-      const yF = VF(FF);
-      yF.hidden !== LF && (yF.hidden = LF, FF.hidden = LF)
+    function aI(II, LI) {
+      const eI = XI(II);
+      eI.hidden !== LI && (eI.hidden = LI, II.hidden = LI)
     }
 
-    function ZF(FF, LF, yF) {
-      const EF = VF(FF);
-      EF.x === LF && EF.y === yF || (EF.x = LF, EF.y = yF, FF.style.translate = `${LF}vw ${yF}vh`)
+    function KI(II, LI, eI) {
+      const AI = XI(II);
+      AI.x === LI && AI.y === eI || (AI.x = LI, AI.y = eI, II.style.translate = `${LI}vw ${eI}vh`)
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

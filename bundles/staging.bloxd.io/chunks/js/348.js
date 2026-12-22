@@ -1,72 +1,72 @@
 export const id = 348;
 export const ids = [348];
 export const modules = {
-  44461: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      iconPackKib: () => AF,
-      loadIconPack: () => uF,
-      packedBlockTexture: () => NF,
-      packedItemSprite: () => rF
+  44315: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      iconPackKib: () => TI,
+      loadIconPack: () => fI,
+      packedBlockTexture: () => uI,
+      packedItemSprite: () => yI
     });
-    let EF = null,
-      VF = null,
-      UF = null;
-    const ZF = new Map,
-      pF = new Set;
+    let AI = null,
+      XI = null,
+      aI = null;
+    const KI = new Map,
+      SI = new Set;
 
-    function uF() {
-      const FF = "static/media/iconpack.9b4697e6c1340f86.bin";
-      return UF ??= (async () => {
-        const LF = await fetch(`${yF.p}${FF}`, {
+    function fI() {
+      const II = "static/media/iconpack.9b4697e6c1340f86.bin";
+      return aI ??= (async () => {
+        const LI = await fetch(`${eI.p}${II}`, {
           priority: "low"
         });
-        if (!LF.ok) throw new Error(`HTTP ${LF.status}`);
-        const UF = await LF.blob(),
-          ZF = new DataView(await UF.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          pF = JSON.parse(await UF.slice(4, 4 + ZF).text());
-        let uF = 4 + ZF;
-        const HF = FF => {
-            const LF = new Map;
-            for (const [yF, EF] of FF) LF.set(yF, {
-              start: uF,
-              end: uF + EF
-            }), uF += EF;
-            return LF
+        if (!LI.ok) throw new Error(`HTTP ${LI.status}`);
+        const aI = await LI.blob(),
+          KI = new DataView(await aI.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          SI = JSON.parse(await aI.slice(4, 4 + KI).text());
+        let fI = 4 + KI;
+        const GI = II => {
+            const LI = new Map;
+            for (const [eI, AI] of II) LI.set(eI, {
+              start: fI,
+              end: fI + AI
+            }), fI += AI;
+            return LI
           },
-          NF = HF(pF.blocks),
-          rF = HF(pF.items);
-        if (uF !== UF.size) throw new Error(`its header lists ${uF} bytes of its ${UF.size}`);
-        return EF = UF, VF = {
-          blocks: NF,
-          items: rF
+          uI = GI(SI.blocks),
+          yI = GI(SI.items);
+        if (fI !== aI.size) throw new Error(`its header lists ${fI} bytes of its ${aI.size}`);
+        return AI = aI, XI = {
+          blocks: uI,
+          items: yI
         }, !0
-      })().catch((FF => (UF = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", FF), !1))), UF
+      })().catch((II => (aI = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", II), !1))), aI
     }
 
-    function HF(FF, LF, yF) {
-      if (null === yF) return null;
-      const UF = `${FF}/${LF}`;
-      if (null === EF || null === VF) return pF.add(UF), yF;
-      const uF = ZF.get(UF);
-      if (void 0 !== uF) return uF;
-      const HF = VF[FF].get(LF);
-      if (void 0 === HF || pF.has(UF)) return yF;
-      const NF = URL.createObjectURL(EF.slice(HF.start, HF.end, "image/png"));
-      return ZF.set(UF, NF), NF
+    function GI(II, LI, eI) {
+      if (null === eI) return null;
+      const aI = `${II}/${LI}`;
+      if (null === AI || null === XI) return SI.add(aI), eI;
+      const fI = KI.get(aI);
+      if (void 0 !== fI) return fI;
+      const GI = XI[II].get(LI);
+      if (void 0 === GI || SI.has(aI)) return eI;
+      const uI = URL.createObjectURL(AI.slice(GI.start, GI.end, "image/png"));
+      return KI.set(aI, uI), uI
     }
 
-    function NF(FF, LF) {
-      return HF("blocks", FF, LF)
+    function uI(II, LI) {
+      return GI("blocks", II, LI)
     }
 
-    function rF(FF, LF) {
-      return HF("items", FF, LF)
+    function yI(II, LI) {
+      return GI("items", II, LI)
     }
 
-    function AF() {
-      return null === EF ? 0 : Math.round(EF.size / 1024)
+    function TI() {
+      return null === AI ? 0 : Math.round(AI.size / 1024)
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

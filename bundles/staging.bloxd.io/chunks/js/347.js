@@ -1,196 +1,196 @@
 export const id = 347;
 export const ids = [347];
 export const modules = {
-  44399: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => AF,
-      g: () => uF,
-      h: () => NF
+  44271: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => TI,
+      c: () => fI,
+      d: () => uI
     });
-    var EF = yF(2648),
-      VF = yF(1600),
-      UF = yF(44074),
-      ZF = yF(44080),
-      pF = yF(44092);
-    const uF = new class {
+    var AI = eI(2538),
+      XI = eI(1570),
+      aI = eI(43921),
+      KI = eI(43926),
+      SI = eI(43942);
+    const fI = new class {
       constructor() {
         this.members = new Map
       }
-      apply(FF) {
-        const LF = {
+      apply(II) {
+        const LI = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const EF of FF.cE) {
-          let FF = this.members.get(EF.mE);
-          if (FF || (FF = {
+        for (const AI of II.jA) {
+          let II = this.members.get(AI.QA);
+          if (II || (II = {
               name: null,
               settings: {}
-            }, this.members.set(EF.mE, FF), LF.added.push(EF.mE)), null !== EF.hE && (FF.name = EF.hE), null !== EF.zE || EF.oE.length > 0) {
-            const yF = null === EF.zE ? {} : JSON.parse(EF.zE);
-            Object.assign(FF.settings, yF);
-            for (const LF of EF.oE) delete FF.settings[LF], yF[LF] = void 0;
-            LF.settingChanges.push({
-              playerId: EF.mE,
-              settings: yF
+            }, this.members.set(AI.QA, II), LI.added.push(AI.QA)), null !== AI.iA && (II.name = AI.iA), null !== AI.VA || AI.EA.length > 0) {
+            const eI = null === AI.VA ? {} : JSON.parse(AI.VA);
+            Object.assign(II.settings, eI);
+            for (const LI of AI.EA) delete II.settings[LI], eI[LI] = void 0;
+            LI.settingChanges.push({
+              playerId: AI.QA,
+              settings: eI
             })
           }
         }
-        for (const EF of FF.sE) {
-          const FF = this.members.get(EF);
-          var yF;
-          if (FF) this.members.delete(EF), LF.removed.push({
-            playerId: EF,
-            name: null !== (yF = FF.name) && void 0 !== yF ? yF : void 0
+        for (const AI of II.xA) {
+          const II = this.members.get(AI);
+          var eI;
+          if (II) this.members.delete(AI), LI.removed.push({
+            playerId: AI,
+            name: null !== (eI = II.name) && void 0 !== eI ? eI : void 0
           })
         }
-        return LF
+        return LI
       }
-      has(FF) {
-        return this.members.has(FF)
+      has(II) {
+        return this.members.has(II)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(FF) {
-        var LF, yF;
-        return null !== (LF = null === (yF = this.members.get(FF)) || void 0 === yF ? void 0 : yF.name) && void 0 !== LF ? LF : void 0
+      getName(II) {
+        var LI, eI;
+        return null !== (LI = null === (eI = this.members.get(II)) || void 0 === eI ? void 0 : eI.name) && void 0 !== LI ? LI : void 0
       }
-      getSettings(FF) {
-        var LF;
-        return null === (LF = this.members.get(FF)) || void 0 === LF ? void 0 : LF.settings
+      getSettings(II) {
+        var LI;
+        return null === (LI = this.members.get(II)) || void 0 === LI ? void 0 : LI.settings
       }
-      getSetting(FF, LF) {
-        var yF;
-        return null === (yF = this.members.get(FF)) || void 0 === yF ? void 0 : yF.settings[LF]
+      getSetting(II, LI) {
+        var eI;
+        return null === (eI = this.members.get(II)) || void 0 === eI ? void 0 : eI.settings[LI]
       }
       clear() {
         this.members.clear()
       }
     };
-    let HF = {};
+    let GI = {};
 
-    function NF(FF) {
-      return HF[FF]
+    function uI(II) {
+      return GI[II]
     }
-    const rF = new VF.d;
+    const yI = new XI.d;
 
-    function AF(FF) {
-      return rF.add(FF)
+    function TI(II) {
+      return yI.add(II)
     }
 
-    function CF(FF) {
-      rF.callEach(FF, "a roster listener")
-    }(0, pF.l)(UF._, (FF => {
-      const LF = (0, ZF.g)(UF._, FF);
-      if (void 0 === LF) return;
-      const yF = LF.cE.some((FF => {
+    function HI(II) {
+      yI.callEach(II, "a roster listener")
+    }(0, SI.n)(aI._, (II => {
+      const LI = (0, KI.c)(aI._, II);
+      if (void 0 === LI) return;
+      const eI = LI.jA.some((II => {
           let {
-            mE: LF,
-            hE: yF
-          } = FF;
-          return null !== yF && uF.has(LF) && uF.getName(LF) !== yF
+            QA: LI,
+            iA: eI
+          } = II;
+          return null !== eI && fI.has(LI) && fI.getName(LI) !== eI
         })),
         {
-          added: VF,
-          removed: pF,
-          settingChanges: HF
-        } = uF.apply(LF),
-        NF = new Set;
-      for (const EF of HF)
-        for (const FF in EF.settings) NF.add(FF);
-      const rF = yF || VF.length > 0 || pF.length > 0;
-      (rF || NF.has("hideNameSeed")) && function() {
-        const FF = new Map;
-        for (const LF of uF.ids()) {
-          const yF = uF.getName(LF),
-            EF = uF.getSetting(LF, "hideNameSeed");
-          void 0 !== yF && void 0 !== EF && null !== EF && FF.set(yF, EF)
+          added: XI,
+          removed: SI,
+          settingChanges: GI
+        } = fI.apply(LI),
+        uI = new Set;
+      for (const AI of GI)
+        for (const II in AI.settings) uI.add(II);
+      const yI = eI || XI.length > 0 || SI.length > 0;
+      (yI || uI.has("hideNameSeed")) && function() {
+        const II = new Map;
+        for (const LI of fI.ids()) {
+          const eI = fI.getName(LI),
+            AI = fI.getSetting(LI, "hideNameSeed");
+          void 0 !== eI && void 0 !== AI && null !== AI && II.set(eI, AI)
         }
-        EF.d.replaceAll(FF)
-      }(), CF({
+        AI.c.replaceAll(II)
+      }(), HI({
         kind: "roster",
-        members: rF,
-        settings: NF
+        members: yI,
+        settings: uI
       })
-    })), (0, pF.l)(UF.O, (FF => {
-      const LF = (0, ZF.g)(UF.O, FF);
-      if (void 0 !== LF) {
+    })), (0, SI.n)(aI.M, (II => {
+      const LI = (0, KI.c)(aI.M, II);
+      if (void 0 !== LI) {
         for (const {
-            sF: FF,
-            SF: yF,
-            lF: EF
+            YI: II,
+            rI: eI,
+            RI: AI
           }
-          of LF) HF[FF] = {
-          ...HF[FF],
-          [yF]: EF
+          of LI) GI[II] = {
+          ...GI[II],
+          [eI]: AI
         };
-        CF({
+        HI({
           kind: "cosmetics",
-          updates: LF
+          updates: LI
         })
       }
-    })), (0, pF.h)((() => {
-      uF.clear(), HF = {}, EF.d.clear(), CF({
+    })), (0, SI.i)((() => {
+      fI.clear(), GI = {}, AI.c.clear(), HI({
         kind: "reset",
         resume: !1
       })
-    })), (0, pF.k)((() => {
-      uF.clear(), CF({
+    })), (0, SI.j)((() => {
+      fI.clear(), HI({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  55394: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      packetTapSource: () => AF
+  55500: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      packetTapSource: () => TI
     });
-    var EF = yF(2669),
-      VF = yF(44048),
-      UF = yF(7739),
-      ZF = yF(44399),
-      pF = yF(41917),
-      uF = yF(15),
-      HF = (yF(1765), yF(42425), yF(7751));
+    var AI = eI(2562),
+      XI = eI(43890),
+      aI = eI(7662),
+      KI = eI(44271),
+      SI = eI(41814),
+      fI = eI(26),
+      GI = (eI(1713), eI(42359), eI(7670));
 
-    function NF(FF) {
-      const LF = FF.host(),
-        yF = [],
-        EF = [NaN, NaN, NaN];
-      let UF = Number.MAX_SAFE_INTEGER,
-        ZF = !1;
-      if (null !== LF && void 0 !== LF && LF.isCoreRunning)
-        if (LF.api.readPosition(LF.api.localId, EF)) {
-          ZF = LF.chunks.isLoaded(EF[0], EF[1], EF[2]);
-          const FF = LF.api.apiView;
-          UF = Math.max(Math.abs(VF.v.localVel(FF, 0, 0)), Math.abs(VF.v.localVel(FF, 0, 1)), Math.abs(VF.v.localVel(FF, 0, 2))), ZF || yF.push("the player's chunk isn't stored")
-        } else yF.push("the local player hasn't spawned");
-      else yF.push("no game session");
-      const pF = FF.header();
-      let NF = !0;
-      if (FF.rendererBound()) {
-        var rF, AF;
-        const FF = null !== (rF = null === pF || void 0 === pF ? void 0 : pF.firstView) && void 0 !== rF ? rF : HF.pb.NotYet,
-          LF = null !== (AF = null === pF || void 0 === pF ? void 0 : pF.renderPending) && void 0 !== AF ? AF : 0;
-        FF === HF.pb.NotYet && (NF = !1, yF.push("the first view hasn't drawn")), 0 !== LF && (NF = !1, yF.push(`${LF} renderer jobs pending`))
+    function uI(II) {
+      const LI = II.host(),
+        eI = [],
+        AI = [NaN, NaN, NaN];
+      let aI = Number.MAX_SAFE_INTEGER,
+        KI = !1;
+      if (null !== LI && void 0 !== LI && LI.isCoreRunning)
+        if (LI.api.readPosition(LI.api.localId, AI)) {
+          KI = LI.chunks.isLoaded(AI[0], AI[1], AI[2]);
+          const II = LI.api.apiView;
+          aI = Math.max(Math.abs(XI.u.localVel(II, 0, 0)), Math.abs(XI.u.localVel(II, 0, 1)), Math.abs(XI.u.localVel(II, 0, 2))), KI || eI.push("the player's chunk isn't stored")
+        } else eI.push("the local player hasn't spawned");
+      else eI.push("no game session");
+      const SI = II.header();
+      let uI = !0;
+      if (II.rendererBound()) {
+        var yI, TI;
+        const II = null !== (yI = null === SI || void 0 === SI ? void 0 : SI.firstView) && void 0 !== yI ? yI : GI.ib.NotYet,
+          LI = null !== (TI = null === SI || void 0 === SI ? void 0 : SI.renderPending) && void 0 !== TI ? TI : 0;
+        II === GI.ib.NotYet && (uI = !1, eI.push("the first view hasn't drawn")), 0 !== LI && (uI = !1, eI.push(`${LI} renderer jobs pending`))
       }
-      const CF = ZF ? 0 : 1;
+      const HI = KI ? 0 : 1;
       return {
-        gameState: uF.b.get("gameState"),
-        playerChunkReady: ZF,
-        pendingChunks: CF,
+        gameState: fI.e.get("gameState"),
+        playerChunkReady: KI,
+        pendingChunks: HI,
         pendingByQueue: {
-          playerChunk: CF
+          playerChunk: HI
         },
-        sceneReady: NF,
-        notReady: yF,
-        playerPosition: EF,
-        playerSpeed: UF
+        sceneReady: uI,
+        notReady: eI,
+        playerPosition: AI,
+        playerSpeed: aI
       }
     }
-    const rF = [
+    const yI = [
       [0, 0, 0],
       [1, 0, 0],
       [-1, 0, 0],
@@ -200,80 +200,80 @@ export const modules = {
       [0, 0, -1]
     ];
 
-    function AF(FF) {
-      const LF = () => {
-          const FF = (0, pF.h)();
-          return null !== FF && void 0 !== FF && FF.isCoreRunning ? FF : null
+    function TI(II) {
+      const LI = () => {
+          const II = (0, SI.l)();
+          return null !== II && void 0 !== II && II.isCoreRunning ? II : null
         },
-        yF = [0, 0, 0];
+        eI = [0, 0, 0];
       return {
         loadState: () => {
-          const yF = NF({
-              host: pF.h,
-              ...FF
+          const eI = uI({
+              host: SI.l,
+              ...II
             }),
-            EF = LF(),
-            [UF, ZF, uF] = yF.playerPosition;
-          let HF = 0;
-          if (EF && Number.isFinite(UF) && Number.isFinite(ZF) && Number.isFinite(uF))
-            for (const [FF, LF, pF] of rF) EF.chunks.isLoaded(UF + FF * VF.G, ZF + LF * VF.G, uF + pF * VF.G) || HF++;
-          else HF = 1;
+            AI = LI(),
+            [aI, KI, fI] = eI.playerPosition;
+          let GI = 0;
+          if (AI && Number.isFinite(aI) && Number.isFinite(KI) && Number.isFinite(fI))
+            for (const [II, LI, SI] of yI) AI.chunks.isLoaded(aI + II * XI.F, KI + LI * XI.F, fI + SI * XI.F) || GI++;
+          else GI = 1;
           return {
-            ...yF,
-            pendingChunks: HF,
+            ...eI,
+            pendingChunks: GI,
             pendingByQueue: {
-              ...yF.pendingByQueue,
-              toRequest: HF,
+              ...eI.pendingByQueue,
+              toRequest: GI,
               pending: 0
             }
           }
         },
         ticksRun: () => {
-          var LF, yF;
-          return null !== (LF = null === (yF = FF.header()) || void 0 === yF ? void 0 : yF.tickIndex) && void 0 !== LF ? LF : null
+          var LI, eI;
+          return null !== (LI = null === (eI = II.header()) || void 0 === eI ? void 0 : eI.tickIndex) && void 0 !== LI ? LI : null
         },
         pose: () => {
-          const FF = LF();
-          if (null === FF || void 0 === FF || !FF.api.readPosition(FF.api.localId, yF)) return null;
-          const EF = FF.api.apiView;
+          const II = LI();
+          if (null === II || void 0 === II || !II.api.readPosition(II.api.localId, eI)) return null;
+          const AI = II.api.apiView;
           return {
-            p: [yF[0], yF[1], yF[2]],
-            h: VF.v.heading(EF, 0),
-            pi: VF.v.pitch(EF, 0)
+            p: [eI[0], eI[1], eI[2]],
+            h: XI.u.heading(AI, 0),
+            pi: XI.u.pitch(AI, 0)
           }
         },
         eye: () => {
-          const FF = LF();
-          if (!FF) return null;
-          const yF = FF.api.apiView;
-          return [VF.v.oLF(yF, 0, 0), VF.v.oLF(yF, 0, 1), VF.v.oLF(yF, 0, 2)]
+          const II = LI();
+          if (!II) return null;
+          const eI = II.api.apiView;
+          return [XI.u.SLI(eI, 0, 0), XI.u.SLI(eI, 0, 1), XI.u.SLI(eI, 0, 2)]
         },
-        look: FF => {
-          const yF = LF();
-          return !!yF && (yF.clientApi.turnCamera([FF[0], FF[1], FF[2]], 0), !0)
+        look: II => {
+          const eI = LI();
+          return !!eI && (eI.clientApi.turnCamera([II[0], II[1], II[2]], 0), !0)
         },
-        move: FF => {
-          var yF;
-          const EF = LF();
-          return null !== (yF = null === EF || void 0 === EF ? void 0 : EF.padMove(FF.x, FF.y, FF.speed, FF.headingOffset, FF.padBits, 0)) && void 0 !== yF && yF
+        move: II => {
+          var eI;
+          const AI = LI();
+          return null !== (eI = null === AI || void 0 === AI ? void 0 : AI.padMove(II.x, II.y, II.speed, II.headingOffset, II.padBits, 0)) && void 0 !== eI && eI
         },
-        blockAt: (FF, yF, EF) => {
-          const VF = LF();
-          return VF ? VF.chunks.Hp(FF, yF, EF) : null
+        blockAt: (II, eI, AI) => {
+          const XI = LI();
+          return XI ? XI.chunks.uS(II, eI, AI) : null
         },
-        roomPlayers: () => ZF.g.ids().length,
+        roomPlayers: () => KI.c.ids().length,
         otherPlayerNames: () => {
-          var FF;
-          const yF = null === (FF = LF()) || void 0 === FF ? void 0 : FF.api.localId;
-          return ZF.g.ids().filter((FF => +FF !== yF)).map((FF => ZF.g.getName(FF))).filter((FF => !!FF))
+          var II;
+          const eI = null === (II = LI()) || void 0 === II ? void 0 : II.api.localId;
+          return KI.c.ids().filter((II => +II !== eI)).map((II => KI.c.getName(II))).filter((II => !!II))
         },
-        clientOption: FF => EF.c.values[FF],
-        onTicks: FF => (0, UF.G)((LF => {
-          LF > 0 && FF()
+        clientOption: II => AI.c.values[II],
+        onTicks: II => (0, aI.E)((LI => {
+          LI > 0 && II()
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

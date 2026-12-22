@@ -1,80 +1,80 @@
 export const id = 367;
 export const ids = [367];
 export const modules = {
-  54983: (FF, LF, yF) => {
-    yF.d(LF, {
-      ensureLocalBloxdTypes: () => bF
+  55068: (II, LI, eI) => {
+    eI.d(LI, {
+      ensureLocalBloxdTypes: () => BI
     });
-    var EF = yF(7722),
-      VF = yF(54676),
-      UF = yF(54667),
-      ZF = yF(42608),
-      pF = yF(42617),
-      uF = yF(42633);
-    const HF = JSON.stringify({
+    var AI = eI(7643),
+      XI = eI(54748),
+      aI = eI(54741),
+      KI = eI(42534),
+      SI = eI(42546),
+      fI = eI(42551);
+    const GI = JSON.stringify({
       name: "@bloxd",
       types: "index.d.ts"
     }, null, "\t") + "\n";
 
-    function NF(FF) {
-      return FF.replace(/^\//, "")
+    function uI(II) {
+      return II.replace(/^\//, "")
     }
 
-    function rF(FF) {
-      return NF((0, pF.t)(FF.name, "")).replace(/\/$/, "")
+    function yI(II) {
+      return uI((0, SI.r)(II.name, "")).replace(/\/$/, "")
     }
 
-    function AF(FF) {
-      return FF.typesVfsPath.slice(FF.typesVfsPath.lastIndexOf("/") + 1)
+    function TI(II) {
+      return II.typesVfsPath.slice(II.typesVfsPath.lastIndexOf("/") + 1)
     }
 
-    function CF(FF) {
+    function HI(II) {
       return JSON.stringify({
-        name: FF.specifier,
-        types: AF(FF)
+        name: II.specifier,
+        types: TI(II)
       }, null, "\t") + "\n"
     }
-    async function JF(FF) {
-      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-      const yF = [];
-      for await (const [EF, VF] of FF.entries()) {
-        const FF = LF ? `${LF}/${EF}` : EF;
-        "directory" !== VF.kind ? yF.push(FF) : yF.push(...await JF(VF, FF))
+    async function vI(II) {
+      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
+      const eI = [];
+      for await (const [AI, XI] of II.entries()) {
+        const II = LI ? `${LI}/${AI}` : AI;
+        "directory" !== XI.kind ? eI.push(II) : eI.push(...await vI(XI, II))
       }
-      return yF
+      return eI
     }
-    async function GF(FF, LF, yF) {
-      const EF = rF(LF),
-        VF = await (0, uF.l)(FF, EF);
-      if (!VF) return;
-      const UF = new Set([AF(LF), "package.json"]);
-      if (yF)
-        for (const uF of Object.keys(LF.files)) UF.add(uF);
-      const ZF = await JF(VF),
-        pF = new Set;
-      for (const rF of ZF) {
-        if (UF.has(rF)) continue;
-        await (0, uF.D)(FF, `${EF}/${rF}`);
-        const LF = rF.split("/");
-        for (let FF = 1; FF < LF.length; FF++) pF.add(LF.slice(0, FF).join("/"))
+    async function cI(II, LI, eI) {
+      const AI = yI(LI),
+        XI = await (0, fI.g)(II, AI);
+      if (!XI) return;
+      const aI = new Set([TI(LI), "package.json"]);
+      if (eI)
+        for (const fI of Object.keys(LI.files)) aI.add(fI);
+      const KI = await vI(XI),
+        SI = new Set;
+      for (const yI of KI) {
+        if (aI.has(yI)) continue;
+        await (0, fI.w)(II, `${AI}/${yI}`);
+        const LI = yI.split("/");
+        for (let II = 1; II < LI.length; II++) SI.add(LI.slice(0, II).join("/"))
       }
-      const HF = [...pF].sort(((FF, LF) => LF.split("/").length - FF.split("/").length));
-      for (const rF of HF) try {
-        await (0, uF.D)(FF, `${EF}/${rF}`)
-      } catch (NF) {
-        if (NF instanceof DOMException && "InvalidModificationError" === NF.name) continue;
-        throw NF
+      const GI = [...SI].sort(((II, LI) => LI.split("/").length - II.split("/").length));
+      for (const yI of GI) try {
+        await (0, fI.w)(II, `${AI}/${yI}`)
+      } catch (uI) {
+        if (uI instanceof DOMException && "InvalidModificationError" === uI.name) continue;
+        throw uI
       }
     }
 
-    function eF(FF) {
-      const LF = {
+    function JI(II) {
+      const LI = {
         "@bloxd": ["./node_modules/@bloxd/index.d.ts"]
       };
-      for (const EF of Object.values(ZF.e)) LF[EF.specifier] = [`.${EF.typesVfsPath}`];
-      const yF = [];
-      for (const EF of FF)
-        for (const FF of Object.keys(EF.files)) yF.push(NF((0, pF.t)(EF.name, FF)));
+      for (const AI of Object.values(KI.e)) LI[AI.specifier] = [`.${AI.typesVfsPath}`];
+      const eI = [];
+      for (const AI of II)
+        for (const II of Object.keys(AI.files)) eI.push(uI((0, SI.r)(AI.name, II)));
       return JSON.stringify({
         compilerOptions: {
           allowJs: !0,
@@ -87,26 +87,26 @@ export const modules = {
           noLib: !0,
           skipLibCheck: !0,
           baseUrl: ".",
-          paths: LF
+          paths: LI
         },
         include: ["./**/*.ts", "./**/*.js", "./**/*.d.ts"],
-        files: ["node_modules/@bloxd/globals.d.ts", "node_modules/@bloxd/lib.d.ts", ...yF]
+        files: ["node_modules/@bloxd/globals.d.ts", "node_modules/@bloxd/lib.d.ts", ...eI]
       }, null, "\t") + "\n"
     }
-    async function bF(FF) {
-      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-      const yF = new Set(LF.map((FF => FF.name))),
-        AF = Object.values(ZF.e).flatMap((LF => {
-          const EF = NF(LF.typesVfsPath),
-            VF = `${rF(LF)}/package.json`;
-          return [...yF.has(LF.name) ? Object.entries(LF.files).map((yF => {
-            let [EF, VF] = yF;
-            return (0, uF.O)(FF, NF((0, pF.t)(LF.name, EF)), VF)
-          })) : [], (0, uF.O)(FF, EF, LF.types), (0, uF.O)(FF, VF, CF(LF))]
+    async function BI(II) {
+      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+      const eI = new Set(LI.map((II => II.name))),
+        TI = Object.values(KI.e).flatMap((LI => {
+          const AI = uI(LI.typesVfsPath),
+            XI = `${yI(LI)}/package.json`;
+          return [...eI.has(LI.name) ? Object.entries(LI.files).map((eI => {
+            let [AI, XI] = eI;
+            return (0, fI.E)(II, uI((0, SI.r)(LI.name, AI)), XI)
+          })) : [], (0, fI.E)(II, AI, LI.types), (0, fI.E)(II, XI, HI(LI))]
         }));
-      await Promise.all([(0, uF.O)(FF, "node_modules/@bloxd/index.d.ts", EF.default), (0, uF.O)(FF, "node_modules/@bloxd/globals.d.ts", UF.b), (0, uF.O)(FF, "node_modules/@bloxd/lib.d.ts", VF.b), (0, uF.O)(FF, "node_modules/@bloxd/package.json", HF), (0, uF.O)(FF, "tsconfig.json", eF(LF)), ...AF]), await Promise.all(Object.values(ZF.e).map((LF => GF(FF, LF, yF.has(LF.name)))))
+      await Promise.all([(0, fI.E)(II, "node_modules/@bloxd/index.d.ts", AI.default), (0, fI.E)(II, "node_modules/@bloxd/globals.d.ts", aI.c), (0, fI.E)(II, "node_modules/@bloxd/lib.d.ts", XI.e), (0, fI.E)(II, "node_modules/@bloxd/package.json", GI), (0, fI.E)(II, "tsconfig.json", JI(LI)), ...TI]), await Promise.all(Object.values(KI.e).map((LI => cI(II, LI, eI.has(LI.name)))))
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

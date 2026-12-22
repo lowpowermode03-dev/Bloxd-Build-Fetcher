@@ -1,582 +1,582 @@
 export const id = 377;
 export const ids = [377];
 export const modules = {
-  55073: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      ReadExrDataAsync: () => rL,
-      _ExrTextureLoader: () => NL
+  55169: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      ReadExrDataAsync: () => yL,
+      _ExrTextureLoader: () => uL
     });
-    var EF = yF(43426),
-      VF = yF(43583),
-      UF = yF(43665);
-    const ZF = 4,
-      pF = 4,
-      uF = 1,
-      HF = 2,
-      NF = 8,
-      rF = 65536,
-      AF = rF >> 3,
-      CF = 14,
-      JF = 65537,
-      GF = 1 << CF,
-      eF = GF - 1,
-      bF = 59,
-      vF = 63,
-      QF = 2 + vF - bF;
-    var MF, wF;
+    var AI = eI(43305),
+      XI = eI(43450),
+      aI = eI(43527);
+    const KI = 4,
+      SI = 4,
+      fI = 1,
+      GI = 2,
+      uI = 8,
+      yI = 65536,
+      TI = yI >> 3,
+      HI = 14,
+      vI = 65537,
+      cI = 1 << HI,
+      JI = cI - 1,
+      BI = 59,
+      hI = 63,
+      pI = 2 + hI - BI;
+    var zI, dI;
 
-    function aF(FF, LF) {
-      const yF = new Uint8Array(FF);
-      let EF = 0;
-      for (; 0 != yF[LF.value + EF];) EF += 1;
-      const VF = (new TextDecoder).decode(yF.slice(LF.value, LF.value + EF));
-      return LF.value = LF.value + EF + 1, VF
+    function CI(II, LI) {
+      const eI = new Uint8Array(II);
+      let AI = 0;
+      for (; 0 != eI[LI.value + AI];) AI += 1;
+      const XI = (new TextDecoder).decode(eI.slice(LI.value, LI.value + AI));
+      return LI.value = LI.value + AI + 1, XI
     }
 
-    function RF(FF, LF) {
-      const yF = FF.getInt32(LF.value, !0);
-      return LF.value += ZF, yF
+    function wI(II, LI) {
+      const eI = II.getInt32(LI.value, !0);
+      return LI.value += KI, eI
     }
 
-    function qF(FF, LF) {
-      const yF = FF.getUint32(LF.value, !0);
-      return LF.value += ZF, yF
+    function mI(II, LI) {
+      const eI = II.getUint32(LI.value, !0);
+      return LI.value += KI, eI
     }
 
-    function gF(FF, LF) {
-      const yF = FF.getUint8(LF.value);
-      return LF.value += uF, yF
+    function UI(II, LI) {
+      const eI = II.getUint8(LI.value);
+      return LI.value += fI, eI
     }
 
-    function fF(FF, LF) {
-      const yF = FF.getUint16(LF.value, !0);
-      return LF.value += HF, yF
+    function sI(II, LI) {
+      const eI = II.getUint16(LI.value, !0);
+      return LI.value += GI, eI
     }
 
-    function tF(FF, LF) {
-      const yF = FF[LF.value];
-      return LF.value += uF, yF
+    function WI(II, LI) {
+      const eI = II[LI.value];
+      return LI.value += fI, eI
     }
 
-    function XF(FF, LF) {
-      let yF;
-      return yF = "getBigInt64" in DataView.prototype ? Number(FF.getBigInt64(LF.value, !0)) : FF.getUint32(LF.value + 4, !0) + Number(FF.getUint32(LF.value, !0) << 32), LF.value += NF, yF
+    function FI(II, LI) {
+      let eI;
+      return eI = "getBigInt64" in DataView.prototype ? Number(II.getBigInt64(LI.value, !0)) : II.getUint32(LI.value + 4, !0) + Number(II.getUint32(LI.value, !0) << 32), LI.value += uI, eI
     }
 
-    function kF(FF, LF) {
-      const yF = FF.getFloat32(LF.value, !0);
-      return LF.value += pF, yF
+    function lI(II, LI) {
+      const eI = II.getFloat32(LI.value, !0);
+      return LI.value += SI, eI
     }
 
-    function PF(FF, LF) {
-      return (0, UF.c)(fF(FF, LF))
+    function nI(II, LI) {
+      return (0, aI.b)(sI(II, LI))
     }
 
-    function nF(FF, LF) {
-      return (0, UF.h)((0, VF.c)(kF(FF, LF), -UF.f, UF.f))
+    function DI(II, LI) {
+      return (0, aI.h)((0, XI.e)(lI(II, LI), -aI.d, aI.d))
     }
 
-    function IF(FF, LF, yF, EF) {
-      switch (yF) {
+    function OI(II, LI, eI, AI) {
+      switch (eI) {
         case "string":
         case "stringvector":
         case "iccProfile":
-          return function(FF, LF, yF) {
-            const EF = (new TextDecoder).decode(new Uint8Array(FF).slice(LF.value, LF.value + yF));
-            return LF.value = LF.value + yF, EF
-          }(FF.buffer, LF, EF);
+          return function(II, LI, eI) {
+            const AI = (new TextDecoder).decode(new Uint8Array(II).slice(LI.value, LI.value + eI));
+            return LI.value = LI.value + eI, AI
+          }(II.buffer, LI, AI);
         case "chlist":
-          return function(FF, LF, yF) {
-            const EF = LF.value,
-              VF = [];
-            for (; LF.value < EF + yF - 1;) {
-              const yF = aF(FF.buffer, LF),
-                EF = RF(FF, LF),
-                UF = gF(FF, LF);
-              LF.value += 3;
-              const ZF = RF(FF, LF),
-                pF = RF(FF, LF);
-              VF.push({
-                name: yF,
-                pixelType: EF,
-                pLinear: UF,
-                xSampling: ZF,
-                ySampling: pF
+          return function(II, LI, eI) {
+            const AI = LI.value,
+              XI = [];
+            for (; LI.value < AI + eI - 1;) {
+              const eI = CI(II.buffer, LI),
+                AI = wI(II, LI),
+                aI = UI(II, LI);
+              LI.value += 3;
+              const KI = wI(II, LI),
+                SI = wI(II, LI);
+              XI.push({
+                name: eI,
+                pixelType: AI,
+                pLinear: aI,
+                xSampling: KI,
+                ySampling: SI
               })
             }
-            return LF.value += 1, VF
-          }(FF, LF, EF);
+            return LI.value += 1, XI
+          }(II, LI, AI);
         case "chromaticities":
-          return function(FF, LF) {
+          return function(II, LI) {
             return {
-              redX: kF(FF, LF),
-              redY: kF(FF, LF),
-              greenX: kF(FF, LF),
-              greenY: kF(FF, LF),
-              blueX: kF(FF, LF),
-              blueY: kF(FF, LF),
-              whiteX: kF(FF, LF),
-              whiteY: kF(FF, LF)
+              redX: lI(II, LI),
+              redY: lI(II, LI),
+              greenX: lI(II, LI),
+              greenY: lI(II, LI),
+              blueX: lI(II, LI),
+              blueY: lI(II, LI),
+              whiteX: lI(II, LI),
+              whiteY: lI(II, LI)
             }
-          }(FF, LF);
+          }(II, LI);
         case "compression":
-          return function(FF, LF) {
-            return gF(FF, LF)
-          }(FF, LF);
+          return function(II, LI) {
+            return UI(II, LI)
+          }(II, LI);
         case "box2i":
-          return function(FF, LF) {
+          return function(II, LI) {
             return {
-              xMin: RF(FF, LF),
-              yMin: RF(FF, LF),
-              xMax: RF(FF, LF),
-              yMax: RF(FF, LF)
+              xMin: wI(II, LI),
+              yMin: wI(II, LI),
+              xMax: wI(II, LI),
+              yMax: wI(II, LI)
             }
-          }(FF, LF);
+          }(II, LI);
         case "lineOrder":
-          return function(FF, LF) {
-            const yF = gF(FF, LF);
-            return wF[yF]
-          }(FF, LF);
+          return function(II, LI) {
+            const eI = UI(II, LI);
+            return dI[eI]
+          }(II, LI);
         case "float":
-          return kF(FF, LF);
+          return lI(II, LI);
         case "v2f":
-          return function(FF, LF) {
-            return [kF(FF, LF), kF(FF, LF)]
-          }(FF, LF);
+          return function(II, LI) {
+            return [lI(II, LI), lI(II, LI)]
+          }(II, LI);
         case "v3f":
-          return function(FF, LF) {
-            return [kF(FF, LF), kF(FF, LF), kF(FF, LF)]
-          }(FF, LF);
+          return function(II, LI) {
+            return [lI(II, LI), lI(II, LI), lI(II, LI)]
+          }(II, LI);
         case "int":
-          return RF(FF, LF);
+          return wI(II, LI);
         case "rational":
-          return function(FF, LF) {
-            return [RF(FF, LF), qF(FF, LF)]
-          }(FF, LF);
+          return function(II, LI) {
+            return [wI(II, LI), mI(II, LI)]
+          }(II, LI);
         case "timecode":
-          return function(FF, LF) {
-            return [qF(FF, LF), qF(FF, LF)]
-          }(FF, LF);
+          return function(II, LI) {
+            return [mI(II, LI), mI(II, LI)]
+          }(II, LI);
         case "preview":
-          return LF.value += EF, "skipped";
+          return LI.value += AI, "skipped";
         default:
-          return void(LF.value += EF)
+          return void(LI.value += AI)
       }
     }
 
-    function DF(FF) {
-      for (let LF = 1; LF < FF.length; LF++) {
-        const yF = FF[LF - 1] + FF[LF] - 128;
-        FF[LF] = yF
+    function MI(II) {
+      for (let LI = 1; LI < II.length; LI++) {
+        const eI = II[LI - 1] + II[LI] - 128;
+        II[LI] = eI
       }
     }
 
-    function WF(FF, LF) {
-      let yF = 0,
-        EF = Math.floor((FF.length + 1) / 2),
-        VF = 0;
-      const UF = FF.length - 1;
-      for (; !(VF > UF) && (LF[VF++] = FF[yF++], !(VF > UF));) LF[VF++] = FF[EF++]
-    }! function(FF) {
-      FF[FF.NO_COMPRESSION = 0] = "NO_COMPRESSION", FF[FF.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", FF[FF.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", FF[FF.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", FF[FF.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", FF[FF.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
-    }(MF || (MF = {})),
-    function(FF) {
-      FF[FF.INCREASING_Y = 0] = "INCREASING_Y", FF[FF.DECREASING_Y = 1] = "DECREASING_Y"
-    }(wF || (wF = {}));
-    const KF = 20000630;
+    function NI(II, LI) {
+      let eI = 0,
+        AI = Math.floor((II.length + 1) / 2),
+        XI = 0;
+      const aI = II.length - 1;
+      for (; !(XI > aI) && (LI[XI++] = II[eI++], !(XI > aI));) LI[XI++] = II[AI++]
+    }! function(II) {
+      II[II.NO_COMPRESSION = 0] = "NO_COMPRESSION", II[II.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", II[II.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", II[II.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", II[II.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", II[II.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
+    }(zI || (zI = {})),
+    function(II) {
+      II[II.INCREASING_Y = 0] = "INCREASING_Y", II[II.DECREASING_Y = 1] = "DECREASING_Y"
+    }(dI || (dI = {}));
+    const ZI = 20000630;
 
-    function cF(FF, LF) {
-      if (FF.getUint32(0, !0) != KF) throw new Error("Incorrect OpenEXR format");
-      const yF = FF.getUint8(4),
-        VF = FF.getUint8(5),
-        UF = {
-          singleTile: !!(2 & VF),
-          longName: !!(4 & VF),
-          deepFormat: !!(8 & VF),
-          multiPart: !!(16 & VF)
+    function jI(II, LI) {
+      if (II.getUint32(0, !0) != ZI) throw new Error("Incorrect OpenEXR format");
+      const eI = II.getUint8(4),
+        XI = II.getUint8(5),
+        aI = {
+          singleTile: !!(2 & XI),
+          longName: !!(4 & XI),
+          deepFormat: !!(8 & XI),
+          multiPart: !!(16 & XI)
         };
-      LF.value = 8;
-      const ZF = {};
-      let pF = !0;
-      for (; pF;) {
-        const yF = aF(FF.buffer, LF);
-        if (yF) {
-          const VF = aF(FF.buffer, LF),
-            UF = IF(FF, LF, VF, qF(FF, LF));
-          void 0 === UF ? EF.b.Warn(`Unknown header attribute type ${VF}'.`) : ZF[yF] = UF
-        } else pF = !1
+      LI.value = 8;
+      const KI = {};
+      let SI = !0;
+      for (; SI;) {
+        const eI = CI(II.buffer, LI);
+        if (eI) {
+          const XI = CI(II.buffer, LI),
+            aI = OI(II, LI, XI, mI(II, LI));
+          void 0 === aI ? AI.b.Warn(`Unknown header attribute type ${XI}'.`) : KI[eI] = aI
+        } else SI = !1
       }
-      if (0 != (-5 & VF)) throw new Error("Unsupported file format");
+      if (0 != (-5 & XI)) throw new Error("Unsupported file format");
       return {
-        version: yF,
-        spec: UF,
-        ...ZF
-      }
-    }
-    const mF = 32768,
-      hF = 65535;
-
-    function zF(FF, LF, yF, EF, VF) {
-      for (; yF < FF;) LF = LF << 8 | tF(EF, VF), yF += 8;
-      return {
-        l: LF >> (yF -= FF) & (1 << FF) - 1,
-        c: LF,
-        lc: yF
+        version: eI,
+        spec: aI,
+        ...KI
       }
     }
+    const QI = 32768,
+      iI = 65535;
 
-    function BF(FF, LF, yF, EF) {
+    function VI(II, LI, eI, AI, XI) {
+      for (; eI < II;) LI = LI << 8 | WI(AI, XI), eI += 8;
       return {
-        c: FF = FF << 8 | tF(yF, EF),
-        lc: LF += 8
+        l: LI >> (eI -= II) & (1 << II) - 1,
+        c: LI,
+        lc: eI
       }
     }
 
-    function oF(FF, LF, yF, EF, VF, UF, ZF, pF, uF) {
-      if (FF == LF) {
-        if (EF < 8) {
-          const FF = BF(yF, EF, VF, UF);
-          yF = FF.c, EF = FF.lc
+    function EI(II, LI, eI, AI) {
+      return {
+        c: II = II << 8 | WI(eI, AI),
+        lc: LI += 8
+      }
+    }
+
+    function xI(II, LI, eI, AI, XI, aI, KI, SI, fI) {
+      if (II == LI) {
+        if (AI < 8) {
+          const II = EI(eI, AI, XI, aI);
+          eI = II.c, AI = II.lc
         }
-        let FF = yF >> (EF -= 8);
-        if (FF = new Uint8Array([FF])[0], pF.value + FF > uF) return null;
-        const LF = ZF[pF.value - 1];
-        for (; FF-- > 0;) ZF[pF.value++] = LF
+        let II = eI >> (AI -= 8);
+        if (II = new Uint8Array([II])[0], SI.value + II > fI) return null;
+        const LI = KI[SI.value - 1];
+        for (; II-- > 0;) KI[SI.value++] = LI
       } else {
-        if (!(pF.value < uF)) return null;
-        ZF[pF.value++] = FF
+        if (!(SI.value < fI)) return null;
+        KI[SI.value++] = II
       }
       return {
-        c: yF,
-        lc: EF
+        c: eI,
+        lc: AI
       }
     }
-    const sF = new Array(59);
+    const YI = new Array(59);
 
-    function SF(FF, LF, yF, EF, VF, UF) {
-      const ZF = LF;
-      let pF = 0,
-        uF = 0;
-      for (; EF <= VF; EF++) {
-        if (ZF.value - LF.value > yF) return;
-        let HF = zF(6, pF, uF, FF, ZF);
-        const NF = HF.l;
-        if (pF = HF.c, uF = HF.lc, UF[EF] = NF, NF == vF) {
-          if (ZF.value - LF.value > yF) throw new Error("Error in HufUnpackEncTable");
-          HF = zF(8, pF, uF, FF, ZF);
-          let NF = HF.l + QF;
-          if (pF = HF.c, uF = HF.lc, EF + NF > VF + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; NF--;) UF[EF++] = 0;
-          EF--
-        } else if (NF >= bF) {
-          let FF = NF - bF + 2;
-          if (EF + FF > VF + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; FF--;) UF[EF++] = 0;
-          EF--
+    function rI(II, LI, eI, AI, XI, aI) {
+      const KI = LI;
+      let SI = 0,
+        fI = 0;
+      for (; AI <= XI; AI++) {
+        if (KI.value - LI.value > eI) return;
+        let GI = VI(6, SI, fI, II, KI);
+        const uI = GI.l;
+        if (SI = GI.c, fI = GI.lc, aI[AI] = uI, uI == hI) {
+          if (KI.value - LI.value > eI) throw new Error("Error in HufUnpackEncTable");
+          GI = VI(8, SI, fI, II, KI);
+          let uI = GI.l + pI;
+          if (SI = GI.c, fI = GI.lc, AI + uI > XI + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; uI--;) aI[AI++] = 0;
+          AI--
+        } else if (uI >= BI) {
+          let II = uI - BI + 2;
+          if (AI + II > XI + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; II--;) aI[AI++] = 0;
+          AI--
         }
-      }! function(FF) {
-        for (let yF = 0; yF <= 58; ++yF) sF[yF] = 0;
-        for (let yF = 0; yF < JF; ++yF) sF[FF[yF]] += 1;
-        let LF = 0;
-        for (let yF = 58; yF > 0; --yF) {
-          const FF = LF + sF[yF] >> 1;
-          sF[yF] = LF, LF = FF
+      }! function(II) {
+        for (let eI = 0; eI <= 58; ++eI) YI[eI] = 0;
+        for (let eI = 0; eI < vI; ++eI) YI[II[eI]] += 1;
+        let LI = 0;
+        for (let eI = 58; eI > 0; --eI) {
+          const II = LI + YI[eI] >> 1;
+          YI[eI] = LI, LI = II
         }
-        for (let yF = 0; yF < JF; ++yF) {
-          const LF = FF[yF];
-          LF > 0 && (FF[yF] = LF | sF[LF]++ << 6)
+        for (let eI = 0; eI < vI; ++eI) {
+          const LI = II[eI];
+          LI > 0 && (II[eI] = LI | YI[LI]++ << 6)
         }
-      }(UF)
+      }(aI)
     }
 
-    function lF(FF) {
-      return 63 & FF
+    function RI(II) {
+      return 63 & II
     }
 
-    function OF(FF) {
-      return FF >> 6
+    function qI(II) {
+      return II >> 6
     }
 
-    function jF(FF, LF, yF, EF, VF, UF) {
-      const ZF = yF.value,
-        pF = qF(LF, yF),
-        uF = qF(LF, yF);
-      yF.value += 4;
-      const HF = qF(LF, yF);
-      if (yF.value += 4, pF < 0 || pF >= JF || uF < 0 || uF >= JF) throw new Error("Wrong HUF_ENCSIZE");
-      const NF = new Array(JF),
-        rF = new Array(GF);
-      ! function(FF) {
-        for (let LF = 0; LF < GF; LF++) FF[LF] = {}, FF[LF].len = 0, FF[LF].lit = 0, FF[LF].p = null
-      }(rF);
-      if (SF(FF, yF, EF - (yF.value - ZF), pF, uF, NF), HF > 8 * (EF - (yF.value - ZF))) throw new Error("Wrong hufUncompress");
-      ! function(FF, LF, yF, EF) {
-        for (; LF <= yF; LF++) {
-          const yF = OF(FF[LF]),
-            VF = lF(FF[LF]);
-          if (yF >> VF) throw new Error("Invalid table entry");
-          if (VF > CF) {
-            const FF = EF[yF >> VF - CF];
-            if (FF.len) throw new Error("Invalid table entry");
-            if (FF.lit++, FF.p) {
-              const LF = FF.p;
-              FF.p = new Array(FF.lit);
-              for (let yF = 0; yF < FF.lit - 1; ++yF) FF.p[yF] = LF[yF]
-            } else FF.p = new Array(1);
-            FF.p[FF.lit - 1] = LF
-          } else if (VF) {
-            let FF = 0;
-            for (let UF = 1 << CF - VF; UF > 0; UF--) {
-              const UF = EF[(yF << CF - VF) + FF];
-              if (UF.len || UF.p) throw new Error("Invalid table entry");
-              UF.len = VF, UF.lit = LF, FF++
+    function tI(II, LI, eI, AI, XI, aI) {
+      const KI = eI.value,
+        SI = mI(LI, eI),
+        fI = mI(LI, eI);
+      eI.value += 4;
+      const GI = mI(LI, eI);
+      if (eI.value += 4, SI < 0 || SI >= vI || fI < 0 || fI >= vI) throw new Error("Wrong HUF_ENCSIZE");
+      const uI = new Array(vI),
+        yI = new Array(cI);
+      ! function(II) {
+        for (let LI = 0; LI < cI; LI++) II[LI] = {}, II[LI].len = 0, II[LI].lit = 0, II[LI].p = null
+      }(yI);
+      if (rI(II, eI, AI - (eI.value - KI), SI, fI, uI), GI > 8 * (AI - (eI.value - KI))) throw new Error("Wrong hufUncompress");
+      ! function(II, LI, eI, AI) {
+        for (; LI <= eI; LI++) {
+          const eI = qI(II[LI]),
+            XI = RI(II[LI]);
+          if (eI >> XI) throw new Error("Invalid table entry");
+          if (XI > HI) {
+            const II = AI[eI >> XI - HI];
+            if (II.len) throw new Error("Invalid table entry");
+            if (II.lit++, II.p) {
+              const LI = II.p;
+              II.p = new Array(II.lit);
+              for (let eI = 0; eI < II.lit - 1; ++eI) II.p[eI] = LI[eI]
+            } else II.p = new Array(1);
+            II.p[II.lit - 1] = LI
+          } else if (XI) {
+            let II = 0;
+            for (let aI = 1 << HI - XI; aI > 0; aI--) {
+              const aI = AI[(eI << HI - XI) + II];
+              if (aI.len || aI.p) throw new Error("Invalid table entry");
+              aI.len = XI, aI.lit = LI, II++
             }
           }
         }
-      }(NF, pF, uF, rF),
-      function(FF, LF, yF, EF, VF, UF, ZF, pF, uF) {
-        let HF = 0,
-          NF = 0;
-        const rF = ZF,
-          AF = Math.trunc(EF.value + (VF + 7) / 8);
-        for (; EF.value < AF;) {
-          let VF = BF(HF, NF, yF, EF);
-          for (HF = VF.c, NF = VF.lc; NF >= CF;) {
-            const ZF = LF[HF >> NF - CF & eF];
-            if (ZF.len) {
-              NF -= ZF.len;
-              const FF = oF(ZF.lit, UF, HF, NF, yF, EF, pF, uF, rF);
-              FF && (HF = FF.c, NF = FF.lc)
+      }(uI, SI, fI, yI),
+      function(II, LI, eI, AI, XI, aI, KI, SI, fI) {
+        let GI = 0,
+          uI = 0;
+        const yI = KI,
+          TI = Math.trunc(AI.value + (XI + 7) / 8);
+        for (; AI.value < TI;) {
+          let XI = EI(GI, uI, eI, AI);
+          for (GI = XI.c, uI = XI.lc; uI >= HI;) {
+            const KI = LI[GI >> uI - HI & JI];
+            if (KI.len) {
+              uI -= KI.len;
+              const II = xI(KI.lit, aI, GI, uI, eI, AI, SI, fI, yI);
+              II && (GI = II.c, uI = II.lc)
             } else {
-              if (!ZF.p) throw new Error("hufDecode issues");
-              let LF;
-              for (LF = 0; LF < ZF.lit; LF++) {
-                const CF = lF(FF[ZF.p[LF]]);
-                for (; NF < CF && EF.value < AF;) VF = BF(HF, NF, yF, EF), HF = VF.c, NF = VF.lc;
-                if (NF >= CF && OF(FF[ZF.p[LF]]) == (HF >> NF - CF & (1 << CF) - 1)) {
-                  NF -= CF;
-                  const FF = oF(ZF.p[LF], UF, HF, NF, yF, EF, pF, uF, rF);
-                  FF && (HF = FF.c, NF = FF.lc);
+              if (!KI.p) throw new Error("hufDecode issues");
+              let LI;
+              for (LI = 0; LI < KI.lit; LI++) {
+                const HI = RI(II[KI.p[LI]]);
+                for (; uI < HI && AI.value < TI;) XI = EI(GI, uI, eI, AI), GI = XI.c, uI = XI.lc;
+                if (uI >= HI && qI(II[KI.p[LI]]) == (GI >> uI - HI & (1 << HI) - 1)) {
+                  uI -= HI;
+                  const II = xI(KI.p[LI], aI, GI, uI, eI, AI, SI, fI, yI);
+                  II && (GI = II.c, uI = II.lc);
                   break
                 }
               }
-              if (LF == ZF.lit) throw new Error("HufDecode issues")
+              if (LI == KI.lit) throw new Error("HufDecode issues")
             }
           }
         }
-        const JF = 8 - VF & 7;
-        for (HF >>= JF, NF -= JF; NF > 0;) {
-          const FF = LF[HF << CF - NF & eF];
-          if (!FF.len) throw new Error("HufDecode issues");
+        const vI = 8 - XI & 7;
+        for (GI >>= vI, uI -= vI; uI > 0;) {
+          const II = LI[GI << HI - uI & JI];
+          if (!II.len) throw new Error("HufDecode issues");
           {
-            NF -= FF.len;
-            const LF = oF(FF.lit, UF, HF, NF, yF, EF, pF, uF, rF);
-            LF && (HF = LF.c, NF = LF.lc)
+            uI -= II.len;
+            const LI = xI(II.lit, aI, GI, uI, eI, AI, SI, fI, yI);
+            LI && (GI = LI.c, uI = LI.lc)
           }
         }
-      }(NF, rF, FF, yF, HF, uF, UF, VF, {
+      }(uI, yI, II, eI, GI, fI, aI, XI, {
         value: 0
       })
     }
 
-    function YF(FF) {
-      return 65535 & FF
+    function gI(II) {
+      return 65535 & II
     }
 
-    function xF(FF) {
-      const LF = YF(FF);
-      return LF > 32767 ? LF - 65536 : LF
+    function PI(II) {
+      const LI = gI(II);
+      return LI > 32767 ? LI - 65536 : LI
     }
 
-    function TF(FF, LF) {
-      const yF = xF(FF),
-        EF = xF(LF),
-        VF = yF + (1 & EF) + (EF >> 1);
+    function bI(II, LI) {
+      const eI = PI(II),
+        AI = PI(LI),
+        XI = eI + (1 & AI) + (AI >> 1);
       return {
-        a: VF,
-        b: VF - EF
+        a: XI,
+        b: XI - AI
       }
     }
 
-    function iF(FF, LF) {
-      const yF = YF(FF),
-        EF = YF(LF),
-        VF = yF - (EF >> 1) & hF;
+    function kI(II, LI) {
+      const eI = gI(II),
+        AI = gI(LI),
+        XI = eI - (AI >> 1) & iI;
       return {
-        a: EF + VF - mF & hF,
-        b: VF
+        a: AI + XI - QI & iI,
+        b: XI
       }
     }
 
-    function dF(FF, LF, yF, EF, VF, UF, ZF) {
-      const pF = ZF < 16384,
-        uF = yF > VF ? VF : yF;
-      let HF, NF, rF = 1;
-      for (; rF <= uF;) rF <<= 1;
-      for (rF >>= 1, HF = rF, rF >>= 1; rF >= 1;) {
-        NF = 0;
-        const ZF = NF + UF * (VF - HF),
-          uF = UF * rF,
-          AF = UF * HF,
-          CF = EF * rF,
-          JF = EF * HF;
-        let GF, eF, bF, vF;
-        for (; NF <= ZF; NF += AF) {
-          let VF = NF;
-          const UF = NF + EF * (yF - HF);
-          for (; VF <= UF; VF += JF) {
-            const yF = VF + CF,
-              EF = VF + uF,
-              UF = EF + CF;
-            if (pF) {
-              let ZF = TF(FF[VF + LF], FF[EF + LF]);
-              GF = ZF.a, bF = ZF.b, ZF = TF(FF[yF + LF], FF[UF + LF]), eF = ZF.a, vF = ZF.b, ZF = TF(GF, eF), FF[VF + LF] = ZF.a, FF[yF + LF] = ZF.b, ZF = TF(bF, vF), FF[EF + LF] = ZF.a, FF[UF + LF] = ZF.b
+    function oI(II, LI, eI, AI, XI, aI, KI) {
+      const SI = KI < 16384,
+        fI = eI > XI ? XI : eI;
+      let GI, uI, yI = 1;
+      for (; yI <= fI;) yI <<= 1;
+      for (yI >>= 1, GI = yI, yI >>= 1; yI >= 1;) {
+        uI = 0;
+        const KI = uI + aI * (XI - GI),
+          fI = aI * yI,
+          TI = aI * GI,
+          HI = AI * yI,
+          vI = AI * GI;
+        let cI, JI, BI, hI;
+        for (; uI <= KI; uI += TI) {
+          let XI = uI;
+          const aI = uI + AI * (eI - GI);
+          for (; XI <= aI; XI += vI) {
+            const eI = XI + HI,
+              AI = XI + fI,
+              aI = AI + HI;
+            if (SI) {
+              let KI = bI(II[XI + LI], II[AI + LI]);
+              cI = KI.a, BI = KI.b, KI = bI(II[eI + LI], II[aI + LI]), JI = KI.a, hI = KI.b, KI = bI(cI, JI), II[XI + LI] = KI.a, II[eI + LI] = KI.b, KI = bI(BI, hI), II[AI + LI] = KI.a, II[aI + LI] = KI.b
             } else {
-              let ZF = iF(FF[VF + LF], FF[EF + LF]);
-              GF = ZF.a, bF = ZF.b, ZF = iF(FF[yF + LF], FF[UF + LF]), eF = ZF.a, vF = ZF.b, ZF = iF(GF, eF), FF[VF + LF] = ZF.a, FF[yF + LF] = ZF.b, ZF = iF(bF, vF), FF[EF + LF] = ZF.a, FF[UF + LF] = ZF.b
+              let KI = kI(II[XI + LI], II[AI + LI]);
+              cI = KI.a, BI = KI.b, KI = kI(II[eI + LI], II[aI + LI]), JI = KI.a, hI = KI.b, KI = kI(cI, JI), II[XI + LI] = KI.a, II[eI + LI] = KI.b, KI = kI(BI, hI), II[AI + LI] = KI.a, II[aI + LI] = KI.b
             }
           }
-          if (yF & rF) {
-            const yF = VF + uF;
-            let EF;
-            EF = pF ? TF(FF[VF + LF], FF[yF + LF]) : iF(FF[VF + LF], FF[yF + LF]), GF = EF.a, FF[yF + LF] = EF.b, FF[VF + LF] = GF
+          if (eI & yI) {
+            const eI = XI + fI;
+            let AI;
+            AI = SI ? bI(II[XI + LI], II[eI + LI]) : kI(II[XI + LI], II[eI + LI]), cI = AI.a, II[eI + LI] = AI.b, II[XI + LI] = cI
           }
         }
-        if (VF & rF) {
-          let VF = NF;
-          const UF = NF + EF * (yF - HF);
-          for (; VF <= UF; VF += JF) {
-            const yF = VF + CF;
-            let EF;
-            EF = pF ? TF(FF[VF + LF], FF[yF + LF]) : iF(FF[VF + LF], FF[yF + LF]), GF = EF.a, FF[yF + LF] = EF.b, FF[VF + LF] = GF
+        if (XI & yI) {
+          let XI = uI;
+          const aI = uI + AI * (eI - GI);
+          for (; XI <= aI; XI += vI) {
+            const eI = XI + HI;
+            let AI;
+            AI = SI ? bI(II[XI + LI], II[eI + LI]) : kI(II[XI + LI], II[eI + LI]), cI = AI.a, II[eI + LI] = AI.b, II[XI + LI] = cI
           }
         }
-        HF = rF, rF >>= 1
+        GI = yI, yI >>= 1
       }
-      return NF
+      return uI
     }
 
-    function FL(FF) {
-      return new DataView(FF.array.buffer, FF.offset.value, FF.size)
+    function IL(II) {
+      return new DataView(II.array.buffer, II.offset.value, II.size)
     }
 
-    function LL(FF) {
-      const LF = FF.viewer.buffer.slice(FF.offset.value, FF.offset.value + FF.size),
-        yF = new Uint8Array(function(FF) {
-          let LF = FF.byteLength;
-          const yF = [];
-          let EF = 0;
-          const VF = new DataView(FF);
-          for (; LF > 0;) {
-            const FF = VF.getInt8(EF++);
-            if (FF < 0) {
-              const UF = -FF;
-              LF -= UF + 1;
-              for (let FF = 0; FF < UF; FF++) yF.push(VF.getUint8(EF++))
+    function LL(II) {
+      const LI = II.viewer.buffer.slice(II.offset.value, II.offset.value + II.size),
+        eI = new Uint8Array(function(II) {
+          let LI = II.byteLength;
+          const eI = [];
+          let AI = 0;
+          const XI = new DataView(II);
+          for (; LI > 0;) {
+            const II = XI.getInt8(AI++);
+            if (II < 0) {
+              const aI = -II;
+              LI -= aI + 1;
+              for (let II = 0; II < aI; II++) eI.push(XI.getUint8(AI++))
             } else {
-              const UF = FF;
-              LF -= 2;
-              const ZF = VF.getUint8(EF++);
-              for (let FF = 0; FF < UF + 1; FF++) yF.push(ZF)
+              const aI = II;
+              LI -= 2;
+              const KI = XI.getUint8(AI++);
+              for (let II = 0; II < aI + 1; II++) eI.push(KI)
             }
           }
-          return yF
-        }(LF)),
-        EF = new Uint8Array(yF.length);
-      return DF(yF), WF(yF, EF), new DataView(EF.buffer)
+          return eI
+        }(LI)),
+        AI = new Uint8Array(eI.length);
+      return MI(eI), NI(eI, AI), new DataView(AI.buffer)
     }
 
-    function yL(FF) {
-      const LF = FF.array.slice(FF.offset.value, FF.offset.value + FF.size),
-        yF = fflate.unzlibSync(LF),
-        EF = new Uint8Array(yF.length);
-      return DF(yF), WF(yF, EF), new DataView(EF.buffer)
+    function eL(II) {
+      const LI = II.array.slice(II.offset.value, II.offset.value + II.size),
+        eI = fflate.unzlibSync(LI),
+        AI = new Uint8Array(eI.length);
+      return MI(eI), NI(eI, AI), new DataView(AI.buffer)
     }
 
-    function EL(FF) {
-      const LF = FF.array.slice(FF.offset.value, FF.offset.value + FF.size),
-        yF = fflate.unzlibSync(LF),
-        EF = FF.lines * FF.channels * FF.width,
-        VF = 1 == FF.type ? new Uint16Array(EF) : new Uint32Array(EF);
-      let UF = 0,
-        ZF = 0;
-      const pF = new Array(4);
-      for (let uF = 0; uF < FF.lines; uF++)
-        for (let LF = 0; LF < FF.channels; LF++) {
-          let LF = 0;
-          switch (FF.type) {
+    function AL(II) {
+      const LI = II.array.slice(II.offset.value, II.offset.value + II.size),
+        eI = fflate.unzlibSync(LI),
+        AI = II.lines * II.channels * II.width,
+        XI = 1 == II.type ? new Uint16Array(AI) : new Uint32Array(AI);
+      let aI = 0,
+        KI = 0;
+      const SI = new Array(4);
+      for (let fI = 0; fI < II.lines; fI++)
+        for (let LI = 0; LI < II.channels; LI++) {
+          let LI = 0;
+          switch (II.type) {
             case 1:
-              pF[0] = UF, pF[1] = pF[0] + FF.width, UF = pF[1] + FF.width;
-              for (let EF = 0; EF < FF.width; ++EF) {
-                LF += yF[pF[0]++] << 8 | yF[pF[1]++], VF[ZF] = LF, ZF++
+              SI[0] = aI, SI[1] = SI[0] + II.width, aI = SI[1] + II.width;
+              for (let AI = 0; AI < II.width; ++AI) {
+                LI += eI[SI[0]++] << 8 | eI[SI[1]++], XI[KI] = LI, KI++
               }
               break;
             case 2:
-              pF[0] = UF, pF[1] = pF[0] + FF.width, pF[2] = pF[1] + FF.width, UF = pF[2] + FF.width;
-              for (let EF = 0; EF < FF.width; ++EF) {
-                LF += yF[pF[0]++] << 24 | yF[pF[1]++] << 16 | yF[pF[2]++] << 8, VF[ZF] = LF, ZF++
+              SI[0] = aI, SI[1] = SI[0] + II.width, SI[2] = SI[1] + II.width, aI = SI[2] + II.width;
+              for (let AI = 0; AI < II.width; ++AI) {
+                LI += eI[SI[0]++] << 24 | eI[SI[1]++] << 16 | eI[SI[2]++] << 8, XI[KI] = LI, KI++
               }
           }
         }
-      return new DataView(VF.buffer)
+      return new DataView(XI.buffer)
     }
 
-    function VL(FF) {
-      const LF = FF.viewer,
-        yF = {
-          value: FF.offset.value
+    function XL(II) {
+      const LI = II.viewer,
+        eI = {
+          value: II.offset.value
         },
-        EF = new Uint16Array(FF.width * FF.scanlineBlockSize * (FF.channels * FF.type)),
-        VF = new Uint8Array(AF);
-      let UF = 0;
-      const ZF = new Array(FF.channels);
-      for (let HF = 0; HF < FF.channels; HF++) ZF[HF] = {}, ZF[HF].start = UF, ZF[HF].end = ZF[HF].start, ZF[HF].nx = FF.width, ZF[HF].ny = FF.lines, ZF[HF].size = FF.type, UF += ZF[HF].nx * ZF[HF].ny * ZF[HF].size;
-      const pF = fF(LF, yF),
-        uF = fF(LF, yF);
-      if (uF >= AF) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
-      if (pF <= uF)
-        for (let HF = 0; HF < uF - pF + 1; HF++) VF[HF + pF] = gF(LF, yF);
-      const NF = new Uint16Array(rF),
-        CF = function(FF, LF) {
-          let yF = 0;
-          for (let VF = 0; VF < rF; ++VF)(0 == VF || FF[VF >> 3] & 1 << (7 & VF)) && (LF[yF++] = VF);
-          const EF = yF - 1;
-          for (; yF < rF;) LF[yF++] = 0;
-          return EF
-        }(VF, NF),
-        JF = qF(LF, yF);
-      jF(FF.array, LF, yF, JF, EF, UF);
-      for (let HF = 0; HF < FF.channels; ++HF) {
-        const FF = ZF[HF];
-        for (let LF = 0; LF < ZF[HF].size; ++LF) dF(EF, FF.start + LF, FF.nx, FF.size, FF.ny, FF.nx * FF.size, CF)
-      }! function(FF, LF, yF) {
-        for (let EF = 0; EF < yF; ++EF) LF[EF] = FF[LF[EF]]
-      }(NF, EF, UF);
-      let GF = 0;
-      const eF = new Uint8Array(EF.buffer.byteLength);
-      for (let rF = 0; rF < FF.lines; rF++)
-        for (let LF = 0; LF < FF.channels; LF++) {
-          const FF = ZF[LF],
-            yF = FF.nx * FF.size,
-            VF = new Uint8Array(EF.buffer, FF.end * HF, yF * HF);
-          eF.set(VF, GF), GF += yF * HF, FF.end += yF
+        AI = new Uint16Array(II.width * II.scanlineBlockSize * (II.channels * II.type)),
+        XI = new Uint8Array(TI);
+      let aI = 0;
+      const KI = new Array(II.channels);
+      for (let GI = 0; GI < II.channels; GI++) KI[GI] = {}, KI[GI].start = aI, KI[GI].end = KI[GI].start, KI[GI].nx = II.width, KI[GI].ny = II.lines, KI[GI].size = II.type, aI += KI[GI].nx * KI[GI].ny * KI[GI].size;
+      const SI = sI(LI, eI),
+        fI = sI(LI, eI);
+      if (fI >= TI) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
+      if (SI <= fI)
+        for (let GI = 0; GI < fI - SI + 1; GI++) XI[GI + SI] = UI(LI, eI);
+      const uI = new Uint16Array(yI),
+        HI = function(II, LI) {
+          let eI = 0;
+          for (let XI = 0; XI < yI; ++XI)(0 == XI || II[XI >> 3] & 1 << (7 & XI)) && (LI[eI++] = XI);
+          const AI = eI - 1;
+          for (; eI < yI;) LI[eI++] = 0;
+          return AI
+        }(XI, uI),
+        vI = mI(LI, eI);
+      tI(II.array, LI, eI, vI, AI, aI);
+      for (let GI = 0; GI < II.channels; ++GI) {
+        const II = KI[GI];
+        for (let LI = 0; LI < KI[GI].size; ++LI) oI(AI, II.start + LI, II.nx, II.size, II.ny, II.nx * II.size, HI)
+      }! function(II, LI, eI) {
+        for (let AI = 0; AI < eI; ++AI) LI[AI] = II[LI[AI]]
+      }(uI, AI, aI);
+      let cI = 0;
+      const JI = new Uint8Array(AI.buffer.byteLength);
+      for (let yI = 0; yI < II.lines; yI++)
+        for (let LI = 0; LI < II.channels; LI++) {
+          const II = KI[LI],
+            eI = II.nx * II.size,
+            XI = new Uint8Array(AI.buffer, II.end * GI, eI * GI);
+          JI.set(XI, cI), cI += eI * GI, II.end += eI
         }
-      return new DataView(eF.buffer)
+      return new DataView(JI.buffer)
     }
-    var UL, ZL = yF(43680);
-    ! function(FF) {
-      FF[FF.Float = 0] = "Float", FF[FF.HalfFloat = 1] = "HalfFloat"
-    }(UL || (UL = {}));
-    class pL {}
-    async function uL(FF, LF, yF, EF) {
-      const VF = {
+    var aL, KL = eI(43543);
+    ! function(II) {
+      II[II.Float = 0] = "Float", II[II.HalfFloat = 1] = "HalfFloat"
+    }(aL || (aL = {}));
+    class SL {}
+    async function fL(II, LI, eI, AI) {
+      const XI = {
         size: 0,
-        viewer: LF,
-        array: new Uint8Array(LF.buffer),
-        offset: yF,
-        width: FF.dataWindow.xMax - FF.dataWindow.xMin + 1,
-        height: FF.dataWindow.yMax - FF.dataWindow.yMin + 1,
-        channels: FF.channels.length,
+        viewer: LI,
+        array: new Uint8Array(LI.buffer),
+        offset: eI,
+        width: II.dataWindow.xMax - II.dataWindow.xMin + 1,
+        height: II.dataWindow.yMax - II.dataWindow.yMin + 1,
+        channels: II.channels.length,
         channelLineOffsets: {},
         scanOrder: () => 0,
         bytesPerLine: 0,
@@ -595,174 +595,174 @@ export const modules = {
         linearSpace: !1,
         textureType: 0
       };
-      switch (FF.compression) {
-        case MF.NO_COMPRESSION:
-          VF.lines = 1, VF.uncompress = FL;
+      switch (II.compression) {
+        case zI.NO_COMPRESSION:
+          XI.lines = 1, XI.uncompress = IL;
           break;
-        case MF.RLE_COMPRESSION:
-          VF.lines = 1, VF.uncompress = LL;
+        case zI.RLE_COMPRESSION:
+          XI.lines = 1, XI.uncompress = LL;
           break;
-        case MF.ZIPS_COMPRESSION:
-          VF.lines = 1, VF.uncompress = yL, await ZL.f.LoadScriptAsync(pL.FFLATEUrl);
+        case zI.ZIPS_COMPRESSION:
+          XI.lines = 1, XI.uncompress = eL, await KL.i.LoadScriptAsync(SL.FFLATEUrl);
           break;
-        case MF.ZIP_COMPRESSION:
-          VF.lines = 16, VF.uncompress = yL, await ZL.f.LoadScriptAsync(pL.FFLATEUrl);
+        case zI.ZIP_COMPRESSION:
+          XI.lines = 16, XI.uncompress = eL, await KL.i.LoadScriptAsync(SL.FFLATEUrl);
           break;
-        case MF.PIZ_COMPRESSION:
-          VF.lines = 32, VF.uncompress = VL;
+        case zI.PIZ_COMPRESSION:
+          XI.lines = 32, XI.uncompress = XL;
           break;
-        case MF.PXR24_COMPRESSION:
-          VF.lines = 16, VF.uncompress = EL, await ZL.f.LoadScriptAsync(pL.FFLATEUrl);
+        case zI.PXR24_COMPRESSION:
+          XI.lines = 16, XI.uncompress = AL, await KL.i.LoadScriptAsync(SL.FFLATEUrl);
           break;
         default:
-          throw new Error(MF[FF.compression] + " is unsupported")
+          throw new Error(zI[II.compression] + " is unsupported")
       }
-      VF.scanlineBlockSize = VF.lines;
-      const UF = {};
-      for (const pF of FF.channels) switch (pF.name) {
+      XI.scanlineBlockSize = XI.lines;
+      const aI = {};
+      for (const SI of II.channels) switch (SI.name) {
         case "R":
         case "G":
         case "B":
         case "A":
         case "Y":
-          UF[pF.name] = !0, VF.type = pF.pixelType
+          aI[SI.name] = !0, XI.type = SI.pixelType
       }
-      let ZF = !1;
-      if (UF.R && UF.G && UF.B && UF.A) VF.outputChannels = 4, VF.decodeChannels = {
+      let KI = !1;
+      if (aI.R && aI.G && aI.B && aI.A) XI.outputChannels = 4, XI.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (UF.R && UF.G && UF.B) ZF = !0, VF.outputChannels = 4, VF.decodeChannels = {
+      else if (aI.R && aI.G && aI.B) KI = !0, XI.outputChannels = 4, XI.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (UF.R && UF.G) VF.outputChannels = 2, VF.decodeChannels = {
+      else if (aI.R && aI.G) XI.outputChannels = 2, XI.decodeChannels = {
         R: 0,
         G: 1
       };
-      else if (UF.R) VF.outputChannels = 1, VF.decodeChannels = {
+      else if (aI.R) XI.outputChannels = 1, XI.decodeChannels = {
         R: 0
       };
       else {
-        if (!UF.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
-        VF.outputChannels = 1, VF.decodeChannels = {
+        if (!aI.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
+        XI.outputChannels = 1, XI.decodeChannels = {
           Y: 0
         }
       }
-      if (1 === VF.type) switch (EF) {
-        case UL.Float:
-          VF.getter = PF, VF.inputSize = HF;
+      if (1 === XI.type) switch (AI) {
+        case aL.Float:
+          XI.getter = nI, XI.inputSize = GI;
           break;
-        case UL.HalfFloat:
-          VF.getter = fF, VF.inputSize = HF
+        case aL.HalfFloat:
+          XI.getter = sI, XI.inputSize = GI
       } else {
-        if (2 !== VF.type) throw new Error("Unsupported pixelType " + VF.type + " for " + FF.compression);
-        switch (EF) {
-          case UL.Float:
-            VF.getter = kF, VF.inputSize = pF;
+        if (2 !== XI.type) throw new Error("Unsupported pixelType " + XI.type + " for " + II.compression);
+        switch (AI) {
+          case aL.Float:
+            XI.getter = lI, XI.inputSize = SI;
             break;
-          case UL.HalfFloat:
-            VF.getter = nF, VF.inputSize = pF
+          case aL.HalfFloat:
+            XI.getter = DI, XI.inputSize = SI
         }
       }
-      VF.blockCount = VF.height / VF.scanlineBlockSize;
-      for (let pF = 0; pF < VF.blockCount; pF++) XF(LF, yF);
-      const uF = VF.width * VF.height * VF.outputChannels;
-      switch (EF) {
-        case UL.Float:
-          VF.byteArray = new Float32Array(uF), VF.textureType = 1, ZF && VF.byteArray.fill(1, 0, uF);
+      XI.blockCount = XI.height / XI.scanlineBlockSize;
+      for (let SI = 0; SI < XI.blockCount; SI++) FI(LI, eI);
+      const fI = XI.width * XI.height * XI.outputChannels;
+      switch (AI) {
+        case aL.Float:
+          XI.byteArray = new Float32Array(fI), XI.textureType = 1, KI && XI.byteArray.fill(1, 0, fI);
           break;
-        case UL.HalfFloat:
-          VF.byteArray = new Uint16Array(uF), VF.textureType = 2, ZF && VF.byteArray.fill(15360, 0, uF);
+        case aL.HalfFloat:
+          XI.byteArray = new Uint16Array(fI), XI.textureType = 2, KI && XI.byteArray.fill(15360, 0, fI);
           break;
         default:
-          throw new Error("Unsupported type: " + EF)
+          throw new Error("Unsupported type: " + AI)
       }
-      let NF = 0;
-      for (const pF of FF.channels) void 0 !== VF.decodeChannels[pF.name] && (VF.channelLineOffsets[pF.name] = NF * VF.width), NF += 2 * pF.pixelType;
-      return VF.bytesPerLine = VF.width * NF, VF.outLineWidth = VF.width * VF.outputChannels, "INCREASING_Y" === FF.lineOrder ? VF.scanOrder = FF => FF : VF.scanOrder = FF => VF.height - 1 - FF, 4 == VF.outputChannels ? (VF.format = 5, VF.linearSpace = !0) : (VF.format = 6, VF.linearSpace = !1), VF
+      let uI = 0;
+      for (const SI of II.channels) void 0 !== XI.decodeChannels[SI.name] && (XI.channelLineOffsets[SI.name] = uI * XI.width), uI += 2 * SI.pixelType;
+      return XI.bytesPerLine = XI.width * uI, XI.outLineWidth = XI.width * XI.outputChannels, "INCREASING_Y" === II.lineOrder ? XI.scanOrder = II => II : XI.scanOrder = II => XI.height - 1 - II, 4 == XI.outputChannels ? (XI.format = 5, XI.linearSpace = !0) : (XI.format = 6, XI.linearSpace = !1), XI
     }
 
-    function HL(FF, LF, yF, EF) {
-      const VF = {
+    function GL(II, LI, eI, AI) {
+      const XI = {
         value: 0
       };
-      for (let UF = 0; UF < FF.height / FF.scanlineBlockSize; UF++) {
-        const ZF = RF(yF, EF) - LF.dataWindow.yMin;
-        FF.size = qF(yF, EF), FF.lines = ZF + FF.scanlineBlockSize > FF.height ? FF.height - ZF : FF.scanlineBlockSize;
-        const pF = FF.size < FF.lines * FF.bytesPerLine && FF.uncompress ? FF.uncompress(FF) : FL(FF);
-        EF.value += FF.size;
-        for (let yF = 0; yF < FF.scanlineBlockSize; yF++) {
-          const EF = UF * FF.scanlineBlockSize,
-            ZF = yF + FF.scanOrder(EF);
-          if (ZF >= FF.height) continue;
-          const uF = yF * FF.bytesPerLine,
-            HF = (FF.height - 1 - ZF) * FF.outLineWidth;
-          for (let yF = 0; yF < FF.channels; yF++) {
-            const EF = LF.channels[yF].name,
-              UF = FF.channelLineOffsets[EF],
-              ZF = FF.decodeChannels[EF];
-            if (void 0 !== ZF) {
-              VF.value = uF + UF;
-              for (let LF = 0; LF < FF.width; LF++) {
-                const yF = HF + LF * FF.outputChannels + ZF;
-                FF.byteArray && (FF.byteArray[yF] = FF.getter(pF, VF))
+      for (let aI = 0; aI < II.height / II.scanlineBlockSize; aI++) {
+        const KI = wI(eI, AI) - LI.dataWindow.yMin;
+        II.size = mI(eI, AI), II.lines = KI + II.scanlineBlockSize > II.height ? II.height - KI : II.scanlineBlockSize;
+        const SI = II.size < II.lines * II.bytesPerLine && II.uncompress ? II.uncompress(II) : IL(II);
+        AI.value += II.size;
+        for (let eI = 0; eI < II.scanlineBlockSize; eI++) {
+          const AI = aI * II.scanlineBlockSize,
+            KI = eI + II.scanOrder(AI);
+          if (KI >= II.height) continue;
+          const fI = eI * II.bytesPerLine,
+            GI = (II.height - 1 - KI) * II.outLineWidth;
+          for (let eI = 0; eI < II.channels; eI++) {
+            const AI = LI.channels[eI].name,
+              aI = II.channelLineOffsets[AI],
+              KI = II.decodeChannels[AI];
+            if (void 0 !== KI) {
+              XI.value = fI + aI;
+              for (let LI = 0; LI < II.width; LI++) {
+                const eI = GI + LI * II.outputChannels + KI;
+                II.byteArray && (II.byteArray[eI] = II.getter(SI, XI))
               }
             }
           }
         }
       }
     }
-    pL.DefaultOutputType = UL.HalfFloat, pL.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
-    class NL {
+    SL.DefaultOutputType = aL.HalfFloat, SL.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
+    class uL {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(FF, LF, yF, EF, VF) {
+      loadCubeData(II, LI, eI, AI, XI) {
         throw ".exr not supported in Cube."
       }
-      loadData(FF, LF, yF) {
-        const VF = new DataView(FF.buffer),
-          UF = {
+      loadData(II, LI, eI) {
+        const XI = new DataView(II.buffer),
+          aI = {
             value: 0
           },
-          ZF = cF(VF, UF);
-        uL(ZF, VF, UF, pL.DefaultOutputType).then((FF => {
-          HL(FF, ZF, VF, UF);
-          const EF = ZF.dataWindow.xMax - ZF.dataWindow.xMin + 1,
-            pF = ZF.dataWindow.yMax - ZF.dataWindow.yMin + 1;
-          yF(EF, pF, LF.generateMipMaps, !1, (() => {
-            const yF = LF.pG();
-            LF.format = ZF.format, LF.type = FF.textureType, LF.invertY = !1, LF._gammaSpace = !ZF.linearSpace, FF.byteArray && yF._uploadDataToTextureDirectly(LF, FF.byteArray, 0, 0, void 0, !0)
+          KI = jI(XI, aI);
+        fL(KI, XI, aI, SL.DefaultOutputType).then((II => {
+          GL(II, KI, XI, aI);
+          const AI = KI.dataWindow.xMax - KI.dataWindow.xMin + 1,
+            SI = KI.dataWindow.yMax - KI.dataWindow.yMin + 1;
+          eI(AI, SI, LI.generateMipMaps, !1, (() => {
+            const eI = LI.RJ();
+            LI.format = KI.format, LI.type = II.textureType, LI.invertY = !1, LI._gammaSpace = !KI.linearSpace, II.byteArray && eI._uploadDataToTextureDirectly(LI, II.byteArray, 0, 0, void 0, !0)
           }))
-        })).catch((FF => {
-          EF.b.Error("Failed to load EXR texture: ", FF)
+        })).catch((II => {
+          AI.b.Error("Failed to load EXR texture: ", II)
         }))
       }
     }
-    async function rL(FF) {
-      const LF = new DataView(FF),
-        yF = {
+    async function yL(II) {
+      const LI = new DataView(II),
+        eI = {
           value: 0
         },
-        VF = cF(LF, yF);
+        XI = jI(LI, eI);
       try {
-        const FF = await uL(VF, LF, yF, UL.Float);
-        return HL(FF, VF, LF, yF), FF.byteArray ? {
-          width: VF.dataWindow.xMax - VF.dataWindow.xMin + 1,
-          height: VF.dataWindow.yMax - VF.dataWindow.yMin + 1,
-          data: new Float32Array(FF.byteArray)
-        } : (EF.b.Error("Failed to decode EXR data: No byte array available."), {
+        const II = await fL(XI, LI, eI, aL.Float);
+        return GL(II, XI, LI, eI), II.byteArray ? {
+          width: XI.dataWindow.xMax - XI.dataWindow.xMin + 1,
+          height: XI.dataWindow.yMax - XI.dataWindow.yMin + 1,
+          data: new Float32Array(II.byteArray)
+        } : (AI.b.Error("Failed to decode EXR data: No byte array available."), {
           width: 0,
           height: 0,
           data: null
         })
-      } catch (UF) {
-        EF.b.Error("Failed to load EXR data: ", UF)
+      } catch (aI) {
+        AI.b.Error("Failed to load EXR data: ", aI)
       }
       return {
         width: 0,
@@ -773,4 +773,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

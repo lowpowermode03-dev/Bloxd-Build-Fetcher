@@ -1,44 +1,44 @@
 export const id = 267;
 export const ids = [267, 268];
 export const modules = {
-  38909: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      logProfilePictureLayerFailure: () => UF
+  38823: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      logProfilePictureLayerFailure: () => aI
     });
-    var EF = yF(1616),
-      VF = yF(38912);
+    var AI = eI(1584),
+      XI = eI(38831);
 
-    function UF(FF, LF, yF, UF) {
-      (0, EF.logClientLineFromEveryPage)("profile picture layer failed to load", {
+    function aI(II, LI, eI, aI) {
+      (0, AI.logClientLineFromEveryPage)("profile picture layer failed to load", {
         site: "profilePicture",
-        layer: FF,
-        src: LF,
-        outcome: yF,
-        failures: String(UF),
-        ...(0, VF.deviceLogFields)()
+        layer: II,
+        src: LI,
+        outcome: eI,
+        failures: String(aI),
+        ...(0, XI.deviceLogFields)()
       })
     }
   },
-  38912: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      deviceLogFields: () => ZF
+  38831: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      deviceLogFields: () => KI
     });
-    var EF = yF(3127),
-      VF = yF(909);
+    var AI = eI(3054),
+      XI = eI(936);
 
-    function UF(FF) {
-      return "number" === typeof FF && Number.isFinite(FF) && FF > 0 ? String(FF) : "unknown"
+    function aI(II) {
+      return "number" === typeof II && Number.isFinite(II) && II > 0 ? String(II) : "unknown"
     }
 
-    function ZF() {
-      var FF;
+    function KI() {
+      var II;
       return {
-        gpu: null !== (FF = (0, VF.C)()) && void 0 !== FF ? FF : "unknown",
-        deviceMemory: UF((0, EF.q)()),
-        cores: UF(navigator.hardwareConcurrency)
+        gpu: null !== (II = (0, XI.B)()) && void 0 !== II ? II : "unknown",
+        deviceMemory: aI((0, AI.p)()),
+        cores: aI(navigator.hardwareConcurrency)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

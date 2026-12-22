@@ -1,152 +1,152 @@
 export const id = 217;
 export const ids = [217];
 export const modules = {
-  10468: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      AdMobSdkAdaptor: () => DF
+  10292: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      AdMobSdkAdaptor: () => MI
     });
-    var EF = yF(1758),
-      VF = yF(15),
-      UF = yF(7180),
-      ZF = yF(2309),
-      pF = yF(2340),
-      uF = yF(865),
-      HF = yF(10470),
-      NF = yF(1968),
-      rF = yF(1980),
-      AF = yF(1973);
+    var AI = eI(1704),
+      XI = eI(26),
+      aI = eI(7041),
+      KI = eI(2225),
+      SI = eI(2260),
+      fI = eI(894),
+      GI = eI(10297),
+      uI = eI(1893),
+      yI = eI(1897),
+      TI = eI(1895);
 
-    function CF(FF, LF, yF) {
+    function HI(II, LI, eI) {
       try {
-        (0, rF.reportClientAnalyticsEvent)({
+        (0, yI.reportClientAnalyticsEvent)({
           type: "milestone",
-          milestone: FF,
-          durationMs: (0, AF.e)(LF, uF.jb),
-          ...void 0 !== yF && {
-            elementValue: yF
+          milestone: II,
+          durationMs: (0, TI.c)(LI, fI.hb),
+          ...void 0 !== eI && {
+            elementValue: eI
           },
-          ...(0, NF.d)()
+          ...(0, uI.c)()
         })
-      } catch (EF) {
-        console.error("App ad milestones failed:", EF)
+      } catch (AI) {
+        console.error("App ad milestones failed:", AI)
       }
     }
-    const JF = new Set(["busy", "unsupported", "notInApp"]);
-    const GF = [];
-    let eF = !1;
+    const vI = new Set(["busy", "unsupported", "notInApp"]);
+    const cI = [];
+    let JI = !1;
 
-    function bF(FF) {
-      const LF = GF.find((LF => LF.requestName === FF));
-      void 0 === LF || LF.opened || (LF.opened = !0, CF("app_ad_opened", performance.now() - LF.requestedAtMs))
+    function BI(II) {
+      const LI = cI.find((LI => LI.requestName === II));
+      void 0 === LI || LI.opened || (LI.opened = !0, HI("app_ad_opened", performance.now() - LI.requestedAtMs))
     }
 
-    function vF(FF, LF, yF, EF, VF) {
-      const UF = performance.now();
+    function hI(II, LI, eI, AI, XI) {
+      const aI = performance.now();
       queueMicrotask((() => {
-        ! function(FF, LF, yF, EF, VF, UF) {
-          CF("app_ad_requested", yF, FF), eF || (eF = !0, (0, ZF.observeAppRequestProgress)(bF));
-          const uF = {
-            requestName: LF,
-            requestedAtMs: yF,
+        ! function(II, LI, eI, AI, XI, aI) {
+          HI("app_ad_requested", eI, II), JI || (JI = !0, (0, KI.observeAppRequestProgress)(BI));
+          const fI = {
+            requestName: LI,
+            requestedAtMs: eI,
             opened: !1
           };
-          GF.push(uF);
-          let HF = !1;
-          const NF = () => {
-            !HF && document.hidden && (HF = !0, CF("app_ad_hidden_proxy", performance.now() - yF))
+          cI.push(fI);
+          let GI = !1;
+          const uI = () => {
+            !GI && document.hidden && (GI = !0, HI("app_ad_hidden_proxy", performance.now() - eI))
           };
-          document.addEventListener("visibilitychange", NF);
-          let rF = "error";
-          EF.then((FF => {
-            rF = UF(FF), QF(uF, NF)
-          }), (FF => {
-            rF = function(FF) {
-              return FF instanceof pF.b ? "timeout" === FF.code ? "timeout" : JF.has(FF.code) ? "refused" : "error" : "error"
-            }(FF), QF(uF, NF)
-          })), VF.finally((() => {
-            CF("app_ad_closed", performance.now() - yF, rF)
+          document.addEventListener("visibilitychange", uI);
+          let yI = "error";
+          AI.then((II => {
+            yI = aI(II), pI(fI, uI)
+          }), (II => {
+            yI = function(II) {
+              return II instanceof SI.e ? "timeout" === II.code ? "timeout" : vI.has(II.code) ? "refused" : "error" : "error"
+            }(II), pI(fI, uI)
+          })), XI.finally((() => {
+            HI("app_ad_closed", performance.now() - eI, yI)
           }))
-        }(FF, LF, UF, yF, EF, VF)
+        }(II, LI, aI, eI, AI, XI)
       }))
     }
 
-    function QF(FF, LF) {
-      document.removeEventListener("visibilitychange", LF), GF.splice(GF.indexOf(FF), 1)
-    }(0, HF.d)((function(FF) {
-      return GF.some((LF => LF.opened || FF - LF.requestedAtMs < 15e3))
+    function pI(II, LI) {
+      document.removeEventListener("visibilitychange", LI), cI.splice(cI.indexOf(II), 1)
+    }(0, GI.e)((function(II) {
+      return cI.some((LI => LI.opened || II - LI.requestedAtMs < 15e3))
     }));
-    var MF = yF(784),
-      wF = yF(6452),
-      aF = yF(2360);
-    const RF = Math.random() < .25,
-      qF = new Set(["banner not loaded when kept", "kept banner expired", "kept banner reloaded"]),
-      gF = /^\[googleMobileAds\/(?:error-code-)?([a-z-]+)\]/,
-      fF = new Set(uF.c);
-    class tF {
-      constructor(FF) {
+    var zI = eI(813),
+      dI = eI(6325),
+      CI = eI(2277);
+    const wI = Math.random() < .25,
+      mI = new Set(["banner not loaded when kept", "kept banner expired", "kept banner reloaded"]),
+      UI = /^\[googleMobileAds\/(?:error-code-)?([a-z-]+)\]/,
+      sI = new Set(fI.b);
+    class WI {
+      constructor(II) {
         this.slotByPlacement = new Map, this.lastEventAtMs = new Map;
-        for (const [LF, yF] of Object.entries(FF)) void 0 !== yF && this.slotByPlacement.set(yF, LF)
+        for (const [LI, eI] of Object.entries(II)) void 0 !== eI && this.slotByPlacement.set(eI, LI)
       }
-      requested(FF, LF) {
-        LF ? this.br(FF, "load", "superseded", null) : this.lastEventAtMs.set(FF, performance.now())
+      requested(II, LI) {
+        LI ? this.report(II, "load", "superseded", null) : this.lastEventAtMs.set(II, performance.now())
       }
-      closed(FF, LF) {
-        LF && this.br(FF, "load", "closed", null)
+      closed(II, LI) {
+        LI && this.report(II, "load", "closed", null)
       }
-      answered(FF, LF, yF, EF) {
+      answered(II, LI, eI, AI) {
         let {
-          answersLoad: VF,
-          up: UF,
-          Ar: ZF
-        } = LF;
-        if (!UF && !VF) return;
-        let pF = "refresh";
-        UF ? VF ? pF = "load" : ZF && (pF = "hidden") : pF = "late";
-        const uF = function(FF, LF) {
-          var yF, EF;
-          if (FF) return "filled";
-          if (null === LF) return "other";
-          if (qF.has(LF)) return "kept_dropped";
-          const VF = null === (yF = gF.exec(LF)) || void 0 === yF || null === (EF = yF[1]) || void 0 === EF ? void 0 : EF.replaceAll("-", "_");
-          return void 0 !== VF && fF.has(VF) ? VF : "other"
-        }(yF, EF);
-        this.br(FF, pF, uF, EF), this.lastEventAtMs.set(FF, performance.now())
+          answersLoad: XI,
+          up: aI,
+          my: KI
+        } = LI;
+        if (!aI && !XI) return;
+        let SI = "refresh";
+        aI ? XI ? SI = "load" : KI && (SI = "hidden") : SI = "late";
+        const fI = function(II, LI) {
+          var eI, AI;
+          if (II) return "filled";
+          if (null === LI) return "other";
+          if (mI.has(LI)) return "kept_dropped";
+          const XI = null === (eI = UI.exec(LI)) || void 0 === eI || null === (AI = eI[1]) || void 0 === AI ? void 0 : AI.replaceAll("-", "_");
+          return void 0 !== XI && sI.has(XI) ? XI : "other"
+        }(eI, AI);
+        this.report(II, SI, fI, AI), this.lastEventAtMs.set(II, performance.now())
       }
-      br(FF, LF, EF, VF) {
-        const UF = this.slotByPlacement.get(FF);
-        var ZF, pF;
-        if (RF && void 0 !== UF) try {
-          var HF;
-          const CF = performance.now();
-          (0, rF.reportClientAnalyticsEvent)({
+      report(II, LI, AI, XI) {
+        const aI = this.slotByPlacement.get(II);
+        var KI, SI;
+        if (wI && void 0 !== aI) try {
+          var GI;
+          const HI = performance.now();
+          (0, yI.reportClientAnalyticsEvent)({
             type: "milestone",
             milestone: "app_banner_answer",
-            durationMs: (0, AF.e)(CF - (null !== (HF = this.lastEventAtMs.get(FF)) && void 0 !== HF ? HF : CF), uF.jb),
-            elementValue: `${UF}:${LF}:${EF}`,
-            ...(0, NF.d)()
-          }), null !== VF && "kept_dropped" !== EF && (ZF = `${UF}_${EF}`, pF = VF, Promise.resolve().then((() => yF(2426))).then((FF => {
+            durationMs: (0, TI.c)(HI - (null !== (GI = this.lastEventAtMs.get(II)) && void 0 !== GI ? GI : HI), fI.hb),
+            elementValue: `${aI}:${LI}:${AI}`,
+            ...(0, uI.c)()
+          }), null !== XI && "kept_dropped" !== AI && (KI = `${aI}_${AI}`, SI = XI, Promise.resolve().then((() => eI(2337))).then((II => {
             let {
-              reportClientError: LF
-            } = FF;
-            LF("app_banner", pF, ZF, !1, 3)
-          }), (FF => {
-            console.warn("App banner answers: couldn't load the error reporter", FF)
+              reportClientError: LI
+            } = II;
+            LI("app_banner", SI, KI, !1, 3)
+          }), (II => {
+            console.warn("App banner answers: couldn't load the error reporter", II)
           })))
-        } catch (CF) {
-          console.warn("App banner answers failed:", CF)
+        } catch (HI) {
+          console.warn("App banner answers failed:", HI)
         }
       }
     }
-    var XF = yF(5743),
-      kF = yF(439),
-      PF = yF(6063);
+    var FI = eI(5609),
+      lI = eI(441),
+      nI = eI(5907);
 
-    function nF(FF, LF, yF, EF) {
-      const VF = (FF + LF - yF) / 2,
-        UF = yF >= EF ? (EF - yF) / 2 : kF.b.clamp(VF, 0, EF - yF);
-      return kF.b.clamp(UF, Math.min(FF, LF - yF), Math.max(FF, LF - yF))
+    function DI(II, LI, eI, AI) {
+      const XI = (II + LI - eI) / 2,
+        aI = eI >= AI ? (AI - eI) / 2 : lI.d.clamp(XI, 0, AI - eI);
+      return lI.d.clamp(aI, Math.min(II, LI - eI), Math.max(II, LI - eI))
     }
-    const IF = {
+    const OI = {
       mobileAndroid: {
         banners: {
           leaderboard_1: "ca-app-pub-5991928098122027/7081016880",
@@ -172,220 +172,220 @@ export const modules = {
         interstitial: "ca-app-pub-5991928098122027/4405533493"
       }
     };
-    class DF extends EF.b {
-      constructor(FF) {
-        super(), this.name = "admob", this.bannerAutoRefresh = "alwaysOn", this.adUnitIds = void 0, this.bannerPlacementByBloxdId = new Map, this.renderedDivByBloxdId = new Map, this.loadedUnitByBloxdId = new Map, this.filledPlacements = new Set, this.keptBloxdIds = new Set, this.bannerFirstResponseSeen = new Set, this.loadsAwaitingAnswer = new Set, this.answers = void 0, this.fullScreenAdsInFlight = 0, this.skipAdPopupDelayMs = 1e4, this.unsettledInterstitials = [], this.adUnitIds = IF[FF], this.answers = new tF(this.adUnitIds.banners), (0, ZF.observeAppRequestProgress)((FF => {
-          const LF = this.unsettledInterstitials[0];
-          var yF;
-          "ads.showInterstitial" !== FF || void 0 === LF || LF.opened || (LF.opened = !0, null === (yF = LF.onCovers) || void 0 === yF || yF.call(LF))
-        })), ZF.appBridge.on("ads.bannerStatus", (FF => {
+    class MI extends AI.d {
+      constructor(II) {
+        super(), this.name = "admob", this.bannerAutoRefresh = "alwaysOn", this.adUnitIds = void 0, this.bannerPlacementByBloxdId = new Map, this.renderedDivByBloxdId = new Map, this.loadedUnitByBloxdId = new Map, this.filledPlacements = new Set, this.keptBloxdIds = new Set, this.bannerFirstResponseSeen = new Set, this.loadsAwaitingAnswer = new Set, this.answers = void 0, this.fullScreenAdsInFlight = 0, this.skipAdPopupDelayMs = 1e4, this.unsettledInterstitials = [], this.adUnitIds = OI[II], this.answers = new WI(this.adUnitIds.banners), (0, KI.observeAppRequestProgress)((II => {
+          const LI = this.unsettledInterstitials[0];
+          var eI;
+          "ads.showInterstitial" !== II || void 0 === LI || LI.opened || (LI.opened = !0, null === (eI = LI.onCovers) || void 0 === eI || eI.call(LI))
+        })), KI.appBridge.on("ads.bannerStatus", (II => {
           let {
-            placementId: LF,
-            shown: yF,
-            error: EF
-          } = FF;
-          const VF = this.loadsAwaitingAnswer.delete(LF),
-            UF = this.isPlacementUp(LF);
-          if (this.answers.answered(LF, {
-              answersLoad: VF,
-              up: UF,
-              Ar: this.isPlacementKept(LF)
-            }, yF, EF), !this.isPlacementUp(LF)) return VF && (0, aF.k)(yF), void console.debug(`AD ${LF}: AdMob banner report for a banner no longer up, ignored: shown=${yF} ${EF}`);
-          const ZF = !this.bannerFirstResponseSeen.has(LF);
-          this.bannerFirstResponseSeen.add(LF), yF ? this.filledPlacements.add(LF) : (this.filledPlacements.delete(LF), this.dropKeptAdsOf(LF, EF)), ZF ? ((0, aF.k)(yF), yF ? console.log(`AD ${LF}: AdMob banner loaded`) : console.warn(`AD ${LF}: AdMob banner failed to load: ${EF}`)) : yF || console.warn(`AD ${LF}: AdMob banner not shown after its first load: ${EF}`)
+            placementId: LI,
+            shown: eI,
+            error: AI
+          } = II;
+          const XI = this.loadsAwaitingAnswer.delete(LI),
+            aI = this.isPlacementUp(LI);
+          if (this.answers.answered(LI, {
+              answersLoad: XI,
+              up: aI,
+              my: this.isPlacementKept(LI)
+            }, eI, AI), !this.isPlacementUp(LI)) return XI && (0, CI.n)(eI), void console.debug(`AD ${LI}: AdMob banner report for a banner no longer up, ignored: shown=${eI} ${AI}`);
+          const KI = !this.bannerFirstResponseSeen.has(LI);
+          this.bannerFirstResponseSeen.add(LI), eI ? this.filledPlacements.add(LI) : (this.filledPlacements.delete(LI), this.dropKeptAdsOf(LI, AI)), KI ? ((0, CI.n)(eI), eI ? console.log(`AD ${LI}: AdMob banner loaded`) : console.warn(`AD ${LI}: AdMob banner failed to load: ${AI}`)) : eI || console.warn(`AD ${LI}: AdMob banner not shown after its first load: ${AI}`)
         }))
       }
       static async setup() {
-        const FF = "mobileIos" === MF.siteUsed ? "mobileIos" : "mobileAndroid";
-        return console.log(`AD: AdMobSDK initialised for ${FF}`), new DF(FF)
+        const II = "mobileIos" === zI.siteUsed ? "mobileIos" : "mobileAndroid";
+        return console.log(`AD: AdMobSDK initialised for ${II}`), new MI(II)
       }
-      muteGameDuring(FF) {
-        return this.fullScreenAdsInFlight++, VF.b.set({
+      muteGameDuring(II) {
+        return this.fullScreenAdsInFlight++, XI.e.set({
           soundOnFromAd: !1
-        }), FF.finally((() => {
-          this.fullScreenAdsInFlight--, 0 === this.fullScreenAdsInFlight && (VF.b.set({
+        }), II.finally((() => {
+          this.fullScreenAdsInFlight--, 0 === this.fullScreenAdsInFlight && (XI.e.set({
             soundOnFromAd: !0
-          }), UF.e.recoverAudio())
+          }), aI.d.recoverAudio())
         }))
       }
-      playRewarded(FF, LF) {
-        const yF = this.adUnitIds.rewarded,
-          EF = ZF.appBridge.request("ads.showRewarded", {
-            placementId: yF
+      playRewarded(II, LI) {
+        const eI = this.adUnitIds.rewarded,
+          AI = KI.appBridge.request("ads.showRewarded", {
+            placementId: eI
           });
-        vF("rewarded", "ads.showRewarded", EF, this.muteGameDuring(EF).then((yF => {
+        hI("rewarded", "ads.showRewarded", AI, this.muteGameDuring(AI).then((eI => {
           let {
-            rewarded: EF
-          } = yF;
-          EF ? FF() : LF()
-        }), (FF => {
-          console.warn(`AD ${yF}: AdMob rewarded failed:`, FF), LF()
-        })), (FF => {
+            rewarded: AI
+          } = eI;
+          AI ? II() : LI()
+        }), (II => {
+          console.warn(`AD ${eI}: AdMob rewarded failed:`, II), LI()
+        })), (II => {
           let {
-            rewarded: LF
-          } = FF;
-          return LF ? "rewarded" : "not_rewarded"
+            rewarded: LI
+          } = II;
+          return LI ? "rewarded" : "not_rewarded"
         }))
       }
-      playVideoAd(FF, LF, yF) {
-        const EF = this.adUnitIds.interstitial,
-          VF = {
-            placementId: EF,
-            onCovers: yF,
+      playVideoAd(II, LI, eI) {
+        const AI = this.adUnitIds.interstitial,
+          XI = {
+            placementId: AI,
+            onCovers: eI,
             opened: !1,
             skipped: !1
           };
-        this.unsettledInterstitials.push(VF);
-        const UF = ZF.appBridge.request("ads.showInterstitial", {
-            placementId: EF
+        this.unsettledInterstitials.push(XI);
+        const aI = KI.appBridge.request("ads.showInterstitial", {
+            placementId: AI
           }),
-          pF = () => {
-            this.unsettledInterstitials.splice(this.unsettledInterstitials.indexOf(VF), 1)
+          SI = () => {
+            this.unsettledInterstitials.splice(this.unsettledInterstitials.indexOf(XI), 1)
           };
-        UF.then(pF, pF);
-        vF(LF, "ads.showInterstitial", UF, this.muteGameDuring(UF).then((() => {
-          FF()
-        }), (LF => {
-          console.warn(`AD ${EF}: AdMob interstitial failed:`, LF), FF()
-        })), (FF => {
+        aI.then(SI, SI);
+        hI(LI, "ads.showInterstitial", aI, this.muteGameDuring(aI).then((() => {
+          II()
+        }), (LI => {
+          console.warn(`AD ${AI}: AdMob interstitial failed:`, LI), II()
+        })), (II => {
           let {
-            shown: LF
-          } = FF;
-          return LF ? "shown" : VF.skipped ? "skipped" : "not_shown"
+            shown: LI
+          } = II;
+          return LI ? "shown" : XI.skipped ? "skipped" : "not_shown"
         }))
       }
       cancelSkippedVideoAd() {
-        const FF = this.unsettledInterstitials.at(-1);
-        if (void 0 === FF || FF.opened || !ZF.appBridge.supports("ads", 3)) return;
-        FF.skipped = !0;
+        const II = this.unsettledInterstitials.at(-1);
+        if (void 0 === II || II.opened || !KI.appBridge.supports("ads", 3)) return;
+        II.skipped = !0;
         const {
-          placementId: LF
-        } = FF;
-        ZF.appBridge.request("ads.cancelFullScreenAd", {
-          placementId: LF
-        }).then((FF => {
+          placementId: LI
+        } = II;
+        KI.appBridge.request("ads.cancelFullScreenAd", {
+          placementId: LI
+        }).then((II => {
           let {
-            stopped: yF
-          } = FF;
-          console.log(`AD ${LF}: AdMob interstitial skipped, ${yF?"stopped loading":"already showing or settled"}`)
-        }), (FF => {
-          console.warn(`AD ${LF}: AdMob interstitial cancel failed:`, FF)
+            stopped: eI
+          } = II;
+          console.log(`AD ${LI}: AdMob interstitial skipped, ${eI?"stopped loading":"already showing or settled"}`)
+        }), (II => {
+          console.warn(`AD ${LI}: AdMob interstitial cancel failed:`, II)
         }))
       }
-      renderBanner(FF) {
-        var LF;
-        const yF = (0, wF.b)(FF),
-          EF = this.adUnitIds.banners[yF];
-        if (void 0 === EF) return;
-        const VF = document.getElementById(FF.divId);
-        if (!VF) return console.warn(`AD ${yF}: AdMob renderBanner called but div ${FF.divId} is not in DOM`), void this.clearKeptBanner(FF);
-        const UF = VF.getBoundingClientRect(),
-          pF = window.innerWidth,
-          uF = window.innerHeight;
-        if (0 === pF || 0 === uF) return console.warn(`AD ${yF}: AdMob renderBanner skipped \u2014 viewport has zero dimension`), void this.clearKeptBanner(FF);
-        const HF = (0, XF.g)(FF.alias, UF.width, UF.height);
-        if (0 === HF.length) {
-          console.log(`AD ${yF}: AdMob renderBanner skipped \u2014 no AdMob size fits its ${UF.width}x${UF.height} slot`);
-          const FF = this.bannerPlacementByBloxdId.get(yF);
-          return void(void 0 !== FF && this.dropBanner(yF, FF))
+      renderBanner(II) {
+        var LI;
+        const eI = (0, dI.b)(II),
+          AI = this.adUnitIds.banners[eI];
+        if (void 0 === AI) return;
+        const XI = document.getElementById(II.divId);
+        if (!XI) return console.warn(`AD ${eI}: AdMob renderBanner called but div ${II.divId} is not in DOM`), void this.clearKeptBanner(II);
+        const aI = XI.getBoundingClientRect(),
+          SI = window.innerWidth,
+          fI = window.innerHeight;
+        if (0 === SI || 0 === fI) return console.warn(`AD ${eI}: AdMob renderBanner skipped \u2014 viewport has zero dimension`), void this.clearKeptBanner(II);
+        const GI = (0, FI.g)(II.alias, aI.width, aI.height);
+        if (0 === GI.length) {
+          console.log(`AD ${eI}: AdMob renderBanner skipped \u2014 no AdMob size fits its ${aI.width}x${aI.height} slot`);
+          const II = this.bannerPlacementByBloxdId.get(eI);
+          return void(void 0 !== II && this.dropBanner(eI, II))
         }
-        const NF = this.bannerPlacementByBloxdId.get(yF) === EF,
-          rF = this.keptBloxdIds.has(yF) && NF,
-          AF = rF ? this.loadedUnitByBloxdId.get(yF) : void 0,
-          CF = null !== (LF = HF.find((FF => FF.width === (null === AF || void 0 === AF ? void 0 : AF.width) && FF.height === AF.height))) && void 0 !== LF ? LF : HF[0],
-          JF = function(FF, LF, yF) {
-            let EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-            const VF = nF(FF.left, FF.right, LF.width, yF.width),
-              UF = nF(FF.top, FF.bottom, LF.height, yF.height),
-              ZF = {
-                left: VF,
-                top: UF,
-                right: VF + LF.width,
-                bottom: UF + LF.height
+        const uI = this.bannerPlacementByBloxdId.get(eI) === AI,
+          yI = this.keptBloxdIds.has(eI) && uI,
+          TI = yI ? this.loadedUnitByBloxdId.get(eI) : void 0,
+          HI = null !== (LI = GI.find((II => II.width === (null === TI || void 0 === TI ? void 0 : TI.width) && II.height === TI.height))) && void 0 !== LI ? LI : GI[0],
+          vI = function(II, LI, eI) {
+            let AI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+            const XI = DI(II.left, II.right, LI.width, eI.width),
+              aI = DI(II.top, II.bottom, LI.height, eI.height),
+              KI = {
+                left: XI,
+                top: aI,
+                right: XI + LI.width,
+                bottom: aI + LI.height
               };
-            return ZF.left >= -1 && ZF.top >= -1 && ZF.right <= yF.width + 1 && ZF.bottom <= yF.height + 1 ? (0, PF.i)(ZF, LF.width * EF / 2, LF.height * EF / 2) : {
-              left: kF.b.clamp(FF.left, 0, yF.width),
-              top: kF.b.clamp(FF.top, 0, yF.height),
-              right: kF.b.clamp(FF.right, 0, yF.width),
-              bottom: kF.b.clamp(FF.bottom, 0, yF.height)
+            return KI.left >= -1 && KI.top >= -1 && KI.right <= eI.width + 1 && KI.bottom <= eI.height + 1 ? (0, nI.j)(KI, LI.width * AI / 2, LI.height * AI / 2) : {
+              left: lI.d.clamp(II.left, 0, eI.width),
+              top: lI.d.clamp(II.top, 0, eI.height),
+              right: lI.d.clamp(II.right, 0, eI.width),
+              bottom: lI.d.clamp(II.bottom, 0, eI.height)
             }
-          }(UF, CF, {
-            width: pF,
-            height: uF
-          }, XF.d),
-          GF = {
-            x1: JF.left / pF * 100,
-            y1: JF.top / uF * 100,
-            x2: JF.right / pF * 100,
-            y2: JF.bottom / uF * 100
+          }(aI, HI, {
+            width: SI,
+            height: fI
+          }, FI.d),
+          cI = {
+            x1: vI.left / SI * 100,
+            y1: vI.top / fI * 100,
+            x2: vI.right / SI * 100,
+            y2: vI.bottom / fI * 100
           };
-        this.keptBloxdIds.delete(yF), this.bannerPlacementByBloxdId.set(yF, EF), this.renderedDivByBloxdId.set(yF, FF.divId), this.loadedUnitByBloxdId.set(yF, CF), console.log(`AD ${yF}: AdMob renderBanner placementId=${EF}${rF?" (kept ad)":""} unit=${CF.width}x${CF.height} box=`, GF, "sizes=", HF), rF || (this.filledPlacements.delete(EF), this.answers.requested(EF, NF && this.loadsAwaitingAnswer.has(EF)), this.loadsAwaitingAnswer.add(EF), (0, aF.g)("site_sdk")), ZF.appBridge.emit("ads.showBanner", {
-          placementId: EF,
-          ...GF,
-          sizes: HF
+        this.keptBloxdIds.delete(eI), this.bannerPlacementByBloxdId.set(eI, AI), this.renderedDivByBloxdId.set(eI, II.divId), this.loadedUnitByBloxdId.set(eI, HI), console.log(`AD ${eI}: AdMob renderBanner placementId=${AI}${yI?" (kept ad)":""} unit=${HI.width}x${HI.height} box=`, cI, "sizes=", GI), yI || (this.filledPlacements.delete(AI), this.answers.requested(AI, uI && this.loadsAwaitingAnswer.has(AI)), this.loadsAwaitingAnswer.add(AI), (0, CI.k)("site_sdk")), KI.appBridge.emit("ads.showBanner", {
+          placementId: AI,
+          ...cI,
+          sizes: GI
         })
       }
-      clearBanner(FF) {
-        const LF = (0, wF.b)(FF),
-          yF = this.bannerPlacementByBloxdId.get(LF);
-        if (void 0 === yF) return;
-        const EF = this.renderedDivByBloxdId.get(LF);
-        EF === FF.divId ? (console.log(`AD ${LF}: AdMob clearBanner placementId=${yF}`), this.dropBanner(LF, yF)) : console.log(`AD ${LF}: AdMob clearBanner for ${FF.divId} ignored: the slot's banner is ${EF}'s`)
+      clearBanner(II) {
+        const LI = (0, dI.b)(II),
+          eI = this.bannerPlacementByBloxdId.get(LI);
+        if (void 0 === eI) return;
+        const AI = this.renderedDivByBloxdId.get(LI);
+        AI === II.divId ? (console.log(`AD ${LI}: AdMob clearBanner placementId=${eI}`), this.dropBanner(LI, eI)) : console.log(`AD ${LI}: AdMob clearBanner for ${II.divId} ignored: the slot's banner is ${AI}'s`)
       }
-      dropBanner(FF, LF) {
-        this.answers.closed(LF, this.loadsAwaitingAnswer.has(LF)), this.bannerPlacementByBloxdId.delete(FF), this.renderedDivByBloxdId.delete(FF), this.loadedUnitByBloxdId.delete(FF), this.keptBloxdIds.delete(FF), this.bannerFirstResponseSeen.delete(LF), this.filledPlacements.delete(LF), ZF.appBridge.emit("ads.hideBanner", {
-          placementId: LF
+      dropBanner(II, LI) {
+        this.answers.closed(LI, this.loadsAwaitingAnswer.has(LI)), this.bannerPlacementByBloxdId.delete(II), this.renderedDivByBloxdId.delete(II), this.loadedUnitByBloxdId.delete(II), this.keptBloxdIds.delete(II), this.bannerFirstResponseSeen.delete(LI), this.filledPlacements.delete(LI), KI.appBridge.emit("ads.hideBanner", {
+          placementId: LI
         })
       }
-      isBannerKept(FF) {
-        return this.keptBloxdIds.has((0, wF.b)(FF))
+      isBannerKept(II) {
+        return this.keptBloxdIds.has((0, dI.b)(II))
       }
-      hideKeepingBanner(FF) {
-        const LF = (0, wF.b)(FF),
-          yF = this.bannerPlacementByBloxdId.get(LF);
-        return !(void 0 === yF || !this.filledPlacements.has(yF) || !ZF.appBridge.supports("ads", 2)) && (this.keptBloxdIds.add(LF), console.log(`AD ${LF}: AdMob hides its banner, keeping the ad, placementId=${yF}`), ZF.appBridge.emit("ads.hideBanner", {
-          placementId: yF,
+      hideKeepingBanner(II) {
+        const LI = (0, dI.b)(II),
+          eI = this.bannerPlacementByBloxdId.get(LI);
+        return !(void 0 === eI || !this.filledPlacements.has(eI) || !KI.appBridge.supports("ads", 2)) && (this.keptBloxdIds.add(LI), console.log(`AD ${LI}: AdMob hides its banner, keeping the ad, placementId=${eI}`), KI.appBridge.emit("ads.hideBanner", {
+          placementId: eI,
           keep: !0
         }), !0)
       }
-      clearKeptBanner(FF) {
-        const LF = (0, wF.b)(FF),
-          yF = this.bannerPlacementByBloxdId.get(LF);
-        this.keptBloxdIds.has(LF) && void 0 !== yF && (console.log(`AD ${LF}: AdMob drops its kept ad, placementId=${yF}`), this.dropBanner(LF, yF))
+      clearKeptBanner(II) {
+        const LI = (0, dI.b)(II),
+          eI = this.bannerPlacementByBloxdId.get(LI);
+        this.keptBloxdIds.has(LI) && void 0 !== eI && (console.log(`AD ${LI}: AdMob drops its kept ad, placementId=${eI}`), this.dropBanner(LI, eI))
       }
-      isPlacementKept(FF) {
-        for (const LF of this.keptBloxdIds)
-          if (this.bannerPlacementByBloxdId.get(LF) === FF) return !0;
+      isPlacementKept(II) {
+        for (const LI of this.keptBloxdIds)
+          if (this.bannerPlacementByBloxdId.get(LI) === II) return !0;
         return !1
       }
-      isPlacementUp(FF) {
-        for (const LF of this.bannerPlacementByBloxdId.values())
-          if (LF === FF) return !0;
+      isPlacementUp(II) {
+        for (const LI of this.bannerPlacementByBloxdId.values())
+          if (LI === II) return !0;
         return !1
       }
-      dropKeptAdsOf(FF, LF) {
-        for (const yF of this.keptBloxdIds) this.bannerPlacementByBloxdId.get(yF) === FF && (console.log(`AD ${yF}: AdMob drops its kept ad (${LF}), placementId=${FF}`), this.dropBanner(yF, FF))
+      dropKeptAdsOf(II, LI) {
+        for (const eI of this.keptBloxdIds) this.bannerPlacementByBloxdId.get(eI) === II && (console.log(`AD ${eI}: AdMob drops its kept ad (${LI}), placementId=${II}`), this.dropBanner(eI, II))
       }
-      canShowBloxdAd(FF) {
+      canShowBloxdAd(II) {
         return !1
       }
     }
   },
-  10470: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => UF,
-      d: () => VF
+  10297: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => aI,
+      e: () => XI
     });
-    let EF = null;
+    let AI = null;
 
-    function VF(FF) {
-      EF = FF
+    function XI(II) {
+      AI = II
     }
 
-    function UF(FF) {
-      return null !== EF && EF(FF)
+    function aI(II) {
+      return null !== AI && AI(II)
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

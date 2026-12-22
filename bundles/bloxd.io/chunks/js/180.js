@@ -1,689 +1,689 @@
 export const id = 180;
 export const ids = [180];
 export const modules = {
-  39036: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      MetaInventoryTutorial: () => IF
+  38954: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      MetaInventoryTutorial: () => OI
     });
-    yF(9915);
-    var EF = yF(70),
-      VF = yF(87),
-      UF = yF(2014),
-      ZF = yF(15),
-      pF = yF(12757),
-      uF = yF(1469),
-      HF = yF(1936),
-      NF = yF(1803),
-      rF = yF(39043),
-      AF = yF(1374),
-      CF = yF(6622),
-      JF = yF(430),
-      GF = yF(1309),
-      eF = yF(1325),
-      bF = yF(1789),
-      vF = yF(5350);
+    eI(9736);
+    var AI = eI(73),
+      XI = eI(97),
+      aI = eI(1929),
+      KI = eI(26),
+      SI = eI(12596),
+      fI = eI(1438),
+      GI = eI(1853),
+      uI = eI(1745),
+      yI = eI(38957),
+      TI = eI(1367),
+      HI = eI(6493),
+      vI = eI(435),
+      cI = eI(1315),
+      JI = eI(1326),
+      BI = eI(1736),
+      hI = eI(5231);
 
-    function QF() {
-      const FF = (0, GF.l)();
+    function pI() {
+      const II = (0, cI.l)();
       if (function() {
-          const [FF, LF] = (0, EF.useState)((() => bF.NotificationProvider.hasPopup()));
-          return (0, EF.useEffect)((() => {
-            const FF = () => {
-              LF(bF.NotificationProvider.hasPopup())
+          const [II, LI] = (0, AI.useState)((() => BI.NotificationProvider.hasPopup()));
+          return (0, AI.useEffect)((() => {
+            const II = () => {
+              LI(BI.NotificationProvider.hasPopup())
             };
-            return FF(), bF.NotificationProvider.subscribePopupChanges(FF)
-          }), []), FF
+            return II(), BI.NotificationProvider.subscribePopupChanges(II)
+          }), []), II
         }()) return "other";
-      if (0 === FF.length) return null;
-      if ((0, eF.q)(FF)) return "hub";
-      const LF = (0, eF.A)(FF);
-      return LF === JF.m.SETTINGS ? "settings" : LF === JF.m.SEASON_PASS && (0, vF.G)() ? "blockPass" : "other"
+      if (0 === II.length) return null;
+      if ((0, JI.m)(II)) return "hub";
+      const LI = (0, JI.u)(II);
+      return LI === vI.r.SETTINGS ? "settings" : LI === vI.r.SEASON_PASS && (0, hI.B)() ? "blockPass" : "other"
     }
-    var MF = yF(7545),
-      wF = yF(1343);
-    const aF = {
+    var zI = eI(7429),
+      dI = eI(1336);
+    const CI = {
         giftVoucher: "metaInventory:tutorialVoucher",
         xpBoost: "metaInventory:tutorialBoost",
         gameGold: "metaInventory:tutorialGold"
       },
-      RF = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
-      qF = ".PauseMenuHub .PauseMenuSettings",
-      gF = ".EverythingMenuCloseButton",
-      fF = ".AccountSettingsViewProfile",
-      tF = '[data-menu-tab="account"]',
-      XF = ".MenuBarTabsDropdown",
-      kF = "[data-meta-inventory-row]";
-    let PF = !1;
+      wI = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
+      mI = ".PauseMenuHub .PauseMenuSettings",
+      UI = ".EverythingMenuCloseButton",
+      sI = ".AccountSettingsViewProfile",
+      WI = '[data-menu-tab="account"]',
+      FI = ".MenuBarTabsDropdown",
+      lI = "[data-meta-inventory-row]";
+    let nI = !1;
 
-    function nF(FF) {
-      let LF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      for (const yF of document.querySelectorAll(FF)) {
-        const FF = yF.getBoundingClientRect(),
-          EF = FF.width > 0 && FF.height > 0 && (LF || FF.bottom > 0 && FF.right > 0 && FF.top < window.innerHeight && FF.left < window.innerWidth),
-          VF = "function" !== typeof yF.checkVisibility || yF.checkVisibility({
+    function DI(II) {
+      let LI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      for (const eI of document.querySelectorAll(II)) {
+        const II = eI.getBoundingClientRect(),
+          AI = II.width > 0 && II.height > 0 && (LI || II.bottom > 0 && II.right > 0 && II.top < window.innerHeight && II.left < window.innerWidth),
+          XI = "function" !== typeof eI.checkVisibility || eI.checkVisibility({
             opacityProperty: !0,
             visibilityProperty: !0
           });
-        if (EF && VF) return yF
+        if (AI && XI) return eI
       }
       return null
     }
 
-    function IF() {
-      var FF;
+    function OI() {
+      var II;
       const {
-        t: LF
-      } = (0, uF.H)(), {
-        userContext: yF
-      } = (0, AF.e)(), JF = (0, vF.D)(yF), {
-        pathname: GF
-      } = (0, UF.l)(), {
-        gameState: eF
-      } = (0, ZF.k)(["gameState"]), bF = QF(), [IF, DF] = (0, EF.useState)(null), [WF, KF] = (0, EF.useState)(!1), cF = (0, EF.useRef)(null), [mF, hF] = (0, EF.useState)(PF), zF = null !== (FF = null === JF || void 0 === JF ? void 0 : JF.items[JF.items.length - 1]) && void 0 !== FF ? FF : null, BF = !mF && null !== JF && !JF.tutorialSeen && null !== zF && "landingPage" === eF && GF !== MF.e && "other" !== bF;
-      (0, EF.useEffect)((() => {
-        if (DF(null), KF(!1), !BF) return;
-        let FF = 0;
-        const LF = () => {
-          const LF = function(FF) {
-            if ("blockPass" === FF) {
-              const FF = nF(gF, !0);
-              return FF && {
-                element: FF,
+        t: LI
+      } = (0, fI.C)(), {
+        userContext: eI
+      } = (0, TI.d)(), vI = (0, hI.y)(eI), {
+        pathname: cI
+      } = (0, aI.r)(), {
+        gameState: JI
+      } = (0, KI.n)(["gameState"]), BI = pI(), [OI, MI] = (0, AI.useState)(null), [NI, ZI] = (0, AI.useState)(!1), jI = (0, AI.useRef)(null), [QI, iI] = (0, AI.useState)(nI), VI = null !== (II = null === vI || void 0 === vI ? void 0 : vI.items[vI.items.length - 1]) && void 0 !== II ? II : null, EI = !QI && null !== vI && !vI.tutorialSeen && null !== VI && "landingPage" === JI && cI !== zI.c && "other" !== BI;
+      (0, AI.useEffect)((() => {
+        if (MI(null), ZI(!1), !EI) return;
+        let II = 0;
+        const LI = () => {
+          const LI = function(II) {
+            if ("blockPass" === II) {
+              const II = DI(UI, !0);
+              return II && {
+                element: II,
                 step: "blockPassExit"
               }
             }
-            if ("hub" === FF) {
-              const FF = nF(qF, !0);
-              return FF && {
-                element: FF,
+            if ("hub" === II) {
+              const II = DI(mI, !0);
+              return II && {
+                element: II,
                 step: "hubSettings"
               }
             }
-            if ("settings" === FF) {
-              var LF;
-              const FF = nF(fF, !0);
-              if (FF) return {
-                element: FF,
+            if ("settings" === II) {
+              var LI;
+              const II = DI(sI, !0);
+              if (II) return {
+                element: II,
                 step: "viewProfile"
               };
-              const yF = null !== (LF = nF(tF, !0)) && void 0 !== LF ? LF : nF(XF, !0);
-              return yF && {
-                element: yF,
+              const eI = null !== (LI = DI(WI, !0)) && void 0 !== LI ? LI : DI(FI, !0);
+              return eI && {
+                element: eI,
                 step: "accountTab"
               }
             }
-            const yF = nF(kF, !0);
-            if (yF) return {
-              element: yF,
+            const eI = DI(lI, !0);
+            if (eI) return {
+              element: eI,
               step: "row"
             };
-            const EF = nF(RF);
-            return EF && {
-              element: EF,
+            const AI = DI(wI);
+            return AI && {
+              element: AI,
               step: "opener"
             }
-          }(bF);
-          DF((FF => null !== FF && null !== LF && FF.element === LF.element && FF.step === LF.step ? FF : LF)), FF++, null === LF && FF >= 6 && KF(!0)
+          }(BI);
+          MI((II => null !== II && null !== LI && II.element === LI.element && II.step === LI.step ? II : LI)), II++, null === LI && II >= 6 && ZI(!0)
         };
-        LF();
-        const yF = setInterval(LF, 500);
+        LI();
+        const eI = setInterval(LI, 500);
         return () => {
-          clearInterval(yF)
+          clearInterval(eI)
         }
-      }), [BF, bF, GF]);
-      const oF = BF && null !== zF && (null !== IF || null === IF && WF && null === bF),
-        sF = null === IF || "row" === IF.step,
-        SF = sF ? () => {
-          (0, vF.l)(yF, !0)
+      }), [EI, BI, cI]);
+      const xI = EI && null !== VI && (null !== OI || null === OI && NI && null === BI),
+        YI = null === OI || "row" === OI.step,
+        rI = YI ? () => {
+          (0, hI.j)(eI, !0)
         } : () => {
-          PF = !0, hF(!0)
+          nI = !0, iI(!0)
         },
-        lF = null !== IF && "blockPassExit" === IF.step;
-      if ((0, pF.s)("popup", cF, SF, oF && !lF), !oF) return null;
-      let OF;
-      OF = null === IF ? `${LF(aF[zF.kind])} ${LF("metaInventory:tutorialWhere")}` : "opener" === IF.step ? `${LF(aF[zF.kind])} ${LF("metaInventory:tutorialOpener")}` : "blockPassExit" === IF.step ? `${LF(aF.xpBoost)} ${LF("metaInventory:tutorialOpener")}` : "hubSettings" === IF.step ? LF("metaInventory:tutorialOpener") : "accountTab" === IF.step ? LF("metaInventory:tutorialAccount") : "viewProfile" === IF.step ? LF("metaInventory:tutorialViewProfile") : LF("metaInventory:tutorialRow");
-      const jF = (0, wF.jsxs)(wF.Fragment, {
-        children: [(0, wF.jsxs)("div", {
+        RI = null !== OI && "blockPassExit" === OI.step;
+      if ((0, SI.r)("popup", jI, rI, xI && !RI), !xI) return null;
+      let qI;
+      qI = null === OI ? `${LI(CI[VI.kind])} ${LI("metaInventory:tutorialWhere")}` : "opener" === OI.step ? `${LI(CI[VI.kind])} ${LI("metaInventory:tutorialOpener")}` : "blockPassExit" === OI.step ? `${LI(CI.xpBoost)} ${LI("metaInventory:tutorialOpener")}` : "hubSettings" === OI.step ? LI("metaInventory:tutorialOpener") : "accountTab" === OI.step ? LI("metaInventory:tutorialAccount") : "viewProfile" === OI.step ? LI("metaInventory:tutorialViewProfile") : LI("metaInventory:tutorialRow");
+      const tI = (0, dI.jsxs)(dI.Fragment, {
+        children: [(0, dI.jsxs)("div", {
           className: "TutorialStepText MetaInventoryTutorialText",
-          children: [null !== IF && (0, wF.jsx)(CF.e, {}), (0, wF.jsx)("span", {
-            children: OF
+          children: [null !== OI && (0, dI.jsx)(HI.d, {}), (0, dI.jsx)("span", {
+            children: qI
           })]
-        }), (0, wF.jsx)("div", {
+        }), (0, dI.jsx)("div", {
           className: "TutorialStepButtons",
-          children: (0, wF.jsx)(HF.e, {
+          children: (0, dI.jsx)(GI.g, {
             className: "TutorialStepButton",
             padDefaultFocus: !0,
-            onClick: SF,
-            children: LF(sF ? "tutorial:done" : "metaInventory:later")
+            onClick: rI,
+            children: LI(YI ? "tutorial:done" : "metaInventory:later")
           })
         })]
       });
-      return null === IF ? (0, VF.createPortal)((0, wF.jsx)("div", {
+      return null === OI ? (0, XI.createPortal)((0, dI.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, wF.jsxs)("div", {
-          ref: cF,
+        children: (0, dI.jsxs)("div", {
+          ref: jI,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: [(0, wF.jsx)(CF.e, {
+          children: [(0, dI.jsx)(HI.d, {
             className: "MetaInventoryTutorialIcon"
-          }), jF]
+          }), tI]
         })
-      }), (0, NF.l)()) : (0, wF.jsx)(rF.g, {
-        target: IF.element,
-        placement: "row" === IF.step ? "top" : "accountTab" === IF.step ? "bottom-start" : "bottom",
-        boxRef: cF,
-        spotlight: !lF,
-        children: jF
+      }), (0, uI.h)()) : (0, dI.jsx)(yI.i, {
+        target: OI.element,
+        placement: "row" === OI.step ? "top" : "accountTab" === OI.step ? "bottom-start" : "bottom",
+        boxRef: jI,
+        spotlight: !RI,
+        children: tI
       })
     }
   },
-  39043: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => qF,
-      g: () => aF,
-      i: () => RF,
-      k: () => JF
+  38957: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => mI,
+      i: () => CI,
+      m: () => wI,
+      o: () => vI
     });
-    var EF = yF(1302),
-      VF = yF.n(EF),
-      UF = yF(70),
-      ZF = yF(87),
-      pF = yF(1808),
-      uF = yF(1936),
-      HF = yF(1803),
-      NF = yF(1563),
-      rF = yF(1469),
-      AF = yF(39047),
-      CF = yF(1343);
+    var AI = eI(1309),
+      XI = eI.n(AI),
+      aI = eI(73),
+      KI = eI(97),
+      SI = eI(1750),
+      fI = eI(1853),
+      GI = eI(1745),
+      uI = eI(1543),
+      yI = eI(1438),
+      TI = eI(38961),
+      HI = eI(1336);
 
-    function JF(FF) {
-      const [LF, yF] = (0, UF.useState)((() => (0, AF.m)(FF)));
-      return (0, UF.useEffect)((() => (yF((0, AF.m)(FF)), (0, AF.I)((() => {
-        yF((0, AF.m)(FF))
-      })))), [FF]), LF
+    function vI(II) {
+      const [LI, eI] = (0, aI.useState)((() => (0, TI.m)(II)));
+      return (0, aI.useEffect)((() => (eI((0, TI.m)(II)), (0, TI.F)((() => {
+        eI((0, TI.m)(II))
+      })))), [II]), LI
     }
 
-    function GF(FF, LF) {
-      "function" === typeof FF ? FF(LF) : FF && (FF.current = LF)
+    function cI(II, LI) {
+      "function" === typeof II ? II(LI) : II && (II.current = LI)
     }
 
-    function eF(FF) {
+    function JI(II) {
       let {
-        tutorial: LF,
-        step: yF,
-        enabled: EF = !0
-      } = FF;
-      const VF = JF(LF);
-      return EF && VF === yF
+        tutorial: LI,
+        step: eI,
+        enabled: AI = !0
+      } = II;
+      const XI = vI(LI);
+      return AI && XI === eI
     }
 
-    function bF(FF, LF) {
-      const yF = (0, AF.o)(FF),
-        EF = yF.indexOf(LF);
-      return !yF.slice(EF + 1).some((LF => (0, AF.v)(FF, LF)))
+    function BI(II, LI) {
+      const eI = (0, TI.o)(II),
+        AI = eI.indexOf(LI);
+      return !eI.slice(AI + 1).some((LI => (0, TI.t)(II, LI)))
     }
 
-    function vF(FF, LF, yF, EF) {
+    function hI(II, LI, eI, AI) {
       let {
-        tutorial: VF,
-        step: UF,
-        waitForClick: ZF = !1,
-        onPrevious: pF
-      } = FF;
-      const uF = LF && (0, AF.s)(VF, UF),
-        HF = LF && !bF(VF, UF),
-        rF = ZF ? EF : yF;
-      let CF = null;
-      uF ? CF = () => {
-        null === pF || void 0 === pF || pF(), (0, AF.q)(VF, UF)
-      } : HF && (CF = () => {
-        (0, AF.k)(VF)
-      }), (0, NF.p)("popup", null !== rF && void 0 !== rF ? rF : yF, CF, LF && null !== rF, null, uF ? void 0 : "controller:menusSkipTutorial")
+        tutorial: XI,
+        step: aI,
+        waitForClick: KI = !1,
+        onPrevious: SI
+      } = II;
+      const fI = LI && (0, TI.r)(XI, aI),
+        GI = LI && !BI(XI, aI),
+        yI = KI ? AI : eI;
+      let HI = null;
+      fI ? HI = () => {
+        null === SI || void 0 === SI || SI(), (0, TI.p)(XI, aI)
+      } : GI && (HI = () => {
+        (0, TI.l)(XI)
+      }), (0, uI.p)("popup", null !== yI && void 0 !== yI ? yI : eI, HI, LI && null !== yI, null, fI ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function QF(FF) {
+    function pI(II) {
       let {
-        tutorial: LF,
-        step: yF,
-        text: EF,
-        waitForClick: VF = !1,
-        onPrevious: UF
-      } = FF;
+        tutorial: LI,
+        step: eI,
+        text: AI,
+        waitForClick: XI = !1,
+        onPrevious: aI
+      } = II;
       const {
-        t: ZF
-      } = (0, rF.H)(), pF = bF(LF, yF);
-      return (0, CF.jsxs)(CF.Fragment, {
-        children: [(0, CF.jsx)("div", {
+        t: KI
+      } = (0, yI.C)(), SI = BI(LI, eI);
+      return (0, HI.jsxs)(HI.Fragment, {
+        children: [(0, HI.jsx)("div", {
           className: "TutorialStepText",
-          children: EF
-        }), (0, CF.jsxs)("div", {
+          children: AI
+        }), (0, HI.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, AF.s)(LF, yF) && (0, CF.jsx)(uF.e, {
+          children: [(0, TI.r)(LI, eI) && (0, HI.jsx)(fI.g, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === UF || void 0 === UF || UF(), (0, AF.q)(LF, yF)
+              null === aI || void 0 === aI || aI(), (0, TI.p)(LI, eI)
             },
-            children: ZF("tutorial:back")
-          }), !VF && (0, CF.jsx)(uF.d, {
+            children: KI("tutorial:back")
+          }), !XI && (0, HI.jsx)(fI.f, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, AF.d)(yF)
+              (0, TI.f)(eI)
             },
             padDefaultFocus: !0,
-            children: ZF(pF ? "tutorial:done" : "tutorial:next")
-          }), !pF && (0, CF.jsx)(uF.e, {
+            children: KI(SI ? "tutorial:done" : "tutorial:next")
+          }), !SI && (0, HI.jsx)(fI.g, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, AF.k)(LF)
+              (0, TI.l)(LI)
             },
-            children: ZF("tutorial:skip")
+            children: KI("tutorial:skip")
           })]
         })]
       })
     }
-    const MF = 6;
+    const zI = 6;
 
-    function wF(FF) {
+    function dI(II) {
       let {
-        rect: LF,
-        margin: yF
-      } = FF;
-      const EF = Math.max(0, LF.top - yF),
-        VF = LF.bottom + yF,
-        UF = Math.max(0, LF.left - yF),
-        ZF = LF.right + yF;
-      return (0, CF.jsxs)(CF.Fragment, {
-        children: [(0, CF.jsx)("div", {
+        rect: LI,
+        margin: eI
+      } = II;
+      const AI = Math.max(0, LI.top - eI),
+        XI = LI.bottom + eI,
+        aI = Math.max(0, LI.left - eI),
+        KI = LI.right + eI;
+      return (0, HI.jsxs)(HI.Fragment, {
+        children: [(0, HI.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: EF
+            height: AI
           }
-        }), (0, CF.jsx)("div", {
+        }), (0, HI.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: VF,
+            top: XI,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, CF.jsx)("div", {
+        }), (0, HI.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: EF,
+            top: AI,
             left: 0,
-            width: UF,
-            height: VF - EF
+            width: aI,
+            height: XI - AI
           }
-        }), (0, CF.jsx)("div", {
+        }), (0, HI.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: EF,
-            left: ZF,
+            top: AI,
+            left: KI,
             right: 0,
-            height: VF - EF
+            height: XI - AI
           }
         })]
       })
     }
 
-    function aF(FF) {
+    function CI(II) {
       let {
-        target: LF,
-        placement: yF,
-        boxRef: EF,
-        className: uF,
-        spotlight: NF = !0,
-        spotlightMargin: rF = MF,
-        children: AF
-      } = FF;
+        target: LI,
+        placement: eI,
+        boxRef: AI,
+        className: fI,
+        spotlight: uI = !0,
+        spotlightMargin: yI = zI,
+        children: TI
+      } = II;
       const {
-        getArrowProps: JF,
-        getTooltipProps: GF,
-        setTooltipRef: eF,
-        setTriggerRef: bF,
-        update: vF
-      } = (0, pF.e)({
-        placement: yF,
+        getArrowProps: vI,
+        getTooltipProps: cI,
+        setTooltipRef: JI,
+        setTriggerRef: BI,
+        update: hI
+      } = (0, SI.e)({
+        placement: eI,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, rF]
+        offset: [0, yI]
       });
-      (0, UF.useLayoutEffect)((() => {
-        bF(LF)
-      }), [LF, bF]);
-      const QF = function(FF, LF) {
-        const [yF, EF] = (0, UF.useState)(null);
-        return (0, UF.useEffect)((() => {
-          if (!LF || !FF) return void EF(null);
-          let yF = 0,
-            VF = null;
-          const UF = () => {
-            const LF = FF.getBoundingClientRect();
-            VF && LF.left === VF.left && LF.top === VF.top && LF.width === VF.width && LF.height === VF.height || (VF = LF, EF(LF)), yF = requestAnimationFrame(UF)
+      (0, aI.useLayoutEffect)((() => {
+        BI(LI)
+      }), [LI, BI]);
+      const pI = function(II, LI) {
+        const [eI, AI] = (0, aI.useState)(null);
+        return (0, aI.useEffect)((() => {
+          if (!LI || !II) return void AI(null);
+          let eI = 0,
+            XI = null;
+          const aI = () => {
+            const LI = II.getBoundingClientRect();
+            XI && LI.left === XI.left && LI.top === XI.top && LI.width === XI.width && LI.height === XI.height || (XI = LI, AI(LI)), eI = requestAnimationFrame(aI)
           };
-          return UF(), () => {
-            cancelAnimationFrame(yF)
+          return aI(), () => {
+            cancelAnimationFrame(eI)
           }
-        }), [FF, LF]), yF
-      }(LF, NF);
-      (0, UF.useEffect)((() => {
-        null === vF || void 0 === vF || vF()
-      }), [QF, vF]), (0, UF.useEffect)((() => {
-        if (NF || !LF || !vF) return;
-        const FF = new ResizeObserver((() => {
-          vF()
+        }), [II, LI]), eI
+      }(LI, uI);
+      (0, aI.useEffect)((() => {
+        null === hI || void 0 === hI || hI()
+      }), [pI, hI]), (0, aI.useEffect)((() => {
+        if (uI || !LI || !hI) return;
+        const II = new ResizeObserver((() => {
+          hI()
         }));
-        return FF.observe(LF), LF.parentElement && FF.observe(LF.parentElement), () => {
-          FF.disconnect()
+        return II.observe(LI), LI.parentElement && II.observe(LI.parentElement), () => {
+          II.disconnect()
         }
-      }), [LF, NF, vF]), (0, UF.useEffect)((() => {
-        NF && (null === LF || void 0 === LF || LF.scrollIntoView({
+      }), [LI, uI, hI]), (0, aI.useEffect)((() => {
+        uI && (null === LI || void 0 === LI || LI.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [LF, NF]);
-      const aF = (0, UF.useCallback)((FF => {
-        eF(FF), EF && (EF.current = FF)
-      }), [eF, EF]);
-      return (0, ZF.createPortal)((0, CF.jsxs)(CF.Fragment, {
-        children: [QF && (0, CF.jsx)(wF, {
-          rect: QF,
-          margin: rF
-        }), (0, CF.jsxs)("div", {
-          ref: aF,
-          ...GF({
-            className: VF()("tooltip-container SmallTextLight TutorialStep", uF)
+      }), [LI, uI]);
+      const CI = (0, aI.useCallback)((II => {
+        JI(II), AI && (AI.current = II)
+      }), [JI, AI]);
+      return (0, KI.createPortal)((0, HI.jsxs)(HI.Fragment, {
+        children: [pI && (0, HI.jsx)(dI, {
+          rect: pI,
+          margin: yI
+        }), (0, HI.jsxs)("div", {
+          ref: CI,
+          ...cI({
+            className: XI()("tooltip-container SmallTextLight TutorialStep", fI)
           }),
-          children: [AF, (0, CF.jsx)("div", {
-            ...JF({
+          children: [TI, (0, HI.jsx)("div", {
+            ...vI({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, HF.l)())
+      }), (0, GI.h)())
     }
-    const RF = (0, UF.forwardRef)((function(FF, LF) {
+    const wI = (0, aI.forwardRef)((function(II, LI) {
       let {
-        placement: yF = "right",
-        children: EF,
-        ...VF
-      } = FF;
-      const ZF = eF(VF),
-        pF = (0, UF.useRef)(null),
-        uF = (0, UF.useRef)(null);
-      vF(VF, ZF, pF, uF);
-      const [HF, NF] = (0, UF.useState)(null), rF = EF.ref, AF = (0, UF.useCallback)((FF => {
-        uF.current = FF, NF(FF), GF(LF, FF), GF(rF, FF)
-      }), [LF, rF]);
-      return (0, CF.jsxs)(CF.Fragment, {
-        children: [(0, UF.cloneElement)(EF, {
-          ref: AF
-        }), ZF && (0, CF.jsx)(aF, {
-          target: HF,
-          placement: yF,
-          boxRef: pF,
-          children: (0, CF.jsx)(QF, {
-            ...VF
+        placement: eI = "right",
+        children: AI,
+        ...XI
+      } = II;
+      const KI = JI(XI),
+        SI = (0, aI.useRef)(null),
+        fI = (0, aI.useRef)(null);
+      hI(XI, KI, SI, fI);
+      const [GI, uI] = (0, aI.useState)(null), yI = AI.ref, TI = (0, aI.useCallback)((II => {
+        fI.current = II, uI(II), cI(LI, II), cI(yI, II)
+      }), [LI, yI]);
+      return (0, HI.jsxs)(HI.Fragment, {
+        children: [(0, aI.cloneElement)(AI, {
+          ref: TI
+        }), KI && (0, HI.jsx)(CI, {
+          target: GI,
+          placement: eI,
+          boxRef: SI,
+          children: (0, HI.jsx)(pI, {
+            ...XI
           })
         })]
       })
     }));
 
-    function qF(FF) {
-      const LF = eF(FF),
-        yF = (0, UF.useRef)(null);
-      return vF(FF, LF, yF, null), LF ? (0, ZF.createPortal)((0, CF.jsx)("div", {
+    function mI(II) {
+      const LI = JI(II),
+        eI = (0, aI.useRef)(null);
+      return hI(II, LI, eI, null), LI ? (0, KI.createPortal)((0, HI.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, CF.jsx)("div", {
-          ref: yF,
+        children: (0, HI.jsx)("div", {
+          ref: eI,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, CF.jsx)(QF, {
-            ...FF
+          children: (0, HI.jsx)(pI, {
+            ...II
           })
         })
-      }), (0, HF.l)()) : null
+      }), (0, GI.h)()) : null
     }
   },
-  12757: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => CF,
-      f: () => AF,
-      j: () => VF.l,
-      l: () => VF.m,
-      p: () => VF.n,
-      s: () => VF.p
+  12596: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => HI,
+      h: () => TI,
+      k: () => XI.k,
+      n: () => XI.l,
+      p: () => XI.o,
+      r: () => XI.p
     });
-    var EF = yF(3175),
-      VF = yF(1563);
-    const UF = FF => {
-        const LF = [];
-        let yF = FF;
-        for (; yF && yF !== document.body;) {
-          const FF = getComputedStyle(yF).zIndex;
-          "auto" !== FF && LF.push(Number(FF) || 0), yF = yF.parentElement
+    var AI = eI(3084),
+      XI = eI(1543);
+    const aI = II => {
+        const LI = [];
+        let eI = II;
+        for (; eI && eI !== document.body;) {
+          const II = getComputedStyle(eI).zIndex;
+          "auto" !== II && LI.push(Number(II) || 0), eI = eI.parentElement
         }
-        return LF.reverse()
+        return LI.reverse()
       },
-      ZF = (FF, LF) => {
-        const yF = ((FF, LF) => {
-          const yF = Math.max(FF.length, LF.length);
-          for (let UF = 0; UF < yF; UF++) {
-            var EF, VF;
-            const yF = (null !== (EF = FF[UF]) && void 0 !== EF ? EF : 0) - (null !== (VF = LF[UF]) && void 0 !== VF ? VF : 0);
-            if (0 !== yF) return yF
+      KI = (II, LI) => {
+        const eI = ((II, LI) => {
+          const eI = Math.max(II.length, LI.length);
+          for (let aI = 0; aI < eI; aI++) {
+            var AI, XI;
+            const eI = (null !== (AI = II[aI]) && void 0 !== AI ? AI : 0) - (null !== (XI = LI[aI]) && void 0 !== XI ? XI : 0);
+            if (0 !== eI) return eI
           }
           return 0
-        })(UF(FF), UF(LF));
-        if (0 !== yF) return yF > 0;
-        if (FF.contains(LF)) return !1;
-        if (LF.contains(FF)) return !0;
-        const EF = FF.compareDocumentPosition(LF);
-        return !!(EF & Node.DOCUMENT_POSITION_PRECEDING) || !(EF & Node.DOCUMENT_POSITION_FOLLOWING) && null
+        })(aI(II), aI(LI));
+        if (0 !== eI) return eI > 0;
+        if (II.contains(LI)) return !1;
+        if (LI.contains(II)) return !0;
+        const AI = II.compareDocumentPosition(LI);
+        return !!(AI & Node.DOCUMENT_POSITION_PRECEDING) || !(AI & Node.DOCUMENT_POSITION_FOLLOWING) && null
       },
-      pF = (FF, LF) => {
-        var yF;
-        return null !== (yF = ZF(FF.root, LF.root)) && void 0 !== yF ? yF : FF.order > LF.order
+      SI = (II, LI) => {
+        var eI;
+        return null !== (eI = KI(II.root, LI.root)) && void 0 !== eI ? eI : II.order > LI.order
       },
-      uF = (FF, LF) => LF.some((LF => !LF.contains(FF) && !FF.contains(LF) && !0 === ZF(LF, FF)));
-    let HF = null,
-      NF = null,
-      rF = -1;
-    const AF = () => {
-        var FF;
-        const LF = null === (FF = document.timeline) || void 0 === FF ? void 0 : FF.currentTime,
-          yF = "number" === typeof LF ? LF : null;
-        if (null !== yF && yF === NF && rF === (0, VF.d)()) return HF;
-        let UF = null;
-        const ZF = [],
-          AF = [...document.querySelectorAll("[data-pad-covers]")].filter(EF.m);
-        for (const HF of (0, VF.f)()) {
-          const FF = HF.getRoot(),
-            LF = !!FF && (0, EF.m)(FF) && !uF(FF, AF);
-          if (HF.shown && !LF && ZF.push(HF), HF.shown = LF, !FF || !LF) continue;
-          const yF = {
-            layer: HF,
-            root: FF,
-            order: HF.order
+      fI = (II, LI) => LI.some((LI => !LI.contains(II) && !II.contains(LI) && !0 === KI(LI, II)));
+    let GI = null,
+      uI = null,
+      yI = -1;
+    const TI = () => {
+        var II;
+        const LI = null === (II = document.timeline) || void 0 === II ? void 0 : II.currentTime,
+          eI = "number" === typeof LI ? LI : null;
+        if (null !== eI && eI === uI && yI === (0, XI.b)()) return GI;
+        let aI = null;
+        const KI = [],
+          TI = [...document.querySelectorAll("[data-pad-covers]")].filter(AI.j);
+        for (const GI of (0, XI.e)()) {
+          const II = GI.getRoot(),
+            LI = !!II && (0, AI.j)(II) && !fI(II, TI);
+          if (GI.shown && !LI && KI.push(GI), GI.shown = LI, !II || !LI) continue;
+          const eI = {
+            layer: GI,
+            root: II,
+            order: GI.order
           };
-          UF && !pF(yF, UF) || (UF = yF)
+          aI && !SI(eI, aI) || (aI = eI)
         }
-        HF = UF, NF = yF, rF = (0, VF.d)();
-        for (const EF of ZF)(0, VF.j)(EF);
-        return HF
+        GI = aI, uI = eI, yI = (0, XI.b)();
+        for (const AI of KI)(0, XI.g)(AI);
+        return GI
       },
-      CF = () => {
-        const FF = AF();
-        return !(null === FF || void 0 === FF || !FF.layer.close) && (FF.layer.close(), NF = null, !0)
+      HI = () => {
+        const II = TI();
+        return !(null === II || void 0 === II || !II.layer.close) && (II.layer.close(), uI = null, !0)
       }
   },
-  39047: (FF, LF, yF) => {
-    yF.d(LF, {
-      A: () => cF,
-      E: () => DF,
-      I: () => mF,
-      c: () => uF,
-      d: () => XF,
-      h: () => pF,
-      k: () => IF,
-      m: () => fF,
-      o: () => aF,
-      q: () => nF,
-      s: () => PF,
-      v: () => gF,
-      w: () => WF,
-      z: () => KF
+  38961: (II, LI, eI) => {
+    eI.d(LI, {
+      A: () => ZI,
+      B: () => jI,
+      E: () => MI,
+      F: () => QI,
+      b: () => fI,
+      f: () => FI,
+      h: () => SI,
+      l: () => OI,
+      m: () => sI,
+      o: () => CI,
+      p: () => DI,
+      r: () => nI,
+      t: () => UI,
+      w: () => NI
     });
-    var EF = yF(36);
-    const VF = {
+    var AI = eI(42);
+    const XI = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      UF = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      ZF = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      pF = UF.filter((FF => "docsButton" !== FF)),
-      uF = ZF.filter((FF => "aiHelperButton" !== FF)),
-      HF = "codeEditorTutorials",
-      NF = {
+      aI = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      KI = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      SI = aI.filter((II => "docsButton" !== II)),
+      fI = KI.filter((II => "aiHelperButton" !== II)),
+      GI = "codeEditorTutorials",
+      uI = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      rF = {
+      yI = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let AF = null,
-      CF = null;
-    const JF = new Set,
-      GF = new Set;
-    let eF = null;
-    const bF = new Set,
-      vF = new Set;
+    let TI = null,
+      HI = null;
+    const vI = new Set,
+      cI = new Set;
+    let JI = null;
+    const BI = new Set,
+      hI = new Set;
 
-    function QF() {
-      vF.forEach((FF => {
-        FF()
+    function pI() {
+      hI.forEach((II => {
+        II()
       }))
     }
 
-    function MF() {
-      if (!AF) {
-        const FF = EF.g.getItem(HF);
-        AF = {
+    function zI() {
+      if (!TI) {
+        const II = AI.g.getItem(GI);
+        TI = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof FF && null !== FF ? FF : {}
+          ..."object" === typeof II && null !== II ? II : {}
         }
       }
-      return AF
+      return TI
     }
 
-    function wF(FF) {
-      const LF = MF();
-      LF[FF] || (AF = {
-        ...LF,
-        [FF]: !0
-      }, EF.g.setItem(HF, AF))
+    function dI(II) {
+      const LI = zI();
+      LI[II] || (TI = {
+        ...LI,
+        [II]: !0
+      }, AI.g.setItem(GI, TI))
     }
 
-    function aF(FF) {
-      return "docsOverview" === FF ? UF : "aiHelperOverview" === FF ? ZF : CF ? VF[CF] : []
+    function CI(II) {
+      return "docsOverview" === II ? aI : "aiHelperOverview" === II ? KI : HI ? XI[HI] : []
     }
 
-    function RF(FF) {
-      return ("worldCodeButton" !== FF || !MF().worldCodeIntroShown) && !bF.has(FF)
+    function wI(II) {
+      return ("worldCodeButton" !== II || !zI().worldCodeIntroShown) && !BI.has(II)
     }
 
-    function qF(FF) {
-      var LF;
-      return (null === (LF = eF) || void 0 === LF ? void 0 : LF.name) === FF ? eF.stepsDone : JF
+    function mI(II) {
+      var LI;
+      return (null === (LI = JI) || void 0 === LI ? void 0 : LI.name) === II ? JI.stepsDone : vI
     }
 
-    function gF(FF, LF) {
-      if (! function(FF) {
-          return eF ? eF.name === FF : "welcome" === FF
-        }(FF) || !RF(LF) || qF(FF).has(LF)) return !1;
-      if (eF) return !0;
-      const yF = NF[LF];
-      return yF ? !MF()[yF] || GF.has(LF) : !MF()[rF[FF]]
+    function UI(II, LI) {
+      if (! function(II) {
+          return JI ? JI.name === II : "welcome" === II
+        }(II) || !wI(LI) || mI(II).has(LI)) return !1;
+      if (JI) return !0;
+      const eI = uI[LI];
+      return eI ? !zI()[eI] || cI.has(LI) : !zI()[yI[II]]
     }
 
-    function fF(FF) {
-      var LF;
-      return null !== (LF = aF(FF).find((LF => gF(FF, LF)))) && void 0 !== LF ? LF : null
+    function sI(II) {
+      var LI;
+      return null !== (LI = CI(II).find((LI => UI(II, LI)))) && void 0 !== LI ? LI : null
     }
 
-    function tF(FF) {
-      var LF;
-      wF(rF[FF]), (null === (LF = eF) || void 0 === LF ? void 0 : LF.name) === FF && (eF = null)
+    function WI(II) {
+      var LI;
+      dI(yI[II]), (null === (LI = JI) || void 0 === LI ? void 0 : LI.name) === II && (JI = null)
     }
 
-    function XF(FF) {
-      const LF = (eF ? [eF.name] : ["welcome", "docsOverview"]).find((LF => fF(LF) === FF));
-      if (!LF) return;
-      qF(LF).add(FF);
-      const yF = NF[FF];
-      yF && (wF(yF), eF || GF.add(FF)), null === fF(LF) && tF(LF), QF()
+    function FI(II) {
+      const LI = (JI ? [JI.name] : ["welcome", "docsOverview"]).find((LI => sI(LI) === II));
+      if (!LI) return;
+      mI(LI).add(II);
+      const eI = uI[II];
+      eI && (dI(eI), JI || cI.add(II)), null === sI(LI) && WI(LI), pI()
     }
 
-    function kF(FF, LF) {
-      const yF = aF(FF),
-        EF = qF(FF);
-      for (let VF = yF.indexOf(LF) - 1; VF >= 0; VF--)
-        if (EF.has(yF[VF]) && RF(yF[VF])) return yF[VF];
+    function lI(II, LI) {
+      const eI = CI(II),
+        AI = mI(II);
+      for (let XI = eI.indexOf(LI) - 1; XI >= 0; XI--)
+        if (AI.has(eI[XI]) && wI(eI[XI])) return eI[XI];
       return null
     }
 
-    function PF(FF, LF) {
-      return null !== kF(FF, LF)
+    function nI(II, LI) {
+      return null !== lI(II, LI)
     }
 
-    function nF(FF, LF) {
-      const yF = kF(FF, LF);
-      yF && (qF(FF).delete(yF), QF())
+    function DI(II, LI) {
+      const eI = lI(II, LI);
+      eI && (mI(II).delete(eI), pI())
     }
 
-    function IF(FF) {
-      tF(FF), "welcome" === FF && aF("welcome").forEach((FF => {
-        const LF = NF[FF];
-        LF && wF(LF)
-      })), QF()
+    function OI(II) {
+      WI(II), "welcome" === II && CI("welcome").forEach((II => {
+        const LI = uI[II];
+        LI && dI(LI)
+      })), pI()
     }
 
-    function DF(FF) {
-      eF = {
-        name: FF,
+    function MI(II) {
+      JI = {
+        name: II,
         stepsDone: new Set
-      }, QF()
+      }, pI()
     }
 
-    function WF() {
-      (eF || 0 !== JF.size || 0 !== GF.size) && (eF = null, JF.clear(), GF.clear(), QF())
+    function NI() {
+      (JI || 0 !== vI.size || 0 !== cI.size) && (JI = null, vI.clear(), cI.clear(), pI())
     }
 
-    function KF(FF, LF) {
-      const yF = LF ? FF : CF === FF ? null : CF;
-      yF !== CF && (CF = yF, QF())
+    function ZI(II, LI) {
+      const eI = LI ? II : HI === II ? null : HI;
+      eI !== HI && (HI = eI, pI())
     }
 
-    function cF(FF, LF) {
-      bF.has(FF) === LF && (LF ? bF.delete(FF) : bF.add(FF), QF())
+    function jI(II, LI) {
+      BI.has(II) === LI && (LI ? BI.delete(II) : BI.add(II), pI())
     }
 
-    function mF(FF) {
-      return vF.add(FF), () => {
-        vF.delete(FF)
+    function QI(II) {
+      return hI.add(II), () => {
+        hI.delete(II)
       }
     }
   },
-  9915: () => {}
+  9736: () => {}
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

@@ -1,146 +1,146 @@
 export const id = 315;
 export const ids = [315];
 export const modules = {
-  42083: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      getPlayerAchievementsRequest: () => wF,
-      invalidatePlayerAchievements: () => GF,
-      prefetchPlayerAchievements: () => aF,
-      usePlayerAchievements: () => RF
+  41975: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      getPlayerAchievementsRequest: () => dI,
+      invalidatePlayerAchievements: () => cI,
+      prefetchPlayerAchievements: () => CI,
+      usePlayerAchievements: () => wI
     });
-    var EF = yF(70),
-      VF = yF(2218),
-      UF = yF.n(VF),
-      ZF = yF(683),
-      pF = yF(698),
-      uF = yF(2426),
-      HF = yF(1984),
-      NF = yF(2235),
-      rF = yF(2232),
-      AF = yF(1374);
-    const CF = new(UF())({
+    var AI = eI(73),
+      XI = eI(2145),
+      aI = eI.n(XI),
+      KI = eI(707),
+      SI = eI(725),
+      fI = eI(2337),
+      GI = eI(1905),
+      uI = eI(2156),
+      yI = eI(2151),
+      TI = eI(1367);
+    const HI = new(aI())({
         ttl: 6e4,
         max: 100
       }),
-      JF = new Set;
+      vI = new Set;
 
-    function GF() {
-      CF.clear();
-      for (const FF of JF) FF()
+    function cI() {
+      HI.clear();
+      for (const II of vI) II()
     }
 
-    function eF(FF) {
-      var LF, yF, EF;
-      return `${null!==(LF=FF.playerUrlId)&&void 0!==LF?LF:""}|${null!==(yF=FF.playerLowerCaseName)&&void 0!==yF?yF:""}|${null!==(EF=FF.achScope)&&void 0!==EF?EF:""}|${!0===FF.achAll}`
+    function JI(II) {
+      var LI, eI, AI;
+      return `${null!==(LI=II.playerUrlId)&&void 0!==LI?LI:""}|${null!==(eI=II.playerLowerCaseName)&&void 0!==eI?eI:""}|${null!==(AI=II.achScope)&&void 0!==AI?AI:""}|${!0===II.achAll}`
     }
-    const bF = new Set([420, 435]),
-      vF = new WeakSet;
-    const QF = 1500;
+    const BI = new Set([420, 435]),
+      hI = new WeakSet;
+    const pI = 1500;
 
-    function MF(FF, LF) {
-      const yF = eF(LF),
-        EF = CF.get(yF);
-      if ((null === EF || void 0 === EF ? void 0 : EF.userContext) === FF) return EF.response;
-      const VF = async function(FF, LF) {
+    function zI(II, LI) {
+      const eI = JI(LI),
+        AI = HI.get(eI);
+      if ((null === AI || void 0 === AI ? void 0 : AI.userContext) === II) return AI.response;
+      const XI = async function(II, LI) {
         try {
-          return await FF()
-        } catch (EF) {
-          var yF;
-          if (!(EF instanceof ZF.d) || 429 !== EF.httpCode) throw EF;
-          if (await (0, pF.M)((0, NF.g)(Math.max(QF, null !== (yF = EF.retryAfterMs) && void 0 !== yF ? yF : 0))), !LF()) throw vF.add(EF), EF;
-          return FF()
+          return await II()
+        } catch (AI) {
+          var eI;
+          if (!(AI instanceof KI.d) || 429 !== AI.httpCode) throw AI;
+          if (await (0, SI.L)((0, uI.k)(Math.max(pI, null !== (eI = AI.retryAfterMs) && void 0 !== eI ? eI : 0))), !LI()) throw hI.add(AI), AI;
+          return II()
         }
-      }((() => HF.b.makeSocialApiRequest("/social/get-player-achievements", FF, LF)), (() => {
-        var FF;
-        return (null === (FF = CF.get(yF)) || void 0 === FF ? void 0 : FF.response) === VF
-      })).then((FF => function(FF) {
-        var LF, yF;
-        return null === FF.achView ? FF : {
-          ...FF,
-          achReleasedScopes: null !== (LF = FF.achReleasedScopes) && void 0 !== LF ? LF : [],
-          achOwnAll: null !== (yF = FF.achOwnAll) && void 0 !== yF ? yF : null
+      }((() => GI.b.makeSocialApiRequest("/social/get-player-achievements", II, LI)), (() => {
+        var II;
+        return (null === (II = HI.get(eI)) || void 0 === II ? void 0 : II.response) === XI
+      })).then((II => function(II) {
+        var LI, eI;
+        return null === II.achView ? II : {
+          ...II,
+          achReleasedScopes: null !== (LI = II.achReleasedScopes) && void 0 !== LI ? LI : [],
+          achOwnAll: null !== (eI = II.achOwnAll) && void 0 !== eI ? eI : null
         }
-      }(FF)));
-      return CF.set(yF, {
-        userContext: FF,
-        response: VF
-      }), VF.catch((FF => {
-        var LF;
-        ! function(FF) {
-          FF instanceof ZF.d && bF.has(FF.httpCode) || FF instanceof Error && vF.has(FF) || (0, uF.reportClientError)("uncaught", FF, `achievements_${(0,rF.h)(FF)}`)
-        }(FF), (null === (LF = CF.get(yF)) || void 0 === LF ? void 0 : LF.response) === VF && CF.delete(yF)
-      })), VF
+      }(II)));
+      return HI.set(eI, {
+        userContext: II,
+        response: XI
+      }), XI.catch((II => {
+        var LI;
+        ! function(II) {
+          II instanceof KI.d && BI.has(II.httpCode) || II instanceof Error && hI.has(II) || (0, fI.reportClientError)("uncaught", II, `achievements_${(0,yI.k)(II)}`)
+        }(II), (null === (LI = HI.get(eI)) || void 0 === LI ? void 0 : LI.response) === XI && HI.delete(eI)
+      })), XI
     }
 
-    function wF(FF) {
-      return FF.urlId ? {
-        playerUrlId: FF.urlId
+    function dI(II) {
+      return II.urlId ? {
+        playerUrlId: II.urlId
       } : {
-        playerLowerCaseName: FF.name.toLowerCase()
+        playerLowerCaseName: II.name.toLowerCase()
       }
     }
 
-    function aF(FF, LF) {
-      MF(FF, wF(LF))
+    function CI(II, LI) {
+      zI(II, dI(LI))
     }
 
-    function RF(FF) {
+    function wI(II) {
       const {
-        userContext: LF,
-        isUserContextUpdating: yF
-      } = (0, AF.e)(), VF = null === FF || void 0 === FF ? void 0 : FF.playerUrlId, UF = null === FF || void 0 === FF ? void 0 : FF.playerLowerCaseName, ZF = null === FF || void 0 === FF ? void 0 : FF.achScope, pF = null === FF || void 0 === FF ? void 0 : FF.achAll, uF = FF && eF(FF), [HF, NF] = (0, EF.useState)({
+        userContext: LI,
+        isUserContextUpdating: eI
+      } = (0, TI.d)(), XI = null === II || void 0 === II ? void 0 : II.playerUrlId, aI = null === II || void 0 === II ? void 0 : II.playerLowerCaseName, KI = null === II || void 0 === II ? void 0 : II.achScope, SI = null === II || void 0 === II ? void 0 : II.achAll, fI = II && JI(II), [GI, uI] = (0, AI.useState)({
         key: null,
         userContext: null,
         state: {
           status: "loading"
         }
-      }), [rF, CF] = (0, EF.useState)(0);
-      return (0, EF.useEffect)((() => {
-        const FF = () => {
-          CF((FF => FF + 1))
+      }), [yI, HI] = (0, AI.useState)(0);
+      return (0, AI.useEffect)((() => {
+        const II = () => {
+          HI((II => II + 1))
         };
-        return JF.add(FF), () => {
-          JF.delete(FF)
+        return vI.add(II), () => {
+          vI.delete(II)
         }
-      }), []), (0, EF.useEffect)((() => {
-        if (null === uF || yF) return;
-        let FF = !0;
-        return NF((FF => FF.key === uF && FF.userContext === LF && "loaded" === FF.state.status ? FF : {
-          key: uF,
-          userContext: LF,
+      }), []), (0, AI.useEffect)((() => {
+        if (null === fI || eI) return;
+        let II = !0;
+        return uI((II => II.key === fI && II.userContext === LI && "loaded" === II.state.status ? II : {
+          key: fI,
+          userContext: LI,
           state: {
             status: "loading"
           }
-        })), MF(LF, {
-          playerUrlId: VF,
-          playerLowerCaseName: UF,
-          achScope: ZF,
-          achAll: pF
-        }).then((yF => {
-          FF && NF({
-            key: uF,
-            userContext: LF,
+        })), zI(LI, {
+          playerUrlId: XI,
+          playerLowerCaseName: aI,
+          achScope: KI,
+          achAll: SI
+        }).then((eI => {
+          II && uI({
+            key: fI,
+            userContext: LI,
             state: {
               status: "loaded",
-              response: yF
+              response: eI
             }
           })
-        })).catch((yF => {
-          console.error("Failed to load player achievements", yF), FF && NF({
-            key: uF,
-            userContext: LF,
+        })).catch((eI => {
+          console.error("Failed to load player achievements", eI), II && uI({
+            key: fI,
+            userContext: LI,
             state: {
               status: "failed"
             }
           })
         })), () => {
-          FF = !1
+          II = !1
         }
-      }), [uF, yF, LF, rF]), HF.key === uF ? HF.state : {
+      }), [fI, eI, LI, yI]), GI.key === fI ? GI.state : {
         status: "loading"
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

@@ -1,427 +1,427 @@
 export const id = 278;
 export const ids = [278];
 export const modules = {
-  39025: (FF, LF, yF) => {
-    yF.d(LF, {
-      encode: () => WF
+  38943: (II, LI, eI) => {
+    eI.d(LI, {
+      encode: () => NI
     });
-    var EF = (FF => (FF[FF.Border = -1] = "Border", FF[FF.Data = 0] = "Data", FF[FF.Function = 1] = "Function", FF[FF.Position = 2] = "Position", FF[FF.Timing = 3] = "Timing", FF[FF.Alignment = 4] = "Alignment", FF))(EF || {});
-    const VF = [1, 0],
-      UF = [2, 3],
-      ZF = [3, 2],
-      pF = {
+    var AI = (II => (II[II.Border = -1] = "Border", II[II.Data = 0] = "Data", II[II.Function = 1] = "Function", II[II.Position = 2] = "Position", II[II.Timing = 3] = "Timing", II[II.Alignment = 4] = "Alignment", II))(AI || {});
+    const XI = [1, 0],
+      aI = [2, 3],
+      KI = [3, 2],
+      SI = {
         L: [0, 1],
-        M: VF,
-        Q: UF,
-        H: ZF
+        M: XI,
+        Q: aI,
+        H: KI
       },
-      uF = /^\d*$/,
-      HF = /^[A-Z0-9 $%*+./:-]*$/,
-      NF = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      rF = 1,
-      AF = 40,
-      CF = [
+      fI = /^\d*$/,
+      GI = /^[A-Z0-9 $%*+./:-]*$/,
+      uI = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
+      yI = 1,
+      TI = 40,
+      HI = [
         [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
         [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
       ],
-      JF = [
+      vI = [
         [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
         [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
         [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
         [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
       ];
-    class GF {
-      constructor(FF, LF, yF, EF) {
-        if (this.version = FF, this.ecc = LF, FF < rF || FF > AF) throw new RangeError("Version value out of range");
-        if (EF < -1 || EF > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * FF + 17;
-        const VF = Array.from({
+    class cI {
+      constructor(II, LI, eI, AI) {
+        if (this.version = II, this.ecc = LI, II < yI || II > TI) throw new RangeError("Version value out of range");
+        if (AI < -1 || AI > 7) throw new RangeError("Mask value out of range");
+        this.size = 4 * II + 17;
+        const XI = Array.from({
           length: this.size
         }).fill(!1);
-        for (let ZF = 0; ZF < this.size; ZF++) this.modules.push(VF.slice()), this.types.push(VF.map((() => 0)));
+        for (let KI = 0; KI < this.size; KI++) this.modules.push(XI.slice()), this.types.push(XI.map((() => 0)));
         this.drawFunctionPatterns();
-        const UF = this.addEccAndInterleave(yF);
-        if (this.drawCodewords(UF), -1 === EF) {
-          let FF = 1e9;
-          for (let LF = 0; LF < 8; LF++) {
-            this.applyMask(LF), this.drawFormatBits(LF);
-            const yF = this.getPenaltyScore();
-            yF < FF && (EF = LF, FF = yF), this.applyMask(LF)
+        const aI = this.addEccAndInterleave(eI);
+        if (this.drawCodewords(aI), -1 === AI) {
+          let II = 1e9;
+          for (let LI = 0; LI < 8; LI++) {
+            this.applyMask(LI), this.drawFormatBits(LI);
+            const eI = this.getPenaltyScore();
+            eI < II && (AI = LI, II = eI), this.applyMask(LI)
           }
         }
-        this.mask = EF, this.applyMask(EF), this.drawFormatBits(EF)
+        this.mask = AI, this.applyMask(AI), this.drawFormatBits(AI)
       }
       size;
       mask;
       modules = [];
       types = [];
-      getModule(FF, LF) {
-        return FF >= 0 && FF < this.size && LF >= 0 && LF < this.size && this.modules[LF][FF]
+      getModule(II, LI) {
+        return II >= 0 && II < this.size && LI >= 0 && LI < this.size && this.modules[LI][II]
       }
       drawFunctionPatterns() {
-        for (let yF = 0; yF < this.size; yF++) this.setFunctionModule(6, yF, yF % 2 === 0, EF.Timing), this.setFunctionModule(yF, 6, yF % 2 === 0, EF.Timing);
+        for (let eI = 0; eI < this.size; eI++) this.setFunctionModule(6, eI, eI % 2 === 0, AI.Timing), this.setFunctionModule(eI, 6, eI % 2 === 0, AI.Timing);
         this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const FF = this.getAlignmentPatternPositions(),
-          LF = FF.length;
-        for (let yF = 0; yF < LF; yF++)
-          for (let EF = 0; EF < LF; EF++) 0 === yF && 0 === EF || 0 === yF && EF === LF - 1 || yF === LF - 1 && 0 === EF || this.drawAlignmentPattern(FF[yF], FF[EF]);
+        const II = this.getAlignmentPatternPositions(),
+          LI = II.length;
+        for (let eI = 0; eI < LI; eI++)
+          for (let AI = 0; AI < LI; AI++) 0 === eI && 0 === AI || 0 === eI && AI === LI - 1 || eI === LI - 1 && 0 === AI || this.drawAlignmentPattern(II[eI], II[AI]);
         this.drawFormatBits(0), this.drawVersion()
       }
-      drawFormatBits(FF) {
-        const LF = this.ecc[1] << 3 | FF;
-        let yF = LF;
-        for (let VF = 0; VF < 10; VF++) yF = yF << 1 ^ 1335 * (yF >>> 9);
-        const EF = 21522 ^ (LF << 10 | yF);
-        for (let VF = 0; VF <= 5; VF++) this.setFunctionModule(8, VF, bF(EF, VF));
-        this.setFunctionModule(8, 7, bF(EF, 6)), this.setFunctionModule(8, 8, bF(EF, 7)), this.setFunctionModule(7, 8, bF(EF, 8));
-        for (let VF = 9; VF < 15; VF++) this.setFunctionModule(14 - VF, 8, bF(EF, VF));
-        for (let VF = 0; VF < 8; VF++) this.setFunctionModule(this.size - 1 - VF, 8, bF(EF, VF));
-        for (let VF = 8; VF < 15; VF++) this.setFunctionModule(8, this.size - 15 + VF, bF(EF, VF));
+      drawFormatBits(II) {
+        const LI = this.ecc[1] << 3 | II;
+        let eI = LI;
+        for (let XI = 0; XI < 10; XI++) eI = eI << 1 ^ 1335 * (eI >>> 9);
+        const AI = 21522 ^ (LI << 10 | eI);
+        for (let XI = 0; XI <= 5; XI++) this.setFunctionModule(8, XI, BI(AI, XI));
+        this.setFunctionModule(8, 7, BI(AI, 6)), this.setFunctionModule(8, 8, BI(AI, 7)), this.setFunctionModule(7, 8, BI(AI, 8));
+        for (let XI = 9; XI < 15; XI++) this.setFunctionModule(14 - XI, 8, BI(AI, XI));
+        for (let XI = 0; XI < 8; XI++) this.setFunctionModule(this.size - 1 - XI, 8, BI(AI, XI));
+        for (let XI = 8; XI < 15; XI++) this.setFunctionModule(8, this.size - 15 + XI, BI(AI, XI));
         this.setFunctionModule(8, this.size - 8, !0)
       }
       drawVersion() {
         if (this.version < 7) return;
-        let FF = this.version;
-        for (let yF = 0; yF < 12; yF++) FF = FF << 1 ^ 7973 * (FF >>> 11);
-        const LF = this.version << 12 | FF;
-        for (let yF = 0; yF < 18; yF++) {
-          const FF = bF(LF, yF),
-            EF = this.size - 11 + yF % 3,
-            VF = Math.floor(yF / 3);
-          this.setFunctionModule(EF, VF, FF), this.setFunctionModule(VF, EF, FF)
+        let II = this.version;
+        for (let eI = 0; eI < 12; eI++) II = II << 1 ^ 7973 * (II >>> 11);
+        const LI = this.version << 12 | II;
+        for (let eI = 0; eI < 18; eI++) {
+          const II = BI(LI, eI),
+            AI = this.size - 11 + eI % 3,
+            XI = Math.floor(eI / 3);
+          this.setFunctionModule(AI, XI, II), this.setFunctionModule(XI, AI, II)
         }
       }
-      drawFinderPattern(FF, LF) {
-        for (let yF = -4; yF <= 4; yF++)
-          for (let VF = -4; VF <= 4; VF++) {
-            const UF = Math.max(Math.abs(VF), Math.abs(yF)),
-              ZF = FF + VF,
-              pF = LF + yF;
-            ZF >= 0 && ZF < this.size && pF >= 0 && pF < this.size && this.setFunctionModule(ZF, pF, 2 !== UF && 4 !== UF, EF.Position)
+      drawFinderPattern(II, LI) {
+        for (let eI = -4; eI <= 4; eI++)
+          for (let XI = -4; XI <= 4; XI++) {
+            const aI = Math.max(Math.abs(XI), Math.abs(eI)),
+              KI = II + XI,
+              SI = LI + eI;
+            KI >= 0 && KI < this.size && SI >= 0 && SI < this.size && this.setFunctionModule(KI, SI, 2 !== aI && 4 !== aI, AI.Position)
           }
       }
-      drawAlignmentPattern(FF, LF) {
-        for (let yF = -2; yF <= 2; yF++)
-          for (let VF = -2; VF <= 2; VF++) this.setFunctionModule(FF + VF, LF + yF, 1 !== Math.max(Math.abs(VF), Math.abs(yF)), EF.Alignment)
+      drawAlignmentPattern(II, LI) {
+        for (let eI = -2; eI <= 2; eI++)
+          for (let XI = -2; XI <= 2; XI++) this.setFunctionModule(II + XI, LI + eI, 1 !== Math.max(Math.abs(XI), Math.abs(eI)), AI.Alignment)
       }
-      setFunctionModule(FF, LF, yF) {
-        let VF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : EF.Function;
-        this.modules[LF][FF] = yF, this.types[LF][FF] = VF
+      setFunctionModule(II, LI, eI) {
+        let XI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : AI.Function;
+        this.modules[LI][II] = eI, this.types[LI][II] = XI
       }
-      addEccAndInterleave(FF) {
-        const LF = this.version,
-          yF = this.ecc;
-        if (FF.length !== nF(LF, yF)) throw new RangeError("Invalid argument");
-        const EF = JF[yF[0]][LF],
-          VF = CF[yF[0]][LF],
-          UF = Math.floor(PF(LF) / 8),
-          ZF = EF - UF % EF,
-          pF = Math.floor(UF / EF),
-          uF = [],
-          HF = function(FF) {
-            if (FF < 1 || FF > 255) throw new RangeError("Degree out of range");
-            const LF = [];
-            for (let EF = 0; EF < FF - 1; EF++) LF.push(0);
-            LF.push(1);
-            let yF = 1;
-            for (let EF = 0; EF < FF; EF++) {
-              for (let FF = 0; FF < LF.length; FF++) LF[FF] = DF(LF[FF], yF), FF + 1 < LF.length && (LF[FF] ^= LF[FF + 1]);
-              yF = DF(yF, 2)
+      addEccAndInterleave(II) {
+        const LI = this.version,
+          eI = this.ecc;
+        if (II.length !== DI(LI, eI)) throw new RangeError("Invalid argument");
+        const AI = vI[eI[0]][LI],
+          XI = HI[eI[0]][LI],
+          aI = Math.floor(nI(LI) / 8),
+          KI = AI - aI % AI,
+          SI = Math.floor(aI / AI),
+          fI = [],
+          GI = function(II) {
+            if (II < 1 || II > 255) throw new RangeError("Degree out of range");
+            const LI = [];
+            for (let AI = 0; AI < II - 1; AI++) LI.push(0);
+            LI.push(1);
+            let eI = 1;
+            for (let AI = 0; AI < II; AI++) {
+              for (let II = 0; II < LI.length; II++) LI[II] = MI(LI[II], eI), II + 1 < LI.length && (LI[II] ^= LI[II + 1]);
+              eI = MI(eI, 2)
             }
-            return LF
-          }(VF);
-        for (let rF = 0, AF = 0; rF < EF; rF++) {
-          const LF = FF.slice(AF, AF + pF - VF + (rF < ZF ? 0 : 1));
-          AF += LF.length;
-          const yF = IF(LF, HF);
-          rF < ZF && LF.push(0), uF.push(LF.concat(yF))
+            return LI
+          }(XI);
+        for (let yI = 0, TI = 0; yI < AI; yI++) {
+          const LI = II.slice(TI, TI + SI - XI + (yI < KI ? 0 : 1));
+          TI += LI.length;
+          const eI = OI(LI, GI);
+          yI < KI && LI.push(0), fI.push(LI.concat(eI))
         }
-        const NF = [];
-        for (let rF = 0; rF < uF[0].length; rF++) uF.forEach(((FF, LF) => {
-          (rF !== pF - VF || LF >= ZF) && NF.push(FF[rF])
+        const uI = [];
+        for (let yI = 0; yI < fI[0].length; yI++) fI.forEach(((II, LI) => {
+          (yI !== SI - XI || LI >= KI) && uI.push(II[yI])
         }));
-        return NF
+        return uI
       }
-      drawCodewords(FF) {
-        if (FF.length !== Math.floor(PF(this.version) / 8)) throw new RangeError("Invalid argument");
-        let LF = 0;
-        for (let yF = this.size - 1; yF >= 1; yF -= 2) {
-          6 === yF && (yF = 5);
-          for (let EF = 0; EF < this.size; EF++)
-            for (let VF = 0; VF < 2; VF++) {
-              const UF = yF - VF,
-                ZF = 0 === (yF + 1 & 2) ? this.size - 1 - EF : EF;
-              !this.types[ZF][UF] && LF < 8 * FF.length && (this.modules[ZF][UF] = bF(FF[LF >>> 3], 7 - (7 & LF)), LF++)
+      drawCodewords(II) {
+        if (II.length !== Math.floor(nI(this.version) / 8)) throw new RangeError("Invalid argument");
+        let LI = 0;
+        for (let eI = this.size - 1; eI >= 1; eI -= 2) {
+          6 === eI && (eI = 5);
+          for (let AI = 0; AI < this.size; AI++)
+            for (let XI = 0; XI < 2; XI++) {
+              const aI = eI - XI,
+                KI = 0 === (eI + 1 & 2) ? this.size - 1 - AI : AI;
+              !this.types[KI][aI] && LI < 8 * II.length && (this.modules[KI][aI] = BI(II[LI >>> 3], 7 - (7 & LI)), LI++)
             }
         }
       }
-      applyMask(FF) {
-        if (FF < 0 || FF > 7) throw new RangeError("Mask value out of range");
-        for (let LF = 0; LF < this.size; LF++)
-          for (let yF = 0; yF < this.size; yF++) {
-            let EF;
-            switch (FF) {
+      applyMask(II) {
+        if (II < 0 || II > 7) throw new RangeError("Mask value out of range");
+        for (let LI = 0; LI < this.size; LI++)
+          for (let eI = 0; eI < this.size; eI++) {
+            let AI;
+            switch (II) {
               case 0:
-                EF = (yF + LF) % 2 === 0;
+                AI = (eI + LI) % 2 === 0;
                 break;
               case 1:
-                EF = LF % 2 === 0;
+                AI = LI % 2 === 0;
                 break;
               case 2:
-                EF = yF % 3 === 0;
+                AI = eI % 3 === 0;
                 break;
               case 3:
-                EF = (yF + LF) % 3 === 0;
+                AI = (eI + LI) % 3 === 0;
                 break;
               case 4:
-                EF = (Math.floor(yF / 3) + Math.floor(LF / 2)) % 2 === 0;
+                AI = (Math.floor(eI / 3) + Math.floor(LI / 2)) % 2 === 0;
                 break;
               case 5:
-                EF = yF * LF % 2 + yF * LF % 3 === 0;
+                AI = eI * LI % 2 + eI * LI % 3 === 0;
                 break;
               case 6:
-                EF = (yF * LF % 2 + yF * LF % 3) % 2 === 0;
+                AI = (eI * LI % 2 + eI * LI % 3) % 2 === 0;
                 break;
               case 7:
-                EF = ((yF + LF) % 2 + yF * LF % 3) % 2 === 0;
+                AI = ((eI + LI) % 2 + eI * LI % 3) % 2 === 0;
                 break;
               default:
                 throw new Error("Unreachable")
-            }!this.types[LF][yF] && EF && (this.modules[LF][yF] = !this.modules[LF][yF])
+            }!this.types[LI][eI] && AI && (this.modules[LI][eI] = !this.modules[LI][eI])
           }
       }
       getPenaltyScore() {
-        let FF = 0;
-        for (let EF = 0; EF < this.size; EF++) {
-          let LF = !1,
-            yF = 0;
-          const VF = [0, 0, 0, 0, 0, 0, 0];
-          for (let UF = 0; UF < this.size; UF++) this.modules[EF][UF] === LF ? (yF++, 5 === yF ? FF += 3 : yF > 5 && FF++) : (this.finderPenaltyAddHistory(yF, VF), LF || (FF += 40 * this.finderPenaltyCountPatterns(VF)), LF = this.modules[EF][UF], yF = 1);
-          FF += 40 * this.finderPenaltyTerminateAndCount(LF, yF, VF)
+        let II = 0;
+        for (let AI = 0; AI < this.size; AI++) {
+          let LI = !1,
+            eI = 0;
+          const XI = [0, 0, 0, 0, 0, 0, 0];
+          for (let aI = 0; aI < this.size; aI++) this.modules[AI][aI] === LI ? (eI++, 5 === eI ? II += 3 : eI > 5 && II++) : (this.finderPenaltyAddHistory(eI, XI), LI || (II += 40 * this.finderPenaltyCountPatterns(XI)), LI = this.modules[AI][aI], eI = 1);
+          II += 40 * this.finderPenaltyTerminateAndCount(LI, eI, XI)
         }
-        for (let EF = 0; EF < this.size; EF++) {
-          let LF = !1,
-            yF = 0;
-          const VF = [0, 0, 0, 0, 0, 0, 0];
-          for (let UF = 0; UF < this.size; UF++) this.modules[UF][EF] === LF ? (yF++, 5 === yF ? FF += 3 : yF > 5 && FF++) : (this.finderPenaltyAddHistory(yF, VF), LF || (FF += 40 * this.finderPenaltyCountPatterns(VF)), LF = this.modules[UF][EF], yF = 1);
-          FF += 40 * this.finderPenaltyTerminateAndCount(LF, yF, VF)
+        for (let AI = 0; AI < this.size; AI++) {
+          let LI = !1,
+            eI = 0;
+          const XI = [0, 0, 0, 0, 0, 0, 0];
+          for (let aI = 0; aI < this.size; aI++) this.modules[aI][AI] === LI ? (eI++, 5 === eI ? II += 3 : eI > 5 && II++) : (this.finderPenaltyAddHistory(eI, XI), LI || (II += 40 * this.finderPenaltyCountPatterns(XI)), LI = this.modules[aI][AI], eI = 1);
+          II += 40 * this.finderPenaltyTerminateAndCount(LI, eI, XI)
         }
-        for (let EF = 0; EF < this.size - 1; EF++)
-          for (let LF = 0; LF < this.size - 1; LF++) {
-            const yF = this.modules[EF][LF];
-            yF === this.modules[EF][LF + 1] && yF === this.modules[EF + 1][LF] && yF === this.modules[EF + 1][LF + 1] && (FF += 3)
+        for (let AI = 0; AI < this.size - 1; AI++)
+          for (let LI = 0; LI < this.size - 1; LI++) {
+            const eI = this.modules[AI][LI];
+            eI === this.modules[AI][LI + 1] && eI === this.modules[AI + 1][LI] && eI === this.modules[AI + 1][LI + 1] && (II += 3)
           }
-        let LF = 0;
-        for (const EF of this.modules) LF = EF.reduce(((FF, LF) => FF + (LF ? 1 : 0)), LF);
-        const yF = this.size * this.size;
-        return FF += 10 * (Math.ceil(Math.abs(20 * LF - 10 * yF) / yF) - 1), FF
+        let LI = 0;
+        for (const AI of this.modules) LI = AI.reduce(((II, LI) => II + (LI ? 1 : 0)), LI);
+        const eI = this.size * this.size;
+        return II += 10 * (Math.ceil(Math.abs(20 * LI - 10 * eI) / eI) - 1), II
       }
       getAlignmentPatternPositions() {
         if (1 === this.version) return [];
         {
-          const FF = Math.floor(this.version / 7) + 2,
-            LF = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * FF - 2)),
-            yF = [6];
-          for (let EF = this.size - 7; yF.length < FF; EF -= LF) yF.splice(1, 0, EF);
-          return yF
+          const II = Math.floor(this.version / 7) + 2,
+            LI = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * II - 2)),
+            eI = [6];
+          for (let AI = this.size - 7; eI.length < II; AI -= LI) eI.splice(1, 0, AI);
+          return eI
         }
       }
-      finderPenaltyCountPatterns(FF) {
-        const LF = FF[1],
-          yF = LF > 0 && FF[2] === LF && FF[3] === 3 * LF && FF[4] === LF && FF[5] === LF;
-        return (yF && FF[0] >= 4 * LF && FF[6] >= LF ? 1 : 0) + (yF && FF[6] >= 4 * LF && FF[0] >= LF ? 1 : 0)
+      finderPenaltyCountPatterns(II) {
+        const LI = II[1],
+          eI = LI > 0 && II[2] === LI && II[3] === 3 * LI && II[4] === LI && II[5] === LI;
+        return (eI && II[0] >= 4 * LI && II[6] >= LI ? 1 : 0) + (eI && II[6] >= 4 * LI && II[0] >= LI ? 1 : 0)
       }
-      finderPenaltyTerminateAndCount(FF, LF, yF) {
-        return FF && (this.finderPenaltyAddHistory(LF, yF), LF = 0), LF += this.size, this.finderPenaltyAddHistory(LF, yF), this.finderPenaltyCountPatterns(yF)
+      finderPenaltyTerminateAndCount(II, LI, eI) {
+        return II && (this.finderPenaltyAddHistory(LI, eI), LI = 0), LI += this.size, this.finderPenaltyAddHistory(LI, eI), this.finderPenaltyCountPatterns(eI)
       }
-      finderPenaltyAddHistory(FF, LF) {
-        0 === LF[0] && (FF += this.size), LF.pop(), LF.unshift(FF)
+      finderPenaltyAddHistory(II, LI) {
+        0 === LI[0] && (II += this.size), LI.pop(), LI.unshift(II)
       }
     }
 
-    function eF(FF, LF, yF) {
-      if (LF < 0 || LF > 31 || FF >>> LF !== 0) throw new RangeError("Value out of range");
-      for (let EF = LF - 1; EF >= 0; EF--) yF.push(FF >>> EF & 1)
+    function JI(II, LI, eI) {
+      if (LI < 0 || LI > 31 || II >>> LI !== 0) throw new RangeError("Value out of range");
+      for (let AI = LI - 1; AI >= 0; AI--) eI.push(II >>> AI & 1)
     }
 
-    function bF(FF, LF) {
-      return 0 !== (FF >>> LF & 1)
+    function BI(II, LI) {
+      return 0 !== (II >>> LI & 1)
     }
-    class vF {
-      constructor(FF, LF, yF) {
-        if (this.mode = FF, this.numChars = LF, this.bitData = yF, LF < 0) throw new RangeError("Invalid argument");
-        this.bitData = yF.slice()
+    class hI {
+      constructor(II, LI, eI) {
+        if (this.mode = II, this.numChars = LI, this.bitData = eI, LI < 0) throw new RangeError("Invalid argument");
+        this.bitData = eI.slice()
       }
       getData() {
         return this.bitData.slice()
       }
     }
-    const QF = [1, 10, 12, 14],
-      MF = [2, 9, 11, 13],
-      wF = [4, 8, 16, 16];
+    const pI = [1, 10, 12, 14],
+      zI = [2, 9, 11, 13],
+      dI = [4, 8, 16, 16];
 
-    function aF(FF, LF) {
-      return FF[Math.floor((LF + 7) / 17) + 1]
+    function CI(II, LI) {
+      return II[Math.floor((LI + 7) / 17) + 1]
     }
 
-    function RF(FF) {
-      const LF = [];
-      for (const yF of FF) eF(yF, 8, LF);
-      return new vF(wF, FF.length, LF)
+    function wI(II) {
+      const LI = [];
+      for (const eI of II) JI(eI, 8, LI);
+      return new hI(dI, II.length, LI)
     }
 
-    function qF(FF) {
-      if (!fF(FF)) throw new RangeError("String contains non-numeric characters");
-      const LF = [];
-      for (let yF = 0; yF < FF.length;) {
-        const EF = Math.min(FF.length - yF, 3);
-        eF(Number.parseInt(FF.substring(yF, yF + EF), 10), 3 * EF + 1, LF), yF += EF
+    function mI(II) {
+      if (!sI(II)) throw new RangeError("String contains non-numeric characters");
+      const LI = [];
+      for (let eI = 0; eI < II.length;) {
+        const AI = Math.min(II.length - eI, 3);
+        JI(Number.parseInt(II.substring(eI, eI + AI), 10), 3 * AI + 1, LI), eI += AI
       }
-      return new vF(QF, FF.length, LF)
+      return new hI(pI, II.length, LI)
     }
 
-    function gF(FF) {
-      if (!tF(FF)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const LF = [];
-      let yF;
-      for (yF = 0; yF + 2 <= FF.length; yF += 2) {
-        let EF = 45 * NF.indexOf(FF.charAt(yF));
-        EF += NF.indexOf(FF.charAt(yF + 1)), eF(EF, 11, LF)
+    function UI(II) {
+      if (!WI(II)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
+      const LI = [];
+      let eI;
+      for (eI = 0; eI + 2 <= II.length; eI += 2) {
+        let AI = 45 * uI.indexOf(II.charAt(eI));
+        AI += uI.indexOf(II.charAt(eI + 1)), JI(AI, 11, LI)
       }
-      return yF < FF.length && eF(NF.indexOf(FF.charAt(yF)), 6, LF), new vF(MF, FF.length, LF)
+      return eI < II.length && JI(uI.indexOf(II.charAt(eI)), 6, LI), new hI(zI, II.length, LI)
     }
 
-    function fF(FF) {
-      return uF.test(FF)
+    function sI(II) {
+      return fI.test(II)
     }
 
-    function tF(FF) {
-      return HF.test(FF)
+    function WI(II) {
+      return GI.test(II)
     }
 
-    function XF(FF, LF) {
-      let yF = 0;
-      for (const EF of FF) {
-        const FF = aF(EF.mode, LF);
-        if (EF.numChars >= 1 << FF) return Number.POSITIVE_INFINITY;
-        yF += 4 + FF + EF.bitData.length
+    function FI(II, LI) {
+      let eI = 0;
+      for (const AI of II) {
+        const II = CI(AI.mode, LI);
+        if (AI.numChars >= 1 << II) return Number.POSITIVE_INFINITY;
+        eI += 4 + II + AI.bitData.length
       }
-      return yF
+      return eI
     }
 
-    function kF(FF) {
-      FF = encodeURI(FF);
-      const LF = [];
-      for (let yF = 0; yF < FF.length; yF++) "%" !== FF.charAt(yF) ? LF.push(FF.charCodeAt(yF)) : (LF.push(Number.parseInt(FF.substring(yF + 1, yF + 3), 16)), yF += 2);
-      return LF
+    function lI(II) {
+      II = encodeURI(II);
+      const LI = [];
+      for (let eI = 0; eI < II.length; eI++) "%" !== II.charAt(eI) ? LI.push(II.charCodeAt(eI)) : (LI.push(Number.parseInt(II.substring(eI + 1, eI + 3), 16)), eI += 2);
+      return LI
     }
 
-    function PF(FF) {
-      if (FF < rF || FF > AF) throw new RangeError("Version number out of range");
-      let LF = (16 * FF + 128) * FF + 64;
-      if (FF >= 2) {
-        const yF = Math.floor(FF / 7) + 2;
-        LF -= (25 * yF - 10) * yF - 55, FF >= 7 && (LF -= 36)
+    function nI(II) {
+      if (II < yI || II > TI) throw new RangeError("Version number out of range");
+      let LI = (16 * II + 128) * II + 64;
+      if (II >= 2) {
+        const eI = Math.floor(II / 7) + 2;
+        LI -= (25 * eI - 10) * eI - 55, II >= 7 && (LI -= 36)
       }
-      return LF
+      return LI
     }
 
-    function nF(FF, LF) {
-      return Math.floor(PF(FF) / 8) - CF[LF[0]][FF] * JF[LF[0]][FF]
+    function DI(II, LI) {
+      return Math.floor(nI(II) / 8) - HI[LI[0]][II] * vI[LI[0]][II]
     }
 
-    function IF(FF, LF) {
-      const yF = LF.map((FF => 0));
-      for (const EF of FF) {
-        const FF = EF ^ yF.shift();
-        yF.push(0), LF.forEach(((LF, EF) => yF[EF] ^= DF(LF, FF)))
+    function OI(II, LI) {
+      const eI = LI.map((II => 0));
+      for (const AI of II) {
+        const II = AI ^ eI.shift();
+        eI.push(0), LI.forEach(((LI, AI) => eI[AI] ^= MI(LI, II)))
       }
-      return yF
+      return eI
     }
 
-    function DF(FF, LF) {
-      if (FF >>> 8 !== 0 || LF >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let yF = 0;
-      for (let EF = 7; EF >= 0; EF--) yF = yF << 1 ^ 285 * (yF >>> 7), yF ^= (LF >>> EF & 1) * FF;
-      return yF
+    function MI(II, LI) {
+      if (II >>> 8 !== 0 || LI >>> 8 !== 0) throw new RangeError("Byte out of range");
+      let eI = 0;
+      for (let AI = 7; AI >= 0; AI--) eI = eI << 1 ^ 285 * (eI >>> 7), eI ^= (LI >>> AI & 1) * II;
+      return eI
     }
 
-    function WF(FF, LF) {
+    function NI(II, LI) {
       const {
-        ecc: yF = "L",
-        boostEcc: uF = !1,
-        minVersion: HF = 1,
-        maxVersion: NF = 40,
-        maskPattern: CF = -1,
-        border: JF = 1
-      } = LF || {}, bF = "string" === typeof FF ? "" === (vF = FF) ? [] : fF(vF) ? [qF(vF)] : tF(vF) ? [gF(vF)] : [RF(kF(vF))] : Array.isArray(FF) ? [RF(FF)] : void 0;
-      var vF;
-      if (!bF) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof FF);
-      const QF = function(FF, LF) {
-          let yF, EF, pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            uF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            HF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            NF = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(rF <= pF && pF <= uF && uF <= AF) || HF < -1 || HF > 7) throw new RangeError("Invalid value");
-          for (yF = pF;; yF++) {
-            const VF = 8 * nF(yF, LF),
-              UF = XF(FF, yF);
-            if (UF <= VF) {
-              EF = UF;
+        ecc: eI = "L",
+        boostEcc: fI = !1,
+        minVersion: GI = 1,
+        maxVersion: uI = 40,
+        maskPattern: HI = -1,
+        border: vI = 1
+      } = LI || {}, BI = "string" === typeof II ? "" === (hI = II) ? [] : sI(hI) ? [mI(hI)] : WI(hI) ? [UI(hI)] : [wI(lI(hI))] : Array.isArray(II) ? [wI(II)] : void 0;
+      var hI;
+      if (!BI) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof II);
+      const pI = function(II, LI) {
+          let eI, AI, SI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            fI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
+            GI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+            uI = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+          if (!(yI <= SI && SI <= fI && fI <= TI) || GI < -1 || GI > 7) throw new RangeError("Invalid value");
+          for (eI = SI;; eI++) {
+            const XI = 8 * DI(eI, LI),
+              aI = FI(II, eI);
+            if (aI <= XI) {
+              AI = aI;
               break
             }
-            if (yF >= uF) throw new RangeError("Data too long")
+            if (eI >= fI) throw new RangeError("Data too long")
           }
-          for (const rF of [VF, UF, ZF]) NF && EF <= 8 * nF(yF, rF) && (LF = rF);
-          const CF = [];
-          for (const VF of FF) {
-            eF(VF.mode[0], 4, CF), eF(VF.numChars, aF(VF.mode, yF), CF);
-            for (const FF of VF.getData()) CF.push(FF)
+          for (const yI of [XI, aI, KI]) uI && AI <= 8 * DI(eI, yI) && (LI = yI);
+          const HI = [];
+          for (const XI of II) {
+            JI(XI.mode[0], 4, HI), JI(XI.numChars, CI(XI.mode, eI), HI);
+            for (const II of XI.getData()) HI.push(II)
           }
-          const JF = 8 * nF(yF, LF);
-          eF(0, Math.min(4, JF - CF.length), CF), eF(0, (8 - CF.length % 8) % 8, CF);
-          for (let VF = 236; CF.length < JF; VF ^= 253) eF(VF, 8, CF);
-          const bF = Array.from({
-            length: Math.ceil(CF.length / 8)
+          const vI = 8 * DI(eI, LI);
+          JI(0, Math.min(4, vI - HI.length), HI), JI(0, (8 - HI.length % 8) % 8, HI);
+          for (let XI = 236; HI.length < vI; XI ^= 253) JI(XI, 8, HI);
+          const BI = Array.from({
+            length: Math.ceil(HI.length / 8)
           }, (() => 0));
-          return CF.forEach(((FF, LF) => bF[LF >>> 3] |= FF << 7 - (7 & LF))), new GF(yF, LF, bF, HF)
-        }(bF, pF[yF], HF, NF, CF, uF),
-        MF = function(FF) {
-          let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!LF) return FF;
+          return HI.forEach(((II, LI) => BI[LI >>> 3] |= II << 7 - (7 & LI))), new cI(eI, LI, BI, GI)
+        }(BI, SI[eI], GI, uI, HI, fI),
+        zI = function(II) {
+          let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+          if (!LI) return II;
           const {
-            size: yF
-          } = FF, VF = yF + 2 * LF;
-          FF.size = VF, FF.data.forEach((FF => {
-            for (let yF = 0; yF < LF; yF++) FF.unshift(!1), FF.push(!1)
+            size: eI
+          } = II, XI = eI + 2 * LI;
+          II.size = XI, II.data.forEach((II => {
+            for (let eI = 0; eI < LI; eI++) II.unshift(!1), II.push(!1)
           }));
-          for (let EF = 0; EF < LF; EF++) FF.data.unshift(Array.from({
-            length: VF
-          }, (FF => !1))), FF.data.push(Array.from({
-            length: VF
-          }, (FF => !1)));
-          const UF = EF.Border;
-          FF.types.forEach((FF => {
-            for (let yF = 0; yF < LF; yF++) FF.unshift(UF), FF.push(UF)
+          for (let AI = 0; AI < LI; AI++) II.data.unshift(Array.from({
+            length: XI
+          }, (II => !1))), II.data.push(Array.from({
+            length: XI
+          }, (II => !1)));
+          const aI = AI.Border;
+          II.types.forEach((II => {
+            for (let eI = 0; eI < LI; eI++) II.unshift(aI), II.push(aI)
           }));
-          for (let EF = 0; EF < LF; EF++) FF.types.unshift(Array.from({
-            length: VF
-          }, (FF => UF))), FF.types.push(Array.from({
-            length: VF
-          }, (FF => UF)));
-          return FF
+          for (let AI = 0; AI < LI; AI++) II.types.unshift(Array.from({
+            length: XI
+          }, (II => aI))), II.types.push(Array.from({
+            length: XI
+          }, (II => aI)));
+          return II
         }({
-          version: QF.version,
-          maskPattern: QF.mask,
-          size: QF.size,
-          data: QF.modules,
-          types: QF.types
-        }, JF);
-      return LF?.invert && (MF.data = MF.data.map((FF => FF.map((FF => !FF))))), LF?.onEncoded?.(MF), MF
+          version: pI.version,
+          maskPattern: pI.mask,
+          size: pI.size,
+          data: pI.modules,
+          types: pI.types
+        }, vI);
+      return LI?.invert && (zI.data = zI.data.map((II => II.map((II => !II))))), LI?.onEncoded?.(zI), zI
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

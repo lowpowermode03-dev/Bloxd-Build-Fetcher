@@ -1,29 +1,29 @@
 export const id = 135;
 export const ids = [135];
 export const modules = {
-  54700: FF => {
-    function LF(FF) {
-      var LF = new Error("Cannot find module '" + FF + "'");
-      throw LF.code = "MODULE_NOT_FOUND", LF
+  54765: II => {
+    function LI(II) {
+      var LI = new Error("Cannot find module '" + II + "'");
+      throw LI.code = "MODULE_NOT_FOUND", LI
     }
-    LF.keys = () => [], LF.resolve = LF, LF.id = 54700, FF.exports = LF
+    LI.keys = () => [], LI.resolve = LI, LI.id = 54765, II.exports = LI
   },
-  54759: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => EF,
-      e: () => VF
+  54832: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => AI,
+      f: () => XI
     });
-    const EF = "Sends one question to the AI",
-      VF = {
-        title: EF,
+    const AI = "Sends one question to the AI",
+      XI = {
+        title: AI,
         "data-asks-ai": !0
       }
   },
-  54661: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => EF
+  54737: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => AI
     });
-    const EF = String.raw`
+    const AI = String.raw`
 	/** The ID of the player running the code.
 	 *
 	 * Lobby code usually has nobody running it, so this is null.
@@ -4433,106 +4433,106 @@ type OtherEntitySettings = {
 		nameColour: "default" | "yellow" | "lime" | "green" | "aqua" | "cyan" | "blue" | "purple" | "pink" | "red" | "orange"
 	}`
   },
-  7844: (FF, LF, yF) => {
-    function EF(FF) {
+  7742: (II, LI, eI) => {
+    function AI(II) {
       return {
-        notAfter: FF
+        notAfter: II
       }
     }
-    yF.d(LF, {
-      A: () => NF,
-      B: () => rF,
-      b: () => uF,
-      f: () => HF,
-      i: () => pF,
-      m: () => EF,
-      q: () => VF,
-      u: () => UF,
-      y: () => ZF
+    eI.d(LI, {
+      b: () => fI,
+      e: () => GI,
+      f: () => SI,
+      i: () => AI,
+      k: () => XI,
+      o: () => aI,
+      r: () => KI,
+      v: () => uI,
+      y: () => yI
     });
-    const VF = EF("\\w$."),
-      UF = EF("\\w.,");
+    const XI = AI("\\w$."),
+      aI = AI("\\w.,");
 
-    function ZF(FF) {
-      return LF => uF(LF, FF)
+    function KI(II) {
+      return LI => fI(LI, II)
     }
 
-    function pF(FF) {
-      return LF => !FF.test(LF.input.slice(0, LF.index))
+    function SI(II) {
+      return LI => !II.test(LI.input.slice(0, LI.index))
     }
 
-    function uF(FF, LF) {
-      return FF.index > 0 && new RegExp(`[${LF}]`).test(FF.input[FF.index - 1])
+    function fI(II, LI) {
+      return II.index > 0 && new RegExp(`[${LI}]`).test(II.input[II.index - 1])
     }
 
-    function HF(FF, LF, yF) {
-      return function(FF) {
-        return void 0 !== FF && "function" !== typeof FF
-      }(yF) ? function(FF, LF, yF) {
-        const EF = LF.flags.replace(/[gy]/g, ""),
-          VF = new RegExp(`[^${yF}](?:${LF.source})`, `${EF}g`),
-          UF = [],
-          ZF = yF => {
-            const EF = yF.index + yF[0].length;
-            return ("" === yF[0] ? AF(FF, LF, EF) : EF) - 1
+    function GI(II, LI, eI) {
+      return function(II) {
+        return void 0 !== II && "function" !== typeof II
+      }(eI) ? function(II, LI, eI) {
+        const AI = LI.flags.replace(/[gy]/g, ""),
+          XI = new RegExp(`[^${eI}](?:${LI.source})`, `${AI}g`),
+          aI = [],
+          KI = eI => {
+            const AI = eI.index + eI[0].length;
+            return ("" === eI[0] ? TI(II, LI, AI) : AI) - 1
           },
-          pF = new RegExp(`(?:${LF.source})`, `${EF}y`).exec(FF);
-        if (pF) {
-          if (UF.push(pF), !LF.global) return UF;
-          VF.lastIndex = ZF(pF)
+          SI = new RegExp(`(?:${LI.source})`, `${AI}y`).exec(II);
+        if (SI) {
+          if (aI.push(SI), !LI.global) return aI;
+          XI.lastIndex = KI(SI)
         }
-        for (let uF = VF.exec(FF); uF; uF = VF.exec(FF)) {
-          const yF = AF(FF, LF, uF.index) - uF.index;
-          if (uF[0] = uF[0].slice(yF), uF.index += yF, UF.push(uF), !LF.global) break;
-          VF.lastIndex = ZF(uF)
+        for (let fI = XI.exec(II); fI; fI = XI.exec(II)) {
+          const eI = TI(II, LI, fI.index) - fI.index;
+          if (fI[0] = fI[0].slice(eI), fI.index += eI, aI.push(fI), !LI.global) break;
+          XI.lastIndex = KI(fI)
         }
-        return UF
-      }(FF, LF, yF.notAfter) : function(FF, LF, yF) {
-        const EF = new RegExp(LF.source, `${LF.flags.replace(/[gy]/g,"")}g`),
-          VF = [];
-        for (let UF = EF.exec(FF); UF; UF = EF.exec(FF))
-          if (!yF || yF(UF)) {
-            if (VF.push(UF), !LF.global) break;
-            "" === UF[0] && (EF.lastIndex = AF(FF, LF, EF.lastIndex))
-          } else EF.lastIndex = AF(FF, LF, UF.index);
-        return VF
-      }(FF, LF, yF)
+        return aI
+      }(II, LI, eI.notAfter) : function(II, LI, eI) {
+        const AI = new RegExp(LI.source, `${LI.flags.replace(/[gy]/g,"")}g`),
+          XI = [];
+        for (let aI = AI.exec(II); aI; aI = AI.exec(II))
+          if (!eI || eI(aI)) {
+            if (XI.push(aI), !LI.global) break;
+            "" === aI[0] && (AI.lastIndex = TI(II, LI, AI.lastIndex))
+          } else AI.lastIndex = TI(II, LI, aI.index);
+        return XI
+      }(II, LI, eI)
     }
 
-    function NF(FF, LF, yF, EF) {
-      let VF = "",
-        UF = 0;
-      for (const ZF of HF(FF, LF, yF)) VF += FF.slice(UF, ZF.index) + EF(ZF), UF = ZF.index + ZF[0].length;
-      return VF + FF.slice(UF)
+    function uI(II, LI, eI, AI) {
+      let XI = "",
+        aI = 0;
+      for (const KI of GI(II, LI, eI)) XI += II.slice(aI, KI.index) + AI(KI), aI = KI.index + KI[0].length;
+      return XI + II.slice(aI)
     }
 
-    function rF(FF, LF, yF) {
-      const EF = [];
-      let VF = 0;
-      for (const UF of HF(FF, LF, yF)) EF.push(FF.slice(VF, UF.index)), VF = UF.index + UF[0].length;
-      return [...EF, FF.slice(VF)]
+    function yI(II, LI, eI) {
+      const AI = [];
+      let XI = 0;
+      for (const aI of GI(II, LI, eI)) AI.push(II.slice(XI, aI.index)), XI = aI.index + aI[0].length;
+      return [...AI, II.slice(XI)]
     }
 
-    function AF(FF, LF, yF) {
-      var EF;
-      return yF + (LF.unicode && (null !== (EF = FF.codePointAt(yF)) && void 0 !== EF ? EF : 0) > 65535 ? 2 : 1)
+    function TI(II, LI, eI) {
+      var AI;
+      return eI + (LI.unicode && (null !== (AI = II.codePointAt(eI)) && void 0 !== AI ? AI : 0) > 65535 ? 2 : 1)
     }
   },
-  54739: FF => {
-    function LF(FF) {
-      var LF = new Error("Cannot find module '" + FF + "'");
-      throw LF.code = "MODULE_NOT_FOUND", LF
+  54809: II => {
+    function LI(II) {
+      var LI = new Error("Cannot find module '" + II + "'");
+      throw LI.code = "MODULE_NOT_FOUND", LI
     }
-    LF.keys = () => [], LF.resolve = LF, LF.id = 54739, FF.exports = LF
+    LI.keys = () => [], LI.resolve = LI, LI.id = 54809, II.exports = LI
   },
-  54692: () => {},
-  54727: () => {},
-  54706: () => {},
-  54745: () => {},
-  54720: () => {},
-  54714: () => {},
-  54704: () => {},
-  54733: () => {}
+  54761: () => {},
+  54796: () => {},
+  54779: () => {},
+  54818: () => {},
+  54792: () => {},
+  54784: () => {},
+  54776: () => {},
+  54804: () => {}
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

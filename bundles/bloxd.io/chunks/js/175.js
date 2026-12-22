@@ -1,24 +1,24 @@
 export const id = 175;
 export const ids = [175];
 export const modules = {
-  43989: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      FORMER_BLOCK_IMAGE_NAMES: () => EF,
-      textureAnimationData: () => VF.q,
-      textureNameToIndex: () => VF.t
+  43825: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      FORMER_BLOCK_IMAGE_NAMES: () => AI,
+      textureAnimationData: () => XI.p,
+      textureNameToIndex: () => XI.r
     });
-    const EF = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((FF => [FF, `${FF}_block`])));
-    var VF = yF(9693)
+    const AI = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((II => [II, `${II}_block`])));
+    var XI = eI(9539)
   },
-  9810: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => VF,
-      e: () => UF
+  9662: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => XI,
+      g: () => aI
     });
-    var EF = yF(9733);
-    const VF = "Air",
-      UF = Object.freeze(new EF.e(VF, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var AI = eI(9580);
+    const XI = "Air",
+      aI = Object.freeze(new AI.g(XI, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

@@ -1,88 +1,88 @@
 export const id = 66;
 export const ids = [66];
 export const modules = {
-  55367: (FF, LF, yF) => {
-    yF.d(LF, {
-      startRenderLite: () => lF
+  55459: (II, LI, eI) => {
+    eI.d(LI, {
+      startRenderLite: () => RI
     });
-    var EF = yF(3363),
-      VF = yF(2484),
-      UF = yF(5887),
-      ZF = yF(747),
-      pF = yF(7760),
-      uF = yF(44443),
-      HF = yF(7751),
-      NF = yF(41748),
-      rF = yF(41917),
-      AF = yF(41859),
-      CF = yF(44311),
-      JF = yF(1669);
-    var GF = yF(6935),
-      eF = yF(55374);
-    const bF = new Map([
+    var AI = eI(3261),
+      XI = eI(2383),
+      aI = eI(5746),
+      KI = eI(784),
+      SI = eI(7679),
+      fI = eI(44307),
+      GI = eI(7670),
+      uI = eI(41652),
+      yI = eI(41814),
+      TI = eI(41760),
+      HI = eI(44169),
+      vI = eI(1615);
+    var cI = eI(6790),
+      JI = eI(55468);
+    const BI = new Map([
       ["r", " retry"],
       ["f", " fallback"]
     ]);
-    class vF {
-      constructor(FF) {
-        this.label = void 0, this.noted = void 0, this.lines = 0, this.atMs = -1 / 0, this.label = FF
+    class hI {
+      constructor(II) {
+        this.label = void 0, this.noted = void 0, this.lines = 0, this.atMs = -1 / 0, this.label = II
       }
-      line(FF, LF) {
-        const yF = this.lines < 10 ? 6e4 : 6e5;
-        return void 0 === FF || FF === this.noted || LF - this.atMs < yF ? null : (this.noted = FF, this.lines++, this.atMs = LF, `${this.label}: ${FF}`)
+      line(II, LI) {
+        const eI = this.lines < 10 ? 6e4 : 6e5;
+        return void 0 === II || II === this.noted || LI - this.atMs < eI ? null : (this.noted = II, this.lines++, this.atMs = LI, `${this.label}: ${II}`)
       }
     }
-    class QF {
+    class pI {
       constructor() {
-        this.failuresLogged = 0, this.linkLinesLogged = 0, this.heldLogged = !1, this.links = new vF("gl links"), this.programUse = new vF("gl programs")
+        this.failuresLogged = 0, this.linkLinesLogged = 0, this.heldLogged = !1, this.links = new hI("gl links"), this.programUse = new hI("gl programs")
       }
-      linkLines(FF) {
-        if (!FF) return [];
-        const [LF, ...yF] = FF.split("\n"), EF = Number(LF), VF = EF - this.linkLinesLogged, UF = yF.slice(Math.max(0, -VF));
-        return this.linkLinesLogged = EF + yF.length, VF > 0 ? [`gl link lines: ${VF} not logged`, ...UF] : UF
+      linkLines(II) {
+        if (!II) return [];
+        const [LI, ...eI] = II.split("\n"), AI = Number(LI), XI = AI - this.linkLinesLogged, aI = eI.slice(Math.max(0, -XI));
+        return this.linkLinesLogged = AI + eI.length, XI > 0 ? [`gl link lines: ${XI} not logged`, ...aI] : aI
       }
-      failures(FF) {
-        const LF = FF ? FF.split(" ") : [],
-          yF = LF.slice(this.failuresLogged).map((FF => {
-            var LF;
-            const [yF, EF] = FF.split(":"), VF = null !== (LF = bF.get(yF.slice(-1))) && void 0 !== LF ? LF : "";
-            return `gl link failed: program row ${parseInt(yF)}${VF}, read ${EF} ms after issue`
+      failures(II) {
+        const LI = II ? II.split(" ") : [],
+          eI = LI.slice(this.failuresLogged).map((II => {
+            var LI;
+            const [eI, AI] = II.split(":"), XI = null !== (LI = BI.get(eI.slice(-1))) && void 0 !== LI ? LI : "";
+            return `gl link failed: program row ${parseInt(eI)}${XI}, read ${AI} ms after issue`
           }));
-        return this.failuresLogged = LF.length, yF
+        return this.failuresLogged = LI.length, eI
       }
-      heldAtBackstop(FF) {
-        return this.heldLogged || void 0 === FF ? null : (this.heldLogged = !0, `first view by the backstop, draws held for programs ${FF}`)
+      heldAtBackstop(II) {
+        return this.heldLogged || void 0 === II ? null : (this.heldLogged = !0, `first view by the backstop, draws held for programs ${II}`)
       }
-      summaryLines(FF, LF, yF, EF) {
-        const VF = this.links.line(FF, yF);
-        return [VF && `${VF}; tab ${(0,eF.i)(EF)}`, this.programUse.line(LF, yF)].filter((FF => null !== FF))
+      summaryLines(II, LI, eI, AI) {
+        const XI = this.links.line(II, eI);
+        return [XI && `${XI}; tab ${(0,JI.g)(AI)}`, this.programUse.line(LI, eI)].filter((II => null !== II))
       }
     }
-    var MF = yF(7582),
-      wF = yF(12905);
-    class aF {
+    var zI = eI(7481),
+      dI = eI(12742);
+    class CI {
       constructor() {
         this.lastEndMs = -1, this.afterVisibility = !1
       }
       restart() {
         this.lastEndMs = -1, this.afterVisibility = !1
       }
-      visibilityChanged(FF) {
-        this.lastEndMs = -1, this.afterVisibility = FF
+      visibilityChanged(II) {
+        this.lastEndMs = -1, this.afterVisibility = II
       }
-      frame(FF) {
-        if (FF.nested) return "nested";
-        const LF = this.lastEndMs >= 0 ? FF.enteredMs - this.lastEndMs : this.afterVisibility ? "visibility" : "first";
-        return this.lastEndMs = FF.coreEndMs, this.afterVisibility = !1, LF
+      frame(II) {
+        if (II.nested) return "nested";
+        const LI = this.lastEndMs >= 0 ? II.enteredMs - this.lastEndMs : this.afterVisibility ? "visibility" : "first";
+        return this.lastEndMs = II.coreEndMs, this.afterVisibility = !1, LI
       }
     }
 
-    function RF(FF, LF) {
-      return "first" === FF ? "the first frame" : "visibility" === FF ? "the first frame since the tab was hidden or shown" : "nested" === FF ? "inside another frame's call" : `${(0,wF.b)(FF)} ms since the last frame's call${LF>0?` (${LF} animation frames skipped)`:""}`
+    function wI(II, LI) {
+      return "first" === II ? "the first frame" : "visibility" === II ? "the first frame since the tab was hidden or shown" : "nested" === II ? "inside another frame's call" : `${(0,dI.b)(II)} ms since the last frame's call${LI>0?` (${LI} animation frames skipped)`:""}`
     }
-    class qF {
-      constructor(FF, LF) {
-        this.max = FF, this.unlogged = LF, this.used = 0
+    class mI {
+      constructor(II, LI) {
+        this.max = II, this.unlogged = LI, this.used = 0
       }
       restart() {
         this.used = 0
@@ -90,80 +90,80 @@ export const modules = {
       get left() {
         return this.used < this.max
       }
-      take(FF) {
-        return this.used++, this.used === this.max ? `${FF}; ${this.unlogged}` : FF
+      take(II) {
+        return this.used++, this.used === this.max ? `${II}; ${this.unlogged}` : II
       }
     }
-    class gF {
+    class UI {
       constructor() {
-        this.firstMs = -1, this.gap = new aF, this.lines = new qF(30, "later slow frames off the view's lines unlogged"), this.hiddenAtFirstMs = 0, this.viewMs = -1, this.hiddenAtViewMs = 0, this.viewLines = new qF(60, "later slow frames in the view's window unlogged")
+        this.firstMs = -1, this.gap = new CI, this.lines = new mI(30, "later slow frames off the view's lines unlogged"), this.hiddenAtFirstMs = 0, this.viewMs = -1, this.hiddenAtViewMs = 0, this.viewLines = new mI(60, "later slow frames in the view's window unlogged")
       }
       restart() {
         this.firstMs = -1, this.gap.restart(), this.lines.restart()
       }
-      viewed(FF, LF) {
-        this.viewMs < 0 && (this.viewMs = FF, this.hiddenAtViewMs = LF)
+      viewed(II, LI) {
+        this.viewMs < 0 && (this.viewMs = II, this.hiddenAtViewMs = LI)
       }
       visibilityChanged() {
         this.gap.visibilityChanged(this.firstMs >= 0)
       }
-      frame(FF, LF) {
-        this.firstMs < 0 && (this.firstMs = FF.enteredMs, this.hiddenAtFirstMs = LF.hiddenMs);
-        const yF = this.gap.frame(FF);
-        if (LF.hidden || FF.coreEndMs - FF.enteredMs < 100 && ("number" !== typeof yF || yF < 150)) return null;
-        const EF = this.viewMs >= 0 && FF.enteredMs >= this.viewMs ? FF.enteredMs - this.viewMs : null;
-        if (null !== EF && EF - (LF.hiddenMs - this.hiddenAtViewMs) <= 3e4) return this.viewLines.left ? this.viewLines.take(fF(FF, yF, EF)) : null;
-        return FF.enteredMs - this.firstMs - (LF.hiddenMs - this.hiddenAtFirstMs) > 6e4 || !this.lines.left ? null : this.lines.take(fF(FF, yF, EF))
+      frame(II, LI) {
+        this.firstMs < 0 && (this.firstMs = II.enteredMs, this.hiddenAtFirstMs = LI.hiddenMs);
+        const eI = this.gap.frame(II);
+        if (LI.hidden || II.coreEndMs - II.enteredMs < 100 && ("number" !== typeof eI || eI < 150)) return null;
+        const AI = this.viewMs >= 0 && II.enteredMs >= this.viewMs ? II.enteredMs - this.viewMs : null;
+        if (null !== AI && AI - (LI.hiddenMs - this.hiddenAtViewMs) <= 3e4) return this.viewLines.left ? this.viewLines.take(sI(II, eI, AI)) : null;
+        return II.enteredMs - this.firstMs - (LI.hiddenMs - this.hiddenAtFirstMs) > 6e4 || !this.lines.left ? null : this.lines.take(sI(II, eI, AI))
       }
     }
 
-    function fF(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const EF = FF.coreReturnedMs - FF.coreStartMs,
-        VF = FF.tickUs / 1e3,
-        UF = FF.renderUs / 1e3,
-        ZF = null === yF ? "" : `, view +${Math.round(yF)}`;
-      return `slow frame +${Math.round(FF.enteredMs)} (${function(FF){switch(FF.caller){case"animationFrame":return FF.nested?"event's frame":"animation frame";case"socket":return"socket's frame";case"starved":return"starved page's frame";case"other":return"event's frame"}}(FF)}, ${FF.kind}${ZF}): ${RF(LF,FF.skippedAnimationFrames)}; feeds ${(0,wF.b)(FF.coreStartMs-FF.enteredMs)} ms, core ${(0,wF.b)(EF)} ms (before ticks ${(0,wF.b)(Math.max(0,EF-VF-UF))}, ${FF.ticks} ticks ${(0,wF.b)(VF)}, render ${(0,wF.b)(UF)}), events ${(0,wF.b)(FF.coreEndMs-FF.coreReturnedMs)} ms; net ${(0,wF.b)(FF.netUs/1e3)} ms, kept ${FF.netKept} B, streak ${FF.netStreak}${FF.netAll?", read all":""}` + function(FF) {
-        if (0 === FF.renderUs) return "";
-        const LF = Math.max(0, FF.renderUs - FF.sendsUs - FF.prepUs - FF.drawUs - FF.emitUs);
-        return `; render split: sends ${(0,wF.b)(FF.sendsUs/1e3)}, prep ${(0,wF.b)(FF.prepUs/1e3)}, gl ${(0,wF.b)(FF.drawUs/1e3)}, emit ${(0,wF.b)(FF.emitUs/1e3)}, other ${(0,wF.b)(LF/1e3)}`
-      }(FF) + function(FF) {
-        if (0 === FF.eventsReadMs) return "";
-        const LF = 0 === FF.afterWalkMs ? FF.coreEndMs : FF.afterWalkMs,
-          yF = FF.eventsReadMs - FF.coreReturnedMs;
-        return `; events split: read ${(0,wF.b)(yF)}, walk ${(0,wF.b)(LF-FF.eventsReadMs)}, after ${(0,wF.b)(FF.coreEndMs-LF)}`
-      }(FF)
+    function sI(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const AI = II.coreReturnedMs - II.coreStartMs,
+        XI = II.tickUs / 1e3,
+        aI = II.renderUs / 1e3,
+        KI = null === eI ? "" : `, view +${Math.round(eI)}`;
+      return `slow frame +${Math.round(II.enteredMs)} (${function(II){switch(II.caller){case"animationFrame":return II.nested?"event's frame":"animation frame";case"socket":return"socket's frame";case"starved":return"starved page's frame";case"other":return"event's frame"}}(II)}, ${II.kind}${KI}): ${wI(LI,II.skippedAnimationFrames)}; feeds ${(0,dI.b)(II.coreStartMs-II.enteredMs)} ms, core ${(0,dI.b)(AI)} ms (before ticks ${(0,dI.b)(Math.max(0,AI-XI-aI))}, ${II.ticks} ticks ${(0,dI.b)(XI)}, render ${(0,dI.b)(aI)}), events ${(0,dI.b)(II.coreEndMs-II.coreReturnedMs)} ms; net ${(0,dI.b)(II.netUs/1e3)} ms, kept ${II.netKept} B, streak ${II.netStreak}${II.netAll?", read all":""}` + function(II) {
+        if (0 === II.renderUs) return "";
+        const LI = Math.max(0, II.renderUs - II.sendsUs - II.prepUs - II.drawUs - II.emitUs);
+        return `; render split: sends ${(0,dI.b)(II.sendsUs/1e3)}, prep ${(0,dI.b)(II.prepUs/1e3)}, gl ${(0,dI.b)(II.drawUs/1e3)}, emit ${(0,dI.b)(II.emitUs/1e3)}, other ${(0,dI.b)(LI/1e3)}`
+      }(II) + function(II) {
+        if (0 === II.eventsReadMs) return "";
+        const LI = 0 === II.afterWalkMs ? II.coreEndMs : II.afterWalkMs,
+          eI = II.eventsReadMs - II.coreReturnedMs;
+        return `; events split: read ${(0,dI.b)(eI)}, walk ${(0,dI.b)(LI-II.eventsReadMs)}, after ${(0,dI.b)(II.coreEndMs-LI)}`
+      }(II)
     }
-    const tF = ["glCalls", "glBufferWrites", "glBufferBytes", "glTextureUploads", "glTextureBytes", "glPrograms"],
-      XF = 2 ** 31;
+    const WI = ["glCalls", "glBufferWrites", "glBufferBytes", "glTextureUploads", "glTextureBytes", "glPrograms"],
+      FI = 2 ** 31;
 
-    function kF(FF, LF) {
-      const yF = {};
-      for (const EF of tF) {
-        if (void 0 === LF) {
-          yF[EF] = FF[EF];
+    function lI(II, LI) {
+      const eI = {};
+      for (const AI of WI) {
+        if (void 0 === LI) {
+          eI[AI] = II[AI];
           continue
         }
-        const VF = FF[EF] - LF[EF] >>> 0;
-        if (VF >= XF) return null;
-        yF[EF] = VF
+        const XI = II[AI] - LI[AI] >>> 0;
+        if (XI >= FI) return null;
+        eI[AI] = XI
       }
-      return yF
+      return eI
     }
 
-    function PF(FF) {
-      return `${Math.round(FF/1024)} KB`
+    function nI(II) {
+      return `${Math.round(II/1024)} KB`
     }
 
-    function nF(FF) {
-      const LF = null === FF.draws ? "draws unread" : `${FF.draws} draws`;
-      if (null === FF.gl) return `${FF.kind} ${LF}, GL counts unread`;
-      const yF = FF.gl;
-      return 0 === yF.glCalls && null !== FF.draws && FF.draws > 0 ? `${FF.kind} ${LF}` : `${FF.kind} ${LF}, ${yF.glCalls} GL calls, ${yF.glBufferWrites} buffer writes ${PF(yF.glBufferBytes)}, ${yF.glTextureUploads} texture uploads ${PF(yF.glTextureBytes)}, ${yF.glPrograms} program switches`
+    function DI(II) {
+      const LI = null === II.draws ? "draws unread" : `${II.draws} draws`;
+      if (null === II.gl) return `${II.kind} ${LI}, GL counts unread`;
+      const eI = II.gl;
+      return 0 === eI.glCalls && null !== II.draws && II.draws > 0 ? `${II.kind} ${LI}` : `${II.kind} ${LI}, ${eI.glCalls} GL calls, ${eI.glBufferWrites} buffer writes ${nI(eI.glBufferBytes)}, ${eI.glTextureUploads} texture uploads ${nI(eI.glTextureBytes)}, ${eI.glPrograms} program switches`
     }
-    class IF {
+    class OI {
       constructor() {
-        this.gap = new aF, this.framesSeen = !1, this.lines = 0, this.lastGl = null, this.lastGpuTimed = null, this.lastGpuUs = 0, this.before = []
+        this.gap = new CI, this.framesSeen = !1, this.lines = 0, this.lastGl = null, this.lastGpuTimed = null, this.lastGpuUs = 0, this.before = []
       }
       restart() {
         this.gap.restart(), this.framesSeen = !1, this.lines = 0, this.lastGl = null, this.lastGpuTimed = null, this.before.length = 0
@@ -171,55 +171,55 @@ export const modules = {
       visibilityChanged() {
         this.gap.visibilityChanged(this.framesSeen)
       }
-      frame(FF, LF) {
-        const yF = this.work(FF),
-          EF = this.gap.frame(FF);
+      frame(II, LI) {
+        const eI = this.work(II),
+          AI = this.gap.frame(II);
         this.framesSeen = !0;
-        let VF = null;
-        return ("number" === typeof EF && EF >= 1e3 || FF.coreEndMs - FF.enteredMs >= 1e3) && !LF.hidden && this.lines < 10 && (this.lines++, VF = function(FF, LF, yF, EF) {
-          const VF = RF(LF, FF.skippedAnimationFrames),
-            UF = 0 === yF.length ? "no frames before it seen" : yF.map(nF).join(" | ");
-          return `stalled frame +${Math.round(FF.enteredMs)} (${FF.kind}): ${VF}, call ${(0,wF.b)(FF.coreEndMs-FF.enteredMs)} ms; the ${yF.length} frames before, oldest first: ${UF}; itself: ${nF(EF)}; ${function(FF){let LF=0,yF=0;for(const EF of FF)LF+=EF.gpuTimed,yF+=EF.gpuUs;return 0===LF?"gpu timer read none back":`gpu timer read ${LF} back, mean ${(0,wF.b)(yF/LF/1e3)} ms`}([...yF,EF])}`
-        }(FF, EF, this.before, yF), 10 === this.lines && (VF += "; later stalled frames unlogged")), this.before.push(yF), this.before.length > 4 && this.before.shift(), VF
+        let XI = null;
+        return ("number" === typeof AI && AI >= 1e3 || II.coreEndMs - II.enteredMs >= 1e3) && !LI.hidden && this.lines < 10 && (this.lines++, XI = function(II, LI, eI, AI) {
+          const XI = wI(LI, II.skippedAnimationFrames),
+            aI = 0 === eI.length ? "no frames before it seen" : eI.map(DI).join(" | ");
+          return `stalled frame +${Math.round(II.enteredMs)} (${II.kind}): ${XI}, call ${(0,dI.b)(II.coreEndMs-II.enteredMs)} ms; the ${eI.length} frames before, oldest first: ${aI}; itself: ${DI(AI)}; ${function(II){let LI=0,eI=0;for(const AI of II)LI+=AI.gpuTimed,eI+=AI.gpuUs;return 0===LI?"gpu timer read none back":`gpu timer read ${LI} back, mean ${(0,dI.b)(eI/LI/1e3)} ms`}([...eI,AI])}`
+        }(II, AI, this.before, eI), 10 === this.lines && (XI += "; later stalled frames unlogged")), this.before.push(eI), this.before.length > 4 && this.before.shift(), XI
       }
-      work(FF) {
-        const LF = null === FF.census ? null : kF(FF.census),
-          yF = null !== FF.census && null !== this.lastGl ? kF(FF.census, this.lastGl) : null,
-          EF = null === this.lastGpuTimed ? 0 : FF.gpuTimed - this.lastGpuTimed >>> 0,
-          VF = null === this.lastGpuTimed ? 0 : FF.gpuUs - this.lastGpuUs >>> 0,
-          UF = EF >= XF || VF >= XF ? {
+      work(II) {
+        const LI = null === II.census ? null : lI(II.census),
+          eI = null !== II.census && null !== this.lastGl ? lI(II.census, this.lastGl) : null,
+          AI = null === this.lastGpuTimed ? 0 : II.gpuTimed - this.lastGpuTimed >>> 0,
+          XI = null === this.lastGpuTimed ? 0 : II.gpuUs - this.lastGpuUs >>> 0,
+          aI = AI >= FI || XI >= FI ? {
             gpuTimed: 0,
             gpuUs: 0
           } : {
-            gpuTimed: EF,
-            gpuUs: VF
+            gpuTimed: AI,
+            gpuUs: XI
           };
-        return this.lastGl = LF, this.lastGpuTimed = FF.gpuTimed, this.lastGpuUs = FF.gpuUs, {
-          kind: FF.kind,
-          draws: null === FF.census ? null : "drawn" === FF.kind ? (0, uF.d)(FF.census) : 0,
-          gl: yF,
-          ...UF
+        return this.lastGl = LI, this.lastGpuTimed = II.gpuTimed, this.lastGpuUs = II.gpuUs, {
+          kind: II.kind,
+          draws: null === II.census ? null : "drawn" === II.kind ? (0, fI.d)(II.census) : 0,
+          gl: eI,
+          ...aI
         }
       }
     }
-    class DF {
+    class MI {
       constructor() {
         this.frames = 0, this.drawn = 0, this.paced = 0, this.gapMaxMs = 0, this.longGaps = 0, this.renderUs = 0, this.renderUsMax = 0, this.lastDrawnMs = null
       }
-      frame(FF, LF, yF) {
-        if ("none" !== LF && (this.frames++, "paced" === LF && this.paced++, "drawn" === LF)) {
-          if (this.drawn++, this.renderUs += yF, this.renderUsMax = Math.max(this.renderUsMax, yF), null !== this.lastDrawnMs) {
-            const LF = FF - this.lastDrawnMs;
-            this.gapMaxMs = Math.max(this.gapMaxMs, LF), LF >= 50 && this.longGaps++
+      frame(II, LI, eI) {
+        if ("none" !== LI && (this.frames++, "paced" === LI && this.paced++, "drawn" === LI)) {
+          if (this.drawn++, this.renderUs += eI, this.renderUsMax = Math.max(this.renderUsMax, eI), null !== this.lastDrawnMs) {
+            const LI = II - this.lastDrawnMs;
+            this.gapMaxMs = Math.max(this.gapMaxMs, LI), LI >= 50 && this.longGaps++
           }
-          this.lastDrawnMs = FF
+          this.lastDrawnMs = II
         }
       }
       restart() {
         this.take(), this.lastDrawnMs = null
       }
       take() {
-        const FF = {
+        const II = {
           frames: this.frames,
           drawn: this.drawn,
           paced: this.paced,
@@ -228,23 +228,23 @@ export const modules = {
           renderUs: this.renderUs,
           renderUsMax: this.renderUsMax
         };
-        return this.frames = 0, this.drawn = 0, this.paced = 0, this.gapMaxMs = 0, this.longGaps = 0, this.renderUs = 0, this.renderUsMax = 0, FF
+        return this.frames = 0, this.drawn = 0, this.paced = 0, this.gapMaxMs = 0, this.longGaps = 0, this.renderUs = 0, this.renderUsMax = 0, II
       }
     }
 
-    function WF(FF) {
-      return (FF / 1048576).toFixed(1)
+    function NI(II) {
+      return (II / 1048576).toFixed(1)
     }
 
-    function KF(FF, LF) {
-      const yF = FF / LF;
-      return yF >= 10 ? `${Math.round(yF)}` : yF.toFixed(1).replace(/\.0$/, "")
+    function ZI(II, LI) {
+      const eI = II / LI;
+      return eI >= 10 ? `${Math.round(eI)}` : eI.toFixed(1).replace(/\.0$/, "")
     }
 
-    function cF(FF, LF) {
-      return `${(FF/LF/1024).toFixed(1)} KiB`
+    function jI(II, LI) {
+      return `${(II/LI/1024).toFixed(1)} KiB`
     }
-    const mF = [
+    const QI = [
         ["glDraws", "draws"],
         ["glBufferBinds", "bindBuffer"],
         ["glRangeBinds", "bindBufferRange"],
@@ -255,271 +255,271 @@ export const modules = {
         ["glPrograms", "useProgram"],
         ["glTextureBinds", "texture binds"]
       ],
-      hF = 2 ** 31;
+      iI = 2 ** 31;
 
-    function zF(FF, LF) {
-      const yF = LF.windowMs / 1e3,
-        EF = [`${Math.round(yF)}s: ${FF.drawn} drawn (${(FF.drawn/yF).toFixed(1)}/s), ${FF.paced} paced, ${FF.frames-FF.drawn-FF.paced} skipped`, `gap max ${Math.round(FF.gapMaxMs)} ms, ${FF.longGaps} over 50 ms`, `render cpu ${FF.drawn?(FF.renderUs/FF.drawn/1e3).toFixed(2):"-"} ms mean, ${(FF.renderUsMax/1e3).toFixed(1)} max`];
-      null !== LF.gpu && EF.push(`gpu ${LF.gpu.timed?(LF.gpu.us/LF.gpu.timed/1e3).toFixed(2):"-"} ms mean of ${LF.gpu.timed} timed`);
-      const VF = LF.census;
-      EF.push(null === VF ? "draws none yet" : `draws ${(0,uF.d)(VF)} (terrain ${VF.terrainOpaque}+${VF.terrainTransparent}, pack ${VF.terrainPack}, meshes ${VF.regular+VF.thin+VF.line+VF.text} (${VF.text} text, ${VF.thin} thin, ${VF.line} line), sky ${VF.earthSky+VF.skyMeshes}, particles ${VF.particles})`), null !== VF && VF.ringCopiesMax > 0 && EF.push(`frame rings ${VF.ringCopiesMax} copies max, ${VF.ringBusyWrites} busy writes so far`);
-      const UF = null !== VF && null !== LF.censusBefore ? function(FF, LF, yF) {
-        const EF = yF => LF[yF] - FF[yF] >>> 0,
-          VF = EF("glCalls");
-        if (yF <= 0 || 0 === VF || VF >= hF) return null;
-        let UF = VF;
-        const ZF = [];
-        for (const [pF, uF, HF] of mF) {
-          const FF = EF(pF),
-            LF = void 0 === HF ? 0 : EF(HF);
-          if (UF -= FF, UF < 0 || LF >= hF) return null;
-          ZF.push(`${uF} ${KF(FF,yF)}${void 0===HF?"":` of ${cF(LF,yF)}`}`)
+    function VI(II, LI) {
+      const eI = LI.windowMs / 1e3,
+        AI = [`${Math.round(eI)}s: ${II.drawn} drawn (${(II.drawn/eI).toFixed(1)}/s), ${II.paced} paced, ${II.frames-II.drawn-II.paced} skipped`, `gap max ${Math.round(II.gapMaxMs)} ms, ${II.longGaps} over 50 ms`, `render cpu ${II.drawn?(II.renderUs/II.drawn/1e3).toFixed(2):"-"} ms mean, ${(II.renderUsMax/1e3).toFixed(1)} max`];
+      null !== LI.gpu && AI.push(`gpu ${LI.gpu.timed?(LI.gpu.us/LI.gpu.timed/1e3).toFixed(2):"-"} ms mean of ${LI.gpu.timed} timed`);
+      const XI = LI.census;
+      AI.push(null === XI ? "draws none yet" : `draws ${(0,fI.d)(XI)} (terrain ${XI.terrainOpaque}+${XI.terrainTransparent}, pack ${XI.terrainPack}, meshes ${XI.regular+XI.thin+XI.line+XI.text} (${XI.text} text, ${XI.thin} thin, ${XI.line} line), sky ${XI.earthSky+XI.skyMeshes}, particles ${XI.particles})`), null !== XI && XI.ringCopiesMax > 0 && AI.push(`frame rings ${XI.ringCopiesMax} copies max, ${XI.ringBusyWrites} busy writes so far`);
+      const aI = null !== XI && null !== LI.censusBefore ? function(II, LI, eI) {
+        const AI = eI => LI[eI] - II[eI] >>> 0,
+          XI = AI("glCalls");
+        if (eI <= 0 || 0 === XI || XI >= iI) return null;
+        let aI = XI;
+        const KI = [];
+        for (const [SI, fI, GI] of QI) {
+          const II = AI(SI),
+            LI = void 0 === GI ? 0 : AI(GI);
+          if (aI -= II, aI < 0 || LI >= iI) return null;
+          KI.push(`${fI} ${ZI(II,eI)}${void 0===GI?"":` of ${jI(LI,eI)}`}`)
         }
-        return `gl calls ${KF(VF,yF)} a drawn frame (${ZF.join(", ")}, other ${KF(UF,yF)})`
-      }(LF.censusBefore, VF, FF.drawn) : null;
-      null !== UF && EF.push(UF);
-      const ZF = null === LF.gpuBytesBefore ? "" : ` (${LF.gpuBytes>=LF.gpuBytesBefore?"+":"-"}${WF(Math.abs(LF.gpuBytes-LF.gpuBytesBefore))})`;
-      return EF.push(`gpu mem ${WF(LF.gpuBytes)} MiB${ZF}`), EF.push(`pending ${LF.pending}`, "terrain " + (LF.terrainDrawn ? "drawn" : "not drawn yet")), LF.eventsUnlogged > 0 && EF.push(`${LF.eventsUnlogged} events unlogged`), EF.join("; ")
+        return `gl calls ${ZI(XI,eI)} a drawn frame (${KI.join(", ")}, other ${ZI(aI,eI)})`
+      }(LI.censusBefore, XI, II.drawn) : null;
+      null !== aI && AI.push(aI);
+      const KI = null === LI.gpuBytesBefore ? "" : ` (${LI.gpuBytes>=LI.gpuBytesBefore?"+":"-"}${NI(Math.abs(LI.gpuBytes-LI.gpuBytesBefore))})`;
+      return AI.push(`gpu mem ${NI(LI.gpuBytes)} MiB${KI}`), AI.push(`pending ${LI.pending}`, "terrain " + (LI.terrainDrawn ? "drawn" : "not drawn yet")), LI.eventsUnlogged > 0 && AI.push(`${LI.eventsUnlogged} events unlogged`), AI.join("; ")
     }
-    class BF {
+    class EI {
       constructor() {
         this.logged = 0, this.seen = new Set, this.unlogged = 0
       }
-      admit(FF) {
-        return this.logged >= 20 || this.seen.has(FF) ? (this.unlogged++, null) : (this.seen.add(FF), this.logged++, 20 === this.logged ? `(the last event line: later ones are counted in the summaries) ${FF}` : FF)
+      admit(II) {
+        return this.logged >= 20 || this.seen.has(II) ? (this.unlogged++, null) : (this.seen.add(II), this.logged++, 20 === this.logged ? `(the last event line: later ones are counted in the summaries) ${II}` : II)
       }
       takeUnlogged() {
-        const FF = this.unlogged;
-        return this.unlogged = 0, FF
+        const II = this.unlogged;
+        return this.unlogged = 0, II
       }
     }
 
-    function oF(FF) {
-      (0, JF.i)("renderlite", FF)
+    function xI(II) {
+      (0, vI.l)("renderlite", II)
     }
-    class sF {
-      constructor(FF) {
-        this.frames = new DF, this.slowFrames = new gF, this.stalls = new IF, this.decodeLines = 0, this.events = new BF, this.programLines = new QF, this.compileSummary = new vF("webgpu compiles"), this.hidden = new eF.e, this.session = null, this.sampled = null, this.gpuTimed = 0, this.gpuUs = 0, this.gpuBytes = null, this.censusAtStart = null, this.windowStart = performance.now(), this.windows = 0, this.rendererLogged = !1, this.gridLogged = !1, this.prejoinLogged = null, this.underwaterPrewarmLogged = null, this.webGpu = void 0, this.decoded = FF => {
-          const LF = this.decodeLines < 20 ? function(FF) {
-            var LF;
-            const yF = FF.returnedMs - FF.startMs;
-            return yF < 20 && FF.width * FF.height * 4 < 1048576 ? null : `image decode ${null===FF.url?"bytes":null!==(LF=FF.url.split("?")[0].split("/").pop())&&void 0!==LF?LF:FF.url} ${FF.width}x${FF.height} (${Math.round(FF.bytes/1024)} KB PNG) +${Math.round(FF.startMs)}: call ${(0,wF.b)(yF)} ms, bitmap ${(0,wF.b)(FF.resolvedMs-FF.returnedMs)} ms after`
-          }(FF) : null;
-          null !== LF && (this.decodeLines++, oF(LF))
+    class YI {
+      constructor(II) {
+        this.frames = new MI, this.slowFrames = new UI, this.stalls = new OI, this.decodeLines = 0, this.events = new EI, this.programLines = new pI, this.compileSummary = new hI("webgpu compiles"), this.hidden = new JI.e, this.session = null, this.sampled = null, this.gpuTimed = 0, this.gpuUs = 0, this.gpuBytes = null, this.censusAtStart = null, this.windowStart = performance.now(), this.windows = 0, this.rendererLogged = !1, this.gridLogged = !1, this.prejoinLogged = null, this.underwaterPrewarmLogged = null, this.webGpu = void 0, this.decoded = II => {
+          const LI = this.decodeLines < 20 ? function(II) {
+            var LI;
+            const eI = II.returnedMs - II.startMs;
+            return eI < 20 && II.width * II.height * 4 < 1048576 ? null : `image decode ${null===II.url?"bytes":null!==(LI=II.url.split("?")[0].split("/").pop())&&void 0!==LI?LI:II.url} ${II.width}x${II.height} (${Math.round(II.bytes/1024)} KB PNG) +${Math.round(II.startMs)}: call ${(0,dI.b)(eI)} ms, bitmap ${(0,dI.b)(II.resolvedMs-II.returnedMs)} ms after`
+          }(II) : null;
+          null !== LI && (this.decodeLines++, xI(LI))
         }, this.visibilityChanged = () => {
-          const FF = performance.now();
-          this.hidden.changed(FF), this.slowFrames.visibilityChanged(), this.stalls.visibilityChanged(), this.restartWindow(FF)
-        }, this.Kr = () => {
-          var FF, LF;
-          const yF = this.session,
-            VF = (0, rF.h)(),
-            UF = performance.now();
-          var ZF;
-          if (this.logLinks(UF), this.logGrid(), null === yF || yF.isStopped || !0 !== (null === VF || void 0 === VF ? void 0 : VF.isCoreRunning)) return null === (ZF = window.bloxdRenderDebug) || void 0 === ZF || delete ZF.meshMaterials, void this.restartWindow(UF);
+          const II = performance.now();
+          this.hidden.changed(II), this.slowFrames.visibilityChanged(), this.stalls.visibilityChanged(), this.restartWindow(II)
+        }, this.gy = () => {
+          var II, LI;
+          const eI = this.session,
+            XI = (0, yI.l)(),
+            aI = performance.now();
+          var KI;
+          if (this.logLinks(aI), this.logGrid(), null === eI || eI.isStopped || !0 !== (null === XI || void 0 === XI ? void 0 : XI.isCoreRunning)) return null === (KI = window.bloxdRenderDebug) || void 0 === KI || delete KI.meshMaterials, void this.restartWindow(aI);
           if (document.hidden) return;
-          if (UF - this.windowStart < 2500) return;
-          if (! function(FF) {
-              return FF < 12 || (FF - 12) % 3 === 2
+          if (aI - this.windowStart < 2500) return;
+          if (! function(II) {
+              return II < 12 || (II - 12) % 3 === 2
             }(this.windows++)) return;
           this.logRenderer();
-          const HF = yF.headerWord(pF.M.GpuTimed),
-            AF = yF.headerWord(pF.M.GpuFrameUs),
-            CF = this.sampled === yF ? {
-              timed: HF - this.gpuTimed >>> 0,
-              us: AF - this.gpuUs >>> 0
+          const GI = eI.headerWord(SI.R.GpuTimed),
+            TI = eI.headerWord(SI.R.GpuFrameUs),
+            HI = this.sampled === eI ? {
+              timed: GI - this.gpuTimed >>> 0,
+              us: TI - this.gpuUs >>> 0
             } : null,
-            JF = (0, uF.h)(VF.api),
-            GF = this.sampled === yF ? this.censusAtStart : null;
-          this.censusAtStart = JF, this.sampled = yF, this.gpuTimed = HF, this.gpuUs = AF;
-          const eF = null !== (FF = null === (LF = (0, NF.sb)((0, EF.z)())) || void 0 === LF ? void 0 : LF.lT()) && void 0 !== FF ? FF : 0;
-          oF(zF(this.frames.take(), {
-            windowMs: UF - this.windowStart,
-            gpu: CF,
-            census: JF,
-            censusBefore: GF,
-            gpuBytes: eF,
+            vI = (0, fI.f)(XI.api),
+            cI = this.sampled === eI ? this.censusAtStart : null;
+          this.censusAtStart = vI, this.sampled = eI, this.gpuTimed = GI, this.gpuUs = TI;
+          const JI = null !== (II = null === (LI = (0, uI.mb)((0, AI.u)())) || void 0 === LI ? void 0 : LI.fR()) && void 0 !== II ? II : 0;
+          xI(VI(this.frames.take(), {
+            windowMs: aI - this.windowStart,
+            gpu: HI,
+            census: vI,
+            censusBefore: cI,
+            gpuBytes: JI,
             gpuBytesBefore: this.gpuBytes,
-            pending: yF.headerWord(pF.M.RenderPending),
-            terrainDrawn: 0 !== (yF.headerWord(pF.M.LoadSteps) & pF.V.TerrainDrawn),
+            pending: eI.headerWord(SI.R.RenderPending),
+            terrainDrawn: 0 !== (eI.headerWord(SI.R.LoadSteps) & SI.bb.TerrainDrawn),
             eventsUnlogged: this.events.takeUnlogged()
           }));
-          const bF = window.bloxdRenderDebug;
-          void 0 !== (null === bF || void 0 === bF ? void 0 : bF.meshMaterials) && (oF(`mesh materials ${bF.meshMaterials}`), delete bF.meshMaterials), this.gpuBytes = eF, this.windowStart = UF
-        }, this.webGpu = "webgpu" === (null === FF || void 0 === FF ? void 0 : FF.backend), oF(`${(0,MF.e)(FF)}; client ${VF.p.client} (${VF.p.reason})`), setInterval(this.Kr, 5e3), document.addEventListener("visibilitychange", this.visibilityChanged), (0, CF.q)(this.decoded)
+          const BI = window.bloxdRenderDebug;
+          void 0 !== (null === BI || void 0 === BI ? void 0 : BI.meshMaterials) && (xI(`mesh materials ${BI.meshMaterials}`), delete BI.meshMaterials), this.gpuBytes = JI, this.windowStart = aI
+        }, this.webGpu = "webgpu" === (null === II || void 0 === II ? void 0 : II.backend), xI(`${(0,zI.b)(II)}; client ${XI.p.client} (${XI.p.reason})`), setInterval(this.gy, 5e3), document.addEventListener("visibilitychange", this.visibilityChanged), (0, HI.l)(this.decoded)
       }
-      frame(FF, LF, yF) {
-        const EF = performance.now();
-        var VF;
-        this.session !== FF && (null === (VF = window.bloxdRenderDebug) || void 0 === VF || delete VF.meshMaterials, this.slowFrames.restart(), this.stalls.restart(), FF.timesEvents = !0);
-        this.session = FF;
-        const UF = FF.headerWord(pF.M.RenderUs);
-        this.frames.frame(yF.coreStartMs, LF, "drawn" === LF ? UF : 0);
-        const ZF = {
+      frame(II, LI, eI) {
+        const AI = performance.now();
+        var XI;
+        this.session !== II && (null === (XI = window.bloxdRenderDebug) || void 0 === XI || delete XI.meshMaterials, this.slowFrames.restart(), this.stalls.restart(), II.timesEvents = !0);
+        this.session = II;
+        const aI = II.headerWord(SI.R.RenderUs);
+        this.frames.frame(eI.coreStartMs, LI, "drawn" === LI ? aI : 0);
+        const KI = {
             hidden: document.hidden,
-            hiddenMs: this.hidden.totals(EF).hiddenMs
+            hiddenMs: this.hidden.totals(AI).hiddenMs
           },
-          HF = this.slowFrames.frame({
-            ...yF,
-            coreReturnedMs: FF.coreReturnedMs,
-            coreEndMs: EF,
-            tickUs: FF.headerWord(pF.M.TickUs),
-            renderUs: UF,
-            ticks: FF.headerWord(pF.M.TicksRun),
-            kind: LF,
-            netUs: FF.headerWord(pF.M.NetDrainUs),
-            netKept: FF.headerWord(pF.M.NetInKept),
-            netStreak: FF.headerWord(pF.M.NetKeptStreak),
-            sendsUs: FF.headerWord(pF.M.RenderSendsUs),
-            prepUs: FF.headerWord(pF.M.RenderPrepUs),
-            drawUs: FF.headerWord(pF.M.RenderDrawUs),
-            emitUs: FF.headerWord(pF.M.RenderEmitUs),
-            eventsReadMs: FF.eventsReadMs,
-            afterWalkMs: FF.afterWalkMs
-          }, ZF);
-        null !== HF && oF(HF);
-        const NF = (0, rF.h)(),
-          AF = this.stalls.frame({
-            ...yF,
-            coreEndMs: EF,
-            kind: LF,
-            census: !0 === (null === NF || void 0 === NF ? void 0 : NF.isCoreRunning) ? (0, uF.h)(NF.api) : null,
-            gpuTimed: FF.headerWord(pF.M.GpuTimed),
-            gpuUs: FF.headerWord(pF.M.GpuFrameUs)
-          }, ZF);
-        null !== AF && oF(AF)
+          GI = this.slowFrames.frame({
+            ...eI,
+            coreReturnedMs: II.coreReturnedMs,
+            coreEndMs: AI,
+            tickUs: II.headerWord(SI.R.TickUs),
+            renderUs: aI,
+            ticks: II.headerWord(SI.R.TicksRun),
+            kind: LI,
+            netUs: II.headerWord(SI.R.NetDrainUs),
+            netKept: II.headerWord(SI.R.NetInKept),
+            netStreak: II.headerWord(SI.R.NetKeptStreak),
+            sendsUs: II.headerWord(SI.R.RenderSendsUs),
+            prepUs: II.headerWord(SI.R.RenderPrepUs),
+            drawUs: II.headerWord(SI.R.RenderDrawUs),
+            emitUs: II.headerWord(SI.R.RenderEmitUs),
+            eventsReadMs: II.eventsReadMs,
+            afterWalkMs: II.afterWalkMs
+          }, KI);
+        null !== GI && xI(GI);
+        const uI = (0, yI.l)(),
+          TI = this.stalls.frame({
+            ...eI,
+            coreEndMs: AI,
+            kind: LI,
+            census: !0 === (null === uI || void 0 === uI ? void 0 : uI.isCoreRunning) ? (0, fI.f)(uI.api) : null,
+            gpuTimed: II.headerWord(SI.R.GpuTimed),
+            gpuUs: II.headerWord(SI.R.GpuFrameUs)
+          }, KI);
+        null !== TI && xI(TI)
       }
-      coreErrors(FF) {
+      coreErrors(II) {
         for (const {
-            code: EF,
-            detail: VF
+            code: AI,
+            detail: XI
           }
-          of FF) {
-          var LF, yF;
-          if (EF >= pF.w.RenderDeviceLost && EF <= pF.w.RenderSerialLinks) this.event(`render error ${(0,HF.xe)(EF)}${null!==(LF=null===(yF=(0,AF.h)(EF,VF))||void 0===yF?void 0:yF.words)&&void 0!==LF?LF:""} (detail ${VF})`)
+          of II) {
+          var LI, eI;
+          if (AI >= SI.v.RenderDeviceLost && AI <= SI.v.RenderSerialLinks) this.event(`render error ${(0,GI.$d)(AI)}${null!==(LI=null===(eI=(0,TI.i)(AI,XI))||void 0===eI?void 0:eI.words)&&void 0!==LI?LI:""} (detail ${XI})`)
         }
       }
-      reload(FF, LF, yF, EF) {
-        this.censusAtStart = null, this.event(`render reload: ${FF?"webgpu":"gl"} ${yF}, losses ${LF}${void 0===EF?"":`: ${EF}`}`)
+      reload(II, LI, eI, AI) {
+        this.censusAtStart = null, this.event(`render reload: ${II?"webgpu":"gl"} ${eI}, losses ${LI}${void 0===AI?"":`: ${AI}`}`)
       }
-      glContextLost(FF, LF, yF) {
-        const EF = null === LF || void 0 === LF ? void 0 : LF.split(" "),
-          VF = 3 === (null === EF || void 0 === EF ? void 0 : EF.length) ? `vertex arrays ${EF[0]}, keyed draws peak ${EF[1]} (sweep floor ${EF[2]})` : "vertex arrays unnoted";
-        this.censusAtStart = null, this.event(`gl context lost ${FF?"in game":"at home"}: ${VF}, render distance ${null!==yF&&void 0!==yF?yF:"none"}`)
+      glContextLost(II, LI, eI) {
+        const AI = null === LI || void 0 === LI ? void 0 : LI.split(" "),
+          XI = 3 === (null === AI || void 0 === AI ? void 0 : AI.length) ? `vertex arrays ${AI[0]}, keyed draws peak ${AI[1]} (sweep floor ${AI[2]})` : "vertex arrays unnoted";
+        this.censusAtStart = null, this.event(`gl context lost ${II?"in game":"at home"}: ${XI}, render distance ${null!==eI&&void 0!==eI?eI:"none"}`)
       }
-      playable(FF) {
-        oF(function(FF) {
+      playable(II) {
+        xI(function(II) {
           let {
-            at: LF,
-            sinceBoundMs: yF,
-            rendererBound: EF,
-            shownBy: VF
-          } = FF;
-          return `first view playable at ${LF} ms, ${null===yF?"player never bound":`${Math.round(yF)} ms since the player was bound`}, ${null!==VF?`by the ${VF.backstop} backstop, ${VF.cause}`:EF?"drawn whole":"no renderer"}`
-        }(FF)), this.slowFrames.viewed(FF.at, this.hidden.totals(performance.now()).hiddenMs)
+            at: LI,
+            sinceBoundMs: eI,
+            rendererBound: AI,
+            shownBy: XI
+          } = II;
+          return `first view playable at ${LI} ms, ${null===eI?"player never bound":`${Math.round(eI)} ms since the player was bound`}, ${null!==XI?`by the ${XI.backstop} backstop, ${XI.cause}`:AI?"drawn whole":"no renderer"}`
+        }(II)), this.slowFrames.viewed(II.at, this.hidden.totals(performance.now()).hiddenMs)
       }
-      crashed(FF) {
+      crashed(II) {
         let {
-          site: LF,
-          error: yF,
-          header: EF
-        } = FF;
-        const VF = null !== EF && 0 !== EF.lastError ? `, last error ${(0,HF.xe)(EF.lastError)} (detail ${EF.lastErrorDetail})` : "",
-          UF = yF instanceof Error ? `${yF.name}: ${yF.message}` : null === yF || void 0 === yF ? "" : String(yF);
-        this.event(`core stopped at ${LF}${VF}${UF&&`: ${UF}`}`)
+          site: LI,
+          error: eI,
+          header: AI
+        } = II;
+        const XI = null !== AI && 0 !== AI.lastError ? `, last error ${(0,GI.$d)(AI.lastError)} (detail ${AI.lastErrorDetail})` : "",
+          aI = eI instanceof Error ? `${eI.name}: ${eI.message}` : null === eI || void 0 === eI ? "" : String(eI);
+        this.event(`core stopped at ${LI}${XI}${aI&&`: ${aI}`}`)
       }
-      event(FF) {
-        const LF = this.events.admit(FF);
-        null !== LF && oF(LF)
+      event(II) {
+        const LI = this.events.admit(II);
+        null !== LI && xI(LI)
       }
-      restartWindow(FF) {
-        this.frames.restart(), this.windowStart = FF;
-        const LF = this.session,
-          yF = (0, rF.h)();
-        this.censusAtStart = null === LF || LF.isStopped || !0 !== (null === yF || void 0 === yF ? void 0 : yF.isCoreRunning) ? null : (0, uF.h)(yF.api), null === LF || LF.isStopped ? this.sampled = null : (this.sampled = LF, this.gpuTimed = LF.headerWord(pF.M.GpuTimed), this.gpuUs = LF.headerWord(pF.M.GpuFrameUs))
+      restartWindow(II) {
+        this.frames.restart(), this.windowStart = II;
+        const LI = this.session,
+          eI = (0, yI.l)();
+        this.censusAtStart = null === LI || LI.isStopped || !0 !== (null === eI || void 0 === eI ? void 0 : eI.isCoreRunning) ? null : (0, fI.f)(eI.api), null === LI || LI.isStopped ? this.sampled = null : (this.sampled = LI, this.gpuTimed = LI.headerWord(SI.R.GpuTimed), this.gpuUs = LI.headerWord(SI.R.GpuFrameUs))
       }
-      logLinks(FF) {
-        const LF = window.bloxdRenderDebug;
-        for (const VF of this.programLines.failures(null === LF || void 0 === LF ? void 0 : LF.linkFailures)) this.event(VF);
-        for (const VF of this.programLines.linkLines(null === LF || void 0 === LF ? void 0 : LF.linkLines)) oF(VF);
-        const yF = this.programLines.heldAtBackstop(null === LF || void 0 === LF ? void 0 : LF.heldAtBackstop);
-        null !== yF && oF(yF);
-        for (const VF of this.programLines.summaryLines(null === LF || void 0 === LF ? void 0 : LF.links, null === LF || void 0 === LF ? void 0 : LF.programUse, FF, this.hidden.totals(FF))) oF(VF);
-        const EF = this.compileSummary.line(null === LF || void 0 === LF ? void 0 : LF.compiles, FF);
-        if (null !== EF && oF(EF), void 0 !== (null === LF || void 0 === LF ? void 0 : LF.prejoin) && LF.prejoin !== this.prejoinLogged) {
-          this.prejoinLogged = LF.prejoin;
-          const FF = (0, UF.j)();
-          oF(`prejoin ${LF.prejoin}${null===FF?"":`; ${FF}`}`)
+      logLinks(II) {
+        const LI = window.bloxdRenderDebug;
+        for (const XI of this.programLines.failures(null === LI || void 0 === LI ? void 0 : LI.linkFailures)) this.event(XI);
+        for (const XI of this.programLines.linkLines(null === LI || void 0 === LI ? void 0 : LI.linkLines)) xI(XI);
+        const eI = this.programLines.heldAtBackstop(null === LI || void 0 === LI ? void 0 : LI.heldAtBackstop);
+        null !== eI && xI(eI);
+        for (const XI of this.programLines.summaryLines(null === LI || void 0 === LI ? void 0 : LI.links, null === LI || void 0 === LI ? void 0 : LI.programUse, II, this.hidden.totals(II))) xI(XI);
+        const AI = this.compileSummary.line(null === LI || void 0 === LI ? void 0 : LI.compiles, II);
+        if (null !== AI && xI(AI), void 0 !== (null === LI || void 0 === LI ? void 0 : LI.prejoin) && LI.prejoin !== this.prejoinLogged) {
+          this.prejoinLogged = LI.prejoin;
+          const II = (0, aI.f)();
+          xI(`prejoin ${LI.prejoin}${null===II?"":`; ${II}`}`)
         }
-        void 0 !== (null === LF || void 0 === LF ? void 0 : LF.underwaterPrewarm) && LF.underwaterPrewarm !== this.underwaterPrewarmLogged && (this.underwaterPrewarmLogged = LF.underwaterPrewarm, oF(`underwater ${LF.underwaterPrewarm}`))
+        void 0 !== (null === LI || void 0 === LI ? void 0 : LI.underwaterPrewarm) && LI.underwaterPrewarm !== this.underwaterPrewarmLogged && (this.underwaterPrewarmLogged = LI.underwaterPrewarm, xI(`underwater ${LI.underwaterPrewarm}`))
       }
       logGrid() {
-        var FF;
-        const LF = null === (FF = window.bloxdRenderDebug) || void 0 === FF ? void 0 : FF.gridFaces;
-        this.gridLogged || void 0 === LF || (this.gridLogged = !0, oF(`gl1 grid ${LF}`))
+        var II;
+        const LI = null === (II = window.bloxdRenderDebug) || void 0 === II ? void 0 : II.gridFaces;
+        this.gridLogged || void 0 === LI || (this.gridLogged = !0, xI(`gl1 grid ${LI}`))
       }
       logRenderer() {
-        var FF, LF;
+        var II, LI;
         if (this.rendererLogged) return;
         this.rendererLogged = !0;
-        const yF = window.bloxdRenderDebug,
-          EF = (0, ZF.t)(),
-          VF = void 0 === (null === yF || void 0 === yF ? void 0 : yF.parallelCompile) ? "" : `; parallel compile ${yF.parallelCompile}`;
-        oF(`renderer gl ${EF?`${EF.vendor} / ${EF.renderer}`:"(not read)"}; terrain fetch ${null!==(FF=null===yF||void 0===yF?void 0:yF.fetch)&&void 0!==FF?FF:"(not noted)"}${VF}`), oF(`renderer caps ${null!==(LF=null===yF||void 0===yF?void 0:yF.caps)&&void 0!==LF?LF:"(not noted)"}`), (0, UF.f)(this.webGpu) && oF(`prejoin held back: ${(0,UF.h)()?"the Android app's hold":"android_prejoin_warm_v1 off"} asked no stage before the join`)
+        const eI = window.bloxdRenderDebug,
+          AI = (0, KI.A)(),
+          XI = void 0 === (null === eI || void 0 === eI ? void 0 : eI.parallelCompile) ? "" : `; parallel compile ${eI.parallelCompile}`;
+        xI(`renderer gl ${AI?`${AI.vendor} / ${AI.renderer}`:"(not read)"}; terrain fetch ${null!==(II=null===eI||void 0===eI?void 0:eI.fetch)&&void 0!==II?II:"(not noted)"}${XI}`), xI(`renderer caps ${null!==(LI=null===eI||void 0===eI?void 0:eI.caps)&&void 0!==LI?LI:"(not noted)"}`), (0, aI.d)(this.webGpu) && xI(`prejoin held back: ${(0,aI.e)()?"the Android app's hold":"android_prejoin_warm_v1 off"} asked no stage before the join`)
       }
     }
-    let SF = null;
+    let rI = null;
 
-    function lF(FF) {
-      return (0, GF.g)(), SF ??= new sF(FF), SF
+    function RI(II) {
+      return (0, cI.f)(), rI ??= new YI(II), rI
     }
   },
-  7582: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => VF
+  7481: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => XI
     });
-    var EF = yF(5924);
+    var AI = eI(5786);
 
-    function VF(FF) {
-      var LF;
-      let yF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (0, EF.c)();
-      if (null === FF) return "backend: none picked (no renderer build)";
-      const VF = FF.adapter ? `${FF.adapter.vendor}/${FF.adapter.architecture}` : "none",
-        UF = null !== (LF = FF.featureLevel) && void 0 !== LF ? LF : FF.adapter ? "core" : "none",
-        ZF = null === yF ? "" : `, android_compat_webgpu_v1 ${yF}`;
-      return `backend ${FF.backend}: reason ${FF.reason}, source ${FF.source}, adapter ${VF}, featureLevel ${UF}${ZF}`
+    function XI(II) {
+      var LI;
+      let eI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (0, AI.g)();
+      if (null === II) return "backend: none picked (no renderer build)";
+      const XI = II.adapter ? `${II.adapter.vendor}/${II.adapter.architecture}` : "none",
+        aI = null !== (LI = II.featureLevel) && void 0 !== LI ? LI : II.adapter ? "core" : "none",
+        KI = null === eI ? "" : `, android_compat_webgpu_v1 ${eI}`;
+      return `backend ${II.backend}: reason ${II.reason}, source ${II.source}, adapter ${XI}, featureLevel ${aI}${KI}`
     }
   },
-  55374: (FF, LF, yF) => {
-    function EF(FF) {
-      return `hidden ${FF.changes} changes, ${Math.round(FF.hiddenMs)} ms`
+  55468: (II, LI, eI) => {
+    function AI(II) {
+      return `hidden ${II.changes} changes, ${Math.round(II.hiddenMs)} ms`
     }
-    yF.d(LF, {
-      e: () => VF,
-      i: () => EF
+    eI.d(LI, {
+      e: () => XI,
+      g: () => AI
     });
-    class VF {
+    class XI {
       constructor() {
         this.changes = 0, this.hiddenMs = 0, this.hiddenSinceMs = document.hidden ? performance.now() : -1
       }
-      changed(FF) {
-        this.changes++, document.hidden ? this.hiddenSinceMs = FF : this.hiddenSinceMs >= 0 && (this.hiddenMs += FF - this.hiddenSinceMs, this.hiddenSinceMs = -1)
+      changed(II) {
+        this.changes++, document.hidden ? this.hiddenSinceMs = II : this.hiddenSinceMs >= 0 && (this.hiddenMs += II - this.hiddenSinceMs, this.hiddenSinceMs = -1)
       }
-      totals(FF) {
+      totals(II) {
         return {
           changes: this.changes,
-          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? FF - this.hiddenSinceMs : 0)
+          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? II - this.hiddenSinceMs : 0)
         }
       }
     }
   },
-  44443: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => ZF,
-      h: () => UF,
-      k: () => pF
+  44307: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI,
+      f: () => aI,
+      h: () => SI
     });
-    var EF = yF(44048),
-      VF = yF(41917);
+    var AI = eI(43890),
+      XI = eI(41814);
     new Set(Object.keys({
       glCalls: !0,
       glDraws: !0,
@@ -535,90 +535,90 @@ export const modules = {
       glTextureBinds: !0
     }));
 
-    function UF(FF) {
-      if (FF.queries.drawCensus() < EF.ub.BYTES) return null;
-      const LF = FF.memoryData(FF.scratch(), EF.ub.BYTES, 4, "the draw census");
-      return null === LF ? null : {
-        terrainOpaque: EF.ub.terrainOpaque(LF, 0),
-        terrainTransparent: EF.ub.terrainTransparent(LF, 0),
-        terrainPack: EF.ub.terrainPack(LF, 0),
-        earthSky: EF.ub.earthSky(LF, 0),
-        skyMeshes: EF.ub.skyMeshes(LF, 0),
-        regular: EF.ub.regular(LF, 0),
-        thin: EF.ub.thin(LF, 0),
-        line: EF.ub.line(LF, 0),
-        text: EF.ub.text(LF, 0),
-        particles: EF.ub.particles(LF, 0),
-        terrainParts: EF.ub.terrainParts(LF, 0),
-        terrainCompiling: EF.ub.terrainCompiling(LF, 0),
-        ringCopiesMax: EF.ub.ringCopiesMax(LF, 0),
-        ringBusyWrites: EF.ub.ringBusyWrites(LF, 0),
-        glCalls: EF.ub.glCalls(LF, 0),
-        glDraws: EF.ub.glDraws(LF, 0),
-        glBufferBinds: EF.ub.glBufferBinds(LF, 0),
-        glRangeBinds: EF.ub.glRangeBinds(LF, 0),
-        glAttributes: EF.ub.glAttributes(LF, 0),
-        glUniforms: EF.ub.glUniforms(LF, 0),
-        glBufferWrites: EF.ub.glBufferWrites(LF, 0),
-        glBufferBytes: EF.ub.glBufferBytes(LF, 0),
-        glTextureUploads: EF.ub.glTextureUploads(LF, 0),
-        glTextureBytes: EF.ub.glTextureBytes(LF, 0),
-        glPrograms: EF.ub.glPrograms(LF, 0),
-        glTextureBinds: EF.ub.glTextureBinds(LF, 0)
+    function aI(II) {
+      if (II.queries.drawCensus() < AI.Db.BYTES) return null;
+      const LI = II.memoryData(II.scratch(), AI.Db.BYTES, 4, "the draw census");
+      return null === LI ? null : {
+        terrainOpaque: AI.Db.terrainOpaque(LI, 0),
+        terrainTransparent: AI.Db.terrainTransparent(LI, 0),
+        terrainPack: AI.Db.terrainPack(LI, 0),
+        earthSky: AI.Db.earthSky(LI, 0),
+        skyMeshes: AI.Db.skyMeshes(LI, 0),
+        regular: AI.Db.regular(LI, 0),
+        thin: AI.Db.thin(LI, 0),
+        line: AI.Db.line(LI, 0),
+        text: AI.Db.text(LI, 0),
+        particles: AI.Db.particles(LI, 0),
+        terrainParts: AI.Db.terrainParts(LI, 0),
+        terrainCompiling: AI.Db.terrainCompiling(LI, 0),
+        ringCopiesMax: AI.Db.ringCopiesMax(LI, 0),
+        ringBusyWrites: AI.Db.ringBusyWrites(LI, 0),
+        glCalls: AI.Db.glCalls(LI, 0),
+        glDraws: AI.Db.glDraws(LI, 0),
+        glBufferBinds: AI.Db.glBufferBinds(LI, 0),
+        glRangeBinds: AI.Db.glRangeBinds(LI, 0),
+        glAttributes: AI.Db.glAttributes(LI, 0),
+        glUniforms: AI.Db.glUniforms(LI, 0),
+        glBufferWrites: AI.Db.glBufferWrites(LI, 0),
+        glBufferBytes: AI.Db.glBufferBytes(LI, 0),
+        glTextureUploads: AI.Db.glTextureUploads(LI, 0),
+        glTextureBytes: AI.Db.glTextureBytes(LI, 0),
+        glPrograms: AI.Db.glPrograms(LI, 0),
+        glTextureBinds: AI.Db.glTextureBinds(LI, 0)
       }
     }
 
-    function ZF(FF) {
+    function KI(II) {
       const {
-        terrainOpaque: LF,
-        terrainTransparent: yF,
-        earthSky: EF,
-        skyMeshes: VF,
-        regular: UF,
-        thin: ZF,
-        line: pF,
-        text: uF,
-        particles: HF
-      } = FF;
-      return LF + yF + EF + VF + UF + ZF + pF + uF + HF
+        terrainOpaque: LI,
+        terrainTransparent: eI,
+        earthSky: AI,
+        skyMeshes: XI,
+        regular: aI,
+        thin: KI,
+        line: SI,
+        text: fI,
+        particles: GI
+      } = II;
+      return LI + eI + AI + XI + aI + KI + SI + fI + GI
     }
 
-    function pF() {
-      const FF = (0, VF.h)();
-      return !0 === (null === FF || void 0 === FF ? void 0 : FF.isCoreRunning) ? function(FF) {
-        const LF = UF(FF);
-        if (null === LF) return [];
+    function SI() {
+      const II = (0, XI.l)();
+      return !0 === (null === II || void 0 === II ? void 0 : II.isCoreRunning) ? function(II) {
+        const LI = aI(II);
+        if (null === LI) return [];
         const {
-          terrainOpaque: yF,
-          terrainTransparent: EF,
-          terrainPack: VF,
-          earthSky: pF,
-          skyMeshes: uF,
-          regular: HF,
-          thin: NF,
-          line: rF,
-          text: AF,
-          particles: CF
-        } = LF;
+          terrainOpaque: eI,
+          terrainTransparent: AI,
+          terrainPack: XI,
+          earthSky: SI,
+          skyMeshes: fI,
+          regular: GI,
+          thin: uI,
+          line: yI,
+          text: TI,
+          particles: HI
+        } = LI;
         return [{
           label: "Drawn",
-          value: `${ZF(LF)}`
+          value: `${KI(LI)}`
         }, {
           label: "Terrain",
-          value: `${yF} opaque / ${EF} transparent (${VF} shader pack)`
+          value: `${eI} opaque / ${AI} transparent (${XI} shader pack)`
         }, {
           label: "Meshes / Thin bases",
-          value: `${HF} / ${NF}`
+          value: `${GI} / ${uI}`
         }, {
           label: "Text / Lines",
-          value: `${AF} / ${rF}`
+          value: `${TI} / ${yI}`
         }, {
           label: "Sky / Particles",
-          value: `${pF+uF} / ${CF}`
+          value: `${SI+fI} / ${HI}`
         }]
-      }(FF.api) : []
+      }(II.api) : []
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

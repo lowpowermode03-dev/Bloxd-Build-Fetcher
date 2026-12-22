@@ -1,19 +1,19 @@
 export const id = 397;
 export const ids = [397];
 export const modules = {
-  66270: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      lodPixelShader: () => ZF
+  66391: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      lodPixelShader: () => KI
     });
-    var EF = yF(43430);
-    const VF = "lodPixelShader",
-      UF = "precision highp float;const float GammaEncodePowerApprox=1.0/2.2;varying vec2 vUV;uniform sampler2D textureSampler;uniform float lod;uniform vec2 texSize;uniform int gamma;void main(void)\n{ivec2 textureDimensions=textureSize(textureSampler,0);gl_FragColor=texelFetch(textureSampler,ivec2(vUV*vec2(textureDimensions)),int(lod));if (gamma==0) {gl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(GammaEncodePowerApprox));}}\n";
-    EF.c.ShadersStore[VF] || (EF.c.ShadersStore[VF] = UF);
-    const ZF = {
-      name: VF,
-      shader: UF
+    var AI = eI(43307);
+    const XI = "lodPixelShader",
+      aI = "precision highp float;const float GammaEncodePowerApprox=1.0/2.2;varying vec2 vUV;uniform sampler2D textureSampler;uniform float lod;uniform vec2 texSize;uniform int gamma;void main(void)\n{ivec2 textureDimensions=textureSize(textureSampler,0);gl_FragColor=texelFetch(textureSampler,ivec2(vUV*vec2(textureDimensions)),int(lod));if (gamma==0) {gl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(GammaEncodePowerApprox));}}\n";
+    AI.c.ShadersStore[XI] || (AI.c.ShadersStore[XI] = aI);
+    const KI = {
+      name: XI,
+      shader: aI
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

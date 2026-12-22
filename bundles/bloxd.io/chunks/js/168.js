@@ -1,19 +1,19 @@
 export const id = 168;
 export const ids = [168];
 export const modules = {
-  9539: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => ZF,
-      g: () => VF,
-      k: () => UF
+  9409: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => KI,
+      i: () => XI,
+      k: () => aI
     });
-    var EF = yF(1059);
-    class VF extends Error {
-      constructor(FF) {
-        super("The game server didn't answer in time"), this.leg = FF, this.name = "SeatRequestTimedOut"
+    var AI = eI(1097);
+    class XI extends Error {
+      constructor(II) {
+        super("The game server didn't answer in time"), this.leg = II, this.name = "SeatRequestTimedOut"
       }
     }
-    const UF = new class {
+    const aI = new class {
       constructor() {
         this.count = 0, this.answers = 0, this.waiting = new Set
       }
@@ -25,186 +25,186 @@ export const modules = {
       }
       add() {
         this.count++;
-        for (const FF of this.waiting) FF()
+        for (const II of this.waiting) II()
       }
       remove() {
         this.count--
       }
-      whenSlow(FF) {
-        return this.count > 0 || FF.aborted ? Promise.resolve(!FF.aborted) : new Promise((LF => {
-          const yF = () => {
-            this.waiting.delete(yF), LF(!FF.aborted)
+      whenSlow(II) {
+        return this.count > 0 || II.aborted ? Promise.resolve(!II.aborted) : new Promise((LI => {
+          const eI = () => {
+            this.waiting.delete(eI), LI(!II.aborted)
           };
-          this.waiting.add(yF), FF.addEventListener("abort", yF, {
+          this.waiting.add(eI), II.addEventListener("abort", eI, {
             once: !0
           })
         }))
       }
     };
-    class ZF {
-      constructor(FF) {
-        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new EF.b(45e3, FF), this.slow = new EF.b(8e3, (() => {
-          this.countedSlow = !0, UF.add()
+    class KI {
+      constructor(II) {
+        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new AI.c(45e3, II), this.slow = new AI.c(8e3, (() => {
+          this.countedSlow = !0, aI.add()
         }))
       }
       restart() {
-        UF.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
+        aI.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
       }
       stop() {
         this.timeout.stop(), this.slow.stop(), this.uncountSlow()
       }
       answered() {
-        this.stop(), UF.answer()
+        this.stop(), aI.answer()
       }
       socketOpened() {
-        this.slow.stop(), this.uncountSlow(), UF.answer()
+        this.slow.stop(), this.uncountSlow(), aI.answer()
       }
       uncountSlow() {
-        this.countedSlow && (this.countedSlow = !1, UF.remove())
+        this.countedSlow && (this.countedSlow = !1, aI.remove())
       }
     }
   },
-  41556: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => EF,
-      c: () => VF,
-      e: () => UF
+  41442: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => AI,
+      g: () => XI,
+      i: () => aI
     });
-    const EF = 1024,
-      VF = 1024 * EF;
+    const AI = 1024,
+      XI = 1024 * AI;
 
-    function UF(FF) {
-      return (FF / VF).toFixed(1)
+    function aI(II) {
+      return (II / XI).toFixed(1)
     }
   },
-  41814: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => UF,
-      g: () => uF,
-      j: () => pF,
-      n: () => ZF,
-      r: () => HF,
-      u: () => NF
+  41717: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => aI,
+      g: () => fI,
+      h: () => SI,
+      k: () => KI,
+      m: () => GI,
+      q: () => uI
     });
-    var EF = yF(870);
-    const VF = 32 * yF(41556).c,
-      UF = 6144,
-      ZF = 4608,
-      pF = 512,
-      uF = function() {
-        const FF = AF(EF.g.maxChunkHorizAddDistance + 1, EF.g.maxChunkVertAddDistance + 1);
-        let LF = FF;
-        for (; rF(LF) < FF;) LF++;
-        return LF
+    var AI = eI(896);
+    const XI = 32 * eI(41442).g,
+      aI = 6144,
+      KI = 4608,
+      SI = 512,
+      fI = function() {
+        const II = TI(AI.i.maxChunkHorizAddDistance + 1, AI.i.maxChunkVertAddDistance + 1);
+        let LI = II;
+        for (; yI(LI) < II;) LI++;
+        return LI
       }();
 
-    function HF(FF) {
-      return Math.floor(VF * FF / UF)
+    function GI(II) {
+      return Math.floor(XI * II / aI)
     }
 
-    function NF(FF) {
-      const LF = rF(FF);
-      let yF = EF.g.maxChunkHorizAddDistance,
-        VF = EF.g.maxChunkVertAddDistance;
-      if (AF(yF + 1, VF + 1) <= LF) return null;
-      for (; AF(yF + 1, VF + 1) > LF && (yF > 0 || VF > 0);) yF > VF ? yF-- : VF--;
+    function uI(II) {
+      const LI = yI(II);
+      let eI = AI.i.maxChunkHorizAddDistance,
+        XI = AI.i.maxChunkVertAddDistance;
+      if (TI(eI + 1, XI + 1) <= LI) return null;
+      for (; TI(eI + 1, XI + 1) > LI && (eI > 0 || XI > 0);) eI > XI ? eI-- : XI--;
       return {
-        horizontal: yF,
-        vertical: VF
+        horizontal: eI,
+        vertical: XI
       }
     }
 
-    function rF(FF) {
-      return FF - Math.floor(FF / 6)
+    function yI(II) {
+      return II - Math.floor(II / 6)
     }
 
-    function AF(FF, LF) {
-      const yF = (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]) && LF >= 2 && FF >= 2.5,
-        EF = Math.max(FF, LF);
-      let VF = 0;
-      for (let UF = -EF; UF <= EF; UF++)
-        for (let ZF = -EF; ZF <= EF; ZF++)
-          for (let pF = -EF; pF <= EF; pF++) CF(FF, LF, UF, yF && 1 === Math.abs(ZF) ? 0 : ZF, pF) && VF++;
-      return VF
+    function TI(II, LI) {
+      const eI = (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]) && LI >= 2 && II >= 2.5,
+        AI = Math.max(II, LI);
+      let XI = 0;
+      for (let aI = -AI; aI <= AI; aI++)
+        for (let KI = -AI; KI <= AI; KI++)
+          for (let SI = -AI; SI <= AI; SI++) HI(II, LI, aI, eI && 1 === Math.abs(KI) ? 0 : KI, SI) && XI++;
+      return XI
     }
 
-    function CF(FF, LF, yF, EF, VF) {
-      const UF = yF * yF + VF * VF;
-      return FF === LF ? UF + EF * EF <= FF * FF : FF > LF ? Math.abs(EF) <= LF && UF + EF * EF <= FF * FF : UF <= FF * FF && UF + EF * EF <= LF * LF
+    function HI(II, LI, eI, AI, XI) {
+      const aI = eI * eI + XI * XI;
+      return II === LI ? aI + AI * AI <= II * II : II > LI ? Math.abs(AI) <= LI && aI + AI * AI <= II * II : aI <= II * II && aI + AI * AI <= LI * LI
     }
   },
-  41823: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => fF,
-      h: () => aF,
-      l: () => QF,
-      p: () => qF,
-      v: () => CF
+  41729: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => sI,
+      k: () => CI,
+      n: () => pI,
+      p: () => mI,
+      x: () => HI
     });
-    var EF = yF(41556),
-      VF = yF(41814);
-    const UF = 64 * EF.b,
-      ZF = 40 * EF.c,
-      pF = 36 * EF.c,
-      uF = 20 * EF.c,
-      HF = 2 * EF.c,
-      NF = 5 * EF.c,
-      rF = 3 * EF.c;
+    var AI = eI(41442),
+      XI = eI(41717);
+    const aI = 64 * AI.c,
+      KI = 40 * AI.g,
+      SI = 36 * AI.g,
+      fI = 20 * AI.g,
+      GI = 2 * AI.g,
+      uI = 5 * AI.g,
+      yI = 3 * AI.g;
 
-    function AF(FF) {
-      return "footprint" !== FF && "gcPressure" !== FF
+    function TI(II) {
+      return "footprint" !== II && "gcPressure" !== II
     }
 
-    function CF(FF) {
-      return AF(FF) ? "wasm memory was refused" : "gcPressure" === FF ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
+    function HI(II) {
+      return TI(II) ? "wasm memory was refused" : "gcPressure" === II ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
     }
-    const JF = 2 * EF.c,
-      GF = 4 * EF.c,
-      eF = 35 * EF.c + JF + GF,
-      bF = 6.5 * EF.c,
-      vF = 132.5 * EF.b;
+    const vI = 2 * AI.g,
+      cI = 4 * AI.g,
+      JI = 35 * AI.g + vI + cI,
+      BI = 6.5 * AI.g,
+      hI = 132.5 * AI.c;
 
-    function QF(FF) {
-      const LF = bF + (0, VF.r)(FF) + FF * vF;
-      return Math.ceil((2 * eF + LF) / UF) * UF
+    function pI(II) {
+      const LI = BI + (0, XI.m)(II) + II * hI;
+      return Math.ceil((2 * JI + LI) / aI) * aI
     }
-    QF(VF.d), EF.c, EF.c, EF.c;
-    const MF = {
-        targetBytes: ZF,
-        leastBytes: uF
+    pI(XI.c), AI.g, AI.g, AI.g;
+    const zI = {
+        targetBytes: KI,
+        leastBytes: fI
       },
-      wF = {
-        targetBytes: pF,
-        leastBytes: uF
+      dI = {
+        targetBytes: SI,
+        leastBytes: fI
       };
 
-    function aF(FF) {
-      return FF >= VF.d ? MF : wF
+    function CI(II) {
+      return II >= XI.c ? zI : dI
     }
-    const RF = 2 * UF;
+    const wI = 2 * aI;
 
-    function qF(FF, LF, yF) {
-      return FF + LF + RF > yF
+    function mI(II, LI, eI) {
+      return II + LI + wI > eI
     }
-    const gF = {
+    const UI = {
       now: () => performance.now(),
-      requestIdle: "function" === typeof requestIdleCallback ? FF => {
-        requestIdleCallback(FF)
+      requestIdle: "function" === typeof requestIdleCallback ? II => {
+        requestIdleCallback(II)
       } : null
     };
-    class fF {
-      constructor(FF, LF, yF) {
-        let EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : gF;
-        this.memory = FF, this.readPeakStoredChunks = LF, this.onError = yF, this.clock = EF, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
+    class sI {
+      constructor(II, LI, eI) {
+        let AI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : UI;
+        this.memory = II, this.readPeakStoredChunks = LI, this.onError = eI, this.clock = AI, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
           reserves: 0,
           allocations: 0
         }, this.joinReserveTaken = null, this.ceilingBytes = null, this.ballastCheckAt = -1 / 0, this.ballastPeakBytes = 0, this.shedUntilBallast = !1, this.distanceInUse = null, this.footprint = null, this.gcPressure = null
       }
-      setShed(FF, LF, yF) {
+      setShed(II, LI, eI) {
         this.shedding = {
-          shed: FF,
-          br: LF,
-          readDistanceInUse: yF
+          shed: II,
+          report: LI,
+          readDistanceInUse: eI
         }
       }
       setShedUntilBallast() {
@@ -216,206 +216,206 @@ export const modules = {
       shedDistanceInUse() {
         return this.distanceInUse
       }
-      setFootprint(FF) {
-        this.footprint = FF
+      setFootprint(II) {
+        this.footprint = II
       }
-      setGcPressure(FF) {
+      setGcPressure(II) {
         this.gcPressure = {
-          highEpisode: FF,
+          highEpisode: II,
           shedEpisode: null,
           nextAt: null
         }
       }
-      setCeiling(FF) {
-        this.ceilingBytes = FF, this.call((() => {
-          this.memory.setCeiling(FF)
+      setCeiling(II) {
+        this.ceilingBytes = II, this.call((() => {
+          this.memory.setCeiling(II)
         }), void 0)
       }
-      ceilingMayRefuse(FF, LF) {
-        var yF;
-        return qF(this.memory.memoryBytes(), FF, null !== (yF = this.ceilingBytes) && void 0 !== yF ? yF : LF)
+      ceilingMayRefuse(II, LI) {
+        var eI;
+        return mI(this.memory.memoryBytes(), II, null !== (eI = this.ceilingBytes) && void 0 !== eI ? eI : LI)
       }
-      reserveAtJoin(FF) {
+      reserveAtJoin(II) {
         let {
-          targetBytes: LF,
-          leastBytes: yF
-        } = FF;
-        const EF = this.memory.memoryBytes(),
-          VF = EF + yF,
-          UF = Math.max(LF + (this.ballastOn() ? NF : 0), VF),
-          ZF = this.call((() => this.memory.reserveUpFront(UF) ? "target" : UF > VF && this.memory.reserveUpFront(VF) ? "least" : "none"), "none");
+          targetBytes: LI,
+          leastBytes: eI
+        } = II;
+        const AI = this.memory.memoryBytes(),
+          XI = AI + eI,
+          aI = Math.max(LI + (this.ballastOn() ? uI : 0), XI),
+          KI = this.call((() => this.memory.reserveUpFront(aI) ? "target" : aI > XI && this.memory.reserveUpFront(XI) ? "least" : "none"), "none");
         if (this.stopped) return !1;
-        if ("target" !== ZF) {
-          const FF = "least" === ZF ? `took ${VF} bytes instead` : "frames grow it in steps";
-          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${UF} bytes was refused at ${EF} bytes; ${FF}`)
+        if ("target" !== KI) {
+          const II = "least" === KI ? `took ${XI} bytes instead` : "frames grow it in steps";
+          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${aI} bytes was refused at ${AI} bytes; ${II}`)
         }
-        return this.joinReserveTaken = ZF, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== ZF && this.shedFor("joinReserve"), "none" !== ZF
+        return this.joinReserveTaken = KI, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== KI && this.shedFor("joinReserve"), "none" !== KI
       }
       afterFrame() {
         if (this.stopped) return;
-        const FF = this.clock.now(),
-          LF = null !== this.stepsHeldUntil && FF >= this.stepsHeldUntil;
-        if (LF && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
-        if (null === this.stepsHeldUntil && FF >= this.ballastCheckAt) {
-          const LF = this.takeBallast(FF);
+        const II = this.clock.now(),
+          LI = null !== this.stepsHeldUntil && II >= this.stepsHeldUntil;
+        if (LI && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
+        if (null === this.stepsHeldUntil && II >= this.ballastCheckAt) {
+          const LI = this.takeBallast(II);
           if (this.stopped) return;
-          if (0 === LF && this.shedUntilBallast && !this.stepsRefused && (this.stepForBallast(FF), this.stopped)) return
+          if (0 === LI && this.shedUntilBallast && !this.stepsRefused && (this.stepForBallast(II), this.stopped)) return
         }
-        const yF = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
-          EF = LF && "now" === yF ? "none" : yF,
+        const eI = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
+          AI = LI && "now" === eI ? "none" : eI,
           {
-            requestIdle: VF
+            requestIdle: XI
           } = this.clock;
-        "now" === EF || null !== this.pendingSince && FF - this.pendingSince >= 500 ? this.step() : "idle" === EF && null === this.pendingSince && (null === VF ? this.step() : (this.pendingSince = FF, VF((() => {
+        "now" === AI || null !== this.pendingSince && II - this.pendingSince >= 500 ? this.step() : "idle" === AI && null === this.pendingSince && (null === XI ? this.step() : (this.pendingSince = II, XI((() => {
           null !== this.pendingSince && this.step()
-        })))), FF - this.statsAt >= 1e3 && (this.statsAt = FF, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(FF))
+        })))), II - this.statsAt >= 1e3 && (this.statsAt = II, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(II))
       }
       refreshStats() {
         this.call((() => {
-          var FF, LF;
-          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (LF = this.shedding.readDistanceInUse()) && void 0 !== LF ? LF : this.distanceInUse);
-          null === (FF = this.footprint) || void 0 === FF || FF.read(this.memory.memoryBytes() + this.workersMemoryBytes())
+          var II, LI;
+          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (LI = this.shedding.readDistanceInUse()) && void 0 !== LI ? LI : this.distanceInUse);
+          null === (II = this.footprint) || void 0 === II || II.read(this.memory.memoryBytes() + this.workersMemoryBytes())
         }), void 0)
       }
       stop() {
         this.stopped = !0, this.pendingSince = null
       }
-      noteMeshWorker(FF, LF) {
-        this.noteWorker(`Mesh${FF}`, LF)
+      noteMeshWorker(II, LI) {
+        this.noteWorker(`Mesh${II}`, LI)
       }
-      meshWorkerGone(FF) {
-        this.workerGone(`Mesh${FF}`)
+      meshWorkerGone(II) {
+        this.workerGone(`Mesh${II}`)
       }
-      noteWorldgen(FF) {
-        this.noteWorker("Worldgen", FF)
+      noteWorldgen(II) {
+        this.noteWorker("Worldgen", II)
       }
       worldgenGone() {
         this.workerGone("Worldgen")
       }
-      noteWorker(FF, LF) {
-        const yF = this.workers.get(FF);
-        null !== yF && void 0 !== yF && yF.gone && (this.replacedRefusals.reserves += yF.stats.reservesRefused, this.replacedRefusals.allocations += yF.stats.allocationsRefused), this.workers.set(FF, {
-          stats: LF,
+      noteWorker(II, LI) {
+        const eI = this.workers.get(II);
+        null !== eI && void 0 !== eI && eI.gone && (this.replacedRefusals.reserves += eI.stats.reservesRefused, this.replacedRefusals.allocations += eI.stats.allocationsRefused), this.workers.set(II, {
+          stats: LI,
           gone: !1
         })
       }
-      workerGone(FF) {
-        const LF = this.workers.get(FF);
-        LF && (LF.gone = !0)
+      workerGone(II) {
+        const LI = this.workers.get(II);
+        LI && (LI.gone = !0)
       }
       details() {
-        var FF, LF;
-        const yF = this.memory.memoryBytes(),
-          VF = {
-            wasmMemoryNow: `${(0,EF.e)(yF)} MiB`,
-            wasmMemoryMiB: String(Math.floor(yF / EF.c))
+        var II, LI;
+        const eI = this.memory.memoryBytes(),
+          XI = {
+            wasmMemoryNow: `${(0,AI.i)(eI)} MiB`,
+            wasmMemoryMiB: String(Math.floor(eI / AI.g))
           };
-        null !== this.joinReserveTaken && (VF.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (VF.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
-        const UF = this.main;
-        if (UF) {
-          VF.wasmMemoryMain = tF(UF);
-          const FF = Math.max(0, UF.peakLiveBytes - this.ballastPeakBytes),
-            LF = 0 === this.peakStoredChunks ? "-" : (FF / this.peakStoredChunks / EF.b).toFixed(1);
-          VF.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${LF} KiB`
+        null !== this.joinReserveTaken && (XI.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (XI.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
+        const aI = this.main;
+        if (aI) {
+          XI.wasmMemoryMain = WI(aI);
+          const II = Math.max(0, aI.peakLiveBytes - this.ballastPeakBytes),
+            LI = 0 === this.peakStoredChunks ? "-" : (II / this.peakStoredChunks / AI.c).toFixed(1);
+          XI.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${LI} KiB`
         }
-        for (const [EF, {
-            stats: pF,
-            gone: uF
-          }] of this.workers) VF[`wasmMemory${EF}`] = tF(pF) + (uF ? " (gone)" : "");
-        const ZF = null !== (FF = null === (LF = this.footprint) || void 0 === LF ? void 0 : LF.describe()) && void 0 !== FF ? FF : null;
-        return null !== ZF && (VF.wasmMemoryFootprint = ZF), VF
+        for (const [AI, {
+            stats: SI,
+            gone: fI
+          }] of this.workers) XI[`wasmMemory${AI}`] = WI(SI) + (fI ? " (gone)" : "");
+        const KI = null !== (II = null === (LI = this.footprint) || void 0 === LI ? void 0 : LI.describe()) && void 0 !== II ? II : null;
+        return null !== KI && (XI.wasmMemoryFootprint = KI), XI
       }
       pageKillSnapshot() {
-        var FF, LF, yF, VF, UF;
-        let ZF = (null !== (FF = null === (LF = this.main) || void 0 === LF ? void 0 : LF.reservesRefused) && void 0 !== FF ? FF : 0) + this.replacedRefusals.reserves,
-          pF = (null !== (yF = null === (VF = this.main) || void 0 === VF ? void 0 : VF.allocationsRefused) && void 0 !== yF ? yF : 0) + this.replacedRefusals.allocations;
+        var II, LI, eI, XI, aI;
+        let KI = (null !== (II = null === (LI = this.main) || void 0 === LI ? void 0 : LI.reservesRefused) && void 0 !== II ? II : 0) + this.replacedRefusals.reserves,
+          SI = (null !== (eI = null === (XI = this.main) || void 0 === XI ? void 0 : XI.allocationsRefused) && void 0 !== eI ? eI : 0) + this.replacedRefusals.allocations;
         for (const {
-            stats: EF
+            stats: AI
           }
-          of this.workers.values()) ZF += EF.reservesRefused, pF += EF.allocationsRefused;
+          of this.workers.values()) KI += AI.reservesRefused, SI += AI.allocationsRefused;
         return {
-          wasmMainMiB: Number((0, EF.e)(this.memory.memoryBytes())),
-          wasmWorkersMiB: Number((0, EF.e)(this.workersMemoryBytes())),
+          wasmMainMiB: Number((0, AI.i)(this.memory.memoryBytes())),
+          wasmWorkersMiB: Number((0, AI.i)(this.workersMemoryBytes())),
           peakStoredChunks: this.peakStoredChunks,
-          refusedReserves: ZF,
-          refusedAllocations: pF,
+          refusedReserves: KI,
+          refusedAllocations: SI,
           sheds: this.sheds,
-          ...null === (UF = this.footprint) || void 0 === UF ? void 0 : UF.snapshot()
+          ...null === (aI = this.footprint) || void 0 === aI ? void 0 : aI.snapshot()
         }
       }
       workersMemoryBytes() {
-        let FF = 0;
+        let II = 0;
         for (const {
-            stats: LF,
-            gone: yF
+            stats: LI,
+            gone: eI
           }
-          of this.workers.values()) FF += yF ? 0 : LF.memoryBytes;
-        return FF
+          of this.workers.values()) II += eI ? 0 : LI.memoryBytes;
+        return II
       }
       checkFootprint() {
         null === this.footprint || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil || this.footprint.takeShed() && this.shedFor("footprint")
       }
-      checkGcPressure(FF) {
-        const LF = this.gcPressure;
-        if (null === LF) return;
-        if (null !== LF.nextAt || "undefined" !== typeof document && document.hidden || (LF.nextAt = FF + 6e4), null === LF.nextAt || FF < LF.nextAt) return;
+      checkGcPressure(II) {
+        const LI = this.gcPressure;
+        if (null === LI) return;
+        if (null !== LI.nextAt || "undefined" !== typeof document && document.hidden || (LI.nextAt = II + 6e4), null === LI.nextAt || II < LI.nextAt) return;
         if (this.stopped || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil) return;
-        const yF = LF.highEpisode();
-        null !== yF && yF !== LF.shedEpisode && (LF.shedEpisode = yF, LF.nextAt = FF + 3e4, this.shedFor("gcPressure"))
+        const eI = LI.highEpisode();
+        null !== eI && eI !== LI.shedEpisode && (LI.shedEpisode = eI, LI.nextAt = II + 3e4, this.shedFor("gcPressure"))
       }
       step() {
-        this.reserveStep(HF, !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
+        this.reserveStep(GI, !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
       }
-      reserveStep(FF, LF) {
-        return this.pendingSince = null, this.call((() => this.memory.reserveAhead(FF)), LF)
+      reserveStep(II, LI) {
+        return this.pendingSince = null, this.call((() => this.memory.reserveAhead(II)), LI)
       }
       ballastOn() {
         return null !== this.shedding
       }
-      takeBallast(FF) {
+      takeBallast(II) {
         if (!this.ballastOn() || null === this.joinReserveTaken) return null;
-        this.ballastCheckAt = FF + 1e3;
-        const LF = this.call((() => this.memory.takeBallast()), 0);
-        return this.ballastPeakBytes = Math.max(this.ballastPeakBytes, LF), LF
+        this.ballastCheckAt = II + 1e3;
+        const LI = this.call((() => this.memory.takeBallast()), 0);
+        return this.ballastPeakBytes = Math.max(this.ballastPeakBytes, LI), LI
       }
-      stepForBallast(FF) {
-        const LF = this.reserveStep(rF, !1);
-        this.stopped || (LF ? 0 !== this.takeBallast(FF) || this.stopped || this.shedFor("allocation") : this.shedFor("step"))
+      stepForBallast(II) {
+        const LI = this.reserveStep(yI, !1);
+        this.stopped || (LI ? 0 !== this.takeBallast(II) || this.stopped || this.shedFor("allocation") : this.shedFor("step"))
       }
       takePressure() {
         return this.ballastOn() && this.call((() => this.memory.takePressure()), !1)
       }
-      stopSteps(FF) {
-        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${FF}: frames grow on demand from here`)
+      stopSteps(II) {
+        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${II}: frames grow on demand from here`)
       }
-      shedFor(FF) {
+      shedFor(II) {
         const {
-          shedding: LF
+          shedding: LI
         } = this;
-        if (null === LF) return;
+        if (null === LI) return;
         this.pendingSince = null;
-        const yF = this.call((() => LF.shed(FF)), null);
+        const eI = this.call((() => LI.shed(II)), null);
         if (this.stopped) return;
-        if (null === yF) return void(AF(FF) && this.stopSteps("nothing is left to shed"));
-        this.sheds++, this.shedCap = yF, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
-        const EF = "gcPressure" === FF ? ++this.gcSheds : this.sheds - this.gcSheds;
-        LF.br(FF, EF, this.details())
+        if (null === eI) return void(TI(II) && this.stopSteps("nothing is left to shed"));
+        this.sheds++, this.shedCap = eI, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
+        const AI = "gcPressure" === II ? ++this.gcSheds : this.sheds - this.gcSheds;
+        LI.report(II, AI, this.details())
       }
-      call(FF, LF) {
-        if (this.stopped) return LF;
+      call(II, LI) {
+        if (this.stopped) return LI;
         try {
-          return FF()
-        } catch (yF) {
-          return this.stop(), this.onError(yF), LF
+          return II()
+        } catch (eI) {
+          return this.stop(), this.onError(eI), LI
         }
       }
     }
 
-    function tF(FF) {
-      const LF = (FF, LF) => `${FF}/${(0,EF.e)(LF)}`;
-      return `memory ${(0,EF.e)(FF.memoryBytes)} live ${(0,EF.e)(FF.liveBytes)} peak ${(0,EF.e)(FF.peakLiveBytes)} unused ${(0,EF.e)(FF.unusedBytes)} ceiling ${(0,EF.e)(FF.ceilingBytes)} MiB; grows upFront ${LF(FF.grows.upFront,FF.grownBytes.upFront)} ahead ${LF(FF.grows.ahead,FF.grownBytes.ahead)} inFrame ${LF(FF.grows.onDemandInFrame,FF.grownBytes.onDemandInFrame)} other ${LF(FF.grows.onDemand,FF.grownBytes.onDemand)}; refused reserves ${FF.reservesRefused} allocations ${FF.allocationsRefused}`
+    function WI(II) {
+      const LI = (II, LI) => `${II}/${(0,AI.i)(LI)}`;
+      return `memory ${(0,AI.i)(II.memoryBytes)} live ${(0,AI.i)(II.liveBytes)} peak ${(0,AI.i)(II.peakLiveBytes)} unused ${(0,AI.i)(II.unusedBytes)} ceiling ${(0,AI.i)(II.ceilingBytes)} MiB; grows upFront ${LI(II.grows.upFront,II.grownBytes.upFront)} ahead ${LI(II.grows.ahead,II.grownBytes.ahead)} inFrame ${LI(II.grows.onDemandInFrame,II.grownBytes.onDemandInFrame)} other ${LI(II.grows.onDemand,II.grownBytes.onDemand)}; refused reserves ${II.reservesRefused} allocations ${II.allocationsRefused}`
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

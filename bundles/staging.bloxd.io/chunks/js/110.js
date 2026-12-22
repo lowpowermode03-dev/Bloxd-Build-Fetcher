@@ -1,25 +1,25 @@
 export const id = 110;
 export const ids = [110, 293, 309];
 export const modules = {
-  7646: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => pF,
-      e: () => uF,
-      g: () => AF,
-      h: () => ZF,
-      l: () => CF,
-      n: () => JF
+  7563: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => SI,
+      d: () => fI,
+      e: () => TI,
+      g: () => KI,
+      j: () => HI,
+      k: () => vI
     });
-    var EF = yF(1765),
-      VF = yF(7654);
-    const UF = "skyblock_hub";
+    var AI = eI(1713),
+      XI = eI(7569);
+    const aI = "skyblock_hub";
 
-    function ZF() {
-      var FF;
-      const LF = (0, EF.b)();
-      return LF.gameNameWithVariation !== UF || null === LF.websocketUrl ? null : `${LF.websocketUrl} ${null!==(FF=LF.lobbyName)&&void 0!==FF?FF:""}`
+    function KI() {
+      var II;
+      const LI = (0, AI.d)();
+      return LI.gameNameWithVariation !== aI || null === LI.websocketUrl ? null : `${LI.websocketUrl} ${null!==(II=LI.lobbyName)&&void 0!==II?II:""}`
     }
-    const pF = new Map([
+    const SI = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      uF = "other",
-      HF = new Map;
-    let NF = null,
-      rF = new Map;
+      fI = "other",
+      GI = new Map;
+    let uI = null,
+      yI = new Map;
 
-    function AF() {
-      HF.clear(), NF = null
+    function TI() {
+      GI.clear(), uI = null
     }
 
-    function CF(FF, LF, yF, EF) {
-      var UF, AF;
-      const CF = ZF();
-      if (null === CF) return;
-      CF !== NF && (HF.clear(), NF = CF);
-      const JF = (0, VF.l)(FF, {}),
-        GF = "string" === typeof JF.opts ? JF.opts : null,
-        eF = "string" === typeof JF.top ? JF.top : null,
-        bF = JSON.stringify(null !== (UF = JF.around) && void 0 !== UF ? UF : null),
-        vF = function(FF) {
-          var LF;
-          const yF = null === (LF = (0, VF.l)(FF, null)) || void 0 === LF ? void 0 : LF.leaderboard;
-          return "string" === typeof yF ? yF : ""
-        }(GF),
-        QF = null !== (AF = pF.get(vF)) && void 0 !== AF ? AF : uF;
-      let MF = rF.get(QF);
-      void 0 === MF && (MF = {
+    function HI(II, LI, eI, AI) {
+      var aI, TI;
+      const HI = KI();
+      if (null === HI) return;
+      HI !== uI && (GI.clear(), uI = HI);
+      const vI = (0, XI.m)(II, {}),
+        cI = "string" === typeof vI.opts ? vI.opts : null,
+        JI = "string" === typeof vI.top ? vI.top : null,
+        BI = JSON.stringify(null !== (aI = vI.around) && void 0 !== aI ? aI : null),
+        hI = function(II) {
+          var LI;
+          const eI = null === (LI = (0, XI.m)(II, null)) || void 0 === LI ? void 0 : LI.leaderboard;
+          return "string" === typeof eI ? eI : ""
+        }(cI),
+        pI = null !== (TI = SI.get(hI)) && void 0 !== TI ? TI : fI;
+      let zI = yI.get(pI);
+      void 0 === zI && (zI = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,283 +61,283 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, rF.set(QF, MF)), MF.rasters++, MF.pixels += LF * yF, MF.ms += EF;
-      const wF = HF.get(vF);
-      void 0 === wF ? MF.first++ : wF.text === FF ? MF.same++ : wF.top !== eF ? MF.top++ : wF.around !== bF ? MF.around++ : MF.opts++, HF.set(vF, {
-        text: FF,
-        top: eF,
-        around: bF
+      }, yI.set(pI, zI)), zI.rasters++, zI.pixels += LI * eI, zI.ms += AI;
+      const dI = GI.get(hI);
+      void 0 === dI ? zI.first++ : dI.text === II ? zI.same++ : dI.top !== JI ? zI.top++ : dI.around !== BI ? zI.around++ : zI.opts++, GI.set(hI, {
+        text: II,
+        top: JI,
+        around: BI
       })
     }
 
-    function JF() {
-      const FF = rF;
-      return rF = new Map, FF
+    function vI() {
+      const II = yI;
+      return yI = new Map, II
     }
   },
-  41735: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => pF,
-      f: () => ZF
+  41634: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => SI,
+      g: () => KI
     });
-    var EF = yF(6290);
-    let VF = null,
-      UF = null;
+    var AI = eI(6126);
+    let XI = null,
+      aI = null;
 
-    function ZF() {
-      return UF ??= yF.e(304).then((() => yF(41578))).then((FF => {
+    function KI() {
+      return aI ??= eI.e(304).then((() => eI(41466))).then((II => {
         let {
-          ITEM_SPRITES: LF,
-          ITEM_SPRITES_WITHOUT_FILE: yF,
-          ITEM_FILES_WITHOUT_SPRITE: UF
-        } = FF;
-        VF = function(FF, LF, yF) {
-          const VF = new Set,
-            UF = (0, EF.B)(LF);
-          let ZF = 0;
-          for (const [EF, pF] of FF.entries()) EF === UF[ZF] ? ZF++ : VF.add(pF);
-          if ("" !== yF)
-            for (const pF of yF.split(EF.v)) VF.add(pF);
-          return VF
-        }(LF.split(EF.v), yF, UF)
-      }), (FF => {
-        throw UF = null, FF
-      })), UF
+          ITEM_SPRITES: LI,
+          ITEM_SPRITES_WITHOUT_FILE: eI,
+          ITEM_FILES_WITHOUT_SPRITE: aI
+        } = II;
+        XI = function(II, LI, eI) {
+          const XI = new Set,
+            aI = (0, AI.u)(LI);
+          let KI = 0;
+          for (const [AI, SI] of II.entries()) AI === aI[KI] ? KI++ : XI.add(SI);
+          if ("" !== eI)
+            for (const SI of eI.split(AI.p)) XI.add(SI);
+          return XI
+        }(LI.split(AI.p), eI, aI)
+      }), (II => {
+        throw aI = null, II
+      })), aI
     }
 
-    function pF(FF) {
-      var LF, yF;
-      return null !== (LF = null === (yF = VF) || void 0 === yF ? void 0 : yF.has(FF)) && void 0 !== LF && LF
+    function SI(II) {
+      var LI, eI;
+      return null !== (LI = null === (eI = XI) || void 0 === eI ? void 0 : eI.has(II)) && void 0 !== LI && LI
     }
   },
-  7654: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => GF,
-      e: () => JF,
-      h: () => AF,
-      l: () => NF,
-      n: () => rF
+  7569: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => cI,
+      f: () => vI,
+      i: () => TI,
+      m: () => uI,
+      o: () => yI
     });
-    var EF = yF(3889),
-      VF = yF(439);
-    const UF = 1024,
-      ZF = 1536,
-      pF = 2 * EF.i + 1,
-      uF = new Intl.NumberFormat("en", {
+    var AI = eI(3831),
+      XI = eI(441);
+    const aI = 1024,
+      KI = 1536,
+      SI = 2 * AI.k + 1,
+      fI = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      HF = 1.5;
+      GI = 1.5;
 
-    function NF(FF, LF, yF) {
-      if ("string" !== typeof FF) return LF;
+    function uI(II, LI, eI) {
+      if ("string" !== typeof II) return LI;
       try {
-        const yF = JSON.parse(FF);
-        return yF && "object" === typeof yF ? yF : LF
-      } catch (EF) {
-        return void 0 !== yF && console.error(`Couldn't parse ${yF}`, EF), LF
+        const eI = JSON.parse(II);
+        return eI && "object" === typeof eI ? eI : LI
+      } catch (AI) {
+        return void 0 !== eI && console.error(`Couldn't parse ${eI}`, AI), LI
       }
     }
 
-    function rF(FF) {
-      return NF(FF, null, "a leaderboard's rows")
+    function yI(II) {
+      return uI(II, null, "a leaderboard's rows")
     }
 
-    function AF(FF, LF) {
-      var yF, EF;
-      return null !== LF && void 0 !== LF ? LF : {
-        status: null !== (yF = FF.status) && void 0 !== yF ? yF : "loading",
-        entries: null !== (EF = FF.entries) && void 0 !== EF ? EF : []
+    function TI(II, LI) {
+      var eI, AI;
+      return null !== LI && void 0 !== LI ? LI : {
+        status: null !== (eI = II.status) && void 0 !== eI ? eI : "loading",
+        entries: null !== (AI = II.entries) && void 0 !== AI ? AI : []
       }
     }
 
-    function CF(FF, LF) {
-      return "number" === typeof FF && Number.isFinite(FF) && FF > 0 ? FF : LF
+    function HI(II, LI) {
+      return "number" === typeof II && Number.isFinite(II) && II > 0 ? II : LI
     }
 
-    function JF(FF, LF) {
-      const yF = CF(FF.size, 1);
-      let EF = CF(FF.width, CF(2.5 * yF, 2.5)),
-        VF = CF(FF.height, CF(3.75 * yF, 3.75));
-      Number.isFinite(UF * VF / EF) && Number.isFinite(ZF * EF / VF) || (EF = 2.5, VF = 3.75);
-      const pF = VF / EF,
-        uF = Math.max(1, Math.min(UF, LF / pF));
+    function vI(II, LI) {
+      const eI = HI(II.size, 1);
+      let AI = HI(II.width, HI(2.5 * eI, 2.5)),
+        XI = HI(II.height, HI(3.75 * eI, 3.75));
+      Number.isFinite(aI * XI / AI) && Number.isFinite(KI * AI / XI) || (AI = 2.5, XI = 3.75);
+      const SI = XI / AI,
+        fI = Math.max(1, Math.min(aI, LI / SI));
       return {
-        width: EF,
-        height: VF,
-        layoutWidth: Math.max(UF, ZF / pF),
-        layoutHeight: Math.max(ZF, UF * pF),
-        pixelWidth: Math.round(uF),
-        pixelHeight: Math.round(Math.max(1, Math.min(LF, uF * pF)))
+        width: AI,
+        height: XI,
+        layoutWidth: Math.max(aI, KI / SI),
+        layoutHeight: Math.max(KI, aI * SI),
+        pixelWidth: Math.round(fI),
+        pixelHeight: Math.round(Math.max(1, Math.min(LI, fI * SI)))
       }
     }
 
-    function GF(FF, LF, yF, ZF, NF, rF) {
-      FF.setTransform(1, 0, 0, 1, 0, 0), FF.fillStyle = VF.u.defaultNameTagBackground, FF.fillRect(0, 0, LF, yF), FF.scale(LF / ZF.layoutWidth, yF / ZF.layoutHeight), FF.translate((ZF.layoutWidth - UF) / 2, 0),
-        function(FF, LF, yF, UF) {
-          var ZF, NF, rF, AF;
+    function cI(II, LI, eI, KI, uI, yI) {
+      II.setTransform(1, 0, 0, 1, 0, 0), II.fillStyle = XI.x.defaultNameTagBackground, II.fillRect(0, 0, LI, eI), II.scale(LI / KI.layoutWidth, eI / KI.layoutHeight), II.translate((KI.layoutWidth - aI) / 2, 0),
+        function(II, LI, eI, aI) {
+          var KI, uI, yI, TI;
           const {
-            top: CF,
-            around: JF,
-            showPlayerText: GF,
-            localPlayerDbId: vF
-          } = yF, {
-            whiteUiText: QF,
-            grayUiText: MF,
-            yellowUiText: wF
-          } = VF.u;
-          FF.textBaseline = "middle";
-          const aF = function(LF, yF, EF, VF, UF, ZF) {
-              let pF = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              FF.font = `bold ${VF}px 'Jetbrains Mono', monospace`, FF.fillStyle = UF, FF.textAlign = pF;
-              let uF = LF.replace(/[\r\n\t]/g, " ");
-              if (FF.measureText(uF).width > ZF) {
-                for (; uF.length > 0 && FF.measureText(`${uF}\u2026`).width > ZF;) uF = uF.slice(0, -1);
-                uF += "\u2026"
+            top: HI,
+            around: vI,
+            showPlayerText: cI,
+            localPlayerDbId: hI
+          } = eI, {
+            whiteUiText: pI,
+            grayUiText: zI,
+            yellowUiText: dI
+          } = XI.x;
+          II.textBaseline = "middle";
+          const CI = function(LI, eI, AI, XI, aI, KI) {
+              let SI = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              II.font = `bold ${XI}px 'Jetbrains Mono', monospace`, II.fillStyle = aI, II.textAlign = SI;
+              let fI = LI.replace(/[\r\n\t]/g, " ");
+              if (II.measureText(fI).width > KI) {
+                for (; fI.length > 0 && II.measureText(`${fI}\u2026`).width > KI;) fI = fI.slice(0, -1);
+                fI += "\u2026"
               }
-              FF.fillText(uF, yF, EF)
+              II.fillText(fI, eI, AI)
             },
-            RF = LF => {
-              FF.fillStyle = QF, FF.globalAlpha = .15, FF.fillRect(24, LF, 976, 2), FF.globalAlpha = 1
+            wI = LI => {
+              II.fillStyle = pI, II.globalAlpha = .15, II.fillRect(24, LI, 976, 2), II.globalAlpha = 1
             },
-            qF = null === vF ? null : (0, VF.dc)(vF),
-            gF = FF => null !== qF && FF.playerHash === qF,
-            fF = eF(CF.entries, EF.j),
-            tF = "ready" === CF.status && fF.length > 0,
-            XF = null === JF ? [] : eF(JF.entries, pF),
-            kF = fF.some(gF),
-            PF = null === JF ? null : function(FF) {
-              const LF = FF;
-              if (!LF || !Number.isFinite(LF.rank) || !Number.isFinite(LF.tied) || !Number.isFinite(LF.total)) return null;
-              return LF
-            }(JF.standing),
-            nF = XF.find(gF),
-            IF = fF.find(gF),
-            DF = null === PF || void 0 === nF ? null : {
-              value: nF.value,
-              rank: PF.rank
+            mI = null === hI ? null : (0, XI.oc)(hI),
+            UI = II => null !== mI && II.playerHash === mI,
+            sI = JI(HI.entries, AI.n),
+            WI = "ready" === HI.status && sI.length > 0,
+            FI = null === vI ? [] : JI(vI.entries, SI),
+            lI = sI.some(UI),
+            nI = null === vI ? null : function(II) {
+              const LI = II;
+              if (!LI || !Number.isFinite(LI.rank) || !Number.isFinite(LI.tied) || !Number.isFinite(LI.total)) return null;
+              return LI
+            }(vI.standing),
+            DI = FI.find(UI),
+            OI = sI.find(UI),
+            MI = null === nI || void 0 === DI ? null : {
+              value: DI.value,
+              rank: nI.rank
             },
-            WF = bF(fF, void 0 === IF || IF.value === (null === DF || void 0 === DF ? void 0 : DF.value) ? DF : null),
-            KF = bF(XF, DF),
-            cF = (FF, LF) => {
-              const yF = FF.findIndex(gF);
-              return yF >= 0 ? LF[yF] : null
+            NI = BI(sI, void 0 === OI || OI.value === (null === MI || void 0 === MI ? void 0 : MI.value) ? MI : null),
+            ZI = BI(FI, MI),
+            jI = (II, LI) => {
+              const eI = II.findIndex(UI);
+              return eI >= 0 ? LI[eI] : null
             },
-            mF = null !== (ZF = null !== (NF = null === PF || void 0 === PF ? void 0 : PF.rank) && void 0 !== NF ? NF : cF(XF, KF)) && void 0 !== ZF ? ZF : cF(fF, WF);
-          FF.font = "bold 34px 'Jetbrains Mono', monospace";
-          const hF = [...tF ? WF : [], ...kF ? [] : KF],
-            zF = Math.min(280, Math.max(0, ...hF.map((LF => FF.measureText(uF.format(LF)).width)))),
-            BF = zF <= 80,
-            oF = BF ? 80 : 32 + zF,
-            sF = BF ? 148 : oF + 28,
-            SF = 660 - sF;
-          aF(`TOP ${EF.j}  /  ALL TIME`, 24, 52, 28, MF, 976), aF(GF ? String(null !== (rF = LF.title) && void 0 !== rF ? rF : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, QF, 976), aF("RANK", 32, 174, 28, MF, sF - 40), aF("PLAYER", sF, 174, 28, MF, SF), aF(GF ? String(null !== (AF = LF.scoreLabel) && void 0 !== AF ? AF : "Score").slice(0, 24) : "Score", 992, 174, 28, MF, 304, "right"), RF(202);
-          const lF = (UF - 232) / (EF.j + HF + pF),
-            OF = 208 + EF.j * lF,
-            jF = OF + HF * lF,
-            YF = (LF, yF, EF, VF) => {
-              const UF = gF(LF);
-              FF.fillStyle = UF ? wF : QF, FF.globalAlpha = UF ? .15 : VF ? .035 : 0, FF.fillRect(24, EF - lF / 2 + 1, 976, lF - 2), FF.globalAlpha = 1;
-              const ZF = UF ? wF : QF;
-              aF(uF.format(yF), oF, EF, 34, ZF, BF ? 80 : zF, BF ? "center" : "right"), aF(GF ? String(LF.name).slice(0, 64) : "Player", sF, EF, 34, ZF, SF);
-              const pF = uF.format(LF.value);
-              aF(FF.measureText(pF).width > 304 ? LF.value.toExponential(6) : pF, 992, EF, 34, ZF, 304, "right")
+            QI = null !== (KI = null !== (uI = null === nI || void 0 === nI ? void 0 : nI.rank) && void 0 !== uI ? uI : jI(FI, ZI)) && void 0 !== KI ? KI : jI(sI, NI);
+          II.font = "bold 34px 'Jetbrains Mono', monospace";
+          const iI = [...WI ? NI : [], ...lI ? [] : ZI],
+            VI = Math.min(280, Math.max(0, ...iI.map((LI => II.measureText(fI.format(LI)).width)))),
+            EI = VI <= 80,
+            xI = EI ? 80 : 32 + VI,
+            YI = EI ? 148 : xI + 28,
+            rI = 660 - YI;
+          CI(`TOP ${AI.n}  /  ALL TIME`, 24, 52, 28, zI, 976), CI(cI ? String(null !== (yI = LI.title) && void 0 !== yI ? yI : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, pI, 976), CI("RANK", 32, 174, 28, zI, YI - 40), CI("PLAYER", YI, 174, 28, zI, rI), CI(cI ? String(null !== (TI = LI.scoreLabel) && void 0 !== TI ? TI : "Score").slice(0, 24) : "Score", 992, 174, 28, zI, 304, "right"), wI(202);
+          const RI = (aI - 232) / (AI.n + GI + SI),
+            qI = 208 + AI.n * RI,
+            tI = qI + GI * RI,
+            gI = (LI, eI, AI, XI) => {
+              const aI = UI(LI);
+              II.fillStyle = aI ? dI : pI, II.globalAlpha = aI ? .15 : XI ? .035 : 0, II.fillRect(24, AI - RI / 2 + 1, 976, RI - 2), II.globalAlpha = 1;
+              const KI = aI ? dI : pI;
+              CI(fI.format(eI), xI, AI, 34, KI, EI ? 80 : VI, EI ? "center" : "right"), CI(cI ? String(LI.name).slice(0, 64) : "Player", YI, AI, 34, KI, rI);
+              const SI = fI.format(LI.value);
+              CI(II.measureText(SI).width > 304 ? LI.value.toExponential(6) : SI, 992, AI, 34, KI, 304, "right")
             };
-          if (tF)
-            for (const [EF, VF] of fF.entries()) YF(VF, WF[EF], 208 + (EF + .5) * lF, EF % 2 === 0);
+          if (WI)
+            for (const [AI, XI] of sI.entries()) gI(XI, NI[AI], 208 + (AI + .5) * RI, AI % 2 === 0);
           else {
-            const FF = "error" === CF.status,
-              LF = FF ? "Couldn't load leaderboard" : "ready" === CF.status ? "No scores yet" : "Loading leaderboard\u2026",
-              yF = FF ? "Trying again shortly" : "ready" === CF.status ? "Be the first on the board!" : "Fetching the top players",
-              EF = (208 + OF) / 2;
-            aF(LF, 512, EF - 28, 40, FF ? VF.u.redUiText : QF, 960, "center"), aF(yF, 512, EF + 27, 30, MF, 960, "center")
+            const II = "error" === HI.status,
+              LI = II ? "Couldn't load leaderboard" : "ready" === HI.status ? "No scores yet" : "Loading leaderboard\u2026",
+              eI = II ? "Trying again shortly" : "ready" === HI.status ? "Be the first on the board!" : "Fetching the top players",
+              AI = (208 + qI) / 2;
+            CI(LI, 512, AI - 28, 40, II ? XI.x.redUiText : pI, 960, "center"), CI(eI, 512, AI + 27, 30, zI, 960, "center")
           }
-          const xF = OF + HF * lF / 2;
-          if (null === mF) RF(xF);
+          const PI = qI + GI * RI / 2;
+          if (null === QI) wI(PI);
           else {
-            const LF = null === PF ? 0 : PF.tied - 1,
-              yF = `YOUR RANK #${uF.format(mF)}${null===PF?"":` of ${uF.format(PF.total)}`}`;
-            FF.font = "bold 36px 'Jetbrains Mono', monospace";
-            const EF = Math.max(20, Math.min(36, Math.floor(34560 / FF.measureText(yF).width)));
-            aF(yF, 512, xF - (LF > 0 ? 15 : 0), EF, wF, 960, "center"), LF > 0 && aF(`Tied with ${uF.format(LF)} other${1===LF?"":"s"}`, 512, xF + 24, 24, MF, 960, "center")
+            const LI = null === nI ? 0 : nI.tied - 1,
+              eI = `YOUR RANK #${fI.format(QI)}${null===nI?"":` of ${fI.format(nI.total)}`}`;
+            II.font = "bold 36px 'Jetbrains Mono', monospace";
+            const AI = Math.max(20, Math.min(36, Math.floor(34560 / II.measureText(eI).width)));
+            CI(eI, 512, PI - (LI > 0 ? 15 : 0), AI, dI, 960, "center"), LI > 0 && CI(`Tied with ${fI.format(LI)} other${1===LI?"":"s"}`, 512, PI + 24, 24, zI, 960, "center")
           }
-          if (null === JF) return;
-          const TF = jF + pF * lF / 2;
-          if (kF) aF(`You're in the top ${EF.j}!`, 512, TF, 40, wF, 960, "center");
-          else if (0 === XF.length) aF("You're not on this board yet", 512, TF, 34, MF, 960, "center");
+          if (null === vI) return;
+          const bI = tI + SI * RI / 2;
+          if (lI) CI(`You're in the top ${AI.n}!`, 512, bI, 40, dI, 960, "center");
+          else if (0 === FI.length) CI("You're not on this board yet", 512, bI, 34, zI, 960, "center");
           else
-            for (const [EF, VF] of XF.entries()) YF(VF, KF[EF], jF + (EF + .5) * lF, EF % 2 === 0)
-        }(FF, NF, rF, ZF.layoutHeight)
+            for (const [AI, XI] of FI.entries()) gI(XI, ZI[AI], tI + (AI + .5) * RI, AI % 2 === 0)
+        }(II, uI, yI, KI.layoutHeight)
     }
 
-    function eF(FF, LF) {
-      return Array.isArray(FF) ? FF.slice(0, LF).filter((FF => FF && Number.isFinite(FF.rank) && Number.isFinite(FF.value))) : []
+    function JI(II, LI) {
+      return Array.isArray(II) ? II.slice(0, LI).filter((II => II && Number.isFinite(II.rank) && Number.isFinite(II.value))) : []
     }
 
-    function bF(FF, LF) {
-      const yF = [];
-      let EF = !1;
-      return FF.forEach(((VF, UF) => {
-        if (null !== LF && VF.value === LF.value) return void yF.push(LF.rank);
-        const ZF = UF > 0 && VF.value === FF[UF - 1].value;
-        ZF || (EF = 0 === UF && 1 !== VF.rank), yF.push(ZF && !EF ? yF[UF - 1] : VF.rank)
-      })), yF
+    function BI(II, LI) {
+      const eI = [];
+      let AI = !1;
+      return II.forEach(((XI, aI) => {
+        if (null !== LI && XI.value === LI.value) return void eI.push(LI.rank);
+        const KI = aI > 0 && XI.value === II[aI - 1].value;
+        KI || (AI = 0 === aI && 1 !== XI.rank), eI.push(KI && !AI ? eI[aI - 1] : XI.rank)
+      })), eI
     }
   },
-  41661: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => aF,
-      d: () => tF,
-      g: () => XF,
-      i: () => kF
+  41541: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => CI,
+      h: () => WI,
+      i: () => FI,
+      k: () => lI
     });
-    var EF = yF(41664),
-      VF = yF(10650),
-      UF = yF(10730),
-      ZF = yF(41667),
-      pF = yF(41673),
-      uF = yF(41675),
-      HF = yF(11074),
-      NF = yF(11222),
-      rF = yF(41677),
-      AF = yF(11447),
-      CF = yF(10508),
-      JF = yF(11722),
-      GF = yF(41679),
-      eF = yF(41688),
-      bF = yF(11748),
-      vF = yF(41691),
-      QF = yF(41694),
-      MF = yF(439);
-    const wF = {
-        redTeam: UF.d,
-        blueTeam: eF.d,
-        greenTeam: QF.d,
-        yellowTeam: bF.d,
-        cyanTeam: uF.f,
-        whiteTeam: CF.faPlus,
-        pinkTeam: NF.f,
-        grayTeam: rF.h,
-        blackTeam: GF.e,
-        orangeTeam: vF.g,
-        lilacTeam: ZF.e,
-        purpleTeam: AF.h,
-        magentaTeam: pF.f,
-        brownTeam: EF.f,
-        limeTeam: VF.faBolt,
-        lightGrayTeam: HF.g,
-        lightBlueTeam: JF.g
+    var AI = eI(41545),
+      XI = eI(10503),
+      aI = eI(10599),
+      KI = eI(41549),
+      SI = eI(41555),
+      fI = eI(41564),
+      GI = eI(10931),
+      uI = eI(11060),
+      yI = eI(41571),
+      TI = eI(11277),
+      HI = eI(10356),
+      vI = eI(11551),
+      cI = eI(41575),
+      JI = eI(41577),
+      BI = eI(11586),
+      hI = eI(41585),
+      pI = eI(41587),
+      zI = eI(441);
+    const dI = {
+        redTeam: aI.f,
+        blueTeam: JI.f,
+        greenTeam: pI.h,
+        yellowTeam: BI.h,
+        cyanTeam: fI.g,
+        whiteTeam: HI.faPlus,
+        pinkTeam: uI.c,
+        grayTeam: yI.g,
+        blackTeam: cI.f,
+        orangeTeam: hI.g,
+        lilacTeam: KI.f,
+        purpleTeam: TI.f,
+        magentaTeam: SI.g,
+        brownTeam: AI.e,
+        limeTeam: XI.faBolt,
+        lightGrayTeam: GI.c,
+        lightBlueTeam: vI.h
       },
-      aF = Object.fromEntries(Object.values(wF).map((FF => [RF(FF), FF])));
+      CI = Object.fromEntries(Object.values(dI).map((II => [wI(II), II])));
 
-    function RF(FF) {
-      return `team-${FF.iconName}`
+    function wI(II) {
+      return `team-${II.iconName}`
     }
-    const qF = new Map;
-    for (const [PF, nF] of Object.entries(wF)) {
-      const FF = RF(nF),
-        LF = MF.u[PF];
-      LF && qF.set(LF.toLowerCase(), {
-        icon: FF,
+    const mI = new Map;
+    for (const [nI, DI] of Object.entries(dI)) {
+      const II = wI(DI),
+        LI = zI.x[nI];
+      LI && mI.set(LI.toLowerCase(), {
+        icon: II,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -347,482 +347,482 @@ export const modules = {
         visible: !0
       })
     }
-    let gF = !1;
-    const fF = new Set;
+    let UI = !1;
+    const sI = new Set;
 
-    function tF(FF) {
-      if (FF !== gF) {
-        gF = FF;
-        for (const FF of fF) FF()
+    function WI(II) {
+      if (II !== UI) {
+        UI = II;
+        for (const II of sI) II()
       }
     }
 
-    function XF(FF) {
-      var LF;
-      return "string" === typeof FF && gF && null !== (LF = qF.get(FF.toLowerCase())) && void 0 !== LF ? LF : null
+    function FI(II) {
+      var LI;
+      return "string" === typeof II && UI && null !== (LI = mI.get(II.toLowerCase())) && void 0 !== LI ? LI : null
     }
 
-    function kF(FF) {
-      return fF.add(FF), () => {
-        fF.delete(FF)
+    function lI(II) {
+      return sI.add(II), () => {
+        sI.delete(II)
       }
     }
   },
-  41647: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => pF,
-      f: () => HF,
-      h: () => AF,
-      i: () => rF,
-      j: () => CF
+  41526: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => SI,
+      d: () => GI,
+      g: () => TI,
+      h: () => yI,
+      i: () => HI
     });
-    var EF = yF(11851),
-      VF = yF(9676),
-      UF = yF(41653),
-      ZF = yF(1833);
+    var AI = eI(11681),
+      XI = eI(9528),
+      aI = eI(41534),
+      KI = eI(1778);
 
-    function pF(FF) {
-      const [LF, yF, , , EF] = FF.icon;
+    function SI(II) {
+      const [LI, eI, , , AI] = II.icon;
       return {
-        width: LF,
-        height: yF,
-        path: "string" === typeof EF ? EF : EF.join(" ")
+        width: LI,
+        height: eI,
+        path: "string" === typeof AI ? AI : AI.join(" ")
       }
     }
-    const uF = new Map([
-      ["trophy", pF(EF.g)]
+    const fI = new Map([
+      ["trophy", SI(AI.d)]
     ]);
 
-    function HF(FF) {
-      var LF;
-      return null !== (LF = uF.get(FF)) && void 0 !== LF ? LF : null
+    function GI(II) {
+      var LI;
+      return null !== (LI = fI.get(II)) && void 0 !== LI ? LI : null
     }
-    const NF = new Set(VF.d.filter((FF => FF !== UF.e)));
+    const uI = new Set(XI.e.filter((II => II !== aI.c)));
 
-    function rF(FF, LF) {
-      return NF.has(FF) && !LF(FF)
-    }
-
-    function AF() {
-      return void 0 !== (0, ZF.i)("brands") && void 0 !== (0, ZF.i)("solid")
+    function yI(II, LI) {
+      return uI.has(II) && !LI(II)
     }
 
-    function CF(FF) {
-      const LF = (0, ZF.e)(FF, (0, ZF.l)(FF));
-      return LF ? pF(LF) : null
-    }
-  },
-  41706: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => NF,
-      c: () => uF,
-      g: () => pF,
-      j: () => HF
-    });
-    var EF = yF(2651);
-    let VF = null,
-      UF = 0;
-    const ZF = new Set;
-
-    function pF() {
-      return VF
+    function TI() {
+      return void 0 !== (0, KI.j)("brands") && void 0 !== (0, KI.j)("solid")
     }
 
-    function uF() {
-      return UF
-    }
-
-    function HF(FF) {
-      VF = FF, UF++, (0, EF.c)();
-      for (const LF of ZF) LF()
-    }
-
-    function NF(FF) {
-      ZF.add(FF)
+    function HI(II) {
+      const LI = (0, KI.h)(II, (0, KI.l)(II));
+      return LI ? SI(LI) : null
     }
   },
-  41727: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => ZF,
-      e: () => pF
+  41602: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => uI,
+      g: () => fI,
+      j: () => SI,
+      k: () => GI
     });
-    var EF = yF(41735);
-    let VF = null,
-      UF = null;
+    var AI = eI(2544);
+    let XI = null,
+      aI = 0;
+    const KI = new Set;
 
-    function ZF() {
-      return VF ??= yF.e(85).then((() => yF(44671))).catch((FF => {
-        throw VF = null, FF
-      })), VF
+    function SI() {
+      return XI
     }
 
-    function pF() {
-      return UF ??= Promise.all([ZF(), (0, EF.f)()]).then((FF => {
-        let [LF] = FF;
-        return LF
-      }), (FF => {
-        throw UF = null, FF
-      })), UF
+    function fI() {
+      return aI
+    }
+
+    function GI(II) {
+      XI = II, aI++, (0, AI.c)();
+      for (const LI of KI) LI()
+    }
+
+    function uI(II) {
+      KI.add(II)
     }
   },
-  41704: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => LL,
-      e: () => pL,
-      i: () => xF,
-      m: () => iF,
-      q: () => dF,
-      t: () => FL,
-      v: () => NL,
-      x: () => TF,
-      z: () => jF
+  41629: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => KI,
+      e: () => SI
     });
-    var EF = yF(7795),
-      VF = yF(9684),
-      UF = yF(39312),
-      ZF = yF(6283),
-      pF = yF(6279),
-      uF = yF(1833),
-      HF = yF(41643),
-      NF = yF(104),
-      rF = yF(1527),
-      AF = yF(41661),
-      CF = yF(41706),
-      JF = yF(439),
-      GF = yF(41715);
-    const eF = "Jetbrains Mono",
-      bF = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      vF = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+    var AI = eI(41634);
+    let XI = null,
+      aI = null;
 
-    function QF(FF) {
-      return FF.split(",").map((FF => {
-        const [LF, yF = LF] = FF.slice(2).split("-");
-        return [parseInt(LF, 16), parseInt(yF, 16)]
+    function KI() {
+      return XI ??= eI.e(85).then((() => eI(44516))).catch((II => {
+        throw XI = null, II
+      })), XI
+    }
+
+    function SI() {
+      return aI ??= Promise.all([KI(), (0, AI.g)()]).then((II => {
+        let [LI] = II;
+        return LI
+      }), (II => {
+        throw aI = null, II
+      })), aI
+    }
+  },
+  41598: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => LL,
+      e: () => SL,
+      f: () => PI,
+      j: () => kI,
+      k: () => oI,
+      o: () => IL,
+      p: () => uL,
+      s: () => bI,
+      t: () => tI
+    });
+    var AI = eI(7716),
+      XI = eI(9533),
+      aI = eI(39211),
+      KI = eI(6120),
+      SI = eI(6112),
+      fI = eI(1778),
+      GI = eI(41517),
+      uI = eI(121),
+      yI = eI(1509),
+      TI = eI(41541),
+      HI = eI(41602),
+      vI = eI(441),
+      cI = eI(41608);
+    const JI = "Jetbrains Mono",
+      BI = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
+      hI = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+
+    function pI(II) {
+      return II.split(",").map((II => {
+        const [LI, eI = LI] = II.slice(2).split("-");
+        return [parseInt(LI, 16), parseInt(eI, 16)]
       }))
     }
-    const MF = {
-        latin: QF(bF),
-        rest: QF(vF)
+    const zI = {
+        latin: pI(BI),
+        rest: pI(hI)
       },
-      wF = new RegExp(`[${MF.rest.map((FF=>{let[LF,yF]=FF;return`\\u{${LF.toString(16)}}-\\u{${yF.toString(16)}}`})).join("")}]`, "u");
+      dI = new RegExp(`[${zI.rest.map((II=>{let[LI,eI]=II;return`\\u{${LI.toString(16)}}-\\u{${eI.toString(16)}}`})).join("")}]`, "u");
 
-    function aF(FF) {
-      return LF => {
-        console.warn(`[bloxd-wasm-client] the text font's ${FF} file did not load`, LF)
+    function CI(II) {
+      return LI => {
+        console.warn(`[bloxd-wasm-client] the text font's ${II} file did not load`, LI)
       }
     }
-    const RF = ["latin", "rest"];
-    const qF = new Set,
-      gF = new Set;
-    let fF = !1;
-    var tF = yF(41727),
-      XF = yF(12179),
-      kF = yF(11545),
-      PF = yF(11734),
-      nF = yF(11876),
-      IF = yF(12002),
-      DF = yF(12019),
-      WF = yF(12038),
-      KF = yF(41647);
-    const cF = {
-        youtube: XF.e,
-        "person-military-pointing": kF.f,
-        sparkle: PF.f,
-        user: nF.e,
-        wifi: IF.faWifi,
-        wrench: DF.h,
-        zap: WF.f,
-        ...AF.b
+    const wI = ["latin", "rest"];
+    const mI = new Set,
+      UI = new Set;
+    let sI = !1;
+    var WI = eI(41629),
+      FI = eI(12001),
+      lI = eI(11379),
+      nI = eI(11569),
+      DI = eI(11703),
+      OI = eI(11841),
+      MI = eI(11858),
+      NI = eI(11866),
+      ZI = eI(41526);
+    const jI = {
+        youtube: FI.g,
+        "person-military-pointing": lI.h,
+        sparkle: nI.f,
+        user: DI.f,
+        wifi: OI.faWifi,
+        wrench: MI.f,
+        zap: NI.h,
+        ...TI.e
       },
-      mF = new Map(Object.entries(cF).map((FF => {
-        let [LF, yF] = FF;
-        return [LF, (0, KF.e)(yF)]
+      QI = new Map(Object.entries(jI).map((II => {
+        let [LI, eI] = II;
+        return [LI, (0, ZI.b)(eI)]
       })));
-    let hF = !1;
-    const zF = new Set;
-    const BF = 397,
-      oF = 1,
-      sF = {
-        translate: FF => [FF],
-        keyBindingText: FF => FF,
+    let iI = !1;
+    const VI = new Set;
+    const EI = 397,
+      xI = 1,
+      YI = {
+        translate: II => [II],
+        keyBindingText: II => II,
         socialBadge: () => null,
         hiddenNames: {},
         loadsFontRest: !1
       };
-    let SF = null,
-      lF = 0,
-      OF = "none";
+    let rI = null,
+      RI = 0,
+      qI = "none";
 
-    function jF() {
-      return lF
+    function tI() {
+      return RI
     }
-    const YF = new Set;
+    const gI = new Set;
 
-    function xF(FF) {
-      return YF.add(FF), () => {
-        YF.delete(FF)
+    function PI(II) {
+      return gI.add(II), () => {
+        gI.delete(II)
       }
     }
 
-    function TF() {
-      lF++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (qF.clear(), gF.clear(), fF = !1, OF = "all") : "none" === OF && (OF = "notBoards");
-      for (const FF of YF) FF()
-    }(0, AF.i)((() => {
-      TF(!1)
-    })), (0, uF.u)((() => {
+    function bI() {
+      RI++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (mI.clear(), UI.clear(), sI = !1, qI = "all") : "none" === qI && (qI = "notBoards");
+      for (const II of gI) II()
+    }(0, TI.k)((() => {
+      bI(!1)
+    })), (0, fI.p)((() => {
       (function() {
-        const FF = hF;
-        return hF = !1, FF
-      })() && TF(!1)
+        const II = iI;
+        return iI = !1, II
+      })() && bI(!1)
     }));
-    const iF = new class {
-      constructor(FF) {
-        this.loaded = FF, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
+    const kI = new class {
+      constructor(II) {
+        this.loaded = II, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
       }
       load() {
         if (null === this.latin) {
-          this.latin = new FontFace(eF, `url(${(0,GF.e)()}) format("woff2")`, {
-            unicodeRange: bF
-          }).load().then((FF => {
-            document.fonts.add(FF), this.land("latin")
-          }), aF("Latin"));
-          const FF = new FontFace(eF, `url(${(0,GF.h)()}) format("woff2")`, {
-            unicodeRange: vF,
+          this.latin = new FontFace(JI, `url(${(0,cI.g)()}) format("woff2")`, {
+            unicodeRange: BI
+          }).load().then((II => {
+            document.fonts.add(II), this.land("latin")
+          }), CI("Latin"));
+          const II = new FontFace(JI, `url(${(0,cI.k)()}) format("woff2")`, {
+            unicodeRange: hI,
             display: "swap"
           });
-          document.fonts.add(FF), FF.loaded.then((() => {
+          document.fonts.add(II), II.loaded.then((() => {
             this.land("rest")
-          }), aF("rest")), this.rest = FF, this.restWanted && FF.load()
+          }), CI("rest")), this.rest = II, this.restWanted && II.load()
         }
         return this.latin
       }
-      land(FF) {
-        this.landed.add(FF), this.loaded(FF)
+      land(II) {
+        this.landed.add(II), this.loaded(II)
       }
-      drawsWithout(FF, LF) {
-        return !this.landed.has(FF) && ("latin" === FF || wF.test(LF) || LF.includes("\\u"))
+      drawsWithout(II, LI) {
+        return !this.landed.has(II) && ("latin" === II || dI.test(LI) || LI.includes("\\u"))
       }
       loadRest() {
-        var FF;
-        this.restWanted || (this.restWanted = !0, null === (FF = this.rest) || void 0 === FF || FF.load())
+        var II;
+        this.restWanted || (this.restWanted = !0, null === (II = this.rest) || void 0 === II || II.load())
       }
-      async untilLoadedFor(FF) {
-        await this.load(), this.loadFor(FF), await document.fonts.load(`16px '${eF}'`, FF).catch((LF => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", FF, LF)
+      async untilLoadedFor(II) {
+        await this.load(), this.loadFor(II), await document.fonts.load(`16px '${JI}'`, II).catch((LI => {
+          console.warn("[bloxd-wasm-client] the text font did not load for", II, LI)
         }))
       }
-      loadFor(FF) {
-        !this.restWanted && wF.test(FF) && this.loadRest()
+      loadFor(II) {
+        !this.restWanted && dI.test(II) && this.loadRest()
       }
-    }((FF => {
-      TF(function(FF) {
-        return qF.has(FF)
-      }(FF))
+    }((II => {
+      bI(function(II) {
+        return mI.has(II)
+      }(II))
     }));
 
-    function dF(FF) {
-      Object.assign(sF, FF), sF.loadsFontRest && iF.loadRest(), TF(!1)
+    function oI(II) {
+      Object.assign(YI, II), YI.loadsFontRest && kI.loadRest(), bI(!1)
     }
 
-    function FL(FF) {
-      if (FF === SF) return;
-      const LF = SF;
-      SF = FF,
-        function(FF) {
-          if (fF) return !0;
-          const LF = FF.flatMap((FF => null === FF ? [] : [(0, JF.dc)(FF)]));
-          for (const yF of gF)
-            for (const FF of LF)
-              if (yF.includes(FF)) return !0;
+    function IL(II) {
+      if (II === rI) return;
+      const LI = rI;
+      rI = II,
+        function(II) {
+          if (sI) return !0;
+          const LI = II.flatMap((II => null === II ? [] : [(0, vI.oc)(II)]));
+          for (const eI of UI)
+            for (const II of LI)
+              if (eI.includes(II)) return !0;
           return !1
-        }([LF, FF]) && TF()
+        }([LI, II]) && bI()
     }
 
-    function LL(FF) {
-      if ("none" === OF || null === FF) return;
-      FF(BF, "all" === OF ? 0 : oF, new Uint8Array(0)) && (OF = "none")
+    function LL(II) {
+      if ("none" === qI || null === II) return;
+      II(EI, "all" === qI ? 0 : xI, new Uint8Array(0)) && (qI = "none")
     }
-    const yL = new Map,
-      EL = new Map;
+    const eL = new Map,
+      AL = new Map;
 
-    function VL(FF, LF, yF) {
-      var EF;
-      const VF = yF ? `${FF}#${yF.join(",")}` : FF,
-        UF = yL.get(VF);
-      if (UF) return UF.image;
-      const ZF = {
-        image: null !== (EF = EL.get(VF)) && void 0 !== EF ? EF : null
+    function XL(II, LI, eI) {
+      var AI;
+      const XI = eI ? `${II}#${eI.join(",")}` : II,
+        aI = eL.get(XI);
+      if (aI) return aI.image;
+      const KI = {
+        image: null !== (AI = AL.get(XI)) && void 0 !== AI ? AI : null
       };
-      return yL.set(VF, ZF), LF().then((async FF => {
-        if (null === FF) return null;
-        const LF = new Image;
-        LF.crossOrigin = "anonymous", LF.src = FF, await LF.decode();
-        const EF = await createImageBitmap(LF);
-        if (!yF) return EF;
+      return eL.set(XI, KI), LI().then((async II => {
+        if (null === II) return null;
+        const LI = new Image;
+        LI.crossOrigin = "anonymous", LI.src = II, await LI.decode();
+        const AI = await createImageBitmap(LI);
+        if (!eI) return AI;
         try {
-          return function(FF, LF) {
-            let [yF, EF, VF] = LF;
-            const UF = (0, HF.e)(FF.width, FF.height),
+          return function(II, LI) {
+            let [eI, AI, XI] = LI;
+            const aI = (0, GI.f)(II.width, II.height),
               {
-                canvas: ZF
-              } = UF;
-            return UF.drawImage(FF, 0, 0), UF.globalCompositeOperation = "multiply", UF.fillStyle = `rgb(${yF}, ${EF}, ${VF})`, UF.fillRect(0, 0, ZF.width, ZF.height), UF.globalCompositeOperation = "destination-in", UF.drawImage(FF, 0, 0), ZF
-          }(EF, yF)
+                canvas: KI
+              } = aI;
+            return aI.drawImage(II, 0, 0), aI.globalCompositeOperation = "multiply", aI.fillStyle = `rgb(${eI}, ${AI}, ${XI})`, aI.fillRect(0, 0, KI.width, KI.height), aI.globalCompositeOperation = "destination-in", aI.drawImage(II, 0, 0), KI
+          }(AI, eI)
         } finally {
-          EF.close()
+          AI.close()
         }
-      })).then((FF => {
-        yL.get(VF) === ZF && EL.delete(VF), FF !== ZF.image && (ZF.image = FF, TF(!1))
-      }), (LF => {
-        console.warn(`[bloxd-wasm-client] text icon ${FF} did not load`, LF), yL.get(VF) === ZF && (yL.delete(VF), EL.delete(VF), null !== ZF.image && TF(!1))
-      })), ZF.image
-    }(0, CF.b)((() => {
-      EL.clear();
-      for (const [FF, {
-          image: LF
-        }] of yL) null !== LF && EL.set(FF, LF);
-      yL.clear(), TF(!1)
+      })).then((II => {
+        eL.get(XI) === KI && AL.delete(XI), II !== KI.image && (KI.image = II, bI(!1))
+      }), (LI => {
+        console.warn(`[bloxd-wasm-client] text icon ${II} did not load`, LI), eL.get(XI) === KI && (eL.delete(XI), AL.delete(XI), null !== KI.image && bI(!1))
+      })), KI.image
+    }(0, HI.e)((() => {
+      AL.clear();
+      for (const [II, {
+          image: LI
+        }] of eL) null !== LI && AL.set(II, LI);
+      eL.clear(), bI(!1)
     }));
-    const UL = new Set(EF.d),
-      ZL = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
+    const aL = new Set(AI.e),
+      KL = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
 
-    function pL() {
-      (0, tF.e)().catch((() => {}))
+    function SL() {
+      (0, WI.e)().catch((() => {}))
     }
 
-    function uL(FF) {
-      return UL.has(FF) ? VL(`icon:${FF}`, (async () => {
-        var LF, yF;
-        return null !== (LF = null === (yF = (0, CF.g)()) || void 0 === yF ? void 0 : yF.textureUrl(FF)) && void 0 !== LF ? LF : (await (0, tF.b)()).ingameIconUrl(FF)
+    function fL(II) {
+      return aL.has(II) ? XL(`icon:${II}`, (async () => {
+        var LI, eI;
+        return null !== (LI = null === (eI = (0, HI.j)()) || void 0 === eI ? void 0 : eI.textureUrl(II)) && void 0 !== LI ? LI : (await (0, WI.b)()).ingameIconUrl(II)
       })) : null
     }
-    let HL = "unasked";
-    const NL = {
+    let GL = "unasked";
+    const uL = {
       get canSeeRealPlayerNames() {
-        return NF.featureFlags.canSeeRealPlayerNames
+        return uI.featureFlags.canSeeRealPlayerNames
       },
       get canSeePlayerWrittenText() {
-        return NF.featureFlags.canSeePlayerWrittenText
+        return uI.featureFlags.canSeePlayerWrittenText
       },
       get localPlayerDbId() {
-        return SF
+        return rI
       },
-      shownPlayerName: FF => (0, rF.g)(FF, sF.hiddenNames),
-      translate: (FF, LF) => {
-        const yF = "object" === typeof LF && null !== LF ? LF : void 0;
-        return sF.translate(FF, (0, rF.h)(yF, sF.hiddenNames))
+      shownPlayerName: II => (0, yI.e)(II, YI.hiddenNames),
+      translate: (II, LI) => {
+        const eI = "object" === typeof LI && null !== LI ? LI : void 0;
+        return YI.translate(II, (0, yI.f)(eI, YI.hiddenNames))
       },
-      keyBindingText: FF => sF.keyBindingText(FF),
-      socialBadge: FF => sF.socialBadge(FF, sF.hiddenNames),
-      iconImage: function(FF) {
-        if (UL.has(FF)) return uL(FF);
-        if ("unasked" === HL && (HL = "loading", (0, pF.e)().then((() => {
-            HL = "in", TF(!1)
-          }), (FF => {
-            HL = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", FF)
-          }))), "in" !== HL) return null;
-        const LF = (0, ZF.e)(FF),
-          yF = void 0 === LF ? void 0 : (0, UF.itemTypeNameOf)(LF);
-        if ("Gun" === yF) return null;
-        const EF = (0, pF.c)(FF),
-          uF = void 0 !== yF && ZL.has(yF);
-        if (uF && void 0 === EF) return null;
-        const HF = void 0 !== LF && "GrayscaleArmour" === (0, UF.itemTypeOf)(LF) || Object.hasOwn(VF.e, FF),
-          NF = null !== EF && void 0 !== EF ? EF : FF;
-        return VL(uF ? `block:${NF}` : `item:${NF}`, (async () => {
-          var FF, LF;
-          const yF = (0, CF.g)(),
-            EF = await (0, tF.e)();
-          return null !== (FF = null !== (LF = null === yF || void 0 === yF ? void 0 : yF.textureUrl(NF)) && void 0 !== LF ? LF : EF.itemSpriteUrl(NF)) && void 0 !== FF ? FF : uF ? null : EF.notFoundUrl()
-        }), HF ? (0, VF.f)(FF) : void 0)
+      keyBindingText: II => YI.keyBindingText(II),
+      socialBadge: II => YI.socialBadge(II, YI.hiddenNames),
+      iconImage: function(II) {
+        if (aL.has(II)) return fL(II);
+        if ("unasked" === GL && (GL = "loading", (0, SI.c)().then((() => {
+            GL = "in", bI(!1)
+          }), (II => {
+            GL = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", II)
+          }))), "in" !== GL) return null;
+        const LI = (0, KI.d)(II),
+          eI = void 0 === LI ? void 0 : (0, aI.itemTypeNameOf)(LI);
+        if ("Gun" === eI) return null;
+        const AI = (0, SI.b)(II),
+          fI = void 0 !== eI && KL.has(eI);
+        if (fI && void 0 === AI) return null;
+        const GI = void 0 !== LI && "GrayscaleArmour" === (0, aI.itemTypeOf)(LI) || Object.hasOwn(XI.b, II),
+          uI = null !== AI && void 0 !== AI ? AI : II;
+        return XL(fI ? `block:${uI}` : `item:${uI}`, (async () => {
+          var II, LI;
+          const eI = (0, HI.j)(),
+            AI = await (0, WI.e)();
+          return null !== (II = null !== (LI = null === eI || void 0 === eI ? void 0 : eI.textureUrl(uI)) && void 0 !== LI ? LI : AI.itemSpriteUrl(uI)) && void 0 !== II ? II : fI ? null : AI.notFoundUrl()
+        }), GI ? (0, XI.f)(II) : void 0)
       },
-      effectImage: uL,
-      rankIcon: function(FF) {
-        const LF = mF.get(FF);
-        if (LF) return LF;
-        const yF = (0, KF.j)(FF);
-        return yF ? (mF.set(FF, yF), yF) : ((0, KF.h)() ? zF.has(FF) || (zF.add(FF), console.warn(`[bloxd-wasm-client] unknown rank icon "${FF}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : hF = !0, null)
+      effectImage: fL,
+      rankIcon: function(II) {
+        const LI = QI.get(II);
+        if (LI) return LI;
+        const eI = (0, ZI.i)(II);
+        return eI ? (QI.set(II, eI), eI) : ((0, ZI.g)() ? VI.has(II) || (VI.add(II), console.warn(`[bloxd-wasm-client] unknown rank icon "${II}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : iI = !0, null)
       },
-      isItemName: FF => void 0 !== (0, ZF.e)(FF),
-      glyphsShown: FF => {
-        iF.loadFor(FF)
+      isItemName: II => void 0 !== (0, KI.d)(II),
+      glyphsShown: II => {
+        kI.loadFor(II)
       },
-      boardDrawn: (FF, LF) => {
-        ! function(FF, LF, yF) {
-          for (const EF of RF) yF.drawsWithout(EF, FF) && qF.add(EF);
-          !LF || fF || gF.has(FF) || (gF.add(FF), gF.size > 64 && (gF.clear(), fF = !0))
-        }(FF, LF, iF)
+      boardDrawn: (II, LI) => {
+        ! function(II, LI, eI) {
+          for (const AI of wI) eI.drawsWithout(AI, II) && mI.add(AI);
+          !LI || sI || UI.has(II) || (UI.add(II), UI.size > 64 && (UI.clear(), sI = !0))
+        }(II, LI, kI)
       }
     }
   },
-  41715: (FF, LF, yF) => {
-    function EF() {
-      return yF(41718)
+  41608: (II, LI, eI) => {
+    function AI() {
+      return eI(41616)
     }
 
-    function VF() {
-      return yF(41721)
+    function XI() {
+      return eI(41624)
     }
 
-    function UF(FF) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(FF)
+    function aI(II) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(II)
     }
-    yF.d(LF, {
-      d: () => UF,
-      e: () => EF,
-      h: () => VF
+    eI.d(LI, {
+      c: () => aI,
+      g: () => AI,
+      k: () => XI
     })
   },
-  41634: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => EF
+  41503: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => AI
     });
-    const EF = {
+    const AI = {
       Nametag: 1,
       MultilineText: 2,
       Board: 3,
       Leaderboard: 4
     }
   },
-  41636: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => zL,
-      g: () => XL,
-      i: () => nL
+  41510: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => VL,
+      i: () => FL,
+      m: () => DL
     });
-    var EF = yF(41697),
-      VF = yF(7646),
-      UF = yF(1669),
-      ZF = yF(41643);
-    const pF = 32;
+    var AI = eI(41590),
+      XI = eI(7563),
+      aI = eI(1615),
+      KI = eI(41517);
+    const SI = 32;
 
-    function uF(FF) {
-      return Array.from(FF).length
+    function fI(II) {
+      return Array.from(II).length
     }
 
-    function HF(FF) {
-      const LF = [""];
-      let yF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        EF = "";
-      const VF = () => {
-        LF.push(""), yF = 0, EF = ""
+    function GI(II) {
+      const LI = [""];
+      let eI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        AI = "";
+      const XI = () => {
+        LI.push(""), eI = 0, AI = ""
       };
-      for (const UF of FF.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
-        if (/^\r?\n$/.test(UF)) VF();
-        else if (/^\s+$/.test(UF)) EF += UF;
-      else if (UF.length > 0) {
-        const FF = Array.from(UF);
-        yF > 0 && yF + EF.length + FF.length > pF && VF(), LF[LF.length - 1] += EF, yF += EF.length, EF = "";
-        for (const EF of FF) yF >= pF && VF(), LF[LF.length - 1] += EF, yF++
+      for (const aI of II.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
+        if (/^\r?\n$/.test(aI)) XI();
+        else if (/^\s+$/.test(aI)) AI += aI;
+      else if (aI.length > 0) {
+        const II = Array.from(aI);
+        eI > 0 && eI + AI.length + II.length > SI && XI(), LI[LI.length - 1] += AI, eI += AI.length, AI = "";
+        for (const AI of II) eI >= SI && XI(), LI[LI.length - 1] += AI, eI++
       }
-      return LF[LF.length - 1] += EF, LF
+      return LI[LI.length - 1] += AI, LI
     }
-    var NF = yF(681),
-      rF = yF(430),
-      AF = yF(2819),
-      CF = yF(2815),
-      JF = yF(41647);
-    const GF = {
+    var uI = eI(703),
+      yI = eI(435),
+      TI = eI(2750),
+      HI = eI(2742),
+      vI = eI(41526);
+    const cI = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -831,271 +831,271 @@ export const modules = {
         LINE_SPACING: 8,
         EFFECT_ICON_SIZE: 70
       },
-      eF = 41;
+      JI = 41;
 
-    function bF(FF) {
-      return (0, AF.o)(FF.size, FF.face)
+    function BI(II) {
+      return (0, TI.m)(II.size, II.face)
     }
 
-    function vF(FF) {
-      return "object" === typeof FF && null !== FF
+    function hI(II) {
+      return "object" === typeof II && null !== II
     }
 
-    function QF(FF, LF) {
-      const yF = "number" === typeof FF ? FF : "string" === typeof FF ? Number(FF.replace("px", "")) : NaN;
-      return Number.isFinite(yF) && yF > 0 ? yF : LF
+    function pI(II, LI) {
+      const eI = "number" === typeof II ? II : "string" === typeof II ? Number(II.replace("px", "")) : NaN;
+      return Number.isFinite(eI) && eI > 0 ? eI : LI
     }
 
-    function MF(FF) {
-      return vF(FF) ? FF : void 0
+    function zI(II) {
+      return hI(II) ? II : void 0
     }
 
-    function wF(FF) {
-      const LF = "number" === typeof FF ? NF.s[FF] : FF;
-      return "string" === typeof LF && Object.hasOwn(NF.g, LF) ? NF.g[LF] : void 0
+    function dI(II) {
+      const LI = "number" === typeof II ? uI.w[II] : II;
+      return "string" === typeof LI && Object.hasOwn(uI.g, LI) ? uI.g[LI] : void 0
     }
 
-    function aF(FF, LF) {
-      return "string" === typeof FF ? FF : vF(FF) ? "string" === typeof FF.translationKey ? LF.translate(FF.translationKey, FF.params).map((FF => "string" === typeof FF ? FF : FF.icon)).join("") : "string" === typeof FF.entityName ? LF.shownPlayerName(FF.entityName) : "" : void 0 === FF || null === FF ? "" : String(FF)
+    function CI(II, LI) {
+      return "string" === typeof II ? II : hI(II) ? "string" === typeof II.translationKey ? LI.translate(II.translationKey, II.params).map((II => "string" === typeof II ? II : II.icon)).join("") : "string" === typeof II.entityName ? LI.shownPlayerName(II.entityName) : "" : void 0 === II || null === II ? "" : String(II)
     }
 
-    function RF(FF, LF, yF, EF) {
-      if (!Array.isArray(FF)) return [];
-      const VF = [];
-      for (const NF of FF) {
-        var UF, ZF, pF, uF, HF;
-        if (vF(NF) && "chatTag" in NF) {
-          VF.push({
+    function wI(II, LI, eI, AI) {
+      if (!Array.isArray(II)) return [];
+      const XI = [];
+      for (const uI of II) {
+        var aI, KI, SI, fI, GI;
+        if (hI(uI) && "chatTag" in uI) {
+          XI.push({
             kind: "rank",
-            rank: NF
+            rank: uI
           });
           continue
         }
-        if (vF(NF) && "icon" in NF && !("mainRGB" in NF)) {
-          const FF = MF(NF.style);
-          VF.push({
+        if (hI(uI) && "icon" in uI && !("mainRGB" in uI)) {
+          const II = zI(uI.style);
+          XI.push({
             kind: "icon",
-            icon: String(NF.icon),
-            size: QF(null === FF || void 0 === FF ? void 0 : FF.fontSize, GF.DEFAULT_FONT_SIZE),
-            colour: (0, rF.uc)(FF),
-            opacity: (0, AF.h)(null === FF || void 0 === FF ? void 0 : FF.opacity)
+            icon: String(uI.icon),
+            size: pI(null === II || void 0 === II ? void 0 : II.fontSize, cI.DEFAULT_FONT_SIZE),
+            colour: (0, yI.Hc)(II),
+            opacity: (0, TI.g)(null === II || void 0 === II ? void 0 : II.opacity)
           });
           continue
         }
-        if (vF(NF) && (0, rF.Jb)(NF)) {
-          const FF = NF;
-          VF.push({
+        if (hI(uI) && (0, yI.Vb)(uI)) {
+          const II = uI;
+          XI.push({
             kind: "bar",
-            bar: FF,
-            ...(0, AF.v)(FF, LF)
+            bar: II,
+            ...(0, TI.u)(II, LI)
           });
           continue
         }
-        let FF, CF;
-        vF(NF) && (0, rF.Ib)(NF) ? (FF = yF.keyBindingText(String(NF.action)), CF = MF(NF.style)) : vF(NF) && "str" in NF ? (FF = NF.str, CF = MF(NF.style)) : (FF = NF, CF = vF(NF) && "entityName" in NF ? {
-          color: (0, rF.uc)(MF(NF.style))
+        let II, HI;
+        hI(uI) && (0, yI.Tb)(uI) ? (II = eI.keyBindingText(String(uI.action)), HI = zI(uI.style)) : hI(uI) && "str" in uI ? (II = uI.str, HI = zI(uI.style)) : (II = uI, HI = hI(uI) && "entityName" in uI ? {
+          color: (0, yI.Hc)(zI(uI.style))
         } : void 0);
-        const JF = QF(null === (UF = CF) || void 0 === UF ? void 0 : UF.fontSize, LF),
-          eF = null !== (ZF = (0, rF.uc)(CF)) && void 0 !== ZF ? ZF : EF,
-          bF = {
-            fontWeight: null === (pF = CF) || void 0 === pF ? void 0 : pF.fontWeight,
-            fontStyle: null === (uF = CF) || void 0 === uF ? void 0 : uF.fontStyle
+        const vI = pI(null === (aI = HI) || void 0 === aI ? void 0 : aI.fontSize, LI),
+          JI = null !== (KI = (0, yI.Hc)(HI)) && void 0 !== KI ? KI : AI,
+          BI = {
+            fontWeight: null === (SI = HI) || void 0 === SI ? void 0 : SI.fontWeight,
+            fontStyle: null === (fI = HI) || void 0 === fI ? void 0 : fI.fontStyle
           },
-          wF = (0, AF.h)(null === (HF = CF) || void 0 === HF ? void 0 : HF.opacity);
-        if (vF(FF) && "string" === typeof FF.translationKey) {
-          const LF = yF.translate(FF.translationKey, FF.params);
-          if (LF.some((FF => "string" !== typeof FF))) {
-            for (const FF of LF) VF.push("string" === typeof FF ? {
+          dI = (0, TI.g)(null === (GI = HI) || void 0 === GI ? void 0 : GI.opacity);
+        if (hI(II) && "string" === typeof II.translationKey) {
+          const LI = eI.translate(II.translationKey, II.params);
+          if (LI.some((II => "string" !== typeof II))) {
+            for (const II of LI) XI.push("string" === typeof II ? {
               kind: "text",
-              text: FF,
-              size: JF,
-              colour: eF,
-              face: bF,
-              opacity: wF
+              text: II,
+              size: vI,
+              colour: JI,
+              face: BI,
+              opacity: dI
             } : {
               kind: "icon",
-              icon: FF.icon,
-              size: JF,
-              opacity: wF
+              icon: II.icon,
+              size: vI,
+              opacity: dI
             });
             continue
           }
         }
-        VF.push({
+        XI.push({
           kind: "text",
-          text: aF(FF, yF),
-          size: JF,
-          colour: eF,
-          face: bF,
-          opacity: wF
+          text: CI(II, eI),
+          size: vI,
+          colour: JI,
+          face: BI,
+          opacity: dI
         })
       }
-      return VF
+      return XI
     }
 
-    function qF(FF) {
-      return void 0 !== FF && "rank" !== FF.kind
+    function mI(II) {
+      return void 0 !== II && "rank" !== II.kind
     }
 
-    function gF(FF, LF) {
-      const yF = qF(FF),
-        EF = qF(LF);
-      return void 0 === FF && !EF || !yF && void 0 === LF ? 0 : yF !== EF ? .5 * GF.HORIZONTAL_PADDING : 0
+    function UI(II, LI) {
+      const eI = mI(II),
+        AI = mI(LI);
+      return void 0 === II && !AI || !eI && void 0 === LI ? 0 : eI !== AI ? .5 * cI.HORIZONTAL_PADDING : 0
     }
 
-    function fF(FF) {
-      return "bar" === FF.kind ? FF.height : "rank" === FF.kind ? GF.DEFAULT_FONT_SIZE : FF.size
+    function sI(II) {
+      return "bar" === II.kind ? II.height : "rank" === II.kind ? cI.DEFAULT_FONT_SIZE : II.size
     }
 
-    function tF(FF, LF, yF) {
-      return "icon" === FF.kind ? FF.size : "bar" === FF.kind ? FF.width : "rank" === FF.kind ? FF.rank.icon === NF.k ? CF.b + GF.HORIZONTAL_PADDING : function(FF, LF) {
-        const yF = LF.rankIcon(FF.rank.icon);
-        return yF ? eF * (yF.width / yF.height) : eF
-      }(FF, yF) + GF.HORIZONTAL_PADDING : (yF.glyphsShown(FF.text), LF.font = bF(FF), LF.measureText(FF.text).width)
+    function WI(II, LI, eI) {
+      return "icon" === II.kind ? II.size : "bar" === II.kind ? II.width : "rank" === II.kind ? II.rank.icon === uI.k ? HI.e + cI.HORIZONTAL_PADDING : function(II, LI) {
+        const eI = LI.rankIcon(II.rank.icon);
+        return eI ? JI * (eI.width / eI.height) : JI
+      }(II, eI) + cI.HORIZONTAL_PADDING : (eI.glyphsShown(II.text), LI.font = BI(II), LI.measureText(II.text).width)
     }
 
-    function XF(FF, LF, yF) {
-      if (0 === FF.length) return {
+    function FI(II, LI, eI) {
+      if (0 === II.length) return {
         width: 0,
         height: 0,
         sizes: []
       };
-      let EF = 0;
-      for (const ZF of FF) EF = Math.max(EF, fF(ZF));
-      const VF = [];
-      let UF = gF(void 0, FF[0]);
-      for (let ZF = 0; ZF < FF.length; ZF++) {
-        const EF = UF;
-        UF += tF(FF[ZF], LF, yF), UF += gF(FF[ZF], FF[ZF + 1]), VF.push({
-          x: EF,
-          width: UF - EF
+      let AI = 0;
+      for (const KI of II) AI = Math.max(AI, sI(KI));
+      const XI = [];
+      let aI = UI(void 0, II[0]);
+      for (let KI = 0; KI < II.length; KI++) {
+        const AI = aI;
+        aI += WI(II[KI], LI, eI), aI += UI(II[KI], II[KI + 1]), XI.push({
+          x: AI,
+          width: aI - AI
         })
       }
       return {
-        width: UF,
-        height: EF + GF.VERTICAL_PADDING,
-        sizes: VF
+        width: aI,
+        height: AI + cI.VERTICAL_PADDING,
+        sizes: XI
       }
     }
 
-    function kF(FF, LF, yF, EF, VF, UF, ZF) {
-      LF += gF(void 0, FF[0]);
-      for (let pF = 0; pF < FF.length; pF++) {
-        const uF = PF(FF[pF], LF, yF, EF, VF, UF, ZF);
-        LF += 0 === uF ? 0 : uF + gF(FF[pF], FF[pF + 1])
+    function lI(II, LI, eI, AI, XI, aI, KI) {
+      LI += UI(void 0, II[0]);
+      for (let SI = 0; SI < II.length; SI++) {
+        const fI = nI(II[SI], LI, eI, AI, XI, aI, KI);
+        LI += 0 === fI ? 0 : fI + UI(II[SI], II[SI + 1])
       }
     }
 
-    function PF(FF, LF, yF, EF, VF, UF, ZF, pF) {
-      var uF;
-      if ("icon" === FF.kind) {
-        var HF;
-        const EF = yF + GF.VERTICAL_PADDING / 2,
-          pF = null !== (HF = FF.opacity) && void 0 !== HF ? HF : 1,
-          uF = (0, JF.f)(FF.icon);
-        var rF;
-        if (uF) return IF(uF, LF, EF, FF.size, null !== (rF = FF.colour) && void 0 !== rF ? rF : "white", pF, VF), FF.size;
-        if ((0, JF.i)(FF.icon, UF.isItemName)) {
-          const yF = UF.rankIcon(FF.icon);
-          var vF;
-          if (yF) IF(yF, LF, EF, FF.size, null !== (vF = FF.colour) && void 0 !== vF ? vF : "white", pF, VF);
-          return FF.size
+    function nI(II, LI, eI, AI, XI, aI, KI, SI) {
+      var fI;
+      if ("icon" === II.kind) {
+        var GI;
+        const AI = eI + cI.VERTICAL_PADDING / 2,
+          SI = null !== (GI = II.opacity) && void 0 !== GI ? GI : 1,
+          fI = (0, vI.d)(II.icon);
+        var yI;
+        if (fI) return OI(fI, LI, AI, II.size, null !== (yI = II.colour) && void 0 !== yI ? yI : "white", SI, XI), II.size;
+        if ((0, vI.h)(II.icon, aI.isItemName)) {
+          const eI = aI.rankIcon(II.icon);
+          var hI;
+          if (eI) OI(eI, LI, AI, II.size, null !== (hI = II.colour) && void 0 !== hI ? hI : "white", SI, XI);
+          return II.size
         }
-        const NF = UF.iconImage(FF.icon);
-        return NF && ZF.push({
-          image: NF,
-          x: LF,
-          y: EF,
-          size: FF.size,
-          opacity: pF
-        }), FF.size
+        const uI = aI.iconImage(II.icon);
+        return uI && KI.push({
+          image: uI,
+          x: LI,
+          y: AI,
+          size: II.size,
+          opacity: SI
+        }), II.size
       }
-      if ("bar" === FF.kind) return (0, AF.r)(VF, FF.bar, {
-        x: LF,
-        y: yF + (EF - FF.height) / 2,
-        width: FF.width,
-        height: FF.height
-      }), FF.width;
-      if ("rank" === FF.kind) {
-        const ZF = null !== pF && void 0 !== pF ? pF : tF(FF, VF, UF);
-        return function(FF, LF, yF, EF, VF, UF, ZF) {
-          var pF, uF;
+      if ("bar" === II.kind) return (0, TI.q)(XI, II.bar, {
+        x: LI,
+        y: eI + (AI - II.height) / 2,
+        width: II.width,
+        height: II.height
+      }), II.width;
+      if ("rank" === II.kind) {
+        const KI = null !== SI && void 0 !== SI ? SI : WI(II, XI, aI);
+        return function(II, LI, eI, AI, XI, aI, KI) {
+          var SI, fI;
           const {
-            rank: HF
-          } = FF;
-          if (HF.icon === NF.k) return void(0, CF.h)(UF, LF, yF, EF, VF, ((FF, LF, yF, EF, VF, ZF) => {
-            DF(UF, FF, LF, yF, EF, VF, ZF)
+            rank: GI
+          } = II;
+          if (GI.icon === uI.k) return void(0, HI.i)(aI, LI, eI, AI, XI, ((II, LI, eI, AI, XI, KI) => {
+            MI(aI, II, LI, eI, AI, XI, KI)
           }));
-          UF.fillStyle = HF.mainRGB, UF.fillRect(LF, yF, EF, VF);
-          const rF = ZF.rankIcon(HF.icon);
-          if (!rF) return;
-          const AF = eF / rF.height,
-            JF = LF + (EF - rF.width * AF) / 2,
-            GF = yF + (VF - eF) / 2;
-          DF(UF, new Path2D(rF.path), JF, GF, AF, (null === (pF = HF.nameTag) || void 0 === pF ? void 0 : pF.iconRGB) || "white", (null === (uF = HF.nameTag) || void 0 === uF ? void 0 : uF.iconShadowRGB) || "black")
-        }(FF, LF, yF, ZF, EF, VF, UF), ZF
+          aI.fillStyle = GI.mainRGB, aI.fillRect(LI, eI, AI, XI);
+          const yI = KI.rankIcon(GI.icon);
+          if (!yI) return;
+          const TI = JI / yI.height,
+            vI = LI + (AI - yI.width * TI) / 2,
+            cI = eI + (XI - JI) / 2;
+          MI(aI, new Path2D(yI.path), vI, cI, TI, (null === (SI = GI.nameTag) || void 0 === SI ? void 0 : SI.iconRGB) || "white", (null === (fI = GI.nameTag) || void 0 === fI ? void 0 : fI.iconShadowRGB) || "black")
+        }(II, LI, eI, KI, AI, XI, aI), KI
       }
-      if (0 === FF.text.length) return 0;
-      const QF = bF(FF);
-      VF.font = QF;
-      const MF = null !== pF && void 0 !== pF ? pF : VF.measureText(FF.text).width;
-      return (0, AF.B)(VF, null !== (uF = FF.opacity) && void 0 !== uF ? uF : 1, (() => {
-        var UF;
-        ! function(FF, LF, yF, EF, VF, UF) {
-          const ZF = GF.TEXT_SHADOW_WIDTH;
-          UF.font = EF, UF.fillStyle = "black";
-          for (const pF of [-1, 1])
-            for (const EF of [-1, 1]) UF.fillText(FF, LF + ZF * pF, yF + ZF * EF);
-          UF.fillStyle = VF, UF.fillText(FF, LF, yF)
-        }(FF.text, LF, yF + EF - GF.VERTICAL_PADDING + 5, QF, null !== (UF = FF.colour) && void 0 !== UF ? UF : "white", VF)
-      })), MF
+      if (0 === II.text.length) return 0;
+      const pI = BI(II);
+      XI.font = pI;
+      const zI = null !== SI && void 0 !== SI ? SI : XI.measureText(II.text).width;
+      return (0, TI.A)(XI, null !== (fI = II.opacity) && void 0 !== fI ? fI : 1, (() => {
+        var aI;
+        ! function(II, LI, eI, AI, XI, aI) {
+          const KI = cI.TEXT_SHADOW_WIDTH;
+          aI.font = AI, aI.fillStyle = "black";
+          for (const SI of [-1, 1])
+            for (const AI of [-1, 1]) aI.fillText(II, LI + KI * SI, eI + KI * AI);
+          aI.fillStyle = XI, aI.fillText(II, LI, eI)
+        }(II.text, LI, eI + AI - cI.VERTICAL_PADDING + 5, pI, null !== (aI = II.colour) && void 0 !== aI ? aI : "white", XI)
+      })), zI
     }
 
-    function nF(FF, LF) {
+    function DI(II, LI) {
       for (const {
-          image: yF,
-          x: EF,
-          y: VF,
-          size: UF,
-          opacity: ZF
+          image: eI,
+          x: AI,
+          y: XI,
+          size: aI,
+          opacity: KI
         }
-        of FF) LF.imageSmoothingEnabled = !1, (0, AF.B)(LF, ZF, (() => {
-        LF.drawImage(yF, EF, VF, UF, UF)
+        of II) LI.imageSmoothingEnabled = !1, (0, TI.A)(LI, KI, (() => {
+        LI.drawImage(eI, AI, XI, aI, aI)
       }))
     }
 
-    function IF(FF, LF, yF, EF, VF, UF, ZF) {
-      const pF = EF / Math.max(FF.width, FF.height);
-      (0, AF.B)(ZF, UF, (() => {
-        DF(ZF, new Path2D(FF.path), LF + (EF - FF.width * pF) / 2, yF + (EF - FF.height * pF) / 2, pF, VF, "black")
+    function OI(II, LI, eI, AI, XI, aI, KI) {
+      const SI = AI / Math.max(II.width, II.height);
+      (0, TI.A)(KI, aI, (() => {
+        MI(KI, new Path2D(II.path), LI + (AI - II.width * SI) / 2, eI + (AI - II.height * SI) / 2, SI, XI, "black")
       }))
     }
 
-    function DF(FF, LF, yF, EF, VF, UF, ZF) {
-      const pF = GF.TEXT_SHADOW_WIDTH;
-      for (const uF of [-1, 1])
-        for (const UF of [-1, 1]) WF(FF, LF, yF + pF * uF, EF + pF * UF, VF, ZF);
-      WF(FF, LF, yF, EF, VF, UF)
+    function MI(II, LI, eI, AI, XI, aI, KI) {
+      const SI = cI.TEXT_SHADOW_WIDTH;
+      for (const fI of [-1, 1])
+        for (const aI of [-1, 1]) NI(II, LI, eI + SI * fI, AI + SI * aI, XI, KI);
+      NI(II, LI, eI, AI, XI, aI)
     }
 
-    function WF(FF, LF, yF, EF, VF, UF) {
-      FF.save(), FF.translate(yF, EF), FF.scale(VF, VF), FF.fillStyle = UF, FF.fill(LF), FF.restore()
+    function NI(II, LI, eI, AI, XI, aI) {
+      II.save(), II.translate(eI, AI), II.scale(XI, XI), II.fillStyle = aI, II.fill(LI), II.restore()
     }
 
-    function KF(FF, LF, yF) {
-      const EF = "object" === typeof FF && null !== FF ? FF : {},
-        VF = function(FF, LF, yF) {
-          if (!Array.isArray(FF) || 0 === FF.length) return [];
-          const EF = [{
+    function ZI(II, LI, eI) {
+      const AI = "object" === typeof II && null !== II ? II : {},
+        XI = function(II, LI, eI) {
+          if (!Array.isArray(II) || 0 === II.length) return [];
+          const AI = [{
             width: 0,
             height: 0,
             y: 0,
             items: []
           }];
-          for (const UF of RF(FF, GF.DEFAULT_FONT_SIZE, yF)) {
-            if ("text" !== UF.kind) {
-              EF[EF.length - 1].items.push({
-                content: UF,
+          for (const aI of wI(II, cI.DEFAULT_FONT_SIZE, eI)) {
+            if ("text" !== aI.kind) {
+              AI[AI.length - 1].items.push({
+                content: aI,
                 chars: 1,
                 size: {
                   x: 0,
@@ -1104,20 +1104,20 @@ export const modules = {
               });
               continue
             }
-            if (0 === UF.text.length) continue;
-            const FF = EF[EF.length - 1].items.reduce(((FF, LF) => FF + ("text" === LF.content.kind ? uF(LF.content.text) : LF.chars)), 0);
-            HF(UF.text, FF).forEach(((FF, LF) => {
-              LF > 0 && EF.push({
+            if (0 === aI.text.length) continue;
+            const II = AI[AI.length - 1].items.reduce(((II, LI) => II + ("text" === LI.content.kind ? fI(LI.content.text) : LI.chars)), 0);
+            GI(aI.text, II).forEach(((II, LI) => {
+              LI > 0 && AI.push({
                 width: 0,
                 height: 0,
                 y: 0,
                 items: []
-              }), FF.length > 0 && EF[EF.length - 1].items.push({
+              }), II.length > 0 && AI[AI.length - 1].items.push({
                 content: {
-                  ...UF,
-                  text: FF
+                  ...aI,
+                  text: II
                 },
-                chars: FF.length,
+                chars: II.length,
                 size: {
                   x: 0,
                   width: 0
@@ -1125,62 +1125,62 @@ export const modules = {
               })
             }))
           }
-          let VF = GF.VERTICAL_PADDING / 2;
-          for (const UF of EF) {
-            if (0 === UF.items.length) continue;
+          let XI = cI.VERTICAL_PADDING / 2;
+          for (const aI of AI) {
+            if (0 === aI.items.length) continue;
             const {
-              width: FF,
-              height: EF,
-              sizes: ZF
-            } = XF(UF.items.map((FF => FF.content)), LF, yF);
-            UF.items.forEach(((FF, LF) => {
-              FF.size = ZF[LF]
-            })), UF.width = FF, UF.height = EF, UF.y = VF, VF += EF + GF.LINE_SPACING
+              width: II,
+              height: AI,
+              sizes: KI
+            } = FI(aI.items.map((II => II.content)), LI, eI);
+            aI.items.forEach(((II, LI) => {
+              II.size = KI[LI]
+            })), aI.width = II, aI.height = AI, aI.y = XI, XI += AI + cI.LINE_SPACING
           }
-          return EF
-        }(EF.content, LF, yF);
-      let UF = 0,
-        ZF = GF.VERTICAL_PADDING,
-        pF = 0;
-      for (const uF of VF) {
-        UF = Math.max(UF, uF.width + 2 * GF.HORIZONTAL_PADDING), ZF += uF.height + GF.LINE_SPACING;
-        for (const FF of uF.items) pF += FF.chars
+          return AI
+        }(AI.content, LI, eI);
+      let aI = 0,
+        KI = cI.VERTICAL_PADDING,
+        SI = 0;
+      for (const fI of XI) {
+        aI = Math.max(aI, fI.width + 2 * cI.HORIZONTAL_PADDING), KI += fI.height + cI.LINE_SPACING;
+        for (const II of fI.items) SI += II.chars
       }
-      const NF = "string" === typeof EF.backgroundColor ? EF.backgroundColor : "#22283b";
+      const uI = "string" === typeof AI.backgroundColor ? AI.backgroundColor : "#22283b";
       return {
-        width: UF,
-        height: ZF,
-        chars: pF,
-        draw: (FF, LF) => {
-          const EF = [];
-          if (FF.fillStyle = NF, FF.fillRect(0, 0, UF, ZF), null === LF)
-            for (const UF of VF) UF.items.length > 0 && kF(UF.items.map((FF => FF.content)), 0, UF.y, UF.height, FF, yF, EF);
+        width: aI,
+        height: KI,
+        chars: SI,
+        draw: (II, LI) => {
+          const AI = [];
+          if (II.fillStyle = uI, II.fillRect(0, 0, aI, KI), null === LI)
+            for (const aI of XI) aI.items.length > 0 && lI(aI.items.map((II => II.content)), 0, aI.y, aI.height, II, eI, AI);
           else {
-            let UF = 0;
-            for (const ZF of VF)
-              for (const VF of ZF.items) {
-                if (UF >= LF) break;
-                PF("text" === VF.content.kind ? {
-                  ...VF.content,
-                  text: VF.content.text.substring(0, LF - UF)
-                } : VF.content, VF.size.x, ZF.y, ZF.height, FF, yF, EF, VF.size.width), UF += VF.chars
+            let aI = 0;
+            for (const KI of XI)
+              for (const XI of KI.items) {
+                if (aI >= LI) break;
+                nI("text" === XI.content.kind ? {
+                  ...XI.content,
+                  text: XI.content.text.substring(0, LI - aI)
+                } : XI.content, XI.size.x, KI.y, KI.height, II, eI, AI, XI.size.width), aI += XI.chars
               }
           }
-          nF(EF, FF)
+          DI(AI, II)
         }
       }
     }
-    var cF = yF(7795),
-      mF = yF(1533),
-      hF = yF(2823);
-    const zF = "#22283b",
-      BF = "#1a1e2d",
-      oF = 10,
-      sF = 3,
-      SF = 3;
-    var lF = yF(2698),
-      OF = yF(41661);
-    const jF = [{
+    var jI = eI(7716),
+      QI = eI(1518),
+      iI = eI(2759);
+    const VI = "#22283b",
+      EI = "#1a1e2d",
+      xI = 10,
+      YI = 3,
+      rI = 3;
+    var RI = eI(2602),
+      qI = eI(41541);
+    const tI = [{
         healthFraction: .25,
         colour: "#ff0000"
       }, {
@@ -1190,202 +1190,202 @@ export const modules = {
         healthFraction: 1,
         colour: "#00ff00"
       }],
-      YF = 64,
-      xF = 69;
+      gI = 64,
+      PI = 69;
 
-    function TF(FF) {
-      return "object" !== typeof FF || null === FF || Array.isArray(FF) ? void 0 : FF
+    function bI(II) {
+      return "object" !== typeof II || null === II || Array.isArray(II) ? void 0 : II
     }
-    const iF = new Set(cF.d);
+    const kI = new Set(jI.e);
 
-    function dF(FF, LF) {
-      return "string" === typeof FF ? QF(FF, LF) : LF
-    }
-
-    function FL(FF) {
-      return dF(FF.width, sF)
+    function oI(II, LI) {
+      return "string" === typeof II ? pI(II, LI) : LI
     }
 
-    function LL(FF, LF) {
-      var yF;
-      const EF = null !== (yF = FF.applyTo) && void 0 !== yF ? yF : "both";
-      return "both" === EF || EF === LF
+    function IL(II) {
+      return oI(II.width, YI)
     }
 
-    function yL(FF) {
-      const LF = FL(FF);
-      return "glow" === FF.style ? LF * SF : Math.ceil(LF / 2) + 1
+    function LL(II, LI) {
+      var eI;
+      const AI = null !== (eI = II.applyTo) && void 0 !== eI ? eI : "both";
+      return "both" === AI || AI === LI
     }
 
-    function EL(FF, LF, yF) {
-      var EF, VF;
-      const UF = null !== (EF = TF(FF.info)) && void 0 !== EF ? EF : {},
-        ZF = "string" === typeof FF.name ? FF.name : "",
-        pF = UF.subtitle;
-      if (Array.isArray(UF.content) && 0 === UF.content.length && !(Array.isArray(pF) && pF.length > 0)) return null;
-      const uF = "number" === typeof FF.hideNameSeed ? FF.hideNameSeed : null,
-        HF = "" === ZF || !0 === FF.mesh ? ZF : (0, mF.e)(ZF, !yF.canSeeRealPlayerNames, uF);
-      if (!HF && !UF.content) return null;
-      const rF = "string" === typeof FF.colour ? FF.colour : "default",
-        CF = Object.hasOwn(NF.q, rF) ? NF.q[rF] : void 0,
-        JF = UF.content ? RF(UF.content, GF.DEFAULT_FONT_SIZE, yF, CF) : [{
+    function eL(II) {
+      const LI = IL(II);
+      return "glow" === II.style ? LI * rI : Math.ceil(LI / 2) + 1
+    }
+
+    function AL(II, LI, eI) {
+      var AI, XI;
+      const aI = null !== (AI = bI(II.info)) && void 0 !== AI ? AI : {},
+        KI = "string" === typeof II.name ? II.name : "",
+        SI = aI.subtitle;
+      if (Array.isArray(aI.content) && 0 === aI.content.length && !(Array.isArray(SI) && SI.length > 0)) return null;
+      const fI = "number" === typeof II.hideNameSeed ? II.hideNameSeed : null,
+        GI = "" === KI || !0 === II.mesh ? KI : (0, QI.d)(KI, !eI.canSeeRealPlayerNames, fI);
+      if (!GI && !aI.content) return null;
+      const yI = "string" === typeof II.colour ? II.colour : "default",
+        HI = Object.hasOwn(uI.s, yI) ? uI.s[yI] : void 0,
+        vI = aI.content ? wI(aI.content, cI.DEFAULT_FONT_SIZE, eI, HI) : [{
           kind: "text",
-          text: HF,
-          size: GF.DEFAULT_FONT_SIZE,
-          colour: CF
+          text: GI,
+          size: cI.DEFAULT_FONT_SIZE,
+          colour: HI
         }],
-        eF = [],
-        bF = "boolean" === typeof FF.player ? FF.player : Array.isArray(FF.ranks),
-        vF = bF ? (0, OF.g)(UF.backgroundColor) : null;
-      vF && eF.push({
+        JI = [],
+        BI = "boolean" === typeof II.player ? II.player : Array.isArray(II.ranks),
+        hI = BI ? (0, qI.i)(aI.backgroundColor) : null;
+      hI && JI.push({
         kind: "rank",
-        rank: vF
+        rank: hI
       });
-      for (const NF of Array.isArray(FF.ranks) ? FF.ranks : []) {
-        const FF = wF(NF);
-        null !== FF && void 0 !== FF && FF.nameTag && FF.visible && eF.push({
+      for (const uI of Array.isArray(II.ranks) ? II.ranks : []) {
+        const II = dI(uI);
+        null !== II && void 0 !== II && II.nameTag && II.visible && JI.push({
           kind: "rank",
-          rank: FF
+          rank: II
         })
       }
-      eF.push(...JF);
-      const QF = bF && "" !== ZF ? yF.socialBadge(ZF) : null;
-      null !== QF && eF.push({
+      JI.push(...vI);
+      const pI = BI && "" !== KI ? eI.socialBadge(KI) : null;
+      null !== pI && JI.push({
         kind: "rank",
-        rank: lF.i[QF]
-      }), "number" === typeof FF.sN && eF.push({
+        rank: RI.i[pI]
+      }), "number" === typeof II.ku && JI.push({
         kind: "text",
-        text: ` ${FF.sN}m`,
-        size: GF.DEFAULT_FONT_SIZE,
+        text: ` ${II.ku}m`,
+        size: cI.DEFAULT_FONT_SIZE,
         colour: "#cef3ff"
       });
-      const MF = pF ? RF(pF, GF.DEFAULT_SUBTITLE_FONT_SIZE, yF) : null,
-        aF = TF(UF.healthbar),
-        qF = TF(UF.border),
-        gF = Array.isArray(FF.effects) ? FF.effects.filter((FF => "string" === typeof FF && iF.has(FF))) : [],
-        fF = "number" === typeof FF.health ? Math.max(0, Math.min(1, FF.health)) : null,
-        tF = XF(eF, LF, yF),
-        PF = XF(null !== MF && void 0 !== MF ? MF : [], LF, yF),
-        IF = {
-          width: GF.EFFECT_ICON_SIZE * gF.length,
-          height: gF.length > 0 ? GF.EFFECT_ICON_SIZE : 0
+      const zI = SI ? wI(SI, cI.DEFAULT_SUBTITLE_FONT_SIZE, eI) : null,
+        CI = bI(aI.healthbar),
+        mI = bI(aI.border),
+        UI = Array.isArray(II.effects) ? II.effects.filter((II => "string" === typeof II && kI.has(II))) : [],
+        sI = "number" === typeof II.health ? Math.max(0, Math.min(1, II.health)) : null,
+        WI = FI(JI, LI, eI),
+        nI = FI(null !== zI && void 0 !== zI ? zI : [], LI, eI),
+        OI = {
+          width: cI.EFFECT_ICON_SIZE * UI.length,
+          height: UI.length > 0 ? cI.EFFECT_ICON_SIZE : 0
         },
-        DF = qF && LL(qF, "nametag") ? yL(qF) : 0,
-        WF = dF(null === aF || void 0 === aF ? void 0 : aF.height, oF),
-        KF = qF && LL(qF, "healthbar") ? yL(qF) : 0,
-        cF = "never" === (null !== (VF = null === aF || void 0 === aF ? void 0 : aF.display) && void 0 !== VF ? VF : "onDamage") ? 0 : WF + KF,
-        sF = Math.max(IF.height, DF),
-        EL = Math.max(GF.VERTICAL_PADDING, cF, DF);
-      let VL = Math.max(tF.width, PF.width, IF.width);
-      if (qF) {
-        const FF = yL(qF) + GF.HORIZONTAL_PADDING / 2;
-        VL = Math.max(VL, Math.max(tF.width, PF.width) + GF.HORIZONTAL_PADDING + 2 * FF)
+        MI = mI && LL(mI, "nametag") ? eL(mI) : 0,
+        NI = oI(null === CI || void 0 === CI ? void 0 : CI.height, xI),
+        ZI = mI && LL(mI, "healthbar") ? eL(mI) : 0,
+        jI = "never" === (null !== (XI = null === CI || void 0 === CI ? void 0 : CI.display) && void 0 !== XI ? XI : "onDamage") ? 0 : NI + ZI,
+        YI = Math.max(OI.height, MI),
+        AL = Math.max(cI.VERTICAL_PADDING, jI, MI);
+      let XL = Math.max(WI.width, nI.width, OI.width);
+      if (mI) {
+        const II = eL(mI) + cI.HORIZONTAL_PADDING / 2;
+        XL = Math.max(XL, Math.max(WI.width, nI.width) + cI.HORIZONTAL_PADDING + 2 * II)
       }
-      const UL = tF.height + PF.height + sF + EL,
-        ZL = tF.width + GF.HORIZONTAL_PADDING,
-        pL = PF.width + GF.HORIZONTAL_PADDING,
-        uL = Math.max(ZL, pL),
-        HL = (VL - uL) / 2,
-        NL = Math.max(IF.height, DF);
+      const aL = WI.height + nI.height + YI + AL,
+        KL = WI.width + cI.HORIZONTAL_PADDING,
+        SL = nI.width + cI.HORIZONTAL_PADDING,
+        fL = Math.max(KL, SL),
+        GL = (XL - fL) / 2,
+        uL = Math.max(OI.height, MI);
       return {
-        width: VL,
-        height: UL,
-        draw: FF => {
-          const LF = [],
-            EF = {
-              x: HL,
-              y: NL,
-              width: uL,
-              height: tF.height
+        width: XL,
+        height: aL,
+        draw: II => {
+          const LI = [],
+            AI = {
+              x: GL,
+              y: uL,
+              width: fL,
+              height: WI.height
             };
-          if ((0, AF.t)(FF, UF.backgroundColor, EF, zF), kF(eF, (VL - ZL) / 2 + GF.HORIZONTAL_PADDING / 2, NL, tF.height, FF, yF, LF), MF) {
-            const EF = NL + tF.height,
-              VF = {
-                x: HL,
-                y: EF,
-                width: uL,
-                height: PF.height
+          if ((0, TI.s)(II, aI.backgroundColor, AI, VI), lI(JI, (XL - KL) / 2 + cI.HORIZONTAL_PADDING / 2, uL, WI.height, II, eI, LI), zI) {
+            const AI = uL + WI.height,
+              XI = {
+                x: GL,
+                y: AI,
+                width: fL,
+                height: nI.height
               };
-            (0, AF.t)(FF, UF.subtitleBackgroundColor, VF, BF), kF(MF, (VL - pL) / 2 + GF.HORIZONTAL_PADDING / 2, EF, PF.height, FF, yF, LF)
+            (0, TI.s)(II, aI.subtitleBackgroundColor, XI, EI), lI(zI, (XL - SL) / 2 + cI.HORIZONTAL_PADDING / 2, AI, nI.height, II, eI, LI)
           }
-          let VF = null;
-          if (null !== fF) {
-            const LF = UL - WF - KF;
-            null !== aF && void 0 !== aF && aF.backgroundColour && (FF.fillStyle = aF.backgroundColour, FF.fillRect(HL, LF, uL, WF)), FF.fillStyle = function(FF, LF) {
-              const yF = null === FF || void 0 === FF ? void 0 : FF.foregroundColour;
-              if ("string" === typeof yF) return yF;
-              const EF = [...Array.isArray(yF) && yF.length > 0 ? yF : jF].sort(((FF, LF) => FF.healthFraction - LF.healthFraction)),
-                VF = EF.find((FF => LF <= FF.healthFraction));
-              return (null !== VF && void 0 !== VF ? VF : EF[EF.length - 1]).colour
-            }(aF, fF), FF.fillRect(HL, LF, Math.round(uL * fF), WF), VF = {
-              x: HL,
-              y: LF,
-              width: uL,
-              height: WF
+          let XI = null;
+          if (null !== sI) {
+            const LI = aL - NI - ZI;
+            null !== CI && void 0 !== CI && CI.backgroundColour && (II.fillStyle = CI.backgroundColour, II.fillRect(GL, LI, fL, NI)), II.fillStyle = function(II, LI) {
+              const eI = null === II || void 0 === II ? void 0 : II.foregroundColour;
+              if ("string" === typeof eI) return eI;
+              const AI = [...Array.isArray(eI) && eI.length > 0 ? eI : tI].sort(((II, LI) => II.healthFraction - LI.healthFraction)),
+                XI = AI.find((II => LI <= II.healthFraction));
+              return (null !== XI && void 0 !== XI ? XI : AI[AI.length - 1]).colour
+            }(CI, sI), II.fillRect(GL, LI, Math.round(fL * sI), NI), XI = {
+              x: GL,
+              y: LI,
+              width: fL,
+              height: NI
             }
           }
-          if (qF) {
-            const LF = [];
-            LL(qF, "nametag") && LF.push({
-              x: HL,
-              y: NL,
-              width: uL,
-              height: tF.height + (MF ? PF.height : 0)
-            }), VF && LL(qF, "healthbar") && LF.push(VF), LF.length > 0 && function(FF, LF, yF) {
-              const EF = FL(LF),
-                VF = EF / 2,
-                UF = FF => FF.width > 0 && FF.height > 0,
-                ZF = yF.map((FF => ({
-                  x: FF.x + VF,
-                  y: FF.y + VF,
-                  width: FF.width - EF,
-                  height: FF.height - EF
-                }))).filter(UF);
-              if (0 === ZF.length) return;
-              const pF = LF => {
-                const yF = LF.filter(UF);
-                if (0 !== yF.length) {
-                  FF.beginPath();
-                  for (const LF of yF) FF.rect(LF.x, LF.y, LF.width, LF.height);
-                  FF.stroke()
+          if (mI) {
+            const LI = [];
+            LL(mI, "nametag") && LI.push({
+              x: GL,
+              y: uL,
+              width: fL,
+              height: WI.height + (zI ? nI.height : 0)
+            }), XI && LL(mI, "healthbar") && LI.push(XI), LI.length > 0 && function(II, LI, eI) {
+              const AI = IL(LI),
+                XI = AI / 2,
+                aI = II => II.width > 0 && II.height > 0,
+                KI = eI.map((II => ({
+                  x: II.x + XI,
+                  y: II.y + XI,
+                  width: II.width - AI,
+                  height: II.height - AI
+                }))).filter(aI);
+              if (0 === KI.length) return;
+              const SI = LI => {
+                const eI = LI.filter(aI);
+                if (0 !== eI.length) {
+                  II.beginPath();
+                  for (const LI of eI) II.rect(LI.x, LI.y, LI.width, LI.height);
+                  II.stroke()
                 }
               };
-              if (FF.save(), (0, AF.y)(FF, "strokeStyle", (0, AF.l)(FF, LF.colour, (0, AF.d)(ZF), "black"), "black"), FF.lineWidth = EF, FF.lineJoin = "round", "glow" === LF.style) {
-                var uF;
-                (0, AF.y)(FF, "shadowColor", null !== (uF = (0, hF.i)(LF.colour)) && void 0 !== uF ? uF : "black", "black"), FF.shadowBlur = EF * SF, pF(ZF), pF(ZF)
-              } else if ("double" === LF.style) {
-                pF(ZF);
-                const FF = EF + 2;
-                pF(ZF.map((LF => ({
-                  x: LF.x + FF,
-                  y: LF.y + FF,
-                  width: LF.width - 2 * FF,
-                  height: LF.height - 2 * FF
+              if (II.save(), (0, TI.y)(II, "strokeStyle", (0, TI.i)(II, LI.colour, (0, TI.c)(KI), "black"), "black"), II.lineWidth = AI, II.lineJoin = "round", "glow" === LI.style) {
+                var fI;
+                (0, TI.y)(II, "shadowColor", null !== (fI = (0, iI.f)(LI.colour)) && void 0 !== fI ? fI : "black", "black"), II.shadowBlur = AI * rI, SI(KI), SI(KI)
+              } else if ("double" === LI.style) {
+                SI(KI);
+                const II = AI + 2;
+                SI(KI.map((LI => ({
+                  x: LI.x + II,
+                  y: LI.y + II,
+                  width: LI.width - 2 * II,
+                  height: LI.height - 2 * II
                 }))))
-              } else pF(ZF);
-              FF.restore()
-            }(FF, qF, LF)
+              } else SI(KI);
+              II.restore()
+            }(II, mI, LI)
           }
-          nF(LF, FF);
-          for (let UF = 0; UF < gF.length; UF++) {
-            const LF = yF.effectImage(gF[UF]);
-            LF && (FF.imageSmoothingEnabled = !1, FF.drawImage(LF, 5 + xF * UF, 5, YF, YF))
+          DI(LI, II);
+          for (let aI = 0; aI < UI.length; aI++) {
+            const LI = eI.effectImage(UI[aI]);
+            LI && (II.imageSmoothingEnabled = !1, II.drawImage(LI, 5 + PI * aI, 5, gI, gI))
           }
         }
       }
     }
-    var VL = yF(419);
+    var XL = eI(424);
 
-    function UL(FF) {
-      const LF = /(\d*\.?\d+)px/.exec(FF);
-      return LF ? Number(LF[1]) : null
+    function aL(II) {
+      const LI = /(\d*\.?\d+)px/.exec(II);
+      return LI ? Number(LI[1]) : null
     }
 
-    function ZL(FF) {
-      return FF.split(/[\s,]+/).pop()
+    function KL(II) {
+      return II.split(/[\s,]+/).pop()
     }
-    let pL = !1;
-    const uL = {
+    let SL = !1;
+    const fL = {
         debug: !1,
         align: "center",
         vAlign: "middle",
@@ -1396,366 +1396,366 @@ export const modules = {
         font: "Arial",
         lineHeight: null,
         justify: !1,
-        drawText: function(FF, LF, EF, VF, UF, ZF) {
-          if (UF <= 0 || ZF <= 0 || this.fontSize <= 0) return {
+        drawText: function(II, LI, AI, XI, aI, KI) {
+          if (aI <= 0 || KI <= 0 || this.fontSize <= 0) return {
             height: 0
           };
           const {
-            fontStyle: pF,
-            fontVariant: uF,
-            fontWeight: HF,
-            fontSize: NF,
-            font: rF
-          } = this, AF = [pF, uF, HF, `${NF}px`, rF].filter(Boolean).join(" "), CF = [
-            [HF, `${NF}px`, ZL(rF)].filter(Boolean).join(" "), `${NF}px sans-serif`
-          ], JF = FF.font, GF = function(FF, LF, yF) {
-            for (const EF of LF) {
-              FF.font = EF;
-              const LF = UL(FF.font),
-                VF = ZL(EF);
-              if (null !== LF && Math.abs(LF - yF) <= .5 && FF.font.toLowerCase().includes(VF.toLowerCase())) return EF
+            fontStyle: SI,
+            fontVariant: fI,
+            fontWeight: GI,
+            fontSize: uI,
+            font: yI
+          } = this, TI = [SI, fI, GI, `${uI}px`, yI].filter(Boolean).join(" "), HI = [
+            [GI, `${uI}px`, KL(yI)].filter(Boolean).join(" "), `${uI}px sans-serif`
+          ], vI = II.font, cI = function(II, LI, eI) {
+            for (const AI of LI) {
+              II.font = AI;
+              const LI = aL(II.font),
+                XI = KL(AI);
+              if (null !== LI && Math.abs(LI - eI) <= .5 && II.font.toLowerCase().includes(XI.toLowerCase())) return AI
             }
             return null
-          }(FF, [AF, ...CF], NF);
-          GF !== AF && function(FF, LF, EF) {
-            pL || (pL = !0, Promise.resolve().then((() => yF(1616))).then((yF => {
+          }(II, [TI, ...HI], uI);
+          cI !== TI && function(II, LI, AI) {
+            SL || (SL = !0, Promise.resolve().then((() => eI(1584))).then((eI => {
               let {
-                JQ: VF
-              } = yF;
-              VF(new Error("A canvas didn't take canvasTxt's font"), {
-                font: FF,
-                Ar: LF,
-                drawnWith: null !== EF && void 0 !== EF ? EF : "the kept font, scaled"
+                Qp: XI
+              } = eI;
+              XI(new Error("A canvas didn't take canvasTxt's font"), {
+                font: II,
+                my: LI,
+                drawnWith: null !== AI && void 0 !== AI ? AI : "the kept font, scaled"
               })
             })).catch((() => {})))
-          }(AF, JF, GF);
-          const eF = UL(FF.font);
-          if (null === GF && null !== eF && eF > 0) {
-            const yF = NF / eF;
-            FF.save();
+          }(TI, vI, cI);
+          const JI = aL(II.font);
+          if (null === cI && null !== JI && JI > 0) {
+            const eI = uI / JI;
+            II.save();
             try {
-              return FF.scale(yF, yF), {
-                height: this.drawLines(FF, LF, EF / yF, VF / yF, UF / yF, ZF / yF, eF).height * yF
+              return II.scale(eI, eI), {
+                height: this.drawLines(II, LI, AI / eI, XI / eI, aI / eI, KI / eI, JI).height * eI
               }
             } finally {
-              FF.restore()
+              II.restore()
             }
           }
-          return this.drawLines(FF, LF, EF, VF, UF, ZF, NF)
+          return this.drawLines(II, LI, AI, XI, aI, KI, uI)
         },
-        drawLines: function(FF, LF, yF, EF, VF, UF, ZF) {
-          const pF = yF + VF,
-            uF = EF + UF;
-          let HF, NF = EF + UF / 2 + ZF / 2;
-          "right" === this.align ? (HF = pF, FF.textAlign = "right") : "left" === this.align ? (HF = yF, FF.textAlign = "left") : (HF = yF + VF / 2, FF.textAlign = "center");
-          for (const vF of LF) {
-            FF.measureText(vF).width >= VF && (LF = LF.replace(vF, ""))
+        drawLines: function(II, LI, eI, AI, XI, aI, KI) {
+          const SI = eI + XI,
+            fI = AI + aI;
+          let GI, uI = AI + aI / 2 + KI / 2;
+          "right" === this.align ? (GI = SI, II.textAlign = "right") : "left" === this.align ? (GI = eI, II.textAlign = "left") : (GI = eI + XI / 2, II.textAlign = "center");
+          for (const hI of LI) {
+            II.measureText(hI).width >= XI && (LI = LI.replace(hI, ""))
           }
-          LF = (0, VL.G)(LF);
-          const rF = [],
-            AF = LF.split("\n"),
-            CF = this.justify ? FF.measureText("\u200a").width : 0;
-          AF.forEach((LF => {
-            let yF = FF.measureText(LF).width;
-            if (yF <= VF) rF.push(LF);
+          LI = (0, XL.H)(LI);
+          const yI = [],
+            TI = LI.split("\n"),
+            HI = this.justify ? II.measureText("\u200a").width : 0;
+          TI.forEach((LI => {
+            let eI = II.measureText(LI).width;
+            if (eI <= XI) yI.push(LI);
             else {
-              let EF = LF;
-              const UF = VF;
-              let ZF, pF, uF;
-              for (yF = FF.measureText(EF).width; yF > UF;) {
-                for (ZF = 0, pF = 0, uF = ""; pF < UF;) ZF++, uF = EF.substr(0, ZF), pF = FF.measureText(uF).width;
-                ZF--, uF = uF.substr(0, ZF);
-                const LF = ZF;
-                if (" " !== EF.substr(ZF, 1)) {
+              let AI = LI;
+              const aI = XI;
+              let KI, SI, fI;
+              for (eI = II.measureText(AI).width; eI > aI;) {
+                for (KI = 0, SI = 0, fI = ""; SI < aI;) KI++, fI = AI.substr(0, KI), SI = II.measureText(fI).width;
+                KI--, fI = fI.substr(0, KI);
+                const LI = KI;
+                if (" " !== AI.substr(KI, 1)) {
                   for (;
-                    " " !== EF.substr(ZF, 1) && 0 !== ZF;) ZF--;
-                  0 === ZF && (ZF = LF), uF = EF.substr(0, ZF)
+                    " " !== AI.substr(KI, 1) && 0 !== KI;) KI--;
+                  0 === KI && (KI = LI), fI = AI.substr(0, KI)
                 }
-                uF = this.justify ? this.justifyLine(FF, uF, CF, "\u200a", VF) : uF, EF = EF.substr(ZF), yF = FF.measureText(EF).width, rF.push(uF)
+                fI = this.justify ? this.justifyLine(II, fI, HI, "\u200a", XI) : fI, AI = AI.substr(KI), eI = II.measureText(AI).width, yI.push(fI)
               }
-              yF > 0 && rF.push(EF)
+              eI > 0 && yI.push(AI)
             }
           }));
-          const JF = this.lineHeight ? this.lineHeight : this.getTextHeight(FF, LF),
-            GF = JF * (rF.length - 1),
-            eF = GF / 2;
-          let bF = EF;
-          "top" === this.vAlign ? NF = EF + ZF : "bottom" === this.vAlign ? (NF = uF - GF, bF = uF) : (bF = EF + UF / 2, NF -= eF), rF.forEach((LF => {
-            LF = LF.trim(), FF.fillText(LF, HF, NF), NF += JF
-          })), this.debug && (FF.lineWidth = 3, FF.strokeStyle = "#00909e", FF.strokeRect(yF, EF, VF, UF), FF.lineWidth = 2, FF.strokeStyle = "#f6d743", FF.beginPath(), FF.moveTo(HF, EF), FF.lineTo(HF, uF), FF.stroke(), FF.strokeStyle = "#ff6363", FF.beginPath(), FF.moveTo(yF, bF), FF.lineTo(pF, bF), FF.stroke());
+          const vI = this.lineHeight ? this.lineHeight : this.getTextHeight(II, LI),
+            cI = vI * (yI.length - 1),
+            JI = cI / 2;
+          let BI = AI;
+          "top" === this.vAlign ? uI = AI + KI : "bottom" === this.vAlign ? (uI = fI - cI, BI = fI) : (BI = AI + aI / 2, uI -= JI), yI.forEach((LI => {
+            LI = LI.trim(), II.fillText(LI, GI, uI), uI += vI
+          })), this.debug && (II.lineWidth = 3, II.strokeStyle = "#00909e", II.strokeRect(eI, AI, XI, aI), II.lineWidth = 2, II.strokeStyle = "#f6d743", II.beginPath(), II.moveTo(GI, AI), II.lineTo(GI, fI), II.stroke(), II.strokeStyle = "#ff6363", II.beginPath(), II.moveTo(eI, BI), II.lineTo(SI, BI), II.stroke());
           return {
-            height: GF + JF
+            height: cI + vI
           }
         },
-        getTextHeight: function(FF, LF) {
-          const yF = FF.textBaseline;
-          FF.textBaseline = "bottom";
+        getTextHeight: function(II, LI) {
+          const eI = II.textBaseline;
+          II.textBaseline = "bottom";
           const {
-            actualBoundingBoxAscent: EF
-          } = FF.measureText(LF);
-          return FF.textBaseline = yF, EF
+            actualBoundingBoxAscent: AI
+          } = II.measureText(LI);
+          return II.textBaseline = eI, AI
         },
-        justifyLine: function(FF, LF, yF, EF, VF) {
-          const UF = LF.trim(),
-            ZF = FF.measureText(UF).width,
-            pF = UF.split(/\s+/).length - 1,
-            uF = Math.floor((VF - ZF) / yF);
-          if (pF <= 0 || uF <= 0) return UF;
-          const HF = Math.floor(uF / pF);
-          let NF = uF - pF * HF,
-            rF = [];
-          for (let AF = 0; AF < HF; AF++) rF.push(EF);
-          rF = rF.join("");
-          return UF.replace(/\s+/g, (FF => {
-            const LF = NF > 0 ? rF + EF : rF;
-            return NF--, FF + LF
+        justifyLine: function(II, LI, eI, AI, XI) {
+          const aI = LI.trim(),
+            KI = II.measureText(aI).width,
+            SI = aI.split(/\s+/).length - 1,
+            fI = Math.floor((XI - KI) / eI);
+          if (SI <= 0 || fI <= 0) return aI;
+          const GI = Math.floor(fI / SI);
+          let uI = fI - SI * GI,
+            yI = [];
+          for (let TI = 0; TI < GI; TI++) yI.push(AI);
+          yI = yI.join("");
+          return aI.replace(/\s+/g, (II => {
+            const LI = uI > 0 ? yI + AI : yI;
+            return uI--, II + LI
           }))
         }
       },
-      HL = 256,
-      NL = 1024,
-      rL = {
+      GL = 256,
+      uL = 1024,
+      yL = {
         width: 1,
         height: 7 / 8
       };
-    var AL = yF(7654);
-    const CL = {
+    var TL = eI(7569);
+    const HL = {
       leaderboard: ""
     };
-    var JL = yF(41704),
-      GL = yF(41634);
-    const eL = 2048,
-      bL = 256,
-      vL = 10,
-      QL = 4,
-      ML = 65536,
-      wL = new TextDecoder;
-    let aL = JL.v,
-      RL = -1;
-    const qL = new Map,
-      gL = new Map;
-    let fL = 0;
-    const tL = new TextEncoder;
+    var vL = eI(41598),
+      cL = eI(41503);
+    const JL = 2048,
+      BL = 256,
+      hL = 10,
+      pL = 4,
+      zL = 65536,
+      dL = new TextDecoder;
+    let CL = vL.p,
+      wL = -1;
+    const mL = new Map,
+      UL = new Map;
+    let sL = 0;
+    const WL = new TextEncoder;
 
-    function XL(FF, LF) {
-      const yF = tL.encode(JSON.stringify(LF)),
-        EF = new Uint8Array(yF.length + 1);
-      return EF[0] = FF, EF.set(yF, 1), EF
+    function FL(II, LI) {
+      const eI = WL.encode(JSON.stringify(LI)),
+        AI = new Uint8Array(eI.length + 1);
+      return AI[0] = II, AI.set(eI, 1), AI
     }
-    const kL = {
+    const lL = {
         name: "Ag",
         info: null,
         colour: "default",
         ranks: [],
         effects: [],
         health: .5,
-        sN: null,
+        ku: null,
         hideNameSeed: null
       },
-      PL = [XL(GL.b.Nametag, kL), XL(GL.b.Nametag, {
-        ...kL,
+      nL = [FL(cL.e.Nametag, lL), FL(cL.e.Nametag, {
+        ...lL,
         info: {
           content: [{
             str: "Ag"
           }],
           subtitle: ["Ag"]
         }
-      }), XL(GL.b.MultilineText, {
+      }), FL(cL.e.MultilineText, {
         box: {
           content: ["Ag"]
         },
         shown: null
-      }), ...EF.c.map(((FF, LF) => XL(GL.b.Board, {
+      }), ...AI.e.map(((II, LI) => FL(cL.e.Board, {
         shared: {
           text: "Ag",
-          textSize: LF
+          textSize: LI
         },
         w: 0,
         h: 0
       })))];
 
-    function nL(FF) {
-      JL.m.load().then((() => {
-        if (FF()) return;
-        const LF = "undefined" === typeof document ? (0, ZF.e)(1, 1, {
+    function DL(II) {
+      vL.j.load().then((() => {
+        if (II()) return;
+        const LI = "undefined" === typeof document ? (0, KI.f)(1, 1, {
           willReadFrequently: !0
         }) : document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
         });
-        var yF;
-        LF && (yF = LF.canvas, PL.map((FF => zL(FF, yF))))
+        var eI;
+        LI && (eI = LI.canvas, nL.map((II => VL(II, eI))))
       }))
     }
-    let IL = JL.z;
+    let OL = vL.t;
 
-    function DL() {
-      qL.clear(), gL.clear()
+    function ML() {
+      mL.clear(), UL.clear()
     }
 
-    function WL(FF, LF) {
-      const yF = FF.get(LF);
-      return void 0 !== yF && (FF.delete(LF), FF.set(LF, yF)), yF
+    function NL(II, LI) {
+      const eI = II.get(LI);
+      return void 0 !== eI && (II.delete(LI), II.set(LI, eI)), eI
     }
 
-    function KL(FF, LF, yF) {
-      FF.set(LF, yF), FF.size > bL && FF.delete(FF.keys().next().value)
+    function ZL(II, LI, eI) {
+      II.set(LI, eI), II.size > BL && II.delete(II.keys().next().value)
     }
 
-    function cL(FF, LF, yF) {
-      if (FF === GL.b.Nametag) {
-        let FF = WL(qL, LF);
-        return void 0 === FF && (FF = EL(JSON.parse(LF), yF, aL), KL(qL, LF, FF)), FF
+    function jL(II, LI, eI) {
+      if (II === cL.e.Nametag) {
+        let II = NL(mL, LI);
+        return void 0 === II && (II = AL(JSON.parse(LI), eI, CL), ZL(mL, LI, II)), II
       }
-      if (FF === GL.b.MultilineText) {
-        var VF;
-        const FF = JSON.parse(LF),
-          EF = JSON.stringify(null !== (VF = FF.box) && void 0 !== VF ? VF : null),
-          UF = "number" === typeof FF.shown ? FF.shown : null;
-        let ZF = WL(gL, EF);
-        void 0 === ZF && (ZF = KF(FF.box, yF, aL), KL(gL, EF, ZF));
-        const pF = null === UF ? null : Math.min(Math.max(0, Math.floor(UF)), ZF.chars),
-          uF = ZF;
+      if (II === cL.e.MultilineText) {
+        var XI;
+        const II = JSON.parse(LI),
+          AI = JSON.stringify(null !== (XI = II.box) && void 0 !== XI ? XI : null),
+          aI = "number" === typeof II.shown ? II.shown : null;
+        let KI = NL(UL, AI);
+        void 0 === KI && (KI = ZI(II.box, eI, CL), ZL(UL, AI, KI));
+        const SI = null === aI ? null : Math.min(Math.max(0, Math.floor(aI)), KI.chars),
+          fI = KI;
         return {
-          width: uF.width,
-          height: uF.height,
-          draw: FF => {
-            uF.draw(FF, pF)
+          width: fI.width,
+          height: fI.height,
+          draw: II => {
+            fI.draw(II, SI)
           }
         }
       }
-      if (FF === GL.b.Board) return function(FF, LF) {
-        var yF;
-        if (!LF.canSeePlayerWrittenText) return null;
+      if (II === cL.e.Board) return function(II, LI) {
+        var eI;
+        if (!LI.canSeePlayerWrittenText) return null;
         const {
-          shared: VF,
-          w: UF = 0,
-          h: ZF = 0
-        } = FF, pF = !UF;
-        let uF;
-        if (pF) {
-          var HF, NF;
-          uF = null !== (HF = null === VF || void 0 === VF || null === (NF = VF.text) || void 0 === NF ? void 0 : NF.toString()) && void 0 !== HF ? HF : ""
+          shared: XI,
+          w: aI = 0,
+          h: KI = 0
+        } = II, SI = !aI;
+        let fI;
+        if (SI) {
+          var GI, uI;
+          fI = null !== (GI = null === XI || void 0 === XI || null === (uI = XI.text) || void 0 === uI ? void 0 : uI.toString()) && void 0 !== GI ? GI : ""
         } else {
-          if ("string" !== typeof(null === VF || void 0 === VF ? void 0 : VF.text)) return null;
-          uF = VF.text
+          if ("string" !== typeof(null === XI || void 0 === XI ? void 0 : XI.text)) return null;
+          fI = XI.text
         }
-        if ("" === uF.trim()) return null;
-        const rF = null !== (yF = null === VF || void 0 === VF ? void 0 : VF.textSize) && void 0 !== yF ? yF : 0,
-          AF = EF.c[rF].ingameFontSize;
-        let CF = rL,
-          JF = HL;
-        pF || (uF = (0, EF.q)(uF, rF, UF, ZF), CF = (0, EF.w)(UF, ZF), JF = Math.min(HL, NL / Math.max(CF.width, CF.height)));
-        const GF = Math.round(JF * CF.width),
-          eF = Math.round(JF * CF.height),
-          bF = JF / HL;
+        if ("" === fI.trim()) return null;
+        const yI = null !== (eI = null === XI || void 0 === XI ? void 0 : XI.textSize) && void 0 !== eI ? eI : 0,
+          TI = AI.e[yI].ingameFontSize;
+        let HI = yL,
+          vI = GL;
+        SI || (fI = (0, AI.p)(fI, yI, aI, KI), HI = (0, AI.B)(aI, KI), vI = Math.min(GL, uL / Math.max(HI.width, HI.height)));
+        const cI = Math.round(vI * HI.width),
+          JI = Math.round(vI * HI.height),
+          BI = vI / GL;
         return {
-          width: GF,
-          height: eF,
-          draw: FF => {
-            uL.fontSize = AF * bF, uL.fontWeight = "bold", uL.font = "'Jetbrains Mono', monospace", uL.drawText(FF, uF, 0, (-10 - 7 * rF) * bF, GF, eF)
+          width: cI,
+          height: JI,
+          draw: II => {
+            fL.fontSize = TI * BI, fL.fontWeight = "bold", fL.font = "'Jetbrains Mono', monospace", fL.drawText(II, fI, 0, (-10 - 7 * yI) * BI, cI, JI)
           }
         }
-      }(JSON.parse(LF), aL);
-      if (FF === GL.b.Leaderboard) return function(FF, LF, yF) {
-        var EF;
-        const VF = (0, AL.l)(FF.opts, CL),
-          UF = (0, AL.e)(VF, yF),
-          ZF = {
-            top: (0, AL.h)(VF, (0, AL.n)(FF.top)),
-            around: null !== (EF = FF.around) && void 0 !== EF ? EF : null,
-            showPlayerText: LF.canSeePlayerWrittenText,
-            localPlayerDbId: LF.localPlayerDbId
+      }(JSON.parse(LI), CL);
+      if (II === cL.e.Leaderboard) return function(II, LI, eI) {
+        var AI;
+        const XI = (0, TL.m)(II.opts, HL),
+          aI = (0, TL.f)(XI, eI),
+          KI = {
+            top: (0, TL.i)(XI, (0, TL.o)(II.top)),
+            around: null !== (AI = II.around) && void 0 !== AI ? AI : null,
+            showPlayerText: LI.canSeePlayerWrittenText,
+            localPlayerDbId: LI.localPlayerDbId
           };
         return {
-          width: UF.pixelWidth,
-          height: UF.pixelHeight,
-          draw: FF => {
+          width: aI.pixelWidth,
+          height: aI.pixelHeight,
+          draw: II => {
             const {
-              a: LF,
-              d: yF
-            } = FF.getTransform();
-            (0, AL.b)(FF, Math.round(UF.pixelWidth * LF), Math.round(UF.pixelHeight * yF), UF, VF, ZF)
+              a: LI,
+              d: eI
+            } = II.getTransform();
+            (0, TL.e)(II, Math.round(aI.pixelWidth * LI), Math.round(aI.pixelHeight * eI), aI, XI, KI)
           }
         }
-      }(JSON.parse(LF), aL, eL);
-      throw new Error(`unknown text plane kind ${FF}`)
+      }(JSON.parse(LI), CL, JL);
+      throw new Error(`unknown text plane kind ${II}`)
     }
 
-    function mL(FF, LF) {
-      fL < vL && (fL++, console.warn(`[bloxd-wasm-client] ${FF}`, LF))
+    function QL(II, LI) {
+      sL < hL && (sL++, console.warn(`[bloxd-wasm-client] ${II}`, LI))
     }
-    const hL = 2 ** Math.floor(Math.log2(eL));
+    const iL = 2 ** Math.floor(Math.log2(JL));
 
-    function zL(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        EF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    function VL(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        AI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
       try {
-        if (FF.length < 2) return [0, 0];
-        const uF = (0, ZF.b)(LF);
-        if (!uF) return [0, 0];
-        const HF = IL();
-        HF !== RL && (RL = HF, DL());
-        const [NF] = FF, rF = wL.decode(FF.subarray(1));
-        NF !== GL.b.Board && NF !== GL.b.Leaderboard || (aL.boardDrawn(rF, NF === GL.b.Leaderboard), aL.canSeePlayerWrittenText && aL.glyphsShown(rF));
-        const AF = NF === GL.b.Leaderboard && (0, UF.o)("boards") ? performance.now() : null;
-        let CF;
-        uF.save();
+        if (II.length < 2) return [0, 0];
+        const fI = (0, KI.e)(LI);
+        if (!fI) return [0, 0];
+        const GI = OL();
+        GI !== wL && (wL = GI, ML());
+        const [uI] = II, yI = dL.decode(II.subarray(1));
+        uI !== cL.e.Board && uI !== cL.e.Leaderboard || (CL.boardDrawn(yI, uI === cL.e.Leaderboard), CL.canSeePlayerWrittenText && CL.glyphsShown(yI));
+        const TI = uI === cL.e.Leaderboard && (0, aI.q)("boards") ? performance.now() : null;
+        let HI;
+        fI.save();
         try {
-          CF = cL(NF, rF, uF)
+          HI = jL(uI, yI, fI)
         } finally {
-          uF.restore()
+          fI.restore()
         }
-        if (null === CF || !(CF.width > 0 && CF.height > 0)) return [0, 0];
-        const JF = Math.min(1, eL / CF.width, eL / CF.height),
-          GF = FF => EF ? function(FF) {
-            const LF = 2 ** Math.ceil(Math.log2(FF));
-            return Math.min(hL, LF - FF > FF - LF / 2 ? LF / 2 : LF)
-          }(FF) : Math.min(eL, Math.ceil(FF * JF)),
-          [eF, bF] = [GF(CF.width), GF(CF.height)];
-        ! function(FF, LF, yF, EF, VF) {
-          const UF = Math.max(FF.width, yF),
-            ZF = Math.max(FF.height, EF),
-            pF = VF || UF * ZF > Math.max(QL * yF * EF, ML),
-            [uF, HF] = pF ? [yF, EF] : [UF, ZF];
-          uF === FF.width && HF === FF.height ? LF.clearRect(0, 0, uF, HF) : (FF.width = uF, FF.height = HF)
-        }(LF, uF, eF, bF, yF), uF.save();
+        if (null === HI || !(HI.width > 0 && HI.height > 0)) return [0, 0];
+        const vI = Math.min(1, JL / HI.width, JL / HI.height),
+          cI = II => AI ? function(II) {
+            const LI = 2 ** Math.ceil(Math.log2(II));
+            return Math.min(iL, LI - II > II - LI / 2 ? LI / 2 : LI)
+          }(II) : Math.min(JL, Math.ceil(II * vI)),
+          [JI, BI] = [cI(HI.width), cI(HI.height)];
+        ! function(II, LI, eI, AI, XI) {
+          const aI = Math.max(II.width, eI),
+            KI = Math.max(II.height, AI),
+            SI = XI || aI * KI > Math.max(pL * eI * AI, zL),
+            [fI, GI] = SI ? [eI, AI] : [aI, KI];
+          fI === II.width && GI === II.height ? LI.clearRect(0, 0, fI, GI) : (II.width = fI, II.height = GI)
+        }(LI, fI, JI, BI, eI), fI.save();
         try {
-          const [FF, LF] = EF ? [eF / CF.width, bF / CF.height] : [JF, JF];
-          1 === FF && 1 === LF || uF.scale(FF, LF), CF.draw(uF)
+          const [II, LI] = AI ? [JI / HI.width, BI / HI.height] : [vI, vI];
+          1 === II && 1 === LI || fI.scale(II, LI), HI.draw(fI)
         } finally {
-          uF.restore()
+          fI.restore()
         }
-        if (null !== AF) try {
-          (0, VF.l)(rF, eF, bF, performance.now() - AF)
-        } catch (pF) {
-          mL("could not count a leaderboard raster", pF)
+        if (null !== TI) try {
+          (0, XI.j)(yI, JI, BI, performance.now() - TI)
+        } catch (SI) {
+          QL("could not count a leaderboard raster", SI)
         }
-        return [eF, bF]
-      } catch (pF) {
-        mL("could not raster a text plane", pF);
+        return [JI, BI]
+      } catch (SI) {
+        QL("could not raster a text plane", SI);
         try {
-          LF.width = 1
+          LI.width = 1
         } catch {}
         return [0, 0]
       }
     }
   },
-  9684: (FF, LF, yF) => {
-    function EF(FF) {
-      let LF = UF[FF];
-      const yF = FF.split(" ");
-      if (yF.splice(yF.length - 2, 2), yF.length > 0) {
-        const FF = yF.join(" "),
-          EF = VF[FF];
-        EF && (LF = EF)
+  9533: (II, LI, eI) => {
+    function AI(II) {
+      let LI = aI[II];
+      const eI = II.split(" ");
+      if (eI.splice(eI.length - 2, 2), eI.length > 0) {
+        const II = eI.join(" "),
+          AI = XI[II];
+        AI && (LI = AI)
       }
-      return LF
+      return LI
     }
-    yF.d(LF, {
-      e: () => UF,
-      f: () => EF
+    eI.d(LI, {
+      b: () => aI,
+      f: () => AI
     });
-    const VF = {
+    const XI = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -1773,7 +1773,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      UF = {
+      aI = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -1781,25 +1781,25 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  41697: (FF, LF, yF) => {
-    yF.d(LF, {
-      C: () => QF,
-      E: () => bF,
-      H: () => vF,
-      I: () => wF,
-      c: () => VF,
-      e: () => JF,
-      i: () => ZF,
-      m: () => GF,
-      o: () => MF,
-      q: () => AF,
-      r: () => aF,
-      v: () => UF,
-      w: () => NF,
-      y: () => rF
+  41590: (II, LI, eI) => {
+    eI.d(LI, {
+      B: () => uI,
+      C: () => yI,
+      E: () => pI,
+      H: () => BI,
+      J: () => hI,
+      L: () => dI,
+      e: () => XI,
+      h: () => vI,
+      l: () => KI,
+      m: () => cI,
+      o: () => zI,
+      p: () => TI,
+      t: () => CI,
+      x: () => aI
     });
-    var EF = yF(2589);
-    const VF = [{
+    var AI = eI(2487);
+    const XI = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -1816,78 +1816,78 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function UF(FF) {
-      return (0, EF.m)(FF.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function aI(II) {
+      return (0, AI.j)(II.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function ZF(FF, LF) {
+    function KI(II, LI) {
       const {
-        numLines: yF,
-        charsPerLine: EF
-      } = VF[LF];
-      return RF(FF, yF, EF, !1)
+        numLines: eI,
+        charsPerLine: AI
+      } = XI[LI];
+      return wI(II, eI, AI, !1)
     }
-    const pF = 7 / 8,
-      uF = .25,
-      HF = 8;
+    const SI = 7 / 8,
+      fI = .25,
+      GI = 8;
 
-    function NF(FF, LF) {
+    function uI(II, LI) {
       return {
-        width: Math.min(FF, HF) - 2 * uF,
-        height: Math.min(LF, HF) - 2 * uF
+        width: Math.min(II, GI) - 2 * fI,
+        height: Math.min(LI, GI) - 2 * fI
       }
     }
 
-    function rF(FF, LF, yF) {
-      const EF = NF(FF, LF),
+    function yI(II, LI, eI) {
+      const AI = uI(II, LI),
         {
-          numLines: UF,
-          charsPerLine: ZF
-        } = VF[yF];
+          numLines: aI,
+          charsPerLine: KI
+        } = XI[eI];
       return {
-        numLines: Math.max(1, Math.floor(UF / pF * EF.height)),
-        charsPerLine: Math.max(1, Math.floor(ZF * EF.width))
+        numLines: Math.max(1, Math.floor(aI / SI * AI.height)),
+        charsPerLine: Math.max(1, Math.floor(KI * AI.width))
       }
     }
 
-    function AF(FF, LF, yF, EF) {
+    function TI(II, LI, eI, AI) {
       const {
-        numLines: VF,
-        charsPerLine: UF
-      } = rF(yF, EF, LF);
-      return RF(FF, VF, UF, !1)
+        numLines: XI,
+        charsPerLine: aI
+      } = yI(eI, AI, LI);
+      return wI(II, XI, aI, !1)
     }
-    const CF = Math.max(...VF.map(((FF, LF) => {
+    const HI = Math.max(...XI.map(((II, LI) => {
         const {
-          numLines: yF,
-          charsPerLine: EF
-        } = rF(HF, HF, LF);
-        return yF * (3 * EF + 1)
+          numLines: eI,
+          charsPerLine: AI
+        } = yI(GI, GI, LI);
+        return eI * (3 * AI + 1)
       }))),
-      JF = (Math.max(17e3, CF + 1e3), 32e3);
+      vI = (Math.max(17e3, HI + 1e3), 32e3);
 
-    function GF(FF) {
-      return FF.slice(0, JF)
+    function cI(II) {
+      return II.slice(0, vI)
     }
-    const eF = 512e3,
-      bF = 64,
-      vF = eF;
+    const JI = 512e3,
+      BI = 64,
+      hI = JI;
 
-    function QF(FF) {
-      const LF = Math.max(0, vF - FF);
-      return Math.min(eF, LF)
+    function pI(II) {
+      const LI = Math.max(0, hI - II);
+      return Math.min(JI, LI)
     }
 
-    function MF(FF, LF) {
-      return FF.slice(0, QF(LF))
+    function zI(II, LI) {
+      return II.slice(0, pI(LI))
     }
-    const wF = {
+    const dI = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      ON: {
+      Ly: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -1899,65 +1899,65 @@ export const modules = {
       }
     };
 
-    function aF(FF, LF) {
+    function CI(II, LI) {
       const {
-        numLines: yF,
-        charsPerLine: EF
-      } = wF[LF];
-      return RF(FF, yF, EF, !1)
+        numLines: eI,
+        charsPerLine: AI
+      } = dI[LI];
+      return wI(II, eI, AI, !1)
     }
 
-    function RF(FF, LF, yF, EF, VF) {
-      (VF || EF) && (FF = FF.slice(0, null !== VF && void 0 !== VF ? VF : LF * yF));
-      const UF = FF.split("\n");
-      if (UF.length > LF && UF.splice(LF, UF.length - LF), !EF)
-        for (let ZF = 0; ZF < UF.length; ZF++) {
-          const FF = UF[ZF];
-          FF.length > yF && (UF[ZF] = FF.substring(0, yF), UF.length < LF && UF.splice(ZF + 1, 0, FF.substring(yF)))
+    function wI(II, LI, eI, AI, XI) {
+      (XI || AI) && (II = II.slice(0, null !== XI && void 0 !== XI ? XI : LI * eI));
+      const aI = II.split("\n");
+      if (aI.length > LI && aI.splice(LI, aI.length - LI), !AI)
+        for (let KI = 0; KI < aI.length; KI++) {
+          const II = aI[KI];
+          II.length > eI && (aI[KI] = II.substring(0, eI), aI.length < LI && aI.splice(KI + 1, 0, II.substring(eI)))
         }
-      return UF.join("\n")
+      return aI.join("\n")
     }
   },
-  41653: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => VF,
-      e: () => GF,
-      f: () => JF,
-      j: () => rF
+  41534: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => XI,
+      c: () => cI,
+      d: () => vI,
+      e: () => yI
     });
-    var EF = yF(39442);
-    const VF = !1,
-      UF = 12e3,
-      ZF = 101,
-      pF = EF.c,
-      uF = (() => {
-        const FF = (UF / 1e3) ** (1 / (ZF - 2)),
-          LF = 1e3 / pF,
-          yF = [0, 0];
-        for (let EF = 2; EF <= ZF; EF++) yF.push(yF[EF - 1] + Math.round(LF * FF ** (EF - 2)) * pF);
-        return yF
+    var AI = eI(39339);
+    const XI = !1,
+      aI = 12e3,
+      KI = 101,
+      SI = AI.d,
+      fI = (() => {
+        const II = (aI / 1e3) ** (1 / (KI - 2)),
+          LI = 1e3 / SI,
+          eI = [0, 0];
+        for (let AI = 2; AI <= KI; AI++) eI.push(eI[AI - 1] + Math.round(LI * II ** (AI - 2)) * SI);
+        return eI
       })();
 
-    function HF(FF) {
-      return FF < ZF ? uF[FF + 1] - uF[FF] : UF
+    function GI(II) {
+      return II < KI ? fI[II + 1] - fI[II] : aI
     }
 
-    function NF(FF) {
-      return FF <= ZF ? uF[Math.max(FF, 1)] : uF[ZF] + (FF - ZF) * UF
+    function uI(II) {
+      return II <= KI ? fI[Math.max(II, 1)] : fI[KI] + (II - KI) * aI
     }
 
-    function rF(FF) {
-      let LF;
-      if (FF >= uF[ZF]) LF = ZF + Math.floor((FF - uF[ZF]) / UF);
+    function yI(II) {
+      let LI;
+      if (II >= fI[KI]) LI = KI + Math.floor((II - fI[KI]) / aI);
       else
-        for (LF = 1; uF[LF + 1] <= FF;) LF++;
+        for (LI = 1; fI[LI + 1] <= II;) LI++;
       return {
-        level: LF,
-        xpIntoLevel: FF - NF(LF),
-        xpForNextLevel: HF(LF)
+        level: LI,
+        xpIntoLevel: II - uI(LI),
+        xpForNextLevel: GI(LI)
       }
     }
-    const AF = [
+    const TI = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -1967,7 +1967,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      CF = {
+      HI = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -1978,43 +1978,43 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function JF(FF) {
-      return CF[function(FF) {
-        var LF;
-        return (null !== (LF = AF.findLast((LF => {
-          let [, yF] = LF;
-          return FF >= yF
-        }))) && void 0 !== LF ? LF : AF[0])[0]
-      }(FF)]
+    function vI(II) {
+      return HI[function(II) {
+        var LI;
+        return (null !== (LI = TI.findLast((LI => {
+          let [, eI] = LI;
+          return II >= eI
+        }))) && void 0 !== LI ? LI : TI[0])[0]
+      }(II)]
     }
-    const GF = "trophy"
+    const cI = "trophy"
   },
-  9676: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => EF,
-      e: () => VF
+  9528: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => AI,
+      g: () => XI
     });
-    const EF = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "message-lines", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "wand-magic-sparkles", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
-      VF = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "message-lines", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wand-magic-sparkles", "wifi", "wrench", "x", "xmark"]
+    const AI = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "message-lines", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "wand-magic-sparkles", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
+      XI = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "message-lines", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wand-magic-sparkles", "wifi", "wrench", "x", "xmark"]
   },
-  39442: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => EF
+  39339: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => AI
     });
-    const EF = 10
+    const AI = 10
   },
-  7795: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => EF
+  7716: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => AI
     });
-    const EF = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+    const AI = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
   },
-  41718: (FF, LF, yF) => {
-    FF.exports = yF.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  41616: (II, LI, eI) => {
+    II.exports = eI.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  41721: (FF, LF, yF) => {
-    FF.exports = yF.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  41624: (II, LI, eI) => {
+    II.exports = eI.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

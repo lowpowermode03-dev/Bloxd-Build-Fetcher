@@ -1,11 +1,11 @@
 export const id = 166;
 export const ids = [166];
 export const modules = {
-  9487: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => EF
+  9355: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => AI
     });
-    const EF = {
+    const AI = {
       canChange: !0,
       blockReach: 6,
       ezBridging: !0,
@@ -170,7 +170,7 @@ export const modules = {
       _health: null,
       _tasks: null,
       _availableLeaderboards: null,
-      _shopVersion: yF(2674).c,
+      _shopVersion: eI(2565).e,
       _canSeeWorldCode: !1,
       _pendingSpawn: null,
       _totalMaxHealth: null,
@@ -183,4 +183,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

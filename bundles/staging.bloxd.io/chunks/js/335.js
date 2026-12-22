@@ -1,42 +1,42 @@
 export const id = 335;
 export const ids = [335];
 export const modules = {
-  43959: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      default: () => my
+  43796: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      default: () => Qe
     });
-    var EF = yF(70),
-      VF = yF(1302),
-      UF = yF.n(VF);
-    const ZF = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"],
-      pF = 3e3;
+    var AI = eI(73),
+      XI = eI(1309),
+      aI = eI.n(XI);
+    const KI = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"],
+      SI = 3e3;
 
-    function uF(FF) {
-      return FF.down && FF.inPlay && !FF.bound
+    function fI(II) {
+      return II.down && II.inPlay && !II.bound
     }
 
-    function HF(FF, LF) {
-      let yF = 0,
-        EF = FF.length;
-      for (; yF < EF;) {
-        const VF = yF + EF >> 1;
-        FF[VF].atMs <= LF ? yF = VF + 1 : EF = VF
+    function GI(II, LI) {
+      let eI = 0,
+        AI = II.length;
+      for (; eI < AI;) {
+        const XI = eI + AI >> 1;
+        II[XI].atMs <= LI ? eI = XI + 1 : AI = XI
       }
-      return yF - 1
+      return eI - 1
     }
 
-    function NF(FF) {
+    function uI(II) {
       let {
-        code: LF,
-        unbound: yF
-      } = FF;
-      return `${LF}:${yF}`
+        code: LI,
+        unbound: eI
+      } = II;
+      return `${LI}:${eI}`
     }
 
-    function rF(FF, LF) {
-      return LF[1] - FF[1] || (FF[0] < LF[0] ? -1 : 1)
+    function yI(II, LI) {
+      return LI[1] - II[1] || (II[0] < LI[0] ? -1 : 1)
     }
-    const AF = {
+    const TI = {
       Mouse1: "Left click",
       Mouse2: "Middle click",
       Mouse3: "Right click",
@@ -71,370 +71,370 @@ export const modules = {
       Unidentified: "Another key"
     };
 
-    function CF(FF) {
-      var LF;
-      const yF = AF[FF];
-      if (void 0 !== yF) return yF;
-      const EF = null !== (LF = /^(?:Key|Digit)(.)$/.exec(FF)) && void 0 !== LF ? LF : /^Numpad(.+)$/.exec(FF);
-      return null !== EF ? FF.startsWith("Numpad") ? `Num ${EF[1]}` : EF[1] : FF
+    function HI(II) {
+      var LI;
+      const eI = TI[II];
+      if (void 0 !== eI) return eI;
+      const AI = null !== (LI = /^(?:Key|Digit)(.)$/.exec(II)) && void 0 !== LI ? LI : /^Numpad(.+)$/.exec(II);
+      return null !== AI ? II.startsWith("Numpad") ? `Num ${AI[1]}` : AI[1] : II
     }
-    const JF = 250,
-      GF = 60;
-    var eF = yF(1343);
-    const bF = 6;
+    const vI = 250,
+      cI = 60;
+    var JI = eI(1336);
+    const BI = 6;
 
-    function vF(FF) {
-      const LF = Math.max(0, Math.floor(FF / 1e3)),
-        yF = Math.floor(LF / 3600),
-        EF = Math.floor(LF % 3600 / 60),
-        VF = String(LF % 60).padStart(2, "0");
-      return yF > 0 ? `${yF}:${String(EF).padStart(2,"0")}:${VF}` : `${EF}:${VF}`
-    }
-
-    function QF(FF, LF) {
-      return getComputedStyle(FF).getPropertyValue(LF).trim()
+    function hI(II) {
+      const LI = Math.max(0, Math.floor(II / 1e3)),
+        eI = Math.floor(LI / 3600),
+        AI = Math.floor(LI % 3600 / 60),
+        XI = String(LI % 60).padStart(2, "0");
+      return eI > 0 ? `${eI}:${String(AI).padStart(2,"0")}:${XI}` : `${AI}:${XI}`
     }
 
-    function MF(FF, LF) {
-      switch (FF.kind) {
+    function pI(II, LI) {
+      return getComputedStyle(II).getPropertyValue(LI).trim()
+    }
+
+    function zI(II, LI) {
+      switch (II.kind) {
         case "note":
-          return FF.label;
+          return II.label;
         case "hidden":
-          return LF.tabHidden;
+          return LI.tabHidden;
         default:
-          return LF[FF.kind]
+          return LI[II.kind]
       }
     }
 
-    function wF(FF) {
+    function dI(II) {
       let {
-        draw: LF,
-        className: yF
-      } = FF;
-      const VF = (0, EF.useRef)(null);
-      return (0, EF.useEffect)((() => {
-        const FF = VF.current,
-          yF = FF.getContext("2d");
-        if (null === LF || null === yF) return;
+        draw: LI,
+        className: eI
+      } = II;
+      const XI = (0, AI.useRef)(null);
+      return (0, AI.useEffect)((() => {
+        const II = XI.current,
+          eI = II.getContext("2d");
+        if (null === LI || null === eI) return;
         const {
-          clientWidth: EF,
-          clientHeight: UF
-        } = FF, ZF = window.devicePixelRatio;
-        FF.width = Math.round(EF * ZF), FF.height = Math.round(UF * ZF), yF.setTransform(ZF, 0, 0, ZF, 0, 0), LF(yF, EF, UF, FF)
-      }), [LF]), (0, eF.jsx)("canvas", {
-        ref: VF,
-        className: yF
+          clientWidth: AI,
+          clientHeight: aI
+        } = II, KI = window.devicePixelRatio;
+        II.width = Math.round(AI * KI), II.height = Math.round(aI * KI), eI.setTransform(KI, 0, 0, KI, 0, 0), LI(eI, AI, aI, II)
+      }), [LI]), (0, JI.jsx)("canvas", {
+        ref: XI,
+        className: eI
       })
     }
 
-    function aF(FF) {
+    function CI(II) {
       let {
-        controller: LF,
-        frames: yF,
-        input: VF,
-        markers: UF,
-        inactiveRanges: ZF,
-        videoGaps: HF,
-        labels: NF
-      } = FF;
+        controller: LI,
+        frames: eI,
+        input: XI,
+        markers: aI,
+        inactiveRanges: KI,
+        videoGaps: GI,
+        labels: uI
+      } = II;
       const {
-        timeline: AF
-      } = LF, aF = (0, EF.useRef)(null), [RF, qF] = (0, EF.useState)(0), [gF, fF] = (0, EF.useState)(null), tF = (0, EF.useRef)(null), XF = Math.max(1, AF.durationMs);
-      ! function(FF, LF, yF) {
-        (0, EF.useEffect)((() => {
-          let EF = 0,
-            VF = NaN;
-          const UF = () => {
-            var ZF;
-            EF = requestAnimationFrame(UF);
-            const pF = (null !== (ZF = LF.current) && void 0 !== ZF ? ZF : FF.getPositionMs()) / Math.max(1, FF.timeline.durationMs) * 100;
-            pF !== VF && (VF = pF, yF.current.style.setProperty("--brv-position", `${pF}%`))
+        timeline: TI
+      } = LI, CI = (0, AI.useRef)(null), [wI, mI] = (0, AI.useState)(0), [UI, sI] = (0, AI.useState)(null), WI = (0, AI.useRef)(null), FI = Math.max(1, TI.durationMs);
+      ! function(II, LI, eI) {
+        (0, AI.useEffect)((() => {
+          let AI = 0,
+            XI = NaN;
+          const aI = () => {
+            var KI;
+            AI = requestAnimationFrame(aI);
+            const SI = (null !== (KI = LI.current) && void 0 !== KI ? KI : II.getPositionMs()) / Math.max(1, II.timeline.durationMs) * 100;
+            SI !== XI && (XI = SI, eI.current.style.setProperty("--brv-position", `${SI}%`))
           };
-          return UF(), () => {
-            cancelAnimationFrame(EF)
+          return aI(), () => {
+            cancelAnimationFrame(AI)
           }
-        }), [FF])
-      }(LF, tF, aF), (0, EF.useEffect)((() => {
-        const FF = aF.current,
-          LF = new ResizeObserver((() => {
-            qF(FF.clientWidth)
+        }), [II])
+      }(LI, WI, CI), (0, AI.useEffect)((() => {
+        const II = CI.current,
+          LI = new ResizeObserver((() => {
+            mI(II.clientWidth)
           }));
-        return LF.observe(FF), () => {
-          LF.disconnect()
+        return LI.observe(II), () => {
+          LI.disconnect()
         }
       }), []);
-      const kF = (0, EF.useMemo)((() => 0 === RF ? null : function(FF, LF, yF) {
-          const EF = Math.max(1, Math.min(yF, Math.floor(LF.durationMs / JF))),
-            VF = LF.durationMs / EF,
-            UF = new Array(EF).fill(0);
-          for (const ZF of FF) LF.contains(ZF.atMs) && UF[Math.min(EF - 1, Math.floor(LF.toPosition(ZF.atMs) / VF))]++;
+      const lI = (0, AI.useMemo)((() => 0 === wI ? null : function(II, LI, eI) {
+          const AI = Math.max(1, Math.min(eI, Math.floor(LI.durationMs / vI))),
+            XI = LI.durationMs / AI,
+            aI = new Array(AI).fill(0);
+          for (const KI of II) LI.contains(KI.atMs) && aI[Math.min(AI - 1, Math.floor(LI.toPosition(KI.atMs) / XI))]++;
           return {
-            bucketMs: VF,
-            fps: UF.map((FF => 0 === FF ? null : 1e3 * FF / VF))
+            bucketMs: XI,
+            fps: aI.map((II => 0 === II ? null : 1e3 * II / XI))
           }
-        }(yF, AF, Math.round(RF))), [yF, AF, RF]),
-        PF = LF.lowFps,
-        nF = (0, EF.useMemo)((() => null === kF ? null : (FF, LF, yF, EF) => {
-          ! function(FF, LF, yF, EF, VF, UF) {
-            FF.clearRect(0, 0, yF, EF);
-            const ZF = yF / LF.fps.length;
-            LF.fps.forEach(((LF, yF) => {
-              if (null === LF) return;
-              const pF = Math.max(1, Math.min(LF, GF) / GF * EF);
-              FF.fillStyle = LF < VF ? UF.lowFps : UF.fps, FF.fillRect(yF * ZF, EF - pF, Math.max(1, ZF), pF)
+        }(eI, TI, Math.round(wI))), [eI, TI, wI]),
+        nI = LI.lowFps,
+        DI = (0, AI.useMemo)((() => null === lI ? null : (II, LI, eI, AI) => {
+          ! function(II, LI, eI, AI, XI, aI) {
+            II.clearRect(0, 0, eI, AI);
+            const KI = eI / LI.fps.length;
+            LI.fps.forEach(((LI, eI) => {
+              if (null === LI) return;
+              const SI = Math.max(1, Math.min(LI, cI) / cI * AI);
+              II.fillStyle = LI < XI ? aI.lowFps : aI.fps, II.fillRect(eI * KI, AI - SI, Math.max(1, KI), SI)
             }))
-          }(FF, kF, LF, yF, PF, {
-            fps: QF(EF, "--brv-fps"),
-            lowFps: QF(EF, "--brv-low-fps")
+          }(II, lI, LI, eI, nI, {
+            fps: pI(AI, "--brv-fps"),
+            lowFps: pI(AI, "--brv-low-fps")
           })
-        }), [kF, PF]),
-        IF = (0, EF.useMemo)((() => {
-          if (0 === RF || !VF.inputRecorded) return null;
-          const FF = function(FF, LF, yF) {
-            const EF = Math.max(1, LF.durationMs) / yF,
-              VF = new Array(yF).fill(0),
-              UF = new Array(yF).fill(0);
-            for (const ZF of FF) {
-              if (!ZF.down || !LF.contains(ZF.atMs)) continue;
-              const FF = Math.min(yF - 1, Math.floor(LF.toPosition(ZF.atMs) / EF));
-              VF[FF]++, uF(ZF) && UF[FF]++
+        }), [lI, nI]),
+        OI = (0, AI.useMemo)((() => {
+          if (0 === wI || !XI.inputRecorded) return null;
+          const II = function(II, LI, eI) {
+            const AI = Math.max(1, LI.durationMs) / eI,
+              XI = new Array(eI).fill(0),
+              aI = new Array(eI).fill(0);
+            for (const KI of II) {
+              if (!KI.down || !LI.contains(KI.atMs)) continue;
+              const II = Math.min(eI - 1, Math.floor(LI.toPosition(KI.atMs) / AI));
+              XI[II]++, fI(KI) && aI[II]++
             }
             return {
-              presses: VF,
-              unbound: UF
+              presses: XI,
+              unbound: aI
             }
-          }(VF.keys, AF, Math.max(1, Math.round(RF)));
-          return (LF, yF, EF, VF) => {
-            ! function(FF, LF, yF, EF, VF) {
-              FF.clearRect(0, 0, yF, EF);
-              const UF = yF / LF.presses.length;
-              LF.presses.forEach(((yF, ZF) => {
-                if (0 === yF) return;
-                const pF = LF.unbound[ZF] > 0;
-                FF.globalAlpha = pF ? 1 : Math.min(1, .35 + .15 * yF), FF.fillStyle = pF ? VF.unbound : VF.presses, FF.fillRect(ZF * UF, 0, Math.max(pF ? 2 : 1, UF), EF)
-              })), FF.globalAlpha = 1
-            }(LF, FF, yF, EF, {
-              presses: QF(VF, "--brv-key-press"),
-              unbound: QF(VF, "--brv-key-unbound")
+          }(XI.keys, TI, Math.max(1, Math.round(wI)));
+          return (LI, eI, AI, XI) => {
+            ! function(II, LI, eI, AI, XI) {
+              II.clearRect(0, 0, eI, AI);
+              const aI = eI / LI.presses.length;
+              LI.presses.forEach(((eI, KI) => {
+                if (0 === eI) return;
+                const SI = LI.unbound[KI] > 0;
+                II.globalAlpha = SI ? 1 : Math.min(1, .35 + .15 * eI), II.fillStyle = SI ? XI.unbound : XI.presses, II.fillRect(KI * aI, 0, Math.max(SI ? 2 : 1, aI), AI)
+              })), II.globalAlpha = 1
+            }(LI, II, eI, AI, {
+              presses: pI(XI, "--brv-key-press"),
+              unbound: pI(XI, "--brv-key-unbound")
             })
           }
-        }), [VF, AF, RF]),
-        DF = (0, EF.useMemo)((() => function(FF) {
-          const LF = [];
-          for (const EF of FF) {
-            var yF;
-            if (!uF(EF)) continue;
-            let FF = LF.at(-1);
-            (void 0 === FF || EF.atMs - FF.endMs > pF) && (FF = {
-              startMs: EF.atMs,
-              endMs: EF.atMs,
+        }), [XI, TI, wI]),
+        MI = (0, AI.useMemo)((() => function(II) {
+          const LI = [];
+          for (const AI of II) {
+            var eI;
+            if (!fI(AI)) continue;
+            let II = LI.at(-1);
+            (void 0 === II || AI.atMs - II.endMs > SI) && (II = {
+              startMs: AI.atMs,
+              endMs: AI.atMs,
               counts: new Map
-            }, LF.push(FF)), FF.endMs = EF.atMs, FF.counts.set(EF.code, (null !== (yF = FF.counts.get(EF.code)) && void 0 !== yF ? yF : 0) + 1)
+            }, LI.push(II)), II.endMs = AI.atMs, II.counts.set(AI.code, (null !== (eI = II.counts.get(AI.code)) && void 0 !== eI ? eI : 0) + 1)
           }
-          return LF.map((FF => {
+          return LI.map((II => {
             let {
-              startMs: LF,
-              endMs: yF,
-              counts: EF
-            } = FF;
+              startMs: LI,
+              endMs: eI,
+              counts: AI
+            } = II;
             return {
-              startMs: LF,
-              endMs: yF,
-              keys: [...EF].sort(rF)
+              startMs: LI,
+              endMs: eI,
+              keys: [...AI].sort(yI)
             }
           }))
-        }(VF.keys.filter((FF => AF.contains(FF.atMs))))), [VF.keys, AF]),
-        WF = FF => AF.toPosition(FF) / XF * 100,
-        KF = FF => WF(FF) / 100 * RF,
-        cF = FF => {
-          const LF = aF.current.getBoundingClientRect();
+        }(XI.keys.filter((II => TI.contains(II.atMs))))), [XI.keys, TI]),
+        NI = II => TI.toPosition(II) / FI * 100,
+        ZI = II => NI(II) / 100 * wI,
+        jI = II => {
+          const LI = CI.current.getBoundingClientRect();
           return {
-            px: FF - LF.left,
-            positionMs: Math.max(0, Math.min(LF.width, FF - LF.left)) / LF.width * XF
+            px: II - LI.left,
+            positionMs: Math.max(0, Math.min(LI.width, II - LI.left)) / LI.width * FI
           }
         },
-        mF = null === gF || 0 === RF ? null : {
-          px: gF,
-          positionMs: Math.max(0, Math.min(RF, gF)) / RF * XF
+        QI = null === UI || 0 === wI ? null : {
+          px: UI,
+          positionMs: Math.max(0, Math.min(wI, UI)) / wI * FI
         },
-        hF = null === mF || null === kF ? null : function(FF, LF) {
-          const yF = Math.max(0, Math.min(FF.fps.length - 1, Math.floor(LF / FF.bucketMs))),
-            EF = FF.fps[yF];
-          return null === EF ? null : Math.round(EF)
-        }(kF, mF.positionMs),
-        zF = null !== mF && HF.some((FF => mF.px >= KF(FF.startMs) && mF.px < KF(FF.endMs))),
-        BF = null === mF ? void 0 : UF.find((FF => {
-          var LF;
-          return mF.px >= KF(FF.atMs) - bF && mF.px <= KF(null !== (LF = FF.endMs) && void 0 !== LF ? LF : FF.atMs) + bF
+        iI = null === QI || null === lI ? null : function(II, LI) {
+          const eI = Math.max(0, Math.min(II.fps.length - 1, Math.floor(LI / II.bucketMs))),
+            AI = II.fps[eI];
+          return null === AI ? null : Math.round(AI)
+        }(lI, QI.positionMs),
+        VI = null !== QI && GI.some((II => QI.px >= ZI(II.startMs) && QI.px < ZI(II.endMs))),
+        EI = null === QI ? void 0 : aI.find((II => {
+          var LI;
+          return QI.px >= ZI(II.atMs) - BI && QI.px <= ZI(null !== (LI = II.endMs) && void 0 !== LI ? LI : II.atMs) + BI
         })),
-        oF = null === mF ? void 0 : DF.find((FF => mF.px >= KF(FF.startMs) - bF && mF.px <= KF(FF.endMs) + bF));
-      return (0, eF.jsxs)("div", {
-        ref: aF,
-        className: VF.inputRecorded ? "brv-seekbar brv-seekbar-with-input" : "brv-seekbar",
-        onPointerDown: FF => {
-          FF.currentTarget.setPointerCapture(FF.pointerId);
-          const LF = cF(FF.clientX);
-          fF(LF.px), tF.current = LF.positionMs
+        xI = null === QI ? void 0 : MI.find((II => QI.px >= ZI(II.startMs) - BI && QI.px <= ZI(II.endMs) + BI));
+      return (0, JI.jsxs)("div", {
+        ref: CI,
+        className: XI.inputRecorded ? "brv-seekbar brv-seekbar-with-input" : "brv-seekbar",
+        onPointerDown: II => {
+          II.currentTarget.setPointerCapture(II.pointerId);
+          const LI = jI(II.clientX);
+          sI(LI.px), WI.current = LI.positionMs
         },
-        onPointerMove: FF => {
-          const LF = cF(FF.clientX);
-          fF(LF.px), null !== tF.current && (tF.current = LF.positionMs)
+        onPointerMove: II => {
+          const LI = jI(II.clientX);
+          sI(LI.px), null !== WI.current && (WI.current = LI.positionMs)
         },
-        onPointerUp: FF => {
-          null !== tF.current && (LF.seekToPosition(cF(FF.clientX).positionMs), tF.current = null)
+        onPointerUp: II => {
+          null !== WI.current && (LI.seekToPosition(jI(II.clientX).positionMs), WI.current = null)
         },
         onPointerCancel: () => {
-          tF.current = null, fF(null)
+          WI.current = null, sI(null)
         },
         onPointerLeave: () => {
-          fF(null)
+          sI(null)
         },
-        children: [(0, eF.jsxs)("div", {
+        children: [(0, JI.jsxs)("div", {
           className: "brv-seekbar-track",
-          children: [(0, eF.jsx)(wF, {
-            draw: nF,
+          children: [(0, JI.jsx)(dI, {
+            draw: DI,
             className: "brv-seekbar-canvas"
-          }), ZF.map((FF => {
-            const LF = WF(FF.startMs);
-            return (0, eF.jsx)("div", {
+          }), KI.map((II => {
+            const LI = NI(II.startMs);
+            return (0, JI.jsx)("div", {
               className: "brv-seekbar-inactive",
               style: {
-                left: `${LF}%`,
-                width: WF(FF.endMs) - LF + "%"
+                left: `${LI}%`,
+                width: NI(II.endMs) - LI + "%"
               }
-            }, FF.startMs)
-          })), HF.map((FF => {
-            const LF = WF(FF.startMs);
-            return (0, eF.jsx)("div", {
+            }, II.startMs)
+          })), GI.map((II => {
+            const LI = NI(II.startMs);
+            return (0, JI.jsx)("div", {
               className: "brv-seekbar-video-gap",
               style: {
-                left: `${LF}%`,
-                width: WF(FF.endMs) - LF + "%"
+                left: `${LI}%`,
+                width: NI(II.endMs) - LI + "%"
               }
-            }, FF.startMs)
-          })), (0, eF.jsx)("div", {
+            }, II.startMs)
+          })), (0, JI.jsx)("div", {
             className: "brv-seekbar-progress"
-          }), null !== mF && (0, eF.jsx)("div", {
+          }), null !== QI && (0, JI.jsx)("div", {
             className: "brv-seekbar-hover",
             style: {
-              left: mF.px
+              left: QI.px
             }
           })]
-        }), VF.inputRecorded && (0, eF.jsx)(wF, {
-          draw: IF,
+        }), XI.inputRecorded && (0, JI.jsx)(dI, {
+          draw: OI,
           className: "brv-seekbar-input"
-        }), (0, eF.jsx)("div", {
+        }), (0, JI.jsx)("div", {
           className: "brv-seekbar-markers",
-          children: UF.map(((FF, LF) => {
-            var yF;
-            const EF = WF(FF.atMs),
-              VF = void 0 !== FF.endMs;
-            return (0, eF.jsx)("div", {
-              className: `brv-marker brv-marker-${FF.kind}${VF?" brv-marker-range":""}`,
+          children: aI.map(((II, LI) => {
+            var eI;
+            const AI = NI(II.atMs),
+              XI = void 0 !== II.endMs;
+            return (0, JI.jsx)("div", {
+              className: `brv-marker brv-marker-${II.kind}${XI?" brv-marker-range":""}`,
               style: {
-                left: `${EF}%`,
-                width: VF ? WF(null !== (yF = FF.endMs) && void 0 !== yF ? yF : FF.atMs) - EF + "%" : void 0
+                left: `${AI}%`,
+                width: XI ? NI(null !== (eI = II.endMs) && void 0 !== eI ? eI : II.atMs) - AI + "%" : void 0
               }
-            }, LF)
+            }, LI)
           }))
-        }), (0, eF.jsx)("div", {
+        }), (0, JI.jsx)("div", {
           className: "brv-seekbar-playhead"
-        }), null !== mF && (0, eF.jsxs)("div", {
+        }), null !== QI && (0, JI.jsxs)("div", {
           className: "brv-tooltip",
           style: {
-            left: mF.px
+            left: QI.px
           },
-          children: [vF(mF.positionMs), null !== hF && ` \xb7 ${NF.fps(hF)}`, void 0 !== BF && ` \xb7 ${MF(BF,NF)}`, zF && ` \xb7 ${NF.videoGap}`, void 0 !== oF && ` \xb7 ${NF.unboundKeys((sF=oF.keys,sF.map((FF=>{let[LF,yF]=FF;return yF>1?`${CF(LF)} \xd7${yF}`:CF(LF)})).join(", ")))}`]
+          children: [hI(QI.positionMs), null !== iI && ` \xb7 ${uI.fps(iI)}`, void 0 !== EI && ` \xb7 ${zI(EI,uI)}`, VI && ` \xb7 ${uI.videoGap}`, void 0 !== xI && ` \xb7 ${uI.unboundKeys((YI=xI.keys,YI.map((II=>{let[LI,eI]=II;return eI>1?`${HI(LI)} \xd7${eI}`:HI(LI)})).join(", ")))}`]
         })]
       });
-      var sF
+      var YI
     }
-    var RF = yF(7233),
-      qF = yF(1469),
-      gF = yF(7029),
-      fF = yF(1945),
-      tF = yF(1936),
-      XF = yF(1824),
-      kF = yF(9566),
-      PF = yF(8063),
-      nF = yF(8060);
-    const IF = [.5, 1, 2, 4, 8, 16];
-    var DF = yF(43963);
+    var wI = eI(7100),
+      mI = eI(1438),
+      UI = eI(6863),
+      sI = eI(1864),
+      WI = eI(1853),
+      FI = eI(1771),
+      lI = eI(9434),
+      nI = eI(7957),
+      DI = eI(7951);
+    const OI = [.5, 1, 2, 4, 8, 16];
+    var MI = eI(43799);
 
-    function WF(FF) {
-      const LF = FF.filter((FF => FF.endMs > FF.startMs)).sort(((FF, LF) => FF.startMs - LF.startMs)),
-        yF = [];
-      for (const EF of LF) {
-        const FF = yF.at(-1);
-        void 0 !== FF && EF.startMs <= FF.endMs ? FF.endMs = Math.max(FF.endMs, EF.endMs) : yF.push({
-          ...EF
+    function NI(II) {
+      const LI = II.filter((II => II.endMs > II.startMs)).sort(((II, LI) => II.startMs - LI.startMs)),
+        eI = [];
+      for (const AI of LI) {
+        const II = eI.at(-1);
+        void 0 !== II && AI.startMs <= II.endMs ? II.endMs = Math.max(II.endMs, AI.endMs) : eI.push({
+          ...AI
         })
       }
-      return yF
+      return eI
     }
-    class KF {
-      constructor(FF) {
-        this.AA = void 0, this.durationMs = void 0, this.positionStarts = void 0, this.AA = WF(FF), this.positionStarts = [];
-        let LF = 0;
-        for (const yF of this.AA) this.positionStarts.push(LF), LF += yF.endMs - yF.startMs;
-        this.durationMs = LF
+    class ZI {
+      constructor(II) {
+        this.cT = void 0, this.durationMs = void 0, this.positionStarts = void 0, this.cT = NI(II), this.positionStarts = [];
+        let LI = 0;
+        for (const eI of this.cT) this.positionStarts.push(LI), LI += eI.endMs - eI.startMs;
+        this.durationMs = LI
       }
       get startMs() {
-        var FF, LF;
-        return null !== (FF = null === (LF = this.AA[0]) || void 0 === LF ? void 0 : LF.startMs) && void 0 !== FF ? FF : 0
+        var II, LI;
+        return null !== (II = null === (LI = this.cT[0]) || void 0 === LI ? void 0 : LI.startMs) && void 0 !== II ? II : 0
       }
       get endMs() {
-        var FF, LF;
-        return null !== (FF = null === (LF = this.AA.at(-1)) || void 0 === LF ? void 0 : LF.endMs) && void 0 !== FF ? FF : 0
+        var II, LI;
+        return null !== (II = null === (LI = this.cT.at(-1)) || void 0 === LI ? void 0 : LI.endMs) && void 0 !== II ? II : 0
       }
-      toPosition(FF) {
-        for (let LF = 0; LF < this.AA.length; LF++) {
-          const yF = this.AA[LF];
-          if (FF < yF.endMs) return this.positionStarts[LF] + Math.max(0, FF - yF.startMs)
+      toPosition(II) {
+        for (let LI = 0; LI < this.cT.length; LI++) {
+          const eI = this.cT[LI];
+          if (II < eI.endMs) return this.positionStarts[LI] + Math.max(0, II - eI.startMs)
         }
         return this.durationMs
       }
-      toTime(FF) {
-        const LF = Math.max(0, Math.min(this.durationMs, FF));
-        for (let yF = this.AA.length - 1; yF >= 0; yF--)
-          if (LF >= this.positionStarts[yF]) return this.AA[yF].startMs + (LF - this.positionStarts[yF]);
+      toTime(II) {
+        const LI = Math.max(0, Math.min(this.durationMs, II));
+        for (let eI = this.cT.length - 1; eI >= 0; eI--)
+          if (LI >= this.positionStarts[eI]) return this.cT[eI].startMs + (LI - this.positionStarts[eI]);
         return this.startMs
       }
-      contains(FF) {
-        return this.AA.some((LF => FF >= LF.startMs && FF < LF.endMs))
+      contains(II) {
+        return this.cT.some((LI => II >= LI.startMs && II < LI.endMs))
       }
-      nextPlayableTime(FF) {
-        for (const LF of this.AA) {
-          if (FF < LF.startMs) return LF.startMs;
-          if (FF < LF.endMs) return FF
+      nextPlayableTime(II) {
+        for (const LI of this.cT) {
+          if (II < LI.startMs) return LI.startMs;
+          if (II < LI.endMs) return II
         }
         return null
       }
     }
 
-    function cF(FF) {
-      return [...FF].sort(((FF, LF) => FF.startMs - LF.startMs))
+    function jI(II) {
+      return [...II].sort(((II, LI) => II.startMs - LI.startMs))
     }
 
-    function mF(FF, LF) {
-      let yF = 1 / 0,
-        EF = -1 / 0;
-      const VF = FF => {
-        yF = Math.min(yF, FF), EF = Math.max(EF, FF)
+    function QI(II, LI) {
+      let eI = 1 / 0,
+        AI = -1 / 0;
+      const XI = II => {
+        eI = Math.min(eI, II), AI = Math.max(AI, II)
       };
-      for (const UF of [...FF.videoSegments, ...FF.telemetryChunks]) VF(UF.startMs), VF(UF.endMs);
-      for (const UF of FF.domEvents) VF(LF.toEpoch(UF.timestamp));
-      return yF < EF ? {
-        startMs: yF,
-        endMs: EF
+      for (const aI of [...II.videoSegments, ...II.telemetryChunks]) XI(aI.startMs), XI(aI.endMs);
+      for (const aI of II.domEvents) XI(LI.toEpoch(aI.timestamp));
+      return eI < AI ? {
+        startMs: eI,
+        endMs: AI
       } : {
         startMs: 0,
         endMs: 0
       }
     }
-    class hF {
-      constructor(FF, LF) {
-        this.wallNowMs = LF, this.anchorTimeMs = void 0, this.anchorWallMs = void 0, this.playingState = !1, this.speedState = 1, this.anchorTimeMs = FF, this.anchorWallMs = LF()
+    class iI {
+      constructor(II, LI) {
+        this.wallNowMs = LI, this.anchorTimeMs = void 0, this.anchorWallMs = void 0, this.playingState = !1, this.speedState = 1, this.anchorTimeMs = II, this.anchorWallMs = LI()
       }
       get playing() {
         return this.playingState
@@ -445,8 +445,8 @@ export const modules = {
       timeMs() {
         return this.timeAtWall(this.wallNowMs())
       }
-      timeAtWall(FF) {
-        return this.playingState ? this.anchorTimeMs + (FF - this.anchorWallMs) * this.speedState : this.anchorTimeMs
+      timeAtWall(II) {
+        return this.playingState ? this.anchorTimeMs + (II - this.anchorWallMs) * this.speedState : this.anchorTimeMs
       }
       play() {
         this.reanchor(), this.playingState = !0
@@ -454,180 +454,180 @@ export const modules = {
       pause() {
         this.reanchor(), this.playingState = !1
       }
-      seek(FF) {
-        this.anchorTimeMs = FF, this.anchorWallMs = this.wallNowMs()
+      seek(II) {
+        this.anchorTimeMs = II, this.anchorWallMs = this.wallNowMs()
       }
-      setSpeed(FF) {
-        this.reanchor(), this.speedState = FF
+      setSpeed(II) {
+        this.reanchor(), this.speedState = II
       }
       reanchor() {
-        const FF = this.wallNowMs();
-        this.anchorTimeMs = this.timeAtWall(FF), this.anchorWallMs = FF
+        const II = this.wallNowMs();
+        this.anchorTimeMs = this.timeAtWall(II), this.anchorWallMs = II
       }
     }
-    const zF = "bloxd-clock";
-    class BF {
-      constructor(FF) {
+    const VI = "bloxd-clock";
+    class EI {
+      constructor(II) {
         this.samples = void 0, this.samples = [];
-        for (const yF of FF) {
-          var LF;
-          const FF = yF.data;
-          yF.type === DF.d.Custom && (null === FF || void 0 === FF ? void 0 : FF.tag) === zF && "number" === typeof(null === (LF = FF.payload) || void 0 === LF ? void 0 : LF.epochMs) && this.samples.push({
-            domMs: yF.timestamp,
-            offsetMs: FF.payload.epochMs - yF.timestamp
+        for (const eI of II) {
+          var LI;
+          const II = eI.data;
+          eI.type === MI.b.Custom && (null === II || void 0 === II ? void 0 : II.tag) === VI && "number" === typeof(null === (LI = II.payload) || void 0 === LI ? void 0 : LI.epochMs) && this.samples.push({
+            domMs: eI.timestamp,
+            offsetMs: II.payload.epochMs - eI.timestamp
           })
         }
-        this.samples.sort(((FF, LF) => FF.domMs - LF.domMs))
+        this.samples.sort(((II, LI) => II.domMs - LI.domMs))
       }
-      toEpoch(FF) {
-        return FF + this.offsetAtDom(FF)
+      toEpoch(II) {
+        return II + this.offsetAtDom(II)
       }
-      toDom(FF) {
-        return FF - this.offsetAtDom(FF)
+      toDom(II) {
+        return II - this.offsetAtDom(II)
       }
-      offsetAtDom(FF) {
-        var LF, yF;
-        let EF = 0,
-          VF = this.samples.length - 1;
-        for (; EF < VF;) {
-          const LF = Math.ceil((EF + VF) / 2);
-          this.samples[LF].domMs <= FF ? EF = LF : VF = LF - 1
+      offsetAtDom(II) {
+        var LI, eI;
+        let AI = 0,
+          XI = this.samples.length - 1;
+        for (; AI < XI;) {
+          const LI = Math.ceil((AI + XI) / 2);
+          this.samples[LI].domMs <= II ? AI = LI : XI = LI - 1
         }
-        return null !== (LF = null === (yF = this.samples[EF]) || void 0 === yF ? void 0 : yF.offsetMs) && void 0 !== LF ? LF : 0
+        return null !== (LI = null === (eI = this.samples[AI]) || void 0 === eI ? void 0 : eI.offsetMs) && void 0 !== LI ? LI : 0
       }
     }
-    const oF = new Set([DF.e.MouseMove, DF.e.MouseInteraction, DF.e.Scroll, DF.e.Input, DF.e.TouchMove, DF.e.Drag]),
-      sF = "bloxd-active",
-      SF = "player_death",
-      lF = "error",
-      OF = {
+    const xI = new Set([MI.f.MouseMove, MI.f.MouseInteraction, MI.f.Scroll, MI.f.Input, MI.f.TouchMove, MI.f.Drag]),
+      YI = "bloxd-active",
+      rI = "player_death",
+      RI = "error",
+      qI = {
         $exception: "error",
-        [lF]: "error",
+        [RI]: "error",
         death: "death",
-        [SF]: "death"
+        [rI]: "death"
       };
 
-    function jF(FF, LF, yF) {
-      return function(FF, LF) {
-        const yF = [];
-        for (const EF of FF) {
-          let FF = EF.startMs;
-          for (const VF of LF) VF.endMs <= FF || VF.startMs >= EF.endMs || (VF.startMs > FF && yF.push({
-            startMs: FF,
-            endMs: VF.startMs
-          }), FF = Math.max(FF, VF.endMs));
-          FF < EF.endMs && yF.push({
-            startMs: FF,
-            endMs: EF.endMs
+    function tI(II, LI, eI) {
+      return function(II, LI) {
+        const eI = [];
+        for (const AI of II) {
+          let II = AI.startMs;
+          for (const XI of LI) XI.endMs <= II || XI.startMs >= AI.endMs || (XI.startMs > II && eI.push({
+            startMs: II,
+            endMs: XI.startMs
+          }), II = Math.max(II, XI.endMs));
+          II < AI.endMs && eI.push({
+            startMs: II,
+            endMs: AI.endMs
           })
         }
-        return yF
-      }(function(FF) {
-        const LF = [];
-        for (const yF of FF) {
-          const FF = LF.at(-1);
-          void 0 !== FF && yF.atMs - FF.endMs <= 5e3 ? FF.endMs = yF.atMs : LF.push({
-            startMs: yF.atMs,
-            endMs: yF.atMs
+        return eI
+      }(function(II) {
+        const LI = [];
+        for (const eI of II) {
+          const II = LI.at(-1);
+          void 0 !== II && eI.atMs - II.endMs <= 5e3 ? II.endMs = eI.atMs : LI.push({
+            startMs: eI.atMs,
+            endMs: eI.atMs
           })
         }
-        return LF
-      }(FF), WF([...LF, ...yF])).filter((FF => FF.endMs - FF.startMs >= 1e3))
+        return LI
+      }(II), NI([...LI, ...eI])).filter((II => II.endMs - II.startMs >= 1e3))
     }
 
-    function YF(FF) {
-      var LF, yF, EF;
-      return FF.type === DF.d.IncrementalSnapshot ? oF.has(null !== (yF = null === (EF = FF.data) || void 0 === EF ? void 0 : EF.source) && void 0 !== yF ? yF : -1) : FF.type === DF.d.Custom && (null === (LF = FF.data) || void 0 === LF ? void 0 : LF.tag) === sF
+    function gI(II) {
+      var LI, eI, AI;
+      return II.type === MI.b.IncrementalSnapshot ? xI.has(null !== (eI = null === (AI = II.data) || void 0 === AI ? void 0 : AI.source) && void 0 !== eI ? eI : -1) : II.type === MI.b.Custom && (null === (LI = II.data) || void 0 === LI ? void 0 : LI.tag) === YI
     }
-    const xF = {
-        [DF.h.MouseDown]: "mouse",
-        [DF.h.TouchStart]: "touch"
+    const PI = {
+        [MI.i.MouseDown]: "mouse",
+        [MI.i.TouchStart]: "touch"
       },
-      TF = {
-        [DF.h.MouseUp]: "mouse",
-        [DF.h.TouchEnd]: "touch",
-        [DF.h.TouchCancel]: "touch"
+      bI = {
+        [MI.i.MouseUp]: "mouse",
+        [MI.i.TouchEnd]: "touch",
+        [MI.i.TouchCancel]: "touch"
       };
 
-    function iF(FF) {
-      var LF, yF;
-      const EF = FF.data;
-      if (FF.type !== DF.d.IncrementalSnapshot || (null === EF || void 0 === EF ? void 0 : EF.source) !== DF.e.MouseInteraction) return null;
-      const VF = xF[null !== (LF = EF.type) && void 0 !== LF ? LF : -1],
-        UF = null !== VF && void 0 !== VF ? VF : TF[null !== (yF = EF.type) && void 0 !== yF ? yF : -1];
-      return void 0 === UF ? null : {
-        kind: 1 === EF.pointerType ? "touch" : UF,
-        change: void 0 === VF ? -1 : 1
+    function kI(II) {
+      var LI, eI;
+      const AI = II.data;
+      if (II.type !== MI.b.IncrementalSnapshot || (null === AI || void 0 === AI ? void 0 : AI.source) !== MI.f.MouseInteraction) return null;
+      const XI = PI[null !== (LI = AI.type) && void 0 !== LI ? LI : -1],
+        aI = null !== XI && void 0 !== XI ? XI : bI[null !== (eI = AI.type) && void 0 !== eI ? eI : -1];
+      return void 0 === aI ? null : {
+        kind: 1 === AI.pointerType ? "touch" : aI,
+        change: void 0 === XI ? -1 : 1
       }
     }
 
-    function dF(FF) {
-      var LF;
-      return FF.type === DF.d.IncrementalSnapshot && (null === (LF = FF.data) || void 0 === LF ? void 0 : LF.source) === DF.e.Scroll
+    function oI(II) {
+      var LI;
+      return II.type === MI.b.IncrementalSnapshot && (null === (LI = II.data) || void 0 === LI ? void 0 : LI.source) === MI.f.Scroll
     }
 
-    function FL(FF, LF, yF) {
-      const EF = [],
-        VF = {},
-        UF = (FF, LF) => {
-          const yF = VF[FF];
-          void 0 !== yF && (EF.push({
-            startMs: yF.sinceMs,
-            endMs: Math.min(LF, yF.sinceMs + 6e4)
-          }), delete VF[FF])
+    function IL(II, LI, eI) {
+      const AI = [],
+        XI = {},
+        aI = (II, LI) => {
+          const eI = XI[II];
+          void 0 !== eI && (AI.push({
+            startMs: eI.sinceMs,
+            endMs: Math.min(LI, eI.sinceMs + 6e4)
+          }), delete XI[II])
         };
-      let ZF = 0;
-      const pF = FF => {
-        for (; ZF < yF.length && yF[ZF].startMs <= FF; ZF++) UF("mouse", yF[ZF].startMs), UF("touch", yF[ZF].startMs)
+      let KI = 0;
+      const SI = II => {
+        for (; KI < eI.length && eI[KI].startMs <= II; KI++) aI("mouse", eI[KI].startMs), aI("touch", eI[KI].startMs)
       };
-      for (const uF of FF) {
-        const FF = LF.toEpoch(uF.timestamp);
-        pF(FF);
-        for (const LF of ["mouse", "touch"]) void 0 !== VF[LF] && FF - VF[LF].sinceMs > 6e4 && UF(LF, FF);
-        if (dF(uF)) UF("touch", FF);
+      for (const fI of II) {
+        const II = LI.toEpoch(fI.timestamp);
+        SI(II);
+        for (const LI of ["mouse", "touch"]) void 0 !== XI[LI] && II - XI[LI].sinceMs > 6e4 && aI(LI, II);
+        if (oI(fI)) aI("touch", II);
         else {
-          const LF = iF(uF),
-            yF = null === LF ? void 0 : VF[LF.kind];
-          1 === (null === LF || void 0 === LF ? void 0 : LF.change) && void 0 === yF ? VF[LF.kind] = {
+          const LI = kI(fI),
+            eI = null === LI ? void 0 : XI[LI.kind];
+          1 === (null === LI || void 0 === LI ? void 0 : LI.change) && void 0 === eI ? XI[LI.kind] = {
             count: 1,
-            sinceMs: FF
-          } : null !== LF && void 0 !== yF && (yF.count += LF.change, 0 === yF.count && UF(LF.kind, FF))
+            sinceMs: II
+          } : null !== LI && void 0 !== eI && (eI.count += LI.change, 0 === eI.count && aI(LI.kind, II))
         }
-        YF(uF) && EF.push({
-          startMs: FF,
-          endMs: FF
+        gI(fI) && AI.push({
+          startMs: II,
+          endMs: II
         })
       }
-      return pF(1 / 0), UF("mouse", 1 / 0), UF("touch", 1 / 0), EF.sort(((FF, LF) => FF.startMs - LF.startMs))
+      return SI(1 / 0), aI("mouse", 1 / 0), aI("touch", 1 / 0), AI.sort(((II, LI) => II.startMs - LI.startMs))
     }
 
-    function LL(FF, LF) {
-      const yF = [];
-      for (const ZF of FF)
-        if (ZF.type === DF.d.Custom) {
-          var EF;
-          const FF = null === (EF = ZF.data) || void 0 === EF ? void 0 : EF.tag,
-            VF = void 0 === FF ? void 0 : OF[FF];
-          void 0 !== VF && yF.push({
-            kind: VF,
-            atMs: LF.toEpoch(ZF.timestamp)
+    function LL(II, LI) {
+      const eI = [];
+      for (const KI of II)
+        if (KI.type === MI.b.Custom) {
+          var AI;
+          const II = null === (AI = KI.data) || void 0 === AI ? void 0 : AI.tag,
+            XI = void 0 === II ? void 0 : qI[II];
+          void 0 !== XI && eI.push({
+            kind: XI,
+            atMs: LI.toEpoch(KI.timestamp)
           })
-        } else if (ZF.type === DF.d.Plugin) {
-        var VF, UF;
-        const FF = ZF.data;
-        "rrweb/console@1" !== (null === FF || void 0 === FF ? void 0 : FF.plugin) || "error" !== (null === (VF = FF.payload) || void 0 === VF ? void 0 : VF.level) && "assert" !== (null === (UF = FF.payload) || void 0 === UF ? void 0 : UF.level) || yF.push({
+        } else if (KI.type === MI.b.Plugin) {
+        var XI, aI;
+        const II = KI.data;
+        "rrweb/console@1" !== (null === II || void 0 === II ? void 0 : II.plugin) || "error" !== (null === (XI = II.payload) || void 0 === XI ? void 0 : XI.level) && "assert" !== (null === (aI = II.payload) || void 0 === aI ? void 0 : aI.level) || eI.push({
           kind: "error",
-          atMs: LF.toEpoch(ZF.timestamp)
+          atMs: LI.toEpoch(KI.timestamp)
         })
       }
-      return yF
+      return eI
     }
-    const yL = 3e6;
-    class EL {
-      constructor(FF, LF) {
-        let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
-          EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : yL;
-        this.fetchUrls = FF, this.onUrls = LF, this.wallNowMs = yF, this.refreshableAfterMs = EF, this.lastRefreshWallMs = -1 / 0, this.urlsFetchedAtWallMs = void 0, this.inFlight = !1, this.timer = null, this.destroyed = !1, this.urlsFetchedAtWallMs = yF()
+    const eL = 3e6;
+    class AL {
+      constructor(II, LI) {
+        let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
+          AI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : eL;
+        this.fetchUrls = II, this.onUrls = LI, this.wallNowMs = eI, this.refreshableAfterMs = AI, this.lastRefreshWallMs = -1 / 0, this.urlsFetchedAtWallMs = void 0, this.inFlight = !1, this.timer = null, this.destroyed = !1, this.urlsFetchedAtWallMs = eI()
       }
       get refreshing() {
         return this.inFlight
@@ -635,91 +635,91 @@ export const modules = {
       request() {
         if (null === this.fetchUrls || this.destroyed || null !== this.timer || this.inFlight) return;
         if (this.wallNowMs() - this.urlsFetchedAtWallMs < this.refreshableAfterMs) return;
-        const FF = this.lastRefreshWallMs + 6e4 - this.wallNowMs();
-        FF > 0 ? this.timer = setTimeout((() => {
+        const II = this.lastRefreshWallMs + 6e4 - this.wallNowMs();
+        II > 0 ? this.timer = setTimeout((() => {
           this.timer = null, this.request()
-        }), FF) : this.start(this.fetchUrls)
+        }), II) : this.start(this.fetchUrls)
       }
       destroy() {
         this.destroyed = !0, null !== this.timer && clearTimeout(this.timer)
       }
-      start(FF) {
+      start(II) {
         this.inFlight = !0;
-        const LF = this.wallNowMs();
-        this.lastRefreshWallMs = LF;
-        let yF = !1;
-        FF().then((FF => {
-          this.destroyed || (this.urlsFetchedAtWallMs = LF, this.onUrls(FF))
-        })).catch((FF => {
-          console.error("Failed to refresh the replay's URLs.", FF), yF = !0
+        const LI = this.wallNowMs();
+        this.lastRefreshWallMs = LI;
+        let eI = !1;
+        II().then((II => {
+          this.destroyed || (this.urlsFetchedAtWallMs = LI, this.onUrls(II))
+        })).catch((II => {
+          console.error("Failed to refresh the replay's URLs.", II), eI = !0
         })).finally((() => {
-          this.inFlight = !1, yF && this.request()
+          this.inFlight = !1, eI && this.request()
         }))
       }
     }
-    class VL {
-      constructor(FF, LF) {
-        let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
-          EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : yL;
-        this.source = FF, this.description = LF, this.wallNowMs = yF, this.refreshableAfterMs = EF, this.entries = new Map, this.unavailable = new Set, this.inFlight = !1, this.failedFetches = 0, this.retryAtWallMs = -1 / 0, this.destroyed = !1
+    class XL {
+      constructor(II, LI) {
+        let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
+          AI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : eL;
+        this.source = II, this.description = LI, this.wallNowMs = eI, this.refreshableAfterMs = AI, this.entries = new Map, this.unavailable = new Set, this.inFlight = !1, this.failedFetches = 0, this.retryAtWallMs = -1 / 0, this.destroyed = !1
       }
-      reset(FF) {
+      reset(II) {
         this.entries.clear(), this.unavailable.clear(), this.failedFetches = 0, this.retryAtWallMs = -1 / 0;
-        const LF = this.wallNowMs();
-        for (const yF of FF) this.entries.set(yF.sequence, {
-          urls: yF,
-          fetchedAtWallMs: LF
+        const LI = this.wallNowMs();
+        for (const eI of II) this.entries.set(eI.sequence, {
+          urls: eI,
+          fetchedAtWallMs: LI
         })
       }
-      get(FF) {
-        const LF = this.getFresh(FF);
-        return null !== LF ? LF : null === this.source || this.unavailable.has(FF) || this.failedFetches > 0 ? "failed" : "pending"
+      get(II) {
+        const LI = this.getFresh(II);
+        return null !== LI ? LI : null === this.source || this.unavailable.has(II) || this.failedFetches > 0 ? "failed" : "pending"
       }
-      needs(FF) {
-        return null === this.getFresh(FF) && !this.unavailable.has(FF)
+      needs(II) {
+        return null === this.getFresh(II) && !this.unavailable.has(II)
       }
-      request(FF) {
+      request(II) {
         if (null === this.source || this.inFlight || this.failedFetches >= 3 || this.wallNowMs() < this.retryAtWallMs) return;
-        const LF = FF.filter((FF => this.needs(FF)));
-        LF.length > 0 && this.fetch(this.source, LF.slice(0, this.source.maxSequences))
+        const LI = II.filter((II => this.needs(II)));
+        LI.length > 0 && this.fetch(this.source, LI.slice(0, this.source.maxSequences))
       }
       destroy() {
         this.destroyed = !0
       }
-      getFresh(FF) {
-        const LF = this.entries.get(FF);
-        return void 0 === LF ? null : null === this.source || this.wallNowMs() - LF.fetchedAtWallMs < this.refreshableAfterMs ? LF.urls : null
+      getFresh(II) {
+        const LI = this.entries.get(II);
+        return void 0 === LI ? null : null === this.source || this.wallNowMs() - LI.fetchedAtWallMs < this.refreshableAfterMs ? LI.urls : null
       }
-      fetch(FF, LF) {
+      fetch(II, LI) {
         this.inFlight = !0;
-        const yF = this.wallNowMs();
-        FF.load(LF).then((FF => {
+        const eI = this.wallNowMs();
+        II.load(LI).then((II => {
           if (this.destroyed) return;
           this.failedFetches = 0;
-          const EF = new Set;
-          for (const LF of FF) this.entries.set(LF.sequence, {
-            urls: LF,
-            fetchedAtWallMs: yF
-          }), EF.add(LF.sequence);
-          for (const yF of LF) EF.has(yF) || (console.warn(`Replay sequence ${yF} has no ${this.description}.`), this.unavailable.add(yF))
-        })).catch((FF => {
-          console.error(`Failed to fetch the replay's ${this.description}.`, FF), this.failedFetches++, this.retryAtWallMs = this.wallNowMs() + 6e4
+          const AI = new Set;
+          for (const LI of II) this.entries.set(LI.sequence, {
+            urls: LI,
+            fetchedAtWallMs: eI
+          }), AI.add(LI.sequence);
+          for (const eI of LI) AI.has(eI) || (console.warn(`Replay sequence ${eI} has no ${this.description}.`), this.unavailable.add(eI))
+        })).catch((II => {
+          console.error(`Failed to fetch the replay's ${this.description}.`, II), this.failedFetches++, this.retryAtWallMs = this.wallNowMs() + 6e4
         })).finally((() => {
           this.inFlight = !1
         }))
       }
     }
-    class UL {
-      constructor(FF, LF, yF, EF) {
-        let VF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-          UF = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now,
-          ZF = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : yL;
-        this.load = LF, this.onLoaded = yF, this.onFailed = EF, this.chunks = void 0, this.urls = void 0, this.loading = 0, this.merged = ZL([]), this.hidden = [], this.destroyed = !1, this.chunks = [...FF].sort(((FF, LF) => FF.startMs - LF.startMs)).map((FF => ({
-          chunk: FF,
+    class aL {
+      constructor(II, LI, eI, AI) {
+        let XI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          aI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now,
+          KI = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : eL;
+        this.load = LI, this.onLoaded = eI, this.onFailed = AI, this.chunks = void 0, this.urls = void 0, this.loading = 0, this.merged = KL([]), this.hidden = [], this.destroyed = !1, this.chunks = [...II].sort(((II, LI) => II.startMs - LI.startMs)).map((II => ({
+          chunk: II,
           status: "idle",
           attempts: 0,
           telemetry: null
-        }))), this.urls = new VL(VF, "telemetry URLs", UF, ZF), this.urls.reset(HL(FF))
+        }))), this.urls = new XL(XI, "telemetry URLs", aI, KI), this.urls.reset(GL(II))
       }
       get telemetry() {
         return this.merged
@@ -728,149 +728,149 @@ export const modules = {
         return this.hidden
       }
       get loadedCount() {
-        return this.chunks.filter((FF => "loaded" === FF.status)).length
+        return this.chunks.filter((II => "loaded" === II.status)).length
       }
-      update(FF, LF, yF) {
+      update(II, LI, eI) {
         if (null === this.load || this.destroyed) return;
-        const EF = LF.toPosition(FF),
-          VF = LF.toTime(EF - 1e4),
-          UF = LF.toTime(EF + 6e4 * Math.max(1, yF)),
-          ZF = LF.toTime(EF + 12e4 * Math.max(1, yF)),
-          pF = this.chunks.filter((FF => "idle" === FF.status && FF.chunk.endMs >= VF && FF.chunk.startMs <= ZF)).sort(((LF, yF) => NL(FF, LF.chunk) - NL(FF, yF.chunk)));
-        this.urls.request(pF.flatMap((FF => {
-          var LF;
+        const AI = LI.toPosition(II),
+          XI = LI.toTime(AI - 1e4),
+          aI = LI.toTime(AI + 6e4 * Math.max(1, eI)),
+          KI = LI.toTime(AI + 12e4 * Math.max(1, eI)),
+          SI = this.chunks.filter((II => "idle" === II.status && II.chunk.endMs >= XI && II.chunk.startMs <= KI)).sort(((LI, eI) => uL(II, LI.chunk) - uL(II, eI.chunk)));
+        this.urls.request(SI.flatMap((II => {
+          var LI;
           let {
-            chunk: yF
-          } = FF;
-          return null !== (LF = yF.sequence) && void 0 !== LF ? LF : []
+            chunk: eI
+          } = II;
+          return null !== (LI = eI.sequence) && void 0 !== LI ? LI : []
         })));
-        for (const uF of pF) {
+        for (const fI of SI) {
           if (this.loading >= 3) return;
-          const FF = uF.chunk.startMs <= UF ? this.getUrl(uF.chunk) : null;
-          null !== FF && this.startLoad(uF, FF, this.load)
+          const II = fI.chunk.startMs <= aI ? this.getUrl(fI.chunk) : null;
+          null !== II && this.startLoad(fI, II, this.load)
         }
       }
-      replaceUrls(FF) {
-        this.urls.reset(HL(FF));
-        for (const LF of this.chunks) {
-          const yF = FF.find((FF => FF.startMs === LF.chunk.startMs && FF.endMs === LF.chunk.endMs));
-          void 0 !== yF && (LF.chunk = yF, "failed" === LF.status && (LF.status = "idle"))
+      replaceUrls(II) {
+        this.urls.reset(GL(II));
+        for (const LI of this.chunks) {
+          const eI = II.find((II => II.startMs === LI.chunk.startMs && II.endMs === LI.chunk.endMs));
+          void 0 !== eI && (LI.chunk = eI, "failed" === LI.status && (LI.status = "idle"))
         }
       }
       destroy() {
         this.destroyed = !0, this.urls.destroy()
       }
-      getUrl(FF) {
-        var LF;
-        if (void 0 === FF.sequence) return null !== (LF = FF.url) && void 0 !== LF ? LF : null;
-        const yF = this.urls.get(FF.sequence);
-        return "string" === typeof yF ? null : yF.url
+      getUrl(II) {
+        var LI;
+        if (void 0 === II.sequence) return null !== (LI = II.url) && void 0 !== LI ? LI : null;
+        const eI = this.urls.get(II.sequence);
+        return "string" === typeof eI ? null : eI.url
       }
-      startLoad(FF, LF, yF) {
-        FF.status = "loading", FF.attempts++, this.loading++, yF(LF).then((LF => {
-          this.destroyed || (FF.status = "loaded", FF.telemetry = LF, this.merge(), this.onLoaded())
-        })).catch((LF => {
-          this.destroyed || (console.error(`Failed to load replay telemetry for ${FF.chunk.startMs}-${FF.chunk.endMs}.`, LF), FF.status = FF.attempts < 2 ? "idle" : "failed", this.onFailed())
+      startLoad(II, LI, eI) {
+        II.status = "loading", II.attempts++, this.loading++, eI(LI).then((LI => {
+          this.destroyed || (II.status = "loaded", II.telemetry = LI, this.merge(), this.onLoaded())
+        })).catch((LI => {
+          this.destroyed || (console.error(`Failed to load replay telemetry for ${II.chunk.startMs}-${II.chunk.endMs}.`, LI), II.status = II.attempts < 2 ? "idle" : "failed", this.onFailed())
         })).finally((() => {
           this.loading--
         }))
       }
       merge() {
-        const FF = function(FF) {
-          const LF = [];
-          let yF = !1;
-          for (const EF of FF) {
-            const FF = LF.at(-1);
-            if (null === EF.telemetry) {
-              yF = !1;
+        const II = function(II) {
+          const LI = [];
+          let eI = !1;
+          for (const AI of II) {
+            const II = LI.at(-1);
+            if (null === AI.telemetry) {
+              eI = !1;
               continue
             }
-            const VF = pL(EF.telemetry, EF.chunk);
-            void 0 !== FF && yF && EF.chunk.startMs <= FF.endMs + 1e3 ? (FF.telemetry.push(VF), FF.endMs = EF.chunk.endMs) : (LF.push({
-              telemetry: [VF],
-              endMs: EF.chunk.endMs
-            }), yF = !0)
+            const XI = SL(AI.telemetry, AI.chunk);
+            void 0 !== II && eI && AI.chunk.startMs <= II.endMs + 1e3 ? (II.telemetry.push(XI), II.endMs = AI.chunk.endMs) : (LI.push({
+              telemetry: [XI],
+              endMs: AI.chunk.endMs
+            }), eI = !0)
           }
-          return LF.map((FF => ({
-            telemetry: uL(ZL(FF.telemetry), FF.endMs),
-            endMs: FF.endMs
+          return LI.map((II => ({
+            telemetry: fL(KL(II.telemetry), II.endMs),
+            endMs: II.endMs
           })))
         }(this.chunks);
-        this.merged = ZL(FF.map((FF => FF.telemetry))), this.hidden = FF.flatMap((FF => function(FF, LF) {
-          const yF = [];
-          let EF = null;
+        this.merged = KL(II.map((II => II.telemetry))), this.hidden = II.flatMap((II => function(II, LI) {
+          const eI = [];
+          let AI = null;
           for (const {
-              atMs: VF,
-              event: UF
+              atMs: XI,
+              event: aI
             }
-            of FF.events) "hidden" === UF && null === EF ? EF = VF : "visible" === UF && null !== EF && (yF.push({
-            startMs: EF,
-            endMs: VF
-          }), EF = null);
-          return null !== EF && yF.push({
-            startMs: EF,
-            endMs: LF
-          }), WF(yF)
-        }(FF.telemetry, FF.endMs)))
+            of II.events) "hidden" === aI && null === AI ? AI = XI : "visible" === aI && null !== AI && (eI.push({
+            startMs: AI,
+            endMs: XI
+          }), AI = null);
+          return null !== AI && eI.push({
+            startMs: AI,
+            endMs: LI
+          }), NI(eI)
+        }(II.telemetry, II.endMs)))
       }
     }
 
-    function ZL(FF) {
+    function KL(II) {
       return {
-        inputRecorded: FF.some((FF => FF.keys.length > 0)),
-        frames: FF.flatMap((FF => FF.frames)),
-        states: FF.flatMap((FF => FF.states)),
-        events: FF.flatMap((FF => FF.events)),
-        actions: FF.flatMap((FF => FF.actions)),
-        keys: FF.flatMap((FF => FF.keys))
+        inputRecorded: II.some((II => II.keys.length > 0)),
+        frames: II.flatMap((II => II.frames)),
+        states: II.flatMap((II => II.states)),
+        events: II.flatMap((II => II.events)),
+        actions: II.flatMap((II => II.actions)),
+        keys: II.flatMap((II => II.keys))
       }
     }
 
-    function pL(FF, LF) {
+    function SL(II, LI) {
       const {
-        actions: yF
-      } = FF;
-      return !FF.inputRecorded || yF.length > 0 && yF[0].atMs <= LF.startMs + 1 ? FF : {
-        ...FF,
+        actions: eI
+      } = II;
+      return !II.inputRecorded || eI.length > 0 && eI[0].atMs <= LI.startMs + 1 ? II : {
+        ...II,
         actions: [{
-          atMs: LF.startMs,
+          atMs: LI.startMs,
           bits: 0
-        }, ...yF]
+        }, ...eI]
       }
     }
 
-    function uL(FF, LF) {
-      const yF = FF.actions.at(-1);
-      return void 0 === yF || 0 === yF.bits ? FF : {
-        ...FF,
-        actions: [...FF.actions, {
-          atMs: LF,
+    function fL(II, LI) {
+      const eI = II.actions.at(-1);
+      return void 0 === eI || 0 === eI.bits ? II : {
+        ...II,
+        actions: [...II.actions, {
+          atMs: LI,
           bits: 0
         }]
       }
     }
 
-    function HL(FF) {
-      return FF.flatMap((FF => {
+    function GL(II) {
+      return II.flatMap((II => {
         let {
-          sequence: LF,
-          url: yF
-        } = FF;
-        return void 0 === LF || void 0 === yF ? [] : [{
-          sequence: LF,
-          url: yF
+          sequence: LI,
+          url: eI
+        } = II;
+        return void 0 === LI || void 0 === eI ? [] : [{
+          sequence: LI,
+          url: eI
         }]
       }))
     }
 
-    function NL(FF, LF) {
-      return FF < LF.startMs ? LF.startMs - FF : FF > LF.endMs ? 2 * (FF - LF.endMs) : 0
+    function uL(II, LI) {
+      return II < LI.startMs ? LI.startMs - II : II > LI.endMs ? 2 * (II - LI.endMs) : 0
     }
-    class rL {
-      constructor(FF, LF, yF, EF) {
-        this.data = FF, this.domClock = LF, this.timeline = yF, this.options = EF, this.telemetry = void 0, this.activity = null, this.markerList = [], this.inactiveRangeList = [], this.videoGapRanges = [], this.telemetry = new UL(FF.telemetryChunks, EF.loadTelemetryChunk, (() => {
+    class yL {
+      constructor(II, LI, eI, AI) {
+        this.data = II, this.domClock = LI, this.timeline = eI, this.options = AI, this.telemetry = void 0, this.activity = null, this.markerList = [], this.inactiveRangeList = [], this.videoGapRanges = [], this.telemetry = new aL(II.telemetryChunks, AI.loadTelemetryChunk, (() => {
           this.rebuild()
-        }), EF.onTelemetryFailed, EF.telemetryUrls), this.rebuild()
+        }), AI.onTelemetryFailed, AI.telemetryUrls), this.rebuild()
       }
       get markers() {
         return this.markerList
@@ -890,263 +890,263 @@ export const modules = {
       get telemetryChunksLoaded() {
         return this.telemetry.loadedCount
       }
-      update(FF, LF) {
-        this.telemetry.update(FF, this.timeline, LF)
+      update(II, LI) {
+        this.telemetry.update(II, this.timeline, LI)
       }
-      replaceTelemetryUrls(FF) {
-        this.telemetry.replaceUrls(FF)
+      replaceTelemetryUrls(II) {
+        this.telemetry.replaceUrls(II)
       }
       destroy() {
         this.telemetry.destroy()
       }
-      isHiddenAt(FF) {
-        return this.telemetry.hiddenRanges.some(AL(FF))
+      isHiddenAt(II) {
+        return this.telemetry.hiddenRanges.some(TL(II))
       }
-      isVideoGapAt(FF) {
-        return this.videoGapRanges.some(AL(FF))
+      isVideoGapAt(II) {
+        return this.videoGapRanges.some(TL(II))
       }
       rebuild() {
-        const FF = this.telemetry.telemetry,
-          LF = this.telemetry.hiddenRanges;
-        var yF, EF;
-        this.videoGapRanges = jF(FF.frames, this.data.videoSegments, LF), null !== this.activity && (yF = this.activity.hidden, EF = LF, yF.length === EF.length && yF.every(((FF, LF) => FF.startMs === EF[LF].startMs && FF.endMs === EF[LF].endMs))) || (this.activity = {
-          hidden: LF,
-          AA: FL(this.data.domEvents, this.domClock, LF)
-        }), this.inactiveRangeList = function(FF, LF, yF, EF) {
-          const VF = [...LF];
-          if (FF.length > 0) {
-            let LF = yF.startMs;
-            for (const UF of [...FF, {
-                startMs: yF.endMs,
-                endMs: yF.endMs
+        const II = this.telemetry.telemetry,
+          LI = this.telemetry.hiddenRanges;
+        var eI, AI;
+        this.videoGapRanges = tI(II.frames, this.data.videoSegments, LI), null !== this.activity && (eI = this.activity.hidden, AI = LI, eI.length === AI.length && eI.every(((II, LI) => II.startMs === AI[LI].startMs && II.endMs === AI[LI].endMs))) || (this.activity = {
+          hidden: LI,
+          cT: IL(this.data.domEvents, this.domClock, LI)
+        }), this.inactiveRangeList = function(II, LI, eI, AI) {
+          const XI = [...LI];
+          if (II.length > 0) {
+            let LI = eI.startMs;
+            for (const aI of [...II, {
+                startMs: eI.endMs,
+                endMs: eI.endMs
               }]) {
-              const FF = UF.startMs - 1e3;
-              FF - LF >= EF && VF.push({
-                startMs: LF,
-                endMs: FF
-              }), LF = Math.max(LF, UF.endMs)
+              const II = aI.startMs - 1e3;
+              II - LI >= AI && XI.push({
+                startMs: LI,
+                endMs: II
+              }), LI = Math.max(LI, aI.endMs)
             }
           }
-          return WF(VF).filter((FF => FF.endMs - FF.startMs >= EF))
-        }(this.activity.AA, LF, this.timeline, this.options.inactivityThresholdMs), this.markerList = function(FF) {
+          return NI(XI).filter((II => II.endMs - II.startMs >= AI))
+        }(this.activity.cT, LI, this.timeline, this.options.inactivityThresholdMs), this.markerList = function(II) {
           const {
-            timeline: LF
-          } = FF;
-          return [...LL(FF.domEvents, FF.domClock), ...FF.telemetry.events.filter((FF => {
+            timeline: LI
+          } = II;
+          return [...LL(II.domEvents, II.domClock), ...II.telemetry.events.filter((II => {
             let {
-              event: LF
-            } = FF;
-            return "contextLost" === LF
-          })).map((FF => {
+              event: LI
+            } = II;
+            return "contextLost" === LI
+          })).map((II => {
             let {
-              atMs: LF
-            } = FF;
+              atMs: LI
+            } = II;
             return {
               kind: "graphicsCrash",
-              atMs: LF
+              atMs: LI
             }
-          })), ...FF.hidden.map((FF => ({
+          })), ...II.hidden.map((II => ({
             kind: "hidden",
-            atMs: FF.startMs,
-            endMs: FF.endMs
-          }))), ...FF.extraMarkers].filter((FF => FF.atMs >= LF.startMs && FF.atMs <= LF.endMs && (LF.contains(FF.atMs) || LF.contains(FF.atMs - 1)))).sort(((FF, LF) => FF.atMs - LF.atMs))
+            atMs: II.startMs,
+            endMs: II.endMs
+          }))), ...II.extraMarkers].filter((II => II.atMs >= LI.startMs && II.atMs <= LI.endMs && (LI.contains(II.atMs) || LI.contains(II.atMs - 1)))).sort(((II, LI) => II.atMs - LI.atMs))
         }({
           domEvents: this.data.domEvents,
           domClock: this.domClock,
-          telemetry: FF,
+          telemetry: II,
           extraMarkers: this.data.markers,
-          hidden: LF,
+          hidden: LI,
           timeline: this.timeline
         })
       }
     }
 
-    function AL(FF) {
-      return LF => FF >= LF.startMs && FF < LF.endMs
+    function TL(II) {
+      return LI => II >= LI.startMs && II < LI.endMs
     }
-    class CL {
+    class HL {
       constructor() {
         this.addedAt = new Map, this.settleQueued = !1, this.plugin = {
-          handler: (FF, LF, yF) => {
+          handler: (II, LI, eI) => {
             let {
-              replayer: EF
-            } = yF;
-            this.record(FF), LF && !this.settleQueued && (this.settleQueued = !0, queueMicrotask((() => {
-              this.settleQueued = !1, this.settle(EF)
+              replayer: AI
+            } = eI;
+            this.record(II), LI && !this.settleQueued && (this.settleQueued = !0, queueMicrotask((() => {
+              this.settleQueued = !1, this.settle(AI)
             })))
           }
         }
       }
-      settle(FF) {
-        const LF = FF.iframe.contentDocument;
-        if (null === LF || void 0 === LF || !LF.documentElement.classList.contains("rrweb-paused")) return;
-        const yF = FF.getMetaData().startTime + FF.getCurrentTime();
-        ! function(FF, LF, yF, EF) {
-          for (const VF of FF) {
-            const FF = VF.effect,
-              UF = yF.get(LF.getId(FF.target)),
-              ZF = void 0 === UF ? 1 / 0 : EF - UF,
-              pF = Math.min(Math.max(ZF, Number(VF.currentTime)), Number(FF.getComputedTiming().endTime));
-            Number.isFinite(pF) && (VF.currentTime = pF)
+      settle(II) {
+        const LI = II.iframe.contentDocument;
+        if (null === LI || void 0 === LI || !LI.documentElement.classList.contains("rrweb-paused")) return;
+        const eI = II.getMetaData().startTime + II.getCurrentTime();
+        ! function(II, LI, eI, AI) {
+          for (const XI of II) {
+            const II = XI.effect,
+              aI = eI.get(LI.getId(II.target)),
+              KI = void 0 === aI ? 1 / 0 : AI - aI,
+              SI = Math.min(Math.max(KI, Number(XI.currentTime)), Number(II.getComputedTiming().endTime));
+            Number.isFinite(SI) && (XI.currentTime = SI)
           }
-        }(LF.getAnimations(), FF.getMirror(), this.addedAt, yF)
+        }(LI.getAnimations(), II.getMirror(), this.addedAt, eI)
       }
-      record(FF) {
-        if (FF.type === DF.d.FullSnapshot) this.addedAt.clear();
-        else if (FF.type === DF.d.IncrementalSnapshot && FF.data.source === DF.e.Mutation) {
+      record(II) {
+        if (II.type === MI.b.FullSnapshot) this.addedAt.clear();
+        else if (II.type === MI.b.IncrementalSnapshot && II.data.source === MI.f.Mutation) {
           for (const {
-              id: LF
+              id: LI
             }
-            of FF.data.removes) this.addedAt.delete(LF);
+            of II.data.removes) this.addedAt.delete(LI);
           for (const {
-              node: LF
+              node: LI
             }
-            of FF.data.adds) this.addedAt.set(LF.id, FF.timestamp)
+            of II.data.adds) this.addedAt.set(LI.id, II.timestamp)
         }
       }
     }
-    const JL = new Set(["src", "href", "xlink:href", "poster", "data", "background", "lowsrc", "dynsrc", "manifest", "icon", "action", "formaction", "ping", "codebase", "archive", "longdesc", "rr_src", "rr_dataurl"]),
-      GL = new Set(["srcset", "imagesrcset"]),
-      eL = new Set(["to", "from", "by", "values"]),
-      bL = new Set(["srcdoc", "http-equiv", "attributionsrc"]),
-      vL = /url\(\s*(?:"([^"]*)"|'([^']*)'|([^"')\s]*))\s*\)|@import\s*(?:"([^"]*)"|'([^']*)')|"\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^"]*)"|'\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^']*)'/gi,
-      QL = /url\(|@import|image-set|\\|["']\s*(?:[a-z][a-z\d+.-]*:|\/\/)/i,
-      ML = /\\(?:([\da-f]{1,6})\s?|(.))/gis,
-      wL = /url\(|@import(?!\s*"")|\/\\|\\[/\\]/i,
-      aL = /^(?:[a-z][a-z\d+.-]*:|\/\/|\\\\)/i,
-      RL = /^data:image\/(?!svg)/i,
-      qL = "about:invalid";
+    const vL = new Set(["src", "href", "xlink:href", "poster", "data", "background", "lowsrc", "dynsrc", "manifest", "icon", "action", "formaction", "ping", "codebase", "archive", "longdesc", "rr_src", "rr_dataurl"]),
+      cL = new Set(["srcset", "imagesrcset"]),
+      JL = new Set(["to", "from", "by", "values"]),
+      BL = new Set(["srcdoc", "http-equiv", "attributionsrc"]),
+      hL = /url\(\s*(?:"([^"]*)"|'([^']*)'|([^"')\s]*))\s*\)|@import\s*(?:"([^"]*)"|'([^']*)')|"\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^"]*)"|'\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^']*)'/gi,
+      pL = /url\(|@import|image-set|\\|["']\s*(?:[a-z][a-z\d+.-]*:|\/\/)/i,
+      zL = /\\(?:([\da-f]{1,6})\s?|(.))/gis,
+      dL = /url\(|@import(?!\s*"")|\/\\|\\[/\\]/i,
+      CL = /^(?:[a-z][a-z\d+.-]*:|\/\/|\\\\)/i,
+      wL = /^data:image\/(?!svg)/i,
+      mL = "about:invalid";
 
-    function gL(FF, LF) {
+    function UL(II, LI) {
       let {
-        hosts: yF
-      } = LF, EF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const VF = FF.trim();
-      if (/[\\\u0000-\u001f]/.test(VF)) return !1;
-      if (!aL.test(VF)) return !0;
-      let UF;
+        hosts: eI
+      } = LI, AI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const XI = II.trim();
+      if (/[\\\u0000-\u001f]/.test(XI)) return !1;
+      if (!CL.test(XI)) return !0;
+      let aI;
       try {
-        UF = new URL(VF.startsWith("//") ? `https:${VF}` : VF)
+        aI = new URL(XI.startsWith("//") ? `https:${XI}` : XI)
       } catch {
         return !1
       }
-      return "data:" === UF.protocol ? EF ? "text/css" !== VF.slice(5).split(/[,;]/)[0].trim().toLowerCase() : RL.test(VF) : "blob:" === UF.protocol || ("http:" === UF.protocol || "https:" === UF.protocol) && yF.some((FF => UF.hostname === FF || UF.hostname.endsWith(`.${FF}`)))
+      return "data:" === aI.protocol ? AI ? "text/css" !== XI.slice(5).split(/[,;]/)[0].trim().toLowerCase() : wL.test(XI) : "blob:" === aI.protocol || ("http:" === aI.protocol || "https:" === aI.protocol) && eI.some((II => aI.hostname === II || aI.hostname.endsWith(`.${II}`)))
     }
 
-    function fL(FF, LF) {
-      return FF.replace(vL, (function(FF) {
-        for (var yF = arguments.length, EF = new Array(yF > 1 ? yF - 1 : 0), VF = 1; VF < yF; VF++) EF[VF - 1] = arguments[VF];
-        if (gL(EF.slice(0, 7).find((FF => "string" === typeof FF)), LF, !0)) return FF;
-        const UF = FF.slice(0, 4).toLowerCase();
-        return "url(" === UF ? `url("${qL}")` : "@imp" === UF ? `@import "${qL}"` : `"${qL}"`
+    function sL(II, LI) {
+      return II.replace(hL, (function(II) {
+        for (var eI = arguments.length, AI = new Array(eI > 1 ? eI - 1 : 0), XI = 1; XI < eI; XI++) AI[XI - 1] = arguments[XI];
+        if (UL(AI.slice(0, 7).find((II => "string" === typeof II)), LI, !0)) return II;
+        const aI = II.slice(0, 4).toLowerCase();
+        return "url(" === aI ? `url("${mL}")` : "@imp" === aI ? `@import "${mL}"` : `"${mL}"`
       }))
     }
 
-    function tL(FF) {
-      return wL.test(FF.replace(vL, '""'))
+    function WL(II) {
+      return dL.test(II.replace(hL, '""'))
     }
 
-    function XL(FF) {
-      let LF = "between";
-      for (let yF = 0; yF < FF.length; yF++) {
-        const EF = FF[yF];
-        if ("/" === EF && "*" === FF[yF + 1]) {
-          if (yF = FF.indexOf("*/", yF + 2), -1 === yF) return "open";
-          yF++, LF = "between"
-        } else if ('"' === EF || "'" === EF) {
-          for (yF++; yF < FF.length && FF[yF] !== EF && !/[\n\r\f]/.test(FF[yF]); yF++) "\\" === FF[yF] && yF++;
-          if (yF >= FF.length) return "open";
-          LF = "token"
-        } else "\\" === EF ? (yF++, LF = "token") : ";" === EF || "{" === EF || "}" === EF ? LF = "between" : /\s/.test(EF) || (LF = "token")
+    function FL(II) {
+      let LI = "between";
+      for (let eI = 0; eI < II.length; eI++) {
+        const AI = II[eI];
+        if ("/" === AI && "*" === II[eI + 1]) {
+          if (eI = II.indexOf("*/", eI + 2), -1 === eI) return "open";
+          eI++, LI = "between"
+        } else if ('"' === AI || "'" === AI) {
+          for (eI++; eI < II.length && II[eI] !== AI && !/[\n\r\f]/.test(II[eI]); eI++) "\\" === II[eI] && eI++;
+          if (eI >= II.length) return "open";
+          LI = "token"
+        } else "\\" === AI ? (eI++, LI = "token") : ";" === AI || "{" === AI || "}" === AI ? LI = "between" : /\s/.test(AI) || (LI = "token")
       }
-      return LF
+      return LI
     }
 
-    function kL(FF, LF) {
-      const yF = fL(FF, LF);
-      if (tL(yF) || "open" === XL(yF)) return "";
-      if (!yF.includes("\\")) return yF;
-      const EF = function(FF) {
-        return FF.replace(ML, ((FF, LF, yF) => void 0 !== LF ? String.fromCodePoint(Math.min(parseInt(LF, 16), 1114111)) : null !== yF && void 0 !== yF ? yF : ""))
-      }(yF);
-      return fL(EF, LF) !== EF || tL(EF) ? "" : yF
+    function lL(II, LI) {
+      const eI = sL(II, LI);
+      if (WL(eI) || "open" === FL(eI)) return "";
+      if (!eI.includes("\\")) return eI;
+      const AI = function(II) {
+        return II.replace(zL, ((II, LI, eI) => void 0 !== LI ? String.fromCodePoint(Math.min(parseInt(LI, 16), 1114111)) : null !== eI && void 0 !== eI ? eI : ""))
+      }(eI);
+      return sL(AI, LI) !== AI || WL(AI) ? "" : eI
     }
 
-    function PL(FF, LF) {
-      const yF = QL.test(FF) ? kL(FF, LF) : FF;
-      return yF.split("/* rr_split */").every((FF => "between" === XL(FF))) ? yF : ""
+    function nL(II, LI) {
+      const eI = pL.test(II) ? lL(II, LI) : II;
+      return eI.split("/* rr_split */").every((II => "between" === FL(II))) ? eI : ""
     }
 
-    function nL(FF, LF, yF) {
-      if ("string" === typeof LF) {
-        const EF = FF.toLowerCase();
-        if (bL.has(EF)) return null;
-        if (GL.has(EF)) return function(FF, LF) {
-          return FF.split(",").every((FF => {
-            const yF = FF.trim().split(/\s+/)[0];
-            return void 0 === yF || "" === yF || gL(yF, LF)
+    function DL(II, LI, eI) {
+      if ("string" === typeof LI) {
+        const AI = II.toLowerCase();
+        if (BL.has(AI)) return null;
+        if (cL.has(AI)) return function(II, LI) {
+          return II.split(",").every((II => {
+            const eI = II.trim().split(/\s+/)[0];
+            return void 0 === eI || "" === eI || UL(eI, LI)
           }))
-        }(LF, yF) ? LF : null;
-        if (eL.has(EF)) {
-          return LF.split(";").every((FF => gL(FF, yF))) ? nL("", LF, yF) : null
+        }(LI, eI) ? LI : null;
+        if (JL.has(AI)) {
+          return LI.split(";").every((II => UL(II, eI))) ? DL("", LI, eI) : null
         }
-        return JL.has(EF) ? gL(LF, yF) ? LF : null : "_csstext" === EF ? PL(LF, yF) : QL.test(LF) ? kL(LF, yF) : LF
+        return vL.has(AI) ? UL(LI, eI) ? LI : null : "_csstext" === AI ? nL(LI, eI) : pL.test(LI) ? lL(LI, eI) : LI
       }
-      if (Array.isArray(LF)) return LF.map((FF => nL("", FF, yF)));
-      if (null !== LF && "object" === typeof LF) {
-        const EF = "style" === FF.toLowerCase(),
-          VF = {};
-        for (const [FF, ZF] of Object.entries(LF)) VF[FF] = nL(EF ? "" : FF, ZF, yF);
+      if (Array.isArray(LI)) return LI.map((II => DL("", II, eI)));
+      if (null !== LI && "object" === typeof LI) {
+        const AI = "style" === II.toLowerCase(),
+          XI = {};
+        for (const [II, KI] of Object.entries(LI)) XI[II] = DL(AI ? "" : II, KI, eI);
         const {
-          id: UF
-        } = VF;
-        if ("number" === typeof UF && yF.styleTextIds.has(UF))
-          for (const FF of ["textContent", "value"]) {
-            const LF = VF[FF];
-            "string" === typeof LF && (VF[FF] = PL(LF, yF))
+          id: aI
+        } = XI;
+        if ("number" === typeof aI && eI.styleTextIds.has(aI))
+          for (const II of ["textContent", "value"]) {
+            const LI = XI[II];
+            "string" === typeof LI && (XI[II] = nL(LI, eI))
           }
-        return VF
+        return XI
       }
-      return LF
+      return LI
     }
 
-    function IL(FF, LF) {
-      const yF = (FF, EF) => {
-        if (null === FF || "object" !== typeof FF) return;
-        const VF = FF;
-        if (LF(VF, EF), Array.isArray(VF.childNodes))
-          for (const LF of VF.childNodes) yF(LF, VF.id)
+    function OL(II, LI) {
+      const eI = (II, AI) => {
+        if (null === II || "object" !== typeof II) return;
+        const XI = II;
+        if (LI(XI, AI), Array.isArray(XI.childNodes))
+          for (const LI of XI.childNodes) eI(LI, XI.id)
       };
-      for (const EF of FF) {
-        const FF = EF.data;
-        if (EF.type === DF.d.FullSnapshot) yF(null === FF || void 0 === FF ? void 0 : FF.node, null);
-        else if (EF.type === DF.d.IncrementalSnapshot && Array.isArray(null === FF || void 0 === FF ? void 0 : FF.adds))
-          for (const LF of FF.adds) yF(null === LF || void 0 === LF ? void 0 : LF.node, null === LF || void 0 === LF ? void 0 : LF.parentId)
+      for (const AI of II) {
+        const II = AI.data;
+        if (AI.type === MI.b.FullSnapshot) eI(null === II || void 0 === II ? void 0 : II.node, null);
+        else if (AI.type === MI.b.IncrementalSnapshot && Array.isArray(null === II || void 0 === II ? void 0 : II.adds))
+          for (const LI of II.adds) eI(null === LI || void 0 === LI ? void 0 : LI.node, null === LI || void 0 === LI ? void 0 : LI.parentId)
       }
     }
 
-    function DL(FF) {
-      const LF = new Set,
-        yF = [];
-      IL(FF, ((FF, EF) => {
+    function ML(II) {
+      const LI = new Set,
+        eI = [];
+      OL(II, ((II, AI) => {
         let {
-          id: VF,
-          tagName: UF
-        } = FF;
-        "number" === typeof VF && ("string" === typeof UF && "style" === UF.toLowerCase() && LF.add(VF), yF.push({
-          id: VF,
-          parentId: EF
+          id: XI,
+          tagName: aI
+        } = II;
+        "number" === typeof XI && ("string" === typeof aI && "style" === aI.toLowerCase() && LI.add(XI), eI.push({
+          id: XI,
+          parentId: AI
         }))
       }));
-      const EF = new Set;
+      const AI = new Set;
       for (const {
-          id: VF,
-          parentId: UF
+          id: XI,
+          parentId: aI
         }
-        of yF) "number" === typeof UF && LF.has(UF) && EF.add(VF);
-      return EF
+        of eI) "number" === typeof aI && LI.has(aI) && AI.add(XI);
+      return AI
     }
-    const WL = {
+    const NL = {
         coarse: {
           pointer: "coarse",
           "any-pointer": "coarse",
@@ -1160,133 +1160,133 @@ export const modules = {
           "any-hover": "hover"
         }
       },
-      KL = {
+      ZL = {
         pointer: ["none", "coarse", "fine"],
         "any-pointer": ["none", "coarse", "fine"],
         hover: ["none", "hover"],
         "any-hover": ["none", "hover"]
       },
-      cL = "(min-width: 0px)",
-      mL = "(not (min-width: 0px))",
-      hL = /@media\b[^{;]*/gi,
-      zL = /\(\s*((?:any-)?(?:pointer|hover))\s*(?::\s*([a-z]+)\s*)?\)/gi,
-      BL = /([{;]\s*)(mask-clip\s*:\s*([^;}]*\btext\b[^;}]*))/gi,
-      oL = new Set(["_cssText", "rule", "replace", "replaceSync"]);
+      jL = "(min-width: 0px)",
+      QL = "(not (min-width: 0px))",
+      iL = /@media\b[^{;]*/gi,
+      VL = /\(\s*((?:any-)?(?:pointer|hover))\s*(?::\s*([a-z]+)\s*)?\)/gi,
+      EL = /([{;]\s*)(mask-clip\s*:\s*([^;}]*\btext\b[^;}]*))/gi,
+      xL = new Set(["_cssText", "rule", "replace", "replaceSync"]);
 
-    function sL(FF) {
-      const LF = FF.attributes,
-        yF = null === LF || void 0 === LF ? void 0 : LF.rel,
-        EF = null === LF || void 0 === LF ? void 0 : LF.href;
-      return "link" === FF.tagName && "string" === typeof yF && yF.toLowerCase().split(/\s+/).includes("stylesheet") && "string" === typeof EF ? EF : null
+    function YL(II) {
+      const LI = II.attributes,
+        eI = null === LI || void 0 === LI ? void 0 : LI.rel,
+        AI = null === LI || void 0 === LI ? void 0 : LI.href;
+      return "link" === II.tagName && "string" === typeof eI && eI.toLowerCase().split(/\s+/).includes("stylesheet") && "string" === typeof AI ? AI : null
     }
 
-    function SL(FF) {
-      const LF = new Map;
-      IL(FF, (FF => {
-        const yF = sL(FF);
-        null !== yF && LF.set(FF.id, yF)
+    function rL(II) {
+      const LI = new Map;
+      OL(II, (II => {
+        const eI = YL(II);
+        null !== eI && LI.set(II.id, eI)
       }));
-      const yF = new Map;
-      for (const VF of FF) {
-        const FF = VF.data;
-        if (VF.type === DF.d.IncrementalSnapshot && (null === FF || void 0 === FF ? void 0 : FF.source) === DF.e.Mutation)
-          for (const VF of null !== (EF = FF.attributes) && void 0 !== EF ? EF : []) {
-            var EF;
-            const FF = VF.attributes._cssText,
-              UF = LF.get(VF.id);
-            "string" !== typeof FF || void 0 === UF || yF.has(UF) || yF.set(UF, FF)
+      const eI = new Map;
+      for (const XI of II) {
+        const II = XI.data;
+        if (XI.type === MI.b.IncrementalSnapshot && (null === II || void 0 === II ? void 0 : II.source) === MI.f.Mutation)
+          for (const XI of null !== (AI = II.attributes) && void 0 !== AI ? AI : []) {
+            var AI;
+            const II = XI.attributes._cssText,
+              aI = LI.get(XI.id);
+            "string" !== typeof II || void 0 === aI || eI.has(aI) || eI.set(aI, II)
           }
       }
-      return yF
+      return eI
     }
 
-    function lL(FF, LF, yF) {
-      var EF;
-      if ("string" === typeof FF) {
-        if (!LF) return FF;
-        const EF = function(FF) {
-          return FF.replace(BL, "$1-webkit-mask-clip: $3; $2")
-        }(FF);
-        return null === yF.pointer ? EF : function(FF, LF) {
-          return FF.replace(hL, (FF => FF.replace(zL, ((FF, yF, EF) => {
-            const VF = yF.toLowerCase(),
-              UF = WL[LF][VF];
-            if (void 0 === EF) return "none" === UF ? mL : cL;
-            const ZF = EF.toLowerCase();
-            return KL[VF].includes(ZF) ? ZF === UF ? cL : mL : FF
+    function RL(II, LI, eI) {
+      var AI;
+      if ("string" === typeof II) {
+        if (!LI) return II;
+        const AI = function(II) {
+          return II.replace(EL, "$1-webkit-mask-clip: $3; $2")
+        }(II);
+        return null === eI.pointer ? AI : function(II, LI) {
+          return II.replace(iL, (II => II.replace(VL, ((II, eI, AI) => {
+            const XI = eI.toLowerCase(),
+              aI = NL[LI][XI];
+            if (void 0 === AI) return "none" === aI ? QL : jL;
+            const KI = AI.toLowerCase();
+            return ZL[XI].includes(KI) ? KI === aI ? jL : QL : II
           }))))
-        }(EF, yF.pointer)
+        }(AI, eI.pointer)
       }
-      if (Array.isArray(FF)) {
-        let LF = !1;
-        const EF = FF.map((FF => {
-          const EF = lL(FF, !1, yF);
-          return LF ||= EF !== FF, EF
+      if (Array.isArray(II)) {
+        let LI = !1;
+        const AI = II.map((II => {
+          const AI = RL(II, !1, eI);
+          return LI ||= AI !== II, AI
         }));
-        return LF ? EF : FF
+        return LI ? AI : II
       }
-      if (null === FF || "object" !== typeof FF) return FF;
-      const VF = function(FF, LF) {
-          const yF = FF.attributes,
-            EF = sL(FF),
-            VF = null !== EF && void 0 === (null === yF || void 0 === yF ? void 0 : yF._cssText) ? LF.sheets.get(EF) : void 0;
-          return void 0 === VF ? FF : {
-            ...FF,
+      if (null === II || "object" !== typeof II) return II;
+      const XI = function(II, LI) {
+          const eI = II.attributes,
+            AI = YL(II),
+            XI = null !== AI && void 0 === (null === eI || void 0 === eI ? void 0 : eI._cssText) ? LI.sheets.get(AI) : void 0;
+          return void 0 === XI ? II : {
+            ...II,
             attributes: {
-              ...yF,
-              _cssText: VF
+              ...eI,
+              _cssText: XI
             }
           }
-        }(FF, yF),
+        }(II, eI),
         {
-          id: UF
-        } = VF,
-        ZF = "number" === typeof UF && yF.styleTextIds.has(UF);
-      let pF = null;
-      for (const [uF, HF] of Object.entries(VF)) {
-        const FF = lL(HF, oL.has(uF) || ZF && ("textContent" === uF || "value" === uF), yF);
-        FF !== HF && (pF ??= {
-          ...VF
-        }, pF[uF] = FF)
+          id: aI
+        } = XI,
+        KI = "number" === typeof aI && eI.styleTextIds.has(aI);
+      let SI = null;
+      for (const [fI, GI] of Object.entries(XI)) {
+        const II = RL(GI, xL.has(fI) || KI && ("textContent" === fI || "value" === fI), eI);
+        II !== GI && (SI ??= {
+          ...XI
+        }, SI[fI] = II)
       }
-      return null !== (EF = pF) && void 0 !== EF ? EF : VF
+      return null !== (AI = SI) && void 0 !== AI ? AI : XI
     }
-    const OL = "brv-styles",
-      jL = [".brv-video-layer { position: absolute !important; margin: 0 !important; padding: 0 !important; border: 0 !important; }", ".brv-video-layer { overflow: hidden !important; pointer-events: none !important; background: none !important; transform: none !important; }", ".brv-video { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-video { object-fit: fill !important; visibility: hidden !important; }", ".brv-video.brv-video-shown { visibility: visible !important; }", ".brv-still { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-still { object-fit: fill !important; visibility: hidden !important; max-width: none !important; }", ".brv-still.brv-still-shown { visibility: visible !important; }"],
-      YL = `\n.brv-player {\n\t--brv-bg: #22283b;\n\t--brv-panel: #2b3249;\n\t--brv-text: #f2f2f2;\n\t--brv-muted: #a4a4a4;\n\t--brv-accent: #ffb914;\n\t--brv-track: #3c4b68;\n\t--brv-fps: #1dd06d;\n\t--brv-low-fps: #e34f4f;\n\t--brv-inactive: rgba(164, 164, 164, 0.18);\n\t--brv-video-gap: rgba(10, 12, 20, 0.62);\n\t--brv-marker-error: #fc6464;\n\t--brv-marker-death: #6ec1ff;\n\t--brv-marker-note: #fcd373;\n\t--brv-key-press: #a4a4a4;\n\t--brv-key-unbound: #ff5a5a;\n\tdisplay: flex;\n\tflex-direction: column;\n\tmin-height: 0;\n\tbackground: var(--brv-bg);\n\tcolor: var(--brv-text);\n\tfont: inherit;\n\toutline: none;\n\tuser-select: none;\n}\n.brv-player:focus-visible { box-shadow: inset 0 0 0 2px var(--brv-accent); }\n.brv-player:fullscreen { width: 100%; height: 100%; }\n.brv-viewport { position: relative; flex: 1 1 auto; min-height: 12rem; overflow: hidden; background: #000; cursor: pointer; }\n.brv-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }\n.brv-stage .replayer-wrapper { position: relative; }\n.brv-stage .replayer-wrapper > iframe { position: relative; z-index: 1; display: block; border: 0; background: transparent; color-scheme: normal; pointer-events: none; }\n.brv-stage .replayer-mouse { position: absolute; z-index: 2; width: 20px; height: 20px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 11-7 1 4 8-3 1-4-8-5 5z' fill='%23fff' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat center / contain; transition: left 0.05s linear, top 0.05s linear; }\n.brv-stage .replayer-mouse.touch-device { width: 48px; height: 48px; margin: -24px 0 0 -24px; background: none; border: 3px solid transparent; border-radius: 50%; }\n.brv-stage .replayer-mouse.touch-device.touch-active { border-color: color-mix(in srgb, var(--brv-accent) 90%, transparent); }\n.brv-stage .replayer-mouse-tail { position: absolute; pointer-events: none; }\n${jL.join("\n")}\n.brv-video-layer { z-index: 0; }\n.brv-stage-video-only .brv-video-layer { inset: 0; }\n.brv-overlay { position: absolute; inset: 0; z-index: 3; display: flex; align-items: center; justify-content: center; padding: 1rem; text-align: center; color: var(--brv-text); background: rgba(0, 0, 0, 0.55); pointer-events: none; }\n.brv-seekbar { position: relative; height: 2.75rem; margin: 0.5rem 0.75rem 0; cursor: pointer; touch-action: none; }\n.brv-seekbar-track { position: absolute; left: 0; right: 0; top: 0; height: 1.75rem; background: var(--brv-track); overflow: hidden; }\n.brv-seekbar-canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.85; }\n.brv-seekbar-video-gap { position: absolute; top: 0; bottom: 0; background: var(--brv-video-gap); box-shadow: inset 0 -2px 0 var(--brv-muted); }\n.brv-seekbar-inactive { position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(135deg, var(--brv-inactive) 0 4px, transparent 4px 8px); }\n.brv-seekbar-progress { position: absolute; left: 0; top: 0; bottom: 0; width: var(--brv-position, 0); background: color-mix(in srgb, var(--brv-accent) 18%, transparent); pointer-events: none; }\n.brv-seekbar-hover { position: absolute; top: 0; bottom: 0; width: 1px; background: rgba(255, 255, 255, 0.6); pointer-events: none; }\n.brv-seekbar-playhead { position: absolute; left: var(--brv-position, 0); top: -3px; bottom: -3px; width: 3px; margin-left: -1px; background: var(--brv-accent); pointer-events: none; }\n.brv-seekbar-markers { position: absolute; left: 0; right: 0; top: 1.75rem; height: 1rem; }\n.brv-seekbar-with-input { height: 3.25rem; }\n.brv-seekbar-input { position: absolute; left: 0; top: calc(1.75rem + 2px); width: 100%; height: 0.4rem; background: color-mix(in srgb, var(--brv-track) 55%, transparent); }\n.brv-seekbar-with-input .brv-seekbar-markers { top: calc(2.15rem + 4px); }\n.brv-input { position: absolute; right: 0.75rem; bottom: 0.75rem; z-index: 3; display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem; pointer-events: none; font-size: 0.8rem; }\n.brv-input-slot { display: flex; flex-direction: column; align-items: flex-end; gap: 0.2rem; }\n.brv-input-press { padding: 0.15rem 0.5rem; color: var(--brv-text); background: rgba(0, 0, 0, 0.7); white-space: nowrap; }\n.brv-input-press-unbound { background: color-mix(in srgb, var(--brv-key-unbound) 85%, black); font-weight: bold; }\n.brv-input-devices { display: flex; align-items: flex-end; gap: 0.5rem; padding: 0.4rem; background: rgba(0, 0, 0, 0.7); }\n.brv-keys { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; }\n.brv-keys-row { display: flex; gap: 0.2rem; }\n.brv-key { min-width: 1.6rem; height: 1.6rem; padding: 0 0.3rem; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; color: var(--brv-muted); border: 1px solid var(--brv-muted); font-size: 0.7rem; }\n.brv-key-wide { min-width: 4.5rem; }\n.brv-key-held { color: #000; background: var(--brv-accent); border-color: var(--brv-accent); }\n.brv-mouse { position: relative; width: 2.4rem; height: 3.4rem; border: 1px solid var(--brv-muted); border-radius: 1.05rem 1.05rem 0.9rem 0.9rem; overflow: hidden; } /* round by design: the mouse's body */\n.brv-mouse-left, .brv-mouse-right { position: absolute; top: 0; width: 50%; height: 45%; box-sizing: border-box; border-bottom: 1px solid var(--brv-muted); }\n.brv-mouse-left { left: 0; border-right: 1px solid var(--brv-muted); }\n.brv-mouse-right { right: 0; }\n.brv-mouse-middle { position: absolute; left: calc(50% - 0.2rem); top: 0.35rem; z-index: 1; width: 0.4rem; height: 0.7rem; box-sizing: border-box; border: 1px solid var(--brv-muted); border-radius: 0.2rem; background: var(--brv-bg); } /* round by design: the scroll wheel */\n.brv-mouse .brv-key-held { background: var(--brv-accent); }\n.brv-marker { position: absolute; top: 2px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: var(--brv-marker-note); }\n.brv-marker-range { margin-left: 0; height: 4px; top: 4px; min-width: 3px; }\n.brv-marker-error, .brv-marker-graphicsCrash { background: var(--brv-marker-error); }\n.brv-marker-death { background: var(--brv-marker-death); }\n.brv-marker-hidden { background: var(--brv-muted); }\n.brv-tooltip { position: absolute; bottom: calc(100% + 6px); transform: translateX(-50%); padding: 0.2rem 0.45rem; white-space: nowrap; font-size: 0.75rem; background: rgba(0, 0, 0, 0.85); pointer-events: none; z-index: 4; }\n.brv-chapters { display: flex; gap: 0.35rem; flex-wrap: wrap; margin: 0.25rem 0.75rem 0; }\n.brv-chapter { padding: 0.15rem 0.5rem; font: inherit; font-size: 0.75rem; color: var(--brv-text); background: var(--brv-panel); border: 1px solid transparent; cursor: pointer; }\n.brv-chapter.brv-chapter-current { border-color: var(--brv-accent); }\n.brv-controls { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; padding: 0.5rem 0.75rem 0.75rem; }\n.brv-button { display: inline-flex; align-items: center; justify-content: center; gap: 0.3rem; min-width: 2.25rem; height: 2.25rem; padding: 0 0.55rem; font: inherit; font-size: 0.85rem; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-button:hover { filter: brightness(1.2); }\n.brv-button svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }\n.brv-time { font-variant-numeric: tabular-nums; font-size: 0.85rem; color: var(--brv-muted); margin-right: auto; }\n.brv-speed { height: 2.25rem; padding: 0 0.4rem; font: inherit; font-size: 0.85rem; font-variant-numeric: tabular-nums; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-speed:hover { filter: brightness(1.2); }\n.brv-speed option { color: var(--brv-text); background: var(--brv-bg); }\n.brv-switch { display: inline-flex; align-items: center; gap: 0.45rem; height: 2.25rem; padding: 0 0.6rem; font: inherit; font-size: 0.85rem; color: var(--brv-muted); background: transparent; border: 0; cursor: pointer; }\n.brv-switch:hover { color: var(--brv-text); }\n.brv-switch[aria-checked="true"] { color: var(--brv-text); }\n.brv-switch-track { position: relative; width: 1.9rem; height: 1.05rem; background: var(--brv-track); transition: background 0.15s; }\n.brv-switch-track::after { content: ""; position: absolute; top: 2px; left: 2px; width: calc(1.05rem - 4px); height: calc(1.05rem - 4px); background: var(--brv-text); transition: transform 0.15s; }\n.brv-switch[aria-checked="true"] .brv-switch-track { background: var(--brv-accent); }\n.brv-switch[aria-checked="true"] .brv-switch-track::after { transform: translateX(0.85rem); }\n.brv-player button:focus-visible, .brv-speed:focus-visible { outline: 2px solid var(--brv-accent); outline-offset: 1px; }\n`;
-    class xL {
-      static create(FF, LF, yF, EF, VF, UF, ZF, pF) {
-        if (!LF.some((FF => FF.type === DF.d.FullSnapshot))) return null;
-        const uF = function(FF, LF) {
-          const yF = {
-            sheets: SL(FF),
-            styleTextIds: DL(FF),
-            pointer: LF
+    const qL = "brv-styles",
+      tL = [".brv-video-layer { position: absolute !important; margin: 0 !important; padding: 0 !important; border: 0 !important; }", ".brv-video-layer { overflow: hidden !important; pointer-events: none !important; background: none !important; transform: none !important; }", ".brv-video { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-video { object-fit: fill !important; visibility: hidden !important; }", ".brv-video.brv-video-shown { visibility: visible !important; }", ".brv-still { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-still { object-fit: fill !important; visibility: hidden !important; max-width: none !important; }", ".brv-still.brv-still-shown { visibility: visible !important; }"],
+      gL = `\n.brv-player {\n\t--brv-bg: #22283b;\n\t--brv-panel: #2b3249;\n\t--brv-text: #f2f2f2;\n\t--brv-muted: #a4a4a4;\n\t--brv-accent: #ffb914;\n\t--brv-track: #3c4b68;\n\t--brv-fps: #1dd06d;\n\t--brv-low-fps: #e34f4f;\n\t--brv-inactive: rgba(164, 164, 164, 0.18);\n\t--brv-video-gap: rgba(10, 12, 20, 0.62);\n\t--brv-marker-error: #fc6464;\n\t--brv-marker-death: #6ec1ff;\n\t--brv-marker-note: #fcd373;\n\t--brv-key-press: #a4a4a4;\n\t--brv-key-unbound: #ff5a5a;\n\tdisplay: flex;\n\tflex-direction: column;\n\tmin-height: 0;\n\tbackground: var(--brv-bg);\n\tcolor: var(--brv-text);\n\tfont: inherit;\n\toutline: none;\n\tuser-select: none;\n}\n.brv-player:focus-visible { box-shadow: inset 0 0 0 2px var(--brv-accent); }\n.brv-player:fullscreen { width: 100%; height: 100%; }\n.brv-viewport { position: relative; flex: 1 1 auto; min-height: 12rem; overflow: hidden; background: #000; cursor: pointer; }\n.brv-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }\n.brv-stage .replayer-wrapper { position: relative; }\n.brv-stage .replayer-wrapper > iframe { position: relative; z-index: 1; display: block; border: 0; background: transparent; color-scheme: normal; pointer-events: none; }\n.brv-stage .replayer-mouse { position: absolute; z-index: 2; width: 20px; height: 20px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 11-7 1 4 8-3 1-4-8-5 5z' fill='%23fff' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat center / contain; transition: left 0.05s linear, top 0.05s linear; }\n.brv-stage .replayer-mouse.touch-device { width: 48px; height: 48px; margin: -24px 0 0 -24px; background: none; border: 3px solid transparent; border-radius: 50%; }\n.brv-stage .replayer-mouse.touch-device.touch-active { border-color: color-mix(in srgb, var(--brv-accent) 90%, transparent); }\n.brv-stage .replayer-mouse-tail { position: absolute; pointer-events: none; }\n${tL.join("\n")}\n.brv-video-layer { z-index: 0; }\n.brv-stage-video-only .brv-video-layer { inset: 0; }\n.brv-overlay { position: absolute; inset: 0; z-index: 3; display: flex; align-items: center; justify-content: center; padding: 1rem; text-align: center; color: var(--brv-text); background: rgba(0, 0, 0, 0.55); pointer-events: none; }\n.brv-seekbar { position: relative; height: 2.75rem; margin: 0.5rem 0.75rem 0; cursor: pointer; touch-action: none; }\n.brv-seekbar-track { position: absolute; left: 0; right: 0; top: 0; height: 1.75rem; background: var(--brv-track); overflow: hidden; }\n.brv-seekbar-canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.85; }\n.brv-seekbar-video-gap { position: absolute; top: 0; bottom: 0; background: var(--brv-video-gap); box-shadow: inset 0 -2px 0 var(--brv-muted); }\n.brv-seekbar-inactive { position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(135deg, var(--brv-inactive) 0 4px, transparent 4px 8px); }\n.brv-seekbar-progress { position: absolute; left: 0; top: 0; bottom: 0; width: var(--brv-position, 0); background: color-mix(in srgb, var(--brv-accent) 18%, transparent); pointer-events: none; }\n.brv-seekbar-hover { position: absolute; top: 0; bottom: 0; width: 1px; background: rgba(255, 255, 255, 0.6); pointer-events: none; }\n.brv-seekbar-playhead { position: absolute; left: var(--brv-position, 0); top: -3px; bottom: -3px; width: 3px; margin-left: -1px; background: var(--brv-accent); pointer-events: none; }\n.brv-seekbar-markers { position: absolute; left: 0; right: 0; top: 1.75rem; height: 1rem; }\n.brv-seekbar-with-input { height: 3.25rem; }\n.brv-seekbar-input { position: absolute; left: 0; top: calc(1.75rem + 2px); width: 100%; height: 0.4rem; background: color-mix(in srgb, var(--brv-track) 55%, transparent); }\n.brv-seekbar-with-input .brv-seekbar-markers { top: calc(2.15rem + 4px); }\n.brv-input { position: absolute; right: 0.75rem; bottom: 0.75rem; z-index: 3; display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem; pointer-events: none; font-size: 0.8rem; }\n.brv-input-slot { display: flex; flex-direction: column; align-items: flex-end; gap: 0.2rem; }\n.brv-input-press { padding: 0.15rem 0.5rem; color: var(--brv-text); background: rgba(0, 0, 0, 0.7); white-space: nowrap; }\n.brv-input-press-unbound { background: color-mix(in srgb, var(--brv-key-unbound) 85%, black); font-weight: bold; }\n.brv-input-devices { display: flex; align-items: flex-end; gap: 0.5rem; padding: 0.4rem; background: rgba(0, 0, 0, 0.7); }\n.brv-keys { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; }\n.brv-keys-row { display: flex; gap: 0.2rem; }\n.brv-key { min-width: 1.6rem; height: 1.6rem; padding: 0 0.3rem; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; color: var(--brv-muted); border: 1px solid var(--brv-muted); font-size: 0.7rem; }\n.brv-key-wide { min-width: 4.5rem; }\n.brv-key-held { color: #000; background: var(--brv-accent); border-color: var(--brv-accent); }\n.brv-mouse { position: relative; width: 2.4rem; height: 3.4rem; border: 1px solid var(--brv-muted); border-radius: 1.05rem 1.05rem 0.9rem 0.9rem; overflow: hidden; } /* round by design: the mouse's body */\n.brv-mouse-left, .brv-mouse-right { position: absolute; top: 0; width: 50%; height: 45%; box-sizing: border-box; border-bottom: 1px solid var(--brv-muted); }\n.brv-mouse-left { left: 0; border-right: 1px solid var(--brv-muted); }\n.brv-mouse-right { right: 0; }\n.brv-mouse-middle { position: absolute; left: calc(50% - 0.2rem); top: 0.35rem; z-index: 1; width: 0.4rem; height: 0.7rem; box-sizing: border-box; border: 1px solid var(--brv-muted); border-radius: 0.2rem; background: var(--brv-bg); } /* round by design: the scroll wheel */\n.brv-mouse .brv-key-held { background: var(--brv-accent); }\n.brv-marker { position: absolute; top: 2px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: var(--brv-marker-note); }\n.brv-marker-range { margin-left: 0; height: 4px; top: 4px; min-width: 3px; }\n.brv-marker-error, .brv-marker-graphicsCrash { background: var(--brv-marker-error); }\n.brv-marker-death { background: var(--brv-marker-death); }\n.brv-marker-hidden { background: var(--brv-muted); }\n.brv-tooltip { position: absolute; bottom: calc(100% + 6px); transform: translateX(-50%); padding: 0.2rem 0.45rem; white-space: nowrap; font-size: 0.75rem; background: rgba(0, 0, 0, 0.85); pointer-events: none; z-index: 4; }\n.brv-chapters { display: flex; gap: 0.35rem; flex-wrap: wrap; margin: 0.25rem 0.75rem 0; }\n.brv-chapter { padding: 0.15rem 0.5rem; font: inherit; font-size: 0.75rem; color: var(--brv-text); background: var(--brv-panel); border: 1px solid transparent; cursor: pointer; }\n.brv-chapter.brv-chapter-current { border-color: var(--brv-accent); }\n.brv-controls { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; padding: 0.5rem 0.75rem 0.75rem; }\n.brv-button { display: inline-flex; align-items: center; justify-content: center; gap: 0.3rem; min-width: 2.25rem; height: 2.25rem; padding: 0 0.55rem; font: inherit; font-size: 0.85rem; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-button:hover { filter: brightness(1.2); }\n.brv-button svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }\n.brv-time { font-variant-numeric: tabular-nums; font-size: 0.85rem; color: var(--brv-muted); margin-right: auto; }\n.brv-speed { height: 2.25rem; padding: 0 0.4rem; font: inherit; font-size: 0.85rem; font-variant-numeric: tabular-nums; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-speed:hover { filter: brightness(1.2); }\n.brv-speed option { color: var(--brv-text); background: var(--brv-bg); }\n.brv-switch { display: inline-flex; align-items: center; gap: 0.45rem; height: 2.25rem; padding: 0 0.6rem; font: inherit; font-size: 0.85rem; color: var(--brv-muted); background: transparent; border: 0; cursor: pointer; }\n.brv-switch:hover { color: var(--brv-text); }\n.brv-switch[aria-checked="true"] { color: var(--brv-text); }\n.brv-switch-track { position: relative; width: 1.9rem; height: 1.05rem; background: var(--brv-track); transition: background 0.15s; }\n.brv-switch-track::after { content: ""; position: absolute; top: 2px; left: 2px; width: calc(1.05rem - 4px); height: calc(1.05rem - 4px); background: var(--brv-text); transition: transform 0.15s; }\n.brv-switch[aria-checked="true"] .brv-switch-track { background: var(--brv-accent); }\n.brv-switch[aria-checked="true"] .brv-switch-track::after { transform: translateX(0.85rem); }\n.brv-player button:focus-visible, .brv-speed:focus-visible { outline: 2px solid var(--brv-accent); outline-offset: 1px; }\n`;
+    class PL {
+      static create(II, LI, eI, AI, XI, aI, KI, SI) {
+        if (!LI.some((II => II.type === MI.b.FullSnapshot))) return null;
+        const fI = function(II, LI) {
+          const eI = {
+            sheets: rL(II),
+            styleTextIds: ML(II),
+            pointer: LI
           };
-          return FF.map((FF => {
-            if (FF.type !== DF.d.FullSnapshot && FF.type !== DF.d.IncrementalSnapshot) return FF;
-            const LF = lL(FF.data, !1, yF);
-            return LF === FF.data ? FF : {
-              ...FF,
-              data: LF
+          return II.map((II => {
+            if (II.type !== MI.b.FullSnapshot && II.type !== MI.b.IncrementalSnapshot) return II;
+            const LI = RL(II.data, !1, eI);
+            return LI === II.data ? II : {
+              ...II,
+              data: LI
             }
           }))
-        }(function(FF, LF) {
-          const yF = {
-            hosts: LF,
-            styleTextIds: DL(FF)
+        }(function(II, LI) {
+          const eI = {
+            hosts: LI,
+            styleTextIds: ML(II)
           };
-          return FF.map((FF => FF.type === DF.d.Meta ? FF : {
-            ...FF,
-            data: nL("data", FF.data, yF)
+          return II.map((II => II.type === MI.b.Meta ? II : {
+            ...II,
+            data: DL("data", II.data, eI)
           }))
-        }(LF, UF), yF);
-        return new xL(FF, uF, EF, VF, ZF, pF)
+        }(LI, aI), eI);
+        return new PL(II, fI, AI, XI, KI, SI)
       }
-      constructor(FF, LF, yF, EF, VF, UF) {
-        var ZF, pF, uF, HF;
-        this.domClock = yF, this.canvasSelectors = EF, this.videoLayer = VF, this.replayer = void 0, this.pausedAnimations = new CL, this.firstDomMs = void 0, this.lastDomMs = void 0, this.lastCanvasRectMs = -1 / 0, this.lastDomCheckMs = -1 / 0, this.firstDomMs = null !== (ZF = null === (pF = LF[0]) || void 0 === pF ? void 0 : pF.timestamp) && void 0 !== ZF ? ZF : 0, this.lastDomMs = null !== (uF = null === (HF = LF.at(-1)) || void 0 === HF ? void 0 : HF.timestamp) && void 0 !== uF ? uF : 0, this.replayer = new DF.i(LF, {
-          root: FF,
+      constructor(II, LI, eI, AI, XI, aI) {
+        var KI, SI, fI, GI;
+        this.domClock = eI, this.canvasSelectors = AI, this.videoLayer = XI, this.replayer = void 0, this.pausedAnimations = new HL, this.firstDomMs = void 0, this.lastDomMs = void 0, this.lastCanvasRectMs = -1 / 0, this.lastDomCheckMs = -1 / 0, this.firstDomMs = null !== (KI = null === (SI = LI[0]) || void 0 === SI ? void 0 : SI.timestamp) && void 0 !== KI ? KI : 0, this.lastDomMs = null !== (fI = null === (GI = LI.at(-1)) || void 0 === GI ? void 0 : GI.timestamp) && void 0 !== fI ? fI : 0, this.replayer = new MI.j(LI, {
+          root: II,
           speed: 1,
           skipInactive: !1,
           mouseTail: !1,
@@ -1294,30 +1294,30 @@ export const modules = {
           triggerFocus: !1,
           pauseAnimation: !0,
           plugins: [this.pausedAnimations.plugin],
-          insertStyleRules: jL
-        }), this.replayer.on("resize", (FF => {
+          insertStyleRules: tL
+        }), this.replayer.on("resize", (II => {
           const {
-            width: LF,
-            height: yF
-          } = FF;
-          UF({
-            width: LF,
-            height: yF
+            width: LI,
+            height: eI
+          } = II;
+          aI({
+            width: LI,
+            height: eI
           })
         })), this.replayer.on("fullsnapshot-rebuilded", (() => {
           this.invalidateCanvasRect(), this.pausedAnimations.settle(this.replayer)
         }))
       }
-      sync(FF, LF) {
-        const yF = this.domOffsetAt(FF);
-        LF ? this.replayer.play(yF) : this.replayer.pause(yF), this.lastDomCheckMs = performance.now()
+      sync(II, LI) {
+        const eI = this.domOffsetAt(II);
+        LI ? this.replayer.play(eI) : this.replayer.pause(eI), this.lastDomCheckMs = performance.now()
       }
-      update(FF, LF, yF) {
-        yF - this.lastCanvasRectMs >= 250 && (this.lastCanvasRectMs = yF, this.placeVideoOverCanvas()), LF && yF - this.lastDomCheckMs >= 500 && (this.lastDomCheckMs = yF, this.checkDrift(FF))
+      update(II, LI, eI) {
+        eI - this.lastCanvasRectMs >= 250 && (this.lastCanvasRectMs = eI, this.placeVideoOverCanvas()), LI && eI - this.lastDomCheckMs >= 500 && (this.lastDomCheckMs = eI, this.checkDrift(II))
       }
-      setSpeed(FF) {
+      setSpeed(II) {
         this.replayer.setConfig({
-          speed: FF
+          speed: II
         })
       }
       invalidateCanvasRect() {
@@ -1326,283 +1326,283 @@ export const modules = {
       destroy() {
         this.replayer.destroy()
       }
-      domOffsetAt(FF) {
-        return Math.max(0, Math.min(this.lastDomMs + 1, this.domClock.toDom(FF)) - this.firstDomMs)
+      domOffsetAt(II) {
+        return Math.max(0, Math.min(this.lastDomMs + 1, this.domClock.toDom(II)) - this.firstDomMs)
       }
-      checkDrift(FF) {
-        const LF = this.domOffsetAt(FF);
-        LF >= this.lastDomMs - this.firstDomMs || Math.abs(this.replayer.getCurrentTime() - LF) > 400 && this.replayer.play(LF)
+      checkDrift(II) {
+        const LI = this.domOffsetAt(II);
+        LI >= this.lastDomMs - this.firstDomMs || Math.abs(this.replayer.getCurrentTime() - LI) > 400 && this.replayer.play(LI)
       }
       placeVideoOverCanvas() {
-        const FF = this.replayer.iframe.contentDocument,
-          LF = null === FF ? null : function(FF, LF) {
-            for (const yF of LF) {
-              const LF = FF.querySelector(yF);
-              if (null !== LF) return LF
+        const II = this.replayer.iframe.contentDocument,
+          LI = null === II ? null : function(II, LI) {
+            for (const eI of LI) {
+              const LI = II.querySelector(eI);
+              if (null !== LI) return LI
             }
             return null
-          }(FF, this.canvasSelectors),
-          yF = this.videoLayer.element;
-        null !== LF ? (yF.previousSibling !== LF && LF.after(yF), yF.style.display = "", yF.style.left = `${LF.offsetLeft}px`, yF.style.top = `${LF.offsetTop}px`, yF.style.width = `${LF.offsetWidth}px`, yF.style.height = `${LF.offsetHeight}px`) : yF.style.display = "none"
+          }(II, this.canvasSelectors),
+          eI = this.videoLayer.element;
+        null !== LI ? (eI.previousSibling !== LI && LI.after(eI), eI.style.display = "", eI.style.left = `${LI.offsetLeft}px`, eI.style.top = `${LI.offsetTop}px`, eI.style.width = `${LI.offsetWidth}px`, eI.style.height = `${LI.offsetHeight}px`) : eI.style.display = "none"
       }
     }
-    const TL = {
+    const bL = {
       width: 1280,
       height: 720
     };
-    class iL {
-      constructor(FF, LF) {
-        this.root = FF, this.onViewportChanged = LF, this.element = void 0, this.viewport = null, this.resizeObserver = void 0, this.element = document.createElement("div"), this.element.className = "brv-stage", FF.appendChild(this.element), this.resizeObserver = new ResizeObserver((() => {
+    class kL {
+      constructor(II, LI) {
+        this.root = II, this.onViewportChanged = LI, this.element = void 0, this.viewport = null, this.resizeObserver = void 0, this.element = document.createElement("div"), this.element.className = "brv-stage", II.appendChild(this.element), this.resizeObserver = new ResizeObserver((() => {
           this.fit()
-        })), this.resizeObserver.observe(FF)
+        })), this.resizeObserver.observe(II)
       }
-      setViewport(FF) {
-        var LF;
-        null === FF || FF.width <= 0 || FF.height <= 0 || FF.width === (null === (LF = this.viewport) || void 0 === LF ? void 0 : LF.width) && FF.height === this.viewport.height || (this.viewport = FF, this.element.style.width = `${FF.width}px`, this.element.style.height = `${FF.height}px`, this.onViewportChanged(), this.fit())
+      setViewport(II) {
+        var LI;
+        null === II || II.width <= 0 || II.height <= 0 || II.width === (null === (LI = this.viewport) || void 0 === LI ? void 0 : LI.width) && II.height === this.viewport.height || (this.viewport = II, this.element.style.width = `${II.width}px`, this.element.style.height = `${II.height}px`, this.onViewportChanged(), this.fit())
       }
       destroy() {
         this.resizeObserver.disconnect(), this.element.remove()
       }
       fit() {
-        var FF;
-        const LF = null !== (FF = this.viewport) && void 0 !== FF ? FF : TL,
-          yF = this.root.getBoundingClientRect(),
-          EF = Math.min(yF.width / LF.width, yF.height / LF.height),
-          VF = (yF.width - LF.width * EF) / 2,
-          UF = (yF.height - LF.height * EF) / 2;
-        this.element.style.transform = `translate(${VF}px, ${UF}px) scale(${EF})`
+        var II;
+        const LI = null !== (II = this.viewport) && void 0 !== II ? II : bL,
+          eI = this.root.getBoundingClientRect(),
+          AI = Math.min(eI.width / LI.width, eI.height / LI.height),
+          XI = (eI.width - LI.width * AI) / 2,
+          aI = (eI.height - LI.height * AI) / 2;
+        this.element.style.transform = `translate(${XI}px, ${aI}px) scale(${AI})`
       }
     }
-    class dL {
-      constructor(FF) {
-        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now,
-          yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : yL;
-        this.urls = void 0, this.urls = new VL(FF, "video URLs", LF, yF)
+    class oL {
+      constructor(II) {
+        let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now,
+          eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : eL;
+        this.urls = void 0, this.urls = new XL(II, "video URLs", LI, eI)
       }
-      reset(FF) {
-        this.urls.reset(FF.flatMap((FF => {
-          var LF;
-          return null !== (LF = function(FF) {
-            return "url" in FF ? null === FF.url ? null : {
-              sequence: FF.sequence,
-              url: FF.url
-            } : void 0 === FF.partUrls ? null : {
-              sequence: FF.sequence,
-              partUrls: FF.partUrls
+      reset(II) {
+        this.urls.reset(II.flatMap((II => {
+          var LI;
+          return null !== (LI = function(II) {
+            return "url" in II ? null === II.url ? null : {
+              sequence: II.sequence,
+              url: II.url
+            } : void 0 === II.partUrls ? null : {
+              sequence: II.sequence,
+              partUrls: II.partUrls
             }
-          }(FF)) && void 0 !== LF ? LF : []
+          }(II)) && void 0 !== LI ? LI : []
         })))
       }
-      get(FF) {
-        return this.urls.get(FF)
+      get(II) {
+        return this.urls.get(II)
       }
-      update(FF, LF, yF) {
-        this.urls.request(function(FF, LF, yF, EF) {
-          return FF.filter((FF => FF.endMs > LF && FF.startMs < LF + yF && EF(FF.sequence))).map((FF => FF.sequence))
-        }(FF, LF, 12e4 * Math.max(1, yF), (FF => this.urls.needs(FF))))
+      update(II, LI, eI) {
+        this.urls.request(function(II, LI, eI, AI) {
+          return II.filter((II => II.endMs > LI && II.startMs < LI + eI && AI(II.sequence))).map((II => II.sequence))
+        }(II, LI, 12e4 * Math.max(1, eI), (II => this.urls.needs(II))))
       }
       destroy() {
         this.urls.destroy()
       }
     }
-    async function Fy(FF, LF, yF) {
-      const EF = [];
-      let VF = FF.length,
-        UF = 0;
+    async function Ie(II, LI, eI) {
+      const AI = [];
+      let XI = II.length,
+        aI = 0;
       return await Promise.all(Array.from({
-        length: Math.min(3, FF.length)
+        length: Math.min(3, II.length)
       }, (() => (async () => {
-        for (; UF < VF;) {
-          const pF = UF++;
+        for (; aI < XI;) {
+          const SI = aI++;
           try {
-            EF[pF] = await LF(FF[pF], yF)
-          } catch (ZF) {
-            if (yF.aborted) throw ZF;
-            console.warn(`Replay video part ${pF} failed to load; playing the parts before it.`, ZF), VF = Math.min(VF, pF)
+            AI[SI] = await LI(II[SI], eI)
+          } catch (KI) {
+            if (eI.aborted) throw KI;
+            console.warn(`Replay video part ${SI} failed to load; playing the parts before it.`, KI), XI = Math.min(XI, SI)
           }
         }
-      })()))), EF.slice(0, VF)
+      })()))), AI.slice(0, XI)
     }
 
-    function Ly(FF) {
-      const LF = [];
-      let yF = 0;
-      for (const NF of FF) LF.push(yF), yF += NF.byteLength;
-      let EF = 0;
-      const VF = yF => {
-          for (; LF[EF] > yF;) EF--;
-          for (; EF + 1 < LF.length && LF[EF + 1] <= yF;) EF++;
-          return FF[EF][yF - LF[EF]]
+    function Le(II) {
+      const LI = [];
+      let eI = 0;
+      for (const uI of II) LI.push(eI), eI += uI.byteLength;
+      let AI = 0;
+      const XI = eI => {
+          for (; LI[AI] > eI;) AI--;
+          for (; AI + 1 < LI.length && LI[AI + 1] <= eI;) AI++;
+          return II[AI][eI - LI[AI]]
         },
-        UF = FF => VF(FF) * 2 ** 24 + 65536 * VF(FF + 1) + 256 * VF(FF + 2) + VF(FF + 3);
-      let ZF = 0,
-        pF = !1,
-        uF = !1,
-        HF = 0;
-      for (; ZF + 8 <= yF;) {
-        const FF = String.fromCharCode(VF(ZF + 4), VF(ZF + 5), VF(ZF + 6), VF(ZF + 7));
-        let LF = UF(ZF);
-        if (1 === LF) {
-          if (ZF + 16 > yF) break;
-          LF = UF(ZF + 8) * 2 ** 32 + UF(ZF + 12)
-        } else 0 === LF && (LF = yF - ZF);
-        if (LF < 8 || ZF + LF > yF) break;
-        ZF += LF, "moov" === FF ? pF = !0 : "moof" === FF ? uF = !0 : "mdat" === FF && uF ? (uF = !1, HF = ZF) : !uF && HF > 0 && (HF = ZF)
+        aI = II => XI(II) * 2 ** 24 + 65536 * XI(II + 1) + 256 * XI(II + 2) + XI(II + 3);
+      let KI = 0,
+        SI = !1,
+        fI = !1,
+        GI = 0;
+      for (; KI + 8 <= eI;) {
+        const II = String.fromCharCode(XI(KI + 4), XI(KI + 5), XI(KI + 6), XI(KI + 7));
+        let LI = aI(KI);
+        if (1 === LI) {
+          if (KI + 16 > eI) break;
+          LI = aI(KI + 8) * 2 ** 32 + aI(KI + 12)
+        } else 0 === LI && (LI = eI - KI);
+        if (LI < 8 || KI + LI > eI) break;
+        KI += LI, "moov" === II ? SI = !0 : "moof" === II ? fI = !0 : "mdat" === II && fI ? (fI = !1, GI = KI) : !fI && GI > 0 && (GI = KI)
       }
-      return pF && HF > 0 ? HF : null
+      return SI && GI > 0 ? GI : null
     }
-    async function yy(FF, LF) {
-      const yF = await fetch(FF, {
-        signal: LF
+    async function ee(II, LI) {
+      const eI = await fetch(II, {
+        signal: LI
       });
-      if (!yF.ok) throw new Error(`HTTP ${yF.status}`);
-      return yF.arrayBuffer()
+      if (!eI.ok) throw new Error(`HTTP ${eI.status}`);
+      return eI.arrayBuffer()
     }
-    class Ey {
+    class Ae {
       constructor() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : yy,
-          LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-        this.fetchPart = FF, this.capacity = LF, this.blobs = new Map
+        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ee,
+          LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+        this.fetchPart = II, this.capacity = LI, this.blobs = new Map
       }
-      get(FF, LF) {
-        const yF = Vy(FF, LF),
-          EF = this.blobs.get(yF);
-        return void 0 === EF ? null : (this.remember(yF, EF), EF)
+      get(II, LI) {
+        const eI = Xe(II, LI),
+          AI = this.blobs.get(eI);
+        return void 0 === AI ? null : (this.remember(eI, AI), AI)
       }
-      async load(FF, LF, yF) {
-        const EF = await Fy(LF, this.fetchPart, yF),
-          VF = function(FF) {
-            const LF = FF.map((FF => new Uint8Array(FF))),
-              yF = Ly(LF);
-            return null === yF ? null : new Blob(function(FF, LF) {
-              const yF = [];
-              let EF = LF;
-              for (const VF of FF) {
-                if (EF <= 0) break;
-                yF.push(VF.byteLength <= EF ? VF : VF.subarray(0, EF)), EF -= VF.byteLength
+      async load(II, LI, eI) {
+        const AI = await Ie(LI, this.fetchPart, eI),
+          XI = function(II) {
+            const LI = II.map((II => new Uint8Array(II))),
+              eI = Le(LI);
+            return null === eI ? null : new Blob(function(II, LI) {
+              const eI = [];
+              let AI = LI;
+              for (const XI of II) {
+                if (AI <= 0) break;
+                eI.push(XI.byteLength <= AI ? XI : XI.subarray(0, AI)), AI -= XI.byteLength
               }
-              return yF
-            }(LF, yF), {
+              return eI
+            }(LI, eI), {
               type: "video/mp4"
             })
-          }(EF);
-        return null !== VF && EF.length === LF.length && this.remember(Vy(FF, LF.length), VF), VF
+          }(AI);
+        return null !== XI && AI.length === LI.length && this.remember(Xe(II, LI.length), XI), XI
       }
-      remember(FF, LF) {
-        this.blobs.delete(FF), this.blobs.set(FF, LF), this.blobs.size > this.capacity && this.blobs.delete(this.blobs.keys().next().value)
+      remember(II, LI) {
+        this.blobs.delete(II), this.blobs.set(II, LI), this.blobs.size > this.capacity && this.blobs.delete(this.blobs.keys().next().value)
       }
     }
 
-    function Vy(FF, LF) {
-      return `${FF}/${LF}`
+    function Xe(II, LI) {
+      return `${II}/${LI}`
     }
 
-    function Uy(FF) {
-      const LF = function(FF) {
-        return FF.map(((LF, yF) => {
-          const EF = FF[yF + 1];
-          return void 0 === EF ? LF.endMs : Math.min(LF.endMs, EF.startMs)
+    function ae(II) {
+      const LI = function(II) {
+        return II.map(((LI, eI) => {
+          const AI = II[eI + 1];
+          return void 0 === AI ? LI.endMs : Math.min(LI.endMs, AI.startMs)
         }))
-      }(FF);
-      return FF.map(((FF, yF) => ({
-        ...FF,
-        endMs: LF[yF]
-      }))).filter((FF => FF.endMs > FF.startMs))
+      }(II);
+      return II.map(((II, eI) => ({
+        ...II,
+        endMs: LI[eI]
+      }))).filter((II => II.endMs > II.startMs))
     }
 
-    function Zy(FF, LF) {
-      let yF = 0,
-        EF = FF.length - 1;
-      for (; yF <= EF;) {
-        const VF = yF + EF >> 1,
-          UF = FF[VF];
-        if (LF < UF.startMs) EF = VF - 1;
+    function Ke(II, LI) {
+      let eI = 0,
+        AI = II.length - 1;
+      for (; eI <= AI;) {
+        const XI = eI + AI >> 1,
+          aI = II[XI];
+        if (LI < aI.startMs) AI = XI - 1;
         else {
-          if (!(LF >= UF.endMs)) return UF;
-          yF = VF + 1
+          if (!(LI >= aI.endMs)) return aI;
+          eI = XI + 1
         }
       }
       return null
     }
 
-    function py(FF, LF) {
-      return (LF - FF.startMs) / 1e3
+    function Se(II, LI) {
+      return (LI - II.startMs) / 1e3
     }
 
-    function uy(FF) {
-      return Math.max(.4, .1 * FF)
+    function fe(II) {
+      return Math.max(.4, .1 * II)
     }
 
-    function Hy(FF) {
-      return Math.max(.0625, Math.min(16, FF))
+    function Ge(II) {
+      return Math.max(.0625, Math.min(16, II))
     }
-    class Ny {
-      constructor(FF, LF, yF, EF, VF, UF, ZF) {
-        this.still = LF, this.clock = yF, this.frameDurationS = EF, this.wallNowMs = VF, this.onLoadFailed = ZF, this.element = void 0, this.slots = new Map, this.shown = null, this.seekLatencyS = .15, this.lastSeekWallMs = -1 / 0, this.lastPresented = null, this.stats = {
+    class ue {
+      constructor(II, LI, eI, AI, XI, aI, KI) {
+        this.still = LI, this.clock = eI, this.frameDurationS = AI, this.wallNowMs = XI, this.onLoadFailed = KI, this.element = void 0, this.slots = new Map, this.shown = null, this.seekLatencyS = .15, this.lastSeekWallMs = -1 / 0, this.lastPresented = null, this.stats = {
           frames: 0,
           sumAbsDriftMs: 0,
           maxAbsDriftMs: 0,
           withinOneFrame: 0,
           seeks: 0
-        }, this.failed = new Set, this.segments = void 0, this.segmentUrls = void 0, this.blobs = new Ey, this.stillImage = void 0, this.stillShown = !1, this.failedStillUrl = null, this.segments = Uy(FF), this.segmentUrls = new dL(UF), this.segmentUrls.reset(this.segments), this.element = document.createElement("div"), this.element.className = "brv-video-layer", this.stillImage = document.createElement("img"), this.stillImage.className = "brv-still", this.stillImage.alt = "", this.stillImage.addEventListener("error", (() => {
+        }, this.failed = new Set, this.segments = void 0, this.segmentUrls = void 0, this.blobs = new Ae, this.stillImage = void 0, this.stillShown = !1, this.failedStillUrl = null, this.segments = ae(II), this.segmentUrls = new oL(aI), this.segmentUrls.reset(this.segments), this.element = document.createElement("div"), this.element.className = "brv-video-layer", this.stillImage = document.createElement("img"), this.stillImage.className = "brv-still", this.stillImage.alt = "", this.stillImage.addEventListener("error", (() => {
           console.warn("Replay still failed to load."), this.failedStillUrl = this.stillImage.getAttribute("src"), this.stillImage.removeAttribute("src"), this.onLoadFailed()
         })), this.element.appendChild(this.stillImage)
       }
       get visible() {
         return null !== this.shown || this.stillShown
       }
-      getVideoSizeAt(FF) {
-        var LF, yF;
-        const EF = null !== (LF = null !== (yF = Zy(this.segments, FF)) && void 0 !== yF ? yF : this.segments.find((LF => LF.startMs > FF))) && void 0 !== LF ? LF : this.segments.at(-1);
-        return void 0 === EF ? null : {
-          width: EF.width,
-          height: EF.height
+      getVideoSizeAt(II) {
+        var LI, eI;
+        const AI = null !== (LI = null !== (eI = Ke(this.segments, II)) && void 0 !== eI ? eI : this.segments.find((LI => LI.startMs > II))) && void 0 !== LI ? LI : this.segments.at(-1);
+        return void 0 === AI ? null : {
+          width: AI.width,
+          height: AI.height
         }
       }
-      failedAt(FF) {
-        const LF = Zy(this.segments, FF);
-        return null !== LF && this.failed.has(LF.sequence)
+      failedAt(II) {
+        const LI = Ke(this.segments, II);
+        return null !== LI && this.failed.has(LI.sequence)
       }
-      replaceSegments(FF, LF) {
-        for (const yF of this.slots.values()) this.release(yF);
-        this.slots.clear(), this.failed.clear(), this.segments = Uy(FF), this.segmentUrls.reset(this.segments), this.still = LF
+      replaceSegments(II, LI) {
+        for (const eI of this.slots.values()) this.release(eI);
+        this.slots.clear(), this.failed.clear(), this.segments = ae(II), this.segmentUrls.reset(this.segments), this.still = LI
       }
-      update(FF) {
-        var LF, yF;
-        this.segmentUrls.update(this.segments, FF, this.clock.speed);
-        const EF = Zy(this.segments, FF),
-          VF = function(FF, LF) {
-            const yF = FF.find((FF => FF.startMs > LF));
-            return void 0 === yF ? null : yF.startMs - LF <= ("parts" in yF ? 15e3 : 8e3) ? yF : null
-          }(this.segments, FF);
-        this.evictExcept([EF, VF, null !== (LF = null === (yF = this.shown) || void 0 === yF ? void 0 : yF.segment) && void 0 !== LF ? LF : null]), null !== VF && this.getSlot(VF), this.showStill(null === EF ? function(FF, LF, yF) {
-          if (null === LF) return null;
-          const EF = FF.at(-1);
-          return void 0 === EF ? yF >= LF.atMs - 1e4 ? LF : null : yF >= EF.endMs && Math.abs(LF.atMs - EF.endMs) <= 1e4 ? LF : null
-        }(this.segments, this.still, FF) : null);
-        const UF = null === EF ? null : this.getSlot(EF);
-        if (null !== UF) {
-          this.sync(UF, py(UF.segment, FF)), UF.video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA && !UF.video.seeking && this.show(UF);
-          for (const FF of this.slots.values()) FF === UF || FF.video.paused || FF.video.pause()
+      update(II) {
+        var LI, eI;
+        this.segmentUrls.update(this.segments, II, this.clock.speed);
+        const AI = Ke(this.segments, II),
+          XI = function(II, LI) {
+            const eI = II.find((II => II.startMs > LI));
+            return void 0 === eI ? null : eI.startMs - LI <= ("parts" in eI ? 15e3 : 8e3) ? eI : null
+          }(this.segments, II);
+        this.evictExcept([AI, XI, null !== (LI = null === (eI = this.shown) || void 0 === eI ? void 0 : eI.segment) && void 0 !== LI ? LI : null]), null !== XI && this.getSlot(XI), this.showStill(null === AI ? function(II, LI, eI) {
+          if (null === LI) return null;
+          const AI = II.at(-1);
+          return void 0 === AI ? eI >= LI.atMs - 1e4 ? LI : null : eI >= AI.endMs && Math.abs(LI.atMs - AI.endMs) <= 1e4 ? LI : null
+        }(this.segments, this.still, II) : null);
+        const aI = null === AI ? null : this.getSlot(AI);
+        if (null !== aI) {
+          this.sync(aI, Se(aI.segment, II)), aI.video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA && !aI.video.seeking && this.show(aI);
+          for (const II of this.slots.values()) II === aI || II.video.paused || II.video.pause()
         } else {
-          null === EF && this.show(null);
-          for (const FF of this.slots.values()) FF.video.pause()
+          null === AI && this.show(null);
+          for (const II of this.slots.values()) II.video.pause()
         }
       }
       getSyncStats() {
         const {
-          frames: FF,
-          sumAbsDriftMs: LF,
-          maxAbsDriftMs: yF,
-          withinOneFrame: EF,
-          seeks: VF
+          frames: II,
+          sumAbsDriftMs: LI,
+          maxAbsDriftMs: eI,
+          withinOneFrame: AI,
+          seeks: XI
         } = this.stats;
         return {
-          frames: FF,
-          meanAbsDriftMs: 0 === FF ? 0 : LF / FF,
-          maxAbsDriftMs: yF,
-          withinOneFrame: 0 === FF ? 1 : EF / FF,
-          seeks: VF
+          frames: II,
+          meanAbsDriftMs: 0 === II ? 0 : LI / II,
+          maxAbsDriftMs: eI,
+          withinOneFrame: 0 === II ? 1 : AI / II,
+          seeks: XI
         }
       }
       resetSyncStats() {
@@ -1618,181 +1618,181 @@ export const modules = {
         this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null
       }
       destroy() {
-        for (const FF of this.slots.values()) this.release(FF);
+        for (const II of this.slots.values()) this.release(II);
         this.slots.clear(), this.segmentUrls.destroy(), this.element.remove()
       }
-      sync(FF, LF) {
+      sync(II, LI) {
         const {
-          video: yF
-        } = FF;
-        if (yF.seeking) return;
+          video: eI
+        } = II;
+        if (eI.seeking) return;
         const {
-          playing: EF,
-          speed: VF
-        } = this.clock, UF = EF && VF < 16, ZF = function(FF) {
+          playing: AI,
+          speed: XI
+        } = this.clock, aI = AI && XI < 16, KI = function(II) {
           let {
-            targetS: LF,
-            currentS: yF,
-            playing: EF,
-            speed: VF,
-            frameDurationS: UF
-          } = FF;
-          const ZF = yF - LF;
-          if (!EF) return Math.abs(ZF) > UF / 2 ? {
+            targetS: LI,
+            currentS: eI,
+            playing: AI,
+            speed: XI,
+            frameDurationS: aI
+          } = II;
+          const KI = eI - LI;
+          if (!AI) return Math.abs(KI) > aI / 2 ? {
             kind: "seek",
-            mediaTimeS: LF
+            mediaTimeS: LI
           } : {
             kind: "none"
           };
-          if (Math.abs(ZF) > uy(VF)) return {
+          if (Math.abs(KI) > fe(XI)) return {
             kind: "seek",
-            mediaTimeS: LF
+            mediaTimeS: LI
           };
-          if (Math.abs(ZF) < UF / 4) return {
+          if (Math.abs(KI) < aI / 4) return {
             kind: "rate",
-            playbackRate: Hy(VF)
+            playbackRate: Ge(XI)
           };
-          const pF = VF - ZF / .5;
+          const SI = XI - KI / .5;
           return {
             kind: "rate",
-            playbackRate: Hy(Math.max(.5 * VF, Math.min(1.5 * VF, pF)))
+            playbackRate: Ge(Math.max(.5 * XI, Math.min(1.5 * XI, SI)))
           }
         }({
-          targetS: LF,
-          currentS: yF.currentTime,
-          playing: UF,
-          speed: VF,
+          targetS: LI,
+          currentS: eI.currentTime,
+          playing: aI,
+          speed: XI,
           frameDurationS: this.frameDurationS
         });
-        if ("seek" === ZF.kind) {
-          const LF = this.seekLatencyS * VF,
-            pF = EF ? UF ? Math.min(LF, uy(VF) / 2) : LF : 0;
-          FF.seekStartedWallMs = this.wallNowMs(), this.stats.seeks++, UF && (this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null), yF.currentTime = Math.max(0, ZF.mediaTimeS + pF)
-        } else "rate" === ZF.kind && Math.abs(yF.playbackRate - ZF.playbackRate) > .001 && (yF.playbackRate = ZF.playbackRate);
-        UF && yF.paused && yF.currentTime < yF.duration ? (yF.playbackRate = Hy(VF), yF.play().catch((FF => {
-          console.warn("Replay video refused to play.", FF)
-        }))) : UF || yF.paused || yF.pause()
+        if ("seek" === KI.kind) {
+          const LI = this.seekLatencyS * XI,
+            SI = AI ? aI ? Math.min(LI, fe(XI) / 2) : LI : 0;
+          II.seekStartedWallMs = this.wallNowMs(), this.stats.seeks++, aI && (this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null), eI.currentTime = Math.max(0, KI.mediaTimeS + SI)
+        } else "rate" === KI.kind && Math.abs(eI.playbackRate - KI.playbackRate) > .001 && (eI.playbackRate = KI.playbackRate);
+        aI && eI.paused && eI.currentTime < eI.duration ? (eI.playbackRate = Ge(XI), eI.play().catch((II => {
+          console.warn("Replay video refused to play.", II)
+        }))) : aI || eI.paused || eI.pause()
       }
-      getSlot(FF) {
-        const LF = this.slots.get(FF.sequence);
-        if (void 0 !== LF) return LF;
-        const yF = "parts" in FF ? this.blobs.get(FF.sequence, FF.parts) : null,
-          EF = null === yF ? this.segmentUrls.get(FF.sequence) : null;
-        if ("pending" === EF) return null;
-        if ("failed" === EF) return this.failed.has(FF.sequence) || (console.error(`Replay video segment ${FF.sequence} has no URLs to load.`), this.markFailed(FF)), null;
-        const VF = document.createElement("video");
-        VF.className = "brv-video", VF.muted = !0, VF.playsInline = !0, VF.preload = "auto", VF.disablePictureInPicture = !0;
-        const UF = {
-          segment: FF,
-          video: VF,
+      getSlot(II) {
+        const LI = this.slots.get(II.sequence);
+        if (void 0 !== LI) return LI;
+        const eI = "parts" in II ? this.blobs.get(II.sequence, II.parts) : null,
+          AI = null === eI ? this.segmentUrls.get(II.sequence) : null;
+        if ("pending" === AI) return null;
+        if ("failed" === AI) return this.failed.has(II.sequence) || (console.error(`Replay video segment ${II.sequence} has no URLs to load.`), this.markFailed(II)), null;
+        const XI = document.createElement("video");
+        XI.className = "brv-video", XI.muted = !0, XI.playsInline = !0, XI.preload = "auto", XI.disablePictureInPicture = !0;
+        const aI = {
+          segment: II,
+          video: XI,
           seekStartedWallMs: null,
           objectUrl: null,
           abort: new AbortController
         };
-        return null !== yF ? this.playBlob(UF, yF) : null !== EF && ("url" in EF ? VF.src = EF.url : this.loadParts(UF, EF.partUrls)), VF.addEventListener("seeked", (() => {
-          if (null !== UF.seekStartedWallMs) {
-            const FF = (this.wallNowMs() - UF.seekStartedWallMs) / 1e3;
-            this.seekLatencyS = .7 * this.seekLatencyS + .3 * Math.min(1, FF), UF.seekStartedWallMs = null
+        return null !== eI ? this.playBlob(aI, eI) : null !== AI && ("url" in AI ? XI.src = AI.url : this.loadParts(aI, AI.partUrls)), XI.addEventListener("seeked", (() => {
+          if (null !== aI.seekStartedWallMs) {
+            const II = (this.wallNowMs() - aI.seekStartedWallMs) / 1e3;
+            this.seekLatencyS = .7 * this.seekLatencyS + .3 * Math.min(1, II), aI.seekStartedWallMs = null
           }
-        })), VF.addEventListener("loadeddata", (() => {
-          this.slots.get(FF.sequence) === UF && this.failed.delete(FF.sequence)
-        })), VF.addEventListener("error", (() => {
-          this.slots.get(FF.sequence) === UF && (console.error(`Replay video segment ${FF.sequence} failed to load.`, VF.error), this.markFailed(FF))
-        })), this.watchFrames(UF), this.element.appendChild(VF), this.slots.set(FF.sequence, UF), UF
+        })), XI.addEventListener("loadeddata", (() => {
+          this.slots.get(II.sequence) === aI && this.failed.delete(II.sequence)
+        })), XI.addEventListener("error", (() => {
+          this.slots.get(II.sequence) === aI && (console.error(`Replay video segment ${II.sequence} failed to load.`, XI.error), this.markFailed(II))
+        })), this.watchFrames(aI), this.element.appendChild(XI), this.slots.set(II.sequence, aI), aI
       }
-      loadParts(FF, LF) {
-        this.blobs.load(FF.segment.sequence, LF, FF.abort.signal).then((LF => {
-          if (this.slots.get(FF.segment.sequence) === FF) return null === LF ? (console.error(`Replay video segment ${FF.segment.sequence} has no playable parts.`), void this.markFailed(FF.segment)) : void this.playBlob(FF, LF)
-        }), (LF => {
-          this.slots.get(FF.segment.sequence) === FF && (console.error(`Replay video segment ${FF.segment.sequence} failed to load.`, LF), this.markFailed(FF.segment))
+      loadParts(II, LI) {
+        this.blobs.load(II.segment.sequence, LI, II.abort.signal).then((LI => {
+          if (this.slots.get(II.segment.sequence) === II) return null === LI ? (console.error(`Replay video segment ${II.segment.sequence} has no playable parts.`), void this.markFailed(II.segment)) : void this.playBlob(II, LI)
+        }), (LI => {
+          this.slots.get(II.segment.sequence) === II && (console.error(`Replay video segment ${II.segment.sequence} failed to load.`, LI), this.markFailed(II.segment))
         }))
       }
-      playBlob(FF, LF) {
-        FF.objectUrl = URL.createObjectURL(LF), FF.video.src = FF.objectUrl
+      playBlob(II, LI) {
+        II.objectUrl = URL.createObjectURL(LI), II.video.src = II.objectUrl
       }
-      markFailed(FF) {
-        this.failed.add(FF.sequence), this.onLoadFailed()
+      markFailed(II) {
+        this.failed.add(II.sequence), this.onLoadFailed()
       }
-      showStill(FF) {
-        const LF = null !== FF && FF.url !== this.failedStillUrl ? FF : null;
-        null !== LF && this.stillImage.getAttribute("src") !== LF.url && (this.stillImage.src = LF.url);
-        const yF = null !== LF && this.stillImage.complete && this.stillImage.naturalWidth > 0;
-        yF !== this.stillShown && (this.stillImage.classList.toggle("brv-still-shown", yF), this.stillShown = yF)
+      showStill(II) {
+        const LI = null !== II && II.url !== this.failedStillUrl ? II : null;
+        null !== LI && this.stillImage.getAttribute("src") !== LI.url && (this.stillImage.src = LI.url);
+        const eI = null !== LI && this.stillImage.complete && this.stillImage.naturalWidth > 0;
+        eI !== this.stillShown && (this.stillImage.classList.toggle("brv-still-shown", eI), this.stillShown = eI)
       }
-      show(FF) {
-        var LF;
-        this.shown !== FF && (null === (LF = this.shown) || void 0 === LF || LF.video.classList.remove("brv-video-shown"), null === FF || void 0 === FF || FF.video.classList.add("brv-video-shown"), this.shown = FF)
+      show(II) {
+        var LI;
+        this.shown !== II && (null === (LI = this.shown) || void 0 === LI || LI.video.classList.remove("brv-video-shown"), null === II || void 0 === II || II.video.classList.add("brv-video-shown"), this.shown = II)
       }
-      evictExcept(FF) {
-        for (const [LF, yF] of this.slots) FF.includes(yF.segment) || (this.release(yF), this.slots.delete(LF))
+      evictExcept(II) {
+        for (const [LI, eI] of this.slots) II.includes(eI.segment) || (this.release(eI), this.slots.delete(LI))
       }
-      release(FF) {
-        this.shown === FF && (this.shown = null), FF.abort.abort(), FF.video.pause(), FF.video.removeAttribute("src"), FF.video.load(), FF.video.remove(), null !== FF.objectUrl && URL.revokeObjectURL(FF.objectUrl)
+      release(II) {
+        this.shown === II && (this.shown = null), II.abort.abort(), II.video.pause(), II.video.removeAttribute("src"), II.video.load(), II.video.remove(), null !== II.objectUrl && URL.revokeObjectURL(II.objectUrl)
       }
-      watchFrames(FF) {
+      watchFrames(II) {
         const {
-          video: LF
-        } = FF;
-        if ("function" !== typeof LF.requestVideoFrameCallback) return;
-        const yF = (EF, VF) => {
-          if (!this.slots.has(FF.segment.sequence)) return;
-          const UF = LF.ownerDocument.defaultView,
-            ZF = null === UF ? 0 : UF.performance.timeOrigin - performance.timeOrigin,
-            pF = py(FF.segment, this.clock.timeAtWall(VF.expectedDisplayTime + ZF)),
-            uF = this.lastPresented,
-            HF = this.wallNowMs() - this.lastSeekWallMs > 1e3;
-          if (null !== uF && uF.slot === FF && HF && this.clock.playing && VF.mediaTime > uF.mediaTimeS) {
-            const FF = Math.abs(function(FF, LF, yF) {
-              return yF < FF ? 1e3 * (yF - FF) : 1e3 * Math.max(0, yF - LF)
-            }(uF.mediaTimeS, VF.mediaTime, uF.clockMediaTimeS));
-            this.stats.frames++, this.stats.sumAbsDriftMs += FF, this.stats.maxAbsDriftMs = Math.max(this.stats.maxAbsDriftMs, FF), FF <= 1e3 * this.frameDurationS && this.stats.withinOneFrame++
+          video: LI
+        } = II;
+        if ("function" !== typeof LI.requestVideoFrameCallback) return;
+        const eI = (AI, XI) => {
+          if (!this.slots.has(II.segment.sequence)) return;
+          const aI = LI.ownerDocument.defaultView,
+            KI = null === aI ? 0 : aI.performance.timeOrigin - performance.timeOrigin,
+            SI = Se(II.segment, this.clock.timeAtWall(XI.expectedDisplayTime + KI)),
+            fI = this.lastPresented,
+            GI = this.wallNowMs() - this.lastSeekWallMs > 1e3;
+          if (null !== fI && fI.slot === II && GI && this.clock.playing && XI.mediaTime > fI.mediaTimeS) {
+            const II = Math.abs(function(II, LI, eI) {
+              return eI < II ? 1e3 * (eI - II) : 1e3 * Math.max(0, eI - LI)
+            }(fI.mediaTimeS, XI.mediaTime, fI.clockMediaTimeS));
+            this.stats.frames++, this.stats.sumAbsDriftMs += II, this.stats.maxAbsDriftMs = Math.max(this.stats.maxAbsDriftMs, II), II <= 1e3 * this.frameDurationS && this.stats.withinOneFrame++
           }
           this.lastPresented = {
-            slot: FF,
-            mediaTimeS: VF.mediaTime,
-            clockMediaTimeS: pF
-          }, LF.requestVideoFrameCallback(yF)
+            slot: II,
+            mediaTimeS: XI.mediaTime,
+            clockMediaTimeS: SI
+          }, LI.requestVideoFrameCallback(eI)
         };
-        LF.requestVideoFrameCallback(yF)
+        LI.requestVideoFrameCallback(eI)
       }
     }
-    const ry = 1 / 30,
-      Ay = ["#noa-canvas", "#noa-container"];
-    class Cy {
-      constructor(FF, LF) {
-        var yF, EF, VF, UF, ZF, pF, uF, HF;
-        let NF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.timeline = void 0, this.chapters = void 0, this.lowFps = void 0, this.stage = void 0, this.clock = void 0, this.annotations = void 0, this.videoLayer = void 0, this.domLayer = void 0, this.listeners = new Set, this.skipInactive = !0, this.ended = !1, this.frame = 0, this.lastState = null, this.urlRefresher = void 0, this.Kr = () => {
-          this.frame = requestAnimationFrame(this.Kr);
-          const FF = performance.now();
+    const ye = 1 / 30,
+      Te = ["#noa-canvas", "#noa-container"];
+    class He {
+      constructor(II, LI) {
+        var eI, AI, XI, aI, KI, SI, fI, GI;
+        let uI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.timeline = void 0, this.chapters = void 0, this.lowFps = void 0, this.stage = void 0, this.clock = void 0, this.annotations = void 0, this.videoLayer = void 0, this.domLayer = void 0, this.listeners = new Set, this.skipInactive = !0, this.ended = !1, this.frame = 0, this.lastState = null, this.urlRefresher = void 0, this.gy = () => {
+          this.frame = requestAnimationFrame(this.gy);
+          const II = performance.now();
           this.applySkips();
-          const LF = this.clock.timeMs();
-          this.annotations.update(LF, this.clock.speed), this.videoLayer.update(LF), null === this.domLayer ? this.stage.setViewport(this.videoLayer.getVideoSizeAt(LF)) : this.domLayer.update(LF, this.clock.playing, FF);
-          const yF = this.getState();
-          (null === this.lastState || function(FF, LF) {
-            return Object.keys(FF).some((yF => "positionMs" === yF ? Math.floor(FF.positionMs / 1e3) !== Math.floor(LF.positionMs / 1e3) : FF[yF] !== LF[yF]))
-          }(yF, this.lastState)) && this.emitState(yF)
+          const LI = this.clock.timeMs();
+          this.annotations.update(LI, this.clock.speed), this.videoLayer.update(LI), null === this.domLayer ? this.stage.setViewport(this.videoLayer.getVideoSizeAt(LI)) : this.domLayer.update(LI, this.clock.playing, II);
+          const eI = this.getState();
+          (null === this.lastState || function(II, LI) {
+            return Object.keys(II).some((eI => "positionMs" === eI ? Math.floor(II.positionMs / 1e3) !== Math.floor(LI.positionMs / 1e3) : II[eI] !== LI[eI]))
+          }(eI, this.lastState)) && this.emitState(eI)
         };
-        const rF = () => performance.now();
-        this.lowFps = null !== (yF = NF.lowFps) && void 0 !== yF ? yF : 25;
-        const AF = new BF(LF.domEvents);
-        this.timeline = new KF(LF.windows.length > 0 ? LF.windows : [mF(LF, AF)]), this.chapters = [...LF.chapters].sort(((FF, LF) => FF.startMs - LF.startMs)), this.annotations = new rL(LF, AF, this.timeline, {
-          inactivityThresholdMs: null !== (EF = NF.inactivityThresholdMs) && void 0 !== EF ? EF : 1e4,
-          loadTelemetryChunk: null !== (VF = NF.loadTelemetryChunk) && void 0 !== VF ? VF : null,
-          telemetryUrls: null !== (UF = NF.telemetryUrls) && void 0 !== UF ? UF : null,
+        const yI = () => performance.now();
+        this.lowFps = null !== (eI = uI.lowFps) && void 0 !== eI ? eI : 25;
+        const TI = new EI(LI.domEvents);
+        this.timeline = new ZI(LI.windows.length > 0 ? LI.windows : [QI(LI, TI)]), this.chapters = [...LI.chapters].sort(((II, LI) => II.startMs - LI.startMs)), this.annotations = new yL(LI, TI, this.timeline, {
+          inactivityThresholdMs: null !== (AI = uI.inactivityThresholdMs) && void 0 !== AI ? AI : 1e4,
+          loadTelemetryChunk: null !== (XI = uI.loadTelemetryChunk) && void 0 !== XI ? XI : null,
+          telemetryUrls: null !== (aI = uI.telemetryUrls) && void 0 !== aI ? aI : null,
           onTelemetryFailed: () => {
             this.urlRefresher.request()
           }
-        }), this.urlRefresher = new EL(null !== (ZF = NF.refreshUrls) && void 0 !== ZF ? ZF : null, (FF => {
-          this.videoLayer.replaceSegments(cF(FF.videoSegments), FF.still), this.videoLayer.noteClockJump(), this.annotations.replaceTelemetryUrls(FF.telemetryChunks)
-        })), this.clock = new hF(this.timeline.startMs, rF), this.stage = new iL(FF, (() => {
-          var FF;
-          null === (FF = this.domLayer) || void 0 === FF || FF.invalidateCanvasRect()
-        })), this.videoLayer = new Ny(cF(LF.videoSegments), LF.still, this.clock, ry, rF, null !== (pF = NF.segmentUrls) && void 0 !== pF ? pF : null, (() => {
+        }), this.urlRefresher = new AL(null !== (KI = uI.refreshUrls) && void 0 !== KI ? KI : null, (II => {
+          this.videoLayer.replaceSegments(jI(II.videoSegments), II.still), this.videoLayer.noteClockJump(), this.annotations.replaceTelemetryUrls(II.telemetryChunks)
+        })), this.clock = new iI(this.timeline.startMs, yI), this.stage = new kL(II, (() => {
+          var II;
+          null === (II = this.domLayer) || void 0 === II || II.invalidateCanvasRect()
+        })), this.videoLayer = new ue(jI(LI.videoSegments), LI.still, this.clock, ye, yI, null !== (SI = uI.segmentUrls) && void 0 !== SI ? SI : null, (() => {
           this.urlRefresher.request()
-        })), this.domLayer = xL.create(this.stage.element, LF.domEvents, LF.recordedPointer, AF, null !== (uF = NF.canvasSelectors) && void 0 !== uF ? uF : Ay, null !== (HF = NF.resourceHosts) && void 0 !== HF ? HF : [], this.videoLayer, (FF => {
-          this.stage.setViewport(FF)
-        })), null === this.domLayer && (this.stage.element.classList.add("brv-stage-video-only"), this.stage.element.appendChild(this.videoLayer.element)), this.syncDom(), this.Kr()
+        })), this.domLayer = PL.create(this.stage.element, LI.domEvents, LI.recordedPointer, TI, null !== (fI = uI.canvasSelectors) && void 0 !== fI ? fI : Te, null !== (GI = uI.resourceHosts) && void 0 !== GI ? GI : [], this.videoLayer, (II => {
+          this.stage.setViewport(II)
+        })), null === this.domLayer && (this.stage.element.classList.add("brv-stage-video-only"), this.stage.element.appendChild(this.videoLayer.element)), this.syncDom(), this.gy()
       }
       get markers() {
         return this.annotations.markers
@@ -1809,21 +1809,21 @@ export const modules = {
       get input() {
         return this.annotations.input
       }
-      subscribe(FF) {
-        return this.listeners.add(FF), FF(this.getState()), () => {
-          this.listeners.delete(FF)
+      subscribe(II) {
+        return this.listeners.add(II), II(this.getState()), () => {
+          this.listeners.delete(II)
         }
       }
       getState() {
-        const FF = this.clock.timeMs();
+        const II = this.clock.timeMs();
         return {
-          positionMs: this.timeline.toPosition(FF),
+          positionMs: this.timeline.toPosition(II),
           durationMs: this.timeline.durationMs,
           playing: this.clock.playing,
           speed: this.clock.speed,
           skipInactive: this.skipInactive,
           ended: this.ended,
-          notice: this.getNotice(FF),
+          notice: this.getNotice(II),
           telemetryChunksLoaded: this.annotations.telemetryChunksLoaded
         }
       }
@@ -1845,74 +1845,74 @@ export const modules = {
       togglePlay() {
         this.clock.playing ? this.pause() : this.play()
       }
-      seekToPosition(FF) {
-        this.seekToTime(this.timeline.toTime(FF))
+      seekToPosition(II) {
+        this.seekToTime(this.timeline.toTime(II))
       }
-      seekBy(FF) {
-        this.seekToPosition(this.timeline.toPosition(this.clock.timeMs()) + FF)
+      seekBy(II) {
+        this.seekToPosition(this.timeline.toPosition(this.clock.timeMs()) + II)
       }
-      stepFrame(FF) {
-        this.clock.pause(), this.seekBy(FF * ry * 1e3)
+      stepFrame(II) {
+        this.clock.pause(), this.seekBy(II * ye * 1e3)
       }
-      setSpeed(FF) {
-        var LF;
-        this.clock.setSpeed(FF), null === (LF = this.domLayer) || void 0 === LF || LF.setSpeed(FF), this.emit()
+      setSpeed(II) {
+        var LI;
+        this.clock.setSpeed(II), null === (LI = this.domLayer) || void 0 === LI || LI.setSpeed(II), this.emit()
       }
-      setSkipInactive(FF) {
-        this.skipInactive = FF, this.emit()
+      setSkipInactive(II) {
+        this.skipInactive = II, this.emit()
       }
-      goToChapter(FF) {
-        const LF = this.clock.timeMs(),
-          yF = 1 === FF ? this.chapters.find((FF => FF.startMs > LF + 500)) : this.chapters.findLast((FF => FF.startMs < LF - 2e3));
-        void 0 !== yF && this.seekToTime(yF.startMs)
+      goToChapter(II) {
+        const LI = this.clock.timeMs(),
+          eI = 1 === II ? this.chapters.find((II => II.startMs > LI + 500)) : this.chapters.findLast((II => II.startMs < LI - 2e3));
+        void 0 !== eI && this.seekToTime(eI.startMs)
       }
       destroy() {
-        var FF;
-        cancelAnimationFrame(this.frame), this.urlRefresher.destroy(), this.annotations.destroy(), null === (FF = this.domLayer) || void 0 === FF || FF.destroy(), this.videoLayer.destroy(), this.stage.destroy(), this.listeners.clear()
+        var II;
+        cancelAnimationFrame(this.frame), this.urlRefresher.destroy(), this.annotations.destroy(), null === (II = this.domLayer) || void 0 === II || II.destroy(), this.videoLayer.destroy(), this.stage.destroy(), this.listeners.clear()
       }
-      getNotice(FF) {
-        return this.annotations.isHiddenAt(FF) ? "tabHidden" : this.videoLayer.failedAt(FF) && !this.urlRefresher.refreshing ? "videoFailed" : null !== this.domLayer || this.videoLayer.visible ? this.annotations.isVideoGapAt(FF) ? "videoGap" : null : "nothingToShow"
+      getNotice(II) {
+        return this.annotations.isHiddenAt(II) ? "tabHidden" : this.videoLayer.failedAt(II) && !this.urlRefresher.refreshing ? "videoFailed" : null !== this.domLayer || this.videoLayer.visible ? this.annotations.isVideoGapAt(II) ? "videoGap" : null : "nothingToShow"
       }
       applySkips() {
-        var FF;
+        var II;
         if (!this.clock.playing) return;
-        const LF = this.clock.timeMs(),
-          yF = this.timeline.nextPlayableTime(LF);
-        if (null === yF) return this.clock.pause(), this.clock.seek(this.timeline.endMs), this.ended = !0, this.syncDom(), void this.emit();
-        const EF = this.skipInactive ? this.annotations.inactiveRanges.find((FF => yF >= FF.startMs && yF < FF.endMs - 500)) : void 0,
-          VF = null !== (FF = null === EF || void 0 === EF ? void 0 : EF.endMs) && void 0 !== FF ? FF : yF;
-        VF !== LF && this.seekToTime(VF)
+        const LI = this.clock.timeMs(),
+          eI = this.timeline.nextPlayableTime(LI);
+        if (null === eI) return this.clock.pause(), this.clock.seek(this.timeline.endMs), this.ended = !0, this.syncDom(), void this.emit();
+        const AI = this.skipInactive ? this.annotations.inactiveRanges.find((II => eI >= II.startMs && eI < II.endMs - 500)) : void 0,
+          XI = null !== (II = null === AI || void 0 === AI ? void 0 : AI.endMs) && void 0 !== II ? II : eI;
+        XI !== LI && this.seekToTime(XI)
       }
-      seekToTime(FF) {
-        this.ended = !1, this.clock.seek(Math.max(this.timeline.startMs, Math.min(this.timeline.endMs, FF))), this.videoLayer.noteClockJump(), this.syncDom(), this.emit()
+      seekToTime(II) {
+        this.ended = !1, this.clock.seek(Math.max(this.timeline.startMs, Math.min(this.timeline.endMs, II))), this.videoLayer.noteClockJump(), this.syncDom(), this.emit()
       }
       syncDom() {
-        var FF;
-        null === (FF = this.domLayer) || void 0 === FF || FF.sync(this.clock.timeMs(), this.clock.playing)
+        var II;
+        null === (II = this.domLayer) || void 0 === II || II.sync(this.clock.timeMs(), this.clock.playing)
       }
       emit() {
         this.emitState(this.getState())
       }
-      emitState(FF) {
-        this.lastState = FF;
-        for (const LF of this.listeners) LF(FF)
+      emitState(II) {
+        this.lastState = II;
+        for (const LI of this.listeners) LI(II)
       }
     }
-    const Jy = 2500,
-      Gy = 5;
+    const ve = 2500,
+      ce = 5;
 
-    function ey(FF) {
+    function Je(II) {
       let {
-        label: LF,
-        held: yF,
-        wide: EF = !1
-      } = FF;
-      return (0, eF.jsx)("span", {
-        className: `brv-key${yF?" brv-key-held":""}${EF?" brv-key-wide":""}`,
-        children: LF
+        label: LI,
+        held: eI,
+        wide: AI = !1
+      } = II;
+      return (0, JI.jsx)("span", {
+        className: `brv-key${eI?" brv-key-held":""}${AI?" brv-key-wide":""}`,
+        children: LI
       })
     }
-    const by = [{
+    const Be = [{
       action: "primary",
       className: "brv-mouse-left"
     }, {
@@ -1923,136 +1923,136 @@ export const modules = {
       className: "brv-mouse-right"
     }];
 
-    function vy(FF) {
-      const [LF, yF] = (0, EF.useState)({
+    function he(II) {
+      const [LI, eI] = (0, AI.useState)({
         bits: 0,
         presses: []
       });
-      return (0, EF.useEffect)((() => {
-        let LF = 0,
-          EF = "";
-        const VF = () => {
-          LF = requestAnimationFrame(VF);
-          const UF = FF.timeline.toTime(FF.getPositionMs()),
+      return (0, AI.useEffect)((() => {
+        let LI = 0,
+          AI = "";
+        const XI = () => {
+          LI = requestAnimationFrame(XI);
+          const aI = II.timeline.toTime(II.getPositionMs()),
             {
-              actions: ZF,
-              keys: pF
-            } = FF.input,
-            AF = function(FF, LF) {
-              const yF = HF(FF, LF);
-              return yF < 0 ? 0 : FF[yF].bits
-            }(ZF, UF),
-            CF = function(FF, LF, yF, EF) {
-              const VF = Math.floor(LF / yF) * yF,
-                UF = new Map;
-              for (let ZF = HF(FF, VF + yF); ZF >= 0 && FF[ZF].atMs >= VF; ZF--) {
-                const LF = FF[ZF];
-                if (!LF.down || !LF.inPlay || LF.atMs === VF + yF) continue;
-                const EF = {
-                    code: LF.code,
-                    unbound: uF(LF)
+              actions: KI,
+              keys: SI
+            } = II.input,
+            TI = function(II, LI) {
+              const eI = GI(II, LI);
+              return eI < 0 ? 0 : II[eI].bits
+            }(KI, aI),
+            HI = function(II, LI, eI, AI) {
+              const XI = Math.floor(LI / eI) * eI,
+                aI = new Map;
+              for (let KI = GI(II, XI + eI); KI >= 0 && II[KI].atMs >= XI; KI--) {
+                const LI = II[KI];
+                if (!LI.down || !LI.inPlay || LI.atMs === XI + eI) continue;
+                const AI = {
+                    code: LI.code,
+                    unbound: fI(LI)
                   },
-                  pF = NF(EF),
-                  HF = UF.get(pF);
-                void 0 === HF ? UF.set(pF, {
-                  key: EF,
+                  SI = uI(AI),
+                  GI = aI.get(SI);
+                void 0 === GI ? aI.set(SI, {
+                  key: AI,
                   presses: 1
-                }) : HF.presses++
+                }) : GI.presses++
               }
-              return [...UF].sort(((FF, LF) => rF([FF[0], FF[1].presses], [LF[0], LF[1].presses]))).slice(0, EF).map((FF => {
+              return [...aI].sort(((II, LI) => yI([II[0], II[1].presses], [LI[0], LI[1].presses]))).slice(0, AI).map((II => {
                 let [, {
-                  key: LF
-                }] = FF;
-                return LF
+                  key: LI
+                }] = II;
+                return LI
               }))
-            }(pF, UF, Jy, Gy),
-            JF = `${AF};${CF.map((FF=>NF(FF))).join(",")}`;
-          JF !== EF && (EF = JF, yF({
-            bits: AF,
-            presses: CF
+            }(SI, aI, ve, ce),
+            vI = `${TI};${HI.map((II=>uI(II))).join(",")}`;
+          vI !== AI && (AI = vI, eI({
+            bits: TI,
+            presses: HI
           }))
         };
-        return VF(), () => {
-          cancelAnimationFrame(LF)
+        return XI(), () => {
+          cancelAnimationFrame(LI)
         }
-      }), [FF]), LF
+      }), [II]), LI
     }
 
-    function Qy(FF) {
+    function pe(II) {
       let {
-        controller: LF,
-        labels: yF
-      } = FF;
+        controller: LI,
+        labels: eI
+      } = II;
       const {
-        bits: EF,
-        presses: VF
-      } = vy(LF), UF = FF => function(FF, LF) {
-        return 0 !== (FF & 1 << ZF.indexOf(LF))
-      }(EF, FF);
-      return (0, eF.jsxs)("div", {
+        bits: AI,
+        presses: XI
+      } = he(LI), aI = II => function(II, LI) {
+        return 0 !== (II & 1 << KI.indexOf(LI))
+      }(AI, II);
+      return (0, JI.jsxs)("div", {
         className: "brv-input",
         "aria-hidden": !0,
-        children: [(0, eF.jsx)("div", {
+        children: [(0, JI.jsx)("div", {
           className: "brv-input-slot",
-          children: VF.map((FF => {
-            const LF = CF(FF.code);
-            return (0, eF.jsx)("span", {
-              className: FF.unbound ? "brv-input-press brv-input-press-unbound" : "brv-input-press",
-              children: FF.unbound ? yF.unboundKey(LF) : LF
-            }, NF(FF))
+          children: XI.map((II => {
+            const LI = HI(II.code);
+            return (0, JI.jsx)("span", {
+              className: II.unbound ? "brv-input-press brv-input-press-unbound" : "brv-input-press",
+              children: II.unbound ? eI.unboundKey(LI) : LI
+            }, uI(II))
           }))
-        }), (0, eF.jsxs)("div", {
+        }), (0, JI.jsxs)("div", {
           className: "brv-input-devices",
-          children: [(0, eF.jsxs)("div", {
+          children: [(0, JI.jsxs)("div", {
             className: "brv-keys",
-            children: [(0, eF.jsx)("div", {
+            children: [(0, JI.jsx)("div", {
               className: "brv-keys-row",
-              children: (0, eF.jsx)(ey, {
+              children: (0, JI.jsx)(Je, {
                 label: "W",
-                held: UF("forward")
+                held: aI("forward")
               })
-            }), (0, eF.jsxs)("div", {
+            }), (0, JI.jsxs)("div", {
               className: "brv-keys-row",
-              children: [(0, eF.jsx)(ey, {
+              children: [(0, JI.jsx)(Je, {
                 label: "A",
-                held: UF("left")
-              }), (0, eF.jsx)(ey, {
+                held: aI("left")
+              }), (0, JI.jsx)(Je, {
                 label: "S",
-                held: UF("backward")
-              }), (0, eF.jsx)(ey, {
+                held: aI("backward")
+              }), (0, JI.jsx)(Je, {
                 label: "D",
-                held: UF("right")
+                held: aI("right")
               })]
-            }), (0, eF.jsxs)("div", {
+            }), (0, JI.jsxs)("div", {
               className: "brv-keys-row",
-              children: [(0, eF.jsx)(ey, {
+              children: [(0, JI.jsx)(Je, {
                 label: "Shift",
-                held: UF("sprint")
-              }), (0, eF.jsx)(ey, {
+                held: aI("sprint")
+              }), (0, JI.jsx)(Je, {
                 label: "Ctrl",
-                held: UF("crouch")
-              }), (0, eF.jsx)(ey, {
+                held: aI("crouch")
+              }), (0, JI.jsx)(Je, {
                 label: "Space",
-                held: UF("jump"),
+                held: aI("jump"),
                 wide: !0
               })]
             })]
-          }), (0, eF.jsx)("div", {
+          }), (0, JI.jsx)("div", {
             className: "brv-mouse",
-            children: by.map((FF => {
+            children: Be.map((II => {
               let {
-                action: LF,
-                className: yF
-              } = FF;
-              return (0, eF.jsx)("span", {
-                className: `${yF}${UF(LF)?" brv-key-held":""}`
-              }, LF)
+                action: LI,
+                className: eI
+              } = II;
+              return (0, JI.jsx)("span", {
+                className: `${eI}${aI(LI)?" brv-key-held":""}`
+              }, LI)
             }))
           })]
         })]
       })
     }
-    const My = {
+    const ze = {
       play: "Play (space)",
       pause: "Pause (space)",
       speed: "Playback speed",
@@ -2065,113 +2065,113 @@ export const modules = {
       error: "Error",
       graphicsCrash: "The game's graphics crashed",
       death: "Died",
-      fps: FF => `${FF} FPS`,
+      fps: II => `${II} FPS`,
       keys: "Keys",
-      unboundKey: FF => `${FF} does nothing here`,
-      unboundKeys: FF => `${FF} did nothing`
+      unboundKey: II => `${II} does nothing here`,
+      unboundKeys: II => `${II} did nothing`
     };
 
-    function wy(FF) {
+    function de(II) {
       let {
-        path: LF
-      } = FF;
-      return (0, eF.jsx)("svg", {
+        path: LI
+      } = II;
+      return (0, JI.jsx)("svg", {
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: (0, eF.jsx)("path", {
-          d: LF
+        children: (0, JI.jsx)("path", {
+          d: LI
         })
       })
     }
-    const ay = {
+    const Ce = {
       play: "M7 4v16l13-8z",
       pause: "M6 4h4v16H6zm8 0h4v16h-4z",
       fullscreen: "M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z"
     };
 
-    function Ry(FF) {
+    function we(II) {
       let {
-        label: LF,
-        onClick: yF,
-        children: EF
-      } = FF;
-      return (0, eF.jsx)("button", {
+        label: LI,
+        onClick: eI,
+        children: AI
+      } = II;
+      return (0, JI.jsx)("button", {
         type: "button",
         className: "brv-button",
-        title: LF,
-        "aria-label": LF,
-        onClick: yF,
-        children: EF
+        title: LI,
+        "aria-label": LI,
+        onClick: eI,
+        children: AI
       })
     }
 
-    function qy(FF) {
+    function me(II) {
       if (!document.fullscreenEnabled) return;
-      (document.fullscreenElement === FF ? document.exitFullscreen() : FF.requestFullscreen()).catch((FF => {
-        console.warn("Couldn't toggle fullscreen.", FF)
+      (document.fullscreenElement === II ? document.exitFullscreen() : II.requestFullscreen()).catch((II => {
+        console.warn("Couldn't toggle fullscreen.", II)
       }))
     }
 
-    function gy(FF) {
+    function Ue(II) {
       let {
-        data: LF,
-        className: yF,
-        autoPlay: VF = !1,
-        options: UF,
-        labels: ZF = My,
-        onController: pF
-      } = FF;
-      const uF = (0, EF.useRef)(null),
-        HF = (0, EF.useRef)(null),
-        NF = (0, EF.useRef)(UF);
-      NF.current = UF;
-      const rF = (0, EF.useRef)(VF);
-      rF.current = VF;
-      const AF = (0, EF.useRef)(pF);
-      AF.current = pF;
-      const [CF, JF] = (0, EF.useState)(null), [GF, bF] = (0, EF.useState)(null), [QF, MF] = (0, EF.useState)(!0), wF = () => {
-        MF((FF => !FF))
+        data: LI,
+        className: eI,
+        autoPlay: XI = !1,
+        options: aI,
+        labels: KI = ze,
+        onController: SI
+      } = II;
+      const fI = (0, AI.useRef)(null),
+        GI = (0, AI.useRef)(null),
+        uI = (0, AI.useRef)(aI);
+      uI.current = aI;
+      const yI = (0, AI.useRef)(XI);
+      yI.current = XI;
+      const TI = (0, AI.useRef)(SI);
+      TI.current = SI;
+      const [HI, vI] = (0, AI.useState)(null), [cI, BI] = (0, AI.useState)(null), [pI, zI] = (0, AI.useState)(!0), dI = () => {
+        zI((II => !II))
       };
-      (0, EF.useEffect)((() => {
-        var FF;
-        ! function(FF) {
-          if (null !== FF.getElementById(OL)) return;
-          const LF = FF.createElement("style");
-          LF.id = OL, LF.textContent = YL, FF.head.appendChild(LF)
+      (0, AI.useEffect)((() => {
+        var II;
+        ! function(II) {
+          if (null !== II.getElementById(qL)) return;
+          const LI = II.createElement("style");
+          LI.id = qL, LI.textContent = gL, II.head.appendChild(LI)
         }(document);
-        const yF = new Cy(uF.current, LF, NF.current),
-          EF = yF.subscribe(bF);
-        return JF(yF), null === (FF = AF.current) || void 0 === FF || FF.call(AF, yF), rF.current && yF.play(), HF.current.focus({
+        const eI = new He(fI.current, LI, uI.current),
+          AI = eI.subscribe(BI);
+        return vI(eI), null === (II = TI.current) || void 0 === II || II.call(TI, eI), yI.current && eI.play(), GI.current.focus({
           preventScroll: !0
         }), () => {
-          var FF;
-          EF(), yF.destroy(), null === (FF = AF.current) || void 0 === FF || FF.call(AF, null)
+          var II;
+          AI(), eI.destroy(), null === (II = TI.current) || void 0 === II || II.call(TI, null)
         }
-      }), [LF]);
-      const RF = null !== CF && CF.input.inputRecorded,
-        qF = null === CF || null === GF ? void 0 : CF.chapters.findLast((FF => CF.timeline.toPosition(FF.startMs) <= GF.positionMs));
-      return (0, eF.jsxs)("div", {
-        ref: HF,
-        className: void 0 === yF ? "brv-player" : `brv-player ${yF}`,
+      }), [LI]);
+      const wI = null !== HI && HI.input.inputRecorded,
+        mI = null === HI || null === cI ? void 0 : HI.chapters.findLast((II => HI.timeline.toPosition(II.startMs) <= cI.positionMs));
+      return (0, JI.jsxs)("div", {
+        ref: GI,
+        className: void 0 === eI ? "brv-player" : `brv-player ${eI}`,
         tabIndex: 0,
-        onKeyDown: FF => {
-          if (FF.target instanceof HTMLSelectElement) return;
-          if (" " === FF.key && FF.target !== FF.currentTarget && FF.target instanceof HTMLButtonElement) return;
-          const LF = function(FF) {
+        onKeyDown: II => {
+          if (II.target instanceof HTMLSelectElement) return;
+          if (" " === II.key && II.target !== II.currentTarget && II.target instanceof HTMLButtonElement) return;
+          const LI = function(II) {
             let {
-              key: LF,
-              shiftKey: yF,
-              ctrlKey: EF,
-              metaKey: VF,
-              altKey: UF
-            } = FF;
-            if (EF || VF || UF) return null;
-            const ZF = Number(LF) - 1;
-            if (/^[1-9]$/.test(LF) && ZF < IF.length) return {
+              key: LI,
+              shiftKey: eI,
+              ctrlKey: AI,
+              metaKey: XI,
+              altKey: aI
+            } = II;
+            if (AI || XI || aI) return null;
+            const KI = Number(LI) - 1;
+            if (/^[1-9]$/.test(LI) && KI < OI.length) return {
               type: "setSpeed",
-              speed: IF[ZF]
+              speed: OI[KI]
             };
-            switch (LF.toLowerCase()) {
+            switch (LI.toLowerCase()) {
               case " ":
               case "k":
                 return {
@@ -2179,11 +2179,11 @@ export const modules = {
                 };
               case "arrowleft":
                 return {
-                  type: "seekBy", deltaMs: yF ? -1e3 : -5e3
+                  type: "seekBy", deltaMs: eI ? -1e3 : -5e3
                 };
               case "arrowright":
                 return {
-                  type: "seekBy", deltaMs: yF ? 1e3 : 5e3
+                  type: "seekBy", deltaMs: eI ? 1e3 : 5e3
                 };
               case "j":
                 return {
@@ -2203,7 +2203,7 @@ export const modules = {
                 };
               case "n":
                 return {
-                  type: "chapter", direction: yF ? -1 : 1
+                  type: "chapter", direction: eI ? -1 : 1
                 };
               case "s":
                 return {
@@ -2220,266 +2220,266 @@ export const modules = {
               default:
                 return null
             }
-          }(FF);
-          null !== LF && null !== CF && null !== GF && (FF.preventDefault(), function(FF, LF, yF, EF) {
-            switch (LF.type) {
+          }(II);
+          null !== LI && null !== HI && null !== cI && (II.preventDefault(), function(II, LI, eI, AI) {
+            switch (LI.type) {
               case "togglePlay":
-                FF.togglePlay();
+                II.togglePlay();
                 break;
               case "seekBy":
-                FF.seekBy(LF.deltaMs);
+                II.seekBy(LI.deltaMs);
                 break;
               case "stepFrame":
-                FF.stepFrame(LF.direction);
+                II.stepFrame(LI.direction);
                 break;
               case "setSpeed":
-                FF.setSpeed(LF.speed);
+                II.setSpeed(LI.speed);
                 break;
               case "chapter":
-                FF.goToChapter(LF.direction);
+                II.goToChapter(LI.direction);
                 break;
               case "toggleSkipInactive":
-                FF.setSkipInactive(!yF.skipInactive);
+                II.setSkipInactive(!eI.skipInactive);
                 break;
               case "toggleFullscreen":
-                qy(EF.root);
+                me(AI.root);
                 break;
               case "toggleKeys":
-                EF.toggleKeys()
+                AI.toggleKeys()
             }
-          }(CF, LF, GF, {
-            root: FF.currentTarget,
-            toggleKeys: wF
+          }(HI, LI, cI, {
+            root: II.currentTarget,
+            toggleKeys: dI
           }))
         },
-        children: [(0, eF.jsxs)("div", {
-          ref: uF,
+        children: [(0, JI.jsxs)("div", {
+          ref: fI,
           className: "brv-viewport",
           onClick: () => {
-            null === CF || void 0 === CF || CF.togglePlay()
+            null === HI || void 0 === HI || HI.togglePlay()
           },
-          children: [null !== GF && null !== GF.notice && (0, eF.jsx)("div", {
+          children: [null !== cI && null !== cI.notice && (0, JI.jsx)("div", {
             className: "brv-overlay",
-            children: ZF[GF.notice]
-          }), null !== CF && QF && RF && (0, eF.jsx)(Qy, {
-            controller: CF,
-            labels: ZF
+            children: KI[cI.notice]
+          }), null !== HI && pI && wI && (0, JI.jsx)(pe, {
+            controller: HI,
+            labels: KI
           })]
-        }), null !== CF && null !== GF && (0, eF.jsxs)(eF.Fragment, {
-          children: [(0, eF.jsx)(aF, {
-            controller: CF,
-            frames: CF.frames,
-            input: CF.input,
-            markers: CF.markers,
-            inactiveRanges: CF.inactiveRanges,
-            videoGaps: CF.videoGaps,
-            labels: ZF
-          }), CF.chapters.length > 1 && (0, eF.jsx)("div", {
+        }), null !== HI && null !== cI && (0, JI.jsxs)(JI.Fragment, {
+          children: [(0, JI.jsx)(CI, {
+            controller: HI,
+            frames: HI.frames,
+            input: HI.input,
+            markers: HI.markers,
+            inactiveRanges: HI.inactiveRanges,
+            videoGaps: HI.videoGaps,
+            labels: KI
+          }), HI.chapters.length > 1 && (0, JI.jsx)("div", {
             className: "brv-chapters",
-            children: CF.chapters.map((FF => (0, eF.jsxs)("button", {
+            children: HI.chapters.map((II => (0, JI.jsxs)("button", {
               type: "button",
-              className: FF === qF ? "brv-chapter brv-chapter-current" : "brv-chapter",
+              className: II === mI ? "brv-chapter brv-chapter-current" : "brv-chapter",
               onClick: () => {
-                CF.seekToPosition(CF.timeline.toPosition(FF.startMs))
+                HI.seekToPosition(HI.timeline.toPosition(II.startMs))
               },
-              children: [FF.label, " \xb7 ", vF(FF.endMs - FF.startMs)]
-            }, FF.startMs)))
-          }), (0, eF.jsxs)("div", {
+              children: [II.label, " \xb7 ", hI(II.endMs - II.startMs)]
+            }, II.startMs)))
+          }), (0, JI.jsxs)("div", {
             className: "brv-controls",
-            children: [(0, eF.jsx)(Ry, {
-              label: GF.playing ? ZF.pause : ZF.play,
+            children: [(0, JI.jsx)(we, {
+              label: cI.playing ? KI.pause : KI.play,
               onClick: () => {
-                CF.togglePlay()
+                HI.togglePlay()
               },
-              children: (0, eF.jsx)(wy, {
-                path: GF.playing ? ay.pause : ay.play
+              children: (0, JI.jsx)(de, {
+                path: cI.playing ? Ce.pause : Ce.play
               })
-            }), (0, eF.jsxs)("span", {
+            }), (0, JI.jsxs)("span", {
               className: "brv-time",
-              children: [vF(GF.positionMs), " / ", vF(GF.durationMs)]
-            }), (0, eF.jsx)("select", {
+              children: [hI(cI.positionMs), " / ", hI(cI.durationMs)]
+            }), (0, JI.jsx)("select", {
               className: "brv-speed",
-              value: GF.speed,
-              title: `${ZF.speed} (1-${IF.length})`,
-              "aria-label": ZF.speed,
-              onChange: FF => {
-                CF.setSpeed(Number(FF.target.value))
+              value: cI.speed,
+              title: `${KI.speed} (1-${OI.length})`,
+              "aria-label": KI.speed,
+              onChange: II => {
+                HI.setSpeed(Number(II.target.value))
               },
-              children: IF.map((FF => (0, eF.jsxs)("option", {
-                value: FF,
-                children: [FF, "x"]
-              }, FF)))
-            }), (0, eF.jsxs)("button", {
+              children: OI.map((II => (0, JI.jsxs)("option", {
+                value: II,
+                children: [II, "x"]
+              }, II)))
+            }), (0, JI.jsxs)("button", {
               type: "button",
               role: "switch",
               className: "brv-switch",
-              "aria-checked": GF.skipInactive,
-              title: `${ZF.skipInactive} (S)`,
+              "aria-checked": cI.skipInactive,
+              title: `${KI.skipInactive} (S)`,
               onClick: () => {
-                CF.setSkipInactive(!GF.skipInactive)
+                HI.setSkipInactive(!cI.skipInactive)
               },
-              children: [(0, eF.jsx)("span", {
+              children: [(0, JI.jsx)("span", {
                 className: "brv-switch-track",
                 "aria-hidden": !0
-              }), ZF.skipInactive]
-            }), RF && (0, eF.jsxs)("button", {
+              }), KI.skipInactive]
+            }), wI && (0, JI.jsxs)("button", {
               type: "button",
               role: "switch",
               className: "brv-switch",
-              "aria-checked": QF,
-              title: `${ZF.keys} (I)`,
-              onClick: wF,
-              children: [(0, eF.jsx)("span", {
+              "aria-checked": pI,
+              title: `${KI.keys} (I)`,
+              onClick: dI,
+              children: [(0, JI.jsx)("span", {
                 className: "brv-switch-track",
                 "aria-hidden": !0
-              }), ZF.keys]
-            }), document.fullscreenEnabled && (0, eF.jsx)(Ry, {
-              label: ZF.fullscreen,
+              }), KI.keys]
+            }), document.fullscreenEnabled && (0, JI.jsx)(we, {
+              label: KI.fullscreen,
               onClick: () => {
-                qy(HF.current)
+                me(GI.current)
               },
-              children: (0, eF.jsx)(wy, {
-                path: ay.fullscreen
+              children: (0, JI.jsx)(de, {
+                path: Ce.fullscreen
               })
             })]
           })]
         })]
       })
     }
-    var fy = yF(8056);
-    const ty = ["bloxd.io", window.location.hostname];
+    var se = eI(7949);
+    const We = ["bloxd.io", window.location.hostname];
 
-    function Xy(FF) {
+    function Fe(II) {
       let {
-        gameAnalyticsId: LF,
-        recordingId: yF,
-        userContext: VF,
-        autoPlay: UF
-      } = FF;
+        gameAnalyticsId: LI,
+        recordingId: eI,
+        userContext: XI,
+        autoPlay: aI
+      } = II;
       const {
-        t: ZF
-      } = (0, qF.H)(), [pF, uF] = (0, EF.useState)({
+        t: KI
+      } = (0, mI.C)(), [SI, fI] = (0, AI.useState)({
         status: "loading"
-      }), [HF, NF] = (0, EF.useState)(0), rF = (0, EF.useMemo)((() => function(FF) {
+      }), [GI, uI] = (0, AI.useState)(0), yI = (0, AI.useMemo)((() => function(II) {
         return {
-          play: FF("studio:replayPlay"),
-          pause: FF("studio:replayPause"),
-          speed: FF("studio:replaySpeed"),
-          skipInactive: FF("studio:replaySkipIdle"),
-          fullscreen: FF("studio:replayFullscreen"),
-          tabHidden: FF("studio:replayTabHidden"),
-          videoFailed: FF("studio:replayVideoFailed"),
-          nothingToShow: FF("studio:replayNothingToShow"),
-          videoGap: FF("studio:replayVideoGap"),
-          error: FF("general:error"),
-          graphicsCrash: FF("studio:replayMarkerGraphicsCrash"),
-          death: FF("studio:replayMarkerDeath"),
-          fps: LF => FF("studio:replayFps", {
-            fps: LF
+          play: II("studio:replayPlay"),
+          pause: II("studio:replayPause"),
+          speed: II("studio:replaySpeed"),
+          skipInactive: II("studio:replaySkipIdle"),
+          fullscreen: II("studio:replayFullscreen"),
+          tabHidden: II("studio:replayTabHidden"),
+          videoFailed: II("studio:replayVideoFailed"),
+          nothingToShow: II("studio:replayNothingToShow"),
+          videoGap: II("studio:replayVideoGap"),
+          error: II("general:error"),
+          graphicsCrash: II("studio:replayMarkerGraphicsCrash"),
+          death: II("studio:replayMarkerDeath"),
+          fps: LI => II("studio:replayFps", {
+            fps: LI
           }),
-          keys: FF("studio:replayKeys"),
-          unboundKey: LF => FF("studio:replayUnboundKey", {
-            key: LF
+          keys: II("studio:replayKeys"),
+          unboundKey: LI => II("studio:replayUnboundKey", {
+            key: LI
           }),
-          unboundKeys: LF => FF("studio:replayUnboundKeys", {
-            keys: LF
+          unboundKeys: LI => II("studio:replayUnboundKeys", {
+            keys: LI
           })
         }
-      }(ZF)), [ZF]), AF = (0, EF.useMemo)((() => ({
-        resourceHosts: ty,
-        loadTelemetryChunk: kF.C,
-        refreshUrls: async () => (0, kF.t)(await fy.b.getReplay(VF, LF, yF)),
+      }(KI)), [KI]), TI = (0, AI.useMemo)((() => ({
+        resourceHosts: We,
+        loadTelemetryChunk: lI.C,
+        refreshUrls: async () => (0, lI.t)(await se.d.getReplay(XI, LI, eI)),
         segmentUrls: {
-          load: async FF => (await fy.b.getReplaySegmentUrls(VF, LF, yF, FF, [])).videoSegments,
-          maxSequences: nF.b
+          load: async II => (await se.d.getReplaySegmentUrls(XI, LI, eI, II, [])).videoSegments,
+          maxSequences: DI.e
         },
         telemetryUrls: {
-          load: async FF => (await fy.b.getReplaySegmentUrls(VF, LF, yF, [], FF)).telemetrySegments,
-          maxSequences: nF.h
+          load: async II => (await se.d.getReplaySegmentUrls(XI, LI, eI, [], II)).telemetrySegments,
+          maxSequences: DI.j
         }
-      })), [LF, yF]);
-      return (0, EF.useEffect)((() => {
-        let FF = !1;
-        return uF({
+      })), [LI, eI]);
+      return (0, AI.useEffect)((() => {
+        let II = !1;
+        return fI({
           status: "loading"
-        }), (0, kF.G)({
-          getReplay: () => fy.b.getReplay(VF, LF, yF),
-          loadDomEvents: kF.y,
+        }), (0, lI.G)({
+          getReplay: () => se.d.getReplay(XI, LI, eI),
+          loadDomEvents: lI.A,
           onPreparing: () => {
-            uF({
+            fI({
               status: "preparing"
             })
           },
-          wait: FF => new Promise((LF => {
-            setTimeout(LF, FF)
+          wait: II => new Promise((LI => {
+            setTimeout(LI, II)
           })),
-          isCancelled: () => FF
-        }).then((LF => {
-          if (!FF && null !== LF) {
-            const FF = (0, kF.v)(LF.replay, LF.domEvents, (FF => ZF("studio:replayVisit", {
-              number: FF
+          isCancelled: () => II
+        }).then((LI => {
+          if (!II && null !== LI) {
+            const II = (0, lI.x)(LI.replay, LI.domEvents, (II => KI("studio:replayVisit", {
+              number: II
             })));
-            uF({
+            fI({
               status: "loaded",
-              value: FF
+              value: II
             })
           }
-        })).catch((LF => {
-          console.error("Failed to load studio replay", LF), FF || uF({
+        })).catch((LI => {
+          console.error("Failed to load studio replay", LI), II || fI({
             status: "error",
-            message: (0, kF.o)(LF, ZF("studio:replayLoadFailed"))
+            message: (0, lI.p)(LI, KI("studio:replayLoadFailed"))
           })
         })), () => {
-          FF = !0
+          II = !0
         }
-      }), [LF, yF, HF]), "loading" === pF.status ? (0, eF.jsx)("div", {
+      }), [LI, eI, GI]), "loading" === SI.status ? (0, JI.jsx)("div", {
         className: "StudioReplaysMessage",
-        children: (0, eF.jsx)(fF.c, {})
-      }) : "preparing" === pF.status ? (0, eF.jsxs)("div", {
+        children: (0, JI.jsx)(sI.e, {})
+      }) : "preparing" === SI.status ? (0, JI.jsxs)("div", {
         className: "StudioReplaysMessage",
-        children: [(0, eF.jsx)(fF.c, {}), ZF("studio:replayPreparing")]
-      }) : "error" === pF.status ? (0, eF.jsxs)("div", {
+        children: [(0, JI.jsx)(sI.e, {}), KI("studio:replayPreparing")]
+      }) : "error" === SI.status ? (0, JI.jsxs)("div", {
         className: "StudioReplaysMessage",
-        children: [pF.message, (0, eF.jsx)(tF.R, {
+        children: [SI.message, (0, JI.jsx)(WI.W, {
           onClick: () => {
-            NF((FF => FF + 1))
+            uI((II => II + 1))
           },
-          children: ZF("general:tryAgain")
+          children: KI("general:tryAgain")
         })]
-      }) : (0, eF.jsx)(gy, {
+      }) : (0, JI.jsx)(Ue, {
         className: "StudioReplayPlayer",
-        data: pF.value,
-        labels: rF,
-        options: AF,
-        autoPlay: UF || HF > 0
+        data: SI.value,
+        labels: yI,
+        options: TI,
+        autoPlay: aI || GI > 0
       })
     }
 
-    function ky(FF) {
+    function le(II) {
       let {
-        onPlay: LF
-      } = FF;
+        onPlay: LI
+      } = II;
       const {
-        t: yF
-      } = (0, qF.H)();
-      return (0, eF.jsx)("button", {
+        t: eI
+      } = (0, mI.C)();
+      return (0, JI.jsx)("button", {
         type: "button",
         className: "StudioReplayPlaceholder",
-        "aria-label": yF("general:play"),
-        onClick: LF,
-        children: (0, eF.jsx)("span", {
+        "aria-label": eI("general:play"),
+        onClick: LI,
+        children: (0, JI.jsx)("span", {
           className: "StudioReplayPlaceholderPlay",
-          children: (0, eF.jsx)(XF.b, {
+          children: (0, JI.jsx)(FI.d, {
             name: "play"
           })
         })
       })
     }
-    var Py = yF(1546);
-    const ny = kF.S.replay,
-      Iy = kF.S.filters,
-      Dy = kF.S.endedAt,
-      Wy = {
+    var ne = eI(1533);
+    const De = lI.S.replay,
+      Oe = lI.S.filters,
+      Me = lI.S.endedAt,
+      Ne = {
         newPlayers: "studio:replaysFilterNewPlayers",
         quickQuits: "studio:replaysFilterQuickQuits",
         neverMoved: "studio:replaysFilterNeverMoved",
@@ -2490,7 +2490,7 @@ export const modules = {
         chromebooks: "studio:replaysFilterChromebooks",
         errors: "studio:replaysFilterErrors"
       },
-      Ky = {
+      Ze = {
         mobile: "studio:replayTagMobile",
         tablet: "studio:replayTagTablet",
         chromebook: "studio:replayTagChromebook",
@@ -2503,206 +2503,206 @@ export const modules = {
         error: "studio:replayTagError"
       };
 
-    function cy(FF) {
+    function je(II) {
       let {
-        item: LF,
-        selected: yF,
-        onSelect: EF
-      } = FF;
+        item: LI,
+        selected: eI,
+        onSelect: AI
+      } = II;
       const {
-        t: VF
-      } = (0, qF.H)(), ZF = (0, kF.p)(LF);
-      return (0, eF.jsxs)("button", {
+        t: XI
+      } = (0, mI.C)(), KI = (0, lI.q)(LI);
+      return (0, JI.jsxs)("button", {
         type: "button",
-        className: UF()("StudioReplayListItem", {
-          StudioReplayListItemSelected: yF
+        className: aI()("StudioReplayListItem", {
+          StudioReplayListItemSelected: eI
         }),
-        onClick: EF,
-        children: [(0, eF.jsxs)("div", {
+        onClick: AI,
+        children: [(0, JI.jsxs)("div", {
           className: "StudioReplayListItemTop",
-          children: [(0, eF.jsx)("span", {
-            children: (0, kF.l)(LF.startedAtMs)
-          }), (0, eF.jsx)("span", {
+          children: [(0, JI.jsx)("span", {
+            children: (0, lI.m)(LI.startedAtMs)
+          }), (0, JI.jsx)("span", {
             className: "StudioReplayListItemDuration",
-            children: vF(LF.inGameDurationMs)
+            children: hI(LI.inGameDurationMs)
           })]
-        }), ZF.length > 0 && (0, eF.jsx)("div", {
+        }), KI.length > 0 && (0, JI.jsx)("div", {
           className: "StudioReplayListItemTags",
-          children: ZF.map((FF => (0, eF.jsx)("span", {
-            className: UF()("StudioReplayTag", `StudioReplayTag-${FF}`),
-            children: VF(Ky[FF])
-          }, FF)))
+          children: KI.map((II => (0, JI.jsx)("span", {
+            className: aI()("StudioReplayTag", `StudioReplayTag-${II}`),
+            children: XI(Ze[II])
+          }, II)))
         })]
       })
     }
 
-    function my(FF) {
+    function Qe(II) {
       let {
-        gameAnalyticsId: LF,
-        userContext: yF,
-        availability: EF
-      } = FF;
+        gameAnalyticsId: LI,
+        userContext: eI,
+        availability: AI
+      } = II;
       const {
-        t: VF
-      } = (0, qF.H)();
-      return "on" === EF ? (0, eF.jsx)(hy, {
-        gameAnalyticsId: LF,
-        userContext: yF
-      }) : "failed" === EF ? (0, eF.jsxs)("div", {
+        t: XI
+      } = (0, mI.C)();
+      return "on" === AI ? (0, JI.jsx)(ie, {
+        gameAnalyticsId: LI,
+        userContext: eI
+      }) : "failed" === AI ? (0, JI.jsxs)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: [(0, eF.jsx)(XF.b, {
+        children: [(0, JI.jsx)(FI.d, {
           name: "face-dizzy"
-        }), VF("studio:replaysStartFailed"), (0, eF.jsx)(tF.R, {
+        }), XI("studio:replaysStartFailed"), (0, JI.jsx)(WI.W, {
           onClick: () => {
-            RF.e.startNow()
+            wI.c.startNow()
           },
-          children: VF("general:tryAgain")
+          children: XI("general:tryAgain")
         })]
-      }) : (0, eF.jsx)("div", {
+      }) : (0, JI.jsx)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: (0, eF.jsx)(fF.c, {})
+        children: (0, JI.jsx)(sI.e, {})
       })
     }
 
-    function hy(FF) {
-      var LF, yF;
+    function ie(II) {
+      var LI, eI;
       let {
-        gameAnalyticsId: VF,
-        userContext: ZF
-      } = FF;
+        gameAnalyticsId: XI,
+        userContext: KI
+      } = II;
       const {
-        t: pF
-      } = (0, qF.H)(), uF = function(FF, LF) {
+        t: SI
+      } = (0, mI.C)(), fI = function(II, LI) {
         const {
-          t: yF
-        } = (0, qF.H)(), [VF, UF] = (0, EF.useState)({
+          t: eI
+        } = (0, mI.C)(), [XI, aI] = (0, AI.useState)({
           status: "loading"
         });
-        return (0, EF.useEffect)((() => {
-          let EF = !1;
-          return UF({
+        return (0, AI.useEffect)((() => {
+          let AI = !1;
+          return aI({
             status: "loading"
-          }), fy.b.listReplays(LF, FF).then((FF => {
-            EF || UF({
+          }), se.d.listReplays(LI, II).then((II => {
+            AI || aI({
               status: "loaded",
-              value: FF
+              value: II
             })
-          })).catch((FF => {
-            console.error("Failed to list studio replays", FF), EF || UF({
+          })).catch((II => {
+            console.error("Failed to list studio replays", II), AI || aI({
               status: "error",
-              message: (0, kF.o)(FF, yF("studio:replaysLoadFailed"))
+              message: (0, lI.p)(II, eI("studio:replaysLoadFailed"))
             })
           })), () => {
-            EF = !0
+            AI = !0
           }
-        }), [FF]), VF
-      }(VF, ZF), [HF, NF] = (0, gF.n)(), rF = (0, kF.O)(HF.get(Iy)), AF = (0, kF.M)(HF.get(Dy)), CF = HF.get(ny), JF = "loaded" === uF.status ? (0, kF.c)(uF.value.recordings, rF, AF) : [], GF = "loaded" === uF.status ? (0, kF.V)(uF.value.recordings, JF, CF) : [], bF = null !== (LF = null !== CF && void 0 !== CF ? CF : null === (yF = GF[0]) || void 0 === yF ? void 0 : yF.recordingId) && void 0 !== LF ? LF : null, [vF, QF] = (0, EF.useState)(CF), [MF, wF] = (0, EF.useState)(!1), aF = (0, EF.useRef)(null), RF = (0, EF.useRef)(null !== CF), nF = (0, EF.useRef)(null);
+        }), [II]), XI
+      }(XI, KI), [GI, uI] = (0, UI.o)(), yI = (0, lI.M)(GI.get(Oe)), TI = (0, lI.I)(GI.get(Me)), HI = GI.get(De), vI = "loaded" === fI.status ? (0, lI.b)(fI.value.recordings, yI, TI) : [], cI = "loaded" === fI.status ? (0, lI.T)(fI.value.recordings, vI, HI) : [], BI = null !== (LI = null !== HI && void 0 !== HI ? HI : null === (eI = cI[0]) || void 0 === eI ? void 0 : eI.recordingId) && void 0 !== LI ? LI : null, [hI, pI] = (0, AI.useState)(HI), [zI, dI] = (0, AI.useState)(!1), CI = (0, AI.useRef)(null), wI = (0, AI.useRef)(null !== HI), DI = (0, AI.useRef)(null);
 
-      function IF(FF) {
-        FF === vF && FF === bF || (nF.current = null, RF.current = !0, wF(!0), QF(FF), NF((LF => {
-          (0, gF.g)(LF, ny, FF)
+      function OI(II) {
+        II === hI && II === BI || (DI.current = null, wI.current = !0, dI(!0), pI(II), uI((LI => {
+          (0, UI.j)(LI, De, II)
         }), {
           push: !0
         }))
       }
 
-      function DF(FF) {
-        let LF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        bF !== vF && (nF.current = bF), NF((yF => {
-          (0, gF.g)(yF, ny, bF), (0, gF.g)(yF, Iy, (0, kF.j)(FF)), LF && (0, gF.g)(yF, Dy, null)
+      function MI(II) {
+        let LI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        BI !== hI && (DI.current = BI), uI((eI => {
+          (0, UI.j)(eI, De, BI), (0, UI.j)(eI, Oe, (0, lI.i)(II)), LI && (0, UI.j)(eI, Me, null)
         }))
       }
-      if ((0, EF.useEffect)((() => {
-          null !== CF && CF !== nF.current && QF(CF)
-        }), [CF]), (0, EF.useEffect)((() => {
-          RF.current && null !== aF.current && (RF.current = !1, aF.current.scrollIntoView({
+      if ((0, AI.useEffect)((() => {
+          null !== HI && HI !== DI.current && pI(HI)
+        }), [HI]), (0, AI.useEffect)((() => {
+          wI.current && null !== CI.current && (wI.current = !1, CI.current.scrollIntoView({
             block: "nearest",
             behavior: "smooth"
           }))
-        }), [vF, uF.status]), "loading" === uF.status) return (0, eF.jsx)("div", {
+        }), [hI, fI.status]), "loading" === fI.status) return (0, JI.jsx)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: (0, eF.jsx)(fF.c, {})
+        children: (0, JI.jsx)(sI.e, {})
       });
-      if ("error" === uF.status) return (0, eF.jsxs)("div", {
+      if ("error" === fI.status) return (0, JI.jsxs)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: [(0, eF.jsx)(XF.b, {
+        children: [(0, JI.jsx)(FI.d, {
           name: "face-dizzy"
-        }), uF.message]
+        }), fI.message]
       });
       const {
-        recordings: WF,
-        dailyQuota: KF
-      } = uF.value;
-      if (0 === WF.length) return (0, eF.jsxs)("div", {
+        recordings: NI,
+        dailyQuota: ZI
+      } = fI.value;
+      if (0 === NI.length) return (0, JI.jsxs)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: [(0, eF.jsx)(XF.b, {
+        children: [(0, JI.jsx)(FI.d, {
           name: "video"
-        }), pF(0 === KF ? "studio:replaysOff" : "studio:replaysEmpty")]
+        }), SI(0 === ZI ? "studio:replaysOff" : "studio:replaysEmpty")]
       });
-      const cF = kF.R.filter((FF => WF.some((LF => (0, kF.J)(LF, FF))))),
-        mF = bF !== vF;
-      return (0, eF.jsxs)("div", {
+      const jI = lI.Q.filter((II => NI.some((LI => (0, lI.H)(LI, II))))),
+        QI = BI !== hI;
+      return (0, JI.jsxs)("div", {
         className: "StudioReplaysTab",
-        children: [(0, eF.jsxs)("div", {
+        children: [(0, JI.jsxs)("div", {
           className: "StudioReplaysToolbar",
-          children: [null !== AF && (0, eF.jsxs)(tF.R, {
+          children: [null !== TI && (0, JI.jsxs)(WI.W, {
             active: !0,
             onClick: () => {
-              DF(rF, !0)
+              MI(yI, !0)
             },
-            children: [pF("studio:replaysFilterEndedAt", {
-              minutes: (0, PF.w)(AF.minute, AF.orLonger ? AF.minute : 1 / 0)
-            }), (0, eF.jsx)(XF.b, {
+            children: [SI("studio:replaysFilterEndedAt", {
+              minutes: (0, nI.s)(TI.minute, TI.orLonger ? TI.minute : 1 / 0)
+            }), (0, JI.jsx)(FI.d, {
               name: "xmark"
             })]
-          }), cF.map((FF => (0, eF.jsx)(tF.R, {
-            active: rF.includes(FF),
+          }), jI.map((II => (0, JI.jsx)(WI.W, {
+            active: yI.includes(II),
             onClick: () => {
-              ! function(FF) {
-                DF(rF.includes(FF) ? rF.filter((LF => LF !== FF)) : [...rF, FF])
-              }(FF)
+              ! function(II) {
+                MI(yI.includes(II) ? yI.filter((LI => LI !== II)) : [...yI, II])
+              }(II)
             },
-            children: pF(Wy[FF])
-          }, FF))), KF > 0 && (0, eF.jsx)("span", {
+            children: SI(Ne[II])
+          }, II))), ZI > 0 && (0, JI.jsx)("span", {
             className: "StudioReplaysQuota",
-            children: pF("studio:replaysQuota", {
-              count: KF
+            children: SI("studio:replaysQuota", {
+              count: ZI
             })
           })]
-        }), (0, eF.jsxs)("div", {
+        }), (0, JI.jsxs)("div", {
           className: "StudioReplaysBody",
-          children: [(0, eF.jsxs)("div", {
+          children: [(0, JI.jsxs)("div", {
             className: "StudioReplaysList",
-            children: [0 === JF.length && (0, eF.jsxs)("div", {
+            children: [0 === vI.length && (0, JI.jsxs)("div", {
               className: "StudioReplaysListEmpty",
-              children: [pF("studio:replaysNoMatch"), (0, eF.jsx)(tF.R, {
+              children: [SI("studio:replaysNoMatch"), (0, JI.jsx)(WI.W, {
                 onClick: () => {
-                  DF([], !0)
+                  MI([], !0)
                 },
-                children: pF("studio:replaysClearFilters")
+                children: SI("studio:replaysClearFilters")
               })]
-            }), GF.map((FF => (0, eF.jsx)(cy, {
-              item: FF,
-              selected: FF.recordingId === bF,
+            }), cI.map((II => (0, JI.jsx)(je, {
+              item: II,
+              selected: II.recordingId === BI,
               onSelect: () => {
-                IF(FF.recordingId)
+                OI(II.recordingId)
               }
-            }, FF.recordingId)))]
-          }), null !== bF && (0, eF.jsxs)(Py.d, {
+            }, II.recordingId)))]
+          }), null !== BI && (0, JI.jsxs)(ne.b, {
             level: 2,
             surface: "page",
-            ref: aF,
-            className: UF()("StudioReplayViewer", {
-              StudioReplayViewerWaiting: mF
+            ref: CI,
+            className: aI()("StudioReplayViewer", {
+              StudioReplayViewerWaiting: QI
             }),
-            children: [!mF && (0, eF.jsx)(Xy, {
-              gameAnalyticsId: VF,
-              recordingId: bF,
-              userContext: ZF,
-              autoPlay: MF
-            }, bF), mF && (0, eF.jsx)(ky, {
+            children: [!QI && (0, JI.jsx)(Fe, {
+              gameAnalyticsId: XI,
+              recordingId: BI,
+              userContext: KI,
+              autoPlay: zI
+            }, BI), QI && (0, JI.jsx)(le, {
               onPlay: () => {
-                IF(bF)
+                OI(BI)
               }
             })]
           })]
@@ -2712,4 +2712,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

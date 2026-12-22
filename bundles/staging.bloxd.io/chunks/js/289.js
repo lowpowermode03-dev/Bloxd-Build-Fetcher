@@ -1,283 +1,283 @@
 export const id = 289;
 export const ids = [289];
 export const modules = {
-  41602: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => RF,
-      h: () => qF,
-      j: () => fF
+  41480: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => wI,
+      f: () => mI,
+      j: () => sI
     });
-    var EF = yF(41591),
-      VF = yF(6440),
-      UF = yF(41611),
-      ZF = yF(6443);
-    const pF = new(yF(41620).d)(new URL(yF.p + yF.u(43), yF.b), {
+    var AI = eI(41471),
+      XI = eI(6305),
+      aI = eI(41485),
+      KI = eI(6310);
+    const SI = new(eI(41488).c)(new URL(eI.p + eI.u(43), eI.b), {
       name: "figurePictureWorker",
       type: "module"
     });
-    var uF = yF(1059),
-      HF = yF(104);
-    const NF = 3e4,
-      rF = 1e4;
-    let AF = null,
-      CF = !1,
-      JF = 0;
-    const GF = new Map;
-    const eF = !1;
+    var fI = eI(1097),
+      GI = eI(121);
+    const uI = 3e4,
+      yI = 1e4;
+    let TI = null,
+      HI = !1,
+      vI = 0;
+    const cI = new Map;
+    const JI = !1;
 
-    function bF() {
-      return !CF && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, HF.isWebKit)()
+    function BI() {
+      return !HI && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, GI.isWebKit)()
     }
 
-    function vF(FF) {
-      var LF;
-      CF || console.warn(`[loading-character] pictures are taken on the page, as their worker ${FF}`), CF = !0, null === (LF = AF) || void 0 === LF || LF.then((FF => {
-        FF.terminate()
-      }), (() => {})), AF = null;
-      for (const yF of GF.values()) yF("failed");
-      GF.clear()
+    function hI(II) {
+      var LI;
+      HI || console.warn(`[loading-character] pictures are taken on the page, as their worker ${II}`), HI = !0, null === (LI = TI) || void 0 === LI || LI.then((II => {
+        II.terminate()
+      }), (() => {})), TI = null;
+      for (const eI of cI.values()) eI("failed");
+      cI.clear()
     }
 
-    function QF() {
-      return AF ??= (async () => {
-        const FF = await async function() {
-          return await pF.ready(), pF.start()
-        }(), LF = new Promise(((LF, yF) => {
-          FF.onmessage = yF => {
-            var EF;
+    function pI() {
+      return TI ??= (async () => {
+        const II = await async function() {
+          return await SI.ready(), SI.start()
+        }(), LI = new Promise(((LI, eI) => {
+          II.onmessage = eI => {
+            var AI;
             let {
-              data: VF
-            } = yF;
-            "started" !== VF.type ? "failed" !== VF.type ? (null === (EF = GF.get(VF.id)) || void 0 === EF || EF(VF.url), GF.delete(VF.id)) : vF(`failed a picture (${VF.message})`) : LF(FF)
-          }, FF.onerror = FF => {
-            FF.preventDefault();
-            const LF = FF.message || "its script did not load or run";
-            vF(`stopped (${LF})`), yF(new Error(LF))
+              data: XI
+            } = eI;
+            "started" !== XI.type ? "failed" !== XI.type ? (null === (AI = cI.get(XI.id)) || void 0 === AI || AI(XI.url), cI.delete(XI.id)) : hI(`failed a picture (${XI.message})`) : LI(II)
+          }, II.onerror = II => {
+            II.preventDefault();
+            const LI = II.message || "its script did not load or run";
+            hI(`stopped (${LI})`), eI(new Error(LI))
           }
         }));
-        return (0, uF.f)(LF, NF, `did not start in ${NF/1e3} s`).catch((LF => {
-          throw FF.terminate(), LF
+        return (0, fI.i)(LI, uI, `did not start in ${uI/1e3} s`).catch((LI => {
+          throw II.terminate(), LI
         }))
-      })(), AF
+      })(), TI
     }
-    const MF = 480,
-      wF = {
+    const zI = 480,
+      dI = {
         page: "bloxd-figure-picture-page",
         snapshot: "bloxd-figure-picture-snapshot",
         worker: "bloxd-figure-picture-worker",
         keep: "bloxd-figure-picture-keep"
       };
 
-    function aF(FF, LF) {
+    function CI(II, LI) {
       try {
-        performance.measure(FF, {
-          start: LF,
+        performance.measure(II, {
+          start: LI,
           end: performance.now()
         })
       } catch {}
     }
 
-    function RF(FF) {
-      const LF = Math.min(FF.width, Math.round(FF.height * VF.d));
+    function wI(II) {
+      const LI = Math.min(II.width, Math.round(II.height * XI.f));
       return {
-        canvas: FF,
-        x: Math.round((FF.width - LF) / 2),
-        width: LF,
+        canvas: II,
+        x: Math.round((II.width - LI) / 2),
+        width: LI,
         y: 0,
-        height: FF.height
+        height: II.height
       }
     }
 
-    function qF(FF, LF, yF, VF) {
-      return new Promise((UF => {
-        let pF = !1;
-        const NF = VF => {
-          (0, EF.b)((() => {
-            if (!LF() || !FF.isConnected) return void UF();
-            const EF = RF(FF),
-              AF = gF(EF);
-            if (null === AF) return void UF();
-            if ("Ar" === yF.wanted(AF.height)) return yF.Ar(), void UF();
-            const MF = (0, ZF.n)(),
-              qF = () => {
-                VF > 1 && LF() ? NF(VF - 1) : UF()
+    function mI(II, LI, eI, XI) {
+      return new Promise((aI => {
+        let SI = !1;
+        const uI = XI => {
+          (0, AI.c)((() => {
+            if (!LI() || !II.isConnected) return void aI();
+            const AI = wI(II),
+              TI = UI(AI);
+            if (null === TI) return void aI();
+            if ("my" === eI.wanted(TI.height)) return eI.my(), void aI();
+            const zI = (0, KI.t)(),
+              mI = () => {
+                XI > 1 && LI() ? uI(XI - 1) : aI()
               },
-              tF = FF => {
-                const LF = performance.now();
-                yF.taken(FF, AF.height, MF), aF(wF.keep, LF)
+              WI = II => {
+                const LI = performance.now();
+                eI.taken(II, TI.height, zI), CI(dI.keep, LI)
               },
-              XF = performance.now(),
-              kF = !pF && eF && bF() ? function(FF, LF) {
+              FI = performance.now(),
+              lI = !SI && JI && BI() ? function(II, LI) {
                 const {
-                  canvas: yF,
-                  x: EF,
-                  width: VF
-                } = FF;
+                  canvas: eI,
+                  x: AI,
+                  width: XI
+                } = II;
                 try {
-                  if ((0, HF.isBlink)()) {
-                    const FF = {
-                      resizeWidth: LF.width,
-                      resizeHeight: LF.height,
+                  if ((0, GI.isBlink)()) {
+                    const II = {
+                      resizeWidth: LI.width,
+                      resizeHeight: LI.height,
                       resizeQuality: "low"
                     };
-                    return createImageBitmap(yF, EF, 0, VF, yF.height, FF).then((FF => ({
-                      bitmap: FF,
+                    return createImageBitmap(eI, AI, 0, XI, eI.height, II).then((II => ({
+                      bitmap: II,
                       crop: {
                         x: 0,
-                        width: FF.width
+                        width: II.width
                       }
                     })))
                   }
-                  return createImageBitmap(yF).then((FF => ({
-                    bitmap: FF,
+                  return createImageBitmap(eI).then((II => ({
+                    bitmap: II,
                     crop: {
-                      x: EF,
-                      width: VF
+                      x: AI,
+                      width: XI
                     }
                   })))
                 } catch {
                   return null
                 }
-              }(EF, AF) : null;
-            if (null === kF) {
-              const FF = fF(EF);
-              return aF(wF.page, XF), null === FF ? void qF() : (tF(FF), void UF())
+              }(AI, TI) : null;
+            if (null === lI) {
+              const II = sI(AI);
+              return CI(dI.page, FI), null === II ? void mI() : (WI(II), void aI())
             }
-            aF(wF.snapshot, XF);
+            CI(dI.snapshot, FI);
             (async () => {
-              let FF;
+              let II;
               try {
-                FF = await kF
+                II = await lI
               } catch {
-                return pF = !0, void qF()
+                return SI = !0, void mI()
               }
-              const LF = await async function(FF, LF, yF, EF) {
-                let VF = null;
-                if (!CF) try {
-                  VF = await QF()
-                } catch (NF) {
-                  vF(`did not start (${String(NF)})`)
+              const LI = await async function(II, LI, eI, AI) {
+                let XI = null;
+                if (!HI) try {
+                  XI = await pI()
+                } catch (uI) {
+                  hI(`did not start (${String(uI)})`)
                 }
-                if (null === VF || CF) return FF.close(), "failed";
-                const UF = ++JF,
-                  ZF = new Promise((FF => {
-                    GF.set(UF, FF)
+                if (null === XI || HI) return II.close(), "failed";
+                const aI = ++vI,
+                  KI = new Promise((II => {
+                    cI.set(aI, II)
                   })),
-                  pF = {
+                  SI = {
                     type: "picture",
-                    id: UF,
-                    bitmap: FF,
-                    crop: LF,
-                    width: yF,
-                    height: EF
+                    id: aI,
+                    bitmap: II,
+                    crop: LI,
+                    width: eI,
+                    height: AI
                   };
                 try {
-                  VF.postMessage(pF, [FF])
-                } catch (NF) {
-                  return GF.delete(UF), FF.close(), vF(`refused a picture (${String(NF)})`), "failed"
+                  XI.postMessage(SI, [II])
+                } catch (uI) {
+                  return cI.delete(aI), II.close(), hI(`refused a picture (${String(uI)})`), "failed"
                 }
-                const HF = `did not answer in ${rF/1e3} s`;
-                return (0, uF.f)(ZF, rF, HF).catch((() => (vF(HF), "failed")))
-              }(FF.bitmap, FF.crop, AF.width, AF.height).catch((() => "failed"));
-              aF(wF.worker, XF), null !== LF && "failed" !== LF ? (tF(LF), UF()) : qF()
+                const GI = `did not answer in ${yI/1e3} s`;
+                return (0, fI.i)(KI, yI, GI).catch((() => (hI(GI), "failed")))
+              }(II.bitmap, II.crop, TI.width, TI.height).catch((() => "failed"));
+              CI(dI.worker, FI), null !== LI && "failed" !== LI ? (WI(LI), aI()) : mI()
             })()
           }))
         };
-        NF(VF)
+        uI(XI)
       }))
     }
 
-    function gF(FF) {
+    function UI(II) {
       let {
-        width: LF,
-        height: yF
-      } = FF;
-      if (LF <= 0 || yF <= 0) return null;
-      const EF = Math.min(1, MF / yF);
+        width: LI,
+        height: eI
+      } = II;
+      if (LI <= 0 || eI <= 0) return null;
+      const AI = Math.min(1, zI / eI);
       return {
-        width: Math.max(1, Math.round(LF * EF)),
-        height: Math.max(1, Math.round(yF * EF))
+        width: Math.max(1, Math.round(LI * AI)),
+        height: Math.max(1, Math.round(eI * AI))
       }
     }
 
-    function fF(FF) {
-      const LF = gF(FF);
-      if (null === LF) return null;
+    function sI(II) {
+      const LI = UI(II);
+      if (null === LI) return null;
       const {
-        canvas: yF,
-        x: EF,
-        width: VF,
-        y: ZF,
-        height: pF
-      } = FF, uF = document.createElement("canvas");
-      uF.width = LF.width, uF.height = LF.height;
-      const HF = uF.getContext("2d", {
+        canvas: eI,
+        x: AI,
+        width: XI,
+        y: KI,
+        height: SI
+      } = II, fI = document.createElement("canvas");
+      fI.width = LI.width, fI.height = LI.height;
+      const GI = fI.getContext("2d", {
         willReadFrequently: !0
       });
-      return HF ? (HF.drawImage(yF, EF, ZF, VF, pF, 0, 0, uF.width, uF.height), (0, UF.c)(HF.getImageData(0, 0, uF.width, uF.height).data) ? uF.toDataURL("image/webp", .85) : null) : null
+      return GI ? (GI.drawImage(eI, AI, KI, XI, SI, 0, 0, fI.width, fI.height), (0, aI.b)(GI.getImageData(0, 0, fI.width, fI.height).data) ? fI.toDataURL("image/webp", .85) : null) : null
     }
   },
-  41611: (FF, LF, yF) => {
-    function EF(FF) {
-      for (let LF = 3; LF < FF.length; LF += 4)
-        if (0 !== FF[LF]) return !0;
+  41485: (II, LI, eI) => {
+    function AI(II) {
+      for (let LI = 3; LI < II.length; LI += 4)
+        if (0 !== II[LI]) return !0;
       return !1
     }
-    yF.d(LF, {
-      c: () => EF
+    eI.d(LI, {
+      b: () => AI
     })
   },
-  39380: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => UF,
-      g: () => HF
+  39276: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => aI,
+      g: () => GI
     });
-    var EF = yF(2063),
-      VF = yF(4483);
+    var AI = eI(1977),
+      XI = eI(4388);
 
-    function UF(FF) {
-      var LF;
+    function aI(II) {
+      var LI;
       return {
-        ...VF.c.store,
-        yaw: VF.c.store.yaw + (null !== (LF = EF.b[FF].previewYaw) && void 0 !== LF ? LF : 0)
+        ...XI.b.store,
+        yaw: XI.b.store.yaw + (null !== (LI = AI.c[II].previewYaw) && void 0 !== LI ? LI : 0)
       }
     }
 
-    function ZF(FF, LF) {
-      FF instanceof Promise ? FF.then(LF).catch((FF => {
-        console.error("Couldn't open the preview", FF)
-      })) : LF(FF)
+    function KI(II, LI) {
+      II instanceof Promise ? II.then(LI).catch((II => {
+        console.error("Couldn't open the preview", II)
+      })) : LI(II)
     }
-    class pF {
-      constructor(FF) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, ZF(FF, (FF => {
-          this.closed ? FF.close() : (this.opened = FF, null !== this.size && FF.resize(this.size.width, this.size.height), null !== this.view && FF.show(this.view))
+    class SI {
+      constructor(II) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, KI(II, (II => {
+          this.closed ? II.close() : (this.opened = II, null !== this.size && II.resize(this.size.width, this.size.height), null !== this.view && II.show(this.view))
         }))
       }
-      show(FF) {
-        var LF;
-        this.view = FF, null === (LF = this.opened) || void 0 === LF || LF.show(FF)
+      show(II) {
+        var LI;
+        this.view = II, null === (LI = this.opened) || void 0 === LI || LI.show(II)
       }
-      resize(FF, LF) {
-        var yF;
+      resize(II, LI) {
+        var eI;
         this.size = {
-          width: FF,
-          height: LF
-        }, null === (yF = this.opened) || void 0 === yF || yF.resize(FF, LF)
+          width: II,
+          height: LI
+        }, null === (eI = this.opened) || void 0 === eI || eI.resize(II, LI)
       }
       close() {
-        var FF;
-        this.closed = !0, null === (FF = this.opened) || void 0 === FF || FF.close(), this.opened = null
+        var II;
+        this.closed = !0, null === (II = this.opened) || void 0 === II || II.close(), this.opened = null
       }
     }
-    class uF {
-      constructor(FF) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(FF).then((FF => FF.ready)), ZF(FF, (FF => {
-          if (this.closed) FF.close();
+    class fI {
+      constructor(II) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(II).then((II => II.ready)), KI(II, (II => {
+          if (this.closed) II.close();
           else {
-            this.opened = FF, null !== this.size && FF.resize(...this.size);
-            for (const [LF, yF] of this.cosmetics) FF.setCosmetic(LF, yF);
-            null !== this.armour && FF.setArmour(this.armour), this.still && FF.setStill(!0), this.sceneShown && FF.showScene(!0), this.parked && FF.setParked(!0)
+            this.opened = II, null !== this.size && II.resize(...this.size);
+            for (const [LI, eI] of this.cosmetics) II.setCosmetic(LI, eI);
+            null !== this.armour && II.setArmour(this.armour), this.still && II.setStill(!0), this.sceneShown && II.showScene(!0), this.parked && II.setParked(!0)
           }
         }))
       }
@@ -285,85 +285,85 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var FF, LF;
-        return null !== (FF = null === (LF = this.opened) || void 0 === LF ? void 0 : LF.isReady()) && void 0 !== FF && FF
+        var II, LI;
+        return null !== (II = null === (LI = this.opened) || void 0 === LI ? void 0 : LI.isReady()) && void 0 !== II && II
       }
-      setCosmetic(FF, LF) {
-        var yF;
-        this.cosmetics.set(FF, LF), null === (yF = this.opened) || void 0 === yF || yF.setCosmetic(FF, LF)
+      setCosmetic(II, LI) {
+        var eI;
+        this.cosmetics.set(II, LI), null === (eI = this.opened) || void 0 === eI || eI.setCosmetic(II, LI)
       }
-      setNametag(FF) {
-        var LF;
-        null === (LF = this.opened) || void 0 === LF || LF.setNametag(FF)
+      setNametag(II) {
+        var LI;
+        null === (LI = this.opened) || void 0 === LI || LI.setNametag(II)
       }
-      playEmote(FF) {
-        var LF;
-        null === (LF = this.opened) || void 0 === LF || LF.playEmote(FF)
+      playEmote(II) {
+        var LI;
+        null === (LI = this.opened) || void 0 === LI || LI.playEmote(II)
       }
-      setArmour(FF) {
-        var LF;
-        this.armour = FF, null === (LF = this.opened) || void 0 === LF || LF.setArmour(FF)
+      setArmour(II) {
+        var LI;
+        this.armour = II, null === (LI = this.opened) || void 0 === LI || LI.setArmour(II)
       }
-      showScene(FF) {
-        var LF;
-        this.sceneShown = FF, null === (LF = this.opened) || void 0 === LF || LF.showScene(FF)
+      showScene(II) {
+        var LI;
+        this.sceneShown = II, null === (LI = this.opened) || void 0 === LI || LI.showScene(II)
       }
-      setParked(FF) {
-        var LF;
-        this.parked = FF, null === (LF = this.opened) || void 0 === LF || LF.setParked(FF)
+      setParked(II) {
+        var LI;
+        this.parked = II, null === (LI = this.opened) || void 0 === LI || LI.setParked(II)
       }
-      setStill(FF) {
-        var LF;
-        this.still = FF, null === (LF = this.opened) || void 0 === LF || LF.setStill(FF)
+      setStill(II) {
+        var LI;
+        this.still = II, null === (LI = this.opened) || void 0 === LI || LI.setStill(II)
       }
-      setOrbit(FF) {
-        var LF;
-        null === (LF = this.opened) || void 0 === LF || LF.setOrbit(FF)
+      setOrbit(II) {
+        var LI;
+        null === (LI = this.opened) || void 0 === LI || LI.setOrbit(II)
       }
       resetCamera() {
-        var FF;
-        null === (FF = this.opened) || void 0 === FF || FF.resetCamera()
+        var II;
+        null === (II = this.opened) || void 0 === II || II.resetCamera()
       }
-      setZoom(FF) {
-        var LF;
-        null === (LF = this.opened) || void 0 === LF || LF.setZoom(FF)
+      setZoom(II) {
+        var LI;
+        null === (LI = this.opened) || void 0 === LI || LI.setZoom(II)
       }
-      async untilDrawn(FF) {
-        var LF;
-        await this.ready, await (null === (LF = this.opened) || void 0 === LF ? void 0 : LF.untilDrawn(FF))
+      async untilDrawn(II) {
+        var LI;
+        await this.ready, await (null === (LI = this.opened) || void 0 === LI ? void 0 : LI.untilDrawn(II))
       }
       async untilShown() {
-        var FF, LF;
-        await this.ready, await (null === (FF = this.opened) || void 0 === FF || null === (LF = FF.untilShown) || void 0 === LF ? void 0 : LF.call(FF))
+        var II, LI;
+        await this.ready, await (null === (II = this.opened) || void 0 === II || null === (LI = II.untilShown) || void 0 === LI ? void 0 : LI.call(II))
       }
       drawWaitState() {
-        var FF, LF, yF;
+        var II, LI, eI;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (FF = null === (LF = (yF = this.opened).drawWaitState) || void 0 === LF ? void 0 : LF.call(yF)) && void 0 !== FF ? FF : {}
+        } : null !== (II = null === (LI = (eI = this.opened).drawWaitState) || void 0 === LI ? void 0 : LI.call(eI)) && void 0 !== II ? II : {}
       }
       cantDraw() {
-        var FF, LF, yF;
-        return null !== (FF = null === (LF = this.opened) || void 0 === LF || null === (yF = LF.cantDraw) || void 0 === yF ? void 0 : yF.call(LF)) && void 0 !== FF && FF
+        var II, LI, eI;
+        return null !== (II = null === (LI = this.opened) || void 0 === LI || null === (eI = LI.cantDraw) || void 0 === eI ? void 0 : eI.call(LI)) && void 0 !== II && II
       }
       resize() {
-        for (var FF, LF = arguments.length, yF = new Array(LF), EF = 0; EF < LF; EF++) yF[EF] = arguments[EF];
-        this.size = yF, null === (FF = this.opened) || void 0 === FF || FF.resize(...yF)
+        for (var II, LI = arguments.length, eI = new Array(LI), AI = 0; AI < LI; AI++) eI[AI] = arguments[AI];
+        this.size = eI, null === (II = this.opened) || void 0 === II || II.resize(...eI)
       }
       close() {
-        var FF;
-        this.closed = !0, null === (FF = this.opened) || void 0 === FF || FF.close(), this.opened = null
+        var II;
+        this.closed = !0, null === (II = this.opened) || void 0 === II || II.close(), this.opened = null
       }
     }
-    const HF = new class {
+    const GI = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(FF) {
-        this.host = FF
+      setHost(II) {
+        this.host = II
       }
-      setDefaultHost(FF) {
-        this.makeDefault = FF
+      setDefaultHost(II) {
+        this.makeDefault = II
       }
       hostNow() {
         return this.current()
@@ -375,207 +375,207 @@ export const modules = {
         }
         return this.host
       }
-      openMob(FF) {
-        return new pF(this.current().openMob(FF))
+      openMob(II) {
+        return new SI(this.current().openMob(II))
       }
-      openPet(FF) {
-        return new pF(this.current().openPet(FF))
+      openPet(II) {
+        return new SI(this.current().openPet(II))
       }
-      openMobLineup(FF) {
-        return new pF(this.current().openMobLineup(FF))
+      openMobLineup(II) {
+        return new SI(this.current().openMobLineup(II))
       }
       client() {
         return this.current().client
       }
-      openCharacter(FF, LF) {
-        return new uF(this.current().openCharacter(FF, LF))
+      openCharacter(II, LI) {
+        return new fI(this.current().openCharacter(II, LI))
       }
     }
   },
-  39377: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => EF.d,
-      f: () => UF,
-      g: () => EF.g
+  39272: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => AI.c,
+      e: () => aI,
+      h: () => AI.g
     });
-    var EF = yF(39380);
-    class VF {
+    var AI = eI(39276);
+    class XI {
       constructor() {
         this.client = "wasm"
       }
-      open(FF) {
-        return yF.e(228).then((() => yF(13093))).then((FF => FF.loadWasmPreviews())).then((() => {
-          const LF = EF.g.hostNow();
-          if (LF === this) throw new Error("the wasm client's previews set no host");
-          return FF(LF)
+      open(II) {
+        return eI.e(228).then((() => eI(12922))).then((II => II.loadWasmPreviews())).then((() => {
+          const LI = AI.g.hostNow();
+          if (LI === this) throw new Error("the wasm client's previews set no host");
+          return II(LI)
         }))
       }
-      openMob(FF) {
-        return this.open((LF => LF.openMob(FF)))
+      openMob(II) {
+        return this.open((LI => LI.openMob(II)))
       }
-      openPet(FF) {
-        return this.open((LF => LF.openPet(FF)))
+      openPet(II) {
+        return this.open((LI => LI.openPet(II)))
       }
-      openMobLineup(FF) {
-        return this.open((LF => LF.openMobLineup(FF)))
+      openMobLineup(II) {
+        return this.open((LI => LI.openMobLineup(II)))
       }
-      openCharacter(FF, LF) {
-        return this.open((yF => yF.openCharacter(FF, LF)))
+      openCharacter(II, LI) {
+        return this.open((eI => eI.openCharacter(II, LI)))
       }
     }
 
-    function UF(FF) {
-      return EF.g.openMobLineup(FF)
+    function aI(II) {
+      return AI.g.openMobLineup(II)
     }
-    EF.g.setDefaultHost((() => new VF))
+    AI.g.setDefaultHost((() => new XI))
   },
-  41591: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => nF,
-      e: () => QF,
-      f: () => PF,
-      g: () => gF,
-      i: () => wF,
-      j: () => RF,
-      k: () => MF,
-      n: () => IF,
-      r: () => fF,
-      u: () => tF,
-      x: () => aF,
-      z: () => qF
+  41471: (II, LI, eI) => {
+    eI.d(LI, {
+      A: () => WI,
+      C: () => CI,
+      D: () => mI,
+      c: () => DI,
+      d: () => pI,
+      f: () => nI,
+      j: () => UI,
+      m: () => dI,
+      p: () => wI,
+      s: () => zI,
+      u: () => OI,
+      w: () => sI
     });
-    var EF = yF(7153);
-    const VF = 30,
-      UF = 4,
-      ZF = 10,
-      pF = 5,
-      uF = 3;
-    let HF = 0,
-      NF = [],
-      rF = !1,
-      AF = !1,
-      CF = null,
-      JF = !1,
-      GF = Number.NEGATIVE_INFINITY,
-      eF = [],
-      bF = [],
-      vF = [];
+    var AI = eI(7003);
+    const XI = 30,
+      aI = 4,
+      KI = 10,
+      SI = 5,
+      fI = 3;
+    let GI = 0,
+      uI = [],
+      yI = !1,
+      TI = !1,
+      HI = null,
+      vI = !1,
+      cI = Number.NEGATIVE_INFINITY,
+      JI = [],
+      BI = [],
+      hI = [];
 
-    function QF() {
-      0 === HF && (rF = !1, AF = !1, CF = null, JF = !1), HF++;
-      let FF = !1;
+    function pI() {
+      0 === GI && (yI = !1, TI = !1, HI = null, vI = !1), GI++;
+      let II = !1;
       return () => {
-        FF || (FF = !0, HF--)
+        II || (II = !0, GI--)
       }
     }
 
-    function MF() {
-      var FF;
-      let LF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : VF,
-        yF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      HF + NF.length === 0 && (rF = !1);
-      const EF = {
-        fps: LF,
-        costAware: null !== (FF = yF.costAware) && void 0 !== FF && FF
+    function zI() {
+      var II;
+      let LI = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : XI,
+        eI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      GI + uI.length === 0 && (yI = !1);
+      const AI = {
+        fps: LI,
+        costAware: null !== (II = eI.costAware) && void 0 !== II && II
       };
-      return EF.costAware && !NF.some(XF) && (bF = []), NF.push(EF), () => {
-        const FF = NF.indexOf(EF);
-        FF >= 0 && NF.splice(FF, 1)
+      return AI.costAware && !uI.some(FI) && (BI = []), uI.push(AI), () => {
+        const II = uI.indexOf(AI);
+        II >= 0 && uI.splice(II, 1)
       }
     }
 
-    function wF(FF) {
-      FF && !AF && (AF = !0, CF = performance.now())
+    function dI(II) {
+      II && !TI && (TI = !0, HI = performance.now())
     }
 
-    function aF() {
-      return CF
+    function CI() {
+      return HI
     }
 
-    function RF(FF) {
-      JF = FF
+    function wI(II) {
+      vI = II
     }
 
-    function qF() {
-      return JF
+    function mI() {
+      return vI
     }
 
-    function gF(FF) {
-      rF = FF
+    function UI(II) {
+      yI = II
     }
 
-    function fF() {
-      return HF > 0
+    function sI() {
+      return GI > 0
     }
 
-    function tF(FF) {
-      if ((0, EF.c)(FF), HF + NF.length > 0) {
-        const LF = kF() ? bF.length < uF ? 0 : Math.min(...bF) : 0;
-        if (rF || FF - GF < function(FF, LF) {
-            return Math.max(1e3 / FF, ZF * LF)
-          }(Math.min(HF > 0 ? VF : 1 / 0, ...NF.map((FF => FF.fps))), LF) - UF) return !1
+    function WI(II) {
+      if ((0, AI.e)(II), GI + uI.length > 0) {
+        const LI = lI() ? BI.length < fI ? 0 : Math.min(...BI) : 0;
+        if (yI || II - cI < function(II, LI) {
+            return Math.max(1e3 / II, KI * LI)
+          }(Math.min(GI > 0 ? XI : 1 / 0, ...uI.map((II => II.fps))), LI) - aI) return !1
       }
-      return GF = FF, !0
+      return cI = II, !0
     }
 
-    function XF(FF) {
-      return FF.costAware
+    function FI(II) {
+      return II.costAware
     }
 
-    function kF() {
-      return 0 === HF && NF.length > 0 && NF.every(XF)
+    function lI() {
+      return 0 === GI && uI.length > 0 && uI.every(FI)
     }
 
-    function PF() {
-      const FF = {
+    function nI() {
+      const II = {
         draws: 0,
         costMs: 0,
         maxMs: 0
       };
-      return vF.push(FF), () => (vF = vF.filter((LF => LF !== FF)), FF)
+      return hI.push(II), () => (hI = hI.filter((LI => LI !== II)), II)
     }
 
-    function nF(FF) {
-      return eF.push(FF), () => {
-        eF = eF.filter((LF => LF !== FF))
+    function DI(II) {
+      return JI.push(II), () => {
+        JI = JI.filter((LI => LI !== II))
       }
     }
 
-    function IF(FF) {
-      kF() && (bF.push(FF), bF.length > pF && bF.shift());
-      for (const EF of vF) EF.draws++, EF.costMs += FF, EF.maxMs = Math.max(EF.maxMs, FF);
-      if (0 === eF.length) return;
-      const LF = eF;
-      eF = [];
-      for (const EF of LF) try {
-        EF()
-      } catch (yF) {
-        console.warn("[bloxd-previews] an after-draw callback threw", yF)
+    function OI(II) {
+      lI() && (BI.push(II), BI.length > SI && BI.shift());
+      for (const AI of hI) AI.draws++, AI.costMs += II, AI.maxMs = Math.max(AI.maxMs, II);
+      if (0 === JI.length) return;
+      const LI = JI;
+      JI = [];
+      for (const AI of LI) try {
+        AI()
+      } catch (eI) {
+        console.warn("[bloxd-previews] an after-draw callback threw", eI)
       }
     }
   },
-  41620: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => VF
+  41488: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => XI
     });
-    const EF = {
-      wait: function(FF) {
-        return new Promise((LF => {
-          setTimeout(LF, FF)
+    const AI = {
+      wait: function(II) {
+        return new Promise((LI => {
+          setTimeout(LI, II)
         }))
       },
       stallMs: 2e4
     };
-    class VF {
-      constructor(FF) {
-        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : EF;
-        this.url = FF, this.options = LF, this.timing = yF, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = FF
+    class XI {
+      constructor(II) {
+        let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : AI;
+        this.url = II, this.options = LI, this.timing = eI, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = II
       }
       ready() {
         if (null === this.fetched) {
-          const FF = new AbortController;
-          this.fetchAbort = FF, this.fetched = this.fetchWithRetries(FF.signal).then((LF => (this.fetchAbort === FF && (this.fetchAbort = null), LF)))
+          const II = new AbortController;
+          this.fetchAbort = II, this.fetched = this.fetchWithRetries(II.signal).then((LI => (this.fetchAbort === II && (this.fetchAbort = null), LI)))
         }
         return this.fetched
       }
@@ -591,51 +591,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(FF) {
-        for (let LF = 0;; LF++) {
-          const yF = new URL(this.url);
-          if (LF > 0 && yF.searchParams.set("cache-bust", `${Date.now()}-${LF}`), await this.fetchWhole(yF, FF)) return this.scriptUrl = yF, !0;
-          if (LF >= 3 || FF.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** LF), FF.aborted) return !1
+      async fetchWithRetries(II) {
+        for (let LI = 0;; LI++) {
+          const eI = new URL(this.url);
+          if (LI > 0 && eI.searchParams.set("cache-bust", `${Date.now()}-${LI}`), await this.fetchWhole(eI, II)) return this.scriptUrl = eI, !0;
+          if (LI >= 3 || II.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** LI), II.aborted) return !1
         }
       }
-      async fetchWhole(FF, LF) {
-        const yF = new AbortController;
-        let EF;
-        const VF = () => {
-            clearTimeout(EF), EF = setTimeout((() => {
-              yF.abort()
+      async fetchWhole(II, LI) {
+        const eI = new AbortController;
+        let AI;
+        const XI = () => {
+            clearTimeout(AI), AI = setTimeout((() => {
+              eI.abort()
             }), this.timing.stallMs)
           },
-          UF = () => {
-            yF.abort()
+          aI = () => {
+            eI.abort()
           };
-        LF.addEventListener("abort", UF, {
+        LI.addEventListener("abort", aI, {
           once: !0
-        }), VF();
+        }), XI();
         try {
-          var ZF;
-          const LF = await fetch(FF, {
-            signal: yF.signal
+          var KI;
+          const LI = await fetch(II, {
+            signal: eI.signal
           });
-          if (!LF.ok) return !1;
-          const EF = null === (ZF = LF.body) || void 0 === ZF ? void 0 : ZF.getReader();
-          if (!EF) return !1;
+          if (!LI.ok) return !1;
+          const AI = null === (KI = LI.body) || void 0 === KI ? void 0 : KI.getReader();
+          if (!AI) return !1;
           for (;;) {
             const {
-              done: FF
-            } = await EF.read();
-            if (FF) return !0;
-            VF()
+              done: II
+            } = await AI.read();
+            if (II) return !0;
+            XI()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(EF), LF.removeEventListener("abort", UF)
+          clearTimeout(AI), LI.removeEventListener("abort", aI)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

@@ -1,236 +1,236 @@
 export const id = 36;
 export const ids = [36];
 export const modules = {
-  42444: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => pF,
-      f: () => uF
+  42374: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => SI,
+      i: () => fI
     });
-    var EF = yF(70),
-      VF = yF(22),
-      UF = yF(1920);
-    const ZF = "crouchKeyHint";
+    var AI = eI(73),
+      XI = eI(29),
+      aI = eI(1840);
+    const KI = "crouchKeyHint";
 
-    function pF(FF) {
-      VF.j.Hr(ZF, FF)
+    function SI(II) {
+      XI.i.zy(KI, II)
     }
 
-    function uF() {
-      const [FF, LF] = (0, EF.useState)(!1), yF = (0, EF.useRef)(null);
-      return (0, UF.f)("crouchKeyHint", (FF => {
-        null !== yF.current && clearTimeout(yF.current), LF(FF > 0), yF.current = FF > 0 ? setTimeout((() => {
-          LF(!1)
-        }), FF) : null
-      })), (0, EF.useEffect)((() => () => {
-        null !== yF.current && clearTimeout(yF.current)
-      }), []), FF
+    function fI() {
+      const [II, LI] = (0, AI.useState)(!1), eI = (0, AI.useRef)(null);
+      return (0, aI.i)("crouchKeyHint", (II => {
+        null !== eI.current && clearTimeout(eI.current), LI(II > 0), eI.current = II > 0 ? setTimeout((() => {
+          LI(!1)
+        }), II) : null
+      })), (0, AI.useEffect)((() => () => {
+        null !== eI.current && clearTimeout(eI.current)
+      }), []), II
     }
   },
-  65278: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => HF,
-      f: () => EF,
-      j: () => pF,
-      k: () => VF,
-      o: () => ZF
+  65367: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => GI,
+      f: () => AI,
+      g: () => SI,
+      i: () => XI,
+      l: () => KI
     });
-    const EF = 1.001,
-      VF = .501,
-      UF = .025,
-      ZF = .75;
-    const pF = .08,
-      uF = 4;
+    const AI = 1.001,
+      XI = .501,
+      aI = .025,
+      KI = .75;
+    const SI = .08,
+      fI = 4;
 
-    function HF() {
-      const FF = VF,
-        LF = UF,
-        yF = FF - LF / 2,
-        EF = (2 * FF - 2 * LF) / (2 * uF - 1),
-        ZF = [];
-      for (const VF of [-yF, yF])
-        for (const UF of [-yF, yF])
-          for (let yF = 0; yF < uF; yF++) {
-            const pF = -FF + LF + EF * (2 * yF + .5);
-            ZF.push([EF, LF, LF, pF, VF, UF]), ZF.push([LF, EF, LF, VF, pF, UF]), ZF.push([LF, LF, EF, VF, UF, pF])
+    function GI() {
+      const II = XI,
+        LI = aI,
+        eI = II - LI / 2,
+        AI = (2 * II - 2 * LI) / (2 * fI - 1),
+        KI = [];
+      for (const XI of [-eI, eI])
+        for (const aI of [-eI, eI])
+          for (let eI = 0; eI < fI; eI++) {
+            const SI = -II + LI + AI * (2 * eI + .5);
+            KI.push([AI, LI, LI, SI, XI, aI]), KI.push([LI, AI, LI, XI, SI, aI]), KI.push([LI, LI, AI, XI, aI, SI])
           }
-      for (const VF of [-yF, yF])
-        for (const FF of [-yF, yF])
-          for (const EF of [-yF, yF]) ZF.push([LF, LF, LF, VF, FF, EF]);
-      return ZF
+      for (const XI of [-eI, eI])
+        for (const II of [-eI, eI])
+          for (const AI of [-eI, eI]) KI.push([LI, LI, LI, XI, II, AI]);
+      return KI
     }
   },
-  54573: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => UF,
-      g: () => ZF
+  54652: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => aI,
+      h: () => KI
     });
-    var EF = yF(3889);
+    var AI = eI(3831);
 
-    function VF(FF) {
-      return void 0 === FF ? void 0 : [FF[0], FF[1], FF[2]]
+    function XI(II) {
+      return void 0 === II ? void 0 : [II[0], II[1], II[2]]
     }
 
-    function UF(FF) {
-      const LF = FF.particles;
+    function aI(II) {
+      const LI = II.particles;
       return {
         opts: {
-          texture: LF.texture,
-          capacity: LF.capacity,
-          minLifeTime: LF.minLifeTime,
-          maxLifeTime: LF.maxLifeTime,
-          minSize: LF.minSize,
-          maxSize: LF.maxSize,
-          minEmitPower: LF.minEmitPower,
-          maxEmitPower: LF.maxEmitPower,
-          emitRate: LF.emitRate,
-          gravity: VF(LF.gravity),
-          dir1: VF(LF.dir1),
-          dir2: VF(LF.dir2),
-          colorGradients: LF.colorGradients,
-          blendMode: LF.blendMode
+          texture: LI.texture,
+          capacity: LI.capacity,
+          minLifeTime: LI.minLifeTime,
+          maxLifeTime: LI.maxLifeTime,
+          minSize: LI.minSize,
+          maxSize: LI.maxSize,
+          minEmitPower: LI.minEmitPower,
+          maxEmitPower: LI.maxEmitPower,
+          emitRate: LI.emitRate,
+          gravity: XI(LI.gravity),
+          dir1: XI(LI.dir1),
+          dir2: XI(LI.dir2),
+          colorGradients: LI.colorGradients,
+          blendMode: LI.blendMode
         },
-        half: [LF.width / 2, LF.height / 2, LF.depth / 2]
+        half: [LI.width / 2, LI.height / 2, LI.depth / 2]
       }
     }
 
-    function ZF(FF, LF) {
-      const yF = yF => {
-        switch (FF.blendMode) {
-          case EF.c.OneOne:
-            return [yF[0] * LF, yF[1] * LF, yF[2] * LF, yF[3]];
-          case EF.c.Multiply:
-            return [255 - (255 - yF[0]) * LF, 255 - (255 - yF[1]) * LF, 255 - (255 - yF[2]) * LF, yF[3]];
+    function KI(II, LI) {
+      const eI = eI => {
+        switch (II.blendMode) {
+          case AI.d.OneOne:
+            return [eI[0] * LI, eI[1] * LI, eI[2] * LI, eI[3]];
+          case AI.d.Multiply:
+            return [255 - (255 - eI[0]) * LI, 255 - (255 - eI[1]) * LI, 255 - (255 - eI[2]) * LI, eI[3]];
           default:
-            return [yF[0], yF[1], yF[2], yF[3] * LF]
+            return [eI[0], eI[1], eI[2], eI[3] * LI]
         }
       };
       return {
-        ...FF,
-        colorGradients: FF.colorGradients.map((FF => ({
-          ...FF,
-          minColor: yF(FF.minColor),
-          ...FF.maxColor && {
-            maxColor: yF(FF.maxColor)
+        ...II,
+        colorGradients: II.colorGradients.map((II => ({
+          ...II,
+          minColor: eI(II.minColor),
+          ...II.maxColor && {
+            maxColor: eI(II.maxColor)
           }
         })))
       }
     }
   },
-  7832: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => NF,
-      d: () => rF
+  7732: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => uI,
+      h: () => yI
     });
-    var EF = yF(7838),
-      VF = yF(15);
-    const UF = .25,
-      ZF = .85,
-      pF = .02,
-      uF = .01;
+    var AI = eI(7735),
+      XI = eI(26);
+    const aI = .25,
+      KI = .85,
+      SI = .02,
+      fI = .01;
 
-    function HF(FF, LF, yF, EF, VF, UF, pF) {
+    function GI(II, LI, eI, AI, XI, aI, SI) {
       const {
-        waveform: uF,
-        pitchHz: HF,
-        attackMs: NF,
-        releaseMs: rF,
-        lowpassHz: AF
-      } = yF, CF = VF + EF.durationMs / 1e3, JF = HF * 2 ** (EF.semitones / 12), GF = FF.createOscillator();
-      GF.type = uF, GF.frequency.setValueAtTime(JF, VF), GF.frequency.exponentialRampToValueAtTime(JF * 2 ** (EF.glideSemitones / 12), CF);
-      const eF = VF + Math.min(NF, EF.durationMs) / 1e3,
-        bF = FF.createGain();
-      bF.gain.setValueAtTime(0, VF), bF.gain.linearRampToValueAtTime(UF, eF), bF.gain.linearRampToValueAtTime(UF * ZF, Math.max(eF, CF - rF / 1e3)), bF.gain.linearRampToValueAtTime(0, CF);
-      const vF = [GF];
-      if (null !== AF) {
-        const LF = FF.createBiquadFilter();
-        LF.type = "lowpass", LF.frequency.value = AF, vF.push(LF)
+        waveform: fI,
+        pitchHz: GI,
+        attackMs: uI,
+        releaseMs: yI,
+        lowpassHz: TI
+      } = eI, HI = XI + AI.durationMs / 1e3, vI = GI * 2 ** (AI.semitones / 12), cI = II.createOscillator();
+      cI.type = fI, cI.frequency.setValueAtTime(vI, XI), cI.frequency.exponentialRampToValueAtTime(vI * 2 ** (AI.glideSemitones / 12), HI);
+      const JI = XI + Math.min(uI, AI.durationMs) / 1e3,
+        BI = II.createGain();
+      BI.gain.setValueAtTime(0, XI), BI.gain.linearRampToValueAtTime(aI, JI), BI.gain.linearRampToValueAtTime(aI * KI, Math.max(JI, HI - yI / 1e3)), BI.gain.linearRampToValueAtTime(0, HI);
+      const hI = [cI];
+      if (null !== TI) {
+        const LI = II.createBiquadFilter();
+        LI.type = "lowpass", LI.frequency.value = TI, hI.push(LI)
       }
-      vF.push(bF, LF);
-      for (let ZF = 1; ZF < vF.length; ZF++) vF[ZF - 1].connect(vF[ZF]);
-      return GF.onended = () => {
-        for (const FF of vF.slice(0, -1)) FF.disconnect();
-        pF()
-      }, GF.start(VF), GF.stop(CF), GF
+      hI.push(BI, LI);
+      for (let KI = 1; KI < hI.length; KI++) hI[KI - 1].connect(hI[KI]);
+      return cI.onended = () => {
+        for (const II of hI.slice(0, -1)) II.disconnect();
+        SI()
+      }, cI.start(XI), cI.stop(HI), cI
     }
 
-    function NF(FF, LF, yF, EF, VF, ZF) {
-      if (0 === EF.length) return ZF(), () => {};
-      const NF = UF * yF.volume * VF,
-        rF = FF.createGain();
-      rF.connect(LF);
-      const AF = FF.currentTime + pF,
-        CF = new Set;
-      for (const UF of EF) {
-        const LF = HF(FF, rF, yF, UF, AF + UF.atMs / 1e3, NF * UF.level, (() => {
-          CF.delete(LF), 0 === CF.size && (rF.disconnect(), ZF())
+    function uI(II, LI, eI, AI, XI, KI) {
+      if (0 === AI.length) return KI(), () => {};
+      const uI = aI * eI.volume * XI,
+        yI = II.createGain();
+      yI.connect(LI);
+      const TI = II.currentTime + SI,
+        HI = new Set;
+      for (const aI of AI) {
+        const LI = GI(II, yI, eI, aI, TI + aI.atMs / 1e3, uI * aI.level, (() => {
+          HI.delete(LI), 0 === HI.size && (yI.disconnect(), KI())
         }));
-        CF.add(LF)
+        HI.add(LI)
       }
       return () => {
-        const LF = FF.currentTime;
-        rF.gain.setTargetAtTime(0, LF, uF);
-        for (const FF of CF) try {
-          FF.stop(LF + 5 * uF)
+        const LI = II.currentTime;
+        yI.gain.setTargetAtTime(0, LI, fI);
+        for (const II of HI) try {
+          II.stop(LI + 5 * fI)
         } catch {}
       }
     }
 
-    function rF(FF, LF) {
-      var yF;
-      const UF = EF.Howler.ctx,
-        ZF = EF.Howler.masterGain;
-      if (!UF || !ZF || !VF.b.get("soundOnFromAd")) return () => {};
-      const pF = EF.Howler;
-      return null === (yF = pF._autoResume) || void 0 === yF || yF.call(pF), NF(UF, ZF, FF, LF, VF.b.get("soundVolume"), (() => {
-        var FF;
-        null === (FF = pF._autoSuspend) || void 0 === FF || FF.call(pF)
+    function yI(II, LI) {
+      var eI;
+      const aI = AI.Howler.ctx,
+        KI = AI.Howler.masterGain;
+      if (!aI || !KI || !XI.e.get("soundOnFromAd")) return () => {};
+      const SI = AI.Howler;
+      return null === (eI = SI._autoResume) || void 0 === eI || eI.call(SI), uI(aI, KI, II, LI, XI.e.get("soundVolume"), (() => {
+        var II;
+        null === (II = SI._autoSuspend) || void 0 === II || II.call(SI)
       }))
     }
   },
-  65252: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      closeClientGame: () => by,
-      createDefaultClientPlugins: () => ey
+  65335: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      closeClientGame: () => Be,
+      createDefaultClientPlugins: () => Je
     });
-    var EF = yF(439);
+    var AI = eI(441);
 
-    function VF() {
-      let FF;
+    function XI() {
+      let II;
       return {
-        onCreate(LF) {
-          FF = LF
+        onCreate(LI) {
+          II = LI
         },
         altVetoBlocks: ["Iron Chest"],
-        onPlayerAttemptAltAction(LF, yF, VF, UF, ZF, pF) {
-          var uF, HF;
-          if ("Iron Chest" !== FF.getMetaInfo(ZF).rootName) return;
-          if (!FF.hasEffect(LF, "Thief")) return;
-          const NF = FF.getBlockData(yF, VF, UF);
-          return FF.getPlayerDbId(LF) !== (null === NF || void 0 === NF || null === (uF = NF.persisted) || void 0 === uF || null === (HF = uF.shared) || void 0 === HF ? void 0 : HF.ownerDbId) ? (FF.sendMessage(LF, [{
+        onPlayerAttemptAltAction(LI, eI, XI, aI, KI, SI) {
+          var fI, GI;
+          if ("Iron Chest" !== II.getMetaInfo(KI).rootName) return;
+          if (!II.hasEffect(LI, "Thief")) return;
+          const uI = II.getBlockData(eI, XI, aI);
+          return II.getPlayerDbId(LI) !== (null === uI || void 0 === uI || null === (fI = uI.persisted) || void 0 === fI || null === (GI = fI.shared) || void 0 === GI ? void 0 : GI.ownerDbId) ? (II.sendMessage(LI, [{
             str: {
               translationKey: "ironChest:thievesCannotOpen"
             },
             style: {
-              color: EF.u.redUiText
+              color: AI.x.redUiText
             }
           }]), "preventAction") : void 0
         }
       }
     }
-    var UF = yF(3889),
-      ZF = yF(727);
-    const pF = 8.4,
-      uF = 1e-4,
-      HF = .15,
-      NF = .04,
-      rF = [.12, .04, .12],
-      AF = 26,
-      CF = {
+    var aI = eI(3831),
+      KI = eI(757);
+    const SI = 8.4,
+      fI = 1e-4,
+      GI = .15,
+      uI = .04,
+      yI = [.12, .04, .12],
+      TI = 26,
+      HI = {
         texture: "fishingFishSilhouette",
         mipmaps: !1,
         capacity: 1,
-        minLifeTime: uF,
-        maxLifeTime: uF,
+        minLifeTime: fI,
+        maxLifeTime: fI,
         minSize: .55,
         maxSize: .55,
         minEmitPower: 0,
@@ -243,9 +243,9 @@ export const modules = {
           timeFraction: 1,
           minColor: [0, 0, 0, 1]
         }],
-        blendMode: UF.c.Standard
+        blendMode: aI.d.Standard
       },
-      JF = {
+      vI = {
         texture: "bubble",
         mipmaps: !1,
         capacity: 96,
@@ -255,7 +255,7 @@ export const modules = {
         maxSize: .19,
         minEmitPower: .2,
         maxEmitPower: .55,
-        emitRate: AF,
+        emitRate: TI,
         gravity: [0, .3, 0],
         dir1: [-.3, .3, -.3],
         dir2: [.3, .7, .3],
@@ -269,161 +269,161 @@ export const modules = {
           timeFraction: 1,
           minColor: [178.5, 229.5, 255, 0]
         }],
-        blendMode: UF.c.Standard
+        blendMode: aI.d.Standard
       },
-      GF = [0, 0, 0],
-      eF = [0, 0, 0];
+      cI = [0, 0, 0],
+      JI = [0, 0, 0];
 
-    function bF(FF) {
-      const LF = new Map;
-      let yF = null;
+    function BI(II) {
+      const LI = new Map;
+      let eI = null;
 
-      function EF(FF) {
-        var LF, yF;
-        null === (LF = FF.bubbles) || void 0 === LF || LF.stop(), null === (yF = FF.fish) || void 0 === yF || yF.stop()
+      function AI(II) {
+        var LI, eI;
+        null === (LI = II.bubbles) || void 0 === LI || LI.stop(), null === (eI = II.fish) || void 0 === eI || eI.stop()
       }
 
-      function VF(yF) {
-        if (!yF.readDrawnPosition(FF, eF)) {
-          for (const FF of LF.values()) {
-            var EF;
-            null === (EF = FF.bubbles) || void 0 === EF || EF.setEmitRate(0)
+      function XI(eI) {
+        if (!eI.readDrawnPosition(II, JI)) {
+          for (const II of LI.values()) {
+            var AI;
+            null === (AI = II.bubbles) || void 0 === AI || AI.setEmitRate(0)
           }
           return
         }
-        const VF = performance.now();
-        for (const [FF, ZF] of LF) {
-          var UF;
-          if (null === (UF = ZF.bubbles) || void 0 === UF || UF.setEmitRate(0), !yF.readDrawnPosition(FF, GF)) continue;
-          if (!((GF[0] - eF[0]) ** 2 + (GF[1] - eF[1]) ** 2 + (GF[2] - eF[2]) ** 2 < 900)) continue;
-          const LF = Math.max(0, ZF.biteAt - VF),
-            EF = ZF.approachDurationMs > 0 ? Math.min(1, 1 - LF / ZF.approachDurationMs) : 1,
-            uF = (ZF.approachDurationMs - LF) / 1e3,
-            bF = ZF.phase + .25 * Math.sin(1.7 * uF + ZF.phase),
-            vF = Math.min(ZF.approachDurationMs / 3e3 * 2.8, pF) * (1 - EF) * (1 + .15 * Math.sin(2.1 * uF + ZF.phase)),
-            QF = Math.min(1, 4 * (1 - EF)),
-            MF = (.45 * Math.sin(4.1 * uF + ZF.phase) + .18 * Math.sin(9.7 * uF + 2 * ZF.phase)) * QF,
-            wF = GF[0] + Math.cos(bF) * vF - Math.sin(bF) * MF,
-            aF = Math.ceil(ZF.surfaceY),
-            RF = GF[2] + Math.sin(bF) * vF + Math.cos(bF) * MF,
+        const XI = performance.now();
+        for (const [II, KI] of LI) {
+          var aI;
+          if (null === (aI = KI.bubbles) || void 0 === aI || aI.setEmitRate(0), !eI.readDrawnPosition(II, cI)) continue;
+          if (!((cI[0] - JI[0]) ** 2 + (cI[1] - JI[1]) ** 2 + (cI[2] - JI[2]) ** 2 < 900)) continue;
+          const LI = Math.max(0, KI.biteAt - XI),
+            AI = KI.approachDurationMs > 0 ? Math.min(1, 1 - LI / KI.approachDurationMs) : 1,
+            fI = (KI.approachDurationMs - LI) / 1e3,
+            BI = KI.phase + .25 * Math.sin(1.7 * fI + KI.phase),
+            hI = Math.min(KI.approachDurationMs / 3e3 * 2.8, SI) * (1 - AI) * (1 + .15 * Math.sin(2.1 * fI + KI.phase)),
+            pI = Math.min(1, 4 * (1 - AI)),
+            zI = (.45 * Math.sin(4.1 * fI + KI.phase) + .18 * Math.sin(9.7 * fI + 2 * KI.phase)) * pI,
+            dI = cI[0] + Math.cos(BI) * hI - Math.sin(BI) * zI,
+            CI = Math.ceil(KI.surfaceY),
+            wI = cI[2] + Math.sin(BI) * hI + Math.cos(BI) * zI,
             {
-              fishAt: qF,
-              bubblesAt: gF
-            } = ZF;
-          qF[0] = gF[0] = wF, qF[1] = aF + HF, gF[1] = aF + NF, qF[2] = gF[2] = RF, ZF.fish ??= yF.createParticles(CF, {
-            pos: qF
-          }), ZF.fish.moveTo(qF), ZF.fish.emit(1), ZF.bubbles ??= yF.createParticles(JF, {
-            pos: gF,
-            half: rF
-          }), ZF.bubbles.moveTo(gF), ZF.bubbles.setEmitRate(AF + 32 * (.5 + .5 * Math.sin(9 * uF + ZF.phase)) ** 4 + 13 * EF)
+              fishAt: mI,
+              bubblesAt: UI
+            } = KI;
+          mI[0] = UI[0] = dI, mI[1] = CI + GI, UI[1] = CI + uI, mI[2] = UI[2] = wI, KI.fish ??= eI.createParticles(HI, {
+            pos: mI
+          }), KI.fish.moveTo(mI), KI.fish.emit(1), KI.bubbles ??= eI.createParticles(vI, {
+            pos: UI,
+            half: yI
+          }), KI.bubbles.moveTo(UI), KI.bubbles.setEmitRate(TI + 32 * (.5 + .5 * Math.sin(9 * fI + KI.phase)) ** 4 + 13 * AI)
         }
       }
       return {
-        onCreate(FF) {
-          yF = FF
+        onCreate(II) {
+          eI = II
         },
         onAfterRender() {
-          yF && VF(yF)
+          eI && XI(eI)
         },
         onClose() {
-          for (const FF of LF.values()) EF(FF);
-          LF.clear(), yF = null
+          for (const II of LI.values()) AI(II);
+          LI.clear(), eI = null
         },
-        onReceivedMessageFromServer(FF, yF) {
-          if (FF !== ZF.w) return;
+        onReceivedMessageFromServer(II, eI) {
+          if (II !== KI.y) return;
           const {
-            hookId: VF,
-            waiting: UF
-          } = yF;
-          if (UF) LF.has(VF) || LF.set(VF, {
+            hookId: XI,
+            waiting: aI
+          } = eI;
+          if (aI) LI.has(XI) || LI.set(XI, {
             bubbles: null,
             fish: null,
             fishAt: [0, 0, 0],
             bubblesAt: [0, 0, 0],
-            biteAt: performance.now() + UF.remainingMs,
-            approachDurationMs: UF.durationMs,
-            surfaceY: UF.surfaceY,
+            biteAt: performance.now() + aI.remainingMs,
+            approachDurationMs: aI.durationMs,
+            surfaceY: aI.surfaceY,
             phase: Math.random() * Math.PI * 2
           });
           else {
-            const FF = LF.get(VF);
-            FF && EF(FF), LF.delete(VF)
+            const II = LI.get(XI);
+            II && AI(II), LI.delete(XI)
           }
         }
       }
     }
-    var vF = yF(7832),
-      QF = yF(7816);
+    var hI = eI(7732),
+      pI = eI(7726);
 
-    function MF(FF) {
-      let LF, yF = null,
-        EF = null;
-      const VF = () => {
-        var FF;
-        null === (FF = EF) || void 0 === FF || FF(), EF = null
+    function zI(II) {
+      let LI, eI = null,
+        AI = null;
+      const XI = () => {
+        var II;
+        null === (II = AI) || void 0 === II || II(), AI = null
       };
       return {
-        onCreate(EF) {
-          LF = EF, yF = LF.getClientOption(FF, "dialogue")
+        onCreate(AI) {
+          LI = AI, eI = LI.getClientOption(II, "dialogue")
         },
         onAfterRender() {
-          if (!LF) return;
-          const UF = LF.getClientOption(FF, "dialogue");
-          if (UF === yF) return;
-          if (yF = UF, VF(), !UF || !1 === UF.animateIn) return;
+          if (!LI) return;
+          const aI = LI.getClientOption(II, "dialogue");
+          if (aI === eI) return;
+          if (eI = aI, XI(), !aI || !1 === aI.animateIn) return;
           const {
-            plan: ZF,
-            synth: pF
-          } = (0, QF.f)(UF);
-          pF && (EF = (0, vF.d)(pF, ZF.blips))
+            plan: KI,
+            synth: SI
+          } = (0, pI.e)(aI);
+          SI && (AI = (0, hI.h)(SI, KI.blips))
         },
-        onClose: VF
+        onClose: XI
       }
     }
-    var wF = yF(9802),
-      aF = yF(65258);
-    const RF = [
+    var dI = eI(9659),
+      CI = eI(65343);
+    const wI = [
         [-.3125, -.25],
         [.3125, -.25],
         [.3125, .25],
         [-.3125, .25]
       ],
-      qF = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
-      gF = [0, 1, 2, 0, 2, 3];
+      mI = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
+      UI = [0, 1, 2, 0, 2, 3];
 
-    function fF(FF, LF, yF) {
-      var EF;
-      let [VF, UF, ZF] = LF;
-      if (FF.hasPackModel("Furnace")) return null;
-      const pF = ((null !== (EF = FF.getMetaInfo(yF).rot) && void 0 !== EF ? EF : 1) - 1) * Math.PI / 2,
-        uF = Math.PI + pF,
-        HF = Math.cos(uF),
-        NF = Math.sin(uF),
-        rF = [];
-      for (const [JF, GF] of RF) rF.push(JF * HF, GF, -JF * NF);
-      const AF = {
-          positions: rF,
-          indices: gF,
-          uvs: qF
+    function sI(II, LI, eI) {
+      var AI;
+      let [XI, aI, KI] = LI;
+      if (II.hasPackModel("Furnace")) return null;
+      const SI = ((null !== (AI = II.getMetaInfo(eI).rot) && void 0 !== AI ? AI : 1) - 1) * Math.PI / 2,
+        fI = Math.PI + SI,
+        GI = Math.cos(fI),
+        uI = Math.sin(fI),
+        yI = [];
+      for (const [vI, cI] of wI) yI.push(vI * GI, cI, -vI * uI);
+      const TI = {
+          positions: yI,
+          indices: UI,
+          uvs: mI
         },
-        CF = [VF + .5 + .51 * Math.sin(pF), UF + .375, ZF + .5 + .51 * Math.cos(pF)];
-      return FF.createGameMesh(AF, {
+        HI = [XI + .5 + .51 * Math.sin(SI), aI + .375, KI + .5 + .51 * Math.cos(SI)];
+      return II.createGameMesh(TI, {
         kind: "furnaceFire"
-      }, CF)
+      }, HI)
     }
 
-    function tF(FF) {
-      return Math.floor(FF / 200) % 3
+    function WI(II) {
+      return Math.floor(II / 200) % 3
     }
 
-    function XF(FF, LF, yF) {
-      FF.setGameMesh(LF, {
-        uvOffset: [0, yF / 3]
+    function FI(II, LI, eI) {
+      II.setGameMesh(LI, {
+        uvOffset: [0, eI / 3]
       })
     }
-    const kF = [.12, .025, .12],
-      PF = wF.e,
-      nF = [{
+    const lI = [.12, .025, .12],
+      nI = dI.e,
+      DI = [{
         style: {
           colours: [
             [176, 176, 182],
@@ -436,7 +436,7 @@ export const modules = {
           lift: .12,
           spread: .12,
           count: 6,
-          blendMode: UF.c.Standard,
+          blendMode: aI.d.Standard,
           soft: !0
         },
         perSecond: 7
@@ -453,125 +453,125 @@ export const modules = {
           lift: -.6,
           spread: .35,
           count: 10,
-          blendMode: UF.c.Add,
+          blendMode: aI.d.Add,
           soft: !1
         },
         perSecond: 6
       }];
 
-    function IF(FF, LF) {
-      var yF;
-      const EF = FF.getMetaInfo(LF);
-      return "Furnace" === EF.rootName ? null !== (yF = EF.rot) && void 0 !== yF ? yF : 1 : null
+    function OI(II, LI) {
+      var eI;
+      const AI = II.getMetaInfo(LI);
+      return "Furnace" === AI.rootName ? null !== (eI = AI.rot) && void 0 !== eI ? eI : 1 : null
     }
-    class DF {
+    class MI {
       constructor() {
         this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
       }
-      start(FF, LF) {
-        const yF = FF.getBlockId(LF[0], LF[1], LF[2]),
-          EF = IF(FF, yF);
-        if (null === EF) return;
-        const VF = performance.now();
-        let UF = this.smokes.find((FF => FF.pos[0] === LF[0] && FF.pos[1] === LF[1] && FF.pos[2] === LF[2] && FF.rot === EF));
-        if (UF || (UF = {
-            pos: [LF[0], LF[1], LF[2]],
-            rot: EF,
-            endMs: VF,
+      start(II, LI) {
+        const eI = II.getBlockId(LI[0], LI[1], LI[2]),
+          AI = OI(II, eI);
+        if (null === AI) return;
+        const XI = performance.now();
+        let aI = this.smokes.find((II => II.pos[0] === LI[0] && II.pos[1] === LI[1] && II.pos[2] === LI[2] && II.rot === AI));
+        if (aI || (aI = {
+            pos: [LI[0], LI[1], LI[2]],
+            rot: AI,
+            endMs: XI,
             lastBurstMs: -1 / 0,
-            pending: new Array(nF.length).fill(0),
-            fire: fF(FF, LF, yF)
-          }, this.smokes.push(UF), null !== UF.fire && (XF(FF, UF.fire, tF(VF)), this.shownFireFrame = -1)), UF.endMs = VF + PF, this.smokes.length > 4) {
-          const LF = this.smokes.reduce(((FF, LF) => LF.endMs < FF.endMs ? LF : FF));
-          WF(FF, LF), this.smokes.splice(this.smokes.indexOf(LF), 1)
+            pending: new Array(DI.length).fill(0),
+            fire: sI(II, LI, eI)
+          }, this.smokes.push(aI), null !== aI.fire && (FI(II, aI.fire, WI(XI)), this.shownFireFrame = -1)), aI.endMs = XI + nI, this.smokes.length > 4) {
+          const LI = this.smokes.reduce(((II, LI) => LI.endMs < II.endMs ? LI : II));
+          NI(II, LI), this.smokes.splice(this.smokes.indexOf(LI), 1)
         }
-        VF - UF.lastBurstMs >= 300 && (UF.lastBurstMs = VF, nF.forEach(((FF, LF) => {
-          UF.pending[LF] += FF.style.count
+        XI - aI.lastBurstMs >= 300 && (aI.lastBurstMs = XI, DI.forEach(((II, LI) => {
+          aI.pending[LI] += II.style.count
         })))
       }
-      onAfterRender(FF, LF) {
+      onAfterRender(II, LI) {
         if (0 === this.smokes.length) return;
         this.renderFrame++;
-        const yF = performance.now();
-        this.smokes = this.smokes.filter((LF => {
-          const [EF, VF, UF] = LF.pos, ZF = yF < LF.endMs && IF(FF, FF.getBlockId(EF, VF, UF)) === LF.rot;
-          return ZF || WF(FF, LF), ZF
+        const eI = performance.now();
+        this.smokes = this.smokes.filter((LI => {
+          const [AI, XI, aI] = LI.pos, KI = eI < LI.endMs && OI(II, II.getBlockId(AI, XI, aI)) === LI.rot;
+          return KI || NI(II, LI), KI
         }));
-        const EF = tF(yF);
-        if (EF !== this.shownFireFrame) {
-          this.shownFireFrame = EF;
-          for (const LF of this.smokes) null !== LF.fire && XF(FF, LF.fire, EF)
+        const AI = WI(eI);
+        if (AI !== this.shownFireFrame) {
+          this.shownFireFrame = AI;
+          for (const LI of this.smokes) null !== LI.fire && FI(II, LI.fire, AI)
         }
-        if (!FF.particlesEnabled()) {
-          for (const FF of this.smokes) FF.pending.fill(0);
+        if (!II.particlesEnabled()) {
+          for (const II of this.smokes) II.pending.fill(0);
           return
         }
-        const VF = Math.min(LF, 250) / 1e3;
-        for (const UF of this.smokes) {
-          const [LF, EF, ZF] = UF.pos;
-          if (0 !== FF.getBlockId(LF, EF + 1, ZF)) {
-            UF.pending.fill(0);
+        const XI = Math.min(LI, 250) / 1e3;
+        for (const aI of this.smokes) {
+          const [LI, AI, KI] = aI.pos;
+          if (0 !== II.getBlockId(LI, AI + 1, KI)) {
+            aI.pending.fill(0);
             continue
           }
-          const pF = (UF.endMs - yF) / PF,
-            uF = this.centre;
-          uF[0] = LF + .5, uF[1] = EF + 1.275, uF[2] = ZF + .5, nF.forEach(((LF, yF) => {
-            UF.pending[yF] += LF.perSecond * pF * VF;
-            const EF = Math.floor(UF.pending[yF]);
-            EF > 0 && this.emit(FF, yF, uF, EF) && (UF.pending[yF] -= EF)
+          const SI = (aI.endMs - eI) / nI,
+            fI = this.centre;
+          fI[0] = LI + .5, fI[1] = AI + 1.275, fI[2] = KI + .5, DI.forEach(((LI, eI) => {
+            aI.pending[eI] += LI.perSecond * SI * XI;
+            const AI = Math.floor(aI.pending[eI]);
+            AI > 0 && this.emit(II, eI, fI, AI) && (aI.pending[eI] -= AI)
           }))
         }
       }
-      dispose(FF) {
-        for (const yF of this.smokes) WF(FF, yF);
+      dispose(II) {
+        for (const eI of this.smokes) NI(II, eI);
         this.smokes = [];
-        for (const yF of null !== (LF = this.puffers) && void 0 !== LF ? LF : []) {
-          var LF;
-          yF.dispose()
+        for (const eI of null !== (LI = this.puffers) && void 0 !== LI ? LI : []) {
+          var LI;
+          eI.dispose()
         }
         this.puffers = null
       }
-      emit(FF, LF, yF, EF) {
-        return this.puffers ??= nF.map((FF => {
+      emit(II, LI, eI, AI) {
+        return this.puffers ??= DI.map((II => {
           let {
-            style: LF,
-            perSecond: yF
-          } = FF;
-          const EF = (LF.count / .3 + yF) * LF.life[1];
-          return new aF.f(LF, Math.ceil(4 * EF), kF)
-        })), this.puffers[LF].emit(FF, yF, this.renderFrame, EF)
+            style: LI,
+            perSecond: eI
+          } = II;
+          const AI = (LI.count / .3 + eI) * LI.life[1];
+          return new CI.e(LI, Math.ceil(4 * AI), lI)
+        })), this.puffers[LI].emit(II, eI, this.renderFrame, AI)
       }
     }
 
-    function WF(FF, LF) {
-      null !== LF.fire && (FF.disposeGameMesh(LF.fire), LF.fire = null)
+    function NI(II, LI) {
+      null !== LI.fire && (II.disposeGameMesh(LI.fire), LI.fire = null)
     }
 
-    function KF() {
-      let FF;
-      const LF = new DF;
+    function ZI() {
+      let II;
+      const LI = new MI;
       return {
-        onCreate(LF) {
-          FF = LF
+        onCreate(LI) {
+          II = LI
         },
-        onReceivedMessageFromServer(yF, EF) {
-          yF === ZF.y && LF.start(FF, EF)
+        onReceivedMessageFromServer(eI, AI) {
+          eI === KI.C && LI.start(II, AI)
         },
-        onAfterRender(yF) {
-          LF.onAfterRender(FF, yF)
+        onAfterRender(eI) {
+          LI.onAfterRender(II, eI)
         },
         onClose() {
-          LF.dispose(FF)
+          LI.dispose(II)
         }
       }
     }
-    var cF = yF(870),
-      mF = yF(54240),
-      hF = yF(39353),
-      zF = yF(144),
-      BF = yF(3302),
-      oF = yF(4488);
-    const sF = {
+    var jI = eI(896),
+      QI = eI(54266),
+      iI = eI(39243),
+      VI = eI(162),
+      EI = eI(3200),
+      xI = eI(4403);
+    const YI = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -695,136 +695,136 @@ export const modules = {
           head_21_4: 131
         }
       },
-      SF = ["hat", "head"];
-    class lF {
+      rI = ["hat", "head"];
+    class RI {
       constructor() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = FF, this.pose = {
+        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = II, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.eD = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.mF = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(FF) {
-        var LF;
+      step(II) {
+        var LI;
         const {
-          feet: yF,
-          heading: EF,
-          tuning: VF
-        } = FF, UF = Math.min(Math.max(FF.dt, 0), .1), {
-          pose: ZF,
-          eD: pF,
-          target: uF
+          feet: eI,
+          heading: AI,
+          tuning: XI
+        } = II, aI = Math.min(Math.max(II.dt, 0), .1), {
+          pose: KI,
+          mF: SI,
+          target: fI
         } = this;
-        if (this.started && UF > 0) {
-          const FF = Math.hypot(yF[0] - this.lastFeet[0], yF[1] - this.lastFeet[1], yF[2] - this.lastFeet[2]);
-          this.speed += (FF / UF - this.speed) * Math.min(UF / .15, 1)
+        if (this.started && aI > 0) {
+          const II = Math.hypot(eI[0] - this.lastFeet[0], eI[1] - this.lastFeet[1], eI[2] - this.lastFeet[2]);
+          this.speed += (II / aI - this.speed) * Math.min(aI / .15, 1)
         }
-        this.lastFeet[0] = yF[0], this.lastFeet[1] = yF[1], this.lastFeet[2] = yF[2];
-        const HF = this.speed > .3;
-        this.stillS = HF ? 0 : this.stillS + UF;
-        const NF = this.stillS >= .6 && !this.tricking(VF) ? "perched" : "flying";
-        "flying" === NF && "perched" === ZF.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += UF, this.stepTrick(VF, "flying" === NF && HF && this.sinceTakeOffS >= .4, UF), ZF.mode = NF, ZF.moving = HF;
-        const rF = Math.sin(EF),
-          AF = Math.cos(EF);
-        "perched" === NF ? (YF(uF, yF, VF.perchOffset, rF, AF), uF[1] += FF.headTopY - yF[1]) : (YF(uF, yF, VF.followOffset, rF, AF), uF[1] += function(FF, LF) {
-          return FF.bobAmplitude * Math.sin(2 * Math.PI * FF.bobHz * LF)
-        }(VF, FF.timeS));
+        this.lastFeet[0] = eI[0], this.lastFeet[1] = eI[1], this.lastFeet[2] = eI[2];
+        const GI = this.speed > .3;
+        this.stillS = GI ? 0 : this.stillS + aI;
+        const uI = this.stillS >= .6 && !this.tricking(XI) ? "perched" : "flying";
+        "flying" === uI && "perched" === KI.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += aI, this.stepTrick(XI, "flying" === uI && GI && this.sinceTakeOffS >= .4, aI), KI.mode = uI, KI.moving = GI;
+        const yI = Math.sin(AI),
+          TI = Math.cos(AI);
+        "perched" === uI ? (gI(fI, eI, XI.perchOffset, yI, TI), fI[1] += II.headTopY - eI[1]) : (gI(fI, eI, XI.followOffset, yI, TI), fI[1] += function(II, LI) {
+          return II.bobAmplitude * Math.sin(2 * Math.PI * II.bobHz * LI)
+        }(XI, II.timeS));
         const {
-          pos: CF
-        } = ZF, JF = Math.hypot(uF[0] - CF[0], uF[1] - CF[1], uF[2] - CF[2]);
-        if (!this.started || JF > 8 || "perched" === NF && (this.perchLocked || JF < .05)) this.perchLocked = this.started && "perched" === NF, CF[0] = uF[0], CF[1] = uF[1], CF[2] = uF[2], pF[0] = pF[1] = pF[2] = 0;
+          pos: HI
+        } = KI, vI = Math.hypot(fI[0] - HI[0], fI[1] - HI[1], fI[2] - HI[2]);
+        if (!this.started || vI > 8 || "perched" === uI && (this.perchLocked || vI < .05)) this.perchLocked = this.started && "perched" === uI, HI[0] = fI[0], HI[1] = fI[1], HI[2] = fI[2], SI[0] = SI[1] = SI[2] = 0;
         else {
-          const FF = VF.followStiffness;
-          for (let LF = 0; LF < 3; LF++) pF[LF] += (FF * FF * (uF[LF] - CF[LF]) - 2 * FF * pF[LF]) * UF, CF[LF] += pF[LF] * UF
+          const II = XI.followStiffness;
+          for (let LI = 0; LI < 3; LI++) SI[LI] += (II * II * (fI[LI] - HI[LI]) - 2 * II * SI[LI]) * aI, HI[LI] += SI[LI] * aI
         }
-        const GF = EF + VF.yawOffset;
-        var eF;
-        return this.started ? ZF.yaw += ((eF = GF - ZF.yaw) - 2 * Math.PI * Math.round(eF / (2 * Math.PI))) * Math.min(8 * UF, 1) : ZF.yaw = GF, this.started = !0, ZF.seated = "perched" === NF && this.perchLocked, ZF.clip = null === (LF = VF.clips) || void 0 === LF ? void 0 : LF[this.gU(NF, VF)], ZF
+        const cI = AI + XI.yawOffset;
+        var JI;
+        return this.started ? KI.yaw += ((JI = cI - KI.yaw) - 2 * Math.PI * Math.round(JI / (2 * Math.PI))) * Math.min(8 * aI, 1) : KI.yaw = cI, this.started = !0, KI.seated = "perched" === uI && this.perchLocked, KI.clip = null === (LI = XI.clips) || void 0 === LI ? void 0 : LI[this.wa(uI, XI)], KI
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(FF) {
-        return void 0 !== FF.trick && this.trickS < FF.trick.lengthS
+      tricking(II) {
+        return void 0 !== II.trick && this.trickS < II.trick.lengthS
       }
-      stepTrick(FF, LF, yF) {
-        var EF;
-        this.trickS += yF;
+      stepTrick(II, LI, eI) {
+        var AI;
+        this.trickS += eI;
         const {
-          trick: VF
-        } = FF;
-        VF && void 0 !== (null === (EF = FF.clips) || void 0 === EF ? void 0 : EF.trick) && LF && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(VF)), this.untilTrickS -= yF, this.untilTrickS <= 0 && !this.tricking(FF) && (this.trickS = 0, this.untilTrickS = this.trickGap(VF)))
+          trick: XI
+        } = II;
+        XI && void 0 !== (null === (AI = II.clips) || void 0 === AI ? void 0 : AI.trick) && LI && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(XI)), this.untilTrickS -= eI, this.untilTrickS <= 0 && !this.tricking(II) && (this.trickS = 0, this.untilTrickS = this.trickGap(XI)))
       }
-      trickGap(FF) {
+      trickGap(II) {
         let {
-          minGapS: LF,
-          maxGapS: yF
-        } = FF;
-        return LF + (yF - LF) * this.random()
+          minGapS: LI,
+          maxGapS: eI
+        } = II;
+        return LI + (eI - LI) * this.random()
       }
-      gU(FF, LF) {
-        return "perched" === FF ? this.perchLocked ? "perch" : "land" : this.tricking(LF) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      wa(II, LI) {
+        return "perched" === II ? this.perchLocked ? "perch" : "land" : this.tricking(LI) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function OF(FF, LF) {
-      let yF = oF.f;
-      for (const EF of SF) {
-        const VF = FF[EF];
-        if (void 0 === VF) continue;
-        const UF = (0, zF.b)(sF[EF], VF);
-        void 0 !== UF && UF > yF && !jF((0, zF.b)(BF.e[EF], VF), LF) && (yF = UF)
+    function qI(II, LI) {
+      let eI = xI.d;
+      for (const AI of rI) {
+        const XI = II[AI];
+        if (void 0 === XI) continue;
+        const aI = (0, VI.b)(YI[AI], XI);
+        void 0 !== aI && aI > eI && !tI((0, VI.b)(EI.b[AI], XI), LI) && (eI = aI)
       }
-      return (yF - oF.f) / 64
+      return (eI - xI.d) / 64
     }
 
-    function jF(FF, LF) {
-      var yF;
-      const EF = null !== (yF = null === FF || void 0 === FF ? void 0 : FF.attachments) && void 0 !== yF ? yF : [];
-      return EF.length > 0 && EF.every((FF => {
-        var yF, EF;
-        return null !== (yF = null === (EF = FF.hideOnArmourPartsEquip) || void 0 === EF ? void 0 : EF.some(LF)) && void 0 !== yF && yF
+    function tI(II, LI) {
+      var eI;
+      const AI = null !== (eI = null === II || void 0 === II ? void 0 : II.attachments) && void 0 !== eI ? eI : [];
+      return AI.length > 0 && AI.every((II => {
+        var eI, AI;
+        return null !== (eI = null === (AI = II.hideOnArmourPartsEquip) || void 0 === AI ? void 0 : AI.some(LI)) && void 0 !== eI && eI
       }))
     }
 
-    function YF(FF, LF, yF, EF, VF) {
-      const [UF, ZF, pF] = yF;
-      FF[0] = LF[0] + UF * VF + pF * EF, FF[1] = LF[1] + ZF, FF[2] = LF[2] - UF * EF + pF * VF
+    function gI(II, LI, eI, AI, XI) {
+      const [aI, KI, SI] = eI;
+      II[0] = LI[0] + aI * XI + SI * AI, II[1] = LI[1] + KI, II[2] = LI[2] - aI * AI + SI * XI
     }
-    var xF = yF(54573);
-    class TF {
-      constructor(FF, LF, yF) {
-        this.api = FF, this.wearer = LF, this.name = yF, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new lF, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new FL(FF, {
+    var PI = eI(54652);
+    class bI {
+      constructor(II, LI, eI) {
+        this.api = II, this.wearer = LI, this.name = eI, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new RI, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new IL(II, {
           local: !1
         })
       }
-      update(FF) {
-        var LF;
-        const yF = (0, hF.i)(this.name);
-        if (!yF) return void this.dispose();
-        if (!this.madeFrom || this.madeFrom.model === yF.model && this.madeFrom.scale === yF.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(yF.model, yF.scale), this.madeFrom = yF, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
-        if (this.model.setOpacity(FF.opacity), !FF.petShown) return this.trail.update(this.trailOf(yF, FF.opacity), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
-        const EF = this.motion.step({
-          dt: FF.dt,
-          feet: FF.feet,
-          heading: FF.heading,
-          headTopY: FF.headTopY + this.rise,
-          tuning: yF,
-          timeS: FF.timeS
+      update(II) {
+        var LI;
+        const eI = (0, iI.h)(this.name);
+        if (!eI) return void this.dispose();
+        if (!this.madeFrom || this.madeFrom.model === eI.model && this.madeFrom.scale === eI.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(eI.model, eI.scale), this.madeFrom = eI, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
+        if (this.model.setOpacity(II.opacity), !II.petShown) return this.trail.update(this.trailOf(eI, II.opacity), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
+        const AI = this.motion.step({
+          dt: II.dt,
+          feet: II.feet,
+          heading: II.heading,
+          headTopY: II.headTopY + this.rise,
+          tuning: eI,
+          timeS: II.timeS
         });
-        this.model.setPose(EF.pos, EF.yaw + Math.PI), this.model.setClip(null !== (LF = EF.clip) && void 0 !== LF ? LF : null);
-        const VF = EF.seated && FF.onDrawnHead ? yF : null;
-        VF !== this.perchedWith && (this.perchedWith = VF, this.setPerch()), this.setShown(!0), this.raiseNametag(yF.nametagRaise + this.rise), this.trail.update(this.trailOf(yF, FF.opacity), "flying" === EF.mode && EF.moving ? EF.pos : null, EF.yaw)
+        this.model.setPose(AI.pos, AI.yaw + Math.PI), this.model.setClip(null !== (LI = AI.clip) && void 0 !== LI ? LI : null);
+        const XI = AI.seated && II.onDrawnHead ? eI : null;
+        XI !== this.perchedWith && (this.perchedWith = XI, this.setPerch()), this.setShown(!0), this.raiseNametag(eI.nametagRaise + this.rise), this.trail.update(this.trailOf(eI, II.opacity), "flying" === AI.mode && AI.moving ? AI.pos : null, AI.yaw)
       }
-      allowTrail(FF) {
-        this.trailAllowed = FF
+      allowTrail(II) {
+        this.trailAllowed = II
       }
-      wearOver(FF) {
-        FF !== this.rise && (this.rise = FF, this.setPerch())
+      wearOver(II) {
+        II !== this.rise && (this.rise = II, this.setPerch())
       }
       refreshNametag() {
         0 !== this.raised && this.api.setNametagOffset(this.wearer, this.raised)
@@ -832,115 +832,115 @@ export const modules = {
       dispose() {
         this.freeModel(), this.trail.stop(), this.raiseNametag(0)
       }
-      trailOf(FF, LF) {
-        return this.trailAllowed && FF.trail ? dF(FF.trail, LF) : null
+      trailOf(II, LI) {
+        return this.trailAllowed && II.trail ? oI(II.trail, LI) : null
       }
-      raiseNametag(FF) {
-        FF !== this.raised && (this.raised = FF, this.api.setNametagOffset(this.wearer, FF))
+      raiseNametag(II) {
+        II !== this.raised && (this.raised = II, this.api.setNametagOffset(this.wearer, II))
       }
       freeModel() {
-        var FF;
-        null === (FF = this.model) || void 0 === FF || FF.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
+        var II;
+        null === (II = this.model) || void 0 === II || II.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
       }
       setPerch() {
-        var FF;
-        const LF = this.perchedWith;
-        var yF;
-        if (!LF) return void(null === (yF = this.model) || void 0 === yF || yF.setPerch(null));
-        const [EF, VF, UF] = LF.perchOffset;
-        null === (FF = this.model) || void 0 === FF || FF.setPerch({
-          wU: this.wearer,
-          offset: [EF, VF + this.rise, UF],
-          yaw: LF.yawOffset
+        var II;
+        const LI = this.perchedWith;
+        var eI;
+        if (!LI) return void(null === (eI = this.model) || void 0 === eI || eI.setPerch(null));
+        const [AI, XI, aI] = LI.perchOffset;
+        null === (II = this.model) || void 0 === II || II.setPerch({
+          pa: this.wearer,
+          offset: [AI, XI + this.rise, aI],
+          yaw: LI.yawOffset
         })
       }
-      setShown(FF) {
-        this.model && FF !== this.shown && (this.shown = FF, this.model.setVisible(FF))
+      setShown(II) {
+        this.model && II !== this.shown && (this.shown = II, this.model.setVisible(II))
       }
     }
-    const iF = new WeakMap;
+    const kI = new WeakMap;
 
-    function dF(FF, LF) {
-      if (LF >= 1) return FF;
-      let yF = iF.get(FF);
-      yF || (yF = new Map, iF.set(FF, yF));
-      let EF = yF.get(LF);
-      return EF || (EF = {
-        particles: (0, xF.g)(FF.particles, LF),
-        offset: FF.offset
-      }, yF.set(LF, EF)), EF
+    function oI(II, LI) {
+      if (LI >= 1) return II;
+      let eI = kI.get(II);
+      eI || (eI = new Map, kI.set(II, eI));
+      let AI = eI.get(LI);
+      return AI || (AI = {
+        particles: (0, PI.h)(II.particles, LI),
+        offset: II.offset
+      }, eI.set(LI, AI)), AI
     }
-    class FL {
-      constructor(FF, LF) {
-        this.api = FF, this.opts = LF, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
+    class IL {
+      constructor(II, LI) {
+        this.api = II, this.opts = LI, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
       }
-      update(FF, LF, yF) {
-        let EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== LF;
-        if (FF !== this.madeFrom && this.stop(), !FF) return;
-        const VF = EF && null !== LF;
-        if (LF) {
+      update(II, LI, eI) {
+        let AI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== LI;
+        if (II !== this.madeFrom && this.stop(), !II) return;
+        const XI = AI && null !== LI;
+        if (LI) {
           const {
-            centre: EF
+            centre: AI
           } = this;
-          if (YF(EF, LF, FF.offset, Math.sin(yF), Math.cos(yF)), this.particles) this.particles.moveTo(EF, this.half);
-          else if (VF) {
-            const LF = (0, xF.c)(FF);
-            this.half = LF.half, this.particles = this.api.createParticles({
-              ...LF.opts,
+          if (gI(AI, LI, II.offset, Math.sin(eI), Math.cos(eI)), this.particles) this.particles.moveTo(AI, this.half);
+          else if (XI) {
+            const LI = (0, PI.e)(II);
+            this.half = LI.half, this.particles = this.api.createParticles({
+              ...LI.opts,
               isLocal: this.opts.local
             }, {
-              pos: EF,
-              half: LF.half
-            }), this.madeFrom = FF, this.emitting = !0
+              pos: AI,
+              half: LI.half
+            }), this.madeFrom = II, this.emitting = !0
           }
         }
-        this.particles && VF !== this.emitting && (this.emitting = VF, this.particles.setEmitRate(VF ? FF.particles.emitRate : 0))
+        this.particles && XI !== this.emitting && (this.emitting = XI, this.particles.setEmitRate(XI ? II.particles.emitRate : 0))
       }
       stop() {
-        var FF;
-        null === (FF = this.particles) || void 0 === FF || FF.stop(), this.particles = null, this.madeFrom = null
+        var II;
+        null === (II = this.particles) || void 0 === II || II.stop(), this.particles = null, this.madeFrom = null
       }
     }
     class LL {
-      constructor(FF, LF) {
-        this.name = LF, this.particles = void 0, this.particles = new FL(FF, {
+      constructor(II, LI) {
+        this.name = LI, this.particles = void 0, this.particles = new IL(II, {
           local: !0
         })
       }
-      update(FF) {
-        const LF = (0, hF.f)(this.name),
-          yF = null !== LF && FF.auraShown;
-        this.particles.update(LF && dF(LF, FF.opacity), FF.placed ? FF.feet : null, FF.heading, yF)
+      update(II) {
+        const LI = (0, iI.f)(this.name),
+          eI = null !== LI && II.auraShown;
+        this.particles.update(LI && oI(LI, II.opacity), II.placed ? II.feet : null, II.heading, eI)
       }
       stop() {
         this.particles.stop()
       }
     }
-    const yL = .25,
-      EL = 48,
-      VL = 4,
-      UL = 24,
-      ZL = 12,
-      pL = 12,
-      uL = .6,
-      HL = 1 / cF.g.playerEyeToHeightRatio;
+    const eL = .25,
+      AL = 48,
+      XL = 4,
+      aL = 24,
+      KL = 12,
+      SL = 12,
+      fL = .6,
+      GL = 1 / jI.i.playerEyeToHeightRatio;
 
-    function NL(FF, LF, yF) {
-      const EF = FF.filter((FF => FF[LF] <= EL));
-      return EF.sort(((FF, yF) => FF[LF] - yF[LF])), new Set(EF.slice(0, yF).map((FF => FF.id)))
+    function uL(II, LI, eI) {
+      const AI = II.filter((II => II[LI] <= AL));
+      return AI.sort(((II, eI) => II[LI] - eI[LI])), new Set(AI.slice(0, eI).map((II => II.id)))
     }
 
-    function rL() {
-      let FF;
-      const LF = new Map;
-      let yF = 0,
-        EF = 0;
-      const VF = [0, 0, 0],
-        UF = (0, mF.c)();
-      let ZF = !1,
-        pF = 0;
-      const uF = {
-        feet: VF,
+    function yL() {
+      let II;
+      const LI = new Map;
+      let eI = 0,
+        AI = 0;
+      const XI = [0, 0, 0],
+        aI = (0, QI.d)();
+      let KI = !1,
+        SI = 0;
+      const fI = {
+        feet: XI,
         placed: !1,
         heading: 0,
         headTopY: 0,
@@ -952,219 +952,219 @@ export const modules = {
         timeS: 0
       };
 
-      function HF(FF) {
-        var LF, yF;
-        null === (LF = FF.pet) || void 0 === LF || LF.dispose(), null === (yF = FF.aura) || void 0 === yF || yF.stop()
+      function GI(II) {
+        var LI, eI;
+        null === (LI = II.pet) || void 0 === LI || LI.dispose(), null === (eI = II.aura) || void 0 === eI || eI.stop()
       }
 
-      function NF(LF, yF) {
-        var EF, UF;
+      function uI(LI, eI) {
+        var AI, aI;
         const {
-          id: ZF
-        } = LF, HF = FF.readDrawnPosition(ZF, VF) ? FF.getDrawnHeading(ZF) : null, NF = null === HF ? null : FF.getDrawnEyeHeight(ZF);
-        uF.placed = null !== HF && null !== NF, uF.petShown = !1, uF.auraShown = !1;
-        let rF = !1;
-        if (null !== HF && null !== NF) {
-          const EF = yF.cameraPosition;
-          uF.heading = HF, uF.headTopY = VF[1] + NF * HL;
-          const UF = FF.isAlive(ZF);
-          if (rF = UF && FF.isLocalPlayer(ZF) && Math.hypot(EF[0] - VF[0], EF[1] - VF[1] - NF, EF[2] - VF[2]) < uL, uF.onDrawnHead = !rF, rF) uF.heading = yF.cameraHeading, uF.petShown = null !== LF.pet && FF.showOwnInFirstPerson(LF.pet.name), uF.auraShown = null !== LF.aura && FF.showOwnInFirstPerson(LF.aura.name);
+          id: KI
+        } = LI, GI = II.readDrawnPosition(KI, XI) ? II.getDrawnHeading(KI) : null, uI = null === GI ? null : II.getDrawnEyeHeight(KI);
+        fI.placed = null !== GI && null !== uI, fI.petShown = !1, fI.auraShown = !1;
+        let yI = !1;
+        if (null !== GI && null !== uI) {
+          const AI = eI.cameraPosition;
+          fI.heading = GI, fI.headTopY = XI[1] + uI * GL;
+          const aI = II.isAlive(KI);
+          if (yI = aI && II.isLocalPlayer(KI) && Math.hypot(AI[0] - XI[0], AI[1] - XI[1] - uI, AI[2] - XI[2]) < fL, fI.onDrawnHead = !yI, yI) fI.heading = eI.cameraHeading, fI.petShown = null !== LI.pet && II.showOwnInFirstPerson(LI.pet.name), fI.auraShown = null !== LI.aura && II.showOwnInFirstPerson(LI.aura.name);
           else {
-            const yF = UF && FF.isEntityDrawn(ZF);
-            uF.petShown = yF, uF.auraShown = yF, yF && (LF.opacity = FF.getServerOpacity(ZF))
+            const eI = aI && II.isEntityDrawn(KI);
+            fI.petShown = eI, fI.auraShown = eI, eI && (LI.opacity = II.getServerOpacity(KI))
           }
         }
-        uF.opacity = rF ? 1 : LF.opacity, null === (EF = LF.pet) || void 0 === EF || EF.update(uF), null === (UF = LF.aura) || void 0 === UF || UF.update(uF), pF += (LF.pet && uF.petShown ? 1 : 0) + (LF.aura && uF.auraShown ? 1 : 0)
+        fI.opacity = yI ? 1 : LI.opacity, null === (AI = LI.pet) || void 0 === AI || AI.update(fI), null === (aI = LI.aura) || void 0 === aI || aI.update(fI), SI += (LI.pet && fI.petShown ? 1 : 0) + (LI.aura && fI.auraShown ? 1 : 0)
       }
       return {
-        onCreate(LF) {
-          FF = LF
+        onCreate(LI) {
+          II = LI
         },
-        onAfterRender(rF, AF) {
-          const CF = rF / 1e3;
-          EF += CF, yF -= CF, yF <= 0 && (yF = yL, function(yF) {
-            const EF = [];
-            (0, mF.b)(UF);
-            for (const ZF of FF.getPlayerIds()) {
-              const pF = FF.getPlayerCosmetics(ZF);
-              if (!pF || !FF.readDrawnPosition(ZF, VF)) continue;
-              const uF = (0, hF.e)(pF, "pet"),
-                HF = (0, hF.e)(pF, "aura"),
-                NF = Math.hypot(VF[0] - yF[0], VF[1] - yF[1], VF[2] - yF[2]);
-              if (NF <= EL && FF.isAlive(ZF) && (FF.isLocalPlayer(ZF) || FF.isEntityDrawn(ZF)) && (0, mF.l)(UF, pF, null !== HF, null !== uF), null === uF && null === HF) continue;
-              const rF = LF.get(ZF);
-              EF.push({
-                id: ZF,
-                pet: uF,
-                aura: HF,
-                rise: null === uF ? 0 : OF(pF, (LF => FF.isArmourPartWorn(ZF, LF))),
-                petDist: null === uF ? 1 / 0 : NF - (null !== rF && void 0 !== rF && rF.pet ? VL : 0),
-                auraDist: null === HF ? 1 / 0 : NF - (null !== rF && void 0 !== rF && rF.aura ? VL : 0)
+        onAfterRender(yI, TI) {
+          const HI = yI / 1e3;
+          AI += HI, eI -= HI, eI <= 0 && (eI = eL, function(eI) {
+            const AI = [];
+            (0, QI.b)(aI);
+            for (const KI of II.getPlayerIds()) {
+              const SI = II.getPlayerCosmetics(KI);
+              if (!SI || !II.readDrawnPosition(KI, XI)) continue;
+              const fI = (0, iI.c)(SI, "pet"),
+                GI = (0, iI.c)(SI, "aura"),
+                uI = Math.hypot(XI[0] - eI[0], XI[1] - eI[1], XI[2] - eI[2]);
+              if (uI <= AL && II.isAlive(KI) && (II.isLocalPlayer(KI) || II.isEntityDrawn(KI)) && (0, QI.n)(aI, SI, null !== GI, null !== fI), null === fI && null === GI) continue;
+              const yI = LI.get(KI);
+              AI.push({
+                id: KI,
+                pet: fI,
+                aura: GI,
+                rise: null === fI ? 0 : qI(SI, (LI => II.isArmourPartWorn(KI, LI))),
+                petDist: null === fI ? 1 / 0 : uI - (null !== yI && void 0 !== yI && yI.pet ? XL : 0),
+                auraDist: null === GI ? 1 / 0 : uI - (null !== yI && void 0 !== yI && yI.aura ? XL : 0)
               })
             }
-            const pF = NL(EF, "petDist", UL),
-              uF = FF.particlesEnabled(),
-              NF = uF ? NL(EF, "auraDist", ZL) : new Set,
-              rF = uF ? NL(EF.filter((FF => {
-                var LF;
-                return null !== FF.pet && pF.has(FF.id) && void 0 !== (null === (LF = (0, hF.i)(FF.pet)) || void 0 === LF ? void 0 : LF.trail)
-              })), "petDist", pL) : new Set,
-              AF = new Set;
+            const SI = uL(AI, "petDist", aL),
+              fI = II.particlesEnabled(),
+              uI = fI ? uL(AI, "auraDist", KL) : new Set,
+              yI = fI ? uL(AI.filter((II => {
+                var LI;
+                return null !== II.pet && SI.has(II.id) && void 0 !== (null === (LI = (0, iI.h)(II.pet)) || void 0 === LI ? void 0 : LI.trail)
+              })), "petDist", SL) : new Set,
+              TI = new Set;
             for (const {
-                id: VF,
-                pet: UF,
-                aura: ZF,
-                rise: HF
+                id: XI,
+                pet: aI,
+                aura: KI,
+                rise: GI
               }
-              of EF) {
-              var CF, JF, GF, eF, bF;
-              const yF = null !== (CF = LF.get(VF)) && void 0 !== CF ? CF : {
-                  id: VF,
+              of AI) {
+              var HI, vI, cI, JI, BI;
+              const eI = null !== (HI = LI.get(XI)) && void 0 !== HI ? HI : {
+                  id: XI,
                   pet: null,
                   aura: null,
                   opacity: 1
                 },
-                EF = pF.has(VF) ? UF : null,
-                uF = NF.has(VF) ? ZF : null;
-              var vF, QF, MF;
-              (null === (JF = yF.pet) || void 0 === JF ? void 0 : JF.name) !== EF ? (null === (vF = yF.pet) || void 0 === vF || vF.dispose(), yF.pet = null === EF ? null : new TF(FF, VF, EF)) : null === (QF = yF.pet) || void 0 === QF || QF.refreshNametag(), null === (GF = yF.pet) || void 0 === GF || GF.wearOver(HF), null === (eF = yF.pet) || void 0 === eF || eF.allowTrail(rF.has(VF)), (null === (bF = yF.aura) || void 0 === bF ? void 0 : bF.name) !== uF && (null === (MF = yF.aura) || void 0 === MF || MF.stop(), yF.aura = null === uF ? null : new LL(FF, uF)), (yF.pet || yF.aura) && (LF.set(VF, yF), AF.add(VF))
+                AI = SI.has(XI) ? aI : null,
+                fI = uI.has(XI) ? KI : null;
+              var hI, pI, zI;
+              (null === (vI = eI.pet) || void 0 === vI ? void 0 : vI.name) !== AI ? (null === (hI = eI.pet) || void 0 === hI || hI.dispose(), eI.pet = null === AI ? null : new bI(II, XI, AI)) : null === (pI = eI.pet) || void 0 === pI || pI.refreshNametag(), null === (cI = eI.pet) || void 0 === cI || cI.wearOver(GI), null === (JI = eI.pet) || void 0 === JI || JI.allowTrail(yI.has(XI)), (null === (BI = eI.aura) || void 0 === BI ? void 0 : BI.name) !== fI && (null === (zI = eI.aura) || void 0 === zI || zI.stop(), eI.aura = null === fI ? null : new LL(II, fI)), (eI.pet || eI.aura) && (LI.set(XI, eI), TI.add(XI))
             }
-            for (const [FF, VF] of LF) AF.has(FF) || (HF(VF), LF.delete(FF));
-            ZF = !0
-          }(AF.cameraPosition)), uF.dt = CF, uF.timeS = EF, pF = 0;
-          for (const FF of LF.values()) NF(FF, AF);
-          ZF && (ZF = !1, (0, mF.e)(UF, pF))
+            for (const [II, XI] of LI) TI.has(II) || (GI(XI), LI.delete(II));
+            KI = !0
+          }(TI.cameraPosition)), fI.dt = HI, fI.timeS = AI, SI = 0;
+          for (const II of LI.values()) uI(II, TI);
+          KI && (KI = !1, (0, QI.f)(aI, SI))
         },
         onClose() {
-          for (const FF of LF.values()) HF(FF);
-          LF.clear()
+          for (const II of LI.values()) GI(II);
+          LI.clear()
         }
       }
     }
-    var AL = yF(12769),
-      CL = yF(9693),
-      JL = yF(9793),
-      GL = yF(65262),
-      eL = yF(1745),
-      bL = yF(2618),
-      vL = yF(15),
-      QL = yF(2669),
-      ML = yF(1842),
-      wL = yF(42444),
-      aL = yF(2611),
-      RL = yF(1715),
-      qL = yF(22),
-      gL = yF(36);
-    const fL = 10,
-      tL = "glassJoinCount",
-      XL = "glassCrouchTipSeen",
-      kL = 5e3,
-      PL = 2e3,
-      nL = 3,
-      IL = 3e5;
-    let DL = !1,
-      WL = null,
-      KL = !1,
-      cL = 0;
+    var TL = eI(12607),
+      HL = eI(9539),
+      vL = eI(9647),
+      cL = eI(65345),
+      JL = eI(1698),
+      BL = eI(2510),
+      hL = eI(26),
+      pL = eI(2562),
+      zL = eI(1784),
+      dL = eI(42374),
+      CL = eI(2502),
+      wL = eI(1665),
+      mL = eI(29),
+      UL = eI(42);
+    const sL = 10,
+      WL = "glassJoinCount",
+      FL = "glassCrouchTipSeen",
+      lL = 5e3,
+      nL = 2e3,
+      DL = 3,
+      OL = 3e5;
+    let ML = !1,
+      NL = null,
+      ZL = !1,
+      jL = 0;
 
-    function mL() {
-      return DL || !0 !== gL.g.getItem(XL) || (DL = !0), DL
+    function QL() {
+      return ML || !0 !== UL.g.getItem(FL) || (ML = !0), ML
     }
 
-    function hL() {
-      DL = !0, gL.g.setItem(XL, !0)
+    function iL() {
+      ML = !0, UL.g.setItem(FL, !0)
     }
 
-    function zL(FF) {
-      mL() || ("separate" !== FF ? (WL ??= Number(gL.g.getItem(tL)) || 0, WL < fL && (WL++, gL.g.setItem(tL, WL)), WL < fL || KL || !1 === QL.c.values.canCrouch || BL() || (KL = !0, (0, RL.n)(eL.y, {
-        maxAgeMs: IL
-      }).then((FF => {
-        !0 !== FF || mL() || BL() ? KL = !1 : function() {
+    function VL(II) {
+      QL() || ("separate" !== II ? (NL ??= Number(UL.g.getItem(WL)) || 0, NL < sL && (NL++, UL.g.setItem(WL, NL)), NL < sL || ZL || !1 === pL.c.values.canCrouch || EL() || (ZL = !0, (0, wL.l)(JL.x, {
+        maxAgeMs: OL
+      }).then((II => {
+        !0 !== II || QL() || EL() ? ZL = !1 : function() {
           if (function() {
-              if (vL.b.get("isTouchScreen")) return qL.j.Hr("showBottomMessage", {
+              if (hL.e.get("isTouchScreen")) return mL.i.zy("showBottomMessage", {
                 message: [{
                   translationKey: "glassTip:crouchTouch"
                 }],
-                timeoutLength: kL,
+                timeoutLength: lL,
                 type: "Warning",
                 raised: !0
-              }), (0, wL.d)(kL), !0;
-              const FF = function() {
-                var FF;
-                if ((0, ML.m)()) return "";
-                const LF = null === (FF = aL.x.crouch) || void 0 === FF ? void 0 : FF.find((FF => !(0, bL.d)(FF) && "ControlLeft" !== FF && "ControlRight" !== FF));
-                return (0, aL.n)(null !== LF && void 0 !== LF ? LF : (0, aL.p)("crouch"))
+              }), (0, dL.e)(lL), !0;
+              const II = function() {
+                var II;
+                if ((0, zL.j)()) return "";
+                const LI = null === (II = CL.y.crouch) || void 0 === II ? void 0 : II.find((II => !(0, BL.h)(II) && "ControlLeft" !== II && "ControlRight" !== II));
+                return (0, CL.o)(null !== LI && void 0 !== LI ? LI : (0, CL.p)("crouch"))
               }();
-              return qL.j.Hr("showBottomMessage", {
-                message: [FF ? {
+              return mL.i.zy("showBottomMessage", {
+                message: [II ? {
                   translationKey: "glassTip:crouchKey",
                   params: {
-                    key: FF
+                    key: II
                   }
                 } : {
                   translationKey: "glassTip:crouch"
                 }],
-                timeoutLength: kL,
+                timeoutLength: lL,
                 type: "Warning"
               }), !1
             }()) {
-            const FF = (0, qL.l)("showBottomMessage", (() => {
-                clearTimeout(LF), FF(), (0, wL.d)(0)
+            const II = (0, mL.j)("showBottomMessage", (() => {
+                clearTimeout(LI), II(), (0, dL.e)(0)
               })),
-              LF = setTimeout(FF, kL)
+              LI = setTimeout(II, lL)
           }
-          const FF = (0, qL.l)("showBottomMessage", (() => {
-              clearTimeout(LF), FF(), cL++, cL >= nL && hL(), KL = !1
+          const II = (0, mL.j)("showBottomMessage", (() => {
+              clearTimeout(LI), II(), jL++, jL >= DL && iL(), ZL = !1
             })),
-            LF = setTimeout((() => {
-              FF(), BL() || hL(), KL = !1
-            }), PL)
+            LI = setTimeout((() => {
+              II(), EL() || iL(), ZL = !1
+            }), nL)
         }()
-      })))) : hL())
+      })))) : iL())
     }
 
-    function BL() {
-      return vL.b.get("isUiHiddenByCamera") || vL.b.get("isUiHiddenByPostMatch")
+    function EL() {
+      return hL.e.get("isUiHiddenByCamera") || hL.e.get("isUiHiddenByPostMatch")
     }
 
-    function oL(FF) {
-      let LF;
+    function xL(II) {
+      let LI;
       return {
-        onCreate(FF) {
-          LF = FF
+        onCreate(II) {
+          LI = II
         },
-        onPlayerChangeBlock(yF, EF, VF, UF, ZF, pF) {
-          var uF, HF;
-          if (yF !== FF) return;
-          const NF = null === (uF = CL.f[pF]) || void 0 === uF || null === (HF = uF.meta) || void 0 === HF ? void 0 : HF.rootName;
-          if (void 0 === NF || !(0, JL.t)(NF, CL.f)) return;
-          if (pF === (0, JL.u)(NF)) return void zL("separate");
-          const rF = (0, CL.i)(pF),
-            AF = (0, GL.b)(rF);
-          JL.g.some(((FF, yF) => {
-            let [ZF, pF, uF] = FF;
-            const HF = LF.getBlockId(EF + ZF, VF + pF, UF + uF);
-            return 0 !== (AF & 1 << yF) && (0, GL.s)(rF, HF) && 0 !== ((0, GL.b)(HF) & 1 << (0, JL.m)(yF))
-          })) && zL("joined")
+        onPlayerChangeBlock(eI, AI, XI, aI, KI, SI) {
+          var fI, GI;
+          if (eI !== II) return;
+          const uI = null === (fI = HL.j[SI]) || void 0 === fI || null === (GI = fI.meta) || void 0 === GI ? void 0 : GI.rootName;
+          if (void 0 === uI || !(0, vL.l)(uI, HL.j)) return;
+          if (SI === (0, vL.m)(uI)) return void VL("separate");
+          const yI = (0, HL.k)(SI),
+            TI = (0, cL.c)(yI);
+          vL.e.some(((II, eI) => {
+            let [KI, SI, fI] = II;
+            const GI = LI.getBlockId(AI + KI, XI + SI, aI + fI);
+            return 0 !== (TI & 1 << eI) && (0, cL.u)(yI, GI) && 0 !== ((0, cL.c)(GI) & 1 << (0, vL.j)(eI))
+          })) && VL("joined")
         }
       }
     }
-    const sL = "skyblockLoot",
-      SL = "autoPickupClick";
-    var lL = yF(2266);
+    const YL = "skyblockLoot",
+      rL = "autoPickupClick";
+    var RL = eI(2183);
 
-    function OL(FF, LF) {
+    function qL(II, LI) {
       return [{
         timeFraction: 0,
-        minColor: [255 * FF[0], 255 * FF[1], 255 * FF[2], 1],
-        maxColor: [255 * LF[0], 255 * LF[1], 255 * LF[2], 1]
+        minColor: [255 * II[0], 255 * II[1], 255 * II[2], 1],
+        maxColor: [255 * LI[0], 255 * LI[1], 255 * LI[2], 1]
       }, {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }]
     }
-    const jL = [0, 0, 0],
-      YL = {
+    const tL = [0, 0, 0],
+      gL = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1175,20 +1175,20 @@ export const modules = {
         minEmitPower: 0,
         maxEmitPower: 0,
         emitRate: 12,
-        dir1: jL,
-        dir2: jL,
-        blendMode: UF.c.OneOne
+        dir1: tL,
+        dir2: tL,
+        blendMode: aI.d.OneOne
       },
-      xL = {
-        ...YL,
-        colorGradients: OL([1, .88, .38], [1, .65, .15])
+      PL = {
+        ...gL,
+        colorGradients: qL([1, .88, .38], [1, .65, .15])
       },
-      TL = {
-        ...YL,
-        colorGradients: OL([.55, .95, 1], [.9, 1, 1])
+      bL = {
+        ...gL,
+        colorGradients: qL([.55, .95, 1], [.9, 1, 1])
       },
-      iL = [.5, .5, .5],
-      dL = {
+      kL = [.5, .5, .5],
+      oL = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1199,24 +1199,24 @@ export const modules = {
         minEmitPower: .5,
         maxEmitPower: 1.5,
         emitRate: 0,
-        colorGradients: OL([1, .12, .12], [1, .35, .2]),
-        blendMode: UF.c.OneOne
+        colorGradients: qL([1, .12, .12], [1, .35, .2]),
+        blendMode: aI.d.OneOne
       };
-    class Fy {
+    class Ie {
       constructor() {
         this.drops = new Map
       }
-      Ir(FF, LF) {
-        if ("overflowFlash" === LF.kind) {
-          const [yF, EF, VF] = LF.position, UF = FF.createParticles(dL, {
-            pos: [yF, EF, VF],
-            half: iL
+      Ry(II, LI) {
+        if ("overflowFlash" === LI.kind) {
+          const [eI, AI, XI] = LI.position, aI = II.createParticles(oL, {
+            pos: [eI, AI, XI],
+            half: kL
           });
-          return UF.emit(18), void UF.stop()
+          return aI.emit(18), void aI.stop()
         }
-        this.drops.has(LF.itemId) || this.drops.set(LF.itemId, {
-          owner: LF.owner,
-          cosmetic: LF.cosmetic,
+        this.drops.has(LI.itemId) || this.drops.set(LI.itemId, {
+          owner: LI.owner,
+          cosmetic: LI.cosmetic,
           pickupDelayCleared: !1,
           seen: !1,
           markedAt: performance.now(),
@@ -1225,400 +1225,400 @@ export const modules = {
           particles: null
         })
       }
-      Kr(FF) {
+      gy(II) {
         if (0 === this.drops.size) return;
-        const LF = performance.now(),
-          yF = FF.getCameraPosition();
-        let EF = 0;
-        for (const UF of this.drops.values()) null !== UF.particles && EF++;
-        for (const [UF, ZF] of this.drops) {
-          const pF = FF.getPositionView(UF);
-          if (null === pF) {
-            var VF;
-            if (ZF.seen || LF - ZF.markedAt > 5e3) null !== ZF.particles && EF--, null === (VF = ZF.particles) || void 0 === VF || VF.stop(), this.drops.delete(UF);
+        const LI = performance.now(),
+          eI = II.getCameraPosition();
+        let AI = 0;
+        for (const aI of this.drops.values()) null !== aI.particles && AI++;
+        for (const [aI, KI] of this.drops) {
+          const SI = II.getPositionView(aI);
+          if (null === SI) {
+            var XI;
+            if (KI.seen || LI - KI.markedAt > 5e3) null !== KI.particles && AI--, null === (XI = KI.particles) || void 0 === XI || XI.stop(), this.drops.delete(aI);
             continue
           }
-          ZF.cosmetic || !FF.isLocalPlayer(ZF.owner) || ZF.pickupDelayCleared || (FF.clearPickupDelay(UF), ZF.pickupDelayCleared = !0);
-          const uF = ZF.lastPosition,
-            HF = ZF.seen && (pF[0] - uF[0]) ** 2 + (pF[1] - uF[1]) ** 2 + (pF[2] - uF[2]) ** 2 > 4e-4,
-            NF = (pF[0] - yF[0]) ** 2 + (pF[1] - yF[1]) ** 2 + (pF[2] - yF[2]) ** 2 < 2025;
-          ZF.seen = !0, uF[0] = pF[0], uF[1] = pF[1], uF[2] = pF[2], HF && (ZF.lastMovingAt = LF), null !== ZF.particles && (!NF || LF - ZF.lastMovingAt > 500) && (ZF.particles.stop(), ZF.particles = null, EF--), HF && NF && null === ZF.particles && EF < 32 && (ZF.particles = FF.createParticles(ZF.cosmetic ? TL : xL, {
-            pos: pF
-          }), EF++), null !== ZF.particles && (ZF.particles.moveTo(pF), ZF.particles.setEmitRate(HF ? 12 : 0)), !HF && null === ZF.particles && LF - Math.max(ZF.lastMovingAt, ZF.markedAt) > 2e3 && this.drops.delete(UF)
+          KI.cosmetic || !II.isLocalPlayer(KI.owner) || KI.pickupDelayCleared || (II.clearPickupDelay(aI), KI.pickupDelayCleared = !0);
+          const fI = KI.lastPosition,
+            GI = KI.seen && (SI[0] - fI[0]) ** 2 + (SI[1] - fI[1]) ** 2 + (SI[2] - fI[2]) ** 2 > 4e-4,
+            uI = (SI[0] - eI[0]) ** 2 + (SI[1] - eI[1]) ** 2 + (SI[2] - eI[2]) ** 2 < 2025;
+          KI.seen = !0, fI[0] = SI[0], fI[1] = SI[1], fI[2] = SI[2], GI && (KI.lastMovingAt = LI), null !== KI.particles && (!uI || LI - KI.lastMovingAt > 500) && (KI.particles.stop(), KI.particles = null, AI--), GI && uI && null === KI.particles && AI < 32 && (KI.particles = II.createParticles(KI.cosmetic ? bL : PL, {
+            pos: SI
+          }), AI++), null !== KI.particles && (KI.particles.moveTo(SI), KI.particles.setEmitRate(GI ? 12 : 0)), !GI && null === KI.particles && LI - Math.max(KI.lastMovingAt, KI.markedAt) > 2e3 && this.drops.delete(aI)
         }
       }
       dispose() {
-        for (const LF of this.drops.values()) {
-          var FF;
-          null === (FF = LF.particles) || void 0 === FF || FF.stop()
+        for (const LI of this.drops.values()) {
+          var II;
+          null === (II = LI.particles) || void 0 === II || II.stop()
         }
         this.drops.clear()
       }
     }
-    const Ly = new Set;
+    const Le = new Set;
 
-    function yy() {
-      let FF;
-      const LF = new Fy;
+    function ee() {
+      let II;
+      const LI = new Ie;
       return {
-        onCreate(LF) {
-          FF = LF
+        onCreate(LI) {
+          II = LI
         },
-        onReceivedMessageFromServer(yF, EF) {
-          if (yF === sL) LF.Ir(FF, EF);
-          else if (yF === SL) {
-            const FF = EF,
-              LF = `${FF.id}|${FF.value}`;
-            Ly.has(LF) || (Ly.add(LF), (0, lL.d)({
-              id: FF.id,
-              value: FF.value
+        onReceivedMessageFromServer(eI, AI) {
+          if (eI === YL) LI.Ry(II, AI);
+          else if (eI === rL) {
+            const II = AI,
+              LI = `${II.id}|${II.value}`;
+            Le.has(LI) || (Le.add(LI), (0, RL.f)({
+              id: II.id,
+              value: II.value
             }))
           }
         },
-        Kr() {
-          LF.Kr(FF)
+        gy() {
+          LI.gy(II)
         },
         onClose() {
-          LF.dispose()
+          LI.dispose()
         }
       }
     }
-    var Ey = yF(65265),
-      Vy = yF(42690);
-    const Uy = "worldBuilderSelection";
-    var Zy = yF(65278),
-      py = yF(65283);
-    const uy = .06,
-      Hy = .02,
-      Ny = {
+    var Ae = eI(65354),
+      Xe = eI(42591);
+    const ae = "worldBuilderSelection";
+    var Ke = eI(65367),
+      Se = eI(65373);
+    const fe = .06,
+      Ge = .02,
+      ue = {
         rgb: [1, 1, 1],
         alpha: .8,
         onTop: !0
       },
-      ry = {
+      ye = {
         rgb: [1, 1, 1],
         alpha: .06
       },
-      Ay = (Zy.k + Hy) / Zy.k,
-      Cy = (0, Zy.c)().map((FF => {
-        let [LF, yF, EF, VF, UF, ZF] = FF;
-        return [LF * Ay, yF * Ay, EF * Ay, VF * Ay, UF * Ay, ZF * Ay]
+      Te = (Ke.i + Ge) / Ke.i,
+      He = (0, Ke.c)().map((II => {
+        let [LI, eI, AI, XI, aI, KI] = II;
+        return [LI * Te, eI * Te, AI * Te, XI * Te, aI * Te, KI * Te]
       })),
-      Jy = [{
+      ve = [{
         rgb: [1, .45, .35],
-        alpha: Zy.o
+        alpha: Ke.l
       }, {
         rgb: [.35, .65, 1],
-        alpha: Zy.o
+        alpha: Ke.l
       }];
 
-    function Gy() {
-      let FF, LF = [];
-      const yF = [null, null];
+    function ce() {
+      let II, LI = [];
+      const eI = [null, null];
 
-      function VF(LF, EF) {
-        const VF = yF[LF];
-        null !== VF ? FF.setGameMesh(VF, EF ? {
-          anchor: EF,
+      function XI(LI, AI) {
+        const XI = eI[LI];
+        null !== XI ? II.setGameMesh(XI, AI ? {
+          anchor: AI,
           visible: !0
         } : {
           visible: !1
-        }) : EF && (yF[LF] = (0, py.q)(FF, Cy, Jy[LF], EF))
+        }) : AI && (eI[LI] = (0, Se.p)(II, He, ve[LI], AI))
       }
       return {
-        onCreate(LF) {
-          FF = LF
+        onCreate(LI) {
+          II = LI
         },
-        onReceivedMessageFromServer(yF, UF) {
-          yF === Uy && function(yF) {
-            let [UF, ZF] = yF;
-            for (const EF of LF) FF.disposeGameMesh(EF);
-            if (LF = [], UF && ZF) {
+        onReceivedMessageFromServer(eI, aI) {
+          eI === ae && function(eI) {
+            let [aI, KI] = eI;
+            for (const AI of LI) II.disposeGameMesh(AI);
+            if (LI = [], aI && KI) {
               const {
-                low: yF,
-                high: VF
-              } = (0, EF.Kb)(UF, ZF), pF = [VF[0] + 1, VF[1] + 1, VF[2] + 1], uF = [(yF[0] + pF[0]) / 2, (yF[1] + pF[1]) / 2, (yF[2] + pF[2]) / 2], HF = [pF[0] - yF[0] + 2 * Hy, pF[1] - yF[1] + 2 * Hy, pF[2] - yF[2] + 2 * Hy];
-              LF = [(0, py.m)(FF, [
-                [uF, HF]
-              ], ry), (0, py.m)(FF, (0, py.r)(yF, pF, uy), Ny)]
+                low: eI,
+                high: XI
+              } = (0, AI.Ob)(aI, KI), SI = [XI[0] + 1, XI[1] + 1, XI[2] + 1], fI = [(eI[0] + SI[0]) / 2, (eI[1] + SI[1]) / 2, (eI[2] + SI[2]) / 2], GI = [SI[0] - eI[0] + 2 * Ge, SI[1] - eI[1] + 2 * Ge, SI[2] - eI[2] + 2 * Ge];
+              LI = [(0, Se.n)(II, [
+                [fI, GI]
+              ], ye), (0, Se.n)(II, (0, Se.q)(eI, SI, fe), ue)]
             }
-            VF(0, UF), VF(1, (0, Vy.d)(UF, ZF) ? null : ZF)
-          }(UF)
+            XI(0, aI), XI(1, (0, Xe.g)(aI, KI) ? null : KI)
+          }(aI)
         }
       }
     }
 
-    function ey(FF, LF, yF, EF) {
+    function Je(II, LI, eI, AI) {
       return {
-        cosmeticCompanions: rL(),
-        dialogue: MF(EF.localPlayerId),
-        fishing: bF(EF.localPlayerId),
-        furnaceSmoke: KF(),
-        glassCrouchTip: oL(EF.localPlayerId),
-        ironChest: VF(),
-        lavaParticles: (0, Ey.e)(EF.localPlayerId),
-        localBlockBroken: (0, AL.d)(),
-        magnetLoot: yy(),
-        worldBuilderSelection: Gy()
+        cosmeticCompanions: yL(),
+        dialogue: zI(AI.localPlayerId),
+        fishing: BI(AI.localPlayerId),
+        furnaceSmoke: ZI(),
+        glassCrouchTip: xL(AI.localPlayerId),
+        ironChest: XI(),
+        lavaParticles: (0, Ae.c)(AI.localPlayerId),
+        localBlockBroken: (0, TL.d)(),
+        magnetLoot: ee(),
+        worldBuilderSelection: ce()
       }
     }
 
-    function by(FF, LF) {
-      for (const VF of [FF, ...null !== LF && void 0 !== LF ? LF : []]) try {
-        var yF;
-        null === VF || void 0 === VF || null === (yF = VF.onClose) || void 0 === yF || yF.call(VF)
-      } catch (EF) {
-        console.error("Error in client onClose callback", EF)
+    function Be(II, LI) {
+      for (const XI of [II, ...null !== LI && void 0 !== LI ? LI : []]) try {
+        var eI;
+        null === XI || void 0 === XI || null === (eI = XI.onClose) || void 0 === eI || eI.call(XI)
+      } catch (AI) {
+        console.error("Error in client onClose callback", AI)
       }
     }
   },
-  65283: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => uF,
-      f: () => ZF,
-      j: () => pF,
-      l: () => HF,
-      m: () => rF,
-      q: () => AF,
-      r: () => NF
+  65373: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => fI,
+      g: () => KI,
+      j: () => SI,
+      l: () => GI,
+      n: () => yI,
+      p: () => TI,
+      q: () => uI
     });
-    const EF = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      VF = [0, 1, 2, 0, 2, 3],
-      UF = [4, 5];
+    const AI = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      XI = [0, 1, 2, 0, 2, 3],
+      aI = [4, 5];
 
-    function ZF(FF, LF, yF, EF, VF) {
-      for (let ZF = 0; ZF < 6; ZF++) UF.includes(ZF) === VF && CF(FF, LF, yF, EF, ZF)
+    function KI(II, LI, eI, AI, XI) {
+      for (let KI = 0; KI < 6; KI++) aI.includes(KI) === XI && HI(II, LI, eI, AI, KI)
     }
 
-    function pF(FF, LF, yF, EF) {
-      for (let VF = 0; VF < 6; VF++) CF(FF, LF, yF, EF, VF)
+    function SI(II, LI, eI, AI) {
+      for (let XI = 0; XI < 6; XI++) HI(II, LI, eI, AI, XI)
     }
 
-    function uF(FF, LF, yF, EF, VF) {
-      for (let UF = 0; UF < 3; UF++) {
-        const [ZF, uF] = [(UF + 1) % 3, (UF + 2) % 3];
-        for (const HF of [-1, 1])
-          for (const NF of [-1, 1]) {
-            const rF = [yF[0], yF[1], yF[2]];
-            rF[ZF] += HF * EF[ZF] / 2, rF[uF] += NF * EF[uF] / 2;
-            const AF = [VF, VF, VF];
-            AF[UF] = EF[UF] + VF, pF(FF, LF, rF, AF)
+    function fI(II, LI, eI, AI, XI) {
+      for (let aI = 0; aI < 3; aI++) {
+        const [KI, fI] = [(aI + 1) % 3, (aI + 2) % 3];
+        for (const GI of [-1, 1])
+          for (const uI of [-1, 1]) {
+            const yI = [eI[0], eI[1], eI[2]];
+            yI[KI] += GI * AI[KI] / 2, yI[fI] += uI * AI[fI] / 2;
+            const TI = [XI, XI, XI];
+            TI[aI] = AI[aI] + XI, SI(II, LI, yI, TI)
           }
       }
     }
 
-    function HF(FF, LF, yF, UF, ZF) {
-      for (let pF = 0; pF < 6; pF++)
-        for (const uF of [0, 1]) {
-          const [HF, NF, rF] = [uF + 2, uF + 1, (uF + 3) % 4], AF = FF.length / 3;
-          for (const [LF, VF] of [
-              [uF, NF],
-              [HF, NF],
-              [HF, rF],
-              [uF, rF]
+    function GI(II, LI, eI, aI, KI) {
+      for (let SI = 0; SI < 6; SI++)
+        for (const fI of [0, 1]) {
+          const [GI, uI, yI] = [fI + 2, fI + 1, (fI + 3) % 4], TI = II.length / 3;
+          for (const [LI, XI] of [
+              [fI, uI],
+              [GI, uI],
+              [GI, yI],
+              [fI, yI]
             ])
-            for (let uF = 0; uF < 3; uF++) {
-              const HF = EF[3 * (4 * pF + LF) + uF],
-                NF = EF[3 * (4 * pF + VF) + uF];
-              FF.push((HF + (NF - HF) * ZF) * UF / 2 + yF[uF])
+            for (let fI = 0; fI < 3; fI++) {
+              const GI = AI[3 * (4 * SI + LI) + fI],
+                uI = AI[3 * (4 * SI + XI) + fI];
+              II.push((GI + (uI - GI) * KI) * aI / 2 + eI[fI])
             }
-          for (const FF of VF) LF.push(AF + FF)
+          for (const II of XI) LI.push(TI + II)
         }
     }
 
-    function NF(FF, LF, yF) {
-      const EF = [LF[0] - FF[0], LF[1] - FF[1], LF[2] - FF[2]],
-        VF = [(FF[0] + LF[0]) / 2, (FF[1] + LF[1]) / 2, (FF[2] + LF[2]) / 2],
-        UF = [];
-      for (let ZF = 0; ZF < 3; ZF++) {
-        const pF = (ZF + 1) % 3,
-          uF = (ZF + 2) % 3;
-        for (const HF of [FF[pF], LF[pF]])
-          for (const NF of [FF[uF], LF[uF]]) {
-            const FF = [0, 0, 0],
-              LF = [yF, yF, yF];
-            FF[ZF] = VF[ZF], LF[ZF] = EF[ZF] + yF, FF[pF] = HF, FF[uF] = NF, UF.push([FF, LF])
+    function uI(II, LI, eI) {
+      const AI = [LI[0] - II[0], LI[1] - II[1], LI[2] - II[2]],
+        XI = [(II[0] + LI[0]) / 2, (II[1] + LI[1]) / 2, (II[2] + LI[2]) / 2],
+        aI = [];
+      for (let KI = 0; KI < 3; KI++) {
+        const SI = (KI + 1) % 3,
+          fI = (KI + 2) % 3;
+        for (const GI of [II[SI], LI[SI]])
+          for (const uI of [II[fI], LI[fI]]) {
+            const II = [0, 0, 0],
+              LI = [eI, eI, eI];
+            II[KI] = XI[KI], LI[KI] = AI[KI] + eI, II[SI] = GI, II[fI] = uI, aI.push([II, LI])
           }
       }
-      return UF
+      return aI
     }
 
-    function rF(FF, LF, yF) {
-      const EF = LF[0][0],
-        VF = [],
-        UF = [];
-      for (const [ZF, uF] of LF) pF(VF, UF, [ZF[0] - EF[0], ZF[1] - EF[1], ZF[2] - EF[2]], uF);
-      return FF.createGameMesh({
-        positions: VF,
-        indices: UF
-      }, yF, EF)
+    function yI(II, LI, eI) {
+      const AI = LI[0][0],
+        XI = [],
+        aI = [];
+      for (const [KI, fI] of LI) SI(XI, aI, [KI[0] - AI[0], KI[1] - AI[1], KI[2] - AI[2]], fI);
+      return II.createGameMesh({
+        positions: XI,
+        indices: aI
+      }, eI, AI)
     }
 
-    function AF(FF, LF, yF, EF) {
-      const VF = [],
-        UF = [];
-      for (const [ZF, uF, HF, NF, rF, AF] of LF) pF(VF, UF, [NF + .5, rF + .5, AF + .5], [ZF, uF, HF]);
-      return FF.createGameMesh({
-        positions: VF,
-        indices: UF
-      }, yF, EF)
+    function TI(II, LI, eI, AI) {
+      const XI = [],
+        aI = [];
+      for (const [KI, fI, GI, uI, yI, TI] of LI) SI(XI, aI, [uI + .5, yI + .5, TI + .5], [KI, fI, GI]);
+      return II.createGameMesh({
+        positions: XI,
+        indices: aI
+      }, eI, AI)
     }
 
-    function CF(FF, LF, yF, UF, ZF) {
-      let [pF, uF, HF] = yF, [NF, rF, AF] = UF;
-      const CF = FF.length / 3;
-      for (let VF = 4 * ZF; VF < 4 * ZF + 4; VF++) FF.push(EF[3 * VF] * NF / 2 + pF, EF[3 * VF + 1] * rF / 2 + uF, EF[3 * VF + 2] * AF / 2 + HF);
-      for (const EF of VF) LF.push(CF + EF)
+    function HI(II, LI, eI, aI, KI) {
+      let [SI, fI, GI] = eI, [uI, yI, TI] = aI;
+      const HI = II.length / 3;
+      for (let XI = 4 * KI; XI < 4 * KI + 4; XI++) II.push(AI[3 * XI] * uI / 2 + SI, AI[3 * XI + 1] * yI / 2 + fI, AI[3 * XI + 2] * TI / 2 + GI);
+      for (const AI of XI) LI.push(HI + AI)
     }
   },
-  12769: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => UF,
-      e: () => VF
+  12607: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => aI,
+      f: () => XI
     });
-    var EF = yF(22);
-    const VF = "localBlockBroken";
+    var AI = eI(29);
+    const XI = "localBlockBroken";
 
-    function UF() {
+    function aI() {
       return {
-        onPlayerChangeBlock(FF, LF, yF, UF, ZF, pF) {
-          "Air" === pF && EF.j.Hr(VF)
+        onPlayerChangeBlock(II, LI, eI, aI, KI, SI) {
+          "Air" === SI && AI.i.zy(XI)
         }
       }
     }
   },
-  42690: (FF, LF, yF) => {
-    function EF(FF, LF) {
-      return null === FF || null === LF ? FF === LF : FF[0] === LF[0] && FF[1] === LF[1] && FF[2] === LF[2]
+  42591: (II, LI, eI) => {
+    function AI(II, LI) {
+      return null === II || null === LI ? II === LI : II[0] === LI[0] && II[1] === LI[1] && II[2] === LI[2]
     }
 
-    function VF(FF) {
-      return [FF[0] + .5, FF[1] + .5, FF[2] + .5]
+    function XI(II) {
+      return [II[0] + .5, II[1] + .5, II[2] + .5]
     }
-    yF.d(LF, {
-      c: () => VF,
-      d: () => EF
+    eI.d(LI, {
+      e: () => XI,
+      g: () => AI
     })
   },
-  65262: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => HF,
-      c: () => NF,
-      g: () => AF,
-      j: () => rF,
-      l: () => CF,
-      n: () => uF,
-      p: () => JF,
-      s: () => GF
+  65345: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => GI,
+      f: () => uI,
+      h: () => TI,
+      i: () => yI,
+      m: () => HI,
+      p: () => fI,
+      r: () => vI,
+      u: () => cI
     });
-    var EF = yF(9693),
-      VF = yF(9793),
-      UF = yF(9796);
-    let ZF;
+    var AI = eI(9539),
+      XI = eI(9647),
+      aI = eI(9651);
+    let KI;
 
-    function pF() {
-      if (ZF) return ZF;
-      let FF = 0;
-      for (const VF of Object.keys(EF.f)) FF = Math.max(FF, EF.f[VF].id);
-      const LF = {
-          rootOf: new Uint16Array(FF + 1),
-          maskOf: new Int8Array(FF + 1).fill(-1),
+    function SI() {
+      if (KI) return KI;
+      let II = 0;
+      for (const XI of Object.keys(AI.j)) II = Math.max(II, AI.j[XI].id);
+      const LI = {
+          rootOf: new Uint16Array(II + 1),
+          maskOf: new Int8Array(II + 1).fill(-1),
           variants: new Map,
-          paneAxisOf: new Uint8Array(FF + 1),
-          paneRootOf: new Uint16Array(FF + 1),
-          paneArmsOf: new Uint8Array(FF + 1),
+          paneAxisOf: new Uint8Array(II + 1),
+          paneRootOf: new Uint16Array(II + 1),
+          paneArmsOf: new Uint8Array(II + 1),
           paneVariants: new Map,
-          lookOf: new Uint16Array(FF + 1)
+          lookOf: new Uint16Array(II + 1)
         },
-        yF = (FF, yF, VF, ZF, pF, uF) => {
-          const HF = (0, EF.i)(pF);
-          LF.paneAxisOf[HF] = VF, LF.paneRootOf[HF] = FF, VF === UF.k && (LF.paneArmsOf[HF] = ZF & UF.b), LF.lookOf[HF] = yF, uF && (LF.rootOf[HF] = FF, LF.maskOf[HF] = ZF);
-          let NF = LF.paneVariants.get(FF);
-          NF || (NF = [], LF.paneVariants.set(FF, NF)), NF[64 * (VF - 1) + ZF] = HF
+        eI = (II, eI, XI, KI, SI, fI) => {
+          const GI = (0, AI.k)(SI);
+          LI.paneAxisOf[GI] = XI, LI.paneRootOf[GI] = II, XI === aI.n && (LI.paneArmsOf[GI] = KI & aI.d), LI.lookOf[GI] = eI, fI && (LI.rootOf[GI] = II, LI.maskOf[GI] = KI);
+          let uI = LI.paneVariants.get(II);
+          uI || (uI = [], LI.paneVariants.set(II, uI)), uI[64 * (XI - 1) + KI] = GI
         };
-      for (const ZF of Object.keys(EF.f)) {
-        const FF = EF.f[ZF];
-        if (Number.isNaN(Number(ZF)) && "" === FF.meta.metaStr)
-          if ((0, VF.t)(ZF, EF.f)) {
-            const pF = [];
-            for (let yF = 0; yF <= VF.c; yF++) {
-              const UF = (0, EF.i)((0, VF.p)(ZF, yF));
-              pF.push(UF), LF.rootOf[UF] = FF.id, LF.maskOf[UF] = yF, UF !== FF.id && 0 !== yF && (LF.lookOf[UF] = FF.id)
+      for (const KI of Object.keys(AI.j)) {
+        const II = AI.j[KI];
+        if (Number.isNaN(Number(KI)) && "" === II.meta.metaStr)
+          if ((0, XI.l)(KI, AI.j)) {
+            const SI = [];
+            for (let eI = 0; eI <= XI.c; eI++) {
+              const aI = (0, AI.k)((0, XI.k)(KI, eI));
+              SI.push(aI), LI.rootOf[aI] = II.id, LI.maskOf[aI] = eI, aI !== II.id && 0 !== eI && (LI.lookOf[aI] = II.id)
             }
-            LF.variants.set(FF.id, pF);
-            const uF = (0, EF.i)((0, UF.M)(ZF), !0);
-            if (null !== uF) {
-              for (const LF of [UF.f, UF.e])
-                for (const EF of (0, UF.J)(LF)) yF(uF, FF.id, LF, EF, (0, UF.R)((0, UF.M)(ZF), LF, EF), !0);
-              for (const LF of UF.i)
-                for (const EF of UF.n) {
-                  const VF = LF | EF;
-                  yF(uF, FF.id, UF.k, VF, (0, UF.R)((0, UF.M)(ZF), UF.k, VF), !0)
+            LI.variants.set(II.id, SI);
+            const fI = (0, AI.k)((0, aI.O)(KI), !0);
+            if (null !== fI) {
+              for (const LI of [aI.i, aI.f])
+                for (const AI of (0, aI.K)(LI)) eI(fI, II.id, LI, AI, (0, aI.T)((0, aI.O)(KI), LI, AI), !0);
+              for (const LI of aI.l)
+                for (const AI of aI.r) {
+                  const XI = LI | AI;
+                  eI(fI, II.id, aI.n, XI, (0, aI.T)((0, aI.O)(KI), aI.n, XI), !0)
                 }
             }
-          } else if ((0, UF.S)(ZF)) {
-          const LF = (0, UF.M)(ZF),
-            VF = (0, EF.i)(LF, !0);
-          if (null !== VF) {
-            for (const EF of [UF.f, UF.e]) yF(VF, FF.id, EF, 0, (0, UF.U)(LF, EF), !1);
-            for (const EF of UF.i) {
-              const ZF = (0, UF.U)(LF, UF.k, EF);
-              yF(VF, FF.id, UF.k, EF, ZF, !1)
+          } else if ((0, aI.V)(KI)) {
+          const LI = (0, aI.O)(KI),
+            XI = (0, AI.k)(LI, !0);
+          if (null !== XI) {
+            for (const AI of [aI.i, aI.f]) eI(XI, II.id, AI, 0, (0, aI.Z)(LI, AI), !1);
+            for (const AI of aI.l) {
+              const KI = (0, aI.Z)(LI, aI.n, AI);
+              eI(XI, II.id, aI.n, AI, KI, !1)
             }
           }
         }
       }
-      return ZF = LF, LF
+      return KI = LI, LI
     }
 
-    function uF(FF) {
-      return pF().rootOf[FF] || void 0
+    function fI(II) {
+      return SI().rootOf[II] || void 0
     }
 
-    function HF(FF) {
-      var LF;
-      return null !== (LF = pF().maskOf[FF]) && void 0 !== LF ? LF : -1
+    function GI(II) {
+      var LI;
+      return null !== (LI = SI().maskOf[II]) && void 0 !== LI ? LI : -1
     }
 
-    function NF(FF) {
-      var LF;
-      return null !== (LF = pF().paneAxisOf[FF]) && void 0 !== LF ? LF : 0
+    function uI(II) {
+      var LI;
+      return null !== (LI = SI().paneAxisOf[II]) && void 0 !== LI ? LI : 0
     }
 
-    function rF(FF) {
-      return pF().paneRootOf[FF] || void 0
+    function yI(II) {
+      return SI().paneRootOf[II] || void 0
     }
 
-    function AF(FF) {
-      var LF;
-      return null !== (LF = pF().paneArmsOf[FF]) && void 0 !== LF ? LF : 0
+    function TI(II) {
+      var LI;
+      return null !== (LI = SI().paneArmsOf[II]) && void 0 !== LI ? LI : 0
     }
 
-    function CF(FF, LF, yF) {
-      var EF;
-      const VF = 0 === (yF & ~(LF === UF.k ? 63 : (0, UF.H)(LF))) ? null === (EF = pF().paneVariants.get(FF)) || void 0 === EF ? void 0 : EF[64 * (LF - 1) + yF] : void 0;
-      if (void 0 === VF) throw new Error(`No glass pane variant of ${FF} across ${LF} with joins ${yF}`);
-      return VF
+    function HI(II, LI, eI) {
+      var AI;
+      const XI = 0 === (eI & ~(LI === aI.n ? 63 : (0, aI.I)(LI))) ? null === (AI = SI().paneVariants.get(II)) || void 0 === AI ? void 0 : AI[64 * (LI - 1) + eI] : void 0;
+      if (void 0 === XI) throw new Error(`No glass pane variant of ${II} across ${LI} with joins ${eI}`);
+      return XI
     }
 
-    function JF(FF, LF) {
-      const yF = uF(FF),
-        EF = NF(FF);
-      if (void 0 === yF) throw new Error(`${FF} is no connected glass`);
-      return 0 === EF ? function(FF, LF) {
-        var yF;
-        const EF = null === (yF = pF().variants.get(FF)) || void 0 === yF ? void 0 : yF[LF];
-        if (void 0 === EF) throw new Error(`No connected glass variant of ${FF} with joins ${LF}`);
-        return EF
-      }(yF, LF) : CF(yF, EF, LF)
+    function vI(II, LI) {
+      const eI = fI(II),
+        AI = uI(II);
+      if (void 0 === eI) throw new Error(`${II} is no connected glass`);
+      return 0 === AI ? function(II, LI) {
+        var eI;
+        const AI = null === (eI = SI().variants.get(II)) || void 0 === eI ? void 0 : eI[LI];
+        if (void 0 === AI) throw new Error(`No connected glass variant of ${II} with joins ${LI}`);
+        return AI
+      }(eI, LI) : HI(eI, AI, LI)
     }
 
-    function GF(FF, LF) {
-      const yF = uF(FF),
-        EF = NF(FF);
-      return void 0 !== yF && EF !== UF.k && uF(LF) === yF && NF(LF) === EF
+    function cI(II, LI) {
+      const eI = fI(II),
+        AI = uI(II);
+      return void 0 !== eI && AI !== aI.n && fI(LI) === eI && uI(LI) === AI
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

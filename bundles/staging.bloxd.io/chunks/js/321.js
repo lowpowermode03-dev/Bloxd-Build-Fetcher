@@ -1,320 +1,320 @@
 export const id = 321;
 export const ids = [321];
 export const modules = {
-  42168: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => VF,
-      e: () => UF
+  42047: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => XI,
+      g: () => aI
     });
-    const EF = new WeakMap;
+    const AI = new WeakMap;
 
-    function VF(FF, LF) {
-      return EF.set(FF, LF), FF
+    function XI(II, LI) {
+      return AI.set(II, LI), II
     }
 
-    function UF(FF) {
-      var LF;
-      return null !== (LF = EF.get(FF)) && void 0 !== LF ? LF : null
+    function aI(II) {
+      var LI;
+      return null !== (LI = AI.get(II)) && void 0 !== LI ? LI : null
     }
   },
-  42172: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => pF
+  42056: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => SI
     });
-    let EF = function(FF) {
-        return FF[FF.Linear = 0] = "Linear", FF[FF.CatmullRomSpline = 1] = "CatmullRomSpline", FF
+    let AI = function(II) {
+        return II[II.Linear = 0] = "Linear", II[II.CatmullRomSpline = 1] = "CatmullRomSpline", II
       }({}),
-      VF = function(FF) {
-        return FF[FF.NoLoop = 0] = "NoLoop", FF[FF.LoopOnLastFrame = 1] = "LoopOnLastFrame", FF[FF.HoldOnLastFrame = 2] = "HoldOnLastFrame", FF
+      XI = function(II) {
+        return II[II.NoLoop = 0] = "NoLoop", II[II.LoopOnLastFrame = 1] = "LoopOnLastFrame", II[II.HoldOnLastFrame = 2] = "HoldOnLastFrame", II
       }({});
-    var UF = yF(439),
-      ZF = yF(2589);
+    var aI = eI(441),
+      KI = eI(2487);
 
-    function pF(FF) {
-      if ("XU" in FF) return qF.createAnimationScript(FF);
-      return new HF(FF).createAnimationScript()
+    function SI(II) {
+      if ("sa" in II) return mI.createAnimationScript(II);
+      return new GI(II).createAnimationScript()
     }
-    class uF {
-      createAnimationScript(FF) {
+    class fI {
+      createAnimationScript(II) {
         const {
-          XU: LF,
-          loop: yF,
-          PU: EF
-        } = FF;
+          sa: LI,
+          loop: eI,
+          Fa: AI
+        } = II;
         return {
-          XU: Math.round(LF),
-          kU: this.createLoopMode(null !== yF && void 0 !== yF && yF),
-          PU: this.createNodeSkeletonAnimationScript(null !== EF && void 0 !== EF ? EF : null)
+          sa: Math.round(LI),
+          Wa: this.createLoopMode(null !== eI && void 0 !== eI && eI),
+          Fa: this.createNodeSkeletonAnimationScript(null !== AI && void 0 !== AI ? AI : null)
         }
       }
-      createLoopMode(FF) {
-        switch (FF) {
+      createLoopMode(II) {
+        switch (II) {
           case !1:
-            return VF.NoLoop;
+            return XI.NoLoop;
           case !0:
-            return VF.LoopOnLastFrame;
+            return XI.LoopOnLastFrame;
           case "hold-on-last-frame":
-            return VF.HoldOnLastFrame
+            return XI.HoldOnLastFrame
         }
-        throw new Error(`Invalid loop mode schema: ${FF}`)
+        throw new Error(`Invalid loop mode schema: ${II}`)
       }
-      createNodeSkeletonAnimationScript(FF) {
-        if (null === FF) return null;
-        const LF = {};
-        for (const yF in FF) {
-          const EF = FF[yF];
-          LF[yF] = this.createNodeAnimationScript(EF)
+      createNodeSkeletonAnimationScript(II) {
+        if (null === II) return null;
+        const LI = {};
+        for (const eI in II) {
+          const AI = II[eI];
+          LI[eI] = this.createNodeAnimationScript(AI)
         }
-        return LF
+        return LI
       }
-      createNodeAnimationScript(FF) {
+      createNodeAnimationScript(II) {
         const {
-          timeline: LF
-        } = FF, yF = LF.filter((FF => Number.isFinite(FF.timeFraction)));
-        return yF.sort(((FF, LF) => FF.timeFraction - LF.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(yF, "rotation", AF),
-          position: this.createTimelineFromKeyframes(yF, "position", JF),
-          scale: this.createTimelineFromKeyframes(yF, "scale", JF, eF)
+          timeline: LI
+        } = II, eI = LI.filter((II => Number.isFinite(II.timeFraction)));
+        return eI.sort(((II, LI) => II.timeFraction - LI.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(eI, "rotation", TI),
+          position: this.createTimelineFromKeyframes(eI, "position", vI),
+          scale: this.createTimelineFromKeyframes(eI, "scale", vI, JI)
         }
       }
-      createTimelineFromKeyframes(FF, LF, yF) {
-        let EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : FF => FF;
-        const VF = [];
-        for (const HF of FF) {
-          const FF = HF[LF];
-          if (FF) {
-            const LF = this.createAnimationFrameWithoutPrecomputes(HF.timeFraction, FF, EF);
-            NF(LF) && VF.push(LF)
+      createTimelineFromKeyframes(II, LI, eI) {
+        let AI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : II => II;
+        const XI = [];
+        for (const GI of II) {
+          const II = GI[LI];
+          if (II) {
+            const LI = this.createAnimationFrameWithoutPrecomputes(GI.timeFraction, II, AI);
+            uI(LI) && XI.push(LI)
           }
         }
-        const UF = [];
-        for (let HF = 0; HF < VF.length; HF++) {
-          var ZF, pF, uF;
-          const FF = VF[HF],
-            LF = null !== (ZF = VF[HF - 1]) && void 0 !== ZF ? ZF : FF,
-            EF = null !== (pF = VF[HF + 1]) && void 0 !== pF ? pF : FF,
-            NF = null !== (uF = VF[HF + 2]) && void 0 !== uF ? uF : EF;
-          UF.push({
-            ...FF,
-            ...yF(LF.post, LF.timeFraction, FF.post, FF.timeFraction, EF.pre, EF.timeFraction, NF.pre, NF.timeFraction)
+        const aI = [];
+        for (let GI = 0; GI < XI.length; GI++) {
+          var KI, SI, fI;
+          const II = XI[GI],
+            LI = null !== (KI = XI[GI - 1]) && void 0 !== KI ? KI : II,
+            AI = null !== (SI = XI[GI + 1]) && void 0 !== SI ? SI : II,
+            uI = null !== (fI = XI[GI + 2]) && void 0 !== fI ? fI : AI;
+          aI.push({
+            ...II,
+            ...eI(LI.post, LI.timeFraction, II.post, II.timeFraction, AI.pre, AI.timeFraction, uI.pre, uI.timeFraction)
           })
         }
-        return UF
+        return aI
       }
-      createAnimationFrameWithoutPrecomputes(FF, LF, yF) {
-        let EF, VF, UF = null;
-        var ZF;
-        if ("object" === typeof LF && "point" in LF) UF = null !== (ZF = LF.DU) && void 0 !== ZF ? ZF : null, EF = LF.point, VF = LF.point;
-        else if ("object" === typeof LF && "pre" in LF) {
-          var pF;
-          UF = null !== (pF = LF.DU) && void 0 !== pF ? pF : null, EF = LF.pre, VF = LF.post
-        } else EF = LF, VF = LF;
+      createAnimationFrameWithoutPrecomputes(II, LI, eI) {
+        let AI, XI, aI = null;
+        var KI;
+        if ("object" === typeof LI && "point" in LI) aI = null !== (KI = LI.Da) && void 0 !== KI ? KI : null, AI = LI.point, XI = LI.point;
+        else if ("object" === typeof LI && "pre" in LI) {
+          var SI;
+          aI = null !== (SI = LI.Da) && void 0 !== SI ? SI : null, AI = LI.pre, XI = LI.post
+        } else AI = LI, XI = LI;
         return {
-          timeFraction: FF,
-          DU: this.createLerpMode(UF),
-          pre: yF(EF),
-          post: yF(VF)
+          timeFraction: II,
+          Da: this.createLerpMode(aI),
+          pre: eI(AI),
+          post: eI(XI)
         }
       }
-      createLerpMode(FF) {
-        return null === FF ? EF.Linear : uF.LERP_MODE_SCHEMA_MAPPING[FF]
+      createLerpMode(II) {
+        return null === II ? AI.Linear : fI.LERP_MODE_SCHEMA_MAPPING[II]
       }
     }
-    uF.LERP_MODE_SCHEMA_MAPPING = {
-      linear: EF.Linear,
-      "catmull-rom-spline": EF.CatmullRomSpline
+    fI.LERP_MODE_SCHEMA_MAPPING = {
+      linear: AI.Linear,
+      "catmull-rom-spline": AI.CatmullRomSpline
     };
-    class HF {
-      constructor(FF) {
-        this.animationSchema = FF
+    class GI {
+      constructor(II) {
+        this.animationSchema = II
       }
       createAnimationScript() {
         const {
-          animation_length: FF,
-          loop: LF,
-          bones: yF
+          animation_length: II,
+          loop: LI,
+          bones: eI
         } = this.animationSchema;
         return {
-          XU: Math.round(1e3 * FF),
-          kU: this.createLoopMode(null !== LF && void 0 !== LF && LF),
-          PU: this.createNodeSkeletonAnimationScript(null !== yF && void 0 !== yF ? yF : null)
+          sa: Math.round(1e3 * II),
+          Wa: this.createLoopMode(null !== LI && void 0 !== LI && LI),
+          Fa: this.createNodeSkeletonAnimationScript(null !== eI && void 0 !== eI ? eI : null)
         }
       }
-      createLoopMode(FF) {
-        switch (FF) {
+      createLoopMode(II) {
+        switch (II) {
           case !1:
-            return VF.NoLoop;
+            return XI.NoLoop;
           case !0:
-            return VF.LoopOnLastFrame;
+            return XI.LoopOnLastFrame;
           case "hold_on_last_frame":
-            return VF.HoldOnLastFrame
+            return XI.HoldOnLastFrame
         }
-        throw new Error(`Invalid Blockbench loop mode schema: ${FF}`)
+        throw new Error(`Invalid Blockbench loop mode schema: ${II}`)
       }
-      createNodeSkeletonAnimationScript(FF) {
-        if (null === FF) return null;
-        const LF = {};
-        for (const yF in FF) {
-          const EF = FF[yF];
-          LF[yF] = this.createNodeAnimationScript(EF)
+      createNodeSkeletonAnimationScript(II) {
+        if (null === II) return null;
+        const LI = {};
+        for (const eI in II) {
+          const AI = II[eI];
+          LI[eI] = this.createNodeAnimationScript(AI)
         }
-        return LF
+        return LI
       }
-      createNodeAnimationScript(FF) {
+      createNodeAnimationScript(II) {
         const {
-          rotation: LF,
-          position: yF,
-          scale: EF
-        } = FF;
+          rotation: LI,
+          position: eI,
+          scale: AI
+        } = II;
         return {
-          rotation: this.createAnimationTimeline(null !== LF && void 0 !== LF ? LF : null, vF, AF, !0),
-          position: this.createAnimationTimeline(null !== yF && void 0 !== yF ? yF : null, MF, JF, !1),
-          scale: this.createAnimationTimeline(null !== EF && void 0 !== EF ? EF : null, GF, JF, !1)
+          rotation: this.createAnimationTimeline(null !== LI && void 0 !== LI ? LI : null, hI, TI, !0),
+          position: this.createAnimationTimeline(null !== eI && void 0 !== eI ? eI : null, zI, vI, !1),
+          scale: this.createAnimationTimeline(null !== AI && void 0 !== AI ? AI : null, cI, vI, !1)
         }
       }
-      createAnimationTimeline(FF, LF, yF, EF) {
-        if (null === FF) return [];
-        (Array.isArray(FF) || "number" === typeof FF) && (FF = {
-          "0.0": FF
+      createAnimationTimeline(II, LI, eI, AI) {
+        if (null === II) return [];
+        (Array.isArray(II) || "number" === typeof II) && (II = {
+          "0.0": II
         });
-        const VF = Object.entries(FF).map((FF => {
-          let [yF, EF] = FF;
-          const VF = Number(yF) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(VF, EF, LF)
-        })).filter(NF);
-        VF.sort(((FF, LF) => FF.timeFraction - LF.timeFraction)), EF && function(FF) {
-          for (let LF = 1; LF < FF.length; LF++) {
-            const yF = FF[LF - 1].post,
-              EF = FF[LF],
-              VF = wF(EF.pre),
-              UF = wF(EF.post),
-              ZF = RF(yF, EF.pre);
-            RF(yF, VF) < ZF && (FF[LF] = {
-              ...EF,
-              pre: VF,
-              post: UF
+        const XI = Object.entries(II).map((II => {
+          let [eI, AI] = II;
+          const XI = Number(eI) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(XI, AI, LI)
+        })).filter(uI);
+        XI.sort(((II, LI) => II.timeFraction - LI.timeFraction)), AI && function(II) {
+          for (let LI = 1; LI < II.length; LI++) {
+            const eI = II[LI - 1].post,
+              AI = II[LI],
+              XI = dI(AI.pre),
+              aI = dI(AI.post),
+              KI = wI(eI, AI.pre);
+            wI(eI, XI) < KI && (II[LI] = {
+              ...AI,
+              pre: XI,
+              post: aI
             })
           }
-        }(VF);
-        const UF = [];
-        for (let HF = 0; HF < VF.length; HF++) {
-          var ZF, pF, uF;
-          const FF = VF[HF],
-            LF = null !== (ZF = VF[HF - 1]) && void 0 !== ZF ? ZF : FF,
-            EF = null !== (pF = VF[HF + 1]) && void 0 !== pF ? pF : FF,
-            NF = null !== (uF = VF[HF + 2]) && void 0 !== uF ? uF : EF;
-          UF.push({
-            ...FF,
-            ...yF(LF.post, LF.timeFraction, FF.post, FF.timeFraction, EF.pre, EF.timeFraction, NF.pre, NF.timeFraction)
+        }(XI);
+        const aI = [];
+        for (let GI = 0; GI < XI.length; GI++) {
+          var KI, SI, fI;
+          const II = XI[GI],
+            LI = null !== (KI = XI[GI - 1]) && void 0 !== KI ? KI : II,
+            AI = null !== (SI = XI[GI + 1]) && void 0 !== SI ? SI : II,
+            uI = null !== (fI = XI[GI + 2]) && void 0 !== fI ? fI : AI;
+          aI.push({
+            ...II,
+            ...eI(LI.post, LI.timeFraction, II.post, II.timeFraction, AI.pre, AI.timeFraction, uI.pre, uI.timeFraction)
           })
         }
-        return UF
+        return aI
       }
-      createAnimationFrameWithoutPrecomputes(FF, LF, yF) {
-        let EF, VF, UF = null;
-        if ("object" === typeof LF && "post" in LF) {
-          var ZF;
-          UF = null !== (ZF = LF.lerp_mode) && void 0 !== ZF ? ZF : null, VF = yF(LF.post), EF = void 0 !== LF.pre ? yF(LF.pre) : VF
+      createAnimationFrameWithoutPrecomputes(II, LI, eI) {
+        let AI, XI, aI = null;
+        if ("object" === typeof LI && "post" in LI) {
+          var KI;
+          aI = null !== (KI = LI.lerp_mode) && void 0 !== KI ? KI : null, XI = eI(LI.post), AI = void 0 !== LI.pre ? eI(LI.pre) : XI
         } else {
-          const FF = yF(LF);
-          VF = FF, EF = FF
+          const II = eI(LI);
+          XI = II, AI = II
         }
         return {
-          timeFraction: FF,
-          DU: this.createLerpMode(UF),
-          pre: EF,
-          post: VF
+          timeFraction: II,
+          Da: this.createLerpMode(aI),
+          pre: AI,
+          post: XI
         }
       }
-      createLerpMode(FF) {
-        return null === FF ? EF.Linear : HF.LERP_MODE_SCHEMA_MAPPING[FF]
+      createLerpMode(II) {
+        return null === II ? AI.Linear : GI.LERP_MODE_SCHEMA_MAPPING[II]
       }
     }
 
-    function NF(FF) {
-      return Number.isFinite(FF.timeFraction) && rF(FF.pre) && rF(FF.post)
+    function uI(II) {
+      return Number.isFinite(II.timeFraction) && yI(II.pre) && yI(II.post)
     }
 
-    function rF(FF) {
-      return Number.isFinite(FF[0]) && Number.isFinite(FF[1]) && Number.isFinite(FF[2])
+    function yI(II) {
+      return Number.isFinite(II[0]) && Number.isFinite(II[1]) && Number.isFinite(II[2])
     }
 
-    function AF(FF, LF, yF, EF, VF, UF, ZF, pF) {
-      const uF = UF - LF,
-        HF = UF - EF,
-        NF = pF - EF,
-        rF = [null, null, null];
-      for (let AF = 0; AF < rF.length; AF++) rF[AF] = CF(FF[AF], yF[AF], VF[AF], ZF[AF], uF, NF);
+    function TI(II, LI, eI, AI, XI, aI, KI, SI) {
+      const fI = aI - LI,
+        GI = aI - AI,
+        uI = SI - AI,
+        yI = [null, null, null];
+      for (let TI = 0; TI < yI.length; TI++) yI[TI] = HI(II[TI], eI[TI], XI[TI], KI[TI], fI, uI);
       return {
-        WU: HF,
-        KU: rF
+        Oa: GI,
+        Ma: yI
       }
     }
 
-    function CF(FF, LF, yF, EF, VF, ZF) {
+    function HI(II, LI, eI, AI, XI, KI) {
       return {
-        mU: UF.b.computeShortestRotation(FF, yF) / VF,
-        hU: UF.b.computeShortestRotation(LF, EF) / ZF,
-        delta: UF.b.computeShortestRotation(LF, yF)
+        ja: aI.d.computeShortestRotation(II, eI) / XI,
+        Qa: aI.d.computeShortestRotation(LI, AI) / KI,
+        delta: aI.d.computeShortestRotation(LI, eI)
       }
     }
 
-    function JF(FF, LF, yF, EF, VF, UF, ZF, pF) {
-      const uF = UF - LF,
-        HF = UF - EF,
-        NF = pF - EF,
-        rF = [null, null, null];
-      for (let AF = 0; AF < rF.length; AF++) rF[AF] = {
-        mU: (VF[AF] - FF[AF]) / uF,
-        hU: (ZF[AF] - yF[AF]) / NF,
-        delta: VF[AF] - yF[AF]
+    function vI(II, LI, eI, AI, XI, aI, KI, SI) {
+      const fI = aI - LI,
+        GI = aI - AI,
+        uI = SI - AI,
+        yI = [null, null, null];
+      for (let TI = 0; TI < yI.length; TI++) yI[TI] = {
+        ja: (XI[TI] - II[TI]) / fI,
+        Qa: (KI[TI] - eI[TI]) / uI,
+        delta: XI[TI] - eI[TI]
       };
       return {
-        WU: HF,
-        KU: rF
+        Oa: GI,
+        Ma: yI
       }
     }
 
-    function GF(FF) {
-      return eF("number" === typeof FF ? [FF, FF, FF] : FF)
+    function cI(II) {
+      return JI("number" === typeof II ? [II, II, II] : II)
     }
 
-    function eF(FF) {
-      return [bF(FF[0]), bF(FF[1]), bF(FF[2])]
+    function JI(II) {
+      return [BI(II[0]), BI(II[1]), BI(II[2])]
     }
 
-    function bF(FF) {
-      return Number.isFinite(FF) ? Math.min(16, Math.max(-16, FF)) : FF
+    function BI(II) {
+      return Number.isFinite(II) ? Math.min(16, Math.max(-16, II)) : II
     }
 
-    function vF(FF) {
-      const [LF, yF, EF] = FF, VF = -(0, ZF.h)(LF), pF = -(0, ZF.h)(yF), uF = (0, ZF.h)(EF), HF = UF.b.quaternionFromEulerZYX(VF, pF, uF);
-      return UF.b.eulerYXZFromQuaternion(HF)
+    function hI(II) {
+      const [LI, eI, AI] = II, XI = -(0, KI.f)(LI), SI = -(0, KI.f)(eI), fI = (0, KI.f)(AI), GI = aI.d.quaternionFromEulerZYX(XI, SI, fI);
+      return aI.d.eulerYXZFromQuaternion(GI)
     }
-    HF.LERP_MODE_SCHEMA_MAPPING = {
-      linear: EF.Linear,
-      catmullrom: EF.CatmullRomSpline
+    GI.LERP_MODE_SCHEMA_MAPPING = {
+      linear: AI.Linear,
+      catmullrom: AI.CatmullRomSpline
     };
-    const QF = 1 / 16;
+    const pI = 1 / 16;
 
-    function MF(FF) {
-      return [-FF[0] * QF, FF[1] * QF, FF[2] * QF]
+    function zI(II) {
+      return [-II[0] * pI, II[1] * pI, II[2] * pI]
     }
 
-    function wF(FF) {
-      const [LF, yF, EF] = FF;
-      return [LF >= 0 ? Math.PI - LF : -Math.PI - LF, aF(yF + Math.PI), aF(EF + Math.PI)]
+    function dI(II) {
+      const [LI, eI, AI] = II;
+      return [LI >= 0 ? Math.PI - LI : -Math.PI - LI, CI(eI + Math.PI), CI(AI + Math.PI)]
     }
 
-    function aF(FF) {
-      return UF.b.mod(FF + Math.PI, 2 * Math.PI) - Math.PI
+    function CI(II) {
+      return aI.d.mod(II + Math.PI, 2 * Math.PI) - Math.PI
     }
 
-    function RF(FF, LF) {
-      return Math.abs(UF.b.computeShortestRotation(FF[0], LF[0])) + Math.abs(UF.b.computeShortestRotation(FF[1], LF[1])) + Math.abs(UF.b.computeShortestRotation(FF[2], LF[2]))
+    function wI(II, LI) {
+      return Math.abs(aI.d.computeShortestRotation(II[0], LI[0])) + Math.abs(aI.d.computeShortestRotation(II[1], LI[1])) + Math.abs(aI.d.computeShortestRotation(II[2], LI[2]))
     }
-    const qF = new uF
+    const mI = new fI
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

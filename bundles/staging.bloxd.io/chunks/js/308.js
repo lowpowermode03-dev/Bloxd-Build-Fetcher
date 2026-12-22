@@ -1,470 +1,470 @@
 export const id = 308;
 export const ids = [308];
 export const modules = {
-  44524: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => pF
+  44382: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => SI
     });
-    var EF = yF(42070),
-      VF = yF(2660),
-      UF = yF(5131);
-    const ZF = 1e3;
+    var AI = eI(41956),
+      XI = eI(2557),
+      aI = eI(5054);
+    const KI = 1e3;
 
-    function pF(FF) {
-      let LF;
-      const yF = () => {
-          clearTimeout(LF);
-          const FF = (0, UF.C)(),
-            yF = (0, EF.k)(FF);
-          null !== yF && (LF = setTimeout(pF, Math.min(yF - FF + ZF, VF.c)))
+    function SI(II) {
+      let LI;
+      const eI = () => {
+          clearTimeout(LI);
+          const II = (0, aI.r)(),
+            eI = (0, AI.f)(II);
+          null !== eI && (LI = setTimeout(SI, Math.min(eI - II + KI, XI.e)))
         },
-        pF = () => {
-          FF(), yF()
+        SI = () => {
+          II(), eI()
         },
-        uF = (0, UF.s)(pF);
-      return yF(), () => {
-        clearTimeout(LF), uF()
+        fI = (0, aI.k)(SI);
+      return eI(), () => {
+        clearTimeout(LI), fI()
       }
     }
   },
-  44517: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => UF,
-      f: () => ZF,
-      j: () => VF
+  44374: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => aI,
+      g: () => KI,
+      k: () => XI
     });
-    var EF = yF(41653);
+    var AI = eI(41534);
 
-    function VF(FF) {
-      const LF = new Map;
-      for (const EF of FF) {
-        var yF;
-        if (EF) LF.set(EF.currency, (null !== (yF = LF.get(EF.currency)) && void 0 !== yF ? yF : 0) + EF.amount)
+    function XI(II) {
+      const LI = new Map;
+      for (const AI of II) {
+        var eI;
+        if (AI) LI.set(AI.currency, (null !== (eI = LI.get(AI.currency)) && void 0 !== eI ? eI : 0) + AI.amount)
       }
-      return [...LF].map((FF => {
-        let [LF, yF] = FF;
+      return [...LI].map((II => {
+        let [LI, eI] = II;
         return {
-          currency: LF,
-          amount: yF
+          currency: LI,
+          amount: eI
         }
       }))
     }
 
-    function UF(FF) {
-      let LF = 0;
-      for (const yF of FF.achClaims) LF += yF.achXp;
+    function aI(II) {
+      let LI = 0;
+      for (const eI of II.achClaims) LI += eI.achXp;
       return {
-        keys: FF.achClaims.map((FF => {
+        keys: II.achClaims.map((II => {
           let {
-            achKey: LF
-          } = FF;
-          return LF
+            achKey: LI
+          } = II;
+          return LI
         })),
-        xp: LF,
-        rewards: VF(FF.achClaims.map((FF => {
+        xp: LI,
+        rewards: XI(II.achClaims.map((II => {
           let {
-            achReward: LF
-          } = FF;
-          return LF && {
-            currency: LF.achCurrency,
-            amount: LF.achAmount
+            achReward: LI
+          } = II;
+          return LI && {
+            currency: LI.achCurrency,
+            amount: LI.achAmount
           }
         }))),
-        newLevel: EF.c ? FF.achNewLevel : null
+        newLevel: AI.b ? II.achNewLevel : null
       }
     }
 
-    function ZF(FF, LF) {
-      const yF = [FF.newLevel, LF.newLevel].filter((FF => null !== FF));
+    function KI(II, LI) {
+      const eI = [II.newLevel, LI.newLevel].filter((II => null !== II));
       return {
-        keys: [...FF.keys, ...LF.keys],
-        xp: FF.xp + LF.xp,
-        rewards: VF([...FF.rewards, ...LF.rewards]),
-        newLevel: 0 === yF.length ? null : Math.max(...yF)
+        keys: [...II.keys, ...LI.keys],
+        xp: II.xp + LI.xp,
+        rewards: XI([...II.rewards, ...LI.rewards]),
+        newLevel: 0 === eI.length ? null : Math.max(...eI)
       }
     }
   },
-  44490: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => eF
+  44344: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => JI
     });
-    var EF = yF(4422),
-      VF = yF(4427),
-      UF = yF(42056),
-      ZF = yF(42081),
-      pF = yF(44493),
-      uF = yF(39442),
-      HF = yF(42070),
-      NF = yF(41653),
-      rF = yF(44506),
-      AF = yF(4415);
-    class CF {
-      constructor(FF, LF) {
-        let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
-          EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, pF.c)(LF, "all");
-        this.record = FF, this.Qr = LF, this.isScopeUnlockable = yF, this.releaseNow = EF
+    var AI = eI(4328),
+      XI = eI(4335),
+      aI = eI(41942),
+      KI = eI(41970),
+      SI = eI(44349),
+      fI = eI(39339),
+      GI = eI(41956),
+      uI = eI(41534),
+      yI = eI(44365),
+      TI = eI(4326);
+    class HI {
+      constructor(II, LI) {
+        let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
+          AI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, SI.c)(LI, "all");
+        this.record = II, this.Dy = LI, this.isScopeUnlockable = eI, this.releaseNow = AI
       }
       get release() {
         return "function" === typeof this.releaseNow ? this.releaseNow() : this.releaseNow
       }
-      isUnlocked(FF) {
-        return Object.hasOwn(this.record.unlocks, FF)
+      isUnlocked(II) {
+        return Object.hasOwn(this.record.unlocks, II)
       }
-      isClaimed(FF) {
-        return Object.hasOwn(this.record.claims, FF)
+      isClaimed(II) {
+        return Object.hasOwn(this.record.claims, II)
       }
-      isUnclaimed(FF) {
-        return this.isUnlocked(FF) && !this.isClaimed(FF) && null !== this.Qr.getDefinition(FF) && this.release.isKeyShown(FF)
+      isUnclaimed(II) {
+        return this.isUnlocked(II) && !this.isClaimed(II) && null !== this.Dy.getDefinition(II) && this.release.isKeyShown(II)
       }
-      isClaimable(FF, LF) {
-        return this.isUnclaimed(FF) && this.Qr.givesClaimAt(FF, LF)
+      isClaimable(II, LI) {
+        return this.isUnclaimed(II) && this.Dy.givesClaimAt(II, LI)
       }
       getUnclaimedKeys() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        return Object.keys(this.record.unlocks).filter((LF => {
-          var yF;
-          return this.isUnclaimed(LF) && (null === FF || (null === (yF = (0, EF.h)(LF)) || void 0 === yF ? void 0 : yF.scope) === FF)
-        })).sort(((FF, LF) => this.record.unlocks[FF] - this.record.unlocks[LF]))
+        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        return Object.keys(this.record.unlocks).filter((LI => {
+          var eI;
+          return this.isUnclaimed(LI) && (null === II || (null === (eI = (0, AI.l)(LI)) || void 0 === eI ? void 0 : eI.scope) === II)
+        })).sort(((II, LI) => this.record.unlocks[II] - this.record.unlocks[LI]))
       }
-      getClaimableKeys(FF) {
-        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        return this.getUnclaimedKeys(LF).filter((LF => this.Qr.givesClaimAt(LF, FF)))
+      getClaimableKeys(II) {
+        let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        return this.getUnclaimedKeys(LI).filter((LI => this.Dy.givesClaimAt(LI, II)))
       }
-      getCounter(FF, LF) {
-        var yF;
-        return FF === VF.pb && VF.I.includes(LF) ? this.getDerivedCounters()[LF] : null !== (yF = this.record.counters[(0, EF.d)(FF, LF)]) && void 0 !== yF ? yF : 0
+      getCounter(II, LI) {
+        var eI;
+        return II === XI.eb && XI.C.includes(LI) ? this.getDerivedCounters()[LI] : null !== (eI = this.record.counters[(0, AI.g)(II, LI)]) && void 0 !== eI ? eI : 0
       }
       getDerivedCounters() {
         const {
-          shown: FF
+          shown: II
         } = this.release;
-        let LF = 0;
-        for (const EF in this.record.unlocks) !EF.startsWith(`${VF.pb}/`) && FF.getDefinition(EF) && LF++;
-        const yF = FF.sets.filter((LF => LF !== FF.globalSet && this.isSetMastered(LF))).length;
+        let LI = 0;
+        for (const AI in this.record.unlocks) !AI.startsWith(`${XI.eb}/`) && II.getDefinition(AI) && LI++;
+        const eI = II.sets.filter((LI => LI !== II.globalSet && this.isSetMastered(LI))).length;
         return {
           modes_played: this.record.modesPlayed.length,
-          achievements_unlocked: LF,
+          achievements_unlocked: LI,
           achievement_xp: this.getAchievementXp(),
-          games_mastered: yF
+          games_mastered: eI
         }
       }
       getShownDerivedCounters() {
-        const FF = this.getDerivedCounters(),
-          LF = {};
-        for (const yF of VF.I) {
-          const UF = (0, EF.d)(VF.pb, yF);
-          this.release.isCounterShown(UF) && (LF[UF] = FF[yF])
+        const II = this.getDerivedCounters(),
+          LI = {};
+        for (const eI of XI.C) {
+          const aI = (0, AI.g)(XI.eb, eI);
+          this.release.isCounterShown(aI) && (LI[aI] = II[eI])
         }
-        return LF
+        return LI
       }
       getAchievementXp() {
-        let FF = 0;
-        for (const LF in this.record.claims) {
-          const yF = this.Qr.getDefinition(LF);
-          yF && this.isUnlocked(LF) && (FF += (0, VF.nb)(yF))
+        let II = 0;
+        for (const LI in this.record.claims) {
+          const eI = this.Dy.getDefinition(LI);
+          eI && this.isUnlocked(LI) && (II += (0, XI.bb)(eI))
         }
-        return FF
+        return II
       }
       getPlayXp() {
-        var FF;
-        return Math.floor(null !== (FF = this.record.counters[EF.c]) && void 0 !== FF ? FF : 0) * uF.c
+        var II;
+        return Math.floor(null !== (II = this.record.counters[AI.d]) && void 0 !== II ? II : 0) * fI.d
       }
       getXp() {
         return this.getPlayXp() + this.getAchievementXp()
       }
       getLevel() {
-        return (0, NF.j)(this.getXp())
+        return (0, uI.e)(this.getXp())
       }
-      isSetMastered(FF) {
-        const LF = (0, VF.ob)(FF);
-        return (0, VF.ob)(FF, Number.POSITIVE_INFINITY).length > 0 && LF.length > 0 && LF.every((LF => this.isUnlocked((0, EF.d)(FF.scope, LF))))
+      isSetMastered(II) {
+        const LI = (0, XI.db)(II);
+        return (0, XI.db)(II, Number.POSITIVE_INFINITY).length > 0 && LI.length > 0 && LI.every((LI => this.isUnlocked((0, AI.g)(II.scope, LI))))
       }
-      applyIncrement(FF, LF, yF, EF) {
-        const VF = this.addToSum(FF, LF, yF);
-        return VF ? this.unlockReachedTargets(VF, LF, EF) : []
+      applyIncrement(II, LI, eI, AI) {
+        const XI = this.addToSum(II, LI, eI);
+        return XI ? this.unlockReachedTargets(XI, LI, AI) : []
       }
-      unlockCounterTargets(FF, LF, yF) {
-        const EF = this.getStoredCounterSet(FF, LF, "sum");
-        return EF ? this.unlockReachedTargets(EF, LF, yF) : []
+      unlockCounterTargets(II, LI, eI) {
+        const AI = this.getStoredCounterSet(II, LI, "sum");
+        return AI ? this.unlockReachedTargets(AI, LI, eI) : []
       }
-      applyMax(FF, LF, yF, EF) {
-        return this.raiseCounter(this.getStoredCounterSet(FF, LF, "max"), FF, LF, yF, EF)
+      applyMax(II, LI, eI, AI) {
+        return this.raiseCounter(this.getStoredCounterSet(II, LI, "max"), II, LI, eI, AI)
       }
-      seedCounter(FF, LF, yF, EF) {
-        var VF;
-        return this.raiseCounter(null !== (VF = this.getStoredCounterSet(FF, LF, "sum")) && void 0 !== VF ? VF : this.getStoredCounterSet(FF, LF, "max"), FF, LF, yF, EF)
+      seedCounter(II, LI, eI, AI) {
+        var XI;
+        return this.raiseCounter(null !== (XI = this.getStoredCounterSet(II, LI, "sum")) && void 0 !== XI ? XI : this.getStoredCounterSet(II, LI, "max"), II, LI, eI, AI)
       }
-      raiseCounter(FF, LF, yF, VF, UF) {
-        var ZF;
-        if (!FF || !(Number.isSafeInteger(VF) && VF >= 0)) return console.warn(`Ignored achievement counter ${LF}/${yF} raised to ${VF}`), [];
-        const pF = (0, EF.d)(LF, yF);
-        return VF <= (null !== (ZF = this.record.counters[pF]) && void 0 !== ZF ? ZF : 0) ? [] : (this.record.counters[pF] = VF, this.unlockReachedTargets(FF, yF, UF))
+      raiseCounter(II, LI, eI, XI, aI) {
+        var KI;
+        if (!II || !(Number.isSafeInteger(XI) && XI >= 0)) return console.warn(`Ignored achievement counter ${LI}/${eI} raised to ${XI}`), [];
+        const SI = (0, AI.g)(LI, eI);
+        return XI <= (null !== (KI = this.record.counters[SI]) && void 0 !== KI ? KI : 0) ? [] : (this.record.counters[SI] = XI, this.unlockReachedTargets(II, eI, aI))
       }
-      unlock(FF, LF, yF) {
-        return this.unlockWithoutMeta(FF, LF, yF) ? [(0, EF.d)(FF, LF), ...this.evaluateDerivedUnlocks(yF)] : []
+      unlock(II, LI, eI) {
+        return this.unlockWithoutMeta(II, LI, eI) ? [(0, AI.g)(II, LI), ...this.evaluateDerivedUnlocks(eI)] : []
       }
-      unlockWithoutMeta(FF, LF, yF) {
-        const UF = (0, EF.d)(FF, LF),
-          ZF = this.Qr.getDefinition(UF);
-        return !ZF || ZF.progress || (0, VF.sb)(ZF, 1e3 * yF) ? (console.warn(`Ignored direct unlock of achievement ${UF}`), !1) : !(this.isUnlocked(UF) || !this.isScopeUnlockable(FF)) && (this.record.unlocks[UF] = yF, !0)
+      unlockWithoutMeta(II, LI, eI) {
+        const aI = (0, AI.g)(II, LI),
+          KI = this.Dy.getDefinition(aI);
+        return !KI || KI.progress || (0, XI.hb)(KI, 1e3 * eI) ? (console.warn(`Ignored direct unlock of achievement ${aI}`), !1) : !(this.isUnlocked(aI) || !this.isScopeUnlockable(II)) && (this.record.unlocks[aI] = eI, !0)
       }
       takeUnannouncedOutOfGame() {
         const {
-          announcedOutOfGame: FF
-        } = this.record, LF = AF.f.filter((LF => this.isUnlocked(LF) && !FF.includes(LF)));
-        return this.record.announcedOutOfGame = (0, ZF.n)([...FF, ...LF]), LF
+          announcedOutOfGame: II
+        } = this.record, LI = TI.i.filter((LI => this.isUnlocked(LI) && !II.includes(LI)));
+        return this.record.announcedOutOfGame = (0, KI.r)([...II, ...LI]), LI
       }
-      markModePlayed(FF, LF) {
-        const yF = this.Qr.getModeKey(FF);
-        return !this.record.modesPlayed.includes(yF) && this.record.modesPlayed.length < ZF.c && this.record.modesPlayed.push(yF), this.evaluateDerivedUnlocks(LF)
+      markModePlayed(II, LI) {
+        const eI = this.Dy.getModeKey(II);
+        return !this.record.modesPlayed.includes(eI) && this.record.modesPlayed.length < KI.e && this.record.modesPlayed.push(eI), this.evaluateDerivedUnlocks(LI)
       }
-      evaluateDerivedUnlocks(FF) {
-        const LF = this.release.shown.globalSet,
-          yF = [];
-        let EF;
+      evaluateDerivedUnlocks(II) {
+        const LI = this.release.shown.globalSet,
+          eI = [];
+        let AI;
         do {
-          EF = yF.length;
-          const UF = this.getDerivedCounters();
-          for (const EF of VF.I) Object.hasOwn(LF.counters, EF) && yF.push(...this.unlockTargetsAt(LF, EF, UF[EF], FF))
-        } while (yF.length > EF);
-        return yF
+          AI = eI.length;
+          const aI = this.getDerivedCounters();
+          for (const AI of XI.C) Object.hasOwn(LI.counters, AI) && eI.push(...this.unlockTargetsAt(LI, AI, aI[AI], II))
+        } while (eI.length > AI);
+        return eI
       }
-      getUnlockSteps(FF) {
-        return FF.map((FF => {
-          const LF = this.Qr.getDefinition(FF);
+      getUnlockSteps(II) {
+        return II.map((II => {
+          const LI = this.Dy.getDefinition(II);
           return {
-            key: FF,
-            unlockedAt: this.record.unlocks[FF],
-            xp: LF ? (0, VF.nb)(LF) : 0
+            key: II,
+            unlockedAt: this.record.unlocks[II],
+            xp: LI ? (0, XI.bb)(LI) : 0
           }
         }))
       }
-      claimWithoutMeta(FF, LF) {
-        const yF = (0, EF.h)(FF);
-        return !!(yF && this.isClaimable(FF, 1e3 * LF) && this.isScopeUnlockable(yF.scope)) && (this.record.claims[FF] = LF, !0)
+      claimWithoutMeta(II, LI) {
+        const eI = (0, AI.l)(II);
+        return !!(eI && this.isClaimable(II, 1e3 * LI) && this.isScopeUnlockable(eI.scope)) && (this.record.claims[II] = LI, !0)
       }
-      getClaimSteps(FF) {
-        const LF = FF.map((FF => this.Qr.getDefinition(FF))),
-          yF = LF.map((FF => FF ? (0, VF.nb)(FF) : 0));
-        let EF = this.getXp();
-        for (const VF of yF) EF -= VF;
-        let UF = (0, NF.j)(EF).level;
-        return FF.map(((FF, VF) => {
-          var ZF;
-          EF += yF[VF];
-          const pF = (0, NF.j)(EF).level,
-            uF = LF[VF],
-            rF = {
-              key: FF,
-              xp: uF ? (0, HF.g)(uF, 1e3 * (null !== (ZF = this.record.claims[FF]) && void 0 !== ZF ? ZF : 0)) : 0,
-              newLevel: pF > UF ? pF : null
+      getClaimSteps(II) {
+        const LI = II.map((II => this.Dy.getDefinition(II))),
+          eI = LI.map((II => II ? (0, XI.bb)(II) : 0));
+        let AI = this.getXp();
+        for (const XI of eI) AI -= XI;
+        let aI = (0, uI.e)(AI).level;
+        return II.map(((II, XI) => {
+          var KI;
+          AI += eI[XI];
+          const SI = (0, uI.e)(AI).level,
+            fI = LI[XI],
+            yI = {
+              key: II,
+              xp: fI ? (0, GI.d)(fI, 1e3 * (null !== (KI = this.record.claims[II]) && void 0 !== KI ? KI : 0)) : 0,
+              newLevel: SI > aI ? SI : null
             };
-          return UF = pF, rF
+          return aI = SI, yI
         }))
       }
-      setShowcase(FF) {
-        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const yF = FF.length <= ZF.g && new Set(FF).size === FF.length && FF.every((FF => this.isUnlocked(FF) && null !== this.Qr.getDefinition(FF) && this.release.isKeyShown(FF)));
-        return yF && (this.record.showcase = [...FF], this.record.showcaseChosenAt = Math.max(LF, this.record.showcaseChosenAt + 1)), yF
+      setShowcase(II) {
+        let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const eI = II.length <= KI.i && new Set(II).size === II.length && II.every((II => this.isUnlocked(II) && null !== this.Dy.getDefinition(II) && this.release.isKeyShown(II)));
+        return eI && (this.record.showcase = [...II], this.record.showcaseChosenAt = Math.max(LI, this.record.showcaseChosenAt + 1)), eI
       }
-      unlockStoredTargets(FF, LF) {
-        const yF = this.Qr.getAchievementSet(FF);
-        return yF ? Object.keys(yF.counters).flatMap((FF => "derived" === (0, VF.Q)(yF, FF) ? [] : this.unlockReachedTargets(yF, FF, LF))) : []
+      unlockStoredTargets(II, LI) {
+        const eI = this.Dy.getAchievementSet(II);
+        return eI ? Object.keys(eI.counters).flatMap((II => "derived" === (0, XI.H)(eI, II) ? [] : this.unlockReachedTargets(eI, II, LI))) : []
       }
-      getStoredCounterSet(FF, LF, yF) {
-        const EF = this.Qr.getAchievementSet(FF);
-        return EF && Object.hasOwn(EF.counters, LF) && (0, VF.Q)(EF, LF) === yF ? EF : null
+      getStoredCounterSet(II, LI, eI) {
+        const AI = this.Dy.getAchievementSet(II);
+        return AI && Object.hasOwn(AI.counters, LI) && (0, XI.H)(AI, LI) === eI ? AI : null
       }
-      addToSum(FF, LF, yF) {
-        var VF;
-        const UF = this.getStoredCounterSet(FF, LF, "sum");
-        if (!UF || !(Number.isSafeInteger(yF) && yF > 0)) return console.warn(`Ignored achievement increment of ${FF}/${LF} by ${yF}`), null;
-        const ZF = (0, EF.d)(FF, LF);
-        return this.record.counters[ZF] = (null !== (VF = this.record.counters[ZF]) && void 0 !== VF ? VF : 0) + yF, UF
+      addToSum(II, LI, eI) {
+        var XI;
+        const aI = this.getStoredCounterSet(II, LI, "sum");
+        if (!aI || !(Number.isSafeInteger(eI) && eI > 0)) return console.warn(`Ignored achievement increment of ${II}/${LI} by ${eI}`), null;
+        const KI = (0, AI.g)(II, LI);
+        return this.record.counters[KI] = (null !== (XI = this.record.counters[KI]) && void 0 !== XI ? XI : 0) + eI, aI
       }
-      unlockReachedTargets(FF, LF, yF) {
-        const VF = this.unlockTargetsAt(FF, LF, this.record.counters[(0, EF.d)(FF.scope, LF)], yF);
-        return VF.length > 0 ? [...VF, ...this.evaluateDerivedUnlocks(yF)] : []
+      unlockReachedTargets(II, LI, eI) {
+        const XI = this.unlockTargetsAt(II, LI, this.record.counters[(0, AI.g)(II.scope, LI)], eI);
+        return XI.length > 0 ? [...XI, ...this.evaluateDerivedUnlocks(eI)] : []
       }
-      unlockTargetsAt(FF, LF, yF, UF) {
-        const ZF = [];
-        if (!this.isScopeUnlockable(FF.scope)) return ZF;
-        for (const pF of (0, VF.W)(FF, LF)) {
-          const LF = (0, EF.d)(FF.scope, pF),
-            uF = FF.achievements[pF];
-          !(0, VF.sb)(uF, 1e3 * UF) && !this.isUnlocked(LF) && yF >= uF.progress.target && (this.record.unlocks[LF] = UF, this.record.showcase = (0, rF.b)(this.Qr, LF, this.record.showcase), ZF.push(LF))
+      unlockTargetsAt(II, LI, eI, aI) {
+        const KI = [];
+        if (!this.isScopeUnlockable(II.scope)) return KI;
+        for (const SI of (0, XI.R)(II, LI)) {
+          const LI = (0, AI.g)(II.scope, SI),
+            fI = II.achievements[SI];
+          !(0, XI.hb)(fI, 1e3 * aI) && !this.isUnlocked(LI) && eI >= fI.progress.target && (this.record.unlocks[LI] = aI, this.record.showcase = (0, yI.e)(this.Dy, LI, this.record.showcase), KI.push(LI))
         }
-        return ZF
+        return KI
       }
     }
-    var JF = yF(5131);
-    const GF = (0, EF.d)(VF.pb, "modes_played");
+    var vI = eI(5054);
+    const cI = (0, AI.g)(XI.eb, "modes_played");
 
-    function eF(FF) {
-      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UF.d,
-        yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, JF.C)();
-      const EF = {
-          ...(0, ZF.i)(),
+    function JI(II) {
+      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aI.d,
+        eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, vI.r)();
+      const AI = {
+          ...(0, KI.l)(),
           unlocks: {
-            ...FF.unlocks
+            ...II.unlocks
           },
           claims: {
-            ...FF.claims
+            ...II.claims
           },
           counters: {
-            ...FF.counters
+            ...II.counters
           }
         },
-        VF = (0, pF.c)(LF, FF.releasedScopes),
-        uF = new CF(EF, LF, void 0, VF),
-        HF = {
-          ...FF.counters
+        XI = (0, SI.c)(LI, II.releasedScopes),
+        fI = new HI(AI, LI, void 0, XI),
+        GI = {
+          ...II.counters
         };
-      for (const [UF, ZF] of Object.entries(uF.getShownDerivedCounters())) UF !== GF && (HF[UF] = ZF);
-      const NF = uF.getClaimableKeys(yF);
+      for (const [aI, KI] of Object.entries(fI.getShownDerivedCounters())) aI !== cI && (GI[aI] = KI);
+      const uI = fI.getClaimableKeys(eI);
       return {
-        hasRecord: FF.hasRecord,
-        releasedScopes: FF.releasedScopes,
-        shown: VF.shown,
-        scopes: [...FF.scopes],
-        rewardScopes: [...FF.rewardScopes],
-        unlocks: FF.unlocks,
-        claims: FF.claims,
-        counters: HF,
-        xp: uF.getXp(),
-        level: uF.getLevel(),
-        unclaimed: NF,
-        claimable: NF.filter((yF => LF.isClaimableIn(yF, FF.rewardScopes))),
-        showcase: VF.shown.getKnownKeys(FF.showcase),
-        creatorGames: FF.creatorGames,
-        creatorSet: FF.creatorSet,
-        companions: FF.companions,
-        ...!0 === FF.hidden && {
+        hasRecord: II.hasRecord,
+        releasedScopes: II.releasedScopes,
+        shown: XI.shown,
+        scopes: [...II.scopes],
+        rewardScopes: [...II.rewardScopes],
+        unlocks: II.unlocks,
+        claims: II.claims,
+        counters: GI,
+        xp: fI.getXp(),
+        level: fI.getLevel(),
+        unclaimed: uI,
+        claimable: uI.filter((eI => LI.isClaimableIn(eI, II.rewardScopes))),
+        showcase: XI.shown.getKnownKeys(II.showcase),
+        creatorGames: II.creatorGames,
+        creatorSet: II.creatorSet,
+        companions: II.companions,
+        ...!0 === II.hidden && {
           hidden: !0
         }
       }
     }
   },
-  44512: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      AchievementClientState: () => vF,
-      achievementClientState: () => wF
+  44371: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      AchievementClientState: () => hI,
+      achievementClientState: () => dI
     });
-    var EF = yF(144),
-      VF = yF(22),
-      UF = yF(42056),
-      ZF = yF(42600),
-      pF = yF(42081),
-      uF = yF(4422),
-      HF = yF(44506),
-      NF = yF(44499),
-      rF = yF(44517),
-      AF = yF(44524),
-      CF = yF(44490),
-      JF = yF(2639),
-      GF = yF(1765),
-      eF = yF(1772);
-    class bF {
+    var AI = eI(162),
+      XI = eI(29),
+      aI = eI(41942),
+      KI = eI(42527),
+      SI = eI(41970),
+      fI = eI(4328),
+      GI = eI(44365),
+      uI = eI(44358),
+      yI = eI(44374),
+      TI = eI(44382),
+      HI = eI(44344),
+      vI = eI(2532),
+      cI = eI(1713),
+      JI = eI(1722);
+    class BI {
       constructor() {
         this.listeners = new Set, this.held = []
       }
-      subscribe(FF) {
-        return this.listeners.add(FF), this.held.length > 0 && queueMicrotask((() => {
-          const FF = this.held;
+      subscribe(II) {
+        return this.listeners.add(II), this.held.length > 0 && queueMicrotask((() => {
+          const II = this.held;
           this.held = [];
-          for (const LF of FF) this.tell(LF)
+          for (const LI of II) this.tell(LI)
         })), () => {
-          this.listeners.delete(FF)
+          this.listeners.delete(II)
         }
       }
-      emit(FF) {
-        0 === this.listeners.size ? this.held.push(FF) : this.tell(FF)
+      emit(II) {
+        0 === this.listeners.size ? this.held.push(II) : this.tell(II)
       }
       dropHeld() {
         this.held = []
       }
-      tell(FF) {
-        for (const LF of this.listeners) LF(FF)
+      tell(II) {
+        for (const LI of this.listeners) LI(II)
       }
     }
-    class vF {
-      constructor(FF) {
-        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UF.d;
-        this.sender = FF, this.Qr = LF, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new bF, this.backfills = new bF, this.claimed = new bF, this.announced = new Set, this.stopWatchingClaimXp = null, this.snapshot = this.buildSnapshot(QF())
+    class hI {
+      constructor(II) {
+        let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aI.d;
+        this.sender = II, this.Dy = LI, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new BI, this.backfills = new BI, this.claimed = new BI, this.announced = new Set, this.stopWatchingClaimXp = null, this.snapshot = this.buildSnapshot(pI())
       }
       getSnapshot() {
         return this.snapshot
       }
-      subscribe(FF) {
-        return this.listeners.add(FF), this.stopWatchingClaimXp ??= (0, AF.e)((() => {
+      subscribe(II) {
+        return this.listeners.add(II), this.stopWatchingClaimXp ??= (0, TI.d)((() => {
           this.snapshot = this.buildSnapshot(this.snapshot), this.notify()
         })), () => {
-          var LF;
-          (this.listeners.delete(FF), 0 === this.listeners.size) && (null === (LF = this.stopWatchingClaimXp) || void 0 === LF || LF.call(this), this.stopWatchingClaimXp = null)
+          var LI;
+          (this.listeners.delete(II), 0 === this.listeners.size) && (null === (LI = this.stopWatchingClaimXp) || void 0 === LI || LI.call(this), this.stopWatchingClaimXp = null)
         }
       }
-      onUnlock(FF) {
-        return this.unlocks.subscribe(FF)
+      onUnlock(II) {
+        return this.unlocks.subscribe(II)
       }
-      onBackfill(FF) {
-        return this.backfills.subscribe(FF)
+      onBackfill(II) {
+        return this.backfills.subscribe(II)
       }
-      onClaimed(FF) {
-        return this.claimed.subscribe(FF)
+      onClaimed(II) {
+        return this.claimed.subscribe(II)
       }
-      setRequestSender(FF) {
-        const LF = this.sender;
-        return this.sender = FF, LF
+      setRequestSender(II) {
+        const LI = this.sender;
+        return this.sender = II, LI
       }
-      applyServerMessage(FF) {
-        const LF = (0, ZF.j)(FF);
-        LF && this.apply(LF)
+      applyServerMessage(II) {
+        const LI = (0, KI.d)(II);
+        LI && this.apply(LI)
       }
-      setShowcase(FF) {
-        return FF.length <= pF.g && new Set(FF).size === FF.length && FF.every((FF => Object.hasOwn(this.snapshot.unlocks, FF) && null !== this.snapshot.shown.getDefinition(FF))) && this.sendShown({
+      setShowcase(II) {
+        return II.length <= SI.i && new Set(II).size === II.length && II.every((II => Object.hasOwn(this.snapshot.unlocks, II) && null !== this.snapshot.shown.getDefinition(II))) && this.sendShown({
           achKind: "setShowcase",
-          achKeys: [...FF]
+          achKeys: [...II]
         }, {
           ...this.snapshot,
-          showcase: [...FF]
+          showcase: [...II]
         })
       }
-      claim(FF) {
-        const LF = [...new Set(FF)].filter((FF => this.snapshot.claimable.includes(FF)));
-        let yF = !1;
-        for (let EF = 0; EF < LF.length; EF += ZF.e) {
-          const FF = LF.slice(EF, EF + ZF.e);
+      claim(II) {
+        const LI = [...new Set(II)].filter((II => this.snapshot.claimable.includes(II)));
+        let eI = !1;
+        for (let AI = 0; AI < LI.length; AI += KI.b) {
+          const II = LI.slice(AI, AI + KI.b);
           if (!this.sendShown({
               achKind: "claim",
-              achKeys: FF
-            }, this.withClaimed(FF))) break;
-          yF = !0
+              achKeys: II
+            }, this.withClaimed(II))) break;
+          eI = !0
         }
-        return yF
+        return eI
       }
-      claimAll(FF) {
-        const LF = this.snapshot.claimable.filter((LF => {
-          var yF;
-          return null === FF || (null === (yF = (0, uF.h)(LF)) || void 0 === yF ? void 0 : yF.scope) === FF
+      claimAll(II) {
+        const LI = this.snapshot.claimable.filter((LI => {
+          var eI;
+          return null === II || (null === (eI = (0, fI.l)(LI)) || void 0 === eI ? void 0 : eI.scope) === II
         }));
-        return LF.length > 0 && this.sendShown({
+        return LI.length > 0 && this.sendShown({
           achKind: "claimAll",
-          achScope: FF
-        }, this.withClaimed(LF))
+          achScope: II
+        }, this.withClaimed(LI))
       }
-      sendShown(FF, LF) {
-        const yF = this.snapshot;
-        return this.snapshot = LF, this.notify(), !!this.sender.send(FF) || (this.snapshot === LF && (this.snapshot = yF, this.notify()), !1)
+      sendShown(II, LI) {
+        const eI = this.snapshot;
+        return this.snapshot = LI, this.notify(), !!this.sender.send(II) || (this.snapshot === LI && (this.snapshot = eI, this.notify()), !1)
       }
-      apply(FF) {
-        switch (FF.achKind) {
+      apply(II) {
+        switch (II.achKind) {
           case "snapshot":
-            return void this.applySnapshot(FF);
+            return void this.applySnapshot(II);
           case "unlock":
-            return void this.applyUnlock(FF);
+            return void this.applyUnlock(II);
           case "claimed": {
-            const LF = (0, rF.b)(FF);
-            return this.markClaimed(LF.keys), this.claimed.emit(LF), void VF.j.Hr("achievementsClaimed")
+            const LI = (0, yI.d)(II);
+            return this.markClaimed(LI.keys), this.claimed.emit(LI), void XI.i.zy("achievementsClaimed")
           }
           case "progress":
             return this.snapshot = this.buildSnapshot({
@@ -472,185 +472,185 @@ export const modules = {
               hasRecord: !0,
               counters: {
                 ...this.snapshot.counters,
-                ...FF.achCounters
+                ...II.achCounters
               }
             }), void this.notify();
           case "seeded":
-            for (const LF of FF.achKeys) this.announced.add(LF);
+            for (const LI of II.achKeys) this.announced.add(LI);
             return void this.backfills.emit({
-              scope: FF.achScope,
-              keys: FF.achKeys
+              scope: II.achScope,
+              keys: II.achKeys
             });
           case "levelUp":
             return;
           case "ui":
-            return void this.applyShown(FF.achShown)
+            return void this.applyShown(II.achShown)
         }
       }
-      applyShown(FF) {
-        const LF = !FF;
-        if (LF !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
-          if (this.announced.clear(), LF)
-            for (const FF of [this.unlocks, this.backfills, this.claimed]) FF.dropHeld();
+      applyShown(II) {
+        const LI = !II;
+        if (LI !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
+          if (this.announced.clear(), LI)
+            for (const II of [this.unlocks, this.backfills, this.claimed]) II.dropHeld();
           this.snapshot = this.buildSnapshot({
-            ...QF(),
-            ...LF ? {
+            ...pI(),
+            ...LI ? {
               hidden: !0
             } : {}
           }), this.notify()
         }
       }
-      applySnapshot(FF) {
-        var LF;
-        const yF = FF.achCreatorSet;
-        for (const EF of this.announced) Object.hasOwn(FF.achUnlocks, EF) || this.announced.delete(EF);
+      applySnapshot(II) {
+        var LI;
+        const eI = II.achCreatorSet;
+        for (const AI of this.announced) Object.hasOwn(II.achUnlocks, AI) || this.announced.delete(AI);
         this.snapshot = this.buildSnapshot({
           hasRecord: !0,
-          releasedScopes: null !== (LF = FF.achReleasedScopes) && void 0 !== LF ? LF : [],
-          scopes: FF.achScopes,
-          rewardScopes: FF.achRewardScopes,
-          unlocks: MF(FF.achUnlocks),
-          claims: MF(FF.achClaims),
-          counters: MF(FF.achCounters),
-          companions: MF(FF.achCompanions),
-          showcase: FF.achShowcase,
-          creatorGames: FF.achCreatorGames.map((FF => {
+          releasedScopes: null !== (LI = II.achReleasedScopes) && void 0 !== LI ? LI : [],
+          scopes: II.achScopes,
+          rewardScopes: II.achRewardScopes,
+          unlocks: zI(II.achUnlocks),
+          claims: zI(II.achClaims),
+          counters: zI(II.achCounters),
+          companions: zI(II.achCompanions),
+          showcase: II.achShowcase,
+          creatorGames: II.achCreatorGames.map((II => {
             let {
-              achScope: LF,
-              achGameName: yF,
-              achPlayedAt: EF
-            } = FF;
+              achScope: LI,
+              achGameName: eI,
+              achPlayedAt: AI
+            } = II;
             return {
-              scope: LF,
-              name: yF,
-              playedAt: EF
+              scope: LI,
+              name: eI,
+              playedAt: AI
             }
           })),
-          creatorSet: yF && {
+          creatorSet: eI && {
             game: {
-              scope: yF.achScope,
-              name: yF.achGameName
+              scope: eI.achScope,
+              name: eI.achGameName
             },
-            achievements: yF.achAchievements.map((FF => {
+            achievements: eI.achAchievements.map((II => {
               let {
-                achId: LF,
-                achTitle: yF,
-                achDescription: EF,
-                achTarget: VF
-              } = FF;
+                achId: LI,
+                achTitle: eI,
+                achDescription: AI,
+                achTarget: XI
+              } = II;
               return {
-                id: LF,
-                title: yF,
-                description: EF,
-                ...null === VF ? {} : {
-                  target: VF
+                id: LI,
+                title: eI,
+                description: AI,
+                ...null === XI ? {} : {
+                  target: XI
                 }
               }
             }))
           }
         }), this.notify()
       }
-      applyUnlock(FF) {
+      applyUnlock(II) {
         const {
-          achKey: LF
-        } = FF;
-        if (this.announced.has(LF)) return;
-        this.announced.add(LF);
-        const yF = {
+          achKey: LI
+        } = II;
+        if (this.announced.has(LI)) return;
+        this.announced.add(LI);
+        const eI = {
             ...this.snapshot.unlocks,
-            [LF]: FF.achUnlockedAt
+            [LI]: II.achUnlockedAt
           },
-          EF = (0, HF.b)(this.Qr, LF, this.snapshot.showcase),
-          VF = this.withCreatorGameFirst(LF, FF.achUnlockedAt),
-          UF = FF.achWith,
-          ZF = null === UF ? this.snapshot.companions : {
+          AI = (0, GI.e)(this.Dy, LI, this.snapshot.showcase),
+          XI = this.withCreatorGameFirst(LI, II.achUnlockedAt),
+          aI = II.achWith,
+          KI = null === aI ? this.snapshot.companions : {
             ...this.snapshot.companions,
-            [LF]: UF
+            [LI]: aI
           };
         this.snapshot = this.buildSnapshot({
           ...this.snapshot,
           hasRecord: !0,
-          unlocks: yF,
-          showcase: EF,
-          creatorGames: VF,
-          companions: ZF
+          unlocks: eI,
+          showcase: AI,
+          creatorGames: XI,
+          companions: KI
         }), this.notify(), this.unlocks.emit({
-          key: LF,
-          unlockedAt: FF.achUnlockedAt,
-          companion: UF
+          key: LI,
+          unlockedAt: II.achUnlockedAt,
+          companion: aI
         })
       }
-      markClaimed(FF) {
-        const LF = this.withClaimed(FF);
-        LF !== this.snapshot && (this.snapshot = LF, this.notify())
+      markClaimed(II) {
+        const LI = this.withClaimed(II);
+        LI !== this.snapshot && (this.snapshot = LI, this.notify())
       }
-      withClaimed(FF) {
-        const LF = FF.filter((FF => !Object.hasOwn(this.snapshot.claims, FF)));
-        if (0 === LF.length) return this.snapshot;
-        const yF = Math.floor(Date.now() / 1e3),
-          EF = MF(this.snapshot.claims);
-        for (const VF of LF) EF[VF] = yF;
+      withClaimed(II) {
+        const LI = II.filter((II => !Object.hasOwn(this.snapshot.claims, II)));
+        if (0 === LI.length) return this.snapshot;
+        const eI = Math.floor(Date.now() / 1e3),
+          AI = zI(this.snapshot.claims);
+        for (const XI of LI) AI[XI] = eI;
         return this.buildSnapshot({
           ...this.snapshot,
-          claims: EF
+          claims: AI
         })
       }
-      withCreatorGameFirst(FF, LF) {
-        var yF;
+      withCreatorGameFirst(II, LI) {
+        var eI;
         const {
-          creatorGames: EF,
-          creatorSet: VF
-        } = this.snapshot, UF = null === (yF = (0, uF.h)(FF)) || void 0 === yF ? void 0 : yF.scope;
-        if (!VF || UF !== VF.game.scope) return EF;
-        const ZF = EF.filter((FF => FF.scope !== UF));
+          creatorGames: AI,
+          creatorSet: XI
+        } = this.snapshot, aI = null === (eI = (0, fI.l)(II)) || void 0 === eI ? void 0 : eI.scope;
+        if (!XI || aI !== XI.game.scope) return AI;
+        const KI = AI.filter((II => II.scope !== aI));
         return [{
-          scope: UF,
-          name: VF.game.name,
-          playedAt: LF
-        }, ...ZF].slice(0, pF.m)
+          scope: aI,
+          name: XI.game.name,
+          playedAt: LI
+        }, ...KI].slice(0, SI.n)
       }
-      buildSnapshot(FF) {
-        return (0, CF.e)(FF, this.Qr)
+      buildSnapshot(II) {
+        return (0, HI.e)(II, this.Dy)
       }
       notify() {
-        for (const FF of this.listeners) FF()
+        for (const II of this.listeners) II()
       }
     }
 
-    function QF() {
+    function pI() {
       return {
         hasRecord: !1,
-        releasedScopes: NF.b.releasedSets,
+        releasedScopes: uI.e.releasedSets,
         scopes: [],
         rewardScopes: [],
-        unlocks: (0, EF.e)(),
-        claims: (0, EF.e)(),
-        counters: (0, EF.e)(),
+        unlocks: (0, AI.h)(),
+        claims: (0, AI.h)(),
+        counters: (0, AI.h)(),
         showcase: [],
         creatorGames: [],
         creatorSet: null,
-        companions: (0, EF.e)()
+        companions: (0, AI.h)()
       }
     }
 
-    function MF(FF) {
-      const LF = (0, EF.e)();
-      for (const yF in FF) LF[yF] = FF[yF];
-      return LF
+    function zI(II) {
+      const LI = (0, AI.h)();
+      for (const eI in II) LI[eI] = II[eI];
+      return LI
     }
-    const wF = new vF(new class {
+    const dI = new hI(new class {
       constructor() {
-        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, eF.b.subscribe("connectedGameChanged", (() => {
-          (0, GF.b)().websocketUrl !== this.queuedFor && this.dropQueued()
+        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, JI.b.subscribe("connectedGameChanged", (() => {
+          (0, cI.d)().websocketUrl !== this.queuedFor && this.dropQueued()
         }))
       }
-      send(FF) {
-        if (null === (0, GF.b)().websocketUrl) return !1;
-        0 === this.queued.length && (this.queuedFor = (0, GF.b)().websocketUrl), this.queued.push(FF);
+      send(II) {
+        if (null === (0, cI.d)().websocketUrl) return !1;
+        0 === this.queued.length && (this.queuedFor = (0, cI.d)().websocketUrl), this.queued.push(II);
         try {
           this.flush()
-        } catch (LF) {
-          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", LF), !1
+        } catch (LI) {
+          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", LI), !1
         }
         return !0
       }
@@ -658,97 +658,97 @@ export const modules = {
         this.queued.length = 0, null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
       flush() {
-        const FF = Date.now();
-        for (; this.sentAtMs.length > 0 && FF - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
+        const II = Date.now();
+        for (; this.sentAtMs.length > 0 && II - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
         for (; this.queued.length > 0 && this.sentAtMs.length < 9;) {
-          const LF = this.queued.shift();
-          JF.gameBridge.send("achievementRequest", LF), this.sentAtMs.push(FF)
+          const LI = this.queued.shift();
+          vI.gameBridge.send("achievementRequest", LI), this.sentAtMs.push(II)
         }
         this.queued.length > 0 && null === this.timer && (this.timer = setTimeout((() => {
           this.timer = null;
           try {
             this.flush()
-          } catch (FF) {
-            this.dropQueued(), console.warn("Dropped achievement requests", FF)
+          } catch (II) {
+            this.dropQueued(), console.warn("Dropped achievement requests", II)
           }
-        }), this.sentAtMs[0] + 1e4 - FF))
+        }), this.sentAtMs[0] + 1e4 - II))
       }
     })
   },
-  44499: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => NF,
-      f: () => uF,
-      j: () => HF
+  44358: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => uI,
+      i: () => fI,
+      m: () => GI
     });
-    var EF = yF(42065),
-      VF = yF(4430),
-      UF = yF(4422),
-      ZF = yF(4427);
+    var AI = eI(41950),
+      XI = eI(4340),
+      aI = eI(4328),
+      KI = eI(4335);
 
-    function pF(FF) {
-      return (0, VF.d)() || EF.g.includes(FF)
+    function SI(II) {
+      return (0, XI.f)() || AI.h.includes(II)
     }
 
-    function uF(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      return (0, VF.d)() || (0, EF.f)(FF, LF, yF)
+    function fI(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      return (0, XI.f)() || (0, AI.e)(II, LI, eI)
     }
 
-    function HF(FF, LF) {
-      return LF === ZF.pb || (0, UF.e)(LF) || ("all" === FF || FF.includes(LF)) && pF(LF)
+    function GI(II, LI) {
+      return LI === KI.eb || (0, aI.k)(LI) || ("all" === II || II.includes(LI)) && SI(LI)
     }
-    const NF = {
+    const uI = {
       writes: !0,
       ui: !0,
       disabledScopes: [],
-      releasedSets: (0, VF.d)() ? "all" : [],
+      releasedSets: (0, XI.f)() ? "all" : [],
       reason: "",
       by: "",
       changedAtMs: 0
     };
-    new Set(Object.keys(NF)), new Set(["rewards", "unreleasedSets", "playXpRates"])
+    new Set(Object.keys(uI)), new Set(["rewards", "unreleasedSets", "playXpRates"])
   },
-  41653: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => VF,
-      e: () => GF,
-      f: () => JF,
-      j: () => rF
+  41534: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => XI,
+      c: () => cI,
+      d: () => vI,
+      e: () => yI
     });
-    var EF = yF(39442);
-    const VF = !1,
-      UF = 12e3,
-      ZF = 101,
-      pF = EF.c,
-      uF = (() => {
-        const FF = (UF / 1e3) ** (1 / (ZF - 2)),
-          LF = 1e3 / pF,
-          yF = [0, 0];
-        for (let EF = 2; EF <= ZF; EF++) yF.push(yF[EF - 1] + Math.round(LF * FF ** (EF - 2)) * pF);
-        return yF
+    var AI = eI(39339);
+    const XI = !1,
+      aI = 12e3,
+      KI = 101,
+      SI = AI.d,
+      fI = (() => {
+        const II = (aI / 1e3) ** (1 / (KI - 2)),
+          LI = 1e3 / SI,
+          eI = [0, 0];
+        for (let AI = 2; AI <= KI; AI++) eI.push(eI[AI - 1] + Math.round(LI * II ** (AI - 2)) * SI);
+        return eI
       })();
 
-    function HF(FF) {
-      return FF < ZF ? uF[FF + 1] - uF[FF] : UF
+    function GI(II) {
+      return II < KI ? fI[II + 1] - fI[II] : aI
     }
 
-    function NF(FF) {
-      return FF <= ZF ? uF[Math.max(FF, 1)] : uF[ZF] + (FF - ZF) * UF
+    function uI(II) {
+      return II <= KI ? fI[Math.max(II, 1)] : fI[KI] + (II - KI) * aI
     }
 
-    function rF(FF) {
-      let LF;
-      if (FF >= uF[ZF]) LF = ZF + Math.floor((FF - uF[ZF]) / UF);
+    function yI(II) {
+      let LI;
+      if (II >= fI[KI]) LI = KI + Math.floor((II - fI[KI]) / aI);
       else
-        for (LF = 1; uF[LF + 1] <= FF;) LF++;
+        for (LI = 1; fI[LI + 1] <= II;) LI++;
       return {
-        level: LF,
-        xpIntoLevel: FF - NF(LF),
-        xpForNextLevel: HF(LF)
+        level: LI,
+        xpIntoLevel: II - uI(LI),
+        xpForNextLevel: GI(LI)
       }
     }
-    const AF = [
+    const TI = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -758,7 +758,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      CF = {
+      HI = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -769,183 +769,183 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function JF(FF) {
-      return CF[function(FF) {
-        var LF;
-        return (null !== (LF = AF.findLast((LF => {
-          let [, yF] = LF;
-          return FF >= yF
-        }))) && void 0 !== LF ? LF : AF[0])[0]
-      }(FF)]
+    function vI(II) {
+      return HI[function(II) {
+        var LI;
+        return (null !== (LI = TI.findLast((LI => {
+          let [, eI] = LI;
+          return II >= eI
+        }))) && void 0 !== LI ? LI : TI[0])[0]
+      }(II)]
     }
-    const GF = "trophy"
+    const cI = "trophy"
   },
-  42081: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => uF,
-      g: () => pF,
-      i: () => AF,
-      m: () => HF,
-      n: () => CF
+  41970: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => fI,
+      i: () => SI,
+      l: () => TI,
+      n: () => GI,
+      r: () => HI
     });
-    var EF = yF(144),
-      VF = yF(4422),
-      UF = yF(4427),
-      ZF = yF(4415);
-    const pF = 3,
-      uF = 64,
-      HF = 20,
-      NF = 64,
-      rF = 1;
+    var AI = eI(162),
+      XI = eI(4328),
+      aI = eI(4335),
+      KI = eI(4326);
+    const SI = 3,
+      fI = 64,
+      GI = 20,
+      uI = 64,
+      yI = 1;
     new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "allowanceFullAt", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
 
-    function AF() {
+    function TI() {
       return {
-        unlocks: (0, EF.e)(),
-        claims: (0, EF.e)(),
-        counters: (0, EF.e)(),
+        unlocks: (0, AI.h)(),
+        claims: (0, AI.h)(),
+        counters: (0, AI.h)(),
         modesPlayed: [],
         showcase: [],
         showcaseChosenAt: 0,
         creatorGames: [],
-        seeds: (0, EF.e)(),
-        companions: (0, EF.e)(),
+        seeds: (0, AI.h)(),
+        companions: (0, AI.h)(),
         announcedOutOfGame: [],
-        allowanceFullAt: (0, EF.e)(),
-        schema: rF,
-        unknownFields: (0, EF.e)()
+        allowanceFullAt: (0, AI.h)(),
+        schema: yI,
+        unknownFields: (0, AI.h)()
       }
     }
 
-    function CF(FF) {
-      const LF = new Set(FF.filter((FF => {
-          var LF;
-          return "string" === typeof FF && (null === (LF = (0, VF.h)(FF)) || void 0 === LF ? void 0 : LF.scope) === UF.pb
+    function HI(II) {
+      const LI = new Set(II.filter((II => {
+          var LI;
+          return "string" === typeof II && (null === (LI = (0, XI.l)(II)) || void 0 === LI ? void 0 : LI.scope) === aI.eb
         }))),
-        yF = ZF.f.filter((FF => LF.has(FF)));
-      return [...new Set([...yF, ...LF])].slice(0, NF)
+        eI = KI.i.filter((II => LI.has(II)));
+      return [...new Set([...eI, ...LI])].slice(0, uI)
     }
   },
-  44493: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => GF
+  44349: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => cI
     });
-    var EF = yF(144),
-      VF = yF(44499),
-      UF = yF(4422),
-      ZF = yF(42056),
-      pF = yF(4427);
+    var AI = eI(162),
+      XI = eI(44358),
+      aI = eI(4328),
+      KI = eI(41942),
+      SI = eI(4335);
 
-    function uF(FF) {
-      return (0, pF.ob)(FF, Number.POSITIVE_INFINITY)
+    function fI(II) {
+      return (0, SI.db)(II, Number.POSITIVE_INFINITY)
     }
 
-    function HF(FF) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uF(FF)).reduce(((LF, yF) => LF + (0, pF.nb)(FF.achievements[yF])), 0)
+    function GI(II) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fI(II)).reduce(((LI, eI) => LI + (0, SI.bb)(II.achievements[eI])), 0)
     }
 
-    function NF(FF, LF, yF) {
-      return uF(FF).filter((EF => {
-        const VF = FF.achievements[EF].progress;
-        return (null === VF || void 0 === VF ? void 0 : VF.counter) === LF && VF.target > yF
+    function uI(II, LI, eI) {
+      return fI(II).filter((AI => {
+        const XI = II.achievements[AI].progress;
+        return (null === XI || void 0 === XI ? void 0 : XI.counter) === LI && XI.target > eI
       }))
     }
 
-    function rF(FF) {
-      const LF = LF => (0, VF.f)(FF.scope, LF),
-        yF = LF => (0, VF.f)(FF.scope, LF, "counter");
-      return Object.keys(FF.achievements).every(LF) && Object.keys(FF.counters).every(yF) ? FF : {
-        ...FF,
-        achievements: (0, EF.g)(FF.achievements, LF),
-        counters: (0, EF.g)(FF.counters, yF)
+    function yI(II) {
+      const LI = LI => (0, XI.i)(II.scope, LI),
+        eI = LI => (0, XI.i)(II.scope, LI, "counter");
+      return Object.keys(II.achievements).every(LI) && Object.keys(II.counters).every(eI) ? II : {
+        ...II,
+        achievements: (0, AI.l)(II.achievements, LI),
+        counters: (0, AI.l)(II.counters, eI)
       }
     }
-    class AF {
-      constructor(FF, LF) {
-        this.shown = void 0, this.scopes = void 0, this.isScopeShown = FF => (0, UF.e)(FF) || null !== this.shown.getAchievementSet(FF), this.isKeyShown = FF => {
-          var LF;
-          const yF = null === (LF = (0, UF.h)(FF)) || void 0 === LF ? void 0 : LF.scope;
-          return void 0 !== yF && ((0, UF.e)(yF) || null !== this.shown.getDefinition(FF))
-        }, this.isCounterShown = FF => {
-          const LF = (0, UF.h)(FF);
-          if (!LF) return !1;
-          if ((0, UF.e)(LF.scope)) return !0;
-          const yF = this.shown.getAchievementSet(LF.scope);
-          return null !== yF && Object.hasOwn(yF.counters, LF.name)
+    class TI {
+      constructor(II, LI) {
+        this.shown = void 0, this.scopes = void 0, this.isScopeShown = II => (0, aI.k)(II) || null !== this.shown.getAchievementSet(II), this.isKeyShown = II => {
+          var LI;
+          const eI = null === (LI = (0, aI.l)(II)) || void 0 === LI ? void 0 : LI.scope;
+          return void 0 !== eI && ((0, aI.k)(eI) || null !== this.shown.getDefinition(II))
+        }, this.isCounterShown = II => {
+          const LI = (0, aI.l)(II);
+          if (!LI) return !1;
+          if ((0, aI.k)(LI.scope)) return !0;
+          const eI = this.shown.getAchievementSet(LI.scope);
+          return null !== eI && Object.hasOwn(eI.counters, LI.name)
         };
-        const yF = FF.sets.filter((yF => yF !== FF.globalSet && (0, VF.j)(LF, yF.scope))).map(rF),
-          EF = function(FF, LF) {
-            const yF = LF.reduce(((FF, LF) => FF + uF(LF).length), 0),
-              EF = LF.filter((FF => uF(FF).length > 0)).length,
-              VF = [...NF(FF, "achievements_unlocked", yF), ...NF(FF, "games_mastered", EF)],
-              UF = uF(FF).flatMap((LF => {
-                const yF = FF.achievements[LF].progress;
-                return "achievement_xp" === (null === yF || void 0 === yF ? void 0 : yF.counter) ? [{
-                  id: LF,
-                  target: yF.target
+        const eI = II.sets.filter((eI => eI !== II.globalSet && (0, XI.m)(LI, eI.scope))).map(yI),
+          AI = function(II, LI) {
+            const eI = LI.reduce(((II, LI) => II + fI(LI).length), 0),
+              AI = LI.filter((II => fI(II).length > 0)).length,
+              XI = [...uI(II, "achievements_unlocked", eI), ...uI(II, "games_mastered", AI)],
+              aI = fI(II).flatMap((LI => {
+                const eI = II.achievements[LI].progress;
+                return "achievement_xp" === (null === eI || void 0 === eI ? void 0 : eI.counter) ? [{
+                  id: LI,
+                  target: eI.target
                 }] : []
-              })).sort(((FF, LF) => FF.target - LF.target)),
-              ZF = uF(FF).filter((FF => !VF.includes(FF) && !UF.some((LF => LF.id === FF))));
-            let rF = HF(FF, ZF) + LF.reduce(((FF, LF) => FF + HF(LF)), 0),
-              AF = 0;
-            for (; AF < UF.length && UF[AF].target <= rF;) rF += (0, pF.nb)(FF.achievements[UF[AF].id]), AF++;
-            if (VF.push(...UF.slice(AF).map((FF => FF.id))), 0 === VF.length) return FF;
-            const CF = {
-              ...FF.achievements
+              })).sort(((II, LI) => II.target - LI.target)),
+              KI = fI(II).filter((II => !XI.includes(II) && !aI.some((LI => LI.id === II))));
+            let yI = GI(II, KI) + LI.reduce(((II, LI) => II + GI(LI)), 0),
+              TI = 0;
+            for (; TI < aI.length && aI[TI].target <= yI;) yI += (0, SI.bb)(II.achievements[aI[TI].id]), TI++;
+            if (XI.push(...aI.slice(TI).map((II => II.id))), 0 === XI.length) return II;
+            const HI = {
+              ...II.achievements
             };
-            for (const pF of VF) delete CF[pF];
+            for (const SI of XI) delete HI[SI];
             return {
-              ...FF,
-              achievements: CF
+              ...II,
+              achievements: HI
             }
-          }(rF(FF.globalSet), yF),
-          AF = [EF, ...yF],
-          CF = AF.length === FF.sets.length && AF.every((LF => FF.sets.includes(LF)));
-        this.shown = CF ? FF : new ZF.b(AF), this.scopes = AF.map((FF => {
+          }(yI(II.globalSet), eI),
+          TI = [AI, ...eI],
+          HI = TI.length === II.sets.length && TI.every((LI => II.sets.includes(LI)));
+        this.shown = HI ? II : new KI.b(TI), this.scopes = TI.map((II => {
           let {
-            scope: LF
-          } = FF;
-          return LF
+            scope: LI
+          } = II;
+          return LI
         }))
       }
     }
-    const CF = new WeakMap,
-      JF = 16;
+    const HI = new WeakMap,
+      vI = 16;
 
-    function GF(FF, LF) {
-      const yF = "all" === LF ? "*" : [...LF].sort().join(",");
-      let EF = CF.get(FF);
-      EF || (EF = new Map, CF.set(FF, EF));
-      let VF = EF.get(yF);
-      return VF || (EF.size >= JF && EF.clear(), VF = new AF(FF, LF), EF.set(yF, VF)), VF
+    function cI(II, LI) {
+      const eI = "all" === LI ? "*" : [...LI].sort().join(",");
+      let AI = HI.get(II);
+      AI || (AI = new Map, HI.set(II, AI));
+      let XI = AI.get(eI);
+      return XI || (AI.size >= vI && AI.clear(), XI = new TI(II, LI), AI.set(eI, XI)), XI
     }
   },
-  44506: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => pF
+  44365: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => SI
     });
-    var EF = yF(4422),
-      VF = yF(4427);
+    var AI = eI(4328),
+      XI = eI(4335);
 
-    function UF(FF, LF) {
-      var yF, UF;
-      const ZF = (0, EF.h)(LF),
-        pF = ZF && FF.getAchievementSet(ZF.scope),
-        uF = null === (yF = FF.getDefinition(LF)) || void 0 === yF || null === (UF = yF.progress) || void 0 === UF ? void 0 : UF.counter;
-      return pF && void 0 !== uF ? (0, VF.gb)(pF, uF).map((FF => (0, EF.d)(pF.scope, FF))) : []
+    function aI(II, LI) {
+      var eI, aI;
+      const KI = (0, AI.l)(LI),
+        SI = KI && II.getAchievementSet(KI.scope),
+        fI = null === (eI = II.getDefinition(LI)) || void 0 === eI || null === (aI = eI.progress) || void 0 === aI ? void 0 : aI.counter;
+      return SI && void 0 !== fI ? (0, XI._)(SI, fI).map((II => (0, AI.g)(SI.scope, II))) : []
     }
 
-    function ZF(FF, LF, yF) {
-      const EF = FF.indexOf(LF);
-      return EF >= 0 && EF < FF.indexOf(yF) ? yF : LF
+    function KI(II, LI, eI) {
+      const AI = II.indexOf(LI);
+      return AI >= 0 && AI < II.indexOf(eI) ? eI : LI
     }
 
-    function pF(FF, LF, yF) {
-      const EF = UF(FF, LF),
-        VF = yF.map((FF => ZF(EF, FF, LF)));
-      return [...new Set(VF)]
+    function SI(II, LI, eI) {
+      const AI = aI(II, LI),
+        XI = eI.map((II => KI(AI, II, LI)));
+      return [...new Set(XI)]
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

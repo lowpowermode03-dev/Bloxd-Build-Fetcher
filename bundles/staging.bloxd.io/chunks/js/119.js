@@ -1,67 +1,67 @@
 export const id = 119;
 export const ids = [119, 120];
 export const modules = {
-  7760: (FF, LF, yF) => {
-    yF.d(LF, {
-      $: () => XF,
-      $b: () => YF,
-      A: () => JF,
-      B: () => nF,
-      C: () => LL,
-      D: () => PF,
-      Db: () => oF,
-      E: () => kF,
-      F: () => ZF,
-      G: () => pF,
-      Gb: () => lF,
-      Hb: () => sF,
-      J: () => EF,
-      Lb: () => aF,
-      M: () => UF,
-      N: () => tF,
-      Nb: () => RF,
-      O: () => UL,
-      Q: () => AF,
-      R: () => CF,
-      Rb: () => KF,
-      S: () => rF,
-      Sb: () => WF,
-      V: () => NF,
-      Vb: () => SF,
-      Y: () => uF,
-      Zb: () => iF,
-      _b: () => OF,
-      b: () => QF,
-      bc: () => xF,
-      cb: () => HF,
-      dc: () => IF,
-      e: () => vF,
-      eb: () => wF,
-      f: () => bF,
-      gb: () => MF,
-      gc: () => DF,
-      i: () => GF,
-      ib: () => cF,
-      kc: () => FL,
-      lb: () => hF,
-      m: () => eF,
-      ob: () => zF,
-      oc: () => VF,
-      pb: () => mF,
-      q: () => gF,
-      s: () => qF,
-      sc: () => VL,
-      t: () => EL,
-      tb: () => BF,
-      u: () => fF,
-      ub: () => dF,
-      w: () => yL,
-      yb: () => TF,
-      zb: () => jF
+  7679: (II, LI, eI) => {
+    eI.d(LI, {
+      $: () => yI,
+      B: () => LL,
+      Bb: () => EI,
+      Bc: () => XL,
+      Db: () => oI,
+      F: () => nI,
+      Hb: () => bI,
+      I: () => lI,
+      Ib: () => tI,
+      Jb: () => xI,
+      K: () => KI,
+      Kb: () => RI,
+      M: () => SI,
+      Ob: () => YI,
+      P: () => AI,
+      R: () => aI,
+      S: () => WI,
+      Sb: () => CI,
+      Tb: () => wI,
+      U: () => aL,
+      Ub: () => ZI,
+      Y: () => TI,
+      Yb: () => NI,
+      _: () => HI,
+      _b: () => rI,
+      ac: () => kI,
+      bb: () => uI,
+      d: () => pI,
+      db: () => fI,
+      ec: () => qI,
+      f: () => hI,
+      gb: () => FI,
+      h: () => BI,
+      i: () => cI,
+      ic: () => gI,
+      jb: () => GI,
+      k: () => JI,
+      mb: () => dI,
+      mc: () => PI,
+      o: () => UI,
+      ob: () => zI,
+      oc: () => OI,
+      p: () => mI,
+      q: () => AL,
+      qb: () => jI,
+      rb: () => iI,
+      s: () => sI,
+      sc: () => MI,
+      v: () => eL,
+      vb: () => VI,
+      vc: () => IL,
+      w: () => vI,
+      x: () => DI,
+      yb: () => QI,
+      zc: () => XI
     });
-    const EF = 38,
-      VF = 33.333333333333336,
-      UF = {
+    const AI = 38,
+      XI = 33.333333333333336,
+      aI = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -101,30 +101,30 @@ export const modules = {
         RenderDrawUs: 36,
         RenderEmitUs: 37
       },
-      ZF = {
+      KI = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      pF = {
+      SI = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      uF = {
+      fI = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      HF = {
+      GI = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      NF = {
+      uI = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
@@ -133,12 +133,12 @@ export const modules = {
         WorldgenQueued: 128,
         WorldgenGenerated: 256
       },
-      rF = {
+      yI = {
         PlayerBound: 32,
         JoinPreload: 64
       },
-      AF = 18,
-      CF = {
+      TI = 18,
+      HI = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -158,12 +158,12 @@ export const modules = {
         WorldgenKept: 16,
         WorldgenReplaced: 17
       },
-      JF = {
+      vI = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2
       },
-      GF = {
+      cI = {
         Leaves: 1,
         SnowDrop: 2,
         SnowFlurry: 4,
@@ -174,17 +174,17 @@ export const modules = {
         CrystalGlint: 128,
         OreGlint: 256
       },
-      eF = {
+      JI = {
         Low: 0,
         Default: 1,
         High: 2
       },
-      bF = 16,
-      vF = 262144,
-      QF = 524288,
-      MF = 8,
-      wF = 1,
-      aF = {
+      BI = 16,
+      hI = 262144,
+      pI = 524288,
+      zI = 8,
+      dI = 1,
+      CI = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -195,22 +195,22 @@ export const modules = {
         Stale: 7,
         Audit: 8
       },
-      RF = {
+      wI = {
         Empty: 1,
         OldGeneration: 2,
         Waiting: 4,
         KeptLast: 8
       },
-      qF = 6,
-      gF = 1,
-      fF = {
+      mI = 6,
+      UI = 1,
+      sI = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      tF = {
+      WI = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -238,12 +238,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      XF = {
+      FI = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      kF = {
+      lI = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -297,7 +297,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      PF = {
+      nI = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -307,10 +307,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      nF = 4,
-      IF = 4,
-      DF = 65535,
-      WF = {
+      DI = 4,
+      OI = 4,
+      MI = 65535,
+      NI = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -323,7 +323,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      KF = {
+      ZI = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -331,12 +331,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      cF = 88,
-      mF = 0,
-      hF = 24,
-      zF = 48,
-      BF = 80,
-      oF = {
+      jI = 88,
+      QI = 0,
+      iI = 24,
+      VI = 48,
+      EI = 80,
+      xI = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -347,18 +347,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      sF = {
+      YI = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      SF = {
+      rI = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      lF = {
+      RI = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -376,34 +376,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      OF = {
+      qI = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      jF = 65535,
-      YF = {
+      tI = 65535,
+      gI = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      xF = {
+      PI = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      TF = 2,
-      iF = {
+      bI = 2,
+      kI = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      dF = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      FL = {
+      oI = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      IL = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -444,7 +444,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      yL = {
+      eL = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -602,8 +602,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      EL = 8,
-      VL = {
+      AL = 8,
+      XL = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -629,136 +629,136 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      UL = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      aL = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   },
-  7751: (FF, LF, yF) => {
-    yF.d(LF, {
-      Bb: () => EF.J,
-      Be: () => YF,
-      Cd: () => EF.Rb,
-      D: () => qF,
-      Dc: () => aF,
-      Dd: () => EF.Sb,
-      De: () => KF,
-      Ed: () => EF.Vb,
-      F: () => EF.t,
-      Fb: () => EF.M,
-      G: () => GL,
-      Gc: () => uL,
-      Hd: () => EF._b,
-      He: () => WF,
-      Ib: () => BF,
-      Id: () => EF.$b,
-      J: () => kF,
-      Jc: () => MF,
-      Kd: () => EF.bc,
-      L: () => ZF,
-      Lb: () => pL,
-      Lc: () => JL,
-      Le: () => DF,
-      M: () => IF,
-      Nb: () => NF,
-      Nd: () => AF,
-      Oe: () => uF,
-      Pc: () => VF.j,
-      Q: () => eL,
-      Qe: () => cF,
-      Rb: () => EF.N,
-      Rd: () => tF,
-      Sc: () => vF,
-      Tb: () => SF,
-      U: () => iF,
-      Ue: () => QL,
-      Vb: () => LL,
-      Vc: () => UL,
-      Vd: () => EF.dc,
-      Wb: () => TF,
-      Xd: () => EF.gc,
-      Xe: () => JF,
-      Y: () => EF.w,
-      Yd: () => EF.oc,
-      Zc: () => EF.ib,
-      _: () => HF,
-      _b: () => EF.Q,
-      _c: () => EF.lb,
-      _d: () => UF,
-      ab: () => EF.A,
-      ae: () => bF,
-      be: () => NL,
-      cc: () => yL,
-      cd: () => EF.ob,
-      ce: () => zF,
-      db: () => FL,
-      e: () => EF.b,
-      ee: () => oF,
-      f: () => EF.e,
-      fc: () => VL,
-      fd: () => EF.pb,
-      ge: () => hF,
-      h: () => EF.f,
-      hb: () => EF.B,
-      hd: () => EF.tb,
-      ic: () => EF.R,
-      id: () => EF.zb,
-      jc: () => AL,
-      kb: () => xF,
-      kd: () => bL,
-      ke: () => lF,
-      l: () => EL,
-      lb: () => EF.E,
-      mc: () => EF.Y,
-      nc: () => VF.e,
-      nd: () => CL,
-      o: () => eF,
-      oc: () => gF,
-      p: () => EF.i,
-      pb: () => EF.F,
-      pe: () => sF,
-      qc: () => mF,
-      qd: () => ZL,
-      qe: () => jF,
-      rb: () => EF.G,
-      sd: () => EF.Db,
-      t: () => EF.m,
-      tb: () => rF,
-      tc: () => PF,
-      te: () => OF,
-      v: () => GF,
-      ve: () => HL,
-      w: () => rL,
-      wd: () => EF.Gb,
-      xb: () => QF,
-      xc: () => XF,
-      xd: () => EF.Hb,
-      xe: () => vL,
-      yc: () => EF.$,
-      ye: () => wF,
-      z: () => fF,
-      zc: () => nF,
-      zd: () => dF
+  7670: (II, LI, eI) => {
+    eI.d(LI, {
+      $b: () => nI,
+      $d: () => hL,
+      Ab: () => SL,
+      B: () => sI,
+      Bc: () => AI.yb,
+      Bd: () => uL,
+      C: () => mI,
+      Cb: () => uI,
+      Cc: () => AI.Bb,
+      Eb: () => AI.S,
+      Ec: () => AI.Ib,
+      Ed: () => VI,
+      F: () => AI.q,
+      Fc: () => BL,
+      Fd: () => xI,
+      Hb: () => rI,
+      Hc: () => HL,
+      Hd: () => iI,
+      J: () => cL,
+      Jb: () => LL,
+      K: () => lI,
+      Kc: () => KL,
+      Lb: () => bI,
+      Lc: () => AI.Jb,
+      Ld: () => RI,
+      Mb: () => AI.Y,
+      N: () => KI,
+      Nb: () => eL,
+      Nc: () => AI.Kb,
+      Oc: () => AI.Ob,
+      P: () => OI,
+      Pb: () => XL,
+      Pc: () => oI,
+      R: () => JL,
+      Rb: () => AI._,
+      S: () => kI,
+      Sb: () => TL,
+      Sc: () => AI.Ub,
+      Sd: () => YI,
+      Ub: () => AI.db,
+      Vc: () => AI.Yb,
+      Vd: () => tI,
+      W: () => AI.v,
+      Wd: () => qI,
+      Xb: () => XI.f,
+      Xc: () => AI._b,
+      Z: () => GI,
+      Zb: () => UI,
+      Zc: () => AI.ec,
+      _: () => AI.w,
+      _b: () => QI,
+      _d: () => GL,
+      ae: () => dI,
+      bb: () => IL,
+      bc: () => FI,
+      bd: () => AI.ic,
+      be: () => gI,
+      cb: () => AI.x,
+      cc: () => AI.gb,
+      d: () => AI.d,
+      db: () => PI,
+      ec: () => DI,
+      fd: () => AI.mc,
+      fe: () => ZI,
+      g: () => AI.f,
+      gb: () => AI.I,
+      gc: () => CI,
+      h: () => AI.h,
+      hd: () => TI,
+      ib: () => AI.K,
+      id: () => WI,
+      jc: () => fL,
+      je: () => NI,
+      k: () => AL,
+      ke: () => MI,
+      lc: () => zI,
+      ld: () => AI.oc,
+      mb: () => AI.M,
+      me: () => fI,
+      n: () => JI,
+      nb: () => yI,
+      ob: () => pI,
+      oc: () => vL,
+      pc: () => XI.k,
+      pd: () => AI.sc,
+      q: () => AI.i,
+      qd: () => AI.zc,
+      qe: () => jI,
+      r: () => AI.k,
+      rb: () => AI.P,
+      se: () => pL,
+      tb: () => AI.R,
+      tc: () => hI,
+      u: () => cI,
+      uc: () => aL,
+      ud: () => aI,
+      vc: () => AI.qb,
+      ve: () => vI,
+      xb: () => EI,
+      xc: () => AI.rb,
+      y: () => yL,
+      yc: () => AI.vb,
+      yd: () => BI
     });
-    var EF = yF(7760),
-      VF = yF(4195);
-    const UF = Math.round(1e3 / EF.oc),
-      ZF = 4,
-      pF = 2;
+    var AI = eI(7679),
+      XI = eI(4100);
+    const aI = Math.round(1e3 / AI.zc),
+      KI = 4,
+      SI = 2;
 
-    function uF() {
-      return crypto.getRandomValues(new Uint32Array(pF))
+    function fI() {
+      return crypto.getRandomValues(new Uint32Array(SI))
     }
-    const HF = {
+    const GI = {
         Ok: 0,
         Errors: 1,
         Fatal: 2
       },
-      NF = 16,
-      rF = {
+      uI = 16,
+      yI = {
         Draws: 1,
         NetAll: 2,
         StopForSends: 4
       },
-      AF = 3,
-      CF = {
+      TI = 3,
+      HI = {
         ShowFog: 1,
         Lighting: 2,
         ChunkFade: 4,
@@ -766,17 +766,17 @@ export const modules = {
         CellLightUnlit: 16
       };
 
-    function JF(FF) {
-      return (FF.nametagsHidden ? RF.NametagsHidden : 0) | (FF.crouchToggle ? RF.CrouchToggle : 0) | (FF.bhopDisabled ? RF.BhopDisabled : 0) | (FF.disableBobbing ? RF.DisableBobbing : 0) | (FF.ezTowering ? RF.EzTowering | RF.EzTowerJump : 0) | (FF.ezBridging ? RF.EzBridging : 0) | (FF.showChunkBorders ? RF.ShowChunkBorders : 0) | (FF.touchWalk ? RF.TouchWalk : 0) | (FF.edgeGuard ? RF.EdgeGuard : 0) | (FF.plainOthers ? RF.PlainOthers : 0)
+    function vI(II) {
+      return (II.nametagsHidden ? wI.NametagsHidden : 0) | (II.crouchToggle ? wI.CrouchToggle : 0) | (II.bhopDisabled ? wI.BhopDisabled : 0) | (II.disableBobbing ? wI.DisableBobbing : 0) | (II.ezTowering ? wI.EzTowering | wI.EzTowerJump : 0) | (II.ezBridging ? wI.EzBridging : 0) | (II.showChunkBorders ? wI.ShowChunkBorders : 0) | (II.touchWalk ? wI.TouchWalk : 0) | (II.edgeGuard ? wI.EdgeGuard : 0) | (II.plainOthers ? wI.PlainOthers : 0)
     }
-    const GF = {
+    const cI = {
         Flags: 0,
         PhysicsVersion: 1,
         InbuiltOverwritten: 2,
         AltComplete: 3,
         ProbeUsedProp: 4
       },
-      eF = {
+      JI = {
         Ready: 1,
         SendFnReplaced: 2,
         Butto: 4,
@@ -784,7 +784,7 @@ export const modules = {
         CheckFuncHit: 128,
         OriginStackHit: 256
       },
-      bF = {
+      BI = {
         None: 0,
         Untrusted: 2,
         FewProperties: 3,
@@ -793,7 +793,7 @@ export const modules = {
         En: 6,
         Fr: 7
       },
-      vF = {
+      hI = {
         StackCheck: 0,
         ConfirmMesh: 1,
         IndexPassReplaced: 2,
@@ -802,25 +802,25 @@ export const modules = {
         Held: 6,
         PlayerKilledSubs: 7
       },
-      QF = 5,
-      MF = 4294967295;
+      pI = 5,
+      zI = 4294967295;
 
-    function wF(FF) {
-      const LF = {
+    function dI(II) {
+      const LI = {
         off: 0,
-        lit: CF.CellLight,
-        all: CF.CellLight | CF.CellLightUnlit
-      } [FF.cellLight];
-      return (FF.showFog ? CF.ShowFog : 0) | (FF.lighting ? CF.Lighting : 0) | (FF.chunkFade ? CF.ChunkFade : 0) | LF
+        lit: HI.CellLight,
+        all: HI.CellLight | HI.CellLightUnlit
+      } [II.cellLight];
+      return (II.showFog ? HI.ShowFog : 0) | (II.lighting ? HI.Lighting : 0) | (II.chunkFade ? HI.ChunkFade : 0) | LI
     }
-    const aF = {
+    const CI = {
         ResetFirst: 1,
         AdStart: 2,
         PreventMovement: 4,
         AdEnd: 8,
         PayloadMaxBytes: 1 << 20
       },
-      RF = {
+      wI = {
         NametagsHidden: 1,
         CrouchToggle: 2,
         BhopDisabled: 4,
@@ -835,50 +835,50 @@ export const modules = {
         PlainOthers: 2048,
         All: 4095
       },
-      qF = {
+      mI = {
         Release: 1,
         KeepTouches: 2
       },
-      gF = {
+      UI = {
         Point: 1,
         Stamped: 2
       },
-      fF = {
+      sI = {
         Add: 1,
         Clear: 2
       },
-      tF = 1,
-      XF = 8,
-      kF = 16777215,
-      PF = 4,
-      nF = {
+      WI = 1,
+      FI = 8,
+      lI = 16777215,
+      nI = 4,
+      DI = {
         Resume: 1
       },
-      IF = {
+      OI = {
         Held: 1
       };
 
-    function DF(FF, LF) {
-      return (FF | LF << 8) >>> 0
+    function MI(II, LI) {
+      return (II | LI << 8) >>> 0
     }
 
-    function WF(FF) {
-      return 255 & FF
+    function NI(II) {
+      return 255 & II
     }
 
-    function KF(FF) {
-      return FF >>> 8
+    function ZI(II) {
+      return II >>> 8
     }
 
-    function cF(FF) {
-      return FF + 3 & -4
+    function jI(II) {
+      return II + 3 & -4
     }
-    const mF = 16777216,
-      hF = 20;
-    const zF = 8,
-      BF = 8,
-      oF = 16777216,
-      sF = {
+    const QI = 16777216,
+      iI = 20;
+    const VI = 8,
+      EI = 8,
+      xI = 16777216,
+      YI = {
         JobResult: 1,
         WorkerStarted: 2,
         WorkerLost: 3,
@@ -886,19 +886,19 @@ export const modules = {
         WorldgenStarted: 5,
         WorldgenLost: 6
       },
-      SF = {
+      rI = {
         Ok: 0,
         Refused: 1,
         Trapped: 2,
         NotHeld: 3,
         HeapRefused: 4
       },
-      lF = 16,
-      OF = {
+      RI = 16,
+      qI = {
         Lost: 0,
         Gone: 1
       },
-      jF = {
+      tI = {
         Init: 1,
         Mesh: 2,
         WorldgenSeed: 3,
@@ -906,18 +906,18 @@ export const modules = {
         Retire: 5
       };
 
-    function YF(FF) {
-      return FF === jF.WorldgenSeed || FF === jF.Generate
+    function gI(II) {
+      return II === tI.WorldgenSeed || II === tI.Generate
     }
-    const xF = 4,
-      TF = 99,
-      iF = {
+    const PI = 4,
+      bI = 99,
+      kI = {
         PAIRS_MAX: 16,
         FIXED_WORDS: 2,
         PAIR_WORDS: 2,
         WORDS_MAX: 34
       },
-      dF = {
+      oI = {
         BYTES: 12,
         WEBGPU: 1,
         GL: 2,
@@ -926,7 +926,7 @@ export const modules = {
         PIPELINE_FAILED: 1,
         RESTORE_LOST: 2
       },
-      FL = {
+      IL = {
         FRAMES: 65535,
         RESTORE_UNHELD: 65536,
         LINKS_RUNNING: 1 << 17,
@@ -944,45 +944,45 @@ export const modules = {
         REPLACED: 3,
         DROPPED: 4
       },
-      yL = 12,
-      EL = 16,
-      VL = 4,
-      UL = 12,
-      ZL = {
+      eL = 12,
+      AL = 16,
+      XL = 4,
+      aL = 12,
+      KL = {
         SessionBased: 1,
         ReplayOffer: 2
       },
-      pL = 4,
-      uL = 8,
-      HL = 8,
-      NL = {
+      SL = 4,
+      fL = 8,
+      GL = 8,
+      uL = {
         HEAD_BYTES: 28,
         UPDATE: 1,
         REMOVE: 2
       },
-      rL = {
+      yL = {
         Crit: 1,
         HitSelf: 2
       },
-      AL = {
+      TL = {
         KbParticles: 1,
         Crit: 2,
         Watched: 4
       },
-      CL = {
+      HL = {
         BYTES: 16,
         STRING_TYPE_BYTES: 24,
         STRING_TYPE: 65535,
         ERROR: 65534
       },
-      JL = {
+      vL = {
         None: 0,
         Bytes: 1,
         Msgpack: 2,
         MsgpackBin: 3
       },
-      GL = 12,
-      eL = {
+      cL = 12,
+      JL = {
         Activated: 1,
         Error: 2,
         Left: 3,
@@ -991,56 +991,56 @@ export const modules = {
         Resumed: 6,
         ResumeRefused: 7
       },
-      bL = 67108864;
+      BL = 67108864;
 
-    function vL(FF) {
-      for (const [LF, yF] of Object.entries(EF.w))
-        if (yF === FF) return LF;
-      return `Unknown${FF}`
+    function hL(II) {
+      for (const [LI, eI] of Object.entries(AI.v))
+        if (eI === II) return LI;
+      return `Unknown${II}`
     }
 
-    function QL(FF) {
+    function pL(II) {
       return {
-        status: FF[EF.M.Status],
-        lastError: FF[EF.M.LastError],
-        lastErrorDetail: FF[EF.M.LastErrorDetail],
-        errorCount: FF[EF.M.ErrorCount],
-        frameIndex: FF[EF.M.FrameIndex],
-        tickIndex: FF[EF.M.TickIndex],
-        renderPending: FF[EF.M.RenderPending],
-        firstView: FF[EF.M.FirstView],
-        chunksCancelled: FF[EF.M.ChunksCancelled]
+        status: II[AI.R.Status],
+        lastError: II[AI.R.LastError],
+        lastErrorDetail: II[AI.R.LastErrorDetail],
+        errorCount: II[AI.R.ErrorCount],
+        frameIndex: II[AI.R.FrameIndex],
+        tickIndex: II[AI.R.TickIndex],
+        renderPending: II[AI.R.RenderPending],
+        firstView: II[AI.R.FirstView],
+        chunksCancelled: II[AI.R.ChunksCancelled]
       }
     }
   },
-  7747: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => ZF,
-      e: () => UF,
-      i: () => VF
+  7667: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => KI,
+      c: () => aI,
+      f: () => XI
     });
-    var EF = yF(7751);
+    var AI = eI(7670);
 
-    function VF(FF) {
-      return "none" !== FF
+    function XI(II) {
+      return "none" !== II
     }
 
-    function UF(FF, LF) {
-      if (!FF) return "none";
-      switch (LF) {
-        case EF.rb.Drawn:
+    function aI(II, LI) {
+      if (!II) return "none";
+      switch (LI) {
+        case AI.mb.Drawn:
           return "drawn";
-        case EF.rb.Paced:
+        case AI.mb.Paced:
           return "paced";
         default:
           return "skipped"
       }
     }
 
-    function ZF(FF) {
-      return "drawn" === FF
+    function KI(II) {
+      return "drawn" === II
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

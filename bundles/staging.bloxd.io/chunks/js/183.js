@@ -1,703 +1,703 @@
 export const id = 183;
 export const ids = [183];
 export const modules = {
-  10041: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      default: () => kF
+  9865: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      default: () => lI
     });
-    var EF = yF(70),
-      VF = yF(2014),
-      UF = yF(725),
-      ZF = yF(2639),
-      pF = yF(1309),
-      uF = yF(7540),
-      HF = yF(1469),
-      NF = yF(1824),
-      rF = yF(1945),
-      AF = yF(2001),
-      CF = yF(1936),
-      JF = yF(7023),
-      GF = yF(1374),
-      eF = yF(1302),
-      bF = yF.n(eF),
-      vF = yF(1563),
-      QF = yF(1546),
-      MF = yF(2920),
-      wF = yF(10045),
-      aF = yF(1343);
-    const RF = {
+    var AI = eI(73),
+      XI = eI(1929),
+      aI = eI(748),
+      KI = eI(2532),
+      SI = eI(1315),
+      fI = eI(7421),
+      GI = eI(1438),
+      uI = eI(1771),
+      yI = eI(1864),
+      TI = eI(1921),
+      HI = eI(1853),
+      vI = eI(6855),
+      cI = eI(1367),
+      JI = eI(1309),
+      BI = eI.n(JI),
+      hI = eI(1543),
+      pI = eI(1533),
+      zI = eI(2843),
+      dI = eI(9871),
+      CI = eI(1336);
+    const wI = {
         played: "friendsFeed:filterPlayed",
         achievements: "friendsFeed:filterAchievements",
         published: "friendsFeed:filterPublished",
         streakMilestone: "friendsFeed:filterStreakMilestone",
         streakLost: "friendsFeed:filterStreakLost"
       },
-      qF = Object.keys(RF);
+      mI = Object.keys(wI);
 
-    function gF(FF) {
+    function UI(II) {
       let {
-        hidden: LF,
-        setHidden: yF
-      } = FF;
+        hidden: LI,
+        setHidden: eI
+      } = II;
       const {
-        t: VF
-      } = (0, HF.H)(), [UF, ZF] = (0, EF.useState)(!1), pF = (0, EF.useRef)(null), uF = (0, EF.useRef)(null), rF = (0, EF.useCallback)((() => {
-        ZF(!1)
+        t: XI
+      } = (0, GI.C)(), [aI, KI] = (0, AI.useState)(!1), SI = (0, AI.useRef)(null), fI = (0, AI.useRef)(null), yI = (0, AI.useCallback)((() => {
+        KI(!1)
       }), []);
-      (0, MF.e)(pF, rF), (0, vF.p)("popup", uF, rF, UF), (0, EF.useEffect)((() => {
-        if (!UF) return;
-        const FF = FF => {
-          "Escape" === FF.key && (FF.stopPropagation(), rF())
+      (0, zI.b)(SI, yI), (0, hI.p)("popup", fI, yI, aI), (0, AI.useEffect)((() => {
+        if (!aI) return;
+        const II = II => {
+          "Escape" === II.key && (II.stopPropagation(), yI())
         };
-        return window.addEventListener("keydown", FF, !0), () => {
-          window.removeEventListener("keydown", FF, !0)
+        return window.addEventListener("keydown", II, !0), () => {
+          window.removeEventListener("keydown", II, !0)
         }
-      }), [UF, rF]);
-      return (0, aF.jsxs)("div", {
-        ref: pF,
+      }), [aI, yI]);
+      return (0, CI.jsxs)("div", {
+        ref: SI,
         className: "FriendsFeedFilter",
-        onClick: FF => {
-          FF.target === FF.currentTarget && ZF(!UF)
+        onClick: II => {
+          II.target === II.currentTarget && KI(!aI)
         },
-        children: [(0, aF.jsxs)(CF.d, {
+        children: [(0, CI.jsxs)(HI.f, {
           className: "FriendsFeedFilterButton",
-          ariaExpanded: UF,
+          ariaExpanded: aI,
           onClick: () => {
-            ZF(!UF)
+            KI(!aI)
           },
-          children: [VF("friendsFeed:filter"), (0, aF.jsx)(NF.b, {
-            name: UF ? "caret-up" : "caret-down",
+          children: [XI("friendsFeed:filter"), (0, CI.jsx)(uI.d, {
+            name: aI ? "caret-up" : "caret-down",
             className: "FriendsFeedFilterCaret"
           })]
-        }), UF && (0, aF.jsx)(QF.d, {
+        }), aI && (0, CI.jsx)(pI.b, {
           level: 3,
           surface: "raised",
-          ref: uF,
+          ref: fI,
           className: "FriendsFeedFilterMenu",
-          children: qF.map((FF => (0, aF.jsxs)("label", {
+          children: mI.map((II => (0, CI.jsxs)("label", {
             className: "FriendsFeedFilterEntry",
             "data-pad-focusable": !0,
-            children: [(0, aF.jsxs)("span", {
-              className: bF()("FriendsFeedFilterTick", !LF.has(FF) && "FriendsFeedFilterTickChecked"),
-              children: [(0, aF.jsx)("input", {
+            children: [(0, CI.jsxs)("span", {
+              className: BI()("FriendsFeedFilterTick", !LI.has(II) && "FriendsFeedFilterTickChecked"),
+              children: [(0, CI.jsx)("input", {
                 type: "checkbox",
-                checked: !LF.has(FF),
+                checked: !LI.has(II),
                 onChange: () => {
-                  (FF => {
-                    const EF = new Set(LF);
-                    EF.has(FF) ? EF.delete(FF) : EF.add(FF), yF(EF)
-                  })(FF)
+                  (II => {
+                    const AI = new Set(LI);
+                    AI.has(II) ? AI.delete(II) : AI.add(II), eI(AI)
+                  })(II)
                 }
-              }), (0, aF.jsx)(NF.b, {
+              }), (0, CI.jsx)(uI.d, {
                 name: "check",
                 className: "FriendsFeedFilterTickMark"
               })]
-            }), (0, aF.jsx)("span", {
-              className: `FriendsFeedFilterKind FriendsFeedFilterKind-${FF}`,
-              children: (0, aF.jsx)(NF.b, {
-                name: wF.f[FF]
+            }), (0, CI.jsx)("span", {
+              className: `FriendsFeedFilterKind FriendsFeedFilterKind-${II}`,
+              children: (0, CI.jsx)(uI.d, {
+                name: dI.h[II]
               })
-            }), (0, aF.jsx)("span", {
+            }), (0, CI.jsx)("span", {
               className: "FriendsFeedFilterName",
-              children: VF(RF[FF])
+              children: XI(wI[II])
             })]
-          }, FF)))
+          }, II)))
         })]
       })
     }
-    var fF = yF(10058);
-    const tF = new Set,
-      XF = (0, EF.lazy)((() => (0, fF.e)().then((FF => ({
-        default: FF.FriendsFeedList
+    var sI = eI(9880);
+    const WI = new Set,
+      FI = (0, AI.lazy)((() => (0, sI.d)().then((II => ({
+        default: II.FriendsFeedList
       })))));
 
-    function kF() {
+    function lI() {
       const {
-        t: FF
-      } = (0, HF.H)(), LF = (0, AF.useNavigatePreserveSearch)(), yF = (0, VF.l)(), {
-        userContext: eF,
-        isUserContextUpdating: bF
-      } = (0, GF.e)(), {
-        feed: vF,
-        answer: QF,
-        refetch: MF
-      } = (0, fF.k)(eF, bF ? null : fF.i), [wF, RF] = (0, EF.useState)(tF);
-      (0, EF.useEffect)((() => {
-        ZF.gameBridge.send("leaveGame", {
+        t: II
+      } = (0, GI.C)(), LI = (0, TI.useNavigatePreserveSearch)(), eI = (0, XI.r)(), {
+        userContext: JI,
+        isUserContextUpdating: BI
+      } = (0, cI.d)(), {
+        feed: hI,
+        answer: pI,
+        refetch: zI
+      } = (0, sI.h)(JI, BI ? null : sI.f), [dI, wI] = (0, AI.useState)(WI);
+      (0, AI.useEffect)((() => {
+        KI.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), pF.e.close({
+        }), SI.h.close({
           gameState: "landingPage"
         })
-      }), [yF.key]);
-      const qF = (0, UF.g)({
-          name: eF.getPlayerName()
+      }), [eI.key]);
+      const mI = (0, aI.h)({
+          name: JI.getPlayerName()
         }),
-        XF = () => {
-          const FF = (0, AF.getPreviousLocation)();
-          bF ? (0, AF.navigateToHomePage)() : null === FF || FF.startsWith("/play") ? LF(qF) : LF(-1)
+        FI = () => {
+          const II = (0, TI.getPreviousLocation)();
+          BI ? (0, TI.navigateToHomePage)() : null === II || II.startsWith("/play") ? LI(mI) : LI(-1)
         };
-      (0, JF.b)(XF);
-      const kF = "answered" === QF && (null === vF || 0 === vF.entries.length);
-      return (0, EF.useEffect)((() => {
-        kF && LF(qF, {
+      (0, vI.e)(FI);
+      const lI = "answered" === pI && (null === hI || 0 === hI.entries.length);
+      return (0, AI.useEffect)((() => {
+        lI && LI(mI, {
           replace: !0
         })
-      }), [kF, LF, qF]), (0, aF.jsxs)("div", {
+      }), [lI, LI, mI]), (0, CI.jsxs)("div", {
         className: "FriendsFeedPage",
-        children: [(0, aF.jsx)("div", {
+        children: [(0, CI.jsx)("div", {
           className: "FriendsFeedPageBackground",
-          children: (0, aF.jsx)("div", {
+          children: (0, CI.jsx)("div", {
             className: "FriendsFeedPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${uF})`
+              backgroundImage: `url(${fI})`
             }
           })
-        }), (0, aF.jsx)("div", {
+        }), (0, CI.jsx)("div", {
           className: "FriendsFeedPageHeader",
-          children: (0, aF.jsx)(CF.c, {
-            onClick: XF,
-            children: FF("general:back")
+          children: (0, CI.jsx)(HI.e, {
+            onClick: FI,
+            children: II("general:back")
           })
-        }), (0, aF.jsxs)("div", {
+        }), (0, CI.jsxs)("div", {
           className: "FriendsFeedPageBody",
-          children: [(0, aF.jsxs)("div", {
+          children: [(0, CI.jsxs)("div", {
             className: "FriendsFeedPageTitleRow",
-            children: [(0, aF.jsx)("h1", {
+            children: [(0, CI.jsx)("h1", {
               className: "FriendsFeedPageTitle FullyFancyText",
-              children: FF("friendsFeed:title")
-            }), vF && vF.entries.length > 0 && (0, aF.jsx)(gF, {
-              hidden: wF,
-              setHidden: RF
+              children: II("friendsFeed:title")
+            }), hI && hI.entries.length > 0 && (0, CI.jsx)(UI, {
+              hidden: dI,
+              setHidden: wI
             })]
-          }), "failed" === QF && (0, aF.jsxs)("div", {
+          }), "failed" === pI && (0, CI.jsxs)("div", {
             className: "FriendsFeedPageMessage",
-            children: [(0, aF.jsx)(NF.b, {
+            children: [(0, CI.jsx)(uI.d, {
               name: "face-dizzy"
-            }), (0, aF.jsx)("div", {
-              children: FF("friendsFeed:loadFailed")
-            }), (0, aF.jsx)(CF.d, {
+            }), (0, CI.jsx)("div", {
+              children: II("friendsFeed:loadFailed")
+            }), (0, CI.jsx)(HI.f, {
               onClick: () => {
-                MF()
+                zI()
               },
-              children: FF("general:tryAgain")
+              children: II("general:tryAgain")
             })]
-          }), "waiting" === QF && (0, aF.jsx)("div", {
+          }), "waiting" === pI && (0, CI.jsx)("div", {
             className: "FriendsFeedPageMessage",
-            children: (0, aF.jsx)(rF.c, {})
-          }), vF && vF.entries.length > 0 && (0, aF.jsx)(PF, {
-            feed: vF,
-            hiddenKinds: wF
+            children: (0, CI.jsx)(yI.e, {})
+          }), hI && hI.entries.length > 0 && (0, CI.jsx)(nI, {
+            feed: hI,
+            hiddenKinds: dI
           })]
         })]
       })
     }
 
-    function PF(FF) {
+    function nI(II) {
       let {
-        feed: LF,
-        hiddenKinds: yF
-      } = FF;
+        feed: LI,
+        hiddenKinds: eI
+      } = II;
       const {
-        t: VF
-      } = (0, HF.H)(), UF = (0, EF.useMemo)((() => (0, wF.o)(LF.entries)), [LF]), ZF = (0, EF.useMemo)((() => UF.filter((FF => !yF.has(FF.ffKind)))), [UF, yF]);
-      return 0 === ZF.length ? (0, aF.jsx)("div", {
+        t: XI
+      } = (0, GI.C)(), aI = (0, AI.useMemo)((() => (0, dI.q)(LI.entries)), [LI]), KI = (0, AI.useMemo)((() => aI.filter((II => !eI.has(II.ffKind)))), [aI, eI]);
+      return 0 === KI.length ? (0, CI.jsx)("div", {
         className: "FriendsFeedPageFilteredEmpty",
-        children: VF("friendsFeed:filteredEmpty")
-      }) : (0, aF.jsx)(EF.Suspense, {
-        fallback: (0, aF.jsx)(rF.c, {}),
-        children: (0, aF.jsx)(XF, {
-          feed: LF,
-          entries: ZF,
+        children: XI("friendsFeed:filteredEmpty")
+      }) : (0, CI.jsx)(AI.Suspense, {
+        fallback: (0, CI.jsx)(yI.e, {}),
+        children: (0, CI.jsx)(FI, {
+          feed: LI,
+          entries: KI,
           expanded: !0
         })
       })
     }
   },
-  10045: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => ZF,
-      f: () => UF,
-      g: () => MF,
-      h: () => uF,
-      i: () => pF,
-      k: () => QF,
-      o: () => vF,
-      s: () => AF
+  9871: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI,
+      h: () => aI,
+      i: () => zI,
+      k: () => fI,
+      m: () => SI,
+      n: () => pI,
+      q: () => hI,
+      s: () => TI
     });
-    var EF = yF(10051),
-      VF = yF(439);
-    const UF = {
+    var AI = eI(9876),
+      XI = eI(441);
+    const aI = {
         published: "hammer",
         achievements: "trophy",
         played: "gamepad",
         streakMilestone: "fire",
         streakLost: "heart-crack"
       },
-      ZF = 3;
+      KI = 3;
 
-    function pF(FF, LF, yF, EF) {
-      const VF = yF ? FF : FF.slice(0, EF);
+    function SI(II, LI, eI, AI) {
+      const XI = eI ? II : II.slice(0, AI);
       return {
-        listed: VF,
-        more: Math.max(0, LF - VF.length),
-        canOpen: VF.length < FF.length
+        listed: XI,
+        more: Math.max(0, LI - XI.length),
+        canOpen: XI.length < II.length
       }
     }
 
-    function uF(FF, LF, yF, EF) {
-      switch (LF.ffKind) {
+    function fI(II, LI, eI, AI) {
+      switch (LI.ffKind) {
         case "published": {
-          const FF = EF.customGamePath({
-            schematicId: LF.ffSchematicId,
-            urlId: LF.ffGameUrlId,
-            name: LF.ffGameName
+          const II = AI.customGamePath({
+            schematicId: LI.ffSchematicId,
+            urlId: LI.ffGameUrlId,
+            name: LI.ffGameName
           });
           return {
             key: "friendsFeed:published",
             values: {},
             game: {
-              name: LF.ffGameName,
-              path: FF
+              name: LI.ffGameName,
+              path: II
             }
           }
         }
         case "achievements": {
-          const FF = LF.ffKeys.map(EF.achievementTitle).find((FF => null !== FF));
-          if (FF) {
-            const yF = LF.ffCount - 1;
-            return yF > 0 ? {
+          const II = LI.ffKeys.map(AI.achievementTitle).find((II => null !== II));
+          if (II) {
+            const eI = LI.ffCount - 1;
+            return eI > 0 ? {
               key: "friendsFeed:achievementAndMore",
               values: {
-                achievement: FF,
-                count: yF
+                achievement: II,
+                count: eI
               },
               game: null
             } : {
               key: "friendsFeed:achievement",
               values: {
-                achievement: FF
+                achievement: II
               },
               game: null
             }
           }
-          return 1 === LF.ffCount ? {
+          return 1 === LI.ffCount ? {
             key: "friendsFeed:achievementsOne",
             values: {},
             game: null
           } : {
             key: "friendsFeed:achievementsMany",
             values: {
-              count: LF.ffCount
+              count: LI.ffCount
             },
             game: null
           }
         }
         case "played": {
-          var VF;
-          const yF = function(FF) {
-            const LF = [];
-            for (const yF of FF) {
-              const FF = null === yF.game.path ? LF.find((FF => null === FF.game.path && FF.game.name === yF.game.name)) : void 0;
-              FF ? FF.minutes = null === FF.minutes || null === yF.minutes ? null : FF.minutes + yF.minutes : LF.push({
-                ...yF
+          var XI;
+          const eI = function(II) {
+            const LI = [];
+            for (const eI of II) {
+              const II = null === eI.game.path ? LI.find((II => null === II.game.path && II.game.name === eI.game.name)) : void 0;
+              II ? II.minutes = null === II.minutes || null === eI.minutes ? null : II.minutes + eI.minutes : LI.push({
+                ...eI
               })
             }
-            return LF.sort(((FF, LF) => {
-              var yF, EF;
-              return (null !== (yF = LF.minutes) && void 0 !== yF ? yF : -1) - (null !== (EF = FF.minutes) && void 0 !== EF ? EF : -1)
+            return LI.sort(((II, LI) => {
+              var eI, AI;
+              return (null !== (eI = LI.minutes) && void 0 !== eI ? eI : -1) - (null !== (AI = II.minutes) && void 0 !== AI ? AI : -1)
             }))
-          }((null !== (VF = LF.ffPlays) && void 0 !== VF ? VF : [LF]).map((LF => ({
-            game: HF(FF, LF, EF),
-            minutes: LF.ffMinutes
+          }((null !== (XI = LI.ffPlays) && void 0 !== XI ? XI : [LI]).map((LI => ({
+            game: GI(II, LI, AI),
+            minutes: LI.ffMinutes
           }))));
-          if (yF.length >= 2) {
-            const FF = yF.map((FF => {
+          if (eI.length >= 2) {
+            const II = eI.map((II => {
               let {
-                game: LF,
-                minutes: yF
-              } = FF;
+                game: LI,
+                minutes: eI
+              } = II;
               return {
-                game: LF,
-                time: null === yF ? null : EF.formatMinutes(yF)
+                game: LI,
+                time: null === eI ? null : AI.formatMinutes(eI)
               }
             }));
             return {
               key: "friendsFeed:playedGames",
               values: {},
               game: null,
-              games: FF
+              games: II
             }
           }
           const {
-            game: UF,
-            minutes: ZF
-          } = yF[0];
-          return null === ZF ? {
+            game: aI,
+            minutes: KI
+          } = eI[0];
+          return null === KI ? {
             key: "friendsFeed:played",
             values: {},
-            game: UF
+            game: aI
           } : {
             key: "friendsFeed:playedFor",
             values: {
-              time: EF.formatMinutes(ZF)
+              time: AI.formatMinutes(KI)
             },
-            game: UF
+            game: aI
           }
         }
         case "streakMilestone":
           return {
             key: "friendsFeed:streakMilestone", values: {
-              count: LF.ffDays
+              count: LI.ffDays
             }, game: null
           };
         case "streakLost":
           return {
-            key: yF ? "friendsFeed:streakLostYou" : "friendsFeed:streakLost", values: {
-              count: LF.ffDays
+            key: eI ? "friendsFeed:streakLostYou" : "friendsFeed:streakLost", values: {
+              count: LI.ffDays
             }, game: null
           }
       }
     }
 
-    function HF(FF, LF, yF) {
-      const EF = LF.ffPlayed;
-      var VF;
-      return "ffGame" in EF ? null !== (VF = yF.bloxdGame(EF.ffGame)) && void 0 !== VF ? VF : {
-        name: FF("friendsFeed:aGame"),
+    function GI(II, LI, eI) {
+      const AI = LI.ffPlayed;
+      var XI;
+      return "ffGame" in AI ? null !== (XI = eI.bloxdGame(AI.ffGame)) && void 0 !== XI ? XI : {
+        name: II("friendsFeed:aGame"),
         path: null
-      } : null === EF.ffGameName || null === EF.ffSchematicId ? {
-        name: FF("friendsFeed:aWorld"),
+      } : null === AI.ffGameName || null === AI.ffSchematicId ? {
+        name: II("friendsFeed:aWorld"),
         path: null
       } : {
-        name: EF.ffGameName,
-        path: yF.customGamePath({
-          schematicId: EF.ffSchematicId,
-          urlId: EF.ffGameUrlId,
-          name: EF.ffGameName
+        name: AI.ffGameName,
+        path: eI.customGamePath({
+          schematicId: AI.ffSchematicId,
+          urlId: AI.ffGameUrlId,
+          name: AI.ffGameName
         })
       }
     }
-    const NF = "\0";
+    const uI = "\0";
 
-    function rF(FF) {
-      return FF.split(NF).map(((FF, LF) => LF % 2 === 1 ? {
-        ffSlotName: FF
+    function yI(II) {
+      return II.split(uI).map(((II, LI) => LI % 2 === 1 ? {
+        ffSlotName: II
       } : {
-        ffText: FF
+        ffText: II
       }))
     }
 
-    function AF(FF, LF) {
-      return rF(FF(LF.key, {
-        ...LF.values,
-        player: `${NF}player${NF}`,
-        game: `${NF}game${NF}`,
-        games: `${NF}games${NF}`,
-        more: `${NF}more${NF}`
-      })).flatMap((yF => {
-        return "ffText" in yF ? [yF] : "games" === yF.ffSlotName ? function(FF, LF) {
-          return LF.flatMap(((LF, yF) => {
-            const EF = 0 === yF ? [] : [{
-              ffText: FF("friendsFeed:listSeparator")
+    function TI(II, LI) {
+      return yI(II(LI.key, {
+        ...LI.values,
+        player: `${uI}player${uI}`,
+        game: `${uI}game${uI}`,
+        games: `${uI}games${uI}`,
+        more: `${uI}more${uI}`
+      })).flatMap((eI => {
+        return "ffText" in eI ? [eI] : "games" === eI.ffSlotName ? function(II, LI) {
+          return LI.flatMap(((LI, eI) => {
+            const AI = 0 === eI ? [] : [{
+              ffText: II("friendsFeed:listSeparator")
             }];
-            if (null === LF.time) return [...EF, {
-              ffGame: LF.game
+            if (null === LI.time) return [...AI, {
+              ffGame: LI.game
             }];
-            const VF = rF(FF("friendsFeed:gameFor", {
-              game: `${NF}game${NF}`,
-              time: LF.time
-            })).map((FF => "ffText" in FF ? FF : {
-              ffGame: LF.game
+            const XI = yI(II("friendsFeed:gameFor", {
+              game: `${uI}game${uI}`,
+              time: LI.time
+            })).map((II => "ffText" in II ? II : {
+              ffGame: LI.game
             }));
-            return [...EF, ...VF]
+            return [...AI, ...XI]
           }))
-        }(FF, null !== (EF = LF.games) && void 0 !== EF ? EF : []) : [{
-          ffSlot: yF.ffSlotName
+        }(II, null !== (AI = LI.games) && void 0 !== AI ? AI : []) : [{
+          ffSlot: eI.ffSlotName
         }];
-        var EF
-      })).filter((FF => !("ffText" in FF) || "" !== FF.ffText))
+        var AI
+      })).filter((II => !("ffText" in II) || "" !== II.ffText))
     }
 
-    function CF(FF) {
-      const LF = new Date(FF);
-      return LF.setHours(0, 0, 0, 0), LF.getTime()
+    function HI(II) {
+      const LI = new Date(II);
+      return LI.setHours(0, 0, 0, 0), LI.getTime()
     }
 
-    function JF(FF) {
-      const LF = FF.ffPlayed;
-      return "ffGame" in LF || null !== LF.ffSchematicId ? "ffGame" in LF ? `g${LF.ffGame}` : `c${LF.ffSchematicId}` : null
+    function vI(II) {
+      const LI = II.ffPlayed;
+      return "ffGame" in LI || null !== LI.ffSchematicId ? "ffGame" in LI ? `g${LI.ffGame}` : `c${LI.ffSchematicId}` : null
     }
 
-    function GF(FF) {
-      switch (FF.ffKind) {
+    function cI(II) {
+      switch (II.ffKind) {
         case "played":
-          return `${FF.ffPlayer}|played|${CF(FF.ffAt)}`;
+          return `${II.ffPlayer}|played|${HI(II.ffAt)}`;
         case "achievements":
-          return `${FF.ffPlayer}|achievements|${CF(FF.ffAt)}`;
+          return `${II.ffPlayer}|achievements|${HI(II.ffAt)}`;
         default:
           return null
       }
     }
 
-    function eF(FF, LF) {
-      var yF, EF;
-      return (null !== (yF = LF.ffMinutes) && void 0 !== yF ? yF : -1) - (null !== (EF = FF.ffMinutes) && void 0 !== EF ? EF : -1) || LF.ffAt - FF.ffAt
+    function JI(II, LI) {
+      var eI, AI;
+      return (null !== (eI = LI.ffMinutes) && void 0 !== eI ? eI : -1) - (null !== (AI = II.ffMinutes) && void 0 !== AI ? AI : -1) || LI.ffAt - II.ffAt
     }
 
-    function bF(FF, LF) {
-      if ("played" === FF.ffKind && "played" === LF.ffKind) {
+    function BI(II, LI) {
+      if ("played" === II.ffKind && "played" === LI.ffKind) {
         const {
-          ffPlays: yF,
-          ...EF
-        } = FF, VF = function(FF, LF) {
-          const yF = JF(LF),
-            EF = null === yF ? -1 : FF.findIndex((FF => JF(FF) === yF));
-          if (-1 === EF) return [...FF, LF];
-          const VF = FF[EF],
-            UF = null === VF.ffMinutes || null === LF.ffMinutes ? null : VF.ffMinutes + LF.ffMinutes;
-          return FF.map(((FF, yF) => yF === EF ? {
-            ...VF,
-            ffAt: Math.max(VF.ffAt, LF.ffAt),
-            ffMinutes: UF
-          } : FF))
-        }(null !== yF && void 0 !== yF ? yF : [EF], LF), UF = Math.max(FF.ffAt, LF.ffAt);
-        if (1 === VF.length) return {
-          ...VF[0],
-          ffAt: UF
+          ffPlays: eI,
+          ...AI
+        } = II, XI = function(II, LI) {
+          const eI = vI(LI),
+            AI = null === eI ? -1 : II.findIndex((II => vI(II) === eI));
+          if (-1 === AI) return [...II, LI];
+          const XI = II[AI],
+            aI = null === XI.ffMinutes || null === LI.ffMinutes ? null : XI.ffMinutes + LI.ffMinutes;
+          return II.map(((II, eI) => eI === AI ? {
+            ...XI,
+            ffAt: Math.max(XI.ffAt, LI.ffAt),
+            ffMinutes: aI
+          } : II))
+        }(null !== eI && void 0 !== eI ? eI : [AI], LI), aI = Math.max(II.ffAt, LI.ffAt);
+        if (1 === XI.length) return {
+          ...XI[0],
+          ffAt: aI
         };
-        const ZF = [...VF].sort(eF);
+        const KI = [...XI].sort(JI);
         return {
-          ...ZF[0],
-          ffAt: UF,
-          ffPlays: ZF
+          ...KI[0],
+          ffAt: aI,
+          ffPlays: KI
         }
       }
-      if ("achievements" === FF.ffKind && "achievements" === LF.ffKind) {
-        const yF = Array.from(new Set([...FF.ffKeys, ...LF.ffKeys])).slice(0, EF.d);
+      if ("achievements" === II.ffKind && "achievements" === LI.ffKind) {
+        const eI = Array.from(new Set([...II.ffKeys, ...LI.ffKeys])).slice(0, AI.d);
         return {
-          ...FF,
-          ffAt: Math.max(FF.ffAt, LF.ffAt),
-          ffKeys: yF,
-          ffCount: FF.ffCount + LF.ffCount
+          ...II,
+          ffAt: Math.max(II.ffAt, LI.ffAt),
+          ffKeys: eI,
+          ffCount: II.ffCount + LI.ffCount
         }
       }
-      return FF
+      return II
     }
 
-    function vF(FF) {
-      const LF = [],
-        yF = new Map;
-      for (const EF of function(FF) {
-          return FF.map((FF => {
-            if ("streakMilestone" !== FF.ffKind && "streakLost" !== FF.ffKind || FF.ffAt % VF.e !== VF.e - 1) return FF;
-            const LF = new Date(FF.ffAt),
-              yF = new Date(LF.getUTCFullYear(), LF.getUTCMonth(), LF.getUTCDate(), 12).getTime();
+    function hI(II) {
+      const LI = [],
+        eI = new Map;
+      for (const AI of function(II) {
+          return II.map((II => {
+            if ("streakMilestone" !== II.ffKind && "streakLost" !== II.ffKind || II.ffAt % XI.f !== XI.f - 1) return II;
+            const LI = new Date(II.ffAt),
+              eI = new Date(LI.getUTCFullYear(), LI.getUTCMonth(), LI.getUTCDate(), 12).getTime();
             return {
-              ...FF,
-              ffAt: Math.min(FF.ffAt, yF)
+              ...II,
+              ffAt: Math.min(II.ffAt, eI)
             }
-          })).sort(((FF, LF) => LF.ffAt - FF.ffAt))
-        }(FF)) {
-        const FF = GF(EF),
-          VF = null === FF ? void 0 : yF.get(FF);
-        void 0 === VF ? (null !== FF && yF.set(FF, LF.length), LF.push(EF)) : LF[VF] = bF(LF[VF], EF)
+          })).sort(((II, LI) => LI.ffAt - II.ffAt))
+        }(II)) {
+        const II = cI(AI),
+          XI = null === II ? void 0 : eI.get(II);
+        void 0 === XI ? (null !== II && eI.set(II, LI.length), LI.push(AI)) : LI[XI] = BI(LI[XI], AI)
       }
-      return LF
+      return LI
     }
 
-    function QF(FF) {
-      const LF = [];
-      for (const yF of FF) {
-        const FF = CF(yF.ffAt),
-          EF = LF[LF.length - 1];
-        (null === EF || void 0 === EF ? void 0 : EF.dayStart) === FF ? EF.entries.push(yF) : LF.push({
-          dayStart: FF,
-          entries: [yF]
+    function pI(II) {
+      const LI = [];
+      for (const eI of II) {
+        const II = HI(eI.ffAt),
+          AI = LI[LI.length - 1];
+        (null === AI || void 0 === AI ? void 0 : AI.dayStart) === II ? AI.entries.push(eI) : LI.push({
+          dayStart: II,
+          entries: [eI]
         })
       }
-      return LF
+      return LI
     }
 
-    function MF(FF, LF, yF, EF) {
-      const VF = CF(EF);
-      if (yF >= VF) return FF("friendsFeed:today");
-      const UF = new Date(VF);
-      return UF.setDate(UF.getDate() - 1), yF >= UF.getTime() ? FF("friendsFeed:yesterday") : new Date(yF).toLocaleDateString(LF, {
+    function zI(II, LI, eI, AI) {
+      const XI = HI(AI);
+      if (eI >= XI) return II("friendsFeed:today");
+      const aI = new Date(XI);
+      return aI.setDate(aI.getDate() - 1), eI >= aI.getTime() ? II("friendsFeed:yesterday") : new Date(eI).toLocaleDateString(LI, {
         weekday: "short",
         month: "short",
         day: "numeric"
       })
     }
   },
-  10058: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => ZF,
-      i: () => pF,
-      k: () => HF
+  9880: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI,
+      f: () => SI,
+      h: () => GI
     });
-    var EF = yF(70),
-      VF = yF(1984),
-      UF = yF(10063);
+    var AI = eI(73),
+      XI = eI(1905),
+      aI = eI(9884);
 
-    function ZF() {
-      return yF.e(184).then((() => yF(43979)))
+    function KI() {
+      return eI.e(184).then((() => eI(43807)))
     }
-    const pF = "own";
+    const SI = "own";
 
-    function uF(FF, LF, yF) {
-      return VF.b.setFriendsFeedPrivacy(FF, LF, yF)
+    function fI(II, LI, eI) {
+      return XI.b.setFriendsFeedPrivacy(II, LI, eI)
     }
 
-    function HF(FF, LF) {
-      var yF;
-      const [HF, NF] = (0, EF.useState)(null), [rF, AF] = (0, EF.useState)(null), CF = (0, EF.useRef)({
-        userContext: FF,
-        target: LF
+    function GI(II, LI) {
+      var eI;
+      const [GI, uI] = (0, AI.useState)(null), [yI, TI] = (0, AI.useState)(null), HI = (0, AI.useRef)({
+        userContext: II,
+        target: LI
       });
-      CF.current = {
-        userContext: FF,
-        target: LF
+      HI.current = {
+        userContext: II,
+        target: LI
       };
-      const JF = (0, EF.useRef)(0),
-        GF = (0, EF.useCallback)(((FF, LF) => {
-          const yF = () => CF.current.userContext === FF && CF.current.target === LF;
-          if (!yF()) return Promise.resolve(!1);
-          const EF = ++JF.current;
-          return AF(null), VF.b.getFriendsFeed(FF, LF === pF ? null : LF).then((VF => {
-            if (EF !== JF.current || !yF()) return !1;
-            const UF = null === VF.ffEntries ? null : {
-              entries: VF.ffEntries,
-              players: VF.ffPlayers,
-              isOwn: LF === pF,
-              viewerName: FF.getPlayerName(),
+      const vI = (0, AI.useRef)(0),
+        cI = (0, AI.useCallback)(((II, LI) => {
+          const eI = () => HI.current.userContext === II && HI.current.target === LI;
+          if (!eI()) return Promise.resolve(!1);
+          const AI = ++vI.current;
+          return TI(null), XI.b.getFriendsFeed(II, LI === SI ? null : LI).then((XI => {
+            if (AI !== vI.current || !eI()) return !1;
+            const aI = null === XI.ffEntries ? null : {
+              entries: XI.ffEntries,
+              players: XI.ffPlayers,
+              isOwn: LI === SI,
+              viewerName: II.getPlayerName(),
               fetchedAt: Date.now()
             };
-            return NF({
-              userContext: FF,
-              target: LF,
-              feed: UF,
-              privacy: VF.ffPrivacy
-            }), AF(null), !0
-          }), (VF => (console.error("Failed to get the friends feed", VF), EF === JF.current && yF() && AF({
-            userContext: FF,
-            target: LF
+            return uI({
+              userContext: II,
+              target: LI,
+              feed: aI,
+              privacy: XI.ffPrivacy
+            }), TI(null), !0
+          }), (XI => (console.error("Failed to get the friends feed", XI), AI === vI.current && eI() && TI({
+            userContext: II,
+            target: LI
           }), !1)))
         }), []),
-        eF = (0, EF.useCallback)((() => {
-          JF.current++
+        JI = (0, AI.useCallback)((() => {
+          vI.current++
         }), []),
-        bF = (0, EF.useCallback)((() => null === LF ? Promise.resolve(!1) : GF(FF, LF)), [FF, LF, GF]),
+        BI = (0, AI.useCallback)((() => null === LI ? Promise.resolve(!1) : cI(II, LI)), [II, LI, cI]),
         {
-          picks: vF,
-          setPick: QF
-        } = (0, UF.c)(FF, LF, uF, bF, "Failed to set friends feed privacy");
-      (0, EF.useEffect)((() => {
-        if (null !== LF) return ZF(), GF(FF, LF), eF
-      }), [FF, LF, GF, eF]);
-      const MF = (null === HF || void 0 === HF ? void 0 : HF.target) === LF && HF.userContext === FF ? HF : null,
-        wF = (0, EF.useMemo)((() => null !== MF && void 0 !== MF && MF.privacy ? {
-          ...MF.privacy,
-          ...vF
-        } : null), [MF, vF]);
-      let aF = "waiting";
-      return MF ? aF = "answered" : (null === rF || void 0 === rF ? void 0 : rF.target) === LF && rF.userContext === FF && (aF = "failed"), {
-        feed: null !== (yF = null === MF || void 0 === MF ? void 0 : MF.feed) && void 0 !== yF ? yF : null,
-        privacy: wF,
-        answer: aF,
-        setPrivacy: QF,
-        refetch: bF
+          picks: hI,
+          setPick: pI
+        } = (0, aI.d)(II, LI, fI, BI, "Failed to set friends feed privacy");
+      (0, AI.useEffect)((() => {
+        if (null !== LI) return KI(), cI(II, LI), JI
+      }), [II, LI, cI, JI]);
+      const zI = (null === GI || void 0 === GI ? void 0 : GI.target) === LI && GI.userContext === II ? GI : null,
+        dI = (0, AI.useMemo)((() => null !== zI && void 0 !== zI && zI.privacy ? {
+          ...zI.privacy,
+          ...hI
+        } : null), [zI, hI]);
+      let CI = "waiting";
+      return zI ? CI = "answered" : (null === yI || void 0 === yI ? void 0 : yI.target) === LI && yI.userContext === II && (CI = "failed"), {
+        feed: null !== (eI = null === zI || void 0 === zI ? void 0 : zI.feed) && void 0 !== eI ? eI : null,
+        privacy: dI,
+        answer: CI,
+        setPrivacy: pI,
+        refetch: BI
       }
     }
   },
-  10063: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => ZF
+  9884: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI
     });
-    var EF = yF(70),
-      VF = yF(1789);
+    var AI = eI(73),
+      XI = eI(1736);
 
-    function UF(FF, LF, yF) {
-      const EF = {
-        ...FF
+    function aI(II, LI, eI) {
+      const AI = {
+        ...II
       };
-      return EF[LF] = yF, EF
+      return AI[LI] = eI, AI
     }
 
-    function ZF(FF, LF, yF, ZF, pF) {
-      const [uF, HF] = (0, EF.useState)(null), [NF, rF] = (0, EF.useState)(LF);
-      NF !== LF && (rF(LF), HF(null));
-      const AF = (0, EF.useRef)({}),
-        CF = (0, EF.useRef)(0),
-        JF = (0, EF.useRef)(null),
-        GF = (0, EF.useRef)({}),
-        eF = (0, EF.useRef)(!0);
-      (0, EF.useEffect)((() => (eF.current = !0, () => {
-        eF.current = !1
+    function KI(II, LI, eI, KI, SI) {
+      const [fI, GI] = (0, AI.useState)(null), [uI, yI] = (0, AI.useState)(LI);
+      uI !== LI && (yI(LI), GI(null));
+      const TI = (0, AI.useRef)({}),
+        HI = (0, AI.useRef)(0),
+        vI = (0, AI.useRef)(null),
+        cI = (0, AI.useRef)({}),
+        JI = (0, AI.useRef)(!0);
+      (0, AI.useEffect)((() => (JI.current = !0, () => {
+        JI.current = !1
       })), []);
-      const bF = (0, EF.useCallback)(((FF, LF, yF) => {
-          HF((EF => {
-            const VF = (null === EF || void 0 === EF ? void 0 : EF.userContext) === FF ? EF.bySection : {};
+      const BI = (0, AI.useCallback)(((II, LI, eI) => {
+          GI((AI => {
+            const XI = (null === AI || void 0 === AI ? void 0 : AI.userContext) === II ? AI.bySection : {};
             return {
-              userContext: FF,
-              bySection: UF(VF, LF, yF)
+              userContext: II,
+              bySection: aI(XI, LI, eI)
             }
           }))
         }), []),
-        vF = (0, EF.useCallback)(((LF, EF) => {
-          var uF;
-          const HF = ++CF.current;
-          AF.current[LF] = HF, bF(FF, LF, EF);
-          const NF = () => AF.current[LF] === HF;
-          GF.current[LF] = (null !== (uF = GF.current[LF]) && void 0 !== uF ? uF : Promise.resolve()).then((() => yF(FF, LF, EF))).then((() => {
-            var yF;
-            const VF = (null === (yF = JF.current) || void 0 === yF ? void 0 : yF.userContext) === FF ? JF.current.bySection : {};
-            JF.current = {
-              userContext: FF,
-              bySection: UF(VF, LF, EF)
-            }, NF() && ZF(LF)
-          }), (yF => {
-            if (console.error(pF, LF, yF), NF()) {
-              if (eF.current) {
-                bF(FF, LF, (() => {
-                  var yF;
-                  return (null === (yF = JF.current) || void 0 === yF ? void 0 : yF.userContext) === FF ? JF.current.bySection[LF] : void 0
+        hI = (0, AI.useCallback)(((LI, AI) => {
+          var fI;
+          const GI = ++HI.current;
+          TI.current[LI] = GI, BI(II, LI, AI);
+          const uI = () => TI.current[LI] === GI;
+          cI.current[LI] = (null !== (fI = cI.current[LI]) && void 0 !== fI ? fI : Promise.resolve()).then((() => eI(II, LI, AI))).then((() => {
+            var eI;
+            const XI = (null === (eI = vI.current) || void 0 === eI ? void 0 : eI.userContext) === II ? vI.current.bySection : {};
+            vI.current = {
+              userContext: II,
+              bySection: aI(XI, LI, AI)
+            }, uI() && KI(LI)
+          }), (eI => {
+            if (console.error(SI, LI, eI), uI()) {
+              if (JI.current) {
+                BI(II, LI, (() => {
+                  var eI;
+                  return (null === (eI = vI.current) || void 0 === eI ? void 0 : eI.userContext) === II ? vI.current.bySection[LI] : void 0
                 })());
-                const EF = null === yF || void 0 === yF ? void 0 : yF.errorMessageForUser;
-                VF.NotificationProvider.showAlertPopup({
-                  title: null !== EF && void 0 !== EF ? EF : "general:error",
+                const AI = null === eI || void 0 === eI ? void 0 : eI.errorMessageForUser;
+                XI.NotificationProvider.showAlertPopup({
+                  title: null !== AI && void 0 !== AI ? AI : "general:error",
                   confirmText: "general:ok"
                 })
               }
-              ZF(LF).then((yF => {
-                yF && eF.current && NF() && bF(FF, LF, void 0)
+              KI(LI).then((eI => {
+                eI && JI.current && uI() && BI(II, LI, void 0)
               }))
             }
           }))
-        }), [FF, yF, ZF, pF, bF]);
+        }), [II, eI, KI, SI, BI]);
       return {
-        picks: (0, EF.useMemo)((() => {
-          const LF = {},
-            yF = (null === uF || void 0 === uF ? void 0 : uF.userContext) === FF ? uF.bySection : {};
-          for (const FF of Object.keys(yF)) {
-            const EF = yF[FF];
-            void 0 !== EF && (LF[FF] = EF)
+        picks: (0, AI.useMemo)((() => {
+          const LI = {},
+            eI = (null === fI || void 0 === fI ? void 0 : fI.userContext) === II ? fI.bySection : {};
+          for (const II of Object.keys(eI)) {
+            const AI = eI[II];
+            void 0 !== AI && (LI[II] = AI)
           }
-          return LF
-        }), [uF, FF]),
-        setPick: vF
+          return LI
+        }), [fI, II]),
+        setPick: hI
       }
     }
   },
-  10051: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => EF,
-      e: () => VF,
-      h: () => UF
+  9876: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => AI,
+      f: () => XI,
+      i: () => aI
     });
-    const EF = 50,
-      VF = ["gameAndTime", "gameOnly", "hidden"],
-      UF = ["shown", "hidden"]
+    const AI = 50,
+      XI = ["gameAndTime", "gameOnly", "hidden"],
+      aI = ["shown", "hidden"]
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

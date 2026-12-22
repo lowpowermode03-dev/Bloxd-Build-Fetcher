@@ -1,195 +1,195 @@
 export const id = 171;
 export const ids = [171];
 export const modules = {
-  42293: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => uF,
-      g: () => GF,
-      i: () => NF,
-      k: () => pF,
-      o: () => rF,
-      q: () => JF,
-      s: () => ZF,
-      v: () => CF
+  42196: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => fI,
+      g: () => cI,
+      k: () => uI,
+      l: () => SI,
+      m: () => yI,
+      p: () => vI,
+      q: () => KI,
+      r: () => HI
     });
-    var EF = yF(2378);
-    let VF = !1;
-    const UF = [];
+    var AI = eI(2294);
+    let XI = !1;
+    const aI = [];
 
-    function ZF(FF) {
-      if (FF !== VF) {
-        VF = FF;
-        for (const FF of UF) FF()
+    function KI(II) {
+      if (II !== XI) {
+        XI = II;
+        for (const II of aI) II()
       }
     }
 
-    function pF(FF) {
-      UF.push(FF)
+    function SI(II) {
+      aI.push(II)
     }
 
-    function uF() {
-      return VF
+    function fI() {
+      return XI
     }
-    const HF = new Set;
+    const GI = new Set;
 
-    function NF() {
-      for (const FF of HF) FF()
+    function uI() {
+      for (const II of GI) II()
     }
 
-    function rF(FF) {
-      return HF.add(FF), () => {
-        HF.delete(FF)
+    function yI(II) {
+      return GI.add(II), () => {
+        GI.delete(II)
       }
     }
-    let AF = null;
+    let TI = null;
 
-    function CF(FF) {
-      AF = FF
+    function HI(II) {
+      TI = II
     }
 
-    function JF() {
-      null !== AF ? AF() : console.warn("Chat button tapped with no chat box mounted")
+    function vI() {
+      null !== TI ? TI() : console.warn("Chat button tapped with no chat box mounted")
     }
 
-    function GF() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
-      return VF || (0, EF.isTextEntry)(FF)
+    function cI() {
+      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
+      return XI || (0, AI.isTextEntry)(II)
     }
   },
-  12789: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => ZF,
-      f: () => UF
+  12625: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI,
+      g: () => aI
     });
-    var EF = yF(2618);
-    const VF = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      UF = FF => "string" === typeof FF.icon && "" !== FF.icon && "string" === typeof FF.keycode && VF.test(FF.keycode),
-      ZF = FF => "Space" === FF ? "_" : EF.g[FF]
+    var AI = eI(2510);
+    const XI = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      aI = II => "string" === typeof II.icon && "" !== II.icon && "string" === typeof II.keycode && XI.test(II.keycode),
+      KI = II => "Space" === II ? "_" : AI.l[II]
   },
-  42225: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => UF,
-      c: () => ZF,
-      f: () => pF
+  42105: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => aI,
+      f: () => KI,
+      h: () => SI
     });
-    let EF = !1;
-    const VF = [];
+    let AI = !1;
+    const XI = [];
 
-    function UF() {
-      return EF
+    function aI() {
+      return AI
     }
 
-    function ZF(FF) {
-      if (EF === FF) return !1;
-      EF = FF;
-      for (const LF of VF) LF();
+    function KI(II) {
+      if (AI === II) return !1;
+      AI = II;
+      for (const LI of XI) LI();
       return !0
     }
 
-    function pF(FF) {
-      VF.push(FF)
+    function SI(II) {
+      XI.push(II)
     }
   },
-  42973: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => EF
+  42853: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => AI
     });
-    class EF {
-      constructor(FF) {
-        this.events = FF, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
+    class AI {
+      constructor(II) {
+        this.events = II, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
       }
-      addSample(FF, LF) {
-        if (null === FF) return this.recent.length = 0, void this.endEpisode(LF);
-        if (this.sampleSum += FF, this.sampleCount++, this.recent.push(FF), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, FF), this.episode.sum += FF, this.episode.count++), this.recent.length < 5) return;
-        const yF = function(FF) {
-          let LF = 0;
-          for (const yF of FF) LF += yF;
-          return LF / FF.length
+      addSample(II, LI) {
+        if (null === II) return this.recent.length = 0, void this.endEpisode(LI);
+        if (this.sampleSum += II, this.sampleCount++, this.recent.push(II), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, II), this.episode.sum += II, this.episode.count++), this.recent.length < 5) return;
+        const eI = function(II) {
+          let LI = 0;
+          for (const eI of II) LI += eI;
+          return LI / II.length
         }(this.recent);
-        this.minWindowAvg = null === this.minWindowAvg ? yF : Math.min(this.minWindowAvg, yF), null === this.episode && yF < 20 ? (this.episode = {
-          startedAtMs: LF - 5e3,
+        this.minWindowAvg = null === this.minWindowAvg ? eI : Math.min(this.minWindowAvg, eI), null === this.episode && eI < 20 ? (this.episode = {
+          startedAtMs: LI - 5e3,
           minFps: Math.min(...this.recent),
-          sum: 5 * yF,
+          sum: 5 * eI,
           count: 5
-        }, this.events.onEpisodeStarted(yF)) : null !== this.episode && yF >= 25 && this.endEpisode(LF)
+        }, this.events.onEpisodeStarted(eI)) : null !== this.episode && eI >= 25 && this.endEpisode(LI)
       }
-      endEpisode(FF) {
+      endEpisode(II) {
         if (null === this.episode) return;
         const {
-          startedAtMs: LF,
-          minFps: yF,
-          sum: EF,
-          count: VF
+          startedAtMs: LI,
+          minFps: eI,
+          sum: AI,
+          count: XI
         } = this.episode;
         this.episode = null, this.events.onEpisodeEnded({
-          startedAtMs: LF,
-          durationMs: FF - LF,
-          minFps: UF(yF),
-          avgFps: UF(EF / VF)
+          startedAtMs: LI,
+          durationMs: II - LI,
+          minFps: aI(eI),
+          avgFps: aI(AI / XI)
         })
       }
       getTags() {
         return null === this.minWindowAvg ? null : {
-          fps_min_bucket: VF(this.minWindowAvg),
-          fps_avg_bucket: VF(this.sampleSum / this.sampleCount)
+          fps_min_bucket: XI(this.minWindowAvg),
+          fps_avg_bucket: XI(this.sampleSum / this.sampleCount)
         }
       }
     }
 
-    function VF(FF) {
-      return FF < 15 ? "<15" : FF < 30 ? "15-30" : FF < 50 ? "30-50" : "50+"
+    function XI(II) {
+      return II < 15 ? "<15" : II < 30 ? "15-30" : II < 50 ? "30-50" : "50+"
     }
 
-    function UF(FF) {
-      return Math.round(10 * FF) / 10
+    function aI(II) {
+      return Math.round(10 * II) / 10
     }
   },
-  42939: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => VF
+  42825: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => XI
     });
-    var EF = yF(1655);
+    var AI = eI(1609);
 
-    function VF(FF) {
-      if ("error" === FF.type) {
+    function XI(II) {
+      if ("error" === II.type) {
         const {
-          error: LF,
-          filename: yF
-        } = FF;
-        return LF instanceof Error && (yF.startsWith(window.location.origin) || yF.startsWith("wasm://"))
+          error: LI,
+          filename: eI
+        } = II;
+        return LI instanceof Error && (eI.startsWith(window.location.origin) || eI.startsWith("wasm://"))
       }
-      const LF = FF.reason;
-      if (LF instanceof Error) {
-        var yF;
-        const FF = `${LF.name}: ${LF.message}`;
-        return !(0, EF.n)(null !== (yF = LF.stack) && void 0 !== yF ? yF : "") && !(0, EF.i)(FF) && !(0, EF.m)(FF)
+      const LI = II.reason;
+      if (LI instanceof Error) {
+        var eI;
+        const II = `${LI.name}: ${LI.message}`;
+        return !(0, AI.o)(null !== (eI = LI.stack) && void 0 !== eI ? eI : "") && !(0, AI.k)(II) && !(0, AI.l)(II)
       }
-      return "string" === typeof LF && !(0, EF.i)(LF)
+      return "string" === typeof LI && !(0, AI.k)(LI)
     }
   },
-  42947: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => PF
+  42830: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => nI
     });
-    var EF = yF(15),
-      VF = yF(2669),
-      UF = yF(42225),
-      ZF = yF(22),
-      pF = yF(2172),
-      uF = yF(42956),
-      HF = yF(42293),
-      NF = yF(12789),
-      rF = yF(2269),
-      AF = yF(42307),
-      CF = yF(42962),
-      JF = yF(2611),
-      GF = yF(36),
-      eF = yF(42873),
-      bF = yF(9586),
-      vF = yF(5716),
-      QF = yF(59);
-    const MF = [...Object.values(QF.h).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
-      wF = {
+    var AI = eI(26),
+      XI = eI(2562),
+      aI = eI(42105),
+      KI = eI(29),
+      SI = eI(2089),
+      fI = eI(42838),
+      GI = eI(42196),
+      uI = eI(12625),
+      yI = eI(2191),
+      TI = eI(42213),
+      HI = eI(42845),
+      vI = eI(2502),
+      cI = eI(42),
+      JI = eI(42774),
+      BI = eI(9444),
+      hI = eI(5584),
+      pI = eI(61);
+    const zI = [...Object.values(pI.f).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
+      dI = {
         forward: "forward",
         backward: "backward",
         left: "left",
@@ -201,34 +201,34 @@ export const modules = {
         "alt-fire": "secondary",
         "mid-fire": "middle"
       };
-    const aF = [
+    const CI = [
       [1, "Mouse1"],
       [4, "Mouse2"],
       [2, "Mouse3"],
       [8, "Mouse4"],
       [16, "Mouse5"]
     ];
-    class RF {
-      constructor(FF) {
-        this.source = FF, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.held = new Uint8Array(bF.d.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, FF.onBindingsChanged((() => {
+    class wI {
+      constructor(II) {
+        this.source = II, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.held = new Uint8Array(BI.c.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, II.onBindingsChanged((() => {
           this.keyTable = null
-        })), FF.onPlayStateChanged((() => {
+        })), II.onPlayStateChanged((() => {
           this.playStateChanged()
         }))
       }
-      onKey(FF) {
-        return gF(this.keyListeners, FF)
+      onKey(II) {
+        return UI(this.keyListeners, II)
       }
-      onUnboundKey(FF) {
-        return this.onKey(((LF, yF, EF, VF, UF, ZF) => {
-          yF && VF && !EF && FF(LF, ZF)
+      onUnboundKey(II) {
+        return this.onKey(((LI, eI, AI, XI, aI, KI) => {
+          eI && XI && !AI && II(LI, KI)
         }))
       }
-      onActions(FF) {
-        return gF(this.actionsListeners, FF)
+      onActions(II) {
+        return UI(this.actionsListeners, II)
       }
-      onPointerLock(FF) {
-        return gF(this.pointerLockListeners, FF)
+      onPointerLock(II) {
+        return UI(this.pointerLockListeners, II)
       }
       getActionBits() {
         return this.actionBits
@@ -238,479 +238,479 @@ export const modules = {
       }
       isHeld() {
         if (0 !== this.actionBits) return !0;
-        const FF = this.source.now();
-        for (const [LF, yF] of this.pointersDown) {
-          if (FF - yF < vF.l) return !0;
-          this.pointersDown.delete(LF)
+        const II = this.source.now();
+        for (const [LI, eI] of this.pointersDown) {
+          if (II - eI < hI.k) return !0;
+          this.pointersDown.delete(LI)
         }
         return !1
       }
-      listen(FF, LF) {
-        this.doc = LF, this.typingTarget = LF.activeElement, this.typing = this.source.isTyping(LF.activeElement), this.pointerLocked = null !== LF.pointerLockElement;
-        const yF = {
+      listen(II, LI) {
+        this.doc = LI, this.typingTarget = LI.activeElement, this.typing = this.source.isTyping(LI.activeElement), this.pointerLocked = null !== LI.pointerLockElement;
+        const eI = {
           capture: !0,
           passive: !0
         };
-        FF.addEventListener("keydown", (FF => {
-          this.updateTyping(qF(FF)), FF.isComposing || this.typing || this.keyDown(FF.code, FF.altKey || FF.ctrlKey || FF.metaKey)
-        }), yF), FF.addEventListener("keyup", (FF => {
-          this.typing || ("MetaLeft" === FF.code || "MetaRight" === FF.code ? this.releaseAll() : this.keyUp((0, bF.e)(FF.code)))
-        }), yF);
-        const EF = FF => {
-          if ("pointerdown" === FF.type ? this.pointersDown.set(FF.pointerId, this.source.now()) : "pointerup" === FF.type && this.pointersDown.delete(FF.pointerId), "mouse" === FF.pointerType && FF.isTrusted) {
-            const LF = ("pointerdown" === FF.type || 0 !== this.gameButtons) && this.source.isOnGame(qF(FF));
-            this.setMouseButtons(FF.buttons, FF.altKey || FF.ctrlKey || FF.metaKey, LF)
+        II.addEventListener("keydown", (II => {
+          this.updateTyping(mI(II)), II.isComposing || this.typing || this.keyDown(II.code, II.altKey || II.ctrlKey || II.metaKey)
+        }), eI), II.addEventListener("keyup", (II => {
+          this.typing || ("MetaLeft" === II.code || "MetaRight" === II.code ? this.releaseAll() : this.keyUp((0, BI.e)(II.code)))
+        }), eI);
+        const AI = II => {
+          if ("pointerdown" === II.type ? this.pointersDown.set(II.pointerId, this.source.now()) : "pointerup" === II.type && this.pointersDown.delete(II.pointerId), "mouse" === II.pointerType && II.isTrusted) {
+            const LI = ("pointerdown" === II.type || 0 !== this.gameButtons) && this.source.isOnGame(mI(II));
+            this.setMouseButtons(II.buttons, II.altKey || II.ctrlKey || II.metaKey, LI)
           }
         };
-        FF.addEventListener("pointerdown", EF, yF), FF.addEventListener("pointermove", EF, yF), FF.addEventListener("pointerup", EF, yF), FF.addEventListener("pointercancel", (FF => {
-          this.pointersDown.delete(FF.pointerId)
-        }), yF), FF.addEventListener("focusin", (FF => {
-          this.updateTyping(qF(FF))
-        }), yF), FF.addEventListener("focusout", (FF => {
-          this.updateTyping(FF.relatedTarget)
-        }), yF), FF.addEventListener("blur", (LF => {
-          LF.target === FF && this.releaseAll()
-        }), yF), LF.addEventListener("visibilitychange", (() => {
-          LF.hidden && this.releaseAll()
-        })), LF.addEventListener("pointerlockchange", (() => {
-          const FF = null !== LF.pointerLockElement;
-          if (FF !== this.pointerLocked) {
-            this.pointerLocked = FF;
-            const LF = this.source.now();
-            for (const yF of this.pointerLockListeners) yF(FF, LF)
+        II.addEventListener("pointerdown", AI, eI), II.addEventListener("pointermove", AI, eI), II.addEventListener("pointerup", AI, eI), II.addEventListener("pointercancel", (II => {
+          this.pointersDown.delete(II.pointerId)
+        }), eI), II.addEventListener("focusin", (II => {
+          this.updateTyping(mI(II))
+        }), eI), II.addEventListener("focusout", (II => {
+          this.updateTyping(II.relatedTarget)
+        }), eI), II.addEventListener("blur", (LI => {
+          LI.target === II && this.releaseAll()
+        }), eI), LI.addEventListener("visibilitychange", (() => {
+          LI.hidden && this.releaseAll()
+        })), LI.addEventListener("pointerlockchange", (() => {
+          const II = null !== LI.pointerLockElement;
+          if (II !== this.pointerLocked) {
+            this.pointerLocked = II;
+            const LI = this.source.now();
+            for (const eI of this.pointerLockListeners) eI(II, LI)
           }
         }))
       }
-      keyDown(FF, LF) {
-        const yF = (0, bF.e)(FF);
-        if (0 === this.held[yF]) {
-          const FF = this.source.now();
-          this.press(yF, LF, FF) && this.updateActionBits(FF)
+      keyDown(II, LI) {
+        const eI = (0, BI.e)(II);
+        if (0 === this.held[eI]) {
+          const II = this.source.now();
+          this.press(eI, LI, II) && this.updateActionBits(II)
         }
       }
-      keyUp(FF) {
-        const LF = this.source.now();
-        this.release(FF, LF) && this.updateActionBits(LF)
+      keyUp(II) {
+        const LI = this.source.now();
+        this.release(II, LI) && this.updateActionBits(LI)
       }
-      setMouseButtons(FF, LF, yF) {
-        const EF = FF ^ this.mouseButtons;
-        if (0 === EF) return;
-        const VF = EF & FF;
-        this.gameButtons = this.gameButtons & ~VF & FF | (yF ? VF : 0), this.mouseButtons = FF, this.mouseShortcut = LF;
-        for (const [UF, ZF] of aF) 0 !== (EF & UF) && (0 === (FF & UF) ? this.keyUp((0, bF.e)(ZF)) : !this.typing && this.source.isInPlay() && this.keyDown(ZF, LF))
+      setMouseButtons(II, LI, eI) {
+        const AI = II ^ this.mouseButtons;
+        if (0 === AI) return;
+        const XI = AI & II;
+        this.gameButtons = this.gameButtons & ~XI & II | (eI ? XI : 0), this.mouseButtons = II, this.mouseShortcut = LI;
+        for (const [aI, KI] of CI) 0 !== (AI & aI) && (0 === (II & aI) ? this.keyUp((0, BI.e)(KI)) : !this.typing && this.source.isInPlay() && this.keyDown(KI, LI))
       }
       reconcile() {
-        const FF = this.playStateChangedAtMs,
-          LF = this.typingTarget;
-        if (this.updateTyping(function(FF) {
-            return !1 === (null === FF || void 0 === FF ? void 0 : FF.isConnected)
-          }(LF) && null !== this.doc ? this.doc.activeElement : LF), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
-        const yF = Math.max(FF, this.lastRecordMs);
-        for (let EF = 0; EF < this.held.length; EF++) {
-          const FF = this.held[EF] - 1;
-          FF >= 0 && 0 === (2 & FF) && (this.held[EF] = 1 + (8 | FF))
+        const II = this.playStateChangedAtMs,
+          LI = this.typingTarget;
+        if (this.updateTyping(function(II) {
+            return !1 === (null === II || void 0 === II ? void 0 : II.isConnected)
+          }(LI) && null !== this.doc ? this.doc.activeElement : LI), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
+        const eI = Math.max(II, this.lastRecordMs);
+        for (let AI = 0; AI < this.held.length; AI++) {
+          const II = this.held[AI] - 1;
+          II >= 0 && 0 === (2 & II) && (this.held[AI] = 1 + (8 | II))
         }
-        for (const [EF, VF] of aF) {
-          const FF = (0, bF.e)(VF);
-          0 !== (this.gameButtons & EF) && 0 === this.held[FF] && this.press(FF, this.mouseShortcut, yF)
+        for (const [AI, XI] of CI) {
+          const II = (0, BI.e)(XI);
+          0 !== (this.gameButtons & AI) && 0 === this.held[II] && this.press(II, this.mouseShortcut, eI)
         }
-        this.updateActionBits(yF)
+        this.updateActionBits(eI)
       }
       releaseAll() {
         this.pointersDown.clear();
-        const FF = this.source.now();
-        let LF = !1;
-        for (let yF = 0; this.heldCount > 0 && yF < this.held.length; yF++) LF = this.release(yF, FF) || LF;
-        this.mouseButtons = 0, this.gameButtons = 0, LF && this.updateActionBits(FF)
+        const II = this.source.now();
+        let LI = !1;
+        for (let eI = 0; this.heldCount > 0 && eI < this.held.length; eI++) LI = this.release(eI, II) || LI;
+        this.mouseButtons = 0, this.gameButtons = 0, LI && this.updateActionBits(II)
       }
-      press(FF, LF, yF) {
-        const EF = this.source.isInPlay(),
-          VF = EF ? this.getKeyTable() : null,
-          UF = null === VF || LF || 1 === VF.bound[FF],
-          ZF = null !== VF && 0 !== VF.actionBits[FF];
-        return this.held[FF] = 1 + (UF ? 1 : 0) + (EF ? 2 : 0) + (ZF ? 4 : 0), this.heldCount++, this.emit(FF, !0, UF, EF, ZF, yF), ZF
+      press(II, LI, eI) {
+        const AI = this.source.isInPlay(),
+          XI = AI ? this.getKeyTable() : null,
+          aI = null === XI || LI || 1 === XI.bound[II],
+          KI = null !== XI && 0 !== XI.actionBits[II];
+        return this.held[II] = 1 + (aI ? 1 : 0) + (AI ? 2 : 0) + (KI ? 4 : 0), this.heldCount++, this.emit(II, !0, aI, AI, KI, eI), KI
       }
       playStateChanged() {
         null === this.playStateChangedAtMs && setTimeout((() => {
           this.reconcile()
         }), 0), this.playStateChangedAtMs = this.source.now()
       }
-      release(FF, LF) {
-        const yF = this.held[FF];
-        return 0 !== yF && (this.held[FF] = 0, this.heldCount--, this.emit(FF, !1, 0 !== (yF - 1 & 1), 0 !== (yF - 1 & 2), 0 !== (yF - 1 & 4), LF), 0 !== (yF - 1 & 10))
+      release(II, LI) {
+        const eI = this.held[II];
+        return 0 !== eI && (this.held[II] = 0, this.heldCount--, this.emit(II, !1, 0 !== (eI - 1 & 1), 0 !== (eI - 1 & 2), 0 !== (eI - 1 & 4), LI), 0 !== (eI - 1 & 10))
       }
-      updateActionBits(FF) {
-        let LF = 0;
+      updateActionBits(II) {
+        let LI = 0;
         if (this.heldCount > 0) {
-          const FF = this.getKeyTable().actionBits;
-          for (let yF = 0; yF < this.held.length; yF++) {
-            const EF = this.held[yF];
-            0 !== EF && 0 !== (EF - 1 & 10) && (LF |= FF[yF])
+          const II = this.getKeyTable().actionBits;
+          for (let eI = 0; eI < this.held.length; eI++) {
+            const AI = this.held[eI];
+            0 !== AI && 0 !== (AI - 1 & 10) && (LI |= II[eI])
           }
         }
-        if (LF !== this.actionBits) {
-          this.actionBits = LF, this.lastRecordMs = Math.max(this.lastRecordMs, FF);
-          for (const yF of this.actionsListeners) yF(LF, FF)
+        if (LI !== this.actionBits) {
+          this.actionBits = LI, this.lastRecordMs = Math.max(this.lastRecordMs, II);
+          for (const eI of this.actionsListeners) eI(LI, II)
         }
       }
       getKeyTable() {
-        return this.keyTable ??= function(FF, LF) {
-          const yF = new Uint8Array(bF.d.length),
-            EF = new Uint16Array(bF.d.length);
-          yF[0] = 1;
-          for (const VF of MF) yF[(0, bF.e)(VF)] = 1;
-          for (const [VF, UF] of Object.entries(FF)) {
-            if (LF.has(VF)) continue;
-            const FF = wF[VF],
-              ZF = void 0 === FF ? 0 : (0, bF.k)(FF);
-            for (const LF of UF) {
-              const FF = (0, bF.e)(LF);
-              yF[FF] = 1, 0 !== FF && (EF[FF] |= ZF)
+        return this.keyTable ??= function(II, LI) {
+          const eI = new Uint8Array(BI.c.length),
+            AI = new Uint16Array(BI.c.length);
+          eI[0] = 1;
+          for (const XI of zI) eI[(0, BI.e)(XI)] = 1;
+          for (const [XI, aI] of Object.entries(II)) {
+            if (LI.has(XI)) continue;
+            const II = dI[XI],
+              KI = void 0 === II ? 0 : (0, BI.l)(II);
+            for (const LI of aI) {
+              const II = (0, BI.e)(LI);
+              eI[II] = 1, 0 !== II && (AI[II] |= KI)
             }
           }
           return {
-            bound: yF,
-            actionBits: EF
+            bound: eI,
+            actionBits: AI
           }
         }(this.source.getBindings(), this.source.ignoredActions), this.keyTable
       }
-      updateTyping(FF) {
-        this.typingTarget = FF, this.setTyping(this.source.isTyping(FF))
+      updateTyping(II) {
+        this.typingTarget = II, this.setTyping(this.source.isTyping(II))
       }
-      setTyping(FF) {
-        FF && !this.typing ? (this.typing = !0, this.releaseAll()) : !FF && this.typing && this.playStateChanged(), this.typing = FF
+      setTyping(II) {
+        II && !this.typing ? (this.typing = !0, this.releaseAll()) : !II && this.typing && this.playStateChanged(), this.typing = II
       }
-      emit(FF, LF, yF, EF, VF, UF) {
-        const ZF = bF.d[FF];
-        this.lastRecordMs = Math.max(this.lastRecordMs, UF);
-        for (const pF of this.keyListeners) pF(ZF, LF, yF, EF, VF, UF)
+      emit(II, LI, eI, AI, XI, aI) {
+        const KI = BI.c[II];
+        this.lastRecordMs = Math.max(this.lastRecordMs, aI);
+        for (const SI of this.keyListeners) SI(KI, LI, eI, AI, XI, aI)
       }
     }
 
-    function qF(FF) {
-      var LF;
-      return null !== (LF = FF.composedPath()[0]) && void 0 !== LF ? LF : FF.target
+    function mI(II) {
+      var LI;
+      return null !== (LI = II.composedPath()[0]) && void 0 !== LI ? LI : II.target
     }
 
-    function gF(FF, LF) {
-      return FF.push(LF), () => {
-        const yF = FF.indexOf(LF); - 1 !== yF && FF.splice(yF, 1)
+    function UI(II, LI) {
+      return II.push(LI), () => {
+        const eI = II.indexOf(LI); - 1 !== eI && II.splice(eI, 1)
       }
     }
-    const fF = "replayInput",
-      tF = new Set([...JF.D, ...JF.l].filter((FF => "replayViewerOpen" !== FF && "toggleFreeCam" !== FF)));
-    let XF = null;
+    const sI = "replayInput",
+      WI = new Set([...vI.D, ...vI.k].filter((II => "replayViewerOpen" !== II && "toggleFreeCam" !== II)));
+    let FI = null;
 
-    function kF() {
-      var FF;
-      return (null !== (FF = VF.c.get("customButtons")) && void 0 !== FF ? FF : []).filter(NF.f).map((FF => FF.keycode))
+    function lI() {
+      var II;
+      return (null !== (II = XI.c.get("customButtons")) && void 0 !== II ? II : []).filter(uI.g).map((II => II.keycode))
     }
 
-    function PF() {
-      return null === XF && "0" !== String(GF.g.getItem(fF)) && (XF = new RF({
-        isInPlay: () => "inGame" === EF.b.get("gameState") && !(0, pF.p)() && !(0, UF.b)() && !(0, CF.b)(),
-        isTyping: HF.g,
+    function nI() {
+      return null === FI && "0" !== String(cI.g.getItem(sI)) && (FI = new wI({
+        isInPlay: () => "inGame" === AI.e.get("gameState") && !(0, SI.x)() && !(0, aI.d)() && !(0, HI.c)(),
+        isTyping: GI.g,
         getBindings: () => ({
-          ...JF.x,
-          customButtons: kF(),
-          pageKeys: (0, uF.h)()
+          ...vI.y,
+          customButtons: lI(),
+          pageKeys: (0, fI.d)()
         }),
-        ignoredActions: tF,
-        onBindingsChanged: FF => {
-          ZF.j.subscribe("customBindingsChanged", FF), VF.c.subscribe("customButtons", FF), VF.c.subscribeReset(FF), (0, uF.j)(FF)
+        ignoredActions: WI,
+        onBindingsChanged: II => {
+          KI.i.subscribe("customBindingsChanged", II), XI.c.subscribe("customButtons", II), XI.c.subscribeReset(II), (0, fI.g)(II)
         },
-        onPlayStateChanged: FF => {
-          (0, HF.k)(FF), (0, UF.f)(FF), (0, pF.z)(FF), ZF.j.subscribe("appManagerUpdated|gameState", FF)
+        onPlayStateChanged: II => {
+          (0, GI.l)(II), (0, aI.h)(II), (0, SI.M)(II), KI.i.subscribe("appManagerUpdated|gameState", II)
         },
-        isOnGame: FF => FF instanceof Element && (0, rF.q)(FF) && !(0, AF.k)(FF),
-        now: eF.e
-      }), XF.listen(window, document)), XF
+        isOnGame: II => II instanceof Element && (0, yI.n)(II) && !(0, TI.l)(II),
+        now: JI.c
+      }), FI.listen(window, document)), FI
     }
   },
-  42307: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => ZF,
-      e: () => GF,
-      i: () => VF,
-      k: () => pF,
-      n: () => HF,
-      q: () => AF
+  42213: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => KI,
+      e: () => cI,
+      i: () => XI,
+      l: () => SI,
+      o: () => GI,
+      q: () => TI
     });
-    var EF = yF(42312);
-    const VF = "data-camera-fade",
-      UF = "data-catches-game-presses",
-      ZF = "data-camera-fade-layer";
+    var AI = eI(42219);
+    const XI = "data-camera-fade",
+      aI = "data-catches-game-presses",
+      KI = "data-camera-fade-layer";
 
-    function pF(FF) {
-      return FF instanceof Element && FF.hasAttribute(UF)
+    function SI(II) {
+      return II instanceof Element && II.hasAttribute(aI)
     }
-    let uF = null;
+    let fI = null;
 
-    function HF(FF) {
-      uF = FF
+    function GI(II) {
+      fI = II
     }
 
-    function NF() {
-      const FF = document.createElement("div"),
+    function uI() {
+      const II = document.createElement("div"),
         {
-          style: LF
-        } = FF;
-      return LF.position = "absolute", LF.left = "0", LF.right = "0", LF.pointerEvents = "none", FF
+          style: LI
+        } = II;
+      return LI.position = "absolute", LI.left = "0", LI.right = "0", LI.pointerEvents = "none", II
     }
 
-    function rF(FF) {
-      const LF = NF();
-      return LF.style[FF] = "0", LF.style.height = 100 * EF.c + "%", LF.style.background = "#000000", LF.style.pointerEvents = "auto", AF(LF), LF
+    function yI(II) {
+      const LI = uI();
+      return LI.style[II] = "0", LI.style.height = 100 * AI.d + "%", LI.style.background = "#000000", LI.style.pointerEvents = "auto", TI(LI), LI
     }
 
-    function AF(FF) {
-      FF.setAttribute(UF, "");
-      const LF = ["touchstart", "touchmove", "touchend", "touchcancel"];
-      FF.addEventListener("mousedown", JF), FF.addEventListener("contextmenu", CF);
-      for (const yF of LF) FF.addEventListener(yF, CF);
+    function TI(II) {
+      II.setAttribute(aI, "");
+      const LI = ["touchstart", "touchmove", "touchend", "touchcancel"];
+      II.addEventListener("mousedown", vI), II.addEventListener("contextmenu", HI);
+      for (const eI of LI) II.addEventListener(eI, HI);
       return () => {
-        FF.removeAttribute(UF), FF.removeEventListener("mousedown", JF), FF.removeEventListener("contextmenu", CF);
-        for (const yF of LF) FF.removeEventListener(yF, CF)
+        II.removeAttribute(aI), II.removeEventListener("mousedown", vI), II.removeEventListener("contextmenu", HI);
+        for (const eI of LI) II.removeEventListener(eI, HI)
       }
     }
 
-    function CF(FF) {
-      FF.preventDefault(), FF.stopPropagation()
+    function HI(II) {
+      II.preventDefault(), II.stopPropagation()
     }
 
-    function JF(FF) {
-      CF(FF);
-      const LF = document.activeElement;
-      LF instanceof HTMLElement && LF !== document.body && LF.blur()
+    function vI(II) {
+      HI(II);
+      const LI = document.activeElement;
+      LI instanceof HTMLElement && LI !== document.body && LI.blur()
     }
-    class GF {
-      constructor(FF) {
-        this.getContainer = FF, this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1, this.markedHost = null, this.markedCovered = !1
+    class cI {
+      constructor(II) {
+        this.getContainer = II, this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1, this.markedHost = null, this.markedCovered = !1
       }
-      setFade(FF, LF) {
-        var yF;
-        if (!this.elements && LF <= 0) return;
+      setFade(II, LI) {
+        var eI;
+        if (!this.elements && LI <= 0) return;
         const {
-          fade: EF
-        } = this.getElements(), VF = null !== (yF = uF) && void 0 !== yF ? yF : this.getContainer();
-        EF.parentElement !== VF && VF.appendChild(EF);
-        const UF = this.markHost(LF > 0 ? uF : null, LF >= 1);
-        (FF !== this.colour || LF !== this.alpha || UF) && (FF !== this.colour && (EF.style.background = FF), EF.style.opacity = String(LF), EF.style.display = LF > 0 ? "" : "none", this.fadeKeeperHosts(LF), this.colour = FF, this.alpha = LF)
+          fade: AI
+        } = this.getElements(), XI = null !== (eI = fI) && void 0 !== eI ? eI : this.getContainer();
+        AI.parentElement !== XI && XI.appendChild(AI);
+        const aI = this.markHost(LI > 0 ? fI : null, LI >= 1);
+        (II !== this.colour || LI !== this.alpha || aI) && (II !== this.colour && (AI.style.background = II), AI.style.opacity = String(LI), AI.style.display = LI > 0 ? "" : "none", this.fadeKeeperHosts(LI), this.colour = II, this.alpha = LI)
       }
-      fadeKeeperHosts(FF) {
-        var LF;
-        const yF = null === (LF = this.markedHost) || void 0 === LF ? void 0 : LF.parentElement;
-        if (yF)
-          for (const EF of yF.querySelectorAll("[data-camera-keeper-host]")) EF.style.setProperty("--camera-fade-alpha", String(FF))
+      fadeKeeperHosts(II) {
+        var LI;
+        const eI = null === (LI = this.markedHost) || void 0 === LI ? void 0 : LI.parentElement;
+        if (eI)
+          for (const AI of eI.querySelectorAll("[data-camera-keeper-host]")) AI.style.setProperty("--camera-fade-alpha", String(II))
       }
-      setLetterbox(FF, LF) {
-        if (FF === this.letterbox) return;
-        if (!this.elements && !FF) return;
+      setLetterbox(II, LI) {
+        if (II === this.letterbox) return;
+        if (!this.elements && !II) return;
         const {
-          top: yF,
-          bottom: EF
+          top: eI,
+          bottom: AI
         } = this.getElements();
-        this.letterbox = FF;
-        const VF = !LF || "function" === typeof window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "none" : "transform 400ms ease-in-out";
-        yF.style.transition = VF, EF.style.transition = VF, yF.style.transform = FF ? "translateY(0)" : "translateY(-100%)", EF.style.transform = FF ? "translateY(0)" : "translateY(100%)"
+        this.letterbox = II;
+        const XI = !LI || "function" === typeof window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "none" : "transform 400ms ease-in-out";
+        eI.style.transition = XI, AI.style.transition = XI, eI.style.transform = II ? "translateY(0)" : "translateY(-100%)", AI.style.transform = II ? "translateY(0)" : "translateY(100%)"
       }
       clear() {
         const {
-          elements: FF
+          elements: II
         } = this;
-        FF && (this.markHost(null, !1), FF.fade.remove(), FF.top.remove(), FF.bottom.remove(), this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1)
+        II && (this.markHost(null, !1), II.fade.remove(), II.top.remove(), II.bottom.remove(), this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1)
       }
-      markHost(FF, LF) {
-        var yF;
-        const EF = FF !== this.markedHost;
-        if (!EF && LF === this.markedCovered) return !1;
-        var UF, ZF;
-        EF && (null === (UF = this.markedHost) || void 0 === UF || null === (ZF = UF.parentElement) || void 0 === ZF || ZF.removeAttribute(VF));
-        return null === FF || void 0 === FF || null === (yF = FF.parentElement) || void 0 === yF || yF.setAttribute(VF, LF ? "covered" : ""), this.markedHost = FF, this.markedCovered = LF, EF
+      markHost(II, LI) {
+        var eI;
+        const AI = II !== this.markedHost;
+        if (!AI && LI === this.markedCovered) return !1;
+        var aI, KI;
+        AI && (null === (aI = this.markedHost) || void 0 === aI || null === (KI = aI.parentElement) || void 0 === KI || KI.removeAttribute(XI));
+        return null === II || void 0 === II || null === (eI = II.parentElement) || void 0 === eI || eI.setAttribute(XI, LI ? "covered" : ""), this.markedHost = II, this.markedCovered = LI, AI
       }
       getElements() {
         if (this.elements) return this.elements;
-        const FF = rF("top"),
-          LF = rF("bottom");
-        FF.style.transform = "translateY(-100%)", LF.style.transform = "translateY(100%)";
-        const yF = NF();
-        yF.style.top = "0", yF.style.bottom = "0", yF.style.display = "none", yF.setAttribute(ZF, "");
-        const EF = this.getContainer();
-        return EF.appendChild(FF), EF.appendChild(LF), FF.getBoundingClientRect(), this.elements = {
-          fade: yF,
-          top: FF,
-          bottom: LF
+        const II = yI("top"),
+          LI = yI("bottom");
+        II.style.transform = "translateY(-100%)", LI.style.transform = "translateY(100%)";
+        const eI = uI();
+        eI.style.top = "0", eI.style.bottom = "0", eI.style.display = "none", eI.setAttribute(KI, "");
+        const AI = this.getContainer();
+        return AI.appendChild(II), AI.appendChild(LI), II.getBoundingClientRect(), this.elements = {
+          fade: eI,
+          top: II,
+          bottom: LI
         }, this.elements
       }
     }
   },
-  42312: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => EF,
-      f: () => VF
+  42219: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => AI,
+      g: () => XI
     });
-    const EF = .12,
-      VF = 1 - 2 * EF
+    const AI = .12,
+      XI = 1 - 2 * AI
   },
-  42956: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => ZF,
-      h: () => pF,
-      j: () => uF
+  42838: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => KI,
+      d: () => SI,
+      g: () => fI
     });
-    const EF = new Map,
-      VF = [];
+    const AI = new Map,
+      XI = [];
 
-    function UF() {
-      for (const FF of VF) FF()
+    function aI() {
+      for (const II of XI) II()
     }
 
-    function ZF(FF) {
-      var LF;
-      return EF.set(FF, (null !== (LF = EF.get(FF)) && void 0 !== LF ? LF : 0) + 1), UF(), () => {
-        const LF = EF.get(FF) - 1;
-        0 === LF ? EF.delete(FF) : EF.set(FF, LF), UF()
+    function KI(II) {
+      var LI;
+      return AI.set(II, (null !== (LI = AI.get(II)) && void 0 !== LI ? LI : 0) + 1), aI(), () => {
+        const LI = AI.get(II) - 1;
+        0 === LI ? AI.delete(II) : AI.set(II, LI), aI()
       }
     }
 
-    function pF() {
-      return [...EF.keys()]
+    function SI() {
+      return [...AI.keys()]
     }
 
-    function uF(FF) {
-      VF.push(FF)
+    function fI(II) {
+      XI.push(II)
     }
   },
-  42962: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => GF,
-      f: () => eF,
-      j: () => bF,
-      k: () => NF,
-      n: () => JF,
-      p: () => AF,
-      t: () => HF,
-      u: () => CF,
-      x: () => rF
+  42845: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => cI,
+      d: () => JI,
+      f: () => BI,
+      j: () => uI,
+      m: () => vI,
+      o: () => TI,
+      q: () => GI,
+      s: () => HI,
+      u: () => yI
     });
-    var EF = yF(41556);
-    const VF = {
+    var AI = eI(41442);
+    const XI = {
       memoryBytes: () => 0,
       busy: () => !1
     };
-    let UF = null,
-      ZF = null,
-      pF = null,
-      uF = VF;
+    let aI = null,
+      KI = null,
+      SI = null,
+      fI = XI;
 
-    function HF(FF) {
-      UF = FF
+    function GI(II) {
+      aI = II
     }
 
-    function NF() {
-      return UF
+    function uI() {
+      return aI
     }
 
-    function rF(FF) {
-      ZF = FF, uF = null === FF ? VF : arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : VF
+    function yI(II) {
+      KI = II, fI = null === II ? XI : arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : XI
     }
 
-    function AF() {
-      return ZF
+    function TI() {
+      return KI
     }
 
-    function CF(FF) {
-      pF = FF
+    function HI(II) {
+      SI = II
     }
 
-    function JF() {
-      return pF
+    function vI() {
+      return SI
     }
 
-    function GF() {
-      var FF, LF;
-      return !0 === (null === (FF = ZF) || void 0 === FF || null === (LF = FF.currentViewer) || void 0 === LF ? void 0 : LF.inPlayback)
+    function cI() {
+      var II, LI;
+      return !0 === (null === (II = KI) || void 0 === II || null === (LI = II.currentViewer) || void 0 === LI ? void 0 : LI.inPlayback)
     }
 
-    function eF(FF, LF, yF) {
-      let VF = "off";
-      return !0 === (null === FF || void 0 === FF ? void 0 : FF.recording) ? VF = "rec" : LF ? VF = "busy" : !0 === (null === FF || void 0 === FF ? void 0 : FF.clipping) && (VF = "clip"), "off" === VF && 0 === yF ? null : {
-        recState: VF,
-        recorderMiB: Math.round(yF / EF.c)
+    function JI(II, LI, eI) {
+      let XI = "off";
+      return !0 === (null === II || void 0 === II ? void 0 : II.recording) ? XI = "rec" : LI ? XI = "busy" : !0 === (null === II || void 0 === II ? void 0 : II.clipping) && (XI = "clip"), "off" === XI && 0 === eI ? null : {
+        recState: XI,
+        recorderMiB: Math.round(eI / AI.g)
       }
     }
 
-    function bF() {
-      var FF, LF;
-      return eF(null !== (FF = null === (LF = ZF) || void 0 === LF ? void 0 : LF.recorder.current) && void 0 !== FF ? FF : null, uF.busy(), uF.memoryBytes())
+    function BI() {
+      var II, LI;
+      return JI(null !== (II = null === (LI = KI) || void 0 === LI ? void 0 : LI.recorder.current) && void 0 !== II ? II : null, fI.busy(), fI.memoryBytes())
     }
   },
-  41556: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => EF,
-      c: () => VF,
-      e: () => UF
+  41442: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => AI,
+      g: () => XI,
+      i: () => aI
     });
-    const EF = 1024,
-      VF = 1024 * EF;
+    const AI = 1024,
+      XI = 1024 * AI;
 
-    function UF(FF) {
-      return (FF / VF).toFixed(1)
+    function aI(II) {
+      return (II / XI).toFixed(1)
     }
   },
-  9575: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => EF,
-      e: () => UF,
-      i: () => VF,
-      m: () => ZF,
-      o: () => uF,
-      p: () => pF
+  9437: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => AI,
+      h: () => aI,
+      k: () => XI,
+      o: () => KI,
+      s: () => fI,
+      t: () => SI
     });
-    const EF = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
-      VF = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
-      UF = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
-      ZF = 3;
+    const AI = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
+      XI = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
+      aI = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
+      KI = 3;
 
-    function pF(FF) {
-      return void 0 === FF ? -1 : VF.indexOf(FF)
+    function SI(II) {
+      return void 0 === II ? -1 : XI.indexOf(II)
     }
 
-    function uF(FF, LF) {
-      return pF(LF) > pF(FF) ? LF : FF
+    function fI(II, LI) {
+      return SI(LI) > SI(II) ? LI : II
     }
   },
-  9586: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => EF,
-      e: () => UF,
-      i: () => pF,
-      k: () => HF
+  9444: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => AI,
+      e: () => aI,
+      h: () => SI,
+      l: () => GI
     });
-    const EF = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((FF => `Key${FF}`)), ...Array.from({
+    const AI = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((II => `Key${II}`)), ...Array.from({
         length: 10
-      }, ((FF, LF) => `Digit${LF}`)), ...Array.from({
+      }, ((II, LI) => `Digit${LI}`)), ...Array.from({
         length: 12
-      }, ((FF, LF) => `F${LF+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
+      }, ((II, LI) => `F${LI+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
         length: 10
-      }, ((FF, LF) => `Numpad${LF}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
-      VF = new Map(EF.map(((FF, LF) => [FF, LF])));
+      }, ((II, LI) => `Numpad${LI}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
+      XI = new Map(AI.map(((II, LI) => [II, LI])));
 
-    function UF(FF) {
-      var LF;
-      return null !== (LF = VF.get(FF)) && void 0 !== LF ? LF : 0
+    function aI(II) {
+      var LI;
+      return null !== (LI = XI.get(II)) && void 0 !== LI ? LI : 0
     }
-    const ZF = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
+    const KI = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
 
-    function pF(FF) {
-      return /^Key[A-Z]$/.test(FF) ? "letter" : /^(Digit|Numpad)\d$/.test(FF) ? "digit" : ZF.has(FF) ? "symbol" : null
+    function SI(II) {
+      return /^Key[A-Z]$/.test(II) ? "letter" : /^(Digit|Numpad)\d$/.test(II) ? "digit" : KI.has(II) ? "symbol" : null
     }
-    const uF = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
+    const fI = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
 
-    function HF(FF) {
-      return 1 << uF.indexOf(FF)
+    function GI(II) {
+      return 1 << fI.indexOf(II)
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

@@ -1,191 +1,191 @@
 export const id = 82;
 export const ids = [82];
 export const modules = {
-  39009: (FF, LF, yF) => {
-    async function EF(FF) {
-      const LF = await fetch(FF, {
+  38930: (II, LI, eI) => {
+    async function AI(II) {
+      const LI = await fetch(II, {
         priority: "low"
       });
-      if (!LF.ok) throw new Error(`Fetching ${FF} failed: HTTP ${LF.status}`);
-      const yF = LF.body.getReader();
-      for (; !(await yF.read()).done;);
+      if (!LI.ok) throw new Error(`Fetching ${II} failed: HTTP ${LI.status}`);
+      const eI = LI.body.getReader();
+      for (; !(await eI.read()).done;);
     }
-    yF.d(LF, {
-      b: () => EF
+    eI.d(LI, {
+      d: () => AI
     })
   },
-  44129: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      prefetchWasmClient: () => XF,
-      probeWebgl2AheadOfJoin: () => GF.$,
-      startJoinLoad: () => qF,
-      startLoadAheadOfJoin: () => fF
+  43991: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      prefetchWasmClient: () => FI,
+      probeWebgl2AheadOfJoin: () => cI.Y,
+      startJoinLoad: () => mI,
+      startLoadAheadOfJoin: () => sI
     });
-    var EF = yF(3363),
-      VF = yF(44183),
-      UF = yF(1450),
-      ZF = yF(44165),
-      pF = yF(44138),
-      uF = yF(1616),
-      HF = yF(41748),
-      NF = (yF(41885), yF(44157)),
-      rF = yF(42228),
-      AF = yF(39009),
-      CF = yF(3133),
-      JF = yF(3026),
-      GF = yF(41740),
-      eF = yF(44175),
-      bF = yF(41715);
-    const vF = "[bloxd-wasm-client]";
-    let QF = null,
-      MF = null,
-      wF = null,
-      aF = null,
-      RF = null;
+    var AI = eI(3261),
+      XI = eI(44036),
+      aI = eI(1425),
+      KI = eI(44019),
+      SI = eI(43999),
+      fI = eI(1584),
+      GI = eI(41652),
+      uI = (eI(41779), eI(44017)),
+      yI = eI(42109),
+      TI = eI(38930),
+      HI = eI(3058),
+      vI = eI(2969),
+      cI = eI(41643),
+      JI = eI(44033),
+      BI = eI(41608);
+    const hI = "[bloxd-wasm-client]";
+    let pI = null,
+      zI = null,
+      dI = null,
+      CI = null,
+      wI = null;
 
-    function qF() {
-      return aF ??= (async () => {
+    function mI() {
+      return CI ??= (async () => {
         if ("undefined" === typeof WebAssembly) return;
-        const FF = await (0, GF.Z)();
-        if (null === FF) return;
-        if ((0, HF.L)(FF)) return (0, GF.ab)("none"), void gF("none");
-        (0, GF.ab)(FF.backend);
-        const LF = await FF.load();
-        gF(LF.name);
-        const yF = "unloaded" === (0, EF.x)();
-        if (yF && (0, GF.t)(), !await (0, eF.b)(LF)) return void console.warn(`${vF} the join's early wasm load failed: the boot loads the client itself`);
-        if (!yF) return;
-        const UF = (0, VF.l)(LF.name);
-        void 0 !== UF ? (0, uF.logClientMeasurement)("wasm_join_compile", {
-          ms: Math.round(UF.ms)
+        const II = await (0, cI.U)();
+        if (null === II) return;
+        if ((0, GI.D)(II)) return (0, cI.ab)("none"), void UI("none");
+        (0, cI.ab)(II.backend);
+        const LI = await II.load();
+        UI(LI.name);
+        const eI = "unloaded" === (0, AI.t)();
+        if (eI && (0, cI.q)(), !await (0, JI.c)(LI)) return void console.warn(`${hI} the join's early wasm load failed: the boot loads the client itself`);
+        if (!eI) return;
+        const aI = (0, XI.j)(LI.name);
+        void 0 !== aI ? (0, fI.logClientMeasurement)("wasm_join_compile", {
+          ms: Math.round(aI.ms)
         }, {
-          path: UF.path,
-          build: LF.name
-        }) : console.warn(`${vF} the join's wasm load left no record of how it compiled ${LF.name}`)
-      })().catch((FF => {
-        console.warn(`${vF} the join's early wasm load did not start: the boot loads the client itself`, FF)
-      })), aF
+          path: aI.path,
+          build: LI.name
+        }) : console.warn(`${hI} the join's wasm load left no record of how it compiled ${LI.name}`)
+      })().catch((II => {
+        console.warn(`${hI} the join's early wasm load did not start: the boot loads the client itself`, II)
+      })), CI
     }
 
-    function gF(FF) {
-      null !== RF && (0, uF.logClientMeasurement)("wasm_compile_ahead", {
-        hit: RF.name === FF ? 1 : 0
+    function UI(II) {
+      null !== wI && (0, fI.logClientMeasurement)("wasm_compile_ahead", {
+        hit: wI.name === II ? 1 : 0
       }, {
-        guessed: RF.name,
-        loaded: FF,
-        basis: RF.first ? "first" : "recorded"
+        guessed: wI.name,
+        loaded: II,
+        basis: wI.first ? "first" : "recorded"
       })
     }
 
-    function fF() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      if (null === wF) {
-        var LF;
-        const yF = performance.now();
-        (0, rF.c)({
+    function sI() {
+      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      if (null === dI) {
+        var LI;
+        const eI = performance.now();
+        (0, yI.c)({
           step: "start"
         });
-        const EF = null !== (LF = FF.joinStarted) && void 0 !== LF ? LF : () => !1;
-        let ZF, pF;
-        if ((0, UF.d)()) {
-          let LF = () => {};
-          const yF = new Promise((FF => {
-            LF = FF
+        const AI = null !== (LI = II.joinStarted) && void 0 !== LI ? LI : () => !1;
+        let KI, SI;
+        if ((0, aI.e)()) {
+          let LI = () => {};
+          const eI = new Promise((II => {
+            LI = II
           }));
-          ZF = tF(EF, "high", LF), pF = Promise.race([yF, ZF]).then((() => XF(FF)))
-        } else ZF = tF(EF, "low"), pF = XF(FF);
-        wF = Promise.all([pF, ZF]).then((FF => {
-          let [LF, EF] = FF;
-          (0, rF.c)({
+          KI = WI(AI, "high", LI), SI = Promise.race([eI, KI]).then((() => FI(II)))
+        } else KI = WI(AI, "low"), SI = FI(II);
+        dI = Promise.all([SI, KI]).then((II => {
+          let [LI, AI] = II;
+          (0, yI.c)({
             step: "finish",
-            compile: EF,
-            files: LF,
-            ahead: (0, VF.j)(),
-            tookMs: performance.now() - yF
+            compile: AI,
+            files: LI,
+            ahead: (0, XI.i)(),
+            tookMs: performance.now() - eI
           })
         }))
       }
-      return wF
+      return dI
     }
 
-    function tF(FF, LF, yF) {
-      return MF ??= (async () => {
+    function WI(II, LI, eI) {
+      return zI ??= (async () => {
         if ("undefined" === typeof WebAssembly) return "no_wasm";
-        if ((0, CF.g)()) return "ios_low_memory";
-        const UF = !(0, GF.f)(),
-          ZF = await (0, GF.m)();
-        return null === ZF ? "no_build" : FF() ? "join_first" : "unloaded" !== (0, EF.x)() ? "load_started" : (RF = {
-          name: ZF.name,
-          first: UF
-        }, await (0, VF.f)([ZF, pF.e], LF, yF), ZF.name)
-      })().catch((FF => (console.warn(`${vF} the compile ahead of the join did not start: the join loads the client itself`, FF), "failed"))), MF
+        if ((0, HI.k)()) return "ios_low_memory";
+        const aI = !(0, cI.k)(),
+          KI = await (0, cI.n)();
+        return null === KI ? "no_build" : II() ? "join_first" : "unloaded" !== (0, AI.t)() ? "load_started" : (wI = {
+          name: KI.name,
+          first: aI
+        }, await (0, XI.g)([KI, SI.h], LI, eI), KI.name)
+      })().catch((II => (console.warn(`${hI} the compile ahead of the join did not start: the join loads the client itself`, II), "failed"))), zI
     }
 
-    function XF() {
+    function FI() {
       let {
-        joinStarted: FF = () => !1,
-        language: LF = ""
+        joinStarted: II = () => !1,
+        language: LI = ""
       } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      return QF ??= async function(FF, LF) {
-        const yF = await async function(FF) {
-          if (FF()) return "join_first";
-          let LF;
+      return pI ??= async function(II, LI) {
+        const eI = await async function(II) {
+          if (II()) return "join_first";
+          let LI;
           try {
-            var yF;
-            const FF = await fetch((0, JF.e)("static/js/txy4so.wasmJoinFiles.json"), {
-              ...JF.d,
+            var eI;
+            const II = await fetch((0, vI.f)("static/js/72s1ex.wasmJoinFiles.json"), {
+              ...vI.b,
               priority: "low"
             });
-            if (FF.ok && /\bno-store\b/.test(null !== (yF = FF.headers.get("Cache-Control")) && void 0 !== yF ? yF : "")) return "no_store";
-            LF = await (0, JF.g)(FF)
-          } catch (VF) {
-            return console.warn(`${vF} the join's chunk list did not load: the join downloads its chunks itself`, VF), FF() ? "join_first" : "list_failed"
+            if (II.ok && /\bno-store\b/.test(null !== (eI = II.headers.get("Cache-Control")) && void 0 !== eI ? eI : "")) return "no_store";
+            LI = await (0, vI.i)(II)
+          } catch (XI) {
+            return console.warn(`${hI} the join's chunk list did not load: the join downloads its chunks itself`, XI), II() ? "join_first" : "list_failed"
           }
-          if (FF()) return "join_first";
-          const EF = document.createElement("link").relList.supports("prefetch");
-          for (const UF of LF) {
-            const FF = (0, JF.e)(UF);
-            EF ? kF(FF) : (0, AF.b)(FF).catch((LF => {
-              console.warn(`${vF} prefetching ${FF} failed`, LF)
+          if (II()) return "join_first";
+          const AI = document.createElement("link").relList.supports("prefetch");
+          for (const aI of LI) {
+            const II = (0, vI.f)(aI);
+            AI ? lI(II) : (0, TI.d)(II).catch((LI => {
+              console.warn(`${hI} prefetching ${II} failed`, LI)
             }))
           }
           return "done"
-        }(FF);
-        if ("done" !== yF && "list_failed" !== yF) return yF;
-        const EF = [(0, AF.b)((0, bF.e)())];
-        (0, bF.d)(LF) && EF.push((0, AF.b)((0, bF.h)()));
-        "undefined" !== typeof WebAssembly && ((0, NF.g)(), EF.push((0, ZF.g)(pF.c)));
-        return await Promise.all(EF), yF
-      }(FF, LF).catch((FF => (console.warn(`${vF} the prefetch failed: the join downloads the client itself`, FF), "failed"))), QF
+        }(II);
+        if ("done" !== eI && "list_failed" !== eI) return eI;
+        const AI = [(0, TI.d)((0, BI.g)())];
+        (0, BI.c)(LI) && AI.push((0, TI.d)((0, BI.k)()));
+        "undefined" !== typeof WebAssembly && ((0, uI.c)(), AI.push((0, KI.g)(SI.e)));
+        return await Promise.all(AI), eI
+      }(II, LI).catch((II => (console.warn(`${hI} the prefetch failed: the join downloads the client itself`, II), "failed"))), pI
     }
 
-    function kF(FF) {
-      const LF = document.createElement("link");
-      LF.rel = "prefetch", LF.href = FF, FF.endsWith(".js") && (LF.crossOrigin = "anonymous"), document.head.appendChild(LF)
+    function lI(II) {
+      const LI = document.createElement("link");
+      LI.rel = "prefetch", LI.href = II, II.endsWith(".js") && (LI.crossOrigin = "anonymous"), document.head.appendChild(LI)
     }
   },
-  42228: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => VF
+  42109: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => XI
     });
-    var EF = yF(1616);
+    var AI = eI(1584);
 
-    function VF(FF) {
-      const LF = Math.round(performance.now());
-      if ("finish" === FF.step) {
+    function XI(II) {
+      const LI = Math.round(performance.now());
+      if ("finish" === II.step) {
         const {
-          tookMs: yF,
-          ...VF
-        } = FF;
-        (0, EF.logClientMeasurement)("wasm_load_ahead", {
-          ms: LF,
-          took: Math.round(yF)
-        }, VF)
-      } else(0, EF.logClientMeasurement)("wasm_load_ahead", {
-        ms: LF
-      }, FF)
+          tookMs: eI,
+          ...XI
+        } = II;
+        (0, AI.logClientMeasurement)("wasm_load_ahead", {
+          ms: LI,
+          took: Math.round(eI)
+        }, XI)
+      } else(0, AI.logClientMeasurement)("wasm_load_ahead", {
+        ms: LI
+      }, II)
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

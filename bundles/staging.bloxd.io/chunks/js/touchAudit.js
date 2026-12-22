@@ -1,303 +1,303 @@
 export const id = 79;
 export const ids = [79];
 export const modules = {
-  7616: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      startTouchAudit: () => qF
+  7519: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      startTouchAudit: () => mI
     });
-    var EF = yF(15),
-      VF = yF(1591),
-      UF = yF(7620);
+    var AI = eI(26),
+      XI = eI(1565),
+      aI = eI(7528);
 
-    function ZF(FF, LF) {
+    function KI(II, LI) {
       return {
-        x: Math.round(.3 * FF),
-        y: Math.round(.2 * LF),
-        w: Math.round(.4 * FF),
-        h: Math.round(.55 * LF)
+        x: Math.round(.3 * II),
+        y: Math.round(.2 * LI),
+        w: Math.round(.4 * II),
+        h: Math.round(.55 * LI)
       }
     }
 
-    function pF(FF, LF) {
-      const yF = Math.max(FF.x - (LF.x + LF.w), LF.x - (FF.x + FF.w), 0),
-        EF = Math.max(FF.y - (LF.y + LF.h), LF.y - (FF.y + FF.h), 0);
-      return Math.hypot(yF, EF)
+    function SI(II, LI) {
+      const eI = Math.max(II.x - (LI.x + LI.w), LI.x - (II.x + II.w), 0),
+        AI = Math.max(II.y - (LI.y + LI.h), LI.y - (II.y + II.h), 0);
+      return Math.hypot(eI, AI)
     }
 
-    function uF(FF, LF) {
-      const yF = Math.min(FF.x + FF.w, LF.x + LF.w) - Math.max(FF.x, LF.x),
-        EF = Math.min(FF.y + FF.h, LF.y + LF.h) - Math.max(FF.y, LF.y);
-      return yF > 0 && EF > 0 ? yF * EF : 0
+    function fI(II, LI) {
+      const eI = Math.min(II.x + II.w, LI.x + LI.w) - Math.max(II.x, LI.x),
+        AI = Math.min(II.y + II.h, LI.y + LI.h) - Math.max(II.y, LI.y);
+      return eI > 0 && AI > 0 ? eI * AI : 0
     }
 
-    function HF(FF, LF) {
-      let yF = "ok";
-      for (const EF of LF)
-        if (EF.id === FF) {
-          if ("error" === EF.severity) return "error";
-          yF = "warn"
-        } return yF
+    function GI(II, LI) {
+      let eI = "ok";
+      for (const AI of LI)
+        if (AI.id === II) {
+          if ("error" === AI.severity) return "error";
+          eI = "warn"
+        } return eI
     }
-    var NF = yF(2801);
-    const rF = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
-      AF = ".TouchKeyHit.CanvasZone",
-      CF = ".JumpKey, .CrouchKey, .TouchActionKey",
-      JF = "touchAuditLayer",
-      GF = `#${JF}, .HudPreviewInGameUi`;
+    var uI = eI(2726);
+    const yI = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
+      TI = ".TouchKeyHit.CanvasZone",
+      HI = ".JumpKey, .CrouchKey, .TouchActionKey",
+      vI = "touchAuditLayer",
+      cI = `#${vI}, .HudPreviewInGameUi`;
 
-    function eF(FF) {
-      var LF, yF;
-      const EF = [...FF.classList].slice(0, 2).map((FF => `.${FF}`)).join(""),
-        VF = (null !== (LF = null !== (yF = FF.getAttribute("aria-label")) && void 0 !== yF ? yF : FF.textContent) && void 0 !== LF ? LF : "").trim().replace(/\s+/g, " ").slice(0, 24);
-      return `${FF.tagName.toLowerCase()}${EF}${VF?` "${VF}"`:""}`
+    function JI(II) {
+      var LI, eI;
+      const AI = [...II.classList].slice(0, 2).map((II => `.${II}`)).join(""),
+        XI = (null !== (LI = null !== (eI = II.getAttribute("aria-label")) && void 0 !== eI ? eI : II.textContent) && void 0 !== LI ? LI : "").trim().replace(/\s+/g, " ").slice(0, 24);
+      return `${II.tagName.toLowerCase()}${AI}${XI?` "${XI}"`:""}`
     }
 
-    function bF(FF) {
-      const LF = Math.round(FF.left),
-        yF = Math.round(FF.top);
+    function BI(II) {
+      const LI = Math.round(II.left),
+        eI = Math.round(II.top);
       return {
-        x: LF,
-        y: yF,
-        w: Math.round(FF.right) - LF,
-        h: Math.round(FF.bottom) - yF
+        x: LI,
+        y: eI,
+        w: Math.round(II.right) - LI,
+        h: Math.round(II.bottom) - eI
       }
     }
 
-    function vF(FF, LF, yF) {
-      if (!(0, NF.d)(FF)) return null;
-      const EF = FF.getBoundingClientRect(),
-        VF = EF.right <= 0 || EF.bottom <= 0 || EF.left >= LF || EF.top >= yF;
-      return EF.width < 1 || EF.height < 1 || VF ? null : function(FF, LF) {
-        const yF = {
-          left: LF.left,
-          top: LF.top,
-          right: LF.right,
-          bottom: LF.bottom
+    function hI(II, LI, eI) {
+      if (!(0, uI.c)(II)) return null;
+      const AI = II.getBoundingClientRect(),
+        XI = AI.right <= 0 || AI.bottom <= 0 || AI.left >= LI || AI.top >= eI;
+      return AI.width < 1 || AI.height < 1 || XI ? null : function(II, LI) {
+        const eI = {
+          left: LI.left,
+          top: LI.top,
+          right: LI.right,
+          bottom: LI.bottom
         };
-        for (let EF = FF.parentElement; EF && EF !== document.body; EF = EF.parentElement) {
-          const FF = getComputedStyle(EF);
-          if ("visible" === FF.overflowX && "visible" === FF.overflowY) continue;
-          const VF = EF.getBoundingClientRect();
-          if ("auto" !== FF.overflowX && "scroll" !== FF.overflowX && "auto" !== FF.overflowY && "scroll" !== FF.overflowY) {
-            if (yF.left = Math.max(yF.left, VF.left), yF.top = Math.max(yF.top, VF.top), yF.right = Math.min(yF.right, VF.right), yF.bottom = Math.min(yF.bottom, VF.bottom), yF.right - yF.left < 1 || yF.bottom - yF.top < 1) return null
-          } else if (LF.left < VF.left - 1 || LF.top < VF.top - 1 || LF.right > VF.right + 1 || LF.bottom > VF.bottom + 1) return null
+        for (let AI = II.parentElement; AI && AI !== document.body; AI = AI.parentElement) {
+          const II = getComputedStyle(AI);
+          if ("visible" === II.overflowX && "visible" === II.overflowY) continue;
+          const XI = AI.getBoundingClientRect();
+          if ("auto" !== II.overflowX && "scroll" !== II.overflowX && "auto" !== II.overflowY && "scroll" !== II.overflowY) {
+            if (eI.left = Math.max(eI.left, XI.left), eI.top = Math.max(eI.top, XI.top), eI.right = Math.min(eI.right, XI.right), eI.bottom = Math.min(eI.bottom, XI.bottom), eI.right - eI.left < 1 || eI.bottom - eI.top < 1) return null
+          } else if (LI.left < XI.left - 1 || LI.top < XI.top - 1 || LI.right > XI.right + 1 || LI.bottom > XI.bottom + 1) return null
         }
-        return yF
-      }(FF, EF)
+        return eI
+      }(II, AI)
     }
 
-    function QF(FF, LF, yF) {
-      return document.elementFromPoint(Math.min(LF - 1, Math.max(0, FF.x + FF.w / 2)), Math.min(yF - 1, Math.max(0, FF.y + FF.h / 2)))
+    function pI(II, LI, eI) {
+      return document.elementFromPoint(Math.min(LI - 1, Math.max(0, II.x + II.w / 2)), Math.min(eI - 1, Math.max(0, II.y + II.h / 2)))
     }
 
-    function MF(FF, LF, yF, EF) {
-      for (let VF = FF; VF && !VF.contains(LF); VF = VF.parentElement) {
-        if ("none" === getComputedStyle(VF).pointerEvents) continue;
-        const FF = VF.getBoundingClientRect();
-        if (FF.width * FF.height > yF * EF * .5) return !0
+    function zI(II, LI, eI, AI) {
+      for (let XI = II; XI && !XI.contains(LI); XI = XI.parentElement) {
+        if ("none" === getComputedStyle(XI).pointerEvents) continue;
+        const II = XI.getBoundingClientRect();
+        if (II.width * II.height > eI * AI * .5) return !0
       }
       return !1
     }
 
-    function wF(FF) {
-      const LF = document.createRange(),
-        yF = [];
-      for (const VF of FF.childNodes) {
-        var EF;
-        if (VF.nodeType === Node.TEXT_NODE && null !== (EF = VF.textContent) && void 0 !== EF && EF.trim()) {
-          LF.selectNodeContents(VF);
-          for (const FF of LF.getClientRects()) FF.width >= 1 && FF.height >= 1 && yF.push(bF(FF))
+    function dI(II) {
+      const LI = document.createRange(),
+        eI = [];
+      for (const XI of II.childNodes) {
+        var AI;
+        if (XI.nodeType === Node.TEXT_NODE && null !== (AI = XI.textContent) && void 0 !== AI && AI.trim()) {
+          LI.selectNodeContents(XI);
+          for (const II of LI.getClientRects()) II.width >= 1 && II.height >= 1 && eI.push(BI(II))
         }
       }
-      return yF
+      return eI
     }
-    var aF = yF(1669);
-    const RF = {
+    var CI = eI(1615);
+    const wI = {
       error: "#ff3b30",
       warn: "#ffcc00",
       ok: "#34c759"
     };
 
-    function qF() {
-      const FF = document.createElement("div");
-      FF.id = JF, FF.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
-      const LF = document.createElement("div"),
-        yF = document.createElement("pre");
-      yF.id = "touchAuditReport", yF.style.cssText = "position:fixed;left:-10000px;top:0", FF.append(LF, yF), document.body.append(FF);
-      let NF = "";
-      (0, aF.g)("touch", (() => yF.textContent));
-      const qF = () => {
-        const FF = !(0, VF.B)(),
-          JF = function(FF) {
-            const LF = window.innerWidth,
-              yF = window.innerHeight,
-              EF = new Set(document.querySelectorAll(rF)),
-              VF = [],
-              UF = [];
-            for (const rF of document.body.querySelectorAll("*")) {
-              if (rF.closest(GF)) continue;
-              if ([...rF.childNodes].some((FF => {
-                  var LF;
-                  return FF.nodeType === Node.TEXT_NODE && (null === (LF = FF.textContent) || void 0 === LF ? void 0 : LF.trim())
-                })) && !rF.closest("input, textarea, select") && UF.push(rF), rF.matches(AF)) {
-                VF.push(rF);
+    function mI() {
+      const II = document.createElement("div");
+      II.id = vI, II.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
+      const LI = document.createElement("div"),
+        eI = document.createElement("pre");
+      eI.id = "touchAuditReport", eI.style.cssText = "position:fixed;left:-10000px;top:0", II.append(LI, eI), document.body.append(II);
+      let uI = "";
+      (0, CI.j)("touch", (() => eI.textContent));
+      const mI = () => {
+        const II = !(0, XI.A)(),
+          vI = function(II) {
+            const LI = window.innerWidth,
+              eI = window.innerHeight,
+              AI = new Set(document.querySelectorAll(yI)),
+              XI = [],
+              aI = [];
+            for (const yI of document.body.querySelectorAll("*")) {
+              if (yI.closest(cI)) continue;
+              if ([...yI.childNodes].some((II => {
+                  var LI;
+                  return II.nodeType === Node.TEXT_NODE && (null === (LI = II.textContent) || void 0 === LI ? void 0 : LI.trim())
+                })) && !yI.closest("input, textarea, select") && aI.push(yI), yI.matches(TI)) {
+                XI.push(yI);
                 continue
               }
-              const FF = getComputedStyle(rF);
-              if ("none" === FF.pointerEvents) continue;
-              const LF = "pointer" === FF.cursor && (null === rF.parentElement || "pointer" !== getComputedStyle(rF.parentElement).cursor);
-              (EF.has(rF) || LF) && VF.push(rF)
+              const II = getComputedStyle(yI);
+              if ("none" === II.pointerEvents) continue;
+              const LI = "pointer" === II.cursor && (null === yI.parentElement || "pointer" !== getComputedStyle(yI.parentElement).cursor);
+              (AI.has(yI) || LI) && XI.push(yI)
             }
-            const ZF = [],
-              pF = [],
-              uF = new Map,
-              HF = new Map;
-            for (const rF of VF) {
-              const EF = vF(rF, LF, yF);
-              if (!EF) continue;
-              const UF = bF(EF),
-                NF = QF(UF, LF, yF);
-              let JF = null;
-              const GF = rF.matches(AF) && NF instanceof HTMLCanvasElement;
-              if (NF && !rF.contains(NF) && !GF) {
-                const EF = VF.find((FF => FF !== rF && FF.contains(NF) && !FF.contains(rF)));
-                if (FF && !EF || MF(NF, rF, LF, yF)) {
-                  pF.push(`${eF(rF)} under ${eF(NF)}`);
+            const KI = [],
+              SI = [],
+              fI = new Map,
+              GI = new Map;
+            for (const yI of XI) {
+              const AI = hI(yI, LI, eI);
+              if (!AI) continue;
+              const aI = BI(AI),
+                uI = pI(aI, LI, eI);
+              let vI = null;
+              const cI = yI.matches(TI) && uI instanceof HTMLCanvasElement;
+              if (uI && !yI.contains(uI) && !cI) {
+                const AI = XI.find((II => II !== yI && II.contains(uI) && !II.contains(yI)));
+                if (II && !AI || zI(uI, yI, LI, eI)) {
+                  SI.push(`${JI(yI)} under ${JI(uI)}`);
                   continue
                 }
-                JF = eF(null !== EF && void 0 !== EF ? EF : NF)
+                vI = JI(null !== AI && void 0 !== AI ? AI : uI)
               }
-              let wF = HF.get(rF.parentElement);
-              void 0 === wF && (wF = HF.size, HF.set(rF.parentElement, wF)), uF.set(rF, ZF.length), ZF.push({
-                id: ZF.length,
-                label: eF(rF),
-                ...UF,
-                frequent: rF.matches(CF),
-                parent: wF,
+              let dI = GI.get(yI.parentElement);
+              void 0 === dI && (dI = GI.size, GI.set(yI.parentElement, dI)), fI.set(yI, KI.length), KI.push({
+                id: KI.length,
+                label: JI(yI),
+                ...aI,
+                frequent: yI.matches(HI),
+                parent: dI,
                 ancestors: [],
-                coveredBy: JF
+                coveredBy: vI
               })
             }
-            for (const [rF, AF] of uF)
-              for (let FF = rF.parentElement; FF; FF = FF.parentElement) {
-                const LF = uF.get(FF);
-                void 0 !== LF && ZF[AF].ancestors.push(LF)
+            for (const [yI, TI] of fI)
+              for (let II = yI.parentElement; II; II = II.parentElement) {
+                const LI = fI.get(II);
+                void 0 !== LI && KI[TI].ancestors.push(LI)
               }
-            const NF = [];
-            for (const rF of UF) {
-              if (!vF(rF, LF, yF)) continue;
-              const FF = wF(rF);
-              if (0 === FF.length) continue;
-              const EF = QF(FF[0], LF, yF);
-              if (EF && !rF.contains(EF) && !(EF instanceof HTMLCanvasElement) && MF(EF, rF, LF, yF)) continue;
-              const VF = [];
-              for (let LF = rF; LF; LF = LF.parentElement) {
-                const FF = uF.get(LF);
-                void 0 !== FF && VF.push(FF)
+            const uI = [];
+            for (const yI of aI) {
+              if (!hI(yI, LI, eI)) continue;
+              const II = dI(yI);
+              if (0 === II.length) continue;
+              const AI = pI(II[0], LI, eI);
+              if (AI && !yI.contains(AI) && !(AI instanceof HTMLCanvasElement) && zI(AI, yI, LI, eI)) continue;
+              const XI = [];
+              for (let LI = yI; LI; LI = LI.parentElement) {
+                const II = fI.get(LI);
+                void 0 !== II && XI.push(II)
               }
-              const UF = "currentCSSZoom" in rF ? rF.currentCSSZoom : 1,
-                ZF = Math.round(parseFloat(getComputedStyle(rF).fontSize) * UF * 10) / 10;
-              NF.push({
-                label: eF(rF),
-                size: ZF,
-                lines: FF,
-                within: VF
+              const aI = "currentCSSZoom" in yI ? yI.currentCSSZoom : 1,
+                KI = Math.round(parseFloat(getComputedStyle(yI).fontSize) * aI * 10) / 10;
+              uI.push({
+                label: JI(yI),
+                size: KI,
+                lines: II,
+                within: XI
               })
             }
             return {
-              vw: LF,
-              vh: yF,
-              targets: ZF,
-              texts: NF,
-              underOverlay: pF
+              vw: LI,
+              vh: eI,
+              targets: KI,
+              texts: uI,
+              underOverlay: SI
             }
-          }(FF),
+          }(II),
           {
-            vw: qF,
-            vh: gF,
-            targets: fF
-          } = JF,
-          tF = "inGame" === EF.b.get("gameState") && !FF && qF > gF,
-          XF = function(FF, LF) {
+            vw: mI,
+            vh: UI,
+            targets: sI
+          } = vI,
+          WI = "inGame" === AI.e.get("gameState") && !II && mI > UI,
+          FI = function(II, LI) {
             let {
-              vw: yF,
-              vh: EF,
-              targets: VF,
-              texts: HF
-            } = FF;
-            const NF = [],
-              rF = (FF, LF, yF, EF) => {
-                NF.push({
-                  rule: FF,
-                  severity: LF,
-                  label: yF.label,
-                  id: yF.id,
-                  detail: EF
+              vw: eI,
+              vh: AI,
+              targets: XI,
+              texts: GI
+            } = II;
+            const uI = [],
+              yI = (II, LI, eI, AI) => {
+                uI.push({
+                  rule: II,
+                  severity: LI,
+                  label: eI.label,
+                  id: eI.id,
+                  detail: AI
                 })
               },
-              AF = ZF(yF, EF);
-            for (const ZF of VF) {
-              const FF = Math.min(ZF.w, ZF.h);
-              if ((ZF.x < -1 || ZF.y < -1 || ZF.x + ZF.w > yF + 1 || ZF.y + ZF.h > EF + 1) && rF("off-screen", "error", ZF, `${ZF.w}\xd7${ZF.h} at ${ZF.x},${ZF.y} runs off the ${yF}\xd7${EF} screen`), null !== ZF.coveredBy && rF("covered", "error", ZF, `a tap on its centre lands on ${ZF.coveredBy}`), FF < UF.c.minTarget ? rF("too-small", ZF.ancestors.length > 0 ? "warn" : "error", ZF, `${ZF.w}\xd7${ZF.h}, under ${UF.c.minTarget} px`) : ZF.frequent && FF < UF.c.minFrequent && rF("small-frequent", "warn", ZF, `pressed constantly but ${ZF.w}\xd7${ZF.h}, under ${UF.c.minFrequent} px`), LF && ZF.frequent) {
-                const FF = ZF.x + ZF.w / 2,
-                  LF = ZF.y + ZF.h / 2,
-                  VF = Math.min(Math.hypot(FF, EF - LF), Math.hypot(yF - FF, EF - LF));
-                VF > UF.c.reachPx && rF("out-of-reach", "warn", ZF, `centre ${Math.round(VF)} px from the nearer thumb, beyond ${UF.c.reachPx} px`)
+              TI = KI(eI, AI);
+            for (const KI of XI) {
+              const II = Math.min(KI.w, KI.h);
+              if ((KI.x < -1 || KI.y < -1 || KI.x + KI.w > eI + 1 || KI.y + KI.h > AI + 1) && yI("off-screen", "error", KI, `${KI.w}\xd7${KI.h} at ${KI.x},${KI.y} runs off the ${eI}\xd7${AI} screen`), null !== KI.coveredBy && yI("covered", "error", KI, `a tap on its centre lands on ${KI.coveredBy}`), II < aI.b.minTarget ? yI("too-small", KI.ancestors.length > 0 ? "warn" : "error", KI, `${KI.w}\xd7${KI.h}, under ${aI.b.minTarget} px`) : KI.frequent && II < aI.b.minFrequent && yI("small-frequent", "warn", KI, `pressed constantly but ${KI.w}\xd7${KI.h}, under ${aI.b.minFrequent} px`), LI && KI.frequent) {
+                const II = KI.x + KI.w / 2,
+                  LI = KI.y + KI.h / 2,
+                  XI = Math.min(Math.hypot(II, AI - LI), Math.hypot(eI - II, AI - LI));
+                XI > aI.b.reachPx && yI("out-of-reach", "warn", KI, `centre ${Math.round(XI)} px from the nearer thumb, beyond ${aI.b.reachPx} px`)
               }
-              LF && uF(ZF, AF) > 0 && rF("in-play-area", "warn", ZF, "in the middle of the screen, where players look and tap to play")
+              LI && fI(KI, TI) > 0 && yI("in-play-area", "warn", KI, "in the middle of the screen, where players look and tap to play")
             }
-            for (let ZF = 0; ZF < VF.length; ZF++)
-              for (let FF = ZF + 1; FF < VF.length; FF++) {
-                const LF = VF[ZF],
-                  yF = VF[FF];
-                if (LF.ancestors.includes(yF.id) || yF.ancestors.includes(LF.id)) continue;
-                const EF = Math.round(pF(LF, yF)),
-                  HF = LF.parent === yF.parent && (0 === EF || LF.w === yF.w && LF.h === yF.h);
-                uF(LF, yF) > 1 ? (rF("overlap", "error", LF, `overlaps ${yF.label}: a tap there is ambiguous`), rF("overlap", "error", yF, `overlaps ${LF.label}: a tap there is ambiguous`)) : !HF && EF < UF.c.minGap && (rF("crowded", "warn", LF, `${EF} px from ${yF.label}, under ${UF.c.minGap} px`), rF("crowded", "warn", yF, `${EF} px from ${LF.label}, under ${UF.c.minGap} px`))
+            for (let KI = 0; KI < XI.length; KI++)
+              for (let II = KI + 1; II < XI.length; II++) {
+                const LI = XI[KI],
+                  eI = XI[II];
+                if (LI.ancestors.includes(eI.id) || eI.ancestors.includes(LI.id)) continue;
+                const AI = Math.round(SI(LI, eI)),
+                  GI = LI.parent === eI.parent && (0 === AI || LI.w === eI.w && LI.h === eI.h);
+                fI(LI, eI) > 1 ? (yI("overlap", "error", LI, `overlaps ${eI.label}: a tap there is ambiguous`), yI("overlap", "error", eI, `overlaps ${LI.label}: a tap there is ambiguous`)) : !GI && AI < aI.b.minGap && (yI("crowded", "warn", LI, `${AI} px from ${eI.label}, under ${aI.b.minGap} px`), yI("crowded", "warn", eI, `${AI} px from ${LI.label}, under ${aI.b.minGap} px`))
               }
-            for (const ZF of HF) {
-              ZF.size < UF.c.minText && NF.push({
+            for (const KI of GI) {
+              KI.size < aI.b.minText && uI.push({
                 rule: "small-text",
                 severity: "warn",
-                label: ZF.label,
+                label: KI.label,
                 id: null,
-                detail: `${ZF.size} px text, under ${UF.c.minText} px`
+                detail: `${KI.size} px text, under ${aI.b.minText} px`
               });
-              for (const FF of VF) {
-                const LF = ZF.lines.some((LF => uF(LF, FF) > 1));
-                !ZF.within.includes(FF.id) && LF && rF("text-over-target", "warn", FF, `${ZF.label} lies over it: a tap there may miss, and the text hides the control`)
+              for (const II of XI) {
+                const LI = KI.lines.some((LI => fI(LI, II) > 1));
+                !KI.within.includes(II.id) && LI && yI("text-over-target", "warn", II, `${KI.label} lies over it: a tap there may miss, and the text hides the control`)
               }
             }
-            return NF
-          }(JF, tF);
-        let kF = `<svg width="${qF}" height="${gF}" style="position:absolute;inset:0">`;
-        if (tF) {
-          for (const LF of [0, qF]) kF += `<circle cx="${LF}" cy="${gF}" r="${UF.c.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
-          const FF = ZF(qF, gF);
-          kF += `<rect x="${FF.x}" y="${FF.y}" width="${FF.w}" height="${FF.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
+            return uI
+          }(vI, WI);
+        let lI = `<svg width="${mI}" height="${UI}" style="position:absolute;inset:0">`;
+        if (WI) {
+          for (const LI of [0, mI]) lI += `<circle cx="${LI}" cy="${UI}" r="${aI.b.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
+          const II = KI(mI, UI);
+          lI += `<rect x="${II.x}" y="${II.y}" width="${II.w}" height="${II.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
         }
-        LF.innerHTML = `${kF}</svg>`;
-        for (const yF of fF) {
-          const FF = RF[HF(yF.id, XF)],
-            EF = document.createElement("div");
-          EF.style.cssText = `position:absolute;left:${yF.x}px;top:${yF.y}px;width:${yF.w}px;height:${yF.h}px;box-sizing:border-box;border:2px solid ${FF}`;
-          const VF = document.createElement("span");
-          VF.textContent = `${yF.w}\xd7${yF.h}`, VF.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${FF};color:#000`, EF.append(VF), LF.append(EF)
+        LI.innerHTML = `${lI}</svg>`;
+        for (const eI of sI) {
+          const II = wI[GI(eI.id, FI)],
+            AI = document.createElement("div");
+          AI.style.cssText = `position:absolute;left:${eI.x}px;top:${eI.y}px;width:${eI.w}px;height:${eI.h}px;box-sizing:border-box;border:2px solid ${II}`;
+          const XI = document.createElement("span");
+          XI.textContent = `${eI.w}\xd7${eI.h}`, XI.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${II};color:#000`, AI.append(XI), LI.append(AI)
         }
-        const PF = XF.filter((FF => "error" === FF.severity)),
-          nF = XF.filter((FF => "warn" === FF.severity)),
-          IF = fF.map((FF => Math.min(FF.w, FF.h))),
-          DF = `touch audit ${qF}\xd7${gF}${tF?", game HUD":""}: ${fF.length} targets${IF.length>0?`, smallest ${Math.min(...IF)} px`:""}, ${PF.length} errors, ${nF.length} warnings`;
-        yF.textContent = [DF, ...[...PF, ...nF].map((FF => `${FF.severity} ${FF.rule}: ${FF.label}: ${FF.detail}`)), ...JF.underOverlay.map((FF => `left out: ${FF}`)), "targets:", ...fF.map((FF => `${FF.label} ${FF.w}\xd7${FF.h} at ${FF.x},${FF.y}${FF.frequent?" (frequent)":""}`))].join("\n"), DF !== NF && (NF = DF, (0, aF.i)("touch", DF))
+        const nI = FI.filter((II => "error" === II.severity)),
+          DI = FI.filter((II => "warn" === II.severity)),
+          OI = sI.map((II => Math.min(II.w, II.h))),
+          MI = `touch audit ${mI}\xd7${UI}${WI?", game HUD":""}: ${sI.length} targets${OI.length>0?`, smallest ${Math.min(...OI)} px`:""}, ${nI.length} errors, ${DI.length} warnings`;
+        eI.textContent = [MI, ...[...nI, ...DI].map((II => `${II.severity} ${II.rule}: ${II.label}: ${II.detail}`)), ...vI.underOverlay.map((II => `left out: ${II}`)), "targets:", ...sI.map((II => `${II.label} ${II.w}\xd7${II.h} at ${II.x},${II.y}${II.frequent?" (frequent)":""}`))].join("\n"), MI !== uI && (uI = MI, (0, CI.l)("touch", MI))
       };
-      qF(), setInterval(qF, 2e3)
+      mI(), setInterval(mI, 2e3)
     }
   },
-  7620: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => EF
+  7528: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => AI
     });
-    const EF = {
+    const AI = {
       minTarget: 44,
       minFrequent: 60,
       minGap: 8,
@@ -307,4 +307,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

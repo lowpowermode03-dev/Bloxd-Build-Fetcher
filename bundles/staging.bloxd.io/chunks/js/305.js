@@ -1,215 +1,215 @@
 export const id = 305;
 export const ids = [305];
 export const modules = {
-  41627: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      rasterNametag: () => ZF
+  41494: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      rasterNametag: () => KI
     });
-    var EF = yF(41634),
-      VF = yF(41636),
-      UF = yF(41704);
-    async function ZF(FF) {
-      var LF;
-      await UF.m.load();
-      const yF = {
-          name: FF.name,
+    var AI = eI(41503),
+      XI = eI(41510),
+      aI = eI(41598);
+    async function KI(II) {
+      var LI;
+      await aI.j.load();
+      const eI = {
+          name: II.name,
           info: null,
-          colour: null !== (LF = FF.nameColour) && void 0 !== LF ? LF : "default",
-          ranks: FF.ranks,
+          colour: null !== (LI = II.nameColour) && void 0 !== LI ? LI : "default",
+          ranks: II.ranks,
           effects: [],
           health: null,
-          sN: null,
+          ku: null,
           hideNameSeed: null,
-          player: !FF.isYou && void 0 === FF.relation
+          player: !II.isYou && void 0 === II.relation
         },
-        ZF = document.createElement("canvas");
-      ZF.getContext("2d", {
+        KI = document.createElement("canvas");
+      KI.getContext("2d", {
         willReadFrequently: !0
       });
-      const [pF, uF] = (0, VF.c)((0, VF.g)(EF.b.Nametag, yF), ZF, !0);
-      return 0 === pF || 0 === uF ? null : {
-        src: ZF.toDataURL("image/png"),
-        width: pF,
-        height: uF
+      const [SI, fI] = (0, XI.e)((0, XI.i)(AI.e.Nametag, eI), KI, !0);
+      return 0 === SI || 0 === fI ? null : {
+        src: KI.toDataURL("image/png"),
+        width: SI,
+        height: fI
       }
     }
   },
-  41584: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      holdPreviewsLow: () => UF.e,
-      openLiveFigure: () => fF,
-      pageRenderBackend: () => MF.N,
-      rasterNametag: () => QF.rasterNametag,
-      yoursOnly: () => wF
+  41469: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      holdPreviewsLow: () => aI.d,
+      openLiveFigure: () => sI,
+      pageRenderBackend: () => zI.I,
+      rasterNametag: () => pI.rasterNametag,
+      yoursOnly: () => dI
     });
-    var EF = yF(4483),
-      VF = yF(39377),
-      UF = yF(41591),
-      ZF = yF(41593),
-      pF = yF(5673),
-      uF = yF(6440);
-    var HF = yF(41602),
-      NF = yF(41611);
-    const rF = 16,
-      AF = 40;
-    let CF = null;
+    var AI = eI(4388),
+      XI = eI(39272),
+      aI = eI(41471),
+      KI = eI(41473),
+      SI = eI(5550),
+      fI = eI(6305);
+    var GI = eI(41480),
+      uI = eI(41485);
+    const yI = 16,
+      TI = 40;
+    let HI = null;
 
-    function JF(FF, LF) {
+    function vI(II, LI) {
       let {
-        canvas: yF,
-        x: EF,
-        width: VF
-      } = FF;
-      if (0 === VF || 0 === yF.height) return null;
-      if (CF ??= document.createElement("canvas").getContext("2d", {
+        canvas: eI,
+        x: AI,
+        width: XI
+      } = II;
+      if (0 === XI || 0 === eI.height) return null;
+      if (HI ??= document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
-        }), null === CF) return null;
-      const UF = CF.canvas;
-      UF.height = Math.min(yF.height, LF), UF.width = Math.max(1, Math.round(VF * UF.height / yF.height));
-      const ZF = CF;
-      return ZF.imageSmoothingQuality = "high", ZF.drawImage(yF, EF, 0, VF, yF.height, 0, 0, UF.width, UF.height), {
-        cols: UF.width,
-        rows: UF.height,
-        pixels: ZF.getImageData(0, 0, UF.width, UF.height).data
+        }), null === HI) return null;
+      const aI = HI.canvas;
+      aI.height = Math.min(eI.height, LI), aI.width = Math.max(1, Math.round(XI * aI.height / eI.height));
+      const KI = HI;
+      return KI.imageSmoothingQuality = "high", KI.drawImage(eI, AI, 0, XI, eI.height, 0, 0, aI.width, aI.height), {
+        cols: aI.width,
+        rows: aI.height,
+        pixels: KI.getImageData(0, 0, aI.width, aI.height).data
       }
     }
-    var GF = yF(727),
-      eF = yF(4598);
-    const bF = 30,
-      vF = 1e4;
-    var QF = yF(41627),
-      MF = yF(41740);
-    const wF = !1,
-      aF = (RF = {
-        joinedAt: UF.x,
-        playable: UF.z
+    var cI = eI(757),
+      JI = eI(4503);
+    const BI = 30,
+      hI = 1e4;
+    var pI = eI(41494),
+      zI = eI(41643);
+    const dI = !1,
+      CI = (wI = {
+        joinedAt: aI.C,
+        playable: aI.D
       }, {
         minGapMs: () => {
-          const FF = RF.joinedAt();
-          return null !== FF && qF() - FF >= 1500 && !RF.playable() ? 1e3 : 250
+          const II = wI.joinedAt();
+          return null !== II && mI() - II >= 1500 && !wI.playable() ? 1e3 : 250
         },
-        now: qF = () => performance.now()
+        now: mI = () => performance.now()
       });
-    var RF, qF;
-    const gF = ZF.d * uF.d / uF.b;
+    var wI, mI;
+    const UI = KI.b * fI.f / fI.c;
 
-    function fF(FF, LF, yF, uF) {
-      const CF = VF.g.openCharacter(FF, "player");
-      let QF = !1,
-        MF = !1,
-        wF = null,
-        RF = {
-          alpha: EF.c.player.yaw,
-          beta: EF.c.player.pitch
+    function sI(II, LI, eI, fI) {
+      const HI = XI.h.openCharacter(II, "player");
+      let pI = !1,
+        zI = !1,
+        dI = null,
+        wI = {
+          alpha: AI.b.player.yaw,
+          beta: AI.b.player.pitch
         };
-      let qF = null,
-        fF = null;
-      const tF = async () => {
-        const FF = CF.dev.canvas(),
-          LF = await (EF = () => FF.isConnected && function(FF) {
-            const LF = JF((0, HF.e)(FF), rF);
-            return null !== LF && (0, NF.c)(LF.pixels)
-          }(FF), VF = UF.b, ZF = () => !QF && CF.isReady(), pF = aF, new Promise((FF => {
-            let LF = Number.NEGATIVE_INFINITY;
-            const yF = () => {
-              VF((() => {
+      let mI = null,
+        sI = null;
+      const WI = async () => {
+        const II = HI.dev.canvas(),
+          LI = await (AI = () => II.isConnected && function(II) {
+            const LI = vI((0, GI.b)(II), yI);
+            return null !== LI && (0, uI.b)(LI.pixels)
+          }(II), XI = aI.c, KI = () => !pI && HI.isReady(), SI = CI, new Promise((II => {
+            let LI = Number.NEGATIVE_INFINITY;
+            const eI = () => {
+              XI((() => {
                 try {
-                  if (!ZF()) return void FF(!1);
-                  const VF = pF.now(),
-                    UF = "function" === typeof pF.minGapMs ? pF.minGapMs() : pF.minGapMs;
-                  if (VF - LF >= UF && (LF = VF, EF())) return void FF(!0);
-                  yF()
-                } catch (VF) {
-                  console.warn("[loading-character] couldn't read a figure's frame", VF), FF(!1)
+                  if (!KI()) return void II(!1);
+                  const XI = SI.now(),
+                    aI = "function" === typeof SI.minGapMs ? SI.minGapMs() : SI.minGapMs;
+                  if (XI - LI >= aI && (LI = XI, AI())) return void II(!0);
+                  eI()
+                } catch (XI) {
+                  console.warn("[loading-character] couldn't read a figure's frame", XI), II(!1)
                 }
               }))
             };
-            yF()
+            eI()
           })));
-        var EF, VF, ZF, pF;
-        return !LF || QF || MF || (MF = !0, yF(!0)), LF
+        var AI, XI, KI, SI;
+        return !LI || pI || zI || (zI = !0, eI(!0)), LI
       };
-      return CF.ready.then((() => !QF && function(FF, LF, yF) {
-        for (const ZF of GF.r) {
-          var EF;
-          FF.setCosmetic(ZF, null !== (EF = LF.cosmetics[ZF]) && void 0 !== EF ? EF : (0, eF.c)(ZF))
+      return HI.ready.then((() => !pI && function(II, LI, eI) {
+        for (const KI of cI.r) {
+          var AI;
+          II.setCosmetic(KI, null !== (AI = LI.cosmetics[KI]) && void 0 !== AI ? AI : (0, JI.c)(KI))
         }
-        const VF = Promise.all(GF.r.map((LF => FF.untilDrawn(LF)))).then((() => !0)),
-          UF = new Promise((FF => {
+        const XI = Promise.all(cI.r.map((LI => II.untilDrawn(LI)))).then((() => !0)),
+          aI = new Promise((II => {
             setTimeout((() => {
-              yF((() => {
-                FF(!1)
+              eI((() => {
+                II(!1)
               }))
-            }), vF)
+            }), hI)
           }));
-        return Promise.race([VF, UF])
-      }(CF, LF, UF.b))).then((async FF => {
-        if (!QF && CF.isReady() && await tF() && FF) return (0, HF.h)(CF.dev.canvas(), (() => !QF && CF.isReady()), uF, bF)
-      })).catch((FF => {
-        console.warn("[loading-character] a figure couldn't draw", FF)
+        return Promise.race([XI, aI])
+      }(HI, LI, aI.c))).then((async II => {
+        if (!pI && HI.isReady() && await WI() && II) return (0, GI.f)(HI.dev.canvas(), (() => !pI && HI.isReady()), fI, BI)
+      })).catch((II => {
+        console.warn("[loading-character] a figure couldn't draw", II)
       })), {
-        resize: (FF, LF) => {
-          const EF = (0, ZF.g)(FF, LF, window.devicePixelRatio, void 0, gF),
-            VF = null !== wF && (wF[0] !== EF[0] || wF[1] !== EF[1]);
-          wF = EF, CF.resize(FF, LF, gF), VF && MF && (MF = !1, yF(!1), tF())
+        resize: (II, LI) => {
+          const AI = (0, KI.d)(II, LI, window.devicePixelRatio, void 0, UI),
+            XI = null !== dI && (dI[0] !== AI[0] || dI[1] !== AI[1]);
+          dI = AI, HI.resize(II, LI, UI), XI && zI && (zI = !1, eI(!1), WI())
         },
-        turn: (FF, LF) => {
-          !QF && CF.isReady() && ((FF, LF) => {
-            RF = (0, pF.l)(RF, FF, LF), CF.setOrbit({
-              yaw: RF.alpha,
-              pitch: RF.beta
+        turn: (II, LI) => {
+          !pI && HI.isReady() && ((II, LI) => {
+            wI = (0, SI.g)(wI, II, LI), HI.setOrbit({
+              yaw: wI.alpha,
+              pitch: wI.beta
             })
-          })(FF, LF)
+          })(II, LI)
         },
         readHitMask: () => {
-          var FF;
-          null === (FF = fF) || void 0 === FF || FF();
-          const LF = FF => {
-            fF = (0, UF.b)((() => {
-              fF = null;
-              const yF = CF.dev.canvas(),
-                EF = !QF && CF.isReady() && yF.isConnected ? function(FF) {
-                  const LF = JF({
-                    canvas: FF,
+          var II;
+          null === (II = sI) || void 0 === II || II();
+          const LI = II => {
+            sI = (0, aI.c)((() => {
+              sI = null;
+              const eI = HI.dev.canvas(),
+                AI = !pI && HI.isReady() && eI.isConnected ? function(II) {
+                  const LI = vI({
+                    canvas: II,
                     x: 0,
-                    width: FF.width
-                  }, AF);
-                  if (null === LF || !(0, NF.c)(LF.pixels)) return null;
-                  const yF = new Uint8Array(LF.cols * LF.rows);
-                  for (let EF = 0; EF < yF.length; EF++) yF[EF] = 0 !== LF.pixels[4 * EF + 3] ? 1 : 0;
+                    width: II.width
+                  }, TI);
+                  if (null === LI || !(0, uI.b)(LI.pixels)) return null;
+                  const eI = new Uint8Array(LI.cols * LI.rows);
+                  for (let AI = 0; AI < eI.length; AI++) eI[AI] = 0 !== LI.pixels[4 * AI + 3] ? 1 : 0;
                   return {
-                    cols: LF.cols,
-                    rows: LF.rows,
-                    drawn: yF
+                    cols: LI.cols,
+                    rows: LI.rows,
+                    drawn: eI
                   }
-                }(yF) : null;
-              null !== EF ? qF = EF : FF > 1 && !QF && LF(FF - 1)
+                }(eI) : null;
+              null !== AI ? mI = AI : II > 1 && !pI && LI(II - 1)
             }))
           };
-          LF(bF)
+          LI(BI)
         },
-        hitMask: () => qF,
+        hitMask: () => mI,
         close: () => {
-          var FF;
-          QF = !0, null === (FF = fF) || void 0 === FF || FF(), CF.close()
+          var II;
+          pI = !0, null === (II = sI) || void 0 === II || II(), HI.close()
         }
       }
     }
   },
-  41593: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => EF,
-      g: () => UF
+  41473: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => AI,
+      d: () => aI
     });
-    const EF = 4e5,
-      VF = 2;
+    const AI = 4e5,
+      XI = 2;
 
-    function UF(FF, LF, yF) {
-      let [UF, ZF] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [FF, LF], pF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : EF, uF = Math.min(Number.isFinite(yF) && yF > 0 ? yF : 1, VF);
-      const HF = Math.max(0, UF, FF) * Math.max(0, ZF, LF) * uF * uF;
-      return HF > pF && (uF *= Math.sqrt(pF / HF)), [Math.max(1, Math.floor(Math.max(0, FF) * uF)), Math.max(1, Math.floor(Math.max(0, LF) * uF))]
+    function aI(II, LI, eI) {
+      let [aI, KI] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [II, LI], SI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : AI, fI = Math.min(Number.isFinite(eI) && eI > 0 ? eI : 1, XI);
+      const GI = Math.max(0, aI, II) * Math.max(0, KI, LI) * fI * fI;
+      return GI > SI && (fI *= Math.sqrt(SI / GI)), [Math.max(1, Math.floor(Math.max(0, II) * fI)), Math.max(1, Math.floor(Math.max(0, LI) * fI))]
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

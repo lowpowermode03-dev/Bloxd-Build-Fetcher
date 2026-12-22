@@ -1,313 +1,313 @@
 export const id = 303;
 export const ids = [303];
 export const modules = {
-  41643: (FF, LF, yF) => {
-    function EF(FF, LF, yF) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(FF, LF).getContext("2d", yF);
-      const EF = document.createElement("canvas");
-      return EF.width = FF, EF.height = LF, EF.getContext("2d", yF)
+  41517: (II, LI, eI) => {
+    function AI(II, LI, eI) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(II, LI).getContext("2d", eI);
+      const AI = document.createElement("canvas");
+      return AI.width = II, AI.height = LI, AI.getContext("2d", eI)
     }
 
-    function VF(FF, LF) {
-      return FF.getContext("2d", LF)
+    function XI(II, LI) {
+      return II.getContext("2d", LI)
     }
-    yF.d(LF, {
-      b: () => VF,
-      e: () => EF
+    eI.d(LI, {
+      e: () => XI,
+      f: () => AI
     })
   },
-  41889: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => pF
+  41782: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => SI
     });
-    const EF = 1 << 20,
-      VF = 1 << 21,
-      UF = 1024,
-      ZF = 2048;
+    const AI = 1 << 20,
+      XI = 1 << 21,
+      aI = 1024,
+      KI = 2048;
 
-    function pF(FF, LF, yF) {
-      const pF = FF + EF,
-        uF = LF + UF,
-        HF = yF + EF;
-      return pF < 0 || pF >= VF || HF < 0 || HF >= VF || uF < 0 || uF >= ZF ? -1 : (pF * VF + HF) * ZF + uF
+    function SI(II, LI, eI) {
+      const SI = II + AI,
+        fI = LI + aI,
+        GI = eI + AI;
+      return SI < 0 || SI >= XI || GI < 0 || GI >= XI || fI < 0 || fI >= KI ? -1 : (SI * XI + GI) * KI + fI
     }
   },
-  41885: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => EF,
-      c: () => ZF,
-      e: () => VF,
-      f: () => UF,
-      j: () => NF,
-      n: () => HF,
-      r: () => uF,
-      v: () => pF
+  41779: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => AI,
+      d: () => KI,
+      g: () => XI,
+      h: () => aI,
+      l: () => uI,
+      n: () => GI,
+      r: () => fI,
+      v: () => SI
     });
-    yF(5826);
-    yF(41889);
+    eI(5700);
+    eI(41782);
 
-    function EF(FF) {}
+    function AI(II) {}
 
-    function VF(FF) {}
+    function XI(II) {}
 
-    function UF(FF) {}
+    function aI(II) {}
 
-    function ZF(FF) {}
+    function KI(II) {}
 
-    function pF(FF) {}
+    function SI(II) {}
 
-    function uF(FF, LF, yF) {}
+    function fI(II, LI, eI) {}
 
-    function HF(FF) {}
+    function GI(II) {}
 
-    function NF(FF) {}
+    function uI(II) {}
   },
-  41876: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => wF,
-      g: () => eF,
-      k: () => TF,
-      l: () => kF,
-      o: () => jF,
-      p: () => IF,
-      t: () => DF,
-      u: () => MF,
-      y: () => vF,
-      C: () => QF,
-      F: () => XF,
-      H: () => sF,
-      I: () => qF,
-      L: () => hF,
-      M: () => xF,
-      Q: () => WF,
-      U: () => cF
+  41769: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => dI,
+      g: () => JI,
+      i: () => bI,
+      m: () => lI,
+      q: () => tI,
+      r: () => OI,
+      s: () => MI,
+      w: () => zI,
+      z: () => hI,
+      D: () => pI,
+      H: () => FI,
+      J: () => YI,
+      L: () => mI,
+      M: () => iI,
+      P: () => PI,
+      T: () => NI,
+      V: () => jI
     });
-    var EF = yF(7751),
-      VF = yF(41883),
-      UF = (yF(41885), yF(6));
-    class ZF {
-      constructor(FF, LF) {
-        this.memory = FF, this.access = LF, this.cursor = 0, this.dropped = 0, this.buffer = null, this.ptr = 0, this.capacity = 0, this.u32 = new UF.i(0), this.f32 = new UF.f(0), this.u8 = new UF.e(0), this.dataView = new UF.h(new ArrayBuffer(0)), this.refresh()
+    var AI = eI(7670),
+      XI = eI(41772),
+      aI = (eI(41779), eI(10));
+    class KI {
+      constructor(II, LI) {
+        this.memory = II, this.access = LI, this.cursor = 0, this.dropped = 0, this.buffer = null, this.ptr = 0, this.capacity = 0, this.u32 = new aI.l(0), this.f32 = new aI.g(0), this.u8 = new aI.d(0), this.dataView = new aI.k(new ArrayBuffer(0)), this.refresh()
       }
       refresh() {
-        this.ptr = this.access.ptr(), this.capacity = this.access.capacity(), this.buffer = (0, UF.B)(this.memory()), this.u32 = new UF.i(this.buffer, this.ptr, this.capacity >>> 2), this.f32 = new UF.f(this.buffer, this.ptr, this.capacity >>> 2), this.u8 = new UF.e(this.buffer, this.ptr, this.capacity), this.dataView = new UF.h(this.buffer, this.ptr, this.capacity)
+        this.ptr = this.access.ptr(), this.capacity = this.access.capacity(), this.buffer = (0, aI.D)(this.memory()), this.u32 = new aI.l(this.buffer, this.ptr, this.capacity >>> 2), this.f32 = new aI.g(this.buffer, this.ptr, this.capacity >>> 2), this.u8 = new aI.d(this.buffer, this.ptr, this.capacity), this.dataView = new aI.k(this.buffer, this.ptr, this.capacity)
       }
       ensureViews() {
-        (0, UF.B)(this.memory()) !== this.buffer && this.refresh()
+        (0, aI.D)(this.memory()) !== this.buffer && this.refresh()
       }
       get view() {
         return this.ensureViews(), this.dataView
       }
-      room(FF) {
-        return !!this.fits(FF) || (this.dropped++, !1)
+      room(II) {
+        return !!this.fits(II) || (this.dropped++, !1)
       }
-      fits(FF) {
-        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.cursor;
+      fits(II) {
+        let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.cursor;
         this.ensureViews();
-        const yF = LF + FF;
-        return yF <= this.capacity || yF <= EF.kd && 0 !== this.access.reserve(yF) && (this.refresh(), yF <= this.capacity)
+        const eI = LI + II;
+        return eI <= this.capacity || eI <= AI.Fc && 0 !== this.access.reserve(eI) && (this.refresh(), eI <= this.capacity)
       }
-      consume(FF) {
-        const LF = this.cursor - FF;
-        LF > 0 && FF > 0 && (this.ensureViews(), this.u8.copyWithin(0, FF, this.cursor)), this.cursor = LF > 0 ? LF : 0
+      consume(II) {
+        const LI = this.cursor - II;
+        LI > 0 && II > 0 && (this.ensureViews(), this.u8.copyWithin(0, II, this.cursor)), this.cursor = LI > 0 ? LI : 0
       }
-      writeRecord(FF, LF, yF, VF, UF) {
-        if (!this.room(EF.Nb)) return !1;
-        const ZF = this.cursor >>> 2;
-        return this.u32[ZF] = 65535 & FF | (65535 & LF) << 16, this.f32[ZF + 1] = yF, this.f32[ZF + 2] = VF, this.u32[ZF + 3] = UF >>> 0, this.cursor += EF.Nb, !0
+      writeRecord(II, LI, eI, XI, aI) {
+        if (!this.room(AI.Cb)) return !1;
+        const KI = this.cursor >>> 2;
+        return this.u32[KI] = 65535 & II | (65535 & LI) << 16, this.f32[KI + 1] = eI, this.f32[KI + 2] = XI, this.u32[KI + 3] = aI >>> 0, this.cursor += AI.Cb, !0
       }
-      writeOptions(FF, LF) {
-        const yF = LF.byteLength,
-          VF = EF.Nb + (0, EF.Qe)(yF);
-        if (!this.fits(VF)) return !1;
-        const UF = this.cursor,
-          ZF = UF >>> 2;
-        this.u32[ZF] = EF.Rb.Options, this.u32[ZF + 1] = yF, this.u32[ZF + 2] = 0, this.u32[ZF + 3] = FF >>> 0;
-        const pF = UF + EF.Nb;
-        return this.u8.set(LF, pF), this.u8.fill(0, pF + yF, UF + VF), this.cursor += VF, !0
+      writeOptions(II, LI) {
+        const eI = LI.byteLength,
+          XI = AI.Cb + (0, AI.qe)(eI);
+        if (!this.fits(XI)) return !1;
+        const aI = this.cursor,
+          KI = aI >>> 2;
+        this.u32[KI] = AI.Eb.Options, this.u32[KI + 1] = eI, this.u32[KI + 2] = 0, this.u32[KI + 3] = II >>> 0;
+        const SI = aI + AI.Cb;
+        return this.u8.set(LI, SI), this.u8.fill(0, SI + eI, aI + XI), this.cursor += XI, !0
       }
-      writeWorkerRecord(FF, LF, yF, VF, UF, ZF) {
-        const pF = ZF.byteLength,
-          uF = EF.ge + (0, EF.Qe)(pF);
-        if (pF > EF.ee) return this.dropped++, !1;
-        if (!this.room(uF)) return !1;
-        const HF = this.cursor,
-          NF = HF >>> 2;
-        this.u32[NF] = FF >>> 0, this.u32[NF + 1] = 65535 & LF | (65535 & yF) << 16, this.u32[NF + 2] = VF >>> 0, this.u32[NF + 3] = UF >>> 0, this.u32[NF + 4] = pF;
-        const rF = HF + EF.ge;
-        return this.u8.set(ZF, rF), this.u8.fill(0, rF + pF, HF + uF), this.cursor += uF, !0
+      writeWorkerRecord(II, LI, eI, XI, aI, KI) {
+        const SI = KI.byteLength,
+          fI = AI.Hd + (0, AI.qe)(SI);
+        if (SI > AI.Fd) return this.dropped++, !1;
+        if (!this.room(fI)) return !1;
+        const GI = this.cursor,
+          uI = GI >>> 2;
+        this.u32[uI] = II >>> 0, this.u32[uI + 1] = 65535 & LI | (65535 & eI) << 16, this.u32[uI + 2] = XI >>> 0, this.u32[uI + 3] = aI >>> 0, this.u32[uI + 4] = SI;
+        const yI = GI + AI.Hd;
+        return this.u8.set(KI, yI), this.u8.fill(0, yI + SI, GI + fI), this.cursor += fI, !0
       }
       written() {
         return this.ensureViews(), this.u8.subarray(0, this.cursor)
       }
-      writeFrame(FF, LF) {
-        return this.writeNet(EF.yc.Frame, FF, LF)
+      writeFrame(II, LI) {
+        return this.writeNet(AI.cc.Frame, II, LI)
       }
-      writeOpen(FF) {
-        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return this.writeNet(EF.yc.Open, FF, uF(LF))
+      writeOpen(II) {
+        let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.writeNet(AI.cc.Open, II, fI(LI))
       }
-      writeClose(FF) {
-        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return this.writeNet(EF.yc.Close, FF, uF(LF))
+      writeClose(II) {
+        let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.writeNet(AI.cc.Close, II, fI(LI))
       }
-      writeNet(FF, LF, yF) {
-        const VF = yF.byteLength,
-          UF = EF.xc + (0, EF.Qe)(VF);
-        if (VF > EF.qc) return this.dropped++, !1;
-        if (!this.room(UF)) return !1;
-        const ZF = this.cursor;
-        this.u32[ZF >>> 2] = VF, this.u32[1 + (ZF >>> 2)] = (0, EF.Le)(FF, LF);
-        const pF = ZF + EF.xc;
-        return this.u8.set(yF, pF), this.u8.fill(0, pF + VF, ZF + UF), this.cursor += UF, !0
+      writeNet(II, LI, eI) {
+        const XI = eI.byteLength,
+          aI = AI.bc + (0, AI.qe)(XI);
+        if (XI > AI._b) return this.dropped++, !1;
+        if (!this.room(aI)) return !1;
+        const KI = this.cursor;
+        this.u32[KI >>> 2] = XI, this.u32[1 + (KI >>> 2)] = (0, AI.ke)(II, LI);
+        const SI = KI + AI.bc;
+        return this.u8.set(eI, SI), this.u8.fill(0, SI + XI, KI + aI), this.cursor += aI, !0
       }
-      tr(FF, LF, yF) {
-        const VF = EF.F + (0, EF.Qe)(yF);
-        if (!this.room(VF)) return -1;
-        const UF = this.cursor;
-        this.u32[UF >>> 2] = 65535 & FF | (65535 & LF) << 16, this.u32[1 + (UF >>> 2)] = yF;
-        const ZF = UF + EF.F;
-        return this.u8.fill(0, ZF, UF + VF), this.cursor += VF, ZF
+      iy(II, LI, eI) {
+        const XI = AI.F + (0, AI.qe)(eI);
+        if (!this.room(XI)) return -1;
+        const aI = this.cursor;
+        this.u32[aI >>> 2] = 65535 & II | (65535 & LI) << 16, this.u32[1 + (aI >>> 2)] = eI;
+        const KI = aI + AI.F;
+        return this.u8.fill(0, KI, aI + XI), this.cursor += XI, KI
       }
-      growForCmd(FF) {
-        return this.fits(EF.F + (0, EF.Qe)(FF), 0)
+      growForCmd(II) {
+        return this.fits(AI.F + (0, AI.qe)(II), 0)
       }
-      writeCmd(FF, LF, yF) {
-        const EF = this.tr(FF, LF, yF.byteLength);
-        return !(EF < 0) && (this.u8.set(yF, EF), !0)
+      writeCmd(II, LI, eI) {
+        const AI = this.iy(II, LI, eI.byteLength);
+        return !(AI < 0) && (this.u8.set(eI, AI), !0)
       }
-      copyWritten(FF, LF) {
-        return this.ensureViews(), this.u8.slice(FF, FF + LF)
+      copyWritten(II, LI) {
+        return this.ensureViews(), this.u8.slice(II, II + LI)
       }
     }
-    const pF = new UF.e(0);
+    const SI = new aI.d(0);
 
-    function uF(FF) {
-      if (0 === FF) return pF;
-      const LF = new UF.e(EF.tc);
-      for (let yF = 0; yF < EF.tc; yF++) LF[yF] = FF >>> 8 * yF & 255;
-      return LF
+    function fI(II) {
+      if (0 === II) return SI;
+      const LI = new aI.d(AI.$b);
+      for (let eI = 0; eI < AI.$b; eI++) LI[eI] = II >>> 8 * eI & 255;
+      return LI
     }
-    class HF {
-      constructor(FF, LF) {
-        this.input = void 0, this.net = void 0, this.worker = void 0, this.cmd = void 0, this.input = new ZF(LF, {
-          ptr: () => FF.XC(),
-          capacity: () => FF.J3(),
-          reserve: LF => FF.wFF(LF)
-        }), this.net = new ZF(LF, {
-          ptr: () => FF.uFF(),
-          capacity: () => FF.pFF(),
-          reserve: LF => FF.aFF(LF)
-        }), this.worker = new ZF(LF, {
-          ptr: () => FF.ELF(),
-          capacity: () => FF.yLF(),
-          reserve: LF => FF.RFF(LF)
-        }), this.cmd = new ZF(LF, {
-          ptr: () => FF.H6(),
-          capacity: () => FF.i_(),
-          reserve: LF => FF.Z2(LF)
+    class GI {
+      constructor(II, LI) {
+        this.input = void 0, this.net = void 0, this.worker = void 0, this.cmd = void 0, this.input = new KI(LI, {
+          ptr: () => II.lH(),
+          capacity: () => II.N7(),
+          reserve: LI => II.i_(LI)
+        }), this.net = new KI(LI, {
+          ptr: () => II.T_(),
+          capacity: () => II.y_(),
+          reserve: LI => II.E_(LI)
+        }), this.worker = new KI(LI, {
+          ptr: () => II.CII(),
+          capacity: () => II.dII(),
+          reserve: LI => II.x_(LI)
+        }), this.cmd = new KI(LI, {
+          ptr: () => II.W8(),
+          capacity: () => II.Rk(),
+          reserve: LI => II.K8(LI)
         })
       }
-      reset(FF, LF, yF) {
-        this.input.consume(FF), this.worker.consume(LF), this.cmd.consume(yF)
+      reset(II, LI, eI) {
+        this.input.consume(II), this.worker.consume(LI), this.cmd.consume(eI)
       }
     }
-    var NF = yF(5887),
-      rF = yF(41559),
-      AF = yF(4200),
-      CF = yF(7747),
-      JF = yF(41896);
-    const GF = 1 << 24,
-      eF = "coreFrame",
-      bF = "fatalStatus",
-      vF = "otherCall",
-      QF = "coreRings",
-      MF = "netIn",
-      wF = "abi",
-      aF = "netOut",
-      RF = "workerOut",
-      qF = "worldgenHost",
-      gF = "eventWalker",
-      fF = "netEvent",
-      tF = "envEvent",
-      XF = "sharedTables",
-      kF = "inputAction",
-      PF = "frameSends",
-      nF = new Set([gF, fF, tF, PF, kF, XF]),
-      IF = "wasmMemory",
-      DF = "meshHost";
+    var uI = eI(5746),
+      yI = eI(41447),
+      TI = eI(4102),
+      HI = eI(7667),
+      vI = eI(41789);
+    const cI = 1 << 24,
+      JI = "coreFrame",
+      BI = "fatalStatus",
+      hI = "otherCall",
+      pI = "coreRings",
+      zI = "netIn",
+      dI = "abi",
+      CI = "netOut",
+      wI = "workerOut",
+      mI = "worldgenHost",
+      UI = "eventWalker",
+      sI = "netEvent",
+      WI = "envEvent",
+      FI = "sharedTables",
+      lI = "inputAction",
+      nI = "frameSends",
+      DI = new Set([UI, sI, WI, nI, lI, FI]),
+      OI = "wasmMemory",
+      MI = "meshHost";
 
-    function WF(FF, LF) {
-      FF.forEachWorkerOut(((yF, VF, UF) => {
-        if ((0, EF.Be)(yF)) try {
-          var ZF;
-          null === (ZF = LF.worldgen) || void 0 === ZF || ZF.take(yF, UF)
-        } catch (uF) {
-          FF.crash(qF, uF)
+    function NI(II, LI) {
+      II.forEachWorkerOut(((eI, XI, aI) => {
+        if ((0, AI.be)(eI)) try {
+          var KI;
+          null === (KI = LI.worldgen) || void 0 === KI || KI.take(eI, aI)
+        } catch (fI) {
+          II.crash(mI, fI)
         } else try {
-          var pF;
-          null === (pF = LF.mesh) || void 0 === pF || pF.take(yF, VF, UF)
-        } catch (uF) {
-          FF.crash(DF, uF)
+          var SI;
+          null === (SI = LI.mesh) || void 0 === SI || SI.take(eI, XI, aI)
+        } catch (fI) {
+          II.crash(MI, fI)
         }
       }))
     }
-    const KF = 1048576;
+    const ZI = 1048576;
 
-    function cF(FF, LF) {
-      let yF = !1;
-      const EF = () => {
-        yF = !1, LF()
+    function jI(II, LI) {
+      let eI = !1;
+      const AI = () => {
+        eI = !1, LI()
       };
       return () => {
-        !yF && FF.cursor >= KF && (yF = !0, queueMicrotask(EF))
+        !eI && II.cursor >= ZI && (eI = !0, queueMicrotask(AI))
       }
     }
-    const mF = new Set([bF, vF, qF, DF]);
+    const QI = new Set([BI, hI, mI, MI]);
 
-    function hF(FF) {
-      return nF.has(FF.site) ? FF.error instanceof WebAssembly.RuntimeError || (0, VF.m)(FF.error) : !mF.has(FF.site) && FF.error instanceof Error
+    function iI(II) {
+      return DI.has(II.site) ? II.error instanceof WebAssembly.RuntimeError || (0, XI.j)(II.error) : !QI.has(II.site) && II.error instanceof Error
     }
-    const zF = "events",
-      BF = [],
-      oF = "debugLog",
-      sF = "terrainTextures",
-      SF = "setShaderPack",
-      lF = "sunShadowTextures",
-      OF = "joinWarm",
-      jF = {
+    const VI = "events",
+      EI = [],
+      xI = "debugLog",
+      YI = "terrainTextures",
+      rI = "setShaderPack",
+      RI = "sunShadowTextures",
+      qI = "joinWarm",
+      tI = {
         Home: 0,
         Play: 1,
         Joined: 2
       },
-      YF = new TextDecoder;
+      gI = new TextDecoder;
 
-    function xF(FF, LF) {
+    function PI(II, LI) {
       const {
-        site: yF,
-        error: VF,
-        header: UF
-      } = FF, ZF = UF ? (0, EF.xe)(UF.lastError) : "noFrame", pF = `CORE-${yF===bF?ZF:yF}`, uF = null === VF || void 0 === VF ? "" : ` ${(0,rF.i)(VF)}`, HF = {
-        site: yF,
-        wasmBuild: LF.wasm,
-        clientVersion: LF.client
+        site: eI,
+        error: XI,
+        header: aI
+      } = II, KI = aI ? (0, AI.$d)(aI.lastError) : "noFrame", SI = `CORE-${eI===BI?KI:eI}`, fI = null === XI || void 0 === XI ? "" : ` ${(0,yI.f)(XI)}`, GI = {
+        site: eI,
+        wasmBuild: LI.wasm,
+        clientVersion: LI.client
       };
-      return UF && (HF.status = String(UF.status), HF.lastError = ZF, HF.lastErrorCode = String(UF.lastError), HF.lastErrorDetail = String(UF.lastErrorDetail), HF.errorCount = String(UF.errorCount), HF.frameIndex = String(UF.frameIndex), HF.tickIndex = String(UF.tickIndex)), {
-        code: pF,
-        message: `core ${yF}, last error ${ZF};${uF}`,
-        details: HF
+      return aI && (GI.status = String(aI.status), GI.lastError = KI, GI.lastErrorCode = String(aI.lastError), GI.lastErrorDetail = String(aI.lastErrorDetail), GI.errorCount = String(aI.errorCount), GI.frameIndex = String(aI.frameIndex), GI.tickIndex = String(aI.tickIndex)), {
+        code: SI,
+        message: `core ${eI}, last error ${KI};${fI}`,
+        details: GI
       }
     }
-    class TF {
-      constructor(FF, LF, yF) {
-        let EF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        this.core = FF, this.memory = LF, this.handlers = yF, this.webGpu = EF, this.rings = void 0, this.lastHeader = null, this.lastFrameKind = "none", this.coreReturnedMs = 0, this.timesEvents = !1, this.eventsReadMs = 0, this.stopped = !1, this.netKept = 0, this.keptFrames = 0, this.headerBuffer = null, this.header = new Uint32Array(0), this.loadCountsBuffer = null, this.loadCounts = new Uint32Array(0), this.unsentUiPrefs = null, this.eventWalker = null, this.netOffsets = [], this.frameEvents = {
+    class bI {
+      constructor(II, LI, eI) {
+        let AI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        this.core = II, this.memory = LI, this.handlers = eI, this.webGpu = AI, this.rings = void 0, this.lastHeader = null, this.lastFrameKind = "none", this.coreReturnedMs = 0, this.timesEvents = !1, this.eventsReadMs = 0, this.stopped = !1, this.netKept = 0, this.keptFrames = 0, this.headerBuffer = null, this.header = new Uint32Array(0), this.loadCountsBuffer = null, this.loadCounts = new Uint32Array(0), this.unsentUiPrefs = null, this.eventWalker = null, this.netOffsets = [], this.frameEvents = {
           ptr: 0,
           len: 0,
-          net: BF,
+          net: EI,
           netOffsets: this.netOffsets,
           kind: "none"
-        }, this.unsentEnvPrefs = null, this.unsentLookPrefs = null, this.envEvents = [], this.graceEvents = [], this.unsentOptions = [], this.optionsDropped = 0, this.drawsHeld = !1, this.gameHost = null, this.atSendsStop = !1, this.rings = new HF(FF, LF)
+        }, this.unsentEnvPrefs = null, this.unsentLookPrefs = null, this.envEvents = [], this.graceEvents = [], this.unsentOptions = [], this.optionsDropped = 0, this.drawsHeld = !1, this.gameHost = null, this.atSendsStop = !1, this.rings = new GI(II, LI)
       }
       get netKeptFrames() {
         return this.keptFrames
@@ -318,675 +318,675 @@ export const modules = {
       hasPendingCommands() {
         return this.rings.cmd.cursor > 0
       }
-      framePaces(FF) {
+      framePaces(II) {
         if (this.stopped || this.drawsHeld) return !1;
         try {
-          return this.core.I5(FF)
-        } catch (LF) {
-          return this.crash(eF, LF), !1
+          return this.core.O4(II)
+        } catch (LI) {
+          return this.crash(JI, LI), !1
         }
       }
-      renderMid(FF) {
-        if (this.stopped || this.drawsHeld || !this.writePendingInput()) return EF.mc.Refused;
+      renderMid(II) {
+        if (this.stopped || this.drawsHeld || !this.writePendingInput()) return AI.Ub.Refused;
         try {
-          return this.core.DC(FF, this.rings.input.cursor)
-        } catch (LF) {
-          return this.crash(eF, LF), EF.mc.Refused
+          return this.core.ZH(II, this.rings.input.cursor)
+        } catch (LI) {
+          return this.crash(JI, LI), AI.Ub.Refused
         }
       }
-      midRefusal(FF) {
-        if (this.stopped || this.drawsHeld || void 0 === this.core.ZFF) return GF;
+      midRefusal(II) {
+        if (this.stopped || this.drawsHeld || void 0 === this.core.f_) return cI;
         try {
-          return this.core.ZFF(FF)
-        } catch (LF) {
-          return this.crash(eF, LF), GF
+          return this.core.f_(II)
+        } catch (LI) {
+          return this.crash(JI, LI), cI
         }
       }
       get isStopped() {
         return this.stopped
       }
-      frame(FF, LF) {
-        var yF;
-        let UF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      frame(II, LI) {
+        var eI;
+        let aI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
         if (this.stopped) return !1;
         if (!this.writePendingInput()) return !1;
         const {
-          input: ZF,
-          net: pF,
-          worker: uF,
-          cmd: HF
-        } = this.rings, NF = pF.cursor, rF = LF && !this.drawsHeld;
-        let AF = EF._.Fatal;
-        const GF = ZF.cursor,
-          vF = uF.cursor,
-          QF = HF.cursor;
-        let wF, aF = null;
-        const RF = this.handlers.onSends;
+          input: KI,
+          net: SI,
+          worker: fI,
+          cmd: GI
+        } = this.rings, uI = SI.cursor, yI = LI && !this.drawsHeld;
+        let TI = AI.Z.Fatal;
+        const cI = KI.cursor,
+          hI = fI.cursor,
+          pI = GI.cursor;
+        let dI, CI = null;
+        const wI = this.handlers.onSends;
         try {
-          const LF = (rF ? EF.tb.Draws : 0) | (UF ? EF.tb.NetAll : 0) | (RF ? EF.tb.StopForSends : 0);
-          AF = (0, JF.h)((() => {
-            let yF = this.core.frame(FF, GF, pF.cursor, vF, LF, QF);
-            for (; yF === EF.Nd && RF;) {
-              var VF;
-              if (wF ??= null === (VF = this.gameHost) || void 0 === VF ? void 0 : VF.takeFault(), void 0 === wF && !this.takeSends(RF)) return EF._.Fatal;
-              yF = this.core.oC()
+          const LI = (yI ? AI.nb.Draws : 0) | (aI ? AI.nb.NetAll : 0) | (wI ? AI.nb.StopForSends : 0);
+          TI = (0, vI.e)((() => {
+            let eI = this.core.frame(II, cI, SI.cursor, hI, LI, pI);
+            for (; eI === AI.hd && wI;) {
+              var XI;
+              if (dI ??= null === (XI = this.gameHost) || void 0 === XI ? void 0 : XI.takeFault(), void 0 === dI && !this.takeSends(wI)) return AI.Z.Fatal;
+              eI = this.core.RH()
             }
-            return yF
+            return eI
           }))
-        } catch (sF) {
-          aF = {
-            error: sF
+        } catch (YI) {
+          CI = {
+            error: YI
           }
         }
-        this.coreReturnedMs = performance.now(), this.eventsReadMs = 0, this.frameEvents.afterWalkMs = this.timesEvents ? 0 : void 0, wF ??= null === (yF = this.gameHost) || void 0 === yF ? void 0 : yF.takeFault();
-        const qF = this.stopped || null !== aF || void 0 !== wF;
-        this.rings.reset(qF ? ZF.cursor : GF, qF ? uF.cursor : vF, qF ? HF.cursor : QF);
-        const tF = null === aF && void 0 === wF,
-          XF = tF && !this.stopped && AF === EF._.Fatal && 0 === this.core.Y5(),
-          kF = tF && !XF ? this.headerView() : null,
-          PF = XF ? {
-            ...null !== (nF = this.lastHeader) && void 0 !== nF ? nF : (0, EF.Ue)(new Uint32Array(EF.Bb)),
-            status: EF._.Fatal,
-            lastError: EF.Y.CoreBusy,
+        this.coreReturnedMs = performance.now(), this.eventsReadMs = 0, this.frameEvents.afterWalkMs = this.timesEvents ? 0 : void 0, dI ??= null === (eI = this.gameHost) || void 0 === eI ? void 0 : eI.takeFault();
+        const mI = this.stopped || null !== CI || void 0 !== dI;
+        this.rings.reset(mI ? KI.cursor : cI, mI ? fI.cursor : hI, mI ? GI.cursor : pI);
+        const WI = null === CI && void 0 === dI,
+          FI = WI && !this.stopped && TI === AI.Z.Fatal && 0 === this.core.Z2(),
+          lI = WI && !FI ? this.headerView() : null,
+          nI = FI ? {
+            ...null !== (DI = this.lastHeader) && void 0 !== DI ? DI : (0, AI.se)(new Uint32Array(AI.rb)),
+            status: AI.Z.Fatal,
+            lastError: AI.W.CoreBusy,
             lastErrorDetail: 0
-          } : null === kF ? null : (0, EF.Ue)(kF);
-        var nF;
-        null !== PF && (this.lastHeader = PF);
-        const IF = null !== PF && AF !== EF._.Fatal,
-          DF = IF && null !== kF ? kF[EF.Fb.NetInKept] : 0,
-          WF = IF && DF <= NF && DF % 4 === 0 ? DF : null;
-        var KF, cF;
-        null !== PF && null !== WF && AF === EF._.Errors && (null === (KF = (cF = this.handlers).onErrors) || void 0 === KF || KF.call(cF, PF));
-        const mF = null === WF ? BF : this.readEvents(NF);
-        if (pF.consume(NF - (null !== WF && void 0 !== WF ? WF : 0)), this.timesEvents && (this.eventsReadMs = performance.now()), this.netKept = null !== WF && void 0 !== WF ? WF : 0, this.keptFrames = this.netKept > 0 ? this.keptFrames + 1 : 0, null !== aF) return this.crash(eF, void 0 === wF || wF instanceof VF.c ? aF.error : wF), !1;
-        if (void 0 !== wF || null === PF) return this.crashOn(eF, wF), !1;
-        if (XF) return this.crash(bF, null), !1;
-        const hF = this.headerView()[EF.Fb.FrameDraw];
-        if (this.lastFrameKind = (0, CF.e)(rF, hF), AF === EF._.Fatal) return this.crash(bF, null), !1;
-        if (null === WF) return this.crash(MF, `the core kept ${DF} of ${NF} net-in bytes`), !1;
+          } : null === lI ? null : (0, AI.se)(lI);
+        var DI;
+        null !== nI && (this.lastHeader = nI);
+        const OI = null !== nI && TI !== AI.Z.Fatal,
+          MI = OI && null !== lI ? lI[AI.tb.NetInKept] : 0,
+          NI = OI && MI <= uI && MI % 4 === 0 ? MI : null;
+        var ZI, jI;
+        null !== nI && null !== NI && TI === AI.Z.Errors && (null === (ZI = (jI = this.handlers).onErrors) || void 0 === ZI || ZI.call(jI, nI));
+        const QI = null === NI ? EI : this.readEvents(uI);
+        if (SI.consume(uI - (null !== NI && void 0 !== NI ? NI : 0)), this.timesEvents && (this.eventsReadMs = performance.now()), this.netKept = null !== NI && void 0 !== NI ? NI : 0, this.keptFrames = this.netKept > 0 ? this.keptFrames + 1 : 0, null !== CI) return this.crash(JI, void 0 === dI || dI instanceof XI.c ? CI.error : dI), !1;
+        if (void 0 !== dI || null === nI) return this.crashOn(JI, dI), !1;
+        if (FI) return this.crash(BI, null), !1;
+        const iI = this.headerView()[AI.tb.FrameDraw];
+        if (this.lastFrameKind = (0, HI.c)(yI, iI), TI === AI.Z.Fatal) return this.crash(BI, null), !1;
+        if (null === NI) return this.crash(zI, `the core kept ${MI} of ${uI} net-in bytes`), !1;
         if (this.eventWalker) {
           if (this.stopped) return !1;
-          const FF = this.frameEvents,
-            LF = this.headerView();
-          FF.ptr = LF[EF.Fb.EventsPtr], FF.len = LF[EF.Fb.EventsLen], FF.net = mF, FF.kind = this.lastFrameKind;
+          const II = this.frameEvents,
+            LI = this.headerView();
+          II.ptr = LI[AI.tb.EventsPtr], II.len = LI[AI.tb.EventsLen], II.net = QI, II.kind = this.lastFrameKind;
           try {
-            this.eventWalker(FF)
-          } catch (sF) {
-            return this.crashOn(gF, sF), !1
+            this.eventWalker(II)
+          } catch (YI) {
+            return this.crashOn(UI, YI), !1
           }
           return this.handEnvEvents()
         }
-        for (const EF of mF) {
+        for (const AI of QI) {
           if (this.stopped) return !1;
           try {
-            var zF, oF;
-            null === (zF = (oF = this.handlers).onNetEvent) || void 0 === zF || zF.call(oF, EF)
-          } catch (sF) {
-            return this.crashOn(fF, sF), !1
+            var VI, xI;
+            null === (VI = (xI = this.handlers).onNetEvent) || void 0 === VI || VI.call(xI, AI)
+          } catch (YI) {
+            return this.crashOn(sI, YI), !1
           }
         }
         return this.handEnvEvents()
       }
       handEnvEvents() {
-        for (const UF of this.graceEvents) {
+        for (const aI of this.graceEvents) {
           if (this.stopped) return !1;
           try {
-            var FF, LF;
-            null === (FF = (LF = this.handlers).onReconnectGrace) || void 0 === FF || FF.call(LF, UF)
-          } catch (VF) {
-            return this.crashOn(fF, VF), !1
+            var II, LI;
+            null === (II = (LI = this.handlers).onReconnectGrace) || void 0 === II || II.call(LI, aI)
+          } catch (XI) {
+            return this.crashOn(sI, XI), !1
           }
         }
-        for (const UF of this.envEvents) {
+        for (const aI of this.envEvents) {
           if (this.stopped) return !1;
           try {
-            var yF, EF;
-            null === (yF = (EF = this.handlers).onEnvEvent) || void 0 === yF || yF.call(EF, UF)
-          } catch (VF) {
-            return this.crashOn(tF, VF), !1
+            var eI, AI;
+            null === (eI = (AI = this.handlers).onEnvEvent) || void 0 === eI || eI.call(AI, aI)
+          } catch (XI) {
+            return this.crashOn(WI, XI), !1
           }
         }
         return !this.stopped
       }
-      setEventWalker(FF) {
-        this.eventWalker = FF
+      setEventWalker(II) {
+        this.eventWalker = II
       }
       get afterWalkMs() {
-        var FF;
-        return null !== (FF = this.frameEvents.afterWalkMs) && void 0 !== FF ? FF : 0
+        var II;
+        return null !== (II = this.frameEvents.afterWalkMs) && void 0 !== II ? II : 0
       }
       writePendingInput() {
         if (this.stopped) return !1;
         const {
-          input: FF
+          input: II
         } = this.rings;
         try {
-          const LF = this.unsentUiPrefs;
-          LF && FF.writeRecord(EF.Rb.UiPrefs, 0, LF.nametagCutDistance, 0, (0, EF.Xe)(LF)) && (this.unsentUiPrefs = null);
-          const yF = this.unsentEnvPrefs;
-          yF && FF.writeRecord(EF.Rb.EnvPrefs, (0, EF.ye)(yF), yF.fogChunks, 0, 0) && (this.unsentEnvPrefs = null);
-          const VF = this.unsentLookPrefs;
-          VF && FF.writeRecord(EF.Rb.Sensitivity, 0, VF.mouse, VF.touch, (0, AF.h)(VF.fovPercent)) && (this.unsentLookPrefs = null);
-          let UF = 0;
+          const LI = this.unsentUiPrefs;
+          LI && II.writeRecord(AI.Eb.UiPrefs, 0, LI.nametagCutDistance, 0, (0, AI.ve)(LI)) && (this.unsentUiPrefs = null);
+          const eI = this.unsentEnvPrefs;
+          eI && II.writeRecord(AI.Eb.EnvPrefs, (0, AI.ae)(eI), eI.fogChunks, 0, 0) && (this.unsentEnvPrefs = null);
+          const XI = this.unsentLookPrefs;
+          XI && II.writeRecord(AI.Eb.Sensitivity, 0, XI.mouse, XI.touch, (0, TI.d)(XI.fovPercent)) && (this.unsentLookPrefs = null);
+          let aI = 0;
           for (const {
-              aux: EF,
-              payload: ZF
+              aux: AI,
+              payload: KI
             }
             of this.unsentOptions) {
-            if (!FF.writeOptions(EF, ZF)) {
-              if (FF.cursor > 0) break;
+            if (!II.writeOptions(AI, KI)) {
+              if (II.cursor > 0) break;
               this.optionsDropped++
             }
-            UF++
+            aI++
           }
-          UF > 0 && this.unsentOptions.splice(0, UF)
-        } catch (LF) {
-          return this.crash(QF, LF), !1
+          aI > 0 && this.unsentOptions.splice(0, aI)
+        } catch (LI) {
+          return this.crash(pI, LI), !1
         }
         return !0
       }
-      setHoldDraws(FF) {
-        this.drawsHeld = FF
+      setHoldDraws(II) {
+        this.drawsHeld = II
       }
-      setUiPrefs(FF) {
+      setUiPrefs(II) {
         this.unsentUiPrefs = {
-          ...FF
+          ...II
         }
       }
-      setEnvPrefs(FF) {
+      setEnvPrefs(II) {
         this.unsentEnvPrefs = {
-          ...FF
+          ...II
         }
       }
-      setLookPrefs(FF) {
+      setLookPrefs(II) {
         this.unsentLookPrefs = {
-          ...FF
+          ...II
         }
       }
-      queueOptions(FF, LF) {
-        return !this.isStopped && (LF.byteLength > EF.Dc.PayloadMaxBytes ? (this.optionsDropped++, !1) : (this.unsentOptions.push({
-          aux: FF,
-          payload: LF
+      queueOptions(II, LI) {
+        return !this.isStopped && (LI.byteLength > AI.gc.PayloadMaxBytes ? (this.optionsDropped++, !1) : (this.unsentOptions.push({
+          aux: II,
+          payload: LI
         }), !0))
       }
-      setChunkCap(FF) {
-        return this.callCore("setChunkCap", null, (LF => LF.DFF(FF)))
+      setChunkCap(II) {
+        return this.callCore("setChunkCap", null, (LI => LI.eII(II)))
       }
-      shedMemory(FF) {
-        const LF = this.callCore("shedMemory", null, (LF => LF.YFF(FF)));
-        return 0 === LF ? null : LF
+      shedMemory(II) {
+        const LI = this.callCore("shedMemory", null, (LI => LI.cII(II)));
+        return 0 === LI ? null : LI
       }
       releaseLeftGame() {
-        this.callCore("releaseLeftGame", void 0, (FF => {
-          FF.GFF()
+        this.callCore("releaseLeftGame", void 0, (II => {
+          II.F_()
         }))
       }
       addDistanceInUse() {
-        const FF = this.callCore("addDistanceInUse", null, (FF => FF.B_()));
-        return 0 === FF ? null : FF
+        const II = this.callCore("addDistanceInUse", null, (II => II.Lk()));
+        return 0 === II ? null : II
       }
-      setChunkAddDistance(FF, LF) {
-        return this.callCore("setChunkAddDistance", !1, (yF => yF.nFF(FF, LF)))
+      setChunkAddDistance(II, LI) {
+        return this.callCore("setChunkAddDistance", !1, (eI => eI.LII(II, LI)))
       }
-      setGameHost(FF) {
-        return this.callCore("setGameHost", !1, (LF => (LF.Y1(FF), this.gameHost = FF, !0)))
+      setGameHost(II) {
+        return this.callCore("setGameHost", !1, (LI => (LI.W4(II), this.gameHost = II, !0)))
       }
-      setAntiCheatProbes(FF) {
-        return this.callCore("setAntiCheatProbes", !1, (LF => LF.XFF(FF)))
+      setAntiCheatProbes(II) {
+        return this.callCore("setAntiCheatProbes", !1, (LI => LI.P_(II)))
       }
-      setAmbientOcclusion(FF) {
-        this.callCore("setAmbientOcclusion", void 0, (LF => {
-          LF.tFF(FF)
+      setAmbientOcclusion(II) {
+        this.callCore("setAmbientOcclusion", void 0, (LI => {
+          LI.q_(II)
         }))
       }
-      setPoseLod(FF) {
-        this.callCore("setPoseLod", void 0, (LF => {
-          LF.mFF(FF)
+      setPoseLod(II) {
+        this.callCore("setPoseLod", void 0, (LI => {
+          LI.KII(II)
         }))
       }
-      setReleaseHiddenDayNight(FF) {
-        this.callCore("setReleaseHiddenDayNight", void 0, (LF => {
-          LF.rT(FF)
+      setReleaseHiddenDayNight(II) {
+        this.callCore("setReleaseHiddenDayNight", void 0, (LI => {
+          LI.VY(II)
         }))
       }
-      setAmbient(FF) {
-        this.callCore("setAmbient", void 0, (LF => {
-          LF.mC(FF)
+      setAmbient(II) {
+        this.callCore("setAmbient", void 0, (LI => {
+          LI.VH(II)
         }))
       }
-      setDebugLog(FF, LF) {
-        this.callCore(oF, void 0, (yF => {
-          yF.KC(FF, LF)
+      setDebugLog(II, LI) {
+        this.callCore(xI, void 0, (eI => {
+          eI.QH(II, LI)
         }))
       }
-      takeDebugLog(FF) {
-        return this.callCore(oF, [], (LF => LF.cC(FF)))
+      takeDebugLog(II) {
+        return this.callCore(xI, [], (LI => LI.iH(II)))
       }
-      setTextureLayers(FF) {
-        return this.callCore("setTextureLayers", !1, (LF => LF.lFF(FF)))
+      setTextureLayers(II) {
+        return this.callCore("setTextureLayers", !1, (LI => LI.HII(II)))
       }
-      setBlockColours(FF) {
+      setBlockColours(II) {
         let {
-          blocks: LF,
-          counts: yF,
-          values: EF
-        } = FF;
-        return this.callCore("setBlockColours", !1, (FF => FF.Ix(LF, yF, EF)))
+          blocks: LI,
+          counts: eI,
+          values: AI
+        } = II;
+        return this.callCore("setBlockColours", !1, (II => II.TY(LI, eI, AI)))
       }
       terrainTextureNames() {
-        return this.callCore(sF, [], (FF => FF.LLF()))
+        return this.callCore(YI, [], (II => II.zII()))
       }
-      setTerrainTextures(FF, LF, yF, EF) {
-        return this.callCore(sF, !1, (VF => VF.SFF(FF, yF, LF, EF)))
+      setTerrainTextures(II, LI, eI, AI) {
+        return this.callCore(YI, !1, (XI => XI.TII(II, eI, LI, AI)))
       }
-      setShaderPack(FF, LF, yF, EF, VF, UF) {
-        return this.callCore(SF, !1, (ZF => {
-          var pF, uF;
-          return null !== (pF = null === (uF = ZF.BFF) || void 0 === uF ? void 0 : uF.call(ZF, FF, LF, yF, EF, VF, UF)) && void 0 !== pF && pF
+      setShaderPack(II, LI, eI, AI, XI, aI) {
+        return this.callCore(rI, !1, (KI => {
+          var SI, fI;
+          return null !== (SI = null === (fI = KI.GII) || void 0 === fI ? void 0 : fI.call(KI, II, LI, eI, AI, XI, aI)) && void 0 !== SI && SI
         }))
       }
-      setShaderPackPreset(FF, LF) {
-        return this.callCore(SF, !1, (yF => {
-          var EF, VF;
-          return null !== (EF = null === (VF = yF.zD) || void 0 === VF ? void 0 : VF.call(yF, FF, LF)) && void 0 !== EF && EF
+      setShaderPackPreset(II, LI) {
+        return this.callCore(rI, !1, (eI => {
+          var AI, XI;
+          return null !== (AI = null === (XI = eI.cD) || void 0 === XI ? void 0 : XI.call(eI, II, LI)) && void 0 !== AI && AI
         }))
       }
-      setShaderPackSeconds(FF) {
-        return this.callCore(SF, !1, (LF => !!LF.oFF && (LF.oFF(FF), !0)))
+      setShaderPackSeconds(II) {
+        return this.callCore(rI, !1, (LI => !!LI.uII && (LI.uII(II), !0)))
       }
-      warmBeforeJoin(FF, LF, yF) {
-        LF !== jF.Joined && (0, NF.f)(this.webGpu) || this.callCore(OF, void 0, (EF => {
-          var VF;
-          null === (VF = EF.N7) || void 0 === VF || VF.call(EF, FF, LF, yF)
+      warmBeforeJoin(II, LI, eI) {
+        LI !== tI.Joined && (0, uI.d)(this.webGpu) || this.callCore(qI, void 0, (AI => {
+          var XI;
+          null === (XI = AI.K4) || void 0 === XI || XI.call(AI, II, LI, eI)
         }))
       }
       firstViewTerrainCodes() {
-        return this.callCore(OF, null, (FF => {
-          var LF, yF;
-          return null !== (LF = null === (yF = FF.R7) || void 0 === yF ? void 0 : yF.call(FF)) && void 0 !== LF ? LF : null
+        return this.callCore(qI, null, (II => {
+          var LI, eI;
+          return null !== (LI = null === (eI = II.f4) || void 0 === eI ? void 0 : eI.call(II)) && void 0 !== LI ? LI : null
         }))
       }
       sunShadowWantedTextures() {
-        return this.callCore(lF, null, (FF => {
-          var LF, yF;
-          return null !== (LF = null === (yF = FF.TFF) || void 0 === yF ? void 0 : yF.call(FF)) && void 0 !== LF ? LF : null
+        return this.callCore(RI, null, (II => {
+          var LI, eI;
+          return null !== (LI = null === (eI = II.JII) || void 0 === eI ? void 0 : eI.call(II)) && void 0 !== LI ? LI : null
         }))
       }
-      setSunShadowTexture(FF, LF, yF, EF, VF) {
-        this.callCore(lF, void 0, (UF => {
-          var ZF;
-          null === (ZF = UF.sFF) || void 0 === ZF || ZF.call(UF, FF, LF, yF, EF, VF)
+      setSunShadowTexture(II, LI, eI, AI, XI) {
+        this.callCore(RI, void 0, (aI => {
+          var KI;
+          null === (KI = aI.yII) || void 0 === KI || KI.call(aI, II, LI, eI, AI, XI)
         }))
       }
       takeSunShadowWarnings() {
-        return this.callCore(lF, [], (FF => {
-          var LF, yF;
-          return null !== (LF = null === (yF = FF.dFF) || void 0 === yF ? void 0 : yF.call(FF)) && void 0 !== LF ? LF : []
+        return this.callCore(RI, [], (II => {
+          var LI, eI;
+          return null !== (LI = null === (eI = II.hII) || void 0 === eI ? void 0 : eI.call(II)) && void 0 !== LI ? LI : []
         }))
       }
       sunShadowsHeld() {
-        return this.callCore(lF, null, (FF => {
-          var LF, yF;
-          return null !== (LF = null === (yF = FF.iFF) || void 0 === yF ? void 0 : yF.call(FF)) && void 0 !== LF ? LF : null
+        return this.callCore(RI, null, (II => {
+          var LI, eI;
+          return null !== (LI = null === (eI = II.BII) || void 0 === eI ? void 0 : eI.call(II)) && void 0 !== LI ? LI : null
         }))
       }
       shaderPackSpotFrames() {
-        return this.callCore(vF, null, (FF => {
-          var LF, yF;
-          return null !== (LF = null === (yF = FF.jFF) || void 0 === yF ? void 0 : yF.call(FF)) && void 0 !== LF ? LF : null
+        return this.callCore(hI, null, (II => {
+          var LI, eI;
+          return null !== (LI = null === (eI = II.vII) || void 0 === eI ? void 0 : eI.call(II)) && void 0 !== LI ? LI : null
         }))
       }
-      callCore(FF, LF, yF) {
-        if (this.stopped) return LF;
+      callCore(II, LI, eI) {
+        if (this.stopped) return LI;
         try {
-          return yF(this.core)
-        } catch (EF) {
-          return this.crash(FF, EF), LF
+          return eI(this.core)
+        } catch (AI) {
+          return this.crash(II, AI), LI
         }
       }
-      readEvents(FF) {
+      readEvents(II) {
         this.netOffsets.length = 0;
-        const LF = this.headerView(),
-          yF = LF[EF.Fb.EventsPtr],
-          VF = LF[EF.Fb.EventsLen];
-        if (this.envEvents.length = 0, this.graceEvents.length = 0, 0 === VF) return BF;
-        const UF = [],
-          ZF = this.memory().buffer;
-        if (yF % 4 !== 0 || yF + VF > ZF.byteLength) return this.crash(zF, `events of ${VF} bytes at ${yF} outside ${ZF.byteLength} bytes of memory`), BF;
-        const pF = new DataView(ZF, yF, VF),
-          uF = this.rings.net,
-          HF = (LF, yF) => LF + yF <= FF ? uF.copyWritten(LF, yF) : null;
-        let NF = 0;
-        for (; NF < VF;) {
-          const FF = NF + EF.kb,
-            LF = FF <= VF ? pF.getUint32(NF, !0) : -1,
-            uF = LF >>> 16;
-          if (LF < 0 || uF > VF - FF) return this.crash(zF, `event record at ${NF} overruns its ${VF} bytes`), BF;
-          const tF = 65535 & LF,
-            XF = LF => pF.getUint32(FF + 4 * LF, !0);
-          if (tF === EF.lb.RawMessage) {
-            const FF = uF >= EF.nd.BYTES ? 65535 & XF(1) : -1,
-              LF = FF === EF.nd.STRING_TYPE,
-              yF = uF === (LF ? EF.nd.STRING_TYPE_BYTES : EF.nd.BYTES) ? HF(XF(2), XF(3)) : null,
-              VF = LF && yF ? HF(XF(4), XF(5)) : null;
-            if (!yF || LF && !VF) return this.crash(zF, `RawMessage at ${NF} of ${uF} bytes names bytes outside net-in`), BF;
-            this.netOffsets.push(NF), UF.push({
+        const LI = this.headerView(),
+          eI = LI[AI.tb.EventsPtr],
+          XI = LI[AI.tb.EventsLen];
+        if (this.envEvents.length = 0, this.graceEvents.length = 0, 0 === XI) return EI;
+        const aI = [],
+          KI = this.memory().buffer;
+        if (eI % 4 !== 0 || eI + XI > KI.byteLength) return this.crash(VI, `events of ${XI} bytes at ${eI} outside ${KI.byteLength} bytes of memory`), EI;
+        const SI = new DataView(KI, eI, XI),
+          fI = this.rings.net,
+          GI = (LI, eI) => LI + eI <= II ? fI.copyWritten(LI, eI) : null;
+        let uI = 0;
+        for (; uI < XI;) {
+          const II = uI + AI.db,
+            LI = II <= XI ? SI.getUint32(uI, !0) : -1,
+            fI = LI >>> 16;
+          if (LI < 0 || fI > XI - II) return this.crash(VI, `event record at ${uI} overruns its ${XI} bytes`), EI;
+          const WI = 65535 & LI,
+            FI = LI => SI.getUint32(II + 4 * LI, !0);
+          if (WI === AI.gb.RawMessage) {
+            const II = fI >= AI.Hc.BYTES ? 65535 & FI(1) : -1,
+              LI = II === AI.Hc.STRING_TYPE,
+              eI = fI === (LI ? AI.Hc.STRING_TYPE_BYTES : AI.Hc.BYTES) ? GI(FI(2), FI(3)) : null,
+              XI = LI && eI ? GI(FI(4), FI(5)) : null;
+            if (!eI || LI && !XI) return this.crash(VI, `RawMessage at ${uI} of ${fI} bytes names bytes outside net-in`), EI;
+            this.netOffsets.push(uI), aI.push({
               type: "message",
-              conn: XF(0),
-              xN: FF,
-              payloadKind: XF(1) >>> 16,
-              payload: yF,
-              stringType: VF ? YF.decode(VF) : null
+              conn: FI(0),
+              Xy: II,
+              payloadKind: FI(1) >>> 16,
+              payload: eI,
+              stringType: XI ? gI.decode(XI) : null
             })
-          } else if (tF === EF.lb.CoreErrors) {
-            var rF, AF;
-            const FF = uF >= 4 ? XF(0) : -1;
-            if (FF < 0 || FF > EF.U.PAIRS_MAX || uF !== 4 * (EF.U.FIXED_WORDS + EF.U.PAIR_WORDS * FF)) return this.crash(zF, `CoreErrors at ${NF} of ${uF} bytes`), BF;
-            const LF = [];
-            for (let yF = 0; yF < FF; yF++) LF.push({
-              code: XF(1 + 2 * yF),
-              detail: XF(2 + 2 * yF)
+          } else if (WI === AI.gb.CoreErrors) {
+            var yI, TI;
+            const II = fI >= 4 ? FI(0) : -1;
+            if (II < 0 || II > AI.S.PAIRS_MAX || fI !== 4 * (AI.S.FIXED_WORDS + AI.S.PAIR_WORDS * II)) return this.crash(VI, `CoreErrors at ${uI} of ${fI} bytes`), EI;
+            const LI = [];
+            for (let eI = 0; eI < II; eI++) LI.push({
+              code: FI(1 + 2 * eI),
+              detail: FI(2 + 2 * eI)
             });
-            null === (rF = (AF = this.handlers).onCoreErrors) || void 0 === rF || rF.call(AF, LF, XF(1 + 2 * FF))
-          } else if (tF === EF.lb.RenderReload) {
-            var CF, JF;
-            if (uF !== EF.zd.BYTES) return this.crash(zF, `RenderReload at ${NF} of ${uF} bytes`), BF;
-            null === (CF = (JF = this.handlers).onRenderReload) || void 0 === CF || CF.call(JF, XF(0), XF(1), XF(2))
-          } else if (tF === EF.lb.JoinPreloadEnded) {
-            var GF, eF;
-            if (uF !== EF.Vb.BYTES) return this.crash(zF, `JoinPreloadEnded at ${NF} of ${uF} bytes`), BF;
-            null === (GF = (eF = this.handlers).onJoinPreloadEnded) || void 0 === GF || GF.call(eF, {
-              chunks: XF(EF.Vb.CHUNKS),
-              bytes: XF(EF.Vb.BYTES_HELD),
-              asked: XF(EF.Vb.ASKED),
-              replaced: XF(EF.Vb.REPLACED),
-              dropped: XF(EF.Vb.DROPPED)
+            null === (yI = (TI = this.handlers).onCoreErrors) || void 0 === yI || yI.call(TI, LI, FI(1 + 2 * II))
+          } else if (WI === AI.gb.RenderReload) {
+            var HI, vI;
+            if (fI !== AI.Pc.BYTES) return this.crash(VI, `RenderReload at ${uI} of ${fI} bytes`), EI;
+            null === (HI = (vI = this.handlers).onRenderReload) || void 0 === HI || HI.call(vI, FI(0), FI(1), FI(2))
+          } else if (WI === AI.gb.JoinPreloadEnded) {
+            var cI, JI;
+            if (fI !== AI.Jb.BYTES) return this.crash(VI, `JoinPreloadEnded at ${uI} of ${fI} bytes`), EI;
+            null === (cI = (JI = this.handlers).onJoinPreloadEnded) || void 0 === cI || cI.call(JI, {
+              chunks: FI(AI.Jb.CHUNKS),
+              bytes: FI(AI.Jb.BYTES_HELD),
+              asked: FI(AI.Jb.ASKED),
+              replaced: FI(AI.Jb.REPLACED),
+              dropped: FI(AI.Jb.DROPPED)
             })
-          } else if (tF === EF.lb.Images) {
-            var bF, vF;
-            null === (bF = (vF = this.handlers).onImages) || void 0 === bF || bF.call(vF, new Uint8Array(ZF.slice(yF + FF, yF + FF + uF)))
-          } else if (tF === EF.lb.ModelRequests)
-            for (let yF = 0; yF < uF >>> 2; yF++) {
-              var QF, MF;
-              null === (QF = (MF = this.handlers).onModelRequest) || void 0 === QF || QF.call(MF, XF(yF))
-            } else if (tF === EF.lb.ModelTaken) {
-              var wF, aF;
-              if (uF < 4) return this.crash(zF, `ModelTaken at ${NF} of ${uF} bytes`), BF;
-              const FF = new Uint32Array((uF >>> 2) - 1);
-              for (let LF = 0; LF < FF.length; LF++) FF[LF] = XF(1 + LF);
-              null === (wF = (aF = this.handlers).onModelTaken) || void 0 === wF || wF.call(aF, XF(0), FF)
-            } else if (tF === EF.lb.TerrainTexturesWanted) {
-            var RF, qF;
-            if (0 !== uF) return this.crash(zF, `TerrainTexturesWanted at ${NF} of ${uF} bytes`), BF;
-            null === (RF = (qF = this.handlers).onTerrainTexturesWanted) || void 0 === RF || RF.call(qF)
-          } else if (tF === EF.lb.KeepAliveDue) {
-            var gF, fF;
-            if (uF > EF.Wb) return this.crash(zF, `KeepAliveDue at ${NF} of ${uF} bytes`), BF;
-            null === (gF = (fF = this.handlers).onKeepAlive) || void 0 === gF || gF.call(fF, new Uint8Array(ZF, yF + FF, uF).slice())
-          } else if (tF === EF.lb.ConnectionState) {
-            if (uF !== EF.G) return this.crash(zF, `ConnectionState at ${NF} of ${uF} bytes`), BF;
-            this.netOffsets.push(NF), UF.push({
+          } else if (WI === AI.gb.Images) {
+            var BI, hI;
+            null === (BI = (hI = this.handlers).onImages) || void 0 === BI || BI.call(hI, new Uint8Array(KI.slice(eI + II, eI + II + fI)))
+          } else if (WI === AI.gb.ModelRequests)
+            for (let eI = 0; eI < fI >>> 2; eI++) {
+              var pI, zI;
+              null === (pI = (zI = this.handlers).onModelRequest) || void 0 === pI || pI.call(zI, FI(eI))
+            } else if (WI === AI.gb.ModelTaken) {
+              var dI, CI;
+              if (fI < 4) return this.crash(VI, `ModelTaken at ${uI} of ${fI} bytes`), EI;
+              const II = new Uint32Array((fI >>> 2) - 1);
+              for (let LI = 0; LI < II.length; LI++) II[LI] = FI(1 + LI);
+              null === (dI = (CI = this.handlers).onModelTaken) || void 0 === dI || dI.call(CI, FI(0), II)
+            } else if (WI === AI.gb.TerrainTexturesWanted) {
+            var wI, mI;
+            if (0 !== fI) return this.crash(VI, `TerrainTexturesWanted at ${uI} of ${fI} bytes`), EI;
+            null === (wI = (mI = this.handlers).onTerrainTexturesWanted) || void 0 === wI || wI.call(mI)
+          } else if (WI === AI.gb.KeepAliveDue) {
+            var UI, sI;
+            if (fI > AI.Lb) return this.crash(VI, `KeepAliveDue at ${uI} of ${fI} bytes`), EI;
+            null === (UI = (sI = this.handlers).onKeepAlive) || void 0 === UI || UI.call(sI, new Uint8Array(KI, eI + II, fI).slice())
+          } else if (WI === AI.gb.ConnectionState) {
+            if (fI !== AI.J) return this.crash(VI, `ConnectionState at ${uI} of ${fI} bytes`), EI;
+            this.netOffsets.push(uI), aI.push({
               type: "connection",
-              conn: XF(0),
-              phase: XF(1),
-              code: 0 | XF(2)
+              conn: FI(0),
+              phase: FI(1),
+              code: 0 | FI(2)
             })
-          } else if (tF === EF.lb.EnvLighting || tF === EF.lb.SkyImages) {
-            if (uF !== (tF === EF.lb.EnvLighting ? EF.hb : EF.Vd)) return this.crash(zF, `event ${tF} at ${NF} of ${uF} bytes`), BF;
+          } else if (WI === AI.gb.EnvLighting || WI === AI.gb.SkyImages) {
+            if (fI !== (WI === AI.gb.EnvLighting ? AI.cb : AI.ld)) return this.crash(VI, `event ${WI} at ${uI} of ${fI} bytes`), EI;
             this.envEvents.push({
-              kind: tF,
-              payload: new Uint8Array(ZF.slice(yF + FF, yF + FF + uF))
+              kind: WI,
+              payload: new Uint8Array(KI.slice(eI + II, eI + II + fI))
             })
-          } else if (tF === EF.lb.ReconnectGrace) {
-            if (uF !== EF.Vc) return this.crash(zF, `ReconnectGrace at ${NF} of ${uF} bytes`), BF;
-            const FF = XF(2);
+          } else if (WI === AI.gb.ReconnectGrace) {
+            if (fI !== AI.uc) return this.crash(VI, `ReconnectGrace at ${uI} of ${fI} bytes`), EI;
+            const II = FI(2);
             this.graceEvents.push({
-              conn: XF(0),
-              graceMs: XF(1),
-              sessionBased: 0 !== (FF & EF.qd.SessionBased),
-              replayOffer: 0 !== (FF & EF.qd.ReplayOffer)
+              conn: FI(0),
+              graceMs: FI(1),
+              sessionBased: 0 !== (II & AI.Kc.SessionBased),
+              replayOffer: 0 !== (II & AI.Kc.ReplayOffer)
             })
           }
-          NF = FF + (0, EF.Qe)(uF)
+          uI = II + (0, AI.qe)(fI)
         }
-        return UF
+        return aI
       }
-      takeSends(FF) {
+      takeSends(II) {
         this.atSendsStop = !0;
         try {
-          FF()
-        } catch (LF) {
-          this.crashOn(PF, LF)
+          II()
+        } catch (LI) {
+          this.crashOn(nI, LI)
         } finally {
           this.atSendsStop = !1
         }
         return !this.stopped
       }
-      forEachNetOut(FF) {
-        this.forEachOut(aF, "net-out", EF.Fb.NetOutPtr, EF.Fb.NetOutLen, EF.xc, 0, ((LF, yF, VF, UF) => {
-          const ZF = (0, EF.He)(yF);
-          ZF === EF.yc.Frame ? FF((0, EF.De)(yF), VF) : this.crash(aF, `net-out record at ${UF} is kind ${ZF}, not a frame`)
+      forEachNetOut(II) {
+        this.forEachOut(CI, "net-out", AI.tb.NetOutPtr, AI.tb.NetOutLen, AI.bc, 0, ((LI, eI, XI, aI) => {
+          const KI = (0, AI.je)(eI);
+          KI === AI.cc.Frame ? II((0, AI.fe)(eI), XI) : this.crash(CI, `net-out record at ${aI} is kind ${KI}, not a frame`)
         }))
       }
-      forEachWorkerOut(FF) {
-        this.forEachOut(RF, "worker-out", EF.Fb.WorkerOutPtr, EF.Fb.WorkerOutLen, EF.ce, 4, ((LF, yF, VF, UF) => {
-          const ZF = 255 & LF,
-            pF = ZF === EF.qe.Init ? this.initOf(VF, UF) : VF;
-          null !== pF && FF(ZF, LF >>> 8 & 16777215, pF)
+      forEachWorkerOut(II) {
+        this.forEachOut(wI, "worker-out", AI.tb.WorkerOutPtr, AI.tb.WorkerOutLen, AI.Ed, 4, ((LI, eI, XI, aI) => {
+          const KI = 255 & LI,
+            SI = KI === AI.Vd.Init ? this.initOf(XI, aI) : XI;
+          null !== SI && II(KI, LI >>> 8 & 16777215, SI)
         }))
       }
-      initOf(FF, LF) {
-        const yF = this.memory().buffer;
-        if (FF.byteLength !== EF.Ib) return this.crash(RF, `worker-out Init record at ${LF} is ${FF.byteLength} bytes, not a view`), null;
-        const VF = new DataView(FF.buffer, FF.byteOffset, EF.Ib),
-          UF = VF.getUint32(0, !0),
-          ZF = VF.getUint32(4, !0);
-        return UF + ZF > yF.byteLength ? (this.crash(RF, `worker-out Init record at ${LF} names ${ZF} bytes at ${UF} outside ${yF.byteLength} bytes of memory`), null) : new Uint8Array(yF, UF, ZF)
+      initOf(II, LI) {
+        const eI = this.memory().buffer;
+        if (II.byteLength !== AI.xb) return this.crash(wI, `worker-out Init record at ${LI} is ${II.byteLength} bytes, not a view`), null;
+        const XI = new DataView(II.buffer, II.byteOffset, AI.xb),
+          aI = XI.getUint32(0, !0),
+          KI = XI.getUint32(4, !0);
+        return aI + KI > eI.byteLength ? (this.crash(wI, `worker-out Init record at ${LI} names ${KI} bytes at ${aI} outside ${eI.byteLength} bytes of memory`), null) : new Uint8Array(eI, aI, KI)
       }
-      forEachOut(FF, LF, yF, VF, UF, ZF, pF) {
+      forEachOut(II, LI, eI, XI, aI, KI, SI) {
         if (!this.headerReadable()) return;
-        const uF = this.headerView(),
-          HF = uF[yF],
-          NF = uF[VF];
-        if (0 === NF) return;
-        const rF = this.memory().buffer;
-        if (HF % 4 !== 0 || HF + NF > rF.byteLength) return void this.crash(FF, `${LF} of ${NF} bytes at ${HF} outside ${rF.byteLength} bytes of memory`);
-        const AF = new DataView(rF, HF, NF);
-        let CF = 0;
-        for (; CF < NF;) {
-          const yF = CF + UF,
-            VF = yF <= NF ? AF.getUint32(CF + ZF, !0) : -1;
-          if (VF < 0 || VF > NF - yF) return void this.crash(FF, `${LF} record at ${CF} overruns its ${NF} bytes`);
-          if (pF(AF.getUint32(CF, !0), AF.getUint32(CF + 4, !0), new Uint8Array(rF, HF + yF, VF), CF), this.stopped) return;
-          CF = yF + (0, EF.Qe)(VF)
+        const fI = this.headerView(),
+          GI = fI[eI],
+          uI = fI[XI];
+        if (0 === uI) return;
+        const yI = this.memory().buffer;
+        if (GI % 4 !== 0 || GI + uI > yI.byteLength) return void this.crash(II, `${LI} of ${uI} bytes at ${GI} outside ${yI.byteLength} bytes of memory`);
+        const TI = new DataView(yI, GI, uI);
+        let HI = 0;
+        for (; HI < uI;) {
+          const eI = HI + aI,
+            XI = eI <= uI ? TI.getUint32(HI + KI, !0) : -1;
+          if (XI < 0 || XI > uI - eI) return void this.crash(II, `${LI} record at ${HI} overruns its ${uI} bytes`);
+          if (SI(TI.getUint32(HI, !0), TI.getUint32(HI + 4, !0), new Uint8Array(yI, GI + eI, XI), HI), this.stopped) return;
+          HI = eI + (0, AI.qe)(XI)
         }
       }
-      forEachEvent(FF) {
+      forEachEvent(II) {
         if (this.stopped || null === this.lastHeader) return;
-        const LF = this.headerView(),
-          yF = LF[EF.Fb.EventsPtr],
-          VF = LF[EF.Fb.EventsLen];
-        if (0 === VF) return;
-        const UF = this.memory().buffer;
-        if (yF % 4 !== 0 || yF + VF > UF.byteLength) return void this.crash(zF, `events of ${VF} bytes at ${yF} outside ${UF.byteLength} bytes of memory`);
-        const ZF = new DataView(UF, yF, VF);
-        let pF = 0;
-        for (; pF < VF;) {
-          const LF = pF + EF.kb,
-            yF = LF <= VF ? ZF.getUint32(pF, !0) : -1,
-            UF = yF >>> 16;
-          if (yF < 0 || UF > VF - LF) return void this.crash(zF, `event record at ${pF} overruns its ${VF} bytes`);
-          FF(65535 & yF, ZF, LF, UF), pF = LF + (0, EF.Qe)(UF)
+        const LI = this.headerView(),
+          eI = LI[AI.tb.EventsPtr],
+          XI = LI[AI.tb.EventsLen];
+        if (0 === XI) return;
+        const aI = this.memory().buffer;
+        if (eI % 4 !== 0 || eI + XI > aI.byteLength) return void this.crash(VI, `events of ${XI} bytes at ${eI} outside ${aI.byteLength} bytes of memory`);
+        const KI = new DataView(aI, eI, XI);
+        let SI = 0;
+        for (; SI < XI;) {
+          const LI = SI + AI.db,
+            eI = LI <= XI ? KI.getUint32(SI, !0) : -1,
+            aI = eI >>> 16;
+          if (eI < 0 || aI > XI - LI) return void this.crash(VI, `event record at ${SI} overruns its ${XI} bytes`);
+          II(65535 & eI, KI, LI, aI), SI = LI + (0, AI.qe)(aI)
         }
       }
-      crashOn(FF, LF) {
-        LF instanceof VF.c ? this.crash(zF, LF.message) : this.crash(FF, LF)
+      crashOn(II, LI) {
+        LI instanceof XI.c ? this.crash(VI, LI.message) : this.crash(II, LI)
       }
       retire() {
         this.stopped = !0
       }
-      crash(FF, LF) {
+      crash(II, LI) {
         this.stopped || (this.stopped = !0, this.handlers.onCrash({
-          site: FF,
-          error: LF,
+          site: II,
+          error: LI,
           header: this.lastHeader
         }))
       }
-      headerWord(FF) {
-        return this.headerReadable() ? this.headerView()[FF] : 0
+      headerWord(II) {
+        return this.headerReadable() ? this.headerView()[II] : 0
       }
       headerReadable() {
         return !this.stopped && (null !== this.lastHeader || this.atSendsStop)
       }
-      readLoadCounts(FF) {
-        const LF = this.loadCountWords();
-        return null !== LF && (FF.chunksReceived = LF[EF.ic.ChunksReceived], FF.chunksCancelled = this.headerView()[EF.Fb.ChunksCancelled], FF.chunksStored = LF[EF.ic.ChunksStored], FF.jobsSent = LF[EF.ic.JobsSent], FF.jobsDone = LF[EF.ic.JobsDone], FF.jobsInFlight = LF[EF.ic.JobsInFlight], FF.workersLive = LF[EF.ic.WorkersLive], FF.workersRetired = LF[EF.ic.WorkersRetired], !0)
+      readLoadCounts(II) {
+        const LI = this.loadCountWords();
+        return null !== LI && (II.chunksReceived = LI[AI.Rb.ChunksReceived], II.chunksCancelled = this.headerView()[AI.tb.ChunksCancelled], II.chunksStored = LI[AI.Rb.ChunksStored], II.jobsSent = LI[AI.Rb.JobsSent], II.jobsDone = LI[AI.Rb.JobsDone], II.jobsInFlight = LI[AI.Rb.JobsInFlight], II.workersLive = LI[AI.Rb.WorkersLive], II.workersRetired = LI[AI.Rb.WorkersRetired], !0)
       }
-      readWorldgenCounts(FF) {
-        const LF = this.loadCountWords();
-        return null !== LF && (FF.results = LF[EF.ic.WorldgenResults], FF.workerMs = LF[EF.ic.WorldgenWorkerMs], FF.Ar = LF[EF.ic.WorldgenKept], FF.replaced = LF[EF.ic.WorldgenReplaced], !0)
+      readWorldgenCounts(II) {
+        const LI = this.loadCountWords();
+        return null !== LI && (II.results = LI[AI.Rb.WorldgenResults], II.workerMs = LI[AI.Rb.WorldgenWorkerMs], II.my = LI[AI.Rb.WorldgenKept], II.replaced = LI[AI.Rb.WorldgenReplaced], !0)
       }
       readViewQueuedPrograms() {
-        var FF, LF;
-        const yF = null !== (FF = null === (LF = this.loadCountWords()) || void 0 === LF ? void 0 : LF[EF.ic.ViewQueuedPrograms]) && void 0 !== FF ? FF : 0;
-        return 0 === yF ? null : yF - 1
+        var II, LI;
+        const eI = null !== (II = null === (LI = this.loadCountWords()) || void 0 === LI ? void 0 : LI[AI.Rb.ViewQueuedPrograms]) && void 0 !== II ? II : 0;
+        return 0 === eI ? null : eI - 1
       }
-      readFirstViewWait(FF, LF) {
-        const yF = this.loadCountWords();
-        return null === yF ? null : [yF[EF.ic.FirstViewLinkMs], yF[EF.ic.FirstViewTerrainMs], yF[EF.ic.FirstViewHeldMs], yF[EF.ic.FirstViewOtherMs], yF[EF.ic.FirstViewGaps], yF[EF.ic.FirstViewGapMs], FF, LF]
+      readFirstViewWait(II, LI) {
+        const eI = this.loadCountWords();
+        return null === eI ? null : [eI[AI.Rb.FirstViewLinkMs], eI[AI.Rb.FirstViewTerrainMs], eI[AI.Rb.FirstViewHeldMs], eI[AI.Rb.FirstViewOtherMs], eI[AI.Rb.FirstViewGaps], eI[AI.Rb.FirstViewGapMs], II, LI]
       }
       loadCountWords() {
         if (this.stopped || null === this.lastHeader) return null;
-        const FF = this.core.WC();
-        if (0 === FF) return null;
-        const LF = this.memory().buffer;
-        return LF !== this.loadCountsBuffer && (this.loadCountsBuffer = LF, this.loadCounts = new Uint32Array(LF, FF, EF._b)), this.loadCounts
+        const II = this.core.jH();
+        if (0 === II) return null;
+        const LI = this.memory().buffer;
+        return LI !== this.loadCountsBuffer && (this.loadCountsBuffer = LI, this.loadCounts = new Uint32Array(LI, II, AI.Mb)), this.loadCounts
       }
       headerView() {
-        const FF = this.memory().buffer;
-        return FF !== this.headerBuffer && (this.headerBuffer = FF, this.header = new Uint32Array(FF, this.core.Y5(), EF.Bb)), this.header
+        const II = this.memory().buffer;
+        return II !== this.headerBuffer && (this.headerBuffer = II, this.header = new Uint32Array(II, this.core.Z2(), AI.rb)), this.header
       }
     }
   },
-  41896: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => ZF,
-      h: () => UF
+  41789: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI,
+      e: () => aI
     });
-    var EF = yF(7578);
-    let VF = null;
+    var AI = eI(7475);
+    let XI = null;
 
-    function UF(FF) {
-      VF = {
+    function aI(II) {
+      XI = {
         scanned: !1
       };
       try {
-        return FF()
+        return II()
       } finally {
-        VF = null
+        XI = null
       }
     }
 
-    function ZF() {
-      const FF = VF;
-      if (null === FF) return (0, EF.e)();
-      const LF = (0, EF.e)(!FF.scanned);
-      return FF.scanned = !0, LF
+    function KI() {
+      const II = XI;
+      if (null === II) return (0, AI.d)();
+      const LI = (0, AI.d)(!II.scanned);
+      return II.scanned = !0, LI
     }
   },
-  42013: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => EF
+  41908: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => AI
     });
-    const EF = {
+    const AI = {
       webgpu: "rust_webgpu",
       webgl: "rust_webgl2",
       webgl1: "rust_webgl1"
     }
   },
-  41960: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => uF,
-      c: () => UF,
-      e: () => ZF
+  41852: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => fI,
+      f: () => aI,
+      i: () => KI
     });
-    var EF = yF(5871),
-      VF = yF(5866);
+    var AI = eI(5735),
+      XI = eI(5730);
 
-    function UF(FF, LF) {
-      if (void 0 === FF.builtIn) return function(FF, LF) {
-        const yF = FF.filter((FF => (0, EF.q)([FF], LF))),
-          VF = FF => yF.some((LF => LF[FF]));
+    function aI(II, LI) {
+      if (void 0 === II.builtIn) return function(II, LI) {
+        const eI = II.filter((II => (0, AI.p)([II], LI))),
+          XI = II => eI.some((LI => LI[II]));
         return {
-          sceneDepth: VF("sceneDepth"),
-          sunShadow: VF("sunShadow"),
-          airShadow: VF("airShadow")
+          sceneDepth: XI("sceneDepth"),
+          sunShadow: XI("sunShadow"),
+          airShadow: XI("airShadow")
         }
-      }(FF.variants, LF);
+      }(II.variants, LI);
       return {
-        sceneDepth: (0, VF.j)(LF) && VF.d[FF.builtIn].sceneDepth,
+        sceneDepth: (0, XI.m)(LI) && XI.c[II.builtIn].sceneDepth,
         sunShadow: !1,
         airShadow: !1
       }
     }
 
-    function ZF(FF, LF) {
-      return LF && function(FF) {
-        return pF.test(FF)
-      }(FF) ? `${FF}_spot` : FF
+    function KI(II, LI) {
+      return LI && function(II) {
+        return SI.test(II)
+      }(II) ? `${II}_spot` : II
     }
-    const pF = new RegExp(`^(${["builtin","builtin_plantless"].join("|")})_levers\\d+$`);
+    const SI = new RegExp(`^(${["builtin","builtin_plantless"].join("|")})_levers\\d+$`);
 
-    function uF(FF) {
-      if (void 0 === FF.builtIn) return "compiled";
-      const LF = FF.plantless ? "builtin_plantless" : "builtin",
-        yF = (0, VF.i)(FF.builtIn);
-      return 0 === yF ? LF : `${LF}_levers${yF}`
+    function fI(II) {
+      if (void 0 === II.builtIn) return "compiled";
+      const LI = II.plantless ? "builtin_plantless" : "builtin",
+        eI = (0, XI.i)(II.builtIn);
+      return 0 === eI ? LI : `${LI}_levers${eI}`
     }
   },
-  41559: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => pF,
-      e: () => UF,
-      i: () => HF
+  41447: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => SI,
+      c: () => aI,
+      f: () => GI
     });
-    var EF = yF(6);
-    const VF = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
+    var AI = eI(10);
+    const XI = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
 
-    function UF(FF) {
-      if (FF instanceof WebAssembly.RuntimeError) return !0;
-      const LF = FF instanceof Error ? FF.stack : void 0;
-      return "string" === typeof LF && VF.test(LF)
+    function aI(II) {
+      if (II instanceof WebAssembly.RuntimeError) return !0;
+      const LI = II instanceof Error ? II.stack : void 0;
+      return "string" === typeof LI && XI.test(LI)
     }
-    const ZF = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
+    const KI = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
 
-    function pF(FF) {
-      var LF;
-      let yF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
-      if (!(FF instanceof Error) || !ZF.test(FF.message)) return {};
-      if (!("detached" in yF)) return {
+    function SI(II) {
+      var LI;
+      let eI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
+      if (!(II instanceof Error) || !KI.test(II.message)) return {};
+      if (!("detached" in eI)) return {
         arrayBufferDetached: "absent"
       };
       return {
-        arrayBufferDetached: (0, EF.S)(null === (LF = (0, EF.J)(yF, "detached")) || void 0 === LF ? void 0 : LF.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
+        arrayBufferDetached: (0, AI.P)(null === (LI = (0, AI.J)(eI, "detached")) || void 0 === LI ? void 0 : LI.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
       }
     }
-    const uF = 500;
+    const fI = 500;
 
-    function HF(FF) {
-      let LF = "[object Object]";
+    function GI(II) {
+      let LI = "[object Object]";
       try {
-        LF = String(FF)
+        LI = String(II)
       } catch {}
-      if ("[object Object]" !== LF) return LF;
+      if ("[object Object]" !== LI) return LI;
       try {
-        var yF, EF;
-        return null !== (yF = null === (EF = JSON.stringify(FF)) || void 0 === EF ? void 0 : EF.slice(0, uF)) && void 0 !== yF ? yF : LF
+        var eI, AI;
+        return null !== (eI = null === (AI = JSON.stringify(II)) || void 0 === AI ? void 0 : AI.slice(0, fI)) && void 0 !== eI ? eI : LI
       } catch {
-        return LF
+        return LI
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

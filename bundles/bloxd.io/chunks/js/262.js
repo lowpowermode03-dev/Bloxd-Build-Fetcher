@@ -1,105 +1,105 @@
 export const id = 262;
 export const ids = [262];
 export const modules = {
-  66062: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      closeLobbyPromoPopup: () => gF,
-      openLobbyPromoPopup: () => qF
+  66189: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      closeLobbyPromoPopup: () => UI,
+      openLobbyPromoPopup: () => mI
     });
-    var EF = yF(1302),
-      VF = yF.n(EF),
-      UF = yF(2055),
-      ZF = yF(4106),
-      pF = yF(3298),
-      uF = yF(1965),
-      HF = yF(4877),
-      NF = yF(1469),
-      rF = yF(1789),
-      AF = yF(1824),
-      CF = yF(4183),
-      JF = yF(1936),
-      GF = yF(1374),
-      eF = yF(4951),
-      bF = yF(3239),
-      vF = yF(13472),
-      QF = yF(3234),
-      MF = yF(4942),
-      wF = yF(1343);
-    let aF = null;
+    var AI = eI(1309),
+      XI = eI.n(AI),
+      aI = eI(1968),
+      KI = eI(4036),
+      SI = eI(3197),
+      fI = eI(1887),
+      GI = eI(4802),
+      uI = eI(1438),
+      yI = eI(1736),
+      TI = eI(1771),
+      HI = eI(4089),
+      vI = eI(1853),
+      cI = eI(1367),
+      JI = eI(4880),
+      BI = eI(3143),
+      hI = eI(13293),
+      pI = eI(3137),
+      zI = eI(4871),
+      dI = eI(1336);
+    let CI = null;
 
-    function RF(FF) {
-      var LF, yF;
+    function wI(II) {
+      var LI, eI;
       let {
-        pack: EF,
-        close: rF
-      } = FF;
+        pack: AI,
+        close: yI
+      } = II;
       const {
-        t: aF
-      } = (0, NF.H)(), {
-        userContext: RF
-      } = (0, GF.e)(), qF = UF.b[EF], gF = null !== (LF = null === (yF = (0, ZF.j)((0, ZF.c)(EF))) || void 0 === yF ? void 0 : yF.price) && void 0 !== LF ? LF : null, fF = (0, pF.A)(EF, RF.getOwnedCosmeticPacks()), tF = (0, bF.j)(EF);
-      return (0, wF.jsxs)("div", {
-        className: VF()("LobbyPromo", `LobbyPromo-${qF.tier}`),
-        children: [(0, wF.jsx)(JF.h, {
+        t: CI
+      } = (0, uI.C)(), {
+        userContext: wI
+      } = (0, cI.d)(), mI = aI.e[AI], UI = null !== (LI = null === (eI = (0, KI.g)((0, KI.b)(AI))) || void 0 === eI ? void 0 : eI.price) && void 0 !== LI ? LI : null, sI = (0, SI.B)(AI, wI.getOwnedCosmeticPacks()), WI = (0, BI.k)(AI);
+      return (0, dI.jsxs)("div", {
+        className: XI()("LobbyPromo", `LobbyPromo-${mI.tier}`),
+        children: [(0, dI.jsx)(vI.i, {
           className: "LobbyPromoExit",
-          onClick: rF
-        }), (0, wF.jsxs)("div", {
+          onClick: yI
+        }), (0, dI.jsxs)("div", {
           className: "LobbyPromoArt",
-          children: [(0, wF.jsx)("div", {
+          children: [(0, dI.jsx)("div", {
             className: "LobbyPromoGlow"
-          }), tF && (0, wF.jsx)("img", {
+          }), WI && (0, dI.jsx)("img", {
             className: "LobbyPromoFigure",
-            src: tF,
-            alt: qF.displayName,
+            src: WI,
+            alt: mI.displayName,
             draggable: !1
           })]
-        }), (0, wF.jsxs)("div", {
+        }), (0, dI.jsxs)("div", {
           className: "LobbyPromoInfo",
-          children: [(0, wF.jsx)(MF.b, {
-            tier: qF.tier,
+          children: [(0, dI.jsx)(zI.e, {
+            tier: mI.tier,
             className: "LobbyPromoTier"
-          }), (0, wF.jsx)("h2", {
+          }), (0, dI.jsx)("h2", {
             className: "LobbyPromoName",
-            children: qF.displayName
-          }), (0, wF.jsx)(eF.h, {
-            pack: EF,
+            children: mI.displayName
+          }), (0, dI.jsx)(JI.g, {
+            pack: AI,
             className: "LobbyPromoPerks",
             withAura: !0
-          }), fF ? (0, wF.jsxs)("div", {
+          }), sI ? (0, dI.jsxs)("div", {
             className: "LobbyPromoOwned",
-            children: [(0, wF.jsx)(AF.b, {
+            children: [(0, dI.jsx)(TI.d, {
               name: "check"
-            }), " ", aF("general:owned")]
-          }) : null !== gF && (0, wF.jsx)("div", {
+            }), " ", CI("general:owned")]
+          }) : null !== UI && (0, dI.jsx)("div", {
             className: "LobbyPromoBuy",
-            children: (0, wF.jsxs)(JF.i, {
+            children: (0, dI.jsxs)(vI.k, {
               padDefaultFocus: !0,
               touchPressOn: "pointerup",
               onClick: function() {
-                (0, uF.reportAnalyticsClick)({
+                (0, fI.reportAnalyticsClick)({
                   id: "lobby_promo.buy",
-                  value: EF
-                }), (0, vF.d)(rF, {
-                  productId: (0, ZF.c)(EF),
-                  logIn: (FF, LF) => {
-                    (0, QF.p)({
+                  value: AI
+                }), (0, hI.b)(yI, {
+                  productId: (0, KI.b)(AI),
+                  logIn: (II, LI) => {
+                    (0, pI.r)({
                       mode: "self",
                       source: "lobbyPromo",
-                      openItem: EF,
-                      highlight: EF
-                    }), (0, HF.i)(FF, LF)
+                      openItem: AI,
+                      highlight: AI
+                    }), (0, GI.h)(II, LI)
                   },
                   source: "lobbyPromo",
-                  doneValue: `self:${EF}`,
+                  doneValue: `self:${AI}`,
                   pointerKey: "lobbyPromoBuy",
                   failedPointerKey: "lobbyPromoBuyFailed"
                 })
               },
-              children: [(0, wF.jsxs)("span", {
+              children: [(0, dI.jsxs)("span", {
                 className: "LobbyPromoBuyLabel",
-                children: [aF("general:buy"), " \xb7"]
-              }), (0, wF.jsx)(CF.j, {
-                amount: gF
+                children: [CI("general:buy"), " \xb7"]
+              }), (0, dI.jsx)(HI.k, {
+                amount: UI
               })]
             })
           })]
@@ -107,74 +107,74 @@ export const modules = {
       })
     }
 
-    function qF(FF) {
-      if (null !== aF) return;
-      (0, uF.reportAnalyticsClick)({
+    function mI(II) {
+      if (null !== CI) return;
+      (0, fI.reportAnalyticsClick)({
         id: "lobby_promo.shown",
-        value: FF
+        value: II
       });
-      const LF = rF.NotificationProvider.showCustomPopup({
-        body: LF => (0, wF.jsx)(RF, {
-          pack: FF,
-          close: LF
+      const LI = yI.NotificationProvider.showCustomPopup({
+        body: LI => (0, dI.jsx)(wI, {
+          pack: II,
+          close: LI
         }),
         middleScreenPopupClassName: "LobbyPromoPanel",
         disableExitButton: !0,
         unlockPointerKey: "lobbyPromo"
       });
-      aF = LF, LF.getResult().finally((() => {
-        aF === LF && (aF = null)
+      CI = LI, LI.getResult().finally((() => {
+        CI === LI && (CI = null)
       }))
     }
 
-    function gF() {
-      var FF;
-      null === (FF = aF) || void 0 === FF || FF.tearDownNotification()
+    function UI() {
+      var II;
+      null === (II = CI) || void 0 === II || II.tearDownNotification()
     }
   },
-  13472: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => NF
+  13293: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => uI
     });
-    var EF = yF(1965),
-      VF = yF(1591),
-      UF = yF(1789),
-      ZF = yF(4648),
-      pF = yF(4706),
-      uF = yF(4870);
-    let HF = !1;
+    var AI = eI(1887),
+      XI = eI(1565),
+      aI = eI(1736),
+      KI = eI(4558),
+      SI = eI(4622),
+      fI = eI(4800);
+    let GI = !1;
 
-    function NF(FF, LF) {
-      HF ? FF() : ((0, VF.x)(LF.pointerKey), FF(), async function(FF) {
+    function uI(II, LI) {
+      GI ? II() : ((0, XI.x)(LI.pointerKey), II(), async function(II) {
         let {
-          productId: LF,
-          logIn: yF,
-          source: NF,
-          doneValue: rF,
-          pointerKey: AF,
-          failedPointerKey: CF,
-          onRefused: JF
-        } = FF;
-        HF = !0;
+          productId: LI,
+          logIn: eI,
+          source: uI,
+          doneValue: yI,
+          pointerKey: TI,
+          failedPointerKey: HI,
+          onRefused: vI
+        } = II;
+        GI = !0;
         try {
-          const FF = await (0, pF.i)(LF, null, yF, NF);
-          if (!FF) return;
-          const VF = await ZF.premiumCurrencyWalletStore.purchase(LF, null, FF, NF);
-          if (null !== VF) return null === JF || void 0 === JF || JF(VF), void UF.NotificationProvider.showAlertPopup({
-            title: VF,
+          const II = await (0, SI.f)(LI, null, eI, uI);
+          if (!II) return;
+          const XI = await KI.premiumCurrencyWalletStore.purchase(LI, null, II, uI);
+          if (null !== XI) return null === vI || void 0 === vI || vI(XI), void aI.NotificationProvider.showAlertPopup({
+            title: XI,
             confirmText: "general:ok",
-            unlockPointerKey: CF
+            unlockPointerKey: HI
           });
-          (0, EF.reportAnalyticsClick)({
+          (0, AI.reportAnalyticsClick)({
             id: "store.purchase_done",
-            value: rF
-          }), (0, uF.d)(LF)
+            value: yI
+          }), (0, fI.b)(LI)
         } finally {
-          HF = !1, (0, VF.v)(AF)
+          GI = !1, (0, XI.v)(TI)
         }
-      }(LF))
+      }(LI))
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

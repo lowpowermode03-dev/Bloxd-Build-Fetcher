@@ -1,163 +1,163 @@
 export const id = 64;
 export const ids = [64];
 export const modules = {
-  55388: (FF, LF, yF) => {
-    yF.d(LF, {
-      startPlayerCountDebug: () => pF
+  55486: (II, LI, eI) => {
+    eI.d(LI, {
+      startPlayerCountDebug: () => SI
     });
-    var EF = yF(44399),
-      VF = yF(1669);
-    let UF = 0,
-      ZF = !1;
+    var AI = eI(44271),
+      XI = eI(1615);
+    let aI = 0,
+      KI = !1;
 
-    function pF() {
-      ZF || (ZF = !0, (0, EF.d)((FF => {
-        "reset" !== FF.kind || FF.resume || (UF = 0), uF()
-      })), uF())
+    function SI() {
+      KI || (KI = !0, (0, AI.b)((II => {
+        "reset" !== II.kind || II.resume || (aI = 0), fI()
+      })), fI())
     }
 
-    function uF() {
-      const FF = EF.g.ids().length;
-      0 !== FF && FF !== UF && (UF = FF, (0, VF.i)("playercount", `players ${FF}`))
+    function fI() {
+      const II = AI.c.ids().length;
+      0 !== II && II !== aI && (aI = II, (0, XI.l)("playercount", `players ${II}`))
     }
   },
-  44399: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => AF,
-      g: () => uF,
-      h: () => NF
+  44271: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => TI,
+      c: () => fI,
+      d: () => uI
     });
-    var EF = yF(2648),
-      VF = yF(1600),
-      UF = yF(44074),
-      ZF = yF(44080),
-      pF = yF(44092);
-    const uF = new class {
+    var AI = eI(2538),
+      XI = eI(1570),
+      aI = eI(43921),
+      KI = eI(43926),
+      SI = eI(43942);
+    const fI = new class {
       constructor() {
         this.members = new Map
       }
-      apply(FF) {
-        const LF = {
+      apply(II) {
+        const LI = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const EF of FF.cE) {
-          let FF = this.members.get(EF.mE);
-          if (FF || (FF = {
+        for (const AI of II.jA) {
+          let II = this.members.get(AI.QA);
+          if (II || (II = {
               name: null,
               settings: {}
-            }, this.members.set(EF.mE, FF), LF.added.push(EF.mE)), null !== EF.hE && (FF.name = EF.hE), null !== EF.zE || EF.oE.length > 0) {
-            const yF = null === EF.zE ? {} : JSON.parse(EF.zE);
-            Object.assign(FF.settings, yF);
-            for (const LF of EF.oE) delete FF.settings[LF], yF[LF] = void 0;
-            LF.settingChanges.push({
-              playerId: EF.mE,
-              settings: yF
+            }, this.members.set(AI.QA, II), LI.added.push(AI.QA)), null !== AI.iA && (II.name = AI.iA), null !== AI.VA || AI.EA.length > 0) {
+            const eI = null === AI.VA ? {} : JSON.parse(AI.VA);
+            Object.assign(II.settings, eI);
+            for (const LI of AI.EA) delete II.settings[LI], eI[LI] = void 0;
+            LI.settingChanges.push({
+              playerId: AI.QA,
+              settings: eI
             })
           }
         }
-        for (const EF of FF.sE) {
-          const FF = this.members.get(EF);
-          var yF;
-          if (FF) this.members.delete(EF), LF.removed.push({
-            playerId: EF,
-            name: null !== (yF = FF.name) && void 0 !== yF ? yF : void 0
+        for (const AI of II.xA) {
+          const II = this.members.get(AI);
+          var eI;
+          if (II) this.members.delete(AI), LI.removed.push({
+            playerId: AI,
+            name: null !== (eI = II.name) && void 0 !== eI ? eI : void 0
           })
         }
-        return LF
+        return LI
       }
-      has(FF) {
-        return this.members.has(FF)
+      has(II) {
+        return this.members.has(II)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(FF) {
-        var LF, yF;
-        return null !== (LF = null === (yF = this.members.get(FF)) || void 0 === yF ? void 0 : yF.name) && void 0 !== LF ? LF : void 0
+      getName(II) {
+        var LI, eI;
+        return null !== (LI = null === (eI = this.members.get(II)) || void 0 === eI ? void 0 : eI.name) && void 0 !== LI ? LI : void 0
       }
-      getSettings(FF) {
-        var LF;
-        return null === (LF = this.members.get(FF)) || void 0 === LF ? void 0 : LF.settings
+      getSettings(II) {
+        var LI;
+        return null === (LI = this.members.get(II)) || void 0 === LI ? void 0 : LI.settings
       }
-      getSetting(FF, LF) {
-        var yF;
-        return null === (yF = this.members.get(FF)) || void 0 === yF ? void 0 : yF.settings[LF]
+      getSetting(II, LI) {
+        var eI;
+        return null === (eI = this.members.get(II)) || void 0 === eI ? void 0 : eI.settings[LI]
       }
       clear() {
         this.members.clear()
       }
     };
-    let HF = {};
+    let GI = {};
 
-    function NF(FF) {
-      return HF[FF]
+    function uI(II) {
+      return GI[II]
     }
-    const rF = new VF.d;
+    const yI = new XI.d;
 
-    function AF(FF) {
-      return rF.add(FF)
+    function TI(II) {
+      return yI.add(II)
     }
 
-    function CF(FF) {
-      rF.callEach(FF, "a roster listener")
-    }(0, pF.l)(UF._, (FF => {
-      const LF = (0, ZF.g)(UF._, FF);
-      if (void 0 === LF) return;
-      const yF = LF.cE.some((FF => {
+    function HI(II) {
+      yI.callEach(II, "a roster listener")
+    }(0, SI.n)(aI._, (II => {
+      const LI = (0, KI.c)(aI._, II);
+      if (void 0 === LI) return;
+      const eI = LI.jA.some((II => {
           let {
-            mE: LF,
-            hE: yF
-          } = FF;
-          return null !== yF && uF.has(LF) && uF.getName(LF) !== yF
+            QA: LI,
+            iA: eI
+          } = II;
+          return null !== eI && fI.has(LI) && fI.getName(LI) !== eI
         })),
         {
-          added: VF,
-          removed: pF,
-          settingChanges: HF
-        } = uF.apply(LF),
-        NF = new Set;
-      for (const EF of HF)
-        for (const FF in EF.settings) NF.add(FF);
-      const rF = yF || VF.length > 0 || pF.length > 0;
-      (rF || NF.has("hideNameSeed")) && function() {
-        const FF = new Map;
-        for (const LF of uF.ids()) {
-          const yF = uF.getName(LF),
-            EF = uF.getSetting(LF, "hideNameSeed");
-          void 0 !== yF && void 0 !== EF && null !== EF && FF.set(yF, EF)
+          added: XI,
+          removed: SI,
+          settingChanges: GI
+        } = fI.apply(LI),
+        uI = new Set;
+      for (const AI of GI)
+        for (const II in AI.settings) uI.add(II);
+      const yI = eI || XI.length > 0 || SI.length > 0;
+      (yI || uI.has("hideNameSeed")) && function() {
+        const II = new Map;
+        for (const LI of fI.ids()) {
+          const eI = fI.getName(LI),
+            AI = fI.getSetting(LI, "hideNameSeed");
+          void 0 !== eI && void 0 !== AI && null !== AI && II.set(eI, AI)
         }
-        EF.d.replaceAll(FF)
-      }(), CF({
+        AI.c.replaceAll(II)
+      }(), HI({
         kind: "roster",
-        members: rF,
-        settings: NF
+        members: yI,
+        settings: uI
       })
-    })), (0, pF.l)(UF.O, (FF => {
-      const LF = (0, ZF.g)(UF.O, FF);
-      if (void 0 !== LF) {
+    })), (0, SI.n)(aI.M, (II => {
+      const LI = (0, KI.c)(aI.M, II);
+      if (void 0 !== LI) {
         for (const {
-            sF: FF,
-            SF: yF,
-            lF: EF
+            YI: II,
+            rI: eI,
+            RI: AI
           }
-          of LF) HF[FF] = {
-          ...HF[FF],
-          [yF]: EF
+          of LI) GI[II] = {
+          ...GI[II],
+          [eI]: AI
         };
-        CF({
+        HI({
           kind: "cosmetics",
-          updates: LF
+          updates: LI
         })
       }
-    })), (0, pF.h)((() => {
-      uF.clear(), HF = {}, EF.d.clear(), CF({
+    })), (0, SI.i)((() => {
+      fI.clear(), GI = {}, AI.c.clear(), HI({
         kind: "reset",
         resume: !1
       })
-    })), (0, pF.k)((() => {
-      uF.clear(), CF({
+    })), (0, SI.j)((() => {
+      fI.clear(), HI({
         kind: "reset",
         resume: !0
       })
@@ -165,4 +165,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

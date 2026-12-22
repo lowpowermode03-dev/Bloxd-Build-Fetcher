@@ -1,319 +1,319 @@
 export const id = 1;
 export const ids = [1];
 export const modules = {
-  65228: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      drawBlockIcon: () => wF,
-      drawBlockIconUrl: () => aF,
-      getDrawnBlockIcon: () => MF,
-      resetBlockIconDrawingForTests: () => bF
+  65319: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      drawBlockIcon: () => dI,
+      drawBlockIconUrl: () => CI,
+      getDrawnBlockIcon: () => zI,
+      resetBlockIconDrawingForTests: () => BI
     });
-    var EF = yF(55002);
-    const VF = {
+    var AI = eI(55086);
+    const XI = {
         boxes: [
           [0, 0, 0, 1, 1, 1]
         ],
         cropFaces: !1
       },
-      UF = {
+      aI = {
         boxes: [
           [0, 0, 0, 1, .5, 1]
         ],
         cropFaces: !1
       },
-      ZF = {
+      KI = {
         boxes: [
           [0, 0, 0, 1, .5, 1],
           [0, .5, 0, .5, 1, 1]
         ],
         cropFaces: !0
       },
-      pF = {
+      SI = {
         boxes: [
           [0, 0, 7 / 16, 1, 1, 9 / 16]
         ],
         cropFaces: !0,
         frameEdges: !0
       },
-      uF = 1 / 32;
-    const HF = 1e-6;
+      fI = 1 / 32;
+    const GI = 1e-6;
 
-    function NF(FF, LF, yF, EF) {
+    function uI(II, LI, eI, AI) {
       let {
-        origin: VF,
-        across: UF,
-        down: ZF,
-        texture: pF,
-        rect: [uF, NF, rF, AF],
-        shade: CF
-      } = EF;
-      const JF = UF.x * ZF.y - UF.y * ZF.x;
-      if (Math.abs(JF) < 1e-9) return;
-      const GF = [VF.x, VF.x + UF.x, VF.x + ZF.x, VF.x + UF.x + ZF.x],
-        eF = [VF.y, VF.y + UF.y, VF.y + ZF.y, VF.y + UF.y + ZF.y],
-        bF = Math.max(0, Math.floor(Math.min(...GF))),
-        vF = Math.min(yF - 1, Math.ceil(Math.max(...GF))),
-        QF = Math.max(0, Math.floor(Math.min(...eF))),
-        MF = Math.min(yF - 1, Math.ceil(Math.max(...eF)));
-      for (let wF = QF; wF <= MF; wF++)
-        for (let EF = bF; EF <= vF; EF++) {
-          const GF = EF + .5 - VF.x,
-            eF = wF + .5 - VF.y,
-            bF = (GF * ZF.y - eF * ZF.x) / JF,
-            vF = (UF.x * eF - UF.y * GF) / JF;
-          if (bF < -HF || bF > 1 + HF || vF < -HF || vF > 1 + HF) continue;
-          const QF = wF * yF + EF;
-          LF[QF] = 1;
-          const MF = uF + Math.min(Math.max(bF, 0), 1) * (rF - uF),
-            aF = NF + Math.min(Math.max(vF, 0), 1) * (AF - NF),
-            RF = Math.min(pF.width - 1, Math.floor(MF * pF.width)),
-            qF = 4 * (Math.min(pF.height - 1, Math.floor(aF * pF.height)) * pF.width + RF),
-            gF = pF.pixels[qF + 3] / 255;
-          if (0 === gF) continue;
-          const fF = 4 * QF,
-            tF = FF[fF + 3] / 255 * (1 - gF),
-            XF = gF + tF;
-          for (let LF = 0; LF < 3; LF++) FF[fF + LF] = (pF.pixels[qF + LF] * CF * gF + FF[fF + LF] * tF) / XF;
-          FF[fF + 3] = 255 * XF
+        origin: XI,
+        across: aI,
+        down: KI,
+        texture: SI,
+        rect: [fI, uI, yI, TI],
+        shade: HI
+      } = AI;
+      const vI = aI.x * KI.y - aI.y * KI.x;
+      if (Math.abs(vI) < 1e-9) return;
+      const cI = [XI.x, XI.x + aI.x, XI.x + KI.x, XI.x + aI.x + KI.x],
+        JI = [XI.y, XI.y + aI.y, XI.y + KI.y, XI.y + aI.y + KI.y],
+        BI = Math.max(0, Math.floor(Math.min(...cI))),
+        hI = Math.min(eI - 1, Math.ceil(Math.max(...cI))),
+        pI = Math.max(0, Math.floor(Math.min(...JI))),
+        zI = Math.min(eI - 1, Math.ceil(Math.max(...JI)));
+      for (let dI = pI; dI <= zI; dI++)
+        for (let AI = BI; AI <= hI; AI++) {
+          const cI = AI + .5 - XI.x,
+            JI = dI + .5 - XI.y,
+            BI = (cI * KI.y - JI * KI.x) / vI,
+            hI = (aI.x * JI - aI.y * cI) / vI;
+          if (BI < -GI || BI > 1 + GI || hI < -GI || hI > 1 + GI) continue;
+          const pI = dI * eI + AI;
+          LI[pI] = 1;
+          const zI = fI + Math.min(Math.max(BI, 0), 1) * (yI - fI),
+            CI = uI + Math.min(Math.max(hI, 0), 1) * (TI - uI),
+            wI = Math.min(SI.width - 1, Math.floor(zI * SI.width)),
+            mI = 4 * (Math.min(SI.height - 1, Math.floor(CI * SI.height)) * SI.width + wI),
+            UI = SI.pixels[mI + 3] / 255;
+          if (0 === UI) continue;
+          const sI = 4 * pI,
+            WI = II[sI + 3] / 255 * (1 - UI),
+            FI = UI + WI;
+          for (let LI = 0; LI < 3; LI++) II[sI + LI] = (SI.pixels[mI + LI] * HI * UI + II[sI + LI] * WI) / FI;
+          II[sI + 3] = 255 * FI
         }
     }
-    var rF = yF(44432),
-      AF = yF(44436);
-    const CF = new Map,
-      JF = new Map,
-      GF = new Map,
-      eF = new Map;
+    var yI = eI(44296),
+      TI = eI(44303);
+    const HI = new Map,
+      vI = new Map,
+      cI = new Map,
+      JI = new Map;
 
-    function bF() {
-      CF.clear(), JF.clear(), GF.clear(), eF.clear()
+    function BI() {
+      HI.clear(), vI.clear(), cI.clear(), JI.clear()
     }
 
-    function vF(FF, LF, yF) {
-      return `${LF}|${yF}|${FF}`
+    function hI(II, LI, eI) {
+      return `${LI}|${eI}|${II}`
     }
 
-    function QF(FF, LF, yF) {
-      let EF = FF.get(LF);
-      return void 0 === EF && (EF = yF().catch((yF => {
-        throw FF.delete(LF), yF
-      })), FF.set(LF, EF)), EF
+    function pI(II, LI, eI) {
+      let AI = II.get(LI);
+      return void 0 === AI && (AI = eI().catch((eI => {
+        throw II.delete(LI), eI
+      })), II.set(LI, AI)), AI
     }
 
-    function MF(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return JF.get(vF(FF, LF, yF))
+    function zI(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return vI.get(hI(II, LI, eI))
     }
 
-    function wF(FF, LF, yF, EF) {
-      const VF = vF(FF, LF, yF);
-      return QF(CF, VF, (async () => {
-        const UF = await RF(EF(FF), LF, yF);
-        return JF.set(VF, UF), UF
+    function dI(II, LI, eI, AI) {
+      const XI = hI(II, LI, eI);
+      return pI(HI, XI, (async () => {
+        const aI = await wI(AI(II), LI, eI);
+        return vI.set(XI, aI), aI
       }))
     }
 
-    function aF(FF, LF, yF, EF) {
-      return QF(GF, vF(FF, LF, yF), (async () => {
-        const VF = EF(FF),
-          UF = await (0, rF.b)(VF, LF, yF);
-        if (null !== UF) return UF;
-        const ZF = await RF(VF, LF, yF);
-        return (0, AF.v)("encodeMs", (() => ZF.toDataURL()))
+    function CI(II, LI, eI, AI) {
+      return pI(cI, hI(II, LI, eI), (async () => {
+        const XI = AI(II),
+          aI = await (0, yI.b)(XI, LI, eI);
+        if (null !== aI) return aI;
+        const KI = await wI(XI, LI, eI);
+        return (0, TI.p)("encodeMs", (() => KI.toDataURL()))
       }))
     }
-    async function RF(FF, LF, yF) {
+    async function wI(II, LI, eI) {
       let {
-        top: HF,
-        left: rF,
-        right: CF,
-        itemType: JF
-      } = FF;
-      const [GF, eF, bF] = await Promise.all([qF(HF), qF(rF), qF(CF)]);
-      return (0, AF.p)(!1), (0, AF.v)("rasterMs", (() => {
-        const FF = function(FF, LF, yF, VF) {
-            const UF = (0, EF.j)(yF, VF),
-              ZF = UF * EF.c.across,
-              pF = UF * EF.c.down,
-              HF = UF * EF.c.up,
-              rF = Math.max(...LF.boxes.map((FF => FF[4]))),
-              AF = yF / 2,
-              CF = pF + (yF - pF - pF - rF * HF) / 2,
-              JF = (FF, LF, yF) => ({
-                x: AF + (FF - yF) * ZF,
-                y: CF - pF + (FF + yF) * pF + (rF - LF) * HF
+        top: GI,
+        left: yI,
+        right: HI,
+        itemType: vI
+      } = II;
+      const [cI, JI, BI] = await Promise.all([mI(GI), mI(yI), mI(HI)]);
+      return (0, TI.l)(!1), (0, TI.p)("rasterMs", (() => {
+        const II = function(II, LI, eI, XI) {
+            const aI = (0, AI.g)(eI, XI),
+              KI = aI * AI.b.across,
+              SI = aI * AI.b.down,
+              GI = aI * AI.b.up,
+              yI = Math.max(...LI.boxes.map((II => II[4]))),
+              TI = eI / 2,
+              HI = SI + (eI - SI - SI - yI * GI) / 2,
+              vI = (II, LI, eI) => ({
+                x: TI + (II - eI) * KI,
+                y: HI - SI + (II + eI) * SI + (yI - LI) * GI
               }),
-              GF = (FF, yF, EF, VF, UF, ZF) => ({
-                origin: FF,
+              cI = (II, eI, AI, XI, aI, KI) => ({
+                origin: II,
                 across: {
-                  x: yF.x - FF.x,
-                  y: yF.y - FF.y
+                  x: eI.x - II.x,
+                  y: eI.y - II.y
                 },
                 down: {
-                  x: EF.x - FF.x,
-                  y: EF.y - FF.y
+                  x: AI.x - II.x,
+                  y: AI.y - II.y
                 },
-                texture: VF,
-                rect: LF.cropFaces ? UF : [0, 0, 1, 1],
-                shade: ZF
+                texture: XI,
+                rect: LI.cropFaces ? aI : [0, 0, 1, 1],
+                shade: KI
               }),
-              eF = new Uint8ClampedArray(yF * yF * 4),
-              bF = new Uint8Array(yF * yF),
-              vF = EF.f;
-            for (const [EF, QF, MF, wF, aF, RF] of LF.boxes) {
-              const VF = GF(JF(wF, aF, RF), JF(wF, aF, MF), JF(wF, QF, RF), FF.right, LF.frameEdges ? [0, 1 - aF, uF, 1 - QF] : [1 - RF, 1 - aF, 1 - MF, 1 - QF], vF.right),
-                UF = GF(JF(EF, aF, RF), JF(wF, aF, RF), JF(EF, QF, RF), FF.left, [EF, 1 - aF, wF, 1 - QF], vF.left),
-                ZF = GF(JF(EF, aF, MF), JF(wF, aF, MF), JF(EF, aF, RF), FF.top, LF.frameEdges ? [EF, 1 - uF, wF, 1] : [EF, MF, wF, RF], vF.top);
-              for (const FF of [VF, UF, ZF]) NF(eF, bF, yF, FF)
+              JI = new Uint8ClampedArray(eI * eI * 4),
+              BI = new Uint8Array(eI * eI),
+              hI = AI.e;
+            for (const [AI, pI, zI, dI, CI, wI] of LI.boxes) {
+              const XI = cI(vI(dI, CI, wI), vI(dI, CI, zI), vI(dI, pI, wI), II.right, LI.frameEdges ? [0, 1 - CI, fI, 1 - pI] : [1 - wI, 1 - CI, 1 - zI, 1 - pI], hI.right),
+                aI = cI(vI(AI, CI, wI), vI(dI, CI, wI), vI(AI, pI, wI), II.left, [AI, 1 - CI, dI, 1 - pI], hI.left),
+                KI = cI(vI(AI, CI, zI), vI(dI, CI, zI), vI(AI, CI, wI), II.top, LI.frameEdges ? [AI, 1 - fI, dI, 1] : [AI, zI, dI, wI], hI.top);
+              for (const II of [XI, aI, KI]) uI(JI, BI, eI, II)
             }
-            return (0, EF.l)(eF, yF, VF, (FF => 1 === bF[FF])), eF
+            return (0, AI.j)(JI, eI, XI, (II => 1 === BI[II])), JI
           }({
-            top: GF,
-            left: eF,
-            right: bF
-          }, function(FF) {
-            return "SlabBlock" === FF ? UF : "PaneBlock" === FF ? pF : "StairsBlock" === FF ? ZF : VF
-          }(JF), LF, yF),
-          HF = document.createElement("canvas");
-        HF.width = LF, HF.height = LF;
-        const rF = HF.getContext("2d", {
+            top: cI,
+            left: JI,
+            right: BI
+          }, function(II) {
+            return "SlabBlock" === II ? aI : "PaneBlock" === II ? SI : "StairsBlock" === II ? KI : XI
+          }(vI), LI, eI),
+          GI = document.createElement("canvas");
+        GI.width = LI, GI.height = LI;
+        const yI = GI.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!rF) throw new Error("Failed to get 2D context");
-        return rF.putImageData(new ImageData(FF, LF, LF), 0, 0), HF
+        if (!yI) throw new Error("Failed to get 2D context");
+        return yI.putImageData(new ImageData(II, LI, LI), 0, 0), GI
       }))
     }
 
-    function qF(FF) {
-      return QF(eF, FF, (async () => {
-        const LF = await (0, rF.j)(FF);
-        return (0, AF.v)("textureMs", (() => {
-          const FF = document.createElement("canvas");
-          FF.width = LF.width, FF.height = LF.height;
-          const yF = FF.getContext("2d", {
+    function mI(II) {
+      return pI(JI, II, (async () => {
+        const LI = await (0, yI.i)(II);
+        return (0, TI.p)("textureMs", (() => {
+          const II = document.createElement("canvas");
+          II.width = LI.width, II.height = LI.height;
+          const eI = II.getContext("2d", {
             willReadFrequently: !0
           });
-          if (!yF) throw new Error("Failed to get 2D context");
-          return yF.drawImage(LF, 0, 0), {
-            width: LF.width,
-            height: LF.height,
-            pixels: yF.getImageData(0, 0, LF.width, LF.height).data
+          if (!eI) throw new Error("Failed to get 2D context");
+          return eI.drawImage(LI, 0, 0), {
+            width: LI.width,
+            height: LI.height,
+            pixels: eI.getImageData(0, 0, LI.width, LI.height).data
           }
         }))
       }))
     }
   },
-  55002: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => EF,
-      f: () => uF,
-      j: () => ZF,
-      l: () => AF,
-      o: () => HF
+  55086: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => AI,
+      e: () => fI,
+      g: () => KI,
+      j: () => TI,
+      n: () => GI
     });
-    const EF = {
+    const AI = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      VF = .6,
-      UF = {
-        width: 2 * EF.across,
-        height: 2 * EF.down + EF.up
+      XI = .6,
+      aI = {
+        width: 2 * AI.across,
+        height: 2 * AI.down + AI.up
       };
 
-    function ZF(FF, LF) {
-      const yF = LF > 0 ? LF + 1 : 0,
-        ZF = FF * VF - LF / EF.across;
-      return Math.max(0, Math.min(ZF, (FF - 2 * yF) / UF.height))
+    function KI(II, LI) {
+      const eI = LI > 0 ? LI + 1 : 0,
+        KI = II * XI - LI / AI.across;
+      return Math.max(0, Math.min(KI, (II - 2 * eI) / aI.height))
     }
-    const pF = [15, 15, 15],
-      uF = {
+    const SI = [15, 15, 15],
+      fI = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function HF(FF, LF, yF, EF) {
+    function GI(II, LI, eI, AI) {
       const {
-        vertices: VF,
-        uvs: pF,
-        indices: uF,
-        shades: HF
-      } = FF, NF = function(FF, LF) {
-        const yF = ZF(FF, LF),
-          EF = UF.width * yF,
-          VF = UF.height * yF;
+        vertices: XI,
+        uvs: SI,
+        indices: fI,
+        shades: GI
+      } = II, uI = function(II, LI) {
+        const eI = KI(II, LI),
+          AI = aI.width * eI,
+          XI = aI.height * eI;
         return {
-          left: (FF - EF) / 2,
-          top: (FF - VF) / 2,
-          width: EF,
-          height: VF
+          left: (II - AI) / 2,
+          top: (II - XI) / 2,
+          width: AI,
+          height: XI
         }
-      }(yF, EF), rF = new Float32Array(VF.length);
-      for (let UF = 0; UF < VF.length; UF += 3) rF[UF] = NF.left + VF[UF] * NF.width, rF[UF + 1] = NF.top + VF[UF + 1] * NF.height, rF[UF + 2] = VF[UF + 2];
-      const CF = new Float32Array(yF * yF).fill(-1 / 0),
-        JF = new Uint8ClampedArray(yF * yF * 4),
-        GF = 255 * FF.alphaCutoff;
-      for (let UF = 0; UF < uF.length; UF += 3) {
-        const [FF, EF, VF] = [uF[UF], uF[UF + 1], uF[UF + 2]], [ZF, NF, AF] = [3 * FF, 3 * EF, 3 * VF], [eF, bF, vF, QF, MF, wF] = [rF[ZF], rF[ZF + 1], rF[NF], rF[NF + 1], rF[AF], rF[AF + 1]], aF = (vF - eF) * (wF - bF) - (MF - eF) * (QF - bF);
-        if (Math.abs(aF) < 1e-9) continue;
-        const RF = HF[UF / 3],
-          [qF, gF, fF, tF, XF, kF] = [pF[2 * FF], pF[2 * FF + 1], pF[2 * EF], pF[2 * EF + 1], pF[2 * VF], pF[2 * VF + 1]],
-          PF = Math.max(0, Math.floor(Math.min(eF, vF, MF))),
-          nF = Math.min(yF - 1, Math.ceil(Math.max(eF, vF, MF))),
-          IF = Math.max(0, Math.floor(Math.min(bF, QF, wF))),
-          DF = Math.min(yF - 1, Math.ceil(Math.max(bF, QF, wF)));
-        for (let UF = IF; UF <= DF; UF++)
-          for (let FF = PF; FF <= nF; FF++) {
-            const [EF, VF] = [FF + .5, UF + .5], pF = ((EF - eF) * (wF - bF) - (MF - eF) * (VF - bF)) / aF, uF = ((vF - eF) * (VF - bF) - (EF - eF) * (QF - bF)) / aF, HF = 1 - pF - uF;
-            if (HF < 0 || pF < 0 || uF < 0) continue;
-            const PF = HF * rF[ZF + 2] + pF * rF[NF + 2] + uF * rF[AF + 2],
-              nF = UF * yF + FF;
-            if (PF <= CF[nF]) continue;
-            const IF = Math.max(0, Math.min(LF.width - 1, Math.floor((HF * qF + pF * fF + uF * XF) * LF.width))),
-              DF = 4 * (Math.max(0, Math.min(LF.height - 1, Math.floor((HF * gF + pF * tF + uF * kF) * LF.height))) * LF.width + IF);
-            LF.pixels[DF + 3] < GF || (CF[nF] = PF, JF[4 * nF] = LF.pixels[DF] * RF, JF[4 * nF + 1] = LF.pixels[DF + 1] * RF, JF[4 * nF + 2] = LF.pixels[DF + 2] * RF, JF[4 * nF + 3] = 255)
+      }(eI, AI), yI = new Float32Array(XI.length);
+      for (let aI = 0; aI < XI.length; aI += 3) yI[aI] = uI.left + XI[aI] * uI.width, yI[aI + 1] = uI.top + XI[aI + 1] * uI.height, yI[aI + 2] = XI[aI + 2];
+      const HI = new Float32Array(eI * eI).fill(-1 / 0),
+        vI = new Uint8ClampedArray(eI * eI * 4),
+        cI = 255 * II.alphaCutoff;
+      for (let aI = 0; aI < fI.length; aI += 3) {
+        const [II, AI, XI] = [fI[aI], fI[aI + 1], fI[aI + 2]], [KI, uI, TI] = [3 * II, 3 * AI, 3 * XI], [JI, BI, hI, pI, zI, dI] = [yI[KI], yI[KI + 1], yI[uI], yI[uI + 1], yI[TI], yI[TI + 1]], CI = (hI - JI) * (dI - BI) - (zI - JI) * (pI - BI);
+        if (Math.abs(CI) < 1e-9) continue;
+        const wI = GI[aI / 3],
+          [mI, UI, sI, WI, FI, lI] = [SI[2 * II], SI[2 * II + 1], SI[2 * AI], SI[2 * AI + 1], SI[2 * XI], SI[2 * XI + 1]],
+          nI = Math.max(0, Math.floor(Math.min(JI, hI, zI))),
+          DI = Math.min(eI - 1, Math.ceil(Math.max(JI, hI, zI))),
+          OI = Math.max(0, Math.floor(Math.min(BI, pI, dI))),
+          MI = Math.min(eI - 1, Math.ceil(Math.max(BI, pI, dI)));
+        for (let aI = OI; aI <= MI; aI++)
+          for (let II = nI; II <= DI; II++) {
+            const [AI, XI] = [II + .5, aI + .5], SI = ((AI - JI) * (dI - BI) - (zI - JI) * (XI - BI)) / CI, fI = ((hI - JI) * (XI - BI) - (AI - JI) * (pI - BI)) / CI, GI = 1 - SI - fI;
+            if (GI < 0 || SI < 0 || fI < 0) continue;
+            const nI = GI * yI[KI + 2] + SI * yI[uI + 2] + fI * yI[TI + 2],
+              DI = aI * eI + II;
+            if (nI <= HI[DI]) continue;
+            const OI = Math.max(0, Math.min(LI.width - 1, Math.floor((GI * mI + SI * sI + fI * FI) * LI.width))),
+              MI = 4 * (Math.max(0, Math.min(LI.height - 1, Math.floor((GI * UI + SI * WI + fI * lI) * LI.height))) * LI.width + OI);
+            LI.pixels[MI + 3] < cI || (HI[DI] = nI, vI[4 * DI] = LI.pixels[MI] * wI, vI[4 * DI + 1] = LI.pixels[MI + 1] * wI, vI[4 * DI + 2] = LI.pixels[MI + 2] * wI, vI[4 * DI + 3] = 255)
           }
       }
-      return AF(JF, yF, EF), JF
+      return TI(vI, eI, AI), vI
     }
-    let NF = NaN,
-      rF = new Int32Array(0);
+    let uI = NaN,
+      yI = new Int32Array(0);
 
-    function AF(FF, LF, yF) {
-      let EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : LF => 0 !== FF[4 * LF + 3];
-      const VF = new Uint8Array(LF * LF);
-      for (let pF = 0; pF < LF * LF; pF++) VF[pF] = EF(pF) ? 1 : 0;
-      const UF = (FF, yF) => FF >= 0 && yF >= 0 && FF < LF && yF < LF && 0 === VF[yF * LF + FF],
-        ZF = new Float32Array(LF * LF).fill(1 / 0),
-        uF = function(FF) {
-          if (FF !== NF) {
-            const LF = Math.ceil(FF + 1),
-              yF = [];
-            for (let EF = -LF; EF <= LF; EF++)
-              for (let VF = -LF; VF <= LF; VF++) {
-                const LF = VF * VF + EF * EF;
-                LF > 0 && LF < (FF + 1) ** 2 && yF.push(VF, EF, LF)
+    function TI(II, LI, eI) {
+      let AI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : LI => 0 !== II[4 * LI + 3];
+      const XI = new Uint8Array(LI * LI);
+      for (let SI = 0; SI < LI * LI; SI++) XI[SI] = AI(SI) ? 1 : 0;
+      const aI = (II, eI) => II >= 0 && eI >= 0 && II < LI && eI < LI && 0 === XI[eI * LI + II],
+        KI = new Float32Array(LI * LI).fill(1 / 0),
+        fI = function(II) {
+          if (II !== uI) {
+            const LI = Math.ceil(II + 1),
+              eI = [];
+            for (let AI = -LI; AI <= LI; AI++)
+              for (let XI = -LI; XI <= LI; XI++) {
+                const LI = XI * XI + AI * AI;
+                LI > 0 && LI < (II + 1) ** 2 && eI.push(XI, AI, LI)
               }
-            NF = FF, rF = Int32Array.from(yF)
+            uI = II, yI = Int32Array.from(eI)
           }
-          return rF
-        }(yF);
-      for (let pF = 0; pF < LF; pF++)
-        for (let FF = 0; FF < LF; FF++) {
-          if (1 === VF[pF * LF + FF] && (UF(FF - 1, pF) || UF(FF + 1, pF) || UF(FF, pF - 1) || UF(FF, pF + 1)))
-            for (let yF = 0; yF < uF.length; yF += 3) {
-              const EF = FF + uF[yF],
-                VF = pF + uF[yF + 1];
-              if (EF >= 0 && VF >= 0 && EF < LF && VF < LF) {
-                const FF = VF * LF + EF;
-                ZF[FF] = Math.min(ZF[FF], uF[yF + 2])
+          return yI
+        }(eI);
+      for (let SI = 0; SI < LI; SI++)
+        for (let II = 0; II < LI; II++) {
+          if (1 === XI[SI * LI + II] && (aI(II - 1, SI) || aI(II + 1, SI) || aI(II, SI - 1) || aI(II, SI + 1)))
+            for (let eI = 0; eI < fI.length; eI += 3) {
+              const AI = II + fI[eI],
+                XI = SI + fI[eI + 1];
+              if (AI >= 0 && XI >= 0 && AI < LI && XI < LI) {
+                const II = XI * LI + AI;
+                KI[II] = Math.min(KI[II], fI[eI + 2])
               }
             }
         }
-      for (let HF = 0; HF < LF * LF; HF++) 1 !== VF[HF] && ZF[HF] !== 1 / 0 && (FF.set(pF, 4 * HF), FF[4 * HF + 3] = Math.round(255 * Math.min(1, yF + 1 - Math.sqrt(ZF[HF]))))
+      for (let GI = 0; GI < LI * LI; GI++) 1 !== XI[GI] && KI[GI] !== 1 / 0 && (II.set(SI, 4 * GI), II[4 * GI + 3] = Math.round(255 * Math.min(1, eI + 1 - Math.sqrt(KI[GI]))))
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

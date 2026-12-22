@@ -1,19 +1,19 @@
 export const id = 402;
 export const ids = [402];
 export const modules = {
-  66301: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      passPixelShader: () => ZF
+  66422: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      passPixelShader: () => KI
     });
-    var EF = yF(43430);
-    const VF = "passPixelShader",
-      UF = "varying vec2 vUV;uniform sampler2D textureSampler;\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) \n{gl_FragColor=texture2D(textureSampler,vUV);}";
-    EF.c.ShadersStore[VF] || (EF.c.ShadersStore[VF] = UF);
-    const ZF = {
-      name: VF,
-      shader: UF
+    var AI = eI(43307);
+    const XI = "passPixelShader",
+      aI = "varying vec2 vUV;uniform sampler2D textureSampler;\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) \n{gl_FragColor=texture2D(textureSampler,vUV);}";
+    AI.c.ShadersStore[XI] || (AI.c.ShadersStore[XI] = aI);
+    const KI = {
+      name: XI,
+      shader: aI
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

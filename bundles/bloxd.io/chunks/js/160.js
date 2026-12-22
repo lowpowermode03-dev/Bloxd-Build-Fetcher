@@ -1,416 +1,416 @@
 export const id = 160;
 export const ids = [160, 163, 201];
 export const modules = {
-  8013: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => EF.j,
-      i: () => VF,
-      m: () => EF.r
+  7926: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => AI.g,
+      f: () => XI,
+      i: () => AI.k
     });
-    var EF = yF(8022);
-    const VF = [!1, !0].flatMap((FF => ["terrain", "liquid", "model", "sky"].map((LF => ({
-      strict: FF,
-      program: LF
+    var AI = eI(7931);
+    const XI = [!1, !0].flatMap((II => ["terrain", "liquid", "model", "sky"].map((LI => ({
+      strict: II,
+      program: LI
     })))))
   },
-  43999: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => CF,
-      installListedShaderPack: () => AF
+  43836: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => HI,
+      installListedShaderPack: () => TI
     });
-    var EF = yF(7857),
-      VF = yF(8022),
-      UF = yF(1484),
-      ZF = yF(10297),
-      pF = yF(8013),
-      uF = yF(5835),
-      HF = yF(5848),
-      NF = yF(10329),
-      rF = yF(10322);
-    async function AF(FF) {
-      const LF = await (0, ZF.loadPageShaderPackCompiler)();
-      if (null === LF) return {
+    var AI = eI(7750),
+      XI = eI(7931),
+      aI = eI(1451),
+      KI = eI(10102),
+      SI = eI(7926),
+      fI = eI(5704),
+      GI = eI(5715),
+      uI = eI(10144),
+      yI = eI(10136);
+    async function TI(II) {
+      const LI = await (0, KI.loadPageShaderPackCompiler)();
+      if (null === LI) return {
         kind: "failed",
         reason: "compiler"
       };
-      const yF = await CF(FF, LF);
-      return "failed" === yF.kind ? yF : await (0, NF.saveShaderPack)(yF.stored, LF) ? ((0, uF.h)(), (0, HF.noteShaderPackPresetV2Changed)(), yF) : {
+      const eI = await HI(II, LI);
+      return "failed" === eI.kind ? eI : await (0, uI.saveShaderPack)(eI.stored, LI) ? ((0, fI.d)(), (0, GI.noteShaderPackPresetV2Changed)(), eI) : {
         kind: "failed",
         reason: "save"
       }
     }
-    async function CF(FF, LF) {
-      const yF = await async function(FF) {
+    async function HI(II, LI) {
+      const eI = await async function(II) {
         let {
-          packId: LF,
-          sourceHash: yF
-        } = FF;
+          packId: LI,
+          sourceHash: eI
+        } = II;
         try {
-          const FF = await fetch(`${UF.clientSideServerUrls.s3Url}/${(0,EF.T)(LF,yF)}`, {
+          const II = await fetch(`${aI.clientSideServerUrls.s3Url}/${(0,AI.R)(LI,eI)}`, {
             headers: {
               Accept: "application/json"
             }
           });
-          if (!FF.ok) return console.error(`Failed to download shader pack ${LF} (${FF.status})`), null;
-          const VF = await FF.json();
-          return "object" !== typeof VF || null === VF ? (console.error(`Shader pack ${LF}'s source isn't an object`), null) : VF
-        } catch (VF) {
-          return console.error(`Failed to download shader pack ${LF}`, VF), null
+          if (!II.ok) return console.error(`Failed to download shader pack ${LI} (${II.status})`), null;
+          const XI = await II.json();
+          return "object" !== typeof XI || null === XI ? (console.error(`Shader pack ${LI}'s source isn't an object`), null) : XI
+        } catch (XI) {
+          return console.error(`Failed to download shader pack ${LI}`, XI), null
         }
-      }(FF);
-      if (null === yF) return {
+      }(II);
+      if (null === eI) return {
         kind: "failed",
         reason: "download"
       };
       const {
-        apiVersion: ZF,
-        keepCircleShadows: uF
-      } = yF;
-      if (!(0, pF.m)(ZF)) return {
+        apiVersion: KI,
+        keepCircleShadows: fI
+      } = eI;
+      if (!(0, SI.i)(KI)) return {
         kind: "failed",
         reason: "apiVersion"
       };
-      const HF = (0, VF.v)(yF.files);
-      if ("string" === typeof HF) return console.error(`A listed shader pack breaks the pack rules: ${HF}`), {
+      const GI = (0, XI.m)(eI.files);
+      if ("string" === typeof GI) return console.error(`A listed shader pack breaks the pack rules: ${GI}`), {
         kind: "failed",
         reason: "invalid"
       };
-      const AF = await (0, rF.h)(LF, HF);
-      if (!1 === (null === AF || void 0 === AF ? void 0 : AF.ok)) return {
+      const TI = await (0, yI.i)(LI, GI);
+      if (!1 === (null === TI || void 0 === TI ? void 0 : TI.ok)) return {
         kind: "failed",
         reason: "errors"
       };
-      const CF = {
-        manifest: (0, EF.q)(FF, {
-          apiVersion: ZF,
-          keepCircleShadows: uF
+      const HI = {
+        manifest: (0, AI.p)(II, {
+          apiVersion: KI,
+          keepCircleShadows: fI
         }),
-        files: HF
+        files: GI
       };
       return {
         kind: "loaded",
-        stored: (0, NF.toStoredShaderPack)(CF, AF, {
-          packId: FF.packId,
-          sourceHash: FF.sourceHash
+        stored: (0, uI.toStoredShaderPack)(HI, TI, {
+          packId: II.packId,
+          sourceHash: II.sourceHash
         })
       }
     }
   },
-  10313: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => ZF,
-      shaderPackTextures: () => pF
+  10120: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI,
+      shaderPackTextures: () => SI
     });
-    var EF = yF(8022);
-    let VF = null,
-      UF = null;
+    var AI = eI(7931);
+    let XI = null,
+      aI = null;
 
-    function ZF() {
-      return UF ??= Promise.all([yF.e(100), yF.e(175)]).then((() => yF(43989))).then((FF => {
+    function KI() {
+      return aI ??= Promise.all([eI.e(100), eI.e(175)]).then((() => eI(43825))).then((II => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: LF,
-          textureNameToIndex: yF,
-          textureAnimationData: UF
-        } = FF;
-        return VF ??= (0, EF.m)(yF, UF, LF), VF
-      })), UF
+          FORMER_BLOCK_IMAGE_NAMES: LI,
+          textureNameToIndex: eI,
+          textureAnimationData: aI
+        } = II;
+        return XI ??= (0, AI.h)(eI, aI, LI), XI
+      })), aI
     }
 
-    function pF() {
-      if (null === VF) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return VF
+    function SI() {
+      if (null === XI) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return XI
     }
   },
-  10322: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => NF,
-      f: () => CF,
-      h: () => rF
+  10136: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => uI,
+      e: () => HI,
+      i: () => yI
     });
-    var EF = yF(5856),
-      VF = yF(10326),
-      UF = yF(10329),
-      ZF = yF(10313),
-      pF = yF(740);
-    const uF = 100,
-      HF = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var AI = eI(5717),
+      XI = eI(10140),
+      aI = eI(10144),
+      KI = eI(10120),
+      SI = eI(769);
+    const fI = 100,
+      GI = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function NF(FF) {
-      var LF;
-      const yF = null !== (LF = FF.warnings) && void 0 !== LF ? LF : [],
-        EF = FF.errors.length > 0 && 0 === FF.moreErrors && FF.errors.every((FF => null !== FF.file && HF.some((LF => FF.message.includes(LF))) && yF.some((LF => LF.file === FF.file && LF.line === FF.line))));
-      return EF ? {
-        forWarnings: EF,
-        errors: yF,
+    function uI(II) {
+      var LI;
+      const eI = null !== (LI = II.warnings) && void 0 !== LI ? LI : [],
+        AI = II.errors.length > 0 && 0 === II.moreErrors && II.errors.every((II => null !== II.file && GI.some((LI => II.message.includes(LI))) && eI.some((LI => LI.file === II.file && LI.line === II.line))));
+      return AI ? {
+        forWarnings: AI,
+        errors: eI,
         warnings: []
       } : {
-        forWarnings: EF,
-        errors: FF.errors,
-        warnings: yF
+        forWarnings: AI,
+        errors: II.errors,
+        warnings: eI
       }
     }
 
-    function rF(FF, LF, yF) {
-      let EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, pF.y)();
-      return AF(FF, FF.mY(LF, (0, ZF.shaderPackTextures)()), yF, EF)
+    function yI(II, LI, eI) {
+      let AI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, SI.u)();
+      return TI(II, II.Bx(LI, (0, KI.shaderPackTextures)()), eI, AI)
     }
-    async function AF(FF, LF, yF, VF) {
-      if (LF.errors.length > 0) return JF(FF, LF.errors, LF);
-      const UF = await
-      function(FF) {
-        return (0, pF.d)(FF, "validate the shader pack")
-      }(VF);
-      if (!UF) return null;
-      if (void 0 !== yF && (0, EF.s)(yF)) return JF(FF, [], LF);
-      const ZF = await async function(FF) {
+    async function TI(II, LI, eI, XI) {
+      if (LI.errors.length > 0) return vI(II, LI.errors, LI);
+      const aI = await
+      function(II) {
+        return (0, SI.b)(II, "validate the shader pack")
+      }(XI);
+      if (!aI) return null;
+      if (void 0 !== eI && (0, AI.z)(eI)) return vI(II, [], LI);
+      const KI = await async function(II) {
         try {
-          return await FF.requestDevice()
-        } catch (LF) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", LF), null
+          return await II.requestDevice()
+        } catch (LI) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", LI), null
         }
-      }(UF);
-      if (!ZF) return null;
-      let uF = !1;
-      ZF.lost.then((() => {
-        uF = !0
+      }(aI);
+      if (!KI) return null;
+      let fI = !1;
+      KI.lost.then((() => {
+        fI = !0
       }));
       try {
-        const yF = await Promise.all(LF.validationModules.map((LF => async function(FF, LF, yF) {
-          LF.pushErrorScope("validation");
-          const EF = LF.createShaderModule({
-              code: yF.code
+        const eI = await Promise.all(LI.validationModules.map((LI => async function(II, LI, eI) {
+          LI.pushErrorScope("validation");
+          const AI = LI.createShaderModule({
+              code: eI.code
             }),
-            VF = LF.popErrorScope(),
+            XI = LI.popErrorScope(),
             {
-              messages: UF
-            } = await EF.getCompilationInfo(),
-            ZF = UF.filter((FF => "error" === FF.type)).map((LF => FF.mapValidationMessage(yF, LF))),
-            pF = await VF;
-          pF && 0 === ZF.length && ZF.push({
+              messages: aI
+            } = await AI.getCompilationInfo(),
+            KI = aI.filter((II => "error" === II.type)).map((LI => II.mapValidationMessage(eI, LI))),
+            SI = await XI;
+          SI && 0 === KI.length && KI.push({
             file: null,
             line: 0,
-            message: pF.message,
-            variants: [yF.key]
+            message: SI.message,
+            variants: [eI.key]
           });
-          return ZF
-        }(FF, ZF, LF))));
-        return uF ? null : JF(FF, FF.TY(yF.flat()), LF)
-      } catch (HF) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", HF), null
+          return KI
+        }(II, KI, LI))));
+        return fI ? null : vI(II, II.Cx(eI.flat()), LI)
+      } catch (GI) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", GI), null
       } finally {
-        ZF.destroy()
+        KI.destroy()
       }
     }
-    async function CF(FF, LF) {
-      var yF, EF;
-      let uF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => LF.mY((0, UF.storedShaderPackFiles)(FF), (0, ZF.shaderPackTextures)());
-      if (!(0, UF.shaderPackNeedsCheck)(FF, LF) || (0, UF.isOtherApiVersion)(FF) || null !== (yF = FF.validation) && void 0 !== yF && yF.failedInGame) return FF;
-      const HF = await AF(LF, uF(), (0, VF.shippedPresetOf)(FF), (0, pF.y)());
-      if (!HF) return FF;
-      const NF = !1 === (null === (EF = FF.validation) || void 0 === EF ? void 0 : EF.ok) && !FF.validation.fromRecheck,
-        rF = {
-          ...FF,
-          validation: NF ? HF : {
-            ...HF,
+    async function HI(II, LI) {
+      var eI, AI;
+      let fI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => LI.Bx((0, aI.storedShaderPackFiles)(II), (0, KI.shaderPackTextures)());
+      if (!(0, aI.shaderPackNeedsCheck)(II, LI) || (0, aI.isOtherApiVersion)(II) || null !== (eI = II.validation) && void 0 !== eI && eI.failedInGame) return II;
+      const GI = await TI(LI, fI(), (0, XI.shippedPresetOf)(II), (0, SI.u)());
+      if (!GI) return II;
+      const uI = !1 === (null === (AI = II.validation) || void 0 === AI ? void 0 : AI.ok) && !II.validation.fromRecheck,
+        yI = {
+          ...II,
+          validation: uI ? GI : {
+            ...GI,
             fromRecheck: !0
           }
         };
-      return await (0, UF.replaceShaderPack)(FF, rF, LF) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), rF
+      return await (0, aI.replaceShaderPack)(II, yI, LI) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), yI
     }
 
-    function JF(FF, LF, yF) {
+    function vI(II, LI, eI) {
       return {
-        headerVersion: (0, UF.pageShaderPackValidationVersion)(FF),
-        ok: 0 === LF.length,
-        errors: LF.slice(0, uF),
-        moreErrors: Math.max(0, LF.length - uF),
-        offInStrict: yF.offInStrict,
-        warnings: yF.warnings
+        headerVersion: (0, aI.pageShaderPackValidationVersion)(II),
+        ok: 0 === LI.length,
+        errors: LI.slice(0, fI),
+        moreErrors: Math.max(0, LI.length - fI),
+        offInStrict: eI.offInStrict,
+        warnings: eI.warnings
       }
     }
   },
-  8022: (FF, LF, yF) => {
-    yF.d(LF, {
-      B: () => AF,
-      e: () => pF,
-      f: () => ZF,
-      j: () => EF,
-      m: () => GF,
-      o: () => rF,
-      r: () => VF,
-      u: () => UF,
-      v: () => HF,
-      x: () => NF
+  7931: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => SI,
+      f: () => KI,
+      g: () => AI,
+      h: () => cI,
+      i: () => yI,
+      k: () => XI,
+      l: () => aI,
+      m: () => GI,
+      p: () => uI,
+      r: () => TI
     });
-    const EF = 5;
+    const AI = 5;
 
-    function VF(FF) {
-      return FF === EF
+    function XI(II) {
+      return II === AI
     }
 
-    function UF(FF) {
-      return [...FF.features]
+    function aI(II) {
+      return [...II.features]
     }
-    const ZF = 262144,
-      pF = 256,
-      uF = 256;
+    const KI = 262144,
+      SI = 256,
+      fI = 256;
 
-    function HF(FF) {
-      if ("object" !== typeof FF || null === FF || Array.isArray(FF)) return "The pack has no files.";
-      const LF = [];
-      for (const [yF, EF] of Object.entries(FF)) {
-        if ("string" !== typeof EF) return `${yF} isn't text.`;
-        LF.push({
-          path: yF,
-          source: EF
+    function GI(II) {
+      if ("object" !== typeof II || null === II || Array.isArray(II)) return "The pack has no files.";
+      const LI = [];
+      for (const [eI, AI] of Object.entries(II)) {
+        if ("string" !== typeof AI) return `${eI} isn't text.`;
+        LI.push({
+          path: eI,
+          source: AI
         })
       }
-      return LF.sort(((FF, LF) => rF(FF.path, LF.path))),
-        function(FF) {
-          if (0 === FF.length) return "The pack has no .wgsl files.";
-          if (FF.length > pF) return `The pack has more than ${pF} .wgsl files.`;
-          const LF = new Set;
+      return LI.sort(((II, LI) => yI(II.path, LI.path))),
+        function(II) {
+          if (0 === II.length) return "The pack has no .wgsl files.";
+          if (II.length > SI) return `The pack has more than ${SI} .wgsl files.`;
+          const LI = new Set;
           for (const {
-              path: yF
+              path: eI
             }
-            of FF) {
-            const FF = CF(yF);
-            if (null !== FF) return FF;
-            if (LF.has(yF)) return `The pack has two files at ${yF}.`;
-            LF.add(yF)
+            of II) {
+            const II = HI(eI);
+            if (null !== II) return II;
+            if (LI.has(eI)) return `The pack has two files at ${eI}.`;
+            LI.add(eI)
           }
-          return AF(FF) > ZF ? `The pack's .wgsl files are over ${ZF/1024} KB in total.` : null
-        }(LF) ?? LF
+          return TI(II) > KI ? `The pack's .wgsl files are over ${KI/1024} KB in total.` : null
+        }(LI) ?? LI
     }
 
-    function NF(FF) {
-      const LF = {};
-      for (const yF of FF) LF[yF.path] = yF.source;
-      return LF
+    function uI(II) {
+      const LI = {};
+      for (const eI of II) LI[eI.path] = eI.source;
+      return LI
     }
 
-    function rF(FF, LF) {
-      return FF < LF ? -1 : FF > LF ? 1 : 0
+    function yI(II, LI) {
+      return II < LI ? -1 : II > LI ? 1 : 0
     }
 
-    function AF(FF) {
-      const LF = new TextEncoder;
-      let yF = 0;
+    function TI(II) {
+      const LI = new TextEncoder;
+      let eI = 0;
       for (const {
-          source: EF
+          source: AI
         }
-        of FF) yF += LF.encode(EF).byteLength;
-      return yF
+        of II) eI += LI.encode(AI).byteLength;
+      return eI
     }
 
-    function CF(FF) {
-      if (!FF.toLowerCase().endsWith(".wgsl")) return `${FF} isn't a .wgsl file.`;
-      if (FF.length > uF) return `A file path is over ${uF} characters.`;
-      if (FF.includes("\\") || /[\u0000-\u001f]/.test(FF)) return `${FF} isn't a valid file path.`;
-      return FF.split("/").some((FF => "" === FF || "." === FF || ".." === FF)) ? `${FF} isn't a valid file path.` : null
+    function HI(II) {
+      if (!II.toLowerCase().endsWith(".wgsl")) return `${II} isn't a .wgsl file.`;
+      if (II.length > fI) return `A file path is over ${fI} characters.`;
+      if (II.includes("\\") || /[\u0000-\u001f]/.test(II)) return `${II} isn't a valid file path.`;
+      return II.split("/").some((II => "" === II || "." === II || ".." === II)) ? `${II} isn't a valid file path.` : null
     }
-    const JF = /^(.*)\[rot\[([1-4])$/;
+    const vI = /^(.*)\[rot\[([1-4])$/;
 
-    function GF(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const EF = new Map;
-      LF.forEach(((FF, LF) => {
+    function cI(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const AI = new Map;
+      LI.forEach(((II, LI) => {
         let {
-          numAnimStates: yF,
-          animStartIdx: VF
-        } = FF;
-        for (let UF = 1; UF < yF; UF++) EF.set(VF + UF - 1, LF)
+          numAnimStates: eI,
+          animStartIdx: XI
+        } = II;
+        for (let aI = 1; aI < eI; aI++) AI.set(XI + aI - 1, LI)
       }));
-      const VF = Object.entries(FF),
-        UF = new Map;
-      for (const [GF, eF] of VF) {
-        const FF = JF.exec(GF);
-        "1" === FF?.[2] && UF.set(FF[1], eF + 1)
+      const XI = Object.entries(II),
+        aI = new Map;
+      for (const [cI, JI] of XI) {
+        const II = vI.exec(cI);
+        "1" === II?.[2] && aI.set(II[1], JI + 1)
       }
-      const ZF = FF => {
-          const LF = JF.exec(FF);
-          return LF && UF.has(LF[1]) ? {
-            root: LF[1],
-            rotation: Number(LF[2]) - 1
+      const KI = II => {
+          const LI = vI.exec(II);
+          return LI && aI.has(LI[1]) ? {
+            root: LI[1],
+            rotation: Number(LI[2]) - 1
           } : null
         },
-        pF = new Set(VF.map((FF => {
-          let [LF] = FF;
-          return ZF(LF)?.root ?? LF
+        SI = new Set(XI.map((II => {
+          let [LI] = II;
+          return KI(LI)?.root ?? LI
         }))),
-        uF = (FF, yF) => {
-          const EF = FF.replace(/_?0$/, "");
-          return (LF[yF]?.numAnimStates ?? 0) > 1 && !pF.has(EF) ? EF : FF
+        fI = (II, eI) => {
+          const AI = II.replace(/_?0$/, "");
+          return (LI[eI]?.numAnimStates ?? 0) > 1 && !SI.has(AI) ? AI : II
         },
-        HF = new Map;
-      for (const [JF, GF] of VF) HF.set(GF, uF(ZF(JF)?.root ?? JF, GF));
-      const NF = VF.reduce(((FF, LF) => {
-          let [, yF] = LF;
-          return Math.max(FF, yF + 1)
+        GI = new Map;
+      for (const [vI, cI] of XI) GI.set(cI, fI(KI(vI)?.root ?? vI, cI));
+      const uI = XI.reduce(((II, LI) => {
+          let [, eI] = LI;
+          return Math.max(II, eI + 1)
         }), 0),
-        rF = Array.from({
-          length: NF
-        }, ((FF, LF) => ({
-          id: LF + 1,
+        yI = Array.from({
+          length: uI
+        }, ((II, LI) => ({
+          id: LI + 1,
           rotation: 0
         }))),
-        AF = new Map,
-        CF = new Map;
-      for (const [JF, GF] of VF) {
-        const FF = ZF(JF),
-          LF = EF.get(GF);
-        if (void 0 !== LF) {
-          const yF = HF.get(LF);
-          CF.set(JF, {
-            name: JF,
-            texture: yF,
+        TI = new Map,
+        HI = new Map;
+      for (const [vI, cI] of XI) {
+        const II = KI(vI),
+          LI = AI.get(cI);
+        if (void 0 !== LI) {
+          const eI = GI.get(LI);
+          HI.set(vI, {
+            name: vI,
+            texture: eI,
             kind: "frame"
-          }), FF && !CF.has(FF.root) && CF.set(FF.root, {
-            name: FF.root,
-            texture: yF,
+          }), II && !HI.has(II.root) && HI.set(II.root, {
+            name: II.root,
+            texture: eI,
             kind: "frame"
           });
           continue
         }
-        const yF = HF.get(GF),
-          VF = FF?.root ?? JF;
-        if (yF !== VF && CF.set(VF, {
-            name: VF,
-            texture: yF,
+        const eI = GI.get(cI),
+          XI = II?.root ?? vI;
+        if (eI !== XI && HI.set(XI, {
+            name: XI,
+            texture: eI,
             kind: "frame"
-          }), FF) {
-          const LF = UF.get(FF.root);
-          rF[GF] = {
-            id: LF,
-            rotation: FF.rotation
-          }, AF.set(yF, LF), CF.set(JF, {
-            name: JF,
-            texture: yF,
+          }), II) {
+          const LI = aI.get(II.root);
+          yI[cI] = {
+            id: LI,
+            rotation: II.rotation
+          }, TI.set(eI, LI), HI.set(vI, {
+            name: vI,
+            texture: eI,
             kind: "rotation"
           })
-        } else AF.set(yF, GF + 1)
+        } else TI.set(eI, cI + 1)
       }
-      for (const JF of AF.keys()) CF.delete(JF);
-      for (const [JF, GF] of yF) {
-        const FF = AF.get(GF);
-        void 0 === FF || AF.has(JF) || (AF.set(JF, FF), CF.delete(JF))
+      for (const vI of TI.keys()) HI.delete(vI);
+      for (const [vI, cI] of eI) {
+        const II = TI.get(cI);
+        void 0 === II || TI.has(vI) || (TI.set(vI, II), HI.delete(vI))
       }
       return {
-        named: [...AF].sort(((FF, LF) => {
-          let [yF] = FF, [EF] = LF;
-          return yF < EF ? -1 : yF > EF ? 1 : 0
-        })).map((FF => {
-          let [LF, yF] = FF;
+        named: [...TI].sort(((II, LI) => {
+          let [eI] = II, [AI] = LI;
+          return eI < AI ? -1 : eI > AI ? 1 : 0
+        })).map((II => {
+          let [LI, eI] = II;
           return {
-            name: LF,
-            id: yF
+            name: LI,
+            id: eI
           }
         })),
-        aliases: [...CF.values()],
-        layers: rF
+        aliases: [...HI.values()],
+        layers: yI
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

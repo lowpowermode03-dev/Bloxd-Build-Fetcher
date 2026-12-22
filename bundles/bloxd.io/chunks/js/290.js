@@ -1,141 +1,141 @@
 export const id = 290;
 export const ids = [290];
 export const modules = {
-  42179: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => UF
+  42058: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => aI
     });
-    var EF = yF(70),
-      VF = yF(5726);
+    var AI = eI(73),
+      XI = eI(5594);
 
-    function UF(FF, LF, yF) {
-      const UF = (0, EF.useRef)(null),
+    function aI(II, LI, eI) {
+      const aI = (0, AI.useRef)(null),
         {
-          width: ZF,
-          height: pF
-        } = (0, VF.b)(FF);
-      (0, EF.useEffect)((() => {
-        const yF = LF(FF.current);
-        return UF.current = yF, () => {
-          yF.close(), UF.current = null
+          width: KI,
+          height: SI
+        } = (0, XI.c)(II);
+      (0, AI.useEffect)((() => {
+        const eI = LI(II.current);
+        return aI.current = eI, () => {
+          eI.close(), aI.current = null
         }
-      }), [FF, LF]), (0, EF.useEffect)((() => {
-        ZF <= 0 || pF <= 0 || UF.current.resize(ZF, pF)
-      }), [ZF, pF]), (0, EF.useEffect)((() => {
-        UF.current.show(yF)
-      }), [yF])
+      }), [II, LI]), (0, AI.useEffect)((() => {
+        KI <= 0 || SI <= 0 || aI.current.resize(KI, SI)
+      }), [KI, SI]), (0, AI.useEffect)((() => {
+        aI.current.show(eI)
+      }), [eI])
     }
   },
-  42160: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => AF,
-      i: () => rF,
-      l: () => uF
+  42041: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => TI,
+      g: () => yI,
+      j: () => fI
     });
-    var EF = yF(42172),
-      VF = yF(42168);
+    var AI = eI(42056),
+      XI = eI(42047);
 
-    function UF(FF, LF) {
-      let [yF, EF, VF] = FF;
-      return [0, .5, 1].map((FF => ({
-        timeFraction: FF,
+    function aI(II, LI) {
+      let [eI, AI, XI] = II;
+      return [0, .5, 1].map((II => ({
+        timeFraction: II,
         rotation: {
-          DU: "catmull-rom-spline",
-          point: [yF, EF, VF + (.5 === FF ? LF : 0)]
+          Da: "catmull-rom-spline",
+          point: [eI, AI, XI + (.5 === II ? LI : 0)]
         }
       })))
     }
 
-    function ZF(FF, LF, yF) {
+    function KI(II, LI, eI) {
       return {
-        XU: 3200,
+        sa: 3200,
         loop: !0,
-        PU: {
+        Fa: {
           Root: {
-            timeline: [0, .5, 1].map((FF => ({
-              timeFraction: FF,
+            timeline: [0, .5, 1].map((II => ({
+              timeFraction: II,
               position: {
-                DU: "catmull-rom-spline",
-                point: [0, .5 === FF ? .18 : 0, 0]
+                Da: "catmull-rom-spline",
+                point: [0, .5 === II ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((FF => ({
-              timeFraction: FF,
+            timeline: [0, .25, .75, 1].map((II => ({
+              timeFraction: II,
               rotation: {
-                DU: "catmull-rom-spline",
-                point: [0, .25 === FF ? .12 : .75 === FF ? -.12 : 0, 0]
+                Da: "catmull-rom-spline",
+                point: [0, .25 === II ? .12 : .75 === II ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: UF(FF, yF)
+            timeline: aI(II, eI)
           },
           ArmRightMesh: {
-            timeline: UF(LF, -yF)
+            timeline: aI(LI, -eI)
           }
         }
       }
     }
-    const pF = ZF([0, 0, 0], [0, 0, 0], .07),
-      uF = (0, VF.c)((0, EF.b)(pF), "mobIdle"),
-      HF = ZF([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      NF = ZF([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      rF = (0, VF.c)((0, EF.b)(HF), "gunReady"),
-      AF = (0, VF.c)((0, EF.b)(NF), "gunAimed")
+    const SI = KI([0, 0, 0], [0, 0, 0], .07),
+      fI = (0, XI.d)((0, AI.e)(SI), "mobIdle"),
+      GI = KI([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      uI = KI([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      yI = (0, XI.d)((0, AI.e)(GI), "gunReady"),
+      TI = (0, XI.d)((0, AI.e)(uI), "gunAimed")
   },
-  39380: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => UF,
-      g: () => HF
+  39276: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => aI,
+      g: () => GI
     });
-    var EF = yF(2063),
-      VF = yF(4483);
+    var AI = eI(1977),
+      XI = eI(4388);
 
-    function UF(FF) {
-      var LF;
+    function aI(II) {
+      var LI;
       return {
-        ...VF.c.store,
-        yaw: VF.c.store.yaw + (null !== (LF = EF.b[FF].previewYaw) && void 0 !== LF ? LF : 0)
+        ...XI.b.store,
+        yaw: XI.b.store.yaw + (null !== (LI = AI.c[II].previewYaw) && void 0 !== LI ? LI : 0)
       }
     }
 
-    function ZF(FF, LF) {
-      FF instanceof Promise ? FF.then(LF).catch((FF => {
-        console.error("Couldn't open the preview", FF)
-      })) : LF(FF)
+    function KI(II, LI) {
+      II instanceof Promise ? II.then(LI).catch((II => {
+        console.error("Couldn't open the preview", II)
+      })) : LI(II)
     }
-    class pF {
-      constructor(FF) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, ZF(FF, (FF => {
-          this.closed ? FF.close() : (this.opened = FF, null !== this.size && FF.resize(this.size.width, this.size.height), null !== this.view && FF.show(this.view))
+    class SI {
+      constructor(II) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, KI(II, (II => {
+          this.closed ? II.close() : (this.opened = II, null !== this.size && II.resize(this.size.width, this.size.height), null !== this.view && II.show(this.view))
         }))
       }
-      show(FF) {
-        var LF;
-        this.view = FF, null === (LF = this.opened) || void 0 === LF || LF.show(FF)
+      show(II) {
+        var LI;
+        this.view = II, null === (LI = this.opened) || void 0 === LI || LI.show(II)
       }
-      resize(FF, LF) {
-        var yF;
+      resize(II, LI) {
+        var eI;
         this.size = {
-          width: FF,
-          height: LF
-        }, null === (yF = this.opened) || void 0 === yF || yF.resize(FF, LF)
+          width: II,
+          height: LI
+        }, null === (eI = this.opened) || void 0 === eI || eI.resize(II, LI)
       }
       close() {
-        var FF;
-        this.closed = !0, null === (FF = this.opened) || void 0 === FF || FF.close(), this.opened = null
+        var II;
+        this.closed = !0, null === (II = this.opened) || void 0 === II || II.close(), this.opened = null
       }
     }
-    class uF {
-      constructor(FF) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(FF).then((FF => FF.ready)), ZF(FF, (FF => {
-          if (this.closed) FF.close();
+    class fI {
+      constructor(II) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(II).then((II => II.ready)), KI(II, (II => {
+          if (this.closed) II.close();
           else {
-            this.opened = FF, null !== this.size && FF.resize(...this.size);
-            for (const [LF, yF] of this.cosmetics) FF.setCosmetic(LF, yF);
-            null !== this.armour && FF.setArmour(this.armour), this.still && FF.setStill(!0), this.sceneShown && FF.showScene(!0), this.parked && FF.setParked(!0)
+            this.opened = II, null !== this.size && II.resize(...this.size);
+            for (const [LI, eI] of this.cosmetics) II.setCosmetic(LI, eI);
+            null !== this.armour && II.setArmour(this.armour), this.still && II.setStill(!0), this.sceneShown && II.showScene(!0), this.parked && II.setParked(!0)
           }
         }))
       }
@@ -143,85 +143,85 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var FF, LF;
-        return null !== (FF = null === (LF = this.opened) || void 0 === LF ? void 0 : LF.isReady()) && void 0 !== FF && FF
+        var II, LI;
+        return null !== (II = null === (LI = this.opened) || void 0 === LI ? void 0 : LI.isReady()) && void 0 !== II && II
       }
-      setCosmetic(FF, LF) {
-        var yF;
-        this.cosmetics.set(FF, LF), null === (yF = this.opened) || void 0 === yF || yF.setCosmetic(FF, LF)
+      setCosmetic(II, LI) {
+        var eI;
+        this.cosmetics.set(II, LI), null === (eI = this.opened) || void 0 === eI || eI.setCosmetic(II, LI)
       }
-      setNametag(FF) {
-        var LF;
-        null === (LF = this.opened) || void 0 === LF || LF.setNametag(FF)
+      setNametag(II) {
+        var LI;
+        null === (LI = this.opened) || void 0 === LI || LI.setNametag(II)
       }
-      playEmote(FF) {
-        var LF;
-        null === (LF = this.opened) || void 0 === LF || LF.playEmote(FF)
+      playEmote(II) {
+        var LI;
+        null === (LI = this.opened) || void 0 === LI || LI.playEmote(II)
       }
-      setArmour(FF) {
-        var LF;
-        this.armour = FF, null === (LF = this.opened) || void 0 === LF || LF.setArmour(FF)
+      setArmour(II) {
+        var LI;
+        this.armour = II, null === (LI = this.opened) || void 0 === LI || LI.setArmour(II)
       }
-      showScene(FF) {
-        var LF;
-        this.sceneShown = FF, null === (LF = this.opened) || void 0 === LF || LF.showScene(FF)
+      showScene(II) {
+        var LI;
+        this.sceneShown = II, null === (LI = this.opened) || void 0 === LI || LI.showScene(II)
       }
-      setParked(FF) {
-        var LF;
-        this.parked = FF, null === (LF = this.opened) || void 0 === LF || LF.setParked(FF)
+      setParked(II) {
+        var LI;
+        this.parked = II, null === (LI = this.opened) || void 0 === LI || LI.setParked(II)
       }
-      setStill(FF) {
-        var LF;
-        this.still = FF, null === (LF = this.opened) || void 0 === LF || LF.setStill(FF)
+      setStill(II) {
+        var LI;
+        this.still = II, null === (LI = this.opened) || void 0 === LI || LI.setStill(II)
       }
-      setOrbit(FF) {
-        var LF;
-        null === (LF = this.opened) || void 0 === LF || LF.setOrbit(FF)
+      setOrbit(II) {
+        var LI;
+        null === (LI = this.opened) || void 0 === LI || LI.setOrbit(II)
       }
       resetCamera() {
-        var FF;
-        null === (FF = this.opened) || void 0 === FF || FF.resetCamera()
+        var II;
+        null === (II = this.opened) || void 0 === II || II.resetCamera()
       }
-      setZoom(FF) {
-        var LF;
-        null === (LF = this.opened) || void 0 === LF || LF.setZoom(FF)
+      setZoom(II) {
+        var LI;
+        null === (LI = this.opened) || void 0 === LI || LI.setZoom(II)
       }
-      async untilDrawn(FF) {
-        var LF;
-        await this.ready, await (null === (LF = this.opened) || void 0 === LF ? void 0 : LF.untilDrawn(FF))
+      async untilDrawn(II) {
+        var LI;
+        await this.ready, await (null === (LI = this.opened) || void 0 === LI ? void 0 : LI.untilDrawn(II))
       }
       async untilShown() {
-        var FF, LF;
-        await this.ready, await (null === (FF = this.opened) || void 0 === FF || null === (LF = FF.untilShown) || void 0 === LF ? void 0 : LF.call(FF))
+        var II, LI;
+        await this.ready, await (null === (II = this.opened) || void 0 === II || null === (LI = II.untilShown) || void 0 === LI ? void 0 : LI.call(II))
       }
       drawWaitState() {
-        var FF, LF, yF;
+        var II, LI, eI;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (FF = null === (LF = (yF = this.opened).drawWaitState) || void 0 === LF ? void 0 : LF.call(yF)) && void 0 !== FF ? FF : {}
+        } : null !== (II = null === (LI = (eI = this.opened).drawWaitState) || void 0 === LI ? void 0 : LI.call(eI)) && void 0 !== II ? II : {}
       }
       cantDraw() {
-        var FF, LF, yF;
-        return null !== (FF = null === (LF = this.opened) || void 0 === LF || null === (yF = LF.cantDraw) || void 0 === yF ? void 0 : yF.call(LF)) && void 0 !== FF && FF
+        var II, LI, eI;
+        return null !== (II = null === (LI = this.opened) || void 0 === LI || null === (eI = LI.cantDraw) || void 0 === eI ? void 0 : eI.call(LI)) && void 0 !== II && II
       }
       resize() {
-        for (var FF, LF = arguments.length, yF = new Array(LF), EF = 0; EF < LF; EF++) yF[EF] = arguments[EF];
-        this.size = yF, null === (FF = this.opened) || void 0 === FF || FF.resize(...yF)
+        for (var II, LI = arguments.length, eI = new Array(LI), AI = 0; AI < LI; AI++) eI[AI] = arguments[AI];
+        this.size = eI, null === (II = this.opened) || void 0 === II || II.resize(...eI)
       }
       close() {
-        var FF;
-        this.closed = !0, null === (FF = this.opened) || void 0 === FF || FF.close(), this.opened = null
+        var II;
+        this.closed = !0, null === (II = this.opened) || void 0 === II || II.close(), this.opened = null
       }
     }
-    const HF = new class {
+    const GI = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(FF) {
-        this.host = FF
+      setHost(II) {
+        this.host = II
       }
-      setDefaultHost(FF) {
-        this.makeDefault = FF
+      setDefaultHost(II) {
+        this.makeDefault = II
       }
       hostNow() {
         return this.current()
@@ -233,117 +233,117 @@ export const modules = {
         }
         return this.host
       }
-      openMob(FF) {
-        return new pF(this.current().openMob(FF))
+      openMob(II) {
+        return new SI(this.current().openMob(II))
       }
-      openPet(FF) {
-        return new pF(this.current().openPet(FF))
+      openPet(II) {
+        return new SI(this.current().openPet(II))
       }
-      openMobLineup(FF) {
-        return new pF(this.current().openMobLineup(FF))
+      openMobLineup(II) {
+        return new SI(this.current().openMobLineup(II))
       }
       client() {
         return this.current().client
       }
-      openCharacter(FF, LF) {
-        return new uF(this.current().openCharacter(FF, LF))
+      openCharacter(II, LI) {
+        return new fI(this.current().openCharacter(II, LI))
       }
     }
   },
-  39377: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => EF.d,
-      f: () => UF,
-      g: () => EF.g
+  39272: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => AI.c,
+      e: () => aI,
+      h: () => AI.g
     });
-    var EF = yF(39380);
-    class VF {
+    var AI = eI(39276);
+    class XI {
       constructor() {
         this.client = "wasm"
       }
-      open(FF) {
-        return yF.e(228).then((() => yF(13093))).then((FF => FF.loadWasmPreviews())).then((() => {
-          const LF = EF.g.hostNow();
-          if (LF === this) throw new Error("the wasm client's previews set no host");
-          return FF(LF)
+      open(II) {
+        return eI.e(228).then((() => eI(12922))).then((II => II.loadWasmPreviews())).then((() => {
+          const LI = AI.g.hostNow();
+          if (LI === this) throw new Error("the wasm client's previews set no host");
+          return II(LI)
         }))
       }
-      openMob(FF) {
-        return this.open((LF => LF.openMob(FF)))
+      openMob(II) {
+        return this.open((LI => LI.openMob(II)))
       }
-      openPet(FF) {
-        return this.open((LF => LF.openPet(FF)))
+      openPet(II) {
+        return this.open((LI => LI.openPet(II)))
       }
-      openMobLineup(FF) {
-        return this.open((LF => LF.openMobLineup(FF)))
+      openMobLineup(II) {
+        return this.open((LI => LI.openMobLineup(II)))
       }
-      openCharacter(FF, LF) {
-        return this.open((yF => yF.openCharacter(FF, LF)))
+      openCharacter(II, LI) {
+        return this.open((eI => eI.openCharacter(II, LI)))
       }
     }
 
-    function UF(FF) {
-      return EF.g.openMobLineup(FF)
+    function aI(II) {
+      return AI.g.openMobLineup(II)
     }
-    EF.g.setDefaultHost((() => new VF))
+    AI.g.setDefaultHost((() => new XI))
   },
-  68018: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      FrontlineMvpLineup: () => NF
+  68107: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      FrontlineMvpLineup: () => uI
     });
-    var EF = yF(70),
-      VF = yF(1302),
-      UF = yF.n(VF),
-      ZF = yF(39377),
-      pF = yF(42160),
-      uF = yF(42179),
-      HF = yF(1343);
-    const NF = (0, EF.memo)((function(FF) {
+    var AI = eI(73),
+      XI = eI(1309),
+      aI = eI.n(XI),
+      KI = eI(39272),
+      SI = eI(42041),
+      fI = eI(42058),
+      GI = eI(1336);
+    const uI = (0, AI.memo)((function(II) {
       let {
-        players: LF,
-        className: yF
-      } = FF;
-      const VF = (0, EF.useRef)(null),
-        NF = (0, EF.useMemo)((() => LF.map((FF => {
+        players: LI,
+        className: eI
+      } = II;
+      const XI = (0, AI.useRef)(null),
+        uI = (0, AI.useMemo)((() => LI.map((II => {
           let {
-            cosmetics: LF,
-            size: yF,
-            heldGun: EF
-          } = FF;
+            cosmetics: LI,
+            size: eI,
+            heldGun: AI
+          } = II;
           return {
-            cosmetics: LF,
-            size: yF,
-            xI: EF.name,
-            animation: EF.aimed ? pF.e : pF.i
+            cosmetics: LI,
+            size: eI,
+            vF: AI.name,
+            animation: AI.aimed ? SI.c : SI.g
           }
-        }))), [LF]),
-        rF = function(FF) {
-          const [LF, yF] = (0, EF.useState)([]);
-          return (0, EF.useEffect)((() => {
-            yF(FF.map((() => !1)));
-            const LF = FF.map(((FF, LF) => {
+        }))), [LI]),
+        yI = function(II) {
+          const [LI, eI] = (0, AI.useState)([]);
+          return (0, AI.useEffect)((() => {
+            eI(II.map((() => !1)));
+            const LI = II.map(((II, LI) => {
               let {
-                showAfterMs: EF
-              } = FF;
+                showAfterMs: AI
+              } = II;
               return window.setTimeout((() => {
-                yF((FF => FF.map(((FF, yF) => FF || yF === LF))))
-              }), EF)
+                eI((II => II.map(((II, eI) => II || eI === LI))))
+              }), AI)
             }));
             return () => {
-              for (const FF of LF) window.clearTimeout(FF)
+              for (const II of LI) window.clearTimeout(II)
             }
-          }), [FF]), LF
-        }(LF),
-        AF = (0, EF.useMemo)((() => ({
-          figures: NF,
-          shown: rF
-        })), [NF, rF]);
-      return (0, uF.b)(VF, ZF.f, AF), (0, HF.jsx)("div", {
-        className: UF()("MobPreview", yF),
-        ref: VF
+          }), [II]), LI
+        }(LI),
+        TI = (0, AI.useMemo)((() => ({
+          figures: uI,
+          shown: yI
+        })), [uI, yI]);
+      return (0, fI.e)(XI, KI.e, TI), (0, GI.jsx)("div", {
+        className: aI()("MobPreview", eI),
+        ref: XI
       })
     }))
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

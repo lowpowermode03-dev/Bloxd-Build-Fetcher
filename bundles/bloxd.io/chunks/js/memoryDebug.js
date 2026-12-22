@@ -1,167 +1,167 @@
 export const id = 55;
 export const ids = [55];
 export const modules = {
-  7657: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      startMemoryDebug: () => RF
+  7571: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      startMemoryDebug: () => wI
     });
-    var EF = yF(3363),
-      VF = yF(1669);
-    const UF = 6e4,
-      ZF = 5,
-      pF = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "recorderMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
-    const uF = 900,
-      HF = 30;
-    const NF = 2e3,
-      rF = 20,
-      AF = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
-    class CF {
-      constructor(FF) {
-        this.startMs = FF, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
+    var AI = eI(3261),
+      XI = eI(1615);
+    const aI = 6e4,
+      KI = 5,
+      SI = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "recorderMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    const fI = 900,
+      GI = 30;
+    const uI = 2e3,
+      yI = 20,
+      TI = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
+    class HI {
+      constructor(II) {
+        this.startMs = II, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
       }
-      sample(FF) {
+      sample(II) {
         this.samples++;
-        for (const yF of AF) {
-          const EF = JF(FF[yF]);
-          var LF;
-          if (null !== EF) this.peak.set(yF, Math.max(null !== (LF = this.peak.get(yF)) && void 0 !== LF ? LF : EF, EF))
+        for (const eI of TI) {
+          const AI = vI(II[eI]);
+          var LI;
+          if (null !== AI) this.peak.set(eI, Math.max(null !== (LI = this.peak.get(eI)) && void 0 !== LI ? LI : AI, AI))
         }
       }
-      inGame(FF, LF) {
-        this.sample(LF), null === this.inGameMs && (this.inGameMs = FF, this.inGameFootprintMiB = JF(LF.footprintMiB), this.inGameGpuMiB = JF(LF.gpuMiB))
+      inGame(II, LI) {
+        this.sample(LI), null === this.inGameMs && (this.inGameMs = II, this.inGameFootprintMiB = vI(LI.footprintMiB), this.inGameGpuMiB = vI(LI.gpuMiB))
       }
-      due(FF) {
-        return null !== this.inGameMs ? FF - this.inGameMs >= 6e4 ? "settled" : null : FF - this.startMs >= 3e5 ? "unplayable" : null
+      due(II) {
+        return null !== this.inGameMs ? II - this.inGameMs >= 6e4 ? "settled" : null : II - this.startMs >= 3e5 ? "unplayable" : null
       }
-      line(FF, LF) {
-        const yF = [`join peak (${FF}): joinS=${GF(LF-this.startMs)}`];
-        null !== this.inGameMs && yF.push(`inGameS=${GF(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && yF.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && yF.push(`inGameGpuMiB=${this.inGameGpuMiB}`), yF.push(`samples=${this.samples}`);
-        for (const EF of AF) {
-          const FF = this.peak.get(EF);
-          void 0 !== FF && yF.push(`${EF}=${FF}`)
+      line(II, LI) {
+        const eI = [`join peak (${II}): joinS=${cI(LI-this.startMs)}`];
+        null !== this.inGameMs && eI.push(`inGameS=${cI(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && eI.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && eI.push(`inGameGpuMiB=${this.inGameGpuMiB}`), eI.push(`samples=${this.samples}`);
+        for (const AI of TI) {
+          const II = this.peak.get(AI);
+          void 0 !== II && eI.push(`${AI}=${II}`)
         }
-        return yF.join(" ")
+        return eI.join(" ")
       }
     }
 
-    function JF(FF) {
-      return "number" === typeof FF && Number.isFinite(FF) ? FF : null
+    function vI(II) {
+      return "number" === typeof II && Number.isFinite(II) ? II : null
     }
 
-    function GF(FF) {
-      return Math.round(FF / 100) / 10
+    function cI(II) {
+      return Math.round(II / 100) / 10
     }
-    var eF = yF(15),
-      bF = yF(1149),
-      vF = yF(22);
-    const QF = [];
-    let MF = 0,
-      wF = null,
-      aF = 0;
+    var JI = eI(26),
+      BI = eI(1182),
+      hI = eI(29);
+    const pI = [];
+    let zI = 0,
+      dI = null,
+      CI = 0;
 
-    function RF() {
-      (0, VF.s)() && (0, VF.A)(fF), gF(), setInterval(gF, UF),
+    function wI() {
+      (0, XI.u)() && (0, XI.A)(sI), UI(), setInterval(UI, aI),
         function() {
-          let FF = eF.b.get("gameState");
-          (0, eF.g)(FF) && XF();
-          vF.j.subscribe("appManagerUpdated|gameState", (LF => {
-            const yF = function(FF, LF, yF, EF) {
-              return EF.loading(LF) && !EF.loading(FF) ? yF ? "restart" : "start" : yF ? EF.inGame(LF) ? "inGame" : EF.loading(LF) ? null : "end" : null
-            }(FF, LF, null !== wF, tF);
-            if (FF = LF, "restart" !== yF && "end" !== yF || kF("left"), "start" === yF || "restart" === yF) XF();
-            else if ("inGame" === yF) {
-              var EF;
-              null === (EF = wF) || void 0 === EF || EF.peak.inGame(performance.now(), qF().snapshot)
+          let II = JI.e.get("gameState");
+          (0, JI.j)(II) && FI();
+          hI.i.subscribe("appManagerUpdated|gameState", (LI => {
+            const eI = function(II, LI, eI, AI) {
+              return AI.loading(LI) && !AI.loading(II) ? eI ? "restart" : "start" : eI ? AI.inGame(LI) ? "inGame" : AI.loading(LI) ? null : "end" : null
+            }(II, LI, null !== dI, WI);
+            if (II = LI, "restart" !== eI && "end" !== eI || lI("left"), "start" === eI || "restart" === eI) FI();
+            else if ("inGame" === eI) {
+              var AI;
+              null === (AI = dI) || void 0 === AI || AI.peak.inGame(performance.now(), mI().snapshot)
             }
           }))
         }()
     }
 
-    function qF() {
-      var FF;
+    function mI() {
+      var II;
       const {
-        client: LF,
-        playedS: yF,
-        snapshot: VF
-      } = (0, bF.x)(), UF = null !== (FF = VF.wasmMainMiB) && void 0 !== FF ? FF : function() {
+        client: LI,
+        playedS: eI,
+        snapshot: XI
+      } = (0, BI.o)(), aI = null !== (II = XI.wasmMainMiB) && void 0 !== II ? II : function() {
         try {
-          return (0, bF.mb)((0, EF.p)().buffer.byteLength)
+          return (0, BI.R)((0, AI.o)().buffer.byteLength)
         } catch {
           return null
         }
       }();
       return {
-        client: LF,
-        playedS: yF,
+        client: LI,
+        playedS: eI,
         hidden: document.hidden,
         snapshot: {
-          ...VF,
-          wasmMainMiB: UF
+          ...XI,
+          wasmMainMiB: aI
         }
       }
     }
 
-    function gF() {
-      const FF = qF(),
-        LF = function(FF) {
+    function UI() {
+      const II = mI(),
+        LI = function(II) {
           let {
-            client: LF,
-            playedS: yF,
-            hidden: EF,
-            snapshot: VF
-          } = FF;
-          const UF = [`client=${null!==LF&&void 0!==LF?LF:"none"}`];
-          null !== yF && UF.push(`playedS=${yF}`);
-          const ZF = VF.pageAgeS;
-          "number" === typeof ZF && UF.push(`pageAgeS=${ZF}`), UF.push("hidden=" + (EF ? 1 : 0));
-          for (const HF of pF) {
-            const FF = VF[HF];
-            "number" === typeof FF && Number.isFinite(FF) && UF.push(`${HF}=${FF}`)
+            client: LI,
+            playedS: eI,
+            hidden: AI,
+            snapshot: XI
+          } = II;
+          const aI = [`client=${null!==LI&&void 0!==LI?LI:"none"}`];
+          null !== eI && aI.push(`playedS=${eI}`);
+          const KI = XI.pageAgeS;
+          "number" === typeof KI && aI.push(`pageAgeS=${KI}`), aI.push("hidden=" + (AI ? 1 : 0));
+          for (const GI of SI) {
+            const II = XI[GI];
+            "number" === typeof II && Number.isFinite(II) && aI.push(`${GI}=${II}`)
           }
-          const uF = VF.recState;
-          return "string" === typeof uF && UF.push(`recState=${uF}`), UF.join(" ")
-        }(FF);
-      if (!(0, VF.s)()) return void(0, VF.i)("memory", LF);
-      QF.push(LF);
-      const yF = MF < HF && function(FF) {
+          const fI = XI.recState;
+          return "string" === typeof fI && aI.push(`recState=${fI}`), aI.join(" ")
+        }(II);
+      if (!(0, XI.u)()) return void(0, XI.l)("memory", LI);
+      pI.push(LI);
+      const eI = zI < GI && function(II) {
         let {
-          client: LF,
-          playedS: yF,
-          hidden: EF,
-          snapshot: VF
-        } = FF;
-        return "home" === LF && !0 === VF.afterJoin && !EF && null !== yF && yF < uF
-      }(FF);
-      yF && MF++, (yF || QF.length >= ZF) && fF()
+          client: LI,
+          playedS: eI,
+          hidden: AI,
+          snapshot: XI
+        } = II;
+        return "home" === LI && !0 === XI.afterJoin && !AI && null !== eI && eI < fI
+      }(II);
+      eI && zI++, (eI || pI.length >= KI) && sI()
     }
 
-    function fF() {
-      for (const FF of QF.splice(0))(0, VF.i)("memory", FF)
+    function sI() {
+      for (const II of pI.splice(0))(0, XI.l)("memory", II)
     }
-    const tF = {
-      loading: eF.g,
-      inGame: FF => "inGame" === FF
+    const WI = {
+      loading: JI.j,
+      inGame: II => "inGame" === II
     };
 
-    function XF() {
-      if (aF >= rF) return;
-      const FF = new CF(performance.now());
-      FF.sample(qF().snapshot);
-      const LF = setInterval((() => {
-        FF.sample(qF().snapshot);
-        const LF = FF.due(performance.now());
-        null !== LF && kF(LF)
-      }), NF);
-      wF = {
-        peak: FF,
-        timer: LF
+    function FI() {
+      if (CI >= yI) return;
+      const II = new HI(performance.now());
+      II.sample(mI().snapshot);
+      const LI = setInterval((() => {
+        II.sample(mI().snapshot);
+        const LI = II.due(performance.now());
+        null !== LI && lI(LI)
+      }), uI);
+      dI = {
+        peak: II,
+        timer: LI
       }
     }
 
-    function kF(FF) {
-      null !== wF && (clearInterval(wF.timer), aF++, (0, VF.i)("memory", wF.peak.line(FF, performance.now())), wF = null)
+    function lI(II) {
+      null !== dI && (clearInterval(dI.timer), CI++, (0, XI.l)("memory", dI.peak.line(II, performance.now())), dI = null)
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

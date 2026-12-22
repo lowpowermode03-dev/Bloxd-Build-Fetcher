@@ -1,52 +1,52 @@
 export const id = 326;
 export const ids = [326];
 export const modules = {
-  43390: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      default: () => jF
+  43264: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      default: () => tI
     });
-    yF(9478);
-    var EF = yF(70),
-      VF = yF(43394),
-      UF = yF(43667),
-      ZF = yF(43793),
-      pF = yF(43822),
-      uF = yF(43828),
-      HF = yF(43893),
-      NF = yF(43902),
-      rF = yF(43904),
-      AF = yF(43941),
-      CF = (yF(43947), yF(419)),
-      JF = yF(870),
-      GF = yF(1469),
-      eF = yF(15),
-      bF = yF(5726),
-      vF = yF(1936),
-      QF = yF(1824),
-      MF = yF(9475),
-      wF = yF(9481),
-      aF = yF(43951),
-      RF = yF(42484),
-      qF = yF(1343);
-    const gF = 1.2,
-      fF = .2,
-      tF = new Set(["Escape", "KeyG"]),
-      XF = {
+    eI(9343);
+    var AI = eI(73),
+      XI = eI(43272),
+      aI = eI(43531),
+      KI = eI(43634),
+      SI = eI(43656),
+      fI = eI(43660),
+      GI = eI(43736),
+      uI = eI(43738),
+      yI = eI(43742),
+      TI = eI(43778),
+      HI = (eI(43786), eI(424)),
+      vI = eI(896),
+      cI = eI(1438),
+      JI = eI(26),
+      BI = eI(5594),
+      hI = eI(1853),
+      pI = eI(1771),
+      zI = eI(9335),
+      dI = eI(9351),
+      CI = eI(43791),
+      wI = eI(42406),
+      mI = eI(1336);
+    const UI = 1.2,
+      sI = .2,
+      WI = new Set(["Escape", "KeyG"]),
+      FI = {
         ArrowLeft: -1,
         ArrowRight: 1
       },
-      kF = "ArrowUp",
-      PF = new Set([...Object.keys(XF), kF, "ArrowDown"]),
-      nF = 32,
-      IF = 1,
-      DF = 10,
-      WF = "F4",
-      KF = "Period",
-      cF = Math.PI / 2 - .001,
-      mF = Math.PI / 6,
-      hF = Math.PI / 6,
-      zF = 1.08,
-      BF = [{
+      lI = "ArrowUp",
+      nI = new Set([...Object.keys(FI), lI, "ArrowDown"]),
+      DI = 32,
+      OI = 1,
+      MI = 10,
+      NI = "F4",
+      ZI = "Period",
+      jI = Math.PI / 2 - .001,
+      QI = Math.PI / 6,
+      iI = Math.PI / 6,
+      VI = 1.08,
+      EI = [{
         name: "X",
         direction: [1, 0, 0],
         colour: "#e5534b"
@@ -59,387 +59,387 @@ export const modules = {
         direction: [0, 0, 1],
         colour: "#539bf5"
       }],
-      oF = 24,
-      sF = 7,
-      SF = 4,
-      lF = .01,
-      OF = 4;
+      xI = 24,
+      YI = 7,
+      rI = 4,
+      RI = .01,
+      qI = 4;
 
-    function jF(FF) {
+    function tI(II) {
       let {
-        heatmap: LF,
-        scale: yF,
-        fullyOpaqueFrom: IF,
-        bounds: mF,
-        fitBounds: hF,
-        schematic: zF,
-        controls: BF,
-        onStepTime: oF,
-        onShowAllTime: sF,
-        onTogglePlaying: SF,
-        getReadout: OF = null
-      } = FF;
+        heatmap: LI,
+        scale: eI,
+        fullyOpaqueFrom: OI,
+        bounds: QI,
+        fitBounds: iI,
+        schematic: VI,
+        controls: EI,
+        onStepTime: xI,
+        onShowAllTime: YI,
+        onTogglePlaying: rI,
+        getReadout: qI = null
+      } = II;
       const {
-        t: jF
-      } = (0, GF.H)(), {
-        clientEscMenuOptions: UL
-      } = (0, eF.k)(["clientEscMenuOptions"]), uL = (0, EF.useRef)(null), HL = (0, EF.useRef)(null), NL = (0, EF.useRef)(null), rL = (0, bF.b)(uL), [AL, CL] = (0, EF.useState)(!1), [JL, GL] = (0, EF.useState)(!1), [eL, bL] = (0, EF.useState)(!0), vL = (0, EF.useRef)(!1), [QL, ML] = (0, EF.useState)(!1), wL = JL || !eL && QL, [aL, RL] = (0, EF.useState)(!1), [qL, gL] = (0, EF.useState)(!0), [fL, tL] = (0, EF.useState)(null), XL = mF.min, [kL, PL] = (0, EF.useState)(XL);
-      kL[0] === XL[0] && kL[1] === XL[1] && kL[2] === XL[2] || (PL(XL), null !== fL && tL({
-        ...fL,
-        position: ZL(fL.position, ZL(kL, pL(XL, -1)))
+        t: tI
+      } = (0, cI.C)(), {
+        clientEscMenuOptions: aL
+      } = (0, JI.n)(["clientEscMenuOptions"]), fL = (0, AI.useRef)(null), GL = (0, AI.useRef)(null), uL = (0, AI.useRef)(null), yL = (0, BI.c)(fL), [TL, HL] = (0, AI.useState)(!1), [vL, cL] = (0, AI.useState)(!1), [JL, BL] = (0, AI.useState)(!0), hL = (0, AI.useRef)(!1), [pL, zL] = (0, AI.useState)(!1), dL = vL || !JL && pL, [CL, wL] = (0, AI.useState)(!1), [mL, UL] = (0, AI.useState)(!0), [sL, WL] = (0, AI.useState)(null), FL = QI.min, [lL, nL] = (0, AI.useState)(FL);
+      lL[0] === FL[0] && lL[1] === FL[1] && lL[2] === FL[2] || (nL(FL), null !== sL && WL({
+        ...sL,
+        position: KL(sL.position, KL(lL, SL(FL, -1)))
       }));
-      const nL = (0, EF.useMemo)((() => function(FF) {
-          return [FF.max[0] - FF.min[0] + 1, FF.max[1] - FF.min[1] + 1, FF.max[2] - FF.min[2] + 1]
-        }(mF)), [mF]),
-        IL = (0, EF.useMemo)((() => function(FF, LF) {
-          const yF = [],
-            EF = [];
-          for (const [VF, UF] of Object.entries(FF.frequencies)) {
-            const FF = Number(VF);
-            for (const [VF, ZF] of Object.entries(UF)) {
-              const UF = Number(VF);
-              for (const [VF, pF] of Object.entries(ZF)) pF <= 0 || (yF.push(FF - LF[0], UF - LF[1], Number(VF) - LF[2]), EF.push(pF))
+      const DL = (0, AI.useMemo)((() => function(II) {
+          return [II.max[0] - II.min[0] + 1, II.max[1] - II.min[1] + 1, II.max[2] - II.min[2] + 1]
+        }(QI)), [QI]),
+        OL = (0, AI.useMemo)((() => function(II, LI) {
+          const eI = [],
+            AI = [];
+          for (const [XI, aI] of Object.entries(II.frequencies)) {
+            const II = Number(XI);
+            for (const [XI, KI] of Object.entries(aI)) {
+              const aI = Number(XI);
+              for (const [XI, SI] of Object.entries(KI)) SI <= 0 || (eI.push(II - LI[0], aI - LI[1], Number(XI) - LI[2]), AI.push(SI))
             }
           }
           return {
-            positions: Int32Array.from(yF),
-            values: Float64Array.from(EF),
-            count: EF.length
+            positions: Int32Array.from(eI),
+            values: Float64Array.from(AI),
+            count: AI.length
           }
-        }(LF, XL)), [LF, XL]),
-        DL = gF * UL.cameraFOV / 100,
-        WL = rL.height > 0 ? rL.width / rL.height : 1,
-        KL = (0, EF.useMemo)((() => function(FF, LF) {
+        }(LI, FL)), [LI, FL]),
+        ML = UI * aL.cameraFOV / 100,
+        NL = yL.height > 0 ? yL.width / yL.height : 1,
+        ZL = (0, AI.useMemo)((() => function(II, LI) {
           return {
-            min: [FF.min[0] - LF[0], FF.min[1] - LF[1], FF.min[2] - LF[2]],
-            max: [FF.max[0] - LF[0] + 1, FF.max[1] - LF[1] + 1, FF.max[2] - LF[2] + 1]
+            min: [II.min[0] - LI[0], II.min[1] - LI[1], II.min[2] - LI[2]],
+            max: [II.max[0] - LI[0] + 1, II.max[1] - LI[1] + 1, II.max[2] - LI[2] + 1]
           }
-        }(hF, XL)), [hF, XL]),
-        cL = yL(KL, WL, DL),
-        mL = null !== fL && void 0 !== fL ? fL : cL,
-        hL = (0, EF.useRef)({
-          fittedView: cL,
-          fieldOfView: DL,
-          mouseSensitivity: UL.mouseSensitivity,
-          canLock: eL
+        }(iI, FL)), [iI, FL]),
+        jL = eL(ZL, NL, ML),
+        QL = null !== sL && void 0 !== sL ? sL : jL,
+        iL = (0, AI.useRef)({
+          fittedView: jL,
+          fieldOfView: ML,
+          mouseSensitivity: aL.mouseSensitivity,
+          canLock: JL
         });
-      hL.current = {
-        fittedView: cL,
-        fieldOfView: DL,
-        mouseSensitivity: UL.mouseSensitivity,
-        canLock: eL
+      iL.current = {
+        fittedView: jL,
+        fieldOfView: ML,
+        mouseSensitivity: aL.mouseSensitivity,
+        canLock: JL
       };
-      const zL = (0, EF.useMemo)((() => {
-          if (!wL) return null;
-          const FF = (FF, yF, EF) => {
-              var VF, UF, ZF;
-              return null !== (VF = null === (UF = LF.frequencies[FF + XL[0]]) || void 0 === UF || null === (ZF = UF[yF + XL[1]]) || void 0 === ZF ? void 0 : ZF[EF + XL[2]]) && void 0 !== VF ? VF : 0
+      const VL = (0, AI.useMemo)((() => {
+          if (!dL) return null;
+          const II = (II, eI, AI) => {
+              var XI, aI, KI;
+              return null !== (XI = null === (aI = LI.frequencies[II + FL[0]]) || void 0 === aI || null === (KI = aI[eI + FL[1]]) || void 0 === KI ? void 0 : KI[AI + FL[2]]) && void 0 !== XI ? XI : 0
             },
-            EF = function(FF, LF, yF, EF) {
-              let VF = 0,
-                UF = 1 / 0;
-              for (const rF of [0, 1, 2]) {
-                if (0 === LF[rF]) {
-                  if (FF[rF] < 0 || FF[rF] > yF[rF]) return null;
+            AI = function(II, LI, eI, AI) {
+              let XI = 0,
+                aI = 1 / 0;
+              for (const yI of [0, 1, 2]) {
+                if (0 === LI[yI]) {
+                  if (II[yI] < 0 || II[yI] > eI[yI]) return null;
                   continue
                 }
-                const EF = (0 - FF[rF]) / LF[rF],
-                  ZF = (yF[rF] - FF[rF]) / LF[rF];
-                VF = Math.max(VF, Math.min(EF, ZF)), UF = Math.min(UF, Math.max(EF, ZF))
+                const AI = (0 - II[yI]) / LI[yI],
+                  KI = (eI[yI] - II[yI]) / LI[yI];
+                XI = Math.max(XI, Math.min(AI, KI)), aI = Math.min(aI, Math.max(AI, KI))
               }
-              if (VF > UF) return null;
-              const ZF = [0, 1, 2].map((EF => Math.min(yF[EF] - 1, Math.max(0, Math.floor(FF[EF] + LF[EF] * VF))))),
-                pF = [0, 1, 2].map((FF => Math.sign(LF[FF]))),
-                uF = [0, 1, 2].map((yF => {
-                  if (0 === pF[yF]) return 1 / 0;
-                  return ((pF[yF] > 0 ? ZF[yF] + 1 : ZF[yF]) - FF[yF]) / LF[yF]
+              if (XI > aI) return null;
+              const KI = [0, 1, 2].map((AI => Math.min(eI[AI] - 1, Math.max(0, Math.floor(II[AI] + LI[AI] * XI))))),
+                SI = [0, 1, 2].map((II => Math.sign(LI[II]))),
+                fI = [0, 1, 2].map((eI => {
+                  if (0 === SI[eI]) return 1 / 0;
+                  return ((SI[eI] > 0 ? KI[eI] + 1 : KI[eI]) - II[eI]) / LI[eI]
                 })),
-                HF = [0, 1, 2].map((FF => 0 === pF[FF] ? 1 / 0 : Math.abs(1 / LF[FF])));
-              let NF = null;
+                GI = [0, 1, 2].map((II => 0 === SI[II] ? 1 / 0 : Math.abs(1 / LI[II])));
+              let uI = null;
               for (;;) {
-                const FF = EF(ZF[0], ZF[1], ZF[2]);
-                if (FF >= 1) return ZF;
-                FF > 0 && (NF = [ZF[0], ZF[1], ZF[2]]);
-                const LF = uF[0] < uF[1] ? uF[0] < uF[2] ? 0 : 2 : uF[1] < uF[2] ? 1 : 2;
-                if (uF[LF] > UF) return NF;
-                if (ZF[LF] += pF[LF], uF[LF] += HF[LF], ZF[LF] < 0 || ZF[LF] >= yF[LF]) return NF
+                const II = AI(KI[0], KI[1], KI[2]);
+                if (II >= 1) return KI;
+                II > 0 && (uI = [KI[0], KI[1], KI[2]]);
+                const LI = fI[0] < fI[1] ? fI[0] < fI[2] ? 0 : 2 : fI[1] < fI[2] ? 1 : 2;
+                if (fI[LI] > aI) return uI;
+                if (KI[LI] += SI[LI], fI[LI] += GI[LI], KI[LI] < 0 || KI[LI] >= eI[LI]) return uI
               }
-            }(mL.position, FL(mL), nL, ((LF, EF, VF) => (0, MF.x)(FF(LF, EF, VF), yF, IF)));
-          return null === EF ? null : {
-            x: EF[0] + XL[0],
-            y: EF[1] + XL[1],
-            z: EF[2] + XL[2],
-            value: FF(EF[0], EF[1], EF[2])
+            }(QL.position, IL(QL), DL, ((LI, AI, XI) => (0, zI.x)(II(LI, AI, XI), eI, OI)));
+          return null === AI ? null : {
+            x: AI[0] + FL[0],
+            y: AI[1] + FL[1],
+            z: AI[2] + FL[2],
+            value: II(AI[0], AI[1], AI[2])
           }
-        }), [wL, LF, XL, mL, nL, yF, IF]),
+        }), [dL, LI, FL, QL, DL, eI, OI]),
         {
-          keyHandlers: BL
-        } = (0, wF.e)({
-          isEnabled: wL,
-          claimedKeyCodes: PF,
-          iW: FF => {
-            tL((LF => function(FF, LF) {
-              const yF = [Math.sin(FF.heading), 0, Math.cos(FF.heading)],
-                EF = ZL(ZL(pL(yF, LF.forward), pL(LL(FF.heading), LF.right)), [0, LF.up, 0]);
+          keyHandlers: EL
+        } = (0, dI.h)({
+          isEnabled: dL,
+          claimedKeyCodes: nI,
+          rM: II => {
+            WL((LI => function(II, LI) {
+              const eI = [Math.sin(II.heading), 0, Math.cos(II.heading)],
+                AI = KL(KL(SL(eI, LI.forward), SL(LL(II.heading), LI.right)), [0, LI.up, 0]);
               return {
-                ...FF,
-                position: ZL(FF.position, EF)
+                ...II,
+                position: KL(II.position, AI)
               }
-            }(null !== LF && void 0 !== LF ? LF : hL.current.fittedView, FF)))
+            }(null !== LI && void 0 !== LI ? LI : iL.current.fittedView, II)))
           },
-          onZoomChange: RL
+          onZoomChange: wL
         });
-      (0, EF.useEffect)((() => {
-        const FF = HL.current;
-        if (!FF) return;
-        let LF;
+      (0, AI.useEffect)((() => {
+        const II = GL.current;
+        if (!II) return;
+        let LI;
         try {
-          LF = function(FF, LF) {
-            const yF = new VF.c(FF, !0, {
+          LI = function(II, LI) {
+            const eI = new XI.c(II, !0, {
                 stencil: !1
               }, !0),
-              EF = new UF.c(yF),
-              [CF, JF, GF] = MF.O;
-            EF.clearColor = new HF.e(CF / 255, JF / 255, GF / 255, 1);
-            const eF = new ZF.c("Heatmap3DCamera", NF.c.Zero(), EF);
-            eF.fov = LF, eF.minZ = .05;
-            const bF = new pF.c("Heatmap3DLight", new NF.c(.4, 1, -.6), EF);
-            bF.diffuse = HF.d.White(), bF.groundColor = HF.d.Black(), bF.specular = HF.d.Black();
-            const vF = new uF.b("Heatmap3DCellMaterial", EF);
-            vF.diffuseColor = new HF.d(.4, .4, .4), vF.emissiveColor = new HF.d(.62, .62, .62), vF.specularColor = HF.d.Black();
-            const QF = (0, rF.b)("Heatmap3DCells", {
+              AI = new aI.d(eI),
+              [HI, vI, cI] = zI.Q;
+            AI.clearColor = new GI.f(HI / 255, vI / 255, cI / 255, 1);
+            const JI = new KI.c("Heatmap3DCamera", uI.c.Zero(), AI);
+            JI.fov = LI, JI.minZ = .05;
+            const BI = new SI.b("Heatmap3DLight", new uI.c(.4, 1, -.6), AI);
+            BI.diffuse = GI.e.White(), BI.groundColor = GI.e.Black(), BI.specular = GI.e.Black();
+            const hI = new fI.b("Heatmap3DCellMaterial", AI);
+            hI.diffuseColor = new GI.e(.4, .4, .4), hI.emissiveColor = new GI.e(.62, .62, .62), hI.specularColor = GI.e.Black();
+            const pI = (0, yI.e)("Heatmap3DCells", {
               size: 1
-            }, EF);
-            QF.material = vF, QF.uB = !1, QF.CB = !0, QF.isVisible = !1;
-            const wF = (0, rF.b)("Heatmap3DTranslucentCells", {
+            }, AI);
+            pI.material = hI, pI.VZ = !1, pI.GV = !0, pI.isVisible = !1;
+            const dI = (0, yI.e)("Heatmap3DTranslucentCells", {
               size: 1
-            }, EF);
-            wF.material = vF, wF.hasVertexAlpha = !0, wF.uB = !1, wF.CB = !0, wF.isVisible = !1;
-            const aF = new uF.b("Heatmap3DSchematicMaterial", EF);
-            aF.diffuseColor = new HF.d(.6, .6, .6), aF.emissiveColor = new HF.d(.4, .4, .4), aF.specularColor = HF.d.Black();
-            const RF = (0, rF.b)("Heatmap3DSchematicBlocks", {
+            }, AI);
+            dI.material = hI, dI.hasVertexAlpha = !0, dI.VZ = !1, dI.GV = !0, dI.isVisible = !1;
+            const CI = new fI.b("Heatmap3DSchematicMaterial", AI);
+            CI.diffuseColor = new GI.e(.6, .6, .6), CI.emissiveColor = new GI.e(.4, .4, .4), CI.specularColor = GI.e.Black();
+            const wI = (0, yI.e)("Heatmap3DSchematicBlocks", {
               size: 1
-            }, EF);
-            RF.material = aF, RF.uB = !1, RF.CB = !0, RF.isVisible = !1;
-            const qF = (0, AF.b)("Heatmap3DTarget", {
-              lines: dF([-.52, -.52, -.52], [.52, .52, .52])
-            }, EF);
-            return qF.color = new HF.d(.06, .14, .23), qF.renderingGroupId = 1, qF.uB = !1, qF.isVisible = !1, {
-              engine: yF,
-              OF: EF,
-              camera: eF,
-              cells: QF,
-              translucentCells: wF,
+            }, AI);
+            wI.material = CI, wI.VZ = !1, wI.GV = !0, wI.isVisible = !1;
+            const mI = (0, TI.d)("Heatmap3DTarget", {
+              lines: oI([-.52, -.52, -.52], [.52, .52, .52])
+            }, AI);
+            return mI.color = new GI.e(.06, .14, .23), mI.renderingGroupId = 1, mI.VZ = !1, mI.isVisible = !1, {
+              engine: eI,
+              IS: AI,
+              camera: JI,
+              cells: pI,
+              translucentCells: dI,
               translucent: {
-                mD: new Float32Array(0),
+                eD: new Float32Array(0),
                 colours: new Float32Array(0),
                 count: 0
               },
               translucentSortedFrom: null,
-              schematicBlocks: RF,
-              targetOutline: qF,
+              schematicBlocks: wI,
+              targetOutline: mI,
               chunkGrid: null,
               chunkGridCentre: null,
               chunkGridOrigin: null,
-              targetFieldOfView: LF,
+              targetFieldOfView: LI,
               needsRender: !0
             }
-          }(FF, hL.current.fieldOfView)
-        } catch (yF) {
-          return console.error("Failed to start the 3D heatmap", yF), void CL(!0)
+          }(II, iL.current.fieldOfView)
+        } catch (eI) {
+          return console.error("Failed to start the 3D heatmap", eI), void HL(!0)
         }
-        return NL.current = LF, LF.engine.runRenderLoop((() => {
-          const FF = LF.camera;
-          FF.fov !== LF.targetFieldOfView && (FF.fov += (LF.targetFieldOfView - FF.fov) * (FF.fov > LF.targetFieldOfView ? .3 : .2), Math.abs(LF.targetFieldOfView - FF.fov) < 5e-4 && (FF.fov = LF.targetFieldOfView), LF.needsRender = !0), LF.needsRender && (LF.OF.render(), LF.needsRender = !LF.OF.isReady() || !LF.engine.areAllEffectsReady())
+        return uL.current = LI, LI.engine.runRenderLoop((() => {
+          const II = LI.camera;
+          II.fov !== LI.targetFieldOfView && (II.fov += (LI.targetFieldOfView - II.fov) * (II.fov > LI.targetFieldOfView ? .3 : .2), Math.abs(LI.targetFieldOfView - II.fov) < 5e-4 && (II.fov = LI.targetFieldOfView), LI.needsRender = !0), LI.needsRender && (LI.IS.render(), LI.needsRender = !LI.IS.isReady() || !LI.engine.areAllEffectsReady())
         })), () => {
-          NL.current = null, LF.engine.dispose()
+          uL.current = null, LI.engine.dispose()
         }
-      }), []), (0, EF.useEffect)((() => {
-        const FF = HL.current;
-        if (!FF) return;
-        const LF = () => {
-            vL.current = !1, GL(document.pointerLockElement === FF)
+      }), []), (0, AI.useEffect)((() => {
+        const II = GL.current;
+        if (!II) return;
+        const LI = () => {
+            hL.current = !1, cL(document.pointerLockElement === II)
           },
-          yF = () => {
-            vL.current && (vL.current = !1, bL(!1))
+          eI = () => {
+            hL.current && (hL.current = !1, BL(!1))
           },
-          EF = LF => {
-            const yF = !hL.current.canLock && document.activeElement === FF && 0 !== (1 & LF.buttons);
-            if (document.pointerLockElement !== FF && !yF) return;
-            const EF = hL.current.mouseSensitivity * RF.f;
-            tL((FF => function(FF, LF, yF) {
-              const EF = 2 * Math.PI;
+          AI = LI => {
+            const eI = !iL.current.canLock && document.activeElement === II && 0 !== (1 & LI.buttons);
+            if (document.pointerLockElement !== II && !eI) return;
+            const AI = iL.current.mouseSensitivity * wI.f;
+            WL((II => function(II, LI, eI) {
+              const AI = 2 * Math.PI;
               return {
-                ...FF,
-                heading: ((FF.heading + LF) % EF + EF) % EF,
-                pitch: Math.max(-cF, Math.min(cF, FF.pitch + yF))
+                ...II,
+                heading: ((II.heading + LI) % AI + AI) % AI,
+                pitch: Math.max(-jI, Math.min(jI, II.pitch + eI))
               }
-            }(null !== FF && void 0 !== FF ? FF : hL.current.fittedView, LF.movementX * EF, LF.movementY * EF)))
+            }(null !== II && void 0 !== II ? II : iL.current.fittedView, LI.movementX * AI, LI.movementY * AI)))
           };
-        return document.addEventListener("pointerlockchange", LF), document.addEventListener("pointerlockerror", yF), document.addEventListener("pointermove", EF), () => {
-          document.removeEventListener("pointerlockchange", LF), document.removeEventListener("pointerlockerror", yF), document.removeEventListener("pointermove", EF), document.pointerLockElement === FF && (0, aF.c)()
+        return document.addEventListener("pointerlockchange", LI), document.addEventListener("pointerlockerror", eI), document.addEventListener("pointermove", AI), () => {
+          document.removeEventListener("pointerlockchange", LI), document.removeEventListener("pointerlockerror", eI), document.removeEventListener("pointermove", AI), document.pointerLockElement === II && (0, CI.d)()
         }
-      }), []), (0, EF.useEffect)((() => {
-        const FF = NL.current;
-        null !== FF && 0 !== rL.width && 0 !== rL.height && (FF.engine.resize(), FF.needsRender = !0)
-      }), [rL.width, rL.height]), (0, EF.useEffect)((() => {
-        const FF = NL.current;
-        null !== FF && (FF.targetFieldOfView = DL * (aL ? fF : 1))
-      }), [DL, aL]), (0, EF.useEffect)((() => {
-        const FF = NL.current;
-        null !== FF && function(FF, LF, yF, EF) {
-          const VF = [],
-            UF = [],
-            ZF = [],
-            pF = [];
-          for (let uF = 0; uF < LF.count; uF++) {
-            const FF = LF.values[uF],
-              HF = (0, MF.x)(FF, yF, EF);
-            if (HF <= 0) continue;
-            const [NF, rF, AF] = (0, MF.p)((0, MF.I)(FF, yF)), CF = HF >= 1;
-            (CF ? VF : ZF).push(LF.positions[3 * uF] + .5, LF.positions[3 * uF + 1] + .5, LF.positions[3 * uF + 2] + .5), (CF ? UF : pF).push(NF / 255, rF / 255, AF / 255, HF)
+      }), []), (0, AI.useEffect)((() => {
+        const II = uL.current;
+        null !== II && 0 !== yL.width && 0 !== yL.height && (II.engine.resize(), II.needsRender = !0)
+      }), [yL.width, yL.height]), (0, AI.useEffect)((() => {
+        const II = uL.current;
+        null !== II && (II.targetFieldOfView = ML * (CL ? sI : 1))
+      }), [ML, CL]), (0, AI.useEffect)((() => {
+        const II = uL.current;
+        null !== II && function(II, LI, eI, AI) {
+          const XI = [],
+            aI = [],
+            KI = [],
+            SI = [];
+          for (let fI = 0; fI < LI.count; fI++) {
+            const II = LI.values[fI],
+              GI = (0, zI.x)(II, eI, AI);
+            if (GI <= 0) continue;
+            const [uI, yI, TI] = (0, zI.q)((0, zI.I)(II, eI)), HI = GI >= 1;
+            (HI ? XI : KI).push(LI.positions[3 * fI] + .5, LI.positions[3 * fI + 1] + .5, LI.positions[3 * fI + 2] + .5), (HI ? aI : SI).push(uI / 255, yI / 255, TI / 255, GI)
           }
-          TF(FF.cells, Float32Array.from(VF), Float32Array.from(UF), UF.length / 4), FF.translucent = {
-            mD: Float32Array.from(ZF),
-            colours: Float32Array.from(pF),
-            count: pF.length / 4
-          }, FF.translucentSortedFrom = null, iF(FF), FF.needsRender = !0
-        }(FF, IL, yF, IF)
-      }), [IL, yF, IF]), (0, EF.useEffect)((() => {
-        const FF = NL.current;
-        null !== FF && function(FF, LF) {
-          FF.chunkGridOrigin = LF, FF.chunkGridCentre = null, xF(FF)
-        }(FF, mF.min)
-      }), [mF]), (0, EF.useEffect)((() => {
-        const FF = NL.current;
-        null !== FF && function(FF, LF, yF) {
-          const EF = [],
-            VF = [];
-          if (null !== LF) {
+          bI(II.cells, Float32Array.from(XI), Float32Array.from(aI), aI.length / 4), II.translucent = {
+            eD: Float32Array.from(KI),
+            colours: Float32Array.from(SI),
+            count: SI.length / 4
+          }, II.translucentSortedFrom = null, kI(II), II.needsRender = !0
+        }(II, OL, eI, OI)
+      }), [OL, eI, OI]), (0, AI.useEffect)((() => {
+        const II = uL.current;
+        null !== II && function(II, LI) {
+          II.chunkGridOrigin = LI, II.chunkGridCentre = null, PI(II)
+        }(II, QI.min)
+      }), [QI]), (0, AI.useEffect)((() => {
+        const II = uL.current;
+        null !== II && function(II, LI, eI) {
+          const AI = [],
+            XI = [];
+          if (null !== LI) {
             const {
-              positions: FF,
-              colours: UF,
-              count: ZF
-            } = LF.surface;
-            for (let LF = 0; LF < ZF; LF++) {
-              const ZF = [FF[3 * LF], FF[3 * LF + 1], FF[3 * LF + 2]];
-              [0, 1, 2].every((FF => ZF[FF] >= yF.min[FF] - nF && ZF[FF] <= yF.max[FF] + nF)) && (EF.push(ZF[0] - yF.min[0] + .5, ZF[1] - yF.min[1] + .5, ZF[2] - yF.min[2] + .5), VF.push(UF[3 * LF] / 255, UF[3 * LF + 1] / 255, UF[3 * LF + 2] / 255, 1))
+              positions: II,
+              colours: aI,
+              count: KI
+            } = LI.surface;
+            for (let LI = 0; LI < KI; LI++) {
+              const KI = [II[3 * LI], II[3 * LI + 1], II[3 * LI + 2]];
+              [0, 1, 2].every((II => KI[II] >= eI.min[II] - DI && KI[II] <= eI.max[II] + DI)) && (AI.push(KI[0] - eI.min[0] + .5, KI[1] - eI.min[1] + .5, KI[2] - eI.min[2] + .5), XI.push(aI[3 * LI] / 255, aI[3 * LI + 1] / 255, aI[3 * LI + 2] / 255, 1))
             }
           }
-          TF(FF.schematicBlocks, Float32Array.from(EF), Float32Array.from(VF), VF.length / 4), FF.needsRender = !0
-        }(FF, zF, mF)
-      }), [zF, mF]), (0, EF.useEffect)((() => {
-        const FF = NL.current;
-        null !== FF && null !== FF.chunkGrid && (FF.chunkGrid.isVisible = qL, FF.needsRender = !0)
-      }), [qL, mF]), (0, EF.useEffect)((() => {
-        const FF = NL.current;
-        null !== FF && function(FF, LF, yF) {
+          bI(II.schematicBlocks, Float32Array.from(AI), Float32Array.from(XI), XI.length / 4), II.needsRender = !0
+        }(II, VI, QI)
+      }), [VI, QI]), (0, AI.useEffect)((() => {
+        const II = uL.current;
+        null !== II && null !== II.chunkGrid && (II.chunkGrid.isVisible = mL, II.needsRender = !0)
+      }), [mL, QI]), (0, AI.useEffect)((() => {
+        const II = uL.current;
+        null !== II && function(II, LI, eI) {
           const {
-            camera: EF
-          } = FF;
-          EF.position.set(LF.position[0], LF.position[1], LF.position[2]), EF.rotation.set(LF.pitch, LF.heading, 0);
-          const VF = (DF + 1) * JF.g.qr * Math.sqrt(3);
-          EF.maxZ = Math.max(VF, Math.hypot(...ZL(LF.position, pL(VL({
+            camera: AI
+          } = II;
+          AI.position.set(LI.position[0], LI.position[1], LI.position[2]), AI.rotation.set(LI.pitch, LI.heading, 0);
+          const XI = (MI + 1) * vI.i.jy * Math.sqrt(3);
+          AI.maxZ = Math.max(XI, Math.hypot(...KL(LI.position, SL(XL({
             min: [0, 0, 0],
-            max: yF
-          }), -1))) + 2 * Math.hypot(...yF)), xF(FF), iF(FF), FF.needsRender = !0
-        }(FF, mL, nL)
-      }), [mL, nL]), (0, EF.useEffect)((() => {
-        const FF = NL.current;
-        null !== FF && (FF.targetOutline.isVisible = null !== zL, null !== zL && FF.targetOutline.position.set(zL.x - XL[0] + .5, zL.y - XL[1] + .5, zL.z - XL[2] + .5), FF.needsRender = !0)
-      }), [zL, XL]);
-      return (0, qF.jsxs)("div", {
+            max: eI
+          }), -1))) + 2 * Math.hypot(...eI)), PI(II), kI(II), II.needsRender = !0
+        }(II, QL, DL)
+      }), [QL, DL]), (0, AI.useEffect)((() => {
+        const II = uL.current;
+        null !== II && (II.targetOutline.isVisible = null !== VL, null !== VL && II.targetOutline.position.set(VL.x - FL[0] + .5, VL.y - FL[1] + .5, VL.z - FL[2] + .5), II.needsRender = !0)
+      }), [VL, FL]);
+      return (0, mI.jsxs)("div", {
         className: "StudioHeatmapMap StudioHeatmap3D",
-        ref: uL,
-        children: [(0, qF.jsx)("canvas", {
+        ref: fL,
+        children: [(0, mI.jsx)("canvas", {
           className: "StudioHeatmapMapCanvas",
-          ref: HL,
+          ref: GL,
           style: {
-            width: `${rL.width}px`,
-            height: `${rL.height}px`
+            width: `${yL.width}px`,
+            height: `${yL.height}px`
           },
           tabIndex: 0,
-          "aria-label": jF("3D heatmap"),
+          "aria-label": tI("3D heatmap"),
           onClick: () => {
-            const FF = HL.current;
-            if (null === FF) return;
-            if (FF.focus({
+            const II = GL.current;
+            if (null === II) return;
+            if (II.focus({
                 preventScroll: !0
-              }), JL || !eL) return;
-            const LF = FF.requestPointerLock();
-            LF instanceof Promise ? LF.catch((FF => {
-              FF instanceof DOMException && ("WrongDocumentError" === FF.name || "NotSupportedError" === FF.name) && bL(!1)
-            })) : vL.current = !0
+              }), vL || !JL) return;
+            const LI = II.requestPointerLock();
+            LI instanceof Promise ? LI.catch((II => {
+              II instanceof DOMException && ("WrongDocumentError" === II.name || "NotSupportedError" === II.name) && BL(!1)
+            })) : hL.current = !0
           },
-          ...BL,
-          onKeyDown: FF => {
-            if (wL && tF.has(FF.code)) return FF.preventDefault(), void(() => {
-              const FF = HL.current;
-              null !== FF && document.pointerLockElement === FF ? (0, aF.c)() : null === FF || void 0 === FF || FF.blur()
+          ...EL,
+          onKeyDown: II => {
+            if (dL && WI.has(II.code)) return II.preventDefault(), void(() => {
+              const II = GL.current;
+              null !== II && document.pointerLockElement === II ? (0, CI.d)() : null === II || void 0 === II || II.blur()
             })();
-            const LF = XF[FF.code];
-            return wL && void 0 !== LF ? (FF.preventDefault(), void oF(LF)) : wL && (0, wF.d)("replayPlayPause", FF.code) && !(0, wF.d)("Zoom", FF.code) ? (FF.preventDefault(), void(FF.repeat || SF())) : wL && FF.code === kF ? (FF.preventDefault(), void sF()) : wL && FF.code === KF ? (FF.preventDefault(), void tL(null)) : wL && FF.code === WF ? (FF.preventDefault(), void gL((FF => !FF))) : void BL.onKeyDown(FF)
+            const LI = FI[II.code];
+            return dL && void 0 !== LI ? (II.preventDefault(), void xI(LI)) : dL && (0, dI.e)("replayPlayPause", II.code) && !(0, dI.e)("Zoom", II.code) ? (II.preventDefault(), void(II.repeat || rI())) : dL && II.code === lI ? (II.preventDefault(), void YI()) : dL && II.code === ZI ? (II.preventDefault(), void WL(null)) : dL && II.code === NI ? (II.preventDefault(), void UL((II => !II))) : void EL.onKeyDown(II)
           },
           onFocus: () => {
-            ML(!0)
+            zL(!0)
           },
           onBlur: () => {
-            ML(!1), BL.onBlur()
+            zL(!1), EL.onBlur()
           }
-        }), AL && (0, qF.jsx)("div", {
+        }), TL && (0, mI.jsx)("div", {
           className: "StudioHeatmap3DUnavailable SmallTextLight",
-          children: jF("3D view isn't available in this browser.")
-        }), wL && (0, qF.jsx)("div", {
+          children: tI("3D view isn't available in this browser.")
+        }), dL && (0, mI.jsx)("div", {
           className: "StudioHeatmap3DCrosshair"
-        }), (0, qF.jsx)("div", {
+        }), (0, mI.jsx)("div", {
           className: "StudioHeatmap3DCoordinates SmallTextLight",
-          children: mL.position.map(((FF, LF) => (FF + XL[LF]).toFixed(2))).join(" ")
-        }), qL && (0, qF.jsx)(YF, {
-          heading: mL.heading,
-          pitch: mL.pitch,
-          onViewFrom: FF => {
-            const LF = pL(FF, -1),
-              yF = 0 === LF[1] ? {
-                heading: Math.atan2(LF[0], LF[2]),
+          children: QL.position.map(((II, LI) => (II + FL[LI]).toFixed(2))).join(" ")
+        }), mL && (0, mI.jsx)(gI, {
+          heading: QL.heading,
+          pitch: QL.pitch,
+          onViewFrom: II => {
+            const LI = SL(II, -1),
+              eI = 0 === LI[1] ? {
+                heading: Math.atan2(LI[0], LI[2]),
                 pitch: 0
               } : {
-                heading: mL.heading,
-                pitch: LF[1] < 0 ? cF : -cF
+                heading: QL.heading,
+                pitch: LI[1] < 0 ? jI : -jI
               };
-            tL(yL(KL, WL, DL, yF))
+            WL(eL(ZL, NL, ML, eI))
           },
-          onTurn: (FF, LF) => {
-            tL((yF => function(FF, LF, yF, EF) {
-              return EL(FF, LF, {
-                heading: FF.heading + yF * lF,
-                pitch: Math.max(-cF, Math.min(cF, FF.pitch + EF * lF))
+          onTurn: (II, LI) => {
+            WL((eI => function(II, LI, eI, AI) {
+              return AL(II, LI, {
+                heading: II.heading + eI * RI,
+                pitch: Math.max(-jI, Math.min(jI, II.pitch + AI * RI))
               })
-            }(null !== yF && void 0 !== yF ? yF : hL.current.fittedView, VL(KL), FF, LF)))
+            }(null !== eI && void 0 !== eI ? eI : iL.current.fittedView, XL(ZL), II, LI)))
           },
           onFlip: () => {
-            tL((FF => function(FF, LF) {
-              return EL(FF, LF, {
-                heading: FF.heading + Math.PI,
-                pitch: -FF.pitch
+            WL((II => function(II, LI) {
+              return AL(II, LI, {
+                heading: II.heading + Math.PI,
+                pitch: -II.pitch
               })
-            }(null !== FF && void 0 !== FF ? FF : hL.current.fittedView, VL(KL))))
+            }(null !== II && void 0 !== II ? II : iL.current.fittedView, XL(ZL))))
           }
-        }), null !== zL && (0, qF.jsx)("div", {
+        }), null !== VL && (0, mI.jsx)("div", {
           className: "StudioHeatmapMapReadout SmallTextLight",
-          children: null === OF ? jF("studio:heatmapBlockReadout", {
-            x: zL.x,
-            y: zL.y,
-            z: zL.z,
-            count: (0, CF.C)(zL.value)
-          }) : OF(zL.x, zL.y, zL.z, zL.value)
-        }), (0, qF.jsxs)("div", {
+          children: null === qI ? tI("studio:heatmapBlockReadout", {
+            x: VL.x,
+            y: VL.y,
+            z: VL.z,
+            count: (0, HI.D)(VL.value)
+          }) : qI(VL.x, VL.y, VL.z, VL.value)
+        }), (0, mI.jsxs)("div", {
           className: "StudioHeatmapMapControls",
-          children: [BF, (0, qF.jsx)(vF.R, {
-            active: null === fL,
+          children: [EI, (0, mI.jsx)(hI.W, {
+            active: null === sL,
             onClick: () => {
-              tL(null)
+              WL(null)
             },
-            children: (0, qF.jsx)(QF.b, {
+            children: (0, mI.jsx)(pI.d, {
               name: "eye"
             })
           })]
@@ -447,330 +447,330 @@ export const modules = {
       })
     }
 
-    function YF(FF) {
+    function gI(II) {
       let {
-        heading: LF,
-        pitch: yF,
-        onViewFrom: VF,
-        onTurn: UF,
-        onFlip: ZF
-      } = FF;
+        heading: LI,
+        pitch: eI,
+        onViewFrom: XI,
+        onTurn: aI,
+        onFlip: KI
+      } = II;
       const {
-        t: pF
-      } = (0, GF.H)(), uF = (0, EF.useRef)(null), HF = FL({
-        heading: LF,
-        pitch: yF
-      }), NF = LL(LF), rF = HL(HF, NF), AF = oF + sF + 2, CF = BF.flatMap((FF => [1, -1].map((LF => {
-        const yF = pL(FF.direction, LF);
+        t: SI
+      } = (0, cI.C)(), fI = (0, AI.useRef)(null), GI = IL({
+        heading: LI,
+        pitch: eI
+      }), uI = LL(LI), yI = GL(GI, uI), TI = xI + YI + 2, HI = EI.flatMap((II => [1, -1].map((LI => {
+        const eI = SL(II.direction, LI);
         return {
-          ...FF,
-          sign: LF,
-          direction: yF,
-          endX: AF + uL(yF, NF) * oF,
-          endY: AF - uL(yF, rF) * oF,
-          depth: uL(yF, HF)
+          ...II,
+          sign: LI,
+          direction: eI,
+          endX: TI + fL(eI, uI) * xI,
+          endY: TI - fL(eI, yI) * xI,
+          depth: fL(eI, GI)
         }
-      })))).sort(((FF, LF) => LF.depth - FF.depth));
-      return (0, qF.jsxs)("svg", {
+      })))).sort(((II, LI) => LI.depth - II.depth));
+      return (0, mI.jsxs)("svg", {
         className: "StudioHeatmap3DGizmo",
-        width: 2 * AF,
-        height: 2 * AF,
+        width: 2 * TI,
+        height: 2 * TI,
         "aria-hidden": !0,
-        onPointerDown: FF => {
-          var LF, yF;
-          FF.currentTarget.setPointerCapture(FF.pointerId);
-          const EF = FF.target,
-            VF = EF.getAttribute("data-end");
-          uF.current = {
-            pointerId: FF.pointerId,
-            x: FF.clientX,
-            y: FF.clientY,
+        onPointerDown: II => {
+          var LI, eI;
+          II.currentTarget.setPointerCapture(II.pointerId);
+          const AI = II.target,
+            XI = AI.getAttribute("data-end");
+          fI.current = {
+            pointerId: II.pointerId,
+            x: II.clientX,
+            y: II.clientY,
             travel: 0,
-            side: null === VF ? null : null !== (LF = null === (yF = CF[Number(VF)]) || void 0 === yF ? void 0 : yF.direction) && void 0 !== LF ? LF : null,
-            isOnMiddle: EF.hasAttribute("data-middle")
+            side: null === XI ? null : null !== (LI = null === (eI = HI[Number(XI)]) || void 0 === eI ? void 0 : eI.direction) && void 0 !== LI ? LI : null,
+            isOnMiddle: AI.hasAttribute("data-middle")
           }
         },
-        onPointerMove: FF => {
-          const LF = uF.current;
-          if (null === LF || LF.pointerId !== FF.pointerId) return;
-          const yF = FF.clientX - LF.x,
-            EF = FF.clientY - LF.y;
-          LF.x = FF.clientX, LF.y = FF.clientY, LF.travel += Math.abs(yF) + Math.abs(EF), LF.travel >= OF && UF(yF, EF)
+        onPointerMove: II => {
+          const LI = fI.current;
+          if (null === LI || LI.pointerId !== II.pointerId) return;
+          const eI = II.clientX - LI.x,
+            AI = II.clientY - LI.y;
+          LI.x = II.clientX, LI.y = II.clientY, LI.travel += Math.abs(eI) + Math.abs(AI), LI.travel >= qI && aI(eI, AI)
         },
-        onPointerUp: FF => {
-          const LF = uF.current;
-          uF.current = null, null === LF || LF.pointerId !== FF.pointerId || LF.travel >= OF || (null !== LF.side ? VF(LF.side) : LF.isOnMiddle && ZF())
+        onPointerUp: II => {
+          const LI = fI.current;
+          fI.current = null, null === LI || LI.pointerId !== II.pointerId || LI.travel >= qI || (null !== LI.side ? XI(LI.side) : LI.isOnMiddle && KI())
         },
         onPointerCancel: () => {
-          uF.current = null
+          fI.current = null
         },
-        children: [CF.map(((FF, LF) => {
-          const yF = FF.sign > 0;
-          return (0, qF.jsxs)("g", {
-            children: [(0, qF.jsx)("line", {
-              x1: AF,
-              y1: AF,
-              x2: FF.endX,
-              y2: FF.endY,
-              stroke: FF.colour,
-              strokeOpacity: yF ? 1 : .5,
+        children: [HI.map(((II, LI) => {
+          const eI = II.sign > 0;
+          return (0, mI.jsxs)("g", {
+            children: [(0, mI.jsx)("line", {
+              x1: TI,
+              y1: TI,
+              x2: II.endX,
+              y2: II.endY,
+              stroke: II.colour,
+              strokeOpacity: eI ? 1 : .5,
               strokeWidth: 2,
               strokeLinecap: "round"
-            }), (0, qF.jsx)("circle", {
+            }), (0, mI.jsx)("circle", {
               className: "StudioHeatmap3DGizmoEnd",
-              "data-end": LF,
-              cx: FF.endX,
-              cy: FF.endY,
-              r: yF ? sF : sF - 1,
-              fill: FF.colour,
-              fillOpacity: yF ? 1 : .3,
-              stroke: FF.colour,
-              strokeWidth: yF ? 0 : 1.5,
-              children: (0, qF.jsx)("title", {
-                children: `${pF("View from")} ${yF?"+":"\u2212"}${FF.name}`
+              "data-end": LI,
+              cx: II.endX,
+              cy: II.endY,
+              r: eI ? YI : YI - 1,
+              fill: II.colour,
+              fillOpacity: eI ? 1 : .3,
+              stroke: II.colour,
+              strokeWidth: eI ? 0 : 1.5,
+              children: (0, mI.jsx)("title", {
+                children: `${SI("View from")} ${eI?"+":"\u2212"}${II.name}`
               })
-            }), yF && (0, qF.jsx)("text", {
+            }), eI && (0, mI.jsx)("text", {
               pointerEvents: "none",
-              x: FF.endX,
-              y: FF.endY,
+              x: II.endX,
+              y: II.endY,
               fill: "#151515",
               fontSize: 9,
               fontWeight: "bold",
               textAnchor: "middle",
               dominantBaseline: "central",
-              children: FF.name
+              children: II.name
             })]
-          }, `${yF?"+":"-"}${FF.name}`)
-        })), (0, qF.jsx)("circle", {
+          }, `${eI?"+":"-"}${II.name}`)
+        })), (0, mI.jsx)("circle", {
           className: "StudioHeatmap3DGizmoEnd",
           "data-middle": !0,
-          cx: AF,
-          cy: AF,
-          r: SF,
+          cx: TI,
+          cy: TI,
+          r: rI,
           fill: "#d0d0d0",
           fillOpacity: .85,
-          children: (0, qF.jsx)("title", {
-            children: pF("View from the opposite side")
+          children: (0, mI.jsx)("title", {
+            children: SI("View from the opposite side")
           })
         })]
       })
     }
 
-    function xF(FF) {
-      var LF, yF, EF;
+    function PI(II) {
+      var LI, eI, AI;
       const {
-        chunkGridOrigin: VF,
-        camera: UF
-      } = FF;
-      if (null === VF) return;
-      const ZF = [UF.position.x, UF.position.y, UF.position.z],
-        pF = [0, 2].map((FF => Math.floor((ZF[FF] + VF[FF]) / JF.g.qr))),
-        uF = FF.chunkGridCentre;
-      if (null !== uF && uF.every(((FF, LF) => FF === pF[LF]))) return;
-      const rF = null === (LF = null === (yF = FF.chunkGrid) || void 0 === yF ? void 0 : yF.isVisible) || void 0 === LF || LF;
-      null === (EF = FF.chunkGrid) || void 0 === EF || EF.dispose();
-      const [CF, GF] = [0, 2].map(((FF, LF) => {
-        const yF = [];
-        for (let EF = pF[LF] - DF; EF <= pF[LF] + DF + 1; EF++) yF.push(EF * JF.g.qr - VF[FF]);
-        return yF
-      })), eF = -VF[1], bF = [];
-      for (const HF of GF) bF.push([new NF.c(CF[0], eF, HF), new NF.c(CF[CF.length - 1], eF, HF)]);
-      for (const HF of CF) bF.push([new NF.c(HF, eF, GF[0]), new NF.c(HF, eF, GF[GF.length - 1])]);
-      const vF = (0, AF.b)("Heatmap3DChunkGrid", {
-        lines: bF
-      }, FF.OF);
-      vF.color = new HF.d(.45, .6, .78), vF.uB = !1, vF.isVisible = rF, FF.chunkGrid = vF, FF.chunkGridCentre = pF, FF.needsRender = !0
+        chunkGridOrigin: XI,
+        camera: aI
+      } = II;
+      if (null === XI) return;
+      const KI = [aI.position.x, aI.position.y, aI.position.z],
+        SI = [0, 2].map((II => Math.floor((KI[II] + XI[II]) / vI.i.jy))),
+        fI = II.chunkGridCentre;
+      if (null !== fI && fI.every(((II, LI) => II === SI[LI]))) return;
+      const yI = null === (LI = null === (eI = II.chunkGrid) || void 0 === eI ? void 0 : eI.isVisible) || void 0 === LI || LI;
+      null === (AI = II.chunkGrid) || void 0 === AI || AI.dispose();
+      const [HI, cI] = [0, 2].map(((II, LI) => {
+        const eI = [];
+        for (let AI = SI[LI] - MI; AI <= SI[LI] + MI + 1; AI++) eI.push(AI * vI.i.jy - XI[II]);
+        return eI
+      })), JI = -XI[1], BI = [];
+      for (const GI of cI) BI.push([new uI.c(HI[0], JI, GI), new uI.c(HI[HI.length - 1], JI, GI)]);
+      for (const GI of HI) BI.push([new uI.c(GI, JI, cI[0]), new uI.c(GI, JI, cI[cI.length - 1])]);
+      const hI = (0, TI.d)("Heatmap3DChunkGrid", {
+        lines: BI
+      }, II.IS);
+      hI.color = new GI.e(.45, .6, .78), hI.VZ = !1, hI.isVisible = yI, II.chunkGrid = hI, II.chunkGridCentre = SI, II.needsRender = !0
     }
 
-    function TF(FF, LF, yF, EF) {
-      FF.qB("matrix", function(FF, LF) {
-        const yF = new Float32Array(16 * LF);
-        for (let EF = 0; EF < LF; EF++) {
-          const LF = 16 * EF;
-          yF[LF] = 1, yF[LF + 5] = 1, yF[LF + 10] = 1, yF[LF + 12] = FF[3 * EF], yF[LF + 13] = FF[3 * EF + 1], yF[LF + 14] = FF[3 * EF + 2], yF[LF + 15] = 1
+    function bI(II, LI, eI, AI) {
+      II.cV("matrix", function(II, LI) {
+        const eI = new Float32Array(16 * LI);
+        for (let AI = 0; AI < LI; AI++) {
+          const LI = 16 * AI;
+          eI[LI] = 1, eI[LI + 5] = 1, eI[LI + 10] = 1, eI[LI + 12] = II[3 * AI], eI[LI + 13] = II[3 * AI + 1], eI[LI + 14] = II[3 * AI + 2], eI[LI + 15] = 1
         }
-        return yF
-      }(LF, EF), 16, !0), FF.qB("color", yF, 4, !0), FF.isVisible = EF > 0
+        return eI
+      }(LI, AI), 16, !0), II.cV("color", eI, 4, !0), II.isVisible = AI > 0
     }
 
-    function iF(FF) {
+    function kI(II) {
       const {
-        camera: LF,
-        translucent: yF
-      } = FF, EF = [LF.position.x, LF.position.y, LF.position.z], VF = FF.translucentSortedFrom;
-      if (null !== VF && Math.hypot(EF[0] - VF[0], EF[1] - VF[1], EF[2] - VF[2]) < IF) return;
-      FF.translucentSortedFrom = EF;
-      const UF = new Float64Array(yF.count),
-        ZF = new Uint32Array(yF.count);
-      for (let HF = 0; HF < yF.count; HF++) {
-        const FF = yF.mD[3 * HF] - EF[0],
-          LF = yF.mD[3 * HF + 1] - EF[1],
-          VF = yF.mD[3 * HF + 2] - EF[2];
-        UF[HF] = FF * FF + LF * LF + VF * VF, ZF[HF] = HF
+        camera: LI,
+        translucent: eI
+      } = II, AI = [LI.position.x, LI.position.y, LI.position.z], XI = II.translucentSortedFrom;
+      if (null !== XI && Math.hypot(AI[0] - XI[0], AI[1] - XI[1], AI[2] - XI[2]) < OI) return;
+      II.translucentSortedFrom = AI;
+      const aI = new Float64Array(eI.count),
+        KI = new Uint32Array(eI.count);
+      for (let GI = 0; GI < eI.count; GI++) {
+        const II = eI.eD[3 * GI] - AI[0],
+          LI = eI.eD[3 * GI + 1] - AI[1],
+          XI = eI.eD[3 * GI + 2] - AI[2];
+        aI[GI] = II * II + LI * LI + XI * XI, KI[GI] = GI
       }
-      ZF.sort(((FF, LF) => UF[LF] - UF[FF]));
-      const pF = new Float32Array(3 * yF.count),
-        uF = new Float32Array(4 * yF.count);
-      ZF.forEach(((FF, LF) => {
-        pF.set(yF.mD.subarray(3 * FF, 3 * FF + 3), 3 * LF), uF.set(yF.colours.subarray(4 * FF, 4 * FF + 4), 4 * LF)
-      })), TF(FF.translucentCells, pF, uF, yF.count), FF.needsRender = !0
+      KI.sort(((II, LI) => aI[LI] - aI[II]));
+      const SI = new Float32Array(3 * eI.count),
+        fI = new Float32Array(4 * eI.count);
+      KI.forEach(((II, LI) => {
+        SI.set(eI.eD.subarray(3 * II, 3 * II + 3), 3 * LI), fI.set(eI.colours.subarray(4 * II, 4 * II + 4), 4 * LI)
+      })), bI(II.translucentCells, SI, fI, eI.count), II.needsRender = !0
     }
 
-    function dF(FF, LF) {
-      const yF = (yF, EF, VF) => new NF.c(0 === yF ? FF[0] : LF[0], 0 === EF ? FF[1] : LF[1], 0 === VF ? FF[2] : LF[2]),
-        EF = [];
-      for (const VF of [0, 1])
-        for (const FF of [0, 1]) EF.push([yF(0, VF, FF), yF(1, VF, FF)], [yF(VF, 0, FF), yF(VF, 1, FF)], [yF(VF, FF, 0), yF(VF, FF, 1)]);
-      return EF
+    function oI(II, LI) {
+      const eI = (eI, AI, XI) => new uI.c(0 === eI ? II[0] : LI[0], 0 === AI ? II[1] : LI[1], 0 === XI ? II[2] : LI[2]),
+        AI = [];
+      for (const XI of [0, 1])
+        for (const II of [0, 1]) AI.push([eI(0, XI, II), eI(1, XI, II)], [eI(XI, 0, II), eI(XI, 1, II)], [eI(XI, II, 0), eI(XI, II, 1)]);
+      return AI
     }
 
-    function FL(FF) {
-      return [Math.sin(FF.heading) * Math.cos(FF.pitch), -Math.sin(FF.pitch), Math.cos(FF.heading) * Math.cos(FF.pitch)]
+    function IL(II) {
+      return [Math.sin(II.heading) * Math.cos(II.pitch), -Math.sin(II.pitch), Math.cos(II.heading) * Math.cos(II.pitch)]
     }
 
-    function LL(FF) {
-      return [Math.cos(FF), 0, -Math.sin(FF)]
+    function LL(II) {
+      return [Math.cos(II), 0, -Math.sin(II)]
     }
 
-    function yL(FF, LF, yF) {
-      let EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
-        heading: mF,
-        pitch: hF
+    function eL(II, LI, eI) {
+      let AI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+        heading: QI,
+        pitch: iI
       };
-      const VF = [FF.max[0] - FF.min[0], FF.max[1] - FF.min[1], FF.max[2] - FF.min[2]],
-        UF = FL(EF),
-        ZF = LL(EF.heading),
-        pF = HL(UF, ZF),
-        uF = Math.tan(yF / 2),
-        HF = uF * LF;
-      let NF = 1;
-      for (const rF of [-VF[0] / 2, VF[0] / 2])
-        for (const FF of [-VF[1] / 2, VF[1] / 2])
-          for (const LF of [-VF[2] / 2, VF[2] / 2]) {
-            const yF = [rF, FF, LF],
-              EF = uL(yF, UF);
-            NF = Math.max(NF, Math.abs(uL(yF, ZF)) / HF - EF, Math.abs(uL(yF, pF)) / uF - EF)
+      const XI = [II.max[0] - II.min[0], II.max[1] - II.min[1], II.max[2] - II.min[2]],
+        aI = IL(AI),
+        KI = LL(AI.heading),
+        SI = GL(aI, KI),
+        fI = Math.tan(eI / 2),
+        GI = fI * LI;
+      let uI = 1;
+      for (const yI of [-XI[0] / 2, XI[0] / 2])
+        for (const II of [-XI[1] / 2, XI[1] / 2])
+          for (const LI of [-XI[2] / 2, XI[2] / 2]) {
+            const eI = [yI, II, LI],
+              AI = fL(eI, aI);
+            uI = Math.max(uI, Math.abs(fL(eI, KI)) / GI - AI, Math.abs(fL(eI, SI)) / fI - AI)
           }
       return {
-        position: ZL([FF.min[0] + VF[0] / 2, FF.min[1] + VF[1] / 2, FF.min[2] + VF[2] / 2], pL(UF, -NF * zF)),
-        heading: EF.heading,
-        pitch: EF.pitch
+        position: KL([II.min[0] + XI[0] / 2, II.min[1] + XI[1] / 2, II.min[2] + XI[2] / 2], SL(aI, -uI * VI)),
+        heading: AI.heading,
+        pitch: AI.pitch
       }
     }
 
-    function EL(FF, LF, yF) {
-      const EF = UL(FF),
-        VF = UL(yF),
-        UF = ZL(FF.position, pL(LF, -1)),
-        ZF = [0, 1, 2].reduce(((FF, LF) => ZL(FF, pL(VF[LF], uL(UF, EF[LF])))), [0, 0, 0]);
+    function AL(II, LI, eI) {
+      const AI = aL(II),
+        XI = aL(eI),
+        aI = KL(II.position, SL(LI, -1)),
+        KI = [0, 1, 2].reduce(((II, LI) => KL(II, SL(XI[LI], fL(aI, AI[LI])))), [0, 0, 0]);
       return {
-        position: ZL(LF, ZF),
-        heading: yF.heading,
-        pitch: yF.pitch
+        position: KL(LI, KI),
+        heading: eI.heading,
+        pitch: eI.pitch
       }
     }
 
-    function VL(FF) {
-      return pL(ZL(FF.min, FF.max), .5)
+    function XL(II) {
+      return SL(KL(II.min, II.max), .5)
     }
 
-    function UL(FF) {
-      const LF = FL(FF),
-        yF = LL(FF.heading);
-      return [LF, yF, HL(LF, yF)]
+    function aL(II) {
+      const LI = IL(II),
+        eI = LL(II.heading);
+      return [LI, eI, GL(LI, eI)]
     }
 
-    function ZL(FF, LF) {
-      return [FF[0] + LF[0], FF[1] + LF[1], FF[2] + LF[2]]
+    function KL(II, LI) {
+      return [II[0] + LI[0], II[1] + LI[1], II[2] + LI[2]]
     }
 
-    function pL(FF, LF) {
-      return [FF[0] * LF, FF[1] * LF, FF[2] * LF]
+    function SL(II, LI) {
+      return [II[0] * LI, II[1] * LI, II[2] * LI]
     }
 
-    function uL(FF, LF) {
-      return FF[0] * LF[0] + FF[1] * LF[1] + FF[2] * LF[2]
+    function fL(II, LI) {
+      return II[0] * LI[0] + II[1] * LI[1] + II[2] * LI[2]
     }
 
-    function HL(FF, LF) {
-      return [FF[1] * LF[2] - FF[2] * LF[1], FF[2] * LF[0] - FF[0] * LF[2], FF[0] * LF[1] - FF[1] * LF[0]]
-    }
-  },
-  42484: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => EF,
-      f: () => VF,
-      i: () => AF,
-      k: () => rF,
-      l: () => pF,
-      n: () => JF,
-      p: () => GF,
-      q: () => HF,
-      t: () => uF,
-      u: () => NF
-    });
-    const EF = Math.PI / 2 - .001,
-      VF = .0066 * Math.PI / 180,
-      UF = 2 * Math.PI,
-      ZF = 1e-9;
-
-    function pF(FF, LF) {
-      LF.heading = FF.heading, LF.pitch = FF.pitch
-    }
-
-    function uF(FF, LF) {
-      const yF = LF - FF;
-      return yF - UF * Math.floor((yF + Math.PI) / UF)
-    }
-
-    function HF(FF) {
-      if (!Number.isFinite(FF)) return FF;
-      const LF = FF - UF * Math.floor(FF / UF);
-      return LF < UF ? LF : 0
-    }
-
-    function NF(FF, LF) {
-      return FF + uF(FF, LF)
-    }
-
-    function rF(FF) {
-      return Math.max(-EF, Math.min(EF, FF))
-    }
-
-    function AF(FF, LF, yF) {
-      const EF = Math.cos(LF);
-      return yF[0] = EF * Math.sin(FF), yF[1] = -Math.sin(LF), yF[2] = EF * Math.cos(FF), yF
-    }
-
-    function CF(FF, LF, yF, EF) {
-      const VF = Math.sqrt(FF * FF + yF * yF);
-      return VF < ZF && Math.abs(LF) < ZF || (VF >= ZF && (EF.heading = Math.atan2(FF, yF)), EF.pitch = rF(Math.atan2(-LF, VF) + 0)), EF
-    }
-
-    function JF(FF, LF) {
-      return CF(FF[0], FF[1], FF[2], LF)
-    }
-
-    function GF(FF, LF, yF) {
-      return CF(LF[0] - FF[0], LF[1] - FF[1], LF[2] - FF[2], yF)
+    function GL(II, LI) {
+      return [II[1] * LI[2] - II[2] * LI[1], II[2] * LI[0] - II[0] * LI[2], II[0] * LI[1] - II[1] * LI[0]]
     }
   },
-  43951: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => ZF
+  42406: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => AI,
+      f: () => XI,
+      i: () => TI,
+      l: () => yI,
+      o: () => SI,
+      r: () => vI,
+      t: () => cI,
+      v: () => GI,
+      x: () => fI,
+      y: () => uI
     });
-    var EF = yF(4195),
-      VF = yF(4200);
+    const AI = Math.PI / 2 - .001,
+      XI = .0066 * Math.PI / 180,
+      aI = 2 * Math.PI,
+      KI = 1e-9;
 
-    function UF() {
+    function SI(II, LI) {
+      LI.heading = II.heading, LI.pitch = II.pitch
+    }
+
+    function fI(II, LI) {
+      const eI = LI - II;
+      return eI - aI * Math.floor((eI + Math.PI) / aI)
+    }
+
+    function GI(II) {
+      if (!Number.isFinite(II)) return II;
+      const LI = II - aI * Math.floor(II / aI);
+      return LI < aI ? LI : 0
+    }
+
+    function uI(II, LI) {
+      return II + fI(II, LI)
+    }
+
+    function yI(II) {
+      return Math.max(-AI, Math.min(AI, II))
+    }
+
+    function TI(II, LI, eI) {
+      const AI = Math.cos(LI);
+      return eI[0] = AI * Math.sin(II), eI[1] = -Math.sin(LI), eI[2] = AI * Math.cos(II), eI
+    }
+
+    function HI(II, LI, eI, AI) {
+      const XI = Math.sqrt(II * II + eI * eI);
+      return XI < KI && Math.abs(LI) < KI || (XI >= KI && (AI.heading = Math.atan2(II, eI)), AI.pitch = yI(Math.atan2(-LI, XI) + 0)), AI
+    }
+
+    function vI(II, LI) {
+      return HI(II[0], II[1], II[2], LI)
+    }
+
+    function cI(II, LI, eI) {
+      return HI(LI[0] - II[0], LI[1] - II[1], LI[2] - II[2], eI)
+    }
+  },
+  43791: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI
+    });
+    var AI = eI(4100),
+      XI = eI(4102);
+
+    function aI() {
       document.pointerLockElement && document.exitPointerLock()
     }
 
-    function ZF() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : UF;
-      (0, VF.r)(EF.g.PointerLock, EF.j.Releasing, 0, 0, 0), FF()
+    function KI() {
+      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : aI;
+      (0, XI.i)(AI.g.PointerLock, AI.k.Releasing, 0, 0, 0), II()
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

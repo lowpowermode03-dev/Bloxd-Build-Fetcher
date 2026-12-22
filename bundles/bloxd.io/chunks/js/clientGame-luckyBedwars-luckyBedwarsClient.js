@@ -1,11 +1,11 @@
 export const id = 24;
 export const ids = [24];
 export const modules = {
-  65821: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
+  65948: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
       default: () => LL
     });
-    const EF = {
+    const AI = {
       trader: {
         name: "Lucky Trader",
         shopTab: "Lucky Blocks"
@@ -15,279 +15,279 @@ export const modules = {
         shopTab: "Team Upgrades"
       }
     };
-    var VF = yF(70),
-      UF = yF(65324),
-      ZF = yF(439);
-    const pF = ["Basic", "Rare", "Super"];
+    var XI = eI(73),
+      aI = eI(65422),
+      KI = eI(441);
+    const SI = ["Basic", "Rare", "Super"];
 
-    function uF(FF, LF) {
-      return `${"Basic"===LF?"":`${LF} `}${"Simple"===FF?"":`${FF} `}Lucky Block`
+    function fI(II, LI) {
+      return `${"Basic"===LI?"":`${LI} `}${"Simple"===II?"":`${II} `}Lucky Block`
     }
-    const HF = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((FF => pF.map((LF => [uF(FF, LF), {
-      category: FF,
-      rarity: LF
+    const GI = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((II => SI.map((LI => [fI(II, LI), {
+      category: II,
+      rarity: LI
     }])))));
-    HF.keys();
+    GI.keys();
 
-    function NF(FF) {
-      return HF.get(FF)
+    function uI(II) {
+      return GI.get(II)
     }
-    const rF = "Obsidian",
-      AF = ["Cobweb"],
-      CF = [...["Red", "Blue", "Green", "Yellow"].map((FF => `${(0,ZF.G)(FF)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", rF, ...AF];
+    const yI = "Obsidian",
+      TI = ["Cobweb"],
+      HI = [...["Red", "Blue", "Green", "Yellow"].map((II => `${(0,KI.J)(II)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", yI, ...TI];
 
-    function JF(FF) {
-      return CF.includes(FF)
+    function vI(II) {
+      return HI.includes(II)
     }
-    var GF = yF(698);
+    var cI = eI(725);
 
-    function eF(FF, LF) {
-      const yF = NF(FF);
-      if (yF) {
-        const FF = NF(LF);
-        if (!FF) return;
-        const EF = pF.length - 1 - pF.indexOf(FF.rarity);
-        return (FF.category === yF.category ? 0 : 1) * pF.length + EF
+    function JI(II, LI) {
+      const eI = uI(II);
+      if (eI) {
+        const II = uI(LI);
+        if (!II) return;
+        const AI = SI.length - 1 - SI.indexOf(II.rarity);
+        return (II.category === eI.category ? 0 : 1) * SI.length + AI
       }
-      if (!JF(FF)) return;
-      if (LF === FF) return 0;
-      const EF = FF => JF(FF) && !AF.includes(FF) && FF !== rF;
-      return EF(FF) && EF(LF) ? 1 : void 0
+      if (!vI(II)) return;
+      if (LI === II) return 0;
+      const AI = II => vI(II) && !TI.includes(II) && II !== yI;
+      return AI(II) && AI(LI) ? 1 : void 0
     }
-    const bF = [...Array.from({
-      length: GF.r - GF.n
-    }, ((FF, LF) => GF.n + LF)), ...Array.from({
-      length: GF.n
-    }, ((FF, LF) => LF))];
-    class vF {
-      constructor(FF) {
-        this.inventory = FF, this.pending = new Map
+    const BI = [...Array.from({
+      length: cI.o - cI.k
+    }, ((II, LI) => cI.k + LI)), ...Array.from({
+      length: cI.k
+    }, ((II, LI) => LI))];
+    class hI {
+      constructor(II) {
+        this.inventory = II, this.pending = new Map
       }
-      onPlace(FF) {
-        var LF;
-        const yF = this.inventory.selectedSlot(),
-          EF = this.inventory.itemAt(yF);
-        (null === EF || void 0 === EF ? void 0 : EF.name) === FF && (null !== (LF = EF.amount) && void 0 !== LF ? LF : 1) <= 1 && QF(FF) && this.pending.set(yF, FF)
+      onPlace(II) {
+        var LI;
+        const eI = this.inventory.selectedSlot(),
+          AI = this.inventory.itemAt(eI);
+        (null === AI || void 0 === AI ? void 0 : AI.name) === II && (null !== (LI = AI.amount) && void 0 !== LI ? LI : 1) <= 1 && pI(II) && this.pending.set(eI, II)
       }
-      onDrop(FF, LF) {
-        LF < GF.n && null === this.inventory.itemAt(LF) && QF(FF) && this.refill(LF, FF)
+      onDrop(II, LI) {
+        LI < cI.k && null === this.inventory.itemAt(LI) && pI(II) && this.refill(LI, II)
       }
-      Kr() {
-        const FF = [...this.pending];
+      gy() {
+        const II = [...this.pending];
         this.pending.clear();
-        for (const [LF, yF] of FF) null === this.inventory.itemAt(LF) && this.refill(LF, yF)
+        for (const [LI, eI] of II) null === this.inventory.itemAt(LI) && this.refill(LI, eI)
       }
-      refill(FF, LF) {
-        const yF = function(FF, LF, yF, EF) {
-          let VF, UF = 1 / 0;
-          for (const ZF of bF) {
-            if (ZF === LF) continue;
-            const pF = EF(ZF);
-            if (!pF || ZF < GF.n && LF !== yF) continue;
-            const uF = eF(FF, pF.name);
-            void 0 !== uF && uF < UF && (VF = ZF, UF = uF)
+      refill(II, LI) {
+        const eI = function(II, LI, eI, AI) {
+          let XI, aI = 1 / 0;
+          for (const KI of BI) {
+            if (KI === LI) continue;
+            const SI = AI(KI);
+            if (!SI || KI < cI.k && LI !== eI) continue;
+            const fI = JI(II, SI.name);
+            void 0 !== fI && fI < aI && (XI = KI, aI = fI)
           }
-          return VF
-        }(LF, FF, this.inventory.selectedSlot(), this.inventory.itemAt);
-        void 0 !== yF && this.inventory.swap(FF, yF)
+          return XI
+        }(LI, II, this.inventory.selectedSlot(), this.inventory.itemAt);
+        void 0 !== eI && this.inventory.swap(II, eI)
       }
     }
 
-    function QF(FF) {
-      return !!NF(FF) || JF(FF)
+    function pI(II) {
+      return !!uI(II) || vI(II)
     }
-    var MF = yF(65333),
-      wF = yF(87),
-      aF = yF(1302),
-      RF = yF.n(aF);
-    const qF = "Lucky Clover",
-      gF = {
+    var zI = eI(65427),
+      dI = eI(97),
+      CI = eI(1309),
+      wI = eI.n(CI);
+    const mI = "Lucky Clover",
+      UI = {
         Basic: [35, 45],
         Rare: [100, 130],
         Super: [250, 330]
       };
 
-    function fF(FF) {
-      return gF[FF][0]
+    function sI(II) {
+      return UI[II][0]
     }
 
-    function tF(FF) {
-      return pF.filter((LF => FF >= fF(LF)))
+    function WI(II) {
+      return SI.filter((LI => II >= sI(LI)))
     }
-    var XF = yF(430),
-      kF = yF(4224),
-      PF = yF(1309),
-      nF = yF(1325),
-      IF = yF(5369),
-      DF = yF(2783),
-      WF = yF(42453),
-      KF = yF(1824);
-    var cF = yF(4492),
-      mF = yF(1343);
-    const hF = {
-      Basic: ZF.u.whiteUiText,
-      Rare: ZF.u.goldUiText,
-      Super: ZF.u.cyanUiText
+    var FI = eI(435),
+      lI = eI(4126),
+      nI = eI(1315),
+      DI = eI(1326),
+      OI = eI(5250),
+      MI = eI(2706),
+      NI = eI(42380),
+      ZI = eI(1771);
+    var jI = eI(4409),
+      QI = eI(1336);
+    const iI = {
+      Basic: KI.x.whiteUiText,
+      Rare: KI.x.goldUiText,
+      Super: KI.x.cyanUiText
     };
-    let zF = 1;
+    let VI = 1;
 
-    function BF() {
-      const FF = (0, kF.j)("currencyAmounts"),
-        LF = null === FF || void 0 === FF ? void 0 : FF.Clovers;
-      return !LF || LF.hidden ? null : (0, mF.jsx)(WF.f, {
-        children: (0, mF.jsx)(oF, {
-          amount: LF.amount
+    function EI() {
+      const II = (0, lI.j)("currencyAmounts"),
+        LI = null === II || void 0 === II ? void 0 : II.Clovers;
+      return !LI || LI.hidden ? null : (0, QI.jsx)(NI.h, {
+        children: (0, QI.jsx)(xI, {
+          amount: LI.amount
         })
       })
     }
 
-    function oF(FF) {
-      var LF, yF, EF;
+    function xI(II) {
+      var LI, eI, AI;
       let {
-        amount: UF
-      } = FF;
-      const uF = (0, PF.l)(),
-        HF = (0, IF.c)(),
-        [NF, rF] = (0, VF.useState)(UF),
-        [AF, CF] = (0, VF.useState)(null),
-        [JF, GF] = (0, VF.useState)(0),
-        [eF, bF] = (0, VF.useState)([]),
-        vF = (0, VF.useRef)(UF),
-        QF = (0, VF.useRef)(!1),
-        MF = (0, VF.useRef)(null),
-        aF = (0, nF.j)(uF, XF.m.SHOP);
-      (0, VF.useEffect)((() => {
-        const FF = vF.current;
-        if (vF.current = UF, UF <= FF || aF) return void rF(UF);
-        const LF = HF || eF.length > 0 || (0, cF.b)() ? 0 : (yF = UF - FF, EF = !QF.current, yF <= 0 || !EF && yF < 40 ? 0 : Math.min(4, Math.ceil(yF / 30)));
-        var yF, EF;
-        if (QF.current = !0, tF(UF).length > tF(FF).length && GF(zF++), LF > 0) {
-          const FF = [];
-          for (let yF = 0; yF < LF; yF++) FF.push({
-            id: zF++,
+        amount: aI
+      } = II;
+      const fI = (0, nI.l)(),
+        GI = (0, OI.c)(),
+        [uI, yI] = (0, XI.useState)(aI),
+        [TI, HI] = (0, XI.useState)(null),
+        [vI, cI] = (0, XI.useState)(0),
+        [JI, BI] = (0, XI.useState)([]),
+        hI = (0, XI.useRef)(aI),
+        pI = (0, XI.useRef)(!1),
+        zI = (0, XI.useRef)(null),
+        CI = (0, DI.i)(fI, FI.r.SHOP);
+      (0, XI.useEffect)((() => {
+        const II = hI.current;
+        if (hI.current = aI, aI <= II || CI) return void yI(aI);
+        const LI = GI || JI.length > 0 || (0, jI.e)() ? 0 : (eI = aI - II, AI = !pI.current, eI <= 0 || !AI && eI < 40 ? 0 : Math.min(4, Math.ceil(eI / 30)));
+        var eI, AI;
+        if (pI.current = !0, WI(aI).length > WI(II).length && cI(VI++), LI > 0) {
+          const II = [];
+          for (let eI = 0; eI < LI; eI++) II.push({
+            id: VI++,
             x: window.innerWidth / 2 + 60 * (Math.random() - .5),
             y: .58 * window.innerHeight + 30 * (Math.random() - .5),
-            delayMs: 70 * yF
+            delayMs: 70 * eI
           });
-          bF((LF => [...LF, ...FF]))
+          BI((LI => [...LI, ...II]))
         }
-        const VF = LF > 0 ? 600 : 0;
-        CF({
-          id: zF++,
-          delayMs: VF
+        const XI = LI > 0 ? 600 : 0;
+        HI({
+          id: VI++,
+          delayMs: XI
         });
-        const pF = performance.now() + VF;
-        let uF = 0;
-        const NF = LF => {
-          const yF = ZF.b.clamp((LF - pF) / 600, 0, 1);
-          rF(Math.round(FF + (UF - FF) * yF)), yF < 1 && (uF = requestAnimationFrame(NF))
+        const SI = performance.now() + XI;
+        let fI = 0;
+        const uI = LI => {
+          const eI = KI.d.clamp((LI - SI) / 600, 0, 1);
+          yI(Math.round(II + (aI - II) * eI)), eI < 1 && (fI = requestAnimationFrame(uI))
         };
-        return uF = requestAnimationFrame(NF), () => {
-          cancelAnimationFrame(uF)
+        return fI = requestAnimationFrame(uI), () => {
+          cancelAnimationFrame(fI)
         }
-      }), [UF, aF]);
-      const gF = function(FF) {
-          var LF;
-          const yF = null !== (LF = pF.find((LF => FF < fF(LF)))) && void 0 !== LF ? LF : "Super";
+      }), [aI, CI]);
+      const UI = function(II) {
+          var LI;
+          const eI = null !== (LI = SI.find((LI => II < sI(LI)))) && void 0 !== LI ? LI : "Super";
           return {
-            rarity: yF,
-            progress: ZF.b.clamp(FF / fF(yF), 0, 1)
+            rarity: eI,
+            progress: KI.d.clamp(II / sI(eI), 0, 1)
           }
-        }(NF),
-        kF = tF(NF).at(-1);
-      return (0, mF.jsxs)(mF.Fragment, {
-        children: [(0, mF.jsx)("div", {
+        }(uI),
+        lI = WI(uI).at(-1);
+      return (0, QI.jsxs)(QI.Fragment, {
+        children: [(0, QI.jsx)("div", {
           className: "LuckyCloverWalletAnchor",
-          children: (0, mF.jsxs)("div", {
-            className: RF()("LuckyCloverWallet", {
-              Capped: kF && "Basic" !== kF
+          children: (0, QI.jsxs)("div", {
+            className: wI()("LuckyCloverWallet", {
+              Capped: lI && "Basic" !== lI
             }),
-            style: kF && {
-              "--luckyTierColour": hF[kF]
+            style: lI && {
+              "--luckyTierColour": iI[lI]
             },
-            children: [(0, mF.jsx)("div", {
+            children: [(0, QI.jsx)("div", {
               className: "LuckyCloverWalletFill",
               style: {
-                transform: `scaleX(${gF.progress})`
+                transform: `scaleX(${UI.progress})`
               }
-            }), JF > 0 && (0, mF.jsx)("div", {
+            }), vI > 0 && (0, QI.jsx)("div", {
               className: "LuckyCloverWalletReached",
               style: {
-                animationDelay: `${null!==(LF=null===AF||void 0===AF?void 0:AF.delayMs)&&void 0!==LF?LF:0}ms`
+                animationDelay: `${null!==(LI=null===TI||void 0===TI?void 0:TI.delayMs)&&void 0!==LI?LI:0}ms`
               }
-            }, JF), (0, mF.jsx)("div", {
-              ref: MF,
-              className: RF()("LuckyCloverWalletIcon", AF && "Bounce"),
+            }, vI), (0, QI.jsx)("div", {
+              ref: zI,
+              className: wI()("LuckyCloverWalletIcon", TI && "Bounce"),
               style: {
-                animationDelay: `${null!==(EF=null===AF||void 0===AF?void 0:AF.delayMs)&&void 0!==EF?EF:0}ms`
+                animationDelay: `${null!==(AI=null===TI||void 0===TI?void 0:TI.delayMs)&&void 0!==AI?AI:0}ms`
               },
-              children: (0, mF.jsx)(DF.d, {
-                itemName: qF,
+              children: (0, QI.jsx)(MI.b, {
+                itemName: mI,
                 amount: 0
               })
-            }, null !== (yF = null === AF || void 0 === AF ? void 0 : AF.id) && void 0 !== yF ? yF : 0), (0, mF.jsx)("span", {
+            }, null !== (eI = null === TI || void 0 === TI ? void 0 : TI.id) && void 0 !== eI ? eI : 0), (0, QI.jsx)("span", {
               className: "LuckyCloverWalletAmount SmallTextBold",
-              children: NF
-            }), kF && (0, mF.jsx)(KF.b, {
+              children: uI
+            }), lI && (0, QI.jsx)(ZI.d, {
               className: "LuckyCloverWalletShop",
               name: "cart-shopping"
             })]
           })
-        }), (0, wF.createPortal)(eF.map((FF => (0, mF.jsx)(sF, {
-          flyer: FF,
-          target: MF,
+        }), (0, dI.createPortal)(JI.map((II => (0, QI.jsx)(YI, {
+          flyer: II,
+          target: zI,
           onDone: () => {
-            bF((LF => LF.filter((LF => LF.id !== FF.id))))
+            BI((LI => LI.filter((LI => LI.id !== II.id))))
           }
-        }, FF.id))), document.body)]
+        }, II.id))), document.body)]
       })
     }
 
-    function sF(FF) {
+    function YI(II) {
       let {
-        flyer: LF,
-        target: yF,
-        onDone: EF
-      } = FF;
-      const UF = (0, VF.useRef)(null);
-      return (0, VF.useEffect)((() => {
-        var FF;
-        const VF = null === (FF = yF.current) || void 0 === FF ? void 0 : FF.getBoundingClientRect();
-        if (!UF.current || !VF) return void EF();
+        flyer: LI,
+        target: eI,
+        onDone: AI
+      } = II;
+      const aI = (0, XI.useRef)(null);
+      return (0, XI.useEffect)((() => {
+        var II;
+        const XI = null === (II = eI.current) || void 0 === II ? void 0 : II.getBoundingClientRect();
+        if (!aI.current || !XI) return void AI();
         const {
-          x: ZF,
-          y: pF
-        } = LF, uF = ZF + 140 * (Math.random() - .5), HF = pF - 30 - 40 * Math.random(), NF = UF.current.offsetWidth || VF.width, rF = VF.left + (VF.width - NF) / 2, AF = VF.top + (VF.height - NF) / 2, CF = UF.current.animate([{
-          transform: `translate(${ZF}px, ${pF}px) scale(0.3)`,
+          x: KI,
+          y: SI
+        } = LI, fI = KI + 140 * (Math.random() - .5), GI = SI - 30 - 40 * Math.random(), uI = aI.current.offsetWidth || XI.width, yI = XI.left + (XI.width - uI) / 2, TI = XI.top + (XI.height - uI) / 2, HI = aI.current.animate([{
+          transform: `translate(${KI}px, ${SI}px) scale(0.3)`,
           opacity: 0
         }, {
-          transform: `translate(${uF}px, ${HF}px) scale(1.3)`,
+          transform: `translate(${fI}px, ${GI}px) scale(1.3)`,
           opacity: 1,
           offset: .3
         }, {
-          transform: `translate(${rF}px, ${AF}px) scale(${VF.width/NF})`,
+          transform: `translate(${yI}px, ${TI}px) scale(${XI.width/uI})`,
           opacity: .9
         }], {
           duration: 750,
           easing: "ease-in",
-          delay: LF.delayMs,
+          delay: LI.delayMs,
           fill: "backwards"
         });
-        return CF.onfinish = EF, () => {
-          CF.cancel()
+        return HI.onfinish = AI, () => {
+          HI.cancel()
         }
-      }), []), (0, mF.jsx)("div", {
-        ref: UF,
+      }), []), (0, QI.jsx)("div", {
+        ref: aI,
         className: "LuckyCloverFlying",
-        children: (0, mF.jsx)(DF.d, {
-          itemName: qF,
+        children: (0, QI.jsx)(MI.b, {
+          itemName: mI,
           amount: 0
         })
       })
     }
-    var SF = yF(22);
-    const lF = "luckyGearUpgradeView",
-      OF = {
+    var rI = eI(29);
+    const RI = "luckyGearUpgradeView",
+      qI = {
         Wood: "#c8964f",
         Stone: "#b4b4b4",
         Iron: "#f2f2f2",
@@ -295,13 +295,13 @@ export const modules = {
         Diamond: "#5cf2ea"
       };
 
-    function jF(FF) {
-      var LF;
-      return null !== (LF = OF[FF.split(" ")[0]]) && void 0 !== LF ? LF : "#e07bff"
+    function tI(II) {
+      var LI;
+      return null !== (LI = qI[II.split(" ")[0]]) && void 0 !== LI ? LI : "#e07bff"
     }
-    class YF {
-      constructor(FF, LF) {
-        this.selectedSlot = FF, this.itemAt = LF, this.rings = [], this.unseen = new Map, this.view = {
+    class gI {
+      constructor(II, LI) {
+        this.selectedSlot = II, this.itemAt = LI, this.rings = [], this.unseen = new Map, this.view = {
           rings: [],
           unseenSlots: []
         }, this.nextId = 0
@@ -309,167 +309,167 @@ export const modules = {
       getView() {
         return this.view
       }
-      Ir(FF) {
-        let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        for (const [yF, EF, VF] of FF) this.rings.push({
+      Ry(II) {
+        let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        for (const [eI, AI, XI] of II) this.rings.push({
           id: this.nextId++,
-          slot: yF,
-          colour: jF(VF),
-          until: LF + 1200
-        }), yF !== this.selectedSlot() && this.unseen.set(yF, {
-          from: EF,
-          to: VF
+          slot: eI,
+          colour: tI(XI),
+          until: LI + 1200
+        }), eI !== this.selectedSlot() && this.unseen.set(eI, {
+          from: AI,
+          to: XI
         });
-        this.Hr()
+        this.zy()
       }
-      Kr() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
+      gy() {
+        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
         if (!this.rings.length && !this.unseen.size) return;
-        const LF = this.rings.filter((LF => LF.until > FF));
-        let yF = LF.length !== this.rings.length;
-        this.rings = LF;
-        for (const [EF, {
-            from: VF,
-            to: UF
+        const LI = this.rings.filter((LI => LI.until > II));
+        let eI = LI.length !== this.rings.length;
+        this.rings = LI;
+        for (const [AI, {
+            from: XI,
+            to: aI
           }] of this.unseen) {
-          const FF = this.itemAt(EF);
-          (EF === this.selectedSlot() || FF !== UF && FF !== VF) && (this.unseen.delete(EF), yF = !0)
+          const II = this.itemAt(AI);
+          (AI === this.selectedSlot() || II !== aI && II !== XI) && (this.unseen.delete(AI), eI = !0)
         }
-        yF && this.Hr()
+        eI && this.zy()
       }
-      Hr() {
+      zy() {
         this.view = {
           rings: [...this.rings],
           unseenSlots: [...this.unseen.keys()]
-        }, SF.j.Hr(lF, this.view)
+        }, rI.i.zy(RI, this.view)
       }
     }
-    var xF = yF(1920),
-      TF = yF(65714);
+    var PI = eI(1840),
+      bI = eI(65852);
 
-    function iF(FF) {
+    function kI(II) {
       let {
-        ring: LF
-      } = FF;
-      const [yF, EF] = (0, VF.useState)(null);
-      return (0, VF.useLayoutEffect)((() => {
-        var FF, yF;
-        EF(null !== (FF = null === (yF = (0, TF.c)(LF.slot)) || void 0 === yF ? void 0 : yF.getBoundingClientRect()) && void 0 !== FF ? FF : null)
-      }), [LF]), yF ? (0, mF.jsx)("div", {
+        ring: LI
+      } = II;
+      const [eI, AI] = (0, XI.useState)(null);
+      return (0, XI.useLayoutEffect)((() => {
+        var II, eI;
+        AI(null !== (II = null === (eI = (0, bI.b)(LI.slot)) || void 0 === eI ? void 0 : eI.getBoundingClientRect()) && void 0 !== II ? II : null)
+      }), [LI]), eI ? (0, QI.jsx)("div", {
         className: "LuckyGearRing",
         style: {
-          left: yF.left,
-          top: yF.top,
-          width: yF.width,
-          height: yF.height,
-          "--ringColour": LF.colour,
+          left: eI.left,
+          top: eI.top,
+          width: eI.width,
+          height: eI.height,
+          "--ringColour": LI.colour,
           "--ringMs": "1200ms"
         }
       }) : null
     }
 
-    function dF(FF) {
+    function oI(II) {
       let {
-        slot: LF
-      } = FF;
-      const [yF, EF] = (0, VF.useState)(null);
-      return (0, VF.useLayoutEffect)((() => {
-        const FF = new MutationObserver((() => {
-          VF()
+        slot: LI
+      } = II;
+      const [eI, AI] = (0, XI.useState)(null);
+      return (0, XI.useLayoutEffect)((() => {
+        const II = new MutationObserver((() => {
+          XI()
         }));
-        let yF = null;
-        const VF = () => {
-          var VF, UF;
-          const ZF = null !== (VF = null !== (UF = document.querySelector(".BottomMiddleElements")) && void 0 !== UF ? UF : document.querySelector(".InGameUi")) && void 0 !== VF ? VF : document.body;
-          ZF !== yF && (FF.disconnect(), FF.observe(ZF, {
+        let eI = null;
+        const XI = () => {
+          var XI, aI;
+          const KI = null !== (XI = null !== (aI = document.querySelector(".BottomMiddleElements")) && void 0 !== aI ? aI : document.querySelector(".InGameUi")) && void 0 !== XI ? XI : document.body;
+          KI !== eI && (II.disconnect(), II.observe(KI, {
             childList: !0,
             subtree: !0
-          }), yF = ZF), EF((0, TF.c)(LF))
+          }), eI = KI), AI((0, bI.b)(LI))
         };
-        return VF(), () => {
-          FF.disconnect()
+        return XI(), () => {
+          II.disconnect()
         }
-      }), [LF]), yF ? (0, wF.createPortal)((0, mF.jsx)("div", {
+      }), [LI]), eI ? (0, dI.createPortal)((0, QI.jsx)("div", {
         className: "LuckyGearUnseen"
-      }), yF) : null
+      }), eI) : null
     }
 
-    function FL(FF) {
+    function IL(II) {
       let {
-        controller: LF
-      } = FF;
-      const yF = (0, xF.g)(lF, LF.getView());
-      return (0, mF.jsxs)(mF.Fragment, {
-        children: [yF.rings.map((FF => (0, mF.jsx)(iF, {
-          ring: FF
-        }, FF.id))), yF.unseenSlots.map((FF => (0, mF.jsx)(dF, {
-          slot: FF
-        }, FF)))]
+        controller: LI
+      } = II;
+      const eI = (0, PI.m)(RI, LI.getView());
+      return (0, QI.jsxs)(QI.Fragment, {
+        children: [eI.rings.map((II => (0, QI.jsx)(kI, {
+          ring: II
+        }, II.id))), eI.unseenSlots.map((II => (0, QI.jsx)(oI, {
+          slot: II
+        }, II)))]
       })
     }
-    const LL = function(FF, LF, yF, ZF) {
-      let pF, {
-        localPlayerId: uF
-      } = ZF;
-      const HF = new MF.b({
+    const LL = function(II, LI, eI, KI) {
+      let SI, {
+        localPlayerId: fI
+      } = KI;
+      const GI = new zI.b({
           wallet: !1,
           mapImageDir: "luckyBedwars",
           boardTitleKey: "mode_lucky",
           noTierLossKey: "gearKeptItemsLost",
           matchEvents: !0
         }),
-        NF = new vF({
-          itemAt: FF => pF.getItemSlot(uF, FF),
-          selectedSlot: () => pF.getSelectedInventorySlotI(uF),
-          swap: (FF, LF) => {
-            pF.swapInventorySlots(FF, LF)
+        uI = new hI({
+          itemAt: II => SI.getItemSlot(fI, II),
+          selectedSlot: () => SI.getSelectedInventorySlotI(fI),
+          swap: (II, LI) => {
+            SI.swapInventorySlots(II, LI)
           }
         }),
-        rF = new YF((() => pF.getSelectedInventorySlotI(uF)), (FF => {
-          var LF;
-          return null === (LF = pF.getItemSlot(uF, FF)) || void 0 === LF ? void 0 : LF.name
+        yI = new gI((() => SI.getSelectedInventorySlotI(fI)), (II => {
+          var LI;
+          return null === (LI = SI.getItemSlot(fI, II)) || void 0 === LI ? void 0 : LI.name
         }));
       return {
         plugins: {
-          placeAgainstBeds: (0, UF.d)()
+          placeAgainstBeds: (0, aI.e)()
         },
-        onCreate: FF => {
-          pF = FF, HF.open(pF, (0, VF.createElement)(VF.Fragment, null, (0, VF.createElement)(BF), (0, VF.createElement)(FL, {
-            controller: rF
+        onCreate: II => {
+          SI = II, GI.open(SI, (0, XI.createElement)(XI.Fragment, null, (0, XI.createElement)(EI), (0, XI.createElement)(IL, {
+            controller: yI
           })))
         },
         onClose: () => {
-          HF.close()
+          GI.close()
         },
-        Kr: () => {
-          NF.Kr(), rF.Kr()
+        gy: () => {
+          uI.gy(), yI.gy()
         },
-        onReceivedMessageFromServer: (FF, LF) => {
-          "luckyGearUpgrade" !== FF ? HF.Ir(FF, LF) : rF.Ir(LF)
+        onReceivedMessageFromServer: (II, LI) => {
+          "luckyGearUpgrade" !== II ? GI.Ry(II, LI) : yI.Ry(LI)
         },
-        onPlayerChangeBlock: (FF, LF, yF, EF, VF, UF) => {
-          "Air" !== UF && NF.onPlace(UF)
+        onPlayerChangeBlock: (II, LI, eI, AI, XI, aI) => {
+          "Air" !== aI && uI.onPlace(aI)
         },
-        onPlayerDropItem: (FF, LF, yF, EF) => {
-          NF.onDrop(LF, EF)
+        onPlayerDropItem: (II, LI, eI, AI) => {
+          uI.onDrop(LI, AI)
         },
-        onPlayerAltAction: (FF, LF, yF, VF, UF, ZF) => {
-          if (!ZF || "Mesh" !== pF.getEntityType(ZF)) return;
-          const uF = pF.getEntityName(ZF),
-            HF = Object.values(EF).find((FF => FF.name === uF));
-          HF && pF.openShop(FF, !1, HF.shopTab)
+        onPlayerAltAction: (II, LI, eI, XI, aI, KI) => {
+          if (!KI || "Mesh" !== SI.getEntityType(KI)) return;
+          const fI = SI.getEntityName(KI),
+            GI = Object.values(AI).find((II => II.name === fI));
+          GI && SI.openShop(II, !1, GI.shopTab)
         }
       }
     }
   },
-  65714: (FF, LF, yF) => {
-    function EF(FF) {
-      return document.querySelector(`.HotBar [data-inven-idx="${FF}"]`)
+  65852: (II, LI, eI) => {
+    function AI(II) {
+      return document.querySelector(`.HotBar [data-inven-idx="${II}"]`)
     }
-    yF.d(LF, {
-      c: () => EF
+    eI.d(LI, {
+      b: () => AI
     })
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

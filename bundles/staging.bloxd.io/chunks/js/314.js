@@ -1,93 +1,93 @@
 export const id = 314;
 export const ids = [314];
 export const modules = {
-  42065: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => NF,
-      f: () => AF,
-      g: () => rF
+  41950: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => uI,
+      e: () => TI,
+      h: () => yI
     });
-    var EF = yF(4427);
+    var AI = eI(4335);
 
-    function VF(FF) {
-      return Number.isInteger(FF) && FF > 0 && FF <= EF.u
+    function XI(II) {
+      return Number.isInteger(II) && II > 0 && II <= AI.r
     }
 
-    function UF(FF, LF, yF, UF) {
-      const uF = (0, EF.yb)(LF);
-      return void 0 === LF.reward || UF && VF(LF.reward) || uF.push(`reward must be an integer 1-${EF.u}, in a set with a reward`), (0, EF.tb)(FF) || uF.push(`id must match ${EF.i} and not be a prototype key`), LF.progress && (Object.hasOwn(yF, LF.progress.counter) || uF.push(`progress counter "${LF.progress.counter}" is not declared`), (0, EF.ub)(LF.progress.target, EF.M) || uF.push(`progress target must be an integer ${EF.M}-${EF.q}`)), void 0 === LF.xp || Number.isInteger(LF.xp) && LF.xp > 0 && LF.xp <= EF.A || uF.push(`xp must be an integer 1-${EF.A}`), void 0 === LF.category || EF.d.includes(LF.category) || uF.push(`category must be one of ${EF.d.join(", ")}`), void 0 !== LF.addedAt && Number.isNaN(Date.parse(LF.addedAt)) && uF.push("addedAt must be an ISO date"), pF(LF.retiresAt) || uF.push(ZF), uF.map((LF => `${FF}: ${LF}`))
+    function aI(II, LI, eI, aI) {
+      const fI = (0, AI.lb)(LI);
+      return void 0 === LI.reward || aI && XI(LI.reward) || fI.push(`reward must be an integer 1-${AI.r}, in a set with a reward`), (0, AI.ib)(II) || fI.push(`id must match ${AI.i} and not be a prototype key`), LI.progress && (Object.hasOwn(eI, LI.progress.counter) || fI.push(`progress counter "${LI.progress.counter}" is not declared`), (0, AI.jb)(LI.progress.target, AI.G) || fI.push(`progress target must be an integer ${AI.G}-${AI.p}`)), void 0 === LI.xp || Number.isInteger(LI.xp) && LI.xp > 0 && LI.xp <= AI.w || fI.push(`xp must be an integer 1-${AI.w}`), void 0 === LI.category || AI.c.includes(LI.category) || fI.push(`category must be one of ${AI.c.join(", ")}`), void 0 !== LI.addedAt && Number.isNaN(Date.parse(LI.addedAt)) && fI.push("addedAt must be an ISO date"), SI(LI.retiresAt) || fI.push(KI), fI.map((LI => `${II}: ${LI}`))
     }
-    const ZF = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
+    const KI = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
 
-    function pF(FF) {
-      return void 0 === FF || /(Z|[+-]\d\d:\d\d)$/.test(FF) && !Number.isNaN(Date.parse(FF))
+    function SI(II) {
+      return void 0 === II || /(Z|[+-]\d\d:\d\d)$/.test(II) && !Number.isNaN(Date.parse(II))
     }
 
-    function uF(FF, LF) {
-      return void 0 === LF || void 0 !== FF.retiresAt && Date.parse(FF.retiresAt) <= Date.parse(LF) ? FF : {
-        ...FF,
-        retiresAt: LF
+    function fI(II, LI) {
+      return void 0 === LI || void 0 !== II.retiresAt && Date.parse(II.retiresAt) <= Date.parse(LI) ? II : {
+        ...II,
+        retiresAt: LI
       }
     }
-    const HF = function(FF) {
-        var LF, yF, HF, NF, rF;
-        const AF = null !== (LF = FF.counters) && void 0 !== LF ? LF : {},
-          CF = function(FF) {
-            const LF = [],
-              yF = FF.scope === EF.pb;
-            (0, EF.tb)(FF.scope) || LF.push(`scope must match ${EF.i} and not be a prototype key`), yF !== (FF.games === EF.E) ? LF.push(`games is "${EF.E}" exactly for the ${EF.pb} set`) : 0 === FF.games.length && LF.push("games must list at least one analytics id"), Number.isNaN(Date.parse(FF.launchedAt)) && LF.push("launchedAt must be an ISO date"), pF(FF.retiresAt) || LF.push(ZF), void 0 === FF.killsPerVictim || Number.isInteger(FF.killsPerVictim) && FF.killsPerVictim > 0 || LF.push("killsPerVictim must be a positive integer");
+    const GI = function(II) {
+        var LI, eI, GI, uI, yI;
+        const TI = null !== (LI = II.counters) && void 0 !== LI ? LI : {},
+          HI = function(II) {
+            const LI = [],
+              eI = II.scope === AI.eb;
+            (0, AI.ib)(II.scope) || LI.push(`scope must match ${AI.i} and not be a prototype key`), eI !== (II.games === AI.z) ? LI.push(`games is "${AI.z}" exactly for the ${AI.eb} set`) : 0 === II.games.length && LI.push("games must list at least one analytics id"), Number.isNaN(Date.parse(II.launchedAt)) && LI.push("launchedAt must be an ISO date"), SI(II.retiresAt) || LI.push(KI), void 0 === II.killsPerVictim || Number.isInteger(II.killsPerVictim) && II.killsPerVictim > 0 || LI.push("killsPerVictim must be a positive integer");
             const {
-              seedVersion: VF = null
-            } = FF;
-            null === VF || Number.isInteger(VF) && VF > 0 || LF.push("seedVersion must be a positive integer");
-            for (const UF in FF.counters) {
-              (0, EF.tb)(UF) || LF.push(`counter ${UF} must match ${EF.i} and not be a prototype key`);
+              seedVersion: XI = null
+            } = II;
+            null === XI || Number.isInteger(XI) && XI > 0 || LI.push("seedVersion must be a positive integer");
+            for (const aI in II.counters) {
+              (0, AI.ib)(aI) || LI.push(`counter ${aI} must match ${AI.i} and not be a prototype key`);
               const {
-                kind: VF = "sum",
-                mirrorsStat: ZF,
-                mirrorsMatch: pF,
-                maxPerMinute: uF,
-                burstMinutes: HF,
-                counts: NF,
-                skipsCreative: rF,
-                showsMaxPerMinute: AF
-              } = FF.counters[UF];
-              rF && !yF && LF.push(`counter ${UF}: only the ${EF.pb} set's counters skip creative (achievementsPlugin)`), "derived" !== VF || yF && EF.I.includes(UF) || LF.push(`counter ${UF}: only the ${EF.pb} set has derived counters, named ${EF.I.join(", ")}`), void 0 === ZF || !yF && "derived" !== VF && 0 !== ZF.length || LF.push(`counter ${UF}: only a game set's stored counters mirror a stat`), void 0 === pF || !yF && "sum" === VF && "won" === pF === ("matchResults" === NF) || LF.push(`counter ${UF}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === uF ? yF && "sum" === VF : "sum" !== VF || !(Number.isInteger(uF) && uF > 0)) && LF.push(`counter ${UF}: the ${EF.pb} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), void 0 === HF || void 0 !== uF && Number.isInteger(HF) && HF >= 1 || LF.push(`counter ${UF}: only a counter with a maxPerMinute has burstMinutes, a positive integer`), AF && void 0 === uF && LF.push(`counter ${UF}: only a counter with a maxPerMinute shows it`), void 0 !== NF && "sum" !== VF && LF.push(`counter ${UF}: only a "sum" counter counts events`)
+                kind: XI = "sum",
+                mirrorsStat: KI,
+                mirrorsMatch: SI,
+                maxPerMinute: fI,
+                burstMinutes: GI,
+                counts: uI,
+                skipsCreative: yI,
+                showsMaxPerMinute: TI
+              } = II.counters[aI];
+              yI && !eI && LI.push(`counter ${aI}: only the ${AI.eb} set's counters skip creative (achievementsPlugin)`), "derived" !== XI || eI && AI.C.includes(aI) || LI.push(`counter ${aI}: only the ${AI.eb} set has derived counters, named ${AI.C.join(", ")}`), void 0 === KI || !eI && "derived" !== XI && 0 !== KI.length || LI.push(`counter ${aI}: only a game set's stored counters mirror a stat`), void 0 === SI || !eI && "sum" === XI && "won" === SI === ("matchResults" === uI) || LI.push(`counter ${aI}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === fI ? eI && "sum" === XI : "sum" !== XI || !(Number.isInteger(fI) && fI > 0)) && LI.push(`counter ${aI}: the ${AI.eb} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), void 0 === GI || void 0 !== fI && Number.isInteger(GI) && GI >= 1 || LI.push(`counter ${aI}: only a counter with a maxPerMinute has burstMinutes, a positive integer`), TI && void 0 === fI && LI.push(`counter ${aI}: only a counter with a maxPerMinute shows it`), void 0 !== uI && "sum" !== XI && LI.push(`counter ${aI}: only a "sum" counter counts events`)
             }
-            return LF
-          }(FF),
-          JF = null !== (yF = FF.reward) && void 0 !== yF ? yF : null,
-          GF = JF && function(FF, LF) {
-            return !LF && EF.y.includes(FF.currency) && EF.e.every((LF => {
-              var yF;
-              return VF(null === (yF = FF.byDifficulty) || void 0 === yF ? void 0 : yF[LF])
+            return LI
+          }(II),
+          vI = null !== (eI = II.reward) && void 0 !== eI ? eI : null,
+          cI = vI && function(II, LI) {
+            return !LI && AI.s.includes(II.currency) && AI.f.every((LI => {
+              var eI;
+              return XI(null === (eI = II.byDifficulty) || void 0 === eI ? void 0 : eI[LI])
             }))
-          }(JF, FF.scope === EF.pb) ? JF : null;
-        null !== JF && null === GF && CF.push(`reward: only a game set pays one, in a known currency, an integer 1-${EF.u} for each difficulty`);
-        const eF = pF(FF.retiresAt) ? FF.retiresAt : void 0,
-          bF = {};
-        for (const EF in FF.achievements) {
-          const LF = UF(EF, FF.achievements[EF], AF, null !== JF);
-          0 === LF.length && (bF[EF] = uF(FF.achievements[EF], eF)), CF.push(...LF)
+          }(vI, II.scope === AI.eb) ? vI : null;
+        null !== vI && null === cI && HI.push(`reward: only a game set pays one, in a known currency, an integer 1-${AI.r} for each difficulty`);
+        const JI = SI(II.retiresAt) ? II.retiresAt : void 0,
+          BI = {};
+        for (const AI in II.achievements) {
+          const LI = aI(AI, II.achievements[AI], TI, null !== vI);
+          0 === LI.length && (BI[AI] = fI(II.achievements[AI], JI)), HI.push(...LI)
         }
-        if (CF.length > 0) {
-          const LF = `Invalid achievement set "${FF.scope}":\n${CF.join("\n")}`;
-          0, console.error(LF)
+        if (HI.length > 0) {
+          const LI = `Invalid achievement set "${II.scope}":\n${HI.join("\n")}`;
+          0, console.error(LI)
         }
         return {
-          scope: FF.scope,
-          games: FF.games,
-          earnIn: null !== (HF = FF.earnIn) && void 0 !== HF ? HF : "publicLobbies",
-          seedVersion: null !== (NF = FF.seedVersion) && void 0 !== NF ? NF : null,
-          killsPerVictim: null !== (rF = FF.killsPerVictim) && void 0 !== rF ? rF : 3,
-          reward: GF,
-          launchedAt: FF.launchedAt,
-          counters: AF,
-          achievements: bF
+          scope: II.scope,
+          games: II.games,
+          earnIn: null !== (GI = II.earnIn) && void 0 !== GI ? GI : "publicLobbies",
+          seedVersion: null !== (uI = II.seedVersion) && void 0 !== uI ? uI : null,
+          killsPerVictim: null !== (yI = II.killsPerVictim) && void 0 !== yI ? yI : 3,
+          reward: cI,
+          launchedAt: II.launchedAt,
+          counters: TI,
+          achievements: BI
         }
       }({
-        scope: EF.pb,
-        games: EF.E,
+        scope: AI.eb,
+        games: AI.z,
         launchedAt: "2026-11-12",
         seedVersion: 3,
         counters: {
@@ -685,128 +685,128 @@ export const modules = {
           }
         }
       }),
-      NF = [{
-        set: HF
+      uI = [{
+        set: GI
       }],
-      rF = NF.map((FF => {
+      yI = uI.map((II => {
         let {
-          set: LF
-        } = FF;
-        return LF.scope
+          set: LI
+        } = II;
+        return LI.scope
       }));
 
-    function AF(FF, LF) {
-      var yF;
-      let EF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      const VF = null === (yF = NF.find((LF => LF.set.scope === FF))) || void 0 === yF ? void 0 : yF.set;
-      return void 0 !== VF && Object.hasOwn("achievement" === EF ? VF.achievements : VF.counters, LF)
+    function TI(II, LI) {
+      var eI;
+      let AI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      const XI = null === (eI = uI.find((LI => LI.set.scope === II))) || void 0 === eI ? void 0 : eI.set;
+      return void 0 !== XI && Object.hasOwn("achievement" === AI ? XI.achievements : XI.counters, LI)
     }
   },
-  42070: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => pF,
-      g: () => ZF,
-      k: () => uF,
-      l: () => UF
+  41956: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => SI,
+      d: () => KI,
+      f: () => fI,
+      h: () => aI
     });
-    var EF = yF(2075),
-      VF = yF(4427);
+    var AI = eI(1991),
+      XI = eI(4335);
 
-    function UF(FF) {
-      return null !== function(FF) {
-        return (0, EF.f)(FF)
-      }(FF)
+    function aI(II) {
+      return null !== function(II) {
+        return (0, AI.h)(II)
+      }(II)
     }
 
-    function ZF(FF, LF) {
-      return UF(LF) ? (0, VF.nb)(FF) : 0
+    function KI(II, LI) {
+      return aI(LI) ? (0, XI.bb)(II) : 0
     }
 
-    function pF(FF, LF, yF) {
-      return null !== LF || ZF(FF, yF) > 0
+    function SI(II, LI, eI) {
+      return null !== LI || KI(II, eI) > 0
     }
 
-    function uF(FF) {
-      let LF = null;
+    function fI(II) {
+      let LI = null;
       for (const {
-          startsAtMs: yF,
-          endsAtMs: VF
+          startsAtMs: eI,
+          endsAtMs: XI
         }
-        of EF.o)
-        for (const EF of [yF, VF]) EF > FF && (null === LF || EF < LF) && (LF = EF);
-      return LF
+        of AI.o)
+        for (const AI of [eI, XI]) AI > II && (null === LI || AI < LI) && (LI = AI);
+      return LI
     }
   },
-  42056: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => pF,
-      d: () => uF
+  41942: (II, LI, eI) => {
+    eI.d(LI, {
+      b: () => SI,
+      d: () => fI
     });
-    var EF = yF(4422),
-      VF = yF(4427),
-      UF = yF(42065),
-      ZF = yF(42070);
-    class pF {
-      constructor(FF) {
-        this.sets = FF, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
-        const LF = FF.filter((FF => FF.games === VF.E));
-        if (1 !== LF.length) throw new Error(`Expected one global achievement set, got ${LF.length}`);
-        this.globalSet = LF[0];
-        for (const yF of FF) this.add(yF);
-        for (const yF of this.setsByGame.values()) yF.sort(((FF, LF) => FF.games.length - LF.games.length))
+    var AI = eI(4328),
+      XI = eI(4335),
+      aI = eI(41950),
+      KI = eI(41956);
+    class SI {
+      constructor(II) {
+        this.sets = II, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
+        const LI = II.filter((II => II.games === XI.z));
+        if (1 !== LI.length) throw new Error(`Expected one global achievement set, got ${LI.length}`);
+        this.globalSet = LI[0];
+        for (const eI of II) this.add(eI);
+        for (const eI of this.setsByGame.values()) eI.sort(((II, LI) => II.games.length - LI.games.length))
       }
-      add(FF) {
-        if (this.setByScope.has(FF.scope) || (0, EF.e)(FF.scope)) throw new Error(`Achievement set scope ${FF.scope} is taken by another set or reads as a custom game's`);
-        if (this.setByScope.set(FF.scope, FF), FF.games !== VF.E)
-          for (const yF of FF.games) {
-            var LF;
-            const EF = null !== (LF = this.setsByGame.get(yF)) && void 0 !== LF ? LF : [];
-            EF.push(FF), this.setsByGame.set(yF, EF)
+      add(II) {
+        if (this.setByScope.has(II.scope) || (0, AI.k)(II.scope)) throw new Error(`Achievement set scope ${II.scope} is taken by another set or reads as a custom game's`);
+        if (this.setByScope.set(II.scope, II), II.games !== XI.z)
+          for (const eI of II.games) {
+            var LI;
+            const AI = null !== (LI = this.setsByGame.get(eI)) && void 0 !== LI ? LI : [];
+            AI.push(II), this.setsByGame.set(eI, AI)
           }
       }
-      getAchievementSet(FF) {
-        var LF;
-        return null !== (LF = this.setByScope.get(FF)) && void 0 !== LF ? LF : null
+      getAchievementSet(II) {
+        var LI;
+        return null !== (LI = this.setByScope.get(II)) && void 0 !== LI ? LI : null
       }
-      getAchievementSetsForGame(FF) {
-        var LF;
-        return null !== (LF = this.setsByGame.get(FF)) && void 0 !== LF ? LF : []
+      getAchievementSetsForGame(II) {
+        var LI;
+        return null !== (LI = this.setsByGame.get(II)) && void 0 !== LI ? LI : []
       }
-      getModeKey(FF) {
-        var LF, yF;
-        return null !== (LF = null === (yF = this.getAchievementSetsForGame(FF)[0]) || void 0 === yF ? void 0 : yF.scope) && void 0 !== LF ? LF : FF
+      getModeKey(II) {
+        var LI, eI;
+        return null !== (LI = null === (eI = this.getAchievementSetsForGame(II)[0]) || void 0 === eI ? void 0 : eI.scope) && void 0 !== LI ? LI : II
       }
-      getDefinition(FF) {
-        const LF = (0, EF.h)(FF),
-          yF = LF && this.getAchievementSet(LF.scope);
-        return yF && Object.hasOwn(yF.achievements, LF.name) ? yF.achievements[LF.name] : null
+      getDefinition(II) {
+        const LI = (0, AI.l)(II),
+          eI = LI && this.getAchievementSet(LI.scope);
+        return eI && Object.hasOwn(eI.achievements, LI.name) ? eI.achievements[LI.name] : null
       }
-      getReward(FF) {
-        const LF = (0, EF.h)(FF),
-          yF = LF && this.getAchievementSet(LF.scope);
-        return yF ? (0, VF.cb)(yF, LF.name) : null
+      getReward(II) {
+        const LI = (0, AI.l)(II),
+          eI = LI && this.getAchievementSet(LI.scope);
+        return eI ? (0, XI.Z)(eI, LI.name) : null
       }
-      givesClaimAt(FF, LF) {
-        const yF = this.getDefinition(FF);
-        return null !== yF && (0, ZF.c)(yF, this.getReward(FF), LF)
+      givesClaimAt(II, LI) {
+        const eI = this.getDefinition(II);
+        return null !== eI && (0, KI.c)(eI, this.getReward(II), LI)
       }
-      isClaimableIn(FF, LF) {
-        var yF;
-        if (null === this.getReward(FF)) return !0;
-        const VF = null === (yF = (0, EF.h)(FF)) || void 0 === yF ? void 0 : yF.scope;
-        return void 0 !== VF && LF.includes(VF)
+      isClaimableIn(II, LI) {
+        var eI;
+        if (null === this.getReward(II)) return !0;
+        const XI = null === (eI = (0, AI.l)(II)) || void 0 === eI ? void 0 : eI.scope;
+        return void 0 !== XI && LI.includes(XI)
       }
-      getKnownKeys(FF) {
-        return FF.filter((FF => null !== this.getDefinition(FF)))
+      getKnownKeys(II) {
+        return II.filter((II => null !== this.getDefinition(II)))
       }
     }
-    const uF = new pF(UF.b.map((FF => {
+    const fI = new SI(aI.b.map((II => {
       let {
-        set: LF
-      } = FF;
-      return LF
-    })).sort(((FF, LF) => Number(LF.games === VF.E) - Number(FF.games === VF.E) || (FF.scope < LF.scope ? -1 : FF.scope > LF.scope ? 1 : 0))))
+        set: LI
+      } = II;
+      return LI
+    })).sort(((II, LI) => Number(LI.games === XI.z) - Number(II.games === XI.z) || (II.scope < LI.scope ? -1 : II.scope > LI.scope ? 1 : 0))))
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

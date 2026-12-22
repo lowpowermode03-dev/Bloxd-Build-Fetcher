@@ -1,130 +1,130 @@
 export const id = 323;
 export const ids = [323];
 export const modules = {
-  44196: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      reportLowDroppedToClassic: () => CF,
-      reportShaderPackCouldntRun: () => rF,
-      reportShaderPackFailedInGame: () => AF,
-      reportShaderPackSession: () => JF
+  44052: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      reportLowDroppedToClassic: () => HI,
+      reportShaderPackCouldntRun: () => yI,
+      reportShaderPackFailedInGame: () => TI,
+      reportShaderPackSession: () => vI
     });
-    var EF = yF(683),
-      VF = yF(865),
-      UF = yF(1973),
-      ZF = yF(2426),
-      pF = yF(1984),
-      uF = yF(42209),
-      HF = yF(1153),
-      NF = yF(42202);
+    var AI = eI(707),
+      XI = eI(894),
+      aI = eI(1895),
+      KI = eI(2337),
+      SI = eI(1905),
+      fI = eI(42087),
+      GI = eI(1187),
+      uI = eI(42080);
 
-    function rF(FF) {
-      (0, ZF.reportClientError)("matchmake_failed", FF, EF.q[EF.q.SHADER_PACK])
+    function yI(II) {
+      (0, KI.reportClientError)("matchmake_failed", II, AI.o[AI.o.SHADER_PACK])
     }
 
-    function AF() {
-      rF("shaderPack:failedToCompile"), NF.shaderPackPage.loadActivePreset().then((async FF => {
-        if (null !== FF && void 0 !== FF && FF.presetCopy) {
+    function TI() {
+      yI("shaderPack:failedToCompile"), uI.shaderPackPage.loadActivePreset().then((async II => {
+        if (null !== II && void 0 !== II && II.presetCopy) {
           const {
-            turnOffFailedPreset: LF
-          } = await yF.e(197).then((() => yF(10326)));
-          await LF(FF.presetCopy)
-        } else if (null !== FF && void 0 !== FF && FF.fromTestArm) {
+            turnOffFailedPreset: LI
+          } = await eI.e(197).then((() => eI(10140)));
+          await LI(II.presetCopy)
+        } else if (null !== II && void 0 !== II && II.fromTestArm) {
           const {
-            noteShaderPackPresetV2LowFailed: FF
-          } = await Promise.resolve().then((() => yF(5848)));
-          FF()
+            noteShaderPackPresetV2LowFailed: II
+          } = await Promise.resolve().then((() => eI(5715)));
+          II()
         }
-      })).catch((FF => {
-        console.error("Failed to turn off the shader pack preset", FF)
+      })).catch((II => {
+        console.error("Failed to turn off the shader pack preset", II)
       }))
     }
 
-    function CF() {
-      rF("shaderPack:lowDroppedToClassic"), NF.shaderPackPage.loadActivePreset().then((async FF => {
-        if (null !== FF && void 0 !== FF && FF.presetCopy) {
+    function HI() {
+      yI("shaderPack:lowDroppedToClassic"), uI.shaderPackPage.loadActivePreset().then((async II => {
+        if (null !== II && void 0 !== II && II.presetCopy) {
           const {
-            turnOffFailedPreset: LF
-          } = await yF.e(197).then((() => yF(10326)));
-          await LF(FF.presetCopy)
-        } else if (null !== FF && void 0 !== FF && FF.fromTestArm) {
+            turnOffFailedPreset: LI
+          } = await eI.e(197).then((() => eI(10140)));
+          await LI(II.presetCopy)
+        } else if (null !== II && void 0 !== II && II.fromTestArm) {
           const {
-            noteShaderPackPresetV2LowDroppedOnGl: FF
-          } = await Promise.resolve().then((() => yF(5848)));
-          FF()
+            noteShaderPackPresetV2LowDroppedOnGl: II
+          } = await Promise.resolve().then((() => eI(5715)));
+          II()
         }
-      })).catch((FF => {
-        console.error("Failed to turn off the Low WebGL2 dropped", FF)
+      })).catch((II => {
+        console.error("Failed to turn off the Low WebGL2 dropped", II)
       }))
     }
-    async function JF(FF, LF) {
-      var yF;
-      const EF = null === (yF = await NF.shaderPackPage.preload()) || void 0 === yF ? void 0 : yF.listing,
-        ZF = (0, uF.c)();
-      EF && null !== ZF && await pF.b.reportShaderPackSession(FF, {
-        packId: EF.packId,
-        sourceHash: EF.sourceHash,
-        game: (0, UF.h)(LF, VF.C, "other"),
-        playSessionId: ZF,
-        visitSessionId: (0, HF.getVisitSessionId)()
+    async function vI(II, LI) {
+      var eI;
+      const AI = null === (eI = await uI.shaderPackPage.preload()) || void 0 === eI ? void 0 : eI.listing,
+        KI = (0, fI.e)();
+      AI && null !== KI && await SI.b.reportShaderPackSession(II, {
+        packId: AI.packId,
+        sourceHash: AI.sourceHash,
+        game: (0, aI.e)(LI, XI.E, "other"),
+        playSessionId: KI,
+        visitSessionId: (0, GI.getVisitSessionId)()
       })
     }
   },
-  42209: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => AF,
-      e: () => NF,
-      g: () => CF,
-      k: () => rF
+  42087: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => TI,
+      f: () => uI,
+      h: () => HI,
+      i: () => yI
     });
-    var EF = yF(439),
-      VF = yF(1056),
-      UF = yF(1162),
-      ZF = yF(36);
-    const pF = {
+    var AI = eI(441),
+      XI = eI(1091),
+      aI = eI(1194),
+      KI = eI(42);
+    const SI = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      uF = "playSessionGameNameWithVariation",
-      HF = "wasMatchmakePlayer";
+      fI = "playSessionGameNameWithVariation",
+      GI = "wasMatchmakePlayer";
 
-    function NF() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ZF.j;
-      (0, UF.f)(FF, pF)
+    function uI() {
+      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : KI.j;
+      (0, aI.l)(II, SI)
     }
 
-    function rF() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ZF.j).setItem(HF, !0)
+    function yI() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : KI.j).setItem(GI, !0)
     }
 
-    function AF() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ZF.j;
-      return (0, UF.d)(FF, pF)
+    function TI() {
+      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : KI.j;
+      return (0, aI.e)(II, SI)
     }
 
-    function CF(FF) {
-      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ZF.j;
-      const yF = (0, UF.d)(LF, pF),
-        NF = function(FF) {
-          const LF = FF.getItem(uF);
-          return "string" !== typeof LF ? null : LF
-        }(LF),
-        rF = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ZF.j).getItem(HF)
-        }(LF);
-      let AF;
-      return AF = null !== yF && null !== NF && (0, UF.e)(LF, pF) && function(FF, LF, yF) {
-          const VF = (0, EF.Cb)(FF),
-            UF = (0, EF.Cb)(LF),
-            ZF = (0, EF.wb)(FF),
-            pF = (0, EF.wb)(LF);
-          return !(VF !== UF || !yF) || VF === UF && ZF === pF
-        }(NF, FF, rF) ? yF : (0, VF.f)(), (0, UF.g)(LF, pF, AF), LF.setItem(uF, FF),
+    function HI(II) {
+      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KI.j;
+      const eI = (0, aI.e)(LI, SI),
+        uI = function(II) {
+          const LI = II.getItem(fI);
+          return "string" !== typeof LI ? null : LI
+        }(LI),
+        yI = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : KI.j).getItem(GI)
+        }(LI);
+      let TI;
+      return TI = null !== eI && null !== uI && (0, aI.i)(LI, SI) && function(II, LI, eI) {
+          const XI = (0, AI.Ib)(II),
+            aI = (0, AI.Ib)(LI),
+            KI = (0, AI.Fb)(II),
+            SI = (0, AI.Fb)(LI);
+          return !(XI !== aI || !eI) || XI === aI && KI === SI
+        }(uI, II, yI) ? eI : (0, XI.e)(), (0, aI.m)(LI, SI, TI), LI.setItem(fI, II),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ZF.j).removeItem(HF)
-        }(LF), AF
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : KI.j).removeItem(GI)
+        }(LI), TI
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

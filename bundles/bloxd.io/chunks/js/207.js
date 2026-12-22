@@ -1,432 +1,432 @@
 export const id = 207;
 export const ids = [207];
 export const modules = {
-  12963: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => pF
+  12816: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => SI
     });
-    var EF = yF(15),
-      VF = yF(1469),
-      UF = yF(10365),
-      ZF = yF(1343);
+    var AI = eI(26),
+      XI = eI(1438),
+      aI = eI(10176),
+      KI = eI(1336);
 
-    function pF(FF) {
+    function SI(II) {
       let {
-        note: LF
-      } = FF;
+        note: LI
+      } = II;
       const {
-        t: yF
-      } = (0, VF.H)(), {
-        clientEscMenuOptions: pF
-      } = (0, EF.k)(["clientEscMenuOptions"]);
-      return (0, ZF.jsx)(UF.e, {
-        label: yF("touchSettings:actionButtons"),
-        checked: pF.touchActionButtons,
-        onClick: FF => {
-          EF.b.setClientEscMenuOptions({
-            touchActionButtons: FF
+        t: eI
+      } = (0, XI.C)(), {
+        clientEscMenuOptions: SI
+      } = (0, AI.n)(["clientEscMenuOptions"]);
+      return (0, KI.jsx)(aI.e, {
+        label: eI("touchSettings:actionButtons"),
+        checked: SI.touchActionButtons,
+        onClick: II => {
+          AI.e.setClientEscMenuOptions({
+            touchActionButtons: II
           })
         },
-        circleInfoText: yF("touchSettings:actionButtonsInfo"),
-        note: LF
+        circleInfoText: eI("touchSettings:actionButtonsInfo"),
+        note: LI
       })
     }
   },
-  12950: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => uE,
-      h: () => pE
+  12808: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => fA,
+      e: () => SA
     });
-    var EF = yF(1469),
-      VF = yF(70),
-      UF = yF(2611),
-      ZF = yF(2618),
-      pF = yF(1302),
-      uF = yF.n(pF),
-      HF = yF(1546),
-      NF = yF(1936),
-      rF = yF(15),
-      AF = yF(104),
-      CF = yF(736),
-      JF = yF(10365),
-      GF = yF(4224),
-      eF = yF(2621),
-      bF = yF(2625),
-      vF = yF(12958),
-      QF = yF(12963),
-      MF = yF(430),
-      wF = yF(1343);
-    const aF = {
+    var AI = eI(1438),
+      XI = eI(73),
+      aI = eI(2502),
+      KI = eI(2510),
+      SI = eI(1309),
+      fI = eI.n(SI),
+      GI = eI(1533),
+      uI = eI(1853),
+      yI = eI(26),
+      TI = eI(121),
+      HI = eI(767),
+      vI = eI(10176),
+      cI = eI(4126),
+      JI = eI(2516),
+      BI = eI(2523),
+      hI = eI(12814),
+      pI = eI(12816),
+      zI = eI(435),
+      dI = eI(1336);
+    const CI = {
       floating: "settingsMenu:joystickFloating",
       fixed_shown: "settingsMenu:joystickFixed",
       fixed_hidden: "settingsMenu:joystickHidden"
     };
 
-    function RF() {
+    function wI() {
       const {
-        t: FF
-      } = (0, EF.H)(), {
-        joystickMode: LF,
-        touchSpeedCurve: yF,
-        autorun: VF,
-        jumpLock: UF,
-        touchEdgeGuard: ZF
-      } = (0, rF.k)(["clientEscMenuOptions"]).clientEscMenuOptions;
-      return (0, wF.jsxs)(wF.Fragment, {
-        children: [(0, wF.jsx)(JF.f, {
-          label: FF("settingsMenu:joystick"),
-          options: MF.Nb.map((LF => ({
-            value: LF,
-            label: FF(aF[LF])
+        t: II
+      } = (0, AI.C)(), {
+        joystickMode: LI,
+        touchSpeedCurve: eI,
+        autorun: XI,
+        jumpLock: aI,
+        touchEdgeGuard: KI
+      } = (0, yI.n)(["clientEscMenuOptions"]).clientEscMenuOptions;
+      return (0, dI.jsxs)(dI.Fragment, {
+        children: [(0, dI.jsx)(vI.g, {
+          label: II("settingsMenu:joystick"),
+          options: zI.Xb.map((LI => ({
+            value: LI,
+            label: II(CI[LI])
           }))),
-          value: LF,
-          onChange: FF => {
-            rF.b.setClientEscMenuOptions({
-              joystickMode: FF
+          value: LI,
+          onChange: II => {
+            yI.e.setClientEscMenuOptions({
+              joystickMode: II
             })
           },
-          circleInfoText: FF("settingsMenu:joystickInfo")
-        }), (0, wF.jsx)(JF.e, {
-          label: FF("settingsMenu:preciseWalking"),
-          checked: yF,
-          onClick: FF => {
-            rF.b.setClientEscMenuOptions({
-              touchSpeedCurve: FF
+          circleInfoText: II("settingsMenu:joystickInfo")
+        }), (0, dI.jsx)(vI.e, {
+          label: II("settingsMenu:preciseWalking"),
+          checked: eI,
+          onClick: II => {
+            yI.e.setClientEscMenuOptions({
+              touchSpeedCurve: II
             })
           },
-          circleInfoText: FF("settingsMenu:preciseWalkingInfo")
-        }), (0, wF.jsx)(JF.e, {
-          label: FF("settingsMenu:autoRun"),
-          checked: VF,
-          onClick: FF => {
-            rF.b.setClientEscMenuOptions({
-              autorun: FF
+          circleInfoText: II("settingsMenu:preciseWalkingInfo")
+        }), (0, dI.jsx)(vI.e, {
+          label: II("settingsMenu:autoRun"),
+          checked: XI,
+          onClick: II => {
+            yI.e.setClientEscMenuOptions({
+              autorun: II
             })
           },
-          circleInfoText: FF("settingsMenu:autoRunInfo")
-        }), (0, wF.jsx)(JF.e, {
-          label: FF("settingsMenu:jumpLock"),
-          checked: UF,
-          onClick: FF => {
-            rF.b.setClientEscMenuOptions({
-              jumpLock: FF
+          circleInfoText: II("settingsMenu:autoRunInfo")
+        }), (0, dI.jsx)(vI.e, {
+          label: II("settingsMenu:jumpLock"),
+          checked: aI,
+          onClick: II => {
+            yI.e.setClientEscMenuOptions({
+              jumpLock: II
             })
           },
-          circleInfoText: FF("settingsMenu:jumpLockInfo")
-        }), (0, wF.jsx)(JF.e, {
-          label: FF("touchSettings:stopAtEdges"),
-          checked: ZF,
-          onClick: FF => {
-            rF.b.setClientEscMenuOptions({
-              touchEdgeGuard: FF
+          circleInfoText: II("settingsMenu:jumpLockInfo")
+        }), (0, dI.jsx)(vI.e, {
+          label: II("touchSettings:stopAtEdges"),
+          checked: KI,
+          onClick: II => {
+            yI.e.setClientEscMenuOptions({
+              touchEdgeGuard: II
             })
           },
-          circleInfoText: FF("touchSettings:stopAtEdgesInfo")
+          circleInfoText: II("touchSettings:stopAtEdgesInfo")
         })]
       })
     }
-    var qF = yF(1965),
-      gF = yF(12972),
-      fF = yF(4299),
-      tF = yF(4376);
+    var mI = eI(1887),
+      UI = eI(12825),
+      sI = eI(4191),
+      WI = eI(4275);
 
-    function XF() {
+    function FI() {
       const {
-        t: FF
-      } = (0, EF.H)(), {
-        gameState: LF
-      } = (0, rF.k)(["gameState"]), yF = (0, gF.l)((0, GF.j)("runningSpeed"), (0, GF.j)("walkingSpeed")), VF = !(0, fF.z)((0, tF.c)().hudElements, "sprint");
-      return "inGame" !== LF || yF ? (0, wF.jsx)(JF.e, {
-        label: FF("touchSettings:sprintKey"),
-        checked: VF,
-        onClick: FF => {
-          (0, fF.nb)("sprint", !FF), (0, qF.reportAnalyticsClick)({
+        t: II
+      } = (0, AI.C)(), {
+        gameState: LI
+      } = (0, yI.n)(["gameState"]), eI = (0, UI.i)((0, cI.j)("runningSpeed"), (0, cI.j)("walkingSpeed")), XI = !(0, sI.w)((0, WI.f)().hudElements, "sprint");
+      return "inGame" !== LI || eI ? (0, dI.jsx)(vI.e, {
+        label: II("touchSettings:sprintKey"),
+        checked: XI,
+        onClick: II => {
+          (0, sI.cb)("sprint", !II), (0, mI.reportAnalyticsClick)({
             id: "touch_settings.sprint_key",
-            value: FF ? "show" : "hide"
+            value: II ? "show" : "hide"
           })
         },
-        circleInfoText: FF("touchSettings:sprintKeyInfo")
+        circleInfoText: II("touchSettings:sprintKeyInfo")
       }) : null
     }
-    var kF = yF(12980);
+    var lI = eI(12827);
 
-    function PF() {
+    function nI() {
       const {
-        t: FF
-      } = (0, EF.H)(), {
-        clientEscMenuOptions: LF
-      } = (0, rF.k)(["clientEscMenuOptions"]);
-      return (0, kF.c)() ? (0, wF.jsx)(JF.e, {
-        label: FF("settingsMenu:vibration"),
-        checked: LF.vibration,
-        onClick: FF => {
-          rF.b.setClientEscMenuOptions({
-            vibration: FF
+        t: II
+      } = (0, AI.C)(), {
+        clientEscMenuOptions: LI
+      } = (0, yI.n)(["clientEscMenuOptions"]);
+      return (0, lI.d)() ? (0, dI.jsx)(vI.e, {
+        label: II("settingsMenu:vibration"),
+        checked: LI.vibration,
+        onClick: II => {
+          yI.e.setClientEscMenuOptions({
+            vibration: II
           })
         },
-        circleInfoText: FF("settingsMenu:vibrationInfo")
+        circleInfoText: II("settingsMenu:vibrationInfo")
       }) : null
     }
-    var nF = yF(87),
-      IF = yF(12989),
-      DF = yF(1824),
-      WF = yF(1798),
-      KF = yF(1867),
-      cF = yF(12994);
+    var DI = eI(97),
+      OI = eI(12832),
+      MI = eI(1771),
+      NI = eI(1743),
+      ZI = eI(1794),
+      jI = eI(12837);
 
-    function mF(FF) {
+    function QI(II) {
       let {
-        className: LF,
-        keepPlace: yF
-      } = FF;
-      return yF ? (0, wF.jsx)("div", {
-        className: uF()(LF, "Placeholder")
+        className: LI,
+        keepPlace: eI
+      } = II;
+      return eI ? (0, dI.jsx)("div", {
+        className: fI()(LI, "Placeholder")
       }) : null
     }
 
-    function hF(FF) {
+    function iI(II) {
       let {
-        id: LF,
-        elements: yF,
-        actionButtons: VF,
-        keyNames: UF,
-        className: ZF,
-        keepPlace: pF,
-        onHidden: uF
-      } = FF;
+        id: LI,
+        elements: eI,
+        actionButtons: XI,
+        keyNames: aI,
+        className: KI,
+        keepPlace: SI,
+        onHidden: fI
+      } = II;
       const {
-        t: HF
-      } = (0, EF.H)();
-      if (!cF.h[LF].hide) return (0, wF.jsx)(mF, {
-        className: ZF,
-        keepPlace: pF
+        t: GI
+      } = (0, AI.C)();
+      if (!jI.k[LI].hide) return (0, dI.jsx)(QI, {
+        className: KI,
+        keepPlace: SI
       });
-      const rF = (0, fF.z)(yF, LF);
-      return (0, wF.jsx)(NF.R, {
-        className: ZF,
-        ariaLabel: HF(rF ? "hudLayout:showElement" : "hudLayout:hideElement", {
-          name: (0, cF.w)(LF, VF, HF, UF)
+      const yI = (0, sI.w)(eI, LI);
+      return (0, dI.jsx)(uI.W, {
+        className: KI,
+        ariaLabel: GI(yI ? "hudLayout:showElement" : "hudLayout:hideElement", {
+          name: (0, jI.t)(LI, XI, GI, aI)
         }),
-        pressed: !rF,
+        pressed: !yI,
         onClick: () => {
-          uF(LF, !rF)
+          fI(LI, !yI)
         },
-        children: (0, wF.jsx)(DF.b, {
-          name: rF ? "eye-slash" : "eye"
+        children: (0, dI.jsx)(MI.d, {
+          name: yI ? "eye-slash" : "eye"
         })
       })
     }
 
-    function zF(FF) {
-      var LF, yF;
+    function VI(II) {
+      var LI, eI;
       let {
-        id: VF,
-        elements: UF,
-        actionButtons: ZF,
-        keyNames: pF,
-        className: uF,
-        keepPlace: HF,
-        onlyWhenMoved: rF,
-        locked: AF,
-        sizeOnly: CF = !1,
-        onReset: JF
-      } = FF;
+        id: XI,
+        elements: aI,
+        actionButtons: KI,
+        keyNames: SI,
+        className: fI,
+        keepPlace: GI,
+        onlyWhenMoved: yI,
+        locked: TI,
+        sizeOnly: HI = !1,
+        onReset: vI
+      } = II;
       const {
-        t: GF
-      } = (0, EF.H)(), eF = CF ? 1 === (null !== (LF = null === (yF = UF[VF]) || void 0 === yF ? void 0 : yF[2]) && void 0 !== LF ? LF : 1) : (0, fF.W)(UF[VF]);
-      return rF && eF ? (0, wF.jsx)(mF, {
-        className: uF,
-        keepPlace: HF
-      }) : (0, wF.jsx)(NF.R, {
-        className: uF,
-        disabled: eF || AF,
-        ariaLabel: GF("hudLayout:resetElement", {
-          name: (0, cF.w)(VF, ZF, GF, pF)
+        t: cI
+      } = (0, AI.C)(), JI = HI ? 1 === (null !== (LI = null === (eI = aI[XI]) || void 0 === eI ? void 0 : eI[2]) && void 0 !== LI ? LI : 1) : (0, sI.M)(aI[XI]);
+      return yI && JI ? (0, dI.jsx)(QI, {
+        className: fI,
+        keepPlace: GI
+      }) : (0, dI.jsx)(uI.W, {
+        className: fI,
+        disabled: JI || TI,
+        ariaLabel: cI("hudLayout:resetElement", {
+          name: (0, jI.t)(XI, KI, cI, SI)
         }),
         analyticsClick: {
           id: "hud_layout.reset_element",
-          value: VF
+          value: XI
         },
-        onClick: FF => {
-          rF && sF(FF.currentTarget), JF(VF)
+        onClick: II => {
+          yI && YI(II.currentTarget), vI(XI)
         },
-        children: (0, wF.jsx)(DF.b, {
+        children: (0, dI.jsx)(MI.d, {
           name: "rotate-left"
         })
       })
     }
 
-    function BF(FF) {
+    function EI(II) {
       let {
-        id: LF,
-        actionButtons: yF,
-        keyNames: VF,
-        className: UF,
-        keepPlace: ZF,
-        locked: pF,
-        lockable: uF,
-        onLocked: HF
-      } = FF;
+        id: LI,
+        actionButtons: eI,
+        keyNames: XI,
+        className: aI,
+        keepPlace: KI,
+        locked: SI,
+        lockable: fI,
+        onLocked: GI
+      } = II;
       const {
-        t: rF
-      } = (0, EF.H)();
-      return uF || pF ? (0, wF.jsx)(NF.R, {
-        className: UF,
-        ariaLabel: rF(pF ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
-          name: (0, cF.w)(LF, yF, rF, VF)
+        t: yI
+      } = (0, AI.C)();
+      return fI || SI ? (0, dI.jsx)(uI.W, {
+        className: aI,
+        ariaLabel: yI(SI ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
+          name: (0, jI.t)(LI, eI, yI, XI)
         }),
-        pressed: pF,
-        active: pF,
+        pressed: SI,
+        active: SI,
         analyticsClick: {
           id: "hud_layout.edit",
-          value: `${pF?"unlock":"lock"}:${LF}`
+          value: `${SI?"unlock":"lock"}:${LI}`
         },
         onClick: () => {
-          HF(LF, !pF)
+          GI(LI, !SI)
         },
-        children: (0, wF.jsx)(DF.b, {
-          name: pF ? "lock" : "lock-open"
+        children: (0, dI.jsx)(MI.d, {
+          name: SI ? "lock" : "lock-open"
         })
-      }) : (0, wF.jsx)(mF, {
-        className: UF,
-        keepPlace: ZF
+      }) : (0, dI.jsx)(QI, {
+        className: aI,
+        keepPlace: KI
       })
     }
 
-    function oF(FF) {
+    function xI(II) {
       let {
-        className: LF,
-        open: yF,
-        name: VF,
-        onToggle: UF
-      } = FF;
+        className: LI,
+        open: eI,
+        name: XI,
+        onToggle: aI
+      } = II;
       const {
-        t: ZF
-      } = (0, EF.H)();
-      return (0, wF.jsx)(NF.R, {
-        className: LF,
-        ariaLabel: ZF(yF ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
-          name: VF
+        t: KI
+      } = (0, AI.C)();
+      return (0, dI.jsx)(uI.W, {
+        className: LI,
+        ariaLabel: KI(eI ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
+          name: XI
         }),
-        pressed: yF,
+        pressed: eI,
         analyticsClick: {
           id: "hud_layout.children",
-          value: yF ? "close" : "open"
+          value: eI ? "close" : "open"
         },
         onClick: () => {
-          UF(!yF)
+          aI(!eI)
         },
-        children: (0, wF.jsx)(DF.b, {
-          name: yF ? "angle-up" : "angle-down"
+        children: (0, dI.jsx)(MI.d, {
+          name: eI ? "angle-up" : "angle-down"
         })
       })
     }
 
-    function sF(FF) {
-      const LF = FF.closest("[data-hud-row]"),
-        yF = null === LF || void 0 === LF ? void 0 : LF.querySelector(".HudElementRowName");
-      LF && yF && function(FF, LF) {
-        var yF;
-        FF.contains(document.activeElement) && LF.focus({
+    function YI(II) {
+      const LI = II.closest("[data-hud-row]"),
+        eI = null === LI || void 0 === LI ? void 0 : LI.querySelector(".HudElementRowName");
+      LI && eI && function(II, LI) {
+        var eI;
+        II.contains(document.activeElement) && LI.focus({
           preventScroll: !0
-        }), null === (yF = (0, KF.d)()) || void 0 === yF || yF.handOverPadFocus(FF, LF)
-      }(LF, yF)
+        }), null === (eI = (0, ZI.i)()) || void 0 === eI || eI.handOverPadFocus(II, LI)
+      }(LI, eI)
     }
 
-    function SF() {
+    function rI() {
       const {
-        t: FF
-      } = (0, EF.H)();
-      return (0, wF.jsx)(NF.R, {
+        t: II
+      } = (0, AI.C)();
+      return (0, dI.jsx)(uI.W, {
         className: "HudFixJoystickButton",
         analyticsClick: {
           id: "hud_layout.fix_joystick"
         },
-        onClick: FF => {
-          sF(FF.currentTarget), rF.b.setClientEscMenuOptions({
+        onClick: II => {
+          YI(II.currentTarget), yI.e.setClientEscMenuOptions({
             joystickMode: "fixed_shown"
           })
         },
-        children: FF("hudLayout:fixJoystick")
+        children: II("hudLayout:fixJoystick")
       })
     }
-    var lF = yF(1563),
-      OF = yF(4973),
-      jF = yF(5726),
-      YF = yF(13002),
-      xF = yF(13009);
-    const TF = 1.65,
-      iF = .68,
-      dF = 1,
-      FL = 14,
+    var RI = eI(1543),
+      qI = eI(4910),
+      tI = eI(5594),
+      gI = eI(12844),
+      PI = eI(12846);
+    const bI = 1.65,
+      kI = .68,
+      oI = 1,
+      IL = 14,
       LL = /[\u2e80-\ua4cf\uac00-\ud7af\uf900-\ufaff\uff00-\uffef\u{20000}-\u{3fffd}\p{Extended_Pictographic}]/u,
-      yL = 5,
-      EL = ["Above", "Below", "Left", "Right"],
-      VL = (FF, LF) => FF.left <= LF.left && FF.top <= LF.top && FF.right >= LF.right && FF.bottom >= LF.bottom;
-    var UL = yF(4367),
-      ZL = yF(4380),
-      pL = yF(6148),
-      uL = yF(439),
-      HL = yF(1945),
-      NL = yF(13016),
-      rL = yF(4288);
-    const AL = FF => ({
-      [cF.d]: FF
+      eL = 5,
+      AL = ["Above", "Below", "Left", "Right"],
+      XL = (II, LI) => II.left <= LI.left && II.top <= LI.top && II.right >= LI.right && II.bottom >= LI.bottom;
+    var aL = eI(4269),
+      KL = eI(4284),
+      SL = eI(5982),
+      fL = eI(441),
+      GL = eI(1864),
+      uL = eI(12850),
+      yL = eI(4177);
+    const TL = II => ({
+      [jI.g]: II
     });
 
-    function CL(FF) {
+    function HL(II) {
       let {
-        id: LF,
-        slot: yF,
-        icon: EF,
-        label: UF,
-        hidden: ZF,
-        className: pF,
-        face: HF
-      } = FF;
-      const NF = (0, VF.useRef)(null);
-      return (0, VF.useLayoutEffect)((() => {
-        HF && NF.current && (0, NL.l)(NF.current, HF)
-      }), [HF]), (0, wF.jsxs)("div", {
-        className: uF()("TouchKeyHit", `TouchSlot${yF}`, pF, {
-          HudPreviewGhost: ZF.has(LF)
+        id: LI,
+        slot: eI,
+        icon: AI,
+        label: aI,
+        hidden: KI,
+        className: SI,
+        face: GI
+      } = II;
+      const uI = (0, XI.useRef)(null);
+      return (0, XI.useLayoutEffect)((() => {
+        GI && uI.current && (0, uL.i)(uI.current, GI)
+      }), [GI]), (0, dI.jsxs)("div", {
+        className: fI()("TouchKeyHit", `TouchSlot${eI}`, SI, {
+          HudPreviewGhost: KI.has(LI)
         }),
-        ...AL(LF),
-        children: [HF && (0, wF.jsx)("div", {
-          ref: NF,
-          className: uF()("TouchKey", {
-            Labelled: HF.classList.contains("Labelled")
+        ...TL(LI),
+        children: [GI && (0, dI.jsx)("div", {
+          ref: uI,
+          className: fI()("TouchKey", {
+            Labelled: GI.classList.contains("Labelled")
           })
-        }), !HF && (0, wF.jsxs)("div", {
-          className: uF()("TouchKey", {
-            Labelled: void 0 !== UF
+        }), !GI && (0, dI.jsxs)("div", {
+          className: fI()("TouchKey", {
+            Labelled: void 0 !== aI
           }),
-          children: [EF && (0, wF.jsx)(DF.b, {
-            name: EF
-          }), void 0 !== UF && (0, wF.jsx)("span", {
+          children: [AI && (0, dI.jsx)(MI.d, {
+            name: AI
+          }), void 0 !== aI && (0, dI.jsx)("span", {
             className: "TouchKeyLabel",
-            children: UF
+            children: aI
           })]
         })]
       })
     }
 
-    function JL(FF) {
+    function vL(II) {
       let {
-        item: LF,
-        selected: yF
-      } = FF;
-      const EF = (0, VF.useRef)(null);
-      return (0, VF.useLayoutEffect)((() => {
-        EF.current && (0, NL.l)(EF.current, LF)
-      }), [LF]), (0, wF.jsx)("div", {
-        ref: EF,
-        className: uF()("InvenItem", {
-          Selected: yF
+        item: LI,
+        selected: eI
+      } = II;
+      const AI = (0, XI.useRef)(null);
+      return (0, XI.useLayoutEffect)((() => {
+        AI.current && (0, uL.i)(AI.current, LI)
+      }), [LI]), (0, dI.jsx)("div", {
+        ref: AI,
+        className: fI()("InvenItem", {
+          Selected: eI
         })
       })
     }
-    const GL = {
+    const cL = {
       emotes: "face-smile",
       perspective: "video",
       settings: "gear",
@@ -434,62 +434,62 @@ export const modules = {
       social: "user-group"
     };
 
-    function eL(FF) {
+    function JL(II) {
       let {
-        id: LF,
-        hidden: yF,
-        parked: EF,
-        unslotted: VF
-      } = FF;
-      return (0, wF.jsx)("div", {
-        className: uF()("TopRightIcon", ZL.n[LF], {
-          HudPreviewGhost: yF.has(LF),
-          [UL.c]: void 0 !== EF,
-          [UL.d]: VF
+        id: LI,
+        hidden: eI,
+        parked: AI,
+        unslotted: XI
+      } = II;
+      return (0, dI.jsx)("div", {
+        className: fI()("TopRightIcon", KL.s[LI], {
+          HudPreviewGhost: eI.has(LI),
+          [aL.d]: void 0 !== AI,
+          [aL.f]: XI
         }),
-        style: void 0 === EF ? void 0 : {
-          "--parked": EF
+        style: void 0 === AI ? void 0 : {
+          "--parked": AI
         },
-        children: (0, wF.jsx)("div", {
+        children: (0, dI.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          ...AL(LF),
-          children: (0, wF.jsx)("div", {
+          ...TL(LI),
+          children: (0, dI.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, wF.jsx)(DF.b, {
-              name: GL[LF]
+            children: (0, dI.jsx)(MI.d, {
+              name: cL[LI]
             })
           })
         })
       })
     }
 
-    function bL(FF) {
+    function BL(II) {
       let {
-        portraitPhone: LF,
-        hidden: yF,
-        moved: EF
-      } = FF;
-      const VF = [...fF.S].reverse(),
-        UF = VF.filter((FF => yF.has(FF) && !EF.has(FF))),
-        ZF = (0, rL.c)();
-      return (0, wF.jsx)("div", {
-        className: uF()("TopRightIcons TouchInGame", {
-          Column: LF
+        portraitPhone: LI,
+        hidden: eI,
+        moved: AI
+      } = II;
+      const XI = [...sI.H].reverse(),
+        aI = XI.filter((II => eI.has(II) && !AI.has(II))),
+        KI = (0, yL.d)();
+      return (0, dI.jsx)("div", {
+        className: fI()("TopRightIcons TouchInGame", {
+          Column: LI
         }),
-        children: VF.map((FF => {
-          const LF = UF.indexOf(FF);
-          return [(0, wF.jsx)(eL, {
-            id: FF,
-            hidden: yF,
-            parked: LF < 0 ? void 0 : LF,
-            unslotted: yF.has(FF) && EF.has(FF)
-          }, FF), "settings" === FF && ZF && (0, wF.jsx)("div", {
+        children: XI.map((II => {
+          const LI = aI.indexOf(II);
+          return [(0, dI.jsx)(JL, {
+            id: II,
+            hidden: eI,
+            parked: LI < 0 ? void 0 : LI,
+            unslotted: eI.has(II) && AI.has(II)
+          }, II), "settings" === II && KI && (0, dI.jsx)("div", {
             className: "TopRightIcon TopRightPlayerList",
-            children: (0, wF.jsx)("div", {
+            children: (0, dI.jsx)("div", {
               className: "UiItemIcon SmallTextBold",
-              children: (0, wF.jsx)("div", {
+              children: (0, dI.jsx)("div", {
                 className: "ScaleOnHover",
-                children: (0, wF.jsx)(DF.b, {
+                children: (0, dI.jsx)(MI.d, {
                   name: "list"
                 })
               })
@@ -499,77 +499,77 @@ export const modules = {
       })
     }
 
-    function vL(FF) {
+    function hL(II) {
       let {
-        social: LF,
-        hidden: yF,
-        moved: EF
-      } = FF;
-      const VF = fF.db.filter((FF => LF || "social" !== FF)),
-        UF = VF.filter((FF => yF.has(FF) && !EF.has(FF)));
-      return (0, wF.jsx)("div", {
+        social: LI,
+        hidden: eI,
+        moved: AI
+      } = II;
+      const XI = sI.Y.filter((II => LI || "social" !== II)),
+        aI = XI.filter((II => eI.has(II) && !AI.has(II)));
+      return (0, dI.jsx)("div", {
         className: "LeftMenuButtons",
-        ...AL("menuRow"),
-        children: VF.map((FF => {
-          const LF = UF.indexOf(FF);
-          return (0, wF.jsxs)("div", {
-            className: uF()("SecondaryButton LeftMenuButton", ZL.n[FF], {
-              HudPreviewGhost: yF.has(FF),
-              [UL.c]: LF >= 0
+        ...TL("menuRow"),
+        children: XI.map((II => {
+          const LI = aI.indexOf(II);
+          return (0, dI.jsxs)("div", {
+            className: fI()("SecondaryButton LeftMenuButton", KL.s[II], {
+              HudPreviewGhost: eI.has(II),
+              [aL.d]: LI >= 0
             }),
-            style: LF < 0 ? void 0 : {
-              "--parked": LF
+            style: LI < 0 ? void 0 : {
+              "--parked": LI
             },
-            ...AL(FF),
-            children: ["settings" === FF && (0, wF.jsx)(HL.c, {
+            ...TL(II),
+            children: ["settings" === II && (0, dI.jsx)(GL.e, {
               showFace: !0,
               faceHat: !1,
               loading: !1
-            }), "settings" !== FF && (0, wF.jsx)(DF.b, {
-              name: GL[FF]
+            }), "settings" !== II && (0, dI.jsx)(MI.d, {
+              name: cL[II]
             })]
-          }, FF)
+          }, II)
         }))
       })
     }
 
-    function QL() {
-      return (0, wF.jsx)("div", {
+    function pL() {
+      return (0, dI.jsx)("div", {
         className: "SocialBarContainer",
-        children: (0, wF.jsx)("div", {
+        children: (0, dI.jsx)("div", {
           className: "SocialBarOuter",
-          children: (0, wF.jsx)("div", {
+          children: (0, dI.jsx)("div", {
             className: "SocialBar",
-            children: (0, wF.jsx)("div", {
+            children: (0, dI.jsx)("div", {
               className: "CondensedSocialBarInner",
-              children: (0, wF.jsx)("div", {
+              children: (0, dI.jsx)("div", {
                 className: "CondensedSectionsContainer",
-                children: (0, wF.jsxs)("div", {
+                children: (0, dI.jsxs)("div", {
                   className: "CondensedSections",
-                  children: [(0, wF.jsxs)("div", {
+                  children: [(0, dI.jsxs)("div", {
                     className: "CondensedSection CondensedSectionFriendRequests",
-                    children: [(0, wF.jsx)("div", {
+                    children: [(0, dI.jsx)("div", {
                       className: "CondensedSectionValue",
                       children: "0"
-                    }), (0, wF.jsx)("div", {
+                    }), (0, dI.jsx)("div", {
                       className: "CondensedSectionIcon",
-                      children: (0, wF.jsx)(DF.b, {
+                      children: (0, dI.jsx)(MI.d, {
                         name: "user-clock"
                       })
                     })]
-                  }), (0, wF.jsx)("div", {
+                  }), (0, dI.jsx)("div", {
                     className: "SocialBarDividerContainer",
-                    children: (0, wF.jsx)("div", {
+                    children: (0, dI.jsx)("div", {
                       className: "SocialBarDivider"
                     })
-                  }), (0, wF.jsxs)("div", {
+                  }), (0, dI.jsxs)("div", {
                     className: "CondensedSection CondensedSectionOnlineFriends",
-                    children: [(0, wF.jsx)("div", {
+                    children: [(0, dI.jsx)("div", {
                       className: "CondensedSectionValue",
                       children: "0"
-                    }), (0, wF.jsx)("div", {
+                    }), (0, dI.jsx)("div", {
                       className: "CondensedSectionIcon",
-                      children: (0, wF.jsx)(DF.b, {
+                      children: (0, dI.jsx)(MI.d, {
                         name: "user"
                       })
                     })]
@@ -581,7 +581,7 @@ export const modules = {
         })
       })
     }
-    const ML = [{
+    const zL = [{
       icon: "person-running",
       labelKey: "hudLayout:previewEffectSpeed",
       level: 2,
@@ -598,61 +598,61 @@ export const modules = {
       leftMs: null
     }];
 
-    function wL(FF) {
+    function dL(II) {
       let {
-        ghost: LF
-      } = FF;
+        ghost: LI
+      } = II;
       const {
-        t: yF
-      } = (0, EF.H)();
-      return (0, wF.jsx)("div", {
-        className: uF()("EffectInfosWrapper", {
-          HudPreviewGhost: LF
+        t: eI
+      } = (0, AI.C)();
+      return (0, dI.jsx)("div", {
+        className: fI()("EffectInfosWrapper", {
+          HudPreviewGhost: LI
         }),
-        ...AL("effects"),
-        children: ML.map((FF => {
+        ...TL("effects"),
+        children: zL.map((II => {
           let {
-            icon: LF,
-            labelKey: EF,
-            level: VF,
-            leftMs: UF
-          } = FF;
-          return (0, wF.jsxs)("div", {
+            icon: LI,
+            labelKey: AI,
+            level: XI,
+            leftMs: aI
+          } = II;
+          return (0, dI.jsxs)("div", {
             className: "EffectInfo",
-            children: [(0, wF.jsx)("span", {
+            children: [(0, dI.jsx)("span", {
               className: "EffectInfoIcon HudPreviewEffectIcon",
-              children: (0, wF.jsx)(DF.b, {
-                name: LF
+              children: (0, dI.jsx)(MI.d, {
+                name: LI
               })
-            }), (0, wF.jsxs)("div", {
-              className: uF()("EffectInfoRightSide", {
-                Untimed: null === UF
+            }), (0, dI.jsxs)("div", {
+              className: fI()("EffectInfoRightSide", {
+                Untimed: null === aI
               }),
-              children: [(0, wF.jsxs)("div", {
+              children: [(0, dI.jsxs)("div", {
                 className: "EffectInfoNameWrapper",
-                children: [(0, wF.jsx)("div", {
+                children: [(0, dI.jsx)("div", {
                   className: "EffectInfoName SmallTextBold",
-                  children: yF(EF)
-                }), VF > 1 && (0, wF.jsx)("div", {
+                  children: eI(AI)
+                }), XI > 1 && (0, dI.jsx)("div", {
                   className: "EffectInfoName SmallTextBold",
-                  children: (0, uL.B)(VF)
+                  children: (0, fL.G)(XI)
                 })]
-              }), null !== UF && (0, wF.jsx)("div", {
+              }), null !== aI && (0, dI.jsx)("div", {
                 className: "EffectInfoDuration SmallTextLight",
-                children: (0, uL.X)(UF)
+                children: (0, fL._)(aI)
               })]
             })]
-          }, EF)
+          }, AI)
         }))
       })
     }
-    var aL = yF(6874),
-      RL = yF(13025);
-    const qL = {
+    var CL = eI(6744),
+      wL = eI(12858);
+    const mL = {
         J: "JumpKey",
         C: "CrouchKey"
       },
-      gL = {
+      UL = {
         P: {
           icon: "crosshairs",
           labelKey: "touchKeys:scope"
@@ -662,8 +662,8 @@ export const modules = {
           labelKey: "touchKeys:fly"
         }
       },
-      fL = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
-      tL = {
+      sL = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+      WL = {
         0: "swords",
         1: "hammer",
         2: "cube",
@@ -671,94 +671,94 @@ export const modules = {
         5: "cookie"
       };
 
-    function XL(FF) {
+    function FL(II) {
       let {
-        presence: LF,
-        portraitPhone: yF,
-        hidden: VF,
-        actionButtons: UF,
-        joystickFixed: ZF,
-        keysAbove: pF,
-        auraBar: NF,
-        moved: rF,
-        newHud: CF = !1
-      } = FF;
+        presence: LI,
+        portraitPhone: eI,
+        hidden: XI,
+        actionButtons: aI,
+        joystickFixed: KI,
+        keysAbove: SI,
+        auraBar: uI,
+        moved: yI,
+        newHud: HI = !1
+      } = II;
       const {
-        t: JF
-      } = (0, EF.H)(), {
-        faces: GF,
-        items: eF
-      } = LF, bF = FF => ({
-        HudPreviewGhost: (0, cF.L)(FF, CF).some((FF => VF.has(FF)))
-      }), vF = (0, wF.jsxs)("div", {
+        t: vI
+      } = (0, AI.C)(), {
+        faces: cI,
+        items: JI
+      } = LI, BI = II => ({
+        HudPreviewGhost: (0, jI.D)(II, HI).some((II => XI.has(II)))
+      }), hI = (0, dI.jsxs)("div", {
         className: "InGameHeader",
-        children: [(0, wF.jsx)("div", {
+        children: [(0, dI.jsx)("div", {
           className: "InGameHeaderLogo",
           children: "bloxd.io"
-        }), (0, wF.jsx)("div", {
+        }), (0, dI.jsx)("div", {
           className: "InGameHeaderSpacer"
-        }), (0, wF.jsx)("div", {
+        }), (0, dI.jsx)("div", {
           className: "InGameHeaderGameName",
-          children: JF("hudLayout:previewGameName")
+          children: vI("hudLayout:previewGameName")
         })]
       });
-      return (0, wF.jsxs)("div", {
-        className: uF()("InGameUi HudPreviewInGameUi", {
-          [aL.e]: CF
+      return (0, dI.jsxs)("div", {
+        className: fI()("InGameUi HudPreviewInGameUi", {
+          [CL.e]: HI
         }),
-        children: [CF && (0, wF.jsxs)("div", {
-          className: RL.o,
-          children: [vF, (0, wF.jsx)(vL, {
-            social: AF.featureFlags.useSocialFeatures,
-            hidden: VF,
-            moved: rF
+        children: [HI && (0, dI.jsxs)("div", {
+          className: wL.i,
+          children: [hI, (0, dI.jsx)(hL, {
+            social: TI.featureFlags.useSocialFeatures,
+            hidden: XI,
+            moved: yI
           })]
-        }), !CF && (0, wF.jsx)("div", {
+        }), !HI && (0, dI.jsx)("div", {
           className: "InGameHeaderContainer Touchscreen",
-          children: vF
-        }), (0, wF.jsx)("div", {
+          children: hI
+        }), (0, dI.jsx)("div", {
           className: "TopLeftElements",
-          children: (0, wF.jsx)("div", {
+          children: (0, dI.jsx)("div", {
             className: "InGameHeaderAndChat",
-            children: (0, wF.jsxs)("div", {
-              className: uF()("Chat", {
-                MinTouchText: CF
+            children: (0, dI.jsxs)("div", {
+              className: fI()("Chat", {
+                MinTouchText: HI
               }),
-              children: [(0, wF.jsx)("div", {
+              children: [(0, dI.jsx)("div", {
                 className: "ChatMessages HideScrollbar",
-                children: [JF("hudLayout:previewChatLine"), JF("hudLayout:previewChatJoined", {
+                children: [vI("hudLayout:previewChatLine"), vI("hudLayout:previewChatJoined", {
                   name: "Arthur"
-                }), JF("hudLayout:previewChatJoined", {
+                }), vI("hudLayout:previewChatJoined", {
                   name: "Alex"
-                })].map((FF => (0, wF.jsx)("div", {
+                })].map((II => (0, dI.jsx)("div", {
                   className: "MessageWrapper",
-                  children: (0, wF.jsx)("div", {
+                  children: (0, dI.jsx)("div", {
                     className: "TextFromServer",
-                    children: (0, wF.jsx)("div", {
+                    children: (0, dI.jsx)("div", {
                       className: "IndividualText",
-                      children: FF
+                      children: II
                     })
                   })
-                }, FF)))
-              }), !CF && (0, wF.jsxs)("div", {
+                }, II)))
+              }), !HI && (0, dI.jsxs)("div", {
                 className: "ChatIcons",
-                children: [(0, wF.jsx)("button", {
+                children: [(0, dI.jsx)("button", {
                   type: "button",
                   tabIndex: -1,
-                  className: uF()("ChatIconWrapper SmallTextLight", bF("chat")),
-                  ...AL("chat"),
-                  children: (0, wF.jsx)(DF.b, {
+                  className: fI()("ChatIconWrapper SmallTextLight", BI("chat")),
+                  ...TL("chat"),
+                  children: (0, dI.jsx)(MI.d, {
                     name: "comment-dots",
                     className: "ChatIcon"
                   })
-                }), (0, wF.jsx)("div", {
+                }), (0, dI.jsx)("div", {
                   className: "QuickChat",
-                  children: (0, wF.jsx)("button", {
+                  children: (0, dI.jsx)("button", {
                     type: "button",
                     tabIndex: -1,
-                    className: uF()("QuickChatIconWrapper SmallTextLight", bF("quickChat")),
-                    ...AL("quickChat"),
-                    children: (0, wF.jsx)(DF.b, {
+                    className: fI()("QuickChatIconWrapper SmallTextLight", BI("quickChat")),
+                    ...TL("quickChat"),
+                    children: (0, dI.jsx)(MI.d, {
                       name: "message-lines",
                       className: "QuickChatIcon"
                     })
@@ -767,262 +767,262 @@ export const modules = {
               })]
             })
           })
-        }), !CF && (0, wF.jsx)("div", {
+        }), !HI && (0, dI.jsx)("div", {
           className: "RightElements RightElementsTouchscreen",
-          children: (0, wF.jsxs)("div", {
+          children: (0, dI.jsxs)("div", {
             className: "TopRightElements",
-            children: [(0, wF.jsx)("div", {
+            children: [(0, dI.jsx)("div", {
               className: "TopRightElementsLeft",
-              children: (0, wF.jsx)("div", {
+              children: (0, dI.jsx)("div", {
                 className: "TopRightIconsContainer",
-                ...AL("menu"),
-                children: (0, wF.jsx)(bL, {
-                  portraitPhone: yF,
-                  hidden: VF,
-                  moved: rF
+                ...TL("menu"),
+                children: (0, dI.jsx)(BL, {
+                  portraitPhone: eI,
+                  hidden: XI,
+                  moved: yI
                 })
               })
-            }), AF.featureFlags.useSocialFeatures && (0, wF.jsx)("div", {
+            }), TI.featureFlags.useSocialFeatures && (0, dI.jsx)("div", {
               className: "TopRightElementsRight",
-              children: (0, wF.jsx)(QL, {})
+              children: (0, dI.jsx)(pL, {})
             })]
           })
-        }), (0, wF.jsx)("div", {
+        }), (0, dI.jsx)("div", {
           className: "HudPreviewCrosshair"
-        }), (0, wF.jsx)("div", {
+        }), (0, dI.jsx)("div", {
           className: "TouchInteractHit HudPreviewInteract",
-          children: (0, wF.jsxs)("div", {
+          children: (0, dI.jsxs)("div", {
             className: "TouchInteractKey",
-            ...AL("interact"),
-            children: [(0, wF.jsx)("div", {
+            ...TL("interact"),
+            children: [(0, dI.jsx)("div", {
               className: "TouchInteractIcon",
-              children: (0, wF.jsx)(DF.b, {
+              children: (0, dI.jsx)(MI.d, {
                 name: "hand-back-point-up"
               })
-            }), (0, wF.jsx)("div", {
-              children: JF("hudLayout:previewInteract")
+            }), (0, dI.jsx)("div", {
+              children: vI("hudLayout:previewInteract")
             })]
           })
-        }), (0, wF.jsx)("div", {
+        }), (0, dI.jsx)("div", {
           className: "BottomCentre",
-          children: (0, wF.jsxs)("div", {
+          children: (0, dI.jsxs)("div", {
             className: "BottomElements",
-            children: [(0, wF.jsx)("div", {
+            children: [(0, dI.jsx)("div", {
               className: "BottomLeftElements Touch",
-              children: (0, wF.jsx)(wL, {
-                ghost: VF.has("effects")
+              children: (0, dI.jsx)(dL, {
+                ghost: XI.has("effects")
               })
-            }), (0, wF.jsxs)("div", {
+            }), (0, dI.jsxs)("div", {
               className: "BottomMiddleElements",
-              children: [(0, wF.jsx)("div", {
+              children: [(0, dI.jsx)("div", {
                 className: "BottomScreenStatBarList",
-                ...AL("hotbar"),
-                children: (0, wF.jsx)("div", {
+                ...TL("hotbar"),
+                children: (0, dI.jsx)("div", {
                   className: "BottomScreenStatBarWrapper",
-                  children: (0, wF.jsxs)("div", {
+                  children: (0, dI.jsxs)("div", {
                     className: "BottomScreenStatBarBackground",
-                    children: [(0, wF.jsx)("div", {
+                    children: [(0, dI.jsx)("div", {
                       className: "BottomScreenStatBar HealthBar",
                       style: {
                         transform: "scaleX(0.8)",
                         transformOrigin: "left center"
                       }
-                    }), (0, wF.jsxs)("div", {
+                    }), (0, dI.jsxs)("div", {
                       className: "BottomScreenStatBarText SmallTextBold",
-                      children: [(0, wF.jsx)(DF.b, {
+                      children: [(0, dI.jsx)(MI.d, {
                         name: "heart"
                       }), " 80/100"]
                     })]
                   })
                 })
-              }), NF && (0, wF.jsxs)("div", {
+              }), uI && (0, dI.jsxs)("div", {
                 className: "AuraBarWrapper",
-                children: [(0, wF.jsxs)("div", {
+                children: [(0, dI.jsxs)("div", {
                   className: "AuraBarLabel SmallTextBold",
-                  children: [(0, wF.jsx)("img", {
+                  children: [(0, dI.jsx)("img", {
                     className: "AuraBarLabelImage",
-                    src: (0, pL.e)("glint"),
+                    src: (0, SL.f)("glint"),
                     alt: ""
-                  }), (0, wF.jsx)("div", {
+                  }), (0, dI.jsx)("div", {
                     className: "AuraBarLabelText",
                     children: "0"
                   })]
-                }), (0, wF.jsx)(HF.d, {
+                }), (0, dI.jsx)(GI.b, {
                   level: 2,
                   surface: "page",
                   className: "AuraBar",
-                  children: (0, wF.jsx)("div", {
+                  children: (0, dI.jsx)("div", {
                     className: "AuraBarBackground",
                     style: {
                       width: "40%"
                     }
                   })
                 })]
-              }), (0, wF.jsx)("div", {
+              }), (0, dI.jsx)("div", {
                 className: "HotBarRow",
-                children: (0, wF.jsx)("div", {
-                  className: uF()("HotBarContainer Touch", {
-                    KeysAbove: pF
+                children: (0, dI.jsx)("div", {
+                  className: fI()("HotBarContainer Touch", {
+                    KeysAbove: SI
                   }),
-                  children: (0, wF.jsxs)("div", {
+                  children: (0, dI.jsxs)("div", {
                     className: "HotBar",
-                    ...AL("hotbar"),
-                    children: [(0, wF.jsxs)("div", {
-                      className: uF()("TouchInventoryKeys", {
-                        NoAuraBar: !NF
+                    ...TL("hotbar"),
+                    children: [(0, dI.jsxs)("div", {
+                      className: fI()("TouchInventoryKeys", {
+                        NoAuraBar: !uI
                       }),
-                      children: [(0, wF.jsx)("div", {
-                        className: uF()("TouchInventoryKey ShopKey", bF("shop"), {
-                          Hidden: !LF.shop
+                      children: [(0, dI.jsx)("div", {
+                        className: fI()("TouchInventoryKey ShopKey", BI("shop"), {
+                          Hidden: !LI.shop
                         }),
-                        ...AL("shop"),
-                        children: (0, wF.jsx)("div", {
+                        ...TL("shop"),
+                        children: (0, dI.jsx)("div", {
                           className: "UiItemIcon SmallTextBold",
-                          children: (0, wF.jsx)("div", {
+                          children: (0, dI.jsx)("div", {
                             className: "ScaleOnHover",
-                            children: (0, wF.jsx)(DF.b, {
+                            children: (0, dI.jsx)(MI.d, {
                               name: "cart-shopping"
                             })
                           })
                         })
-                      }), (0, wF.jsx)("div", {
-                        className: uF()("TouchInventoryKey BagKey", bF("bag"), {
-                          Hidden: !LF.bag
+                      }), (0, dI.jsx)("div", {
+                        className: fI()("TouchInventoryKey BagKey", BI("bag"), {
+                          Hidden: !LI.bag
                         }),
-                        ...AL("bag"),
-                        children: (0, wF.jsx)("div", {
+                        ...TL("bag"),
+                        children: (0, dI.jsx)("div", {
                           className: "UiItemIcon SmallTextBold",
-                          children: (0, wF.jsx)("div", {
+                          children: (0, dI.jsx)("div", {
                             className: "ScaleOnHover",
-                            children: (0, wF.jsx)(DF.b, {
+                            children: (0, dI.jsx)(MI.d, {
                               name: "backpack"
                             })
                           })
                         })
                       })]
-                    }), (0, wF.jsxs)("div", {
+                    }), (0, dI.jsxs)("div", {
                       className: "HotBarGameItemsContainer",
-                      children: [null !== eF && eF.map(((FF, LF) => (0, wF.jsx)(JL, {
-                        item: FF,
-                        selected: FF.classList.contains("Selected")
-                      }, LF))), null === eF && fL.map((FF => {
-                        const LF = tL[FF];
-                        return (0, wF.jsx)("div", {
-                          className: uF()("InvenItem", {
-                            Selected: 0 === FF
+                      children: [null !== JI && JI.map(((II, LI) => (0, dI.jsx)(vL, {
+                        item: II,
+                        selected: II.classList.contains("Selected")
+                      }, LI))), null === JI && sL.map((II => {
+                        const LI = WL[II];
+                        return (0, dI.jsx)("div", {
+                          className: fI()("InvenItem", {
+                            Selected: 0 === II
                           }),
-                          children: LF && (0, wF.jsx)("div", {
+                          children: LI && (0, dI.jsx)("div", {
                             className: "HudPreviewItem",
-                            children: (0, wF.jsx)(DF.b, {
-                              name: LF
+                            children: (0, dI.jsx)(MI.d, {
+                              name: LI
                             })
                           })
-                        }, FF)
+                        }, II)
                       }))]
                     })]
                   })
                 })
               })]
-            }), (0, wF.jsx)("div", {
+            }), (0, dI.jsx)("div", {
               className: "BottomRightElements",
-              children: (0, wF.jsxs)("div", {
+              children: (0, dI.jsxs)("div", {
                 className: "TouchComponentsButtons",
-                children: [null !== GF && NL.h.map((FF => {
-                  const LF = GF[FF];
-                  return !LF && "U" === FF && UF && GF.A ? (0, wF.jsx)(CL, {
+                children: [null !== cI && uL.g.map((II => {
+                  const LI = cI[II];
+                  return !LI && "U" === II && aI && cI.A ? (0, dI.jsx)(HL, {
                     id: "use",
-                    slot: FF,
+                    slot: II,
                     icon: "hand-back-point-up",
                     className: "HudPreviewContextSlot",
-                    hidden: VF
-                  }, FF) : LF && (0, wF.jsx)(CL, {
-                    id: NL.e[FF],
-                    slot: FF,
-                    face: LF,
-                    className: qL[FF],
-                    hidden: VF
-                  }, FF)
-                })), (0, NL.r)(LF, UF).map((FF => (0, wF.jsx)(CL, {
-                  id: NL.e[FF],
-                  slot: FF,
-                  icon: gL[FF].icon,
-                  label: JF(gL[FF].labelKey),
+                    hidden: XI
+                  }, II) : LI && (0, dI.jsx)(HL, {
+                    id: uL.e[II],
+                    slot: II,
+                    face: LI,
+                    className: mL[II],
+                    hidden: XI
+                  }, II)
+                })), (0, uL.p)(LI, aI).map((II => (0, dI.jsx)(HL, {
+                  id: uL.e[II],
+                  slot: II,
+                  icon: UL[II].icon,
+                  label: vI(UL[II].labelKey),
                   className: "HudPreviewContextSlot",
-                  hidden: VF
-                }, FF))), null === GF && (0, wF.jsxs)(wF.Fragment, {
-                  children: [(0, wF.jsx)(CL, {
+                  hidden: XI
+                }, II))), null === cI && (0, dI.jsxs)(dI.Fragment, {
+                  children: [(0, dI.jsx)(HL, {
                     id: "jump",
                     slot: "J",
                     icon: "arrow-up-from-line",
                     className: "JumpKey",
-                    hidden: VF
-                  }), (0, wF.jsx)(CL, {
+                    hidden: XI
+                  }), (0, dI.jsx)(HL, {
                     id: "crouch",
                     slot: "C",
                     icon: "arrow-down-to-line",
                     className: "CrouchKey",
-                    hidden: VF
-                  }), UF && (0, wF.jsxs)(wF.Fragment, {
-                    children: [(0, wF.jsx)(CL, {
+                    hidden: XI
+                  }), aI && (0, dI.jsxs)(dI.Fragment, {
+                    children: [(0, dI.jsx)(HL, {
                       id: "attack",
                       slot: "A",
                       icon: "swords",
-                      hidden: VF
-                    }), (0, wF.jsx)(CL, {
+                      hidden: XI
+                    }), (0, dI.jsx)(HL, {
                       id: "use",
                       slot: "U",
                       icon: "hand-back-point-up",
-                      hidden: VF
+                      hidden: XI
                     })]
-                  }), (0, NL.j)(UF).map((FF => (0, wF.jsx)(CL, {
-                    id: NL.e[FF],
-                    slot: FF,
-                    icon: gL[FF].icon,
-                    label: JF(gL[FF].labelKey),
-                    hidden: VF
-                  }, FF))), (0, wF.jsx)(CL, {
+                  }), (0, uL.h)(aI).map((II => (0, dI.jsx)(HL, {
+                    id: uL.e[II],
+                    slot: II,
+                    icon: UL[II].icon,
+                    label: vI(UL[II].labelKey),
+                    hidden: XI
+                  }, II))), (0, dI.jsx)(HL, {
                     id: "game",
                     slot: "G",
                     icon: "bolt",
-                    hidden: VF
-                  }), (0, wF.jsx)(CL, {
+                    hidden: XI
+                  }), (0, dI.jsx)(HL, {
                     id: "zoom",
                     slot: "Z",
                     icon: "magnifying-glass-plus",
-                    hidden: VF
-                  }), (0, wF.jsx)(CL, {
+                    hidden: XI
+                  }), (0, dI.jsx)(HL, {
                     id: "drop",
                     slot: "D",
                     icon: "hand-holding-box",
-                    hidden: VF
+                    hidden: XI
                   })]
                 })]
               })
             })]
           })
-        }), (0, wF.jsxs)("div", {
+        }), (0, dI.jsxs)("div", {
           className: "TouchMovementWrapper",
-          children: [(0, wF.jsx)("div", {
+          children: [(0, dI.jsx)("div", {
             className: "JoystickZone HudPreviewJoystickZone",
-            children: (0, wF.jsxs)("div", {
-              className: uF()("Joystick Resting HudPreviewJoystick", {
-                Floating: !ZF
+            children: (0, dI.jsxs)("div", {
+              className: fI()("Joystick Resting HudPreviewJoystick", {
+                Floating: !KI
               }),
-              ...AL("joystick"),
-              children: [(0, wF.jsx)("div", {
+              ...TL("joystick"),
+              children: [(0, dI.jsx)("div", {
                 className: "JoystickBase"
-              }), (0, wF.jsx)("div", {
+              }), (0, dI.jsx)("div", {
                 className: "JoystickKnob"
               })]
             })
-          }), LF.sprint && (0, wF.jsx)("div", {
-            className: uF()("TouchSprintHit", bF("sprint"), {
-              AtHome: !ZF
+          }), LI.sprint && (0, dI.jsx)("div", {
+            className: fI()("TouchSprintHit", BI("sprint"), {
+              AtHome: !KI
             }),
-            ...AL("sprint"),
-            children: (0, wF.jsx)("div", {
+            ...TL("sprint"),
+            children: (0, dI.jsx)("div", {
               className: "TouchKey TouchSprintKey Lit",
-              children: (0, wF.jsx)(DF.b, {
+              children: (0, dI.jsx)(MI.d, {
                 name: "person-running"
               })
             })
@@ -1030,1091 +1030,1091 @@ export const modules = {
         })]
       })
     }
-    var kL = yF(1368),
-      PL = yF(6867),
-      nL = yF(6878);
-    const IL = "HudPreviewDoc",
-      DL = {
+    var lL = eI(1360),
+      nL = eI(6735),
+      DL = eI(6747);
+    const OL = "HudPreviewDoc",
+      ML = {
         hotbar: "TouchHotbar",
         keysAbove: "TouchHotbarKeysAbove",
         bagOnly: "TouchHotbarBagOnly",
         hasShop: "TouchHotbarHasShop",
         hasBag: "TouchHotbarHasBag"
       },
-      WL = new Set([IL, ...Object.values(DL), ...Object.values(nL.b)]),
-      KL = new Set(fF.H.map(ZL.y)),
-      cL = new Set(ZL.h),
-      mL = 'style, link[rel="stylesheet"]';
+      NL = new Set([OL, ...Object.values(ML), ...Object.values(DL.c)]),
+      ZL = new Set(sI.z.map(KL.G)),
+      jL = new Set(KL.m),
+      QL = 'style, link[rel="stylesheet"]';
 
-    function hL(FF, LF, yF, EF) {
-      const VF = new Map,
-        UF = new Set,
-        ZF = new URL(FF.baseURI).origin,
-        pF = LF => {
-          var yF;
-          if ("LINK" !== LF.nodeName) return !0;
-          const EF = null === (yF = LF.getAttribute("href")) || void 0 === yF ? void 0 : yF.trim();
-          if (!EF) return !1;
+    function iL(II, LI, eI, AI) {
+      const XI = new Map,
+        aI = new Set,
+        KI = new URL(II.baseURI).origin,
+        SI = LI => {
+          var eI;
+          if ("LINK" !== LI.nodeName) return !0;
+          const AI = null === (eI = LI.getAttribute("href")) || void 0 === eI ? void 0 : eI.trim();
+          if (!AI) return !1;
           try {
-            return new URL(EF, FF.baseURI).origin === ZF
+            return new URL(AI, II.baseURI).origin === KI
           } catch {
             return !1
           }
         };
-      let uF = null;
-      const HF = () => {
-          uF !== (0 === UF.size) && (uF = 0 === UF.size, null === EF || void 0 === EF || EF(uF))
+      let fI = null;
+      const GI = () => {
+          fI !== (0 === aI.size) && (fI = 0 === aI.size, null === AI || void 0 === AI || AI(fI))
         },
-        NF = FF => {
-          const LF = FF.cloneNode(!0);
-          if ("LINK" === LF.tagName) {
-            UF.add(LF);
-            const FF = () => {
-              UF.delete(LF), HF()
+        uI = II => {
+          const LI = II.cloneNode(!0);
+          if ("LINK" === LI.tagName) {
+            aI.add(LI);
+            const II = () => {
+              aI.delete(LI), GI()
             };
-            LF.addEventListener("load", FF), LF.addEventListener("error", FF), yF && LF.addEventListener("load", yF)
+            LI.addEventListener("load", II), LI.addEventListener("error", II), eI && LI.addEventListener("load", eI)
           }
-          return LF
+          return LI
         },
-        rF = () => {
-          const EF = function(FF) {
-              const LF = [...FF.body.children].filter((FF => FF.matches(mL)));
-              return [...FF.head.querySelectorAll(mL), ...LF]
-            }(FF).filter(pF),
-            ZF = new Set(EF);
-          for (const [FF, LF] of VF) ZF.has(FF) || (LF.remove(), VF.delete(FF), UF.delete(LF));
-          let uF = null;
-          for (let FF = EF.length - 1; FF >= 0; FF--) {
-            const UF = EF[FF];
-            let ZF = VF.get(UF);
-            ZF ? "STYLE" === UF.tagName && ZF.textContent !== UF.textContent && (ZF.textContent = UF.textContent, null === yF || void 0 === yF || yF()) : (ZF = NF(UF), VF.set(UF, ZF), LF.head.insertBefore(ZF, uF)), uF = ZF
+        yI = () => {
+          const AI = function(II) {
+              const LI = [...II.body.children].filter((II => II.matches(QL)));
+              return [...II.head.querySelectorAll(QL), ...LI]
+            }(II).filter(SI),
+            KI = new Set(AI);
+          for (const [II, LI] of XI) KI.has(II) || (LI.remove(), XI.delete(II), aI.delete(LI));
+          let fI = null;
+          for (let II = AI.length - 1; II >= 0; II--) {
+            const aI = AI[II];
+            let KI = XI.get(aI);
+            KI ? "STYLE" === aI.tagName && KI.textContent !== aI.textContent && (KI.textContent = aI.textContent, null === eI || void 0 === eI || eI()) : (KI = uI(aI), XI.set(aI, KI), LI.head.insertBefore(KI, fI)), fI = KI
           }
-          HF()
+          GI()
         };
-      rF();
-      const AF = new MutationObserver(rF);
-      return AF.observe(FF.head, {
+      yI();
+      const TI = new MutationObserver(yI);
+      return TI.observe(II.head, {
         childList: !0,
         subtree: !0,
         characterData: !0
-      }), AF.observe(FF.body, {
+      }), TI.observe(II.body, {
         childList: !0
       }), () => {
-        AF.disconnect()
+        TI.disconnect()
       }
     }
 
-    function zL(FF, LF, yF) {
-      const EF = [...FF.documentElement.classList].filter((FF => !WL.has(FF) && !cL.has(FF))),
-        VF = [...LF.documentElement.classList].filter((FF => cL.has(FF))),
-        UF = [IL, DL.hotbar, DL.hasShop, DL.hasBag, ...Object.values(nL.b)];
-      "above" === yF ? UF.push(DL.keysAbove) : "bagOnly" === yF && UF.push(DL.bagOnly), LF.documentElement.className = [...EF, ...UF, ...VF].join(" ")
+    function VL(II, LI, eI) {
+      const AI = [...II.documentElement.classList].filter((II => !NL.has(II) && !jL.has(II))),
+        XI = [...LI.documentElement.classList].filter((II => jL.has(II))),
+        aI = [OL, ML.hotbar, ML.hasShop, ML.hasBag, ...Object.values(DL.c)];
+      "above" === eI ? aI.push(ML.keysAbove) : "bagOnly" === eI && aI.push(ML.bagOnly), LI.documentElement.className = [...AI, ...aI, ...XI].join(" ")
     }
-    const BL = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"],
-      oL = Object.values(nL.e);
+    const EL = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"],
+      xL = Object.values(DL.d);
 
-    function sL(FF, LF, yF, EF, VF) {
-      let UF = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      const ZF = (0, fF.K)(yF, EF, "joystick"),
-        pF = (0, ZL.A)((0, ZL.N)(yF, EF, VF), EF),
-        uF = pF.classes.filter((FF => !KL.has(FF))),
-        HF = LF.documentElement,
-        NF = yF.hudLayouts[EF].hudSafe,
-        rF = (0, ZL.E)(NF, window.innerWidth, window.innerHeight, SL(), NF ? (0, ZL.O)(LF) : 0);
-      (0, ZL.R)({
-        ...pF,
-        classes: uF
+    function YL(II, LI, eI, AI, XI) {
+      let aI = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      const KI = (0, sI.D)(eI, AI, "joystick"),
+        SI = (0, KL.I)((0, KL.V)(eI, AI, XI), AI),
+        fI = SI.classes.filter((II => !ZL.has(II))),
+        GI = LI.documentElement,
+        uI = eI.hudLayouts[AI].hudSafe,
+        yI = (0, KL.M)(uI, window.innerWidth, window.innerHeight, rL(), uI ? (0, KL.Z)(LI) : 0);
+      (0, KL.$)({
+        ...SI,
+        classes: fI
       }, {
-        vars: HF,
-        safe: HF,
-        classes: HF
-      }), HF.style.setProperty("--preview-joystick-shift-left", `${rF[3]}px`), HF.style.setProperty("--preview-joystick-shift-bottom", `${rF[2]}px`), HF.style.setProperty("--preview-joystick-scale", String(ZF[2])), (0, PL.e)(HF, LF, yF, EF, UF);
-      for (const AF of BL) HF.style.setProperty(AF, FF.documentElement.style.getPropertyValue(AF) || "0px");
-      for (const AF of oL) HF.style.setProperty(AF, FF.documentElement.style.getPropertyValue(AF))
+        vars: GI,
+        safe: GI,
+        classes: GI
+      }), GI.style.setProperty("--preview-joystick-shift-left", `${yI[3]}px`), GI.style.setProperty("--preview-joystick-shift-bottom", `${yI[2]}px`), GI.style.setProperty("--preview-joystick-scale", String(KI[2])), (0, nL.d)(GI, LI, eI, AI, aI);
+      for (const TI of EL) GI.style.setProperty(TI, II.documentElement.style.getPropertyValue(TI) || "0px");
+      for (const TI of xL) GI.style.setProperty(TI, II.documentElement.style.getPropertyValue(TI))
     }
 
-    function SL() {
-      return (0, ZL.J)(rF.b.get("notchSize"), window.innerWidth, window.innerHeight)
+    function rL() {
+      return (0, KL.R)(yI.e.get("notchSize"), window.innerWidth, window.innerHeight)
     }
 
-    function lL(FF) {
-      return (0, ZL.u)(SL(), (0, ZL.O)(FF))
+    function RL(II) {
+      return (0, KL.A)(rL(), (0, KL.Z)(II))
     }
 
-    function OL(FF, LF, yF) {
-      const EF = FF.documentElement.style,
-        VF = (0, ZL.I)(LF),
-        UF = EF.getPropertyValue(VF);
+    function qL(II, LI, eI) {
+      const AI = II.documentElement.style,
+        XI = (0, KL.O)(LI),
+        aI = AI.getPropertyValue(XI);
       try {
-        return yF((FF => {
-          EF.setProperty(VF, String(FF))
+        return eI((II => {
+          AI.setProperty(XI, String(II))
         }))
       } finally {
-        "" === UF ? EF.removeProperty(VF) : EF.setProperty(VF, UF)
+        "" === aI ? AI.removeProperty(XI) : AI.setProperty(XI, aI)
       }
     }
 
-    function jL(FF, LF) {
-      const [yF, EF] = OL(FF, "hotbar", (LF => {
-        const yF = yF => {
-          var EF, VF;
-          return LF(yF), null !== (EF = null === (VF = FF.querySelector(".HotBarGameItemsContainer")) || void 0 === VF ? void 0 : VF.getBoundingClientRect().width) && void 0 !== EF ? EF : 0
+    function tL(II, LI) {
+      const [eI, AI] = qL(II, "hotbar", (LI => {
+        const eI = eI => {
+          var AI, XI;
+          return LI(eI), null !== (AI = null === (XI = II.querySelector(".HotBarGameItemsContainer")) || void 0 === XI ? void 0 : XI.getBoundingClientRect().width) && void 0 !== AI ? AI : 0
         };
-        return [yF(1), yF(fF.j)]
+        return [eI(1), eI(sI.g)]
       }));
-      return yF <= 0 ? fF.j : Math.min(fF.j, Math.max(1, Math.floor(EF / yF / LF + 1e-6) * LF))
+      return eI <= 0 ? sI.g : Math.min(sI.g, Math.max(1, Math.floor(AI / eI / LI + 1e-6) * LI))
     }
-    const YL = 3,
-      xL = .5,
-      TL = FF => FF.right - FF.left;
-    const iL = (FF, LF) => Math.abs((0, YF.c)(FF).x - (0, YF.c)(LF).x) + Math.abs((0, YF.c)(FF).y - (0, YF.c)(LF).y) + Math.abs(TL(FF) - TL(LF));
+    const gL = 3,
+      PL = .5,
+      bL = II => II.right - II.left;
+    const kL = (II, LI) => Math.abs((0, gI.c)(II).x - (0, gI.c)(LI).x) + Math.abs((0, gI.c)(II).y - (0, gI.c)(LI).y) + Math.abs(bL(II) - bL(LI));
 
-    function dL(FF, LF, yF, EF, VF) {
+    function oL(II, LI, eI, AI, XI) {
       let {
-        canKeep: UF = () => !0,
-        passes: ZF = YL,
-        before: pF
+        canKeep: aI = () => !0,
+        passes: KI = gL,
+        before: SI
       } = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : {};
-      const uF = LF.hudLayouts[yF].hudLocked.filter(UF);
-      if (0 === uF.length) return LF;
-      const HF = [...cF.c].filter((EF => !uF.includes(EF) && (0, fF.K)(FF, yF, EF).join() === (0, fF.K)(LF, yF, EF).join())),
-        NF = FF => {
-          const LF = (0, YF.Q)(HF.flatMap((LF => FF[LF] ? [FF[LF]] : [])));
+      const fI = LI.hudLayouts[eI].hudLocked.filter(aI);
+      if (0 === fI.length) return LI;
+      const GI = [...jI.c].filter((AI => !fI.includes(AI) && (0, sI.D)(II, eI, AI).join() === (0, sI.D)(LI, eI, AI).join())),
+        uI = II => {
+          const LI = (0, gI.R)(GI.flatMap((LI => II[LI] ? [II[LI]] : [])));
           return {
-            ...FF,
-            cluster: null !== LF && void 0 !== LF ? LF : void 0
+            ...II,
+            cluster: null !== LI && void 0 !== LI ? LI : void 0
           }
         };
-      let rF = null;
-      const AF = FF => {
-          rF = FF;
-          const LF = VF(FF);
-          return LF && {
-            ...LF,
-            boxes: NF(LF.boxes)
+      let yI = null;
+      const TI = II => {
+          yI = II;
+          const LI = XI(II);
+          return LI && {
+            ...LI,
+            boxes: uI(LI.boxes)
           }
         },
-        CF = pF ? {
-          ...pF,
-          boxes: NF(pF.boxes)
-        } : AF(FF),
-        JF = CF && AF(LF);
-      if (!CF || !JF) return LF;
-      const GF = CF.boxes;
-      let eF = JF.boxes;
-      const bF = CF.keysAbove !== JF.keysAbove,
-        vF = bF || Boolean(CF.shopAlone) !== Boolean(JF.shopAlone),
-        QF = new Set(uF.filter((FF => !(0, cF.z)(FF) || !("bag" === FF ? bF : vF))));
-      let MF = LF;
-      for (let RF = 0; RF < ZF && QF.size > 0; RF++) {
-        var wF, aF;
-        const FF = new Map;
-        for (const LF of QF) {
-          const VF = GF[LF],
-            UF = eF[LF],
-            ZF = VF && UF ? Fy((0, fF.K)(MF, yF, LF), VF, UF, EF) : null;
-          ZF ? FF.set(LF, ZF) : QF.delete(LF)
+        HI = SI ? {
+          ...SI,
+          boxes: uI(SI.boxes)
+        } : TI(II),
+        vI = HI && TI(LI);
+      if (!HI || !vI) return LI;
+      const cI = HI.boxes;
+      let JI = vI.boxes;
+      const BI = HI.keysAbove !== vI.keysAbove,
+        hI = BI || Boolean(HI.shopAlone) !== Boolean(vI.shopAlone),
+        pI = new Set(fI.filter((II => !(0, jI.x)(II) || !("bag" === II ? BI : hI))));
+      let zI = LI;
+      for (let wI = 0; wI < KI && pI.size > 0; wI++) {
+        var dI, CI;
+        const II = new Map;
+        for (const LI of pI) {
+          const XI = cI[LI],
+            aI = JI[LI],
+            KI = XI && aI ? Ie((0, sI.D)(zI, eI, LI), XI, aI, AI) : null;
+          KI ? II.set(LI, KI) : pI.delete(LI)
         }
-        if (0 === FF.size) break;
-        let VF = MF;
-        for (const [LF, EF] of FF) VF = (0, fF.Db)(VF, yF, LF, EF);
-        const UF = null === (wF = AF(VF)) || void 0 === wF ? void 0 : wF.boxes;
-        if (!UF) return LF;
-        let ZF = MF;
-        for (const [LF, EF] of FF) {
-          const FF = UF[LF];
-          FF && iL(GF[LF], FF) < iL(GF[LF], eF[LF]) - xL ? ZF = (0, fF.Db)(ZF, yF, LF, EF) : QF.delete(LF)
+        if (0 === II.size) break;
+        let XI = zI;
+        for (const [LI, AI] of II) XI = (0, sI.pb)(XI, eI, LI, AI);
+        const aI = null === (dI = TI(XI)) || void 0 === dI ? void 0 : dI.boxes;
+        if (!aI) return LI;
+        let KI = zI;
+        for (const [LI, AI] of II) {
+          const II = aI[LI];
+          II && kL(cI[LI], II) < kL(cI[LI], JI[LI]) - PL ? KI = (0, sI.pb)(KI, eI, LI, AI) : pI.delete(LI)
         }
-        if (ZF === MF) break;
-        const pF = [...FF.keys()].every((FF => QF.has(FF)));
-        MF = pF ? VF : ZF;
-        const uF = pF ? UF : null === (aF = AF(MF)) || void 0 === aF ? void 0 : aF.boxes;
-        if (!uF) return LF;
-        eF = uF
+        if (KI === zI) break;
+        const SI = [...II.keys()].every((II => pI.has(II)));
+        zI = SI ? XI : KI;
+        const fI = SI ? aI : null === (CI = TI(zI)) || void 0 === CI ? void 0 : CI.boxes;
+        if (!fI) return LI;
+        JI = fI
       }
-      return rF !== MF && VF(MF), MF
+      return yI !== zI && XI(zI), zI
     }
 
-    function Fy(FF, LF, yF, EF) {
-      let [VF, UF, ZF] = FF;
-      const pF = {};
-      TL(yF) > 0 && Math.abs(TL(LF) - TL(yF)) > xL && (pF.scale = Math.max(fF.k, Math.min(fF.j, ZF * TL(LF) / TL(yF))));
-      const uF = (0, YF.c)(LF).x - (0, YF.c)(yF).x,
-        HF = (0, YF.c)(LF).y - (0, YF.c)(yF).y;
-      return (Math.abs(uF) > xL || Math.abs(HF) > xL) && (pF.dx = VF + uF / EF.width, pF.dy = UF + HF / EF.height), void 0 === pF.scale && void 0 === pF.dx ? null : pF
+    function Ie(II, LI, eI, AI) {
+      let [XI, aI, KI] = II;
+      const SI = {};
+      bL(eI) > 0 && Math.abs(bL(LI) - bL(eI)) > PL && (SI.scale = Math.max(sI.k, Math.min(sI.g, KI * bL(LI) / bL(eI))));
+      const fI = (0, gI.c)(LI).x - (0, gI.c)(eI).x,
+        GI = (0, gI.c)(LI).y - (0, gI.c)(eI).y;
+      return (Math.abs(fI) > PL || Math.abs(GI) > PL) && (SI.dx = XI + fI / AI.width, SI.dy = aI + GI / AI.height), void 0 === SI.scale && void 0 === SI.dx ? null : SI
     }
-    const Ly = 40,
-      yy = 5,
-      Ey = 6,
-      Vy = Ly / 2,
-      Uy = 8;
-    let Zy = 0;
+    const Le = 40,
+      ee = 5,
+      Ae = 6,
+      Xe = Le / 2,
+      ae = 8;
+    let Ke = 0;
 
-    function py() {
-      return Zy > 0
+    function Se() {
+      return Ke > 0
     }
-    const uy = FF => 0 === FF.dx && 0 === FF.dy,
-      Hy = .001,
-      Ny = FF => Math.abs(FF.dx) >= 5e-4 || Math.abs(FF.dy) >= 5e-4 ? FF : {
-        dx: FF.dx,
-        dy: FF.dy < 0 ? -.001 : Hy
+    const fe = II => 0 === II.dx && 0 === II.dy,
+      Ge = .001,
+      ue = II => Math.abs(II.dx) >= 5e-4 || Math.abs(II.dy) >= 5e-4 ? II : {
+        dx: II.dx,
+        dy: II.dy < 0 ? -.001 : Ge
       };
 
-    function ry(FF) {
+    function ye(II) {
       let {
-        preview: LF,
-        stageRef: yF,
-        ringRef: EF,
-        centreLineRef: UF,
-        snapCentre: ZF,
-        ready: pF,
-        measure: uF,
-        k: HF,
-        viewport: NF,
-        boxes: rF,
-        pieces: AF,
-        selected: CF,
-        insets: JF,
-        layout: GF,
-        canMove: eF,
-        onSelect: bF,
-        onMove: vF,
-        newHud: QF = !1
-      } = FF;
-      const MF = (0, VF.useRef)(null),
-        wF = (0, VF.useCallback)((() => null !== MF.current), []),
-        aF = (FF, LF) => {
-          if (!LF) return null;
-          const yF = (0, YF.c)(FF.origin),
-            EF = (0, YF.c)(LF),
-            VF = (FF.to.dx - FF.from.dx) * NF.width,
-            UF = (FF.to.dy - FF.from.dy) * NF.height,
-            ZF = LF.right - LF.left,
-            pF = LF.bottom - LF.top;
+        preview: LI,
+        stageRef: eI,
+        ringRef: AI,
+        centreLineRef: aI,
+        snapCentre: KI,
+        ready: SI,
+        measure: fI,
+        k: GI,
+        viewport: uI,
+        boxes: yI,
+        pieces: TI,
+        selected: HI,
+        insets: vI,
+        layout: cI,
+        canMove: JI,
+        onSelect: BI,
+        onMove: hI,
+        newHud: pI = !1
+      } = II;
+      const zI = (0, XI.useRef)(null),
+        dI = (0, XI.useCallback)((() => null !== zI.current), []),
+        CI = (II, LI) => {
+          if (!LI) return null;
+          const eI = (0, gI.c)(II.origin),
+            AI = (0, gI.c)(LI),
+            XI = (II.to.dx - II.from.dx) * uI.width,
+            aI = (II.to.dy - II.from.dy) * uI.height,
+            KI = LI.right - LI.left,
+            SI = LI.bottom - LI.top;
           return {
             skew: {
-              x: EF.x - yF.x - VF,
-              y: EF.y - yF.y - UF
+              x: AI.x - eI.x - XI,
+              y: AI.y - eI.y - aI
             },
             box: {
-              left: yF.x - ZF / 2,
-              top: yF.y - pF / 2,
-              right: yF.x + ZF / 2,
-              bottom: yF.y + pF / 2
+              left: eI.x - KI / 2,
+              top: eI.y - SI / 2,
+              right: eI.x + KI / 2,
+              bottom: eI.y + SI / 2
             }
           }
         },
-        RF = (FF, yF) => {
-          var VF;
-          const ZF = MF.current;
-          if (!ZF || ZF.pointerId !== FF.pointerId) return;
-          MF.current = null, null === (VF = UF.current) || void 0 === VF || VF.classList.remove("Shown", "Snapped");
-          const pF = EF.current;
-          if (pF && null !== ZF.ringStyle && pF.setAttribute("style", ZF.ringStyle), yF && ZF.moved) {
-            const FF = uy(ZF.to) ? null : uF(ZF.id),
-              LF = FF ? (0, YF.M)(FF, (0, YF.J)(NF.width, NF.height, JF)) : {
+        wI = (II, eI) => {
+          var XI;
+          const KI = zI.current;
+          if (!KI || KI.pointerId !== II.pointerId) return;
+          zI.current = null, null === (XI = aI.current) || void 0 === XI || XI.classList.remove("Shown", "Snapped");
+          const SI = AI.current;
+          if (SI && null !== KI.ringStyle && SI.setAttribute("style", KI.ringStyle), eI && KI.moved) {
+            const II = fe(KI.to) ? null : fI(KI.id),
+              LI = II ? (0, gI.P)(II, (0, gI.L)(uI.width, uI.height, vI)) : {
                 x: 0,
                 y: 0
               },
-              yF = {
-                dx: ZF.to.dx + LF.x / NF.width,
-                dy: ZF.to.dy + LF.y / NF.height
+              eI = {
+                dx: KI.to.dx + LI.x / uI.width,
+                dy: KI.to.dy + LI.y / uI.height
               },
-              EF = uy(ZF.to) ? yF : Ny(yF);
-            vF(ZF.id, EF.dx, EF.dy)
-          } else LF(ZF.id, null), yF && ZF.tapPick && bF(ZF.tapPick)
+              AI = fe(KI.to) ? eI : ue(eI);
+            hI(KI.id, AI.dx, AI.dy)
+          } else LI(KI.id, null), eI && KI.tapPick && BI(KI.tapPick)
         };
       return {
-        busy: wF,
+        busy: dI,
         handlers: {
-          onPointerDown: FF => {
-            var LF;
-            if (!pF || MF.current || !FF.target.closest(".HudPreviewHandle")) return;
-            const EF = yF.current.getBoundingClientRect(),
-              VF = {
-                x: (FF.clientX - EF.left) / HF,
-                y: (FF.clientY - EF.top) / HF
+          onPointerDown: II => {
+            var LI;
+            if (!SI || zI.current || !II.target.closest(".HudPreviewHandle")) return;
+            const AI = eI.current.getBoundingClientRect(),
+              XI = {
+                x: (II.clientX - AI.left) / GI,
+                y: (II.clientY - AI.top) / GI
               },
-              UF = (0, YF.D)(VF, AF, Ly / HF),
-              ZF = null !== CF ? cF.l.get(CF) : void 0,
-              uF = void 0 !== ZF && null !== (0, YF.D)(VF, AF.filter((FF => {
+              aI = (0, gI.H)(XI, TI, Le / GI),
+              KI = null !== HI ? jI.o.get(HI) : void 0,
+              fI = void 0 !== KI && null !== (0, gI.H)(XI, TI.filter((II => {
                 let {
-                  id: LF
-                } = FF;
-                return ZF.has(LF)
-              })), Ly / HF),
-              NF = null !== CF && (0, fF.bb)(CF) ? rF[CF] : void 0,
-              JF = void 0 !== NF && (0, YF.g)(NF, VF) && (UF === CF || null !== UF && (0, UL.v)(UF, GF.hudElements[UF], QF)),
-              vF = uF || JF ? CF : null,
-              wF = null !== vF,
-              aF = null !== vF && void 0 !== vF ? vF : UF;
-            if (!aF) return;
-            if (function(FF) {
-                Zy++;
-                const LF = yF => {
-                  yF.pointerId === FF && (Zy = Math.max(0, Zy - 1), window.removeEventListener("pointerup", LF, !0), window.removeEventListener("pointercancel", LF, !0))
+                  id: LI
+                } = II;
+                return KI.has(LI)
+              })), Le / GI),
+              uI = null !== HI && (0, sI.W)(HI) ? yI[HI] : void 0,
+              vI = void 0 !== uI && (0, gI.g)(uI, XI) && (aI === HI || null !== aI && (0, aL.u)(aI, cI.hudElements[aI], pI)),
+              hI = fI || vI ? HI : null,
+              dI = null !== hI,
+              CI = null !== hI && void 0 !== hI ? hI : aI;
+            if (!CI) return;
+            if (function(II) {
+                Ke++;
+                const LI = eI => {
+                  eI.pointerId === II && (Ke = Math.max(0, Ke - 1), window.removeEventListener("pointerup", LI, !0), window.removeEventListener("pointercancel", LI, !0))
                 };
-                window.addEventListener("pointerup", LF, !0), window.addEventListener("pointercancel", LF, !0)
-              }(FF.pointerId), !eF(aF)) return void bF(wF && UF ? UF : aF);
-            bF(aF);
-            const [RF, qF] = null !== (LF = GF.hudElements[aF]) && void 0 !== LF ? LF : [0, 0], gF = {
-              dx: RF,
-              dy: qF
-            }, tF = {
+                window.addEventListener("pointerup", LI, !0), window.addEventListener("pointercancel", LI, !0)
+              }(II.pointerId), !JI(CI)) return void BI(dI && aI ? aI : CI);
+            BI(CI);
+            const [wI, mI] = null !== (LI = cI.hudElements[CI]) && void 0 !== LI ? LI : [0, 0], UI = {
+              dx: wI,
+              dy: mI
+            }, WI = {
               skew: {
                 x: 0,
                 y: 0
               },
-              box: rF[aF]
+              box: yI[CI]
             };
-            MF.current = {
-              id: aF,
-              pointerId: FF.pointerId,
-              startX: FF.clientX,
-              startY: FF.clientY,
-              origin: rF[aF],
-              from: gF,
-              to: gF,
+            zI.current = {
+              id: CI,
+              pointerId: II.pointerId,
+              startX: II.clientX,
+              startY: II.clientY,
+              origin: yI[CI],
+              from: UI,
+              to: UI,
               moved: !1,
-              home: uy(gF) ? {
-                centre: (0, YF.c)(rF[aF]),
-                anchor: tF
+              home: fe(UI) ? {
+                centre: (0, gI.c)(yI[CI]),
+                anchor: WI
               } : null,
-              away: uy(gF) ? null : tF,
-              anchor: tF,
+              away: fe(UI) ? null : WI,
+              anchor: WI,
               ringStyle: null,
-              tapPick: wF ? UF : null
-            }, FF.currentTarget.setPointerCapture(FF.pointerId)
+              tapPick: dI ? aI : null
+            }, II.currentTarget.setPointerCapture(II.pointerId)
           },
-          onPointerMove: FF => {
-            const yF = MF.current;
-            if (!yF || yF.pointerId !== FF.pointerId) return;
-            const VF = FF.clientX - yF.startX,
-              pF = FF.clientY - yF.startY;
-            if (!yF.moved && Math.hypot(VF, pF) < yy) return;
-            const rF = !yF.moved;
-            var AF, CF;
-            (yF.moved = !0, rF) && (yF.ringStyle = null !== (AF = null === (CF = EF.current) || void 0 === CF ? void 0 : CF.getAttribute("style")) && void 0 !== AF ? AF : null);
-            const GF = (0, YF.J)(NF.width, NF.height, JF);
-            if (!yF.home) {
-              var eF;
-              yF.to = {
+          onPointerMove: II => {
+            const eI = zI.current;
+            if (!eI || eI.pointerId !== II.pointerId) return;
+            const XI = II.clientX - eI.startX,
+              SI = II.clientY - eI.startY;
+            if (!eI.moved && Math.hypot(XI, SI) < ee) return;
+            const yI = !eI.moved;
+            var TI, HI;
+            (eI.moved = !0, yI) && (eI.ringStyle = null !== (TI = null === (HI = AI.current) || void 0 === HI ? void 0 : HI.getAttribute("style")) && void 0 !== TI ? TI : null);
+            const cI = (0, gI.L)(uI.width, uI.height, vI);
+            if (!eI.home) {
+              var JI;
+              eI.to = {
                 dx: 0,
                 dy: 0
-              }, LF(yF.id, yF.to);
-              const FF = uF(yF.id),
-                EF = null !== (eF = aF(yF, FF)) && void 0 !== eF ? eF : {
+              }, LI(eI.id, eI.to);
+              const II = fI(eI.id),
+                AI = null !== (JI = CI(eI, II)) && void 0 !== JI ? JI : {
                   skew: {
                     x: 0,
                     y: 0
                   },
-                  box: yF.origin
+                  box: eI.origin
                 },
-                VF = (0, YF.c)(yF.origin);
-              yF.home = {
-                centre: FF ? (0, YF.c)(FF) : {
-                  x: VF.x - yF.from.dx * NF.width,
-                  y: VF.y - yF.from.dy * NF.height
+                XI = (0, gI.c)(eI.origin);
+              eI.home = {
+                centre: II ? (0, gI.c)(II) : {
+                  x: XI.x - eI.from.dx * uI.width,
+                  y: XI.y - eI.from.dy * uI.height
                 },
-                anchor: EF
+                anchor: AI
               }
             }
-            const bF = yF.home;
-            let vF = !1;
-            const wF = FF => {
-                vF = !1;
-                let EF = (0, YF.n)(FF.box, VF / HF, pF / HF, GF);
-                const UF = NF.width / 2;
-                if (ZF && Math.abs((0, YF.c)(yF.origin).x + EF.x - UF) <= Uy / HF) {
-                  const LF = UF - (0, YF.c)(yF.origin).x,
-                    VF = (0, YF.n)(FF.box, LF, EF.y, GF);
-                  vF = Math.abs(VF.x - LF) < .01, vF && (EF = VF)
+            const BI = eI.home;
+            let hI = !1;
+            const dI = II => {
+                hI = !1;
+                let AI = (0, gI.r)(II.box, XI / GI, SI / GI, cI);
+                const aI = uI.width / 2;
+                if (KI && Math.abs((0, gI.c)(eI.origin).x + AI.x - aI) <= ae / GI) {
+                  const LI = aI - (0, gI.c)(eI.origin).x,
+                    XI = (0, gI.r)(II.box, LI, AI.y, cI);
+                  hI = Math.abs(XI.x - LI) < .01, hI && (AI = XI)
                 }
-                const uF = (0, YF.w)(yF.from, EF.x - FF.skew.x, EF.y - FF.skew.y, NF.width, NF.height);
-                yF.to = Ny(uF), yF.anchor = FF, LF(yF.id, yF.to)
+                const fI = (0, gI.A)(eI.from, AI.x - II.skew.x, AI.y - II.skew.y, uI.width, uI.height);
+                eI.to = ue(fI), eI.anchor = II, LI(eI.id, eI.to)
               },
-              RF = (0, YF.n)(bF.anchor.box, VF / HF, pF / HF, GF),
-              qF = UF.current,
-              gF = (0, YF.c)(yF.origin),
-              tF = ((0, fF.$)(yF.id, QF) ? Vy : Ey) / HF;
-            if (Math.abs(gF.x + RF.x - bF.centre.x) <= tF && Math.abs(gF.y + RF.y - bF.centre.y) <= tF) yF.to = {
+              wI = (0, gI.r)(BI.anchor.box, XI / GI, SI / GI, cI),
+              mI = aI.current,
+              UI = (0, gI.c)(eI.origin),
+              WI = ((0, sI.S)(eI.id, pI) ? Xe : Ae) / GI;
+            if (Math.abs(UI.x + wI.x - BI.centre.x) <= WI && Math.abs(UI.y + wI.y - BI.centre.y) <= WI) eI.to = {
               dx: 0,
               dy: 0
-            }, yF.anchor = bF.anchor, vF = ZF && Math.abs(bF.centre.x - NF.width / 2) < 1, LF(yF.id, yF.to);
-            else if (yF.away) wF(yF.away);
+            }, eI.anchor = BI.anchor, hI = KI && Math.abs(BI.centre.x - uI.width / 2) < 1, LI(eI.id, eI.to);
+            else if (eI.away) dI(eI.away);
             else {
-              var XF;
-              wF(bF.anchor), yF.away = null !== (XF = aF(yF, uF(yF.id))) && void 0 !== XF ? XF : bF.anchor, wF(yF.away)
+              var FI;
+              dI(BI.anchor), eI.away = null !== (FI = CI(eI, fI(eI.id))) && void 0 !== FI ? FI : BI.anchor, dI(eI.away)
             }
-            null === qF || void 0 === qF || qF.classList.add("Shown"), null === qF || void 0 === qF || qF.classList.toggle("Snapped", vF), (FF => {
-              const LF = EF.current;
-              if (LF) {
+            null === mI || void 0 === mI || mI.classList.add("Shown"), null === mI || void 0 === mI || mI.classList.toggle("Snapped", hI), (II => {
+              const LI = AI.current;
+              if (LI) {
                 const {
-                  skew: yF,
-                  box: EF
-                } = FF.anchor;
-                LF.style.left = EF.left * HF + "px", LF.style.top = EF.top * HF + "px", LF.style.width = (EF.right - EF.left) * HF + "px", LF.style.height = (EF.bottom - EF.top) * HF + "px", LF.style.translate = `${((FF.to.dx-FF.from.dx)*NF.width+yF.x)*HF}px ${((FF.to.dy-FF.from.dy)*NF.height+yF.y)*HF}px`
+                  skew: eI,
+                  box: AI
+                } = II.anchor;
+                LI.style.left = AI.left * GI + "px", LI.style.top = AI.top * GI + "px", LI.style.width = (AI.right - AI.left) * GI + "px", LI.style.height = (AI.bottom - AI.top) * GI + "px", LI.style.translate = `${((II.to.dx-II.from.dx)*uI.width+eI.x)*GI}px ${((II.to.dy-II.from.dy)*uI.height+eI.y)*GI}px`
               }
-            })(yF)
+            })(eI)
           },
-          onPointerUp: FF => {
-            RF(FF, !0)
+          onPointerUp: II => {
+            wI(II, !0)
           },
-          onPointerCancel: FF => {
-            RF(FF, !1)
+          onPointerCancel: II => {
+            wI(II, !1)
           }
         }
       }
     }
-    var Ay = yF(10395),
-      Cy = yF(13027),
-      Jy = yF(13043),
-      Gy = yF(13046),
-      ey = yF(13051);
-    const by = "<!DOCTYPE html><html><head></head><body></body></html>";
+    var Te = eI(10203),
+      He = eI(12863),
+      ve = eI(12883),
+      ce = eI(12890),
+      Je = eI(12897);
+    const Be = "<!DOCTYPE html><html><head></head><body></body></html>";
 
-    function vy(FF) {
-      return FF.map((FF => {
+    function he(II) {
+      return II.map((II => {
         let {
-          id: LF,
-          box: yF
-        } = FF;
-        return `${LF}:${yF.left},${yF.top},${yF.right},${yF.bottom}`
+          id: LI,
+          box: eI
+        } = II;
+        return `${LI}:${eI.left},${eI.top},${eI.right},${eI.bottom}`
       })).join(";")
     }
 
-    function Qy(FF) {
-      const LF = [],
-        yF = LF => (0, fF.$)(LF) && !FF.documentElement.classList.contains((0, ZL.B)(LF));
-      for (const pF of FF.querySelectorAll(`[${cF.d}]`)) {
-        if (pF.matches(".TouchInventoryKey.Hidden")) continue;
-        const FF = yF(pF.getAttribute(cF.d)) ? pF.querySelector(".ScaleOnHover") : null,
-          EF = (null !== FF && void 0 !== FF ? FF : pF).getBoundingClientRect();
-        (EF.width > 0 || EF.height > 0) && LF.push({
-          id: pF.getAttribute(cF.d),
-          box: (0, YF.h)(EF)
+    function pe(II) {
+      const LI = [],
+        eI = LI => (0, sI.S)(LI) && !II.documentElement.classList.contains((0, KL.K)(LI));
+      for (const SI of II.querySelectorAll(`[${jI.g}]`)) {
+        if (SI.matches(".TouchInventoryKey.Hidden")) continue;
+        const II = eI(SI.getAttribute(jI.g)) ? SI.querySelector(".ScaleOnHover") : null,
+          AI = (null !== II && void 0 !== II ? II : SI).getBoundingClientRect();
+        (AI.width > 0 || AI.height > 0) && LI.push({
+          id: SI.getAttribute(jI.g),
+          box: (0, gI.h)(AI)
         })
       }
-      const EF = FF => (0, YF.Q)(LF.filter((LF => {
+      const AI = II => (0, gI.R)(LI.filter((LI => {
           let {
-            id: yF
-          } = LF;
-          return FF(yF)
-        })).map((FF => {
+            id: eI
+          } = LI;
+          return II(eI)
+        })).map((II => {
           let {
-            box: LF
-          } = FF;
-          return LF
+            box: LI
+          } = II;
+          return LI
         }))),
-        VF = {};
-      for (const pF of new Set(LF.map((FF => FF.id)))) VF[pF] = EF((FF => FF === pF));
-      for (const [pF, uF] of cF.l) {
-        const FF = EF((FF => uF.has(FF)));
-        FF && (VF[pF] = FF)
+        XI = {};
+      for (const SI of new Set(LI.map((II => II.id)))) XI[SI] = AI((II => II === SI));
+      for (const [SI, fI] of jI.o) {
+        const II = AI((II => fI.has(II)));
+        II && (XI[SI] = II)
       }
-      const UF = FF.querySelector(".TouchInventoryKeys"),
-        ZF = UF ? (0, YF.h)(UF.getBoundingClientRect()) : null;
+      const aI = II.querySelector(".TouchInventoryKeys"),
+        KI = aI ? (0, gI.h)(aI.getBoundingClientRect()) : null;
       return {
-        boxes: VF,
-        pieces: LF,
-        pairHome: ZF
+        boxes: XI,
+        pieces: LI,
+        pairHome: KI
       }
     }
 
-    function My(FF, LF, yF) {
-      const EF = LF.right - LF.left,
-        VF = LF.bottom - LF.top;
-      return OL(FF, "cluster", (LF => {
-        const UF = yF => {
-            LF(yF);
-            const EF = [...FF.querySelectorAll(`[${cF.d}]:not(.HudPreviewGhost)`)].filter((FF => cF.c.has(FF.getAttribute(cF.d)))).map((FF => (0, YF.h)(FF.getBoundingClientRect()))),
-              VF = (0, YF.Q)(EF);
-            return VF ? {
-              w: VF.right - VF.left,
-              h: VF.bottom - VF.top
+    function ze(II, LI, eI) {
+      const AI = LI.right - LI.left,
+        XI = LI.bottom - LI.top;
+      return qL(II, "cluster", (LI => {
+        const aI = eI => {
+            LI(eI);
+            const AI = [...II.querySelectorAll(`[${jI.g}]:not(.HudPreviewGhost)`)].filter((II => jI.c.has(II.getAttribute(jI.g)))).map((II => (0, gI.h)(II.getBoundingClientRect()))),
+              XI = (0, gI.R)(AI);
+            return XI ? {
+              w: XI.right - XI.left,
+              h: XI.bottom - XI.top
             } : null
           },
-          ZF = FF => !FF || FF.w <= EF && FF.h <= VF,
-          pF = UF(1),
-          uF = UF(fF.j);
-        if (!pF || ZF(uF)) return fF.j;
-        const HF = (FF, LF, yF) => LF > FF ? 1 + (yF - FF) * (fF.j - 1) / (LF - FF) : fF.j;
-        let NF = Math.floor(Math.min(fF.j, HF(pF.w, uF.w, EF), HF(pF.h, uF.h, VF)) / yF + 1e-6) * yF;
-        for (; NF > 1 && !ZF(UF(NF));) NF = Math.round(100 * (NF - yF)) / 100;
-        return Math.max(1, NF)
+          KI = II => !II || II.w <= AI && II.h <= XI,
+          SI = aI(1),
+          fI = aI(sI.g);
+        if (!SI || KI(fI)) return sI.g;
+        const GI = (II, LI, eI) => LI > II ? 1 + (eI - II) * (sI.g - 1) / (LI - II) : sI.g;
+        let uI = Math.floor(Math.min(sI.g, GI(SI.w, fI.w, AI), GI(SI.h, fI.h, XI)) / eI + 1e-6) * eI;
+        for (; uI > 1 && !KI(aI(uI));) uI = Math.round(100 * (uI - eI)) / 100;
+        return Math.max(1, uI)
       }))
     }
 
-    function wy(FF) {
-      zL(document, FF, "ends");
-      const LF = (0, ey.d)(FF);
-      return zL(document, FF, LF), (0, Jy.c)(FF, {
+    function de(II) {
+      VL(document, II, "ends");
+      const LI = (0, Je.b)(II);
+      return VL(document, II, LI), (0, ve.b)(II, {
         inGame: !1
-      }), LF
+      }), LI
     }
 
-    function ay(FF) {
-      return "above" === wy(FF)
+    function Ce(II) {
+      return "above" === de(II)
     }
 
-    function Ry(FF) {
-      const LF = FF.querySelector(".TouchInventoryKey.ShopKey");
-      return null !== LF && "1" === getComputedStyle(LF).getPropertyValue("--touch-shop-above").trim()
+    function we(II) {
+      const LI = II.querySelector(".TouchInventoryKey.ShopKey");
+      return null !== LI && "1" === getComputedStyle(LI).getPropertyValue("--touch-shop-above").trim()
     }
 
-    function qy(FF, LF) {
+    function me(II, LI) {
       let {
-        layout: yF,
-        orientation: EF,
-        viewport: UF,
-        replicaKey: ZF,
-        joystickFixed: pF,
-        newHud: uF = !1,
-        busy: HF
-      } = LF;
-      const [NF, rF] = (0, VF.useState)(null), [AF, CF] = (0, VF.useState)({
+        layout: eI,
+        orientation: AI,
+        viewport: aI,
+        replicaKey: KI,
+        joystickFixed: SI,
+        newHud: fI = !1,
+        busy: GI
+      } = LI;
+      const [uI, yI] = (0, XI.useState)(null), [TI, HI] = (0, XI.useState)({
         boxes: {},
         pieces: []
-      }), [JF, GF] = (0, VF.useState)({
+      }), [vI, cI] = (0, XI.useState)({
         top: 0,
         right: 0,
         bottom: 0,
         left: 0
-      }), [eF, bF] = (0, VF.useState)("ends"), [vF, QF] = (0, VF.useState)(!1), [MF, wF] = (0, VF.useState)(!1), aF = (0, VF.useCallback)((FF => {
-        QF(FF), FF && wF(!0)
-      }), []), RF = yF.hudLayouts[EF].hudSafe;
-      (0, VF.useLayoutEffect)((() => function(FF, LF) {
-        const yF = FF.contentDocument;
+      }), [JI, BI] = (0, XI.useState)("ends"), [hI, pI] = (0, XI.useState)(!1), [zI, dI] = (0, XI.useState)(!1), CI = (0, XI.useCallback)((II => {
+        pI(II), II && dI(!0)
+      }), []), wI = eI.hudLayouts[AI].hudSafe;
+      (0, XI.useLayoutEffect)((() => function(II, LI) {
+        const eI = II.contentDocument;
         try {
-          yF.open(), yF.write(by), yF.close()
+          eI.open(), eI.write(Be), eI.close()
         } catch {
-          const yF = () => {
-            const EF = FF.contentDocument;
-            "about:srcdoc" === (null === EF || void 0 === EF ? void 0 : EF.URL) && "complete" === EF.readyState && (FF.removeEventListener("load", yF), LF(EF))
+          const eI = () => {
+            const AI = II.contentDocument;
+            "about:srcdoc" === (null === AI || void 0 === AI ? void 0 : AI.URL) && "complete" === AI.readyState && (II.removeEventListener("load", eI), LI(AI))
           };
-          return FF.addEventListener("load", yF), FF.srcdoc = by, () => {
-            FF.removeEventListener("load", yF)
+          return II.addEventListener("load", eI), II.srcdoc = Be, () => {
+            II.removeEventListener("load", eI)
           }
         }
-        return LF(yF), () => {}
-      }(FF.current, rF)), [FF]);
-      const qF = (0, VF.useCallback)((() => {
-          NF && ((0, UL.y)(NF), function(FF) {
-            const LF = FF.querySelector(`.${RL.o}`),
-              yF = LF ? `${LF.offsetHeight}px` : "",
-              EF = FF.documentElement.style;
-            EF.getPropertyValue(RL.h) !== yF && EF.setProperty(RL.h, yF)
-          }(NF), CF(Qy(NF)), GF(function(FF, LF) {
-            const yF = lL(FF),
-              [EF, VF, UF, ZF] = LF ? (0, ZL.v)(LF, window.innerWidth, window.innerHeight, yF) : yF;
+        return LI(eI), () => {}
+      }(II.current, yI)), [II]);
+      const mI = (0, XI.useCallback)((() => {
+          uI && ((0, aL.w)(uI), function(II) {
+            const LI = II.querySelector(`.${wL.i}`),
+              eI = LI ? `${LI.offsetHeight}px` : "",
+              AI = II.documentElement.style;
+            AI.getPropertyValue(wL.d) !== eI && AI.setProperty(wL.d, eI)
+          }(uI), HI(pe(uI)), cI(function(II, LI) {
+            const eI = RL(II),
+              [AI, XI, aI, KI] = LI ? (0, KL.C)(LI, window.innerWidth, window.innerHeight, eI) : eI;
             return {
-              top: EF,
-              right: VF,
-              bottom: UF,
-              left: ZF
+              top: AI,
+              right: XI,
+              bottom: aI,
+              left: KI
             }
-          }(NF, RF)))
-        }), [NF, RF]),
-        gF = (0, VF.useCallback)((() => {
-          NF && bF(wy(NF))
-        }), [NF]),
-        fF = (0, VF.useRef)((() => {}));
-      return fF.current = () => {
-        gF(), HF() || qF()
-      }, (0, VF.useLayoutEffect)((() => {
-        if (NF) return hL(document, NF, (() => {
-          fF.current()
-        }), aF)
-      }), [NF, aF]), (0, VF.useLayoutEffect)(gF, [gF, UF]), (0, VF.useLayoutEffect)((() => {
-        NF && (zL(document, NF, eF), sL(document, NF, yF, EF, pF, uF), gF(), qF())
-      }), [NF, yF, EF, eF, ZF, pF, uF, UF, qF, gF]), (0, VF.useEffect)((() => {
-        var FF;
-        if (!NF) return;
-        const LF = new ResizeObserver((() => {
-          HF() || qF()
+          }(uI, wI)))
+        }), [uI, wI]),
+        UI = (0, XI.useCallback)((() => {
+          uI && BI(de(uI))
+        }), [uI]),
+        sI = (0, XI.useRef)((() => {}));
+      return sI.current = () => {
+        UI(), GI() || mI()
+      }, (0, XI.useLayoutEffect)((() => {
+        if (uI) return iL(document, uI, (() => {
+          sI.current()
+        }), CI)
+      }), [uI, CI]), (0, XI.useLayoutEffect)(UI, [UI, aI]), (0, XI.useLayoutEffect)((() => {
+        uI && (VL(document, uI, JI), YL(document, uI, eI, AI, SI, fI), UI(), mI())
+      }), [uI, eI, AI, JI, KI, SI, fI, aI, mI, UI]), (0, XI.useEffect)((() => {
+        var II;
+        if (!uI) return;
+        const LI = new ResizeObserver((() => {
+          GI() || mI()
         }));
-        for (const yF of NF.querySelectorAll(`[${cF.d}]`)) LF.observe(yF);
-        return null === (FF = NF.fonts) || void 0 === FF || FF.ready.then(qF), () => {
-          LF.disconnect()
+        for (const eI of uI.querySelectorAll(`[${jI.g}]`)) LI.observe(eI);
+        return null === (II = uI.fonts) || void 0 === II || II.ready.then(mI), () => {
+          LI.disconnect()
         }
-      }), [NF, qF, HF, ZF]), {
-        doc: NF,
-        boxes: AF.boxes,
-        pieces: AF.pieces,
-        insets: JF,
-        keysAbove: "above" === eF,
-        ready: vF,
-        settled: MF
+      }), [uI, mI, GI, KI]), {
+        doc: uI,
+        boxes: TI.boxes,
+        pieces: TI.pieces,
+        insets: vI,
+        keysAbove: "above" === JI,
+        ready: hI,
+        settled: zI
       }
     }
-    const gy = 250;
+    const Ue = 250;
 
-    function fy(FF) {
-      var LF;
+    function se(II) {
+      var LI;
       const {
-        layout: yF,
-        orientation: UF,
-        selected: ZF,
-        onSelect: pF,
-        onMove: HF,
-        canMove: NF,
-        actionButtons: rF,
-        joystickFixed: AF,
-        presence: CF,
-        keyNames: JF,
-        maxHeight: eF,
-        apiRef: bF,
-        newHud: vF
-      } = FF, {
-        t: QF
-      } = (0, EF.H)(), MF = function() {
-        const [FF, LF] = (0, OF.b)();
-        return (0, VF.useMemo)((() => ({
-          width: FF,
-          height: LF
-        })), [FF, LF])
-      }(), aF = (null !== (LF = (0, GF.e)("maxAuraLevel")) && void 0 !== LF ? LF : 0) > 0, RF = yF.hudLayouts[UF], qF = (0, VF.useRef)(null), gF = (0, VF.useRef)(null), tF = (0, VF.useRef)(null), XF = (0, VF.useRef)(null), kF = (0, VF.useRef)(null), PF = (0, VF.useRef)(null), IF = (0, jF.b)(qF).width, WF = IF > 0 ? (0, YF.G)(IF, MF.width, MF.height, eF) : 0, KF = (0, VF.useRef)((() => !1)), mF = (0, VF.useCallback)((() => KF.current()), []), hF = `${rF}:${AF}:${aF}:${vF}`, {
-        doc: zF,
-        boxes: BF,
-        pieces: oF,
-        insets: sF,
-        keysAbove: SF,
-        ready: lF,
-        settled: pL
-      } = qy(tF, {
-        layout: yF,
-        orientation: UF,
-        viewport: MF,
-        replicaKey: hF,
-        joystickFixed: AF,
-        newHud: vF,
-        busy: mF
-      }), uL = (0, VF.useCallback)((function(FF) {
-        zF && function(FF, LF, yF, EF, VF) {
-          sL(document, FF, LF, yF, EF, arguments.length > 5 && void 0 !== arguments[5] && arguments[5]), "shop" === VF ? ay(FF) : ("bag" !== VF && "inventory" !== VF && "hotbar" !== VF || (0, Cy.d)(FF), (0, Gy.j)(FF))
-        }(zF, FF, UF, AF, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, vF)
-      }), [zF, UF, AF, vF]), HL = (0, VF.useCallback)((FF => {
-        if (!zF || !pL) return null;
-        uL(FF);
-        const LF = ay(zF),
-          yF = function(FF, LF) {
+        layout: eI,
+        orientation: aI,
+        selected: KI,
+        onSelect: SI,
+        onMove: GI,
+        canMove: uI,
+        actionButtons: yI,
+        joystickFixed: TI,
+        presence: HI,
+        keyNames: vI,
+        maxHeight: JI,
+        apiRef: BI,
+        newHud: hI
+      } = II, {
+        t: pI
+      } = (0, AI.C)(), zI = function() {
+        const [II, LI] = (0, qI.e)();
+        return (0, XI.useMemo)((() => ({
+          width: II,
+          height: LI
+        })), [II, LI])
+      }(), CI = (null !== (LI = (0, cI.c)("maxAuraLevel")) && void 0 !== LI ? LI : 0) > 0, wI = eI.hudLayouts[aI], mI = (0, XI.useRef)(null), UI = (0, XI.useRef)(null), WI = (0, XI.useRef)(null), FI = (0, XI.useRef)(null), lI = (0, XI.useRef)(null), nI = (0, XI.useRef)(null), OI = (0, tI.c)(mI).width, NI = OI > 0 ? (0, gI.J)(OI, zI.width, zI.height, JI) : 0, ZI = (0, XI.useRef)((() => !1)), QI = (0, XI.useCallback)((() => ZI.current()), []), iI = `${yI}:${TI}:${CI}:${hI}`, {
+        doc: VI,
+        boxes: EI,
+        pieces: xI,
+        insets: YI,
+        keysAbove: rI,
+        ready: RI,
+        settled: SL
+      } = me(WI, {
+        layout: eI,
+        orientation: aI,
+        viewport: zI,
+        replicaKey: iI,
+        joystickFixed: TI,
+        newHud: hI,
+        busy: QI
+      }), fL = (0, XI.useCallback)((function(II) {
+        VI && function(II, LI, eI, AI, XI) {
+          YL(document, II, LI, eI, AI, arguments.length > 5 && void 0 !== arguments[5] && arguments[5]), "shop" === XI ? Ce(II) : ("bag" !== XI && "inventory" !== XI && "hotbar" !== XI || (0, He.b)(II), (0, ce.o)(II))
+        }(VI, II, aI, TI, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, hI)
+      }), [VI, aI, TI, hI]), GL = (0, XI.useCallback)((II => {
+        if (!VI || !SL) return null;
+        fL(II);
+        const LI = Ce(VI),
+          eI = function(II, LI) {
             let {
-              boxes: yF,
-              pieces: EF,
-              pairHome: VF
-            } = FF;
-            const UF = EF.find((FF => cF.i.has(FF.id)));
-            if (!UF || !VF) return yF;
-            const ZF = (0, YF.c)(VF),
-              pF = LF(UF.id),
-              uF = TL(UF.box) / pF / 2,
-              HF = (UF.box.bottom - UF.box.top) / pF / 2;
+              boxes: eI,
+              pieces: AI,
+              pairHome: XI
+            } = II;
+            const aI = AI.find((II => jI.m.has(II.id)));
+            if (!aI || !XI) return eI;
+            const KI = (0, gI.c)(XI),
+              SI = LI(aI.id),
+              fI = bL(aI.box) / SI / 2,
+              GI = (aI.box.bottom - aI.box.top) / SI / 2;
             return {
-              ...yF,
+              ...eI,
               inventory: {
-                left: ZF.x - uF,
-                top: ZF.y - HF,
-                right: ZF.x + uF,
-                bottom: ZF.y + HF
+                left: KI.x - fI,
+                top: KI.y - GI,
+                right: KI.x + fI,
+                bottom: KI.y + GI
               }
             }
-          }(Qy(zF), (LF => (0, fF.K)(FF, UF, LF)[2]));
+          }(pe(VI), (LI => (0, sI.D)(II, aI, LI)[2]));
         return {
-          boxes: yF,
-          keysAbove: LF,
-          shopAlone: Ry(zF)
+          boxes: eI,
+          keysAbove: LI,
+          shopAlone: we(VI)
         }
-      }), [zF, pL, uL, UF]), NL = (0, VF.useRef)(null), rL = (0, VF.useRef)(null), AL = (0, VF.useRef)(yF);
-      AL.current = yF;
-      const CL = (0, VF.useCallback)((() => {
-        null !== NL.current && (cancelAnimationFrame(NL.current), NL.current = null)
+      }), [VI, SL, fL, aI]), uL = (0, XI.useRef)(null), yL = (0, XI.useRef)(null), TL = (0, XI.useRef)(eI);
+      TL.current = eI;
+      const HL = (0, XI.useCallback)((() => {
+        null !== uL.current && (cancelAnimationFrame(uL.current), uL.current = null)
       }), []);
-      (0, VF.useEffect)((() => CL), [yF, CL]);
-      const JL = (0, VF.useRef)(-1 / 0),
+      (0, XI.useEffect)((() => HL), [eI, HL]);
+      const vL = (0, XI.useRef)(-1 / 0),
         {
-          lockable: GL
-        } = FF,
-        eL = (0, VF.useCallback)((function(FF) {
-          let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          if (uL(FF, LF), JL.current = performance.now(), !pL || 0 === yF.hudLayouts[UF].hudLocked.length) return;
-          const EF = yF;
-          CL(), NL.current = requestAnimationFrame((() => {
-            var yF;
-            if (NL.current = null, AL.current !== EF) return;
-            const VF = (null === (yF = rL.current) || void 0 === yF ? void 0 : yF.from) === EF ? rL.current.measured : HL(EF);
-            VF && (rL.current = {
-              from: EF,
-              measured: VF
-            }), uL(VF ? dL(EF, FF, UF, MF, HL, {
-              canKeep: GL,
+          lockable: cL
+        } = II,
+        JL = (0, XI.useCallback)((function(II) {
+          let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          if (fL(II, LI), vL.current = performance.now(), !SL || 0 === eI.hudLayouts[aI].hudLocked.length) return;
+          const AI = eI;
+          HL(), uL.current = requestAnimationFrame((() => {
+            var eI;
+            if (uL.current = null, TL.current !== AI) return;
+            const XI = (null === (eI = yL.current) || void 0 === eI ? void 0 : eI.from) === AI ? yL.current.measured : GL(AI);
+            XI && (yL.current = {
+              from: AI,
+              measured: XI
+            }), fL(XI ? oL(AI, II, aI, zI, GL, {
+              canKeep: cL,
               passes: 1,
-              before: VF
-            }) : FF, LF)
+              before: XI
+            }) : II, LI)
           }))
-        }), [uL, pL, yF, UF, MF, HL, GL, CL]),
-        bL = ry({
-          preview: (FF, LF) => {
-            LF ? eL((0, fF.Db)(yF, UF, FF, LF), FF) : (CL(), uL(yF, FF))
+        }), [fL, SL, eI, aI, zI, GL, cL, HL]),
+        BL = ye({
+          preview: (II, LI) => {
+            LI ? JL((0, sI.pb)(eI, aI, II, LI), II) : (HL(), fL(eI, II))
           },
-          stageRef: gF,
-          ringRef: XF,
-          centreLineRef: kF,
-          snapCentre: yF.hudSnapCentre,
-          ready: pL,
-          measure: FF => {
-            const LF = zF && lF ? Qy(zF).boxes[FF] : void 0;
-            return LF && (0, YF.k)(LF, MF.width, MF.height) ? LF : null
+          stageRef: UI,
+          ringRef: FI,
+          centreLineRef: lI,
+          snapCentre: eI.hudSnapCentre,
+          ready: SL,
+          measure: II => {
+            const LI = VI && RI ? pe(VI).boxes[II] : void 0;
+            return LI && (0, gI.k)(LI, zI.width, zI.height) ? LI : null
           },
-          k: WF,
-          viewport: MF,
-          boxes: BF,
-          pieces: oF,
-          selected: ZF,
-          insets: sF,
-          layout: RF,
-          canMove: NF,
-          onSelect: pF,
-          onMove: (FF, LF, yF) => {
-            CL(), HF(FF, LF, yF)
+          k: NI,
+          viewport: zI,
+          boxes: EI,
+          pieces: xI,
+          selected: KI,
+          insets: YI,
+          layout: wI,
+          canMove: uI,
+          onSelect: SI,
+          onMove: (II, LI, eI) => {
+            HL(), GI(II, LI, eI)
           },
-          newHud: vF
+          newHud: hI
         });
-      (0, VF.useLayoutEffect)((() => {
-        KF.current = bL.busy
-      }), [bL.busy]);
-      const vL = (0, VF.useRef)([]),
-        QL = (0, VF.useRef)(RF.hudElements);
-      (0, VF.useEffect)((() => {
-        for (const VF of Object.keys(RF.hudElements)) {
-          var FF, LF, yF, EF;
-          (null !== (FF = null === (LF = RF.hudElements[VF]) || void 0 === LF ? void 0 : LF[2]) && void 0 !== FF ? FF : 1) > (null !== (yF = null === (EF = QL.current[VF]) || void 0 === EF ? void 0 : EF[2]) && void 0 !== yF ? yF : 1) && NF(VF) && !(0, UL.v)(VF, RF.hudElements[VF], vF) && vL.current.push(...(0, cF.H)(VF, SF, NF))
+      (0, XI.useLayoutEffect)((() => {
+        ZI.current = BL.busy
+      }), [BL.busy]);
+      const hL = (0, XI.useRef)([]),
+        pL = (0, XI.useRef)(wI.hudElements);
+      (0, XI.useEffect)((() => {
+        for (const XI of Object.keys(wI.hudElements)) {
+          var II, LI, eI, AI;
+          (null !== (II = null === (LI = wI.hudElements[XI]) || void 0 === LI ? void 0 : LI[2]) && void 0 !== II ? II : 1) > (null !== (eI = null === (AI = pL.current[XI]) || void 0 === AI ? void 0 : AI[2]) && void 0 !== eI ? eI : 1) && uI(XI) && !(0, aL.u)(XI, wI.hudElements[XI], hI) && hL.current.push(...(0, jI.C)(XI, rI, uI))
         }
-        QL.current = RF.hudElements
-      }), [RF.hudElements, NF, SF, vF]), (0, VF.useEffect)((() => {
-        if (!lF) return;
-        const FF = (0, YF.J)(MF.width, MF.height, sF);
-        for (const yF of (0, cF.D)(vL.current.splice(0), BF, FF, NF)) {
-          const EF = BF[yF];
-          if (!EF || bL.busy() || !(0, YF.k)(EF, MF.width, MF.height)) continue;
-          const VF = (0, YF.M)(EF, FF);
-          if (0 !== VF.x || 0 !== VF.y) {
-            var LF;
-            const [FF, EF] = null !== (LF = RF.hudElements[yF]) && void 0 !== LF ? LF : [0, 0];
-            HF(yF, FF + VF.x / MF.width, EF + VF.y / MF.height, !0)
+        pL.current = wI.hudElements
+      }), [wI.hudElements, uI, rI, hI]), (0, XI.useEffect)((() => {
+        if (!RI) return;
+        const II = (0, gI.L)(zI.width, zI.height, YI);
+        for (const eI of (0, jI.y)(hL.current.splice(0), EI, II, uI)) {
+          const AI = EI[eI];
+          if (!AI || BL.busy() || !(0, gI.k)(AI, zI.width, zI.height)) continue;
+          const XI = (0, gI.P)(AI, II);
+          if (0 !== XI.x || 0 !== XI.y) {
+            var LI;
+            const [II, AI] = null !== (LI = wI.hudElements[eI]) && void 0 !== LI ? LI : [0, 0];
+            GI(eI, II + XI.x / zI.width, AI + XI.y / zI.height, !0)
           }
         }
-      }), [BF, lF]), (0, VF.useImperativeHandle)(bF, (() => ({
-        setScale: (FF, LF) => {
-          eL((0, fF.Db)(yF, UF, FF, {
-            scale: LF
+      }), [EI, RI]), (0, XI.useImperativeHandle)(BI, (() => ({
+        setScale: (II, LI) => {
+          JL((0, sI.pb)(eI, aI, II, {
+            scale: LI
           }))
         },
-        setKeyStyle: FF => {
-          uL({
-            ...yF,
-            ...FF
+        setKeyStyle: II => {
+          fL({
+            ...eI,
+            ...II
           })
         },
-        keepLocks: (FF, LF) => (CL(), dL(FF, LF, UF, MF, HL, {
-          canKeep: GL
+        keepLocks: (II, LI) => (HL(), oL(II, LI, aI, zI, GL, {
+          canKeep: cL
         })),
-        setSafe: FF => {
-          const LF = (0, ZL.v)(FF, MF.width, MF.height, lL(null !== zF && void 0 !== zF ? zF : document));
-          eL((0, fF.Ib)(yF, UF, FF)), PF.current && (PF.current.style.inset = LF.map((FF => FF * WF + "px")).join(" "))
+        setSafe: II => {
+          const LI = (0, KL.C)(II, zI.width, zI.height, RL(null !== VI && void 0 !== VI ? VI : document));
+          JL((0, sI.wb)(eI, aI, II)), nI.current && (nI.current.style.inset = LI.map((II => II * NI + "px")).join(" "))
         }
-      })), [uL, eL, HL, CL, GL, zF, yF, UF, MF, WF]);
-      const ML = (0, fF.v)(RF.hudElements),
-        wL = ZF ? BF[ZF] : void 0,
-        aL = ZF ? (0, cF.w)(ZF, rF, QF, JF) : "",
-        RL = Math.max(11, .8 * parseFloat(getComputedStyle(document.documentElement).fontSize)),
-        qL = ZF && wL ? function(FF, LF, yF, EF, VF, UF, ZF) {
-          var pF;
-          let uF = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-          const HF = (LF.left + LF.right) / 2,
-            NF = (LF.top + LF.bottom) / 2,
-            rF = ([...yF].reduce(((FF, LF) => FF + (LL.test(LF) ? dF : iF)), 0) * ZF + FL) / VF,
-            AF = TF * ZF / VF,
-            CF = yL / VF,
-            JF = {
+      })), [fL, JL, GL, HL, cL, VI, eI, aI, zI, NI]);
+      const zL = (0, sI.v)(wI.hudElements),
+        dL = KI ? EI[KI] : void 0,
+        CL = KI ? (0, jI.t)(KI, yI, pI, vI) : "",
+        wL = Math.max(11, .8 * parseFloat(getComputedStyle(document.documentElement).fontSize)),
+        mL = KI && dL ? function(II, LI, eI, AI, XI, aI, KI) {
+          var SI;
+          let fI = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
+          const GI = (LI.left + LI.right) / 2,
+            uI = (LI.top + LI.bottom) / 2,
+            yI = ([...eI].reduce(((II, LI) => II + (LL.test(LI) ? oI : kI)), 0) * KI + IL) / XI,
+            TI = bI * KI / XI,
+            HI = eL / XI,
+            vI = {
               Above: {
-                left: HF - rF / 2,
-                top: LF.top - CF - AF,
-                right: HF + rF / 2,
-                bottom: LF.top - CF
+                left: GI - yI / 2,
+                top: LI.top - HI - TI,
+                right: GI + yI / 2,
+                bottom: LI.top - HI
               },
               Below: {
-                left: HF - rF / 2,
-                top: LF.bottom + CF,
-                right: HF + rF / 2,
-                bottom: LF.bottom + CF + AF
+                left: GI - yI / 2,
+                top: LI.bottom + HI,
+                right: GI + yI / 2,
+                bottom: LI.bottom + HI + TI
               },
               Left: {
-                left: LF.left - CF - rF,
-                top: NF - AF / 2,
-                right: LF.left - CF,
-                bottom: NF + AF / 2
+                left: LI.left - HI - yI,
+                top: uI - TI / 2,
+                right: LI.left - HI,
+                bottom: uI + TI / 2
               },
               Right: {
-                left: LF.right + CF,
-                top: NF - AF / 2,
-                right: LF.right + CF + rF,
-                bottom: NF + AF / 2
+                left: LI.right + HI,
+                top: uI - TI / 2,
+                right: LI.right + HI + yI,
+                bottom: uI + TI / 2
               }
             },
-            GF = (0, cF.n)(FF, uF),
-            eF = EF.filter((yF => {
+            cI = (0, jI.p)(II, fI),
+            JI = AI.filter((eI => {
               let {
-                id: EF,
-                box: VF
-              } = yF;
-              return EF !== FF && !(GF.includes(EF) && VL(VF, LF))
+                id: AI,
+                box: XI
+              } = eI;
+              return AI !== II && !(cI.includes(AI) && XL(XI, LI))
             }));
-          return null !== (pF = EL.find((FF => {
-            const LF = JF[FF];
-            return LF.left >= 0 && LF.top >= 0 && LF.right <= UF.width && LF.bottom <= UF.height && !eF.some((FF => {
+          return null !== (SI = AL.find((II => {
+            const LI = vI[II];
+            return LI.left >= 0 && LI.top >= 0 && LI.right <= aI.width && LI.bottom <= aI.height && !JI.some((II => {
               let {
-                box: yF
-              } = FF;
-              return (0, YF.m)(LF, yF, 0)
+                box: eI
+              } = II;
+              return (0, gI.o)(LI, eI, 0)
             }))
-          }))) && void 0 !== pF ? pF : null
-        }(ZF, wL, aL, oF, WF, MF, RL, vF) : null,
-        gL = ZF ? (0, xF.h)(ZF, oF, RF, vF) : [],
-        fL = new Set((0, UL.r)(RF.hudElements, vF)),
-        tL = gL.join(),
-        PL = (0, VF.useRef)(FF.onReady);
-      PL.current = FF.onReady, (0, VF.useEffect)((() => {
-        var FF;
-        null === (FF = PL.current) || void 0 === FF || FF.call(PL, pL)
-      }), [pL]);
-      const nL = (0, VF.useRef)(FF.onMeasured);
-      (0, VF.useLayoutEffect)((() => {
-        nL.current = FF.onMeasured
+          }))) && void 0 !== SI ? SI : null
+        }(KI, dL, CL, xI, NI, zI, wL, hI) : null,
+        UL = KI ? (0, PI.c)(KI, xI, wI, hI) : [],
+        sL = new Set((0, aL.s)(wI.hudElements, hI)),
+        WL = UL.join(),
+        nL = (0, XI.useRef)(II.onReady);
+      nL.current = II.onReady, (0, XI.useEffect)((() => {
+        var II;
+        null === (II = nL.current) || void 0 === II || II.call(nL, SL)
+      }), [SL]);
+      const DL = (0, XI.useRef)(II.onMeasured);
+      (0, XI.useLayoutEffect)((() => {
+        DL.current = II.onMeasured
       }));
-      const IL = (0, VF.useRef)({
+      const OL = (0, XI.useRef)({
           layout: null,
           input: "",
           caps: {}
         }),
-        DL = [vy(oF), MF.width, MF.height, sF.top, sF.right, sF.bottom, sF.left, lF, hF].join("|");
-      (0, VF.useEffect)((() => {
-        const FF = tL ? tL.split(",") : [],
-          LF = () => {
-            var LF;
-            null === (LF = nL.current) || void 0 === LF || LF.call(nL, BF, FF, IL.current.caps)
+        ML = [he(xI), zI.width, zI.height, YI.top, YI.right, YI.bottom, YI.left, RI, iI].join("|");
+      (0, XI.useEffect)((() => {
+        const II = WL ? WL.split(",") : [],
+          LI = () => {
+            var LI;
+            null === (LI = DL.current) || void 0 === LI || LI.call(DL, EI, II, OL.current.caps)
           };
-        let yF;
-        const EF = () => {
-          const FF = AL.current;
-          if (!zF || FF === IL.current.layout && DL === IL.current.input) return !1;
-          const VF = JL.current + gy - performance.now();
-          return FF === IL.current.layout && (VF > 0 || mF()) ? (yF = setTimeout((() => {
-            EF() && LF()
-          }), Math.max(VF, gy / 4)), !1) : (IL.current = {
-            layout: FF,
-            input: DL,
+        let eI;
+        const AI = () => {
+          const II = TL.current;
+          if (!VI || II === OL.current.layout && ML === OL.current.input) return !1;
+          const XI = vL.current + Ue - performance.now();
+          return II === OL.current.layout && (XI > 0 || QI()) ? (eI = setTimeout((() => {
+            AI() && LI()
+          }), Math.max(XI, Ue / 4)), !1) : (OL.current = {
+            layout: II,
+            input: ML,
             caps: {
-              hotbar: jL(zF, fF.n),
-              cluster: My(zF, (0, YF.J)(MF.width, MF.height, sF), fF.n)
+              hotbar: tL(VI, sI.m),
+              cluster: ze(VI, (0, gI.L)(zI.width, zI.height, YI), sI.m)
             }
           }, !0)
         };
-        return EF(), LF(), () => {
-          clearTimeout(yF)
+        return AI(), LI(), () => {
+          clearTimeout(eI)
         }
-      }), [BF, tL, zF, MF, sF, DL, mF]);
-      const WL = FF => ({
-        left: FF.left * WF,
-        top: FF.top * WF,
-        width: (FF.right - FF.left) * WF,
-        height: (FF.bottom - FF.top) * WF
+      }), [EI, WL, VI, zI, YI, ML, QI]);
+      const NL = II => ({
+        left: II.left * NI,
+        top: II.top * NI,
+        width: (II.right - II.left) * NI,
+        height: (II.bottom - II.top) * NI
       });
-      return (0, wF.jsx)("div", {
-        ref: qF,
+      return (0, dI.jsx)("div", {
+        ref: mI,
         className: "HudPreviewBox",
         style: {
-          height: MF.height * WF
+          height: zI.height * NI
         },
-        children: (0, wF.jsxs)("div", {
-          ref: gF,
+        children: (0, dI.jsxs)("div", {
+          ref: UI,
           className: "HudPreviewStage",
           style: {
-            width: MF.width * WF,
-            height: MF.height * WF
+            width: zI.width * NI,
+            height: zI.height * NI
           },
-          children: [(0, wF.jsx)("iframe", {
-            ref: tF,
+          children: [(0, dI.jsx)("iframe", {
+            ref: WI,
             className: "HudPreviewFrame",
-            title: QF("hudLayout:preview"),
+            title: pI("hudLayout:preview"),
             "aria-hidden": !0,
             tabIndex: -1,
             style: {
-              width: MF.width,
-              height: MF.height,
-              transform: `scale(${WF})`
+              width: zI.width,
+              height: zI.height,
+              transform: `scale(${NI})`
             }
-          }), zF && (0, nF.createPortal)((0, wF.jsx)(XL, {
-            presence: CF,
-            portraitPhone: (0, kL.u)(MF.width, MF.height),
-            hidden: ML,
-            actionButtons: rF,
-            joystickFixed: AF,
-            keysAbove: SF,
-            auraBar: aF,
-            moved: fL,
-            newHud: vF
-          }), zF.body), (0, wF.jsxs)("div", {
+          }), VI && (0, DI.createPortal)((0, dI.jsx)(FL, {
+            presence: HI,
+            portraitPhone: (0, lL.q)(zI.width, zI.height),
+            hidden: zL,
+            actionButtons: yI,
+            joystickFixed: TI,
+            keysAbove: rI,
+            auraBar: CI,
+            moved: sL,
+            newHud: hI
+          }), VI.body), (0, dI.jsxs)("div", {
             className: "HudPreviewOverlay",
-            ...bL.handlers,
-            ...Ay.e,
-            children: [(0, wF.jsx)("div", {
-              ref: PF,
+            ...BL.handlers,
+            ...Te.b,
+            children: [(0, dI.jsx)("div", {
+              ref: nI,
               className: "HudPreviewSafeZone",
               style: {
-                top: sF.top * WF,
-                right: sF.right * WF,
-                bottom: sF.bottom * WF,
-                left: sF.left * WF
+                top: YI.top * NI,
+                right: YI.right * NI,
+                bottom: YI.bottom * NI,
+                left: YI.left * NI
               }
-            }), oF.map(((FF, LF) => {
+            }), xI.map(((II, LI) => {
               let {
-                id: yF,
-                box: EF
-              } = FF;
-              return (0, wF.jsx)("div", {
+                id: eI,
+                box: AI
+              } = II;
+              return (0, dI.jsx)("div", {
                 className: "HudPreviewHandle",
-                style: WL((0, YF.r)(EF, Ly / WF))
-              }, `${yF}:${LF}`)
-            })), RF.hudLocked.filter((FF => !(0, UL.m)(FF, vF))).map((FF => {
-              const LF = BF[FF];
-              return LF && (0, wF.jsx)("span", {
+                style: NL((0, gI.s)(AI, Le / NI))
+              }, `${eI}:${LI}`)
+            })), wI.hudLocked.filter((II => !(0, aL.p)(II, hI))).map((II => {
+              const LI = EI[II];
+              return LI && (0, dI.jsx)("span", {
                 className: "HudPreviewLockBadge",
                 style: {
-                  left: LF.right * WF,
-                  top: LF.top * WF
+                  left: LI.right * NI,
+                  top: LI.top * NI
                 },
-                children: (0, wF.jsx)(DF.b, {
+                children: (0, dI.jsx)(MI.d, {
                   name: "lock"
                 })
-              }, FF)
-            })), (0, wF.jsx)("div", {
-              ref: kF,
+              }, II)
+            })), (0, dI.jsx)("div", {
+              ref: lI,
               className: "HudPreviewCentreLine",
               style: {
-                left: MF.width / 2 * WF
+                left: zI.width / 2 * NI
               }
-            }), ZF && wL && (0, wF.jsx)("div", {
-              ref: XF,
-              className: uF()("HudPreviewRing", {
-                Fixed: !NF(ZF),
-                Overlap: gL.length > 0
+            }), KI && dL && (0, dI.jsx)("div", {
+              ref: FI,
+              className: fI()("HudPreviewRing", {
+                Fixed: !uI(KI),
+                Overlap: UL.length > 0
               }),
-              style: WL(wL),
-              children: qL && (0, wF.jsx)("span", {
-                className: uF()("HudPreviewRingLabel", qL),
-                children: aL
+              style: NL(dL),
+              children: mL && (0, dI.jsx)("span", {
+                className: fI()("HudPreviewRingLabel", mL),
+                children: CL
               })
             })]
           })]
         })
       })
     }
-    var ty = yF(5728);
-    const Xy = "hudFullScreen";
+    var We = eI(5600);
+    const Fe = "hudFullScreen";
 
-    function ky(FF) {
+    function le(II) {
       let {
-        onClose: LF,
-        onUndo: yF,
-        undoSteps: UF,
-        closePopup: ZF,
-        children: pF,
-        ...HF
-      } = FF;
+        onClose: LI,
+        onUndo: eI,
+        undoSteps: aI,
+        closePopup: KI,
+        children: SI,
+        ...GI
+      } = II;
       const {
-        t: rF
-      } = (0, EF.H)(), AF = (0, VF.useRef)(null);
-      (0, lF.p)("popup", AF, LF),
-      function(FF) {
-        const LF = (0, VF.useRef)(FF);
-        LF.current = FF, (0, VF.useEffect)((() => {
+        t: yI
+      } = (0, AI.C)(), TI = (0, XI.useRef)(null);
+      (0, RI.p)("popup", TI, LI),
+      function(II) {
+        const LI = (0, XI.useRef)(II);
+        LI.current = II, (0, XI.useEffect)((() => {
           window.history.pushState({
             ...window.history.state,
-            [Xy]: !0
+            [Fe]: !0
           }, "");
-          let FF = !1;
-          const yF = () => {
-            FF = !0, LF.current()
+          let II = !1;
+          const eI = () => {
+            II = !0, LI.current()
           };
-          return window.addEventListener("popstate", yF), () => {
-            var LF;
-            window.removeEventListener("popstate", yF), !FF && null !== (LF = window.history.state) && void 0 !== LF && LF[Xy] && window.history.back()
+          return window.addEventListener("popstate", eI), () => {
+            var LI;
+            window.removeEventListener("popstate", eI), !II && null !== (LI = window.history.state) && void 0 !== LI && LI[Fe] && window.history.back()
           }
         }), [])
-      }(LF), (0, VF.useEffect)((() => {
-        function FF(FF) {
-          if ("Escape" === FF.key) {
-            if (FF.stopPropagation(), FF.repeat) return;
-            (null !== ZF && void 0 !== ZF ? ZF : LF)()
+      }(LI), (0, XI.useEffect)((() => {
+        function II(II) {
+          if ("Escape" === II.key) {
+            if (II.stopPropagation(), II.repeat) return;
+            (null !== KI && void 0 !== KI ? KI : LI)()
           }
         }
-        return window.addEventListener("keydown", FF, !0), () => {
-          window.removeEventListener("keydown", FF, !0)
+        return window.addEventListener("keydown", II, !0), () => {
+          window.removeEventListener("keydown", II, !0)
         }
-      }), [LF, ZF]);
-      const [CF, JF] = (0, VF.useState)(!1), {
-        onReady: GF
-      } = HF, eF = (0, VF.useCallback)((FF => {
-        JF(FF), null === GF || void 0 === GF || GF(FF)
-      }), [GF]), bF = (0, VF.useRef)(null), vF = (0, VF.useRef)(null);
-      (0, ty.d)(bF, !CF), (0, ty.d)(vF, !CF);
-      const QF = (0, VF.useRef)(null),
-        MF = (0, jF.b)(QF).height;
-      return (0, nF.createPortal)((0, wF.jsxs)("div", {
-        ref: AF,
-        className: uF()("HudFullScreenEditor TooltipLayer", {
-          Upright: "portrait" === HF.orientation
+      }), [LI, KI]);
+      const [HI, vI] = (0, XI.useState)(!1), {
+        onReady: cI
+      } = GI, JI = (0, XI.useCallback)((II => {
+        vI(II), null === cI || void 0 === cI || cI(II)
+      }), [cI]), BI = (0, XI.useRef)(null), hI = (0, XI.useRef)(null);
+      (0, We.c)(BI, !HI), (0, We.c)(hI, !HI);
+      const pI = (0, XI.useRef)(null),
+        zI = (0, tI.c)(pI).height;
+      return (0, DI.createPortal)((0, dI.jsxs)("div", {
+        ref: TI,
+        className: fI()("HudFullScreenEditor TooltipLayer", {
+          Upright: "portrait" === GI.orientation
         }),
-        children: [(0, wF.jsxs)("div", {
+        children: [(0, dI.jsxs)("div", {
           className: "HudEditorSide",
-          children: [(0, wF.jsxs)("div", {
+          children: [(0, dI.jsxs)("div", {
             className: "HudEditorHead",
-            children: [(0, wF.jsx)("div", {
-              ref: bF,
-              children: (0, wF.jsx)(NF.R, {
+            children: [(0, dI.jsx)("div", {
+              ref: BI,
+              children: (0, dI.jsx)(uI.W, {
                 className: "HudEditorUndo",
-                disabled: 0 === UF,
+                disabled: 0 === aI,
                 analyticsClick: {
                   id: "hud_layout.undo"
                 },
-                onClick: yF,
-                children: rF("hudLayout:undo")
+                onClick: eI,
+                children: yI("hudLayout:undo")
               })
-            }), (0, wF.jsx)(NF.d, {
+            }), (0, dI.jsx)(uI.f, {
               className: "HudEditorDone",
-              onClick: LF,
+              onClick: LI,
               padDefaultFocus: !0,
-              children: rF("hudLayout:done")
+              children: yI("hudLayout:done")
             })]
-          }), (0, wF.jsx)("div", {
-            ref: vF,
+          }), (0, dI.jsx)("div", {
+            ref: hI,
             className: "HudEditorScroll",
-            children: pF
+            children: SI
           })]
-        }), (0, wF.jsx)("div", {
-          ref: QF,
+        }), (0, dI.jsx)("div", {
+          ref: pI,
           className: "HudEditorStage",
-          children: MF > 0 && (0, wF.jsx)(fy, {
-            ...HF,
-            maxHeight: MF,
-            onReady: eF
+          children: zI > 0 && (0, dI.jsx)(se, {
+            ...GI,
+            maxHeight: zI,
+            onReady: JI
           })
         })]
       }), document.body)
     }
-    var Py = yF(13056);
-    const ny = [{
-        colour: yF(4303).d,
+    var ne = eI(12900);
+    const De = [{
+        colour: eI(4200).b,
         name: "default"
       }, {
         colour: "#e34f4f",
@@ -2138,278 +2138,278 @@ export const modules = {
         colour: "#0f0f0f",
         name: "black"
       }],
-      Iy = 250;
+      Oe = 250;
 
-    function Dy(FF) {
+    function Me(II) {
       let {
-        colour: LF,
-        previewApi: yF,
-        flushRef: UF
-      } = FF;
+        colour: LI,
+        previewApi: eI,
+        flushRef: aI
+      } = II;
       const {
-        t: ZF
-      } = (0, EF.H)(), [pF, uF] = (0, VF.useState)(null), HF = (0, VF.useRef)(null), NF = (0, VF.useRef)(), rF = (0, VF.useRef)(!1), AF = (0, VF.useCallback)((() => {
-        clearTimeout(NF.current), null !== HF.current && ((0, fF.rb)(HF.current), HF.current = null)
+        t: KI
+      } = (0, AI.C)(), [SI, fI] = (0, XI.useState)(null), GI = (0, XI.useRef)(null), uI = (0, XI.useRef)(), yI = (0, XI.useRef)(!1), TI = (0, XI.useCallback)((() => {
+        clearTimeout(uI.current), null !== GI.current && ((0, sI.fb)(GI.current), GI.current = null)
       }), []);
-      (0, VF.useEffect)((() => AF), [AF]);
-      const CF = (0, VF.useCallback)((() => {
-        AF(), uF(null)
-      }), [AF]);
-      return (0, VF.useImperativeHandle)(UF, (() => CF), [CF]), (0, wF.jsx)(Py.e, {
-        label: ZF("hudLayout:keyColour"),
-        value: null !== pF && void 0 !== pF ? pF : LF,
-        swatches: ny.map((FF => ({
-          colour: FF.colour,
-          label: ZF(`hudLayout:keyColour_${FF.name}`)
+      (0, XI.useEffect)((() => TI), [TI]);
+      const HI = (0, XI.useCallback)((() => {
+        TI(), fI(null)
+      }), [TI]);
+      return (0, XI.useImperativeHandle)(aI, (() => HI), [HI]), (0, dI.jsx)(ne.e, {
+        label: KI("hudLayout:keyColour"),
+        value: null !== SI && void 0 !== SI ? SI : LI,
+        swatches: De.map((II => ({
+          colour: II.colour,
+          label: KI(`hudLayout:keyColour_${II.name}`)
         }))),
-        customLabel: ZF("hudLayout:keyColourCustom"),
-        onChange: FF => {
-          var LF;
-          HF.current = FF, uF(FF), null === (LF = yF.current) || void 0 === LF || LF.setKeyStyle({
-            hudKeyColour: FF
-          }), clearTimeout(NF.current), NF.current = setTimeout(CF, Iy), rF.current || (rF.current = !0, (0, qF.reportAnalyticsClick)({
+        customLabel: KI("hudLayout:keyColourCustom"),
+        onChange: II => {
+          var LI;
+          GI.current = II, fI(II), null === (LI = eI.current) || void 0 === LI || LI.setKeyStyle({
+            hudKeyColour: II
+          }), clearTimeout(uI.current), uI.current = setTimeout(HI, Oe), yI.current || (yI.current = !0, (0, mI.reportAnalyticsClick)({
             id: "hud_layout.edit",
             value: "colour"
           }))
         }
       })
     }
-    const Wy = ".HudEditorScroll",
-      Ky = 150,
-      cy = 1500;
-    const my = FF => `${Math.round(100*FF)}%`;
+    const Ne = ".HudEditorScroll",
+      Ze = 150,
+      je = 1500;
+    const Qe = II => `${Math.round(100*II)}%`;
 
-    function hy(FF) {
+    function ie(II) {
       let {
-        info: LF,
-        tuple: yF,
-        props: VF
-      } = FF;
+        info: LI,
+        tuple: eI,
+        props: XI
+      } = II;
       const {
-        t: UF
-      } = (0, EF.H)();
-      return (0, wF.jsx)(JF.i, {
-        name: UF("hudLayout:size"),
-        min: fF.k,
-        max: fF.j,
-        step: fF.n,
-        initValue: yF[2],
-        disabled: VF.locked.has(LF.id),
-        selectableMax: VF.scaleCaps[LF.id],
-        cappedNote: UF("hudLayout:sizeCapped"),
-        format: my,
-        onChange: FF => {
-          VF.onScalePreview(LF.id, FF)
+        t: aI
+      } = (0, AI.C)();
+      return (0, dI.jsx)(vI.i, {
+        name: aI("hudLayout:size"),
+        min: sI.k,
+        max: sI.g,
+        step: sI.m,
+        initValue: eI[2],
+        disabled: XI.locked.has(LI.id),
+        selectableMax: XI.scaleCaps[LI.id],
+        cappedNote: aI("hudLayout:sizeCapped"),
+        format: Qe,
+        onChange: II => {
+          XI.onScalePreview(LI.id, II)
         },
-        onChangeComplete: FF => {
-          VF.onScale(LF.id, FF)
+        onChangeComplete: II => {
+          XI.onScale(LI.id, II)
         }
       })
     }
 
-    function zy(FF) {
+    function Ve(II) {
       const {
-        t: LF
-      } = (0, EF.H)(), {
-        present: yF,
-        elements: UF,
-        selected: ZF,
-        onSelect: pF,
-        onHidden: HF,
-        onReset: NF,
-        note: rF,
-        actionButtons: AF,
-        keyNames: CF,
-        locked: JF,
-        lockable: GF,
-        onLocked: eF
-      } = FF, {
-        rowIconsOpen: bF,
-        onRowIconsOpen: vF,
-        newHud: QF = !1
-      } = FF, MF = (0, VF.useRef)(null), aF = null !== ZF && (bF || !(0, fF.$)(ZF, QF));
-      return (0, VF.useEffect)((() => {
-        var FF;
-        const LF = ZF ? null === (FF = MF.current) || void 0 === FF ? void 0 : FF.querySelector(`[data-hud-row="${ZF}"]`) : null;
-        if (!LF) return;
-        const yF = LF.closest(Wy),
-          EF = performance.now();
-        let VF = null;
-        const UF = () => {
-            clearInterval(uF), null === yF || void 0 === yF || yF.removeEventListener("scroll", pF)
+        t: LI
+      } = (0, AI.C)(), {
+        present: eI,
+        elements: aI,
+        selected: KI,
+        onSelect: SI,
+        onHidden: GI,
+        onReset: uI,
+        note: yI,
+        actionButtons: TI,
+        keyNames: HI,
+        locked: vI,
+        lockable: cI,
+        onLocked: JI
+      } = II, {
+        rowIconsOpen: BI,
+        onRowIconsOpen: hI,
+        newHud: pI = !1
+      } = II, zI = (0, XI.useRef)(null), CI = null !== KI && (BI || !(0, sI.S)(KI, pI));
+      return (0, XI.useEffect)((() => {
+        var II;
+        const LI = KI ? null === (II = zI.current) || void 0 === II ? void 0 : II.querySelector(`[data-hud-row="${KI}"]`) : null;
+        if (!LI) return;
+        const eI = LI.closest(Ne),
+          AI = performance.now();
+        let XI = null;
+        const aI = () => {
+            clearInterval(fI), null === eI || void 0 === eI || eI.removeEventListener("scroll", SI)
           },
-          pF = () => {
-            py() || UF()
+          SI = () => {
+            Se() || aI()
           },
-          uF = setInterval((() => {
-            const FF = performance.now();
-            FF - EF > cy ? UF() : py() ? VF = null : null === VF ? VF = FF : FF - VF >= Ky && (UF(), function(FF) {
-              const LF = FF.closest(Wy);
-              if (!LF) return;
+          fI = setInterval((() => {
+            const II = performance.now();
+            II - AI > je ? aI() : Se() ? XI = null : null === XI ? XI = II : II - XI >= Ze && (aI(), function(II) {
+              const LI = II.closest(Ne);
+              if (!LI) return;
               const {
-                top: yF,
-                bottom: EF
-              } = LF.getBoundingClientRect(), VF = yF + 8, UF = EF - 8, ZF = FF.getBoundingClientRect();
-              ZF.top < VF ? LF.scrollBy({
-                top: ZF.top - VF,
+                top: eI,
+                bottom: AI
+              } = LI.getBoundingClientRect(), XI = eI + 8, aI = AI - 8, KI = II.getBoundingClientRect();
+              KI.top < XI ? LI.scrollBy({
+                top: KI.top - XI,
                 behavior: "smooth"
-              }) : ZF.bottom > UF && LF.scrollBy({
-                top: Math.min(ZF.bottom - UF, ZF.top - VF),
+              }) : KI.bottom > aI && LI.scrollBy({
+                top: Math.min(KI.bottom - aI, KI.top - XI),
                 behavior: "smooth"
               })
-            }(LF))
+            }(LI))
           }), 50);
-        return null === yF || void 0 === yF || yF.addEventListener("scroll", pF, {
+        return null === eI || void 0 === eI || eI.addEventListener("scroll", SI, {
           passive: !0
-        }), UF
-      }), [ZF, aF]), (0, wF.jsx)("div", {
-        ref: MF,
+        }), aI
+      }), [KI, CI]), (0, dI.jsx)("div", {
+        ref: zI,
         className: "SettingBoxGroup HudElementList",
-        children: (0, cF.q)(QF).filter((FF => yF.has(FF.id) && (bF || !(0, fF.$)(FF.id, QF)))).map((yF => {
-          const EF = (0, fF.O)(UF, yF.id),
-            VF = (0, fF.z)(UF, yF.id),
-            MF = yF.id === ZF,
-            aF = rF(yF.id, MF);
-          return (0, wF.jsxs)("div", {
-            "data-hud-row": yF.id,
-            className: uF()("SettingBox HudElementRow", {
-              Open: MF,
-              Hidden: VF,
-              Child: void 0 !== yF.parent,
-              Grandchild: (0, cF.n)(yF.id, QF).length > 1
+        children: (0, jI.q)(pI).filter((II => eI.has(II.id) && (BI || !(0, sI.S)(II.id, pI)))).map((eI => {
+          const AI = (0, sI.F)(aI, eI.id),
+            XI = (0, sI.w)(aI, eI.id),
+            zI = eI.id === KI,
+            CI = yI(eI.id, zI);
+          return (0, dI.jsxs)("div", {
+            "data-hud-row": eI.id,
+            className: fI()("SettingBox HudElementRow", {
+              Open: zI,
+              Hidden: XI,
+              Child: void 0 !== eI.parent,
+              Grandchild: (0, jI.p)(eI.id, pI).length > 1
             }),
-            children: [(0, wF.jsxs)("div", {
+            children: [(0, dI.jsxs)("div", {
               className: "HudElementRowHead",
-              children: [(0, wF.jsx)("button", {
+              children: [(0, dI.jsx)("button", {
                 type: "button",
                 className: "HudElementRowName",
-                "aria-expanded": MF,
+                "aria-expanded": zI,
                 onClick: () => {
-                  pF(yF.id)
+                  SI(eI.id)
                 },
-                children: (0, wF.jsxs)("span", {
+                children: (0, dI.jsxs)("span", {
                   className: "HudElementRowLabel",
-                  children: [(0, cF.w)(yF.id, AF, LF, CF), 1 !== EF[2] && !MF && (0, wF.jsxs)(wF.Fragment, {
-                    children: [" ", (0, wF.jsx)("span", {
+                  children: [(0, jI.t)(eI.id, TI, LI, HI), 1 !== AI[2] && !zI && (0, dI.jsxs)(dI.Fragment, {
+                    children: [" ", (0, dI.jsx)("span", {
                       className: "HudElementRowSize",
-                      children: my(EF[2])
+                      children: Qe(AI[2])
                     })]
-                  }), " ", (0, wF.jsx)("span", {
+                  }), " ", (0, dI.jsx)("span", {
                     className: "HudElementRowChevron",
                     children: "\u25be"
                   })]
                 })
-              }), (0, wF.jsx)(BF, {
+              }), (0, dI.jsx)(EI, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
-                id: yF.id,
-                actionButtons: AF,
-                keyNames: CF,
-                locked: JF.has(yF.id),
-                lockable: GF(yF.id),
-                onLocked: eF
-              }), (0, fF.bb)(yF.id) && (0, wF.jsx)(oF, {
+                id: eI.id,
+                actionButtons: TI,
+                keyNames: HI,
+                locked: vI.has(eI.id),
+                lockable: cI(eI.id),
+                onLocked: JI
+              }), (0, sI.W)(eI.id) && (0, dI.jsx)(xI, {
                 className: "HudElementRowIcon",
-                open: bF,
-                name: (0, cF.w)(yF.id, AF, LF, CF),
-                onToggle: vF
-              }), !(0, fF.bb)(yF.id) && (0, wF.jsx)(hF, {
+                open: BI,
+                name: (0, jI.t)(eI.id, TI, LI, HI),
+                onToggle: hI
+              }), !(0, sI.W)(eI.id) && (0, dI.jsx)(iI, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
-                id: yF.id,
-                elements: UF,
-                actionButtons: AF,
-                keyNames: CF,
-                onHidden: HF
-              }), (0, wF.jsx)(zF, {
+                id: eI.id,
+                elements: aI,
+                actionButtons: TI,
+                keyNames: HI,
+                onHidden: GI
+              }), (0, dI.jsx)(VI, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
                 onlyWhenMoved: !0,
-                locked: JF.has(yF.id),
-                sizeOnly: (0, UL.m)(yF.id, QF),
-                id: yF.id,
-                elements: UF,
-                actionButtons: AF,
-                keyNames: CF,
-                onReset: NF
+                locked: vI.has(eI.id),
+                sizeOnly: (0, aL.p)(eI.id, pI),
+                id: eI.id,
+                elements: aI,
+                actionButtons: TI,
+                keyNames: HI,
+                onReset: uI
               })]
-            }), MF && (0, wF.jsx)(hy, {
-              info: yF,
-              tuple: EF,
-              props: FF
-            }), aF && (0, wF.jsx)("div", {
+            }), zI && (0, dI.jsx)(ie, {
+              info: eI,
+              tuple: AI,
+              props: II
+            }), CI && (0, dI.jsx)("div", {
               className: "HudElementNote",
-              children: aF
+              children: CI
             })]
-          }, yF.id)
+          }, eI.id)
         }))
       })
     }
-    var By = yF(6860);
-    const oy = 2,
-      sy = FF => {
-        const LF = ZL.o * ("sides" === FF ? window.innerWidth : window.innerHeight);
-        return Math.min(64, Math.floor(LF / oy) * oy)
+    var Ee = eI(6727);
+    const xe = 2,
+      Ye = II => {
+        const LI = KL.v * ("sides" === II ? window.innerWidth : window.innerHeight);
+        return Math.min(64, Math.floor(LI / xe) * xe)
       };
 
-    function Sy(FF, LF, yF) {
-      const [EF, VF, UF, ZF] = FF;
-      return "sides" === LF ? [EF, yF, UF, yF] : [yF, VF, yF, ZF]
+    function re(II, LI, eI) {
+      const [AI, XI, aI, KI] = II;
+      return "sides" === LI ? [AI, eI, aI, eI] : [eI, XI, eI, KI]
     }
-    const ly = [null, null, null, null],
-      Oy = FF => `${FF}px`;
+    const Re = [null, null, null, null],
+      qe = II => `${II}px`;
 
-    function jy(FF) {
+    function te(II) {
       let {
-        safe: LF,
-        onPreview: yF,
-        onCommit: UF
-      } = FF;
+        safe: LI,
+        onPreview: eI,
+        onCommit: aI
+      } = II;
       const {
-        t: ZF
-      } = (0, EF.H)(), pF = (0, ZL.v)(null !== LF && void 0 !== LF ? LF : ly, window.innerWidth, window.innerHeight, lL(document).map(Math.round)), uF = (0, VF.useRef)(null !== LF && void 0 !== LF ? LF : ly);
-      uF.current = null !== LF && void 0 !== LF ? LF : ly;
-      const HF = FF => {
-        const LF = Math.min(sy(FF), "sides" === FF ? Math.max(pF[1], pF[3]) : Math.max(pF[0], pF[2]));
-        return (0, wF.jsx)(JF.i, {
-          name: ZF("sides" === FF ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
+        t: KI
+      } = (0, AI.C)(), SI = (0, KL.C)(null !== LI && void 0 !== LI ? LI : Re, window.innerWidth, window.innerHeight, RL(document).map(Math.round)), fI = (0, XI.useRef)(null !== LI && void 0 !== LI ? LI : Re);
+      fI.current = null !== LI && void 0 !== LI ? LI : Re;
+      const GI = II => {
+        const LI = Math.min(Ye(II), "sides" === II ? Math.max(SI[1], SI[3]) : Math.max(SI[0], SI[2]));
+        return (0, dI.jsx)(vI.i, {
+          name: KI("sides" === II ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
           min: 0,
-          max: sy(FF),
-          step: oy,
-          initValue: LF,
-          format: Oy,
-          onChange: LF => {
-            yF(Sy(uF.current, FF, LF))
+          max: Ye(II),
+          step: xe,
+          initValue: LI,
+          format: qe,
+          onChange: LI => {
+            eI(re(fI.current, II, LI))
           },
-          onChangeComplete: EF => {
-            if (EF === LF) return void yF(uF.current);
-            const VF = Sy(uF.current, FF, EF);
-            uF.current = VF, UF(VF), (0, qF.reportAnalyticsClick)({
+          onChangeComplete: AI => {
+            if (AI === LI) return void eI(fI.current);
+            const XI = re(fI.current, II, AI);
+            fI.current = XI, aI(XI), (0, mI.reportAnalyticsClick)({
               id: "hud_layout.safe_zone",
-              value: FF
+              value: II
             })
           }
         })
       };
-      return (0, wF.jsxs)("div", {
+      return (0, dI.jsxs)("div", {
         className: "SettingBoxGroup HudSafeZone",
-        children: [(0, wF.jsxs)("div", {
+        children: [(0, dI.jsxs)("div", {
           className: "SettingBox HudSafeZoneHeader",
-          children: [(0, wF.jsx)("div", {
-            children: ZF("hudLayout:safeZone")
-          }), (0, wF.jsx)(NF.R, {
-            active: null === LF,
-            pressed: null === LF,
+          children: [(0, dI.jsx)("div", {
+            children: KI("hudLayout:safeZone")
+          }), (0, dI.jsx)(uI.W, {
+            active: null === LI,
+            pressed: null === LI,
             onClick: () => {
-              UF(null)
+              aI(null)
             },
-            children: ZF("hudLayout:safeZoneAuto")
+            children: KI("hudLayout:safeZoneAuto")
           })]
-        }), HF("sides"), HF("ends")]
+        }), GI("sides"), GI("ends")]
       })
     }
-    const Yy = 50;
-    const xy = {
+    const ge = 50;
+    const Pe = {
       cluster: "hudLayout:clusterNote",
       inventory: "hudLayout:inventoryNote",
       menu: "hudLayout:menuNote",
@@ -2420,794 +2420,794 @@ export const modules = {
       drop: "hudLayout:dropNote"
     };
 
-    function Ty(FF) {
+    function be(II) {
       let {
-        onClose: LF
-      } = FF;
+        onClose: LI
+      } = II;
       const {
-        t: yF
-      } = (0, EF.H)(), UF = (0, fF.Ab)(), {
-        clientEscMenuOptions: ZF
-      } = (0, rF.k)(["clientEscMenuOptions"]), pF = (0, tF.d)(), uF = ZF.experimentalNewHud, HF = UF.hudLayouts[pF], [AF, CF] = (0, VF.useState)(null), {
-        rowIconsOpen: GF,
-        onRowIconsOpen: eF,
-        select: bF
-      } = function(FF, LF) {
-        let yF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const [EF, UF] = (0, VF.useState)((() => (0, fF.jb)(yF).some((LF => void 0 !== FF.hudElements[LF] || FF.hudLocked.includes(LF))))), ZF = (0, VF.useCallback)((FF => {
-          LF(FF), (0, fF.$)(FF, yF) && UF(!0)
-        }), [LF, yF]);
+        t: eI
+      } = (0, AI.C)(), aI = (0, sI.ob)(), {
+        clientEscMenuOptions: KI
+      } = (0, yI.n)(["clientEscMenuOptions"]), SI = (0, WI.g)(), fI = KI.experimentalNewHud, GI = aI.hudLayouts[SI], [TI, HI] = (0, XI.useState)(null), {
+        rowIconsOpen: cI,
+        onRowIconsOpen: JI,
+        select: BI
+      } = function(II, LI) {
+        let eI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const [AI, aI] = (0, XI.useState)((() => (0, sI.bb)(eI).some((LI => void 0 !== II.hudElements[LI] || II.hudLocked.includes(LI))))), KI = (0, XI.useCallback)((II => {
+          LI(II), (0, sI.S)(II, eI) && aI(!0)
+        }), [LI, eI]);
         return {
-          rowIconsOpen: EF,
-          onRowIconsOpen: UF,
-          select: ZF
+          rowIconsOpen: AI,
+          onRowIconsOpen: aI,
+          select: KI
         }
-      }(HF, CF, uF), [vF, QF] = (0, VF.useState)([]), [MF, aF] = (0, VF.useState)(null), [RF, gF] = function() {
-        const [FF, LF] = (0, VF.useState)({}), yF = (0, VF.useCallback)((FF => {
-          LF((LF => [...new Set([...Object.keys(LF), ...Object.keys(FF)])].every((yF => LF[yF] === FF[yF])) ? LF : FF))
+      }(GI, HI, fI), [hI, pI] = (0, XI.useState)([]), [zI, CI] = (0, XI.useState)(null), [wI, UI] = function() {
+        const [II, LI] = (0, XI.useState)({}), eI = (0, XI.useCallback)((II => {
+          LI((LI => [...new Set([...Object.keys(LI), ...Object.keys(II)])].every((eI => LI[eI] === II[eI])) ? LI : II))
         }), []);
-        return [FF, yF]
-      }(), XF = (0, VF.useCallback)(((FF, LF, yF) => {
-        QF(LF), gF(yF);
-        const EF = Object.keys(FF);
-        aF((FF => (null === FF || void 0 === FF ? void 0 : FF.size) === EF.length && EF.every((LF => FF.has(LF))) ? FF : new Set(EF)))
-      }), [gF]), {
-        gameState: kF
-      } = (0, rF.k)(["gameState"]), [PF] = (0, VF.useState)((() => "inGame" === kF ? (0, NL.w)(document) : NL.d)), nF = (0, VF.useRef)(null), IF = (0, By.n)(ZF.joystickMode), WF = ZF.touchActionButtons, KF = (0, VF.useMemo)((() => (0, NL.v)(PF, WF)), [PF, WF]), mF = (0, VF.useMemo)((() => new Set((0, NL.r)(PF, WF).map((FF => NL.e[FF])))), [PF, WF]);
-      (0, VF.useEffect)((() => {
-        (0, qF.reportAnalyticsClick)({
+        return [II, eI]
+      }(), FI = (0, XI.useCallback)(((II, LI, eI) => {
+        pI(LI), UI(eI);
+        const AI = Object.keys(II);
+        CI((II => (null === II || void 0 === II ? void 0 : II.size) === AI.length && AI.every((LI => II.has(LI))) ? II : new Set(AI)))
+      }), [UI]), {
+        gameState: lI
+      } = (0, yI.n)(["gameState"]), [nI] = (0, XI.useState)((() => "inGame" === lI ? (0, uL.u)(document) : uL.d)), DI = (0, XI.useRef)(null), OI = (0, Ee.u)(KI.joystickMode), NI = KI.touchActionButtons, ZI = (0, XI.useMemo)((() => (0, uL.q)(nI, NI)), [nI, NI]), QI = (0, XI.useMemo)((() => new Set((0, uL.p)(nI, NI).map((II => uL.e[II])))), [nI, NI]);
+      (0, XI.useEffect)((() => {
+        (0, mI.reportAnalyticsClick)({
           id: "hud_layout.open"
         })
       }), []);
-      const hF = function(FF, LF) {
-          const yF = (0, VF.useRef)([]),
-            EF = (0, VF.useRef)(FF),
-            [UF, ZF] = (0, VF.useState)(0),
-            pF = (0, VF.useCallback)((FF => {
-              FF !== EF.current && (yF.current.push(EF.current), yF.current.length > Yy && yF.current.shift(), EF.current = FF, ZF(yF.current.length))
+      const iI = function(II, LI) {
+          const eI = (0, XI.useRef)([]),
+            AI = (0, XI.useRef)(II),
+            [aI, KI] = (0, XI.useState)(0),
+            SI = (0, XI.useCallback)((II => {
+              II !== AI.current && (eI.current.push(AI.current), eI.current.length > ge && eI.current.shift(), AI.current = II, KI(eI.current.length))
             }), []);
-          (0, VF.useEffect)((() => {
-            pF((0, fF.s)())
-          }), [FF, pF]), (0, VF.useEffect)((() => {
-            yF.current = [], ZF(0)
-          }), [LF]);
-          const uF = (0, VF.useCallback)((FF => {
-            pF((0, fF.s)()), FF() && (EF.current = (0, fF.s)())
-          }), [pF]);
+          (0, XI.useEffect)((() => {
+            SI((0, sI.r)())
+          }), [II, SI]), (0, XI.useEffect)((() => {
+            eI.current = [], KI(0)
+          }), [LI]);
+          const fI = (0, XI.useCallback)((II => {
+            SI((0, sI.r)()), II() && (AI.current = (0, sI.r)())
+          }), [SI]);
           return {
-            steps: UF,
-            onUndo: (0, VF.useCallback)((() => {
-              pF((0, fF.s)());
-              const FF = yF.current.pop();
-              ZF(yF.current.length), FF && uF((() => (0, fF.wb)(FF)))
-            }), [pF, uF]),
-            amend: uF
+            steps: aI,
+            onUndo: (0, XI.useCallback)((() => {
+              SI((0, sI.r)());
+              const II = eI.current.pop();
+              KI(eI.current.length), II && fI((() => (0, sI.kb)(II)))
+            }), [SI, fI]),
+            amend: fI
           }
-        }(UF, pF),
-        zF = (0, VF.useRef)(null),
-        [BF, oF] = (0, VF.useState)(!1),
-        sF = (0, VF.useCallback)((() => {
-          oF(!1)
+        }(aI, SI),
+        VI = (0, XI.useRef)(null),
+        [EI, xI] = (0, XI.useState)(!1),
+        YI = (0, XI.useCallback)((() => {
+          xI(!1)
         }), []),
-        lF = (0, VF.useMemo)((() => new Set(HF.hudLocked.filter((FF => !(0, UL.m)(FF, uF))))), [HF.hudLocked, uF]),
-        OF = FF => {
-          var LF, yF;
-          const EF = (0, fF.s)(),
-            VF = FF(EF);
-          return (0, fF.wb)(null !== (LF = null === (yF = nF.current) || void 0 === yF ? void 0 : yF.keepLocks(EF, VF)) && void 0 !== LF ? LF : VF)
+        RI = (0, XI.useMemo)((() => new Set(GI.hudLocked.filter((II => !(0, aL.p)(II, fI))))), [GI.hudLocked, fI]),
+        qI = II => {
+          var LI, eI;
+          const AI = (0, sI.r)(),
+            XI = II(AI);
+          return (0, sI.kb)(null !== (LI = null === (eI = DI.current) || void 0 === eI ? void 0 : eI.keepLocks(AI, XI)) && void 0 !== LI ? LI : XI)
         },
-        jF = (FF, LF) => OF((yF => (0, fF.Db)(yF, pF, FF, LF))),
-        YF = FF => ("joystick" !== FF || IF) && !(0, UL.v)(FF, HF.hudElements[FF], uF),
-        xF = FF => ("joystick" !== FF || IF) && !lF.has(FF) && !(0, UL.m)(FF, uF),
-        TF = new Set((0, cF.q)(uF).map((FF => FF.id)).filter((FF => {
-          const LF = fF.D[FF].hiddenByDefault && !(0, NL.p)(PF, FF);
-          return null === MF || MF.has(FF) || (0, fF.z)(HF.hudElements, FF) && !LF
+        tI = (II, LI) => qI((eI => (0, sI.pb)(eI, SI, II, LI))),
+        gI = II => ("joystick" !== II || OI) && !(0, aL.u)(II, GI.hudElements[II], fI),
+        PI = II => ("joystick" !== II || OI) && !RI.has(II) && !(0, aL.p)(II, fI),
+        bI = new Set((0, jI.q)(fI).map((II => II.id)).filter((II => {
+          const LI = sI.x[II].hiddenByDefault && !(0, uL.l)(nI, II);
+          return null === zI || zI.has(II) || (0, sI.w)(GI.hudElements, II) && !LI
         }))),
-        iF = {
-          present: TF,
-          actionButtons: WF,
-          keyNames: KF,
-          scaleCaps: RF,
-          elements: HF.hudElements,
-          selected: AF,
-          onSelect: bF,
-          rowIconsOpen: GF,
-          onRowIconsOpen: eF,
-          newHud: uF,
-          onScalePreview: (FF, LF) => {
-            var yF;
-            null === (yF = nF.current) || void 0 === yF || yF.setScale(FF, LF)
+        kI = {
+          present: bI,
+          actionButtons: NI,
+          keyNames: ZI,
+          scaleCaps: wI,
+          elements: GI.hudElements,
+          selected: TI,
+          onSelect: BI,
+          rowIconsOpen: cI,
+          onRowIconsOpen: JI,
+          newHud: fI,
+          onScalePreview: (II, LI) => {
+            var eI;
+            null === (eI = DI.current) || void 0 === eI || eI.setScale(II, LI)
           },
-          onScale: (FF, LF) => {
-            jF(FF, {
-              scale: LF
-            }), (0, qF.reportAnalyticsClick)({
+          onScale: (II, LI) => {
+            tI(II, {
+              scale: LI
+            }), (0, mI.reportAnalyticsClick)({
               id: "hud_layout.edit",
-              value: `size:${FF}`
+              value: `size:${II}`
             })
           },
-          onHidden: (FF, LF) => {
-            jF(FF, {
-              hidden: LF
-            }), (0, qF.reportAnalyticsClick)({
+          onHidden: (II, LI) => {
+            tI(II, {
+              hidden: LI
+            }), (0, mI.reportAnalyticsClick)({
               id: "hud_layout.edit",
-              value: `${LF?"hide":"show"}:${FF}`
+              value: `${LI?"hide":"show"}:${II}`
             })
           },
-          onReset: FF => {
-            jF(FF, (0, UL.m)(FF, uF) ? {
+          onReset: II => {
+            tI(II, (0, aL.p)(II, fI) ? {
               scale: 1
-            } : fF.e)
+            } : sI.c)
           },
-          locked: lF,
-          lockable: YF,
-          onLocked: (FF, LF) => {
-            OF((yF => (0, fF.Gb)(yF, pF, FF, LF)))
+          locked: RI,
+          lockable: gI,
+          onLocked: (II, LI) => {
+            qI((eI => (0, sI.tb)(eI, SI, II, LI)))
           },
-          note: (FF, LF) => {
-            const EF = LF && vF.length > 0 ? (0, wF.jsxs)("span", {
+          note: (II, LI) => {
+            const AI = LI && hI.length > 0 ? (0, dI.jsxs)("span", {
               className: "HudElementOverlap",
-              children: [(0, wF.jsx)(DF.b, {
+              children: [(0, dI.jsx)(MI.d, {
                 name: "triangle-exclamation"
-              }), yF("hudLayout:overlapsNote", {
-                names: (0, cF.t)(vF, WF, yF, KF)
+              }), eI("hudLayout:overlapsNote", {
+                names: (0, jI.r)(hI, NI, eI, ZI)
               })]
             }) : null;
-            if (LF && function(FF, LF) {
-                return "joystick" === FF && !LF
-              }(FF, IF)) return (0, wF.jsxs)(wF.Fragment, {
-              children: [EF, (0, wF.jsx)("span", {
-                children: yF("hudLayout:floatingJoystickNote")
-              }), (0, wF.jsx)(SF, {})]
+            if (LI && function(II, LI) {
+                return "joystick" === II && !LI
+              }(II, OI)) return (0, dI.jsxs)(dI.Fragment, {
+              children: [AI, (0, dI.jsx)("span", {
+                children: eI("hudLayout:floatingJoystickNote")
+              }), (0, dI.jsx)(rI, {})]
             });
-            if (EF) return EF;
-            const VF = LF && lF.has(FF) ? yF("hudLayout:lockedNote") : null,
-              UF = LF && mF.has(FF) ? yF("hudLayout:contextSlotNote") : null;
-            if (VF || UF) return (0, wF.jsxs)(wF.Fragment, {
-              children: [VF && (0, wF.jsx)("span", {
-                children: VF
-              }), UF && (0, wF.jsx)("span", {
-                children: UF
+            if (AI) return AI;
+            const XI = LI && RI.has(II) ? eI("hudLayout:lockedNote") : null,
+              aI = LI && QI.has(II) ? eI("hudLayout:contextSlotNote") : null;
+            if (XI || aI) return (0, dI.jsxs)(dI.Fragment, {
+              children: [XI && (0, dI.jsx)("span", {
+                children: XI
+              }), aI && (0, dI.jsx)("span", {
+                children: aI
               })]
             });
-            if (LF && (0, UL.v)(FF, HF.hudElements[FF], uF) && xF(FF)) return yF("hudLayout:rowIconNote");
-            const ZF = (0, UL.m)(FF, uF) ? "hudLayout:menuKeyNote" : xy[FF];
-            return LF && ZF ? yF(ZF) : (0, cF.z)(FF) && (0, fF.z)(HF.hudElements, FF) ? yF("hudLayout:inventoryHiddenNote", {
-              name: (0, cF.w)(FF, WF, yF, KF)
+            if (LI && (0, aL.u)(II, GI.hudElements[II], fI) && PI(II)) return eI("hudLayout:rowIconNote");
+            const KI = (0, aL.p)(II, fI) ? "hudLayout:menuKeyNote" : Pe[II];
+            return LI && KI ? eI(KI) : (0, jI.x)(II) && (0, sI.w)(GI.hudElements, II) ? eI("hudLayout:inventoryHiddenNote", {
+              name: (0, jI.t)(II, NI, eI, ZI)
             }) : null
           }
         };
-      return (0, wF.jsxs)(ky, {
-        layout: UF,
-        orientation: pF,
-        selected: AF,
-        onSelect: bF,
-        onMove: function(FF, LF, yF) {
-          arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? hF.amend((() => jF(FF, {
-            dx: LF,
-            dy: yF
-          }))) : (jF(FF, {
-            dx: LF,
-            dy: yF
-          }), (0, qF.reportAnalyticsClick)({
+      return (0, dI.jsxs)(le, {
+        layout: aI,
+        orientation: SI,
+        selected: TI,
+        onSelect: BI,
+        onMove: function(II, LI, eI) {
+          arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? iI.amend((() => tI(II, {
+            dx: LI,
+            dy: eI
+          }))) : (tI(II, {
+            dx: LI,
+            dy: eI
+          }), (0, mI.reportAnalyticsClick)({
             id: "hud_layout.edit",
-            value: `move:${FF}`
+            value: `move:${II}`
           }))
         },
-        canMove: xF,
-        actionButtons: WF,
-        joystickFixed: IF,
-        presence: PF,
-        keyNames: KF,
-        apiRef: nF,
-        onMeasured: XF,
-        lockable: YF,
-        newHud: uF,
-        onClose: LF,
+        canMove: PI,
+        actionButtons: NI,
+        joystickFixed: OI,
+        presence: nI,
+        keyNames: ZI,
+        apiRef: DI,
+        onMeasured: FI,
+        lockable: gI,
+        newHud: fI,
+        onClose: LI,
         onUndo: () => {
-          var FF;
-          null === (FF = zF.current) || void 0 === FF || FF.call(zF), hF.onUndo()
+          var II;
+          null === (II = VI.current) || void 0 === II || II.call(VI), iI.onUndo()
         },
-        undoSteps: hF.steps,
-        closePopup: BF ? sF : null,
-        children: [(0, wF.jsxs)("div", {
+        undoSteps: iI.steps,
+        closePopup: EI ? YI : null,
+        children: [(0, dI.jsxs)("div", {
           className: "HudLayoutSettings",
-          children: [(0, wF.jsx)("div", {
+          children: [(0, dI.jsx)("div", {
             className: "HudLayoutHint",
-            children: yF("hudLayout:editorHint")
-          }), (0, wF.jsx)("div", {
+            children: eI("hudLayout:editorHint")
+          }), (0, dI.jsx)("div", {
             className: "HudLayoutOrientation",
-            children: yF("landscape" === pF ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
-          }), (0, wF.jsx)(zy, {
-            ...iF
-          }), (0, wF.jsx)("div", {
+            children: eI("landscape" === SI ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
+          }), (0, dI.jsx)(Ve, {
+            ...kI
+          }), (0, dI.jsx)("div", {
             className: "HudLayoutHeading",
-            children: yF("hudLayout:lookHeading")
-          }), (0, wF.jsx)(Dy, {
-            colour: UF.hudKeyColour,
-            flushRef: zF,
-            previewApi: nF
-          }), (0, wF.jsx)(JF.i, {
-            name: yF("hudLayout:opacity"),
-            min: fF.f,
+            children: eI("hudLayout:lookHeading")
+          }), (0, dI.jsx)(Me, {
+            colour: aI.hudKeyColour,
+            flushRef: VI,
+            previewApi: DI
+          }), (0, dI.jsx)(vI.i, {
+            name: eI("hudLayout:opacity"),
+            min: sI.f,
             max: 1,
             step: .05,
-            initValue: UF.hudKeyOpacity,
-            format: FF => `${Math.round(100*FF)}%`,
-            circleInfoText: yF("hudLayout:opacityInfo"),
-            onChange: FF => {
-              var LF;
-              null === (LF = nF.current) || void 0 === LF || LF.setKeyStyle({
-                hudKeyOpacity: FF
+            initValue: aI.hudKeyOpacity,
+            format: II => `${Math.round(100*II)}%`,
+            circleInfoText: eI("hudLayout:opacityInfo"),
+            onChange: II => {
+              var LI;
+              null === (LI = DI.current) || void 0 === LI || LI.setKeyStyle({
+                hudKeyOpacity: II
               })
             },
-            onChangeComplete: FF => {
-              (0, fF.ub)(FF), (0, qF.reportAnalyticsClick)({
+            onChangeComplete: II => {
+              (0, sI.ib)(II), (0, mI.reportAnalyticsClick)({
                 id: "hud_layout.edit",
                 value: "opacity"
               })
             }
-          }), (0, wF.jsx)(JF.f, {
-            label: yF("hudLayout:shape"),
-            options: fF.T.map((FF => ({
-              value: FF,
-              label: yF(`hudLayout:shape_${FF}`)
+          }), (0, dI.jsx)(vI.g, {
+            label: eI("hudLayout:shape"),
+            options: sI.I.map((II => ({
+              value: II,
+              label: eI(`hudLayout:shape_${II}`)
             }))),
-            value: UF.hudShape,
-            onChange: FF => {
-              OF((LF => ({
-                ...LF,
-                hudShape: FF
-              }))), (0, qF.reportAnalyticsClick)({
+            value: aI.hudShape,
+            onChange: II => {
+              qI((LI => ({
+                ...LI,
+                hudShape: II
+              }))), (0, mI.reportAnalyticsClick)({
                 id: "hud_layout.shape",
-                value: FF
+                value: II
               })
             }
-          }), (0, wF.jsx)("div", {
+          }), (0, dI.jsx)("div", {
             className: "HudLayoutHeading",
-            children: yF("hudLayout:layoutHeading")
-          }), (0, wF.jsx)(jy, {
-            safe: HF.hudSafe,
-            onCommit: FF => {
-              OF((LF => (0, fF.Ib)(LF, pF, FF)))
+            children: eI("hudLayout:layoutHeading")
+          }), (0, dI.jsx)(te, {
+            safe: GI.hudSafe,
+            onCommit: II => {
+              qI((LI => (0, sI.wb)(LI, SI, II)))
             },
-            onPreview: FF => {
-              var LF;
-              null === (LF = nF.current) || void 0 === LF || LF.setSafe(FF)
+            onPreview: II => {
+              var LI;
+              null === (LI = DI.current) || void 0 === LI || LI.setSafe(II)
             }
-          }), (0, wF.jsx)(JF.e, {
-            label: yF("hudLayout:snapCentre"),
-            checked: UF.hudSnapCentre,
-            onClick: FF => {
-              (0, fF.vb)(FF)
+          }), (0, dI.jsx)(vI.e, {
+            label: eI("hudLayout:snapCentre"),
+            checked: aI.hudSnapCentre,
+            onClick: II => {
+              (0, sI.jb)(II)
             },
-            circleInfoText: yF("hudLayout:snapCentreInfo")
-          }), (0, wF.jsx)(NF.I, {
+            circleInfoText: eI("hudLayout:snapCentreInfo")
+          }), (0, dI.jsx)(uI.N, {
             className: "HudLayoutResetAll",
             analyticsClick: {
               id: "hud_layout.reset_all"
             },
             onClick: () => {
-              oF(!0)
+              xI(!0)
             },
-            children: yF("hudLayout:resetAll")
+            children: eI("hudLayout:resetAll")
           })]
-        }), BF && (0, wF.jsx)(iy, {
-          close: sF
+        }), EI && (0, dI.jsx)(ke, {
+          close: YI
         })]
       })
     }
 
-    function iy(FF) {
+    function ke(II) {
       let {
-        close: LF
-      } = FF;
-      return (0, nF.createPortal)((0, wF.jsx)(WF.e, {
-        close: LF,
+        close: LI
+      } = II;
+      return (0, DI.createPortal)((0, dI.jsx)(NI.d, {
+        close: LI,
         disableExitButton: !0,
-        body: (0, wF.jsx)(WF.l, {
+        body: (0, dI.jsx)(NI.m, {
           title: "hudLayout:resetAllTitle",
           subtitle: "hudLayout:resetAllSubtitle",
           tone: "destructive",
           confirm: {
             text: "hudLayout:resetAllConfirm",
             onClick: () => {
-              LF(), (0, fF.hb)()
+              LI(), (0, sI.Z)()
             }
           },
           cancel: {
             text: "general:cancel",
-            onClick: LF
+            onClick: LI
           }
         })
       }), document.body)
     }
 
-    function dy() {
+    function oe() {
       const {
-        t: FF
-      } = (0, EF.H)(), [LF, yF] = (0, VF.useState)(!1), UF = (0, VF.useCallback)((() => {
-        yF(!1)
+        t: II
+      } = (0, AI.C)(), [LI, eI] = (0, XI.useState)(!1), aI = (0, XI.useCallback)((() => {
+        eI(!1)
       }), []);
-      return (0, wF.jsxs)(wF.Fragment, {
-        children: [(0, wF.jsx)(IF.b, {
+      return (0, dI.jsxs)(dI.Fragment, {
+        children: [(0, dI.jsx)(OI.d, {
           icon: "arrows-up-down-left-right",
-          title: FF("hudLayout:title"),
-          sub: FF("hudLayout:entrySub"),
+          title: II("hudLayout:title"),
+          sub: II("hudLayout:entrySub"),
           onClick: () => {
-            yF(!0)
+            eI(!0)
           }
-        }), LF && (0, wF.jsx)(Ty, {
-          onClose: UF
+        }), LI && (0, dI.jsx)(be, {
+          onClose: aI
         })]
       })
     }
 
-    function FE() {
-      return (0, wF.jsxs)(wF.Fragment, {
-        children: [(0, wF.jsx)(dy, {}), (0, wF.jsxs)("div", {
+    function IA() {
+      return (0, dI.jsxs)(dI.Fragment, {
+        children: [(0, dI.jsx)(oe, {}), (0, dI.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, wF.jsx)(XF, {}), (0, wF.jsx)(RF, {}), (0, wF.jsx)(QF.c, {}), (0, wF.jsx)(PF, {})]
+          children: [(0, dI.jsx)(FI, {}), (0, dI.jsx)(wI, {}), (0, dI.jsx)(pI.d, {}), (0, dI.jsx)(nI, {})]
         })]
       })
     }
-    var LE = yF(12832),
-      yE = yF(12823),
-      EE = yF(2289);
+    var LA = eI(12672),
+      eA = eI(12669),
+      AA = eI(2203);
 
-    function VE() {
+    function XA() {
       const {
-        t: FF
-      } = (0, EF.H)(), LF = (0, LE.n)(), yF = yE.g.filter((FF => void 0 !== LF[FF])).length;
-      return (0, wF.jsx)("div", {
+        t: II
+      } = (0, AI.C)(), LI = (0, LA.n)(), eI = eA.g.filter((II => void 0 !== LI[II])).length;
+      return (0, dI.jsx)("div", {
         className: "ControlsContainer QuickChatPhrasesSection",
-        children: (0, wF.jsxs)(uE, {
-          title: FF("quickChat:settingsTitle"),
+        children: (0, dI.jsxs)(fA, {
+          title: II("quickChat:settingsTitle"),
           defaultOpen: !1,
-          children: [yE.g.map(((FF, yF) => (0, wF.jsx)(UE, {
-            phraseKey: FF,
-            number: yF + 1,
-            custom: LF[FF]
-          }, FF))), yF > 1 && (0, wF.jsx)(NF.I, {
+          children: [eA.g.map(((II, eI) => (0, dI.jsx)(aA, {
+            phraseKey: II,
+            number: eI + 1,
+            custom: LI[II]
+          }, II))), eI > 1 && (0, dI.jsx)(uI.N, {
             className: "QuickChatPhrasesResetAll",
-            onClick: LE.f,
-            children: FF("quickChat:resetAll")
+            onClick: LA.h,
+            children: II("quickChat:resetAll")
           })]
         })
       })
     }
 
-    function UE(FF) {
+    function aA(II) {
       let {
-        phraseKey: LF,
-        number: yF,
-        custom: UF
-      } = FF;
+        phraseKey: LI,
+        number: eI,
+        custom: aI
+      } = II;
       const {
-        t: ZF
-      } = (0, EF.H)(), pF = ZF(LF), uF = null !== UF && void 0 !== UF ? UF : pF, rF = (0, VF.useRef)(null);
-      return (0, VF.useEffect)((() => {
-        const FF = rF.current;
+        t: KI
+      } = (0, AI.C)(), SI = KI(LI), fI = null !== aI && void 0 !== aI ? aI : SI, yI = (0, XI.useRef)(null);
+      return (0, XI.useEffect)((() => {
+        const II = yI.current;
         return () => {
-          var yF;
-          FF && (null !== (yF = (0, LE.b)()[LF]) && void 0 !== yF ? yF : pF) === uF && (0, LE.k)(LF, FF.value, pF)
+          var eI;
+          II && (null !== (eI = (0, LA.d)()[LI]) && void 0 !== eI ? eI : SI) === fI && (0, LA.l)(LI, II.value, SI)
         }
-      }), [LF, pF, uF]), (0, wF.jsxs)(HF.d, {
+      }), [LI, SI, fI]), (0, dI.jsxs)(GI.b, {
         level: 3,
         surface: "panel",
         className: "ControlRow QuickChatPhraseRow",
         "data-replay-mask-input": !0,
-        children: [(0, wF.jsx)(EE.e, {
-          domRef: rF,
+        children: [(0, dI.jsx)(AA.c, {
+          domRef: yI,
           className: "QuickChatPhraseInput",
-          defaultValue: uF,
-          maxLength: uL.Fc,
-          ariaLabel: ZF("quickChat:phraseNumber", {
-            number: yF
+          defaultValue: fI,
+          maxLength: fL.Gc,
+          ariaLabel: KI("quickChat:phraseNumber", {
+            number: eI
           }),
           onEnter: () => {
-            var FF;
-            null === (FF = rF.current) || void 0 === FF || FF.blur()
+            var II;
+            null === (II = yI.current) || void 0 === II || II.blur()
           },
           onBlur: () => {
-            var FF;
-            const yF = rF.current;
-            yF && ((0, LE.k)(LF, yF.value, pF), yF.value = null !== (FF = (0, LE.b)()[LF]) && void 0 !== FF ? FF : pF)
+            var II;
+            const eI = yI.current;
+            eI && ((0, LA.l)(LI, eI.value, SI), eI.value = null !== (II = (0, LA.d)()[LI]) && void 0 !== II ? II : SI)
           }
-        }, uF), (0, wF.jsx)(NF.R, {
+        }, fI), (0, dI.jsx)(uI.W, {
           className: "QuickChatPhraseReset",
-          disabled: void 0 === UF,
-          ariaLabel: ZF("quickChat:resetPhrase", {
-            number: yF
+          disabled: void 0 === aI,
+          ariaLabel: KI("quickChat:resetPhrase", {
+            number: eI
           }),
           onClick: () => {
-            (0, LE.g)(LF)
+            (0, LA.i)(LI)
           },
-          children: (0, wF.jsx)(DF.b, {
+          children: (0, dI.jsx)(MI.d, {
             name: "rotate-left"
           })
         })]
       })
     }
-    var ZE = yF(6759);
+    var KA = eI(6643);
 
-    function pE() {
+    function SA() {
       const {
-        t: FF
-      } = (0, EF.H)(), {
-        isTouchScreen: LF,
-        clientEscMenuOptions: yF,
-        gameState: ZF
-      } = (0, rF.k)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), pF = (0, GF.j)("ezBridging"), uF = (0, GF.j)("ezTowering"), HF = "inGame" !== ZF || !0 === pF, eF = "inGame" !== ZF || !0 === uF, [, bF] = (0, VF.useReducer)((FF => FF + 1), 0), QF = (0, vF.c)(), [MF, aF] = (0, VF.useState)(ZE.h);
-      return (0, wF.jsxs)("div", {
+        t: II
+      } = (0, AI.C)(), {
+        isTouchScreen: LI,
+        clientEscMenuOptions: eI,
+        gameState: KI
+      } = (0, yI.n)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), SI = (0, cI.j)("ezBridging"), fI = (0, cI.j)("ezTowering"), GI = "inGame" !== KI || !0 === SI, JI = "inGame" !== KI || !0 === fI, [, BI] = (0, XI.useReducer)((II => II + 1), 0), pI = (0, hI.h)(), [zI, CI] = (0, XI.useState)(KA.e);
+      return (0, dI.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [QF && (0, wF.jsxs)("div", {
+        children: [pI && (0, dI.jsxs)("div", {
           className: "SettingBox SettingBoxWithButton",
-          children: [(0, wF.jsx)("div", {
-            children: FF("controller:settingsControlsNote")
-          }), (0, wF.jsx)(NF.R, {
+          children: [(0, dI.jsx)("div", {
+            children: II("controller:settingsControlsNote")
+          }), (0, dI.jsx)(uI.W, {
             onClick: () => {
-              rF.b.set({
+              yI.e.set({
                 openSettingsCategory: "controller"
               })
             },
-            children: FF("controller:settingsOpenController")
+            children: II("controller:settingsOpenController")
           })]
-        }), (0, AF.isTouchscreen)() && !(0, AF.isMobile)() && (0, wF.jsx)(JF.e, {
-          label: FF("settingsMenu:useTouchControls"),
-          checked: MF,
-          onClick: FF => {
-            (0, ZE.e)(FF), aF(FF)
+        }), (0, TI.isTouchscreen)() && !(0, TI.isMobile)() && (0, dI.jsx)(vI.e, {
+          label: II("settingsMenu:useTouchControls"),
+          checked: zI,
+          onClick: II => {
+            (0, KA.d)(II), CI(II)
           }
-        }), LF && (0, wF.jsx)(FE, {}), "mouseOnly" !== (0, CF.c)() && (0, wF.jsx)(JF.i, {
-          name: FF("settingsMenu:touchscreenSensitivity"),
+        }), LI && (0, dI.jsx)(IA, {}), "mouseOnly" !== (0, HI.d)() && (0, dI.jsx)(vI.i, {
+          name: II("settingsMenu:touchscreenSensitivity"),
           min: 1,
           max: 900,
           step: 1,
-          initValue: yF.touchscreenSensitivity,
-          onChange: FF => {
-            rF.b.setClientEscMenuOptions({
-              touchscreenSensitivity: FF
+          initValue: eI.touchscreenSensitivity,
+          onChange: II => {
+            yI.e.setClientEscMenuOptions({
+              touchscreenSensitivity: II
             })
           }
-        }), !(0, AF.isMobile)() && (0, wF.jsx)(JF.i, {
-          name: FF("settingsMenu:mouseSensitivity"),
+        }), !(0, TI.isMobile)() && (0, dI.jsx)(vI.i, {
+          name: II("settingsMenu:mouseSensitivity"),
           min: 1,
           max: 200,
           step: 1,
-          initValue: yF.mouseSensitivity,
-          onChange: FF => {
-            rF.b.setClientEscMenuOptions({
-              mouseSensitivity: FF
+          initValue: eI.mouseSensitivity,
+          onChange: II => {
+            yI.e.setClientEscMenuOptions({
+              mouseSensitivity: II
             })
           }
-        }), (0, wF.jsxs)("div", {
+        }), (0, dI.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [HF && (0, wF.jsx)(JF.e, {
-            label: FF("settingsMenu:ezBridging"),
-            checked: yF.ezBridging,
-            onClick: FF => {
-              rF.b.setClientEscMenuOptions({
-                ezBridging: FF
+          children: [GI && (0, dI.jsx)(vI.e, {
+            label: II("settingsMenu:ezBridging"),
+            checked: eI.ezBridging,
+            onClick: II => {
+              yI.e.setClientEscMenuOptions({
+                ezBridging: II
               })
             },
-            circleInfoText: FF("settingsMenu:ezBridgingInfo")
-          }), eF && (0, wF.jsx)(JF.e, {
-            label: FF("settingsMenu:ezTowering"),
-            checked: yF.ezTowering,
-            onClick: FF => {
-              rF.b.setClientEscMenuOptions({
-                ezTowering: FF
+            circleInfoText: II("settingsMenu:ezBridgingInfo")
+          }), JI && (0, dI.jsx)(vI.e, {
+            label: II("settingsMenu:ezTowering"),
+            checked: eI.ezTowering,
+            onClick: II => {
+              yI.e.setClientEscMenuOptions({
+                ezTowering: II
               })
             },
-            circleInfoText: FF("settingsMenu:ezToweringInfo")
-          }), (0, wF.jsx)(JF.e, {
-            label: FF("settingsMenu:disableBunnyHopping"),
-            checked: yF.disableBunnyHopping,
-            onClick: FF => {
-              rF.b.setClientEscMenuOptions({
-                disableBunnyHopping: FF
+            circleInfoText: II("settingsMenu:ezToweringInfo")
+          }), (0, dI.jsx)(vI.e, {
+            label: II("settingsMenu:disableBunnyHopping"),
+            checked: eI.disableBunnyHopping,
+            onClick: II => {
+              yI.e.setClientEscMenuOptions({
+                disableBunnyHopping: II
               })
             }
-          }), (0, wF.jsx)(JF.e, {
-            label: FF("settingsMenu:crouchToggle"),
-            checked: yF.crouchIsToggle,
-            onClick: FF => {
-              rF.b.setClientEscMenuOptions({
-                crouchIsToggle: FF
+          }), (0, dI.jsx)(vI.e, {
+            label: II("settingsMenu:crouchToggle"),
+            checked: eI.crouchIsToggle,
+            onClick: II => {
+              yI.e.setClientEscMenuOptions({
+                crouchIsToggle: II
               })
             },
-            circleInfoText: FF("settingsMenu:crouchToggleInfo")
-          }), (0, wF.jsx)(JF.e, {
-            label: FF("settingsMenu:hideUiToggle"),
-            checked: yF.hideUiIsToggle,
-            onClick: FF => {
-              rF.b.setClientEscMenuOptions({
-                hideUiIsToggle: FF
+            circleInfoText: II("settingsMenu:crouchToggleInfo")
+          }), (0, dI.jsx)(vI.e, {
+            label: II("settingsMenu:hideUiToggle"),
+            checked: eI.hideUiIsToggle,
+            onClick: II => {
+              yI.e.setClientEscMenuOptions({
+                hideUiIsToggle: II
               })
             },
-            circleInfoText: FF("settingsMenu:hideUiToggleInfo")
+            circleInfoText: II("settingsMenu:hideUiToggleInfo")
           })]
-        }), (LF || QF) && (0, wF.jsx)(VE, {}), !(0, AF.isMobile)() && (0, wF.jsxs)("div", {
+        }), (LI || pI) && (0, dI.jsx)(XA, {}), !(0, TI.isMobile)() && (0, dI.jsxs)("div", {
           className: "ControlsContainer",
-          children: [(0, wF.jsx)("div", {
+          children: [(0, dI.jsx)("div", {
             className: "SliderText",
-            children: FF("settingsMenu:keyBindings")
-          }), UF.e.map((LF => (0, wF.jsx)(uE, {
-            title: FF(LF.name.translationKey, LF.name.params),
-            defaultOpen: UF.h.has(LF.id),
-            children: LF.actions.map((FF => (0, wF.jsx)(HE, {
-              noaAction: FF,
-              forceUpdate: bF,
-              clashesWith: LF.clashesWith,
-              showPadGlyph: QF
-            }, FF)))
-          }, LF.name.translationKey))), (0, wF.jsx)(NF.I, {
+            children: II("settingsMenu:keyBindings")
+          }), aI.h.map((LI => (0, dI.jsx)(fA, {
+            title: II(LI.name.translationKey, LI.name.params),
+            defaultOpen: aI.j.has(LI.id),
+            children: LI.actions.map((II => (0, dI.jsx)(GA, {
+              noaAction: II,
+              forceUpdate: BI,
+              clashesWith: LI.clashesWith,
+              showPadGlyph: pI
+            }, II)))
+          }, LI.name.translationKey))), (0, dI.jsx)(uI.N, {
             className: "ResetBindingsButton",
             onClick: () => {
-              (0, UF.E)(), bF()
+              (0, aI.F)(), BI()
             },
-            children: FF("controls:resetBindings")
+            children: II("controls:resetBindings")
           })]
         })]
       })
     }
 
-    function uE(FF) {
+    function fA(II) {
       let {
-        title: LF,
-        defaultOpen: yF,
-        children: EF
-      } = FF;
-      const [UF, ZF] = (0, VF.useState)(yF);
-      return (0, wF.jsxs)("div", {
-        className: uF()("ControlsSection", {
-          Collapsed: !UF
+        title: LI,
+        defaultOpen: eI,
+        children: AI
+      } = II;
+      const [aI, KI] = (0, XI.useState)(eI);
+      return (0, dI.jsxs)("div", {
+        className: fI()("ControlsSection", {
+          Collapsed: !aI
         }),
-        children: [(0, wF.jsxs)("div", {
+        children: [(0, dI.jsxs)("div", {
           className: "ControlsSectionHeader",
           "data-pad-focusable": !0,
           onClick: () => {
-            ZF(!UF)
+            KI(!aI)
           },
-          children: [(0, wF.jsx)("div", {
+          children: [(0, dI.jsx)("div", {
             className: "ControlsSectionTitle",
-            children: LF
-          }), (0, wF.jsx)("div", {
+            children: LI
+          }), (0, dI.jsx)("div", {
             className: "ControlsSectionChevron",
             children: "\u25be"
           })]
-        }), UF && (0, wF.jsx)("div", {
+        }), aI && (0, dI.jsx)("div", {
           className: "ControlsSectionRows",
-          children: EF
+          children: AI
         })]
       })
     }
 
-    function HE(FF) {
+    function GA(II) {
       let {
-        noaAction: LF,
-        forceUpdate: yF,
-        clashesWith: pF,
-        showPadGlyph: rF
-      } = FF;
+        noaAction: LI,
+        forceUpdate: eI,
+        clashesWith: SI,
+        showPadGlyph: yI
+      } = II;
       const {
-        t: AF
-      } = (0, EF.H)(), CF = (0, bF.e)(LF), [JF, GF] = (0, VF.useState)(!1), [vF, QF] = (0, VF.useState)("controls:clickToEnterNewBinding"), [MF, aF] = (0, VF.useState)(null), [RF, qF] = (0, VF.useState)(null), gF = (0, VF.useRef)(null);
-      (0, VF.useEffect)((() => {
-        JF && gF.current && gF.current.focus()
-      }), [JF]);
-      const fF = UF.x[LF].filter((FF => ZF.g[FF]));
-      let tF = null;
-      const XF = [],
-        kF = pF.flatMap((FF => {
-          var LF, yF;
-          return null !== (LF = null === (yF = UF.e.find((LF => LF.id === FF))) || void 0 === yF ? void 0 : yF.actions) && void 0 !== LF ? LF : []
+        t: TI
+      } = (0, AI.C)(), HI = (0, BI.d)(LI), [vI, cI] = (0, XI.useState)(!1), [hI, pI] = (0, XI.useState)("controls:clickToEnterNewBinding"), [zI, CI] = (0, XI.useState)(null), [wI, mI] = (0, XI.useState)(null), UI = (0, XI.useRef)(null);
+      (0, XI.useEffect)((() => {
+        vI && UI.current && UI.current.focus()
+      }), [vI]);
+      const sI = aI.y[LI].filter((II => KI.l[II]));
+      let WI = null;
+      const FI = [],
+        lI = SI.flatMap((II => {
+          var LI, eI;
+          return null !== (LI = null === (eI = aI.h.find((LI => LI.id === II))) || void 0 === eI ? void 0 : eI.actions) && void 0 !== LI ? LI : []
         }));
-      for (const EF of kF) {
-        if (EF === LF) continue;
-        const FF = UF.x[EF];
-        for (const LF of FF) fF.includes(LF) && XF.push(AF(UF.z[EF].translationKey, UF.z[EF].params))
+      for (const AI of lI) {
+        if (AI === LI) continue;
+        const II = aI.y[AI];
+        for (const LI of II) sI.includes(LI) && FI.push(TI(aI.A[AI].translationKey, aI.A[AI].params))
       }
-      XF.length > 0 && (tF = AF("controls:sharedBindingsWarning") + " ", tF += XF.join(", "));
-      const PF = () => {
-          GF(!1), aF(null), QF("controls:clickToEnterNewBinding"), qF(null)
+      FI.length > 0 && (WI = TI("controls:sharedBindingsWarning") + " ", WI += FI.join(", "));
+      const nI = () => {
+          cI(!1), CI(null), pI("controls:clickToEnterNewBinding"), mI(null)
         },
-        nF = () => "BindingInput_" + LF;
-      return (0, wF.jsxs)(HF.d, {
+        DI = () => "BindingInput_" + LI;
+      return (0, dI.jsxs)(GI.b, {
         level: 3,
         surface: "panel",
-        className: uF()("ControlRow", {
-          WarningBorder: null !== tF
+        className: fI()("ControlRow", {
+          WarningBorder: null !== WI
         }),
-        children: [(0, wF.jsxs)("div", {
+        children: [(0, dI.jsxs)("div", {
           className: "ControlRowInner",
-          children: [(0, wF.jsxs)("div", {
+          children: [(0, dI.jsxs)("div", {
             className: "ControlName",
-            children: [AF(UF.z[LF].translationKey, UF.z[LF].params), rF && CF && (0, wF.jsx)(eF.b, {
-              glyph: CF,
+            children: [TI(aI.A[LI].translationKey, aI.A[LI].params), yI && HI && (0, dI.jsx)(JI.b, {
+              glyph: HI,
               className: "ControlPadGlyph"
             })]
-          }), (0, wF.jsxs)("div", {
+          }), (0, dI.jsxs)("div", {
             className: "ControlBindingsContainer",
-            children: [(0, wF.jsxs)("div", {
+            children: [(0, dI.jsxs)("div", {
               className: "ControlBindingsList",
-              children: [fF.map((FF => (0, wF.jsxs)("div", {
+              children: [sI.map((II => (0, dI.jsxs)("div", {
                 className: "ControlBinding",
-                children: [(0, wF.jsx)("div", {
-                  children: (0, UF.n)(FF)
-                }), (0, wF.jsx)("div", {
+                children: [(0, dI.jsx)("div", {
+                  children: (0, aI.o)(II)
+                }), (0, dI.jsx)("div", {
                   className: "ControlBindingRemoveIcon",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    const EF = (0, UF.A)(LF, FF);
-                    EF.isError() ? qF(EF.asError().message) : qF(null), yF()
+                    const AI = (0, aI.C)(LI, II);
+                    AI.isError() ? mI(AI.asError().message) : mI(null), eI()
                   },
                   children: "\xd7"
                 })]
-              }, FF))), !JF && (0, wF.jsx)("div", {
+              }, II))), !vI && (0, dI.jsx)("div", {
                 className: "ControlBinding ControlBindingAdd",
                 onClick: () => {
-                  GF(!0), qF(null)
+                  cI(!0), mI(null)
                 },
-                children: (0, wF.jsx)("div", {
+                children: (0, dI.jsx)("div", {
                   className: "ControlBindingAddIcon",
                   children: "+"
                 })
               })]
-            }), JF && (0, wF.jsxs)("div", {
+            }), vI && (0, dI.jsxs)("div", {
               className: "ControlBindingAddInput",
-              children: [(0, wF.jsxs)("div", {
+              children: [(0, dI.jsxs)("div", {
                 className: "InputContainer",
-                children: [(0, wF.jsx)("div", {
+                children: [(0, dI.jsx)("div", {
                   className: "InputOverlay",
-                  children: MF ? (0, UF.n)(MF) : (0, wF.jsx)("div", {
+                  children: zI ? (0, aI.o)(zI) : (0, dI.jsx)("div", {
                     className: "InputOverlayPlaceholder",
-                    children: AF(vF)
+                    children: TI(hI)
                   })
-                }), (0, wF.jsx)("input", {
-                  ref: gF,
-                  id: nF(),
+                }), (0, dI.jsx)("input", {
+                  ref: UI,
+                  id: DI(),
                   "data-pad-no-osk": !0,
                   defaultValue: "",
-                  onKeyDown: FF => {
-                    if ("Escape" === FF.code) return PF(), FF.preventDefault(), void FF.stopPropagation();
-                    const LF = FF.code;
-                    ZF.b.includes(LF) ? (qF(null), aF(LF)) : (qF("controls:keyIsReserved"), aF(null)), FF.preventDefault(), FF.stopPropagation()
+                  onKeyDown: II => {
+                    if ("Escape" === II.code) return nI(), II.preventDefault(), void II.stopPropagation();
+                    const LI = II.code;
+                    KI.d.includes(LI) ? (mI(null), CI(LI)) : (mI("controls:keyIsReserved"), CI(null)), II.preventDefault(), II.stopPropagation()
                   },
-                  onMouseDown: FF => {
-                    const LF = "Mouse" + (FF.button + 1);
-                    document.activeElement && document.activeElement.id === nF() ? ZF.b.includes(LF) ? (qF(null), aF(LF)) : (qF("controls:keyIsReserved"), aF(null)) : QF("controls:enterNewBinding"), FF.stopPropagation()
+                  onMouseDown: II => {
+                    const LI = "Mouse" + (II.button + 1);
+                    document.activeElement && document.activeElement.id === DI() ? KI.d.includes(LI) ? (mI(null), CI(LI)) : (mI("controls:keyIsReserved"), CI(null)) : pI("controls:enterNewBinding"), II.stopPropagation()
                   },
                   onBlur: () => {
-                    QF("controls:clickToEnterNewBinding")
+                    pI("controls:clickToEnterNewBinding")
                   }
                 })]
-              }), (0, wF.jsx)(NF.d, {
-                onPointerDown: FF => {
-                  FF.preventDefault()
+              }), (0, dI.jsx)(uI.f, {
+                onPointerDown: II => {
+                  II.preventDefault()
                 },
                 onClick: () => {
-                  (0, UF.c)(LF, MF), yF(), PF()
+                  (0, aI.e)(LI, zI), eI(), nI()
                 },
                 className: "ControlBindingAddButton",
-                disabled: null === MF,
-                children: AF("general:add")
-              }), (0, wF.jsx)("div", {
+                disabled: null === zI,
+                children: TI("general:add")
+              }), (0, dI.jsx)("div", {
                 className: "ControlBindingAddCancel",
                 onClick: () => {
-                  PF()
+                  nI()
                 },
                 children: "\xd7"
               })]
-            }), RF && (0, wF.jsx)("div", {
+            }), wI && (0, dI.jsx)("div", {
               className: "ControlBindingError",
-              children: AF(RF)
+              children: TI(wI)
             })]
           })]
-        }), tF && (0, wF.jsx)("div", {
+        }), WI && (0, dI.jsx)("div", {
           className: "ControlRowWarning",
-          children: tF
+          children: WI
         })]
       })
     }
   },
-  12989: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => ZF
+  12832: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI
     });
-    var EF = yF(70),
-      VF = yF(1824),
-      UF = yF(1343);
-    const ZF = (0, EF.forwardRef)((function(FF, LF) {
+    var AI = eI(73),
+      XI = eI(1771),
+      aI = eI(1336);
+    const KI = (0, AI.forwardRef)((function(II, LI) {
       let {
-        icon: yF,
-        title: EF,
-        sub: ZF,
-        expanded: pF,
-        onClick: uF
-      } = FF;
-      return (0, UF.jsxs)("button", {
-        ref: LF,
+        icon: eI,
+        title: AI,
+        sub: KI,
+        expanded: SI,
+        onClick: fI
+      } = II;
+      return (0, aI.jsxs)("button", {
+        ref: LI,
         type: "button",
         className: "SettingBox SettingBoxFeatured FeaturedSettingsEntry",
-        "aria-expanded": pF,
-        onClick: uF,
-        children: [(0, UF.jsx)(VF.b, {
-          name: yF,
+        "aria-expanded": SI,
+        onClick: fI,
+        children: [(0, aI.jsx)(XI.d, {
+          name: eI,
           className: "FeaturedSettingsEntryIcon"
-        }), (0, UF.jsxs)("span", {
+        }), (0, aI.jsxs)("span", {
           className: "FeaturedSettingsEntryText",
-          children: [(0, UF.jsx)("span", {
+          children: [(0, aI.jsx)("span", {
             className: "FeaturedSettingsEntryTitle",
-            children: EF
-          }), (0, UF.jsx)("span", {
+            children: AI
+          }), (0, aI.jsx)("span", {
             className: "FeaturedSettingsEntrySub",
-            children: ZF
+            children: KI
           })]
-        }), (0, UF.jsx)("span", {
+        }), (0, aI.jsx)("span", {
           className: "FeaturedSettingsEntryChevron",
           children: "\u25be"
         })]
       })
     }))
   },
-  13056: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => ZF
+  12900: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => KI
     });
-    var EF = yF(1302),
-      VF = yF.n(EF),
-      UF = yF(1343);
+    var AI = eI(1309),
+      XI = eI.n(AI),
+      aI = eI(1336);
 
-    function ZF(FF) {
+    function KI(II) {
       let {
-        label: LF,
-        value: yF,
-        swatches: EF,
-        customLabel: ZF,
-        onChange: pF
-      } = FF;
-      const uF = !EF.some((FF => FF.colour === yF));
-      return (0, UF.jsxs)("div", {
+        label: LI,
+        value: eI,
+        swatches: AI,
+        customLabel: KI,
+        onChange: SI
+      } = II;
+      const fI = !AI.some((II => II.colour === eI));
+      return (0, aI.jsxs)("div", {
         className: "SettingBox SettingsColourRow",
-        children: [(0, UF.jsx)("div", {
+        children: [(0, aI.jsx)("div", {
           className: "SliderText",
-          children: LF
-        }), (0, UF.jsxs)("div", {
+          children: LI
+        }), (0, aI.jsxs)("div", {
           className: "SettingsSwatches",
           role: "radiogroup",
-          "aria-label": LF,
-          children: [EF.map((FF => (0, UF.jsx)("button", {
+          "aria-label": LI,
+          children: [AI.map((II => (0, aI.jsx)("button", {
             type: "button",
             role: "radio",
-            "aria-checked": FF.colour === yF,
-            "aria-label": FF.label,
+            "aria-checked": II.colour === eI,
+            "aria-label": II.label,
             "data-pad-focusable": !0,
-            className: VF()("SettingsSwatch", {
-              Selected: FF.colour === yF
+            className: XI()("SettingsSwatch", {
+              Selected: II.colour === eI
             }),
             style: {
-              background: FF.colour
+              background: II.colour
             },
             onClick: () => {
-              pF(FF.colour)
+              SI(II.colour)
             }
-          }, FF.colour))), (0, UF.jsx)("label", {
-            className: VF()("SettingsSwatch SettingsSwatchCustom", {
-              Selected: uF
+          }, II.colour))), (0, aI.jsx)("label", {
+            className: XI()("SettingsSwatch SettingsSwatchCustom", {
+              Selected: fI
             }),
-            style: uF ? {
-              background: yF
+            style: fI ? {
+              background: eI
             } : void 0,
-            title: ZF,
+            title: KI,
             "data-pad-focusable": !0,
-            children: (0, UF.jsx)("input", {
+            children: (0, aI.jsx)("input", {
               type: "color",
-              "aria-label": ZF,
-              value: yF,
-              onChange: FF => {
-                pF(FF.target.value)
+              "aria-label": KI,
+              value: eI,
+              onChange: II => {
+                SI(II.target.value)
               }
             })
           })]
@@ -3215,280 +3215,280 @@ export const modules = {
       })
     }
   },
-  10365: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => bF,
-      f: () => RF,
-      i: () => vF,
-      l: () => aF
+  10176: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => BI,
+      g: () => wI,
+      i: () => hI,
+      j: () => CI
     });
-    var EF = yF(70),
-      VF = yF(10373),
-      UF = yF(6751),
-      ZF = yF(1803),
-      pF = yF(5022),
-      uF = yF(1302),
-      HF = yF.n(uF),
-      NF = yF(15),
-      rF = yF(2172),
-      AF = yF(1789),
-      CF = yF(2378),
-      JF = yF(10357),
-      GF = yF(10395),
-      eF = yF(1343);
+    var AI = eI(73),
+      XI = eI(10184),
+      aI = eI(6636),
+      KI = eI(1745),
+      SI = eI(4953),
+      fI = eI(1309),
+      GI = eI.n(fI),
+      uI = eI(26),
+      yI = eI(2089),
+      TI = eI(1736),
+      HI = eI(2294),
+      vI = eI(10171),
+      cI = eI(10203),
+      JI = eI(1336);
 
-    function bF(FF) {
+    function BI(II) {
       let {
-        label: LF,
-        onClick: yF,
-        checked: EF,
-        circleInfoText: VF,
-        className: pF,
-        disabled: uF,
-        note: NF
-      } = FF;
-      return (0, eF.jsxs)("div", {
-        "aria-disabled": uF || void 0,
+        label: LI,
+        onClick: eI,
+        checked: AI,
+        circleInfoText: XI,
+        className: SI,
+        disabled: fI,
+        note: uI
+      } = II;
+      return (0, JI.jsxs)("div", {
+        "aria-disabled": fI || void 0,
         "data-pad-focusable": !0,
-        className: HF()("SettingBox CheckboxContainer", {
-          [pF]: pF,
-          SettingBoxDisabled: uF
+        className: GI()("SettingBox CheckboxContainer", {
+          [SI]: SI,
+          SettingBoxDisabled: fI
         }),
         onClick: () => {
-          uF || yF(!EF)
+          fI || eI(!AI)
         },
-        children: [(0, eF.jsxs)("div", {
+        children: [(0, JI.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, eF.jsx)("label", {
+          children: [(0, JI.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, eF.jsx)(UF.e, {
+            children: (0, JI.jsx)(aI.e, {
               className: "SettingsCheckbox",
-              checked: EF,
-              disabled: uF,
+              checked: AI,
+              disabled: fI,
               onChange: () => {}
             })
-          }), (0, eF.jsxs)("div", {
+          }), (0, JI.jsxs)("div", {
             className: "CheckboxText",
-            children: [LF, VF && (0, eF.jsx)("span", {
-              onClick: FF => FF.stopPropagation(),
-              children: (0, eF.jsx)(ZF.c, {
+            children: [LI, XI && (0, JI.jsx)("span", {
+              onClick: II => II.stopPropagation(),
+              children: (0, JI.jsx)(KI.b, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: VF
+                hoverInfo: XI
               })
             })]
           })]
-        }), NF && (0, eF.jsx)("div", {
+        }), uI && (0, JI.jsx)("div", {
           className: "SettingNote",
-          children: NF
+          children: uI
         })]
       })
     }
 
-    function vF(FF) {
+    function hI(II) {
       let {
-        name: LF,
-        onChange: yF,
-        min: VF,
-        max: UF,
-        step: pF,
-        initValue: uF,
-        circleInfoText: NF,
-        format: rF,
-        formatLabel: AF = rF,
-        className: CF,
-        padStep: JF,
-        disabled: GF = !1,
-        selectableMax: bF,
-        cappedNote: vF,
-        cappedNoteOnPush: QF = !1,
-        note: MF,
-        onChangeComplete: aF,
-        labelAction: RF
-      } = FF;
-      const [qF, gF] = (0, EF.useState)(uF), fF = (0, EF.useRef)(uF), [tF, XF] = (0, EF.useState)(!1);
-      (0, EF.useEffect)((() => {
-        uF !== fF.current && XF(!1), fF.current = uF, gF(uF)
-      }), [uF]), (0, EF.useEffect)((() => {
-        XF(!1)
-      }), [bF]);
-      const kF = void 0 !== bF && bF < UF,
-        PF = kF ? {
-          "--slider-selectable": (bF - VF) / (UF - VF)
+        name: LI,
+        onChange: eI,
+        min: XI,
+        max: aI,
+        step: SI,
+        initValue: fI,
+        circleInfoText: uI,
+        format: yI,
+        formatLabel: TI = yI,
+        className: HI,
+        padStep: vI,
+        disabled: cI = !1,
+        selectableMax: BI,
+        cappedNote: hI,
+        cappedNoteOnPush: pI = !1,
+        note: zI,
+        onChangeComplete: CI,
+        labelAction: wI
+      } = II;
+      const [mI, UI] = (0, AI.useState)(fI), sI = (0, AI.useRef)(fI), [WI, FI] = (0, AI.useState)(!1);
+      (0, AI.useEffect)((() => {
+        fI !== sI.current && FI(!1), sI.current = fI, UI(fI)
+      }), [fI]), (0, AI.useEffect)((() => {
+        FI(!1)
+      }), [BI]);
+      const lI = void 0 !== BI && BI < aI,
+        nI = lI ? {
+          "--slider-selectable": (BI - XI) / (aI - XI)
         } : void 0,
-        nF = kF && vF && (!QF || tF) ? vF : MF,
-        IF = (0, eF.jsxs)("div", {
+        DI = lI && hI && (!pI || WI) ? hI : zI,
+        OI = (0, JI.jsxs)("div", {
           className: "SliderText",
-          children: [`${LF}: ${AF?AF(qF):qF}`, NF && (0, eF.jsx)(ZF.c, {
+          children: [`${LI}: ${TI?TI(mI):mI}`, uI && (0, JI.jsx)(KI.b, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: NF
+            hoverInfo: uI
           })]
         });
-      return (0, eF.jsxs)("div", {
-        className: HF()("SettingBox SettingsSliderDiv", {
-          [CF]: CF,
-          SettingBoxDisabled: GF,
-          SliderCapped: kF
+      return (0, JI.jsxs)("div", {
+        className: GI()("SettingBox SettingsSliderDiv", {
+          [HI]: HI,
+          SettingBoxDisabled: cI,
+          SliderCapped: lI
         }),
-        style: PF,
-        children: [void 0 === RF && IF, void 0 !== RF && (0, eF.jsxs)("div", {
+        style: nI,
+        children: [void 0 === wI && OI, void 0 !== wI && (0, JI.jsxs)("div", {
           className: "SliderHeader",
-          children: [IF, RF]
-        }), (0, eF.jsx)("div", {
+          children: [OI, wI]
+        }), (0, JI.jsx)("div", {
           className: "SliderDiv",
-          children: (0, eF.jsx)(wF, {
-            value: qF,
-            min: VF,
-            max: UF,
-            step: pF,
-            onChange: FF => {
-              if (kF && FF > bF && XF(!0), kF && FF >= bF && qF === bF) return;
-              const LF = kF ? Math.min(FF, bF) : FF;
-              kF && LF < bF && XF(!1), fF.current = LF, gF(LF), yF(LF)
+          children: (0, JI.jsx)(dI, {
+            value: mI,
+            min: XI,
+            max: aI,
+            step: SI,
+            onChange: II => {
+              if (lI && II > BI && FI(!0), lI && II >= BI && mI === BI) return;
+              const LI = lI ? Math.min(II, BI) : II;
+              lI && LI < BI && FI(!1), sI.current = LI, UI(LI), eI(LI)
             },
-            onChangeComplete: aF && (() => {
-              aF(fF.current)
+            onChangeComplete: CI && (() => {
+              CI(sI.current)
             }),
-            format: rF,
-            padStep: JF,
-            disabled: GF
+            format: yI,
+            padStep: vI,
+            disabled: cI
           })
-        }), nF && (0, eF.jsx)("div", {
+        }), DI && (0, JI.jsx)("div", {
           className: "SettingNote",
-          children: nF
+          children: DI
         })]
       })
     }
-    const QF = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const pI = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function MF(FF) {
-      var LF;
-      return (null !== (LF = String(FF).split(".")[1]) && void 0 !== LF ? LF : "").length
+    function zI(II) {
+      var LI;
+      return (null !== (LI = String(II).split(".")[1]) && void 0 !== LI ? LI : "").length
     }
 
-    function wF(FF) {
+    function dI(II) {
       let {
-        value: LF,
-        min: yF,
-        max: UF,
-        step: ZF,
-        onChange: pF,
-        orientation: uF,
-        reverse: HF,
-        setIsChanging: NF,
-        tooltip: rF,
-        labels: AF,
-        handleLabel: CF,
-        format: bF,
-        onChangeStart: vF,
-        onChangeComplete: wF,
-        padStep: aF,
-        disabled: RF = !1
-      } = FF;
-      const qF = (0, EF.useRef)(null),
-        gF = (0, EF.useRef)(null);
-      (0, EF.useLayoutEffect)((() => {
-        var FF, LF, yF;
-        const EF = null !== (FF = null === (LF = qF.current) || void 0 === LF ? void 0 : LF.querySelector(".rangeslider")) && void 0 !== FF ? FF : null;
-        null === EF || void 0 === EF || EF.setAttribute("data-pad-slider", ""), null === EF || void 0 === EF || EF.setAttribute("data-pad-focusable", ""), null === EF || void 0 === EF || null === (yF = EF.querySelector(".rangeslider__handle")) || void 0 === yF || yF.setAttribute("data-pad-slider-handle", ""), gF.current = EF
-      }), []), (0, EF.useLayoutEffect)((() => {
-        var FF, LF;
-        RF ? null === (FF = gF.current) || void 0 === FF || FF.setAttribute("aria-disabled", "true") : null === (LF = gF.current) || void 0 === LF || LF.removeAttribute("aria-disabled")
-      }), [RF]);
-      const fF = Math.max(MF(ZF), MF(yF)),
-        tF = FF => {
-          if (FF >= UF) return UF;
-          if (FF <= yF) return yF;
-          const LF = Number((Math.round((FF - yF) / ZF) * ZF + yF).toFixed(fF));
-          return Math.min(UF, Math.max(yF, LF))
+        value: LI,
+        min: eI,
+        max: aI,
+        step: KI,
+        onChange: SI,
+        orientation: fI,
+        reverse: GI,
+        setIsChanging: uI,
+        tooltip: yI,
+        labels: TI,
+        handleLabel: HI,
+        format: BI,
+        onChangeStart: hI,
+        onChangeComplete: dI,
+        padStep: CI,
+        disabled: wI = !1
+      } = II;
+      const mI = (0, AI.useRef)(null),
+        UI = (0, AI.useRef)(null);
+      (0, AI.useLayoutEffect)((() => {
+        var II, LI, eI;
+        const AI = null !== (II = null === (LI = mI.current) || void 0 === LI ? void 0 : LI.querySelector(".rangeslider")) && void 0 !== II ? II : null;
+        null === AI || void 0 === AI || AI.setAttribute("data-pad-slider", ""), null === AI || void 0 === AI || AI.setAttribute("data-pad-focusable", ""), null === AI || void 0 === AI || null === (eI = AI.querySelector(".rangeslider__handle")) || void 0 === eI || eI.setAttribute("data-pad-slider-handle", ""), UI.current = AI
+      }), []), (0, AI.useLayoutEffect)((() => {
+        var II, LI;
+        wI ? null === (II = UI.current) || void 0 === II || II.setAttribute("aria-disabled", "true") : null === (LI = UI.current) || void 0 === LI || LI.removeAttribute("aria-disabled")
+      }), [wI]);
+      const sI = Math.max(zI(KI), zI(eI)),
+        WI = II => {
+          if (II >= aI) return aI;
+          if (II <= eI) return eI;
+          const LI = Number((Math.round((II - eI) / KI) * KI + eI).toFixed(sI));
+          return Math.min(aI, Math.max(eI, LI))
         },
-        XF = (0, EF.useRef)(wF);
-      XF.current = wF, (0, EF.useEffect)((() => {
-        const FF = qF.current;
-        if (!FF) return;
-        const LF = FF => {
-          var LF;
-          QF.has(FF.key) && (null === (LF = XF.current) || void 0 === LF || LF.call(XF))
+        FI = (0, AI.useRef)(dI);
+      FI.current = dI, (0, AI.useEffect)((() => {
+        const II = mI.current;
+        if (!II) return;
+        const LI = II => {
+          var LI;
+          pI.has(II.key) && (null === (LI = FI.current) || void 0 === LI || LI.call(FI))
         };
-        return FF.addEventListener("keyup", LF), () => {
-          FF.removeEventListener("keyup", LF)
+        return II.addEventListener("keyup", LI), () => {
+          II.removeEventListener("keyup", LI)
         }
       }), []);
-      const kF = (0, EF.useRef)(null),
-        PF = (0, EF.useRef)((() => {}));
-      PF.current = () => {
-        null === NF || void 0 === NF || NF(!1), null === wF || void 0 === wF || wF()
-      }, (0, EF.useLayoutEffect)((() => {
-        const FF = kF.current,
-          LF = qF.current;
-        let yF = !1;
-        const EF = () => {
-            FF.state.active && FF.handleEnd()
+      const lI = (0, AI.useRef)(null),
+        nI = (0, AI.useRef)((() => {}));
+      nI.current = () => {
+        null === uI || void 0 === uI || uI(!1), null === dI || void 0 === dI || dI()
+      }, (0, AI.useLayoutEffect)((() => {
+        const II = lI.current,
+          LI = mI.current;
+        let eI = !1;
+        const AI = () => {
+            II.state.active && II.handleEnd()
           },
-          VF = FF => {
-            yF = Array.from(FF.touches).some((FF => FF.target instanceof Node && LF.contains(FF.target))), "touchcancel" !== FF.type || yF || EF()
+          XI = II => {
+            eI = Array.from(II.touches).some((II => II.target instanceof Node && LI.contains(II.target))), "touchcancel" !== II.type || eI || AI()
           },
-          UF = () => {
-            yF || document.hasFocus() || EF()
+          aI = () => {
+            eI || document.hasFocus() || AI()
           },
-          ZF = FF => {
-            yF || FF.buttons !== 1 << [0, 2, 1][FF.button] || EF()
+          KI = II => {
+            eI || II.buttons !== 1 << [0, 2, 1][II.button] || AI()
           };
-        return LF.addEventListener("touchstart", VF, !0), LF.addEventListener("touchend", VF, !0), LF.addEventListener("touchcancel", VF, !0), window.addEventListener("blur", UF), document.addEventListener("mousedown", ZF, !0), () => {
-          LF.removeEventListener("touchstart", VF, !0), LF.removeEventListener("touchend", VF, !0), LF.removeEventListener("touchcancel", VF, !0), window.removeEventListener("blur", UF), document.removeEventListener("mousedown", ZF, !0), document.removeEventListener("mousemove", FF.handleDrag), document.removeEventListener("mouseup", FF.handleEnd), FF.state.active && PF.current()
+        return LI.addEventListener("touchstart", XI, !0), LI.addEventListener("touchend", XI, !0), LI.addEventListener("touchcancel", XI, !0), window.addEventListener("blur", aI), document.addEventListener("mousedown", KI, !0), () => {
+          LI.removeEventListener("touchstart", XI, !0), LI.removeEventListener("touchend", XI, !0), LI.removeEventListener("touchcancel", XI, !0), window.removeEventListener("blur", aI), document.removeEventListener("mousedown", KI, !0), document.removeEventListener("mousemove", II.handleDrag), document.removeEventListener("mouseup", II.handleEnd), II.state.active && nI.current()
         }
       }), []);
-      const nF = (0, EF.useRef)(!1);
-      return (0, JF.e)(gF, {
-        adjust: FF => {
-          if (RF) return;
-          const EF = null !== aF && void 0 !== aF ? aF : Math.max(ZF, Math.round((UF - yF) / 20 / ZF) * ZF),
-            VF = tF(LF + FF * EF * (HF ? -1 : 1));
-          VF !== LF && (null === vF || void 0 === vF || vF(), pF(VF), null === wF || void 0 === wF || wF())
+      const DI = (0, AI.useRef)(!1);
+      return (0, vI.e)(UI, {
+        adjust: II => {
+          if (wI) return;
+          const AI = null !== CI && void 0 !== CI ? CI : Math.max(KI, Math.round((aI - eI) / 20 / KI) * KI),
+            XI = WI(LI + II * AI * (GI ? -1 : 1));
+          XI !== LI && (null === hI || void 0 === hI || hI(), SI(XI), null === dI || void 0 === dI || dI())
         },
-        setFraction: FF => {
-          if (RF) return;
-          const EF = tF(yF + (HF ? 1 - FF : FF) * (UF - yF));
-          EF !== LF && (nF.current || (nF.current = !0, null === vF || void 0 === vF || vF()), pF(EF))
+        setFraction: II => {
+          if (wI) return;
+          const AI = WI(eI + (GI ? 1 - II : II) * (aI - eI));
+          AI !== LI && (DI.current || (DI.current = !0, null === hI || void 0 === hI || hI()), SI(AI))
         },
         endDrag: () => {
-          nF.current && (nF.current = !1, null === wF || void 0 === wF || wF())
+          DI.current && (DI.current = !1, null === dI || void 0 === dI || dI())
         }
-      }), (0, eF.jsx)("div", {
-        ref: qF,
+      }), (0, JI.jsx)("div", {
+        ref: mI,
         style: {
           display: "contents"
         },
-        ...GF.e,
-        children: (0, eF.jsx)(VF.e, {
-          ref: kF,
-          value: LF,
-          min: yF,
-          max: UF,
-          step: ZF,
-          onChange: (FF, LF) => {
-            if ("keydown" !== LF.type) {
-              if ("mousemove" === LF.type && 0 === LF.buttons) return void kF.current.handleEnd();
-              if (kF.current.state.limit <= 0) return
+        ...cI.b,
+        children: (0, JI.jsx)(XI.d, {
+          ref: lI,
+          value: LI,
+          min: eI,
+          max: aI,
+          step: KI,
+          onChange: (II, LI) => {
+            if ("keydown" !== LI.type) {
+              if ("mousemove" === LI.type && 0 === LI.buttons) return void lI.current.handleEnd();
+              if (lI.current.state.limit <= 0) return
             }
-            pF(tF(FF))
+            SI(WI(II))
           },
-          orientation: uF,
-          reverse: HF,
-          tooltip: rF,
-          labels: AF,
-          handleLabel: CF,
-          format: bF,
+          orientation: fI,
+          reverse: GI,
+          tooltip: yI,
+          labels: TI,
+          handleLabel: HI,
+          format: BI,
           onChangeStart: () => {
-            null === vF || void 0 === vF || vF(), null === NF || void 0 === NF || NF(!0)
+            null === hI || void 0 === hI || hI(), null === uI || void 0 === uI || uI(!0)
           },
           onChangeComplete: () => {
-            PF.current()
+            nI.current()
           }
         })
       })
     }
-    async function aF() {
-      const FF = AF.NotificationProvider.showPromptPopup({
+    async function CI() {
+      const II = TI.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -3496,516 +3496,516 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: "",
         unlockPointerKey: "reloadToApplyPopup",
-        padStartsOn: "inGame" !== NF.b.get("gameState") || (0, rF.p)() ? "confirm" : "cancel"
+        padStartsOn: "inGame" !== uI.e.get("gameState") || (0, yI.x)() ? "confirm" : "cancel"
       });
-      !0 === await FF.getResult() && (0, CF.reloadBloxd)()
+      !0 === await II.getResult() && (0, HI.reloadBloxd)()
     }
 
-    function RF(FF) {
+    function wI(II) {
       let {
-        label: LF,
-        options: yF,
-        value: EF,
-        onChange: VF,
-        circleInfoText: UF,
-        note: uF
-      } = FF;
-      return (0, eF.jsxs)("div", {
+        label: LI,
+        options: eI,
+        value: AI,
+        onChange: XI,
+        circleInfoText: aI,
+        note: fI
+      } = II;
+      return (0, JI.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, eF.jsxs)("div", {
+        children: [(0, JI.jsxs)("div", {
           className: "SliderText",
-          children: [LF, UF && (0, eF.jsx)(ZF.c, {
+          children: [LI, aI && (0, JI.jsx)(KI.b, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: UF
+            hoverInfo: aI
           })]
-        }), (0, eF.jsx)(pF.b, {
-          ariaLabel: LF,
-          options: yF,
-          value: EF,
-          onChange: VF
-        }), uF && (0, eF.jsx)("div", {
+        }), (0, JI.jsx)(SI.b, {
+          ariaLabel: LI,
+          options: eI,
+          value: AI,
+          onChange: XI
+        }), fI && (0, JI.jsx)("div", {
           className: "SettingNote",
-          children: uF
+          children: fI
         })]
       })
     }
   },
-  13025: (FF, LF, yF) => {
-    yF.d(LF, {
-      A: () => AF,
-      C: () => GF,
-      G: () => RF,
-      J: () => qF,
-      K: () => gF,
-      L: () => eF,
-      O: () => kF,
-      S: () => JF,
-      d: () => aF,
-      g: () => wF,
-      h: () => CF,
-      j: () => QF,
-      k: () => MF,
-      o: () => NF,
-      s: () => uF,
-      u: () => HF,
-      w: () => rF
+  12858: (II, LI, eI) => {
+    eI.d(LI, {
+      B: () => UI,
+      C: () => JI,
+      G: () => lI,
+      I: () => vI,
+      b: () => CI,
+      c: () => dI,
+      d: () => HI,
+      f: () => pI,
+      g: () => zI,
+      i: () => uI,
+      j: () => fI,
+      n: () => GI,
+      r: () => yI,
+      s: () => TI,
+      u: () => cI,
+      y: () => wI,
+      z: () => mI
     });
-    var EF = yF(70),
-      VF = yF(4973),
-      UF = yF(4380),
-      ZF = yF(22),
-      pF = yF(6592);
-    const uF = 8,
-      HF = "InGameHeaderContainer",
-      NF = "TopLeftStack",
-      rF = `.${HF}, .${NF}`,
-      AF = "TopRightElements",
-      CF = "--InGameHeaderRowsHeight";
+    var AI = eI(73),
+      XI = eI(4910),
+      aI = eI(4284),
+      KI = eI(29),
+      SI = eI(6466);
+    const fI = 8,
+      GI = "InGameHeaderContainer",
+      uI = "TopLeftStack",
+      yI = `.${GI}, .${uI}`,
+      TI = "TopRightElements",
+      HI = "--InGameHeaderRowsHeight";
 
-    function JF(FF, LF, yF) {
-      const EF = new ResizeObserver((() => {
-        const EF = `${FF.offsetHeight}px`;
-        LF.style.getPropertyValue(yF) !== EF && LF.style.setProperty(yF, EF)
+    function vI(II, LI, eI) {
+      const AI = new ResizeObserver((() => {
+        const AI = `${II.offsetHeight}px`;
+        LI.style.getPropertyValue(eI) !== AI && LI.style.setProperty(eI, AI)
       }));
-      return EF.observe(FF), () => {
-        EF.disconnect(), LF.style.removeProperty(yF)
+      return AI.observe(II), () => {
+        AI.disconnect(), LI.style.removeProperty(eI)
       }
     }
-    const GF = "TopRightAlerts";
+    const cI = "TopRightAlerts";
 
-    function eF(FF) {
-      const [LF] = (0, VF.b)(), [yF, UF] = (0, EF.useState)(!1);
-      return (0, EF.useLayoutEffect)((() => {
-        if (!FF) return;
-        const LF = document.querySelector(rF),
-          yF = document.querySelector(`.${AF}`),
-          EF = () => {
-            const EF = FF.getBoundingClientRect(),
-              VF = LF ? LF.getBoundingClientRect().right : 0,
-              ZF = yF ? yF.getBoundingClientRect().left : window.innerWidth,
-              pF = EF.left < VF + uF,
-              HF = EF.right > ZF - uF;
-            UF(pF || HF)
+    function JI(II) {
+      const [LI] = (0, XI.e)(), [eI, aI] = (0, AI.useState)(!1);
+      return (0, AI.useLayoutEffect)((() => {
+        if (!II) return;
+        const LI = document.querySelector(yI),
+          eI = document.querySelector(`.${TI}`),
+          AI = () => {
+            const AI = II.getBoundingClientRect(),
+              XI = LI ? LI.getBoundingClientRect().right : 0,
+              KI = eI ? eI.getBoundingClientRect().left : window.innerWidth,
+              SI = AI.left < XI + fI,
+              GI = AI.right > KI - fI;
+            aI(SI || GI)
           };
-        EF();
-        const VF = new ResizeObserver(EF);
-        return VF.observe(FF), LF && VF.observe(LF), yF && VF.observe(yF), () => {
-          VF.disconnect()
+        AI();
+        const XI = new ResizeObserver(AI);
+        return XI.observe(II), LI && XI.observe(LI), eI && XI.observe(eI), () => {
+          XI.disconnect()
         }
-      }), [FF, LF]), yF
+      }), [II, LI]), eI
     }
-    const bF = `.InGameUi .${HF}, .InGameUi .${NF}`,
-      vF = [bF, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      QF = `.InGameUi .${AF}`,
-      MF = `${QF} .${pF.b}`,
-      wF = "cornerPushed",
-      aF = 1e3;
+    const BI = `.InGameUi .${GI}, .InGameUi .${uI}`,
+      hI = [BI, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      pI = `.InGameUi .${TI}`,
+      zI = `${pI} .${SI.d}`,
+      dI = "cornerPushed",
+      CI = 1e3;
 
-    function RF(FF, LF, yF) {
-      for (const EF of yF) LF.includes(EF) || FF.observe(EF);
-      for (const EF of LF) yF.includes(EF) || FF.unobserve(EF);
-      return yF
-    }
-
-    function qF(FF, LF) {
-      return fF(FF).some((FF => tF(FF, LF)))
+    function wI(II, LI, eI) {
+      for (const AI of eI) LI.includes(AI) || II.observe(AI);
+      for (const AI of LI) eI.includes(AI) || II.unobserve(AI);
+      return eI
     }
 
-    function gF(FF, LF) {
-      return fF(FF).some((FF => {
-        var yF;
-        return FF.getBoundingClientRect().bottom > LF.top && 0 !== (null === (yF = FF.closest(`.${pF.g}-exit`)) || void 0 === yF ? void 0 : yF.getBoundingClientRect().height) && tF(FF, LF)
+    function mI(II, LI) {
+      return sI(II).some((II => WI(II, LI)))
+    }
+
+    function UI(II, LI) {
+      return sI(II).some((II => {
+        var eI;
+        return II.getBoundingClientRect().bottom > LI.top && 0 !== (null === (eI = II.closest(`.${SI.j}-exit`)) || void 0 === eI ? void 0 : eI.getBoundingClientRect().height) && WI(II, LI)
       }))
     }
 
-    function fF(FF) {
-      return Array.from(FF.querySelectorAll(`:scope > .${pF.g} .NotificationToast`))
+    function sI(II) {
+      return Array.from(II.querySelectorAll(`:scope > .${SI.j} .NotificationToast`))
     }
 
-    function tF(FF, LF) {
-      const yF = FF.getBoundingClientRect(),
-        EF = new DOMMatrixReadOnly(getComputedStyle(FF).transform).m41;
-      return yF.width > 0 && LF.left < yF.right - EF + uF && LF.right > yF.left - EF - uF
+    function WI(II, LI) {
+      const eI = II.getBoundingClientRect(),
+        AI = new DOMMatrixReadOnly(getComputedStyle(II).transform).m41;
+      return eI.width > 0 && LI.left < eI.right - AI + fI && LI.right > eI.left - AI - fI
     }
-    const XF = {
+    const FI = {
       top: null,
       bottom: null,
       belowToasts: null
     };
 
-    function kF(FF) {
-      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FF,
-        yF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        VF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [pF, HF] = (0, EF.useState)(XF), NF = (0, EF.useRef)(null);
-      return (0, EF.useLayoutEffect)((() => {
-        if (!FF) return;
-        const EF = new ResizeObserver((() => {
-          JF()
+    function lI(II) {
+      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : II,
+        eI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        XI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [SI, GI] = (0, AI.useState)(FI), uI = (0, AI.useRef)(null);
+      return (0, AI.useLayoutEffect)((() => {
+        if (!II) return;
+        const AI = new ResizeObserver((() => {
+          vI()
         }));
-        EF.observe(FF), LF && LF !== FF && EF.observe(LF);
-        let pF = [],
-          rF = null;
+        AI.observe(II), LI && LI !== II && AI.observe(LI);
+        let SI = [],
+          yI = null;
 
-        function AF(FF, LF, yF) {
-          HF((EF => EF.top === FF && EF.bottom === LF && EF.belowToasts === yF ? EF : {
-            top: FF,
-            bottom: LF,
-            belowToasts: yF
+        function TI(II, LI, eI) {
+          GI((AI => AI.top === II && AI.bottom === LI && AI.belowToasts === eI ? AI : {
+            top: II,
+            bottom: LI,
+            belowToasts: eI
           }))
         }
 
-        function CF(FF) {
-          var yF, EF;
-          const VF = null !== (yF = null === LF || void 0 === LF || null === (EF = LF.offsetParent) || void 0 === EF ? void 0 : EF.getBoundingClientRect().top) && void 0 !== yF ? yF : 0;
-          return Math.ceil(FF + uF / 2) - Math.round(VF)
+        function HI(II) {
+          var eI, AI;
+          const XI = null !== (eI = null === LI || void 0 === LI || null === (AI = LI.offsetParent) || void 0 === AI ? void 0 : AI.getBoundingClientRect().top) && void 0 !== eI ? eI : 0;
+          return Math.ceil(II + fI / 2) - Math.round(XI)
         }
 
-        function JF() {
-          var LF;
-          const UF = FF.getBoundingClientRect(),
-            ZF = Math.ceil(UF.bottom),
-            HF = function() {
-              var FF, LF;
-              const yF = vF.map((FF => document.querySelector(FF))).filter((FF => null !== FF));
-              rF = VF ? document.querySelector(MF) : null;
-              const UF = null === (FF = rF) || void 0 === FF ? void 0 : FF.closest(QF),
-                ZF = null === (LF = rF) || void 0 === LF ? void 0 : LF.closest(`.${GF}`);
-              return pF = RF(EF, pF, rF && UF && ZF ? [...yF, rF, UF, ZF] : yF), yF
+        function vI() {
+          var LI;
+          const aI = II.getBoundingClientRect(),
+            KI = Math.ceil(aI.bottom),
+            GI = function() {
+              var II, LI;
+              const eI = hI.map((II => document.querySelector(II))).filter((II => null !== II));
+              yI = XI ? document.querySelector(zI) : null;
+              const aI = null === (II = yI) || void 0 === II ? void 0 : II.closest(pI),
+                KI = null === (LI = yI) || void 0 === LI ? void 0 : LI.closest(`.${cI}`);
+              return SI = wI(AI, SI, yI && aI && KI ? [...eI, yI, aI, KI] : eI), eI
             }(),
-            NF = function(FF) {
-              if (!rF) return null;
-              const LF = rF.getBoundingClientRect();
-              return LF.height <= 0 ? null : qF(rF, FF) ? CF(LF.bottom) : null
-            }(UF),
-            JF = HF.filter((FF => {
-              const LF = FF.getBoundingClientRect();
-              return LF.width > 0 && LF.height > 0 && UF.left < LF.right + uF && UF.right > LF.left - uF
+            uI = function(II) {
+              if (!yI) return null;
+              const LI = yI.getBoundingClientRect();
+              return LI.height <= 0 ? null : mI(yI, II) ? HI(LI.bottom) : null
+            }(aI),
+            vI = GI.filter((II => {
+              const LI = II.getBoundingClientRect();
+              return LI.width > 0 && LI.height > 0 && aI.left < LI.right + fI && aI.right > LI.left - fI
             }));
-          if (0 === JF.length && !yF) return void AF(null, ZF, NF);
-          const eF = HF.find((FF => FF.matches(bF)));
-          AF(CF(Math.max(null !== (LF = null === eF || void 0 === eF ? void 0 : eF.getBoundingClientRect().bottom) && void 0 !== LF ? LF : 0, ...JF.map((FF => FF.getBoundingClientRect().bottom)))), ZF, NF)
+          if (0 === vI.length && !eI) return void TI(null, KI, uI);
+          const JI = GI.find((II => II.matches(BI)));
+          TI(HI(Math.max(null !== (LI = null === JI || void 0 === JI ? void 0 : JI.getBoundingClientRect().bottom) && void 0 !== LI ? LI : 0, ...vI.map((II => II.getBoundingClientRect().bottom)))), KI, uI)
         }
-        NF.current = JF;
-        const eF = setInterval(JF, aF);
-        JF(), window.addEventListener("resize", JF);
-        const wF = (0, ZF.l)(UF.f, JF);
+        uI.current = vI;
+        const JI = setInterval(vI, CI);
+        vI(), window.addEventListener("resize", vI);
+        const dI = (0, KI.j)(aI.i, vI);
         return () => {
-          NF.current = null, EF.disconnect(), clearInterval(eF), window.removeEventListener("resize", JF), wF()
+          uI.current = null, AI.disconnect(), clearInterval(JI), window.removeEventListener("resize", vI), dI()
         }
-      }), [FF, LF, yF, VF]), (0, EF.useLayoutEffect)((() => {
-        var FF;
-        null === (FF = NF.current) || void 0 === FF || FF.call(NF)
-      }), [pF.top, pF.belowToasts]), pF
+      }), [II, LI, eI, XI]), (0, AI.useLayoutEffect)((() => {
+        var II;
+        null === (II = uI.current) || void 0 === II || II.call(uI)
+      }), [SI.top, SI.belowToasts]), SI
     }
   },
-  12712: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => bF,
-      g: () => eF,
-      k: () => NF,
-      m: () => vF,
-      q: () => QF,
-      r: () => AF
+  12540: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => BI,
+      d: () => JI,
+      h: () => uI,
+      l: () => hI,
+      n: () => pI,
+      r: () => TI
     });
-    var EF = yF(2269),
-      VF = yF(2384);
-    const UF = FF => FF >= 56320 && FF <= 57343,
-      ZF = FF => FF >= 55296 && FF <= 56319,
-      pF = (FF, LF) => LF >= 2 && UF(FF.charCodeAt(LF - 1)) && ZF(FF.charCodeAt(LF - 2)) ? LF - 2 : Math.max(0, LF - 1),
-      uF = (FF, LF) => {
-        let yF;
-        var EF, VF;
-        return yF = FF.start !== FF.end ? LF < 0 ? FF.start : FF.end : LF < 0 ? pF(FF.value, FF.start) : (EF = FF.value, (VF = FF.start) + 1 < EF.length && ZF(EF.charCodeAt(VF)) && UF(EF.charCodeAt(VF + 1)) ? VF + 2 : Math.min(EF.length, VF + 1)), {
-          value: FF.value,
-          start: yF,
-          end: yF
+    var AI = eI(2191),
+      XI = eI(2299);
+    const aI = II => II >= 56320 && II <= 57343,
+      KI = II => II >= 55296 && II <= 56319,
+      SI = (II, LI) => LI >= 2 && aI(II.charCodeAt(LI - 1)) && KI(II.charCodeAt(LI - 2)) ? LI - 2 : Math.max(0, LI - 1),
+      fI = (II, LI) => {
+        let eI;
+        var AI, XI;
+        return eI = II.start !== II.end ? LI < 0 ? II.start : II.end : LI < 0 ? SI(II.value, II.start) : (AI = II.value, (XI = II.start) + 1 < AI.length && KI(AI.charCodeAt(XI)) && aI(AI.charCodeAt(XI + 1)) ? XI + 2 : Math.min(AI.length, XI + 1)), {
+          value: II.value,
+          start: eI,
+          end: eI
         }
       },
-      HF = ["text", "search", "url", "email", "tel", "password", "number"],
-      NF = FF => !(!(0, VF.g)(FF) || FF.isContentEditable || FF.hasAttribute("data-pad-no-osk")) && (FF instanceof HTMLTextAreaElement || FF instanceof HTMLInputElement && HF.includes(FF.type)),
-      rF = FF => null !== FF.selectionStart,
-      AF = FF => {
-        var LF, yF;
+      GI = ["text", "search", "url", "email", "tel", "password", "number"],
+      uI = II => !(!(0, XI.i)(II) || II.isContentEditable || II.hasAttribute("data-pad-no-osk")) && (II instanceof HTMLTextAreaElement || II instanceof HTMLInputElement && GI.includes(II.type)),
+      yI = II => null !== II.selectionStart,
+      TI = II => {
+        var LI, eI;
         const {
-          value: EF
-        } = FF;
+          value: AI
+        } = II;
         return {
-          value: EF,
-          start: null !== (LF = FF.selectionStart) && void 0 !== LF ? LF : EF.length,
-          end: null !== (yF = FF.selectionEnd) && void 0 !== yF ? yF : EF.length
+          value: AI,
+          start: null !== (LI = II.selectionStart) && void 0 !== LI ? LI : AI.length,
+          end: null !== (eI = II.selectionEnd) && void 0 !== eI ? eI : AI.length
         }
       },
-      CF = (FF, LF, yF) => {
-        if (FF.readOnly) return;
-        const VF = FF instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
-        Object.getOwnPropertyDescriptor(VF, "value").set.call(FF, LF.value), rF(FF) && FF.setSelectionRange(LF.start, LF.end), (0, EF.h)(FF, new InputEvent("input", {
+      HI = (II, LI, eI) => {
+        if (II.readOnly) return;
+        const XI = II instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+        Object.getOwnPropertyDescriptor(XI, "value").set.call(II, LI.value), yI(II) && II.setSelectionRange(LI.start, LI.end), (0, AI.g)(II, new InputEvent("input", {
           bubbles: !0,
-          inputType: yF
+          inputType: eI
         }))
       };
-    let JF = !1;
-    const GF = (FF, LF) => !!document.execCommand(FF, !1, LF) || (JF || (JF = !0, console.warn(`execCommand("${FF}") failed; the on-screen keyboard is setting the value directly`)), !1),
-      eF = (FF, LF) => {
-        GF("insertText", LF) || CF(FF, function(FF, LF) {
-          let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-          const EF = FF.value.slice(0, FF.start),
-            VF = FF.value.slice(FF.end);
-          let UF = yF < 0 ? LF.length : Math.max(0, yF - EF.length - VF.length);
-          UF > 0 && UF < LF.length && ZF(LF.charCodeAt(UF - 1)) && UF--;
-          const pF = LF.slice(0, UF),
-            uF = EF.length + pF.length;
+    let vI = !1;
+    const cI = (II, LI) => !!document.execCommand(II, !1, LI) || (vI || (vI = !0, console.warn(`execCommand("${II}") failed; the on-screen keyboard is setting the value directly`)), !1),
+      JI = (II, LI) => {
+        cI("insertText", LI) || HI(II, function(II, LI) {
+          let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+          const AI = II.value.slice(0, II.start),
+            XI = II.value.slice(II.end);
+          let aI = eI < 0 ? LI.length : Math.max(0, eI - AI.length - XI.length);
+          aI > 0 && aI < LI.length && KI(LI.charCodeAt(aI - 1)) && aI--;
+          const SI = LI.slice(0, aI),
+            fI = AI.length + SI.length;
           return {
-            value: EF + pF + VF,
-            start: uF,
-            end: uF
+            value: AI + SI + XI,
+            start: fI,
+            end: fI
           }
-        }(AF(FF), LF, FF.maxLength), "insertText")
+        }(TI(II), LI, II.maxLength), "insertText")
       },
-      bF = FF => {
-        GF("delete") || CF(FF, (FF => {
-          const LF = FF.start === FF.end ? pF(FF.value, FF.start) : FF.start;
+      BI = II => {
+        cI("delete") || HI(II, (II => {
+          const LI = II.start === II.end ? SI(II.value, II.start) : II.start;
           return {
-            value: FF.value.slice(0, LF) + FF.value.slice(FF.end),
-            start: LF,
-            end: LF
+            value: II.value.slice(0, LI) + II.value.slice(II.end),
+            start: LI,
+            end: LI
           }
-        })(AF(FF)), "deleteContentBackward")
+        })(TI(II)), "deleteContentBackward")
       },
-      vF = (FF, LF) => {
-        if (!rF(FF)) return;
-        const yF = uF(AF(FF), LF);
-        FF.setSelectionRange(yF.start, yF.end)
+      hI = (II, LI) => {
+        if (!yI(II)) return;
+        const eI = fI(TI(II), LI);
+        II.setSelectionRange(eI.start, eI.end)
       },
-      QF = FF => {
-        rF(FF) && 0 === FF.selectionStart && 0 === FF.selectionEnd && FF.setSelectionRange(FF.value.length, FF.value.length)
+      pI = II => {
+        yI(II) && 0 === II.selectionStart && 0 === II.selectionEnd && II.setSelectionRange(II.value.length, II.value.length)
       }
   },
-  12931: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => uF,
-      e: () => UF,
-      g: () => ZF,
-      h: () => VF,
-      j: () => pF
+  12783: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => fI,
+      f: () => aI,
+      g: () => KI,
+      h: () => XI,
+      i: () => SI
     });
-    var EF = yF(2674);
-    const VF = "controllerPadShopOpen",
-      UF = FF => EF.q.includes(FF),
-      ZF = FF => Object.values(FF).some((FF => !1 !== FF.canBuy && !FF.isRewardedAd)),
-      pF = (FF, LF, yF) => {
-        var EF, VF, ZF, pF;
-        const uF = FF.filter((FF => !UF(FF))),
-          HF = null !== LF && FF.includes(LF) ? LF : null;
-        return null !== HF && !UF(HF) && yF(HF) ? HF : null !== (EF = null !== (VF = null !== (ZF = null !== (pF = uF.find(yF)) && void 0 !== pF ? pF : uF[0]) && void 0 !== ZF ? ZF : HF) && void 0 !== VF ? VF : FF[0]) && void 0 !== EF ? EF : null
+    var AI = eI(2565);
+    const XI = "controllerPadShopOpen",
+      aI = II => AI.r.includes(II),
+      KI = II => Object.values(II).some((II => !1 !== II.canBuy && !II.isRewardedAd)),
+      SI = (II, LI, eI) => {
+        var AI, XI, KI, SI;
+        const fI = II.filter((II => !aI(II))),
+          GI = null !== LI && II.includes(LI) ? LI : null;
+        return null !== GI && !aI(GI) && eI(GI) ? GI : null !== (AI = null !== (XI = null !== (KI = null !== (SI = fI.find(eI)) && void 0 !== SI ? SI : fI[0]) && void 0 !== KI ? KI : GI) && void 0 !== XI ? XI : II[0]) && void 0 !== AI ? AI : null
       },
-      uF = FF => FF.userInput || FF.isRewardedAd || "boolean" === typeof FF.isSelected ? null : JSON.stringify([FF.image, FF.cost, FF.currency, FF.amount, FF.customTitle, FF.buyButtonText, FF.description, FF.canBuy])
+      fI = II => II.userInput || II.isRewardedAd || "boolean" === typeof II.isSelected ? null : JSON.stringify([II.image, II.cost, II.currency, II.amount, II.customTitle, II.buyButtonText, II.description, II.canBuy])
   },
-  12958: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => HF,
-      c: () => NF
+  12814: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => GI,
+      h: () => uI
     });
-    var EF = yF(70),
-      VF = yF(1920),
-      UF = yF(2633),
-      ZF = yF(1867),
-      pF = yF(1893),
-      uF = yF(1343);
-    const HF = () => {
-        const FF = (0, ZF.p)();
-        if ((0, EF.useEffect)((() => {
-            (0, ZF.j)()
-          }), []), !FF) return null;
+    var AI = eI(73),
+      XI = eI(1840),
+      aI = eI(2528),
+      KI = eI(1794),
+      SI = eI(1821),
+      fI = eI(1336);
+    const GI = () => {
+        const II = (0, KI.u)();
+        if ((0, AI.useEffect)((() => {
+            (0, KI.p)()
+          }), []), !II) return null;
         const {
-          ControllerCategory: LF
-        } = FF;
-        return (0, uF.jsx)(pF.c, {
-          children: (0, uF.jsx)(LF, {})
+          ControllerCategory: LI
+        } = II;
+        return (0, fI.jsx)(SI.e, {
+          children: (0, fI.jsx)(LI, {})
         })
       },
-      NF = () => {
-        var FF;
-        const LF = (0, ZF.p)(),
-          [, yF] = (0, EF.useReducer)((FF => FF + 1), 0);
-        return (0, VF.f)(UF.b, yF), null !== (FF = null === LF || void 0 === LF ? void 0 : LF.hasActivePad()) && void 0 !== FF && FF
+      uI = () => {
+        var II;
+        const LI = (0, KI.u)(),
+          [, eI] = (0, AI.useReducer)((II => II + 1), 0);
+        return (0, XI.i)(aI.d, eI), null !== (II = null === LI || void 0 === LI ? void 0 : LI.hasActivePad()) && void 0 !== II && II
       }
   },
-  12701: (FF, LF, yF) => {
-    yF.d(LF, {
-      C: () => aF,
-      E: () => RF,
-      G: () => eF,
-      H: () => uF,
-      J: () => NF,
-      b: () => bF,
-      f: () => gF,
-      h: () => wF,
-      k: () => MF,
-      o: () => JF,
-      s: () => GF,
-      u: () => AF,
-      v: () => CF,
-      w: () => qF,
-      y: () => HF,
-      z: () => fF
+  12526: (II, LI, eI) => {
+    eI.d(LI, {
+      A: () => GI,
+      D: () => sI,
+      E: () => CI,
+      G: () => wI,
+      I: () => JI,
+      M: () => fI,
+      P: () => uI,
+      d: () => BI,
+      f: () => UI,
+      h: () => dI,
+      k: () => zI,
+      l: () => vI,
+      o: () => cI,
+      r: () => TI,
+      t: () => HI,
+      x: () => mI
     });
-    var EF = yF(22),
-      VF = yF(2269),
-      UF = yF(12707),
-      ZF = yF(12712),
-      pF = yF(3175);
-    const uF = FF => (0, ZF.k)(FF),
-      HF = FF => {
-        const LF = FF.getBoundingClientRect();
+    var AI = eI(29),
+      XI = eI(2191),
+      aI = eI(12532),
+      KI = eI(12540),
+      SI = eI(3084);
+    const fI = II => (0, KI.h)(II),
+      GI = II => {
+        const LI = II.getBoundingClientRect();
         return {
-          x: LF.left + LF.width / 2,
-          y: LF.top + LF.height / 2
+          x: LI.left + LI.width / 2,
+          y: LI.top + LI.height / 2
         }
       },
-      NF = (FF, LF, yF) => ({
+      uI = (II, LI, eI) => ({
         bubbles: !0,
         cancelable: !0,
         composed: !0,
         view: window,
-        clientX: FF.x,
-        clientY: FF.y,
-        screenX: FF.x,
-        screenY: FF.y,
-        button: LF,
-        buttons: yF,
+        clientX: II.x,
+        clientY: II.y,
+        screenX: II.x,
+        screenY: II.y,
+        button: LI,
+        buttons: eI,
         pointerId: 1,
         pointerType: "mouse",
         isPrimary: !0
       }),
-      rF = (FF, LF) => {
-        (0, VF.h)(FF, LF)
+      yI = (II, LI) => {
+        (0, XI.g)(II, LI)
       },
-      AF = function(FF, LF) {
-        let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const EF = 0 === yF ? 1 : 2;
-        rF(FF, new PointerEvent("pointerdown", NF(LF, yF, EF))), rF(FF, new MouseEvent("mousedown", NF(LF, yF, EF)))
+      TI = function(II, LI) {
+        let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const AI = 0 === eI ? 1 : 2;
+        yI(II, new PointerEvent("pointerdown", uI(LI, eI, AI))), yI(II, new MouseEvent("mousedown", uI(LI, eI, AI)))
       },
-      CF = function(FF, LF) {
-        let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        rF(FF, new PointerEvent("pointerup", NF(LF, yF, 0))), rF(FF, new MouseEvent("mouseup", NF(LF, yF, 0)))
+      HI = function(II, LI) {
+        let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        yI(II, new PointerEvent("pointerup", uI(LI, eI, 0))), yI(II, new MouseEvent("mouseup", uI(LI, eI, 0)))
       },
-      JF = function(FF, LF) {
-        let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        AF(FF, LF, yF), CF(FF, LF, yF), rF(FF, 0 === yF ? new MouseEvent("click", NF(LF, 0, 0)) : new MouseEvent("contextmenu", NF(LF, 2, 0)))
+      vI = function(II, LI) {
+        let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        TI(II, LI, eI), HI(II, LI, eI), yI(II, 0 === eI ? new MouseEvent("click", uI(LI, 0, 0)) : new MouseEvent("contextmenu", uI(LI, 2, 0)))
       },
-      GF = function(FF, LF, yF) {
+      cI = function(II, LI, eI) {
         let {
-          leaveBelow: EF = null,
-          enterBelow: VF = null
+          leaveBelow: AI = null,
+          enterBelow: XI = null
         } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        if (FF !== LF) {
-          if (null !== FF && void 0 !== FF && FF.isConnected) {
-            const VF = {
-              ...NF(yF, 0, 0),
-              relatedTarget: LF
+        if (II !== LI) {
+          if (null !== II && void 0 !== II && II.isConnected) {
+            const XI = {
+              ...uI(eI, 0, 0),
+              relatedTarget: LI
             };
-            rF(FF, new PointerEvent("pointerout", VF)), rF(FF, new MouseEvent("mouseout", VF));
-            const UF = FF => !!LF && FF.contains(LF) || !!EF && FF.contains(EF);
-            for (let LF = FF; LF && !UF(LF); LF = LF.parentElement) rF(LF, new PointerEvent("pointerleave", {
-              ...VF,
+            yI(II, new PointerEvent("pointerout", XI)), yI(II, new MouseEvent("mouseout", XI));
+            const aI = II => !!LI && II.contains(LI) || !!AI && II.contains(AI);
+            for (let LI = II; LI && !aI(LI); LI = LI.parentElement) yI(LI, new PointerEvent("pointerleave", {
+              ...XI,
               bubbles: !1
-            })), rF(LF, new MouseEvent("mouseleave", {
-              ...VF,
+            })), yI(LI, new MouseEvent("mouseleave", {
+              ...XI,
               bubbles: !1
             }))
           }
-          if (LF) {
-            const EF = {
-              ...NF(yF, 0, 0),
-              relatedTarget: FF
+          if (LI) {
+            const AI = {
+              ...uI(eI, 0, 0),
+              relatedTarget: II
             };
-            rF(LF, new PointerEvent("pointerover", EF)), rF(LF, new MouseEvent("mouseover", EF));
-            const UF = [],
-              ZF = LF => !(null === FF || void 0 === FF || !FF.isConnected) && LF.contains(FF) || !!VF && LF.contains(VF);
-            for (let FF = LF; FF && !ZF(FF); FF = FF.parentElement) UF.push(FF);
-            for (const FF of UF.reverse()) rF(FF, new PointerEvent("pointerenter", {
-              ...EF,
+            yI(LI, new PointerEvent("pointerover", AI)), yI(LI, new MouseEvent("mouseover", AI));
+            const aI = [],
+              KI = LI => !(null === II || void 0 === II || !II.isConnected) && LI.contains(II) || !!XI && LI.contains(XI);
+            for (let II = LI; II && !KI(II); II = II.parentElement) aI.push(II);
+            for (const II of aI.reverse()) yI(II, new PointerEvent("pointerenter", {
+              ...AI,
               bubbles: !1
-            })), rF(FF, new MouseEvent("mouseenter", {
-              ...EF,
+            })), yI(II, new MouseEvent("mouseenter", {
+              ...AI,
               bubbles: !1
             }));
-            rF(LF, new PointerEvent("pointermove", NF(yF, 0, 0))), rF(LF, new MouseEvent("mousemove", NF(yF, 0, 0)))
+            yI(LI, new PointerEvent("pointermove", uI(eI, 0, 0))), yI(LI, new MouseEvent("mousemove", uI(eI, 0, 0)))
           }
-        } else LF && (rF(LF, new PointerEvent("pointermove", NF(yF, 0, 0))), rF(LF, new MouseEvent("mousemove", NF(yF, 0, 0))))
+        } else LI && (yI(LI, new PointerEvent("pointermove", uI(eI, 0, 0))), yI(LI, new MouseEvent("mousemove", uI(eI, 0, 0))))
       },
-      eF = FF => {
-        EF.j.Hr(UF.f, FF)
+      JI = II => {
+        AI.i.zy(aI.e, II)
       },
-      bF = FF => {
-        if (uF(FF)) return void eF(FF);
-        const LF = FF.hasAttribute("data-pad-focusable") ? FF.querySelector("a[href]") : null,
-          yF = null !== LF && void 0 !== LF ? LF : FF;
-        JF(yF, HF(yF))
+      BI = II => {
+        if (fI(II)) return void JI(II);
+        const LI = II.hasAttribute("data-pad-focusable") ? II.querySelector("a[href]") : null,
+          eI = null !== LI && void 0 !== LI ? LI : II;
+        vI(eI, GI(eI))
       },
-      vF = ".Dropdown-root.is-open",
-      QF = FF => {
-        const LF = FF.querySelector(".Dropdown-control");
-        return bF(LF), LF
+      hI = ".Dropdown-root.is-open",
+      pI = II => {
+        const LI = II.querySelector(".Dropdown-control");
+        return BI(LI), LI
       },
-      MF = FF => {
-        var LF;
-        const yF = null !== (LF = FF.closest(vF)) && void 0 !== LF ? LF : FF.querySelector(vF);
-        return yF ? QF(yF) : null
+      zI = II => {
+        var LI;
+        const eI = null !== (LI = II.closest(hI)) && void 0 !== LI ? LI : II.querySelector(hI);
+        return eI ? pI(eI) : null
       },
-      wF = FF => {
-        for (const LF of document.querySelectorAll(vF)) LF.contains(FF) || QF(LF)
+      dI = II => {
+        for (const LI of document.querySelectorAll(hI)) LI.contains(II) || pI(LI)
       },
-      aF = FF => null !== FF.closest("input[type=color], input[type=file], [data-pad-mouse-only]"),
-      RF = FF => {
-        const LF = FF ? document.elementFromPoint(FF.x, FF.y) : null;
-        return !(null === LF || void 0 === LF || !LF.closest("[data-pad-repeat]"))
+      CI = II => null !== II.closest("input[type=color], input[type=file], [data-pad-mouse-only]"),
+      wI = II => {
+        const LI = II ? document.elementFromPoint(II.x, II.y) : null;
+        return !(null === LI || void 0 === LI || !LI.closest("[data-pad-repeat]"))
       },
-      qF = FF => {
-        var LF;
-        return null !== (LF = [...FF.querySelectorAll("[data-pad-back]")].find(pF.m)) && void 0 !== LF ? LF : null
+      mI = II => {
+        var LI;
+        return null !== (LI = [...II.querySelectorAll("[data-pad-back]")].find(SI.j)) && void 0 !== LI ? LI : null
       },
-      gF = FF => {
-        const LF = qF(FF);
-        return !!LF && (bF(LF), !0)
+      UI = II => {
+        const LI = mI(II);
+        return !!LI && (BI(LI), !0)
       },
-      fF = FF => {
-        var LF, yF, EF, VF;
-        return null !== (LF = null !== (yF = null !== (EF = FF.getAttribute("data-pad-key")) && void 0 !== EF ? EF : FF.getAttribute("href")) && void 0 !== yF ? yF : null === (VF = FF.querySelector("a[href]")) || void 0 === VF ? void 0 : VF.getAttribute("href")) && void 0 !== LF ? LF : null
+      sI = II => {
+        var LI, eI, AI, XI;
+        return null !== (LI = null !== (eI = null !== (AI = II.getAttribute("data-pad-key")) && void 0 !== AI ? AI : II.getAttribute("href")) && void 0 !== eI ? eI : null === (XI = II.querySelector("a[href]")) || void 0 === XI ? void 0 : XI.getAttribute("href")) && void 0 !== LI ? LI : null
       }
   },
-  10357: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => UF,
-      e: () => ZF
+  10171: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => aI,
+      e: () => KI
     });
-    var EF = yF(70);
-    const VF = new WeakMap,
-      UF = FF => {
-        var LF;
-        const yF = FF.closest("[data-pad-slider]");
-        return yF && null !== (LF = VF.get(yF)) && void 0 !== LF ? LF : null
+    var AI = eI(73);
+    const XI = new WeakMap,
+      aI = II => {
+        var LI;
+        const eI = II.closest("[data-pad-slider]");
+        return eI && null !== (LI = XI.get(eI)) && void 0 !== LI ? LI : null
       },
-      ZF = (FF, LF) => {
-        const yF = (0, EF.useRef)(LF);
-        yF.current = LF, (0, EF.useEffect)((() => {
-          if (FF.current) return ((FF, LF) => (VF.set(FF, LF), () => {
-            VF.get(FF) === LF && VF.delete(FF)
-          }))(FF.current, {
-            adjust: FF => {
-              yF.current.adjust(FF)
+      KI = (II, LI) => {
+        const eI = (0, AI.useRef)(LI);
+        eI.current = LI, (0, AI.useEffect)((() => {
+          if (II.current) return ((II, LI) => (XI.set(II, LI), () => {
+            XI.get(II) === LI && XI.delete(II)
+          }))(II.current, {
+            adjust: II => {
+              eI.current.adjust(II)
             },
-            setFraction: FF => {
-              yF.current.setFraction(FF)
+            setFraction: II => {
+              eI.current.setFraction(II)
             },
             endDrag: () => {
-              yF.current.endDrag()
+              eI.current.endDrag()
             }
           })
-        }), [FF])
+        }), [II])
       }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

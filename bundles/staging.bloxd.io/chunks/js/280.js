@@ -1,291 +1,291 @@
 export const id = 280;
 export const ids = [280];
 export const modules = {
-  39033: function(FF) {
-    var LF;
-    "undefined" !== typeof self && self, LF = function() {
-      return function(FF) {
-        var LF = {};
+  38952: function(II) {
+    var LI;
+    "undefined" !== typeof self && self, LI = function() {
+      return function(II) {
+        var LI = {};
 
-        function yF(EF) {
-          if (LF[EF]) return LF[EF].exports;
-          var VF = LF[EF] = {
-            i: EF,
+        function eI(AI) {
+          if (LI[AI]) return LI[AI].exports;
+          var XI = LI[AI] = {
+            i: AI,
             l: !1,
             exports: {}
           };
-          return FF[EF].call(VF.exports, VF, VF.exports, yF), VF.l = !0, VF.exports
+          return II[AI].call(XI.exports, XI, XI.exports, eI), XI.l = !0, XI.exports
         }
-        return yF.m = FF, yF.c = LF, yF.d = function(FF, LF, EF) {
-          yF.o(FF, LF) || Object.defineProperty(FF, LF, {
+        return eI.m = II, eI.c = LI, eI.d = function(II, LI, AI) {
+          eI.o(II, LI) || Object.defineProperty(II, LI, {
             configurable: !1,
             enumerable: !0,
-            get: EF
+            get: AI
           })
-        }, yF.n = function(FF) {
-          var LF = FF && FF.__esModule ? function() {
-            return FF.default
+        }, eI.n = function(II) {
+          var LI = II && II.__esModule ? function() {
+            return II.default
           } : function() {
-            return FF
+            return II
           };
-          return yF.d(LF, "a", LF), LF
-        }, yF.o = function(FF, LF) {
-          return Object.prototype.hasOwnProperty.call(FF, LF)
-        }, yF.p = "", yF(yF.s = 3)
-      }([function(FF, LF, yF) {
-        Object.defineProperty(LF, "__esModule", {
+          return eI.d(LI, "a", LI), LI
+        }, eI.o = function(II, LI) {
+          return Object.prototype.hasOwnProperty.call(II, LI)
+        }, eI.p = "", eI(eI.s = 3)
+      }([function(II, LI, eI) {
+        Object.defineProperty(LI, "__esModule", {
           value: !0
         });
-        var EF = function() {
-          function FF(FF, LF) {
-            this.width = LF, this.height = FF.length / LF, this.data = FF
+        var AI = function() {
+          function II(II, LI) {
+            this.width = LI, this.height = II.length / LI, this.data = II
           }
-          return FF.createEmpty = function(LF, yF) {
-            return new FF(new Uint8ClampedArray(LF * yF), LF)
-          }, FF.prototype.get = function(FF, LF) {
-            return !(FF < 0 || FF >= this.width || LF < 0 || LF >= this.height) && !!this.data[LF * this.width + FF]
-          }, FF.prototype.set = function(FF, LF, yF) {
-            this.data[LF * this.width + FF] = yF ? 1 : 0
-          }, FF.prototype.setRegion = function(FF, LF, yF, EF, VF) {
-            for (var UF = LF; UF < LF + EF; UF++)
-              for (var ZF = FF; ZF < FF + yF; ZF++) this.set(ZF, UF, !!VF)
-          }, FF
+          return II.createEmpty = function(LI, eI) {
+            return new II(new Uint8ClampedArray(LI * eI), LI)
+          }, II.prototype.get = function(II, LI) {
+            return !(II < 0 || II >= this.width || LI < 0 || LI >= this.height) && !!this.data[LI * this.width + II]
+          }, II.prototype.set = function(II, LI, eI) {
+            this.data[LI * this.width + II] = eI ? 1 : 0
+          }, II.prototype.setRegion = function(II, LI, eI, AI, XI) {
+            for (var aI = LI; aI < LI + AI; aI++)
+              for (var KI = II; KI < II + eI; KI++) this.set(KI, aI, !!XI)
+          }, II
         }();
-        LF.BitMatrix = EF
-      }, function(FF, LF, yF) {
-        Object.defineProperty(LF, "__esModule", {
+        LI.BitMatrix = AI
+      }, function(II, LI, eI) {
+        Object.defineProperty(LI, "__esModule", {
           value: !0
         });
-        var EF = yF(2);
-        LF.addOrSubtractGF = function(FF, LF) {
-          return FF ^ LF
+        var AI = eI(2);
+        LI.addOrSubtractGF = function(II, LI) {
+          return II ^ LI
         };
-        var VF = function() {
-          function FF(FF, LF, yF) {
-            this.primitive = FF, this.size = LF, this.generatorBase = yF, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
-            for (var VF = 1, UF = 0; UF < this.size; UF++) this.expTable[UF] = VF, (VF *= 2) >= this.size && (VF = (VF ^ this.primitive) & this.size - 1);
-            for (UF = 0; UF < this.size - 1; UF++) this.logTable[this.expTable[UF]] = UF;
-            this.zero = new EF.default(this, Uint8ClampedArray.from([0])), this.one = new EF.default(this, Uint8ClampedArray.from([1]))
+        var XI = function() {
+          function II(II, LI, eI) {
+            this.primitive = II, this.size = LI, this.generatorBase = eI, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
+            for (var XI = 1, aI = 0; aI < this.size; aI++) this.expTable[aI] = XI, (XI *= 2) >= this.size && (XI = (XI ^ this.primitive) & this.size - 1);
+            for (aI = 0; aI < this.size - 1; aI++) this.logTable[this.expTable[aI]] = aI;
+            this.zero = new AI.default(this, Uint8ClampedArray.from([0])), this.one = new AI.default(this, Uint8ClampedArray.from([1]))
           }
-          return FF.prototype.multiply = function(FF, LF) {
-            return 0 === FF || 0 === LF ? 0 : this.expTable[(this.logTable[FF] + this.logTable[LF]) % (this.size - 1)]
-          }, FF.prototype.inverse = function(FF) {
-            if (0 === FF) throw new Error("Can't invert 0");
-            return this.expTable[this.size - this.logTable[FF] - 1]
-          }, FF.prototype.buildMonomial = function(FF, LF) {
-            if (FF < 0) throw new Error("Invalid monomial degree less than 0");
-            if (0 === LF) return this.zero;
-            var yF = new Uint8ClampedArray(FF + 1);
-            return yF[0] = LF, new EF.default(this, yF)
-          }, FF.prototype.log = function(FF) {
-            if (0 === FF) throw new Error("Can't take log(0)");
-            return this.logTable[FF]
-          }, FF.prototype.exp = function(FF) {
-            return this.expTable[FF]
-          }, FF
+          return II.prototype.multiply = function(II, LI) {
+            return 0 === II || 0 === LI ? 0 : this.expTable[(this.logTable[II] + this.logTable[LI]) % (this.size - 1)]
+          }, II.prototype.inverse = function(II) {
+            if (0 === II) throw new Error("Can't invert 0");
+            return this.expTable[this.size - this.logTable[II] - 1]
+          }, II.prototype.buildMonomial = function(II, LI) {
+            if (II < 0) throw new Error("Invalid monomial degree less than 0");
+            if (0 === LI) return this.zero;
+            var eI = new Uint8ClampedArray(II + 1);
+            return eI[0] = LI, new AI.default(this, eI)
+          }, II.prototype.log = function(II) {
+            if (0 === II) throw new Error("Can't take log(0)");
+            return this.logTable[II]
+          }, II.prototype.exp = function(II) {
+            return this.expTable[II]
+          }, II
         }();
-        LF.default = VF
-      }, function(FF, LF, yF) {
-        Object.defineProperty(LF, "__esModule", {
+        LI.default = XI
+      }, function(II, LI, eI) {
+        Object.defineProperty(LI, "__esModule", {
           value: !0
         });
-        var EF = yF(1),
-          VF = function() {
-            function FF(FF, LF) {
-              if (0 === LF.length) throw new Error("No coefficients.");
-              this.field = FF;
-              var yF = LF.length;
-              if (yF > 1 && 0 === LF[0]) {
-                for (var EF = 1; EF < yF && 0 === LF[EF];) EF++;
-                if (EF === yF) this.coefficients = FF.zero.coefficients;
+        var AI = eI(1),
+          XI = function() {
+            function II(II, LI) {
+              if (0 === LI.length) throw new Error("No coefficients.");
+              this.field = II;
+              var eI = LI.length;
+              if (eI > 1 && 0 === LI[0]) {
+                for (var AI = 1; AI < eI && 0 === LI[AI];) AI++;
+                if (AI === eI) this.coefficients = II.zero.coefficients;
                 else {
-                  this.coefficients = new Uint8ClampedArray(yF - EF);
-                  for (var VF = 0; VF < this.coefficients.length; VF++) this.coefficients[VF] = LF[EF + VF]
+                  this.coefficients = new Uint8ClampedArray(eI - AI);
+                  for (var XI = 0; XI < this.coefficients.length; XI++) this.coefficients[XI] = LI[AI + XI]
                 }
-              } else this.coefficients = LF
+              } else this.coefficients = LI
             }
-            return FF.prototype.degree = function() {
+            return II.prototype.degree = function() {
               return this.coefficients.length - 1
-            }, FF.prototype.isZero = function() {
+            }, II.prototype.isZero = function() {
               return 0 === this.coefficients[0]
-            }, FF.prototype.getCoefficient = function(FF) {
-              return this.coefficients[this.coefficients.length - 1 - FF]
-            }, FF.prototype.addOrSubtract = function(LF) {
-              var yF;
-              if (this.isZero()) return LF;
-              if (LF.isZero()) return this;
-              var VF = this.coefficients,
-                UF = LF.coefficients;
-              VF.length > UF.length && (VF = (yF = [UF, VF])[0], UF = yF[1]);
-              for (var ZF = new Uint8ClampedArray(UF.length), pF = UF.length - VF.length, uF = 0; uF < pF; uF++) ZF[uF] = UF[uF];
-              for (uF = pF; uF < UF.length; uF++) ZF[uF] = EF.addOrSubtractGF(VF[uF - pF], UF[uF]);
-              return new FF(this.field, ZF)
-            }, FF.prototype.multiply = function(LF) {
-              if (0 === LF) return this.field.zero;
-              if (1 === LF) return this;
-              for (var yF = this.coefficients.length, EF = new Uint8ClampedArray(yF), VF = 0; VF < yF; VF++) EF[VF] = this.field.multiply(this.coefficients[VF], LF);
-              return new FF(this.field, EF)
-            }, FF.prototype.multiplyPoly = function(LF) {
-              if (this.isZero() || LF.isZero()) return this.field.zero;
-              for (var yF = this.coefficients, VF = yF.length, UF = LF.coefficients, ZF = UF.length, pF = new Uint8ClampedArray(VF + ZF - 1), uF = 0; uF < VF; uF++)
-                for (var HF = yF[uF], NF = 0; NF < ZF; NF++) pF[uF + NF] = EF.addOrSubtractGF(pF[uF + NF], this.field.multiply(HF, UF[NF]));
-              return new FF(this.field, pF)
-            }, FF.prototype.multiplyByMonomial = function(LF, yF) {
-              if (LF < 0) throw new Error("Invalid degree less than 0");
-              if (0 === yF) return this.field.zero;
-              for (var EF = this.coefficients.length, VF = new Uint8ClampedArray(EF + LF), UF = 0; UF < EF; UF++) VF[UF] = this.field.multiply(this.coefficients[UF], yF);
-              return new FF(this.field, VF)
-            }, FF.prototype.evaluateAt = function(FF) {
-              var LF = 0;
-              if (0 === FF) return this.getCoefficient(0);
-              var yF = this.coefficients.length;
-              if (1 === FF) return this.coefficients.forEach((function(FF) {
-                LF = EF.addOrSubtractGF(LF, FF)
-              })), LF;
-              LF = this.coefficients[0];
-              for (var VF = 1; VF < yF; VF++) LF = EF.addOrSubtractGF(this.field.multiply(FF, LF), this.coefficients[VF]);
-              return LF
-            }, FF
+            }, II.prototype.getCoefficient = function(II) {
+              return this.coefficients[this.coefficients.length - 1 - II]
+            }, II.prototype.addOrSubtract = function(LI) {
+              var eI;
+              if (this.isZero()) return LI;
+              if (LI.isZero()) return this;
+              var XI = this.coefficients,
+                aI = LI.coefficients;
+              XI.length > aI.length && (XI = (eI = [aI, XI])[0], aI = eI[1]);
+              for (var KI = new Uint8ClampedArray(aI.length), SI = aI.length - XI.length, fI = 0; fI < SI; fI++) KI[fI] = aI[fI];
+              for (fI = SI; fI < aI.length; fI++) KI[fI] = AI.addOrSubtractGF(XI[fI - SI], aI[fI]);
+              return new II(this.field, KI)
+            }, II.prototype.multiply = function(LI) {
+              if (0 === LI) return this.field.zero;
+              if (1 === LI) return this;
+              for (var eI = this.coefficients.length, AI = new Uint8ClampedArray(eI), XI = 0; XI < eI; XI++) AI[XI] = this.field.multiply(this.coefficients[XI], LI);
+              return new II(this.field, AI)
+            }, II.prototype.multiplyPoly = function(LI) {
+              if (this.isZero() || LI.isZero()) return this.field.zero;
+              for (var eI = this.coefficients, XI = eI.length, aI = LI.coefficients, KI = aI.length, SI = new Uint8ClampedArray(XI + KI - 1), fI = 0; fI < XI; fI++)
+                for (var GI = eI[fI], uI = 0; uI < KI; uI++) SI[fI + uI] = AI.addOrSubtractGF(SI[fI + uI], this.field.multiply(GI, aI[uI]));
+              return new II(this.field, SI)
+            }, II.prototype.multiplyByMonomial = function(LI, eI) {
+              if (LI < 0) throw new Error("Invalid degree less than 0");
+              if (0 === eI) return this.field.zero;
+              for (var AI = this.coefficients.length, XI = new Uint8ClampedArray(AI + LI), aI = 0; aI < AI; aI++) XI[aI] = this.field.multiply(this.coefficients[aI], eI);
+              return new II(this.field, XI)
+            }, II.prototype.evaluateAt = function(II) {
+              var LI = 0;
+              if (0 === II) return this.getCoefficient(0);
+              var eI = this.coefficients.length;
+              if (1 === II) return this.coefficients.forEach((function(II) {
+                LI = AI.addOrSubtractGF(LI, II)
+              })), LI;
+              LI = this.coefficients[0];
+              for (var XI = 1; XI < eI; XI++) LI = AI.addOrSubtractGF(this.field.multiply(II, LI), this.coefficients[XI]);
+              return LI
+            }, II
           }();
-        LF.default = VF
-      }, function(FF, LF, yF) {
-        Object.defineProperty(LF, "__esModule", {
+        LI.default = XI
+      }, function(II, LI, eI) {
+        Object.defineProperty(LI, "__esModule", {
           value: !0
         });
-        var EF = yF(4),
-          VF = yF(5),
-          UF = yF(11),
-          ZF = yF(12);
+        var AI = eI(4),
+          XI = eI(5),
+          aI = eI(11),
+          KI = eI(12);
 
-        function pF(FF) {
-          var LF = ZF.locate(FF);
-          if (!LF) return null;
-          for (var yF = 0, EF = LF; yF < EF.length; yF++) {
-            var pF = EF[yF],
-              uF = UF.extract(FF, pF),
-              HF = VF.decode(uF.matrix);
-            if (HF) return {
-              binaryData: HF.bytes,
-              data: HF.text,
-              chunks: HF.chunks,
-              version: HF.version,
+        function SI(II) {
+          var LI = KI.locate(II);
+          if (!LI) return null;
+          for (var eI = 0, AI = LI; eI < AI.length; eI++) {
+            var SI = AI[eI],
+              fI = aI.extract(II, SI),
+              GI = XI.decode(fI.matrix);
+            if (GI) return {
+              binaryData: GI.bytes,
+              data: GI.text,
+              chunks: GI.chunks,
+              version: GI.version,
               location: {
-                topRightCorner: uF.mappingFunction(pF.dimension, 0),
-                topLeftCorner: uF.mappingFunction(0, 0),
-                bottomRightCorner: uF.mappingFunction(pF.dimension, pF.dimension),
-                bottomLeftCorner: uF.mappingFunction(0, pF.dimension),
-                topRightFinderPattern: pF.topRight,
-                topLeftFinderPattern: pF.topLeft,
-                bottomLeftFinderPattern: pF.bottomLeft,
-                bottomRightAlignmentPattern: pF.alignmentPattern
+                topRightCorner: fI.mappingFunction(SI.dimension, 0),
+                topLeftCorner: fI.mappingFunction(0, 0),
+                bottomRightCorner: fI.mappingFunction(SI.dimension, SI.dimension),
+                bottomLeftCorner: fI.mappingFunction(0, SI.dimension),
+                topRightFinderPattern: SI.topRight,
+                topLeftFinderPattern: SI.topLeft,
+                bottomLeftFinderPattern: SI.bottomLeft,
+                bottomRightAlignmentPattern: SI.alignmentPattern
               }
             }
           }
           return null
         }
-        var uF = {
+        var fI = {
           inversionAttempts: "attemptBoth"
         };
 
-        function HF(FF, LF, yF, VF) {
-          void 0 === VF && (VF = {});
-          var UF = uF;
-          Object.keys(UF || {}).forEach((function(FF) {
-            UF[FF] = VF[FF] || UF[FF]
+        function GI(II, LI, eI, XI) {
+          void 0 === XI && (XI = {});
+          var aI = fI;
+          Object.keys(aI || {}).forEach((function(II) {
+            aI[II] = XI[II] || aI[II]
           }));
-          var ZF = "attemptBoth" === UF.inversionAttempts || "invertFirst" === UF.inversionAttempts,
-            HF = "onlyInvert" === UF.inversionAttempts || "invertFirst" === UF.inversionAttempts,
-            NF = EF.binarize(FF, LF, yF, ZF),
-            rF = NF.binarized,
-            AF = NF.inverted,
-            CF = pF(HF ? AF : rF);
-          return CF || "attemptBoth" !== UF.inversionAttempts && "invertFirst" !== UF.inversionAttempts || (CF = pF(HF ? rF : AF)), CF
+          var KI = "attemptBoth" === aI.inversionAttempts || "invertFirst" === aI.inversionAttempts,
+            GI = "onlyInvert" === aI.inversionAttempts || "invertFirst" === aI.inversionAttempts,
+            uI = AI.binarize(II, LI, eI, KI),
+            yI = uI.binarized,
+            TI = uI.inverted,
+            HI = SI(GI ? TI : yI);
+          return HI || "attemptBoth" !== aI.inversionAttempts && "invertFirst" !== aI.inversionAttempts || (HI = SI(GI ? yI : TI)), HI
         }
-        HF.default = HF, LF.default = HF
-      }, function(FF, LF, yF) {
-        Object.defineProperty(LF, "__esModule", {
+        GI.default = GI, LI.default = GI
+      }, function(II, LI, eI) {
+        Object.defineProperty(LI, "__esModule", {
           value: !0
         });
-        var EF = yF(0);
+        var AI = eI(0);
 
-        function VF(FF, LF, yF) {
-          return FF < LF ? LF : FF > yF ? yF : FF
+        function XI(II, LI, eI) {
+          return II < LI ? LI : II > eI ? eI : II
         }
-        var UF = function() {
-          function FF(FF, LF) {
-            this.width = FF, this.data = new Uint8ClampedArray(FF * LF)
+        var aI = function() {
+          function II(II, LI) {
+            this.width = II, this.data = new Uint8ClampedArray(II * LI)
           }
-          return FF.prototype.get = function(FF, LF) {
-            return this.data[LF * this.width + FF]
-          }, FF.prototype.set = function(FF, LF, yF) {
-            this.data[LF * this.width + FF] = yF
-          }, FF
+          return II.prototype.get = function(II, LI) {
+            return this.data[LI * this.width + II]
+          }, II.prototype.set = function(II, LI, eI) {
+            this.data[LI * this.width + II] = eI
+          }, II
         }();
-        LF.binarize = function(FF, LF, yF, ZF) {
-          if (FF.length !== LF * yF * 4) throw new Error("Malformed data passed to binarizer.");
-          for (var pF = new UF(LF, yF), uF = 0; uF < LF; uF++)
-            for (var HF = 0; HF < yF; HF++) {
-              var NF = FF[4 * (HF * LF + uF) + 0],
-                rF = FF[4 * (HF * LF + uF) + 1],
-                AF = FF[4 * (HF * LF + uF) + 2];
-              pF.set(uF, HF, .2126 * NF + .7152 * rF + .0722 * AF)
+        LI.binarize = function(II, LI, eI, KI) {
+          if (II.length !== LI * eI * 4) throw new Error("Malformed data passed to binarizer.");
+          for (var SI = new aI(LI, eI), fI = 0; fI < LI; fI++)
+            for (var GI = 0; GI < eI; GI++) {
+              var uI = II[4 * (GI * LI + fI) + 0],
+                yI = II[4 * (GI * LI + fI) + 1],
+                TI = II[4 * (GI * LI + fI) + 2];
+              SI.set(fI, GI, .2126 * uI + .7152 * yI + .0722 * TI)
             }
-          for (var CF = Math.ceil(LF / 8), JF = Math.ceil(yF / 8), GF = new UF(CF, JF), eF = 0; eF < JF; eF++)
-            for (var bF = 0; bF < CF; bF++) {
-              var vF = 0,
-                QF = 1 / 0,
-                MF = 0;
-              for (HF = 0; HF < 8; HF++)
-                for (uF = 0; uF < 8; uF++) {
-                  var wF = pF.get(8 * bF + uF, 8 * eF + HF);
-                  vF += wF, QF = Math.min(QF, wF), MF = Math.max(MF, wF)
+          for (var HI = Math.ceil(LI / 8), vI = Math.ceil(eI / 8), cI = new aI(HI, vI), JI = 0; JI < vI; JI++)
+            for (var BI = 0; BI < HI; BI++) {
+              var hI = 0,
+                pI = 1 / 0,
+                zI = 0;
+              for (GI = 0; GI < 8; GI++)
+                for (fI = 0; fI < 8; fI++) {
+                  var dI = SI.get(8 * BI + fI, 8 * JI + GI);
+                  hI += dI, pI = Math.min(pI, dI), zI = Math.max(zI, dI)
                 }
-              var aF = vF / Math.pow(8, 2);
-              if (MF - QF <= 24 && (aF = QF / 2, eF > 0 && bF > 0)) {
-                var RF = (GF.get(bF, eF - 1) + 2 * GF.get(bF - 1, eF) + GF.get(bF - 1, eF - 1)) / 4;
-                QF < RF && (aF = RF)
+              var CI = hI / Math.pow(8, 2);
+              if (zI - pI <= 24 && (CI = pI / 2, JI > 0 && BI > 0)) {
+                var wI = (cI.get(BI, JI - 1) + 2 * cI.get(BI - 1, JI) + cI.get(BI - 1, JI - 1)) / 4;
+                pI < wI && (CI = wI)
               }
-              GF.set(bF, eF, aF)
+              cI.set(BI, JI, CI)
             }
-          var qF = EF.BitMatrix.createEmpty(LF, yF),
-            gF = null;
-          for (ZF && (gF = EF.BitMatrix.createEmpty(LF, yF)), eF = 0; eF < JF; eF++)
-            for (bF = 0; bF < CF; bF++) {
-              for (var fF = VF(bF, 2, CF - 3), tF = VF(eF, 2, JF - 3), XF = (vF = 0, -2); XF <= 2; XF++)
-                for (var kF = -2; kF <= 2; kF++) vF += GF.get(fF + XF, tF + kF);
-              var PF = vF / 25;
-              for (XF = 0; XF < 8; XF++)
-                for (kF = 0; kF < 8; kF++) {
-                  uF = 8 * bF + XF, HF = 8 * eF + kF;
-                  var nF = pF.get(uF, HF);
-                  qF.set(uF, HF, nF <= PF), ZF && gF.set(uF, HF, !(nF <= PF))
+          var mI = AI.BitMatrix.createEmpty(LI, eI),
+            UI = null;
+          for (KI && (UI = AI.BitMatrix.createEmpty(LI, eI)), JI = 0; JI < vI; JI++)
+            for (BI = 0; BI < HI; BI++) {
+              for (var sI = XI(BI, 2, HI - 3), WI = XI(JI, 2, vI - 3), FI = (hI = 0, -2); FI <= 2; FI++)
+                for (var lI = -2; lI <= 2; lI++) hI += cI.get(sI + FI, WI + lI);
+              var nI = hI / 25;
+              for (FI = 0; FI < 8; FI++)
+                for (lI = 0; lI < 8; lI++) {
+                  fI = 8 * BI + FI, GI = 8 * JI + lI;
+                  var DI = SI.get(fI, GI);
+                  mI.set(fI, GI, DI <= nI), KI && UI.set(fI, GI, !(DI <= nI))
                 }
             }
-          return ZF ? {
-            binarized: qF,
-            inverted: gF
+          return KI ? {
+            binarized: mI,
+            inverted: UI
           } : {
-            binarized: qF
+            binarized: mI
           }
         }
-      }, function(FF, LF, yF) {
-        Object.defineProperty(LF, "__esModule", {
+      }, function(II, LI, eI) {
+        Object.defineProperty(LI, "__esModule", {
           value: !0
         });
-        var EF = yF(0),
-          VF = yF(6),
-          UF = yF(9),
-          ZF = yF(10);
+        var AI = eI(0),
+          XI = eI(6),
+          aI = eI(9),
+          KI = eI(10);
 
-        function pF(FF, LF) {
-          for (var yF = FF ^ LF, EF = 0; yF;) EF++, yF &= yF - 1;
-          return EF
+        function SI(II, LI) {
+          for (var eI = II ^ LI, AI = 0; eI;) AI++, eI &= eI - 1;
+          return AI
         }
 
-        function uF(FF, LF) {
-          return LF << 1 | FF
+        function fI(II, LI) {
+          return LI << 1 | II
         }
-        var HF = [{
+        var GI = [{
             bits: 21522,
             formatInfo: {
               errorCorrectionLevel: 1,
@@ -478,295 +478,295 @@ export const modules = {
               dataMask: 7
             }
           }],
-          NF = [function(FF) {
-            return (FF.y + FF.x) % 2 === 0
-          }, function(FF) {
-            return FF.y % 2 === 0
-          }, function(FF) {
-            return FF.x % 3 === 0
-          }, function(FF) {
-            return (FF.y + FF.x) % 3 === 0
-          }, function(FF) {
-            return (Math.floor(FF.y / 2) + Math.floor(FF.x / 3)) % 2 === 0
-          }, function(FF) {
-            return FF.x * FF.y % 2 + FF.x * FF.y % 3 === 0
-          }, function(FF) {
-            return (FF.y * FF.x % 2 + FF.y * FF.x % 3) % 2 === 0
-          }, function(FF) {
-            return ((FF.y + FF.x) % 2 + FF.y * FF.x % 3) % 2 === 0
+          uI = [function(II) {
+            return (II.y + II.x) % 2 === 0
+          }, function(II) {
+            return II.y % 2 === 0
+          }, function(II) {
+            return II.x % 3 === 0
+          }, function(II) {
+            return (II.y + II.x) % 3 === 0
+          }, function(II) {
+            return (Math.floor(II.y / 2) + Math.floor(II.x / 3)) % 2 === 0
+          }, function(II) {
+            return II.x * II.y % 2 + II.x * II.y % 3 === 0
+          }, function(II) {
+            return (II.y * II.x % 2 + II.y * II.x % 3) % 2 === 0
+          }, function(II) {
+            return ((II.y + II.x) % 2 + II.y * II.x % 3) % 2 === 0
           }];
 
-        function rF(FF, LF, yF) {
-          for (var VF = NF[yF.dataMask], UF = FF.height, ZF = function(FF) {
-              var LF = 17 + 4 * FF.versionNumber,
-                yF = EF.BitMatrix.createEmpty(LF, LF);
-              yF.setRegion(0, 0, 9, 9, !0), yF.setRegion(LF - 8, 0, 8, 9, !0), yF.setRegion(0, LF - 8, 9, 8, !0);
-              for (var VF = 0, UF = FF.alignmentPatternCenters; VF < UF.length; VF++)
-                for (var ZF = UF[VF], pF = 0, uF = FF.alignmentPatternCenters; pF < uF.length; pF++) {
-                  var HF = uF[pF];
-                  6 === ZF && 6 === HF || 6 === ZF && HF === LF - 7 || ZF === LF - 7 && 6 === HF || yF.setRegion(ZF - 2, HF - 2, 5, 5, !0)
+        function yI(II, LI, eI) {
+          for (var XI = uI[eI.dataMask], aI = II.height, KI = function(II) {
+              var LI = 17 + 4 * II.versionNumber,
+                eI = AI.BitMatrix.createEmpty(LI, LI);
+              eI.setRegion(0, 0, 9, 9, !0), eI.setRegion(LI - 8, 0, 8, 9, !0), eI.setRegion(0, LI - 8, 9, 8, !0);
+              for (var XI = 0, aI = II.alignmentPatternCenters; XI < aI.length; XI++)
+                for (var KI = aI[XI], SI = 0, fI = II.alignmentPatternCenters; SI < fI.length; SI++) {
+                  var GI = fI[SI];
+                  6 === KI && 6 === GI || 6 === KI && GI === LI - 7 || KI === LI - 7 && 6 === GI || eI.setRegion(KI - 2, GI - 2, 5, 5, !0)
                 }
-              return yF.setRegion(6, 9, 1, LF - 17, !0), yF.setRegion(9, 6, LF - 17, 1, !0), FF.versionNumber > 6 && (yF.setRegion(LF - 11, 0, 3, 6, !0), yF.setRegion(0, LF - 11, 6, 3, !0)), yF
-            }(LF), pF = [], HF = 0, rF = 0, AF = !0, CF = UF - 1; CF > 0; CF -= 2) {
-            6 === CF && CF--;
-            for (var JF = 0; JF < UF; JF++)
-              for (var GF = AF ? UF - 1 - JF : JF, eF = 0; eF < 2; eF++) {
-                var bF = CF - eF;
-                if (!ZF.get(bF, GF)) {
-                  rF++;
-                  var vF = FF.get(bF, GF);
-                  VF({
-                    y: GF,
-                    x: bF
-                  }) && (vF = !vF), HF = uF(vF, HF), 8 === rF && (pF.push(HF), rF = 0, HF = 0)
+              return eI.setRegion(6, 9, 1, LI - 17, !0), eI.setRegion(9, 6, LI - 17, 1, !0), II.versionNumber > 6 && (eI.setRegion(LI - 11, 0, 3, 6, !0), eI.setRegion(0, LI - 11, 6, 3, !0)), eI
+            }(LI), SI = [], GI = 0, yI = 0, TI = !0, HI = aI - 1; HI > 0; HI -= 2) {
+            6 === HI && HI--;
+            for (var vI = 0; vI < aI; vI++)
+              for (var cI = TI ? aI - 1 - vI : vI, JI = 0; JI < 2; JI++) {
+                var BI = HI - JI;
+                if (!KI.get(BI, cI)) {
+                  yI++;
+                  var hI = II.get(BI, cI);
+                  XI({
+                    y: cI,
+                    x: BI
+                  }) && (hI = !hI), GI = fI(hI, GI), 8 === yI && (SI.push(GI), yI = 0, GI = 0)
                 }
               }
-            AF = !AF
+            TI = !TI
           }
-          return pF
+          return SI
         }
 
-        function AF(FF) {
-          var LF = function(FF) {
-            var LF = FF.height,
-              yF = Math.floor((LF - 17) / 4);
-            if (yF <= 6) return ZF.VERSIONS[yF - 1];
-            for (var EF = 0, VF = 5; VF >= 0; VF--)
-              for (var UF = LF - 9; UF >= LF - 11; UF--) EF = uF(FF.get(UF, VF), EF);
-            var HF = 0;
-            for (UF = 5; UF >= 0; UF--)
-              for (VF = LF - 9; VF >= LF - 11; VF--) HF = uF(FF.get(UF, VF), HF);
-            for (var NF, rF = 1 / 0, AF = 0, CF = ZF.VERSIONS; AF < CF.length; AF++) {
-              var JF = CF[AF];
-              if (JF.infoBits === EF || JF.infoBits === HF) return JF;
-              var GF = pF(EF, JF.infoBits);
-              GF < rF && (NF = JF, rF = GF), (GF = pF(HF, JF.infoBits)) < rF && (NF = JF, rF = GF)
+        function TI(II) {
+          var LI = function(II) {
+            var LI = II.height,
+              eI = Math.floor((LI - 17) / 4);
+            if (eI <= 6) return KI.VERSIONS[eI - 1];
+            for (var AI = 0, XI = 5; XI >= 0; XI--)
+              for (var aI = LI - 9; aI >= LI - 11; aI--) AI = fI(II.get(aI, XI), AI);
+            var GI = 0;
+            for (aI = 5; aI >= 0; aI--)
+              for (XI = LI - 9; XI >= LI - 11; XI--) GI = fI(II.get(aI, XI), GI);
+            for (var uI, yI = 1 / 0, TI = 0, HI = KI.VERSIONS; TI < HI.length; TI++) {
+              var vI = HI[TI];
+              if (vI.infoBits === AI || vI.infoBits === GI) return vI;
+              var cI = SI(AI, vI.infoBits);
+              cI < yI && (uI = vI, yI = cI), (cI = SI(GI, vI.infoBits)) < yI && (uI = vI, yI = cI)
             }
-            return rF <= 3 ? NF : void 0
-          }(FF);
-          if (!LF) return null;
-          var yF = function(FF) {
-            for (var LF = 0, yF = 0; yF <= 8; yF++) 6 !== yF && (LF = uF(FF.get(yF, 8), LF));
-            for (var EF = 7; EF >= 0; EF--) 6 !== EF && (LF = uF(FF.get(8, EF), LF));
-            var VF = FF.height,
-              UF = 0;
-            for (EF = VF - 1; EF >= VF - 7; EF--) UF = uF(FF.get(8, EF), UF);
-            for (yF = VF - 8; yF < VF; yF++) UF = uF(FF.get(yF, 8), UF);
-            for (var ZF = 1 / 0, NF = null, rF = 0, AF = HF; rF < AF.length; rF++) {
-              var CF = AF[rF],
-                JF = CF.bits,
-                GF = CF.formatInfo;
-              if (JF === LF || JF === UF) return GF;
-              var eF = pF(LF, JF);
-              eF < ZF && (NF = GF, ZF = eF), LF !== UF && (eF = pF(UF, JF)) < ZF && (NF = GF, ZF = eF)
+            return yI <= 3 ? uI : void 0
+          }(II);
+          if (!LI) return null;
+          var eI = function(II) {
+            for (var LI = 0, eI = 0; eI <= 8; eI++) 6 !== eI && (LI = fI(II.get(eI, 8), LI));
+            for (var AI = 7; AI >= 0; AI--) 6 !== AI && (LI = fI(II.get(8, AI), LI));
+            var XI = II.height,
+              aI = 0;
+            for (AI = XI - 1; AI >= XI - 7; AI--) aI = fI(II.get(8, AI), aI);
+            for (eI = XI - 8; eI < XI; eI++) aI = fI(II.get(eI, 8), aI);
+            for (var KI = 1 / 0, uI = null, yI = 0, TI = GI; yI < TI.length; yI++) {
+              var HI = TI[yI],
+                vI = HI.bits,
+                cI = HI.formatInfo;
+              if (vI === LI || vI === aI) return cI;
+              var JI = SI(LI, vI);
+              JI < KI && (uI = cI, KI = JI), LI !== aI && (JI = SI(aI, vI)) < KI && (uI = cI, KI = JI)
             }
-            return ZF <= 3 ? NF : null
-          }(FF);
-          if (!yF) return null;
-          var EF = function(FF, LF, yF) {
-            var EF = LF.errorCorrectionLevels[yF],
-              VF = [],
-              UF = 0;
-            if (EF.ecBlocks.forEach((function(FF) {
-                for (var LF = 0; LF < FF.numBlocks; LF++) VF.push({
-                  numDataCodewords: FF.dataCodewordsPerBlock,
+            return KI <= 3 ? uI : null
+          }(II);
+          if (!eI) return null;
+          var AI = function(II, LI, eI) {
+            var AI = LI.errorCorrectionLevels[eI],
+              XI = [],
+              aI = 0;
+            if (AI.ecBlocks.forEach((function(II) {
+                for (var LI = 0; LI < II.numBlocks; LI++) XI.push({
+                  numDataCodewords: II.dataCodewordsPerBlock,
                   codewords: []
-                }), UF += FF.dataCodewordsPerBlock + EF.ecCodewordsPerBlock
-              })), FF.length < UF) return null;
-            FF = FF.slice(0, UF);
-            for (var ZF = EF.ecBlocks[0].dataCodewordsPerBlock, pF = 0; pF < ZF; pF++)
-              for (var uF = 0, HF = VF; uF < HF.length; uF++) HF[uF].codewords.push(FF.shift());
-            if (EF.ecBlocks.length > 1) {
-              var NF = EF.ecBlocks[0].numBlocks,
-                rF = EF.ecBlocks[1].numBlocks;
-              for (pF = 0; pF < rF; pF++) VF[NF + pF].codewords.push(FF.shift())
+                }), aI += II.dataCodewordsPerBlock + AI.ecCodewordsPerBlock
+              })), II.length < aI) return null;
+            II = II.slice(0, aI);
+            for (var KI = AI.ecBlocks[0].dataCodewordsPerBlock, SI = 0; SI < KI; SI++)
+              for (var fI = 0, GI = XI; fI < GI.length; fI++) GI[fI].codewords.push(II.shift());
+            if (AI.ecBlocks.length > 1) {
+              var uI = AI.ecBlocks[0].numBlocks,
+                yI = AI.ecBlocks[1].numBlocks;
+              for (SI = 0; SI < yI; SI++) XI[uI + SI].codewords.push(II.shift())
             }
-            for (; FF.length > 0;)
-              for (var AF = 0, CF = VF; AF < CF.length; AF++) CF[AF].codewords.push(FF.shift());
-            return VF
-          }(rF(FF, LF, yF), LF, yF.errorCorrectionLevel);
-          if (!EF) return null;
-          for (var NF = EF.reduce((function(FF, LF) {
-              return FF + LF.numDataCodewords
-            }), 0), AF = new Uint8ClampedArray(NF), CF = 0, JF = 0, GF = EF; JF < GF.length; JF++) {
-            var eF = GF[JF],
-              bF = UF.decode(eF.codewords, eF.codewords.length - eF.numDataCodewords);
-            if (!bF) return null;
-            for (var vF = 0; vF < eF.numDataCodewords; vF++) AF[CF++] = bF[vF]
+            for (; II.length > 0;)
+              for (var TI = 0, HI = XI; TI < HI.length; TI++) HI[TI].codewords.push(II.shift());
+            return XI
+          }(yI(II, LI, eI), LI, eI.errorCorrectionLevel);
+          if (!AI) return null;
+          for (var uI = AI.reduce((function(II, LI) {
+              return II + LI.numDataCodewords
+            }), 0), TI = new Uint8ClampedArray(uI), HI = 0, vI = 0, cI = AI; vI < cI.length; vI++) {
+            var JI = cI[vI],
+              BI = aI.decode(JI.codewords, JI.codewords.length - JI.numDataCodewords);
+            if (!BI) return null;
+            for (var hI = 0; hI < JI.numDataCodewords; hI++) TI[HI++] = BI[hI]
           }
           try {
-            return VF.decode(AF, LF.versionNumber)
-          } catch (QF) {
+            return XI.decode(TI, LI.versionNumber)
+          } catch (pI) {
             return null
           }
         }
-        LF.decode = function(FF) {
-          if (null == FF) return null;
-          var LF = AF(FF);
-          if (LF) return LF;
-          for (var yF = 0; yF < FF.width; yF++)
-            for (var EF = yF + 1; EF < FF.height; EF++) FF.get(yF, EF) !== FF.get(EF, yF) && (FF.set(yF, EF, !FF.get(yF, EF)), FF.set(EF, yF, !FF.get(EF, yF)));
-          return AF(FF)
+        LI.decode = function(II) {
+          if (null == II) return null;
+          var LI = TI(II);
+          if (LI) return LI;
+          for (var eI = 0; eI < II.width; eI++)
+            for (var AI = eI + 1; AI < II.height; AI++) II.get(eI, AI) !== II.get(AI, eI) && (II.set(eI, AI, !II.get(eI, AI)), II.set(AI, eI, !II.get(AI, eI)));
+          return TI(II)
         }
-      }, function(FF, LF, yF) {
-        Object.defineProperty(LF, "__esModule", {
+      }, function(II, LI, eI) {
+        Object.defineProperty(LI, "__esModule", {
           value: !0
         });
-        var EF, VF, UF = yF(7),
-          ZF = yF(8);
+        var AI, XI, aI = eI(7),
+          KI = eI(8);
 
-        function pF(FF, LF) {
-          for (var yF = [], EF = "", VF = [10, 12, 14][LF], UF = FF.readBits(VF); UF >= 3;) {
-            if ((HF = FF.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
-            var ZF = Math.floor(HF / 100),
-              pF = Math.floor(HF / 10) % 10,
-              uF = HF % 10;
-            yF.push(48 + ZF, 48 + pF, 48 + uF), EF += ZF.toString() + pF.toString() + uF.toString(), UF -= 3
+        function SI(II, LI) {
+          for (var eI = [], AI = "", XI = [10, 12, 14][LI], aI = II.readBits(XI); aI >= 3;) {
+            if ((GI = II.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
+            var KI = Math.floor(GI / 100),
+              SI = Math.floor(GI / 10) % 10,
+              fI = GI % 10;
+            eI.push(48 + KI, 48 + SI, 48 + fI), AI += KI.toString() + SI.toString() + fI.toString(), aI -= 3
           }
-          if (2 === UF) {
-            if ((HF = FF.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
-            ZF = Math.floor(HF / 10), pF = HF % 10, yF.push(48 + ZF, 48 + pF), EF += ZF.toString() + pF.toString()
-          } else if (1 === UF) {
-            var HF;
-            if ((HF = FF.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
-            yF.push(48 + HF), EF += HF.toString()
+          if (2 === aI) {
+            if ((GI = II.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
+            KI = Math.floor(GI / 10), SI = GI % 10, eI.push(48 + KI, 48 + SI), AI += KI.toString() + SI.toString()
+          } else if (1 === aI) {
+            var GI;
+            if ((GI = II.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
+            eI.push(48 + GI), AI += GI.toString()
           }
           return {
-            bytes: yF,
-            text: EF
+            bytes: eI,
+            text: AI
           }
-        }! function(FF) {
-          FF.Numeric = "numeric", FF.Alphanumeric = "alphanumeric", FF.Byte = "byte", FF.Kanji = "kanji", FF.ECI = "eci"
-        }(EF = LF.Mode || (LF.Mode = {})),
-        function(FF) {
-          FF[FF.Terminator = 0] = "Terminator", FF[FF.Numeric = 1] = "Numeric", FF[FF.Alphanumeric = 2] = "Alphanumeric", FF[FF.Byte = 4] = "Byte", FF[FF.Kanji = 8] = "Kanji", FF[FF.ECI = 7] = "ECI"
-        }(VF || (VF = {}));
-        var uF = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
+        }! function(II) {
+          II.Numeric = "numeric", II.Alphanumeric = "alphanumeric", II.Byte = "byte", II.Kanji = "kanji", II.ECI = "eci"
+        }(AI = LI.Mode || (LI.Mode = {})),
+        function(II) {
+          II[II.Terminator = 0] = "Terminator", II[II.Numeric = 1] = "Numeric", II[II.Alphanumeric = 2] = "Alphanumeric", II[II.Byte = 4] = "Byte", II[II.Kanji = 8] = "Kanji", II[II.ECI = 7] = "ECI"
+        }(XI || (XI = {}));
+        var fI = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
 
-        function HF(FF, LF) {
-          for (var yF = [], EF = "", VF = [9, 11, 13][LF], UF = FF.readBits(VF); UF >= 2;) {
-            var ZF = FF.readBits(11),
-              pF = Math.floor(ZF / 45),
-              HF = ZF % 45;
-            yF.push(uF[pF].charCodeAt(0), uF[HF].charCodeAt(0)), EF += uF[pF] + uF[HF], UF -= 2
+        function GI(II, LI) {
+          for (var eI = [], AI = "", XI = [9, 11, 13][LI], aI = II.readBits(XI); aI >= 2;) {
+            var KI = II.readBits(11),
+              SI = Math.floor(KI / 45),
+              GI = KI % 45;
+            eI.push(fI[SI].charCodeAt(0), fI[GI].charCodeAt(0)), AI += fI[SI] + fI[GI], aI -= 2
           }
-          return 1 === UF && (pF = FF.readBits(6), yF.push(uF[pF].charCodeAt(0)), EF += uF[pF]), {
-            bytes: yF,
-            text: EF
+          return 1 === aI && (SI = II.readBits(6), eI.push(fI[SI].charCodeAt(0)), AI += fI[SI]), {
+            bytes: eI,
+            text: AI
           }
         }
 
-        function NF(FF, LF) {
-          for (var yF = [], EF = "", VF = [8, 16, 16][LF], UF = FF.readBits(VF), ZF = 0; ZF < UF; ZF++) {
-            var pF = FF.readBits(8);
-            yF.push(pF)
+        function uI(II, LI) {
+          for (var eI = [], AI = "", XI = [8, 16, 16][LI], aI = II.readBits(XI), KI = 0; KI < aI; KI++) {
+            var SI = II.readBits(8);
+            eI.push(SI)
           }
           try {
-            EF += decodeURIComponent(yF.map((function(FF) {
-              return "%" + ("0" + FF.toString(16)).substr(-2)
+            AI += decodeURIComponent(eI.map((function(II) {
+              return "%" + ("0" + II.toString(16)).substr(-2)
             })).join(""))
-          } catch (uF) {}
+          } catch (fI) {}
           return {
-            bytes: yF,
-            text: EF
+            bytes: eI,
+            text: AI
           }
         }
 
-        function rF(FF, LF) {
-          for (var yF = [], EF = "", VF = [8, 10, 12][LF], UF = FF.readBits(VF), pF = 0; pF < UF; pF++) {
-            var uF = FF.readBits(13),
-              HF = Math.floor(uF / 192) << 8 | uF % 192;
-            HF += HF < 7936 ? 33088 : 49472, yF.push(HF >> 8, 255 & HF), EF += String.fromCharCode(ZF.shiftJISTable[HF])
+        function yI(II, LI) {
+          for (var eI = [], AI = "", XI = [8, 10, 12][LI], aI = II.readBits(XI), SI = 0; SI < aI; SI++) {
+            var fI = II.readBits(13),
+              GI = Math.floor(fI / 192) << 8 | fI % 192;
+            GI += GI < 7936 ? 33088 : 49472, eI.push(GI >> 8, 255 & GI), AI += String.fromCharCode(KI.shiftJISTable[GI])
           }
           return {
-            bytes: yF,
-            text: EF
+            bytes: eI,
+            text: AI
           }
         }
-        LF.decode = function(FF, LF) {
-          for (var yF, ZF, uF, AF, CF = new UF.BitStream(FF), JF = LF <= 9 ? 0 : LF <= 26 ? 1 : 2, GF = {
+        LI.decode = function(II, LI) {
+          for (var eI, KI, fI, TI, HI = new aI.BitStream(II), vI = LI <= 9 ? 0 : LI <= 26 ? 1 : 2, cI = {
               text: "",
               bytes: [],
               chunks: [],
-              version: LF
-            }; CF.available() >= 4;) {
-            var eF = CF.readBits(4);
-            if (eF === VF.Terminator) return GF;
-            if (eF === VF.ECI) 0 === CF.readBits(1) ? GF.chunks.push({
-              type: EF.ECI,
-              assignmentNumber: CF.readBits(7)
-            }) : 0 === CF.readBits(1) ? GF.chunks.push({
-              type: EF.ECI,
-              assignmentNumber: CF.readBits(14)
-            }) : 0 === CF.readBits(1) ? GF.chunks.push({
-              type: EF.ECI,
-              assignmentNumber: CF.readBits(21)
-            }) : GF.chunks.push({
-              type: EF.ECI,
+              version: LI
+            }; HI.available() >= 4;) {
+            var JI = HI.readBits(4);
+            if (JI === XI.Terminator) return cI;
+            if (JI === XI.ECI) 0 === HI.readBits(1) ? cI.chunks.push({
+              type: AI.ECI,
+              assignmentNumber: HI.readBits(7)
+            }) : 0 === HI.readBits(1) ? cI.chunks.push({
+              type: AI.ECI,
+              assignmentNumber: HI.readBits(14)
+            }) : 0 === HI.readBits(1) ? cI.chunks.push({
+              type: AI.ECI,
+              assignmentNumber: HI.readBits(21)
+            }) : cI.chunks.push({
+              type: AI.ECI,
               assignmentNumber: -1
             });
-            else if (eF === VF.Numeric) {
-              var bF = pF(CF, JF);
-              GF.text += bF.text, (yF = GF.bytes).push.apply(yF, bF.bytes), GF.chunks.push({
-                type: EF.Numeric,
-                text: bF.text
+            else if (JI === XI.Numeric) {
+              var BI = SI(HI, vI);
+              cI.text += BI.text, (eI = cI.bytes).push.apply(eI, BI.bytes), cI.chunks.push({
+                type: AI.Numeric,
+                text: BI.text
               })
-            } else if (eF === VF.Alphanumeric) {
-              var vF = HF(CF, JF);
-              GF.text += vF.text, (ZF = GF.bytes).push.apply(ZF, vF.bytes), GF.chunks.push({
-                type: EF.Alphanumeric,
-                text: vF.text
+            } else if (JI === XI.Alphanumeric) {
+              var hI = GI(HI, vI);
+              cI.text += hI.text, (KI = cI.bytes).push.apply(KI, hI.bytes), cI.chunks.push({
+                type: AI.Alphanumeric,
+                text: hI.text
               })
-            } else if (eF === VF.Byte) {
-              var QF = NF(CF, JF);
-              GF.text += QF.text, (uF = GF.bytes).push.apply(uF, QF.bytes), GF.chunks.push({
-                type: EF.Byte,
-                bytes: QF.bytes,
-                text: QF.text
+            } else if (JI === XI.Byte) {
+              var pI = uI(HI, vI);
+              cI.text += pI.text, (fI = cI.bytes).push.apply(fI, pI.bytes), cI.chunks.push({
+                type: AI.Byte,
+                bytes: pI.bytes,
+                text: pI.text
               })
-            } else if (eF === VF.Kanji) {
-              var MF = rF(CF, JF);
-              GF.text += MF.text, (AF = GF.bytes).push.apply(AF, MF.bytes), GF.chunks.push({
-                type: EF.Kanji,
-                bytes: MF.bytes,
-                text: MF.text
+            } else if (JI === XI.Kanji) {
+              var zI = yI(HI, vI);
+              cI.text += zI.text, (TI = cI.bytes).push.apply(TI, zI.bytes), cI.chunks.push({
+                type: AI.Kanji,
+                bytes: zI.bytes,
+                text: zI.text
               })
             }
           }
-          if (0 === CF.available() || 0 === CF.readBits(CF.available())) return GF
+          if (0 === HI.available() || 0 === HI.readBits(HI.available())) return cI
         }
-      }, function(FF, LF, yF) {
-        Object.defineProperty(LF, "__esModule", {
+      }, function(II, LI, eI) {
+        Object.defineProperty(LI, "__esModule", {
           value: !0
         });
-        var EF = function() {
-          function FF(FF) {
-            this.byteOffset = 0, this.bitOffset = 0, this.bytes = FF
+        var AI = function() {
+          function II(II) {
+            this.byteOffset = 0, this.bitOffset = 0, this.bytes = II
           }
-          return FF.prototype.readBits = function(FF) {
-            if (FF < 1 || FF > 32 || FF > this.available()) throw new Error("Cannot read " + FF.toString() + " bits");
-            var LF = 0;
+          return II.prototype.readBits = function(II) {
+            if (II < 1 || II > 32 || II > this.available()) throw new Error("Cannot read " + II.toString() + " bits");
+            var LI = 0;
             if (this.bitOffset > 0) {
-              var yF = 8 - this.bitOffset,
-                EF = FF < yF ? FF : yF,
-                VF = 255 >> 8 - EF << (UF = yF - EF);
-              LF = (this.bytes[this.byteOffset] & VF) >> UF, FF -= EF, this.bitOffset += EF, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
+              var eI = 8 - this.bitOffset,
+                AI = II < eI ? II : eI,
+                XI = 255 >> 8 - AI << (aI = eI - AI);
+              LI = (this.bytes[this.byteOffset] & XI) >> aI, II -= AI, this.bitOffset += AI, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
             }
-            if (FF > 0) {
-              for (; FF >= 8;) LF = LF << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, FF -= 8;
-              var UF;
-              if (FF > 0) VF = 255 >> (UF = 8 - FF) << UF, LF = LF << FF | (this.bytes[this.byteOffset] & VF) >> UF, this.bitOffset += FF
+            if (II > 0) {
+              for (; II >= 8;) LI = LI << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, II -= 8;
+              var aI;
+              if (II > 0) XI = 255 >> (aI = 8 - II) << aI, LI = LI << II | (this.bytes[this.byteOffset] & XI) >> aI, this.bitOffset += II
             }
-            return LF
-          }, FF.prototype.available = function() {
+            return LI
+          }, II.prototype.available = function() {
             return 8 * (this.bytes.length - this.byteOffset) - this.bitOffset
-          }, FF
+          }, II
         }();
-        LF.BitStream = EF
-      }, function(FF, LF, yF) {
-        Object.defineProperty(LF, "__esModule", {
+        LI.BitStream = AI
+      }, function(II, LI, eI) {
+        Object.defineProperty(LI, "__esModule", {
           value: !0
-        }), LF.shiftJISTable = {
+        }), LI.shiftJISTable = {
           32: 32,
           33: 33,
           34: 34,
@@ -7805,66 +7805,66 @@ export const modules = {
           60067: 20956,
           60068: 29081
         }
-      }, function(FF, LF, yF) {
-        Object.defineProperty(LF, "__esModule", {
+      }, function(II, LI, eI) {
+        Object.defineProperty(LI, "__esModule", {
           value: !0
         });
-        var EF = yF(1),
-          VF = yF(2);
-        LF.decode = function(FF, LF) {
-          var yF = new Uint8ClampedArray(FF.length);
-          yF.set(FF);
-          for (var UF = new EF.default(285, 256, 0), ZF = new VF.default(UF, yF), pF = new Uint8ClampedArray(LF), uF = !1, HF = 0; HF < LF; HF++) {
-            var NF = ZF.evaluateAt(UF.exp(HF + UF.generatorBase));
-            pF[pF.length - 1 - HF] = NF, 0 !== NF && (uF = !0)
+        var AI = eI(1),
+          XI = eI(2);
+        LI.decode = function(II, LI) {
+          var eI = new Uint8ClampedArray(II.length);
+          eI.set(II);
+          for (var aI = new AI.default(285, 256, 0), KI = new XI.default(aI, eI), SI = new Uint8ClampedArray(LI), fI = !1, GI = 0; GI < LI; GI++) {
+            var uI = KI.evaluateAt(aI.exp(GI + aI.generatorBase));
+            SI[SI.length - 1 - GI] = uI, 0 !== uI && (fI = !0)
           }
-          if (!uF) return yF;
-          var rF = new VF.default(UF, pF),
-            AF = function(FF, LF, yF, EF) {
-              var VF;
-              LF.degree() < yF.degree() && (LF = (VF = [yF, LF])[0], yF = VF[1]);
-              for (var UF = LF, ZF = yF, pF = FF.zero, uF = FF.one; ZF.degree() >= EF / 2;) {
-                var HF = UF,
-                  NF = pF;
-                if (pF = uF, (UF = ZF).isZero()) return null;
-                ZF = HF;
-                for (var rF = FF.zero, AF = UF.getCoefficient(UF.degree()), CF = FF.inverse(AF); ZF.degree() >= UF.degree() && !ZF.isZero();) {
-                  var JF = ZF.degree() - UF.degree(),
-                    GF = FF.multiply(ZF.getCoefficient(ZF.degree()), CF);
-                  rF = rF.addOrSubtract(FF.buildMonomial(JF, GF)), ZF = ZF.addOrSubtract(UF.multiplyByMonomial(JF, GF))
+          if (!fI) return eI;
+          var yI = new XI.default(aI, SI),
+            TI = function(II, LI, eI, AI) {
+              var XI;
+              LI.degree() < eI.degree() && (LI = (XI = [eI, LI])[0], eI = XI[1]);
+              for (var aI = LI, KI = eI, SI = II.zero, fI = II.one; KI.degree() >= AI / 2;) {
+                var GI = aI,
+                  uI = SI;
+                if (SI = fI, (aI = KI).isZero()) return null;
+                KI = GI;
+                for (var yI = II.zero, TI = aI.getCoefficient(aI.degree()), HI = II.inverse(TI); KI.degree() >= aI.degree() && !KI.isZero();) {
+                  var vI = KI.degree() - aI.degree(),
+                    cI = II.multiply(KI.getCoefficient(KI.degree()), HI);
+                  yI = yI.addOrSubtract(II.buildMonomial(vI, cI)), KI = KI.addOrSubtract(aI.multiplyByMonomial(vI, cI))
                 }
-                if (uF = rF.multiplyPoly(pF).addOrSubtract(NF), ZF.degree() >= UF.degree()) return null
+                if (fI = yI.multiplyPoly(SI).addOrSubtract(uI), KI.degree() >= aI.degree()) return null
               }
-              var eF = uF.getCoefficient(0);
-              if (0 === eF) return null;
-              var bF = FF.inverse(eF);
-              return [uF.multiply(bF), ZF.multiply(bF)]
-            }(UF, UF.buildMonomial(LF, 1), rF, LF);
-          if (null === AF) return null;
-          var CF = function(FF, LF) {
-            var yF = LF.degree();
-            if (1 === yF) return [LF.getCoefficient(1)];
-            for (var EF = new Array(yF), VF = 0, UF = 1; UF < FF.size && VF < yF; UF++) 0 === LF.evaluateAt(UF) && (EF[VF] = FF.inverse(UF), VF++);
-            return VF !== yF ? null : EF
-          }(UF, AF[0]);
-          if (null == CF) return null;
-          for (var JF = function(FF, LF, yF) {
-              for (var VF = yF.length, UF = new Array(VF), ZF = 0; ZF < VF; ZF++) {
-                for (var pF = FF.inverse(yF[ZF]), uF = 1, HF = 0; HF < VF; HF++) ZF !== HF && (uF = FF.multiply(uF, EF.addOrSubtractGF(1, FF.multiply(yF[HF], pF))));
-                UF[ZF] = FF.multiply(LF.evaluateAt(pF), FF.inverse(uF)), 0 !== FF.generatorBase && (UF[ZF] = FF.multiply(UF[ZF], pF))
+              var JI = fI.getCoefficient(0);
+              if (0 === JI) return null;
+              var BI = II.inverse(JI);
+              return [fI.multiply(BI), KI.multiply(BI)]
+            }(aI, aI.buildMonomial(LI, 1), yI, LI);
+          if (null === TI) return null;
+          var HI = function(II, LI) {
+            var eI = LI.degree();
+            if (1 === eI) return [LI.getCoefficient(1)];
+            for (var AI = new Array(eI), XI = 0, aI = 1; aI < II.size && XI < eI; aI++) 0 === LI.evaluateAt(aI) && (AI[XI] = II.inverse(aI), XI++);
+            return XI !== eI ? null : AI
+          }(aI, TI[0]);
+          if (null == HI) return null;
+          for (var vI = function(II, LI, eI) {
+              for (var XI = eI.length, aI = new Array(XI), KI = 0; KI < XI; KI++) {
+                for (var SI = II.inverse(eI[KI]), fI = 1, GI = 0; GI < XI; GI++) KI !== GI && (fI = II.multiply(fI, AI.addOrSubtractGF(1, II.multiply(eI[GI], SI))));
+                aI[KI] = II.multiply(LI.evaluateAt(SI), II.inverse(fI)), 0 !== II.generatorBase && (aI[KI] = II.multiply(aI[KI], SI))
               }
-              return UF
-            }(UF, AF[1], CF), GF = 0; GF < CF.length; GF++) {
-            var eF = yF.length - 1 - UF.log(CF[GF]);
-            if (eF < 0) return null;
-            yF[eF] = EF.addOrSubtractGF(yF[eF], JF[GF])
+              return aI
+            }(aI, TI[1], HI), cI = 0; cI < HI.length; cI++) {
+            var JI = eI.length - 1 - aI.log(HI[cI]);
+            if (JI < 0) return null;
+            eI[JI] = AI.addOrSubtractGF(eI[JI], vI[cI])
           }
-          return yF
+          return eI
         }
-      }, function(FF, LF, yF) {
-        Object.defineProperty(LF, "__esModule", {
+      }, function(II, LI, eI) {
+        Object.defineProperty(LI, "__esModule", {
           value: !0
-        }), LF.VERSIONS = [{
+        }), LI.VERSIONS = [{
           infoBits: null,
           versionNumber: 1,
           alignmentPatternCenters: [],
@@ -9409,421 +9409,421 @@ export const modules = {
             }]
           }]
         }]
-      }, function(FF, LF, yF) {
-        Object.defineProperty(LF, "__esModule", {
+      }, function(II, LI, eI) {
+        Object.defineProperty(LI, "__esModule", {
           value: !0
         });
-        var EF = yF(0);
+        var AI = eI(0);
 
-        function VF(FF, LF, yF, EF) {
-          var VF = FF.x - LF.x + yF.x - EF.x,
-            UF = FF.y - LF.y + yF.y - EF.y;
-          if (0 === VF && 0 === UF) return {
-            a11: LF.x - FF.x,
-            a12: LF.y - FF.y,
+        function XI(II, LI, eI, AI) {
+          var XI = II.x - LI.x + eI.x - AI.x,
+            aI = II.y - LI.y + eI.y - AI.y;
+          if (0 === XI && 0 === aI) return {
+            a11: LI.x - II.x,
+            a12: LI.y - II.y,
             a13: 0,
-            a21: yF.x - LF.x,
-            a22: yF.y - LF.y,
+            a21: eI.x - LI.x,
+            a22: eI.y - LI.y,
             a23: 0,
-            a31: FF.x,
-            a32: FF.y,
+            a31: II.x,
+            a32: II.y,
             a33: 1
           };
-          var ZF = LF.x - yF.x,
-            pF = EF.x - yF.x,
-            uF = LF.y - yF.y,
-            HF = EF.y - yF.y,
-            NF = ZF * HF - pF * uF,
-            rF = (VF * HF - pF * UF) / NF,
-            AF = (ZF * UF - VF * uF) / NF;
+          var KI = LI.x - eI.x,
+            SI = AI.x - eI.x,
+            fI = LI.y - eI.y,
+            GI = AI.y - eI.y,
+            uI = KI * GI - SI * fI,
+            yI = (XI * GI - SI * aI) / uI,
+            TI = (KI * aI - XI * fI) / uI;
           return {
-            a11: LF.x - FF.x + rF * LF.x,
-            a12: LF.y - FF.y + rF * LF.y,
-            a13: rF,
-            a21: EF.x - FF.x + AF * EF.x,
-            a22: EF.y - FF.y + AF * EF.y,
-            a23: AF,
-            a31: FF.x,
-            a32: FF.y,
+            a11: LI.x - II.x + yI * LI.x,
+            a12: LI.y - II.y + yI * LI.y,
+            a13: yI,
+            a21: AI.x - II.x + TI * AI.x,
+            a22: AI.y - II.y + TI * AI.y,
+            a23: TI,
+            a31: II.x,
+            a32: II.y,
             a33: 1
           }
         }
-        LF.extract = function(FF, LF) {
-          for (var yF, UF, ZF = function(FF, LF, yF, EF) {
-              var UF = VF(FF, LF, yF, EF);
+        LI.extract = function(II, LI) {
+          for (var eI, aI, KI = function(II, LI, eI, AI) {
+              var aI = XI(II, LI, eI, AI);
               return {
-                a11: UF.a22 * UF.a33 - UF.a23 * UF.a32,
-                a12: UF.a13 * UF.a32 - UF.a12 * UF.a33,
-                a13: UF.a12 * UF.a23 - UF.a13 * UF.a22,
-                a21: UF.a23 * UF.a31 - UF.a21 * UF.a33,
-                a22: UF.a11 * UF.a33 - UF.a13 * UF.a31,
-                a23: UF.a13 * UF.a21 - UF.a11 * UF.a23,
-                a31: UF.a21 * UF.a32 - UF.a22 * UF.a31,
-                a32: UF.a12 * UF.a31 - UF.a11 * UF.a32,
-                a33: UF.a11 * UF.a22 - UF.a12 * UF.a21
+                a11: aI.a22 * aI.a33 - aI.a23 * aI.a32,
+                a12: aI.a13 * aI.a32 - aI.a12 * aI.a33,
+                a13: aI.a12 * aI.a23 - aI.a13 * aI.a22,
+                a21: aI.a23 * aI.a31 - aI.a21 * aI.a33,
+                a22: aI.a11 * aI.a33 - aI.a13 * aI.a31,
+                a23: aI.a13 * aI.a21 - aI.a11 * aI.a23,
+                a31: aI.a21 * aI.a32 - aI.a22 * aI.a31,
+                a32: aI.a12 * aI.a31 - aI.a11 * aI.a32,
+                a33: aI.a11 * aI.a22 - aI.a12 * aI.a21
               }
             }({
               x: 3.5,
               y: 3.5
             }, {
-              x: LF.dimension - 3.5,
+              x: LI.dimension - 3.5,
               y: 3.5
             }, {
-              x: LF.dimension - 6.5,
-              y: LF.dimension - 6.5
+              x: LI.dimension - 6.5,
+              y: LI.dimension - 6.5
             }, {
               x: 3.5,
-              y: LF.dimension - 3.5
-            }), pF = VF(LF.topLeft, LF.topRight, LF.alignmentPattern, LF.bottomLeft), uF = (UF = ZF, {
-              a11: (yF = pF).a11 * UF.a11 + yF.a21 * UF.a12 + yF.a31 * UF.a13,
-              a12: yF.a12 * UF.a11 + yF.a22 * UF.a12 + yF.a32 * UF.a13,
-              a13: yF.a13 * UF.a11 + yF.a23 * UF.a12 + yF.a33 * UF.a13,
-              a21: yF.a11 * UF.a21 + yF.a21 * UF.a22 + yF.a31 * UF.a23,
-              a22: yF.a12 * UF.a21 + yF.a22 * UF.a22 + yF.a32 * UF.a23,
-              a23: yF.a13 * UF.a21 + yF.a23 * UF.a22 + yF.a33 * UF.a23,
-              a31: yF.a11 * UF.a31 + yF.a21 * UF.a32 + yF.a31 * UF.a33,
-              a32: yF.a12 * UF.a31 + yF.a22 * UF.a32 + yF.a32 * UF.a33,
-              a33: yF.a13 * UF.a31 + yF.a23 * UF.a32 + yF.a33 * UF.a33
-            }), HF = EF.BitMatrix.createEmpty(LF.dimension, LF.dimension), NF = function(FF, LF) {
-              var yF = uF.a13 * FF + uF.a23 * LF + uF.a33;
+              y: LI.dimension - 3.5
+            }), SI = XI(LI.topLeft, LI.topRight, LI.alignmentPattern, LI.bottomLeft), fI = (aI = KI, {
+              a11: (eI = SI).a11 * aI.a11 + eI.a21 * aI.a12 + eI.a31 * aI.a13,
+              a12: eI.a12 * aI.a11 + eI.a22 * aI.a12 + eI.a32 * aI.a13,
+              a13: eI.a13 * aI.a11 + eI.a23 * aI.a12 + eI.a33 * aI.a13,
+              a21: eI.a11 * aI.a21 + eI.a21 * aI.a22 + eI.a31 * aI.a23,
+              a22: eI.a12 * aI.a21 + eI.a22 * aI.a22 + eI.a32 * aI.a23,
+              a23: eI.a13 * aI.a21 + eI.a23 * aI.a22 + eI.a33 * aI.a23,
+              a31: eI.a11 * aI.a31 + eI.a21 * aI.a32 + eI.a31 * aI.a33,
+              a32: eI.a12 * aI.a31 + eI.a22 * aI.a32 + eI.a32 * aI.a33,
+              a33: eI.a13 * aI.a31 + eI.a23 * aI.a32 + eI.a33 * aI.a33
+            }), GI = AI.BitMatrix.createEmpty(LI.dimension, LI.dimension), uI = function(II, LI) {
+              var eI = fI.a13 * II + fI.a23 * LI + fI.a33;
               return {
-                x: (uF.a11 * FF + uF.a21 * LF + uF.a31) / yF,
-                y: (uF.a12 * FF + uF.a22 * LF + uF.a32) / yF
+                x: (fI.a11 * II + fI.a21 * LI + fI.a31) / eI,
+                y: (fI.a12 * II + fI.a22 * LI + fI.a32) / eI
               }
-            }, rF = 0; rF < LF.dimension; rF++)
-            for (var AF = 0; AF < LF.dimension; AF++) {
-              var CF = NF(AF + .5, rF + .5);
-              HF.set(AF, rF, FF.get(Math.floor(CF.x), Math.floor(CF.y)))
+            }, yI = 0; yI < LI.dimension; yI++)
+            for (var TI = 0; TI < LI.dimension; TI++) {
+              var HI = uI(TI + .5, yI + .5);
+              GI.set(TI, yI, II.get(Math.floor(HI.x), Math.floor(HI.y)))
             }
           return {
-            matrix: HF,
-            mappingFunction: NF
+            matrix: GI,
+            mappingFunction: uI
           }
         }
-      }, function(FF, LF, yF) {
-        Object.defineProperty(LF, "__esModule", {
+      }, function(II, LI, eI) {
+        Object.defineProperty(LI, "__esModule", {
           value: !0
         });
-        var EF = function(FF, LF) {
-          return Math.sqrt(Math.pow(LF.x - FF.x, 2) + Math.pow(LF.y - FF.y, 2))
+        var AI = function(II, LI) {
+          return Math.sqrt(Math.pow(LI.x - II.x, 2) + Math.pow(LI.y - II.y, 2))
         };
 
-        function VF(FF) {
-          return FF.reduce((function(FF, LF) {
-            return FF + LF
+        function XI(II) {
+          return II.reduce((function(II, LI) {
+            return II + LI
           }))
         }
 
-        function UF(FF, LF, yF, VF) {
-          var UF, ZF, pF, uF, HF = [{
-              x: Math.floor(FF.x),
-              y: Math.floor(FF.y)
+        function aI(II, LI, eI, XI) {
+          var aI, KI, SI, fI, GI = [{
+              x: Math.floor(II.x),
+              y: Math.floor(II.y)
             }],
-            NF = Math.abs(LF.y - FF.y) > Math.abs(LF.x - FF.x);
-          NF ? (UF = Math.floor(FF.y), ZF = Math.floor(FF.x), pF = Math.floor(LF.y), uF = Math.floor(LF.x)) : (UF = Math.floor(FF.x), ZF = Math.floor(FF.y), pF = Math.floor(LF.x), uF = Math.floor(LF.y));
-          for (var rF = Math.abs(pF - UF), AF = Math.abs(uF - ZF), CF = Math.floor(-rF / 2), JF = UF < pF ? 1 : -1, GF = ZF < uF ? 1 : -1, eF = !0, bF = UF, vF = ZF; bF !== pF + JF; bF += JF) {
-            var QF = NF ? vF : bF,
-              MF = NF ? bF : vF;
-            if (yF.get(QF, MF) !== eF && (eF = !eF, HF.push({
-                x: QF,
-                y: MF
-              }), HF.length === VF + 1)) break;
-            if ((CF += AF) > 0) {
-              if (vF === uF) break;
-              vF += GF, CF -= rF
+            uI = Math.abs(LI.y - II.y) > Math.abs(LI.x - II.x);
+          uI ? (aI = Math.floor(II.y), KI = Math.floor(II.x), SI = Math.floor(LI.y), fI = Math.floor(LI.x)) : (aI = Math.floor(II.x), KI = Math.floor(II.y), SI = Math.floor(LI.x), fI = Math.floor(LI.y));
+          for (var yI = Math.abs(SI - aI), TI = Math.abs(fI - KI), HI = Math.floor(-yI / 2), vI = aI < SI ? 1 : -1, cI = KI < fI ? 1 : -1, JI = !0, BI = aI, hI = KI; BI !== SI + vI; BI += vI) {
+            var pI = uI ? hI : BI,
+              zI = uI ? BI : hI;
+            if (eI.get(pI, zI) !== JI && (JI = !JI, GI.push({
+                x: pI,
+                y: zI
+              }), GI.length === XI + 1)) break;
+            if ((HI += TI) > 0) {
+              if (hI === fI) break;
+              hI += cI, HI -= yI
             }
           }
-          for (var wF = [], aF = 0; aF < VF; aF++) HF[aF] && HF[aF + 1] ? wF.push(EF(HF[aF], HF[aF + 1])) : wF.push(0);
-          return wF
+          for (var dI = [], CI = 0; CI < XI; CI++) GI[CI] && GI[CI + 1] ? dI.push(AI(GI[CI], GI[CI + 1])) : dI.push(0);
+          return dI
         }
 
-        function ZF(FF, LF, yF, EF) {
-          var VF, ZF = LF.y - FF.y,
-            pF = LF.x - FF.x,
-            uF = UF(FF, LF, yF, Math.ceil(EF / 2)),
-            HF = UF(FF, {
-              x: FF.x - pF,
-              y: FF.y - ZF
-            }, yF, Math.ceil(EF / 2)),
-            NF = uF.shift() + HF.shift() - 1;
-          return (VF = HF.concat(NF)).concat.apply(VF, uF)
+        function KI(II, LI, eI, AI) {
+          var XI, KI = LI.y - II.y,
+            SI = LI.x - II.x,
+            fI = aI(II, LI, eI, Math.ceil(AI / 2)),
+            GI = aI(II, {
+              x: II.x - SI,
+              y: II.y - KI
+            }, eI, Math.ceil(AI / 2)),
+            uI = fI.shift() + GI.shift() - 1;
+          return (XI = GI.concat(uI)).concat.apply(XI, fI)
         }
 
-        function pF(FF, LF) {
-          var yF = VF(FF) / VF(LF),
-            EF = 0;
-          return LF.forEach((function(LF, VF) {
-            EF += Math.pow(FF[VF] - LF * yF, 2)
+        function SI(II, LI) {
+          var eI = XI(II) / XI(LI),
+            AI = 0;
+          return LI.forEach((function(LI, XI) {
+            AI += Math.pow(II[XI] - LI * eI, 2)
           })), {
-            averageSize: yF,
-            error: EF
+            averageSize: eI,
+            error: AI
           }
         }
 
-        function uF(FF, LF, yF) {
+        function fI(II, LI, eI) {
           try {
-            var EF = ZF(FF, {
+            var AI = KI(II, {
                 x: -1,
-                y: FF.y
-              }, yF, LF.length),
-              VF = ZF(FF, {
-                x: FF.x,
+                y: II.y
+              }, eI, LI.length),
+              XI = KI(II, {
+                x: II.x,
                 y: -1
-              }, yF, LF.length),
-              UF = ZF(FF, {
-                x: Math.max(0, FF.x - FF.y) - 1,
-                y: Math.max(0, FF.y - FF.x) - 1
-              }, yF, LF.length),
-              uF = ZF(FF, {
-                x: Math.min(yF.width, FF.x + FF.y) + 1,
-                y: Math.min(yF.height, FF.y + FF.x) + 1
-              }, yF, LF.length),
-              HF = pF(EF, LF),
-              NF = pF(VF, LF),
-              rF = pF(UF, LF),
-              AF = pF(uF, LF),
-              CF = Math.sqrt(HF.error * HF.error + NF.error * NF.error + rF.error * rF.error + AF.error * AF.error),
-              JF = (HF.averageSize + NF.averageSize + rF.averageSize + AF.averageSize) / 4;
-            return CF + (Math.pow(HF.averageSize - JF, 2) + Math.pow(NF.averageSize - JF, 2) + Math.pow(rF.averageSize - JF, 2) + Math.pow(AF.averageSize - JF, 2)) / JF
-          } catch (GF) {
+              }, eI, LI.length),
+              aI = KI(II, {
+                x: Math.max(0, II.x - II.y) - 1,
+                y: Math.max(0, II.y - II.x) - 1
+              }, eI, LI.length),
+              fI = KI(II, {
+                x: Math.min(eI.width, II.x + II.y) + 1,
+                y: Math.min(eI.height, II.y + II.x) + 1
+              }, eI, LI.length),
+              GI = SI(AI, LI),
+              uI = SI(XI, LI),
+              yI = SI(aI, LI),
+              TI = SI(fI, LI),
+              HI = Math.sqrt(GI.error * GI.error + uI.error * uI.error + yI.error * yI.error + TI.error * TI.error),
+              vI = (GI.averageSize + uI.averageSize + yI.averageSize + TI.averageSize) / 4;
+            return HI + (Math.pow(GI.averageSize - vI, 2) + Math.pow(uI.averageSize - vI, 2) + Math.pow(yI.averageSize - vI, 2) + Math.pow(TI.averageSize - vI, 2)) / vI
+          } catch (cI) {
             return 1 / 0
           }
         }
 
-        function HF(FF, LF) {
-          for (var yF = Math.round(LF.x); FF.get(yF, Math.round(LF.y));) yF--;
-          for (var EF = Math.round(LF.x); FF.get(EF, Math.round(LF.y));) EF++;
-          for (var VF = (yF + EF) / 2, UF = Math.round(LF.y); FF.get(Math.round(VF), UF);) UF--;
-          for (var ZF = Math.round(LF.y); FF.get(Math.round(VF), ZF);) ZF++;
+        function GI(II, LI) {
+          for (var eI = Math.round(LI.x); II.get(eI, Math.round(LI.y));) eI--;
+          for (var AI = Math.round(LI.x); II.get(AI, Math.round(LI.y));) AI++;
+          for (var XI = (eI + AI) / 2, aI = Math.round(LI.y); II.get(Math.round(XI), aI);) aI--;
+          for (var KI = Math.round(LI.y); II.get(Math.round(XI), KI);) KI++;
           return {
-            x: VF,
-            y: (UF + ZF) / 2
+            x: XI,
+            y: (aI + KI) / 2
           }
         }
 
-        function NF(FF, LF, yF, UF, pF) {
-          var HF, NF, rF;
+        function uI(II, LI, eI, aI, SI) {
+          var GI, uI, yI;
           try {
-            HF = function(FF, LF, yF, UF) {
-              var pF = (VF(ZF(FF, yF, UF, 5)) / 7 + VF(ZF(FF, LF, UF, 5)) / 7 + VF(ZF(yF, FF, UF, 5)) / 7 + VF(ZF(LF, FF, UF, 5)) / 7) / 4;
-              if (pF < 1) throw new Error("Invalid module size");
-              var uF = Math.round(EF(FF, LF) / pF),
-                HF = Math.round(EF(FF, yF) / pF),
-                NF = Math.floor((uF + HF) / 2) + 7;
-              switch (NF % 4) {
+            GI = function(II, LI, eI, aI) {
+              var SI = (XI(KI(II, eI, aI, 5)) / 7 + XI(KI(II, LI, aI, 5)) / 7 + XI(KI(eI, II, aI, 5)) / 7 + XI(KI(LI, II, aI, 5)) / 7) / 4;
+              if (SI < 1) throw new Error("Invalid module size");
+              var fI = Math.round(AI(II, LI) / SI),
+                GI = Math.round(AI(II, eI) / SI),
+                uI = Math.floor((fI + GI) / 2) + 7;
+              switch (uI % 4) {
                 case 0:
-                  NF++;
+                  uI++;
                   break;
                 case 2:
-                  NF--
+                  uI--
               }
               return {
-                dimension: NF,
-                moduleSize: pF
+                dimension: uI,
+                moduleSize: SI
               }
-            }(UF, yF, pF, FF), NF = HF.dimension, rF = HF.moduleSize
-          } catch (vF) {
+            }(aI, eI, SI, II), uI = GI.dimension, yI = GI.moduleSize
+          } catch (hI) {
             return null
           }
-          var AF = yF.x - UF.x + pF.x,
-            CF = yF.y - UF.y + pF.y,
-            JF = (EF(UF, pF) + EF(UF, yF)) / 2 / rF,
-            GF = 1 - 3 / JF,
-            eF = {
-              x: UF.x + GF * (AF - UF.x),
-              y: UF.y + GF * (CF - UF.y)
+          var TI = eI.x - aI.x + SI.x,
+            HI = eI.y - aI.y + SI.y,
+            vI = (AI(aI, SI) + AI(aI, eI)) / 2 / yI,
+            cI = 1 - 3 / vI,
+            JI = {
+              x: aI.x + cI * (TI - aI.x),
+              y: aI.y + cI * (HI - aI.y)
             },
-            bF = LF.map((function(LF) {
-              var yF = (LF.top.startX + LF.top.endX + LF.bottom.startX + LF.bottom.endX) / 4,
-                UF = (LF.top.y + LF.bottom.y + 1) / 2;
-              if (FF.get(Math.floor(yF), Math.floor(UF))) {
-                var ZF = [LF.top.endX - LF.top.startX, LF.bottom.endX - LF.bottom.startX, LF.bottom.y - LF.top.y + 1];
-                return VF(ZF), {
-                  x: yF,
-                  y: UF,
-                  score: uF({
-                    x: Math.floor(yF),
-                    y: Math.floor(UF)
-                  }, [1, 1, 1], FF) + EF({
-                    x: yF,
-                    y: UF
-                  }, eF)
+            BI = LI.map((function(LI) {
+              var eI = (LI.top.startX + LI.top.endX + LI.bottom.startX + LI.bottom.endX) / 4,
+                aI = (LI.top.y + LI.bottom.y + 1) / 2;
+              if (II.get(Math.floor(eI), Math.floor(aI))) {
+                var KI = [LI.top.endX - LI.top.startX, LI.bottom.endX - LI.bottom.startX, LI.bottom.y - LI.top.y + 1];
+                return XI(KI), {
+                  x: eI,
+                  y: aI,
+                  score: fI({
+                    x: Math.floor(eI),
+                    y: Math.floor(aI)
+                  }, [1, 1, 1], II) + AI({
+                    x: eI,
+                    y: aI
+                  }, JI)
                 }
               }
-            })).filter((function(FF) {
-              return !!FF
-            })).sort((function(FF, LF) {
-              return FF.score - LF.score
+            })).filter((function(II) {
+              return !!II
+            })).sort((function(II, LI) {
+              return II.score - LI.score
             }));
           return {
-            alignmentPattern: JF >= 15 && bF.length ? bF[0] : eF,
-            dimension: NF
+            alignmentPattern: vI >= 15 && BI.length ? BI[0] : JI,
+            dimension: uI
           }
         }
-        LF.locate = function(FF) {
-          for (var LF = [], yF = [], UF = [], ZF = [], pF = function(EF) {
-              for (var pF = 0, uF = !1, HF = [0, 0, 0, 0, 0], NF = function(LF) {
-                  var UF = FF.get(LF, EF);
-                  if (UF === uF) pF++;
+        LI.locate = function(II) {
+          for (var LI = [], eI = [], aI = [], KI = [], SI = function(AI) {
+              for (var SI = 0, fI = !1, GI = [0, 0, 0, 0, 0], uI = function(LI) {
+                  var aI = II.get(LI, AI);
+                  if (aI === fI) SI++;
                   else {
-                    HF = [HF[1], HF[2], HF[3], HF[4], pF], pF = 1, uF = UF;
-                    var NF = VF(HF) / 7,
-                      rF = Math.abs(HF[0] - NF) < NF && Math.abs(HF[1] - NF) < NF && Math.abs(HF[2] - 3 * NF) < 3 * NF && Math.abs(HF[3] - NF) < NF && Math.abs(HF[4] - NF) < NF && !UF,
-                      AF = VF(HF.slice(-3)) / 3,
-                      CF = Math.abs(HF[2] - AF) < AF && Math.abs(HF[3] - AF) < AF && Math.abs(HF[4] - AF) < AF && UF;
-                    if (rF) {
-                      var JF = LF - HF[3] - HF[4],
-                        GF = JF - HF[2],
-                        eF = {
-                          startX: GF,
-                          endX: JF,
-                          y: EF
+                    GI = [GI[1], GI[2], GI[3], GI[4], SI], SI = 1, fI = aI;
+                    var uI = XI(GI) / 7,
+                      yI = Math.abs(GI[0] - uI) < uI && Math.abs(GI[1] - uI) < uI && Math.abs(GI[2] - 3 * uI) < 3 * uI && Math.abs(GI[3] - uI) < uI && Math.abs(GI[4] - uI) < uI && !aI,
+                      TI = XI(GI.slice(-3)) / 3,
+                      HI = Math.abs(GI[2] - TI) < TI && Math.abs(GI[3] - TI) < TI && Math.abs(GI[4] - TI) < TI && aI;
+                    if (yI) {
+                      var vI = LI - GI[3] - GI[4],
+                        cI = vI - GI[2],
+                        JI = {
+                          startX: cI,
+                          endX: vI,
+                          y: AI
                         };
-                      (bF = yF.filter((function(FF) {
-                        return GF >= FF.bottom.startX && GF <= FF.bottom.endX || JF >= FF.bottom.startX && GF <= FF.bottom.endX || GF <= FF.bottom.startX && JF >= FF.bottom.endX && HF[2] / (FF.bottom.endX - FF.bottom.startX) < 1.5 && HF[2] / (FF.bottom.endX - FF.bottom.startX) > .5
-                      }))).length > 0 ? bF[0].bottom = eF : yF.push({
-                        top: eF,
-                        bottom: eF
+                      (BI = eI.filter((function(II) {
+                        return cI >= II.bottom.startX && cI <= II.bottom.endX || vI >= II.bottom.startX && cI <= II.bottom.endX || cI <= II.bottom.startX && vI >= II.bottom.endX && GI[2] / (II.bottom.endX - II.bottom.startX) < 1.5 && GI[2] / (II.bottom.endX - II.bottom.startX) > .5
+                      }))).length > 0 ? BI[0].bottom = JI : eI.push({
+                        top: JI,
+                        bottom: JI
                       })
                     }
-                    if (CF) {
-                      var bF, vF = LF - HF[4],
-                        QF = vF - HF[3];
-                      eF = {
-                        startX: QF,
-                        y: EF,
-                        endX: vF
-                      }, (bF = ZF.filter((function(FF) {
-                        return QF >= FF.bottom.startX && QF <= FF.bottom.endX || vF >= FF.bottom.startX && QF <= FF.bottom.endX || QF <= FF.bottom.startX && vF >= FF.bottom.endX && HF[2] / (FF.bottom.endX - FF.bottom.startX) < 1.5 && HF[2] / (FF.bottom.endX - FF.bottom.startX) > .5
-                      }))).length > 0 ? bF[0].bottom = eF : ZF.push({
-                        top: eF,
-                        bottom: eF
+                    if (HI) {
+                      var BI, hI = LI - GI[4],
+                        pI = hI - GI[3];
+                      JI = {
+                        startX: pI,
+                        y: AI,
+                        endX: hI
+                      }, (BI = KI.filter((function(II) {
+                        return pI >= II.bottom.startX && pI <= II.bottom.endX || hI >= II.bottom.startX && pI <= II.bottom.endX || pI <= II.bottom.startX && hI >= II.bottom.endX && GI[2] / (II.bottom.endX - II.bottom.startX) < 1.5 && GI[2] / (II.bottom.endX - II.bottom.startX) > .5
+                      }))).length > 0 ? BI[0].bottom = JI : KI.push({
+                        top: JI,
+                        bottom: JI
                       })
                     }
                   }
-                }, rF = -1; rF <= FF.width; rF++) NF(rF);
-              LF.push.apply(LF, yF.filter((function(FF) {
-                return FF.bottom.y !== EF && FF.bottom.y - FF.top.y >= 2
-              }))), yF = yF.filter((function(FF) {
-                return FF.bottom.y === EF
-              })), UF.push.apply(UF, ZF.filter((function(FF) {
-                return FF.bottom.y !== EF
-              }))), ZF = ZF.filter((function(FF) {
-                return FF.bottom.y === EF
+                }, yI = -1; yI <= II.width; yI++) uI(yI);
+              LI.push.apply(LI, eI.filter((function(II) {
+                return II.bottom.y !== AI && II.bottom.y - II.top.y >= 2
+              }))), eI = eI.filter((function(II) {
+                return II.bottom.y === AI
+              })), aI.push.apply(aI, KI.filter((function(II) {
+                return II.bottom.y !== AI
+              }))), KI = KI.filter((function(II) {
+                return II.bottom.y === AI
               }))
-            }, rF = 0; rF <= FF.height; rF++) pF(rF);
-          LF.push.apply(LF, yF.filter((function(FF) {
-            return FF.bottom.y - FF.top.y >= 2
-          }))), UF.push.apply(UF, ZF);
-          var AF = LF.filter((function(FF) {
-            return FF.bottom.y - FF.top.y >= 2
-          })).map((function(LF) {
-            var yF = (LF.top.startX + LF.top.endX + LF.bottom.startX + LF.bottom.endX) / 4,
-              EF = (LF.top.y + LF.bottom.y + 1) / 2;
-            if (FF.get(Math.round(yF), Math.round(EF))) {
-              var UF = [LF.top.endX - LF.top.startX, LF.bottom.endX - LF.bottom.startX, LF.bottom.y - LF.top.y + 1],
-                ZF = VF(UF) / UF.length;
+            }, yI = 0; yI <= II.height; yI++) SI(yI);
+          LI.push.apply(LI, eI.filter((function(II) {
+            return II.bottom.y - II.top.y >= 2
+          }))), aI.push.apply(aI, KI);
+          var TI = LI.filter((function(II) {
+            return II.bottom.y - II.top.y >= 2
+          })).map((function(LI) {
+            var eI = (LI.top.startX + LI.top.endX + LI.bottom.startX + LI.bottom.endX) / 4,
+              AI = (LI.top.y + LI.bottom.y + 1) / 2;
+            if (II.get(Math.round(eI), Math.round(AI))) {
+              var aI = [LI.top.endX - LI.top.startX, LI.bottom.endX - LI.bottom.startX, LI.bottom.y - LI.top.y + 1],
+                KI = XI(aI) / aI.length;
               return {
-                score: uF({
-                  x: Math.round(yF),
-                  y: Math.round(EF)
-                }, [1, 1, 3, 1, 1], FF),
-                x: yF,
-                y: EF,
-                size: ZF
+                score: fI({
+                  x: Math.round(eI),
+                  y: Math.round(AI)
+                }, [1, 1, 3, 1, 1], II),
+                x: eI,
+                y: AI,
+                size: KI
               }
             }
-          })).filter((function(FF) {
-            return !!FF
-          })).sort((function(FF, LF) {
-            return FF.score - LF.score
-          })).map((function(FF, LF, yF) {
-            if (LF > 4) return null;
-            var EF = yF.filter((function(FF, yF) {
-              return LF !== yF
-            })).map((function(LF) {
+          })).filter((function(II) {
+            return !!II
+          })).sort((function(II, LI) {
+            return II.score - LI.score
+          })).map((function(II, LI, eI) {
+            if (LI > 4) return null;
+            var AI = eI.filter((function(II, eI) {
+              return LI !== eI
+            })).map((function(LI) {
               return {
-                x: LF.x,
-                y: LF.y,
-                score: LF.score + Math.pow(LF.size - FF.size, 2) / FF.size,
-                size: LF.size
+                x: LI.x,
+                y: LI.y,
+                score: LI.score + Math.pow(LI.size - II.size, 2) / II.size,
+                size: LI.size
               }
-            })).sort((function(FF, LF) {
-              return FF.score - LF.score
+            })).sort((function(II, LI) {
+              return II.score - LI.score
             }));
-            if (EF.length < 2) return null;
-            var VF = FF.score + EF[0].score + EF[1].score;
+            if (AI.length < 2) return null;
+            var XI = II.score + AI[0].score + AI[1].score;
             return {
-              points: [FF].concat(EF.slice(0, 2)),
-              score: VF
+              points: [II].concat(AI.slice(0, 2)),
+              score: XI
             }
-          })).filter((function(FF) {
-            return !!FF
-          })).sort((function(FF, LF) {
-            return FF.score - LF.score
+          })).filter((function(II) {
+            return !!II
+          })).sort((function(II, LI) {
+            return II.score - LI.score
           }));
-          if (0 === AF.length) return null;
-          var CF = function(FF, LF, yF) {
-              var VF, UF, ZF, pF, uF, HF, NF, rF = EF(FF, LF),
-                AF = EF(LF, yF),
-                CF = EF(FF, yF);
-              return AF >= rF && AF >= CF ? (uF = (VF = [LF, FF, yF])[0], HF = VF[1], NF = VF[2]) : CF >= AF && CF >= rF ? (uF = (UF = [FF, LF, yF])[0], HF = UF[1], NF = UF[2]) : (uF = (ZF = [FF, yF, LF])[0], HF = ZF[1], NF = ZF[2]), (NF.x - HF.x) * (uF.y - HF.y) - (NF.y - HF.y) * (uF.x - HF.x) < 0 && (uF = (pF = [NF, uF])[0], NF = pF[1]), {
-                bottomLeft: uF,
-                topLeft: HF,
-                topRight: NF
+          if (0 === TI.length) return null;
+          var HI = function(II, LI, eI) {
+              var XI, aI, KI, SI, fI, GI, uI, yI = AI(II, LI),
+                TI = AI(LI, eI),
+                HI = AI(II, eI);
+              return TI >= yI && TI >= HI ? (fI = (XI = [LI, II, eI])[0], GI = XI[1], uI = XI[2]) : HI >= TI && HI >= yI ? (fI = (aI = [II, LI, eI])[0], GI = aI[1], uI = aI[2]) : (fI = (KI = [II, eI, LI])[0], GI = KI[1], uI = KI[2]), (uI.x - GI.x) * (fI.y - GI.y) - (uI.y - GI.y) * (fI.x - GI.x) < 0 && (fI = (SI = [uI, fI])[0], uI = SI[1]), {
+                bottomLeft: fI,
+                topLeft: GI,
+                topRight: uI
               }
-            }(AF[0].points[0], AF[0].points[1], AF[0].points[2]),
-            JF = CF.topRight,
-            GF = CF.topLeft,
-            eF = CF.bottomLeft,
-            bF = NF(FF, UF, JF, GF, eF),
-            vF = [];
-          bF && vF.push({
+            }(TI[0].points[0], TI[0].points[1], TI[0].points[2]),
+            vI = HI.topRight,
+            cI = HI.topLeft,
+            JI = HI.bottomLeft,
+            BI = uI(II, aI, vI, cI, JI),
+            hI = [];
+          BI && hI.push({
             alignmentPattern: {
-              x: bF.alignmentPattern.x,
-              y: bF.alignmentPattern.y
+              x: BI.alignmentPattern.x,
+              y: BI.alignmentPattern.y
             },
             bottomLeft: {
-              x: eF.x,
-              y: eF.y
+              x: JI.x,
+              y: JI.y
             },
-            dimension: bF.dimension,
+            dimension: BI.dimension,
             topLeft: {
-              x: GF.x,
-              y: GF.y
+              x: cI.x,
+              y: cI.y
             },
             topRight: {
-              x: JF.x,
-              y: JF.y
+              x: vI.x,
+              y: vI.y
             }
           });
-          var QF = HF(FF, JF),
-            MF = HF(FF, GF),
-            wF = HF(FF, eF),
-            aF = NF(FF, UF, QF, MF, wF);
-          return aF && vF.push({
+          var pI = GI(II, vI),
+            zI = GI(II, cI),
+            dI = GI(II, JI),
+            CI = uI(II, aI, pI, zI, dI);
+          return CI && hI.push({
             alignmentPattern: {
-              x: aF.alignmentPattern.x,
-              y: aF.alignmentPattern.y
+              x: CI.alignmentPattern.x,
+              y: CI.alignmentPattern.y
             },
             bottomLeft: {
-              x: wF.x,
-              y: wF.y
+              x: dI.x,
+              y: dI.y
             },
             topLeft: {
-              x: MF.x,
-              y: MF.y
+              x: zI.x,
+              y: zI.y
             },
             topRight: {
-              x: QF.x,
-              y: QF.y
+              x: pI.x,
+              y: pI.y
             },
-            dimension: aF.dimension
-          }), 0 === vF.length ? null : vF
+            dimension: CI.dimension
+          }), 0 === hI.length ? null : hI
         }
       }]).default
-    }, FF.exports = LF()
+    }, II.exports = LI()
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

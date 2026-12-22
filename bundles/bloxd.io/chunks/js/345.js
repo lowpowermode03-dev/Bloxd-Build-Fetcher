@@ -1,352 +1,352 @@
 export const id = 345;
 export const ids = [345];
 export const modules = {
-  44317: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => VF,
-      g: () => vF,
-      j: () => bF,
-      l: () => eF,
-      m: () => GF,
-      q: () => CF
+  44174: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => XI,
+      d: () => hI,
+      g: () => BI,
+      k: () => JI,
+      l: () => cI,
+      n: () => HI
     });
-    const EF = 4,
-      VF = 1e4;
-    let UF = 0,
-      ZF = 0,
-      pF = 0,
-      uF = 0,
-      HF = 0,
-      NF = 0,
-      rF = !1;
-    const AF = [];
+    const AI = 4,
+      XI = 1e4;
+    let aI = 0,
+      KI = 0,
+      SI = 0,
+      fI = 0,
+      GI = 0,
+      uI = 0,
+      yI = !1;
+    const TI = [];
 
-    function CF(FF) {
-      AF.push(FF), JF()
+    function HI(II) {
+      TI.push(II), vI()
     }
 
-    function JF() {
-      if (!rF) {
-        rF = !0;
+    function vI() {
+      if (!yI) {
+        yI = !0;
         try {
-          for (; NF < EF && AF.length > 0;) {
-            const FF = AF.shift();
-            NF++;
-            let LF = !1;
-            const yF = () => {
-                LF || (LF = !0, clearTimeout(EF), NF--, JF())
+          for (; uI < AI && TI.length > 0;) {
+            const II = TI.shift();
+            uI++;
+            let LI = !1;
+            const eI = () => {
+                LI || (LI = !0, clearTimeout(AI), uI--, vI())
               },
-              EF = setTimeout(yF, VF);
-            FF(yF)
+              AI = setTimeout(eI, XI);
+            II(eI)
           }
         } finally {
-          rF = !1
+          yI = !1
         }
       }
     }
 
-    function GF(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      UF += yF, ZF += yF * FF, pF += yF * LF
+    function cI(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      aI += eI, KI += eI * II, SI += eI * LI
     }
 
-    function eF() {
-      uF++
+    function JI() {
+      fI++
     }
 
-    function bF() {
-      HF++
+    function BI() {
+      GI++
     }
 
-    function vF() {
+    function hI() {
       return {
-        keptImages: UF,
-        keptImageKiB: Math.round(ZF / 1024),
-        keptDecodedKiB: Math.round(pF / 1024),
-        imageRedecodes: uF,
-        imageRedecodeFailures: HF
+        keptImages: aI,
+        keptImageKiB: Math.round(KI / 1024),
+        keptDecodedKiB: Math.round(SI / 1024),
+        imageRedecodes: fI,
+        imageRedecodeFailures: GI
       }
     }
   },
-  44230: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => aF,
-      e: () => AF,
-      g: () => QF,
-      i: () => wF,
-      l: () => MF,
-      o: () => RF
+  44096: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => CI,
+      i: () => TI,
+      l: () => pI,
+      m: () => dI,
+      o: () => zI,
+      r: () => wI
     });
-    var EF = yF(844),
-      VF = yF(15),
-      UF = yF(22),
-      ZF = yF(6028),
-      pF = yF(1609),
-      uF = yF(39197),
-      HF = yF(930),
-      NF = yF(104),
-      rF = yF(838);
+    var AI = eI(876),
+      XI = eI(26),
+      aI = eI(29),
+      KI = eI(5873),
+      SI = eI(1576),
+      fI = eI(39097),
+      GI = eI(954),
+      uI = eI(121),
+      yI = eI(870);
 
-    function AF() {
-      var FF;
-      const LF = (0, ZF.F)(),
-        yF = function(FF, LF) {
+    function TI() {
+      var II;
+      const LI = (0, KI.E)(),
+        eI = function(II, LI) {
           return {
-            sampleCount: FF.antiAliasing ? 4 : 1,
-            n: (0, ZF.w)(FF.pixelScale, LF),
-            pixelated: (0, ZF.s)(FF.pixelSmoothing)
+            sampleCount: II.antiAliasing ? 4 : 1,
+            n: (0, KI.v)(II.pixelScale, LI),
+            pixelated: (0, KI.u)(II.pixelSmoothing)
           }
-        }(VF.b.get("clientEscMenuOptions"), LF);
-      return yF.sampleCount > 1 && (0, uF.d)() && (yF.sampleCount = 1), yF.n = null !== (FF = (0, uF.m)()) && void 0 !== FF ? FF : yF.n, EF.h.includes((0, NF.getSoftwareRenderer)()) && (yF.sampleCount = 1, yF.n = Math.max(yF.n, (0, ZF.w)(rF.l.pixelScale, LF))), yF
+        }(XI.e.get("clientEscMenuOptions"), LI);
+      return eI.sampleCount > 1 && (0, fI.e)() && (eI.sampleCount = 1), eI.n = null !== (II = (0, fI.p)()) && void 0 !== II ? II : eI.n, AI.h.includes((0, uI.getSoftwareRenderer)()) && (eI.sampleCount = 1, eI.n = Math.max(eI.n, (0, KI.v)(yI.t.pixelScale, LI))), eI
     }
-    let CF = null,
-      JF = null;
-    const GF = new Set;
-    let eF = null;
+    let HI = null,
+      vI = null;
+    const cI = new Set;
+    let JI = null;
 
-    function bF() {
-      for (const FF of GF) FF()
+    function BI() {
+      for (const II of cI) II()
     }
 
-    function vF() {
-      if (null === CF) {
-        const FF = document.createElement("div");
-        FF.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", FF.setAttribute("aria-hidden", "true"), document.body.append(FF), JF = FF, CF = new ZF.c(FF, bF)
+    function hI() {
+      if (null === HI) {
+        const II = document.createElement("div");
+        II.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", II.setAttribute("aria-hidden", "true"), document.body.append(II), vI = II, HI = new KI.c(II, BI)
       }
-      return CF
+      return HI
     }
 
-    function QF(FF) {
-      const LF = (0, ZF.k)(),
-        [yF, EF] = vF().size(LF);
-      return (0, ZF.i)(yF, EF, LF, FF.n)
+    function pI(II) {
+      const LI = (0, KI.i)(),
+        [eI, AI] = hI().size(LI);
+      return (0, KI.g)(eI, AI, LI, II.n)
     }
 
-    function MF(FF) {
-      var LF, yF, EF, VF;
-      const UF = (0, ZF.k)(),
-        [uF, HF] = vF().size(UF);
-      if (uF <= 0 || HF <= 0) return null;
-      const NF = (0, ZF.i)(uF, HF, UF, AF().n);
-      return (0, ZF.g)(FF, NF), FF.style.left = `${null!==(LF=null===(yF=eF)||void 0===yF?void 0:yF.rect.left)&&void 0!==LF?LF:0}px`, FF.style.top = `${null!==(EF=null===(VF=eF)||void 0===VF?void 0:VF.rect.top)&&void 0!==EF?EF:0}px`, (0, pF.wb)(FF.style, eF), NF
+    function zI(II) {
+      var LI, eI, AI, XI;
+      const aI = (0, KI.i)(),
+        [fI, GI] = hI().size(aI);
+      if (fI <= 0 || GI <= 0) return null;
+      const uI = (0, KI.g)(fI, GI, aI, TI().n);
+      return (0, KI.d)(II, uI), II.style.left = `${null!==(LI=null===(eI=JI)||void 0===eI?void 0:eI.rect.left)&&void 0!==LI?LI:0}px`, II.style.top = `${null!==(AI=null===(XI=JI)||void 0===XI?void 0:XI.rect.top)&&void 0!==AI?AI:0}px`, (0, SI.wb)(II.style, JI), uI
     }
 
-    function wF(FF) {
-      eF = FF, vF(), (0, pF.nb)(JF.style, FF, ""), bF()
+    function dI(II) {
+      JI = II, hI(), (0, SI.ob)(vI.style, II, ""), BI()
     }
 
-    function aF(FF, LF) {
-      FF.style.imageRendering = (0, ZF.J)(LF.pixelated)
+    function CI(II, LI) {
+      II.style.imageRendering = (0, KI.F)(LI.pixelated)
     }
 
-    function RF(FF, LF) {
-      const yF = (0, UF.l)("appManagerUpdated|clientEscMenuOptions", (() => {
-          aF(FF, AF()), LF()
+    function wI(II, LI) {
+      const eI = (0, aI.j)("appManagerUpdated|clientEscMenuOptions", (() => {
+          CI(II, TI()), LI()
         })),
-        EF = (0, uF.y)(LF),
-        VF = (0, HF.x)(LF);
-      return vF(), GF.add(LF), () => {
-        yF(), EF(), VF(), GF.delete(LF)
+        AI = (0, fI.B)(LI),
+        XI = (0, GI.r)(LI);
+      return hI(), cI.add(LI), () => {
+        eI(), AI(), XI(), cI.delete(LI)
       }
     }
   },
-  44311: (FF, LF, yF) => {
-    yF.d(LF, {
-      C: () => WF,
-      e: () => CF,
-      g: () => GF,
-      k: () => kF,
-      l: () => eF,
-      p: () => mF,
-      q: () => QF,
-      s: () => cF,
-      u: () => KF,
-      x: () => zF,
-      z: () => BF
+  44169: (II, LI, eI) => {
+    eI.d(LI, {
+      A: () => NI,
+      b: () => HI,
+      f: () => cI,
+      g: () => lI,
+      h: () => JI,
+      i: () => QI,
+      l: () => pI,
+      p: () => jI,
+      t: () => ZI,
+      u: () => VI,
+      x: () => EI
     });
-    var EF = yF(3371),
-      VF = yF(5899),
-      UF = yF(5922),
-      ZF = yF(44317);
-    const pF = 8388608,
-      uF = 65536;
-    const HF = 1e3,
-      NF = 3e4,
-      rF = ZF.c,
-      AF = 2,
-      CF = 6e4,
-      JF = 2;
-    class GF extends Error {
-      constructor(FF, LF, yF) {
-        super(`${"fetch"===FF?"fetching":"decoding"} ${LF} failed`, yF), this.stage = FF, this.source = LF, this.name = "ShellImageError"
+    var AI = eI(3263),
+      XI = eI(5763),
+      aI = eI(5780),
+      KI = eI(44174);
+    const SI = 8388608,
+      fI = 65536;
+    const GI = 1e3,
+      uI = 3e4,
+      yI = KI.c,
+      TI = 2,
+      HI = 6e4,
+      vI = 2;
+    class cI extends Error {
+      constructor(II, LI, eI) {
+        super(`${"fetch"===II?"fetching":"decoding"} ${LI} failed`, eI), this.stage = II, this.source = LI, this.name = "ShellImageError"
       }
     }
-    async function eF(FF) {
-      let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EF.A,
-        yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return MF(await bF(FF, LF), "string" === typeof FF ? FF : null, yF)
+    async function JI(II) {
+      let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AI.A,
+        eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return zI(await BI(II, LI), "string" === typeof II ? II : null, eI)
     }
-    async function bF(FF, LF) {
-      if ("string" !== typeof FF) return FF;
+    async function BI(II, LI) {
+      if ("string" !== typeof II) return II;
       try {
-        return await LF(FF)
-      } catch (yF) {
-        throw new GF("fetch", FF, {
-          cause: yF
+        return await LI(II)
+      } catch (eI) {
+        throw new cI("fetch", II, {
+          cause: eI
         })
       }
     }
-    let vF = null;
+    let hI = null;
 
-    function QF(FF) {
-      vF = FF
+    function pI(II) {
+      hI = II
     }
-    async function MF(FF, LF, yF) {
-      const EF = vF,
-        VF = null === EF ? 0 : performance.now();
-      let UF, ZF = 0;
+    async function zI(II, LI, eI) {
+      const AI = hI,
+        XI = null === AI ? 0 : performance.now();
+      let aI, KI = 0;
       try {
-        const LF = new Blob([FF.slice()], {
+        const LI = new Blob([II.slice()], {
             type: "image/png"
           }),
-          VF = createImageBitmap(LF, {
+          XI = createImageBitmap(LI, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            imageOrientation: yF
+            imageOrientation: eI
           });
-        ZF = null === EF ? 0 : performance.now(), UF = await VF
-      } catch (pF) {
-        throw new GF("decode", null !== LF && void 0 !== LF ? LF : `${FF.byteLength} bytes`, {
-          cause: pF
+        KI = null === AI ? 0 : performance.now(), aI = await XI
+      } catch (SI) {
+        throw new cI("decode", null !== LI && void 0 !== LI ? LI : `${II.byteLength} bytes`, {
+          cause: SI
         })
       }
-      if (null !== EF) try {
-        EF({
-          url: LF,
-          bytes: FF.byteLength,
-          width: UF.width,
-          height: UF.height,
-          startMs: VF,
-          returnedMs: ZF,
+      if (null !== AI) try {
+        AI({
+          url: LI,
+          bytes: II.byteLength,
+          width: aI.width,
+          height: aI.height,
+          startMs: XI,
+          returnedMs: KI,
           resolvedMs: performance.now()
         })
-      } catch (uF) {
-        console.warn("an image decode listener threw", uF)
+      } catch (fI) {
+        console.warn("an image decode listener threw", fI)
       }
-      return UF
+      return aI
     }
-    async function wF(FF, LF, yF) {
-      const EF = URL.createObjectURL(new Blob([FF.slice()], {
+    async function dI(II, LI, eI) {
+      const AI = URL.createObjectURL(new Blob([II.slice()], {
         type: "image/png"
       }));
       try {
-        const FF = new Image;
-        return FF.src = EF, await FF.decode(), await createImageBitmap(FF, {
+        const II = new Image;
+        return II.src = AI, await II.decode(), await createImageBitmap(II, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
-          imageOrientation: yF
+          imageOrientation: eI
         })
-      } catch (VF) {
-        throw new GF("decode", null !== LF && void 0 !== LF ? LF : `${FF.byteLength} bytes`, {
-          cause: VF
+      } catch (XI) {
+        throw new cI("decode", null !== LI && void 0 !== LI ? LI : `${II.byteLength} bytes`, {
+          cause: XI
         })
       } finally {
-        URL.revokeObjectURL(EF)
+        URL.revokeObjectURL(AI)
       }
     }
-    let aF = null;
-    const RF = new Map;
-    let qF = 1;
-    const gF = new Map;
-    const fF = new Map,
-      tF = new Map;
-    let XF = null;
+    let CI = null;
+    const wI = new Map;
+    let mI = 1;
+    const UI = new Map;
+    const sI = new Map,
+      WI = new Map;
+    let FI = null;
 
-    function kF(FF) {
-      var LF;
-      if (aF = FF, null !== FF) {
-        null === (LF = FF.p_) || void 0 === LF || LF.call(FF, IF);
-        for (const [LF, yF] of RF) PF(FF, LF, yF);
-        RF.clear()
+    function lI(II) {
+      var LI;
+      if (CI = II, null !== II) {
+        null === (LI = II.rR) || void 0 === LI || LI.call(II, OI);
+        for (const [LI, eI] of wI) nI(II, LI, eI);
+        wI.clear()
       }
     }
 
-    function PF(FF, LF, yF) {
-      gF.has(LF) && void 0 !== FF.A_ ? FF.A_(LF, yF) : FF.N_(LF, yF)
+    function nI(II, LI, eI) {
+      UI.has(LI) && void 0 !== II.kR ? II.kR(LI, eI) : II.gR(LI, eI)
     }
 
-    function nF(FF, LF) {
-      aF ? PF(aF, FF, LF) : RF.set(FF, LF)
+    function DI(II, LI) {
+      CI ? nI(CI, II, LI) : wI.set(II, LI)
     }
 
-    function IF(FF) {
-      const LF = gF.get(FF);
-      void 0 !== LF && (LF.wanted = !0, DF(FF, LF))
+    function OI(II) {
+      const LI = UI.get(II);
+      void 0 !== LI && (LI.wanted = !0, MI(II, LI))
     }
 
-    function DF(FF, LF) {
-      if (LF.trying || !LF.wanted || gF.get(FF) !== LF) return;
-      const yF = function(FF) {
-        const LF = null === FF.rederive && "function" === typeof Image && "undefined" !== typeof URL && "function" === typeof URL.createObjectURL,
-          yF = LF && FF.failures >= JF && FF.failures % 2 === 0 ? "image" : "blob";
-        if (FF.unsettled[yF] < AF) return yF;
-        const EF = "image" === yF ? "blob" : "image";
-        return ("blob" === EF || LF) && FF.unsettled[EF] < AF ? EF : null
-      }(LF);
-      null !== yF ? (LF.trying = !0, (0, ZF.q)((EF => {
-        gF.get(FF) === LF && LF.wanted ? function(FF, LF, yF, EF) {
-          LF.unsettled[yF]++;
-          let VF = !1;
-          const UF = setTimeout((() => {
-              uF(new Error(`unsettled after ${rF} ms`))
-            }), rF),
-            pF = () => !VF && (VF = !0, clearTimeout(UF), LF.trying = !1, EF(), !0),
-            uF = yF => {
-              pF() && gF.get(FF) === LF && LF.wanted && (LF.failures++, (0, ZF.j)(), 1 === LF.failures && console.warn(`shellImages: decoding image ${FF} again failed; trying again until it decodes`, yF), setTimeout((() => {
-                DF(FF, LF)
-              }), Math.min(HF * 2 ** (LF.failures - 1), NF)))
+    function MI(II, LI) {
+      if (LI.trying || !LI.wanted || UI.get(II) !== LI) return;
+      const eI = function(II) {
+        const LI = null === II.rederive && "function" === typeof Image && "undefined" !== typeof URL && "function" === typeof URL.createObjectURL,
+          eI = LI && II.failures >= vI && II.failures % 2 === 0 ? "image" : "blob";
+        if (II.unsettled[eI] < TI) return eI;
+        const AI = "image" === eI ? "blob" : "image";
+        return ("blob" === AI || LI) && II.unsettled[AI] < TI ? AI : null
+      }(LI);
+      null !== eI ? (LI.trying = !0, (0, KI.n)((AI => {
+        UI.get(II) === LI && LI.wanted ? function(II, LI, eI, AI) {
+          LI.unsettled[eI]++;
+          let XI = !1;
+          const aI = setTimeout((() => {
+              fI(new Error(`unsettled after ${yI} ms`))
+            }), yI),
+            SI = () => !XI && (XI = !0, clearTimeout(aI), LI.trying = !1, AI(), !0),
+            fI = eI => {
+              SI() && UI.get(II) === LI && LI.wanted && (LI.failures++, (0, KI.g)(), 1 === LI.failures && console.warn(`shellImages: decoding image ${II} again failed; trying again until it decodes`, eI), setTimeout((() => {
+                MI(II, LI)
+              }), Math.min(GI * 2 ** (LI.failures - 1), uI)))
             };
-          let AF = !0;
-          const JF = () => {
-              AF && (AF = !1, LF.unsettled[yF]--, LF.blocked && (LF.blocked = !1, DF(FF, LF)))
+          let TI = !0;
+          const vI = () => {
+              TI && (TI = !1, LI.unsettled[eI]--, LI.blocked && (LI.blocked = !1, MI(II, LI)))
             },
-            GF = setTimeout(JF, CF),
-            eF = () => {
-              clearTimeout(GF), JF()
+            cI = setTimeout(vI, HI),
+            JI = () => {
+              clearTimeout(cI), vI()
             };
-          (async function(FF, LF) {
-            if (null !== FF.rederive) return FF.rederive();
-            return ("image" === LF ? wF : MF)(FF.bytes, FF.url, FF.orientation)
-          })(LF, yF).then((yF => {
-            pF(), gF.get(FF) === LF && LF.wanted ? (LF.wanted = !1, LF.failures = 0, (0, ZF.l)(), nF(FF, yF)) : yF.close(), eF()
-          }), (FF => {
-            uF(FF), eF()
+          (async function(II, LI) {
+            if (null !== II.rederive) return II.rederive();
+            return ("image" === LI ? dI : zI)(II.bytes, II.url, II.orientation)
+          })(LI, eI).then((eI => {
+            SI(), UI.get(II) === LI && LI.wanted ? (LI.wanted = !1, LI.failures = 0, (0, KI.k)(), DI(II, eI)) : eI.close(), JI()
+          }), (II => {
+            fI(II), JI()
           }))
-        }(FF, LF, yF, EF) : (LF.trying = !1, EF())
-      }))) : LF.blocked = !0
+        }(II, LI, eI, AI) : (LI.trying = !1, AI())
+      }))) : LI.blocked = !0
     }
 
-    function WF() {
-      var FF;
-      return "function" === typeof(null === (FF = aF) || void 0 === FF ? void 0 : FF.XLF)
+    function NI() {
+      var II;
+      return "function" === typeof(null === (II = CI) || void 0 === II ? void 0 : II.gII)
     }
 
-    function KF(FF, LF, yF) {
-      const EF = aF;
-      if (void 0 === (null === EF || void 0 === EF ? void 0 : EF.XLF)) return null;
-      const VF = qF++;
-      return EF.XLF(VF, LF, yF, FF), VF
+    function ZI(II, LI, eI) {
+      const AI = CI;
+      if (void 0 === (null === AI || void 0 === AI ? void 0 : AI.gII)) return null;
+      const XI = mI++;
+      return AI.gII(XI, LI, eI, II), XI
     }
 
-    function cF(FF, LF, yF, EF) {
-      const VF = qF++;
-      if ((0, UF.h)()) {
-        const UF = FF.width * FF.height * 4;
-        gF.set(VF, {
-          bytes: LF,
-          rederive: yF,
-          decodedBytes: UF,
-          url: EF,
+    function jI(II, LI, eI, AI) {
+      const XI = mI++;
+      if ((0, aI.o)()) {
+        const aI = II.width * II.height * 4;
+        UI.set(XI, {
+          bytes: LI,
+          rederive: eI,
+          decodedBytes: aI,
+          url: AI,
           orientation: "none",
           wanted: !1,
           trying: !1,
@@ -356,65 +356,65 @@ export const modules = {
           },
           blocked: !1,
           failures: 0
-        }), (0, ZF.m)(LF.byteLength, UF)
+        }), (0, KI.l)(LI.byteLength, aI)
       }
-      return nF(VF, FF), VF
+      return DI(XI, II), XI
     }
-    async function mF(FF, LF) {
-      let yF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : EF.A,
-        VF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        UF = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-      if (UF && "string" === typeof LF && function() {
-          if (null === XF) {
+    async function QI(II, LI) {
+      let eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : AI.A,
+        XI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        aI = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      if (aI && "string" === typeof LI && function() {
+          if (null === FI) {
             if ("undefined" === typeof window) return !1;
-            let FF = new URLSearchParams(window.location.search).get("labAtlasReuse");
-            if (null === FF) try {
-              FF = window.localStorage.getItem("labAtlasReuse")
+            let II = new URLSearchParams(window.location.search).get("labAtlasReuse");
+            if (null === II) try {
+              II = window.localStorage.getItem("labAtlasReuse")
             } catch {}
-            XF = "off" !== FF
+            FI = "off" !== II
           }
-          return XF
+          return FI
         }()) {
-        const EF = function(FF, LF, yF, EF) {
-          const VF = `${yF} ${FF}`,
-            UF = fF.get(VF);
-          if (void 0 === UF) {
-            const UF = {
-              key: VF,
-              holders: new Set([EF]),
-              loaded: hF(FF, LF, yF, !0)
+        const AI = function(II, LI, eI, AI) {
+          const XI = `${eI} ${II}`,
+            aI = sI.get(XI);
+          if (void 0 === aI) {
+            const aI = {
+              key: XI,
+              holders: new Set([AI]),
+              loaded: iI(II, LI, eI, !0)
             };
-            return fF.set(VF, UF), UF.loaded.then((FF => {
-              tF.set(FF.id, UF)
+            return sI.set(XI, aI), aI.loaded.then((II => {
+              WI.set(II.id, aI)
             }), (() => {
-              fF.get(VF) === UF && fF.delete(VF)
-            })), UF.loaded
+              sI.get(XI) === aI && sI.delete(XI)
+            })), aI.loaded
           }
-          if (UF.holders.has(EF)) return null;
-          return UF.holders.add(EF), UF.loaded.catch((() => hF(FF, LF, yF, !0)))
-        }(LF, yF, VF, FF);
-        if (null !== EF) return EF
+          if (aI.holders.has(AI)) return null;
+          return aI.holders.add(AI), aI.loaded.catch((() => iI(II, LI, eI, !0)))
+        }(LI, eI, XI, II);
+        if (null !== AI) return AI
       }
-      return hF(LF, yF, VF, UF)
+      return iI(LI, eI, XI, aI)
     }
-    async function hF(FF, LF, yF, EF) {
-      const HF = "string" === typeof FF ? FF : null,
-        NF = await bF(FF, LF),
-        rF = await MF(NF, HF, yF),
+    async function iI(II, LI, eI, AI) {
+      const GI = "string" === typeof II ? II : null,
+        uI = await BI(II, LI),
+        yI = await zI(uI, GI, eI),
         {
-          width: AF,
-          height: CF
-        } = rF,
-        JF = qF++,
-        GF = AF * CF * 4;
-      if (EF && GF >= ((0, VF.f)() ? uF : pF) || (0, UF.h)()) {
-        const FF = 0 === NF.byteOffset && NF.byteLength === NF.buffer.byteLength ? NF : NF.slice();
-        gF.set(JF, {
-          bytes: FF,
+          width: TI,
+          height: HI
+        } = yI,
+        vI = mI++,
+        cI = TI * HI * 4;
+      if (AI && cI >= ((0, XI.j)() ? fI : SI) || (0, aI.o)()) {
+        const II = 0 === uI.byteOffset && uI.byteLength === uI.buffer.byteLength ? uI : uI.slice();
+        UI.set(vI, {
+          bytes: II,
           rederive: null,
-          decodedBytes: GF,
-          url: HF,
-          orientation: yF,
+          decodedBytes: cI,
+          url: GI,
+          orientation: eI,
           wanted: !1,
           trying: !1,
           unsettled: {
@@ -423,38 +423,38 @@ export const modules = {
           },
           blocked: !1,
           failures: 0
-        }), (0, ZF.m)(FF.byteLength, GF)
+        }), (0, KI.l)(II.byteLength, cI)
       }
-      return nF(JF, rF), {
-        id: JF,
-        width: AF,
-        height: CF
+      return DI(vI, yI), {
+        id: vI,
+        width: TI,
+        height: HI
       }
     }
 
-    function zF(FF, LF) {
-      const yF = tF.get(LF);
-      void 0 !== yF && (!yF.holders.delete(FF) || yF.holders.size > 0) || oF(LF)
+    function VI(II, LI) {
+      const eI = WI.get(LI);
+      void 0 !== eI && (!eI.holders.delete(II) || eI.holders.size > 0) || xI(LI)
     }
 
-    function BF(FF) {
-      const LF = tF.get(FF);
-      void 0 !== LF && LF.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${FF} is shared: releaseHeldImage releases it once its last holder does`) : oF(FF)
+    function EI(II) {
+      const LI = WI.get(II);
+      void 0 !== LI && LI.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${II} is shared: releaseHeldImage releases it once its last holder does`) : xI(II)
     }
 
-    function oF(FF) {
-      var LF;
-      const yF = tF.get(FF);
-      void 0 !== yF && (tF.delete(FF), fF.get(yF.key) === yF && fF.delete(yF.key)),
-        function(FF) {
-          const LF = gF.get(FF);
-          void 0 !== LF && (gF.delete(FF), (0, ZF.m)(LF.bytes.byteLength, LF.decodedBytes, -1))
-        }(FF);
-      const EF = RF.get(FF);
-      if (EF) return EF.close(), void RF.delete(FF);
-      null === (LF = aF) || void 0 === LF || LF.J_(FF)
+    function xI(II) {
+      var LI;
+      const eI = WI.get(II);
+      void 0 !== eI && (WI.delete(II), sI.get(eI.key) === eI && sI.delete(eI.key)),
+        function(II) {
+          const LI = UI.get(II);
+          void 0 !== LI && (UI.delete(II), (0, KI.l)(LI.bytes.byteLength, LI.decodedBytes, -1))
+        }(II);
+      const AI = wI.get(II);
+      if (AI) return AI.close(), void wI.delete(II);
+      null === (LI = CI) || void 0 === LI || LI.oR(II)
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

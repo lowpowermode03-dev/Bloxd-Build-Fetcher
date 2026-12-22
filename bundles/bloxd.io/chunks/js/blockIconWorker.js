@@ -1,339 +1,339 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var FF = __webpack_require__.u,
-        LF = __webpack_require__.e,
-        yF = {},
-        EF = {};
-      __webpack_require__.u = function(LF) {
-        return FF(LF) + (yF.hasOwnProperty(LF) ? "?" + yF[LF] : "")
-      }, __webpack_require__.e = function(VF) {
-        return LF(VF).catch((function(LF) {
-          var UF = EF.hasOwnProperty(VF) ? EF[VF] : 4;
-          if (UF < 1) {
-            var ZF = FF(VF);
-            if (LF.message = "Loading chunk " + VF + " failed after 4 retries.\n(" + ZF + ")", LF.request = ZF, yF[VF] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete EF[VF]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === LF.code) {
-              var pF = __webpack_require__.miniCssF(VF);
-              LF.message = LF.message.replace("Loading chunk", "Loading CSS chunk").replace(ZF, pF), LF.request = pF, "function" === typeof reportError ? reportError(LF) : console.error(LF);
-              var uF = [];
-              return __webpack_require__.f.j(VF, uF), Promise.all(uF)
+      var II = __webpack_require__.u,
+        LI = __webpack_require__.e,
+        eI = {},
+        AI = {};
+      __webpack_require__.u = function(LI) {
+        return II(LI) + (eI.hasOwnProperty(LI) ? "?" + eI[LI] : "")
+      }, __webpack_require__.e = function(XI) {
+        return LI(XI).catch((function(LI) {
+          var aI = AI.hasOwnProperty(XI) ? AI[XI] : 4;
+          if (aI < 1) {
+            var KI = II(XI);
+            if (LI.message = "Loading chunk " + XI + " failed after 4 retries.\n(" + KI + ")", LI.request = KI, eI[XI] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete AI[XI]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === LI.code) {
+              var SI = __webpack_require__.miniCssF(XI);
+              LI.message = LI.message.replace("Loading chunk", "Loading CSS chunk").replace(KI, SI), LI.request = SI, "function" === typeof reportError ? reportError(LI) : console.error(LI);
+              var fI = [];
+              return __webpack_require__.f.j(XI, fI), Promise.all(fI)
             }
-            throw LF
+            throw LI
           }
-          return new Promise((function(FF) {
-            var LF = 4 - UF + 1;
+          return new Promise((function(II) {
+            var LI = 4 - aI + 1;
             setTimeout((function() {
-              var LF = "cache-bust=" + Date.now();
-              yF[VF] = LF, EF[VF] = UF - 1, FF(__webpack_require__.e(VF))
-            }), function(FF) {
-              return 500 * Math.pow(2, FF)
-            }(LF))
+              var LI = "cache-bust=" + Date.now();
+              eI[XI] = LI, AI[XI] = aI - 1, II(__webpack_require__.e(XI))
+            }), function(II) {
+              return 500 * Math.pow(2, II)
+            }(LI))
           }))
         }))
       }
     }
   })();
-  const FF = Math.SQRT1_2,
-    LF = Math.SQRT1_2 / 2,
-    yF = Math.sqrt(3) / 2,
-    EF = 2 * FF,
-    VF = 2 * LF + yF;
+  const II = Math.SQRT1_2,
+    LI = Math.SQRT1_2 / 2,
+    eI = Math.sqrt(3) / 2,
+    AI = 2 * II,
+    XI = 2 * LI + eI;
 
-  function UF(LF, yF) {
-    const EF = yF > 0 ? yF + 1 : 0,
-      UF = .6 * LF - yF / FF;
-    return Math.max(0, Math.min(UF, (LF - 2 * EF) / VF))
+  function aI(LI, eI) {
+    const AI = eI > 0 ? eI + 1 : 0,
+      aI = .6 * LI - eI / II;
+    return Math.max(0, Math.min(aI, (LI - 2 * AI) / XI))
   }
-  const ZF = [15, 15, 15],
-    pF = {
+  const KI = [15, 15, 15],
+    SI = {
       top: 1,
       left: .85,
       right: .7
     };
 
-  function uF(FF, LF, yF, ZF) {
+  function fI(II, LI, eI, KI) {
     const {
-      vertices: pF,
-      uvs: uF,
-      indices: HF,
-      shades: NF
-    } = FF, AF = function(FF, LF) {
-      const yF = UF(FF, LF),
-        ZF = EF * yF,
-        pF = VF * yF;
+      vertices: SI,
+      uvs: fI,
+      indices: GI,
+      shades: uI
+    } = II, TI = function(II, LI) {
+      const eI = aI(II, LI),
+        KI = AI * eI,
+        SI = XI * eI;
       return {
-        left: (FF - ZF) / 2,
-        top: (FF - pF) / 2,
-        width: ZF,
-        height: pF
+        left: (II - KI) / 2,
+        top: (II - SI) / 2,
+        width: KI,
+        height: SI
       }
-    }(yF, ZF), CF = new Float32Array(pF.length);
-    for (let EF = 0; EF < pF.length; EF += 3) CF[EF] = AF.left + pF[EF] * AF.width, CF[EF + 1] = AF.top + pF[EF + 1] * AF.height, CF[EF + 2] = pF[EF + 2];
-    const JF = new Float32Array(yF * yF).fill(-1 / 0),
-      GF = new Uint8ClampedArray(yF * yF * 4),
-      eF = 255 * FF.alphaCutoff;
-    for (let EF = 0; EF < HF.length; EF += 3) {
-      const [FF, VF, UF] = [HF[EF], HF[EF + 1], HF[EF + 2]], [ZF, pF, rF] = [3 * FF, 3 * VF, 3 * UF], [AF, bF, vF, QF, MF, wF] = [CF[ZF], CF[ZF + 1], CF[pF], CF[pF + 1], CF[rF], CF[rF + 1]], aF = (vF - AF) * (wF - bF) - (MF - AF) * (QF - bF);
-      if (Math.abs(aF) < 1e-9) continue;
-      const RF = NF[EF / 3],
-        [qF, gF, fF, tF, XF, kF] = [uF[2 * FF], uF[2 * FF + 1], uF[2 * VF], uF[2 * VF + 1], uF[2 * UF], uF[2 * UF + 1]],
-        PF = Math.max(0, Math.floor(Math.min(AF, vF, MF))),
-        nF = Math.min(yF - 1, Math.ceil(Math.max(AF, vF, MF))),
-        IF = Math.max(0, Math.floor(Math.min(bF, QF, wF))),
-        DF = Math.min(yF - 1, Math.ceil(Math.max(bF, QF, wF)));
-      for (let EF = IF; EF <= DF; EF++)
-        for (let FF = PF; FF <= nF; FF++) {
-          const [VF, UF] = [FF + .5, EF + .5], uF = ((VF - AF) * (wF - bF) - (MF - AF) * (UF - bF)) / aF, HF = ((vF - AF) * (UF - bF) - (VF - AF) * (QF - bF)) / aF, NF = 1 - uF - HF;
-          if (NF < 0 || uF < 0 || HF < 0) continue;
-          const PF = NF * CF[ZF + 2] + uF * CF[pF + 2] + HF * CF[rF + 2],
-            nF = EF * yF + FF;
-          if (PF <= JF[nF]) continue;
-          const IF = Math.max(0, Math.min(LF.width - 1, Math.floor((NF * qF + uF * fF + HF * XF) * LF.width))),
-            DF = 4 * (Math.max(0, Math.min(LF.height - 1, Math.floor((NF * gF + uF * tF + HF * kF) * LF.height))) * LF.width + IF);
-          LF.pixels[DF + 3] < eF || (JF[nF] = PF, GF[4 * nF] = LF.pixels[DF] * RF, GF[4 * nF + 1] = LF.pixels[DF + 1] * RF, GF[4 * nF + 2] = LF.pixels[DF + 2] * RF, GF[4 * nF + 3] = 255)
+    }(eI, KI), HI = new Float32Array(SI.length);
+    for (let AI = 0; AI < SI.length; AI += 3) HI[AI] = TI.left + SI[AI] * TI.width, HI[AI + 1] = TI.top + SI[AI + 1] * TI.height, HI[AI + 2] = SI[AI + 2];
+    const vI = new Float32Array(eI * eI).fill(-1 / 0),
+      cI = new Uint8ClampedArray(eI * eI * 4),
+      JI = 255 * II.alphaCutoff;
+    for (let AI = 0; AI < GI.length; AI += 3) {
+      const [II, XI, aI] = [GI[AI], GI[AI + 1], GI[AI + 2]], [KI, SI, yI] = [3 * II, 3 * XI, 3 * aI], [TI, BI, hI, pI, zI, dI] = [HI[KI], HI[KI + 1], HI[SI], HI[SI + 1], HI[yI], HI[yI + 1]], CI = (hI - TI) * (dI - BI) - (zI - TI) * (pI - BI);
+      if (Math.abs(CI) < 1e-9) continue;
+      const wI = uI[AI / 3],
+        [mI, UI, sI, WI, FI, lI] = [fI[2 * II], fI[2 * II + 1], fI[2 * XI], fI[2 * XI + 1], fI[2 * aI], fI[2 * aI + 1]],
+        nI = Math.max(0, Math.floor(Math.min(TI, hI, zI))),
+        DI = Math.min(eI - 1, Math.ceil(Math.max(TI, hI, zI))),
+        OI = Math.max(0, Math.floor(Math.min(BI, pI, dI))),
+        MI = Math.min(eI - 1, Math.ceil(Math.max(BI, pI, dI)));
+      for (let AI = OI; AI <= MI; AI++)
+        for (let II = nI; II <= DI; II++) {
+          const [XI, aI] = [II + .5, AI + .5], fI = ((XI - TI) * (dI - BI) - (zI - TI) * (aI - BI)) / CI, GI = ((hI - TI) * (aI - BI) - (XI - TI) * (pI - BI)) / CI, uI = 1 - fI - GI;
+          if (uI < 0 || fI < 0 || GI < 0) continue;
+          const nI = uI * HI[KI + 2] + fI * HI[SI + 2] + GI * HI[yI + 2],
+            DI = AI * eI + II;
+          if (nI <= vI[DI]) continue;
+          const OI = Math.max(0, Math.min(LI.width - 1, Math.floor((uI * mI + fI * sI + GI * FI) * LI.width))),
+            MI = 4 * (Math.max(0, Math.min(LI.height - 1, Math.floor((uI * UI + fI * WI + GI * lI) * LI.height))) * LI.width + OI);
+          LI.pixels[MI + 3] < JI || (vI[DI] = nI, cI[4 * DI] = LI.pixels[MI] * wI, cI[4 * DI + 1] = LI.pixels[MI + 1] * wI, cI[4 * DI + 2] = LI.pixels[MI + 2] * wI, cI[4 * DI + 3] = 255)
         }
     }
-    return rF(GF, yF, ZF), GF
+    return yI(cI, eI, KI), cI
   }
-  let HF = NaN,
-    NF = new Int32Array(0);
+  let GI = NaN,
+    uI = new Int32Array(0);
 
-  function rF(FF, LF, yF) {
-    let EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : LF => 0 !== FF[4 * LF + 3];
-    const VF = new Uint8Array(LF * LF);
-    for (let ZF = 0; ZF < LF * LF; ZF++) VF[ZF] = EF(ZF) ? 1 : 0;
-    const UF = (FF, yF) => FF >= 0 && yF >= 0 && FF < LF && yF < LF && 0 === VF[yF * LF + FF],
-      pF = new Float32Array(LF * LF).fill(1 / 0),
-      uF = function(FF) {
-        if (FF !== HF) {
-          const LF = Math.ceil(FF + 1),
-            yF = [];
-          for (let EF = -LF; EF <= LF; EF++)
-            for (let VF = -LF; VF <= LF; VF++) {
-              const LF = VF * VF + EF * EF;
-              LF > 0 && LF < (FF + 1) ** 2 && yF.push(VF, EF, LF)
+  function yI(II, LI, eI) {
+    let AI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : LI => 0 !== II[4 * LI + 3];
+    const XI = new Uint8Array(LI * LI);
+    for (let KI = 0; KI < LI * LI; KI++) XI[KI] = AI(KI) ? 1 : 0;
+    const aI = (II, eI) => II >= 0 && eI >= 0 && II < LI && eI < LI && 0 === XI[eI * LI + II],
+      SI = new Float32Array(LI * LI).fill(1 / 0),
+      fI = function(II) {
+        if (II !== GI) {
+          const LI = Math.ceil(II + 1),
+            eI = [];
+          for (let AI = -LI; AI <= LI; AI++)
+            for (let XI = -LI; XI <= LI; XI++) {
+              const LI = XI * XI + AI * AI;
+              LI > 0 && LI < (II + 1) ** 2 && eI.push(XI, AI, LI)
             }
-          HF = FF, NF = Int32Array.from(yF)
+          GI = II, uI = Int32Array.from(eI)
         }
-        return NF
-      }(yF);
-    for (let ZF = 0; ZF < LF; ZF++)
-      for (let FF = 0; FF < LF; FF++) {
-        if (1 === VF[ZF * LF + FF] && (UF(FF - 1, ZF) || UF(FF + 1, ZF) || UF(FF, ZF - 1) || UF(FF, ZF + 1)))
-          for (let yF = 0; yF < uF.length; yF += 3) {
-            const EF = FF + uF[yF],
-              VF = ZF + uF[yF + 1];
-            if (EF >= 0 && VF >= 0 && EF < LF && VF < LF) {
-              const FF = VF * LF + EF;
-              pF[FF] = Math.min(pF[FF], uF[yF + 2])
+        return uI
+      }(eI);
+    for (let KI = 0; KI < LI; KI++)
+      for (let II = 0; II < LI; II++) {
+        if (1 === XI[KI * LI + II] && (aI(II - 1, KI) || aI(II + 1, KI) || aI(II, KI - 1) || aI(II, KI + 1)))
+          for (let eI = 0; eI < fI.length; eI += 3) {
+            const AI = II + fI[eI],
+              XI = KI + fI[eI + 1];
+            if (AI >= 0 && XI >= 0 && AI < LI && XI < LI) {
+              const II = XI * LI + AI;
+              SI[II] = Math.min(SI[II], fI[eI + 2])
             }
           }
       }
-    for (let HF = 0; HF < LF * LF; HF++) 1 !== VF[HF] && pF[HF] !== 1 / 0 && (FF.set(ZF, 4 * HF), FF[4 * HF + 3] = Math.round(255 * Math.min(1, yF + 1 - Math.sqrt(pF[HF]))))
+    for (let GI = 0; GI < LI * LI; GI++) 1 !== XI[GI] && SI[GI] !== 1 / 0 && (II.set(KI, 4 * GI), II[4 * GI + 3] = Math.round(255 * Math.min(1, eI + 1 - Math.sqrt(SI[GI]))))
   }
-  const AF = {
+  const TI = {
       boxes: [
         [0, 0, 0, 1, 1, 1]
       ],
       cropFaces: !1
     },
-    CF = {
+    HI = {
       boxes: [
         [0, 0, 0, 1, .5, 1]
       ],
       cropFaces: !1
     },
-    JF = {
+    vI = {
       boxes: [
         [0, 0, 0, 1, .5, 1],
         [0, .5, 0, .5, 1, 1]
       ],
       cropFaces: !0
     },
-    GF = {
+    cI = {
       boxes: [
         [0, 0, 7 / 16, 1, 1, 9 / 16]
       ],
       cropFaces: !0,
       frameEdges: !0
     },
-    eF = 1 / 32;
-  const bF = 1e-6;
+    JI = 1 / 32;
+  const BI = 1e-6;
 
-  function vF(FF, LF, yF, EF) {
+  function hI(II, LI, eI, AI) {
     let {
-      origin: VF,
-      across: UF,
-      down: ZF,
-      texture: pF,
-      rect: [uF, HF, NF, rF],
-      shade: AF
-    } = EF;
-    const CF = UF.x * ZF.y - UF.y * ZF.x;
-    if (Math.abs(CF) < 1e-9) return;
-    const JF = [VF.x, VF.x + UF.x, VF.x + ZF.x, VF.x + UF.x + ZF.x],
-      GF = [VF.y, VF.y + UF.y, VF.y + ZF.y, VF.y + UF.y + ZF.y],
-      eF = Math.max(0, Math.floor(Math.min(...JF))),
-      vF = Math.min(yF - 1, Math.ceil(Math.max(...JF))),
-      QF = Math.max(0, Math.floor(Math.min(...GF))),
-      MF = Math.min(yF - 1, Math.ceil(Math.max(...GF)));
-    for (let wF = QF; wF <= MF; wF++)
-      for (let EF = eF; EF <= vF; EF++) {
-        const JF = EF + .5 - VF.x,
-          GF = wF + .5 - VF.y,
-          eF = (JF * ZF.y - GF * ZF.x) / CF,
-          vF = (UF.x * GF - UF.y * JF) / CF;
-        if (eF < -bF || eF > 1 + bF || vF < -bF || vF > 1 + bF) continue;
-        const QF = wF * yF + EF;
-        LF[QF] = 1;
-        const MF = uF + Math.min(Math.max(eF, 0), 1) * (NF - uF),
-          aF = HF + Math.min(Math.max(vF, 0), 1) * (rF - HF),
-          RF = Math.min(pF.width - 1, Math.floor(MF * pF.width)),
-          qF = 4 * (Math.min(pF.height - 1, Math.floor(aF * pF.height)) * pF.width + RF),
-          gF = pF.pixels[qF + 3] / 255;
-        if (0 === gF) continue;
-        const fF = 4 * QF,
-          tF = FF[fF + 3] / 255 * (1 - gF),
-          XF = gF + tF;
-        for (let LF = 0; LF < 3; LF++) FF[fF + LF] = (pF.pixels[qF + LF] * AF * gF + FF[fF + LF] * tF) / XF;
-        FF[fF + 3] = 255 * XF
+      origin: XI,
+      across: aI,
+      down: KI,
+      texture: SI,
+      rect: [fI, GI, uI, yI],
+      shade: TI
+    } = AI;
+    const HI = aI.x * KI.y - aI.y * KI.x;
+    if (Math.abs(HI) < 1e-9) return;
+    const vI = [XI.x, XI.x + aI.x, XI.x + KI.x, XI.x + aI.x + KI.x],
+      cI = [XI.y, XI.y + aI.y, XI.y + KI.y, XI.y + aI.y + KI.y],
+      JI = Math.max(0, Math.floor(Math.min(...vI))),
+      hI = Math.min(eI - 1, Math.ceil(Math.max(...vI))),
+      pI = Math.max(0, Math.floor(Math.min(...cI))),
+      zI = Math.min(eI - 1, Math.ceil(Math.max(...cI)));
+    for (let dI = pI; dI <= zI; dI++)
+      for (let AI = JI; AI <= hI; AI++) {
+        const vI = AI + .5 - XI.x,
+          cI = dI + .5 - XI.y,
+          JI = (vI * KI.y - cI * KI.x) / HI,
+          hI = (aI.x * cI - aI.y * vI) / HI;
+        if (JI < -BI || JI > 1 + BI || hI < -BI || hI > 1 + BI) continue;
+        const pI = dI * eI + AI;
+        LI[pI] = 1;
+        const zI = fI + Math.min(Math.max(JI, 0), 1) * (uI - fI),
+          CI = GI + Math.min(Math.max(hI, 0), 1) * (yI - GI),
+          wI = Math.min(SI.width - 1, Math.floor(zI * SI.width)),
+          mI = 4 * (Math.min(SI.height - 1, Math.floor(CI * SI.height)) * SI.width + wI),
+          UI = SI.pixels[mI + 3] / 255;
+        if (0 === UI) continue;
+        const sI = 4 * pI,
+          WI = II[sI + 3] / 255 * (1 - UI),
+          FI = UI + WI;
+        for (let LI = 0; LI < 3; LI++) II[sI + LI] = (SI.pixels[mI + LI] * TI * UI + II[sI + LI] * WI) / FI;
+        II[sI + 3] = 255 * FI
       }
   }
 
-  function QF(FF, LF, yF) {
-    const EF = FF.get(LF);
-    if (void 0 === EF) throw new Error(`no ${yF} was sent for ${LF.slice(0,100)}`);
-    return EF
+  function pI(II, LI, eI) {
+    const AI = II.get(LI);
+    if (void 0 === AI) throw new Error(`no ${eI} was sent for ${LI.slice(0,100)}`);
+    return AI
   }
-  const MF = {
-      pixelsOf(FF) {
-        const LF = new OffscreenCanvas(FF.width, FF.height),
-          yF = LF.getContext("2d");
-        if (!yF) throw new Error("no 2D context");
-        return yF.drawImage(FF, 0, 0), FF.close(), {
-          width: LF.width,
-          height: LF.height,
-          pixels: yF.getImageData(0, 0, LF.width, LF.height).data
+  const zI = {
+      pixelsOf(II) {
+        const LI = new OffscreenCanvas(II.width, II.height),
+          eI = LI.getContext("2d");
+        if (!eI) throw new Error("no 2D context");
+        return eI.drawImage(II, 0, 0), II.close(), {
+          width: LI.width,
+          height: LI.height,
+          pixels: eI.getImageData(0, 0, LI.width, LI.height).data
         }
       },
-      async encode(FF, LF) {
-        const yF = new OffscreenCanvas(LF, LF),
-          EF = yF.getContext("2d");
-        if (!EF) throw new Error("no 2D context");
-        EF.putImageData(new ImageData(FF, LF, LF), 0, 0);
-        const VF = await yF.convertToBlob();
-        return new Promise(((FF, LF) => {
-          const yF = new FileReader;
-          yF.onload = () => {
-            FF(yF.result)
-          }, yF.onerror = () => {
-            var FF;
-            LF(null !== (FF = yF.error) && void 0 !== FF ? FF : new Error("the icon did not encode"))
-          }, yF.readAsDataURL(VF)
+      async encode(II, LI) {
+        const eI = new OffscreenCanvas(LI, LI),
+          AI = eI.getContext("2d");
+        if (!AI) throw new Error("no 2D context");
+        AI.putImageData(new ImageData(II, LI, LI), 0, 0);
+        const XI = await eI.convertToBlob();
+        return new Promise(((II, LI) => {
+          const eI = new FileReader;
+          eI.onload = () => {
+            II(eI.result)
+          }, eI.onerror = () => {
+            var II;
+            LI(null !== (II = eI.error) && void 0 !== II ? II : new Error("the icon did not encode"))
+          }, eI.readAsDataURL(XI)
         }))
       }
     },
-    wF = globalThis.WorkerGlobalScope;
-  void 0 !== wF && globalThis instanceof wF && function(EF, VF) {
-    const ZF = new Map,
-      HF = new Map,
-      NF = (FF, LF, yF) => {
+    dI = globalThis.WorkerGlobalScope;
+  void 0 !== dI && globalThis instanceof dI && function(AI, XI) {
+    const KI = new Map,
+      GI = new Map,
+      uI = (II, LI, eI) => {
         (async () => {
           try {
-            EF.postMessage({
+            AI.postMessage({
               type: "drawn",
-              id: FF,
-              url: await VF.encode(yF(), LF)
+              id: II,
+              url: await XI.encode(eI(), LI)
             })
-          } catch (UF) {
-            EF.postMessage({
+          } catch (aI) {
+            AI.postMessage({
               type: "failed",
-              message: String(UF)
+              message: String(aI)
             })
           }
         })()
       };
-    EF.onmessage = EF => {
+    AI.onmessage = AI => {
       let {
-        data: bF
-      } = EF;
-      if ("texture" === bF.type) ZF.set(bF.url, VF.pixelsOf(bF.bitmap));
-      else if ("model" === bF.type) HF.set(bF.name, {
-        geometry: bF.geometry,
-        texture: VF.pixelsOf(bF.bitmap)
+        data: BI
+      } = AI;
+      if ("texture" === BI.type) KI.set(BI.url, XI.pixelsOf(BI.bitmap));
+      else if ("model" === BI.type) GI.set(BI.name, {
+        geometry: BI.geometry,
+        texture: XI.pixelsOf(BI.bitmap)
       });
-      else if ("draw" === bF.type) {
+      else if ("draw" === BI.type) {
         const {
-          id: EF,
-          top: VF,
-          left: uF,
-          right: HF,
-          itemType: MF,
-          size: wF,
-          outlineWidth: aF
-        } = bF;
-        NF(EF, wF, (() => function(EF, VF, ZF, uF) {
-          const HF = UF(ZF, uF),
-            NF = HF * FF,
-            AF = HF * LF,
-            CF = HF * yF,
-            JF = Math.max(...VF.boxes.map((FF => FF[4]))),
-            GF = ZF / 2,
-            bF = AF + (ZF - AF - AF - JF * CF) / 2,
-            QF = (FF, LF, yF) => ({
-              x: GF + (FF - yF) * NF,
-              y: bF - AF + (FF + yF) * AF + (JF - LF) * CF
+          id: AI,
+          top: XI,
+          left: fI,
+          right: GI,
+          itemType: zI,
+          size: dI,
+          outlineWidth: CI
+        } = BI;
+        uI(AI, dI, (() => function(AI, XI, KI, fI) {
+          const GI = aI(KI, fI),
+            uI = GI * II,
+            TI = GI * LI,
+            HI = GI * eI,
+            vI = Math.max(...XI.boxes.map((II => II[4]))),
+            cI = KI / 2,
+            BI = TI + (KI - TI - TI - vI * HI) / 2,
+            pI = (II, LI, eI) => ({
+              x: cI + (II - eI) * uI,
+              y: BI - TI + (II + eI) * TI + (vI - LI) * HI
             }),
-            MF = (FF, LF, yF, EF, UF, ZF) => ({
-              origin: FF,
+            zI = (II, LI, eI, AI, aI, KI) => ({
+              origin: II,
               across: {
-                x: LF.x - FF.x,
-                y: LF.y - FF.y
+                x: LI.x - II.x,
+                y: LI.y - II.y
               },
               down: {
-                x: yF.x - FF.x,
-                y: yF.y - FF.y
+                x: eI.x - II.x,
+                y: eI.y - II.y
               },
-              texture: EF,
-              rect: VF.cropFaces ? UF : [0, 0, 1, 1],
-              shade: ZF
+              texture: AI,
+              rect: XI.cropFaces ? aI : [0, 0, 1, 1],
+              shade: KI
             }),
-            wF = new Uint8ClampedArray(ZF * ZF * 4),
-            aF = new Uint8Array(ZF * ZF),
-            RF = pF;
-          for (const [FF, LF, yF, UF, pF, rF] of VF.boxes) {
-            const uF = MF(QF(UF, pF, rF), QF(UF, pF, yF), QF(UF, LF, rF), EF.right, VF.frameEdges ? [0, 1 - pF, eF, 1 - LF] : [1 - rF, 1 - pF, 1 - yF, 1 - LF], RF.right),
-              HF = MF(QF(FF, pF, rF), QF(UF, pF, rF), QF(FF, LF, rF), EF.left, [FF, 1 - pF, UF, 1 - LF], RF.left),
-              NF = MF(QF(FF, pF, yF), QF(UF, pF, yF), QF(FF, pF, rF), EF.top, VF.frameEdges ? [FF, .96875, UF, 1] : [FF, yF, UF, rF], RF.top);
-            for (const FF of [uF, HF, NF]) vF(wF, aF, ZF, FF)
+            dI = new Uint8ClampedArray(KI * KI * 4),
+            CI = new Uint8Array(KI * KI),
+            wI = SI;
+          for (const [II, LI, eI, aI, SI, yI] of XI.boxes) {
+            const fI = zI(pI(aI, SI, yI), pI(aI, SI, eI), pI(aI, LI, yI), AI.right, XI.frameEdges ? [0, 1 - SI, JI, 1 - LI] : [1 - yI, 1 - SI, 1 - eI, 1 - LI], wI.right),
+              GI = zI(pI(II, SI, yI), pI(aI, SI, yI), pI(II, LI, yI), AI.left, [II, 1 - SI, aI, 1 - LI], wI.left),
+              uI = zI(pI(II, SI, eI), pI(aI, SI, eI), pI(II, SI, yI), AI.top, XI.frameEdges ? [II, .96875, aI, 1] : [II, eI, aI, yI], wI.top);
+            for (const II of [fI, GI, uI]) hI(dI, CI, KI, II)
           }
-          return rF(wF, ZF, uF, (FF => 1 === aF[FF])), wF
+          return yI(dI, KI, fI, (II => 1 === CI[II])), dI
         }({
-          top: QF(ZF, VF, "texture"),
-          left: QF(ZF, uF, "texture"),
-          right: QF(ZF, HF, "texture")
-        }, function(FF) {
-          return "SlabBlock" === FF ? CF : "PaneBlock" === FF ? GF : "StairsBlock" === FF ? JF : AF
-        }(MF), wF, aF)))
+          top: pI(KI, XI, "texture"),
+          left: pI(KI, fI, "texture"),
+          right: pI(KI, GI, "texture")
+        }, function(II) {
+          return "SlabBlock" === II ? HI : "PaneBlock" === II ? cI : "StairsBlock" === II ? vI : TI
+        }(zI), dI, CI)))
       } else {
         const {
-          id: FF,
-          name: LF,
-          size: yF,
-          outlineWidth: EF
-        } = bF;
-        NF(FF, yF, (() => {
+          id: II,
+          name: LI,
+          size: eI,
+          outlineWidth: AI
+        } = BI;
+        uI(II, eI, (() => {
           const {
-            geometry: FF,
-            texture: VF
-          } = QF(HF, LF, "model");
-          return uF(FF, VF, yF, EF)
+            geometry: II,
+            texture: XI
+          } = pI(GI, LI, "model");
+          return fI(II, XI, eI, AI)
         }))
       }
-    }, EF.postMessage({
+    }, AI.postMessage({
       type: "started"
     })
-  }(globalThis, MF)
+  }(globalThis, zI)
 })();

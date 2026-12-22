@@ -1,22 +1,22 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  65443: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      default: () => EF
+  65548: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      default: () => AI
     });
-    const EF = function(FF, LF, yF) {
-      let EF;
+    const AI = function(II, LI, eI) {
+      let AI;
       return {
-        onCreate: FF => {
-          EF = FF
+        onCreate: II => {
+          AI = II
         },
-        onPlayerAltAction: (FF, LF, yF, VF, UF, ZF) => {
-          ZF && "Mesh" === EF.getEntityType(ZF) && ("Permanent Upgrades" === EF.getEntityName(ZF) ? EF.openShop(FF, !1, "Upgrades") : "Items" === EF.getEntityName(ZF) ? EF.openShop(FF, !1, "Items") : "Prestige" === EF.getEntityName(ZF) && EF.openShop(FF, !1, "Prestige"))
+        onPlayerAltAction: (II, LI, eI, XI, aI, KI) => {
+          KI && "Mesh" === AI.getEntityType(KI) && ("Permanent Upgrades" === AI.getEntityName(KI) ? AI.openShop(II, !1, "Upgrades") : "Items" === AI.getEntityName(KI) ? AI.openShop(II, !1, "Items") : "Prestige" === AI.getEntityName(KI) && AI.openShop(II, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

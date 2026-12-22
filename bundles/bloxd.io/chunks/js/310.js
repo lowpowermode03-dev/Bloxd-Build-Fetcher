@@ -1,265 +1,265 @@
 export const id = 310;
 export const ids = [310];
 export const modules = {
-  41806: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => kF,
-      d: () => jF,
-      f: () => OF,
-      g: () => lF,
-      k: () => mF,
-      l: () => SF,
-      p: () => oF
+  41708: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => lI,
+      i: () => tI,
+      j: () => qI,
+      m: () => RI,
+      q: () => QI,
+      u: () => rI,
+      w: () => xI
     });
-    var EF = yF(870),
-      VF = yF(104),
-      UF = yF(784),
-      ZF = yF(922),
-      pF = yF(5937),
-      uF = yF(6821),
-      HF = yF(1149),
-      NF = yF(1626),
-      rF = yF(6824),
-      AF = yF(3133),
-      CF = yF(6834),
-      JF = yF(41814),
-      GF = yF(41821),
-      eF = yF(41823);
-    const bF = 1048576,
-      vF = 1024 * bF,
-      QF = 400 * bF,
-      MF = 147456,
-      wF = .5,
-      aF = 2048,
-      RF = 1.5 * vF,
-      qF = 768 * bF,
-      gF = 560 * bF;
+    var AI = eI(896),
+      XI = eI(121),
+      aI = eI(813),
+      KI = eI(946),
+      SI = eI(5798),
+      fI = eI(6685),
+      GI = eI(1182),
+      uI = eI(1595),
+      yI = eI(6691),
+      TI = eI(3058),
+      HI = eI(6699),
+      vI = eI(41717),
+      cI = eI(41723),
+      JI = eI(41729);
+    const BI = 1048576,
+      hI = 1024 * BI,
+      pI = 400 * BI,
+      zI = 147456,
+      dI = .5,
+      CI = 2048,
+      wI = 1.5 * hI,
+      mI = 768 * BI,
+      UI = 560 * BI;
 
-    function fF(FF, LF) {
+    function sI(II, LI) {
       const {
-        os: yF,
-        deviceMemory: EF
-      } = FF;
-      if (FF.oldIosLowMem) return {
-        footprintBytes: gF,
+        os: eI,
+        deviceMemory: AI
+      } = II;
+      if (II.oldIosLowMem) return {
+        footprintBytes: UI,
         basis: "ios-old",
         namesLimit: !0
       };
-      if ("ios" === yF) switch ((0, ZF.e)(FF)) {
+      if ("ios" === eI) switch ((0, KI.i)(II)) {
         case "ipad_m":
           return {
-            footprintBytes: XF(JF.d, LF), basis: "ipad-m", namesLimit: !1
+            footprintBytes: FI(vI.c, LI), basis: "ipad-m", namesLimit: !1
           };
         case "ipad":
           return {
-            footprintBytes: qF, basis: "ipad", namesLimit: !0
+            footprintBytes: mI, basis: "ipad", namesLimit: !0
           };
         case "iphone_6gb":
           return {
-            footprintBytes: RF, basis: "iphone-6gb", namesLimit: !0
+            footprintBytes: wI, basis: "iphone-6gb", namesLimit: !0
           };
         case "iphone":
           return {
-            footprintBytes: qF, basis: "iphone", namesLimit: !0
+            footprintBytes: mI, basis: "iphone", namesLimit: !0
           }
       }
-      return "number" === typeof EF && Number.isFinite(EF) && EF > 0 ? {
-        footprintBytes: EF * vF * wF,
-        basis: `memory-${EF}`,
+      return "number" === typeof AI && Number.isFinite(AI) && AI > 0 ? {
+        footprintBytes: AI * hI * dI,
+        basis: `memory-${AI}`,
         namesLimit: !0
-      } : "android" === yF ? {
-        footprintBytes: qF,
+      } : "android" === eI ? {
+        footprintBytes: mI,
         basis: "android",
         namesLimit: !0
       } : {
-        footprintBytes: XF(JF.n, LF),
+        footprintBytes: FI(vI.k, LI),
         basis: "unreported",
         namesLimit: !1
       }
     }
 
-    function tF(FF) {
-      var LF;
-      return QF + (0, GF.d)(null !== (LF = FF.jsFloor) && void 0 !== LF ? LF : null) - GF.c
+    function WI(II) {
+      var LI;
+      return pI + (0, cI.j)(null !== (LI = II.jsFloor) && void 0 !== LI ? LI : null) - cI.g
     }
 
-    function XF(FF) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : QF) + FF * MF
+    function FI(II) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pI) + II * zI
     }
 
-    function kF() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : KF(),
-        LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UF.siteUsed;
-      if ("android" !== FF.os || "mobileAndroid" === LF) return !0;
+    function lI() {
+      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ZI(),
+        LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aI.siteUsed;
+      if ("android" !== II.os || "mobileAndroid" === LI) return !0;
       const {
-        footprintBytes: yF,
-        basis: EF
-      } = fF(FF, tF(FF));
-      return "android" === EF || yF > 2 * vF
+        footprintBytes: eI,
+        basis: AI
+      } = sI(II, WI(II));
+      return "android" === AI || eI > 2 * hI
     }
 
-    function PF(FF, LF) {
-      const yF = Math.min(FF, XF(JF.d, LF));
-      return LF + Math.max(0, yF - LF) / 2
+    function nI(II, LI) {
+      const eI = Math.min(II, FI(vI.c, LI));
+      return LI + Math.max(0, eI - LI) / 2
     }
 
-    function nF(FF, LF, yF) {
-      var VF, UF, ZF, uF, HF;
-      let NF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const AF = tF(FF);
+    function DI(II, LI, eI) {
+      var XI, aI, KI, fI, GI;
+      let uI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const TI = WI(II);
       let {
-        footprintBytes: GF,
-        basis: eF,
-        namesLimit: bF
-      } = fF(FF, AF);
-      yF && (GF = PF(GF, AF), eF += "+killed", bF = !0), null !== LF && XF(LF, AF) < GF && (GF = XF(LF, AF), eF += "+learned", bF = !0), eF += (0, CF.H)(null !== (VF = FF.x32) && void 0 !== VF ? VF : null) + (0, rF.i)(null !== (UF = FF.lowRam) && void 0 !== UF ? UF : null) + (0, pF.f)(null !== (ZF = FF.jsFloor) && void 0 !== ZF ? ZF : null), "fix" === FF.x32 && XF(aF, AF) < GF && (GF = XF(aF, AF), bF = !0), NF && (GF = PF(GF, AF), eF += "+refused", bF = !0);
-      const vF = function(FF) {
-          let LF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : QF;
-          const yF = Math.floor((FF - LF) / MF);
-          return Math.min(JF.d, Math.max(JF.j, yF))
-        }(GF, AF),
-        wF = bF && vF < JF.d ? Math.min(vF, JF.g) : vF,
-        RF = (0, JF.u)(wF);
+        footprintBytes: cI,
+        basis: JI,
+        namesLimit: BI
+      } = sI(II, TI);
+      eI && (cI = nI(cI, TI), JI += "+killed", BI = !0), null !== LI && FI(LI, TI) < cI && (cI = FI(LI, TI), JI += "+learned", BI = !0), JI += (0, HI.D)(null !== (XI = II.x32) && void 0 !== XI ? XI : null) + (0, yI.l)(null !== (aI = II.lowRam) && void 0 !== aI ? aI : null) + (0, SI.d)(null !== (KI = II.jsFloor) && void 0 !== KI ? KI : null), "fix" === II.x32 && FI(CI, TI) < cI && (cI = FI(CI, TI), BI = !0), uI && (cI = nI(cI, TI), JI += "+refused", BI = !0);
+      const hI = function(II) {
+          let LI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pI;
+          const eI = Math.floor((II - LI) / zI);
+          return Math.min(vI.c, Math.max(vI.h, eI))
+        }(cI, TI),
+        dI = BI && hI < vI.c ? Math.min(hI, vI.g) : hI,
+        wI = (0, vI.q)(dI);
       return {
-        footprintBytes: GF,
-        shedFootprintBytes: bF ? Math.max(GF, XF(wF, AF)) : null,
-        chunkCap: wF,
-        maxHorizDistance: null !== (uF = null === RF || void 0 === RF ? void 0 : RF.horizontal) && void 0 !== uF ? uF : EF.g.maxChunkHorizAddDistance,
-        maxVertDistance: null !== (HF = null === RF || void 0 === RF ? void 0 : RF.vertical) && void 0 !== HF ? HF : EF.g.maxChunkVertAddDistance,
-        basis: eF
+        footprintBytes: cI,
+        shedFootprintBytes: BI ? Math.max(cI, FI(dI, TI)) : null,
+        chunkCap: dI,
+        maxHorizDistance: null !== (fI = null === wI || void 0 === wI ? void 0 : wI.horizontal) && void 0 !== fI ? fI : AI.i.maxChunkHorizAddDistance,
+        maxVertDistance: null !== (GI = null === wI || void 0 === wI ? void 0 : wI.vertical) && void 0 !== GI ? GI : AI.i.maxChunkVertAddDistance,
+        basis: JI
       }
     }
-    let IF = null,
-      DF = null,
-      WF = null;
+    let OI = null,
+      MI = null,
+      NI = null;
 
-    function KF() {
-      var FF, LF, yF;
-      return IF ??= {
-        os: (0, VF.getOperatingSystem)(),
+    function ZI() {
+      var II, LI, eI;
+      return OI ??= {
+        os: (0, XI.getOperatingSystem)(),
         deviceMemory: navigator.deviceMemory,
-        ...(0, ZF.f)(),
-        oldIosLowMem: (0, AF.g)()
+        ...(0, KI.m)(),
+        oldIosLowMem: (0, TI.k)()
       }, {
-        ...IF,
-        x32: null !== (FF = (0, CF.E)()) && void 0 !== FF ? FF : void 0,
-        lowRam: null !== (LF = (0, rF.g)()) && void 0 !== LF ? LF : void 0,
-        jsFloor: null !== (yF = (0, pF.e)()) && void 0 !== yF ? yF : void 0
+        ...OI,
+        x32: null !== (II = (0, HI.B)()) && void 0 !== II ? II : void 0,
+        lowRam: null !== (LI = (0, yI.h)()) && void 0 !== LI ? LI : void 0,
+        jsFloor: null !== (eI = (0, SI.b)()) && void 0 !== eI ? eI : void 0
       }
     }
 
-    function cF() {
-      return nF(KF(), (0, uF.f)(), (0, HF.ib)("wasm").length > 0, oF())
+    function jI() {
+      return DI(ZI(), (0, fI.h)(), (0, GI.M)("wasm").length > 0, xI())
     }
 
-    function mF() {
-      return WF ??= (0, eF.l)(nF(KF(), null, !1, oF()).chunkCap), WF
+    function QI() {
+      return NI ??= (0, JI.n)(DI(ZI(), null, !1, xI()).chunkCap), NI
     }
-    const hF = "wasmMemoryRecord",
-      zF = {
+    const iI = "wasmMemoryRecord",
+      VI = {
         halvedAt: null,
         reloadSpent: !1
       };
 
-    function BF() {
-      let FF = null;
+    function EI() {
+      let II = null;
       try {
-        var LF;
-        FF = JSON.parse(null !== (LF = (0, NF.k)((0, NF.p)(), hF)) && void 0 !== LF ? LF : "null")
+        var LI;
+        II = JSON.parse(null !== (LI = (0, uI.q)((0, uI.y)(), iI)) && void 0 !== LI ? LI : "null")
       } catch {
-        return zF
+        return VI
       }
-      if ("object" !== typeof FF || null === FF) return zF;
+      if ("object" !== typeof II || null === II) return VI;
       const {
-        halvedAt: yF,
-        reloadSpent: EF
-      } = FF;
+        halvedAt: eI,
+        reloadSpent: AI
+      } = II;
       return {
-        halvedAt: "number" === typeof yF && Number.isFinite(yF) ? yF : null,
-        reloadSpent: !0 === EF
+        halvedAt: "number" === typeof eI && Number.isFinite(eI) ? eI : null,
+        reloadSpent: !0 === AI
       }
     }
 
-    function oF() {
-      return null !== BF().halvedAt
+    function xI() {
+      return null !== EI().halvedAt
     }
 
-    function sF(FF) {
-      const LF = (0, NF.p)(),
-        yF = JSON.stringify(FF);
+    function YI(II) {
+      const LI = (0, uI.y)(),
+        eI = JSON.stringify(II);
       try {
-        null === LF || void 0 === LF || LF.setItem(hF, yF)
+        null === LI || void 0 === LI || LI.setItem(iI, eI)
       } catch {
         return !1
       }
-      return (0, NF.k)(LF, hF) === yF
+      return (0, uI.q)(LI, iI) === eI
     }
 
-    function SF() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
-        LF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const yF = BF();
-      return null === yF.halvedAt ? sF({
-        halvedAt: FF,
-        reloadSpent: LF
-      }) ? (WF = null, DF = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : yF.reloadSpent ? "spent" : sF({
-        ...yF,
+    function rI() {
+      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
+        LI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const eI = EI();
+      return null === eI.halvedAt ? YI({
+        halvedAt: II,
+        reloadSpent: LI
+      }) ? (NI = null, MI = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : eI.reloadSpent ? "spent" : YI({
+        ...eI,
         reloadSpent: !0
       }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
     }
 
-    function lF() {
-      return DF ??= cF(), DF
+    function RI() {
+      return MI ??= jI(), MI
     }
 
-    function OF() {
-      var FF;
-      return (null !== (FF = DF) && void 0 !== FF ? FF : cF()).basis
+    function qI() {
+      var II;
+      return (null !== (II = MI) && void 0 !== II ? II : jI()).basis
     }
 
-    function jF(FF, LF) {
-      return FF.setChunkCap(LF.chunkCap)
+    function tI(II, LI) {
+      return II.setChunkCap(LI.chunkCap)
     }
   },
-  41821: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => rF,
-      c: () => ZF,
-      d: () => NF,
-      f: () => HF
+  41723: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => yI,
+      g: () => KI,
+      j: () => uI,
+      l: () => GI
     });
-    var EF = yF(41556);
-    const VF = 216 * EF.c,
-      UF = 92 * EF.b,
-      ZF = 64 * EF.c,
-      pF = 136 * EF.c,
-      uF = 16 * EF.c;
+    var AI = eI(41442);
+    const XI = 216 * AI.g,
+      aI = 92 * AI.c,
+      KI = 64 * AI.g,
+      SI = 136 * AI.g,
+      fI = 16 * AI.g;
 
-    function HF() {
-      var FF, LF;
-      return null !== (FF = null === (LF = performance.memory) || void 0 === LF ? void 0 : LF.iG) && void 0 !== FF ? FF : null
+    function GI() {
+      var II, LI;
+      return null !== (II = null === (LI = performance.memory) || void 0 === LI ? void 0 : LI.Bp) && void 0 !== II ? II : null
     }
 
-    function NF(FF) {
-      return "floor" === FF ? pF : ZF
+    function uI(II) {
+      return "floor" === II ? SI : KI
     }
-    class rF {
-      constructor(FF, LF) {
-        this.budgetBytes = FF, this.reads = LF, this.estimate = null, this.shedAt = null, this.peak = null
+    class yI {
+      constructor(II, LI) {
+        this.budgetBytes = II, this.reads = LI, this.estimate = null, this.shedAt = null, this.peak = null
       }
-      read(FF) {
-        var LF, yF;
-        const EF = this.reads.storedChunks(),
-          ZF = this.reads.gpuBytes(),
-          pF = Math.max(null !== (LF = this.reads.jsHeapBytes()) && void 0 !== LF ? LF : 0, this.reads.jsHeapFloorBytes),
-          uF = VF + FF + pF + ZF + EF * UF;
+      read(II) {
+        var LI, eI;
+        const AI = this.reads.storedChunks(),
+          KI = this.reads.gpuBytes(),
+          SI = Math.max(null !== (LI = this.reads.jsHeapBytes()) && void 0 !== LI ? LI : 0, this.reads.jsHeapFloorBytes),
+          fI = XI + II + SI + KI + AI * aI;
         this.estimate = {
-          wasmBytes: FF,
-          jsHeapBytes: pF,
-          gpuBytes: ZF,
-          storedChunks: EF,
-          totalBytes: uF
-        }, this.peak = Math.max(null !== (yF = this.peak) && void 0 !== yF ? yF : 0, uF)
+          wasmBytes: II,
+          jsHeapBytes: SI,
+          gpuBytes: KI,
+          storedChunks: AI,
+          totalBytes: fI
+        }, this.peak = Math.max(null !== (eI = this.peak) && void 0 !== eI ? eI : 0, fI)
       }
       peakBytes() {
         return this.peak
@@ -269,36 +269,36 @@ export const modules = {
       }
       takeShed() {
         const {
-          estimate: FF,
-          budgetBytes: LF,
-          shedAt: yF
+          estimate: II,
+          budgetBytes: LI,
+          shedAt: eI
         } = this;
-        return !(null === FF || null === LF || FF.totalBytes < LF || null !== yF && FF.totalBytes < yF + uF) && (this.shedAt = FF.totalBytes, !0)
+        return !(null === II || null === LI || II.totalBytes < LI || null !== eI && II.totalBytes < eI + fI) && (this.shedAt = II.totalBytes, !0)
       }
       describe() {
         const {
-          estimate: FF,
-          budgetBytes: LF
+          estimate: II,
+          budgetBytes: LI
         } = this;
-        return null === FF ? null : `estimate ${(0,EF.e)(FF.totalBytes)} MiB of budget ${null===LF?"none":(0,EF.e)(LF)}: wasm ${(0,EF.e)(FF.wasmBytes)} js ${(0,EF.e)(FF.jsHeapBytes)} gpu ${(0,EF.e)(FF.gpuBytes)} chunks ${FF.storedChunks}`
+        return null === II ? null : `estimate ${(0,AI.i)(II.totalBytes)} MiB of budget ${null===LI?"none":(0,AI.i)(LI)}: wasm ${(0,AI.i)(II.wasmBytes)} js ${(0,AI.i)(II.jsHeapBytes)} gpu ${(0,AI.i)(II.gpuBytes)} chunks ${II.storedChunks}`
       }
       snapshot() {
         const {
-          estimate: FF,
-          budgetBytes: LF
+          estimate: II,
+          budgetBytes: LI
         } = this;
         return {
-          ...null === FF ? {} : {
-            footprintMiB: Number((0, EF.e)(FF.totalBytes)),
-            footprintJsMiB: Number((0, EF.e)(FF.jsHeapBytes)),
-            gpuMiB: Number((0, EF.e)(FF.gpuBytes)),
-            storedChunks: FF.storedChunks
+          ...null === II ? {} : {
+            footprintMiB: Number((0, AI.i)(II.totalBytes)),
+            footprintJsMiB: Number((0, AI.i)(II.jsHeapBytes)),
+            gpuMiB: Number((0, AI.i)(II.gpuBytes)),
+            storedChunks: II.storedChunks
           },
-          footprintBudgetMiB: null === LF ? -1 : Number((0, EF.e)(LF))
+          footprintBudgetMiB: null === LI ? -1 : Number((0, AI.i)(LI))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

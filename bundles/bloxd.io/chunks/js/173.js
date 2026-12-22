@@ -1,28 +1,28 @@
 export const id = 173;
 export const ids = [173];
 export const modules = {
-  54963: (FF, LF, yF) => {
-    yF.r(LF), yF.d(LF, {
-      onCreatorPurchaseGameMessage: () => sL
+  55051: (II, LI, eI) => {
+    eI.r(LI), eI.d(LI, {
+      onCreatorPurchaseGameMessage: () => YL
     });
-    var EF = yF(2639),
-      VF = yF(42255),
-      UF = yF(1789),
-      ZF = yF(1965),
-      pF = yF(4877),
-      uF = yF(3234),
-      HF = yF(5660);
-    yF(4683);
-    var NF = yF(1469),
-      rF = yF(4648),
-      AF = yF(4183),
-      CF = yF(70),
-      JF = yF(1302),
-      GF = yF.n(JF),
-      eF = yF(1936);
-    class bF {
-      constructor(FF, LF) {
-        this.delayMs = FF, this.now = LF, this.readyAt = null, this.pressStartedAt = null
+    var AI = eI(2532),
+      XI = eI(42139),
+      aI = eI(1736),
+      KI = eI(1887),
+      SI = eI(4802),
+      fI = eI(3137),
+      GI = eI(5527);
+    eI(4599);
+    var uI = eI(1438),
+      yI = eI(4558),
+      TI = eI(4089),
+      HI = eI(73),
+      vI = eI(1309),
+      cI = eI.n(vI),
+      JI = eI(1853);
+    class BI {
+      constructor(II, LI) {
+        this.delayMs = II, this.now = LI, this.readyAt = null, this.pressStartedAt = null
       }
       open() {
         this.readyAt = this.now() + this.delayMs
@@ -34,177 +34,177 @@ export const modules = {
         this.pressStartedAt = this.now()
       }
       takeClick() {
-        const FF = this.pressStartedAt;
-        return this.pressStartedAt = null, !(null === this.readyAt || !this.isReady()) && (null === FF || FF >= this.readyAt)
+        const II = this.pressStartedAt;
+        return this.pressStartedAt = null, !(null === this.readyAt || !this.isReady()) && (null === II || II >= this.readyAt)
       }
     }
 
-    function vF(FF) {
-      const [LF, yF] = (0, CF.useState)(!1);
-      return (0, CF.useEffect)((() => {
-        FF.open();
-        const LF = setTimeout((() => {
-          yF(!0)
-        }), FF.delayMs);
+    function hI(II) {
+      const [LI, eI] = (0, HI.useState)(!1);
+      return (0, HI.useEffect)((() => {
+        II.open();
+        const LI = setTimeout((() => {
+          eI(!0)
+        }), II.delayMs);
         return () => {
-          clearTimeout(LF)
+          clearTimeout(LI)
         }
-      }), [FF]), {
-        ready: LF,
+      }), [II]), {
+        ready: LI,
         wrapperProps: {
-          "data-pad-arming": LF ? void 0 : "",
+          "data-pad-arming": LI ? void 0 : "",
           onPointerDownCapture: () => {
-            FF.pressStarted()
+            II.pressStarted()
           },
-          onKeyDownCapture: LF => {
-            if ("Enter" === LF.key || " " === LF.key) return LF.repeat || !FF.isReady() ? (LF.preventDefault(), void LF.stopPropagation()) : void FF.pressStarted()
+          onKeyDownCapture: LI => {
+            if ("Enter" === LI.key || " " === LI.key) return LI.repeat || !II.isReady() ? (LI.preventDefault(), void LI.stopPropagation()) : void II.pressStarted()
           }
         }
       }
     }
-    var QF = yF(1343);
-    const MF = 3e3;
+    var pI = eI(1336);
+    const zI = 3e3;
 
-    function wF(FF) {
+    function dI(II) {
       let {
-        disabled: LF = !1,
-        loading: yF = !1,
-        onBuy: EF,
-        analyticsClick: VF,
-        children: UF
-      } = FF;
-      const [pF] = (0, CF.useState)((() => new bF(MF, (() => performance.now())))), {
-        ready: uF,
-        wrapperProps: HF
-      } = vF(pF);
-      return (0, QF.jsxs)("div", {
-        className: GF()("CreatorPurchaseBuy", {
-          CreatorPurchaseBuyFilling: !uF
+        disabled: LI = !1,
+        loading: eI = !1,
+        onBuy: AI,
+        analyticsClick: XI,
+        children: aI
+      } = II;
+      const [SI] = (0, HI.useState)((() => new BI(zI, (() => performance.now())))), {
+        ready: fI,
+        wrapperProps: GI
+      } = hI(SI);
+      return (0, pI.jsxs)("div", {
+        className: cI()("CreatorPurchaseBuy", {
+          CreatorPurchaseBuyFilling: !fI
         }),
-        ...HF,
-        children: [(0, QF.jsx)(eF.i, {
-          disabled: LF,
-          loading: yF,
+        ...GI,
+        children: [(0, pI.jsx)(JI.k, {
+          disabled: LI,
+          loading: eI,
           padDefaultFocus: !0,
           onClick: () => {
-            pF.takeClick() && null === document.pointerLockElement && (VF && (0, ZF.reportAnalyticsClick)(VF), EF())
+            SI.takeClick() && null === document.pointerLockElement && (XI && (0, KI.reportAnalyticsClick)(XI), AI())
           },
-          children: UF
-        }), (0, QF.jsx)("div", {
+          children: aI
+        }), (0, pI.jsx)("div", {
           className: "CreatorPurchaseBuyBar",
           style: {
-            animationDuration: `${MF}ms`
+            animationDuration: `${zI}ms`
           }
         })]
       })
     }
-    var aF = yF(4711),
-      RF = yF(4836),
-      qF = yF(4978),
-      gF = yF(4999),
-      fF = yF(2950),
-      tF = yF(9670),
-      XF = yF(1583),
-      kF = yF(1824),
-      PF = yF(2783),
-      nF = yF(1945);
+    var CI = eI(4629),
+      wI = eI(4777),
+      mI = eI(4917),
+      UI = eI(4938),
+      sI = eI(2896),
+      WI = eI(9522),
+      FI = eI(1559),
+      lI = eI(1771),
+      nI = eI(2706),
+      DI = eI(1864);
 
-    function IF(FF) {
+    function OI(II) {
       let {
-        title: LF,
-        aside: yF
-      } = FF;
-      return (0, QF.jsxs)(XF.e, {
+        title: LI,
+        aside: eI
+      } = II;
+      return (0, pI.jsxs)(FI.c, {
         className: "CreatorPurchaseHeader",
-        children: [(0, QF.jsx)("span", {
+        children: [(0, pI.jsx)("span", {
           className: "CreatorPurchaseTitle",
-          children: LF
-        }), yF]
+          children: LI
+        }), eI]
       })
     }
 
-    function DF(FF) {
+    function MI(II) {
       let {
-        kind: LF
-      } = FF;
+        kind: LI
+      } = II;
       const {
-        t: yF
-      } = (0, NF.H)();
-      return (0, QF.jsxs)("div", {
+        t: eI
+      } = (0, uI.C)();
+      return (0, pI.jsxs)("div", {
         className: "CreatorPurchaseTestNotice",
-        children: [(0, QF.jsx)("div", {
-          children: yF("creatorPurchase:testFree")
-        }), "membership" === LF && (0, QF.jsx)("div", {
-          children: yF("creatorPurchase:testMembershipEnds")
+        children: [(0, pI.jsx)("div", {
+          children: eI("creatorPurchase:testFree")
+        }), "membership" === LI && (0, pI.jsx)("div", {
+          children: eI("creatorPurchase:testMembershipEnds")
         })]
       })
     }
 
-    function WF(FF) {
+    function NI(II) {
       let {
-        icon: LF,
-        className: yF
-      } = FF;
-      return (0, QF.jsxs)("div", {
-        className: yF,
-        children: [(0, tF.m)(LF) && (0, QF.jsx)(kF.b, {
-          name: LF
-        }), !(0, tF.m)(LF) && (0, QF.jsx)(PF.d, {
-          itemName: LF,
+        icon: LI,
+        className: eI
+      } = II;
+      return (0, pI.jsxs)("div", {
+        className: eI,
+        children: [(0, WI.o)(LI) && (0, pI.jsx)(lI.d, {
+          name: LI
+        }), !(0, WI.o)(LI) && (0, pI.jsx)(nI.b, {
+          itemName: LI,
           amount: 0
         })]
       })
     }
 
-    function KF(FF) {
+    function ZI(II) {
       let {
-        prompt: LF,
-        price: yF
-      } = FF;
-      return (0, QF.jsxs)("div", {
-        className: GF()("PremiumCurrencyPurchaseCard", {
-          CreatorPurchaseCardPriced: Boolean(yF)
+        prompt: LI,
+        price: eI
+      } = II;
+      return (0, pI.jsxs)("div", {
+        className: cI()("PremiumCurrencyPurchaseCard", {
+          CreatorPurchaseCardPriced: Boolean(eI)
         }),
-        children: [(0, QF.jsx)(WF, {
-          icon: LF.icon,
+        children: [(0, pI.jsx)(NI, {
+          icon: LI.icon,
           className: "PremiumCurrencyPurchaseIcon CreatorPurchaseIcon"
-        }), (0, QF.jsxs)("div", {
+        }), (0, pI.jsxs)("div", {
           className: "PremiumCurrencyPurchaseCardText",
-          children: [(0, QF.jsx)("b", {
-            children: LF.name
-          }), "" !== LF.description && (0, QF.jsx)("span", {
+          children: [(0, pI.jsx)("b", {
+            children: LI.name
+          }), "" !== LI.description && (0, pI.jsx)("span", {
             className: "CreatorPurchaseDescription",
-            children: LF.description
+            children: LI.description
           })]
-        }), yF]
+        }), eI]
       })
     }
 
-    function cF(FF) {
+    function jI(II) {
       let {
-        hint: LF,
-        label: yF
-      } = FF;
-      return (0, QF.jsxs)(QF.Fragment, {
-        children: [(0, QF.jsx)("div", {
+        hint: LI,
+        label: eI
+      } = II;
+      return (0, pI.jsxs)(pI.Fragment, {
+        children: [(0, pI.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: LF
-        }), (0, QF.jsx)(eF.i, {
+          children: LI
+        }), (0, pI.jsx)(JI.k, {
           loading: !0,
           className: "CreatorPurchaseWait",
-          children: yF
+          children: eI
         })]
       })
     }
 
-    function mF(FF) {
+    function QI(II) {
       let {
-        messageKey: LF,
-        onRetry: yF
-      } = FF;
-      return (0, QF.jsx)(gF.f, {
-        messageKey: LF,
-        retry: yF,
+        messageKey: LI,
+        onRetry: eI
+      } = II;
+      return (0, pI.jsx)(UI.h, {
+        messageKey: LI,
+        retry: eI,
         unwrapped: !0,
         noticeClassName: "CreatorPurchaseNotice",
         buttonClassName: "CreatorPurchaseRetry",
@@ -212,212 +212,212 @@ export const modules = {
       })
     }
 
-    function hF() {
-      return (0, QF.jsx)("div", {
+    function iI() {
+      return (0, pI.jsx)("div", {
         className: "CreatorPurchaseBundlesLoading",
-        children: (0, QF.jsx)(nF.c, {})
+        children: (0, pI.jsx)(DI.e, {})
       })
     }
 
-    function zF(FF) {
+    function VI(II) {
       let {
         ending: {
-          messageKey: LF,
-          tone: yF
+          messageKey: LI,
+          tone: eI
         },
-        item: EF
-      } = FF;
+        item: AI
+      } = II;
       const {
-        t: VF
-      } = (0, NF.H)();
-      return (0, QF.jsx)("div", {
-        className: GF()("CreatorPurchaseNotice", {
-          CreatorPurchaseFailed: "failed" === yF
+        t: XI
+      } = (0, uI.C)();
+      return (0, pI.jsx)("div", {
+        className: cI()("CreatorPurchaseNotice", {
+          CreatorPurchaseFailed: "failed" === eI
         }),
-        children: VF(LF, {
-          item: EF
+        children: XI(LI, {
+          item: AI
         })
       })
     }
 
-    function BF(FF) {
-      var LF;
+    function EI(II) {
+      var LI;
       let {
-        shortBy: yF,
-        source: EF,
-        onPaid: VF,
-        onLogIn: UF,
-        onOpenStore: ZF
-      } = FF;
+        shortBy: eI,
+        source: AI,
+        onPaid: XI,
+        onLogIn: aI,
+        onOpenStore: KI
+      } = II;
       const {
-        t: pF
-      } = (0, NF.H)(), {
-        bundles: uF,
-        loadFailed: HF,
-        retry: rF,
-        purchaseUnderWay: JF,
-        notice: eF,
-        buyBundle: bF
-      } = (0, aF.d)(UF), [vF, MF] = (0, CF.useState)(null), tF = (0, QF.jsx)("div", {
+        t: SI
+      } = (0, uI.C)(), {
+        bundles: fI,
+        loadFailed: GI,
+        retry: yI,
+        purchaseUnderWay: vI,
+        notice: JI,
+        buyBundle: BI
+      } = (0, CI.c)(aI), [hI, zI] = (0, HI.useState)(null), WI = (0, pI.jsx)("div", {
         className: "CreatorPurchaseShort SmallTextBold",
-        children: pF("creatorPurchase:shortBy", {
-          amount: yF.toLocaleString()
+        children: SI("creatorPurchase:shortBy", {
+          amount: eI.toLocaleString()
         })
       });
-      if (HF) return (0, QF.jsxs)(QF.Fragment, {
-        children: [tF, (0, QF.jsx)(mF, {
+      if (GI) return (0, pI.jsxs)(pI.Fragment, {
+        children: [WI, (0, pI.jsx)(QI, {
           messageKey: "homePage:premiumCurrencyBundlesUnavailable",
-          onRetry: rF
+          onRetry: yI
         })]
       });
-      if (!uF) return (0, QF.jsxs)(QF.Fragment, {
-        children: [tF, (0, QF.jsx)(hF, {})]
+      if (!fI) return (0, pI.jsxs)(pI.Fragment, {
+        children: [WI, (0, pI.jsx)(iI, {})]
       });
       const {
-        suggested: XF,
-        covers: kF
-      } = (0, RF.d)(uF, yF), PF = null !== (LF = XF.find((FF => FF.sku === vF))) && void 0 !== LF ? LF : XF[0], nF = PF.amount - yF, IF = kF ? PF === XF[0] ? "covers" : "upsell" : "short";
-      return (0, QF.jsxs)(QF.Fragment, {
-        children: [tF, (0, QF.jsx)("div", {
+        suggested: FI,
+        covers: lI
+      } = (0, wI.b)(fI, eI), nI = null !== (LI = FI.find((II => II.sku === hI))) && void 0 !== LI ? LI : FI[0], DI = nI.amount - eI, OI = lI ? nI === FI[0] ? "covers" : "upsell" : "short";
+      return (0, pI.jsxs)(pI.Fragment, {
+        children: [WI, (0, pI.jsx)("div", {
           className: "CreatorPurchaseBundles",
-          children: XF.map((FF => {
-            const LF = FF === PF;
-            return (0, QF.jsxs)("button", {
+          children: FI.map((II => {
+            const LI = II === nI;
+            return (0, pI.jsxs)("button", {
               type: "button",
-              className: GF()("CreatorPurchaseBundle", {
-                Selected: LF
+              className: cI()("CreatorPurchaseBundle", {
+                Selected: LI
               }),
-              "aria-pressed": LF,
-              disabled: JF,
+              "aria-pressed": LI,
+              disabled: vI,
               onClick: () => {
-                MF(FF.sku)
+                zI(II.sku)
               },
-              children: [(0, QF.jsxs)("span", {
+              children: [(0, pI.jsxs)("span", {
                 className: "CreatorPurchaseBundleGems",
-                children: [(0, QF.jsx)(AF.j, {
-                  amount: FF.amount,
+                children: [(0, pI.jsx)(TI.k, {
+                  amount: II.amount,
                   className: "CreatorPurchaseBundleAmount"
-                }), kF && FF !== XF[0] && (0, QF.jsx)("span", {
+                }), lI && II !== FI[0] && (0, pI.jsx)("span", {
                   className: "CreatorPurchaseBundleRecommended",
-                  children: pF("creatorPurchase:recommended")
+                  children: SI("creatorPurchase:recommended")
                 })]
-              }), (0, QF.jsx)("span", {
+              }), (0, pI.jsx)("span", {
                 className: "CreatorPurchaseBundlePrice",
-                children: (0, qF.g)(FF.package)
+                children: (0, mI.g)(II.package)
               })]
-            }, FF.sku)
+            }, II.sku)
           }))
-        }), kF && nF > 0 && (0, QF.jsx)("div", {
+        }), lI && DI > 0 && (0, pI.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: pF("creatorPurchase:leftOver", {
-            amount: nF.toLocaleString()
+          children: SI("creatorPurchase:leftOver", {
+            amount: DI.toLocaleString()
           })
-        }), !kF && (0, QF.jsx)(fF.e, {
+        }), !lI && (0, pI.jsx)(sI.b, {
           className: "CreatorPurchaseMoreGems",
-          onClick: ZF,
-          children: pF("creatorPurchase:getMoreGems")
-        }), (0, QF.jsx)(gF.e, {
-          notice: eF,
+          onClick: KI,
+          children: SI("creatorPurchase:getMoreGems")
+        }), (0, pI.jsx)(UI.d, {
+          notice: JI,
           className: "CreatorPurchaseNotice"
-        }), (0, QF.jsx)(wF, {
-          loading: JF,
+        }), (0, pI.jsx)(dI, {
+          loading: vI,
           analyticsClick: {
             id: "creator_purchase.bundle_suggestion",
-            value: `${PF.sku}:${IF}`
+            value: `${nI.sku}:${OI}`
           },
           onBuy: () => {
-            !async function(FF) {
-              const LF = await bF(FF, EF);
-              kF && "completed" === LF.kind && VF()
-            }(PF)
+            !async function(II) {
+              const LI = await BI(II, AI);
+              lI && "completed" === LI.kind && XI()
+            }(nI)
           },
-          children: pF("general:buy")
+          children: SI("general:buy")
         })]
       })
     }
-    var oF = yF(2992),
-      sF = yF(39385);
+    var xI = eI(2940),
+      YI = eI(39278);
 
-    function SF(FF) {
+    function rI(II) {
       let {
-        prompt: LF,
-        buy: yF,
-        store: EF,
-        data: VF,
-        spendable: UF,
-        shortOutcome: ZF,
-        endings: pF,
-        gaveUp: uF,
-        onShort: HF
-      } = FF;
-      const NF = (0, oF.c)(),
-        [rF, AF] = (0, CF.useState)({
+        prompt: LI,
+        buy: eI,
+        store: AI,
+        data: XI,
+        spendable: aI,
+        shortOutcome: KI,
+        endings: SI,
+        gaveUp: fI,
+        onShort: GI
+      } = II;
+      const uI = (0, xI.c)(),
+        [yI, TI] = (0, HI.useState)({
           kind: "choose"
         }),
-        JF = (0, CF.useCallback)((() => {
+        vI = (0, HI.useCallback)((() => {
           (async () => {
-            let FF;
-            AF({
+            let II;
+            TI({
               kind: "buying"
             });
             try {
-              FF = await yF(LF.price)
-            } catch (VF) {
-              console.error("Creator purchase: sending failed", LF.sku, VF), FF = "failed"
+              II = await eI(LI.price)
+            } catch (XI) {
+              console.error("Creator purchase: sending failed", LI.sku, XI), II = "failed"
             }
-            if ("purchased" !== FF) {
-              if (NF.current) FF === ZF ? (await HF(), NF.current && AF({
+            if ("purchased" !== II) {
+              if (uI.current) II === KI ? (await GI(), uI.current && TI({
                 kind: "choose"
-              })) : AF({
+              })) : TI({
                 kind: "ended",
-                ending: pF[FF]
+                ending: SI[II]
               })
-            } else LF.isTest || EF.refresh()
+            } else LI.isTest || AI.refresh()
           })()
-        }), [yF, pF, NF, HF, LF.isTest, LF.price, LF.sku, ZF, EF]);
-      (0, sF.c)({
-        waiting: "awaiting" === rF.kind,
-        store: EF,
-        data: VF,
-        arrived: FF => null !== FF && UF(FF) >= LF.price,
-        onArrived: JF,
+        }), [eI, SI, uI, GI, LI.isTest, LI.price, LI.sku, KI, AI]);
+      (0, YI.d)({
+        waiting: "awaiting" === yI.kind,
+        store: AI,
+        data: XI,
+        arrived: II => null !== II && aI(II) >= LI.price,
+        onArrived: vI,
         onGaveUp: () => {
-          AF({
+          TI({
             kind: "ended",
-            ending: uF
+            ending: fI
           })
         }
       });
-      const GF = (0, CF.useCallback)((() => {
-        AF((FF => "choose" === FF.kind ? {
+      const cI = (0, HI.useCallback)((() => {
+        TI((II => "choose" === II.kind ? {
           kind: "awaiting"
-        } : FF))
+        } : II))
       }), []);
       return {
-        step: rF,
-        purchase: JF,
-        onPaid: GF
+        step: yI,
+        purchase: vI,
+        onPaid: cI
       }
     }
 
-    function lF(FF) {
+    function RI(II) {
       let {
-        skip: LF = !1,
-        watch: yF
+        skip: LI = !1,
+        watch: eI
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const EF = (0, oF.c)(),
-        [VF, UF] = (0, CF.useState)(!LF),
-        ZF = (0, CF.useCallback)((async () => {
-          UF(!0), await FF.refresh(), EF.current && UF(!1)
-        }), [EF, FF]);
-      return (0, CF.useEffect)((() => {
-        LF || ZF()
-      }), [ZF, LF]), (0, CF.useEffect)((() => LF || null === yF || void 0 === yF ? void 0 : yF()), [LF, yF]), {
-        reading: VF,
-        read: ZF
+      const AI = (0, xI.c)(),
+        [XI, aI] = (0, HI.useState)(!LI),
+        KI = (0, HI.useCallback)((async () => {
+          aI(!0), await II.refresh(), AI.current && aI(!1)
+        }), [AI, II]);
+      return (0, HI.useEffect)((() => {
+        LI || KI()
+      }), [KI, LI]), (0, HI.useEffect)((() => LI || null === eI || void 0 === eI ? void 0 : eI()), [LI, eI]), {
+        reading: XI,
+        read: KI
       }
     }
-    const OF = {
+    const qI = {
         priceChanged: {
           messageKey: "creatorPurchase:priceChanged",
           tone: "failed"
@@ -431,268 +431,268 @@ export const modules = {
           tone: "failed"
         }
       },
-      jF = {
+      tI = {
         messageKey: "creatorPurchase:gemsOnTheWay",
         tone: "info"
       };
 
-    function YF() {
-      return rF.premiumCurrencyWalletStore.refresh()
+    function gI() {
+      return yI.premiumCurrencyWalletStore.refresh()
     }
 
-    function xF(FF) {
-      var LF, yF;
+    function PI(II) {
+      var LI, eI;
       let {
-        prompt: EF,
-        buy: VF,
-        onLogIn: UF,
-        onOpenStore: ZF
-      } = FF;
+        prompt: AI,
+        buy: XI,
+        onLogIn: aI,
+        onOpenStore: KI
+      } = II;
       const {
-        t: pF
-      } = (0, NF.H)(), uF = (0, rF.usePremiumCurrencyWalletState)(), HF = null !== (LF = null === (yF = uF.data) || void 0 === yF ? void 0 : yF.balance) && void 0 !== LF ? LF : null, CF = lF(rF.premiumCurrencyWalletStore, {
-        skip: EF.isTest
+        t: SI
+      } = (0, uI.C)(), fI = (0, yI.usePremiumCurrencyWalletState)(), GI = null !== (LI = null === (eI = fI.data) || void 0 === eI ? void 0 : eI.balance) && void 0 !== LI ? LI : null, HI = RI(yI.premiumCurrencyWalletStore, {
+        skip: AI.isTest
       }), {
-        step: JF,
-        purchase: GF,
-        onPaid: eF
-      } = SF({
-        prompt: EF,
-        buy: VF,
-        store: rF.premiumCurrencyWalletStore,
-        data: uF.data,
-        spendable: FF => FF.balance,
+        step: vI,
+        purchase: cI,
+        onPaid: JI
+      } = rI({
+        prompt: AI,
+        buy: XI,
+        store: yI.premiumCurrencyWalletStore,
+        data: fI.data,
+        spendable: II => II.balance,
         shortOutcome: "notEnough",
-        endings: OF,
-        gaveUp: jF,
-        onShort: YF
-      }), bF = EF.isTest || null === HF ? 0 : EF.price - HF, vF = null === HF && !EF.isTest, MF = "choose" === JF.kind && vF && uF.failed && !CF.reading, aF = EF.name, RF = "choose" === JF.kind && bF <= 0 && !MF, qF = ("choose" === JF.kind || "awaiting" === JF.kind) && !RF;
-      return (0, QF.jsxs)("div", {
+        endings: qI,
+        gaveUp: tI,
+        onShort: gI
+      }), BI = AI.isTest || null === GI ? 0 : AI.price - GI, hI = null === GI && !AI.isTest, zI = "choose" === vI.kind && hI && fI.failed && !HI.reading, CI = AI.name, wI = "choose" === vI.kind && BI <= 0 && !zI, mI = ("choose" === vI.kind || "awaiting" === vI.kind) && !wI;
+      return (0, pI.jsxs)("div", {
         className: "PremiumCurrencyPurchase CreatorPurchase",
-        children: [(0, QF.jsx)(IF, {
-          title: pF("creatorPurchase:title", {
-            item: aF
+        children: [(0, pI.jsx)(OI, {
+          title: SI("creatorPurchase:title", {
+            item: CI
           }),
-          aside: !EF.isTest && !MF && (0, QF.jsx)(AF.j, {
-            amount: HF,
+          aside: !AI.isTest && !zI && (0, pI.jsx)(TI.k, {
+            amount: GI,
             className: "CreatorPurchaseBalance",
-            children: (0, QF.jsx)("span", {
-              children: pF("creatorPurchase:owned")
+            children: (0, pI.jsx)("span", {
+              children: SI("creatorPurchase:owned")
             })
           })
-        }), (0, QF.jsx)(KF, {
-          prompt: EF,
-          price: qF && (0, QF.jsx)(AF.j, {
-            amount: EF.price,
+        }), (0, pI.jsx)(ZI, {
+          prompt: AI,
+          price: mI && (0, pI.jsx)(TI.k, {
+            amount: AI.price,
             className: "CreatorPurchasePrice"
           })
-        }), EF.isTest && (0, QF.jsx)(DF, {
+        }), AI.isTest && (0, pI.jsx)(MI, {
           kind: "product"
-        }), MF && (0, QF.jsx)(mF, {
+        }), zI && (0, pI.jsx)(QI, {
           messageKey: "creatorPurchase:balanceFailed",
           onRetry: () => {
-            CF.read()
+            HI.read()
           }
-        }), "choose" === JF.kind && bF > 0 && (0, QF.jsx)(BF, {
-          shortBy: bF,
-          source: (gF = EF.sku, `creatorProduct:${gF}`),
-          onPaid: eF,
-          onLogIn: UF,
-          onOpenStore: ZF
-        }), RF && (0, QF.jsx)(wF, {
-          disabled: vF,
-          loading: vF,
+        }), "choose" === vI.kind && BI > 0 && (0, pI.jsx)(EI, {
+          shortBy: BI,
+          source: (UI = AI.sku, `creatorProduct:${UI}`),
+          onPaid: JI,
+          onLogIn: aI,
+          onOpenStore: KI
+        }), wI && (0, pI.jsx)(dI, {
+          disabled: hI,
+          loading: hI,
           analyticsClick: {
             id: "creator_purchase.confirm",
-            value: EF.sku
+            value: AI.sku
           },
-          onBuy: GF,
-          children: (0, QF.jsxs)("span", {
+          onBuy: cI,
+          children: (0, pI.jsxs)("span", {
             className: "PremiumCurrencyPurchaseBuy",
-            children: [pF("general:buy"), (0, QF.jsx)("span", {
+            children: [SI("general:buy"), (0, pI.jsx)("span", {
               children: "\xb7"
-            }), (0, QF.jsx)(AF.j, {
-              amount: EF.price
+            }), (0, pI.jsx)(TI.k, {
+              amount: AI.price
             })]
           })
-        }, vF ? "awaitingBalance" : "ready"), ("awaiting" === JF.kind || "buying" === JF.kind) && (0, QF.jsx)(cF, {
-          hint: "awaiting" === JF.kind ? pF("creatorPurchase:awaitingGems") : pF("creatorPurchase:buying", {
-            item: aF
+        }, hI ? "awaitingBalance" : "ready"), ("awaiting" === vI.kind || "buying" === vI.kind) && (0, pI.jsx)(jI, {
+          hint: "awaiting" === vI.kind ? SI("creatorPurchase:awaitingGems") : SI("creatorPurchase:buying", {
+            item: CI
           }),
-          label: pF("general:buy")
-        }), "ended" === JF.kind && (0, QF.jsx)(zF, {
-          ending: JF.ending,
-          item: aF
+          label: SI("general:buy")
+        }), "ended" === vI.kind && (0, pI.jsx)(VI, {
+          ending: vI.ending,
+          item: CI
         })]
       });
-      var gF
+      var UI
     }
-    var TF = yF(2749),
-      iF = yF(9951),
-      dF = yF(4656),
-      FL = yF(5719),
-      LL = yF(10004),
-      yL = yF(2753),
-      EL = yF(2718),
-      VL = yF(3187),
-      UL = yF(10028),
-      ZL = yF(439),
-      pL = yF(5062),
-      uL = yF(5081),
-      HL = yF(9953),
-      NL = yF(9964),
-      rL = yF(9972),
-      AL = yF(4129),
-      CL = yF(5312),
-      JL = yF(5055);
+    var bI = eI(2660),
+      kI = eI(9772),
+      oI = eI(4563),
+      IL = eI(5586),
+      LL = eI(9835),
+      eL = eI(2665),
+      AL = eI(2629),
+      XL = eI(3092),
+      aL = eI(9850),
+      KL = eI(441),
+      SL = eI(4981),
+      fL = eI(5e3),
+      GL = eI(9779),
+      uL = eI(9792),
+      yL = eI(9801),
+      TL = eI(4046),
+      HL = eI(5182),
+      vL = eI(4973);
 
-    function GL(FF) {
+    function cL(II) {
       let {
-        item: LF,
-        coresNeeded: yF,
-        sku: EF,
-        upgrading: VF,
-        heldPlan: UF,
-        noPlan: ZF,
-        tooFewSold: pF,
-        onPaid: uF,
-        onLogIn: HF
-      } = FF;
+        item: LI,
+        coresNeeded: eI,
+        sku: AI,
+        upgrading: XI,
+        heldPlan: aI,
+        noPlan: KI,
+        tooFewSold: SI,
+        onPaid: fI,
+        onLogIn: GI
+      } = II;
       const {
-        t: rF
-      } = (0, NF.H)(), {
-        plans: AF,
-        loadFailed: CF,
-        retry: JF,
-        purchaseUnderWay: GF,
-        subscribeHeld: eF,
-        notice: bF,
-        subscribePlan: vF,
-        changePlan: MF
-      } = (0, NL.c)(HF, {
+        t: yI
+      } = (0, uI.C)(), {
+        plans: TI,
+        loadFailed: HI,
+        retry: vI,
+        purchaseUnderWay: cI,
+        subscribeHeld: JI,
+        notice: BI,
+        subscribePlan: hI,
+        changePlan: zI
+      } = (0, uL.e)(GI, {
         inPopup: !0
-      }), aF = (0, rL.e)(HL.h, null !== UF), RF = null !== aF.subscription && aF.subscription.info.currentPeriodEnd <= Date.now();
-      if (CF) return (0, QF.jsx)(mF, {
+      }), CI = (0, yL.g)(GL.l, null !== aI), wI = null !== CI.subscription && CI.subscription.info.currentPeriodEnd <= Date.now();
+      if (HI) return (0, pI.jsx)(QI, {
         messageKey: "memberCores:plansLoadFailed",
-        onRetry: JF
+        onRetry: vI
       });
-      if (null === AF || aF.loading) return (0, QF.jsx)(hF, {});
-      if (null !== UF && RF) return UF;
-      const qF = null === VF ? (0, HL.k)(AF, yF) : (0, HL.k)((0, HL.c)(AF, VF.from.levels), VF.cores);
-      if (null === qF) return 0 === AF.length ? ZF : pF;
-      const fF = (0, pL.f)(rF, qF.pkg, "long"),
-        tF = 1 === yF;
-      let XF = "creatorPurchase:planNeedsBigger";
-      return null !== VF ? XF = tF ? "creatorPurchase:planUpgrade_one" : "creatorPurchase:planUpgrade_other" : qF.cores === yF && (XF = tF ? "creatorPurchase:planNeeds_one" : "creatorPurchase:planNeeds_other"), (0, QF.jsxs)(QF.Fragment, {
-        children: [(0, QF.jsx)("div", {
+      if (null === TI || CI.loading) return (0, pI.jsx)(iI, {});
+      if (null !== aI && wI) return aI;
+      const mI = null === XI ? (0, GL.o)(TI, eI) : (0, GL.o)((0, GL.d)(TI, XI.from.levels), XI.cores);
+      if (null === mI) return 0 === TI.length ? KI : SI;
+      const sI = (0, SL.f)(yI, mI.pkg, "long"),
+        WI = 1 === eI;
+      let FI = "creatorPurchase:planNeedsBigger";
+      return null !== XI ? FI = WI ? "creatorPurchase:planUpgrade_one" : "creatorPurchase:planUpgrade_other" : mI.cores === eI && (FI = WI ? "creatorPurchase:planNeeds_one" : "creatorPurchase:planNeeds_other"), (0, pI.jsxs)(pI.Fragment, {
+        children: [(0, pI.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: rF(XF, {
-            item: LF,
-            count: yF,
-            cores: qF.cores,
-            price: fF,
-            lock: (0, ZL._)(TF.e)
+          children: yI(FI, {
+            item: LI,
+            count: eI,
+            cores: mI.cores,
+            price: sI,
+            lock: (0, KL.bb)(bI.g)
           })
-        }), null !== VF && (0, QF.jsx)("div", {
+        }), null !== XI && (0, pI.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: rF("memberCores:upgradeStartsToday")
-        }), (0, QF.jsx)(gF.e, {
-          notice: bF,
+          children: yI("memberCores:upgradeStartsToday")
+        }), (0, pI.jsx)(UI.d, {
+          notice: BI,
           className: "CreatorPurchaseNotice"
-        }), (null === bF || void 0 === bF ? void 0 : bF.offersRestore) && (0, QF.jsx)(CL.c, {}), (0, QF.jsx)(wF, {
-          disabled: eF,
-          loading: GF,
+        }), (null === BI || void 0 === BI ? void 0 : BI.offersRestore) && (0, pI.jsx)(HL.f, {}), (0, pI.jsx)(dI, {
+          disabled: JI,
+          loading: cI,
           analyticsClick: {
             id: "creator_purchase.upgrade_cores",
-            value: `${EF}:${qF.cores}`
+            value: `${AI}:${mI.cores}`
           },
           onBuy: () => {
             !async function() {
-              const FF = function(FF) {
-                  return `creatorMembership:${FF}`
-                }(EF),
-                LF = await (null === VF ? vF(qF, FF) : MF(VF.from, qF, FF));
-              "completed" === (null === LF || void 0 === LF ? void 0 : LF.kind) && uF()
+              const II = function(II) {
+                  return `creatorMembership:${II}`
+                }(AI),
+                LI = await (null === XI ? hI(mI, II) : zI(XI.from, mI, II));
+              "completed" === (null === LI || void 0 === LI ? void 0 : LI.kind) && fI()
             }()
           },
-          children: rF(null === VF ? "creatorPurchase:subscribe" : "creatorPurchase:upgrade")
-        }), (0, JL.d)() && (0, QF.jsx)(JL.b, {
-          pkg: qF.pkg
+          children: yI(null === XI ? "creatorPurchase:subscribe" : "creatorPurchase:upgrade")
+        }), (0, vL.c)() && (0, pI.jsx)(vL.b, {
+          pkg: mI.pkg
         })]
       })
     }
 
-    function eL(FF) {
-      var LF, yF;
+    function JL(II) {
+      var LI, eI;
       let {
-        cores: EF,
-        appStorePlanChange: VF,
-        tooFewSold: UF,
-        ...ZF
-      } = FF;
-      const pF = (0, rL.e)(HL.h, !0),
-        uF = (0, NL.h)(pF),
-        HF = null !== (LF = null === (yF = pF.subscription) || void 0 === yF ? void 0 : yF.storePage) && void 0 !== LF ? LF : null;
-      if (pF.loading) return (0, QF.jsx)(hF, {});
-      if (pF.loadFailed && !pF.loaded) return (0, QF.jsx)(mF, {
+        cores: AI,
+        appStorePlanChange: XI,
+        tooFewSold: aI,
+        ...KI
+      } = II;
+      const SI = (0, yL.g)(GL.l, !0),
+        fI = (0, uL.j)(SI),
+        GI = null !== (LI = null === (eI = SI.subscription) || void 0 === eI ? void 0 : eI.storePage) && void 0 !== LI ? LI : null;
+      if (SI.loading) return (0, pI.jsx)(iI, {});
+      if (SI.loadFailed && !SI.loaded) return (0, pI.jsx)(QI, {
         messageKey: "creatorPurchase:planLoadFailed",
-        onRetry: pF.reload
+        onRetry: SI.reload
       });
-      if (null === uF) {
-        const FF = VF && (0, JL.d)() && "appStore" === (null === HF || void 0 === HF ? void 0 : HF.store) ? HF.url : null;
-        return null === FF ? ZF.noPlan : (0, QF.jsx)(bL, {
-          url: FF,
-          cores: EF,
-          sku: ZF.sku,
-          tooFewSold: UF
+      if (null === fI) {
+        const II = XI && (0, vL.c)() && "appStore" === (null === GI || void 0 === GI ? void 0 : GI.store) ? GI.url : null;
+        return null === II ? KI.noPlan : (0, pI.jsx)(BL, {
+          url: II,
+          cores: AI,
+          sku: KI.sku,
+          tooFewSold: aI
         })
       }
-      return (0, QF.jsx)(GL, {
-        ...ZF,
+      return (0, pI.jsx)(cL, {
+        ...KI,
         upgrading: {
-          from: uF,
-          cores: EF
+          from: fI,
+          cores: AI
         },
         heldPlan: null,
-        tooFewSold: ZF.noPlan
+        tooFewSold: KI.noPlan
       })
     }
 
-    function bL(FF) {
+    function BL(II) {
       let {
-        url: LF,
-        cores: yF,
-        sku: EF,
-        tooFewSold: VF
-      } = FF;
+        url: LI,
+        cores: eI,
+        sku: AI,
+        tooFewSold: XI
+      } = II;
       const {
-        t: UF
-      } = (0, NF.H)(), {
-        plans: ZF,
-        loadFailed: uF,
-        retry: HF
-      } = (0, NL.c)(pF.e, {
+        t: aI
+      } = (0, uI.C)(), {
+        plans: KI,
+        loadFailed: fI,
+        retry: GI
+      } = (0, uL.e)(SI.e, {
         inPopup: !0
       });
-      return uF ? (0, QF.jsx)(mF, {
+      return fI ? (0, pI.jsx)(QI, {
         messageKey: "memberCores:plansLoadFailed",
-        onRetry: HF
-      }) : null === ZF ? (0, QF.jsx)(hF, {}) : null === (0, HL.k)(ZF, yF) ? VF : (0, QF.jsx)(eF.R, {
+        onRetry: GI
+      }) : null === KI ? (0, pI.jsx)(iI, {}) : null === (0, GL.o)(KI, eI) ? XI : (0, pI.jsx)(JI.W, {
         className: "CreatorPurchaseMemberCores",
         analyticsClick: {
           id: "creator_purchase.store_plan_page",
-          value: EF
+          value: AI
         },
         onClick: () => {
-          (0, AL.h)(LF).catch((() => {}))
+          (0, TL.g)(LI).catch((() => {}))
         },
-        children: UF("memberCores:changePlanInStore", {
-          store: uL.m.appStore
+        children: aI("memberCores:changePlanInStore", {
+          store: fL.k.appStore
         })
       })
     }
-    var vL = yF(9986);
-    const QL = {
+    var hL = eI(9824);
+    const pL = {
       more: {
         one: "creatorPurchase:shortByCores_one",
         other: "creatorPurchase:shortByCores_other"
@@ -711,107 +711,107 @@ export const modules = {
       }
     };
 
-    function ML(FF) {
+    function zL(II) {
       let {
-        shortfall: LF,
-        plural: yF
-      } = FF;
+        shortfall: LI,
+        plural: eI
+      } = II;
       const {
-        t: EF,
-        selectedLanguage: VF
-      } = (0, NF.H)(), UF = QL.freeFrom[yF];
-      return (0, QF.jsx)("div", {
+        t: AI,
+        selectedLanguage: XI
+      } = (0, uI.C)(), aI = pL.freeFrom[eI];
+      return (0, pI.jsx)("div", {
         className: "CreatorPurchaseHint",
-        children: EF(UF, {
-          memberships: (0, UL.d)(VF.code, UF, LF.toEnd),
-          date: (0, LL.c)(VF.code, UF, LF.until)
+        children: AI(aI, {
+          memberships: (0, aL.e)(XI.code, aI, LI.toEnd),
+          date: (0, LL.d)(XI.code, aI, LI.until)
         })
       })
     }
 
-    function wL(FF) {
+    function dL(II) {
       let {
-        shortfall: LF,
-        price: yF,
-        item: EF,
-        sku: VF,
-        onOpenMemberCores: UF,
-        onPaid: ZF,
-        onLogIn: pF
-      } = FF;
+        shortfall: LI,
+        price: eI,
+        item: AI,
+        sku: XI,
+        onOpenMemberCores: aI,
+        onPaid: KI,
+        onLogIn: SI
+      } = II;
       const {
-        t: uF
-      } = (0, NF.H)(), HF = (0, EL.useMemberCorePlansSold)(), rF = 1 === LF.shortBy ? "one" : "other", AF = QL["ownTooFew" === LF.kind ? "more" : "free"][rF], CF = (0, QF.jsx)("div", {
+        t: fI
+      } = (0, uI.C)(), GI = (0, AL.useMemberCorePlansSold)(), yI = 1 === LI.shortBy ? "one" : "other", TI = pL["ownTooFew" === LI.kind ? "more" : "free"][yI], HI = (0, pI.jsx)("div", {
         className: "CreatorPurchaseShort SmallTextBold",
-        children: uF(AF, {
-          count: LF.shortBy
+        children: fI(TI, {
+          count: LI.shortBy
         })
-      }), JF = (0, QF.jsx)("div", {
+      }), vI = (0, pI.jsx)("div", {
         className: "CreatorPurchaseHint",
-        children: uF("creatorPurchase:coresNotSoldHere")
-      }), GF = HF && (0, vL.g)(LF), bF = FF => (0, QF.jsx)("div", {
+        children: fI("creatorPurchase:coresNotSoldHere")
+      }), cI = GI && (0, hL.d)(LI), BI = II => (0, pI.jsx)("div", {
         className: "CreatorPurchaseHint",
-        children: uF("creatorPurchase:noPlanGivesCores", {
-          cores: String(FF)
+        children: fI("creatorPurchase:noPlanGivesCores", {
+          cores: String(II)
         })
-      }), vF = (0, QF.jsx)("div", {
+      }), hI = (0, pI.jsx)("div", {
         className: "CreatorPurchaseHint",
-        children: uF("creatorPurchase:coresRanOutHint")
-      }), MF = HF && LF.upgradeTo <= yL.C[yL.C.length - 1], wF = (0, QF.jsx)(eF.R, {
+        children: fI("creatorPurchase:coresRanOutHint")
+      }), zI = GI && LI.upgradeTo <= eL.y[eL.y.length - 1], dI = (0, pI.jsx)(JI.W, {
         className: "CreatorPurchaseMemberCores",
-        href: VL.i,
+        href: XL.e,
         showPress: !0,
         analyticsClick: {
           id: "creator_purchase.open_membercores",
-          value: VF
+          value: XI
         },
-        onClick: UF,
-        children: uF("memberCores:title")
-      }), aF = HF && "ownTooFew" === LF.kind && !GF, RF = (0, QF.jsx)("div", {
+        onClick: aI,
+        children: fI("memberCores:title")
+      }), CI = GI && "ownTooFew" === LI.kind && !cI, wI = (0, pI.jsx)("div", {
         className: "CreatorPurchaseHint",
-        children: uF("creatorPurchase:planCantGrow")
-      }), qF = (0, QF.jsxs)(QF.Fragment, {
-        children: [!EL.memberCoreUpgradesOffered && RF, wF]
+        children: fI("creatorPurchase:planCantGrow")
+      }), mI = (0, pI.jsxs)(pI.Fragment, {
+        children: [!AL.memberCoreUpgradesOffered && wI, dI]
       });
-      return (0, vL.o)(LF, HF) ? (0, QF.jsx)(GL, {
-        item: EF,
-        coresNeeded: yF,
-        sku: VF,
+      return (0, hL.j)(LI, GI) ? (0, pI.jsx)(cL, {
+        item: AI,
+        coresNeeded: eI,
+        sku: XI,
         upgrading: null,
-        heldPlan: (0, QF.jsxs)(QF.Fragment, {
-          children: [CF, vF, wF]
+        heldPlan: (0, pI.jsxs)(pI.Fragment, {
+          children: [HI, hI, dI]
         }),
-        noPlan: (0, QF.jsxs)(QF.Fragment, {
-          children: [CF, JF]
+        noPlan: (0, pI.jsxs)(pI.Fragment, {
+          children: [HI, vI]
         }),
-        tooFewSold: (0, QF.jsxs)(QF.Fragment, {
-          children: [CF, bF(yF)]
+        tooFewSold: (0, pI.jsxs)(pI.Fragment, {
+          children: [HI, BI(eI)]
         }),
-        onPaid: ZF,
-        onLogIn: pF
-      }) : (0, QF.jsxs)(QF.Fragment, {
-        children: [CF, "ownTooFew" === LF.kind && !HF && JF, "locked" === LF.kind && (0, QF.jsx)(ML, {
-          shortfall: LF,
-          plural: rF
-        }), "freeable" === LF.kind && (0, QF.jsx)("div", {
+        onPaid: KI,
+        onLogIn: SI
+      }) : (0, pI.jsxs)(pI.Fragment, {
+        children: [HI, "ownTooFew" === LI.kind && !GI && vI, "locked" === LI.kind && (0, pI.jsx)(zL, {
+          shortfall: LI,
+          plural: yI
+        }), "freeable" === LI.kind && (0, pI.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: uF(QL.freeHint[rF])
-        }), GF && vF, ("freeable" === LF.kind || "locked" === LF.kind || GF || aF && !MF) && wF, MF && (0, QF.jsx)(eL, {
-          cores: LF.upgradeTo,
-          item: EF,
-          coresNeeded: yF,
-          sku: VF,
-          noPlan: aF ? qF : null,
-          appStorePlanChange: aF,
-          tooFewSold: (0, QF.jsxs)(QF.Fragment, {
-            children: [bF(LF.upgradeTo), wF]
+          children: fI(pL.freeHint[yI])
+        }), cI && hI, ("freeable" === LI.kind || "locked" === LI.kind || cI || CI && !zI) && dI, zI && (0, pI.jsx)(JL, {
+          cores: LI.upgradeTo,
+          item: AI,
+          coresNeeded: eI,
+          sku: XI,
+          noPlan: CI ? mI : null,
+          appStorePlanChange: CI,
+          tooFewSold: (0, pI.jsxs)(pI.Fragment, {
+            children: [BI(LI.upgradeTo), dI]
           }),
-          onPaid: ZF,
-          onLogIn: pF
+          onPaid: KI,
+          onLogIn: SI
         })]
       })
     }
-    const aL = {
+    const CL = {
         alreadyMember: {
           messageKey: "creatorPurchase:alreadyMember",
           tone: "info"
@@ -829,171 +829,171 @@ export const modules = {
           tone: "failed"
         }
       },
-      RL = {
+      wL = {
         messageKey: "creatorPurchase:coresOnTheWay",
         tone: "info"
       },
-      qL = {
+      mL = {
         messageKey: "creatorPurchase:membershipNotLaunched",
         tone: "info"
       };
 
-    function gL() {
-      return iF.c.refetchWhileShown()
+    function UL() {
+      return kI.e.refetchWhileShown()
     }
 
-    function fL(FF) {
+    function sL(II) {
       let {
-        price: LF,
-        item: yF
-      } = FF;
+        price: LI,
+        item: eI
+      } = II;
       const {
-        t: EF,
-        selectedLanguage: VF
-      } = (0, NF.H)(), UF = (0, FL.b)(6e4), ZF = 1 === LF ? "creatorPurchase:coresStay_one" : "creatorPurchase:coresStay_other";
-      return (0, QF.jsx)("div", {
+        t: AI,
+        selectedLanguage: XI
+      } = (0, uI.C)(), aI = (0, IL.b)(6e4), KI = 1 === LI ? "creatorPurchase:coresStay_one" : "creatorPurchase:coresStay_other";
+      return (0, pI.jsx)("div", {
         className: "CreatorPurchaseHint",
-        children: EF(ZF, {
-          count: LF,
-          item: yF,
-          date: (0, LL.c)(VF.code, ZF, UF + TF.e)
+        children: AI(KI, {
+          count: LI,
+          item: eI,
+          date: (0, LL.d)(XI.code, KI, aI + bI.g)
         })
       })
     }
 
-    function tL(FF) {
-      return FF.prompt.isTest || TF.f ? (0, QF.jsx)(kL, {
-        ...FF
-      }) : (0, QF.jsx)(XL, {
-        prompt: FF.prompt
+    function WL(II) {
+      return II.prompt.isTest || bI.h ? (0, pI.jsx)(lL, {
+        ...II
+      }) : (0, pI.jsx)(FL, {
+        prompt: II.prompt
       })
     }
 
-    function XL(FF) {
+    function FL(II) {
       let {
-        prompt: LF
-      } = FF;
+        prompt: LI
+      } = II;
       const {
-        t: yF
-      } = (0, NF.H)();
-      return (0, QF.jsxs)("div", {
+        t: eI
+      } = (0, uI.C)();
+      return (0, pI.jsxs)("div", {
         className: "PremiumCurrencyPurchase CreatorPurchase",
-        children: [(0, QF.jsx)(IF, {
-          title: yF("creatorPurchase:titleJoin", {
-            item: LF.name
+        children: [(0, pI.jsx)(OI, {
+          title: eI("creatorPurchase:titleJoin", {
+            item: LI.name
           }),
           aside: null
-        }), (0, QF.jsx)(KF, {
-          prompt: LF,
+        }), (0, pI.jsx)(ZI, {
+          prompt: LI,
           price: !1
-        }), (0, QF.jsx)(zF, {
-          ending: qL,
-          item: LF.name
+        }), (0, pI.jsx)(VI, {
+          ending: mL,
+          item: LI.name
         })]
       })
     }
 
-    function kL(FF) {
-      var LF;
+    function lL(II) {
+      var LI;
       let {
-        prompt: yF,
-        buy: EF,
-        onOpenMemberCores: VF,
-        onLogIn: UF
-      } = FF;
+        prompt: eI,
+        buy: AI,
+        onOpenMemberCores: XI,
+        onLogIn: aI
+      } = II;
       const {
-        t: ZF
-      } = (0, NF.H)(), pF = (0, dF.h)(iF.c, !1), {
-        reading: uF,
-        read: HF
-      } = lF(iF.c, {
-        skip: yF.isTest,
-        watch: gL
-      }), rF = (0, CF.useCallback)((() => {
-        HF()
-      }), [HF]), {
-        step: JF,
-        purchase: GF,
-        onPaid: eF
-      } = SF({
-        prompt: yF,
-        buy: EF,
-        store: iF.c,
-        data: pF.data,
-        spendable: FF => FF.freeCores,
+        t: KI
+      } = (0, uI.C)(), SI = (0, oI.i)(kI.e, !1), {
+        reading: fI,
+        read: GI
+      } = RI(kI.e, {
+        skip: eI.isTest,
+        watch: UL
+      }), yI = (0, HI.useCallback)((() => {
+        GI()
+      }), [GI]), {
+        step: vI,
+        purchase: cI,
+        onPaid: JI
+      } = rI({
+        prompt: eI,
+        buy: AI,
+        store: kI.e,
+        data: SI.data,
+        spendable: II => II.freeCores,
         shortOutcome: "notEnoughCores",
-        endings: aL,
-        gaveUp: RL,
-        onShort: rF
-      }), bF = uF || pF.failed ? null : pF.data, vF = null === bF && !yF.isTest, MF = yF.isTest || null === bF ? null : (0, vL.d)(bF, yF.price, Date.now()), aF = "choose" === JF.kind && vF && pF.failed && !uF, RF = yF.name, qF = !yF.isTest && (uF || !pF.failed) && "ended" !== JF.kind, gF = "choose" === JF.kind && null === MF && !aF, fF = ("choose" === JF.kind || "awaiting" === JF.kind) && !gF;
-      return (0, QF.jsxs)("div", {
+        endings: CL,
+        gaveUp: wL,
+        onShort: yI
+      }), BI = fI || SI.failed ? null : SI.data, hI = null === BI && !eI.isTest, zI = eI.isTest || null === BI ? null : (0, hL.c)(BI, eI.price, Date.now()), CI = "choose" === vI.kind && hI && SI.failed && !fI, wI = eI.name, mI = !eI.isTest && (fI || !SI.failed) && "ended" !== vI.kind, UI = "choose" === vI.kind && null === zI && !CI, sI = ("choose" === vI.kind || "awaiting" === vI.kind) && !UI;
+      return (0, pI.jsxs)("div", {
         className: "PremiumCurrencyPurchase CreatorPurchase",
-        children: [(0, QF.jsx)(IF, {
-          title: ZF("creatorPurchase:titleJoin", {
-            item: RF
+        children: [(0, pI.jsx)(OI, {
+          title: KI("creatorPurchase:titleJoin", {
+            item: wI
           }),
-          aside: qF && (0, QF.jsx)(AF.e, {
-            amount: null !== (LF = null === bF || void 0 === bF ? void 0 : bF.freeCores) && void 0 !== LF ? LF : null,
+          aside: mI && (0, pI.jsx)(TI.e, {
+            amount: null !== (LI = null === BI || void 0 === BI ? void 0 : BI.freeCores) && void 0 !== LI ? LI : null,
             className: "CreatorPurchaseBalance CreatorPurchaseCores",
-            children: (0, QF.jsx)("span", {
-              children: ZF("creatorPurchase:free")
+            children: (0, pI.jsx)("span", {
+              children: KI("creatorPurchase:free")
             })
           })
-        }), (0, QF.jsx)(KF, {
-          prompt: yF,
-          price: fF && (0, QF.jsx)(AF.e, {
-            amount: yF.price,
+        }), (0, pI.jsx)(ZI, {
+          prompt: eI,
+          price: sI && (0, pI.jsx)(TI.e, {
+            amount: eI.price,
             className: "CreatorPurchasePrice"
           })
-        }), yF.isTest && (0, QF.jsx)(DF, {
+        }), eI.isTest && (0, pI.jsx)(MI, {
           kind: "membership"
-        }), aF && (0, QF.jsx)(mF, {
+        }), CI && (0, pI.jsx)(QI, {
           messageKey: "creatorPurchase:coresFailed",
           onRetry: () => {
-            HF()
+            GI()
           }
-        }), "choose" === JF.kind && null !== MF && (0, QF.jsx)(wL, {
-          shortfall: MF,
-          price: yF.price,
-          item: RF,
-          sku: yF.sku,
-          onOpenMemberCores: VF,
-          onPaid: eF,
-          onLogIn: UF
-        }), gF && (0, QF.jsxs)(QF.Fragment, {
-          children: [!yF.isTest && (0, QF.jsx)(fL, {
-            price: yF.price,
-            item: RF
-          }), (0, QF.jsx)(wF, {
-            disabled: vF,
-            loading: vF,
+        }), "choose" === vI.kind && null !== zI && (0, pI.jsx)(dL, {
+          shortfall: zI,
+          price: eI.price,
+          item: wI,
+          sku: eI.sku,
+          onOpenMemberCores: XI,
+          onPaid: JI,
+          onLogIn: aI
+        }), UI && (0, pI.jsxs)(pI.Fragment, {
+          children: [!eI.isTest && (0, pI.jsx)(sL, {
+            price: eI.price,
+            item: wI
+          }), (0, pI.jsx)(dI, {
+            disabled: hI,
+            loading: hI,
             analyticsClick: {
               id: "creator_purchase.confirm",
-              value: yF.sku
+              value: eI.sku
             },
-            onBuy: GF,
-            children: (0, QF.jsxs)("span", {
+            onBuy: cI,
+            children: (0, pI.jsxs)("span", {
               className: "PremiumCurrencyPurchaseBuy",
-              children: [ZF("creatorPurchase:join"), (0, QF.jsx)("span", {
+              children: [KI("creatorPurchase:join"), (0, pI.jsx)("span", {
                 children: "\xb7"
-              }), (0, QF.jsx)(AF.e, {
-                amount: yF.price
+              }), (0, pI.jsx)(TI.e, {
+                amount: eI.price
               })]
             })
-          }, vF ? "awaitingCores" : "ready")]
-        }), ("awaiting" === JF.kind || "buying" === JF.kind) && (0, QF.jsx)(cF, {
-          hint: "awaiting" === JF.kind ? ZF("creatorPurchase:awaitingCores") : ZF("creatorPurchase:joining", {
-            item: RF
+          }, hI ? "awaitingCores" : "ready")]
+        }), ("awaiting" === vI.kind || "buying" === vI.kind) && (0, pI.jsx)(jI, {
+          hint: "awaiting" === vI.kind ? KI("creatorPurchase:awaitingCores") : KI("creatorPurchase:joining", {
+            item: wI
           }),
-          label: ZF("creatorPurchase:join")
-        }), "ended" === JF.kind && (0, QF.jsx)(zF, {
-          ending: JF.ending,
-          item: RF
+          label: KI("creatorPurchase:join")
+        }), "ended" === vI.kind && (0, pI.jsx)(VI, {
+          ending: vI.ending,
+          item: wI
         })]
       })
     }
-    const PL = 600,
-      nL = [{
+    const nL = 600,
+      DL = [{
         angle: 0,
         reach: 1.1,
         delayMs: 0,
@@ -1107,79 +1107,79 @@ export const modules = {
         spin: -600
       }];
 
-    function IL(FF) {
+    function OL(II) {
       let {
-        prompt: LF,
-        gate: yF,
-        close: EF
-      } = FF;
+        prompt: LI,
+        gate: eI,
+        close: AI
+      } = II;
       const {
-        t: VF
-      } = (0, NF.H)(), {
-        wrapperProps: UF
-      } = vF(yF);
-      return (0, QF.jsxs)("div", {
+        t: XI
+      } = (0, uI.C)(), {
+        wrapperProps: aI
+      } = hI(eI);
+      return (0, pI.jsxs)("div", {
         className: "CreatorPurchaseSuccess",
         style: {
-          "--okDelay": `${PL}ms`
+          "--okDelay": `${nL}ms`
         },
-        children: [(0, QF.jsx)(IF, {
-          title: VF("creatorPurchase:got", {
-            item: LF.name
+        children: [(0, pI.jsx)(OI, {
+          title: XI("creatorPurchase:got", {
+            item: LI.name
           }),
-          aside: LF.isTest && (0, QF.jsx)("span", {
+          aside: LI.isTest && (0, pI.jsx)("span", {
             className: "CreatorPurchaseTestBadge",
-            children: VF("creatorPurchase:testBadge")
+            children: XI("creatorPurchase:testBadge")
           })
-        }), (0, QF.jsxs)("div", {
+        }), (0, pI.jsxs)("div", {
           className: "CreatorPurchaseSuccessBody",
-          children: [(0, QF.jsxs)("div", {
+          children: [(0, pI.jsxs)("div", {
             className: "CreatorPurchaseSuccessStage",
-            children: [(0, QF.jsx)("div", {
+            children: [(0, pI.jsx)("div", {
               className: "CreatorPurchaseSuccessRays"
-            }), (0, QF.jsx)("div", {
+            }), (0, pI.jsx)("div", {
               className: "CreatorPurchaseSuccessConfetti",
               "aria-hidden": !0,
-              children: nL.map(((FF, LF) => {
+              children: DL.map(((II, LI) => {
                 let {
-                  angle: yF,
-                  reach: EF,
-                  delayMs: VF,
-                  colour: UF,
-                  size: ZF,
-                  spin: pF
-                } = FF;
-                const uF = yF * Math.PI / 180;
-                return (0, QF.jsx)("i", {
-                  className: `CreatorPurchaseSuccessPiece Colour${UF}`,
+                  angle: eI,
+                  reach: AI,
+                  delayMs: XI,
+                  colour: aI,
+                  size: KI,
+                  spin: SI
+                } = II;
+                const fI = eI * Math.PI / 180;
+                return (0, pI.jsx)("i", {
+                  className: `CreatorPurchaseSuccessPiece Colour${aI}`,
                   style: {
-                    "--x": Math.cos(uF) * EF,
-                    "--y": Math.sin(uF) * EF,
-                    "--angle": `${yF}deg`,
-                    "--delay": `${VF}ms`,
-                    "--size": ZF,
-                    "--spin": `${pF}deg`
+                    "--x": Math.cos(fI) * AI,
+                    "--y": Math.sin(fI) * AI,
+                    "--angle": `${eI}deg`,
+                    "--delay": `${XI}ms`,
+                    "--size": KI,
+                    "--spin": `${SI}deg`
                   }
-                }, LF)
+                }, LI)
               }))
-            }), (0, QF.jsx)(WF, {
-              icon: LF.icon,
+            }), (0, pI.jsx)(NI, {
+              icon: LI.icon,
               className: "CreatorPurchaseSuccessIcon"
             })]
-          }), (0, QF.jsxs)("div", {
+          }), (0, pI.jsxs)("div", {
             className: "CreatorPurchaseSuccessText",
-            children: ["" !== LF.description && (0, QF.jsx)("div", {
+            children: ["" !== LI.description && (0, pI.jsx)("div", {
               className: "CreatorPurchaseSuccessDescription",
-              children: LF.description
-            }), (0, QF.jsx)("div", {
+              children: LI.description
+            }), (0, pI.jsx)("div", {
               className: "CreatorPurchaseSuccessOk",
-              ...UF,
-              children: (0, QF.jsx)(eF.i, {
+              ...aI,
+              children: (0, pI.jsx)(JI.k, {
                 padDefaultFocus: !0,
                 onClick: () => {
-                  yF.takeClick() && EF()
+                  eI.takeClick() && AI()
                 },
-                children: VF("creatorPurchase:ok")
+                children: XI("creatorPurchase:ok")
               })
             })]
           })]
@@ -1187,68 +1187,68 @@ export const modules = {
       })
     }
 
-    function DL(FF) {
+    function ML(II) {
       const {
-        prompt: LF
-      } = FF;
-      let yF = !1,
-        EF = !1,
-        VF = () => {},
-        NF = null;
-      const rF = () => {
-          NF ??= function(FF) {
-            const LF = new bF(PL, (() => performance.now())),
-              yF = UF.NotificationProvider.showCustomPopup({
-                body: yF => (0, QF.jsx)(IL, {
-                  prompt: FF,
-                  gate: LF,
-                  close: yF
+        prompt: LI
+      } = II;
+      let eI = !1,
+        AI = !1,
+        XI = () => {},
+        uI = null;
+      const yI = () => {
+          uI ??= function(II) {
+            const LI = new BI(nL, (() => performance.now())),
+              eI = aI.NotificationProvider.showCustomPopup({
+                body: eI => (0, pI.jsx)(OL, {
+                  prompt: II,
+                  gate: LI,
+                  close: eI
                 }),
                 middleScreenPopupContainerClassName: "CreatorPurchaseSuccessScreen",
                 middleScreenPopupClassName: "CreatorPurchaseSuccessPopup",
                 disableExitButton: !0,
                 dismiss: () => {
-                  LF.isReady() && yF.tearDownNotification()
+                  LI.isReady() && eI.tearDownNotification()
                 },
                 unlockPointerKey: "CreatorPurchaseSuccess"
               });
-            return yF.tearDownNotification
-          }(LF)
+            return eI.tearDownNotification
+          }(LI)
         },
-        AF = () => {
-          EF || VF()
+        TI = () => {
+          AI || XI()
         };
 
-      function CF(FF) {
-        return async LF => {
-          EF = !0;
+      function HI(II) {
+        return async LI => {
+          AI = !0;
           try {
-            const EF = await FF(LF);
-            return "purchased" === EF && (yF = !0, rF(), VF()), EF
+            const AI = await II(LI);
+            return "purchased" === AI && (eI = !0, yI(), XI()), AI
           } finally {
-            EF = !1
+            AI = !1
           }
         }
       }
-      const JF = UF.NotificationProvider.showCustomPopup({
-        body: LF => {
-          VF = LF;
-          const yF = () => {
-            LF(), (0, pF.e)()
+      const vI = aI.NotificationProvider.showCustomPopup({
+        body: LI => {
+          XI = LI;
+          const eI = () => {
+            LI(), (0, SI.e)()
           };
-          return "membership" === FF.kind ? (0, QF.jsx)(tL, {
-            prompt: FF.prompt,
-            buy: CF(FF.buy),
+          return "membership" === II.kind ? (0, pI.jsx)(WL, {
+            prompt: II.prompt,
+            buy: HI(II.buy),
             onOpenMemberCores: () => {
-              LF(), (0, HF.c)(FF.prompt)
+              LI(), (0, GI.c)(II.prompt)
             },
-            onLogIn: yF
-          }) : (0, QF.jsx)(xF, {
-            prompt: FF.prompt,
-            buy: CF(FF.buy),
-            onLogIn: yF,
+            onLogIn: eI
+          }) : (0, pI.jsx)(PI, {
+            prompt: II.prompt,
+            buy: HI(II.buy),
+            onLogIn: eI,
             onOpenStore: () => {
-              LF(), (0, uF.p)({
+              LI(), (0, fI.r)({
                 mode: "self",
                 source: "creatorPurchase"
               })
@@ -1256,628 +1256,628 @@ export const modules = {
           })
         },
         middleScreenPopupClassName: "PremiumCurrencyPurchasePopup",
-        dismiss: AF,
-        onExitButton: AF,
+        dismiss: TI,
+        onExitButton: TI,
         unlockPointerKey: "CreatorPurchase"
       });
       return {
-        result: JF.getResult().then((() => (yF || (0, ZF.reportAnalyticsClick)({
+        result: vI.getResult().then((() => (eI || (0, KI.reportAnalyticsClick)({
           id: "creator_purchase.decline",
-          value: LF.sku
-        }), yF ? "purchased" : "declined"))),
-        showSuccess: rF,
+          value: LI.sku
+        }), eI ? "purchased" : "declined"))),
+        showSuccess: yI,
         close: () => {
-          var FF;
-          JF.tearDownNotification(), null === (FF = NF) || void 0 === FF || FF()
+          var II;
+          vI.tearDownNotification(), null === (II = uI) || void 0 === II || II()
         }
       }
     }
-    const WL = 24e4;
-    let KL = null;
+    const NL = 24e4;
+    let ZL = null;
 
-    function cL(FF, LF) {
-      const yF = FF.waitingBuy;
-      FF.waitingBuy = null, null === yF || void 0 === yF || yF.settle(LF)
+    function jL(II, LI) {
+      const eI = II.waitingBuy;
+      II.waitingBuy = null, null === eI || void 0 === eI || eI.settle(LI)
     }
 
-    function mL(FF, LF) {
-      EF.gameBridge.send("answerCreatorPurchase", {
-        qp: FF,
+    function QL(II, LI) {
+      AI.gameBridge.send("answerCreatorPurchase", {
+        FS: II,
         accepted: !0,
-        gp: LF
+        lS: LI
       })
     }
 
-    function hL(FF) {
-      EF.gameBridge.send("answerCreatorPurchase", {
-        qp: FF,
+    function iL(II) {
+      AI.gameBridge.send("answerCreatorPurchase", {
+        FS: II,
         accepted: !1,
-        gp: 0
+        lS: 0
       })
     }
 
-    function zL(FF) {
-      return "notEnoughCores" === FF || "alreadyMember" === FF ? (console.warn(`Creator purchase: a product prompt got the membership state ${FF}`), "failed") : FF
+    function VL(II) {
+      return "notEnoughCores" === II || "alreadyMember" === II ? (console.warn(`Creator purchase: a product prompt got the membership state ${II}`), "failed") : II
     }
 
-    function BL(FF) {
-      return "notEnough" === FF ? (console.warn("Creator purchase: a membership prompt got the product state notEnough"), "failed") : FF
+    function EL(II) {
+      return "notEnough" === II ? (console.warn("Creator purchase: a membership prompt got the product state notEnough"), "failed") : II
     }
 
-    function oL(FF, LF) {
-      const yF = {
-          sku: FF.cpSku,
-          name: FF.cpName,
-          description: FF.cpDescription,
-          icon: FF.cpIcon,
-          price: FF.cpPrice,
-          gameName: FF.cpGameName,
-          isTest: FF.cpIsTest
+    function xL(II, LI) {
+      const eI = {
+          sku: II.cpSku,
+          name: II.cpName,
+          description: II.cpDescription,
+          icon: II.cpIcon,
+          price: II.cpPrice,
+          gameName: II.cpGameName,
+          isTest: II.cpIsTest
         },
-        EF = FF => yF => function(FF, LF, yF) {
-          return new Promise((EF => {
-            const VF = setTimeout((() => {
-              console.warn(`Creator purchase: no answer to Buy on prompt ${FF.qp}`), cL(FF, "failed")
-            }), WL);
-            FF.waitingBuy = {
-              gp: LF,
-              settle: FF => {
-                clearTimeout(VF), EF(yF(FF))
+        AI = II => eI => function(II, LI, eI) {
+          return new Promise((AI => {
+            const XI = setTimeout((() => {
+              console.warn(`Creator purchase: no answer to Buy on prompt ${II.FS}`), jL(II, "failed")
+            }), NL);
+            II.waitingBuy = {
+              lS: LI,
+              settle: II => {
+                clearTimeout(XI), AI(eI(II))
               }
-            }, mL(FF.qp, LF)
+            }, QL(II.FS, LI)
           }))
-        }(LF, yF, FF);
-      return "product" === FF.cpProductKind ? {
+        }(LI, eI, II);
+      return "product" === II.cpProductKind ? {
         kind: "product",
-        prompt: yF,
-        buy: EF(zL)
+        prompt: eI,
+        buy: AI(VL)
       } : {
         kind: "membership",
-        prompt: yF,
-        buy: EF(BL)
+        prompt: eI,
+        buy: AI(EL)
       }
     }
 
-    function sL(FF) {
-      const LF = FF;
-      "prompt" === LF.cpMsg ? function(FF) {
-        var LF;
-        if ((null === (LF = KL) || void 0 === LF ? void 0 : LF.qp) === FF.cpPromptId) return void(KL.declined ? hL(KL.qp) : null !== KL.waitingBuy && mL(KL.qp, KL.waitingBuy.gp));
-        const yF = {
-            qp: FF.cpPromptId,
+    function YL(II) {
+      const LI = II;
+      "prompt" === LI.cpMsg ? function(II) {
+        var LI;
+        if ((null === (LI = ZL) || void 0 === LI ? void 0 : LI.FS) === II.cpPromptId) return void(ZL.declined ? iL(ZL.FS) : null !== ZL.waitingBuy && QL(ZL.FS, ZL.waitingBuy.lS));
+        const eI = {
+            FS: II.cpPromptId,
             close: () => {},
             showSuccess: () => {},
             ended: !1,
             declined: !1,
             waitingBuy: null
           },
-          EF = DL(oL(FF, yF));
-        yF.close = EF.close, yF.showSuccess = EF.showSuccess, KL = yF, (0, VF.b)((() => {
-          yF.ended = !0, EF.close(), cL(yF, "failed"), KL === yF && (KL = null)
-        })), EF.result.then((FF => {
-          "declined" !== FF || yF.ended || (yF.declined = !0, hL(yF.qp))
+          AI = ML(xL(II, eI));
+        eI.close = AI.close, eI.showSuccess = AI.showSuccess, ZL = eI, (0, XI.b)((() => {
+          eI.ended = !0, AI.close(), jL(eI, "failed"), ZL === eI && (ZL = null)
+        })), AI.result.then((II => {
+          "declined" !== II || eI.ended || (eI.declined = !0, iL(eI.FS))
         }))
-      }(LF) : "state" === LF.cpMsg ? function(FF) {
+      }(LI) : "state" === LI.cpMsg ? function(II) {
         const {
-          cpPromptId: LF,
-          cpState: yF
-        } = FF, EF = KL, VF = "notEnough" === yF || "notEnoughCores" === yF;
-        (null === EF || void 0 === EF ? void 0 : EF.qp) !== LF || EF.ended || VF && null === EF.waitingBuy || (VF || (EF.ended = !0), "closed" === yF || null === EF.waitingBuy ? EF.close() : "purchased" === yF && EF.showSuccess(), cL(EF, "closed" === yF ? "failed" : yF))
-      }(LF) : console.warn("Creator purchase: unknown game message", FF)
+          cpPromptId: LI,
+          cpState: eI
+        } = II, AI = ZL, XI = "notEnough" === eI || "notEnoughCores" === eI;
+        (null === AI || void 0 === AI ? void 0 : AI.FS) !== LI || AI.ended || XI && null === AI.waitingBuy || (XI || (AI.ended = !0), "closed" === eI || null === AI.waitingBuy ? AI.close() : "purchased" === eI && AI.showSuccess(), jL(AI, "closed" === eI ? "failed" : eI))
+      }(LI) : console.warn("Creator purchase: unknown game message", II)
     }
   },
-  9986: (FF, LF, yF) => {
-    function EF(FF, LF) {
-      return FF.active.reduce(((FF, LF) => FF + LF.cores), LF)
+  9824: (II, LI, eI) => {
+    function AI(II, LI) {
+      return II.active.reduce(((II, LI) => II + LI.cores), LI)
     }
 
-    function VF(FF, LF, yF) {
-      const VF = LF - FF.freeCores;
-      if (VF <= 0) return null;
-      const UF = EF(FF, LF);
-      if (FF.ownedCores < LF) return {
-        shortBy: VF,
+    function XI(II, LI, eI) {
+      const XI = LI - II.freeCores;
+      if (XI <= 0) return null;
+      const aI = AI(II, LI);
+      if (II.ownedCores < LI) return {
+        shortBy: XI,
         kind: "ownTooFew",
-        owned: FF.ownedCores,
-        delegated: UF - LF,
-        upgradeTo: UF
+        owned: II.ownedCores,
+        delegated: aI - LI,
+        upgradeTo: aI
       };
-      const ZF = UF - FF.ownedCores;
-      let pF = 0;
-      const uF = [],
-        HF = [];
-      for (const EF of FF.active) EF.unlocked || EF.lockedUntil <= yF ? (pF += EF.cores, uF.push(EF)) : HF.push(EF);
-      if (pF >= ZF) return {
-        shortBy: VF,
+      const KI = aI - II.ownedCores;
+      let SI = 0;
+      const fI = [],
+        GI = [];
+      for (const AI of II.active) AI.unlocked || AI.lockedUntil <= eI ? (SI += AI.cores, fI.push(AI)) : GI.push(AI);
+      if (SI >= KI) return {
+        shortBy: XI,
         kind: "freeable",
-        upgradeTo: UF
+        upgradeTo: aI
       };
-      HF.sort(((FF, LF) => FF.lockedUntil - LF.lockedUntil));
-      let NF = yF;
-      for (const EF of HF) {
-        if (pF >= ZF && EF.lockedUntil > NF) break;
-        NF = EF.lockedUntil, uF.push(EF), pF += EF.cores
+      GI.sort(((II, LI) => II.lockedUntil - LI.lockedUntil));
+      let uI = eI;
+      for (const AI of GI) {
+        if (SI >= KI && AI.lockedUntil > uI) break;
+        uI = AI.lockedUntil, fI.push(AI), SI += AI.cores
       }
-      uF.sort(((FF, LF) => LF.cores - FF.cores));
-      const rF = [];
-      let AF = 0,
-        CF = 0;
-      for (const [EF, eF] of uF.entries()) {
-        if (AF >= ZF) break;
-        rF.push(eF), AF += eF.cores, CF = EF
+      fI.sort(((II, LI) => LI.cores - II.cores));
+      const yI = [];
+      let TI = 0,
+        HI = 0;
+      for (const [AI, JI] of fI.entries()) {
+        if (TI >= KI) break;
+        yI.push(JI), TI += JI.cores, HI = AI
       }
-      const JF = rF[rF.length - 1],
-        GF = uF.findLast(((FF, LF) => LF > CF && AF - JF.cores + FF.cores >= ZF));
-      return void 0 !== GF && (rF[rF.length - 1] = GF), {
-        shortBy: VF,
+      const vI = yI[yI.length - 1],
+        cI = fI.findLast(((II, LI) => LI > HI && TI - vI.cores + II.cores >= KI));
+      return void 0 !== cI && (yI[yI.length - 1] = cI), {
+        shortBy: XI,
         kind: "locked",
-        until: NF,
-        toEnd: rF,
-        upgradeTo: UF
+        until: uI,
+        toEnd: yI,
+        upgradeTo: aI
       }
     }
 
-    function UF(FF, LF) {
-      return LF && "ownTooFew" === (null === FF || void 0 === FF ? void 0 : FF.kind) && 0 === FF.owned && 0 === FF.delegated
+    function aI(II, LI) {
+      return LI && "ownTooFew" === (null === II || void 0 === II ? void 0 : II.kind) && 0 === II.owned && 0 === II.delegated
     }
 
-    function ZF(FF) {
-      return "ownTooFew" === FF.kind && 0 === FF.owned && FF.delegated > 0
+    function KI(II) {
+      return "ownTooFew" === II.kind && 0 === II.owned && II.delegated > 0
     }
-    yF.d(LF, {
-      d: () => VF,
-      g: () => ZF,
-      k: () => EF,
-      o: () => UF
+    eI.d(LI, {
+      c: () => XI,
+      d: () => KI,
+      h: () => AI,
+      j: () => aI
     })
   },
-  39385: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => ZF
+  39278: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => KI
     });
-    var EF = yF(70);
-    const VF = 2e3,
-      UF = 10;
+    var AI = eI(73);
+    const XI = 2e3,
+      aI = 10;
 
-    function ZF(FF) {
+    function KI(II) {
       let {
-        waiting: LF,
-        store: yF,
-        data: ZF,
-        arrived: pF,
-        onArrived: uF,
-        onGaveUp: HF
-      } = FF;
-      const NF = (0, EF.useRef)({
-        arrived: pF,
-        onArrived: uF,
-        onGaveUp: HF
+        waiting: LI,
+        store: eI,
+        data: KI,
+        arrived: SI,
+        onArrived: fI,
+        onGaveUp: GI
+      } = II;
+      const uI = (0, AI.useRef)({
+        arrived: SI,
+        onArrived: fI,
+        onGaveUp: GI
       });
-      NF.current = {
-        arrived: pF,
-        onArrived: uF,
-        onGaveUp: HF
-      }, (0, EF.useEffect)((() => {
-        LF && NF.current.arrived(ZF) && NF.current.onArrived()
-      }), [LF, ZF]), (0, EF.useEffect)((() => {
-        if (!LF) return;
-        let FF, EF = !1,
-          ZF = 0;
-        const pF = () => {
-            FF = setTimeout((() => {
-              uF()
-            }), VF)
+      uI.current = {
+        arrived: SI,
+        onArrived: fI,
+        onGaveUp: GI
+      }, (0, AI.useEffect)((() => {
+        LI && uI.current.arrived(KI) && uI.current.onArrived()
+      }), [LI, KI]), (0, AI.useEffect)((() => {
+        if (!LI) return;
+        let II, AI = !1,
+          KI = 0;
+        const SI = () => {
+            II = setTimeout((() => {
+              fI()
+            }), XI)
           },
-          uF = async () => {
-            ZF++, await yF.refresh(), EF || NF.current.arrived(yF.getState().data) || (ZF >= UF ? NF.current.onGaveUp() : pF())
+          fI = async () => {
+            KI++, await eI.refresh(), AI || uI.current.arrived(eI.getState().data) || (KI >= aI ? uI.current.onGaveUp() : SI())
           };
-        return pF(), () => {
-          EF = !0, clearTimeout(FF)
+        return SI(), () => {
+          AI = !0, clearTimeout(II)
         }
-      }), [LF, yF])
+      }), [LI, eI])
     }
   },
-  10004: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => VF
+  9835: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => XI
     });
-    var EF = yF(1469);
+    var AI = eI(1438);
 
-    function VF(FF, LF, yF) {
-      return (0, EF.f)(FF, LF, function(FF) {
-        return 6e4 * Math.ceil(FF / 6e4)
-      }(yF), {
+    function XI(II, LI, eI) {
+      return (0, AI.c)(II, LI, function(II) {
+        return 6e4 * Math.ceil(II / 6e4)
+      }(eI), {
         month: "short",
         day: "numeric"
       })
     }
   },
-  10028: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => VF
+  9850: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => XI
     });
-    var EF = yF(1469);
+    var AI = eI(1438);
 
-    function VF(FF, LF, yF) {
-      const VF = (0, EF.q)(FF, LF),
-        UF = yF.map((FF => {
+    function XI(II, LI, eI) {
+      const XI = (0, AI.o)(II, LI),
+        aI = eI.map((II => {
           let {
-            membershipName: LF,
-            game: yF
-          } = FF;
-          return null === yF ? LF : (0, EF.A)(VF, "memberCores:membershipInGame", {
-            membership: LF,
-            game: yF.name
+            membershipName: LI,
+            game: eI
+          } = II;
+          return null === eI ? LI : (0, AI.y)(XI, "memberCores:membershipInGame", {
+            membership: LI,
+            game: eI.name
           })
         }));
-      return new Intl.ListFormat(VF, {
+      return new Intl.ListFormat(XI, {
         type: "conjunction"
-      }).format(UF)
+      }).format(aI)
     }
   },
-  9951: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => NF,
-      g: () => AF,
-      i: () => rF
+  9772: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => uI,
+      f: () => TI,
+      h: () => yI
     });
-    var EF = yF(70),
-      VF = yF(4656),
-      UF = yF(1984),
-      ZF = yF(2184),
-      pF = yF(1374),
-      uF = yF(1379);
-    class HF extends VF.b {
+    var AI = eI(73),
+      XI = eI(4563),
+      aI = eI(1905),
+      KI = eI(2102),
+      SI = eI(1367),
+      fI = eI(1374);
+    class GI extends XI.e {
       constructor() {
-        super("MemberCore delegations", ((FF, LF) => UF.b.makeSocialApiRequest("/social/membercores/mine", FF, {}, {
-          retries: LF ? 0 : 1,
+        super("MemberCore delegations", ((II, LI) => aI.b.makeSocialApiRequest("/social/membercores/mine", II, {}, {
+          retries: LI ? 0 : 1,
           minTimeout: 3e3
         })))
       }
       refetchWhileShown() {
-        return this.watchAccount(), this.refreshOnPush(ZF.e, "memberships")
+        return this.watchAccount(), this.refreshOnPush(KI.d, "memberships")
       }
-      async end(FF) {
-        const LF = {
-            delegationId: FF
+      async end(II) {
+        const LI = {
+            delegationId: II
           },
-          yF = await this.send("/social/membercores/end", LF);
-        return "ended" === yF.outcome && this.refresh(), yF
+          eI = await this.send("/social/membercores/end", LI);
+        return "ended" === eI.outcome && this.refresh(), eI
       }
-      async endLockNow(FF) {
-        const LF = {
-          delegationId: FF
+      async endLockNow(II) {
+        const LI = {
+          delegationId: II
         };
-        await this.send("/social/membercores/end-lock-now", LF), this.refresh()
+        await this.send("/social/membercores/end-lock-now", LI), this.refresh()
       }
-      async send(FF, LF) {
-        return await UF.b.makeSocialApiRequest(FF, await uF.userContextManager.getCurrentUserContext(), LF, {
+      async send(II, LI) {
+        return await aI.b.makeSocialApiRequest(II, await fI.userContextManager.getCurrentUserContext(), LI, {
           retries: 0,
           minTimeout: 3e3
         })
       }
     }
-    const NF = new HF;
+    const uI = new GI;
 
-    function rF() {
+    function yI() {
       const {
-        userContext: FF
-      } = (0, pF.e)();
-      (0, EF.useEffect)((() => NF.refetchWhileShown()), []);
-      const LF = (0, VF.h)(NF, !0);
-      return LF.accountId === FF.whamm ? LF : {
-        ...LF,
+        userContext: II
+      } = (0, SI.d)();
+      (0, AI.useEffect)((() => uI.refetchWhileShown()), []);
+      const LI = (0, XI.i)(uI, !0);
+      return LI.accountId === II.whamm ? LI : {
+        ...LI,
         data: null
       }
     }
 
-    function AF(FF, LF) {
-      return null !== FF && 0 === FF.ownedCores && LF.loaded && null === LF.subscription
+    function TI(II, LI) {
+      return null !== II && 0 === II.ownedCores && LI.loaded && null === LI.subscription
     }
   },
-  9953: (FF, LF, yF) => {
-    yF.d(LF, {
-      b: () => uF,
-      c: () => HF,
-      f: () => ZF,
-      g: () => NF,
-      h: () => pF,
-      k: () => UF
+  9779: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => fI,
+      d: () => GI,
+      f: () => KI,
+      h: () => uI,
+      l: () => SI,
+      o: () => aI
     });
-    var EF = yF(2753),
-      VF = yF(9955);
+    var AI = eI(2665),
+      XI = eI(9787);
 
-    function UF(FF, LF) {
-      var yF;
-      return null !== (yF = FF.find((FF => FF.cores >= LF))) && void 0 !== yF ? yF : null
+    function aI(II, LI) {
+      var eI;
+      return null !== (eI = II.find((II => II.cores >= LI))) && void 0 !== eI ? eI : null
     }
 
-    function ZF(FF) {
-      return FF.flatMap((FF => {
-        const LF = (0, EF.M)(FF.productId);
-        return null === LF ? (console.warn(`Billing: the MemberCores placement sells ${FF.productId}, which is no MemberCore plan`), []) : [{
-          cores: LF,
-          pkg: FF
+    function KI(II) {
+      return II.flatMap((II => {
+        const LI = (0, AI.M)(II.productId);
+        return null === LI ? (console.warn(`Billing: the MemberCores placement sells ${II.productId}, which is no MemberCore plan`), []) : [{
+          cores: LI,
+          pkg: II
         }]
-      })).sort(((FF, LF) => FF.cores - LF.cores))
+      })).sort(((II, LI) => II.cores - LI.cores))
     }
-    const pF = {
-      entitlementId: EF.G,
-      placementId: EF.O
+    const SI = {
+      entitlementId: AI.F,
+      placementId: AI.Q
     };
 
-    function uF(FF) {
-      return FF.flatMap((FF => {
-        const LF = (0, EF.M)(FF);
-        return null === LF ? (console.warn(`Billing: a MemberCore subscription can change to ${FF}, which is no MemberCore plan`), []) : [LF]
+    function fI(II) {
+      return II.flatMap((II => {
+        const LI = (0, AI.M)(II);
+        return null === LI ? (console.warn(`Billing: a MemberCore subscription can change to ${II}, which is no MemberCore plan`), []) : [LI]
       }))
     }
 
-    function HF(FF, LF) {
-      return FF.filter((FF => LF.includes(FF.cores)))
+    function GI(II, LI) {
+      return II.filter((II => LI.includes(II.cores)))
     }
 
-    function NF(FF, LF, yF) {
-      if (null === FF) return new Map;
-      let EF = [];
-      return FF.date.renews ? null !== LF && (EF = (0, VF.e)(yF, LF)) : EF = yF, new Map(EF.map((LF => {
+    function uI(II, LI, eI) {
+      if (null === II) return new Map;
+      let AI = [];
+      return II.date.renews ? null !== LI && (AI = (0, XI.c)(eI, LI)) : AI = eI, new Map(AI.map((LI => {
         let {
-          delegationId: yF
-        } = LF;
-        return [yF, FF.date.at]
+          delegationId: eI
+        } = LI;
+        return [eI, II.date.at]
       })))
     }
   },
-  9964: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => GF,
-      f: () => CF,
-      h: () => AF
+  9792: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => cI,
+      g: () => HI,
+      j: () => TI
     });
-    var EF = yF(70),
-      VF = yF(2753),
-      UF = yF(5055),
-      ZF = yF(2718),
-      pF = yF(9951),
-      uF = yF(9953),
-      HF = yF(5303);
+    var AI = eI(73),
+      XI = eI(2665),
+      aI = eI(4973),
+      KI = eI(2629),
+      SI = eI(9772),
+      fI = eI(9779),
+      GI = eI(5178);
 
-    function NF(FF) {
-      return null !== FF && FF.info.store === (0, ZF.getBillingStore)()
+    function uI(II) {
+      return null !== II && II.info.store === (0, KI.getBillingStore)()
     }
 
-    function rF(FF) {
-      return (0, EF.useMemo)((() => null === FF ? [] : (0, uF.b)(FF)), [FF])
+    function yI(II) {
+      return (0, AI.useMemo)((() => null === II ? [] : (0, fI.c)(II)), [II])
     }
 
-    function AF(FF) {
+    function TI(II) {
       let {
-        subscription: LF,
-        reload: yF
-      } = FF;
-      const EF = rF(NF(LF) ? LF.actions.changeTo : null);
-      return ZF.memberCoreUpgradesOffered && null !== LF && 0 !== EF.length ? {
-        subscription: LF,
-        levels: EF,
-        reload: yF
+        subscription: LI,
+        reload: eI
+      } = II;
+      const AI = yI(uI(LI) ? LI.actions.changeTo : null);
+      return KI.memberCoreUpgradesOffered && null !== LI && 0 !== AI.length ? {
+        subscription: LI,
+        levels: AI,
+        reload: eI
       } : null
     }
 
-    function CF(FF) {
+    function HI(II) {
       let {
-        subscription: LF
-      } = FF;
-      const yF = NF(LF),
-        EF = rF(yF ? LF.actions.changeAtRenewalTo : null),
-        UF = yF ? LF.info.pendingProductId : null,
-        ZF = null === UF ? null : (0, VF.M)(UF);
-      return null === LF || 0 === EF.length && null === ZF ? null : {
-        subscription: LF,
-        levels: EF,
-        movingTo: ZF
+        subscription: LI
+      } = II;
+      const eI = uI(LI),
+        AI = yI(eI ? LI.actions.changeAtRenewalTo : null),
+        aI = eI ? LI.info.pendingProductId : null,
+        KI = null === aI ? null : (0, XI.M)(aI);
+      return null === LI || 0 === AI.length && null === KI ? null : {
+        subscription: LI,
+        levels: AI,
+        movingTo: KI
       }
     }
-    const JF = {
-      placementId: VF.O,
+    const vI = {
+      placementId: XI.Q,
       plan: {
-        item: VF.O
+        item: XI.Q
       },
       loadPreview: null
     };
 
-    function GF(FF) {
+    function cI(II) {
       let {
-        inPopup: LF = !1
+        inPopup: LI = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const yF = (0, ZF.useMemberCorePlansSold)(),
+      const eI = (0, KI.useMemberCorePlansSold)(),
         {
-          offer: NF,
-          purchaseUnderWay: rF,
-          notice: AF,
-          subscribeHeld: CF,
-          mountedRef: GF,
-          checkOut: eF,
-          retry: bF
-        } = (0, HF.g)(JF, FF),
-        [vF, QF] = (0, EF.useState)(!1);
-      let MF = null;
-      return yF && "unavailable" !== (null === NF || void 0 === NF ? void 0 : NF.kind) ? "loaded" === (null === NF || void 0 === NF ? void 0 : NF.kind) && (MF = (0, uF.f)(NF.packages)) : MF = [], {
-        plans: MF,
-        loadFailed: yF && "loadFailed" === (null === NF || void 0 === NF ? void 0 : NF.kind),
-        retry: bF,
-        purchaseUnderWay: rF || vF,
-        subscribeHeld: CF,
-        notice: AF,
-        subscribePlan: async function(FF, yF) {
-          if ((0, UF.d)() && !LF) {
-            QF(!0);
-            const LF = await (0, UF.h)((0, VF.I)(FF.cores), FF.pkg);
-            if (!GF.current) return null;
-            if (QF(!1), !LF) return null
+          offer: uI,
+          purchaseUnderWay: yI,
+          notice: TI,
+          subscribeHeld: HI,
+          mountedRef: cI,
+          checkOut: JI,
+          retry: BI
+        } = (0, GI.k)(vI, II),
+        [hI, pI] = (0, AI.useState)(!1);
+      let zI = null;
+      return eI && "unavailable" !== (null === uI || void 0 === uI ? void 0 : uI.kind) ? "loaded" === (null === uI || void 0 === uI ? void 0 : uI.kind) && (zI = (0, fI.f)(uI.packages)) : zI = [], {
+        plans: zI,
+        loadFailed: eI && "loadFailed" === (null === uI || void 0 === uI ? void 0 : uI.kind),
+        retry: BI,
+        purchaseUnderWay: yI || hI,
+        subscribeHeld: HI,
+        notice: TI,
+        subscribePlan: async function(II, eI) {
+          if ((0, aI.c)() && !LI) {
+            pI(!0);
+            const LI = await (0, aI.g)((0, XI.J)(II.cores), II.pkg);
+            if (!cI.current) return null;
+            if (pI(!1), !LI) return null
           }
-          const EF = await eF(FF.pkg, yF);
-          return "completed" === (null === EF || void 0 === EF ? void 0 : EF.kind) && pF.c.refresh(), EF
+          const AI = await JI(II.pkg, eI);
+          return "completed" === (null === AI || void 0 === AI ? void 0 : AI.kind) && SI.e.refresh(), AI
         },
-        changePlan: async function(FF, LF, yF) {
-          const EF = await eF(LF.pkg, yF, FF.subscription.key);
-          return "completed" === (null === EF || void 0 === EF ? void 0 : EF.kind) && (pF.c.refresh(), GF.current && FF.reload()), EF
+        changePlan: async function(II, LI, eI) {
+          const AI = await JI(LI.pkg, eI, II.subscription.key);
+          return "completed" === (null === AI || void 0 === AI ? void 0 : AI.kind) && (SI.e.refresh(), cI.current && II.reload()), AI
         }
       }
     }
   },
-  9972: (FF, LF, yF) => {
-    yF.d(LF, {
-      c: () => bF,
-      e: () => vF
+  9801: (II, LI, eI) => {
+    eI.d(LI, {
+      c: () => BI,
+      g: () => hI
     });
-    var EF = yF(70),
-      VF = yF(4735),
-      UF = yF(4730),
-      ZF = yF(144),
-      pF = yF(1374),
-      uF = yF(2184),
-      HF = yF(2718),
-      NF = yF(4779),
-      rF = yF(5081),
-      AF = yF(5085),
-      CF = yF(5073),
-      JF = yF(4718),
-      GF = yF(4720);
+    var AI = eI(73),
+      XI = eI(4654),
+      aI = eI(4648),
+      KI = eI(162),
+      SI = eI(1367),
+      fI = eI(2102),
+      GI = eI(2629),
+      uI = eI(4713),
+      yI = eI(5e3),
+      TI = eI(5003),
+      HI = eI(4987),
+      vI = eI(4638),
+      cI = eI(4640);
 
-    function eF(FF, LF) {
+    function JI(II, LI) {
       let {
-        customerInfo: yF
-      } = FF;
-      const EF = (0, ZF.b)(yF.entitlements, LF);
-      if (void 0 !== EF) return Object.entries(yF.subscriptions).find((FF => {
-        let [, LF] = FF;
-        return LF.productId === EF.productId && LF.store === EF.store && !(0, VF.m)(LF.status)
+        customerInfo: eI
+      } = II;
+      const AI = (0, KI.b)(eI.entitlements, LI);
+      if (void 0 !== AI) return Object.entries(eI.subscriptions).find((II => {
+        let [, LI] = II;
+        return LI.productId === AI.productId && LI.store === AI.store && !(0, XI.n)(LI.status)
       }))
     }
 
-    function bF(FF) {
-      var LF;
-      return null !== (LF = FF.pendingProductId) && void 0 !== LF ? LF : FF.productId
+    function BI(II) {
+      var LI;
+      return null !== (LI = II.pendingProductId) && void 0 !== LI ? LI : II.productId
     }
 
-    function vF(FF, LF) {
-      var yF;
+    function hI(II, LI) {
+      var eI;
       const {
-        userContext: VF
-      } = (0, pF.e)(), vF = (0, HF.usePurchasesAllowed)(), QF = LF && vF, MF = null !== (yF = null === FF || void 0 === FF ? void 0 : FF.placementId) && void 0 !== yF ? yF : null, wF = (0, EF.useRef)(FF);
-      wF.current = FF;
-      const [aF, RF] = (0, EF.useState)(null), [qF, gF] = (0, EF.useState)(!1), [fF, tF] = (0, EF.useState)(!1), [XF, kF] = (0, EF.useState)(null), [PF, nF] = (0, EF.useState)(0);
-      (0, EF.useEffect)((() => {
-        if (!QF) return;
-        let FF = !1;
-        const LF = () => {
-          (async function(FF) {
-            var LF, yF;
-            const [EF, VF] = await Promise.all([(0, GF.getBillingClient)().getSubscriptions(), null === FF ? [] : (0, JF.i)(FF.placementId)]), UF = void 0 === (null === FF || void 0 === FF ? void 0 : FF.renewalPlacementIdOf) ? void 0 : eF(EF, FF.entitlementId), ZF = void 0 === UF ? null : null !== (LF = null === FF || void 0 === FF || null === (yF = FF.renewalPlacementIdOf) || void 0 === yF ? void 0 : yF.call(FF, bF(UF[1]))) && void 0 !== LF ? LF : null;
-            return [EF, null === ZF ? VF : await (0, JF.i)(ZF)]
-          })(wF.current).then((LF => {
-            let [yF, EF] = LF;
-            FF || (RF({
-              for: VF,
-              answer: yF,
-              packages: EF
-            }), gF(!1))
-          }), (LF => {
-            console.error("Billing: loading the player's subscriptions failed:", LF), FF || gF(!0)
+        userContext: XI
+      } = (0, SI.d)(), hI = (0, GI.usePurchasesAllowed)(), pI = LI && hI, zI = null !== (eI = null === II || void 0 === II ? void 0 : II.placementId) && void 0 !== eI ? eI : null, dI = (0, AI.useRef)(II);
+      dI.current = II;
+      const [CI, wI] = (0, AI.useState)(null), [mI, UI] = (0, AI.useState)(!1), [sI, WI] = (0, AI.useState)(!1), [FI, lI] = (0, AI.useState)(null), [nI, DI] = (0, AI.useState)(0);
+      (0, AI.useEffect)((() => {
+        if (!pI) return;
+        let II = !1;
+        const LI = () => {
+          (async function(II) {
+            var LI, eI;
+            const [AI, XI] = await Promise.all([(0, cI.getBillingClient)().getSubscriptions(), null === II ? [] : (0, vI.k)(II.placementId)]), aI = void 0 === (null === II || void 0 === II ? void 0 : II.renewalPlacementIdOf) ? void 0 : JI(AI, II.entitlementId), KI = void 0 === aI ? null : null !== (LI = null === II || void 0 === II || null === (eI = II.renewalPlacementIdOf) || void 0 === eI ? void 0 : eI.call(II, BI(aI[1]))) && void 0 !== LI ? LI : null;
+            return [AI, null === KI ? XI : await (0, vI.k)(KI)]
+          })(dI.current).then((LI => {
+            let [eI, AI] = LI;
+            II || (wI({
+              for: XI,
+              answer: eI,
+              packages: AI
+            }), UI(!1))
+          }), (LI => {
+            console.error("Billing: loading the player's subscriptions failed:", LI), II || UI(!0)
           }))
         };
-        LF();
-        const yF = uF.e.addRefetchListener("billing", LF);
+        LI();
+        const eI = fI.d.addRefetchListener("billing", LI);
         return () => {
-          FF = !0, yF()
+          II = !0, eI()
         }
-      }), [QF, VF, MF, PF]);
-      const IF = QF && null !== FF && null !== aF && aF.for === VF,
-        DF = IF ? function(FF, LF, yF, EF) {
-          var VF, pF;
-          const uF = (0, CF.d)(FF.customerInfo, LF, EF),
-            NF = null === uF ? void 0 : eF(FF, LF);
-          if (null === uF || void 0 === NF) return null;
-          const [AF, JF] = NF, GF = (0, HF.getBillingStore)(), vF = (0, HF.getBillingSurface)(), QF = bF(JF), MF = JF.store === GF && null !== (VF = yF.find((FF => FF.productId === QF))) && void 0 !== VF ? VF : null;
+      }), [pI, XI, zI, nI]);
+      const OI = pI && null !== II && null !== CI && CI.for === XI,
+        MI = OI ? function(II, LI, eI, AI) {
+          var XI, SI;
+          const fI = (0, HI.b)(II.customerInfo, LI, AI),
+            uI = null === fI ? void 0 : JI(II, LI);
+          if (null === fI || void 0 === uI) return null;
+          const [TI, vI] = uI, cI = (0, GI.getBillingStore)(), hI = (0, GI.getBillingSurface)(), pI = BI(vI), zI = vI.store === cI && null !== (XI = eI.find((II => II.productId === pI))) && void 0 !== XI ? XI : null;
           return {
-            key: AF,
-            info: JF,
-            actions: (0, rF.l)(null !== (pF = (0, ZF.b)(FF.actions, AF)) && void 0 !== pF ? pF : UF.n, JF, vF),
-            date: uF,
-            pkg: MF,
-            storePage: (0, rF.i)(JF, vF)
+            key: TI,
+            info: vI,
+            actions: (0, yI.i)(null !== (SI = (0, KI.b)(II.actions, TI)) && void 0 !== SI ? SI : aI.p, vI, hI),
+            date: fI,
+            pkg: zI,
+            storePage: (0, yI.f)(vI, hI)
           }
-        }(aF.answer, FF.entitlementId, aF.packages, Date.now()) : null;
-      const WF = QF && null !== FF && qF;
+        }(CI.answer, II.entitlementId, CI.packages, Date.now()) : null;
+      const NI = pI && null !== II && mI;
       return {
-        subscription: DF,
-        loaded: IF,
-        loading: QF && null !== FF && !IF && !WF,
-        loadFailed: WF,
-        busy: fF,
-        errorKey: XF,
-        change: async function(FF, LF) {
-          if (null === DF || fF || (0, AF.d)(VF)) return !1;
-          if (void 0 !== LF && !await LF()) return !1;
-          tF(!0), kF(null);
+        subscription: MI,
+        loaded: OI,
+        loading: pI && null !== II && !OI && !NI,
+        loadFailed: NI,
+        busy: sI,
+        errorKey: FI,
+        change: async function(II, LI) {
+          if (null === MI || sI || (0, TI.d)(XI)) return !1;
+          if (void 0 !== LI && !await LI()) return !1;
+          WI(!0), lI(null);
           try {
-            const LF = await
-            function(FF, LF) {
-              const yF = (0, GF.getBillingClient)();
-              switch (LF) {
+            const LI = await
+            function(II, LI) {
+              const eI = (0, cI.getBillingClient)();
+              switch (LI) {
                 case "cancel":
-                  return yF.cancelSubscription(FF);
+                  return eI.cancelSubscription(II);
                 case "resume":
-                  return yF.resumeSubscription(FF);
+                  return eI.resumeSubscription(II);
                 default:
-                  return yF.changeSubscriptionAtRenewal(FF, LF.changeAtRenewalTo)
+                  return eI.changeSubscriptionAtRenewal(II, LI.changeAtRenewalTo)
               }
-            }(DF.key, FF);
-            return RF((FF => null === FF ? null : {
-              ...FF,
-              for: VF,
-              answer: LF
-            })), (0, NF.c)(), !1
-          } catch (yF) {
-            return (0, AF.i)(yF, kF), !0
+            }(MI.key, II);
+            return wI((II => null === II ? null : {
+              ...II,
+              for: XI,
+              answer: LI
+            })), (0, uI.h)(), !1
+          } catch (eI) {
+            return (0, TI.i)(eI, lI), !0
           } finally {
-            tF(!1)
+            WI(!1)
           }
         },
         openManagePage: async function() {
-          if (null !== DF && !fF && !(0, AF.d)(VF)) {
-            tF(!0), kF(null);
+          if (null !== MI && !sI && !(0, TI.d)(XI)) {
+            WI(!0), lI(null);
             try {
-              await (0, AF.h)(DF.key)
-            } catch (FF) {
-              (0, AF.i)(FF, kF)
+              await (0, TI.g)(MI.key)
+            } catch (II) {
+              (0, TI.i)(II, lI)
             } finally {
-              tF(!1)
+              WI(!1)
             }
           }
         },
         reload: function() {
-          gF(!1), nF((FF => FF + 1))
+          UI(!1), DI((II => II + 1))
         }
       }
     }
   },
-  9684: (FF, LF, yF) => {
-    function EF(FF) {
-      let LF = UF[FF];
-      const yF = FF.split(" ");
-      if (yF.splice(yF.length - 2, 2), yF.length > 0) {
-        const FF = yF.join(" "),
-          EF = VF[FF];
-        EF && (LF = EF)
+  9533: (II, LI, eI) => {
+    function AI(II) {
+      let LI = aI[II];
+      const eI = II.split(" ");
+      if (eI.splice(eI.length - 2, 2), eI.length > 0) {
+        const II = eI.join(" "),
+          AI = XI[II];
+        AI && (LI = AI)
       }
-      return LF
+      return LI
     }
-    yF.d(LF, {
-      e: () => UF,
-      f: () => EF
+    eI.d(LI, {
+      b: () => aI,
+      f: () => AI
     });
-    const VF = {
+    const XI = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -1895,7 +1895,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      UF = {
+      aI = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -1903,11 +1903,11 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  9838: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => EF
+  9678: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => AI
     });
-    const EF = {
+    const AI = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -2067,80 +2067,80 @@ export const modules = {
       }
     }
   },
-  9670: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => eF,
-      f: () => bF,
-      j: () => JF,
-      m: () => rF,
-      q: () => AF
+  9522: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => JI,
+      g: () => BI,
+      k: () => vI,
+      o: () => yI,
+      s: () => TI
     });
-    var EF = yF(9676),
-      VF = yF(9686),
-      UF = yF(9684),
-      ZF = yF(144);
-    const pF = new Set(["Air", "Unloaded", "temp"]),
-      uF = /[|_]|^Caught Mob |^Reserved|^UNUSED |Projectile$|placeholder/i,
-      HF = new Set(EF.e);
+    var AI = eI(9528),
+      XI = eI(9537),
+      aI = eI(9533),
+      KI = eI(162);
+    const SI = new Set(["Air", "Unloaded", "temp"]),
+      fI = /[|_]|^Caught Mob |^Reserved|^UNUSED |Projectile$|placeholder/i,
+      GI = new Set(AI.g);
 
-    function NF(FF) {
-      var LF;
-      return !pF.has(FF) && !uF.test(FF) && (null === (LF = (0, ZF.b)(VF.g, FF)) || void 0 === LF ? void 0 : LF.name) === FF
+    function uI(II) {
+      var LI;
+      return !SI.has(II) && !fI.test(II) && (null === (LI = (0, KI.b)(XI.h, II)) || void 0 === LI ? void 0 : LI.name) === II
     }
 
-    function rF(FF) {
-      return HF.has(FF)
+    function yI(II) {
+      return GI.has(II)
     }
 
-    function AF(FF) {
-      return NF(FF) || rF(FF)
+    function TI(II) {
+      return uI(II) || yI(II)
     }
-    const CF = ["SuperGem", "MemberCore"];
+    const HI = ["SuperGem", "MemberCore"];
 
-    function JF(FF) {
-      return CF.includes(FF)
+    function vI(II) {
+      return HI.includes(II)
     }
-    let GF = null;
+    let cI = null;
 
-    function eF() {
-      return GF ??= Object.keys(VF.g).filter(NF).sort(((FF, LF) => Number(void 0 === VF.g[FF].type) - Number(void 0 === VF.g[LF].type))), GF
+    function JI() {
+      return cI ??= Object.keys(XI.h).filter(uI).sort(((II, LI) => Number(void 0 === XI.h[II].type) - Number(void 0 === XI.h[LI].type))), cI
     }
 
-    function bF(FF) {
-      var LF, yF;
-      return ("GrayscaleArmour" === (null === (LF = (0, ZF.b)(VF.g, FF)) || void 0 === LF ? void 0 : LF.type) || Object.hasOwn(UF.e, FF)) && null !== (yF = (0, UF.f)(FF)) && void 0 !== yF ? yF : null
+    function BI(II) {
+      var LI, eI;
+      return ("GrayscaleArmour" === (null === (LI = (0, KI.b)(XI.h, II)) || void 0 === LI ? void 0 : LI.type) || Object.hasOwn(aI.b, II)) && null !== (eI = (0, aI.f)(II)) && void 0 !== eI ? eI : null
     }
   },
-  9955: (FF, LF, yF) => {
-    function EF(FF, LF) {
-      let yF = function(FF) {
-        let LF = 0;
+  9787: (II, LI, eI) => {
+    function AI(II, LI) {
+      let eI = function(II) {
+        let LI = 0;
         for (const {
-            cores: yF
+            cores: eI
           }
-          of FF) LF += yF;
-        return LF
-      }(FF);
-      const EF = [],
-        VF = [...FF].sort(((FF, LF) => LF.startedAt - FF.startedAt));
-      for (const UF of VF) {
-        if (yF <= LF) break;
-        EF.push(UF), yF -= UF.cores
+          of II) LI += eI;
+        return LI
+      }(II);
+      const AI = [],
+        XI = [...II].sort(((II, LI) => LI.startedAt - II.startedAt));
+      for (const aI of XI) {
+        if (eI <= LI) break;
+        AI.push(aI), eI -= aI.cores
       }
-      return EF
+      return AI
     }
-    yF.d(LF, {
-      e: () => EF
+    eI.d(LI, {
+      c: () => AI
     })
   },
-  9676: (FF, LF, yF) => {
-    yF.d(LF, {
-      d: () => EF,
-      e: () => VF
+  9528: (II, LI, eI) => {
+    eI.d(LI, {
+      e: () => AI,
+      g: () => XI
     });
-    const EF = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "message-lines", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "wand-magic-sparkles", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
-      VF = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "message-lines", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wand-magic-sparkles", "wifi", "wrench", "x", "xmark"]
+    const AI = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "message-lines", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "wand-magic-sparkles", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
+      XI = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "message-lines", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wand-magic-sparkles", "wifi", "wrench", "x", "xmark"]
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);

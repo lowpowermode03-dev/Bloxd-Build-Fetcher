@@ -1,319 +1,319 @@
 export const id = 138;
 export const ids = [138];
 export const modules = {
-  43999: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => CF,
-      installListedShaderPack: () => AF
+  43836: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => HI,
+      installListedShaderPack: () => TI
     });
-    var EF = yF(7857),
-      VF = yF(8022),
-      UF = yF(1484),
-      ZF = yF(10297),
-      pF = yF(8013),
-      uF = yF(5835),
-      HF = yF(5848),
-      NF = yF(10329),
-      rF = yF(10322);
-    async function AF(FF) {
-      const LF = await (0, ZF.loadPageShaderPackCompiler)();
-      if (null === LF) return {
+    var AI = eI(7750),
+      XI = eI(7931),
+      aI = eI(1451),
+      KI = eI(10102),
+      SI = eI(7926),
+      fI = eI(5704),
+      GI = eI(5715),
+      uI = eI(10144),
+      yI = eI(10136);
+    async function TI(II) {
+      const LI = await (0, KI.loadPageShaderPackCompiler)();
+      if (null === LI) return {
         kind: "failed",
         reason: "compiler"
       };
-      const yF = await CF(FF, LF);
-      return "failed" === yF.kind ? yF : await (0, NF.saveShaderPack)(yF.stored, LF) ? ((0, uF.h)(), (0, HF.noteShaderPackPresetV2Changed)(), yF) : {
+      const eI = await HI(II, LI);
+      return "failed" === eI.kind ? eI : await (0, uI.saveShaderPack)(eI.stored, LI) ? ((0, fI.d)(), (0, GI.noteShaderPackPresetV2Changed)(), eI) : {
         kind: "failed",
         reason: "save"
       }
     }
-    async function CF(FF, LF) {
-      const yF = await async function(FF) {
+    async function HI(II, LI) {
+      const eI = await async function(II) {
         let {
-          packId: LF,
-          sourceHash: yF
-        } = FF;
+          packId: LI,
+          sourceHash: eI
+        } = II;
         try {
-          const FF = await fetch(`${UF.clientSideServerUrls.s3Url}/${(0,EF.T)(LF,yF)}`, {
+          const II = await fetch(`${aI.clientSideServerUrls.s3Url}/${(0,AI.R)(LI,eI)}`, {
             headers: {
               Accept: "application/json"
             }
           });
-          if (!FF.ok) return console.error(`Failed to download shader pack ${LF} (${FF.status})`), null;
-          const VF = await FF.json();
-          return "object" !== typeof VF || null === VF ? (console.error(`Shader pack ${LF}'s source isn't an object`), null) : VF
-        } catch (VF) {
-          return console.error(`Failed to download shader pack ${LF}`, VF), null
+          if (!II.ok) return console.error(`Failed to download shader pack ${LI} (${II.status})`), null;
+          const XI = await II.json();
+          return "object" !== typeof XI || null === XI ? (console.error(`Shader pack ${LI}'s source isn't an object`), null) : XI
+        } catch (XI) {
+          return console.error(`Failed to download shader pack ${LI}`, XI), null
         }
-      }(FF);
-      if (null === yF) return {
+      }(II);
+      if (null === eI) return {
         kind: "failed",
         reason: "download"
       };
       const {
-        apiVersion: ZF,
-        keepCircleShadows: uF
-      } = yF;
-      if (!(0, pF.m)(ZF)) return {
+        apiVersion: KI,
+        keepCircleShadows: fI
+      } = eI;
+      if (!(0, SI.i)(KI)) return {
         kind: "failed",
         reason: "apiVersion"
       };
-      const HF = (0, VF.v)(yF.files);
-      if ("string" === typeof HF) return console.error(`A listed shader pack breaks the pack rules: ${HF}`), {
+      const GI = (0, XI.m)(eI.files);
+      if ("string" === typeof GI) return console.error(`A listed shader pack breaks the pack rules: ${GI}`), {
         kind: "failed",
         reason: "invalid"
       };
-      const AF = await (0, rF.h)(LF, HF);
-      if (!1 === (null === AF || void 0 === AF ? void 0 : AF.ok)) return {
+      const TI = await (0, yI.i)(LI, GI);
+      if (!1 === (null === TI || void 0 === TI ? void 0 : TI.ok)) return {
         kind: "failed",
         reason: "errors"
       };
-      const CF = {
-        manifest: (0, EF.q)(FF, {
-          apiVersion: ZF,
-          keepCircleShadows: uF
+      const HI = {
+        manifest: (0, AI.p)(II, {
+          apiVersion: KI,
+          keepCircleShadows: fI
         }),
-        files: HF
+        files: GI
       };
       return {
         kind: "loaded",
-        stored: (0, NF.toStoredShaderPack)(CF, AF, {
-          packId: FF.packId,
-          sourceHash: FF.sourceHash
+        stored: (0, uI.toStoredShaderPack)(HI, TI, {
+          packId: II.packId,
+          sourceHash: II.sourceHash
         })
       }
     }
   },
-  54552: (FF, LF, yF) => {
-    yF.d(LF, {
-      followListingUpdates: () => JF
+  54629: (II, LI, eI) => {
+    eI.d(LI, {
+      followListingUpdates: () => vI
     });
-    var EF = yF(144),
-      VF = yF(15),
-      UF = yF(1984),
-      ZF = yF(1379),
-      pF = yF(10297),
-      uF = yF(8013),
-      HF = yF(5835),
-      NF = yF(43999),
-      rF = yF(10329),
-      AF = yF(10338);
-    const CF = ["apiVersion", "invalid", "errors"];
-    async function JF(FF, LF) {
-      const yF = await ZF.userContextManager.getCurrentUserContext(),
-        JF = await UF.b.getShaderPackVersions(yF, [LF.packId]),
-        GF = function(FF, LF, yF) {
-          var EF;
-          if (void 0 === yF || "unlisted" === yF.status) return {
+    var AI = eI(162),
+      XI = eI(26),
+      aI = eI(1905),
+      KI = eI(1374),
+      SI = eI(10102),
+      fI = eI(7926),
+      GI = eI(5704),
+      uI = eI(43836),
+      yI = eI(10144),
+      TI = eI(10150);
+    const HI = ["apiVersion", "invalid", "errors"];
+    async function vI(II, LI) {
+      const eI = await KI.userContextManager.getCurrentUserContext(),
+        vI = await aI.b.getShaderPackVersions(eI, [LI.packId]),
+        cI = function(II, LI, eI) {
+          var AI;
+          if (void 0 === eI || "unlisted" === eI.status) return {
             kind: "none"
           };
-          if ("banned" === yF.status) return {
+          if ("banned" === eI.status) return {
             kind: "remove"
           };
-          if (!(0, uF.m)(yF.apiVersion)) return {
+          if (!(0, fI.i)(eI.apiVersion)) return {
             kind: "none"
           };
           const {
-            sourceHash: VF,
-            name: UF,
-            ownerName: ZF,
-            description: pF
-          } = yF;
-          return VF !== LF.sourceHash && VF !== LF.rejectedSourceHash ? {
+            sourceHash: XI,
+            name: aI,
+            ownerName: KI,
+            description: SI
+          } = eI;
+          return XI !== LI.sourceHash && XI !== LI.rejectedSourceHash ? {
             kind: "update",
-            sourceHash: VF,
-            name: UF,
-            ownerName: ZF,
-            description: pF
-          } : UF !== FF.manifest.name || ZF !== FF.manifest.author || (pF || null) !== (null !== (EF = FF.manifest.description) && void 0 !== EF ? EF : null) ? {
+            sourceHash: XI,
+            name: aI,
+            ownerName: KI,
+            description: SI
+          } : aI !== II.manifest.name || KI !== II.manifest.author || (SI || null) !== (null !== (AI = II.manifest.description) && void 0 !== AI ? AI : null) ? {
             kind: "rename",
-            name: UF,
-            ownerName: ZF,
-            description: pF
+            name: aI,
+            ownerName: KI,
+            description: SI
           } : {
             kind: "none"
           }
-        }(FF, LF, (0, EF.b)(JF, LF.packId));
-      if ("update" === GF.kind && "landingPage" !== VF.b.get("gameState")) return !1;
-      const eF = "update" === GF.kind || "rename" === GF.kind,
-        bF = eF ? await (0, pF.loadPageShaderPackCompiler)() : null;
-      if (eF && null === bF) return console.warn(`Didn't follow shader pack ${LF.packId}'s listing: the shader pack compiler couldn't load`), !0;
-      const vF = await async function(FF, LF, yF, EF) {
-        switch (yF.kind) {
+        }(II, LI, (0, AI.b)(vI, LI.packId));
+      if ("update" === cI.kind && "landingPage" !== XI.e.get("gameState")) return !1;
+      const JI = "update" === cI.kind || "rename" === cI.kind,
+        BI = JI ? await (0, SI.loadPageShaderPackCompiler)() : null;
+      if (JI && null === BI) return console.warn(`Didn't follow shader pack ${LI.packId}'s listing: the shader pack compiler couldn't load`), !0;
+      const hI = await async function(II, LI, eI, AI) {
+        switch (eI.kind) {
           case "none":
             return;
           case "remove":
             return null;
           case "rename":
             return {
-              ...FF, manifest: {
-                ...FF.manifest,
-                name: yF.name,
-                author: yF.ownerName,
-                description: yF.description || null
+              ...II, manifest: {
+                ...II.manifest,
+                name: eI.name,
+                author: eI.ownerName,
+                description: eI.description || null
               }
             };
           case "update": {
-            if (null === EF) return;
+            if (null === AI) return;
             const {
-              sourceHash: VF,
-              name: UF,
-              ownerName: ZF,
-              description: pF
-            } = yF, uF = await (0, NF.e)({
-              packId: LF.packId,
-              sourceHash: VF,
-              name: UF,
-              ownerName: ZF,
-              description: pF
-            }, EF);
-            if ("loaded" === uF.kind && null !== uF.stored.validation) return uF.stored;
-            const HF = "failed" === uF.kind ? uF.reason : "no WebGPU device could check it";
-            return console.warn(`Didn't update shader pack ${LF.packId}: ${HF}`), "failed" === uF.kind && CF.includes(uF.reason) ? {
-              ...FF,
+              sourceHash: XI,
+              name: aI,
+              ownerName: KI,
+              description: SI
+            } = eI, fI = await (0, uI.d)({
+              packId: LI.packId,
+              sourceHash: XI,
+              name: aI,
+              ownerName: KI,
+              description: SI
+            }, AI);
+            if ("loaded" === fI.kind && null !== fI.stored.validation) return fI.stored;
+            const GI = "failed" === fI.kind ? fI.reason : "no WebGPU device could check it";
+            return console.warn(`Didn't update shader pack ${LI.packId}: ${GI}`), "failed" === fI.kind && HI.includes(fI.reason) ? {
+              ...II,
               listing: {
-                ...LF,
-                rejectedSourceHash: VF
+                ...LI,
+                rejectedSourceHash: XI
               }
             } : void 0
           }
         }
-      }(FF, LF, GF, bF);
-      return void 0 === vF || (await (0, rF.replaceShaderPack)(FF, vF, bF) ? (null !== vF && vF.files === FF.files || (0, HF.h)(), !0) : (console.warn("Didn't apply the shader pack listing's update: the stored pack changed or couldn't be written"), JSON.stringify(await (0, AF.h)()) === JSON.stringify(FF)))
+      }(II, LI, cI, BI);
+      return void 0 === hI || (await (0, yI.replaceShaderPack)(II, hI, BI) ? (null !== hI && hI.files === II.files || (0, GI.d)(), !0) : (console.warn("Didn't apply the shader pack listing's update: the stored pack changed or couldn't be written"), JSON.stringify(await (0, TI.g)()) === JSON.stringify(II)))
     }
   },
-  10322: (FF, LF, yF) => {
-    yF.d(LF, {
-      e: () => NF,
-      f: () => CF,
-      h: () => rF
+  10136: (II, LI, eI) => {
+    eI.d(LI, {
+      d: () => uI,
+      e: () => HI,
+      i: () => yI
     });
-    var EF = yF(5856),
-      VF = yF(10326),
-      UF = yF(10329),
-      ZF = yF(10313),
-      pF = yF(740);
-    const uF = 100,
-      HF = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var AI = eI(5717),
+      XI = eI(10140),
+      aI = eI(10144),
+      KI = eI(10120),
+      SI = eI(769);
+    const fI = 100,
+      GI = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function NF(FF) {
-      var LF;
-      const yF = null !== (LF = FF.warnings) && void 0 !== LF ? LF : [],
-        EF = FF.errors.length > 0 && 0 === FF.moreErrors && FF.errors.every((FF => null !== FF.file && HF.some((LF => FF.message.includes(LF))) && yF.some((LF => LF.file === FF.file && LF.line === FF.line))));
-      return EF ? {
-        forWarnings: EF,
-        errors: yF,
+    function uI(II) {
+      var LI;
+      const eI = null !== (LI = II.warnings) && void 0 !== LI ? LI : [],
+        AI = II.errors.length > 0 && 0 === II.moreErrors && II.errors.every((II => null !== II.file && GI.some((LI => II.message.includes(LI))) && eI.some((LI => LI.file === II.file && LI.line === II.line))));
+      return AI ? {
+        forWarnings: AI,
+        errors: eI,
         warnings: []
       } : {
-        forWarnings: EF,
-        errors: FF.errors,
-        warnings: yF
+        forWarnings: AI,
+        errors: II.errors,
+        warnings: eI
       }
     }
 
-    function rF(FF, LF, yF) {
-      let EF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, pF.y)();
-      return AF(FF, FF.mY(LF, (0, ZF.shaderPackTextures)()), yF, EF)
+    function yI(II, LI, eI) {
+      let AI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, SI.u)();
+      return TI(II, II.Bx(LI, (0, KI.shaderPackTextures)()), eI, AI)
     }
-    async function AF(FF, LF, yF, VF) {
-      if (LF.errors.length > 0) return JF(FF, LF.errors, LF);
-      const UF = await
-      function(FF) {
-        return (0, pF.d)(FF, "validate the shader pack")
-      }(VF);
-      if (!UF) return null;
-      if (void 0 !== yF && (0, EF.s)(yF)) return JF(FF, [], LF);
-      const ZF = await async function(FF) {
+    async function TI(II, LI, eI, XI) {
+      if (LI.errors.length > 0) return vI(II, LI.errors, LI);
+      const aI = await
+      function(II) {
+        return (0, SI.b)(II, "validate the shader pack")
+      }(XI);
+      if (!aI) return null;
+      if (void 0 !== eI && (0, AI.z)(eI)) return vI(II, [], LI);
+      const KI = await async function(II) {
         try {
-          return await FF.requestDevice()
-        } catch (LF) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", LF), null
+          return await II.requestDevice()
+        } catch (LI) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", LI), null
         }
-      }(UF);
-      if (!ZF) return null;
-      let uF = !1;
-      ZF.lost.then((() => {
-        uF = !0
+      }(aI);
+      if (!KI) return null;
+      let fI = !1;
+      KI.lost.then((() => {
+        fI = !0
       }));
       try {
-        const yF = await Promise.all(LF.validationModules.map((LF => async function(FF, LF, yF) {
-          LF.pushErrorScope("validation");
-          const EF = LF.createShaderModule({
-              code: yF.code
+        const eI = await Promise.all(LI.validationModules.map((LI => async function(II, LI, eI) {
+          LI.pushErrorScope("validation");
+          const AI = LI.createShaderModule({
+              code: eI.code
             }),
-            VF = LF.popErrorScope(),
+            XI = LI.popErrorScope(),
             {
-              messages: UF
-            } = await EF.getCompilationInfo(),
-            ZF = UF.filter((FF => "error" === FF.type)).map((LF => FF.mapValidationMessage(yF, LF))),
-            pF = await VF;
-          pF && 0 === ZF.length && ZF.push({
+              messages: aI
+            } = await AI.getCompilationInfo(),
+            KI = aI.filter((II => "error" === II.type)).map((LI => II.mapValidationMessage(eI, LI))),
+            SI = await XI;
+          SI && 0 === KI.length && KI.push({
             file: null,
             line: 0,
-            message: pF.message,
-            variants: [yF.key]
+            message: SI.message,
+            variants: [eI.key]
           });
-          return ZF
-        }(FF, ZF, LF))));
-        return uF ? null : JF(FF, FF.TY(yF.flat()), LF)
-      } catch (HF) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", HF), null
+          return KI
+        }(II, KI, LI))));
+        return fI ? null : vI(II, II.Cx(eI.flat()), LI)
+      } catch (GI) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", GI), null
       } finally {
-        ZF.destroy()
+        KI.destroy()
       }
     }
-    async function CF(FF, LF) {
-      var yF, EF;
-      let uF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => LF.mY((0, UF.storedShaderPackFiles)(FF), (0, ZF.shaderPackTextures)());
-      if (!(0, UF.shaderPackNeedsCheck)(FF, LF) || (0, UF.isOtherApiVersion)(FF) || null !== (yF = FF.validation) && void 0 !== yF && yF.failedInGame) return FF;
-      const HF = await AF(LF, uF(), (0, VF.shippedPresetOf)(FF), (0, pF.y)());
-      if (!HF) return FF;
-      const NF = !1 === (null === (EF = FF.validation) || void 0 === EF ? void 0 : EF.ok) && !FF.validation.fromRecheck,
-        rF = {
-          ...FF,
-          validation: NF ? HF : {
-            ...HF,
+    async function HI(II, LI) {
+      var eI, AI;
+      let fI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => LI.Bx((0, aI.storedShaderPackFiles)(II), (0, KI.shaderPackTextures)());
+      if (!(0, aI.shaderPackNeedsCheck)(II, LI) || (0, aI.isOtherApiVersion)(II) || null !== (eI = II.validation) && void 0 !== eI && eI.failedInGame) return II;
+      const GI = await TI(LI, fI(), (0, XI.shippedPresetOf)(II), (0, SI.u)());
+      if (!GI) return II;
+      const uI = !1 === (null === (AI = II.validation) || void 0 === AI ? void 0 : AI.ok) && !II.validation.fromRecheck,
+        yI = {
+          ...II,
+          validation: uI ? GI : {
+            ...GI,
             fromRecheck: !0
           }
         };
-      return await (0, UF.replaceShaderPack)(FF, rF, LF) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), rF
+      return await (0, aI.replaceShaderPack)(II, yI, LI) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), yI
     }
 
-    function JF(FF, LF, yF) {
+    function vI(II, LI, eI) {
       return {
-        headerVersion: (0, UF.pageShaderPackValidationVersion)(FF),
-        ok: 0 === LF.length,
-        errors: LF.slice(0, uF),
-        moreErrors: Math.max(0, LF.length - uF),
-        offInStrict: yF.offInStrict,
-        warnings: yF.warnings
+        headerVersion: (0, aI.pageShaderPackValidationVersion)(II),
+        ok: 0 === LI.length,
+        errors: LI.slice(0, fI),
+        moreErrors: Math.max(0, LI.length - fI),
+        offInStrict: eI.offInStrict,
+        warnings: eI.warnings
       }
     }
   },
-  7857: (FF, LF, yF) => {
-    yF.d(LF, {
-      D: () => aF,
-      F: () => UF,
-      I: () => pF,
-      K: () => ZF,
-      L: () => EF,
-      P: () => AF,
-      R: () => NF,
-      T: () => wF,
-      V: () => rF,
-      X: () => HF,
-      e: () => GF,
-      f: () => bF,
-      h: () => eF,
-      l: () => CF,
-      m: () => MF,
-      q: () => JF,
-      u: () => RF,
-      v: () => uF,
-      z: () => VF
+  7750: (II, LI, eI) => {
+    eI.d(LI, {
+      D: () => CI,
+      F: () => aI,
+      H: () => SI,
+      I: () => KI,
+      M: () => AI,
+      O: () => TI,
+      P: () => uI,
+      R: () => dI,
+      S: () => yI,
+      V: () => GI,
+      d: () => cI,
+      f: () => BI,
+      g: () => JI,
+      i: () => HI,
+      l: () => zI,
+      p: () => vI,
+      s: () => wI,
+      v: () => fI,
+      z: () => XI
     });
-    const EF = ["forest", "desert", "water", "night", "cave"];
-    const VF = {
+    const AI = ["forest", "desert", "water", "night", "cave"];
+    const XI = {
         full: {
           width: 3840,
           height: 2160
@@ -327,59 +327,59 @@ export const modules = {
           height: 360
         }
       },
-      UF = ["popular", "updated", "newest"],
-      ZF = 3,
-      pF = 32,
-      uF = 300;
+      aI = ["popular", "updated", "newest"],
+      KI = 3,
+      SI = 32,
+      fI = 300;
 
-    function HF(FF, LF) {
-      return FF.slice(0, LF).replace(/[\uD800-\uDBFF]$/, "")
+    function GI(II, LI) {
+      return II.slice(0, LI).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const NF = 64,
-      rF = 512,
-      AF = 18e5;
+    const uI = 64,
+      yI = 512,
+      TI = 18e5;
 
-    function CF(FF) {
-      const LF = FF,
-        yF = null === LF || void 0 === LF ? void 0 : LF.files;
-      return "number" === typeof(null === LF || void 0 === LF ? void 0 : LF.apiVersion) && "string" === typeof LF.name && (null === LF.author || "string" === typeof LF.author) && (void 0 === LF.keepCircleShadows || "boolean" === typeof LF.keepCircleShadows) && "object" === typeof yF && null !== yF && Object.values(yF).every((FF => "string" === typeof FF))
+    function HI(II) {
+      const LI = II,
+        eI = null === LI || void 0 === LI ? void 0 : LI.files;
+      return "number" === typeof(null === LI || void 0 === LI ? void 0 : LI.apiVersion) && "string" === typeof LI.name && (null === LI.author || "string" === typeof LI.author) && (void 0 === LI.keepCircleShadows || "boolean" === typeof LI.keepCircleShadows) && "object" === typeof eI && null !== eI && Object.values(eI).every((II => "string" === typeof II))
     }
 
-    function JF(FF, LF) {
+    function vI(II, LI) {
       return {
-        apiVersion: LF.apiVersion,
-        name: FF.name,
-        author: FF.ownerName,
-        description: FF.description || null,
-        keepCircleShadows: !0 === LF.keepCircleShadows
+        apiVersion: LI.apiVersion,
+        name: II.name,
+        author: II.ownerName,
+        description: II.description || null,
+        keepCircleShadows: !0 === LI.keepCircleShadows
       }
     }
-    const GF = "Bloxdhub",
-      eF = "https://bloxdhub.com/shaders";
+    const cI = "Bloxdhub",
+      JI = "https://bloxdhub.com/shaders";
 
-    function bF(FF) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(FF)}`
+    function BI(II) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(II)}`
     }
-    const vF = "Screenshot generation failed.",
-      QF = "Its screenshots couldn't be generated:";
+    const hI = "Screenshot generation failed.",
+      pI = "Its screenshots couldn't be generated:";
 
-    function MF(FF) {
-      var LF;
-      return FF === vF || null !== (LF = null === FF || void 0 === FF ? void 0 : FF.startsWith(QF)) && void 0 !== LF && LF
-    }
-
-    function wF(FF, LF) {
-      return `shaderPacks/${FF}/${LF}.json`
+    function zI(II) {
+      var LI;
+      return II === hI || null !== (LI = null === II || void 0 === II ? void 0 : II.startsWith(pI)) && void 0 !== LI && LI
     }
 
-    function aF(FF, LF, yF, EF) {
-      return null === LF.renderId ? RF(FF, LF.baselineVersion, yF, EF) : `${FF}/${function(FF,LF,yF,EF){return`shaderPacks/${FF}/${LF}/${yF}-${EF}.webp`}(LF.packId,LF.renderId,yF,EF)}`
+    function dI(II, LI) {
+      return `shaderPacks/${II}/${LI}.json`
     }
 
-    function RF(FF, LF, yF, EF) {
-      return `${FF}/${function(FF,LF,yF){return`shaderPacks/baseline/${FF}/${LF}-${yF}.webp`}(LF,yF,EF)}`
+    function CI(II, LI, eI, AI) {
+      return null === LI.renderId ? wI(II, LI.baselineVersion, eI, AI) : `${II}/${function(II,LI,eI,AI){return`shaderPacks/${II}/${LI}/${eI}-${AI}.webp`}(LI.packId,LI.renderId,eI,AI)}`
+    }
+
+    function wI(II, LI, eI, AI) {
+      return `${II}/${function(II,LI,eI){return`shaderPacks/baseline/${II}/${LI}-${eI}.webp`}(LI,eI,AI)}`
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const II in modules) Object.freeze(modules[II]);
