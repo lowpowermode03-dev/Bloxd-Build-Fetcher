@@ -4,7 +4,7 @@ compatibility_date = "2026-12-20"
 workers_dev = true
 
 [triggers]
-crons = ["* * * * *"]
+crons = ["*/30 * * * *"]
 
 [[kv_namespaces]]
 binding = "STATE"
