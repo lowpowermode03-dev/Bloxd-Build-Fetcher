@@ -1,1 +1,58 @@
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:1fr;gap:15px}.sidebar{border:0;padding:0}.nav{display:flex;overflow:auto}.nav button{white-space:nowrap}.side-title,.side-note{display:none}.explorer{grid-template-columns:220px minmax(0,1fr)}}@media(max-width:600px){.shell{padding:0 12px}.top{height:60px}.toplink{display:none}.layout{padding-top:16px}.heading h1{font-size:24px}.grid{gap:8px}.card{padding:12px}.metric{font-size:23px}.env-grid{grid-template-columns:1fr}.change{grid-template-columns:60px minmax(0,1fr)}.time{grid-column:2}.explorer{grid-template-columns:1fr;min-height:0}.files{border-right:0;border-bottom:1px solid #d8dde2}.file-list{max-height:180px}.viewer{min-height:360px}.code-scroll{max-height:560px}.viewer-head{align-items:flex-start;flex-direction:column}.heading{flex-direction:column}.toolbar>*{width:100%}}
+/* Mobile-first header and brand refinements */
+.brand{min-width:0;gap:10px}.brand>div{min-width:0}.brand-logo{width:44px;height:44px;display:block;object-fit:cover;border:1px solid #cbd2d8;border-radius:5px;background:#fff;flex:0 0 auto}.mark{display:none}
+@media(max-width:600px){
+ .shell{padding:0 10px}
+ .top{height:auto;min-height:0;display:grid;grid-template-columns:minmax(0,1fr);align-items:stretch;padding:9px 0 0;gap:9px}
+ .brand{font-size:13px;line-height:1.25;padding:0 2px}
+ .brand-logo{width:46px;height:46px}
+ .brand small{font-size:9px;letter-spacing:.65px;margin-top:3px}
+ .topright{display:flex;align-items:center;justify-content:stretch;gap:6px;flex-wrap:nowrap;padding:0 0 8px;min-width:0}
+ .global-search{width:auto;min-width:0;flex:1;height:36px;font-size:12px;padding:7px 8px}
+ #global-search-go{height:36px;padding:0 10px}
+ #command-open{height:36px;min-width:39px;padding:0 8px}
+ #connection{display:none}
+ .layout{display:flex;flex-direction:column;gap:12px;padding-top:10px}
+ .sidebar{position:sticky;top:0;z-index:20;background:#f5f6f7;border-bottom:1px solid #d8dde2;padding:5px 0 7px;margin:0 -10px;overflow:hidden}
+ .sidebar .nav{display:flex;gap:5px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;padding:0 10px 2px}
+ .sidebar .nav::-webkit-scrollbar{display:none}
+ .sidebar .nav button{flex:0 0 auto;min-height:36px;padding:7px 11px;border:1px solid #d8dde2;border-radius:5px;background:#fff;font-size:11px}
+ .sidebar .nav button.active{background:#e9edf0;border-color:#aeb9c2}
+ .sidebar .pin-heading,.sidebar .pinned-list,.sidebar .side-note{display:none}
+ .content{min-width:0;width:100%;padding-bottom:30px}
+ .heading{gap:8px;align-items:flex-start}
+ .heading h1{font-size:22px;line-height:1.2}
+ .heading .muted{font-size:11px}
+ .refresh{font-size:11px;padding:7px 9px;white-space:nowrap}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .card{min-width:0;padding:11px;border-radius:5px}
+ .metric{font-size:22px}
+ .metric-label,.metric-foot{font-size:10px}
+ .section{margin-top:17px}
+ .section-head{align-items:flex-start;gap:8px}
+ .section-head h2{font-size:14px}
+ .env-grid{grid-template-columns:minmax(0,1fr)}
+ .explorer{display:flex;flex-direction:column;min-height:0;gap:0}
+ .files{width:100%;max-height:230px;min-height:120px;overflow:auto;border-right:0;border-bottom:1px solid #d8dde2}
+ .viewer{width:100%;min-width:0;min-height:320px}
+ .viewer-head{flex-wrap:wrap;gap:7px}
+ .viewer-head h2{font-size:12px;overflow-wrap:anywhere}
+ .viewer-actions{display:flex;flex-wrap:wrap;gap:5px}
+ .viewer-actions button{font-size:10px;padding:6px 8px}
+ .viewer-tools{gap:6px;padding:8px}
+ .viewer-tools .search{width:100%;max-width:none}
+ .viewer-tools label{font-size:10px}
+ .code{font-size:11px}
+ .code td.ln{width:34px;min-width:34px;padding-right:7px}
+ .code td.src{font-size:11px;overflow-wrap:anywhere}
+ .preview-media{max-width:100%;height:auto}
+ .pdf-preview{width:100%;min-height:65vh}
+ .timeline-row{grid-template-columns:minmax(0,1fr);gap:3px}
+ .timeline-summary{grid-template-columns:1fr}
+ .table-wrap{max-width:100%}
+ .data-table{font-size:10px}
+ .data-table th,.data-table td{padding:7px}
+ .settings-panel{width:100%}
+ .heading,.section-head,.viewer-head{min-width:0}
+}
+@media(min-width:601px) and (max-width:850px){.top{height:auto;min-height:62px;gap:10px}.topright{flex-wrap:wrap;justify-content:flex-end}.brand-logo{width:42px;height:42px}.sidebar{position:sticky;top:0;z-index:15;background:#f5f6f7;padding:7px 0}.nav{scrollbar-width:thin}.explorer{grid-template-columns:190px minmax(0,1fr)}}
