@@ -1,4 +1,5 @@
 import { runAdvancedChecks, getAdvancedStats } from "./advanced-monitor.js";
+import { handleEnterprise } from "./enterprise.js";
 const DEFAULT_TARGETS = ["https://bloxd.io", "https://preprod.bloxd.io", "https://staging.bloxd.io"];
 const STATE_KEY = "fetcher:v1:state";
 const QUEUE_KEY = "fetcher:v1:queue";
@@ -281,6 +282,8 @@ async function releaseBuildCycle(env, success) {
 }
 async function handle(request, env) {
   const url = new URL(request.url);
+  const enterpriseResponse = await handleEnterprise(request, env);
+  if (enterpriseResponse) return enterpriseResponse;
   if (url.pathname === "/health") return json({ ok: true, service: "Bloxd Build Fetcher", time: now() });
   const stateForAnalytics = () => read(env.STATE, STATE_KEY, { environments: {}, assets: {}, totals: {}, events: [] });
   if (url.pathname === "/api/metrics/overview" || url.pathname === "/api/metrics/timeline" || url.pathname === "/api/assets/types" || url.pathname === "/api/assets/largest" || url.pathname === "/api/assets/duplicates" || url.pathname === "/api/events/summary" || url.pathname === "/api/events/by-host" || url.pathname === "/api/events/by-day" || url.pathname === "/api/environments" || url.pathname === "/api/environments/compare" || url.pathname === "/api/archive/manifest" || url.pathname === "/api/archive/verify" || url.pathname === "/api/search" || url.pathname === "/api/monitor/queue" || url.pathname === "/api/exports/assets.csv" || url.pathname === "/api/exports/events.csv" || url.pathname === "/api/exports/manifest.json" || url.pathname === "/api/health-check" || url.pathname === "/api/assets/search" || url.pathname === "/api/metrics/changes") {
